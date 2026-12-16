@@ -1009,7 +1009,7 @@ maproot(SHADOWLANDS, BASTION, {
 				coord = { 53.2, 46.4, BASTION },
 			}),
 			q(62200, {	-- Functioning Anima Core
-				provider = { "i", 182759 },	-- Functioning Anima Core
+				qs = 182759,	-- Functioning Anima Core (QS!)
 				repeatable = true,
 			}),
 			q(62718, {	-- Hero's Rest
@@ -1077,7 +1077,7 @@ maproot(SHADOWLANDS, BASTION, {
 				},
 			}),
 			q(62170, {	-- You'll Never Walk Alone
-				provider = { "i", 182693 },	-- Lost Disciple's Notes
+				qs = 182693,	-- Lost Disciple's Notes (QS!)
 				coord = { 59.3, 60.9, BASTION },
 			}),
 			q(62916, {	-- Your Next Best Friend

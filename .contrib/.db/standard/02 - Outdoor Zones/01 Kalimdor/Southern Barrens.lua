@@ -444,7 +444,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(24606, {	-- Blood of the Barrens
-				provider = { "i", 49932 },	-- Carved Boar Idol
+				qs = 49932,	-- Carved Boar Idol (QS!)
 				coord = { 42.2, 83.4, SOUTHERN_BARRENS },
 				crs = {
 					37560,	-- Razormane Pathfinder
@@ -1046,7 +1046,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(883, {	-- Lakota'mani
-				provider = { "i", 5099 },	-- Hoof of Lakota'mani
+				qs = 5099,	-- Hoof of Lakota'mani (QS!)
 				coord = { 47.6, 51.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1275,7 +1275,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(884, {	-- Owatanka
-				provider = { "i", 5102 },	-- Owatanka's Tailspike
+				qs = 5102,	-- Owatanka's Tailspike (QS!)
 				coord = { 49.6, 59.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1781,13 +1781,13 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(897, {	-- The Harvester
-				provider = { "i", 5138 },	-- Harvester's Head
+				qs = 5138,	-- Harvester's Head (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(24518, {	-- The Low Road
-				provider = { "i", 49776 },	-- Roadway Plans
+				qs = 49776,	-- Roadway Plans (QS!)
 				races = HORDE_ONLY,
 				crs = { 37216 },	-- Honor's Stand Officer
 			}),
@@ -1815,7 +1815,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(3513, {	-- The Runed Scroll
-				provider = { "i", 10621 },	-- Runed Scroll
+				qs = 10621,	-- Runed Scroll (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 15,
@@ -1945,7 +1945,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(885, {	-- Washte Pawne
-				provider = { "i", 5103 },	-- Washte Pawne's Feather
+				qs = 5103,	-- Washte Pawne's Feather (QS!)
 				coord = { 44.8, 78.8, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,

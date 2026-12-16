@@ -1227,7 +1227,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31598, {	-- Kypa'rak's Core
-				provider = { "i", 87871 },	-- Massive Kyparite Core
+				qs = 87871,	-- Massive Kyparite Core (QS!)
 				coord = { 31.8, 57.8, DREAD_WASTES },
 				isDaily = true,
 				cr = 65229,	-- Kypa'rak
@@ -1547,7 +1547,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31023, {	-- Relics of the Swarm
-				provider = { "i", 82870 },	-- Strange Relic
+				qs = 82870,	-- Strange Relic (QS!)
 				coord = { 62.9, 57.8, DREAD_WASTES },
 				cr = 61970,	-- Mistblade Ripper
 				groups = {
@@ -1987,7 +1987,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31599, {	-- The Matriarch's Maw
-				provider = { "i", 87878 },	-- Enormous Kunchong Mandibles
+				qs = 87878,	-- Enormous Kunchong Mandibles (QS!)
 				coords = {
 					{ 42.0, 35.6, DREAD_WASTES },
 					{ 41.6, 34.0, DREAD_WASTES },
@@ -2094,7 +2094,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 			}),
 			q(31677, {	-- The Warlord's Ashes
 				description = "Requires 2 players. One must |cFFFFD700/sit|r on the red rune while the other must |cFFFFD700/lay|r on the green rune.",
-				provider = { "i", 88715 },	-- Ashes of Warlord Gurthan
+				qs = 88715,	-- Ashes of Warlord Gurthan (QS!)
 				coord = { 66.3, 31.7, DREAD_WASTES },
 				isDaily = true,
 				cr = 65502,	-- Warlord Gurthan

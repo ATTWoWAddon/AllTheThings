@@ -1150,7 +1150,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				}),
 				q(66689, {	-- More Than a Rock
 					sourceQuests = { 66681 },	-- Tempests Abound
-					provider = { "i", 194031 },	-- Stormtouched Shards
+					qs = 194031,	-- Stormtouched Shards (QS!)
 					coord = { 82.9, 63.5, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/1 Stormtouched Shards
@@ -1507,7 +1507,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				}),
 				q(66005, {	-- Medallion of a Fallen Friend
 					-- sourceQuests = {  },	--
-					provider = { "i", 191127 },	-- Medallion of a Fallen Friend
+					qs = 191127,	-- Medallion of a Fallen Friend (QS!)
 					coord = { 82.0, 31.4, OHNAHRAN_PLAINS },
 				}),
 				q(65949, {	-- The Sole Mender
@@ -2262,7 +2262,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			q(72063, {	-- Return Yennu's Toy Boat
-				provider = { "i", 200876 },	-- Yennu's Toy Boat
+				qs = 200876,	-- Yennu's Toy Boat (QS!)
 				coord = { 52.0, 58.3, OHNAHRAN_PLAINS },
 				groups = {
 					i(200878),	-- Wheeled Floaty Boaty Controller (TOY!)

@@ -885,7 +885,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							24707,	-- The Ballad of Maximillian
 							46045,	-- Champion: Nerus Moonfang
 						},
-						provider = { "i", 143900 },	-- Letter from Maximillian
+						qs = 143900,	-- Letter from Maximillian (QS!)
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
 					}),

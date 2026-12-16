@@ -488,7 +488,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(5262, {	-- The Truth Comes Crashing Down
 					sourceQuest = 5251,	-- The Archivist
-					provider = { "i", 13250 },	-- Head of Balnazzar
+					qs = 13250,	-- Head of Balnazzar (QS!)
 					timeline = { REMOVED_4_0_3 },
 					lvl = 55,
 				}),

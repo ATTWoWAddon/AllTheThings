@@ -486,7 +486,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(2945, {	-- Grime-Encrusted Ring
 					description = "Take this to The Sparklematic 5200.",
-					provider = { "i", 9326 },	-- Grime-Encrusted Ring
+					qs = 9326,	-- Grime-Encrusted Ring (QS!)
 					lvl = lvlsquish(24, 24, 10),
 					groups = {
 						i(9362),	-- Brilliant Gold Ring

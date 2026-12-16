@@ -942,7 +942,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(40904, {	-- Shadow of the Defiler
-						provider = { "i", 133762 },	-- Remnant of Chaos
+						qs = 133762,	-- Remnant of Chaos (QS!)
 						timeline = { REMOVED_7_0_3 },
 						maps = { MOONGLADE },
 					}),

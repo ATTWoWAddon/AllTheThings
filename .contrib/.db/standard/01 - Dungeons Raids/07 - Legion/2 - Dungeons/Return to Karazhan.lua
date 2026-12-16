@@ -44,7 +44,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(45296, {	-- No Bones About It
 					description = "You must complete the full quest chain before the quest item will drop from the boss.",
 					sourceQuest = 45295,	-- Return to Karazhan: Clearing Out the Cobwebs
-					provider = { "i", 143556 },	-- Charred Bone Fragments
+					qs = 143556,	-- Charred Bone Fragments (QS!)
 					groups = { i(142469) },	-- Violet Seal of the Grand Magus
 				}),
 				q(44685, {	-- Reclaiming the Ramparts
@@ -93,7 +93,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					lvl = 110,
 				}),
 				q(44803, {	-- Return to Karazhan: Master of the House
-					provider = { "i", 142246 },	-- Broken Pocket Watch
+					qs = 142246,	-- Broken Pocket Watch (QS!)
 					qis = {
 						142248,	-- Exquisitely Stinky Cheese (QI!)
 						142249,	-- Falanaar Fine Vintage (QI!)

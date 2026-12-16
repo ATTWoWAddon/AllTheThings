@@ -862,7 +862,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			q(62804, {	-- Filling the Tanks
-				provider = { "i", 184155 },	-- Recovered Containment Pack
+				qs = 184155,	-- Recovered Containment Pack (QS!)
 				coord = { 58.6, 74.2, MALDRAXXUS },
 				groups = {
 					i(184156),	-- Pristine Containment Pack
@@ -885,7 +885,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			q(62085, {	-- ...Why Me?
-				provider = { "i", 182618 },	-- Reclaimed Vessel
+				qs = 182618,	-- Reclaimed Vessel (QS!)
 			}),
 			n(BONUS_OBJECTIVES, sharedData({
 				sourceQuests = { 62159 },	-- Aiding the Shadowlands

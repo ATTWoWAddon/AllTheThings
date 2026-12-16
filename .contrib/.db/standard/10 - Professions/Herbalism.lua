@@ -2209,7 +2209,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { AZSUNA },
 			groups = {
 				q(40013, {	-- Aethril Sample
-					provider = { "i", 129117 },	-- Aethril Sample
+					qs = 129117,	-- Aethril Sample (QS!)
 				}),
 				q(40014, {	-- Spayed by the Spade
 					sourceQuests = { 40013 },	-- Aethril Sample
@@ -2223,7 +2223,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 				q(40015, {	-- Ragged Strips of Silk
 					sourceQuests = { 40014 },	-- Spayed by the Spade
-					provider = { "i", 129135 },	-- Ragged Strips of Silk
+					qs = 129135,	-- Ragged Strips of Silk (QS!)
 				}),
 				q(40016, {	-- Desperation Breeds Ingenuity
 					sourceQuests = { 40015 },	-- Ragged Strips of Silk
@@ -2257,21 +2257,21 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 			groups = {
 				q(48027, {	-- The Glory of Argus
-					provider = { "i", 151856 },	-- Withered Astral Glory
+					qs = 151856,	-- Withered Astral Glory (QS!)
 					groups = {
 						r(247812),	-- Astral Glory [Rank 1]
 					},
 				}),
 				q(48028, {	-- Youthful Resistance
 					sourceQuests = { 48027 },	-- The Glory of Argus
-					provider = { "i", 151857 },	-- Adolescent Astral Glory
+					qs = 151857,	-- Adolescent Astral Glory (QS!)
 					groups = {
 						r(247813),	-- Astral Glory [Rank 2]
 					},
 				}),
 				q(48029, {	-- The Heart of It
 					sourceQuests = { 48028 },	-- Youthful Resistance
-					provider = { "i", 151858 },	-- Astral Glory Root Cluster
+					qs = 151858,	-- Astral Glory Root Cluster (QS!)
 					groups = {
 						r(247814),	-- Astral Glory [Rank 3]
 					},
@@ -2286,7 +2286,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { VALSHARAH },
 			groups = {
 				q(40018, {	-- Dreamleaf Sample
-					provider = { "i", 129118 },	-- Dreamleaf Sample
+					qs = 129118,	-- Dreamleaf Sample (QS!)
 				}),
 				q(40019, {	-- An Empathetic Herb
 					sourceQuests = { 40018 },	-- Dreamleaf Sample
@@ -2300,7 +2300,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 				q(40020, {	-- Twisted to Death
 					sourceQuests = { 40019 },	-- An Empathetic Herb
-					provider = { "i", 129136 },	-- Blight-Twisted Herb
+					qs = 129136,	-- Blight-Twisted Herb (QS!)
 				}),
 				q(40021, {	-- One Dead Plant is One Too Many
 					sourceQuests = { 40020 },	-- Twisted to Death
@@ -2311,7 +2311,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 				q(40022, {	-- Choked by Nightmare
 					sourceQuests = { 40021 },	-- One Dead Plant is One Too Many
-					provider = { "i", 129141 },	-- Blight-Choked Herb
+					qs = 129141,	-- Blight-Choked Herb (QS!)
 				}),
 				q(40023, {	-- The Last Straw
 					description = "Farm around 1000-4000 Dreamleaves to make this quest spawn.",
@@ -2352,7 +2352,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 			groups = {
 				q(40040, {	-- Felwort Sample
-					provider = { "i", 129122 },	-- Felwort Sample
+					qs = 129122,	-- Felwort Sample (QS!)
 					groups = {
 						r(193307),	-- Felwort [Rank 1]
 					},
@@ -2401,7 +2401,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { STORMHEIM },
 			groups = {
 				q(40029, {	-- Fjarnskaggl Sample
-					provider = { "i", 129120 },	-- Fjarnskaggl Sample
+					qs = 129120,	-- Fjarnskaggl Sample (QS!)
 					cost = {{ "i", 124104, 20 }},	-- 20x Fjarnskaggl
 					groups = {
 						r(193301),	-- Fjarnskaggl [Rank 1]
@@ -2409,7 +2409,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 				q(40030, {	-- Ram's-Horn Trowel
 					sourceQuests = { 40029 },	-- Fjarnskaggl Sample
-					provider = { "i", 129138 },	-- Ram's-Horn Trowel
+					qs = 129138,	-- Ram's-Horn Trowel (QS!)
 				}),
 				q(40031, {	-- Vrykul Herblore
 					sourceQuests = { 40030 },	-- Ram's-Horn Trowel
@@ -2425,7 +2425,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				q(40032, {	-- The Missing Page
 					description = "Farm around 1000-4000 Fjarnskaggls to make this quest spawn.",
 					sourceQuests = { 40031 },	-- Vrykul Herblore
-					provider = { "i", 129142 },	-- Runed Journal Page
+					qs = 129142,	-- Runed Journal Page (QS!)
 				}),
 				q(40033, {	-- Fjarnskaggl
 					sourceQuests = { 40032 },	-- The Missing Page
@@ -2443,7 +2443,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { HIGHMOUNTAIN },
 			groups = {
 				q(40024, {	-- Foxflower Sample
-					provider = { "i", 129119 },	-- Foxflower Sample
+					qs = 129119,	-- Foxflower Sample (QS!)
 					cost = {{ "i", 124103, 20 }},	-- 20x Foxflower
 					groups = {
 						r(193298),	-- Foxflower [Rank 1]
@@ -2451,7 +2451,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 				q(40025, {	-- Teeny Bite Marks
 					sourceQuests = { 40024 },	-- Foxflower Sample
-					provider = { "i", 129137 },	-- Nibbled Foxflower Stem
+					qs = 129137,	-- Nibbled Foxflower Stem (QS!)
 				}),
 				q(40026, {	-- Chase the Culprit
 					sourceQuests = { 40025 },	-- Teeny Bite Marks
@@ -2465,7 +2465,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				q(40028, {	-- The Pied Picker
 					description = "Farm around 1000-4000 Foxflowers to make this quest spawn.",
 					sourceQuests = { 40026 },	-- Chase the Culprit
-					provider = { "i", 129278 },	-- Foxflower Scent Gland
+					qs = 129278,	-- Foxflower Scent Gland (QS!)
 					groups = {
 						r(193300),	-- Foxflower [Rank 3]
 					},
@@ -2477,7 +2477,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { SURAMAR },
 			groups = {
 				q(40034, {	-- Starlight Rosedust
-					provider = { "i", 129121 },	-- Starlight Rosedust
+					qs = 129121,	-- Starlight Rosedust (QS!)
 				}),
 				q(40035, {	-- The Gentlest Touch
 					sourceQuests = { 40034 },	-- Starlight Rosedust
@@ -2489,7 +2489,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 				q(40036, {	-- Jeweled Spade Handle
 					sourceQuests = { 40035 },	-- The Gentlest Touch
-					provider = { "i", 129140 },	-- Jeweled Spade Handle
+					qs = 129140,	-- Jeweled Spade Handle (QS!)
 				}),
 				q(40037, {	-- The Spade's Blade
 					sourceQuests = { 40036 },	-- Jeweled Spade Handle
@@ -2503,7 +2503,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				q(40038, {	-- Insane Ramblings
 					description = "Farm around 1000-4000 Starlight Roses to make this quest spawn.",
 					sourceQuests = { 40037 },	-- The Spade's Blade
-					provider = { "i", 129143 },	-- Scribbled Ramblings
+					qs = 129143,	-- Scribbled Ramblings (QS!)
 				}),
 				q(40039, {	-- Tharillon's Fall
 					sourceQuests = { 40038 },	-- Insane Ramblings
@@ -2771,7 +2771,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				q(51404, {	-- What Happens Next
 					description = "This can drop from |cFFFFD700Akunda's Bite|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",
 					sourceQuests = { 51408 },	-- Giving Back to Nature
-					provider = { "i", 160117 },	-- Fully Charged Lightning Pod
+					qs = 160117,	-- Fully Charged Lightning Pod (QS!)
 					groups = {
 						r(252413),	-- Akunda's Bite [Rank 3]
 					},
@@ -2820,7 +2820,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				q(51360, {	-- Enormous Anchor Pod [A]
 					description = "This can drop from |cFFFFD700Anchor Weed|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran Herbalism.",
 					sourceQuests = { 51016 },	-- Seeking More Knowledge [A]
-					provider = { "i", 160035 },	-- Enormous Anchor Pod
+					qs = 160035,	-- Enormous Anchor Pod (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(51480, {	-- Enormous Anchor Pod [H]
@@ -2991,12 +2991,12 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			groups = {
 				q(51312, {	-- Aromatic Pollenator [A]
 					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Kul Tiran Herbalism.",
-					provider = { "i", 159877 },	-- Dead Pollen-Covered Bee
+					qs = 159877,	-- Dead Pollen-Covered Bee (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(51447, {	-- Aromatic Pollenator [H]
 					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Zandalari Herbalism.",
-					provider = { "i", 160250 },	-- Dead Pollen-Covered Bee
+					qs = 160250,	-- Dead Pollen-Covered Bee (QS!)
 					races = HORDE_ONLY,
 				}),
 				q(51313, {	-- Learn From the Best [A]
@@ -3024,13 +3024,13 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				q(48758, {	-- Disgustingly Damp Flower [A]
 					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",
 					sourceQuests = { 51313 },	-- Learn From the Best
-					provider = { "i", 159956 },	-- Disgustingly Damp Flower
+					qs = 159956,	-- Disgustingly Damp Flower (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(51451, {	-- Disgustingly Damp Flower [H]
 					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",
 					sourceQuests = { 51448 },	-- Learn From the Best
-					provider = { "i", 160301 },	-- Disgustingly Damp Flower
+					qs = 160301,	-- Disgustingly Damp Flower (QS!)
 					races = HORDE_ONLY,
 				}),
 				q(48755, {	-- Pollen Punching [A]
@@ -3150,7 +3150,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				q(48763, {	-- The Frigid Boon
 					description = "This can drop from |cFFFFD700Winter's Kiss|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",
 					sourceQuests = { 51376 },	-- Can't Teach on an Empty Stomach
-					provider = { "i", 160064 },	-- The Frigid Boon
+					qs = 160064,	-- The Frigid Boon (QS!)
 					groups = {
 						r(252417),	-- Winter's Kiss [Rank 3]
 					},
@@ -3163,14 +3163,14 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { NAZJATAR },
 			groups = {
 				q(56098, {	-- Defensive in Death [A]
-					provider = { "i", 168919 },	-- Zin'anthid Tentacle
+					qs = 168919,	-- Zin'anthid Tentacle (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						r(298144),	-- Zin'anthid [Rank 3]
 					},
 				}),
 				q(56430, {	-- Defensive in Death [H]
-					provider = { "i", 169596 },	-- Zin'anthid Tentacle
+					qs = 169596,	-- Zin'anthid Tentacle (QS!)
 					races = HORDE_ONLY,
 					groups = {
 						r(298144),	-- Zin'anthid [Rank 3]

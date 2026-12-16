@@ -182,70 +182,70 @@ maproot(SHADOWLANDS, THE_MAW, {
 			}),
 			header(HEADERS.Achievement, 14761, {	-- Deciphering Death's Intentions
 				q(63157, {	-- Box of Torments
-					provider = { "i", 183060 },	-- Box of Torments
+					qs = 183060,	-- Box of Torments (QS!)
 				}),
 				q(63136, {	-- Chaotic Runes
-					provider = { "i", 180802 },	-- Chaotic Runes
+					qs = 180802,	-- Chaotic Runes (QS!)
 				}),
 				q(63135, {	-- Coldheart Flight Routes
-					provider = { "i", 180801 },	-- Coldheart Flight Routes
+					qs = 180801,	-- Coldheart Flight Routes (QS!)
 				}),
 				q(63132, {	-- Constellan Writ
-					provider = { "i", 175769 },	-- Constellan Writ
+					qs = 175769,	-- Constellan Writ (QS!)
 				}),
 				q(63153, {	-- Discarded Torments
-					provider = { "i", 180808 },	-- Discarded Torments
+					qs = 180808,	-- Discarded Torments (QS!)
 				}),
 				q(63155, {	-- Indecipherable Map
-					provider = { "i", 183058 },	-- Indecipherable Map
+					qs = 183058,	-- Indecipherable Map (QS!)
 				}),
 				q(63160, {	-- Korrath's Grimoire: Aleketh
-					provider = { "i", 183066 },	-- Korrath's Grimoire: Aleketh
+					qs = 183066,	-- Korrath's Grimoire: Aleketh (QS!)
 				}),
 				q(63161, {	-- Korrath's Grimoire: Belidir
-					provider = { "i", 183067 },	-- Korrath's Grimoire: Belidir
+					qs = 183067,	-- Korrath's Grimoire: Belidir (QS!)
 				}),
 				q(63162, {	-- Korrath's Grimoire: Gyadrek
-					provider = { "i", 183068 },	-- Korrath's Grimoire: Gyadrek
+					qs = 183068,	-- Korrath's Grimoire: Gyadrek (QS!)
 				}),
 				q(63133, {	-- Shifting Cryptogram
-					provider = { "i", 178044 },	-- Shifting Cryptogram
+					qs = 178044,	-- Shifting Cryptogram (QS!)
 				}),
 				q(63164, {	-- Mawsworn Orders
-					provider = { "i", 183070 },	-- Mawsworn Orders
+					qs = 183070,	-- Mawsworn Orders (QS!)
 				}),
 				q(63134, {	-- Mawsworn Patrol Map
-					provider = { "i", 180799 },	-- Mawsworn Patrol Map
+					qs = 180799,	-- Mawsworn Patrol Map (QS!)
 				}),
 				q(63156, {	-- Mawsworn Shackles
-					provider = { "i", 183059 },	-- Mawsworn Shackles
+					qs = 183059,	-- Mawsworn Shackles (QS!)
 				}),
 				q(63137, {	-- Puzzling Cryptogram
-					provider = { "i", 180803 },	-- Puzzling Cryptogram
+					qs = 180803,	-- Puzzling Cryptogram (QS!)
 				}),
 				q(63145, {	-- Shadebound Testimonial
-					provider = { "i", 180806 },	-- Shadebound Testimonial
+					qs = 180806,	-- Shadebound Testimonial (QS!)
 				}),
 				q(63154, {	-- Shadehound Armor Plating
-					provider = { "i", 183057 },	-- Shadehound Armor Plating
+					qs = 183057,	-- Shadehound Armor Plating (QS!)
 				}),
 				q(63142, {	-- Soulforge Blueprints
-					provider = { "i", 180805 },	-- Soulforge Blueprints
+					qs = 180805,	-- Soulforge Blueprints (QS!)
 				}),
 				q(63163, {	-- Tormentor's Notes
-					provider = { "i", 183069 },	-- Tormentor's Notes
+					qs = 183069,	-- Tormentor's Notes (QS!)
 				}),
 				q(63152, {	-- Venthyr Concordat
-					provider = { "i", 180807 },	-- Venthyr Concordat
+					qs = 180807,	-- Venthyr Concordat (QS!)
 				}),
 				q(63158, {	-- Wailing Coin
-					provider = { "i", 183061 },	-- Wailing Coin
+					qs = 183061,	-- Wailing Coin (QS!)
 				}),
 				q(63159, {	-- Words of the Warden
-					provider = { "i", 183063 },	-- Words of the Warden
+					qs = 183063,	-- Words of the Warden (QS!)
 				}),
 				q(63140, {	-- Worn Obleron Etching
-					provider = { "i", 180804 },	-- Worn Obleron Etching
+					qs = 180804,	-- Worn Obleron Etching (QS!)
 				}),
 			}),
 			header(HEADERS.Achievement, 14747, {	-- Make it Double!
@@ -523,7 +523,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 			}),
 			q(64521, {	-- Helsworn Battle Plans
 				sourceQuests = { 63902 },	-- Good News, Everyone!
-				provider = { "i", 187275 },	-- Helsworn Battle Plans
+				qs = 187275,	-- Helsworn Battle Plans (QS!)
 				timeline = { ADDED_9_1_0 },
 			}),
 			q(60646, {	-- Misery Business
@@ -535,7 +535,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			q(63708, {	-- Phantasmagoria
-				provider = { "i", 185756 },	-- Warped Phantasma
+				qs = 185756,	-- Warped Phantasma (QS!)
 				timeline = { ADDED_9_1_0 },
 			}),
 			q(62234, {	-- Power of the Colossus

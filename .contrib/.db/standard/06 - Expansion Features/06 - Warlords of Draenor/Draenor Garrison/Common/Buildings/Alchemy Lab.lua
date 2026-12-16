@@ -16,12 +16,12 @@ root(ROOTS.ExpansionFeatures,
 							isDaily = true,
 						}),
 						q(35342, {	-- The Mysterious Flask
-							provider = { "i", 113103 },	-- Mysterious Flask
+							qs = 113103,	-- Mysterious Flask (QS!)
 							requireSkill = ALCHEMY,
 							races = ALLIANCE_ONLY,
 						}),
 						q(35058, {	-- The Mysterious Flask
-							provider = { "i", 112566 },	-- Mysterious Flask
+							qs = 112566,	-- Mysterious Flask (QS!)
 							requireSkill = ALCHEMY,
 							races = HORDE_ONLY,
 						}),

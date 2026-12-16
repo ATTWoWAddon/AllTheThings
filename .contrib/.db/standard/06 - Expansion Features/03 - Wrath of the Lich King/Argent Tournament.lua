@@ -3870,7 +3870,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 				groups = {
 					q(24554, {	-- The Battered Hilt (H)
 						description = "The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'The Forge of Souls', 'The Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",
-						provider = { "i", 50380 },	-- Battered Hilt (H)
+						qs = 50380,	-- Battered Hilt (H) (QS!)
 						coord = { 74.2, 31.2, ICECROWN },
 					}),
 					q(24555, {	-- What The Dragons Know (H)

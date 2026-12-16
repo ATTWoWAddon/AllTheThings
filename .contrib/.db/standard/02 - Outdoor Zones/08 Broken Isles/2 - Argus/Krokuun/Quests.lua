@@ -241,7 +241,7 @@ maproot(BROKEN_ISLES, ARGUS, KROKUUN, {
 			coord = { 54.2, 75.4, KROKUUN },
 		}),
 		q(48542, {	-- Strike Back
-			provider = { "i", 152575 },	-- Birth of the Ur'zul (QS!)
+			qs = 152575,	-- Birth of the Ur'zul (QS!)
 			coord = { 71.2, 64.2, KROKUUN },	-- General area where QS can be looted
 		}),
 		q(47541, {	-- The Best Prevention

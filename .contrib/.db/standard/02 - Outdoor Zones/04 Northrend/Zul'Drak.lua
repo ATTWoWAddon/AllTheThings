@@ -183,7 +183,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				q(12631, {	-- An Invitation, of Sorts...
 					altQuests = { 12633 },	-- Darkness Calling
-					provider = { "i", 38660 },	-- Unliving Choker
+					qs = 38660,	-- Unliving Choker (QS!)
 				}),
 				q(12504, {	-- Argent Crusade, We Are Leaving!
 					sourceQuest = 12505,	-- New Orders for Sergeant Stackhammer
@@ -452,7 +452,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				q(12633, {	-- Darkness Calling
 					altQuests = { 12631 },	-- An Invitation, of Sorts...
-					provider = { "i", 38673 },	-- Writhing Choker
+					qs = 38673,	-- Writhing Choker (QS!)
 				}),
 				q(12552, {	-- Death to the Necromagi
 					sourceQuest = 12598,	-- Throwing Down
@@ -1212,7 +1212,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12507, {	-- Strange Mojo
-					provider = { "i", 38321 },	-- Strange Mojo
+					qs = 38321,	-- Strange Mojo (QS!)
 					crs = {
 						28036,	-- Champion of Sseratus
 						28034,	-- Drakkari Snake Handler

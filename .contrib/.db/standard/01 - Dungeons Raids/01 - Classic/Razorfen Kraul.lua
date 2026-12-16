@@ -64,7 +64,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					description = "This version of the quest is given to players that HAVE NOT completed The Wrath Gate yet.",
 					-- #endif
 					-- #endif
-					provider = { "i", 17008 },	-- Small Scroll
+					qs = 17008,	-- Small Scroll (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = { UNDERCITY },
 					races = HORDE_ONLY,
@@ -76,7 +76,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					description = "This version of the quest is given to players that HAVE completed The Wrath Gate.",
 					-- #endif
 					-- #endif
-					provider = { "i", 49205 },	-- Small Scroll
+					qs = 49205,	-- Small Scroll (QS!)
 					timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 					maps = { UNDERCITY },
 					races = HORDE_ONLY,

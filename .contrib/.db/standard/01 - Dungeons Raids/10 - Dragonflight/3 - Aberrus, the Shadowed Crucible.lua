@@ -345,7 +345,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					classes = { EVOKER },
 				}, {
 					q(74912, {	-- Neltharion's Legacy
-						provider = { "i", 204255 },	-- Cracked Titan Gem
+						qs = 204255,	-- Cracked Titan Gem (QS!)
 					}),
 					q(74913, {	-- Memories of an Artifact
 						sourceQuests = { 74912 },	-- Neltharion's Legacy
@@ -369,7 +369,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					}),
 					q(76158, {	-- Temporal Gossamer
 						sourceQuests = { 74913 },	-- Memories of an Artifact
-						provider = { "i", 206163 },	-- Temporal Gossamer
+						qs = 206163,	-- Temporal Gossamer (QS!)
 						timeline = { REMOVED_10_2_7 },
 						qis = {
 							206165,	-- Major Resonating Vestigial (QI!)

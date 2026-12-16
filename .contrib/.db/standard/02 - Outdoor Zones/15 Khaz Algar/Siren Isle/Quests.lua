@@ -498,12 +498,12 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 		-- Random open world object with quest?
 		q(84547, {	-- Redemption Guaranteed
 			-- sourceQuests = { 85059 },	-- A Piece of the Action (TODO: ???)
-			provider = { "i", 228665 },	-- Empty Kaja'Cola
+			qs = 228665,	-- Empty Kaja'Cola (QS!)
 			coord = { 69.3, 43.7, SIREN_ISLE },
 		}),
 		q(85716, {	-- Rune-Seared Spear
 			-- sourceQuests = { 85059 },	-- A Piece of the Action (TODO: ???)
-			provider = { "i", 232439 },	-- Rune-Seared Spear
+			qs = 232439,	-- Rune-Seared Spear (QS!)
 			coord = { 57.9, 78.5, SIREN_ISLE },
 		}),
 		q(85570, {	-- The Tattered Journal

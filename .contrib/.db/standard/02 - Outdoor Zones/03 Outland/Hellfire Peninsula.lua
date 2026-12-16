@@ -718,7 +718,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(9418, {	-- Avruu's Orb
-					provider = { "i", 23580 },	-- Avruu's Orb
+					qs = 23580,	-- Avruu's Orb (QS!)
 					lvl = lvlsquish(60, 60, 10),
 					groups = {
 						i(25489),	-- Windtalker's Cloak
@@ -925,7 +925,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10134, {	-- Crimson Crystal Clue
-					provider = { "i", 29476 },	-- Crimson Crystal Shard
+					qs = 29476,	-- Crimson Crystal Shard (QS!)
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9399, {	-- Cruel Taskmasters
@@ -991,7 +991,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10229, {	-- Decipher the Tome
-					provider = { "i", 28552 },	-- A Mysterious Tome
+					qs = 28552,	-- A Mysterious Tome (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(58, 58, 10),
 				}),
@@ -1920,7 +1920,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(9373, {	-- Missing Missive
-					provider = { "i", 23338 },	-- Eroded Leather Case
+					qs = 23338,	-- Eroded Leather Case (QS!)
 					lvl = lvlsquish(58, 58, 10),
 				}),
 				q(10146, {	-- Mission: Gateways Murketh and Shaadraz [Alliance]
@@ -2418,7 +2418,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10395, {	-- The Dark Missive
-					provider = { "i", 29588 },	-- Burning Legion Missive
+					qs = 29588,	-- Burning Legion Missive (QS!)
 					qi = 29589,	-- Burning Legion Missive (PQI!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(58, 58, 10),
@@ -2835,7 +2835,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10393, {	-- Vile Plans
-					provider = { "i", 29590 },	-- Burning Legion Missive
+					qs = 29590,	-- Burning Legion Missive (QS!)
 					qi = 29589,	-- Burning Legion Missive (PQI!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(58, 58, 10),

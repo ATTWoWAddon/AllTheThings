@@ -2322,7 +2322,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 		}),
 		--Quest that lead to Luminous Dust vendor
 		q(92448, {	-- Where Dust Dances
-			provider = { "i", 251881 },	-- Small Pile of Luminous Dust
+			qs = 251881,	-- Small Pile of Luminous Dust (QS!)
 			coord = { 52.9, 51.7, MAP.MIDNIGHT.HARANDAR },
 		}),
 		--Side quests

@@ -962,7 +962,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			}),
 			------ Miscellaneous ------
 			q(64963, {	-- A Defector's Request
-				provider = { "i", 187822 },	-- A Defector's Request
+				qs = 187822,	-- A Defector's Request (QS!)
 				timeline = { ADDED_9_1_5 },
 			}),
 			q(58062, {	-- A Very Special Guest
@@ -982,7 +982,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(57928, {	-- Atonement Crypt Key
 				description = "The quest item drops from Depraved and Dredger mobs in the Court of the Harvesters.",
 				sourceQuests = { 57925 },	-- Archivist Fane
-				provider = { "i", 173735 },	-- Atonement Crypt Key (QI!)
+				qs = 173735,	-- Atonement Crypt Key (QS!)
 			}),
 			q(58936, {	-- Beast Control
 				sourceQuests = { 57098 },	-- The Grove of Terror
@@ -993,7 +993,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			q(58717, {	-- Bell of Remembrance
-				provider = { "i", 174674 },	-- Bell of Remembrance
+				qs = 174674,	-- Bell of Remembrance (QS!)
 				coord = { 67.0, 33.6, REVENDRETH },
 				customCollect = "SL_COV_VEN",	-- Venthyr
 				crs = { 160716 },	-- Sinstone Rampager
@@ -1023,7 +1023,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				repeatable = true,
 			}),
 			q(62189, {	-- Parasol Components
-				provider = { "i", 182738 },	-- Bundle of Smuggled Parasol Components
+				qs = 182738,	-- Bundle of Smuggled Parasol Components (QS!)
 				coord = { 31.1, 55.1, REVENDRETH },
 			}),
 			q(60501, {	-- Redemption for the Redeemer
@@ -1183,16 +1183,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 		-- Random Zone Dailies
 		n(QUESTS, sharedData({ isDaily = true },{
 			q(62184, {	-- A Crate of Sinvyr Ore
-				provider = { "i", 182728 },	-- A Crate of Sinvyr Ore
+				qs = 182728,	-- A Crate of Sinvyr Ore (QS!)
 			}),
 			q(62183, {	-- A Leaking Box Marked Perishable
-				provider = { "i", 182727 },	-- A Leaking Package
+				qs = 182727,	-- A Leaking Package (QS!)
 			}),
 			q(62182, {	-- A Letter From Nadja
-				provider = { "i", 182726 },	-- Nadja's Letter
+				qs = 182726,	-- Nadja's Letter (QS!)
 			}),
 			q(60517, {	-- The Toll of the Road
-				provider = { "i", 179363 },	-- 'Misplaced' Anima Tolls
+				qs = 179363,	-- 'Misplaced' Anima Tolls (QS!)
 			}),
 		})),
 		-- Dailies that become available once unlocking the BMAH
@@ -1202,31 +1202,31 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				_drop = {"g"},
 			},{
 			q(58078, {	-- Favor: Bottle of Redelav Wine
-				provider = { "i", 173718 },	-- Bottle of Redelav Wine
+				qs = 173718,	-- Bottle of Redelav Wine (QS!)
 			}),
 			q(58075, {	-- Favor: Dredger's Toolkit
-				provider = { "i", 173715 },	-- Dredger's Toolkit
+				qs = 173715,	-- Dredger's Toolkit (QS!)
 			}),
 			q(58080, {	-- Favor: Glittering Primrose Necklace
-				provider = { "i", 173720 },	-- Glittering Primrose Necklace
+				qs = 173720,	-- Glittering Primrose Necklace (QS!)
 			}),
 			q(58074, {	-- Favor: Ledger of Souls
-				provider = { "i", 173712 },	-- Ledger of Souls
+				qs = 173712,	-- Ledger of Souls (QS!)
 			}),
 			q(58081, {	-- Favor: Love and Terror
-				provider = { "i", 173721 },	-- Love and Terror
+				qs = 173721,	-- Love and Terror (QS!)
 			}),
 			q(58077, {	-- Favor: Perfected Hand Mirror
-				provider = { "i", 173717 },	-- Perfected Hand Mirror
+				qs = 173717,	-- Perfected Hand Mirror (QS!)
 			}),
 			q(58072, {	-- Favor: Petrified Stonefiend
-				provider = { "i", 173710 },	-- Petrified Stonefiend
+				qs = 173710,	-- Petrified Stonefiend (QS!)
 			}),
 			q(58073, {	-- Favor: Portrait of the Sire
-				provider = { "i", 173711 },	-- Portrait of The Sire
+				qs = 173711,	-- Portrait of The Sire (QS!)
 			}),
 			q(58079, {	-- Favor: Pristine Dredbat Fang
-				provider = { "i", 173719 },	-- Pristine Dredbat Fang
+				qs = 173719,	-- Pristine Dredbat Fang (QS!)
 				crs = {
 					169154,	-- Famished Fangling
 					161206,	-- Fanged Dredbat
@@ -1239,16 +1239,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			q(60889, {	-- Favor: She Had a Stone Heart
-				provider = { "i", 180453 },	-- She Had a Stone Heart
+				qs = 180453,	-- She Had a Stone Heart (QS!)
 			}),
 			q(58070, {	-- Favor: Soul Hunter's Blade
-				provider = { "i", 173707 },	-- Soul Hunter's Blade
+				qs = 173707,	-- Soul Hunter's Blade (QS!)
 			}),
 			q(58069, {	-- Favor: The Venthyr Diaries
-				provider = { "i", 173705 },	-- The Venthyr Diaries
+				qs = 173705,	-- The Venthyr Diaries (QS!)
 			}),
 			q(58071, {	-- Favor: Vial of Dredger Muck
-				provider = { "i", 173709 },	-- Vial of Dredger Muck
+				qs = 173709,	-- Vial of Dredger Muck (QS!)
 			}),
 		})),
 	},

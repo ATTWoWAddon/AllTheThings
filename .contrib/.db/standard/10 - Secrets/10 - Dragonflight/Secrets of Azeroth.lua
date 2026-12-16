@@ -390,7 +390,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				}),
 				OneTimeAccountLocked(78202,	-- Unfinished Thinking Cap (Account-Wide Lock)
 				q(77237, {	-- Unfinished Thinking Cap
-					provider = { "i", 207827 },	-- Unfinished Thinking Cap
+					qs = 207827,	-- Unfinished Thinking Cap (QS!)
 					coords = {
 						-- noted that this NPC 'moves around', perhaps daily?
 						{ 26.6, 53.9, VALDRAKKEN },
@@ -477,7 +477,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				}),
 				OneTimeAccountLocked(78201,	-- Artifact Secured (Account-Wide Lock)
 				q(77282, {	-- Artifact Secured
-					provider = { "i", 208135 },	-- Torch of Pyrreth
+					qs = 208135,	-- Torch of Pyrreth (QS!)
 					coord = { 54.6, 20.4, THE_WAKING_SHORES },
 					groups = { i(208092) },	-- Torch of Pyrreth (TOY!)
 				})),
@@ -559,7 +559,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				}),
 				OneTimeAccountLocked(77524,	-- Using the Idol (Account-Wide Lock)
 				q(77304, {	-- An Idol in Hand
-					provider = { "i", 208145 },	-- Idol of Ohn'ahra
+					qs = 208145,	-- Idol of Ohn'ahra (QS!)
 					groups = { i(207730) },	-- Idol of Ohn'ahra (TOY!)
 				})),
 				OneTimeAccountLocked(77524,	-- Using the Idol (Account-Wide Lock)
@@ -596,7 +596,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				}),
 				OneTimeAccountLocked(76508,	-- Out of the Sands (Account-Wide Lock)
 				q(77305, {	-- Out of the Sands
-					provider = { "i", 208146 },	-- Incomplete Tablet (QI!)
+					qs = 208146,	-- Incomplete Tablet (QS!)
 				})),
 
 				-- Day 8 --
@@ -619,7 +619,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				}),
 				OneTimeAccountLocked(77576,	-- A Titanic Mold (Account-Wide Lock)
 				q(77822, {	-- A Titanic Mold
-					provider = { "i", 208827 },	-- Titan Key Mold
+					qs = 208827,	-- Titan Key Mold (QS!)
 				})),
 
 				-- Day 9 --
@@ -758,7 +758,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				OneTimeAccountLocked(77579,	-- A Legacy of Secrets (Account-Wide Lock)
 				q(77908, {	-- A Legacy of Secrets
 					description = "Quest takes place in Old Karazhan Raid",
-					provider = { "i", 208889 },	-- Tyr's Legacy (QS!)
+					qs = 208889,	-- Tyr's Legacy (QS!)
 				})),
 
 				-- Day 12 --
@@ -812,7 +812,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 						78057,	-- Hastily Scrawled Note
 						78058,	-- Note to Kritha
 					},
-					provider = { "i", 208936 },	-- Compiled Report
+					qs = 208936,	-- Compiled Report (QS!)
 					coord = { 44.1, 60.2, VALDRAKKEN },
 				})),
 

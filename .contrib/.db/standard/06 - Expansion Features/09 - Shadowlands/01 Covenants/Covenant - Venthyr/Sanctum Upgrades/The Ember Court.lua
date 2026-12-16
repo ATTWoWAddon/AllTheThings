@@ -1251,7 +1251,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									-- minReputation = { FACTION_EMBER_COURT_KLEIA_PELAGOS,  },	-- TODO, Best Friend w/ Kleia and Pelagos?
 								}),
 								q(62626, {	-- Mullby's Marker
-									provider = { "i", 181765 },	-- Marcel Mullby's Marker
+									qs = 181765,	-- Marcel Mullby's Marker (QS!)
 									repeatable = true,
 								}),
 								q(63213, {	-- Naladu the Elder
@@ -1871,7 +1871,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									-- minReputation = { ,  },	-- TODO, Best Friend w/ Alexandros Mograine?
 								}),
 								q(62597, {	-- Bonesmith Heirmir
-									provider = { "i", 183844 },	-- A Letter of Introduction, The Bonesmith
+									qs = 183844,	-- A Letter of Introduction, The Bonesmith (QS!)
 									groups = {
 										i(183844),	-- A Letter of Introduction, The Bonesmith (QI!)
 									},
@@ -1885,13 +1885,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(62598, {	-- Forgelite Sophone
-									provider = { "i", 183845 },	-- A Short Letter to Forgelite Sophone
+									qs = 183845,	-- A Short Letter to Forgelite Sophone (QS!)
 									groups = {
 										i(183845),	-- A Short Letter to Forgelite Sophone (QI!)
 									},
 								}),
 								q(62601, {	-- Forgy
-									provider = { "i", 183848 },	-- Hastily Scrawled Note to Forgy
+									qs = 183848,	-- Hastily Scrawled Note to Forgy (QS!)
 									maps = { REVENDRETH },
 								}),
 								q(63691, {	-- Hunt-Captain Korayn's Best Friend
@@ -2113,7 +2113,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(62599, {	-- Gormsmith Cavina
 									-- TODO: first time obtaining this quest item, Exalted + Rank 5 Ember Court... not sure requirements if any
 									-- sourceQuests = {  },	-- TODO
-									provider = { "i", 183846 },	-- Orders to Gormsmith Cavina
+									qs = 183846,	-- Orders to Gormsmith Cavina (QS!)
 								}),
 								q(62616, {	-- Night Fae Arsenal
 									sourceQuests = { 62599 },	-- Gormsmith Cavina

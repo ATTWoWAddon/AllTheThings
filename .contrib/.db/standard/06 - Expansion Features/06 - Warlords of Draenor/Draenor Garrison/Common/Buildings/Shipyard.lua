@@ -150,7 +150,7 @@ root(ROOTS.ExpansionFeatures,
 						}),
 						n(QUESTS, {
 							q(39278, {	-- The Missing Manifest
-								provider = { "i", 127989 },	-- Waterlogged Manifest
+								qs = 127989,	-- Waterlogged Manifest (QS!)
 								groups = {
 									objective(1, {	-- 0/1 Black Market Shipment
 										providers = {

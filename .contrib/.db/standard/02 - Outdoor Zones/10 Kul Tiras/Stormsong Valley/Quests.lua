@@ -23,7 +23,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			q(50593, {	-- A Bloody Mess
 				sourceQuests = { 49998 },	-- Voices Below
 				altQuests = { 50694 },	-- A Bloody Mess (not sure under what circumstances you pick this version up)
-				provider = { "i", 158195 },	-- Frothing Vial
+				qs = 158195,	-- Frothing Vial (QS!)
 				races = ALLIANCE_ONLY,
 				crs = { 130094 },	-- Tidesage Seacaller
 				groups = {
@@ -104,7 +104,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			}),
 			q(50367, {	-- Anger in a Bottle
 				sourceQuests = { 50622 },	-- Deal's Off
-				provider = { "i", 157849 },	-- Foul-Smelling Flask
+				qs = 157849,	-- Foul-Smelling Flask (QS!)
 				coord = { 42.8, 69.7, STORMSONG_VALLEY },
 				races = ALLIANCE_ONLY,
 				crs = {
@@ -1563,7 +1563,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			}),
 			q(53476, {	-- The Great Sea Scrolls
 				description = "You receive the item that starts this quest from looting any treasure chest.",
-				provider = { "i", 163856 },	-- Ancient Pilgrimage Scrollcasing
+				qs = 163856,	-- Ancient Pilgrimage Scrollcasing (QS!)
 				maps = {
 					NAZMIR,
 					VOLDUN,

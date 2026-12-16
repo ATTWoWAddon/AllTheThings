@@ -40,7 +40,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				timeline = { ADDED_10_0_5 },
 				groups = {
 					q(74376, {	-- Coalesced Storm Remnants
-						provider = { "i", 203469 },	-- Coalesced Storm Remnants
+						qs = 203469,	-- Coalesced Storm Remnants (QS!)
 						groups = {
 							i(ESSENCE_OF_THE_STORM),
 						}

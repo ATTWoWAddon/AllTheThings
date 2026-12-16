@@ -1744,7 +1744,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			q(27675, {	-- Forged Documents
 				description = "After creating Forged Documents with Inscription, search the city for an NPC to accept them - the quest can end in a variety of different places.",
-				provider = { "i", 62056 },	-- Forged Documents
+				qs = 62056,	-- Forged Documents (QS!)
 				timeline = { ADDED_4_0_3 },
 				requireSkill = INSCRIPTION,
 				races = ALLIANCE_ONLY,

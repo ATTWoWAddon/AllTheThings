@@ -209,15 +209,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								n(QUESTS, {
 									q(62976, {	-- Artisan Tool Belt
 										sourceQuests = { 62981 },	-- Blueprint: Artisan Tool Belt
-										provider = { "i", 184578 },	-- Artisan Tool Belt
+										qs = 184578,	-- Artisan Tool Belt (QS!)
 									}),
 									q(60945, {	-- Deep Echo Trident
 										sourceQuests = { 60946 },	-- Blueprint: Deep Echo Trident
-										provider = { "i", 181499 },	-- Deep Echo Trident
+										qs = 181499,	-- Deep Echo Trident (QS!)
 									}),
 									q(61714, {	-- Gilded Abacus
 										sourceQuests = { 62971 },	-- Blueprint: Gilded Abacus
-										provider = { "i", 184580 },	-- Gilded Abacus
+										qs = 184580,	-- Gilded Abacus (QS!)
 									}),
 									q(60497, {	-- Herald's Footpads
 										sourceQuests = { 60496 },	-- Into the Coliseum
@@ -229,77 +229,77 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 									q(60974, {	-- Phial of Serenity
 										sourceQuests = { 60973 },	-- Blueprint: Phial of Serenity
-										provider = { "i", 184478 },	-- Phial of Serenity
+										qs = 184478,	-- Phial of Serenity (QS!)
 									}),
 									q(62998, {	-- Ring of Warding
 										sourceQuests = { 62928 },	-- Blueprint: Ring of Warding
-										provider = { "i", 184481 },	-- Ring of Warding
+										qs = 184481,	-- Ring of Warding (QS!)
 									}),
 									q(62995, {	-- Spiritforged Aegis
 										sourceQuests = { 60975 },	-- Blueprint: Spiritforged Aegis
-										provider = { "i", 184475 },	-- Spiritforged Aegis
+										qs = 184475,	-- Spiritforged Aegis (QS!)
 									}),
 									q(62483, {	-- Steward Mail Pouch
 										sourceQuests = { 62970 },	-- Blueprint: Steward Mail Pouch
-										provider = { "i", 184577 },	-- Steward Mail Pouch
+										qs = 184577,	-- Steward Mail Pouch (QS!)
 									}),
 									q(62996, {	-- Vial of Lichfrost
 										sourceQuests = { 62997 },	-- Blueprint: Vial of Lichfrost
-										provider = { "i", 184477 },	-- Vial of Lichfrost
+										qs = 184477,	-- Vial of Lichfrost (QS!)
 									}),
 									q(62986, {	-- Blueprint: Vesper of Calling
-										provider = { "i", 184450 },	-- Blueprint: Vesper of Calling
+										qs = 184450,	-- Blueprint: Vesper of Calling (QS!)
 									}),
 									q(62477, {	-- Blueprint: Skystrider Glider
-										provider = { "i", 183761 },	-- Blueprint: Skystrider Glider
+										qs = 183761,	-- Blueprint: Skystrider Glider (QS!)
 									}),
 									q(61272, {	-- Blueprint: Charm of Discord
-										provider = { "i", 181155 },	-- Blueprint: Charm of Discord
+										qs = 181155,	-- Blueprint: Charm of Discord (QS!)
 									}),
 									q(61304, {	-- Blueprint: Kyrian Smith's Kit
-										provider = { "i", 181165 },	-- Blueprint: Kyrian Smith's Kit
+										qs = 181165,	-- Blueprint: Kyrian Smith's Kit (QS!)
 									}),
 									q(63000, {	-- Blueprint: Charm of Focus
-										provider = { "i", 181238 },	-- Blueprint: Charm of Focus
+										qs = 181238,	-- Blueprint: Charm of Focus (QS!)
 									}),
 									q(62997, {	-- Blueprint: Vial of Lichfrost
-										provider = { "i", 184349 },	-- Blueprint: Vial of Lichfrost
+										qs = 184349,	-- Blueprint: Vial of Lichfrost (QS!)
 									}),
 									q(62928, {	-- Blueprint: Ring of Warding
-										provider = { "i", 184348 },	-- Blueprint: Ring of Warding
+										qs = 184348,	-- Blueprint: Ring of Warding (QS!)
 									}),
 									q(62981, {	-- Blueprint: Artisan Tool Belt
-										provider = { "i", 184414 },	-- Blueprint: Artisan Tool Belt
+										qs = 184414,	-- Blueprint: Artisan Tool Belt (QS!)
 									}),
 									q(62971, {	-- Blueprint: Gilded Abacus
-										provider = { "i", 184411 },	-- Blueprint: Gilded Abacus
+										qs = 184411,	-- Blueprint: Gilded Abacus (QS!)
 									}),
 									q(62486, {	-- Blueprint: Empyrean Refreshment
-										provider = { "i", 183794 },	-- Blueprint: Empyrean Refreshment
+										qs = 183794,	-- Blueprint: Empyrean Refreshment (QS!)
 									}),
 									q(61269, {	-- Blueprint: Charm of Persistence
-										provider = { "i", 181147 },	-- Blueprint: Charm of Persistence
+										qs = 181147,	-- Blueprint: Charm of Persistence (QS!)
 									}),
 									q(60973, {	-- Blueprint: Phial of Serenity
-										provider = { "i", 180495 },	-- Blueprint: Phial of Serenity
+										qs = 180495,	-- Blueprint: Phial of Serenity (QS!)
 									}),
 									q(60946, {	-- Blueprint: Deep Echo Trident
-										provider = { "i", 180472 },	-- Blueprint: Deep Echo Trident
+										qs = 180472,	-- Blueprint: Deep Echo Trident (QS!)
 									}),
 									q(62984, {	-- Blueprint: Medallion of Service
-										provider = { "i", 184445 },	-- Blueprint: Medallion of Service
+										qs = 184445,	-- Blueprint: Medallion of Service (QS!)
 									}),
 									q(60947, {	-- Blueprint: Charm of Fortitude
-										provider = { "i", 180482 },	-- Blueprint: Charm of Fortitude
+										qs = 180482,	-- Blueprint: Charm of Fortitude (QS!)
 									}),
 									q(60975, {	-- Blueprint: Spiritforged Aegis
-										provider = { "i", 180494 },	-- Blueprint: Spiritforged Aegis
+										qs = 180494,	-- Blueprint: Spiritforged Aegis (QS!)
 									}),
 									q(62970, {	-- Blueprint: Steward Mail Pouch
-										provider = { "i", 184407 },	-- Blueprint: Steward Mail Pouch
+										qs = 184407,	-- Blueprint: Steward Mail Pouch (QS!)
 									}),
 									q(61713, {	-- Blueprint: Charm of Quickness
-										provider = { "i", 182162 },	-- Blueprint: Charm of Quickness
+										qs = 182162,	-- Blueprint: Charm of Quickness (QS!)
 									}),
 								}),
 								filter(RECIPES, {
@@ -604,11 +604,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									q(60907, {	-- Ascension Calling: Kleia
-										provider = { "i", 182095 },	-- Ascension Calling: Kleia
+										qs = 182095,	-- Ascension Calling: Kleia (QS!)
 									}),
 									q(62223, {	-- Ascension Calling: Mikanikos
 										sourceQuests = { 58182 },	-- Dismantling the Opposition
-										provider = { "i", 182975 },	-- Ascension Calling: Mikanikos
+										qs = 182975,	-- Ascension Calling: Mikanikos (QS!)
 									}),
 									q(61963, {	-- Called to the Hunt
 										sourceQuests = { 61358 },	-- Alderyn and Myn'ir

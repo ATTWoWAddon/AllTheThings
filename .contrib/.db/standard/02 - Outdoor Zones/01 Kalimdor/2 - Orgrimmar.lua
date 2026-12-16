@@ -1243,7 +1243,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			q(27686, {	-- Forged Documents
 				description = "After creating Forged Documents with Inscription, search the city for an NPC to accept them - the quest can end in a variety of different places.",
-				provider = { "i", 63276 },	-- Forged Documents
+				qs = 63276,	-- Forged Documents (QS!)
 				timeline = { ADDED_4_0_3 },
 				requireSkill = INSCRIPTION,
 				races = HORDE_ONLY,
@@ -1556,7 +1556,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			q(14086, {	-- Learn to Ride in Orgrimmar
 				description = "The pamphlet that starts this quest is sent to Orcs in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46880 },	-- Riding Training Pamphlet
+				qs = 46880,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 				races = { ORC },
 				lockCriteria = { 1,

@@ -404,7 +404,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			groups = { i(142536) },	-- Memory Cube (TOY!)
 		}),
 		q(45159, {	-- Cubic Conundrum
-			provider = { "i", 142559 },	-- Mysterious Cube
+			qs = 142559,	-- Mysterious Cube (QS!)
 		}),
 		q(45160, {	-- Cubic Currents
 			sourceQuests = { 45159 },	-- Cubic Conundrum
@@ -1130,7 +1130,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			lvl = 110,
 		}),
 		q(44411, {	-- Strange Humming Crystal
-			provider = { "i", 141349 },	-- Strange Humming Crystal
+			qs = 141349,	-- Strange Humming Crystal (QS!)
 		}),
 		q(47048, {	-- Subtlety: The Thieving Apprentice
 			sourceQuests = {
@@ -1175,7 +1175,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			lvl = 110,
 		}),
 		q(49474, {	-- The Cursed Shard
-			provider = { "i", 154880 },	-- Cursed Shard
+			qs = 154880,	-- Cursed Shard (QS!)
 			timeline = { ADDED_7_3_5, REMOVED_8_0_1 },
 			isBreadcrumb = true,
 			qi = 154880,	-- Cursed Shard (QI!)
@@ -1289,13 +1289,13 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			lvl = 110,
 		}),
 		q(46810, {	-- To the Forge It Goes... [A]
-			provider = { "i", 146975 },	-- Gladiator's Tattered Cloak (QS!)
+			qs = 146975,	-- Gladiator's Tattered Cloak (QS!)
 			races = ALLIANCE_ONLY,
 			timeline = { ADDED_7_2_0, REMOVED_9_1_0 },
 			groups = { i(146976) },	-- Gladiator's Tattered Cloak (QI!)
 		}),
 		q(46946, {	-- To the Forge It Goes... [H]
-			provider = { "i", 147417 },	-- Gladiator's Tattered Cloak (QS!)
+			qs = 147417,	-- Gladiator's Tattered Cloak (QS!)
 			races = HORDE_ONLY,
 			timeline = { ADDED_7_2_0, REMOVED_9_1_0 },
 			groups = { i(146976) },	-- Gladiator's Tattered Cloak (QI!)

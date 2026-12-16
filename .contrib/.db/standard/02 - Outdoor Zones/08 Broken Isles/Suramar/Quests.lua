@@ -1909,7 +1909,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		}),
 		q(44176, {	-- The Conveniences of Home
 			description = "Obtained through Withered Army Training.",
-			provider = { "i", 140778 },	-- Traveler's Banking Chest
+			qs = 140778,	-- Traveler's Banking Chest (QS!)
 		}),
 		q(40747, {	-- The Delicate Art of Telemancy
 			sourceQuest = 40011,	-- Oculeth's Workshop
@@ -2245,7 +2245,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			races = HORDE_ONLY,
 		}),
 		q(41462, {	-- Trouble Has Huge Feet
-			provider = { "i", 137179 },	-- Grotesque Ettin Leather
+			qs = 137179,	-- Grotesque Ettin Leather (QS!)
 			coord = { 21.7, 28.7, SURAMAR },
 			cr = 104220,	-- Starving Ettin
 		}),
@@ -2349,7 +2349,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			groups = { i(139791) },	-- Lurking Owl Kitten (PET!)
 		}),
 		q(40762, {	-- Zealot's Dues
-			provider = { "i", 136851 },	-- Commander Domitille's Helm
+			qs = 136851,	-- Commander Domitille's Helm (QS!)
 			coords = {
 				{ 35.3, 13.1, SURAMAR },
 				{ 35.9, 18.4, SURAMAR },

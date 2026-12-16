@@ -1025,7 +1025,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 37027,	-- Blight Specimen (PQI!)
 				}),
 				q(11237, {	-- Gjalerbron Attack Plans (A)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33289 },	-- Gjalerbron Attack Plans
+					qs = 33289,	-- Gjalerbron Attack Plans (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						23990,	-- Gjalerbron Rune-Caster
@@ -1035,7 +1035,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11266, {	-- Gjalerbron Attack Plans (H)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33347 },	-- Gjalerbron Attack Plans
+					qs = 33347,	-- Gjalerbron Attack Plans (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						23990,	-- Gjalerbron Rune-Caster
@@ -1287,7 +1287,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11395, {	-- It's a Scourge Device (A)
-					provider = { "i", 33961 },	-- Scourge Device
+					qs = 33961,	-- Scourge Device (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						23645,	-- Mur'ghoul Corrupter
@@ -1298,7 +1298,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11398, {	-- It's a Scourge Device (H)
-					provider = { "i", 33962 },	-- Scourge Device
+					qs = 33962,	-- Scourge Device (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						23645,	-- Mur'ghoul Corrupter
@@ -2166,7 +2166,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11249, {	-- Stop the Ascension! (A)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33314 },	-- Vrykul Scroll of Ascension
+					qs = 33314,	-- Vrykul Scroll of Ascension (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						23662,	-- Winterskorn Woodsman
@@ -2191,7 +2191,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11260, {	-- Stop the Ascension! (H)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33345 },	-- Vrykul Scroll of Ascension
+					qs = 33345,	-- Vrykul Scroll of Ascension (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						23662,	-- Winterskorn Woodsman
@@ -2820,7 +2820,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11452, {	-- The Slumbering King (A)
-					provider = { "i", 34090 },	-- Mezhen's Writings
+					qs = 34090,	-- Mezhen's Writings (QS!)
 					races = ALLIANCE_ONLY,
 					crs = { 24018 },	-- Necro Overlord Mezhen
 					groups = {
@@ -2830,7 +2830,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11453, {	-- The Slumbering King (H)
-					provider = { "i", 34091 },	-- Mezhen's Writings
+					qs = 34091,	-- Mezhen's Writings (QS!)
 					races = HORDE_ONLY,
 					crs = { 24018 },	-- Necro Overlord Mezhen
 					groups = {

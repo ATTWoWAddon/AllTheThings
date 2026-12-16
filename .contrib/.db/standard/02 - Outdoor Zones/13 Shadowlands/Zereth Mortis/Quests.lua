@@ -1122,11 +1122,11 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			-- Confirmed
 			q(64852, {	-- Aeon Matrix
 				sourceQuests = { 64230 },	-- Cyphers of the First Ones
-				provider = { "i", 187527 },	-- Aeon Matrix
+				qs = 187527,	-- Aeon Matrix (QS!)
 			}),
 			q(64860, {	-- Aetheric Lattice
 				sourceQuests = { 64230 },	-- Cyphers of the First Ones
-				provider = { "i", 187788 },	-- Aetheric Lattice
+				qs = 187788,	-- Aetheric Lattice (QS!)
 			}),
 			q(65265, {	-- Buried Remnants
 				sourceQuests = { 64230 },	-- Cyphers of the First Ones

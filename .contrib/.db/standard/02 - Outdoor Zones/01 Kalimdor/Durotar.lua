@@ -2275,7 +2275,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(832, {	-- Burning Shadows
-				provider = { "i", 4903 },	-- Eye of Burning Shadow
+				qs = 4903,	-- Eye of Burning Shadow (QS!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { ORGRIMMAR },
 				races = HORDE_ONLY,
@@ -2718,7 +2718,7 @@ maproot(KALIMDOR, DUROTAR, {
 			}),
 			q(14088, {	-- Learn to Ride in Durotar
 				description = "The pamphlet that starts this quest is sent to Trolls in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46883 },	-- Riding Training Pamphlet
+				qs = 46883,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { TROLL },
 				lockCriteria = { 1,
@@ -3325,7 +3325,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(830, {	-- The Admiral's Orders (1/2)
-				provider = { "i", 4881 },	-- Aged Envelope
+				qs = 4881,	-- Aged Envelope (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				qi = 4883,	-- Admiral Proudmoore's Orders (PQI!)

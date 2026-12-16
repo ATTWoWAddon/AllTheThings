@@ -294,7 +294,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 			}),
 			q(60265, {	-- Disrupting the Chain
 				sourceQuest = 57727,	-- Stonevigil Unrest
-				provider = { "i", 178557 },	-- Supply Chain Memo
+				qs = 178557,	-- Supply Chain Memo (QS!)
 				coord = { 57.4, 69.2, REVENDRETH },	-- rough area
 				qi = 178557,	-- Supply Chain Memo (QI!)
 			}),
@@ -461,7 +461,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 			}),
 			q(58389, {	-- Maldraxxian Weapons
 				sourceQuest = 58443,	-- Continued Care of Kael'thas
-				provider = { "i", 174212 },	-- Suspicious Weapon
+				qs = 174212,	-- Suspicious Weapon (QS!)
 				coord = { 48.3, 54.4, REVENDRETH },
 				crs = {
 					161448,	-- Blackbale Lookout

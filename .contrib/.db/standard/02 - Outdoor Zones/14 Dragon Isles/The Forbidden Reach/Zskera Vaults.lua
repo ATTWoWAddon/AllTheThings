@@ -237,12 +237,12 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					coord = { 85.5, 35.0, OHNAHRAN_PLAINS },
 				}),
 				q(74796, {	-- A Dusty Vase
-					provider = { "i", 203687 },	-- Dusty Vase
+					qs = 203687,	-- Dusty Vase (QS!)
 					coord = { 28.3, 57.4, THE_FORBIDDEN_REACH },
 				}),
 				q(74795, {	-- An Odd Round Object
 					sourceQuests = { 74447 },	-- Verbal Archaeology
-					provider = { "i", 203686 },	-- Odd Round Object
+					qs = 203686,	-- Odd Round Object (QS!)
 					coord = { 30.8, 57.5, THE_FORBIDDEN_REACH },
 				}),
 				q(74493, {	-- Second Time Is The Charm
@@ -351,27 +351,27 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				}),
 				-- Evoker Tablets
 				q(73115, {	-- Journal Entry: Silence (A)
-					provider = { "i", 202337 },	-- Journal Entry: Silence [A]
+					qs = 202337,	-- Journal Entry: Silence [A] (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(74896, {	-- Journal Entry: Silence (H)
-					provider = { "i", 204246 },	-- Journal Entry: Silence [H]
+					qs = 204246,	-- Journal Entry: Silence [H] (QS!)
 					races = HORDE_ONLY,
 				}),
 				q(73114, {	-- Journal Entry: The Creches (A)
-					provider = { "i", 202336 },	-- Journal Entry: The Creches [A]
+					qs = 202336,	-- Journal Entry: The Creches [A] (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(74883, {	-- Journal Entry: The Creches (H)
-					provider = { "i", 204223 },	-- Journal Entry: The Creches [H]
+					qs = 204223,	-- Journal Entry: The Creches [H] (QS!)
 					races = HORDE_ONLY,
 				}),
 				q(73108, {	-- Journal Entry: The Prisoner (A)
-					provider = { "i", 202327 },	-- Journal Entry: The Prisoner [A]
+					qs = 202327,	-- Journal Entry: The Prisoner [A] (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(74903, {	-- Journal Entry: The Prisoner (H)
-					provider = { "i", 204253 },	-- Journal Entry: The Prisoner [H]
+					qs = 204253,	-- Journal Entry: The Prisoner [H] (QS!)
 					races = HORDE_ONLY,
 				}),
 			}),

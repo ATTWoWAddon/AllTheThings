@@ -9,7 +9,7 @@ root(ROOTS.ExpansionFeatures, {
 			groups = {
 				q(54141, {	-- The Azsharan Medallion [A]
 					description = "To get the quest item, you need to kill Naga while the world quest 'Naga Attack!' is up. Complete the questline to receive the Twitching Eyeball toy.",
-					provider = { "i", 165605 },	-- The Azsharan Medallion [A]
+					qs = 165605,	-- The Azsharan Medallion [A] (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						144778,	-- Darktide Champion
@@ -22,7 +22,7 @@ root(ROOTS.ExpansionFeatures, {
 				}),
 				q(54172, {	-- The Azsharan Medallion [H]
 					description = "To get the quest item you need to kill Naga while the world quest 'Naga Attack!' is up. Complete the questline to receive the Twitching Eyeball Toy",
-					provider = { "i", 165668 },	-- The Azsharan Medallion [H]
+					qs = 165668,	-- The Azsharan Medallion [H] (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						144778,	-- Darktide Champion

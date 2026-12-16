@@ -235,7 +235,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 				groups = {
 					q(56425, {	-- Scorched Data Disc
-						provider = { "i", 169595 },	-- Scorched Data Disc
+						qs = 169595,	-- Scorched Data Disc (QS!)
 						isDaily = true,
 						groups = {
 							i(169474),	-- Corrupted Data Disc (QI!)
@@ -253,7 +253,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					q(56421, {	-- Cracked Numeric Cylinder
-						provider = { "i", 169591 },	-- Cracked Numeric Cylinder
+						qs = 169591,	-- Cracked Numeric Cylinder (QS!)
 						isDaily = true,
 						groups = {
 							n(COMMON_BOSS_DROPS, {
@@ -278,7 +278,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					q(56423, {	-- Large Storage Fragment
-						provider = { "i", 169593 },	-- Large Storage Fragment
+						qs = 169593,	-- Large Storage Fragment (QS!)
 						isDaily = true,
 						groups = {
 							n(COMMON_BOSS_DROPS, {
@@ -303,7 +303,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					q(56424, {	-- Rust Covered Disc
-						provider = { "i", 169594 },	-- Rust Covered Disc
+						qs = 169594,	-- Rust Covered Disc (QS!)
 						isDaily = true,
 						groups = {
 							n(COMMON_BOSS_DROPS, {
@@ -653,7 +653,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56469, {	-- Pirates? I Hate Those Guys!
-				provider = { "i", 169864 },	-- Old Pirate Hat
+				qs = 169864,	-- Old Pirate Hat (QS!)
 				isDaily = true,
 			}),
 			q(56184, {	-- Pirates, Sea Monsters, Robots
@@ -987,7 +987,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 			}),
 			q(56501, {	-- Taking the Air Out
 				description = "Only available during Unprofitable Ventures.",
-				provider = { "i", 169682 },	-- Venture Co. Rocket Box
+				qs = 169682,	-- Venture Co. Rocket Box (QS!)
 				coords = {
 					{ 47.6, 36.8, MECHAGON },	-- Alliance
 					{ 42.6, 41.4, MECHAGON },	-- Horde
@@ -1219,160 +1219,160 @@ maproot(KUL_TIRAS, MECHAGON, {
 		-- Blueprints
 		n(QUESTS, {
 			q(55030, {	-- Blueprint: Scrap Trap
-				provider = { "i", 167042 },	-- Blueprint: Scrap Trap
+				qs = 167042,	-- Blueprint: Scrap Trap (QS!)
 			}),
 			q(55056, {	-- Blueprint: Mechanocat Laser Pointer
-				provider = { "i", 167787 },	-- Blueprint: Mechanocat Laser Pointer
+				qs = 167787,	-- Blueprint: Mechanocat Laser Pointer (QS!)
 			}),
 			q(55057, {	-- Blueprint: Canned Minnows
-				provider = { "i", 167836 },	-- Blueprint: Canned Minnows
+				qs = 167836,	-- Blueprint: Canned Minnows (QS!)
 			}),
 			q(55058, {	-- Blueprint: Vaultbot Key
-				provider = { "i", 167843 },	-- Blueprint: Vaultbot Key
+				qs = 167843,	-- Blueprint: Vaultbot Key (QS!)
 			}),
 			q(55059, {	-- Blueprint: Emergency Repair Kit
-				provider = { "i", 167844 },	-- Blueprint: Emergency Repair Kit
+				qs = 167844,	-- Blueprint: Emergency Repair Kit (QS!)
 			}),
 			q(55060, {	-- Blueprint: Emergency Powerpack
-				provider = { "i", 167845 },	-- Blueprint: Emergency Powerpack
+				qs = 167845,	-- Blueprint: Emergency Powerpack (QS!)
 			}),
 			q(55061, {	-- Blueprint: Mechano-Treat
-				provider = { "i", 167846 },	-- Blueprint: Mechano-Treat
+				qs = 167846,	-- Blueprint: Mechano-Treat (QS!)
 			}),
 			q(55062, {	-- Blueprint: Ultrasafe Transporter: Mechagon
-				provider = { "i", 167847 },	-- Blueprint: Ultrasafe Transporter: Mechagon
+				qs = 167847,	-- Blueprint: Ultrasafe Transporter: Mechagon (QS!)
 			}),
 			q(55063, {	-- Blueprint: G99.99 Landshark
-				provider = { "i", 167871 },	-- Blueprint: G99.99 Landshark
+				qs = 167871,	-- Blueprint: G99.99 Landshark (QS!)
 			}),
 			q(55064, {	-- Blueprint: Rustbolt Gramophone
-				provider = { "i", 168062 },	-- Blueprint: Rustbolt Gramophone
+				qs = 168062,	-- Blueprint: Rustbolt Gramophone (QS!)
 			}),
 			q(55065, {	-- Blueprint: Rustbolt Kegerator
-				provider = { "i", 168063 },	-- Blueprint: Rustbolt Kegerator
+				qs = 168063,	-- Blueprint: Rustbolt Kegerator (QS!)
 			}),
 			q(55066, {	-- Blueprint: Beastbot Powerpack
-				provider = { "i", 168219 },	-- Blueprint: Beastbot Powerpack
+				qs = 168219,	-- Blueprint: Beastbot Powerpack (QS!)
 			}),
 			q(55068, {	-- Blueprint: BAWLD-371
-				provider = { "i", 168248 },	-- Blueprint: BAWLD-371
+				qs = 168248,	-- Blueprint: BAWLD-371 (QS!)
 			}),
 			q(55069, {	-- Blueprint: Protocol Transference Device
-				provider = { "i", 168490 },	-- Blueprint: Protocol Transference Device
+				qs = 168490,	-- Blueprint: Protocol Transference Device (QS!)
 			}),
 			q(55071, {	-- Blueprint: Emergency Rocket Chicken
-				provider = { "i", 168492 },	-- Blueprint: Emergency Rocket Chicken
+				qs = 168492,	-- Blueprint: Emergency Rocket Chicken (QS!)
 			}),
 			q(55072, {	-- Blueprint: Battle Box
-				provider = { "i", 168493 },	-- Blueprint: Battle Box
+				qs = 168493,	-- Blueprint: Battle Box (QS!)
 			}),
 			q(55073, {	-- Blueprint: Rustbolt Resistance Insignia
-				provider = { "i", 168494 },	-- Blueprint: Rustbolt Resistance Insignia
+				qs = 168494,	-- Blueprint: Rustbolt Resistance Insignia (QS!)
 			}),
 			q(55074, {	-- Blueprint: Rustbolt Requisitions
-				provider = { "i", 168495 },	-- Blueprint: Rustbolt Requisitions
+				qs = 168495,	-- Blueprint: Rustbolt Requisitions (QS!)
 			}),
 			q(56145, {	-- Blueprint: Advanced Adventurer Augment
-				provider = { "i", 169112 },	-- Blueprint: Advanced Adventurer Augment
+				qs = 169112,	-- Blueprint: Advanced Adventurer Augment (QS!)
 			}),
 			q(56165, {	-- Blueprint: Extraordinary Adventurer Augment
-				provider = { "i", 169134 },	-- Blueprint: Extraordinary Adventurer Augment
+				qs = 169134,	-- Blueprint: Extraordinary Adventurer Augment (QS!)
 			}),
 			q(56086, {	-- Blueprint: Holographic Digitalization Relay
-				provider = { "i", 168906 },	-- Blueprint: Holographic Digitalization Relay
+				qs = 168906,	-- Blueprint: Holographic Digitalization Relay (QS!)
 			}),
 			q(55075, {	-- Blueprint: Orange Spraybot
-				provider = { "i", 169167 },	-- Blueprint: Orange Spraybot
+				qs = 169167,	-- Blueprint: Orange Spraybot (QS!)
 			}),
 			q(55076, {	-- Blueprint: Green Spraybot
-				provider = { "i", 169168 },	-- Blueprint: Green Spraybot
+				qs = 169168,	-- Blueprint: Green Spraybot (QS!)
 			}),
 			q(55077, {	-- Blueprint: Blue Spraybot
-				provider = { "i", 169169 },	-- Blueprint: Blue Spraybot
+				qs = 169169,	-- Blueprint: Blue Spraybot (QS!)
 			}),
 			q(55078, {	-- Blueprint: Utility Mechanoclaw
-				provider = { "i", 169170 },	-- Blueprint: Utility Mechanoclaw
+				qs = 169170,	-- Blueprint: Utility Mechanoclaw (QS!)
 			}),
 			q(55079, {	-- Blueprint: Microbot XD
-				provider = { "i", 169171 },	-- Blueprint: Microbot XD
+				qs = 169171,	-- Blueprint: Microbot XD (QS!)
 			}),
 			q(55081, {	-- Blueprint: Anti-Gravity Pack
-				provider = { "i", 169173 },	-- Blueprint: Anti-Gravity Pack
+				qs = 169173,	-- Blueprint: Anti-Gravity Pack (QS!)
 			}),
 			q(55083, {	-- Blueprint: Annoy-o-Tron Gang
-				provider = { "i", 169175 },	-- Blueprint: Annoy-o-Tron Gang
+				qs = 169175,	-- Blueprint: Annoy-o-Tron Gang (QS!)
 			}),
 			q(55084, {	-- Blueprint: Encrypted Black Market Radio
-				provider = { "i", 169176 },	-- Blueprint: Encrypted Black Market Radio
+				qs = 169176,	-- Blueprint: Encrypted Black Market Radio (QS!)
 			}),
 			q(55067, {	-- Blueprint: Re-Procedurally Generated Punchcard
-				provider = { "i", 168220 },	-- Blueprint: Re-Procedurally Generated Punchcard
+				qs = 168220,	-- Blueprint: Re-Procedurally Generated Punchcard (QS!)
 			}),
 			q(56087, {	-- Blueprint: Experimental Adventurer Augment
-				provider = { "i", 168908 },	-- Blueprint: Experimental Adventurer Augment
+				qs = 168908,	-- Blueprint: Experimental Adventurer Augment (QS!)
 			}),
 			q(55082, {	-- Blueprint: Rustbolt Pocket Turret
-				provider = { "i", 169174 },	-- Blueprint: Rustbolt Pocket Turret
+				qs = 169174,	-- Blueprint: Rustbolt Pocket Turret (QS!)
 			}),
 			q(55070, {	-- Blueprint: Personal Time Displacer
-				provider = { "i", 168491 },	-- Blueprint: Personal Time Displacer
+				qs = 168491,	-- Blueprint: Personal Time Displacer (QS!)
 			}),
 			q(55080, {	-- Blueprint: Perfectly Timed Differential
-				provider = { "i", 169172 },	-- Blueprint: Perfectly Timed Differential
+				qs = 169172,	-- Blueprint: Perfectly Timed Differential (QS!)
 			}),
 		}),
 		-- Paint Bottles
 		n(QUESTS, {
 			q(56908, {	-- Paint Bottle: Goblin Green
-				provider = { "i", 170147 },	-- Paint Bottle: Goblin Green
+				qs = 170147,	-- Paint Bottle: Goblin Green (QS!)
 			}),
 			q(56907, {	-- Paint Bottle: Nukular Red
-				provider = { "i", 170146 },	-- Paint Bottle: Nukular Red
+				qs = 170146,	-- Paint Bottle: Nukular Red (QS!)
 			}),
 			q(56909, {	-- Paint Bottle: Electric Blue
-				provider = { "i", 170148 },	-- Paint Bottle: Electric Blue
+				qs = 170148,	-- Paint Bottle: Electric Blue (QS!)
 			}),
 		}),
 		-- Paint Vials
 		n(QUESTS, {
 			q(55456, {	-- Paint Vial: Copper Trim
-				provider = { "i", 167795 },	-- Paint Vial: Copper Trim
+				qs = 167795,	-- Paint Vial: Copper Trim (QS!)
 			}),
 			q(55455, {	-- Paint Vial: Mechagon Gold
-				provider = { "i", 167796 },	-- Paint Vial: Mechagon Gold
+				qs = 167796,	-- Paint Vial: Mechagon Gold (QS!)
 			}),
 			q(55452, {	-- Paint Vial: Fel Mint Green
-				provider = { "i", 167792 },	-- Paint Vial: Fel Mint Green
+				qs = 167792,	-- Paint Vial: Fel Mint Green (QS!)
 			}),
 			q(55457, {	-- Paint Vial: Overload Orange
-				provider = { "i", 167793 },	-- Paint Vial: Overload Orange
+				qs = 167793,	-- Paint Vial: Overload Orange (QS!)
 			}),
 			q(55454, {	-- Paint Vial: Lemonade Steel
-				provider = { "i", 167794 },	-- Paint Vial: Lemonade Steel
+				qs = 167794,	-- Paint Vial: Lemonade Steel (QS!)
 			}),
 			q(55517, {	-- Paint Vial: Big-ol Bronze
-				provider = { "i", 168001 },	-- Paint Vial: Big-ol Bronze
+				qs = 168001,	-- Paint Vial: Big-ol Bronze (QS!)
 			}),
 			q(55451, {	-- Paint Vial: Fireball Red
-				provider = { "i", 167790 },	-- Paint Vial: Fireball Red
+				qs = 167790,	-- Paint Vial: Fireball Red (QS!)
 			}),
 		}),
 		-- Vinyls
 		n(QUESTS, {
 			q(56516, {	-- Vinyl: Mimiron's Brainstorm
-				provider = { "i", 169689 },	-- Vinyl: Mimiron's Brainstorm
+				qs = 169689,	-- Vinyl: Mimiron's Brainstorm (QS!)
 			}),
 			q(56517, {	-- Vinyl: Battle of Gnomeregan
-				provider = { "i", 169690 },	-- Vinyl: Battle of Gnomeregan
+				qs = 169690,	-- Vinyl: Battle of Gnomeregan (QS!)
 			}),
 			q(56515, {	-- Vinyl: Gnomeregan Forever
-				provider = { "i", 169688 },	-- Vinyl: Gnomeregan Forever
+				qs = 169688,	-- Vinyl: Gnomeregan Forever (QS!)
 			}),
 			q(56518, {	-- Vinyl: Depths of Ulduar
-				provider = { "i", 169691 },	-- Vinyl: Depths of Ulduar
+				qs = 169691,	-- Vinyl: Depths of Ulduar (QS!)
 			}),
 			q(56519, {	-- Vinyl: Triumph of Gnomeregan
-				provider = { "i", 169692 },	-- Vinyl: Triumph of Gnomeregan
+				qs = 169692,	-- Vinyl: Triumph of Gnomeregan (QS!)
 			}),
 		}),
 	},

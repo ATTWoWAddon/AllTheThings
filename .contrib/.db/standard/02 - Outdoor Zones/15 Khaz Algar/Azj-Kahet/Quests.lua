@@ -1634,7 +1634,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 		}),
 		header(HEADERS.Item, 224150, {	-- Siegbarg
 			q(83627, {	-- The Beginning of Something Beautiful
-				provider = { "i", 225952 },	-- 1x Vial of Tka'ktath's Blood
+				qs = 225952,	-- 1x Vial of Tka'ktath's Blood (QS!)
 			}),
 			q(83719, {	-- Those Are Chitin Words
 				sourceQuests = { 83627 },	-- The Beginning of Something Beautiful

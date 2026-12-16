@@ -436,7 +436,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				lvl = lvlsquish(57, 57, 20),
 			}),
 			q(5089, {	-- General Drakkisath's Command
-				provider = { "i", 12780 },	-- General Drakkisath's Command
+				qs = 12780,	-- General Drakkisath's Command (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 55,

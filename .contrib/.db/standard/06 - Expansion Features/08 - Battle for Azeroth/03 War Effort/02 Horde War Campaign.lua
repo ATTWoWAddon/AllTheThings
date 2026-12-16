@@ -1181,7 +1181,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(54022, {	-- Mekkatorque's Battle Plans
 							sourceQuests = { 54007 },	-- Insurance Policy
-							provider = { "i", 164987 },	-- Alliance Battle Plans
+							qs = 164987,	-- Alliance Battle Plans (QS!)
 							maps = { TIRAGARDE_SOUND },
 							races = HORDE_ONLY,
 							groups = {

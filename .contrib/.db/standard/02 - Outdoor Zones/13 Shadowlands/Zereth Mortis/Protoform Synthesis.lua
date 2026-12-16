@@ -140,7 +140,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				-- TODO: make waypoint plotting automatically check coords on provider objects / Parser report superfluous coords in Debug?
 				q(65327, {	-- Schematic Reassimilation: Ambystan Darter
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189418 },	-- Schematic: Ambystan Darter
+					qs = 189418,	-- Schematic: Ambystan Darter (QS!)
 					coord = { 78.1, 53.1, ZERETH_MORTIS },
 					groups = {
 						recipe(364527),	-- Ambystan Darter
@@ -148,7 +148,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65332, {	-- Schematic Reassimilation: Fierce Scarabid
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189434 },	-- Schematic: Fierce Scarabid
+					qs = 189434,	-- Schematic: Fierce Scarabid (QS!)
 					coord = { 61.2, 42.6, ZERETH_MORTIS },
 					groups = {
 						recipe(364665),	-- Fierce Scarabid
@@ -156,7 +156,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65357, {	-- Schematic Reassimilation: Leaping Leporid
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189444 },	-- Schematic: Leaping Leporid
+					qs = 189444,	-- Schematic: Leaping Leporid (QS!)
 					coord = { 58.3, 74.3, ZERETH_MORTIS },
 					groups = {
 						recipe(364703),	-- Leaping Leporid
@@ -164,7 +164,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65358, {	-- Schematic Reassimilation: Microlicid
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189445 },	-- Schematic: Microlicid
+					qs = 189445,	-- Schematic: Microlicid (QS!)
 					coord = { 28.1, 50.0, ZERETH_MORTIS },
 					groups = {
 						recipe(364697),	-- Microlicid
@@ -172,7 +172,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65333, {	-- Schematic Reassimilation: Multichicken
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189435 },	-- Schematic: Multichicken
+					qs = 189435,	-- Schematic: Multichicken (QS!)
 					coord = { 53.8, 72.5, ZERETH_MORTIS },
 					groups = {
 						recipe(364679),	-- Multichicken
@@ -180,7 +180,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65348, {	-- Schematic Reassimilation: Omnipotential Core
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189440 },	-- Schematic: Omnipotential Core
+					qs = 189440,	-- Schematic: Omnipotential Core (QS!)
 					coord = { 42.8, 40.6, 2029 },
 					groups = {
 						recipe(364689),	-- Omnipotential Core
@@ -188,7 +188,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65354, {	-- Schematic Reassimilation: Prototickles
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189442 },	-- Schematic: Prototickles
+					qs = 189442,	-- Schematic: Prototickles (QS!)
 					coord = { 52.3, 75.4, ZERETH_MORTIS },
 					groups = {
 						recipe(364691),	-- Prototickles
@@ -196,14 +196,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65351, {	-- Schematic Reassimilation: Resonant Echo
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189441 },	-- Schematic: Resonant Echo
+					qs = 189441,	-- Schematic: Resonant Echo (QS!)
 					groups = {
 						recipe(364690),	-- Resonant Echo
 					},
 				}),
 				q(65359, {	-- Schematic Reassimilation: Shelly
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189446 },	-- Schematic: Shelly
+					qs = 189446,	-- Schematic: Shelly (QS!)
 					coord = { 57.9, 78.0, ZERETH_MORTIS },
 					groups = {
 						recipe(364698),	-- Shelly
@@ -211,14 +211,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65336, {	-- Schematic Reassimilation: Stabilized Geomental
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189437 },	-- Schematic: Stabilized Geomental
+					qs = 189437,	-- Schematic: Stabilized Geomental (QS!)
 					groups = {
 						recipe(364688),	-- Stabilized Geomental
 					},
 				}),
 				q(65355, {	-- Schematic Reassimilation: Terror Jelly
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189443 },	-- Schematic: Terror Jelly
+					qs = 189443,	-- Schematic: Terror Jelly (QS!)
 					coord = { 67.2, 32.6, ZERETH_MORTIS },
 					groups = {
 						recipe(364695),	-- Terror Jelly
@@ -226,7 +226,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65361, {	-- Schematic Reassimilation: Tunneling Vombata
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189448 },	-- Schematic: Tunneling Vombata
+					qs = 189448,	-- Schematic: Tunneling Vombata (QS!)
 					coord = { 74.7, 50.5, 2028 },
 					groups = {
 						recipe(364700),	-- Tunneling Vombata
@@ -234,14 +234,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65334, {	-- Schematic Reassimilation: Violent Poultrid
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189436 },	-- Schematic: Violent Poultrid
+					qs = 189436,	-- Schematic: Violent Poultrid (QS!)
 					groups = {
 						recipe(364687),	-- Violent Poultrid
 					},
 				}),
 				q(65360, {	-- Schematic Reassimilation: Viperid Menace
 					sourceQuests = { 65419 },	-- Protoform Synthesis
-					provider = { "i", 189447 },	-- Schematic: Viperid Menace
+					qs = 189447,	-- Schematic: Viperid Menace (QS!)
 					coord = { 58.9, 77.0, ZERETH_MORTIS },
 					groups = {
 						recipe(364699),	-- Viperid Menace
@@ -250,7 +250,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				-- Mounts
 				q(65401, {	-- Schematic Reassimilation: Adorned Vombata
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189478 },	-- Schematic: Adorned Vombata
+					qs = 189478,	-- Schematic: Adorned Vombata (QS!)
 					coord = { 37.2, 78.2, ZERETH_MORTIS },
 					groups = {
 						recipe(365068),	-- Adorned Vombata
@@ -258,14 +258,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65385, {	-- Schematic Reassimilation: Bronze Helicid
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189462 },	-- Schematic: Bronze Helicid
+					qs = 189462,	-- Schematic: Bronze Helicid (QS!)
 					groups = {
 						recipe(365073),	-- Bronze Helicid
 					},
 				}),
 				q(65396, {	-- Schematic Reassimilation: Bronzewing Vespoid
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189473 },	-- Schematic: Bronzewing Vespoid
+					qs = 189473,	-- Schematic: Bronzewing Vespoid (QS!)
 					coord = { 48.8, 40.3, ZERETH_MORTIS },
 					groups = {
 						recipe(365047),	-- Bronzewing Vespoid
@@ -273,21 +273,21 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65397, {	-- Schematic Reassimilation: Buzz
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189474 },	-- Schematic: Buzz
+					qs = 189474,	-- Schematic: Buzz (QS!)
 					groups = {
 						recipe(365048),	-- Buzz
 					},
 				}),
 				q(65399, {	-- Schematic Reassimilation: Curious Crystalsniffer
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189476 },	-- Schematic: Curious Crystalsniffer
+					qs = 189476,	-- Schematic: Curious Crystalsniffer (QS!)
 					groups = {
 						recipe(365064),	-- Curious Crystalsniffer
 					},
 				}),
 				q(65400, {	-- Schematic Reassimilation: Darkened Vombata
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189477 },	-- Schematic: Darkened Vombata
+					qs = 189477,	-- Schematic: Darkened Vombata (QS!)
 					coord = { 64.2, 35.6, ZERETH_MORTIS },
 					groups = {
 						recipe(365065),	-- Darkened Vombata
@@ -295,7 +295,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65380, {	-- Schematic Reassimilation: Deathrunner
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189457 },	-- Schematic: Deathrunner
+					qs = 189457,	-- Schematic: Deathrunner (QS!)
 					coord = { 70.2, 28.6, ZERETH_MORTIS },
 					groups = {
 						recipe(365045),	-- Deathrunner
@@ -303,7 +303,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65381, {	-- Schematic Reassimilation: Desertwing Hunter
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189458 },	-- Schematic: Desertwing Hunter
+					qs = 189458,	-- Schematic: Desertwing Hunter (QS!)
 					coord = { 62.0, 43.5, ZERETH_MORTIS },
 					groups = {
 						recipe(365050),	-- Desertwing Hunter
@@ -311,7 +311,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65398, {	-- Schematic Reassimilation: Forged Spiteflyer
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189475 },	-- Schematic: Forged Spiteflyer
+					qs = 189475,	-- Schematic: Forged Spiteflyer (QS!)
 					coord = { 53.3, 25.7, ZERETH_MORTIS },
 					groups = {
 						recipe(365049),	-- Forged Spiteflyer
@@ -319,7 +319,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65388, {	-- Schematic Reassimilation: Genesis Crawler
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189465 },	-- Schematic: Genesis Crawler
+					qs = 189465,	-- Schematic: Genesis Crawler (QS!)
 					coord = { 31.5, 50.3, ZERETH_MORTIS },
 					groups = {
 						recipe(365055),	-- Genesis Crawler
@@ -327,14 +327,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65391, {	-- Schematic Reassimilation: Goldplate Bufonid
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189468 },	-- Schematic: Goldplate Bufonid
+					qs = 189468,	-- Schematic: Goldplate Bufonid (QS!)
 					groups = {
 						recipe(365058),	-- Goldplate Bufonid
 					},
 				}),
 				q(65680, {	-- Schematic Reassimilation: Heartbond Lupine
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 190585 },	-- Schematic: Heartbond Lupine
+					qs = 190585,	-- Schematic: Heartbond Lupine (QS!)
 					coord = { 52.8, 63.6, ZERETH_MORTIS },
 					groups = {
 						recipe(367704),	-- Heartbond Lupine
@@ -342,20 +342,20 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65390, {	-- Schematic Reassimilation: Ineffable Skitterer
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189467 },	-- Schematic: Ineffable Skitterer
+					qs = 189467,	-- Schematic: Ineffable Skitterer (QS!)
 					groups = {
 						recipe(365057),	-- Ineffable Skitterer
 					},
 				}),
 				q(65382, {	-- Schematic Reassimilation: Mawdapted Raptora
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189459 },	-- Schematic: Mawdapted Raptora
+					qs = 189459,	-- Schematic: Mawdapted Raptora (QS!)
 					groups = {
 						recipe(365051),	-- Mawdapted Raptora
 					},
 				}),
 				q(65375, {	-- Schematic Reassimilation: Pale Regal Cervid
-					provider = { "i", 189455 },	-- Schematic: Pale Regal Cervid
+					qs = 189455,	-- Schematic: Pale Regal Cervid (QS!)
 					timeline = { ADDED_11_0_2 },	-- Added few years later as a fix for not auto-receiving the recipe
 					-- #if BEFORE 11.0.7
 					-- Quest item is now buyable from the vendor after 11.0.7
@@ -370,7 +370,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65393, {	-- Schematic Reassimilation: Prototype Leaper
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189469 },	-- Schematic: Prototype Leaper
+					qs = 189469,	-- Schematic: Prototype Leaper (QS!)
 					coord = { 67.0, 69.4, ZERETH_MORTIS },
 					groups = {
 						recipe(365062),	-- Prototype Leaper
@@ -378,7 +378,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65383, {	-- Schematic Reassimilation: Raptora Swooper
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189460 },	-- Schematic: Raptora Swooper
+					qs = 189460,	-- Schematic: Raptora Swooper (QS!)
 					coord = { 67.4, 40.2, ZERETH_MORTIS },
 					groups = {
 						recipe(365052),	-- Raptora Swooper
@@ -386,14 +386,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65394, {	-- Schematic Reassimilation: Russet Bufonid
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189471 },	-- Schematic: Russet Bufonid
+					qs = 189471,	-- Schematic: Russet Bufonid (QS!)
 					groups = {
 						recipe(365063),	-- Russet Bufonid
 					},
 				}),
 				q(65387, {	-- Schematic Reassimilation: Scarlet Helicid
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189464 },	-- Schematic: Scarlet Helicid
+					qs = 189464,	-- Schematic: Scarlet Helicid (QS!)
 					coord = { 47.7, 9.6, ZERETH_MORTIS },
 					groups = {
 						recipe(365076),	-- Scarlet Helicid
@@ -401,14 +401,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65384	, {	-- Schematic Reassimilation: Serenade
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189461 },	-- Schematic: Serenade
+					qs = 189461,	-- Schematic: Serenade (QS!)
 					groups = {
 						recipe(365072),	-- Serenade
 					},
 				}),
 				q(65379, {	-- Schematic Reassimilation: Sundered Zerethsteed
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189456 },	-- Schematic: Sundered Zerethsteed
+					qs = 189456,	-- Schematic: Sundered Zerethsteed (QS!)
 					coord = { 60.6, 30.5, ZERETH_MORTIS },
 					groups = {
 						recipe(365042),	-- Sundered Zerethsteed
@@ -416,7 +416,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65389, {	-- Schematic Reassimilation: Tarachnid Creeper
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189466 },	-- Schematic: Tarachnid Creeper
+					qs = 189466,	-- Schematic: Tarachnid Creeper (QS!)
 					coord = { 62.9, 22.0, ZERETH_MORTIS },
 					groups = {
 						recipe(365056),	-- Tarachnid Creeper
@@ -424,7 +424,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65386	, {	-- Schematic Reassimilation: Unsuccessful Prototype Fleetpod
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189463 },	-- Schematic: Unsuccessful Prototype Fleetpod
+					qs = 189463,	-- Schematic: Unsuccessful Prototype Fleetpod (QS!)
 					-- coord = { , , ZERETH_MORTIS },
 					groups = {
 						recipe(365074),	-- Unsuccessful Prototype Fleetpod
@@ -432,7 +432,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65395, {	-- Schematic Reassimilation: Vespoid Flutterer
 					sourceQuests = { 65427 },	-- A New Architect
-					provider = { "i", 189472 },	-- Schematic: Vespoid Flutterer
+					qs = 189472,	-- Schematic: Vespoid Flutterer (QS!)
 					coord = { 50.3, 27.1, ZERETH_MORTIS },
 					groups = {
 						recipe(365046),	-- Vespoid Flutterer

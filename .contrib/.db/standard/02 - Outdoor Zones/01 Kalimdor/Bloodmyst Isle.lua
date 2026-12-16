@@ -106,7 +106,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9550, {	-- A Map to Where?
 					sourceQuest = 9549,	-- Artifacts of the Blacksilt
-					provider = { "i", 23837 },	-- Weathered Treasure Map
+					qs = 23837,	-- Weathered Treasure Map (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(13, 13, 1),
 				}),
@@ -402,7 +402,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9576, {	-- Cruelfin's Necklace
-					provider = { "i", 23870 },	-- Red Crystal Pendant
+					qs = 23870,	-- Red Crystal Pendant (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(9, 9, 1),
 				}),
@@ -978,7 +978,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(15, 15, 1),
 				}),
 				q(9594, {	-- Signs of the Legion
-					provider = { "i", 23900 },	-- Tzerak's Armor Plate
+					qs = 23900,	-- Tzerak's Armor Plate (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
@@ -1012,7 +1012,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					description = "The letter is mailed to you when you complete the |cFFFFD700Urgent Delivery|r quest. If you abandon it, you can get it at |cFFFFD700Odesyus' Landing|r in |cFFFFD700Azuremyst Isle|r.",
 					sourceQuest = 9671,	-- Urgent Delivery
 					altQuests = { 9751 },	-- The Bloodcurse Legacy [Abandoned Other Quest]
-					provider = { "i", 24132 },	-- A Letter from the Admiral
+					qs = 24132,	-- A Letter from the Admiral (QS!)
 					maps = { AZUREMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),

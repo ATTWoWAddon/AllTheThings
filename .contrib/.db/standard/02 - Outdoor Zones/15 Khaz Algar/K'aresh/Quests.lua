@@ -3465,7 +3465,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 				}),
 				q(91454, {	-- Phase-Lost Adventurer
 					sourceQuests = { 84967 },	-- The Shadowguard Shattered
-					provider = { "i", 246589 },	-- Half-Digested Journal (QS!)
+					qs = 246589,	-- Half-Digested Journal (QS!)
 					groups = {
 						objective(1, {	-- 0/1 Half-Digested Journal
 							provider = { "i", 246589 },	-- Half-Digested Journal
@@ -3974,7 +3974,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 				}),
 				q(90127, {	-- Eliminate Arcana-Monger So'zer
-					provider = { "i", 239314 },	-- Arcane Lure (QS!)
+					qs = 239314,	-- Arcane Lure (QS!)
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/1 Eliminate Arana-Monger So'zer
@@ -4061,7 +4061,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 				}),
 				q(90126, {	-- Eliminate Grubber
-					provider = { "i", 236967 },	-- Grubber Lure (QS!)
+					qs = 236967,	-- Grubber Lure (QS!)
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/1 Eliminate Grubber
@@ -4171,7 +4171,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 				}),
 				q(90123, {	-- Eliminate Hollowbane
-					provider = { "i", 236957 },	-- Hollowbane Portal Key (QS!)
+					qs = 236957,	-- Hollowbane Portal Key (QS!)
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/1 Eliminate Hollowbane
@@ -4259,7 +4259,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 				}),
 				q(90125, {	-- Eliminate Purple Peat
-					provider = { "i", 239276 },	-- Purple Peat Cell Key (QS!)
+					qs = 239276,	-- Purple Peat Cell Key (QS!)
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/1 Eliminate Purple Peat
@@ -4335,7 +4335,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 				}),
 				q(90124, {	-- Eliminate Shatterpulse
-					provider = { "i", 236353 },	-- Shatterpulse Cell Key (QS!)
+					qs = 236353,	-- Shatterpulse Cell Key (QS!)
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/1 Eliminate Shatterpulse
@@ -4416,7 +4416,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 					},
 				}),
 				q(90122, {	-- Eliminate Xy'vox the Twisted
-					provider = { "i", 236753 },	-- Xy'vox Refuge Dampener (QS!)
+					qs = 236753,	-- Xy'vox Refuge Dampener (QS!)
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/1 Eliminate Xy'vox the Twisted
@@ -4547,25 +4547,25 @@ maproot(KHAZ_ALGAR, KARESH, {
 		q(85722, {	-- Making a Deposit
 			description = "|cFFE50D12SUGGESTION:|r Do not turn in this quest unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
 			-- sourceQuests = { 84993 },	-- Devourer Attack: The Oasis
-			provider = { "i", 232467 },	-- Crystallized Anima (QS!)
+			qs = 232467,	-- Crystallized Anima (QS!)
 			isWeekly = true,
 		}),
 		q(89061, {	-- Making a Deposit
 			description = "|cFFE50D12SUGGESTION:|r Do not turn in this quest unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
 			-- sourceQuests = { 86447 },	-- Devourer Attack: Eco-dome: Primus
-			provider = { "i", 238663 },	-- Crystallized Anima (QS!)
+			qs = 238663,	-- Crystallized Anima (QS!)
 			isWeekly = true,
 		}),
 		q(89062, {	-- Making a Deposit
 			description = "|cFFE50D12SUGGESTION:|r Do not turn in this quest unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
 			-- sourceQuests = { 86464 },	-- Devourer Attack: The Atrium
-			provider = { "i", 238664 },	-- Crystallized Anima (QS!)
+			qs = 238664,	-- Crystallized Anima (QS!)
 			isWeekly = true,
 		}),
 		q(89063, {	-- Making a Deposit
 			description = "|cFFE50D12SUGGESTION:|r Do not turn in this quest unless you have 'Ecological Succession' world quest active. Contributes 20% towards World Quest completion.",
 			-- sourceQuests = { 86465 },	-- Devourer Attack: Tazavesh
-			provider = { "i", 238665 },	-- Crystallized Anima (QS!)
+			qs = 238665,	-- Crystallized Anima (QS!)
 			isWeekly = true,
 		}),
 	}),

@@ -917,7 +917,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 			}),
 			q(4882, {	-- Guarding Secrets (1/2)
 				sourceQuest = 4741,	-- Wild Guardians (2/3)
-				provider = { "i", 12558 },	-- Blue-feathered Necklace
+				qs = 12558,	-- Blue-feathered Necklace (QS!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { FELWOOD },
 				races = HORDE_ONLY,
@@ -1565,14 +1565,14 @@ maproot(KALIMDOR, WINTERSPRING, {
 			},
 			q(28471, {	-- The Final Piece
 				sourceQuest = 28469,	-- Winterfall Runners
-				provider = { "i", 12842 },	-- Crudely-Written Log
+				qs = 12842,	-- Crudely-Written Log (QS!)
 				coord = { 36.9, 55.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
 				cr = 10738,	-- High Chief Winterfall
 			}),
 			q(5123, {	-- The Final Piece
 				sourceQuest = 5087,	-- Winterfall Runners
-				provider = { "i", 12842 },	-- Crudely-Written Log
+				qs = 12842,	-- Crudely-Written Log (QS!)
 				coord = { 69.6, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
 				cr = 10738,	-- High Chief Winterfall
@@ -1893,7 +1893,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				},
 			}),
 			q(5083, {	-- Winterfall Firewater
-				provider = { "i", 12771 },	-- Empty Firewater Flask
+				qs = 12771,	-- Empty Firewater Flask (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 52,
 			}),

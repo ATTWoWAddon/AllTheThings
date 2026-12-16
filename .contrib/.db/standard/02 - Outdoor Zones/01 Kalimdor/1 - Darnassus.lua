@@ -469,7 +469,7 @@ maproot(KALIMDOR, DARNASSUS, {
 			}),
 			q(14085, {	-- Learn to Ride in Darnassus
 				description = "The pamphlet that starts this quest is sent to Night Elves in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46876 },	-- Riding Training Pamphlet
+				qs = 46876,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 				races = { NIGHTELF },
 				lockCriteria = { 1,

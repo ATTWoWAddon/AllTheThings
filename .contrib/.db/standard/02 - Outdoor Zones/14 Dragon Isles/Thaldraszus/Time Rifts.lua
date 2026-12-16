@@ -335,15 +335,15 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76453, {	-- A Stony Reception
-						provider = { "i", 206859 },	-- Chipped Stone Tabled (QI!)
+						qs = 206859,	-- Chipped Stone Tabled (QS!)
 						coord = { 45.7, 23.9, AZQROTH },
 					}),
 					q(76547, {	-- All That Glitters..
-						provider = { "i", 207003 },	-- Gilded Vase (QI!)
+						qs = 207003,	-- Gilded Vase (QS!)
 						coord = { 40.1, 39.7, AZMOURNE },
 					}),
 					q(76362, {	-- An Antlered Skull
-						provider = { "i", 206578 },	-- An Antlered Skull (QI!)
+						qs = 206578,	-- An Antlered Skull (QS!)
 						coord = { 75.1, 41.9, AZEWRATH },
 					}),
 					q(76521, {	-- Buzzing Boffins
@@ -369,7 +369,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76404, {	-- Cogs in a Machine
-						provider = { "i", 206602 },	-- Mechanical Cog (QI!)
+						qs = 206602,	-- Mechanical Cog (QS!)
 						coord = { 57.7, 64.2, 2199 },	-- Tyrhold Reservoir (Scenario Map)
 						groups = {
 							objective(1, {	-- 0/1 Complete a Time Rift
@@ -393,7 +393,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76546, {	-- Mantid Methodology
-						provider = { "i", 206998 },	-- Amber Sword (QI!)
+						qs = 206998,	-- Amber Sword (QS!)
 						coord = { 63.5, 65.4, 2199 },	-- Tyrhold Reservoir (Scenario Map)
 						groups = {
 							objective(1, {	-- 0/1 Complete a Time Rift
@@ -410,7 +410,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76449, {	-- The Endless Conflict
-						provider = { "i", 206749 },	-- Oil-Soaked Log Book (QI!)
+						qs = 206749,	-- Oil-Soaked Log Book (QS!)
 						coord = { 12.0, 30.9, THE_WARLANDS },
 					}),
 					q(76459, {	-- The Resistance
@@ -453,7 +453,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76351, {	-- Titanic Beasts
-						provider = { "i", 206564 },	-- Time-Displaced Titanic Disc (QI!)
+						qs = 206564,	-- Time-Displaced Titanic Disc (QS!)
 						coords = {
 							{ 55.0, 57.5, ULDEROTH },
 							{ 45.8, 72.1, 2199 },	-- Tyrhold Reservoir (Scenario Map)
@@ -473,7 +473,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76544, {	-- Wasteland Warriors
-						provider = { "i", 206984 },	-- Blood-Soaked Book (QI!)
+						qs = 206984,	-- Blood-Soaked Book (QS!)
 						coord = { 71.2, 70.2, 2199 },	-- Tyrhold Reservoir (Scenario Map)
 						groups = {
 							objective(1, {	-- 0/1 Time Rift Completed

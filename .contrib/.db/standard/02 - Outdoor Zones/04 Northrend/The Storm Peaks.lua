@@ -347,7 +347,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					petBattleLvl = 25,
 					groups = {
 						q(44767, {	-- A Celestial Invitation
-							provider = { "i", 142210 },	-- Celestial Invitation
+							qs = 142210,	-- Celestial Invitation (QS!)
 							timeline = { ADDED_7_1_0 },
 							groups = {
 								objective(1, {	-- 0/1 Defeat Algalon the Observer
@@ -405,7 +405,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13420, {	-- Everfrost
-					provider = { "i", 44725 },	-- Everfrost Chip
+					qs = 44725,	-- Everfrost Chip (QS!)
 					minReputation = { FACTION_THE_SONS_OF_HODIR, FRIENDLY },
 				}),
 				q(13421, {	-- Remember Everfrost!
@@ -642,7 +642,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						12957,	-- Slaves of the Stormforged
 						12964,	-- The Dark Ore
 					},
-					provider = { "i", 42203 },	-- Dark Armor Plate
+					qs = 42203,	-- Dark Armor Plate (QS!)
 					coord = { 25.0, 45.2, THE_STORM_PEAKS },
 					crs = { 29380 },	-- Stormforged War Golem
 					qi = 42204,	-- Dark Armor Sample (PQI!)
@@ -2044,7 +2044,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				q(12922, {	-- The Refiner's Fire
 					sourceQuest = 13064,	-- Sibling Rivalry (guessed by last quest completed prior)
-					provider = { "i", 41556 },	-- Slag Covered Metal
+					qs = 41556,	-- Slag Covered Metal (QS!)
 					groups = {
 						objective(1, {	-- 0/10 Furious Spark
 							provider = { "i", 41558 },	-- Furious Spark

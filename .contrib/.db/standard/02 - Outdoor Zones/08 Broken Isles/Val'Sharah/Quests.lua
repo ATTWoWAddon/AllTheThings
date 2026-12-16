@@ -647,7 +647,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				}),
 				-- KEK 2
 				q(38862, {	-- Thieving Thistleleaf
-					provider = { "i", 129966 },	-- Lunarwing Egg
+					qs = 129966,	-- Lunarwing Egg (QS!)
 					coord = { 53.7, 82.2, VALSHARAH },
 					crs = {
 						91472,	-- Thistleleaf Menace
@@ -724,7 +724,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					coord = { 59.4, 84.1, VALSHARAH },
 				}),
 				q(42786, {	-- Grotesque Remains
-					provider = { "i", 138441 },	-- Grotesque Remains
+					qs = 138441,	-- Grotesque Remains (QS!)
 					cr = 108327,	-- Undulating Boneslime
 					-- Not sure if you have to be on Where the Wildkin Are and/or Emerald Sisters to pick up this quest.
 				}),
@@ -838,12 +838,12 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				}),
 				-- Side
 				q(38656, {	-- Mark of the Demon
-					provider = { "i", 124131 },	-- Demonic Emblem
+					qs = 124131,	-- Demonic Emblem (QS!)
 					coord = { 56.7, 54.4, VALSHARAH },
 					cr = 92802,	-- Gravax the Desecrator
 				}),
 				q(38711, {	-- The Warden's Signet
-					provider = { "i", 127860 },	-- Warden's Signet
+					qs = 127860,	-- Warden's Signet (QS!)
 					coord = { 38.9, 65.1, VALSHARAH },
 					timeline = { REMOVED_11_2_5 },
 					cr = 94366,	-- Lelyn Swiftshadow

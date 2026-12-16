@@ -707,7 +707,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						84121,	-- Blowing a Path Through
 						84122,	-- Cut the Cameras
 					},
-					provider = { "i", 226854 },	-- Crumpled Paystub (QS!)
+					qs = 226854,	-- Crumpled Paystub (QS!)
 					groups = {
 						objective(1, {	-- 0/1 Read the note on the paystub
 							provider = { "i", 232464 },	-- Crumpled Paystub
@@ -2322,7 +2322,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 		}),
 		-- Gorillon
 		q(87406, {	-- Inoperative Gorillion / Inoperative Mega-Mecha Gorilla (post 11.2.0)
-			provider = { "i", 236961 },	-- Inoperative Gorillion / Inoperative Mega-Mecha Gorilla (post 11.2.0)
+			qs = 236961,	-- Inoperative Gorillion / Inoperative Mega-Mecha Gorilla (post 11.2.0) (QS!)
 			groups = {
 				i(232843),	-- Gorillion / Mega-Mecha Gorilla (post 11.2.0) (PET!)
 			},

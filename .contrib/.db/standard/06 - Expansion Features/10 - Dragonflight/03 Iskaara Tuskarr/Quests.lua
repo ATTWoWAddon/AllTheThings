@@ -97,7 +97,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 					q(72291, {	-- Story of a Memorable Victory
 						-- sourceQuests = { 70940 },	-- Tuskarr Champion's Tales
-						provider = { "i", 201470 },	-- Story of a Memorable Victory
+						qs = 201470,	-- Story of a Memorable Victory (QS!)
 						isWeekly = true,
 					}),
 					q(72875, {	-- Dragon Isles Supplies
@@ -395,7 +395,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 					q(72292, {	-- Story of a Spectacular Victory
 						-- sourceQuests = { 70978 },	-- Dragon Isles Champion's Tales (inaccurate)
-						provider = { "i", 201471 },	-- Story of a Spectacular Victory
+						qs = 201471,	-- Story of a Spectacular Victory (QS!)
 						isWeekly = true,
 					}),
 					q(72280, {	-- Dragon Isles Supplies

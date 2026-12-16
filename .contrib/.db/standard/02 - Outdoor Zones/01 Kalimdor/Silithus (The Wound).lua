@@ -90,7 +90,7 @@ maproot(KALIMDOR, {
 						-- Void Focus quests
 						q(57275, {	-- Something in Your Mind
 							description = "Can be made with any crafting profession.",
-							provider = { "i", 171320 },	-- Void Focus
+							qs = 171320,	-- Void Focus (QS!)
 						}),
 						q(57464, {	-- Maintaining Focus (A)
 							sourceQuest = 57275,	-- Something in Your Mind

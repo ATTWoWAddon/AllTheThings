@@ -116,7 +116,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(74775, {	-- Disciple of Fyrakk: Kretchenwrath
-					provider = { "i", 204071 },	-- Head of Kretchenwrath
+					qs = 204071,	-- Head of Kretchenwrath (QS!)
 					-- maps = { OHNAHRAN_PLAINS },
 					isWeekly = IGNORED_VALUE,	-- One-Time
 					_drop = { "g" },	-- Drop Crest
@@ -151,7 +151,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 57.7, 34.4, THE_AZURE_SPAN },
 				}),
 				q(75239, {	-- Disciple of Fyrakk: Shadeisethal
-					provider = { "i", 204683 },	-- Head of Shadeisethal
+					qs = 204683,	-- Head of Shadeisethal (QS!)
 					-- maps = { THE_AZURE_SPAN },
 					isWeekly = IGNORED_VALUE,	-- One-Time
 					_drop = { "g" },	-- Drop Crest

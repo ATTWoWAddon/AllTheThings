@@ -713,7 +713,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = HORDE_ONLY,
 			}),
 			q(13868, {	-- Corrupting Influence?
-				provider = { "i", 46128 },	-- Troll Charm
+				qs = 46128,	-- Troll Charm (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = {
@@ -916,29 +916,27 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 			}),
 			q(26443, {	-- Diabolical Plans [Alliance]
-				providers = {
-					{ "i", 23777 },	-- Diabolical Plans
-				},
+				qs = 23777,	-- Diabolical Plans (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				qi = 23780,	-- Diabolical Plans (PQI!)
 			}),
 			q(9520, {	-- Diabolical Plans [Alliance]
-				provider = { "i", 23777 },	-- Diabolical Plans
+				qs = 23777,	-- Diabolical Plans (QS!)
 				qi = 23780,	-- Diabolical Plans (PQI!)
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 27,
 			}),
 			q(26447, {	-- Diabolical Plans [Horde]
-				provider = { "i", 23797 },	-- Diabolical Plans
+				qs = 23797,	-- Diabolical Plans (QS!)
 				qi = 23798,	-- Diabolical Plans (PQI!)
 				coord = { 81.5, 69.1, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 			}),
 			q(9535, {	-- Diabolical Plans [Horde]
-				provider = { "i", 23797 },	-- Diabolical Plans
+				qs = 23797,	-- Diabolical Plans (QS!)
 				qi = 23798,	-- Diabolical Plans (PQI!)
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2396,7 +2394,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				-- #if BEFORE CATA
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
 				-- #endif
-				provider = { "i", 16304 },	-- Shadumbra's Head
+				qs = 16304,	-- Shadumbra's Head (QS!)
 				coords = {
 					-- #if AFTER CATA
 					{ 61.4, 50.2, ASHENVALE },
@@ -2412,7 +2410,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				-- #if BEFORE CATA
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
 				-- #endif
-				provider = { "i", 16305 },	-- Sharptalon's Claw
+				qs = 16305,	-- Sharptalon's Claw (QS!)
 				coords = {
 					-- #if AFTER CATA
 					{ 73.2, 73.6, ASHENVALE },
@@ -2595,7 +2593,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(1918, {	-- The Befouled Element
 				sourceQuest = 25,	-- Stonetalon Standstill / Simmer Down Now [CATA]
-				provider = { "i", 16408 },	-- Befouled Water Globe
+				qs = 16408,	-- Befouled Water Globe (QS!)
 				coord = { 50.8, 71.6, ASHENVALE },
 				races = HORDE_ONLY,
 				cr = 12759,	-- Tideress
@@ -3186,7 +3184,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				-- #if BEFORE CATA
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
 				-- #endif
-				provider = { "i", 16303 },	-- Ursangous's Paw
+				qs = 16303,	-- Ursangous's Paw (QS!)
 				coords = {
 					-- #if AFTER CATA
 					{ 40.4, 66.4, ASHENVALE },

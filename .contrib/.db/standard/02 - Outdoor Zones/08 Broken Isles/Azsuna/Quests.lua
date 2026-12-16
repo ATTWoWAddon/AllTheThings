@@ -66,7 +66,7 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			coord = { 50.0, 48.4, AZSUNA },
 		}),
 		q(38407, {	-- Bottled Up
-			provider = { "i", 122699 },	-- Okuna's Message (QS!)
+			qs = 122699,	-- Okuna's Message (QS!)
 			coord = { 49.9, 40.5, AZSUNA },
 		}),
 		q(38203, {	-- Challiane Vineyards
@@ -882,7 +882,7 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			coord = { 48.0, 26.9, AZSUNA },
 		}),
 		q(43942, {	-- Timeworn Artifact
-			provider = { "i", 140249 },	-- Timeworn Artifact
+			qs = 140249,	-- Timeworn Artifact (QS!)
 			lvl = 98,
 		}),
 		q(37497, {	-- Trailing the Tidestone

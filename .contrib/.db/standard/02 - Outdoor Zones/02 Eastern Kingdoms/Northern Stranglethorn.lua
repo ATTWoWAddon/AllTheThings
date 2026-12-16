@@ -1181,7 +1181,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26407, {	-- Mosh'Ogg Handiwork
 				description = "Typically drops during |cFFFFD700The Defense of Grom'gol: Ogre Oppression|r.",
-				provider = { "i", 58491 },	-- Disfigured Mosh'Ogg Hand
+				qs = 58491,	-- Disfigured Mosh'Ogg Hand (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = {

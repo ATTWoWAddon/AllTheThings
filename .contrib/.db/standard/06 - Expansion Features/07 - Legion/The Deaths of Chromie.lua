@@ -118,11 +118,11 @@ root(ROOTS.ExpansionFeatures,
 				n(124764, {	-- Azure Dragonshrine
 					n(QUESTS, {
 						q(47645, {	-- Voidcallers' Scroll
-							provider = { "i", 150941 },	-- Voidcallers' Scroll (QS!)
+							qs = 150941,	-- Voidcallers' Scroll (QS!)
 						}),
 						q(47557, {	-- Smoldering Chronoshard
 							sourceQuest = 47645,	-- Voidcallers' Scroll
-							provider = { "i", 150943 },	-- Smoldering Chronoshard (QS!)
+							qs = 150943,	-- Smoldering Chronoshard (QS!)
 							coord = { 56.6, 66.1, 897 },	-- Dragonblight
 						}),
 					}),
@@ -146,7 +146,7 @@ root(ROOTS.ExpansionFeatures,
 						}),
 						q(47559, {	-- Gleaming Chronoshard
 							sourceQuest = 47643,	-- The Ancients' Wisdom
-							provider = { "i", 150945 },	-- Gleaming Chronoshard (QS!)
+							qs = 150945,	-- Gleaming Chronoshard (QS!)
 							coord = { 63.9, 72.6, 897 },	-- Dragonblight
 						}),
 					}),
@@ -171,11 +171,11 @@ root(ROOTS.ExpansionFeatures,
 				n(124762, {	-- Obsidian Dragonshrine
 					n(QUESTS, {
 						q(47644, {	-- Demonic Corestone
-							provider = { "i", 150938 },	-- Demonic Corestone (QS!)
+							qs = 150938,	-- Demonic Corestone (QS!)
 						}),
 						q(47558, {	-- Fel-Touched Chronoshard
 							sourceQuest = 47644,	-- Demonic Corestone
-							provider = { "i", 150944 },	-- Fel-Touched Chronoshard (QS!)
+							qs = 150944,	-- Fel-Touched Chronoshard (QS!)
 							coord = { 37.9, 31.1, 897 },	-- Dragonblight
 						}),
 					}),
@@ -191,11 +191,11 @@ root(ROOTS.ExpansionFeatures,
 				n(124763, {	-- Ruby Dragonshrine
 					n(QUESTS, {
 						q(47642, {	-- Soul Crystal
-							provider = { "i", 150940 },	-- Soul Crystal (QS!)
+							qs = 150940,	-- Soul Crystal (QS!)
 						}),
 						q(47560, {	-- Frozen Chronoshard
 							sourceQuest = 47642,	-- Soul Crystal
-							provider = { "i", 150946 },	-- Frozen Chronoshard (QS!)
+							qs = 150946,	-- Frozen Chronoshard (QS!)
 							coord = { 47.6, 48.8, 897 },	-- Dragonblight
 						}),
 					}),

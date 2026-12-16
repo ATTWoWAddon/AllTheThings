@@ -61,7 +61,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(9764, {	-- Orders from Lady Vashj
-					provider = { "i", 24367 },	-- Orders from Lady Vashj
+					qs = 24367,	-- Orders from Lady Vashj (QS!)
 					timeline = { REMOVED_4_3_0 },
 					maps = { ZANGARMARSH },
 					lvl = lvlsquish(67, 67, 20),

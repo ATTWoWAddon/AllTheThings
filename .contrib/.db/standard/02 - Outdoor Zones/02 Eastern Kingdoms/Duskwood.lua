@@ -204,7 +204,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			q(337, {	-- An Old History Book
-				provider = { "i", 2794 },	-- An Old History Book
+				qs = 2794,	-- An Old History Book (QS!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { STORMWIND_CITY },
 				races = ALLIANCE_ONLY,

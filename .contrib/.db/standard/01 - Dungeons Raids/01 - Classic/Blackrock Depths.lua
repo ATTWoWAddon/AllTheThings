@@ -74,7 +74,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(QUESTS, {
 				q(7604, {	-- A Binding Contract
-					provider = { "i", 18628 },	-- Thorium Brotherhood Contract
+					qs = 18628,	-- Thorium Brotherhood Contract (QS!)
 					lvl = lvlsquish(60, 60, 20),
 					groups = {
 						i(18592),	-- Plans: Sulfuron Hammer (RECIPE!)
@@ -88,7 +88,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					description = "After completing the Abandoned Hope quest, kill trash until this item drops for you. If your group has not yet killed the Dark Keeper, they have a fairly high chance to drop this item as well.",
 					-- #endif
 					sourceQuest = 4242,	-- Abandoned Hope
-					provider = { "i", 11446 },	-- A Crumpled Up Note
+					qs = 11446,	-- A Crumpled Up Note (QS!)
 					timeline = { REMOVED_3_0_2 },
 					races = ALLIANCE_ONLY,
 					lvl = 50,

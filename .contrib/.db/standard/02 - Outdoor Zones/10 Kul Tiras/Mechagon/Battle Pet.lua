@@ -8,42 +8,42 @@ maproot(KUL_TIRAS, MECHAGON, {
 		petbattle(filter(BATTLE_PETS, {
 			n(QUESTS, {
 				q(56442, {	-- Broken Unit 6
-					provider = { "i", 169621 },	-- Broken Unit 6
+					qs = 169621,	-- Broken Unit 6 (QS!)
 					coord = { 39.5, 40.2, MECHAGON },
 					crs = { 154928 },	-- Unit 6
 				}),
 				q(56440, {	-- Can of Critter Spray
-					provider = { "i", 169619 },	-- Can of Critter Spray
+					qs = 169619,	-- Can of Critter Spray (QS!)
 					coord = { 65.4, 57.6, MECHAGON },
 					crs = { 154926 },	-- CK-9 Micro-Oppression Unit
 				}),
 				q(56441, {	-- Cluckbox
-					provider = { "i", 169620 },	-- Cluckbox
+					qs = 169620,	-- Cluckbox (QS!)
 					coord = { 51.1, 45.4, MECHAGON },
 					crs = { 154927 },	-- Unit 35
 				}),
 				q(56438, {	-- Flashing Siren
-					provider = { "i", 169617 },	-- Flashing Siren
+					qs = 169617,	-- Flashing Siren (QS!)
 					coord = { 60.6, 56.9, MECHAGON },
 					crs = { 154924 },	-- Goldenbot XD
 				}),
 				q(56439, {	-- Mechanical Egg Sac
-					provider = { "i", 169618 },	-- Mechanical Egg Sac
+					qs = 169618,	-- Mechanical Egg Sac (QS!)
 					coord = { 59.2, 50.9, MECHAGON },
 					crs = { 154925 },	-- Creakclank
 				}),
 				q(56443, {	-- Mechanical Eye
-					provider = { "i", 169622 },	-- Mechanical Eye
+					qs = 169622,	-- Mechanical Eye (QS!)
 					coord = { 72.1, 72.9, MECHAGON },
 					crs = { 154929 },	-- Unit 17
 				}),
 				q(56437, {	-- Rusty Tube
-					provider = { "i", 169616 },	-- Rusty Tube
+					qs = 169616,	-- Rusty Tube (QS!)
 					coord = { 60.7, 46.5, MECHAGON },
 					crs = { 154923 },	-- Sputtertube
 				}),
 				q(56436, {	-- Small Skull
-					provider = { "i", 169615 },	-- Small Skull
+					qs = 169615,	-- Small Skull (QS!)
 					coord = { 64.7, 64.6, MECHAGON },
 					crs = { 154922 },	-- Gnomefeaster
 				}),

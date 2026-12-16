@@ -180,7 +180,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				}),
 			})),
 			q(50393, {	-- A Child of Pa'ku
-				provider = { "i", 157782 },	-- Pterrordax Egg
+				qs = 157782,	-- Pterrordax Egg (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(48399, {	-- A Dark (Iron) Tide
@@ -1468,7 +1468,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 			}),
 			q(53476, {	-- The Great Sea Scrolls
 				description = "You receive the item that starts this quest from looting any treasure chest.",
-				provider = { "i", 163856 },	-- Ancient Pilgrimage Scrollcasing
+				qs = 163856,	-- Ancient Pilgrimage Scrollcasing (QS!)
 				maps = {
 					NAZMIR,
 					VOLDUN,
@@ -2086,7 +2086,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 			}),
 			q(54756, {	-- Garbage for the Garbage God
-				provider = { "i", 166507 },	-- Jani's First Offering
+				qs = 166507,	-- Jani's First Offering (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(54757, {	-- The Loa of Scavengers

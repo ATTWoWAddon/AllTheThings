@@ -3566,7 +3566,7 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 			}),
 			q(27551, {	-- The Baroness' Missive
 				sourceQuest = 27525,	-- Guardians of Stratholme
-				provider = { "i", 61378 },	-- The Baroness' Missive
+				qs = 61378,	-- The Baroness' Missive (QS!)
 				qi = 61377,	-- The Baroness' Missive (PQI!)
 				coord = { 29.4, 19.6, EASTERN_PLAGUELANDS },
 				timeline = { ADDED_4_0_3 },

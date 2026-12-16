@@ -1425,7 +1425,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 					TWW_ACCOUNT_CAMPAIGN_QUEST,
 				},
 				sourceQuestNumRequired = 1,
-				provider = { "i", 228228 },	-- Strange Lump of Wax
+				qs = 228228,	-- Strange Lump of Wax (QS!)
 				coord = { 47.7, 35.3, THE_RINGING_DEEPS },
 				groups = {
 					objective(3, {	-- 0/1 Strange Lump of Wax
@@ -1862,7 +1862,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			}),
 			q(79327, {	-- The Glittering Shard
 				sourceQuests = { 79944 },	-- Raging Rifts
-				provider = { "i", 212595 },	-- Glittering Shard
+				qs = 212595,	-- Glittering Shard (QS!)
 				coord = { 57.0, 16.0, THE_RINGING_DEEPS },
 			}),
 		}),
@@ -2337,7 +2337,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 		}),
 		q(79206, {	-- Broken Memories
 			sourceQuests = { 78634 },	-- Leave No Stone Behind
-			provider = { "i", 212178 },	-- Faded Memory Gem
+			qs = 212178,	-- Faded Memory Gem (QS!)
 		}),
 		q(78900, {	-- On Cold, Dark Wings
 			sourceQuests = {

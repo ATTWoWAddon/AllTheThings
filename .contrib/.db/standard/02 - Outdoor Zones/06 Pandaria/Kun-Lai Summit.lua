@@ -1678,7 +1678,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			q(31809, {	-- Remnants of Anger
-				provider = { "i", 89317 },	-- Claw of Anger
+				qs = 89317,	-- Claw of Anger (QS!)
 				maps = { TOWNLONG_STEPPES },
 				groups = {
 					i(90912),	-- Angerforged Stompers
@@ -2034,7 +2034,7 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 				},
 			}),
 			q(30582, {	-- The Late Mrs. Muskpaw
-				provider = { "i", 80241 },	-- Muskpaw's Keepsake
+				qs = 80241,	-- Muskpaw's Keepsake (QS!)
 				coord = { 70.3, 71.9, KUN_LAI_SUMMIT },
 				cr = 59335,	-- Burilgi Despoiler
 			}),

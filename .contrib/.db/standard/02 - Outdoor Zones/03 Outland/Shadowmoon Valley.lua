@@ -1893,7 +1893,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(67, 67, 25),
 				}),
 				q(10793, {	-- The Journal of Val'zareq: Portends of War
-					provider = { "i", 31345 },	-- The Journal of Val'zareq
+					qs = 31345,	-- The Journal of Val'zareq (QS!)
 					coord = { 51.6, 61.0, SHADOWMOON_VALLEY },
 					lvl = lvlsquish(68, 68, 25),
 				}),

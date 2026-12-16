@@ -366,7 +366,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26296, {	-- Evidence Collection
 				sourceQuest = 26292,	-- To Moonbrook
-				provider = { "i", 58117 },	-- Red Bandana (QS!)
+				qs = 58117,	-- Red Bandana (QS!)
 				coord = { 42.6, 69.4, WESTFALL },	-- center of area where Moonbrook Thugs spawn
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -474,7 +474,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26252, {	-- Heart of the Watcher
 				sourceQuest = 26236,	-- Shakedown at the Saldean's
-				provider = { "i", 57935 },	-- Harvest Watcher Heart
+				qs = 57935,	-- Harvest Watcher Heart (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				cr = 114,	-- Harvest Watcher

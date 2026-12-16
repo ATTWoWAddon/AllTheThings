@@ -1142,7 +1142,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 			}),
 			q(3181, {	-- The Horn of the Beast
-				provider = { "i", 10000 },	-- Margol's Horn
+				qs = 10000,	-- Margol's Horn (QS!)
 				qi = 10005,	-- Margol's Gigantic Horn (PQI!)
 				coord = { 73.0, 77.2, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },

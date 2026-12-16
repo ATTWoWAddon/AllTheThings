@@ -1087,7 +1087,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(9, 9, 1),
 				}),
 				q(9175, {	-- The Lady's Necklace
-					provider = { "i", 22597 },	-- The Lady's Necklace
+					qs = 22597,	-- The Lady's Necklace (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 				}),

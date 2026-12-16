@@ -247,7 +247,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 	}),
 	expansion(EXPANSION.MOP, {
 		q(30597, {	-- Strange Spherical Stone
-			provider = { "i", 80240 },	-- Strange Spherical Stone
+			qs = 80240,	-- Strange Spherical Stone (QS!)
 			timeline = { ADDED_5_0_4, REMOVED_5_2_0 },
 			maps = { PANDARIA },
 			cost = {{ "i", 72238, 3 }},	-- 3x Golden Lotus
@@ -409,7 +409,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				39339,	-- A Fragile Crucible
 				39340,	-- Lining the Crucible
 			},
-			provider = { "i", 127877 },	-- Bendy Glass Tubes
+			qs = 127877,	-- Bendy Glass Tubes (QS!)
 			coord = { 40.0, 50.0, 678 },	-- Vault of the Wardens
 			maps = { 710, 711, 712, },	-- Vault of the Wardens
 		}),

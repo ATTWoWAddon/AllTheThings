@@ -1662,7 +1662,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 			}),
 			q(77788, {	-- Ashphodel Research Notes
 				sourceQuests = { 78041 },	-- Sky Mother's Ire / or Aviana's Assessment
-				provider = { "i", 208775 },	-- Ashphodel Research Notes
+				qs = 208775,	-- Ashphodel Research Notes (QS!)
 				-- coord = { 65.9, 37.8, EMERALD_DREAM },
 				groups = {
 					objective(1, {	-- 0/1 Sample of Cinder Pollen

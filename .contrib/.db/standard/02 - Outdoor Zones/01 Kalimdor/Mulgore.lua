@@ -958,7 +958,7 @@ maproot(KALIMDOR, MULGORE, {
 			}),
 			q(14087, {	-- Learn to Ride in Mulgore
 				description = "The pamphlet that starts this quest is sent to Tauren in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46884 },	-- Riding Training Pamphlet
+				qs = 46884,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { TAUREN },
 				lockCriteria = { 1,

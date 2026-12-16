@@ -68,7 +68,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(QUESTS, {
 			q(13372, {	-- The Key to the Focusing Iris (Quest)
-				provider = { "i", 44569 },	-- Key to the Focusing Iris (Item)
+				qs = 44569,	-- Key to the Focusing Iris (Item) (QS!)
 				lvl = lvlsquish(78, 78, 30),
 				-- #if ANYCLASSIC
 				OnUpdate = WOTLK_CLASSIC_TENMAN_KEY_ONUPDATE,
@@ -886,7 +886,7 @@ local NAXX_25MAN_LOOT = d(NAXX_25MAN_DIFFICULTY_ID, {
 	groups = {
 		n(QUESTS, {
 			q(13375, {	-- The Heroic Key to the Focusing Iris (Quest)
-				provider = { "i", 44577 },	-- Heroic Key to the Focusing Iris (Item)
+				qs = 44577,	-- Heroic Key to the Focusing Iris (Item) (QS!)
 				lvl = lvlsquish(78, 78, 30),
 				groups = {
 					i(44581, {	-- Heroic Key to the Focusing Iris
@@ -1854,7 +1854,7 @@ inst(754, {	-- Naxxramas
 									76265,	-- The Dread Citadel - Naxxramas [Exalted]
 								},
 								sourceQuestNumRequired = 1,
-								provider = { "i", 206449 },	-- Omarion's Second Handbook
+								qs = 206449,	-- Omarion's Second Handbook (QS!)
 							}),
 						},
 					}),

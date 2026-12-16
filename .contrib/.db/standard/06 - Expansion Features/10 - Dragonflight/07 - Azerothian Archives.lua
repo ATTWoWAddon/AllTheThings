@@ -402,13 +402,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					groups = { currency(2819) },	-- Archivist Knowledge
 				}),
 				q(77760, {	-- Curious Find: Dragonhorn Flute
-					provider = { "i", 208733 },	-- Dragonhorn Flute (QI!)
+					qs = 208733,	-- Dragonhorn Flute (QS!)
 				}),
 				q(77766, {	-- Curious Find: Hole-Punched Bakar Tooth
-					provider = { "i", 208737 },	-- Hole-Punched Bakar Tooth (QI!)
+					qs = 208737,	-- Hole-Punched Bakar Tooth (QS!)
 				}),
 				q(77763, {	-- Curious Find: Waterlogged Ledger
-					provider = { "i", 208734 },	-- Waterlogged Ledger (QI!)
+					qs = 208734,	-- Waterlogged Ledger (QS!)
 				}),
 			}),
 			n(RARES, {

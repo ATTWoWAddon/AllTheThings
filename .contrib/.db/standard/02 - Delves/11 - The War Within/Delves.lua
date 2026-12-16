@@ -1847,7 +1847,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 	}),
 	n(QUESTS, {
 		q(84370, {	-- The Key to Success
-			provider = { "i", 227794 },	-- Archaic Cipher Key
+			qs = 227794,	-- Archaic Cipher Key (QS!)
 			isWeekly = true,
 		}),
 		-- Season 1 (probably gonna need to sort out stuff out side of it)
@@ -1927,12 +1927,12 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		}),
 		-- Season 2
 		q(86461, {	-- Ancient Curiosity: Combat
-			provider = { "i", 234330 },	-- Ancient Curio
+			qs = 234330,	-- Ancient Curio (QS!)
 			timeline = { ADDED_11_1_0_SEASONSTART },
 			maps = ALL_REGULAR_DELVES_TWW,	-- s2 delves or all delves?
 		}),
 		q(86462, {	-- Ancient Curiosity: Utility
-			provider = { "i", 234329 },	-- Ancient Curio
+			qs = 234329,	-- Ancient Curio (QS!)
 			timeline = { ADDED_11_1_0_SEASONSTART },
 			maps = ALL_REGULAR_DELVES_TWW,	-- s2 delves or all delves?
 		}),
@@ -2107,12 +2107,12 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		}),
 		-- Season 3
 		q(90776, {	-- Ancient Curiosity: Combat
-			provider = { "i", 242849 },	-- Ancient Curio
+			qs = 242849,	-- Ancient Curio (QS!)
 			timeline = { ADDED_11_2_0 },
 			maps = ALL_REGULAR_DELVES_TWW,
 		}),
 		q(90778, {	-- Ancient Curiosity: Utility
-			provider = { "i", 242850 },	-- Ancient Curio
+			qs = 242850,	-- Ancient Curio (QS!)
 			timeline = { ADDED_11_2_0 },
 			maps = ALL_REGULAR_DELVES_TWW,
 		}),

@@ -405,7 +405,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 					q(70766, {	-- The Fractured Flame
 						sourceQuests = { 70507 },	-- The Insight of Tyr
-						provider = { "i", 199790 },	-- Makko's Journal Cover
+						qs = 199790,	-- Makko's Journal Cover (QS!)
 						coord = { 44.0, 66.0, OHNAHRAN_PLAINS },
 						groups = {
 							i(203598),	-- Makko's Journal Cover (QI!)

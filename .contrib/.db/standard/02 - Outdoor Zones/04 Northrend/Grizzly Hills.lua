@@ -512,7 +512,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 39665,	-- Bundle of Hides (PQI!)
 				}),
 				q(12105, {	-- Descent into Darkness
-					provider = { "i", 36940 },	-- Mikhail's Journal
+					qs = 36940,	-- Mikhail's Journal (QS!)
 					races = ALLIANCE_ONLY,
 					cr = 27546,	-- Silverbrook Hunter
 					groups = {
@@ -959,7 +959,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 				})),
 				q(12423, {	-- Mikhail's Journal
-					provider = { "i", 37830 },	-- Mikhail's Journal
+					qs = 37830,	-- Mikhail's Journal (QS!)
 					races = HORDE_ONLY,
 					crs = { 27546 },	-- Silverbrook Hunter
 				}),

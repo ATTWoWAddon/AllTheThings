@@ -2540,7 +2540,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(36408, {	-- A Power Lost
-				provider = { "i", 115507 },	-- Drained Crystal Fragment
+				qs = 115507,	-- Drained Crystal Fragment (QS!)
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 			}),
@@ -3864,7 +3864,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(36589, {	-- Heavy Arms
-				provider = { "i", 116438 },	-- Burned-Out Hand Cannon
+				qs = 116438,	-- Burned-Out Hand Cannon (QS!)
 				requireSkill = ENGINEERING,
 				races = HORDE_ONLY,
 			}),
@@ -4353,7 +4353,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				DisablePartySync = true,
 			}),
 			q(36314, {	-- The Intricate Pendant
-				provider = { "i", 115287 },	-- Intricate Crimson Pendant
+				qs = 115287,	-- Intricate Crimson Pendant (QS!)
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 			}),
@@ -4661,7 +4661,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isBreadcrumb = true,
 			}),
 			q(38193, {	-- Missive: Assault on the Broken Precipice
-				provider = { "i", 122423 },	-- Scouting Missive: Broken Precipice
+				qs = 122423,	-- Scouting Missive: Broken Precipice (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
@@ -4671,42 +4671,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(38196, {	-- Missive: Assault on Darktide Roost
-				provider = { "i", 122417 },	-- Scouting Missive: Darktide Roost
+				qs = 122417,	-- Scouting Missive: Darktide Roost (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38192, {	-- Missive: Assault on the Everbloom Wilds
-				provider = { "i", 122404 },	-- Scouting Missive: Everbloom Wilds
+				qs = 122404,	-- Scouting Missive: Everbloom Wilds (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38191, {	-- Missive: Assault on the Iron Siegeworks
-				provider = { "i", 122406 },	-- Scouting Missive: Iron Siegeworks
+				qs = 122406,	-- Scouting Missive: Iron Siegeworks (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38198, {	-- Missive: Assault on Lost Veil Anzu
-				provider = { "i", 122414 },	-- Scouting Missive: Lost Veil Anzu
+				qs = 122414,	-- Scouting Missive: Lost Veil Anzu (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38190, {	-- Missive: Assault on Magnarok
-				provider = { "i", 122399 },	-- Scouting Missive: Magnarok
+				qs = 122399,	-- Scouting Missive: Magnarok (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38195, {	-- Missive: Assault on Mok'gol Watchpost
-				provider = { "i", 122422 },	-- Scouting Missive: Mok'gol Watchpost
+				qs = 122422,	-- Scouting Missive: Mok'gol Watchpost (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38199, {	-- Missive: Assault on Pillars of Fate
-				provider = { "i", 122409 },	-- Scouting Missive: Pillars of Fate
+				qs = 122409,	-- Scouting Missive: Pillars of Fate (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38201, {	-- Missive: Assault on Shattrath Harbor
-				provider = { "i", 122410 },	-- Scouting Missive: Shattrath Harbor
+				qs = 122410,	-- Scouting Missive: Shattrath Harbor (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
@@ -4716,12 +4716,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(38200, {	-- Missive: Assault on Skettis
-				provider = { "i", 122407 },	-- Scouting Missive: Skettis
+				qs = 122407,	-- Scouting Missive: Skettis (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38197, {	-- Missive: Assault on Socrethar's Rise
-				provider = { "i", 122415 },	-- Scouting Missive: Socrethar's Rise
+				qs = 122415,	-- Scouting Missive: Socrethar's Rise (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
@@ -4731,12 +4731,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(38189, {	-- Missive: Assault on Stonefury Cliffs
-				provider = { "i", 122401 },	-- Scouting Missive: Stonefury Cliffs
+				qs = 122401,	-- Scouting Missive: Stonefury Cliffs (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(40944, {	-- Missive: Assault on the Heart of Shattrath
-				provider = { "i", 133883 },	-- Scouting Missive: The Heart of Shattrath
+				qs = 133883,	-- Scouting Missive: The Heart of Shattrath (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
@@ -4746,12 +4746,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(40942, {	-- Missive: Assault on the Pit
-				provider = { "i", 133878 },	-- Scouting Missive: The Pit
+				qs = 133878,	-- Scouting Missive: The Pit (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 			}),
 			q(38180, {	-- Missive: Assault on the Broken Precipice
-				provider = { "i", 122424 },	-- Scouting Missive: Broken Precipice
+				qs = 122424,	-- Scouting Missive: Broken Precipice (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
@@ -4761,67 +4761,67 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(38182, {	-- Missive: Assault on Darktide Roost
-				provider = { "i", 122418 },	-- Scouting Missive: Darktide Roost
+				qs = 122418,	-- Scouting Missive: Darktide Roost (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38179, {	-- Missive: Assault on the Everbloom Wilds
-				provider = { "i", 122400 },	-- Scouting Missive: Everbloom Wilds
+				qs = 122400,	-- Scouting Missive: Everbloom Wilds (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38178, {	-- Missive: Assault on the Iron Siegeworks
-				provider = { "i", 122402 },	-- Scouting Missive: Iron Siegeworks
+				qs = 122402,	-- Scouting Missive: Iron Siegeworks (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38184, {	-- Missive: Assault on Lost Veil Anzu
-				provider = { "i", 122413 },	-- Scouting Missive: Lost Veil Anzu
+				qs = 122413,	-- Scouting Missive: Lost Veil Anzu (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38177, {	-- Missive: Assault on Magnarok
-				provider = { "i", 122403 },	-- Scouting Missive: Magnarok
+				qs = 122403,	-- Scouting Missive: Magnarok (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38181, {	-- Missive: Assault on Mok'gol Watchpost
-				provider = { "i", 122421 },	-- Scouting Missive: Mok'gol Watchpost
+				qs = 122421,	-- Scouting Missive: Mok'gol Watchpost (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38185, {	-- Missive: Assault on Pillars of Fate
-				provider = { "i", 122411 },	-- Scouting Missive: Pillars of Fate
+				qs = 122411,	-- Scouting Missive: Pillars of Fate (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38187, {	-- Missive: Assault on Shattrath Harbor
-				provider = { "i", 122412 },	-- Scouting Missive: Shattrath Harbor
+				qs = 122412,	-- Scouting Missive: Shattrath Harbor (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38186, {	-- Missive: Assault on Skettis
-				provider = { "i", 122408 },	-- Scouting Missive: Skettis
+				qs = 122408,	-- Scouting Missive: Skettis (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38183, {	-- Missive: Assault on Socrethar's Rise
-				provider = { "i", 122416 },	-- Scouting Missive: Socrethar's Rise
+				qs = 122416,	-- Scouting Missive: Socrethar's Rise (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(38176, {	-- Missive: Assault on Stonefury Cliffs
-				provider = { "i", 122405 },	-- Scouting Missive: Stonefury Cliffs
+				qs = 122405,	-- Scouting Missive: Stonefury Cliffs (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(40943, {	-- Missive: Assault on the Heart of Shattrath
-				provider = { "i", 133884 },	-- Scouting Missive: The Heart of Shattrath
+				qs = 133884,	-- Scouting Missive: The Heart of Shattrath (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),
 			q(40941, {	-- Missive: Assault on the Pit
-				provider = { "i", 133876 },	-- Scouting Missive: The Pit
+				qs = 133876,	-- Scouting Missive: The Pit (QS!)
 				races = HORDE_ONLY,
 				repeatable = true,
 			}),

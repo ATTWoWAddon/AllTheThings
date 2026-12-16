@@ -1532,7 +1532,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 		})),
 		q(11972, {	-- Shards of Ahune
 			altQuests = { 11976 },	-- Ice Shards (Never Implemented?)
-			provider = { "i", 35723 },	-- Shards of Ahune
+			qs = 35723,	-- Shards of Ahune (QS!)
 			timeline = { ADDED_2_4_0 },
 			-- #if BEFORE WOD
 			lvl =	-- Documentation suggests the level requirement was removed with WOD.

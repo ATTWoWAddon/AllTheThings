@@ -2242,7 +2242,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(11186, {	-- Signs of Treachery?
-				provider = { "i", 33115 },	-- Sealed Letter
+				qs = 33115,	-- Sealed Letter (QS!)
 				coord = { 47.0, 46.8, DUSTWALLOW_MARSH },
 				timeline = { ADDED_2_3_0, REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2434,7 +2434,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				races = HORDE_ONLY,
 			}),
 			q(11185, {	-- The Apothecary's Letter
-				provider = { "i", 33114 },	-- Sealed Letter
+				qs = 33114,	-- Sealed Letter (QS!)
 				timeline = { ADDED_2_3_0, REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				cr = 23881,	-- Apothecary Cylla

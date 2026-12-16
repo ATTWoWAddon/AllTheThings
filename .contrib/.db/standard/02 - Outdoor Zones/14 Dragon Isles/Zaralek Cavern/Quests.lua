@@ -1457,7 +1457,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 			------ Miscellaneous ------
 			q(75232, {	-- Fallen Effects
 				-- sourceQuests = {  },
-				provider = { "i", 204642 },	-- Sheridon Hastle's Effects
+				qs = 204642,	-- Sheridon Hastle's Effects (QS!)
 				coord = { 42.9, 60.3, ZARALEK_CAVERN },
 			}),
 			q(75233, {	-- Flesh to Bone

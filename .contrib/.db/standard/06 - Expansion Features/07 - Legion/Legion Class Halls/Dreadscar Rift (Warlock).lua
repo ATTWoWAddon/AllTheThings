@@ -33,7 +33,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44083, {	-- The Grimoire of the First Necrolyte
 								description = "Only available from Rare Elite (DANGER) World Quests.",
-								provider = { "i", 140764 },	-- Grimoire of the First Necrolyte
+								qs = 140764,	-- Grimoire of the First Necrolyte (QS!)
 								groups = { i(140762) },	-- Skull of the Executed (QI!)
 							}),
 							n(112862, {	-- Sataiel

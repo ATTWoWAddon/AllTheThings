@@ -72,7 +72,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					description = "Appears when reaching Renown 7.",
 				}),
 				q(66595, {	-- Dormant Discovery
-					provider = { "i", 198538 },	-- Magically Bound Message
+					qs = 198538,	-- Magically Bound Message (QS!)
 				}),
 				q(66597, {	-- This Old Stone
 					sourceQuests = { 66595 },	-- Dormant Discovery

@@ -452,7 +452,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					}),
 				})),
 				q(8791, {	-- The Fall of Ossirian
-					provider = { "i", 21220 },	-- Head of Ossirian the Unscarred
+					qs = 21220,	-- Head of Ossirian the Unscarred (QS!)
 					maps = { SILITHUS },
 					lvl = 60,
 					groups = {

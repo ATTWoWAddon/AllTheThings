@@ -1439,7 +1439,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					isBreadcrumb = true,
 				}),
 				q(9861, {	-- The Howling Wind
-					provider = { "i", 24504 },	-- Howling Wind
+					qs = 24504,	-- Howling Wind (QS!)
 					crs = {
 						17158,	-- Dust Howler
 						17159,	-- Storm Rager

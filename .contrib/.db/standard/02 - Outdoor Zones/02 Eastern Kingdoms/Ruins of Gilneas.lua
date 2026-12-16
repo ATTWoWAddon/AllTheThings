@@ -95,7 +95,7 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 			q(27322, {	-- Korok's Second Head
 				description = "If Forward Commander Onslaught is dead, you can turn this quest in to |cFFFFD700Deathguard Podrig|r at |cFFFFD700The Sepulcher|r.",
 				sourceQuest = 27290,	-- To Forsaken Forward Command
-				provider = { "i", 60956 },	-- Korok's Second Head
+				qs = 60956,	-- Korok's Second Head (QS!)
 				races = HORDE_ONLY,
 				crs = { 45301, 46657 },	-- Korok the Colossus
 				groups = {

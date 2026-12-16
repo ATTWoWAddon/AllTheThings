@@ -226,7 +226,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					q(6981, {	-- The Glowing Shard
-						provider = { "i", 10441 },	-- Glowing Shard
+						qs = 10441,	-- Glowing Shard (QS!)
 						qg = 3442,	-- Sputtervalve <Tinkers' Union>
 						coord = { 63.0, 37.2, THE_BARRENS },
 						timeline = { REMOVED_4_0_3 },

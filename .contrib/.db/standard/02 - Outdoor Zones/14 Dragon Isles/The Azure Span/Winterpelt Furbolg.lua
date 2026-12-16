@@ -26,7 +26,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 		n(QUESTS, {
 			-- Intro quests
 			q(72546, {	-- Academic Assistance
-				provider = { "i", 204254 },	-- Sonova's Request
+				qs = 204254,	-- Sonova's Request (QS!)
 				minReputation = { FACTION_WINTERPELT_FURBOLG, UNFRIENDLY+2050 },
 				isBreadcrumb = true,
 			}),
@@ -208,7 +208,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 					72552,	-- Gathering Together
 					72553,	-- More Effort, More Reward
 				},
-				provider = { "i", 203651 },	-- Saza's Blade
+				qs = 203651,	-- Saza's Blade (QS!)
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				-- minReputation = { TODO, TODO },	-- Language Furbolg 50
 			}),

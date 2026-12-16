@@ -241,7 +241,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 			}),
 			q(34067, {	-- A Collection of Coils
 				altQuests = { 34264 },	-- A Collection of Coils
-				provider = { "i", 109121 },	-- Coil of Sturdy Rope (QS!)
+				qs = 109121,	-- Coil of Sturdy Rope (QS!)
 				coord = { 85.2, 66.6, FROSTFIRE_RIDGE },
 				races = HORDE_ONLY,
 				cr = 77106,	-- Thunderlord Wrangler
@@ -1468,7 +1468,7 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 			}),
 			q(36205, {	-- The Fractured Hammer
 				description = "Item that starts the Quest can be looted from almost any creature in Frostfire Ridge; however, Dorogg has a guaranteed drop chance.",
-				provider = { "i", 114965 },	-- Fractured Forge Hammer (QS!)
+				qs = 114965,	-- Fractured Forge Hammer (QS!)
 				requireSkill = BLACKSMITHING,
 				races = HORDE_ONLY,
 				cr = 74254,	-- Dorogg the Ruthless

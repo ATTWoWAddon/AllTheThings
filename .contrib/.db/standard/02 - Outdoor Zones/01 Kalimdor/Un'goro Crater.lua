@@ -1927,12 +1927,12 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				-- #endif
 			})),
 			q(45044, {	-- Weapon No More
-				provider = { "i", 142377 },	-- Badly Broken Dark Spear
+				qs = 142377,	-- Badly Broken Dark Spear (QS!)
 				timeline = { ADDED_7_2_0 },
 				requireSkill = BLACKSMITHING,
 			}),
 			q(3884, {	-- Williden's Journal
-				provider = { "i", 11116 },	-- A Mangled Journal
+				qs = 11116,	-- A Mangled Journal (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 48,
 			}),

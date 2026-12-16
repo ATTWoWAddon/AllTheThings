@@ -597,7 +597,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 			}),
 			q(62237, {	-- Mysterious Soul Mirror
 				sourceQuests = { 57904 },	-- Our Eternal Charge
-				provider = { "i", 183054 },	-- Mysterious Soul Mirror
+				qs = 183054,	-- Mysterious Soul Mirror (QS!)
 			}),
 			q(65147, {	-- No Ordinary Steward
 				sourceQuests = { 62795 },	-- A Conduit for Good
@@ -953,7 +953,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 			q(58832, {	-- Trinkle Trinkle Little Twerp
 				description = "Drops from Sicklethorns while doing quest 'Who Are You Fooling?'",
 				sourceQuests = { 58775 },	-- Meet the Queen
-				provider = { "i", 175982 },	-- Sicklethorn To-Do List
+				qs = 175982,	-- Sicklethorn To-Do List (QS!)
 				coord = { 40.4, 54.7, ARDENWEALD },
 				crs = {
 					161878,	-- Sicklethorn Slicer

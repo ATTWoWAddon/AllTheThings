@@ -667,12 +667,12 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			q(25475, {	-- Find OOX-22/FE!
-				provider = { "i", 8705 },	-- OOX-22/FE Distress Beacon
+				qs = 8705,	-- OOX-22/FE Distress Beacon (QS!)
 				timeline = { ADDED_4_0_3 },
 				crs = { 39896 },	-- Feral Scar Yeti
 			}),
 			q(2766, {	-- Find OOX-22/FE!
-				provider = { "i", 8705 },	-- OOX-22/FE Distress Beacon
+				qs = 8705,	-- OOX-22/FE Distress Beacon (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 40,
 			}),
@@ -1282,14 +1282,14 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(25454, {	-- Perfect Yeti Hide
 				sourceQuest = 25452,	-- The Mark of Quality
-				provider = { "i", 55167 },	-- Perfect Yeti Hide
+				qs = 55167,	-- Perfect Yeti Hide (QS!)
 				coord = { 55.6, 56.2, FERALAS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = { 39896 },	-- Feral Scar Yeti
 			}),
 			q(7738, {	-- Perfect Yeti Hide
-				provider = { "i", 18972 },	-- Perfect Yeti Hide
+				qs = 18972,	-- Perfect Yeti Hide (QS!)
 				coord = { 55.6, 56.2, FERALAS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1303,14 +1303,14 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(25451, {	-- Pristine Yeti Hide
 				sourceQuest = 25449,	-- The Mark of Quality
-				provider = { "i", 55166 },	-- Pristine Yeti Hide
+				qs = 55166,	-- Pristine Yeti Hide (QS!)
 				coord = { 55.4, 56.4, FERALAS },	-- General area where the Quest Starter can be looted
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = { 39896 },	-- Feral Scar Yeti
 			}),
 			q(7735, {	-- Pristine Yeti Hide
-				provider = { "i", 18969 },	-- Pristine Yeti Hide
+				qs = 18969,	-- Pristine Yeti Hide (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				repeatable = true,
@@ -1735,7 +1735,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4281, {	-- Thalanaar Delivery
 				sourceQuest = 4135,	-- The Writhing Deep
-				provider = { "i", 11463 },	-- Undelivered Parcel
+				qs = 11463,	-- Undelivered Parcel (QS!)
 				coord = { 73.3, 56.3, FERALAS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

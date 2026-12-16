@@ -427,57 +427,57 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				}, {
 					-- Sniffen Sage --
 					q(75772, {	-- Flask Manager
-						provider = { "i", 205912 },	-- Leather-Wrapped Flask
+						qs = 205912,	-- Leather-Wrapped Flask (QS!)
 						coord = { 58.5, 56.4, ZARALEK_CAVERN },
 					}),
 					q(75770, {	-- A Glass of Bubbly
-						provider = { "i", 205910 },	-- Bubbling Elixir
+						qs = 205910,	-- Bubbling Elixir (QS!)
 						coord = { 56.7, 52.9, ZARALEK_CAVERN },
 					}),
 					q(75769, {	-- Drawing a Blank
-						provider = { "i", 205909 },	-- Stretched Canvas
+						qs = 205909,	-- Stretched Canvas (QS!)
 						coord = { 58.5, 51.5, ZARALEK_CAVERN },
 					}),
 					q(75771, {	-- Incense Replay
-						provider = { "i", 205911 },	-- Mysterious Incense
+						qs = 205911,	-- Mysterious Incense (QS!)
 						coord = { 56.0, 57.5, ZARALEK_CAVERN },
 					}),
 					q(75767, {	-- Good Time Boy
-						provider = { "i", 205907 },	-- Soaked Totem
+						qs = 205907,	-- Soaked Totem (QS!)
 						coord = { 56.0, 50.9, ZARALEK_CAVERN },
 					}),
 					q(75773, {	-- Little Blank Book
-						provider = { "i", 205913 },	-- Blank Notebook
+						qs = 205913,	-- Blank Notebook (QS!)
 						coord = { 60.1, 57.4, ZARALEK_CAVERN },
 					}),
 					q(75765, {	-- Liquid Art
-						provider = { "i", 205366 },	-- Dripping Clay Pot
+						qs = 205366,	-- Dripping Clay Pot (QS!)
 						coord = { 55.0, 48.9, ZARALEK_CAVERN },
 					}),
 					q(75768, {	-- Lucky Ducky
-						provider = { "i", 205906 },	-- Feathered Friend
+						qs = 205906,	-- Feathered Friend (QS!)
 						coord = { 58.7, 50.0, ZARALEK_CAVERN },
 					}),
 					q(75766, {	-- Ruby in the Rough
-						provider = { "i", 205900 },	-- Shimmering Draconic Gem
+						qs = 205900,	-- Shimmering Draconic Gem (QS!)
 						-- coord = { x, y, ZARALEK_CAVERN },
 					}),
 
 					-- Treasurewhiskers --
 					q(75998, {	-- Crispety Crunchety
-						provider = { "i", 205901 },	-- Crunchy Beetle
+						qs = 205901,	-- Crunchy Beetle (QS!)
 						coord = { 57.3, 49.3, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
 					}),
 					q(76004, {	-- Deep Cuts
-						provider = { "i", 205902 },	-- Deepflayer Claw
+						qs = 205902,	-- Deepflayer Claw (QS!)
 						coord = { 57.6, 56.4, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,
 					}),
 					q(75936, {	-- Slimy Yet Satisfying
-						provider = { "i", 205795 },	-- Wriggling Worm
+						qs = 205795,	-- Wriggling Worm (QS!)
 						coord = { 56.9, 52.1, ZARALEK_CAVERN },
 						maxReputation = { FACTION_LOAMM_NIFFEN, 20 },
 						isWeekly = true,

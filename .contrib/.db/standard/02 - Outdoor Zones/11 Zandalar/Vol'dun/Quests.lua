@@ -208,7 +208,7 @@ maproot(ZANDALAR, VOLDUN, {
 			}),
 			q(48329, {	-- Beaten But Not Broken
 				sourceQuests = { 50746 },	-- Crater Conquered
-				provider = { "i", 158909 },	-- Beastbreaker Cage Key
+				qs = 158909,	-- Beastbreaker Cage Key (QS!)
 				coord = { 49.1, 38.3, VOLDUN },
 				races = HORDE_ONLY,
 			}),

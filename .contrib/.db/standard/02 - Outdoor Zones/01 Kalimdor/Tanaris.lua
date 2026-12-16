@@ -1662,7 +1662,7 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			q(351, {	-- Find OOX-17/TN!
 				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
-				provider = { "i", 8623 },	-- OOX-17/TN Distress Beacon
+				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
 				lvl = lvlsquish(43, 43, 15),
 			}),
 			q(25565, {	-- Fragments of Language (A)
@@ -2476,7 +2476,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(2876, {	-- Ship Schedules
-				provider = { "i", 9250 },	-- Ship Schedule
+				qs = 9250,	-- Ship Schedule (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 40,
 			}),

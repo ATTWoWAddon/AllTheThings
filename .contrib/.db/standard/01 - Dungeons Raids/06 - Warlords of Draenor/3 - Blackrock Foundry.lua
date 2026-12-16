@@ -733,7 +733,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37553, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120277 },	-- Essence of the Iron Conqueror
+						qs = 120277,	-- Essence of the Iron Conqueror (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -756,7 +756,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37540, {	-- Essence of the Iron Conqueror
-						provider = { "i", 119310 },	-- ITEM
+						qs = 119310,	-- ITEM (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -779,7 +779,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37555, {	-- Essence of the Iron Protector
-						provider = { "i", 120279 },	-- Essence of the Iron Protector
+						qs = 120279,	-- Essence of the Iron Protector (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -802,7 +802,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37543, {	-- Essence of the Iron Protector
-						provider = { "i", 119323 },	-- Essence of the Iron Protector
+						qs = 119323,	-- Essence of the Iron Protector (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -825,7 +825,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37554, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120278 },	-- Essence of the Iron Vanquisher
+						qs = 120278,	-- Essence of the Iron Vanquisher (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -848,7 +848,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37541, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 119316 },	-- Essence of the Iron Vanquisher
+						qs = 119316,	-- Essence of the Iron Vanquisher (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -920,7 +920,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37557, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120280 },	-- Essence of the Iron Conqueror
+						qs = 120280,	-- Essence of the Iron Conqueror (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -943,7 +943,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37551, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120206 },	-- Essence of the Iron Conqueror
+						qs = 120206,	-- Essence of the Iron Conqueror (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -966,7 +966,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37559, {	-- Essence of the Iron Protector
-						provider = { "i", 120281 },	-- Essence of the Iron Protector
+						qs = 120281,	-- Essence of the Iron Protector (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -989,7 +989,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37547, {	-- Essence of the Iron Protector
-						provider = { "i", 120207 },	-- Essence of the Iron Protector
+						qs = 120207,	-- Essence of the Iron Protector (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1012,7 +1012,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37558, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120282 },	-- Essence of the Iron Vanquisher
+						qs = 120282,	-- Essence of the Iron Vanquisher (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1035,7 +1035,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37549, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120208 },	-- Essence of the Iron Vanquisher
+						qs = 120208,	-- Essence of the Iron Vanquisher (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1111,7 +1111,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37560, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120283 },	-- Essence of the Iron Conqueror
+						qs = 120283,	-- Essence of the Iron Conqueror (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1134,7 +1134,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37552, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120209 },	-- Essence of the Iron Conqueror
+						qs = 120209,	-- Essence of the Iron Conqueror (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1157,7 +1157,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37562, {	-- Essence of the Iron Protector
-						provider = { "i", 120284 },	-- Essence of the Iron Protector
+						qs = 120284,	-- Essence of the Iron Protector (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1180,7 +1180,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37548, {	-- Essence of the Iron Protector
-						provider = { "i", 120210 },	-- Essence of the Iron Protector
+						qs = 120210,	-- Essence of the Iron Protector (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1203,7 +1203,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37561, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120285 },	-- Essence of the Iron Vanquisher
+						qs = 120285,	-- Essence of the Iron Vanquisher (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1226,7 +1226,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37550, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120211 },	-- Essence of the Iron Vanquisher
+						qs = 120211,	-- Essence of the Iron Vanquisher (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types

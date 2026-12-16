@@ -149,7 +149,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				}),
 				q(13204, {	-- Funky Fungi
-					provider = { "i", 43512 },	-- Ooze-Covered Fungus
+					qs = 43512,	-- Ooze-Covered Fungus (QS!)
 					timeline = { REMOVED_4_3_0 },
 					lvl = lvlsquish(73, 73, 15),
 					groups = {

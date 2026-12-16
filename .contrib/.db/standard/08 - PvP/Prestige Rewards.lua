@@ -21,7 +21,7 @@ root(ROOTS.PVP, pvp(n(PRESTIGE, {
 				}),
 				q(42978, {	-- A Royal Audience [Alliance]
 					description = "You get this quest when you reach Prestige Rank 2.",
-					provider = { "i", 138992 },	-- Grand Marshal's Medal of Valor
+					qs = 138992,	-- Grand Marshal's Medal of Valor (QS!)
 					timeline = { REMOVED_8_0_1 },
 					maps = { STORMWIND_CITY },
 					races = ALLIANCE_ONLY,
@@ -43,7 +43,7 @@ root(ROOTS.PVP, pvp(n(PRESTIGE, {
 				}),
 				q(42985, {	-- A Royal Audience [Horde]
 					description = "You get this quest when you reach Prestige Rank 2.",
-					provider = { "i", 138996 },	-- High Warlord's Medal of Valor
+					qs = 138996,	-- High Warlord's Medal of Valor (QS!)
 					timeline = { REMOVED_8_0_1 },
 					maps = { UNDERCITY },
 					races = HORDE_ONLY,

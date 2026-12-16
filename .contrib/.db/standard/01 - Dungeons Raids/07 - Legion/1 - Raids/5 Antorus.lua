@@ -415,7 +415,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			n(QUESTS, {
 				q(48954, {	-- Blood of a Titan
-					provider = { "i", 152900 },	-- Blood of the Unmaker
+					qs = 152900,	-- Blood of the Unmaker (QS!)
 					timeline = { ADDED_7_3_0, REMOVED_8_0_1, ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END },
 					groups = { i(152901) },	-- Violet Spellwing (MOUNT!)
 				}),

@@ -296,7 +296,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32166, {	-- Beastmaster's Hunt: The Crab
-						provider = { "i", 91856 },	-- Sturdy Crab Crate
+						qs = 91856,	-- Sturdy Crab Crate (QS!)
 						coord = { 94.4, 29.3, KRASARANG_WILDS },	-- location of NPC from which to purchase
 						isDaily = true,
 						groups = {
@@ -311,7 +311,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32164, {	-- Beastmaster's Hunt: The Crane
-						provider = { "i", 91854 },	-- Sturdy Crane Snare
+						qs = 91854,	-- Sturdy Crane Snare (QS!)
 						coord = { 94.4, 29.3, KRASARANG_WILDS },	-- location of NPC from which to purchase
 						isDaily = true,
 						groups = {
@@ -331,7 +331,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32165, {	-- Beastmaster's Hunt: The Tiger
-						provider = { "i", 91855 },	-- Sturdy Tiger Trap
+						qs = 91855,	-- Sturdy Tiger Trap (QS!)
 						coord = { 94.4, 29.3, KRASARANG_WILDS },	-- location of NPC from which to purchase
 						isDaily = true,
 						groups = {
@@ -1222,7 +1222,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32163, {	-- Beastmaster's Hunt: The Crab
-						provider = { "i", 91822 },	-- Sturdy Crab Crate
+						qs = 91822,	-- Sturdy Crab Crate (QS!)
 						coord = { 9.68, 50.9, KRASARANG_WILDS },
 						isDaily = true,
 						groups = {
@@ -1237,7 +1237,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32161, {	-- Beastmaster's Hunt: The Crane
-						provider = { "i", 91819 },	-- Sturdy Crane Snare
+						qs = 91819,	-- Sturdy Crane Snare (QS!)
 						coord = { 9.67, 50.9, KRASARANG_WILDS },
 						isDaily = true,
 						groups = {
@@ -1257,7 +1257,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32162, {	-- Beastmaster's Hunt: The Tiger
-						provider = { "i", 91821 },	-- Sturdy Tiger Trap
+						qs = 91821,	-- Sturdy Tiger Trap (QS!)
 						coord = { 9.70, 51.0, KRASARANG_WILDS },
 						isDaily = true,
 						groups = {

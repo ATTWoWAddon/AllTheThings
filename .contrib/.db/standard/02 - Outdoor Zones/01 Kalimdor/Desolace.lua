@@ -367,7 +367,7 @@ maproot(KALIMDOR, DESOLACE, {
 			}),
 			q(14330, {	-- Behind Closed Doors
 				sourceQuest = 14328,	-- Three Princes
-				provider = { "i", 38567 },	-- Maraudine Prisoner Manifest
+				qs = 38567,	-- Maraudine Prisoner Manifest (QS!)
 				timeline = { ADDED_4_0_3 },
 				crs = { 4656 },	-- Maraudine Mauler
 			}),
@@ -812,7 +812,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14362, {	-- Ears are Burning (A)
-				provider = { "i", 49203 },	-- Burning Blade Ear (Alliance)
+				qs = 49203,	-- Burning Blade Ear (Alliance) (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = {
@@ -836,7 +836,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14232, {	-- Ears are Burning (H)
-				provider = { "i", 49010 },	-- Burning Blade Ear (Horde)
+				qs = 49010,	-- Burning Blade Ear (Horde) (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = {
@@ -1163,7 +1163,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14376, {	-- Jugkar's Undoing (A)
-				provider = { "i", 49220 },	-- Infernal Power Core
+				qs = 49220,	-- Infernal Power Core (QS!)
 				coord = { 51.2, 75.4, DESOLACE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1176,7 +1176,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14344, {	-- Jugkar's Undoing (H)
-				provider = { "i", 49200 },	-- Infernal Power Core
+				qs = 49200,	-- Infernal Power Core (QS!)
 				coord = { 51.2, 75.4, DESOLACE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2012,7 +2012,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(1480, {	-- The Corrupter (1/5)
-				provider = { "i", 20310 },	-- Flayed Demon Skin
+				qs = 20310,	-- Flayed Demon Skin (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = {

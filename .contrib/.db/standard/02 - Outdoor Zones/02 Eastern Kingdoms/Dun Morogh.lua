@@ -2934,7 +2934,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(14084, {	-- Learn to Ride in Dun Morogh
 				description = "The pamphlet that starts this quest is sent to Gnomes in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46878 },	-- Riding Training Pamphlet (QS!)
+				qs = 46878,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 				races = { GNOME },
 				lockCriteria = { 1,
@@ -2948,7 +2948,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(14083, {	-- Learn to Ride in Dun Morogh
 				description = "The pamphlet that starts this quest is sent to Dwarves in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46877 },	-- Riding Training Pamphlet (QS!)
+				qs = 46877,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 				races = { DWARF },
 				lockCriteria = { 1,

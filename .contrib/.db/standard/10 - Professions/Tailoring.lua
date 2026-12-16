@@ -159,7 +159,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 		n(QUESTS, {
 			q(36236, {	-- The Cryptic Tome of Tailoring
 				description = "This item can drop from any Draenor mob.",
-				provider = { "i", 114972 },	-- Cryptic Tome of Tailoring
+				qs = 114972,	-- Cryptic Tome of Tailoring (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
 					FROSTFIRE_RIDGE,
@@ -174,7 +174,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			}),
 			q(36301, {	-- Trega's Tailoring Kit
 				description = "This item can drop from any Draenor mob.",
-				provider = { "i", 114973 },	-- Frostwolf Tailoring Kit
+				qs = 114973,	-- Frostwolf Tailoring Kit (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
 					FROSTFIRE_RIDGE,

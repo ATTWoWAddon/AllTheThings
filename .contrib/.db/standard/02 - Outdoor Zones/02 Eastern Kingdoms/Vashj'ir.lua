@@ -386,7 +386,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(26019, {	-- Enormous Eel Egg (A)
 						sourceQuest = 26015,	-- Phosphora Hunting
-						provider = { "i", 56571 },	-- Enormous Eel Egg
+						qs = 56571,	-- Enormous Eel Egg (QS!)
 						races = ALLIANCE_ONLY,
 						crs = {
 							41925,	-- Coldlight Hunters
@@ -611,7 +611,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					q(26144, {	-- Prisoners (A)
 						description = "Only drops when the |cFFFFD700Ascend No More!|r quest has been accepted or completed.",
 						sourceQuest = 26140,	-- Communing with the Ancient
-						provider = { "i", 57102 },	-- Twilight Cage Key
+						qs = 57102,	-- Twilight Cage Key (QS!)
 						races = ALLIANCE_ONLY,
 						crs = { 41652 },	-- Twilight Champion
 						groups = {
@@ -626,7 +626,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					q(26149, {	-- Prisoners (H)
 						description = "Only drops when the |cFFFFD700Ascend No More!|r quest has been accepted or completed.",
 						sourceQuest = 26140,	-- Communing with the Ancient
-						provider = { "i", 57118 },	-- Twilight Cage Key
+						qs = 57118,	-- Twilight Cage Key (QS!)
 						races = HORDE_ONLY,
 						crs = { 41652 },	-- Twilight Champion
 						groups = {
@@ -1041,7 +1041,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(27687, {	-- An Opened Can of Whoop Gnash
 						sourceQuest = 25598,	-- Ain't Too Proud to Beg
-						provider = { "i", 62138 },	-- Gnash's Head
+						qs = 62138,	-- Gnash's Head (QS!)
 						coords = {	-- pats up and down
 							{ 51.6, 42.4, VASHJIR_KELPTHAR_FOREST },
 							{ 54.0, 49.0, VASHJIR_KELPTHAR_FOREST },
@@ -1065,7 +1065,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25503, {	-- Blackfin's Booty
-						provider = { "i", 54639 },	-- Waterlogged Journal
+						qs = 54639,	-- Waterlogged Journal (QS!)
 						coord = { 51.1, 52.0, VASHJIR_KELPTHAR_FOREST },
 						cr = 41183,	-- Gilblingle
 						groups = {
@@ -1357,7 +1357,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25467, {	-- Kliklak's Craw
-						provider = { "i", 54345 },	-- Crumpled Treasure Map
+						qs = 54345,	-- Crumpled Treasure Map (QS!)
 						crs = { 40276 },	-- Sabreclaw Skitterer
 						groups = {
 							objective(1, {	-- 0/1 Corroded Key
@@ -1589,7 +1589,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25377, {	-- The Horde's Hoard
-						provider = { "i", 53053 },	-- Tattered Treasure Map
+						qs = 53053,	-- Tattered Treasure Map (QS!)
 						crs = { 39918 },	-- Clacksnap Pincer
 						groups = {
 							objective(1, {	-- 0/1 Horde Chest Key
@@ -1897,7 +1897,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25442, {	-- A Pearl of Wisdom
-						provider = { "i", 54614 },	-- Luminescent Pearl
+						qs = 54614,	-- Luminescent Pearl (QS!)
 						coord = { 67.3, 49.7, VASHJIR_SHIMMERING_EXPANSE },
 						crs = { 40510 },	-- Fathom-Lord Zin'jatar
 						groups = {
@@ -2675,7 +2675,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(27716, {	-- Piece of the Past (A)
 						sourceQuest = 25540,	-- Bellies Await
-						provider = { "i", 62281 },	-- Ancient Elven Etching (A)
+						qs = 62281,	-- Ancient Elven Etching (A) (QS!)
 						races = ALLIANCE_ONLY,
 						groups = {
 							objective(1, {	-- 0/1 Crude Rubbing Kit
@@ -2688,7 +2688,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(27717, {	-- Piece of the Past (H)
 						sourceQuest = 25958,	-- Looking Forward
-						provider = { "i", 62282 },	-- Ancient Elven Etching (H)
+						qs = 62282,	-- Ancient Elven Etching (H) (QS!)
 						races = HORDE_ONLY,
 						groups = {
 							objective(1, {	-- 0/1 Crude Rubbing Kit

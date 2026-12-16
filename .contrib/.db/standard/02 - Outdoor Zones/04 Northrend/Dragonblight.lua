@@ -263,13 +263,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(12067, {	-- A Letter for Home (A)
-					provider = { "i", 36756 },	-- Captain Malin's Letter
+					qs = 36756,	-- Captain Malin's Letter (QS!)
 					coord = { 26.3, 64.9, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					crs = { 26762 },	-- Captain Emmy Malin
 				}),
 				q(12085, {	-- A Letter for Home (H)
-					provider = { "i", 36780 },	-- Lieutenant Ta'zinni's Letter
+					qs = 36780,	-- Lieutenant Ta'zinni's Letter (QS!)
 					coord = { 32.5, 71.7, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 26815 },	-- Lieutenant Ta'zinni
@@ -307,7 +307,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12055, {	-- A Strange Device (A)
 					description = "Must be on or have completed |cFFFFD700Prevent the Accord|r.",
 					sourceQuest = 12000,	-- Rifle the Bodies (A)
-					provider = { "i", 36742 },	-- Goramosh's Strange Device
+					qs = 36742,	-- Goramosh's Strange Device (QS!)
 					coord = { 19.5, 58.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					crs = { 26349 },	-- Goramosh
@@ -315,7 +315,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12059, {	-- A Strange Device (H)
 					description = "Must be on or have completed |cFFFFD700Prevent the Accord|r.",
 					sourceQuest = 11999,	-- Rifle the Bodies (H)
-					provider = { "i", 36746 },	-- Goramosh's Strange Device
+					qs = 36746,	-- Goramosh's Strange Device (QS!)
 					coord = { 19.5, 58.1, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 26349 },	-- Goramosh
@@ -778,13 +778,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12146, {	-- Disturbing Implications (A)
-					provider = { "i", 36855 },	-- Emblazoned Battle Horn
+					qs = 36855,	-- Emblazoned Battle Horn (QS!)
 					coord = { 72.3, 28.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					crs = { 27005 },	-- Chilltusk
 				}),
 				q(12147, {	-- Disturbing Implications (H)
-					provider = { "i", 36856 },	-- Emblazoned Battle Horn
+					qs = 36856,	-- Emblazoned Battle Horn (QS!)
 					coord = { 72.3, 28.1, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 27005 },	-- Chilltusk
@@ -2507,20 +2507,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12419, {	-- The Fate of the Ruby Dragonshrine
-					provider = { "i", 37833 },	-- Ruby Brooch
+					qs = 37833,	-- Ruby Brooch (QS!)
 					coord = { 47.7, 49.2, DRAGONBLIGHT },
 					crs = { 27680 },	-- Dahlia Suntouch
 				}),
 				q(12168, {	-- The Favor of Zangus
 					description = "Must be on or have completed |cFFFFD700Kill the Cultists|r for the item to drop.",
 					sourceQuest = 12167,	-- Kill the Cultists
-					provider = { "i", 36958 },	-- The Favor of Zangus
+					qs = 36958,	-- The Favor of Zangus (QS!)
 					races = ALLIANCE_ONLY,
 					crs = { 26319 },	-- Anub'ar Cultist
 				}),
 				q(12057, {	-- The Flesh-Bound Tome
 					sourceQuest = 12056,	-- Marked For Death: High Cultist Zangus
-					provider = { "i", 36744 },	-- Flesh-Bound Tome
+					qs = 36744,	-- Flesh-Bound Tome (QS!)
 					coord = { 25.3, 41.4, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = {
@@ -2804,7 +2804,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12271, {	-- The Rod of Compulsion
 					description = "Must be on or have completed |cFFFFD700Torture the Torturer|r.",
 					sourceQuest = 12245,	-- No Mercy for the Captured
-					provider = { "i", 37432 },	-- Torturer's Rod
+					qs = 37432,	-- Torturer's Rod (QS!)
 					coord = { 69.7, 71.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 27209 },	-- Torturer Alphonse

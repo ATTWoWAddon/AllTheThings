@@ -2444,7 +2444,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			}),
 			q(14079, {	-- Learn to Ride in Elwynn Forest
 				description = "The pamphlet that starts this quest is sent to Humans in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46875 },	-- Riding Training Pamphlet
+				qs = 46875,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { HUMAN },
 				lockCriteria = { 1,

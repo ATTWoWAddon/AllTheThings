@@ -863,7 +863,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 			header(HEADERS.Achievement, 14788, {	-- Fractured Faerie Tales
 				q(62619, {	-- A Meandering Story
 					description = "The NPC can be found patrolling between Tirna Vaal and the southern end of Glitterfall Basin or in the pass between Hibernal Hollow and the Heart of the Forest.",
-					provider = { "i", 183877 },	-- A Meandering Story
+					qs = 183877,	-- A Meandering Story (QS!)
 					coords = {
 						{ 51.0, 50.4, ARDENWEALD },
 						{ 53.6, 42.0, ARDENWEALD },
@@ -873,7 +873,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					crs = { 174721 },	-- Meandering Story
 				}),
 				q(62623, {	-- A Naughty Story
-					provider = { "i", 183881 },	-- A Naughty Story
+					qs = 183881,	-- A Naughty Story (QS!)
 					coords = {
 						{ 24.8, 51.8, ARDENWEALD },
 						{ 33.6, 57.4, ARDENWEALD },
@@ -883,7 +883,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					crs = { 174726 },	-- A Naughty Story
 				}),
 				q(62622, {	-- A Travel Journal
-					provider = { "i", 183880 },	-- A Travel Journal
+					qs = 183880,	-- A Travel Journal (QS!)
 					coords = {
 						{ 40.1, 41.7, ARDENWEALD },
 						{ 49.7, 40.2, ARDENWEALD },
@@ -893,7 +893,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					crs = { 174725 },	-- Travel Journal
 				}),
 				q(62620, {	-- A Wandering Tale
-					provider = { "i", 183878 },	-- A Wandering Tale
+					qs = 183878,	-- A Wandering Tale (QS!)
 					coords = {
 						{ 30.0, 44.8, ARDENWEALD },
 						{ 35.6, 26.8, ARDENWEALD },
@@ -903,7 +903,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					crs = { 174723 },	-- Wandering Tale
 				}),
 				q(62621, {	-- An Escapist Novel
-					provider = { "i", 183879 },	-- An Escapist Novel
+					qs = 183879,	-- An Escapist Novel (QS!)
 					coords = {
 						{ 32.6, 31.6, ARDENWEALD },
 						{ 40.0, 44.6, ARDENWEALD },
@@ -915,10 +915,10 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 			}),
 			------ Miscellaneous ------
 			q(62246, {	-- A Fallen Friend
-				provider = { "i", 183091 },	-- Lifewoven Bracelet
+				qs = 183091,	-- Lifewoven Bracelet (QS!)
 			}),
 			q(62259, {	-- Anima-Laden Dreamcatcher
-				provider = { "i", 183129 },	-- Anima-Laden Dreamcatcher
+				qs = 183129,	-- Anima-Laden Dreamcatcher (QS!)
 				coord = { 36.4, 25.0, ARDENWEALD },
 			}),
 			q(62807, {	-- Forest Refugees
@@ -938,7 +938,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				},
 			}),
 			q(62187, {	-- Satchel of Culexwood
-				provider = { "i", 182731 },	-- Satchel of Culexwood
+				qs = 182731,	-- Satchel of Culexwood (QS!)
 				coord = { 48.2, 20.3, ARDENWEALD },
 			}),
 			q(57652, {	-- Supplies Needed: Amber Grease
@@ -956,7 +956,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				},
 			}),
 			q(62186, {	-- Swollen Anima Seed
-				provider = { "i", 182730 },	-- Swollen Anima Seed
+				qs = 182730,	-- Swollen Anima Seed (QS!)
 				coord = { 76.6, 29.7, ARDENWEALD },
 			}),
 			q(59087, {	-- That Darn Fox!

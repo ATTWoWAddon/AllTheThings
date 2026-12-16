@@ -45,15 +45,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 			}),
 			n(QUESTS, {
 				q(84542, {	-- A Radiant Echo
-					provider = { "i", 228958 },	-- Radiant Echo
+					qs = 228958,	-- Radiant Echo (QS!)
 					timeline = { REMOVED_11_1_0_SEASONSTART },
 				}),
 				q(87284, {	-- A Radiant Echo
-					provider = { "i", 235896 },	-- Radiant Echo
+					qs = 235896,	-- Radiant Echo (QS!)
 					timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0_SEASONSTART },
 				}),
 				q(91539, {	-- A Radiant Echo
-					provider = { "i", 246772 },	-- Radiant Echo
+					qs = 246772,	-- Radiant Echo (QS!)
 					timeline = { ADDED_11_2_0_SEASONSTART },
 				}),
 				header(HEADERS.Map, AZJ_KAHET, {

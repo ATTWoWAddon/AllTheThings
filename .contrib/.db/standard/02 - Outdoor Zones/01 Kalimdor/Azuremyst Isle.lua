@@ -32,7 +32,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				groups = {
 					n(QUESTS, {
 						q(9798, {	-- Blood Elf Plans
-							provider = { "i", 24414 },	-- Blood Elf Plans
+							qs = 24414,	-- Blood Elf Plans (QS!)
 							cost = { { "i", 23003, 1 } },	-- Blood Elf Plans
 							races = ALLIANCE_ONLY,
 							lvl = lvlsquish(2, 2, 1),
@@ -865,7 +865,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9616, {	-- Bandits!
-					provider = { "i", 23910 },	-- Blood Elf Communication
+					qs = 23910,	-- Blood Elf Communication (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
 					groups = {
@@ -1139,7 +1139,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9564, {	-- Gurf's Dignity
 					sourceQuest = 9562,	-- Murlocs... Why Here?  Why Now?
-					provider = { "i", 23850 },	-- Gurf's Dignity
+					qs = 23850,	-- Gurf's Dignity (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(7, 7, 1),
 					groups = {
@@ -1317,7 +1317,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9514, {	-- Rune Covered Tablet
 					sourceQuest = 9506,	-- A Small Start
-					provider = { "i", 23759 },	-- Rune Covered Tablet
+					qs = 23759,	-- Rune Covered Tablet (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(6, 6, 1),
 				}),
@@ -1363,7 +1363,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(8, 8, 1),
 				}),
 				q(9455, {	-- Strange Findings
-					provider = { "i", 23678 },	-- Faintly Glowing Crystal
+					qs = 23678,	-- Faintly Glowing Crystal (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
 				}),

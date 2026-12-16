@@ -33,7 +33,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						classes = { PALADIN, PRIEST, SHAMAN, MONK, DRUID, EVOKER },
 					}),
 					q(13622, {	-- Ancient History
-						provider = { "i", 45039 },	-- Shattered Fragments of Val'anyr
+						qs = 45039,	-- Shattered Fragments of Val'anyr (QS!)
 						cost = { { "i", 45038, 30 } },	-- Fragment of Val'anyr
 					}),
 					q(13629, {	-- Val'anyr, Hammer of Ancient Kings
@@ -450,7 +450,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13604, {	-- Archivum Data Disc
-							provider = { "i", 45506 },	-- Archivum Data Disc
+							qs = 45506,	-- Archivum Data Disc (QS!)
 						}),
 						q(13606, {	-- Freya's Sigil
 							sourceQuest = 13607,	-- The Celestial Planetarium
@@ -1235,7 +1235,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								classes = { PALADIN, PRIEST, SHAMAN, MONK, DRUID, EVOKER },
 							}),
 							q(13622, {	-- Ancient History
-								provider = { "i", 45039 },	-- Shattered Fragments of Val'anyr
+								qs = 45039,	-- Shattered Fragments of Val'anyr (QS!)
 								cost = { { "i", 45038, 30 } },	-- Fragment of Val'anyr
 							}),
 							q(13629, {	-- Val'anyr, Hammer of Ancient Kings
@@ -1287,7 +1287,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13817, {	-- Heroic: Archivum Data Disc
-							provider = { "i", 45857 },	-- Heroic: Archivum Data Disc
+							qs = 45857,	-- Heroic: Archivum Data Disc (QS!)
 						}),
 						q(13821, {	-- Heroic: Freya's Sigil
 							sourceQuest = 13816,	-- Heroic: The Celestial Planetarium
@@ -1951,7 +1951,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13604, {	-- Archivum Data Disc
-						provider = { "i", 45506 },	-- Archivum Data Disc
+						qs = 45506,	-- Archivum Data Disc (QS!)
 					}),
 					q(13606, {	-- Freya's Sigil
 						sourceQuest = 13607,	-- The Celestial Planetarium
@@ -2037,7 +2037,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13817, {	-- Heroic: Archivum Data Disc
-						provider = { "i", 45857 },	-- Heroic: Archivum Data Disc
+						qs = 45857,	-- Heroic: Archivum Data Disc (QS!)
 					}),
 					q(13821, {	-- Heroic: Freya's Sigil
 						sourceQuest = 13816,	-- Heroic: The Celestial Planetarium

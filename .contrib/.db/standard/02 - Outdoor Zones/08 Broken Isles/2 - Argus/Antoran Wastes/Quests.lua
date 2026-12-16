@@ -6,7 +6,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 	n(QUESTS, {
 		q(49007, {	-- Commander on Deck!
 			description = "Collect |cFFFFFFFFSmashed Portal Generator|r, |cFFFFFFFFConductive Sheath|r, |cFFFFFFFFArc Circuit|r and |cFFFFFFFFPower Cell|r from the elite Demons on the Terminus docks and ship, and combine them to create |cFFFFFFFFVishax's Portal Generator|r.\n\nOnce you create the item you will get a follow-up Quest to power up the portal to the rare.",
-			provider = { "i", 152965 },	-- Vishax's Portal Generator (QS!)
+			qs = 152965,	-- Vishax's Portal Generator (QS!)
 		}),
 		q(48605, {	-- Commander's Downfall
 			sourceQuests = { 48513 },	-- Invasion Point Offensive

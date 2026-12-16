@@ -996,7 +996,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						66071,	-- Flying Rocs
 						65267,	-- Smash'Em to Feathereens
 					},
-					provider = { "i", 189361 },	-- Screechflight Scroll
+					qs = 189361,	-- Screechflight Scroll (QS!)
 					coord = { 48.8, 75.1, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/1 Screechflight Scroll
@@ -1781,7 +1781,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			header(HEADERS.Quest, 70377, {	-- Derelict Fashion
 				q(70377, {	-- Derelict Fashion
 					description = "Drops from Mudgatu.",
-					provider = { "i", 200586 },	-- Derelict Sunglasses
+					qs = 200586,	-- Derelict Sunglasses (QS!)
 					coord = { 40.6, 45.4, THALDRASZUS },
 				}),
 				q(72270, {	-- HQT for talking to Zeldis after 'Derelict Fashion' (70377)
@@ -1815,12 +1815,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			header(HEADERS.Achievement, 16323, {	-- Fragments of History
 				q(70204, {	-- Golden Claw
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 198540 },	-- Golden Claw
+					qs = 198540,	-- Golden Claw (QS!)
 					coord = { 38.8, 45.01, THALDRASZUS },
 				}),
 				q(70805, {	-- Precious Stone Fragment
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 199893 },	-- Precious Stone Fragments
+					qs = 199893,	-- Precious Stone Fragments (QS!)
 					coord = { 57.1, 64.6, THALDRASZUS },
 				}),
 			}),

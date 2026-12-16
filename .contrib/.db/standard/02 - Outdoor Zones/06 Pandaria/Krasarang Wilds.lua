@@ -317,7 +317,7 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				},
 			}),
 			q(30675, {	-- Buried Hozen Treasure
-				provider = { "i", 80827 },	-- Confusing Treasure Map
+				qs = 80827,	-- Confusing Treasure Map (QS!)
 				coord = { 48.1, 90.8, KRASARANG_WILDS },	-- general midpoint-ish area, since the mobs are spread out around the island
 				crs = {
 					60299,	-- Unga Fish-Getter

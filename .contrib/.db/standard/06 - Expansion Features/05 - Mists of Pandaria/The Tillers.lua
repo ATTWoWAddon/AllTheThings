@@ -450,7 +450,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 53.2, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 				}),
 				q(31329, {	-- A Beautiful Brooch
-					provider = { "i", 86436 },	-- Beautiful Brooch
+					qs = 86436,	-- Beautiful Brooch (QS!)
 					minReputation = { FACTION_TINA_MUDCLAW, 5 },	-- Good Friend
 					crs = {
 						59120,	-- Kunzen Rockflinger
@@ -541,7 +541,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(31325, {	-- A Very Nice Necklace
-					provider = { "i", 86433 },	-- Nice Necklace
+					qs = 86433,	-- Nice Necklace (QS!)
 					minReputation = { FACTION_TINA_MUDCLAW, 2 },	-- Acquaintance
 					crs = {
 						59120,	-- Kunzen Rockflinger
@@ -564,7 +564,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 				}),
 				q(31328, {	-- An Exquisite Earring
-					provider = { "i", 86435 },	-- Exquisite Earring
+					qs = 86435,	-- Exquisite Earring (QS!)
 					minReputation = { FACTION_TINA_MUDCLAW, 4 },	-- Friend
 					crs = {
 						59120,	-- Kunzen Rockflinger
@@ -1190,7 +1190,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				})),
 				q(31938, {	-- The "Earth-Slasher" Master Plow
 					sourceQuest = 30529,	-- Growing the Farm III: The Mossy Boulder
-					provider = { "i", 89814 },	-- "Earth-Slasher" Master Plow
+					qs = 89814,	-- "Earth-Slasher" Master Plow (QS!)
 					coord = { 53.2, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 				}),
 				q(31936, {	-- The "Jinyu Princess" Irrigation System
@@ -1247,7 +1247,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31312, {	-- The Old Map
 					description = "Requires a reputation level of Exalted with The Tillers and Best Friend with all Halfhill farmers to drop.",
-					provider = { "i", 86404 },	-- Old Map
+					qs = 86404,	-- Old Map (QS!)
 					coord = { 43.4, 29.1, VALLEY_OF_THE_FOUR_WINDS },
 					minReputation = { FACTION_THE_TILLERS, EXALTED },	-- The Tillers
 					crs = { 59639 },	-- Enormous Cattail Grouper
@@ -1268,7 +1268,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					u = REMOVED_FROM_GAME,
 				}),
 				q(31326, {	-- Tina's Tasteful Tiara
-					provider = { "i", 86434 },	-- Tasteful Tiara
+					qs = 86434,	-- Tasteful Tiara (QS!)
 					minReputation = { FACTION_TINA_MUDCLAW, 3 },	-- Buddy
 					crs = {
 						59120,	-- Kunzen Rockflinger

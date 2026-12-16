@@ -731,7 +731,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(56574, {	-- Reflections in Amber
 							description = "Quest item drops from many rares during Mantid Assault.",
-							provider = { "i", 169888 },	-- Ooze-covered Amber
+							qs = 169888,	-- Ooze-covered Amber (QS!)
 							crs = {
 								160825,	-- Amber-Shaper Esh'ri
 								160872,	-- Destroyer Krox'tazar

@@ -511,7 +511,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				qi = 12289,	-- Sea Turtle Remains (PQI!)
 			}),
 			q(13557, {	-- Bearer of Good Fortune
-				provider = { "i", 44927 },	-- Corruptor's Master Key
+				qs = 44927,	-- Corruptor's Master Key (QS!)
 				coord = { 57.6, 33.6, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -848,7 +848,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(13591, {	-- Disturbing Connections
 				sourceQuest = 13515,	-- Ending the Threat
-				provider = { "i", 46318 },	-- Hellscream's Missive
+				qs = 46318,	-- Hellscream's Missive (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				cr = 32862,	-- Jor'kil the Soulripper
@@ -1417,7 +1417,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(13506, {	-- Reason to Worry
 				sourceQuest = 13589,	-- The Shatterspear Invaders
-				provider = { "i", 44979 },	-- Overseer's Orders
+				qs = 44979,	-- Overseer's Orders (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = { 32863 },	-- Shatterspear Overseer
@@ -2224,7 +2224,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(968, {	-- The Powers Below
-				provider = { "i", 5352 },	-- Book: The Powers Below
+				qs = 5352,	-- Book: The Powers Below (QS!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
@@ -2726,7 +2726,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(28529, {	-- Writings of the Void
 				description = "Jump into the whirlpool.",
-				provider = { "i", 64450 },	-- Writings of the Dark Herald
+				qs = 64450,	-- Writings of the Dark Herald (QS!)
 				coord = { 52.4, 32.0, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,

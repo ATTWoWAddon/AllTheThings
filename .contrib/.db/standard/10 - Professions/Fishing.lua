@@ -1674,7 +1674,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 		}),
 		n(QUESTS, {
 			q(40960, {	-- Luminous Pearl
-				provider = { "i", 133887 },	-- Luminous Pearl
+				qs = 133887,	-- Luminous Pearl (QS!)
 			}),
 			q(40961, {	-- The Dalaran Fountain
 				sourceQuest = 40960,	-- Luminous Pearl
@@ -1888,7 +1888,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				lockCriteria = { 1, "spellID", 366253 },	-- Dragon Isles Fishing
 			}),
 			q(72729, {	-- The Great Swog
-				provider = { "i", 202105 },	-- Rusted Coin of the Isles
+				qs = 202105,	-- Rusted Coin of the Isles (QS!)
 			}),
 		}),
 	}),

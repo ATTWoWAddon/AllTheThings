@@ -26,7 +26,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					isWeekly = true,
 				}),
 				q(75622, {	-- Calling All Competitors!
-					provider = { "i", 205187 },	-- Artisan's Consortium Flier (QI!)
+					qs = 205187,	-- Artisan's Consortium Flier (QS!)
 					timeline = { ADDED_10_1_0, REMOVED_10_2_0 },
 					groups = {
 						objective(1, {	-- 0/1 Artisan's Consortium Flier
@@ -37,7 +37,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					},
 				}),
 				q(77681, {	-- Alerting All Adversaries!
-					provider = { "i", 208571 },	-- Artisan's Consortium Leaflet (QI!)
+					qs = 208571,	-- Artisan's Consortium Leaflet (QS!)
 					timeline = { ADDED_10_2_0, REMOVED_10_2_6_SEASON_FOUR },
 					groups = {
 						objective(1, {	-- 0/1 Artisan's Consortium Leaflet
@@ -48,7 +48,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					},
 				}),
 				q(79074, {	-- Summoning All Soldiers!
-					provider = { "i", 211690 },	-- Artisan's Consortium Brochure (QI!)
+					qs = 211690,	-- Artisan's Consortium Brochure (QS!)
 					timeline = { ADDED_10_2_6_SEASON_FOUR, REMOVED_TWW_LAUNCH },
 					groups = {
 						objective(1, {	-- 0/1 Artisan's Consortium Brochure

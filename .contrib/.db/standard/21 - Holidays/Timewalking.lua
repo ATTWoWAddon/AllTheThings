@@ -266,7 +266,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.TIMEWALKING, n(TIMEWALKING_HEADER, {
 		}),
 		n(QUESTS, {
 			q(92857, {	-- Ta'readon's Mount Voucher
-				provider = { "i", 254694 },	-- Ta'readon's Mount Voucher
+				qs = 254694,	-- Ta'readon's Mount Voucher (QS!)
 				timeline = { ADDED_11_2_7, REMOVED_12_0_0 },
 				sym = {{"select","itemID",
 					-- You can choose 1 mount from this quest and buy the rest from the vendor
@@ -388,7 +388,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				groups = { i(232471) },	-- Cache of Dark Iron Treasures
 			}),
 			q(83285, {	-- The Ancient Scroll
-				provider = { "i", 225348 },	-- Ancient Timewarped Scroll
+				qs = 225348,	-- Ancient Timewarped Scroll (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
@@ -2211,7 +2211,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 				},
 			}),
 			q(40173, {	-- The Unstable Prism
-				provider = { "i", 129928 },	-- Frigid Timewarped Prism
+				qs = 129928,	-- Frigid Timewarped Prism (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
@@ -4251,7 +4251,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 				groups = { i(232877) },	-- Timely Goodie Bag
 			}),
 			q(45563, {	-- The Shrouded Coin
-				provider = { "i", 143776 },	-- Shrouded Timewarped Coin
+				qs = 143776,	-- Shrouded Timewarped Coin (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),

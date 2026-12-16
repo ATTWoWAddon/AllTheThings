@@ -1165,7 +1165,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 				}),
 				q(46935, {	-- The Shadow of the Sentinax
 					sourceQuests = { 46734 },	-- Assault on Broken Shore
-					provider = { "i", 147356 },	-- Broken Sentinax Beacon
+					qs = 147356,	-- Broken Sentinax Beacon (QS!)
 				}),
 				q(54120, {	-- To Orgrimmar
 					sourceQuests = { 53778 },	-- Where He Fell

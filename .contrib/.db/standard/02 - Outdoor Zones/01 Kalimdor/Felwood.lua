@@ -239,7 +239,7 @@ maproot(KALIMDOR, FELWOOD, {
 				},
 			}),
 			q(5202, {	-- A Strange Red Key
-				provider = { "i", 13140 },	-- Blood Red Key
+				qs = 13140,	-- Blood Red Key (QS!)
 				timeline = { REMOVED_4_0_3 },
 				crs = {
 					7118,	-- Jaedenar Darkweaver
@@ -1016,7 +1016,7 @@ maproot(KALIMDOR, FELWOOD, {
 			}),
 			q(939, {	-- Flute of Xavaric
 				sourceQuest = 4906,	-- Further Corruption
-				provider = { "i", 11668 },	-- Flute of Xavaric
+				qs = 11668,	-- Flute of Xavaric (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 49,

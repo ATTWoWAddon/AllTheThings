@@ -51,7 +51,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 			n(QUESTS, {
 				q(11041, {	-- A Job Unfinished...
 					sourceQuest = 10870,	-- Ally of the Netherwing
-					provider = { "i", 32621 },	-- Partially Digested Hand
+					qs = 32621,	-- Partially Digested Hand (QS!)
 					minReputation = { FACTION_NETHERWING, NEUTRAL },
 					groups = {
 						objective(1, {	-- 0/10 Overmine Flayer slain
@@ -440,7 +440,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 				}),
 				q(11081, {	-- The Great Murkblood Revolt
 					description = "The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",
-					provider = { "i", 32726 },	-- Murkblood Escape Plans
+					qs = 32726,	-- Murkblood Escape Plans (QS!)
 					minReputation = { FACTION_NETHERWING, FRIENDLY },
 				}),
 				q(11049, {	-- The Great Netherwing Egg Hunt

@@ -230,7 +230,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 		}),
 		q(39595, {	-- Blood and Gold
-			provider = { "i", 128512 },	-- Challenger's Tribute
+			qs = 128512,	-- Challenger's Tribute (QS!)
 			crs = {
 				100435,	-- Bloodtotem Flameheart
 				108309,	-- Bloodtotem Flameheart
@@ -264,7 +264,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 65.8, 59.4, STORMHEIM },
 		}),
 		q(38337, {	-- Built to Scale (A)
-			provider = { "i", 122610 },	-- Storm Drake Scale
+			qs = 122610,	-- Storm Drake Scale (QS!)
 			coord = { 44.5, 67.7, STORMHEIM },	-- Hrydshal, General area where Drakes can be found
 			races = ALLIANCE_ONLY,
 			crs = {
@@ -284,7 +284,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 		}),
 		q(38616, {	-- Built to Scale (H)
-			provider = { "i", 124037 },	-- Storm Drake Scale
+			qs = 124037,	-- Storm Drake Scale (QS!)
 			coord = { 44.5, 67.7, STORMHEIM },	-- Hrydshal, General area where Drakes can be found
 			races = HORDE_ONLY,
 			crs = {

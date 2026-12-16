@@ -516,7 +516,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			}),
 			q(33928, {	-- A Wrong of Earth and Fire
 				description = "Starts dropping during |cFFFFD700Elemental Attunement|r.",
-				provider = { "i", 113080 },	-- A Molten Core
+				qs = 113080,	-- A Molten Core (QS!)
 				coord = { 68.9, 10.1, DRAENOR_NAGRAND },
 				cr = 80586,	-- Magmire
 			}),
@@ -1803,11 +1803,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 			}),
 			q(35356, {	-- Someone's Missing Arrow
-				provider = { "i", 113107 },	-- Rangari Arrow
+				qs = 113107,	-- Rangari Arrow (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(35377, {	-- Someone's Missing Axe
-				provider = { "i", 113109 },	-- Frostwolf Axe
+				qs = 113109,	-- Frostwolf Axe (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(35393, {	-- Spiritual Matters
@@ -2508,7 +2508,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			}),
 			q(37981, {	-- The World Famous Ring of Blood!
 				description = "The item that starts this quest has a chance to drop from any of the daily bounties offered in your garrison (Renzik 'The Shiv' for Alliance and Shadow Hunter Ty'jin for Horde).\n\nThe item isn't looted, but will pop directly into your inventory when the quest mob dies. If it doesn't drop the first time, you can camp the mob for more chances. You'll get a total of three invitations, which you can sell or trade.\n",
-				provider = { "i", 122190 },	-- Ring of Blood Invitation
+				qs = 122190,	-- Ring of Blood Invitation (QS!)
 				groups = {
 					objective(1, {	-- 0/1 Skull Chewer pulverized
 						provider = { "n", 85375 },	-- Skull Chewer

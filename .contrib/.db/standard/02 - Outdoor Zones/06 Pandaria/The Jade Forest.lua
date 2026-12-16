@@ -1081,7 +1081,7 @@ maproot(PANDARIA, {
 					},
 				}),
 				q(31261, {	-- Captain Jack's Dead
-					provider = { "i", 85783 },	-- Captain Jack's Head
+					qs = 85783,	-- Captain Jack's Head (QS!)
 					coord = { 30.8, 41.3, THE_JADE_FOREST },
 					races = HORDE_ONLY,
 					cr = 63809,	-- Jack Arrow

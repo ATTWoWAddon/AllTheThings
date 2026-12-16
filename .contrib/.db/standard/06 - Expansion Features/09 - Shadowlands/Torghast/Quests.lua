@@ -8,7 +8,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			header(HEADERS.Achievement, 14754, {	-- The Forgotten One
 				q(60267, {	-- Prison of the Forgotten
 					sourceQuests = { 61099 },	-- The Search For Baine
-					provider = { "i", 178585 },	-- The Forgotten Key
+					qs = 178585,	-- The Forgotten Key (QS!)
 					crs = { 175123 },	-- Warden Arkoban
 				}),
 				q(62967, {	-- Prison of the Forgotten

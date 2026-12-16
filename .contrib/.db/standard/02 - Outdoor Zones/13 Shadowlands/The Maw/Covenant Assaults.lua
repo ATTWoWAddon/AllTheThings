@@ -366,7 +366,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 					}),
 					q(63594, {	-- Clearing the Walls
 						sourceQuests = { 63545 },	-- Putting A Plan Together
-						provider = { "i", 186573 },	-- Defense Map
+						qs = 186573,	-- Defense Map (QS!)
 						groups = {
 							i(186601),	-- Quartered Ancient Ring
 						},

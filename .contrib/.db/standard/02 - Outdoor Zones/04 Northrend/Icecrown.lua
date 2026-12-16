@@ -1363,7 +1363,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						13120,	-- Death's Gaze
 						13119,	-- Destroying the Altars
 					},
-					provider = { "i", 43242 },	-- Jagged Shard
+					qs = 43242,	-- Jagged Shard (QS!)
 					cr = 30597,	-- Spiked Ghoul
 					qi = 43259,	-- Jagged Shard (PQI!)
 				}),
@@ -2552,7 +2552,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12839, {	-- The Grand (Admiral's) Plan
 					description = "Must be in |cFFFFD700Intelligence Gathering|r to loot the quest item from a chest.",
 					sourceQuest = 12838,	-- Intelligence Gathering	-- NOTE: this isn't actually a sourceQuest, but you must have it to start this one
-					provider = { "i", 40666 },	-- Note from the Grand Admiral
+					qs = 40666,	-- Note from the Grand Admiral (QS!)
 					coord = { 9.2, 41.0, ICECROWN },
 				}),
 				q(13338, {	-- The Guardians of Corp'rethar (A)
@@ -2856,7 +2856,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				q(13043, {	-- The Sum is Greater than the Parts
 					sourceQuest = 12999,	-- The Bone Witch
-					provider = { "i", 42772 },	-- Dr. Terrible's "Building a Better Flesh Giant"
+					qs = 42772,	-- Dr. Terrible's "Building a Better Flesh Giant" (QS!)
 					coord = { 34.0, 36.3, ICECROWN },
 					cr = 30409,	-- Apprentice Osterkilgr
 					groups = {

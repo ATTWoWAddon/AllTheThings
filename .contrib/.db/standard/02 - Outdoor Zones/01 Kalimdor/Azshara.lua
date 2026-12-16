@@ -1602,7 +1602,7 @@ maproot(KALIMDOR, AZSHARA, {
 				races = HORDE_ONLY,
 			}),
 			q(14127, {	-- Return of the Highborne?
-				provider = { "i", 47039 },	-- Scout's Orders
+				qs = 47039,	-- Scout's Orders (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = { 35095 },	-- Talrendis Scout

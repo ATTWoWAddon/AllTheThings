@@ -165,7 +165,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			q(48522, {	-- A Revealing Missive
 				description = "This quest appears to drop from whichever Sister you kill last.",
 				sourceQuests = { 48520 },	-- The Three Sisters
-				provider = { "i", 152587 },	-- Levae's Missive (QS!)
+				qs = 152587,	-- Levae's Missive (QS!)
 				races = ALLIANCE_ONLY,
 				crs = {
 					126144,	-- Sister Ashwell
@@ -638,7 +638,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			}),
 			q(51134, {	-- If Bones Could Talk
 				sourceQuests = { 48941 },	-- A Slight Detour
-				provider = { "i", 159748 },	-- Rune-Etched Bone (QS!)
+				qs = 159748,	-- Rune-Etched Bone (QS!)
 				races = ALLIANCE_ONLY,
 				-- Needs confirmation	-- the quest didn't auto-pop and I didn't notice the item in my bags until later. This source is based on a wowhead comment.
 				-- Not required for "Drust Do It."
@@ -1574,7 +1574,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(50897, {	-- Turn the Heat Around
-				provider = { "i", 158918 },	-- Bilgewater Patented Flamethrower (QS!)
+				qs = 158918,	-- Bilgewater Patented Flamethrower (QS!)
 				coord = { 38.5, 35.5, DRUSTVAR },	-- General area where QS! can be looted
 				races = ALLIANCE_ONLY,
 				cr = 135541,	-- Bilgewater Incinerator

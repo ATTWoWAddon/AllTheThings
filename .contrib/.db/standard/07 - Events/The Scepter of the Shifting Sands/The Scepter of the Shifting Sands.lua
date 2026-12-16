@@ -60,7 +60,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 				}),
 				q(8575, {	-- Azuregos's Magical Ledger
 					sourceQuest = 8555,	-- The Charge of the Dragonflights
-					provider = { "i", 20949 },	-- Magical Ledger
+					qs = 20949,	-- Magical Ledger (QS!)
 					qg = 15481,	-- Spirit of Azuregos
 					coord = { 57.0, 85.6, AZSHARA },
 					lvl = 60,

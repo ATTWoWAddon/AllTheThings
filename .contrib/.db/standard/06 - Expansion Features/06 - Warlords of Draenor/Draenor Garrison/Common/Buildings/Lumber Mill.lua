@@ -210,7 +210,7 @@ root(ROOTS.ExpansionFeatures,
 							description = "These will appear as nodes on your mini-map as trees do after you have built your Level 2 Lumber Mill.",
 							groups = {
 								q(36385, {	-- Legacy of the Ancients
-									provider = { "i", 115467 },	-- Barkskin Tome
+									qs = 115467,	-- Barkskin Tome (QS!)
 									groups = {
 										objective(1, {	-- 0/1 Heart of Kuruk
 											provider = { "i", 115476 },	-- Heart of Kuruk

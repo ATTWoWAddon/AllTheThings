@@ -398,7 +398,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 			}),
 			q(635, {	-- Crystal in the Mountains
 				description = "If you miss out on picking up the necklace first, you can still complete this quest even after finishing the rest of the chain.",
-				provider = { "i", 4614 },	-- Pendant of Myzrael
+				qs = 4614,	-- Pendant of Myzrael (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 30,
 			}),

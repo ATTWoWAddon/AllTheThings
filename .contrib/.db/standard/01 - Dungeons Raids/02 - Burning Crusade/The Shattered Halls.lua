@@ -81,7 +81,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(10754, {	-- Entry Into the Citadel [Alliance]
-					provider = { "i", 31239 },	-- Primed Key Mold
+					qs = 31239,	-- Primed Key Mold (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = { SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
@@ -89,7 +89,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					lvl = lvlsquish(68, 68, 10),
 				}),
 				q(10755, {	-- Entry Into the Citadel [Horde]
-					provider = { "i", 31241 },	-- Primed Key Mold
+					qs = 31241,	-- Primed Key Mold (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = { SHADOWMOON_VALLEY },
 					races = HORDE_ONLY,

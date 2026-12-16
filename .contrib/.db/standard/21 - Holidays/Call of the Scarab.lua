@@ -52,22 +52,22 @@ root(ROOTS.Holidays, applyevent(EVENTS.CALL_OF_THE_SCARAB, n(CALL_OF_THE_SCARAB_
 				repeatable = true,
 			}),
 			q(45755, {	-- Cinder of Cynders [A]
-				provider = { "i", 143880 },	-- Cinder of Cynders [A]
+				qs = 143880,	-- Cinder of Cynders [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45747, {	-- Cinder of Cynders [H]
-				provider = { "i", 143872 },	-- Cinder of Cynders [H]
+				qs = 143872,	-- Cinder of Cynders [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),
 			q(45759, {	-- Coreforged Sigil of Skaldrenox [A]
-				provider = { "i", 143884 },	-- Coreforged Sigil of Skaldrenox [A]
+				qs = 143884,	-- Coreforged Sigil of Skaldrenox [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45751, {	-- Coreforged Sigil of Skaldrenox [H]
-				provider = { "i", 143876 },	-- Coreforged Sigil of Skaldrenox [H]
+				qs = 143876,	-- Coreforged Sigil of Skaldrenox [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),
@@ -96,22 +96,22 @@ root(ROOTS.Holidays, applyevent(EVENTS.CALL_OF_THE_SCARAB, n(CALL_OF_THE_SCARAB_
 				repeatable = true,
 			}),
 			q(45761, {	-- Diamondine Sigil of Kazum [A]
-				provider = { "i", 143886 },	-- Diamondine Sigil of Kazum [A]
+				qs = 143886,	-- Diamondine Sigil of Kazum [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45753, {	-- Diamondine Sigil of Kazum [H]
-				provider = { "i", 143878 },	-- Diamondine Sigil of Kazum [H]
+				qs = 143878,	-- Diamondine Sigil of Kazum [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),
 			q(45760, {	-- Glimmering Sigil of Whirlaxis [A]
-				provider = { "i", 143885 },	-- Glimmering Sigil of Whirlaxis [A]
+				qs = 143885,	-- Glimmering Sigil of Whirlaxis [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45752, {	-- Glimmering Sigil of Whirlaxis [H]
-				provider = { "i", 143877 },	-- Glimmering Sigil of Whirlaxis [H]
+				qs = 143877,	-- Glimmering Sigil of Whirlaxis [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),
@@ -128,12 +128,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.CALL_OF_THE_SCARAB, n(CALL_OF_THE_SCARAB_
 				repeatable = true,
 			}),
 			q(45756, {	-- Pearl of Fathoms [A]
-				provider = { "i", 143881 },	-- Pearl of Fathoms [A]
+				qs = 143881,	-- Pearl of Fathoms [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45748, {	-- Pearl of Fathoms [H]
-				provider = { "i", 143873 },	-- Pearl of Fathoms [H]
+				qs = 143873,	-- Pearl of Fathoms [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),
@@ -162,12 +162,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.CALL_OF_THE_SCARAB, n(CALL_OF_THE_SCARAB_
 				repeatable = true,
 			}),
 			q(45757, {	-- Salt of Shards [A]
-				provider = { "i", 143882 },	-- Salt of Shards [A]
+				qs = 143882,	-- Salt of Shards [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45749, {	-- Salt of Shards [H]
-				provider = { "i", 143874 },	-- Salt of Shards [H]
+				qs = 143874,	-- Salt of Shards [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),
@@ -184,22 +184,22 @@ root(ROOTS.Holidays, applyevent(EVENTS.CALL_OF_THE_SCARAB, n(CALL_OF_THE_SCARAB_
 				repeatable = true,
 			}),
 			q(45758, {	-- Song of Zephyrs [A]
-				provider = { "i", 143883 },	-- Song of Zephyrs [A]
+				qs = 143883,	-- Song of Zephyrs [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45750, {	-- Song of Zephyrs [H]
-				provider = { "i", 143875 },	-- Song of Zephyrs [H]
+				qs = 143875,	-- Song of Zephyrs [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),
 			q(45762, {	-- Tidal Sigil of Skwol [A]
-				provider = { "i", 143887 },	-- Tidal Sigil of Skwol [A]
+				qs = 143887,	-- Tidal Sigil of Skwol [A] (QS!)
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 			}),
 			q(45754, {	-- Tidal Sigil of Skwol [H]
-				provider = { "i", 143879 },	-- Tidal Sigil of Skwol [H]
+				qs = 143879,	-- Tidal Sigil of Skwol [H] (QS!)
 				races = HORDE_ONLY,
 				isYearly = true,
 			}),

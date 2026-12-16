@@ -357,7 +357,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			-- #if AFTER CATA
 			q(522, {	-- Assassin's Contract (Alterac Mountains)
-				provider = { "i", 3668 },	-- Assassin's Contract
+				qs = 3668,	-- Assassin's Contract (QS!)
 				coord = { 50.8, 58.8, HILLSBRAD_FOOTHILLS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1852,7 +1852,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 			q(27480, {	-- Ley Energies
 				description = "Must complete part of the Silverpine Forest questline for the quest item to drop.",
 				sourceQuest = 27483,	-- Practical Vengeance
-				provider = { "i", 61310 },	-- Arcane Remnant
+				qs = 61310,	-- Arcane Remnant (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				cr = 45728,	-- Arcane Remnant
@@ -1922,7 +1922,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				},
 			}),
 			q(28154, {	-- Muckgill's Flipper or Something...
-				provider = { "i", 63090 },	-- Muckgill's Flipper
+				qs = 63090,	-- Muckgill's Flipper (QS!)
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				cr = 47759,	-- Muckgill
@@ -1985,7 +1985,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				},
 			}),
 			q(28356, {	-- Preemptive Strike
-				provider = { "i", 63686 },	-- Daggerspine Attack Plans
+				qs = 63686,	-- Daggerspine Attack Plans (QS!)
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				crs = {
@@ -2442,7 +2442,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				},
 			}),
 			q(28196, {	-- The Battle for Hillsbrad
-				provider = { "i", 63250 },	-- The Battle for Hillsbrad
+				qs = 63250,	-- The Battle for Hillsbrad (QS!)
 				coord = { 37.6, 63.7, HILLSBRAD_FOOTHILLS },
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
@@ -2637,7 +2637,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 			-- #if AFTER CATA
 			q(6681, {	-- The Manor, Ravenholdt (Alterac Mountains)
 				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
-				provider = { "i", 17126 },	-- Seal of Ravenholdt
+				qs = 17126,	-- Seal of Ravenholdt (QS!)
 				qi = 17125,	-- Seal of Ravenholdt (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				classes = { ROGUE },

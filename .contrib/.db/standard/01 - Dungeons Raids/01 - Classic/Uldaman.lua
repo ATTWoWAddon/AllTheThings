@@ -560,7 +560,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(2198, {	-- The Shattered Necklace
-					provider = { "i", 7666 },	-- Shattered Necklace
+					qs = 7666,	-- Shattered Necklace (QS!)
 					timeline = { REMOVED_4_0_3 },
 					races = ALLIANCE_ONLY,
 					lvl = 37,

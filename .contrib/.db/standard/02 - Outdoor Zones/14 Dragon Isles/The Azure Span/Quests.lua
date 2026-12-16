@@ -3258,22 +3258,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			header(HEADERS.Achievement, 16323, {	-- Fragments of History
 				q(70806, {	-- Chunk of Sculpture
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 199895 },	-- Chunk of Sculpture
+					qs = 199895,	-- Chunk of Sculpture (QS!)
 					coord = { 66.1, 60.1, THE_AZURE_SPAN },
 				}),
 				q(70791, {	-- Coldwashed Dragonclaw
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 199843 },	-- Coldwashed Dragonclaw
+					qs = 199843,	-- Coldwashed Dragonclaw (QS!)
 					coord = { 47.8, 38.9, THE_AZURE_SPAN },
 				}),
 				q(70790, {	-- Stone Dragontooth
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 199842 },	-- Stone Dragontooth
+					qs = 199842,	-- Stone Dragontooth (QS!)
 					coord = { 69.2, 47.6, THE_AZURE_SPAN },
 				}),
 				q(70788, {	-- Wrapped Gold Band
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 199840 },	-- Wrapped Gold Band
+					qs = 199840,	-- Wrapped Gold Band (QS!)
 					coord = { 47.3, 24.6, THE_AZURE_SPAN },
 				}),
 			}),
@@ -3449,7 +3449,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			}),
 			q(71139, {	-- Glowing Arcane Jewel
 				description = "Requires 2 players (or solo if you time it perfectly). Kill the Lost Elemental, then each player needs to click on a different Lava Orb to open a nearby cave. Kill the Stranded Soul inside the cave and loot the quest item.",
-				provider = { "i", 200528 },	-- Glowing Arcane Jewel
+				qs = 200528,	-- Glowing Arcane Jewel (QS!)
 				coord = { 75.8, 24.2, THE_AZURE_SPAN },
 				groups = {
 					i(197141),	-- Highland Drake: Scaled Pattern (MM!)

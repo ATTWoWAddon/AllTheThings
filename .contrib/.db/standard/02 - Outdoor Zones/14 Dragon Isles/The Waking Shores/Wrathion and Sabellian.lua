@@ -170,7 +170,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				}),
 				q(70847, {	-- Ancient Obsidian Charm
 					sourceQuest = 66419,	-- Allegiance to One
-					provider = { "i", 199915 },	-- Ancient Obsidian Charm
+					qs = 199915,	-- Ancient Obsidian Charm (QS!)
 					isWeekly = true,
 				}),
 				q(66321, {	-- Bar Their Efforts
@@ -413,7 +413,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				}),
 				q(66882, {	-- Lost Battlepack
 					sourceQuest = 66419,	-- Allegiance to One
-					provider = { "i", 193600 },	-- Lost Battlepack
+					qs = 193600,	-- Lost Battlepack (QS!)
 					isDaily = true,
 				}),
 				q(66633, {	-- Make a Statement

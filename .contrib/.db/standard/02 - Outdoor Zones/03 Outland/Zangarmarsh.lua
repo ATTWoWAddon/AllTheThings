@@ -579,7 +579,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9731, {	-- Drain Schematics
 					sourceQuest = 9718,	-- Balance Must Be Preserved
-					provider = { "i", 24330 },	-- Drain Schematics (QS!)
+					qs = 24330,	-- Drain Schematics (QS!)
 					coords = {	-- Areas where QS! can drop
 						{ 25.5, 42.9, ZANGARMARSH },
 						{ 62.1, 40.7, ZANGARMARSH },
@@ -1365,7 +1365,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9911,	{	-- The Count of the Marshes
-					provider = { "i", 25459 },	-- "Count" Ungula's Mandible (QS!)
+					qs = 25459,	-- "Count" Ungula's Mandible (QS!)
 					coord = { 32.8, 59.5, ZANGARMARSH },
 					lvl = lvlsquish(62, 62, 10),
 				}),
@@ -1626,7 +1626,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9875, {	-- Uncatalogued Species
 					sourceQuest = 9784,	-- Identify Plant Parts
-					provider = { "i", 24407 },	-- Uncatalogued Species
+					qs = 24407,	-- Uncatalogued Species (QS!)
 					maxReputation = { FACTION_CENARION_EXPEDITION, HONORED },	-- Cenarion Expedition, Honored.
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 942.5 },	-- Cenarion Expedition, Honored
@@ -1745,13 +1745,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9827,	{	-- Withered Basidium [Alliance]
-					provider = { "i", 24483 },	-- Withered Basidium
+					qs = 24483,	-- Withered Basidium (QS!)
 					races = ALLIANCE_ONLY,
 					cr = 18124,	-- Withered Giant
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(9828, {	-- Withered Basidium [Horde]
-					provider = { "i", 24484 },	-- Withered Basidium
+					qs = 24484,	-- Withered Basidium (QS!)
 					races = HORDE_ONLY,
 					cr = 18124,	-- Withered Giant
 					lvl = lvlsquish(60, 60, 10),

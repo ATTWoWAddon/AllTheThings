@@ -783,7 +783,7 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				isBreadcrumb = true,
 			}),
 			q(1392, {	-- Noboru the Cudgel
-				provider = { "i", 6196 },	-- Noboru's Cudgel
+				qs = 6196,	-- Noboru's Cudgel (QS!)
 				timeline = { REMOVED_4_0_3 },
 				cr = 5477,	-- Noboru the Cudgel
 				lvl = 29,

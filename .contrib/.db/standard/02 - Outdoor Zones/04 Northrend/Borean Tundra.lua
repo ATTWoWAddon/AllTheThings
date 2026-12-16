@@ -2114,7 +2114,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11941, {	-- Puzzling...
-					provider = { "i", 35648 },	-- Scintillating Fragment
+					qs = 35648,	-- Scintillating Fragment (QS!)
 					crs = { 25719 },	-- Coldarra Spellbinder
 				}),
 				q(11697, {	-- Rats, Tinky Went into the Necropolis!
@@ -3078,7 +3078,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11729, {	-- The Ultrasonic Screwdriver
-					provider = { "i", 34984 },	-- The Ultrasonic Screwdriver
+					qs = 34984,	-- The Ultrasonic Screwdriver (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						25753,	-- Sentry-bot 57-K
@@ -3227,7 +3227,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11654, {	-- The Spire of Blood
-					provider = { "i", 34815 },	-- Vial of Fresh Blood
+					qs = 34815,	-- Vial of Fresh Blood (QS!)
 					races = HORDE_ONLY,
 					crs = { 26115 },	-- Darkfallen Bloodbearer
 				}),
@@ -3291,7 +3291,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				q(11632, {	-- What the Cold Wind Brings...
 					description = "Must kill |cFFFFD700Ith'rix the Harvester|r during the Warsong Hold attack, then loot the carapace.",
-					provider = { "i", 34777 },	-- Ith'rix's Hardened Carapace
+					qs = 34777,	-- Ith'rix's Hardened Carapace (QS!)
 					coord = { 43.1, 56.7, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {

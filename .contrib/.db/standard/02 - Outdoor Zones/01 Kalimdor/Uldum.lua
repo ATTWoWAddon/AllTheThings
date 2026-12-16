@@ -382,7 +382,7 @@ maproot(KALIMDOR, ULDUM, {
 				},
 			}),
 			q(27760, {	-- Artificial Intelligence
-				provider = { "i", 62483 },	-- A.I.D.A. Communicator
+				qs = 62483,	-- A.I.D.A. Communicator (QS!)
 				crs = {
 					46920,	-- Expedition Member
 					46590,	-- Crazed Digger
@@ -617,7 +617,7 @@ maproot(KALIMDOR, ULDUM, {
 			}),
 			q(28132, {	-- Efficient Excavations
 				sourceQuest = 27669,	-- Do the Honors
-				provider = { "i", 62768 },	-- Efficient Excavations
+				qs = 62768,	-- Efficient Excavations (QS!)
 				isBreadcrumb = true,
 				crs = { 46993 },	-- Schnottz Air Officer
 			}),

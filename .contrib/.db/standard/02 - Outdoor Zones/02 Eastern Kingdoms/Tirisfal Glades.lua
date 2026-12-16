@@ -1118,7 +1118,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				races = HORDE_ONLY,
 			}),
 			q(361, {	-- A Letter Undelivered
-				provider = { "i", 2839 },	-- A Letter to Yvette
+				qs = 2839,	-- A Letter to Yvette (QS!)
 				qi = 2837,	-- Thurman's Letter (PQI!)
 				coord = { 61.6, 52.6, TIRISFAL_GLADES },
 				timeline = { REMOVED_4_0_3 },
@@ -1237,7 +1237,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				},
 			}),
 			q(24979, {	-- A Scarlet Letter
-				provider = { "i", 52079 },	-- A Scarlet Letter
+				qs = 52079,	-- A Scarlet Letter (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
@@ -1830,7 +1830,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			}),
 			q(14089, {	-- Learn to Ride in Tirisfal Glades
 				description = "The pamphlet that starts this quest is sent to Undead in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46881 },	-- Riding Training Pamphlet
+				qs = 46881,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { UNDEAD },
 				lockCriteria = { 1,
@@ -2202,7 +2202,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			}),
 			q(25030, {	-- The Haunted Mills
 				description = "At the bottom of the |cFFFFD700Agamand Family Crypt|r.",
-				provider = { "i", 3082 },	-- Dargol's Skull
+				qs = 3082,	-- Dargol's Skull (QS!)
 				coord = { 52.8, 26.3, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,

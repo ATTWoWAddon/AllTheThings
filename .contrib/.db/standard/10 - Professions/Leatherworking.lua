@@ -178,7 +178,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 			q(36505, {	-- A Warrior's Shroud
 				description = "This item can drop from any Draenor mob.",
-				provider = { "i", 116173 },	-- Tattered Frostwolf Shroud
+				qs = 116173,	-- Tattered Frostwolf Shroud (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
 					FROSTFIRE_RIDGE,

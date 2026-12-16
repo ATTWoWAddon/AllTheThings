@@ -45,7 +45,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			n(QUESTS, {
 				q(64861, {	-- Kismetric Disc
 					sourceQuests = { 64230 },	-- Cyphers of the First Ones
-					provider = { "i", 187792 },	-- Kismetric Disc
+					qs = 187792,	-- Kismetric Disc (QS!)
 					groups = {
 						i(190062, {	-- Wicked Pocopoc
 							questID = 65530,
@@ -54,11 +54,11 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65674, {	-- What Is This Thing?
 					sourceQuests = { 64230 },	-- Cyphers of the First Ones
-					provider = { "i", 190579 },	-- Unformed Essence
+					qs = 190579,	-- Unformed Essence (QS!)
 				}),
 				q(66579, {	-- Sounds of Healing
 					sourceQuests = { 65219 },	-- Jiro to Hero
-					provider = { "i", 192444 },	-- Resonating Disc
+					qs = 192444,	-- Resonating Disc (QS!)
 					timeline = { ADDED_9_2_5 },
 				}),
 				-- Puzzle Quests

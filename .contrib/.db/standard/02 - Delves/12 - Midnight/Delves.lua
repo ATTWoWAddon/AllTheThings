@@ -927,7 +927,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 	}),
 	n(QUESTS, {
 		q(93784, {	-- A Gnawing Void of Curiosity
-			provider = { "i", 262586 },	-- Primeval Arcane Remnant (QI!/QS!)
+			qs = 262586,	-- Primeval Arcane Remnant (QI!/QS!) (QS!)
 			isWeekly = true,
 		}),
 		q(93453, {	-- A Grave Concern

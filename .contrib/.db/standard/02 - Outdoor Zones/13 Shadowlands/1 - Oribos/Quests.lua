@@ -220,7 +220,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			q(51355, {	-- Secretest Fish
 				description = "Can be found in Secret Fish Bubbles anywhere in Shadowlands zones. You must be wearing the Secret Fish Goggles to see/loot the bubbles.",
-				provider = { "i", 158932 },	-- Secretest Fish
+				qs = 158932,	-- Secretest Fish (QS!)
 				maps = {
 					ARDENWEALD,
 					BASTION,

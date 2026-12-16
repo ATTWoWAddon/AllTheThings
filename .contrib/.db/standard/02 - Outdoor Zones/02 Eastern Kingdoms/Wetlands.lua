@@ -1177,7 +1177,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(25736, {	-- The Floodsurge Core
 				sourceQuest = 25734,	-- Down in Thelgen Rock
-				provider = { "i", 55243 },	-- Floodsurge Core
+				qs = 55243,	-- Floodsurge Core (QS!)
 				coord = { 47.6, 65.6, WETLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,

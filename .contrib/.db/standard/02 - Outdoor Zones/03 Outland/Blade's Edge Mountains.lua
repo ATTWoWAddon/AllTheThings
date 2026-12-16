@@ -563,7 +563,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(10810, {	-- Damaged Mask
 					--sourceQuest = 10753,	-- Culling the Wild	// Exo Note: Dunno which quest is preReq, but this one isn't
-					provider = { "i", 31384 },	-- Damaged Mask (QS!)
+					qs = 31384,	-- Damaged Mask (QS!)
 					coord = { 71.8, 40.9, BLADES_EDGE_MOUNTAINS },	-- Area where QS! can be looted
 					lvl = lvlsquish(65, 65, 20),
 				}),
@@ -591,7 +591,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10719, {	-- Did You Get The Note?
 					description = "You have to accept or complete the quest '...and a Time for Action' to receive the item.",
 					sourceQuest = 10682,	-- A Time for Negotiation...
-					provider = { "i", 31120 },	-- Meeting Note
+					qs = 31120,	-- Meeting Note (QS!)
 					lvl = lvlsquish(65, 65, 20),
 				}),
 				q(10487, {	-- Dust from the Drakes
@@ -654,7 +654,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				})),
 				q(10797, {	-- Favor of the Gronn
 					description = "You have to accept or complete the quest 'A Date with Dorgok' to receive the item.",
-					provider = { "i", 31363 },	-- Gorgrom's Favor
+					qs = 31363,	-- Gorgrom's Favor (QS!)
 					coord = { 55.0, 24.2, BLADES_EDGE_MOUNTAINS },
 					races = ALLIANCE_ONLY,
 					cr = 20753,	-- Dorgok
@@ -2108,7 +2108,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(70, 70, 20),
 				})),
 				q(10825, {	-- The Truth Unorbed
-					provider = { "i", 31489 },	-- Orb of the Grishna
+					qs = 31489,	-- Orb of the Grishna (QS!)
 					crs = {
 						19990,	-- Grishna Scorncrow
 						19989,	-- Grishna Harbinger
@@ -2159,7 +2159,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10524, {	-- Thunderlord Clan Artifacts
-					provider = { "i", 30431 },	-- Thunderlord Clan Artifact
+					qs = 30431,	-- Thunderlord Clan Artifact (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						19995,	-- Bladespire Brute

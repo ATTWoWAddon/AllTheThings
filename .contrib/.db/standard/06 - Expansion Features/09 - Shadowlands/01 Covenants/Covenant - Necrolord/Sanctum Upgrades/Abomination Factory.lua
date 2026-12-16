@@ -1403,7 +1403,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 									q(58379, {	-- Construct Part: Indomitable Hide
 										sourceQuests = { 60048 },	-- Stitching Time
-										provider = { "i", 174070 },	-- Indomitable Hide
+										qs = 174070,	-- Indomitable Hide (QS!)
 										repeatable = true,
 										groups = {
 											i(183475),	-- Indomitable Hide
@@ -1411,7 +1411,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									}),
 									q(58376, {	-- Construct Part: Necromantic Oil
 										sourceQuests = { 60048 },	-- Stitching Time
-										provider = { "i", 174076 },	-- Necromantic Oil
+										qs = 174076,	-- Necromantic Oil (QS!)
 										repeatable = true,
 										groups = {
 											i(183519),	-- Necromantic Oil

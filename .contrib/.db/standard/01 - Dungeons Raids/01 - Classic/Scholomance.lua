@@ -311,7 +311,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			},
 			q(5582, {	-- Healthy Dragon Scale
 				sourceQuest = 5529,	-- Plagued Hatchlings
-				provider = { "i", 13920 },	-- Healthy Dragon Scale
+				qs = 13920,	-- Healthy Dragon Scale (QS!)
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,

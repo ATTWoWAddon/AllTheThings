@@ -296,7 +296,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							}),
 							q(74576, {	-- Restored Hakkari Bijou
 								description = " Collect both, combine them & deliver them to Rin'wosho in Zandalar at 55.0 86.8",
-								provider = { "i", 203737 },	-- Restored Hakkari Bijou
+								qs = 203737,	-- Restored Hakkari Bijou (QS!)
 								coord = { 55.0, 86.8, DAZARALOR },
 							}),
 							q(74697, {	-- Sandfury, Skullsplitter, and Bloodscalp Coins

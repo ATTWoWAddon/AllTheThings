@@ -163,34 +163,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 				-- TODO: Some masks still have their old quests, and something is funky with criteria of mask of the long night, WIP on Blizzard's end maybe? v0v
 				q(86153, {	-- Faceless Mask of the Dark Imagination
 					-- sourceQuests = { ?? },	-- ??
-					provider = { "i", 232919 },	-- Faceless Mask of the Dark Imagination (QI!/QS!)
+					qs = 232919,	-- Faceless Mask of the Dark Imagination (QI!/QS!) (QS!)
 				}),
 				q(86801, {	-- Faceless Mask of Multitudes
-					provider = { "i", 235414 },	-- Faceless Mask of Multitudes (QS!/QI!)
+					qs = 235414,	-- Faceless Mask of Multitudes (QS!/QI!) (QS!)
 				}),
 				q(86152, {	-- Faceless Mask of the Daredevil
 					-- sourceQuests = { 90529 },	-- hqt?
-					provider = { "i", 232918 },	-- Faceless Mask of the Daredevil (QS!/QI!)
+					qs = 232918,	-- Faceless Mask of the Daredevil (QS!/QI!) (QS!)
 				}),
 				q(86151, {	-- Faceless Mask of the Burned Bridge
 					-- sourceQuests = { 90530 },	-- hqt?
-					provider = { "i", 232917 },	-- Faceless Mask of the Burned Bridge (QI!/QS!)
+					qs = 232917,	-- Faceless Mask of the Burned Bridge (QI!/QS!) (QS!)
 				}),
 				q(86155, {	-- Faceless Mask of the Long Night
 					-- sourceQuests = { ?? },	-- ??
-					provider = { "i", 232921 },	-- Faceless Mask of the Long Night (QI!/QS!)
+					qs = 232921,	-- Faceless Mask of the Long Night (QI!/QS!) (QS!)
 				}),
 				q(86154, {	-- Faceless Mask of the Pained
 					-- sourceQuests = { ?? },	-- ??
-					provider = { "i", 232920 },	-- Faceless Mask of the Pained (QI!/QS!)
+					qs = 232920,	-- Faceless Mask of the Pained (QI!/QS!) (QS!)
 				}),
 				q(88652, {	-- Faceless Mask of the Nemesis
 					-- sourceQuests = { ?? },	-- ??
-					provider = { "i", 237434 },	-- Faceless Mask of the Nemesis (QI!/QS!)
+					qs = 237434,	-- Faceless Mask of the Nemesis (QI!/QS!) (QS!)
 				}),
 				q(88903, {	-- Faceless Mask of Vengeance
 					-- sourceQuests = { ?? },	-- ??
-					provider = { "i", 238260 },	-- Faceless Mask of Vengeance (QI!/QS!)
+					qs = 238260,	-- Faceless Mask of Vengeance (QI!/QS!) (QS!)
 				}),
 			}),
 			n(RARES, {

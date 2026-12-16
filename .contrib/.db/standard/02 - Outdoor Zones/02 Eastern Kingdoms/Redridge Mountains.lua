@@ -519,7 +519,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			q(26519, {	-- He Who Controls the Ettins
 				description = "Once obtained, the Quest has to be completed. It can't be abandoned.",
 				sourceQuest = 26512,	-- Tuning the Gnomecorder
-				provider = { "i", 58898 },	-- Dirt-Stained Scroll (QS!)
+				qs = 58898,	-- Dirt-Stained Scroll (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = {

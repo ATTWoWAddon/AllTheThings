@@ -1234,7 +1234,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			}),
 			q(25647, {	-- Illegible Orc Letter
 				sourceQuest = 25640,	-- Bombs Away: Windshear Mine
-				provider = { "i", 55181 },	-- Illegible Orc Letter
+				qs = 55181,	-- Illegible Orc Letter (QS!)
 				coord = { 72.3, 61.7, STONETALON_MOUNTAINS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1636,7 +1636,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				},
 			}),
 			q(26016, {	-- Orders from Base Camp
-				provider = { "i", 56474 },	-- Orders from Base Camp
+				qs = 56474,	-- Orders from Base Camp (QS!)
 				timeline = { ADDED_4_0_3, REMOVED_5_0_4 },
 				races = HORDE_ONLY,
 				crs = { 41937 },	-- Marshal Paltrow

@@ -809,7 +809,7 @@ maproot(PANDARIA, {
 			}),
 			n(QUESTS, {
 				q(32621, {	-- Lightning Steel
-					provider = { "i", 94721 },	-- Strange Metal Ingot
+					qs = 94721,	-- Strange Metal Ingot (QS!)
 					coord = { 57.6, 33.8, ISLE_OF_THUNDER },
 					requireSkill = BLACKSMITHING,
 					groups = {

@@ -2080,7 +2080,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(36477, {	-- Ring of Promises
-				provider = { "i", 116068 },	-- Ring of Promises
+				qs = 116068,	-- Ring of Promises (QS!)
 				coord = { 74.8, 33.4, DARKMOON_ISLAND },	-- Entrance
 				timeline = { ADDED_6_0_2 },
 				cr = 85531,	-- Erinys

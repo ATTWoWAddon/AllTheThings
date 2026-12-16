@@ -1248,7 +1248,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			}),
 			q(80312, {	-- Gasping Plea
 				sourceQuests = { 81797 },	-- Targeted Recon
-				provider = { "i", 217352 },	-- Gasping Fish (QI!)
+				qs = 217352,	-- Gasping Fish (QS!)
 				groups = {
 					objective(2, {	-- 0/1 Gasping Fish
 						provider = { "i", 217352 },	-- Gasping Fish
@@ -1943,7 +1943,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		------ Miscellaneous ------
 		q(79554, {	-- Holy Hydrocarbons
-			provider = { "i", 217388 },	-- Crate of Devotional Candles (QS!/QI!)
+			qs = 217388,	-- Crate of Devotional Candles (QS!/QI!) (QS!)
 			qi = 217388,	-- Crate of Devotional Candles (PQI!)
 			groups = {
 				objective(1, {	-- 0/8 Devotional Candle
@@ -1952,12 +1952,12 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		q(79221, {	-- The Unusual Bug
-			provider = { "i", 212331 },	-- The Unusual Bug (QS!/QI!)
+			qs = 212331,	-- The Unusual Bug (QS!/QI!) (QS!)
 			coord = { 67.2, 21.8, HALLOWFALL },
 			maps = { AZJ_KAHET },
 		}),
 		q(81640, {	-- Tenir and the Order of Night
-			provider = { "i", 219384 },	-- Umbral Eggplant (QS!/QI!)
+			qs = 219384,	-- Umbral Eggplant (QS!/QI!) (QS!)
 			maps = { ISLE_OF_DORN },
 		}),
 		q(82894, {	-- The Price of Hope

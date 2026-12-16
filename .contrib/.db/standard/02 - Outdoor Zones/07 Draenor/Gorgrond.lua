@@ -2102,21 +2102,21 @@ maproot(DRAENOR, GORGROND, {
 				races = ALLIANCE_ONLY,
 			},{
 				q(36092, {	-- Proof of Strength: Ancient Branch (A)
-					provider = { "i", 114029 },	-- Ancient Branch
+					qs = 114029,	-- Ancient Branch (QS!)
 					crs = {
 						81630,	-- Bloom Defender
 						81005,	-- Silent Watcher
 					},
 				}),
 				q(36103, {	-- Proof of Strength: Basilisk Scale (A)
-					provider = { "i", 114035 },	-- Basilisk Scale
+					qs = 114035,	-- Basilisk Scale (QS!)
 					crs = {
 						85694,	-- Mire Basilisk
 						74962,	-- Stoneshamble Basilisk
 					},
 				}),
 				q(36084, {	-- Proof of Strength: Botani Bloom (A)
-					provider = { "i", 114024 },	-- Botani Bloom
+					qs = 114024,	-- Botani Bloom (QS!)
 					crs = {
 						80696,	-- Botani Greensworn
 						81631,	-- Botani Grovetender
@@ -2127,7 +2127,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36105, {	-- Proof of Strength: Elemental Crystal (A)
-					provider = { "i", 114037 },	-- Elemental Crystal
+					qs = 114037,	-- Elemental Crystal (QS!)
 					crs = {
 						78257,	-- Abyssal Earthwarden
 						86439,	-- Earthen Fury
@@ -2137,7 +2137,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(35944, {	-- Proof of Strength: Goren Tooth (A)
-					provider = { "i", 113586 },	-- Acid-Stained Goren Tooth
+					qs = 113586,	-- Acid-Stained Goren Tooth (QS!)
 					crs = {
 						81729,	-- Enraged Gembiter
 						80690,	-- Goren Gouger
@@ -2145,7 +2145,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36081, {	-- Proof of Strength: Gronn Eye (A)
-					provider = { "i", 114022 },	-- Gronn Eye
+					qs = 114022,	-- Gronn Eye (QS!)
 					crs = {
 						81246,	-- Canyon Boulderbreaker
 						80689,	-- Gronn Rockthrower
@@ -2153,22 +2153,22 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36078, {	-- Proof of Strength: Gronnling Scale (A)
-					provider = { "i", 114020 },	-- Gronnling Scale
+					qs = 114020,	-- Gronnling Scale (QS!)
 					crs = {
 						81207,	-- Drywind Bonepicker
 						80685,	-- Gronnling Bonebreaker
 					},
 				}),
 				q(36075, {	-- Proof of Strength: Ogron Horn (A)
-					provider = { "i", 114018 },	-- Worn Ogron Horn
+					qs = 114018,	-- Worn Ogron Horn (QS!)
 					cr = 81240,	-- Ogron Spinecrusher
 				}),
 				q(36090, {	-- Proof of Strength: Orc Thorn (A)
-					provider = { "i", 114026 },	-- Orc Thorn
+					qs = 114026,	-- Orc Thorn (QS!)
 					cr = 81617,	-- Infested Orc
 				}),
 				q(36096, {	-- Proof of Strength: Ravager Claw (A)
-					provider = { "i", 114031 },	-- Ravager Claw
+					qs = 114031,	-- Ravager Claw (QS!)
 					crs = {
 						85516,	-- Cliffscar Ravager
 						83517,	-- Stoneshard Ravager
@@ -2178,7 +2178,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36098, {	-- Proof of Strength: Wasp Stinger (A)
-					provider = { "i", 114033 },	-- Wasp Stinger
+					qs = 114033,	-- Wasp Stinger (QS!)
 					crs = {
 						84852,	-- Heartsting Pollinator
 						85695,	-- Mistcreep Stinger
@@ -2192,21 +2192,21 @@ maproot(DRAENOR, GORGROND, {
 				races = HORDE_ONLY,
 			},{
 				q(36094, {	-- Proof of Strength: Ancient Branch (H)
-					provider = { "i", 114030 },	-- Ancient Branch
+					qs = 114030,	-- Ancient Branch (QS!)
 					crs = {
 						81630,	-- Bloom Defender
 						81005,	-- Silent Watcher
 					},
 				}),
 				q(36104, {	-- Proof of Strength: Basilisk Scale (H)
-					provider = { "i", 114036 },	-- Basilisk Scale
+					qs = 114036,	-- Basilisk Scale (QS!)
 					crs = {
 						85694,	-- Mire Basilisk
 						74962,	-- Stoneshamble Basilisk
 					},
 				}),
 				q(36086, {	-- Proof of Strength: Botani Bloom (H)
-					provider = { "i", 114025 },	-- Botani Bloom
+					qs = 114025,	-- Botani Bloom (QS!)
 					crs = {
 						80696,	-- Botani Greensworn
 						81631,	-- Botani Grovetender
@@ -2217,7 +2217,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36106, {	-- Proof of Strength: Elemental Crystal (H)
-					provider = { "i", 114038 },	-- Elemental Crystal
+					qs = 114038,	-- Elemental Crystal (QS!)
 					crs = {
 						78257,	-- Abyssal Earthwarden
 						86439,	-- Earthen Fury
@@ -2227,7 +2227,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(35948, {	-- Proof of Strength: Goren Tooth (H)
-					provider = { "i", 113590 },	-- Acid-Stained Goren Tooth
+					qs = 113590,	-- Acid-Stained Goren Tooth (QS!)
 					crs = {
 						81729,	-- Enraged Gembiter
 						80690,	-- Goren Gouger
@@ -2235,7 +2235,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36083, {	-- Proof of Strength: Gronn Eye (H)
-					provider = { "i", 114023 },	-- Gronn Eye
+					qs = 114023,	-- Gronn Eye (QS!)
 					crs = {
 						81246,	-- Canyon Boulderbreaker
 						80689,	-- Gronn Rockthrower
@@ -2243,22 +2243,22 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36080, {	-- Proof of Strength: Gronnling Scale (H)
-					provider = { "i", 114021 },	-- Gronnling Scale
+					qs = 114021,	-- Gronnling Scale (QS!)
 					crs = {
 						81207,	-- Drywind Bonepicker
 						80685,	-- Gronnling Bonebreaker
 					},
 				}),
 				q(36076, {	-- Proof of Strength: Ogron Horn (H)
-					provider = { "i", 114019 },	-- Worn Ogron Horn
+					qs = 114019,	-- Worn Ogron Horn (QS!)
 					cr = 81240,	-- Ogron Spinecrusher
 				}),
 				q(36091, {	-- Proof of Strength: Orc Thorn (H)
-					provider = { "i", 114027 },	-- Orc Thorn
+					qs = 114027,	-- Orc Thorn (QS!)
 					cr = 81617,	-- Infested Orc
 				}),
 				q(36097, {	-- Proof of Strength: Ravager Claw (H)
-					provider = { "i", 114032 },	-- Ravager Claw
+					qs = 114032,	-- Ravager Claw (QS!)
 					crs = {
 						85516,	-- Cliffscar Ravager
 						83517,	-- Stoneshard Ravager
@@ -2268,7 +2268,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36101, {	-- Proof of Strength: Wasp Stinger (H)
-					provider = { "i", 114034 },	-- Wasp Stinger
+					qs = 114034,	-- Wasp Stinger (QS!)
 					crs = {
 						84852,	-- Heartsting Pollinator
 						85695,	-- Mistcreep Stinger
@@ -2596,14 +2596,14 @@ maproot(DRAENOR, GORGROND, {
 			q(35642, {	-- Mysterious Pod (A)
 				description = "Must have accepted or completed |cFF4A54E8Scout Forensics|r in order to obtain the item that starts the Quest.",
 				sourceQuest = 35633,	-- Scout Forensics
-				provider = { "i", 113260 },	-- Glowing Red Pod (QS!)
+				qs = 113260,	-- Glowing Red Pod (QS!)
 				races = ALLIANCE_ONLY,
 				cr = 80714,	-- Fungal Lurcher
 			}),
 			q(35021, {	-- Mysterious Pod (H)
 				description = "Must have accepted or completed |cFFE50D12Basic Skulltaking|r in order to obtain the item that starts the Quest.",
 				sourceQuest = 35016,	-- Basic Skulltaking
-				provider = { "i", 112378 },	-- Glowing Red Pod (QS!)
+				qs = 112378,	-- Glowing Red Pod (QS!)
 				races = HORDE_ONLY,
 				cr = 80714,	-- Fungal Lurcher
 			}),
@@ -2985,7 +2985,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(36502, {	-- Trophy of Glory: Biolante (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 116159 },	-- Writhing Green Tendril (QS!)
+				qs = 116159,	-- Writhing Green Tendril (QS!)
 				coords = {
 					{ 60.5, 54.4, GORGROND },
 					{ 61.4, 53.0, GORGROND },
@@ -2997,7 +2997,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(36503, {	-- Trophy of Glory: Biolante (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 116160 },	-- Writhing Green Tendril (QS!)
+				qs = 116160,	-- Writhing Green Tendril (QS!)
 				coords = {
 					{ 60.5, 54.4, GORGROND },
 					{ 61.4, 53.0, GORGROND },
@@ -3009,7 +3009,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35816, {	-- Trophy of Glory: Charl Doomwing (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113457 },	-- Fang of the Doomwing
+				qs = 113457,	-- Fang of the Doomwing (QS!)
 				coords = {
 					{ 47.9, 46.3, GORGROND },
 					{ 46.1, 46.8, GORGROND },
@@ -3020,7 +3020,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35815, {	-- Trophy of Glory: Charl Doomwing (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113456 },	-- Fang of the Doomwing
+				qs = 113456,	-- Fang of the Doomwing (QS!)
 				coords = {
 					{ 47.9, 46.3, GORGROND },
 					{ 46.1, 46.8, GORGROND },
@@ -3031,7 +3031,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35812, {	-- Trophy of Glory: Crater Lord Igneous (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113449 },	-- Chunk of Crater Lord
+				qs = 113449,	-- Chunk of Crater Lord (QS!)
 				coords = {
 					{ 42.9, 59.3, GORGROND },
 					{ 43.9, 59.8, GORGROND },
@@ -3041,7 +3041,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35811, {	-- Trophy of Glory: Crater Lord Igneous (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113448 },	-- Chunk of Crater Lord
+				qs = 113448,	-- Chunk of Crater Lord (QS!)
 				coords = {
 					{ 42.9, 59.3, GORGROND },
 					{ 43.9, 59.8, GORGROND },
@@ -3051,49 +3051,49 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35809, {	-- Trophy of Glory: Dessicus (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113446 },	-- Globe of Dead Water
+				qs = 113446,	-- Globe of Dead Water (QS!)
 				coord = { 38.8, 51.1, GORGROND },
 				races = ALLIANCE_ONLY,
 				cr = 81529,	-- Dessicus
 			}),
 			q(35810, {	-- Trophy of Glory: Dessicus (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113447 },	-- Globe of Dead Water
+				qs = 113447,	-- Globe of Dead Water (QS!)
 				coord = { 38.8, 51.1, GORGROND },
 				races = HORDE_ONLY,
 				cr = 81529,	-- Dessicus
 			}),
 			q(35808, {	-- Trophy of Glory: Erosian (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113445 },	-- Crystallized Steam
+				qs = 113445,	-- Crystallized Steam (QS!)
 				coord = { 51.8, 41.6, GORGROND },
 				races = ALLIANCE_ONLY,
 				cr = 81540,	-- Erosian the Violent
 			}),
 			q(35807, {	-- Trophy of Glory: Erosian (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113444 },	-- Crystallized Steam
+				qs = 113444,	-- Crystallized Steam (QS!)
 				coord = { 51.8, 41.6, GORGROND },
 				races = HORDE_ONLY,
 				cr = 81540,	-- Erosian the Violent
 			}),
 			q(35813, {	-- Trophy of Glory: Fungal Praetorian (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113453 },	-- Precious Mushroom
+				qs = 113453,	-- Precious Mushroom (QS!)
 				coord = { 58.0, 63.7, GORGROND },
 				races = ALLIANCE_ONLY,
 				cr = 80785,	-- Fungal Praetorian
 			}),
 			q(35814, {	-- Trophy of Glory: Fungal Praetorian (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113454 },	-- Precious Mushroom
+				qs = 113454,	-- Precious Mushroom (QS!)
 				coord = { 58.0, 63.7, GORGROND },
 				races = HORDE_ONLY,
 				cr = 80785,	-- Fungal Praetorian
 			}),
 			q(35820, {	-- Trophy of Glory: Khargax the Devourer (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113461 },	-- Shimmering Scale
+				qs = 113461,	-- Shimmering Scale (QS!)
 				coords = {
 					{ 52.3, 67.9, GORGROND },
 					{ 51.5, 67.1, GORGROND },
@@ -3108,7 +3108,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35819, {	-- Trophy of Glory: Khargax the Devourer (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113460 },	-- Shimmering Scale
+				qs = 113460,	-- Shimmering Scale (QS!)
 				coords = {
 					{ 52.3, 67.9, GORGROND },
 					{ 51.5, 67.1, GORGROND },
@@ -3123,7 +3123,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35817, {	-- Trophy of Glory: Roardan the Sky Terror (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113458 },	-- Ebony Feather
+				qs = 113458,	-- Ebony Feather (QS!)
 				coords = {
 					{ 61.7, 61.7, GORGROND },
 					{ 53.0, 63.1, GORGROND },
@@ -3134,7 +3134,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35818, {	-- Trophy of Glory: Roardan the Sky Terror (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113459 },	-- Ebony Feather
+				qs = 113459,	-- Ebony Feather (QS!)
 				coords = {
 					{ 61.7, 61.7, GORGROND },
 					{ 53.0, 63.1, GORGROND },

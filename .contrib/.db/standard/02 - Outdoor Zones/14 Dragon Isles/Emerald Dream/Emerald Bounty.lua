@@ -99,7 +99,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 			n(QUESTS,{
 				q(78172, {	-- Mysterious Seeds
 					-- sourceQuests = { xx },	-- xx
-					provider = { "i", 210050 },	-- Mysterious Seeds
+					qs = 210050,	-- Mysterious Seeds (QS!)
 				}),
 				q(77209, {	-- Seed Legacy
 					sourceQuests = { 78172 },	-- Mysterious Seeds

@@ -658,7 +658,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			q(27574, {	-- I Never Forget a Face
 				description = "Available while Lord Godfrey is at your side. Once you complete |cFFFFD700On Her Majesty's Secret Service|r, this quest becomes unobtainable.|r",
 				altQuests = { 27594 },	-- On Her Majesty's Secret Service
-				provider = { "i", 61505 },	-- Partially Digested Head
+				qs = 61505,	-- Partially Digested Head (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				cr = 45896,	-- Marsh Crocolisk

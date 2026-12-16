@@ -112,7 +112,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				lvl = 50,
 			})),
 			q(522, {	-- Assassin's Contract
-				provider = { "i", 3668 },	-- Assassin's Contract
+				qs = 3668,	-- Assassin's Contract (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
@@ -630,7 +630,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 			}),
 			q(6681, {	-- The Manor, Ravenholdt
 				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
-				provider = { "i", 17126 },	-- Seal of Ravenholdt
+				qs = 17126,	-- Seal of Ravenholdt (QS!)
 				qi = 17125,	-- Seal of Ravenholdt (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				classes = { ROGUE },

@@ -903,7 +903,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				description = "The item that starts this quest can be looted from any treasure chest or rare in Korthia.",
 				sourceQuests = { 63662 },	-- Mysteries of the Maw
 				altQuests = { 64567 },	-- The Missing Scholar
-				provider = { "i", 187177 },	-- Researching Korthian Relics
+				qs = 187177,	-- Researching Korthian Relics (QS!)
 				isBreadcrumb = true,
 			}),
 			q(64567, {	-- The Missing Scholar
@@ -993,7 +993,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			q(63757, {	-- Looting the Looters
 				sourceQuests = { 63755 },	-- A Matter of Urgency
-				provider = { "i", 185915 },	-- Korthian Artifact
+				qs = 185915,	-- Korthian Artifact (QS!)
 				crs = { 177204 },	-- Mawsworn Interrogator
 				groups = {
 					i(185831),	-- Axe of Storms (QI!)
@@ -1033,7 +1033,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			q(63763, {	-- They Could Be Anyone
 				sourceQuests = { 63762 },	-- Under the Illusion
-				provider = { "i", 185740 },	-- Head of Azodius
+				qs = 185740,	-- Head of Azodius (QS!)
 				coord = { 56.5, 17.4, KORTHIA },
 				crs = { 177243 },	-- Azodius
 			}),
@@ -1081,7 +1081,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 			q(63892, {	-- Diviner's Rune Chits
 				description = "The item that starts this quest and the Rune Chits themselves can drop from Korthian treasures.",
 				sourceQuests = { 64506 },	-- What Must Be Found
-				provider = { "i", 187055 },	-- Pouch of Rune Chits
+				qs = 187055,	-- Pouch of Rune Chits (QS!)
 				cost = { { "i", 185962, 20 } },	-- 20x Rune Chit
 				groups = {
 					i(187154),	-- Ancient Korthian Runes (TOY!)
@@ -1116,12 +1116,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			q(63924, {	-- Gorak Claw Fetish
 				sourceQuests = { 64511 },	-- Missing Relics
-				provider = { "i", 187150 },	-- Gorak Claw Fetish
+				qs = 187150,	-- Gorak Claw Fetish (QS!)
 				coord = { 43.5, 57.4, KORTHIA },
 			}),
 			q(63921, {	-- Ring of Self Reflection
 				sourceQuests = { 64511 },	-- Missing Relics
-				provider = { "i", 187119 },	-- Ring of Self-Reflection
+				qs = 187119,	-- Ring of Self-Reflection (QS!)
 				coord = { 43.8, 76.9, KORTHIA },
 				groups = {
 					i(187140),	-- Ring of Duplicity (TOY!)
@@ -1129,12 +1129,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			q(63910, {	-- The Netherstar
 				sourceQuests = { 64511 },	-- Missing Relics
-				provider = { "i", 187052 },	-- The Netherstar
+				qs = 187052,	-- The Netherstar (QS!)
 				coord = { 40.6, 41.3, KORTHIA },
 			}),
 			q(63909, {	-- Guise of the Changeling
 				sourceQuests = { 64511 },	-- Missing Relics
-				provider = { "i", 187047 },	-- Guise of the Changeling
+				qs = 187047,	-- Guise of the Changeling (QS!)
 				coord = { 41.2, 43.2, KORTHIA },
 				groups = {
 					i(187155),	-- Guise of the Changeling (TOY!)
@@ -1156,7 +1156,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(63917, {	-- Everliving Statuette
-				provider = { "i", 187103 },	-- Everliving Statuette
+				qs = 187103,	-- Everliving Statuette (QS!)
 				coord = { 39.3, 52.4, KORTHIA },
 				minReputation = { FACTION_THE_ARCHIVISTS_CODEX, 3 },	-- Tier 3
 				cost = { { "i", 186718, 1 } },	-- Teleporter Repair Kit
@@ -1171,7 +1171,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			q(63918, {	-- Obelisk of Dark Tidings
-				provider = { "i", 187104 },	-- Obelisk of Dark Tidings
+				qs = 187104,	-- Obelisk of Dark Tidings (QS!)
 				coord = { 45.0, 35.5, KORTHIA },
 				minReputation = { FACTION_THE_ARCHIVISTS_CODEX, 3 },	-- Tier 3
 				cost = { { "i", 186718, 1 } },	-- Teleporter Repair Kit
@@ -1288,7 +1288,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			q(64530, {	-- Gravewing Crystal
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187283 },	-- Gravewing Crystal
+				qs = 187283,	-- Gravewing Crystal (QS!)
 				coord = { 46.3, 79.7, KORTHIA },
 				customCollect = "SL_COV_VEN",
 				groups = {
@@ -1303,7 +1303,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			q(64529, {	-- Intact Aquilon Core
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187282 },	-- Intact Aquilon Core
+				qs = 187282,	-- Intact Aquilon Core (QS!)
 				coord = { 46.9, 35.1, KORTHIA },
 				customCollect = "SL_COV_KYR",
 				groups = {
@@ -1370,11 +1370,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 			}),
 			q(64513, {	-- Ve'rayn's Head
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187264 },	-- Ve'rayn's Head
+				qs = 187264,	-- Ve'rayn's Head (QS!)
 			}),
 			q(64528, {	-- Wilderling Saddle
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187281 },	-- Wilderling Saddle
+				qs = 187281,	-- Wilderling Saddle (QS!)
 				coord = { 33.1, 39.5, KORTHIA },
 				customCollect = "SL_COV_NFA",
 				groups = {
@@ -1388,22 +1388,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 		},{
 			q(64549, {	-- Legend of the Animaswell [Night Fae]
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187423 },	-- Legend of the Animaswell
+				qs = 187423,	-- Legend of the Animaswell (QS!)
 				customCollect = "SL_COV_NFA",	-- Night Fae
 			}),
 			q(64551, {	-- Legend of the Animaswell [Necrolord]
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187424 },	-- Legend of the Animaswell
+				qs = 187424,	-- Legend of the Animaswell (QS!)
 				customCollect = "SL_COV_NEC",	-- Necrolord
 			}),
 			q(64552, {	-- Legend of the Animaswell [Kyrian]
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187426 },	-- Legend of the Animaswell
+				qs = 187426,	-- Legend of the Animaswell (QS!)
 				customCollect = "SL_COV_KYR",	-- Kyrian
 			}),
 			q(64553, {	-- Legend of the Animaswell [Venthyr]
 				sourceQuests = { 64556 },	-- In Need of Assistance
-				provider = { "i", 187428 },	-- Legend of the Animaswell
+				qs = 187428,	-- Legend of the Animaswell (QS!)
 				customCollect = "SL_COV_VEN",	-- Venthyr
 			}),
 		})),

@@ -275,12 +275,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9304, {	-- Document from the Front
-				provider = { "i", 22975 },	-- A Smudged Document
+				qs = 22975,	-- A Smudged Document (QS!)
 				qi = 22948,	-- A Smudged Document (PQI!)
 				lvl = 45,
 			}),
 			q(9301, {	-- Envelope from the Front
-				provider = { "i", 22970 },	-- A Bloodstained Envelope
+				qs = 22970,	-- A Bloodstained Envelope (QS!)
 				qi = 22930,	-- A Bloodstained Envelope (PQI!)
 				lvl = 45,
 			}),
@@ -430,7 +430,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9295, {	-- Letter from the Front
-				provider = { "i", 22977 },	-- A Torn Letter
+				qs = 22977,	-- A Torn Letter (QS!)
 				qi = 22932,	-- A Torn Letter (PQI!)
 				lvl = 45,
 			}),
@@ -516,12 +516,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				},
 			}),
 			q(9302, {	-- Missive from the Front
-				provider = { "i", 22973 },	-- A Crumpled Missive
+				qs = 22973,	-- A Crumpled Missive (QS!)
 				qi = 22944,	-- A Crumpled Missive (PQI!)
 				lvl = 45,
 			}),
 			q(9299, {	-- Note from the Front
-				provider = { "i", 22972 },	-- A Careworn Note
+				qs = 22972,	-- A Careworn Note (QS!)
 				qi = 22945,	-- A Careworn Note (PQI!)
 				lvl = 45,
 			}),
@@ -544,7 +544,7 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9300, {	-- Page from the Front
-				provider = { "i", 22974 },	-- A Ragged Page
+				qs = 22974,	-- A Ragged Page (QS!)
 				qi = 22946,	-- A Ragged Page (PQI!)
 				lvl = 45,
 			}),

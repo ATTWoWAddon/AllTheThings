@@ -397,58 +397,58 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 				groups = {
 					-- #if NOT ANYCLASSIC
 					q(8547, {	-- Welcome! (Blood Elf)
-						provider = { "i", 20938 },	-- Falconwing Square [Wrath+] / Sunstrider Isle Gift Voucher
+						qs = 20938,	-- Falconwing Square [Wrath+] / Sunstrider Isle Gift Voucher (QS!)
 						timeline = { ADDED_2_0_3 },
 						maps = { EVERSONG_WOODS },
 						races = { BLOODELF },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(12781, {	-- Welcome! (Death Knight)
-						provider = { "i", 39713 },	-- Ebon Hold Gift Voucher
+						qs = 39713,	-- Ebon Hold Gift Voucher (QS!)
 						timeline = { ADDED_3_0_2 },
 						maps = { EASTERN_PLAGUELANDS },
 						classes = { DEATHKNIGHT },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(9278, {	-- Welcome! (Draenei)
-						provider = { "i", 22888 },	-- Azure Watch Gift Voucher
+						qs = 22888,	-- Azure Watch Gift Voucher (QS!)
 						timeline = { ADDED_2_0_3 },
 						maps = { AZUREMYST_ISLE },
 						classes = { DRAENEI },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5841, {	-- Welcome! (Dwarf, Gnome)
-						provider = { "i", 14647 },	-- Kharanos [Wrath+] / Coldridge Valley Gift Voucher
+						qs = 14647,	-- Kharanos [Wrath+] / Coldridge Valley Gift Voucher (QS!)
 						maps = { DUN_MOROGH },
 						races = { DWARF, GNOME },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5805, {	-- Welcome! (Human)
-						provider = { "i", 14646 },	-- Goldshire [Wrath+] / Northshire Gift Voucher
+						qs = 14646,	-- Goldshire [Wrath+] / Northshire Gift Voucher (QS!)
 						maps = { ELWYNN_FOREST },
 						races = { HUMAN },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5842, {	-- Welcome! (Night Elf)
-						provider = { "i", 14648 },	-- Dolanaar [Wrath+] / Shadowglen Gift Voucher
+						qs = 14648,	-- Dolanaar [Wrath+] / Shadowglen Gift Voucher (QS!)
 						maps = { TELDRASSIL },
 						races = { NIGHTELF },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5843, {	-- Welcome! (Orc & Troll)
-						provider = { "i", 14649 },	-- Razor Hill [Wrath+] / Valley of Trials Gift Voucher
+						qs = 14649,	-- Razor Hill [Wrath+] / Valley of Trials Gift Voucher (QS!)
 						maps = { DUROTAR },
 						races = { ORC, TROLL },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5844, {	-- Welcome! (Tauren)
-						provider = { "i", 14650 },	-- Bloodhoof Village [Wrath+] / Camp Narache Gift Voucher
+						qs = 14650,	-- Bloodhoof Village [Wrath+] / Camp Narache Gift Voucher (QS!)
 						maps = { MULGORE },
 						races = { TAUREN },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5847, {	-- Welcome! (Undead)
-						provider = { "i", 14651 },	-- Brill [Wrath+] / Deathknell Gift Voucher
+						qs = 14651,	-- Brill [Wrath+] / Deathknell Gift Voucher (QS!)
 						maps = { TIRISFAL_GLADES },
 						races = { UNDEAD },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately

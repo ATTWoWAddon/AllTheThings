@@ -1054,7 +1054,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44159, {	-- A Ticket for Marin
 								sourceQuest = 44180,	-- Champion: Marin Noggenfogger
-								provider = { "i", 140774 },	-- Vault Ticket
+								qs = 140774,	-- Vault Ticket (QS!)
 								coord = { 30.5, 70.4, THE_HALL_OF_SHADOWS },
 								isWeekly = true,
 							}),

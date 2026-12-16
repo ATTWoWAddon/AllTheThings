@@ -251,43 +251,43 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 			}),
 			-- Evoker Tablets
 			q(74866, {	-- Journal Entry: Experiments (A)
-				provider = { "i", 204200 },	-- Journal Entry: Experiments [A]
+				qs = 204200,	-- Journal Entry: Experiments [A] (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(73110, {	-- Journal Entry: Experiments (H)
-				provider = { "i", 202329 },	-- Journal Entry: Experiments [H]
+				qs = 202329,	-- Journal Entry: Experiments [H] (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(73113, {	-- Journal Entry: Relics (A)
-				provider = { "i", 202335 },	-- Journal Entry: Relics [A]
+				qs = 202335,	-- Journal Entry: Relics [A] (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(74880, {	-- Journal Entry: Relics (H)
-				provider = { "i", 204221 },	-- Journal Entry: Relics [H]
+				qs = 204221,	-- Journal Entry: Relics [H] (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(73109, {	-- Receiving Stone: Final Warning (A)
-				provider = { "i", 202328 },	-- Receiving Stone: Final Warning [A]
+				qs = 202328,	-- Receiving Stone: Final Warning [A] (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(74900, {	-- Receiving Stone: Final Warning (H)
-				provider = { "i", 204250 },	-- Receiving Stone: Final Warning [H]
+				qs = 204250,	-- Receiving Stone: Final Warning [H] (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(73107, {	-- Sending Stone: Initial Report (A)
-				provider = { "i", 202326 },	-- Sending Stone: Initial Report [A]
+				qs = 202326,	-- Sending Stone: Initial Report [A] (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(74902, {	-- Sending Stone: Initial Report (H)
-				provider = { "i", 204252 },	-- Sending Stone: Initial Report [H]
+				qs = 204252,	-- Sending Stone: Initial Report [H] (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(72944, {	-- Sending Stone: Protest (A)
-				provider = { "i", 202203 },	-- Sending Stone: Protest [A]
+				qs = 202203,	-- Sending Stone: Protest [A] (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(74901, {	-- Sending Stone: Protest (H)
-				provider = { "i", 204251 },	-- Sending Stone: Protest [H]
+				qs = 204251,	-- Sending Stone: Protest [H] (QS!)
 				races = HORDE_ONLY,
 			}),
 			-- Envoy

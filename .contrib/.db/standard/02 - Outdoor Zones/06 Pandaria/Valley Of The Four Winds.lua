@@ -365,7 +365,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			}),
 			q(30275, {	-- A Crocolisk Tale
 				description = "Kill Manglemaw at the Pools of Purity to spawn Manglemaw's Mother.",
-				provider = { "i", 79238 },	-- Enormous Crocolisk Tail
+				qs = 79238,	-- Enormous Crocolisk Tail (QS!)
 				coord = { 57.7, 25.9, VALLEY_OF_THE_FOUR_WINDS },
 				crs = {
 					58754,	-- Manglemaw
@@ -811,7 +811,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 			}),
 			q(29758, {	-- Guess Whose Back
-				provider = { "i", 83767 },	-- Krosh's Back
+				qs = 83767,	-- Krosh's Back (QS!)
 				coord = { 64.5, 25.7, VALLEY_OF_THE_FOUR_WINDS },
 				crs = { 56833 },	-- Krosh
 			}),

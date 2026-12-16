@@ -265,7 +265,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						65992,	-- Blacktalon Intel
 						65993,	-- Killjoy
 					},
-					provider = { "i", 193874 },	-- Qalashi Plans
+					qs = 193874,	-- Qalashi Plans (QS!)
 					coord = { 63.1, 29.5, THE_WAKING_SHORES },
 				}),
 				q(65996, {	-- Veteran Reinforcements
@@ -1031,7 +1031,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				}),
 				q(66437, {	-- A Key Element
 					sourceQuests = { 69896 },	-- Disastrous Detour
-					provider = { "i", 191904 },	-- Orb of Primal Stone
+					qs = 191904,	-- Orb of Primal Stone (QS!)
 					coord = { 66.5, 57.7, THE_WAKING_SHORES },
 				}),
 				q(66435, {	-- Site Salvage
@@ -1823,7 +1823,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				q(70268, {	-- Memories Revived
 					description = "To obtain this quest, you must enter the vault located at 27, 61. Once inside, head down the stairs and take a left, and then another left into the room. This room will have a bookshelf on it with the item to start this quest.",
 					sourceQuests = { 70134 },	-- Memories
-					provider = { "i", 198661 },	-- Partially Destroyed Diary
+					qs = 198661,	-- Partially Destroyed Diary (QS!)
 					coord = { 23.0, 60.0, THE_WAKING_SHORES },
 					groups = {
 						objective(1, {	-- 0/1 Partially Destroyed Diary
@@ -1942,22 +1942,22 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				}),
 				q(70175, {	-- Broken Banding
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 198475 },	-- Broken Banding
+					qs = 198475,	-- Broken Banding (QS!)
 					coord = { 81.0, 30.4, THE_WAKING_SHORES },
 				}),
 				q(70236, {	-- Dislodged Dragoneye
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 198626 },	-- Dislodged Dragoneye
+					qs = 198626,	-- Dislodged Dragoneye (QS!)
 					coord = { 60.5, 57.9, THE_WAKING_SHORES },
 				}),
 				q(70789, {	-- Finely Carved Wing
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 199841 },	-- Finely Carved Wing
+					qs = 199841,	-- Finely Carved Wing (QS!)
 					coord = { 47.2, 88.6, THE_WAKING_SHORES },
 				}),
 				q(70207, {	-- Tail Fragment
 					sourceQuests = { 70231 },	-- Dialogue with Emilia Bellocq
-					provider = { "i", 198543 },	-- Tail Fragments
+					qs = 198543,	-- Tail Fragments (QS!)
 					coord = { 58.2, 68.3, THE_WAKING_SHORES },
 				}),
 			}),
@@ -2017,7 +2017,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					67700,	-- To The Dragon Isles! [A]
 					65444,	-- To the Dragon Isles! [H]
 				},
-				provider = { "i", 202081 },	-- Dragon Isles Supply Bag
+				qs = 202081,	-- Dragon Isles Supply Bag (QS!)
 			}),
 			q(70994, {	-- Drainage Solutions
 				sourceQuests = { 66114 },	-- For the Benefit of the Queen

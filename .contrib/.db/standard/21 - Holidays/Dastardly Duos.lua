@@ -76,7 +76,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DASTARDLY_DUOS, {
 			}),
 			n(QUESTS, {
 				q(86491, {	-- Dastardly Duos! It's on!
-					provider = { "i", 234449 },	-- Dastardly Invitation
+					qs = 234449,	-- Dastardly Invitation (QS!)
 				}),
 				q(86503, {	-- Who are the Dastardly Duos?
 					sourceQuests = { 86491 },	-- Dastardly Invitation

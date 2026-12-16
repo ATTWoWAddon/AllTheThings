@@ -224,7 +224,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(14082, {	-- Learn to Ride at the Exodar
 					description = "The pamphlet that starts this quest is sent to Draenei in their Mailbox upon reaching the specified level.",
-					provider = { "i", 46879 },	-- Riding Training Pamphlet
+					qs = 46879,	-- Riding Training Pamphlet (QS!)
 					timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 					races = { DRAENEI },
 					lockCriteria = { 1,

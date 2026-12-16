@@ -31,7 +31,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 					},
 				}),
 				q(32295, {	-- An Unusual Tome
-					provider = { "i", 92441 },	-- The Codex of Xerrath
+					qs = 92441,	-- The Codex of Xerrath (QS!)
 					maps = { ISLE_OF_THUNDER },
 				}),
 				q(32307, {	-- Reader for the Dead Tongue

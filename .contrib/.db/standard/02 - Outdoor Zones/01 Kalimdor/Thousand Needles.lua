@@ -254,7 +254,7 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 			}),
 			q(4881, {	-- Assassination Plot
 				description = "The item that starts this quest is dropped by Galak Messengers.",
-				provider = { "i", 12564 },	-- Assassination Note
+				qs = 12564,	-- Assassination Note (QS!)
 				coord = { 21.2, 32.0, THOUSAND_NEEDLES },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,

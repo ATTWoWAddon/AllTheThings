@@ -210,7 +210,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				n(MISSIONS, {
 					mission(1505, {	-- A Good Dust Up
 						q(45172, {	-- To Battle!
-							provider = { "i", 143328 },	-- Battle Report
+							qs = 143328,	-- Battle Report (QS!)
 							-- This is not removed from game; confirmed again in 9.0.5. You get it on the mission table one time per character after gearing up your followers a bit (its an 850 mission).
 							groups = {
 								i(143606, {	-- Satchel of Battlefield Spoils
@@ -228,7 +228,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(152313),	-- Azeroth Invasion Plans [Raid Finder]
 							q(48288, {	-- Antoran High Command [Raid Finder]
-								provider = { "i", 152313 },	-- Azeroth Invasion Plans [Raid Finder]
+								qs = 152313,	-- Azeroth Invasion Plans [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153502),	-- Cache of Antoran Treasures [Raid Finder]
@@ -236,7 +236,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152314),	-- Azeroth Invasion Plans (Normal)
 							q(48295, {	-- Antoran High Command (Normal)
-								provider = { "i", 152314 },	-- Azeroth Invasion Plans [Normal]
+								qs = 152314,	-- Azeroth Invasion Plans [Normal] (QS!)
 								repeatable = true,
 								groups = {
 									i(153504),	-- Cache of Antoran Treasures (Normal)
@@ -244,7 +244,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152315),	-- Azeroth Invasion Plans (Heroic)
 							q(48299, {	-- Antoran High Command (Heroic)
-								provider = { "i", 152315 },	-- Azeroth Invasion Plans [Heroic]
+								qs = 152315,	-- Azeroth Invasion Plans [Heroic] (QS!)
 								repeatable = true,
 								groups = {
 									i(153501),	-- Cache of Antoran Treasures (Heroic)
@@ -252,7 +252,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152316),	-- Azeroth Invasion Plans (Mythic)
 							q(48303, {	-- Antoran High Command (Mythic)
-								provider = { "i", 152316 },	-- Azeroth Invasion Plans [Mythic]
+								qs = 152316,	-- Azeroth Invasion Plans [Mythic] (QS!)
 								repeatable = true,
 								groups = {
 									i(153503),	-- Cache of Antoran Treasures (Mythic)
@@ -284,7 +284,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(152317),	-- Discharged Shock Lance [Raid Finder]
 							q(48292, {	-- The Soulhunter [Raid Finder]
-								provider = { "i", 152317 },	-- Discharged Shock Lance [Raid Finder]
+								qs = 152317,	-- Discharged Shock Lance [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153502),	-- Cache of Antoran Treasures [Raid Finder]
@@ -292,7 +292,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152318),	-- Discharged Shock Lance (Normal)
 							q(48296, {	-- The Soulhunter (Normal)
-								provider = { "i", 152318 },	-- Discharged Shock Lance [Raid Finder]
+								qs = 152318,	-- Discharged Shock Lance [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153504),	-- Cache of Antoran Treasures (Normal)
@@ -300,7 +300,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152319),	-- Discharged Shock Lance (Heroic)
 							q(48300, {	-- The Soulhunter (Heroic)
-								provider = { "i", 152319 },	-- Discharged Shock Lance [Raid Finder]
+								qs = 152319,	-- Discharged Shock Lance [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153501),	-- Cache of Antoran Treasures (Heroic)
@@ -308,7 +308,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152320),	-- Discharged Shock Lance (Mythic)
 							q(48304, {	-- The Soulhunter (Mythic)
-								provider = { "i", 152320 },	-- Discharged Shock Lance [Raid Finder]
+								qs = 152320,	-- Discharged Shock Lance [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153503),	-- Cache of Antoran Treasures (Mythic)
@@ -340,7 +340,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(152321),	-- Sargerei Manifesto [Raid Finder]
 							q(48293, {	-- The Burning Coven [Raid Finder]
-								provider = { "i", 152321 },	-- Sargerei Manifesto [Raid Finder]
+								qs = 152321,	-- Sargerei Manifesto [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153502),	-- Cache of Antoran Treasures [Raid Finder]
@@ -348,7 +348,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152322),	-- Sargerei Manifesto (Normal)
 							q(48297, {	-- The Burning Coven (Normal)
-								provider = { "i", 152322 },	-- Sargerei Manifesto [Raid Finder]
+								qs = 152322,	-- Sargerei Manifesto [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153504),	-- Cache of Antoran Treasures (Normal)
@@ -356,7 +356,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152323),	-- Sargerei Manifesto (Heroic)
 							q(48301, {	-- The Burning Coven (Heroic)
-								provider = { "i", 152323 },	-- Sargerei Manifesto [Raid Finder]
+								qs = 152323,	-- Sargerei Manifesto [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153501),	-- Cache of Antoran Treasures (Heroic)
@@ -364,7 +364,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152324),	-- Sargerei Manifesto (Mythic)
 							q(48305, {	-- The Burning Coven (Mythic)
-								provider = { "i", 152324 },	-- Sargerei Manifesto [Raid Finder]
+								qs = 152324,	-- Sargerei Manifesto [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153503),	-- Cache of Antoran Treasures (Mythic)
@@ -396,7 +396,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(152325),	-- Sanguine Argunite [Raid Finder]
 							q(48294, {	-- The Unmaker [Raid Finder]
-								provider = { "i", 152325 },	-- Sanguine Argunite [Raid Finder]
+								qs = 152325,	-- Sanguine Argunite [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(153502),	-- Cache of Antoran Treasures [Raid Finder]
@@ -404,7 +404,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152326),	-- Sanguine Argunite (Normal)
 							q(48298, {	-- The Unmaker (Normal)
-								provider = { "i", 152326 },	-- Sanguine Argunite [Normal]
+								qs = 152326,	-- Sanguine Argunite [Normal] (QS!)
 								repeatable = true,
 								groups = {
 									i(153504),	-- Cache of Antoran Treasures (Normal)
@@ -412,7 +412,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152327),	-- Sanguine Argunite (Heroic)
 							q(48302, {	-- The Unmaker (Heroic)
-								provider = { "i", 152327 },	-- Sanguine Argunite [Heroic]
+								qs = 152327,	-- Sanguine Argunite [Heroic] (QS!)
 								repeatable = true,
 								groups = {
 									i(153501),	-- Cache of Antoran Treasures (Heroic)
@@ -420,7 +420,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(152328),	-- Sanguine Argunite (Mythic)
 							q(48306, {	-- The Unmaker (Mythic)
-								provider = { "i", 152328 },	-- Sanguine Argunite [Mythic]
+								qs = 152328,	-- Sanguine Argunite [Mythic] (QS!)
 								repeatable = true,
 								groups = {
 									i(153503),	-- Cache of Antoran Treasures (Mythic)
@@ -463,7 +463,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					mission(1503, {	-- Council of War
 						q(45162, {	-- We Brought the Hammer
-							provider = { "i", 142553 },	-- Tuft of Dwarvish Beard
+							qs = 142553,	-- Tuft of Dwarvish Beard (QS!)
 							-- #if BEFORE 11.2.7
 							u = REMOVED_FROM_GAME,	-- until Brawler's Guild comes back someday
 							-- #endif
@@ -477,7 +477,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					mission(1513, {	-- I've Got A Strange Feeling About This
 						q(45312, {	-- You Beat the Ball of Meat
-							provider = { "i", 143590 },	-- Hunk of Meatball
+							qs = 143590,	-- Hunk of Meatball (QS!)
 							-- #if BEFORE 11.2.7
 							u = REMOVED_FROM_GAME,	-- until Brawler's Guild comes back someday
 							-- #endif
@@ -488,7 +488,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					mission(1504, {	-- It's Clean Up Time
 						q(45163, {	-- Clearing Up
-							provider = { "i", 142554 },	-- Broken Handle
+							qs = 142554,	-- Broken Handle (QS!)
 							-- #if BEFORE 11.2.7
 							u = REMOVED_FROM_GAME,	-- until Brawler's Guild comes back someday
 							-- #endif
@@ -499,7 +499,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					mission(1512, {	-- Master of Shadows
 						q(45304, {	-- Attacking the Darkness
-							provider = { "i", 143561 },	-- Exhausted Shadow Candle
+							qs = 143561,	-- Exhausted Shadow Candle (QS!)
 							-- #if BEFORE 11.2.7
 							u = REMOVED_FROM_GAME,	-- until Brawler's Guild comes back someday
 							-- #endif
@@ -507,7 +507,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					mission(1506, {	-- Once More Into the Fray
 						q(45173, {	-- Desperate Times
-							provider = { "i", 143329 },	-- Dire Summons
+							qs = 143329,	-- Dire Summons (QS!)
 							u = REMOVED_FROM_GAME,
 							groups = {
 								un(REMOVED_FROM_GAME, i(143607)),	-- Soldier's Footlocker
@@ -519,7 +519,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					mission(1507, {	-- The Greatest Stage of All
 						q(45179, {	-- Win the Crowd
-							provider = { "i", 143478 },	-- Arena Invitation
+							qs = 143478,	-- Arena Invitation (QS!)
 							u = REMOVED_FROM_GAME,
 							groups = {
 								un(REMOVED_FROM_GAME, i(143607, {	-- Soldier's Footlocker
@@ -540,7 +540,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					mission(1502, {	-- There is no Brawlers Guild
 						q(45111, {	-- Everyone Loves a Good Fight
-							provider = { "i", 142522 },	-- Rude Letter
+							qs = 142522,	-- Rude Letter (QS!)
 							-- #if BEFORE 11.2.7
 							u = REMOVED_FROM_GAME,	-- until Brawler's Guild comes back someday
 							-- #endif
@@ -558,7 +558,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(139480),	-- Corrupted Egg Fragment [Raid Finder]
 							q(43546, {	-- Il'gynoth [Raid Finder]
-								provider = { "i", 139480 },	-- Corrupted Egg Fragment [Raid Finder]
+								qs = 139480,	-- Corrupted Egg Fragment [Raid Finder] (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -567,7 +567,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(139481),	-- Corrupted Egg Fragment (Normal)
 							q(43547, {	-- Il'gynoth (Normal)
-								provider = { "i", 139481 },	-- Corrupted Egg Fragment (Normal)
+								qs = 139481,	-- Corrupted Egg Fragment (Normal) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -576,7 +576,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(139482),	-- Corrupted Egg Fragment (Heroic)
 							q(43548, {	-- Il'gynoth (Heroic)
-								provider = { "i", 139482 },	-- Corrupted Egg Fragment (Heroic)
+								qs = 139482,	-- Corrupted Egg Fragment (Heroic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -585,7 +585,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(139483),	-- Corrupted Egg Fragment (Mythic)
 							q(43549, {	-- Il'gynoth (Mythic)
-								provider = { "i", 139483 },	-- Corrupted Egg Fragment (Mythic)
+								qs = 139483,	-- Corrupted Egg Fragment (Mythic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -604,7 +604,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(140163),	-- Tainted Moonglade Leaf [Raid Finder]
 							q(43902, {	-- Fall of Cenarius [Raid Finder]
-								provider = { "i", 140163 },	-- Tainted Moonglade Leaf [Raid Finder]
+								qs = 140163,	-- Tainted Moonglade Leaf [Raid Finder] (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -613,7 +613,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140165),	-- Tainted Moonglade Leaf (Normal)
 							q(43904, {	-- Fall of Cenarius (Normal)
-								provider = { "i", 140165 },	-- Tainted Moonglade Leaf (Normal)
+								qs = 140165,	-- Tainted Moonglade Leaf (Normal) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -622,7 +622,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140167),	-- Tainted Moonglade Leaf (Heroic)
 							q(43906, {	-- Fall of Cenarius (Heroic)
-								provider = { "i", 140167 },	-- Tainted Moonglade Leaf (Heroic)
+								qs = 140167,	-- Tainted Moonglade Leaf (Heroic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -631,7 +631,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140169),	-- Tainted Moonglade Leaf (Mythic)
 							q(43908, {	-- Fall of Cenarius (Mythic)
-								provider = { "i", 140169 },	-- Tainted Moonglade Leaf (Mythic)
+								qs = 140169,	-- Tainted Moonglade Leaf (Mythic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -650,7 +650,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(140164),	-- Vial of Swirling Shadow [Raid Finder]
 							q(43903, {	-- Xavius [Raid Finder]
-								provider = { "i", 140164 },	-- Vial of Swirling Shadow [Raid Finder]
+								qs = 140164,	-- Vial of Swirling Shadow [Raid Finder] (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -659,7 +659,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140166),	-- Vial of Swirling Shadow (Normal)
 							q(43905, {	-- Xavius (Normal)
-								provider = { "i", 140166 },	-- Vial of Swirling Shadow (Normal)
+								qs = 140166,	-- Vial of Swirling Shadow (Normal) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -668,7 +668,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140168),	-- Vial of Swirling Shadow (Heroic)
 							q(43907, {	-- Xavius (Heroic)
-								provider = { "i", 140168 },	-- Vial of Swirling Shadow (Heroic)
+								qs = 140168,	-- Vial of Swirling Shadow (Heroic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -677,7 +677,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140170),	-- Vial of Swirling Shadow (Mythic)
 							q(43909, {	-- Xavius (Mythic)
-								provider = { "i", 140170 },	-- Vial of Swirling Shadow (Mythic)
+								qs = 140170,	-- Vial of Swirling Shadow (Mythic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -696,7 +696,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(140147),	-- Pulsauron Bindings [Raid Finder]
 							q(43882, {	-- Vaults [Raid Finder]
-								provider = { "i", 140147 },	-- Pulsauron Bindings [Raid Finder]
+								qs = 140147,	-- Pulsauron Bindings [Raid Finder] (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -705,7 +705,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140149),	-- Pulsauron Bindings (Normal)
 							q(43889, {	-- Vaults (Normal)
-								provider = { "i", 140149 },	-- Pulsauron Bindings (Normal)
+								qs = 140149,	-- Pulsauron Bindings (Normal) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -714,7 +714,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140151),	-- Pulsauron Bindings (Heroic)
 							q(43890, {	-- Vaults (Heroic)
-								provider = { "i", 140151 },	-- Pulsauron Bindings (Heroic)
+								qs = 140151,	-- Pulsauron Bindings (Heroic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -723,7 +723,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140153),	-- Pulsauron Bindings (Mythic)
 							q(43891, {	-- Vaults (Mythic)
-								provider = { "i", 140153 },	-- Pulsauron Bindings (Mythic)
+								qs = 140153,	-- Pulsauron Bindings (Mythic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -742,7 +742,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(140171),	-- Glowing Lily [Raid Finder]
 							q(43910, {	-- High Botanist Tel'arn [Raid Finder]
-								provider = { "i", 140171 },	-- Glowing Lily [Raid Finder]
+								qs = 140171,	-- Glowing Lily [Raid Finder] (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -751,7 +751,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140174),	-- Glowing Lily (Normal)
 							q(43913, {	-- High Botanist Tel'arn (Normal)
-								provider = { "i", 140174 },	-- Glowing Lily (Normal)
+								qs = 140174,	-- Glowing Lily (Normal) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -760,7 +760,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140178),	-- Glowing Lily (Heroic)
 							q(43916, {	-- High Botanist Tel'arn (Heroic)
-								provider = { "i", 140178 },	-- Glowing Lily (Heroic)
+								qs = 140178,	-- Glowing Lily (Heroic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -788,7 +788,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(140172),	-- Ancient Nightborne Tome [Raid Finder]
 							q(43911, {	-- Elisande [Raid Finder]
-								provider = { "i", 140172 },	-- Ancient Nightborne Tome [Raid Finder]
+								qs = 140172,	-- Ancient Nightborne Tome [Raid Finder] (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -797,7 +797,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140175),	-- Ancient Nightborne Tome (Normal)
 							q(43914, {	-- Elisande (Normal)
-								provider = { "i", 140175 },	-- Ancient Nightborne Tome (Normal)
+								qs = 140175,	-- Ancient Nightborne Tome (Normal) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -806,7 +806,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140472),	-- Ancient Nightborne Tome (Heroic)
 							q(43917, {	-- Elisande (Heroic)
-								provider = { "i", 140472 },	-- Ancient Nightborne Tome (Heroic)
+								qs = 140472,	-- Ancient Nightborne Tome (Heroic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -815,7 +815,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140182),	-- Ancient Nightborne Tome (Mythic)
 							q(43920, {	-- Elisande (Mythic)
-								provider = { "i", 140182 },	-- Ancient Nightborne Tome (Mythic)
+								qs = 140182,	-- Ancient Nightborne Tome (Mythic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -834,7 +834,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(140173),	-- Shred of Tattered Robe [Raid Finder]
 							q(43912, {	-- Gul'dan [Raid Finder]
-								provider = { "i", 140173 },	-- Shred of Tattered Robe [Raid Finder]
+								qs = 140173,	-- Shred of Tattered Robe [Raid Finder] (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -843,7 +843,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140177),	-- Shred of Tattered Robe (Normal)
 							q(43915, {	-- Gul'dan (Normal)
-								provider = { "i", 140177 },	-- Shred of Tattered Robe (Normal)
+								qs = 140177,	-- Shred of Tattered Robe (Normal) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -852,7 +852,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140180),	-- Shred of Tattered Robe (Heroic)
 							q(43918, {	-- Gul'dan (Heroic)
-								provider = { "i", 140180 },	-- Shred of Tattered Robe (Heroic)
+								qs = 140180,	-- Shred of Tattered Robe (Heroic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -861,7 +861,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(140183),	-- Shred of Tattered Robe (Mythic)
 							q(43921, {	-- Gul'dan (Mythic)
-								provider = { "i", 140183 },	-- Shred of Tattered Robe (Mythic)
+								qs = 140183,	-- Shred of Tattered Robe (Mythic) (QS!)
 								repeatable = true,
 								u = REMOVED_FROM_GAME,
 								groups = {
@@ -880,7 +880,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(147497),	-- Encrusted Naga Scale [Raid Finder]
 							q(47114, {	-- The Tomb's Mistress [Raid Finder]
-								provider = { "i", 147497 },	-- Encrusted Naga Scale [Raid Finder]
+								qs = 147497,	-- Encrusted Naga Scale [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(147518),	-- Cache of Fel Treasures [Raid Finder]
@@ -888,7 +888,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147498),	-- Encrusted Naga Scale (Normal)
 							q(47115, {	-- The Tomb's Mistress (Normal)
-								provider = { "i", 147498 },	-- Encrusted Naga Scale (Normal)
+								qs = 147498,	-- Encrusted Naga Scale (Normal) (QS!)
 								repeatable = true,
 								groups = {
 									i(147519),	-- Cache of Fel Treasures (Normal)
@@ -896,7 +896,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147499),	-- Encrusted Naga Scale (Heroic)
 							q(47116, {	-- The Tomb's Mistress (Heroic)
-								provider = { "i", 147499 },	-- Encrusted Naga Scale (Heroic)
+								qs = 147499,	-- Encrusted Naga Scale (Heroic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147520),	-- Cache of Fel Treasures (Heroic)
@@ -904,7 +904,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147500),	-- Encrusted Naga Scale (Mythic)
 							q(47117, {	-- The Tomb's Mistress (Mythic)
-								provider = { "i", 147500 },	-- Encrusted Naga Scale (Mythic)
+								qs = 147500,	-- Encrusted Naga Scale (Mythic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147521),	-- Cache of Fel Treasures (Mythic)
@@ -922,7 +922,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(147501),	-- Worshipper's Scrawlings [Raid Finder]
 							q(47118, {	-- Free The Tormented [Raid Finder]
-								provider = { "i", 147501 },	-- Worshipper's Scrawlings [Raid Finder]
+								qs = 147501,	-- Worshipper's Scrawlings [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(147518),	-- Cache of Fel Treasures [Raid Finder]
@@ -930,7 +930,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147502),	-- Worshipper's Scrawlings (Normal)
 							q(47119, {	-- Free The Tormented (Normal)
-								provider = { "i", 147502 },	-- Worshipper's Scrawlings (Normal)
+								qs = 147502,	-- Worshipper's Scrawlings (Normal) (QS!)
 								repeatable = true,
 								groups = {
 									i(147519),	-- Cache of Fel Treasures (Normal)
@@ -938,7 +938,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147503),	-- Worshipper's Scrawlings (Heroic)
 							q(47120, {	-- Free The Tormented (Heroic)
-								provider = { "i", 147503 },	-- Worshipper's Scrawlings (Heroic)
+								qs = 147503,	-- Worshipper's Scrawlings (Heroic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147520),	-- Cache of Fel Treasures (Heroic)
@@ -946,7 +946,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147504),	-- Worshipper's Scrawlings (Mythic)
 							q(47121, {	-- Free The Tormented (Mythic)
-								provider = { "i", 147504 },	-- Worshipper's Scrawlings (Mythic)
+								qs = 147504,	-- Worshipper's Scrawlings (Mythic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147521),	-- Cache of Fel Treasures (Mythic)
@@ -964,7 +964,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(147505),	-- Wailing Soul [Raid Finder]
 							q(47122, {	-- The Fallen Avatar [Raid Finder]
-								provider = { "i", 147505 },	-- Wailing Soul [Raid Finder]
+								qs = 147505,	-- Wailing Soul [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(147518),	-- Cache of Fel Treasures [Raid Finder]
@@ -972,7 +972,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147506),	-- Wailing Soul (Normal)
 							q(47123, {	-- The Fallen Avatar (Normal)
-								provider = { "i", 147506 },	-- Wailing Soul (Normal)
+								qs = 147506,	-- Wailing Soul (Normal) (QS!)
 								repeatable = true,
 								groups = {
 									i(147519),	-- Cache of Fel Treasures (Normal)
@@ -980,7 +980,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147507),	-- Wailing Soul (Heroic)
 							q(47124, {	-- The Fallen Avatar (Heroic)
-								provider = { "i", 147507 },	-- Wailing Soul (Heroic)
+								qs = 147507,	-- Wailing Soul (Heroic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147520),	-- Cache of Fel Treasures (Heroic)
@@ -988,7 +988,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147508),	-- Wailing Soul (Mythic)
 							q(47125, {	-- The Fallen Avatar (Mythic)
-								provider = { "i", 147508 },	-- Wailing Soul (Mythic)
+								qs = 147508,	-- Wailing Soul (Mythic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147521),	-- Cache of Fel Treasures (Mythic)
@@ -1006,7 +1006,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							i(147509),	-- Seal of the Deceiver [Raid Finder]
 							q(47126, {	-- The Deceiver [Raid Finder]
-								provider = { "i", 147509 },	-- Seal of the Deceiver [Raid Finder]
+								qs = 147509,	-- Seal of the Deceiver [Raid Finder] (QS!)
 								repeatable = true,
 								groups = {
 									i(147518),	-- Cache of Fel Treasures [Raid Finder]
@@ -1014,7 +1014,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147510),	-- Seal of the Deceiver (Normal)
 							q(47127, {	-- The Deceiver (Normal)
-								provider = { "i", 147510 },	-- Seal of the Deceiver (Normal)
+								qs = 147510,	-- Seal of the Deceiver (Normal) (QS!)
 								repeatable = true,
 								groups = {
 									i(147519),	-- Cache of Fel Treasures (Normal)
@@ -1022,7 +1022,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147511),	-- Seal of the Deceiver (Heroic)
 							q(47128, {	-- The Deceiver (Heroic)
-								provider = { "i", 147511 },	-- Seal of the Deceiver (Heroic)
+								qs = 147511,	-- Seal of the Deceiver (Heroic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147520),	-- Cache of Fel Treasures (Heroic)
@@ -1030,7 +1030,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							i(147512),	-- Seal of the Deceiver (Mythic)
 							q(47129, {	-- The Deceiver (Mythic)
-								provider = { "i", 147512 },	-- Seal of the Deceiver (Mythic)
+								qs = 147512,	-- Seal of the Deceiver (Mythic) (QS!)
 								repeatable = true,
 								groups = {
 									i(147521),	-- Cache of Fel Treasures (Mythic)
@@ -1275,7 +1275,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				}),
 				n(QUESTS, {
 					q(44057, {	-- A "Noble" Event
-						provider = { "i", 140495 },	-- Torn Invitation
+						qs = 140495,	-- Torn Invitation (QS!)
 						groups = {
 							objective(1, {	-- List of Invited Nobles
 								provider = { "i", 140561 },	-- List of Invited Nobles

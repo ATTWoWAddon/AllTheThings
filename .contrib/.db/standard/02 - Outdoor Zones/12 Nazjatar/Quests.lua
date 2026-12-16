@@ -1138,7 +1138,7 @@ maproot(NAZJATAR, {
 			}),
 			q(57086, {	-- Legacy of the Mad Mage
 				description = "Loot the Arcane Chest at the provided coordinates to get the item that starts this quest.",
-				provider = { "i", 170512 },	-- Lesser Benthic Arcanocrystal
+				qs = 170512,	-- Lesser Benthic Arcanocrystal (QS!)
 				coord = { 79.4, 27.2, NAZJATAR },
 				qi = 170547,	-- Mardivas's Arcane Cache Key (QI!)
 				groups = { currency(1721) },	-- Prismatic Manapearls x7
@@ -2678,14 +2678,14 @@ maproot(NAZJATAR, {
 			}),
 			q(55426, {	-- What Will It Grow?
 				description = "Germinating Seed can drop from any rare in Nazjatar.",
-				provider = { "i", 167786 },	-- Germinating Seed
+				qs = 167786,	-- Germinating Seed (QS!)
 				_drop = { "g" },	-- Drops Zin'anthid
 				qi = 167785,	-- Coral Petal (QI!)
 				groups = { currency(1721) },	-- Prismatic Manapearl
 			}),
 			q(55602, {	-- What Will It Lure?
 				description = "Chum can drop from any rare in Nazjatar.",
-				provider = { "i", 168155 },	-- Chum
+				qs = 168155,	-- Chum (QS!)
 				_drop = { "g" },
 				qis = {
 					168159,	-- Chum (QI!)
@@ -2696,7 +2696,7 @@ maproot(NAZJATAR, {
 			}),
 			q(55531, {	-- What Will It Mine?
 				description = "Brinestone Pickaxe can drop from any rare in Nazjatar or be mined from Osmenite Deposits or Seams.",
-				provider = { "i", 168081 },	-- Brinestone Pickaxe
+				qs = 168081,	-- Brinestone Pickaxe (QS!)
 				_drop = { "g" },	-- Drop Osmemite Ore
 				qis = {
 					168049,	-- Amber Brinestone Shard (QI!)

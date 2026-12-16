@@ -1646,7 +1646,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 			q(37322, {	-- The Prophet's Final Message
 				description = "The item that starts this quest is mailed to you.",
 				sourceQuest = 33256,	-- The Defense of Karabor
-				provider = { "i", 119208 },	-- The Prophet's Arcanum
+				qs = 119208,	-- The Prophet's Arcanum (QS!)
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(251549, {	-- Emblem of the Naaru's Blessing (DECOR!)
@@ -1701,7 +1701,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 			}),
 			q(36309, {	-- The Strength of Iron
 				description = "Item that starts the Quest can be looted from almost any creature in Shadowmoon Valley; however, Karnoth has a guaranteed drop chance.",
-				provider = { "i", 115343 },	-- Haephest's Satchel (QS!)
+				qs = 115343,	-- Haephest's Satchel (QS!)
 				requireSkill = BLACKSMITHING,
 				races = ALLIANCE_ONLY,
 				cr = 75043,	-- Karnoth
@@ -1765,7 +1765,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(36286, {	-- Transponder 047-B
-				provider = { "i", 115278 },	-- Gnomish Location Transponder
+				qs = 115278,	-- Gnomish Location Transponder (QS!)
 				requireSkill = ENGINEERING,
 				races = ALLIANCE_ONLY,
 			}),

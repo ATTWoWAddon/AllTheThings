@@ -777,7 +777,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10305, {	-- Abjurist Belmara
-					provider = { "i", 29234 },	-- Belmara's Tome
+					qs = 29234,	-- Belmara's Tome (QS!)
 					coord = { 58.6, 88.6, NETHERSTORM },
 					crs = { 19546 },	-- Abjurist Belmara
 					groups = {
@@ -848,7 +848,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10182, {	-- Battle-Mage Dathric
-					provider = { "i", 29233 },	-- Dathric's Blade
+					qs = 29233,	-- Dathric's Blade (QS!)
 					coord = { 60.6, 87.6, NETHERSTORM },
 					crs = { 19543 },	-- Battle-Mage Dathric
 					groups = {
@@ -896,7 +896,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10307, {	-- Cohlien Frostweaver
-					provider = { "i", 29236 },	-- Cohlien's Cap
+					qs = 29236,	-- Cohlien's Cap (QS!)
 					coord = { 59.6, 87.6, NETHERSTORM },
 					crs = { 19545 },	-- Cohlien Frostweaver
 					groups = {
@@ -940,7 +940,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10306, {	-- Conjurer Luminrath
-					provider = { "i", 29235 },	-- Luminrath's Mantle
+					qs = 29235,	-- Luminrath's Mantle (QS!)
 					coord = { 59.8, 85.6, NETHERSTORM },
 					crs = { 19544 },	-- Conjurer Luminrath
 					groups = {
@@ -1827,7 +1827,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10413, {	-- The Horrors of Pollution
-					provider = { "i", 29738 },	-- Vial of Void Horror Ooze
+					qs = 29738,	-- Vial of Void Horror Ooze (QS!)
 					coord = { 54.6, 44.1, NETHERSTORM },
 					crs = { 20779 },	-- Congealed Void Horror
 					groups = {

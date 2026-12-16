@@ -974,7 +974,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			Difficulty(DIFFICULTY.RAID.MULTI.HEROIC_PLUS).AddGroups({
 				n(QUESTS, {
 					q(65717, {
-						provider = { "i", 190773 },	-- Carcinized Protoform
+						qs = 190773,	-- Carcinized Protoform (QS!)
 						timeline = { REMOVED_10_0_2_LAUNCH },
 						groups = {
 							i(190771),	-- Carcinized Zerethsteed (MOUNT!)

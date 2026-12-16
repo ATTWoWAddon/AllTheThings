@@ -287,13 +287,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						},
 					}),
 					q(95554, {	-- Questionable Power
-						provider = { "i", 271644 },	-- Ember of Power (QS!/QI!)
+						qs = 271644,	-- Ember of Power (QS!/QI!) (QS!)
 					}),
 					q(95547, {	-- Ritual Site Challenge Report: Tendrils
-						provider = { "i", 269817 },	-- Ritual Site Challenge Report: Tendrils (QS!)
+						qs = 269817,	-- Ritual Site Challenge Report: Tendrils (QS!)
 					}),
 					q(95548, {	-- Tainted Sample
-						provider = { "i", 270562 },	-- Tainted Sample (QS!/QI!)
+						qs = 270562,	-- Tainted Sample (QS!/QI!) (QS!)
 					}),
 					header(HEADERS.Achievement, 63182, {	-- Advanced Ritual Site Studies
 						timeline = { ADDED_12_0_7 },

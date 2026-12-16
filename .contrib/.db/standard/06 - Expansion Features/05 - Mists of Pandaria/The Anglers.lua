@@ -207,7 +207,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			}),
 			n(QUESTS, {	-- Nat Pagle Repeatable Quests
 				q(31664, {	-- An Angler's Quest
-					provider = { "i", 88563 },	-- Nat's Fishing Journal
+					qs = 88563,	-- Nat's Fishing Journal (QS!)
 					collectible = false,
 					repeatable = true,
 					groups = {
@@ -218,7 +218,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31443, {	-- Flying Tiger Gourami
 					description = "Found while fishing in any inland body of water on Pandaria.\n\n",
-					provider = { "i", 86542 },	-- Flying Tiger Gourami
+					qs = 86542,	-- Flying Tiger Gourami (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
@@ -240,7 +240,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31446, {	-- Mimic Octopus
 					description = "Found while fishing in any inland body of water on Pandaria.",
-					provider = { "i", 86545 },	-- Mimic Octopus
+					qs = 86545,	-- Mimic Octopus (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
@@ -262,7 +262,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31444, {	-- Spinefish Alpha
 					description = "Found while fishing in inland water near Sha-touched land.",
-					provider = { "i", 86544 },	-- Spinefish Alpha
+					qs = 86544,	-- Spinefish Alpha (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {

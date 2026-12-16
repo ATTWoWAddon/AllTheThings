@@ -276,21 +276,21 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					groups = { i(275988) },	-- Corrosive Victory (TOY!)
 				}),
 				q(96612, {	-- Ancient Curiosity: Combat
-					provider = { "i", 274965 },	-- Ancient Curio (QI!/QS!)
+					qs = 274965,	-- Ancient Curio (QI!/QS!) (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				}),
 				q(96615, {	-- Ancient Curiosity: Utility
-					provider = { "i", 274970 },	-- Ancient Curio (QI!/QS!)
+					qs = 274970,	-- Ancient Curio (QI!/QS!) (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				}),
 				q(97616, {	-- Corrosive Gifts: Corrosive Power
-					provider = { "i", 277506 },	-- Codex of the Soul Coilers (QS!)
+					qs = 277506,	-- Codex of the Soul Coilers (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				--	While the reward is correct, its a 1time quest reward and you need like 500+ of them if you all trade them in for corrosive coins. ~Gold Aug 2026
 				--	groups = { i(273000) },	-- Corrosive Soul
 				}),
 				q(97910, {	-- Cracked Keystone
-					provider = { "i", 279012 },	-- Cracked Keystone (QS!)
+					qs = 279012,	-- Cracked Keystone (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				}),
 			}),

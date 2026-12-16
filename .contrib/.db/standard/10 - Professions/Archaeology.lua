@@ -506,93 +506,93 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 					timeline = { ADDED_5_2_0 },
 					groups = {
 						q(32686, {	-- Pristine Banner of the Mantid Empire
-							provider = { "i", 95383 },	-- Pristine Banner of the Mantid Empire
+							qs = 95383,	-- Pristine Banner of the Mantid Empire (QS!)
 						}),
 						q(32687, {	-- Pristine Ancient Sap Feeder
-							provider = { "i", 95384 },	-- Pristine Ancient Sap Feeder
+							qs = 95384,	-- Pristine Ancient Sap Feeder (QS!)
 						}),
 						q(32688, {	-- Pristine Praying Mantid
-							provider = { "i", 95385 },	-- Pristine Praying Mantid
+							qs = 95385,	-- Pristine Praying Mantid (QS!)
 						}),
 						q(32689, {	-- Pristine Sound Beacon
-							provider = { "i", 95386 },	-- Pristine Sound Beacon
+							qs = 95386,	-- Pristine Sound Beacon (QS!)
 						}),
 						q(32690, {	-- Pristine Remains of a Paragon
-							provider = { "i", 95387 },	-- Pristine Remains of a Paragon
+							qs = 95387,	-- Pristine Remains of a Paragon (QS!)
 						}),
 						q(32691, {	-- Pristine Mantid Lamp
-							provider = { "i", 95388 },	-- Pristine Mantid Lamp
+							qs = 95388,	-- Pristine Mantid Lamp (QS!)
 						}),
 						q(32692, {	-- Pristine Pollen Collector
-							provider = { "i", 95389 },	-- Pristine Pollen Collector
+							qs = 95389,	-- Pristine Pollen Collector (QS!)
 						}),
 						q(32693, {	-- Pristine Kypari Sap Container
-							provider = { "i", 95390 },	-- Pristine Kypari Sap Container
+							qs = 95390,	-- Pristine Kypari Sap Container (QS!)
 						}),
 					},
 				}),
 				n(ARCHAEOLOGY_MOGU, {
 					q(31793, {	-- Pristine Branding Iron
-						provider = { "i", 89176 },	-- Pristine Branding Iron
+						qs = 89176,	-- Pristine Branding Iron (QS!)
 					}),
 					q(31791, {	-- Pristine Edicts of the Thunder King
-						provider = { "i", 89174 },	-- Pristine Edicts of the Thunder King
+						qs = 89174,	-- Pristine Edicts of the Thunder King (QS!)
 					}),
 					q(31792, {	-- Pristine Iron Amulet
-						provider = { "i", 89175 },	-- Pristine Iron Amulet
+						qs = 89175,	-- Pristine Iron Amulet (QS!)
 					}),
 					q(31786, {	-- Pristine Manacles of Rebellion
-						provider = { "i", 89169 },	-- Pristine Manacles of Rebellion
+						qs = 89169,	-- Pristine Manacles of Rebellion (QS!)
 					}),
 					q(31794, {	-- Pristine Mogu Coin
-						provider = { "i", 85477 },	-- Pristine Mogu Coin
+						qs = 85477,	-- Pristine Mogu Coin (QS!)
 					}),
 					q(31787, {	-- Pristine Mogu Runestone
-						provider = { "i", 89170 },	-- Pristine Mogu Runestone
+						qs = 89170,	-- Pristine Mogu Runestone (QS!)
 					}),
 					q(31805, {	-- Pristine Monument Ledger
-						provider = { "i", 89209 },	-- Pristine Monument Ledger
+						qs = 89209,	-- Pristine Monument Ledger (QS!)
 					}),
 					q(31789, {	-- Pristine Petrified Bone Whip
-						provider = { "i", 89172 },	-- Pristine Petrified Bone Whip
+						qs = 89172,	-- Pristine Petrified Bone Whip (QS!)
 					}),
 					q(31788, {	-- Pristine Terracotta Arm
-						provider = { "i", 89171 },	-- Pristine Terracotta Arm
+						qs = 89171,	-- Pristine Terracotta Arm (QS!)
 					}),
 					q(31790, {	-- Pristine Thunder King Insignia
-						provider = { "i", 89173 },	-- Pristine Thunder King Insignia
+						qs = 89173,	-- Pristine Thunder King Insignia (QS!)
 					}),
 				}),
 				n(ARCHAEOLOGY_PANDAREN, {
 					q(31802, {	-- Pristine Apothecary Tins
-						provider = { "i", 89183 },	-- Pristine Apothecary Tins
+						qs = 89183,	-- Pristine Apothecary Tins (QS!)
 					}),
 					q(31800, {	-- Pristine Carved Bronze Mirror
-						provider = { "i", 89181 },	-- Pristine Carved Bronze Mirror
+						qs = 89181,	-- Pristine Carved Bronze Mirror (QS!)
 					}),
 					q(31799, {	-- Pristine Empty Keg
-						provider = { "i", 89180 },	-- Pristine Empty Keg
+						qs = 89180,	-- Pristine Empty Keg (QS!)
 					}),
 					q(31796, {	-- Pristine Game Board
-						provider = { "i", 85558 },	-- Pristine Game Board
+						qs = 85558,	-- Pristine Game Board (QS!)
 					}),
 					q(31801, {	-- Pristine Gold-Inlaid Figurine
-						provider = { "i", 89182 },	-- Pristine Gold-Inlaid Figurine
+						qs = 89182,	-- Pristine Gold-Inlaid Figurine (QS!)
 					}),
 					q(31795, {	-- Pristine Pandaren Tea Set
-						provider = { "i", 85557 },	-- Pristine Pandaren Tea Set
+						qs = 85557,	-- Pristine Pandaren Tea Set (QS!)
 					}),
 					q(31803, {	-- Pristine Pearl of Yu'lon
-						provider = { "i", 89184 },	-- Pristine Pearl of Yu'lon
+						qs = 89184,	-- Pristine Pearl of Yu'lon (QS!)
 					}),
 					q(31804, {	-- Pristine Standard of Niuzao
-						provider = { "i", 89185 },	-- Pristine Standard of Niuzao
+						qs = 89185,	-- Pristine Standard of Niuzao (QS!)
 					}),
 					q(31797, {	-- Pristine Twin Stein Set
-						provider = { "i", 89178 },	-- Pristine Twin Stein Set
+						qs = 89178,	-- Pristine Twin Stein Set (QS!)
 					}),
 					q(31798, {	-- Pristine Walking Cane
-						provider = { "i", 89179 },	-- Pristine Walking Cane
+						qs = 89179,	-- Pristine Walking Cane (QS!)
 					}),
 				}),
 			}),
@@ -653,125 +653,125 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 			n(QUESTS, {
 				n(ARCHAEOLOGY_ARAKKOA, {
 					q(36778, {	-- Pristine Apexis Crystal
-						provider = { "i", 114222 },	-- Pristine Apexis Crystal
+						qs = 114222,	-- Pristine Apexis Crystal (QS!)
 					}),
 					q(36779, {	-- Pristine Apexis Hieroglyph
-						provider = { "i", 114223 },	-- Pristine Apexis Hieroglyph
+						qs = 114223,	-- Pristine Apexis Hieroglyph (QS!)
 					}),
 					q(36780, {	-- Pristine Apexis Scroll
-						provider = { "i", 114224 },	-- Pristine Apexis Scroll
+						qs = 114224,	-- Pristine Apexis Scroll (QS!)
 					}),
 					q(36772, {	-- Pristine Burial Urn
-						provider = { "i", 114216 },	-- Pristine Burial Urn
+						qs = 114216,	-- Pristine Burial Urn (QS!)
 					}),
 					q(36773, {	-- Pristine Decree Scrolls
-						provider = { "i", 114217 },	-- Pristine Decree Scrolls
+						qs = 114217,	-- Pristine Decree Scrolls (QS!)
 					}),
 					q(36771, {	-- Pristine Dreamcatcher
-						provider = { "i", 114215 },	-- Pristine Dreamcatcher
+						qs = 114215,	-- Pristine Dreamcatcher (QS!)
 					}),
 					q(36777, {	-- Pristine Outcast Dreamcatcher
-						provider = { "i", 114221 },	-- Pristine Outcast Dreamcatcher
+						qs = 114221,	-- Pristine Outcast Dreamcatcher (QS!)
 					}),
 					q(36774, {	-- Pristine Solar Orb
-						provider = { "i", 114218 },	-- Pristine Solar Orb
+						qs = 114218,	-- Pristine Solar Orb (QS!)
 					}),
 					q(36775, {	-- Pristine Sundial
-						provider = { "i", 114219 },	-- Pristine Sundial
+						qs = 114219,	-- Pristine Sundial (QS!)
 					}),
 					q(36776, {	-- Pristine Talonpriest Mask
-						provider = { "i", 114220 },	-- Pristine Talonpriest Mask
+						qs = 114220,	-- Pristine Talonpriest Mask (QS!)
 					}),
 				}),
 				n(ARCHAEOLOGY_DRAENORCLANS, {
 					q(36756, {	-- Pristine Ancestral Talisman
-						provider = { "i", 114172 },	-- Pristine Ancestral Talisman
+						qs = 114172,	-- Pristine Ancestral Talisman (QS!)
 					}),
 					q(36753, {	-- Pristine Barbed Fishing Hook
-						provider = { "i", 114164 },	-- Pristine Barbed Fishing Hook
+						qs = 114164,	-- Pristine Barbed Fishing Hook (QS!)
 					}),
 					q(36750, {	-- Pristine Blackrock Razor
-						provider = { "i", 114158 },	-- Pristine Blackrock Razor
+						qs = 114158,	-- Pristine Blackrock Razor (QS!)
 					}),
 					q(36754, {	-- Pristine Calcified Eye In A Jar
-						provider = { "i", 114166 },	-- Pristine Calcified Eye In a Jar
+						qs = 114166,	-- Pristine Calcified Eye In a Jar (QS!)
 					}),
 					q(36755, {	-- Pristine Ceremonial Tattoo Needles
-						provider = { "i", 114168 },	-- Pristine Ceremonial Tattoo Needles
+						qs = 114168,	-- Pristine Ceremonial Tattoo Needles (QS!)
 					}),
 					q(36757, {	-- Pristine Cracked Ivory Idol
-						provider = { "i", 114170 },	-- Pristine Cracked Ivory Idol
+						qs = 114170,	-- Pristine Cracked Ivory Idol (QS!)
 					}),
 					q(36760, {	-- Pristine Doomsday Prophecy
-						provider = { "i", 114178 },	-- Pristine Doomsday Prophecy
+						qs = 114178,	-- Pristine Doomsday Prophecy (QS!)
 					}),
 					q(36749, {	-- Pristine Elemental Bellows
-						provider = { "i", 114156 },	-- Pristine Elemental Bellows
+						qs = 114156,	-- Pristine Elemental Bellows (QS!)
 					}),
 					q(36725, {	-- Pristine Fang-Scarred Frostwolf Axe
-						provider = { "i", 114142 },	-- Pristine Fang-Scarred Frostwolf Axe
+						qs = 114142,	-- Pristine Fang-Scarred Frostwolf Axe (QS!)
 					}),
 					q(36758, {	-- Pristine Flask of Blazegrease
-						provider = { "i", 114174 },	-- Pristine Flask of Blazegrease
+						qs = 114174,	-- Pristine Flask of Blazegrease (QS!)
 					}),
 					q(36743, {	-- Pristine Frostwolf Ancestry Scrimshaw
-						provider = { "i", 114144 },	-- Pristine Frostwolf Ancestry Scrimshaw
+						qs = 114144,	-- Pristine Frostwolf Ancestry Scrimshaw (QS!)
 					}),
 					q(36759, {	-- Pristine Gronn-Tooth Necklace
-						provider = { "i", 114176 },	-- Pristine Gronn-Tooth Necklace
+						qs = 114176,	-- Pristine Gronn-Tooth Necklace (QS!)
 					}),
 					q(36752, {	-- Pristine Hooked Dagger
-						provider = { "i", 114162 },	-- Pristine Hooked Dagger
+						qs = 114162,	-- Pristine Hooked Dagger (QS!)
 					}),
 					q(36748, {	-- Pristine Metalworker's Hammer
-						provider = { "i", 114154 },	-- Pristine Metalworker's Hammer
+						qs = 114154,	-- Pristine Metalworker's Hammer (QS!)
 					}),
 					q(36746, {	-- Pristine Screaming Bullroarer
-						provider = { "i", 114150 },	-- Pristine Screaming Bullroarer
+						qs = 114150,	-- Pristine Screaming Bullroarer (QS!)
 					}),
 					q(36745, {	-- Pristine Warsinger's Drums
-						provider = { "i", 114148 },	-- Pristine Warsinger's Drums
+						qs = 114148,	-- Pristine Warsinger's Drums (QS!)
 					}),
 					q(36747, {	-- Pristine Warsong Ceremonial Pike
-						provider = { "i", 114152 },	-- Pristine Warsong Ceremonial Pike
+						qs = 114152,	-- Pristine Warsong Ceremonial Pike (QS!)
 					}),
 					q(36751, {	-- Pristine Weighted Chopping Axe
-						provider = { "i", 114160 },	-- Pristine Weighted Chopping Axe
+						qs = 114160,	-- Pristine Weighted Chopping Axe (QS!)
 					}),
 					q(36744, {	-- Pristine Wolfskin Snowshoes
-						provider = { "i", 114146 },	-- Pristine Wolfskin Snowshoes
+						qs = 114146,	-- Pristine Wolfskin Snowshoes (QS!)
 					}),
 				}),
 				n(ARCHAEOLOGY_OGRE, {
 					q(36767, {	-- Pristine Eye of Har'guun
-						provider = { "i", 114210 },	-- Pristine Eye of Har'gunn the Blind
+						qs = 114210,	-- Pristine Eye of Har'gunn the Blind (QS!)
 					}),
 					q(36765, {	-- Pristine Gladiator's Shield
-						provider = { "i", 114208 },	-- Pristine Gladiator's Shield
+						qs = 114208,	-- Pristine Gladiator's Shield (QS!)
 					}),
 					q(36770, {	-- Pristine Imperial Decree Stele
-						provider = { "i", 114213 },	-- Pristine Imperial Decree Stele
+						qs = 114213,	-- Pristine Imperial Decree Stele (QS!)
 					}),
 					q(36766, {	-- Pristine Mortar and Pestle
-						provider = { "i", 114209 },	-- Pristine Mortar and Pestle
+						qs = 114209,	-- Pristine Mortar and Pestle (QS!)
 					}),
 					q(36763, {	-- Pristine Ogre Figurine
-						provider = { "i", 114186 },	-- Pristine Ogre Figurine
+						qs = 114186,	-- Pristine Ogre Figurine (QS!)
 					}),
 					q(36764, {	-- Pristine Pictogram Carving
-						provider = { "i", 114188 },	-- Pristine Pictogram Carving
+						qs = 114188,	-- Pristine Pictogram Carving (QS!)
 					}),
 					q(36769, {	-- Pristine Rylak Riding Harness
-						provider = { "i", 114212 },	-- Pristine Rylak Riding Harness
+						qs = 114212,	-- Pristine Rylak Riding Harness (QS!)
 					}),
 					q(36768, {	-- Pristine Stone Dentures
-						provider = { "i", 114211 },	-- Pristine Stone Dentures
+						qs = 114211,	-- Pristine Stone Dentures (QS!)
 					}),
 					q(36762, {	-- Pristine Stone Manacles
-						provider = { "i", 114184 },	-- Pristine Stone Manacles
+						qs = 114184,	-- Pristine Stone Manacles (QS!)
 					}),
 					q(36761, {	-- Pristine Stonemaul Succession Stone
-						provider = { "i", 114182 },	-- Pristine Stonemaul Succession Stone
+						qs = 114182,	-- Pristine Stonemaul Succession Stone (QS!)
 					}),
 				}),
 			}),
@@ -975,19 +975,19 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 						},
 					}),
 					q(40360, {	-- Pristine Flayed-Skin Chronicle
-						provider = { "i", 130932 },	-- Pristine Flayed-Skin Chronicle
+						qs = 130932,	-- Pristine Flayed-Skin Chronicle (QS!)
 					}),
 					q(40363, {	-- Pristine Houndstooth Hauberk
-						provider = { "i", 130935 },	-- Pristine Houndstooth Hauberk
+						qs = 130935,	-- Pristine Houndstooth Hauberk (QS!)
 					}),
 					q(40359, {	-- Pristine Imp's Cup
-						provider = { "i", 130931 },	-- Pristine Imp's Cup
+						qs = 130931,	-- Pristine Imp's Cup (QS!)
 					}),
 					q(40361, {	-- Pristine Malformed Abyssal
-						provider = { "i", 130933 },	-- Pristine Malformed Abyssal
+						qs = 130933,	-- Pristine Malformed Abyssal (QS!)
 					}),
 					q(40362, {	-- Pristine Orb of Inner Chaos
-						provider = { "i", 130934 },	-- Pristine Orb of Inner Chaos
+						qs = 130934,	-- Pristine Orb of Inner Chaos (QS!)
 					}),
 				}),
 				n(ARCHAEOLOGY_HIGHBORNE, {
@@ -1109,19 +1109,19 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 						}),
 					})),
 					q(40350, {	-- Pristine Inert Leystone Charm
-						provider = { "i", 130922 },	-- Pristine Inert Leystone Charm
+						qs = 130922,	-- Pristine Inert Leystone Charm (QS!)
 					}),
 					q(40353, {	-- Pristine Nobleman's Letter Opener
-						provider = { "i", 130925 },	-- Pristine Nobleman's Letter Opener
+						qs = 130925,	-- Pristine Nobleman's Letter Opener (QS!)
 					}),
 					q(40352, {	-- Pristine Pre-War Highborne Tapestry
-						provider = { "i", 130924 },	-- Pristine Pre-War Highborne Tapestry
+						qs = 130924,	-- Pristine Pre-War Highborne Tapestry (QS!)
 					}),
 					q(40351, {	-- Pristine Quietwine Vial
-						provider = { "i", 130923 },	-- Pristine Quietwine Vial
+						qs = 130923,	-- Pristine Quietwine Vial (QS!)
 					}),
 					q(40349, {	-- Pristine Violetglass Vessel
-						provider = { "i", 130921 },	-- Pristine Violetglass Vessel
+						qs = 130921,	-- Pristine Violetglass Vessel (QS!)
 					}),
 				}),
 				n(ARCHAEOLOGY_HIGHMOUNTAIN, {
@@ -1184,19 +1184,19 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 						}),
 					})),
 					q(40357, {	-- Pristine Drogbar Gem-Roller
-						provider = { "i", 130929 },	-- Pristine Drogbar Gem-Roller
+						qs = 130929,	-- Pristine Drogbar Gem-Roller (QS!)
 					}),
 					q(40356, {	-- Pristine Hand-Smoothed Pyrestone
-						provider = { "i", 130928 },	-- Pristine Hand-Smoothed Pyrestone
+						qs = 130928,	-- Pristine Hand-Smoothed Pyrestone (QS!)
 					}),
 					q(40355, {	-- Pristine Moosebone Fish-Hook
-						provider = { "i", 130927 },	-- Pristine Moosebone Fish-Hook
+						qs = 130927,	-- Pristine Moosebone Fish-Hook (QS!)
 					}),
 					q(40358, {	-- Pristine Stonewood Bow
-						provider = { "i", 130930 },	-- Pristine Stonewood Bow
+						qs = 130930,	-- Pristine Stonewood Bow (QS!)
 					}),
 					q(40354, {	-- Pristine Trailhead Drum
-						provider = { "i", 130926 },	-- Pristine Trailhead Drum
+						qs = 130926,	-- Pristine Trailhead Drum (QS!)
 					}),
 				}),
 			}),
@@ -1293,42 +1293,42 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 			n(QUESTS, {
 				n(ARCHAEOLOGY_DRUST, {
 					q(51951, {	-- Pristine Ancient Runebound Tome
-						provider = { "i", 154927 },	-- Pristine Ancient Runebound Tome
+						qs = 154927,	-- Pristine Ancient Runebound Tome (QS!)
 					}),
 					q(51950, {	-- Pristine Ceremonial Bonesaw
-						provider = { "i", 154926 },	-- Pristine Ceremonial Bonesaw
+						qs = 154926,	-- Pristine Ceremonial Bonesaw (QS!)
 					}),
 					q(51952, {	-- Pristine Disembowling Sickle
-						provider = { "i", 154928 },	-- Pristine Disembowling Sickle
+						qs = 154928,	-- Pristine Disembowling Sickle (QS!)
 					}),
 					q(51953, {	-- Pristine Jagged Blade of the Drust
-						provider = { "i", 154929 },	-- Pristine Jagged Blade of the Drust
+						qs = 154929,	-- Pristine Jagged Blade of the Drust (QS!)
 					}),
 					q(51954, {	-- Pristine Ritual Fetish
-						provider = { "i", 154930 },	-- Pristine Ritual Fetish
+						qs = 154930,	-- Pristine Ritual Fetish (QS!)
 					}),
 					q(51955, {	-- Pristine Soul Coffer
-						provider = { "i", 160742 },	-- Pristine Soul Coffer
+						qs = 160742,	-- Pristine Soul Coffer (QS!)
 					}),
 				}),
 				n(ARCHAEOLOGY_ZANDALARI, {
 					q(51926, {	-- Pristine Akun'Jar Vase
-						provider = { "i", 154931 },	-- Pristine Akun'Jar Vase
+						qs = 154931,	-- Pristine Akun'Jar Vase (QS!)
 					}),
 					q(51937, {	-- Pristine Blowgun of the Sethrak
-						provider = { "i", 160744 },	-- Pristine Blowgun of the Sethrak
+						qs = 160744,	-- Pristine Blowgun of the Sethrak (QS!)
 					}),
 					q(51936, {	-- Pristine Bwonsamdi Voodoo Mask
-						provider = { "i", 154935 },	-- Pristine Bwonsamdi Voodoo Mask
+						qs = 154935,	-- Pristine Bwonsamdi Voodoo Mask (QS!)
 					}),
 					q(51934, {	-- Pristine High Apothecary's Hood
-						provider = { "i", 154934 },	-- Pristine High Apothecary's Hood
+						qs = 154934,	-- Pristine High Apothecary's Hood (QS!)
 					}),
 					q(51932, {	-- Pristine Rezan Idol
-						provider = { "i", 154933 },	-- Pristine Rezan Idol
+						qs = 154933,	-- Pristine Rezan Idol (QS!)
 					}),
 					q(51929, {	-- Pristine Urn of Passage
-						provider = { "i", 154932 },	-- Pristine Urn of Passage
+						qs = 154932,	-- Pristine Urn of Passage (QS!)
 					}),
 				}),
 			}),

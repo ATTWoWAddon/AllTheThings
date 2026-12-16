@@ -599,7 +599,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 44.3, 26.3, TEROKKAR_FOREST },
 				}),
 				q(10880, {	-- Cabal Orders	-- aa
-					provider = { "i", 31707 },	-- Cabal Orders
+					qs = 31707,	-- Cabal Orders (QS!)
 					crs = {
 						21661,	-- Cabal Skirmisher
 						21902,	-- Cabal Spell-Weaver

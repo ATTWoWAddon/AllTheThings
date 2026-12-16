@@ -441,16 +441,16 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(79225, {	-- The Lost Flame
-							provider = { "i", 212333 },	-- Expedition Tinderbox (QS!/QI!)
+							qs = 212333,	-- Expedition Tinderbox (QS!/QI!) (QS!)
 							coord = { 61.1, 9.6, HALLOWFALL },
 						}),
 						q(79222, {	-- Shadow-Hardened Mainspring
-							provider = { "i", 212330 },	-- Shadow-Hardened Mainspring (QS!/QI!)
+							qs = 212330,	-- Shadow-Hardened Mainspring (QS!/QI!) (QS!)
 						}),
 					}),
 					n(QUESTS, sharedData({ isWeekly = true }, {
 						q(79234, {	-- A Small Bag of Seeds
-							provider = { "i", 212339 },	-- A Small Bag of Seeds
+							qs = 212339,	-- A Small Bag of Seeds (QS!)
 						}),
 						q(80562, {	-- Blossoming Delight
 							sourceQuests = { 78466 },	-- Keyflame: Chef Dinaire
@@ -489,34 +489,34 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(83282, {	-- Hillhelm Family: A Clutch of Eggs
-							provider = { "i", 225339 },	-- Chicken Eggs (QS!/QI!)
+							qs = 225339,	-- Chicken Eggs (QS!/QI!) (QS!)
 						}),
 						q(83278, {	-- Hillhelm Family: A Lost Shoe
-							provider = { "i", 225336 },	-- A Lost Shoe (QS!/QI!)
+							qs = 225336,	-- A Lost Shoe (QS!/QI!) (QS!)
 						}),
 						q(82963, {	-- Hillhelm Family: Lil Piggy
-							provider = { "i", 224457 },	-- Lil Piggy (QS!/QI!)
+							qs = 224457,	-- Lil Piggy (QS!/QI!) (QS!)
 						}),
 						q(82960, {	-- Hillhelm Family: Lily's Locket
-							provider = { "i", 224463 },	-- Lily's Locket (QS!/QI!)
+							qs = 224463,	-- Lily's Locket (QS!/QI!) (QS!)
 						}),
 						q(82959, {	-- Hillhelm Family: Lost Diary
-							provider = { "i", 224460 },	-- The Lost Diary (QS!/QI!)
+							qs = 224460,	-- The Lost Diary (QS!/QI!) (QS!)
 						}),
 						q(82961, {	-- Hillhelm Family: The Chicken
-							provider = { "i", 224466 },	-- Wilber The Chicken (QS!/QI!)
+							qs = 224466,	-- Wilber The Chicken (QS!/QI!) (QS!)
 						}),
 						q(82967, {	-- Hillhelm Family: The Ear
-							provider = { "i", 224462 },	-- The Ear (QS!/QI!)
+							qs = 224462,	-- The Ear (QS!/QI!) (QS!)
 						}),
 						q(82968, {	-- Hillhelm Family: The Plowhead
-							provider = { "i", 224545 },	-- The Plowhead (QS!/QI!)
+							qs = 224545,	-- The Plowhead (QS!/QI!) (QS!)
 						}),
 						q(82964, {	-- Hillhelm Family: Uncle's Eye
-							provider = { "i", 224486 },	-- Uncle's Eye (QS!/QI!)
+							qs = 224486,	-- Uncle's Eye (QS!/QI!) (QS!)
 						}),
 						q(82966, {	-- Hillhelm Family: Unusual Potato
-							provider = { "i", 224465 },	-- Unusual Potato (QS!/QI!)
+							qs = 224465,	-- Unusual Potato (QS!/QI!) (QS!)
 						}),
 						q(81632, {	-- Lizard Looters
 							sourceQuests = { 78472 },	-- Keyflame: Attica Whiskervale
@@ -591,7 +591,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(78589, {	-- Invasive Cuisine
-							provider = { "i", 211861 },	-- Umbral Eggplant
+							qs = 211861,	-- Umbral Eggplant (QS!)
 							isWeekly = true,
 						}),
 						q(76997, {	-- Lost in Shadows
@@ -618,7 +618,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(82995, {	-- Nerubian Device
-							provider = { "i", 224548 },	-- Nerubian Device
+							qs = 224548,	-- Nerubian Device (QS!)
 							minReputation = { FACTION_HALLOWFALL_ARATHI, 16 },
 						}),
 						q(76600, {	-- Right Between the Gyro-Optics

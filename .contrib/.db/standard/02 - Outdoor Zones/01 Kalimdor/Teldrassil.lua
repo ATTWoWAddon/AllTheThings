@@ -1787,7 +1787,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				lvl = 10,
 			}),
 			q(927, {	-- The Moss-twined Heart
-				provider = { "i", 5179 },	-- Moss-twined Heart
+				qs = 5179,	-- Moss-twined Heart (QS!)
 				coord = { 52.0, 63.6, DARNASSUS },
 				races = ALLIANCE_ONLY,
 				cr = 3535,	-- Blackmoss the Fetid

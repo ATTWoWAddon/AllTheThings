@@ -250,7 +250,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26617, {	-- An Old Sea Dog
-				provider = { "i", 59143 },	-- Weather-Beaten Coin
+				qs = 59143,	-- Weather-Beaten Coin (QS!)
 				qi = 59142,	-- Weather-Beaten Coin (PQI!)
 				coord = { 41.2, 61.3, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
@@ -1182,7 +1182,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(594, {	-- Message in a Bottle (1/2)
-				provider = { "i", 4098 },	-- Carefully Folded Note
+				qs = 4098,	-- Carefully Folded Note (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 45,
 			}),
@@ -2046,7 +2046,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(8552, {	-- The Monogrammed Sash
 				altQuests = { 620 },	-- The Monogrammed Sash [Old]
-				provider = { "i", 3985 },	-- Monogrammed Sash
+				qs = 3985,	-- Monogrammed Sash (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 35,
 			}),

@@ -261,11 +261,11 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					groups = { i(264413) },	-- Dominating Victory (TOY!)
 				}),
 				q(93943, {	-- Ancient Curiosity: Combat
-					provider = { "i", 254675 },	-- Ancient Curio (QI!/QS!)
+					qs = 254675,	-- Ancient Curio (QI!/QS!) (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				}),
 				q(93945, {	-- Ancient Curiosity: Utility
-					provider = { "i", 254674 },	-- Ancient Curio (QI!/QS!)
+					qs = 254674,	-- Ancient Curio (QI!/QS!) (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				}),
 				q(92600, {	-- Cracked Keystone

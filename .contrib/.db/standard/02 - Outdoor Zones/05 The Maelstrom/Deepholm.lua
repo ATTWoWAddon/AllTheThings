@@ -1843,7 +1843,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				},
 			}),
 			q(27100, {	-- Twilight Research
-				provider = { "i", 60816 },	-- Maziel's Research
+				qs = 60816,	-- Maziel's Research (QS!)
 				crs = {
 					43158,	-- Mercurial Ooze
 					44936,	-- Murkstone Trogg

@@ -584,7 +584,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			})),
 			n(QUESTS, {
 				q(72261, {	-- More Than a Prison?
-					provider = { "i", 201412 },	-- Ancient Vault Artifact
+					qs = 201412,	-- Ancient Vault Artifact (QS!)
 				}),
 				q(72259, {	-- Vault Artifacts
 					provider = { "n", 197095 },	-- Lillian Brightmoon

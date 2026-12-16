@@ -2689,7 +2689,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				})),
 				q(24431, {	-- Waterlogged Recipe
-					provider = { "i", 49667 },	-- Waterlogged Recipe
+					qs = 49667,	-- Waterlogged Recipe (QS!)
 					requireSkill = COOKING,
 					repeatable = true,
 					groups = {
@@ -2697,7 +2697,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(14160, {	-- Writ of Merit
-					provider = { "i", 47246 },	-- Writ of Merit
+					qs = 47246,	-- Writ of Merit (QS!)
 					timeline = { ADDED_3_2_0, REMOVED_3_2_2 },	-- This was a one-time ever quest sent out to JCs during 3.2.0 when they changed Dragon's Eyes.
 					requireSkill = JEWELCRAFTING,
 					qi = 47247,	-- Writ of Merit (PQI!)
