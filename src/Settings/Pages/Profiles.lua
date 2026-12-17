@@ -249,7 +249,7 @@ local AutomaticSituations = {
 	{ "raid", L.PROFILE_AUTO_RAID },
 	{ "pvp", L.PROFILE_AUTO_PVP },
 }
-if GetSpecialization and GetNumSpecializationsForClassID and GetSpecializationInfoForClassID then
+if app.WOWAPI.GetSpecialization and GetNumSpecializationsForClassID and GetSpecializationInfoForClassID then
 	local classID = select(3, UnitClass("player"))
 	for i=1,(classID and GetNumSpecializationsForClassID(classID) or 0) do
 		local name = select(2, GetSpecializationInfoForClassID(classID, i))

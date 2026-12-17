@@ -814,6 +814,7 @@ settings.RenameAutomaticProfile = function(key, newKey)
 		if state.auto == key then state.auto = newKey end
 	end
 end
+local GetSpecialization = app.WOWAPI.GetSpecialization
 settings.UpdateAutomaticProfile = function(self)
 	if not AllTheThingsProfiles or not app.GUID then return end
 	-- an instance comes before the specialization
@@ -821,7 +822,7 @@ settings.UpdateAutomaticProfile = function(self)
 	wanted = wanted and self:GetAutomaticProfile(wanted)
 	if not wanted and GetSpecialization then
 		local spec = GetSpecialization()
-		wanted = spec and self:GetAutomaticProfile("spec" .. spec)
+		wanted = spec and spec > 0 and self:GetAutomaticProfile("spec" .. spec)
 	end
 	local returns = AllTheThingsProfiles.AutoReturn
 	local state = returns and returns[app.GUID]

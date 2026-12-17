@@ -239,7 +239,9 @@ AssignAPIWrapper("RegisterOptionsCategory",
 
 -- Specialization APIs
 local C_SpecializationInfo = C_SpecializationInfo
-AssignAPIWrapper("GetSpecialization", C_SpecializationInfo and C_SpecializationInfo.GetSpecialization, GetSpecialization or GetActiveTalentGroup);
+-- Talent groups are loadout slots, not specialization indices.
+lib.GetSpecialization = false;
+AssignAPIWrapper("GetSpecialization", C_SpecializationInfo and C_SpecializationInfo.GetSpecialization, GetSpecialization);
 lib.GetSpecializationInfo = false; -- Optional on clients without specialization data.
 AssignAPIWrapper("GetSpecializationInfo", C_SpecializationInfo and C_SpecializationInfo.GetSpecializationInfo, GetSpecializationInfo);
 
