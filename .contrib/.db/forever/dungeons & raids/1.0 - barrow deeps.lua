@@ -92,6 +92,17 @@ instanceroot(78790, {	-- Barrow Deeps
 		n(259911, {	-- Del'lynar Songwood
 			i(278940),	-- Circlet of Preserved Moments
 		}),
+		o(665113, {	-- Del'lynar's Effects
+			i(278943),	-- Bracers of Elsewhere
+			i(278671),	-- Parallax
+			i(278665),	-- Riftbite
+			i(278941),	-- Songwood Grasps
+			i(278945),	-- The Uncertain Circle
+		}),
+		n(259906, {	-- Darlissa
+			i(278964),	-- Darlissa's Embrace
+			i(278916),	-- Waistguard of Hidden Splendor
+		}),
 		n(ZONE_DROPS, {
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)

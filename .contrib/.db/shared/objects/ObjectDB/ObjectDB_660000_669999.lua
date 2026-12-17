@@ -1327,6 +1327,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "戈茲溫的機師記錄",
 		},
 	},
+[665113] = {
+		readable = "Del'lynar's Effects",
+		model = 196979,
+		text = {
+			en = "Del'lynar's Effects",
+		},
+	},
 [665240] = {
 		readable = "Banner Pole",
 		model = 198199,
