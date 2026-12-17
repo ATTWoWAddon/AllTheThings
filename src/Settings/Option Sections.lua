@@ -328,86 +328,65 @@ local Builders = {
 		label:SetWordWrap(false);
 		label:SetPoint("TOPLEFT", content, "TOPLEFT", x + 4, y - 8);
 
-		local dropdown = CreateFrame("Frame", content:GetName() .. "-DD-" .. (option.key or option.setting):gsub("%W", ""), content, "UIDropDownMenuTemplate");
-		dropdown:SetPoint("LEFT", label, "RIGHT", -8, -2);
-		UIDropDownMenu_SetWidth(dropdown, option.width or 90);
+		local dropdown = app.WOWAPI.CreateDropdown(
+			content:GetName() .. "-DD-" .. (option.key or option.setting):gsub("%W", ""), content, option.width or 90);
+		dropdown:SetPoint("LEFT", label, "RIGHT", 7, -2);
 		local function GetChoices()
 			return type(option.choices) == "function" and option.choices() or option.choices;
 		end
-		local function AddChoices(choices, first, last, level)
-			for i=first,last do
-				local choice = choices[i];
-				local info = UIDropDownMenu_CreateInfo();
-				info.text = choice.text;
-				if option.multi then
-					info.isNotRadio = true;
-					info.keepShownOnClick = true;
-					info.checked = function() return option.isSelected(choice.value); end
-				else
-					info.checked = GetOption(option) == choice.value;
-				end
-				info.func = function()
-					if option.multi then
-						option.toggle(choice.value);
-						dropdown:OnRefresh();
-						return;
-					end
-					SetOption(option, choice.value);
-					dropdown:OnRefresh();
-					CloseDropDownMenus();
-				end
-				UIDropDownMenu_AddButton(info, level);
-			end
+		local function IsSelected(value)
+			if option.multi then return option.isSelected(value); end
+			return GetOption(option) == value;
 		end
-		local function InitializeMenu(_, level, menuList)
-			local choices = GetChoices();
-			level = level or 1;
-			if level > 1 then
-				AddChoices(choices, menuList, math_min(menuList + MENU_SIZE - 1, #choices), level);
-			elseif #choices <= MENU_SIZE then
-				AddChoices(choices, 1, #choices, level);
-			else
-				-- Long lists wouldn't fit on the screen, so they're split up
-				for first=1,#choices,MENU_SIZE do
-					local last = math_min(first + MENU_SIZE - 1, #choices);
-					local info = UIDropDownMenu_CreateInfo();
-					info.text = choices[first].text .. " - " .. choices[last].text;
-					info.hasArrow = true;
-					info.notCheckable = true;
-					info.menuList = first;
-					UIDropDownMenu_AddButton(info, level);
-				end
-			end
-		end
-		local initialized;
-		dropdown.OnRefresh = function(self)
-			-- Initializing runs the menu function right away, which needs the settings to be loaded
-			if not initialized then
-				initialized = true;
-				UIDropDownMenu_Initialize(self, InitializeMenu);
-			end
+		local function SelectValue(value)
 			if option.multi then
-				UIDropDownMenu_SetText(self, option.getText());
+				option.toggle(value);
 			else
-				local value = GetOption(option);
-				for _,choice in ipairs(GetChoices()) do
-					if choice.value == value then UIDropDownMenu_SetText(self, choice.text); end
+				SetOption(option, value);
+			end
+			dropdown:OnRefresh();
+		end
+		local function GenerateMenu(_, root)
+			local choices = GetChoices();
+			for first=1,#choices,MENU_SIZE do
+				local last = math_min(first + MENU_SIZE - 1, #choices);
+				local menu = root;
+				-- Split long lists into ranges so each submenu fits on the screen.
+				if #choices > MENU_SIZE then
+					menu = root:CreateButton(choices[first].text .. " - " .. choices[last].text);
+				end
+				for i=first,last do
+					local choice = choices[i];
+					if option.multi then
+						menu:CreateCheckbox(choice.text, IsSelected, SelectValue, choice.value);
+					else
+						menu:CreateRadio(choice.text, IsSelected, SelectValue, choice.value);
+					end
 				end
 			end
-			if IsUsable(option) then
-				UIDropDownMenu_EnableDropDown(self);
-				self:SetAlpha(1);
-				label:SetAlpha(1);
+		end
+		if option.multi then dropdown:SetSelectionText(option.getText); end
+		dropdown.OnRefresh = function(self)
+			local usable = IsUsable(option);
+			if not usable and self:IsMenuOpen() then self:CloseMenu(); end
+			SetUsable(self, usable);
+			label:SetAlpha(usable and 1 or DISABLED_ALPHA);
+			-- SetupMenu can run the generator immediately, before saved settings exist at page creation.
+			if not self:GetMenuDescription() then
+				self:SetupMenu(GenerateMenu);
+			elseif type(option.choices) == "function" then
+				-- Sound packs and other dynamic choices can change while the menu is open.
+				self:GenerateMenu();
 			else
-				UIDropDownMenu_DisableDropDown(self);
-				self:SetAlpha(DISABLED_ALPHA);
-				label:SetAlpha(DISABLED_ALPHA);
+				self:Update();
 			end
 			if option.OnRefresh then option.OnRefresh(self); end
 		end
 		if option.tooltip then
-			dropdown:EnableMouse(true);
-			dropdown:SetATTTooltip(option.tooltip);
+			dropdown:SetMotionScriptsWhileDisabled(true);
+			dropdown:SetTooltip(function(tooltip)
+				GameTooltip_SetTitle(tooltip, option.tooltip, nil, true);
+			end);
 		end
 		content:RegisterObject(dropdown);
 		settings.RegisterOption({ frame = dropdown, text = option.text, advanced = option.advanced, tooltip = option.tooltip, IsChanged = function() return IsChanged(option); end,

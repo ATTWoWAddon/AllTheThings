@@ -213,6 +213,13 @@ AssignAPIWrapper("GetProfessionInfoByRecipeID", C_TradeSkillUI and C_TradeSkillU
 AssignAPIWrapper("IsTradeSkillLinked", C_TradeSkillUI and C_TradeSkillUI.IsTradeSkillLinked, IsTradeSkillLinked);
 
 -- Settings APIs
+-- Blizzard_Menu provides this template on both Classic and Mainline.
+AssignAPIWrapper("CreateDropdown", function(name, parent, width)
+	local dropdown = CreateFrame("DropdownButton", name, parent, "WowStyle1DropdownTemplate");
+	dropdown:SetWidth(width);
+	return dropdown;
+end);
+
 local Settings = Settings;
 -- The old InterfaceOptions_AddCategory shim no longer registers a category.
 AssignAPIWrapper("RegisterOptionsCategory",
