@@ -145,7 +145,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 						groups = { i(248929) },	-- Domanaar Snack Pack (QI!)
 					}),
 				},
-				_drop = { "races" },	-- Blizzard bug - bad API data, marked as alliance only
+				_drop = { "races", "r" },	-- Blizzard bug - bad API data, marked as alliance only
 			}),
 		}),
 		n(REWARDS, {
