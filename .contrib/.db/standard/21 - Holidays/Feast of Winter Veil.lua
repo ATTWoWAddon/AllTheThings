@@ -2783,6 +2783,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 						{ 58.1, 63.6, RAZORWIND_SHORES },
 					},
 					isDaily = true,
+					_drop = { "r" },	-- bad API data, marked as Horde only
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
 			}),
