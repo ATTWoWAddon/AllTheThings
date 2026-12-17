@@ -8,6 +8,18 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 88863 },	-- Seska Seafang
 			coord = { 50.2, 61.0, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Cleave Thunderhill rescued
+					provider = { "n", 93475 },	-- Cleave Thunderhill
+					coord = { 48.8, 62.8, AZSUNA },
+				}),
+				objective(2, {	-- 0/1 Gentle Rosh rescued
+					provider = { "n", 93487 },	-- Gentle Rosh
+					coord = { 46.2, 59.0, AZSUNA },
+				}),
+				objective(3, {	-- 0/1 Grace the Green rescued
+					provider = { "n", 93492 },	-- Grace the Green
+					coord = { 51.4, 61.0, AZSUNA },
+				}),
 				i(200665, {	-- Seaweed Trimming Blade
 					timeline = { ADDED_10_0_2 },
 					classes = { EVOKER },
@@ -39,6 +51,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 107245 },	-- Marius Felbane
 			coord = { 63.8, 28.8, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Arkethrax slain
+					provider = { "n", 106583 },	-- Arkethrax
+					coord = { 67.2, 30.4, AZSUNA },
+				}),
 				i(121480),	-- Felblaze Chain
 				i(129171),	-- Band of Ingression
 			},
@@ -51,6 +67,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 108328 },	-- Olothil Starlance
 			coord = { 53.3, 45.4, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Use Scrying Orb
+					provider = { "o", 251182 },	-- Scrying Orb
+					coord = { 53.4, 45.4, AZSUNA },
+				}),
 				i(138820),	-- Starlance Pauldrons
 				i(138821),	-- Starlance Mantle
 				i(138822),	-- Starlance Shoulderpads
@@ -64,6 +84,12 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 37496 },	-- Infiltrating Shipwreck Arena
 			provider = { "n", 88873 },	-- Okuna Longtusk
 			coord = { 50.0, 48.4, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/1 Speak with Boss Whalebelly
+					provider = { "n", 88908 },	-- Boss Whalebelly
+					coord = { 49.0, 49.2, AZSUNA },
+				}),
+			},
 		}),
 		q(38407, {	-- Bottled Up
 			qs = 122699,	-- Okuna's Message (QS!)
@@ -79,9 +105,21 @@ maproot(BROKEN_ISLES, AZSUNA, {
 				{ 48.6, 12.2, AZSUNA },
 			},
 			groups = {
-				i(122393),	-- Nightrose Recipe: Part 1, Ingredients (QI!)
-				i(122394),	-- Nightrose Recipe: Part 2, Preparation (QI!)
-				i(122395),	-- Nightrose Recipe: Part 3, Instructions (QI!)
+				objective(1, {	-- 0/1 Nightrose Recipe: Part 1, Ingredients
+					provider = { "i", 122393 },	-- Nightrose Recipe: Part 1, Ingredients
+					coord = { 47.2, 8.2, AZSUNA },
+					cr = 90541,	-- Vintner Shalrala
+				}),
+				objective(2, {	-- 0/1 Nightrose Recipe: Part 2, Preparation
+					provider = { "i", 122394 },	-- Nightrose Recipe: Part 2, Preparation
+					coord = { 45.6, 12.6, AZSUNA },
+					cr = 90537,	-- Vintner Liastrin
+				}),
+				objective(3, {	-- 0/1 Nightrose Recipe: Part 3, Instructions
+					provider = { "i", 122395 },	-- Nightrose Recipe: Part 3, Instructions
+					coord = { 43.0, 8.6, AZSUNA },
+					cr = 90547,	-- Grand Vintner Valiana
+				}),
 				--
 				i(121493),	-- Liastrin's Wine Taster
 				i(121489),	-- Valiana's Secret Recipe
@@ -112,6 +150,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 90474 },	-- Kor'vas Bloodthorn
 			coord = { 37.6, 57.6, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Nightglaive the Traitor slain
+					provider = { "n", 90621 },	-- Nightglaive the Traitor <Felsworn>
+					coord = { 35.4, 52.6, AZSUNA },
+				}),
 				i(132984),	-- Abandoned Highborne Mana Crystal
 				i(132985),	-- Blood of the Vanquished Highborne
 				i(133002),	-- Coalesced Shadows
@@ -137,52 +179,81 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			},
 			provider = { "n", 89398 },	-- Allari the Souleater
 			coord = { 43.2, 43.1, AZSUNA },
-			groups = { i(122100) },	-- Soul Gem (QI!)
+			groups = {
+				objective(1, {	-- 0/8 Demon souls trapped
+					provider = { "i", 122100 },	-- Soul Gem
+				}),
+			},
 		}),
 		q(37736, {	-- Dressing With Class
 			sourceQuests = { 37468 },	-- Into the Academy
 			provider = { "n", 89660 },	-- Thyrillion
 			coord = { 53.4, 48.9, 631 },	-- Nar'thalas Academy
 			groups = {
-				o(238940, {	-- Academy Bookshelf
-					coords = {
-						{ 54.4, 50.6, 631 },	-- Nar'thalas Academy
-						{ 54.8, 51.3, 631 },	-- Nar'thalas Academy
-						{ 54.8, 52.5, 631 },	-- Nar'thalas Academy
-						{ 55.9, 52.9, 631 },	-- Nar'thalas Academy
+				objective(1, {	-- 0/1 Nar'thalas Academy Hat
+					providers = {
+						{ "i", 120947 },	-- Nar'thalas Academy Hat
+						{ "o", 239744 },	-- Nar'thalas Academy Hat
 					},
-					groups = { i(120946) },	-- Nar'thalas Academy Spellbook (QI!)
+					coords = {
+						{ 55.8, 55.4, 631 },
+						{ 56.0, 55.7, 631 },
+						{ 56.4, 57.5, 631 },
+						{ 56.5, 56.2, 631 },
+					},
 				}),
-				o(239744, {	-- Nar'thalas Academy Hat
-					coords = {
-						{ 55.8, 55.4, 631 },	-- Nar'thalas Academy
-						{ 56.0, 55.7, 631 },	-- Nar'thalas Academy
-						{ 56.4, 57.5, 631 },	-- Nar'thalas Academy
-						{ 56.5, 56.2, 631 },	-- Nar'thalas Academy
-					},
-					groups = { i(120947) },	-- Nar'thalas Academy Hat (QI!)
+				objective(2, {	-- 0/1 Nar'thalas Academy Robes
+					provider = { "i", 120948 },	-- Nar'thalas Academy Robes
 				}),
-				o(239745, {	-- Nar'thalas Academy Wand
-					coords = {
-						{ 65.4, 72.0, 631 },	-- Nar'thalas Academy
-						{ 66.2, 73.9, 631 },	-- Nar'thalas Academy
-						{ 66.7, 74.1, 631 },	-- Nar'thalas Academy
+				objective(3, {	-- 0/1 Nar'thalas Academy Wand
+					providers = {
+						{ "i", 120949 },	-- Nar'thalas Academy Wand
+						{ "o", 239745 },	-- Nar'thalas Academy Wand
 					},
-					groups = { i(120949) },	-- Nar'thalas Academy Wand (QI!)
+					coords = {
+						{ 65.4, 72.0, 631 },
+						{ 66.2, 73.9, 631 },
+						{ 66.7, 74.1, 631 },
+					},
+				}),
+				objective(4, {	-- 0/1 Nar'thalas Academy Spellbook
+					providers = {
+						{ "i", 120946 },	-- Nar'thalas Academy Spellbook
+						{ "o", 238940 },	-- Academy Bookshelf
+					},
+					coords = {
+						{ 54.4, 50.6, 631 },
+						{ 54.8, 51.3, 631 },
+						{ 54.8, 52.5, 631 },
+						{ 55.9, 52.9, 631 },
+					},
 				}),
 				i(138873),	-- Mystical Frosh Hat (TOY!)
-				i(120948),	-- Nar'thalas Academy Robes (QI!)
 			},
 		}),
 		q(38286, {	-- Eye of Azshara: Wrath of Azshara
 			sourceQuests = { 37470 },	-- The Head of the Snake
 			provider = { "n", 91403 },	-- Prince Farondis
 			coord = { 61.7, 41.1, AZSUNA },
+			groups = {
+				objective(2, {	-- 0/1 Warlord Parjesh slain
+					provider = { "n", 91784 },	-- Warlord Parjesh
+				}),
+				objective(3, {	-- 0/1 Wrath of Azshara slain
+					provider = { "n", 96028 },	-- Wrath of Azshara
+				}),
+			},
 		}),
 		q(42375, {	-- Eye See You
 			sourceQuests = { 42372 },	-- Felblaze Ingress
 			provider = { "n", 107244 },	-- Tehd Shoemaker
 			coord = { 63.8, 29.0, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/1 Eye of Kilrogg slain
+					provider = { "n", 107252 },	-- Eye of Kilrogg <Tehd's Companion>
+					coord = { 63.8, 29.0, AZSUNA },
+				}),
+			},
 		}),
 		q(40794, {	-- Fate of the Queen's Reprisal (A)
 			sourceQuests = { 37659 },	-- The Captain's Foot Locker
@@ -219,6 +290,17 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 102988 },	-- Archmage Khadgar
 			coord = { 49.7, 26.8, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/15 Withered slain at Azurewing Repose
+					providers = {
+						{ "n", 91156 },	-- Withered Exile
+						{ "n", 91157 },	-- Withered Outcast
+						{ "n", 103208 },	-- Withered Skulker
+					},
+					coords = {
+						{ 47.2, 26.6, AZSUNA },
+						{ 48.6, 27.8, AZSUNA },
+					},
+				}),
 				i(121435),	-- Leywalker Robe
 				i(121418),	-- Ruin-Stalker Vest
 				i(121417),	-- Seaspray Vest
@@ -256,6 +338,12 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			},
 			provider = { "n", 90474 },	-- Kor'vas Bloodthorn
 			coord = { 41.2, 50.5, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/6 Demon Hunters freed
+					provider = { "n", 90487 },	-- Demon Hunter <Illidari>
+					coord = { 39.0, 47.6, AZSUNA },
+				}),
+			},
 		}),
 		q(36920, {	-- From Within (Non-DH version)
 			sourceQuests = { 37660 },	-- The Scythe of Souls
@@ -281,6 +369,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89849 },	-- Andellis
 			coord = { 53.4, 48.9, 631 },	-- Nar'thalas Academy
 			groups = {
+				objective(1, {	-- 0/3 Ancient Tome slain
+					provider = { "n", 89834 },	-- Ancient Tome
+					coord = { 53.2, 39.8, AZSUNA },
+				}),
 				i(138843),	-- The Librarian's Handwraps
 				i(138842),	-- Bookbinding Wraps
 				i(138841),	-- Shark-Link Gloves
@@ -296,6 +388,13 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 91131 },	-- Runas the Shamed
 			coord = { 48.2, 22.7, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Orbyth slain
+					providers = {
+						{ "n", 91155 },	-- Orbyth
+						{ "n", 108721 },	-- Ael'Yith <Nightborne Prince>
+					},
+					coord = { 48.2, 27.0, AZSUNA },
+				}),
 				i(200653, {	-- Azure Staff of Arcana
 					timeline = { ADDED_10_0_2 },
 					classes = { EVOKER },
@@ -354,9 +453,12 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 88873 },	-- Okuna Longtusk
 			coord = { 50.0, 48.4, AZSUNA },
 			groups = {
-				o(236931, {	-- Giants' Stash of Weapons
+				objective(1, {	-- 0/1 Giants' Stash of Weapons
+					providers = {
+						{ "i", 120181 },	-- Giants' Stash of Weapons
+						{ "o", 236931 },	-- Giants' Stash of Weapons
+					},
 					coord = { 49.3, 50.7, AZSUNA },
-					groups = { i(120181) },	-- Giants' Stash of Weapons (QI!)
 				}),
 			},
 		}),
@@ -364,6 +466,12 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 42238 },	-- Missing Demon
 			provider = { "n", 91166 },	-- Daglop
 			coord = { 62.0, 51.3, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/1 Daglop's Contract Signed
+					provider = { "n", 91166 },	-- Daglop
+					coord = { 62.4, 51.4, AZSUNA },
+				}),
+			},
 		}),
 		q(37960, {	-- Leyline Abuse
 			sourceQuests = { 37857 },	-- Runas Knows the Way
@@ -372,11 +480,31 @@ maproot(BROKEN_ISLES, AZSUNA, {
 				90569,	-- Projection of Senegos
 			},
 			coord = { 53.4, 16.3, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/1 Tyndrissen slain
+					provider = { "n", 90390 },	-- Tyndrissen
+					coord = { 57.6, 15.8, AZSUNA },
+				}),
+				objective(2, {	-- 0/1 Ishkaneth slain
+					provider = { "n", 90389 },	-- Ishkaneth
+					coord = { 56.6, 17.6, AZSUNA },
+				}),
+			},
 		}),
 		q(37657, {	-- Making the World Safe for Profit
 			provider = { "n", 91419 },	-- Mr. Shackle
 			coord = { 56.5, 59.5, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/12 Gilblin & Makrura slain
+					providers = {
+						{ "n", 89053 },	-- Mak'rana Warrior
+						{ "n", 89284 },	-- Bitterbrine Saltcaster
+						{ "n", 112423 },	-- Murkmouth Garbagemancer
+						{ "n", 89283 },	-- Bitterbrine Venomer
+						{ "n", 89286 },	-- Mak'rana Elder
+						{ "n", 112424 },	-- Murkmouth Poop-Handler
+					},
+				}),
 				i(138852),	-- Gilnean Fleece Pantaloons
 				i(138851),	-- Corsair's Britches
 				i(138850),	-- Standard Earthen Ring Regalia
@@ -399,11 +527,24 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 91166 },	-- Daglop
 			coord = { 62.8, 51.4, AZSUNA },
 			groups = {
-				o(240346, {	-- Olive Sprig
-					i(122447),	-- Wild Olive (QI!)
+				objective(1, {	-- 0/20 Fistful of Feathers
+					provider = { "i", 122445 },	-- Fistful of Feathers
+					crs = {
+						105838,	-- Redcrested Heron
+						109351,	-- Veil Prowler
+					},
 				}),
-				i(122445),	-- Fistful of Feathers (QI!)
-				i(122446),	-- Shadowhorn (QI!)
+				objective(2, {	-- 0/3 Shadowhorn
+					provider = { "i", 122446 },	-- Shadowhorn
+					coord = { 67.2, 46.0, AZSUNA },
+					cr = 109349,	-- Veil Shadowrunner
+				}),
+				objective(3, {	-- 0/8 Wild Olive
+					providers = {
+						{ "i", 122447 },	-- Wild Olive
+						{ "o", 240346 },	-- Olive Sprig
+					},
+				}),
 			},
 		}),
 		q(42238, {	-- Missing Demon
@@ -424,6 +565,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 88867 },	-- Prince Farondis
 			coord = { 51.7, 44.2, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Athissa defeated
+					provider = { "n", 88091 },	-- Athissa <Tidemistress of the Hatecoil>
+					coord = { 55.6, 48.2, AZSUNA },
+				}),
 				i(121487),	-- Nar'thalas Protector's Cape
 				i(132911),	-- Seal of House Farondis
 			},
@@ -433,6 +578,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 88873 },	-- Okuna Longtusk
 			coord = { 50.0, 48.4, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Give Ooker Dooker a beatdown
+					provider = { "n", 89082 },	-- Ooker Dooker <Sternfathom's Champion>
+					coord = { 49.2, 46.8, AZSUNA },
+				}),
 				i(121492),	-- Shiny Ookin' Bauble
 				i(121494),	-- Mundane Ookin' Curio
 				i(121490),	-- Precious Ookin' Coin
@@ -443,8 +592,24 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 37862 },	-- Still Alive
 			provider = { "n", 90738 },	-- Stellagosa
 			coord = { 50.0, 26.5, AZSUNA },
+			qi = 138146,	-- Radiant Ley Crystal (PQI!)
 			groups = {
-				i(138146),	-- Radiant Ley Crystal (QI!)
+				objective(1, {	-- 0/1 Heal Cedonu
+					provider = { "n", 107962 },	-- Cedonu
+					coord = { 48.6, 27.8, AZSUNA },
+				}),
+				objective(2, {	-- 0/1 Heal Kharmeera
+					provider = { "n", 107963 },	-- Kharmeera <Enchantress>
+					coord = { 47.2, 26.4, AZSUNA },
+				}),
+				objective(3, {	-- 0/1 Heal Emmigosa
+					provider = { "n", 107961 },	-- Emmigosa
+					coord = { 48.0, 27.2, AZSUNA },
+				}),
+				objective(4, {	-- 0/1 Heal Berazus
+					provider = { "n", 107964 },	-- Berazus
+					coord = { 49.6, 25.0, AZSUNA },
+				}),
 				--
 				i(129178),	-- Emmigosa (PET!)
 			},
@@ -454,7 +619,16 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 88115 },	-- Prince Farondis
 			coord = { 46.9, 41.2, AZSUNA },
 			groups = {
-				i(120080),	-- Pilfered Night Elf Bone (QI!)
+				objective(1, {	-- 0/55 Pilfered Night Elf Bone
+					provider = { "i", 120080 },	-- Pilfered Night Elf Bone
+					crs = {
+						88099,	-- Salteye Hookblade
+						88101,	-- Salteye Tide-Shaman
+						107439,	-- Salteye Beastfeeder
+						109174,	-- Salteye Spearguard
+						113866,	-- Salteye Clam Vanquisher
+					},
+				}),
 				--
 				i(121432),	-- Leywalker Leggings
 				i(121434),	-- Ruin-Stalker Breeches
@@ -475,7 +649,13 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 37256 },	-- They Came From the Sea
 			provider = { "n", 89341 },	-- Magister Garuhod
 			coord = { 47.0, 41.3, AZSUNA },
-			groups = { i(120940) },	-- The Six Eyes of Gangamesh (QI!)
+			groups = {
+				objective(1, {	-- 0/1 The Six Eyes of Gangamesh
+					provider = { "i", 120940 },	-- The Six Eyes of Gangamesh
+					coord = { 51.6, 32.6, AZSUNA },
+					cr = 89653,	-- Gangamesh
+				}),
+			},
 		}),
 		q(37733, {	-- Prince Farondis
 			sourceQuests = { 37256 },	-- They Came From the Sea
@@ -486,6 +666,17 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 42375 },	-- Eye See You
 			provider = { "n", 107245 },	-- Marius Felbane
 			coord = { 63.8, 28.8, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/10 Felblaze demons slain
+					providers = {
+						{ "n", 92445 },	-- Felguard Invader
+						{ "n", 92450 },	-- Eredar Riftweaver
+						{ "n", 106583 },	-- Arkethrax
+						{ "n", 92447 },	-- Chaos Spawn
+						{ "n", 92630 },	-- Dreadfang Skyterror
+					},
+				}),
+			},
 		}),
 		q(37658, {	-- Reignite the Wards
 			sourceQuests = {
@@ -495,6 +686,18 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 90317 },	-- Jace Darkweaver
 			coord = { 43.1, 43.6, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 South Ward reignited
+					provider = { "o", 239452 },	-- Demon Ward
+					coord = { 42.3, 46.3, AZSUNA },
+				}),
+				objective(2, {	-- 0/1 West Ward reignited
+					provider = { "o", 239984 },	-- Demon Ward
+					coord = { 41.8, 44.7, AZSUNA },
+				}),
+				objective(3, {	-- 0/1 North Ward reignited
+					provider = { "o", 239985 },	-- Demon Ward
+					coord = { 42.3, 43.4, AZSUNA },
+				}),
 				i(141623),	-- Demon Warding Halo
 				i(141622),	-- Guise of the Demon Warder
 				i(141621),	-- Helmet of Demon Warding
@@ -510,6 +713,14 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89048 },	-- Sternfathom
 			coord = { 47.9, 48.7, AZSUNA },
 			groups = {
+				objective(2, {	-- 0/1 Boss Whalebelly defeated
+					provider = { "n", 89050 },	-- Boss Whalebelly
+					coord = { 48.2, 49.0, AZSUNA },
+				}),
+				objective(3, {	-- 0/1 Captain Feargus slain
+					provider = { "n", 89056 },	-- Captain Feargus <Brashtide Pirate>
+					coord = { 48.0, 49.0, AZSUNA },
+				}),
 				i(121438),	-- Leywalker Amice
 				i(121436),	-- Ruin-Stalker Spaulders
 				i(121439),	-- Seaspray Mantle
@@ -527,12 +738,21 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			},
 			provider = { "n", 90383 },	-- Runas the Shamed
 			coord = { 49.1, 16.1, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/1 Follow Runas
+					provider = { "n", 90406 },	-- Runas the Shamed
+				}),
+			},
 		}),
 		q(37957, {	-- Runas the Shamed
 			sourceQuests = { 37858 },	-- Stellagosa
 			provider = { "n", 90065 },	-- Stellagosa
 			coord = { 46.6, 15.7, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Runas the Shamed slain
+					provider = { "n", 90372 },	-- Runas the Shamed
+					coord = { 42.8, 17.4, AZSUNA },
+				}),
 				i(132971),	-- Nightfallen's Desperation
 				i(132970),	-- Runas' Nearly Depleted Ley Crystal
 				i(132969),	-- Talisman of the Lost Blue Flight
@@ -566,7 +786,19 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 90474 },	-- Kor'vas Bloodthorn
 			coord = { 41.2, 50.5, AZSUNA },
 			groups = {
-				i(120359),	-- Lykill's Key (QI!)
+				objective(1, {	-- 0/1 Find Stellagosa
+					provider = { "n", 90546 },	-- Stellagosa
+					coord = { 37.8, 57.8, AZSUNA },
+				}),
+				objective(2, {	-- 0/1 Lykill's Key
+					provider = { "i", 120359 },	-- Lykill's Key
+					coord = { 40.4, 56.4, AZSUNA },
+					cr = 86535,	-- Overseer Lykill
+				}),
+				objective(3, {	-- 0/3 Chains unlocked
+					provider = { "o", 239455 },	-- Fel Lock
+					coord = { 38.0, 58.2, AZSUNA },
+				}),
 				i(132961),	-- Cape of Azure Fury
 				i(132964),	-- Stellagosa's Breath
 				i(132962),	-- The Jailer's Key
@@ -576,6 +808,15 @@ maproot(BROKEN_ISLES, AZSUNA, {
 		q(42220, {	-- Shipwrecked Sailors (A)
 			coord = { 58.9, 57.8, AZSUNA },
 			races = ALLIANCE_ONLY,
+			groups = {
+				objective(1, {	-- 0/10 Queen's Reprisal Sailors slain
+					providers = {
+						{ "n", 89289 },	-- Queen's Reprisal Sailor
+						{ "n", 89290 },	-- Queen's Reprisal Sailor
+					},
+					coord = { 61.4, 60.6, AZSUNA },
+				}),
+			},
 		}),
 		q(42268, {	-- Shipwrecked Sailors (H)
 			coord = { 58.9, 57.8, AZSUNA },
@@ -600,34 +841,61 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 107995 },	-- Stellagosa
 			coord = { 57.5, 13.4, AZSUNA },
 			-- may also require "You Scratch My Back..."
+			groups = {
+				objective(1, {	-- 0/1 Stellagosa slain
+					provider = { "n", 107995 },	-- Stellagosa
+					coord = { 57.4, 13.4, AZSUNA },
+				}),
+			},
 		}),
 		q(42371, {	-- Study Hall: Combat Research
 			sourceQuests = { 42370 },	-- Wanding 101
 			provider = { "n", 107334 },	-- Sythorne
 			coord = { 30.9, 44.6, 631 },	-- Nar'thalas Academy
 			groups = {
-				o(250372, {	-- Courtship Rituals of the Skrog
-					coords = {
-						{ 26.9, 48.6, 631 },	-- Nar'thalas Academy
-						{ 27.3, 47.4, 631 },	-- Nar'thalas Academy
-						{ 27.5, 48.0, 631 },	-- Nar'thalas Academy
+				objective(1, {	-- 0/1 Encyclopedia Azsunica (K-M)
+					providers = {
+						{ "i", 137423 },	-- Encyclopedia Azsunica (K-M)
+						{ "o", 250373 },	-- Encyclopedia Azsunica (K-M)
 					},
-					groups = { i(137422) },	-- Courtship Rituals of the Skrog (QI!)
+					coords = {
+						{ 26.4, 46.9, 631 },
+						{ 26.8, 47.5, 631 },
+						{ 27.0, 46.9, 631 },
+					},
 				}),
-				o(250374, {	-- Draconic Compendium, Volume III
-					coords = {
-						{ 27.3, 47.1, 631 },	-- Nar'thalas Academy
-						{ 27.5, 46.4, 631 },	-- Nar'thalas Academy
-					},
-					groups = { i(137426) },	-- Draconic Compendium, Volume III (QI!)
+				objective(3, {	-- 0/1 Kobold Drawing slain
+					provider = { "n", 107301 },	-- Kobold Drawing
+					coord = { 51.0, 36.6, AZSUNA },
 				}),
-				o(250373, {	-- Encyclopedia Azsunica (K-M)
-					coords = {
-						{ 26.4, 46.9, 631 },	-- Nar'thalas Academy
-						{ 26.8, 47.5, 631 },	-- Nar'thalas Academy
-						{ 27.0, 46.9, 631 },	-- Nar'thalas Academy
+				objective(4, {	-- 0/1 Courtship Rituals of the Skrog
+					providers = {
+						{ "i", 137422 },	-- Courtship Rituals of the Skrog
+						{ "o", 250372 },	-- Courtship Rituals of the Skrog
 					},
-					groups = { i(137423) },	-- Encyclopedia Azsunica (K-M) (QI!)
+					coords = {
+						{ 26.9, 48.6, 631 },
+						{ 27.3, 47.4, 631 },
+						{ 27.5, 48.0, 631 },
+					},
+				}),
+				objective(6, {	-- 0/1 Sea Skrog Drawing slain
+					provider = { "n", 107300 },	-- Sea Skrog Drawing
+					coord = { 51.0, 36.6, AZSUNA },
+				}),
+				objective(7, {	-- 0/1 Draconic Compendium, Volume III
+					providers = {
+						{ "i", 137426 },	-- Draconic Compendium, Volume III
+						{ "o", 250374 },	-- Draconic Compendium, Volume III
+					},
+					coords = {
+						{ 27.3, 47.1, 631 },
+						{ 27.5, 46.4, 631 },
+					},
+				}),
+				objective(9, {	-- 0/1 Senegos Drawing slain
+					provider = { "n", 107299 },	-- Senegos Drawing
+					coord = { 51.0, 36.6, AZSUNA },
 				}),
 			},
 		}),
@@ -641,13 +909,20 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 90423 },	-- Mana-Drained Whelpling
 			coord = { 49.3, 15.6, AZSUNA },
 			groups = {
-				o(240033, {	-- Dim Ley Crystal
+				objective(1, {	-- 0/1 Dim Ley Crystal
+					providers = {
+						{ "i", 122188 },	-- Dim Ley Crystal
+						{ "o", 240033 },	-- Dim Ley Crystal
+					},
 					coords = {
 						{ 46.8, 14.9, AZSUNA },
 						{ 47.2, 14.4, AZSUNA },
 						{ 49.6, 15.4, AZSUNA },
 					},
-					groups = { i(122188) },	-- Dim Ley Crystal (QI!)
+				}),
+				objective(2, {	-- 0/10 Mana-Drained Whelpling revived
+					provider = { "n", 90167 },	-- Mana-Drained Whelpling
+					coord = { 49.4, 15.6, AZSUNA },
 				}),
 			},
 		}),
@@ -683,7 +958,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89661 },	-- Instructor Nidriel
 			coord = { 29.5, 42.6, 631 },	-- Nar'thalas Academy
 			groups = {
-				i(120169),	-- Tidestone Vault Key (QI!)
+				objective(1, {	-- 0/1 Tidestone Vault Key
+					provider = { "i", 120169 },	-- Tidestone Vault Key
+					cr = 88859,	-- Elya Azuremoon <Academy Headmistress>
+				}),
 				--
 				i(121484),	-- Psychotic Scholar's Chain
 				i(132910),	-- Leywalker Bracers
@@ -697,6 +975,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89009 },	-- Prince Farondis
 			coord = { 57.8, 43.4, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Athissa slain
+					provider = { "n", 88855 },	-- Athissa <Tidemistress of the Hatecoil>
+					coord = { 62.6, 41.2, AZSUNA },
+				}),
 				i(133028),	-- Gale of Azshara
 				i(133026),	-- Cursed Dissection Blade
 				i(133025),	-- Enchanted El'dranil Frond
@@ -720,7 +1002,20 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 90383 },	-- Runas the Shamed
 			coord = { 53.7, 16.7, AZSUNA },
 			groups = {
-				i(122153),	-- Charged Mana Jewel (QI!)
+				objective(1, {	-- 0/4 Charged Mana Jewel
+					provider = { "i", 122153 },	-- Charged Mana Jewel
+					crs = {
+						89801,	-- Withered Scavenger
+						90267,	-- Ael'Yith <Nightborne Prince>
+						90318,	-- Withered Fanatic
+						90379,	-- Withered Exile
+						90380,	-- Withered Mana-Rager
+						90389,	-- Ishkaneth
+						90390,	-- Tyndrissen
+						90616,	-- Nightfallen Overseer
+						109826,	-- Nightfallen Hungerer
+					},
+				}),
 				--
 				i(138876),	-- Runas' Crystal Grinder (TOY!)
 			},
@@ -730,9 +1025,19 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 90543 },	-- Agapanthus
 			coord = { 48.8, 26.4, AZSUNA },
 			groups = {
-				o(240267, {	-- Cracked Ley Crystal
+				objective(1, {	-- 0/4 Cracked Ley Crystal
+					providers = {
+						{ "i", 122306 },	-- Cracked Ley Crystal
+						{ "o", 240267 },	-- Cracked Ley Crystal
+					},
 					coord = { 49.3, 25.3, AZSUNA },
-					groups = { i(122306) },	-- Cracked Ley Crystal (QI!)
+				}),
+				objective(2, {	-- 0/4 Mana-Drained Whelpling revived
+					provider = { "n", 90880 },	-- Mana-Drained Whelpling
+					coord = { 48.8, 26.4, AZSUNA },
+				}),
+				objective(3, {	-- 0/1 Grievously Wounded Whelpling
+					provider = { "i", 122292 },	-- Grievously Wounded Whelpling
 				}),
 				--
 				i(121481),	-- Tranquil Azurewing Band
@@ -752,8 +1057,11 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89341 },	-- Magister Garuhod
 			coord = { 47.0, 41.3, AZSUNA },
 			groups = {
-				o(239692, {	-- Arcane-Infused Egg
-					i(120939),	-- Arcane-Infused Egg (QI!)
+				objective(1, {	-- 0/6 Arcane-Infused Egg
+					providers = {
+						{ "i", 120939 },	-- Arcane-Infused Egg
+						{ "o", 239692 },	-- Arcane-Infused Egg
+					},
 				}),
 				i(133814),	-- Recipe: Faronaar Fizz [Rank 1] (RECIPE!)
 			},
@@ -766,6 +1074,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89978 },	-- Projection of Senegos
 			coord = { 53.5, 16.3, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Ael'Yith slain
+					provider = { "n", 90267 },	-- Ael'Yith <Nightborne Prince>
+					coord = { 57.6, 12.6, AZSUNA },
+				}),
 				i(121444),	-- Leywalker Wristwraps
 				i(121447),	-- Ruin-Stalker Wristwraps
 				i(121446),	-- Seaspray Wristwraps
@@ -781,6 +1093,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89051 },	-- Okuna Longtusk
 			coord = { 53.4, 63.0, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Prince Oceanus slain
+					provider = { "n", 89101 },	-- Prince Oceanus
+					coord = { 53.6, 64.0, AZSUNA },
+				}),
 				i(121441),	-- Leywalker Waistwrap
 				i(121443),	-- Ruin-Stalker Belt
 				i(121442),	-- Seaspray Belt
@@ -792,7 +1108,13 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 37538 },	-- Round 1, Fight!
 			provider = { "o", 239120 },	-- Okuna Longtusk's Pack
 			coord = { 43.8, 24.6, 632 },	-- Oceanus Cove
-			groups = { i(118330) },	-- Pile of Weapons (QI!)
+			qi = 118330,	-- Pile of Weapons (PQI!)
+			groups = {
+				objective(1, {	-- 0/25 Shipwrecked Captives armed
+					provider = { "n", 89104 },	-- Shipwrecked Captive
+					coord = { 48.0, 52.8, AZSUNA },
+				}),
+			},
 		}),
 		q(37660, {	-- The Scythe of Souls
 			sourceQuests = {
@@ -802,6 +1124,44 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			provider = { "n", 89398 },	-- Allari the Souleater
 			coord = { 43.2, 43.1, AZSUNA },
 			groups = {
+				objective(1, {	-- 0/1 Quest Accept Allari gets to MoveTo Point
+					provider = { "n", 90401 },	-- Allari the Souleater <Illidari>
+				}),
+				objective(2, {	-- 0/1 Speak with Allari
+					provider = { "n", 90403 },	-- Allari the Souleater <Illidari>
+				}),
+				objective(3, {	-- 0/1 First demon soul released
+					provider = { "o", 239338 },	-- Soul Gem
+					coord = { 44.5, 44.7, AZSUNA },
+				}),
+				objective(4, {	-- 0/1 First demon soul compelled
+					provider = { "n", 90402 },	-- Demon Soul
+					coord = { 44.4, 44.6, AZSUNA },
+				}),
+				objective(5, {	-- 0/1 Second demon soul released
+					provider = { "o", 239332 },	-- Soul Gem
+					coord = { 44.3, 44.8, AZSUNA },
+				}),
+				objective(6, {	-- 0/1 Second demon soul compelled
+					provider = { "n", 89276 },	-- Demon Soul
+					coord = { 44.2, 44.8, AZSUNA },
+				}),
+				objective(7, {	-- 0/1 Soul Gem entered
+					provider = { "o", 237017 },	-- Soul Gem
+					coord = { 44.4, 44.7, AZSUNA },
+				}),
+				objective(8, {	-- 0/1 Arev'naal compelled
+					provider = { "n", 89673 },	-- Questioner Arev'naal
+					coord = { 44.4, 44.6, AZSUNA },
+				}),
+				objective(9, {	-- 0/1 Leave soul gem
+					provider = { "o", 240012 },	-- Soul Gem
+					coord = { 44.3, 44.3, AZSUNA },
+				}),
+				objective(10, {	-- 0/1 Meet back up with Allari
+					provider = { "n", 89398 },	-- Allari the Souleater <Illidari>
+					coord = { 43.2, 43.2, AZSUNA },
+				}),
 				i(129172),	-- Band of Demonic Guile
 				i(132951),	-- Leywalker Shoes
 				i(132949),	-- Ruin-Stalker Footpads
@@ -813,23 +1173,24 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 37730 },	-- The Headmistress' Keys
 			provider = { "n", 89660 },	-- Thyrillion
 			coord = { 53.4, 48.6, 631 },	-- Nar'thalas Academy
+			qi = 120960,	-- Tidestone Vault Key (PQI!)
 			groups = {
-				o_repeated({
-					coords = {
-						{ 53.7, 35.1, 631 },	-- Nar'thalas Academy
-						{ 61.7, 24.9, 631 },	-- Nar'thalas Academy
-						{ 62.1, 25.5, 631 },	-- Nar'thalas Academy
-						{ 62.8, 24.5, 631 },	-- Nar'thalas Academy
-						{ 63.0, 23.0, 631 },	-- Nar'thalas Academy
-						{ 63.0, 24.2, 631 },	-- Nar'thalas Academy
+				objective(1, {	-- 0/5 Tidestone Shard
+					providers = {
+						{ "i", 120401 },	-- Tidestone Shard
+						{ "o", 239341 },	-- Tidestone Shard
+						{ "o", 245483 },	-- Tidestone Shard
+						{ "o", 245484 },	-- Tidestone Shard
+						{ "o", 245485 },	-- Tidestone Shard
+						{ "o", 245486 },	-- Tidestone Shard
 					},
-					groups = {
-						i(120401),	-- Tidestone Shard (QI!)
-						o(239341),	-- Tidestone Shard
-						o(245483),	-- Tidestone Shard
-						o(245484),	-- Tidestone Shard
-						o(245485),	-- Tidestone Shard
-						o(245486),	-- Tidestone Shard
+					coords = {
+						{ 53.7, 35.1, 631 },
+						{ 61.7, 24.9, 631 },
+						{ 62.1, 25.5, 631 },
+						{ 62.8, 24.5, 631 },
+						{ 63.0, 23.0, 631 },
+						{ 63.0, 24.2, 631 },
 					},
 				}),
 			},
@@ -843,13 +1204,43 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 37855 },	-- The Last of the Last
 			provider = { "n", 90916 },	-- Agapanthus
 			coord = { 48.6, 16.4, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/12 Withered slain
+					providers = {
+						{ "n", 90379 },	-- Withered Exile
+						{ "n", 90380 },	-- Withered Mana-Rager
+					},
+					coords = {
+						{ 48.4, 14.8, AZSUNA },
+						{ 46.6, 14.4, AZSUNA },
+					},
+				}),
+			},
 		}),
 		q(37256, {	-- They Came From the Sea
 			sourceQuests = { 37690 },	-- Those Who Remember
 			provider = { "n", 89023 },	-- Nightwatcher Idri
 			coord = { 48.4, 34.4, AZSUNA },
 			groups = {
-				i(120079),	-- Head of Fathom-Commander Zarrin (QI!)
+				objective(1, {	-- 0/1 Head of Fathom-Commander Zarrin
+					provider = { "i", 120079 },	-- Head of Fathom-Commander Zarrin
+					coord = { 45.2, 36.8, AZSUNA },
+					cr = 88090,	-- Fathom-Commander Zarrin
+				}),
+				objective(2, {	-- 0/8 Hatecoil naga slain
+					providers = {
+						{ "n", 88084 },	-- Hatecoil Raider
+						{ "n", 88089 },	-- Hatecoil Enchantress
+						{ "n", 89650 },	-- Valiyaka the Stormbringer
+						{ "n", 109154 },	-- Hatecoil Gargantuan
+					},
+					coords = {
+						{ 47.4, 35.2, AZSUNA },
+						{ 45.8, 35.4, AZSUNA },
+						{ 47.2, 34.2, AZSUNA },
+						{ 46.8, 36.8, AZSUNA },
+					},
+				}),
 				--
 				i(121428),	-- Leywalker Aurora
 				i(121430),	-- Ruin-Stalker Helm
@@ -865,6 +1256,12 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			sourceQuests = { 42375 },	-- Eye See You
 			provider = { "n", 107244 },	-- Tehd Shoemaker
 			coord = { 63.8, 28.8, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/4 Sabotaged Portal Stabilizers placed
+					provider = { "o", 250361 },	-- Sabotaged Portal Stabilizer
+					coord = { 66.8, 27.3, AZSUNA },
+				}),
+			},
 		}),
 		q(38237, {	-- This IS In My Contract.
 			sourceQuests = { 38232 },	-- Minion!  Kill Them!
@@ -874,7 +1271,17 @@ maproot(BROKEN_ISLES, AZSUNA, {
 				{ 62.4, 51.4, AZSUNA },
 				{ 63.0, 51.4, AZSUNA },
 			},
-			groups = { i(138878) },	-- Copy of Daglop's Contract (TOY!)
+			groups = {
+				objective(1, {	-- 0/1 Speak with Daglop to start the ritual
+					provider = { "n", 91185 },	-- Daglop
+					coord = { 64.0, 52.8, AZSUNA },
+				}),
+				objective(2, {	-- 0/1 Sharazaan slain
+					provider = { "n", 91184 },	-- Sharazaan
+					coord = { 63.4, 53.4, AZSUNA },
+				}),
+				i(138878),	-- Copy of Daglop's Contract (TOY!)
+			},
 		}),
 		q(37690, {	-- Those Who Remember
 			sourceQuests = { 42271 },	-- Their Dying Breaths
@@ -903,16 +1310,37 @@ maproot(BROKEN_ISLES, AZSUNA, {
 				WARRIOR,		-- Fury
 			},
 			lvl = 110,
+			groups = {
+				objective(1, {	-- 0/1 Agatha defeated
+					provider = { "n", 118520 },	-- Agatha <Mistress of Imps>
+					coord = { 25.8, 57.6, AZSUNA },
+				}),
+			},
 		}),
 		q(42370, {	-- Wanding 101
 			sourceQuests = { 37518 },	-- The Haunted Halls
 			provider = { "n", 89661 },	-- Instructor Nidriel
 			coord = { 29.7, 42.5, 631 },	-- Nar'thalas Academy
+			groups = {
+				objective(1, {	-- 0/10 Wand Target
+					provider = { "n", 107279 },	-- Wand Target
+					coord = { 51.2, 36.6, AZSUNA },
+				}),
+			},
 		}),
 		q(42693, {	-- You Never Know Until You Scry
 			provider = { "n", 108328 },	-- Olothil Starlance
 			coord = { 53.3, 45.4, AZSUNA },
-			groups = { i(138296) },	-- Hatecoil Glyptic (QI!)
+			groups = {
+				objective(1, {	-- 0/3 Hatecoil Glyptic
+					provider = { "i", 138296 },	-- Hatecoil Glyptic
+					crs = {
+						88086,	-- Hatecoil Riptail
+						88087,	-- Hatecoil Stormcaller
+						91459,	-- Naga Brute
+					},
+				}),
+			},
 		}),
 		q(37860, {	-- You Scratch My Back...
 			sourceQuests = {
@@ -921,6 +1349,24 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			},
 			provider = { "n", 90383 },	-- Runas the Shamed
 			coord = { 53.7, 16.7, AZSUNA },
+			groups = {
+				objective(1, {	-- 0/1 Disable southern Mana Pylon
+					provider = { "n", 90263 },	-- Mana Collector S
+					coord = { 56.4, 15.0, AZSUNA },
+				}),
+				objective(2, {	-- 0/1 Disable central Mana Pylon
+					provider = { "n", 100383 },	-- Mana Collector C
+					coord = { 56.0, 14.0, AZSUNA },
+				}),
+				objective(3, {	-- 0/1 Disable northwestern Mana Pylon
+					provider = { "n", 100384 },	-- Mana Collector NW
+					coord = { 55.6, 13.0, AZSUNA },
+				}),
+				objective(4, {	-- 0/1 Disable eastern Mana Pylon
+					provider = { "n", 100385 },	-- Mana Collector NE
+					coord = { 57.2, 13.8, AZSUNA },
+				}),
+			},
 		}),
 		n(BONUS_OBJECTIVES, sharedData({
 			lockCriteria = {
@@ -937,19 +1383,98 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			q(42020),	-- Bonus Objective: Hatecoil Warcamp
 			q(37495, {	-- Plunder the Cove
 				coord = { 49.2, 58.8, AZSUNA },
+				groups = {
+					objective(1, {	-- 0/100% Plunder Oceanus Cove
+						providers = {
+							{ "o", 241909 },	-- Skrog Weapons
+							{ "o", 245862 },	-- Skrog Weapons
+						},
+						coord = { 46.1, 55.5, AZSUNA },
+					}),
+				},
 			}),
 			q(36811, {	-- Retake Faronaar
 				coord = { 39.4, 50.2, AZSUNA },
+				groups = {
+					objective(1, {	-- 0/100% Lead the fight against the Legion
+						providers = {
+							{ "n", 89731 },	-- Fel Seeker
+							{ "n", 90661 },	-- Eredar Supplicant
+							{ "n", 103180 },	-- Vile Doombringer
+							{ "n", 119515 },	-- Foul Dreadbringer
+							{ "n", 119517 },	-- Frenzied Dedicant
+							{ "n", 90659 },	-- Legion Skyterror
+							{ "n", 103162 },	-- Eredar Supplicant
+							{ "n", 103231 },	-- Grim Inquisitor
+							{ "n", 119516 },	-- Frenzied Dedicant
+							{ "n", 103176 },	-- Mo'arg Crusher
+							{ "n", 103363 },	-- Soultorn Jailer
+							{ "n", 119466 },	-- Dread Captor
+						},
+					}),
+				},
 			}),
 			q(37466, {	-- The Broken Academy
 				coord = { 55.6, 43.2, AZSUNA },
+				groups = {
+					objective(1, {	-- 0/100% Defend against the Hatecoil
+						providers = {
+							{ "n", 91287 },	-- Ruins of Nar'thalas: Minus
+							{ "n", 88086 },	-- Hatecoil Riptail
+							{ "n", 88087 },	-- Hatecoil Stormcaller
+							{ "n", 91284 },	-- Ruins of Nar'thalas: Standard
+							{ "n", 91285 },	-- Ruins of Nar'thalas: Lieutenant
+							{ "n", 91459 },	-- Naga Brute
+							{ "n", 107447 },	-- Hatecoil Harpooner
+							{ "n", 117483 },	-- Coilskar Brute
+							{ "n", 89846 },	-- Captain Volo'ren
+							{ "n", 91286 },	-- Ruins of Nar'thalas: Boss
+							{ "n", 107127 },	-- Brawlgoth
+							{ "n", 91449 },	-- Bound Citizen
+						},
+					}),
+				},
 			}),
 			q(37963, {	-- Those Beyond Redemption
 				coord = { 57.6, 15.6, AZSUNA },
 				timeline = { ADDED_7_0_3_LAUNCH, REMOVED_8_0_1, ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END },	-- Wowhead / Github	-- Replaced with WorldQuest?
+				groups = {
+					objective(1, {	-- 0/100% Assault the Ley-Ruins of Zarkhenar
+						providers = {
+							{ "n", 89393 },	-- Azsuna Mana Wyrm
+							{ "n", 90242 },	-- Rift Wyrm
+							{ "n", 91094 },	-- Nightfallen Elf: Minus
+							{ "n", 90389 },	-- Ishkaneth
+							{ "n", 90390 },	-- Tyndrissen
+							{ "n", 90468 },	-- Nightfallen Elf: Lieutenant
+							{ "n", 89801 },	-- Withered Scavenger
+							{ "n", 90318 },	-- Withered Fanatic
+							{ "n", 93164 },	-- Leystone Rumbler
+							{ "n", 119483 },	-- Faulty Construct
+							{ "n", 90005 },	-- Nightfallen Construct
+							{ "n", 90467 },	-- Nightfallen Elf: Standard
+						},
+					}),
+				},
 			}),
 			q(37779, {	-- Tip the Scales
 				coord = { 62.6, 42.6, AZSUNA },
+				groups = {
+					objective(1, {	-- 0/100% Disrupt the Hatecoil Warcamp
+						providers = {
+							{ "n", 89025 },	-- Hatecoil Spitespeaker
+							{ "n", 89803 },	-- Tide Breaker
+							{ "n", 89891 },	-- Dragon Turtle
+							{ "n", 93714 },	-- Blog the Pale
+							{ "n", 104878 },	-- Narashi Spitescale
+							{ "n", 89802 },	-- Hatecoil Skrog
+							{ "n", 89816 },	-- Golza the Iron Fin
+							{ "o", 239775 },	-- Coral Trident Rack
+							{ "o", 239774 },	-- Coral Trident
+							{ "n", 89808 },	-- Murloc Hatchery
+						},
+					}),
+				},
 			}),
 		})),
 	}),

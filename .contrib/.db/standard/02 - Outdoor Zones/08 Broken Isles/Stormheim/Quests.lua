@@ -11,7 +11,13 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				97979,	-- Vethir
 			},
 			coord = { 65.8, 59.4, STORMHEIM },
-			groups = { i(129106) },	-- Jailer's Shard (QI!)
+			groups = {
+				objective(3, {	-- 0/1 Jailer's Shard
+					provider = { "i", 129106 },	-- Jailer's Shard
+					coord = { 65.4, 57.8, STORMHEIM },
+					cr = 97890,	-- Dravax
+				}),
+			},
 		}),
 		q(39385, {	-- A Gift for Greymane
 			sourceQuests = { 38872 },	-- The Dark Lady's Bidding
@@ -19,7 +25,13 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 57.6, 71.9, STORMHEIM },
 			races = HORDE_ONLY,
 			groups = {
-				i(128287),	-- Detonator (QI!)
+				objective(1, {	-- 0/3 Explosives Planted
+					provider = { "o", 243455 },	-- Plant Explosives
+					coord = { 58.3, 71.0, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Detonator
+					provider = { "i", 128287 },	-- Detonator
+				}),
 				--
 				i(129226),	-- Dreadsworn Armplates
 				i(132762),	-- Dreadsworn Shoulderplates
@@ -52,7 +64,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 44.1, 18.1, STORMHEIM },
 			races = HORDE_ONLY,
 			groups = {
-				i(122746),	-- Head of Thane Wildsky (QI!)
+				objective(1, {	-- 0/1 Head of Thane Wildsky
+					provider = { "i", 122746 },	-- Head of Thane Wildsky
+					coord = { 42.0, 21.6, STORMHEIM },
+					cr = 91571,	-- Thane Wildsky
+				}),
 				i(121499),	-- Footwraps of the Blightcaller
 				i(121501),	-- Duskbat Exterminator's Treads
 				i(121500),	-- Blighthound Master's Greaves
@@ -74,6 +90,13 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 		q(40120, {	-- A Murky Fate
 			provider = { "n", 98587 },	-- Morheim Ancestor
 			coord = { 78.2, 58.5, STORMHEIM },
+			qi = 129725,	-- Smoldering Torch (PQI!)
+			groups = {
+				objective(1, {	-- 0/8 Decaying Corpses burned
+					provider = { "n", 98577 },	-- Decaying Corpse
+					coord = { 78.8, 61.6, STORMHEIM },
+				}),
+			},
 		}),
 		q(38882, {	-- A New Life for Undeath
 			sourceQuests = { 39155 },	-- Becoming the Ascendant
@@ -81,6 +104,13 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 62.5, 68.0, STORMHEIM },
 			races = HORDE_ONLY,
 			groups = {
+				objective(1, {	-- 0/1 Sylvanas Followed
+					providers = {
+						{ "n", 93628 },	-- Eyir
+						{ "n", 117696 },	-- Eyir
+					},
+					coord = { 65.0, 68.0, STORMHEIM },
+				}),
 				i(121572),	-- Sylvanas' Barbed Arrow
 				i(121568),	-- Blessing of the Banshee Queen
 				i(121570),	-- Might of the Forsaken
@@ -100,7 +130,13 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 107675 },	-- Rax Sixtrigger
 			coord = { 51.3, 57.2, STORMHEIM },
-			groups = { i(138020) },	-- Meaty Rack of Musken Ribs (QI!)
+			groups = {
+				objective(1, {	-- 0/8 Meaty Rack of Musken Ribs
+					provider = { "i", 138020 },	-- Meaty Rack of Musken Ribs
+					coord = { 51.8, 74.8, STORMHEIM },
+					cr = 107852,	-- Stout Highlands Runehorn
+				}),
+			},
 		}),
 		q(39786, {	-- A Stone Cold Gamble
 			sourceQuests = {
@@ -109,13 +145,23 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 107674 },	-- Snaggle Sixtrigger
 			coord = { 51.3, 56.9, STORMHEIM },
-			groups = { i(138023) },	-- Stonefang's Jaw (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Stonefang's Jaw
+					provider = { "i", 138023 },	-- Stonefang's Jaw
+					coord = { 46.4, 60.8, STORMHEIM },
+					cr = 107914,	-- Stonefang
+				}),
+			},
 		}),
 		q(42639, {	-- A Stone of Blood
 			provider = { "n", 108072 },	-- Sir Finley Mrrgglton
 			coord = { 74.8, 55.5, STORMHEIM },
 			groups = {
-				i(138150),	-- Broketooth's Ruby Amulet (QI!)
+				objective(1, {	-- 0/1 Broketooth's Ruby Amulet
+					provider = { "i", 138150 },	-- Broketooth's Ruby Amulet
+					coord = { 76.0, 49.4, STORMHEIM },
+					cr = 108032,	-- Captain Broketooth <The Red Blade>
+				}),
 			},
 		}),
 		q(44771, {	-- A Threat Rises
@@ -131,16 +177,34 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 96257 },	-- Yotnar
 			coord = { 46.6, 44.4, STORMHEIM },
+			groups = {
+				objective(2, {	-- 0/1 Yotnar Defeated
+					provider = { "n", 96175 },	-- Yotnar
+					coord = { 49.4, 42.8, STORMHEIM },
+				}),
+			},
 		}),
 		q(39591, {	-- A Trial of Valor
 			sourceQuests = { 39590 },	-- Ahead of the Game
 			provider = { "o", 243836 },	-- Yotnar's Head
 			coord = { 46.7, 44.4, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/1 Learn about the Trial of Valor
+					provider = { "o", 243801 },	-- Powered Console
+					coord = { 50.6, 44.9, STORMHEIM },
+				}),
+			},
 		}),
 		q(39592, {	-- A Trial of Will
 			sourceQuests = { 39590 },	-- Ahead of the Game
 			provider = { "o", 243836 },	-- Yotnar's Head
 			coord = { 46.7, 44.4, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/1 Learn about the Trial of Will
+					provider = { "o", 243802 },	-- Powered Console
+					coord = { 48.7, 47.7, STORMHEIM },
+				}),
+			},
 		}),
 		q(38412, {	-- Above the Winter Moonlight (Alliance)
 			sourceQuests = { 38342 },	-- Another Way
@@ -166,8 +230,29 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				{ 43.0, 49.2, STORMHEIM },
 			},
 			groups = {
-				i(128508),	-- Gutspill's Head (QI!)
-				i(128509),	-- Rumblehoof's Head (QI!)
+				objective(1, {	-- 0/1 Gutspill's Head
+					providers = {
+						{ "i", 128508 },	-- Gutspill's Head
+						{ "o", 243840 },	-- Mightstone Banner
+					},
+					coord = { 44.7, 41.0, STORMHEIM },
+					cr = 90747,	-- Slash Gutspill
+				}),
+				objective(2, {	-- 0/1 Rumblehoof's Head
+					providers = {
+						{ "i", 128509 },	-- Rumblehoof's Head
+						{ "o", 243840 },	-- Mightstone Banner
+						{ "o", 243841 },	-- Bloodtotem Standard
+					},
+					coords = {
+						{ 44.7, 41.0, STORMHEIM },
+						{ 42.7, 45.7, STORMHEIM },
+					},
+					crs = {
+						90734,	-- Gro Rumblehoof
+						90747,	-- Slash Gutspill
+					},
+				}),
 			},
 		}),
 		q(38342, {	-- Another Way (Alliance)
@@ -175,12 +260,24 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 91553 },	-- Commander Lorna Crowley <Gilneas Brigade>
 			coord = { 46.2, 70.3, STORMHEIM },
 			races = ALLIANCE_ONLY,
+			groups = {
+				objective(1, {	-- 0/1 Gunnlaug Scaleheart slain
+					provider = { "n", 91240 },	-- Gunnlaug Scaleheart
+					coord = { 46.2, 72.2, STORMHEIM },
+				}),
+			},
 		}),
 		q(38617, {	-- Another Way (Horde)
 			sourceQuests = { 38615 },	-- Impalement Insurance (H)
 			provider = { "n", 92573 },	-- Dread-Rider Cullen
 			coord = { 47.0, 71.7, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/1 Gunnlaug Scaleheart slain
+					provider = { "n", 91240 },	-- Gunnlaug Scaleheart
+					coord = { 46.2, 72.2, STORMHEIM },
+				}),
+			},
 		}),
 		q(38053, {	-- Assault and Battery
 			sourceQuests = { 39800 },	-- Greymane's Gambit
@@ -188,7 +285,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 33.6, 50.8, STORMHEIM },
 			races = ALLIANCE_ONLY,
 			groups = {
-				i(122295),	-- Transponder Battery (QI!)
+				objective(1, {	-- 0/1 Transponder Battery
+					provider = { "i", 122295 },	-- Transponder Battery
+					coord = { 35.2, 54.0, STORMHEIM },
+					cr = 90902,	-- Dread-Rider Malwick
+				}),
 				--
 				i(134554),	-- Runespeaker's Gloves
 				i(134555),	-- Runesworn Grips
@@ -205,12 +306,44 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 95921 },	-- Commander Lorna Crowley
 			coord = { 60.5, 65.0, STORMHEIM },
 			races = ALLIANCE_ONLY,
+			groups = {
+				objective(1, {	-- 0/1 Commune with the Statue
+					providers = {
+						{ "o", 242994 },	-- Eyir's Helm
+						{ "o", 242995 },	-- Eyir's Pauldron
+						{ "o", 242996 },	-- Eyir's Shield
+						{ "o", 242998 },	-- Eyir's Spear
+					},
+					coords = {
+						{ 61.3, 69.4, STORMHEIM },
+						{ 60.5, 69.4, STORMHEIM },
+						{ 60.5, 66.8, STORMHEIM },
+						{ 61.3, 66.8, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		q(39155, {	-- Becoming the Ascendant (Horde)
 			sourceQuests = { 38878 },	-- Shielded Secrets
 			provider = { "n", 95611 },	-- Lady Sylvanas Windrunner
 			coord = { 60.9, 65.1, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/1 Commune with the statue
+					providers = {
+						{ "o", 242994 },	-- Eyir's Helm
+						{ "o", 242995 },	-- Eyir's Pauldron
+						{ "o", 242996 },	-- Eyir's Shield
+						{ "o", 242998 },	-- Eyir's Spear
+					},
+					coords = {
+						{ 61.3, 69.4, STORMHEIM },
+						{ 60.5, 69.4, STORMHEIM },
+						{ 60.5, 66.8, STORMHEIM },
+						{ 61.3, 66.8, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		q(38808, {	-- Bjornharta
 			sourceQuests = {
@@ -220,7 +353,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 93231 },	-- Vydhar
 			coord = { 68.4, 54.2, STORMHEIM },
 			groups = {
-				i(124503),	-- Engorged Bear Heart (QI!)
+				objective(1, {	-- 0/4 Engorged Bear Heart
+					provider = { "i", 124503 },	-- Engorged Bear Heart
+					coord = { 69.6, 54.6, STORMHEIM },
+					cr = 93095,	-- Voracious Bear
+				}),
 				--
 				i(129335),	-- Runespeaker's Cuffs
 				i(129336),	-- Runesworn Bindings
@@ -242,13 +379,54 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				96236,	-- Mightstone Savage
 				108283,	-- Mightstone Savage
 			},
-			groups = { i(128511) },	-- Challenger's Tribute (QI!)
+			qi = 128511,	-- Challenger's Tribute (PQI!)
+			groups = {
+				objective(1, {	-- 0/1 Challenger's Tribute
+					providers = {
+						{ "i", 128512 },	-- Challenger's Tribute
+						{ "o", 243841 },	-- Bloodtotem Standard
+						{ "o", 243840 },	-- Mightstone Banner
+						{ "o", 243841 },	-- Bloodtotem Standard
+						{ "o", 243842 },	-- Tideskorn Banner
+					},
+					coords = {
+						{ 42.7, 45.7, STORMHEIM },
+						{ 44.7, 41.0, STORMHEIM },
+						{ 45.3, 48.3, STORMHEIM },
+					},
+					crs = {
+						96129,	-- Felskorn Raider
+						96229,	-- Bloodtotem Skirmisher
+						96236,	-- Mightstone Savage
+						100433,	-- Mightstone Rockcaller
+						100435,	-- Bloodtotem Flameheart
+						108283,	-- Mightstone Savage
+						108289,	-- Bloodtotem Skirmisher
+						108306,	-- Felskorn Raider
+						108309,	-- Bloodtotem Flameheart
+					},
+				}),
+			},
 		}),
 		q(38052, {	-- Boarded!
 			sourceQuests = { 39800 },	-- Greymane's Gambit
 			provider = { "n", 90749 },	-- Sky Admiral Rogers
 			coord = { 33.7, 50.9, STORMHEIM },
 			races = ALLIANCE_ONLY,
+			groups = {
+				objective(1, {	-- 0/8 Forsaken slain
+					providers = {
+						{ "n", 90899 },	-- Forsaken Bat-Rider
+						{ "n", 92224 },	-- Forsaken Deathstalker
+						{ "n", 114717 },	-- Forsaken Bat-Rider
+					},
+					coords = {
+						{ 32.2, 50.0, STORMHEIM },
+						{ 32.2, 49.8, STORMHEIM },
+						{ 34.2, 55.2, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		q(38816, {	-- Breaking the Bonespeakers
 			sourceQuests = {
@@ -257,11 +435,41 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 93446 },	-- Shieldmaiden Iounn
 			coord = { 68.0, 48.6, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/15 Bonespeaker allies slain
+					providers = {
+						{ "n", 93070 },	-- Bonespeaker Carver
+						{ "n", 108230 },	-- Bonespeaker Mystic
+						{ "n", 108940 },	-- Ancient Boneservant
+						{ "n", 93071 },	-- Bonespeaker Mystic
+						{ "n", 108939 },	-- Bonespeaker Cleaver
+						{ "n", 114547 },	-- Ancient Bonethrall
+					},
+				}),
+			},
 		}),
 		q(40004, {	-- Break the Spine
 			sourceQuests = { 40002 },	-- A Familiar Fate
 			provider = { "n", 97979 },	-- Vethir
 			coord = { 65.8, 59.4, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/1 Garzareth slain
+					provider = { "n", 97822 },	-- Garzareth
+					coord = { 69.2, 65.8, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 Karuas slain
+					provider = { "n", 97859 },	-- Karuas
+					coord = { 68.2, 68.6, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Muorg slain
+					provider = { "n", 97944 },	-- Muorg
+					coord = { 66.8, 67.8, STORMHEIM },
+				}),
+				objective(4, {	-- 0/1 Ravathes slain
+					provider = { "n", 97942 },	-- Ravathes
+					coord = { 71.2, 64.6, STORMHEIM },
+				}),
+			},
 		}),
 		q(38337, {	-- Built to Scale (A)
 			qs = 122610,	-- Storm Drake Scale (QS!)
@@ -273,6 +481,25 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				91486,	-- Stormwing Drake
 			},
 			groups = {
+				objective(1, {	-- 0/50 Storm Drake Scale
+					providers = {
+						{ "i", 122609 },	-- Storm Drake Scale
+						{ "o", 206306 },	-- Whelp Cage
+						{ "o", 206306 },	-- Whelp Cage
+						{ "o", 245667 },	-- Whelp Cage
+						{ "o", 251257 },	-- Tideskorn Harpoon Launcher
+					},
+					coords = {
+						{ 45.2, 71.2, STORMHEIM },
+						{ 43.2, 69.0, STORMHEIM },
+						{ 43.6, 68.1, STORMHEIM },
+					},
+					crs = {
+						91202,	-- Stormwing Drake
+						91486,	-- Stormwing Drake
+						91799,	-- Juvenile Stormwing
+					},
+				}),
 				i(129320),	-- Charged Stormwing Robes
 				i(129321),	-- Electrified Stormwing Vest
 				i(129322),	-- Humming Stormwing Chest
@@ -293,6 +520,24 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				91486,	-- Stormwing Drake
 			},
 			groups = {
+				objective(1, {	-- 0/50 Storm Drake Scale
+					providers = {
+						{ "i", 122609 },	-- Storm Drake Scale
+						{ "o", 206306 },	-- Whelp Cage
+						{ "o", 245667 },	-- Whelp Cage
+						{ "o", 251257 },	-- Tideskorn Harpoon Launcher
+					},
+					coords = {
+						{ 45.2, 71.2, STORMHEIM },
+						{ 43.2, 69.0, STORMHEIM },
+						{ 43.6, 68.1, STORMHEIM },
+					},
+					crs = {
+						91202,	-- Stormwing Drake
+						91486,	-- Stormwing Drake
+						91799,	-- Juvenile Stormwing
+					},
+				}),
 				i(129320),	-- Charged Stormwing Robes
 				i(129321),	-- Electrified Stormwing Vest
 				i(129322),	-- Humming Stormwing Chest
@@ -322,6 +567,30 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			sourceQuests = { 39652 },	-- Where Dragons Rule
 			provider = { "n", 92218 },	-- Thrymjaris
 			coord = { 40.8, 80.8, STORMHEIM },
+			groups = {
+				objective(2, {	-- 0/150 God-King's Minions
+					providers = {
+						{ "n", 92312 },	-- Drekirjar Galeborn
+						{ "n", 92361 },	-- Felscale Dominator
+						{ "n", 92367 },	-- Tideskorn Longaxe
+						{ "n", 92381 },	-- Drekirjar Shieldbearer
+						{ "n", 92359 },	-- Drekirjar Felblade
+						{ "n", 92362 },	-- Felscale Subduer
+						{ "n", 92374 },	-- Drekirjar Galeborn
+						{ "n", 92384 },	-- Tideskorn Worker
+					},
+				}),
+				objective(3, {	-- 0/1 Felscale Pilferer
+					provider = { "n", 92364 },	-- Felscale Pilferer
+					coord = { 44.8, 77.4, STORMHEIM },
+				}),
+				objective(4, {	-- 0/1 Stormwing Drake
+					provider = { "n", 92375 },	-- Stormwing Drake
+				}),
+				objective(5, {	-- 0/1 Stormwing Drake
+					provider = { "n", 92392 },	-- Stormwing Drake
+				}),
+			},
 		}),
 		q(39472, {	-- Cut Out the Heart
 			icon = 134269,
@@ -330,6 +599,10 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 72.3, 61.0, STORMHEIM },
 			races = ALLIANCE_ONLY,
 			groups = {
+				objective(1, {	-- 0/1 Apothecary Curseheart slain
+					provider = { "n", 93987 },	-- Apothecary Curseheart <Royal Apothecary Society>
+					coord = { 75.0, 61.8, STORMHEIM },
+				}),
 				i(129252),	-- Lorna's Bracelet
 				i(129255),	-- Worgen Kings Wraps
 				i(129256),	-- Shotgun Rider's Bracers
@@ -363,10 +636,33 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 93603 },	-- Nathanos Blightcaller
 			coord = { 54.9, 72.5, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/10 Greywatch worgen slain
+					providers = {
+						{ "n", 93860 },	-- Greywatch Infiltrator <Gilneas Brigade>
+						{ "n", 94825 },	-- Greywatch Infiltrator <Gilneas Brigade>
+						{ "n", 109635 },	-- Greywatch Saboteur <Gilneas Brigade>
+						{ "n", 94614 },	-- Greywatch Saboteur <Gilneas Brigade>
+						{ "n", 109633 },	-- Greywatch Infiltrator <Gilneas Brigade>
+					},
+				}),
+			},
 		}),
 		q(39789, {	-- Eating Into Our Business
 			provider = { "n", 97258 },	-- Ootasa Galehoof
 			coord = { 51.4, 56.9, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/10 Duskpelt worg slain
+					providers = {
+						{ "n", 97091 },	-- Duskpelt Snarler
+						{ "n", 107753 },	-- Duskpelt Alpha
+					},
+					coords = {
+						{ 50.4, 55.8, STORMHEIM },
+						{ 48.0, 56.8, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		q(39122, {	-- Ending the New Beginning
 			sourceQuests = { 39092 },	-- Becoming the Ascendant
@@ -389,6 +685,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 36.7, 31.0, STORMHEIM },
 			races = HORDE_ONLY,
 			lvl = 98,
+			groups = {
+				objective(1, {	-- 0/1 SI:7 Intel
+					provider = { "i", 122581 },	-- SI:7 Intel
+				}),
+			},
 		}),
 		q(40568, {	-- Fury of the Storm
 			sourceQuests = {
@@ -400,11 +701,28 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				96465,	-- Vethir
 			},
 			coord = { 44.7, 77.4, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/10 Drekirjar vrykul slain
+					providers = {
+						{ "n", 91244 },	-- Felskorn Trapper
+						{ "n", 91566 },	-- Felskorn Executioner
+					},
+					coords = {
+						{ 49.0, 81.0, STORMHEIM },
+						{ 49.0, 80.8, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		q(40072, {	-- Halls of Valor: Securing the Aegis
 			sourceQuests = { 40005 },	-- Stormheim's Salvation
 			provider = { "n", 97988 },	-- Havi
 			coord = { 70.2, 69.1, STORMHEIM },
+			groups = {
+				objective(2, {	-- 0/1 Odyn defeated
+					provider = { "n", 95676 },	-- Odyn
+				}),
+			},
 		}),
 		q(38331, {	-- Havi's Test
 			sourceQuests = {
@@ -427,11 +745,27 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				96465,	-- Vethir
 			},
 			coord = { 44.7, 77.4, STORMHEIM },
+			groups = {
+				objective(2, {	-- 0/1 Azariah slain
+					provider = { "n", 91737 },	-- Azariah
+					coord = { 41.8, 81.6, STORMHEIM },
+				}),
+			},
 		}),
 		q(44721, {	-- Helya's Conquest
 			sourceQuest = 44771,	-- A Threat Rises
 			provider = { "n", 92539 },	-- Havi
 			coord = { 60.2, 50.8, STORMHEIM },
+			groups = {
+				objective(2, {	-- 0/4 Helarjar Soulthief slain
+					provider = { "n", 115291 },	-- Helarjar Soulthief
+					coord = { 57.4, 44.8, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Vagnhild slain
+					provider = { "n", 114957 },	-- Vagnhild <Soulthief>
+					coord = { 56.0, 41.0, STORMHEIM },
+				}),
+			},
 		}),
 		q(44922),	-- Inside the Winter Storm <-- Might be HQT, using grappling hook
 		q(44940),	-- Inside the Winter Storm <-- Might be HQT, using grappling hook
@@ -443,6 +777,15 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 91519 },	-- Commander Lorna Crowley <Gilneas Brigade>
 			coord = { 43.8, 68.2, STORMHEIM },
 			races = ALLIANCE_ONLY,
+			groups = {
+				objective(1, {	-- 0/7 Harpoon Launchers Destroyed
+					provider = { "o", 251257 },	-- Tideskorn Harpoon Launcher
+					coord = { 43.6, 68.1, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 High Explosive Grenades
+					provider = { "i", 122701 },	-- High Explosive Grenades
+				}),
+			},
 		}),
 		q(38615, {	-- Impalement Insurance (Horde)
 			sourceQuests = {
@@ -452,6 +795,15 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 92567 },	-- Dread-Rider Cullen
 			coord = { 43.7, 67.8, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/7 Harpoon Launchers Destroyed
+					provider = { "o", 251257 },	-- Tideskorn Harpoon Launcher
+					coord = { 43.6, 68.1, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 High Explosive Grenades
+					provider = { "i", 122701 },	-- High Explosive Grenades
+				}),
+			},
 		}),
 		q(38811, {	-- Judgment Day
 			sourceQuests = {
@@ -460,6 +812,20 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 93231 },	-- Vydhar
 			coord = { 68.4, 54.2, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/1 Judged by Heimir of the Black Fist
+					provider = { "n", 92889 },	-- Heimir of the Black Fist <King of the Tideskorn>
+					coord = { 67.6, 43.0, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 Judged by Rythas the Oracle
+					provider = { "n", 92918 },	-- Rythas the Oracle <High Runeseer>
+					coord = { 64.8, 46.6, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Judged by Oktel Dragonblood
+					provider = { "n", 92920 },	-- Oktel Dragonblood <Thane of the Drekirjar>
+					coord = { 66.8, 45.6, STORMHEIM },
+				}),
+			},
 		}),
 		q(40001, {	-- Knocking on Valor's Door
 			sourceQuests = { 40078 },	-- A Heavy Burden
@@ -473,7 +839,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 93231 },	-- Vydhar
 			coord = { 68.4, 54.2, STORMHEIM },
-			groups = { i(128772) },	-- Branch of the Runewood (QI!)
+			groups = {
+				objective(1, {	-- 0/6 Restless Ancestor returned to the earth
+					provider = { "i", 128772 },	-- Branch of the Runewood
+				}),
+			},
 		}),
 		q(38058, {	-- Lightning Rod
 			sourceQuests = {
@@ -493,6 +863,14 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			races = HORDE_ONLY,
 			lvl = 98,
 			groups = {
+				objective(1, {	-- 0/1 Spymaster Illandris slain
+					provider = { "n", 91468 },	-- Spymaster Illandris <SI:7>
+					coord = { 34.8, 33.4, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 Spymaster Shwayder slain
+					provider = { "n", 91460 },	-- Spymaster Shwayder <SI:7>
+					coord = { 34.4, 37.4, STORMHEIM },
+				}),
 				i(129093),	-- Ravenbear Disguise (TOY!)
 			},
 		}),
@@ -523,8 +901,16 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "o", 250536 },	-- Intact Greatstag Antler
 			coord = { 49.8, 32.5, STORMHEIM },
 			groups = {
-				i(137610),	-- Intact Greatstag Antler (QI!)
-				i(137611),	-- Pristine Eagle Tailfeather (QI!)
+				objective(1, {	-- 0/8 Intact Greatstag Antler
+					provider = { "i", 137610 },	-- Intact Greatstag Antler
+					coord = { 51.8, 33.8, STORMHEIM },
+					cr = 97516,	-- Foothills Greatstag
+				}),
+				objective(2, {	-- 0/16 Pristine Eagle Tailfeather
+					provider = { "i", 137611 },	-- Pristine Eagle Tailfeather
+					coord = { 53.8, 28.4, STORMHEIM },
+					cr = 97755,	-- Galecrested Eagle
+				}),
 			}
 		}),
 		q(38318, {	-- No Wings Required (Alliance)
@@ -543,13 +929,25 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			sourceQuests = { 39789 },	-- Eating Into Our Business
 			provider = { "n", 107675 },	-- Rax Sixtrigger
 			coord = { 51.4, 57.0, STORMHEIM },
-			groups = { i(138021) },	-- Patch of Fine Goat Hair (QI!)
+			groups = {
+				objective(1, {	-- 0/18 Patch of Fine Goat Hair
+					provider = { "i", 138021 },	-- Patch of Fine Goat Hair
+					coord = { 46.8, 33.6, STORMHEIM },
+					cr = 97828,	-- Silvertail Mountain Goat
+				}),
+			},
 		}),
 		q(38059, {	-- Pins and Needles
 			sourceQuests = { 38057 },	-- The Lost Legion
 			provider = { "n", 92414 },	-- Knight-Captain Rhodes
 			coord = { 77.1, 48.3, 636 },	-- Stormscale Cavern
 			races = ALLIANCE_ONLY,
+			groups = {
+				objective(1, {	-- 0/6 7th Legion Dragoon released
+					provider = { "n", 90948 },	-- 7th Legion Dragoon
+					coord = { 30.2, 53.0, STORMHEIM },
+				}),
+			},
 		}),
 		q(42444, {	-- Plight of the Blackfeather
 			provider = { "n", 107499 },	-- Frightened Ravenbear
@@ -560,7 +958,9 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 36.1, 27.4, STORMHEIM },
 			races = HORDE_ONLY,
 			groups = {
-				i(122702),	-- Containment Unit (QI!)
+				objective(1, {	-- 0/1 Containment Unit filled
+					provider = { "i", 122702 },	-- Containment Unit
+				}),
 				i(134554),	-- Runespeaker's Gloves
 				i(134555),	-- Runesworn Grips
 				i(134556),	-- Stormborn Gloves
@@ -579,7 +979,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 107674 },	-- Snaggle Sixtrigger
 			coord = { 51.4, 57.3, STORMHEIM },
 			groups = {
-				i(138024),	-- Steelscale's Fin (QI!)
+				objective(1, {	-- 0/1 Steelscale's Fin
+					provider = { "i", 138024 },	-- Steelscale's Fin
+					coord = { 77.6, 53.0, STORMHEIM },
+					cr = 107917,	-- Steelscale
+				}),
 				--
 				title(343),	-- <Name> the Gullible
 			},
@@ -592,7 +996,15 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 93446 },	-- Shieldmaiden Iounn
 			coord = { 68.0, 48.6, STORMHEIM },
 			groups = {
-				o_repeated({	-- Ashildir's Bones
+				objective(1, {	-- 0/8 Ashildir's Bones
+					providers = {
+						{ "i", 124512 },	-- Ashildir's Bones
+						{ "o", 241870 },	-- Ashildir's Bones
+						{ "o", 241871 },	-- Ashildir's Bones
+						{ "o", 241872 },	-- Ashildir's Bones
+						{ "o", 241873 },	-- Ashildir's Bones
+						{ "o", 241874 },	-- Ashildir's Bones
+					},
 					coords = {
 						{ 69.4, 44.3, STORMHEIM },
 						{ 69.2, 42.3, STORMHEIM },
@@ -603,14 +1015,6 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 						{ 71.4, 44.5, STORMHEIM },
 						{ 72.2, 43.2, STORMHEIM },
 						{ 72.9, 43.9, STORMHEIM },
-					},
-					groups = {
-						i(124512),	-- Ashildir's Bones (QI!)
-						o(241870),	-- Ashildir's Bones
-						o(241871),	-- Ashildir's Bones
-						o(241872),	-- Ashildir's Bones
-						o(241873),	-- Ashildir's Bones
-						o(241874),	-- Ashildir's Bones
 					},
 				}),
 				--
@@ -627,20 +1031,50 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 		q(39984, {	-- Remnants of the Past
 			provider = { "o", 244708 },	-- Watcher's Journal
 			coord = { 62.9, 48.4, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/1 First Clue
+					provider = { "o", 244717 },	-- Sten's Log
+					coord = { 60.8, 46.1, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 Second Clue
+					provider = { "o", 244718 },	-- Sigrid's Journal
+					coord = { 58.3, 47.0, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Third Clue
+					provider = { "o", 244719 },	-- Kjell's Requisition
+					coord = { 59.7, 45.0, STORMHEIM },
+				}),
+				objective(4, {	-- 0/1 Fourth Clue
+					provider = { "o", 244720 },	-- Halvir's Roster
+					coord = { 60.4, 42.8, STORMHEIM },
+				}),
+			},
 		}),
 		q(39787, {	-- Rigging the Wager
 			sourceQuests = { 39793 },	-- Only the Finest
 			provider = { "n", 107674 },	-- Snaggle Sixtrigger
 			coord = { 51.2, 57.1, STORMHEIM },
-			groups = { i(138022) },	-- Spitefeather's Beak (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Spitefeather's Beak
+					providers = {
+						{ "i", 138022 },	-- Spitefeather's Beak
+						{ "o", 244457 },	-- Spitefeather's Rock
+					},
+					coord = { 48.5, 33.0, STORMHEIM },
+					cr = 97124,	-- Spitefeather
+				}),
+			},
 		}),
 		q(40046, {	-- Scavenging the Shallows
 			sourceQuests = { 39984 },	-- Remnants of the Past
 			provider = { "n", 97973 },	-- Havi
 			coord = { 59.0, 42.9, STORMHEIM },
 			groups = {
-				o(252239, {	-- Shipwreck Debris
-					i(129174),	-- Corroded Maritime Plaque (QI!)
+				objective(1, {	-- 0/1 Corroded Maritime Plaque
+					providers = {
+						{ "i", 129174 },	-- Corroded Maritime Plaque
+						{ "o", 252239 },	-- Shipwreck Debris
+					},
 				}),
 			},
 		}),
@@ -650,9 +1084,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 33.6, 50.8, STORMHEIM },
 			races = ALLIANCE_ONLY,
 			groups = {
-				o(240286, {	-- Crystal Oscillator
+				objective(1, {	-- 0/1 Crystal Oscillator
+					providers = {
+						{ "i", 123887 },	-- Crystal Oscillator
+						{ "o", 240286 },	-- Crystal Oscillator
+					},
 					coord = { 33.6, 57.3, STORMHEIM },
-					groups = { i(123887) },	-- Crystal Oscillator (QI!)
 				}),
 			},
 		}),
@@ -661,6 +1098,22 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 97973 },	-- Havi
 			coord = { 59.0, 42.9, STORMHEIM },
 			groups = {
+				objective(1, {	-- 0/1 Captain Sten slain
+					provider = { "n", 98014 },	-- Captain Sten <Captain of the Helmouth>
+					coord = { 55.6, 46.8, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 Sigrid slain
+					provider = { "n", 98015 },	-- Sigrid <Captain of the Watch>
+					coord = { 54.4, 35.2, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Kjell slain
+					provider = { "n", 98016 },	-- Kjell <Harbor Master>
+					coord = { 56.8, 35.0, STORMHEIM },
+				}),
+				objective(4, {	-- 0/1 Halvir slain
+					provider = { "n", 98018 },	-- Halvir <Shipwright>
+					coord = { 53.8, 42.2, STORMHEIM },
+				}),
 				i(129350),	-- Sigrid's Phantom Shroud
 				i(132773),	-- Dreadsworn Waistguard
 				i(132772),	-- Stormborn Cinch
@@ -673,22 +1126,62 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 93779 },	-- Commander Lorna Crowley
 			coord = { 63.5, 61.8, STORMHEIM },
 			races = ALLIANCE_ONLY,
+			groups = {
+				objective(1, {	-- 0/6 Examine Engraved Shields
+					providers = {
+						{ "o", 242673 },	-- Engraved Shield
+						{ "o", 251557 },	-- Engraved Shield
+						{ "o", 251558 },	-- Engraved Shield
+						{ "o", 251559 },	-- Engraved Shield
+						{ "o", 251560 },	-- Engraved Shield
+						{ "o", 251561 },	-- Engraved Shield
+					},
+				}),
+			},
 		}),
 		q(38878, {	-- Shielded Secrets (Horde)
 			sourceQuests = { 39154 },	-- To Skold-Ashil
 			provider = { "n", 94227 },	-- Lady Sylvanas Windrunner
 			coord = { 56.8, 66.3, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/6 Examine Engraved Shields
+					providers = {
+						{ "o", 242673 },	-- Engraved Shield
+						{ "o", 251557 },	-- Engraved Shield
+						{ "o", 251558 },	-- Engraved Shield
+						{ "o", 251559 },	-- Engraved Shield
+						{ "o", 251560 },	-- Engraved Shield
+						{ "o", 251561 },	-- Engraved Shield
+					},
+				}),
+			},
 		}),
 		q(38357, {	-- Side Effects May Include Mild Undeath
 			provider = { "n", 91590 },	-- Apothecary Withers
 			coord = { 36.1, 27.4, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/10 Volatile subjects slain
+					providers = {
+						{ "n", 91563 },	-- Volatile Sailor
+						{ "n", 91569 },	-- Volatile Bear
+					},
+					coords = {
+						{ 36.2, 22.6, STORMHEIM },
+						{ 33.0, 27.8, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		q(38060, {	-- Signal Boost
 			sourceQuests = { 38058 },	-- Lightning Rod
 			races = ALLIANCE_ONLY,
 			groups = {
+				objective(1, {	-- 0/1 Distress Signal started
+					provider = { "n", 92475 },	-- Signal Boost Controller
+					coord = { 32.1, 49.8, STORMHEIM },
+				}),
 				i(129233),	-- Tinkmaster's Spare Shoes
 				i(129234),	-- Tinkmaster's Insulated Boots
 				i(129235),	-- Tinkmaster's Buzzing Kickers
@@ -703,6 +1196,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			sourceQuests = { 42444 },	-- Plight of the Blackfeather
 			provider = { "n", 107498 },	-- Cukkaw
 			coord = { 49.8, 32.5, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/8 Rampaging Squallhunter slain
+					provider = { "n", 107469 },	-- Rampaging Squallhunter <Brood of Nithogg>
+					coord = { 52.0, 34.6, STORMHEIM },
+				}),
+			},
 		}),
 		q(39804, {	-- Speaking of Bones
 			sourceQuests = { 39803 },	-- The Trials Continue
@@ -716,6 +1215,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 108072 },	-- Sir Finley Mrrgglton
 			coord = { 74.8, 55.5, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/8 Blood-Crazed Swashbuckler slain
+					provider = { "n", 108030 },	-- Blood-Crazed Swashbuckler <The Red Blade>
+					coord = { 72.2, 54.8, STORMHEIM },
+				}),
+			},
 		}),
 		q(40003, {	-- Stem the Tide
 			sourceQuests = { 40002 },	-- A Familiar Fate
@@ -730,7 +1235,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				{ 58.5, 64.2, STORMHEIM },
 				{ 63.5, 64.6, STORMHEIM },
 			},
-			groups = { i(126946) },	-- Verse of Ashilvara (QI!)
+			qi = 126946,	-- Verse of Ashilvara (PQI!)
 		}),
 		q(44700, {	-- Stormheim (A)
 			altQuests = { 39735 },	-- Stormheim (A) from Scouting Map
@@ -754,6 +1259,10 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 97986 },	-- Vethir
 			coord = { 70.2, 69.2, STORMHEIM },
 			groups = {
+				objective(1, {	-- 0/1 God-King Skovald defeated
+					provider = { "n", 92307 },	-- God-King Skovald
+					coord = { 70.8, 70.0, STORMHEIM },
+				}),
 				i(132845),	-- Odyn's Veil
 				i(132846),	-- Felbound Plasma
 				i(132847),	-- Valgrinn's Heart
@@ -783,7 +1292,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 33.6, 50.8, STORMHEIM },
 			races = ALLIANCE_ONLY,
 			groups = {
-				o(241275, {	-- Skyfire Medical Supplies
+				objective(1, {	-- 0/5 Skyfire First Aid Kit
+					providers = {
+						{ "i", 123876 },	-- Skyfire First Aid Kit
+						{ "o", 241275 },	-- Skyfire Medical Supplies
+					},
 					coords = {
 						{ 33.8, 57.0, STORMHEIM },
 						{ 34.3, 53.6, STORMHEIM },
@@ -791,7 +1304,6 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 						{ 35.0, 53.6, STORMHEIM },
 						{ 35.3, 53.3, STORMHEIM },
 					},
-					groups = { i(123876) },	-- Skyfire First Aid Kit (QI!)
 				}),
 			},
 		}),
@@ -845,6 +1357,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 59.9, 51.2, STORMHEIM },
 			races = HORDE_ONLY,
 			isBreadcrumb = true,
+			groups = {
+				objective(1, {	-- 0/1 Dread-Rider Cullen slain
+					provider = { "n", 93624 },	-- Dread-Rider Cullen
+					coord = { 60.0, 51.2, STORMHEIM },
+				}),
+			},
 		}),
 		q(38810, {	-- The Dreaming Fungus
 			sourceQuests = {
@@ -854,8 +1372,11 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 93231 },	-- Vydhar
 			coord = { 68.4, 54.2, STORMHEIM },
 			groups = {
-				o(241866, {	-- Soulthorn
-					i(124504),	-- Soulcap (QI!)
+				objective(1, {	-- 0/8 Soulcap
+					providers = {
+						{ "i", 124504 },	-- Soulcap
+						{ "o", 241866 },	-- Soulthorn
+					},
 				}),
 			},
 		}),
@@ -874,6 +1395,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				ROGUE,		-- Assassination
 				SHAMAN,		-- Enhancement
 				WARLOCK,	-- Demonology
+			},
+			groups = {
+				objective(2, {	-- 0/1 Torvald slain
+					provider = { "n", 116497 },	-- Torvald
+					coord = { 74.2, 85.0, STORMHEIM },
+				}),
 			},
 		}),
 		q(46340, {	-- The Gates Are Closed
@@ -906,19 +1433,19 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 108072 },	-- Sir Finley Mrrgglton
 			coord = { 74.8, 55.5, STORMHEIM },
 			groups = {
-				o_repeated({	-- Ancient Dreyrgrot Tablet
+				objective(1, {	-- 0/4 Ancient Dreyrgrot Tablet
+					providers = {
+						{ "i", 138149 },	-- Ancient Dreyrgrot Tablet
+						{ "o", 251008 },	-- Ancient Dreyrgrot Tablet
+						{ "o", 258849 },	-- Ancient Dreyrgrot Tablet
+						{ "o", 258850 },	-- Ancient Dreyrgrot Tablet
+						{ "o", 258851 },	-- Ancient Dreyrgrot Tablet
+					},
 					coords = {
 						{ 75.3, 52.1, STORMHEIM },
 						{ 75.5, 49.0, STORMHEIM },
 						{ 75.9, 51.9, STORMHEIM },
 						{ 76.2, 49.8, STORMHEIM },
-					},
-					groups = {
-						i(138149),	-- Ancient Dreyrgrot Tablet (QI!)
-						o(251008),	-- Ancient Dreyrgrot Tablet
-						o(258849),	-- Ancient Dreyrgrot Tablet
-						o(258850),	-- Ancient Dreyrgrot Tablet
-						o(258851),	-- Ancient Dreyrgrot Tablet
 					},
 				}),
 			},
@@ -938,32 +1465,68 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "o", 241840 },	-- Rune-Carved Tablet
 			coord = { 69.8, 45.6, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/3 Ritual Stone destroyed
+					providers = {
+						{ "o", 241849 },	-- Ritual Stone
+						{ "o", 251412 },	-- Ritual Stone
+						{ "o", 251413 },	-- Ritual Stone
+					},
+					coords = {
+						{ 69.6, 42.1, STORMHEIM },
+						{ 72.9, 43.9, STORMHEIM },
+						{ 71.3, 45.1, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		q(39788, {	-- The Runewood's Revenge
 			sourceQuests = { 39796 },	-- To Haustvald
 			provider = { "n", 93231 },	-- Vydhar
 			coord = { 68.4, 54.2, STORMHEIM },
+			groups = {
+				objective(1, {	-- 0/8 Bonespeaker Runeaxe slain
+					provider = { "n", 93066 },	-- Bonespeaker Runeaxe
+					coord = { 64.4, 50.6, STORMHEIM },
+				}),
+				objective(2, {	-- 0/8 Bonespeaker Carver slain
+					provider = { "n", 93070 },	-- Bonespeaker Carver
+					coord = { 68.6, 51.4, STORMHEIM },
+				}),
+			},
 		}),
 		q(39593, {	-- The Shattered Watcher
 			sourceQuests = { 39590 },	-- Ahead of the Game
 			provider = { "o", 243836 },	-- Yotnar's Head
 			coord = { 46.7, 44.4, STORMHEIM },
 			groups = {
-				o(243819, {	-- Yotnar's Left Arm
+				objective(1, {	-- 0/1 Yotnar's Left Arm
+					providers = {
+						{ "i", 128493 },	-- Yotnar's Left Arm
+						{ "o", 243819 },	-- Yotnar's Left Arm
+					},
 					coord = { 48.1, 47.5, STORMHEIM },
-					groups = { i(128493) },	-- Yotnar's Left Arm (QI!)
 				}),
-				o(243823, {	-- Yotnar's Left Foot
-					coord = { 48.8, 46.1, STORMHEIM },
-					groups = { i(128497) },	-- Yotnar's Left Foot (QI!)
-				}),
-				o(243820, {	-- Yotnar's Right Arm
+				objective(2, {	-- 0/1 Yotnar's Right Arm
+					providers = {
+						{ "i", 128495 },	-- Yotnar's Right Arm
+						{ "o", 243820 },	-- Yotnar's Right Arm
+					},
 					coord = { 49.2, 45.6, STORMHEIM },
-					groups = { i(128495) },	-- Yotnar's Right Arm (QI!)
 				}),
-				o(243822, {	-- Yotnar's Right Foot
+				objective(3, {	-- 0/1 Yotnar's Left Foot
+					providers = {
+						{ "i", 128497 },	-- Yotnar's Left Foot
+						{ "o", 243823 },	-- Yotnar's Left Foot
+					},
+					coord = { 48.8, 46.1, STORMHEIM },
+				}),
+				objective(4, {	-- 0/1 Yotnar's Right Foot
+					providers = {
+						{ "i", 128496 },	-- Yotnar's Right Foot
+						{ "o", 243822 },	-- Yotnar's Right Foot
+					},
 					coord = { 48.7, 41.7, STORMHEIM },
-					groups = { i(128496) },	-- Yotnar's Right Foot (QI!)
 				}),
 				--
 				i(129316),	-- Watcher's Pendant of Courage
@@ -978,6 +1541,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 		q(42640, {	-- The Value of Knowledge
 			provider = { "o", 250990 },	-- Crate of Ancient Relics
 			coord = { 75.5, 50.8, STORMHEIM },
+			qi = 138151,	-- Crate of Ancient Relics (PQI!)
 			groups = {
 				o(251007, {	-- Crate of Ancient Relics
 					coords = {
@@ -1000,6 +1564,20 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 91158 },	-- Nathanos Blightcaller
 			coord = { 37.8, 21.6, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/1 Search the Windrunner for clues
+					provider = { "o", 241031 },	-- Dread-Captain's Saber
+					coord = { 39.5, 19.5, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 Find Dread-Captain Tattersail
+					provider = { "n", 91904 },	-- Dread-Captain Tattersail <Captain of the Windrunner>
+					coord = { 41.6, 19.6, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Find the Dark Lady's landing
+					provider = { "o", 241032 },	-- Plague-Tipped Arrow
+					coord = { 44.1, 18.0, STORMHEIM },
+				}),
+			},
 		}),
 		q(39059, {	-- To Catch a Banshee
 			sourceQuests = { 39855 },	-- Paid in Lifeblood
@@ -1007,6 +1585,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 60.0, 51.2, STORMHEIM },
 			races = ALLIANCE_ONLY,
 			isBreadcrumb = true,
+			groups = {
+				objective(1, {	-- 0/1 Ensign Ward slain
+					provider = { "n", 94346 },	-- Ensign Ward
+					coord = { 60.0, 51.2, STORMHEIM },
+				}),
+			},
 		}),
 		q(39796, {	-- To Haustvald
 			sourceQuests = { 39804 },	-- Speaking of Bones
@@ -1018,7 +1602,16 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 97973 },	-- Havi
 			coord = { 59.0, 42.9, STORMHEIM },
 			groups = {
-				i(139539),	-- Ancient Tideskorn Blade (QI!)
+				objective(1, {	-- 0/8 Ancient Tideskorn Blade
+					provider = { "i", 139539 },	-- Ancient Tideskorn Blade
+					crs = {
+						105746,	-- Helarjar Berserker
+						105748,	-- Helarjar Mistcaller
+						105749,	-- Helmouth Soulhunter
+						105750,	-- Drowned Priest
+						111326,	-- Helarjar Priest
+					},
+				}),
 			},
 		}),
 		q(45522, {	-- To Silence the Bonespeakers
@@ -1034,6 +1627,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				ROGUE,		-- Assassination
 				SHAMAN,		-- Enhancement
 				WARLOCK,	-- Demonology
+			},
+			groups = {
+				objective(1, {	-- 0/1 Runeseer Faljar defeated
+					provider = { "n", 117199 },	-- Runeseer Faljar
+					coord = { 73.0, 40.2, STORMHEIM },
+				}),
 			},
 		}),
 		q(39062, {	-- To Skold-Ashil (Alliance)
@@ -1067,6 +1666,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				SHAMAN,		-- Enhancement
 				WARLOCK,	-- Demonology
 			},
+			groups = {
+				objective(1, {	-- 0/1 Jarl Velbrand defeated
+					provider = { "n", 117227 },	-- Jarl Velbrand
+					coord = { 41.2, 71.8, STORMHEIM },
+				}),
+			},
 		}),
 		q(38405, {	-- To Weather the Storm (Alliance)
 			sourceQuests = { 38312 },	-- A Grapple a Day
@@ -1074,23 +1679,27 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 42.0, 64.4, STORMHEIM },
 			races = ALLIANCE_ONLY,
 			groups = {
-				o_repeated({	-- Climbing Treads
+				objective(1, {	-- 0/1 Enchanted Lodestone
+					provider = { "i", 124038 },	-- Enchanted Lodestone
+					coord = { 43.8, 66.6, STORMHEIM },
+					cr = 91517,	-- Stormbreaker Reykir
+				}),
+				objective(2, {	-- 0/1 Climbing Treads
+					providers = {
+						{ "i", 122685 },	-- Climbing Treads
+						{ "o", 241460 },	-- Climbing Treads
+						{ "o", 240677 },	-- Climbing Treads
+					},
 					coord = { 41.9, 68.5, STORMHEIM },
-					groups = {
-						i(122685),	-- Climbing Treads (QI!)
-						o(241460),	-- Climbing Treads
-						o(240677),	-- Climbing Treads
-					},
 				}),
-				o_repeated({	-- Oiled Cloak
+				objective(3, {	-- 0/1 Oiled Cloak
+					providers = {
+						{ "i", 122686 },	-- Oiled Cloak
+						{ "o", 240681 },	-- Oiled Cloak
+						{ "o", 241462 },	-- Oiled Cloak
+					},
 					coord = { 45.6, 66.6, STORMHEIM },
-					groups = {
-						i(122686),	-- Oiled Cloak (QI!)
-						o(240681),	-- Oiled Cloak
-						o(241462),	-- Oiled Cloak
-					},
 				}),
-				i(124038),	-- Enchanted Lodestone (QI!)
 				--
 				i(121567),	-- Galeborn's Oiled Cloak
 				i(129318),	-- Lodestone of the Galeborn
@@ -1104,23 +1713,27 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			coord = { 46.5, 67.7, STORMHEIM },
 			races = HORDE_ONLY,
 			groups = {
-				o_repeated({	-- Climbing Treads
+				objective(1, {	-- 0/1 Enchanted Lodestone
+					provider = { "i", 124038 },	-- Enchanted Lodestone
+					coord = { 43.8, 66.6, STORMHEIM },
+					cr = 91517,	-- Stormbreaker Reykir
+				}),
+				objective(2, {	-- 0/1 Climbing Treads
+					providers = {
+						{ "i", 122685 },	-- Climbing Treads
+						{ "o", 241460 },	-- Climbing Treads
+						{ "o", 240677 },	-- Climbing Treads
+					},
 					coord = { 41.9, 68.5, STORMHEIM },
-					groups = {
-						i(122685),	-- Climbing Treads (QI!)
-						o(241460),	-- Climbing Treads
-						o(240677),	-- Climbing Treads
-					},
 				}),
-				o_repeated({	-- Oiled Cloak
+				objective(3, {	-- 0/1 Oiled Cloak
+					providers = {
+						{ "i", 122686 },	-- Oiled Cloak
+						{ "o", 240681 },	-- Oiled Cloak
+						{ "o", 241462 },	-- Oiled Cloak
+					},
 					coord = { 45.6, 66.6, STORMHEIM },
-					groups = {
-						i(122686),	-- Oiled Cloak (QI!)
-						o(240681),	-- Oiled Cloak
-						o(241462),	-- Oiled Cloak
-					},
 				}),
-				i(124038),	-- Enchanted Lodestone (QI!)
 				--
 				i(121567),	-- Galeborn's Oiled Cloak
 				i(129318),	-- Lodestone of the Galeborn
@@ -1166,8 +1779,12 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			provider = { "n", 108072 },	-- Sir Finley Mrrgglton
 			coord = { 74.8, 55.5, STORMHEIM },
+			qi = 138190,	-- Sharp Wooden Stake (PQI!)
 			groups = {
-				i(138190),	-- Sharp Wooden Stake (QI!)
+				objective(1, {	-- 0/1 Blood-Thane Lucard slain
+					provider = { "n", 107588 },	-- Blood-Thane Lucard
+					coord = { 72.2, 51.6, STORMHEIM },
+				}),
 				--
 				i(129329),	-- The Blood-Thane's Amulet
 				i(129360),	-- Dreadsworn Breastplate
@@ -1209,7 +1826,17 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 94318 },	-- Genn Greymane
 			coord = { 71.5, 59.9, STORMHEIM },
 			races = ALLIANCE_ONLY,
-			groups = { i(127285) },	-- Forsaken Scouting Orders (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Forsaken Scouting Orders
+					provider = { "i", 127285 },	-- Forsaken Scouting Orders
+					crs = {
+						94337,	-- Dread-Rider Plaguebringer
+						94338,	-- Dread-Rider Stalker
+						109639,	-- Dread-Rider Stalker
+						109640,	-- Dread-Rider Plaguebringer
+					},
+				}),
+			},
 		}),
 		q(38473, {	-- Will of the Thorignir (Alliance)
 			sourceQuests = { 39597 },	-- The Blessing of the Watchers
@@ -1234,6 +1861,22 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			coord = { 44.7, 77.4, STORMHEIM },
 			groups = {
+				objective(1, {	-- 0/1 Aleifir Freed
+					provider = { "o", 240650 },	-- Ritual Circle
+					coord = { 49.1, 81.0, STORMHEIM },
+				}),
+				objective(2, {	-- 0/1 Hrafsir Freed
+					provider = { "o", 244335 },	-- Ritual Circle
+					coord = { 45.9, 79.0, STORMHEIM },
+				}),
+				objective(3, {	-- 0/1 Erilar Freed
+					provider = { "o", 244336 },	-- Ritual Circle
+					coord = { 44.3, 80.6, STORMHEIM },
+				}),
+				objective(4, {	-- 0/1 Hridmogir Freed
+					provider = { "o", 244337 },	-- Ritual Circle
+					coord = { 45.5, 82.0, STORMHEIM },
+				}),
 				i(121517),	-- Thorignir Punisher Spaulders
 				i(121515),	-- Thorignir Striker Shoulderguards
 				i(121518),	-- Thorignir Javelin Mantle
@@ -1249,6 +1892,20 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			provider = { "n", 91158 },	-- Nathanos Blightcaller
 			coord = { 37.8, 21.6, STORMHEIM },
 			races = HORDE_ONLY,
+			groups = {
+				objective(1, {	-- 0/15 Alliance slain
+					providers = {
+						{ "n", 91414 },	-- Skyfire Gryphon Rider
+						{ "n", 91571 },	-- Thane Wildsky
+						{ "n", 91581 },	-- 7th Legion Paratrooper
+					},
+					coords = {
+						{ 41.4, 18.0, STORMHEIM },
+						{ 42.0, 21.6, STORMHEIM },
+						{ 39.6, 19.4, STORMHEIM },
+					},
+				}),
+			},
 		}),
 		n(BONUS_OBJECTIVES, sharedData({
 			sharedDescription = "This can be completed in party-sync with a character who is in Chromie Time for Legion.",
@@ -1263,28 +1920,149 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			-- TODO: Check SQ, also probably can't do after a certain level
 			q(38442, {	-- A Worthy Challenger
 				coord = { 44.8, 45.6, STORMHEIM },
+				groups = {
+					objective(1, {	-- 0/100% Defeat the challengers.
+						providers = {
+							{ "n", 96129 },	-- Felskorn Raider
+							{ "n", 108283 },	-- Mightstone Savage
+							{ "n", 108309 },	-- Bloodtotem Flameheart
+							{ "n", 96229 },	-- Bloodtotem Skirmisher
+							{ "n", 100433 },	-- Mightstone Rockcaller
+							{ "n", 108289 },	-- Bloodtotem Skirmisher
+							{ "n", 96236 },	-- Mightstone Savage
+							{ "n", 100435 },	-- Bloodtotem Flameheart
+							{ "n", 108306 },	-- Felskorn Raider
+							{ "n", 96135 },	-- Felskorn Warmonger
+							{ "n", 96215 },	-- Felskorn Runetwister
+						},
+					}),
+				},
 			}),
 			q(39119, {	-- Assault on Skold-Ashil
 				coord = { 60.0, 63.8, STORMHEIM },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/100% Assault on Skold-Ashil
+						providers = {
+							{ "n", 94943 },	-- Sea Dog Veteran
+							{ "n", 92764 },	-- Valkyra Aspirant
+							{ "n", 94824 },	-- Sea Dog Veteran
+							{ "n", 98955 },	-- Tideskorn Warbear
+							{ "n", 93584 },	-- Tideskorn Shieldmaiden
+							{ "n", 94752 },	-- Chosen of Eyir
+							{ "n", 94856 },	-- Priestess of Eyir
+							{ "n", 100540 },	-- Ashil Warbear
+							{ "n", 93875 },	-- Sea Dog Veteran
+							{ "n", 94823 },	-- Tideskorn Shieldmaiden
+							{ "n", 98953 },	-- Tideskorn Shieldmaiden
+							{ "n", 94413 },	-- Isel the Hammer <Forger of Shields>
+						},
+					}),
+				},
 			}),
 			q(38939, {	-- Assault on Skold-Ashil
 				sourceQuests = { 39154 },	-- To Skold-Ashil
 				coord = { 60.0, 63.8, STORMHEIM },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/100% Assault on Skold-Ashil
+						providers = {
+							{ "n", 94959 },	-- Greywatch Infiltrator <Gilneas Brigade>
+							{ "n", 92764 },	-- Valkyra Aspirant
+							{ "n", 94856 },	-- Priestess of Eyir
+							{ "n", 100540 },	-- Ashil Warbear
+							{ "n", 93584 },	-- Tideskorn Shieldmaiden
+							{ "n", 94752 },	-- Chosen of Eyir
+							{ "n", 98953 },	-- Tideskorn Shieldmaiden
+							{ "n", 93866 },	-- Greywatch Sharpshooter <Gilneas Brigade>
+							{ "n", 94823 },	-- Tideskorn Shieldmaiden
+							{ "n", 98955 },	-- Tideskorn Warbear
+							{ "n", 94413 },	-- Isel the Hammer <Forger of Shields>
+							{ "n", 92751 },	-- Ivory Sentinel
+						},
+					}),
+				},
 			}),
 			q(38374, {	-- Assault the Drekirjar
 				coord = { 43.2, 69.4, STORMHEIM },
+				groups = {
+					objective(1, {	-- 0/100% Assault the Drekirjar
+						providers = {
+							{ "n", 91239 },	-- Stormwing Drake
+							{ "n", 91565 },	-- Raging Tempest
+							{ "n", 92128 },	-- Felskorn Pilferer
+							{ "n", 95031 },	-- Felglaring Oculus
+							{ "n", 91245 },	-- Felstalker <Drekirjar Trapper's Minion>
+							{ "n", 91799 },	-- Juvenile Stormwing
+							{ "n", 99450 },	-- Blazesight Oculus
+							{ "n", 91429 },	-- Tideskorn Pathfinder
+							{ "n", 91800 },	-- Stormwing Whelp
+							{ "n", 94624 },	-- Drekirjar Galeborn
+							{ "n", 91204 },	-- Tideskorn Longaxe
+							{ "n", 91487 },	-- Drekirjar Shieldbearer
+						},
+					}),
+				},
 			}),
 			q(39998, {	-- Drive Back the Tideskorn
 				sourceQuests = { 40002 },	-- A Familiar Fate
 				coord = { 69.2, 68.0, STORMHEIM },
+				groups = {
+					objective(1, {	-- 0/100% Drive Back the Tideskorn
+						providers = {
+							{ "n", 95620 },	-- Servant of Skovald
+							{ "n", 97906 },	-- Runebound Wretch
+							{ "n", 112480 },	-- Servant of Skovald
+							{ "n", 97816 },	-- Felskorn Zealot
+							{ "n", 97851 },	-- Felskorn Chosen
+							{ "n", 112479 },	-- Felskorn Oathbinder
+							{ "n", 97821 },	-- Felskorn Oathbinder
+							{ "n", 112481 },	-- Felskorn Zealot
+							{ "n", 97825 },	-- Felskorn Cleaver
+							{ "n", 105127 },	-- Makali
+							{ "n", 113171 },	-- Felskorn Cleaver
+							{ "n", 105129 },	-- Soulgazer
+						},
+					}),
+				},
 			}),
 			q(40111, {	-- Rout the Bilgefin Invaders
 				coord = { 81.0, 61.4, STORMHEIM },
+				groups = {
+					objective(1, {	-- 0/100% Rout the Bilgefin Invaders
+						providers = {
+							{ "n", 98501 },	-- Bilgefin Invader
+							{ "n", 109171 },	-- Bilgefin Defender
+							{ "n", 112090 },	-- Shoalfin Warrior
+							{ "n", 98498 },	-- Bilgefin Invader
+							{ "n", 98502 },	-- Bilgefin Invader
+							{ "n", 110110 },	-- Shoalfin Warrior
+							{ "n", 114255 },	-- Shoalfin Warrior
+							{ "n", 98500 },	-- Bilgefin Tideseer
+							{ "n", 110258 },	-- Bilgefin Scavenger
+							{ "n", 98503 },	-- Grrvrgull the Conqueror <Champion of the Bilgefin>
+						},
+					}),
+				},
 			}),
 			q(42431, {	-- The Brood of Nithogg
 				coord = { 45.2, 36.8, STORMHEIM },
+				groups = {
+					objective(1, {	-- 0/100% Cull the Squallhunters
+						providers = {
+							{ "n", 99223 },	-- Adult Squallhunter <Brood of Nithogg>
+							{ "n", 107258 },	-- Juvenile Squallhunter <Brood of Nithogg>
+							{ "n", 107455 },	-- Squallhunter Whelpling
+							{ "o", 250427 },	-- Squallhunter Egg
+						},
+						coords = {
+							{ 46.8, 35.6, STORMHEIM },
+							{ 46.2, 35.8, STORMHEIM },
+							{ 44.0, 30.6, STORMHEIM },
+							{ 47.7, 32.5, STORMHEIM },
+						},
+					}),
+				},
 			}),
 		})),
 	}),

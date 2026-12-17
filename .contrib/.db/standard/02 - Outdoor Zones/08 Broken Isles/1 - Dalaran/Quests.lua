@@ -192,7 +192,13 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				{ 47.6, 74.6, DEADWIND_PASS },
 				{ 49.9, 48.6, 41 },	-- Dalaran
 			},
-			groups = { i(141411) },	-- Translocation Anomaly Neutralization Crystal (QI!)
+			qi = 141411,	-- Translocation Anomaly Neutralization Crystal (PQI!)
+			groups = {
+				objective(1, {	-- 0/4 Unstable Anomaly Neutralized
+					provider = { "n", 113919 },	-- Unstable Anomaly
+					coord = { 45.4, 70.2, DEADWIND_PASS },
+				}),
+			},
 		}),
 		q(45482, {	-- Arcane: Fate of the Tideskorn
 			sourceQuests = {
@@ -216,6 +222,15 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			provider = { "n", 120215 },	-- Archmage Khadgar
 			coord = { 66.2, 42.6, LEGION_DALARAN },
 			lvl = 110,
+			groups = {
+				objective(1, {	-- 0/1 Meet Khadgar at Krasus' Landing
+					provider = { "n", 120215 },	-- Archmage Khadgar
+					coord = { 69.2, 43.4, LEGION_DALARAN },
+				}),
+				objective(2, {	-- 0/1 Dalaran Portal Stone
+					provider = { "i", 146796 },	-- Dalaran Portal Stone
+				}),
+			},
 		}),
 		q(44914, {	-- Arms: The Thieving Apprentice
 			sourceQuests = {
@@ -254,11 +269,23 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 69.4, 43.5, LEGION_DALARAN },
 			maps = { 858 },	-- Assault on Broken Shore (scenario)
 			lvl = 110,
+			groups = {
+				objective(1, {	-- 0/1 Speak to Khadgar
+					provider = { "n", 120215 },	-- Archmage Khadgar
+					coord = { 69.2, 43.4, LEGION_DALARAN },
+				}),
+			},
 		}),
 		q(44400, {	-- Assault on Violet Hold: Purple Pain
 			provider = { "n", 113813 },	-- Lieutenant Sinclari
 			coord = { 66.3, 67.9, LEGION_DALARAN },
 			groups = {
+				objective(1, {	-- 0/1 Repel the Invasion of Violet Hold
+					providers = {
+						{ "n", 102387 },	-- Sael'orn
+						{ "n", 102446 },	-- Fel Lord Betrug
+					},
+				}),
 				i(141359),	-- Violet Guardian's Corona
 				i(141358),	-- Violet Guardian's Cowl
 				i(141357),	-- Violet Guardian's Helm
@@ -401,7 +428,12 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 		q(45239, {	-- Cubic Coalescing
 			sourceQuests = { 45238 },	-- Return to Karazhan: Cubic Cynosure
 			provider = { "n", 93538 },	-- Dariness the Learned
-			groups = { i(142536) },	-- Memory Cube (TOY!)
+			groups = {
+				objective(1, {	-- 0/1 Go upstairs spawn the cube
+					provider = { "n", 116396 },	-- Mysterious Cube
+				}),
+				i(142536),	-- Memory Cube (TOY!)
+			},
 		}),
 		q(45159, {	-- Cubic Conundrum
 			qs = 142559,	-- Mysterious Cube (QS!)
@@ -508,6 +540,38 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			provider = { "n", 90417 },	-- Archmage Khadgar
 			coord = { 28.5, 48.4, LEGION_DALARAN },
 			groups = {
+				objective(1, {	-- 0/1 Punchy Lou slain
+					provider = { "n", 113775 },	-- Punchy Lou
+					coord = { 47.0, 38.6, LEGION_DALARAN },
+				}),
+				objective(2, {	-- 0/1 Hannis Shoalwalker slain
+					provider = { "n", 113782 },	-- Hannis Shoalwalker
+					coord = { 52.2, 66.8, LEGION_DALARAN },
+				}),
+				objective(3, {	-- 0/1 Savash Windcalller slain
+					provider = { "n", 113783 },	-- Savash Windcaller
+					coord = { 57.8, 42.4, LEGION_DALARAN },
+				}),
+				objective(4, {	-- 0/1 Hugh Mann slain
+					provider = { "n", 113785 },	-- Hugh Mann
+					coord = { 45.2, 76.8, LEGION_DALARAN },
+				}),
+				objective(5, {	-- 0/1 Classic Larry slain
+					provider = { "n", 113784 },	-- Classic Larry
+					coord = { 19.0, 58.0, LEGION_THE_UNDERBELLY },
+				}),
+				objective(6, {	-- 0/1 Li-An Skymirror slain
+					provider = { "n", 113781 },	-- Li-An Skymirror
+					coord = { 44.8, 23.6, LEGION_DALARAN },
+				}),
+				objective(7, {	-- 0/1 Innocent Jim slain
+					provider = { "n", 113780 },	-- Innocent Jim
+					coord = { 65.6, 46.2, LEGION_DALARAN },
+				}),
+				objective(8, {	-- 0/1 Sister Might slain
+					provider = { "n", 113779 },	-- Sister Might
+					coord = { 55.4, 64.0, LEGION_DALARAN },
+				}),
 				i(141348, {	-- Wondrous Wisdomball (PET!)
 					cost = { { "i", 141349, 1 } },	-- Strange Humming Crystal
 					-- added cost of original quest chain start item
@@ -560,9 +624,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 42.7, 28.4, LEGION_DALARAN },
 			timeline = { REMOVED_9_1_0 },
 			lvl = 45,
-			qis = {
-				136352,	-- Archmage Karlain's Imbued Silkweave Robe (QI!)
-				136351,	-- Handful of Obliterum Ash (QI!)
+			qi = 136352,	-- Archmage Karlain's Imbued Silkweave Robe (PQI!)
+			groups = {
+				objective(1, {	-- 0/1 Handful of Obliterum Ash
+					provider = { "i", 136351 },	-- Handful of Obliterum Ash
+				}),
 			},
 		}),
 		q(45917, {	-- Following the Scent
@@ -690,9 +756,12 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				797,	-- Karazhan
 			},
 			groups = {
-				o(253980, {	-- Notable Antiquities of Ancient Azeroth
-					coord = { 75.6, 22.7, 797 },	-- Karazhan
-					groups = { i(140635) },	-- Notable Antiquities of Ancient Azeroth (QI!)
+				objective(1, {	-- 0/1 Notable Antiquities of Ancient Azeroth
+					providers = {
+						{ "i", 140635 },	-- Notable Antiquities of Ancient Azeroth
+						{ "o", 253980 },	-- Notable Antiquities of Ancient Azeroth
+					},
+					coord = { 75.6, 22.7, 797 },
 				}),
 				--
 				i(139905),	-- Gloves of the Arcane Purge
@@ -792,6 +861,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				{ 69.9, 43.8, LEGION_DALARAN },
 				{ 36.0, 65.7, HIGHMOUNTAIN },
 			},
+			groups = {
+				objective(1, {	-- 0/1 Meet Warbrave Oro at Thunder Totem
+					provider = { "n", 106244 },	-- Warbrave Oro
+				}),
+			},
 		}),
 		q(39985, {	-- Khadgar's Discovery
 			provider = { "n", 90417 },	-- Archmage Khadgar
@@ -827,6 +901,12 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				{ 70.9, 45.0, LEGION_DALARAN },
 			},
 			lvl = 110,
+			groups = {
+				objective(1, {	-- 0/1 Arcane Anomaly examined
+					provider = { "n", 98266 },	-- Arcane Anomaly
+					coord = { 29.0, 48.6, LEGION_DALARAN },
+				}),
+			},
 		}),
 		q(47039, {	-- Marksmanship: The Twisted Twin
 			sourceQuests = {
@@ -851,6 +931,14 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			timeline = { REMOVED_9_1_0 },
 			repeatable = true,
 			lvl = 45,
+			groups = {
+				objective(1, {	-- 0/5 Obliterum
+					provider = { "i", 124125 },	-- Obliterum
+				}),
+				objective(2, {	-- 0/5 Primal Sargerite
+					provider = { "i", 151568 },	-- Primal Sargerite
+				}),
+			},
 		}),
 		q(44549, {	-- Master of the Isles
 			description = "This quest is offered after placing your 4th Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
@@ -889,9 +977,12 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				WARLOCK,	-- Affliction
 			},
 			groups = {
-				o(266619, {	-- A Mysterious Note
+				objective(1, {	-- 0/1 A Mysterious Note
+					providers = {
+						{ "i", 143494 },	-- A Mysterious Note
+						{ "o", 266619 },	-- A Mysterious Note
+					},
 					coord = { 47.0, 39.5, LEGION_DALARAN },
-					groups = { i(143494) },	-- A Mysterious Note (QI!)
 				}),
 			},
 		}),
@@ -957,6 +1048,14 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			timeline = { REMOVED_9_1_0 },
 			repeatable = true,
 			lvl = 45,
+			groups = {
+				objective(1, {	-- 0/1 Obliterum
+					provider = { "i", 124125 },	-- Obliterum
+				}),
+				objective(2, {	-- 0/1 Primal Sargerite
+					provider = { "i", 151568 },	-- Primal Sargerite
+				}),
+			},
 		}),
 		q(47022, {	-- Protection: Aid of the Illidari
 			sourceQuests = {
@@ -1038,6 +1137,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 		q(45238, {	-- Return to Karazhan: Cubic Cynosure
 			sourceQuests = { 45160 },	-- Cubic Currents
 			provider = { "n", 93538 },	-- Dariness the Learned
+			groups = {
+				objective(1, {	-- 0/1 Mana Focus
+					provider = { "i", 143537 },	-- Mana Focus
+				}),
+			},
 		}),
 		q(44548, {	-- Scouring What Remains
 			description = "This quest is offered after placing your 3rd Pillar of Creation in Dalaran after the NPC dialogue has finished, if you have not quested in Legion zones other than the ones you've chosen previously.\n\nIf your Scouting Map is gone and/or you cannot complete this quest, you can Party Sync to pick up the quest 'Stormheim' from Archmage Landon at 30,40 in Stormheim to fulfil the quest requirements.",
@@ -1062,6 +1166,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			provider = { "n", 111243 },	-- Archmage Lan'dalock
 			coord = { 57.2, 67.5, LEGION_DALARAN },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/10 Mark of Honor
+					provider = { "i", 137642 },	-- Mark of Honor
+				}),
+			},
 		}),
 		q(43894, {	-- Sealing Fate: Extraneous Order Resources
 			provider = { "n", 111243 },	-- Archmage Lan'dalock
@@ -1082,6 +1191,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			provider = { "n", 111243 },	-- Archmage Lan'dalock
 			coord = { 57.2, 67.5, LEGION_DALARAN },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/5 Mark of Honor
+					provider = { "i", 137642 },	-- Mark of Honor
+				}),
+			},
 		}),
 		q(43892, {	-- Sealing Fate: Order Resources
 			provider = { "n", 111243 },	-- Archmage Lan'dalock
@@ -1097,6 +1211,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			provider = { "n", 111243 },	-- Archmage Lan'dalock
 			coord = { 57.2, 67.5, LEGION_DALARAN },
 			isWeekly = true,
+			groups = {
+				objective(1, {	-- 0/20 Mark of Honor
+					provider = { "i", 137642 },	-- Mark of Honor
+				}),
+			},
 		}),
 		q(43893, {	-- Sealing Fate: Stashed Order Resources
 			provider = { "n", 111243 },	-- Archmage Lan'dalock
@@ -1115,7 +1234,15 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				WARLOCK,	-- Affliction
 			},
 			lvl = 45,
-			groups = { i(143496) },	-- Nethersworn Manifesto (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Nethersworn Manifesto
+					provider = { "i", 143496 },	-- Nethersworn Manifesto
+					crs = {
+						116322,	-- Nethersworn Assassin
+						116323,	-- Underbelly Lowlife
+					},
+				}),
+			},
 		}),
 		q(47042, {	-- Shadow: The Twisted Twin
 			sourceQuests = {
@@ -1178,7 +1305,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			qs = 154880,	-- Cursed Shard (QS!)
 			timeline = { ADDED_7_3_5, REMOVED_8_0_1 },
 			isBreadcrumb = true,
-			qi = 154880,	-- Cursed Shard (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Cursed Shard
+					provider = { "i", 154880 },	-- Cursed Shard
+				}),
+			},
 		}),
 		q(42970, {	-- The Diamond King
 			sourceQuests = { 40717, 40718 },	-- Calling of the Council [A/H]
@@ -1233,6 +1364,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 		q(47793, {	-- The Spoiled Sample
 			provider = { "i", 151462 },	-- Spoiled Sample (QS!)
 			timeline = { ADDED_7_2_5, REMOVED_8_0_1 },
+			groups = {
+				objective(1, {	-- 0/1 Spoiled Sample
+					provider = { "i", 151462 },	-- Spoiled Sample
+				}),
+			},
 		}),
 		q(38307, {	-- The Warchief Beckons
 			sourceQuests = {
@@ -1259,7 +1395,15 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				WARLOCK,	-- Affliction
 			},
 			lvl = 45,
-			groups = { i(143496) },	-- Nethersworn Manifesto (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Nethersworn Manifesto
+					provider = { "i", 143496 },	-- Nethersworn Manifesto
+					crs = {
+						116322,	-- Nethersworn Assassin
+						116323,	-- Underbelly Lowlife
+					},
+				}),
+			},
 		}),
 		q(43331, {	-- Time to Collect
 			sourceQuests = { 42483 },	-- Put It All on Red
@@ -1267,7 +1411,13 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 50.2, 23.0, LEGION_DALARAN },
 			lvl = 110,
 			groups = {
-				i(139276),	-- Sixtriggers' Key (QI!)
+				objective(1, {	-- 0/1 Sixtriggers' Key
+					provider = { "i", 139276 },	-- Sixtriggers' Key
+					crs = {
+						110038,	-- Snaggle Sixtrigger
+						110039,	-- Rax Sixtrigger
+					},
+				}),
 				--
 				i(140601, {	-- Sixtrigger Resource Crate
 					i(133815),	-- Recipe: Spiced Rib Roast [Rank 1] (RECIPE!)
@@ -1292,13 +1442,23 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			qs = 146975,	-- Gladiator's Tattered Cloak (QS!)
 			races = ALLIANCE_ONLY,
 			timeline = { ADDED_7_2_0, REMOVED_9_1_0 },
-			groups = { i(146976) },	-- Gladiator's Tattered Cloak (QI!)
+			qi = 146976,	-- Gladiator's Tattered Cloak (PQI!)
+			groups = {
+				objective(1, {	-- 0/1 Handful of Obliterum Ash
+					provider = { "i", 146978 },	-- Handful of Obliterum Ash
+				}),
+			},
 		}),
 		q(46946, {	-- To the Forge It Goes... [H]
 			qs = 147417,	-- Gladiator's Tattered Cloak (QS!)
 			races = HORDE_ONLY,
 			timeline = { ADDED_7_2_0, REMOVED_9_1_0 },
-			groups = { i(146976) },	-- Gladiator's Tattered Cloak (QI!)
+			qi = 146976,	-- Gladiator's Tattered Cloak (PQI!)
+			groups = {
+				objective(1, {	-- 0/1 Handful of Obliterum Ash
+					provider = { "i", 146978 },	-- Handful of Obliterum Ash
+				}),
+			},
 		}),
 		q(39987, {	-- Trail of Echoes
 			sourceQuests = { 39986 },	-- Magic Message
@@ -1310,7 +1470,27 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				{ 28.4, 48.3, LEGION_DALARAN },
 				{ 70.6, 43.8, LEGION_DALARAN },
 			},
-			groups = { i(131931) },	-- Khadgar's Wand (QI!)
+			qi = 131931,	-- Khadgar's Wand (PQI!)
+			groups = {
+				objective(1, {	-- 0/1 Faint Arcane Echo revealed
+					provider = { "n", 100169 },	-- Faint Arcane Echo
+					coord = { 39.6, 53.2, SURAMAR },
+				}),
+				objective(2, {	-- 0/1 Blinking Arcane Echo revealed
+					provider = { "n", 114070 },	-- Blinking Arcane Echo
+				}),
+				objective(3, {	-- 0/1 Pulsing Arcane Echo revealed
+					provider = { "n", 114071 },	-- Pulsing Arcane Echo
+				}),
+				objective(4, {	-- 0/1 Erasmus Moonblade slain
+					provider = { "n", 99213 },	-- Erasmus Moonblade <Second Blade of Elisande>
+					coord = { 35.4, 56.0, SURAMAR },
+				}),
+				objective(5, {	-- 0/1 First Arcanist Thalyssra found
+					provider = { "n", 98312 },	-- First Arcanist Thalyssra
+					coord = { 34.6, 53.4, SURAMAR },
+				}),
+			},
 		}),
 		q(47057, {	-- Unholy: The Folly of Levia Laurence
 			sourceQuests = {
@@ -1349,7 +1529,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 44.9, 28.8, LEGION_DALARAN },
 			timeline = { ADDED_7_2_5, REMOVED_7_3_0 },
 			groups = {
-				i(151375),	-- Writhing Essence (QI!)
+				objective(1, {	-- 0/50 Writhing Essence
+					provider = { "i", 151375 },	-- Writhing Essence
+				}),
 				--
 				i(151423),	-- Stabilized Titan Essence
 			},
@@ -1360,7 +1542,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			repeatable = true,
 			timeline = { ADDED_7_2_5, REMOVED_7_3_0 },
 			groups = {
-				i(151375),	-- Writhing Essence (QI!)
+				objective(1, {	-- 0/50 Writhing Essence
+					provider = { "i", 151375 },	-- Writhing Essence
+				}),
 				--
 				i(151423),	-- Stabilized Titan Essence
 			},

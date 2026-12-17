@@ -25,29 +25,64 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					isWorldQuest = true,
 					lvl = 110,
 					groups = {
-						o(249734, {	-- Storm Dragon Egg
-							i(136968),	-- Storm Dragon Egg (QI!)
+						objective(1, {	-- 0/5 Storm Dragon Egg
+							providers = {
+								{ "i", 136968 },	-- Storm Dragon Egg
+								{ "o", 249734 },	-- Storm Dragon Egg
+							},
+						}),
+						objective(2, {	-- 0/1 Odyn defeated
+							provider = { "n", 95676 },	-- Odyn
 						}),
 					},
 				}),
 				q(42241, {	-- Halls of Valor: A Worthy Challenge
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Volynd Stormbringer slain
+							provider = { "n", 106320 },	-- Volynd Stormbringer
+						}),
+						objective(2, {	-- 0/1 Odyn defeated
+							provider = { "n", 95676 },	-- Odyn
+						}),
+					},
 				}),
 				q(42243, {	-- Halls of Valor: Deeds of the Past
 					isWorldQuest = true,
 					lvl = 45,
 					groups = {
-						i(137110),	-- Book of Exalted Deeds (QI!)
+						objective(1, {	-- 0/3 Book of Exalted Deeds
+							provider = { "i", 137110 },	-- Book of Exalted Deeds
+						}),
+						objective(2, {	-- 0/1 Odyn defeated
+							provider = { "n", 95676 },	-- Odyn
+						}),
 					},
 				}),
 				q(42240, {	-- Halls of Valor: Ponderous Poaching
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Earlnoc the Beastbreaker slain
+							provider = { "n", 96647 },	-- Earlnoc the Beastbreaker
+						}),
+						objective(2, {	-- 0/1 Odyn defeated
+							provider = { "n", 95676 },	-- Odyn
+						}),
+					},
 				}),
 				q(42239, {	-- Halls of Valor: The Bear King
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Arthfael slain
+							provider = { "n", 99802 },	-- Arthfael
+						}),
+						objective(2, {	-- 0/1 Odyn defeated
+							provider = { "n", 95676 },	-- Odyn
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

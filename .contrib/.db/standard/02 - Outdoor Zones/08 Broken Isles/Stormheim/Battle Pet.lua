@@ -58,6 +58,9 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 						sourceQuest = 44981,	-- The Unkindly Faction
 						provider = { "n", 115785 },	-- Direbeak Hatchling
 						groups = {
+							objective(1, {	-- 0/1 Fake Teeth
+								provider = { "i", 142499 },	-- Fake Teeth
+							}),
 							i(142495),	-- Fake Teeth (TOY!)
 						},
 					}),
@@ -65,6 +68,10 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 						sourceQuest = 44987,	-- Direbeak Team Rumble
 						provider = { "n", 115785 },	-- Direbeak Hatchling
 						groups = {
+							objective(2, {	-- 0/1 Injured Direbeak Matriarch healed
+								provider = { "n", 116140 },	-- Injured Direbeak Matriarch
+								coord = { 79.8, 69.6, STORMHEIM },
+							}),
 							i(137579),	-- Brilliant Direbeak (MOUNT!)
 						},
 					}),

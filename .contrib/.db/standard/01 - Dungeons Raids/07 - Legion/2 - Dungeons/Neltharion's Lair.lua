@@ -52,8 +52,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(42454, {	-- The Hammer of Khaz'goroth
 					sourceQuest = 39781,	-- Neltharion's Lair: Death to the Underking
 					provider = { "o", 250548 },	-- Hammer of Khaz'goroth
-					qi = 137649,	-- The Hammer of Khaz'goroth (QI!)
 					groups = {
+						objective(1, {	-- 0/1 Central Dalaran teleport used
+							provider = { "i", 137649 },	-- Hammer of Khaz'goroth
+						}),
 						i(141010),	-- Earthguard Gauntlets
 						i(141009),	-- Earthguard Gloves
 						i(141008),	-- Earthguard Grips
@@ -70,20 +72,60 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(41866, {	-- Neltharion's Lair: Blighted Bat
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Ragoul slain
+							provider = { "n", 103199 },	-- Ragoul
+						}),
+						objective(2, {	-- 0/1 Dargrul the Underking slain
+							provider = { "n", 91007 },	-- Dargrul <The Underking>
+						}),
+					},
 				}),
 				q(41864, {	-- Neltharion's Lair: Crystalline Crusher
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Ultanok slain
+							provider = { "n", 103247 },	-- Ultanok
+						}),
+						objective(2, {	-- 0/1 Dargrul the Underking slain
+							provider = { "n", 91007 },	-- Dargrul <The Underking>
+						}),
+					},
 				}),
 				q(41865, {	-- Neltharion's Lair: Mother of Stone
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Kraxa slain
+							provider = { "n", 103271 },	-- Kraxa <Mother of Gnashers>
+						}),
+						objective(2, {	-- 0/1 Dargrul the Underking slain
+							provider = { "n", 91007 },	-- Dargrul <The Underking>
+						}),
+					},
 				}),
 				q(41211, {	-- Neltharion's Lair: Neltharion's Treasure
 					isWorldQuest = true,
+					groups = {
+						objective(1, {	-- 0/1 Treasure found.
+							provider = { "o", 247348 },	-- Neltharion's Treasure
+						}),
+						objective(2, {	-- 0/1 Dargrul the Underking slain
+							provider = { "n", 91007 },	-- Dargrul <The Underking>
+						}),
+					},
 				}),
 				q(41857, {	-- Neltharion's Lair: Stonedark Slaves
 					isWorldQuest = true,
+					groups = {
+						objective(1, {	-- 0/5 Understone Lasher slain
+							provider = { "n", 103597 },	-- Understone Lasher
+						}),
+						objective(2, {	-- 0/1 Dargrul the Underking slain
+							provider = { "n", 91007 },	-- Dargrul <The Underking>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

@@ -193,12 +193,30 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 				sourceQuests = { 46843 },	-- Return to the Vindicaar
 				provider = { "n", 126307 },	-- Prophet Velen
 				coord = { 40.9, 24.7, THE_VINDICAAR_KROKUUN_UPPER },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Artificer Shela'na
+						provider = { "n", 126389 },	-- Artificer Shela'na
+						coord = { 63.2, 90.4, KROKUUN },
+					}),
+					objective(2, {	-- 0/1 Speak with Thelbus Wimblenod
+						provider = { "n", 126390 },	-- Thelbus Wimblenod
+						coord = { 61.8, 87.2, KROKUUN },
+					}),
+					objective(3, {	-- 0/1 Speak with High Priestess Ishanah
+						provider = { "n", 123395 },	-- High Priestess Ishanah <Innkeeper>
+						coord = { 62.4, 90.8, KROKUUN },
+					}),
+				},
 			}),
 			q(48559, {	-- An Offering of Light
 				sourceQuests = { 49143 },	-- Essence of the Light Mother
 				provider = { "n", 126307 },	-- Prophet Velen
 				coord = { 46.0, 36.7, THE_VINDICAAR_KROKUUN_UPPER },
-				qi = 152593,	-- Essence of Light (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Netherlight Crucible infused with the Essence of Light
+						provider = { "i", 152593 },	-- Essence of Light
+					}),
+				},
 			}),
 			q(48560, {	-- An Offering of Shadow
 				sourceQuests = { 47220 },	-- A Beacon in the Dark
@@ -212,16 +230,23 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 					{ 52.0, 51.2, THE_VINDICAAR_KROKUUN_UPPER },
 					{ 53.1, 48.8, THE_VINDICAAR_EREDATH_UPPER },
 				},
-				qi = 152594,	-- Essence of Shadow (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Netherlight Crucible infused with the Essence of Shadow
+						provider = { "i", 152594 },	-- Essence of Shadow
+					}),
+				},
 			}),
 			q(49143, {	-- Essence of the Light Mother
 				sourceQuests = { 47743 },	-- The Child of Light and Shadow
 				provider = { "n", 126307 },	-- Prophet Velen
 				coord = { 45.9, 34.0, THE_VINDICAAR_KROKUUN_UPPER },
 				groups = {
-					o(277348, {	-- Vestige of Light
+					objective(1, {	-- 0/3 Vestige of Light
+						providers = {
+							{ "i", 153125 },	-- Vestige of Light
+							{ "o", 277348 },	-- Vestige of Light
+						},
 						coord = { 50.2, 46.2, THE_VINDICAAR_KROKUUN_UPPER },
-						groups = { i(153125) },	-- Vestige of Light (QI!)
 					}),
 				},
 			}),
@@ -232,6 +257,14 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 				maps = {
 					889,	-- Arcatraz
 					890,	-- Arcatraz
+				},
+				groups = {
+					objective(3, {	-- 0/2 Close Legion Portals
+						provider = { "n", 124517 },	-- Legion Portal
+					}),
+					objective(5, {	-- 0/1 Lah'zaruun slain
+						provider = { "n", 121320 },	-- Lah'zaruun
+					}),
 				},
 			}),
 			q(47994, {	-- Forming a Bond
@@ -256,7 +289,23 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 					{ 39.4, 25.1, THE_VINDICAAR_KROKUUN_UPPER },
 				},
 				isWeekly = true,
-				qi = 153014,	-- Pristine Argunite (QI!)
+				groups = {
+					objective(1, {	-- 0/50 Pristine Argunite
+						providers = {
+							{ "i", 153014 },	-- Pristine Argunite
+							{ "o", 271849 },	-- Eredar War Supplies
+							{ "o", 271850 },	-- Eredar War Supplies
+							{ "o", 272455 },	-- Eredar War Supplies
+							{ "o", 272456 },	-- Eredar War Supplies
+						},
+						coords = {
+							{ 58.2, 71.8, KROKUUN },
+							{ 45.9, 77.5, KROKUUN },
+							{ 57.0, 54.7, KROKUUN },
+							{ 59.7, 39.4, KROKUUN },
+						},
+					}),
+				},
 			}),
 			q(48636, {	-- Fueling the Antoran Campaign
 				sourceQuests = { 48912 },	-- Supplying the Antoran Campaign
@@ -325,12 +374,41 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 				provider = { "n", 121263 },	-- Grand Artificer Romuul
 				coord = { 43.3, 23.2, THE_VINDICAAR_KROKUUN_UPPER },
 				lvl = 45,
-				qi = 147906,	-- Fel Heart of Argus (QI!)
+				groups = {
+					objective(1, {	-- 0/8 Demon Garrison slain
+						providers = {
+							{ "n", 121297 },	-- Slavering Devourer
+							{ "n", 122041 },	-- Shademistress
+							{ "n", 123659 },	-- Highguard Watcher
+							{ "n", 121575 },	-- Highguard Warrior
+							{ "n", 122039 },	-- Legion Cannoneer
+							{ "n", 123658 },	-- Highguard Captain
+						},
+					}),
+					objective(2, {	-- 0/3 Heartwells Marked
+						provider = { "n", 124904 },	-- Argussian Heartwell
+					}),
+					objective(3, {	-- 0/1 Fel Heart of Argus
+						provider = { "i", 147906 },	-- Fel Heart of Argus
+						coord = { 67.4, 22.8, KROKUUN },
+						cr = 121544,	-- High Inquisitor Raalgar
+					}),
+				},
 			}),
 			q(46815, {	-- Eredath, Jewel of Argus
 				sourceQuests = { 48081 },	-- A Floating Ruin
 				provider = { "n", 128725 },	-- Prophet Velen
 				coords = { 47.4, 24.5, THE_VINDICAAR_EREDATH_UPPER },
+				groups = {
+					objective(1, {	-- 0/1 Talk to Romuul
+						provider = { "n", 121263 },	-- Grand Artificer Romuul
+						coord = { 62.0, 86.8, KROKUUN },
+					}),
+					objective(2, {	-- 0/1 Talk to Velen
+						provider = { "n", 125968 },	-- Prophet Velen
+						coord = { 55.4, 82.0, EREDATH },
+					}),
+				},
 			}),
 			q(48201, {	-- Reinforce Light's Purchase
 				sourceQuests = { 48200 },	-- Securing a Foothold
@@ -364,8 +442,13 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 					{ 50.7, 51.2, THE_VINDICAAR_KROKUUN_UPPER },
 					{ 53.1, 48.8, THE_VINDICAAR_EREDATH_UPPER },
 				},
-				qi = 151090,	-- The Crest of Knowledge (QI!)
-				groups = { i(282148, { timeline = { ADDED_12_1_5 } }) },	-- Replica Crown of the Triumvirate (DECOR!)
+				groups = {
+					objective(2, {	-- 0/1 The Crest of Knowledge
+						provider = { "i", 151090 },	-- The Crest of Knowledge
+						cr = 124729,	-- L'ura
+					}),
+					i(282148, { timeline = { ADDED_12_1_5 } }),	-- Replica Crown of the Triumvirate (DECOR!)
+				},
 			}),
 			q(48200, {	-- Securing a Foothold
 				sourceQuests = { 48199 },	-- The Burning Heart
@@ -447,6 +530,16 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 				sourceQuests = { 47416 },	-- Shadow of the Triumvirate
 				provider = { "n", 128735 },	-- Prophet Velen
 				coord = { 57.8, 61.5, THE_VINDICAAR_EREDATH_UPPER },
+				groups = {
+					objective(1, {	-- 0/1 Go with Velen
+						provider = { "n", 120533 },	-- Prophet Velen
+						coord = { 39.8, 24.6, THE_VINDICAAR_KROKUUN_UPPER },
+					}),
+					objective(2, {	-- 0/1 Listen to Alleria's Tale
+						provider = { "n", 121230 },	-- Alleria Windrunner
+						coord = { 61.6, 87.0, KROKUUN },
+					}),
+				},
 			}),
 			q(47889, {	-- The Speaker Calls
 				sourceQuests = {
@@ -516,6 +609,17 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 				sourceQuests = { 47238 },	-- The Seat of the Triumvirate
 				provider = { "n", 121230 },	-- Alleria Windrunner
 				coord = { 58.2, 61.1, THE_VINDICAAR_EREDATH_UPPER },
+				groups = {
+					objective(2, {	-- 0/1 Naaru figurine inspected
+						provider = { "n", 122769 },	-- Defaced Naaru Figurine
+					}),
+					objective(3, {	-- 0/1 Abandoned altar inspected
+						provider = { "n", 122768 },	-- Abandoned Altar
+					}),
+					objective(4, {	-- 0/1 Wall scrawlings inspected
+						provider = { "n", 122770 },	-- Frantic Wall Scrawlings
+					}),
+				},
 			}),
 		}),
 		n(VENDORS, {

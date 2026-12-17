@@ -124,15 +124,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 34.2, 77.7, 725 },	-- The Maelstrom (Scenario Map)
 									{ 34.2, 77.7, THE_HEART_OF_AZEROTH },
 								},
+								groups = {
+									objective(1, {	-- 0/1 Fly with Graddoc
+										provider = { "n", 103863 },	-- Graddoc
+										coord = { 29.0, 29.8, VALE_OF_ETERNAL_BLOSSOMS },
+									}),
+								},
 							}),
 							q(43338, {	-- The Codex of Ra
 								sourceQuest = 43334,	-- The Coming Storm
 								provider = { "n", 60968 },	-- Xuen
 								coord = { 66.9, 56.2, KUN_LAI_SUMMIT },
-								qis = {
-									139432,	-- The Edict of Fire (QI!)
-									139433,	-- The Edict of Stone (QI!)
-									139434,	-- The Edict of the Storm (QI!)
+								groups = {
+									objective(2, {	-- 0/1 The Edict of Fire
+										provider = { "i", 139432 },	-- The Edict of Fire
+									}),
+									objective(3, {	-- 0/1 The Edict of Stone
+										provider = { "i", 139433 },	-- The Edict of Stone
+									}),
+									objective(4, {	-- 0/1 The Edict of the Storm
+										provider = { "i", 139434 },	-- The Edict of the Storm
+									}),
+									objective(5, {	-- 0/8 Mogu Spirits Purged
+										providers = {
+											{ "n", 110569 },	-- Shao-Tien Spirit Warrior
+											{ "n", 110570 },	-- Shao-Tien Wraith
+										},
+										coords = {
+											{ 22.6, 7.4, VALE_OF_ETERNAL_BLOSSOMS },
+											{ 22.8, 12.8, VALE_OF_ETERNAL_BLOSSOMS },
+										},
+									}),
 								},
 							}),
 							q(39771, {	-- The Voice of Thunder
@@ -163,6 +185,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuests = { 43644 },	-- To the Deeps
 								provider = { "n", 96530 },	-- Erunak Stonespeaker
 								coord = { 43.6, 63.2, VASHJIR_SHIMMERING_EXPANSE },
+								groups = {
+									objective(2, {	-- 0/1 Second Clue Found
+										provider = { "o", 252304 },	-- Ancient Wavestone
+										coord = { 39.2, 56.7, VASHJIR_SHIMMERING_EXPANSE },
+									}),
+								},
 							}),
 							q(40341, {	-- Throne of the Tides: Azshara's Power
 								sourceQuests = { 43645 },	-- Wavespeaker's Trail
@@ -170,6 +198,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 43.6, 63.2, VASHJIR_SHIMMERING_EXPANSE },
 								maps = { 742, 743 },	-- Abyssal Maw (Scenario Map)
 								groups = {
+									objective(1, {	-- 0/1 Travel to the Abyssal Maw
+										provider = { "n", 105805 },	-- Fly to the Abyssal Maw
+									}),
+									objective(3, {	-- 0/1 Acquire Sharas'dal
+										provider = { "n", 105787 },	-- Sharas'dal, Scepter of the Tides
+									}),
 									o(249342, {	-- Sharas'dal
 										coords = { 50.6, 42.4, 743 },	-- Abyssal Maw (Scenario Map)
 										groups = {
@@ -209,16 +243,46 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuests = { 42932 },	-- What the Stonemother Knows
 								provider = { "n", 42465 },	-- Therazane
 								coord = { 56.3, 12.2, DEEPHOLM },
+								groups = {
+									objective(1, {	-- 0/25 Felrock Troggs Slain
+										providers = {
+											{ "n", 109299 },	-- Felrock Mystic
+											{ "n", 109301 },	-- Felrock Rager
+											{ "n", 109302 },	-- Felrock Beast Tamer
+										},
+										coords = {
+											{ 25.0, 30.2, DEEPHOLM },
+											{ 47.8, 13.8, DEEPHOLM },
+											{ 47.2, 13.2, DEEPHOLM },
+										},
+									}),
+								},
 							}),
 							q(42935, {	-- Stone Drake Rescue
 								sourceQuests = { 42932 },	-- What the Stonemother Knows
 								provider = { "n", 42465 },	-- Therazane
 								coord = { 56.3, 12.2, DEEPHOLM },
+								groups = {
+									objective(1, {	-- 0/6 Stone Drakes Rescued
+										provider = { "n", 109298 },	-- Stone Drake
+										coord = { 47.0, 13.2, DEEPHOLM },
+									}),
+								},
 							}),
 							q(42936, {	-- Clutch Play
 								sourceQuests = { 42932 },	-- What the Stonemother Knows
 								provider = { "n", 42465 },	-- Therazane
 								coord = { 56.3, 12.2, DEEPHOLM },
+								groups = {
+									objective(1, {	-- 0/5 Opalescent Guardians Rebuilt
+										provider = { "n", 109365 },	-- Disassembled Opalescent Guardian
+										coord = { 47.8, 13.8, DEEPHOLM },
+									}),
+									objective(2, {	-- 0/5 Guardians Escorted to Aeosera
+										provider = { "n", 109348 },	-- Opalescent Guardian
+										coord = { 49.2, 15.4, DEEPHOLM },
+									}),
+								},
 							}),
 							q(42937, {	-- Needlerock Beatdown
 								sourceQuests = {
@@ -228,6 +292,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								},
 								provider = { "n", 42465 },	-- Therazane
 								coord = { 56.3, 12.2, DEEPHOLM },
+								groups = {
+									objective(1, {	-- 0/1 Fly Aeosera to Needlerock
+										provider = { "n", 109385 },	-- Aeosera <Stone Dragon Broodmother>
+										coord = { 56.6, 12.6, DEEPHOLM },
+									}),
+									objective(2, {	-- 0/1 Assault Needlerock with Aeosera
+										provider = { "n", 109851 },	-- Assault Needlrock
+									}),
+									objective(3, {	-- 0/1 Borlock of the Deeps slain
+										provider = { "n", 109852 },	-- Borlock of the Deeps
+										coord = { 24.4, 29.8, DEEPHOLM },
+									}),
+								},
 							}),
 							q(40224, {	-- The Hammer in the Deep
 								sourceQuests = { 42937 },	-- Needlerock Beatdown
@@ -304,6 +381,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								106316,	-- Farseer Nobundo
 							},
 							coord = { 34.1, 31.4, THE_HEART_OF_AZEROTH },
+							groups = {
+								objective(1, {	-- 0/1 Ritual started
+									provider = { "n", 106343 },	-- Ritual of Tides Start
+								}),
+							},
 						}),
 						q(42383, {	-- Rise, Champions
 							sourceQuests = { 42114 },	-- The Ritual of Tides
@@ -338,6 +420,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 42141 },	-- Summoner Morn
 							provider = { "n", 96746 },	-- Advisor Sevel
 							coord = { 33.0, 60.3, THE_HEART_OF_AZEROTH },
+							groups = {
+								objective(1, {	-- 0/1 Train Lesser Elementals
+									provider = { "n", 109707 },	-- Lesser Elemental
+								}),
+							},
 						}),
 						q(41741, {	-- Troops in the Field
 							sourceQuests = { 42142 },	-- Recruiting the Troops
@@ -365,9 +452,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 14347 },	-- Highlord Demitrian
 							coord = { 29.6, 10.6, SILITHUS },
 							groups = {
-								o(251656, {	-- Damaged Thunderfury
+								objective(2, {	-- 0/1 Damaged Thunderfury
+									providers = {
+										{ "i", 139000 },	-- Damaged Thunderfury
+										{ "o", 251656 },	-- Damaged Thunderfury
+									},
 									coord = { 32.7, 48.8, AZSUNA },
-									groups = { i(139000) },	-- Damaged Thunderfury (QI!)
 								}),
 							},
 						}),
@@ -375,15 +465,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 43002 },	-- Blessed Blade of the Windseeker
 							provider = { "n", 96746 },	-- Advisor Sevel
 							coord = { 33.0, 60.3, THE_HEART_OF_AZEROTH },
+							qi = 139000,	-- Damaged Thunderfury (PQI!)
+							groups = {
+								objective(1, {	-- 0/1 Vortex Pinnacle portal taken
+									provider = { "n", 106758 },	-- Vortex Pinnacle Portal
+								}),
+							},
 						}),
 						q(41771, {	-- Recharging the Blade
 							sourceQuests = { 41770 },	-- The Skies Above
 							provider = { "n", 104797 },	-- Consular Celestos
 							coord = { 55.2, 18.4, 737 },	-- The Vortex Pinnacle (Scenario Map)
+							qi = 139000,	-- Damaged Thunderfury (PQI!)
 							groups = {
-								i(139000),	-- Damaged Thunderfury (QI!)
-								i(135589),	-- Heart of Skywall (QI!)
-								i(139037),	-- Thunderfury, Blessed Blade of the Windseeker (QI!)
+								objective(1, {	-- 0/1 Heart of Skywall
+									provider = { "i", 135589 },	-- Heart of Skywall
+									cr = 104751,	-- Vortos <Duke of the East Winds>
+								}),
+								objective(2, {	-- 0/1 Thunderfury, Blessed Blade of the Windseeker
+									provider = { "i", 139037 },	-- Thunderfury, Blessed Blade of the Windseeker
+									cr = 104751,	-- Vortos <Duke of the East Winds>
+								}),
+								objective(3, {	-- 0/1 Take the Slipstream to Nimbus Rise
+									provider = { "n", 104650 },	-- Slipstream <Nimbus Rise>
+								}),
 							},
 						}),
 						q(41776, {	-- Return of the Windlord
@@ -448,7 +553,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 109464 },	-- Elementalist Janai
 							coord = { 29.4, 77.9, THE_HEART_OF_AZEROTH },
 							maps = { 713 },	-- Eye of Azshara
-							groups = { i(138995) },	-- Scepter of Storms (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Scepter of Storms
+									provider = { "i", 138995 },	-- Scepter of Storms
+								}),
+								objective(2, {	-- 0/1 Wrath of Azshara slain
+									provider = { "n", 96028 },	-- Wrath of Azshara
+								}),
+							},
 						}),
 						q(42200, {	-- Mission: Investigating Deepholm
 							sourceQuests = {
@@ -462,6 +574,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 42200 },	-- Mission: Investigating Deepholm
 							provider = { "n", 96746 },	-- Advisor Sevel
 							coord = { 33.0, 60.3, THE_HEART_OF_AZEROTH },
+							groups = {
+								objective(1, {	-- 0/1 Deepholm portal taken
+									provider = { "n", 106759 },	-- Deepholm Portal
+								}),
+							},
 						}),
 						q(42068, {	-- The Return of Twilight
 							sourceQuests = { 41775 },	-- The Great Stonemother
@@ -472,23 +589,47 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 42068 },	-- The Return of Twilight
 							provider = { "n", 106001 },	-- Muln Earthfury
 							coord = { 64.0, 70.5, DEEPHOLM },
+							groups = {
+								objective(1, {	-- 0/15 Twilight Cultist slain
+									providers = {
+										{ "n", 105312 },	-- Twilight Darkcaller
+										{ "n", 105329 },	-- Twilight Endbringer
+										{ "n", 105802 },	-- Twilight Earthbreaker
+										{ "n", 105994 },	-- Twilight Cultist
+									},
+									coords = {
+										{ 62.4, 75.8, DEEPHOLM },
+										{ 61.8, 72.0, DEEPHOLM },
+										{ 63.2, 81.2, DEEPHOLM },
+									},
+								}),
+							},
 						}),
 						q(41897, {	-- The Master's Plan
 							sourceQuests = { 42068 },	-- The Return of Twilight
 							provider = { "n", 106001 },	-- Muln Earthfury
 							coord = { 64.0, 70.5, DEEPHOLM },
 							groups = {
-								o(249406, {	-- The Master's Journal pt. 1
+								objective(1, {	-- 0/1 The Master's Journal pt. 1
+									providers = {
+										{ "i", 136791 },	-- The Master's Journal pt. 1
+										{ "o", 249406 },	-- The Master's Journal pt. 1
+									},
 									coord = { 64.0, 75.1, DEEPHOLM },
-									groups = { i(136791) },	-- The Master's Journal pt. 1 (QI!)
 								}),
-								o(249407, {	-- The Master's Journal pt. 2
+								objective(2, {	-- 0/1 The Master's Journal pt. 2
+									providers = {
+										{ "i", 136792 },	-- The Master's Journal pt. 2
+										{ "o", 249407 },	-- The Master's Journal pt. 2
+									},
 									coord = { 61.7, 72.0, DEEPHOLM },
-									groups = { i(136792) },	-- The Master's Journal pt. 2 (QI!)
 								}),
-								o(249408, {	-- The Master's Journal pt. 3
+								objective(3, {	-- 0/1 The Master's Journal pt. 3
+									providers = {
+										{ "i", 136793 },	-- The Master's Journal pt. 3
+										{ "o", 249408 },	-- The Master's Journal pt. 3
+									},
 									coord = { 62.4, 76.0, DEEPHOLM },
-									groups = { i(136793) },	-- The Master's Journal pt. 3 (QI!)
 								}),
 							},
 						}),
@@ -507,6 +648,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 106001 },	-- Muln Earthfury (mobileNPC)
 							maps = { DEEPHOLM },
+							groups = {
+								objective(1, {	-- 0/10 Twilight Slaves rescued
+									provider = { "n", 106043 },	-- Twilight Slave
+								}),
+							},
 						}),
 						q(42065, {	-- The Twilight Master
 							sourceQuests = {
@@ -515,6 +661,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 106001 },	-- Muln Earthfury
 							maps = { DEEPHOLM },
+							groups = {
+								objective(1, {	-- 0/1 Mistress of Twilight slain
+									providers = {
+										{ "n", 105311 },	-- Mistress of Twilight
+										{ "n", 106225 },	-- Zeryxia <Twilight Dragonflight>
+									},
+									coord = { 60.4, 74.4, DEEPHOLM },
+								}),
+								objective(2, {	-- 0/1 Twilight Portal used
+									provider = { "n", 106249 },	-- Twilight Portal
+								}),
+							},
 						}),
 						q(41900, {	-- A Promise of Earth
 							sourceQuests = { 42065 },	-- The Twilight Master
@@ -565,6 +723,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 42989 },	-- Ma'haat the Indomitable
 							provider = { "n", 42470 },	-- Ma'haat the Indomitable
 							coord = { 56.9, 14.2, DEEPHOLM },
+							groups = {
+								objective(1, {	-- 0/3 Blood of Sargeras
+									provider = { "i", 124124 },	-- Blood of Sargeras
+								}),
+							},
 						}),
 						q(91621, {	-- A Taste For Blood (Remix)
 							sourceQuests = { 42989 },	-- Ma'haat the Indomitable
@@ -587,7 +750,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 109464 },	-- Elementalist Janai
 							coord = {29.4, 77.8, THE_HEART_OF_AZEROTH },
 							maps = { 731 },	-- Neltharion's Lair
-							groups = { i(138999) },	-- Earthen Amulet (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Earthen Amulet
+									provider = { "i", 138999 },	-- Earthen Amulet
+								}),
+							},
 						}),
 						q(41772, {	-- Ascendant of Flames
 							sourceQuests = {
@@ -598,21 +765,40 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 96746 },	-- Advisor Sevel
 							coord = { 33.0, 60.0, THE_HEART_OF_AZEROTH },
 							maps = { THE_HEART_OF_AZEROTH_FIRELANDS },
+							groups = {
+								objective(1, {	-- 0/1 Firelands portal taken
+									provider = { "n", 106760 },	-- Firelands Portal
+								}),
+							},
 						}),
 						q(41773, {	-- The Firelord's Command
 							sourceQuests = { 41772 },	-- Ascendant of Flames
 							provider = { "n", 105055 },	-- Baron Scaldius
 							coord = { 27.0, 82.2, THE_HEART_OF_AZEROTH_FIRELANDS },
-							groups = { i(136535) },	-- Pyroth's Molten Core (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Slagmaul slain
+									provider = { "n", 107097 },	-- Slagmaul <Champion of Pyroth>
+								}),
+								objective(2, {	-- 0/1 Chargore slain
+									provider = { "n", 107096 },	-- Chargore <Champion of Pyroth>
+								}),
+								objective(3, {	-- 0/1 Pyroth's Molten Core
+									provider = { "i", 136535 },	-- Pyroth's Molten Core
+									cr = 105227,	-- Pyroth <Son of Rhyolith>
+								}),
+							},
 						}),
 						q(41934, {	-- The Brand of Damnation
 							sourceQuests = { 41773 },	-- The Firelord's Command
 							provider = { "n", 105120 },	-- Lord Smolderon
 							coord = { 49.2, 29.7, THE_HEART_OF_AZEROTH_FIRELANDS },
 							groups = {
-								o(248868, {	-- Emberscar, Brand of Damnation
+								objective(4, {	-- 0/1 Emberscar, Brand of Damnation
+									providers = {
+										{ "i", 136604 },	-- Emberscar, Brand of Damnation
+										{ "o", 248868 },	-- Emberscar, Brand of Damnation
+									},
 									coord = { 21.5, 36.2, THE_HEART_OF_AZEROTH_FIRELANDS },
-									groups = { i(136604) },	-- Emberscar, Brand of Damnation (QI!)
 								}),
 							},
 						}),
@@ -624,6 +810,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							coord = { 49.2, 29.7, THE_HEART_OF_AZEROTH_FIRELANDS },
 							groups = {
+								objective(1, {	-- 0/1 Use the Firelands Portal
+									provider = { "n", 107332 },	-- Firelands Portal
+								}),
 								i(139698),	-- Farseer's Harness
 								title(336),	-- Farseer <Name>
 							},
@@ -693,7 +882,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 42.2, 45.2, THOUSAND_NEEDLES },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								i(143860),	-- The Doomstone (QI!)
+								objective(1, {	-- 0/1 The Doomstone
+									provider = { "i", 143860 },	-- The Doomstone
+									coord = { 35.0, 31.4, THOUSAND_NEEDLES },
+									cr = 117562,	-- Doomsayer Baelresh
+								}),
 							},
 						}),
 						q(45723, {	-- The Crone's Wrath
@@ -701,12 +894,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 120244 },	-- Magatha Grimtotem
 							coord = { 42.2, 45.2, THOUSAND_NEEDLES },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/15 Demons slain
+									providers = {
+										{ "n", 117544 },	-- Felguard Houndmaster
+										{ "n", 117548 },	-- Wrathguard Hellreaver
+										{ "n", 117542 },	-- Fiery Trickster
+										{ "n", 117545 },	-- Spellstalker
+									},
+									coords = {
+										{ 41.4, 43.2, THOUSAND_NEEDLES },
+										{ 39.2, 42.0, THOUSAND_NEEDLES },
+										{ 34.0, 38.0, THOUSAND_NEEDLES },
+										{ 42.0, 43.8, THOUSAND_NEEDLES },
+									},
+								}),
+							},
 						}),
 						q(45725, {	-- Breaking Chains
 							sourceQuests = { 45706 },	-- The Power of Thousands
 							provider = { "n", 120244 },	-- Magatha Grimtotem
 							coord = { 42.2, 45.2, THOUSAND_NEEDLES },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/8 Captured Grimtotem freed
+									provider = { "n", 117537 },	-- Captured Grimtotem
+									coord = { 34.0, 38.0, THOUSAND_NEEDLES },
+								}),
+							},
 						}),
 						q(44800, {	-- Against Magatha's Will
 							sourceQuests = {
@@ -717,24 +932,53 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 120244 },	-- Magatha Grimtotem
 							coord = { 37.2, 32.1, THOUSAND_NEEDLES },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Magatha Grimtotem denied
+									provider = { "n", 120244 },	-- Magatha Grimtotem <Elder Crone>
+									coord = { 42.2, 45.2, THOUSAND_NEEDLES },
+								}),
+							},
 						}),
 						q(45763, {	-- Demonic Disruption
 							sourceQuests = { 44800 },	-- Against Magatha's Will
 							provider = { "n", 106519 },	-- Farseer Nobundo
 							coord = { 30.4, 51.8, THE_HEART_OF_AZEROTH },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Nobundo for a teleport
+									provider = { "n", 106519 },	-- Farseer Nobundo <The Earthen Ring>
+									coord = { 30.4, 51.8, THE_HEART_OF_AZEROTH },
+								}),
+							},
 						}),
 						q(45765, {	-- Brothers and Sisters
 							sourceQuests = { 45763 },	-- Demonic Disruption
 							provider = { "n", 117715 },	-- Therazane
 							coord = { 60.4, 51.6, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/8 Injured Shaman healed
+									provider = { "n", 120313 },	-- Injured Shaman
+									coord = { 60.8, 46.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45971, {	-- Infernal Phenomena
 							sourceQuests = { 45763 },	-- Demonic Disruption
 							provider = { "n", 117715 },	-- Therazane
 							coord = { 60.4, 51.6, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 First Infernal ritual stopped
+									provider = { "n", 120283 },	-- Azerothian Infernal
+								}),
+								objective(2, {	-- 0/1 Second Infernal ritual stopped
+									provider = { "n", 120398 },	-- Azerothian Infernal
+								}),
+								objective(3, {	-- 0/1 Third Infernal ritual stopped
+									provider = { "n", 120399 },	-- Azerothian Infernal
+								}),
+							},
 						}),
 						q(45767, {	-- Elemental Cores
 							sourceQuests = { 45763 },	-- Demonic Disruption
@@ -742,10 +986,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 60.4, 51.6, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								i(146888),	-- Fire Power Core (QI!)
-								i(146889),	-- Water Power Core (QI!)
-								i(146890),	-- Earth Power Core (QI!)
-								i(146891),	-- Air Power Core (QI!)
+								objective(1, {	-- 0/3 Fire Power Core
+									provider = { "i", 146888 },	-- Fire Power Core
+								}),
+								objective(2, {	-- 0/3 Water Power Core
+									provider = { "i", 146889 },	-- Water Power Core
+								}),
+								objective(3, {	-- 0/3 Earth Power Core
+									provider = { "i", 146890 },	-- Earth Power Core
+								}),
+								objective(4, {	-- 0/3 Air Power Core
+									provider = { "i", 146891 },	-- Air Power Core
+									crs = {
+										118315,	-- Earthtwisting Defiler
+										120276,	-- Flamecrashing Ravager
+									},
+								}),
 							},
 						}),
 						q(45883, {	-- The Firelord's Offense
@@ -763,6 +1019,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 115492 },	-- Firelord Smolderon
 							coord = { 54.6, 52.4, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(2, {	-- 0/1 Barastagax the Flamecleaver slain
+									provider = { "n", 120267 },	-- Barastagax the Flamecleaver
+									coord = { 54.6, 48.0, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(46258, {	-- The Calm After the Storm
 							sourceQuests = { 45769 },	-- Conflagration
@@ -797,6 +1059,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							timeline = { ADDED_7_2_0 },
 							maps = { 857 },	-- Throne of the Four Winds (Scenario Map)
 							groups = {
+								objective(1, {	-- 0/1 Speak with Consular Celestos
+									provider = { "n", 106521 },	-- Consular Celestos <Emissary of the Windlord>
+									coord = { 28.4, 45.0, THE_HEART_OF_AZEROTH },
+								}),
 								mount(231442),	-- Farseer's Raging Tempest (MOUNT!)
 							},
 						}),
@@ -823,6 +1089,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 25.4, 41.7, THE_HEART_OF_AZEROTH },
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Defeat the Grimtotem Champion
+									provider = { "n", 112708 },	-- Grimtotem Champion
+									coord = { 25.4, 41.6, THE_HEART_OF_AZEROTH },
+								}),
 								i(139879),	-- Crate of Champion Equipment
 								i(147351),	-- Fel Armor Enhancement Token
 							},
@@ -832,6 +1102,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 96746 },	-- Advisor Sevel
 							coord = { 33.0, 60.0, THE_HEART_OF_AZEROTH },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Talk to Journeyman Goldmine
+									provider = { "n", 112199 },	-- Journeyman Goldmine <Class Hall Upgrades>
+									coord = { 33.2, 58.4, THE_HEART_OF_AZEROTH },
+								}),
+							},
 						}),
 					}),
 					n(SPECIAL, {

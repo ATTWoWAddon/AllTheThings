@@ -209,7 +209,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 41035,	-- Felstorm's Plea
 							provider = { "n", 102700 },	-- Meryl Felstorm
 							maps = { LEGION_DALARAN },
-							groups = { spell(204287) },	-- Teleport: Hall of the Guardian
+							groups = {
+								objective(1, {	-- 0/1 Kathra'natir slain
+									provider = { "n", 102785 },	-- Kathra'natir
+								}),
+								spell(204287),	-- Teleport: Hall of the Guardian
+							},
 						}),
 						-- Artifact
 						q(41085, {	-- A Mage's Weapon
@@ -243,18 +248,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 55.3, 38.1, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 									{ 71.6, 60.2, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 								},
-								groups = { i(136694) },	-- Ancient Scrolls of Meitre (QI!)
+								groups = {
+									objective(1, {	-- 0/3 Ancient Scrolls of Meitre
+										provider = { "i", 136694 },	-- Ancient Scrolls of Meitre
+									}),
+								},
 							}),
 							q(42006, {	-- A New Threat
 								sourceQuests = { 42001 },	-- Aluneth, Greatstaff of the Magna
 								provider = { "n", 105081 },	-- Archmage Kalec
 								coord = { 28.6, 49.9, LEGION_DALARAN },
-								groups = { i(136410) },	-- Kalec's Image Crystal (PQI!)
+								qi = 136410,	-- Kalec's Image Crystal (PQI!)
+								groups = {
+									objective(3, {	-- 0/3 Clues Found
+										providers = {
+											{ "n", 104551 },	-- Void Siphon
+											{ "n", 104570 },	-- Void-Tainted Blade
+											{ "o", 248375 },	-- Strange Portal
+										},
+										coord = { 56.4, 65.7, DRAGONBLIGHT },
+									}),
+								},
 							}),
 							q(42007, {	-- A Forgotten Enemy
 								sourceQuest = 42006,	-- A New Threat
 								provider = { "o", 248398 },	-- Ethereal Communication Device
 								coord = { 56.7, 69.1, DRAGONBLIGHT },
+								groups = {
+									objective(1, {	-- 0/1 Activate the communication device
+										provider = { "o", 248476 },	-- Communication Device Switch
+										coord = { 56.7, 69.1, DRAGONBLIGHT },
+									}),
+								},
 							}),
 							q(42008, {	-- Eyes of the Dragon
 								sourceQuest = 42007,	-- A Forgotten Enemy
@@ -278,6 +303,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 27.8, 26.7, BOREAN_TUNDRA },
 								maps = { 736 },	-- The Nexus (Scenario Map)
 								groups = {
+									objective(1, {	-- 0/1 Nexus-Prince Bilaal slain
+										provider = { "n", 106708 },	-- Nexus-Prince Bilaal <The Ethereum>
+									}),
 									o(249814, {	-- Aluneth
 										i(127857, {	-- Aluneth
 											ItemAppearanceModifierID = 9,
@@ -298,7 +326,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuestNumRequired = 1,
 								provider = { "n", 102700 },	-- Meryl Felstorm
 								coord = { 55.3, 38.1, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
-								groups = { i(130131) },	-- Glowing Resonate Crystal (PQI!)
+								qi = 130131,	-- Glowing Resonate Crystal (PQI!)
+								groups = {
+									objective(2, {	-- 0/1 Meet Archmage Modera in Hillsbrad
+										provider = { "n", 99396 },	-- Archmage Modera Met
+									}),
+								},
 							}),
 							q(40270, {	-- The Path of Atonement
 								sourceQuest = 40267,	-- An Unexpected Message
@@ -311,6 +344,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 28.7, 37.2, HILLSBRAD_FOOTHILLS },
 								maps = { 700 },	-- Icecrown Citadel (Scenario Map)
 								groups = {
+									objective(1, {	-- 0/1 Mage Portal Taken
+										provider = { "n", 99418 },	-- Aethas's Portal
+										coord = { 28.6, 37.2, HILLSBRAD_FOOTHILLS },
+									}),
 									o(247494, {	-- Felo'melorn
 										coord = { 51.9, 16.2, 700 },	-- Icecrown Citadel (Scenario Map)
 										groups = {
@@ -338,19 +375,44 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuestNumRequired = 1,
 								provider = { "n", 102700 },	-- Meryl Felstorm
 								coord = { 59.1, 43.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+								groups = {
+									objective(1, {	-- 0/1 Note 1
+										provider = { "o", 250542 },	-- Old Scrap of Paper
+										coord = { 55.1, 35.6, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+									}),
+									objective(2, {	-- 0/1 Note 2
+										provider = { "o", 250545 },	-- The Hunter of Mages
+										coord = { 65.9, 40.4, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+									}),
+									objective(3, {	-- 0/1 Note 3
+										provider = { "o", 250549 },	-- Old Journal
+										coord = { 53.6, 42.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+									}),
+									objective(4, {	-- 0/1 Fake Note 1
+										provider = { "o", 250544 },	-- The Manastorm Decision
+										coord = { 64.2, 48.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+									}),
+									objective(5, {	-- 0/1 Fake Note 2
+										provider = { "o", 250546 },	-- Forgotten Missive
+										coord = { 54.1, 48.4, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+									}),
+								},
 							}),
 							q(42455, {	-- Alodi's Gems
 								sourceQuest = 42452,	-- Finding Ebonchill
 								provider = { "n", 102846 },	-- Alodi
 								coord = { 60.6, 43.4, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 								groups = {
-									o(250576, {	-- Powerful Mana Gem
+									objective(4, {	-- 0/3 Powerful Mana Gem
+										providers = {
+											{ "i", 141317 },	-- Powerful Mana Gem
+											{ "o", 250576 },	-- Powerful Mana Gem
+										},
 										coords = {
 											{ 51.0, 15.4, LEGION_DALARAN },
 											{ 53.8, 18.6, LEGION_DALARAN },
 											{ 54.0, 15.6, LEGION_DALARAN },
 										},
-										groups = { i(141317) },	-- Powerful Mana Gem (QI!)
 									}),
 								},
 							}),
@@ -358,21 +420,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuest = 42452,	-- Finding Ebonchill
 								provider = { "n", 102700 },	-- Meryl Felstorm
 								coord = { 59.1, 43.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+								qi = 173698,	-- Karazhan Scroll (PQI!)
 								groups = {
-									o(250602, {	-- Functional Ward
+									objective(3, {	-- 0/1 Functional Ward
+										providers = {
+											{ "i", 141327 },	-- Functional Ward
+											{ "o", 250602 },	-- Functional Ward
+										},
 										coord = { 35.9, 64.2, DEADWIND_PASS },
-										groups = { i(141327) },	-- Functional Ward (QI!)
+									}),
+									objective(4, {	-- 0/1 Ritual Notes
+										providers = {
+											{ "i", 141328 },	-- Ritual Notes
+											{ "o", 250600 },	-- Ritual Notes
+										},
+										coord = { 35.1, 62.3, DEADWIND_PASS },
+									}),
+									objective(6, {	-- 0/1 Ritual Focusing Crystal
+										providers = {
+											{ "i", 141329 },	-- Ritual Focusing Crystal
+											{ "o", 250611 },	-- Ritual Focusing Crystal
+										},
+										coord = { 34.2, 59.9, DEADWIND_PASS },
 									}),
 									i(173698, {	-- Karazhan Scroll (PQI!)
 										timeline = { ADDED_9_0_1 },
-									}),
-									o(250611, {	-- Ritual Focusing Crystal
-										coord = { 34.2, 59.9, DEADWIND_PASS },
-										groups = { i(141329) },	-- Ritual Focusing Crystal (QI!)
-									}),
-									o(250600, {
-										coord = { 35.1, 62.3, DEADWIND_PASS },
-										groups = { i(141328) },	-- Ritual Notes (QI!)
 									}),
 								},
 							}),
@@ -380,11 +452,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuest = 42452,	-- Finding Ebonchill
 								provider = { "n", 102700 },	-- Meryl Felstorm
 								coord = { 59.1, 43.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
+								qi = 173699,	-- Blasted Lands Scroll (PQI!)
 								groups = {
+									objective(5, {	-- 0/1 Demon Stone
+										provider = { "i", 141330 },	-- Demon Stone
+									}),
 									i(173699, {	-- Blasted Lands Scroll (PQI!)
 										timeline = { ADDED_9_0_1 },
 									}),
-									i(141330),	-- Demon Stone (QI!)
 								},
 							}),
 							q(42479, {	-- The Mage Hunter
@@ -435,6 +510,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 105081 },	-- Archmage Kalec
 							coord = { 28.6, 49.9, LEGION_DALARAN },
 							isBreadcrumb = true,
+							groups = {
+								objective(2, {	-- 0/1 Teleport: Hall of the Guardian
+									provider = { "i", 134058 },	-- Teleport: Hall of the Guardian
+								}),
+							},
 						}),
 						q(41125, {	-- Unlocked Potential
 							sourceQuest = 41114,	-- The Champion's Return
@@ -452,7 +532,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 102700 },	-- Meryl Felstorm
 							coord = { 56.5, 33.8, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
-							groups = { i(134060) },	-- A Sizeable Pouch of Gold (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Portal to Dalaran Taken
+									provider = { "i", 134060 },	-- A Sizeable Pouch of Gold
+								}),
+								objective(2, {	-- 0/1 Akazamzarak bribed
+									provider = { "o", 247018 },	-- Tip Bucket
+									coord = { 48.9, 62.9, LEGION_DALARAN },
+								}),
+							},
 						}),
 						q(41113, {	-- The Only Way to Travel
 							sourceQuest = 41112,	-- The Great Akazamzarak
@@ -539,21 +627,62 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 107532 },	-- Ravandwyr
 							coord = { 64.8, 37.9, AZSUNA },
 							groups = {
-								i(139185),	-- Nar'thalas Scroll (QI!)
-								i(137598),	-- Pearl of Arcane Wisdom (QI!)
+								objective(1, {	-- 0/1 Pearl of Arcane Wisdom
+									provider = { "i", 137598 },	-- Pearl of Arcane Wisdom
+									coord = { 64.8, 41.4, AZSUNA },
+									cr = 107525,	-- Spitespeaker Lir'kess
+								}),
+								objective(2, {	-- 0/5 Nar'thalas Scroll
+									providers = {
+										{ "i", 139185 },	-- Nar'thalas Scroll
+										{ "o", 239775 },	-- Coral Trident Rack
+									},
+									coord = { 62.7, 43.6, AZSUNA },
+									crs = {
+										89024,	-- Hatecoil Fathom-Stalker
+										89025,	-- Hatecoil Spitespeaker
+									},
+								}),
 							},
 						}),
 						q(42166, {	-- What Is Going On Here?
 							sourceQuest = 42435,	-- Prepare To Be Assimilated
 							provider = { "n", 106530 },	-- Ravandwyr
 							coord = { 64.3, 31.3, AZSUNA },
+							groups = {
+								objective(1, {	-- 0/5 Empyrean Society Member Questioned
+									providers = {
+										{ "n", 106356 },	-- Empyrean Conjuror <E.S.E.M.A.>
+										{ "n", 106514 },	-- Empyrean Disciple <E.S.E.M.A.>
+										{ "n", 106516 },	-- Empyrean Astrologer <E.S.E.M.A.>
+										{ "n", 106795 },	-- Empyrean Runewarden <E.S.E.M.A.>
+									},
+									coords = {
+										{ 66.0, 33.6, AZSUNA },
+										{ 64.6, 32.4, AZSUNA },
+										{ 64.8, 32.8, AZSUNA },
+									},
+								}),
+								objective(5, {	-- 0/1 Examine the Exotic Book
+									provider = { "n", 106772 },	-- Exotic Book
+									coord = { 66.4, 33.6, AZSUNA },
+								}),
+								objective(6, {	-- 0/1 Marlan Blackfire slain
+									provider = { "n", 106636 },	-- Marlan Blackfire <E.S.E.M.A.>
+									coord = { 66.4, 33.6, AZSUNA },
+								}),
+							},
 						}),
 						q(42149, {	-- Some Knowledge Shouldn't Be Shared
 							sourceQuest = 42166,	-- What Is Going On Here?
 							provider = { "n", 106656 },	-- Esara Verrinde
 							coord = { 66.4, 33.5, AZSUNA },
 							groups = {
-								o(249739, {	-- Empyrean Fel Tome
+								objective(1, {	-- 0/5 Empyrean Fel Tome
+									providers = {
+										{ "i", 136981 },	-- Empyrean Fel Tome
+										{ "o", 249739 },	-- Empyrean Fel Tome
+									},
 									coords = {
 										{ 64.4, 33.4, AZSUNA },
 										{ 64.9, 32.4, AZSUNA },
@@ -561,7 +690,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 										{ 65.9, 33.8, AZSUNA },
 										{ 66.0, 32.6, AZSUNA },
 									},
-									groups = { i(136981) },	-- Empyrean Fel Tome (QI!)
 								}),
 							},
 						}),
@@ -569,7 +697,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 42166,	-- What Is Going On Here?
 							provider = { "n", 106656 },	-- Esara Verrinde
 							coord = { 66.4, 33.5, AZSUNA },
-							groups = { i(137190) },	-- Rune of Opening (QI!)
+							groups = {
+								objective(1, {	-- 0/10 Empyrean Society member slain
+									providers = {
+										{ "n", 106356 },	-- Empyrean Conjuror <E.S.E.M.A.>
+										{ "n", 106514 },	-- Empyrean Disciple <E.S.E.M.A.>
+										{ "n", 106516 },	-- Empyrean Astrologer <E.S.E.M.A.>
+										{ "n", 106795 },	-- Empyrean Runewarden <E.S.E.M.A.>
+									},
+									coords = {
+										{ 66.0, 33.6, AZSUNA },
+										{ 64.6, 32.4, AZSUNA },
+										{ 64.8, 32.8, AZSUNA },
+									},
+								}),
+								objective(2, {	-- 0/1 Rune of Opening
+									provider = { "i", 137190 },	-- Rune of Opening
+									crs = {
+										106356,	-- Empyrean Conjuror <E.S.E.M.A.>
+										106514,	-- Empyrean Disciple <E.S.E.M.A.>
+										106516,	-- Empyrean Astrologer <E.S.E.M.A.>
+									},
+								}),
+							},
 						}),
 						q(42171, {	-- Final Exit
 							sourceQuests = {
@@ -579,9 +729,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 106656 },	-- Esara Verrinde
 							coord = { 66.4, 33.5, AZSUNA },
 							groups = {
-								o(265474, {	-- Fel Chest
+								objective(2, {	-- 0/1 Nora Blackfire slain
+									provider = { "n", 106798 },	-- Nora Blackfire <E.S.E.M.A.>
+									coord = { 66.0, 32.6, AZSUNA },
+								}),
+								objective(3, {	-- 0/1 A Missive from Archmage Vargoth
+									providers = {
+										{ "i", 137210 },	-- A Missive from Archmage Vargoth
+										{ "o", 265474 },	-- Fel Chest
+									},
 									coord = { 66.1, 32.6, AZSUNA },
-									groups = { i(137210) },	-- A Missive from Archmage Vargoth (QI!)
 								}),
 							},
 						}),
@@ -606,6 +763,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 42126,	-- Archmage Omniara
 							provider = { "n", 108515 },	-- Archmage Melis
 							coord = { 80.8, 63.0, HALL_OF_THE_GUARDIAN },
+							groups = {
+								objective(1, {	-- 0/1 Recruit Water Elementals
+									provider = { "n", 106386 },	-- Water Elemental
+									coord = { 57.4, 88.8, HALL_OF_THE_GUARDIAN },
+								}),
+							},
 						}),
 						-- Chapter 2
 						q(42416, {	-- The Council is in Session
@@ -618,9 +781,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 90431 },	-- Archmage Ansirem Runeweaver
 							coord = { 28.4, 49.4, LEGION_DALARAN },
 							groups = {
-								o(250417, {	-- Archmage Vargoth's Journal
+								objective(4, {	-- 0/1 Archmage Vargoth's Journal
+									providers = {
+										{ "i", 137571 },	-- Archmage Vargoth's Journal
+										{ "o", 250417 },	-- Archmage Vargoth's Journal
+									},
 									coord = { 21.8, 53.2, LEGION_DALARAN },
-									groups = { i(137571) },	-- Archmage Vargoth's Journal (QI!)
 								}),
 							}
 						}),
@@ -643,19 +809,52 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 42508,	-- Not a Toothless Dragon
 							provider = { "n", 111553 },	-- Kalecgos
 							coord = { 34.1, 83.4, SURAMAR },
-							groups = { i(137659) },	-- Rusty Key (QI!)
+							groups = {
+								objective(2, {	-- 0/1 Rusty Key
+									provider = { "i", 137659 },	-- Rusty Key
+									cr = 107738,	-- Inquisitor Norvir
+								}),
+							},
 						}),
 						q(42494, {	-- More Than Just A Food Vendor
 							sourceQuest = 42508,	-- Not a Toothless Dragon
 							provider = { "n", 111553 },	-- Kalecgos
 							coord = { 34.1, 83.4, SURAMAR },
-							groups = { i(138115) },	-- Kalec's Image Crystal
+							groups = {
+								objective(2, {	-- 0/10 Conjured Mana Pudding
+									provider = { "i", 80610 },	-- Conjured Mana Pudding
+								}),
+								objective(3, {	-- 0/15 Demons killed
+									providers = {
+										{ "n", 99762 },	-- Legion Endbringer
+										{ "n", 107738 },	-- Inquisitor Norvir
+										{ "n", 107848 },	-- Lady Kyranith
+										{ "n", 111568 },	-- Felsoul Magus
+									},
+									coords = {
+										{ 29.0, 84.2, SURAMAR },
+										{ 37.2, 85.8, SURAMAR },
+										{ 35.2, 88.4, SURAMAR },
+										{ 35.8, 84.6, SURAMAR },
+									},
+								}),
+								i(138115),	-- Kalec's Image Crystal
+							},
 						}),
 						q(42493, {	-- Impending Dooooooom!
 							sourceQuest = 42521,	-- The Enemy of My Enemy...
 							provider = { "n", 108085 },	-- Image of Kalec
 							coord = { 64.2, 29.5, 683 },	-- The Arcway Vaults
 							maps = { SURAMAR },
+							groups = {
+								objective(1, {	-- 0/1 Find the Nightborn Soulstone
+									provider = { "o", 250581 },	-- Nightborn Chest
+								}),
+								objective(4, {	-- 0/1 Lady Kyranith slain
+									provider = { "n", 107848 },	-- Lady Kyranith
+									coord = { 35.2, 88.4, SURAMAR },
+								}),
+							},
 						}),
 						q(42520, {	-- A Terrible Loss
 							sourceQuests = {
@@ -688,10 +887,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 107351 },	-- Archmage Khadgar
 							coord = { 71.7, 54.9, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 							maps = { 713 },	-- Eye of Azshara
+							qi = 138272,	-- Khadgar's Vial (PQI!)
 							groups = {
-								i(138272),	-- Khadgar's Vial (PQI!)
+								objective(1, {	-- 0/1 Vial of Arcane Water
+									provider = { "i", 138271 },	-- Vial of Arcane Water
+								}),
 								--
-								i(138271),	-- Vial of Arcane Water (QI!)
 							},
 						}),
 						q(42940, {	-- When There's a Will, There's a Way
@@ -779,28 +980,43 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 56.2, 37.9, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(268476, {	-- Cache of the Sin'dorei
-									coord = { 58.6, 67.6, HALL_OF_THE_GUARDIAN },
-									groups = { i(146404) },	-- Coronet of the Lu'minellia (QI!)
-								}),
-								o(268477, {	-- Crystallized Sillithid Essence
-									coord = { 63.1, 43.1, HALL_OF_THE_GUARDIAN },
-									groups = { i(146405) },	-- Crystallized Silithid Essence (QI!)
-								}),
-								o(268474, {	-- Erno's Enigma
+								objective(1, {	-- 0/1 Erno's Enigma
+									providers = {
+										{ "i", 146402 },	-- Erno's Enigma
+										{ "o", 268474 },	-- Erno's Enigma
+									},
 									coord = { 82.6, 25.8, HALL_OF_THE_GUARDIAN },
-									groups = { i(146402) },	-- Erno's Enigma (QI!)
 								}),
-								o(268479, {	-- Nightborne Soulstone
-									coord = { 72.8, 60.5, HALL_OF_THE_GUARDIAN },
-									groups = { i(146409) },	-- Nightborne Soulstone (QI!)
-								}),
-								o(268475, {	-- Twilight Reliquary
+								objective(2, {	-- 0/1 Twilight Device
+									providers = {
+										{ "i", 146403 },	-- Twilight Device
+										{ "o", 268475 },	-- Twilight Reliquary
+									},
 									coords = {
 										{ 50.0, 58.5, HALL_OF_THE_GUARDIAN },
 										{ 50.0, 58.5, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 									},
-									groups = { i(146403) },	-- Twilight Device (QI!)
+								}),
+								objective(3, {	-- 0/1 Coronet of the Lu'minellia
+									providers = {
+										{ "i", 146404 },	-- Coronet of the Lu'minellia
+										{ "o", 268476 },	-- Cache of the Sin'dorei
+									},
+									coord = { 58.6, 67.6, HALL_OF_THE_GUARDIAN },
+								}),
+								objective(4, {	-- 0/1 Crystallized Silithid Essence
+									providers = {
+										{ "i", 146405 },	-- Crystallized Silithid Essence
+										{ "o", 268477 },	-- Crystallized Sillithid Essence
+									},
+									coord = { 63.1, 43.1, HALL_OF_THE_GUARDIAN },
+								}),
+								objective(5, {	-- 0/1 Nightborne Soulstone
+									providers = {
+										{ "i", 146409 },	-- Nightborne Soulstone
+										{ "o", 268479 },	-- Nightborne Soulstone
+									},
+									coord = { 72.8, 60.5, HALL_OF_THE_GUARDIAN },
 								}),
 							},
 						}),
@@ -821,13 +1037,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 121357 },	-- Arcanist Ryanna
 							coord = { 55.8, 41.9, SURAMAR },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/7 Felborne Insurgent killed
+									providers = {
+										{ "n", 115469 },	-- Orlis
+										{ "n", 115480 },	-- Fel-Powered Sentinel
+										{ "n", 115519 },	-- Felborne Spellbreaker
+									},
+									coords = {
+										{ 54.6, 40.2, SURAMAR },
+										{ 55.2, 41.4, SURAMAR },
+										{ 49.8, 38.6, SURAMAR },
+									},
+								}),
+							},
 						}),
 						q(46339, {	-- Keymaster Orlis
 							sourceQuest = 45207,	-- The Nightborne Apprentice
 							provider = { "n", 121357 },	-- Arcanist Ryanna
 							coord = { 55.8, 41.9, SURAMAR },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(142241) },	-- Unusual Crystal (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Unusual Crystal
+									provider = { "i", 142241 },	-- Unusual Crystal
+									coord = { 54.6, 40.2, SURAMAR },
+									cr = 115469,	-- Orlis
+								}),
+							},
 						}),
 						q(46345, {	-- Into the Hornet's Nest
 							sourceQuests = {
@@ -843,7 +1079,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 116321 },	-- Arcanist Ryanna
 							coord = { 47.1, 23.5, 691 },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(142212) },	-- Nighborne Construct Progenitor (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Master Artificer Nyell slain
+									provider = { "n", 115518 },	-- Master Artificer Nyell
+									coord = { 48.0, 42.8, SURAMAR },
+								}),
+								objective(2, {	-- 0/1 Nighborne Construct Progenitor
+									provider = { "i", 142212 },	-- Nighborne Construct Progenitor
+									cr = 115518,	-- Master Artificer Nyell
+								}),
+							},
 						}),
 						q(44770, {	-- Secrets of the Shal'dorei
 							sourceQuest = 46345,	-- Into the Hornet's Nest
@@ -851,8 +1096,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 47.1, 23.5, 691 },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(266092, {	-- Nightborne Scroll
-									i(142211),	-- Ancient Shal'dorei Scroll (QI!)
+								objective(1, {	-- 0/8 Ancient Shal'dorei Scroll
+									providers = {
+										{ "i", 142211 },	-- Ancient Shal'dorei Scroll
+										{ "o", 266092 },	-- Nightborne Scroll
+									},
 								}),
 							},
 						}),
@@ -876,13 +1124,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 117331 },	-- Aethas Sunreaver
 							coord = { 49.2, 18.6, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Lady Remor'za slain
+									provider = { "n", 117328 },	-- Lady Remor'za
+									coord = { 41.8, 16.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45586, {	-- Shield Amplification
 							sourceQuest = 45251,	-- Redundancy
 							provider = { "n", 117331 },	-- Aethas Sunreaver
 							coord = { 49.2, 18.6, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(143795) },	-- Nightborne Soulstone (QI!)
+							qi = 143795,	-- Nightborne Soulstone (PQI!)
+							groups = {
+								objective(1, {	-- 0/100% Soulstone Shield Reinforced
+									provider = { "n", 117328 },	-- Lady Remor'za
+									coord = { 41.8, 16.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(46000, {	-- Arming Dalaran
 							sourceQuests = {
@@ -917,7 +1177,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 108247 },	-- Archmage Kalec
 							coord = { 56.3, 38.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(143837) },	-- Tri-Disc of Frost (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Speak with Archmage Cedric
+									provider = { "n", 125016 },	-- Archmage Cedric
+									coord = { 30.8, 30.8, HILLSBRAD_FOOTHILLS },
+								}),
+								objective(2, {	-- 0/1 Tri-Disc of Frost
+									provider = { "i", 143837 },	-- Tri-Disc of Frost
+									coord = { 43.6, 29.6, HILLSBRAD_FOOTHILLS },
+									cr = 121200,	-- Ok'rok Icetouch
+								}),
+							},
 						}),
 						q(45845, {	-- Burning Within
 							sourceQuest = 45844,	-- Avocation of Antonidas
@@ -925,9 +1195,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 56.3, 38.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(267190, {	-- Tri-Disc of Fire
+								objective(1, {	-- 0/1 Speak with Khadgar
+									provider = { "n", 90417 },	-- Archmage Khadgar
+									coord = { 28.8, 48.4, LEGION_DALARAN },
+								}),
+								objective(2, {	-- 0/1 Speak with Alturus
+									provider = { "n", 114667 },	-- Archmage Alturus
+									coord = { 48.6, 78.8, DEADWIND_PASS },
+								}),
+								objective(5, {	-- 0/1 Tri-Disc of Fire
+									providers = {
+										{ "i", 143836 },	-- Tri-Disc of Fire
+										{ "o", 267190 },	-- Tri-Disc of Fire
+									},
 									coord = { 51.6, 89.6, DEADWIND_PASS },
-									groups = { i(143836) },	-- Tri-Disc of Fire (QI!)
 								}),
 							},
 						}),
@@ -937,9 +1218,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 56.3, 38.0, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(267181, {	-- Tri-Disc of the Arcane
+								objective(1, {	-- 0/1 Tri-Disc of the Arcane
+									providers = {
+										{ "i", 143838 },	-- Tri-Disc of the Arcane
+										{ "o", 267181 },	-- Tri-Disc of the Arcane
+									},
 									coord = { 53.8, 47.7, LEGION_DALARAN },
-									groups = { i(143838) },	-- Tri-Disc of the Arcane (QI!)
+								}),
+								objective(2, {	-- 0/1 Archmage Celindra slain
+									provider = { "n", 96786 },	-- Archmage Celindra <Portal Trainer>
+									coord = { 56.2, 47.0, LEGION_DALARAN },
 								}),
 							},
 						}),
@@ -965,10 +1253,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 42954,	-- A Small Favor
 							provider = { "n", 109307 },	-- Ari
 							coord = { 37.0, 48.3, HALL_OF_THE_GUARDIAN },
+							qi = 138965,	-- Wand of Siphoning (PQI!)
 							groups = {
-								i(138965),	-- Wand of Siphoning (PQI!)
+								objective(1, {	-- 0/50 Phial of Nightwell Energy
+									provider = { "i", 138853 },	-- Phial of Nightwell Energy
+								}),
 								--
-								i(138853),	-- Phial of Nightwell Energy (QI!)
 							},
 						}),
 						q(42956, {	-- Ari's Package
@@ -986,9 +1276,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 107351 },	-- Archmage Khadgar
 							coord = { 71.7, 54.8, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
 							groups = {
-								i(138971),	-- Cask of Honey Brew (QI!)
-								i(138968),	-- Glittering Necklace (QI!)
-								i(138969),	-- Handful of Ancient Golden Discs (QI!)
+								objective(1, {	-- 0/1 Glittering Necklace
+									provider = { "i", 138968 },	-- Glittering Necklace
+								}),
+								objective(2, {	-- 0/1 Handful of Ancient Golden Discs
+									provider = { "i", 138969 },	-- Handful of Ancient Golden Discs
+								}),
+								objective(3, {	-- 0/1 Cask of Honey Brew
+									provider = { "i", 138971 },	-- Cask of Honey Brew
+								}),
 							},
 						}),
 						q(42704, {	-- Champion: Arcane Destroyer
@@ -1004,6 +1300,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 103092 },	-- The Great Akazamzarak
 							coord = { 81.5, 60.3, HALL_OF_THE_GUARDIAN },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/8 Arcane Dust
+									provider = { "n", 117322 },	-- Arcane Dust
+									coord = { 47.9, 54.8, HALL_OF_THE_GUARDIAN },
+								}),
+							},
 						}),
 						q(45630, {	-- Servant to No One
 							sourceQuest = 45615,	-- Finders Keepers
@@ -1054,6 +1356,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 108515 },	-- Archmage Melis
 							coord = { 80.8, 63.0, HALL_OF_THE_GUARDIAN },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Talk to Chronicler Elrianne
+									provider = { "n", 108331 },	-- Chronicler Elrianne <Class Hall Upgrades>
+									coord = { 75.0, 30.0, HALL_OF_THE_GUARDIAN },
+								}),
+							},
 						}),
 					}),
 					n(SPECIAL, {

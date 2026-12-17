@@ -67,6 +67,9 @@ maproot(BROKEN_ISLES, AZSUNA, {
 						sourceQuest = 45006,	-- The Unfavorable Faction
 						provider = { "n", 115787 },	-- Bloodgazer Hatchling
 						groups = {
+							objective(1, {	-- 0/1 Purple Blossom
+								provider = { "i", 142498 },	-- Purple Blossom
+							}),
 							i(142494),	-- Purple Blossom (TOY!)
 						},
 					}),
@@ -74,6 +77,10 @@ maproot(BROKEN_ISLES, AZSUNA, {
 						sourceQuest = 45018,	-- Bloodgazer Team Rumble
 						provider = { "n", 115787 },	-- Bloodgazer Hatchling
 						groups = {
+							objective(2, {	-- 0/1 Injured Bloodgazer Matriarch healed
+								provider = { "n", 116139 },	-- Injured Bloodgazer Matriarch
+								coord = { 35.8, 7.6, AZSUNA },
+							}),
 							i(137577),	-- Predatory Bloodgazer (MOUNT!)
 						},
 					}),

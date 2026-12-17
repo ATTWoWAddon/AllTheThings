@@ -11,22 +11,47 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(42769, {	-- Court of Stars: Bring Me the Eyes
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Velimar slain
+							provider = { "n", 108740 },	-- Velimar
+						}),
+					},
 				}),
 				q(42781, {	-- Court of Stars: Disarming the Watch
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/6 Duskwatch Weaponry
+							provider = { "i", 138432 },	-- Duskwatch Weaponry
+						}),
+					},
 				}),
 				q(42784, {	-- Court of Stars: The Deceitful Student
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Arcanist Malrodi slain
+							provider = { "n", 108796 },	-- Arcanist Malrodi
+						}),
+					},
 				}),
 				q(42783, {	-- Court of Stars: They Bloom at Night
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/9 Cultivated Manabloom
+							provider = { "i", 138435 },	-- Cultivated Manabloom
+						}),
+					},
 				}),
 				q(42764, {	-- Court of Stars: Wraith in the Machine
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Ataxius slain
+							provider = { "n", 108701 },	-- Ataxius
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {

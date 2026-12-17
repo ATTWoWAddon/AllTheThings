@@ -255,6 +255,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41542 },	-- Preparation for the Hunt
 							provider = { "n", 104382 },	-- Apata Highmountain
 							coord = { 71.0, 50.0, LEGION_DALARAN },
+							groups = {
+								objective(3, {	-- 0/1 Kill Degar Bloodtotem
+									provider = { "n", 110685 },	-- Degar Bloodtotem
+									coord = { 59.0, 81.0, HIGHMOUNTAIN },
+								}),
+							},
 						}),
 						q(40385, {	-- The Spear in the Shadow
 							sourceQuests = { 39427 },	-- The Eagle Spirit's Blessing
@@ -382,6 +388,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42523 },	-- Making Contact
 						provider = { "n", 103023 },	-- Tactician Tinderfell
 						coord = { 42.9, 46.9, TRUESHOT_LODGE },
+						groups = {
+							objective(1, {	-- 0/1 Train a Squad of Archers
+								provider = { "n", 106398 },	-- Squad of Archers
+								coord = { 43.0, 38.0, TRUESHOT_LODGE },
+							}),
+						},
 					}),
 					q(42525, {	-- Troops in the Field
 						sourceQuests = { 42524 },	-- Recruiting The Troops
@@ -408,11 +420,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42385 },	-- Lending a Hand
 						provider = { "n", 107372 },	-- Hudson Crawford
 						coord = { 41.7, 60.0, VALSHARAH },
+						groups = {
+							objective(1, {	-- 0/8 Risen Hound slain
+								provider = { "n", 91847 },	-- Risen Hound
+								coord = { 41.4, 60.0, VALSHARAH },
+							}),
+						},
 					}),
 					q(42387, {	-- Assassin Entrapment
 						sourceQuests = { 42385 },	-- Lending a Hand
 						provider = { "n", 107372 },	-- Hudson Crawford
 						coord = { 41.7, 60.0, VALSHARAH },
+						qi = 137551,	-- Stealth Trap (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Captain Tevaris slain
+								provider = { "n", 109189 },	-- Captain Tevaris
+								coord = { 39.6, 61.6, VALSHARAH },
+							}),
+						},
 					}),
 					q(42388, {	-- Urgent Summons
 						sourceQuests = {
@@ -431,6 +456,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42389 },	-- Calling Hilaire Home
 						provider = { "n", 107316 },	-- Beastmaster Hilaire
 						coord = { 34.7, 41.6, STORMHEIM },
+						groups = {
+							objective(2, {	-- 0/1 Zoarg's Head
+								provider = { "i", 137572 },	-- Zoarg's Head
+								coord = { 37.4, 38.4, STORMHEIM },
+								cr = 107441,	-- Zoarg <Hakkar's Minion>
+							}),
+							objective(3, {	-- 0/1 Bring Zoarg's Head to Archmage Landon
+								provider = { "n", 107460 },	-- Archmage Landon <Kirin Tor>
+								coord = { 30.2, 40.6, STORMHEIM },
+							}),
+							objective(4, {	-- 0/1 Cora slain
+								provider = { "n", 107462 },	-- Cora <Hilaire's Pet>
+								coord = { 30.4, 41.2, STORMHEIM },
+							}),
+						},
 					}),
 					q(42411, {	-- Champion: Beastmaster Hilaire
 						sourceQuests = { 42391 },	-- Bite of the Beast
@@ -461,6 +501,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 107425 },	-- Rexxar
 						coord = { 36.7, 35.4, HIGHMOUNTAIN },
 						groups = {
+							objective(3, {	-- 0/1 Light the Campfire
+								provider = { "n", 110075 },	-- Campfire
+							}),
+							objective(5, {	-- 0/1 Wood
+								provider = { "i", 137609 },	-- Wood
+							}),
+							objective(6, {	-- 0/1 Raw Meat
+								provider = { "i", 137612 },	-- Raw Meat
+								coord = { 37.2, 38.4, HIGHMOUNTAIN },
+								cr = 107503,	-- Spinetusk Piglet
+							}),
 							i(137612),	-- Raw Meat
 							i(137609),	-- Wood
 							i(137613),	-- Hearty Steak
@@ -507,24 +558,53 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42395 },	-- Signaling Trouble
 						provider = { "n", 107973 },	-- Emmarel Shadewarden
 						coord = { 41.6, 74.8, TRUESHOT_LODGE },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Meliah Grayfeather
+								provider = { "n", 109227 },	-- Meliah Grayfeather
+								coord = { 53.0, 44.4, HIGHMOUNTAIN },
+							}),
+						},
 					}),
 					q(42928, {	-- Silkweave Bandages
 						sourceQuests = { 42436 },	-- Aiding Our Allies
 						provider = { "n", 109227 },	-- Meliah Grayfeather
 						coord = { 53.0, 44.5, HIGHMOUNTAIN },
 						repeatable = true,	-- Aiding Our Allies
+						groups = {
+							objective(1, {	-- 0/5 Silkweave Bandage
+								provider = { "i", 133940 },	-- Silkweave Bandage
+							}),
+						},
 					}),
 					q(42929, {	-- Highmountain Salmon
 						sourceQuests = { 42436 },	-- Aiding Our Allies
 						provider = { "n", 109227 },	-- Meliah Grayfeather
 						coord = { 53.0, 44.5, HIGHMOUNTAIN },
 						repeatable = true,	-- Aiding Our Allies
+						groups = {
+							objective(1, {	-- 0/5 Highmountain Salmon
+								provider = { "i", 124109 },	-- Highmountain Salmon
+								crs = {
+									95935,	-- Ormgul the Pestilent
+									97793,	-- Flamescale
+								},
+							}),
+						},
 					}),
 					q(42930, {	-- Big Gamy Ribs
 						sourceQuests = { 42436 },	-- Aiding Our Allies
 						provider = { "n", 109227 },	-- Meliah Grayfeather
 						coord = { 53.0, 44.5, HIGHMOUNTAIN },
 						repeatable = true,	-- Aiding Our Allies
+						groups = {
+							objective(1, {	-- 0/5 Big Gamy Ribs
+								providers = {
+									{ "i", 124119 },	-- Big Gamy Ribs
+									{ "o", 268734 },	-- Crystallized Fel
+								},
+								coord = { 31.6, 29.9, HIGHMOUNTAIN },
+							}),
+						},
 					}),
 					q(42403, {	-- Highmountain Hunters
 						sourceQuests = { 42394 },	-- Unseen Protection
@@ -565,7 +645,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 107981 },	-- Huntsman Blake
 						coord = { 80.1, 66.2, STORMHEIM },
 						groups = {
-							o(251191, {	-- Ancient Bones
+							objective(1, {	-- 0/8 Ancient Bones
+								providers = {
+									{ "i", 138299 },	-- Ancient Bones
+									{ "o", 251191 },	-- Ancient Bones
+								},
 								coords = {
 									{ 78.8, 65.9, STORMHEIM },
 									{ 79.6, 66.4, STORMHEIM },
@@ -575,7 +659,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 80.9, 65.6, STORMHEIM },
 									{ 81.2, 65.3, STORMHEIM },
 								},
-								groups = { i(138299) },	-- Ancient Bones (QI!)
 							}),
 						},
 					}),
@@ -616,11 +699,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42689 },	-- Knowing Our Enemy
 						provider = { "n", 105816 },	-- Kira Iresoul
 						coord = { 60.8, 30.7, AZSUNA },
+						groups = {
+							objective(1, {	-- 0/10 Leyworm Entrails
+								provider = { "i", 138206 },	-- Leyworm Entrails
+								coord = { 48.2, 22.0, AZSUNA },
+								cr = 106630,	-- Burrowing Leyworm
+							}),
+						},
 					}),
 					q(42406, {	-- To Tame the Beast
 						sourceQuests = { 42691 },	-- Leystone Lure
 						provider = { "n", 105816 },	-- Kira Iresoul
 						coord = { 60.8, 30.7, AZSUNA },
+						groups = {
+							objective(1, {	-- 0/1 Use the Leyworm Bait within the Felbeast Dens
+								provider = { "i", 138253 },	-- Leyworm Bait
+							}),
+							objective(2, {	-- 0/1 Felhound Fledgling
+								provider = { "i", 138763 },	-- Felhound Fledgling
+							}),
+						},
 					}),
 					q(42407, {	-- The Nature of the Beast
 						sourceQuests = { 42406 },	-- To Tame the Beast
@@ -637,18 +735,46 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42402 },	-- Requesting Reinforcements
 						provider = { "n", 107973 },	-- Emmarel Shadewarden
 						coord = { 43.4, 26.4, TRUESHOT_LODGE },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Archmage Khadgar
+								provider = { "n", 109721 },	-- Archmage Khadgar
+								coord = { 43.2, 25.2, TRUESHOT_LODGE },
+							}),
+							objective(2, {	-- 0/1 Speak to Vereesa Windrunner
+								provider = { "n", 108243 },	-- Vereesa Windrunner <Ranger-General of the Silver Covenant>
+								coord = { 51.0, 33.4, TRUESHOT_LODGE },
+							}),
+							objective(3, {	-- 0/1 Speak to Shandris Feathermoon
+								provider = { "n", 108245 },	-- Shandris Feathermoon <General of the Sentinel Army>
+								coord = { 46.6, 34.6, TRUESHOT_LODGE },
+							}),
+							objective(4, {	-- 0/1 Speak to Halduron Brightwing
+								provider = { "n", 108244 },	-- Halduron Brightwing <Ranger-General of the Farstriders>
+								coord = { 42.8, 5.8, TRUESHOT_LODGE },
+							}),
+						},
 					}),
 					q(42654, {	-- Darkheart Thicket: Nightmare Oak
 						sourceQuests = { 42405 },	-- Informing Our Allies
 						provider = { "n", 108456 },	-- Halduron Brightwing
 						coord = { 43.1, 6.1, TRUESHOT_LODGE },
+						groups = {
+							objective(1, {	-- 0/1 Nightmare Oak
+								provider = { "i", 138270 },	-- Nightmare Oak
+							}),
+							objective(2, {	-- 0/1 Shade of Xavius slain
+								provider = { "n", 99192 },	-- Shade of Xavius
+							}),
+						},
 					}),
 					q(42655, {	-- Ore Under the Sea
 						sourceQuests = { 42405 },	-- Informing Our Allies
 						provider = { "n", 108456 },	-- Halduron Brightwing
 						coord = { 43.1, 6.1, TRUESHOT_LODGE },
 						groups = {
-							i(138273),	-- Azure Ore (QI!)
+							objective(1, {	-- 0/12 Azure Ore
+								provider = { "i", 138273 },	-- Azure Ore
+							}),
 						},
 					}),
 					q(43182, {	-- The Missing Vessel
@@ -656,13 +782,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 107966 },	-- Archmage Khadgar
 						coord = { 42.9, 25.4, TRUESHOT_LODGE },
 						groups = {
-							i(139041),	-- Arcane Vessel Fragment (QI!)
+							objective(1, {	-- 0/4 Arcane Vessel Fragment
+								provider = { "i", 139041 },	-- Arcane Vessel Fragment
+							}),
 						},
 					}),
 					q(42408, {	-- Required Reagents
 						sourceQuests = { 42405 },	-- Informing Our Allies
 						provider = { "n", 108455 },	-- Shandris Feathermoon
 						coord = { 46.4, 34.8, TRUESHOT_LODGE },
+						groups = {
+							objective(1, {	-- 0/20 Arkhana
+								provider = { "i", 124440 },	-- Arkhana
+							}),
+						},
 					}),
 					q(91616, {	-- Required Reagents (Remix)
 						sourceQuests = { 42405 },	-- Informing Our Allies
@@ -682,6 +815,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 108456 },	-- Halduron Brightwing
 						coord = { 43.1, 6.1, TRUESHOT_LODGE },
+						groups = {
+							objective(1, {	-- 0/1 Find Blacksmith Kyriel in Dalaran
+								provider = { "n", 108401 },	-- Blacksmith Kyriel
+								coord = { 45.4, 27.8, LEGION_DALARAN },
+							}),
+							objective(2, {	-- 0/1 Crate of Azure Weaponry
+								provider = { "i", 138274 },	-- Crate of Azure Weaponry
+							}),
+						},
 					}),
 					q(42657, {	-- Meeting in Moonclaw Vale
 						sourceQuests = {
@@ -697,6 +839,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42657 },	-- Meeting in Moonclaw Vale
 						provider = { "n", 108492 },	-- Lyana Stardust
 						coord = { 60.1, 72.2, VALSHARAH },
+						groups = {
+							objective(1, {	-- 0/1 Protect Lyana Stardust
+								provider = { "n", 108492 },	-- Lyana Stardust
+								coord = { 60.0, 72.2, VALSHARAH },
+							}),
+						},
 					}),
 					q(42133, {	-- Same Day Delivery
 						sourceQuests = { 42658 },	-- Delicate Enchantments
@@ -713,6 +861,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 43.4, 26.4, TRUESHOT_LODGE },
 						maps = { 723 },	-- Violet Hold (Scenario Map)
 						groups = {
+							objective(1, {	-- 0/1 Speak to Archmage Khadgar
+								provider = { "n", 107966 },	-- Archmage Khadgar
+								coord = { 38.0, 47.0, SURAMAR },
+							}),
+							objective(3, {	-- 0/1 Defeat Hakkar the Houndmaster
+								provider = { "n", 108631 },	-- Hakkar the Houndmaster
+							}),
 							i(139707),	-- Hauberk of the Unseen Path
 							title(335),	-- Huntmaster <Name>
 						},
@@ -780,13 +935,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 117308 },	-- D'Bynn
 						coord = { 52.2, 48.9, SURAMAR },
 						timeline = { ADDED_7_2_0 },
-						groups = { i(143788) },	-- Manaroot (QI!)
+						groups = {
+							objective(2, {	-- 0/8 Manaroot
+								provider = { "i", 143788 },	-- Manaroot
+							}),
+							objective(3, {	-- 0/1 D'Bynns wounds soothed
+								provider = { "n", 117245 },	-- D'Bynn
+								coord = { 52.2, 48.8, SURAMAR },
+							}),
+						},
 					}),
 					q(45553, {	-- The Nighthuntress Beckons
 						sourceQuests = { 45552 },	-- Soothing Wounds
 						provider = { "n", 117308 },	-- D'Bynn
 						coord = { 52.2, 48.9, SURAMAR },
 						timeline = { ADDED_7_2_0 },
+						groups = {
+							objective(1, {	-- 0/1 Ride D'Bynn
+								provider = { "n", 117272 },	-- D'Bynn
+								coord = { 52.2, 48.8, SURAMAR },
+							}),
+						},
 					}),
 					q(45554, {	-- Taking Control
 						sourceQuests = { 45553 },	-- The Nighthuntress Beckons
@@ -794,7 +963,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 57.5, 44.8, SURAMAR },
 						timeline = { ADDED_7_2_0 },
 						groups = {
-							i(143830),	-- Relyn's Control Orb (QI!)
+							objective(1, {	-- 0/1 Relyn's Control Orb
+								provider = { "i", 143830 },	-- Relyn's Control Orb
+								coord = { 60.8, 49.8, SURAMAR },
+								cr = 117355,	-- Torturer Relyn
+							}),
+							objective(2, {	-- 0/1 Nighthuntress Syrenne freed
+								provider = { "o", 267065 },	-- Nightborne Cage
+								coord = { 57.5, 44.7, SURAMAR },
+							}),
 						},
 					}),
 					q(45555, {	-- Felbound Beasts
@@ -802,6 +979,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 117246 },	-- Nighthuntress Syrenne
 						coord = { 57.5, 44.8, SURAMAR },
 						timeline = { ADDED_7_2_0 },
+						groups = {
+							objective(1, {	-- 0/8 Felbound beasts freed
+								providers = {
+									{ "n", 117397 },	-- Heartwood Doe
+									{ "n", 117398 },	-- Crimson Silkwing
+								},
+								coords = {
+									{ 59.0, 45.2, SURAMAR },
+									{ 61.4, 43.2, SURAMAR },
+								},
+							}),
+							objective(2, {	-- 0/6 Nightborne and Felborne Trappers killed
+								providers = {
+									{ "n", 100778 },	-- Nightborne Trapper
+									{ "n", 117412 },	-- Felborne Trapper
+								},
+								coords = {
+									{ 60.0, 46.0, SURAMAR },
+									{ 61.2, 43.0, SURAMAR },
+								},
+							}),
+						},
 					}),
 					q(45556, {	-- Ready to Strike
 						sourceQuests = { 45555 },	-- Felbound Beasts
@@ -820,6 +1019,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 119097 },	-- Nighthuntress Syrenne
 						coord = { 50.9, 30.7, BROKEN_SHORE },
 						timeline = { ADDED_7_2_0 },
+						groups = {
+							objective(1, {	-- 0/1 Nighthuntress Lexera slain
+								provider = { "n", 117362 },	-- Nighthuntress Lexera
+								coord = { 41.8, 34.2, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(46235, {	-- Secured Surroundings
 						sourceQuests = {
@@ -866,10 +1071,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 110424 },	-- Image of Mimiron
 						coord = { 44.4, 45.0, TRUESHOT_LODGE },
 						groups = {
-							i(139386),	-- Essence of Pure Spirit (QI!)
-							i(139384),	-- Pristine Harpy Feather (QI!)
-							i(139385),	-- Reflective Scale (QI!)
-							i(139349),	-- Stormy Gland (QI!)
+							objective(1, {	-- 0/1 Stormy Gland
+								provider = { "i", 139349 },	-- Stormy Gland
+								crs = {
+									99223,	-- Adult Squallhunter <Brood of Nithogg>
+									107258,	-- Juvenile Squallhunter <Brood of Nithogg>
+									107469,	-- Rampaging Squallhunter <Brood of Nithogg>
+								},
+							}),
+							objective(2, {	-- 0/1 Essence of Pure Spirit
+								provider = { "i", 139386 },	-- Essence of Pure Spirit
+								coord = { 27.6, 33.8, HIGHMOUNTAIN },
+								cr = 102231,	-- Seabound Mystic
+							}),
+							objective(3, {	-- 0/1 Pristine Harpy Feather
+								provider = { "i", 139384 },	-- Pristine Harpy Feather
+								crs = {
+									99223,	-- Adult Squallhunter <Brood of Nithogg>
+									107258,	-- Juvenile Squallhunter <Brood of Nithogg>
+									107469,	-- Rampaging Squallhunter <Brood of Nithogg>
+								},
+							}),
+							objective(4, {	-- 0/1 Reflective Scale
+								provider = { "i", 139385 },	-- Reflective Scale
+								coord = { 27.6, 33.8, HIGHMOUNTAIN },
+								cr = 102231,	-- Seabound Mystic
+							}),
+							objective(6, {	-- 0/1 Stare in awe at Mimiron
+								provider = { "n", 110424 },	-- Image of Mimiron
+								coord = { 44.2, 45.4, TRUESHOT_LODGE },
+							}),
 							--
 							i(138393),	-- Essence Swapper
 						},
@@ -896,6 +1127,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 103023 },	-- Tactician Tinderfell
 						coord = { 42.9, 46.9, TRUESHOT_LODGE },
 						timeline = { ADDED_7_2_0 },
+						groups = {
+							objective(1, {	-- 0/1 Talk to Survivalist Bahn
+								provider = { "n", 108050 },	-- Survivalist Bahn <Class Hall Upgrades>
+								coord = { 58.4, 50.6, TRUESHOT_LODGE },
+							}),
+						},
 					}),
 				}),
 				n(createHeader({	-- Hati's Aftermath
@@ -945,13 +1182,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuest = 54915,	-- Telemetry Online
 								provider = { "n", 149736 },	-- Image of Mimiron
 								coord = { 37.5, 46.5, THE_STORM_PEAKS },
-								groups = { i(166895) },	-- Thunderspark (QI!)
+								groups = {
+									objective(1, {	-- 0/1 Speak to Grif Wildheart at the Temple of Storms
+										provider = { "n", 149870 },	-- Grif Wildheart
+										coord = { 33.6, 58.6, THE_STORM_PEAKS },
+									}),
+									objective(2, {	-- 0/1 Hati's Essence absorbed
+										provider = { "n", 149831 },	-- Essence of Hati
+										coord = { 33.4, 58.6, THE_STORM_PEAKS },
+									}),
+									objective(3, {	-- 0/1 Rendezvous with Thorim
+										provider = { "i", 166895 },	-- Thunderspark
+									}),
+								},
 							}),
 							q(54917, {	-- Paid in Blood
 								sourceQuest = 54916,	-- The Huntsman's Creed
 								provider = { "n", 149870 },	-- Grif Wildheart
 								coord = { 33.6, 58.6, THE_STORM_PEAKS },
-								groups = { i(167061) },	-- Thunderspark (QI!)
+								qi = 167061,	-- Thunderspark (PQI!)
+								groups = {
+									objective(1, {	-- 0/1 Speak to Grif Wildheart in Silithus
+										provider = { "n", 149896 },	-- Grif Wildheart
+										coord = { 38.6, 72.2, SILITHUS },
+									}),
+									objective(2, {	-- 0/1 Hati's Essence absorbed
+										provider = { "n", 149903 },	-- Essence of Hati
+										coord = { 39.0, 71.4, SILITHUS },
+									}),
+									objective(3, {	-- 0/1 Rendezvous with Mimiron
+										provider = { "n", 150391 },	-- Image of Mimiron
+										coord = { 39.2, 71.6, SILITHUS },
+									}),
+								},
 							}),
 							q(54918, {	-- Spark of Imagination
 								sourceQuest = 54917,	-- Paid in Blood
@@ -973,6 +1236,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuest = 54920,	-- Homeward Bound
 								provider = { "n", 29445 },	-- Thorim
 								coord = { 33.4, 58.0, THE_STORM_PEAKS },
+								groups = {
+									objective(1, {	-- 0/1 Thunderspark placed
+										provider = { "o", 322731 },	-- Thunderspark
+										coord = { 33.4, 58.2, THE_STORM_PEAKS },
+									}),
+								},
 							}),
 						},
 					}),

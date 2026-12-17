@@ -16,7 +16,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(44684, {	-- Corruption Runs Deep
 					qg = 114631,	-- Archmage Karlain
 					coord = { 46.9, 75.3, DEADWIND_PASS },
-					groups = { i(141878) },	-- Arcane-Infused Vial (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Corrupted Essence of Soil
+							provider = { "i", 141878 },	-- Arcane-Infused Vial
+						}),
+						objective(2, {	-- 0/1 Corrupted Essence of Water
+							provider = { "n", 114645 },	-- Water Sample
+						}),
+					},
 				}),
 				q(44764, {	-- Demon in Disguise
 					sourceQuest = 44686,	-- Thought Collection
@@ -28,13 +35,46 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					qg = 114310,	-- Archmage Khadgar
 					coord = { 47.0, 75.2, DEADWIND_PASS },
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/4 Legion Portals disabled
+							provider = { "n", 115415 },	-- Legion Portal
+						}),
+						objective(2, {	-- 0/20 Legion Forces slain
+							providers = {
+								{ "n", 114256 },	-- Feltongue Corruptor
+								{ "n", 114314 },	-- Eredar Portal-Keeper
+								{ "n", 115006 },	-- Deranged Collector
+								{ "n", 115164 },	-- Raging Berserker
+								{ "n", 114313 },	-- Demon
+								{ "n", 115004 },	-- Abhorrent Drudge
+								{ "n", 115009 },	-- Felfire Imp
+							},
+						}),
+					},
 				}),
 				q(44734, {	-- Fragments of the Past
 					sourceQuest = 44733,	-- The Power of Corruption
 					qg = 114310,	-- Archmage Khadgar
 					coord = { 47.0, 75.2, DEADWIND_PASS },
 					lvl = 110,
-					groups = { i(142460) },	-- Violet Seal of the Archmage
+					groups = {
+						objective(1, {	-- 0/1 Guest Chambers Soul Fragment
+							provider = { "n", 115013 },	-- Soul Fragment
+						}),
+						objective(2, {	-- 0/1 Banquet Hall Soul Fragment
+							provider = { "n", 115103 },	-- Soul Fragment
+						}),
+						objective(3, {	-- 0/1 Servant Quarters Soul Fragment
+							provider = { "n", 115101 },	-- Soul Fragment
+						}),
+						objective(4, {	-- 0/1 Opera Hall Soul Fragment
+							provider = { "n", 115105 },	-- Soul Fragment
+						}),
+						objective(5, {	-- 0/1 Menagerie Soul Fragment
+							provider = { "n", 115113 },	-- Soul Fragment
+						}),
+						i(142460),	-- Violet Seal of the Archmage
+					},
 				}),
 				q(44683, {	-- Holding the Lines
 					qg = 114310,	-- Archmage Khadgar
@@ -45,7 +85,12 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					description = "You must complete the full quest chain before the quest item will drop from the boss.",
 					sourceQuest = 45295,	-- Return to Karazhan: Clearing Out the Cobwebs
 					qs = 143556,	-- Charred Bone Fragments (QS!)
-					groups = { i(142469) },	-- Violet Seal of the Grand Magus
+					groups = {
+						objective(1, {	-- 0/1 Violet Seal of the Archmage
+							provider = { "i", 142468 },	-- Violet Seal of the Archmage
+						}),
+						i(142469),	-- Violet Seal of the Grand Magus
+					},
 				}),
 				q(44685, {	-- Reclaiming the Ramparts
 					sourceQuests = {
@@ -56,13 +101,29 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					qg = 114310,	-- Archmage Khadgar
 					coord = { 47.0, 75.2, DEADWIND_PASS },
 					lvl = 110,
-					qi = 142213,	-- Empowered Arcane Ward (QI!)
+					qi = 142213,	-- Empowered Arcane Ward (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Northern Ward planted
+							provider = { "n", 114778 },	-- Northern Ward
+						}),
+						objective(2, {	-- 0/1 Southern Ward planted
+							provider = { "n", 114780 },	-- Southern Ward
+						}),
+						objective(3, {	-- 0/1 Eastern Ward planted
+							provider = { "n", 114779 },	-- Eastern Ward
+						}),
+					},
 				}),
 				q(44556, {	-- Return to Karazhan
 					qg = 90417,	-- Archmage Khadgar
 					coord = { 28.8, 48.6, LEGION_DALARAN },
 					timeline = { REMOVED_7_3_0 },
 					lvl = 110,
+					groups = {
+						objective(2, {	-- 0/1 Take the Portal to Karazhan
+							provider = { "n", 115871 },	-- Portal Taken
+						}),
+					},
 				}),
 				q(45291, {	-- Return to Karazhan: Book Wyrms
 					sourceQuests = {
@@ -72,19 +133,55 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					qg = 18255,	-- Mage Darius
 					coord = { 47.3, 75.0, DEADWIND_PASS },
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/10 Mana Devourers slain
+							providers = {
+								{ "n", 114252 },	-- Mana Devourer
+								{ "n", 115831 },	-- Mana Devourer
+							},
+						}),
+						objective(2, {	-- 0/1 Check upstairs for escaping books
+							provider = { "n", 116876 },	-- Upstairs
+						}),
+						objective(3, {	-- 0/5 Flying Tomes shelved
+							provider = { "n", 116551 },	-- Flying Tome
+						}),
+					},
 				}),
 				q(45295, {	-- Return to Karazhan: Clearing Out the Cobwebs
 					sourceQuest = 45294,	-- Return to Karazhan: High Stress Hiatus
 					qg = 18255,	-- Mage Darius
 					coord = { 47.3, 75.0, DEADWIND_PASS },
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/40 Spiders slain
+							providers = {
+								{ "n", 115019 },	-- Coldmist Widow
+								{ "n", 115020 },	-- Arcanid
+							},
+						}),
+					},
 				}),
 				q(45294, {	-- Return to Karazhan: High Stress Hiatus
 					sourceQuest = 45293,	-- Return to Karazhan: New Shoes
 					qg = 18255,	-- Mage Darius
 					coord = { 47.3, 75.0, DEADWIND_PASS },
 					lvl = 110,
-					groups = { i(142468) },	-- Violet Seal of the Archmage
+					groups = {
+						objective(1, {	-- 0/1 Bouquet of Roses
+							provider = { "i", 143551 },	-- Bouquet of Roses
+						}),
+						objective(2, {	-- 0/1 Positive Review
+							provider = { "i", 143552 },	-- Positive Review
+						}),
+						objective(3, {	-- 0/1 Little Red's Cape
+							provider = { "i", 143555 },	-- Little Red's Cape
+						}),
+						objective(4, {	-- 0/1 Violet Seal of the Archmage
+							provider = { "i", 142461 },	-- Violet Seal of the Archmage
+						}),
+						i(142468),	-- Violet Seal of the Archmage
+					},
 				}),
 				q(44735, {	-- Return to Karazhan: In the Eye of the Beholder
 					sourceQuest = 44733,	-- The Power of Corruption
@@ -94,30 +191,76 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				}),
 				q(44803, {	-- Return to Karazhan: Master of the House
 					qs = 142246,	-- Broken Pocket Watch (QS!)
-					qis = {
-						142248,	-- Exquisitely Stinky Cheese (QI!)
-						142249,	-- Falanaar Fine Vintage (QI!)
-						142275,	-- Master's Bell (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Exquisitely Stinky Cheese
+							provider = { "i", 142248 },	-- Exquisitely Stinky Cheese
+						}),
+						objective(2, {	-- 0/1 Falanaar Fine Vintage
+							provider = { "i", 142249 },	-- Falanaar Fine Vintage
+						}),
+						objective(3, {	-- 0/1 Spiced Rib Roast
+							provider = { "i", 133564 },	-- Spiced Rib Roast
+						}),
+						objective(4, {	-- 0/1 Master's Bell
+							provider = { "i", 142275 },	-- Master's Bell
+							cr = 114350,	-- Shade of Medivh
+						}),
+						objective(6, {	-- 0/1 Broken Pocket Watch
+							provider = { "i", 142246 },	-- Broken Pocket Watch
+							cr = 114312,	-- Moroes <Tower Steward>
+						}),
 					},
 				}),
 				q(45293, {	-- Return to Karazhan: New Shoes
 					sourceQuest = 45292,	-- Return to Karazhan: Rebooting the Cleaner
 					qg = 18255,	-- Mage Darius
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Box of 'New' Horseshoes
+							provider = { "i", 143550 },	-- Box of 'New' Horseshoes
+						}),
+						objective(2, {	-- 0/1 Box of 'New' Horseshoes delivered
+							provider = { "n", 116578 },	-- Horseshoes
+						}),
+					},
 				}),
 				q(45292, {	-- Return to Karazhan: Rebooting the Cleaner
 					sourceQuest = 45291,	-- Return to Karazhan: Book Wyrms
 					qg = 18255,	-- Mage Darius
 					coord = { 47.3, 75.0, DEADWIND_PASS },
 					lvl = 110,
-					groups = { i(142461) },	-- Violet Seal of the Archmage
+					groups = {
+						objective(1, {	-- 0/1 Curator disabled
+							provider = { "n", 114247 },	-- The Curator
+						}),
+						objective(2, {	-- 0/1 Empty Box of Motivator Crystals
+							provider = { "i", 143549 },	-- Empty Box of Motivator Crystals
+						}),
+						objective(3, {	-- 0/1 Violet Seal of the Archmage
+							provider = { "i", 142460 },	-- Violet Seal of the Archmage
+						}),
+						i(142461),	-- Violet Seal of the Archmage
+					},
 				}),
 				q(44733, {	-- The Power of Corruption
 					sourceQuest = 44764,	-- Demon in Disguise
 					qg = 114310,	-- Archmage Khadgar
 					coord = { 46.9, 75.2, DEADWIND_PASS },
 					lvl = 110,
-					qi = 142208,	-- Essence of Wyrmtongue (QI!)
+					qi = 142208,	-- Essence of Wyrmtongue (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Chamber Access obtained
+							provider = { "n", 115319 },	-- Access Granted
+						}),
+						objective(2, {	-- 0/1 Thar'zul slain
+							provider = { "n", 115172 },	-- Thar'zul
+							coord = { 40.8, 64.8, DEADWIND_PASS },
+						}),
+						objective(3, {	-- 0/1 Elux'ara Darkscorn slain
+							provider = { "n", 115179 },	-- Elux'ara Darkscorn
+							coord = { 41.6, 63.2, DEADWIND_PASS },
+						}),
+					},
 				}),
 				q(44686, {	-- Thought Collection
 					sourceQuests = {

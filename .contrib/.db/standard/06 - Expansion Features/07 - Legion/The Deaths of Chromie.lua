@@ -72,21 +72,41 @@ root(ROOTS.ExpansionFeatures,
 						provider = { "n", 122513 },	-- Lord Itharius
 						coord = { 59.6, 54.6, 897 },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Thalas Vylethorn slain
+								provider = { "n", 122875 },	-- Thalas Vylethorn
+							}),
+						},
 					}),
 					q(47809, {	-- Darkness in the Ley
 						provider = { "n", 122514 },	-- Kalecgos
 						coord = { 59.5, 54.3, 897 },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Void Gargantuan slain
+								provider = { "n", 122553 },	-- Void Gargantuan
+							}),
+						},
 					}),
 					q(47808, {	-- The Dead Walk
 						provider = { "n", 122511 },	-- Alexstrasza the Life-Binder
 						coord = { 59.8, 54.7, 897 },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Talar Icechill slain
+								provider = { "n", 122874 },	-- Talar Icechill
+							}),
+						},
 					}),
 					q(47807, {	-- Worried About My Friends
 						provider = { "n", 122510 },	-- Chromie
 						coord = { 60.0, 54.5, 897 },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Zorathides slain
+								provider = { "n", 122871 },	-- Zorathides
+							}),
+						},
 					}),
 				}),
 				n(REWARDS, {
@@ -225,31 +245,63 @@ root(ROOTS.ExpansionFeatures,
 							provider = { "n", 123781 },	-- Emery Neill
 							coord = { 56.3, 68.3, 902 },
 							repeatable = true,
+							groups = {
+								objective(1, {	-- 0/1 Salted Venison Jerky
+									provider = { "i", 151281 },	-- Salted Venison Jerky
+								}),
+								objective(2, {	-- 0/1 Grimm's Special Pipe Blend
+									provider = { "i", 151280 },	-- Grimm's Special Pipe Blend
+								}),
+								objective(3, {	-- 0/1 Marigold Bouquet
+									provider = { "i", 151287 },	-- Marigold Bouquet
+								}),
+							},
 						}),
 						q(47745, {	-- Yeah, Definitely for the Kids
 							sourceQuest = 47744,	-- Smoke, Meat, and Pretty Flowers
 							provider = { "n", 123781 },	-- Emery Neill
 							coord = { 56.3, 68.3, 902 },
 							repeatable = true,
+							qi = 151287,	-- Marigold Bouquet (PQI!)
 						}),
 						q(47746, {	-- Holing Up
 							sourceQuest = 47745,	-- Yeah, Definitely for the Kids
 							provider = { "n", 123790 },	-- Orphan Matron Meliana
 							coord = { 49.3, 71.7, 902 },
 							repeatable = true,
+							groups = {
+								objective(1, {	-- 0/1 Refurbished Military Rifle
+									provider = { "i", 151282 },	-- Refurbished Military Rifle
+								}),
+								objective(2, {	-- 0/1 Basic Cloth Bandages
+									provider = { "i", 151283 },	-- Basic Cloth Bandages
+								}),
+								objective(3, {	-- 0/1 Salted Venison Jerky
+									provider = { "i", 151281 },	-- Salted Venison Jerky
+								}),
+							},
 						}),
 						q(47750, {	-- For Emery
 							sourceQuest = 47746,	-- Holing Up
 							provider = { "n", 123790 },	-- Orphan Matron Meliana
 							coord = { 49.3, 71.7, 902 },
 							repeatable = true,
+							qi = 151281,	-- Salted Venison Jerky (PQI!)
 						}),
 						q(47747, {	-- Fight Plague with Fire
 							sourceQuest = 47750,	-- For Emery
 							provider = { "n", 123781 },	-- Emery Neill
 							coord = { 56.3, 68.3, 902 },
 							repeatable = true,
-							groups = { i(151347) },	-- Town Hall Door Key
+							groups = {
+								objective(1, {	-- 0/1 Flinty Firestarter
+									provider = { "i", 151284 },	-- Flinty Firestarter
+								}),
+								objective(2, {	-- 0/1 Heavy Straw Rope
+									provider = { "i", 151286 },	-- Heavy Straw Rope
+								}),
+								i(151347),	-- Town Hall Door Key
+							},
 						}),
 					}),
 					n(VENDORS, {

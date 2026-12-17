@@ -34,7 +34,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							q(44083, {	-- The Grimoire of the First Necrolyte
 								description = "Only available from Rare Elite (DANGER) World Quests.",
 								qs = 140764,	-- Grimoire of the First Necrolyte (QS!)
-								groups = { i(140762) },	-- Skull of the Executed (QI!)
+								groups = {
+									objective(1, {	-- 0/13 Skull of the Executed
+										provider = { "i", 140762 },	-- Skull of the Executed
+									}),
+								},
 							}),
 							n(112862, {	-- Sataiel
 								sourceQuest = 44083,	-- The Grimoire of the First Necrolyte
@@ -169,6 +173,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuest = 40588,	-- Following the Curse
 								provider = { "n", 100729 },	-- Revil Kost
 								coord = { 52.3, 34.5, DEADWIND_PASS },
+								groups = {
+									objective(1, {	-- 0/1 Ariden's Camp investigated
+										provider = { "o", 245789 },	-- Battered Journal
+										coord = { 52.3, 34.0, DEADWIND_PASS },
+									}),
+								},
 							}),
 							q(40606, {	-- To Point the Way
 								icon = 953644,
@@ -176,9 +186,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								provider = { "o", 245793 },	-- Battered Journal
 								coord = { 52.3, 33.9, DEADWIND_PASS },
 								groups = {
-									o(245794, {	-- Compass
+									objective(1, {	-- 0/1 Ariden's Compass
+										providers = {
+											{ "i", 132377 },	-- Ariden's Compass
+											{ "o", 245794 },	-- Compass
+										},
 										coord = { 52.2, 34.1, DEADWIND_PASS },
-										groups = { i(132377) },	-- Ariden's Compass (QI!)
 									}),
 								},
 							}),
@@ -250,23 +263,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 37.7, 31.8, DREADSCAR_RIFT },
 								},
 								groups = {
-									o(249748, {	-- Aged Snowplum Brandy
-										coord = { 48.6, 38.5, LEGION_DALARAN },
-										groups = { i(136987) },	-- Aged Snowplum Brandy (QI!)
-									}),
-									o_repeated({	-- Can of Overheated Oil
-										coord = { 38.6, 24.9, LEGION_DALARAN },
-										groups = {
-											i(136985),	-- Can of Overheated Oil (QI!)
-											o(249744),	-- Can of Overheated Oil
-											o(245661),	-- Can of Overheated Oil
+									objective(1, {	-- 0/1 Grave Dust
+										providers = {
+											{ "i", 136983 },	-- Grave Dust
+											{ "o", 249742 },	-- Freshly Dug Grave
 										},
-									}),
-									o(249742, {	-- Freshly Dug Grave
 										coord = { 34.7, 38.1, LEGION_DALARAN },
-										groups = { i(136983) },	-- Grave Dust (QI!)
 									}),
-									i(136986),	-- Stag Blood Sample (QI!)
+									objective(2, {	-- 0/1 Can of Overheated Oil
+										providers = {
+											{ "i", 136985 },	-- Can of Overheated Oil
+											{ "o", 249744 },	-- Can of Overheated Oil
+											{ "o", 245661 },	-- Can of Overheated Oil
+										},
+										coord = { 38.6, 24.9, LEGION_DALARAN },
+									}),
+									objective(3, {	-- 0/1 Aged Snowplum Brandy
+										providers = {
+											{ "i", 136987 },	-- Aged Snowplum Brandy
+											{ "o", 249748 },	-- Aged Snowplum Brandy
+										},
+										coord = { 48.6, 38.5, LEGION_DALARAN },
+									}),
+									objective(4, {	-- 0/1 Stag Blood Sample
+										provider = { "i", 136986 },	-- Stag Blood Sample
+									}),
 								},
 							}),
 							q(42168, {	-- Looking into the Darkness
@@ -308,8 +329,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 56.4, 64.6, LEGION_THE_UNDERBELLY },
 									{ 37.7, 31.8, DREADSCAR_RIFT },
 								},
+								qi = 173526,	-- Caer Darrow Scroll (PQI!)
 								groups = {
-									i(139035),	-- Book of Medivh (QI!)
+									objective(4, {	-- 0/1 Book of Medivh
+										provider = { "i", 139035 },	-- Book of Medivh
+										coord = { 70.0, 74.2, WESTERN_PLAGUELANDS },
+										cr = 109608,	-- Jergosh the Invoker
+									}),
 									i(173526, {	-- Caer Darrow Scroll (QI!)
 										timeline = { ADDED_9_0_1 }
 									}),
@@ -443,7 +469,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41759 },	-- An Unlikely Ally
 							provider = { "n", 105816 },	-- Kira Iresoul
 							coord = { 60.8, 30.6, AZSUNA },
-							groups = { i(127710) },	-- Bloodstone (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Bloodstone
+									providers = {
+										{ "i", 127710 },	-- Bloodstone
+										{ "o", 239775 },	-- Coral Trident Rack
+									},
+									coord = { 62.7, 43.6, AZSUNA },
+									cr = 104878,	-- Narashi Spitescale
+								}),
+							},
 						}),
 						q(39389, {	-- It Hungers for Blood
 							sourceQuests = { 39179 },	-- Bloodstone Bandit
@@ -454,7 +489,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 39389 },	-- It Hungers for Blood
 							provider = { "n", 105816 },	-- Kira Iresoul
 							coord = { 60.8, 30.6, AZSUNA },
-							groups = { i(136386) },	-- Bloodstone (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Bloodstone tested
+									provider = { "i", 136386 },	-- Bloodstone
+								}),
+							},
 						}),
 						q(40218, {	-- Debt Repaid
 							sourceQuests = { 39142 },	-- Testing a Theory
@@ -467,6 +506,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 55.2, 37.0, DREADSCAR_RIFT },
 							maps = { 748 },	-- Niskara (Scenario Map)
 							groups = {
+								objective(1, {	-- 0/1 Speak to Kira Iresoul
+									provider = { "n", 104732 },	-- Kira Iresoul
+									coord = { 56.0, 35.4, DREADSCAR_RIFT },
+								}),
+								objective(3, {	-- 0/1 Rescue Jubeka
+									provider = { "o", 249461 },	-- Jailer's Cage
+								}),
+								objective(4, {	-- 0/1 Rescue Zinnin
+									provider = { "o", 249459 },	-- Jailer's Cage
+								}),
 								artifact(813),	-- Skull of the Man'ari
 								artifact(813),	-- Spine of Thal'kiel
 								artifact(322),	-- Ulthalesh, the Deadwind Harvester
@@ -494,7 +543,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 105018 },	-- Ritssyn Flamescowl
 							coord = { 55.2, 37.0, DREADSCAR_RIFT },
 							maps = { 751, 752, 753, 754, 755, 756 },	-- Black Rock Hold
-							groups = { i(138988) },	-- Unclaimed Soul (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Unclaimed Soul
+									provider = { "i", 138988 },	-- Unclaimed Soul
+								}),
+							},
 						}),
 						q(42100, {	-- Empowering the Soul
 							sourceQuests = {
@@ -503,7 +556,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 105018 },	-- Ritssyn Flamescowl
 							coord = { 55.2, 37.0, DREADSCAR_RIFT },
-							groups = { i(136834) },	-- Empowered Soul Shard (QI!)
+							groups = {
+								objective(1, {	-- 0/50 Empowered Soul Shard
+									provider = { "i", 136834 },	-- Empowered Soul Shard
+								}),
+							},
 						}),
 						q(41798, {	-- Recruiting More Troops
 							sourceQuests = {
@@ -520,6 +577,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 105018 },	-- Ritssyn Flamescowl
 							coord = { 55.3, 37.1, DREADSCAR_RIFT },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Shinfel
+									provider = { "n", 104820 },	-- Shinfel Blightsworn <Council of the Black Harvest>
+									coord = { 54.4, 35.6, DREADSCAR_RIFT },
+								}),
+							},
 						}),
 						q(41769, {	-- Mad Ernie the Alchemist
 							sourceQuests = { 41768 },	-- Soul Beacon
@@ -536,7 +599,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 104824 },	-- Ernest Carlisle
 							coord = { 39.1, 62.6, VALSHARAH },
 							groups = {
-								o_repeated({	-- Spotted Gloomcap
+								objective(1, {	-- 0/50 Shimmering Pollen
+									provider = { "i", 128759 },	-- Shimmering Pollen
+									coord = { 66.4, 39.4, VALSHARAH },
+									cr = 97338,	-- Terrorvine Lasher
+								}),
+								objective(2, {	-- 0/8 Spotted Gloomcap
+									providers = {
+										{ "i", 128758 },	-- Spotted Gloomcap
+										{ "o", 248782 },	-- Spotted Gloomcap
+										{ "o", 248781 },	-- Spotted Gloomcap
+									},
 									coords = {
 										{ 60.4, 70.7, VALSHARAH },
 										{ 60.6, 71.1, VALSHARAH },
@@ -556,14 +629,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 										{ 64.8, 72.3, VALSHARAH },
 										{ 64.9, 73.1, VALSHARAH },
 									},
-									groups = {
-										i(128758),	-- Spotted Gloomcap (QI!)
-										o(248782),	-- Spotted Gloomcap
-										o(248781),	-- Spotted Gloomcap
-									},
 								}),
-								i(128330),	-- Rotwood Root (QI!)
-								i(128759),	-- Shimmering Pollen (QI!)
+								objective(3, {	-- 0/1 Rotwood Root
+									provider = { "i", 128330 },	-- Rotwood Root
+									coord = { 65.0, 44.4, VALSHARAH },
+									cr = 92383,	-- Rotwood Creeper
+								}),
 							},
 						}),
 						q(41784, {	-- Borrowed Time
@@ -571,7 +642,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 104824 },	-- Ernest Carlisle
 							coord = { 39.1, 62.6, VALSHARAH },
 							groups = {
-								i(136357),	-- Shimmering Elixir of Suspension (QI!)
+								objective(1, {	-- 0/1 Give the Elixir of Suspension to Shinfel
+									provider = { "i", 136357 },	-- Shimmering Elixir of Suspension
+								}),
 								i(139770),	-- Wristbands of the Black Harvest
 							},
 						}),
@@ -604,7 +677,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 104732 },	-- Kira Iresoul
 							coord = { 54.1, 34.9, DREADSCAR_RIFT },
 							maps = { 710, 711, 712 },	-- Vault of the Wardens
-							groups = { i(138989) },	-- Felsworn Heart (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Felsworn Heart
+									provider = { "i", 138989 },	-- Felsworn Heart
+								}),
+							},
 						}),
 						q(42103, {	-- Let it Feed
 							sourceQuests = {
@@ -637,13 +714,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41785 },	-- Finding Fizzlebang
 							provider = { "n", 104855 },	-- Lulubelle Fizzlebang
 							coord = { 39.3, 42.2, STORMHEIM },
-							groups = { i(136363) },	-- Galius' Confession (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Galius' Confession
+									provider = { "n", 104865 },	-- Galius Miremoore
+									coord = { 36.4, 38.4, STORMHEIM },
+								}),
+								objective(2, {	-- 0/1 Galius' Confession
+									provider = { "i", 136363 },	-- Galius' Confession
+								}),
+							},
 						}),
 						q(41787, {	-- Someone Else's Mess
 							sourceQuests = { 41785 },	-- Finding Fizzlebang
 							provider = { "n", 104855 },	-- Lulubelle Fizzlebang
 							coord = { 39.3, 42.2, STORMHEIM },
-							groups = { i(141865) },	-- Orb of Banishment (QI!)
+							groups = {
+								objective(1, {	-- 0/8 Demons Banished
+									provider = { "i", 141865 },	-- Orb of Banishment
+								}),
+							},
 						}),
 						q(41793, {	-- Lulubelle on Loan
 							sourceQuests = {
@@ -724,6 +813,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 115863 },	-- Jubeka Shadowbreaker
 							coord = { 30.4, 44.6, AZSUNA },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/10 Devoted Occultist slain
+									providers = {
+										{ "n", 115866 },	-- Devoted Occultist <Cult of the Green Flame>
+										{ "n", 115874 },	-- Devoted Occultist <Cult of the Green Flame>
+										{ "n", 115875 },	-- Devoted Occultist <Cult of the Green Flame>
+										{ "n", 115876 },	-- Devoted Occultist <Cult of the Green Flame>
+									},
+									coords = {
+										{ 31.8, 54.0, AZSUNA },
+										{ 31.8, 54.4, AZSUNA },
+										{ 31.0, 54.2, AZSUNA },
+										{ 30.0, 56.4, AZSUNA },
+									},
+								}),
+								objective(2, {	-- 0/1 Corrine the Devout slain
+									providers = {
+										{ "n", 115883 },	-- Corrine the Devout <Cult of the Green Flame>
+										{ "n", 118872 },	-- Corrine the Deceiver <Cult of the Green Flame>
+									},
+									coord = { 30.2, 53.0, AZSUNA },
+								}),
+							},
 						}),
 						q(45025, {	-- Stealing the Source of Power
 							sourceQuests = { 45021 },	-- Answers Unknown
@@ -731,7 +843,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 30.4, 44.6, AZSUNA },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(266291, {	-- Fel Crystal
+								objective(1, {	-- 0/5 Fel Crystal
+									providers = {
+										{ "i", 142393 },	-- Fel Crystal
+										{ "o", 266291 },	-- Fel Crystal
+									},
 									coords = {
 										{ 30.7, 52.6, AZSUNA },
 										{ 31.1, 54.3, AZSUNA },
@@ -741,7 +857,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 										{ 39.6, 54.1, AZSUNA },
 										{ 40.0, 57.7, AZSUNA },
 									},
-									groups = { i(142393) },	-- Fel Crystal (QI!)
 								}),
 							},
 						}),
@@ -753,9 +868,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 115863 },	-- Jubeka Shadowbreaker
 							coord = { 30.4, 44.6, AZSUNA },
 							timeline = { ADDED_7_2_0 },
+							qi = 144256,	-- Fel Crystals (PQI!)
 							groups = {
-								i(144255),	-- Depleted Fel Crystals (QI!)
-								i(144256),	-- Fel Crystals (QI!)
+								objective(1, {	-- 0/1 Depleted Fel Crystals
+									provider = { "i", 144255 },	-- Depleted Fel Crystals
+								}),
 							},
 						}),
 						q(45794, {	-- Informing the Council
@@ -775,6 +892,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 115863 },	-- Jubeka Shadowbreaker
 							coord = { 81.1, 49.6, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/5 Fel Crystals placed
+									provider = { "o", 266307 },	-- Depleted Fel Crystal
+									coord = { 78.5, 40.4, BROKEN_SHORE },
+								}),
+								objective(2, {	-- 0/1 Dark Summoner Rezara slain
+									provider = { "n", 117561 },	-- Dark Summoner Rezara
+									coord = { 78.4, 39.6, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(46020, {	-- Crystal Containment
 							sourceQuests = { 45028 },	-- The Fate of Kanrethad
@@ -815,14 +942,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 119166 },	-- Mor'zul Bloodbringer
 							coord = { 35.3, 38.5, DREADSCAR_RIFT },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(144443) },	-- Overcharged Fel Core (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Overcharged Fel Core
+									provider = { "i", 144443 },	-- Overcharged Fel Core
+								}),
+							},
 						}),
 						q(46240, {	-- Give Me Fuel, Give Me Fire
 							sourceQuest = 46237,	-- Bloodbringer's Missive
 							provider = { "n", 119166 },	-- Mor'zul Bloodbringer
 							coord = { 35.3, 38.5, DREADSCAR_RIFT },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(144444) },	-- Owlbeast Blood (QI!)
+							groups = {
+								objective(1, {	-- 0/50 Owlbeast Blood
+									provider = { "i", 144444 },	-- Owlbeast Blood
+									crs = {
+										108259,	-- Moonlost Owlbeast
+										108675,	-- Mooncrazed Owlbeast
+									},
+								}),
+							},
 						}),
 						q(46238, {	-- If You Build It
 							sourceQuest = 46237,	-- Bloodbringer's Missive
@@ -859,7 +998,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 46241 },	-- The Minions of Hel'nurath
 							timeline = { ADDED_7_2_0 },
 							maps = { BROKEN_SHORE },
-							groups = { i(144445) },	-- Xorothian Calling Stone (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Xorothian Calling Stone
+									provider = { "i", 144445 },	-- Xorothian Calling Stone
+									coord = { 43.6, 46.8, BROKEN_SHORE },
+									cr = 119173,	-- Zuriwa the Hexxer
+								}),
+							},
 						}),
 						q(46243, {	-- The Wrathsteed of Xoroth
 							sourceQuests = { 46242 },	-- The Dreadlord's Calling
@@ -891,6 +1036,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 106199 },	-- Gakin the Darkbinder
 							coord = { 67.0, 46.6, DREADSCAR_RIFT },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Talk to Archivist Melinda
+									provider = { "n", 108018 },	-- Archivist Melinda <Class Hall Upgrades>
+									coord = { 55.6, 40.6, DREADSCAR_RIFT },
+								}),
+							},
 						}),
 					}),
 					n(SPECIAL, {

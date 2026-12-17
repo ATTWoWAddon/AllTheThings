@@ -318,6 +318,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 93775 },	-- Eitrigg
 							maps = { LEGION_DALARAN },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Speak with High Overlord Saurfang
+									provider = { "n", 93773 },	-- High Overlord Saurfang
+									coord = { 74.8, 46.4, LEGION_DALARAN },
+								}),
+							},
 						}),
 						q(42815, {	-- Return to the Broken Shore (A)
 							sourceQuest = 42814,	-- An Important Mission
@@ -511,6 +517,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 42607,	-- Captain Stahlstrom
 							provider = { "n", 100635 },	-- Skyseer Ghrent
 							coord = { 59.7, 13.4, SKYHOLD },
+							groups = {
+								objective(1, {	-- 0/1 Recruit Valarjar Aspirants
+									provider = { "n", 106413 },	-- Valarjar Aspirants
+									coord = { 62.2, 15.8, SKYHOLD },
+								}),
+							},
 						}),
 						q(42610, {	-- Troops in the Field
 							sourceQuest = 42609,	-- Recruiting the Troops
@@ -538,16 +550,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 106720 },	-- Svergan Stormcloak
 							coord = { 63.8, 47.2, STORMHEIM },
 							groups = {
-								i(137182),	-- Crown of the Forgotten King (QI!)
-								i(137184),	-- Drakerider's Medallion (QI!)
-								i(137183),	-- Stormcloak Signet (QI!)
+								objective(1, {	-- 0/1 Crown of the Forgotten King
+									provider = { "i", 137182 },	-- Crown of the Forgotten King
+									coord = { 69.4, 51.6, STORMHEIM },
+									cr = 107403,	-- Nelvek the Ashen
+								}),
+								objective(2, {	-- 0/1 Stormcloak Signet
+									provider = { "i", 137183 },	-- Stormcloak Signet
+									coord = { 73.4, 46.2, STORMHEIM },
+									cr = 107400,	-- Ragvar the Plunderer
+								}),
+								objective(3, {	-- 0/1 Drakerider's Medallion
+									provider = { "i", 137184 },	-- Drakerider's Medallion
+									coord = { 63.8, 51.2, STORMHEIM },
+									cr = 107401,	-- Areg Bloodrune
+								}),
 							},
 						}),
 						q(42650, {	-- Break the Bonds
 							sourceQuest = 42194,	-- Stolen Honor
 							provider = { "n", 106720 },	-- Svergan Stormcloak
 							coord = { 63.8, 47.2, STORMHEIM },
-							groups = { i(138204) },	-- Svergan's Belongings (PQI!)
+							groups = {
+								objective(1, {	-- 0/1 Ritual of Unbinding
+									provider = { "i", 138204 },	-- Svergan's Belongings
+								}),
+							},
 						}),
 						q(42651, {	-- Svergan's Promise
 							sourceQuest = 42650,	-- Break the Bonds
@@ -575,14 +603,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 42110,	-- To the Summit!
 							provider = { "n", 106271 },	-- Jarum Skymane
 							coord = { 53.8, 87.8, HIGHMOUNTAIN },
+							groups = {
+								objective(1, {	-- 0/1 Dorgrub the Cruel slain
+									provider = { "n", 106752 },	-- Dorgrub the Cruel
+									coord = { 57.0, 86.6, HIGHMOUNTAIN },
+								}),
+								objective(2, {	-- 0/1 Ugrul Skullcleaver slain
+									provider = { "n", 106753 },	-- Ugrul Skullcleaver
+									coord = { 56.4, 91.6, HIGHMOUNTAIN },
+								}),
+								objective(3, {	-- 0/8 Frostcrag Drogbar slain
+									providers = {
+										{ "n", 106109 },	-- Frostcrag Crusher
+										{ "n", 106111 },	-- Frostcrag Stonecaller
+										{ "n", 108231 },	-- Frostcrag Drogbar
+									},
+									coords = {
+										{ 56.8, 86.6, HIGHMOUNTAIN },
+										{ 56.6, 91.6, HIGHMOUNTAIN },
+									},
+								}),
+							},
 						}),
 						q(42204, {	-- Jorhuttam
 							sourceQuest = 42202,	-- Revenge, Served Cold
 							provider = { "n", 106271 },	-- Jarum Skymane
 							coord = { 53.8, 87.8, HIGHMOUNTAIN },
+							qi = 139501,	-- Frostcrag Drums (PQI!)
 							groups = {
-								i(139501),	-- Frostcrag Drums (PQI!)
-								i(138205),	-- The Gjallarhorn (QI!)
+								objective(1, {	-- 0/1 The Gjallarhorn
+									provider = { "i", 138205 },	-- The Gjallarhorn
+									coord = { 57.2, 93.6, HIGHMOUNTAIN },
+									cr = 106197,	-- Jorhuttam
+								}),
 								follower(711),	-- Hymdall
 								artifact(793),	-- Strom'kar, the Warbreaker
 								artifact(656),	-- Warswords of the Valarjar [Main Hand]
@@ -612,7 +665,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 43586,	-- Maw of Souls: Message to Helya
 							qs = 139619,	-- Ymiron's Broken Blade (QS!)
 							maps = { 706, 707, 708 },	-- Maw of Souls
-							groups = { follower(712) },	-- King Ymiron
+							groups = {
+								objective(1, {	-- 0/1 Speak to Odyn
+									provider = { "n", 96469 },	-- Odyn
+									coord = { 58.4, 83.0, SKYHOLD },
+								}),
+								follower(712),	-- King Ymiron
+							},
 						}),
 						q(43090, {	-- Ulduar's Oath
 							sourceQuests = {
@@ -623,7 +682,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 96469 },	-- Odyn
 							coord = { 58.3, 84.6, SKYHOLD },
 							maps = { 744, 746 },	-- Ulduar (Scenario Map)
-							groups = { i(139688) },	-- Battlelord's Bracers
+							groups = {
+								objective(2, {	-- 0/1 Speak to Aerylia to go to Ulduar
+									provider = { "n", 96679 },	-- Aerylia <Stormflight Master>
+									coord = { 58.4, 25.2, SKYHOLD },
+								}),
+								i(139688),	-- Battlelord's Bracers
+							},
 						}),
 						q(42616, {	-- Champion: Dvalen Ironrune
 							sourceQuest = 43090,	-- Ulduar's Oath
@@ -647,7 +712,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 43090,	-- Ulduar's Oath
 							provider = { "n", 96469 },	-- Odyn
 							coord = { 58.3, 84.6, SKYHOLD },
-							groups = { i(138817) },	-- Demonic Runestone (QI!)
+							groups = {
+								objective(1, {	-- 0/30 Demonic Runestone
+									provider = { "i", 138817 },	-- Demonic Runestone
+								}),
+							},
 						}),
 						q(43506, {	-- Black Rook Hold: Greater Power
 							sourceQuests = {
@@ -657,7 +726,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 96469 },	-- Odyn
 							coord = { 58.3, 84.6, SKYHOLD },
 							maps = { 751, 752, 753, 754, 755, 756 },	-- Black Rook Hold
-							groups = { i(139453) },	-- Greater Demonic Runestone (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Greater Demonic Runestone
+									provider = { "i", 139453 },	-- Greater Demonic Runestone
+								}),
+							},
 						}),
 						q(43577, {	-- Capturing the Gateway
 							sourceQuest = 43506,	-- Black Rook Hold: Greater Power
@@ -732,9 +805,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 34.3, 28.5, HELHEIM },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(267952, {	-- Stolen Crate
-									i(142285),	-- Stolen Warrior's Blade (QI!)
-									i(142312),	-- Stolen Warrior's Shield (QI!)
+								objective(1, {	-- 0/10 Stolen Warrior's Blade
+									providers = {
+										{ "i", 142285 },	-- Stolen Warrior's Blade
+										{ "o", 267952 },	-- Stolen Crate
+									},
+								}),
+								objective(2, {	-- 0/10 Stolen Warrior's Shield
+									providers = {
+										{ "i", 142312 },	-- Stolen Warrior's Shield
+										{ "o", 267952 },	-- Stolen Crate
+									},
 								}),
 							},
 						}),
@@ -749,7 +830,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 116193 },	-- Aerylia
 							coord = { 34.3, 28.5, HELHEIM },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(144071) },	-- Helya's Horn (PQI!)
+							groups = {
+								objective(1, {	-- 0/100% Helya's Horn Powered
+									providers = {
+										{ "n", 115753 },	-- Helarjar Guardian
+										{ "n", 91948 },	-- Geir <The Eternal Nemesis>
+										{ "n", 91527 },	-- Dread Falke
+										{ "n", 93377 },	-- Kvaldir Mistcaller
+										{ "n", 89759 },	-- Kvaldir Cursewalker
+										{ "n", 97445 },	-- Deepbrine Horror
+										{ "n", 97433 },	-- Unworthy Combatant
+										{ "n", 97443 },	-- Unworthy Combatant
+										{ "n", 93005 },	-- Rotting Jailer
+										{ "n", 91537 },	-- Bleakwater Helsquid
+										{ "n", 97630 },	-- Soulthirster
+										{ "n", 91657 },	-- Bloodbeard
+									},
+								}),
+								i(144071),	-- Helya's Horn (PQI!)
+							},
 						}),
 						q(45128, {	-- A Glorious Reunion
 							sourceQuests = {
@@ -779,6 +878,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 69.8, 34.7, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Lord Darius Crowley Found
+									provider = { "n", 117409 },	-- Lord Darius Crowley
+									coord = { 71.4, 28.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45632, {	-- Missing in Action: Eitrigg
 							sourceQuest = 44889,	-- Resource Management
@@ -786,6 +891,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 69.8, 34.7, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Eitrigg Found
+									provider = { "n", 117408 },	-- Eitrigg
+									coord = { 73.6, 31.2, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45649, {	-- Mission: Search and Rescue (A)
 							sourceQuest = 45648,	-- Missing in Action: Lord Darius Crowley
@@ -793,6 +904,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 73.7, 31.2, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/8 Captured warrior squads rescued
+									provider = { "n", 117411 },	-- Captured Warrior
+									coord = { 74.4, 26.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45647, {	-- Mission: Search and Rescue (H)
 							sourceQuest = 45632,	-- Missing in Action: Eitrigg
@@ -800,6 +917,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 73.7, 31.2, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/8 Captured Warrior squads rescued
+									provider = { "n", 117411 },	-- Captured Warrior
+									coord = { 74.4, 26.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45650, {	-- Operation Felrage (A)
 							sourceQuest = 45648,	-- Missing in Action: Lord Darius Crowley
@@ -807,6 +930,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 73.7, 31.2, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Felbeard slain
+									provider = { "n", 117404 },	-- Felbeard
+									coord = { 83.2, 26.8, BROKEN_SHORE },
+								}),
+								objective(2, {	-- 0/1 Warlord Kaz'jatar slain
+									provider = { "n", 120143 },	-- Warlord Kaz'jatar
+									coord = { 83.0, 27.2, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45633, {	-- Operation Felrage (H)
 							sourceQuest = 45632,	-- Missing in Action: Eitrigg
@@ -814,6 +947,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 73.7, 31.2, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Felbeard slain
+									provider = { "n", 117404 },	-- Felbeard
+									coord = { 83.2, 26.8, BROKEN_SHORE },
+								}),
+								objective(2, {	-- 0/1 Warlord Kaz'jatar slain
+									provider = { "n", 120143 },	-- Warlord Kaz'jatar
+									coord = { 83.0, 27.2, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(46267, {	-- Return of the Battlelord
 							sourceQuests = {
@@ -883,6 +1026,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 100635 },	-- Skyseer Ghrent
 							coord = { 59.7, 13.4, SKYHOLD },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Talk to Einar the Runecaster
+									provider = { "n", 107994 },	-- Einar the Runecaster <Class Hall Upgrades>
+									coord = { 46.4, 29.4, SKYHOLD },
+								}),
+							},
 						}),
 						i(144436, {	-- Lost Legend of Odyn
 							description = "This item can drop off of any Vrykul in the Broken Isles as a Warrior (any spec).",

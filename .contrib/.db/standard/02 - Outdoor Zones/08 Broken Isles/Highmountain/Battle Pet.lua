@@ -87,6 +87,9 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 						sourceQuest = 44958,	-- The Unfriendly Faction
 						provider = { "n", 115784 },	-- Snowfeather Hatchling
 						groups = {
+							objective(1, {	-- 0/1 Tiny Pack
+								provider = { "i", 142501 },	-- Tiny Pack
+							}),
 							i(142497),	-- Tiny Pack (TOY!)
 						},
 					}),
@@ -94,6 +97,10 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 						sourceQuest = 44968,	-- Snowfeather Team Rumble
 						provider = { "n", 115784 },	-- Snowfeather Hatchling
 						groups = {
+							objective(2, {	-- 0/1 Injured Snowfeather Matriarch healed
+								provider = { "n", 116131 },	-- Injured Snowfeather Matriarch
+								coord = { 32.4, 28.2, HIGHMOUNTAIN },
+							}),
 							i(137578),	-- Snowfeather Hunter (MOUNT!)
 						},
 					}),

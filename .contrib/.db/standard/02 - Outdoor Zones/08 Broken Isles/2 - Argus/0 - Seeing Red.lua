@@ -17,7 +17,9 @@ maproot(BROKEN_ISLES, ARGUS, {
 						{ 71.8, 44.6, ORGRIMMAR },
 					},
 					groups = {
-						i(208206),	-- Teleportation Crystal (QI!)
+						objective(1, {	-- 0/1 Use the Teleportation Crystal
+							provider = { "i", 208206 },	-- Teleportation Crystal
+						}),
 					},
 				}),
 				q(77409, {	-- Uncertainty
@@ -35,13 +37,41 @@ maproot(BROKEN_ISLES, ARGUS, {
 					provider = { "n", 208831 },	-- Arzal'kal
 					coord = { 53.7, 68.2, KROKUUN },
 					groups = {
-						i(208203),	-- Brilliant Star (QI!)
+						objective(2, {	-- 0/1 Speaker Nalridun slain
+							provider = { "n", 208862 },	-- Speaker Nalridun
+							coord = { 72.8, 33.8, KROKUUN },
+						}),
+						objective(3, {	-- 0/1 Brilliant Star
+							provider = { "i", 208203 },	-- Brilliant Star
+						}),
 					},
 				}),
 				q(77789, {	-- Severing Ties
 					sourceQuests = { 77410 },	-- Opening Wounds
 					provider = { "n", 208858 },	-- Arzal'kal
 					coord = { 63.5, 42.6, KROKUUN },
+					groups = {
+						objective(1, {	-- 0/1 First blood
+							providers = {
+								{ "n", 208855 },	-- Man'ari Acolyte
+								{ "n", 208856 },	-- Man'ari Sycophant
+							},
+							coords = {
+								{ 65.2, 38.0, KROKUUN },
+								{ 70.2, 35.0, KROKUUN },
+							},
+						}),
+						objective(2, {	-- 0/10 Man'ari cultists slain
+							providers = {
+								{ "n", 208855 },	-- Man'ari Acolyte
+								{ "n", 208856 },	-- Man'ari Sycophant
+							},
+							coords = {
+								{ 65.2, 38.0, KROKUUN },
+								{ 70.2, 35.0, KROKUUN },
+							},
+						}),
+					},
 				}),
 				q(77412, {	-- Proof and Promise
 					sourceQuests = {
@@ -51,6 +81,9 @@ maproot(BROKEN_ISLES, ARGUS, {
 					provider = { "n", 208836 },	-- Arzal'kal
 					coord = { 73.0, 32.3, KROKUUN },
 					groups = {
+						objective(1, {	-- 0/1 Brilliant Star
+							provider = { "i", 208203 },	-- Brilliant Star
+						}),
 						ach(18854),	-- Seeing Red
 						i(208658),	-- Mirror of Humility (TOY!)
 					},

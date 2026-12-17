@@ -39,6 +39,15 @@ root(ROOTS.ExpansionFeatures,
 						provider = { "n", 117774 },	-- Prince Farondis
 						coord = { 55.1, 67.4, AZSUNA },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Prince Farondis
+								provider = { "n", 117774 },	-- Prince Farondis
+								coord = { 55.0, 67.4, AZSUNA },
+							}),
+							objective(2, {	-- 0/3 Conduit damaged
+								provider = { "n", 118069 },	-- Conduit Damaged
+							}),
+						},
 					}),
 					q(45838, {	-- Assault on Azsuna
 						repeatable = true,
@@ -57,6 +66,10 @@ root(ROOTS.ExpansionFeatures,
 					q(45839, {	-- Assault on Stormheim
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Meet with Vethir
+								provider = { "n", 116868 },	-- Vethir
+								coord = { 90.0, 11.0, STORMHEIM },
+							}),
 							-- Blizzard links this HQT as the criteria for 'Defender of the Broken Isles' (11544)
 							hqt(47195, {name = "First Completion"}),
 						}
@@ -73,12 +86,27 @@ root(ROOTS.ExpansionFeatures,
 						provider = { "n", 119002 },	-- Prince Farondis
 						coord = { 58.4, 21.4, AZSUNA },
 						repeatable = true,
+						groups = {
+							objective(2, {	-- 0/1 Xeritas slain
+								provider = { "n", 118975 },	-- Xeritas
+							}),
+						},
 					}),
 					q(46182, {	-- Battle for Highmountain
 						sourceQuests = { 45572 },	-- Holding Our Ground
 						provider = { "n", 119676 },	-- Lasan Skyhorn
 						coord = { 50.2, 64.4, HIGHMOUNTAIN },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Lasan Skyhorn to begin the final assault
+								provider = { "n", 119676 },	-- Lasan Skyhorn <Skyhorn Chieftain>
+								coord = { 50.2, 64.4, HIGHMOUNTAIN },
+							}),
+							objective(2, {	-- 0/1 Fel Commander Erixtol slain
+								provider = { "n", 119579 },	-- Fel Commander Erixtol
+								coord = { 44.8, 54.2, HIGHMOUNTAIN },
+							}),
+						},
 					}),
 					q(45856, {	-- Battle for Val'sharah
 						sourceQuests = { 44789 },	-- Holding the Ramparts
@@ -91,6 +119,16 @@ root(ROOTS.ExpansionFeatures,
 						provider = { "n", 118778 },	-- Val'kyr of Odyn
 						coord = { 81.7, 7.1, STORMHEIM },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Speak with the Val'kyr of Odyn
+								provider = { "n", 118778 },	-- Val'kyr of Odyn
+								coord = { 81.6, 7.2, STORMHEIM },
+							}),
+							objective(3, {	-- 0/1 Lord Commander Alexius slain
+								provider = { "n", 118840 },	-- Lord Commander Alexius
+								coord = { 64.0, 60.2, STORMHEIM },
+							}),
+						},
 					}),
 					q(45572, {	-- Holding Our Ground
 						sourceQuests = { 45840 },	-- Assault on Highmountain
@@ -100,23 +138,124 @@ root(ROOTS.ExpansionFeatures,
 							{ 44.2, 57.2, HIGHMOUNTAIN },
 						},
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Demons slain
+								providers = {
+									{ "n", 117250 },	-- Infernal Crusher
+									{ "n", 117335 },	-- Felbound Magus
+									{ "n", 117421 },	-- Brutal Punisher
+									{ "n", 120100 },	-- Eredar Summoner
+									{ "n", 117337 },	-- Battlesworn Nether-Mage
+									{ "n", 120097 },	-- Twisted Nether-Mage
+									{ "n", 120101 },	-- Dark Ritualist
+									{ "n", 117333 },	-- Twisted Nether-Mage
+									{ "n", 117338 },	-- Felbound Chaos Mage
+									{ "n", 120098 },	-- Fel-touched Chaos Mage
+									{ "n", 120102 },	-- Infernal Crusher
+									{ "n", 117334 },	-- Eredar Summoner
+								},
+							}),
+							objective(3, {	-- 0/3 Energy Crystal destroyed
+								provider = { "n", 117533 },	-- Energy Crystal
+							}),
+							objective(4, {	-- 0/3 Thunder Totem Native rallied
+								providers = {
+									{ "n", 117251 },	-- Hellfire Infernal
+									{ "n", 117286 },	-- Felwing Terror
+									{ "n", 119640 },	-- Felwing Terror
+									{ "n", 117473 },	-- Incinerator Vythe
+								},
+								coords = {
+									{ 46.2, 60.4, HIGHMOUNTAIN },
+									{ 44.0, 57.4, HIGHMOUNTAIN },
+									{ 46.4, 59.4, HIGHMOUNTAIN },
+									{ 50.2, 65.4, HIGHMOUNTAIN },
+								},
+							}),
+						},
 					}),
 					q(44789, {	-- Holding the Ramparts
 						sourceQuests = { 45812 },	-- Assault on Val'sharah
 						provider = { "n", 118183 },	-- Commander Jarod Shadowsong
 						coord = { 39.0, 51.6, VALSHARAH },
 						repeatable = true,
+						groups = {
+							objective(2, {	-- 0/1 Ramparts reached
+								provider = { "n", 118067 },	-- Ramparts
+							}),
+							objective(3, {	-- 0/100% Legion Forces repelled
+								providers = {
+									{ "n", 115656 },	-- Filthy Drudge
+									{ "n", 115657 },	-- Doomsworn Overseer
+									{ "n", 115658 },	-- Doomsworn Inquisitor
+									{ "n", 117345 },	-- Hellfire Turret
+									{ "n", 90679 },	-- Hellfire Turret
+									{ "n", 117346 },	-- Hellfire Turret
+									{ "n", 117310 },	-- Map
+								},
+							}),
+							objective(4, {	-- 0/1 Reach the top of Black Rook Hold
+								provider = { "n", 117311 },	-- Top of Black Rook Hold
+							}),
+							objective(5, {	-- 0/1 General Zeonar defeated
+								provider = { "n", 115603 },	-- General Zeonar
+								coord = { 40.4, 45.8, VALSHARAH },
+							}),
+							objective(6, {	-- 0/3 Soul Harvester slain
+								provider = { "n", 115659 },	-- Soul Harvester
+							}),
+						},
 					}),
 					q(45795, {	-- Presence of Power
 						sourceQuests = { 45838 },	-- Assault on Azsuna
 						provider = { "n", 118942 },	-- Prince Farondis
 						coord = { 56.0, 60.8, AZSUNA },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/100% Legion Forces repelled
+								providers = {
+									{ "n", 117736 },	-- Felguard Invader
+									{ "n", 117743 },	-- Cursed Servant
+									{ "n", 117735 },	-- Felblade Sentry
+									{ "n", 117737 },	-- Felblade Devastator
+									{ "n", 119902 },	-- Cursed Servant
+									{ "n", 117649 },	-- Dreadsworn Annihilator
+									{ "n", 117647 },	-- Portal-Keeper V'thaal
+									{ "n", 117606 },	-- Legion Portal
+									{ "n", 117648 },	-- Zor'thaduun
+								},
+							}),
+						},
 					}),
 					q(45406, {	-- The Storm's Fury
 						sourceQuests = { 45839 },	-- Assault on Stormheim
 						provider = { "n", 116868 },	-- Vethir
 						repeatable = true,
+						groups = {
+							objective(2, {	-- 0/100% Burning Legion Invaders defeated
+								providers = {
+									{ "n", 116882 },	-- Felguard Invader
+									{ "n", 116850 },	-- Netherflare Infernal
+									{ "n", 116883 },	-- Malicious Fiend
+									{ "n", 116884 },	-- Imp Mother
+									{ "n", 116899 },	-- Al'Nathris
+									{ "n", 116901 },	-- Melrothar
+									{ "n", 116898 },	-- Kormathras
+									{ "n", 116909 },	-- Eredar Felbinder
+									{ "n", 116917 },	-- Eredar Felbinder
+									{ "n", 116892 },	-- Fel Cannon
+									{ "n", 116885 },	-- Dread Captain
+									{ "n", 116897 },	-- Wyrmtongue Cannoneer
+								},
+							}),
+							objective(3, {	-- 0/1 Lord Commander Alexius slain
+								provider = { "n", 118566 },	-- Lord Commander Alexius
+								coord = { 81.8, 7.2, STORMHEIM },
+							}),
+							objective(4, {	-- 0/1 Command Center slain
+								provider = { "n", 118953 },	-- Command Center
+							}),
+						},
 					}),
 				}),
 				n(SCENARIO_COMPLETION, {

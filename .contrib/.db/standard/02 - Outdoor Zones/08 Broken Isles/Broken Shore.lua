@@ -651,7 +651,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "o", 268478 },	-- Battered Trinket
 					coord = { 53.5, 80.5, BROKEN_SHORE },
 					races = ALLIANCE_ONLY,
-					groups = { i(146408) },	-- Battered Trinket (QI!)
+					qi = 146408,	-- Battered Trinket (PQI!)
 				}),
 				q(47097, {	-- A Walk to Remember
 					sourceQuests = { 47202 },	-- A Personal Message
@@ -882,9 +882,16 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "n", 119886 },	-- Excavator Karla
 					coord = { 39.6, 71.7, BROKEN_SHORE },
 					groups = {
-						o(268510, {	-- Dusty Treasure Chest
-							coords = { 49.8, 46.7, BROKEN_SHORE },
-							groups = { i(146956) },	-- Promising Treasure Key (QI!)
+						objective(1, {	-- 0/1 Promising Treasure Key
+							providers = {
+								{ "i", 146956 },	-- Promising Treasure Key
+								{ "o", 268510 },	-- Dusty Treasure Chest
+							},
+							coord = { 49.8, 46.7, BROKEN_SHORE },
+						}),
+						objective(2, {	-- 0/1 Treasure Master Iks'reeged slain
+							provider = { "n", 121305 },	-- Treasure Master Iks'reeged
+							coord = { 49.6, 46.4, BROKEN_SHORE },
 						}),
 						i(146664),	-- Finely-Jeweled Key
 					},
@@ -911,6 +918,11 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
+					groups = {
+						objective(1, {	-- 0/1 Depleted Nether Crystal
+							provider = { "i", 142384 },	-- Depleted Nether Crystal
+						}),
+					},
 				}),
 				q(47030, {	-- Legion Threat: Dalaran Infiltration
 					sourceQuests = { 44821 },	-- In Dire Need
@@ -926,6 +938,11 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
+					groups = {
+						objective(1, {	-- 0/1 Depleted Nether Crystal
+							provider = { "i", 142384 },	-- Depleted Nether Crystal
+						}),
+					},
 				}),
 				q(47031, {	-- Legion Threat: Highmountain
 					sourceQuests = { 44821 },	-- In Dire Need
@@ -939,6 +956,11 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
+					groups = {
+						objective(1, {	-- 0/1 Depleted Nether Crystal
+							provider = { "i", 142384 },	-- Depleted Nether Crystal
+						}),
+					},
 				}),
 				q(47033, {	-- Legion Threat: Suramar
 					sourceQuest = 44821,	-- In Dire Need
@@ -953,6 +975,11 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
+					groups = {
+						objective(1, {	-- 0/1 Depleted Nether Crystal
+							provider = { "i", 142384 },	-- Depleted Nether Crystal
+						}),
+					},
 				}),
 				q(47035, {	-- Legion Threat: The Missing Mage
 					sourceQuest = 44821,	-- In Dire Need
@@ -968,6 +995,11 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
+					groups = {
+						objective(1, {	-- 0/1 Depleted Nether Crystal
+							provider = { "i", 142384 },	-- Depleted Nether Crystal
+						}),
+					},
 				}),
 				q(47034, {	-- Legion Threat: The Necromancer
 					sourceQuest = 44821,	-- In Dire Need
@@ -982,6 +1014,11 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
+					groups = {
+						objective(1, {	-- 0/1 Depleted Nether Crystal
+							provider = { "i", 142384 },	-- Depleted Nether Crystal
+						}),
+					},
 				}),
 				q(47027, {	-- Legion Threat: Val'sharah
 					sourceQuest = 44821,	-- In Dire Need
@@ -996,6 +1033,11 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
+					groups = {
+						objective(1, {	-- 0/1 Depleted Nether Crystal
+							provider = { "i", 142384 },	-- Depleted Nether Crystal
+						}),
+					},
 				}),
 				q(47112, {	-- Lost Souls
 					sourceQuests = { 47097 },	-- A Walk to Remember
@@ -1007,7 +1049,15 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					sourceQuests = { 46251 },	-- Shard Times
 					provider = { "n", 117873 },	-- Illidan Stormrage
 					coord = { 44.6, 63.1, BROKEN_SHORE },
-					groups = { i(147582) },	-- Mark of the Sentinax (QI!)
+					groups = {
+						objective(1, {	-- 0/50 Mark of the Sentinax
+							providers = {
+								{ "i", 147582 },	-- Mark of the Sentinax
+								{ "o", 251216 },	-- Prison Cage
+							},
+							coord = { 41.9, 63.1, BROKEN_SHORE },
+						}),
+					},
 				}),
 				q(45193, {	-- One Step Behind
 					sourceQuests = { 45192 },	-- Runes of Rending
@@ -1038,6 +1088,17 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 						122799,	-- Archmage Khadgar
 					},
 					coord = { 44.6, 63.1, BROKEN_SHORE },
+					groups = {
+						objective(1, {	-- 0/1 Hammer of Khaz'goroth
+							provider = { "n", 120408 },	-- Hammer of Khaz'goroth
+						}),
+						objective(2, {	-- 0/1 Tidestone of Golganneth
+							provider = { "n", 120406 },	-- Tidestone of Golganneth
+						}),
+						objective(3, {	-- 0/1 Tears of Elune
+							provider = { "n", 120407 },	-- Tears of Elune
+						}),
+					},
 				}),
 				q(46769, {	-- Relieved of Their Valuables
 					sourceQuests = { 46252 },	-- Intolerable Infestation
@@ -1060,6 +1121,21 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "n", 116302 },	-- Archmage Khadgar
 					coord = { 44.6, 63.2, BROKEN_SHORE },
 					u = REMOVED_FROM_GAME,
+					qi = 147449,	-- Enchanted Elven Tome (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Recover knowledge from Felfire Pass
+							provider = { "n", 121158 },	-- Remnant of Lost Knowledge
+							coord = { 82.4, 45.2, BROKEN_SHORE },
+						}),
+						objective(2, {	-- 0/1 Recover knowledge above the Lost Temple
+							provider = { "n", 121164 },	-- Remnant of Lost Knowledge
+							coord = { 71.8, 40.8, BROKEN_SHORE },
+						}),
+						objective(3, {	-- 0/1 Recover knowledge from Moonlight Ascent
+							provider = { "n", 121165 },	-- Remnant of Lost Knowledge
+							coord = { 75.6, 36.2, BROKEN_SHORE },
+						}),
+					},
 				}),
 				q(46248, {	-- Self-Fulfilling Prophecy
 					sourceQuests = { 47139 },	-- Mark of the Sentinax
@@ -1077,9 +1153,16 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "n", 119886 },	-- Excavator Karla
 					coord = { 39.6, 71.7, BROKEN_SHORE },
 					groups = {
-						o(268512, {	-- Sunken Treasure Chest
+						objective(1, {	-- 0/1 Wonderfully-Adorned Cloth
+							providers = {
+								{ "i", 146958 },	-- Wonderfully-Adorned Cloth
+								{ "o", 268512 },	-- Sunken Treasure Chest
+							},
 							coord = { 54.7, 77.8, BROKEN_SHORE },
-							groups = { i(146958) },	-- Wonderfully-Adorned Cloth (QI!)
+						}),
+						objective(2, {	-- 0/1 Treasure Master Iks'reeged slain
+							provider = { "n", 121313 },	-- Treasure Master Iks'reeged
+							coord = { 54.6, 78.2, BROKEN_SHORE },
 						}),
 						i(146663),	-- Soggy Tapestry
 					},
@@ -1089,9 +1172,16 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "n", 119886 },	-- Excavator Karla
 					coord = { 39.6, 71.7, BROKEN_SHORE },
 					groups = {
-						o(268472, {	-- Spider-Covered Treasure Chest
-							coords = { 43.4, 31.2, BROKEN_SHORE },
-							groups = { i(146955) },	-- Potentially Precious Gem (QI!)
+						objective(1, {	-- 0/1 Potentially Precious Gem
+							providers = {
+								{ "i", 146955 },	-- Potentially Precious Gem
+								{ "o", 268472 },	-- Spider-Covered Treasure Chest
+							},
+							coord = { 43.4, 31.2, BROKEN_SHORE },
+						}),
+						objective(2, {	-- 0/1 Treasure Master Iks'reeged slain
+							provider = { "n", 121302 },	-- Treasure Master Iks'reeged
+							coord = { 43.2, 31.2, BROKEN_SHORE },
 						}),
 					},
 				}),
@@ -1116,7 +1206,17 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "n", 116302 },	-- Archmage Khadgar
 					coord = { 44.6, 63.2, BROKEN_SHORE },
 					groups = {
-						i(147430),	-- Mysterious Runebound Scroll (QI!)
+						objective(1, {	-- 0/1 Mysterious Runebound Scroll
+							providers = {
+								{ "i", 147430 },	-- Mysterious Runebound Scroll
+								{ "o", 240323 },	-- Libram of Fel Knowledge
+								{ "o", 265572 },	-- Prison Cage
+							},
+							coords = {
+								{ 60.0, 49.3, BROKEN_SHORE },
+								{ 45.3, 65.8, BROKEN_SHORE },
+							},
+						}),
 					},
 				}),
 				q(46773, {	-- The Command Center
@@ -1160,6 +1260,14 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "n", 119886 },	-- Excavator Karla
 					coord = { 39.6, 71.7, BROKEN_SHORE },
 					groups = {
+						objective(1, {	-- 0/1 Investigated Excavator Karla's Cave
+							provider = { "n", 119886 },	-- Excavator Karla
+							coord = { 39.6, 71.6, BROKEN_SHORE },
+						}),
+						objective(2, {	-- 0/1 Treasure Master Iks'reeged slain
+							provider = { "n", 120076 },	-- Treasure Master Iks'reeged
+							coord = { 45.0, 52.0, BROKEN_SHORE },
+						}),
 						i(143559),	-- Wyrmtongue's Cache Key
 					},
 				}),
@@ -1183,9 +1291,16 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					provider = { "n", 119886 },	-- Excavator Karla
 					coord = { 39.6, 71.7, BROKEN_SHORE },
 					groups = {
-						o(268511, {	-- Grandiose  Treasure Chest
+						objective(1, {	-- 0/1 Mysterious Potion
+							providers = {
+								{ "i", 146957 },	-- Mysterious Potion
+								{ "o", 268511 },	-- Grandiose  Treasure Chest
+							},
 							coord = { 67.7, 16.5, BROKEN_SHORE },
-							groups = { i(146957) },	-- Mysterious Potion (QI!)
+						}),
+						objective(2, {	-- 0/1 Treasure Master Iks'reeged slain
+							provider = { "n", 121312 },	-- Treasure Master Iks'reeged
+							coord = { 67.4, 16.0, BROKEN_SHORE },
 						}),
 					},
 				}),
@@ -1199,15 +1314,28 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					sourceQuests = { 46832 },	-- Aalgen Point
 					provider = { "n", 120118 },	-- Heidirk the Scalekeeper
 					coord = { 70.6, 47.5, BROKEN_SHORE },
+					groups = {
+						objective(2, {	-- 0/5 Abhorrent Felwing slain
+							provider = { "n", 120748 },	-- Abhorrent Felwing
+							coord = { 50.8, 20.6, BROKEN_SHORE },
+						}),
+						objective(3, {	-- 0/4 Crazed Felblade slain
+							provider = { "n", 120969 },	-- Crazed Felblade
+							coord = { 50.6, 20.8, BROKEN_SHORE },
+						}),
+					},
 				}),
 				q(46511, {	-- We're Treasure Hunters
 					sourceQuests = { 46510 },	-- Ship Graveyard
 					provider = { "n", 119886 },	-- Excavator Karla
 					coord = { 39.6, 71.7, BROKEN_SHORE },
 					groups = {
-						o(268513, {	-- Sandy Treasure Chest
+						objective(1, {	-- 0/1 Ancient Shard of Binding
+							providers = {
+								{ "i", 146653 },	-- Ancient Shard of Binding
+								{ "o", 268513 },	-- Sandy Treasure Chest
+							},
 							coord = { 75.9, 21.4, BROKEN_SHORE },
-							groups = { i(146653) },	-- Ancient Shard of Binding (QI!)
 						}),
 					},
 				}),
@@ -1217,6 +1345,24 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					coord = { 63.2, 33.3, BROKEN_SHORE },
 					races = HORDE_ONLY,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Lost Memory found
+							provider = { "n", 147956 },	-- Lost Memory
+							coord = { 64.0, 33.0, BROKEN_SHORE },
+						}),
+						objective(2, {	-- 0/1 Lost Memory found
+							provider = { "n", 147959 },	-- Lost Memory
+							coord = { 65.8, 31.6, BROKEN_SHORE },
+						}),
+						objective(3, {	-- 0/1 Lost Memory found
+							provider = { "n", 147960 },	-- Lost Memory
+							coord = { 64.6, 29.2, BROKEN_SHORE },
+						}),
+						objective(4, {	-- 0/1 Lost Memory found
+							provider = { "n", 147961 },	-- Lost Memory
+							coord = { 62.2, 30.6, BROKEN_SHORE },
+						}),
+					},
 				}),
 			},
 		}),
@@ -1664,15 +1810,35 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 		}, {
 			q(46209, {	-- A Flare In The Dark
 				classes = { HUNTER },
+				groups = {
+					objective(1, {	-- 0/5 Spotter locations flared
+						provider = { "n", 120027 },	-- Spotter Location
+					}),
+					objective(2, {	-- 0/6 Prowling Shadowstalker slain
+						provider = { "n", 119015 },	-- Prowling Shadowstalker
+						coord = { 44.8, 57.4, BROKEN_SHORE },
+					}),
+				},
 			}),
 			q(45473, {	-- A Giant Problem
-				o(267575, {	-- Sunken Cache
-					i(146947),	-- Sunken Cargo (QI!)
+				objective(1, {	-- 0/4 Sea Giant Pillager slain
+					provider = { "n", 118223 },	-- Sea Giant Pillager
+					coord = { 57.8, 72.6, BROKEN_SHORE },
+				}),
+				objective(2, {	-- 0/8 Sunken Cargo
+					providers = {
+						{ "i", 146947 },	-- Sunken Cargo
+						{ "o", 267575 },	-- Sunken Cache
+					},
 				}),
 			}),
 			q(46932),	-- A Tad More Corruption
 			q(45988, {	-- Ancient Bones
-				o(267642, {	-- Ancient Bones
+				objective(1, {	-- 0/10 Ancient Bones
+					providers = {
+						{ "i", 144238 },	-- Ancient Bones
+						{ "o", 267642 },	-- Ancient Bones
+					},
 					coords = {
 						{ 50.9, 12.5, BROKEN_SHORE },
 						{ 51.8, 12.3, BROKEN_SHORE },
@@ -1689,21 +1855,60 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 						{ 55.4, 15.7, BROKEN_SHORE },
 						{ 55.5, 16.4, BROKEN_SHORE },
 					},
-					groups = { i(144238) },	-- Ancient Bones (QI!)
 				}),
 			}),
 			q(46105, {	-- Arachnid Superiority
-				i(147206),	-- Potent Venom Sac (QI!)
+				objective(1, {	-- 0/8 Potent Venom Sac
+					provider = { "i", 147206 },	-- Potent Venom Sac
+					crs = {
+						118721,	-- Venomous Spitter
+						118722,	-- Noxious Weaver
+					},
+				}),
+				objective(2, {	-- 0/1 Syarrix slain
+					provider = { "n", 120236 },	-- Syarrix
+					coord = { 42.0, 34.4, BROKEN_SHORE },
+				}),
 			}),
 			q(46104),	-- Arachnid Toxicity
 			q(45694, {	-- Arachnicide
-				i(143856),	-- Bolt of Felsilk (QI!)
+				objective(1, {	-- 0/1 Sister Deathweaver slain
+					provider = { "n", 117350 },	-- Sister Deathweaver
+					coord = { 39.6, 35.2, BROKEN_SHORE },
+				}),
+				objective(2, {	-- 0/1 Sister Silkreaver slain
+					provider = { "n", 117351 },	-- Sister Silkreaver
+					coord = { 39.8, 34.0, BROKEN_SHORE },
+				}),
+				objective(3, {	-- 0/1 Sister Bloodweb slain
+					provider = { "n", 117352 },	-- Sister Bloodweb
+					coord = { 37.8, 22.4, BROKEN_SHORE },
+				}),
+				objective(4, {	-- 0/30 Bolt of Felsilk
+					provider = { "i", 143856 },	-- Bolt of Felsilk
+					crs = {
+						117509,	-- Skittering Demon
+						117516,	-- Arachni Beast
+					},
+				}),
 			}),
 			q(46750, {	-- Battery Backup
-				i(146892),	-- Battleship Power Core (QI!)
+				objective(1, {	-- 0/3 Battleship Power Core
+					provider = { "i", 146892 },	-- Battleship Power Core
+					coord = { 66.0, 15.4, BROKEN_SHORE },
+					cr = 118024,	-- Wyrmtongue Engineer
+				}),
 			}),
 			q(45559),	-- Behind Enemy Portals
 			q(45542, {	-- Behind Enemy Portals
+				objective(2, {	-- 0/1 Speak with Tehd for a disguise
+					provider = { "n", 119184 },	-- Tehd Shoemaker
+					coord = { 48.2, 56.8, BROKEN_SHORE },
+				}),
+				objective(3, {	-- 0/100% Stuff robbed
+					provider = { "o", 267953 },	-- Vital Supplies
+					coord = { 49.0, 56.2, BROKEN_SHORE },
+				}),
 				ach(11681),	-- Crate Expectations
 				-- NOTE: There are 3 versions of this world quest but only this one can be used for the achievement!
 			}),
@@ -1711,7 +1916,31 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(46073),	-- Break Their Garrison
 			q(46761, {	-- Brew Bandits
 				groups = {
-					i(146896),	-- Hozen Vaulting Staff (QI!)
+					objective(1, {	-- 0/1 Talk to Master Jiedari
+						provider = { "n", 121321 },	-- Master Jiedari
+						coord = { 55.4, 53.6, BROKEN_SHORE },
+					}),
+					objective(2, {	-- 0/40 Felskorn Enemies slain
+						providers = {
+							{ "n", 121334 },	-- Felskorn Initiate
+							{ "n", 121335 },	-- Felskorn Infuser
+							{ "n", 121336 },	-- Felfire Incinerator
+							{ "n", 121338 },	-- Felskorn Warbringer
+						},
+						coords = {
+							{ 57.8, 48.8, BROKEN_SHORE },
+							{ 55.2, 53.0, BROKEN_SHORE },
+							{ 55.6, 52.4, BROKEN_SHORE },
+							{ 56.2, 51.2, BROKEN_SHORE },
+						},
+					}),
+					objective(3, {	-- 0/5 Fel Brew Spreader slain
+						provider = { "n", 120353 },	-- Fel Brew Spreader
+						coord = { 57.6, 48.8, BROKEN_SHORE },
+					}),
+					objective(4, {	-- 0/1 Hozen Vaulting Staff
+						provider = { "i", 146896 },	-- Hozen Vaulting Staff
+					}),
 				},
 			}),
 			q(46068),	-- Brute Wrangling
@@ -1719,6 +1948,16 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(46814),	-- Call of the Frostwyrm
 			q(44846, {	-- Clearing the Path
 				classes = exclude(PALADIN, ALL_CLASSES),
+				groups = {
+					objective(1, {	-- 0/8 Dark Corruptor slain
+						provider = { "n", 117611 },	-- Dark Corruptor
+						coord = { 78.2, 39.4, BROKEN_SHORE },
+					}),
+					objective(2, {	-- 0/1 Urthracx the Desecrator slain
+						provider = { "n", 117593 },	-- Urthracx the Desecrator
+						coord = { 78.2, 39.6, BROKEN_SHORE },
+					}),
+				},
 			}),
 			q(45178),	-- Contagion Containment
 			q(45358),	-- Contagion Containment
@@ -1727,14 +1966,36 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(46821),	-- Creepy Crawlies
 			q(45969, {	-- Defense of the Ancient
 				classes = { DRUID },
+				groups = {
+					objective(1, {	-- 0/1 Xargraxach slain
+						provider = { "n", 118342 },	-- Xargraxach
+						coord = { 67.4, 29.4, BROKEN_SHORE },
+					}),
+					objective(2, {	-- 0/6 Wrathblade Honor Guard slain
+						provider = { "n", 118422 },	-- Wrathblade Honor Guard
+						coord = { 65.8, 30.6, BROKEN_SHORE },
+					}),
+				},
 			}),
 			q(45970),	-- Duty's End
 			q(46829, {	-- Elemental Abuse
 				groups = {
-					i(147283),	-- Air Power Core (QI!)
-					i(147284),	-- Earth Power Core (QI!)
-					i(147286),	-- Fire Power Core (QI!)
-					i(147285),	-- Water Power Core (QI!)
+					objective(1, {	-- 0/3 Fire Power Core
+						provider = { "i", 147286 },	-- Fire Power Core
+						crs = {
+							120636,	-- Twisted Elementalist
+							120639,	-- Twisted Felstriker
+						},
+					}),
+					objective(2, {	-- 0/3 Water Power Core
+						provider = { "i", 147285 },	-- Water Power Core
+					}),
+					objective(3, {	-- 0/3 Earth Power Core
+						provider = { "i", 147284 },	-- Earth Power Core
+					}),
+					objective(4, {	-- 0/3 Air Power Core
+						provider = { "i", 147283 },	-- Air Power Core
+					}),
 				},
 			}),
 			q(46288),	-- Everyone to the Front
@@ -1749,14 +2010,32 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(45934),	-- Fowl Play
 			q(46072),	-- Full Fel
 			q(46198, {	-- Gems of Destruction
-				i(144362),	-- Pulsating Gem (QI!)
+				objective(1, {	-- 0/5 Pulsating Gem
+					provider = { "i", 144362 },	-- Pulsating Gem
+					coord = { 44.0, 19.6, BROKEN_SHORE },
+					cr = 118943,	-- Felborne Abjurer
+				}),
+				objective(2, {	-- 0/5 Felborne Punisher slain
+					provider = { "n", 118322 },	-- Felborne Punisher
+					coord = { 44.6, 20.4, BROKEN_SHORE },
+				}),
 			}),
 			q(46212),	-- Get Them Up
 			q(40390, {	-- Hallowed Ground
 				classes = { PALADIN },
+				groups = {
+					objective(5, {	-- 0/1 Urthracx the Desecrator slain
+						provider = { "n", 117593 },	-- Urthracx the Desecrator
+						coord = { 78.2, 39.6, BROKEN_SHORE },
+					}),
+				},
 			}),
 			q(45985, {	-- Hellish Scavengers
-				o(267655, {	-- Ravaged Supplies
+				objective(1, {	-- 0/6 Ravaged Supplies
+					providers = {
+						{ "i", 144240 },	-- Ravaged Supplies
+						{ "o", 267655 },	-- Ravaged Supplies
+					},
 					coords = {
 						{ 52.4, 55.4, BROKEN_SHORE },
 						{ 53.9, 58.6, BROKEN_SHORE },
@@ -1766,7 +2045,10 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 						{ 56.7, 55.4, BROKEN_SHORE },
 						{ 56.7, 56.8, BROKEN_SHORE },
 					},
-					groups = { i(144240) },	-- Ravaged Supplies (QI!)
+				}),
+				objective(2, {	-- 0/1 Rayesh slain
+					provider = { "n", 120208 },	-- Rayesh
+					coord = { 56.8, 56.4, BROKEN_SHORE },
 				}),
 			}),
 			q(45541),	-- How Do YOU Like It?!
@@ -1781,13 +2063,39 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			}),
 			q(45653, {	-- Kill it with Fire!
 				classes = { MAGE },
+				groups = {
+					objective(1, {	-- 0/100% Burn all of the things
+						providers = {
+							{ "n", 117354 },	-- Vile Broodling
+							{ "n", 117425 },	-- Brood Beast
+							{ "n", 117446 },	-- Nest
+							{ "n", 119721 },	-- Hatched Broodling
+						},
+						coords = {
+							{ 37.6, 27.6, BROKEN_SHORE },
+							{ 38.6, 25.4, BROKEN_SHORE },
+							{ 43.2, 31.2, BROKEN_SHORE },
+						},
+					}),
+				},
 			}),
 			q(45472),	-- Kraken Eggs
 			q(46308),	-- Leave a Trail
 			q(46046, {	-- Life's a Lich
 				classes = { DEATHKNIGHT },
 				groups = {
-					i(144241),	-- Fel-Infused Remains (QI!)
+					objective(1, {	-- 0/30 Fel-Infused Remains
+						provider = { "i", 144241 },	-- Fel-Infused Remains
+						crs = {
+							118454,	-- Tainted Walker
+							118455,	-- Rattling Ragewalker
+							118459,	-- Soul Reaper
+						},
+					}),
+					objective(2, {	-- 0/1 Speak with Amal'thazad
+						provider = { "n", 118569 },	-- Amal'thazad
+						coord = { 52.2, 48.2, BROKEN_SHORE },
+					}),
 				},
 			}),
 			q(46754, {	-- Magical Beasts
@@ -1795,12 +2103,29 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			}),
 			q(46707),	-- Minion! Kill That One Too!
 			q(46755, {	-- Mission: Felraging
+				objective(1, {	-- 0/12 Captured warrior squads rescued
+					provider = { "n", 120461 },	-- Captured Warrior
+					coord = { 77.6, 25.8, BROKEN_SHORE },
+				}),
+				objective(2, {	-- 0/20 Felrage insurgents killed
+					providers = {
+						{ "n", 117403 },	-- Felrage Skrog
+						{ "n", 117492 },	-- Felrage Enchantress
+						{ "n", 119270 },	-- Felrage Defender
+						{ "n", 117413 },	-- Felrage Marauder
+						{ "n", 119203 },	-- Felrage Slaver
+						{ "n", 120967 },	-- Felrage Insurgent
+					},
+				}),
 				-- classes = { ? },
 			}),
 			q(46756),	-- Mission: Felrage Destruction
 			q(46825, {	-- Mud Mucking
-				o(268765, {	-- Disturbed Mud
-					i(147211),	-- Sparkling Kirin Tor Coin (QI!)
+				objective(2, {	-- 0/10 Sparkling Kirin Tor Coin
+					providers = {
+						{ "i", 147211 },	-- Sparkling Kirin Tor Coin
+						{ "o", 268765 },	-- Disturbed Mud
+					},
 				}),
 			}),
 			q(46822),	-- Natural Selection
@@ -1809,19 +2134,55 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(45792),	-- Occultist Onslaught
 			q(45793, {	-- Occultist Onslaught
 				classes = { WARLOCK },
+				groups = {
+					objective(1, {	-- 0/10 Devoted Occultist slain
+						providers = {
+							{ "n", 115866 },	-- Devoted Occultist <Cult of the Green Flame>
+							{ "n", 115874 },	-- Devoted Occultist <Cult of the Green Flame>
+							{ "n", 115875 },	-- Devoted Occultist <Cult of the Green Flame>
+							{ "n", 115876 },	-- Devoted Occultist <Cult of the Green Flame>
+						},
+						coords = {
+							{ 31.8, 54.0, AZSUNA },
+							{ 31.8, 54.4, AZSUNA },
+							{ 31.0, 54.2, AZSUNA },
+							{ 30.0, 56.4, AZSUNA },
+						},
+					}),
+					objective(2, {	-- 0/5 Fel Crystals absorbed
+						provider = { "n", 120187 },	-- Fel Crystal
+						coord = { 81.4, 49.8, BROKEN_SHORE },
+					}),
+				},
 			}),
 			q(46752, {	-- On Borrowed Wings
-				i(146892),	-- Battleship Power Core (QI!)
+				objective(1, {	-- 0/3 Battleship Power Core
+					provider = { "i", 146892 },	-- Battleship Power Core
+					coord = { 66.0, 15.4, BROKEN_SHORE },
+					cr = 118024,	-- Wyrmtongue Engineer
+				}),
 			}),
 			q(45797),	-- Playing with Green Fire
 			q(46180),	-- Power of Our Enemy
 			q(45929),	-- Purging the Flames
 			q(46075, {	-- Relic Hunting
-				o_repeated({	-- Unearthed Antiquities
-					o(267768),	-- Precious Antiquity
-					o(267769),	-- Precious Antiquity
-					o(267770),	-- Precious Antiquity
-					i(143851),	-- Precious Antiquity (QI!)
+				objective(1, {	-- 0/8 Precious Antiquity
+					providers = {
+						{ "i", 143851 },	-- Precious Antiquity
+						{ "o", 267768 },	-- Unearthed Antiquities
+						{ "o", 267769 },	-- Unearthed Antiquities
+						{ "o", 267770 },	-- Unearthed Antiquities
+					},
+				}),
+				objective(2, {	-- 0/8 Spirits slain
+					providers = {
+						{ "n", 118335 },	-- Wailing Fiend
+						{ "n", 118336 },	-- Ghastly Wretch
+					},
+					coords = {
+						{ 53.4, 13.6, BROKEN_SHORE },
+						{ 54.4, 15.6, BROKEN_SHORE },
+					},
 				}),
 			}),
 			q(46076),	-- Restless Spirits
@@ -1832,6 +2193,20 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(45550),	-- Salving the Corruption
 			q(45549, {	-- Salving the Corruption
 				classes = { HUNTER },
+				groups = {
+					objective(1, {	-- 0/8 Felborne killed
+						providers = {
+							{ "n", 118676 },	-- Felborne Trapper
+							{ "n", 120197 },	-- Felborne Trapper
+							{ "n", 120205 },	-- Felborne Magus
+						},
+						coords = {
+							{ 54.6, 31.8, BROKEN_SHORE },
+							{ 58.0, 37.0, BROKEN_SHORE },
+							{ 56.6, 36.4, BROKEN_SHORE },
+						},
+					}),
+				},
 			}),
 			q(45626),	-- Set You Up the Bomb!
 			q(46360),	-- Simply Stunning
@@ -1839,11 +2214,54 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(46236),	-- Stonebound Soldiers
 			q(46762, {	-- Storm Brew Hustle
 				groups = {
-					i(146896),	-- Hozen Vaulting Staff (QI!)
+					objective(1, {	-- 0/1 Talk to Master Jiedari
+						provider = { "n", 121321 },	-- Master Jiedari
+						coord = { 55.4, 53.6, BROKEN_SHORE },
+					}),
+					objective(2, {	-- 0/40 Felskorn Enemies slain
+						providers = {
+							{ "n", 121334 },	-- Felskorn Initiate
+							{ "n", 121335 },	-- Felskorn Infuser
+							{ "n", 121336 },	-- Felfire Incinerator
+							{ "n", 121338 },	-- Felskorn Warbringer
+						},
+						coords = {
+							{ 57.8, 48.8, BROKEN_SHORE },
+							{ 55.2, 53.0, BROKEN_SHORE },
+							{ 55.6, 52.4, BROKEN_SHORE },
+							{ 56.2, 51.2, BROKEN_SHORE },
+						},
+					}),
+					objective(3, {	-- 0/5 Fel Brew Spreader slain
+						provider = { "n", 120353 },	-- Fel Brew Spreader
+						coord = { 57.6, 48.8, BROKEN_SHORE },
+					}),
+					objective(4, {	-- 0/1 Hozen Vaulting Staff
+						provider = { "i", 146896 },	-- Hozen Vaulting Staff
+					}),
 				},
 			}),
 			q(46811, {	-- The Broodmother's Wrath
 				classes = { DEATHKNIGHT },
+				groups = {
+					objective(1, {	-- 0/1 Daumyr mounted
+						provider = { "n", 120492 },	-- Daumyr <Broodmother of Bones>
+						coord = { 57.6, 38.0, BROKEN_SHORE },
+					}),
+					objective(2, {	-- 0/100 Demons killed
+						providers = {
+							{ "n", 116138 },	-- Wrathguard Soulbreaker
+							{ "n", 116276 },	-- Chaosborn Champion
+							{ "n", 116267 },	-- Chaosbolt Felweaver
+							{ "n", 116286 },	-- Felguard Legionnaire
+						},
+						coords = {
+							{ 56.8, 34.8, BROKEN_SHORE },
+							{ 55.8, 36.4, BROKEN_SHORE },
+							{ 56.6, 34.6, BROKEN_SHORE },
+						},
+					}),
+				},
 			}),
 			q(45805, {	-- The Burning Keys
 				groups = {
@@ -1860,23 +2278,31 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(45379),	-- Treasure Master Iks'reeged
 			q(45973, {	-- Unchecked Power
 				groups = {
-					o(268715, {	-- Abjurist's Satchel
-						i(146951),	-- Abjurist's Scroll of Knowledge (QI!)
+					objective(1, {	-- 0/12 Abjurist's Scroll of Knowledge
+						providers = {
+							{ "i", 146951 },	-- Abjurist's Scroll of Knowledge
+							{ "o", 268715 },	-- Abjurist's Satchel
+						},
+					}),
+					objective(2, {	-- 0/20 Felborne Insurgents killed
+						providers = {
+							{ "n", 117325 },	-- Felborne Abjurer
+							{ "n", 118322 },	-- Felborne Punisher
+						},
+						coords = {
+							{ 47.4, 16.8, BROKEN_SHORE },
+							{ 44.6, 20.4, BROKEN_SHORE },
+						},
 					}),
 				},
 			}),
 			q(45791, {	-- War Materiel
 				groups = {
-					o(267278, {	-- Fel Crucible
-						coords = {
-							{ 77.2, 39.7, BROKEN_SHORE },
-							{ 78.1, 39.6, BROKEN_SHORE },
-							{ 79.0, 38.4, BROKEN_SHORE },
-							{ 79.0, 41.1, BROKEN_SHORE },
+					objective(1, {	-- 0/30 Felslag
+						providers = {
+							{ "i", 143888 },	-- Felslag
+							{ "o", 267277 },	-- Felslag
 						},
-						groups = { i(143888) },	-- Felslag (QI!)
-					}),
-					o(267277, {	-- Felslag
 						coords = {
 							{ 77.2, 40.2, BROKEN_SHORE },
 							{ 77.4, 39.0, BROKEN_SHORE },
@@ -1892,6 +2318,14 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 							{ 80.6, 44.5, BROKEN_SHORE },
 							{ 80.9, 43.1, BROKEN_SHORE },
 						},
+					}),
+					o(267278, {	-- Fel Crucible
+						coords = {
+							{ 77.2, 39.7, BROKEN_SHORE },
+							{ 78.1, 39.6, BROKEN_SHORE },
+							{ 79.0, 38.4, BROKEN_SHORE },
+							{ 79.0, 41.1, BROKEN_SHORE },
+						},
 						groups = { i(143888) },	-- Felslag (QI!)
 					}),
 				},
@@ -1899,10 +2333,34 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 			q(45930),	-- We Didn't Start the Fire
 			q(45977, {	-- Where There is a Whip...
 				sym = {{"select","npcID",118403}},	-- Syaith (special NPC for Inscription Recipe)
+				groups = {
+					objective(2, {	-- 0/8 Dreadsoul demons slain
+						providers = {
+							{ "n", 117168 },	-- Dreadsoul Wrathguard
+							{ "n", 118441 },	-- Cazarian Skornbringer
+							{ "n", 117165 },	-- Paal the Cazarian <Leveler of Worlds>
+						},
+						coords = {
+							{ 50.0, 53.8, BROKEN_SHORE },
+							{ 49.8, 54.0, BROKEN_SHORE },
+							{ 49.2, 55.4, BROKEN_SHORE },
+						},
+					}),
+				},
 			}),
 			q(44748, {	-- Winged Terrors
 				groups = {
-					o_repeated({	-- Shipwrecked Supplies
+					objective(1, {	-- 0/10 Felwing Devourers slain
+						provider = { "n", 115056 },	-- Felwing Devourer
+						coord = { 47.8, 67.4, BROKEN_SHORE },
+					}),
+					objective(2, {	-- 0/12 Shipwrecked Supplies
+						providers = {
+							{ "i", 142079 },	-- Shipwrecked Supplies
+							{ "o", 265551 },	-- Shipwrecked Supplies
+							{ "o", 265552 },	-- Shipwrecked Supplies
+							{ "o", 265554 },	-- Shipwrecked Supplies
+						},
 						coords = {
 							{ 45.7, 73.4, BROKEN_SHORE },
 							{ 47.0, 70.8, BROKEN_SHORE },
@@ -1917,12 +2375,6 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 							{ 49.9, 72.4, BROKEN_SHORE },
 							{ 50.1, 70.9, BROKEN_SHORE },
 							{ 50.4, 69.4, BROKEN_SHORE },
-						},
-						groups = {
-							i(142079),	-- Shipwrecked Supplies (QI!)
-							o(265551),	-- Shipwrecked Supplies
-							o(265552),	-- Shipwrecked Supplies
-							o(265554),	-- Shipwrecked Supplies
 						},
 					}),
 				},

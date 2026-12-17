@@ -354,7 +354,15 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							44285,	-- The Emerald Nightmare: Piercing the Veil (Mythic)
 						},
 						qg = 106482,	-- Malfurion Stormrage
-						qi = 141303,	-- Essence of Clarity (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Essence of Clarity
+								providers = {
+									{ "i", 141303 },	-- Essence of Clarity
+									{ "o", 254168 },	-- Spoils of the Nightmare
+									{ "o", 254168 },	-- Spoils of the Nightmare
+								},
+							}),
+						},
 					}),
 				}),
 				Boss(NYTHENDRA),
@@ -379,7 +387,15 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						description = "Finishing this quest will grant you immediate access to Cenarius on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						altQuests = { 44285 },	-- The Emerald Nightmare: Piercing the Veil (Mythic)
 						qg = 106482,	-- Malfurion Stormrage
-						qi = 141304,	-- Essence of Clarity (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Essence of Clarity
+								providers = {
+									{ "i", 141304 },	-- Essence of Clarity
+									{ "o", 254168 },	-- Spoils of the Nightmare
+									{ "o", 254168 },	-- Spoils of the Nightmare
+								},
+							}),
+						},
 					}),
 				}),
 				Boss(NYTHENDRA),
@@ -398,7 +414,15 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					q(44285, {	-- The Emerald Nightmare: Piercing the Veil [Mythic]
 						description = "Finishing this quest will grant you immediate access to Cenarius on Mythic difficulty each week.\n",
 						qg = 106482,	-- Malfurion Stormrage
-						qi = 141305,	-- Essence of Clarity (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Essence of Clarity
+								providers = {
+									{ "i", 141305 },	-- Essence of Clarity
+									{ "o", 254168 },	-- Spoils of the Nightmare
+									{ "o", 254168 },	-- Spoils of the Nightmare
+								},
+							}),
+						},
 					}),
 				}),
 				Boss(NYTHENDRA, {
