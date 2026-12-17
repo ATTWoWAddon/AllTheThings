@@ -8009,7 +8009,15 @@ h(-58,{
 n(16388,{description="This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",minReputation={967,9000},g={
 r(38479,{b=1,itemID=31395,learnedAt=375,minReputation={967,9000},q=4,requireSkill=164}),
 r(38477,{b=1,itemID=31393,learnedAt=375,minReputation={967,9000},q=4,requireSkill=164}),
-r(38478,{b=1,itemID=31394,learnedAt=375,minReputation={967,21000},q=4,requireSkill=164})}}),
+r(38478,{b=1,itemID=31394,learnedAt=375,minReputation={967,21000},q=4,requireSkill=164}),
+s(118027,2528,{f=25,lvl=41,q=1}),
+s(118029,2530,{f=21,lvl=41,q=1}),
+s(118030,2531,{f=22,lvl=39,q=1}),
+s(118031,2532,{f=23,lvl=41,q=1}),
+s(118033,2534,{f=20,lvl=39,q=1}),
+s(118032,2533,{f=24,lvl=40,q=1}),
+s(118034,2535,{f=28,lvl=40,q=1}),
+s(118028,2529,{f=26,lvl=41,q=1})}}),
 n(17518,{description="This vendor is located in the Guardian's Library.",g={
 r(32867,{b=1,itemID=25903,learnedAt=365,minReputation={933,21000},q=1,requireSkill=755}),
 r(32866,{b=1,itemID=25902,learnedAt=365,minReputation={933,9000},q=1,requireSkill=755}),

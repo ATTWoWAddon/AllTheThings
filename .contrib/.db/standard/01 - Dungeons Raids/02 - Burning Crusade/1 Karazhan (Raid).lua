@@ -640,6 +640,14 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						i(31395),	-- Plans: Iceguard Helm (RECIPE!)
 						i(31393),	-- Plans: Iceguard Breastplate (RECIPE!)
 						i(31394),	-- Plans: Iceguard Leggings (RECIPE!)
+						i(2528),	-- Falchion
+						i(2530),	-- Francisca
+						i(2531),	-- Great Axe
+						i(2532),	-- Morning Star
+						i(2534),	-- Rondel
+						i(2533),	-- War Maul
+						i(2535),	-- War Staff
+						i(2529),	-- Zweihander
 					},
 				}),
 				n(17518, {	-- Ythyar
