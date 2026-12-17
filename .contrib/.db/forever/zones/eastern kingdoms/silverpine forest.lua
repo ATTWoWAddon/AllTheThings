@@ -824,10 +824,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				groups = {
 					objective(1, {	-- 0/1 Note Scrap
 						provider = { "i", 271343 },	-- Note Scrap
-						crs = {
-							1974,	-- Ravenclaw Drudger
-							1973,	-- Ravenclaw Guardian
-						},
 					}),
 				},
 			}),
@@ -1327,6 +1323,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 					1913,	-- Dalaran Warder
 					1888,	-- Dalaran Watcher
 					1889,	-- Dalaran Wizard
+				},
+			}),
+			i(271343, {	-- Note Scrap
+				crs = {
+					1974,	-- Ravenclaw Drudger
+					1973,	-- Ravenclaw Guardian
 				},
 			}),
 			i(5771, {	-- Pattern: Red Linen Bag (RECIPE!)
