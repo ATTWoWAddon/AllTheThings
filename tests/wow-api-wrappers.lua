@@ -160,4 +160,24 @@ do
 		equal(text, mode ~= "missing" and "/att " or nil, mode .. " command prompt")
 	end
 end
+do
+	local calls = 0
+	local settings = {
+		RegisterCanvasLayoutCategory = function(frame, name)
+			equal(frame, sentinel)
+			equal(name, "AllTheThings")
+			return "category", "layout"
+		end,
+		RegisterAddOnCategory = function(...)
+			equal(select("#", ...), 1, "only register the category")
+			equal(..., "category")
+			calls = calls + 1
+		end,
+	}
+	for _, client in ipairs({settings, {RegisterCanvasLayoutCategory = rejectLegacy}, false}) do
+		local api = initialize({Settings = client, InterfaceOptions_AddCategory = rejectLegacy})
+		api.RegisterOptionsCategory(sentinel, "AllTheThings")
+	end
+	equal(calls, 1, "register once when both Settings methods exist")
+end
 print("WoW API wrapper tests passed: " .. total .. " assertions")

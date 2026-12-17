@@ -195,6 +195,17 @@ AssignAPIWrapper("GetProfessionInfoByRecipeID", C_TradeSkillUI and C_TradeSkillU
 	end or app.EmptyFunction);
 AssignAPIWrapper("IsTradeSkillLinked", C_TradeSkillUI and C_TradeSkillUI.IsTradeSkillLinked, IsTradeSkillLinked);
 
+-- Settings APIs
+local Settings = Settings;
+-- The old InterfaceOptions_AddCategory shim no longer registers a category.
+AssignAPIWrapper("RegisterOptionsCategory",
+	Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory and
+	function(frame, name)
+		local category = Settings.RegisterCanvasLayoutCategory(frame, name);
+		Settings.RegisterAddOnCategory(category);
+	end,
+	app.EmptyFunction);
+
 -- Specialization APIs
 local C_SpecializationInfo = C_SpecializationInfo
 AssignAPIWrapper("GetSpecialization", C_SpecializationInfo and C_SpecializationInfo.GetSpecialization, GetSpecialization or GetActiveTalentGroup);
