@@ -235,4 +235,73 @@ do
 		end
 	end
 end
-print("PASS WoW API callbacks, time formatting, cooldowns and auras")
+do
+	-- WoW extends the string library with a delimiter method.
+	local originalSplit = string.split
+	function string:split(value)
+		assert(self == "-")
+		return value:match("^([^-]+)%-([^-]+)%-([^-]+)%-([^-]+)%-([^-]+)%-([^-]+)%-([^-]+)$")
+	end
+	local function noop() end
+	local secret = {}
+	for _, path in ipairs({
+		".contrib/.db/standard/02 - Outdoor Zones/02 Eastern Kingdoms/Stranglethorn Vale.lua",
+		".contrib/.db/season of discovery/zones/eastern kingdoms/Stranglethorn Vale.lua",
+		".contrib/.db/forever/zones/eastern kingdoms/stranglethorn vale.lua",
+	}) do
+		local expression = assert(read(path):match("local OnTooltipForBloodsail = (.-)%]%];"))
+		-- HATED occurs in the low-reputation tooltip, outside the timer branch.
+		local source = compile("return " .. expression .. "]]", path, {HATED = -42000})()
+		for _, build in ipairs({11509, 20506, 38002, 50504, 16001, 16002, 120107, 120200}) do
+			for _, mode in ipairs({"modern", "legacy", "missing"}) do
+				local frame, event, guid
+				local timers = {}
+				local function getEvent()
+					return 1, event, false, "source", "name", 0, 0, guid
+				end
+				local env = {
+					C_CombatLog = {GetCurrentEventInfo = mode == "modern" and getEvent or nil},
+					C_CombatLogSecure = {GetCurrentEventInfo = rejectLegacy},
+					CombatLogGetCurrentEventInfo = mode == "modern" and rejectLegacy or mode == "legacy" and getEvent or nil,
+					issecretvalue = function(value) return value == secret end,
+					CreateFrame = function()
+						assert(not frame, "registered more than once")
+						frame = {SetPoint = noop, SetSize = noop, Hide = noop}
+						function frame:SetScript(key, handler) self[key] = handler end
+						function frame:RegisterEvent(name) assert(name == "COMBAT_LOG_EVENT_UNFILTERED") end
+						return frame
+					end,
+				}
+				local app = client(build, env)
+				app.Modules = {FactionData = {AddReputationTooltipInfo = function() return 5, 10 end}}
+				local show = callback(source, env)
+				local target = {collectible = true, reputation = 21000}
+				show(target, {})
+				assert(not frame, "no DBM")
+				env.DBM = {CreatePizzaTimer = function(_, seconds) timers[#timers + 1] = seconds end}
+				show(target, {})
+				show(target, {})
+				local classic = build == 11509 or build == 20506 or build == 38002 or build == 50504
+				if classic and mode ~= "missing" then
+					local function fire(kind, dest)
+						event, guid = kind, dest
+						frame:OnEvent("COMBAT_LOG_EVENT_UNFILTERED")
+					end
+					local jazzrik = "Creature-0-1-2-3-9179-4"
+					fire("UNIT_DIED", nil)
+					fire("UNIT_DIED", secret)
+					fire(secret, jazzrik)
+					fire("SPELL_CAST_SUCCESS", jazzrik)
+					fire("UNIT_DIED", "Creature-0-1-2-3-1-4")
+					assert(#timers == 0)
+					fire("UNIT_DIED", jazzrik)
+					assert(#timers == 2 and timers[1] == 320 and timers[2] == 510)
+				else
+					assert(not frame and app.WOWAPI.CombatLogGetCurrentEventInfo == false)
+				end
+			end
+		end
+	end
+	string.split = originalSplit
+end
+print("PASS WoW API callbacks, time formatting, cooldowns, auras and combat log")

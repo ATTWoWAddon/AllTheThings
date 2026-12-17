@@ -71,6 +71,13 @@ local C_ChatInfo = C_ChatInfo
 AssignAPIWrapper("SendChatMessage", C_ChatInfo and C_ChatInfo.SendChatMessage, SendChatMessage);
 AssignAPIWrapper("SendAddonMessage", C_ChatInfo and C_ChatInfo.SendAddonMessage, SendAddonMessage);
 
+-- Combat log APIs
+-- Retail and Forever only expose the event payload to Blizzard's secure UI.
+lib.CombatLogGetCurrentEventInfo = false;
+if app.IsClassic then
+	AssignAPIWrapper("CombatLogGetCurrentEventInfo", C_CombatLog and C_CombatLog.GetCurrentEventInfo, CombatLogGetCurrentEventInfo);
+end
+
 -- Currency APIs
 local C_CurrencyInfo = C_CurrencyInfo;
 ---@diagnostic disable-next-line: deprecated
