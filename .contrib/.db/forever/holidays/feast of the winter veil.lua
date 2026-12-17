@@ -420,7 +420,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					--7024,	-- Great-father Winter is Here! (Horde)
 					--},
 					qg = 13445,	-- Great-father Winter
-					coord = { 49.9, 78.4, MAP.ORGRIMMAR },
+					coord = { 52.5, 68.7, MAP.ORGRIMMAR },
 					races = HORDE_ONLY,
 				}),
 				cost = {
