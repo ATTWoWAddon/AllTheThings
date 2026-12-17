@@ -29,7 +29,8 @@ instanceroot(2981, {	-- Hyjal Summit
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			q(99602, {	-- The Wild King Must Die
-				-- TODO: giver not on Wowhead yet; the quest text is Jereman's, who stays with Nythus inside the raid.
+				sourceQuest = 99600,	-- The Darkness Below
+				qg = 278025,	-- Jereman <Wild God>
 				description = "Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
