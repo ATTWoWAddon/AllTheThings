@@ -11,7 +11,6 @@ local function initialize(build, env)
 	env._G = env
 	env.GetBuildInfo = function() return nil, nil, nil, build end
 	-- The spell class binds these APIs even for knowledge-only tests.
-	env.GetSpellTabInfo = env.GetSpellTabInfo or noop
 	env.GetSpellLink, env.GetSpellTexture = noop, noop
 	env.C_Spell = env.C_Spell or {}
 	env.C_Spell.GetSpellName = env.C_Spell.GetSpellName or noop
@@ -149,4 +148,23 @@ do
 	env.GetNumSpellTabs = nil
 	assert(initialize(16002, env).WOWAPI.GetNumSpellTabs == false)
 end
-print("PASS spell knowledge and spellbook counts")
+do
+	local function line(index)
+		if index == 1 then
+			return {name = "Class", iconID = 99, itemIndexOffset = 7, numSpellBookItems = 3,
+				isGuild = false, offSpecID = 5, shouldHide = false, specID = 22}
+		end
+	end
+	local book = {GetNumSpellBookSkillLines = noop, GetSpellBookSkillLineInfo = line, GetSpellBookItemInfo = noop}
+	local env = {C_SpellBook = book, Enum = {SpellBookSpellBank = banks}, GetSpellTabInfo = rejectLegacy}
+	local api = initialize(16002, env).WOWAPI
+	local name, icon, offset, count, guild, offspec, hidden, spec = api.GetSpellTabInfo(1)
+	assert(name == "Class" and icon == 99 and offset == 7 and count == 3)
+	assert(guild == false and offspec == 5 and hidden == false and spec == 22)
+	assert(api.GetSpellTabInfo(2) == nil)
+	book.GetNumSpellBookSkillLines = nil
+	env.GetSpellTabInfo = function() return "Legacy", nil, 10, 4 end
+	assert(initialize(11509, env).WOWAPI.GetSpellTabInfo == env.GetSpellTabInfo)
+	assert(initialize(16001, {}).WOWAPI.GetSpellTabInfo == false)
+end
+print("PASS spell knowledge and spellbook lines")

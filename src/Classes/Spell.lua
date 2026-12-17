@@ -234,25 +234,27 @@ do
 			local GetSpellInfo = GetSpellInfo
 			for spellTabIndex=1,(GetNumSpellTabs() or 0) do
 				local offset, numSlots = select(3, GetSpellTabInfo(spellTabIndex));
-				for spellIndex=offset+1,offset+numSlots do
-					local spellName, _, _, _, _, _, spellID = GetSpellInfo(spellIndex, BOOKTYPE_SPELL);
-					if spellName then
-						saved[spellID] = true
-						-- The spellbook only lists the highest known rank of a profession spell, so prefer the database's rank over counting
-						currentSpellRank = GetSpellRank(spellID) or SpellRankByID[spellID];
-						if not currentSpellRank then
-							if lastSpellName == spellName then
-								currentSpellRank = lastSpellRank + 1;
-							else
-								currentSpellRank = 1;
+				if offset and numSlots then
+					for spellIndex=offset+1,offset+numSlots do
+						local spellName, _, _, _, _, _, spellID = GetSpellInfo(spellIndex, BOOKTYPE_SPELL);
+						if spellName then
+							saved[spellID] = true
+							-- The spellbook only lists the highest known rank of a profession spell, so prefer the database's rank over counting
+							currentSpellRank = GetSpellRank(spellID) or SpellRankByID[spellID];
+							if not currentSpellRank then
+								if lastSpellName == spellName then
+									currentSpellRank = lastSpellRank + 1;
+								else
+									currentSpellRank = 1;
+								end
 							end
-						end
-						lastSpellName, lastSpellRank = spellName, currentSpellRank;
-						SpellNameToSpellID[spellName] = spellID;
-						local rankedSpell = RankedSpellNames[spellName];
-						rankedSpell[currentSpellRank] = spellID;
-						if (rankedSpell.max or 0) < currentSpellRank then
-							rankedSpell.max = currentSpellRank;
+							lastSpellName, lastSpellRank = spellName, currentSpellRank;
+							SpellNameToSpellID[spellName] = spellID;
+							local rankedSpell = RankedSpellNames[spellName];
+							rankedSpell[currentSpellRank] = spellID;
+							if (rankedSpell.max or 0) < currentSpellRank then
+								rankedSpell.max = currentSpellRank;
+							end
 						end
 					end
 				end

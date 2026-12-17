@@ -332,7 +332,16 @@ local ModernBook = C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines
 	and C_SpellBook.GetSpellBookSkillLineInfo and C_SpellBook.GetSpellBookItemInfo and SpellBank and C_SpellBook;
 lib.GetNumSpellTabs = false;
 AssignAPIWrapper("GetNumSpellTabs", ModernBook and ModernBook.GetNumSpellBookSkillLines, GetNumSpellTabs);
-AssignAPIWrapper("GetSpellTabInfo", C_SpellBook and C_SpellBook.GetSpellBookSkillLineInfo, GetSpellTabInfo)
+lib.GetSpellTabInfo = false;
+AssignAPIWrapper("GetSpellTabInfo",
+	ModernBook and function(index)
+		local line = ModernBook.GetSpellBookSkillLineInfo(index);
+		if not line then return end
+		-- Classic readers use the third and fourth returns as offset and count.
+		return line.name, line.iconID, line.itemIndexOffset, line.numSpellBookItems,
+			line.isGuild, line.offSpecID, line.shouldHide, line.specID;
+	end,
+	GetSpellTabInfo);
 
 -- Aura APIs
 local C_UnitAuras = C_UnitAuras;
