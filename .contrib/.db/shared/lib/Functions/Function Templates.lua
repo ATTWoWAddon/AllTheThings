@@ -77,7 +77,9 @@ FUNCTION_TEMPLATES = {
 		ExportDB.OnTooltipDB[OnTooltipName] = [[~function(t,tooltipInfo)
 			if _.IsSpellKnownHelper(]]..spellID..[[) then
 				local n=t.name or RETRIEVING_DATA
-				if _.WOWAPI.GetSpellCooldown(]]..spellID..[[)>0 then
+				local start = _.WOWAPI.GetSpellCooldown(]]..spellID..[[)
+				if _.WOWAPI.issecretvalue(start) or not start then return end
+				if start > 0 then
 					tooltipInfo[#tooltipInfo+1] = { left = "Your "..n.." cooldown is unavailable." }
 				else
 					tooltipInfo[#tooltipInfo+1] = { left = "Your "..n.." cooldown is available." }
@@ -96,13 +98,9 @@ FUNCTION_TEMPLATES = {
 		ExportDB.OnTooltipDB[OnTooltipName] = [[~function(t,tooltipInfo)
 			local s = ]]..spellID..[[
 			if not (_.CurrentCharacter.Spells[s] or _.IsSpellKnownHelper(s)) then return end
-			local start, duration
-			if C_Spell and C_Spell.GetSpellCooldown then
-				local info = C_Spell.GetSpellCooldown(s)
-				if info then start, duration = info.startTime, info.duration end
-			else
-				start, duration = GetSpellCooldown(s)
-			end
+			local start, duration, enabled = _.WOWAPI.GetSpellCooldown(s)
+			if _.WOWAPI.issecretvalue(start) or _.WOWAPI.issecretvalue(duration) then return end
+			if enabled == false or enabled == 0 then return end
 			local n = _.WOWAPI.GetSpellName(s) or RETRIEVING_DATA
 			local remaining = (start and start > 0 and duration) and (start + duration - GetTime()) or 0
 			if remaining > 0 then
@@ -247,7 +245,9 @@ ExportDB.OnTooltipDB = {
 		local s = t.spellID
 		if _.IsSpellKnownHelper(s) then
 			local n=t.name or RETRIEVING_DATA
-			if _.WOWAPI.GetSpellCooldown(s)>0 then
+			local start = _.WOWAPI.GetSpellCooldown(s)
+			if _.WOWAPI.issecretvalue(start) or not start then return end
+			if start > 0 then
 				tooltipInfo[#tooltipInfo+1] = { left = "Your "..n.." cooldown is unavailable." }
 			else
 				tooltipInfo[#tooltipInfo+1] = { left = "Your "..n.." cooldown is available." }
