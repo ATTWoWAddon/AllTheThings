@@ -119,9 +119,10 @@ do
 	local function RefreshDecorCollection()
 		if not HousingSearcher then
 			HousingSearcher = C_HousingCatalog.CreateCatalogSearcher()
+			if not HousingSearcher then return end
+			HousingSearcher:SetAutoUpdateOnParamChanges(false)
+			HousingSearcher:SetResultsUpdatedCallback(HousingSearcherResultsCallback)
 		end
-		HousingSearcher:SetAutoUpdateOnParamChanges(false)
-		HousingSearcher:SetResultsUpdatedCallback(HousingSearcherResultsCallback)
 		HousingSearcher:RunSearch()
 	end
 	app.AddSimpleCollectibleSwap(CLASSNAME, CACHE)
@@ -129,7 +130,7 @@ do
 		if not accountWideData[CACHE] then accountWideData[CACHE] = {} end
 	end)
 	app.AddGenericFieldConverter(KEY)
-	if C_HousingCatalog_GetCatalogEntryInfo then
+	if C_HousingCatalog_GetCatalogEntryInfo and C_HousingCatalog.CreateCatalogSearcher then
 		app.AddEventHandler("OnRefreshCollections", RefreshDecorCollection)
 	end
 	app.AddEventRegistration("HOUSE_DECOR_ADDED_TO_CHEST", function(decorUid, decorID)

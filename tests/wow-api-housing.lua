@@ -80,4 +80,26 @@ for _, build in ipairs({120107, 120200}) do
 		assert(not state.cached[5])
 	end
 end
-print("PASS housing catalog entries")
+do
+	local catalog = {GetCatalogEntryInfo = noop}
+	assert(not loadDecor(120107, catalog).events.OnRefreshCollections)
+	assert(not loadDecor(120107, {CreateCatalogSearcher = noop}).events.OnRefreshCollections)
+	local searcher, attempts, runs = {}, 0, 0
+	function catalog.CreateCatalogSearcher()
+		attempts = attempts + 1
+		if attempts > 1 then return searcher end
+	end
+	function searcher:SetAutoUpdateOnParamChanges(auto) assert(auto == false) end
+	function searcher:SetResultsUpdatedCallback(callback)
+		assert(not self.callback)
+		self.callback = callback
+	end
+	function searcher:RunSearch() assert(self.callback) runs = runs + 1 end
+	local refresh = loadDecor(120107, catalog).events.OnRefreshCollections
+	refresh()
+	assert(runs == 0)
+	refresh()
+	refresh()
+	assert(attempts == 2 and runs == 2)
+end
+print("PASS housing catalog entries and searcher lifetime")
