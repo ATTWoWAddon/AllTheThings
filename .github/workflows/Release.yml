@@ -26,7 +26,6 @@ on:
     paths: &parser_paths # Tag pushes bypass path filters.
       - '.contrib/.db/**' # Trigger on database source or configuration changes in any subdirectory
       - '.github/workflows/Release.yml' # Trigger on changes to this workflow
-      - '.github/scripts/Invoke-Parser.ps1' # Trigger on changes to the Parser script
   pull_request: # Trigger on opened, synchronize, or reopened events for any target branch
     paths: *parser_paths # Require at least one matching file changed in the pull request
 
@@ -118,8 +117,14 @@ jobs:
     runs-on: windows-latest
     env:
       # A skipped check-changes job leaves publish empty. Only a true value
-      # enables Simplify in Invoke-Parser.ps1 and selects the packaging artifact.
+      # enables Simplify and selects the packaging artifact.
       RELEASE_BUILD: ${{ needs.check-changes.outputs.publish == 'true' }}
+      # Parser loads root.config, then baseconfig, then the flavor's config.
+      # Only releases need the optional baseconfig. A second config argument
+      # would replace the flavor settings instead of adding Simplify.
+      SIMPLIFY_ARG: >-
+        ${{ needs.check-changes.outputs.publish == 'true' &&
+            'baseconfig=../.db/standard/.config/options/simplify.config' || '' }}
     defaults:
       run:
         shell: pwsh
@@ -148,7 +153,6 @@ jobs:
               - '.contrib/.db/**'
               - '!.contrib/.db/forever/**'
               - '.github/workflows/Release.yml'
-              - '.github/scripts/Invoke-Parser.ps1'
 
       # Forever always runs. Share parse_all between the other seven steps
       # and the success check so they agree on which results are required.
@@ -160,55 +164,55 @@ jobs:
                 steps.changes.outputs.non_forever == 'true' }}
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/standard/.config/retail/retail.config'
 
         - name: Database Parser for Classic Era
           id: Parse-ClassicEra
           if: *parse_all
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1 -Config '../.db/standard/.config/classic/01 - Classic Era.config'
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/standard/.config/classic/01 - Classic Era.config'
 
         - name: Database Parser for Season of Discovery
           id: Parse-ClassicSoD
           if: *parse_all
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1 -Config '../.db/season of discovery/.config/season of discovery.config'
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/season of discovery/.config/season of discovery.config'
 
         - name: Database Parser for The Burning Crusade
           id: Parse-TBC
           if: *parse_all
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1 -Config '../.db/standard/.config/classic/02 - TBC.config'
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/standard/.config/classic/02 - TBC.config'
 
         - name: Database Parser for Wrath of the Lich King
           id: Parse-WOTLK
           if: *parse_all
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1 -Config '../.db/standard/.config/classic/03 - Wrath.config'
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/standard/.config/classic/03 - Wrath.config'
 
         - name: Database Parser for Cataclysm
           id: Parse-CATA
           if: *parse_all
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1 -Config '../.db/standard/.config/classic/04 - Cataclysm.config'
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/standard/.config/classic/04 - Cataclysm.config'
 
         - name: Database Parser for Mists of Pandaria
           id: Parse-MOP
           if: *parse_all
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1 -Config '../.db/standard/.config/classic/05 - Mists of Pandaria.config'
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/standard/.config/classic/05 - Mists of Pandaria.config'
 
         - name: Database Parser for Forever
           id: Parse-FOREVER
           timeout-minutes: 5
           continue-on-error: true
-          run: ../../.github/scripts/Invoke-Parser.ps1 -Config '../.db/forever/.config/forever.config'
+          run: .\Parser.exe auto ${{ env.SIMPLIFY_ARG }} 'config=../.db/forever/.config/forever.config'
 
       # continue-on-error lets all selected flavors finish. Check each original
       # outcome so a failed or unexpectedly skipped step still blocks the upload.

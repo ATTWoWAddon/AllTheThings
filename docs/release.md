@@ -24,11 +24,11 @@ The eight flavors are Retail, Classic Era, Season of Discovery, The Burning Crus
 
 ### Which files count?
 
-The [path filters](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onpushpull_requestpull_request_targetpathspaths-ignore) watch `.contrib/.db/**`, `.github/workflows/Release.yml`, and `.github/scripts/Invoke-Parser.ps1`. GitHub checks the changes in a branch push or the full diff of a PR.
+The [path filters](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#onpushpull_requestpull_request_targetpathspaths-ignore) watch `.contrib/.db/**` and `.github/workflows/Release.yml`. GitHub checks the changes in a branch push or the full diff of a PR.
 
 - A push changing only `docs/release.md` skips the workflow. The same commit can rerun all eight checks on a PR that already changes `Release.yml`.
 - A change under `.contrib/.db/forever/` plus a documentation edit runs only Forever.
-- Editing shared data under `.contrib/.db/shared/`, the workflow, or the Parser script runs all eight.
+- Editing shared data under `.contrib/.db/shared/` or the workflow runs all eight.
 
 ### Publishing triggers
 
@@ -70,10 +70,23 @@ The workflow gives `git fetch` a temporary local destination, `refs/att/release`
 
 The selected flavors run in parallel with a five-minute timeout per flavor. `continue-on-error` lets the other flavors finish. **Full Success Check** reads the original outcomes. A failure, timeout, or unexpected skip blocks the upload.
 
-[Invoke-Parser.ps1](../.github/scripts/Invoke-Parser.ps1) starts every flavor with the [Retail base](../.contrib/.db/standard/.config/retail/retail.config). Checks use the original settings. Only `publish=true` sets `RELEASE_BUILD=true` and applies these overrides.
+Each step runs `Parser.exe` directly. When `publish=true`, the workflow sets `RELEASE_BUILD=true` and passes one extra argument, `SIMPLIFY_ARG`. Parser loads the files in this order.
 
-- **Retail** loads [simplify.config](../.contrib/.db/standard/.config/options/simplify.config) directly.
-- **Other flavors** already supply a `config=` argument. Parser keeps only the last one, so appending another would discard flavor settings. The script creates a temporary copy per flavor, removes `NOSIMPLIFY`, and applies `SimplifyStructures`. The source files stay unchanged.
+1. [root.config](../.contrib/.db/shared/.config/root.config) supplies shared defaults, including validation rules.
+2. Only publishing builds pass [simplify.config](../.contrib/.db/standard/.config/options/simplify.config) as `baseconfig=`. Checks omit it, so `SimplifyStructures` stays unset.
+3. Each flavor supplies its own `config=`, such as [Retail](../.contrib/.db/standard/.config/retail/retail.config) or [Forever](../.contrib/.db/forever/.config/forever.config). This selects the data patch, preprocessor tags, and output directory.
+
+For example, these two commands build Forever from `.contrib/.tools`. Both write the database locally. Neither publishes the addon.
+
+```powershell
+# Parser check
+.\Parser.exe auto 'config=../.db/forever/.config/forever.config'
+
+# Release settings
+.\Parser.exe auto baseconfig=../.db/standard/.config/options/simplify.config 'config=../.db/forever/.config/forever.config'
+```
+
+Parser keeps only the last `config=` argument. Passing Simplify as a second `config=` would discard the flavor settings. A `NOSIMPLIFY` tag in a flavor would disable Simplify even on releases.
 
 Check a flavor's log for `Simplification is SKIPPED` on a Parser check or `Simplification with SimplifyStructures` on a release build.
 
