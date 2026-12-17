@@ -17744,7 +17744,7 @@ o(103815,{coords={
 h(-44,{
 prof(171,{
 n(1937,{coords={
-[1421]={{42.8,40.8}}},sym={{"select","symselector",74},{"pop"}}})}),
+[1421]={{42.8,40.8}}},sourceQuests={91921},sym={{"select","symselector",74},{"pop"}}})}),
 prof(164,{
 n(3557,{coords={
 [1421]={{43,40.4}}},r=1,sym={{"select","symselector",75},{"pop"}}})}),

@@ -46,6 +46,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 		n(PROFESSIONS, {
 			prof(ALCHEMY, {
 				n(1937, {	-- Apothecary Renferrel <Royal Apothecary Society>
+					sourceQuest = 91921,	-- Return to Quinn (Again)
 					coord = { 42.8, 40.8, MAP.SILVERPINE_FOREST },
 					sym = {
 						SymSelector.select("ALCHEMY_DISCOLORED_POTIONS"),
