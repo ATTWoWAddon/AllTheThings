@@ -20,6 +20,10 @@ instanceroot(2981, {	-- Hyjal Summit
 			}),
 		}),
 		n(QUESTS, {
+			q(99600, {	-- The Darkness Below
+				sourceQuest = 93314,	-- The Gods of the Summit
+				-- TODO: giver not on Wowhead yet; reported as the follow-up to The Gods of the Summit.
+			}),
 			q(93314, {	-- The Gods of the Summit
 				qg = 278025,	-- Jereman <Wild God>
 				timeline = { TIMELINE.ADDED_1_60_1 },
