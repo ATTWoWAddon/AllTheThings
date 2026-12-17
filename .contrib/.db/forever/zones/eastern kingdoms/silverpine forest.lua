@@ -821,11 +821,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				groups = {
-					objective(1, {	-- 0/1 Note Scrap
-						provider = { "i", 271343 },	-- Note Scrap
-					}),
-				},
 			}),
 			q(95883, {	-- The Tortured Soul
 				sourceQuest = 95884,	-- The Offering Stone
