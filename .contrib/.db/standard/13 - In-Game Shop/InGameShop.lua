@@ -218,6 +218,11 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
 		i(46894, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Jade Tiger (PET!)
 		i(173296, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Rikki (PET!)
+
+		------ Build-A-Bundle ------
+		-- Choose 4 of 9 previously removed mounts and pets
+		i(72068, { timeline = { ADDED_12_1_7 } }),	-- Guardian Cub (PET!)
+		i(128426, { timeline = { ADDED_12_1_7 } }),	-- Nibbles (PET!)
 	}),
 	filter(BATTLE_PETS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		pet(156, { timeline = { ADDED_9_0_5, REMOVED_9_1_5 } }),	-- Bananas (PET!)
@@ -880,6 +885,16 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
 		i(173297, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Explorer's Dunetrekker (MOUNT!)
 		i(173299, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Explorer's Jungle Hopper (MOUNT!)
+
+		------ Build-A-Bundle ------
+		-- Choose 4 of 9 previously removed mounts and pets
+		i(258423, { timeline = { ADDED_12_1_7 } }),	-- Gargantuan Grrloc (MOUNT!)
+		i(203727, { timeline = { ADDED_12_1_7 } }),	-- Gleaming Moonbeast (MOUNT!)
+		i(258425, { timeline = { ADDED_12_1_7 } }),	-- Ginormous Grrloc (MOUNT!)
+		i(112327, { timeline = { ADDED_12_1_7 } }),	-- Grinning Reaver (MOUNT!)
+		i(258477, { timeline = { ADDED_12_1_7 } }),	-- Telix the Stormhorn (MOUNT!)
+		i(112326, { timeline = { ADDED_12_1_7 } }),	-- Warforged Nightmare (MOUNT!)
+		i(69846, { timeline = { ADDED_12_1_7 } }),	-- Winged Guardian (MOUNT!)
 	}),
 	filter(MOUNTS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		i(207964, {	-- Alabaster Stormtalon (MOUNT!)
