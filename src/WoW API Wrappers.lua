@@ -174,6 +174,23 @@ AssignAPIWrapper("IsQuestFlaggedCompletedOnAccount",
 	function(questID) return app.IsAccountCached("Quests",questID) end)
 AssignAPIWrapper("GetQuestRewardCurrencies", C_QuestLog and C_QuestLog.GetQuestRewardCurrencies, app.EmptyFunction)
 
+-- Time APIs
+local timeFormatter;
+if CreateFromMixins and SecondsFormatterMixin and SecondsFormatterMixin.Init
+	and SecondsFormatterMixin.Format and SecondsFormatter and SecondsFormatter.Abbreviation then
+	timeFormatter = CreateFromMixins(SecondsFormatterMixin);
+	timeFormatter:Init(0, SecondsFormatter.Abbreviation.Truncate);
+end
+AssignAPIWrapper("SecondsToTime",
+	timeFormatter and function(seconds)
+		-- The mixin rounds up and formats zero. ATT's two abbreviated
+		-- time labels truncate fractions and leave sub-second values blank.
+		seconds = math.floor(seconds);
+		if seconds <= 0 then return ""; end
+		return timeFormatter:Format(seconds);
+	end,
+	SecondsToTime);
+
 -- C_TradeSkillUI
 local C_TradeSkillUI = C_TradeSkillUI;
 
