@@ -285,9 +285,8 @@ instanceroot(2981, {	-- Hyjal Summit
 			groups = {
 				i(278454),	-- Astralthorn Dagger
 				i(278269),	-- Basaltus' Seal
-				i(278455, {	-- Footwraps of Serenity
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278522),	-- Footpads of the Sisterhood
+				i(278455),	-- Footwraps of Serenity
 				i(278443),	-- Leggings of Ancient Council
 				i(279488),	-- Nightsaber Leggings
 				i(278259),	-- Phantom Commander Cloak
