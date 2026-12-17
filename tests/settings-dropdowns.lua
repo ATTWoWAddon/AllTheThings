@@ -228,4 +228,20 @@ local last = packGroups[2][1]
 multi:ClickItem(last)
 assert(enabled[last.text] and multi:IsMenuOpen() and multi.text == "2 enabled")
 
+function app.GetDynamicStyle() return settings:Get("Dynamic:Style") end
+loadModule("Settings/Pages/Features - Windows")
+local windows, style = pages.WINDOWS_PAGE, dropdowns["WINDOWS_PAGE-DynamicStyle"]
+assert(style.width == 90 and not style.generator)
+windows:OnShow()
+assert(style.text == L.DYNAMIC_CATEGORY_SIMPLE)
+local refreshed, refresh = false, windows.OnRefresh
+function windows:OnRefresh() refreshed = true; refresh(self) end
+style:ClickItem(style:OpenMenu()[2])
+assert(values["Dynamic:Style"] == 2 and style.text == L.DYNAMIC_CATEGORY_NESTED)
+assert(refreshed and not style:IsMenuOpen())
+style.tooltip(tooltip)
+assert(tooltip.title == L.DYNAMIC_CATEGORY_LABEL)
+values["Dynamic:Style"] = 1
+windows:OnRefresh()
+assert(style.text == L.DYNAMIC_CATEGORY_SIMPLE)
 print("Settings dropdown tests passed.")
