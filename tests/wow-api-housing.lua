@@ -1,0 +1,83 @@
+-- Exercise the actual Decor class and its catalog event handlers with Lua 5.1.
+assert(_VERSION == "Lua 5.1")
+local root = arg[1] or "."
+local function noop() end
+local function loadDecor(build, catalog)
+	local state = {events = {}, cached = {}, searches = {}, attachments = {}}
+	local function register(name, callback) state.events[name] = callback end
+	local env = setmetatable({
+		Enum = {HousingCatalogEntryType = {Decor = 1}, TooltipDataLineType = {None = 0}},
+		C_HousingCatalog = catalog,
+		C_HouseEditor = {IsHouseEditorActive = function() return state.editing end},
+		C_TooltipInfo = {GetOwnedItemByID = function(itemID)
+			assert(itemID == 42)
+			return {lines = {{type = 0, leftText = "Owned 3"}}}
+		end},
+		HOUSING_DECOR_OWNED_COUNT_FORMAT = "Owned %d",
+		IsAltKeyDown = function() return state.alt end,
+	}, {__index = _G})
+	local app = {
+		GameBuildVersion = build,
+		ExtendClass = function(base, name, key, members)
+			assert(base == "Item" and name == "Decor" and key == "decorID")
+			return members
+		end,
+		AddEventHandler = register,
+		AddEventRegistryCallback = register,
+		AddEventRegistration = register,
+		AddSimpleCollectibleSwap = noop,
+		AddGenericFieldConverter = noop,
+		IsAccountCached = function(cache, id)
+			assert(cache == "Decor")
+			return state.cached[id]
+		end,
+		SetThingCollected = function(key, id, owned, refresh)
+			assert(key == "decorID" and owned and refresh)
+			state.cached[id] = true
+		end,
+		SearchAndOpen = function(query) table.insert(state.searches, query) end,
+		ForceAttachTooltip = function(tooltip, ref)
+			assert(tooltip == "tooltip" and ref.type == "decor")
+			table.insert(state.attachments, ref.id)
+		end,
+	}
+	setfenv(assert(loadfile(root .. "/src/Classes/Decor.lua")), env)("AllTheThings", app)
+	state.class = app.CreateDecor
+	return state
+end
+for _, build in ipairs({11509, 20506, 38002, 50504, 16001, 16002}) do
+	local state = loadDecor(build, {})
+	assert(not next(state.class) and not next(state.events), "catalog declarations alone do not enable housing")
+end
+assert(not next(loadDecor(120107, nil).events))
+for _, build in ipairs({120107, 120200}) do
+	local state = loadDecor(build, {})
+	local click = state.events["HousingCatalogEntry.OnInteract"]
+	local show = state.events["HousingCatalogEntry.TooltipCreated"]
+	assert(not state.events.OnRefreshCollections)
+	local frame = {entryInfo = {entryType = 1, recordID = 100, totalNumPlaced = 1}}
+	click(nil, frame, "LeftButton")
+	state.alt = true
+	click(nil, frame, "RightButton")
+	click(nil, frame, "LeftButton")
+	assert(#state.searches == 1 and state.searches[1] == "decor:100")
+	state.editing = true
+	show(nil, frame, "tooltip")
+	assert(not next(state.cached) and not next(state.attachments))
+	state.editing = false
+	for i, field in ipairs({"totalNumPlaced", "totalNumStored", "remainingRedeemable", "itemID"}) do
+		local entry = {entryType = 1, recordID = i, [field] = field == "itemID" and 42 or 1}
+		show(nil, {entryInfo = entry}, "tooltip")
+		assert(state.cached[i] and state.attachments[i] == i and entry.entryID == nil)
+	end
+	for _, entry in ipairs({{}, {entryType = 2, recordID = 7}, {entryType = 1}}) do
+		show(nil, {entryInfo = entry}, "tooltip")
+		click(nil, {entryInfo = entry}, "LeftButton")
+	end
+	assert(#state.attachments == 4 and #state.searches == 1)
+	for _, count in ipairs({0, 4294967295}) do
+		show(nil, {entryInfo = {entryType = 1, recordID = 5, totalNumStored = count}}, "tooltip")
+		assert(not state.cached[5])
+	end
+end
+print("PASS housing catalog entries")
