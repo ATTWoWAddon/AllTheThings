@@ -30,11 +30,15 @@ The projects use three separate solutions:
 `.contrib/src/Blizzard API Harvester/Blizzard API Harvester.sln`, and
 `.contrib/.source/All The Tools.sln`.
 
-Windows workflows such as `Parser.yml` and `Release.yml` run the committed
-`.contrib/.tools/Parser.exe`. The checked-in workflows do not build or publish
-the contributor C# projects from source. The `.contrib/.tools/` directory
-still contains committed executables, managed and native libraries,
-Localization Python scripts, and a JavaScript script for Lua normalization.
+The Windows job in `Release.yml` runs the committed `.contrib/.tools/Parser.exe`
+for both Parser checks and releases. Checks leave Simplify off. Scheduled
+alphas, version tag pushes, and manual runs with `release` selected enable
+Simplify for all eight flavors before packaging. Manual runs default to
+Parser checks.
+
+The `.contrib/.tools/` directory still contains committed executables,
+managed and native libraries, Localization Python scripts, and a JavaScript
+script for Lua normalization.
 Several project outputs still target that directory or the Harvester
 directories.
 
