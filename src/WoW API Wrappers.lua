@@ -284,15 +284,23 @@ AssignAPIWrapper("GetSpellCooldown",
 	end,
 	GetSpellCooldown);
 
-AssignAPIWrapper("GetSpellName",
-	C_Spell and C_Spell.GetSpellName,
-	GetSpellInfo);
+local NativeGetSpellInfo = GetSpellInfo;
+AssignAPIWrapper("GetSpellName", C_Spell and C_Spell.GetSpellName, NativeGetSpellInfo);
 
--- Rank text such as "Apprentice" (empty when the spell has none, nil until the spell data loads)
+-- Header names retry nil while ranks load. An empty string means a cached
+-- spell has no rank and its bare name can be displayed.
 AssignAPIWrapper("GetSpellSubtext",
-	C_Spell and C_Spell.GetSpellSubtext,
+	C_Spell and C_Spell.GetSpellSubtext and function(spell)
+		local text = C_Spell.GetSpellSubtext(spell);
+		if text == "" and C_Spell.IsSpellDataCached and not C_Spell.IsSpellDataCached(spell) then return end
+		return text;
+	end,
 	GetSpellSubtext,
-	app.EmptyFunction);
+	NativeGetSpellInfo and function(spell)
+		local name, rank = NativeGetSpellInfo(spell);
+		if name then return rank or ""; end
+	end,
+	function() return ""; end); -- Clients with no rank API can still display the spell name.
 
 -- GetSpellRank was removed in 11.0
 AssignAPIWrapper("GetSpellRank", GetSpellRank, app.EmptyFunction)

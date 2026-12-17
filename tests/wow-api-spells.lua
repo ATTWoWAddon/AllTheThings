@@ -241,4 +241,31 @@ do
 	local saved = refresh(16002, env)
 	assert(not next(saved), "a partial book must not mix slot providers")
 end
-print("PASS spell knowledge, player and pet spellbooks, Classic and Forever ranks")
+do
+	-- Read the real automatic-header data. A cached bare name would prevent a
+	-- subsequent lookup from displaying the localized profession tier.
+	local cached, text = false, ""
+	local function header(spells, legacy)
+		local env = { C_Spell = spells, GetSpellInfo = legacy }
+		local app = initialize(16002, env)
+		app.Modules = { RetrievingData = {} }
+		app.CreateCache, app.CreateClass = noop, noop
+		loadModule("src/Classes/Header.lua", env, app)
+		return function() return app.GetAutomaticHeaderData(105, "sr").name end
+	end
+	local function name() return "急救" end
+	local read = header({
+		GetSpellName = name,
+		GetSpellSubtext = function() return text end,
+		IsSpellDataCached = function(id) assert(id == 105) return cached end,
+	})
+	assert(read() == nil, "uncached empty subtext must allow a retry")
+	cached, text = true, " 中級 "
+	assert(read() == "急救 (中級)")
+	text = ""
+	assert(read() == "急救", "cached empty subtext is an unranked spell")
+	assert(header({ GetSpellName = name })() == "急救", "client lacks subtext")
+	assert(header({ GetSpellName = name }, function() return "急救", "中級" end)() == "急救 (中級)")
+end
+
+print("PASS spell knowledge, spellbooks, ranks and pending header text")
