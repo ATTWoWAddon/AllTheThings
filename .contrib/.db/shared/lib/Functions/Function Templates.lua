@@ -27,13 +27,15 @@ FUNCTION_TEMPLATES = {
 			ExportDB.OnInitDB[OnInitName] = [[~function(t)
 				local buffs={[]] .. table.concat(buffs, "]=1,[") .. [[]=1};
 				t.ShouldExcludeFromTooltipHelper = function(t)
+					local getBuff = _.WOWAPI.GetBuffDataByIndex;
+					if not getBuff then return true; end
 					local target = UnitExists("mouseover") and "mouseover" or "target";
 					for i=1,10,1 do
-						local id = select(10, UnitBuff(target,i));
-						if id then
-							if buffs[id] then return false; end
-						else
-							break;
+						local aura = getBuff(target, i);
+						if not _.WOWAPI.issecretvalue(aura) then
+							if not aura then break; end
+							local id = aura.spellId;
+							if not _.WOWAPI.issecretvalue(id) and buffs[id] then return false; end
 						end
 					end
 					return true;
