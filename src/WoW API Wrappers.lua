@@ -327,7 +327,11 @@ AssignAPIWrapper("IsSpellKnownOrOverridesKnown",
 		return InBook(id, IsPetBank(bank) and SpellBank.Pet or SpellBank.Player, true);
 	end,
 	LegacySpellPredicate(IsSpellKnownOrOverridesKnown), UnknownSpell);
-AssignAPIWrapper("GetNumSpellTabs", C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines, GetNumSpellTabs);
+-- A line's offsets are only valid for slots from the same spellbook.
+local ModernBook = C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines
+	and C_SpellBook.GetSpellBookSkillLineInfo and C_SpellBook.GetSpellBookItemInfo and SpellBank and C_SpellBook;
+lib.GetNumSpellTabs = false;
+AssignAPIWrapper("GetNumSpellTabs", ModernBook and ModernBook.GetNumSpellBookSkillLines, GetNumSpellTabs);
 AssignAPIWrapper("GetSpellTabInfo", C_SpellBook and C_SpellBook.GetSpellBookSkillLineInfo, GetSpellTabInfo)
 
 -- Aura APIs

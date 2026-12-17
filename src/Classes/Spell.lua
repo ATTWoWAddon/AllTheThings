@@ -228,11 +228,11 @@ do
 		for specID,spellID in pairs(app.SkillDB.SpecializationSpells) do
 			GetSpellName(spellID);
 		end
-		if app.IsClassic and GetSpellTabInfo then
+		if app.IsClassic and GetNumSpellTabs and GetSpellTabInfo then
 			local lastSpellName, currentSpellRank, lastSpellRank = "", 1, 1;
 			local GetSpellRank = app.WOWAPI.GetSpellRank
 			local GetSpellInfo = GetSpellInfo
-			for spellTabIndex=1,GetNumSpellTabs() do
+			for spellTabIndex=1,(GetNumSpellTabs() or 0) do
 				local offset, numSlots = select(3, GetSpellTabInfo(spellTabIndex));
 				for spellIndex=offset+1,offset+numSlots do
 					local spellName, _, _, _, _, _, spellID = GetSpellInfo(spellIndex, BOOKTYPE_SPELL);
@@ -257,7 +257,8 @@ do
 					end
 				end
 			end
-		elseif app.IsForever and C_SpellBook and C_SpellBook.GetSpellBookItemInfo and C_SpellBook.GetSpellBookSkillLineInfo then
+		elseif app.IsForever and C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines
+			and C_SpellBook.GetSpellBookItemInfo and C_SpellBook.GetSpellBookSkillLineInfo then
 			-- Forever's spellbook only lists the highest known rank of each spell (e.g. Maul "Rank 7"),
 			-- so record that rank so the lower ranks in the database count as known too
 			local GetSpellBookItemInfo, GetSpellBookSkillLineInfo = C_SpellBook.GetSpellBookItemInfo, C_SpellBook.GetSpellBookSkillLineInfo

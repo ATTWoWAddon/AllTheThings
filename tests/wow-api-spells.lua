@@ -12,7 +12,6 @@ local function initialize(build, env)
 	env.GetBuildInfo = function() return nil, nil, nil, build end
 	-- The spell class binds these APIs even for knowledge-only tests.
 	env.GetSpellTabInfo = env.GetSpellTabInfo or noop
-	env.GetNumSpellTabs = env.GetNumSpellTabs or function() return 0 end
 	env.GetSpellLink, env.GetSpellTexture = noop, noop
 	env.C_Spell = env.C_Spell or {}
 	env.C_Spell.GetSpellName = env.C_Spell.GetSpellName or noop
@@ -139,4 +138,15 @@ do
 	assert(initialize(11509, {}).WOWAPI.IsPlayerSpell(1) == false)
 end
 
-print("PASS player, pet, override and Phoenix spell knowledge")
+do
+	local function count() return 3 end
+	local book = {GetNumSpellBookSkillLines = count, GetSpellBookSkillLineInfo = noop, GetSpellBookItemInfo = noop}
+	local env = {C_SpellBook = book, Enum = {SpellBookSpellBank = banks}, GetNumSpellTabs = rejectLegacy}
+	assert(initialize(16001, env).WOWAPI.GetNumSpellTabs() == 3)
+	book.GetSpellBookItemInfo = nil
+	env.GetNumSpellTabs = function() return 2 end
+	assert(initialize(11509, env).WOWAPI.GetNumSpellTabs() == 2, "require a matching slot reader")
+	env.GetNumSpellTabs = nil
+	assert(initialize(16002, env).WOWAPI.GetNumSpellTabs == false)
+end
+print("PASS spell knowledge and spellbook counts")
