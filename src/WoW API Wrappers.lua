@@ -43,15 +43,19 @@ app.WOWAPI = lib;
 local function AssignAPIWrapper(name, ...)
 	for i = 1, select("#", ...) do
 		local api = select(i, ...)  -- Get API Function
-		if api then
-			if rawget(lib, name) then
+		if type(api) == "function" then
+			if app.print and rawget(lib, name) then
 				app.print("Warning: existing ATT.WOWAPI replaced!", name)
 			end
 			lib[name] = api
 			return  -- Return immediately after successful assignment.
 		end
 	end
-	app.print("No valid function for", name)  -- If no valid function is found, print an error message.
+	-- Wrappers load before lib/Print.lua. An explicit false marks an optional
+	-- binding. Missing required APIs still raise an error on access via __index.
+	if app.print and rawget(lib, name) ~= false then
+		app.print("No valid function for", name)
+	end
 end
 
 -- System Level APIs
