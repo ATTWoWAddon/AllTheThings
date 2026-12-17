@@ -18,6 +18,7 @@ for i,mapID in ipairs({
 		-- #endif
 		-- #if CLASSIC_ANNIVERSARY
 		1463,	-- Eastern Kingdoms (Classic Anniversary taxi map)
+		1464,	-- Kalimdor (Classic Anniversary taxi map)
 		-- #endif
 		-- #if AFTER WRATH
 		ICECROWN,			-- Icecrown (All of Northrend)
