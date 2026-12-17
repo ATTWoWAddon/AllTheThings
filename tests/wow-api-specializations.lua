@@ -72,4 +72,36 @@ for _, mode in ipairs({"modern", "legacy", "missing"}) do
 		assert(current == "Manual" and not announce, "restore the previous profile")
 	end
 end
-print("PASS automatic specialization profiles")
+local choices = section("Settings/Pages/Profiles.lua", "local AutomaticSituations =", "local function GetAutomaticChoices")
+for _, mode in ipairs({"modern", "legacy", "missing", "no spec", "no class", "no label", "no rows"}) do
+	local function count(id)
+		assert(id == 9)
+		if mode ~= "no rows" then return 3 end
+	end
+	local env = client(120107, {
+		L = {},
+		C_SpecializationInfo = {
+			GetSpecialization = mode ~= "no spec" and noop or nil,
+			GetNumSpecializationsForClassID = mode ~= "legacy" and mode ~= "missing" and count or nil,
+		},
+		GetNumSpecializationsForClassID = mode == "legacy" and count or nil,
+		UnitClass = function()
+			if mode ~= "no class" then return "Warlock", "WARLOCK", 9 end
+		end,
+		GetSpecializationInfoForClassID = function(id, index)
+			assert(id == 9)
+			if index ~= 2 then return 100 + index, "Spec " .. index end
+		end,
+	})
+	if mode == "no label" then env.GetSpecializationInfoForClassID = nil end
+	env.GetNumSpecializationsForClassID = unexpected
+	local list = setfenv(assert(loadstring(choices .. "return AutomaticSituations", "@profile choices")), env)()
+	assert(list[1][1] == "dungeon" and list[2][1] == "raid" and list[3][1] == "pvp")
+	if mode == "modern" or mode == "legacy" then
+		assert(#list == 5 and list[4][1] == "spec1" and list[4][2] == "Spec 1")
+		assert(list[5][1] == "spec3" and list[5][2] == "Spec 3")
+	else
+		assert(#list == 3)
+	end
+end
+print("PASS automatic specialization profiles and class choices")
