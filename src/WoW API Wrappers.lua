@@ -302,6 +302,24 @@ AssignAPIWrapper("GetSpellSubtext",
 	end,
 	function() return ""; end); -- Clients with no rank API can still display the spell name.
 
+-- A localized name can resolve to an override or a different rank. Only
+-- return an exact match so ATT can try its explicit ranked aliases otherwise.
+local ResolveSpellID = C_Spell and C_Spell.GetSpellIDForSpellIdentifier;
+AssignAPIWrapper("GetSpellIDForNameAndRank",
+	(ResolveSpellID or NativeGetSpellInfo) and function(name, rank)
+		if not name or name == "" or not rank or rank == "" then return end
+		if ResolveSpellID then
+			local id = ResolveSpellID(name .. "(" .. rank .. ")");
+			if id and lib.GetSpellName(id) == name and lib.GetSpellSubtext(id) == rank then return id; end
+		end
+		if NativeGetSpellInfo then
+			-- Classic also accepts a separate rank and returns the ID in position seven.
+			local found, subtext, _, _, _, _, id = NativeGetSpellInfo(name, rank);
+			if found == name and subtext == rank then return id; end
+		end
+	end,
+	app.EmptyFunction);
+
 -- GetSpellRank was removed in 11.0
 AssignAPIWrapper("GetSpellRank", GetSpellRank, app.EmptyFunction)
 

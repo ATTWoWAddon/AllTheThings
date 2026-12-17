@@ -268,4 +268,79 @@ do
 	assert(header({ GetSpellName = name }, function() return "急救", "中級" end)() == "急救 (中級)")
 end
 
-print("PASS spell knowledge, spellbooks, ranks and pending header text")
+local function rankedSpells()
+	local subtext = {[101] = "等級 1", [102] = "等級 2", [104] = "初級", [105] = "中級"}
+	return {C_Spell = {
+		GetSpellName = spellName,
+		GetSpellSubtext = function(id) return subtext[id] end,
+		GetSpellIDForSpellIdentifier = function(identifier)
+			if identifier == "杖擊(等級 1)" then return 101 end
+			if identifier == "急救(中級)" then return 105 end
+			-- A bare-name override can yield a plausible ID with the wrong rank.
+			return 102
+		end,
+	}}
+end
+do
+	local env = rankedSpells()
+	local api = initialize(16002, env).WOWAPI
+	assert(api.GetSpellIDForNameAndRank("杖擊", "等級 1") == 101)
+	assert(api.GetSpellIDForNameAndRank("急救", "中級") == 105)
+	assert(not api.GetSpellIDForNameAndRank("杖擊", "等級 9"))
+	assert(not api.GetSpellIDForNameAndRank("別名", "等級 2"))
+	assert(not api.GetSpellIDForNameAndRank("急救", ""))
+	env.C_Spell.GetSpellSubtext = noop
+	assert(not api.GetSpellIDForNameAndRank("急救", "中級"), "do not guess an uncached rank")
+	local function legacy(name, rank)
+		assert(name == "急救" and rank)
+		return name, "初級", nil, nil, nil, nil, 104
+	end
+	for _, client in ipairs({{}, rankedSpells()}) do
+		client.GetSpellInfo = legacy
+		local resolve = initialize(11509, client).WOWAPI.GetSpellIDForNameAndRank
+		assert(resolve("急救", "初級") == 104)
+		assert(not resolve("急救", "大師級"))
+	end
+end
+
+do
+	-- Real Classic recipe caching, including the reagent-to-recipe index.
+	local env = rankedSpells()
+	env.AllTheThingsAD = {}
+	env.GetItemInfoInstant = function(link) return tonumber(link) end
+	env.CraftFrame = { IsVisible = function() return true end }
+	env.GetCraftDisplaySkillLine = function() return "急救" end
+	env.GetNumCrafts = function() return 6 end
+	env.GetCraftInfo = function(index)
+		if index == 1 then return "急救", "中級", "easy" end
+		if index == 2 then return "杖擊", "等級 9", "none" end
+		if index == 3 then return "別名", "特殊", "none" end
+		if index == 4 then return "無等級", nil, "none" end
+		if index == 5 then return nil, "中級", "easy" end
+		return "零等級", "", "none"
+	end
+	env.GameTooltip = { SetCraftSpell = noop }
+	env.ATTCNPCHarvester = { GetItem = function() return nil, "800" end }
+	env.GetCraftNumReagents = function() return 1 end
+	env.GetCraftReagentItemLink = function() return "801" end
+	env.GetCraftReagentInfo = function() return nil, nil, 3 end
+	local app = initialize(11509, env)
+	app.L, app.CurrentCharacter = {}, { Spells = {} }
+	app.SpellNameToSpellID = { ["急救"] = 104, ["杖擊"] = 102, ["別名 (特殊)"] = 44153, ["無等級"] = 77, ["零等級"] = 78 }
+	app.SkillDB = { SkillToSpell = {} }
+	app.GetFieldContainer = function() return {} end
+	app.SetThingCollected = function(_, id) app.CurrentCharacter.Spells[id] = true end
+	app.AddEventHandler, app.CreateRawText = noop, noop
+	local window = { SetMovable = noop, SetClampedToScreen = noop, AddEventHandler = noop,
+		SetData = noop, RegisterEvent = noop }
+	app.CreateWindow = function(_, _, definition) definition.OnInit(window, {}) end
+	loadModule("src/UI/Windows/Tradeskills.lua", env, app)
+	window:CacheRecipes()
+	local known = app.CurrentCharacter.Spells
+	assert(known[105] and not known[104] and not known[102])
+	assert(known[44155] and known[77] and known[78], "craft alias and correction, unranked craft")
+	local reagent = env.AllTheThingsAD.Reagents[801]
+	assert(reagent[1][105] == 3 and reagent[2][800] == 3)
+end
+
+print("PASS spell knowledge, spellbooks, localized rank matching and craft caches")
