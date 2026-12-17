@@ -196,4 +196,43 @@ do
 	aura = {spellId = 463943}
 	assert(not canReport())
 end
-print("PASS WoW API callbacks, time formatting, cooldowns and player auras")
+do
+	templates.OnInit.GenerateShouldExcludeFromTooltipForBuffs(123, 456)
+	local source = exports.OnInitDB.ShouldExcludeFromTooltipForBuffs_123_456
+	local secret = setmetatable({}, {__index = function() error("secret buff") end})
+	for _, mode in ipairs({"modern", "legacy", "missing"}) do
+		local buffs, mouseover, last = {}, true, 0
+		local function getBuff(unit, index, filter)
+			assert(unit == (mouseover and "mouseover" or "target"))
+			assert(index <= 10 and filter == nil)
+			last = index
+			return buffs[index]
+		end
+		local function legacy(...)
+			local aura = getBuff(...)
+			if aura then return "Buff", nil, nil, nil, nil, nil, nil, nil, nil, aura.spellId end
+		end
+		local env = {
+			C_UnitAuras = {GetBuffDataByIndex = mode == "modern" and getBuff or nil},
+			UnitBuff = mode == "modern" and rejectLegacy or mode == "legacy" and legacy or nil,
+			UnitExists = function(unit) assert(unit == "mouseover") return mouseover end,
+			issecretvalue = function(value) return value == secret end,
+		}
+		client(50504, env)
+		local exclude = callback(source, env)({}).ShouldExcludeFromTooltipHelper
+		assert(exclude() and last == (mode == "missing" and 0 or 1))
+		if mode ~= "missing" then
+			buffs = {{spellId = secret}, {spellId = 456}}
+			assert(not exclude() and last == 2, "a hidden buff is not the end of the list")
+			mouseover = false
+			if mode == "modern" then buffs[1] = secret end
+			assert(not exclude())
+			for i = 1, 10 do buffs[i] = {spellId = i} end
+			buffs[11] = {spellId = 123}
+			assert(exclude() and last == 10)
+			buffs[10] = buffs[11]
+			assert(not exclude() and last == 10)
+		end
+	end
+end
+print("PASS WoW API callbacks, time formatting, cooldowns and auras")

@@ -299,6 +299,15 @@ local C_UnitAuras = C_UnitAuras;
 -- A missing lookup must not be mistaken for a confirmed missing aura.
 lib.GetPlayerAuraBySpellID = false;
 AssignAPIWrapper("GetPlayerAuraBySpellID", C_UnitAuras and C_UnitAuras.GetPlayerAuraBySpellID, GetPlayerAuraBySpellID);
+local UnitBuff = UnitBuff;
+lib.GetBuffDataByIndex = false;
+AssignAPIWrapper("GetBuffDataByIndex",
+	C_UnitAuras and C_UnitAuras.GetBuffDataByIndex,
+	UnitBuff and function(unit, index, filter)
+		local name, _, _, _, _, _, _, _, _, spellID = UnitBuff(unit, index, filter);
+		if not lib.issecretvalue(name) and not name then return end
+		return { name = name, spellId = spellID };
+	end);
 
 ---@diagnostic enable: deprecated
 
