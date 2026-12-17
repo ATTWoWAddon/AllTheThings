@@ -1833,6 +1833,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				races = { HUMAN },
 				classes = { PALADIN },
 				lvl = 12,
+				collectible = false,	-- the server never flags this quest as completed
 			}),
 			q(1642, {	-- The Tome of Divinity (3/10)
 				sourceQuest = 1641,	-- The Tome of Divinity (2/10)

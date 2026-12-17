@@ -11411,7 +11411,7 @@ q(2998,{altQuests={1787,3681},c={2},coords={
 [1429]={{41,66}}},lvl=12,qgs={927},races={1}}),
 q(3681,{altQuests={1787,2998},c={2},coords={
 [1455]={{23.4,6.2}}},lvl=12,qgs={5149},races={1}}),
-q(1641,{altQuests={1787},c={2},coords={
+q(1641,{altQuests={1787},c={2},collectible=false,coords={
 [1453]={{50.5,47.5}}},lvl=12,qgs={6171},races={1},sourceQuests={2998,3681}}),
 q(1642,{c={2},coords={
 [1453]={{50.5,47.5}}},lvl=12,qss={6775},races={1},sourceQuests={1641}}),
