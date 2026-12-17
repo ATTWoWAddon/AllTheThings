@@ -270,6 +270,23 @@ AssignAPIWrapper("GetAddOnMetadata", C_AddOns and C_AddOns.GetAddOnMetadata, Get
 local ChatFrameUtil = ChatFrameUtil;
 lib.InsertChatLink = false; -- Optional when the client has no chat insertion API.
 AssignAPIWrapper("InsertChatLink", ChatFrameUtil and ChatFrameUtil.InsertLink, ChatEdit_InsertLink);
+
+-- TIME_PLAYED_MSG calls Blizzard's display function directly. Wrap the
+-- current handler when Account Management loads so earlier hooks survive.
+local function TimePlayedHook(owner, key)
+	if not (owner and owner[key]) then return end
+	return function(handler)
+		local display = owner[key];
+		owner[key] = function(...)
+			return handler(display, ...);
+		end
+	end
+end
+AssignAPIWrapper("WrapDisplayTimePlayed",
+	TimePlayedHook(ChatFrameUtil, "DisplayTimePlayed"),
+	TimePlayedHook(_G, "ChatFrame_DisplayTimePlayed"),
+	app.EmptyFunction);
+
 -- Merchant information uses the modern table contract on every client.
 AssignAPIWrapper("GetMerchantItemInfo",
 	C_MerchantFrame and C_MerchantFrame.GetItemInfo,
