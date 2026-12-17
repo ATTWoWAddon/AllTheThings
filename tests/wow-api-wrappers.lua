@@ -141,4 +141,23 @@ do
 		end
 	end
 end
+do
+	local path = "src/Settings/Pages/Features - Commands.lua"
+	local code = section(path, "local OpenChat =", "local ROW_GAP")
+		.. section(path, 'row:SetScript("OnClick"', "row.OnTooltip")
+	for _, mode in ipairs({"modern", "legacy", "missing"}) do
+		local text, click
+		local function open(command) text = command end
+		local api = initialize({
+			ChatFrameUtil = {OpenChat = mode == "modern" and open or nil},
+			ChatFrame_OpenChat = mode == "modern" and rejectLegacy or mode == "legacy" and open or nil,
+		})
+		local row = {SetScript = function(_, _, handler) click = handler end}
+		local env = {row = row, entry = {command = "/att"}, app = {WOWAPI = api}}
+		setfenv(assert(loadstring(code, "@" .. path)), env)()
+		equal(text, nil, "opening the page does not execute a command")
+		click()
+		equal(text, mode ~= "missing" and "/att " or nil, mode .. " command prompt")
+	end
+end
 print("WoW API wrapper tests passed: " .. total .. " assertions")

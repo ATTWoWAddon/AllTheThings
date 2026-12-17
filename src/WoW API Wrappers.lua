@@ -270,6 +270,8 @@ AssignAPIWrapper("GetAddOnMetadata", C_AddOns and C_AddOns.GetAddOnMetadata, Get
 local ChatFrameUtil = ChatFrameUtil;
 lib.InsertChatLink = false; -- Optional when the client has no chat insertion API.
 AssignAPIWrapper("InsertChatLink", ChatFrameUtil and ChatFrameUtil.InsertLink, ChatEdit_InsertLink);
+lib.OpenChat = false; -- Command help is still useful when chat is unavailable.
+AssignAPIWrapper("OpenChat", ChatFrameUtil and ChatFrameUtil.OpenChat, ChatFrame_OpenChat);
 
 -- TIME_PLAYED_MSG calls Blizzard's display function directly. Wrap the
 -- current handler when Account Management loads so earlier hooks survive.
