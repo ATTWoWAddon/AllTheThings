@@ -2046,7 +2046,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(6964, {	-- The Reason for the Season (Horde)
 			qg = 9550,	-- Furmund
-			coord = { 51.0, 71.1, ORGRIMMAR },
+			coords = {
+				-- #if AFTER CATA
+				{ 51.0, 71.1, ORGRIMMAR },
+				-- #else
+				{ 51.1, 64.9, ORGRIMMAR },
+				-- #endif
+			},
 			races = HORDE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
