@@ -465,12 +465,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				},
 			}),
 			n(8301, {	-- Clack the Reaver
-				isBounty = true,
 				coords = {
 					{ 51.0, 24.8, MAP.BLASTED_LANDS },
 					{ 47.0, 40.2, MAP.BLASTED_LANDS },
 					{ 53.4, 39.4, MAP.BLASTED_LANDS },
 					{ 61.6, 35.8, MAP.BLASTED_LANDS },
+				},
+				groups = {
+					i(282023, {	-- Clack's Claw
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(8302, {	-- Deatheye

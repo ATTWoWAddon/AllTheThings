@@ -6594,7 +6594,6 @@ s(313039)/i(281733),	-- Restored Wand
 s(313040)/i(281732),	-- Restored Bow
 s(313041)/i(281731),	-- Restored Buckler
 s(313042)/i(281730),	-- Restored Bauble
-s(313058)/i(282023),	--
 s(313059)/i(282027),	--
 s(313087)/i(282294),	-- Guild Tabard
 s(313425)/i(282546),	--

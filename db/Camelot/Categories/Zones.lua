@@ -13338,7 +13338,8 @@ n(8298,{coords={
 i(282019,{awp=16001,f=51,lvl=51}),
 i(19260,{spellID=23678})}}),
 n(8301,{coords={
-[1419]={{47,40.2},{51,24.8},{53.4,39.4},{61.6,35.8}}},isBounty=1}),
+[1419]={{47,40.2},{51,24.8},{53.4,39.4},{61.6,35.8}}},g={
+s(313058,282023,{awp=16001,f=34,lvl=50})}}),
 n(8302,{coords={
 [1419]={{45.4,26.4},{47.8,19.6}}},g={
 s(313055,282020,{awp=16001,f=27,lvl=46})}}),
@@ -17937,8 +17938,7 @@ qo(3,{coords={
 [1421]={{58,69.8}}},providers={{"n",212753}}}),
 i(281673,{b=1,f=52})}}),
 q(95884,{awp=16001,coords={
-[1421]={{57.12,71.02}}},lvl=20,qss={271343},r=1,g={
-qo(1,{crs={1973,1974},providers={{"i",271343}}})}}),
+[1421]={{57.12,71.02}}},lvl=20,qss={271343},r=1}),
 q(95883,{awp=16001,coords={
 [1421]={{58.1,69.8}}},lvl=20,providers={{"o",645153}},r=1,sourceQuests={95884},g={
 qo(1,{crs={1973,1974},providers={{"i",271350}}})}}),
@@ -18063,6 +18063,7 @@ i(3173,{coords={
 [1421]={{52,40.4}}},crs={1778,1797}}),
 s(157899,4767,{crs={3578},description="This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",f=4,loc=44}),
 s(158037,5110,{crs={1867,1888,1889,1912,1913,1914,1915,1920,2120,3577,3578},description="This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",f=4,loc=42,lvl=13}),
+i(271343,{b=1,crs={1973,1974},lvl=20}),
 r(6686,{crs={3530,3531},itemID=5771,learnedAt=50,requireSkill=197,skillID=2948})})}}),
 m(1434,{icon=236844,lore="The Stranglethorn Vale is a vast jungle south of Duskwood.\n\nJungle trolls patrol this steaming rainforest. Ancient Gurubashi trolls once ruled the region, and the ruins of their great cities crumble in the jungle's heat and growth. Naga hunt along the coast and vicious animals and plants, including the eponymous strangle-thorns, make travel dangerous. The Arena, a center for gladiatorial games set in a ruined Gurubashi fighting stadium, draws shady characters of all races. The Blackwater Raiders, a vile group of pirates, make their home in Booty Bay, on the Stranglethorn's southern coast.",g={
 h(-12,{
