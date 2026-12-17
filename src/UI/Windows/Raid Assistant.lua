@@ -619,7 +619,7 @@ app:CreateWindow("RaidAssistant", {
 		end
 
 		-- If Loot Spec exists, we have the ability to change the player's current loot specialization.
-		if GetLootSpecialization and SetLootSpecialization and app.GameBuildVersion >= 50000 then
+		if GetLootSpecialization and SetLootSpecialization and GetSpecialization and app.GameBuildVersion >= 50000 then
 			self:RegisterEvent("PLAYER_LOOT_SPEC_UPDATED");
 			local function switchLootSpecialization(row, button)
 				SetLootSpecialization(row.ref.id);
