@@ -102,6 +102,9 @@ app.config text eol=lf
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf
 
+# Generator test sources
+/.contrib/generator-tests/*.py text eol=lf
+
 # Parser test sources
 /.contrib/src/Parser/tests/*.cs text eol=lf
 # Preserve native third-party and generated C# line endings
