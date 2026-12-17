@@ -4,6 +4,10 @@ UI_BOUNTY_WINDOW = createHeader({
 	export = true,
 	-- #if AFTER 8.0.1
 	icon = 2125377,
+	-- #elseif AFTER WRATH
+	icon = 236188,
+	-- #elseif AFTER TBC
+	icon = 132212,	-- Ability_Hunter_SniperShot (the TBC client has no Ability_Hunter_MarkedForDeath)
 	-- #else
 	icon = 236188,
 	-- #endif
