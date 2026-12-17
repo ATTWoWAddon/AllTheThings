@@ -16,6 +16,11 @@ for i,mapID in ipairs({
 		AZUREMYST_ISLE,	-- Azuremyst Isle (and Bloodmyst)
 		HELLFIRE_PENINSULA,	-- Hellfire Peninsula (All of Outland)
 		-- #endif
+		-- #if AFTER TBC
+		-- #if BEFORE WRATH
+		1463,	-- Eastern Kingdoms (TBC Anniversary 2.5.5 taxi map)
+		-- #endif
+		-- #endif
 		-- #if AFTER WRATH
 		ICECROWN,			-- Icecrown (All of Northrend)
 		-- #endif
