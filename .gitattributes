@@ -102,6 +102,9 @@ app.config text eol=lf
 # VS Code workspace configuration
 /.vscode/*.json text eol=lf
 
+# File hygiene checker and tests
+/.contrib/file-hygiene/*.py text eol=lf
+
 # Generator test sources
 /.contrib/generator-tests/*.py text eol=lf
 
