@@ -297,9 +297,6 @@ AssignAPIWrapper("GetSpellSubtext",
 -- GetSpellRank was removed in 11.0
 AssignAPIWrapper("GetSpellRank", GetSpellRank, app.EmptyFunction)
 
--- These two functions behave drastically-differently. They are not a direct swap without proper handling
--- AssignAPIWrapper("GetSpellInfo", C_Spell and C_Spell.GetSpellInfo, GetSpellInfo)
-
 -- SpellBook APIs
 local C_SpellBook = C_SpellBook
 local SpellBank = Enum and Enum.SpellBookSpellBank;
@@ -342,6 +339,18 @@ AssignAPIWrapper("GetSpellTabInfo",
 			line.isGuild, line.offSpecID, line.shouldHide, line.specID;
 	end,
 	GetSpellTabInfo);
+
+lib.GetSpellBookItemName = false;
+AssignAPIWrapper("GetSpellBookItemName",
+	ModernBook and function(index, bookType)
+		local bank = bookType == "pet" and SpellBank.Pet or SpellBank.Player;
+		local item = ModernBook.GetSpellBookItemInfo(index, bank);
+		if not item or not item.spellID or item.isOffSpec then return end
+		local types = Enum.SpellBookItemType;
+		if types and (item.itemType == types.FutureSpell or item.itemType == types.Flyout) then return end
+		return item.name, item.subName, item.spellID;
+	end,
+	GetSpellBookItemName);
 
 -- Aura APIs
 local C_UnitAuras = C_UnitAuras;
