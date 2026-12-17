@@ -821,7 +821,7 @@ ach(62034)}),
 h(-31,{
 faction(2765,{icon=456570,maps={2482}})}),
 h(-45,{
-q(99600,{sourceQuests={93314}}),
+q(99600,{qgs={278025},sourceQuests={93314}}),
 q(93314,{awp=16001,qgs={278025}}),
 q(99602,{awp=16001,description="Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",g={
 qo(1,{providers={{"n",250079}}}),
