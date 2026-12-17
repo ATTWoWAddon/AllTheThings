@@ -51,7 +51,7 @@ local IsSpellKnownHelper
 if app.GameBuildVersion >= 110200 then
 	IsSpellKnownHelper = function(spellID)
 		if IsSpellKnown(spellID)
-			or IsSpellKnown(spellID, 1)
+			or IsSpellKnown(spellID, true)
 			or IsSpellKnownOrOverridesKnown(spellID, 0, true)
 			or IsSpellKnownOrOverridesKnown(spellID, 1, true)
 			or SpellQuestOverrides[spellID] then
@@ -63,7 +63,7 @@ else
 	IsSpellKnownHelper = function(spellID)
 		if IsPlayerSpell(spellID)
 			or IsSpellKnown(spellID)
-			or IsSpellKnown(spellID, 1)
+			or IsSpellKnown(spellID, true)
 			or IsSpellKnownOrOverridesKnown(spellID, 0, true)
 			or IsSpellKnownOrOverridesKnown(spellID, 1, true)
 			or SpellQuestOverrides[spellID] then
