@@ -40,4 +40,22 @@ do
 	assert(legacy.IsSpellKnown(9, true) and legacy.IsSpellKnown(9, 1))
 	assert(not legacy.IsSpellKnown(9, 0))
 end
-print("PASS spell knowledge and bank conversion")
+do
+	local modern = initialize(16001, {
+		Enum = {SpellBookSpellBank = banks},
+		C_SpellBook = {IsSpellInSpellBook = function(id, bank, overrides)
+			assert(overrides == true)
+			return id == bank
+		end},
+		IsSpellKnownOrOverridesKnown = rejectLegacy,
+	}).WOWAPI
+	assert(modern.IsSpellKnownOrOverridesKnown(8))
+	assert(modern.IsSpellKnownOrOverridesKnown(9, true))
+	assert(not modern.IsSpellKnownOrOverridesKnown(9, banks.Player))
+	local legacy = initialize(11509, {
+		IsSpellKnownOrOverridesKnown = function(_, pet) return pet end,
+	}).WOWAPI
+	assert(legacy.IsSpellKnownOrOverridesKnown(1, 0) == false)
+	assert(legacy.IsSpellKnownOrOverridesKnown(1, true) == true)
+end
+print("PASS spell knowledge, bank conversion and overrides")

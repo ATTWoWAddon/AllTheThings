@@ -318,7 +318,12 @@ AssignAPIWrapper("IsSpellKnown",
 		return IsKnown(id, IsPetBank(bank) and SpellBank.Pet or SpellBank.Player);
 	end,
 	LegacySpellPredicate(IsSpellKnown), UnknownSpell);
-AssignAPIWrapper("IsSpellKnownOrOverridesKnown", C_SpellBook and C_SpellBook.IsSpellInSpellBook , IsSpellKnownOrOverridesKnown);
+local InBook = C_SpellBook and C_SpellBook.IsSpellInSpellBook;
+AssignAPIWrapper("IsSpellKnownOrOverridesKnown",
+	InBook and SpellBank and function(id, bank)
+		return InBook(id, IsPetBank(bank) and SpellBank.Pet or SpellBank.Player, true);
+	end,
+	LegacySpellPredicate(IsSpellKnownOrOverridesKnown), UnknownSpell);
 AssignAPIWrapper("GetNumSpellTabs", C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines, GetNumSpellTabs);
 AssignAPIWrapper("GetSpellTabInfo", C_SpellBook and C_SpellBook.GetSpellBookSkillLineInfo, GetSpellTabInfo)
 
