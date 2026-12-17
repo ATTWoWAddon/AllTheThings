@@ -31,11 +31,9 @@ end
 api.FACTION_RACES = FACTION_RACES
 
 local remainingTurnIns, totalTurnIns;
--- Diplomacy (Human racial, +10% reputation) only exists in some game versions,
--- so check for the spell itself instead of the race.
-local IsPlayerSpell = IsPlayerSpell;
+-- Only grant the 10% bonus on clients where the Human player knows Diplomacy.
 local function HasDiplomacy()
-	return app.RaceIndex == 1 and IsPlayerSpell and IsPlayerSpell(20599) or false;
+	return app.RaceIndex == 1 and app.WOWAPI.IsPlayerSpell(20599) or false;
 end
 api.CalculateRemainingTurnIns = function(reputation, repPerTurnIn, maxReputation)
 	if HasDiplomacy() then repPerTurnIn = repPerTurnIn + (repPerTurnIn * 0.1); end

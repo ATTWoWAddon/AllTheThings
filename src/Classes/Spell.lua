@@ -43,32 +43,20 @@ local SpellQuestOverrides = setmetatable({}, { __index = function(t,key)
 	t[key] = saved
 	return saved
 end})
--- Consolidates some spell checking
----@param spellID number # Spell ID to check for knowledge or linked quest completion.
----@return boolean isKnown
-local IsSpellKnownHelper
--- In 11.2 some spell checking was consolidated
-if app.GameBuildVersion >= 110200 then
-	IsSpellKnownHelper = function(spellID)
-		if IsSpellKnown(spellID)
-			or IsSpellKnown(spellID, true)
-			or IsSpellKnownOrOverridesKnown(spellID)
-			or IsSpellKnownOrOverridesKnown(spellID, true)
-			or SpellQuestOverrides[spellID] then
-			return true
-		end
-	end
-else
-	local IsPlayerSpell = IsPlayerSpell;
-	IsSpellKnownHelper = function(spellID)
-		if IsPlayerSpell(spellID)
-			or IsSpellKnown(spellID)
-			or IsSpellKnown(spellID, true)
-			or IsSpellKnownOrOverridesKnown(spellID)
-			or IsSpellKnownOrOverridesKnown(spellID, true)
-			or SpellQuestOverrides[spellID] then
-			return true
-		end
+-- Modern IsSpellKnown already includes temporary player abilities.
+-- Only a distinct legacy IsPlayerSpell needs a separate query.
+local IsPlayerSpell = app.WOWAPI.IsPlayerSpell;
+local checkPlayerSeparately = IsPlayerSpell ~= IsSpellKnown;
+---@param spellID number
+---@return true|nil # Collection refresh treats any non-nil result as known.
+local function IsSpellKnownHelper(spellID)
+	if (checkPlayerSeparately and IsPlayerSpell(spellID))
+		or IsSpellKnown(spellID)
+		or IsSpellKnown(spellID, true)
+		or IsSpellKnownOrOverridesKnown(spellID)
+		or IsSpellKnownOrOverridesKnown(spellID, true)
+		or SpellQuestOverrides[spellID] then
+		return true
 	end
 end
 app.IsSpellKnownHelper = IsSpellKnownHelper;
