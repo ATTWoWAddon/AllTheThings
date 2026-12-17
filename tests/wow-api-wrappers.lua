@@ -19,6 +19,14 @@ local function initialize(globals, interface, app)
 	return app.WOWAPI, env
 end
 local function rejectLegacy() error("Deprecated fallback was selected despite a modern API") end
+local function section(path, first, after)
+	local file = assert(io.open(root .. "/" .. path, "r"))
+	local source = file:read("*a")
+	file:close()
+	local start = assert(source:find(first, 1, true), first)
+	local stop = assert(source:find(after, start, true), after)
+	return source:sub(start, stop - 1)
+end
 local sentinel = {}
 do
 	-- The TOC loads the wrappers before ATT's print helper.
@@ -94,5 +102,43 @@ do
 	local nativeInfo = function() return 321 end
 	equal(initialize({GetSpecializationInfo = nativeInfo}, 50504).GetSpecializationInfo, nativeInfo)
 	equal(initialize({}).GetSpecializationInfo, false, "missing specialization data remains unavailable")
+end
+do
+	local path = "src/UI/Windows/Account Management.lua"
+	local played = section(path, "local suppressTimePlayed", "-- Module locals")
+	for _, mode in ipairs({"modern", "legacy", "missing"}) do
+		local globals = {ChatFrameUtil = {}}
+		local owner = mode == "modern" and globals.ChatFrameUtil or globals
+		local key = mode == "modern" and "DisplayTimePlayed" or "ChatFrame_DisplayTimePlayed"
+		if mode ~= "missing" then owner[key] = rejectLegacy end
+		if mode == "modern" then globals.ChatFrame_DisplayTimePlayed = rejectLegacy end
+		local api, env = initialize(globals)
+		local startup, requestCount, displayCount = nil, 0, 0
+		local app = {WOWAPI = api, RegisterFuncEvent = function() end}
+		function app.AddEventHandler(_, handler) startup = handler end
+		function env.time() return 10000 end
+		function env.RequestTimePlayed() requestCount = requestCount + 1 end
+		-- A second addon can wrap chat between API selection and startup.
+		if mode ~= "missing" then
+			owner[key] = function(...)
+				displayCount = displayCount + 1
+				return ...
+			end
+		end
+		setfenv(assert(loadstring("local app = ...\n" .. played, "@" .. path)), env)(app)
+		startup({}, {}, {})
+		equal(requestCount, 1)
+		if mode == "missing" then
+			equal(owner[key], nil, "no synthetic chat global")
+		else
+			owner[key]("frame", 7, 3)
+			equal(displayCount, 0, "hide ATT's request")
+			local frame, amount, _, last = owner[key]("frame", 12, nil, 4)
+			equal(displayCount, 1, "show the next manual request")
+			equal(frame, "frame")
+			equal(amount, 12)
+			equal(last, 4)
+		end
+	end
 end
 print("WoW API wrapper tests passed: " .. total .. " assertions")
