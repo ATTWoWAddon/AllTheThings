@@ -296,10 +296,9 @@ AssignAPIWrapper("GetSpellTabInfo", C_SpellBook and C_SpellBook.GetSpellBookSkil
 
 -- Aura APIs
 local C_UnitAuras = C_UnitAuras;
-AssignAPIWrapper("GetPlayerAuraBySpellID",
-	C_UnitAuras and C_UnitAuras.GetPlayerAuraBySpellID,
-	GetPlayerAuraBySpellID,
-	app.EmptyFunction);
+-- A missing lookup must not be mistaken for a confirmed missing aura.
+lib.GetPlayerAuraBySpellID = false;
+AssignAPIWrapper("GetPlayerAuraBySpellID", C_UnitAuras and C_UnitAuras.GetPlayerAuraBySpellID, GetPlayerAuraBySpellID);
 
 ---@diagnostic enable: deprecated
 
