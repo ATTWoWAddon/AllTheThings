@@ -302,7 +302,22 @@ AssignAPIWrapper("GetSpellRank", GetSpellRank, app.EmptyFunction)
 
 -- SpellBook APIs
 local C_SpellBook = C_SpellBook
-AssignAPIWrapper("IsSpellKnown", C_SpellBook and C_SpellBook.IsSpellKnown , IsSpellKnown);
+local SpellBank = Enum and Enum.SpellBookSpellBank;
+-- ATT uses a boolean pet flag. Older callers also pass Blizzard's bank
+-- numbers (Player = 0, Pet = 1), and Lua treats 0 as true.
+local PetBank = SpellBank and SpellBank.Pet or 1;
+local function IsPetBank(bank) return bank == true or bank == PetBank; end
+local function LegacySpellPredicate(predicate)
+	if not predicate then return end
+	return function(id, bank) return predicate(id, IsPetBank(bank)); end
+end
+local function UnknownSpell() return false; end
+local IsKnown = C_SpellBook and C_SpellBook.IsSpellKnown;
+AssignAPIWrapper("IsSpellKnown",
+	IsKnown and SpellBank and function(id, bank)
+		return IsKnown(id, IsPetBank(bank) and SpellBank.Pet or SpellBank.Player);
+	end,
+	LegacySpellPredicate(IsSpellKnown), UnknownSpell);
 AssignAPIWrapper("IsSpellKnownOrOverridesKnown", C_SpellBook and C_SpellBook.IsSpellInSpellBook , IsSpellKnownOrOverridesKnown);
 AssignAPIWrapper("GetNumSpellTabs", C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines, GetNumSpellTabs);
 AssignAPIWrapper("GetSpellTabInfo", C_SpellBook and C_SpellBook.GetSpellBookSkillLineInfo, GetSpellTabInfo)
