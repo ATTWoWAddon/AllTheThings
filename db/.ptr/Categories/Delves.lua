@@ -4008,7 +4008,8 @@ o(705955,{description="Can be found behind the 'Locked Doors' inside the Labyrin
 o(705956),
 o(705957,{description="Can be found behind the 'Locked Doors' inside the Labyrinth."}),
 o(705958),
-o(705959,{description="Can be found behind the 'Locked Doors' inside the Labyrinth."})}),
+o(705959,{description="Can be found behind the 'Locked Doors' inside the Labyrinth."}),
+o(696084)}),
 h(-58,{
 n(264886,{sym={{"select","symselector",3,4},{"exclude","itemID",251884,251935,251885}}})}),
 h(-64,{providers={{"o",705929}},g={

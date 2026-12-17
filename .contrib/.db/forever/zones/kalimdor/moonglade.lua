@@ -650,6 +650,12 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				}),
 				qg = 11799,	-- Tajarri
 				coord = { 36.4, 40.2, MAP.MOONGLADE },
+				maps = {
+					MAP.SILVERPINE_FOREST,
+					MAP.DARKSHORE,
+					MAP.THE_BARRENS,
+					MAP.WESTFALL,
+				},
 				classes = { DRUID },
 				lvl = 16,
 				groups = {
@@ -660,20 +666,30 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 							{ "i", 15883, 1 },	-- Half Pendant of Aquatic Agility
 						},
 					}),
-					{
-						itemID = 15882,	-- Half Pendant of Aquatic Endurance
-						coords = {
-							{ 17.9, 33.0, MAP.WESTFALL },
-							{ 29.6, 29.5, MAP.SILVERPINE_FOREST },
+					o(177844, {	-- Strange Lockbox
+						coord = { 29.6, 29.5, MAP.SILVERPINE_FOREST },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
 						},
-					},
-					{
-						itemID = 15883,	-- Half Pendant of Aquatic Agility
-						coords = {
-							{ 48.9, 11.3, MAP.DARKSHORE },
-							{ 56.7, 8.3, MAP.THE_BARRENS },
+					}),
+					o(177790, {	-- Strange Lockbox
+						coord = { 17.9, 33.0, MAP.WESTFALL },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
 						},
-					},
+					}),
+					o(177792, {	-- Strange Lockbox
+						coord = { 48.9, 11.3, MAP.DARKSHORE },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
+					}),
+					o(177794, {	-- Strange Lockbox
+						coord = { 56.7, 8.3, MAP.THE_BARRENS },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
+					}),
 				},
 			},
 			q(6845, {	-- Uncovering Past Secrets
@@ -780,6 +796,14 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			}),
 			n(12029, {	-- Narianna <Bowyer>
 				coord = { 53.2, 42.6, MAP.MOONGLADE },
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+					2505,	-- Polished Shortbow
+					3026,	-- Reinforced Bow
+					2504,	-- Worn Shortbow
+				}},
 				groups = {
 					i(11308, {	-- Sylvan Shortbow
 						isLimited = true,

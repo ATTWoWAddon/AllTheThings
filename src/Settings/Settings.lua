@@ -466,6 +466,7 @@ local TooltipSettingsBase = {
 
 		-- Features: Reporting
 		["Report:Collected"] = true,
+		["Report:CompletedCategories"] = true,
 		["Report:CompletedQuests"] = true,
 		["Report:UnsortedQuests"] = true,
 		["Report:DeathTracker"] = true,

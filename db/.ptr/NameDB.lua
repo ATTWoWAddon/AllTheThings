@@ -867,6 +867,7 @@ localize(L.HEADER_NAMES, {
 	[-841] = "By Blood and Honor We Serve",
 	[-842] = "Call of Light",
 	[-843] = "Radiant Screams",
+	[-844] = "Winter Veil in your Neighborhood",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-24] = "Contains things that are rewarded upon completing that event.",
@@ -1664,6 +1665,7 @@ localize(L.HEADER_ICONS, {
 	[-841] = 7967298,
 	[-842] = 7845016,
 	[-843] = 5788297,
+	[-844] = 7539550,
 })
 localize(L.HEADER_TOOLTIPS, {
 	[-679] = function(t, tooltipInfo) local f = _.OnTooltipForDecorStorage; if f then f(t, tooltipInfo); end end,
@@ -12456,6 +12458,7 @@ local ObjectNames = {
 	[568528] = "Coldwind Lumber",
 	[568550] = "Sack of Coins",
 	[568943] = "Vintner's Golden",
+	[569209] = "Candy Cane Gift Dispenser",
 	[569408] = "Coldwind Lumber",
 	[569722] = "Coldwind Lumber",
 	[569785] = "Coldwind Lumber",
@@ -22562,6 +22565,7 @@ local ObjectModels = {
 	[568528] = 6922313,
 	[568550] = 6009493,
 	[568943] = 1373307,
+	[569209] = 5154235,
 	[569408] = 6922313,
 	[569722] = 6922313,
 	[569785] = 6922313,

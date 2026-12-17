@@ -8009,7 +8009,15 @@ h(-58,{
 n(16388,{description="This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",minReputation={967,9000},g={
 r(38479,{b=1,itemID=31395,learnedAt=375,minReputation={967,9000},q=4,requireSkill=164}),
 r(38477,{b=1,itemID=31393,learnedAt=375,minReputation={967,9000},q=4,requireSkill=164}),
-r(38478,{b=1,itemID=31394,learnedAt=375,minReputation={967,21000},q=4,requireSkill=164})}}),
+r(38478,{b=1,itemID=31394,learnedAt=375,minReputation={967,21000},q=4,requireSkill=164}),
+s(118027,2528,{f=25,lvl=41,q=1}),
+s(118029,2530,{f=21,lvl=41,q=1}),
+s(118030,2531,{f=22,lvl=39,q=1}),
+s(118031,2532,{f=23,lvl=41,q=1}),
+s(118033,2534,{f=20,lvl=39,q=1}),
+s(118032,2533,{f=24,lvl=40,q=1}),
+s(118034,2535,{f=28,lvl=40,q=1}),
+s(118028,2529,{f=26,lvl=41,q=1})}}),
 n(17518,{description="This vendor is located in the Guardian's Library.",g={
 r(32867,{b=1,itemID=25903,learnedAt=365,minReputation={933,21000},q=1,requireSkill=755}),
 r(32866,{b=1,itemID=25902,learnedAt=365,minReputation={933,9000},q=1,requireSkill=755}),
@@ -21012,18 +21020,15 @@ s(214130,72823,{b=1,f=5,loc=40,lvl=85,modID=2,q=4})}})})}}),
 inst(71,{coords={
 [241]={{19.2,54.2}}},lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",mapID=293,savedInstanceID=670,g={
 h(-45,{
-q(28854,{coords={
-[293]={{50,50}}},qgs={50387},g={
+q(28854,{qgs={50387},g={
 s(210941,66933,{b=1,f=7,loc=42,q=3}),
 s(210943,66935,{b=1,f=6,loc=43,q=3}),
 s(210942,66934,{b=1,f=5,loc=44,q=3})}}),
-q(28853,{coords={
-[293]={{50,50}}},qgs={50385},g={
+q(28853,{qgs={50385},g={
 s(210944,66936,{b=1,f=5,loc=40,q=3}),
 s(210945,66937,{b=1,f=4,loc=47,q=3}),
 s(210946,66938,{b=1,f=6,loc=41,q=3})}}),
-q(28852,{coords={
-[293]={{50,50}}},description="Blizzard will occasionally mess with the way creatures scales with level, which can make this quest impossible to complete.",qgs={50390}}),
+q(28852,{description="Blizzard will occasionally mess with the way creatures scales with level, which can make this quest impossible to complete.",qgs={50390}}),
 q(28803,{providers={{"o",207411}},repeatable=1,requireSkill=794})}),
 h(-63,{crs={39381,39392,39405,39414,39415,39626,39854,39855,39870,39873,39890,39909,39956,39962,40166,40167,40268,40270,40272,40273,40290,40291,40306,40448,41073},g={
 i(56220,{f=52,lvl=83,q=3}),

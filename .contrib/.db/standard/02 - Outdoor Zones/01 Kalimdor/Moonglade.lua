@@ -611,6 +611,12 @@ maproot(KALIMDOR, MOONGLADE, {
 				}),
 				qg = 11799,	-- Tajarri
 				coord = { 36.4, 40.2, MOONGLADE },
+				maps = {
+					SILVERPINE_FOREST,
+					DARKSHORE,
+					THE_BARRENS,
+					WESTFALL,
+				},
 				timeline = { REMOVED_4_0_3 },
 				classes = { DRUID },
 				lvl = 16,
@@ -623,20 +629,30 @@ maproot(KALIMDOR, MOONGLADE, {
 						},
 					}),
 					-- #if BEFORE 4.0.3
-					{
-						itemID = 15882,	-- Half Pendant of Aquatic Endurance
-						coords = {
-							{ 17.9, 33.0, WESTFALL },
-							{ 29.6, 29.5, SILVERPINE_FOREST },
+					o(177844, {	-- Strange Lockbox
+						coord = { 29.6, 29.5, SILVERPINE_FOREST },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
 						},
-					},
-					{
-						itemID = 15883,	-- Half Pendant of Aquatic Agility
-						coords = {
-							{ 48.9, 11.3, DARKSHORE },
-							{ 56.7, 8.3, THE_BARRENS },
+					}),
+					o(177790, {	-- Strange Lockbox
+						coord = { 17.9, 33.0, WESTFALL },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
 						},
-					},
+					}),
+					o(177792, {	-- Strange Lockbox
+						coord = { 48.9, 11.3, DARKSHORE },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
+					}),
+					o(177794, {	-- Strange Lockbox
+						coord = { 56.7, 8.3, THE_BARRENS },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
+					}),
 					-- #endif
 				},
 			},

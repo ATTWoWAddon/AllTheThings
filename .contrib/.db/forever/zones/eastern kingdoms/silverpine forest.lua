@@ -821,15 +821,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				groups = {
-					objective(1, {	-- 0/1 Note Scrap
-						provider = { "i", 271343 },	-- Note Scrap
-						crs = {
-							1974,	-- Ravenclaw Drudger
-							1973,	-- Ravenclaw Guardian
-						},
-					}),
-				},
 			}),
 			q(95883, {	-- The Tortured Soul
 				sourceQuest = 95884,	-- The Offering Stone
@@ -925,11 +916,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				qg = 1951,	-- Quinn Yorick <Deathstalker>
 				coord = { 53.43, 12.59, MAP.SILVERPINE_FOREST },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
 				races = HORDE_ONLY,
 				lvl = 10,
 				sym = {{ "select", "itemID", 4596 }},	-- Minor Discolored Healing Potion
 				groups = {
+					objective(1, {	-- Murloc Eye (3)
+						cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
+					}),
 					i(4597),	-- Recipe: Minor Discolored Healing Potion (RECIPE!)
 				},
 			}),
@@ -1206,6 +1199,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			n(9553, {	-- Nadia Vernon <Bowyer>
 				coord = { 45.0, 39.4, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					2507,	-- Laminated Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11304, {	-- Fine Longbow
 						isLimited = true,
@@ -1321,6 +1318,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 					1913,	-- Dalaran Warder
 					1888,	-- Dalaran Watcher
 					1889,	-- Dalaran Wizard
+				},
+			}),
+			i(271343, {	-- Note Scrap
+				crs = {
+					1974,	-- Ravenclaw Drudger
+					1973,	-- Ravenclaw Guardian
 				},
 			}),
 			i(5771, {	-- Pattern: Red Linen Bag (RECIPE!)

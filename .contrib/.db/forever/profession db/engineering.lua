@@ -228,6 +228,8 @@ i(284870, 1317270);	-- Unsanctified Grenade
 i(264227, 1266930);	-- EZ-Thro Dark Bomb
 i(18655, 23079);	-- Major Recombobulator
 i(18291, 22797);	-- Force Reactive Disk
+i(274389, 1293849);	-- Swiftfeather Arrow
+i(274390, 1293850);	-- Swiftstrike Shot
 --- UNSURE ---
 i(22729, 28327);	-- Steam Tonk Controller
 --- UNKNOWN ---
@@ -268,10 +270,6 @@ i(286087),	-- Schematic: Large Yellow Rocket Cluster
 r(1319163),	-- Large Purple Rocket Cluster
 r(1319164),	-- Large White Rocket Cluster
 r(1319165),	-- Large Yellow Rocket Cluster
-r(1293849),	-- Swiftfeather Arrow
-r(1293850),	-- Swiftstrike Shot
-i(274389),	-- Schematic: Swiftfeather Arrow
-i(274390),	-- Schematic: Swiftstrike Shot
 i(279321),	-- Schematic: SAF-T Ultra Precision Scope
 r(1306546),	-- SAF-T Ultra Precision Scope
 r(1266942),	-- EZ-Thro Magnetic Displacer

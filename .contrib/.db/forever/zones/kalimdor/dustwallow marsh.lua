@@ -1269,6 +1269,10 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			n(4892, {	-- Jensen Farran <Hunter Trainer & Bowyer> [CATA+] / <Bowyer>
 				coord = { 67.8, 49.8, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,
@@ -1375,6 +1379,10 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			n(9552, {	-- Zanara <Bowyer>
 				coord = { 35.6, 30.2, MAP.DUSTWALLOW_MARSH, },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,

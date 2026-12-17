@@ -2577,7 +2577,11 @@ r(3276,{learnedAt=80,requireSkill=197,rwp=80001,u=2}),
 r(3278,{learnedAt=150,requireSkill=197,rwp=80001,u=2}),
 r(3275,{learnedAt=40,requireSkill=197,rwp=80001,skillID=2540,u=2}),
 r(7928,{learnedAt=180,requireSkill=197,rwp=80001,u=2}),
-r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2})}})}),
+r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2}),
+r(45545,{learnedAt=390,requireSkill=197}),
+r(45546,{learnedAt=425,requireSkill=197}),
+r(27033,{learnedAt=350,requireSkill=197}),
+r(27032,{learnedAt=330,requireSkill=197})}})}),
 prof(356,{
 n(3332,{coords={
 [85]={{66.6,41.6}}},r=1,g={
@@ -3379,21 +3383,8 @@ r(1315757,{awp=120105,learnedAt=160,requireSkill=197,skillID=2540}),
 r(1261695,{learnedAt=260,requireSkill=197,skillID=2540}),
 r(1261688,{learnedAt=260,requireSkill=197,skillID=2540})}}),
 flt(50,{
-r(88893,{awp=40003,learnedAt=30,requireSkill=197,skillID=2537}),
-r(74556,{awp=40003,learnedAt=475,requireSkill=197}),
 r(75247,{awp=40003,requireSkill=197,skillID=2537}),
-r(74558,{awp=40003,learnedAt=30,requireSkill=197,skillID=2537}),
-r(74557,{awp=40003,learnedAt=500,requireSkill=197}),
-r(3276,{learnedAt=80,requireSkill=197}),
-r(10841,{learnedAt=260,requireSkill=197}),
-r(18630,{learnedAt=300,requireSkill=197}),
-r(7929,{learnedAt=210,requireSkill=197}),
-r(3278,{learnedAt=150,requireSkill=197}),
-r(3275,{learnedAt=40,requireSkill=197,skillID=2540}),
-r(10840,{learnedAt=240,requireSkill=197}),
-r(18629,{learnedAt=290,requireSkill=197}),
-r(7928,{learnedAt=180,requireSkill=197}),
-r(3277,{learnedAt=115,requireSkill=197})}),
+r(3275,{learnedAt=40,requireSkill=197,skillID=2540})}),
 flt(56,{
 r(74964,{awp=40003,requireSkill=197,skillID=2537}),
 r(75146,{awp=40003,learnedAt=75,requireSkill=197,skillID=2537}),
@@ -23172,7 +23163,11 @@ r(3276,{learnedAt=80,requireSkill=197,rwp=80001,u=2}),
 r(3278,{learnedAt=150,requireSkill=197,rwp=80001,u=2}),
 r(3275,{learnedAt=40,requireSkill=197,rwp=80001,skillID=2540,u=2}),
 r(7928,{learnedAt=180,requireSkill=197,rwp=80001,u=2}),
-r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2})}}),
+r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2}),
+r(45545,{learnedAt=390,requireSkill=197}),
+r(45546,{learnedAt=425,requireSkill=197}),
+r(27033,{learnedAt=350,requireSkill=197}),
+r(27032,{learnedAt=330,requireSkill=197})}}),
 n(2327,{coords={
 [84]={{52.8,44.8}}},r=2,rwp=40300,u=2,g={
 r(74559,{awp=40003,collectible=false,rank=7,requireSkill=129,rwp=80001,u=2}),
@@ -23996,21 +23991,8 @@ r(1315757,{awp=120105,learnedAt=160,requireSkill=197,skillID=2540}),
 r(1261695,{learnedAt=260,requireSkill=197,skillID=2540}),
 r(1261688,{learnedAt=260,requireSkill=197,skillID=2540})}}),
 flt(50,{
-r(88893,{awp=40003,learnedAt=30,requireSkill=197,skillID=2537}),
-r(74556,{awp=40003,learnedAt=475,requireSkill=197}),
 r(75247,{awp=40003,requireSkill=197,skillID=2537}),
-r(74558,{awp=40003,learnedAt=30,requireSkill=197,skillID=2537}),
-r(74557,{awp=40003,learnedAt=500,requireSkill=197}),
-r(3276,{learnedAt=80,requireSkill=197}),
-r(10841,{learnedAt=260,requireSkill=197}),
-r(18630,{learnedAt=300,requireSkill=197}),
-r(7929,{learnedAt=210,requireSkill=197}),
-r(3278,{learnedAt=150,requireSkill=197}),
-r(3275,{learnedAt=40,requireSkill=197,skillID=2540}),
-r(10840,{learnedAt=240,requireSkill=197}),
-r(18629,{learnedAt=290,requireSkill=197}),
-r(7928,{learnedAt=180,requireSkill=197}),
-r(3277,{learnedAt=115,requireSkill=197})}),
+r(3275,{learnedAt=40,requireSkill=197,skillID=2540})}),
 flt(56,{
 r(74964,{awp=40003,requireSkill=197,skillID=2537}),
 r(75146,{awp=40003,learnedAt=75,requireSkill=197,skillID=2537}),
@@ -34242,7 +34224,7 @@ q(9425,{awp=20003,coords={
 q(542,{coords={
 [25]={{50.6,57.1}}},maps={84},qgs={2277},qis={3660},r=2,rwp=40003,sourceQuests={540},u=2}),
 q(1067,{coords={
-[25]={{61.4,19.2}}},maps={88},qgs={2216,5588},r=1,rwp=40003,sourceQuests={1066},u=2}),
+[25]={{61.4,19.2}}},maps={88},qgs={2216},qis={5588},r=1,rwp=40003,sourceQuests={1066},u=2}),
 q(8234,{c={4},coords={
 [1416]={{86,79}}},crs={6188},maps={76},qgs={6768},qis={19775},rwp=40003,sourceQuests={8233},u=2}),
 q(28636,{awp=40003,coords={
@@ -47142,8 +47124,6 @@ h(-679,{awp=110207,g={
 r(1263692,{learnedAt=65,requireSkill=197,skillID=2539}),
 r(1263669,{learnedAt=65,requireSkill=197,skillID=2539})}}),
 flt(50,{
-r(27033,{awp=20005,learnedAt=350,requireSkill=197}),
-r(27032,{awp=20005,learnedAt=330,requireSkill=197}),
 r(31460,{awp=20005,requireSkill=197,skillID=2539})}),
 flt(56,{
 r(26745,{awp=20005,learnedAt=5,requireSkill=197,skillID=2539})})}}),
@@ -47168,8 +47148,6 @@ h(-679,{awp=110207,g={
 r(1263692,{learnedAt=65,requireSkill=197,skillID=2539}),
 r(1263669,{learnedAt=65,requireSkill=197,skillID=2539})}}),
 flt(50,{
-r(27033,{awp=20005,learnedAt=350,requireSkill=197}),
-r(27032,{awp=20005,learnedAt=330,requireSkill=197}),
 r(31460,{awp=20005,requireSkill=197,skillID=2539})}),
 flt(56,{
 r(26745,{awp=20005,learnedAt=5,requireSkill=197,skillID=2539})})}})})}),
@@ -53532,9 +53510,7 @@ h(-679,{awp=110207,requireSkill=197,g={
 r(1263620,{learnedAt=65,requireSkill=197,skillID=2538}),
 r(1263627,{learnedAt=65,requireSkill=197,skillID=2538})}}),
 flt(50,{requireSkill=197,g={
-r(45545,{awp=30003,learnedAt=390,requireSkill=197}),
-r(55898,{awp=30003,requireSkill=197,skillID=2538}),
-r(45546,{awp=30003,learnedAt=425,requireSkill=197})}}),
+r(55898,{awp=30003,requireSkill=197,skillID=2538})}}),
 flt(100,{requireSkill=197,g={
 r(60969,{awp=30003,requireSkill=197,skillID=2538}),
 r(60971,{awp=30003,learnedAt=60,requireSkill=197,skillID=2538})}}),
@@ -113858,14 +113834,14 @@ o(284416,{coords={
 h(-58,{
 n(135804,{coords={
 [864]={{56.7,49.7}}},r=1,g={
+de(27255,{awp=120105,cost={{"c",1560,150}},itemID=283365,minReputation={2158,3000},spellID=1314719}),
+de(28471,{awp=120105,cost={{"c",1560,50}},itemID=283289,minReputation={2158,3000},spellID=1314634}),
+de(28466,{awp=120105,cost={{"c",1560,300}},itemID=283323,minReputation={2158,3000},spellID=1314668}),
 toy(163211,{b=1,cost=11000000,minReputation={2158,9000}}),
-de(27255,{awp=120105,cost={{"c",1560,150}},itemID=283365,minReputation={2158,9000},spellID=1314719}),
 de(28464,{awp=120105,cost={{"c",1560,300}},itemID=283279,minReputation={2158,9000},spellID=1314624}),
 toy(159753,{b=1,cost=11000000,lvl=10,minReputation={2158,9000}}),
 s(96500,160529,{b=1,cost=11000000,f=3,lvl=50,minReputation={2158,9000},r=1}),
 de(28465,{awp=120105,cost={{"c",1560,300}},itemID=283305,minReputation={2158,9000},spellID=1314650}),
-de(28471,{awp=120105,cost={{"c",1560,50}},itemID=283289,minReputation={2158,9000},spellID=1314634}),
-de(28466,{awp=120105,cost={{"c",1560,300}},itemID=283323,minReputation={2158,9000},spellID=1314668}),
 de(28481,{awp=120105,cost={{"c",1560,300}},itemID=283317,minReputation={2158,9000},spellID=1314662}),
 r(272066,{b=1,cost=11000000,itemID=162734,lvl=10,minReputation={2158,9000},requireSkill=202,skillID=2499}),
 r(256291,{b=1,cost=11000000,itemID=162755,lvl=10,minReputation={2158,9000},requireSkill=773,skillID=2507}),
@@ -116883,12 +116859,10 @@ q(54975,{coords={
 [1355]={{40.3,55.2}}},lvl=50,qgs={150101},r=2,sourceQuests={56156},g={
 i(168846,{b=1,f=55,lvl=50,spellID=299300})}}),
 q(56561,{coords={
-[1355]={{32.8,39.5},{55.2,48.8}}},lvl=50,providers={{"o",329805}},r=2,sourceQuests={56156},g={
-i(169778),
+[1355]={{32.8,39.5},{55.2,48.8}}},lvl=50,providers={{"o",329805}},qis={169778},r=2,sourceQuests={56156},g={
 i(167893,{b=1,f=55,lvl=39,spellID=293404})}}),
 q(56560,{coords={
-[1355]={{32.8,39.5},{55.2,48.8}}},lvl=50,providers={{"o",329805}},r=1,sourceQuests={55500},g={
-i(169778),
+[1355]={{32.8,39.5},{55.2,48.8}}},lvl=50,providers={{"o",329805}},qis={169778},r=1,sourceQuests={55500},g={
 i(167893,{b=1,f=55,lvl=39,spellID=293404})}}),
 q(56787,{description="Offered when |cFFFFD700Bladesman Inowari|r reaches rank 2.",lvl=50,qgs={154297},r=2,g={
 i(169903,{b=1,f=55,lvl=50})}}),
@@ -116912,14 +116886,11 @@ i(168169),
 o(326594,{
 i(168170)})}}),
 q(55993,{coords={
-[1355]={{26,41.8}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,qgs={153743},r=1,g={
-i(168605)}}),
+[1355]={{26,41.8}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,qgs={153743},qis={168605},r=1}),
 q(55662,{coords={
-[1355]={{53.1,28.3}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,providers={{"o",325894}},r=2,sourceQuests={56156},g={
-i(168199)}}),
+[1355]={{53.1,28.3}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,providers={{"o",325894}},qis={168199},r=2,sourceQuests={56156}}),
 q(56233,{coords={
-[1355]={{53.1,28.3}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,providers={{"o",325894}},r=1,sourceQuests={55500},g={
-i(168199)}}),
+[1355]={{53.1,28.3}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,providers={{"o",325894}},qis={168199},r=1,sourceQuests={55500}}),
 q(55983,{coords={
 [1355]={{48.1,45.3}}},lvl=50,qgs={152084},r=2,sourceQuests={56156},g={
 crit(45746,{achID=13635,id=7})}}),
@@ -116973,11 +116944,9 @@ q(56969,_.ResolveQuestData({aqd=
 {coords={
 [1355]={{49.2,62.2}}},maxReputation={2373,42000},providers={{"n",153512}}},lvl=50,repeatable=1})),
 q(56346,{coords={
-[1355]={{38.1,36.9}}},description="This quest is not available unless you have 150 in Kul Tiran Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",lvl=50,providers={{"o",327596}},r=2,sourceQuests={56156},g={
-i(169320,{b=4})}}),
+[1355]={{38.1,36.9}}},description="This quest is not available unless you have 150 in Kul Tiran Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",lvl=50,providers={{"o",327596}},qis={169320},r=2,sourceQuests={56156}}),
 q(56354,{coords={
-[1355]={{38.1,36.9}}},description="This quest is not available unless you have 150 in Zandalari Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",lvl=50,providers={{"o",327596}},r=1,sourceQuests={55500},g={
-i(169320,{b=4})}}),
+[1355]={{38.1,36.9}}},description="This quest is not available unless you have 150 in Zandalari Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",lvl=50,providers={{"o",327596}},qis={169320},r=1,sourceQuests={55500}}),
 q(56814,{description="Offered when |cFFFFD700Neri Sharpfin|r reaches rank 5.",lvl=50,qgs={149904,151300},r=1,g={
 i(169908,{b=1,f=55,lvl=50}),
 crit(45735,{achID=13635,id=5})}}),
@@ -117099,11 +117068,9 @@ q(55869,{coords={
 [1355]={{46,51.9}}},lvl=50,providers={{"o",326588}},r=1,sourceQuests={55868},g={
 crit(45757,{achID=13709,id=2,r=1})}}),
 q(55601,{coords={
-[1355]={{38.8,30.4}}},lvl=50,qgs={153385},r=2,sourceQuests={56037},g={
-i(168540,{lvl=45})}}),
+[1355]={{38.8,30.4}}},lvl=50,qgs={153385},qis={168540},r=2,sourceQuests={56037}}),
 q(55867,{coords={
-[1355]={{38.8,30.4}}},lvl=50,qgs={153422},r=1,sourceQuests={56045},g={
-i(168540,{lvl=45})}}),
+[1355]={{38.8,30.4}}},lvl=50,qgs={153422},qis={168540},r=1,sourceQuests={56045}}),
 q(55681,{coords={
 [1355]={{43.8,54.5}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",325954}},r=2,sourceQuests={56156},g={
 o(325881,{
@@ -117188,11 +117155,9 @@ crit(46101,{achID=13692,id=51,providers={{"i",170167}}})}}),
 q(56971,{lvl=50,qss={170167},r=1,repeatable=1,g={
 crit(46101,{achID=13692,id=51,providers={{"i",170167}}})}}),
 q(55362,{coords={
-[1355]={{43.4,49.8}}},lvl=50,qgs={151741},r=2,sourceQuests={55361},g={
-i(167748,{spellID=294117})}}),
+[1355]={{43.4,49.8}}},lvl=50,qgs={151741},qis={167748},r=2,sourceQuests={55361}}),
 q(55768,{coords={
-[1355]={{38,48.6}}},isDaily=1,lvl=50,qgs={153006},r=1,g={
-i(168433)}}),
+[1355]={{38,48.6}}},isDaily=1,lvl=50,qgs={153006},qis={168433},r=1}),
 q(56246,{coords={
 [1355]={{78.8,41.1}}},description="Match 3 purple runes.",lvl=50,providers={{"o",327592}},r=2,sourceQuests={56243}}),
 q(56245,{coords={
@@ -117200,8 +117165,7 @@ q(56245,{coords={
 q(55851,{coords={
 [1355]={{40,55.2},{48.2,62.4}}},lvl=50,qgs={154166,154167},sourceQuests={54972,55053}}),
 q(55985,{coords={
-[1355]={{60.8,30.9}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,qgs={153685},r=1,sourceQuests={55500},g={
-i(168577)}}),
+[1355]={{60.8,30.9}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,qgs={153685},qis={168577},r=1,sourceQuests={55500}}),
 q(57009,{coords={
 [1355]={{39.5,53.5}}},isBreadcrumb=1,lvl=10,nextQuests={54088},qgs={156179},r=2,sourceQuests={56156}}),
 q(57247,{cost={{"i",170176,1}},lvl=50,qgs={150202},r=2,repeatable=1,g={
@@ -117210,21 +117174,13 @@ q(56972,{coords={
 [1355]={{50.2,64.8}}},cost={{"i",170176,1}},lvl=50,qgs={149904},r=1,repeatable=1,g={
 crit(46096,{achID=13692,id=46,providers={{"i",170176}}})}}),
 q(56149,{coords={
-[1355]={{55.6,47}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={154235},r=2,sourceQuests={56156},g={
-i(168254),
-i(168253,{spellID=296623})}}),
+[1355]={{55.6,47}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={154235},qis={168253,168254},r=2,sourceQuests={56156}}),
 q(55715,{coords={
-[1355]={{57.4,45.6}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={152786},r=1,sourceQuests={55500},g={
-i(168254),
-i(168253,{spellID=296623})}}),
+[1355]={{57.4,45.6}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={152786},qis={168253,168254},r=1,sourceQuests={55500}}),
 q(55661,{coords={
-[1355]={{64.5,48.5}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,qgs={153777},r=1,sourceQuests={55500},g={
-i(168404),
-i(168525,{spellID=298209}),
-i(168198,{spellID=298210})}}),
+[1355]={{64.5,48.5}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,qgs={153777},qis={168198,168404,168525},r=1,sourceQuests={55500}}),
 q(55846,{coords={
-[1355]={{56.5,29.2}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={153147},r=2,sourceQuests={56156},g={
-i(168398)}}),
+[1355]={{56.5,29.2}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={153147},qis={168398},r=2,sourceQuests={56156}}),
 q(55683,{coords={
 [1355]={{78.5,26.8}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={152716},r=2,sourceQuests={56156},g={
 o(326595,{coords={
@@ -117242,9 +117198,7 @@ i(168847,{b=1,f=55,lvl=50,spellID=299302})}}),
 q(56806,{description="Offered when |cFFFFD700Vim Brineheart|r reaches Rank 9.",lvl=50,qgs={149906,151309},r=1,sourceQuests={55500},g={
 i(169916,{b=1,f=55,lvl=50})}}),
 q(55871,{coords={
-[1355]={{26.6,42.3}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={151311},r=1,sourceQuests={55500},g={
-i(168406,{b=4}),
-i(168407,{b=4,spellID=298559})}}),
+[1355]={{26.6,42.3}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={151311},qis={168406,168407},r=1,sourceQuests={55500}}),
 q(57248,{lvl=50,qss={170171},r=2,repeatable=1,g={
 crit(46099,{achID=13692,id=49,providers={{"i",170171}}})}}),
 q(56973,{lvl=50,qss={170171},r=1,repeatable=1,g={
@@ -117262,8 +117216,7 @@ i(169911,{b=1,f=55,lvl=50,g={
 cu(1721)}})}}),
 q(56643,{lvl=50,qgs={155482},r=2,sourceQuests={56640,56641,56642}}),
 q(54015,{coords={
-[1355]={{41.9,80.6}}},lvl=50,qgs={150196},r=1,sourceQuests={54012,55092,56063},g={
-i(168817,{spellID=299104})}}),
+[1355]={{41.9,80.6}}},lvl=50,qgs={150196},qis={168817},r=1,sourceQuests={54012,55092,56063}}),
 q(55593,{coords={
 [1355]={{40.3,55.2}}},lvl=50,qgs={150101},r=2,sourceQuests={54975}}),
 q(55862,{coords={
@@ -117280,15 +117233,12 @@ toy(170155,{b=1,description="Learning this toy also unlocks the Horde |cFF0070DE
 q(56095,{coords={
 [1355]={{66.4,47.3}}},lvl=50,qgs={154143},sourceQuests={55500,56156}}),
 q(57086,{coords={
-[1355]={{79.4,27.2}}},description="Loot the Arcane Chest at the provided coordinates to get the item that starts this quest.",lvl=50,qss={170512},g={
-cu(1721),
-i(170547)}}),
+[1355]={{79.4,27.2}}},description="Loot the Arcane Chest at the provided coordinates to get the item that starts this quest.",lvl=50,qis={170547},qss={170512},g={
+cu(1721)}}),
 q(55861,{coords={
-[1355]={{38.8,30.4}}},lvl=50,qgs={153385},r=2,sourceQuests={55601,55860},g={
-i(168541,{spellID=298358})}}),
+[1355]={{38.8,30.4}}},lvl=50,qgs={153385},qis={168541},r=2,sourceQuests={55601,55860}}),
 q(55868,{coords={
-[1355]={{38.8,30.4}}},lvl=50,qgs={153422},r=1,sourceQuests={55867,55870},g={
-i(168541,{spellID=298358})}}),
+[1355]={{38.8,30.4}}},lvl=50,qgs={153422},qis={168541},r=1,sourceQuests={55867,55870}}),
 q(56146,{coords={
 [1355]={{59.5,42}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",325869}},r=2,sourceQuests={56156},g={
 o(322791,{type="AsGenericObjectContainer",g={
@@ -117319,17 +117269,14 @@ o(327543,{coords={
 [1355]={{64.8,46.5}}},g={
 i(169147)}})}}),
 q(56266,{coords={
-[1355]={{25.5,26.4}}},isDaily=1,lvl=50,qgs={153884},r=1,g={
-i(168647)}}),
+[1355]={{25.5,26.4}}},isDaily=1,lvl=50,qgs={153884},qis={168647},r=1}),
 q(55767,{coords={
 [1355]={{31.2,32}}},isDaily=1,lvl=50,qgs={152985},r=1,sourceQuests={55500},g={
 o(326096,{coords={
 [1355]={{25.9,31.4},{26.3,33.5},{27.8,33.5},{28.7,29.3},{28.7,33.2},{29.5,31.8}}},g={
 i(168300)}})}}),
 q(54949,{coords={
-[1355]={{35,49}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={150123},r=2,sourceQuests={56156},g={
-i(166905,{spellID=296625}),
-i(166904)}}),
+[1355]={{35,49}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={150123},qis={166904,166905},r=2,sourceQuests={56156}}),
 q(56153,{coords={
 [1355]={{45.6,19.6}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,qgs={154239},r=2,sourceQuests={56156},g={
 o(327158,{
@@ -117341,11 +117288,10 @@ o(327158,{
 i(168658)}),
 i(168672,{b=4,spellID=298955})}}),
 q(56002,{coords={
-[1355]={{25.4,26.3}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={153884},r=2,sourceQuests={56156},g={
-i(168647)}}),
-q(56791,{description="Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 13.",lvl=50,qgs={154297},r=2,sourceQuests={56156},g={
+[1355]={{25.4,26.3}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={153884},qis={168647},r=2,sourceQuests={56156}}),
+q(56791,{description="Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 13.",lvl=50,qgs={154297},qis={169917},r=2,sourceQuests={56156},g={
 i(169917,{b=1,f=55,lvl=50})}}),
-q(56786,{description="Offered when |cFFFFD700Farseer Ori|r reaches Rank 13.",lvl=50,qgs={154304},r=2,sourceQuests={56156},g={
+q(56786,{description="Offered when |cFFFFD700Farseer Ori|r reaches Rank 13.",lvl=50,qgs={154304},qis={169917},r=2,sourceQuests={56156},g={
 i(169917,{b=1,f=55,lvl=50})}}),
 q(55529,{coords={
 [1355]={{39.1,54.3},{46.9,61.4}}},lvl=50,qgs={152084},sourceQuests={55530,55983},sym={{"select","itemID",168093}},g={
@@ -117358,41 +117304,29 @@ o(325759,{coords={
 [1355]={{28.8,47.7},{29,44.8},{29.9,47.4},{30.3,42.4},{30.3,45.2},{31.6,42.7},{31.9,44.3},{32.3,45.4},{32.3,46.7},{33,47.1},{33,47.9},{34.4,44.4},{37,45.7}}},g={
 i(168158)}})}}),
 q(55845,{coords={
-[1355]={{37.2,19.2}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326148}},r=2,sourceQuests={56156},g={
-i(168396)}}),
+[1355]={{37.2,19.2}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326148}},qis={168396},r=2,sourceQuests={56156}}),
 q(55877,{coords={
-[1355]={{48,46.6}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153522},r=1,sourceQuests={55500},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{48,46.6}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153522},qis={168482},r=1,sourceQuests={55500}}),
 q(56157,{coords={
-[1355]={{31,37.7}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154246},r=2,sourceQuests={56156},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{31,37.7}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154246},qis={168482},r=2,sourceQuests={56156}}),
 q(56158,{coords={
-[1355]={{45.9,76.6}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154245},r=2,sourceQuests={56156},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{45.9,76.6}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154245},qis={168482},r=2,sourceQuests={56156}}),
 q(56159,{coords={
-[1355]={{44.6,45.2}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154244},r=2,sourceQuests={56156},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{44.6,45.2}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154244},qis={168482},r=2,sourceQuests={56156}}),
 q(56160,{coords={
-[1355]={{71.5,31.5}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,qgs={154243},r=2,sourceQuests={56156},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{71.5,31.5}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,qgs={154243},qis={168482},r=2,sourceQuests={56156}}),
 q(56155,{coords={
-[1355]={{60.7,50.2}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154247},r=2,sourceQuests={56156},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{60.7,50.2}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,qgs={154247},qis={168482},r=2,sourceQuests={56156}}),
 q(55874,{coords={
-[1355]={{60.6,52.8}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153524},r=1,sourceQuests={55500},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{60.6,52.8}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153524},qis={168482},r=1,sourceQuests={55500}}),
 q(55875,{coords={
-[1355]={{33.5,47.9}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153834},r=1,sourceQuests={55500},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{33.5,47.9}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153834},qis={168482},r=1,sourceQuests={55500}}),
 q(55876,{coords={
-[1355]={{48.2,73.8}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153833},r=1,sourceQuests={55500},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{48.2,73.8}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153833},qis={168482},r=1,sourceQuests={55500}}),
 q(55878,{coords={
-[1355]={{71.5,32.4}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153819},r=1,sourceQuests={55500},g={
-i(168482,{b=4,spellID=298109})}}),
+[1355]={{71.5,32.4}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153819},qis={168482},r=1,sourceQuests={55500}}),
 q(56151,{coords={
-[1355]={{50.8,64.7}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={151635},r=1,sourceQuests={55500},g={
-i(169234),
+[1355]={{50.8,64.7}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={151635},qis={169234},r=1,sourceQuests={55500},g={
 i(169280,{f=55,lvl=50,spellID=295402})}}),
 q(55637,{coords={
 [1355]={{74.2,24.8}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,qgs={152494},r=2,sourceQuests={56156}}),
@@ -117414,11 +117348,9 @@ q(56788,{description="Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 5.
 i(169905,{b=1,f=55,lvl=50}),
 crit(45733,{achID=13635,id=5})}}),
 q(55728,{coords={
-[1355]={{45,22.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326047}},r=2,sourceQuests={56156},g={
-i(168261)}}),
+[1355]={{45,22.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326047}},qis={168261},r=2,sourceQuests={56156}}),
 q(56231,{coords={
-[1355]={{45,22.1}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",326047}},r=1,sourceQuests={55500},g={
-i(168261)}}),
+[1355]={{45,22.1}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",326047}},qis={168261},r=1,sourceQuests={55500}}),
 q(55659,{coords={
 [1355]={{78.9,42.5}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={152532},r=2,sourceQuests={56156},g={
 o(325883,{
@@ -117458,18 +117390,15 @@ q(55785,{coords={
 q(55801,{coords={
 [1355]={{37.7,55.4},{50.9,65.7}}},isDaily=1,lvl=50,qgs={151618,155940},sourceQuests={55500,56156}}),
 q(55363,{coords={
-[1355]={{43.4,49.8}}},lvl=50,qgs={151741},r=2,sourceQuests={55361},g={
-i(167784,{spellID=294351})}}),
+[1355]={{43.4,49.8}}},lvl=50,qgs={151741},qis={167784},r=2,sourceQuests={55361}}),
 q(57024,{coords={
 [1163]={{46.4,65.7}},
 [1165]={{50.1,92.8}},
 [1355]={{48.4,60.6}}},isBreadcrumb=1,lvl=10,nextQuests={55646},qgs={156187},r=1,sourceQuests={55500}}),
 q(55600,{coords={
-[1355]={{36.9,27}}},lvl=50,qgs={153936},r=2,sourceQuests={55599},g={
-i(168753,{spellID=298979})}}),
+[1355]={{36.9,27}}},lvl=50,qgs={153936},qis={168753},r=2,sourceQuests={55599}}),
 q(55967,{coords={
-[1355]={{36.9,27}}},lvl=50,qgs={153936},r=1,sourceQuests={55866},g={
-i(168753,{spellID=298979})}}),
+[1355]={{36.9,27}}},lvl=50,qgs={153936},qis={168753},r=1,sourceQuests={55866}}),
 q(55500,{coords={
 [1355]={{38.8,42.4}}},description="Unlocks the rest of the zone and opens up World Quests.",lvl=50,qgs={152047},r=1,sourceQuests={55385},g={
 sp(304906)}}),
@@ -117490,21 +117419,17 @@ q(55599,{coords={
 q(55866,{coords={
 [1355]={{38.9,30.3}}},lvl=50,qgs={153492},r=1,sourceQuests={55865}}),
 q(56211,{coords={
-[1355]={{37.8,55.8}}},lvl=50,qgs={153509},r=2,sourceQuests={56156},g={
-i(169817,{spellID=302481}),
+[1355]={{37.8,55.8}}},lvl=50,qgs={153509},qis={169817},r=2,sourceQuests={56156},g={
 i(167077,{b=1,f=55,lvl=45,spellID=300539}),
 crit(45744,{achID=13635,id=3})}}),
 q(56210,{coords={
-[1355]={{49,62.1}}},lvl=50,qgs={153512},r=1,sourceQuests={55500},g={
-i(169817,{spellID=302481}),
+[1355]={{49,62.1}}},lvl=50,qgs={153512},qis={169817},r=1,sourceQuests={55500},g={
 i(167077,{b=1,f=55,lvl=45,spellID=300539}),
 crit(45745,{achID=13635,id=3})}}),
 q(55860,{coords={
-[1355]={{38.8,30.4}}},lvl=50,qgs={153385},r=2,sourceQuests={56037},g={
-i(168539)}}),
+[1355]={{38.8,30.4}}},lvl=50,qgs={153385},qis={168539},r=2,sourceQuests={56037}}),
 q(55870,{coords={
-[1355]={{38.8,30.4}}},lvl=50,qgs={153422},r=1,sourceQuests={56045},g={
-i(168539)}}),
+[1355]={{38.8,30.4}}},lvl=50,qgs={153422},qis={168539},r=1,sourceQuests={56045}}),
 q(55570,{coords={
 [1355]={{74.6,25.9}}},lvl=50,qgs={153617},r=2,sourceQuests={55560,55565,55694}}),
 q(55486,{coords={
@@ -117522,14 +117447,11 @@ o(326066,{type="AsSubGenericObject"}),
 o(326070,{type="AsSubGenericObject"}),
 o(326071,{type="AsSubGenericObject"})}})}}),
 q(55565,{coords={
-[1355]={{66,43.6}}},lvl=50,qgs={153617},r=2,sourceQuests={55561},g={
-i(168241)}}),
+[1355]={{66,43.6}}},lvl=50,qgs={153617},qis={168241},r=2,sourceQuests={55561}}),
 q(56118,{coords={
-[1355]={{66.4,47.3}}},lvl=50,qgs={154143},sourceQuests={55500,56156},g={
-i(168947,{b=4,spellID=300366})}}),
+[1355]={{66.4,47.3}}},lvl=50,qgs={154143},qis={168947},sourceQuests={55500,56156}}),
 q(55701,{coords={
-[1355]={{62.5,51.7}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={152737},r=2,sourceQuests={56156},g={
-i(168247)}}),
+[1355]={{62.5,51.7}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={152737},qis={168247},r=2,sourceQuests={56156}}),
 q(55488,{coords={
 [1355]={{76.4,29.8}}},lvl=50,qgs={152316},r=1,sourceQuests={55485}}),
 q(55094,{coords={
@@ -117545,8 +117467,7 @@ o(326611,{coords={
 [1355]={{34.7,21.1}}},g={
 i(168516)}})}}),
 q(56075,{coords={
-[1355]={{59,19}}},isDaily=1,lvl=50,qgs={154064},r=1,g={
-i(168841)}}),
+[1355]={{59,19}}},isDaily=1,lvl=50,qgs={154064},qis={168841},r=1}),
 q(56239,{description="Obtained from the first Arcane Chest you find.",lvl=50,qss={169215},r=2}),
 q(56240,{description="Obtained from the first Arcane Chest you find.",lvl=50,qss={169216},r=1}),
 q(56830,{coords={
@@ -117566,8 +117487,7 @@ q(55485,{coords={
 q(56805,{description="Offered when |cFFFFD700Vim Brineheart|r reaches Rank 7.",lvl=50,qgs={149906,151309},r=1,sourceQuests={55500},g={
 i(169919,{b=1,f=55,lvl=50})}}),
 q(55665,{coords={
-[1355]={{56,18.4}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={152787},r=1,sourceQuests={55500},g={
-i(169345,{b=4,spellID=300990})}}),
+[1355]={{56,18.4}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={152787},qis={169345},r=1,sourceQuests={55500}}),
 q(56358,{coords={
 [1355]={{50.4,24.1}}},lvl=50,qgs={153253},r=2,sourceQuests={56325}}),
 q(56356,{coords={
@@ -117585,22 +117505,17 @@ q(56311,{coords={
 q(56312,{coords={
 [1355]={{73.9,41.7}}},description="Dodge the fleeing civilians.",lvl=50,qgs={154661},r=1,sourceQuests={56310}}),
 q(56143,{coords={
-[1355]={{66.4,47.3}}},lvl=50,qgs={154143},sourceQuests={56095,56118},g={
-i(169207,{b=4}),
-i(169209,{b=4,spellID=300384})}}),
+[1355]={{66.4,47.3}}},lvl=50,qgs={154143},qis={169207,169209},sourceQuests={56095,56118}}),
 q(54021,{coords={
 [1355]={{36.3,82.1}}},lvl=50,qgs={150207},r=1,sourceQuests={54018}}),
 q(55489,{coords={
-[1355]={{76.4,29.8}}},lvl=50,qgs={152316},r=1,sourceQuests={55486,55488},g={
-i(168212)}}),
+[1355]={{76.4,29.8}}},lvl=50,qgs={152316},qis={168212},r=1,sourceQuests={55486,55488}}),
 q(55751,{coords={
-[1355]={{60.8,30.9}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={153685},r=1,sourceQuests={55500},g={
-i(168809)}}),
+[1355]={{60.8,30.9}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={153685},qis={168809},r=1,sourceQuests={55500}}),
 q(56304,{coords={
 [1355]={{74.2,24.9}}},lvl=50,qgs={154574},sourceQuests={55500,56156}}),
 q(55574,{coords={
-[1355]={{74.2,40.2}}},lvl=50,qgs={153617},r=2,sourceQuests={55573,56739},g={
-i(168212)}}),
+[1355]={{74.2,40.2}}},lvl=50,qgs={153617},qis={168212},r=2,sourceQuests={55573,56739}}),
 q(56783,{description="Offered when |cFFFFD700Farseer Ori|r reaches Rank 5.",lvl=50,qgs={154304},r=2,sourceQuests={56156},g={
 i(169905,{b=1,f=55,lvl=50}),
 crit(45738,{achID=13635,id=5})}}),
@@ -117656,14 +117571,11 @@ q(56790,{description="Offered when |cFFFFD700Bladesman Inowari|r reaches rank 9.
 i(169911,{b=1,f=55,lvl=50,g={
 cu(1721)}})}}),
 q(56152,{coords={
-[1355]={{31.2,37.5}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={154238},r=2,g={
-i(168519)}}),
+[1355]={{31.2,37.5}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={154238},qis={168519},r=2}),
 q(55980,{coords={
-[1355]={{34.4,37.8}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153543},r=1,g={
-i(168519)}}),
+[1355]={{34.4,37.8}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,qgs={153543},qis={168519},r=1}),
 q(55032,{coords={
-[1355]={{48.4,52.5}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={150553},r=2,sourceQuests={56156},g={
-i(167070,{b=1,spellID=291851})}}),
+[1355]={{48.4,52.5}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={150553},qis={167070},r=2,sourceQuests={56156}}),
 q(56644,{coords={
 [1355]={{45.5,74.9}}},lvl=50,qgs={150101},r=2,sourceQuests={56643}}),
 q(56429,{coords={
@@ -117675,102 +117587,69 @@ q(55054,{coords={
 q(55560,{coords={
 [1355]={{62.4,36}}},lvl=50,qgs={151000},r=2,sourceQuests={55558}}),
 q(55714,{coords={
-[1355]={{56.3,15}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326026}},r=2,sourceQuests={56156},g={
-i(168260)}}),
+[1355]={{56.3,15}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326026}},qis={168260},r=2,sourceQuests={56156}}),
 q(56232,{coords={
-[1355]={{56.3,15}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,providers={{"o",326026}},r=1,sourceQuests={55500},g={
-i(168260)}}),
+[1355]={{56.3,15}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,providers={{"o",326026}},qis={168260},r=1,sourceQuests={55500}}),
 q(55777,{coords={
-[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,providers={{"o",326140}},r=2,g={
-i(168324)}}),
+[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,providers={{"o",326140}},qis={168324},r=2}),
 q(55770,{coords={
-[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326141}},r=2,g={
-i(168317)}}),
+[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326141}},qis={168317},r=2}),
 q(56223,{coords={
-[1355]={{47.9,61.3}}},isDaily=1,lvl=50,providers={{"o",327585}},r=1,g={
-i(168317)}}),
+[1355]={{47.9,61.3}}},isDaily=1,lvl=50,providers={{"o",327585}},qis={168317},r=1}),
 q(55776,{coords={
 [1355]={{39.2,54.1}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,providers={{"o",326140}},r=2,sourceQuests={56156}}),
 q(55773,{coords={
-[1355]={{39.2,54.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},r=2,sourceQuests={56156},g={
-i(168321)}}),
+[1355]={{39.2,54.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},qis={168321},r=2,sourceQuests={56156}}),
 q(56226,{coords={
-[1355]={{48,61.5}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",327585}},r=1,sourceQuests={55500},g={
-i(168321)}}),
+[1355]={{48,61.5}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",327585}},qis={168321},r=1,sourceQuests={55500}}),
 q(55775,{coords={
-[1355]={{39.2,54.1}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,providers={{"o",326140}},r=2,sourceQuests={56156},g={
-i(168323)}}),
+[1355]={{39.2,54.1}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,providers={{"o",326140}},qis={168323},r=2,sourceQuests={56156}}),
 q(55774,{coords={
-[1355]={{39.2,54.1}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326141}},r=2,sourceQuests={56156},g={
-i(168322)}}),
+[1355]={{39.2,54.1}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326141}},qis={168322},r=2,sourceQuests={56156}}),
 q(56227,{coords={
-[1355]={{47.9,61.3}}},isDaily=1,lvl=50,providers={{"o",327585}},r=1,g={
-i(168322)}}),
+[1355]={{47.9,61.3}}},isDaily=1,lvl=50,providers={{"o",327585}},qis={168322},r=1}),
 q(55772,{coords={
-[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326141}},r=2,g={
-i(168319)}}),
+[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Farseer Ori|r as your friend.",isDaily=1,lvl=50,providers={{"o",326141}},qis={168319},r=2}),
 q(56225,{coords={
-[1355]={{47.9,61.3}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,providers={{"o",327585}},r=1,g={
-i(168319)}}),
+[1355]={{47.9,61.3}}},description="Requires |cFFFFD700Neri Sharpfin|r as your friend.",isDaily=1,lvl=50,providers={{"o",327585}},qis={168319},r=1}),
 q(55750,{coords={
-[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},r=2,sourceQuests={56156},g={
-i(168265)}}),
+[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},qis={168265},r=2,sourceQuests={56156}}),
 q(56222,{coords={
-[1355]={{48,61.5}}},isDaily=1,lvl=50,providers={{"o",327585}},r=1,sourceQuests={55500},g={
-i(168265)}}),
+[1355]={{48,61.5}}},isDaily=1,lvl=50,providers={{"o",327585}},qis={168265},r=1,sourceQuests={55500}}),
 q(55771,{coords={
-[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},r=2,sourceQuests={56156},g={
-i(168318)}}),
+[1355]={{39.1,54.1}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},qis={168318},r=2,sourceQuests={56156}}),
 q(56224,{coords={
-[1355]={{48,61.5}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",327585}},r=1,sourceQuests={55500},g={
-i(168318)}}),
+[1355]={{48,61.5}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",327585}},qis={168318},r=1,sourceQuests={55500}}),
 q(56039,{coords={
 [1355]={{36.9,27}}},lvl=50,qgs={153936},r=2,sourceQuests={55600,56038}}),
 q(56047,{coords={
 [1355]={{36.9,27}}},lvl=50,qgs={153936},r=1,sourceQuests={55967,56046}}),
 q(55490,{coords={
 [1355]={{79.8,38.8}}},lvl=50,qgs={152316},r=1,sourceQuests={55489}}),
-q(56808,{description="Offered when |cFFFFD700Poen Gillbrack|r reaches rank 2.",lvl=50,qgs={151310},r=1,g={
+q(56808,{description="Offered when |cFFFFD700Poen Gillbrack|r reaches rank 2.",lvl=50,qgs={149902,151310},r=1,g={
 i(169903,{b=1,f=55,lvl=50})}}),
 q(56000,{coords={
-[1355]={{25.5,26.5}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={153884},r=2,sourceQuests={56156},g={
-i(168628)}}),
+[1355]={{25.5,26.5}}},description="Requires |cFFFFD700Hunter Akana|r as your friend.",isDaily=1,lvl=50,qgs={153884},qis={168628},r=2,sourceQuests={56156}}),
 q(56264,{coords={
-[1355]={{25.4,26.3}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={153884},r=1,sourceQuests={55500},g={
-i(168628)}}),
+[1355]={{25.4,26.3}}},description="Requires |cFFFFD700Poen Gillbrack|r as your friend.",isDaily=1,lvl=50,qgs={153884},qis={168628},r=1,sourceQuests={55500}}),
 q(55561,{coords={
 [1355]={{62.4,36}}},lvl=50,qgs={153617},r=2,sourceQuests={55558}}),
 q(55598,{coords={
-[1355]={{38.9,30.3}}},lvl=50,qgs={153496},r=2,sourceQuests={55595,55597},sym={{"select","itemID",169477,169478,169481}},g={
-i(168948,{spellID=298668})}}),
+[1355]={{38.9,30.3}}},lvl=50,qgs={153496},qis={168948},r=2,sourceQuests={55595,55597},sym={{"select","itemID",169477,169478,169481}}}),
 q(55865,{coords={
-[1355]={{38.9,30.3}}},lvl=50,qgs={153492},r=1,sourceQuests={55863,55864},sym={{"select","itemID",169477,169478,169481}},g={
-i(168948,{spellID=298668})}}),
-q(55426,{description="Germinating Seed can drop from any rare in Nazjatar.",lvl=50,qss={167786},g={
-cu(1721),
-i(167785,{spellID=109108})}}),
-q(55602,{description="Chum can drop from any rare in Nazjatar.",lvl=50,qss={168155},g={
-cu(1721),
-i(168159,{spellID=295851}),
-i(168155,{b=1,lvl=50}),
-i(168157)}}),
-q(55531,{description="Brinestone Pickaxe can drop from any rare in Nazjatar or be mined from Osmenite Deposits or Seams.",lvl=50,qss={168081},g={
-cu(1721),
-i(168049),
-i(168051),
-i(168038),
-i(168081,{b=1,lvl=50}),
-i(168048),
-i(168050),
-i(168037)}}),
+[1355]={{38.9,30.3}}},lvl=50,qgs={153492},qis={168948},r=1,sourceQuests={55863,55864},sym={{"select","itemID",169477,169478,169481}}}),
+q(55426,{description="Germinating Seed can drop from any rare in Nazjatar.",lvl=50,qis={167785},qss={167786},g={
+cu(1721)}}),
+q(55602,{description="Chum can drop from any rare in Nazjatar.",lvl=50,qis={168155,168157,168159},qss={168155},g={
+cu(1721)}}),
+q(55531,{description="Brinestone Pickaxe can drop from any rare in Nazjatar or be mined from Osmenite Deposits or Seams.",lvl=50,qis={168037,168038,168048,168049,168050,168051,168081},qss={168081},g={
+cu(1721)}}),
 q(55175,{coords={
 [1355]={{48.9,67.4}}},lvl=50,qgs={151000},r=2,sourceQuests={56644}}),
 q(56154,{coords={
-[1355]={{41.3,58.2}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,qgs={154241},r=2,sourceQuests={56156},g={
-i(168432,{b=4,spellID=297894})}}),
+[1355]={{41.3,58.2}}},description="Requires |cFFFFD700Bladesman Inowari|r as your friend.",isDaily=1,lvl=50,qgs={154241},qis={168432},r=2,sourceQuests={56156}}),
 q(55872,{coords={
-[1355]={{45.6,58.6}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},qgs={153364},r=1,sourceQuests={55500},g={
-i(168432,{b=4,spellID=297894})}}),
+[1355]={{45.6,58.6}}},description="Requires |cFFFFD700Vim Brineheart|r as your friend.",isDaily=1,lvl=50,providers={{"o",326142}},qgs={153364},qis={168432},r=1,sourceQuests={55500}}),
 q(56217,{description="Offered when |cFFFFD700Hunter Akana|r reaches rank 20.",lvl=50,qgs={149804,150202},r=2,g={
 mnt(300147,{b=1,description="Learning this mount also unlocks the Horde |cFFA330C9Snapdragon Kelpstalker|r mount.",itemID=169200,lvl=10})}}),
 q(56815,{description="Offered when |cFFFFD700Neri Sharpfin|r reaches rank 7.",lvl=50,qgs={151300},r=1,g={
@@ -117780,11 +117659,9 @@ i(169910,{b=1,f=55,lvl=50,g={
 i(169942,{b=1,f=55,lvl=44,spellID=303334})}}),
 crit(45736,{achID=13635,id=5})}}),
 q(56038,{coords={
-[1355]={{36.9,27}}},lvl=50,qgs={153936},r=2,sourceQuests={55599},g={
-i(168810,{lvl=50})}}),
+[1355]={{36.9,27}}},lvl=50,qgs={153936},qis={168810},r=2,sourceQuests={55599}}),
 q(56046,{coords={
-[1355]={{36.9,27}}},lvl=50,qgs={153936},r=1,sourceQuests={55866},g={
-i(168810,{lvl=50})}}),
+[1355]={{36.9,27}}},lvl=50,qgs={153936},qis={168810},r=1,sourceQuests={55866}}),
 q(56811,{description="Offered when |cFFFFD700Poen Gillbract|r reaches Rank 9.",lvl=50,qgs={151310},r=1,sourceQuests={55500},g={
 i(169915,{b=1,f=55,lvl=50})}})}),
 h(-46,{

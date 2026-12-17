@@ -12906,10 +12906,10 @@ q(28,{c={11},coords={
 qo(1,{coords={
 [80]={{36.4,40.2},{54.1,50.1}}},cost={{"i",15877,1}},providers={{"o",177785}},u=2})}}),
 q(272,{c={11},coords={
-[80]={{36.4,40.2}}},lvl=16,qgs={11799},r=2,rwp=40003,sourceQuests={29},u=2,g={
+[80]={{36.4,40.2}}},lvl=16,maps={10,21,52,62},qgs={11799},r=2,rwp=40003,sourceQuests={29},u=2,g={
 qo(1,{cost={{"i",15883,1},{"i",15882,1}},providers={{"i",15885}},u=2})}}),
 q(30,{c={11},coords={
-[80]={{36.4,40.2}}},lvl=16,qgs={11799},r=1,rwp=40003,sourceQuests={28},u=2,g={
+[80]={{36.4,40.2}}},lvl=16,maps={10,21,52,62},qgs={11799},r=1,rwp=40003,sourceQuests={28},u=2,g={
 qo(1,{cost={{"i",15883,1},{"i",15882,1}},providers={{"i",15885}},u=2})}}),
 q(6845,{coords={
 [80]={{44.88,35.6}}},lvl=54,qgs={11939},rwp=40003,sourceQuests={6844},u=2,g={
@@ -34544,7 +34544,7 @@ q(9425,{awp=20003,coords={
 q(542,{coords={
 [25]={{50.6,57.1}}},lvl=20,maps={84},qgs={2277},qis={3660},r=2,rwp=40003,sourceQuests={540},u=2}),
 q(1067,{coords={
-[25]={{61.4,19.2}}},lvl=13,maps={88},qgs={2216,5588},r=1,rwp=40003,sourceQuests={1066},u=2}),
+[25]={{61.4,19.2}}},lvl=13,maps={88},qgs={2216},qis={5588},r=1,rwp=40003,sourceQuests={1066},u=2}),
 q(8234,{c={4},coords={
 [1416]={{86,79}}},lvl=50,maps={76},phase=14,qgs={6768},rwp=40003,sourceQuests={8233},u=2,g={
 qo(1,{coords={
@@ -38351,7 +38351,7 @@ q(27542,{awp=40003,coords={
 q(437,{coords={
 [21]={{43.4,40.8}}},lvl=10,qgs={1952},r=1,rwp=40003,u=2,g={
 qo(1,{coords={
-[21]={{45.8,20.4}}},crs={1983},providers={{"i",3622}},u=2}),
+[21]={{45.8,20.4}}},crs={1983},description="You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",providers={{"i",3622},{"n",1772},{"n",1773}},u=2}),
 s(118777,3454,{b=1,f=4,loc=47,q=1,u=2})}}),
 q(449,{coords={
 [21]={{53.4,13.4}}},lvl=10,qgs={1950},qis={3252},r=1,rwp=40003,sourceQuests={435},u=2}),

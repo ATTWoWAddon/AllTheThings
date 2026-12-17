@@ -3582,6 +3582,10 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			n(3488, {	-- Uthrok <Bowyer & Gunsmith>
 				coord = { 51.0, 29.0, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					2507,	-- Laminated Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11304, {	-- Fine Longbow
 						isLimited = true,

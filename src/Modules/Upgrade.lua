@@ -749,14 +749,30 @@ app.AddEventHandler("OnLoad", function()
 	if not Fill then return end
 
 	local CreateObject = app.__CreateObject
+	-- When to stop waiting for the upgrade of an Item which the game has not returned (by modItemID)
+	local UpgradeWaitUntil, UPGRADE_WAIT_SEC = {}, 5
 	Fill.AddFiller("UPGRADE",
 	function(group, FillData)
 		local nextUpgrade = NextUpgrade(group)
 		if not nextUpgrade then
 			-- we expected a valid upgrade but one failed to generate, mark the group as working in case it is being displayed in tooltip
 			if nextUpgrade == false then
-				-- app.PrintDebug("mark working",FillData.Root.hash,app:SearchLink(FillData.Root))
-				FillData.Root.working = true
+				-- For some Items the game never returns the upgrade. A 'working' search result is not cached but built again
+				-- for every refresh of its tooltip, so only wait for the upgrade of an Item for a few seconds
+				local key = group.modItemID or group.itemID or group.hash
+				local now = GetTime()
+				local waitUntil = UpgradeWaitUntil[key]
+				if not waitUntil then
+					waitUntil = now + UPGRADE_WAIT_SEC
+					UpgradeWaitUntil[key] = waitUntil
+				end
+				if now < waitUntil then
+					-- app.PrintDebug("mark working",FillData.Root.hash,app:SearchLink(FillData.Root))
+					FillData.Root.working = true
+				else
+					local Timing = app.Timing
+					if Timing and Timing.Enabled then Timing.Count("Upgrade never loaded: " .. tostring(key)) end
+				end
 			end
 			return
 		end

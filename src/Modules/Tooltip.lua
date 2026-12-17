@@ -834,8 +834,9 @@ local TooltipInfoCache = setmetatable({}, { __mode = "k", __index = function(t,g
 	local started = Timing and Timing.Enabled and Timing.Begin()
 	app.ProcessInformationTypesForExternalTooltips(tooltipInfo, group)
 	if started then Timing.End("tooltip: build text", started) end
-	-- only save the cached tooltip info for this group if it is not working
-	if not group.working then
+	-- only save the cached tooltip info for this group if it is not working, and never info built in the context of
+	-- an ATT window row: some Information Types read the row instead of the group, so that info belongs to the row
+	if not group.working and not app.ActiveRowReference then
 		-- app.PrintDebug("TIC.__index.cached")
 		t[group] = tooltipInfo
 	end
@@ -887,6 +888,15 @@ app.RefreshTooltipsLoadingContents = function()
 end
 local function AttachTooltipSearchResults(tooltip, method, ...)
 	-- app.PrintDebug("AttachTooltipSearchResults",SafeGetName(tooltip),...)
+	-- The ATT window row being hovered only applies to its own tooltip. Other tooltips shown at the same time (e.g. the
+	-- comparison tooltips of the equipped item) would otherwise read the row's Item ID, description and PvP note.
+	local row = app.ActiveRowReference
+	if row then
+		local owner = tooltip.GetOwner and tooltip:GetOwner()
+		if not (owner and owner.ref == row) then
+			app.ActiveRowReference = nil
+		end
+	end
 	app.SetSkipLevel(1);
 	local status, group, working = pcall(app.GetCachedSearchResultsForTooltip, method, ...)
 	app.SetSkipLevel(0);
@@ -913,6 +923,7 @@ local function AttachTooltipSearchResults(tooltip, method, ...)
 	end
 	tooltip.ATT_AttachComplete = not (working or (group and group.working));
 	-- app.PrintDebug("AttachTooltipSearchResults.Complete",app:SearchLink(group),tooltip.ATT_AttachComplete,working,group.working)
+	app.ActiveRowReference = row
 end
 
 local AttachTypicalSearchResults

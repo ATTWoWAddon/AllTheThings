@@ -80,6 +80,7 @@ local STOLEN_PRESENT_GROUPS = {
 	i(245544, { timeline = { ADDED_12_1_7 } }),	-- Tiny Snow Buddy (PET!)
 	-- Toys
 	i(54343),	-- Blue Crashin' Thrashin' Racer Controller (TOY!)
+	i(218310, { timeline = { ADDED_12_1_7 } }),	-- Box of Puntables (TOY!)
 	a(i(172223, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Battleship (TOY!)
 	i(108632, { timeline = { ADDED_6_2_2 } }),	-- Crashin' Thrashin' Flamer Controller (TOY!)
 	i(104318, { timeline = { ADDED_5_4_0 } }),	-- Crashin' Thrashin' Flyer Controller (TOY!)
@@ -2045,7 +2046,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		}),
 		q(6964, {	-- The Reason for the Season (Horde)
 			qg = 9550,	-- Furmund
-			coord = { 51.0, 71.1, ORGRIMMAR },
+			coords = {
+				-- #if AFTER CATA
+				{ 51.0, 71.1, ORGRIMMAR },
+				-- #else
+				{ 51.1, 64.9, ORGRIMMAR },
+				-- #endif
+			},
 			races = HORDE_ONLY,
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -2753,7 +2760,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
 				q(99631, {	-- A Slightly Jostled Gift
-					coord = { 53.8, 33.7, FOUNDERS_POINT },
+					description = "Appears on the ground after taking a sleighride.",
+					provider = { "o", 706900 },	-- A Slightly Jostled Gift
+					coords = {
+						{ 53.8, 33.7, FOUNDERS_POINT },
+						{ 51.5, 54.6, RAZORWIND_SHORES },
+					},
+					isDaily = true,
 					groups = { i(ENCHANTED_SNOWFLAKE) },
 				}),
 				q(99644, {	-- A Wintery Fresh Gift
@@ -2857,7 +2870,7 @@ root(ROOTS.HiddenQuestTriggers, {
 		applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_VEIL_HEADER, {
 			timeline = { ADDED_12_1_7 },
 			groups = {
-				q(99782),	-- Stolen Present Daily
+				q(99782, { isDaily = true }),	-- Stolen Present Daily
 			},
 		})),
 	}),

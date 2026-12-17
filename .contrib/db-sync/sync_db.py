@@ -20,7 +20,6 @@ from pathlib import PurePosixPath
 from typing import Dict, Iterable, List, NoReturn, Optional, Set, Tuple
 
 
-WORKFLOW = "Parser.yml"
 CANONICAL_REPOSITORY = "ATTWoWAddon/AllTheThings"
 PUBLIC_RELEASE_TAG = "db-artifacts"
 OBJECT_ID_RE = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
@@ -130,27 +129,15 @@ def already_synced(root: Path, commit: str) -> bool:
     return stamp.get("commit") == commit and (root / "db").is_dir()
 
 
-def find_run(root: Path, repository: str, commit: str) -> Optional[int]:
+def find_legacy_run(root: Path, repository: str, commit: str) -> Optional[int]:
+    # The current db and db-output artifacts lack the required checksums.
+    # Look for the legacy db-<commit> artifact before querying its run.
+    run_id = find_artifact_run(root, repository, f"db-{commit}")
+    if run_id is None:
+        return None
+
     result = run(
-        [
-            "gh",
-            "run",
-            "list",
-            "--repo",
-            repository,
-            "--workflow",
-            WORKFLOW,
-            "--commit",
-            commit,
-            "--event",
-            "push",
-            "--status",
-            "success",
-            "--limit",
-            "20",
-            "--json",
-            "databaseId,headSha,createdAt",
-        ],
+        ["gh", "api", f"repos/{repository}/actions/runs/{run_id}"],
         root,
         check=False,
     )
@@ -159,22 +146,28 @@ def find_run(root: Path, repository: str, commit: str) -> Optional[int]:
         raise SyncError(detail or f"Unable to query Actions in {repository}")
 
     try:
-        runs = json.loads(result.stdout)
+        workflow = json.loads(result.stdout)
     except json.JSONDecodeError as error:
         raise SyncError("GitHub CLI returned invalid workflow-run data") from error
 
-    matching = [
-        item
-        for item in runs
-        if str(item.get("headSha", "")).lower() == commit
-    ]
-    if not matching:
-        return None
-    latest = max(matching, key=lambda item: item.get("createdAt", ""))
-    return int(latest["databaseId"])
+    # An artifact name alone cannot establish its origin. Require a
+    # successful push of this exact commit from Parser or Release.
+    # Ignore the optional @ref suffix when comparing workflow paths.
+    if (
+        isinstance(workflow, dict)
+        and str(workflow.get("path", "")).partition("@")[0] in (
+            ".github/workflows/Parser.yml",
+            ".github/workflows/Release.yml",
+        )
+        and workflow.get("event") == "push"
+        and workflow.get("conclusion") == "success"
+        and str(workflow.get("head_sha", "")).lower() == commit
+    ):
+        return run_id
+    return None
 
 
-def find_bundle_run(
+def find_artifact_run(
     root: Path, repository: str, artifact_name: str
 ) -> Optional[int]:
     result = run(
@@ -201,6 +194,8 @@ def find_bundle_run(
     except (AttributeError, json.JSONDecodeError) as error:
         raise SyncError("GitHub CLI returned invalid artifact data") from error
 
+    # Reruns can reuse artifact names. Pick the newest unexpired copy
+    # with a run ID so we can download the matching files together.
     candidates = [
         item
         for item in artifacts
@@ -460,7 +455,7 @@ def synchronize(root: Path, repositories: Iterable[str], force: bool) -> str:
         if selected_repository is None and github_cli_authenticated(root):
             for repository in repository_list:
                 try:
-                    run_id = find_bundle_run(
+                    run_id = find_artifact_run(
                         root, repository, f"db-bundle-{artifact_key}"
                     )
                 except SyncError:
@@ -495,10 +490,11 @@ def synchronize(root: Path, repositories: Iterable[str], force: bool) -> str:
                 )
 
         # Compatibility with artifacts produced before per-commit bundles.
+        # Download the database and its separate checksums from the same run.
         if selected_repository is None and github_cli_authenticated(root):
             for repository in repository_list:
                 try:
-                    run_id = find_run(root, repository, commit)
+                    run_id = find_legacy_run(root, repository, commit)
                 except SyncError:
                     continue
                 if run_id is not None:
@@ -525,7 +521,7 @@ def synchronize(root: Path, repositories: Iterable[str], force: bool) -> str:
         if selected_repository is None or channel is None:
             raise SyncError(
                 f"No public DB release is available for {commit[:12]} yet. "
-                "Retry after the Parser workflow finishes."
+                "Retry after the commit-matched DB assets are published."
             )
 
         file_count = verify_db(

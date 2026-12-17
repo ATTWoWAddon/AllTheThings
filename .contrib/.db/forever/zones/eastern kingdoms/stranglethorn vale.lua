@@ -1639,6 +1639,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 					i(7985),	-- Plans: Ornate Mithril Shoulders (RECIPE!)
 				},
 			}),
+			q(95326, {	-- The Big Payback
+				sourceQuest = 95325,	-- We've Been Robbed!
+				provider = { "o", 630887 },	-- Venture Co. Ledger
+				coord = { 42.7, 18.5, MAP.STRANGLETHORN_VALE },
+				lvl = 36,
+				groups = {
+					objective(1, {	-- 0/1 Ruzzgot's Shipment
+						provider = { "i", 268810 },	-- Ruzzgot's Shipment
+						cr = 260429,	-- Venture Co. Agent
+					}),
+				},
+			}),
 			q(595, {	-- The Bloodsail Buccaneers (1/5)
 				qg = 2490,	-- First Mate Crazz
 				coord = { 28.1, 76.2, MAP.STRANGLETHORN_VALE },
@@ -2539,6 +2551,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			n(2839, {	-- Haren Kanmae <Superior Bowyer>
 				coord = { 28.3, 74.6, MAP.STRANGLETHORN_VALE },
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,
