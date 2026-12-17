@@ -244,4 +244,52 @@ assert(tooltip.title == L.DYNAMIC_CATEGORY_LABEL)
 values["Dynamic:Style"] = 1
 windows:OnRefresh()
 assert(style.text == L.DYNAMIC_CATEGORY_SIMPLE)
-print("Settings dropdown tests passed.")
+
+-- The General page owns its button textures and click handler. Use the actual
+-- Start presets to check that one click opens one menu and Restore round-trips.
+for _, method in ipairs({
+	"SetNormalTexture", "SetPushedTexture", "SetDisabledTexture", "SetHighlightTexture",
+	"SetCheckedTexture", "SetJustifyV", "SetBackdrop", "SetSpacing", "MarkAsWIP",
+}) do Frame[method] = noop end
+function Frame:CreateButton() return frame() end
+function Menu:SetTooltip(callback) self.tooltip = callback end
+function Menu:CreateDivider() self:CreateButton() end
+env.UnitFactionGroup = function() return "Alliance" end
+env.MenuResponse = { Close = "close" }
+local menu, opens, presetButton = nil, 0
+env.MenuUtil = {
+	CreateContextMenu = function(owner, generate)
+		assert(owner == presetButton)
+		opens = opens + 1
+		menu = setmetatable({}, Menu)
+		generate(owner, menu)
+	end,
+}
+local createFrame = env.CreateFrame
+function env.CreateFrame(kind, name, parent, template)
+	local button = createFrame(kind, name, parent, template)
+	if parent == pages.GENERAL_PAGE and kind == "Button" and not name then
+		assert(not template, "General menu button must not install another mouse handler")
+		function button:SetNormalTexture(texture)
+			if texture:find("UI-ChatIcon-ScrollDown-Up", 1, true) then presetButton = self end
+		end
+	end
+	return button
+end
+app.Colors, app.DefaultColors, app.EquipmentFilters = {}, { Default = "ffffffff" }, {}
+app.asset = function(name) return name end
+app.Modules = { Color = { Colorize = function(text) return text end } }
+settings.ForceAccountWide, settings.RequiredForInsaneMode = {}, {}
+settings.GetTrackingMode, settings.GetFilter, settings.UpdateMode = noop, noop, noop
+values.PresetRestore, values.Completionist = {}, false
+loadModule("Settings/Pages/Start")
+loadModule("Settings/Pages/General")
+assert(presetButton and not presetButton.OnMouseDown)
+presetButton:OnClick()
+assert(opens == 1 and menu[#menu].text == L.TITLE_COMPLETIONIST)
+assert(menu[#menu].callback() == env.MenuResponse.Close and values.Completionist)
+presetButton:OnClick()
+assert(opens == 2 and menu[1].text == L.PRESET_RESTORE)
+assert(menu[1].callback() == env.MenuResponse.Close and values.Completionist == false)
+assert(not settings.HasPresetRestore())
+print("Settings dropdown and preset tests passed.")
