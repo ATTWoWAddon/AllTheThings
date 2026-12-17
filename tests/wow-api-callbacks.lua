@@ -129,4 +129,71 @@ do
 		end
 	end
 end
-print("PASS WoW API callbacks, time formatting and cooldowns")
+do
+	local secret = setmetatable({}, {__index = function() error("secret aura") end})
+	for _, path in ipairs({
+		".contrib/.db/standard/11 - Character/Achievements.lua",
+		".contrib/.db/season of discovery/character/Achievements.lua",
+	}) do
+		local source = assert(read(path):match("ach%(16433,.-OnUpdate = %[%[(.-)%]%]"))
+		for _, mode in ipairs({"modern", "legacy", "missing"}) do
+			local aura, result, calls = nil, nil, 0
+			local function lookup(id)
+				assert(id == 364001)
+				calls = calls + 1
+				return aura
+			end
+			local env = {
+				C_UnitAuras = {GetPlayerAuraBySpellID = mode == "modern" and lookup or nil},
+				GetPlayerAuraBySpellID = mode == "modern" and rejectLegacy or mode == "legacy" and lookup or nil,
+				UnitBuff = rejectLegacy,
+				issecretvalue = function(value) return value == secret end,
+			}
+			local app = client(11509, env)
+			local update = callback(source, env)
+			local target = {collectible = true, achievementID = 16433}
+			function target:SetAchievementCollected(id, collected)
+				assert(id == self.achievementID)
+				result = collected
+			end
+			app.Level = 59
+			update(target)
+			app.Level, target.collectible = 60, false
+			update(target)
+			assert(calls == 0 and result == nil)
+			target.collectible = true
+			update(target)
+			if mode == "missing" then
+				assert(result == nil and app.WOWAPI.GetPlayerAuraBySpellID == false)
+			else
+				assert(result == false and calls == 1)
+				aura = {spellId = 364001}
+				assert(update(target) == false and result == true and calls == 2)
+				for _, restricted in ipairs({secret, {spellId = secret}}) do
+					aura, result = restricted, nil
+					update(target)
+					assert(result == nil, "restricted data must preserve Soul of Iron")
+				end
+			end
+		end
+	end
+end
+do
+	-- Contributor shares the optional player lookup with Soul of Iron.
+	local path = "src/Modules/Contributor.lua"
+	local source = read(path)
+	local binding = assert(source:match("local GetPlayerAura = [^\n]+"))
+	local check = assert(source:match("(local LorewalkingIgnoredReportTypes = .-)local dialogID ="))
+	local env, aura = {}, nil
+	local function canReport()
+		local app = client(120107, env)
+		local code = "local app = ...\n" .. binding .. "\n" .. check .. "return true end return DoReport"
+		return compile(code, path, env)(app)("Quest", 1)
+	end
+	assert(canReport())
+	env.C_UnitAuras = {GetPlayerAuraBySpellID = function(id) assert(id == 463943) return aura end}
+	assert(canReport())
+	aura = {spellId = 463943}
+	assert(not canReport())
+end
+print("PASS WoW API callbacks, time formatting, cooldowns and player auras")
