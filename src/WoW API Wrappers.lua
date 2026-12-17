@@ -252,9 +252,16 @@ AssignAPIWrapper("GetSpellIcon",
 	GetSpellTexture);
 
 AssignAPIWrapper("GetSpellCooldown",
-C_Spell and C_Spell.GetSpellCooldown and
-	function(spellIdentifier) local t = C_Spell.GetSpellCooldown(spellIdentifier)
-	return t and t.startTime or 0 end,
+	C_Spell and C_Spell.GetSpellCooldown and function(spellIdentifier)
+		local info = C_Spell.GetSpellCooldown(spellIdentifier);
+		-- Forward restricted values untouched. Even "startTime or 0" would
+		-- test a secret before the tooltip can decide to skip the line.
+		if lib.issecretvalue(info) then return info; end
+		if not info then return 0; end
+		local start = info.startTime;
+		if not lib.issecretvalue(start) and not start then start = 0; end
+		return start, info.duration, info.isEnabled;
+	end,
 	GetSpellCooldown);
 
 AssignAPIWrapper("GetSpellName",
