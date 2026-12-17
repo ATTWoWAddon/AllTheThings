@@ -10,7 +10,9 @@ local function initialize(build, env)
 	setmetatable(env, { __index = _G })
 	env._G = env
 	env.GetBuildInfo = function() return nil, nil, nil, build end
-	-- The spell class binds these display APIs even for knowledge-only tests.
+	-- The spell class binds these APIs even for knowledge-only tests.
+	env.GetSpellTabInfo = env.GetSpellTabInfo or noop
+	env.GetNumSpellTabs = env.GetNumSpellTabs or function() return 0 end
 	env.GetSpellLink, env.GetSpellTexture = noop, noop
 	env.C_Spell = env.C_Spell or {}
 	env.C_Spell.GetSpellName = env.C_Spell.GetSpellName or noop
@@ -58,4 +60,83 @@ do
 	assert(legacy.IsSpellKnownOrOverridesKnown(1, 0) == false)
 	assert(legacy.IsSpellKnownOrOverridesKnown(1, true) == true)
 end
-print("PASS spell knowledge, bank conversion and overrides")
+-- Register the real spell class without the UI or ATT's class registry.
+local function loadSpells(app, env)
+	app.L = { SPELL_NAME_TO_SPELL_ID = {} }
+	app.MetaTable = { AutoTable = { __index = function(t, k) t[k] = {} return t[k] end } }
+	app.Modules = { RetrievingData = { IsRetrieving = function(s) return not s or s == "" end } }
+	app.CreateCache, app.CreateClass, app.ExtendClass = noop, noop, noop
+	app.AddEventHandler, app.AddEventRegistration = noop, noop
+	-- Run the registered slice callbacks synchronously to inspect the resulting cache.
+	app.CreateSlicedHandler = function(start, each, finish)
+		app.refresh = function()
+			for id, groups in pairs(start()) do each(id, groups) end
+			finish()
+		end
+	end
+	app.IsQuestFlaggedCompleted = function(id) return id == 66444 end
+	loadModule("src/Classes/Spell.lua", env, app)
+end
+
+do
+	local known, calls = nil, 0
+	local env = {
+		Enum = { SpellBookSpellBank = banks },
+		IsPlayerSpell = rejectLegacy, IsSpellKnown = rejectLegacy, IsSpellKnownOrOverridesKnown = rejectLegacy,
+		C_SpellBook = {
+			IsSpellKnown = function(id, bank)
+				calls = calls + 1
+				return id == known and bank == banks.Player or id == 12 and bank == banks.Pet
+			end,
+			IsSpellInSpellBook = function(id, bank, overrides)
+				assert(overrides == true)
+				return id == 13 and bank == banks.Player or id == 14 and bank == banks.Pet
+			end,
+		},
+	}
+	local app = initialize(16002, env)
+	loadSpells(app, env)
+	known = 11
+	assert(app.WOWAPI.IsPlayerSpell(11) and not app.WOWAPI.IsPlayerSpell(12))
+	calls = 0
+	assert(app.IsSpellKnownHelper(11) and calls == 1, "do not query player knowledge twice")
+	assert(app.IsSpellKnownHelper(12))
+	assert(app.IsSpellKnownHelper(13) and app.IsSpellKnownHelper(14))
+	assert(app.IsSpellKnownHelper(390631) and app.IsSpellKnownHelper(99) == nil)
+
+	-- The Parser expands this one callback for four mutually exclusive mounts.
+	local file = assert(io.open(root .. "/.contrib/.db/standard/02 - Outdoor Zones/06 Pandaria/Vale of Eternal Blossoms.lua"))
+	local source = assert(file:read("*a"):match("local PHOENIX_MOUNT_ONUPDATE = %[%[(.-)%]%]"))
+	file:close()
+	env._ = app
+	local update = setfenv(assert(loadstring("return " .. source)), env)()
+	local item = { collectible = true, itemID = 90710 }
+	calls, known = 0, nil
+	update(item)
+	assert(calls == 4 and item.collectible)
+	for spellID, itemID in pairs({ [132117] = 90710, [128552] = 89154, [132118] = 90711, [132119] = 90712 }) do
+		known, item = spellID, { collectible = true, itemID = itemID }
+		update(item)
+		assert(item.collectible)
+		item.itemID = 0
+		update(item)
+		assert(not item.collectible)
+	end
+end
+
+do
+	local env = {
+		IsPlayerSpell = function(id) return id == 1 end,
+		IsSpellKnown = function(id, pet) return id == 2 and not pet or id == 3 and pet end,
+		IsSpellKnownOrOverridesKnown = function(id, pet)
+			return id == 4 and not pet or id == 5 and pet
+		end,
+	}
+	local app = initialize(11509, env)
+	loadSpells(app, env)
+	for id = 1, 5 do assert(app.IsSpellKnownHelper(id) == true) end
+	assert(app.IsSpellKnownHelper(6) == nil)
+	assert(initialize(11509, {}).WOWAPI.IsPlayerSpell(1) == false)
+end
+
+print("PASS player, pet, override and Phoenix spell knowledge")

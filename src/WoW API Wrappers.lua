@@ -318,6 +318,9 @@ AssignAPIWrapper("IsSpellKnown",
 		return IsKnown(id, IsPetBank(bank) and SpellBank.Pet or SpellBank.Player);
 	end,
 	LegacySpellPredicate(IsSpellKnown), UnknownSpell);
+AssignAPIWrapper("IsPlayerSpell",
+	IsKnown and SpellBank and lib.IsSpellKnown,
+	IsPlayerSpell, UnknownSpell);
 local InBook = C_SpellBook and C_SpellBook.IsSpellInSpellBook;
 AssignAPIWrapper("IsSpellKnownOrOverridesKnown",
 	InBook and SpellBank and function(id, bank)
