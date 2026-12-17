@@ -549,6 +549,9 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Erland must reach Rane Yorick
+						provider = { "n", 1978 },	-- Deathstalker Erland
+					}),
 					i(3455),	-- Deathstalker Shortsword
 				},
 			}),
@@ -1435,7 +1438,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			q(1359, {	-- Zinge's Delivery
 				sourceQuest = 3221,	-- Speak with Renferrel
 				qg = 1937,	-- Apothecary Renferrel
-				qi = 6016,	-- Wolf Heart Sample
+				qi = 10283,	-- Wolf Heart Sample
 				coord = { 43.4, 40.8, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNDERCITY },
