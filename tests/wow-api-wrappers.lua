@@ -8,11 +8,11 @@ local function equal(actual, expected, message)
 	assert(actual == expected, (message or "value") .. ": expected " .. tostring(expected) .. ", got " .. tostring(actual))
 	total = total + 1
 end
-local function initialize(globals, interface)
+local function initialize(globals, interface, app)
 	local env = setmetatable(globals or {}, {__index = _G})
 	env._G = env
 	env.GetBuildInfo = function() return "fixture", "fixture", "fixture", interface or 120105 end
-	local app = {print = function() end}
+	app = app or {print = function() end}
 	local chunk = assert(loadfile(root .. "/src/WoW API Wrappers.lua"))
 	setfenv(chunk, env)
 	chunk("AllTheThings", app)
@@ -20,6 +20,18 @@ local function initialize(globals, interface)
 end
 local function rejectLegacy() error("Deprecated fallback was selected despite a modern API") end
 local sentinel = {}
+do
+	-- The TOC loads the wrappers before ATT's print helper.
+	local api = initialize({C_BattleNet = {SendGameData = true}}, 11509, {})
+	equal(api.SendGameData, false, "optional APIs require callable candidates")
+	local ok, problem = pcall(function() return api.GetAddOnMetadata end)
+	equal(ok, false, "missing required API")
+	assert(problem:find("API GetAddOnMetadata not available!", 1, true))
+	local warnings = {}
+	initialize({}, 11509, {print = function(_, key) warnings[key] = true end})
+	equal(warnings.SendGameData, nil, "optional bindings stay quiet")
+	equal(warnings.GetAddOnMetadata, true, "missing required bindings warn when possible")
+end
 do
 	local modernCalls = {}
 	local api = initialize({
