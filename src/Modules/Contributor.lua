@@ -1635,6 +1635,7 @@ MobileDB.GameObject = {
 	[237730] = true,	-- Pillar of Rejuvenation
 	[238761] = true,	-- Barn Work Order
 	[238979] = true,	-- Tidestone Vault Door
+	[239066] = true,	-- Dwarven Bunker Work Order
 	[239067] = true,	-- War Mill Work Order
 	[239143] = true,	-- Glass of Warm Milk [H]
 	[239171] = true,	-- Glass of Warm Milk [A]

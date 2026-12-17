@@ -1775,7 +1775,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			qg = 220307,	-- Holiday Enthusiast
 			coord = { 51.1, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 			isYearly = true,
-			isBreadcrumb = true,
 			timeline = { ADDED_12_1_7 },
 		}),
 		q(39649, {	-- Menacing Grumplings
@@ -2722,7 +2721,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			}),
 			n(QUESTS, {
 				q(93998, {	-- Guardian of the Tree
-					sourceQuest = 93897,	-- Home for the Holidays
 					qg = 254725,	-- Hobbs Copperpinch
 					coords = {
 						{ 54.1, 33.7, FOUNDERS_POINT },
@@ -2782,6 +2780,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					provider = { "o", 613217 },	-- Retrieved Crumpled Present
 					coords = {
 						{ 41.3, 43.2, FOUNDERS_POINT },
+						{ 58.1, 63.6, RAZORWIND_SHORES },
 					},
 					isDaily = true,
 					groups = { i(ENCHANTED_SNOWFLAKE) },
@@ -2870,7 +2869,7 @@ root(ROOTS.HiddenQuestTriggers, {
 		applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_VEIL_HEADER, {
 			timeline = { ADDED_12_1_7 },
 			groups = {
-				q(99782, { isDaily = true }),	-- Stolen Present Daily
+				q(99782),	-- Candy Cane Contraption Obtained
 			},
 		})),
 	}),

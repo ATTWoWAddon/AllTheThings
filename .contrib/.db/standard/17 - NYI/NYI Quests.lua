@@ -9853,7 +9853,6 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			q(93879),	-- Conditional Objectives - Conditional After Sequence
 			q(86905),	-- No More Sick Days
 			q(87000),	-- No Wood Left Behind
-			q(93452),	-- Retrieved Crumpled Present
 			q(86960),	-- The Key to Good Health
 			q(85017),	-- Tracking Quest to Send Mailer [DNT]
 			q(86936),	-- Warped Wood
