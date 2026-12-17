@@ -88,33 +88,27 @@ do
 		collected = function(t) return IsAccountCached(CACHE, t.decorID) and 1 end,
 	});
 	local function HousingSearcherResultsCallback()
-		local saved = {}
-		-- local none = {}
-		local added = {}
-		local entry
 		local entries = HousingSearcher:GetCatalogSearchResults()
-		for i=1,#entries do
-			entry = entries[i]
-			-- only checking for new collected decor because Blizzard
-			if not IsAccountCached(CACHE, entry.recordID) then
-				local info = C_HousingCatalog_GetCatalogEntryInfo(entry)
-				if GetDecorID(info) then
-					local qty = HowManyDecor(info)
+		if not entries then return end
 
-					-- qty can sometimes be 4294967295
+		local saved = {}
+		for i=1,#entries do
+			-- Variants (such as dye colors) share one decor record and owned count.
+			local variant = entries[i]
+			local decorID = GetDecorID(variant)
+			if decorID and not saved[decorID] and not IsAccountCached(CACHE, decorID) then
+				local info = C_HousingCatalog_GetCatalogEntryInfo(variant)
+				if GetDecorID(info) == decorID then
+					local qty = HowManyDecor(info)
+					-- Ignore invalid counts such as 4294967295 and never clear a cached
+					-- entry on a transient zero from the catalog.
 					if qty > 0 and qty < 1000000 then
-						saved[entry.recordID] = true
-						added[#added + 1] = entry
-					-- still ignoring removing destroyed decor from cache since it continues to be inconsistent from Blizzard
-					-- else
-						-- app.PrintDebug("Decor Missing",recordID,qty)
-						-- none[entry.recordID] = true
+						saved[decorID] = true
 					end
 				end
 			end
 		end
 		app.SetBatchAccountCached(CACHE, saved, 1)
-		-- app.SetBatchAccountCached(CACHE, none)
 	end
 	local function RefreshDecorCollection()
 		if not HousingSearcher then

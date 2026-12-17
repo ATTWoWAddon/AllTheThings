@@ -31,6 +31,11 @@ local function loadDecor(build, catalog)
 			assert(cache == "Decor")
 			return state.cached[id]
 		end,
+		SetBatchAccountCached = function(cache, saved, value)
+			assert(cache == "Decor" and value == 1)
+			state.batch = saved
+			for id in pairs(saved) do state.cached[id] = true end
+		end,
 		SetThingCollected = function(key, id, owned, refresh)
 			assert(key == "decorID" and owned and refresh)
 			state.cached[id] = true
@@ -102,4 +107,37 @@ do
 	refresh()
 	assert(attempts == 2 and runs == 2)
 end
-print("PASS housing catalog entries and searcher lifetime")
+for _, build in ipairs({120107, 120200}) do
+	local variants, results, lookups = {}, nil, 0
+	for i, id in ipairs({1, 1, 2, 3, 4, 5, 6, 7}) do
+		variants[i] = {entryType = id == 6 and 2 or 1, recordID = id, variantIdentifier = i}
+	end
+	local searcher = {SetAutoUpdateOnParamChanges = noop, RunSearch = noop}
+	function searcher:SetResultsUpdatedCallback(callback) self.callback = callback end
+	function searcher:GetCatalogSearchResults() return results end
+	local state = loadDecor(build, {
+		CreateCatalogSearcher = function() return searcher end,
+		GetCatalogEntryInfo = function(variant)
+			assert(variants[variant.variantIdentifier] == variant, "pass the original variant to Blizzard")
+			lookups = lookups + 1
+			local id = variant.recordID
+			if id == 4 then return end
+			if id == 5 then return {recordID = 5, entryType = 2, totalNumPlaced = 1} end
+			local totals = {[1] = 2, [2] = 0, [3] = 4294967295}
+			return {recordID = id, entryType = 1, totalNumStored = assert(totals[id])}
+		end,
+	})
+	state.cached[7] = true
+	state.events.OnRefreshCollections()
+	searcher.callback()
+	assert(not state.batch and state.cached[7])
+	results = variants
+	searcher.callback()
+	assert(lookups == 5 and state.class.collected({decorID = 1}) == 1)
+	assert(state.batch[1] and not state.batch[7] and state.cached[7])
+	for id = 2, 6 do assert(not state.cached[id]) end
+	results = {}
+	searcher.callback()
+	assert(not next(state.batch) and state.cached[1])
+end
+print("PASS housing catalog entries, searcher lifetime and variant results")
