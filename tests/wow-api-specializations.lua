@@ -104,4 +104,63 @@ for _, mode in ipairs({"modern", "legacy", "missing", "no spec", "no class", "no
 		assert(#list == 3)
 	end
 end
-print("PASS automatic specialization profiles and class choices")
+local raid = "UI/Windows/Raid Assistant.lua"
+local controls = section(raid, "local GetSpecialization =", "local GetLootMethod =")
+	.. section(raid, "-- If Loot Spec exists", "-- If LFG exists")
+for _, mode in ipairs({"modern", "legacy", "missing"}) do
+	local spec, loot, menu, calls = nil, 0, nil, 0
+	local function info(index)
+		assert(index > 0, "unknown specialization must not reach GetSpecializationInfo")
+		calls = calls + 1
+		if index == 1 then return 101, "Holy", "Heal", 77, "HEALER" end
+		if index == 3 then return 0, "Unselected" end
+	end
+	local env = client(mode == "modern" and 120107 or 50504, {
+		C_SpecializationInfo = {
+			GetSpecialization = function() return spec end,
+			GetSpecializationInfo = mode == "modern" and info or nil,
+		},
+		GetSpecializationInfo = mode == "legacy" and info or nil,
+		GetLootSpecialization = function() return loot end,
+		SetLootSpecialization = function(id) loot = id end,
+		GetNumSpecializations = function() return 3 end,
+		GetSpecializationInfoByID = function(id)
+			if id == 102 then return id, "Shadow", "Damage", 88 end
+		end,
+		L = {CURRENT_SPEC = "Current", LOOT_SPEC_UNKNOWN = "Unknown", LOOT_SPEC = "Loot"},
+		self = {RegisterEvent = noop, SetData = function(_, data) menu = data end, Update = noop, ResetWindow = noop},
+		tinsert = table.insert, options = {}, HEALER = "Healer",
+	})
+	env.app.CreateRawText = function(name, data) assert(name) data.text = name return data end
+	setfenv(assert(loadstring(controls, "@" .. raid)), env)()
+	local row = env.options[1]
+	if mode == "missing" then
+		assert(not row)
+	else
+		row.OnUpdate(row)
+		assert(row.text == "Unknown" and calls == 0)
+		row.OnClick()
+		menu.OnUpdate(menu)
+		local current = menu.g[1]
+		assert(#menu.g == 2 and menu.g[2].id == 101, "omit unnamed options and reserve ID zero for automatic loot")
+		spec = 0
+		current.OnUpdate(current)
+		assert(current.text == "Current" and calls == 3)
+		spec = 1
+		current.OnUpdate(current)
+		row.OnUpdate(row)
+		assert(current.text == "Current (Holy)" and current.title == "Healer")
+		assert(row.text == "Holy (Automatic)" and row.icon == 77)
+		spec = 2
+		current.OnUpdate(current)
+		row.OnUpdate(row)
+		assert(current.text == "Current" and not current.title and not current.icon)
+		assert(row.text == "Unknown" and not row.icon)
+		loot = 102
+		row.OnUpdate(row)
+		assert(row.text == "Shadow" and row.icon == 88)
+		current.OnClick({ref = current})
+		assert(loot == 0)
+	end
+end
+print("PASS automatic profiles, class choices and loot specialization controls")
