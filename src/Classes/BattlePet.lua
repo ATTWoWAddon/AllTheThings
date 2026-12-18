@@ -79,6 +79,80 @@ local function GetOwnedAndLimit(speciesID)
 	local owned = CollectedSpeciesHelper[speciesID]
 	return owned, MaxCopyExceptions[speciesID] or SpeciesLimitHelper[speciesID] or 1
 end
+-- Optional (Track:BattlePetMaxProgression): an owned copy of a species which can battle only counts once it is
+-- level 25 and Rare. Alone, one such copy saves the species; with Max Copies, every copy up to the limit must be.
+-- Species which can't battle have no level or quality, so they keep the copy count rule.
+local MAX_PROGRESSION_SETTING = "Track:BattlePetMaxProgression"
+local MAX_PET_LEVEL, RARE_QUALITY = 25, 4
+local function IsTrackingMaxProgression()
+	return C_PetJournal_GetPetStats and app.Settings:Get(MAX_PROGRESSION_SETTING)
+end
+local function IsTrackingCopiesOrProgression()
+	return IsTrackingMaxCopies() or IsTrackingMaxProgression()
+end
+-- [speciesID] = whether the species can battle
+local CanBattleHelper = setmetatable({}, {
+	__index = function(t, key)
+		local canBattle = select(8, C_PetJournal_GetPetInfoBySpeciesID(key)) and true or false
+		t[key] = canBattle
+		return canBattle
+	end
+});
+-- [petID] = speciesID of every owned pet seen so far (defined below)
+local PetIDSpeciesIDHelper
+-- [speciesID] = how many owned copies are level 25 and Rare (filled by ScanMaxedCopies)
+local MaxedSpeciesHelper, MaxedSpeciesScanned = {}, nil
+-- Counts the level 25 Rare copies of every species; returns whether any count changed since the last scan.
+-- The journal list only shows pets which pass its filters, so it only adds pet IDs; levels and quality are read by pet ID.
+local function ScanMaxedCopies()
+	local numPets = C_PetJournal_GetNumPets() or 0
+	for i=1,numPets do
+		local petID, speciesID, owned = C_PetJournal_GetPetInfoByIndex(i)
+		if owned and petID and speciesID then
+			PetIDSpeciesIDHelper[petID] = speciesID
+		end
+	end
+	local maxed, released = {}, nil
+	for petID in pairs(PetIDSpeciesIDHelper) do
+		local speciesID, _, level, _, _, _, _, _, _, _, _, _, _, _, canBattle = C_PetJournal_GetPetInfoByPetID(petID)
+		if not speciesID then
+			-- released or caged since it was seen
+			released = released or {}
+			released[#released + 1] = petID
+		elseif canBattle and level and level >= MAX_PET_LEVEL then
+			local rarity = select(5, C_PetJournal_GetPetStats(petID))
+			if rarity and rarity >= RARE_QUALITY then
+				maxed[speciesID] = (maxed[speciesID] or 0) + 1
+			end
+		end
+	end
+	if released then
+		for _,petID in ipairs(released) do PetIDSpeciesIDHelper[petID] = nil end
+	end
+	local changed = not MaxedSpeciesScanned
+	if not changed then
+		for speciesID,count in pairs(maxed) do
+			if MaxedSpeciesHelper[speciesID] ~= count then changed = true; break; end
+		end
+		if not changed then
+			for speciesID in pairs(MaxedSpeciesHelper) do
+				if not maxed[speciesID] then changed = true; break; end
+			end
+		end
+	end
+	MaxedSpeciesHelper, MaxedSpeciesScanned = maxed, true
+	return changed
+end
+local function GetMaxedCount(speciesID)
+	if not MaxedSpeciesScanned then ScanMaxedCopies() end
+	return MaxedSpeciesHelper[speciesID] or 0
+end
+-- Returns the level 25 Rare count and how many are needed, when level and quality are tracked for this species
+local function GetProgressionProgress(speciesID)
+	if not speciesID or not IsTrackingMaxProgression() or not CanBattleHelper[speciesID] then return end
+	local _, limit = GetOwnedAndLimit(speciesID)
+	return GetMaxedCount(speciesID), IsTrackingMaxCopies() and limit or 1
+end
 -- Returns the owned count and limit only when max copies are tracked and the species allows more than one copy,
 -- or more copies are owned than the limit allows (a lowered limit or an old character can leave e.g. 3/1)
 local function GetCopyProgress(speciesID)
@@ -90,7 +164,20 @@ local function GetCopyProgress(speciesID)
 end
 local function GetCopyProgressText(owned, limit)
 	local Color = app.Modules.Color
-	return Color.Colorize(owned .. "/" .. limit, Color.GetProgressColor(owned / limit))
+	return Color.Colorize(owned .. "/" .. limit, Color.GetProgressColor(math.min(1, owned / limit)))
+end
+-- e.g. "1/3 25 Rare"
+local function GetProgressionText(maxed, needed)
+	return GetCopyProgressText(maxed, needed) .. " " .. MAX_PET_LEVEL .. " " .. (_G["BATTLE_PET_BREED_QUALITY" .. RARE_QUALITY] or "Rare")
+end
+-- Whether an owned species counts as 'saved' under the Max Copies and Max Level & Rare options
+local function IsSpeciesSaved(speciesID)
+	local owned, limit = GetOwnedAndLimit(speciesID)
+	if owned < 1 then return false end
+	local maxed, needed = GetProgressionProgress(speciesID)
+	if maxed then return maxed >= needed end
+	if IsTrackingMaxCopies() then return owned >= limit end
+	return true
 end
 -- With Max Copies on, any copy count change updates the windows fully: a direct update of the species only
 -- re-checks its headers by their progress, so it would leave a header behind once the last copy is owned,
@@ -99,14 +186,14 @@ local function RefreshCopyCounts()
 	app.WipeSearchCache()
 	app.HandleEvent("OnUpdateWindows", true)
 end
--- Keeps species which are owned, but not to their limit, visible while Collected Things are hidden
+-- Keeps species which are owned, but not saved yet (copies, level or quality missing), visible while Collected Things are hidden
 local function OnSetVisibilityForMissingCopies(t)
-	local owned, limit = GetCopyProgress(t[KEY])
-	if owned and owned > 0 and owned < limit then
+	local id = t[KEY]
+	if CollectedSpeciesHelper[id] > 0 and not IsSpeciesSaved(id) then
 		return 2
 	end
 end
-local PetIDSpeciesIDHelper = setmetatable({}, {
+PetIDSpeciesIDHelper = setmetatable({}, {
 	-- this metafunction seems to never be utilized... but guess it can stay for now
 	__index = function(t, key)
 		-- PetID are strings
@@ -137,9 +224,8 @@ app.CreateSpecies = app.CreateClass(CLASSNAME, KEY, {
 	saved = function(t)
 		local id = t[KEY]
 		local saved
-		if IsTrackingMaxCopies() then
-			local owned, limit = GetOwnedAndLimit(id)
-			saved = owned > 0 and owned >= limit
+		if IsTrackingCopiesOrProgression() then
+			saved = IsSpeciesSaved(id)
 		else
 			saved = CollectedSpeciesHelper[id] > 0
 		end
@@ -156,15 +242,25 @@ app.CreateSpecies = app.CreateClass(CLASSNAME, KEY, {
 	end,
 	text = function(t)
 		local text = t.link or cache.GetCachedField(t, "text", CacheInfo);
-		-- Show the owned count (e.g. 2/3) once at least one copy is owned
-		local owned, limit = GetCopyProgress(t[KEY])
-		if owned and owned > 0 and text then
-			return text .. " (" .. GetCopyProgressText(owned, limit) .. ")"
+		if not text then return text end
+		local id = t[KEY]
+		if CollectedSpeciesHelper[id] < 1 then return text end
+		-- Show the owned count (e.g. 2/3) and the level 25 Rare count (e.g. 1/3 25 Rare) once a copy is owned
+		local parts
+		local owned, limit = GetCopyProgress(id)
+		if owned then parts = GetCopyProgressText(owned, limit) end
+		local maxed, needed = GetProgressionProgress(id)
+		if maxed then
+			local progression = GetProgressionText(maxed, needed)
+			parts = parts and (parts .. ", " .. progression) or progression
+		end
+		if parts then
+			return text .. " (" .. parts .. ")"
 		end
 		return text
 	end,
 	OnSetVisibility = function(t)
-		if IsTrackingMaxCopies() then
+		if IsTrackingCopiesOrProgression() then
 			return OnSetVisibilityForMissingCopies
 		end
 	end,
@@ -205,6 +301,7 @@ function(t) return t.itemID end);
 app.AddEventHandler("OnRefreshCollections", function()
 	wipe(CollectedSpeciesHelper)
 	wipe(SpeciesLimitHelper)
+	MaxedSpeciesScanned = nil
 	local acct, char, none = {}, {}, {}
 	local num
 
@@ -265,7 +362,8 @@ app.AddEventRegistration("NEW_PET_ADDED", function(petID, speciesID)
 		if CollectedSpeciesHelper[speciesID] == 1 then
 			app.SetThingCollected(KEY, speciesID, not PerCharacterSpecies[speciesID], true)
 		end
-		if IsTrackingMaxCopies() then
+		MaxedSpeciesScanned = nil
+		if IsTrackingCopiesOrProgression() then
 			app.CallbackHandlers.Callback(RefreshCopyCounts)
 		end
 	end
@@ -282,11 +380,26 @@ app.AddEventRegistration("PET_JOURNAL_PET_DELETED", function(petID, speciesID)
 			-- app.PrintDebug("Pet Missing",speciesID);
 			app.SetThingCollected(KEY, speciesID, not PerCharacterSpecies[speciesID])
 		end
-		if IsTrackingMaxCopies() then
+		MaxedSpeciesScanned = nil
+		if IsTrackingCopiesOrProgression() then
 			app.CallbackHandlers.Callback(RefreshCopyCounts)
 		end
 	end
 end)
+-- Levels and quality change through battles, Battle-Stones and level-up items, which all update the journal.
+-- With level and quality tracked, re-scan shortly after and refresh the windows only when a level 25 Rare count changed.
+if C_PetJournal_GetPetStats then
+	local function RescanMaxedCopies()
+		if IsTrackingMaxProgression() and MaxedSpeciesScanned and ScanMaxedCopies() then
+			RefreshCopyCounts()
+		end
+	end
+	app.AddEventRegistration("PET_JOURNAL_LIST_UPDATE", function()
+		if IsTrackingMaxProgression() then
+			app.CallbackHandlers.DelayedCallback(RescanMaxedCopies, 1)
+		end
+	end)
+end
 app.AddSimpleCollectibleSwap(CLASSNAME, CACHE)
 if C_PetJournal_GetPetStats then
 	app.AddEventHandler("OnLoad", function()
