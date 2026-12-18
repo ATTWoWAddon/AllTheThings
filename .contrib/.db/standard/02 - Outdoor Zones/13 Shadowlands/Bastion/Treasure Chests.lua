@@ -196,6 +196,16 @@ maproot(SHADOWLANDS, BASTION, {
 					i(173984),	-- Scroll of Aeons (TOY!)
 				},
 			}),
+			o(363825, {	-- Silver Strongbox
+				description = "Opened during The Sweetest Tribute.",
+				sourceQuests = { 62730 },	-- Fruit of the Gods
+				coord = { 52.8, 45.1, BASTION },
+				questID = 62734,
+				cost = { { "i", 180049, 1 } },	-- 1x Steward's Silver Key
+				groups = {
+					i(184418),	-- Acrobatic Steward (TOY!)
+				},
+			}),
 			o_repeated({	-- Silver Strongbox
 				sourceQuests = { 62733 },	-- The Sweetest Tribute
 				cost = { { "i", 180049, 1 } },	-- 1x Steward's Silver Key
@@ -246,10 +256,6 @@ maproot(SHADOWLANDS, BASTION, {
 					o(353500, {	-- Silver Strongbox
 						coord = { 43.1, 15.7, BASTION },
 						questID = 60754,
-					}),
-					o(363825, {	-- Silver Strongbox
-						coord = { 52.8, 45.1, BASTION },
-						-- TODO: questID
 					}),
 				}),
 			}),
