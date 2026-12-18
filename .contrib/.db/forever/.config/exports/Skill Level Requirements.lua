@@ -1440,6 +1440,7 @@ for spellID,learnedAt in pairs({
 	[1255062] = 200,	-- Warden's Leather Shoes
 	[10546] = 200,	-- Wild Leather Helmet
 	[10544] = 200,	-- Wild Leather Vest
+	[10550] = 205,	-- Nightscape Cloak
 	[10548] = 205,	-- Nightscape Pants
 	[10552] = 205,	-- Turtle Scale Helm
 	[1255055] = 210,	-- Mender's Leather Shoulders
@@ -1904,6 +1905,7 @@ for spellID,learnedAt in pairs({
 	[1257414] = 125,	-- Filigreed Silky Circlet
 	[1257421] = 125,	-- Flame Leggings
 	[1257423] = 125,	-- Pearly Leggings
+	[428424] = 125,	-- Phoenix Bindings
 	[1257419] = 125,	-- Pristine Leggings
 	[6692] = 125,	-- Robes of Arcana
 	[1257422] = 125,	-- Shadow Leggings
@@ -1946,6 +1948,7 @@ for spellID,learnedAt in pairs({
 	[1257426] = 150,	-- Gilded Slippers
 	[1257430] = 150,	-- Golden Slippers
 	[435841] = 150,	-- Invoker's Cord
+	[435848] = 150,	-- Invoker's Mantle
 	[3861] = 150,	-- Long Silken Cloak
 	[1257431] = 150,	-- Radiant Slippers
 	[3872] = 150,	-- Rich Purple Silk Shirt

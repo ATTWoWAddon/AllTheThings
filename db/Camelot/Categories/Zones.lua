@@ -223,7 +223,7 @@ n(4168,{coords={
 r(7633,{isLimited=1,itemID=6272,learnedAt=45,requireSkill=197,skillID=2948}),
 r(7643,{isLimited=1,itemID=6275,learnedAt=90,requireSkill=197,skillID=2948}),
 r(435841,{isLimited=1,itemID=215369,learnedAt=150,requireSkill=197,skillID=2948}),
-r(435848,{isLimited=1,itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
+r(435848,{isLimited=1,itemID=215370,learnedAt=150,requireSkill=197,skillID=2948}),
 r(12064,{isLimited=1,itemID=10311,learnedAt=185,requireSkill=197,skillID=2948})}}),
 n(4223,{coords={
 [1457]={{48.5,21.6}}},r=2,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
@@ -587,7 +587,7 @@ n(3364,{coords={
 r(7630,{isLimited=1,itemID=6270,learnedAt=35,requireSkill=197,skillID=2948}),
 r(7639,{isLimited=1,itemID=6274,learnedAt=75,requireSkill=197,skillID=2948}),
 r(435841,{isLimited=1,itemID=215369,learnedAt=150,requireSkill=197,skillID=2948}),
-r(435848,{isLimited=1,itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
+r(435848,{isLimited=1,itemID=215370,learnedAt=150,requireSkill=197,skillID=2948}),
 r(12075,{isLimited=1,itemID=10314,learnedAt=190,requireSkill=197,skillID=2948}),
 r(12080,{isLimited=1,itemID=10317,learnedAt=195,requireSkill=197,skillID=2948}),
 r(6688,{isLimited=1,itemID=5772,learnedAt=90,requireSkill=197,skillID=2948})}}),
@@ -6513,7 +6513,7 @@ i(260358,{b=1,spellID=1266339,u=1}),
 i(259893,{b=1,crs={253394}}),
 i(259461,{b=1,coords={
 [2652]={{45.1,50.2},{46.5,58.7},{50.2,54.8},{53.7,59.5},{56.5,55.2}}},crs={255207},description="Prowlers can jump out at you from the bushes; look for their big red eyes.",lvl=35}),
-r(10550,{crs={253524,253525,253526},itemID=8388,learnedAt=225,requireSkill=165,skillID=2945}),
+r(10550,{crs={253524,253525,253526},itemID=8388,learnedAt=205,requireSkill=165,skillID=2945}),
 i(260347,{b=1,crs={11559,253272}})})}}),
 m(1451,{icon=236829,lore="Silithus is a rough desert in the southwest end of Kalimdor. While Silithus today acts as the main working place of the Cenarion Circle, it was once the seat of the Aqiri Empire, known to the world as Ahn'Qiraj. Its gates were sealed off millennia ago by the Night Elves, but the silithid managed to regain some footage over Kalimdor. Today, the Cenarion Circle enlists both the Horde and the Alliance to help with their vigil.",g={
 h(-12,{
@@ -16696,7 +16696,7 @@ s(156238,1220,{coords={
 s(156292,1406,{coords={
 [1433]={{80.4,58.4},{81,70}}},crs={544},f=29}),
 r(24940,{awp=16001,crs={441},itemID=20576,learnedAt=75,requireSkill=165,skillID=2945}),
-r(435848,{awp=16001,crs={429},itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
+r(435848,{awp=16001,crs={429},itemID=215370,learnedAt=150,requireSkill=197,skillID=2948}),
 r(1250157,{awp=16001,b=1,coords={
 [1433]={{46.4,34.6},{56.4,75.6}}},crs={428},itemID=250188,learnedAt=75,requireSkill=185,skillID=2939}),
 r(1252566,{awp=16001,crs={334,422,426,428,440,441,442,446,485,578,580,1083},itemID=251526,learnedAt=85,requireSkill=185,skillID=2939}),
