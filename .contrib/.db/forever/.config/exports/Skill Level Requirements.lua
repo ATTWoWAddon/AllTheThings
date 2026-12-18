@@ -77,6 +77,7 @@ for spellID,learnedAt in pairs({
 	[6618] = 175,	-- Great Rage Potion
 	[1244647] = 175,	-- Greater Discolored Healing Potion
 	[1250790] = 175,	-- Greater Mageblood Elixir
+	[11447] = 180,	-- Draught of Water Walking
 	[1251744] = 180,	-- Greater Mender's Potion
 	[3451] = 180,	-- Troll's Blood Elixir
 	[11449] = 185,	-- Elixir of Agility
