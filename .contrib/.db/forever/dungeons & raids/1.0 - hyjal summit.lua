@@ -316,6 +316,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			creatureID = 250079,	-- Valdrus Blackthorne
 			groups = {
 				i(280207),	-- Amalgamation Splitter
+				i(280212),	-- Band of Fallen Ambition
 				i(279026, {	-- Corrupted Chestguard of the Harbinger
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),

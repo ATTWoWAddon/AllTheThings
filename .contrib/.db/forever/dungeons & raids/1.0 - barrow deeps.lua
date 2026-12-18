@@ -94,6 +94,10 @@ instanceroot(78790, {	-- Barrow Deeps
 		}),
 		o(665113, {	-- Del'lynar's Effects
 			i(278943),	-- Bracers of Elsewhere
+			i(278937),	-- Flickerstep Treads
+			i(278971),	-- Gloves of Distant Self
+			i(278975),	-- Inverted Stopwatch
+			i(279499),	-- Paradox Band
 			i(278671),	-- Parallax
 			i(278665),	-- Riftbite
 			i(278941),	-- Songwood Grasps
@@ -101,6 +105,14 @@ instanceroot(78790, {	-- Barrow Deeps
 		}),
 		n(259906, {	-- Darlissa
 			i(278964),	-- Darlissa's Embrace
+			i(278670),	-- Edge of Obsession
+			i(278966),	-- Footpads of Secret Trysts
+			i(278969),	-- Idol of Primal Attraction
+			i(278967),	-- Kilt of Eternal Devotion
+			i(279498),	-- Locket of Forbidden Love
+			i(278965),	-- Lover's Guile
+			i(278968),	-- Mantle of Desire
+			i(278556),	-- Sayaadstep Sandals
 			i(278916),	-- Waistguard of Hidden Splendor
 		}),
 		n(ZONE_DROPS, {
