@@ -341,3 +341,8 @@ instanceroot(3001, {	-- The Shaper's Terrace
 		}),
 	},
 });
+root(ROOTS.HiddenQuestTriggers, {
+	q(100486, {	-- completed after killing the summoned bosses in The Shaper's Terrace (Contributor Report)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+});
