@@ -1417,7 +1417,7 @@ namespace ATT
 					locale.Append(string.Join(LuaNewLine,
 						"local L = _.L;",
 						"for k,t in pairs(keys) do",
-						"    L[k] = t;",
+						"\tL[k] = t;",
 						"end")).Append(LuaNewLine);
 
 					string content = locale.ToString();
