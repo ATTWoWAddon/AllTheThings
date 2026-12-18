@@ -115,6 +115,14 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278556),	-- Sayaadstep Sandals
 			i(278916),	-- Waistguard of Hidden Splendor
 		}),
+		o(651023, {	-- Cache of the Warden
+			i(279039),	-- Corrupted Leggings of the Harbinger
+			i(279038),	-- Corrupted Leggings of the Sentinel
+			i(279037),	-- Corrupted Leggings of the Warden
+			i(278977),	-- Nightwarden Bindings
+			i(278981),	-- Signet of Darkhallow
+			i(269027),	-- Sonya's Darkened Glaive
+		}),
 		n(ZONE_DROPS, {
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)

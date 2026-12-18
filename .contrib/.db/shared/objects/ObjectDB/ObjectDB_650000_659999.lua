@@ -5181,6 +5181,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "符文大師的失傳魔法",
 		},
 	},
+[651023] = {
+		readable = "Cache of the Warden",
+		model = 1349622,
+		text = {
+			en = "Cache of the Warden",
+		},
+	},
 [651045] = {
 		readable = "Reliquary Stash",
 		model = 7277164,
