@@ -2721,7 +2721,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(273975),	-- Pattern: Manaflare Boots
 
 					-- Priest
-					i(273988),	-- Pattern: Pants of Conviction
+					i(273988, {	-- Pattern: Pants of Conviction
+						sourceQuest = 96344,	-- Friendly Advice
+					}),
 					i(273989),	-- Pattern: Gloves of Conviction
 					i(273990),	-- Pattern: Mantle of Conviction
 					i(273991),	-- Pattern: Treads of Conviction
