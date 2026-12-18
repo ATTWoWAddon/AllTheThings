@@ -177,6 +177,7 @@ maproot(SHADOWLANDS, BASTION, {
 				groups = { i(173973) },	-- Purian
 			}),
 			o(352239, {	-- Ripe Purian
+				sourceQuest = 62730,	-- Fruit of the Gods
 				description = "Found scattered around the zone. The Ripe Purian is used to open Silver Strongboxes and the Steward's Golden Chest.",
 				groups = {
 					i(178915),	-- Ripe Purian
@@ -245,6 +246,10 @@ maproot(SHADOWLANDS, BASTION, {
 					o(353500, {	-- Silver Strongbox
 						coord = { 43.1, 15.7, BASTION },
 						questID = 60754,
+					}),
+					o(363825, {	-- Silver Strongbox
+						coord = { 52.8, 45.1, BASTION },
+						-- TODO: questID
 					}),
 				}),
 			}),
