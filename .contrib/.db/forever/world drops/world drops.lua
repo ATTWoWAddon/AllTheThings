@@ -3573,6 +3573,22 @@ root(ROOTS.WorldDrops, {
 			i(273085, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Blueprint: Fermenter (RECIPE!)
 			i(13518),	-- Flask of Petrification (RECIPE!)
 			i(3832),	-- Recipe: Draught of Detect Lesser Invisibility (RECIPE!)
+			i(288206, {	-- Recipe: Draught of Water Walking (RECIPE!)
+				description = "Rarely fished up in high-level zones.",
+				maps = {
+					MAP.AZSHARA,
+					MAP.DEADWIND_PASS,
+					MAP.EASTERN_PLAGUELANDS,
+					MAP.FERALAS,
+					MAP.MOONGLADE,
+					MAP.MOUNT_HYJAL,
+					MAP.RIVERGLADES,
+					MAP.STRANGLETHORN_VALE,
+					MAP.TANARIS,
+					MAP.WINTERSPRING,
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(9297),	-- Recipe: Draught of Dream Vision (RECIPE!)
 			i(9298),	-- Recipe: Elixir of Greater Strength (RECIPE!)
 			i(3396),	-- Recipe: Elixir of Lesser Agility (RECIPE!)
