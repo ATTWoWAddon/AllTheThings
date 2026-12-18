@@ -3014,4 +3014,14 @@ root(ROOTS.TradingPost, bubbleDown({ u = TRADING_POST }, {
 			}),
 		}),
 	}),
+	n(YEAR2027, {
+		Month(JANUARY, { ADDED_12_1_7, "removed 12.1.7.99999" }, {	-- TODO: Timeline out correctly
+			filter(MOUNTS, {
+				traderstender(525, i(286635)),	-- Thundering Primal Stegodon (MOUNT!)
+			}),
+			filter(BATTLE_PETS, {
+				traderstender(350, i(286654)),	-- Grump (PET!)
+			}),
+		}),
+	}),
 }));
