@@ -58,6 +58,10 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						coord = { 62.5, 26.3, STORMSONG_VALLEY },
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Speak to Barry
+								provider = { "n", 153393 },	-- Barry <Beekeeper>
+								coord = { 62.8, 26.8, STORMSONG_VALLEY },
+							}),
 							i(170069, {	-- Honeyback Harvester (MOUNT!)
 								races = ALLIANCE_ONLY,
 							}),

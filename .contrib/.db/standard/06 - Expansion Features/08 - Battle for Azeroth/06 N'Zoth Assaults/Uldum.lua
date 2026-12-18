@@ -34,6 +34,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isWorldQuest = true,
 				isWeekly = true,
 				groups = {
+					objective(1, {	-- 0/100% Drive back N'Zoth's Forces
+						providers = {
+							{ "n", 157795 },	-- Ramkahen Citizen
+							{ "n", 158835 },	-- Ramkahen Citizen
+							{ "n", 158963 },	-- Void Keeper
+							{ "n", 156455 },	-- Mind Worm
+							{ "n", 156569 },	-- Mind Worm
+							{ "n", 157591 },	-- Deranged Fleshbeast
+							{ "n", 158048 },	-- Disfigured Fleshbeast
+							{ "n", 159017 },	-- Tentacle Tormentor
+							{ "n", 156457 },	-- Oozing Corruption
+							{ "n", 156570 },	-- Oozing Putrefaction
+							{ "n", 157592 },	-- Ravenous Fleshbeast
+							{ "n", 158684 },	-- Deranged Fleshbeast
+						},
+					}),
 					n(QUESTS, sharedData({
 						isDaily = true,
 					}, {
@@ -41,6 +57,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155095 },	-- King Phaoris
 							coord = { 54.9, 32.7, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Black Empire Obelisk destroyed
+									provider = { "o", 336431 },	-- Black Empire Obelisk
+									coord = { 49.5, 38.8, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58229, {	-- A Rallying Cry
 							sourceQuest = 56472,	-- The Uldum Accord
@@ -51,21 +73,55 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155099 },	-- High Priest Amet
 							coord = { 54.6, 32.8, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Foul Observer slain
+									provider = { "n", 156890 },	-- Foul Observer
+									coord = { 55.6, 52.0, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58237, {	-- Cleansing Uldum
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155099 },	-- High Priest Amet
 							coord = { 54.6, 32.8, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Corruption Tumor destroyed
+									provider = { "o", 339336 },	-- Corruption Tumor
+									coord = { 56.7, 33.9, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57773, {	-- Close to Tears	-- This quest also happens in Vale it looks like.
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155096 },	-- High Commander Kamses
 							coord = { 54.8, 32.9, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/3 Void Keeper slain
+									provider = { "n", 158963 },	-- Void Keeper
+									coord = { 68.0, 43.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58277, {	-- Dark Deceivers
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155099 },	-- High Priest Amet
 							coord = { 54.6, 32.8, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/8 K'thir minion slain
+									providers = {
+										{ "n", 156458 },	-- K'thir Warlock
+										{ "n", 156654 },	-- Shol'thoss the Doomspeaker
+										{ "n", 158595 },	-- Thoughtstealer Vos
+										{ "n", 162241 },	-- Corrupted Thoughtstealer
+										{ "n", 156572 },	-- K'thir Doomsayer
+										{ "n", 158557 },	-- Actiss the Deceiver
+										{ "n", 158970 },	-- K'thir Thoughtstealer
+										{ "n", 162244 },	-- Corrupted Doomsayer
+										{ "n", 156576 },	-- K'thir Thoughtstealer
+										{ "n", 158594 },	-- Doomsayer Vathiris
+									},
+								}),
+							},
 						}),
 						q(58239, {	-- Lessons in Brigandry
 							sourceQuest = 56472,	-- The Uldum Accord
@@ -98,43 +154,116 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155095 },	-- King Phaoris
 							coord = { 54.9, 32.7, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Ramkahen Citizen freed
+									provider = { "o", 339320 },	-- Torment Cell
+									coord = { 61.6, 65.9, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57774, {	-- Nine Lives
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155096 },	-- High Commander Kamses
 							coord = { 54.8, 32.9, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/8 Neferset Denizen slain
+									providers = {
+										{ "n", 156185 },	-- Voidwarped Neferset
+										{ "n", 156227 },	-- Neferset Denizen
+									},
+									coords = {
+										{ 50.6, 77.8, NZOTH_ASSAULT_ULDUM },
+										{ 47.8, 84.4, NZOTH_ASSAULT_ULDUM },
+									},
+								}),
+							},
 						}),
 						q(58232, {	-- Order Among Chaos
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155096 },	-- High Commander Kamses
 							coord = { 54.8, 32.9, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Faceless minions slain
+									providers = {
+										{ "n", 156299 },	-- R'khuzj the Unfathomable
+										{ "n", 156567 },	-- Mind Eater
+										{ "n", 158790 },	-- Black Warden Rhothkozz
+										{ "n", 160914 },	-- Abyssal Harbinger
+										{ "n", 162246 },	-- Corrupted Dominator
+										{ "n", 156459 },	-- Mind Eater
+										{ "n", 156568 },	-- Faceless Despoiler
+										{ "n", 160538 },	-- Faceless Jailer
+										{ "n", 162247 },	-- Corrupted Jailer
+										{ "n", 156460 },	-- Faceless Despoiler
+										{ "n", 156709 },	-- Corrupted Despoiler
+										{ "n", 160550 },	-- Faceless Dominator
+									},
+								}),
+							},
 						}),
 						q(58234, {	-- Questionable Sourcing
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155099 },	-- High Priest Amet
 							coord = { 54.6, 32.8, NZOTH_ASSAULT_ULDUM },
-							qi = 173956,	-- Coalesced Corruption (QI!)
+							groups = {
+								objective(1, {	-- 0/8 Coalesced Corruption
+									provider = { "i", 173956 },	-- Coalesced Corruption
+									coord = { 68.8, 28.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									cr = 156457,	-- Oozing Corruption
+								}),
+							},
 						}),
 						q(57737, {	-- Ramkahen Rescue
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155095 },	-- King Phaoris
 							coord = { 54.9, 32.7, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Mar'at Villager rescued
+									provider = { "n", 157217 },	-- Mar'at Villager
+									coord = { 49.6, 39.2, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58236, {	-- Symbolic Destruction
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155096 },	-- High Commander Kamses
 							coord = { 54.8, 32.9, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Banner of the Black Empire destroyed
+									provider = { "o", 336443 },	-- Banner of the Black Empire
+									coord = { 54.1, 49.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58233, {	-- Twisted Corruptors
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155099 },	-- High Priest Amet
 							coord = { 54.6, 32.8, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/10 Fleshbeasts slain
+									providers = {
+										{ "n", 156454 },	-- Burbling Fleshbeast
+										{ "n", 157592 },	-- Ravenous Fleshbeast
+										{ "n", 158048 },	-- Disfigured Fleshbeast
+										{ "n", 156566 },	-- Burbling Fleshbeast
+										{ "n", 157593 },	-- Amalgamation of Flesh
+										{ "n", 158632 },	-- Corrupted Fleshbeast
+										{ "n", 157591 },	-- Deranged Fleshbeast
+										{ "n", 157600 },	-- Emaciated Fleshbeast
+										{ "n", 158684 },	-- Deranged Fleshbeast
+									},
+								}),
+							},
 						}),
 						q(58231, {	-- Wisdom From Madness
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155099 },	-- High Priest Amet
 							coord = { 54.6, 32.8, NZOTH_ASSAULT_ULDUM },
-							qi = 173954,	-- Maddened Writings (QI!)
+							groups = {
+								objective(1, {	-- 0/10 Maddened Writings
+									provider = { "i", 173954 },	-- Maddened Writings
+								}),
+							},
 						}),
 					})),
 					n(RARES, sharedData({
@@ -311,45 +440,118 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(57449, {	-- Executor of N'Zoth
 							coord = { 60.08, 38.09, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Executor Anchor slain
+									provider = { "n", 157738 },	-- Executor Anchor
+								}),
+							},
 						}),
 						q(57543, {	-- Executor of N'Zoth
+							groups = {
+								objective(1, {	-- 0/1 Executor Anchor slain
+									provider = { "n", 157738 },	-- Executor Anchor
+								}),
+							},
 						}),
 						q(57580, {	-- Executor of N'Zoth
+							groups = {
+								objective(1, {	-- 0/1 Executor Anchor slain
+									provider = { "n", 157738 },	-- Executor Anchor
+								}),
+							},
 						}),
 						q(57582, {	-- Executor of N'Zoth
 							coord = { 66.57, 68.26, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Executor Anchor slain
+									provider = { "n", 157738 },	-- Executor Anchor
+								}),
+							},
 						}),
 						q(57592, {	-- Executor of N'Zoth
+							groups = {
+								objective(1, {	-- 0/1 Executor Anchor slain
+									provider = { "n", 157738 },	-- Executor Anchor
+								}),
+							},
 						}),
 						q(58276, {	-- Mar'at In Flames
 							coord = { 49.4, 39.3, NZOTH_ASSAULT_ULDUM },
 						}),
 						q(58275, {	-- Monstrous Summoning
 							coord = { 50.6, 82.4, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Abyssal Harbinger slain
+									provider = { "n", 160914 },	-- Abyssal Harbinger
+									coord = { 50.8, 81.6, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58330, {	-- Pyre of the Amalgamated One
 							coord = { 59.77, 72.41, NZOTH_ASSAULT_ULDUM },
 						}),
 						q(57456, {	-- Spirit Drinker
 							coord = { 47.0, 41.0, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Spirit Drinker slain
+									provider = { "n", 157794 },	-- Spirit Drinker
+									coord = { 47.4, 42.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57586, {	-- Spirit Drinker
 							coord = { 47.8, 32.7, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Spirit Drinker slain
+									provider = { "n", 157794 },	-- Spirit Drinker
+									coord = { 47.4, 42.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57587, {	-- Spirit Drinker
 							coord = { 52.3, 31.6, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Spirit Drinker slain
+									provider = { "n", 157794 },	-- Spirit Drinker
+									coord = { 47.4, 42.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57588, {	-- Spirit Drinker
 							coord = { 59.0, 28.0, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Spirit Drinker slain
+									provider = { "n", 157794 },	-- Spirit Drinker
+									coord = { 47.4, 42.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57589, {	-- Spirit Drinker
 							coord = { 64.2, 65.5, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Spirit Drinker slain
+									provider = { "n", 157794 },	-- Spirit Drinker
+									coord = { 47.4, 42.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57590, {	-- Spirit Drinker
 							coord = { 58.0, 74.0, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Spirit Drinker slain
+									provider = { "n", 157794 },	-- Spirit Drinker
+									coord = { 47.4, 42.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57591, {	-- Spirit Drinker
 							coord = { 60.0, 53.0, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Spirit Drinker slain
+									provider = { "n", 157794 },	-- Spirit Drinker
+									coord = { 47.4, 42.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58271, {	-- Voidflame Ritual
 							coord = { 62.02, 70.68, NZOTH_ASSAULT_ULDUM },
@@ -372,11 +574,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			q(55350, {	-- Assault: Amathet Advance
 				isWorldQuest = true,
 				isWeekly = true,
-				qis = {
-					168257,	-- Artificer's Keystone (QI!)
-					168043,	-- Titan Artifact (QI!)
-				},
+				qi = 168043,	-- Titan Artifact (QI!)
 				groups = {
+					objective(1, {	-- 0/100% Drive back the Amathet
+						providers = {
+							{ "n", 152196 },	-- Amathet Unproven
+							{ "n", 156637 },	-- Lightblade Instructor
+							{ "n", 156854 },	-- Amathet Zealot
+							{ "n", 164088 },	-- Amathet Zealot
+							{ "n", 152450 },	-- Amathet Zealot
+							{ "n", 156677 },	-- Amathet Guardian
+							{ "n", 156855 },	-- Amathet Lightblade
+							{ "n", 164089 },	-- Amathet Lightblade
+							{ "n", 152451 },	-- Amathet Bowman
+							{ "n", 156706 },	-- Amathet Sun Priest
+							{ "n", 164169 },	-- Suntouched Falcon
+							{ "n", 152452 },	-- Amathet Lightblade
+						},
+					}),
+					objective(2, {	-- 0/1 Speak with Captain Hadan
+						provider = { "n", 161031 },	-- Captain Hadan
+						coord = { 72.0, 52.2, NZOTH_ASSAULT_ULDUM },
+					}),
+					objective(3, {	-- 0/1 Saba-tok slain
+						provider = { "n", 157286 },	-- Saba-tok
+						coord = { 72.4, 52.2, NZOTH_ASSAULT_ULDUM },
+					}),
+					objective(4, {	-- 0/1 Artificer's Keystone
+						provider = { "i", 168257 },	-- Artificer's Keystone
+						coord = { 71.8, 44.0, NZOTH_ASSAULT_ULDUM },
+						cr = 151992,	-- Amathet Artificer
+					}),
 					n(QUESTS, {
 						-- Assault questline
 						q(58636, {	-- Eyes on the Amathet
@@ -399,7 +627,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							coord = { 68.9, 57.9, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							qi = 174450,	-- Amathet Artifact (QI!)
+							groups = {
+								objective(1, {	-- 0/6 Amathet Artifact
+									provider = { "i", 174450 },	-- Amathet Artifact
+								}),
+							},
 						}),
 						q(58646, {	-- Chew On This!
 							sourceQuest = 58638,	-- A Deeper Dive
@@ -409,6 +641,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							coord = { 68.9, 57.9, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
+							groups = {
+								objective(1, {	-- 0/8 Scavenging Dunerunner slain
+									provider = { "n", 151945 },	-- Scavenging Dunerunner
+									coord = { 73.8, 60.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58640, {	-- A Crack in the Armor
 							sourceQuests = {
@@ -430,7 +668,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							coord = { 72.9, 48.4, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							qi = 174451,	-- Sun King's Decree (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Sun King's Decree
+									provider = { "i", 174451 },	-- Sun King's Decree
+								}),
+							},
 						}),
 						q(58642, {	-- Shared Goals
 							sourceQuest = 58641,	-- Seekers of Corruption
@@ -466,20 +708,50 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 155096 },	-- High Commander Kamses
 							coord = { 54.8, 32.9, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							groups = { currency(1755) },	-- Coalescing Visions
+							groups = {
+								objective(1, {	-- 0/4 Amathet Idol destroyed
+									provider = { "o", 325477 },	-- Amathet Idol
+									coord = { 63.8, 28.7, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(2, {	-- 0/2 Suntouched Obelisk destroyed
+									provider = { "o", 325397 },	-- Suntouched Obelisk
+									coord = { 66.6, 41.5, NZOTH_ASSAULT_ULDUM },
+								}),
+								currency(1755),	-- Coalescing Visions
+							},
 						}),
 						q(58281, {	-- Ancient Armaments
 							provider = { "n", 155096 },	-- High Commander Kamses
 							coord = { 54.8, 32.9, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							qi = 173985,	-- Amathet Armor (QI!)
-							groups = { currency(1755) },	-- Coalescing Visions
+							groups = {
+								objective(1, {	-- 0/10 Amathet Armor
+									providers = {
+										{ "i", 173985 },	-- Amathet Armor
+										{ "o", 325996 },	-- Blessed Sunstone
+									},
+									coord = { 64.8, 29.3, NZOTH_ASSAULT_ULDUM },
+								}),
+								currency(1755),	-- Coalescing Visions
+							},
 						}),
 						q(58283, {	-- Blind Leading the Blind
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155099 },	-- High Priest Amet
 							coord = { 54.6, 32.8, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
+							groups = {
+								objective(1, {	-- 0/8 Amathet priests slain
+									providers = {
+										{ "n", 151609 },	-- Sun Prophet Epaphos
+										{ "n", 151897 },	-- Sun Priestess Nubitt
+										{ "n", 156853 },	-- Amathet Sun Priest
+										{ "n", 164086 },	-- Amathet Sun Priest
+										{ "n", 151612 },	-- Amathet Sun Priest
+										{ "n", 152649 },	-- Amathet Devoted
+									},
+								}),
+							},
 						}),
 						q(58290, {	-- Champions of the Amathet
 							provider = { "n", 155096 },	-- High Commander Kamses
@@ -492,20 +764,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 155096 },	-- High Commander Kamses
 							coord = { 54.8, 32.9, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
+							groups = {
+								objective(1, {	-- 0/8 Amathet Bowman slain
+									provider = { "n", 151800 },	-- Amathet Bowman
+									coord = { 66.0, 32.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58291, {	-- Encroaching Poachers
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 160957 },	-- Arianna Swiftsand
 							coord = { 54.6, 34.0, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							qi = 174008,	-- Rugged Hyena Pelt (QI!)
+							groups = {
+								objective(1, {	-- 0/6 Rugged Hyena Pelt
+									provider = { "i", 174008 },	-- Rugged Hyena Pelt
+								}),
+							},
 						}),
 						q(58286, {	-- Far From Home
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155095 },	-- King Phaoris
 							coord = { 54.9, 32.7, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							groups = { currency(1755) },	-- Coalescing Visions
+							groups = {
+								objective(1, {	-- 0/6 Enslaved Tol'vir freed
+									provider = { "n", 151911 },	-- Enslaved Tol'vir
+									coord = { 72.6, 43.6, NZOTH_ASSAULT_ULDUM },
+								}),
+								currency(1755),	-- Coalescing Visions
+							},
 						}),
 						q(58289, {	-- Guarded Secrets
 							provider = { "n", 155102 },	-- High Explorer Dellorah
@@ -524,22 +812,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 155095 },	-- King Phaoris
 							coord = { 54.9, 32.7, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							qi = 174009,	-- Titanic Core (QI!)
-							groups = { currency(1755) },	-- Coalescing Visions
+							groups = {
+								objective(1, {	-- 0/1 Titanic Core
+									provider = { "i", 174009 },	-- Titanic Core
+									crs = {
+										151813,	-- Ivory Watcher
+										151852,	-- Watcher Rehu
+									},
+								}),
+								currency(1755),	-- Coalescing Visions
+							},
 						}),
 						q(58285, {	-- Unearthed Artifacts
 							sourceQuest = 56472,	-- The Uldum Accord
 							provider = { "n", 155102 },	-- High Explorer Dellorah
 							coord = { 54.9, 32.9, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							qi = 168043,	-- Titan Artifact (QI!)
+							groups = {
+								objective(1, {	-- 0/6 Titan Artifact
+									provider = { "i", 168043 },	-- Titan Artifact
+								}),
+							},
 						}),
 						q(58284, {	-- Writs of the Sun King
 							provider = { "n", 155102 },	-- High Explorer Dellorah
 							coord = { 54.9, 32.9, NZOTH_ASSAULT_ULDUM },
 							lvl = 120,
-							qi = 173986,	-- Writ of the Sun King (QI!)
-							groups = { currency(1755) },	-- Coalescing Visions
+							groups = {
+								objective(1, {	-- 0/6 Writ of the Sun King
+									provider = { "i", 173986 },	-- Writ of the Sun King
+								}),
+								currency(1755),	-- Coalescing Visions
+							},
 						}),
 					})),
 					n(RARES, sharedData({
@@ -675,44 +979,138 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							coord = { 76.1, 48.0, NZOTH_ASSAULT_ULDUM },
 						}),
 						q(55356, {	-- Beacon of the Sun King
+							groups = {
+								objective(1, {	-- 0/1 Statue slain
+									provider = { "n", 151603 },	-- Statue
+									coord = { 62.1, 20.8, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(2, {	-- 0/1 Beacon of the Sun King slain
+									provider = { "n", 151730 },	-- Beacon of the Sun King
+								}),
+							},
 						}),
 						q(55357, {	-- Beacon of the Sun King
 							coord = { 83.49, 61.86, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Statue slain
+									provider = { "n", 151603 },	-- Statue
+									coord = { 62.1, 20.8, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(2, {	-- 0/1 Beacon of the Sun King slain
+									provider = { "n", 152398 },	-- Beacon of the Sun King
+									coord = { 83.4, 61.8, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(55358, {	-- Beacon of the Sun King
 							coord = { 71.6, 45.9, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Statue slain
+									provider = { "n", 151603 },	-- Statue
+									coord = { 62.1, 20.8, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(2, {	-- 0/1 Beacon of the Sun King slain
+									provider = { "n", 152399 },	-- Beacon of the Sun King
+									coord = { 71.6, 45.8, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57215, {	-- Engine of Ascension
 							coord = { 64.45, 29.84, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Amathet Statue slain
+									provider = { "n", 156817 },	-- Amathet Statue
+								}),
+							},
 						}),
 						q(55355, {	-- Lightblade Training Grounds
 							coord = { 64.5, 22.7, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Kames, Blade of the Dawn slain
+									provider = { "n", 152197 },	-- Kames, Blade of the Dawn
+									coord = { 64.4, 22.6, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(2, {	-- 0/10 Amathet Unproven slain
+									provider = { "n", 152196 },	-- Amathet Unproven
+									coord = { 64.8, 22.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(55359, {	-- Ritual of Ascendancy
+							groups = {
+								objective(1, {	-- 0/1 Suntouched Ritualist slain
+									provider = { "n", 152233 },	-- Suntouched Ritualist
+									coord = { 64.4, 28.6, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(2, {	-- 0/1 Chosen Ascendant slain
+									provider = { "n", 152227 },	-- Chosen Ascendant
+									coord = { 64.4, 30.0, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57234, {	-- Solar Collector
 							coord = { 80.3, 66.1, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Power Crystal slain
+									provider = { "n", 156883 },	-- Power Crystal
+								}),
+							},
 						}),
 						q(57235, {	-- Solar Collector
 							coord = { 66.5, 50.8, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Power Crystal slain
+									provider = { "n", 156883 },	-- Power Crystal
+								}),
+							},
 						}),
 						q(55360, {	-- The Unsealed Tomb
 							coord = { 69.9, 59.9, NZOTH_ASSAULT_ULDUM },
 						}),
 						q(55354, {	-- The Vir'nall Front
 							coord = { 61.4, 47.2, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Menepthah the Warbringer slain
+									provider = { "n", 152163 },	-- Menepthah the Warbringer
+									coord = { 61.4, 47.0, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57223, {	-- Unearthed Keeper
 							coord = { 78.2, 57.6, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Unearthed Keeper slain
+									provider = { "n", 156869 },	-- Unearthed Keeper
+									coord = { 78.2, 57.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57219, {	-- Unearthed Keeper
 							coord = { 65.5, 37.8, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Unearthed Keeper slain
+									provider = { "n", 156865 },	-- Unearthed Keeper
+									coord = { 65.6, 37.8, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57218, {	-- Unearthed Keeper
 							coord = { 82.5, 48.0, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Unearthed Keeper slain
+									provider = { "n", 156857 },	-- Unearthed Keeper
+									coord = { 82.4, 48.0, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57217, {	-- Unearthed Keeper
 							coord = { 71.0, 68.0, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Unearthed Keeper slain
+									provider = { "n", 156849 },	-- Unearthed Keeper
+									coord = { 71.4, 68.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 					})),
 					n(ZONE_DROPS, {
@@ -731,16 +1129,55 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isWeekly = true,
 				qi = 169432,	-- Wastewander Coin (QI!)
 				groups = {
+					objective(1, {	-- 0/100% Drive back the Aqir
+						providers = {
+							{ "n", 154354 },	-- Aqir Stinger
+							{ "n", 158511 },	-- Sandstone Hatchling
+							{ "n", 162150 },	-- Corpse Swarmers
+							{ "n", 163170 },	-- Aqir Impaler
+							{ "n", 154368 },	-- Aqir Grub
+							{ "n", 158527 },	-- Sandstone Hatchling
+							{ "n", 163045 },	-- Aqir Stinger
+							{ "n", 163172 },	-- Aqir Voidcaster
+							{ "n", 161280 },	-- Aqir Scarab
+							{ "n", 163154 },	-- Aqir Scarab
+							{ "n", 163259 },	-- Goliath Hatchling
+							{ "n", 154352 },	-- Aqir Voidcaster
+						},
+					}),
 					n(QUESTS, {
 						-- Assault questline
 						q(57873, {	-- Word from Orsis
 							provider = { "n", 159544 },	-- Arik Scorpidsting
 							coord = { 40.1, 21.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(2, {	-- 0/1 Discarded Bottle collected
+									provider = { "o", 339995 },	-- Discarded Bottle
+									coord = { 40.8, 38.5, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(4, {	-- 0/1 Talk to Laborer Mitchell
+									provider = { "n", 154958 },	-- Laborer Mitchell
+									coord = { 40.8, 38.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57915, {	-- Search for Survivors
 							sourceQuest = 57873,	-- Word from Orsis
 							provider = { "n", 154958 },	-- Laborer Mitchell
 							coord = { 40.8, 38.5, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/8 Wastewander examined
+									providers = {
+										{ "n", 159556 },	-- Wastewander Outrider
+										{ "n", 159548 },	-- Wastewander Laborer
+										{ "n", 159554 },	-- Wastewander Exterminator
+									},
+									coords = {
+										{ 40.6, 40.2, NZOTH_ASSAULT_ULDUM },
+										{ 40.2, 40.2, NZOTH_ASSAULT_ULDUM },
+									},
+								}),
+							},
 						}),
 						q(57955, {	-- To Ankhaten Harbor
 							sourceQuest = 57915,	-- Search for Survivors
@@ -752,12 +1189,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 159682 },	-- Tracker Samara
 							coord = { 24.5, 55.2, NZOTH_ASSAULT_ULDUM },
 							qi = 174323,	-- Torch (QI!)
+							groups = {
+								objective(1, {	-- 0/10 Egg-bearing Corpse burned
+									providers = {
+										{ "n", 159773 },	-- Schnottz Elite Trooper <Schnottz Cartel>
+										{ "n", 159807 },	-- Schnottz Elite Trooper <Schnottz Cartel>
+										{ "n", 159705 },	-- Wastewander Laborer
+										{ "n", 159771 },	-- Schnottz Despoiler <Schnottz Cartel>
+										{ "n", 159784 },	-- Wastewander Laborer
+										{ "n", 159805 },	-- Schnottz Despoiler <Schnottz Cartel>
+										{ "n", 159769 },	-- Wastewander Warrior
+										{ "n", 159772 },	-- Schnottz Laborer <Schnottz Cartel>
+										{ "n", 159803 },	-- Wastewander Warrior
+										{ "n", 159806 },	-- Schnottz Laborer <Schnottz Cartel>
+									},
+								}),
+							},
 						}),
 						q(57956, {	-- Wastewander Hosts
 							sourceQuest = 57955,	-- To Ankhaten Harbor
 							provider = { "n", 159682 },	-- Tracker Samara
 							coord = { 24.5, 55.2, NZOTH_ASSAULT_ULDUM },
-							qi = 174325,	-- Fire Bomb (QI!)
+							groups = {
+								objective(2, {	-- 0/6 Wastewander Host slain
+									provider = { "n", 154369 },	-- Wastewander Host
+									coord = { 22.4, 64.2, NZOTH_ASSAULT_ULDUM },
+								}),
+								objective(3, {	-- 0/1 Fire Bomb
+									provider = { "i", 174325 },	-- Fire Bomb
+								}),
+							},
 						}),
 						q(57971, {	-- Ruins of Ammon
 							sourceQuests = {
@@ -771,18 +1232,40 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 57971,	-- Ruins of Ammon
 							provider = { "n", 164196 },	-- H'partho Ardoros
 							coord = { 27.9, 63.3, NZOTH_ASSAULT_ULDUM },
-							qi = 174356,	-- Aqir Bits (QI!)
+							groups = {
+								objective(1, {	-- 0/16 Aqir Bits
+									provider = { "i", 174356 },	-- Aqir Bits
+								}),
+							},
 						}),
 						q(57970, {	-- Ruinator Xok'nixx
 							sourceQuest = 57971,	-- Ruins of Ammon
 							provider = { "n", 159820 },	-- Mender Dyrin
 							coord = { 28.0, 63.5, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Ruinator Xok'nixx slain
+									provider = { "n", 159816 },	-- Ruinator Xok'nixx
+									coord = { 32.4, 64.6, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(57969, {	-- Tend the Wounded
 							sourceQuest = 57971,	-- Ruins of Ammon
 							provider = { "n", 159820 },	-- Mender Dyrin
 							coord = { 28.0, 63.5, NZOTH_ASSAULT_ULDUM },
 							qi = 174326,	-- Rough Burlap Bandages (QI!)
+							groups = {
+								objective(1, {	-- 0/8 Wastewander Laborer healed
+									providers = {
+										{ "n", 159813 },	-- Wastewander Laborer
+										{ "n", 159821 },	-- Wastewander Laborer
+									},
+									coords = {
+										{ 33.0, 65.0, NZOTH_ASSAULT_ULDUM },
+										{ 30.4, 65.6, NZOTH_ASSAULT_ULDUM },
+									},
+								}),
+							},
 						}),
 						q(57990, {	-- Obelisk of the Sun
 							sourceQuests = {
@@ -797,12 +1280,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 57990,	-- Obelisk of the Sun
 							provider = { "n", 159920 },	-- Zahra Sandstalker
 							coord = { 42.4, 55.9, NZOTH_ASSAULT_ULDUM },
-							qi = 173366,	-- Fuel Canister (QI!)
+							groups = {
+								objective(1, {	-- 0/6 Fuel Canister
+									provider = { "i", 173366 },	-- Fuel Canister
+								}),
+							},
 						}),
 						q(56576, {	-- Aqir Extermination
 							sourceQuest = 57990,	-- Obelisk of the Sun
 							provider = { "n", 159920 },	-- Zahra Sandstalker
 							coord = { 42.4, 55.9, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/10 Aqir Impaler slain
+									provider = { "n", 154367 },	-- Aqir Impaler
+									coord = { 33.8, 63.0, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58009, {	-- To the Moon
 							sourceQuests = {
@@ -811,6 +1304,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							provider = { "n", 159920 },	-- Zahra Sandstalker
 							coord = { 42.4, 55.9, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(3, {	-- 0/50 Aqir bombed
+									providers = {
+										{ "n", 159954 },	-- Aqir Impaler
+										{ "n", 160300 },	-- Aqir Scarab
+										{ "n", 160303 },	-- Infested Wastewander
+										{ "n", 159955 },	-- Aqir Stinger
+										{ "n", 160301 },	-- Aqir Voidcaster
+										{ "n", 160304 },	-- Aqir Egg
+										{ "n", 160267 },	-- Aqir Goliath
+										{ "n", 160302 },	-- Aqir Grub
+										{ "n", 161892 },	-- Aqir Reaper
+									},
+								}),
+							},
 						}),
 					}),
 					-- Dailies
@@ -821,33 +1329,93 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 159682 },	-- Tracker Samara
 							coord = { 24.5, 55.2, NZOTH_ASSAULT_ULDUM },
 							qi = 174323,	-- Torch (QI!)
+							groups = {
+								objective(1, {	-- 0/8 Egg-bearing Corpses burned
+									providers = {
+										{ "n", 159784 },	-- Wastewander Laborer
+										{ "n", 159803 },	-- Wastewander Warrior
+									},
+									coord = { 30.8, 49.6, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58778, {	-- Getting Ahead
 							provider = { "n", 159920 },	-- Zahra Sandstalker
 							coord = { 40.0, 21.2, NZOTH_ASSAULT_ULDUM },
-							qi = 174776,	-- Goliath Trophy (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Goliath Trophy
+									provider = { "i", 174776 },	-- Goliath Trophy
+									crs = {
+										154353,	-- Aqir Goliath
+										158530,	-- Aqir Hive Guardian
+										163268,	-- Titanus Young
+									},
+								}),
+							},
 						}),
 						q(58776, {	-- Hatching Problems
 							provider = { "n", 154443 },	-- Captain Navid Sandstone
 							coord = { 40.0, 21.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Aqir Egg Cluster destroyed
+									provider = { "o", 341719 },	-- Aqir Egg Cluster
+									coord = { 36.1, 19.8, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58780, {	-- Heralds of the Hive
 							provider = { "n", 154443 },	-- Captain Navid Sandstone
 							coord = { 40.0, 21.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/5 Aqir Dominator slain
+									providers = {
+										{ "n", 162163 },	-- High Priest Ytaessis
+										{ "n", 162164 },	-- Aqir Dominator
+									},
+									coords = {
+										{ 45.6, 56.0, NZOTH_ASSAULT_ULDUM },
+										{ 35.6, 31.6, NZOTH_ASSAULT_ULDUM },
+									},
+								}),
+							},
 						}),
 						q(58010, {	-- More Bits, More Bits!
 							sourceQuest = 58606,	-- A Bit of Investigation
 							provider = { "n", 161738 },	-- H'partho Ardoros
 							coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
-							qi = 174356,	-- Aqir Bits (QI!)
+							groups = {
+								objective(1, {	-- 0/16 Aqir Bits
+									provider = { "i", 174356 },	-- Aqir Bits
+								}),
+							},
 						}),
 						q(58777, {	-- Put Your Foot Down
 							provider = { "n", 159920 },	-- Zahra Sandstalker
 							coord = { 40.0, 21.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/8 Aqir Larva squished
+									provider = { "n", 162605 },	-- Aqir Larva
+								}),
+							},
 						}),
 						q(58779, {	-- Taking the Skies
 							provider = { "n", 159920 },	-- Zahra Sandstalker
 							coord = { 40.0, 21.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/15 Aqir flyer slain
+									providers = {
+										{ "n", 154354 },	-- Aqir Stinger
+										{ "n", 159925 },	-- Aqir Impaler
+										{ "n", 162147 },	-- Corpse Eater
+										{ "n", 163170 },	-- Aqir Impaler
+										{ "n", 154367 },	-- Aqir Impaler
+										{ "n", 159926 },	-- Aqir Impaler
+										{ "n", 155489 },	-- Aqir Impaler
+										{ "n", 162140 },	-- Skikx'traz
+										{ "n", 163091 },	-- Aqir Impaler
+									},
+								}),
+							},
 						}),
 						q(58781, {	-- Terrors from the Deep
 							provider = { "n", 159544 },	-- Arik Scorpidsting
@@ -856,22 +1424,48 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						q(57968, {	-- The Wastewandering Dead
 							provider = { "n", 159682 },	-- Tracker Samara
 							coord = { 24.5, 55.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/6 Wastewander Host slain
+									provider = { "n", 154369 },	-- Wastewander Host
+									coord = { 22.4, 64.2, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58782, {	-- Things Left Behind
 							provider = { "n", 159544 },	-- Arik Scorpidsting
 							coord = { 40.1, 21.3, NZOTH_ASSAULT_ULDUM },
-							qi = 174774,	-- Wastewander Supplies (QI!)
+							groups = {
+								objective(1, {	-- 0/3 Wastewander Supplies
+									provider = { "i", 174774 },	-- Wastewander Supplies
+								}),
+							},
 						}),
 						q(56402, {	-- Wastewander Coins
 							sourceQuest = 57915,	-- Search for Survivors
 							provider = { "n", 159560 },	-- Outrider Lashan
 							coord = { 39.9, 45.2, NZOTH_ASSAULT_ULDUM },
-							qi = 169432,	-- Wastewander Coin (QI!)
+							groups = {
+								objective(1, {	-- 0/6 Wastewander Coin
+									provider = { "i", 169432 },	-- Wastewander Coin
+								}),
+							},
 						}),
 						q(56889, {	-- Wounded Wastewanderers
 							provider = { "n", 159820 },	-- Mender Dyrin
 							coord = { 28.0, 63.5, NZOTH_ASSAULT_ULDUM },
 							qi = 174326,	-- Rough Burlap Bandages (QI!)
+							groups = {
+								objective(1, {	-- 0/6 Wastewander Laborer bandaged
+									providers = {
+										{ "n", 159813 },	-- Wastewander Laborer
+										{ "n", 159821 },	-- Wastewander Laborer
+									},
+									coords = {
+										{ 33.0, 65.0, NZOTH_ASSAULT_ULDUM },
+										{ 30.4, 65.6, NZOTH_ASSAULT_ULDUM },
+									},
+								}),
+							},
 						}),
 					})),
 					-- Common Items
@@ -1043,21 +1637,48 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(58679, {	-- Dormant Destroyer
 							coord = { 34.4, 29.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Void Conduit slain
+									provider = { "n", 162194 },	-- Void Conduit
+								}),
+							},
 						}),
 						q(58981, {	-- Hardened Hive
 							coord = { 46.9, 58.0, NZOTH_ASSAULT_ULDUM },
 						}),
 						q(58667, {	-- Obsidian Extraction
 							coord = { 31.4, 55.3, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Voidformed Obsidian slain
+									provider = { "n", 162088 },	-- Voidformed Obsidian
+								}),
+							},
 						}),
 						q(58676, {	-- Obsidian Extraction
 							coord = { 20.7, 59.1, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Void Conduit slain
+									provider = { "n", 162162 },	-- Void Conduit
+								}),
+							},
 						}),
 						q(58952, {	-- Purging Flames
 							coord = { 22.4, 64.1, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Infected Wastewander slain
+									provider = { "n", 163078 },	-- Infected Wastewander
+									coord = { 22.4, 64.2, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 						q(58990, {	-- Titanus Egg
 							coord = { 28.3, 65.6, NZOTH_ASSAULT_ULDUM },
+							groups = {
+								objective(1, {	-- 0/1 Titanus Young slain
+									provider = { "n", 163268 },	-- Titanus Young
+									coord = { 28.2, 65.4, NZOTH_ASSAULT_ULDUM },
+								}),
+							},
 						}),
 					})),
 					n(ZONE_DROPS, {
@@ -1126,16 +1747,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						sourceQuest = 58802,	-- The Incredible Egg
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
+						groups = {
+							objective(1, {	-- 0/7 Voidtouched Eggs investigated
+								provider = { "o", 343612 },	-- Voidtouched Eggs
+								coord = { 35.4, 31.2, NZOTH_ASSAULT_ULDUM },
+							}),
+						},
 					}),
 					q(58804, {	-- Void Incubation
 						sourceQuest = 58803,	-- Match the Hatch
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						groups = {
-							o_repeated({	-- Crystallized Void
-								o(343615),	-- Crystallized Void
-								o(343589),	-- Crystallized Void
-								i(174993),	-- Crystallized Void (QI!)
+							objective(1, {	-- 0/10 Crystallized Void
+								providers = {
+									{ "i", 174993 },	-- Crystallized Void
+									{ "o", 343615 },	-- Crystallized Void
+									{ "o", 343589 },	-- Crystallized Void
+								},
 							}),
 						},
 					}),
@@ -1150,7 +1779,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						DisablePartySync = true,
-						qi = 175003,	-- Zan-tien Generator Part (QI!)
+						groups = {
+							objective(1, {	-- 0/8 Zan-tien Generator Part
+								provider = { "i", 175003 },	-- Zan-tien Generator Part
+							}),
+						},
 					}),
 					q(58808, {	-- Encased in Amber (Mantid assault)
 						description = "Can appear during Mantid invasions in the Vale of Eternal Blossoms.",
@@ -1176,7 +1809,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						DisablePartySync = true,
-						qi = 174996,	-- Solar Emanator (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Solar Emanator
+								provider = { "i", 174996 },	-- Solar Emanator
+							}),
+						},
 					}),
 					q(58807, {	-- Wrapping Up (Aqir assault)
 						description = "Can appear during Aqir invasions in Uldum.",
@@ -1189,7 +1826,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						DisablePartySync = true,
-						qi = 175001,	-- Aqir Webbing (QI!)
+						groups = {
+							objective(1, {	-- 0/30 Aqir Webbing
+								provider = { "i", 175001 },	-- Aqir Webbing
+								crs = {
+									154352,	-- Aqir Voidcaster
+									156078,	-- Magus Rehleth
+									162163,	-- High Priest Ytaessis
+									162164,	-- Aqir Dominator
+									162170,	-- Warcaster Xeshro
+									162172,	-- Aqir Warcaster
+									162181,	-- Hivemaster Nazzex
+									163112,	-- Corrupt Egg Tender
+								},
+							}),
+						},
 					}),
 					q(58805, {	-- Continued Incubation
 						sourceQuest = 58804,	-- Void Incubation
@@ -1197,10 +1848,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						isDaily = true,
 						groups = {
-							o_repeated({	-- Crystallized Void
-								o(343615),	-- Crystallized Void
-								o(343589),	-- Crystallized Void
-								i(174993),	-- Crystallized Void (QI!)
+							objective(1, {	-- 0/10 Crystallized Void
+								providers = {
+									{ "i", 174993 },	-- Crystallized Void
+									{ "o", 343615 },	-- Crystallized Void
+									{ "o", 343589 },	-- Crystallized Void
+								},
 							}),
 						},
 					}),
@@ -1215,19 +1868,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						sourceQuest = 58810,	-- Coming Out of His Shell
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
-						qi = 175014,	-- Chunk of Meat (QI!)
+						groups = {
+							objective(3, {	-- 0/12 Chunk of Meat
+								provider = { "i", 175014 },	-- Chunk of Meat
+								crs = {
+									151807,	-- Tamed Dunerunner
+									151809,	-- Savannah Proudfang
+									151945,	-- Scavenging Dunerunner
+									152657,	-- Tat the Bonechewer
+									157033,	-- Slaver's Dunerunner
+									157143,	-- Arid Bonepicker
+									162338,	-- Armadillo
+									162381,	-- Rabid Hyena
+									163072,	-- Longstrider Gazelle
+								},
+							}),
+						},
 					}),
 					q(58812, {	-- Meat Alternatives
 						sourceQuest = 58811,	-- A Balanced Diet
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
-						qi = 175015,	-- Insectoid Meat (QI!)
+						groups = {
+							objective(3, {	-- 0/12 Insectoid Meat
+								provider = { "i", 175015 },	-- Insectoid Meat
+							}),
+						},
 					}),
 					q(58813, {	-- Fetid Filets
 						sourceQuest = 58812,	-- Meat Alternatives
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
-						qi = 175016,	-- Corrupted Flesh (QI!)
+						groups = {
+							objective(3, {	-- 0/12 Corrupted Flesh
+								provider = { "i", 175016 },	-- Corrupted Flesh
+							}),
+						},
 					}),
 					q(58826, {	-- A Bloody Treat
 						description = "Can appear during Mogu invasions in the Vale of Eternal Blossoms.",
@@ -1240,7 +1916,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						DisablePartySync = true,
-						qi = 175023,	-- Vial of Purified Anima (QI!)
+						groups = {
+							objective(1, {	-- 0/8 Vial of Purified Anima
+								provider = { "i", 175023 },	-- Vial of Purified Anima
+								crs = {
+									153106,	-- Dokani Bloodshaper
+									153107,	-- Dokani Shadewalker
+									157103,	-- Tsah'tal <Dokani General>
+								},
+							}),
+							objective(2, {	-- 0/1 Larva Fed
+								provider = { "o", 343669 },	-- Purified Anima
+								coord = { 55.6, 35.2, NZOTH_ASSAULT_ULDUM },
+							}),
+						},
 					}),
 					q(58817, {	-- Action Figures
 						description = "Can appear during Amathet invasions in Uldum.",
@@ -1253,7 +1942,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						DisablePartySync = true,
-						qi = 175020,	-- Amathet Figurine (QI!)
+						groups = {
+							objective(1, {	-- 0/6 Amathet Figurine
+								provider = { "i", 175020 },	-- Amathet Figurine
+							}),
+						},
 					}),
 					q(58818, {	-- Bug Buddies
 						description = "Can appear during Aqir invasions in Uldum.",
@@ -1266,6 +1959,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						DisablePartySync = true,
+						groups = {
+							objective(1, {	-- 0/5 Docile Sandstone Hatchling caught
+								provider = { "n", 163625 },	-- Docile Sandstone Hatchling
+							}),
+						},
 					}),
 					q(58825, {	-- Super Jelly
 						description = "Can appear during Mantid invasions in the Vale of Eternal Blossoms.",
@@ -1279,8 +1977,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						DisablePartySync = true,
 						groups = {
-							o(343668, {	-- Concentrated Royal Jelly
-								groups = { i(175022) },	-- Concentrated Royal Jelly (QI!)
+							objective(2, {	-- 0/1 Larva fed
+								provider = { "o", 343674 },	-- Concentrated Royal Jelly
+								coord = { 55.6, 35.2, NZOTH_ASSAULT_ULDUM },
+							}),
+							objective(3, {	-- 0/8 Concentrated Royal Jelly
+								providers = {
+									{ "i", 175022 },	-- Concentrated Royal Jelly
+									{ "o", 343668 },	-- Concentrated Royal Jelly
+								},
 							}),
 						},
 					}),
@@ -1289,14 +1994,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
 						isDaily = true,
-						qi = 175016,	-- Corrupted Flesh (QI!)
+						groups = {
+							objective(2, {	-- 0/12 Corrupted Flesh
+								provider = { "i", 175016 },	-- Corrupted Flesh
+							}),
+						},
 					}),
 					q(58829, {	-- They Grow So Fast
 						description = "Must reach 5000/5000 with the larva's progress bar.",
 						sourceQuest = 58813,	-- Fetid Filets
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
-						groups = { i(175049) },	-- Shadowbarb Hatchling (PET!)
+						groups = {
+							objective(1, {	-- 0/1 Shadowbarb Cocoon opened
+								provider = { "o", 343678 },	-- Shadowbarb Cocoon
+								coord = { 55.6, 35.2, NZOTH_ASSAULT_ULDUM },
+							}),
+							i(175049),	-- Shadowbarb Hatchling (PET!)
+						},
 					}),
 					q(58830, {	-- Aqir Instincts
 						sourceQuest = 58829,	-- They Grow So Fast
@@ -1364,12 +2079,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						sourceQuest = 58830,	-- Aqir Instincts
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
+						groups = {
+							objective(1, {	-- 0/1 Speak with Blackmith Abasi
+								provider = { "n", 48617 },	-- Blacksmith Abasi <Ramkahen Quartermaster>
+								coord = { 54.0, 33.2, ULDUM },
+							}),
+						},
 					}),
 					q(58865, {	-- Otherworldly Armaments
 						sourceQuest = 58863,	-- A Custom Order
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
-						qi = 175058,	-- Black Empire Armament (QI!)
+						groups = {
+							objective(1, {	-- 0/12 Black Empire Armament
+								provider = { "i", 175058 },	-- Black Empire Armament
+							}),
+						},
 					}),
 					q(58866, {	-- My Own Drone
 						sourceQuest = 58865,	-- Otherworldly Armaments
@@ -1383,6 +2108,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						sourceQuest = 56376,	-- Surfacing Threats
 						coord = { 54.9, 33.1, NZOTH_ASSAULT_ULDUM },
 						lvl = 120,
+						groups = {
+							objective(1, {	-- 0/1 Hear Magni's plan
+								provider = { "n", 152206 },	-- Magni Bronzebeard <The Speaker>
+								coord = { 50.2, 58.4, REPAIRED_CHAMBER_OF_HEART },
+							}),
+						},
 					}),
 					q(57222, {	-- Investigating the Halls
 						sourceQuest = 57221,	-- Re-origination
@@ -1400,6 +2131,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						coord = { 54.9, 32.7, NZOTH_ASSAULT_ULDUM },
 						lvl = 120,
 						groups = {
+							objective(1, {	-- 0/1 Speak to High Commander Kamses
+								provider = { "n", 155096 },	-- High Commander Kamses
+								coord = { 54.8, 33.0, NZOTH_ASSAULT_ULDUM },
+							}),
 							i(173280),	-- Token of Death's Door (Rank 1)
 						},
 					}),
@@ -1414,6 +2149,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 155095 },	-- King Phaoris
 						coord = { 54.9, 32.7, NZOTH_ASSAULT_ULDUM },
 						lvl = 120,
+						groups = {
+							objective(1, {	-- 0/1 Sands of Shifting Visions examined
+								provider = { "o", 342375 },	-- Sands of Shifting Visions
+								coord = { 54.9, 32.9, NZOTH_ASSAULT_ULDUM },
+							}),
+						},
 					}),
 					q(56375, {	-- To Ramkahen
 						sourceQuest = 56209,	-- The Halls of Origination

@@ -284,6 +284,12 @@ local InstanceGroups = {
 		q(51379, {	-- Temple of Sethraliss: Navigating Currents
 			isWorldQuest = true,
 			lvl = 120,
+			groups = {
+				objective(1, {	-- 0/1 Focus
+					provider = { "i", 163681 },	-- Focus
+					cr = 134599,	-- Imbued Stormcaller
+				}),
+			},
 		}),
 	}),
 }

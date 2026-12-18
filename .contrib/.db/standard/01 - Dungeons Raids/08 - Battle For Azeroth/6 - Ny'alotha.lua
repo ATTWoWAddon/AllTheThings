@@ -401,10 +401,16 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 							"questID", 58374,	-- Ny'alotha: MOTHER's Guidance [H]
 							"questID", 58375,	-- Ny'alotha: MOTHER's Guidance [M]
 						},
-						qis = {
-							174910,	-- Dragon Heart (QI!)
-							174913,	-- Prophetic Eye (QI!)
-							174063,	-- Titan Core (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Titan Core
+								provider = { "i", 174063 },	-- Titan Core
+							}),
+							objective(2, {	-- 0/4 Prophetic Eye
+								provider = { "i", 174913 },	-- Prophetic Eye
+							}),
+							objective(3, {	-- 0/4 Dragon Heart
+								provider = { "i", 174910 },	-- Dragon Heart
+							}),
 						},
 					}),
 				}),
@@ -439,10 +445,16 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						lockCriteria = { 1,
 							"questID", 58375,	-- Ny'alotha: MOTHER's Guidance [M]
 						},
-						qis = {
-							174909,	-- Dragon Heart (QI!)
-							174911,	-- Prophetic Eye (QI!)
-							174064,	-- Titan Core (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Titan Core
+								provider = { "i", 174064 },	-- Titan Core
+							}),
+							objective(2, {	-- 0/4 Prophetic Eye
+								provider = { "i", 174911 },	-- Prophetic Eye
+							}),
+							objective(3, {	-- 0/4 Dragon Heart
+								provider = { "i", 174909 },	-- Dragon Heart
+							}),
 						},
 					}),
 				}),
@@ -464,10 +476,16 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				n(QUESTS, {
 					q(58375, {	-- Ny'alotha: MOTHER's Guidance [M]
 						qg = 160177,	-- Wrathion
-						qis = {
-							174908,	-- Dragon Heart (QI!)
-							174912,	-- Prophetic Eye (QI!)
-							174065,	-- Titan Core (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Titan Core
+								provider = { "i", 174065 },	-- Titan Core
+							}),
+							objective(2, {	-- 0/4 Prophetic Eye
+								provider = { "i", 174912 },	-- Prophetic Eye
+							}),
+							objective(3, {	-- 0/4 Dragon Heart
+								provider = { "i", 174908 },	-- Dragon Heart
+							}),
 						},
 					}),
 				}),

@@ -789,11 +789,13 @@ root(ROOTS.ExpansionFeatures,
 						q(54823),	-- Aman (A)
 						q(54678, {	-- Anything We Can Salvage (A)
 							groups = {
-								o_repeated({
-									i(166287),	-- Silver Dawning Salvage (QI!)
-									o(313446),	-- Silver Dawning Salvage
-									o(313447),	-- Silver Dawning Salvage
-									o(313448),	-- Silver Dawning Salvage
+								objective(1, {	-- 0/15 Silver Dawning Salvage
+									providers = {
+										{ "i", 166287 },	-- Silver Dawning Salvage
+										{ "o", 313446 },	-- Silver Dawning Salvage
+										{ "o", 313447 },	-- Silver Dawning Salvage
+										{ "o", 313448 },	-- Silver Dawning Salvage
+									},
 								}),
 							},
 						}),
@@ -829,7 +831,13 @@ root(ROOTS.ExpansionFeatures,
 						q(54668),	-- Out of Their Mine (A)
 						q(54674, {	-- Prisoners of the Darkscale (A)
 							groups = {
-								i(166273),	-- Darkscale Key (QI!)
+								objective(1, {	-- 0/6 Gilnean Laborer rescued
+									provider = { "n", 148696 },	-- Gilnean Laborer
+									coord = { 43.8, 57.6, DARKSHORE },
+								}),
+								objective(2, {	-- 0/6 Darkscale Key
+									provider = { "i", 166273 },	-- Darkscale Key
+								}),
 							},
 						}),
 						q(54672),	-- Rituals of Twilight (A)
@@ -853,7 +861,13 @@ root(ROOTS.ExpansionFeatures,
 						q(54795),	-- Aman (H)
 						q(54531, {	-- Anything We Can Salvage (H)
 							groups = {
-								i(166287),	-- Silver Dawning Salvage (QI!)
+								objective(1, {	-- 0/15 Silver Dawning Salvage
+									provider = { "i", 166287 },	-- Silver Dawning Salvage
+									crs = {
+										147735,	-- Greymist Warrior
+										147736,	-- Greymist Tidehunter
+									},
+								}),
 							},
 						}),
 						q(54809),	-- Athil Dewfire (H)
@@ -879,7 +893,13 @@ root(ROOTS.ExpansionFeatures,
 						q(54792),	-- Onu (H)
 						q(54514, {	-- Prisoners of the Darkscale (H)
 							groups = {
-								i(166273),	-- Darkscale Key (QI!)
+								objective(1, {	-- 0/6 Forsaken Harvester rescued
+									provider = { "n", 148271 },	-- Forsaken Harvester
+									coord = { 43.8, 57.6, DARKSHORE },
+								}),
+								objective(2, {	-- 0/6 Darkscale Key
+									provider = { "i", 166273 },	-- Darkscale Key
+								}),
 							},
 						}),
 						q(54499),	-- Rituals of Twilight (H)
@@ -1018,16 +1038,74 @@ root(ROOTS.ExpansionFeatures,
 									provider = { "n", 146323 },	-- Nathanos Blightcaller
 									coord = { 53.6, 20.4, 1333 },
 									races = HORDE_ONLY,
+									groups = {
+										objective(1, {	-- 0/3 Lieutenants questioned
+											providers = {
+												{ "n", 146456 },	-- Lieutenant Golras <Army of the Black Moon>
+												{ "n", 146457 },	-- Lieutenant Ivyth <Army of the Black Moon>
+												{ "n", 146458 },	-- Lieutenant Maliyra <Army of the Black Moon>
+											},
+											coords = {
+												{ 56.2, 35.2, DARKSHORE },
+												{ 45.6, 27.0, DARKSHORE },
+												{ 47.0, 42.0, DARKSHORE },
+											},
+										}),
+										objective(2, {	-- 0/1 Lieutenant Golras interrogated
+											provider = { "n", 146456 },	-- Lieutenant Golras <Army of the Black Moon>
+											coord = { 56.2, 35.2, DARKSHORE },
+										}),
+										objective(3, {	-- 0/1 Lieutenant Ivyth interrogated
+											provider = { "n", 146457 },	-- Lieutenant Ivyth <Army of the Black Moon>
+											coord = { 45.6, 27.0, DARKSHORE },
+										}),
+										objective(4, {	-- 0/1 Lieutenant Maliyra interrogated
+											provider = { "n", 146458 },	-- Lieutenant Maliyra <Army of the Black Moon>
+											coord = { 47.0, 42.0, DARKSHORE },
+										}),
+									},
 								}),
 								q(54878, {	-- Buzzkill (A)
 									provider = { "n", 149631 },	-- Wizbang Cranktoggle
 									coord = { 46.3, 35.1, DARKSHORE },
 									races = ALLIANCE_ONLY,
+									groups = {
+										objective(1, {	-- 0/4 Buzzbox repaired
+											providers = {
+												{ "o", 319207 },	-- Buzzbox 854
+												{ "o", 319208 },	-- Buzzbox 111
+												{ "o", 319209 },	-- Buzzbox 627
+												{ "o", 319210 },	-- Buzzbox 456
+											},
+											coords = {
+												{ 55.5, 23.8, DARKSHORE },
+												{ 41.3, 47.7, DARKSHORE },
+												{ 37.0, 65.4, DARKSHORE },
+												{ 40.8, 81.1, DARKSHORE },
+											},
+										}),
+									},
 								}),
 								q(54845, {	-- Bullkill (H)
 									provider = { "n", 149412 },	-- Zarvik Blastwix
 									coord = { 46.4, 35.0, DARKSHORE },
 									races = HORDE_ONLY,
+									groups = {
+										objective(1, {	-- 0/4 Buzzbox destroyed
+											providers = {
+												{ "o", 317051 },	-- Buzzbox 854
+												{ "o", 317054 },	-- Buzzbox 111
+												{ "o", 317055 },	-- Buzzbox 627
+												{ "o", 317056 },	-- Buzzbox 456
+											},
+											coords = {
+												{ 55.6, 23.9, DARKSHORE },
+												{ 41.3, 47.7, DARKSHORE },
+												{ 37.0, 65.5, DARKSHORE },
+												{ 40.8, 81.1, DARKSHORE },
+											},
+										}),
+									},
 								}),
 								q(54043, {	-- Dark Ranger Round-Up
 									sourceQuest = 54042,	-- Trouble in Darkshore
@@ -1043,28 +1121,92 @@ root(ROOTS.ExpansionFeatures,
 									provider = { "n", 146325 },	-- Shredmaster Blix
 									coord = { 54.6, 21.9, 1333 },
 									races = HORDE_ONLY,
+									groups = {
+										objective(1, {	-- 0/6 Goblin Harvesters freed
+											provider = { "n", 146460 },	-- Goblin Harvester
+											coord = { 54.4, 27.0, DARKSHORE },
+										}),
+									},
 								}),
 								q(54875, {	-- Remaining Threats (Alliance)
 									provider = { "n", 149623 },	-- Commander Lorna Crowley
 									coord = { 46.8, 35.4, DARKSHORE },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/12 Rare enemies slain
+											providers = {
+												{ "n", 145242 },	-- Scalefiend
+												{ "n", 145271 },	-- Grimhorn
+												{ "n", 147260 },	-- Conflagros
+												{ "n", 147664 },	-- Zim'kaga <Shatterspear Tribe>
+												{ "n", 147751 },	-- Shattershard
+												{ "n", 147942 },	-- Twilight Prophet Graeme
+												{ "n", 148031 },	-- Gren Tornfur
+												{ "n", 148147 },	-- Orwell Stevenson <Hunter Extraordinaire>
+												{ "n", 149657 },	-- Madfeather
+												{ "n", 149663 },	-- Shadowclaw
+												{ "n", 145250 },	-- Madfeather
+												{ "n", 145272 },	-- Blackpaw
+											},
+										}),
+									},
 								}),
 								q(54843, {	-- Remaining Threats (Horde)
 									provider = { "n", 149410 },	-- Deathstalker Commander Belmont
 									coord = { 46.9, 35.5, DARKSHORE },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/12 Rare enemies slain
+											providers = {
+												{ "n", 145242 },	-- Scalefiend
+												{ "n", 145271 },	-- Grimhorn
+												{ "n", 147260 },	-- Conflagros
+												{ "n", 147664 },	-- Zim'kaga <Shatterspear Tribe>
+												{ "n", 147751 },	-- Shattershard
+												{ "n", 147942 },	-- Twilight Prophet Graeme
+												{ "n", 148031 },	-- Gren Tornfur
+												{ "n", 148147 },	-- Orwell Stevenson <Hunter Extraordinaire>
+												{ "n", 149657 },	-- Madfeather
+												{ "n", 149663 },	-- Shadowclaw
+												{ "n", 145250 },	-- Madfeather
+												{ "n", 145272 },	-- Blackpaw
+											},
+										}),
+									},
 								}),
 								q(54876, {	-- Tapping the Breach (A)
 									provider = { "n", 149624 },	-- Thisalee Crow
 									coord = { 46.4, 36.6, DARKSHORE },
 									races = ALLIANCE_ONLY,
+									groups = {
+										objective(1, {	-- 0/20 Twilight elementalist slain
+											providers = {
+												{ "n", 147263 },	-- Twilight Galecaster
+												{ "n", 147265 },	-- Twilight Stonebinder
+												{ "n", 149575 },	-- Twilight Wavebreaker
+												{ "n", 147264 },	-- Twilight Flamebringer
+												{ "n", 147270 },	-- Twilight Enforcer
+											},
+										}),
+									},
 								}),
 								q(54844, {	-- Tapping the Breach (H)
 									provider = { "n", 149411 },	-- Dark Ranger Velonara
 									coord = { 47.8, 36.2, DARKSHORE },
 									races = HORDE_ONLY,
+									groups = {
+										objective(1, {	-- 0/20 Twilight elementalist slain
+											providers = {
+												{ "n", 147263 },	-- Twilight Galecaster
+												{ "n", 147265 },	-- Twilight Stonebinder
+												{ "n", 149575 },	-- Twilight Wavebreaker
+												{ "n", 147264 },	-- Twilight Flamebringer
+												{ "n", 147270 },	-- Twilight Enforcer
+											},
+										}),
+									},
 								}),
 								q(54049, {	-- The Dead of Night
 									sourceQuest = 54047,	-- Where Hope Dies
@@ -1097,6 +1239,18 @@ root(ROOTS.ExpansionFeatures,
 									provider = { "n", 146323 },	-- Nathanos Blightcaller
 									coord = { 53.6, 20.4, 1333 },
 									races = HORDE_ONLY,
+									groups = {
+										objective(3, {	-- 0/1 Sira's Fate decided
+											providers = {
+												{ "n", 146505 },	-- Sira Moonwarden
+												{ "n", 146758 },	-- Sira Moonwarden
+											},
+											coords = {
+												{ 47.6, 20.8, DARKSHORE },
+												{ 47.8, 21.0, DARKSHORE },
+											},
+										}),
+									},
 								}),
 
 								-- Alliance Quests
@@ -1127,6 +1281,12 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.0, 56.8, 1203 },
 									races = ALLIANCE_ONLY,
 									lvl = 120,
+									groups = {
+										objective(1, {	-- 0/100% Cinderfall Grove captured
+											provider = { "n", 148041 },	-- Wisp
+											coord = { 56.0, 45.8, DARKSHORE },
+										}),
+									},
 								}),
 								q(53957, {	-- Darkshore Recruits (A)
 									sourceQuests = {
@@ -1158,6 +1318,12 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.8, 55.4, 1203 },
 									races = ALLIANCE_ONLY,
 									lvl = 120,
+									groups = {
+										objective(2, {	-- 0/1 Speak with Edgard Shadeclaw in Gloomtide Strand
+											provider = { "n", 144757 },	-- Edgard Shadeclaw <Army of the Black Moon>
+											coord = { 46.2, 48.0, DARKSHORE },
+										}),
+									},
 								}),
 								q(53961, {	-- Glaiveworks For Me
 									sourceQuests = {
@@ -1176,6 +1342,9 @@ root(ROOTS.ExpansionFeatures,
 									races = ALLIANCE_ONLY,
 									lvl = 120,
 									groups = {
+										objective(1, {	-- 0/1 Flight taken to Bashal'Aran
+											provider = { "i", 164991 },	-- Evenshade's Note
+										}),
 										spell(281872),	-- Flight Master's Whistle Upgrade: Warfronts
 									},
 								}),
@@ -1193,9 +1362,16 @@ root(ROOTS.ExpansionFeatures,
 									races = HORDE_ONLY,
 									lvl = 120,
 									groups = {
-										o(317402, {	-- Goblin Explosives
+										objective(1, {	-- 0/1 Goblin Explosives
+											providers = {
+												{ "i", 166773 },	-- Goblin Explosives
+												{ "o", 317402 },	-- Goblin Explosives
+											},
 											coord = { 52.6, 56.4, 1332 },
-											groups = { i(166773) },	-- Goblin Explosives (QI!)
+										}),
+										objective(2, {	-- 0/100% Lornesta Mine captured
+											provider = { "n", 148635 },	-- Goblin Extractor
+											coord = { 55.4, 64.0, DARKSHORE },
 										}),
 									},
 								}),
@@ -1206,8 +1382,12 @@ root(ROOTS.ExpansionFeatures,
 									races = HORDE_ONLY,
 									lvl = 50,
 									groups = {
-										i(166387),	-- Freshly-Harvested Wood (QI!)
-										i(166713),	-- Sturdy Axe (QI!)
+										objective(1, {	-- 0/1 Sturdy Axe
+											provider = { "i", 166713 },	-- Sturdy Axe
+										}),
+										objective(3, {	-- 0/5 Freshly-Harvested Wood
+											provider = { "i", 166387 },	-- Freshly-Harvested Wood
+										}),
 									},
 								}),
 								q(54656, {	-- Darkshore Recruits (H)
@@ -1240,6 +1420,12 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 52.0, 59.0, 1332 },
 									races = HORDE_ONLY,
 									lvl = 120,
+									groups = {
+										objective(2, {	-- 0/1 Speak with Professor Blightwell in Gloomtide Strand
+											provider = { "n", 148586 },	-- Professor Blightwell
+											coord = { 46.4, 48.2, DARKSHORE },
+										}),
+									},
 								}),
 								q(54660, {	-- Throwing Blight
 									sourceQuests = {
@@ -1258,8 +1444,10 @@ root(ROOTS.ExpansionFeatures,
 									races = HORDE_ONLY,
 									lvl = 120,
 									groups = {
+										objective(1, {	-- 0/1 Flight taken to Bashal'Aran
+											provider = { "i", 166389 },	-- Crankshot's Note
+										}),
 										spell(281872),	-- Flight Master's Whistle Upgrade: Warfronts
-										i(166389),	-- Crankshot's Note (QI!)
 									},
 								}),
 							}),
@@ -1271,34 +1459,76 @@ root(ROOTS.ExpansionFeatures,
 								q(54387, {	-- Darkshore Donations: Blood-Stained Bone
 									provider = { "n", 142995 },	-- Charlane
 									coord = { 67.2, 29.2, BORALUS },
+									groups = {
+										objective(1, {	-- 0/20 Blood-Stained Bone
+											provider = { "i", 154164 },	-- Blood-Stained Bone
+											coord = { 69.6, 65.6, BORALUS },
+											cr = 145457,	-- Venomous Diemetradon
+										}),
+									},
 								}),
 								q(54379, {	-- Darkshore Donations: Contract: 7th Legion
 									provider = { "n", 143005 },	-- Liao
 									coord = { 67.5, 23.8, BORALUS },
+									groups = {
+										objective(1, {	-- 0/3 Contract: 7th Legion
+											provider = { "i", 165016 },	-- Contract: 7th Legion
+										}),
+									},
 								}),
 								q(54377, {	-- Darkshore Donations: Crimson Ink
 									provider = { "n", 143005 },	-- Liao
 									coord = { 67.5, 23.8, BORALUS },
+									groups = {
+										objective(1, {	-- 0/20 Crimson Ink
+											provider = { "i", 158188 },	-- Crimson Ink
+										}),
+									},
 								}),
 								q(54386, {	-- Darkshore Donations: Deep Sea Bandage
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
+									groups = {
+										objective(1, {	-- 0/10 Deep Sea Bandage
+											provider = { "i", 158382 },	-- Deep Sea Bandage
+										}),
+									},
 								}),
 								q(54382, {	-- Darkshore Donations: Deep Sea Satin
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
+									groups = {
+										objective(1, {	-- 0/30 Deep Sea Satin
+											provider = { "i", 152577 },	-- Deep Sea Satin
+										}),
+									},
 								}),
 								q(54369, {	-- Darkshore Donations: Electroshock Mount Motivator
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 Electroshock Mount Motivator
+											provider = { "i", 153573 },	-- Electroshock Mount Motivator
+										}),
+									},
 								}),
 								q(54373, {	-- Darkshore Donations: Enchant Ring - Seal of Haste
 									provider = { "n", 143007 },	-- Mae Wagglewand
 									coord = { 66.3, 25.1, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Haste
+											provider = { "i", 153439 },	-- Enchant Ring - Seal of Haste
+										}),
+									},
 								}),
 								q(54375, {	-- Darkshore Donations: Enchant Ring - Seal of Mastery
 									provider = { "n", 143007 },	-- Mae Wagglewand
 									coord = { 66.3, 25.1, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Mastery
+											provider = { "i", 153440 },	-- Enchant Ring - Seal of Mastery
+										}),
+									},
 								}),
 								q(54380, {	-- Darkshore Donations: Gold
 									provider = { "n", 142685 },	-- Paymaster Vauldren
@@ -1307,6 +1537,11 @@ root(ROOTS.ExpansionFeatures,
 								q(54390, {	-- Darkshore Donations: Masterful Kubiline
 									provider = { "n", 143004 },	-- Larold Kyne
 									coord = { 67.6, 24.1, BORALUS },
+									groups = {
+										objective(1, {	-- 0/20 Masterful Kubiline
+											provider = { "i", 153713 },	-- Masterful Kubiline
+										}),
+									},
 								}),
 								q(54389, {	-- Darkshore Donations: Mistscale
 									provider = { "n", 142995 },	-- Charlane
@@ -1315,78 +1550,173 @@ root(ROOTS.ExpansionFeatures,
 								q(54367, {	-- Darkshore Donations: Platinum Ore
 									provider = { "n", 142994 },	-- Brandal Darkbeard
 									coord = { 66.0, 28.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/10 Platinum Ore
+											provider = { "i", 152513 },	-- Platinum Ore
+										}),
+									},
 								}),
 								q(54378, {	-- Darkshore Donations: Potion of Bursting Blood
 									provider = { "n", 142993 },	-- Chelsea Strand
 									coord = { 66.7, 23.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 Potion of Bursting Blood
+											provider = { "i", 152560 },	-- Potion of Bursting Blood
+										}),
+									},
 								}),
 								q(54376, {	-- Darkshore Donations: Potion of Replenishment
 									provider = { "n", 142993 },	-- Chelsea Strand
 									coord = { 66.7, 23.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 Potion of Replenishment
+											provider = { "i", 152561 },	-- Potion of Replenishment
+										}),
+									},
 								}),
 								q(54374, {	-- Darkshore Donations: Potion of Rising Death
 									provider = { "n", 142993 },	-- Chelsea Strand
 									coord = { 66.7, 23.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 Potion of Rising Death
+											provider = { "i", 152559 },	-- Potion of Rising Death
+										}),
+									},
 								}),
 								q(54391, {	-- Darkshore Donations: Quick Golden Beryl
 									provider = { "n", 143004 },	-- Larold Kyne
 									coord = { 67.6, 24.1, BORALUS },
+									groups = {
+										objective(1, {	-- 0/20 Quick Golden Beryl
+											provider = { "i", 153711 },	-- Quick Golden Beryl
+										}),
+									},
 								}),
 								q(54392, {	-- Darkshore Donations: Sand Shifter
 									provider = { "n", 142997 },	-- Senedras
 									coord = { 67.0, 27.2, BORALUS },
+									groups = {
+										objective(1, {	-- 0/30 Sand Shifter
+											provider = { "i", 152543 },	-- Sand Shifter
+										}),
+									},
 								}),
 								q(54393, {	-- Darkshore Donations: Scarlet Diamond
 									provider = { "n", 143004 },	-- Larold Kyne
 									coord = { 67.6, 24.1, BORALUS },
+									groups = {
+										objective(1, {	-- 0/20 Scarlet Diamond
+											provider = { "i", 154121 },	-- Scarlet Diamond
+										}),
+									},
 								}),
 								q(54395, {	-- Darkshore Donations: Seasoned Steak and Potatoes
 									provider = { "n", 142997 },	-- Senedras
 									coord = { 67.0, 27.2, BORALUS },
+									groups = {
+										objective(1, {	-- 0/40 Seasoned Steak and Potatoes
+											provider = { "i", 166344 },	-- Seasoned Steak and Potatoes
+										}),
+									},
 								}),
 								q(54388, {	-- Darkshore Donations: Shimmerscale Diving Helmet
 									provider = { "n", 142995 },	-- Charlane
 									coord = { 67.2, 29.2, BORALUS },
+									groups = {
+										objective(1, {	-- 0/5 Shimmerscale Diving Helmet
+											provider = { "i", 154169 },	-- Shimmerscale Diving Helmet
+										}),
+									},
 								}),
 								q(54383, {	-- Darkshore Donations: Shimmerscale Diving Suit
 									provider = { "n", 142995 },	-- Charlane
 									coord = { 67.2, 29.2, BORALUS },
+									groups = {
+										objective(1, {	-- 0/3 Shimmerscale Diving Suit
+											provider = { "i", 154168 },	-- Shimmerscale Diving Suit
+										}),
+									},
 								}),
 								q(54364, {	-- Darkshore Donations: Star Moss
 									provider = { "n", 142993 },	-- Chelsea Strand
 									coord = { 66.7, 23.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/30 Star Moss
+											provider = { "i", 152506 },	-- Star Moss
+										}),
+									},
 								}),
 								q(54365, {	-- Darkshore Donations: Storm Silver Ore
 									provider = { "n", 142994 },	-- Brandal Darkbeard
 									coord = { 66.0, 28.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/30 Storm Silver Ore
+											provider = { "i", 152579 },	-- Storm Silver Ore
+										}),
+									},
 								}),
 								q(54394, {	-- Darkshore Donations: Stringy Loins
 									provider = { "n", 142997 },	-- Senedras
 									coord = { 67.0, 27.2, BORALUS },
+									groups = {
+										objective(1, {	-- 0/30 Stringy Loins
+											provider = { "i", 154897 },	-- Stringy Loins
+										}),
+									},
 								}),
 								q(54371, {	-- Darkshore Donations: Thermo-Accelerated Plague Spreader
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/3 Thermo-Accelerated Plague Spreader
+											provider = { "i", 153494 },	-- Thermo-Accelerated Plague Spreader
+										}),
+									},
 								}),
 								q(54385, {	-- Darkshore Donations: Tidespray Linen Bandage
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
+									groups = {
+										objective(1, {	-- 0/20 Tidespray Linen Bandage
+											provider = { "i", 158381 },	-- Tidespray Linen Bandage
+										}),
+									},
 								}),
 								q(54384, {	-- Darkshore Donations: Tidespray Linen Net
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
+									groups = {
+										objective(1, {	-- 0/5 Tidespray Linen Net
+											provider = { "i", 159791 },	-- Tidespray Linen Net
+										}),
+									},
 								}),
 								q(54381, {	-- Darkshore Donations: Ultramarine Ink
 									provider = { "n", 143005 },	-- Liao
 									coord = { 67.5, 23.8, BORALUS },
+									groups = {
+										objective(1, {	-- 0/60 Ultramarine Ink
+											provider = { "i", 158187 },	-- Ultramarine Ink
+										}),
+									},
 								}),
 								q(54372, {	-- Darkshore Donations: Umbra Shard
 									provider = { "n", 143007 },	-- Mae Wagglewand
 									coord = { 66.3, 25.1, BORALUS },
+									groups = {
+										objective(1, {	-- 0/3 Umbra Shard
+											provider = { "i", 152876 },	-- Umbra Shard
+										}),
+									},
 								}),
 								q(54368, {	-- Darkshore Donations: Unstable Temporal Time Shifter
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 Unstable Temporal Time Shifter
+											provider = { "i", 158379 },	-- Unstable Temporal Time Shifter
+										}),
+									},
 								}),
 								q(54363, {	-- Darkshore Donations: War Resources
 									provider = { "n", 142700 },	-- Quartermaster Peregrin
@@ -1395,20 +1725,39 @@ root(ROOTS.ExpansionFeatures,
 								q(54396, {	-- Darkshore Donations: Wild Berry Bread
 									provider = { "n", 142997 },	-- Senedras
 									coord = { 67.0, 27.2, BORALUS },
+									groups = {
+										objective(1, {	-- 0/40 Wild Berry Bread
+											provider = { "i", 166343 },	-- Wild Berry Bread
+										}),
+									},
 								}),
 								q(54366, {	-- Darkshore Donations: Winter's Kiss
 									provider = { "n", 142993 },	-- Chelsea Strand
 									coord = { 66.7, 23.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/30 Winter's Kiss
+											provider = { "i", 152508 },	-- Winter's Kiss
+											cr = 133870,	-- Diseased Lasher
+										}),
+									},
 								}),
 								q(54370, {	-- Darkshore Donations: XA-1000 Surface Skimmer
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
+									groups = {
+										objective(1, {	-- 0/2 XA-1000 Surface Skimmer
+											provider = { "i", 153512 },	-- XA-1000 Surface Skimmer
+										}),
+									},
 								}),
 								q(57960, {	-- Heroic Warfront: The Battle for Darkshore
 									provider = { "n", 142721 },	-- Ralston Karn <Recruitment Officer>
 									coord = { 66.0, 26.0, BORALUS },
 									_drop = { "g" },	-- bad API data
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Boralus
+											provider = { "n", 140552 },	-- War Table
+										}),
 										i(166370, {	-- Sentinel Equipment Cache
 											groups = {
 												n(WEAPONS, {
@@ -1439,6 +1788,9 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 66.0, 26.0, BORALUS },
 									_drop = { "g" },	-- bad API data
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Boralus
+											provider = { "n", 140552 },	-- War Table
+										}),
 										i(166370, {	-- Sentinel Equipment Cache
 											groups = bubbleDown({modID = 6}, {
 												-- ALLIANCE SET --
@@ -1534,34 +1886,84 @@ root(ROOTS.ExpansionFeatures,
 								q(54353, {	-- Darkshore Donations: Blood-Stained Bone
 									provider = { "n", 142970 },	-- Kuma Longhoof
 									coord = { 53.4, 92.6, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/20 Blood-Stained Bone
+											provider = { "i", 154164 },	-- Blood-Stained Bone
+											coord = { 43.2, 20.6, DAZARALOR },
+											cr = 126618,	-- Bloodraged Pterrordax
+										}),
+									},
 								}),
 								q(54345, {	-- Darkshore Donations: Contract: The Honorbound
 									provider = { "n", 142981 },	-- Merill Redgrave
 									coord = { 53.6, 92.1, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/3 Contract: The Honorbound
+											provider = { "i", 165017 },	-- Contract: The Honorbound
+										}),
+									},
 								}),
 								q(54344, {	-- Darkshore Donations: Crimson Ink
 									provider = { "n", 142981 },	-- Merill Redgrave
 									coord = { 53.6, 92.1, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/20 Crimson Ink
+											provider = { "i", 158188 },	-- Crimson Ink
+										}),
+									},
 								}),
 								q(54351, {	-- Darkshore Donations: Deep Sea Bandage
 									provider = { "n", 142975 },	-- Seamstress Vessa
 									coord = { 52.5, 93.3, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/10 Deep Sea Bandage
+											provider = { "i", 158382 },	-- Deep Sea Bandage
+										}),
+									},
 								}),
 								q(54348, {	-- Darkshore Donations: Deep Sea Satin
 									provider = { "n", 142975 },	-- Seamstress Vessa
 									coord = { 52.5, 93.3, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/30 Deep Sea Satin
+											providers = {
+												{ "i", 152577 },	-- Deep Sea Satin
+												{ "o", 268897 },	-- Ancient Gong
+												{ "o", 293878 },	-- Greater Idol of Gonk
+											},
+											coords = {
+												{ 56.2, 87.3, DAZARALOR },
+												{ 50.5, 12.4, DAZARALOR },
+											},
+										}),
+									},
 								}),
 								q(54334, {	-- Darkshore Donations: Electroshock Mount Motivator
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 Electroshock Mount Motivator
+											provider = { "i", 153573 },	-- Electroshock Mount Motivator
+										}),
+									},
 								}),
 								q(54340, {	-- Darkshore Donations: Enchant Ring - Seal of Haste
 									provider = { "n", 142992 },	-- Uma'wi
 									coord = { 52.7, 93.3, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Haste
+											provider = { "i", 153439 },	-- Enchant Ring - Seal of Haste
+										}),
+									},
 								}),
 								q(54341, {	-- Darkshore Donations: Enchant Ring - Seal of Mastery
 									provider = { "n", 142992 },	-- Uma'wi
 									coord = { 52.7, 93.3, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Mastery
+											provider = { "i", 153440 },	-- Enchant Ring - Seal of Mastery
+										}),
+									},
 								}),
 								q(54346, {	-- Darkshore Donations: Gold
 									provider = { "n", 142157 },	-- Paymaster Grintooth
@@ -1570,6 +1972,11 @@ root(ROOTS.ExpansionFeatures,
 								q(54357, {	-- Darkshore Donations: Masterful Kubiline
 									provider = { "n", 142977 },	-- Meredith Swane
 									coord = { 51.9, 93.1, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/20 Masterful Kubiline
+											provider = { "i", 153713 },	-- Masterful Kubiline
+										}),
+									},
 								}),
 								q(54355, {	-- Darkshore Donations: Mistscale
 									provider = { "n", 142970 },	-- Kuma Longhoof
@@ -1578,74 +1985,173 @@ root(ROOTS.ExpansionFeatures,
 								q(54330, {	-- Darkshore Donations: Platinum Ore
 									provider = { "n", 142969 },	-- Logarr
 									coord = { 52.6, 94.8, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/10 Platinum Ore
+											provider = { "i", 152513 },	-- Platinum Ore
+										}),
+									},
 								}),
 								q(54342, {	-- Darkshore Donations: Potion of Bursting Blood
 									provider = { "n", 142159 },	-- Zen'kin
 									coord = { 51.2, 95.5, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 Potion of Bursting Blood
+											provider = { "i", 152560 },	-- Potion of Bursting Blood
+										}),
+									},
 								}),
 								q(54343, {	-- Darkshore Donations: Potion of Replenishment
 									provider = { "n", 142159 },	-- Zen'kin
 									coord = { 51.2, 95.5, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 Potion of Replenishment
+											provider = { "i", 152561 },	-- Potion of Replenishment
+										}),
+									},
 								}),
 								q(54339, {	-- Darkshore Donations: Potion of Rising Death
 									provider = { "n", 142159 },	-- Zen'kin
 									coord = { 51.2, 95.5, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 Potion of Rising Death
+											provider = { "i", 152559 },	-- Potion of Rising Death
+										}),
+									},
 								}),
 								q(54356, {	-- Darkshore Donations: Quick Golden Beryl
 									provider = { "n", 142977 },	-- Meredith Swane
 									coord = { 51.9, 93.1, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/20 Quick Golden Beryl
+											provider = { "i", 153711 },	-- Quick Golden Beryl
+										}),
+									},
 								}),
 								q(54359, {	-- Darkshore Donations: Sand Shifter
 									provider = { "n", 142973 },	-- Mai-Lu
 									coord = { 53.8, 94.4, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/30 Sand Shifter
+											provider = { "i", 152543 },	-- Sand Shifter
+										}),
+									},
 								}),
 								q(54358, {	-- Darkshore Donations: Scarlet Diamond
 									provider = { "n", 142977 },	-- Meredith Swane
 									coord = { 51.9, 93.1, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/20 Scarlet Diamond
+											provider = { "i", 154121 },	-- Scarlet Diamond
+										}),
+									},
 								}),
 								q(54362, {	-- Darkshore Donations: Seasoned Steak and Potatoes
 									provider = { "n", 142973 },	-- Mai-Lu
 									coord = { 53.8, 94.4, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/40 Seasoned Steak and Potatoes
+											provider = { "i", 166344 },	-- Seasoned Steak and Potatoes
+										}),
+									},
 								}),
 								q(54354, {	-- Darkshore Donations: Shimmerscale Diving Helmet
 									provider = { "n", 142970 },	-- Kuma Longhoof
 									coord = { 53.4, 92.6, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/5 Shimmerscale Diving Helmet
+											provider = { "i", 154169 },	-- Shimmerscale Diving Helmet
+										}),
+									},
 								}),
 								q(54352, {	-- Darkshore Donations: Shimmerscale Diving Suit
 									provider = { "n", 142970 },	-- Kuma Longhoof
 									coord = { 53.4, 92.6, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/3 Shimmerscale Diving Suit
+											provider = { "i", 154168 },	-- Shimmerscale Diving Suit
+										}),
+									},
 								}),
 								q(54332, {	-- Darkshore Donations: Star Moss
 									provider = { "n", 142159 },	-- Zen'kin
 									coord = { 51.2, 95.5, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/30 Star Moss
+											provider = { "i", 152506 },	-- Star Moss
+										}),
+									},
 								}),
 								q(54333, {	-- Darkshore Donations: Storm Silver Ore
 									provider = { "n", 142969 },	-- Logarr
 									coord = { 52.6, 94.8, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/30 Storm Silver Ore
+											provider = { "i", 152579 },	-- Storm Silver Ore
+										}),
+									},
 								}),
 								q(54360, {	-- Darkshore Donations: Stringy Loins
 									provider = { "n", 142973 },	-- Mai-Lu
 									coord = { 53.8, 94.4, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/30 Stringy Loins
+											providers = {
+												{ "i", 154897 },	-- Stringy Loins
+												{ "o", 290129 },	-- War Supply Crate
+											},
+											coord = { 51.3, 68.7, DAZARALOR },
+											crs = {
+												130575,	-- Wandering Axebeak
+												130832,	-- Salteyed Axebeak
+												130846,	-- Salteyed Axebeak
+											},
+										}),
+									},
 								}),
 								q(54338, {	-- Darkshore Donations: Thermo-Accelerated Plague Spreader
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/3 Thermo-Accelerated Plague Spreader
+											provider = { "i", 153494 },	-- Thermo-Accelerated Plague Spreader
+										}),
+									},
 								}),
 								q(54350, {	-- Darkshore Donations: Tidespray Linen Net
 									provider = { "n", 142975 },	-- Seamstress Vessa
 									coord = { 52.5, 93.3, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/5 Tidespray Linen Net
+											provider = { "i", 159791 },	-- Tidespray Linen Net
+										}),
+									},
 								}),
 								q(54347, {	-- Darkshore Donations: Ultramarine Ink
 									provider = { "n", 142981 },	-- Merill Redgrave
 									coord = { 53.6, 92.1, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/60 Ultramarine Ink
+											provider = { "i", 158187 },	-- Ultramarine Ink
+										}),
+									},
 								}),
 								q(54337, {	-- Darkshore Donations: Umbra Shard
 									provider = { "n", 142992 },	-- Uma'wi
 									coord = { 52.7, 93.3, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/3 Umbra Shard
+											provider = { "i", 152876 },	-- Umbra Shard
+										}),
+									},
 								}),
 								q(54335, {	-- Darkshore Donations: Unstable Temporal Time Shifter
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 Unstable Temporal Time Shifter
+											provider = { "i", 158379 },	-- Unstable Temporal Time Shifter
+										}),
+									},
 								}),
 								q(54329, {	-- Darkshore Donations: War Resources
 									provider = { "n", 142158 },	-- Quartermaster Rauka
@@ -1654,19 +2160,38 @@ root(ROOTS.ExpansionFeatures,
 								q(54361, {	-- Darkshore Donations: Wild Berry Bread
 									provider = { "n", 142973 },	-- Mai-Lu
 									coord = { 53.8, 94.4, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/40 Wild Berry Bread
+											provider = { "i", 166343 },	-- Wild Berry Bread
+										}),
+									},
 								}),
 								q(54331, {	-- Darkshore Donations: Winter's Kiss
 									provider = { "n", 142159 },	-- Zen'kin
 									coord = { 51.2, 95.5, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/30 Winter's Kiss
+											provider = { "i", 152508 },	-- Winter's Kiss
+											cr = 133870,	-- Diseased Lasher
+										}),
+									},
 								}),
 								q(54336, {	-- Darkshore Donations: XA-1000 Surface Skimmer
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
+									groups = {
+										objective(1, {	-- 0/2 XA-1000 Surface Skimmer
+											provider = { "i", 153512 },	-- XA-1000 Surface Skimmer
+										}),
+									},
 								}),
 								q(57959, {	-- Heroic Warfront: The Battle for Darkshore
 									provider = { "n", 138949 },	-- Throk <Recruitment Officer>
 									coord = { 52.9, 94.3, DAZARALOR },
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Port of Zandalar
+											provider = { "n", 131752 },	-- War Table
+										}),
 										i(166369, {	-- Deathguard Equipment Cache
 											groups = {
 												n(WEAPONS, {
@@ -1696,6 +2221,9 @@ root(ROOTS.ExpansionFeatures,
 									provider = { "n", 138949 },	-- Throk <Recruitment Officer>
 									coord = { 52.97, 94.35, DAZARALOR },
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Port of Zandalar
+											provider = { "n", 131752 },	-- War Table
+										}),
 										i(166369, {	-- Deathguard Equipment Cache
 											groups = bubbleDown({modID = 6}, {
 															-- HORDE SET --

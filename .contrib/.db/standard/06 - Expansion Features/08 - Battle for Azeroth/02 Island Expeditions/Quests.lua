@@ -250,9 +250,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 		},{
 			q(53112, {	-- Azeroth's Tear
 				qg = 130216,	-- Magni Bronzebeard
-				qi = 163217,	-- Azeroth's Tear
 				coord = { 42.2, 44.2, SILITHUS },
-				groups = { i(174502) },	-- Tear of Azeroth
+				groups = {
+					objective(1, {	-- 0/1 Azeroth's Tear
+						provider = { "i", 163217 },	-- Azeroth's Tear
+					}),
+					i(174502),	-- Tear of Azeroth
+				},
 			}),
 			q(53118, {	-- Dented Coin (A)
 				qg = 122370,	-- Cyrus Crestfall

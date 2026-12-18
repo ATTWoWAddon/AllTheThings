@@ -21,13 +21,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			sourceQuest = 51513,	-- Zalazane Returns
 			provider = { "n", 137878 },	-- Master Gadrin
 			coord = { 59.5, 51.5, ECHO_ISLES },
+			groups = {
+				objective(1, {	-- 0/20 Mindless Troll slain
+					providers = {
+						{ "n", 137884 },	-- Mindless Troll
+						{ "n", 137919 },	-- Mindless Troll
+						{ "n", 138076 },	-- Mindless Brute
+					},
+					coords = {
+						{ 56.6, 57.0, ECHO_ISLES },
+						{ 37.0, 68.4, ECHO_ISLES },
+						{ 60.8, 64.8, ECHO_ISLES },
+					},
+				}),
+			},
 		}),
 		q(51533, {	-- The Glaive of Vol'jin
 			sourceQuest = 51513,	-- Zalazane Returns
 			provider = { "n", 120173 },	-- Zen'tabra
 			coord = { 59.2, 52.0, ECHO_ISLES },
 			groups = {
-				i(160323),	-- The Glaive of Vol'jin (QI!)
+				objective(1, {	-- 0/1 The Glaive of Vol'jin
+					provider = { "i", 160323 },	-- The Glaive of Vol'jin
+				}),
 			},
 		}),
 		q(51515, {	-- Vengeance for Vol'jin
@@ -37,8 +53,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			},
 			provider = { "n", 137878 },	-- Master Gadrin
 			coord = { 59.5, 51.5, ECHO_ISLES },
+			qi = 160443,	-- The Glaive of Vol'jin (PQI!)
 			groups = {
-				i(160443),	-- The Glaive of Vol'jin (QI!)
+				objective(1, {	-- 0/1 Zalazane slain
+					provider = { "n", 137917 },	-- Zalazane
+					coord = { 37.0, 68.4, ECHO_ISLES },
+				}),
+				objective(2, {	-- 0/1 Use the Glaive of Vol'jin on Zalazane's Spirit
+					provider = { "n", 137916 },	-- Spirit of Zalazane
+					coord = { 36.8, 68.6, ECHO_ISLES },
+				}),
 			},
 		}),
 		q(52114, {	-- Honoring a True Leader
@@ -55,8 +79,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			sourceQuest = 52113,	-- Vol'jin, Son of Sen'jin
 			provider = { "n", 138138 },	-- Princess Talanji
 			coord = { 43.7, 39.5, ZULDAZAR },
+			qi = 160479,	-- Urn of Vol'jin (PQI!)
 			groups = {
-				i(160479),	-- Urn of Vol'jin (QI!)
+				objective(1, {	-- 0/1 Urn of Vol'jin placed
+					provider = { "o", 290527 },	-- Urn of Vol'jin
+					coord = { 39.1, 36.7, ZULDAZAR },
+				}),
 			},
 		}),
 		q(51517, {	-- You Owe Me a Spirit
@@ -86,18 +114,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			provider = { "n", 140725 },	-- Spirit of Vol'jin
 			coord = { 57.6, 63.0, ZULDAZAR },
 			maps = { 1148, 1149, 1150, 1151, 1152, 1153, 1154, 1155 },	-- Uldir
+			qi = 161452,	-- The Glaive of Vol'jin (PQI!)
 			groups = {
+				objective(1, {	-- 0/1 The Bloodied Glaive of Vol'jin
+					provider = { "i", 162451 },	-- The Bloodied Glaive of Vol'jin
+				}),
 				crit(40710, {	-- Justice for the Fallen
 					achievementID = 12719,	-- Spirits Be With You
 				}),
-				i(162451),	-- The Bloodied Glaive of Vol'jin (QI!)
-				i(161452),	-- The Glaive of Vol'jin (QI!)
 			},
 		}),
 		q(51521, {	-- The True Leader of Zandalar
 			sourceQuest = 51520,	-- Justice for the Fallen
 			provider = { "n", 140725 },	-- Spirit of Vol'jin
 			coord = { 49.9, 39.5, DAZARALOR },
+			groups = {
+				objective(1, {	-- 0/1 Give Vol'jin's Glaive to Talanji
+					provider = { "n", 140724 },	-- Princess Talanji
+					coord = { 57.6, 62.6, ZULDAZAR },
+				}),
+			},
 		}),
 	}))
 }));

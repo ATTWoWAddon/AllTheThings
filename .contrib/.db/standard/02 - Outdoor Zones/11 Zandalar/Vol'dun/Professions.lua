@@ -16,8 +16,12 @@ maproot(ZANDALAR, VOLDUN, {
 					modelScale = 2,
 					lvl = 120,
 					groups = {
-						i(155664),	-- Polished Fire Spinel (QI!)
-						i(155665),	-- Rough Fire Spinel (QI!)
+						objective(1, {	-- 0/8 Polished Fire Spinel
+							provider = { "i", 155664 },	-- Polished Fire Spinel
+						}),
+						objective(2, {	-- 0/50 Rough Fire Spinel
+							provider = { "i", 155665 },	-- Rough Fire Spinel
+						}),
 					},
 				}),
 			}),

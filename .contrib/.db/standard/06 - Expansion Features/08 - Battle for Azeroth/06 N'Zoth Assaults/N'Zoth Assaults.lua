@@ -407,8 +407,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							1570,	-- Vale of Eternal Blossoms, Vision
 							1571,	-- Uldum, Vision
 						},
+						qi = 173810,	-- Darksight Potion (PQI!)
 						groups = {
-							i(173810),	-- Darksight Potion (QI!)
+							objective(1, {	-- 0/6 Darkglare Watcher slain
+								provider = { "n", 160088 },	-- Darkglare Watcher
+							}),
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
 								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
 							}),
@@ -425,6 +428,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							1571,	-- Uldum, Vision
 						},
 						groups = {
+							objective(1, {	-- 0/20 Minions of N'Zoth slain
+								providers = {
+									{ "n", 154051 },	-- K'thir Darkspeaker
+									{ "n", 156392 },	-- Taijing the Cyclone <Brews>
+									{ "n", 156521 },	-- Historian Winterfur
+									{ "n", 158932 },	-- Healer Nan <Bandage Trainer>
+									{ "n", 158936 },	-- Pink Peony <Sweet Treats>
+									{ "n", 158958 },	-- Master Zhang
+									{ "n", 159095 },	-- Cairo <Battle Pet>
+									{ "n", 159117 },	-- Riki the Shifting Shadow <The Shado-Pan>
+									{ "n", 159131 },	-- Heiran Stonebelly
+									{ "n", 159164 },	-- Bonni Chang <General Goods>
+									{ "n", 159210 },	-- Clarice Chapmann <Heroic Vendor>
+									{ "n", 159286 },	-- Jojo <Cooking Supplies>
+								},
+							}),
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
 								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
 							}),
@@ -458,6 +477,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							1571,	-- Uldum, Vision
 						},
 						groups = {
+							objective(1, {	-- 0/100% Enemy threat weakened
+								providers = {
+									{ "n", 154063 },	-- Void Residue
+									{ "n", 159095 },	-- Cairo <Battle Pet>
+									{ "n", 159789 },	-- Void Residue
+									{ "n", 159094 },	-- Bandit <Battle Pet>
+									{ "n", 159096 },	-- The Fiddler <Battle Pet>
+									{ "n", 154051 },	-- K'thir Darkspeaker
+									{ "n", 156463 },	-- Shadowsworn Acolyte
+									{ "n", 158932 },	-- Healer Nan <Bandage Trainer>
+									{ "n", 158936 },	-- Pink Peony <Sweet Treats>
+									{ "n", 159005 },	-- Raoshan the Eagleclaw
+									{ "n", 159118 },	-- Lao Lang <The Shado-Pan>
+									{ "n", 159135 },	-- Master Angler Marina <The Anglers>
+								},
+							}),
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
 								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
 							}),

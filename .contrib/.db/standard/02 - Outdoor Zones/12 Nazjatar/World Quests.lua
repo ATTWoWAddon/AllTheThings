@@ -23,16 +23,33 @@ maproot(NAZJATAR, {
 				q(55890),	-- Champion Vyz'olgo the Mind-Taker
 				petbattle(q(56382)),	-- Chomp
 				q(57353, {	-- Deepcoil Cleansing
-						i(171257),	-- Voidtinged Substance (QI!)
+					objective(1, {	-- 0/10 Voidtinged Substance
+						provider = { "i", 171257 },	-- Voidtinged Substance
+					}),
 				}),
 				q(55973, {	-- Deepcoil Experiments
+					objective(1, {	-- 0/20 Void-touched Egg transported
+						provider = { "i", 168634 },	-- Telemancy Beacon
+					}),
 					i(168634),	-- Telemancy Beacon (QI!)
 				}),
 				q(57338),	-- Depopulation Effort
 				q(56032),	-- Dirty Dozen
 				petbattle(q(56386)),	-- Elderspawn of Nalaada
 				q(57340, {	-- Fathom Ray Feast
-					i(171254),	-- Fathom Ray Meat (QI!)
+					objective(1, {	-- 0/8 Fathom Ray Meat
+						providers = {
+							{ "i", 171254 },	-- Fathom Ray Meat
+							{ "o", 327408 },	-- Memory Pylon
+						},
+						coord = { 67.4, 47.3, NAZJATAR },
+						crs = {
+							145967,	-- Fathom Ray
+							150373,	-- Bloated Sky Ray
+							150376,	-- Coral Skate
+							150696,	-- Fathom Ray Broodkeeper
+						},
+					}),
 				}),
 				petbattle(q(56391)),	-- Frenzied Knifefang
 				q(55895),	-- Frozen Winds of Zhiela
@@ -49,7 +66,9 @@ maproot(NAZJATAR, {
 				petbattle(q(56388)),	-- Mindshackle
 				q(57335),	-- Murloc Mayhem
 				q(57354, {	-- Overdue
-					i(171262),	-- Shirakess Grimoire (QI!)
+					objective(1, {	-- 0/8 Shirakess Grimoire
+						provider = { "i", 171262 },	-- Shirakess Grimoire
+					}),
 				}),
 				petbattle(q(56385)),	-- Pearlhusk Crawler
 				petbattle(q(56381)),	-- Prince Wiggletail
@@ -109,8 +128,11 @@ maproot(NAZJATAR, {
 				q(56022),	-- Runelocked Chest
 				q(57331, {	-- Salvage Operations
 					groups = {
-						o(322358, {	-- Waterlogged Alliance Crate
-							i(167079),	-- Battered Supplies (QI!)
+						objective(1, {	-- 0/8 Battered Supplies
+							providers = {
+								{ "i", 167079 },	-- Battered Supplies
+								{ "o", 322358 },	-- Waterlogged Alliance Crate
+							},
 						}),
 					},
 				}),
@@ -121,8 +143,27 @@ maproot(NAZJATAR, {
 				q(55898),	-- Tempest-Speaker Shalan'ali
 				q(57333, {	-- Terrace Terrors
 					groups = {
-						o(334751, {	-- Zanj'ir Weapon Rack
-							i(171250),	-- Zanj'ir Armaments (QI!)
+						objective(1, {	-- 0/12 Naga slain
+							providers = {
+								{ "n", 145323 },	-- Shirakess Enthraller
+								{ "n", 145328 },	-- Zanj'ir Brawler
+								{ "n", 150263 },	-- Nazjarine Vanguard
+								{ "n", 150540 },	-- Naga Tidesiren
+								{ "n", 151775 },	-- Imperial Shaper
+								{ "n", 152151 },	-- Shirakess Speaker
+								{ "n", 152827 },	-- Shirakess Voidreaver
+								{ "n", 152884 },	-- Zanj'ir Trapper
+								{ "n", 152916 },	-- Azsh'ari Wavebreaker
+								{ "n", 152921 },	-- Azsh'ari Tempest
+								{ "n", 153078 },	-- Hand of Azshara <Azshara's Royal Guard>
+								{ "n", 153298 },	-- REUSE
+							},
+						}),
+						objective(2, {	-- 0/10 Zanj'ir Armaments
+							providers = {
+								{ "i", 171250 },	-- Zanj'ir Armaments
+								{ "o", 334751 },	-- Zanj'ir Weapon Rack
+							},
 						}),
 					},
 				}),
@@ -137,6 +178,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Abyssal-Fried Rissole
+							provider = { "i", 168311 },	-- Abyssal-Fried Rissole
+						}),
 						i(168332),	-- Recipe: Abyssal-Fried Rissole [Rank 3] (RECIPE!)
 					},
 				}),
@@ -144,6 +188,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Abyssal-Fried Rissole
+							provider = { "i", 168311 },	-- Abyssal-Fried Rissole
+						}),
 						i(168332),	-- Recipe: Abyssal-Fried Rissole [Rank 3] (RECIPE!)
 					},
 				}),
@@ -151,6 +198,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Baked Port Tato
+							provider = { "i", 168313 },	-- Baked Port Tato
+						}),
 						i(168331),	-- Recipe: Baked Port Tato [Rank 3] (RECIPE!)
 					},
 				}),
@@ -158,6 +208,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Baked Port Tato
+							provider = { "i", 168313 },	-- Baked Port Tato
+						}),
 						i(168331),	-- Recipe: Baked Port Tato [Rank 3] (RECIPE!)
 					},
 				}),
@@ -165,6 +218,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Bil'Tong
+							provider = { "i", 168314 },	-- Bil'Tong
+						}),
 						i(168333),	-- Recipe: Bil'Tong [Rank 3] (RECIPE!)
 					},
 				}),
@@ -172,6 +228,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Bil'Tong
+							provider = { "i", 168314 },	-- Bil'Tong
+						}),
 						i(168333),	-- Recipe: Bil'Tong [Rank 3] (RECIPE!)
 					},
 				}),
@@ -179,6 +238,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Force Multiplier
+							provider = { "i", 168596 },	-- Enchant Weapon - Force Multiplier
+						}),
 						i(169535),	-- Formula: Force Multiplier [Rank 3] (RECIPE!)
 					},
 				}),
@@ -186,6 +248,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Force Multiplier
+							provider = { "i", 168596 },	-- Enchant Weapon - Force Multiplier
+						}),
 						i(169535),	-- Formula: Force Multiplier [Rank 3] (RECIPE!)
 					},
 				}),
@@ -193,6 +258,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Machinist's Brilliance
+							provider = { "i", 168593 },	-- Enchant Weapon - Machinist's Brilliance
+						}),
 						i(169534),	-- Formula: Machinist's Brilliance [Rank 3] (RECIPE!)
 					},
 				}),
@@ -200,6 +268,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Machinist's Brilliance
+							provider = { "i", 168593 },	-- Enchant Weapon - Machinist's Brilliance
+						}),
 						i(169534),	-- Formula: Machinist's Brilliance [Rank 3] (RECIPE!)
 					},
 				}),
@@ -207,6 +278,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Naga Hide
+							provider = { "i", 168598 },	-- Enchant Weapon - Naga Hide
+						}),
 						i(170213),	-- Formula: Naga Hide [Rank 3] (RECIPE!)
 					},
 				}),
@@ -214,6 +288,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Naga Hide
+							provider = { "i", 168598 },	-- Enchant Weapon - Naga Hide
+						}),
 						i(170213),	-- Formula: Naga Hide [Rank 3] (RECIPE!)
 					},
 				}),
@@ -221,6 +298,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Oceanic Restoration
+							provider = { "i", 168592 },	-- Enchant Weapon - Oceanic Restoration
+						}),
 						i(169536),	-- Formula: Oceanic Restoration [Rank 3] (RECIPE!)
 					},
 				}),
@@ -228,6 +308,9 @@ maproot(NAZJATAR, {
 					requireSkill = ENCHANTING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Enchant Weapon - Oceanic Restoration
+							provider = { "i", 168592 },	-- Enchant Weapon - Oceanic Restoration
+						}),
 						i(169536),	-- Formula: Oceanic Restoration [Rank 3] (RECIPE!)
 					},
 				}),
@@ -235,6 +318,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of Endless Fathoms
+							provider = { "i", 168652 },	-- Greater Flask of Endless Fathoms
+						}),
 						i(169501),	-- Recipe: Greater Flask of Endless Fathoms [Rank 3] (RECIPE!)
 					}
 				}),
@@ -242,6 +328,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of Endless Fathoms
+							provider = { "i", 168652 },	-- Greater Flask of Endless Fathoms
+						}),
 						i(169501),	-- Recipe: Greater Flask of Endless Fathoms [Rank 3] (RECIPE!)
 					}
 				}),
@@ -249,6 +338,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of the Currents
+							provider = { "i", 168651 },	-- Greater Flask of the Currents
+						}),
 						i(169500),	-- Recipe: Greater Flask of the Currents [Rank 3] (RECIPE!)
 					}
 				}),
@@ -256,6 +348,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of the Currents
+							provider = { "i", 168651 },	-- Greater Flask of the Currents
+						}),
 						i(169500),	-- Recipe: Greater Flask of the Currents [Rank 3] (RECIPE!)
 					}
 				}),
@@ -263,6 +358,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of the Undertow
+							provider = { "i", 168654 },	-- Greater Flask of the Undertow
+						}),
 						i(169503),	-- Recipe: Greater Flask of the Undertow [Rank 3] (RECIPE!)
 					}
 				}),
@@ -270,6 +368,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of the Undertow
+							provider = { "i", 168654 },	-- Greater Flask of the Undertow
+						}),
 						i(169503),	-- Recipe: Greater Flask of the Undertow [Rank 3] (RECIPE!)
 					}
 				}),
@@ -277,6 +378,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of the Vast Horizon
+							provider = { "i", 168653 },	-- Greater Flask of the Vast Horizon
+						}),
 						i(169502),	-- Recipe: Greater Flask of the Vast Horizon [Rank 3] (RECIPE!)
 					}
 				}),
@@ -284,6 +388,9 @@ maproot(NAZJATAR, {
 					requireSkill = ALCHEMY,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Greater Flask of the Vast Horizon
+							provider = { "i", 168653 },	-- Greater Flask of the Vast Horizon
+						}),
 						i(169502),	-- Recipe: Greater Flask of the Vast Horizon [Rank 3] (RECIPE!)
 					}
 				}),
@@ -291,6 +398,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Fragrant Kakavia
+							provider = { "i", 168312 },	-- Fragrant Kakavia
+						}),
 						i(168334),	-- Recipe: Fragrant Kakavia [Rank 3] (RECIPE!)
 					},
 				}),
@@ -298,6 +408,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Fragrant Kakavia
+							provider = { "i", 168312 },	-- Fragrant Kakavia
+						}),
 						i(168334),	-- Recipe: Fragrant Kakavia [Rank 3] (RECIPE!)
 					},
 				}),
@@ -305,6 +418,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Mech-Dowel's "Big Mech"
+							provider = { "i", 168310 },	-- Mech-Dowel's "Big Mech"
+						}),
 						i(168330),	-- Recipe: Mech-Dowel's "Big Mech" [Rank 3] (RECIPE!)
 					},
 				}),
@@ -312,6 +428,9 @@ maproot(NAZJATAR, {
 					requireSkill = COOKING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Mech-Dowel's "Big Mech"
+							provider = { "i", 168310 },	-- Mech-Dowel's "Big Mech"
+						}),
 						i(168330),	-- Recipe: Mech-Dowel's "Big Mech" [Rank 3] (RECIPE!)
 					},
 				}),
