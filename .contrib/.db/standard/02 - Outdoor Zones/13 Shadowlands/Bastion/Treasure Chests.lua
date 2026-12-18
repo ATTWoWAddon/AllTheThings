@@ -176,6 +176,12 @@ maproot(SHADOWLANDS, BASTION, {
 				},
 				groups = { i(173973) },	-- Purian
 			}),
+			o(352239, {	-- Ripe Purian
+				description = "Found scattered around the zone. The Ripe Purian is used to open Silver Strongboxes and the Steward's Golden Chest.",
+				groups = {
+					i(178915),	-- Ripe Purian
+				},
+			}),
 			o(339601, {	-- Scroll of Aeons
 				description = "Take the |cFFFFFFFFPurian|r from the bench at |cFFFFFFFF54.3, 81.8|r, place them in the tribute bowls at |cFFFFFFFF54.4, 83.8|r and |cFFFFFFFF56.1, 83.0|r, and follow the light to the treasure at |cFFFFFFFF53.5, 80.4|r.",
 				coords = {

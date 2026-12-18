@@ -2544,6 +2544,7 @@ MobileDB.GameObject = {
 	[352089] = true,	-- Supply Baskets (q:60475)
 	[352095] = true,	-- Soulbreaker Trap
 	[352180] = true,	-- Rubble Pile
+	[352239] = true,	-- Ripe Purian
 	[352433] = true,	-- Cache of Eyes
 	[352452] = true,	-- Dredger Chisel (q:60487)
 	[352453] = true,	-- Mailbox
