@@ -1388,8 +1388,8 @@ namespace ATT
 				{
 					var filename = Path.Combine(categoryFolder, $"{containerPair.Key}.lua");
 					var content = containerPair.Value.ToString();
-					if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) content = $"if not ({DATA_REQUIREMENTS}) then return end\n{content}";
-					WriteIfDifferent(filename, content);
+					if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) content = $"if not ({DATA_REQUIREMENTS}) then return end{LuaNewLine}{content}";
+					WriteReleaseLuaIfDifferent(filename, content);
 				});
 			}
 
@@ -1414,17 +1414,15 @@ namespace ATT
 					locale.Append("local keys = ");
 					AddTableNewLines = true;
 					locale.AppendLine(ExportCompressedLua(AllLocaleTypes).ToString());
-					locale.AppendLine((
-						"\r\n" +
-						"local L = _.L;\r\n" +
-						"for k,t in pairs(keys) do\r\n" +
-						"    L[k] = t;\r\n" +
-						"end"
-					));
+					locale.Append(string.Join(LuaNewLine,
+						"local L = _.L;",
+						"for k,t in pairs(keys) do",
+						"\tL[k] = t;",
+						"end")).Append(LuaNewLine);
 
 					string content = locale.ToString();
-					if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) content = $"if not ({DATA_REQUIREMENTS}) then return; end\n{content}";
-					WriteIfDifferent(filename, content);
+					if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) content = $"if not ({DATA_REQUIREMENTS}) then return; end{LuaNewLine}{content}";
+					WriteIfDifferent(filename, content, LuaNewLine);
 				}
 			}
 			#endregion

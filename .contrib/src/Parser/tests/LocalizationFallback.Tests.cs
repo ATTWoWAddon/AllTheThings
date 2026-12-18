@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Reflection;
+using System.Text;
 using System.Text.RegularExpressions;
 
 internal static class LocalizationFallbackTests
@@ -172,6 +174,40 @@ internal static class LocalizationFallbackTests
 		});
 	}
 
+	private static void LuaNewLineCases()
+	{
+		const BindingFlags flags = BindingFlags.NonPublic | BindingFlags.Static;
+		var validate = (Func<string, string>)Delegate.CreateDelegate(
+			typeof(Func<string, string>), framework.GetMethod("ValidateLuaNewLine", flags));
+
+		Run("Lua output accepts LF and CRLF", () =>
+		{
+			Check(validate("\n") == "\n", "LF changed");
+			Check(validate("\r\n") == "\r\n", "CRLF changed");
+		});
+
+		Run("Lua output rejects invalid line endings", () =>
+		{
+			foreach (string value in new[] { null, "", "\r", "\n\r", "\n\n", "\r\n\r\n", "\\n", "LF", " " })
+			{
+				try { validate(value); }
+				catch (ArgumentOutOfRangeException) { continue; }
+				throw new InvalidOperationException("Accepted invalid line ending: " + (value ?? "<null>"));
+			}
+		});
+
+		Run("release Lua uses the configured line ending without a BOM", () =>
+		{
+			string newLine = (string)framework.GetField("LuaNewLine", flags).GetValue(null);
+			string path = Path.Combine(root, "MixedNewlines.lua");
+			Directory.CreateDirectory(root);
+			string source = "local a = 1\r\nlocal b = 2\nlocal c = 3\rreturn a + b + c";
+			string expected = string.Join(newLine, "local a = 1", "local b = 2", "local c = 3", "return a + b + c") + newLine;
+			framework.GetMethod("WriteReleaseLuaIfDifferent", flags).Invoke(null, new object[] { path, source });
+			Check(File.ReadAllBytes(path).SequenceEqual(Encoding.UTF8.GetBytes(expected)), "Unexpected release Lua bytes");
+		});
+	}
+
 	public static int Main(string[] args)
 	{
 		try
@@ -186,6 +222,7 @@ internal static class LocalizationFallbackTests
 				Matrix(123L, field, "cn", "tw");
 				Matrix(123L, field, "es", "mx");
 			}
+			LuaNewLineCases();
 			DebugCases();
 			Console.WriteLine("Checks: " + checks + "; failures: " + failures);
 			return failures == 0 ? 0 : 1;
