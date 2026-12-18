@@ -596,7 +596,6 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			applyclassicphase(MOP_PHASE_ONE_MOGUSHAN_VAULTS, e(725, {	-- Saylis's Warband [Galleon]
 				questID = 32098,
 				coord = { 70.79, 63.51, VALLEY_OF_THE_FOUR_WINDS },
-				maps = { VALLEY_OF_THE_FOUR_WINDS_CAVERN_OF_ENDLESS_ECHOES },	-- CRIEVE NOTE: TODO: I don't think this is necessary anymore?
 				crs = { 62346 },	-- Galleon
 				groups = {
 					ach(6517),	-- Extinction Event
@@ -894,11 +893,17 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(85382),	-- Eternal Blossom Breeches
 					}),
 				}), {
-					-- PvP Gloves
+					-- PvP Gloves, as well as Feet, Waists and Wrists only usable by one class
 					cl(WARRIOR, {
 						i(84840),	-- Malevolent Gladiator's Plate Gauntlets
 					}),
 					cl(PALADIN, {
+						i(84975),	-- Malevolent Gladiator's Bracers of Meditation
+						i(84974),	-- Malevolent Gladiator's Bracers of Prowess
+						i(84951),	-- Malevolent Gladiator's Clasp of Cruelty
+						i(84952),	-- Malevolent Gladiator's Clasp of Meditation
+						i(84811),	-- Malevolent Gladiator's Greaves of Alacrity
+						i(84812),	-- Malevolent Gladiator's Greaves of Meditation
 						i(84831),	-- Malevolent Gladiator's Ornamented Gloves
 						i(84834),	-- Malevolent Gladiator's Scaled Gauntlets
 					}),
@@ -916,9 +921,15 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(84838),	-- Malevolent Gladiator's Satin Gloves
 					}),
 					cl(SHAMAN, {
+						i(84984),	-- Malevolent Gladiator's Armbands of Meditation
+						i(84983),	-- Malevolent Gladiator's Armbands of Prowess
+						i(84820),	-- Malevolent Gladiator's Footguards of Alacrity
+						i(84821),	-- Malevolent Gladiator's Footguards of Meditation
 						i(84844),	-- Malevolent Gladiator's Linked Gauntlets
 						i(84845),	-- Malevolent Gladiator's Mail Gauntlets
 						i(84847),	-- Malevolent Gladiator's Ringmail Gauntlets
+						i(84959),	-- Malevolent Gladiator's Waistguard of Cruelty
+						i(84946),	-- Malevolent Gladiator's Waistguard of Meditation
 					}),
 					cl(MAGE, {
 						i(84837),	-- Malevolent Gladiator's Silk Handguards
@@ -953,28 +964,22 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(84802),	-- Malevolent Gladiator's Drape of Meditation
 						i(84803),	-- Malevolent Gladiator's Drape of Prowess
 					}),
-					n(WRIST, {
-						i(84984),	-- Malevolent Gladiator's Armbands of Meditation [Shaman]
-						i(84983),	-- Malevolent Gladiator's Armbands of Prowess [Shaman]
+					n(WRIST, {	-- Usable by multiple classes
 						i(84986),	-- Malevolent Gladiator's Armplates of Alacrity [Warrior, Paladin, Death Knight]
 						i(84985),	-- Malevolent Gladiator's Armplates of Proficiency [Warrior, Paladin, Death Knight]
 						i(84973),	-- Malevolent Gladiator's Armwraps of Accuracy [Rogue, Monk, Druid]
 						i(84972),	-- Malevolent Gladiator's Armwraps of Alacrity [Rogue, Monk, Druid]
 						i(84976),	-- Malevolent Gladiator's Bindings of Meditation [Monk, Druid]
 						i(84982),	-- Malevolent Gladiator's Bindings of Prowess [Monk, Druid]
-						i(84975),	-- Malevolent Gladiator's Bracers of Meditation [Paladin]
-						i(84974),	-- Malevolent Gladiator's Bracers of Prowess [Paladin]
 						i(84977),	-- Malevolent Gladiator's Cuffs of Accuracy [Priest, Mage, Warlock]
 						i(84979),	-- Malevolent Gladiator's Cuffs of Meditation [Priest, Mage, Warlock]
 						i(84978),	-- Malevolent Gladiator's Cuffs of Prowess [Priest, Mage, Warlock]
 						i(84981),	-- Malevolent Gladiator's Wristguards of Accuracy [Hunter, Shaman]
 						i(84980),	-- Malevolent Gladiator's Wristguards of Alacrity [Hunter, Shaman]
 					}),
-					n(WAIST, {
+					n(WAIST, {	-- Usable by multiple classes
 						i(84960),	-- Malevolent Gladiator's Belt of Cruelty [Monk, Druid]
 						i(84953),	-- Malevolent Gladiator's Belt of Meditation [Monk, Druid]
-						i(84951),	-- Malevolent Gladiator's Clasp of Cruelty [Paladin]
-						i(84952),	-- Malevolent Gladiator's Clasp of Meditation [Paladin]
 						i(84955),	-- Malevolent Gladiator's Cord of Accuracy [Priest, Mage, Warlock]
 						i(84954),	-- Malevolent Gladiator's Cord of Cruelty [Priest, Mage, Warlock]
 						i(84956),	-- Malevolent Gladiator's Cord of Meditation [Priest, Mage, Warlock]
@@ -984,18 +989,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(84958),	-- Malevolent Gladiator's Links of Cruelty [Hunter, Shaman]
 						i(84948),	-- Malevolent Gladiator's Waistband of Accuracy [Rogue, Monk, Druid]
 						i(84947),	-- Malevolent Gladiator's Waistband of Cruelty [Rogue, Monk, Druid]
-						i(84959),	-- Malevolent Gladiator's Waistguard of Cruelty [Shaman]
-						i(84946),	-- Malevolent Gladiator's Waistguard of Meditation [Shaman]
 					}),
-					n(FEET, {
+					n(FEET, {	-- Usable by multiple classes
 						i(84809),	-- Malevolent Gladiator's Boots of Alacrity [Rogue, Monk, Druid]
 						i(84808),	-- Malevolent Gladiator's Boots of Cruelty [Rogue, Monk, Druid]
-						i(84820),	-- Malevolent Gladiator's Footguards of Alacrity [Shaman]
 						i(84819),	-- Malevolent Gladiator's Footguards of Alacrity [Monk, Druid]
-						i(84821),	-- Malevolent Gladiator's Footguards of Meditation [Shaman]
 						i(84813),	-- Malevolent Gladiator's Footguards of Meditation [Monk, Druid]
-						i(84811),	-- Malevolent Gladiator's Greaves of Alacrity [Paladin]
-						i(84812),	-- Malevolent Gladiator's Greaves of Meditation [Paladin]
 						i(84818),	-- Malevolent Gladiator's Sabatons of Alacrity [Hunter, Shaman]
 						i(84817),	-- Malevolent Gladiator's Sabatons of Cruelty [Hunter, Shaman]
 						i(84815),	-- Malevolent Gladiator's Treads of Alacrity [Priest, Mage, Warlock]
@@ -1045,6 +1044,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							i(86848),	-- Serrated Wasp Bracers
 							i(86841),	-- Shining Cicada Bracers
 							i(86843),	-- Smooth Beetle Wristbands
+							-- Trinkets
+							i(86772),	-- Jade Bandit Figurine
+							i(86771),	-- Jade Charioteer Figurine
+							--i(86774),	-- Jade Courtesan Figurine	-- Danny Donkey: Not confirmed
+							i(86773),	-- Jade Magistrate Figurine
+							i(86775),	-- Jade Warlord Figurine
 							-- #endif
 						},
 					}),
