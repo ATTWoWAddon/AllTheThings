@@ -276,6 +276,9 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+[/db/**.lua]
+charset = utf-8
+
 [/{tests,locales}/*.lua]
 charset = utf-8
 end_of_line = lf

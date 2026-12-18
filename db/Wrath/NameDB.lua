@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --           N A M E   D A T A B A S E   M O D U L E           --
 -----------------------------------------------------------------
