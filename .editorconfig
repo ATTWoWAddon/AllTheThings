@@ -278,6 +278,8 @@ insert_final_newline = true
 
 [/db/**.lua]
 charset = utf-8
+end_of_line = lf
+insert_final_newline = true
 
 [/{tests,locales}/*.lua]
 charset = utf-8
