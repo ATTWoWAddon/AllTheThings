@@ -1893,7 +1893,7 @@ r(1255049,{awp=16001,crs={6116},itemID=252858,learnedAt=235,requireSkill=165,ski
 r(19052,{crs={6201},itemID=15728,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1252335,{awp=16001,b=1,crs={6117},itemID=251438,learnedAt=240,requireSkill=164,skillID=2938}),
 r(1252338,{awp=16001,b=1,crs={6199},itemID=251441,learnedAt=255,requireSkill=164,skillID=2938}),
-r(1250158,{awp=16001,b=1,crs={7886},itemID=250189,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250158,{awp=16001,crs={7886},itemID=250189,learnedAt=275,requireSkill=185,skillID=2939}),
 r(17571,{coords={
 [1447]={{53.6,23.8},{56.6,23.6}}},crs={6201},itemID=13491,learnedAt=280,requireSkill=171,skillID=2937}),
 r(1251733,{awp=16001,crs={6193},itemID=250980,learnedAt=235,requireSkill=171,skillID=2937}),
@@ -2814,7 +2814,7 @@ h(-63,{
 s(156925,2620,{coords={
 [1443]={{48.2,75.8},{52.2,83.6},{53.2,71}}},crs={4684},f=4,loc=40}),
 i(254432,{awp=16001}),
-r(1248497,{awp=16001,b=1,crs={4681},itemID=249488,learnedAt=190,requireSkill=333,skillID=2940}),
+r(1248497,{awp=16001,crs={4681},itemID=249488,learnedAt=190,requireSkill=333,skillID=2940}),
 r(1257433,{awp=16001,crs={4719},itemID=254016,learnedAt=150,requireSkill=197,skillID=2948}),
 r(428424,{awp=16001,b=1,crs={4663},itemID=211247,learnedAt=125,requireSkill=197,skillID=2948}),
 r(12062,{awp=16001,crs={4658},itemID=254681,learnedAt=185,requireSkill=197,skillID=2948}),
@@ -5797,8 +5797,8 @@ i(274379,{b=1,lvl=60,minReputation={2765,21000},questID=96411,spellID=1293805})}
 h(-63,{
 p(5006,{crs={260422},itemID=11903,npcID=9936,spellID=15648}),
 i(263439,{b=1,crs={252063,252096,252116,259874,259875,259876}}),
-r(1250146,{b=1,crs={249225},itemID=250177,learnedAt=275,requireSkill=185,skillID=2939}),
-r(1250145,{b=1,crs={249224},itemID=250176,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250146,{crs={249225},itemID=250177,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250145,{crs={249224},itemID=250176,learnedAt=275,requireSkill=185,skillID=2939}),
 r(1317279,{crs={249229,252457},itemID=284871,learnedAt=275,requireSkill=171,skillID=2937}),
 s(308616,273828,{crs={264570,275174},f=28,lvl=57}),
 s(308619,273832,{crs={249551,275173},f=20,lvl=57}),
@@ -10537,11 +10537,11 @@ r(19104,{coords={
 r(18436,{b=1,crs={7437},itemID=14493,learnedAt=245,requireSkill=197,skillID=2948}),
 r(18405,{crs={7458},itemID=14468,learnedAt=215,requireSkill=197,skillID=2948}),
 r(1252340,{awp=16001,b=1,crs={7451},itemID=251443,learnedAt=270,requireSkill=164,skillID=2938}),
-r(1250147,{awp=16001,b=1,crs={7446},itemID=250178,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250147,{awp=16001,crs={7446},itemID=250178,learnedAt=275,requireSkill=185,skillID=2939}),
 r(17577,{crs={7437},itemID=13497,learnedAt=290,requireSkill=171,skillID=2937}),
 r(17575,{coords={
 [1452]={{61.8,68.6},{64.2,69}}},crs={7428},itemID=13495,learnedAt=290,requireSkill=171,skillID=2937}),
-r(1250149,{awp=16001,b=1,crs={7434},itemID=250180,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250149,{awp=16001,crs={7434},itemID=250180,learnedAt=275,requireSkill=185,skillID=2939}),
 r(19830,{coords={
 [1452]={{59.6,49}}},crs={7437},itemID=16054,learnedAt=300,requireSkill=202,skillID=2941}),
 i(12432,{crs={7443,7444,7445,7446},providers={{"i",12384}}}),
@@ -15000,7 +15000,7 @@ r(18421,{crs={8551},itemID=14485,learnedAt=230,requireSkill=197,skillID=2948}),
 r(18446,{crs={8526},itemID=14500,learnedAt=255,requireSkill=197,skillID=2948}),
 r(18450,{crs={8526},itemID=14505,learnedAt=260,requireSkill=197,skillID=2948}),
 r(1252341,{awp=16001,b=1,crs={8600},itemID=251444,learnedAt=270,requireSkill=164,skillID=2938}),
-r(1250144,{awp=16001,b=1,crs={8602},itemID=250175,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250144,{awp=16001,crs={8602},itemID=250175,learnedAt=275,requireSkill=185,skillID=2939}),
 r(17555,{crs={9449,9450,9451,9452},itemID=13479,learnedAt=270,requireSkill=171,skillID=2937}),
 r(17578,{coords={
 [1423]={{35.2,41.4},{59.4,32.1},{73.6,35.8}}},crs={8546,8550},itemID=13499,learnedAt=290,requireSkill=171,skillID=2937}),
