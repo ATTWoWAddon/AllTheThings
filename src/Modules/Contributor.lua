@@ -4219,6 +4219,15 @@ RegisterOnLOOT_READY = function()
 end
 api:AddEventFunc("LOOT_READY", OnLOOT_READY)
 
+-- The name shown by the tooltip, but only when it shows an Object: the tooltip can still show something else when the
+-- loot opens (e.g. the spell button that was clicked just before looting), and its name would end up in the report
+local function GetLootObjectTooltipName()
+	local text = GameTooltipTextLeft1 and GameTooltipTextLeft1:GetText()
+	if not text or app.WOWAPI.issecretvalue(text) then return end
+	local data = GameTooltip.GetPrimaryTooltipData and GameTooltip:GetPrimaryTooltipData()
+	if data and Enum.TooltipDataType and data.type ~= Enum.TooltipDataType.Object then return end
+	return text
+end
 -- Should be called when a LOOT_READY event is fired to pick up and translate the raw loot into usable simple tables
 api.ParseLoot = function(doDebugPrints)
 	local loot, source, kind, lootID, info, dropLink
@@ -4229,7 +4238,7 @@ api.ParseLoot = function(doDebugPrints)
 	local tonumber,select,GetLootSlotLink,GetLootSourceInfo
 		= tonumber,select,GetLootSlotLink,GetLootSourceInfo
 	local slots = GetNumLootItems();
-	local tooltipName = GameTooltipTextLeft1:GetText() or UNKNOWN
+	local tooltipName = GetLootObjectTooltipName() or UNKNOWN
 	-- technically this can be wrong in aoe-loot situations if you loot a rare and it includes loot from
 	-- regular mobs, etc.
 	local classification = UnitClassification("target") or ""
