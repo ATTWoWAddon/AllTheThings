@@ -28,7 +28,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			1663,	-- Halls of Atonement
 			1664,	-- The Nave of Pain
 			1665,	-- Sanctury of Souls
-			1734,	--
+			--1734,	-- Revendreth (also on Castle Nathria; made the minilist merge both)
 		},
 		groups = {
 			n(QUESTS, {}),	-- Do Not Remove
