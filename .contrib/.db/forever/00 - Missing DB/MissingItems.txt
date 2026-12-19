@@ -1171,7 +1171,6 @@ i(5259),	-- Monster - Bow, Red
 i(5260),	-- Monster - Bow, Brown
 i(5261),	-- Monster - Bow, Gray
 i(5262),	-- Monster - Bow, Dark Brown
-i(5263),	-- Pocket Lint
 i(5264),	-- Complimentary Beer Token
 i(5265),	-- Watered-down Beer
 i(5268),	-- Cracked Silithid Shell

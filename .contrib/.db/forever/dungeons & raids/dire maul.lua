@@ -1054,6 +1054,7 @@ instanceroot(230, {	-- Dire Maul
 						i(18475),	-- Oddly Magical Belt
 						i(18530),	-- Ogre Forged Hauberk
 						i(18482),	-- Ogre Toothpick Shooter
+						i(5263),	-- Pocket Lint
 						i(18495),	-- Redoubt Cloak
 						i(18534),	-- Rod of the Ogre Magi
 						i(18480),	-- Scarab Plate Helm
