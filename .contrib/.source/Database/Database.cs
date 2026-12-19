@@ -109,10 +109,10 @@ namespace ATT
 			var builder = new StringBuilder("Available Accounts");
 			foreach (var account in WoWAccounts)
 			{
-				builder.AppendLine().Append(account.Key);
+				builder.Append(CsvExport.NewLine).Append(account.Key);
 				account.Value.ExportToCSV(directory);
 			}
-			System.IO.File.WriteAllText(Path.Combine(directory, "Account Summary.csv"), builder.ToString());
+			CsvExport.WriteFile(Path.Combine(directory, "Account Summary.csv"), builder.ToString());
 		}
 
 		/// <summary>

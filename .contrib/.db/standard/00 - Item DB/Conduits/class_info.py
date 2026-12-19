@@ -2,7 +2,7 @@ import csv
 from pathlib import Path
 from typing import NamedTuple
 
-WORK_DIR = Path(".contrib", "Parser", "DATAS", "00 - Item DB", "Conduits")
+WORK_DIR = Path(__file__).resolve().parent
 
 
 class SpecXClass(NamedTuple):
@@ -22,7 +22,7 @@ class SetXClasses(NamedTuple):
 
 def build_set_x_classes() -> dict[int, SetXClasses]:
     specs: dict[int, SpecXClass] = {}
-    with open(Path(WORK_DIR, "chrspecialization.csv"), newline="") as csvfile:
+    with open(Path(WORK_DIR, "chrspecialization.csv"), encoding="utf-8", newline="") as csvfile:
         csvreader = csv.reader(csvfile, delimiter=",")
         next(csvreader)
         for row in csvreader:
@@ -31,7 +31,7 @@ def build_set_x_classes() -> dict[int, SetXClasses]:
             specs[spec_id] = SpecXClass(spec_id, class_id)
 
     spec_sets: list[SpecXSet] = []
-    with open(Path(WORK_DIR, "specsetmember.csv"), newline="") as csvfile:
+    with open(Path(WORK_DIR, "specsetmember.csv"), encoding="utf-8", newline="") as csvfile:
         csvreader = csv.reader(csvfile, delimiter=",")
         next(csvreader)
         for _, spec_id_str, set_id_str in csvreader:

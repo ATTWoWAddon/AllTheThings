@@ -7,6 +7,7 @@ on:
     tags-ignore:
       - '**'
     paths:
+      - '.contrib/src/CSVCleaner/tests/**'
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
       - '.contrib/Directory.Build.targets'
@@ -17,6 +18,7 @@ on:
       - '.github/workflows/BuildTools.yml'
   pull_request:
     paths:
+      - '.contrib/src/CSVCleaner/tests/**'
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
       - '.contrib/Directory.Build.targets'
@@ -85,6 +87,19 @@ jobs:
             $outputPath = Join-Path $env:RUNNER_TEMP "parser/$env:ATT_JSON_BACKEND"
             dotnet build .contrib/src/Parser/Parser.csproj --configuration Release -p:Platform=x64 "-p:AttJsonBackend=$env:ATT_JSON_BACKEND" --output $outputPath --nologo
             $buildExitCode = $LASTEXITCODE
+            if ($buildExitCode -eq 0 -and $env:ATT_JSON_BACKEND -eq 'MiniJson') {
+              # Publish while the .NET 10 SDK is pinned. Keep both output directories
+              # outside .tools so the tests use this build without modifying the checkout.
+              $parserPath = Join-Path $outputPath 'Parser.exe'
+              $cleanerBuild = Join-Path $env:RUNNER_TEMP 'wago/build'
+              $cleanerPublish = Join-Path $env:RUNNER_TEMP 'wago/publish'
+              dotnet publish .contrib/src/CSVCleaner/CSVCleaner.csproj --configuration Release -p:Platform=x64 `
+                "-p:WagoParserPath=$parserPath" "-p:OutputPath=$cleanerBuild" --output $cleanerPublish --nologo
+              $buildExitCode = $LASTEXITCODE
+              if ($buildExitCode -eq 0) {
+                & .contrib/src/CSVCleaner/tests/Wago.Build.Tests.ps1 -ParserPath $parserPath
+              }
+            }
           }
           finally {
             try {
@@ -139,6 +154,19 @@ jobs:
           if ($failures.Count -gt 0) {
             throw "$($failures.Count) of $($tests.Count) Parser test suites failed."
           }
+
+      - name: Run Wago CSV tests
+        if: matrix.backend == 'MiniJson'
+        run: |
+          $parserPath = Join-Path $env:RUNNER_TEMP "parser/$env:ATT_JSON_BACKEND/Parser.exe"
+          $publishPath = Join-Path $env:RUNNER_TEMP 'wago/publish'
+          $publishedParser = Join-Path $publishPath 'Parser.exe'
+          if ((Get-FileHash -LiteralPath $publishedParser).Hash -ne (Get-FileHash -LiteralPath $parserPath).Hash) {
+            throw 'CSVCleaner did not publish the Parser.exe built in this job.'
+          }
+          $cleanerPath = Join-Path $publishPath 'CSVCleaner.dll'
+          & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .contrib/src/CSVCleaner/tests/Wago.Tests.ps1 -CleanerPath $cleanerPath
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
   build-csharp-tools:
     name: ${{ matrix.backend == 'SystemTextJson' && 'Build remaining C# tools' || format('Build remaining C# tools ({0})', matrix.backend) }}

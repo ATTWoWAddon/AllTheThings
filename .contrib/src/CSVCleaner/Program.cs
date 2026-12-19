@@ -1,139 +1,123 @@
-using System.Diagnostics;
+using ATT;
 using System.Text;
 using System.Text.RegularExpressions;
 
-if (args.Length == 0)
+// Wago downloads must have an ID column. Other CSV reports may have no ID.
+bool wago = args is ["--wago", ..];
+if (wago) args = args[1..];
+bool formatOnly = args is ["--format-only", ..];
+bool checkOnly = args is ["--check-only", ..];
+bool pruneOlder = wago && args is ["--prune-older", ..];
+bool singleFileMode = formatOnly || checkOnly || pruneOlder;
+if (singleFileMode) args = args[1..];
+
+if (args.Length is < 1 or > 2 || args[0].StartsWith("--", StringComparison.Ordinal)
+	|| (singleFileMode && args.Length != 1))
 {
-	Trace.WriteLine("[0] => CSV File to Clean | [1] (optional) => File containing Regex line(s) for allowed CSV lines");
-	Console.ReadKey();
-	return -1;
+	Console.Error.WriteLine("Usage: CSVCleaner [--wago] <csv> [regex-file]");
+	Console.Error.WriteLine("       CSVCleaner [--wago] (--format-only | --check-only) <csv>");
+	Console.Error.WriteLine("       CSVCleaner --wago --prune-older <versioned-csv>");
+	Console.Error.WriteLine("Wago mode reads table columns from Parser.exe beside CSVCleaner.");
+	return 1;
 }
 
-foreach (var arg in args)
-{
-	Trace.WriteLine($"Argument={arg}");
-}
-
-string filepath = args[0];
-string regexFile = args.Length > 1 ? args[1] : null;
-
-if (!File.Exists(filepath))
-{
-	Trace.WriteLine($"CSV file not found: {filepath}");
-	return -1;
-}
-
-Regex[] regexes = [];
-
-if (regexFile != null && File.Exists(regexFile))
-{
-	regexes = File.ReadAllLines(regexFile)
+string filepath = Path.GetFullPath(args[0]);
+string regexFile = args.Length == 2 ? args[1] : null;
+Regex[] regexes = File.Exists(regexFile)
+	? File.ReadAllLines(regexFile)
 		.Where(l => !string.IsNullOrWhiteSpace(l))
 		.Select(l => new Regex(l, RegexOptions.Compiled))
-		.ToArray();
-}
-else
+		.ToArray()
+	: [];
+
+// Write next to the original so a failed read or write leaves the input intact.
+string temporaryPath = Path.Combine(Path.GetDirectoryName(filepath), $".csv-{Guid.NewGuid():N}.tmp");
+try
 {
-	Trace.WriteLine("Regex file not provided or not found; Regex cleaning skipped.");
-}
-
-string header;
-List<string> lines = [];
-
-using (StreamReader sr = new(filepath))
-{
-	header = ReadRecord(sr);
-
-	string record;
-	while ((record = ReadRecord(sr)) != null)
+	// Accept an optional UTF-8 BOM and reject invalid UTF-8, including after a BOM.
+	using (StreamReader reader = new(filepath, new UTF8Encoding(true, true), detectEncodingFromByteOrderMarks: false))
 	{
-		if (regexes.Length == 0 || regexes.Any(r => r.IsMatch(record)))
+		var records = new CsvRecordReader(reader, wago);
+		string header = records.Text;
+		var schema = wago ? new WagoSchema(filepath, records.Headers) : null;
+
+		// Validate all Wago rows before a regex can hide a malformed record.
+		// Other reports only need their IDs when sorting.
+		bool sortById = !singleFileMode && records.IdIndex >= 0;
+		var data = ReadDataRecords(records, schema, sortById);
+		if (checkOnly || pruneOlder)
 		{
-			lines.Add(record);
+			// The iterator checks each record as it is read. Reach EOF before
+			// deleting any previous build, even when the last row is corrupt.
+			foreach (var _ in data) { }
+			if (pruneOlder) PruneOlderBuilds(filepath);
+			return 0;
+		}
+
+		if (regexes.Length > 0) data = data.Where(row => regexes.Any(regex => regex.IsMatch(row.Text)));
+		if (sortById) data = data.OrderBy(row => row.Id);
+
+		using var output = new FileStream(temporaryPath, FileMode.CreateNew, FileAccess.Write);
+		const string csvNewLine = "\r\n";
+		Regex fieldLineEndings = new(@"(?<!\r)\n|\r(?!\n)");
+		using StreamWriter writer = new(output, new UTF8Encoding(false, true)) { NewLine = csvNewLine };
+		writer.WriteLine(fieldLineEndings.Replace(header, csvNewLine));
+		foreach (var row in data)
+		{
+			writer.WriteLine(fieldLineEndings.Replace(row.Text, csvNewLine));
 		}
 	}
+
+	File.Move(temporaryPath, filepath, overwrite: true);
+	return 0;
+}
+catch (Exception ex) when (ex is IOException or InvalidDataException or UnauthorizedAccessException or DecoderFallbackException or BadImageFormatException)
+{
+	Console.Error.WriteLine($"{filepath}: {ex.Message}");
+	return 1;
+}
+finally
+{
+	if (File.Exists(temporaryPath)) File.Delete(temporaryPath);
 }
 
-if (header == null)
+static IEnumerable<(string Text, long Id)> ReadDataRecords(CsvRecordReader records, WagoSchema schema, bool sortById)
 {
-	Trace.WriteLine("CSV file is empty.");
-	return -1;
-}
-
-int idIndex = SplitCsv(header)
-	.FindIndex(h => h.Trim().Equals("ID", StringComparison.OrdinalIgnoreCase));
-
-IEnumerable<string> sorted = lines;
-
-if (idIndex < 0)
-{
-	Trace.WriteLine("No 'ID' column found in header; sorting skipped.");
-}
-else
-{
-	// OrderBy is stable; lines with a missing/non-numeric ID go last
-	sorted = lines
-		.Select(l =>
-		{
-			var fields = SplitCsv(l);
-			long id = idIndex < fields.Count && long.TryParse(fields[idIndex].Trim(), out long v)
-				? v
-				: long.MaxValue;
-			return (Line: l, Id: id);
-		})
-		.OrderBy(x => x.Id)
-		.Select(x => x.Line);
-}
-
-StringBuilder sb = new();
-sb.AppendLine(header);
-foreach (string l in sorted)
-{
-	sb.AppendLine(l);
-}
-
-File.WriteAllText(filepath, sb.ToString());
-
-return 0;
-
-// Splits one CSV line, respecting quoted fields and "" escapes
-static List<string> SplitCsv(string line)
-{
-	List<string> fields = [];
-	StringBuilder cur = new();
-	bool inQuotes = false;
-
-	for (int i = 0; i < line.Length; i++)
+	while (records.Read())
 	{
-		char c = line[i];
-		if (inQuotes)
+		long id = 0;
+		if (schema != null)
 		{
-			if (c == '"' && i + 1 < line.Length && line[i + 1] == '"') { cur.Append('"'); i++; }
-			else if (c == '"') inQuotes = false;
-			else cur.Append(c);
+			id = schema.ValidateRow(records);
 		}
-		else if (c == '"') inQuotes = true;
-		else if (c == ',') { fields.Add(cur.ToString()); cur.Clear(); }
-		else cur.Append(c);
+		else if (sortById && (records.IdIndex >= records.Fields.Count
+			|| !long.TryParse(records.Fields[records.IdIndex].Trim(), out id)))
+		{
+			// Non-Wago reports keep missing or invalid IDs at the end of the stable sort.
+			id = long.MaxValue;
+		}
+		yield return (records.Text, id);
 	}
-	fields.Add(cur.ToString());
-	return fields;
 }
 
-// Reads one CSV record, joining physical lines while inside an open quoted value
-static string ReadRecord(StreamReader sr)
+static void PruneOlderBuilds(string filepath)
 {
-	string line = sr.ReadLine();
-	if (line == null) return null;
-
-	StringBuilder sb = new(line);
-	int quotes = line.Count(c => c == '"');
-
-	// Odd quote count => still inside a quoted value
-	while (quotes % 2 != 0 && (line = sr.ReadLine()) != null)
+	var target = ParseWagoFilename(filepath)
+		?? throw new InvalidDataException("Expected Table[.locale].major.minor.patch.build.csv for cleanup.");
+	foreach (string path in Directory.EnumerateFiles(Path.GetDirectoryName(filepath), "*.csv"))
 	{
-		sb.Append(Environment.NewLine).Append(line);
-		quotes += line.Count(c => c == '"');
+		if (ParseWagoFilename(path) is not { } candidate) continue;
+		if (!candidate.Stem.Equals(target.Stem, StringComparison.OrdinalIgnoreCase)) continue;
+		if (candidate.Build < target.Build) File.Delete(path);
 	}
-	return sb.ToString();
+}
+
+static (string Stem, Version Build)? ParseWagoFilename(string path)
+{
+	// Match the whole filename so backups and other locales cannot be pruned.
+	// Version compares all four components numerically, including 9 vs. 10.
+	var match = Regex.Match(Path.GetFileName(path),
+		@"\A(?<stem>[A-Za-z][A-Za-z0-9_]*(?:\.[a-z]{2}[A-Z]{2})?)\.(?<build>[0-9]+(?:\.[0-9]+){3})\.csv\z");
+	if (!match.Success || !Version.TryParse(match.Groups["build"].Value, out var build)) return null;
+	return (match.Groups["stem"].Value, build);
 }

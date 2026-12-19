@@ -20,7 +20,41 @@
     <PlatformTarget>x64</PlatformTarget>
     <VerifyReferenceAotCompatibility>true</VerifyReferenceAotCompatibility>
   </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Shared\CsvRecordReader.cs" Link="Shared\CsvRecordReader.cs" />
+  </ItemGroup>
   <Target Name="ValidateCSVCleanerPlatform" BeforeTargets="PrepareForBuild">
     <Error Condition="'$(Platform)' != 'x64'" Text="CSVCleaner supports only the x64 platform in this revision." />
+  </Target>
+  <!-- Resolve CI overrides relative to the project, just like MSBuild item paths.
+    Compare absolute paths so Clean cannot mistake either input for an output. -->
+  <PropertyGroup>
+    <_DeployedWagoParser>$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '..', '..', '.tools', 'Parser.exe'))</_DeployedWagoParser>
+    <WagoParserPath Condition="'$(WagoParserPath)' == ''">$(_DeployedWagoParser)</WagoParserPath>
+    <_WagoParserSource>$([MSBuild]::NormalizePath('$(MSBuildProjectDirectory)', '$(WagoParserPath)'))</_WagoParserSource>
+  </PropertyGroup>
+  <!-- An earlier build may have recorded today's input as a copied output.
+    Both incremental builds and explicit cleans delete files from that list. -->
+  <Target Name="ProtectWagoParserInputs" BeforeTargets="PrepareForBuild;CoreClean"
+          Condition="'$(DesignTimeBuild)' != 'true' And Exists('$(IntermediateOutputPath)$(CleanFile)')">
+    <ReadLinesFromFile File="$(IntermediateOutputPath)$(CleanFile)">
+      <Output TaskParameter="Lines" ItemName="_PreviousCleanerOutputs" />
+    </ReadLinesFromFile>
+    <ItemGroup>
+      <_CleanerOutputs Include="@(_PreviousCleanerOutputs)" Exclude="$(_DeployedWagoParser);$(_WagoParserSource)" />
+    </ItemGroup>
+    <WriteLinesToFile File="$(IntermediateOutputPath)$(CleanFile)" Lines="@(_CleanerOutputs)" Overwrite="true"
+                      Condition="'@(_CleanerOutputs->Count())' != '@(_PreviousCleanerOutputs->Count())'" />
+  </Target>
+  <Target Name="IncludeWagoParser" BeforeTargets="AssignTargetPaths">
+    <PropertyGroup>
+      <_WagoParserOutput>$([MSBuild]::NormalizePath('$(TargetDir)', 'Parser.exe'))</_WagoParserOutput>
+    </PropertyGroup>
+    <!-- A different Parser can have an older timestamp than a previous build. -->
+    <ItemGroup>
+      <None Include="$(_WagoParserSource)" Link="Parser.exe" CopyToPublishDirectory="IfDifferent">
+        <CopyToOutputDirectory Condition="'$(_WagoParserOutput)' != '$(_DeployedWagoParser)' And '$(_WagoParserOutput)' != '$(_WagoParserSource)'">IfDifferent</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
   </Target>
 </Project>
