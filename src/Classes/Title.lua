@@ -3,8 +3,8 @@ local _, app = ...
 local L = app.L;
 
 -- Blizzard
-local GetTitleName, UnitName, CALENDAR_PLAYER_NAME, IsTitleKnown, GetNumTitles
-	= GetTitleName, UnitName, CALENDAR_PLAYER_NAME, IsTitleKnown, GetNumTitles
+local GetTitleName, GetUnitName, CALENDAR_PLAYER_NAME, IsTitleKnown, GetNumTitles
+	= GetTitleName, GetUnitName, CALENDAR_PLAYER_NAME, IsTitleKnown, GetNumTitles
 
 -- Module
 
@@ -102,7 +102,7 @@ app.CreateTitle = app.CreateClass("Title", "titleID", {
 		return Colorize(t.name, app.Colors.Account)
 	end,
 	name = function(t)
-		local name = StylizePlayerTitle(t.titleName, t.style, UnitName("player"))
+		local name = StylizePlayerTitle(t.titleName, t.style, GetUnitName("player"))
 		t.name = name
 		return name
 	end,

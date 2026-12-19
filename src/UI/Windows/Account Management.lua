@@ -74,9 +74,6 @@ app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, acco
 end)
 -- Module locals
 local AddonMessagePrefix, MESSAGE_HANDLERS, EnableBattleNet = "ATTSYNC", {}, true;
-local RegionalUniqueNamesEnabled = RegionalUniqueNamesEnabled;
--- Resolve native whisper name semantics once for this module.
-local HasRegionalUniqueNames = RegionalUniqueNamesEnabled and RegionalUniqueNamesEnabled() or false;
 local uid, pendingReceiveChunksForUser, pendingSendChunksForUser, pendingSendResponsesForUser = 1, {}, {}, {};
 local function ProcessSendChunks()
 	local any;
@@ -275,11 +272,20 @@ local function SendMessageChunks(method, target, detail, msg, chunksize)
 end
 --- Logical character identifier, native whisper name, or Battle.net game-account ID.
 ---@alias ATTAccountTransportKey string|number
+--- Confirmed regional names keep their exact spelling when the lookup key is insufficient.
+---@alias ATTLinkedCharacters table<ATTAccountTransportKey, boolean|string>
 
 local GetCharacterWhisperTarget;
 local function _SendAddonMessage(target, msg)
 	DebugPrint("SEND.MSG",target,msg:len(),msg:sub(1, 500))
 	C_ChatInfo.SendAddonMessage(AddonMessagePrefix, msg, "WHISPER", target);
+end
+--- Use the exact sender or a resolved name as the key for both the whisper and its acknowledgements.
+---@param target string # Native whisper address.
+---@param detail string? # Queue label.
+---@param msg string|string[] # Message or commands to send.
+local function SendWhisper(target, detail, msg)
+	SendMessageChunks(_SendAddonMessage, target, detail, msg, 255);
 end
 --- Sends an account-sync whisper, queuing chunks when the message exceeds the payload limit.
 --- Regionally unique names use native full names before the queue key is chosen.
@@ -287,7 +293,7 @@ end
 ---@param detail string|nil # Label shown for queued messages.
 ---@param msg string|string[] # Message text or commands to encode.
 local function SendAddonMessage(target, detail, msg)
-	SendMessageChunks(_SendAddonMessage, GetCharacterWhisperTarget(target), detail, msg, 255);
+	SendWhisper(GetCharacterWhisperTarget(target), detail, msg);
 end
 local function _SendBattleNetMessage(target, msg)
 	DebugPrint("SEND.NET",target,msg:len(),msg:sub(1, 500))
@@ -314,15 +320,18 @@ end
 local function CamelCaseName(str)
 	if not str or str == "" then return str; end
 	str = TrimString(str):lower();
-	return str:gsub("(%a)([%w]*)", function(first, rest)
+	-- Pass only the name to callers. The replacement count from gsub is not part of a link.
+	str = str:gsub("(%a)([%w]*)", function(first, rest)
 		return first:upper() .. rest;
 	end);
+	return str;
 end
 --- Saved character record containing identity, a derived Identifier, and account-sync metadata.
 --- Read and updated by Summary serialization and linked-character lookups.
 ---@class ATTAccountCharacter: ATTCharacterIdentity
----@field Identifier? string # Cached normalized name-realm identifier.
+---@field Identifier? string # Normalized lookup key. A regional name needs no realm suffix.
 ---@field battleTag? string # Battle tag of the character's account.
+---@field gameAccountID? integer # Session-local Battle.net address, cleared when offline.
 ---@field factionID? FactionID # Character faction ID.
 ---@field lvl? number # Character level.
 ---@field classID? ClassID # Character class ID.
@@ -331,15 +340,27 @@ end
 ---@field lastPlayed? number # Timestamp of the character's last login or update.
 ---@field Deaths? number # Recorded character death count.
 
---- Builds a name-realm identifier while preserving spaces within complete names.
---- An explicit realm argument keeps the entire name; missing realms use the current realm.
+--- A regional name is the entire address only when the client hides realms.
+---@return boolean? enabled
+local function UsesNativeNames()
+	return app.HasRegionalUniqueNames and CurrentCharacter and CurrentCharacter.realm == "";
+end
+
+--- Build a lookup key while preserving spaces within complete names.
+--- An explicit realm argument keeps the entire name. Missing realms default to the current realm.
 ---@param identifier string|number|nil # Complete name or combined identifier; non-strings are rejected.
 ---@param ... string|nil # Optional explicit realm, including nil for the current realm.
----@return string|nil identifier # Normalized name followed by a realm without spaces.
----@return string|nil name # Normalized complete name without the realm suffix.
+---@return string? identifier # Normalized name with a realm only when applicable.
+---@return string? name # Complete name, retaining the native spelling on realm-less clients.
 local function NormalizeLinkedCharacterIdentifier(identifier, ...)
 	if type(identifier) ~= "string" or identifier == "" then return; end
 	local name, realm = identifier, ...;
+	if UsesNativeNames() and (realm == nil or (type(realm) == "string" and not realm:find("%S"))) then
+		-- A hyphen in a native surname is not a realm separator.
+		name = TrimString(name);
+		if name ~= "" then return CamelCaseName(name), name; end
+		return;
+	end
 	if select("#", ...) == 0 then
 		identifier = TrimString(identifier);
 		name = identifier;
@@ -366,13 +387,35 @@ local function NormalizeLinkedCharacterIdentifier(identifier, ...)
 	end
 	return name .. "-" .. realm:gsub("%s+", ""), name;
 end
+--- Derive the current lookup key without mistaking an old first-name/surname pair for a full name.
+---@param character ATTAccountCharacter # GUID-keyed character record.
+---@return string? key
+local function GetSavedCharacterIdentifier(character)
+	if not UsesNativeNames() then return (NormalizeLinkedCharacterIdentifier(character.name, character.realm)); end
+	local name = character.name;
+	if type(name) ~= "string" then return; end
+	if character.realm and character.realm ~= "" and not name:find("%S%s+%S") then return; end
+	return (NormalizeLinkedCharacterIdentifier(name));
+end
+
+--- Keep the exact spelling when a boolean link would lose it or resemble an old name-realm key.
+---@param links ATTLinkedCharacters
+---@param key string # Normalized lookup key.
+---@param name string # Complete name supplied by the user or the saved character.
+local function SaveNativeLink(links, key, name)
+	links[key] = (name ~= key or name:find("-", 1, true)) and name or true;
+end
+
 --- Maps logical identifiers to regionally unique native full names, preserving native spelling.
---- Without regional unique names, identifiers pass through unchanged; numeric IDs always pass through.
+--- Numeric IDs and traditional name-realm identifiers pass through unchanged.
+---@overload fun(identifier: string): string
+---@overload fun(identifier: number): number
 ---@param identifier ATTAccountTransportKey # Native full name, ATT name-realm identifier, or Battle.net game-account ID.
 ---@return ATTAccountTransportKey target # Whisper recipient with original native spelling; numeric IDs pass through.
 GetCharacterWhisperTarget = function(identifier)
-	if not HasRegionalUniqueNames or type(identifier) ~= "string" then return identifier; end
+	if not app.HasRegionalUniqueNames or type(identifier) ~= "string" then return identifier; end
 	identifier = TrimString(identifier);
+	if UsesNativeNames() then return identifier; end
 	local normalizedIdentifier = NormalizeLinkedCharacterIdentifier(identifier);
 	local knownName;
 	for _,character in pairs(CharacterData) do
@@ -389,24 +432,62 @@ GetCharacterWhisperTarget = function(identifier)
 	local name = TrimString(identifier:match("^[^-]+"));
 	return knownName or name or identifier;
 end
-local function AddCharacterLookup(characterByInfo, character)
-	local identifier = NormalizeLinkedCharacterIdentifier(character.name, character.realm)
-	if identifier then
-		characterByInfo[identifier] = character
+--- Index names once per broadcast or list rebuild. A reconnect can change the local region.
+---@param target? string # When checking a single sender only track that name.
+---@return table<string, ATTAccountCharacter|false> matches # False blocks a known foreign or ambiguous name.
+local function IndexLinkedCharacters(target)
+	local matches = {};
+	local regional = UsesNativeNames();
+	for _,character in pairs(CharacterData) do
+		-- A Summary invalidates this key when a character changes name or realm.
+		if not character.Identifier then character.Identifier = GetSavedCharacterIdentifier(character); end
+		local key = character.Identifier;
+		if key and (not target or key == target) then
+			if regional then
+				matches[key] = app.SelectRegionalCharacter(matches[key], character);
+			else
+				matches[key] = character;
+			end
+		end
 	end
-	if character.guid then
-		characterByInfo[character.guid] = character
-	end
+	return matches;
 end
+
+--- Resolve a link for the list, manual checks, and automatic sync.
+---@param key ATTAccountTransportKey # Numeric Battle.net IDs use a separate transport.
+---@param matches? table<string, ATTAccountCharacter|false> # Shared lookup for a batch.
+---@return string? address # Nil for disabled, ambiguous, or foreign-region links.
+---@return ATTAccountCharacter? character # A saved match can supply a Battle.net address.
+local function ResolveCharacterLink(key, matches)
+	local value = LinkedCharacters[key];
+	if not value or type(key) ~= "string" then return; end
+	local address = key;
+	if UsesNativeNames() then
+		if type(value) == "string" then
+			if CamelCaseName(value) ~= key then return; end
+			address = value;
+		elseif key:find("-", 1, true) then
+			-- A boolean entry could still be Name-Realm. Wait for evidence or an explicit relink.
+			return;
+		end
+	end
+	local character = (matches or IndexLinkedCharacters(key))[key];
+	if character == false then return; end
+	return address, character or CharacterData[key];
+end
+
 --- Checks whether a sender is allowed by the explicit or implicit linked-character entries.
 --- Regionally unique senders match allowed native names using the logical links' normalization.
 ---@param identifier ATTAccountTransportKey # Character sender name or Battle.net game-account ID.
 ---@return boolean linked
 local function IsLinkedCharacter(identifier)
+	if type(identifier) == "string" and UsesNativeNames() then
+		return ResolveCharacterLink(CamelCaseName(identifier)) ~= nil;
+	end
 	if LinkedCharacters[identifier] then return true end
 	local fullIdentifier, shortIdentifier = NormalizeLinkedCharacterIdentifier(identifier);
 	if (fullIdentifier and LinkedCharacters[fullIdentifier]) or (shortIdentifier and LinkedCharacters[shortIdentifier]) then return true; end
-	if HasRegionalUniqueNames and type(identifier) == "string" then
+	if app.HasRegionalUniqueNames and type(identifier) == "string" then
 		local nativeName = CamelCaseName(identifier);
 		for linked,allowed in pairs(LinkedCharacters) do
 			if allowed and type(linked) == "string" and CamelCaseName(GetCharacterWhisperTarget(linked)) == nativeName then return true; end
@@ -416,7 +497,7 @@ local function IsLinkedCharacter(identifier)
 end
 local function UpdateBattleTags()
 	-- Attempt to cache each character's battleTag if it is missing.
-	if C_BattleNet then
+	if C_BattleNet and C_BattleNet.GetAccountInfoByGUID then
 		for guid,character in pairs(CharacterData) do
 			if character.battleTag == "TAG" then
 				character.battleTag = nil
@@ -429,66 +510,46 @@ local function UpdateBattleTags()
 		end
 	end
 end
+--- Refresh session-only game account IDs without changing any explicit links.
+---@return nil
 local function UpdateOnlineAccounts()
 	wipe(OnlineAccounts);
-	if C_BattleNet then
-		for guid,character in pairs(CharacterData) do
-			local gameAccountInfo = C_BattleNet.GetGameAccountInfoByGUID(guid);
-			if gameAccountInfo then
-				local gameAccountID = gameAccountInfo.gameAccountID;
-				if gameAccountID then
-					--print(character.text, gameAccountID);
-					character.gameAccountID = gameAccountID;
-					SilentlyLinkedCharacters[gameAccountID] = true;
-					if character ~= CurrentCharacter and guid ~= app.GUID then
-						OnlineAccounts[gameAccountID] = character;
-					end
-				end
-			end
+	-- Remove stale implicit IDs, keeping the player's BattleTag and the saved link table intact.
+	for id in pairs(SilentlyLinkedCharacters) do
+		if type(id) == "number" then SilentlyLinkedCharacters[id] = nil; end
+	end
+	local lookup = C_BattleNet and C_BattleNet.GetGameAccountInfoByGUID;
+	for guid,character in pairs(CharacterData) do
+		local account = lookup and lookup(guid);
+		local id = account and account.gameAccountID;
+		character.gameAccountID = id;
+		if id then
+			SilentlyLinkedCharacters[id] = true;
+			if character ~= CurrentCharacter and guid ~= app.GUID then OnlineAccounts[id] = character; end
 		end
 	end
 end
 
-local function SendCharacterMessage(character, detail, msg)
-	if character then
-		local gameAccountID = character.gameAccountID;
-		if SendGameData and gameAccountID and EnableBattleNet then
-			SendBattleNetMessage(gameAccountID, detail, msg);
-		else
-			local identifier = character.Identifier or NormalizeLinkedCharacterIdentifier(character.name, character.realm)
-			character.Identifier = identifier
-			SendAddonMessage(identifier, detail, msg);
-		end
+--- Use the online account when possible. Character whispers cannot cross regions.
+---@param character ATTAccountCharacter # Saved identity and current session transport.
+---@param detail string? # Queue label.
+---@param msg string|string[] # Message or commands to send.
+---@param matches? table<string, ATTAccountCharacter|false> # Names resolved for this broadcast.
+local function SendCharacterMessage(character, detail, msg, matches)
+	if SendGameData and character.gameAccountID and EnableBattleNet then
+		SendBattleNetMessage(character.gameAccountID, detail, msg);
+		return;
 	end
+	local native = UsesNativeNames();
+	local key = character.Identifier or GetSavedCharacterIdentifier(character);
+	if not key then return; end
+	if native and (matches or IndexLinkedCharacters(key))[key] ~= character then return; end
+	SendAddonMessage(native and character.name or key, detail, msg);
 end
 local function GetSyncIdentityToken()
 	local battleTag = CurrentCharacter and CurrentCharacter.battleTag;
 	if battleTag and battleTag ~= "" then return battleTag; end
 	return CurrentCharacter and CurrentCharacter.guid or UNKNOWN;
-end
-local function FindCharacterInfo(characterLookup)
-	if not characterLookup then return end
-
-	local identifier
-	if type(characterLookup) == "string" then
-		identifier = NormalizeLinkedCharacterIdentifier(characterLookup)
-	elseif type(characterLookup) == "table" then
-		identifier = NormalizeLinkedCharacterIdentifier(characterLookup.name, characterLookup.realm)
-		if not identifier or identifier == "" then
-			app.print("Failed to determine Identifier from lookup:",characterLookup,"[",characterLookup.name,characterLookup.realm,"]")
-			return
-		end
-	else
-		DebugPrint("Unsupported value type for FindCharacterGuid:",characterLookup,type(characterLookup))
-		return
-	end
-
-	for guid,character in pairs(CharacterData) do
-		local charIdentifier = character.Identifier or NormalizeLinkedCharacterIdentifier(character.name, character.realm)
-		character.Identifier = charIdentifier
-		if identifier == charIdentifier then return character end
-	end
-	DebugPrint("No Character data found for lookup:",characterLookup)
 end
 local function BroadcastMessage(detail, msg)
 	-- Update the last played timestamp. This ensures the sync process does NOT destroy unsaved progress on this character.
@@ -498,31 +559,21 @@ local function BroadcastMessage(detail, msg)
 	UpdateBattleTags();
 	UpdateOnlineAccounts();
 
-	-- Check for online accounts and send them the check message.
-	local sent = {};
-	for guid,character in pairs(OnlineAccounts) do
-		DebugPrint("Broadcast.Online",guid,character.guid,character.name,character.realm)
-		SendCharacterMessage(character, detail, msg)
-		sent[character.guid or guid] = true
-		if character.Identifier then
-			sent[character.Identifier] = true
-		end
+	-- Deduplicate by saved record. Names alone can also identify a character in another region.
+	local matches, sent = IndexLinkedCharacters(), {};
+	for _,character in pairs(OnlineAccounts) do
+		SendCharacterMessage(character, detail, msg, matches);
+		sent[character] = true;
 	end
 
-	-- Send to any explicitly linked-allowed accounts.
-	for identifier,allowed in pairs(LinkedCharacters) do
-		if allowed then
-			local character = FindCharacterInfo(identifier)
+	for key in pairs(LinkedCharacters) do
+		local address, character = ResolveCharacterLink(key, matches);
+		if address and not sent[character] then
 			if character then
-				DebugPrint("Broadcast.Linked",identifier,character.guid,character.name,character.realm)
-				local guid = character.guid;
-				if guid and not sent[guid] then
-					SendCharacterMessage(character, detail, msg);
-					sent[guid] = true;
-				end
-			elseif not sent[identifier] then
-				sent[identifier] = true;
-				SendAddonMessage(identifier, detail, msg);
+				SendCharacterMessage(character, detail, msg, matches);
+				sent[character] = true;
+			else
+				SendAddonMessage(address, detail, msg);
 			end
 		end
 	end
@@ -1726,7 +1777,8 @@ MESSAGE_HANDLERS.linked = function(self, sender, content, responses)
 		-- Update Battle.net stuff.
 		UpdateBattleTags();
 		UpdateOnlineAccounts();
-		SendCharacterMessage(character, text, "check," .. GetSyncIdentityToken());
+		-- A first link has no saved whisper address yet. Reply on the sender's existing transport.
+		responses[#responses+1] = { detail = text, msg = "check," .. GetSyncIdentityToken() };
 	else
 		app.print("Already linked with " .. (character.text or guid) .. ".");
 	end
@@ -2092,23 +2144,20 @@ local function OnClickForLinkedAccount(row, button)
 			row:GetParent():GetParent():Rebuild();
 		end);
 	else
-		--print("SynchronizeWithLinkedCharacter", identifier);
-
-		-- Cache characters by their names.
-		local characterByInfo = {};
-		for guid,character in pairs(CharacterData) do
-			AddCharacterLookup(characterByInfo, character);
+		local address, character = ResolveCharacterLink(identifier);
+		if not address then
+			app.print(identifier, L.ACCOUNT_MANAGEMENT_ADD_LINKED, L.ACCOUNT_MANAGEMENT_LINK_CHARACTER_POPUP);
+			return true;
 		end
 
 		-- Update the last played timestamp. This ensures the sync process does NOT destroy unsaved progress on this character.
 		CurrentCharacter.lastPlayed = time();
 
 		-- Now send to any explicitly linked accounts.
-		local character = characterByInfo[identifier];
 		if character then
 			SendCharacterMessage(character, character.text, "check," .. GetSyncIdentityToken());
 		else
-			SendAddonMessage(identifier, "Check " .. identifier, "check," .. GetSyncIdentityToken());
+			SendAddonMessage(address, "Check " .. identifier, "check," .. GetSyncIdentityToken());
 		end
 		row:GetParent():GetParent():Rebuild();
 	end
@@ -2427,7 +2476,7 @@ app:CreateWindow("Account Management", {
 		end
 		handlers.CHAT_MSG_ADDON = function(self, prefix, datastring, channel, sender)
 			if prefix ~= AddonMessagePrefix or not datastring or channel ~= "WHISPER" then return; end
-			ProcessAddonMessageMethod(self, SendAddonMessage, sender, datastring);
+			ProcessAddonMessageMethod(self, SendWhisper, sender, datastring);
 		end
 
 		local options = {
@@ -2445,11 +2494,18 @@ app:CreateWindow("Account Management", {
 				OnClick = function(row, button)
 					app:ShowPopupDialogWithEditBox(L.ACCOUNT_MANAGEMENT_LINK_CHARACTER_POPUP, "", function(cmd)
 						if cmd and cmd ~= "" then
-							local fullIdentifier, shortIdentifier = NormalizeLinkedCharacterIdentifier(cmd);
-							cmd = fullIdentifier or shortIdentifier;
-							if cmd then
-								LinkedCharacters[cmd] = true;
-								SendAddonMessage(cmd, "Link " .. cmd, "link," .. GetSyncIdentityToken());
+							local key, name = NormalizeLinkedCharacterIdentifier(cmd);
+							if key and name then
+								local address = key;
+								if UsesNativeNames() then
+									-- A second link differing only in case should retain the original spelling.
+									local saved = LinkedCharacters[key];
+									address = type(saved) == "string" and CamelCaseName(saved) == key and saved or name;
+									SaveNativeLink(LinkedCharacters, key, address);
+								else
+									LinkedCharacters[key] = true;
+								end
+								SendAddonMessage(address, "Link " .. key, "link," .. GetSyncIdentityToken());
 							end
 							self:Rebuild();
 						end
@@ -2558,14 +2614,11 @@ app:CreateWindow("Account Management", {
 				g = {},
 				OnUpdate = function(data)
 					local g = data.g;
-					local characterByInfo = {};
 					wipe(g);
-					for guid,character in pairs(CharacterData) do
-						AddCharacterLookup(characterByInfo, character);
-					end
+					local matches = IndexLinkedCharacters();
 					for identifier,allowed in pairs(LinkedCharacters) do
 						if allowed then
-							local character = characterByInfo[identifier];
+							local address, character = ResolveCharacterLink(identifier, matches);
 							if character then
 								tinsert(g, app.CreateUnit(character.guid, {
 									datalink = identifier,
@@ -2575,8 +2628,8 @@ app:CreateWindow("Account Management", {
 									parent = data,
 								}));
 							else
-								tinsert(g, app.CreateRawText(identifier, {
-									text = identifier,
+								tinsert(g, app.CreateRawText(address or identifier, {
+									text = address or identifier,
 									datalink = identifier,
 									OnClick = OnClickForLinkedAccount,
 									OnTooltip = OnTooltipForLinkedAccount,
@@ -2652,12 +2705,10 @@ app:CreateWindow("Account Management", {
 		CurrentCharacter = app.CurrentCharacter;
 		EnableBattleNet = settings.EnableBattleNet;
 
-		-- Delete some things I thought were going to be useful but AREN'T THANKS BLIZZARD.
-		-- We do actually use gameAccountID, but its value changes between game sessions and is unreliable.
+		-- Rebuild lookup keys before AutoSync. UpdateOnlineAccounts refreshes all session IDs.
 		for guid,character in pairs(CharacterData) do
-			character.Identifier = NormalizeLinkedCharacterIdentifier(character.name, character.realm);
+			character.Identifier = GetSavedCharacterIdentifier(character);
 			character.bnetAccountID = nil;
-			character.gameAccountID = nil;
 		end
 
 		-- Setup the saved variable for Linked Characters

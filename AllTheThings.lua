@@ -1998,21 +1998,19 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 	app.AddEventHandler("OnLoad", function()
 		local myGUID = app.GUID;
 		local myName, myRealm = currentCharacter.name, currentCharacter.realm;
-		local myRegex = "%|cff[A-z0-9][A-z0-9][A-z0-9][A-z0-9][A-z0-9][A-z0-9]"..myName.."%-"..myRealm.."%|r";
-		local otherName, otherRealm, otherText;
 		local toClean;
-		for guid,character in pairs(characterData) do
-			-- simple check on name/realm first
-			otherName = character.name;
-			otherRealm = character.realm;
-			otherText = character.text;
-			if guid ~= myGUID then
-				if otherName == myName and otherRealm == myRealm then
-					if toClean then toClean[#toClean+1] = guid
-					else toClean = { guid } end
-				elseif otherText and otherText:match(myRegex) then
-					if toClean then toClean[#toClean+1] = guid
-					else toClean = { guid } end
+		-- Names can repeat across regions. Without a realm only the current GUID is reliable.
+		if myName and myName ~= "" and myRealm and myRealm ~= "" then
+			local fullName = myName .. "-" .. myRealm;
+			for guid,character in pairs(characterData) do
+				local matches = character.name == myName and character.realm == myRealm;
+				-- A stale label can outlive a transfer. Use it only if both saved fields are missing.
+				if not character.name and not character.realm and character.text then
+					matches = character.text:match("^|cff%x%x%x%x%x%x(.*)|r$") == fullName;
+				end
+				if matches and guid ~= myGUID then
+					toClean = toClean or {};
+					toClean[#toClean+1] = guid;
 				end
 			end
 		end

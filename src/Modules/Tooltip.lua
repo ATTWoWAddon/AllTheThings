@@ -229,8 +229,8 @@ local function SafeGetName(tooltip)
 	return ""
 end
 
--- Server GUID
-local ServerUID = select(2, ("-"):split(app.GUID));
+-- Forever hides player realms. Keep the debug layer without inferring a realm from the player GUID.
+local ServerUID = not app.IsForever and select(2, ("-"):split(app.GUID));
 
 -- Player Tooltip Functions
 local PLAYER_TOOLTIPS = {
@@ -1331,7 +1331,7 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 				end
 			end
 			if server_id and zone_uid and app.Settings:GetTooltipSetting("Layer") then
-				self:AddDoubleLine(L.LAYER, app.Modules.Color.Colorize((ServerUID ~= server_id and (server_id .. "-") or "") .. zone_uid, app.Colors.White));
+				self:AddDoubleLine(L.LAYER, app.Modules.Color.Colorize((ServerUID and ServerUID ~= server_id and (server_id .. "-") or "") .. zone_uid, app.Colors.White));
 			end
 		end
 		AttachTypicalSearchResults(self, "npcID", npc_id)
