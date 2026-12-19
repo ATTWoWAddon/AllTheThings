@@ -1316,13 +1316,15 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 	elseif t == "Creature" or t == "Vehicle" then
 		if InCombatLockdown() and app.Settings:GetTooltipSetting("DisplayInCombatExceptNPCs") then return end
 		-- Forever and retail 12.1.7+ obfuscate the spawn timestamp and the layer in NPC GUIDs, so Alive/Spawned/Layer give nonsense there
-		if not app.SpawnGUIDsObfuscated then
-			if spawn_uid then
+		-- (still shown while debugging, to check whether Blizzard ever reverts it)
+		if not app.SpawnGUIDsObfuscated or app.Debugging then
+			local spawnBits = spawn_uid and tonumber(spawn_uid:sub(5), 16);
+			if spawnBits then
 				local showAliveTime = app.Settings:GetTooltipSetting("Alive");
 				local showSpawnTime = app.Settings:GetTooltipSetting("Spawned");
 				if showAliveTime or showSpawnTime then
 					local serverTime = GetServerTime();
-					local spawnTime = (serverTime - (serverTime % 2^23)) + bit.band(tonumber(spawn_uid:sub(5), 16), 0x7fffff);
+					local spawnTime = (serverTime - (serverTime % 2^23)) + bit.band(spawnBits, 0x7fffff);
 					if spawnTime > serverTime then spawnTime = spawnTime - ((2^23) - 1); end
 					if showAliveTime then self:AddDoubleLine(L.ALIVE, app.Modules.Color.Colorize(timeFormatter:Format(serverTime - spawnTime), app.Colors.White)); end
 					if showSpawnTime then self:AddDoubleLine(L.SPAWNED, app.Modules.Color.Colorize(date(app.Settings:GetTooltipSetting("DateFormat"), spawnTime), app.Colors.White)); end
