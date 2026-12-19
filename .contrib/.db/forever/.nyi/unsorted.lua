@@ -23,4 +23,6 @@ root(ROOTS.Unsorted, {
 	i(282700),	-- Shadow Scalper
 	i(284270),	-- Ancient Giant's Gaze
 	i(286645),	-- Reforged Atal'ai Spear
+	-- Not a reward of An Epic Ride (Undead) 99211; source unknown
+	i(265840),	-- Purple Skeletal Horse (MOUNT!)
 });
