@@ -204,6 +204,27 @@ local function CreateBattlePetExtras(previous)
 	cb.SettingsOption.tooltip = tooltip;
 	cb.SettingsOption.IsChanged = function() return settings.IsSettingChanged(setting) end
 	AlignAfter(cb, previous);
+
+	-- Battle Pets can also be tracked until a copy (or with Max Copies, every copy) is level 25 and Rare
+	if not (C_PetJournal and C_PetJournal.GetPetStats) then return end
+	local progressionSetting = "Track:BattlePetMaxProgression";
+	local progressionLabel = rawget(L, "BATTLE_PETS_MAX_PROGRESSION_CHECKBOX") or "Max Level & Rare";
+	local progressionTooltip = rawget(L, "BATTLE_PETS_MAX_PROGRESSION_CHECKBOX_TOOLTIP")
+		or "Enable this to also track whether your battle pets are level 25 and Rare.\n\nOn its own, a species is done once one copy is level 25 and Rare. Together with Max Copies, every copy up to the most the game allows has to be level 25 and Rare.\n\nA species still counts once toward your progress as soon as you own one copy, so your totals and mode don't change. Pets which can't battle only count copies.";
+	local progressionCB = content:CreateCheckBox(progressionLabel,
+	function(self)
+		self:SetChecked(settings:Get(progressionSetting))
+		settings.SetUsable(self, settings:Get("Thing:BattlePets") or app.MODE_DEBUG)
+	end,
+	function(self)
+		settings:Set(progressionSetting, self:GetChecked())
+		settings:UpdateMode(1)
+	end)
+	settings.StyleCheckBox(progressionCB, LABEL_WIDTH);
+	progressionCB:SetATTTooltip(progressionTooltip)
+	progressionCB.SettingsOption.tooltip = progressionTooltip;
+	progressionCB.SettingsOption.IsChanged = function() return settings.IsSettingChanged(progressionSetting) end
+	AlignAfter(progressionCB, cb);
 end
 
 local function DimInDebugMode(self)

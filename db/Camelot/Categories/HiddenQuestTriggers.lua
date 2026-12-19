@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
 local hqt,m,x=_.CreateHQT,_.CreateMap,_.CreateExpansion;
@@ -42,6 +42,10 @@ hqt(83969,{awp=16001}),
 hqt(83970,{awp=16001}),
 hqt(98715,{awp=16001}),
 hqt(7069),
+hqt(100486,{awp=16001}),
+hqt(100487,{awp=16001}),
+hqt(100488,{awp=16001}),
+hqt(100489,{awp=16001}),
 hqt(3366),
 hqt(94776,{awp=16001,c={5},description="Gets marked as completed alongside the Human Priest quest 'Divine Grace' from Priestess Josetta in Elwynn Forest (94774).",races={1}}),
 hqt(94779,{awp=16001,c={5},description="Gets marked as completed alongside the Human Priest quest 'Divine Grace' from Priestess Josetta in Elwynn Forest (94774).",races={1}}),
@@ -76,6 +80,8 @@ hqt(81884,{awp=16001}),
 hqt(95032,{awp=16001}),
 hqt(96452,{awp=16001}),
 hqt(99043,{awp=16001}),
+hqt(99063,{awp=16001}),
+hqt(99068,{awp=16001}),
 hqt(93451,{awp=16001}),
 hqt(98642,{awp=16001}),
 hqt(6842),

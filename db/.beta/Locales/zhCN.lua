@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --   L O C A L I Z A T I O N :   zhCN
 -----------------------------------------------------------------
@@ -1131,6 +1131,9 @@ L.REMOVED_WITH_PATCH_FORMAT = "补丁 %s 中被删除"
 L.REPEATABLES_LABEL = "可重复"
 L.REPORT_COLLECTED_THINGS_CHECKBOX = "报告已收藏事物"
 L.REPORT_COLLECTED_THINGS_CHECKBOX_TOOLTIP = "如果想在聊天中看到一条消息，详细说明收藏了哪些物品或从收藏中删除了哪些物品，请启用此选项。\n\n注意：这是因为暴雪默默地添加了外观和其他收藏品并且忽略了通知你可用的其他物品。\n\n我们建议你保持此设置。如果你打开了这个选项，你会听到警告声。"
+L.REPORT_COMPLETED_CATEGORIES_CHECKBOX = "类别完成"
+L.REPORT_COMPLETED_CATEGORIES_CHECKBOX_TOOLTIP = "启用此选项后，当打开的 ATT 窗口达到 100% 完成时，除完成音效外还会在聊天框中显示一条消息。"
+L.REPORT_COMPLETED_CATEGORY = "%s 现已完成！"
 L.REPORT_COMPLETED_QUESTS_CHECKBOX = "报告任务"
 L.REPORT_COMPLETED_QUESTS_CHECKBOX_TOOLTIP = "如果希望在任务发生后立即看到你完成的任何任务的任务 ID，请启用此选项。（用于报告错误、追踪等）"
 L.REPORT_DEATH_TRACKER_CHECKBOX = "报告死亡"

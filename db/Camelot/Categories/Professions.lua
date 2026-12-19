@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,flt,h,i,o,prof,q,r=_.CreateAchievement,_.CreateHeader,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateObject,_.CreateProfession,_.CreateQuest,_.CreateRecipe;
@@ -525,16 +525,16 @@ o(3729,{learnedAt=70,maps={1413},requireSkill=182,sym={{"gather","itemID",2450,2
 o(1622,{learnedAt=100,maps={1413,1417,1421,1424,1431,1432,1433,1436,1437,1439,1440,1441,1442,1443},requireSkill=182,sym={{"gather","itemID",2453,249399,268416}}}),
 o(3730,{learnedAt=100,maps={1413},requireSkill=182,sym={{"gather","itemID",2453,249399,5056}}}),
 o(2044,{learnedAt=195,maps={1424},requireSkill=182,sym={{"gather","itemID",3819,249424,268417}}}),
-o(176584,{learnedAt=270,maps={1422,1423,1428,1447,1449,1451},requireSkill=182,sym={{"gather","itemID",13463,249274,268418}}}),
-o(176639,{learnedAt=270,maps={1448},requireSkill=182,sym={{"gather","itemID",13463,11514}}}),
+o(176584,{learnedAt=270,maps={1422,1423,1428,1447,1449,1451},requireSkill=182,sym={{"gather","itemID",13463,13468,249274,268418}}}),
+o(176639,{learnedAt=270,maps={1448},requireSkill=182,sym={{"gather","itemID",13463,13468,11514}}}),
 o(1619,{learnedAt=15,maps={1411,1412,1413,1420,1421,1426,1429,1432,1433,1436,1438,1439,2521},requireSkill=182,sym={{"gather","itemID",2449,249399,268415}}}),
 o(3726,{learnedAt=15,maps={1413},requireSkill=182,sym={{"gather","itemID",2449,5056,249399}}}),
 o(2042,{learnedAt=160,maps={1417,1418,1424,1425,1434,1435,1445},requireSkill=182,sym={{"gather","itemID",3818,249424,268417}}}),
 o(2866,{learnedAt=205,maps={1418,1419,1427,1446},requireSkill=182,sym={{"gather","itemID",4625,249424,268418}}}),
 o(142144,{coords={
 [1425]={{55.8,68.1},{57,81},{58,41.2}}},learnedAt=245,maps={1443},requireSkill=182,sym={{"gather","itemID",8845,249274,268418}}}),
-o(176583,{learnedAt=260,maps={1423,1425,1428,1444,1447,1449,1451},requireSkill=182,sym={{"gather","itemID",13464,249274,268418}}}),
-o(176638,{learnedAt=260,maps={1448},requireSkill=182,sym={{"gather","itemID",13464,249274,11514}}}),
+o(176583,{learnedAt=260,maps={1423,1425,1428,1444,1447,1449,1451},requireSkill=182,sym={{"gather","itemID",13464,13468,249274,268418}}}),
+o(176638,{learnedAt=260,maps={1448},requireSkill=182,sym={{"gather","itemID",13464,13468,249274,11514}}}),
 o(2046,{learnedAt=170,maps={1417,1418,1424,1425,1434,1435,1444,1445,1447,2548},requireSkill=182,sym={{"gather","itemID",3821,249424,268418}}}),
 o(1628,{coords={
 [1431]={{20,40},{80,71}},
@@ -542,23 +542,23 @@ o(1628,{coords={
 o(142145,{coords={
 [1419]={{53.5,46.5}},
 [1440]={{84.1,71.65}},
-[1443]={{50,80}}},learnedAt=250,requireSkill=182,sym={{"gather","itemID",8846,249274,268418}}}),
-o(176637,{learnedAt=250,maps={1448},requireSkill=182,sym={{"gather","itemID",8846,249274,11514}}}),
-o(176588,{learnedAt=290,maps={1452},requireSkill=182,sym={{"gather","itemID",13467,249274,268418}}}),
+[1443]={{50,80}}},learnedAt=250,requireSkill=182,sym={{"gather","itemID",8846,13468,249274,268418}}}),
+o(176637,{learnedAt=250,maps={1448},requireSkill=182,sym={{"gather","itemID",8846,13468,249274,11514}}}),
+o(176588,{learnedAt=290,maps={1452},requireSkill=182,sym={{"gather","itemID",13467,13468,249274,268418}}}),
 o(2043,{learnedAt=185,maps={1417,1418,1424,1425,1434,1435,1444,1445,1447,2548},requireSkill=182,sym={{"gather","itemID",3358,249424,268417}}}),
 o(1624,{learnedAt=125,maps={1413,1417,1418,1424,1431,1434,1435,1437,1440,1441,1442,1443,1445,2548},requireSkill=182,sym={{"gather","itemID",3356,249399,268416}}}),
 o(2041,{learnedAt=150,maps={1417,1424,1425,1434,1435,1437,1440,1443,1444,1445,2548},requireSkill=182,sym={{"gather","itemID",3357,249424,268417}}}),
 o(1620,{learnedAt=50,maps={1411,1421,1424,1431,1432,1433,1436,1437,1438,1439,1440,1442,2521},requireSkill=182,sym={{"gather","itemID",785,2452,249399,268416}}}),
 o(3727,{learnedAt=50,maps={1413},requireSkill=182,sym={{"gather","itemID",785,2452,249399,5056}}}),
-o(176586,{learnedAt=280,maps={1422,1423,1428,1447,1449,1451,1452,2482},requireSkill=182,sym={{"gather","itemID",13465,249274,268418}}}),
-o(176640,{learnedAt=280,maps={1448},requireSkill=182,sym={{"gather","itemID",13465,249274,11514}}}),
+o(176586,{learnedAt=280,maps={1422,1423,1428,1447,1449,1451,1452,2482},requireSkill=182,sym={{"gather","itemID",13465,13468,249274,268418}}}),
+o(176640,{learnedAt=280,maps={1448},requireSkill=182,sym={{"gather","itemID",13465,13468,249274,11514}}}),
 o(1618,{maps={1411,1412,1413,1420,1421,1426,1429,1432,1436,1438,1439,2521},requireSkill=182,sym={{"gather","itemID",2447,268415}}}),
 o(3724,{maps={1413},requireSkill=182,sym={{"gather","itemID",2447,5056}}}),
 o(142140,{learnedAt=210,maps={1425,1434,1440,1444,1446,1447},requireSkill=182,sym={{"gather","itemID",8831,8153,249424,268418}}}),
 o(1617,{maps={1411,1412,1413,1420,1421,1426,1429,1432,1436,1438,1439,2521},requireSkill=182,sym={{"gather","itemID",765,268415}}}),
 o(3725,{maps={1413},requireSkill=182,sym={{"gather","itemID",765,5056}}}),
-o(176587,{learnedAt=285,maps={1422,1423},requireSkill=182,sym={{"gather","itemID",13466,249274,268418}}}),
-o(176641,{learnedAt=285,maps={1448},requireSkill=182,sym={{"gather","itemID",13466,249274,11514}}}),
+o(176587,{learnedAt=285,maps={1422,1423},requireSkill=182,sym={{"gather","itemID",13466,13468,249274,268418}}}),
+o(176641,{learnedAt=285,maps={1448},requireSkill=182,sym={{"gather","itemID",13466,13468,249274,11514}}}),
 o(2045,{learnedAt=85,maps={1413,1421,1424,1425,1434,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447,2548},requireSkill=182,sym={{"gather","itemID",3820,249399,268416}}}),
 o(142142,{learnedAt=230,maps={1419,1422,1423,1425,1428,1444,1447,1449,1451},requireSkill=182,sym={{"gather","itemID",8838,249274,268418}}}),
 o(176636,{learnedAt=230,maps={1448},requireSkill=182,sym={{"gather","itemID",8838,249274,11514}}}),
@@ -568,8 +568,8 @@ o(656161,{awp=16001,maps={1411,1412,1420,1426,1429,1438},requireSkill=182,sym={{
 o(657380,{awp=16001,maps={1411,1412,1420,1421,2521},requireSkill=182,sym={{"gather","itemID",765,268415}}}),
 o(657382,{awp=16001,maps={1411,1412,1420,1421,2521},requireSkill=182,sym={{"gather","itemID",2447,268415}}}),
 o(657383,{awp=16001,maps={1411,1412,1420,1421,2521},requireSkill=182,sym={{"gather","itemID",2449}}}),
-o(566786,{awp=16001,maps={2482},requireSkill=182,sym={{"gather","itemID",248821,13465,249274,248822}}}),
-o(566788,{awp=16001,maps={2482},requireSkill=182,sym={{"gather","itemID",248823,13463,249274,248822}}})}})}),
+o(566786,{awp=16001,maps={2482},requireSkill=182,sym={{"gather","itemID",248821,13468,13465,249274,248822}}}),
+o(566788,{awp=16001,maps={2482},requireSkill=182,sym={{"gather","itemID",248823,13468,13463,249274,248822}}})}})}),
 prof(165,{
 h(-12,{requireSkill=165,g={
 ach(62026,{awp=16001,requireSkill=165}),

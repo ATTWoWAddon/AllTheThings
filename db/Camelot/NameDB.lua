@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --           N A M E   D A T A B A S E   M O D U L E           --
 -----------------------------------------------------------------
@@ -1652,6 +1652,7 @@ local ObjectNames = {
 	[650234] = "Loose Cog",
 	[650902] = "Tarnished Highfeather Bangle",
 	[650929] = "The Lost Magic of the Runemasters",
+	[651023] = "Cache of the Warden",
 	[651048] = "Prickly Pinecone",
 	[651262] = "Unmarked Grave",
 	[651409] = "Corrupted Growth",
@@ -1720,6 +1721,7 @@ local ObjectNames = {
 	[661518] = "Stolen Shipment",
 	[661778] = "Statue of Malorne",
 	[664122] = "Gozwin's Mechanic's Log",
+	[665113] = "Del'lynar's Effects",
 	[665282] = "Excavation Tools",
 	[665289] = "Discarded Fishing Toolbox",
 	[665373] = "Incense Burner",
@@ -3111,6 +3113,7 @@ local ObjectModels = {
 	[649374] = 201872,
 	[650234] = 203234,
 	[650929] = 198028,
+	[651023] = 1349622,
 	[651262] = 189528,
 	[651409] = 202013,
 	[652449] = 511490,
@@ -3162,6 +3165,7 @@ local ObjectModels = {
 	[661518] = 199100,
 	[661778] = 392574,
 	[664122] = 200910,
+	[665113] = 196979,
 	[665282] = 189834,
 	[665289] = 197617,
 	[665373] = 195324,
@@ -3294,20 +3298,20 @@ L.QUEST_NAMES = {
 }
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING FilterConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING FilterConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 setmetatable(_.HeaderConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING HeaderConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING HeaderConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 -- Tables which the language files (Locales) add their translations to
 _.LocalizationTables = { ObjectNames = ObjectNames, phases = phases, achievements = achievements, achievementCategories = achievementCategories, achievementCriterias = achievementCriterias }

@@ -990,6 +990,7 @@ root(ROOTS.Instances, {
 					learnedAt = 270,
 					sym = gather(
 						13463,	-- Dreamfoil
+						13468,	-- Black Lotus
 						19726	-- Bloodvine
 					),
 				}),
@@ -997,6 +998,7 @@ root(ROOTS.Instances, {
 					learnedAt = 260,
 					sym = gather(
 						13464,	-- Golden Sansam
+						13468,	-- Black Lotus
 						19726	-- Bloodvine
 					),
 				}),
@@ -1004,6 +1006,7 @@ root(ROOTS.Instances, {
 					learnedAt = 280,
 					sym = gather(
 						13465,	-- Mountain Silversage
+						13468,	-- Black Lotus
 						19726	-- Bloodvine
 					),
 				}),

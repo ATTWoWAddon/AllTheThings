@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 if not (C_Seasons and C_Seasons.GetActiveSeason() == 2) then return end
 -----------------------------------------------------------------
 --   L O C A L I Z A T I O N :   deDE
@@ -1095,6 +1095,9 @@ L.REMOVED_WITH_PATCH_FORMAT = "Dies wird entfernt mit Patch %s"
 L.REPEATABLES_LABEL = "Wiederholbare"
 L.REPORT_COLLECTED_THINGS_CHECKBOX = "Gesammelte Dinge melden"
 L.REPORT_COLLECTED_THINGS_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um im Chat eine Nachricht zu sehen, welche Gegenstände Ihr gesammelt oder aus Eurer Sammlung entfernt habt.\n\nHINWEIS: Das gibt es, weil Blizzard Vorlagen und andere sammelbare Gegenstände stillschweigend hinzufügt und Euch nicht über die zusätzlich verfügbaren Gegenstände informiert.\n\nWir empfehlen, diese Einstellung eingeschaltet zu lassen. Die Fanfare hört Ihr auch, wenn sie ausgeschaltet ist, sofern Ihr diese Option eingeschaltet habt."
+L.REPORT_COMPLETED_CATEGORIES_CHECKBOX = "Kategorie abgeschlossen"
+L.REPORT_COMPLETED_CATEGORIES_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um eine Chatnachricht zu erhalten, wenn ein geöffnetes ATT-Fenster 100% erreicht, zusätzlich zum Abschlussgeräusch."
+L.REPORT_COMPLETED_CATEGORY = "%s ist jetzt abgeschlossen!"
 L.REPORT_COMPLETED_QUESTS_CHECKBOX = "Quests melden"
 L.REPORT_COMPLETED_QUESTS_CHECKBOX_TOOLTIP = "Aktiviere diese Option, um die QuestID jeder Quest, die Ihr annehmt oder abschließt, sofort danach zu sehen. (Zum Melden von Fehlern, zur Verfolgung usw.)"
 L.REPORT_DEATH_TRACKER_CHECKBOX = "Tode melden"
@@ -2151,9 +2154,13 @@ localize(ObjectNames, {
 	[177786] = "Rackmores Truhe",
 	[177787] = "Rackmores Logbuch",
 	[177789] = "Augustus' Quittungsbuch",
+	[177790] = "Merkwürdige Schließkassette",
+	[177792] = "Merkwürdige Schließkassette",
+	[177794] = "Merkwürdige Schließkassette",
 	[177804] = "Zerfleischte menschliche Überreste",
 	[177805] = "Zerfleischte menschliche Überreste",
 	[177806] = "Zerfleischte menschliche Überreste",
+	[177844] = "Merkwürdige Schließkassette",
 	[177904] = "Steckbrief: Besseleth",
 	[177926] = "Gaeasamenkorn",
 	[177929] = "Gaeaerdhügel",

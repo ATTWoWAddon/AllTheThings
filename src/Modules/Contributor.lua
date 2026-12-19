@@ -977,6 +977,7 @@ MobileDB.GameObject = {
 	  [2844] = true,	-- Tattered Chest
 	  [2845] = true,	-- Tattered Chest
 	  [2849] = true,	-- Battered Chest
+	  [2852] = true,	-- Solid Chest
 	  [2857] = true,	-- Solid Chest
 	  [2866] = true,	-- Firebloom
 	  [3659] = true,	-- Barrel of Melon Juice
@@ -1635,6 +1636,7 @@ MobileDB.GameObject = {
 	[237730] = true,	-- Pillar of Rejuvenation
 	[238761] = true,	-- Barn Work Order
 	[238979] = true,	-- Tidestone Vault Door
+	[239066] = true,	-- Dwarven Bunker Work Order
 	[239067] = true,	-- War Mill Work Order
 	[239143] = true,	-- Glass of Warm Milk [H]
 	[239171] = true,	-- Glass of Warm Milk [A]
@@ -2543,6 +2545,7 @@ MobileDB.GameObject = {
 	[352089] = true,	-- Supply Baskets (q:60475)
 	[352095] = true,	-- Soulbreaker Trap
 	[352180] = true,	-- Rubble Pile
+	[352239] = true,	-- Ripe Purian
 	[352433] = true,	-- Cache of Eyes
 	[352452] = true,	-- Dredger Chisel (q:60487)
 	[352453] = true,	-- Mailbox
@@ -4218,6 +4221,15 @@ RegisterOnLOOT_READY = function()
 end
 api:AddEventFunc("LOOT_READY", OnLOOT_READY)
 
+-- The name shown by the tooltip, but only when it shows an Object: the tooltip can still show something else when the
+-- loot opens (e.g. the spell button that was clicked just before looting), and its name would end up in the report
+local function GetLootObjectTooltipName()
+	local text = GameTooltipTextLeft1 and GameTooltipTextLeft1:GetText()
+	if not text or app.WOWAPI.issecretvalue(text) then return end
+	local data = GameTooltip.GetPrimaryTooltipData and GameTooltip:GetPrimaryTooltipData()
+	if data and Enum.TooltipDataType and data.type ~= Enum.TooltipDataType.Object then return end
+	return text
+end
 -- Should be called when a LOOT_READY event is fired to pick up and translate the raw loot into usable simple tables
 api.ParseLoot = function(doDebugPrints)
 	local loot, source, kind, lootID, info, dropLink
@@ -4228,7 +4240,7 @@ api.ParseLoot = function(doDebugPrints)
 	local tonumber,select,GetLootSlotLink,GetLootSourceInfo
 		= tonumber,select,GetLootSlotLink,GetLootSourceInfo
 	local slots = GetNumLootItems();
-	local tooltipName = GameTooltipTextLeft1:GetText() or UNKNOWN
+	local tooltipName = GetLootObjectTooltipName() or UNKNOWN
 	-- technically this can be wrong in aoe-loot situations if you loot a rare and it includes loot from
 	-- regular mobs, etc.
 	local classification = UnitClassification("target") or ""

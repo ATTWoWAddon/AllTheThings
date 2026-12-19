@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --   L O C A L I Z A T I O N :   itIT
 -----------------------------------------------------------------
@@ -1108,6 +1108,9 @@ L.REMOVED_WITH_PATCH_FORMAT = "Questo viene rimosso con la patch %s"
 L.REPEATABLES_LABEL = "Ripetibili"
 L.REPORT_COLLECTED_THINGS_CHECKBOX = "Segnala le Cose collezionate"
 L.REPORT_COLLECTED_THINGS_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere in chat un messaggio che indica quali oggetti hai collezionato o rimosso dalla tua collezione.\n\nNOTA: questa opzione esiste perché Blizzard aggiunge silenziosamente aspetti e altri oggetti collezionabili senza avvisarti degli oggetti aggiuntivi disponibili.\n\nTi consigliamo di lasciare attiva questa impostazione. Anche disattivandola sentirai comunque la fanfara, se hai attivato quell'opzione."
+L.REPORT_COMPLETED_CATEGORIES_CHECKBOX = "Categoria completata"
+L.REPORT_COMPLETED_CATEGORIES_CHECKBOX_TOOLTIP = "Attiva questa opzione per ricevere un messaggio in chat quando una finestra di ATT aperta raggiunge il 100%, insieme al suono di completamento."
+L.REPORT_COMPLETED_CATEGORY = "%s è ora completo!"
 L.REPORT_COMPLETED_QUESTS_CHECKBOX = "Segnala le missioni"
 L.REPORT_COMPLETED_QUESTS_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi vedere il QuestID di ogni missione che accetti o completi subito dopo averlo fatto. (Per segnalare bug, a scopo di tracciamento, ecc.)"
 L.REPORT_DEATH_TRACKER_CHECKBOX = "Segnala le morti"

@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local h,i,n,r,s=_.CreateCustomHeader,_.CreateItem,_.CreateNPC,_.CreateRecipe,_.CreateItemSource;

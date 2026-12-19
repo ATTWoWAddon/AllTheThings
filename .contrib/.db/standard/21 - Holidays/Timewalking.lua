@@ -6970,6 +6970,40 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 						iensemble(260899, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Time-Lost Earthwarden's Battlegear
 						iensemble(260941, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Winter's Dreaming Garb
 					}),
+					n(DECOR, {
+						i(287726, {	-- Decorative Black Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287732, {	-- Decorative Blue Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287724, {	-- Decorative Bronze Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287728, {	-- Decorative Green Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287730, {	-- Decorative Red Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287751, {	-- Gardens Of Unity Glass Arch
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+						}),
+						i(287722, {	-- Valdrakken Dragon Egg Cradle (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287749, {	-- Valdrakken Walkway Arch (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+						}),
+					}),
 					filter(MISC, {
 						i(258841, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Dragonscale Expedition
 						i(258846, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Dream Wardens

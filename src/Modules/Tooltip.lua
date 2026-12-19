@@ -855,15 +855,15 @@ app.WipeTooltipInfoCache = WipeTooltipInfoCache
 -- The tooltips which show a search result whose contents are still being put together (see the Background Search Results)
 -- Not every tooltip asks again by itself (e.g. one for a link, or one shown by a script), so they are told once it is done
 local TooltipsLoadingContents = setmetatable({}, { __mode = "k" })
--- Whether the game can't put a tooltip together again from addon code: a unit inside an instance (its unit, GUID and
--- name can be secret there, and Blizzard's unit line handlers then error), or anything whose data is secret.
+-- Whether the game can't put a tooltip together again from addon code: any unit (its unit, GUID and name can be
+-- secret, in instances and outdoors alike, and Blizzard's unit line handlers then error), or anything whose data is secret.
 local function CannotRefreshTooltip(tooltip)
 	local data = tooltip.GetPrimaryTooltipData and tooltip:GetPrimaryTooltipData()
 	if not data then return end
 	local ttType = data.type
 	if issecretvalue(ttType) or issecretvalue(data.guid) then return true end
 	local types = Enum.TooltipDataType
-	return types and ttType == types.Unit and IsInInstance()
+	return types and ttType == types.Unit
 end
 app.RefreshTooltipsLoadingContents = function()
 	-- (refreshing one can put it back into the table)

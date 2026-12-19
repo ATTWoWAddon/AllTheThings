@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local cat,cu,faction,h,i,n,o,p,prof,q,qo,r,s,title,toy=_.CreateCategory,_.CreateCurrencyClass,_.CreateFaction,_.CreateCustomHeader,_.CreateItem,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle,_.CreateToy;
@@ -283,8 +283,8 @@ i(19277,{cost={{"i",19284,1},{"i",19283,1},{"i",19282,1},{"i",19281,1},{"i",1928
 i(19257,{cost={{"i",19265,1},{"i",19264,1},{"i",19263,1},{"i",19262,1},{"i",19261,1},{"i",19260,1},{"i",19259,1},{"i",19258,1}},e=1})}})}}),
 h(-574,{e=14,g={
 h(-19,{e=14,g={
-s(164648,21525,{b=1,crs={1853,10899,11486},e=14,f=4,loc=40,maps={234,250,476}}),
-s(164647,21524,{b=1,crs={9019,9237,10997},e=14,f=4,loc=40,maps={242,250,317}})}}),
+s(164648,21525,{b=1,crs={1853,10899,11486},e=14,f=2,loc=40,maps={234,250,476}}),
+s(164647,21524,{b=1,crs={9019,9237,10997},e=14,f=2,loc=40,maps={242,250,317}})}}),
 h(-39,{description="These recipes are mailed to characters with the corresponding profession(s) at the start of the event.",e=14,g={
 r(21945,{e=14,itemID=17724,learnedAt=155,requireSkill=197,skillID=2948}),
 r(44950,{awp=16001,b=1,description="Horde Tailors receive this pattern in the mail.",e=14,itemID=34261,learnedAt=250,requireSkill=197,skillID=2948}),

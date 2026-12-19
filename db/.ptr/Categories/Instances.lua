@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,cd,cl,cq,crit,cs,cu,d,de,e,en,ens,faction,flt,follower,fp,gach,gcat,h,heir,hqt,i,ill,inst,m,mm,mnt,n,o,p,prof,q,r,rfl,s,settings,sp,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateConduit,_.CreateCharacterClass,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateCurrencyClass,_.CreateDifficulty,_.CreateDecor,_.CreateEncounter,_.CreateEnsemble,_.CreateEnsembleSpell,_.CreateFaction,_.CreateFilter,_.CreateFollower,_.CreateFlightPath,_.CreateGuildAchievement,_.CreateGuildAchievementCriteria,_.CreateCustomHeader,_.CreateHeirloom,_.CreateHQT,_.CreateItem,_.CreateIllusion,_.CreateInstance,_.CreateMap,_.CreateMountMod,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateRecipe,_.CreateRuneforgeLegendary,_.CreateItemSource,_.Settings,_.CreateSpell,_.CreateTitle,_.CreateToy,_.CreateExpansion;
@@ -7698,7 +7698,15 @@ h(-58,{
 n(16388,{description="This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",minReputation={967,9000},g={
 r(38479,{b=1,itemID=31395,requireSkill=164,skillID=2476}),
 r(38477,{b=1,itemID=31393,requireSkill=164,skillID=2476}),
-r(38478,{b=1,itemID=31394,requireSkill=164,skillID=2476})}}),
+r(38478,{b=1,itemID=31394,requireSkill=164,skillID=2476}),
+s(849,2528,{f=25,lvl=18}),
+s(851,2530,{f=21,lvl=18}),
+s(852,2531,{f=22,lvl=17}),
+s(853,2532,{f=23,lvl=18}),
+s(855,2534,{f=20,lvl=17}),
+s(854,2533,{f=24,lvl=17}),
+s(856,2535,{f=28,lvl=17}),
+s(850,2529,{f=26,lvl=18})}}),
 n(17518,{description="This vendor is located in the Guardian's Library.",g={
 r(32867,{b=1,itemID=25903,requireSkill=755,skillID=2523}),
 r(32866,{b=1,itemID=25902,requireSkill=755,skillID=2523}),

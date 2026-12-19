@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 if not (C_Seasons and C_Seasons.GetActiveSeason() == 2) then return end
 -----------------------------------------------------------------
 --           N A M E   D A T A B A S E   M O D U L E           --
@@ -1478,9 +1478,13 @@ local ObjectNames = {
 	[177786] = "Rackmore's Chest",
 	[177787] = "Rackmore's Log",
 	[177789] = "Augustus' Receipt Book",
+	[177790] = "Strange Lockbox",
+	[177792] = "Strange Lockbox",
+	[177794] = "Strange Lockbox",
 	[177804] = "Mangled Human Remains",
 	[177805] = "Mangled Human Remains",
 	[177806] = "Mangled Human Remains",
+	[177844] = "Strange Lockbox",
 	[177904] = "Wanted Poster: Besseleth",
 	[177926] = "Gaea Seed",
 	[177929] = "Gaea Dirt Mound",
@@ -2790,9 +2794,13 @@ local ObjectModels = {
 	[177786] = 196987,
 	[177787] = 200910,
 	[177789] = 198030,
+	[177790] = 196976,
+	[177792] = 196976,
+	[177794] = 196976,
 	[177804] = 199671,
 	[177805] = 199671,
 	[177806] = 199671,
+	[177844] = 196976,
 	[177904] = 191094,
 	[177926] = 202297,
 	[177929] = 202605,
@@ -11113,20 +11121,20 @@ L.QUEST_NAMES = {
 end
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING FilterConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING FilterConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 setmetatable(_.HeaderConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING HeaderConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING HeaderConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 -- Tables which the language files (Locales) add their translations to
 _.LocalizationTables = { ObjectNames = ObjectNames, phases = phases, achievements = achievements, achievementCategories = achievementCategories, achievementCriterias = achievementCriterias }

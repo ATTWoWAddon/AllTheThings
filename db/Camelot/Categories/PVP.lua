@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,cl,crit,exp,faction,h,i,m,mnt,n,pvprank,q,qo,s,title=_.CreateAchievement,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateExploration,_.CreateFaction,_.CreateCustomHeader,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreatePVPRank,_.CreateQuest,_.CreateQuestObjective,_.CreateItemSource,_.CreateTitle;
@@ -1913,7 +1913,9 @@ qo(1)}}),
 q(96917,{coords={
 [1446]={{51.8,27.2}}},lvl=60,maps={2524},qgs={267525},g={
 qo(1)}}),
-q(96918,{lvl=60,u=1}),
+q(96918,{coords={
+[1446]={{51.8,27.2}}},lvl=60,maps={2524},qgs={267525},g={
+qo(1)}}),
 q(96919,{lvl=60,u=1}),
 q(96920,{lvl=60,u=1}),
 q(96921,{lvl=60,u=1})})}})

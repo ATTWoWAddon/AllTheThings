@@ -78,6 +78,7 @@ app.config text eol=lf
 
 # Runtime Lua, tests and locales use LF.
 /AllTheThings.lua text eol=lf
+/db/**/*.lua text eol=lf
 /lib/**/*.lua  text eol=lf
 /src/**/*.lua  text eol=lf
 /tests/*.lua     text eol=lf

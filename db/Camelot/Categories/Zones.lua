@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,crit,cs,exp,faction,flt,fp,h,i,m,mnt,n,o,p,prof,q,qo,r,s,title,toy=_.CreateAchievement,_.CreateHeader,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle,_.CreateToy;
@@ -223,7 +223,7 @@ n(4168,{coords={
 r(7633,{isLimited=1,itemID=6272,learnedAt=45,requireSkill=197,skillID=2948}),
 r(7643,{isLimited=1,itemID=6275,learnedAt=90,requireSkill=197,skillID=2948}),
 r(435841,{isLimited=1,itemID=215369,learnedAt=150,requireSkill=197,skillID=2948}),
-r(435848,{isLimited=1,itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
+r(435848,{isLimited=1,itemID=215370,learnedAt=150,requireSkill=197,skillID=2948}),
 r(12064,{isLimited=1,itemID=10311,learnedAt=185,requireSkill=197,skillID=2948})}}),
 n(4223,{coords={
 [1457]={{48.5,21.6}}},r=2,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
@@ -587,7 +587,7 @@ n(3364,{coords={
 r(7630,{isLimited=1,itemID=6270,learnedAt=35,requireSkill=197,skillID=2948}),
 r(7639,{isLimited=1,itemID=6274,learnedAt=75,requireSkill=197,skillID=2948}),
 r(435841,{isLimited=1,itemID=215369,learnedAt=150,requireSkill=197,skillID=2948}),
-r(435848,{isLimited=1,itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
+r(435848,{isLimited=1,itemID=215370,learnedAt=150,requireSkill=197,skillID=2948}),
 r(12075,{isLimited=1,itemID=10314,learnedAt=190,requireSkill=197,skillID=2948}),
 r(12080,{isLimited=1,itemID=10317,learnedAt=195,requireSkill=197,skillID=2948}),
 r(6688,{isLimited=1,itemID=5772,learnedAt=90,requireSkill=197,skillID=2948})}}),
@@ -1893,7 +1893,7 @@ r(1255049,{awp=16001,crs={6116},itemID=252858,learnedAt=235,requireSkill=165,ski
 r(19052,{crs={6201},itemID=15728,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1252335,{awp=16001,b=1,crs={6117},itemID=251438,learnedAt=240,requireSkill=164,skillID=2938}),
 r(1252338,{awp=16001,b=1,crs={6199},itemID=251441,learnedAt=255,requireSkill=164,skillID=2938}),
-r(1250158,{awp=16001,b=1,crs={7886},itemID=250189,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250158,{awp=16001,crs={7886},itemID=250189,learnedAt=275,requireSkill=185,skillID=2939}),
 r(17571,{coords={
 [1447]={{53.6,23.8},{56.6,23.6}}},crs={6201},itemID=13491,learnedAt=280,requireSkill=171,skillID=2937}),
 r(1251733,{awp=16001,crs={6193},itemID=250980,learnedAt=235,requireSkill=171,skillID=2937}),
@@ -2814,7 +2814,7 @@ h(-63,{
 s(156925,2620,{coords={
 [1443]={{48.2,75.8},{52.2,83.6},{53.2,71}}},crs={4684},f=4,loc=40}),
 i(254432,{awp=16001}),
-r(1248497,{awp=16001,b=1,crs={4681},itemID=249488,learnedAt=190,requireSkill=333,skillID=2940}),
+r(1248497,{awp=16001,crs={4681},itemID=249488,learnedAt=190,requireSkill=333,skillID=2940}),
 r(1257433,{awp=16001,crs={4719},itemID=254016,learnedAt=150,requireSkill=197,skillID=2948}),
 r(428424,{awp=16001,b=1,crs={4663},itemID=211247,learnedAt=125,requireSkill=197,skillID=2948}),
 r(12062,{awp=16001,crs={4658},itemID=254681,learnedAt=185,requireSkill=197,skillID=2948}),
@@ -5558,7 +5558,8 @@ qo(3,{providers={{"i",279042}}})}}),
 q(99039,{lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285960}}}),
 qo(2,{providers={{"i",285962}}}),
-qo(3,{providers={{"i",279041}}})}}),
+qo(3,{providers={{"i",279041}}}),
+s(311624,280914,{c={5},f=4,loc=47})}}),
 q(99042,{lvl=60,repeatable=1,g={
 qo(1,{providers={{"i",285960}}}),
 qo(2,{providers={{"i",285962}}}),
@@ -5757,7 +5758,7 @@ r(1292941,{b=1,itemID=273972,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292942,{b=1,itemID=273973,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292943,{b=1,itemID=273974,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292944,{b=1,itemID=273975,learnedAt=300,requireSkill=197,skillID=2948}),
-r(1292957,{b=1,itemID=273988,learnedAt=300,requireSkill=197,skillID=2948}),
+r(1292957,{b=1,itemID=273988,learnedAt=300,requireSkill=197,skillID=2948,sourceQuests={96344}}),
 r(1292958,{b=1,itemID=273989,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292959,{b=1,itemID=273990,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292960,{b=1,itemID=273991,learnedAt=300,requireSkill=197,skillID=2948}),
@@ -5796,8 +5797,8 @@ i(274379,{b=1,lvl=60,minReputation={2765,21000},questID=96411,spellID=1293805})}
 h(-63,{
 p(5006,{crs={260422},itemID=11903,npcID=9936,spellID=15648}),
 i(263439,{b=1,crs={252063,252096,252116,259874,259875,259876}}),
-r(1250146,{b=1,crs={249225},itemID=250177,learnedAt=275,requireSkill=185,skillID=2939}),
-r(1250145,{b=1,crs={249224},itemID=250176,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250146,{crs={249225},itemID=250177,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250145,{crs={249224},itemID=250176,learnedAt=275,requireSkill=185,skillID=2939}),
 r(1317279,{crs={249229,252457},itemID=284871,learnedAt=275,requireSkill=171,skillID=2937}),
 s(308616,273828,{crs={264570,275174},f=28,lvl=57}),
 s(308619,273832,{crs={249551,275173},f=20,lvl=57}),
@@ -6513,7 +6514,7 @@ i(260358,{b=1,spellID=1266339,u=1}),
 i(259893,{b=1,crs={253394}}),
 i(259461,{b=1,coords={
 [2652]={{45.1,50.2},{46.5,58.7},{50.2,54.8},{53.7,59.5},{56.5,55.2}}},crs={255207},description="Prowlers can jump out at you from the bushes; look for their big red eyes.",lvl=35}),
-r(10550,{crs={253524,253525,253526},itemID=8388,learnedAt=225,requireSkill=165,skillID=2945}),
+r(10550,{crs={253524,253525,253526},itemID=8388,learnedAt=205,requireSkill=165,skillID=2945}),
 i(260347,{b=1,crs={11559,253272}})})}}),
 m(1451,{icon=236829,lore="Silithus is a rough desert in the southwest end of Kalimdor. While Silithus today acts as the main working place of the Cenarion Circle, it was once the seat of the Aqiri Empire, known to the world as Ahn'Qiraj. Its gates were sealed off millennia ago by the Night Elves, but the silithid managed to regain some footage over Kalimdor. Today, the Cenarion Circle enlists both the Horde and the Alliance to help with their vigil.",g={
 h(-12,{
@@ -10302,7 +10303,7 @@ i(12459,{b=1,spellID=16321})}}),
 q(969,{coords={
 [1452]={{61.8,38.2}}},lvl=55,qgs={10307},g={
 qo(1,{coords={
-[1452]={{61.8,68.6}}},crs={7428,7429,10198},providers={{"i",12334},{"o",175324}}})}}),
+[1452]={{60.1,71.4},{61.8,68.6}}},crs={7428,7429,10198},providers={{"i",12334},{"o",175324}}})}}),
 q(9266,{coords={
 [1452]={{59.8,39.7}}},cost={{"i",3857,4},{"i",14047,40}},lvl=40,maxReputation={577,0},qgs={16416},repeatable=1}),
 q(978,{coords={
@@ -10536,11 +10537,11 @@ r(19104,{coords={
 r(18436,{b=1,crs={7437},itemID=14493,learnedAt=245,requireSkill=197,skillID=2948}),
 r(18405,{crs={7458},itemID=14468,learnedAt=215,requireSkill=197,skillID=2948}),
 r(1252340,{awp=16001,b=1,crs={7451},itemID=251443,learnedAt=270,requireSkill=164,skillID=2938}),
-r(1250147,{awp=16001,b=1,crs={7446},itemID=250178,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250147,{awp=16001,crs={7446},itemID=250178,learnedAt=275,requireSkill=185,skillID=2939}),
 r(17577,{crs={7437},itemID=13497,learnedAt=290,requireSkill=171,skillID=2937}),
 r(17575,{coords={
 [1452]={{61.8,68.6},{64.2,69}}},crs={7428},itemID=13495,learnedAt=290,requireSkill=171,skillID=2937}),
-r(1250149,{awp=16001,b=1,crs={7434},itemID=250180,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250149,{awp=16001,crs={7434},itemID=250180,learnedAt=275,requireSkill=185,skillID=2939}),
 r(19830,{coords={
 [1452]={{59.6,49}}},crs={7437},itemID=16054,learnedAt=300,requireSkill=202,skillID=2941}),
 i(12432,{crs={7443,7444,7445,7446},providers={{"i",12384}}}),
@@ -11411,7 +11412,7 @@ q(2998,{altQuests={1787,3681},c={2},coords={
 [1429]={{41,66}}},lvl=12,qgs={927},races={1}}),
 q(3681,{altQuests={1787,2998},c={2},coords={
 [1455]={{23.4,6.2}}},lvl=12,qgs={5149},races={1}}),
-q(1641,{altQuests={1787},c={2},coords={
+q(1641,{altQuests={1787},c={2},collectible=false,coords={
 [1453]={{50.5,47.5}}},lvl=12,qgs={6171},races={1},sourceQuests={2998,3681}}),
 q(1642,{c={2},coords={
 [1453]={{50.5,47.5}}},lvl=12,qss={6775},races={1},sourceQuests={1641}}),
@@ -13338,7 +13339,8 @@ n(8298,{coords={
 i(282019,{awp=16001,f=51,lvl=51}),
 i(19260,{spellID=23678})}}),
 n(8301,{coords={
-[1419]={{47,40.2},{51,24.8},{53.4,39.4},{61.6,35.8}}},isBounty=1}),
+[1419]={{47,40.2},{51,24.8},{53.4,39.4},{61.6,35.8}}},g={
+s(313058,282023,{awp=16001,f=34,lvl=50})}}),
 n(8302,{coords={
 [1419]={{45.4,26.4},{47.8,19.6}}},g={
 s(313055,282020,{awp=16001,f=27,lvl=46})}}),
@@ -14998,7 +15000,7 @@ r(18421,{crs={8551},itemID=14485,learnedAt=230,requireSkill=197,skillID=2948}),
 r(18446,{crs={8526},itemID=14500,learnedAt=255,requireSkill=197,skillID=2948}),
 r(18450,{crs={8526},itemID=14505,learnedAt=260,requireSkill=197,skillID=2948}),
 r(1252341,{awp=16001,b=1,crs={8600},itemID=251444,learnedAt=270,requireSkill=164,skillID=2938}),
-r(1250144,{awp=16001,b=1,crs={8602},itemID=250175,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250144,{awp=16001,crs={8602},itemID=250175,learnedAt=275,requireSkill=185,skillID=2939}),
 r(17555,{crs={9449,9450,9451,9452},itemID=13479,learnedAt=270,requireSkill=171,skillID=2937}),
 r(17578,{coords={
 [1423]={{35.2,41.4},{59.4,32.1},{73.6,35.8}}},crs={8546,8550},itemID=13499,learnedAt=290,requireSkill=171,skillID=2937}),
@@ -16695,7 +16697,7 @@ s(156238,1220,{coords={
 s(156292,1406,{coords={
 [1433]={{80.4,58.4},{81,70}}},crs={544},f=29}),
 r(24940,{awp=16001,crs={441},itemID=20576,learnedAt=75,requireSkill=165,skillID=2945}),
-r(435848,{awp=16001,crs={429},itemID=215370,learnedAt=170,requireSkill=197,skillID=2948}),
+r(435848,{awp=16001,crs={429},itemID=215370,learnedAt=150,requireSkill=197,skillID=2948}),
 r(1250157,{awp=16001,b=1,coords={
 [1433]={{46.4,34.6},{56.4,75.6}}},crs={428},itemID=250188,learnedAt=75,requireSkill=185,skillID=2939}),
 r(1252566,{awp=16001,crs={334,422,426,428,440,441,442,446,485,578,580,1083},itemID=251526,learnedAt=85,requireSkill=185,skillID=2939}),
@@ -17743,7 +17745,7 @@ o(103815,{coords={
 h(-44,{
 prof(171,{
 n(1937,{coords={
-[1421]={{42.8,40.8}}},sym={{"select","symselector",74},{"pop"}}})}),
+[1421]={{42.8,40.8}}},sourceQuests={91921},sym={{"select","symselector",74},{"pop"}}})}),
 prof(164,{
 n(3557,{coords={
 [1421]={{43,40.4}}},r=1,sym={{"select","symselector",75},{"pop"}}})}),
@@ -17838,6 +17840,7 @@ q(482,{coords={
 [1421]={{44.2,39.8}}},lvl=10,qgs={1938},r=1,sourceQuests={481}}),
 q(435,{coords={
 [1421]={{56.2,9.2}}},lvl=10,qgs={1978},r=1,g={
+qo(1,{providers={{"n",1978}}}),
 s(157322,3455,{b=1,f=25})}}),
 q(91861,{awp=16001,c={2},coords={
 [1421]={{65,34.2}}},lvl=18,providers={{"o",566037}},races={5},sourceQuests={91860}}),
@@ -17937,8 +17940,7 @@ qo(3,{coords={
 [1421]={{58,69.8}}},providers={{"n",212753}}}),
 i(281673,{b=1,f=52})}}),
 q(95884,{awp=16001,coords={
-[1421]={{57.12,71.02}}},lvl=20,qss={271343},r=1,g={
-qo(1,{crs={1973,1974},providers={{"i",271343}}})}}),
+[1421]={{57.12,71.02}}},lvl=20,qss={271343},r=1}),
 q(95883,{awp=16001,coords={
 [1421]={{58.1,69.8}}},lvl=20,providers={{"o",645153}},r=1,sourceQuests={95884},g={
 qo(1,{crs={1973,1974},providers={{"i",271350}}})}}),
@@ -17971,7 +17973,7 @@ q(429,{coords={
 [1421]={{53.4,13.4}}},lvl=10,qgs={1950},r=1,sourceQuests={428},g={
 qo(1,{crs={1765,1766,1923,12431},providers={{"i",3164}}})}}),
 q(1359,{coords={
-[1421]={{43.4,40.8}}},lvl=10,maps={1458},qgs={1937},qis={6016},r=1,sourceQuests={3221}})}),
+[1421]={{43.4,40.8}}},lvl=10,maps={1458},qgs={1937},qis={10283},r=1,sourceQuests={3221}})}),
 h(-46,{
 n(1920,{coords={
 [1421]={{63.4,65.2}}},r=1,g={
@@ -18063,6 +18065,7 @@ i(3173,{coords={
 [1421]={{52,40.4}}},crs={1778,1797}}),
 s(157899,4767,{crs={3578},description="This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",f=4,loc=44}),
 s(158037,5110,{crs={1867,1888,1889,1912,1913,1914,1915,1920,2120,3577,3578},description="This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",f=4,loc=42,lvl=13}),
+i(271343,{b=1,crs={1973,1974},lvl=20}),
 r(6686,{crs={3530,3531},itemID=5771,learnedAt=50,requireSkill=197,skillID=2948})})}}),
 m(1434,{icon=236844,lore="The Stranglethorn Vale is a vast jungle south of Duskwood.\n\nJungle trolls patrol this steaming rainforest. Ancient Gurubashi trolls once ruled the region, and the ruins of their great cities crumble in the jungle's heat and growth. Naga hunt along the coast and vicious animals and plants, including the eponymous strangle-thorns, make travel dangerous. The Arena, a center for gladiatorial games set in a ruined Gurubashi fighting stadium, draws shady characters of all races. The Blackwater Raiders, a vile group of pirates, make their home in Booty Bay, on the Stranglethorn's southern coast.",g={
 h(-12,{

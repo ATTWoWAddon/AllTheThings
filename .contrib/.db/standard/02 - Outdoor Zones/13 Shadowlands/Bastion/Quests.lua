@@ -2095,7 +2095,6 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 				q(58117),	-- Triggered after turning in The Aspirant's Crucible (57709)
 				q(60294),	-- Triggered after choosing Larion from Nemea during Pride Or Unit quest
 				q(60293),	-- Triggered after choosing Phalynx from Pelodis during Pride Or Unit quest
-				q(62734),	-- Triggered after opening Silver Strongbox during "The Sweetest Tribute" (questID 62733) (spellID 348442)
 				q(60259),	-- Your Personal Assistant - choosing Akiris
 				q(60260),	-- Your Personal Assistant - choosing Ipa — shares appearance with Dintos + Minta, so possible each steward has its own questID and you get credit for all the ones that share its appearance?
 				q(60261),	-- Your Personal Assistant - this one has triggered when choosing Thima and Syla so far

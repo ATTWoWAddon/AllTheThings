@@ -176,6 +176,7 @@ profession(HERBALISM, {
 			},
 			sym = gather(
 				13463,	-- Dreamfoil
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				268418	-- Scarce Herb Seeds
 			),
@@ -185,6 +186,7 @@ profession(HERBALISM, {
 			maps = { MAP.FELWOOD },
 			sym = gather(
 				13463,	-- Dreamfoil
+				13468,	-- Black Lotus
 				11514	-- Fel Creep
 			),
 		}),
@@ -282,6 +284,7 @@ profession(HERBALISM, {
 			},
 			sym = gather(
 				13464,	-- Golden Sansam
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				268418	-- Scarce Herb Seeds
 			),
@@ -291,6 +294,7 @@ profession(HERBALISM, {
 			maps = { MAP.FELWOOD },
 			sym = gather(
 				13464,	-- Golden Sansam
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				11514	-- Fel Creep
 			),
@@ -348,6 +352,7 @@ profession(HERBALISM, {
 			},
 			sym = gather(
 				8846,	-- Gromsblood
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				268418	-- Scarce Herb Seeds
 			),
@@ -357,6 +362,7 @@ profession(HERBALISM, {
 			maps = { MAP.FELWOOD },
 			sym = gather(
 				8846,	-- Gromsblood
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				11514	-- Fel Creep
 			),
@@ -366,6 +372,7 @@ profession(HERBALISM, {
 			maps = { MAP.WINTERSPRING },
 			sym = gather(
 				13467,	-- Icecap
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				268418	-- Scarce Herb Seeds
 			),
@@ -484,6 +491,7 @@ profession(HERBALISM, {
 			},
 			sym = gather(
 				13465,	-- Mountain Silversage
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				268418	-- Scarce Herb Seeds
 			),
@@ -493,6 +501,7 @@ profession(HERBALISM, {
 			maps = { MAP.FELWOOD },
 			sym = gather(
 				13465,	-- Mountain Silversage
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				11514	-- Fel Creep
 			),
@@ -578,6 +587,7 @@ profession(HERBALISM, {
 			},
 			sym = gather(
 				13466,	-- Plaguebloom
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				268418	-- Scarce Herb Seeds
 			),
@@ -587,6 +597,7 @@ profession(HERBALISM, {
 			maps = { MAP.FELWOOD },
 			sym = gather(
 				13466,	-- Plaguebloom
+				13468,	-- Black Lotus
 				249274,	-- Stranglevine
 				11514	-- Fel Creep
 			),
@@ -735,6 +746,7 @@ profession(HERBALISM, {
 			maps = { MAP.MOUNT_HYJAL },
 			sym = gather(
 				248821,	-- Demonsage
+				13468,	-- Black Lotus
 				13465,	-- Mountain Silversage
 				249274,	-- Stranglevine
 				248822	-- Death Lotus
@@ -745,6 +757,7 @@ profession(HERBALISM, {
 			maps = { MAP.MOUNT_HYJAL },
 			sym = gather(
 				248823,	-- Marefoil
+				13468,	-- Black Lotus
 				13463,	-- Dreamfoil
 				249274,	-- Stranglevine
 				248822	-- Death Lotus

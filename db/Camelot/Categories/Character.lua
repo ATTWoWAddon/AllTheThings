@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,cl,crit,faction,flt,h,i,mnt,prof,q,qo,r,s=_.CreateAchievement,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource;
@@ -500,14 +500,13 @@ qo(2,{coords={
 qo(3,{coords={
 [1411]={{55.2,75.4}}},providers={{"n",276801}}})}}),
 q(99211,{awp=16001,coords={
-[1420]={{59.8,52.6}}},lvl=60,qgs={4731},races={5},sym={{"select","itemID",13334,274799}},g={
+[1420]={{59.8,52.6}}},lvl=60,qgs={4731},races={5},sym={{"select","itemID",13334,274799,18791}},g={
 qo(1,{coords={
 [1420]={{59.8,52.4}}},providers={{"n",276793}}}),
 qo(2,{coords={
 [1420]={{59.8,52.4}}},providers={{"n",276797}}}),
 qo(3,{coords={
-[1420]={{59.8,52.6}}},providers={{"n",276796}}}),
-mnt(1277336,{b=1,itemID=265840,lvl=60,requireSkill=554})}}),
+[1420]={{59.8,52.6}}},providers={{"n",276796}}})}}),
 q(95511,{awp=16001,coords={
 [1457]={{38.4,15.6}}},lc={1,"spellID",33391},lvl=40,qgs={4730},races={4},sym={{"select","itemID",8632,274706,8631,8629}},g={
 qo(1,{coords={

@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,cl,crit,cs,e,faction,h,i,inst,mnt,n,o,p,prof,q,qo,r,s,settings,toy=_.CreateAchievement,_.CreateHeader,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateEncounter,_.CreateFaction,_.CreateCustomHeader,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.Settings,_.CreateToy;
@@ -725,7 +725,6 @@ qo(4,{providers={{"i",22014}}})}})})}),
 inst(78790,{awp=16001,icon=409547,isRaid=1,lvl=60,zoneTextAreaIDs={16871,17180},g={
 h(-12,{
 ach(62035,{
-crit(116061,{achID=62035,id=8,providers={{"n",259912}}}),
 crit(116068,{achID=62035,id=7,providers={{"n",259905}}})})}),
 h(-31,{
 faction(2819,{icon=1394958})}),
@@ -795,8 +794,35 @@ s(310659,278656,{f=6,loc=47,spellID=1308351}),
 s(310657,278616,{f=5,loc=45}),
 crit(116067,{achID=62035,id=1})}),
 n(259911,{
-s(310783,278940,{f=4,loc=40}),
-crit(116066,{achID=62035,id=6})}),
+s(310783,278940,{f=4,loc=40})}),
+o(665113,{
+s(310786,278943,{f=6,loc=43}),
+s(310781,278937,{f=6,loc=47}),
+s(310809,278971,{f=4,loc=44}),
+i(278975,{f=53,spellID=1309283}),
+i(279499,{f=52}),
+s(310674,278671,{f=28}),
+s(310668,278665,{f=21}),
+s(310784,278941,{f=5,loc=44}),
+i(278945,{f=52})}),
+n(259906,{
+s(310803,278964,{f=4,loc=42}),
+s(310673,278670,{f=20}),
+s(310805,278966,{f=5,loc=47}),
+i(278969,{f=54,spellID=1309062}),
+s(310806,278967,{f=6,loc=46}),
+i(279498,{f=51}),
+s(310804,278965,{f=5,loc=45,spellID=1294786}),
+s(310807,278968,{f=7,loc=41}),
+s(310620,278556,{f=4,loc=47}),
+s(310763,278916,{f=7,loc=45})}),
+o(651023,{
+i(279039,{b=1,c={1,7,9},lvl=60}),
+i(279038,{b=1,c={2,4,5},lvl=60}),
+i(279037,{b=1,c={3,8,11},lvl=60}),
+s(310814,278977,{f=5,loc=43}),
+i(278981,{f=52}),
+s(304772,269027,{f=25})}),
 h(-63,{
 r(1306522,{b=1,itemID=279297,learnedAt=300,requireSkill=333,skillID=2940}),
 r(1306542,{b=1,itemID=279317,learnedAt=300,requireSkill=197,skillID=2948}),
@@ -812,8 +838,9 @@ ach(62034)}),
 h(-31,{
 faction(2765,{icon=456570,maps={2482}})}),
 h(-45,{
+q(99600,{qgs={278025},sourceQuests={93314}}),
 q(93314,{awp=16001,qgs={278025}}),
-q(99602,{awp=16001,description="Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",g={
+q(99602,{awp=16001,description="Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",qgs={278025},sourceQuests={99600},g={
 qo(1,{providers={{"n",250079}}}),
 i(294110,{f=113})}})}),
 e(3337,{npcID=249790,g={
@@ -1001,7 +1028,8 @@ crit(116073,{achID=62034,id=7})}}),
 e(3347,{crs={250080,250082,250083,250084,263142,263143},g={
 s(310342,278454,{f=20}),
 i(278269,{f=52}),
-s(310343,278455,{f=4,loc=47,u=1}),
+s(310597,278522,{f=5,loc=47}),
+s(310343,278455,{f=4,loc=47}),
 s(310332,278443,{f=6,loc=46}),
 s(311110,279488,{f=5,loc=46,spellID=1308020}),
 s(310255,278259,{f=3,spellID=1306680}),
@@ -1018,6 +1046,7 @@ s(310348,278461,{f=20,u=1}),
 s(310449,278473,{f=6,loc=43})}}),
 e(3349,{npcID=250079,g={
 s(311441,280207,{f=21}),
+i(280212,{f=52}),
 i(279026,{b=1,c={1,7,9},lvl=60,u=1}),
 i(279025,{b=1,c={2,4,5},lvl=60,u=1}),
 i(279024,{b=1,c={3,8,11},lvl=60}),
@@ -4826,7 +4855,7 @@ r(1255025,{crs={272319},itemID=252882,learnedAt=265,requireSkill=165,skillID=294
 s(317871,287042,{crs={253214,253215,261786,261898,261934,262684,262689,262696},f=7,loc=41,lvl=56}),
 s(317866,287044,{crs={253214,253215,261749,261786,262117,262682,262685,262689,262696},f=3,lvl=55}),
 s(317865,287046,{crs={261785,261786,261934,262689,262696},f=28,lvl=56}),
-r(1250152,{b=1,crs={253214,253215,261898,261934,262689,262696},itemID=250183,learnedAt=275,requireSkill=185,skillID=2939}),
+r(1250152,{crs={253214,253215,261898,261934,262689,262696},itemID=250183,learnedAt=275,requireSkill=185,skillID=2939}),
 s(317864,287037,{crs={253214,253215,261779,261783,261898,261934,262117,262685,262696},f=4,loc=42,lvl=55}),
 s(317879,287038,{crs={253214,261786,261898},f=4,loc=47,lvl=54}),
 s(317877,287039,{crs={253215,261771,261898,261934,262684,262685,262689},f=5,loc=43,lvl=55}),

@@ -20,12 +20,17 @@ instanceroot(2981, {	-- Hyjal Summit
 			}),
 		}),
 		n(QUESTS, {
+			q(99600, {	-- The Darkness Below
+				sourceQuest = 93314,	-- The Gods of the Summit
+				qg = 278025,	-- Jereman <Wild God>
+			}),
 			q(93314, {	-- The Gods of the Summit
 				qg = 278025,	-- Jereman <Wild God>
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			q(99602, {	-- The Wild King Must Die
-				-- TODO: giver not on Wowhead yet; the quest text is Jereman's, who stays with Nythus inside the raid.
+				sourceQuest = 99600,	-- The Darkness Below
+				qg = 278025,	-- Jereman <Wild God>
 				description = "Players who completed this quest before the Dec 15, 2026 hotfix can claim the Big Bauble Bag from Rix Xizzix <Lost and Found> in Booty Bay.",
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
@@ -281,9 +286,8 @@ instanceroot(2981, {	-- Hyjal Summit
 			groups = {
 				i(278454),	-- Astralthorn Dagger
 				i(278269),	-- Basaltus' Seal
-				i(278455, {	-- Footwraps of Serenity
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278522),	-- Footpads of the Sisterhood
+				i(278455),	-- Footwraps of Serenity
 				i(278443),	-- Leggings of Ancient Council
 				i(279488),	-- Nightsaber Leggings
 				i(278259),	-- Phantom Commander Cloak
@@ -312,6 +316,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			creatureID = 250079,	-- Valdrus Blackthorne
 			groups = {
 				i(280207),	-- Amalgamation Splitter
+				i(280212),	-- Band of Fallen Ambition
 				i(279026, {	-- Corrupted Chestguard of the Harbinger
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),

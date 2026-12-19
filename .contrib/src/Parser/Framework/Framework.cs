@@ -3158,7 +3158,7 @@ namespace ATT
 									ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 								}
 							}
-							localeBuilder.AppendLine("})\ndo phases[key].name = value; end");
+							localeBuilder.AppendLine("})").AppendLine("do phases[key].name = value; end");
 						}
 					}
 					foreach (var localePair in localizationForDescriptions)
@@ -3174,7 +3174,7 @@ namespace ATT
 									ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 								}
 							}
-							localeBuilder.AppendLine("})\ndo phases[key].description = value; end");
+							localeBuilder.AppendLine("})").AppendLine("do phases[key].description = value; end");
 						}
 					}
 					foreach (var localePair in localizationForLore)
@@ -3190,7 +3190,7 @@ namespace ATT
 									ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 								}
 							}
-							localeBuilder.AppendLine("})\ndo phases[key].lore = value; end");
+							localeBuilder.AppendLine("})").AppendLine("do phases[key].lore = value; end");
 						}
 					}
 
@@ -3302,7 +3302,7 @@ namespace ATT
 										ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 									}
 								}
-								localeBuilder.AppendLine("})\ndo achievements[key].name = value; end");
+								localeBuilder.AppendLine("})").AppendLine("do achievements[key].name = value; end");
 							}
 						}
 						foreach (var localePair in localizationForDescriptions)
@@ -3318,7 +3318,7 @@ namespace ATT
 										ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 									}
 								}
-								localeBuilder.AppendLine("})\ndo achievements[key].description = value; end");
+								localeBuilder.AppendLine("})").AppendLine("do achievements[key].description = value; end");
 							}
 						}
 						foreach (var localePair in localizationForLore)
@@ -3334,7 +3334,7 @@ namespace ATT
 										ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 									}
 								}
-								localeBuilder.AppendLine("})\ndo achievements[key].lore = value; end");
+								localeBuilder.AppendLine("})").AppendLine("do achievements[key].lore = value; end");
 							}
 						}
 
@@ -3432,7 +3432,7 @@ namespace ATT
 										ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 									}
 								}
-								localeBuilder.AppendLine("})\ndo achievementCategories[key].name = value; end");
+								localeBuilder.AppendLine("})").AppendLine("do achievementCategories[key].name = value; end");
 							}
 						}
 
@@ -3567,7 +3567,7 @@ namespace ATT
 										ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 									}
 								}
-								localeBuilder.AppendLine("})\ndo achievementCriterias[key].name = value; end");
+								localeBuilder.AppendLine("})").AppendLine("do achievementCriterias[key].name = value; end");
 							}
 						}
 
@@ -3643,7 +3643,7 @@ namespace ATT
 					if (localizationByLocale.TryGetValue(locale[0], out StringBuilder localeBuilder)) localeFile.Append(localeBuilder.ToString());
 					var localeFilename = $"{locale[1]}.lua";
 					writtenLocaleFiles.Add(localeFilename);
-					WriteIfDifferent(Path.Combine(localesFolder, localeFilename), localeFile.ToString());
+					WriteReleaseLuaIfDifferent(Path.Combine(localesFolder, localeFilename), localeFile.ToString());
 				}
 				// Languages which aren't supported anymore
 				foreach (var file in Directory.GetFiles(localesFolder, "*.lua"))
@@ -3652,36 +3652,34 @@ namespace ATT
 				}
 
 				// Localization header constant debugger
-				nameDatabase.AppendLine((
-					"\r\n" +
-					"-- Add a Header & Filter debugger\r\n" +
-					"setmetatable(_.FilterConstants, {\r\n" +
-					"    __index = function(t, key)\r\n" +
-					"\t    if key == \"ToDebugString\" then return end\r\n" +
-					"        _.print(\"MISSING FilterConstant:\", key);\r\n" +
-					"        rawset(t, key, -9999999999);\r\n" +
-					"        return -9999999999;\r\n" +
-					"    end\r\n" +
-					"})\r\n" +
-					"setmetatable(_.HeaderConstants, {\r\n" +
-					"    __index = function(t, key)\r\n" +
-					"\t    if key == \"ToDebugString\" then return end\r\n" +
-					"        _.print(\"MISSING HeaderConstant:\", key);\r\n" +
-					"        rawset(t, key, -9999999999);\r\n" +
-					"        return -9999999999;\r\n" +
-					"    end\r\n" +
-					"})"
-				));
+				nameDatabase.Append(string.Join(LuaNewLine,
+					"-- Add a Header & Filter debugger",
+					"setmetatable(_.FilterConstants, {",
+					"\t__index = function(t, key)",
+					"\t\tif key == \"ToDebugString\" then return end",
+					"\t\t_.print(\"MISSING FilterConstant:\", key);",
+					"\t\trawset(t, key, -9999999999);",
+					"\t\treturn -9999999999;",
+					"\tend",
+					"})",
+					"setmetatable(_.HeaderConstants, {",
+					"\t__index = function(t, key)",
+					"\t\tif key == \"ToDebugString\" then return end",
+					"\t\t_.print(\"MISSING HeaderConstant:\", key);",
+					"\t\trawset(t, key, -9999999999);",
+					"\t\treturn -9999999999;",
+					"\tend",
+					"})")).Append(LuaNewLine);
 				// The language files are separate chunks, so they find the tables of this file through _
 				nameDatabase.AppendLine().AppendLine("-- Tables which the language files (Locales) add their translations to")
 					.Append("_.LocalizationTables = { ")
 					.Append(string.Join(", ", sharedLocalizationTables.Select(name => name + " = " + name)))
 					.AppendLine(" }");
-				WriteIfDifferent(Path.Combine(addonRootFolder, $"db/{dbRootFolder}NameDB.lua"), nameDatabase.ToString());
+				WriteReleaseLuaIfDifferent(Path.Combine(addonRootFolder, $"db/{dbRootFolder}NameDB.lua"), nameDatabase.ToString());
 
 				// Check to make sure the content is different since Diff tools are dumb as hell.
 				var filename = Path.Combine(addonRootFolder, $"db/{dbRootFolder}LocalizationDB.lua");
-				WriteIfDifferent(filename, localizationDatabase.ToString());
+				WriteReleaseLuaIfDifferent(filename, localizationDatabase.ToString());
 
 				// General ExportDBs
 				var referenceDB = AutoGeneratedTag(new StringBuilder());
@@ -3702,7 +3700,7 @@ namespace ATT
 								{
 									Dictionary<string, object> exports = exportDB.Value as Dictionary<string, object>;
 									CleanupExportDictionaryValue(exports, names);
-									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}=\n").ToString()).AppendLine();
+									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
 								}
 							}
 							break;
@@ -3712,7 +3710,7 @@ namespace ATT
 								{
 									Dictionary<string, object> exports = exportDB.Value as Dictionary<string, object>;
 									CleanupExportDictionaryValue(exports, names);
-									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}=\n").ToString()).AppendLine();
+									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
 								}
 							}
 							break;
@@ -3722,7 +3720,7 @@ namespace ATT
 								{
 									Dictionary<string, object> exports = exportDB.Value as Dictionary<string, object>;
 									CleanupExportDictionaryValue(exports, names);
-									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}=\n").ToString()).AppendLine();
+									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
 								}
 							}
 							break;
@@ -3732,7 +3730,7 @@ namespace ATT
 								{
 									Dictionary<string, object> exports = exportDB.Value as Dictionary<string, object>;
 									CleanupExportDictionaryValue(exports, names);
-									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}=\n").ToString()).AppendLine();
+									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
 								}
 							}
 							break;
@@ -3744,18 +3742,18 @@ namespace ATT
 								if (exportDB.Value is Dictionary<string, object> exports)
 								{
 									CleanupExportDictionaryValue(exports);
-									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}=\n").ToString()).AppendLine();
+									referenceDB.Append(ExportPureLua(exports).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
 								}
 								else
 								{
-									referenceDB.Append(ExportPureLua(exportDB.Value).Insert(0, $"_.{exportDB.Key}=\n").ToString()).AppendLine();
+									referenceDB.Append(ExportPureLua(exportDB.Value).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
 								}
 							}
 							break;
 					}
 				}
 				IncludePureNewlines = true;
-				WriteIfDifferent(referenceDBFilename, referenceDB.ToString());
+				WriteReleaseLuaIfDifferent(referenceDBFilename, referenceDB.ToString());
 
 				// General Incorporation data references
 				var incorporationFolder = Path.Combine(addonRootFolder, $".contrib/Debugging/IncorporationRefs", dbRootFolder);
@@ -4384,6 +4382,26 @@ namespace ATT
 			}
 		}
 
+		// Release Lua and automatic locale exports must use the same line endings on every host.
+		private static readonly string LuaNewLine = ValidateLuaNewLine("\n");
+
+		private static string ValidateLuaNewLine(string newLine)
+		{
+			if (newLine != "\n" && newLine != "\r\n")
+				throw new ArgumentOutOfRangeException(nameof(newLine), "Lua line endings must be LF or CRLF.");
+
+			return newLine;
+		}
+
+		private static void WriteReleaseLuaIfDifferent(string filename, string content)
+		{
+			var bytes = Encoding.UTF8.GetBytes(NormalizeNewlines(content, LuaNewLine));
+			if (!File.Exists(filename) || !File.ReadAllBytes(filename).SequenceEqual(bytes))
+			{
+				File.WriteAllBytes(filename, bytes);
+			}
+		}
+
 		public static void WriteIfDifferent(string filename, string content, string newLine = null)
 		{
 			content = NormalizeNewlines(content, newLine);
@@ -4490,7 +4508,7 @@ namespace ATT
 
 		private static StringBuilder AutoGeneratedTag(StringBuilder builder)
 		{
-			builder.Insert(0, "-- This file is dynamically generated by Parser! DO NOT MODIFY IT MANUALLY!\n");
+			builder.Insert(0, "-- This file is dynamically generated by Parser! DO NOT MODIFY IT MANUALLY!" + LuaNewLine);
 			return builder;
 		}
 

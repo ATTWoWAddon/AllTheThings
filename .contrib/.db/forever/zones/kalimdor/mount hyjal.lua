@@ -2167,6 +2167,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Corrupted Boots of the Sentinel
 						provider = { "i", 279041 },	-- Corrupted Boots of the Sentinel
 					}),
+					i(280914),	-- Boots of Conviction
 				},
 			}),
 			q(99042, {	-- The Path of Frost (Warden)
@@ -2721,7 +2722,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(273975),	-- Pattern: Manaflare Boots
 
 					-- Priest
-					i(273988),	-- Pattern: Pants of Conviction
+					i(273988, {	-- Pattern: Pants of Conviction
+						sourceQuest = 96344,	-- Friendly Advice
+					}),
 					i(273989),	-- Pattern: Gloves of Conviction
 					i(273990),	-- Pattern: Mantle of Conviction
 					i(273991),	-- Pattern: Treads of Conviction
@@ -2855,6 +2858,12 @@ root(ROOTS.HiddenQuestTriggers, {
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 	q(99043, {	-- TODO: unknown trigger; completed while hearthing out of Mount Hyjal after accepting The Eyes of the Spire (Warden) (Contributor Report)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(99063, {	-- completed with The Eyes of the Spire (Warden) (98970) turned in by a Hunter (Contributor Report)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(99068, {	-- completed with The Path of Frost (Sentinel) (99039) when choosing the Holy/Discipline Priest Boots of Conviction (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 });

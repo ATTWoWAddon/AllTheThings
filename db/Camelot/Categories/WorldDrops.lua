@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ah,cat,cl,flt,h,i,prof,r,s,toy=_.CreateHeader,_.CreateCategory,_.CreateCharacterClass,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateProfession,_.CreateRecipe,_.CreateItemSource,_.CreateToy;
@@ -201,6 +201,7 @@ flt(200,{
 prof(171,{
 r(1263005,{awp=16001,itemID=273085,learnedAt=140,requireSkill=171,skillID=2937}),
 r(11468,{itemID=9297,learnedAt=240,requireSkill=171,skillID=2937}),
+r(11447,{awp=16001,description="Rarely fished up in high-level zones.",itemID=288206,learnedAt=180,maps={1423,1430,1434,1444,1446,1447,1450,1452,2482,2548},requireSkill=171,skillID=2937}),
 r(3453,{itemID=3832,learnedAt=195,requireSkill=171,skillID=2937}),
 r(11472,{itemID=9298,learnedAt=245,requireSkill=171,skillID=2937}),
 r(2333,{itemID=3396,learnedAt=140,requireSkill=171,skillID=2937}),
