@@ -406,6 +406,80 @@ local function SaveNativeLink(links, key, name)
 	links[key] = (name ~= key or name:find("-", 1, true)) and name or true;
 end
 
+--- Get a previous address from the same GUID, before the window rebuilds its identifier.
+---@param character ATTAccountCharacter
+---@return string? key # Previous name-realm or first-name/surname key.
+local function GetLegacyCharacterKey(character)
+	local realm = character.realm;
+	-- Summary sends the literal REALM when a peer has no realm information.
+	if realm == "REALM" then return; end
+	if type(realm) == "string" and realm:find("%S") then
+		return (NormalizeLinkedCharacterIdentifier(character.name, realm));
+	end
+	local cached, name = character.Identifier, character.name;
+	if type(cached) == "string" and type(name) == "string" and cached:find("-", 1, true)
+		and cached:lower() ~= name:lower() then return cached; end
+end
+
+--- Verify the two legacy formats against a complete name reported for this GUID.
+---@param key string # Native full name normalized for lookup.
+---@param old string # Previous address in lowercase.
+---@return boolean matches
+local function MatchesLegacyCharacterKey(key, old)
+	local first, surname = key:match("^(%S+)%s+(.+)$");
+	if not first then return false; end
+	local prefix = key:lower() .. "-";
+	if #old > #prefix and old:sub(1, #prefix) == prefix then return true; end
+	-- A surname once treated as a realm lost its internal spaces during normalization.
+	local split = NormalizeLinkedCharacterIdentifier(first, surname);
+	return split ~= nil and split:lower() == old;
+end
+
+--- Move only unambiguous enabled links. Character records and their GUID keys stay untouched.
+---@param characters table<string, ATTAccountCharacter> # Saved records from the account fix runner or sync.
+---@param links ATTLinkedCharacters # Saved explicit links, before implicit Battle.net lookups.
+---@param updated? ATTAccountCharacter # On a late Summary only this record can gain a link.
+---@param previous? string # Its old key before the Summary replaced the cached identity.
+function app.MigrateForeverCharacterLinks(characters, links, updated, previous)
+	local aliases = {};
+	for key,enabled in pairs(links) do
+		if type(key) == "string" then
+			-- Case variants, disabled entries and confirmed native names block a move.
+			local id = key:lower();
+			aliases[id] = enabled == true and aliases[id] == nil and key or false;
+		end
+	end
+	if not next(aliases) or (previous and not aliases[previous:lower()]) then return; end
+
+	-- Count all owners before editing links. An old address can itself be a native hyphenated name.
+	local owners, moves = {}, {};
+	for _,character in pairs(characters) do
+		local name = character.name;
+		if type(name) == "string" and name:find("%S") then
+			local key = CamelCaseName(name);
+			local id = key:lower();
+			owners[id] = (owners[id] or 0) + 1;
+			local old = character == updated and previous or GetLegacyCharacterKey(character);
+			if old then
+				old = old:lower();
+				owners[old] = (owners[old] or 0) + 1;
+				if aliases[old] and (not updated or updated == character) and MatchesLegacyCharacterKey(key, old) then
+					moves[old] = name;
+				end
+			end
+		end
+	end
+	for old,name in pairs(moves) do
+		local key = CamelCaseName(name);
+		local id = key:lower();
+		-- Respect existing destinations, including disabled links and user-confirmed spellings.
+		if owners[old] == 1 and owners[id] == 1 and aliases[id] == nil then
+			SaveNativeLink(links, key, name);
+			links[aliases[old]] = nil;
+		end
+	end
+end
+
 --- Maps logical identifiers to regionally unique native full names, preserving native spelling.
 --- Numeric IDs and traditional name-realm identifiers pass through unchanged.
 ---@overload fun(identifier: string): string
@@ -1798,6 +1872,7 @@ MESSAGE_HANDLERS.rawchar = function(self, sender, content, responses)
 
 	-- Now cache the character and update!
 	local character = CharacterData[guid];
+	local previous;
 	if not character then
 		character = {};
 		character.guid = guid;
@@ -1811,6 +1886,15 @@ MESSAGE_HANDLERS.rawchar = function(self, sender, content, responses)
 		-- dropping one shifted every later field and put the build in Deaths.
 		local fieldData = fieldName == "Summary" and SplitStringKeepEmpty(";", fieldDataString) or SplitString(";", fieldDataString);
 		tremove(fieldData, 1);
+		if fieldName == "Summary" and UsesNativeNames() then
+			-- A truncated identity cannot replace a saved name or authorize a link.
+			if #fieldData ~= 12 or not fieldData[3]:find("%S") then return false; end
+			if fieldData[4] == "" then
+				previous = GetLegacyCharacterKey(character);
+			elseif fieldData[4] ~= "REALM" then
+				previous = NormalizeLinkedCharacterIdentifier(fieldData[3], fieldData[4]);
+			end
+		end
 		-- app.PrintDebug("deserialize",fieldName,"@",fieldDataString:len())
 		-- app.PrintTable(fieldData)
 		local ok, data = pcall(deserializers[fieldName], fieldName, character[fieldName], fieldData, character);
@@ -1818,12 +1902,15 @@ MESSAGE_HANDLERS.rawchar = function(self, sender, content, responses)
 			character[fieldName] = data;
 			-- app.PrintDebug("deserialized",fieldName,"@",fieldDataString:len(),"into",app.CountTable(data),"keys")
 		elseif not ok then
+			if fieldName == "Summary" then previous = nil; end
 			app.report("Failed to deserialize",fieldName,fieldDataString,data)
 		end
 	end
 
 	-- Notify the player.
 	CharacterData[guid] = character;
+	-- A complete Summary can identify one pending link after the account-wide fix ran.
+	if previous then app.MigrateForeverCharacterLinks(CharacterData, LinkedCharacters, character, previous); end
 
 	-- Cache some things related to BattleNet.
 	UpdateBattleTags();

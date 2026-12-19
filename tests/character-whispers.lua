@@ -160,6 +160,7 @@
 
 --- Fully initialized state and controls for one isolated transport scenario.
 ---@class ATTWhisperTestFixture
+---@field login fun(realm?: string): table<string,integer> # Run the SavedVariables callbacks and return persistent one-time markers.
 ---@field accounts table<string, integer> # Online game-account IDs indexed by character GUID.
 ---@field current ATTNameTestCharacter # Local character whose game region can change on reconnect.
 ---@field outgoing ATTWhisperTestAddonMessage[] # Captured character whispers.
@@ -178,6 +179,10 @@
 
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1");
 local root = arg[1] or ".";
+local migration = "MigrateForeverCharacterLinks";
+local refreshFile = assert(io.open(root .. "/lib/Refresh.lua", "rb"));
+local refreshSource = refreshFile:read("*a");
+refreshFile:close();
 local file = assert(io.open(root .. "/src/UI/Windows/Account Management.lua", "rb"));
 local source = file:read("*a"):gsub("\r\n", "\n");
 file:close();
@@ -315,6 +320,30 @@ local function fixture(mode, regionalNames, realm)
 		--- Read the fixture clock without advancing it during production cooldown checks.
 		---@return number now # Current simulated time.
 		function() return h.now; end);
+	-- Only the linked-character migration is pending. The account and settings persist across logins.
+	local applied = { ResetSavedCharacterIdentifiers = 1 };
+	for key in refreshSource:gmatch("OneTimeFixFunctions%.([%w_]+)%s*=") do
+		if key ~= migration then applied[key] = 1; end
+	end
+	local saved = { Windows = { ["Account Management"] = { LinkedCharacters = h.linked } } };
+	--- Start a fresh SavedVariables event cycle with the same account markers and linked characters.
+	---@param loginRealm? string # Override the current realm for this login.
+	---@return table<string,integer> applied # Account-wide one-time fix markers after login.
+	function h.login(loginRealm)
+		if loginRealm ~= nil then current.realm = loginRealm; end
+		local callbacks = {};
+		local refreshApp = setmetatable({
+			AddEventHandler = function(event, fn)
+				if event == "OnSavedVariablesAvailable" then callbacks[#callbacks+1] = fn; end
+			end,
+			GetWindow = function() error("the migration should run before windows load"); end,
+		}, { __index = app });
+		local refresh = assert(loadstring(refreshSource, "@lib/Refresh.lua"));
+		setfenv(refresh, setmetatable({AllTheThingsSavedVariables=saved}, {__index=_G}));
+		refresh("AllTheThings", refreshApp);
+		for _,callback in ipairs(callbacks) do callback(current, {OneTimeFixes=applied}, h.characters); end
+		return applied;
+	end
 	--- Resume one synchronization step and clear the handle when the coroutine ends.
 	---@param self ATTWhisperTestFixture # Fixture with an active synchronization coroutine.
 	function h:step()
@@ -566,6 +595,212 @@ test("The initial link check replies to the same numeric Battle.net sender", fun
 	assert(h.characters.first and h.characters.first.name == nil);
 	assert(#h.outgoing == 0 and #h.battleNet == 1);
 	assert(h.battleNet[1].target == 88 and h.battleNet[1].message == "check,current");
+end);
+
+test("Only verified legacy links survive a blank-realm Summary and reload as native links", function()
+	local h=fixture("forever",true,"");
+	local native,oldKey="Asha Brightvale","Asha Brightvale-OldRealm";
+	local progress={[123]=true};
+	h.characters.known={guid="known",name=native,realm="Old Realm",Identifier=oldKey,Spells=progress};
+	h.characters.legacy={guid="legacy",name="Milo",realm="Song"};
+	h.linked[oldKey]=true; h.linked["Milo-Song"]=true; h.linked["Uncached River-Song"]=true;
+	assert(h.login()[migration] == 1);
+	assert(h.linked[native] and not h.linked[oldKey] and h.linked["Milo-Song"]==true);
+	h:chat(native,"rawchar,known,Summary;TAG;Asha Brightvale;Asha Brightvale;;1;30;1;WARRIOR;1;45;0;16001");
+	assert(h.characters.known.realm=="" and h.characters.known.Spells==progress);
+	h.api.loadWindow(); h.api.broadcast();
+	assert(#h.outgoing==1 and h.outgoing[1].target==native);
+	for _,dormant in ipairs({"Milo-Song","Uncached River-Song"}) do
+		h.api.click(dormant); h:chat(dormant,"check,player,1");
+		assert(#h.outgoing==1 and not next(h.api.responses));
+	end
+	for _,wrong in ipairs({"Asha","Milo",oldKey}) do h:chat(wrong,"check,player,1"); assert(not next(h.api.responses)); end
+	h:chat(native,"check,player,1"); assert(h.api.responses[native]);
+	h.api.link("Uncached River-Song");
+	assert(h.linked["Uncached River-Song"]=="Uncached River-Song");
+	h:chat("Uncached River-Song","check,player,1"); assert(h.api.responses["Uncached River-Song"]);
+end);
+
+test("The migration uses the same GUID's saved identifier once, before window load", function()
+	local h=fixture("forever",true,"");
+	local name,key="Asha Brightvale","Asha Brightvale-OldRealm";
+	h.characters.known={guid="known",name=name,realm="",Identifier=key};
+	h.linked[key]=true;
+	local applied=h.login();
+	assert(applied[migration]==1 and applied.ResetSavedCharacterIdentifiers==1);
+	assert(h.linked[name]==true and h.linked[key]==nil);
+
+	-- Reintroduce a valid old entry to distinguish the marker from an idempotent second pass.
+	h.linked[name]=nil; h.linked[key]=true;
+	h.login();
+	assert(h.linked[name]==nil and h.linked[key]==true);
+	h.api.loadWindow(); h.api.loadWindow();
+	assert(h.linked[name]==nil and h.linked[key]==true);
+end);
+
+test("The migration respects disabled links, native name collisions, and Battle.net IDs", function()
+	local h=fixture("forever",true,"");
+	h.characters.disabled={name="Asha Brightvale",realm="Old Realm"};
+	h.linked["Asha Brightvale"]=false; h.linked["Asha Brightvale-OldRealm"]=true;
+	local name,key="Milo Stone","Milo Stone-OldRealm";
+	h.characters.known={name=name,realm="Old Realm"};
+	h.characters.collision={name=key,realm=""};
+	h.linked[key]=true; h.linked[88]=true;
+	-- Two different full names and realms can produce the same old name-realm key.
+	h.characters.one={name="Tess Fox",realm="Moon-River"};
+	h.characters.two={name="Tess Fox-Moon",realm="River"};
+	h.linked["Tess Fox-Moon-River"]=true;
+	h.login();
+	assert(h.linked["Tess Fox-Moon-River"]==true and h.linked["Tess Fox"]==nil and h.linked["Tess Fox-Moon"]==nil);
+	assert(h.linked["Asha Brightvale"]==false, "an explicitly disabled destination must stay disabled");
+	assert(h.linked["Asha Brightvale-OldRealm"], "a disabled destination blocks the whole move");
+	assert(h.linked[key]==true and h.linked[name]==nil, "a native name matching the old link is ambiguous");
+	h.api.loadWindow(); h.api.click(88); h.api.broadcast();
+	assert(h.linked[88]==true, "preserve numeric Battle.net links");
+	assert(#h.outgoing==0, "character whispers must skip ambiguous names and numeric Battle.net IDs");
+end);
+
+test("Only realm-less Forever with regional names migrates saved links", function()
+	local name,key="Asha Brightvale","Asha Brightvale-OldRealm";
+	for _,mode in ipairs({{"retail"},{"classic"},{"forever",false,""},{"forever",true,"Named Realm"}}) do
+		local h=fixture(unpack(mode));
+		h.characters.known={name=name,realm="Old Realm"}; h.linked[key]=true;
+		assert(h.login()[migration]==nil, "an ineligible login must leave the migration pending");
+		assert(h.linked[key]==true and h.linked[name]==nil);
+		if mode[3]=="Named Realm" then
+			assert(h.login("")[migration]==1 and h.linked[name]==true and h.linked[key]==nil);
+		end
+	end
+end);
+
+test("A legacy Summary received after the migration can identify an outstanding link", function()
+	local h=fixture("forever",true,"");
+	local peer,name,key="Linked Peer","Asha Brightvale","Asha Brightvale-OldRealm";
+	h.linked[peer]=true; h.linked[key]=true;
+	h.login(); h.api.loadWindow();
+	assert(h.linked[key]==true and h.linked[name]==nil);
+	h:chat(peer,"rawchar,late,Summary;TAG;"..name..";"..name..";Old Realm;1;30;1;WARRIOR;1;45;0;16001");
+	assert(h.characters.late.guid=="late" and h.linked[name]==true and h.linked[key]==nil);
+end);
+
+test("A repaired surname needs the same GUID's previous identifier", function()
+	local h = fixture("forever", true, "");
+	h.characters.known = {guid="known", name="Asha Brightvale", realm="", Identifier="Asha-Brightvale"};
+	h.characters.unknown = {guid="unknown", name="Milo River", realm=""};
+	h.linked["Asha-Brightvale"], h.linked["Milo-River"] = true, true;
+	h.login();
+	assert(h.linked["Asha Brightvale"] == true and not h.linked["Asha-Brightvale"]);
+	assert(h.linked["Milo-River"] == true and not h.linked["Milo River"]);
+end);
+
+test("A legacy key with normalized realm casing migrates only once", function()
+	local h = fixture("forever", true, "");
+	h.characters.known = {name="Émily River-Song", realm="Old Realm"};
+	h.linked["ÉMily River-Song-Oldrealm"] = true;
+	h.login();
+	assert(h.linked["ÉMily River-Song"] == "Émily River-Song");
+	assert(not h.linked["ÉMily River-Song-Oldrealm"]);
+	h.api.loadWindow();
+	h.api.broadcast();
+	assert(#h.outgoing == 1 and h.outgoing[1].target == "Émily River-Song");
+end);
+
+test("Two regions sharing a full name cannot claim a legacy link", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {guid="one", name="Asha River", realm="Old Realm", region="TW"};
+	h.characters.two = {guid="two", name="Asha River", realm="", region="EU"};
+	h.linked["Asha River-OldRealm"] = true;
+	h.login();
+	assert(h.linked["Asha River-OldRealm"] == true and not h.linked["Asha River"]);
+end);
+
+test("Later sync recovers the exact prior pair without authorizing a rename", function()
+	local h = fixture("forever", true, "");
+	local sender = "Linked Peer";
+	h.linked[sender], h.linked["Asha-River"], h.linked["Milo-Stone"] = true, true, true;
+	h.characters.known = {guid="known", name="Asha", realm="River"};
+	h.characters.other = {guid="other", name="Milo", realm="Stone"};
+	h.login();
+	h.api.loadWindow();
+	assert(not h.linked["Asha River"] and not h.linked["Milo Stone"]);
+	h:chat(sender, "rawchar,known,Summary;TAG;Asha River;Asha River;;1;30;1;WARRIOR;1;45;0;16002");
+	h:chat(sender, "rawchar,other,Summary;TAG;Milo Brook;Milo Brook;;1;30;1;WARRIOR;1;45;0;16002");
+	assert(h.linked["Asha River"] == true and not h.linked["Asha-River"]);
+	assert(h.linked["Milo-Stone"] == true and not h.linked["Milo Brook"]);
+end);
+
+test("A still-split surname on a different GUID blocks migration", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {name="Asha River", realm="", Identifier="Asha-River"};
+	h.characters.two = {name="Asha", realm="River"};
+	h.linked["Asha-River"] = true;
+	h.login();
+	assert(h.linked["Asha-River"] == true and not h.linked["Asha River"]);
+end);
+
+test("Conflicting aliases and disabled sources stay untouched", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {name="Milo Stone", realm="Old Realm"};
+	h.characters.two = {name="Asha River", realm="Old Realm"};
+	h.linked["Milo Stone-OldRealm"] = true;
+	h.linked["Milo Stone-Oldrealm"] = false;
+	h.linked["Asha River-OldRealm"] = false;
+	h.login();
+	assert(h.linked["Milo Stone-OldRealm"] and h.linked["Milo Stone-Oldrealm"] == false);
+	assert(h.linked["Asha River-OldRealm"] == false);
+	assert(not h.linked["Milo Stone"] and not h.linked["Asha River"]);
+end);
+
+test("A sync without a new identity does not rerun the migration", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {guid="one", name="Milo Stone", realm="Old Realm"};
+	h.linked["Linked Peer"] = true;
+	h.login();
+	h.api.loadWindow();
+	h.linked["Milo Stone-OldRealm"] = true;
+	h:chat("Linked Peer", "rawchar,one,region;3:EU");
+	assert(h.characters.one.region == "EU");
+	assert(h.linked["Milo Stone-OldRealm"] and not h.linked["Milo Stone"]);
+end);
+
+test("A truncated Summary cannot change a character or claim a pending link", function()
+	local h = fixture("forever", true, "");
+	h.linked["Linked Peer"], h.linked["Milo-River"] = true, true;
+	local record = {guid="alt", name="Milo", realm="River", Spells={[7]=true}};
+	h.characters.alt = record;
+	h.login();
+	h.api.loadWindow();
+	h:chat("Linked Peer","rawchar,alt,Summary;TAG;Milo River;Milo River;");
+	assert(record.name == "Milo" and record.realm == "River" and record.Spells[7]);
+	assert(h.linked["Milo-River"] and not h.linked["Milo River"]);
+	h:chat("Linked Peer","rawchar,alt,Summary;TAG;Milo River;Milo River;;1;30;1;WARRIOR;1;45;0;16002");
+	assert(h.characters.alt == record and record.Spells[7] and h.linked["Milo River"]);
+end);
+
+test("Legacy aliases respect surname spaces and disabled destination spelling", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {name="Tess de Luna",realm="",Identifier="Tess-DeLuna"};
+	h.characters.two = {name="Asha River",realm="Old Realm"};
+	h.linked["Tess-DeLuna"], h.linked["Asha River-OldRealm"] = true, true;
+	h.linked["asha river"] = false;
+	h.login();
+	assert(h.linked["Tess De Luna"] == "Tess de Luna" and not h.linked["Tess-DeLuna"]);
+	assert(h.linked["asha river"] == false and not h.linked["Asha River"]);
+	assert(h.linked["Asha River-OldRealm"], "A conflicting destination must leave the source intact");
+end);
+
+test("A later Summary migrates just its own link and ignores the sync realm placeholder", function()
+	local h = fixture("forever", true, "");
+	h.linked["Linked Peer"] = true;
+	h.login();
+	h.api.loadWindow();
+	h.characters.other = {name="Tess Moon",realm="Old Realm"};
+	h.linked["Tess Moon-OldRealm"], h.linked["Asha River-OldRealm"], h.linked["Milo River-Realm"] = true, true, true;
+	h:chat("Linked Peer","rawchar,alt,Summary;TAG;Asha River;Asha River;Old Realm;1;30;1;WARRIOR;1;45;0;16002");
+	h:chat("Linked Peer","rawchar,new,Summary;TAG;Milo River;Milo River;REALM;1;30;1;WARRIOR;1;45;0;16002");
+	assert(h.linked["Asha River"] and not h.linked["Asha River-OldRealm"]);
+	assert(h.linked["Tess Moon-OldRealm"] and not h.linked["Tess Moon"]);
+	assert(h.linked["Milo River-Realm"] and not h.linked["Milo River"]);
 end);
 
 test("First sync preserves an uncached accented native sender", function()
