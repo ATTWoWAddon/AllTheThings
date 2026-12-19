@@ -5455,12 +5455,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				{ 52.0, 38.8, REDRIDGE_MOUNTAINS },
 				{ 54.6, 60.6, TELDRASSIL },
 				{ 61.2, 59.8, WESTFALL },
-			},
-			-- #endif
-			-- #if AFTER TBC
-			maps = {
-				AZUREMYST_ISLE,
-				EVERSONG_WOODS,
+				-- #if AFTER TBC
+				{ 17.6, 78.2, AZUREMYST_ISLE },
+				{ 46.0, 52.6, EVERSONG_WOODS },
+				-- #endif
 			},
 			-- #endif
 			crs = {
@@ -5480,7 +5478,6 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				10157,	-- Moonkin Oracle
 				10160,	-- Raging Moonkin
 				10159,	-- Young Moonkin
-				-- #endif
 				-- #if AFTER TBC
 				17187,	-- Aberrant Owlbeast
 				17448,	-- Chieftain Oomooroo
@@ -5492,6 +5489,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				17188,	-- Raging Owlbeast
 				17373,	-- Timberstrider
 				17372,	-- Timberstrider Fledgling
+				-- #endif
 				-- #endif
 			},
 			description =
