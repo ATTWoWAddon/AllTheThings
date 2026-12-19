@@ -1,6 +1,9 @@
 "use strict";
 
+// Format editable Lua localization tables without rewriting direct WoW exports.
+const { isUtf8 } = require("node:buffer");
 const fs = require("node:fs");
+const path = require("node:path");
 const { parseLocalizationTables } = require("./localization-syntax");
 
 const locales = "en de es mx fr it ko pt ru cn tw".split(" ");
@@ -207,18 +210,44 @@ function normalize(source, warn, report) {
 	return parts.join("");
 }
 
+// Mirror the CRLF exceptions in .gitattributes even for copies outside a Git
+// checkout. The neighboring Python estimate ExplorationPositions.lua uses LF.
+const wowExports = [
+	/\/\.contrib\/\.raw\/ItemDB\/[^/]+\.lua$/i,
+	/\/\.contrib\/\.db\/forever\/\.config\/exploration\/ExplorationAreaPositionDB\.lua$/i,
+	/\/\.contrib\/\.db\/(?:standard|season of discovery)\/00 - DB\/ExplorationDB\/ExplorationDB - [^/]*\.lua$/i,
+];
+
+// The VS Code task receives whatever file is active, including non-Lua inputs.
+function isEditableLua(file) {
+	if (path.extname(file).toLowerCase() !== ".lua") return false;
+	const name = file.split(path.sep).join("/");
+	return !wowExports.some(pattern => pattern.test(name));
+}
+
 const file = process.argv[2];
 if (!file) {
 	console.error("Please provide the path of the file to process");
 	process.exitCode = 1;
 } else {
 	try {
-		const source = fs.readFileSync(file, "utf8");
-		const output = normalize(source,
+		// Check both the selected path and the target of a possible symlink.
+		if (!isEditableLua(path.resolve(file)) || !isEditableLua(fs.realpathSync(file))) {
+			console.log("Skipping non-Lua file or WoW export.");
+			return;
+		}
+		// A permissive decode would save replacement characters on any EOL change.
+		const bytes = fs.readFileSync(file);
+		if (!isUtf8(bytes)) throw new Error("Invalid UTF-8. File left unchanged.");
+		const source = bytes.toString("utf8");
+		// Lua 5.1 treats both CRLF and LFCR as one break, including in long strings.
+		const lua = source.replace(/^\uFEFF/, "").replace(/\r\n|\n\r|\r/g, "\n");
+		const output = normalize(lua,
 			(line, message) => console.warn(`${file}:${line}: ${message}`),
 			(line, message) => console.log(`${file}:${line}: ${message}`));
-		if (output !== source) fs.writeFileSync(file, output, "utf8");
-		console.log(output === source ? "No changes." : "Normalized localization tables.");
+		const result = output && !output.endsWith("\n") ? output + "\n" : output;
+		if (result !== source) fs.writeFileSync(file, result, "utf8");
+		console.log(result === source ? "No changes." : "Normalized localization tables.");
 	} catch (error) {
 		console.error(`${file}: ${error.message}`);
 		process.exitCode = 1;
