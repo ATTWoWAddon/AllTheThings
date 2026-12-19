@@ -79,13 +79,15 @@ app.config text eol=lf
 # Database sync batch scripts
 .contrib/db-sync/*.cmd text eol=crlf
 
-# Runtime Lua, Parser output, tests and locales.
+# Runtime Lua and Parser output.
 /AllTheThings.lua text eol=lf
 /db/**/*.lua text eol=lf
 /lib/**/*.lua  text eol=lf
 /src/**/*.lua  text eol=lf
-/tests/*.lua     text eol=lf
-/locales/*.lua   text eol=lf
+
+# Keep Lua tests and locales on LF, including files in subdirectories.
+/tests/**/*.lua   text eol=lf
+/locales/**/*.lua text eol=lf
 
 # Preserve archived console output and the exact embedded license bytes.
 /.contrib/Harvesters/DBs/Compared_*.txt -text !eol

@@ -301,8 +301,8 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Lua tests and localization files.
-[/{tests,locales}/*.lua]
+# Apply the same Lua format to tests and locales at every directory depth.
+[/{tests,locales}/**.lua]
 charset = utf-8
 end_of_line = lf
 indent_style = tab
