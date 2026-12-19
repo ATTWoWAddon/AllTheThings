@@ -5478,6 +5478,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				10157,	-- Moonkin Oracle
 				10160,	-- Raging Moonkin
 				10159,	-- Young Moonkin
+				-- #endif
 				-- #if AFTER TBC
 				17187,	-- Aberrant Owlbeast
 				17448,	-- Chieftain Oomooroo
@@ -5489,7 +5490,6 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				17188,	-- Raging Owlbeast
 				17373,	-- Timberstrider
 				17372,	-- Timberstrider Fledgling
-				-- #endif
 				-- #endif
 			},
 			description =
