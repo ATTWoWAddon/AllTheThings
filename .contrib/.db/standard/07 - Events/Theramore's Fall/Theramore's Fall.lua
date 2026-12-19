@@ -7,7 +7,7 @@
 local OnUpdateForTheramoresFall = [[function(t)
 if
 -- #if BEFORE WOD
- not _.Settings:GetUnobtainableFilter(]] .. MOP_PHASE_SIEGE_OF_ORGRIMMAR .. [[) or
+]] .. " not _.Settings:GetUnobtainableFilter(" .. MOP_PHASE_SIEGE_OF_ORGRIMMAR .. [[) or
 -- #endif
 	_.CurrentCharacter.Achievements[7467] or _.CurrentCharacter.Achievements[7468] then
 -- #if BEFORE WOD

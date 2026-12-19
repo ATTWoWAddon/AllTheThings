@@ -1811,17 +1811,19 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			q(28748, {	-- Lawn of the Dead
 				-- #if BEFORE 6.0.2
+				-- The two spaces before each macro command are part of the displayed instructions.
 				description = [[WARNING: If you want the achievements, you'll need to follow this step-by-step guide: (Credit: Toasts-Atiesh)
 
 1. Track bloom and doom progress using /script AddTrackedAchievement(5365)
 2. Make this a macro
-  /script SelectGossipAvailableQuest(1)
-  /script SelectGossipActiveQuest(1)
-  /script CompleteQuest()
-  /script SelectGossipOption(1)
-  /script AcceptQuest()
-  /click StaticPopup1Button1
-3. Start Quest and then click leave vehicle immediately. (Quest should fail)
+]] ..
+					"  /script SelectGossipAvailableQuest(1)\n" ..
+					"  /script SelectGossipActiveQuest(1)\n" ..
+					"  /script CompleteQuest()\n" ..
+					"  /script SelectGossipOption(1)\n" ..
+					"  /script AcceptQuest()\n" ..
+					"  /click StaticPopup1Button1\n" ..
+					[[3. Start Quest and then click leave vehicle immediately. (Quest should fail)
 4. Click abandon quest (DO NOT CONFIRM YET!) and then speak to the quest giver.
 5. Use the macro while the abandon quest popup is still open while the npc's Accept Quest dialog is displayed.
 Game should start with a 0/7 wave counter below and u have no plant quest in log.
