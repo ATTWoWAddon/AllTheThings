@@ -136,6 +136,7 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278979),	-- Warden's Resolve
 		}),
 		n(ZONE_DROPS, {
+			i(278992),	-- Barrow Bastion
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
 			i(18257, {	-- Recipe: Major Rejuvenation Potion (RECIPE!)

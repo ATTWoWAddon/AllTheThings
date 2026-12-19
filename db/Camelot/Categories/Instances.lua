@@ -835,6 +835,7 @@ i(278981,{f=52}),
 s(304772,269027,{f=25}),
 s(310816,278979,{f=7,loc=42})}),
 h(-63,{
+s(310823,278992,{f=8}),
 r(1306522,{b=1,itemID=279297,learnedAt=300,requireSkill=333,skillID=2940}),
 r(1306542,{b=1,itemID=279317,learnedAt=300,requireSkill=197,skillID=2948}),
 r(22732,{crs={260152,260451,266592,271411},itemID=18257,learnedAt=300,requireSkill=171,skillID=2937}),
