@@ -115,13 +115,25 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278556),	-- Sayaadstep Sandals
 			i(278916),	-- Waistguard of Hidden Splendor
 		}),
+		n(259913, {	-- Umbrinoth
+			i(278951),	-- Darklash Girdle
+			i(278986),	-- Defiance Waistcord
+			i(278926),	-- Fallen World Girdle
+			i(278988),	-- Legionmaster's Handgrips
+			i(278970),	-- Legwraps of Gathering Flame
+			i(278973),	-- Warhide Vest
+		}),
 		o(651023, {	-- Cache of the Warden
+			i(278957),	-- Buriza-Do Kyanon
 			i(279039),	-- Corrupted Leggings of the Harbinger
 			i(279038),	-- Corrupted Leggings of the Sentinel
 			i(279037),	-- Corrupted Leggings of the Warden
+			i(278976),	-- Footpads of Final Judgment
+			i(278980),	-- Hunter's Trophy
 			i(278977),	-- Nightwarden Bindings
 			i(278981),	-- Signet of Darkhallow
 			i(269027),	-- Sonya's Darkened Glaive
+			i(278979),	-- Warden's Resolve
 		}),
 		n(ZONE_DROPS, {
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
