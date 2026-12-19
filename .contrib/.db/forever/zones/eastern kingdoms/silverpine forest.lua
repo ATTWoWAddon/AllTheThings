@@ -805,14 +805,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
-					objective(1, {	-- Willingly offer blood
-						provider = { "o", 645153 },	-- Offering Stone
-						coord = { 58.1, 69.8, MAP.SILVERPINE_FOREST },
-					}),
-					objective(2, {	-- Release Tortured Soul
-						provider = { "i", 210713 },	-- Tortured Soul
-					}),
-					objective(3, {	-- 0/1 Tortured Soul slain
+					objective(1, {	-- 0/1 Tortured Soul slain
+						cost = {{ "i", 210713, 1 }},	-- Tortured Soul (PQI!)
 						provider = { "n", 212753 },	-- Tortured Soul
 						coord = { 58.0, 69.8, MAP.SILVERPINE_FOREST },
 					}),
