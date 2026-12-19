@@ -1238,6 +1238,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "浸水的書籍",
 		},
 	},
+[423901] = {
+		readable = "Book",
+		text = {
+			en = "Book",
+			de = "Buch",
+			es = "Libro",
+			mx = "Libro",
+			fr = "Livre",
+			it = "Book",
+			ko = "책",
+			pt = "Livro",
+			ru = "Книга",
+			cn = "书籍",
+			tw = "書籍",
+		},
+	},
 [423958] = {
 		readable = "Arathi Chest",
 		model = 5154231,

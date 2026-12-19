@@ -5269,7 +5269,6 @@ i(215458),	-- Enclosed Message
 i(215459),	-- Enclosed Message
 i(215460),	-- Enclosed Message
 i(215468),	-- Orders from the Grand Crusader
-i(215824),	-- A Luddite's Guide to Caring for Your Demonic Pet
 i(216491),	-- Shipment of Stranglethorn Lumber
 i(216492),	-- Whistle of the Mottled Raptor
 i(216523),	-- Rusted Cage Key

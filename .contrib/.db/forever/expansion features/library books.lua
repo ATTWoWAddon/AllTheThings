@@ -19,6 +19,7 @@ local LIBRARY_BOOKS_HEADER = createHeader({
 	},
 });
 local allBookSourceQuests = {
+	79953,	-- A Luddite's Guide to Caring for Your Demonic Pet
 	81955,	-- A Mind of Metal
 	84398,	-- A Study of the Light
 	79949,	-- A Web of Lies: Debunking Myths and Legends
@@ -123,6 +124,10 @@ root(ROOTS.ExpansionFeatures, {
 					i(277202),	-- Artifact Seeker's Pendant
 					i(281636),	-- Museum Keeper's Chain
 				},
+			}),
+			q(79953, {	-- A Luddite's Guide to Caring for Your Demonic Pet
+				qs = 215824,	-- A Luddite's Guide to Caring for Your Demonic Pet (QS!)
+				maps = { SWAMP_OF_SORROWS },
 			}),
 			q(81955, {	-- A Mind of Metal
 				qs = 220352,	-- A Mind of Metal (QS!)

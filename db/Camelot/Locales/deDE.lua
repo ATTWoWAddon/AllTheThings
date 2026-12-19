@@ -2296,6 +2296,7 @@ localize(ObjectNames, {
 	[423898] = "Mysteriöses Buch",
 	[423899] = "Schriftrollen",
 	[423900] = "Durchnässtes Buch",
+	[423901] = "Buch",
 	[424002] = "Kurzens Vorratskiste",
 	[424005] = "Taschenmüll",
 	[424006] = "Hastig eingerollter Beutel",

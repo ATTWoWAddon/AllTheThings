@@ -762,6 +762,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 			}),
 		}),
 		n(TREASURES, {
+			o(423901, {	-- Book
+				coord = { 61.4, 22.4, MAP.SWAMP_OF_SORROWS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(215824),	-- A Luddite's Guide to Caring for Your Demonic Pet
+				},
+			}),
 			o(424265, {	-- Grave
 				coord = { 16.3, 53.1, MAP.SWAMP_OF_SORROWS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
