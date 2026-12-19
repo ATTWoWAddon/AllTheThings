@@ -43,8 +43,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 181039 },	-- Rocky Dustbeard
 					coord = { 62.4, 50.5, THE_WAKING_SHORES },
 					groups = {
+						objective(1, {	-- 0/1 Put on climbing gear
+							provider = { "o", 375673 },	-- Climbing Gear
+							coord = { 62.4, 50.5, THE_WAKING_SHORES },
+						}),
+						objective(2, {	-- 0/1 Find a handhold on the cliff
+							provider = { "n", 186920 },	-- Handhold
+						}),
+						objective(3, {	-- 0/1 Clinging Gustbloom Sample
+							provider = { "i", 191138 },	-- Clinging Gustbloom Sample
+						}),
 						ach(16624),	-- Which Knot Was It Again?
-						i(191138),	-- Clinging Gustbloom Sample (QI!)
 					},
 				}),
 			}),

@@ -937,6 +937,14 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 			},
 			coord = { 52.7, 77.6, MAP.MIDNIGHT.SILVERMOON_CITY },
 			groups = {
+				objective(1, {	-- 0/1 Speak with Nelthius Shadestone
+					provider = { "n", 254616 },	-- Nelthius Shadestone <Master Engraver>
+					coord = { 52.6, 77.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+				}),
+				objective(2, {	-- 0/1 Budget Friendly gravestone selected
+					provider = { "o", 609858 },	-- Budget Friendly
+					coord = { 52.8, 77.7, MAP.MIDNIGHT.SILVERMOON_CITY },
+				}),
 				i(262966, {	-- Budget Friendly (CI!)
 					timeline = { REMOVED_12_1_0 },	-- The cosmetic remains, but the item was removed and its HQT can no longer be completed
 				}),
@@ -1803,6 +1811,14 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 				}),
 				q(94909, {	-- Blessings of Pestilence (TODO: unsure if it exist only here)
 					qs = 266438,	-- Idol of Pestilence (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Idol of Pestilence
+							providers = {
+								{ "i", 266438 },	-- Idol of Pestilence
+								{ "o", 584517 },	-- Heavy Trunk
+							},
+						}),
+					},
 				}),
 			}),
 			n(TREASURES, {

@@ -94,11 +94,46 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96048,	-- The Time to Strike
 							qg = 263479,	-- Riftblade Maella
 							coord = { 47.6, 51.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+							groups = {
+								objective(2, {	-- 0/1 Speak to Belath Dawnblade
+									provider = { "n", 263523 },	-- Belath Dawnblade <Illidari>
+									coord = { 51.4, 60.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(3, {	-- 0/1 Speak to Allari the Souleater
+									provider = { "n", 263524 },	-- Allari the Souleater <Illidari>
+									coord = { 51.4, 60.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(4, {	-- 0/1 Speak to Leona Darkstrider
+									provider = { "n", 263525 },	-- Leona Darkstrider
+									coord = { 51.4, 61.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(5, {	-- 0/100% Umbral Attuning Shard charged
+									provider = { "n", 263668 },	-- Revealed Coalesced Shadows
+								}),
+							},
 						}),
 						q(96703, {	-- Veterans of the Great Dark
 							sourceQuest = 96048,	-- The Time to Strike
 							qg = 263479,	-- Riftblade Maella
 							coord = { 47.6, 51.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+							groups = {
+								objective(2, {	-- 0/1 Speak to Commander Tala'saan
+									provider = { "n", 263522 },	-- Commander Tala'saan
+									coord = { 49.8, 40.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(3, {	-- 0/1 Speak to Baraat the Longshot
+									provider = { "n", 263520 },	-- Baraat the Longshot
+									coord = { 50.4, 41.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(4, {	-- 0/1 Speak to Captain Fareeya
+									provider = { "n", 268330 },	-- Captain Fareeya
+									coord = { 49.8, 40.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(5, {	-- 0/1 Speak to Archmage Y'mera
+									provider = { "n", 263519 },	-- Archmage Y'mera
+									coord = { 49.8, 41.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+							},
 						}),
 						q(96708, {	-- To the Voidstorm and Beyond!
 							sourceQuests = {
@@ -117,22 +152,47 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96051,	-- Through the Cold Rift
 							qg = 263482,	-- Riftblade Maella
 							coord = { 59.3, 19.5, VAL },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Allari the Souleater
+									provider = { "n", 265956 },	-- Allari the Souleater <Illidari>
+									coord = { 49.6, 29.4, VAL },
+								}),
+							},
 						}),
 						q(96473, {	-- Imperator Pertinax
 							sourceQuest = 96053,	-- Surveying the Frozen Wastes
 							qg = 263987,	-- Belath Dawnblade
 							coord = { 41.7, 84.6, VAL },
+							groups = {
+								objective(2, {	-- 0/1 Imperator Pertinax slain
+									provider = { "n", 261072 },	-- Imperator Pertinax <Collector of Exotic Beasts>
+								}),
+							},
 						}),
 						q(97071, {	-- A Frigid Welcome to Val
 							sourceQuest = 96053,	-- Surveying the Frozen Wastes
 							qg = 263987,	-- Belath Dawnblade
 							coord = { 41.7, 84.6, VAL },
-							qi = 276373,	-- Lightveil Recall Beacon (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Use the Lightveil Recall Beacon to return to Camp
+									provider = { "i", 276373 },	-- Lightveil Recall Beacon
+								}),
+							},
 						}),
 						q(96310, {	-- Disrupting the Order
 							sourceQuest = 96053,	-- Surveying the Frozen Wastes
 							qg = 263482,	-- Riftblade Maella
 							coord = { 59.5, 22.0, VAL },
+							groups = {
+								objective(1, {	-- 0/1 Kill Shadinos
+									provider = { "n", 264669 },	-- Umbrawarden Shadinos
+									coord = { 37.4, 55.7, VAL },
+								}),
+								objective(2, {	-- 0/1 Kill Vicium
+									provider = { "n", 264677 },	-- Umbrawarden Vicium
+									coord = { 41.1, 68.4, VAL },
+								}),
+							},
 						}),
 						q(96338, {	-- Port of Entry
 							sourceQuest = 96310,	-- Disrupting the Order
@@ -166,6 +226,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96497,	-- Spatial Reasoning
 							qg = 265334,	-- Leona Darkstrider
 							coord = { 63.7, 65.2, 2618 },	-- Void Acropolis
+							groups = {
+								objective(2, {	-- 0/100% Infuse with your own Void energy
+									provider = { "n", 261007 },	-- Voidspawn
+									coord = { 49.1, 79.2, VAL },
+								}),
+							},
 						}),
 						q(96389, {	-- A Place to Negotiate
 							sourceQuest = 96475,	-- Captivating Science
@@ -180,17 +246,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						q(97034, {	-- Vanquish the Warmonger
 							qg = 264879,	-- Decimus
 							coord = { 59.8, 22.2, VAL },
-							qi = 277116,	-- Warmonger's Voidplate (QI!)
+							groups = {
+								objective(2, {	-- 0/100% Domanaar forces disrupted
+									providers = {
+										{ "o", 660565 },	-- Weapons Crate
+										{ "o", 661830 },	-- Supply Crate
+									},
+								}),
+								objective(4, {	-- 0/1 Warmonger's Voidplate
+									provider = { "i", 277116 },	-- Warmonger's Voidplate
+								}),
+							},
 						}),
 						q(97035, {	-- Depose the Deranged
 							sourceQuest = 97034,	-- Vanquish the Warmonger
 							qg = 264941,	-- Impotus
 							coord = { 62.3, 21.8, VAL },
+							groups = {
+								objective(5, {	-- 0/1 Periculus slain
+									provider = { "n", 264939 },	-- Periculus
+									coord = { 38.6, 61.4, VAL },
+								}),
+							},
 						}),
 						q(97036, {	-- Umbral Title Bout
 							sourceQuest = 97035,	-- Depose the Deranged
 							qg = 267578,	-- Impotus
 							coord = { 62.3, 21.8, VAL },
+							groups = {
+								objective(2, {	-- 0/1 Gladius Reginax slain
+									provider = { "n", 264942 },	-- Gladius Reginax
+									coord = { 40.8, 74.8, VAL },
+								}),
+							},
 						}),
 						-- Repeatable
 						q(96716, {	-- Showdown on Val (Low Level)
@@ -414,10 +502,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						q(96295, {	-- A Pertinent Punishment
 							coord = { 40.2, 77.5, 2618 },	-- Void Acropolis (Lower)
 							cr = { 261072 },	-- Imperator Pertinax
+							groups = {
+								objective(2, {	-- 0/1 Imperator Pertinax slain
+									provider = { "n", 261072 },	-- Imperator Pertinax <Collector of Exotic Beasts>
+								}),
+							},
 						}),
 						q(96941, {	-- A Pertinent Punishment (Heroic)
 							coord = { 40.2, 77.5, 2618 },	-- Void Acropolis (Lower)
 							cr = { 261072 },	-- Imperator Pertinax
+							groups = {
+								objective(2, {	-- 0/1 Imperator Pertinax slain
+									provider = { "n", 261072 },	-- Imperator Pertinax <Collector of Exotic Beasts>
+								}),
+							},
 						}),
 						q(95394, { coord = { 38.5, 39.2, VAL } }),	-- Aberration Liberation
 						q(95393, { coord = { 61.6, 78.8, VAL } }),	-- Caver Savior
@@ -434,6 +532,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						q(95392, { coord = { 45.4, 52.3, VAL } }),	-- One Friend is Plenty
 						q(95399, {	-- Shadowy Strategies
 							coord = { 79.4, 70.6, 2618 },	-- Void Acropolis (Lower)
+							groups = {
+								objective(1, {	-- 0/1 Disguise applied
+									provider = { "o", 639005 },	-- Veilcaster
+									coord = { 49.9, 76.9, VAL },
+								}),
+								objective(3, {	-- 0/1 Battle Plans stolen
+									provider = { "o", 638871 },	-- Battle Plans
+								}),
+							},
 						}),
 						q(95400, { coord = { 46.8, 47.5, VAL } }),	-- Solid Cold
 						q(96611, { coord = { 38.8, 65.2, VAL } }),	-- Storm Mitigation (Bonus Objective)
@@ -446,7 +553,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						}),
 						q(95395, {	-- Until it is Done
 							coord = { 32.3, 50.1, VAL },
-							groups = { ach(63349) },	-- Ultradon Carnage
+							groups = {
+								objective(2, {	-- 0/100% Void forces defeated
+									providers = {
+										{ "n", 261007 },	-- Voidspawn
+										{ "n", 261082 },	-- Skittering Creep
+										{ "n", 263816 },	-- Voidspawn
+										{ "n", 261008 },	-- Voidwraith
+										{ "n", 261164 },	-- Ceaseless Voidling
+										{ "n", 263363 },	-- Voidwraith
+										{ "n", 263818 },	-- Wasting Voidripper
+										{ "n", 261012 },	-- Wasting Voidripper
+										{ "n", 261165 },	-- Lingering Voidspawn
+										{ "n", 263732 },	-- Wasting Voidripper
+										{ "n", 261085 },	-- Invasive Crystalback
+										{ "n", 263815 },	-- Voidwraith
+									},
+								}),
+								ach(63349),	-- Ultradon Carnage
+							},
 						}),
 					})),
 					n(ZONE_DROPS, {

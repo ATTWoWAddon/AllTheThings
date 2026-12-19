@@ -424,6 +424,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "布萊恩的強制收回裝備",
 		},
 	},
+[564548] = {
+		readable = "Brann's Impounded Curios",
+		model = 4252795,
+		text = {
+			en = "Brann's Impounded Curios",
+		},
+	},
 [564560] = {
 		readable = "Aln'hara's Bloom",
 		model = 6252875,

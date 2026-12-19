@@ -39,6 +39,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						{ 45.6, 39.8, THE_AZURE_SPAN },
 					},
 					groups = {
+						objective(2, {	-- 0/100% Rare elite empowered by the Dreamsurge slain.
+							providers = {
+								{ "n", 207941 },	-- Molten General
+								{ "n", 207952 },	-- Ashbound Captain
+								{ "n", 209753 },	-- Planesborn Annihilator
+								{ "n", 209837 },	-- Flamewing Ascendant
+								{ "n", 207944 },	-- Flamebound Lieutenant
+								{ "n", 209754 },	-- Allied Cinderrager
+							},
+						}),
 						i(209833, {	-- Crate of Dreambound Armor
 							sym = {{"select","itemID",
 								208918,	-- Dreambound Cloth Gloves

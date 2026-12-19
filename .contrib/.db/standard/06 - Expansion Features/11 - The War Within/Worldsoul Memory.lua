@@ -47,20 +47,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 				q(84542, {	-- A Radiant Echo
 					qs = 228958,	-- Radiant Echo (QS!)
 					timeline = { REMOVED_11_1_0_SEASONSTART },
+					groups = {
+						objective(1, {	-- 0/1 Release the Radiant Echo
+							provider = { "i", 220520 },	-- Radiant Echo
+						}),
+					},
 				}),
 				q(87284, {	-- A Radiant Echo
 					qs = 235896,	-- Radiant Echo (QS!)
 					timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0_SEASONSTART },
+					groups = {
+						objective(1, {	-- 0/1 Release the Radiant Echo
+							provider = { "i", 235897 },	-- Radiant Echo
+						}),
+					},
 				}),
 				q(91539, {	-- A Radiant Echo
 					qs = 246772,	-- Radiant Echo (QS!)
 					timeline = { ADDED_11_2_0_SEASONSTART },
+					groups = {
+						objective(1, {	-- 0/1 Release the Radiant Echo
+							provider = { "i", 246771 },	-- Radiant Echo
+						}),
+					},
 				}),
 				header(HEADERS.Map, AZJ_KAHET, {
 					q(82285, {	-- Worldsoul Memory: A Wounded Soul
 						coord = { 65.2, 56.1, AZJ_KAHET },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Bloodscar slain
+								provider = { "n", 223954 },	-- Bloodscar
+							}),
 							n(222670),	-- Azerite Manifestation
 							n(222658, {	-- Dregblood and Soulboil (Dregbile)
 								crs = { 224282 },	-- Soulboil
@@ -76,6 +94,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 21.1, 45.5, NERUBAR },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Watcher Zalesx slain
+								provider = { "n", 223651 },	-- Watcher Zalesx
+							}),
 							n(222654),	-- Spiz'na the Traitor
 							n(222616),	-- The Rebellious Queen
 							n(222626),	-- Vil'vim the Mindtwister
@@ -90,6 +111,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 46.8, 23.4, HALLOWFALL },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Zin'ghas the Brute slain
+								provider = { "n", 223108 },	-- Zin'ghas the Brute
+							}),
 							n(222637),	-- Ankoan Champion Utaari
 							n(222655),	-- Gurl the Feaster
 							n(222621),	-- Hand of Azshara
@@ -102,6 +126,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 60.7, 67.5, HALLOWFALL },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Thystoria slain
+								provider = { "n", 223052 },	-- Thystoria
+							}),
 							n(222605),	-- Aqu'yinra
 							n(222611),	-- Bor'zal the Lurking
 							n(228901),	-- Dark Prophet Grshol
@@ -117,6 +144,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 55.6, 77.7, ISLE_OF_DORN },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Shellbinder Kiku slain
+								provider = { "n", 222987 },	-- Shellbinder Kiku
+							}),
 							n(222733),	-- Stormlord Kao'dor
 							n(222723),	-- Conqueror Or'sosh
 							n(222659),	-- Toaka the Explorer
@@ -129,6 +159,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 51.2, 29.2, ISLE_OF_DORN },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Commander Artrude slain
+								provider = { "n", 221965 },	-- Commander Artrude
+							}),
 							n(221970),	-- First Blade Grimskarn
 							n(221974),	-- Gong'tze the Riverhewer
 							n(221972),	-- Talinhet
@@ -144,6 +177,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 43.6, 10.7, THE_RINGING_DEEPS },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Rumblestone slain
+								provider = { "n", 223547 },	-- Rumblestone
+							}),
 							n(222791),	-- Crateron
 							n(222756),	-- Deepwalker Cavelord
 							n(222741),	-- Earthfury Cragshar
@@ -157,6 +193,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 59.5, 69.8, THE_RINGING_DEEPS },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Ton'kei The Fierce slain
+								provider = { "n", 223520 },	-- Ton'kei The Fierce
+							}),
 							n(222682),	-- Clawmother Tengi
 							n(222720),	-- Kiji the Stomper
 							n(222691),	-- Nalo'xic
@@ -172,6 +211,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						timeline = { ADDED_11_1_0 },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 The Skyblaster MK-001 slain
+								provider = { "n", 235097 },	-- The Skyblaster MK-001
+							}),
 							n(235071),	-- Peet the Wheedler
 							n(235072),	-- Vynnie Samophlangus
 							n(235073),	-- Madam Colada
@@ -184,6 +226,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						timeline = { ADDED_11_1_0 },
 						repeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 G1G4 Extractor slain
+								provider = { "n", 235121 },	-- G1G4 Extractor <Accidental Invention>
+							}),
 							n(235113),	-- Deep-King Grobrosh
 							n(235116),	-- Geomancer Keeri
 							n(235115),	-- Massive Kaja'mental

@@ -138,6 +138,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					provider = { "n", 238136 },	-- Augermu
 					coord = { 35.2, 68.6, DORNOGAL },
 					groups = {
+						objective(1, {	-- 0/8 Black Blood Residue
+							provider = { "i", 238407 },	-- Black Blood Residue
+						}),
 						i(238407),	-- Black Blood Residue
 						i(238678),	-- Lesser Rune of Echoing Void
 						i(239084),	-- Lesser Rune of Gushing Wound
@@ -152,6 +155,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					provider = { "n", 238136 },	-- Augermu
 					coord = { 35.2, 68.6, DORNOGAL },
 					groups = {
+						objective(1, {	-- 0/8 Black Blood Coagulate
+							provider = { "i", 242648 },	-- Black Blood Coagulate
+						}),
 						i(238680),	-- Greater Rune of Echoing Void
 						i(239086),	-- Greater Rune of Gushing Wound
 						i(239080),	-- Greater Rune of Infinite Stars

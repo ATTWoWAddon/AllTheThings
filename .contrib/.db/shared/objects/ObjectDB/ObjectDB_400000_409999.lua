@@ -3279,6 +3279,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "暗焰坦克",
 		},
 	},
+[403464] = {
+		readable = "Abandoned Tuskarr Relic",
+		model = 4615241,
+		text = {
+			en = "Abandoned Tuskarr Relic",
+		},
+	},
 [403466] = {
 		readable = "Pot of Westfall Stew",
 		model = 879814,
@@ -4484,6 +4491,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Портал в Восточные Чумные земли",
 			cn = "通往东瘟疫之地的传送门",
 			tw = "東瘟疫之地傳送門",
+		},
+	},
+[403895] = {
+		readable = "Hourglass of Time",
+		model = 4551451,
+		text = {
+			en = "Hourglass of Time",
+		},
+	},
+[403896] = {
+		readable = "Compass of Placement",
+		model = 4323282,
+		text = {
+			en = "Compass of Placement",
+		},
+	},
+[403897] = {
+		readable = "Specimens of Inspiration",
+		model = 4255499,
+		text = {
+			en = "Specimens of Inspiration",
 		},
 	},
 [403898] = {
@@ -6225,6 +6253,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "隨地旅店時間傳送門",
 		},
 	},
+[406321] = {
+		readable = "Tome of Archived Isles Research",
+		model = 4326554,
+		text = {
+			en = "Tome of Archived Isles Research",
+		},
+	},
 [406345] = {
 		readable = "Pile of Coal",
 		model = 307026,
@@ -7162,6 +7197,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Гномья книга",
 			cn = "侏儒魔典",
 			tw = "地精語之書",
+		},
+	},
+[408047] = {
+		readable = "Disc of Tyr",
+		model = 4391083,
+		text = {
+			en = "Disc of Tyr",
 		},
 	},
 [408054] = {

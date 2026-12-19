@@ -94,6 +94,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 189764 },	-- Warpcaster Delandra
 					coord = { 45.9, 40.7, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Energy captured
+							provider = { "i", 192448 },	-- Imbued Arcana Vessel
+						}),
+						objective(2, {	-- 0/1 Energized Arcana Vessel
+							provider = { "i", 198605 },	-- Energized Arcana Vessel
+						}),
 						i(198605),	-- Energized Arcana Vessel
 						i(192448),	-- Imbued Arcana Vessel
 					},
@@ -108,7 +114,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 189764 },	-- Warpcaster Delandra
 					coord = { 48.6, 30.3, THE_AZURE_SPAN },
 					-- timeline = { REMOVED_10_2_6 },	-- TODO: Is this removed?
+					qi = 198858,	-- Energized Arcana Vessel (PQI!)
 					groups = {
+						objective(3, {	-- 0/100% Energy transferred to Waygate
+							providers = {
+								{ "n", 195427 },	-- Mana-Crazed Wyrmling
+								{ "n", 195535 },	-- Latent Arcana
+								{ "n", 195429 },	-- Mana Thirster
+							},
+							coords = {
+								{ 48.2, 30.2, THE_AZURE_SPAN },
+								{ 48.0, 30.0, THE_AZURE_SPAN },
+							},
+						}),
 						ach(16291),	-- An Ancient Awakening
 						i(198858),	-- Energized Arcana Vessel
 						crit(54646, {	-- Cobalt Assembly
@@ -124,7 +142,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 189764 },	-- Warpcaster Delandra
 					coord = { 48.6, 30.3, THE_AZURE_SPAN },
 					timeline = { ADDED_10_2_6 },
+					qi = 198858,	-- Energized Arcana Vessel (PQI!)
 					groups = {
+						objective(3, {	-- 0/100% Energy transferred to Waygate
+							providers = {
+								{ "n", 195427 },	-- Mana-Crazed Wyrmling
+								{ "n", 218357 },	-- Latent Arcana
+								{ "n", 195429 },	-- Mana Thirster
+							},
+							coords = {
+								{ 48.2, 30.2, THE_AZURE_SPAN },
+								{ 48.0, 30.0, THE_AZURE_SPAN },
+							},
+						}),
 						--[[	-- TODO: Is this a replacement quest of the original one? (questID 70156)
 						ach(16291),	-- An Ancient Awakening
 						i(198858),	-- Energized Arcana Vessel
@@ -166,6 +196,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					DisablePartySync = true,
 					groups = {
+						objective(1, {	-- 0/1 Waygate activated
+							provider = { "i", 200527 },	-- Enchanted Arcana Vessel
+						}),
 						i(200527),	-- Enchanted Arcana Vessel
 						crit(54641, {	-- Rusza'thar Reach
 							achievementID = 16292,	-- Mastering the Waygates
@@ -188,6 +221,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					DisablePartySync = true,
 					groups = {
+						objective(1, {	-- 0/1 Waygate activated
+							provider = { "i", 200556 },	-- Enchanted Arcana Vessel
+						}),
 						i(200556),	-- Enchanted Arcana Vessel
 						crit(54645, {	-- Skytop Observatory
 							achievementID = 16292,	-- Mastering the Waygates
@@ -210,6 +246,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					DisablePartySync = true,
 					groups = {
+						objective(1, {	-- 0/1 Waygate activated
+							provider = { "i", 200557 },	-- Enchanted Arcana Vessel
+						}),
 						i(200557),	-- Enchanted Arcana Vessel
 						crit(54639, {	-- Vakthros
 							achievementID = 16292,	-- Mastering the Waygates
@@ -232,6 +271,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					DisablePartySync = true,
 					groups = {
+						objective(1, {	-- 0/1 Waygate activated
+							provider = { "i", 200558 },	-- Enchanted Arcana Vessel
+						}),
 						i(200558),	-- Enchanted Arcana Vessel
 						crit(54642, {	-- Algeth'era
 							achievementID = 16292,	-- Mastering the Waygates
@@ -254,6 +296,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					DisablePartySync = true,
 					groups = {
+						objective(1, {	-- 0/1 Waygate activated
+							provider = { "i", 200560 },	-- Enchanted Arcana Vessel
+						}),
 						i(200560),	-- Enchanted Arcana Vessel
 						crit(54640, {	-- Eon's Fringe
 							achievementID = 16292,	-- Mastering the Waygates
@@ -276,6 +321,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					DisablePartySync = true,
 					groups = {
+						objective(1, {	-- 0/1 Waygate activated
+							provider = { "i", 199556 },	-- Enchanted Arcana Vessel
+						}),
 						i(199556),	-- Enchanted Arcana Vessel
 						crit(54643, {	-- Shady Sanctuary
 							achievementID = 16292,	-- Mastering the Waygates
@@ -375,6 +423,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					timeline = { ADDED_10_0_7 },
 					DisablePartySync = true,
 					groups = {
+						objective(1, {	-- 0/1 Waygate activated
+							provider = { "i", 204438 },	-- Enchanted Arcana Vessel
+						}),
 						i(204438),	-- Enchanted Arcana Vessel
 					},
 				}),

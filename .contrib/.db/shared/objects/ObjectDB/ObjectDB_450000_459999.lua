@@ -238,6 +238,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "遺忘的紀念碑",
 		},
 	},
+[451830] = {
+		readable = "Heavy Trunk",
+		model = 5128194,
+		text = {
+			en = "Heavy Trunk",
+		},
+	},
 [451937] = {
 		readable = "Backup Substation Terminal",
 		model = 4901302,
@@ -342,6 +349,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Полузакопанная собачья миска",
 			cn = "半埋的狗碗",
 			tw = "半埋住的狗狗碗",
+		},
+	},
+[452513] = {
+		readable = "Diagnostic Console",
+		model = 4901302,
+		text = {
+			en = "Diagnostic Console",
 		},
 	},
 [452518] = {

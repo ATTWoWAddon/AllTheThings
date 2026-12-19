@@ -351,6 +351,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[638871] = {
+		readable = "Battle Plans",
+		model = 6320139,
+		text = {
+			en = "Battle Plans",
+		},
+	},
 [638873] = {
 		readable = "Orb of Translocation",
 		model = 6024535,
@@ -366,6 +373,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сфера транслокации",
 			cn = "传送宝珠",
 			tw = "傳送之門",
+		},
+	},
+[639005] = {
+		readable = "Veilcaster",
+		model = 7141588,
+		text = {
+			en = "Veilcaster",
 		},
 	},
 [639242] = {

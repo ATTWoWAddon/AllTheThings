@@ -84,6 +84,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96052,	-- Through the Mana Rift
 							qg = 264024,	-- Riftblade Maella
 							coord = { 48.1, 81.1, NAIGTAL },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Allari the Souleater
+									provider = { "n", 263989 },	-- Allari the Souleater <Illidari>
+									coord = { 44.8, 75.8, NAIGTAL },
+								}),
+							},
 						}),
 						q(97256, {	-- Knocking Off the Top (Heroic!)
 							sourceQuests = {
@@ -100,7 +106,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								{ 48.5, 81.9, NAIGTAL },
 								{ 60.0, 22.1, VAL },
 							},
-							qi = 277554,	-- Void Commander's Emblem (QI!)
 							groups = sharedData({ modID = 6 }, {
 								-- Mythic appearances
 								i(276794),	-- Archmage's Cord of Light
@@ -123,13 +128,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								i(276790, {modID = 3 }),	-- Runed Illidari Wraps
 								i(276791, {modID = 3 }),	-- Tala'saan's Training Belt
 							}),
+							groups = {
+								objective(1, {	-- 0/4 Void Commander's Emblem
+									provider = { "i", 277554 },	-- Void Commander's Emblem
+									coord = { 77.1, 70.8, NAIGTAL },
+									cr = 260875,	-- Nexus-Captain Leth'ir
+								}),
+							},
 						}),
 						q(97072, {	-- A Swampy Welcome to Naigtal
 							sourceQuest = 96054,	-- Surveying the Mana-Bog
 							qg = 264028,	-- Commander Tala'saan
 							coord = { 70.8, 62.2, NAIGTAL },
-							qi = 276372,	-- Lightveil Recall Beacon (PQI!)
-							groups = { i(276371) },	-- Lightveil Recall Beacon (TOY!)
+							groups = {
+								objective(1, {	-- 0/1 Use the Lightveil Recall Beacon to return to Camp
+									provider = { "i", 276372 },	-- Lightveil Recall Beacon
+								}),
+								i(276371),	-- Lightveil Recall Beacon (TOY!)
+							},
 						}),
 						hqt(97293, {	-- Stay awhile and listen: Riftblade Maella
 							sourceQuest = 96052,	-- Through the Mana Rift
@@ -141,7 +157,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96054,	-- Surveying the Mana-Bog
 							qg = 265559,	-- Kifaan
 							coord = { 47.7, 81.2, NAIGTAL },
-							qi = 275256,	-- Canopy Specimen (QI!)
+							groups = {
+								objective(2, {	-- 0/3 Canopy Specimen
+									provider = { "i", 275256 },	-- Canopy Specimen
+									crs = {
+										265791,	-- Sporeray Elder
+										265792,	-- Sporeray Hunter
+										265795,	-- Redcap Lasher
+									},
+								}),
+							},
 						}),
 						q(96745, {	-- Aerospores
 							sourceQuest = 96744,	-- Bouncy Mushrooms
@@ -157,11 +182,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96054,	-- Surveying the Mana-Bog
 							qg = 264028,	-- Commander Tala'saan
 							coord = { 70.8, 62.2, NAIGTAL },
+							groups = {
+								objective(1, {	-- 0/1 Nexus-Captain Leth'ir slain
+									provider = { "n", 260875 },	-- Nexus-Captain Leth'ir
+									coord = { 77.1, 70.8, NAIGTAL },
+								}),
+							},
 						}),
 						q(96534, {	-- Preparing for Threats
 							sourceQuest = 96054,	-- Surveying the Mana-Bog
 							qg = 265558,	-- Veraan
 							coord = { 47.9, 81.4, NAIGTAL },
+							groups = {
+								objective(1, {	-- 0/1 Ethereal Bandage
+									provider = { "i", 274772 },	-- Ethereal Bandage
+								}),
+							},
 						}),
 						q(96809, {	-- Exterior Manaforge Translocator
 							sourceQuest = 96054,	-- Surveying the Mana-Bog
@@ -172,10 +208,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 97072,	-- A Swampy Welcome to Naigtal
 							qg = 266034,	-- Archmage Y'mera
 							coord = { 47.8, 82.0, NAIGTAL },
-							qis = {
-								275686,	-- Decrypted Intel Sphere (QI!)
-								275135,	-- Firewall Decryption Key (QI!)
-								275391,	-- Lightveil Data Decrypter (PQI!)
+							groups = {
+								objective(1, {	-- 0/3 Decrypted Intel Sphere
+									provider = { "i", 275686 },	-- Decrypted Intel Sphere
+								}),
+								objective(2, {	-- 0/1 Firewall Decryption Key
+									provider = { "i", 275135 },	-- Firewall Decryption Key
+									coord = { 69.9, 34.9, NAIGTAL },
+									cr = 266047,	-- Hal'hadar Firewall Protocol
+								}),
+								objective(3, {	-- 0/1 Ignore Security Warning
+									provider = { "i", 275391 },	-- Lightveil Data Decrypter
+								}),
+								objective(4, {	-- 0/3 Decrypted Data Record
+									provider = { "n", 266038 },	-- Encrypted Data Collator
+								}),
 							},
 						}),
 						q(96568, {	-- Hal'hadon't You Dare!
@@ -192,8 +239,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								{ 75.1, 44.3, NAIGTAL },
 							},
 							groups = {
-								o(654422, {	-- Energized Crystal Conductor
-									i(274936),	-- Energized Crystal Conductor (QI!)
+								objective(1, {	-- 0/6 Energized Crystal Conductor
+									providers = {
+										{ "i", 274936 },	-- Energized Crystal Conductor
+										{ "o", 654422 },	-- Energized Crystal Conductor
+									},
 								}),
 							},
 						}),
@@ -205,6 +255,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							},
 							qg = 266034,	-- Archmage Y'mera
 							coord = { 47.8, 82.0, NAIGTAL },
+							groups = {
+								objective(1, {	-- 0/4 Pilfered Technology recovered
+									providers = {
+										{ "n", 265858 },	-- Confiscated Domanaar Forge
+										{ "n", 265859 },	-- Deconstructed Vigilant <Ortaal's Chassis>
+										{ "n", 265857 },	-- Shattered Defense Crystal
+										{ "n", 265860 },	-- Salvaged Command Orb
+									},
+									coords = {
+										{ 64.4, 71.8, NAIGTAL },
+										{ 67.4, 76.2, NAIGTAL },
+									},
+								}),
+							},
 						}),
 						q(96571, {	-- The Node Knows
 							sourceQuests = {
@@ -214,19 +278,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							},
 							qg = 265950,	-- Commander Tala'saan
 							coord = { 47.5, 82.1, NAIGTAL },
-							qi = 274990,	-- Infantry's Data-Node (QI!)
 							groups = {
-								o(655738, {	-- Nullframe Holoprint
+								objective(1, {	-- 0/12 Infantry's Data-Node
+									provider = { "i", 274990 },	-- Infantry's Data-Node
+									crs = {
+										265536,	-- Hal'hadar Artificer
+										265537,	-- Hal'hadar Forge-Grunt
+										265580,	-- Hal'hadar Tech-Cadet
+									},
+								}),
+								objective(2, {	-- 0/1 Nullframe Holoprint
+									providers = {
+										{ "i", 275477 },	-- Nullframe Holoprint
+										{ "o", 655738 },	-- Nullframe Holoprint
+									},
 									coord = { 65.8, 74.5, NAIGTAL },
-									groups = { i(275477) },	-- Nullframe Holoprint (QI!)
 								}),
-								o(656141, {	-- Soul Lattice Holoprint
+								objective(3, {	-- 0/1 Soul Lattice Holoprint
+									providers = {
+										{ "i", 275687 },	-- Soul Lattice Holoprint
+										{ "o", 656141 },	-- Soul Lattice Holoprint
+									},
 									coord = { 77.1, 77.9, NAIGTAL },
-									groups = { i(275687) },	-- Soul Lattice Holoprint (QI!)
 								}),
-								o(656142, {	-- Glittering Crypt Holoprint
+								objective(4, {	-- 0/1 Glittering Crypt Holoprint
+									providers = {
+										{ "i", 275689 },	-- Glittering Crypt Holoprint
+										{ "o", 656142 },	-- Glittering Crypt Holoprint
+									},
 									coord = { 73.2, 75.4, NAIGTAL },
-									groups = { i(275689) },	-- Glittering Crypt Holoprint
 								}),
 							},
 						}),
@@ -238,11 +318,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							},
 							qs = 275520,	-- Technoseer's Communique (QS!)
 							coord = { 74.2, 73.5, NAIGTAL },
+							groups = {
+								objective(1, {	-- 0/1 Translocator Applied to the Nullframe
+									provider = { "n", 265975 },	-- Malfunctioning Nullframe
+									coord = { 54.8, 34.4, NAIGTAL },
+								}),
+								objective(2, {	-- 0/1 Nullframe intercepted
+									provider = { "n", 265975 },	-- Malfunctioning Nullframe
+									coord = { 54.8, 34.4, NAIGTAL },
+								}),
+							},
 						}),
 						q(96573, {	-- Soul Lattice Revealed
 							qg = 265558,	-- Veraan
 							coord = { 48.1, 81.5, NAIGTAL },
-							qi = 275699,	-- Veraan's Soul Lattice Report (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Speak with Archmage Y'mera
+									provider = { "i", 275699 },	-- Veraan's Soul Lattice Report
+								}),
+							},
 						}),
 						q(96574, {	-- Cryptside Rendezvous
 							sourceQuest = 96573,	-- Soul Lattice Revealed
@@ -253,12 +347,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96574,	-- Cryptside Rendezvous
 							qg = 266829,	-- Allari the Souleater
 							coord = { 75.5, 44.7, 2646 },	-- Vilaldoun
-							qi = 276255,	-- Forgotten Memorial Tribute (QI!)
+							groups = {
+								objective(1, {	-- 0/30 Forgotten Memorial Tribute
+									providers = {
+										{ "i", 276255 },	-- Forgotten Memorial Tribute
+										{ "o", 657959 },	-- Crate of Pilfered Tributes
+									},
+									crs = {
+										265766,	-- Crypt Raider
+										266673,	-- Focused Soul Artificer
+										267542,	-- Artificer's Haulnaught
+									},
+								}),
+							},
 						}),
 						q(96575, {	-- Cages of the Soul
 							sourceQuest = 96574,	-- Cryptside Rendezvous
 							qg = 266541,	-- Archmage Y'mera
 							coord = { 75.3, 43.8, 2646 },	-- Vilaldoun
+							groups = {
+								objective(1, {	-- 0/10 Energy Cages Opened
+									provider = { "n", 266551 },	-- Energized Soul Cage
+								}),
+								objective(2, {	-- 0/15 Draenei Spirits freed
+									provider = { "n", 265898 },	-- Draenei Spirit
+								}),
+								objective(3, {	-- 0/4 Vilaldoun Defense Wards repaired
+									provider = { "n", 267875 },	-- Vilaldoun Defense Ward
+								}),
+							},
 						}),
 						q(97031, {	-- Vilaldoun Valediction
 							sourceQuest = 96574,	-- Cryptside Rendezvous
@@ -275,7 +392,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							},
 							qg = 266540,	-- Commander Tala'saan
 							coord = { 36.7, 73.1, 2646 },	-- Vilaldoun
-							qi = 276342,	-- Fragmented Soul Lattice (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Artiseer Ahl'syraz defeated
+									provider = { "n", 266831 },	-- Artiseer Ahl'syraz <The Null Architect>
+								}),
+								objective(2, {	-- 0/1 Fragmented Soul Lattice
+									provider = { "i", 276342 },	-- Fragmented Soul Lattice
+									cr = 266832,	-- Vigilant Khirsalya <Soul-Latticed Construct>
+								}),
+							},
 						}),
 						q(96578, {	-- Cryptic Departure
 							sourceQuest = 96577,	-- The Soul Architect
@@ -626,13 +751,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						q(96557, { coord = { 54.9, 33.6, NAIGTAL } }),	-- Flying Debris
 						q(95575, {	-- Forest Mana Spores
 							coord = { 48.0, 65.3, NAIGTAL },
-							qi = 269934,	-- Mana Spore (QI!)
+							groups = {
+								objective(2, {	-- 0/5 Mana Spore
+									provider = { "i", 269934 },	-- Mana Spore
+								}),
+							},
 						}),
 						q(96695, { coord = { 34.0, 60.3, NAIGTAL } }),	-- Holding Pens Tendril Sling (Bonus Objective)
 						q(96548, { coord = { 53.1, 67.0, NAIGTAL } }),	-- High Spore (Bonus Objective)
 						q(96268, {	-- Marsh Mana Spores
 							coord = { 63.1, 55.0, NAIGTAL },
-							qi = 276276,	-- Mana Spore (QI!)
+							groups = {
+								objective(2, {	-- 0/5 Mana Spore
+									provider = { "i", 276276 },	-- Mana Spore
+								}),
+							},
 						}),
 						q(96272, { coord = { 29.8, 53.2, NAIGTAL } }),	-- Mashing Mushroom Mana Machines
 						q(96293, { coord = { 34.2, 45.9, NAIGTAL } }),	-- Mush-Vroom!
@@ -645,12 +778,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								260875,	-- Nexus-Captain Leth'ir
 								260833,	-- Adjutant Mertei
 							},
+							groups = {
+								objective(1, {	-- 0/1 Nexus-Captain Leth'ir slain
+									provider = { "n", 260875 },	-- Nexus-Captain Leth'ir
+									coord = { 77.1, 70.8, NAIGTAL },
+								}),
+								objective(2, {	-- 0/1 Adjutant Mertei slain
+									provider = { "n", 260833 },	-- Adjutant Mertei
+									coord = { 77.1, 70.8, NAIGTAL },
+								}),
+							},
 						}),
 						q(96942, {	-- Oh Captain, Die Captain! (Heroic)
 							coord = { 77.0, 75.7, NAIGTAL },
 							crs = {
 								260875,	-- Nexus-Captain Leth'ir
 								260833,	-- Adjutant Mertei
+							},
+							groups = {
+								objective(1, {	-- 0/1 Nexus-Captain Leth'ir slain
+									provider = { "n", 260875 },	-- Nexus-Captain Leth'ir
+									coord = { 77.1, 70.8, NAIGTAL },
+								}),
+								objective(2, {	-- 0/1 Adjutant Mertei slain
+									provider = { "n", 260833 },	-- Adjutant Mertei
+									coord = { 77.1, 70.8, NAIGTAL },
+								}),
 							},
 						}),
 						q(96432, {	-- Power Overload
@@ -662,6 +815,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						q(96217, {	-- Sporadic Power Drain
 							coord = { 84.1, 36.8, NAIGTAL },
 							qi = 272975,	-- Hal'hadar Keeper Keycode (QI!)
+							groups = {
+								objective(1, {	-- 0/100% Hal'hadar Keeper Keycodes acquired
+									provider = { "o", 650224 },	-- Cage Controls
+									coord = { 81.7, 38.6, NAIGTAL },
+								}),
+							},
 						}),
 						q(96688, { coord = { 85.9, 42.9, NAIGTAL } }),	-- Sporeforge Tendril Sling
 						q(96689, { coord = { 65.2, 73.7, NAIGTAL } }),	-- Staging Grounds Tendril Sling

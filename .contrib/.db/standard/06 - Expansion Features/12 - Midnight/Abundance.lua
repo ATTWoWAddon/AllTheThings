@@ -89,6 +89,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 					qg = 251601,	-- Dundun <Loa of Abundance>
 					coord = { 31.6, 26.1, MAP.MIDNIGHT.ZULAMAN },
 					groups = {
+						objective(1, {	-- 0/1 Speak to Chel the Chip
+							provider = { "n", 241928 },	-- Chel the Chip <Abundance Vendor>
+							coord = { 31.6, 26.2, MAP.MIDNIGHT.ZULAMAN },
+						}),
+						objective(2, {	-- 0/1 Abundant Beacon purchased
+							provider = { "i", 252608 },	-- Unalloyed Abundance
+						}),
 						i(252607),	-- Abundant Beacon (QI!)
 						i(252608),	-- Unalloyed Abundance
 					},
@@ -137,6 +144,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				}),
 				q(94834, {	-- Blessings of Abundance
 					qs = 265746,	-- Idol of Abundance (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Idol of Abundance
+							provider = { "i", 265746 },	-- Idol of Abundance
+						}),
+					},
 				}),
 				n(BONUS_OBJECTIVES, {
 					q(91430, {	-- Runaway Limbs!
@@ -144,6 +156,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						-- Bunch of limbs spawn in the first room, wandering around. Requires you to "stomp" 5 of them. Could not "stomp" a single one. Jumping on them and walking over them didn't work. Didn't see any extra spells or something.
 						coord = { 44.1, 31.5, 2579 },	-- Wartha'nan Crypts
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Runaway Crystals stomped
+								provider = { "n", 247119 },	-- Runaway Limbs
+							}),
+						},
 					}),
 				}),
 			}),

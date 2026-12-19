@@ -38,7 +38,13 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					provider = { "n", 190164 },	-- Elder Nazuun
 					coord = { 41.6, 56.7, OHNAHRAN_PLAINS },
 					groups = {
-						i(193483),	-- Medallion of the Ancestors (QI!)
+						objective(1, {	-- 0/1 Medallion of the Ancestors
+							providers = {
+								{ "i", 193483 },	-- Medallion of the Ancestors
+								{ "o", 381966 },	-- Challenger's Cache
+							},
+							cr = 186151,	-- Balakar Khan
+						}),
 						i(200251),	-- Medallion of the Ancestors
 					},
 				}),
@@ -47,8 +53,20 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					provider = { "n", 193985 },	-- Initiate Zorig
 					coord = { 31.4, 71.0, OHNAHRAN_PLAINS },	-- Follows you
 					groups = {
-						i(200100),	-- Batubar the Relentless (QI!)
-						i(200115),	-- Sarantuya the Ever-True (QI!)
+						objective(1, {	-- 0/1 Sarantuya the Ever-True
+							provider = { "i", 200115 },	-- Sarantuya the Ever-True
+						}),
+						objective(2, {	-- 0/1 Batubar the Relentless
+							provider = { "i", 200100 },	-- Batubar the Relentless
+						}),
+						objective(3, {	-- 0/1 Place Teera's Bow
+							provider = { "o", 377538 },	-- Teera's Bow
+							coord = { 40.0, 58.4, OHNAHRAN_PLAINS },
+						}),
+						objective(4, {	-- 0/1 Place Maruuk's Spear
+							provider = { "o", 377537 },	-- Maruuk's Spear
+							coord = { 39.7, 59.0, OHNAHRAN_PLAINS },
+						}),
 						i(197891),	-- Embroidered Broadhoof Cowl
 						i(197889),	-- Geyserwalker Visage
 						i(197897),	-- Keratin-Reinforced Coif
@@ -61,6 +79,9 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					provider = { "n", 188601 },	-- Khanam Matra Sarest
 					coord = { 22.3, 51.0, OHNAHRAN_PLAINS },
 					groups = {
+						objective(1, {	-- 0/1 Balakar Khan slain
+							provider = { "n", 186151 },	-- Balakar Khan
+						}),
 						i(197666),	-- Maruuk Ring of Bravery
 						i(197665),	-- Ohn'ahra's Gratitude
 					},

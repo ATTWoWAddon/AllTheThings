@@ -902,6 +902,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "失物招領",
 		},
 	},
+[477141] = {
+		readable = "Void Portal",
+		model = 1624366,
+		text = {
+			en = "Void Portal",
+		},
+	},
 [477248] = {
 		readable = "Songs of the Siren",
 		model = 198022,

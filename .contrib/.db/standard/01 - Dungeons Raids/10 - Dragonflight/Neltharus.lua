@@ -18,14 +18,32 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 					coord = { 25.1, 56.2, THE_WAKING_SHORES },
 					groups = {
+						objective(1, {	-- 0/12 Neltharion's Notes
+							provider = { "i", 201264 },	-- Neltharion's Notes
+							crs = {
+								189227,	-- Qalashi Hunter
+								189235,	-- Overseer Lahar
+								189266,	-- Qalashi Trainee
+								189340,	-- Chargath, Bane of Scales
+								189905,	-- High Thaumaturge Fural
+								192786,	-- Qalashi Plunderer
+								192787,	-- Qalashi Spinecrusher
+								192788,	-- Qalashi Thaumaturge
+								193293,	-- Qalashi Warden
+							},
+						}),
+						objective(2, {	-- 0/3 Obsidian Journal
+							provider = { "i", 201263 },	-- Obsidian Journal
+						}),
+						objective(3, {	-- 0/1 Research Tome
+							provider = { "i", 201266 },	-- Research Tome
+							cr = 189901,	-- Warlord Sargha
+						}),
 						i(193776),	-- Dragonkiln Chestguard
 						i(193777),	-- Helm of Hardened Gold
 						i(193787),	-- Mammoth-Trainer's Cape
 						i(193788),	-- Molten Magma Mantle
 						i(193789),	-- Fural's Blazing Faulds
-						i(201263),	-- Obsidian Journal (QI!)
-						i(201264),	-- Neltharion's Notes (QI!)
-						i(201266),	-- Research Tome (QI!)
 					},
 				}),
 			}),

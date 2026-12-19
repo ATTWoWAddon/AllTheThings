@@ -671,6 +671,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(71018, {	-- Vault of the Incarnates: Break a Few Eggs (N)
 						provider = { "n", 193460 },	-- Kalecgos
 						groups = {
+							objective(1, {	-- 0/3 Shard of the Greatstaff
+								provider = { "i", 200225 },	-- Shard of the Greatstaff
+								cr = 190245,	-- Broodkeeper Diurna
+							}),
 							i(200225),	-- Shard of the Greatstaff
 						},
 					}),
@@ -714,6 +718,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(71019, {	-- Vault of the Incarnates: Break a Few Eggs (H)
 						provider = { "n", 193460 },	-- Kalecgos
 						groups = {
+							objective(1, {	-- 0/3 Shard of the Greatstaff
+								provider = { "i", 200226 },	-- Shard of the Greatstaff
+								cr = 190245,	-- Broodkeeper Diurna
+							}),
 							i(200226),	-- Shard of the Greatstaff
 						},
 					}),
@@ -740,6 +748,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(71020, {	-- Vault of the Incarnates: Break a Few Eggs (M)
 						provider = { "n", 193460 },	-- Kalecgos
 						groups = {
+							objective(1, {	-- 0/3 Shard of the Greatstaff
+								provider = { "i", 200227 },	-- Shard of the Greatstaff
+								cr = 190245,	-- Broodkeeper Diurna
+							}),
 							i(200227),	-- Shard of the Greatstaff
 						},
 					}),

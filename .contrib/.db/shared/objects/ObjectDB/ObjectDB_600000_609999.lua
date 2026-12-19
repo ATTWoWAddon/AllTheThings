@@ -6,6 +6,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Centaur Supplies",
 		},
 	},
+[602732] = {
+		readable = "Crystalline Vessel",
+		model = 5770750,
+		text = {
+			en = "Crystalline Vessel",
+		},
+	},
 [602759] = {
 		readable = "Ka'dani Spear",
 		model = 6252866,
@@ -100,6 +107,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		model = 195052,
 		text = {
 			en = "Pylon Shard",
+		},
+	},
+[609858] = {
+		readable = "Budget Friendly",
+		model = 1694534,
+		text = {
+			en = "Budget Friendly",
 		},
 	},
 [609862] = {

@@ -13,6 +13,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							195543,	-- Sansok Khan
 						},
 						coord = { 61.4, 39.6, OHNAHRAN_PLAINS },
+						groups = {
+							objective(2, {	-- 0/1 Renown Quartermaster
+								provider = { "n", 196707 },	-- Quartermaster Huseng <Renown Quartermaster>
+								coord = { 60.4, 37.6, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 				}, {	-- RENOWN 2 --
 					q(72762, {	-- Sharing the Bounty
@@ -111,6 +117,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuestNumRequired = 1,
 						provider = { "n", 195454 },	-- Hunt Instructor Basku
 						coord = { 64.0, 41.0, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/100% Hunt Creatures
+								providers = {
+									{ "n", 195460 },	-- Spotted Prowler
+									{ "n", 195461 },	-- Shifty Salamanther
+									{ "n", 195456 },	-- Clawfisher Eagle
+									{ "n", 195458 },	-- Sprightly Hornstrider
+									{ "n", 195457 },	-- Sunwing Ohuna
+									{ "n", 195459 },	-- Swift Hornstrider
+									{ "n", 195462 },	-- Injured Baby Salamanther
+									{ "n", 195506 },	-- Invasive Clearwater Snapper
+								},
+							}),
+							objective(2, {	-- 0/1 Nubagh slain
+								provider = { "n", 195514 },	-- Nubagh
+								coord = { 67.0, 34.2, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(72761, {	-- Sharing the Bounty
 						provider = { "n", 196707 },	-- Quatermaster Huseng

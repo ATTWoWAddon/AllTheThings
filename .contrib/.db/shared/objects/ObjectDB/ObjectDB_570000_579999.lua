@@ -143,6 +143,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "冷風木材",
 		},
 	},
+[570952] = {
+		readable = "Sin'dorei Weaponry",
+		model = 6005301,
+		text = {
+			en = "Sin'dorei Weaponry",
+		},
+	},
 [571007] = {
 		readable = "Release Potadpoles",
 		model = 353152,

@@ -726,10 +726,16 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 							37031,	-- Sigil of the Black Hand (Mythic)
 						},
 						qgs = 87225,	-- Goraluk Anvilcrack
-						qis = {
-							118382,	-- Ember of the Mountain (QI!)
-							118383,	-- Heart of Stone (QI!)
-							118384,	-- Sliver of Iron (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Ember of the Mountain
+								provider = { "i", 118382 },	-- Ember of the Mountain
+							}),
+							objective(2, {	-- 0/4 Heart of Stone
+								provider = { "i", 118383 },	-- Heart of Stone
+							}),
+							objective(3, {	-- 0/4 Sliver of Iron
+								provider = { "i", 118384 },	-- Sliver of Iron
+							}),
 						},
 					}),
 					q(37553, {	-- Essence of the Iron Conqueror
@@ -913,10 +919,16 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						description = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						altQuests = { 37031 },	-- Sigil of the Black Hand (Mythic)
 						qg = 87225,	-- Goraluk Anvilcrack
-						qis = {
-							118387,	-- Ember of the Mountain (QI!)
-							118386,	-- Heart of Stone (QI!)
-							118385,	-- Sliver of Iron (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Ember of the Mountain
+								provider = { "i", 118387 },	-- Ember of the Mountain
+							}),
+							objective(2, {	-- 0/4 Heart of Stone
+								provider = { "i", 118386 },	-- Heart of Stone
+							}),
+							objective(3, {	-- 0/4 Sliver of Iron
+								provider = { "i", 118385 },	-- Sliver of Iron
+							}),
 						},
 					}),
 					q(37557, {	-- Essence of the Iron Conqueror
@@ -1104,10 +1116,16 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					q(37031, {	-- Sigil of the Black Hand (Mythic)
 						description = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Mythic difficulty each week.",
 						qg = 87225,	-- Goraluk Anvilcrack
-						qis = {
-							118390,	-- Ember of the Mountain (QI!)
-							118389,	-- Heart of Stone (QI!)
-							118388,	-- Sliver of Iron (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Ember of the Mountain
+								provider = { "i", 118390 },	-- Ember of the Mountain
+							}),
+							objective(2, {	-- 0/4 Heart of Stone
+								provider = { "i", 118389 },	-- Heart of Stone
+							}),
+							objective(3, {	-- 0/4 Sliver of Iron
+								provider = { "i", 118388 },	-- Sliver of Iron
+							}),
 						},
 					}),
 					q(37560, {	-- Essence of the Iron Conqueror

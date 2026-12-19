@@ -174,6 +174,13 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 						provider = { "n", 227492 },	-- Brann Bronzebeard
 						coord = { 46.2, 48.0, THE_RINGING_DEEPS },
 						timeline = { REMOVED_11_1_0_SEASONSTART },
+						groups = {
+							objective(1, {	-- 0/1 Ask Brann to disarm the trap
+								provider = { "n", 227492 },	-- Brann Bronzebeard <Explorers' League>
+								coord = { 42.0, 48.0, THE_RINGING_DEEPS },
+								_nocoordshift = true,
+							}),
+						},
 					}),
 				}),
 				n(221427, {	-- Zekvir
@@ -1882,12 +1889,22 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			sourceQuests = { 83315 },	-- Preparing for the Unknown
 			provider = { "n", 206017 },	-- Brann Bronzebeard
 			coord = { 47.4, 44.4, DORNOGAL },
+			groups = {
+				objective(1, {	-- 0/1 Delver's Guide reviewed within the Delver's Headquarters
+					provider = { "n", 227675 },	-- Delver's Guide
+					coord = { 47.6, 44.4, DORNOGAL },
+				}),
+			},
 		}),
 		q(81510, {	-- Ship It!
 			sourceQuests = { 81514 },	-- Bountiful Delves
 			provider = { "n", 206017 },	-- Brann Bronzebeard
 			coord = { 47.4, 44.4, DORNOGAL },
 			groups = {
+				objective(1, {	-- 0/1 Speak with Brann Bronzebeard
+					provider = { "n", 206017 },	-- Brann Bronzebeard
+					coord = { 47.6, 44.4, DORNOGAL },
+				}),
 				i(219391),	-- Delver's Dirigible (MOUNT!)
 			},
 		}),
@@ -1906,6 +1923,20 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			provider = { "n", 206017 },	-- Brann Bronzebeard
 			coord = { 47.4, 44.4, DORNOGAL },
 			timeline = { REMOVED_11_1_0 },
+			groups = {
+				objective(1, {	-- 0/1 Delver's Guide reviewed
+					provider = { "n", 227675 },	-- Delver's Guide
+					coord = { 47.6, 44.4, DORNOGAL },
+				}),
+				objective(2, {	-- 0/1 View rewards offered by Reno Jackson
+					provider = { "n", 226250 },	-- Reno Jackson <Delve Treasures>
+					coord = { 47.6, 45.0, DORNOGAL },
+				}),
+				objective(3, {	-- 0/1 View rewards offered by Sir Finley Mrrglton
+					provider = { "n", 208070 },	-- Sir Finley Mrrgglton <Delve Treasures>
+					coord = { 47.4, 43.6, DORNOGAL },
+				}),
+			},
 		}),
 		q(84224, {	-- To Delves!
 			-- provider = { "n", xxxxx },	-- Auto-accept?
@@ -1917,13 +1948,24 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			provider = { "n", 226763 },	-- Naleidea Rivergleam
 			coord = { 47.8, 44.5, DORNOGAL },
 			timeline = { REMOVED_11_1_0 },
+			groups = {
+				objective(1, {	-- 0/1 Ask Naleidea about Zekvir
+					provider = { "n", 226763 },	-- Naleidea Rivergleam
+					coord = { 47.8, 44.6, DORNOGAL },
+				}),
+			},
 		}),
 		q(83500, {	-- Zekvir, Hand of the Harbinger
 			sourceQuests = { 81596 },	-- Delve Hunter
 			provider = { "n", 206017 },	-- Brann Bronzebeard
 			coord = { 47.4, 44.4, DORNOGAL },
 			timeline = { REMOVED_11_1_0 },
-			groups = { i(225547) },	-- Toxic Victory (TOY!)
+			groups = {
+				objective(1, {	-- 0/1 Zekvir slain within the Zekvir's Lair delve
+					provider = { "n", 225204 },	-- Zekvir <Hand of the Harbinger>
+				}),
+				i(225547),	-- Toxic Victory (TOY!)
+			},
 		}),
 		-- Season 2
 		q(86461, {	-- Ancient Curiosity: Combat
@@ -1949,6 +1991,10 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			coord = { 47.4, 44.4, DORNOGAL },
 			timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0_SEASONSTART },
 			groups = {
+				objective(1, {	-- 0/1 Delver's Guide reviewed
+					provider = { "n", 227675 },	-- Delver's Guide
+					coord = { 47.6, 44.4, DORNOGAL },
+				}),
 				i(233281),	-- Delver's Cosmetic Surprise Bag (CI!) [contains any unlearned cosmetic from delves]
 				i(233276),	-- Delver's Starter Kit (CI!)
 			},
@@ -1974,6 +2020,12 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			coord = { 47.4, 44.4, DORNOGAL },
 			timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0_SEASONSTART },
 			groups = {
+				objective(1, {	-- 0/1 Underpin slain within his delve
+					providers = {
+						{ "n", 234168 },	-- The Underpin <A Pretty Big Deal>
+						{ "n", 236626 },	-- The Underpin <A Pretty Big Deal>
+					},
+				}),
 				i(212170),	-- Brann's Spare Hat (COSMETIC!)
 				i(230727),	-- Explosive Victory (TOY!)
 			},
@@ -1989,6 +2041,11 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			},
 			timeline = { ADDED_11_1_5 },
 			isMonthly = true,	-- closest we have to 'seasonal' right now
+			groups = {
+				objective(3, {	-- 0/1 Cracked Keystone
+					provider = { "i", 242919 },	-- Cracked Keystone
+				}),
+			},
 		}),
 		-- Season 2 - Overload stuff
 		q(90968, {	-- Titanic Rumblings
@@ -2000,6 +2057,11 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			provider = { "n", 245191 },	-- Dagran Thaurissan II (can also be picked up from journal)
 			coord = { 48.0, 43.4, DORNOGAL },
 			timeline = { ADDED_11_1_7, REMOVED_11_2_0 },
+			groups = {
+				objective(1, {	-- 0/1 Overcharged Titan Console accessed
+					provider = { "n", 235490 },	-- Overcharged Titan Console
+				}),
+			},
 		}),
 		q(90970, {	-- Titan Disc-Count
 			sourceQuests = { 90969 },	-- Titan Consoles
@@ -2007,6 +2069,26 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			timeline = { ADDED_11_1_7, REMOVED_11_2_0 },
 			maps = OVERCHARGED_DELVES_TWW,
 			groups = {
+				objective(1, {	-- 0/50 Titan Disc Shards
+					providers = {
+						{ "i", 244465 },	-- Titan Disc Shards
+						{ "o", 451830 },	-- Heavy Trunk
+					},
+					crs = {
+						236838,	-- Overcharged Bot
+						239412,	-- Awakened Defensive Construct
+						239445,	-- Awakened Defense Matrix
+						241433,	-- Awakened Attendant
+					},
+				}),
+				objective(2, {	-- 0/8 Titan Constructs defeated
+					providers = {
+						{ "n", 236838 },	-- Overcharged Bot
+						{ "n", 239445 },	-- Awakened Defense Matrix
+						{ "n", 239412 },	-- Awakened Defensive Construct
+						{ "n", 241433 },	-- Awakened Attendant
+					},
+				}),
 				i(244466),	-- Dagran's Pouch of Fragments
 			},
 		}),
@@ -2102,6 +2184,14 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			coord = { 48.0, 43.4, DORNOGAL },
 			timeline = { ADDED_11_1_7, REMOVED_11_2_0 },
 			groups = {
+				objective(1, {	-- 0/5 Titan Constructs defeated
+					providers = {
+						{ "n", 236838 },	-- Overcharged Bot
+						{ "n", 239445 },	-- Awakened Defense Matrix
+						{ "n", 239412 },	-- Awakened Defensive Construct
+						{ "n", 241433 },	-- Awakened Attendant
+					},
+				}),
 				i(244696),	-- Overcharged Chest (delve s2 loot table)
 			},
 		}),
@@ -2125,6 +2215,10 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			coord = { 47.4, 44.4, DORNOGAL },
 			timeline = { ADDED_11_2_0_SEASONSTART, REMOVED_12_0_0 },
 			groups = {
+				objective(1, {	-- 0/1 Delver's Guide reviewed
+					provider = { "n", 227675 },	-- Delver's Guide
+					coord = { 47.6, 44.4, DORNOGAL },
+				}),
 				i(248127),	-- Delver's Cosmetic Surprise Bag (CI!) [contains any unlearned cosmetic from delves]
 				i(248126),	-- Delver's Starter Kit (CI!)
 			},
@@ -2136,12 +2230,24 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			timeline = { ADDED_11_2_0_SEASONSTART, REMOVED_12_0_0 },
 			maps = { KARESH_TAZAVESH },
 			groups = {
-				o(563555, {	-- Writ of Repossession
+				objective(1, {	-- 0/1 Writ of Repossession examined
+					provider = { "o", 563555 },	-- Writ of Repossession
 					coord = { 47.5, 44.4, DORNOGAL },
 				}),
-				o(564545, {	-- Brann's Repossessed Gear
+				objective(2, {	-- 0/1 Search for clues in Tazavesh
+					provider = { "o", 564548 },	-- Brann's Impounded Curios
+					coord = { 46.8, 20.0, KARESH_TAZAVESH },
+				}),
+				objective(3, {	-- 0/1 F. Akename confronted
+					provider = { "n", 248519 },	-- F.Akename <"Void Storage">
+					coord = { 46.8, 20.0, KARESH_TAZAVESH },
+				}),
+				objective(4, {	-- 0/1 Brann's Repossessed Gear
+					providers = {
+						{ "i", 248129 },	-- Brann's Repossessed Gear
+						{ "o", 564545 },	-- Brann's Repossessed Gear
+					},
 					coord = { 47.1, 19.9, KARESH_TAZAVESH },
-					groups = { i(248129) },	-- Brann's Repossessed Gear (QI!)
 				}),
 				--
 				i(238051),	-- Delver's Mana-Skimmer (MOUNT!)
@@ -2152,7 +2258,15 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			provider = { "n", 206017 },	-- Brann Bronzebeard
 			coord = { 47.4, 44.4, DORNOGAL },
 			timeline = { ADDED_11_2_0_SEASONSTART, REMOVED_12_0_0 },
-			groups = { i(244470) },	-- Etheric Victory (TOY!)
+			groups = {
+				objective(1, {	-- 0/100% Take one of the bountiful delve portals in Tazavesh
+					providers = {
+						{ "n", 244752 },	-- Nexus-Princess Ky'veza
+						{ "n", 244753 },	-- Nexus-Princess Ky'veza
+					},
+				}),
+				i(244470),	-- Etheric Victory (TOY!)
+			},
 		}),
 	}),
 	n(QUESTS, sharedData({
@@ -2166,15 +2280,23 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		q(82706),	-- Delves: Khaz Algar Research
 		q(82711, {	-- Delves: Lost and Found
 			groups = {
-				i(224159),	-- Brann's Compass (QI!)
-				i(224160),	-- Brann's Hat (QI!)
-				i(224158),	-- Brann's Letter Opener (QI!)
+				objective(1, {	-- 0/1 Brann's Letter Opener
+					provider = { "i", 224158 },	-- Brann's Letter Opener
+				}),
+				objective(2, {	-- 0/1 Brann's Compass
+					provider = { "i", 224159 },	-- Brann's Compass
+				}),
+				objective(3, {	-- 0/1 Brann's Hat
+					provider = { "i", 224160 },	-- Brann's Hat
+				}),
 			},
 		}),
 		q(82708),	-- Delves: Nerubian Menace
 		q(82709, {	-- Delves: Percussive Archaeology
 			groups = {
-				i(224146),	-- Khaz Algar Archaeological Fragments (QI!)
+				objective(1, {	-- 0/30 Khaz Algar Archaeological Fragments
+					provider = { "i", 224146 },	-- Khaz Algar Archaeological Fragments
+				}),
 			},
 		}),
 		q(82712),	-- Delves: Trouble Up and Down Khaz Algar

@@ -103,10 +103,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						},
 						isRepeatable = true,
 						groups = {
-							o(247690, {	-- Xal'atath
+							objective(1, {	-- 0/1 Listen to Lorewalker Cho to learn about the Legion invasion
+								provider = { "n", 231891 },	-- Lorewalker Cho
+								coord = { 64.2, 16.2, STORMWIND_CITY },
+							}),
+							objective(4, {	-- 0/1 Xal'atath, Blade of the Black Empire
+								providers = {
+									{ "i", 229361 },	-- Xal'atath, Blade of the Black Empire
+									{ "o", 247690 },	-- Xal'atath
+								},
 								coord = { 58.8, 76.6, 20 },	-- Keeper's Rest
 								-- Alex: this is also looted during q:40710
-								groups = { i(229361) },	-- Xal'atath, Blade of the Black Empire (QI!)
 							}),
 						},
 					}),
@@ -136,6 +143,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							2384,	-- Maw of Gor'ma
 						},
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/100% Xal'atath's forces slain
+								providers = {
+									{ "n", 230579 },	-- Screaming Shadow
+									{ "n", 230580 },	-- Waking Darkness
+									{ "n", 230577 },	-- Shadowlasher
+									{ "n", 230578 },	-- Shadowshaper
+								},
+							}),
+						},
 					}),
 					q(84784, {	-- Lorewalking: The Blade's Nemeses
 						sourceQuest = 84782,	-- Lorewalking: The Blade's Past
@@ -147,6 +164,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							2384,	-- Maw of Gor'ma
 						},
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Yogg-Saron summoned
+								provider = { "n", 231931 },	-- Yogg-Saron
+							}),
+							objective(2, {	-- 0/1 Y'Shaarj summoned
+								provider = { "n", 230336 },	-- Y'Shaarj
+							}),
+							objective(3, {	-- 0/1 C'Thun summoned
+								provider = { "n", 230334 },	-- C'Thun
+							}),
+						},
 					}),
 					q(84789, {	-- Lorewalking: The Blade's Downfall
 						sourceQuests = {
@@ -158,6 +186,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						maps = { 2379 },	-- Annex of Prophecy
 						isRepeatable = true,
 						groups = {
+							objective(2, {	-- 0/1 Xal'atath defeated
+								provider = { "n", 230400 },	-- Xal'atath
+							}),
 							i(244888),	-- Echo of Xal'atath, Blade of the Black Empire (TOY!)
 							i(244846),	-- Lorewalker's Notes: Xal'atath, Blade of the Black Empire
 						},
@@ -184,6 +215,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						qg = 231702,	-- Lorewalker Cho
 						coord = { 28.4, 47.2, EREDATH },
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Talk to Lorewalker Cho about the brokers
+								provider = { "n", 231702 },	-- Lorewalker Cho
+							}),
+							objective(2, {	-- 0/1 Speak with Host Ta'rela
+								provider = { "n", 156688 },	-- Host Ta'rela <Innkeeper>
+								coord = { 67.2, 50.2, ORIBOS },
+							}),
+							objective(7, {	-- 0/1 Ride Mishi to the Tazavesh Ferry
+								provider = { "n", 245948 },	-- Mishi <Lorewalker Cho's Companion>
+							}),
+						},
 					}),
 					q(85035, {	-- Locus-Walker, Telogrus Ranger
 						sourceQuest = 85028,	-- Lorewalking: The Brokers
@@ -202,6 +245,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						coord = { 27.5, 28.3, TELOGRUS_RIFT },
 						isRepeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Witness the Conversation between Ve'nari and Locus-Walker
+								provider = { "n", 231707 },	-- Projection of Ve'nari
+								coord = { 27.6, 27.4, TELOGRUS_RIFT },
+							}),
+							objective(2, {	-- 0/1 Return to Lorewalker Cho
+								provider = { "o", 477141 },	-- Void Portal
+								coord = { 27.6, 27.5, TELOGRUS_RIFT },
+							}),
 							i(245567),	-- K'aresh Memory Crystal (TOY!)
 							i(244843),	-- Lorewalker's Notes: The Ethereals
 						},
@@ -251,6 +302,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 								{ 64.2, 16.1, STORMWIND_CITY },
 							},
 							isRepeatable = true,
+							groups = {
+								objective(4, {	-- 0/1 Ride Mishi
+									provider = { "n", 238920 },	-- Mishi <Lorewalker Cho's Companion>
+								}),
+								objective(6, {	-- 0/1 Ride Mishi
+									provider = { "n", 238940 },	-- Mishi <Lorewalker Cho's Companion>
+								}),
+							},
 						}),
 						q(85254, {	-- Lorewalking: Children of the Void
 							sourceQuest = 85252,	-- Lorewalking: Children of the Blood
@@ -273,12 +332,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							{ 64.2, 16.1, STORMWIND_CITY },
 						},
 						isRepeatable = true,
+						groups = {
+							objective(5, {	-- 0/1 Confront Mal'Ganis
+								provider = { "n", 26533 },	-- Mal'Ganis
+							}),
+							objective(7, {	-- 0/1 Talk to Orik Trueheart
+								provider = { "n", 27347 },	-- Orik Trueheart
+								coord = { 87.2, 57.4, DRAGONBLIGHT },
+							}),
+						},
 					}),
 					q(85862, {	-- A Prince's Duty
 						sourceQuest = 85884,	-- Lorewalking: The Prince Who Would Be King
 						qg = 233752,	-- Uther Lightbringer
 						coord = { 34.1, 84.1, 2418 },	-- Scarlet Halls
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/6 Train soldiers
+								providers = {
+									{ "n", 233670 },	-- Lordaeron Footsoldier
+									{ "n", 233677 },	-- Lordaeron Militia
+								},
+							}),
+							objective(2, {	-- 0/1 Spar with Muradin
+								provider = { "n", 233753 },	-- Muradin Bronzebeard <Ambassador of Ironforge>
+							}),
+							objective(3, {	-- 0/1 Speak with Uther Lightbringer
+								provider = { "n", 233752 },	-- Uther Lightbringer <Commander of the Paladin Order>
+							}),
+							objective(4, {	-- 0/1 Speak with Jaina Proudmoore
+								provider = { "n", 233754 },	-- Jaina Proudmoore <Kirin Tor Apprentice>
+							}),
+						},
 					}),
 					q(85885, {	-- Lorewalking: No King Rules Forever
 						sourceQuest = 85884,	-- Lorewalking: The Prince Who Would Be King
@@ -299,12 +384,41 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						-- provider = { "n", ?? },	-- auto accepted during 85885
 						coord = { 51.4, 79.4, ICECROWN },
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Banish the Memory of Muradin
+								provider = { "n", 233758 },	-- Memory of Muradin
+								coord = { 51.4, 79.8, ICECROWN },
+							}),
+							objective(2, {	-- 0/1 Banish the Memory of Jaina
+								provider = { "n", 233760 },	-- Memory of Jaina
+								coord = { 51.6, 80.4, ICECROWN },
+							}),
+							objective(3, {	-- 0/1 Banish the Memory of Uther
+								provider = { "n", 233759 },	-- Memory of Uther
+								coord = { 52.0, 81.2, ICECROWN },
+							}),
+						},
 					}),
 					q(85878, {	-- O' Thanagor
 						sourceQuest = 85875,	-- Ascent of the Lich King
 						-- provider = { "n", ?? },	-- auto accepted during 85885, but after 85875
 						-- coord = { X, Y, ICECROWN_CITADEL },
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/25 Heroes slain
+								providers = {
+									{ "n", 235722 },	-- Paladin
+									{ "n", 235731 },	-- Hunter
+									{ "n", 235747 },	-- Warlock
+									{ "n", 235727 },	-- Death Knight
+									{ "n", 235741 },	-- Mage
+									{ "n", 235753 },	-- Rogue
+									{ "n", 235728 },	-- Druid
+									{ "n", 235742 },	-- Priest
+									{ "n", 235756 },	-- Shaman
+								},
+							}),
+						},
 					}),
 				}),
 				header(HEADERS.Achievement, 61442, {	-- Lorewalking: The Loa
@@ -329,6 +443,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							qg = 253727,	-- Li Li Stormstout
 							coord = { 60.2, 57.7, ZULDRAK },
 							isRepeatable = true,
+							groups = {
+								objective(5, {	-- 0/1 Hakkar the Soulflayer slain
+									provider = { "n", 164558 },	-- Hakkar the Soulflayer
+								}),
+							},
 						}),
 						q(92832, {	-- Lorewalking: The Hash'ey
 							qg = 253727,	-- Li Li Stormstout
@@ -400,6 +519,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 								{ 58.7, 70.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 							},
 							isRepeatable = true,
+							groups = {
+								objective(3, {	-- 0/1 Defeat Archaedas in Uldaman
+									provider = { "n", 2748 },	-- Archaedas <Ancient Stone Watcher>
+								}),
+							},
 						}),
 						q(95462, {	-- Lorewalking: Secrets of Ulduar
 							sourceQuest = 95461,	-- Lorewalking: Mysteries of the Earthen
@@ -412,6 +536,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							qg = 33235,	-- Brann Bronzebeard
 							maps = { 148 },	-- The Archivum, Ulduar
 							isRepeatable = true,
+							groups = {
+								objective(1, {	-- 0/1 Celestial Planetarium opened
+									provider = { "o", 194752 },	-- Celestial Planetarium Access
+								}),
+							},
 						}),
 						q(95567, {	-- Lorewalking: The Pantheon
 							sourceQuests = {
@@ -431,12 +560,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							qg = 261816,	-- Olviron the Sentinel
 							coord = { 35.3, 17.0, 2593 },	-- Frachtorn
 							isRepeatable = true,
+							groups = {
+								objective(1, {	-- 0/18 Void creatures slain
+									providers = {
+										{ "n", 261808 },	-- Seeping Shadow
+										{ "n", 261814 },	-- Triumphant Voidcaster
+										{ "n", 261810 },	-- Ascendant Voidshaper
+										{ "n", 261815 },	-- Ascendant Voidwraith
+										{ "n", 261834 },	-- Looming Amalgamation
+										{ "n", 261850 },	-- Coagulating Voidmuck
+										{ "n", 261846 },	-- Amassing Voidcaller
+									},
+								}),
+							},
 						}),
 						q(95464, {	-- The Fate Inevitable
 							sourceQuest = 95462,	-- Lorewalking: Secrets of Ulduar
 							qg = 261856,	-- Aggramar
 							coord = { 54.7, 54.8, 2592 },	-- Seat of the Pantheon
 							isRepeatable = true,
+							groups = {
+								objective(1, {	-- 0/100% Demons slain
+									providers = {
+										{ "n", 261979 },	-- Legion Imp
+										{ "n", 261985 },	-- Legion Infernal
+										{ "n", 261986 },	-- Legion Aranasi
+										{ "n", 261987 },	-- Legion Impmother
+									},
+								}),
+							},
 						}),
 						q(95465, {	-- Lorewalking: The Revival
 							sourceQuests = {
@@ -463,6 +615,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 								{ 58.7, 70.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 							},
 							isRepeatable = true,
+							groups = {
+								objective(4, {	-- 0/1 Ride Mishi to Tyrhold
+									provider = { "n", 264768 },	-- Mishi <Lorewalker Cho's Companion>
+								}),
+							},
 						}),
 						q(95442, {	-- Lorewalking: The Silver Hand
 							sourceQuest = 95441,	-- Lorewalking: The Silver Scale
@@ -488,7 +645,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							qg = 261308,	-- Li Li Stormstout
 							coord = { 60.4, 58.8, THALDRASZUS },
 							isRepeatable = true,
-							groups = { i(282709) },	-- Lorewalker's Notes: Keeper Tyr
+							groups = {
+								objective(5, {	-- 0/1 Stay awhile and listen to Koranos and Tyr
+									provider = { "n", 208838 },	-- Watcher Koranos
+									coord = { 60.8, 63.8, THALDRASZUS },
+								}),
+								objective(6, {	-- 0/1 Letter from Valunei
+									provider = { "i", 208826 },	-- Letter from Valunei
+								}),
+								i(282709),	-- Lorewalker's Notes: Keeper Tyr
+							},
 						}),
 					},
 				}),
@@ -506,6 +672,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 								{ 46.4, 60.2, VALDRAKKEN },
 							},
 							isRepeatable = true,
+							groups = {
+								objective(1, {	-- 0/1 Consult the Tome of History to learn about the Harbinger
+									provider = { "n", 248948 },	-- Tome of History
+									coord = { 54.6, 56.6, ORGRIMMAR },
+								}),
+							},
 						}),
 						q(91864, {	-- Recap: Fractured Visions
 							sourceQuest = 91843,	-- Recap: The Harbinger
@@ -516,6 +688,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 							isRepeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Consult the Tome to learn about the Radiant Song
+									provider = { "n", 248948 },	-- Tome of History
+									coord = { 54.6, 56.6, ORGRIMMAR },
+								}),
 								i(254323, {	-- Worldsoul Satchel
 									description = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
 								}),
@@ -531,6 +707,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 							isRepeatable = true,
 							groups = {
+								objective(3, {	-- 0/1 Consult the Tome about what happened next
+									provider = { "n", 248948 },	-- Tome of History
+									coord = { 54.6, 56.6, ORGRIMMAR },
+								}),
 								i(254324, {	-- Worldsoul Satchel
 									description = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
 								}),
@@ -545,6 +725,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 							isRepeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Consult the Tome to learn about Xal'atath and Gallywix's deal
+									provider = { "n", 248948 },	-- Tome of History
+									coord = { 54.6, 56.6, ORGRIMMAR },
+								}),
 								i(254325, {	-- Worldsoul Satchel
 									description = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
 								}),
@@ -556,6 +740,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							qg = 231128,	-- Locus-Walker
 							coord = { 37.7, 74.8, KARESH_TAZAVESH },
 							isRepeatable = true,
+							groups = {
+								objective(1, {	-- 0/1 Meet Alleria and Locus-Walker at the docks
+									provider = { "n", 240293 },	-- Alleria Windrunner
+									coord = { 34.2, 10.8, KARESH_TAZAVESH },
+								}),
+								objective(2, {	-- 0/1 Stay awhile and listen to Xal'atath in the inn
+									provider = { "n", 235448 },	-- Xal'atath <The Harbinger>
+									coord = { 37.6, 74.6, KARESH_TAZAVESH },
+								}),
+							},
 						}),
 					},
 				}),

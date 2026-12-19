@@ -941,6 +941,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "The Silversun Compact",
 		},
 	},
+[556464] = {
+		readable = "Empowering Voidsphere",
+		model = 6404236,
+		text = {
+			en = "Empowering Voidsphere",
+		},
+	},
 [556497] = {
 		readable = "Uncooked Void Meat",
 		model = 961977,
@@ -1163,6 +1170,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Питательная грязь",
 			cn = "富含营养的泥土",
 			tw = "富含養分的泥土",
+		},
+	},
+[557575] = {
+		readable = "Empowering Focus",
+		model = 6427294,
+		text = {
+			en = "Empowering Focus",
+		},
+	},
+[557576] = {
+		readable = "Empowering Bloom",
+		model = 5006733,
+		text = {
+			en = "Empowering Bloom",
+		},
+	},
+[557578] = {
+		readable = "Empowering Urn",
+		model = 6870560,
+		text = {
+			en = "Empowering Urn",
 		},
 	},
 [557986] = {

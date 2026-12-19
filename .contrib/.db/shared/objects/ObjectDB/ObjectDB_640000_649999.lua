@@ -646,6 +646,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[644835] = {
+		readable = "Stolen Artifacts",
+		model = 6195763,
+		text = {
+			en = "Stolen Artifacts",
+		},
+	},
 [644905] = {
 		readable = "Void Locker",
 		model = 6210898,

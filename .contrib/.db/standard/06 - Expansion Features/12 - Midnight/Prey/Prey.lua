@@ -222,11 +222,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				sourceQuests = { 92926 },	-- Astalor's Initiative
 				provider = { "n", 253513 },	-- Astalor Bloodsworn
 				coord = { 42.8, 10.3, MAP.MIDNIGHT.EVERSONG_WOODS },
+				groups = {
+					objective(1, {	-- 0/1 Crystalline Vessel inspected
+						provider = { "o", 602732 },	-- Crystalline Vessel
+						coord = { 42.8, 10.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+				},
 			}),
 			q(93043, {	-- When Predator Becomes Prey
 				sourceQuests = { 92945 },	-- The Power of Anguish
 				provider = { "n", 253513 },	-- Astalor Bloodsworn
 				coord = { 42.8, 10.3, MAP.MIDNIGHT.EVERSONG_WOODS },
+				groups = {
+					objective(1, {	-- 0/1 Captured Gnarldin released
+						provider = { "o", 584776 },	-- Bloodsworn Cage
+						coord = { 43.0, 10.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+				},
 			}),
 			q(93086, {	-- To the Sanctum!
 				sourceQuests = { 93043 },	-- When Predator Becomes Prey
@@ -237,13 +249,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				sourceQuests = { 93086 },	-- To the Sanctum! (TODO: unsure if it is still same quest chain, but up after this quest)
 				provider = { "n", 246231 },	-- Astalor Bloodsworn
 				coord = { 56.7, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+				groups = {
+					objective(4, {	-- 0/1 Void Splinter
+						provider = { "i", 249433 },	-- Void Splinter
+					}),
+				},
 			}),
 			q(92178, {	-- Practical Magic
 				sourceQuests = { 92177 },	-- One Hero's Prey
 				provider = { "n", 246231 },	-- Astalor Bloodsworn
 				coord = { 56.7, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 				groups = {
-					i(264513),	-- Crystalline Vessel (QI!)
+					objective(1, {	-- 0/1 Meet Astalor below his chambers
+						provider = { "i", 264513 },	-- Crystalline Vessel
+					}),
+					objective(2, {	-- 0/1 Weaponry imbued
+						provider = { "o", 570952 },	-- Sin'dorei Weaponry
+						coord = { 56.1, 59.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					objective(3, {	-- 0/1 Arcane Construct imbued
+						provider = { "n", 250256 },	-- Arcane Construct
+						coord = { 55.4, 59.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					objective(4, {	-- 0/1 Mana Wyrms imbued
+						provider = { "n", 250869 },	-- Docile Mana Wyrm
+						coord = { 56.2, 61.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
 					--spell(1270744),	-- Prey: Hard Difficulty
 				},
 			}),
@@ -266,6 +297,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				sourceQuests = { 92180 },	-- Precious Jewels
 				provider = { "n", 246231 },	-- Astalor Bloodsworn
 				coord = { 56.7, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+				groups = {
+					objective(1, {	-- 0/10 Elves rescued from anguish
+						providers = {
+							{ "n", 250284 },	-- Silvermoon Resident
+							{ "n", 258010 },	-- Blood Knight Adept
+						},
+						coords = {
+							{ 32.6, 69.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+							{ 33.8, 67.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+						},
+					}),
+					objective(2, {	-- 0/8 Silvermoon Resident slain
+						provider = { "n", 250284 },	-- Silvermoon Resident
+						coord = { 32.6, 69.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					objective(3, {	-- 0/8 Blood Knight Adept slain
+						provider = { "n", 258010 },	-- Blood Knight Adept
+						coord = { 33.8, 67.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					objective(4, {	-- 0/4 Coalesced Anguish reclaimed
+						provider = { "n", 258417 },	-- Coalesced Anguish
+						coord = { 35.0, 73.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+				},
 			}),
 			q(92182, {	-- The Sheep or the Wolf
 				sourceQuests = { 92181 },	-- Garden Variety Sacrifices
@@ -298,12 +353,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				qg = 246231,	-- Astalor Bloodsworn
 				coord = { 56.7, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Batani, Kadani, Janoa or Kursak slain in Nightmare Mode
+						providers = {
+							{ "n", 261346 },	-- Janoa the Fang
+							{ "n", 268430 },	-- Kursak the Coiled
+							{ "n", 261349 },	-- Batani the Scaled
+							{ "n", 268431 },	-- Kadani the Claw
+						},
+						coords = {
+							{ 30.6, 59.6, MAP.MIDNIGHT.HARANDAR },
+							{ 50.8, 67.8, MAP.MIDNIGHT.THE_COILED_ISLE },
+							{ 31.6, 16.2, MAP.MIDNIGHT.ZULAMAN },
+						},
+					}),
+				},
 			}),
 			q(96466, {	-- Prey: Anguish Island
 				sourceQuests = { 96004 },	-- Prey: A Slithering Threat
 				qg = 246231,	-- Astalor Bloodsworn
 				coord = { 56.7, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(2, {	-- 0/1 Locate Astalor's servant in the Coiled Isle
+						provider = { "n", 265506 },	-- Portal to the Coiled Isle
+					}),
+				},
 			}),
 			q(96474, {	-- Prey: Something for Astalor
 				sourceQuests = { 96466 },	-- Prey: Anguish Island
@@ -322,12 +397,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				qg = 246231,	-- Astalor Bloodsworn
 				coord = { 56.7, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(2, {	-- 0/1 Haunted Brazier investigated while Cursed
+						provider = { "n", 265151 },	-- Haunted Brazier
+					}),
+					objective(4, {	-- 0/1 Terror of the Isle summoned at a Haunted Brazier and slain
+						provider = { "n", 258928 },	-- Ral'kala <Terror of the Isle>
+						coord = { 52.9, 42.2, MAP.MIDNIGHT.THE_COILED_ISLE },
+					}),
+				},
 			}),
 			q(96532, {	-- Prey: Attending the Attendant
 				sourceQuests = { 96525 },	-- Prey: Out of Our Depth
 				qg = 246231,	-- Astalor Bloodsworn
 				coord = { 56.7, 65.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Take the portal from Astalor's Sanctum to the Coiled Isle
+						provider = { "n", 265506 },	-- Portal to the Coiled Isle
+					}),
+				},
 			}),
 			q(96528, {	-- Prey: Anguish from Beyond
 				sourceQuests = { 96532 },	-- Prey: Attending the Attendant
@@ -335,7 +424,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				coord = { 57.0, 33.3, MAP.MIDNIGHT.THE_COILED_ISLE },
 				isDaily = true,
 				timeline = { ADDED_12_1_0 },
-				groups = { i(274422) },	-- 100x Ossified Relic
+				groups = {
+					objective(1, {	-- 0/25 Revenant Prey slain
+						provider = { "n", 265515 },	-- Revenant Prey
+						coord = { 57.0, 33.3, MAP.MIDNIGHT.THE_COILED_ISLE },
+					}),
+					objective(2, {	-- 0/50 Cursed tomb explored:
+						provider = { "o", 653484 },	-- Potent Ossified Relic
+						coord = { 53.0, 32.0, MAP.MIDNIGHT.THE_COILED_ISLE },
+					}),
+					objective(3, {	-- 0/17 Servant of Ral'kala slain
+						provider = { "n", 265566 },	-- Servant of Ral'kala
+						coord = { 56.3, 31.7, MAP.MIDNIGHT.THE_COILED_ISLE },
+					}),
+					i(274422),	-- 100x Ossified Relic
+				},
 			}),
 		}),
 		n(QUESTS, sharedData({
@@ -677,15 +780,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 			}),
 			q(91523, {	-- Prey: Concealed Threat (TODO: (un)flagged after picked up Deliah Gloomsong (Hard))
 				coord = { 33.3, 45.5, MAP.MIDNIGHT.VOIDSTORM },
+				groups = {
+					objective(1, {	-- 0/5 Empowering Voidsphere destroyed
+						provider = { "o", 556464 },	-- Empowering Voidsphere
+						coord = { 34.8, 47.3, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+				},
 			}),
 			q(91590, {	-- Prey: Concealed Threat
 				coord = { 38.8, 70.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+				groups = {
+					objective(1, {	-- 0/5 Empowering Focus destroyed
+						provider = { "o", 557575 },	-- Empowering Focus
+						coord = { 39.1, 71.2, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+				},
 			}),
 			q(91591, {	-- Prey: Concealed Threat (TODO: probably could be wrongly flagged after fill up bar during hard mode)
 				coord = { 38.8, 70.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+				groups = {
+					objective(1, {	-- 0/5 Empowering Urn destroyed
+						provider = { "o", 557578 },	-- Empowering Urn
+						coord = { 23.8, 64.1, MAP.MIDNIGHT.ZULAMAN },
+					}),
+				},
 			}),
 			q(91592, {	-- Prey: Concealed Threat (TODO: probably could be wrongly flagged after fill up bar during nightmare mode)
 				coord = { 38.8, 70.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+				groups = {
+					objective(1, {	-- 0/5 Empowering Bloom destroyed
+						provider = { "o", 557576 },	-- Empowering Bloom
+						coord = { 55.5, 59.9, MAP.MIDNIGHT.HARANDAR },
+					}),
+				},
 			}),
 			q(91458, {	-- Prey: Endurance Hunter (TODO: fired after filling up progress during normal mode)
 				--coord = { X, Y, MAP.MIDNIGHT.EVERSONG_WOODS },
@@ -703,63 +830,183 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 			q(95974, {	-- Prey: Abandoned Camp
 				coord = { 54.2, 43.2, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Tracks Found
+						provider = { "n", 263254 },	-- Prey Track
+						coord = { 53.0, 43.0, MAP.MIDNIGHT.THE_COILED_ISLE },
+					}),
+				},
 			}),
 			-- Exo Note: Following trigger on Quest Accept/Completion/Abandonment. I don't know which one is an actual World Quest (such as 95974) or HQTs or what ever
 			q(96596, {	-- Prey: Abandoned Camp
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Tracks Found
+						provider = { "n", 265767 },	-- Prey Track
+						coord = { 42.0, 67.2, MAP.MIDNIGHT.VOIDSTORM },
+					}),
+				},
 			}),
 			q(96597, {	-- Prey: Abandoned Camp
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Tracks Found
+						provider = { "n", 266103 },	-- Prey Track
+						coord = { 54.0, 36.0, MAP.MIDNIGHT.HARANDAR },
+					}),
+				},
 			}),
 			q(96598, {	-- Prey: Abandoned Camp
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Tracks Found
+						provider = { "n", 266187 },	-- Prey Track
+						coord = { 41.4, 32.8, MAP.MIDNIGHT.ZULAMAN },
+					}),
+				},
 			}),
 			q(96599, {	-- Prey: Abandoned Camp
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Tracks Found
+						provider = { "n", 266341 },	-- Prey Track
+						coord = { 43.0, 56.4, MAP.MIDNIGHT.EVERSONG_WOODS },
+					}),
+				},
 			}),
 			q(95942, {	-- Prey: Venom Ambush
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(2, {	-- 0/100% Ambush Foiled
+						providers = {
+							{ "n", 263086 },	-- Preystalker Ambusher
+							{ "n", 263127 },	-- Venom Shrouded Net
+							{ "n", 263056 },	-- Fresh Blood
+						},
+						coords = {
+							{ 69.4, 43.6, MAP.MIDNIGHT.THE_COILED_ISLE },
+							{ 69.1, 43.7, MAP.MIDNIGHT.THE_COILED_ISLE },
+						},
+					}),
+				},
 			}),
 			q(96588, {	-- Prey: Venom Ambush
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(2, {	-- 0/100% Ambush Foiled
+						providers = {
+							{ "n", 265807 },	-- Preystalker Ambusher
+							{ "n", 265808 },	-- Venom Shrouded Net
+							{ "n", 265806 },	-- Fresh Blood
+						},
+						coords = {
+							{ 33.3, 45.7, MAP.MIDNIGHT.VOIDSTORM },
+							{ 33.7, 46.8, MAP.MIDNIGHT.VOIDSTORM },
+						},
+					}),
+				},
 			}),
 			q(96589, {	-- Prey: Venom Ambush
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(2, {	-- 0/100% Ambush Foiled
+						providers = {
+							{ "n", 266160 },	-- Preystalker Ambusher
+							{ "n", 266161 },	-- Venom Shrouded Net
+							{ "n", 266159 },	-- Fresh Blood
+						},
+						coords = {
+							{ 65.5, 35.7, MAP.MIDNIGHT.HARANDAR },
+							{ 66.5, 37.1, MAP.MIDNIGHT.HARANDAR },
+						},
+					}),
+				},
 			}),
 			q(96590, {	-- Prey: Venom Ambush
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(2, {	-- 0/100% Ambush Foiled
+						providers = {
+							{ "n", 266239 },	-- Preystalker Ambusher
+							{ "n", 266240 },	-- Venom Shrouded Net
+							{ "n", 266238 },	-- Fresh Blood
+						},
+						coords = {
+							{ 34.0, 83.0, MAP.MIDNIGHT.ZULAMAN },
+							{ 34.4, 82.1, MAP.MIDNIGHT.ZULAMAN },
+						},
+					}),
+				},
 			}),
 			q(96591, {	-- Prey: Venom Ambush
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(2, {	-- 0/100% Ambush Foiled
+						providers = {
+							{ "n", 266444 },	-- Preystalker Ambusher
+							{ "n", 266445 },	-- Venom Shrouded Net
+							{ "n", 266443 },	-- Fresh Blood
+						},
+						coords = {
+							{ 61.2, 70.2, MAP.MIDNIGHT.EVERSONG_WOODS },
+							{ 61.5, 69.0, MAP.MIDNIGHT.EVERSONG_WOODS },
+						},
+					}),
+				},
 			}),
 			q(95989, {	-- Prey: Venomblade Burrows
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Hunting Burrows destroyed
+						provider = { "n", 263365 },	-- Ula'tek Hunting Burrow
+					}),
+				},
 			}),
 			q(96592, {	-- Prey: Venomblade Burrows
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Hunting Burrows destroyed
+						provider = { "n", 265780 },	-- Ula'tek Hunting Burrow
+					}),
+				},
 			}),
 			q(96593, {	-- Prey: Venomblade Burrows
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Hunting Burrows destroyed
+						provider = { "n", 265830 },	-- Ula'tek Hunting Burrow
+					}),
+				},
 			}),
 			q(96594, {	-- Prey: Venomblade Burrows
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Hunting Burrows destroyed
+						provider = { "n", 266232 },	-- Ula'tek Hunting Burrow
+					}),
+				},
 			}),
 			q(96595, {	-- Prey: Venomblade Burrows
 				--coord = { X, Y, MAP.MIDNIGHT.THE_COILED_ISLE },
 				timeline = { ADDED_12_1_0 },
+				groups = {
+					objective(1, {	-- 0/8 Hunting Burrows destroyed
+						provider = { "n", 266437 },	-- Ula'tek Hunting Burrow
+					}),
+				},
 			}),
 		})),
 	}),

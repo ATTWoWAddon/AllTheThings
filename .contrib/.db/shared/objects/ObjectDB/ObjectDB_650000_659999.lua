@@ -15,6 +15,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[650224] = {
+		readable = "Cage Controls",
+		model = 5928055,
+		text = {
+			en = "Cage Controls",
+		},
+	},
 [650227] = {
 		readable = "Azgalor's Remains",
 		text = {
@@ -5698,6 +5705,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "毒液結界",
 		},
 	},
+[653484] = {
+		readable = "Potent Ossified Relic",
+		model = 6153816,
+		text = {
+			en = "Potent Ossified Relic",
+		},
+	},
 [653515] = {
 		readable = "Head Mason's Tablet",
 		model = 6212409,
@@ -7429,6 +7443,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Пепе",
 			cn = "佩佩",
 			tw = "皮皮",
+		},
+	},
+[657959] = {
+		readable = "Crate of Pilfered Tributes",
+		model = 1694525,
+		text = {
+			en = "Crate of Pilfered Tributes",
 		},
 	},
 [658087] = {

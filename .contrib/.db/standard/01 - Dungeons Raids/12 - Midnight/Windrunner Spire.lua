@@ -43,6 +43,11 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 					sourceQuests = { 86745 },	--	Silvermoon Must Know
 					provider = { "n", 256875 },	-- Restless Spirit
 					coord = { 35.5, 79.1, MAP.MIDNIGHT.EVERSONG_WOODS },
+					groups = {
+						objective(1, {	-- 0/1 Quell the restless spirits of Windrunner Spire
+							provider = { "n", 231636 },	-- Restless Heart
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS).AddGroups({

@@ -247,18 +247,46 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					sourceQuests = { 93519 },	-- Midnight Delves!
 					provider = { "n", 242381 },	-- Valeera Sanguinar
 					coord = { 52.5, 78.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+					groups = {
+						objective(1, {	-- 0/1 Delver's Guide reviewed
+							provider = { "n", 254565 },	-- Delver's Guide
+							coord = { 52.4, 78.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+						}),
+						objective(2, {	-- 0/1 Naleidea's supplies viewed
+							provider = { "n", 242398 },	-- Naleidea Rivergleam <Delve Treasures>
+							coord = { 52.6, 78.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+						}),
+						objective(3, {	-- 0/1 Telemancer Astrandis' supplies reviewed
+							provider = { "n", 242399 },	-- Telemancer Astrandis <Delve Treasures>
+							coord = { 52.4, 78.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+						}),
+					},
 				}),
 				q(93511, {	-- A Missing Member
 					sourceQuests = { 93501 },	-- The Season Starts: Midnight
 					provider = { "n", 255103 },	-- Reno Jackson
 					coord = { 52.4, 78.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+					groups = {
+						objective(1, {	-- 0/1 Listen to Reno
+							provider = { "n", 255103 },	-- Reno Jackson
+							coord = { 52.4, 78.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+						}),
+					},
 				}),
 				q(93525, {	-- Nulling Nullaeus
 					sourceQuests = { 93511 },	-- A Missing Member
 					provider = { "n", 242381 },	-- Valeera Sanguinar
 					coord = { 52.5, 78.3, MAP.MIDNIGHT.SILVERMOON_CITY },
 					maps = { TORMENTS_RISE },
-					groups = { i(264413) },	-- Dominating Victory (TOY!)
+					groups = {
+						objective(1, {	-- 0/1 Nullaeus slain in Torment's Rise
+							providers = {
+								{ "n", 252101 },	-- Nullaeus
+								{ "n", 252892 },	-- Nullaeus
+							},
+						}),
+						i(264413),	-- Dominating Victory (TOY!)
+					},
 				}),
 				q(93943, {	-- Ancient Curiosity: Combat
 					qs = 254675,	-- Ancient Curio (QI!/QS!) (QS!)
@@ -272,6 +300,11 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					provider = { "i", 253245 },	-- Cracked Keystone (QI!/QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 					isMonthly = true,	-- This quest resets every season (at least) and is not reliably collectible
+					groups = {
+						objective(3, {	-- 0/1 Cracked Keystone
+							provider = { "i", 253245 },	-- Cracked Keystone
+						}),
+					},
 				}),
 			}),
 			n(REWARDS, sharedDataSelf({timeline = { ADDED_12_0_5, REMOVED_12_1_0 }}, {

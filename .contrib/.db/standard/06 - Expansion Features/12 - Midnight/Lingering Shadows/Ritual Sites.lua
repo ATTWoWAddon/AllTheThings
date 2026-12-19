@@ -285,15 +285,64 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							{ "i", 271427 },	-- Exquisite Treasure (QS!/QI!)
 							{ "i", 271430 },	-- Sculpted Treasure (QS!/QI!)
 						},
+						groups = {
+							objective(1, {	-- 0/1 Exquisite Treasure
+								providers = {
+									{ "i", 271427 },	-- Exquisite Treasure
+									{ "o", 645181 },	-- Exquisite Treasure
+								},
+							}),
+							objective(2, {	-- 0/1 Crystalline Treasure
+								providers = {
+									{ "i", 271428 },	-- Crystalline Treasure
+									{ "o", 645182 },	-- Crystalline Treasure
+								},
+							}),
+							objective(3, {	-- 0/1 Ethereal Treasure
+								providers = {
+									{ "i", 271429 },	-- Ethereal Treasure
+									{ "o", 645183 },	-- Ethereal Treasure
+								},
+							}),
+							objective(4, {	-- 0/1 Sculpted Treasure
+								providers = {
+									{ "i", 271430 },	-- Sculpted Treasure
+									{ "o", 645184 },	-- Sculpted Treasure
+								},
+							}),
+						},
 					}),
 					q(95554, {	-- Questionable Power
 						qs = 271644,	-- Ember of Power (QS!/QI!) (QS!)
+						groups = {
+							objective(1, {	-- 0/8 Ember of Power
+								provider = { "i", 271644 },	-- Ember of Power
+								crs = {
+									257825,	-- Deeplurk Sorceress
+									257826,	-- Deeplurk Stormcaller
+									257827,	-- Deeplurk Shadowblade
+									257828,	-- Daggerspine Infuser
+									257829,	-- Daggerspine Myrmidon
+									257830,	-- Deeplurk Snapdragon
+									259820,	-- Brackish Kelpslinger
+									259895,	-- Abyssal Mind Eraser
+								},
+							}),
+						},
 					}),
 					q(95547, {	-- Ritual Site Challenge Report: Tendrils
 						qs = 269817,	-- Ritual Site Challenge Report: Tendrils (QS!)
 					}),
 					q(95548, {	-- Tainted Sample
 						qs = 270562,	-- Tainted Sample (QS!/QI!) (QS!)
+						groups = {
+							objective(1, {	-- 0/1 Tainted Sample
+								providers = {
+									{ "i", 270562 },	-- Tainted Sample
+									{ "o", 644396 },	-- Tainted Bone Pile
+								},
+							}),
+						},
 					}),
 					header(HEADERS.Achievement, 63182, {	-- Advanced Ritual Site Studies
 						timeline = { ADDED_12_0_7 },
