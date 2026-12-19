@@ -411,6 +411,7 @@ local TooltipSettingsBase = {
 		["Fill:TooltipIgnore"] = "",
 		["CompletedBy"] = true,
 		["KnownBy"] = true,
+		["Show:CharacterRegion"] = app.IsForever,
 		["GroupByRealm"] = false,
 		["GroupByFaction"] = false,
 		["UsefulFor"] = true,

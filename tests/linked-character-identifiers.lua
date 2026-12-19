@@ -35,6 +35,7 @@
 
 --- Client flavor exposed to the extracted identifier helper closures.
 ---@class ATTIdentifierTestApp
+---@field HasRegionalUniqueNames? boolean # Whether the client uses native regional names.
 ---@field IsForever boolean # Whether the fixture represents a Forever client.
 
 --- Current-realm context, allowing malformed cached realm values for rejection tests.
@@ -73,7 +74,7 @@
 ---@class ATTIdentifierTestWindowSettings
 ---@field AutoSync boolean # Whether window loading starts automatic synchronization.
 ---@field EnableBattleNet boolean # Whether the window enables Battle.net transport.
----@field LinkedCharacters? table<ATTAccountTransportKey, boolean> # Allowed saved transport recipients.
+---@field LinkedCharacters? table<ATTAccountTransportKey, boolean|string> # Allowed saved transport recipients.
 
 --- Window methods needed to exercise its real startup callback.
 ---@class ATTIdentifierTestAccountWindow
@@ -94,7 +95,7 @@ local unpackValues = table.unpack or unpack;
 local file = assert(io.open(root .. "/src/UI/Windows/Account Management.lua", "rb"));
 local source = file:read("*a"):gsub("\r\n", "\n");
 file:close();
-local helpers = assert(source:match("(local function TrimString.-)local function AddCharacterLookup"), "Cannot locate linked character identifier helpers");
+local helpers = assert(source:match("(local function TrimString.-)local function ResolveCharacterLink"), "Cannot locate linked character identifier helpers");
 --- Loads the actual production helpers and binds their client and current-character context.
 ---@type ATTIdentifierTestNormalizerFactory
 local chunk = assert((loadstring or load)([[
@@ -182,10 +183,13 @@ tests = tests + 1;
 
 -- Forever clients report an empty realm name; the complete name alone identifies the character.
 ---@type ATTIdentifierTestNormalizer
-local foreverNoRealm = chunk({IsForever=true}, {realm=""});
-check("Forever empty current realm", {"maggo crispytree"}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
+local foreverNoRealm = chunk({IsForever=true,HasRegionalUniqueNames=true}, {realm=""});
+check("Forever empty current realm", {"Maggo Crispytree"}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
 check("Forever empty saved realm", {"Maggo Crispytree", ""}, "Maggo Crispytree", "Maggo Crispytree", foreverNoRealm);
-check("Forever empty realm keeps explicit realm", {"maggo crispytree-Moon Guard"}, "Maggo Crispytree-MoonGuard", "Maggo Crispytree", foreverNoRealm);
+check("Forever empty realm keeps explicit realm", {"maggo crispytree","Moon Guard"}, "Maggo Crispytree-MoonGuard", "Maggo Crispytree", foreverNoRealm);
+check("Forever native surname retains punctuation and spelling", {" Émily River-Song "}, "ÉMily River-Song", "Émily River-Song", foreverNoRealm);
+check("Forever blank realm preserves a native hyphen", {"Émily River-Song", "  "}, "ÉMily River-Song", "Émily River-Song", foreverNoRealm);
+check("Forever different native surname", {"Émily River-Stone"}, "ÉMily River-Stone", "Émily River-Stone", foreverNoRealm);
 check("Forever missing current character", {"Alice"}, nil, nil, chunk({IsForever=true}, nil));
 check("Non-Forever empty current realm", {"Alice"}, nil, nil, chunk(normalApp, {realm=""}));
 
@@ -210,7 +214,7 @@ local initialize = assert((loadstring or load)(initProgram, "@actual-account-sav
 
 -- Load the complete production window callback; only messaging registration and broadcast are mocked.
 local windowSource = assert(source:match('(OnLoad = function%(self, settings%).-)\n\tOnSave ='), "Cannot locate account window OnLoad");
-local tokenSource = assert(source:match('(local function GetSyncIdentityToken.-)local function FindCharacterInfo'), "Cannot locate synchronization token helper");
+local tokenSource = assert(source:match('(local function GetSyncIdentityToken.-)local function BroadcastMessage'), "Cannot locate synchronization token helper");
 --- Compiles the real normalizer and window load callback with persistent saved-record fixtures.
 ---@param character ATTNameTestCharacter # Current saved character after native identity refresh.
 ---@param characterData ATTIdentifierTestCharacterData # Saved characters shared by all login sessions.

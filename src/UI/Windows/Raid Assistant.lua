@@ -108,7 +108,7 @@ if GetLootMethod and SetLootMethod then
 		if IsInGroup() then
 			if self.ref.id == "master" then
 				---@diagnostic disable-next-line: redundant-parameter
-				SetLootMethod(self.ref.methodID, UnitName("player"));
+				SetLootMethod(self.ref.methodID, GetUnitName("player"));
 			else
 				---@diagnostic disable-next-line: redundant-parameter
 				SetLootMethod(self.ref.methodID);
