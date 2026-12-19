@@ -10278,6 +10278,9 @@ q(5084,{coords={
 [1452]={{31.2,45.2}}},lvl=52,maps={1448},qgs={9298},sourceQuests={5083}}),
 q(979,{coords={
 [1438]={{55.5,92.1}}},lvl=52,qgs={7916},r=2,sourceQuests={978}}),
+q(97266,{awp=16001,coords={
+[1452]={{52.8,40.4}}},lvl=60,qgs={266861},g={
+i(277519,{b=1,f=55,lvl=60,minReputation={2819,9000},spellID=1302223})}}),
 q(4806,{coords={
 [1452]={{61.8,38.2}}},cost={{"i",12436,3}},lvl=55,qgs={10307},repeatable=1,sourceQuests={975},g={
 i(12460,{b=1,spellID=16329})}}),

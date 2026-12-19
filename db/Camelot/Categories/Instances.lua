@@ -4782,9 +4782,15 @@ q(95798,{coords={
 s(311505,279878,{b=1,f=4,loc=46}),
 s(311515,279879,{b=1,f=5,loc=41})}})}),
 h(-46,{
-n(260468,{
+n(260468,{description="One of the 3 rares can appear randomly after killing the first boss.",g={
 s(317388,286650,{b=1,f=23,lvl=35}),
-i(286651,{b=1,f=52,lvl=35})})}),
+i(286651,{b=1,f=52,lvl=35})}}),
+n(264177,{description="One of the 3 rares can appear randomly after killing the first boss.",g={
+i(286646,{b=1,f=53,lvl=35,spellID=11789}),
+s(317387,286649,{b=1,f=20,lvl=35})}}),
+n(264172,{description="One of the 3 rares can appear randomly after killing the first boss.",g={
+s(317390,286662,{b=1,f=4,loc=44,lvl=35}),
+s(317389,286658,{b=1,f=6,loc=45,lvl=35})}})}),
 h(-19,{crs={258905,258924,260042,260202,260243,260468,263886,264172,264177},g={
 s(307652,271718,{b=1,f=6,loc=47,lvl=33,spellID=1289404})}}),
 e(3474,{npcID=258905,g={
@@ -4811,13 +4817,7 @@ s(308915,274609,{b=1,f=6,loc=40,lvl=37,spellID=1295039})}}),
 n(260202,{
 s(308912,274606,{b=1,f=28,lvl=36}),
 i(274614,{b=1,f=52,lvl=36}),
-s(308913,274607,{b=1,f=6,loc=41,lvl=36})}),
-n(264177,{description="This is a rare spawn that is not always present.",g={
-i(286646,{b=1,f=53,lvl=35,spellID=11789}),
-s(317387,286649,{b=1,f=20,lvl=35})}}),
-n(264172,{description="This is a rare spawn that is not always present.",g={
-s(317390,286662,{b=1,f=4,loc=44,lvl=35}),
-s(317389,286658,{b=1,f=6,loc=45,lvl=35})}})}}),
+s(308913,274607,{b=1,f=6,loc=41,lvl=36})})}}),
 inst(3001,{awp=16001,coords={
 [1449]={{48.2,6}}},icon=409547,lvl=58,mapID=10001,zoneTextAreaID=16667,g={
 h(-45,{
