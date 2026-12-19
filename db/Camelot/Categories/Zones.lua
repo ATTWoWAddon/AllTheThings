@@ -9773,7 +9773,7 @@ q(4767,{coords={
 qo(1,{coords={
 [1441]={{11.7,35.8}}},providers={{"i",12356},{"o",175384}}})}}),
 q(79365,{awp=16001,c={7},coords={
-[1416]={{80.4,63}}},qgs={6176},qis={212982},races={2,6,8,96}}),
+[1416]={{80.4,63}}},isBreadcrumb=1,lc={1,"questID",79366},qgs={6176},qis={212982},races={2,6,8,96}}),
 q(1191,{altQuests={1190},coords={
 [1441]={{79.8,77}}},description="This quest is repeatable, but can only be completed while you have the quest \"Keeping Pace\" in your quest log.",lvl=29,qgs={4709},repeatable=1}),
 q(1119,{coords={

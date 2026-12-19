@@ -950,6 +950,8 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_SHAMANS,
 				classes = { SHAMAN },
+				lockCriteria = { 1, "questID", 79366 },	-- Heed My Call
+				isBreadcrumb = true,
 				-- TODO: Wowhead Forever lists "Requires level 100" (changed from 30), yet Data for Azeroth shows Forever players completing it (seen Nov 27, 2026). Find out when Bath'rah offers it.
 			}),
 			q(1191, {	-- Zamek's Distraction
