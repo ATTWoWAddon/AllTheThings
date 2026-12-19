@@ -18,7 +18,7 @@ local DelayedCallback = app.CallbackHandlers.DelayedCallback
 local round = app.round
 --- @type function
 local SearchForObject = app.SearchForObject
---- @type function
+--- @type function|false
 local GetPlayerAura = app.WOWAPI.GetPlayerAuraBySpellID
 --- @type function
 local GetItemInfoInstant = app.WOWAPI.GetItemInfoInstant
@@ -119,7 +119,10 @@ local ReportTitleSuffixFuncs = {
 }
 local function DoReport(reporttype, id)
 	-- ignore certain contrib reports if the player is in Lorewalking
-	if LorewalkingIgnoredReportTypes[reporttype] and GetPlayerAura(463943) then return end
+	if LorewalkingIgnoredReportTypes[reporttype] and GetPlayerAura then
+		local aura = GetPlayerAura(463943)
+		if not app.WOWAPI.issecretvalue(aura) and aura then return end
+	end
 
 	local dialogID = reporttype.."-"..id
 	-- app.PrintDebug("Contributor.DoReport",reporttype,id)

@@ -47,21 +47,20 @@ local OnTooltipForBloodsail = [[function(t, tooltipInfo)
 				r = 1, g = 1, b = 1
 			}
 			if not t.eventful then
-				t.eventful = true;
-				if DBM then
+				local getEventInfo = _.WOWAPI.CombatLogGetCurrentEventInfo;
+				if DBM and getEventInfo then
+					t.eventful = true;
+					local isSecret = _.WOWAPI.issecretvalue;
 					local f = CreateFrame("FRAME", nil, UIParent);
-					f:SetScript("OnEvent", function(self, e, ...)
-						(rawget(self, e) or print)(CombatLogGetCurrentEventInfo());
-					end);
-					f.COMBAT_LOG_EVENT_UNFILTERED = function(ts, subevent, ...)
-						if subevent == "UNIT_DIED" then
-							local guid = select(6, ...);
-							if select(6, ("-"):split(guid)) == "9179" then
-								DBM:CreatePizzaTimer(320, "Respawn (min)");
-								DBM:CreatePizzaTimer(510, "Respawn (max)");
-							end
+					f:SetScript("OnEvent", function()
+						local _, subevent, _, _, _, _, _, guid = getEventInfo();
+						if isSecret(subevent) or subevent ~= "UNIT_DIED" then return end
+						if isSecret(guid) or not guid then return end
+						if select(6, ("-"):split(guid)) == "9179" then
+							DBM:CreatePizzaTimer(320, "Respawn (min)");
+							DBM:CreatePizzaTimer(510, "Respawn (max)");
 						end
-					end
+					end);
 					f:RegisterEvent("COMBAT_LOG_EVENT_UNFILTERED");
 					f:SetPoint("BOTTOMLEFT", UIParent, "TOPLEFT", 0, 0);
 					f:SetSize(1, 1);
