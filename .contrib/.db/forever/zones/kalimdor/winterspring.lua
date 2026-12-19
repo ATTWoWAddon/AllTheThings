@@ -389,7 +389,10 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 							7429,	-- Frostmaul Preserver
 							7428,	-- Frostmaul Giant
 						},
-						coord = { 61.8, 68.6, MAP.WINTERSPRING },
+						coords = {
+							{ 60.1, 71.4, MAP.WINTERSPRING },
+							{ 61.8, 68.6, MAP.WINTERSPRING },
+						},
 					}),
 				},
 			}),
