@@ -145,7 +145,6 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 							providers = {
 								{ "i", 128340 },	-- Chieftain's Beads
 								{ "o", 242275 },	-- Nightmare Totem
-								{ "o", 242275 },	-- Nightmare Totem
 							},
 							coord = { 48.7, 88.4, VALSHARAH },
 							cr = 91318,	-- Chieftain Graw

@@ -386,7 +386,6 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 						{ "i", 128512 },	-- Challenger's Tribute
 						{ "o", 243841 },	-- Bloodtotem Standard
 						{ "o", 243840 },	-- Mightstone Banner
-						{ "o", 243841 },	-- Bloodtotem Standard
 						{ "o", 243842 },	-- Tideskorn Banner
 					},
 					coords = {
@@ -484,7 +483,6 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 				objective(1, {	-- 0/50 Storm Drake Scale
 					providers = {
 						{ "i", 122609 },	-- Storm Drake Scale
-						{ "o", 206306 },	-- Whelp Cage
 						{ "o", 206306 },	-- Whelp Cage
 						{ "o", 245667 },	-- Whelp Cage
 						{ "o", 251257 },	-- Tideskorn Harpoon Launcher

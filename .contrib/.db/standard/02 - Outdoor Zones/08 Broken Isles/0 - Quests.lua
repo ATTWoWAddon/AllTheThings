@@ -380,7 +380,6 @@ maproot(BROKEN_ISLES, {
 								providers = {
 									{ "i", 140198 },	-- Eye of Gul'dan
 									{ "o", 266483 },	-- Gift of the Nightborne
-									{ "o", 266483 },	-- Gift of the Nightborne
 								},
 								cr = 111022,	-- The Demon Within
 							}),
@@ -800,7 +799,6 @@ maproot(BROKEN_ISLES, {
 							objective(1, {	-- 0/1 Lost Mail
 								providers = {
 									{ "i", 134859 },	-- Lost Mail
-									{ "o", 247797 },	-- Lost Mail
 									{ "o", 247797 },	-- Lost Mail
 								},
 								coord = { 38.6, 48.6, LEGION_DALARAN },

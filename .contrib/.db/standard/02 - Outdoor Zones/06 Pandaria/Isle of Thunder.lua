@@ -838,8 +838,6 @@ maproot(PANDARIA, {
 							providers = {
 								{ "i", 94221 },	-- Shan'ze Ritual Stone
 								{ "o", 218593 },	-- Trove of the Thunder King
-								{ "o", 218593 },	-- Trove of the Thunder King
-								{ "o", 218593 },	-- Trove of the Thunder King
 							},
 							coords = {
 								{ 47.7, 25.7, ISLE_OF_THUNDER },

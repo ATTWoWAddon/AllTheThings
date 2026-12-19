@@ -359,7 +359,6 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 								providers = {
 									{ "i", 141303 },	-- Essence of Clarity
 									{ "o", 254168 },	-- Spoils of the Nightmare
-									{ "o", 254168 },	-- Spoils of the Nightmare
 								},
 							}),
 						},
@@ -392,7 +391,6 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 								providers = {
 									{ "i", 141304 },	-- Essence of Clarity
 									{ "o", 254168 },	-- Spoils of the Nightmare
-									{ "o", 254168 },	-- Spoils of the Nightmare
 								},
 							}),
 						},
@@ -418,7 +416,6 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							objective(1, {	-- 0/4 Essence of Clarity
 								providers = {
 									{ "i", 141305 },	-- Essence of Clarity
-									{ "o", 254168 },	-- Spoils of the Nightmare
 									{ "o", 254168 },	-- Spoils of the Nightmare
 								},
 							}),

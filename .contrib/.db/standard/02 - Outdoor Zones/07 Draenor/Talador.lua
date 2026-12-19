@@ -3362,9 +3362,6 @@ maproot(DRAENOR, TALADOR, {
 							providers = {
 								{ "i", 112994 },	-- Lumber
 								{ "o", 231962 },	-- Lumber
-								{ "o", 231962 },	-- Lumber
-								{ "o", 231962 },	-- Lumber
-								{ "o", 231962 },	-- Lumber
 							},
 							coords = {
 								{ 63.8, 30.9, TALADOR },
@@ -3386,9 +3383,6 @@ maproot(DRAENOR, TALADOR, {
 						objective(2, {	-- 0/20 Lumber
 							providers = {
 								{ "i", 112994 },	-- Lumber
-								{ "o", 231962 },	-- Lumber
-								{ "o", 231962 },	-- Lumber
-								{ "o", 231962 },	-- Lumber
 								{ "o", 231962 },	-- Lumber
 							},
 							coords = {

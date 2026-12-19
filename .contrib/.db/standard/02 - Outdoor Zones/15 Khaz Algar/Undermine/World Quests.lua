@@ -398,9 +398,6 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						providers = {
 							{ "i", 231893 },	-- Grease Residue
 							{ "o", 290129 },	-- War Supply Crate
-							{ "o", 290129 },	-- War Supply Crate
-							{ "o", 290129 },	-- War Supply Crate
-							{ "o", 290129 },	-- War Supply Crate
 						},
 						crs = {
 							228863,	-- Underrider Pillager

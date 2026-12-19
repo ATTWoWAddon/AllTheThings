@@ -838,12 +838,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							},
 						}),
 						q(13845, {	-- Sealed Vial of Poison
-							providers = {
-								{ "i", 46004 },	-- Sealed Vial of Poison
-								{ "i", 46004 },	-- Sealed Vial of Poison
-								{ "n", 29535 },	-- Alchemist Cinesra <Poison Vendor>
-							},
-							coord = { 63.6, 12.0, NORTHREND_THE_UNDERBELLY },
+							qs = 46004,	-- Sealed Vial of Poison (QS!)
 							repeatable = true,
 							qi = 46005,	-- Sealed Vial of Poison (PQI!)
 						}),

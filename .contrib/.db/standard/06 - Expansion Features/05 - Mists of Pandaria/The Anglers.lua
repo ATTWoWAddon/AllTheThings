@@ -264,7 +264,6 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 								{ "o", 212171 },	-- Jade Lungfish School
 								{ "o", 218629 },	-- Glowing Jade Lungfish
 								{ "o", 218630 },	-- Large Pool of Glowing Jade Lungfish
-								{ "o", 212171 },	-- Jade Lungfish School
 							},
 							coords = {
 								{ 22.9, 33.3, THE_JADE_FOREST },
@@ -286,7 +285,6 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 								{ "o", 212169 },	-- Giant Mantis Shrimp Swarm
 								{ "o", 212174 },	-- Reef Octopus Swarm
 								{ "o", 218539 },	-- Large Swarm of Migrated Reef Octopus
-								{ "o", 212169 },	-- Giant Mantis Shrimp Swarm
 							},
 							coords = {
 								{ 38.2, 77.0, THE_JADE_FOREST },
@@ -308,7 +306,6 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 								{ "o", 212177 },	-- Spinefish School
 								{ "o", 218650 },	-- Sha-Touched Spinefish
 								{ "o", 218651 },	-- Large Pool of Sha-Touched Spinefish
-								{ "o", 212177 },	-- Spinefish School
 							},
 							coords = {
 								{ 41.4, 84.8, KUN_LAI_SUMMIT },

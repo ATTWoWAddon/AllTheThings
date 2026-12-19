@@ -66,7 +66,6 @@ maproot(BROKEN_ISLES, ARGUS, KROKUUN, {
 					providers = {
 						{ "i", 151851 },	-- Immaculate Felcore
 						{ "o", 244601 },	-- Spire Stabilizer
-						{ "o", 244601 },	-- Spire Stabilizer
 					},
 					coord = { 55.5, 35.3, KROKUUN },
 					crs = {
