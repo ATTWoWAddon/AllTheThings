@@ -520,7 +520,8 @@ local function IndexLinkedCharacters(target)
 			if regional then
 				matches[key] = app.SelectRegionalCharacter(matches[key], character);
 			else
-				matches[key] = character;
+				-- "Moon Guard" and "MoonGuard" can produce different casing for the same realm.
+				matches[key:lower()] = character;
 			end
 		end
 	end
@@ -536,6 +537,7 @@ local function ResolveCharacterLink(key, matches)
 	local value = LinkedCharacters[key];
 	if not value or type(key) ~= "string" then return; end
 	local address = key;
+	local character;
 	if UsesNativeNames() then
 		if type(value) == "string" then
 			if CamelCaseName(value) ~= key then return; end
@@ -544,8 +546,16 @@ local function ResolveCharacterLink(key, matches)
 			-- A boolean entry could still be Name-Realm. Wait for evidence or an explicit relink.
 			return;
 		end
+		character = (matches or IndexLinkedCharacters(key))[key];
+	else
+		-- A short or spaced link can refer to a character already contacted via Battle.net.
+		local byName = matches or IndexLinkedCharacters();
+		character = byName[key:lower()];
+		if not character then
+			local full = NormalizeLinkedCharacterIdentifier(key);
+			character = full and byName[full:lower()];
+		end
 	end
-	local character = (matches or IndexLinkedCharacters(key))[key];
 	if character == false then return; end
 	return address, character or CharacterData[key];
 end

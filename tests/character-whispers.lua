@@ -966,6 +966,40 @@ test("255-byte messages send directly; larger messages queue", function()
 	h.api.send(logicalTarget,"queued",string.rep("q",256));local _,data=pending(h,nativeTarget);assert(#data.chunks==2);
 end);
 for _,mode in ipairs({"retail","classic"}) do
+	test(mode .. " resolves saved realm aliases before sending a sync check", function()
+		-- The same account can be online and explicitly linked by a short or unnormalized name.
+		for _,key in ipairs({"Petra", "Petra-Moon Guard", "Petra-MoonGuard", "Petra-Moonguard"}) do
+			local h = fixture(mode, false, "Moon Guard");
+			h.characters.alt = {guid="alt", name="Petra", realm="Moon Guard"};
+			h.accounts.alt = 42;
+			h.linked[key] = true;
+			h.api.loadWindow(true);
+			h.api.broadcast();
+			assert(#h.battleNet == 1 and h.battleNet[1].target == 42 and #h.outgoing == 0, key);
+			h.api.click(key);
+			assert(#h.battleNet == 2 and h.battleNet[2].target == 42 and #h.outgoing == 0, key);
+			h.accounts.alt = nil;
+			h.api.broadcast();
+			assert(#h.outgoing == 1 and h.outgoing[1].target == "Petra-MoonGuard", key);
+			h.accounts.alt = 42;
+			h.api.loadWindow(false);
+			h.api.broadcast();
+			assert(#h.battleNet == 2 and #h.outgoing == 2 and h.outgoing[2].target == "Petra-MoonGuard", key);
+			assert(h.linked[key] == true, "Resolving a link must not rewrite its saved key");
+		end
+	end);
+	test(mode .. " keeps a namesake on another realm separate from a local link", function()
+		local h = fixture(mode, false, "Moon Guard");
+		h.characters.remote = {guid="remote", name="Petra", realm="Outland"};
+		h.characters.near = {guid="near", name="Petra", realm="MoonGuard"};
+		h.accounts.remote = 17;
+		h.api.loadWindow(true);
+		h.api.link("Petra");
+		assert(h.outgoing[1].target == "Petra-MoonGuard");
+		h.api.broadcast();
+		assert(#h.battleNet == 1 and h.battleNet[1].target == 17);
+		assert(#h.outgoing == 2 and h.outgoing[2].target == h.api.normalize("Petra", "MoonGuard"));
+	end);
 	test(mode .. " target and sender realm syntax is unchanged", function()
 		local h=fixture(mode);local target="Alice-Remote Realm";h.linked[target]=true;
 		h.api.send(target,"direct","small");assert(h.outgoing[1].target==target);
