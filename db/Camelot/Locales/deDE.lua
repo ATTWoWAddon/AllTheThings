@@ -1691,6 +1691,7 @@ localize(ObjectNames, {
 	[19603] = "Dokumente der Venture Co.",
 	[19861] = "Henrik Lonebrows Tagebuch",
 	[19869] = "Raketenwagentrümmer",
+	[19872] = "Raketenwagentrümmer",
 	[19877] = "Velindes Spind",
 	[19901] = "Kreis der Gefangenschaft",
 	[19904] = "Mok’Morokks Schnupftabak",

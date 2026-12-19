@@ -1767,6 +1767,7 @@ localize(ObjectNames, {
 	[19603] = "Documentos de Ventura y Cía.",
 	[19861] = "Diario de Henrig Soliceja",
 	[19869] = "Restos del coche cohete",
+	[19872] = "Restos del coche cohete",
 	[19877] = "Armario de Velinde",
 	[19901] = "Círculo de Encarcelamiento",
 	[19904] = "Barril de tabaco Mok'Morokk",

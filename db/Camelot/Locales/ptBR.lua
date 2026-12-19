@@ -1690,6 +1690,7 @@ localize(ObjectNames, {
 	[19603] = "Documentos da Empreendimentos S.A.",
 	[19861] = "Diário de Henrig Monocelha",
 	[19869] = "Destroços de Carro-foguete",
+	[19872] = "Destroços de Carro-foguete",
 	[19877] = "Armário de Velinde",
 	[19901] = "Círculo de Encarceramento",
 	[19904] = "Rapé de Mok'Morokk",

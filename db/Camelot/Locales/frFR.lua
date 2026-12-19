@@ -1702,6 +1702,7 @@ localize(ObjectNames, {
 	[19603] = "Documents de la KapitalRisk.",
 	[19861] = "Journal d'Henrig Lonebrow",
 	[19869] = "Décombres de chariot explosif",
+	[19872] = "Décombres de chariot explosif",
 	[19877] = "Placard de Velinde",
 	[19901] = "Cercle d'emprisonnement",
 	[19904] = "Tabac de Mok'Morokk",

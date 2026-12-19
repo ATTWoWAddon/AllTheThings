@@ -439,6 +439,7 @@ localize(ObjectNames, {
 	[19015] = "Lágrima de Elune cubierta de hollín",
 	[19599] = "Tesoro de El Cubil del Espolón",
 	[19869] = "Escombros de coche cohete",
+	[19872] = "Escombros de coche cohete",
 	[19904] = "Barril de tabaco de Mok'Morokk",
 	[20985] = "Porquería blanda",
 	[21015] = "Huellas de pezuñas",

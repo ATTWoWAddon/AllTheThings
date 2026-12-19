@@ -564,8 +564,12 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 						providers = {
 							{ "i", 5798 },	-- Rocket Car Parts
 							{ "o", 19869 },	-- Rocket Car Rubble
+							{ "o", 19872 },	-- Rocket Car Rubble
 						},
-						coord = { 83.1, 64.7, MAP.THOUSAND_NEEDLES },
+						coords = {
+							{ 83.1, 64.7, MAP.THOUSAND_NEEDLES },
+							{ 83.6, 56.2, MAP.THOUSAND_NEEDLES },
+						},
 					}),
 				},
 			}),
