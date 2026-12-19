@@ -464,7 +464,7 @@ TEMP_MOP_LEGENDARY_CLOAK_PHASE = createPhase({
 		tw = "歐朵斯 - 傳奇披風",
 	},
 	description = {
-		en = "Completing the Mists of Pandaria legendary cloak questline unlocks access to Ordos, as did earning the legendary cloak appearances in Mists of Pandaria Remix for Retail accounts. Some of Ordos's drops can also be obtained from the Black Market Auction House in Retail.",
+		en = "In Retail, accounts that previously completed the original Mists of Pandaria legendary cloak questline or earned the legendary cloak appearances in Mists of Pandaria Remix can access Ordos. Some of his drops are also available from the Black Market Auction House. To buy legendary quest rewards from the Blacktalon Quartermaster, the character must have completed the corresponding quests in the original questline.",
 		-- de = "",
 		es = "Solo disponible para los jugadores que completaron la cadena de misiones de la Capa legendaria durante Mists of Pandaria, obtuvieron la apariencia de Capa legendaria durante MoP: Remix o mediante la BMAH.",
 		mx = "Solo disponible para los jugadores que completaron la cadena de misiones de la Capa legendaria durante Mists of Pandaria, obtuvieron la apariencia de Capa legendaria durante MoP: Remix o mediante la BMAH.",
@@ -2000,7 +2000,7 @@ TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO = createClassicPhase({
 		-- TODO: tw = "",
 	},
 	description = {
-		en = "This was not available until the Sanctum on the Isle of Quel'Danas was completed.",
+		en = "This became available after the Shattered Sun Offensive retook the Sanctum on the Isle of Quel'Danas.",
 		-- TODO: de = "",
 		es = "Esto no estuvo disponible hasta que se completó el Santuario en la Isla de Quel'Danas.",
 		mx = "Esto no estuvo disponible hasta que se completó el Santuario en la Isla de Quel'Danas.",
