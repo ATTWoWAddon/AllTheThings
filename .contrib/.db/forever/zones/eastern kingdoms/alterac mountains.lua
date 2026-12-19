@@ -601,6 +601,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					}),
 				},
 			}),
+			q(8411, {	-- Mastering the Elements
+				qg = 6176,	-- Bath'rah the Windwatcher
+				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_SHAMANS,
+				cost = {
+					{ "i", 7067, 1 },	-- Elemental Earth
+					{ "i", 7068, 1 },	-- Elemental Fire
+					{ "i", 7069, 1 },	-- Elemental Air
+					{ "i", 7070, 1 },	-- Elemental Water
+				},
+				classes = { SHAMAN },
+				lvl = 50,
+			}),
 			q(98471, {	-- Message from the Supreme Magister
 				-- TODO: Wowhead doesn't list the quest giver yet. Meet Elaadrin Evengale at the cliffs overlooking The Uplands.
 				qs = 281330,	-- Message from the Supreme Magister (QS!)
@@ -688,11 +701,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			q(8412, {	-- Spirit Totem
-				sourceQuest = 8410,	-- Elemental Mastery
+				sourceQuests = {
+					8410,	-- Elemental Mastery
+					8411,	-- Mastering the Elements
+				},
 				qg = 6176,	-- Bath'rah the Windwatcher
 				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
 				maps = { MAP.WESTERN_PLAGUELANDS },
-				races = HORDE_SHAMANS,
 				classes = { SHAMAN },
 				lvl = 50,
 				groups = {

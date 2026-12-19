@@ -99,7 +99,6 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				sourceQuest = 8412,	-- Spirit Totem
 				qg = 6176,	-- Bath'rah the Windwatcher
 				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
-				races = HORDE_SHAMANS,
 				classes = { SHAMAN },
 				lvl = 50,
 				groups = {
