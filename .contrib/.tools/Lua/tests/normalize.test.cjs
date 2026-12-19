@@ -69,15 +69,20 @@ function translated(rows) {
     return Object.fromEntries(rows.filter(row => row.value !== null).map(row => [row.key, row.value]));
 }
 
-test('orders flat multilingual fields, preserves existing comments and CRLF, and leaves English-only tables compact', () => {
+test('writes Lua as UTF-8 without a BOM and adds the final LF only once', () => {
+    const source = '\uFEFF-- 說明\r\nlocal name = "Icecrown  "\rreturn name';
+    assert.equal(normalize(source), '-- 說明\nlocal name = "Icecrown  "\nreturn name\n');
+});
+
+test('orders multilingual fields with LF, preserving comments and compact English-only tables', () => {
     const source = [
         'local item = {', '    text = {', '        tw = "TW",', '        -- TODO: fr = "",',
         '        en = "English", -- keep this comment', '    },', '    lore = {', '        en = "Lore",', '    },', '}', '',
     ].join('\r\n');
     const output = normalize(source);
-    assert.doesNotMatch(output, /(?<!\r)\n/);
+    assert.doesNotMatch(output, /\r/);
     assert.ok(output.includes('en = "English", -- keep this comment'));
-    assert.ok(output.includes('    lore = {\r\n        en = "Lore",\r\n    },'));
+    assert.ok(output.includes('    lore = {\n        en = "Lore",\n    },'));
     const rows = visibleSlots(output.slice(0, output.indexOf('    lore =')));
     assert.deepEqual(rows.map(row => row.key), locales);
     assert.deepEqual(translated(rows), { en: 'English', tw: 'TW' });

@@ -214,11 +214,14 @@ if (!file) {
 } else {
 	try {
 		const source = fs.readFileSync(file, "utf8");
-		const output = normalize(source,
+		// Normalize before parsing so inserted locale entries use LF on every host.
+		const lua = source.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+		const output = normalize(lua,
 			(line, message) => console.warn(`${file}:${line}: ${message}`),
 			(line, message) => console.log(`${file}:${line}: ${message}`));
-		if (output !== source) fs.writeFileSync(file, output, "utf8");
-		console.log(output === source ? "No changes." : "Normalized localization tables.");
+		const result = output && !output.endsWith("\n") ? output + "\n" : output;
+		if (result !== source) fs.writeFileSync(file, result, "utf8");
+		console.log(result === source ? "No changes." : "Normalized localization tables.");
 	} catch (error) {
 		console.error(`${file}: ${error.message}`);
 		process.exitCode = 1;
