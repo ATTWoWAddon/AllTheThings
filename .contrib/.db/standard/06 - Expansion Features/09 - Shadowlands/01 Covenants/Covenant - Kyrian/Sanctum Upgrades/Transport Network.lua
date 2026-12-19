@@ -38,10 +38,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									sourceQuests = { 63052 },	-- Step of Faith
 									provider = { "n", 175907 },	-- Khamsius
 									coord = { 48.9, 62.7, ARCHONS_RISE },
+									groups = {
+										objective(1, {	-- 0/1 Travel using the Eternal Gateway
+											provider = { "n", 171036 },	-- Eternal Gateway
+										}),
+										objective(2, {	-- 0/1 Take an Eternal Gateway to Elysian Hold
+											providers = {
+												{ "n", 171037 },	-- Eternal Gateway
+												{ "n", 171097 },	-- Eternal Gateway
+												{ "n", 171102 },	-- Eternal Gateway
+												{ "n", 171104 },	-- Eternal Gateway
+												{ "n", 171091 },	-- Eternal Gateway
+												{ "n", 171101 },	-- Eternal Gateway
+												{ "n", 171103 },	-- Eternal Gateway
+												{ "n", 171105 },	-- Eternal Gateway
+											},
+										}),
+									},
 								}),
 								q(63052, {	-- Step of Faith
 									provider = { "n", 167745 },	-- Haephus
 									coord = { 42.6, 53.1, ARCHONS_RISE },
+									groups = {
+										objective(1, {	-- 0/1 Transport Network activated
+											provider = { "o", 364942 },	-- Elysian Scroll
+											coord = { 47.6, 60.8, ARCHONS_RISE },
+										}),
+									},
 								}),
 							}),
 						}),

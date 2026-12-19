@@ -37,6 +37,10 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					description = "Require Dealic Understanding.",
 					provider = { "n", 181059 },	-- Pocopoc
 					groups = {
+						objective(2, {	-- 0/1 Enter the Synthesis Forge chamber
+							provider = { "n", 184172 },	-- Synthesis Forge
+							coord = { 60.6, 59.4, ZERETH_MORTIS },
+						}),
 						recipe(364571),	-- Archetype of Animation
 						recipe(364580),	-- Archetype of Cunning
 						recipe(363894),	-- Archetype of Discovery
@@ -64,7 +68,11 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 181273 },	-- Tahli
 					coord = { 63.9, 40.8, ZERETH_MORTIS },
 					groups = {
-						i(188798),	-- Stolen Artifact (QI!)
+						objective(2, {	-- 0/1 Stolen Artifact
+							provider = { "i", 188798 },	-- Stolen Artifact
+							coord = { 62.4, 36.2, ZERETH_MORTIS },
+							cr = 184002,	-- Ilgaz the Plunderer
+						}),
 					},
 				}),
 				q(64761, {	-- Core Competency
@@ -93,7 +101,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 180610 },	-- Kodah
 					coord = { 61.2, 37.6, ZERETH_MORTIS },
 					groups = {
-						i(189492),	-- Attunement Codex (QI!)
+						objective(2, {	-- 0/4 Attunement Codex
+							provider = { "i", 189492 },	-- Attunement Codex
+							crs = {
+								181044,	-- Mawsworn Defiler
+								181061,	-- Mawsworn Plunderer
+								181186,	-- Mawsworn Oppressor
+							},
+						}),
 					},
 				}),
 				q(64766, {	-- Access Request
@@ -101,7 +116,11 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 180610 },	-- Kodah
 					coord = { 61.2, 37.6, ZERETH_MORTIS },
 					groups = {
-						i(187628),	-- Restoration Matrix (QI!)
+						objective(1, {	-- 0/1 Restoration Matrix
+							provider = { "i", 187628 },	-- Restoration Matrix
+							coord = { 67.2, 39.6, ZERETH_MORTIS },
+							cr = 181045,	-- Dominated Architect
+						}),
 					},
 				}),
 				q(64767, {	-- The Final Song
@@ -122,7 +141,9 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 181273 },	-- Tahli
 					coord = { 61.5, 51.6, ZERETH_MORTIS },
 					groups = {
-						i(189499),	-- Protoform Catalyst (QI!)
+						objective(1, {	-- 0/1 Protoform Catalyst
+							provider = { "i", 189499 },	-- Protoform Catalyst
+						}),
 					},
 				}),
 				q(65427, {	-- A New Architect
@@ -130,7 +151,12 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 181135 },	-- Servitor Interface
 					coord = { 70.2, 28.6, ZERETH_MORTIS },
 					groups = {
-						i(189501),	-- Protoform Tool (QI!)
+						objective(1, {	-- 0/1 Cervid Lattice
+							provider = { "i", 189500 },	-- Cervid Lattice
+						}),
+						objective(2, {	-- 0/3 Protoform Tool
+							provider = { "i", 189501 },	-- Protoform Tool
+						}),
 						i(189500),	-- Cervid Lattice
 						i(189457),	-- Schematic: Deathrunner (RECIPE!)
 					},

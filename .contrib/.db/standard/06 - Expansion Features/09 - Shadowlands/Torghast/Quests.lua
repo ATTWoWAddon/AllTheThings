@@ -10,6 +10,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 					sourceQuests = { 61099 },	-- The Search For Baine
 					qs = 178585,	-- The Forgotten Key (QS!)
 					crs = { 175123 },	-- Warden Arkoban
+					groups = {
+						objective(1, {	-- 0/1 Speak with Ve'nari
+							provider = { "n", 162804 },	-- Ve'nari <Purveyor of Cyphers>
+							coord = { 46.8, 41.6, THE_MAW },
+						}),
+					},
 				}),
 				q(62967, {	-- Prison of the Forgotten
 					description = "Only available if you delete the quest item",
@@ -30,7 +36,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 					provider = { "n", 164937 },	-- Runecarver
 					coord = { 50.6, 57.2, 1912 },
 					groups = {
-						i(178561),	-- Runecarver's Memory (QI!)
+						objective(1, {	-- 0/1 Runecarver's Memory
+							provider = { "i", 178561 },	-- Runecarver's Memory
+							coord = { 38.6, 28.8, THE_MAW },
+							cr = 172207,	-- Odalrik
+						}),
+						objective(2, {	-- 0/1 Odalrik slain
+							provider = { "n", 172207 },	-- Odalrik
+							coord = { 38.6, 28.8, THE_MAW },
+						}),
 					},
 				}),
 				q(60270, {	-- A Damned Pact
@@ -43,8 +57,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 					provider = { "n", 162804 },	-- Ve'nari
 					coord = { 46.9, 41.7, THE_MAW },
 					groups = {
-						i(181324),	-- Anima Supricifer (QI!)
-						i(178562),	-- Molten Anima (QI!)
+						objective(1, {	-- 0/1 Anima Supricifer
+							provider = { "i", 181324 },	-- Anima Supricifer
+						}),
+						objective(2, {	-- 0/5 Molten Anima
+							provider = { "i", 178562 },	-- Molten Anima
+						}),
 					},
 				}),
 				q(60272, {	-- The Weak Link
@@ -68,9 +86,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				maps = {
 					1968,	-- TG107_Floor
 				},
-				groups = {
-					i(186732),	-- The Box of Many Things (QI!)
-				},
+				qi = 186732,	-- The Box of Many Things (PQI!)
 			}),
 			q(62719, {	-- The Final Pieces
 				sourceQuests = { 60272 },	-- The Weak Link
@@ -86,6 +102,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },
 				requireSkill = JEWELCRAFTING,
+				groups = {
+					objective(1, {	-- 0/1 Bring the Memory back to Appraiser Au'vesk
+						provider = { "n", 156670 },	-- Appraiser Au'vesk <Jewelcrafting Trainer>
+						coord = { 35.2, 42.0, ORIBOS },
+					}),
+				},
 			}),
 			q(62798, {	-- The Vessels of Leather and Bone
 				description = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Leatherworking",
@@ -93,6 +115,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },
 				requireSkill = LEATHERWORKING,
+				groups = {
+					objective(1, {	-- 0/1 Bring the Memory back to Tanner Au'qil
+						provider = { "n", 156669 },	-- Tanner Au'qil <Leatherworking Trainer>
+						coord = { 42.4, 27.0, ORIBOS },
+					}),
+				},
 			}),
 			q(62797, {	-- The Vessels of Metal
 				description = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Blacksmithing",
@@ -100,6 +128,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },
 				requireSkill = BLACKSMITHING,
+				groups = {
+					objective(1, {	-- 0/1 Bring the Memory back to Smith Au'berk
+						provider = { "n", 156666 },	-- Smith Au'berk <Blacksmithing Trainer>
+						coord = { 40.2, 32.0, ORIBOS },
+					}),
+				},
 			}),
 			q(62799, {	-- The Vessels of the Thread
 				description = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Tailoring",
@@ -107,15 +141,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },
 				requireSkill = TAILORING,
+				groups = {
+					objective(1, {	-- 0/1 Bring the Memory back to Stitcher Au'phes
+						provider = { "n", 156681 },	-- Stitcher Au'phes <Tailoring Trainer>
+						coord = { 45.2, 31.4, ORIBOS },
+					}),
+				},
 			}),
 			q(64216, {	-- Tower Knowledge
 				sourceQuests = { 64210 },	-- The Box of Many Things
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.3, 60.4, 1912 },	-- The Runecarver's Oubliette
 				timeline = { ADDED_9_1_0 },
+				qi = 186732,	-- The Box of Many Things (PQI!)
 				groups = {
 					ach(15076),	-- The Box of Many Things
-					i(186732),	-- The Box of Many Things (QI!)
 				},
 			}),
 
@@ -348,15 +388,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			}),
 			q(61259, {	-- Ayeleth's Hunger
 				provider = { "n", 171920 },	-- Ayeleth
+				groups = {
+					objective(1, {	-- 0/1 Help Ayeleth regain Anima
+						provider = { "n", 171919 },	-- Ayeleth's Torturer
+					}),
+				},
 			}),
 			q(61427, {	-- Blisswing's Rescue
 				provider = { "n", 172244 },	-- Blisswing
+				groups = {
+					objective(1, {	-- 0/1 Help Blisswing rescue Enothia
+						provider = { "n", 172245 },	-- Enothia
+					}),
+				},
 			}),
 			q(61430, {	-- Chalkyth's Saber
 				provider = { "n", 172240 },	-- Chalkyth
+				groups = {
+					objective(1, {	-- 0/1 Chalkyth's Saber
+						provider = { "n", 172257 },	-- Chalkyth's Saber
+					}),
+				},
 			}),
 			q(61228, {	-- Dug's Missing Shovel
 				provider = { "n", 171867 },	-- Dug Gravewell
+				groups = {
+					objective(1, {	-- 0/1 Help Dug find his shovel
+						provider = { "n", 171863 },	-- Dug's Shovel
+					}),
+				},
 			}),
 			q(61428, {	-- Duskleaf's Revenge
 				provider = { "n", 172259 },	-- Duskleaf
@@ -364,44 +424,95 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			q(64186, {	-- ELGU - 007's Missing Power Core [Double check]
 				provider = { "n", 179665 },	-- ELGU - 007
 				timeline = { ADDED_9_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Help ELGU - 007 find their missing power core
+						provider = { "n", 179695 },	-- Power Core
+					}),
+				},
 			}),
 			q(59340, {	-- Gallath's Bell
 				provider = { "n", 152418 },	-- Gallath
+				groups = {
+					objective(1, {	-- 0/1 Help Gallath recover her Aspirant's Bell.
+						provider = { "n", 164777 },	-- Gallath's Bell
+					}),
+				},
 			}),
 			q(61348, {	-- Hala's Sword
 				provider = { "n", 172039 },	-- Hala
+				groups = {
+					objective(1, {	-- 0/1 Help Hala find her Sword
+						provider = { "n", 172034 },	-- Hala's Sword
+					}),
+				},
 			}),
 			q(59777, {	-- Help Calix find Amethia
 				provider = { "n", 166147 },	-- Calix
+				groups = {
+					objective(1, {	-- 0/1 Amethia freed.
+						provider = { "n", 166157 },	-- Amethia
+					}),
+				},
 			}),
 			q(59775, {	-- Help Indigo find Penthia
 				provider = { "n", 166123 },	-- Indigo
+				groups = {
+					objective(1, {	-- 0/1 Penthia Freed
+						provider = { "n", 166241 },	-- Penthia
+					}),
+				},
 			}),
 			q(59779, {	-- Help Moriaz find Buttons
 				provider = { "n", 166151 },	-- Moriaz the Red
+				groups = {
+					objective(1, {	-- 0/1 Buttons freed
+						provider = { "n", 166246 },	-- Buttons
+					}),
+				},
 			}),
 			q(59778, {	-- Help Sawn find Varrik
 				provider = { "n", 166148 },	-- Sawn
 				groups = {
+					objective(1, {	-- 0/1 Varrik freed.
+						provider = { "n", 166244 },	-- Varrik
+					}),
 					i(171211),	-- Venthyr's Coin Purse
 				},
 			}),
 			q(59346, {	-- Indri's Flute
 				provider = { "n", 157426 },	-- Indri the Treesinger
 				groups = {
+					objective(1, {	-- 0/1 Help Indri recover her Flute.
+						provider = { "n", 164823 },	-- Indri's Flute
+					}),
 					i(171210),	-- Satchel of Nature's Bounty
 				},
 			}),
 			q(61248, {	-- Kaletar's Freedom
 				provider = { "n", 171898 },	-- Kaletar
+				groups = {
+					objective(1, {	-- 0/1 Help free Kaletar
+						provider = { "n", 171898 },	-- Kaletar <Mender>
+					}),
+				},
 			}),
 			q(61429, {	-- Karynmwylyann's Roots
 				provider = { "n", 172260 },	-- Karynmwylyann
 				-- Fracture Chambers 4 / 2
+				groups = {
+					objective(1, {	-- 0/1 Karynmwylyann's Roots
+						provider = { "n", 172256 },	-- Karynmwylyann's Memory Crystal
+					}),
+				},
 			}),
 			q(64187, {	-- Kiaranyka's Search
 				-- provider = { "n", },	-- Kiaranyka (multiple npcid)
 				timeline = { ADDED_9_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Help Kiaranyka recover the lost Amulet
+						provider = { "n", 179704 },	-- Aspirant's Amulet
+					}),
+				},
 			}),
 			q(64189, {	-- Kinessa's Support
 				provider = { "n", 179677 },	-- Kinessa the Absorbent
@@ -409,6 +520,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			}),
 			q(61322, {	-- Kythekios' Memory Stone
 				provider = { "n", 171996 },	-- Kythekios
+				groups = {
+					objective(1, {	-- 0/1 Help Kythekios recover his memories
+						provider = { "n", 171993 },	-- Kythekios' Memory Stone
+					}),
+				},
 			}),
 			q(64191, {	-- Lassik's Gear
 				provider = { "n", 179681 },	-- Lassik Spinebender
@@ -416,13 +532,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			}),
 			q(61431, {	-- Lloth'wellyn's Breakthrough
 				provider = { "n", 172263 },	-- Lloth'wellyn
+				groups = {
+					objective(1, {	-- 0/1 Lloth'wellyn's Breakthrough
+						provider = { "n", 172258 },	-- Lloth'wellyn's Scroll
+					}),
+				},
 			}),
 			q(60573, {	-- Meatball's Revenge
 				provider = { "n", 168979 },	-- Meatball
+				groups = {
+					objective(1, {	-- 0/1 Help Meatball get his revenge
+						provider = { "n", 169173 },	-- Meatball's Tormentor
+					}),
+				},
 			}),
 			q(64184, {	-- Missing Friend [Double check]
 				provider = { "n", 179762 },	-- Friend? [Might be Spore of Marasmius]
 				timeline = { ADDED_9_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Help Spore of Marasmius Locate their Friend
+						provider = { "n", 179762 },	-- Friend?
+					}),
+				},
 			}),
 			q(61347, {	-- Molako's Freedom
 				provider = { "n", 172031 },	-- Molako
@@ -430,34 +561,64 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			q(64190, {	-- Steadyhands' Platter
 				provider = { "n", 179679 },	-- Steadyhands
 				timeline = { ADDED_9_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Help Steadyhands find his Platter
+						provider = { "n", 179708 },	-- Platter
+					}),
+				},
 			}),
 			q(61340, {	-- Telethakas' Revenge
 				provider = { "n", 172024 },	-- Telethakas
 			}),
 			q(61243, {	-- Thela's Memory Stone
 				provider = { "n", 171895 },	-- Thela Soulsipper
+				groups = {
+					objective(1, {	-- 0/1 Help Thela find her Memory Stone
+						provider = { "n", 171891 },	-- Thela's Memory Stone
+					}),
+				},
 			}),
 			q(61262, {	-- Nerith's Vengeance
 				provider = { "n", 171928 },	-- Nerith Darkwing
 			}),
 			q(59345, {	-- Phantoriax's Warsword
 				provider = { "n", 157432 },	-- Indigo
+				groups = {
+					objective(1, {	-- 0/1 Help Phantoriax recover his Warsword.
+						provider = { "n", 164822 },	-- Phantoriax's Warsword
+					}),
+				},
 			}),
 			q(62236, {	-- Rattlebag's Lost Armor
 				provider = { "n", 173404 },	-- Lost Armor
 			}),
 			q(59344, {	-- Renavyth's Medallion
 				provider = { "n", 157406 },	-- Renavyth
+				groups = {
+					objective(1, {	-- 0/1 Help Renavyth recover his Medallion
+						provider = { "n", 164808 },	-- Renavyth's Medallion
+					}),
+				},
 			}),
 			q(64188, {	-- Ryuja's Supplies
 				provider = { "n", 179673 },	-- Ryuja Shockfist
 				timeline = { ADDED_9_1_0 },
+				groups = {
+					objective(1, {	-- 0/1 Help Ryuja find her Pack
+						provider = { "n", 179707 },	-- Ryuja's Backpack
+					}),
+				},
 			}),
 			q(61395, {	-- Spare Parts
 				provider = { "n", 172157 },	-- Ispiron
 			}),
 			q(61234, {	-- Stonehuck's Sinstone
 				provider = { "n", 171879 },	-- Stonehuck
+				groups = {
+					objective(1, {	-- 0/1 Help Stonehuck Find His Sinstone
+						provider = { "n", 171876 },	-- Stonehuck's Sinstone
+					}),
+				},
 			}),
 			q(62226, {	-- Talethi's Desire
 				provider = { "n", 173748 },	-- Talethi
@@ -473,10 +634,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			}),
 			q(63987, {	-- Ve'lor's Lost Parcel
 				provider = { "n", 178932 },	-- Ve'lor the Messenger
+				groups = {
+					objective(1, {	-- 0/1 Parcel found.
+						provider = { "n", 178931 },	-- Ve'lor's Parcel
+					}),
+				},
 			}),
 			q(62231, {	-- Velkein's Blade
 				provider = { "n", 173753 },	-- Velkein
 				-- Coldheart 8 / 5
+				groups = {
+					objective(1, {	-- 0/1 Help Velkein Find His Sword
+						provider = { "n", 173408 },	-- Velkein's Sword
+					}),
+				},
 			}),
 		})),
 

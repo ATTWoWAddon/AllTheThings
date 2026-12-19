@@ -55,6 +55,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 						provider = { "n", 179930 },	-- Tinybell
 						coord = { 60.7, 21.8, KORTHIA },
 						groups = {
+							objective(1, {	-- 0/1 Containment Orb
+								provider = { "i", 184513 },	-- Containment Orb
+							}),
 							i(186643),	-- Reins of the Wanderer (MOUNT!)
 						},
 					}),

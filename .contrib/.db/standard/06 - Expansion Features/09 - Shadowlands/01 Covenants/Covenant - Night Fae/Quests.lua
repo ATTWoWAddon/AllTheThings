@@ -116,6 +116,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 62536 },	-- The Lost of Teldrassil
 				provider = { "n", 160262 },	-- Ysera
 				coord = { 44.6, 39.0, THE_TRUNK },
+				groups = {
+					objective(1, {	-- 0/3 Lost Souls saved
+						providers = {
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174469 },	-- Anaris Windwood
+						},
+						coords = {
+							{ 26.8, 14.4, THE_MAW },
+							{ 25.4, 16.0, THE_MAW },
+							{ 28.8, 16.2, THE_MAW },
+						},
+					}),
+					objective(2, {	-- 0/1 Ferryn saved
+						provider = { "n", 174465 },	-- Ferryn
+						coord = { 26.8, 14.4, THE_MAW },
+					}),
+					objective(3, {	-- 0/1 Anaris Windwood saved
+						provider = { "n", 174469 },	-- Anaris Windwood
+						coord = { 28.8, 16.2, THE_MAW },
+					}),
+					objective(4, {	-- 0/1 Ilthalaine saved
+						provider = { "n", 174466 },	-- Ilthalaine
+						coord = { 25.4, 16.0, THE_MAW },
+					}),
+				},
 			}),
 			q(62561, {	-- My Heart is Full
 				sourceQuests = { 60108 },	-- Drust and Ashes
@@ -149,11 +175,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 62544 },	-- From a Dark Place
 				provider = { "n", 160262 },	-- Ysera
 				coord = { 44.6, 39.0, THE_TRUNK },
+				groups = {
+					objective(1, {	-- 0/8 Lost Soul saved
+						provider = { "n", 174474 },	-- Lost Soul
+						coord = { 30.6, 15.4, THE_MAW },
+					}),
+				},
 			}),
 			q(62549, {	-- No Wisp Left Behind (2)
 				sourceQuests = { 62546 },	-- No Wisp Left Behind (1)
 				provider = { "n", 160262 },	-- Ysera
 				coord = { 44.6, 39.0, THE_TRUNK },
+				groups = {
+					objective(1, {	-- 0/8 Lost Soul saved
+						provider = { "n", 174476 },	-- Lost Soul
+						coord = { 27.6, 17.6, THE_MAW },
+					}),
+				},
 			}),
 			q(61984, {	-- Replenish the Reservoir
 				sourceQuests = { 62899 },	-- The Endless Forest  [after switching Covenant]
@@ -169,6 +207,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 33.9, 43.5, THE_TRUNK },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/5 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(62858, {	-- Return Lost Souls (10 soul version)
 				description = "Requires Renown 15.",
@@ -177,6 +229,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 33.9, 43.5, THE_TRUNK },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/10 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(62859, {	-- Return Lost Souls (15 soul version)
 				description = "Requires Renown 24.",
@@ -185,6 +251,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 33.9, 43.5, THE_TRUNK },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/15 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(62860, {	-- Return Lost Souls (20 soul version)
 				description = "Requires Renown 32. Depending on the level of your Queen's Conservatory this will reward higher quality spirits. Rank 5 will grant you an Epic Spirit.",
@@ -199,6 +279,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 					178883,	-- Divine Prideful Spirit (Rare)
 				}},
 				groups = {
+					objective(1, {	-- 0/20 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
 					i(177698, {	-- Untamed Spirit Ardenweald (Uncommon)
 						timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
 					}),
@@ -223,6 +315,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 33.9, 43.5, THE_TRUNK },
 				timeline = { ADDED_9_1_5 },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/20 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(72113, {	-- Shapes Beyond the Veil
 				-- sourceQuests = {  },	-- Unknown
@@ -239,6 +345,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 44.6, 39.0, THE_TRUNK },
 				-- TODO: figure out sourceQuests. This quest just randomly showed up for me after daily reset on a Saturday.
 				-- i *think* this requires doing "their new home" and then waiting for a daily (or weekly?) reset. it was the last campaign quest i did, and the next day (which was a weekly reset day) this quest was there
+				groups = {
+					objective(1, {	-- 0/3 Lost Souls saved
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174457 },	-- Denalan
+						},
+						coords = {
+							{ 31.4, 14.2, THE_MAW },
+							{ 27.4, 13.0, THE_MAW },
+							{ 28.6, 18.0, THE_MAW },
+						},
+					}),
+					objective(2, {	-- 0/1 Astarii Starseeker saved
+						provider = { "n", 174440 },	-- Astarii Starseeker
+						coord = { 31.4, 14.2, THE_MAW },
+					}),
+					objective(3, {	-- 0/1 Jandria saved
+						provider = { "n", 174456 },	-- Jandria
+						coord = { 27.4, 13.0, THE_MAW },
+					}),
+					objective(4, {	-- 0/1 Denalan saved
+						provider = { "n", 174457 },	-- Denalan
+						coord = { 28.6, 18.0, THE_MAW },
+					}),
+				},
 			}),
 
 			-- currently in order of the chapters / quest sequence, will alphabetize after verifying all
@@ -248,17 +380,49 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 61475 },	-- The Heart of the Forest
 				provider = { "n", 172431 },	-- Lady Moonberry
 				coord = { 49.2, 52.2, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 Lady Moonberry followed
+						provider = { "n", 172449 },	-- Lady Moonberry <Court of Night>
+						coord = { 49.2, 52.2, ARDENWEALD },
+					}),
+					objective(2, {	-- 0/1 Knelt before Lady Moonberry
+						provider = { "n", 172431 },	-- Lady Moonberry <Court of Night>
+						coord = { 49.2, 52.2, ARDENWEALD },
+					}),
+				},
 			}),
 			q(58104, {	-- Show, Don't Tell
 				sourceQuests = { 61479 },	-- The Boon of Shapes
 				provider = { "n", 161509 },	-- Lady Moonberry
 				coord = { 49.5, 40.1, THE_TRUNK },
+				groups = {
+					objective(1, {	-- 0/1 Commune with Moonberry
+						provider = { "n", 161509 },	-- Lady Moonberry <Court of Night>
+						coord = { 50.0, 40.2, THE_TRUNK },
+					}),
+				},
 			}),
 			q(58157, {	-- Break a Leg
 				sourceQuests = { 58104 },	-- Show, Don't Tell
 				provider = { "n", 160484 },	-- Featherlight
 				coord = { 40.7, 42.7, ARDENWEALD },
 				groups = {
+					objective(2, {	-- 0/1 Act 1, "Lord Xavius" defeated
+						provider = { "n", 160466 },	-- Niya, As Xavius <Some Kind of Evil Sylvar>
+						coord = { 41.4, 44.8, ARDENWEALD },
+					}),
+					objective(3, {	-- 0/1 Act 2, "Gul'dan" defeated
+						provider = { "n", 160504 },	-- Senthii, As Gul'dan <From an Alternate Timeline>
+						coord = { 41.4, 44.8, ARDENWEALD },
+					}),
+					objective(4, {	-- 0/1 Act 3, "Kil'jaeden" defeated
+						provider = { "n", 160506 },	-- Glimmerdust, As Kil'jaeden <of The Burning Legion>
+						coord = { 41.4, 44.8, ARDENWEALD },
+					}),
+					objective(5, {	-- 0/1 Act 4, "Argus" defeated
+						provider = { "n", 160507 },	-- Mi'kai, As Argus, the Unmaker <A Corrupted World Soul>
+						coord = { 41.4, 44.6, ARDENWEALD },
+					}),
 					title(413, {	-- <Name>, As Themselves
 						collectible = false,
 					}),
@@ -274,6 +438,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 160484 },	-- Featherlight
 				coord = { 40.7, 42.7, ARDENWEALD },
 				groups = {
+					objective(2, {	-- 0/1 G'huun defeated
+						provider = { "n", 160511 },	-- Gloober as G'huun <An Artificial God>
+						coord = { 41.2, 44.8, ARDENWEALD },
+					}),
+					objective(3, {	-- 0/1 Jaina defeated
+						provider = { "n", 165579 },	-- Glimmerdust, As Jaina <A Magic Ice Princess>
+						coord = { 41.0, 44.4, ARDENWEALD },
+					}),
+					objective(4, {	-- 0/1 Azshara defeated
+						provider = { "n", 161161 },	-- Astra, As Azshara <An Infamous Queen>
+						coord = { 41.4, 44.8, ARDENWEALD },
+					}),
+					objective(5, {	-- 0/1 N'Zoth defeated
+						provider = { "n", 160510 },	-- Dreamweaver, As N'Zoth <An Eldritch Abomination>
+						coord = { 41.4, 44.6, ARDENWEALD },
+					}),
+					objective(6, {	-- 0/1 Await the Queen's Judgement
+						provider = { "n", 160992 },	-- Winter Queen
+						coord = { 42.2, 46.6, ARDENWEALD },
+					}),
 					i(180263),	-- Dreamlight Runestag (MOUNT!)
 				},
 			}),
@@ -282,6 +466,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				altQuests = { 63006 },	-- For Queen and Grove! [Covenant Intro Skip]
 				provider = { "n", 160500 },	-- Ysera
 				coord = { 42.4, 45.2, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 Fly with Ysera
+						provider = { "n", 160501 },	-- Ysera
+						coord = { 42.4, 45.2, ARDENWEALD },
+					}),
+					objective(2, {	-- 0/1 Ask Attendant Sparkledew for transport
+						provider = { "n", 158543 },	-- Attendant Sparkledew <Queen's Audience Chamber Staff>
+						coord = { 51.4, 18.6, THE_TRUNK },
+					}),
+				},
 			}),
 			q(63006, {	-- For Queen and Grove! [Covenant Intro Skip]
 				description = "Available when skipping Night Fae covenant intro quests.",
@@ -289,6 +483,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				altQuests = { 58160 },	-- For Queen and Grove! [Covenant Intro Skip]
 				qg = 161509,	-- Lady Moonberry
 				coord = { 49.7, 40.1, THE_TRUNK },
+				groups = {
+					objective(1, {	-- 0/1 Ask Attendant Sparkledew for transport
+						provider = { "n", 158543 },	-- Attendant Sparkledew <Queen's Audience Chamber Staff>
+						coord = { 51.4, 18.6, THE_TRUNK },
+					}),
+				},
 			}),
 			q(62883, {	-- Keeper of Great Renown
 				sourceQuests = { 58160 },	-- For Queen and Grove!
@@ -419,12 +619,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 59181 },	-- Into the Maw
 				provider = { "n", 174833 },	-- Shandris Feathermoon
 				coord = { 44.3, 41.1, THE_MAW },
+				groups = {
+					objective(1, {	-- 0/1 Location in Shandris's dream found
+						provider = { "n", 168836 },	-- Shandris Feathermoon <General of the Sentinel Army>
+						coord = { 36.2, 48.0, THE_MAW },
+					}),
+				},
 			}),
 			q(59189, {	-- The Recovery of Tyrande Whisperwind
 				sourceQuests = { 60530 },	-- The Sea of Souls
 				provider = { "n", 174834 },	-- Shandris Feathermoon
 				coord = { 46.8, 41.7, THE_MAW },
 				maps = { 1720 },	-- Torghast Scenario
+				groups = {
+					objective(1, {	-- 0/1 Shandris Feathermoon followed into Torghast
+						provider = { "n", 175118 },	-- Shandris Feathermoon <General of the Sentinel Army>
+					}),
+				},
 			}),
 			q(60530, {	-- The Sea of Souls
 				sourceQuests = { 60508 },	-- On the Trail
@@ -453,7 +664,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 166265 },	-- Mask of Bwonsamdi
 				coord = { 44.6, 37.6, THE_TRUNK },
 				maps = { 1917 },	-- De Other Side (scenario)
-				groups = { i(177904) },	-- Deathstone (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Travel to the Other Side
+						provider = { "i", 177904 },	-- Deathstone
+					}),
+				},
 			}),
 			q(59811, {	-- Taking Inventory
 				sourceQuests = { 59809 },	-- On De Other Side
@@ -470,6 +685,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 			q(59813, {	-- Minions of Mueh'zala
 				sourceQuests = { 59812 },	-- Following the Trail
 				provider = { "n", 166265 },	-- Mask of Bwonsamdi
+				groups = {
+					objective(1, {	-- 0/1 High Priest Rakazodu slain
+						provider = { "n", 167548 },	-- High Priest Rakazodu
+						coord = { 68.6, 35.0, ARDENWEALD },
+					}),
+					objective(2, {	-- 0/8 Mueh'zala Forces slain
+						providers = {
+							{ "n", 166337 },	-- Snarlthorn Trickster
+							{ "n", 166355 },	-- Decaying Soldier
+							{ "n", 166357 },	-- Soulbound Spectre
+						},
+						coords = {
+							{ 66.8, 56.8, ARDENWEALD },
+							{ 66.8, 56.0, ARDENWEALD },
+							{ 68.4, 33.8, ARDENWEALD },
+						},
+					}),
+				},
 			}),
 			q(59815, {	-- Stolen Loa
 				sourceQuests = { 59812 },	-- Following the Trail
@@ -497,6 +730,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 59818 },	-- Gathering The Hunt
 				provider = { "n", 167823 },	-- Lady Moonberry
 				coord = { 66.6, 55.6, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/100% Mueh'zala forces weakened
+						providers = {
+							{ "n", 166337 },	-- Snarlthorn Trickster
+							{ "n", 166355 },	-- Decaying Soldier
+							{ "n", 166389 },	-- Cursed Phantasm
+							{ "n", 166347 },	-- Decaying Sorcerer
+							{ "n", 166357 },	-- Soulbound Spectre
+							{ "n", 167848 },	-- Dambala <Loa of Treachery>
+						},
+					}),
+				},
 			}),
 			q(59821, {	-- Report to the Queen
 				sourceQuests = { 59819 },	-- Cleansing the Forest
@@ -510,21 +755,57 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 59821 },	-- Report to the Queen
 				provider = { "n", 160262 },	-- Ysera
 				coord = { 44.7, 39.0, THE_TRUNK },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Thiernax
+						provider = { "n", 161785 },	-- Thiernax
+						coord = { 40.2, 51.2, ARDENWEALD },
+					}),
+				},
 			}),
 			q(58647, {	-- Broken Webs
 				sourceQuests = { 58610 },	-- The Speaker of Elune
 				provider = { "n", 161786 },	-- Qadarin
 				coord = { 40.3, 51.2, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 West Soulweb repaired
+						provider = { "o", 342358 },	-- Broken Anima Web
+						coord = { 37.8, 56.3, ARDENWEALD },
+					}),
+					objective(2, {	-- 0/1 Central Soulweb repaired
+						provider = { "o", 342361 },	-- Broken Anima Web
+						coord = { 39.1, 55.4, ARDENWEALD },
+					}),
+					objective(3, {	-- 0/1 East Soulweb repaired
+						provider = { "o", 342362 },	-- Broken Anima Web
+						coord = { 40.7, 56.2, ARDENWEALD },
+					}),
+				},
 			}),
 			q(58669, {	-- A Little Pruning
 				sourceQuests = { 58610 },	-- The Speaker of Elune
 				provider = { "n", 161786 },	-- Qadarin
 				coord = { 40.3, 51.2, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/15 Sicklethorn spriggan slain
+						providers = {
+							{ "n", 161878 },	-- Sicklethorn Slicer
+							{ "n", 163363 },	-- Sicklethorn Zapper
+							{ "n", 163369 },	-- Sicklethorn Slicer
+						},
+						coord = { 38.4, 58.2, ARDENWEALD },
+					}),
+				},
 			}),
 			q(59008, {	-- Spriggan Snares
 				sourceQuests = { 58610 },	-- The Speaker of Elune
 				provider = { "n", 163385 },	-- Cirrik
 				coord = { 39.0, 52.4, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 Cirrik freed
+						provider = { "n", 163385 },	-- Cirrik
+						coord = { 39.0, 52.4, ARDENWEALD },
+					}),
+				},
 			}),
 			q(58704, {	-- The Garden of Night
 				sourceQuests = {
@@ -544,6 +825,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 58704 },	-- The Garden of Night
 				provider = { "n", 161785 },	-- Thiernax
 				coord = { 39.0, 59.4, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Lord Herne
+						provider = { "n", 158544 },	-- Lord Herne <The Wild Hunt>
+						coord = { 47.8, 53.6, ARDENWEALD },
+					}),
+					objective(2, {	-- 0/1 Listen to Lady Moonberry
+						provider = { "n", 161509 },	-- Lady Moonberry <Court of Night>
+						coord = { 50.0, 40.2, THE_TRUNK },
+					}),
+				},
 			}),
 			q(59725, {	-- Archivist on the Edge
 				sourceQuests = { 58871 },	-- Broken Harts
@@ -555,9 +846,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 165867 },	-- Archivist Dreyden
 				coord = { 63.6, 22.6, ARDENWEALD },
 				groups = {
-					i(175137),	-- Piece of Shredded Scroll (QI!)
-					i(175138),	-- Sealed Scroll of Soul Rot (QI!)
-					i(177280),	-- Tattered Binding (QI!)
+					objective(1, {	-- 0/1 Sealed Scroll of Soul Rot
+						provider = { "i", 175138 },	-- Sealed Scroll of Soul Rot
+					}),
+					objective(2, {	-- 0/5 Piece of Shredded Scroll
+						provider = { "i", 175137 },	-- Piece of Shredded Scroll
+						crs = {
+							165050,	-- Rotbriar Scrapper
+							165051,	-- Rotbriar Tormentor
+						},
+					}),
+					objective(3, {	-- 0/1 Tattered Binding
+						provider = { "i", 177280 },	-- Tattered Binding
+						coord = { 61.0, 25.8, ARDENWEALD },
+						cr = 165869,	-- Unleashed Major Hex
+					}),
 				},
 			}),
 			q(59068, {	-- A Secret Never Spoken
@@ -565,8 +868,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 161509 },	-- Lady Moonberry
 				coord = { 44.0, 37.1, THE_TRUNK },
 				groups = {
-					i(175154),	-- A Secret Never Spoken (QI!)
-					i(175152),	-- A Slime-Covered Book of Secrets (QI!)
+					objective(1, {	-- 0/1 Ask Watcher Vesperbloom for a Secret
+						provider = { "n", 164023 },	-- Watcher Vesperbloom <The Wild Hunt>
+						coord = { 44.6, 56.2, ARDENWEALD },
+					}),
+					objective(2, {	-- 0/1 A Slime-Covered Book of Secrets
+						provider = { "i", 175152 },	-- A Slime-Covered Book of Secrets
+						coord = { 54.4, 45.8, ARDENWEALD },
+						cr = 164033,	-- Darkwarren Matriarch
+					}),
+					objective(4, {	-- 0/1 A Secret Never Spoken
+						provider = { "i", 175154 },	-- A Secret Never Spoken
+					}),
 				},
 			}),
 			q(59070, {	-- A Sacrifice of Anima
@@ -574,7 +887,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 161509 },	-- Lady Moonberry
 				coord = { 44.0, 37.1, THE_TRUNK },
 				groups = {
-					i(175139),	-- Mischief-touched Anima (QI!)
+					objective(1, {	-- 0/60 Mischief-touched Anima
+						provider = { "i", 175139 },	-- Mischief-touched Anima
+						crs = {
+							166736,	-- Bristlecone Terror
+							167385,	-- Bristlecone Bone-Breaker
+							167386,	-- Bristlecone Henchfiend
+						},
+					}),
 				},
 			}),
 			q(59069, {	-- A Token of Lost Love
@@ -582,9 +902,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 160262 },	-- Ysera
 				coord = { 44.7, 39.0, THE_TRUNK },
 				groups = {
-					o(344603, {	-- Keepsake Chest
+					objective(1, {	-- 0/1 Speak with Alexstrasza
+						provider = { "n", 164012 },	-- Alexstrasza the Life-Binder <Queen of the Dragons>
+						coord = { 26.8, 21.6, TWILIGHT_HIGHLANDS },
+					}),
+					objective(2, {	-- 0/1 A Small Carving of Ysera
+						providers = {
+							{ "i", 175149 },	-- A Small Carving of Ysera
+							{ "o", 344603 },	-- Keepsake Chest
+						},
 						coord = { 27.1, 21.1, TWILIGHT_HIGHLANDS },
-						groups = { i(175149) },	-- A Small Carving of Ysera (QI!)
 					}),
 				},
 			}),
@@ -617,7 +944,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 170705 },	-- Ara'lon
 				coord = { 43.2, 40.1, ARDENWEALD },
 				groups = {
-					i(180462),	-- Mask of Possession (QI!)
+					objective(1, {	-- 0/2 Mask of Possession
+						provider = { "i", 180462 },	-- Mask of Possession
+						crs = {
+							170868,	-- Possessed Fae
+							170869,	-- Possessed Vorkai
+							170870,	-- Possessed Sylvar
+						},
+					}),
 				},
 			}),
 			q(60928, {	-- Blackthorn Captives
@@ -632,8 +966,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 60928 },	-- Blackthorn Captives
 				provider = { "n", 170705 },	-- Ara'lon
 				coord = { 41.1, 31.6, ARDENWEALD },
+				qi = 180606,	-- Ara'lon's Report (PQI!)
 				groups = {
-					i(180606),	-- Ara'lon's Report (QI!)
 					i(175603),	-- Faewoven Cuffs
 					i(179772),	-- Oakheart Bracers
 					i(179894),	-- Queensguard Vambraces
@@ -650,7 +984,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 141159 },	-- Ulfar
 				coord = { 45.2, 45.8, DRUSTVAR },
 				groups = {
-					i(180625),	-- Imbued Drust Fetish (QI!)
+					objective(2, {	-- 0/1 Drust Behemoth slain
+						provider = { "n", 171251 },	-- Drust Behemoth
+						coord = { 27.4, 59.0, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Imbued Drust Fetish
+						provider = { "i", 180625 },	-- Imbued Drust Fetish
+					}),
 				},
 			}),
 			q(61102, {	-- Kivarr the Thornspeaker
@@ -673,15 +1013,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 171413 },	-- Kivarr
 				coord = { 46.6, 73.1, ARDENWEALD },
 				groups = {
-					i(182639),	-- Gilded Skull Key (QI!)
-					i(182641),	-- Lustrous Silver Key (QI!)
-					i(180777),	-- Thros-Forged Key (QI!)
+					objective(1, {	-- 0/1 Thros-Forged Key
+						provider = { "i", 180777 },	-- Thros-Forged Key
+						coord = { 45.4, 73.0, ARDENWEALD },
+						cr = 162700,	-- Lukir
+					}),
+					objective(2, {	-- 0/1 Gilded Skull Key
+						provider = { "i", 182639 },	-- Gilded Skull Key
+						coord = { 44.2, 72.0, ARDENWEALD },
+						cr = 162708,	-- Gallak
+					}),
+					objective(3, {	-- 0/1 Lustrous Silver Key
+						provider = { "i", 182641 },	-- Lustrous Silver Key
+						coord = { 45.8, 75.6, ARDENWEALD },
+						cr = 162697,	-- Haassert
+					}),
 				},
 			}),
 			q(61702, {	-- A Swift Intervention
 				sourceQuests = { 58773 },	-- The Thornspeaker Captive
 				provider = { "n", 173612 },	-- Nika
 				coord = { 46.6, 73.1, ARDENWEALD },
+				groups = {
+					objective(2, {	-- 0/1 Thulsketha the Binder slain
+						provider = { "n", 162297 },	-- Thulsketha the Binder
+						coord = { 41.6, 74.4, ARDENWEALD },
+					}),
+				},
 			}),
 			q(61143, {	-- Return to the Den
 				sourceQuests = { 61702 },	-- A Swift Intervention
@@ -699,7 +1057,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 171413 },	-- Kivarr
 				coord = { 43.7, 69.0, ARDENWEALD },
 				groups = {
-					i(182958),	-- Nox Root (QI!)
+					objective(1, {	-- 0/12 Nox Root
+						provider = { "i", 182958 },	-- Nox Root
+					}),
 				},
 			}),
 			q(61709, {	-- Witch's Satchel
@@ -707,16 +1067,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 171413 },	-- Kivarr
 				coord = { 46.2, 56.5, ARDENWEALD },
 				groups = {
-					i(182963),	-- Witch's Satchel (QI!)
+					objective(1, {	-- 0/1 Witch's Satchel
+						provider = { "i", 182963 },	-- Witch's Satchel
+						coord = { 32.6, 57.2, ARDENWEALD },
+						cr = 172079,	-- Oakheart Nightscreamer
+					}),
 				},
 			}),
 			q(61710, {	-- The Broken Spear
 				sourceQuests = { 61703 },	-- Nox Root
 				provider = { "o", 357726 },	-- Broken Spear
 				coord = { 33.8, 54.4, ARDENWEALD },
-				groups = {
-					i(182966),	-- Broken Spear (QI!)
-				},
+				qi = 182966,	-- Broken Spear (PQI!)
 			}),
 			q(61711, {	-- Ritual of Purification
 				sourceQuests = {
@@ -725,14 +1087,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				provider = { "n", 171413 },	-- Kivarr
 				coord = { 46.2, 56.5, ARDENWEALD },
+				groups = {
+					objective(2, {	-- 0/100% Ritual of Purification
+						provider = { "n", 173732 },	-- Purged Manifestation
+						coord = { 46.2, 56.4, ARDENWEALD },
+					}),
+				},
 			}),
 			q(61171, {	-- Unbroken Bonds
 				sourceQuests = { 61711 },	-- Ritual of Purification
 				provider = { "n", 170848 },	-- Lord Herne
 				coord = { 46.2, 56.7, ARDENWEALD },
+				qi = 180832,	-- Lord Herne's Report (PQI!)
 				groups = {
 					i(175597),	-- Faewoven Amice
-					i(180832),	-- Lord Herne's Report (QI!)
 					i(179770),	-- Oakheart Mantle
 					i(179892),	-- Queensguard Pauldrons
 					i(181914),	-- Runewarden's Spaulders
@@ -765,16 +1133,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 161353 },	-- Huln Highmountain
 				coord = { 30.0, 44.9, ARDENWEALD },
 				_drop = { "g" },	-- make 4 items stop showing up that are not actually rewarded by this quest
+				groups = {
+					objective(1, {	-- 0/100% Search for traces of the worldeater
+						providers = {
+							{ "n", 161692 },	-- Ravenous Gorger
+							{ "n", 164622 },	-- Ravenous Scourgeling
+							{ "n", 164623 },	-- Ravenous Blightwing
+						},
+						coords = {
+							{ 26.8, 48.2, ARDENWEALD },
+							{ 28.2, 51.4, ARDENWEALD },
+							{ 29.2, 45.8, ARDENWEALD },
+						},
+					}),
+				},
 			}),
 			q(58449, {	-- Acid Reflux
 				sourceQuests = { 58447 },	-- Monster Hunting
 				provider = { "n", 165841 },	-- Huln Highmountain
 				coord = { 35.3, 51.2, ARDENWEALD },
 				groups = {
-					o(357417, {	-- Gorm Giblet
-						i(174467),	-- Bulging Digestive Sac (QI!)
+					objective(1, {	-- 0/1 Fly to Claw's Edge
+						provider = { "i", 174645 },	-- Gormherd Branch
 					}),
-					i(174645),	-- Gormherd Branch (QI!)
+					objective(2, {	-- 0/50 Bulging Digestive Sac
+						providers = {
+							{ "i", 174467 },	-- Bulging Digestive Sac
+							{ "o", 357417 },	-- Gorm Giblet
+						},
+					}),
 				},
 			}),
 			q(58450, {	-- Anima Instincts
@@ -782,7 +1169,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 165841 },	-- Huln Highmountain
 				coord = { 35.3, 51.2, ARDENWEALD },
 				groups = {
-					o(340664, {	-- Expended Wildseed
+					objective(2, {	-- 0/8 Life-Hardened Anima
+						providers = {
+							{ "i", 175753 },	-- Life-Hardened Anima
+							{ "o", 340664 },	-- Expended Wildseed
+						},
 						coords = {
 							{ 50.7, 78.4, ARDENWEALD },
 							{ 51.2, 79.6, ARDENWEALD },
@@ -796,7 +1187,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							{ 53.0, 77.7, ARDENWEALD },
 							{ 53.3, 76.2, ARDENWEALD },
 						},
-						groups = { i(175753) },	-- Life-Hardened Anima (QI!)
 					}),
 				},
 			}),
@@ -812,6 +1202,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 59721 },	-- Becoming the Hunt
 				provider = { "n", 161353 },	-- Huln Highmountain
 				coord = { 24.5, 49.0, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Huln
+						provider = { "n", 161354 },	-- Huln Highmountain
+						coord = { 24.6, 48.8, ARDENWEALD },
+					}),
+					objective(2, {	-- 0/1 Voras slain
+						provider = { "n", 161691 },	-- Voras
+						coord = { 24.4, 49.0, ARDENWEALD },
+					}),
+				},
 			}),
 			q(58452, {	-- Tracking the Shadows
 				sourceQuests = { 58451 },	-- Voras, The Realm Eater
@@ -841,7 +1241,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 122688 },	-- Bwonsamdi
 				coord = { 39.6, 24.7, NAZMIR },
 				groups = {
-					i(180787),	-- Zel'han's Broken Armor (QI!)
+					objective(1, {	-- 0/1 Zel'han's Broken Armor
+						provider = { "i", 180787 },	-- Zel'han's Broken Armor
+						coord = { 39.6, 35.8, NAZMIR },
+						cr = 166028,	-- Zel'han the Summoner <Servant of Mueh'zala>
+					}),
 				},
 			}),
 			q(59741, {	-- Dark Mojo for a Dark Loa
@@ -854,6 +1258,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 59732 },	-- Something Extra for the Winter Queen
 				provider = { "n", 165968 },	-- Hanzabu
 				coord = { 39.5, 24.7, NAZMIR },
+				qi = 177817,	-- Voodoo Powder (PQI!)
+				groups = {
+					objective(1, {	-- 0/6 Injured worshiper rescued
+						provider = { "n", 166033 },	-- Injured Bwonsamdi Worshipper
+						coord = { 40.8, 31.8, NAZMIR },
+					}),
+				},
 			}),
 			q(59749, {	-- One Little Whisper
 				sourceQuests = {
@@ -864,7 +1275,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 122688 },	-- Bwonsamdi
 				coord = { 39.6, 24.7, NAZMIR },
 				groups = {
-					i(177817),	-- Voodoo Powder (QI!)
+					objective(1, {	-- 0/1 Special friend summoned
+						provider = { "o", 349477 },	-- Gong of Calling
+						coord = { 39.2, 25.1, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Voodoo Powder
+						provider = { "i", 177817 },	-- Voodoo Powder
+					}),
 					i(179623),	-- Faewoven Drape
 					i(179773),	-- Oakheart Cape
 					i(179620),	-- Queensguard Cloak
@@ -875,26 +1292,56 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 59749 },	-- One Little Whisper
 				provider = { "n", 122688 },	-- Bwonsamdi
 				coord = { 39.6, 24.7, NAZMIR },
-				groups = { i(177817) },	-- Voodoo Powder (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Speak with Vol'jin
+						provider = { "n", 166110 },	-- Spirit of Vol'jin
+						coord = { 39.6, 24.6, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Voodoo Powder
+						provider = { "i", 177817 },	-- Voodoo Powder
+					}),
+				},
 			}),
 			q(59822, {	-- Tracking a Wild God
 				sourceQuests = { 59805 },	-- Maw Manifested
 				provider = { "n", 171655 },	-- Spirit of Vol'jin
 				coord = { 44.8, 40.9, THE_MAW },
-				groups = { i(177817) },	-- Voodoo Powder (QI!)
+				groups = {
+					objective(2, {	-- 0/1 Second clue found
+						provider = { "o", 349520 },	-- Used Cage
+						coord = { 35.5, 55.7, THE_MAW },
+					}),
+					objective(4, {	-- 0/1 Ashamane absorbed into the soulkeeper crystal
+						provider = { "n", 166315 },	-- Ashamane
+						coord = { 40.8, 64.2, THE_MAW },
+					}),
+					objective(5, {	-- 0/1 Voodoo Powder
+						provider = { "i", 177817 },	-- Voodoo Powder
+					}),
+				},
 			}),
 			q(59824, {	-- Loa Rescue
 				sourceQuests = { 59822 },	-- Tracking a Wild God
 				provider = { "n", 171806 },	-- Spirit of Vol'jin
 				coord = { 41.0, 64.2, THE_MAW },
-				groups = { i(177817) },	-- Voodoo Powder (QI!)
+				groups = {
+					objective(3, {	-- 0/1 Voodoo Powder
+						provider = { "i", 177817 },	-- Voodoo Powder
+					}),
+				},
 			}),
 			q(59856, {	-- Rezan, Loa of Kings
 				sourceQuests = { 59824 },	-- Loa Rescue
 				provider = { "n", 166461 },	-- Spirit of Vol'jin
 				coord = { 45.8, 85.0, THE_MAW },
 				groups = {
-					i(177817),	-- Voodoo Powder (QI!)
+					objective(1, {	-- 0/1 Vol'jin's anima received
+						provider = { "n", 166461 },	-- Spirit of Vol'jin
+						coord = { 45.8, 85.0, THE_MAW },
+					}),
+					objective(3, {	-- 0/1 Voodoo Powder
+						provider = { "i", 177817 },	-- Voodoo Powder
+					}),
 				},
 			}),
 			q(59866, {	-- Parting Ways
@@ -902,7 +1349,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 166461 },	-- Spirit of Vol'jin
 				coord = { 45.8, 85.0, THE_MAW },
 				groups = {
-					i(177817),	-- Voodoo Powder (QI!)
+					objective(2, {	-- 0/1 Voodoo Powder
+						provider = { "i", 177817 },	-- Voodoo Powder
+					}),
 					i(175588),	-- Faewoven Cowl
 					i(179768),	-- Oakheart Crest
 					i(179887),	-- Queensguard Greathelm
@@ -920,16 +1369,43 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 60189 },	-- We Strike Now
 				provider = { "n", 167686 },	-- Lord Herne
 				coord = { 39.1, 63.7, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/100% Darkreach assaulted
+						providers = {
+							{ "n", 167694 },	-- Drustfallen Reaver
+							{ "n", 167695 },	-- Drust Shadowflayer
+							{ "n", 167696 },	-- Drust Lurker
+							{ "n", 167697 },	-- Foul Crusher
+							{ "n", 171594 },	-- Capture Point Objective
+							{ "n", 171622 },	-- Drustcrazed Tender
+							{ "n", 171635 },	-- Drustcrazed Keeper
+							{ "o", 355836 },	-- Cage
+							{ "o", 351708 },	-- Drust Totem
+							{ "n", 172276 },	-- Captured Grove Resident
+						},
+					}),
+				},
 			}),
 			q(60191, {	-- Ingra Drif
 				sourceQuests = { 60189 },	-- We Strike Now
 				provider = { "n", 172010 },	-- Kivarr
 				coord = { 39.0, 63.7, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 Ingra Drif slain
+						provider = { "n", 167702 },	-- Ingra Drif
+						coord = { 36.6, 67.4, ARDENWEALD },
+					}),
+				},
 			}),
 			q(60192, {	-- Their Last Line of Defense
 				sourceQuests = { 60189 },	-- We Strike Now
 				provider = { "n", 167688 },	-- Lady Moonberry
 				coord = { 39.1, 63.7, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/4 Shielding Runes destroyed
+						provider = { "n", 171558 },	-- Shielding Rune
+					}),
+				},
 			}),
 			q(60193, {	-- Unmasked
 				sourceQuests = {
@@ -939,11 +1415,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				provider = { "n", 171838 },	-- Lord Herne
 				coord = { 35.2, 72.4, ARDENWEALD },
+				groups = {
+					objective(2, {	-- 0/1 Gorak Zhar slain
+						provider = { "n", 165285 },	-- Gorak Zhar
+						coord = { 36.0, 69.8, ARDENWEALD },
+					}),
+					objective(3, {	-- 0/1 Lady Moonberry slain
+						provider = { "n", 167688 },	-- Lady Moonberry <Court of Night>
+						coord = { 39.0, 63.6, ARDENWEALD },
+					}),
+				},
 			}),
 			q(60194, {	-- The Call of the Hunt
 				sourceQuests = { 60193 },	-- Unmasked
 				provider = { "n", 171992 },	-- Lady Moonberry
 				coord = { 36.2, 69.6, ARDENWEALD },
+				groups = {
+					objective(1, {	-- 0/1 Fly out with Lady Moonberry
+						provider = { "n", 171992 },	-- Lady Moonberry <Court of Night>
+						coord = { 36.2, 69.6, ARDENWEALD },
+					}),
+				},
 			}),
 			q(60108, {	-- Drust and Ashes
 				sourceQuests = { 60194 },	-- The Call of the Hunt

@@ -15,11 +15,17 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					sourceQuests = { 59223 },	-- By Any Other Name
 					qg = 165052,	-- Vial Master Lurgy
 					coord = { 59.4, 72.9, MALDRAXXUS },
-					qis = {
-						176057,	-- Margrave Stradama's Plasm (QI!)
-						183724,	-- Poxedskin Sample (QI!)
-					},
 					groups = {
+						objective(1, {	-- 0/12 Poxedskin Sample
+							provider = { "i", 183724 },	-- Poxedskin Sample
+						}),
+						objective(2, {	-- 0/1 Margrave Stradama's Plasm
+							providers = {
+								{ "i", 176057 },	-- Margrave Stradama's Plasm
+								{ "o", 354987 },	-- Challenger's Cache
+							},
+							cr = 164267,	-- Margrave Stradama
+						}),
 						i(175533),	-- Corpse-Stitcher's Amice
 						i(175532),	-- Cruel Executioner's Pauldrons
 						i(175531),	-- Deceitful Agent's Shoulderpads

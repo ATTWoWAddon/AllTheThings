@@ -708,7 +708,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(64597, {	-- Sanctum of Domination - Damned If You Don't [N]
 						qg = 178592,	-- Highlord Bolvar Fordragon
-						qi = 187529,	-- Phylactery Shard (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Phylactery Shard
+								provider = { "i", 187529 },	-- Phylactery Shard
+								cr = 175559,	-- Kel'Thuzad
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -752,7 +757,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(64598, {	-- Sanctum of Domination - Damned If You Don't [H]
 						qg = 178592,	-- Highlord Bolvar Fordragon
-						qi = 187530,	-- Phylactery Shard (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Phylactery Shard
+								provider = { "i", 187530 },	-- Phylactery Shard
+								cr = 175559,	-- Kel'Thuzad
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -782,7 +792,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(64599, {	-- Sanctum of Domination - Damned If You Don't [M]
 						qg = 178592,	-- Highlord Bolvar Fordragon
-						qi = 187531,	-- Phylactery Shard (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Phylactery Shard
+								provider = { "i", 187531 },	-- Phylactery Shard
+								cr = 175559,	-- Kel'Thuzad
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),

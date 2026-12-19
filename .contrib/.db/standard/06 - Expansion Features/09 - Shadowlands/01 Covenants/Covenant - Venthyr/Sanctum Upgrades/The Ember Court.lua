@@ -657,7 +657,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						}),
 						n(QUESTS, sharedData({isWeekly = true},{
 							q(61524, {	-- The Ember Court
-								qi = 179958,	-- Ember Court Guest List (QI!)
+								groups = {
+									objective(6, {	-- 0/1 Ember Court Guest List
+										provider = { "i", 179958 },	-- Ember Court Guest List
+									}),
+								},
 							}),
 							q(62628, {	-- Vole's Voucher
 								qs = 181761,	-- The Grandmaster's Voucher (QS!)
@@ -695,6 +699,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							q(61445, {	-- Court Gossip (+Relaxing)
 								qg = 164965,	-- Prince Renathal
 								coord = { 51.8, 23.9, 1644 },	-- Ember Court
+								groups = {
+									objective(1, {	-- 0/1 Court Gossip
+										provider = { "i", 181361 },	-- Court Gossip
+										cr = 172182,	-- Venthyr Provocateur
+									}),
+								},
 							}),
 							q(62145),	-- Crime of Fashion
 							q(62129),	-- Dance For Love
@@ -713,6 +723,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								qg = 165500,	-- Picky Stefan
 								coord = { 32.9, 57.6, 1644 },	-- Ember Court
 								groups = {
+									objective(1, {	-- 0/5 Wild Fungus
+										provider = { "i", 180470 },	-- Wild Fungus
+									}),
 									o_repeated({
 										i(180470),	-- Wild Fungus
 										o(354079),	-- Scorchshroom
@@ -744,6 +757,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							q(61725, {	-- Stolen Mementos
 								qg = 171449,	-- Keeper Ta'saran
 								coord = { 42.5, 73.6, 1644 },	-- Ember Court
+								groups = {
+									objective(1, {	-- 0/10 Stolen Memento
+										provider = { "i", 182186 },	-- Stolen Memento
+									}),
+								},
 							}),
 							q(65056),	-- Stop the Slip
 							q(62131),	-- Tea Time
@@ -757,9 +775,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								qg = 170881,	-- Lucky Ansel
 								coord = { 53.3, 36.5, 1644 },	-- Ember Court
 								groups = {
-									o(354173, {	-- Ansel's Lucky Violin
+									objective(1, {	-- 0/1 Ansel's Lucky Violin
+										providers = {
+											{ "i", 180485 },	-- Ansel's Lucky Violin
+											{ "o", 354173 },	-- Ansel's Lucky Violin
+										},
 										coord = { 60.0, 48.2, 1644 },
-										groups = { i(180485) },	-- Ansel's Lucky Violin
 									}),
 								},
 							}),
@@ -767,9 +788,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								qg = 170878,	-- Chiu Brightcask
 								coord = { 53.1, 36.2, 1644 },	-- Ember Court
 								groups = {
-									o(354174, {	-- Chiu's Lute
+									objective(1, {	-- 0/1 Chiu's Lute
+										providers = {
+											{ "i", 180486 },	-- Chiu's Lute
+											{ "o", 354174 },	-- Chiu's Lute
+										},
 										coord = { 38.0, 31.9, 1644 },
-										groups = { i(180486) },	-- Chiu's Lute
 									}),
 								},
 							}),
@@ -777,7 +801,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								qg = 170874,	-- Noko
 								coord = { 54.0, 38.2, 1644 },	-- Ember Court
 								crs = 170916,	-- Rowdy Roadie
-								groups = { i(180484) },	-- Noko's Flute
+								groups = {
+									objective(1, {	-- 0/1 Noko's Flute
+										provider = { "i", 180484 },	-- Noko's Flute
+										cr = 170916,	-- Rowdy Roadie
+									}),
+									i(180484),	-- Noko's Flute
+								},
 							}),
 						})),
 						n(SCENARIO_COMPLETION, {
@@ -979,6 +1009,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									sourceQuests = { 63065 },	-- Sanctum Upgrade: The Ember Court
 									provider = { "n", 161979 },	-- Theotar
 									coord = { 49.9, 19.3, SINFALL_REACHES },
+									groups = {
+										objective(5, {	-- 0/1 Bat used to reach Sinfall's surface
+											provider = { "n", 172649 },	-- Sinfall Surface Flyer
+										}),
+									},
 								}),
 								q(61351, {	-- Ancient Sinstone (+Formal)
 									provider = { "n", 164965 },	-- Prince Renathal
@@ -992,11 +1027,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									minReputation = { FACTION_THE_EMBER_COURT, HONORED },
 									-- TODO: might also be tied to purchase of Staff: Stage Crew, which i purchased right after scenario
 									groups = {
+										objective(1, {	-- 0/1 Fresh Ardenweald Anima
+											provider = { "i", 182360 },	-- Fresh Ardenweald Anima
+										}),
+										objective(2, {	-- 0/1 Fresh Bastion Anima
+											provider = { "i", 182358 },	-- Fresh Bastion Anima
+										}),
+										objective(3, {	-- 0/1 Fresh Maldraxxus Anima
+											provider = { "i", 182359 },	-- Fresh Maldraxxus Anima
+										}),
+										objective(4, {	-- 0/1 Fresh Revendreth Anima
+											provider = { "i", 182361 },	-- Fresh Revendreth Anima
+										}),
 										i(181533),	-- Stock: Anima Samples (EC!)
-										i(182360),	-- Fresh Ardenweald Anima (QI!)
-										i(182358),	-- Fresh Bastion Anima (QI!)
-										i(182359),	-- Fresh Maldraxxus Anima (QI!)
-										i(182361),	-- Fresh Revendreth Anima (QI!)
 									},
 								}),
 								q(61900, {	-- Comfy Chairs
@@ -1004,9 +1047,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 29.8, 45.4, REVENDRETH },
 									minReputation = { FACTION_THE_EMBER_COURT, REVERED },
 									groups = {
+										objective(1, {	-- 0/30 Soft Vulpin Fur
+											provider = { "i", 182354 },	-- Soft Vulpin Fur
+										}),
+										objective(2, {	-- 0/30 Reclaimed Lumber
+											provider = { "i", 182362 },	-- Reclaimed Lumber
+											crs = {
+												167694,	-- Drustfallen Reaver
+												167695,	-- Drust Shadowflayer
+												167696,	-- Drust Lurker
+												167697,	-- Foul Crusher
+											},
+										}),
 										i(181535),	-- Stock: Comfy Chairs (EC!)
-										i(182362),	-- Reclaimed Lumber (QI!)
-										i(182354),	-- Soft Vulpin Fur (QI!)
 									},
 								}),
 								q(63694, {	-- Choofa's Best Friend
@@ -1041,6 +1094,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 33.9, 66.5, BASTION },
 									isWorldQuest = true,	-- shows up in /attwq without this despite having no attached collectibles
 									groups = {
+										objective(1, {	-- 0/1 Banana Beef Pudding
+											provider = { "i", 172069 },	-- Banana Beef Pudding
+										}),
+										objective(2, {	-- 0/30 Aethereal Meat
+											provider = { "i", 172052 },	-- Aethereal Meat
+										}),
+										objective(3, {	-- 0/20 Phantasmal Haunch
+											providers = {
+												{ "i", 172055 },	-- Phantasmal Haunch
+												{ "o", 344588 },	-- Stewart's Stewpendous Stew
+												{ "o", 353868 },	-- Hidden Hoard
+												{ "o", 353869 },	-- Hidden Hoard
+												{ "o", 353870 },	-- Hidden Hoard
+											},
+											coords = {
+												{ 41.4, 49.1, BASTION },
+												{ 58.8, 13.0, BASTION },
+												{ 47.4, 16.6, BASTION },
+												{ 48.0, 44.6, BASTION },
+											},
+											cr = 169816,	-- Trueblue Carp
+										}),
 										i(176135),	-- Contract: Divine Desserts (EC!)
 									},
 								}),
@@ -1048,6 +1123,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									sourceQuests = { 59661 },	-- Ember Court Rehearsal
 									provider = { "n", 164966 },	-- Temel
 									coord = { 27.9, 43.1, REVENDRETH },
+									groups = {
+										objective(3, {	-- 0/1 Contract: Atoning Rituals
+											provider = { "i", 176130 },	-- Contract: Atoning Rituals
+										}),
+									},
 								}),
 								q(61408, {	-- Ember Court: Glimpse of the Wilds
 									sourceQuests = { 61880 },	-- Honored Attendance
@@ -1065,7 +1145,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 27.9, 43.1, REVENDRETH },
 									-- also requires Absolution Crypt storyline, add that SQ upon completion
 									groups = {
-										i(179958),	-- Ember Court Guest List (QI!)
+										objective(2, {	-- 0/1 Ask Lady Ilinca for more information
+											provider = { "n", 165453 },	-- Lady Ilinca <Court Concierge>
+											coord = { 28.4, 41.0, REVENDRETH },
+										}),
+										objective(4, {	-- 0/1 Ember Court Guest List
+											provider = { "i", 179958 },	-- Ember Court Guest List
+										}),
 									},
 								}),
 								q(61738, {	-- Ember Court: Lost Chalice Band
@@ -1074,11 +1160,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 55.1, 43.7, REVENDRETH },
 									minReputation = { FACTION_THE_EMBER_COURT, HONORED },
 									groups = {
+										objective(1, {	-- 0/1 Band Promotional Posters
+											provider = { "i", 182302 },	-- Band Promotional Posters
+										}),
+										objective(5, {	-- 0/1 Confiscated Instruments
+											provider = { "i", 182310 },	-- Confiscated Instruments
+										}),
+										objective(6, {	-- 0/1 Confiscated Stage Lights
+											provider = { "i", 182311 },	-- Confiscated Stage Lights
+										}),
+										objective(7, {	-- 0/1 Confiscated Stage Props
+											provider = { "i", 182312 },	-- Confiscated Stage Props
+										}),
 										i(176132),	-- Contract: Lost Chalice Band (EC!)
-										i(182302),	-- Band Promotional Posters (QI!)
-										i(182310),	-- Confiscated Instruments (QI!)
-										i(182311),	-- Confiscated Stage Lights (QI!)
-										i(182312),	-- Confiscated Stage Props (QI!)
 									},
 								}),
 								q(61403, {	-- Ember Court: Maldraxxus Army
@@ -1087,6 +1181,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 54.2, 69.3, MALDRAXXUS },
 									minReputation = { FACTION_THE_EMBER_COURT, REVERED },
 									groups = {
+										objective(2, {	-- 0/1 Childhood rival slain
+											provider = { "n", 174206 },	-- Commander Revok <Emeni's Childhood Rival>
+											coord = { 51.8, 25.6, VOLDUN },
+										}),
+										objective(3, {	-- 0/1 Unaware nemesis slain
+											provider = { "n", 174205 },	-- Skycaller Jorthok <Emeni's Unaware Nemesis>
+											coord = { 55.4, 24.6, VOLDUN },
+										}),
+										objective(4, {	-- 0/1 Descendant of annoying neighbor slain
+											provider = { "n", 174207 },	-- Fangcaller Srillik the Twelfth <Descendant of Emeni's Slightly Annoying Neighbor>
+											coord = { 48.2, 26.2, VOLDUN },
+										}),
+										objective(5, {	-- 0/100 Sethak slain
+											providers = {
+												{ "n", 174256 },	-- Sethrak Scrollkeeper
+												{ "n", 174260 },	-- Sethrak Student
+												{ "n", 174265 },	-- Sethrak Guardian
+												{ "n", 174255 },	-- Sethrak Acolyte
+												{ "n", 174257 },	-- Sethrak Spireguard
+												{ "n", 174263 },	-- Sethrak Skycaller
+												{ "n", 174266 },	-- Sethrak Commander
+											},
+										}),
 										i(176140),	-- Contract: Maldraxxian Army (EC!)
 									},
 								}),
@@ -1095,27 +1212,48 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 59.2, 75.1, ORIBOS },
 									minReputation = { FACTION_THE_EMBER_COURT, FRIENDLY },
 									groups = {
+										objective(1, {	-- 0/1 Talking Frog in a Jar
+											provider = { "i", 181336 },	-- Talking Frog in a Jar
+										}),
+										objective(2, {	-- 0/20 Regenerative Magma
+											provider = { "i", 181354 },	-- Regenerative Magma
+											crs = {
+												11673,	-- Ancient Core Hound
+												11982,	-- Magmadar
+											},
+										}),
+										objective(3, {	-- 0/1 Started Making Art
+											provider = { "i", 181367 },	-- Ta Cartel Restock List
+										}),
+										objective(4, {	-- 0/1 Glenzu Original
+											provider = { "i", 181356 },	-- Glenzu Original
+										}),
 										i(176128),	-- Contract: Mortal Reminders (EC!)
-										i(181356),	-- Glenzu Original (QI!)
-										i(181354),	-- Regenerative Magma (QI!)
-										i(181367),	-- Ta Cartel Restock List (QI!)
-										i(181336),	-- Talking Frog in a Jar (QI!)
 									},
 								}),
 								q(61406, {	-- Ember Court: Mushroom Surprise!
 									description = "Available after purchasing Staff: Waiters.",
 									provider = { "n", 168429 },	-- Melody Madcap
 									coord = { 40.2, 41.2, MALDRAXXUS },
+									qi = 181828,	-- Disgusting Foraging Bag (PQI!)
 									groups = {
-										i(176136),	-- Contract: Mushroom Surprise! (EC!)
-										i(181828),	-- Disgusting Foraging Bag (QI!)
-										o(356596, {	-- Feather Cap
-											i(181829),	-- Feather Cap (QI!)
+										objective(1, {	-- 0/18 Feather Cap
+											providers = {
+												{ "i", 181829 },	-- Feather Cap
+												{ "o", 356596 },	-- Feather Cap
+											},
 										}),
-										o(356597, {	-- Lacy Bell Morel
-											i(181830),	-- Lacy Bell Morel (QI!)
+										objective(2, {	-- 0/24 Lacy Bell Morel
+											providers = {
+												{ "i", 181830 },	-- Lacy Bell Morel
+												{ "o", 356597 },	-- Lacy Bell Morel
+											},
 										}),
-										o(356607, {	-- Violet Frill
+										objective(3, {	-- 0/4 Violet Frill
+											providers = {
+												{ "i", 181839 },	-- Violet Frill
+												{ "o", 356607 },	-- Violet Frill
+											},
 											coords = {
 												{ 65.6, 35.4, ARDENWEALD },
 												{ 65.6, 43.8, ARDENWEALD },
@@ -1126,8 +1264,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												{ 67.8, 33.2, ARDENWEALD },
 												{ 69.5, 33.9, ARDENWEALD },
 											},
-											groups = { i(181839) },	-- Violet Frill (QI!)
 										}),
+										i(176136),	-- Contract: Mushroom Surprise! (EC!)
 									},
 								}),
 								q(61400, {	-- Ember Court: Mystery Mirrors
@@ -1135,22 +1273,49 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 24.6, 50.2, REVENDRETH },
 									minReputation = { FACTION_THE_EMBER_COURT, REVERED },
 									groups = {
+										objective(1, {	-- 0/12 Shrouded Mirror Shard
+											provider = { "i", 182097 },	-- Shrouded Mirror Shard
+										}),
+										objective(2, {	-- 0/12 Scorched Mirror Fragment
+											provider = { "i", 183912 },	-- Scorched Mirror Fragment
+										}),
+										objective(3, {	-- 0/3 Ashen Core
+											provider = { "i", 183919 },	-- Ashen Core
+										}),
 										i(176127),	-- Contract: Mystery Mirrors (EC!)
-										i(183919),	-- Ashen Core (QI!)
-										i(183912),	-- Scorched Mirror Fragment (QI!)
-										i(182097),	-- Shrouded Mirror Shard (QI!)
 									},
 								}),
 								q(61705, {	-- Ember Court: Refreshments
 									sourceQuests = { 59661 },	-- Ember Court Rehearsal
 									provider = { "n", 164966 },	-- Temel
 									coord = { 27.9, 43.1, REVENDRETH },
+									groups = {
+										objective(3, {	-- 0/1 Contract: Tubbins's Tea Party
+											provider = { "i", 176134 },	-- Contract: Tubbins's Tea Party
+										}),
+									},
 								}),
 								q(61402, {	-- Ember Court: Stoneborn Reserves
 									description = "Available after purchasing Building: Guardhouse.",
 									provider = { "n", 172502 },	-- Chelra the Bladewall
 									coord = { 26.5, 29.1, REVENDRETH },
 									groups = {
+										objective(1, {	-- 0/100% Anima Canister Filled
+											providers = {
+												{ "n", 159577 },	-- Malevolent Minion
+												{ "n", 159177 },	-- Loyal Granitefur
+												{ "n", 159458 },	-- Carved Servant
+												{ "n", 178050 },	-- Loyal Granitefur
+												{ "n", 158978 },	-- Great Granitefur
+												{ "n", 159575 },	-- Hewn Protector
+												{ "n", 158992 },	-- Stoneborn Steelwing
+												{ "n", 159601 },	-- Stoneborn Skystalker
+												{ "n", 158930 },	-- Gor'vul
+												{ "n", 159113 },	-- Harbinger Raan'kul
+												{ "n", 159112 },	-- Second Talon Eviscera
+												{ "n", 159441 },	-- Rockbreaker <Carved of Many>
+											},
+										}),
 										i(176139),	-- Contract: Stoneborn Reserves (EC!)
 										o(355971, {	-- Stoneborn Glaive
 											i(181500),	-- Stoneborn Glaive (QI!)
@@ -1162,8 +1327,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 61.3, 63.8, REVENDRETH },
 									minReputation = { FACTION_THE_EMBER_COURT, FRIENDLY },
 									groups = {
+										objective(1, {	-- 0/20 Death Blossom
+											providers = {
+												{ "i", 169701 },	-- Death Blossom
+												{ "o", 345458 },	-- Prize Bag
+												{ "o", 345459 },	-- Bladesworn Supply Cache
+												{ "o", 354052 },	-- Victor's Chest
+											},
+											coords = {
+												{ 52.2, 48.9, MALDRAXXUS },
+												{ 33.2, 81.0, MALDRAXXUS },
+											},
+											cr = 171337,	-- Bloated Lootfly
+										}),
+										objective(2, {	-- 0/50 Candle Wax Chunk
+											provider = { "i", 181473 },	-- Candle Wax Chunk
+										}),
 										i(176126),	-- Contract: Traditional Theme (EC!)
-										i(181473),	-- Candle Wax Chunk (QI!)
 									},
 								}),
 								q(61404, {	-- Ember Court: Tubbins's Tea Party
@@ -1171,8 +1351,69 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 167863 },	-- Tubbins
 									coord = { 30.9, 57.6, REVENDRETH },
 									groups = {
+										objective(4, {	-- 0/20 Mushroom destroyers slain
+											providers = {
+												{ "n", 157720 },	-- Fungal Destroyer
+												{ "n", 167124 },	-- Stalk Feeder
+												{ "n", 157721 },	-- Mushroom Mangler
+												{ "n", 167253 },	-- Masked Enforcer
+											},
+											coords = {
+												{ 31.6, 35.2, ARDENWEALD },
+												{ 32.6, 35.0, ARDENWEALD },
+												{ 32.4, 36.6, ARDENWEALD },
+											},
+										}),
+										objective(5, {	-- 0/10 Mushroom defilers slain
+											providers = {
+												{ "n", 172076 },	-- Oakheart Drust-Taken
+												{ "n", 172078 },	-- Oakheart Soul-Eater
+												{ "n", 172080 },	-- Oaken Crusher
+												{ "n", 172077 },	-- Vengeful Essence
+												{ "n", 172079 },	-- Oakheart Nightscreamer
+												{ "n", 172084 },	-- Karon Ruz
+											},
+										}),
+										objective(6, {	-- 0/10 Mushroom tormentors slain
+											providers = {
+												{ "n", 166735 },	-- Deranged Guardian
+												{ "n", 170877 },	-- Hemot <The Consuming>
+												{ "n", 170937 },	-- Blighted Sorcerer
+												{ "n", 171767 },	-- Shizgher <The Will Breaker>
+												{ "n", 172066 },	-- Rootfingers
+												{ "n", 166736 },	-- Bristlecone Terror
+												{ "n", 170879 },	-- Mistveil Deceiver
+												{ "n", 170939 },	-- Dark Prowler
+												{ "n", 172047 },	-- Shifting Boggart
+												{ "n", 172071 },	-- Fog-Frenzied Gladestalker
+												{ "n", 167385 },	-- Bristlecone Bone-Breaker
+												{ "n", 170933 },	-- War-gorm
+											},
+										}),
+										objective(7, {	-- 0/1 Dustwilt Needler
+											provider = { "n", 170847 },	-- Dustwilt  Needler
+											coord = { 26.6, 58.8, ARDENWEALD },
+										}),
+										objective(8, {	-- 0/1 Bristlecone Raider
+											provider = { "n", 170936 },	-- Bristlecone Raider
+											coord = { 27.6, 56.2, ARDENWEALD },
+										}),
+										objective(9, {	-- 0/1 Bristlecone Herder
+											provider = { "n", 170941 },	-- Bristlecone Herder
+											coord = { 27.6, 56.2, ARDENWEALD },
+										}),
+										objective(10, {	-- 0/1 Tangled Mistcreeper
+											provider = { "n", 172050 },	-- Tangled Mistcreeper
+											coord = { 29.8, 57.2, ARDENWEALD },
+										}),
+										objective(11, {	-- 0/1 Hazebroken Guardian
+											provider = { "n", 172073 },	-- Hazebroken Guardian
+											coord = { 29.6, 62.0, ARDENWEALD },
+										}),
+										objective(13, {	-- 0/1 Pristine Water
+											provider = { "i", 181370 },	-- Pristine Water
+										}),
 										i(176134),	-- Contract: Tubbins's Tea Party (EC!)
-										i(181370),	-- Pristine Water (QI!)
 										i(183943),	-- Tubbins's Bucket (QI!)
 									},
 								}),
@@ -1229,11 +1470,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									sourceQuests = { 61407 },	-- Ember Court: Atoning Rituals
 									provider = { "n", 167332 },	-- Gresit
 									coord = { 71.7, 40.3, REVENDRETH },
+									groups = {
+										objective(2, {	-- 0/1 Contract: Atoning Rituals
+											provider = { "i", 176130 },	-- Contract: Atoning Rituals
+										}),
+									},
 								}),
 								q(61884, {	-- Formal Refreshments
 									sourceQuests = { 61404 },	-- Ember Court: Tubbins's Tea Party
 									provider = { "n", 167863 },	-- Tubbins
 									coord = { 30.9, 57.6, REVENDRETH },
+									groups = {
+										objective(2, {	-- 0/1 Contract: Tubbins's Tea Party
+											provider = { "i", 176134 },	-- Contract: Tubbins's Tea Party
+										}),
+									},
 								}),
 								q(63696, {	-- Grandmaster Vole's Best Friend
 									provider = { "n", 163019 },	-- Grandmaster Vole
@@ -1244,6 +1495,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									sourceQuests = { 61704 },	-- Ember Court: Guest RSVPs
 									provider = { "n", 163073 },	-- Cryptkeeper Kassir
 									coord = { 70.0, 56.2, REVENDRETH },
+									groups = {
+										objective(2, {	-- 0/1 RSVP: Cryptkeeper Kassir
+											provider = { "i", 176120 },	-- RSVP: Cryptkeeper Kassir
+										}),
+									},
 								}),
 								q(63697, {	-- Kleia and Pelagos's Best Friend
 									provider = { "n", 174916 },	-- Kleia
@@ -1533,7 +1789,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 70.2, 56.1, REVENDRETH },
 									isDaily = true,
 									groups = {
-										i(178526),	-- Lost Cryptkeeper's Ring (QI!)
+										objective(2, {	-- 0/1 Lost Cryptkeeper's Ring
+											providers = {
+												{ "i", 178526 },	-- Lost Cryptkeeper's Ring
+												{ "o", 278295 },	-- Crypt Door
+											},
+											crs = {
+												159070,	-- Depraved Soul
+												163222,	-- Blistering Ash Ghoul
+												167803,	-- Reawakened Brute
+											},
+										}),
 										i(176120),	-- RSVP: Cryptkeeper Kassir
 									},
 								}),
@@ -1586,11 +1852,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 52.7, 82.6, BASTION },
 									isDaily = true,	-- according to the API!
 									groups = {
+										objective(1, {	-- 0/1 Ikaran's Promissory Note
+											provider = { "i", 180967 },	-- Ikaran's Promissory Note
+										}),
+										objective(2, {	-- 0/1 Sophone's Promissory Note
+											provider = { "i", 180968 },	-- Sophone's Promissory Note
+										}),
+										objective(3, {	-- 0/1 Leda's Promissory Note
+											provider = { "i", 180966 },	-- Leda's Promissory Note
+										}),
+										objective(4, {	-- 0/1 Adonas's Promissory Note
+											provider = { "i", 180965 },	-- Adonas's Promissory Note
+										}),
 										i(176125),	-- RSVP: Sika
-										i(180965),	-- Adonas's Promissory Note (QI!)
-										i(180967),	-- Ikaran's Promissory Note (QI!)
-										i(180966),	-- Leda's Promissory Note (QI!)
-										i(180968),	-- Sophone's Promissory Note (QI!)
 									},
 								}),
 								q(60916, {	-- RSVP: Stonehead
@@ -1598,8 +1872,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 38.9, 66.0, REVENDRETH },
 									isDaily = true,
 									groups = {
-										i(178686),	-- RSVP: Stonehead
-										o(354075, {	-- Blank Parchment
+										objective(1, {	-- 0/4 Blank Parchment
+											providers = {
+												{ "i", 171343 },	-- Blank Parchment
+												{ "o", 354075 },	-- Blank Parchment
+											},
 											coords = {
 												{ 37.8, 68.4, REVENDRETH },
 												{ 38.0, 70.3, REVENDRETH },
@@ -1607,10 +1884,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												{ 38.2, 71.4, REVENDRETH },
 												{ 38.8, 69.9, REVENDRETH },
 											},
-											groups = { i(171343) },	-- Blank Parchment (QI!)
 										}),
-										i(171344),	-- Venthyr Calligraphy Set (QI!)
-										i(180466),	-- Forged Permission Slip (QI!)
+										objective(2, {	-- 0/1 Venthyr Calligraphy Set
+											provider = { "i", 171344 },	-- Venthyr Calligraphy Set
+											crs = {
+												157576,	-- Forbidden Trapper
+												157577,	-- Forbidden Dissector
+												157579,	-- Forbidden Researcher
+											},
+										}),
+										objective(3, {	-- 0/1 Forged Permission Slip
+											provider = { "i", 180466 },	-- Forged Permission Slip
+										}),
+										i(178686),	-- RSVP: Stonehead
 									},
 								}),
 								q(61139, {	-- RSVP: Choofa
@@ -1625,6 +1911,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(63065, {	-- Sanctum Upgrade: The Ember Court
 									provider = { "n", 172605 },	-- Foreman Flatfinger
 									coord = { 55.5, 27.0, SINFALL_REACHES },
+									groups = {
+										objective(1, {	-- 0/1 Scroll of Dark Empowerment activated
+											provider = { "o", 364985 },	-- Scroll of Dark Empowerment
+											coord = { 50.8, 21.4, SINFALL_REACHES },
+										}),
+									},
 								}),
 								q(63699, {	-- Sika's Best Friend
 									provider = { "n", 166577 },	-- Sika
@@ -1636,11 +1928,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 28.9, 44.2, REVENDRETH },
 									minReputation = { FACTION_THE_EMBER_COURT, FRIENDLY },
 									groups = {
+										objective(1, {	-- 0/1 Forgotten Sweetcheese
+											provider = { "i", 182355 },	-- Forgotten Sweetcheese
+										}),
+										objective(2, {	-- 0/1 Aged Windcheese
+											provider = { "i", 182356 },	-- Aged Windcheese
+										}),
+										objective(3, {	-- 0/1 Soggy Kelpcheese
+											provider = { "i", 182357 },	-- Soggy Kelpcheese
+										}),
+										objective(4, {	-- 0/1 Sourbread Yeast Starter
+											provider = { "i", 182365 },	-- Sourbread Yeast Starter
+										}),
 										i(181532),	-- Stock: Appetizers (EC!)
-										i(182356),	-- Aged Windcheese (QI!)
-										i(182355),	-- Forgotten Sweetcheese (QI!)
-										i(182357),	-- Soggy Kelpcheese (QI!)
-										i(182365),	-- Sourbread Yeast Starter (QI!)
 									},
 								}),
 								q(63700, {	-- Stonehead's Best Friend
@@ -1657,8 +1957,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 164966 },	-- Temel
 									coord = { 28.0, 43.1, REVENDRETH },
 									groups = {
+										objective(5, {	-- 0/1 Ember Court Guest List
+											provider = { "i", 179958 },	-- Ember Court Guest List
+										}),
 										i(181536),	-- Guest List Page (EC!)
-										i(179958),	-- Ember Court Guest List (QI!)
 									},
 								}),
 								q(61526, {	-- The Ember Court (Week 2 / 3)
@@ -1667,7 +1969,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 28.0, 43.1, REVENDRETH },
 									isDaily = true,	-- according to the API
 									groups = {
-										i(179958),	-- Ember Court Guest List (QI!)
+										objective(5, {	-- 0/1 Ember Court Guest List
+											provider = { "i", 179958 },	-- Ember Court Guest List
+										}),
 									},
 								}),
 								q(61525, {	-- The Ember Court (maybe this is the longer version that unlocks upon hitting Friendly?  maybe?)
@@ -1675,7 +1979,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 28.0, 43.1, REVENDRETH },
 									isDaily = true,	-- according to the API
 									groups = {
-										i(179958),	-- Ember Court Guest List (QI!)
+										objective(6, {	-- 0/1 Ember Court Guest List
+											provider = { "i", 179958 },	-- Ember Court Guest List
+										}),
 									},
 								}),
 								q(60339, {	-- The Ember Court (Honored)
@@ -1683,7 +1989,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 28.0, 43.1, REVENDRETH },
 									isDaily = true,	-- according to the API
 									groups = {
-										i(179958),	-- Ember Court Guest List (QI!)
+										objective(7, {	-- 0/1 Ember Court Guest List
+											provider = { "i", 179958 },	-- Ember Court Guest List
+										}),
 									},
 								}),
 								q(61896, {	-- Undercover Security
@@ -1691,9 +1999,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 32.0, 41.6, REVENDRETH },
 									minReputation = { FACTION_THE_EMBER_COURT, REVERED },
 									groups = {
-										i(182363),	-- Enchanted Trickster Dust (QI!)
+										objective(1, {	-- 0/1 The Everyday Assassin
+											provider = { "i", 182364 },	-- The Everyday Assassin
+										}),
+										objective(2, {	-- 0/20 Enchanted Trickster Dust
+											provider = { "i", 182363 },	-- Enchanted Trickster Dust
+										}),
 										i(181530),	-- Stock: Greeting Kits (EC!)
-										i(182364),	-- The Everyday Assassin (QI!)
 									},
 								}),
 							},
@@ -1717,11 +2029,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183861 },	-- The Winter Cycle: A Collection of Ardenweald Etiquettes and Parables
+									groups = {
+										objective(1, {	-- 0/1 The Winter Cycle: A Collection of Ardenweald Etiquettes and Parables
+											provider = { "i", 183861 },	-- The Winter Cycle: A Collection of Ardenweald Etiquettes and Parables
+										}),
+									},
 								}),
 								q(62207, {	-- Bastion Etiquette
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183863 },	-- The Proper Path and Etiquette for Aspirants
+									groups = {
+										objective(1, {	-- 0/1 The Proper Path and Etiquette for Aspirants
+											provider = { "i", 183863 },	-- The Proper Path and Etiquette for Aspirants
+										}),
+									},
 								}),
 								q(64340, {	-- Bewitching
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
@@ -1766,8 +2088,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 157846 },	-- Rendle
 									coord = { 72.5, 73.2, REVENDRETH },
 									groups = {
+										objective(1, {	-- 0/1 Kaja'Extreme thrown into bubbling muck pool
+											provider = { "i", 182301 },	-- Kaja-Infused Dredger Mix
+										}),
 										i(182683),	-- Dredger Butler (PET!)
-										i(182301),	-- Kaja-Infused Dredger Mix (QI!)
 									},
 								}),
 								q(62180, {	-- Green Muck Dye
@@ -1786,6 +2110,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 157846 },	-- Rendle
 									coord = { 72.5, 73.2, REVENDRETH },
+									groups = {
+										objective(2, {	-- 0/1 Talk to your new butler
+											provider = { "n", 172854 },	-- Dredger Butler <Battle Pet>
+										}),
+									},
 								}),
 								q(62173, {	-- Long Sleeved Doublet
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
@@ -1804,6 +2133,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183860 },	-- The Death March: An Introduction to Maldraxxi Etiquette
+									groups = {
+										objective(1, {	-- 0/1 The Death March: An Introduction to Maldraxxi Etiquette
+											provider = { "i", 183860 },	-- The Death March: An Introduction to Maldraxxi Etiquette
+										}),
+									},
 								}),
 								q(62221, {	-- My Own Death Pony!
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
@@ -1859,6 +2193,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "i", 183862 },	-- A Proper Soiree: A detailed account of Venthyr Etiquette by Theotar
+									groups = {
+										objective(1, {	-- 0/1 A Proper Soiree: A detailed account of Venthyr Etiquette by Theotar
+											provider = { "i", 183862 },	-- A Proper Soiree: A detailed account of Venthyr Etiquette by Theotar
+										}),
+									},
 								}),
 							},
 						}),
@@ -1930,8 +2269,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 171933 },	-- Alexandros Mograine
 									coord = { 50.3, 67.4, MALDRAXXUS },
 									groups = {
-										i(181160),	-- Ossein Battleaxe (QI!)
-										i(181161),	-- Ossein Staff (QI!)
+										objective(1, {	-- 0/9 Ossein Staff
+											provider = { "i", 181161 },	-- Ossein Staff
+											coord = { 31.2, 41.8, MALDRAXXUS },
+											cr = 161928,	-- Ossein Boneshaper
+										}),
+										objective(2, {	-- 0/3 Ossein Battleaxe
+											provider = { "i", 181160 },	-- Ossein Battleaxe
+											coord = { 27.4, 47.8, MALDRAXXUS },
+											cr = 160264,	-- Ossein Strongarm
+										}),
 										i(176115),	-- RSVP: Alexandros Mograine
 									},
 								}),
@@ -1940,6 +2287,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 171319 },	-- Hunt-Captain Korayn
 									coord = { 50.8, 70.4, ARDENWEALD },
 									groups = {
+										objective(1, {	-- 0/3 Gorm Egg Tender slain
+											providers = {
+												{ "n", 171328 },	-- Gorm Egg Tender
+												{ "n", 171365 },	-- Gorm Egg Tender
+												{ "n", 171366 },	-- Gorm Egg Tender
+												{ "n", 171367 },	-- Gorm Egg Tender
+											},
+											coords = {
+												{ 50.8, 76.4, ARDENWEALD },
+												{ 53.2, 78.4, ARDENWEALD },
+												{ 51.4, 80.0, ARDENWEALD },
+											},
+										}),
+										objective(3, {	-- 0/12 Gormhive Gorm slain
+											providers = {
+												{ "n", 163316 },	-- Gorm Rampager
+												{ "n", 171370 },	-- Ravenous Larva
+												{ "n", 171369 },	-- Ravenous Larva
+												{ "n", 171392 },	-- Ravenous Larva
+											},
+											coords = {
+												{ 51.4, 75.2, ARDENWEALD },
+												{ 54.0, 76.4, ARDENWEALD },
+												{ 51.6, 79.2, ARDENWEALD },
+												{ 50.8, 76.4, ARDENWEALD },
+											},
+										}),
 										i(176116),	-- RSVP: Hunt-Captain Korayn
 									},
 								}),
@@ -2013,6 +2387,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 168445 },	-- Baroness Vashj
 									isDaily = true,
 									groups = {
+										objective(1, {	-- 0/4 Shrouded Necromancer Head
+											providers = {
+												{ "i", 180296 },	-- Shrouded Necromancer Head
+												{ "o", 349073 },	-- Dripping Candle
+											},
+											coord = { 41.2, 58.7, REVENDRETH },
+											cr = 170405,	-- Shrouded Necromancer
+										}),
 										i(180296),	-- Shrouded Necromancer Head
 									},
 								}),
@@ -2044,10 +2426,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 162487 },	-- Baroness Vashj
 									coord = { 67.6, 45.9, MALDRAXXUS },
 									groups = {
-										i(180846),	-- Colossal Feaster's Head (QI!)
-										i(180850),	-- Morbid Boneguard's Head (QI!)
-										i(180849),	-- Soul-Rotted Flesh Head (QI!)
-										i(180848),	-- Steelskin Linebreaker's Head (QI!)
+										objective(1, {	-- 0/1 Colossal Feaster's Head
+											provider = { "i", 180846 },	-- Colossal Feaster's Head
+											coord = { 46.6, 32.6, MALDRAXXUS },
+											cr = 166728,	-- Colossal Feaster
+										}),
+										objective(2, {	-- 0/1 Steelskin Linebreaker's Head
+											provider = { "i", 180848 },	-- Steelskin Linebreaker's Head
+											crs = {
+												160479,	-- Steelskin Linebreaker
+												166728,	-- Colossal Feaster
+											},
+										}),
+										objective(3, {	-- 0/1 Soul-Rotted Flesh Head
+											provider = { "i", 180849 },	-- Soul-Rotted Flesh Head
+											crs = {
+												158642,	-- Soul-Rotted Flesh
+												160479,	-- Steelskin Linebreaker
+											},
+										}),
+										objective(4, {	-- 0/1 Morbid Boneguard's Head
+											provider = { "i", 180850 },	-- Morbid Boneguard's Head
+											crs = {
+												158642,	-- Soul-Rotted Flesh
+												168266,	-- Morbid Boneguard
+											},
+										}),
 										i(176097),	-- RSVP: Baroness Vashj
 									},
 								}),
@@ -2056,10 +2460,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 172098 },	-- Lady Moonberry
 									coord = { 48.9, 51.0, ARDENWEALD },
 									groups = {
-										i(181251),	-- Blooming Lasher Spur (QI!)
-										i(181250),	-- Gorm Pheromone Gland (QI!)
-										i(176112),	-- RSVP: Lady Moonberry
-										o(355807, {	-- Silverheart Vines
+										objective(1, {	-- 0/3 Silverheart Vine Leaves
+											providers = {
+												{ "i", 181252 },	-- Silverheart Vine Leaves
+												{ "o", 355807 },	-- Silverheart Vines
+											},
 											coords = {
 												{ 47.7, 39.4, ARDENWEALD },
 												{ 48.2, 40.6, ARDENWEALD },
@@ -2069,8 +2474,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												{ 50.5, 39.4, ARDENWEALD },
 												{ 50.5, 41.4, ARDENWEALD },
 											},
-											groups = { i(181252) },	-- Silverheart Vine Leaves (QI!)
 										}),
+										objective(2, {	-- 0/9 Blooming Lasher Spur
+											provider = { "i", 181251 },	-- Blooming Lasher Spur
+											coord = { 50.0, 28.6, ARDENWEALD },
+											cr = 170449,	-- Lurking Lasher
+										}),
+										objective(3, {	-- 0/1 Gorm Pheromone Gland
+											provider = { "i", 181250 },	-- Gorm Pheromone Gland
+											coord = { 49.8, 76.4, ARDENWEALD },
+											cr = 172120,	-- Gorm Matriarch
+										}),
+										i(176112),	-- RSVP: Lady Moonberry
 									},
 								}),
 								q(61173, {	-- RSVP: Mikanikos
@@ -2088,9 +2503,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 171106 },	-- The Countess
 									coord = { 58.0, 27.4, REVENDRETH },
 									groups = {
-										o(354185, {	-- House Iremoore Formal Wear
+										objective(1, {	-- 0/1 House Iremoore Disguise
+											providers = {
+												{ "i", 180497 },	-- House Iremoore Disguise
+												{ "o", 354185 },	-- House Iremoore Formal Wear
+											},
 											coord = { 56.0, 35.5, REVENDRETH },
-											groups = { i(180497) },	-- House Iremoore Disguise (QI!)
 										}),
 										i(176114),	-- RSVP: The Countess
 									},

@@ -97,6 +97,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(63067, {	-- Root Restoration
 									provider = { "n", 165702 },	-- Zayhad, The Builder
 									coord = { 39.6, 55.0, THE_ROOTS },
+									groups = {
+										objective(1, {	-- 0/1 Anima Conductor activated
+											provider = { "o", 364974 },	-- Fae Scroll
+											coord = { 45.9, 64.7, THE_ROOTS },
+										}),
+									},
 								}),
 								q(60723, {	-- The Roots Thirst
 									sourceQuests = { 63067 },	-- Root Restoration
@@ -175,70 +181,482 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(62160, {	-- A Bundle of Lilies
 									provider = { "n", 173277 },	-- Teendynneetll
 									groups = {
-										i(182659),	-- Night Lilly (QI!)
+										objective(1, {	-- 0/10 Night Lilly
+											provider = { "i", 182659 },	-- Night Lilly
+										}),
 									},
 								}),
 								q(62224, {	-- A Thread of Hope
 									provider = { "n", 173277 },	-- Teendynneetll
 									groups = {
-										i(183041),	-- Anima-Infused Silk (QI!)
+										objective(1, {	-- 0/13 Anima-Infused Silk
+											provider = { "i", 183041 },	-- Anima-Infused Silk
+										}),
 									},
 								}),
 								q(62188, {	-- Catch A Star
 									provider = { "n", 173277 },	-- Teendynneetll
+									groups = {
+										objective(1, {	-- 0/13 Glittering Starfly captured
+											provider = { "n", 173643 },	-- Glittering Starfly
+										}),
+									},
 								}),
 								q(61875, {	-- Doing the Dew
 									provider = { "n", 173277 },	-- Teendynneetll
 									groups = {
-										i(182333),	-- Thistledrop Dew (QI!)
+										objective(1, {	-- 0/30 Thistledrop Dew
+											provider = { "i", 182333 },	-- Thistledrop Dew
+										}),
 									},
 								}),
 								q(61950, {	-- Hunting the Wilds
 									provider = { "n", 173282 },	-- Guardian Dazzlewing
 									groups = {
-										i(182387),	-- Feral Anima (QI!)
+										objective(1, {	-- 0/10 Feral Anima
+											provider = { "i", 182387 },	-- Feral Anima
+											crs = {
+												165907,	-- Runestag
+												170145,	-- Runestag
+												170206,	-- Runestag
+												170853,	-- Highland Bull
+												170856,	-- Highland Runestag
+												172934,	-- Wildbough Runestag
+												172943,	-- Wildbough Juvenile
+											},
+										}),
 									},
 								}),
 								q(61968, {	-- Just Wing It
 									provider = { "n", 173282 },	-- Guardian Dazzlewing
 									groups = {
-										i(182450),	-- Perfect Ardenmoth Wing Scale (QI!)
+										objective(1, {	-- 0/28 Perfect Ardenmoth Wing Scale
+											provider = { "i", 182450 },	-- Perfect Ardenmoth Wing Scale
+											crs = {
+												169742,	-- Vibrant Ardenmoth
+												169798,	-- Illusory Ardenmoth
+												170730,	-- Withering Ardenmoth
+												170769,	-- Withering Ardenmoth
+												170859,	-- Silentwing Ardenmoth
+												172945,	-- Sunrise Glitterwing
+												172979,	-- Honeydew Sporeflutterer
+												174713,	-- Twilight Glitterwing
+											},
+										}),
 									},
 								}),
 								q(62081, {	-- Return Those Animacones!
 									provider = { "n", 173282 },	-- Guardian Dazzlewing
 									groups = {
-										i(182619),	-- Looted Animacone (QI!)
+										objective(1, {	-- 0/44 Looted Animacone
+											provider = { "i", 182619 },	-- Looted Animacone
+										}),
 									},
 								}),
 								q(62155, {	-- Runestone Roundup
 									provider = { "n", 173282 },	-- Guardian Dazzlewing
 									groups = {
-										i(182647),	-- Runestone Spike (QI!)
+										objective(1, {	-- 0/18 Runestone Spike
+											provider = { "i", 182647 },	-- Runestone Spike
+										}),
 									},
 								}),
 								q(62057, {	-- Those Who Hunger
 									provider = { "n", 173282 },	-- Guardian Dazzlewing
+									groups = {
+										objective(1, {	-- 0/20 Gorm slain
+											providers = {
+												{ "n", 158364 },	-- Gorm Ravener
+												{ "n", 158952 },	-- Gorm Spitter
+												{ "n", 159011 },	-- Gloober
+												{ "n", 159842 },	-- Gorm Ambusher
+												{ "n", 160023 },	-- Gloober
+												{ "n", 160076 },	-- Gorm Borer
+												{ "n", 160308 },	-- Ravenous Gorm
+												{ "n", 160312 },	-- Gormling Burrower
+												{ "n", 160854 },	-- Gorm Queen
+												{ "n", 163185 },	-- Evolved Battlemite
+												{ "n", 163189 },	-- Contaminated Matriarch
+												{ "n", 163395 },	-- Rootstinger Drone
+											},
+										}),
+										objective(2, {	-- 0/1 Dustwilt Needler
+											provider = { "n", 170847 },	-- Dustwilt  Needler
+											coord = { 26.6, 58.8, ARDENWEALD },
+										}),
+										objective(3, {	-- 0/1 Gorm Egg Tender
+											provider = { "n", 171328 },	-- Gorm Egg Tender
+											coord = { 50.8, 76.4, ARDENWEALD },
+										}),
+										objective(4, {	-- 0/1 Ravenous Larva
+											provider = { "n", 171369 },	-- Ravenous Larva
+											coord = { 51.6, 79.2, ARDENWEALD },
+										}),
+										objective(5, {	-- 0/1 Thrashspine
+											provider = { "n", 172082 },	-- Thrashspine
+											coord = { 22.8, 64.6, ARDENWEALD },
+										}),
+										objective(6, {	-- 0/1 Gormling
+											provider = { "n", 173520 },	-- Gormling
+											coord = { 65.2, 38.6, ARDENWEALD },
+										}),
+										objective(7, {	-- 0/1 Gorm Devourer
+											provider = { "n", 158945 },	-- Gorm Devourer
+										}),
+										objective(8, {	-- 0/1 Gorm Hardshell
+											provider = { "n", 158954 },	-- Gorm Hardshell
+										}),
+										objective(9, {	-- 0/1 Gloober
+											provider = { "n", 159013 },	-- Gloober
+											coord = { 63.2, 30.8, ARDENWEALD },
+										}),
+										objective(10, {	-- 0/1 Gorm Burrower
+											provider = { "n", 159843 },	-- Gorm Burrower
+										}),
+										objective(11, {	-- 0/1 Gorm Matriarch
+											provider = { "n", 160070 },	-- Gorm Matriarch
+											coord = { 62.4, 27.6, ARDENWEALD },
+										}),
+										objective(12, {	-- 0/1 Gorm Matriarch
+											provider = { "n", 160143 },	-- Gorm Matriarch
+											coord = { 62.2, 33.6, ARDENWEALD },
+										}),
+										objective(13, {	-- 0/1 Gorm Hulk
+											provider = { "n", 160309 },	-- Gorm Hulk
+										}),
+										objective(14, {	-- 0/1 Gormling Larva
+											provider = { "n", 160313 },	-- Gormling Larva
+										}),
+										objective(15, {	-- 0/1 Usula
+											provider = { "n", 160855 },	-- Usula <The Consumer>
+										}),
+										objective(16, {	-- 0/1 Gorm Secretor
+											provider = { "n", 163186 },	-- Gorm Secretor
+											coord = { 53.6, 75.8, ARDENWEALD },
+										}),
+										objective(17, {	-- 0/1 Gorm Rampager
+											provider = { "n", 163316 },	-- Gorm Rampager
+											coord = { 51.4, 75.2, ARDENWEALD },
+										}),
+										objective(18, {	-- 0/1 Gorm Encroacher
+											provider = { "n", 163433 },	-- Gorm Encroacher
+											coord = { 55.0, 70.2, ARDENWEALD },
+										}),
+										objective(19, {	-- 0/1 Dustwilt Scythehorn
+											provider = { "n", 163992 },	-- Dustwilt Scythehorn
+											coord = { 20.8, 63.0, ARDENWEALD },
+										}),
+										objective(20, {	-- 0/1 Darkwarren Bulwark
+											provider = { "n", 164037 },	-- Darkwarren Bulwark
+											coord = { 55.4, 49.8, ARDENWEALD },
+										}),
+										objective(21, {	-- 0/1 Bloodraged Spitter
+											provider = { "n", 164642 },	-- Bloodraged Spitter
+										}),
+										objective(22, {	-- 0/1 Feederfly
+											provider = { "n", 165224 },	-- Feederfly
+											coord = { 72.8, 30.2, ARDENWEALD },
+										}),
+										objective(23, {	-- 0/1 Egg-Tender Erys
+											provider = { "n", 165401 },	-- Egg-Tender Erys
+											coord = { 44.6, 24.0, ARDENWEALD },
+										}),
+										objective(24, {	-- 0/1 Roving Gladechewer
+											provider = { "n", 165912 },	-- Roving Gladechewer
+											coord = { 65.2, 56.4, ARDENWEALD },
+										}),
+										objective(25, {	-- 0/1 Rootstinger Warrior
+											provider = { "n", 168008 },	-- Rootstinger Warrior
+											coord = { 51.0, 72.6, ARDENWEALD },
+										}),
+										objective(26, {	-- 0/1 Contender Brahn
+											provider = { "n", 169042 },	-- Contender Brahn
+											coord = { 51.4, 75.4, ARDENWEALD },
+										}),
+										objective(27, {	-- 0/1 Gormling Borer
+											provider = { "n", 170867 },	-- Gormling Borer
+										}),
+										objective(28, {	-- 0/1 Gorm Egg Tender
+											provider = { "n", 171365 },	-- Gorm Egg Tender
+										}),
+										objective(29, {	-- 0/1 Ravenous Larva
+											provider = { "n", 171370 },	-- Ravenous Larva
+											coord = { 54.0, 76.4, ARDENWEALD },
+										}),
+										objective(30, {	-- 0/1 Goregullet
+											provider = { "n", 172083 },	-- Goregullet
+											coord = { 18.4, 63.4, ARDENWEALD },
+										}),
+										objective(31, {	-- 0/1 Wayward Gormling
+											provider = { "n", 173521 },	-- Wayward Gormling
+											coord = { 67.6, 34.6, ARDENWEALD },
+										}),
+										objective(32, {	-- 0/1 Wild Gormling
+											provider = { "n", 158946 },	-- Wild Gormling
+											coord = { 67.4, 32.4, ARDENWEALD },
+										}),
+										objective(33, {	-- 0/1 Docile Gormling
+											provider = { "n", 158967 },	-- Docile Gormling
+											coord = { 65.6, 38.6, ARDENWEALD },
+										}),
+										objective(34, {	-- 0/1 Agitated Gorm
+											provider = { "n", 159016 },	-- Agitated Gorm
+										}),
+										objective(35, {	-- 0/1 Glutted Tunnelchewer
+											provider = { "n", 159844 },	-- Glutted Tunnelchewer
+										}),
+										objective(36, {	-- 0/1 Gorm Slicer
+											provider = { "n", 160074 },	-- Gorm Slicer
+											coord = { 60.0, 31.4, ARDENWEALD },
+										}),
+										objective(37, {	-- 0/1 Gorm Matriarch
+											provider = { "n", 160145 },	-- Gorm Matriarch
+										}),
+										objective(38, {	-- 0/1 Gnashmaw the Broodqueen
+											provider = { "n", 160310 },	-- Gnashmaw the Broodqueen
+										}),
+										objective(39, {	-- 0/1 Enticed Gorm
+											provider = { "n", 160531 },	-- Enticed Gorm
+										}),
+										objective(40, {	-- 0/1 Deeptunnel Matriarch
+											provider = { "n", 160856 },	-- Deeptunnel Matriarch
+										}),
+										objective(41, {	-- 0/1 Distressed Gormling
+											provider = { "n", 163187 },	-- Distressed Gormling
+										}),
+										objective(42, {	-- 0/1 Rootstinger Warbug
+											provider = { "n", 163322 },	-- Rootstinger Warbug
+											coord = { 55.4, 69.4, ARDENWEALD },
+										}),
+										objective(43, {	-- 0/1 Gorm Gluespitter
+											provider = { "n", 163468 },	-- Gorm Gluespitter
+										}),
+										objective(44, {	-- 0/1 Dustwilt Gorger
+											provider = { "n", 163994 },	-- Dustwilt Gorger
+											coord = { 23.4, 64.0, ARDENWEALD },
+										}),
+										objective(45, {	-- 0/1 Darkwarren Spitter
+											provider = { "n", 164038 },	-- Darkwarren Spitter
+											coord = { 55.4, 49.6, ARDENWEALD },
+										}),
+										objective(46, {	-- 0/1 Tame Gormling
+											provider = { "n", 164727 },	-- Tame Gormling
+											coord = { 64.6, 19.4, ARDENWEALD },
+										}),
+										objective(47, {	-- 0/1 Gorm Needler
+											provider = { "n", 165225 },	-- Gorm Needler
+										}),
+										objective(48, {	-- 0/1 Buzzkill
+											provider = { "n", 165404 },	-- Buzzkill
+											coord = { 50.4, 26.2, ARDENWEALD },
+										}),
+										objective(49, {	-- 0/1 Darkwarren Ravager
+											provider = { "n", 166179 },	-- Darkwarren Ravager
+											coord = { 55.8, 48.0, ARDENWEALD },
+										}),
+										objective(50, {	-- 0/1 Wayward Gormling
+											provider = { "n", 168254 },	-- Wayward Gormling
+											coord = { 64.0, 42.6, ARDENWEALD },
+										}),
+										objective(51, {	-- 0/1 Contender Melia
+											provider = { "n", 169043 },	-- Contender Melia
+											coord = { 52.0, 75.6, ARDENWEALD },
+										}),
+										objective(52, {	-- 0/1 War-gorm
+											provider = { "n", 170933 },	-- War-gorm
+											coord = { 27.6, 56.2, ARDENWEALD },
+										}),
+										objective(53, {	-- 0/1 Gorm Egg Tender
+											provider = { "n", 171366 },	-- Gorm Egg Tender
+											coord = { 53.2, 78.4, ARDENWEALD },
+										}),
+										objective(54, {	-- 0/1 Ravenous Larva
+											provider = { "n", 171392 },	-- Ravenous Larva
+											coord = { 50.8, 76.4, ARDENWEALD },
+										}),
+										objective(55, {	-- 0/1 Gormling
+											provider = { "n", 172175 },	-- Gormling
+											coord = { 65.2, 38.6, ARDENWEALD },
+										}),
+										objective(56, {	-- 0/1 Gormling
+											provider = { "n", 173528 },	-- Gormling
+											coord = { 67.4, 34.0, ARDENWEALD },
+										}),
+										objective(57, {	-- 0/1 Gorm Hulk
+											provider = { "n", 158948 },	-- Gorm Hulk
+											coord = { 60.0, 43.2, ARDENWEALD },
+										}),
+										objective(58, {	-- 0/1 Gorged Gormling
+											provider = { "n", 158981 },	-- Gorged Gormling
+										}),
+										objective(59, {	-- 0/1 Enthralled Gorm
+											provider = { "n", 159693 },	-- Enthralled Gorm
+											coord = { 68.8, 35.0, ARDENWEALD },
+										}),
+										objective(60, {	-- 0/1 Gorm Matriarch
+											provider = { "n", 159845 },	-- Gorm Matriarch
+											coord = { 62.8, 32.6, ARDENWEALD },
+										}),
+										objective(61, {	-- 0/1 Gorm Spewer
+											provider = { "n", 160075 },	-- Gorm Spewer
+											coord = { 63.0, 30.4, ARDENWEALD },
+										}),
+										objective(62, {	-- 0/1 Gorm Slicer
+											provider = { "n", 160307 },	-- Gorm Slicer
+										}),
+										objective(63, {	-- 0/1 Spitscar the Flesh-Melter
+											provider = { "n", 160311 },	-- Spitscar the Flesh-Melter
+										}),
+										objective(64, {	-- 0/1 Wayward Gormling
+											provider = { "n", 160713 },	-- Wayward Gormling
+											coord = { 71.8, 34.0, ARDENWEALD },
+										}),
+										objective(65, {	-- 0/1 Young Matriarch
+											provider = { "n", 161971 },	-- Young Matriarch
+											coord = { 47.0, 55.0, ARDENWEALD },
+										}),
+										objective(66, {	-- 0/1 Gormboar
+											provider = { "n", 163188 },	-- Gormboar
+										}),
+										objective(67, {	-- 0/1 Gormbore
+											provider = { "n", 163370 },	-- Gormbore
+											coord = { 54.0, 76.0, ARDENWEALD },
+										}),
+										objective(68, {	-- 0/1 Dustwilt Mite
+											provider = { "n", 163987 },	-- Dustwilt Mite
+											coord = { 22.4, 61.8, ARDENWEALD },
+										}),
+										objective(69, {	-- 0/1 Darkwarren Matriarch
+											provider = { "n", 164033 },	-- Darkwarren Matriarch
+											coord = { 54.4, 45.8, ARDENWEALD },
+										}),
+										objective(70, {	-- 0/1 Chompy
+											provider = { "n", 164110 },	-- Chompy
+											coord = { 27.6, 56.2, ARDENWEALD },
+										}),
+										objective(71, {	-- 0/1 Invasive Gormling
+											provider = { "n", 164802 },	-- Invasive Gormling
+											coord = { 68.8, 22.2, ARDENWEALD },
+										}),
+										objective(72, {	-- 0/1 Egg-Tender Tiom
+											provider = { "n", 165398 },	-- Egg-Tender Tiom
+											coord = { 45.6, 25.4, ARDENWEALD },
+										}),
+										objective(73, {	-- 0/1 Gorm Harrier
+											provider = { "n", 165427 },	-- Gorm Harrier
+											coord = { 49.0, 26.6, ARDENWEALD },
+										}),
+										objective(74, {	-- 0/1 Dustwilt Reaper
+											provider = { "n", 166499 },	-- Dustwilt Reaper
+											coord = { 20.8, 63.0, ARDENWEALD },
+										}),
+										objective(75, {	-- 0/1 Gormling
+											provider = { "n", 168295 },	-- Gormling
+											coord = { 63.8, 39.6, ARDENWEALD },
+										}),
+										objective(76, {	-- 0/1 Putrid Larva
+											provider = { "n", 169805 },	-- Putrid Larva
+											coord = { 40.2, 32.0, ARDENWEALD },
+										}),
+										objective(77, {	-- 0/1 Gloober
+											provider = { "n", 171148 },	-- Gloober
+											coord = { 63.2, 30.8, ARDENWEALD },
+										}),
+										objective(78, {	-- 0/1 Gorm Egg Tender
+											provider = { "n", 171367 },	-- Gorm Egg Tender
+											coord = { 51.4, 80.0, ARDENWEALD },
+										}),
+										objective(79, {	-- 0/1 Angry Egg-Tender
+											provider = { "n", 171827 },	-- Angry Egg-Tender
+											coord = { 58.0, 29.4, ARDENWEALD },
+										}),
+										objective(80, {	-- 0/1 Burrowing Gormling
+											provider = { "n", 173074 },	-- Burrowing Gormling
+											coord = { 61.4, 37.6, ARDENWEALD },
+										}),
+										objective(81, {	-- 0/1 Izik the Dissolver
+											provider = { "n", 173940 },	-- Izik the Dissolver
+											coord = { 47.4, 20.6, ARDENWEALD },
+										}),
+									},
 								}),
 								q(61985, {	-- Wake the Sleepers
 									provider = { "n", 173277 },	-- Teendynneetll
+									groups = {
+										objective(1, {	-- 0/8 Slumbering Souls woken
+											provider = { "n", 173452 },	-- Slumbering Soul
+											coord = { 56.4, 53.2, ARDENWEALD },
+										}),
+									},
 								}),
 							})),
 							n(WORLD_QUESTS, sharedData({ isWorldQuest = true }, {
 								q(62068, {	-- Gormling Piper: Crumbled Ridge
-									i(182611),	-- Fae Flute (QI!)
+									objective(1, {	-- 0/1 Fae Flute acquired
+										providers = {
+											{ "n", 158969 },	-- Master Sha'lor <Artisan of Tirna Vaal>
+											{ "n", 160121 },	-- Master Sha'lor <Artisan of Tirna Vaal>
+										},
+										coords = {
+											{ 64.8, 38.8, ARDENWEALD },
+											{ 62.8, 36.2, ARDENWEALD },
+										},
+									}),
+									objective(2, {	-- 0/8 Burrowing Gormlings coaxed and bagged
+										provider = { "n", 173561 },	-- Burrowing Gormling
+										coord = { 70.8, 37.0, ARDENWEALD },
+									}),
+									objective(3, {	-- 0/1 Fae Flute
+										provider = { "i", 182611 },	-- Fae Flute
+									}),
 								}),
 								q(61394, {	-- Gormling Piper: Tranquil Pools
 									groups = {
-										i(181284),	-- Gormling in a Bag (QI!)
+										objective(1, {	-- 0/1 Gormling in a Bag acquired
+											provider = { "n", 172175 },	-- Gormling
+											coord = { 65.2, 38.6, ARDENWEALD },
+										}),
+										objective(2, {	-- 0/8 Wayward Gormlings knocked down and bagged
+											provider = { "n", 168254 },	-- Wayward Gormling
+											coord = { 64.0, 42.6, ARDENWEALD },
+										}),
+										objective(3, {	-- 0/1 Gormling in a Bag
+											provider = { "i", 181284 },	-- Gormling in a Bag
+										}),
 									},
 								}),
 								q(61717, {	-- Gormling Piper: Tranquil Pools
-									i(182189),	-- Fae Flute (QI!)
+									objective(1, {	-- 0/1 Fae Flute acquired
+										providers = {
+											{ "n", 158969 },	-- Master Sha'lor <Artisan of Tirna Vaal>
+											{ "n", 160121 },	-- Master Sha'lor <Artisan of Tirna Vaal>
+										},
+										coords = {
+											{ 64.8, 38.8, ARDENWEALD },
+											{ 62.8, 36.2, ARDENWEALD },
+										},
+									}),
+									objective(2, {	-- 0/8 Burrowing Gormlings coaxed and bagged
+										provider = { "n", 173074 },	-- Burrowing Gormling
+										coord = { 61.4, 37.6, ARDENWEALD },
+									}),
+									objective(3, {	-- 0/1 Fae Flute
+										provider = { "i", 182189 },	-- Fae Flute
+									}),
 								}),
 								q(62051, {	-- Gormling Toss: Spirit Glen
+									objective(1, {	-- 0/1 Gormling in a Bag acquired
+										provider = { "n", 173520 },	-- Gormling
+										coord = { 65.2, 38.6, ARDENWEALD },
+									}),
+									objective(2, {	-- 0/8 Wayward Gormlings knocked down and bagged
+										provider = { "n", 173521 },	-- Wayward Gormling
+										coord = { 67.6, 34.6, ARDENWEALD },
+									}),
+									objective(3, {	-- 0/1 Gormling in a Bag
+										provider = { "i", 182600 },	-- Gormling in a Bag
+									}),
 									i(184487),	-- Gormling in a Bag (TOY!)
-									i(182600),	-- Gormling in a Bag (QI!)
 								}),
 							})),
 						}),

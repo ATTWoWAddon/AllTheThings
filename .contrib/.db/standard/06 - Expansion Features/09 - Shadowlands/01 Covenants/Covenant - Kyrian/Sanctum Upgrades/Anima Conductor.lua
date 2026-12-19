@@ -22,6 +22,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(57901, {	-- All That Remains
 									provider = { "n", 167745 },	-- Haephus
 									coord = { 42.6, 53.1, ARCHONS_RISE },
+									groups = {
+										objective(1, {	-- 0/1 Anima Conductor activated
+											provider = { "o", 364934 },	-- Elysian Scroll
+											coord = { 38.6, 67.2, ARCHONS_RISE },
+										}),
+									},
 								}),
 								q(57903, {	-- Power in the Sky
 									sourceQuests = { 57901 },	-- All That Remains
@@ -72,13 +78,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 171671 },	-- Kofi
 									coord = { 50.3, 21.4, BASTION },
 									groups = {
-										i(180897),	-- Firstborne's Light (QI!)
+										objective(1, {	-- 0/15 Firstborne's Light
+											provider = { "i", 180897 },	-- Firstborne's Light
+										}),
 									},
 								}),
 								q(61209, {	-- A Somber Melody
 									provider = { "n", 171677 },	-- Forgelite Selene
 									coord = { 50.2, 21.3, BASTION },
 									groups = {
+										objective(1, {	-- 0/15 Kyrian echoes dissipated
+											providers = {
+												{ "n", 171826 },	-- Wandering Reflection
+												{ "n", 171845 },	-- Wandering Reflection
+											},
+											coords = {
+												{ 49.8, 24.8, BASTION },
+												{ 47.8, 26.2, BASTION },
+											},
+										}),
 										i(180990),	-- Eonian Lyre (QI!)
 									},
 								}),
@@ -86,47 +104,98 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 171671 },	-- Kofi
 									coord = { 50.3, 21.4, BASTION },
 									groups = {
-										i(180946),	-- Blessed Armament (QI!)
+										objective(1, {	-- 0/20 Blessed Armament
+											provider = { "i", 180946 },	-- Blessed Armament
+										}),
 									},
 								}),
 								q(61146, {	-- Manifesting Power
 									provider = { "n", 171677 },	-- Forgelite Selene
 									coord = { 50.2, 21.3, BASTION },
+									groups = {
+										objective(1, {	-- 0/15 Condensed Essence
+											provider = { "i", 180785 },	-- Condensed Essence
+											crs = {
+												156364,	-- Congealed Pride
+												156434,	-- Crippling Pride
+												157558,	-- Rising Despair
+												157560,	-- Congealed Doubt
+												158628,	-- Clinging Memory
+												158629,	-- Bitter Memory
+												165720,	-- Coalesced Fury
+												171008,	-- Unstable Memory
+											},
+										}),
+									},
 								}),
 								q(61182, {	-- Pollen Your Weight
 									provider = { "n", 171671 },	-- Kofi
 									coord = { 50.3, 21.4, BASTION },
 									groups = {
-										i(180851),	-- Twirlpetal Pollen (QI!)
+										objective(1, {	-- 0/30 Twirlpetal Pollen
+											provider = { "i", 180851 },	-- Twirlpetal Pollen
+										}),
 									},
 								}),
 								q(61166, {	-- Reduce, Reuse, Recycle
 									provider = { "n", 171671 },	-- Kofi
 									coord = { 50.3, 21.4, BASTION },
 									groups = {
-										i(180830),	-- Resonant Alloy (QI!)
+										objective(1, {	-- 0/20 Resonant Alloy
+											providers = {
+												{ "i", 180830 },	-- Resonant Alloy
+												{ "o", 355361 },	-- Gilded Gauntlet
+												{ "o", 355362 },	-- Discarded Spaulder
+												{ "o", 355363 },	-- Incomplete Sigil
+												{ "o", 355364 },	-- Goliath Chestguard
+											},
+											coords = {
+												{ 51.5, 19.0, BASTION },
+												{ 51.0, 18.4, BASTION },
+												{ 51.5, 17.3, BASTION },
+												{ 50.0, 16.9, BASTION },
+											},
+										}),
 									},
 								}),
 								q(61159, {	-- Signs of Demise
 									provider = { "n", 171676 },	-- Galakamos
 									coord = { 50.4, 21.2, BASTION },
 									groups = {
-										i(180816),	-- Forsworn Insignia (QI!)
+										objective(1, {	-- 0/20 Forsworn Insignia
+											providers = {
+												{ "i", 180816 },	-- Forsworn Insignia
+												{ "o", 344588 },	-- Stewart's Stewpendous Stew
+											},
+											coord = { 41.4, 49.1, BASTION },
+										}),
 									},
 								}),
 								q(61157, {	-- Straight to the Point
 									provider = { "n", 171676 },	-- Galakamos
 									coord = { 50.4, 21.2, BASTION },
+									groups = {
+										objective(1, {	-- 0/12 Elysian Horn
+											provider = { "i", 180809 },	-- Elysian Horn
+										}),
+									},
 								}),
 								q(61196, {	-- The Secret Ingredient
 									provider = { "n", 171677 },	-- Forgelite Selene
 									coord = { 50.2, 21.3, BASTION },
+									groups = {
+										objective(1, {	-- 0/10 Ephemeral Draught
+											provider = { "i", 180898 },	-- Ephemeral Draught
+										}),
+									},
 								}),
 								q(61156, {	-- Where There's a Quill...
 									provider = { "n", 171676 },	-- Galakamos
 									coord = { 50.4, 21.2, BASTION },
 									groups = {
-										i(180796),	-- Shimmerflight Quill (QI!)
+										objective(1, {	-- 0/30 Shimmerflight Quill
+											provider = { "i", 180796 },	-- Shimmerflight Quill
+										}),
 									},
 								}),
 							})),

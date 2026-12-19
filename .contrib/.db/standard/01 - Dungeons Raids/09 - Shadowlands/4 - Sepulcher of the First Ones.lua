@@ -952,7 +952,11 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(65764, {	-- Sepulcher of the First Ones - Heavy is the Crown [N]
 						qg = 184601,	-- Highlord Bolvar Fordragon
-						qi = 190967,	-- Mourne Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Mourne Fragment
+								provider = { "i", 190967 },	-- Mourne Fragment
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -1005,7 +1009,11 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(65763, {	-- Sepulcher of the First Ones - Heavy is the Crown [H]
 						qg = 184601,	-- Highlord Bolvar Fordragon
-						qi = 190966,	-- Mourne Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Mourne Fragment
+								provider = { "i", 190966 },	-- Mourne Fragment
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -1031,7 +1039,11 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 							184601,	-- Highlord Bolvar Fordragon
 							188683,	-- Knight of the Ebon Blade
 						},	--
-						qi = 190959,	-- Mourne Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Mourne Fragment
+								provider = { "i", 190959 },	-- Mourne Fragment
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),

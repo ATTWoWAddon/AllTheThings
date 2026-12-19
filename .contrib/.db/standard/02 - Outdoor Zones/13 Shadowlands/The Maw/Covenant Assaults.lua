@@ -187,7 +187,25 @@ maproot(SHADOWLANDS, THE_MAW, {
 			timeline = { ADDED_9_1_0 },
 			isWeekly = true,
 			groups = {
-				i(185720),	-- Draka's Battlehorn (QI!)
+				objective(4, {	-- 0/100% Summoning Ritual disrupted
+					providers = {
+						{ "n", 178395 },	-- Forge Summoner
+						{ "n", 178657 },	-- Ascendant of Flame
+						{ "n", 177938 },	-- Mawforged Construct
+						{ "n", 178417 },	-- Flameforged Colossus
+					},
+					coords = {
+						{ 34.4, 38.4, THE_MAW },
+						{ 45.0, 53.0, THE_MAW },
+					},
+				}),
+				objective(5, {	-- 0/1 Flameforged Colossus slain
+					provider = { "n", 178443 },	-- Flameforged Colossus
+					coord = { 35.8, 43.8, THE_MAW },
+				}),
+				objective(7, {	-- 0/1 Draka's Battlehorn
+					provider = { "i", 185720 },	-- Draka's Battlehorn
+				}),
 				i(185993, {	-- Ascended War Chest
 					sym = {
 						{"select","itemID",187410},	-- Death's Advance Battlefield Drape
@@ -201,46 +219,128 @@ maproot(SHADOWLANDS, THE_MAW, {
 					q(63858, {	-- Courage of the Soul
 						provider = { "n", 178227 },
 						coord = { 42.4, 44.1, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/15 Jailer's forces eliminated
+								providers = {
+									{ "n", 157824 },	-- Protector of Flame
+									{ "n", 177918 },	-- Ascendant of Flame
+									{ "n", 178645 },	-- Mawsworn Outrider
+									{ "n", 170157 },	-- Stygian Runesmith
+									{ "n", 177929 },	-- Mawsworn Myrmidon
+									{ "n", 178369 },	-- Domonous <Spreader of Flame>
+									{ "n", 178646 },	-- Flameforged Summoner
+									{ "n", 177915 },	-- Mawsworn Rager
+									{ "n", 177938 },	-- Mawforged Construct
+									{ "n", 178643 },	-- Mawsworn Outrider
+								},
+							}),
+						},
 					}),
 					q(63827, {	-- Encouraging Words
 						provider = { "n", 177900 },	-- Xandria
 						coord = { 42.7, 44.7, THE_MAW },
+						qi = 185775,	-- Codex of Renewed Vigor (PQI!)
 						groups = {
-							i(185775),	-- Codex of Renewed Vigor (QI!)
+							objective(1, {	-- 0/8 Exhausted Protector invigorated
+								provider = { "n", 177909 },	-- Exhausted Protector
+								coord = { 34.4, 39.4, THE_MAW },
+							}),
 						},
 					}),
 					q(63843, {	-- Heart and Soul
 						provider = { "n", 177226 },	-- Artemede
 						coord = { 42.3, 44.3, THE_MAW },
 						groups = {
-							i(185829),	-- Trueheart Spear (QI!)
+							objective(3, {	-- 0/6 Mawsworn Myrmidon slain
+								provider = { "n", 177929 },	-- Mawsworn Myrmidon
+								coord = { 39.0, 49.6, THE_MAW },
+							}),
+							objective(4, {	-- 0/25 Trueheart Spear
+								provider = { "i", 185829 },	-- Trueheart Spear
+							}),
 						},
 					}),
 					q(63853, {	-- Kill The Flame
 						provider = { "n", 178005 },	-- Theotar
 						coord = { 43.0, 44.5, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/1 Infernus the Infinite slain
+								provider = { "n", 178070 },	-- Infernus the Infinite
+								coord = { 36.6, 37.6, THE_MAW },
+							}),
+						},
 					});
 					q(63828, {	-- Mine's Bigger
 						provider = { "n", 177175 },	-- Mikanikos
 						coord = { 42.5, 45.0, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/1 Ride Centurion Demolisher
+								provider = { "n", 178127 },	-- Centurion Demolisher
+								coord = { 42.4, 45.8, THE_MAW },
+							}),
+							objective(2, {	-- 0/100% Jailer's Constructs destroyed
+								providers = {
+									{ "n", 178207 },	-- Construct Commander
+									{ "n", 178193 },	-- Flameforged Destroyer
+									{ "n", 178195 },	-- Mawforged Construct
+								},
+								coords = {
+									{ 42.2, 49.8, THE_MAW },
+									{ 42.0, 47.2, THE_MAW },
+									{ 40.0, 46.6, THE_MAW },
+								},
+							}),
+						},
 					}),
 					q(63829, {	-- No One Floats Down Here
 						provider = { "n", 177900 },	-- Xandria
 						coord = { 42.7, 44.7, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/8 Trapped Aspirant rescued
+								provider = { "n", 177977 },	-- Trapped Aspirant
+								coord = { 40.6, 43.8, THE_MAW },
+							}),
+						},
 					}),
 					q(63859, {	-- Saved By The Bells
 						provider = { "n", 177900 },	-- Xandria
 						coord = { 42.7, 44.7, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/1 Reinforcement Bell South
+								provider = { "n", 178250 },	-- Reinforcement Bell South
+								coord = { 37.2, 49.4, THE_MAW },
+							}),
+							objective(2, {	-- 0/1 Reinforcement Bell West
+								provider = { "n", 178275 },	-- Reinforcement Bell West
+								coord = { 33.4, 42.2, THE_MAW },
+							}),
+							objective(3, {	-- 0/1 Reinforcement Bell East
+								provider = { "n", 178274 },	-- Reinforcement Bell East
+								coord = { 39.0, 41.2, THE_MAW },
+							}),
+						},
 					}),
 					q(63864, {	-- The Dreadful Blend
 						provider = { "n", 178005 },	-- Theotar
 						coord = { 42.9, 44.4, THE_MAW },
+						groups = {
+							objective(2, {	-- 0/30 Volatile Emberspark slain
+								provider = { "n", 178486 },	-- Volatile Emberspark
+								coord = { 39.0, 40.2, THE_MAW },
+							}),
+						},
 					}),
 					q(63846, {	-- The Ember Count
 						provider = { "n", 178091 },	-- Vulca
 						coord = { 43.1, 44.3, THE_MAW },
 						groups = {
-							i(185839),	-- Soulsteel Ember (QI!)
+							objective(2, {	-- 0/4 Soulsteel Ember
+								provider = { "i", 185839 },	-- Soulsteel Ember
+							}),
+							objective(3, {	-- 0/4 Enraged Forgeshard slain
+								provider = { "n", 178055 },	-- Enraged Forgeshard
+								coord = { 35.6, 42.2, THE_MAW },
+							}),
 							ach(15041, {	-- The Zovaal Shuffle
 								coords = {
 									{ 41.8, 42.2, THE_MAW },
@@ -256,6 +356,28 @@ maproot(SHADOWLANDS, THE_MAW, {
 					q(63863, {	-- United In Pride
 						provider = { "n", 178353 },	-- Pelodis
 						coord = { 42.9, 45.5, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/1 Gatamatos slain
+								provider = { "n", 178354 },	-- Gatamatos
+								coord = { 43.0, 45.4, THE_MAW },
+							}),
+							objective(2, {	-- 0/1 Andira slain
+								provider = { "n", 178357 },	-- Andira
+								coord = { 43.0, 45.2, THE_MAW },
+							}),
+							objective(4, {	-- 0/1 Domonous slain
+								provider = { "n", 178369 },	-- Domonous <Spreader of Flame>
+								coord = { 33.0, 36.8, THE_MAW },
+							}),
+							objective(5, {	-- 0/1 Furous slain
+								provider = { "n", 178368 },	-- Furous <Ascendant of Steel>
+								coord = { 35.8, 41.8, THE_MAW },
+							}),
+							objective(6, {	-- 0/1 Malfestus slain
+								provider = { "n", 178367 },	-- Malfestus <Cage Master>
+								coord = { 44.8, 47.4, THE_MAW },
+							}),
+						},
 					}),
 				})),
 				n(SPECIAL, {
@@ -319,7 +441,20 @@ maproot(SHADOWLANDS, THE_MAW, {
 			timeline = { ADDED_9_1_0 },
 			isWeekly = true,
 			groups = {
-				i(185720),	-- Draka's Battlehorn (QI!)
+				objective(5, {	-- 0/1 Ritualist Vexicon slain
+					provider = { "n", 177551 },	-- Ritualist Vexicon
+					coord = { 23.2, 66.0, THE_MAW },
+				}),
+				objective(6, {	-- 0/1 Ritualist Asmea slain
+					provider = { "n", 177573 },	-- Ritualist Asmea
+					coord = { 26.8, 71.0, THE_MAW },
+				}),
+				objective(7, {	-- 0/1 Evelana The Dread slain
+					provider = { "n", 177529 },	-- Evelana The Dread <Harbinger of Anguish>
+				}),
+				objective(8, {	-- 0/1 Draka's Battlehorn
+					provider = { "i", 185720 },	-- Draka's Battlehorn
+				}),
 				i(185992, {	-- War Chest of the Undying Army
 					sym = {
 						{"select","itemID",187410},	-- Death's Advance Battlefield Drape
@@ -345,7 +480,11 @@ maproot(SHADOWLANDS, THE_MAW, {
 						qg = 177175,	-- Mikanikos <Forgelite Prime>
 						coord = { 37.0, 63.5, THE_MAW },
 						groups = {
-							o(367983, {	-- Anima Canister
+							objective(1, {	-- 0/5 Anima Mote
+								providers = {
+									{ "i", 185733 },	-- Anima Mote
+									{ "o", 367983 },	-- Anima Canister
+								},
 								coords = {
 									{ 31.7, 68.2, THE_MAW },
 									{ 32.9, 68.4, THE_MAW },
@@ -360,7 +499,15 @@ maproot(SHADOWLANDS, THE_MAW, {
 									{ 36.4, 65.3, THE_MAW },
 									{ 36.5, 65.3, THE_MAW },
 								},
-								groups = { i(185733) },	-- Anima Mote (QI!)
+							}),
+							objective(3, {	-- 0/100% Centurion assisted
+								providers = {
+									{ "n", 175697 },	-- Mawsworn Veteran
+									{ "n", 177623 },	-- Mawsworn Challenger
+									{ "n", 175700 },	-- Mawsworn Eviscerator
+									{ "n", 177873 },	-- Rune-hardened Eviscerator
+									{ "n", 177621 },	-- Mawsworn Myrmidon
+								},
 							}),
 						},
 					}),
@@ -368,14 +515,21 @@ maproot(SHADOWLANDS, THE_MAW, {
 						sourceQuests = { 63545 },	-- Putting A Plan Together
 						qs = 186573,	-- Defense Map (QS!)
 						groups = {
+							objective(1, {	-- 0/6 Deadsoul Pylon destroyed
+								provider = { "n", 177453 },	-- Deadsoul Pylon
+							}),
 							i(186601),	-- Quartered Ancient Ring
 						},
 					}),
 					q(63455, {	-- Dead On Their Feet
 						provider = { "n", 177076 },	-- Margrave Sin'dane
 						coord = { 33.6, 54.9, THE_MAW },
+						qi = 184876,	-- Cohesion Crystal (PQI!)
 						groups = {
-							i(184876),	-- Cohesion Crystal (QI!)
+							objective(1, {	-- 0/10 Defiant Souls bound to bodies
+								provider = { "n", 176742 },	-- Defiant Soul
+								coord = { 35.6, 56.6, THE_MAW },
+							}),
 						},
 					}),
 					q(63664, {	-- Get to the Point
@@ -386,7 +540,25 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 177072 },	-- Baroness Draka
 						coord = { 33.8, 54.8, THE_MAW },
 						groups = {
-							i(184513),	-- Containment Orb (QI!)
+							objective(1, {	-- 0/15 Mawsworn forces slain
+								providers = {
+									{ "n", 170518 },	-- Mawsworn Demolisher
+									{ "n", 175700 },	-- Mawsworn Eviscerator
+									{ "n", 177128 },	-- Mawsworn Champion
+									{ "n", 177188 },	-- Mawsworn Vanquisher
+									{ "n", 177623 },	-- Mawsworn Challenger
+									{ "n", 170634 },	-- Shadeweaver Zeris
+									{ "n", 175702 },	-- Mawsworn Neophyte
+									{ "n", 177146 },	-- Mawsworn Necrobinder
+									{ "n", 177199 },	-- Mawsworn Outrider
+									{ "n", 177857 },	-- Rune-hardened Demolisher
+									{ "n", 177899 },	-- Mawsworn Outrider
+									{ "n", 170694 },	-- Spectral Assassin
+								},
+							}),
+							objective(2, {	-- 0/1 Containment Orb
+								provider = { "i", 184513 },	-- Containment Orb
+							}),
 						},
 					}),
 					q(63621, {	-- Pulling His Chain
@@ -394,7 +566,13 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 177226 },	-- Artemede
 						coord = { 37.0, 63.3, THE_MAW },
 						groups = {
-							i(184513),	-- Containment Orb (QI!)
+							objective(1, {	-- 0/1 Keeper of Chains slain
+								provider = { "n", 177118 },	-- Keeper of Chains
+								coord = { 40.2, 60.2, THE_MAW },
+							}),
+							objective(2, {	-- 0/1 Containment Orb
+								provider = { "i", 184513 },	-- Containment Orb
+							}),
 						},
 					}),
 					q(63545, {	-- Putting A Plan Together
@@ -402,7 +580,11 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 177175 },	-- Mikanikos
 						coord = { 37.0, 63.5, THE_MAW },
 						groups = {
-							o(367965, {
+							objective(1, {	-- 0/15 Automaton Bolts
+								providers = {
+									{ "i", 185685 },	-- Automaton Bolts
+									{ "o", 367965 },	-- Automaton Bolts
+								},
 								coords = {
 									{ 35.6, 64.8, THE_MAW },
 									{ 36.4, 58.9, THE_MAW },
@@ -415,34 +597,87 @@ maproot(SHADOWLANDS, THE_MAW, {
 									{ 39.0, 65.5, THE_MAW },
 									{ 39.4, 60.4, THE_MAW },
 								},
-								groups = { i(185685) },	-- Automaton Bolts (QI!)
 							}),
-							i(184513),	-- Containment Orb (QI!)
+							objective(3, {	-- 0/1 Containment Orb
+								provider = { "i", 184513 },	-- Containment Orb
+							}),
 						},
 					}),
 					q(63669, {	-- Somebody Feed Kevin
 						provider = { "n", 163295 },	-- Plague Deviser Marileth
 						coord = { 32.9, 56.8, THE_MAW },
+						groups = {
+							objective(3, {	-- 0/100% Kevin mounted
+								providers = {
+									{ "n", 177853 },	-- Mawsworn Myrmidon
+									{ "n", 179363 },	-- Mawsworn Demolisher
+									{ "n", 177852 },	-- Mawsworn Eviscerator
+									{ "n", 177851 },	-- Mawsworn Veteran
+								},
+								coords = {
+									{ 30.0, 59.4, THE_MAW },
+									{ 32.6, 58.6, THE_MAW },
+									{ 29.6, 58.6, THE_MAW },
+									{ 32.0, 57.4, THE_MAW },
+								},
+							}),
+						},
 					}),
 					q(59004, {	-- Splash Damage
 						provider = { "n", 163295 },	-- Plague Deviser Marileth
 						coord = { 32.9, 56.8, THE_MAW },
 						groups = {
-							i(185729),	-- Anima Charged Rune (QI!)
-							i(185485),	-- Rune Remover (QI!)
+							objective(1, {	-- 0/50 Anima Charged Rune
+								providers = {
+									{ "i", 185729 },	-- Anima Charged Rune
+									{ "o", 333214 },	-- Soul Cage
+									{ "o", 367979 },	-- Anima Charged Rune
+									{ "o", 367980 },	-- Anima Charged Rune
+								},
+								coords = {
+									{ 59.0, 61.0, THE_MAW },
+									{ 30.1, 57.3, THE_MAW },
+									{ 33.2, 59.7, THE_MAW },
+								},
+								crs = {
+									170628,	-- Mawsworn Myrmidon
+									175707,	-- Mawsworn Instructor
+									176170,	-- Mawsworn Myrmidon
+									177621,	-- Mawsworn Myrmidon
+									177813,	-- Mawchained Demolisher
+									177857,	-- Rune-hardened Demolisher
+									177861,	-- Rune-hardened Instructor
+									177862,	-- Rune-hardened Myrmidon
+									177863,	-- Rune-hardened Myrmidon
+									177873,	-- Rune-hardened Eviscerator
+								},
+							}),
+							objective(3, {	-- 0/1 Rune Remover
+								provider = { "i", 185485 },	-- Rune Remover
+							}),
 						},
 					}),
 					q(63772, {	-- Waiting in the Wings
 						provider = { "n", 177072 },	-- Baroness Draka
 						coord = { 33.8, 54.8, THE_MAW },
 						groups = {
-							i(184513),	-- Containment Orb (QI!)
+							objective(1, {	-- 0/1 Containment Orb
+								provider = { "i", 184513 },	-- Containment Orb
+							}),
 						},
 					}),
 					q(63773, {	-- You and What Army
 						provider = { "n", 177072 },	-- Baroness Draka
 						coord = { 33.8, 54.8, THE_MAW },
 						groups = {
+							objective(2, {	-- 0/3 Mawchained Rampager slain
+								provider = { "n", 177833 },	-- Mawchained Rampager
+								coord = { 38.6, 65.6, THE_MAW },
+							}),
+							objective(3, {	-- 0/5 Mawchained Demolisher slain
+								provider = { "n", 177813 },	-- Mawchained Demolisher
+								coord = { 36.2, 64.2, THE_MAW },
+							}),
 							ach(15037, {	-- This Army
 								crit(52044, {	-- Cutter Fin
 									crs = { 177771 },	-- Cutter Fin
@@ -573,6 +808,26 @@ maproot(SHADOWLANDS, THE_MAW, {
 			timeline = { ADDED_9_1_0 },
 			isWeekly = true,
 			groups = {
+				objective(7, {	-- 0/1 Lord Herne rescued
+					provider = { "n", 178983 },	-- Lord Herne <The Wild Hunt>
+					coord = { 22.0, 50.6, THE_MAW },
+				}),
+				objective(8, {	-- 0/1 Bonesmith Heirmir rescued
+					provider = { "n", 178947 },	-- Bonesmith Heirmir
+					coord = { 22.8, 51.8, THE_MAW },
+				}),
+				objective(9, {	-- 0/1 Margrave Sin'dane rescued
+					provider = { "n", 178984 },	-- Margrave Sin'dane
+					coord = { 22.0, 55.0, THE_MAW },
+				}),
+				objective(10, {	-- 0/1 Thiernax rescued
+					provider = { "n", 178985 },	-- Thiernax
+					coord = { 21.4, 53.8, THE_MAW },
+				}),
+				objective(11, {	-- 0/1 Darkmist Ascendant Relyana slain
+					provider = { "n", 178877 },	-- Darkmist Ascendant Relyana
+					coord = { 19.0, 57.8, THE_MAW },
+				}),
 				i(185991, {	-- War Chest of the Wild Hunt
 					sym = {
 						{"select","itemID",187410},	-- Death's Advance Battlefield Drape
@@ -587,21 +842,78 @@ maproot(SHADOWLANDS, THE_MAW, {
 					q(63951, {	-- A Shady Place
 						provider = { "n", 178890 },	-- Margrave Sin'dane
 						coord = { 22.5, 43.2, THE_MAW },
+						qi = 187012,	-- Unbalanced Riftstone (PQI!)
 						groups = {
-							i(187012),	-- Unbalanced Riftstone (QI!)
+							objective(8, {	-- 0/8 Hungering Manifestations slain in the rift
+								provider = { "n", 178757 },	-- Hungering Manifestation
+								coord = { 21.4, 43.6, THE_MAW },
+							}),
+							objective(9, {	-- 0/4 Riftbound Vorkai freed
+								provider = { "n", 178780 },	-- Riftbound Vorkai
+							}),
 						},
 					}),
 					q(63968, {	-- Clean Out the Crucible
 						provider = { "n", 178828 },	-- Lord Herne
 						coord = { 22.4, 43.2, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/30 Crucible of the Damned enemies slain
+								providers = {
+									{ "n", 164047 },	-- Crucible Guard
+									{ "n", 175857 },	-- Crystalline Paingolem
+									{ "n", 178786 },	-- Mawsworn Soulbreaker
+									{ "n", 179283 },	-- Provoked Collector
+									{ "n", 179380 },	-- Gkeca <Herald of Regret>
+									{ "n", 169605 },	-- Mawsworn Collector
+									{ "n", 176131 },	-- Crucible Magus
+									{ "n", 178855 },	-- Lady Nalis <Will Breaker>
+									{ "n", 179217 },	-- Mawsworn Regulator
+									{ "n", 179284 },	-- Provoked Regulator
+									{ "n", 179409 },	-- Throgtu <Herald of Misery>
+									{ "n", 171179 },	-- Crucible Soulseeker
+								},
+							}),
+						},
 					}),
 					q(63973, {	-- Double Dromans
 						provider = { "n", 179067 },	-- Dreamweaver
 						coord = { 22.7, 43.7, THE_MAW },
+						groups = {
+							objective(2, {	-- 0/1 Help Droman Tashmur defeat Lord Dretnal
+								provider = { "n", 179254 },	-- Lord Dretnal <The Final Pain>
+								coord = { 16.4, 50.6, THE_MAW },
+							}),
+						},
 					}),
 					q(63952, {	-- Heavy-Handed Tactics
 						provider = { "n", 178745 },	-- Emeni
 						coord = { 22.9, 42.4, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/8 Mawsworn Soulbreaker slain
+								providers = {
+									{ "n", 178786 },	-- Mawsworn Soulbreaker
+									{ "n", 178855 },	-- Lady Nalis <Will Breaker>
+								},
+								coords = {
+									{ 22.2, 37.6, THE_MAW },
+									{ 22.8, 37.0, THE_MAW },
+								},
+							}),
+							objective(2, {	-- 0/4 Crystalline Guardian slain
+								providers = {
+									{ "n", 175857 },	-- Crystalline Paingolem
+									{ "n", 178878 },	-- Crystalline Guardian
+									{ "n", 178855 },	-- Lady Nalis <Will Breaker>
+									{ "n", 178859 },	-- Glassmaker
+								},
+								coords = {
+									{ 22.6, 36.0, THE_MAW },
+									{ 21.0, 38.6, THE_MAW },
+									{ 22.8, 37.0, THE_MAW },
+									{ 20.2, 33.4, THE_MAW },
+								},
+							}),
+						},
 					}),
 					q(63972, {	-- Just Don't Ask Me to Spell It
 						provider = { "n", 179066 },	-- Choofa
@@ -640,9 +952,15 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 178828 },	-- Lord Herne
 						coord = { 22.4, 43.3, THE_MAW },
 						groups = {
-							i(186310),	-- Dark Marrow (QI!)
-							i(186309),	-- Mawsworn Missive Scrap (QI!)
-							i(186300),	-- Mawsworn Ritual Book (QI!)
+							objective(1, {	-- 0/1 Mawsworn Ritual Book
+								provider = { "i", 186300 },	-- Mawsworn Ritual Book
+							}),
+							objective(2, {	-- 0/10 Mawsworn Missive Scrap
+								provider = { "i", 186309 },	-- Mawsworn Missive Scrap
+							}),
+							objective(3, {	-- 0/15 Dark Marrow
+								provider = { "i", 186310 },	-- Dark Marrow
+							}),
 						},
 					}),
 					q(63970, {	-- No Soul Left Behind
@@ -660,14 +978,32 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 179065 },	-- Niya
 						coord = { 22.2, 43.6, THE_MAW },
 						groups = {
-							i(186569),	-- Angry Needler Nest (QI!)
+							objective(1, {	-- 0/1 Angry Needler Nest
+								provider = { "i", 186569 },	-- Angry Needler Nest
+							}),
+							objective(3, {	-- 0/1 Gkeca, Herald of Regret slain
+								provider = { "n", 179380 },	-- Gkeca <Herald of Regret>
+								coord = { 17.4, 55.0, THE_MAW },
+							}),
+							objective(4, {	-- 0/1 Throgtu, Herald of Misery slain
+								provider = { "n", 179409 },	-- Throgtu <Herald of Misery>
+								coord = { 20.8, 52.2, THE_MAW },
+							}),
+							objective(5, {	-- 0/1 Duarri, Herald of Betrayal slain
+								provider = { "n", 179411 },	-- Duarri <Herald of Betrayal>
+								coord = { 25.8, 47.4, THE_MAW },
+							}),
 						},
 					}),
 					q(63945, {	-- The Soul Blade
 						provider = { "n", 178690 },	-- Bonesmith Heirmir
 						coord = { 22.2, 43.5, THE_MAW },
+						qi = 186097,	-- Heirmir's Runeblade (PQI!)
 						groups = {
-							i(186097),	-- Heirmir's Runeblade (QI!)
+							objective(2, {	-- 0/1 Eye of Gorgoa slain
+								provider = { "n", 178860 },	-- Eye of Gorgoa
+								coord = { 19.4, 41.8, THE_MAW },
+							}),
 						},
 					}),
 				})),
@@ -822,6 +1158,38 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 178178 },	-- Theotar
 						coord = { 29.6, 17.9, THE_MAW },
 						groups = {
+							objective(3, {	-- 0/1 Iven slain
+								provider = { "n", 179478 },	-- Iven
+								coord = { 32.6, 14.8, THE_MAW },
+							}),
+							objective(4, {	-- 0/1 Vulca slain
+								provider = { "n", 179477 },	-- Vulca
+								coord = { 27.2, 19.8, THE_MAW },
+							}),
+							objective(5, {	-- 0/1 Lost Sybille slain
+								provider = { "n", 179476 },	-- Lost Sybille
+								coord = { 31.2, 20.2, THE_MAW },
+							}),
+							objective(6, {	-- 0/1 Kael'thas Sunstrider slain
+								provider = { "n", 179475 },	-- Kael'thas Sunstrider <Lord of the Blood Elves>
+								coord = { 27.2, 18.6, THE_MAW },
+							}),
+							objective(7, {	-- 0/1 The Countess slain
+								provider = { "n", 179473 },	-- The Countess
+								coord = { 25.0, 17.4, THE_MAW },
+							}),
+							objective(8, {	-- 0/1 Archivist Fane slain
+								provider = { "n", 179471 },	-- Archivist Fane
+								coord = { 26.6, 19.8, THE_MAW },
+							}),
+							objective(9, {	-- 0/1 Laurent slain
+								provider = { "n", 179466 },	-- Laurent
+								coord = { 31.4, 14.2, THE_MAW },
+							}),
+							objective(10, {	-- 0/1 Simone slain
+								provider = { "n", 179465 },	-- Simone
+								coord = { 26.8, 14.8, THE_MAW },
+							}),
 							ach(15042, {	-- Tea for the Troubled
 								crit(52065, {	-- Simone
 									crs = { 179465 },	-- Simone
@@ -861,11 +1229,40 @@ maproot(SHADOWLANDS, THE_MAW, {
 					q(63838, {	-- Duelist's Challenge
 						provider = { "n", 178105 },	-- Nadjia the Mistblade
 						coord = { 31.5, 15.0, THE_MAW },
+						groups = {
+							objective(2, {	-- 0/1 Shackler Champion slain
+								provider = { "n", 178576 },	-- Shackler Champion
+								coord = { 25.8, 14.8, THE_MAW },
+							}),
+							objective(3, {	-- 0/1 Deadeye Champion slain
+								provider = { "n", 178575 },	-- Deadeye Champion
+								coord = { 25.8, 16.0, THE_MAW },
+							}),
+							objective(4, {	-- 0/1 Willbreaker Champion slain
+								provider = { "n", 178577 },	-- Willbreaker Champion
+								coord = { 26.0, 13.8, THE_MAW },
+							}),
+							objective(5, {	-- 0/1 Overseer Champion slain
+								provider = { "n", 178578 },	-- Overseer Champion
+								coord = { 25.0, 14.8, THE_MAW },
+							}),
+						},
 					}),
 					q(63836, {	-- Fangcrack's Fan Club
 						provider = { "n", 178112 },	-- Rendle
 						coord = { 31.2, 15.3, THE_MAW },
 						groups = {
+							objective(1, {	-- 0/12 Surprised Torghast enemies slain
+								providers = {
+									{ "n", 178125 },	-- Lumbering Creation
+									{ "n", 178143 },	-- Flameforge Master
+									{ "n", 178146 },	-- Skeletal Remains
+									{ "n", 178148 },	-- Oddly Large Mawrat
+									{ "n", 178144 },	-- Coldheart Binder
+									{ "n", 178147 },	-- Deadsoul Scavenger
+									{ "n", 178149 },	-- Mawrat
+								},
+							}),
 							ach(15043, {	-- Hoarder of Torghast
 								crs = { 178118 },	-- Fangcrack
 								coord = { 31.1, 13.0, THE_MAW },
@@ -889,6 +1286,24 @@ maproot(SHADOWLANDS, THE_MAW, {
 					q(63833, {	-- Terrorizing the Tremaculum
 						provider = { "n", 178006 },	-- Prince Renathal
 						coord = { 29.9, 17.1, THE_MAW },
+						groups = {
+							objective(1, {	-- 0/30 Tremaculum enemies slain
+								providers = {
+									{ "n", 162452 },	-- Dartanos <Flayer of Souls>
+									{ "n", 168233 },	-- Ghastly Willbreaker
+									{ "n", 171307 },	-- Grathalax <Master of Extraction>
+									{ "n", 175425 },	-- Mawsworn Darkcaster
+									{ "n", 178146 },	-- Skeletal Remains
+									{ "n", 178212 },	-- Mawsworn Soulseeker
+									{ "n", 178575 },	-- Deadeye Champion
+									{ "n", 182201 },	-- Mawsworn Darkcaster
+									{ "n", 167322 },	-- Mawsworn Shackler
+									{ "n", 168673 },	-- Starving Shadehound
+									{ "n", 171313 },	-- Willbreaker Acolyte
+									{ "n", 178013 },	-- Nascent Shade
+								},
+							}),
+						},
 					}),
 					q(63842, {	-- That's a Good Trick
 						provider = { "n", 178172 },	-- Lady Moonberry
@@ -901,7 +1316,13 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 178180 },	-- Hunt-Captain Korayn
 						coord = { 29.3, 18.1, THE_MAW },
 						groups = {
-							i(185949),	-- Korayn's Spear (QI!)
+							objective(1, {	-- 0/1 Use Korayn's Spear to ground a Mawsworn Hunter
+								provider = { "i", 185949 },	-- Korayn's Spear
+							}),
+							objective(2, {	-- 0/8 Mawsworn Skylurker slain
+								provider = { "n", 178349 },	-- Mawsworn Skylurker
+								coord = { 25.8, 21.2, THE_MAW },
+							}),
 						},
 					}),
 					q(63840, {	-- They Grow Up So Quickly
@@ -915,9 +1336,36 @@ maproot(SHADOWLANDS, THE_MAW, {
 						provider = { "n", 178066 },	-- General Draven
 						coord = { 30.0, 17.1, THE_MAW },
 						groups = {
-							i(185912),	-- Ghastly Crown (QI!)
-							i(185911),	-- Mawsworn Weapon (QI!)
-							i(185913),	-- Shade Eyes (QI!)
+							objective(1, {	-- 0/6 Mawsworn Weapon
+								provider = { "i", 185911 },	-- Mawsworn Weapon
+								crs = {
+									167322,	-- Mawsworn Shackler
+									167323,	-- Mawsworn Deadeye
+									168680,	-- Mawsworn Overseer
+									175425,	-- Mawsworn Darkcaster
+									178054,	-- Mawsworn Crusher
+									178107,	-- Mawsworn Crusher
+									178144,	-- Coldheart Binder
+									178349,	-- Mawsworn Skylurker
+									178575,	-- Deadeye Champion
+									178576,	-- Shackler Champion
+									178578,	-- Overseer Champion
+								},
+							}),
+							objective(2, {	-- 0/6 Ghastly Crown
+								provider = { "i", 185912 },	-- Ghastly Crown
+							}),
+							objective(3, {	-- 0/6 Shade Eyes
+								providers = {
+									{ "i", 185913 },	-- Shade Eyes
+									{ "o", 354937 },	-- Pain Conduit
+								},
+								coord = { 26.9, 14.8, THE_MAW },
+								crs = {
+									178789,	-- Soulstarved Shadower
+									178820,	-- Famished Darkness
+								},
+							}),
 						},
 					}),
 					q(63835, {	-- Wrath of the Party Herald

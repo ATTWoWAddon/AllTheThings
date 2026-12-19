@@ -552,8 +552,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(178554),	-- Call Chordy (QI!)
-											i(174101),	-- Valuable Salvage (QI!)
+											objective(1, {	-- 0/1 Recruit Chordy
+												provider = { "i", 178554 },	-- Call Chordy
+											}),
+											objective(2, {	-- 0/10 Valuable Salvage
+												provider = { "i", 174101 },	-- Valuable Salvage
+											}),
 										},
 									}),
 									q(62213, {	-- A Brokered Deal
@@ -565,10 +569,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										qi = 178678,	-- Call Atticus (PQI!)
 										groups = {
-											i(183119),	-- Broker Bauble (QI!)
-											i(178678),	-- Call Atticus (QI!)
-											i(178681),	-- Slim Shinbone (QI!)
+											objective(9, {	-- 0/1 Broker Bauble
+												provider = { "i", 183119 },	-- Broker Bauble
+												cr = 173834,	-- Chilled Crustburster
+											}),
+											objective(10, {	-- 0/1 Slim Shinbone
+												provider = { "i", 178681 },	-- Slim Shinbone
+											}),
 										},
 									}),
 									q(59042, {	-- A Good Heart
@@ -590,6 +599,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ 58.3, 36.2, 1649 },	-- Chain to pull [60166]
 											{ 24.5, 31.5, MALDRAXXUS },	-- Vault entrance
 										},
+										groups = {
+											objective(1, {	-- 0/1 Bacilia The Lost slain
+												provider = { "n", 162371 },	-- Bacilia The Lost
+											}),
+										},
 									}),
 									q(58727, {	-- A Place To Call Home
 										sourceQuests = { 58671 },	-- Bottled Up Inside
@@ -600,6 +614,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 161909 },	-- Arkadia Moa
 										coord = { 52.4, 38.4, SEAT_OF_THE_PRIMUS },
 										-- TODO: is this a breadcrumb to 60041?
+										groups = {
+											objective(1, {	-- 0/1 Abomination Factory Activated
+												provider = { "o", 364980 },	-- Prime Scroll
+												coord = { 54.8, 68.6, MALDRAXXUS },
+											}),
+										},
 									}),
 									q(62232, {	-- Arboreal Tactics
 										sourceQuests = { 57611 },	-- Construct Body: Marz
@@ -611,6 +631,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
+											objective(2, {	-- 0/12 Bristlecone sprigan slain
+												providers = {
+													{ "n", 167385 },	-- Bristlecone Bone-Breaker
+													{ "n", 167386 },	-- Bristlecone Henchfiend
+													{ "n", 173755 },	-- Bristlecone Warrior
+													{ "n", 166735 },	-- Deranged Guardian
+												},
+												coords = {
+													{ 27.6, 56.2, ARDENWEALD },
+													{ 28.6, 55.0, ARDENWEALD },
+												},
+											}),
 											i(178679),	-- Call Marz (QI!)
 										},
 									}),
@@ -621,10 +653,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(178678),	-- Call Atticus (QI!)
-											i(183166),	-- Nidore Ocularis (QI!)
-											i(183130),	-- Otherworldly Egg (QI!)
-											i(178681),	-- Slim Shinbone (QI!)
+											objective(1, {	-- 0/1 Recruit Atticus
+												provider = { "i", 178678 },	-- Call Atticus
+											}),
+											objective(2, {	-- 0/1 Tabithia located
+												provider = { "n", 173918 },	-- Tabithia
+												coord = { 49.2, 20.8, ARDENWEALD },
+											}),
+											objective(3, {	-- 0/1 Otherworldly Egg
+												provider = { "i", 183130 },	-- Otherworldly Egg
+												coord = { 47.4, 20.6, ARDENWEALD },
+												cr = 173940,	-- Izik the Dissolver
+											}),
+											objective(4, {	-- 0/1 Nidore Ocularis
+												provider = { "i", 183166 },	-- Nidore Ocularis
+											}),
+											objective(5, {	-- 0/1 Slim Shinbone
+												provider = { "i", 178681 },	-- Slim Shinbone
+											}),
 										},
 									}),
 									q(60049, {	-- At Your Service
@@ -636,6 +682,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										sourceQuests = { 59042 },	-- A Good Heart
 										provider = { "n", 162174 },	-- Emeni
 										coord = { 23.8, 39.1, MALDRAXXUS },
+										groups = {
+											objective(1, {	-- 0/10 Imprisoned Souls freed
+												provider = { "n", 166104 },	-- Freed Soul
+											}),
+										},
 									}),
 									q(60041, {	-- Build-A-Bomination
 										sourceQuests = {
@@ -647,7 +698,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										cost = { { "i", 178061, 1 } },	-- 1x Malleable Flesh
 										_drop = { "g" },
 										groups = {
-											i(183743),	-- Malleable Flesh (QI!)
+											objective(4, {	-- 0/1 Malleable Flesh
+												provider = { "i", 183743 },	-- Malleable Flesh
+											}),
 										},
 									}),
 									q(60195, {	-- Build One More
@@ -673,8 +726,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 54.3, 68.1, MALDRAXXUS },
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										qi = 178599,	-- Call Flytrap (PQI!)
 										groups = {
-											i(178599),	-- Call Flytrap (QI!)
+											objective(1, {	-- 0/1 Salvageable Carcass returned to Rathan in Butchers Block
+												provider = { "n", 157796 },	-- Salvageable Carcass
+											}),
 										},
 									}),
 									q(61522, {	-- Corpse Run
@@ -683,8 +739,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 54.3, 68.1, MALDRAXXUS },
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										qi = 178599,	-- Call Flytrap (PQI!)
 										groups = {
-											i(178599),	-- Call Flytrap (QI!)
+											objective(3, {	-- 0/1 Salvageable Carcass returned to Rathan in Butchers Block
+												provider = { "n", 157796 },	-- Salvageable Carcass
+											}),
 										},
 									}),
 									q(61523, {	-- Corpse Run
@@ -693,8 +752,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 54.3, 68.1, MALDRAXXUS },
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										qi = 178599,	-- Call Flytrap (PQI!)
 										groups = {
-											i(178599),	-- Call Flytrap (QI!)
+											objective(3, {	-- 0/1 Salvageable Carcass returned to Rathan in Butchers Block
+												provider = { "n", 157796 },	-- Salvageable Carcass
+											}),
 										},
 									}),
 									q(60765, {	-- Cure For All Ills
@@ -707,7 +769,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(178680),	-- Call Roseboil (QI!)
+											objective(1, {	-- 0/1 Recruit Roseboil
+												provider = { "i", 178680 },	-- Call Roseboil
+											}),
+											objective(2, {	-- 0/15 Plague-ridden Survivor cured by Roseboil
+												provider = { "n", 176344 },	-- Plague-Ridden Survivor
+											}),
 										},
 									}),
 									q(62217, {	-- Field Training
@@ -720,6 +787,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
+											objective(2, {	-- 0/15 Forsworn forces defeated
+												providers = {
+													{ "n", 160355 },	-- Converted Clawguard
+													{ "n", 160358 },	-- Darksworn Forgehand
+													{ "n", 169275 },	-- Forsworn Punisher
+													{ "n", 174470 },	-- Praetorian Artificer
+													{ "n", 160356 },	-- Praetorian Artificer
+													{ "n", 160359 },	-- Forsworn Overseer
+													{ "n", 174467 },	-- Converted Clawguard
+													{ "n", 174472 },	-- Forsworn Overseer
+													{ "n", 160357 },	-- Forsworn Punisher
+													{ "n", 174468 },	-- Darksworn Forgehand
+												},
+											}),
 											i(178679),	-- Call Marz (QI!)
 										},
 									}),
@@ -749,14 +830,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 162227 },	-- Rathan
 										coord = { 24.2, 38.8, MALDRAXXUS },
 										groups = {
-											i(174526),	-- Clotting Patches (QI!)
-											o_repeated({
-												o(355915),	-- Razorthread Spool
-												o(340843),	-- Razorthread Spool
-												i(174534),	-- Razorthread Spool (QI!)
+											objective(1, {	-- 0/30 Clotting Patches
+												provider = { "i", 174526 },	-- Clotting Patches
+												crs = {
+													159673,	-- Stitchyard Horror
+													159679,	-- Stitchyard Surgeon
+													162175,	-- Faldo Iscar <Soul Amputator>
+													162177,	-- Residual Flesh
+													162180,	-- Thread Mistress Leeda
+													162218,	-- Fleshscarred Scavenger
+													162220,	-- Razorthread Weaver
+													164783,	-- Battlesewn Flesh
+													165587,	-- Untested Warflesh
+													172527,	-- Stitchyard Surgeon
+													172529,	-- Stitchyard Horror
+												},
 											}),
-											o(340839, {	-- Skewering Needle
-												i(174524),	-- Skewering Needle (QI!)
+											objective(2, {	-- 0/10 Razorthread Spool
+												providers = {
+													{ "i", 174534 },	-- Razorthread Spool
+													{ "o", 355915 },	-- Razorthread Spool
+													{ "o", 340843 },	-- Razorthread Spool
+												},
+											}),
+											objective(3, {	-- 0/3 Skewering Needle
+												providers = {
+													{ "i", 174524 },	-- Skewering Needle
+													{ "o", 340839 },	-- Skewering Needle
+												},
 											}),
 										},
 									}),
@@ -764,11 +865,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										sourceQuests = { 60041 },	-- Build-A-Bomination
 										provider = { "n", 167150 },	-- Rathan
 										coord = { 55.1, 68.8, MALDRAXXUS },
+										groups = {
+											objective(1, {	-- 0/1 Atticus's specification taken
+												provider = { "n", 167161 },	-- Atticus
+												coord = { 55.2, 68.2, MALDRAXXUS },
+											}),
+											objective(2, {	-- 0/1 Roseboil's specifications taken
+												provider = { "n", 167159 },	-- Roseboil
+												coord = { 55.2, 68.0, MALDRAXXUS },
+											}),
+											objective(3, {	-- 0/1 Marz's specification taken
+												provider = { "n", 167162 },	-- Marz
+												coord = { 54.6, 68.4, MALDRAXXUS },
+											}),
+											objective(4, {	-- 0/1 Flytrap specification taken
+												provider = { "n", 167157 },	-- Flytrap
+												coord = { 54.4, 68.0, MALDRAXXUS },
+											}),
+										},
 									}),
 									q(58665, {	-- Rebellious Souls
 										sourceQuests = { 59609 },	-- No Rest For the Dead
 										provider = { "n", 162222 },	-- Rathan
 										coord = { 48.0, 50.2, SEAT_OF_THE_PRIMUS },
+										groups = {
+											objective(1, {	-- 0/1 Rathan slain
+												provider = { "n", 162222 },	-- Rathan <Abominable Stitchmaster>
+												coord = { 48.2, 50.2, SEAT_OF_THE_PRIMUS },
+											}),
+										},
 									}),
 									q(61509, {	-- Shinies of Bastion
 										sourceQuests = { 60041 },	-- Build-A-Bomination
@@ -777,8 +902,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(178554),	-- Call Chordy (QI!)
-											i(174101),	-- Valuable Salvage (QI!)
+											objective(1, {	-- 0/1 Recruit Chordy
+												provider = { "i", 178554 },	-- Call Chordy
+											}),
+											objective(2, {	-- 0/10 Valuable Salvage
+												provider = { "i", 174101 },	-- Valuable Salvage
+											}),
 										},
 									}),
 									q(58677, {	-- Skin in the Game
@@ -786,7 +915,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 161285 },	-- Emeni
 										coord = { 24.1, 38.7, MALDRAXXUS },
 										groups = {
-											i(174520),	-- Emeni's Magnificent Skin (QI!)
+											objective(1, {	-- 0/1 Emeni's Magnificent Skin
+												provider = { "i", 174520 },	-- Emeni's Magnificent Skin
+											}),
 											i(181456),	-- Faldo's Key (QI!)
 										},
 									}),
@@ -797,14 +928,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(178554),	-- Call Chordy (QI!)
-											i(174101),	-- Valuable Salvage (QI!)
+											objective(1, {	-- 0/1 Recruit Chordy
+												provider = { "i", 178554 },	-- Call Chordy
+											}),
+											objective(2, {	-- 0/10 Valuable Salvage
+												provider = { "i", 174101 },	-- Valuable Salvage
+											}),
 										},
 									}),
 									q(60264, {	-- Soul Survivor
 										sourceQuests = { 59747 },	-- A Lost Soul
 										provider = { "n", 167877 },	-- Miru Soulblossom
 										coord = { 55.0, 68.2, MALDRAXXUS },
+										groups = {
+											objective(1, {	-- 0/1 Get Specifications from Miru
+												provider = { "n", 167877 },	-- Miru Soulblossom
+												coord = { 55.0, 68.2, MALDRAXXUS },
+											}),
+										},
 									}),
 									q(60048, {	-- Stitching Time
 										sourceQuests = { 58727 },	-- A Place To Call Home
@@ -818,12 +959,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											o(352018, {	-- Atticus's Lockbox
-												coord = { 55.1, 55.1, MALDRAXXUS },
-												groups = { i(178682) },	-- Atticus's Ledger (QI!)
+											objective(1, {	-- 0/1 Recruit Atticus
+												provider = { "i", 178678 },	-- Call Atticus
 											}),
-											i(178678),	-- Call Atticus (QI!)
-											o(352019, {	-- Ossein Battlemail
+											objective(2, {	-- 0/10 Ossein Battlemail
+												providers = {
+													{ "i", 175133 },	-- Ossein Battlemail
+													{ "o", 352019 },	-- Ossein Battlemail
+												},
 												coords = {
 													{ 53.4, 57.0, MALDRAXXUS },
 													{ 54.4, 57.6, MALDRAXXUS },
@@ -832,15 +975,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 													{ 55.9, 53.7, MALDRAXXUS },
 													{ 56.2, 51.8, MALDRAXXUS },
 												},
-												groups = { i(175133) },	-- Ossein Battlemail (QI!)
 											}),
-											i(178681),	-- Slim Shinbone (QI!)
+											objective(3, {	-- 0/1 Atticus's Ledger
+												providers = {
+													{ "i", 178682 },	-- Atticus's Ledger
+													{ "o", 352018 },	-- Atticus's Lockbox
+												},
+												coord = { 55.1, 55.1, MALDRAXXUS },
+											}),
+											objective(4, {	-- 0/1 Slim Shinbone
+												provider = { "i", 178681 },	-- Slim Shinbone
+											}),
 										},
 									}),
 									q(58670, {	-- The Slaughter Daughter
 										sourceQuests = { 59042 },	-- A Good Heart
 										provider = { "n", 162174 },	-- Emeni
 										coord = { 23.8, 39.1, MALDRAXXUS },
+										groups = {
+											objective(1, {	-- 0/57 Stitchyard Constructs slain
+												providers = {
+													{ "n", 159673 },	-- Stitchyard Horror
+													{ "n", 159685 },	-- Stitchyard Apprentice
+													{ "n", 166010 },	-- Battlesewn Flesh
+													{ "n", 172525 },	-- Stitchyard Apprentice
+													{ "n", 172529 },	-- Stitchyard Horror
+													{ "n", 159679 },	-- Stitchyard Surgeon
+													{ "n", 165587 },	-- Untested Warflesh
+													{ "n", 166011 },	-- Residual Flesh
+													{ "n", 172527 },	-- Stitchyard Surgeon
+													{ "n", 166088 },	-- Yardmaster Pralak
+												},
+											}),
+										},
 									}),
 									q(61511, {	-- Things They Leave Behind
 										sourceQuests = { 60041 },	-- Build-A-Bomination
@@ -849,8 +1016,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(178554),	-- Call Chordy (QI!)
-											i(174101),	-- Valuable Salvage (QI!)
+											objective(1, {	-- 0/1 Recruit Chordy
+												provider = { "i", 178554 },	-- Call Chordy
+											}),
+											objective(2, {	-- 0/10 Valuable Salvage
+												provider = { "i", 174101 },	-- Valuable Salvage
+											}),
 										},
 									}),
 									q(62216, {	-- Training Program
@@ -863,7 +1034,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(178679),	-- Call Marz (QI!)
+											objective(1, {	-- 0/1 Recruit Marz
+												provider = { "i", 178679 },	-- Call Marz
+											}),
+											objective(2, {	-- 0/1 Decadious slain
+												provider = { "n", 171381 },	-- Decadious
+												coord = { 66.4, 52.8, MALDRAXXUS },
+											}),
 										},
 									}),
 									q(58686, {	-- Weapon of Mass Construction
@@ -873,6 +1050,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										provider = { "n", 162227 },	-- Rathan
 										coord = { 24.2, 38.8, MALDRAXXUS },
+										groups = {
+											objective(1, {	-- 0/1 Operational Schematics checked
+												provider = { "o", 349361 },	-- Operational Schematics
+												coord = { 24.1, 38.4, MALDRAXXUS },
+											}),
+											objective(3, {	-- 0/1 Bile Conduit connected
+												provider = { "n", 162168 },	-- Bile Conduit Connector
+												coord = { 23.8, 39.0, MALDRAXXUS },
+											}),
+											objective(5, {	-- 0/1 Enzyme Conduit connected
+												provider = { "n", 162144 },	-- Enzyme Conduit Connector
+												coord = { 23.8, 39.2, MALDRAXXUS },
+											}),
+										},
 									}),
 								}),
 								n(161270, {	-- Chordy
@@ -1008,7 +1199,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(183043),	-- Call Toothpick (QI!)
+											objective(1, {	-- 0/1 Recruit Toothpick
+												provider = { "i", 183043 },	-- Call Toothpick
+											}),
+											objective(2, {	-- 0/15 Lost Anima Cache collected
+												provider = { "n", 173801 },	-- Anima Cache
+												coord = { 43.8, 64.8, REVENDRETH },
+											}),
 										},
 									}),
 									q(59615, {	-- Every Dog Has Its Day
@@ -1016,6 +1213,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 162151 },	-- Neena
 										coord = { 69.3, 40.6, MALDRAXXUS },
 										cost = { { "i", 184354, 1 } },	-- 1x Soul Harvester Key (for opening Neena's Cage)
+										groups = {
+											objective(1, {	-- 0/1 Get Specifications from Neena
+												provider = { "n", 162151 },	-- Neena
+												coord = { 69.8, 41.0, MALDRAXXUS },
+											}),
+										},
 									}),
 									q(62194, {	-- Fighting Words
 										sourceQuests = { 57600 },	-- Construct Body: Sabrina
@@ -1027,6 +1230,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
+											objective(3, {	-- 0/8 Forsworn forces defeated
+												providers = {
+													{ "n", 156333 },	-- Darkturned Pupil
+													{ "n", 156779 },	-- Fallen Knowledge-Seeker
+													{ "n", 173695 },	-- Forsworn Forces
+												},
+												coords = {
+													{ 63.6, 42.6, BASTION },
+													{ 63.2, 45.2, BASTION },
+												},
+											}),
 											i(182474),	-- Call Sabrina (QI!)
 										},
 									}),
@@ -1034,6 +1248,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										sourceQuests = { 60041 },	-- Build-A-Bomination
 										provider = { "n", 167150 },	-- Rathan
 										coord = { 55.1, 68.8, MALDRAXXUS },
+										groups = {
+											objective(1, {	-- 0/1 Toothpick's specification taken
+												provider = { "n", 167764 },	-- Toothpick
+												coord = { 54.8, 67.8, MALDRAXXUS },
+											}),
+											objective(2, {	-- 0/1 Sabrina's specifications taken
+												provider = { "n", 173028 },	-- Sabrina
+												coord = { 54.8, 68.8, MALDRAXXUS },
+											}),
+											objective(3, {	-- 0/1 Professor's specification taken
+												provider = { "n", 167762 },	-- The Professor
+												coord = { 55.2, 68.2, MALDRAXXUS },
+											}),
+										},
 									}),
 									q(60237, {	-- Old Stomping Grounds
 										sourceQuests = { 58414 },	-- Construct Body: Toothpick
@@ -1045,7 +1273,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(183043),	-- Call Toothpick (QI!)
+											objective(1, {	-- 0/1 Recruit Toothpick
+												provider = { "i", 183043 },	-- Call Toothpick
+											}),
+											objective(2, {	-- 0/15 Lost Animacone collected
+												provider = { "n", 173787 },	-- Lost Animacone
+												coord = { 50.8, 73.2, ARDENWEALD },
+											}),
 											o_repeated(sharedData({	-- Buried Cache
 												isDaily = true,
 											},{
@@ -1068,8 +1302,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(183142),	-- Call Professor (QI!)
-											o(358339, {	-- Pile of Debris
+											objective(1, {	-- 0/1 Recruit The Professor
+												provider = { "i", 183142 },	-- Call Professor
+											}),
+											objective(2, {	-- 0/4 Broken Artifact
+												provider = { "i", 183596 },	-- Broken Artifact
+											}),
+											objective(3, {	-- 0/1 Intriguing Ancient Relic
+												providers = {
+													{ "i", 183398 },	-- Intriguing Ancient Relic
+													{ "o", 358339 },	-- Pile of Debris
+												},
 												coords = {
 													{ 69.1, 32.4, MALDRAXXUS },
 													{ 69.7, 31.9, MALDRAXXUS },
@@ -1083,7 +1326,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 													{ 71.0, 35.8, MALDRAXXUS },
 													{ 71.5, 36.8, MALDRAXXUS },
 												},
-												groups = { i(183398) },	-- Intriguing Ancient Relic (QI!)
 											}),
 										},
 									}),
@@ -1097,7 +1339,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(182474),	-- Call Sabrina (QI!)
+											objective(1, {	-- 0/1 Recruit Sabrina
+												provider = { "i", 182474 },	-- Call Sabrina
+											}),
+											objective(2, {	-- 0/12 Archivam Tomes given to Sabrina
+												provider = { "n", 173450 },	-- Archivam Tome
+											}),
 										},
 									}),
 									q(58515, {	-- Scrounging for Scrolls
@@ -1109,15 +1356,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											167762,	-- The Professor (Ghost)
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										qi = 183142,	-- Call Professor (PQI!)
 										groups = {
-											i(183142),	-- Call Professor (QI!)
-											i(175275),	-- Scroll of the Path (QI!)
+											objective(1, {	-- 0/1 Recruit the Professor
+												provider = { "o", 358377 },	-- The Roles of Kyrian and Their Importance to the Shadowlands: Volume 1
+												coord = { 67.7, 43.3, BASTION },
+											}),
+											objective(2, {	-- 0/8 Scroll of the Path
+												provider = { "i", 175275 },	-- Scroll of the Path
+												crs = {
+													156333,	-- Darkturned Pupil
+													156779,	-- Fallen Knowledge-Seeker
+													169955,	-- Prideful Hoplite
+												},
+											}),
 										},
 									}),
 									q(60283, {	-- Specter Of War: Visectus
 										provider = { "n", 161668 },	-- Summoner Gerard
 										coord = { 53.5, 69.3, MALDRAXXUS },
 										repeatable = true,
+										groups = {
+											objective(1, {	-- 0/5 Anima-bound Wraps
+												provider = { "i", 178594 },	-- Anima-bound Wraps
+											}),
+										},
 									}),
 									q(62195, {	-- The Last Word
 										sourceQuests = { 57600 },	-- Construct Body: Sabrina
@@ -1129,8 +1392,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
+											objective(2, {	-- 0/1 Inquisitor's Crypt Key
+												provider = { "i", 182957 },	-- Inquisitor's Crypt Key
+											}),
+											objective(4, {	-- 0/12 Depraved forces slain
+												providers = {
+													{ "n", 158893 },	-- Depraved Tutor
+													{ "n", 158979 },	-- Silent Proctor
+													{ "n", 176119 },	-- Depraved Caregiver
+													{ "n", 158894 },	-- Depraved Caregiver
+													{ "n", 159659 },	-- Depraved Soulflayer
+													{ "n", 176116 },	-- Depraved Tutor
+													{ "n", 176121 },	-- Depraved Disciple
+													{ "n", 158927 },	-- Depraved Disciple
+													{ "n", 159677 },	-- Fata the Soulflayer
+													{ "n", 176117 },	-- Silent Proctor
+													{ "n", 176132 },	-- Depraved Soulflayer
+												},
+											}),
 											i(182474),	-- Call Sabrina (QI!)
-											i(182957),	-- Inquisitor's Crypt Key (QI!)
 										},
 									}),
 									q(58525, {	-- The Two Sides of History
@@ -1143,7 +1423,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(183142),	-- Call Professor (QI!)
+											objective(1, {	-- 0/1 Recruit The Professor
+												provider = { "i", 183142 },	-- Call Professor
+											}),
+											objective(2, {	-- 0/1 Recover "On Bone and Stone"
+												provider = { "o", 340019 },	-- On Bone and Stone
+												coord = { 42.6, 50.7, REVENDRETH },
+											}),
+											objective(3, {	-- 0/1 Recover "The Malice of Maldraxxus"
+												provider = { "o", 358321 },	-- The Malice of Maldraxxus
+												coord = { 42.0, 49.2, REVENDRETH },
+											}),
 										},
 									}),
 								}),
@@ -1217,6 +1507,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 55.3, 68.6, MALDRAXXUS },
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										groups = {
+											objective(1, {	-- 0/13 Hatchready Gorm Egg slain
+												provider = { "n", 163522 },	-- Hatchready Gorm Egg
+											}),
+										},
 									}),
 									q(60342, {	-- Cut 'Em Down to Size
 										sourceQuests = { 58416 },	-- Construct Body: Guillotine
@@ -1228,7 +1523,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(183127),	-- Call Guillotine (QI!)
+											objective(1, {	-- 0/1 Recruit Guillotine
+												provider = { "i", 183127 },	-- Call Guillotine
+											}),
+											objective(2, {	-- 0/1 Charthox slain
+												provider = { "n", 157869 },	-- Charthox
+												coord = { 75.4, 76.2, REVENDRETH },
+											}),
 										},
 									}),
 									q(56470, {	-- Give A Dog A Bone
@@ -1237,9 +1538,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 55.3, 68.6, MALDRAXXUS },
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										qi = 174270,	-- Tasty Bone (PQI!)
 										groups = {
-											i(183796),	-- Marrowgrub Flesh (QI!)
-											i(174270),	-- Tasty Bone (QI!)
+											objective(1, {	-- 0/12 Marrowgrub Flesh
+												provider = { "i", 183796 },	-- Marrowgrub Flesh
+												coord = { 54.8, 50.8, MALDRAXXUS },
+												cr = 161566,	-- Giant Marrowgrub
+											}),
 										},
 									}),
 									q(62261, {	-- Grinder
@@ -1252,8 +1557,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(183127),	-- Call Guillotine (QI!)
-											o(335503, {	-- Bonesheared Grinder
+											objective(1, {	-- 0/1 Recruit Guillotine
+												provider = { "i", 183127 },	-- Call Guillotine
+											}),
+											objective(2, {	-- 0/12 Chosen Razorstone
+												providers = {
+													{ "i", 183138 },	-- Chosen Razorstone
+													{ "o", 335503 },	-- Bonesheared Grinder
+												},
 												coords = {
 													{ 38.7, 64.2, MALDRAXXUS },
 													{ 39.4, 64.5, MALDRAXXUS },
@@ -1261,7 +1572,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 													{ 41.3, 62.9, MALDRAXXUS },
 													{ 41.7, 71.0, MALDRAXXUS },
 												},
-												groups = { i(183138) },	-- Chosen Razorstone (QI!)
+											}),
+											objective(3, {	-- 0/3 Bonesheard Grinder collected
+												provider = { "o", 335503 },	-- Bonesheared Grinder
+												coords = {
+													{ 38.7, 64.2, MALDRAXXUS },
+													{ 39.4, 64.5, MALDRAXXUS },
+													{ 40.0, 60.7, MALDRAXXUS },
+													{ 41.3, 62.9, MALDRAXXUS },
+													{ 41.7, 71.0, MALDRAXXUS },
+												},
 											}),
 										},
 									}),
@@ -1275,7 +1595,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											o(352070, {	-- Anima Traces
+											objective(1, {	-- 0/1 Recruit Guillotine
+												provider = { "i", 183127 },	-- Call Guillotine
+											}),
+											objective(2, {	-- 0/1 Wurtzog Soultap slain
+												provider = { "n", 168324 },	-- Wurtzog Soultap <Master Scrounger>
+												coord = { 37.2, 38.6, MALDRAXXUS },
+											}),
+											objective(3, {	-- 0/12 Anima Traces
+												providers = {
+													{ "i", 178788 },	-- Anima Traces
+													{ "o", 352070 },	-- Anima Traces
+												},
 												coords = {
 													{ 36.2, 37.1, MALDRAXXUS },
 													{ 36.3, 38.1, MALDRAXXUS },
@@ -1286,9 +1617,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 													{ 37.5, 38.3, MALDRAXXUS },
 													{ 37.5, 39.4, MALDRAXXUS },
 												},
-												groups = { i(178788) },	-- Anima Traces (QI!)
 											}),
-											i(183127),	-- Call Guillotine (QI!)
 										},
 									}),
 									q(62407, {	-- Herbicidal Tendencies
@@ -1301,8 +1630,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(183719),	-- Rotbloom Petal (QI!)
-											i(183133),	-- Call Gas Bag (QI!)
+											objective(1, {	-- 0/1 Recruit Gasbag
+												provider = { "i", 183133 },	-- Call Gas Bag
+											}),
+											objective(2, {	-- 0/18 Rotbloom Petal
+												provider = { "i", 183719 },	-- Rotbloom Petal
+												crs = {
+													174275,	-- Writhing Rotbloom
+													174319,	-- Rotbloom Seedling
+												},
+											}),
 										},
 									}),
 									q(58992, {	-- Pie Not?
@@ -1312,7 +1649,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(177879),	-- Maldraxxi Bone Marrow (QI!)
+											objective(1, {	-- 0/4 Maldraxxi Bone Marrow
+												provider = { "i", 177879 },	-- Maldraxxi Bone Marrow
+											}),
 										},
 									}),
 									q(59293, {	-- Special Formula
@@ -1325,14 +1664,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
+											objective(1, {	-- 0/1 Recruit Gasbag
+												provider = { "i", 183133 },	-- Call Gas Bag
+											}),
 											i(175843),	-- Pox Nodules (QI!)
-											i(183133),	-- Call Gas Bag (QI!)
 										},
 									}),
 									q(61635, {	-- Troubled Souls
 										sourceQuests = { 60230 },	-- More the Merrier
 										provider = { "n", 167150 },	-- Rathan
 										coord = { 55.1, 68.8, MALDRAXXUS },
+										groups = {
+											objective(2, {	-- 0/1 Guillotine specification taken
+												provider = { "n", 173030 },	-- Guillotine
+												coord = { 54.4, 67.8, MALDRAXXUS },
+											}),
+											objective(3, {	-- 0/1 Moma Tomalin's specification taken
+												provider = { "n", 167756 },	-- Mama Tomalin
+												coord = { 55.2, 68.6, MALDRAXXUS },
+											}),
+										},
 									}),
 								}),
 								n(VENDORS, {
@@ -1398,7 +1749,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
-											i(182959),	-- Call Iron Phillip (QI!)
+											objective(1, {	-- 0/1 Recruit Iron Phillip
+												provider = { "i", 182959 },	-- Call Iron Phillip
+											}),
+											objective(2, {	-- 0/1 Defeat Scunner
+												provider = { "n", 158406 },	-- Scunner
+												coord = { 62.0, 75.8, MALDRAXXUS },
+											}),
 										},
 									}),
 									q(58379, {	-- Construct Part: Indomitable Hide
@@ -1423,17 +1780,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 54.8, 68.7, MALDRAXXUS },
 										isWeekly = true,
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
+										qi = 183128,	-- Call Naxx (PQI!)
 										groups = {
-											o(358297, {	-- Purified Nectar
-												i(183186),	-- Purified Nectar (QI!)
+											objective(5, {	-- 0/24 Purified Nectar
+												providers = {
+													{ "i", 183186 },	-- Purified Nectar
+													{ "o", 358297 },	-- Purified Nectar
+												},
 											}),
-											i(183128),	-- Call Naxx (QI!)
 										},
 									}),
 									q(61638, {	-- Iron Solution
 										sourceQuests = { 61635 },	-- Troubled Souls
 										provider = { "n", 167150 },	-- Rathan
 										coord = { 55.1, 68.8, MALDRAXXUS },
+										groups = {
+											objective(1, {	-- 0/1 Naxx's specifications taken
+												provider = { "n", 173049 },	-- Naxx
+												coord = { 54.8, 68.6, MALDRAXXUS },
+											}),
+											objective(2, {	-- 0/1 Iron Phillip's specifications taken
+												provider = { "n", 173048 },	-- Iron Phillip
+												coord = { 55.4, 68.4, MALDRAXXUS },
+											}),
+										},
 									}),
 								}),
 							},

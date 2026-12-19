@@ -15,27 +15,68 @@ maproot(SHADOWLANDS, REVENDRETH, {
 						{ 49.4, 60.1, ORIBOS },
 						{ 38.8, 70.2, ORIBOS },
 					},
+					groups = {
+						objective(2, {	-- 0/1 Speak to Roh-Avonavi to Travel to Revendreth
+							provider = { "n", 175134 },	-- Pathscribe Roh-Avonavi <Flight Master>
+						}),
+					},
 				}),
 				q(57026, {	-- The Sinstone
 					sourceQuests = { 57025 },	-- A Plea to Revendreth
 					provider = { "n", 155537 },	-- Rendle
 					coord = { 69.9, 82.6, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Learn of the Sinstones
+							provider = { "o", 354658 },	-- Sinstone
+							coord = { 70.3, 80.0, REVENDRETH },
+						}),
+					},
 				}),
 				q(57007, {	-- Invitation of the Master
 					sourceQuests = { 57026 },	-- The Sinstone
 					provider = { "n", 155533 },	-- Lord Chamberlain
 					coord = { 69.0, 81.7, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Darkhaven Carriage
+							provider = { "n", 155534 },	-- Darkhaven Carriage
+						}),
+					},
 				}),
 				q(56829, {	-- Bottom Feeders
 					sourceQuests = { 57007 },	-- Invitation of the Master
 					provider = { "n", 155668 },	-- Rendle
 					coord = { 65.3, 66.2, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Cudgelface found
+							provider = { "n", 155676 },	-- Cudgelface
+							coord = { 67.6, 62.4, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Lord Chamberlain found
+							provider = { "n", 155677 },	-- Lord Chamberlain
+							coord = { 66.8, 57.8, REVENDRETH },
+						}),
+					},
 				}),
 				q(57381, {	-- The Greatest Duelist
 					sourceQuests = { 57007 },	-- Invitation of the Master
 					provider = { "n", 157550 },	-- Nadjia the Mistblade
 					coord = { 65.7, 64.6, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Release Nadjia the Mistblade
+							provider = { "o", 334830 },	-- Consecrated Iron Cage
+							coord = { 65.7, 64.7, REVENDRETH },
+						}),
+						objective(2, {	-- 0/100% Pique Nadjia's Interest
+							providers = {
+								{ "n", 156061 },	-- Devourer Mite
+								{ "n", 155589 },	-- Dread Gorger
+								{ "n", 160477 },	-- Manifestation of Rage
+								{ "n", 160455 },	-- Manifestation of Gluttony
+								{ "n", 157698 },	-- Unbidden Worldeater
+								{ "n", 160454 },	-- Ravenous Animite
+								{ "n", 165206 },	-- Endlurker
+							},
+						}),
 						i(175730),	-- Master Duelist's Chit
 					},
 				}),
@@ -46,13 +87,20 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					},
 					provider = { "n", 155668 },	-- Rendle
 					coord = { 65.3, 66.2, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Darkhaven Carriage
+							provider = { "n", 156071 },	-- Darkhaven Carriage
+						}),
+					},
 				}),
 				q(58433, {	-- Anima Attrition
 					sourceQuests = { 56942 },	-- On The Road Again
 					provider = { "n", 155533 },	-- Lord Chamberlain
 					coord = { 67.5, 68.5, REVENDRETH },
 					groups = {
-						i(174102),	-- Anima Canister (QI!)
+						objective(1, {	-- 0/1 Anima Canister
+							provider = { "i", 174102 },	-- Anima Canister
+						}),
 					},
 				}),
 				q(56955, {	-- Rebels on the Road
@@ -60,6 +108,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 155533 },	-- Lord Chamberlain
 					coord = { 67.5, 68.5, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/5 Stoneborn Rebel slain
+							providers = {
+								{ "n", 156084 },	-- Stoneborn Rebel
+								{ "n", 160823 },	-- Stoneborn Rebel
+							},
+							coords = {
+								{ 68.2, 67.2, REVENDRETH },
+								{ 68.6, 64.0, REVENDRETH },
+							},
+						}),
 						i(175441),	-- Nightcloaked Belt
 						i(175439),	-- Sash of Pained Absolution
 						i(175440),	-- Soul Hunter's Belt
@@ -73,12 +131,27 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					},
 					provider = { "n", 168341 },	-- Lady Moonberry
 					coord = { 70.7, 84.1, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Speak with the Lord Chamberlain
+							provider = { "n", 155533 },	-- Lord Chamberlain
+							coord = { 67.4, 68.4, REVENDRETH },
+						}),
+					},
 				}),
 				------ Chapter 2 ------
 				q(57174, {	-- The Stoneborn
 					sourceQuests = { 56978 },	-- To Darkhaven
 					provider = { "n", 156374 },	-- Lord Chamberlain
 					coord = { 63.2, 62.1, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Anima Cage collected
+							provider = { "o", 340436 },	-- Anima Cage
+							coord = { 63.2, 62.1, REVENDRETH },
+						}),
+						objective(2, {	-- 0/6 Stoneborn Guardians awoken
+							provider = { "n", 161655 },	-- Stoneborn Guardian
+						}),
+					},
 				}),
 				q(58654, {	-- A Plea to the Harvesters
 					sourceQuests = { 57174 },	-- The Stoneborn
@@ -92,11 +165,46 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 58654 },	-- A Plea to the Harvesters
 					provider = { "n", 155541 },	-- General Kaal
 					coord = { 60.4, 60.9, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Ride Myskia
+							provider = { "n", 156597 },	-- Myskia
+							coord = { 60.2, 60.8, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Follow General Kaal
+							provider = { "n", 156984 },	-- General Kaal <Commander of the Stone Legion>
+							coord = { 57.0, 49.2, REVENDRETH },
+						}),
+					},
 				}),
 				q(57179, {	-- The Authority of Revendreth
 					sourceQuests = { 57178 },	-- The Master Awaits
 					provider = { "n", 156644 },	-- Sire Denathrius
 					coord = { 57.4, 49.4, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Speak with the Tithelord
+							provider = { "n", 157302 },	-- The Tithelord <Harvester of Envy>
+							coord = { 57.4, 50.0, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Speak with the Fearstalker
+							provider = { "n", 157306 },	-- The Fearstalker <Harvester of Dread>
+							coord = { 57.0, 49.8, REVENDRETH },
+						}),
+						objective(3, {	-- 0/1 Speak with the Stonewright
+							provider = { "n", 160644 },	-- The Stonewright <Harvester of Wrath>
+							coord = { 57.0, 49.2, REVENDRETH },
+						}),
+						objective(4, {	-- 0/1 Speak with the Countess
+							provider = { "n", 157303 },	-- The Countess <Harvester of Desire>
+							coord = { 57.2, 48.8, REVENDRETH },
+						}),
+						objective(5, {	-- 0/1 Return to Sire Denathrius
+							provider = { "n", 156644 },	-- Sire Denathrius
+							coord = { 57.4, 49.6, REVENDRETH },
+						}),
+						objective(6, {	-- 0/1 Stand in the Sigil of the Harvester
+							provider = { "n", 162183 },	-- Sigil of the Harvester
+						}),
+					},
 				}),
 				------ Chapter 3 ------
 				q(57161, {	-- I Don't Get My Hands Dirty
@@ -104,6 +212,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 156605 },	-- Lord Chamberlain
 					coord = { 58.0, 49.5, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/100% Clear Penance Bridge
+							providers = {
+								{ "n", 156743 },	-- Avowed Tormentor
+								{ "n", 156834 },	-- Avowed Absolutist
+								{ "n", 156740 },	-- Avowed Absolutist
+								{ "n", 156750 },	-- Carved Lookout
+								{ "n", 163052 },	-- Frantic Mason
+								{ "n", 156511 },	-- Avowed Abductor
+							},
+						}),
 						i(175714),	-- The Chamberlain's Tarnished Signet
 					},
 				}),
@@ -117,8 +235,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 156823 },	-- Lord Chamberlain
 					coord = { 64.7, 49.9, REVENDRETH },
 					groups = {
+						objective(2, {	-- 0/1 Inquisitor Stelia's Sinstone
+							provider = { "i", 174930 },	-- Inquisitor Stelia's Sinstone
+						}),
 						i(174998),	-- Avowed Crypt Key (QI!)
-						i(174930),	-- Inquisitor Stelia's Sinstone (QI!)
 					},
 				}),
 				q(58932, {	-- Temel, the Sin Herald
@@ -134,6 +254,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 163576 },	-- Echelon
 					coord = { 67.4, 53.5, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Inquisitor Stelia slain
+							provider = { "n", 163971 },	-- Inquisitor Stelia
+							coord = { 64.4, 52.6, REVENDRETH },
+						}),
 						i(175431),	-- Leggings of Pained Absolution
 						i(175433),	-- Nightcloaked Breeches
 						i(175432),	-- Soul Hunter's Leggings
@@ -145,10 +269,18 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 163576 },	-- Echelon
 					coord = { 67.4, 53.5, REVENDRETH },
 					groups = {
-						i(171100),	-- Hidden Sinstone Fragment (QI!)
-						i(171101),	-- Hidden Sinstone Fragment (QI!)
-						i(171102),	-- Hidden Sinstone Fragment (QI!)
-						i(171103),	-- Inquisitor Sinstones (QI!)
+						objective(2, {	-- 0/1 Hidden Sinstone Fragment
+							provider = { "i", 171100 },	-- Hidden Sinstone Fragment
+						}),
+						objective(3, {	-- 0/1 Hidden Sinstone Fragment
+							provider = { "i", 171102 },	-- Hidden Sinstone Fragment
+						}),
+						objective(4, {	-- 0/1 Hidden Sinstone Fragment
+							provider = { "i", 171101 },	-- Hidden Sinstone Fragment
+						}),
+						objective(16, {	-- 0/1 Inquisitor Sinstones
+							provider = { "i", 171103 },	-- Inquisitor Sinstones
+						}),
 					},
 				}),
 				q(59023, {	-- Ending the Inquisitor
@@ -156,6 +288,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 164166 },	-- Echelon
 					coord = { 65.9, 47.1, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Inquisitor Vilhelm slain
+							provider = { "n", 163973 },	-- Inquisitor Vilhelm
+							coord = { 67.2, 43.6, REVENDRETH },
+						}),
 						i(175445),	-- Nightcloaked Bindings
 						i(175444),	-- Soul Hunter's Bracers
 						i(175443),	-- Stoneforged Vambraces
@@ -180,7 +316,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 157084 },	-- Lord Chamberlain
 					coord = { 66.3, 50.5, REVENDRETH },
 					groups = {
-						i(175756),	-- Medallion of Dominion (QI!)
+						objective(1, {	-- 0/1 Deliver the Accuser to the Master
+							provider = { "i", 175756 },	-- Medallion of Dominion
+						}),
 					},
 				}),
 				q(59232, {	-- A Lesson in Humility
@@ -204,8 +342,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 57098 },	-- The Grove of Terror
 					provider = { "n", 169087 },	-- The Fearstalker
 					coord = { 50.6, 73.8, REVENDRETH },
+					qi = 179388,	-- Hopebreaker Soul Chains (PQI!)
 					groups = {
-						i(179388),	-- Hopebreaker Soul Chains (QI!)
+						objective(3, {	-- 0/1 Houndmaster Loksey bound
+							provider = { "n", 162946 },	-- Houndmaster Loksey
+							coord = { 49.4, 75.6, REVENDRETH },
+						}),
+						objective(4, {	-- 0/1 Speak to Sinreader Nicola
+							provider = { "n", 163117 },	-- Sinreader Nicola
+							coord = { 50.0, 75.2, REVENDRETH },
+						}),
 					},
 				}),
 				q(58941, {	-- Alpha Bat
@@ -213,6 +359,14 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 163221 },	-- Flockmaster Sergio
 					coord = { 51.2, 74.3, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Houndmaster Loksey bound to the stake
+							provider = { "o", 342047 },	-- Stake
+							coord = { 52.4, 76.3, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Duskterror captured
+							provider = { "n", 163059 },	-- Duskterror <Terror of the Banewood>
+							coord = { 52.4, 76.4, REVENDRETH },
+						}),
 						i(175765),	-- Dredwing Shroud
 					},
 				}),
@@ -225,20 +379,67 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 59014 },	-- King of the Hill
 					provider = { "n", 168664 },	-- The Fearstalker
 					coord = { 47.8, 70.1, REVENDRETH },
+					qi = 178994,	-- Hollowed Dredbat Fang (PQI!)
 					groups = {
-						i(178994),	-- Hollowed Dredbat Fang (QI!)
+						objective(3, {	-- 0/1 Houndmaster Loksey's anima siphoned
+							provider = { "n", 163467 },	-- Houndmaster Loksey
+							coord = { 48.0, 70.0, REVENDRETH },
+						}),
+						objective(4, {	-- 0/1 Krusher infused
+							provider = { "n", 163466 },	-- Krusher
+						}),
 					},
 				}),
 				q(57164, {	-- Devour This
 					sourceQuests = { 57131 },	-- Let the Hunt Begin
 					provider = { "n", 168664 },	-- The Fearstalker
 					coord = { 47.8, 70.1, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/12 Banewood devourer
+							providers = {
+								{ "n", 163960 },	-- Ravenous Thirstlurker
+								{ "n", 163962 },	-- Ruinous Worldeater
+								{ "n", 173820 },	-- Disturbed Mite
+								{ "n", 163961 },	-- Invasive Mite
+								{ "n", 163999 },	-- Banewood Devourer
+							},
+						}),
+						objective(2, {	-- 0/1 Conversation 1
+							providers = {
+								{ "n", 163960 },	-- Ravenous Thirstlurker
+								{ "n", 163962 },	-- Ruinous Worldeater
+								{ "n", 173820 },	-- Disturbed Mite
+								{ "n", 163961 },	-- Invasive Mite
+								{ "n", 163999 },	-- Banewood Devourer
+							},
+						}),
+						objective(3, {	-- 0/6 Conversation 2
+							providers = {
+								{ "n", 163960 },	-- Ravenous Thirstlurker
+								{ "n", 163962 },	-- Ruinous Worldeater
+								{ "n", 173820 },	-- Disturbed Mite
+								{ "n", 163961 },	-- Invasive Mite
+								{ "n", 163999 },	-- Banewood Devourer
+							},
+						}),
+					},
 				}),
 				q(57136, {	-- The Penitent Hunt
 					sourceQuests = { 57131 },	-- Let the Hunt Begin
 					provider = { "n", 168664 },	-- The Fearstalker
 					coord = { 47.8, 70.1, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Speak to the Fearstalker
+							provider = { "n", 168664 },	-- The Fearstalker <Harvester of Dread>
+							coord = { 47.8, 70.0, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Crimelord Tiana hunted
+							provider = { "n", 168728 },	-- Crimelord Tiana
+							coord = { 50.4, 61.4, REVENDRETH },
+						}),
+						objective(3, {	-- 0/1 Yoshai the Merciless hunted
+							provider = { "n", 168729 },	-- Yoshai the Merciless
+						}),
 						i(175715),	-- Gargon Eye Ring
 					},
 				}),
@@ -248,12 +449,30 @@ maproot(SHADOWLANDS, REVENDRETH, {
 						57136,	-- The Penitent Hunt
 					},
 					provider = { "n", 156499 },	-- The Fearstalker
+					groups = {
+						objective(2, {	-- 0/1 [HIDDEN] Door of Shadows Received
+							provider = { "n", 171945 },	-- Door of Shadows Received
+						}),
+						objective(3, {	-- 0/1 The Accuser hunted
+							provider = { "n", 156554 },	-- The Accuser <Harvester of Pride>
+							coord = { 51.6, 59.2, REVENDRETH },
+						}),
+					},
 				}),
 				q(57159, {	-- A Reflection of Truth
 					sourceQuests = { 60506 },	-- The Accuser
 					provider = { "n", 156554 },	-- The Accuser
 					coord = { 51.5, 59.1, REVENDRETH },
 					maps = { 1755 },	-- Castle Nathria (Scenario Map)
+					groups = {
+						objective(3, {	-- 0/100% The Accuser protected
+							providers = {
+								{ "n", 165059 },	-- Crimson Protector
+								{ "n", 165061 },	-- Crimson Assassin
+								{ "n", 165063 },	-- Crimson Animafiend
+							},
+						}),
+					},
 				}),
 				q(60313, {	-- Dredhollow
 					sourceQuests = { 57159 },	-- A Reflection of Truth
@@ -264,8 +483,20 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 60313 },	-- Dredhollow
 					provider = { "n", 168217 },	-- The Accuser
 					coord = { 43.2, 73.8, REVENDRETH },
+					qi = 178873,	-- Concentrated Anima Vial (PQI!)
 					groups = {
-						i(178873),	-- Concentrated Anima Vial (QI!)
+						objective(1, {	-- 0/1 Hopebreaker Marku slain
+							provider = { "n", 168287 },	-- Hopebreaker Marku
+							coord = { 43.4, 79.6, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Hopebreaker Vilstav slain
+							provider = { "n", 168390 },	-- Hopebreaker Vilstav
+							coord = { 40.4, 74.2, REVENDRETH },
+						}),
+						objective(3, {	-- 0/1 Hopebreaker Mursa slain
+							provider = { "n", 168392 },	-- Hopebreaker Mursa
+							coord = { 41.2, 78.8, REVENDRETH },
+						}),
 						i(177648),	-- Honed Dredglaive
 						i(177651),	-- Nimble Hopebreaker's Rapier
 						i(177652),	-- Splinterball Morningstar
@@ -280,6 +511,14 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 164394 },	-- General Draven
 					coord = { 43.3, 74.0, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Watchmaster Boromod recruited
+							provider = { "n", 164405 },	-- Watchmaster Boromod
+							coord = { 42.4, 75.6, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Tactician Sakaa recruited
+							provider = { "n", 164404 },	-- Tactician Sakaa
+							coord = { 40.2, 73.2, REVENDRETH },
+						}),
 						i(175427),	-- Hood of Pained Absolution
 						i(175429),	-- Nightcloaked Hood
 						i(175428),	-- Soul Hunter's Helm
@@ -300,7 +539,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 168468 },	-- The Accuser
 					coord = { 39.6, 81.2, REVENDRETH },
 					groups = {
-						i(175770),	-- Medallion of Dread (QI!)
+						objective(1, {	-- 0/1 Medallion of Dread
+							provider = { "i", 175770 },	-- Medallion of Dread
+							coord = { 39.2, 81.6, REVENDRETH },
+							cr = 164618,	-- The Fearstalker <Harvester of Dread>
+						}),
 						i(175487),	-- Nightcloaked Shoes
 						i(175485),	-- Shoes of Pained Absolution
 						i(175486),	-- Soul Hunter's Boots
@@ -318,7 +561,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 157199 },	-- Stonehead
 					coord = { 38.9, 66.0, REVENDRETH },
 					groups = {
-						o(354075, {	-- Blank Parchment
+						objective(1, {	-- 0/4 Blank Parchment
+							providers = {
+								{ "i", 171343 },	-- Blank Parchment
+								{ "o", 354075 },	-- Blank Parchment
+							},
 							coords = {
 								{ 37.8, 68.4, REVENDRETH },
 								{ 38.0, 70.3, REVENDRETH },
@@ -326,10 +573,18 @@ maproot(SHADOWLANDS, REVENDRETH, {
 								{ 38.2, 71.4, REVENDRETH },
 								{ 38.8, 69.9, REVENDRETH },
 							},
-							groups = { i(171343) },	-- Blank Parchment (QI!)
 						}),
-						i(171345),	-- Forged Letter of Condemnation (QI!)
-						i(171344),	-- Venthyr Calligraphy Set (QI!)
+						objective(2, {	-- 0/1 Venthyr Calligraphy Set
+							provider = { "i", 171344 },	-- Venthyr Calligraphy Set
+							crs = {
+								157576,	-- Forbidden Trapper
+								157577,	-- Forbidden Dissector
+								157579,	-- Forbidden Researcher
+							},
+						}),
+						objective(3, {	-- 0/1 Forged Letter of Condemnation
+							provider = { "i", 171345 },	-- Forged Letter of Condemnation
+						}),
 					},
 				}),
 				q(57405, {	-- Chasing Madness
@@ -342,6 +597,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 157639 },	-- Theotar
 					coord = { 38.0, 60.7, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Marquis Pummeler slain
+							provider = { "n", 157740 },	-- Marquis Pummeler
+							coord = { 33.8, 61.2, REVENDRETH },
+						}),
 						i(175425),	-- Handwraps of Pained Absolution
 						i(175423),	-- Nightcloaked Gloves
 						i(175426),	-- Soul Hunter's Gauntlets
@@ -353,14 +612,46 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 157639 },	-- Theotar
 					coord = { 38.0, 60.7, REVENDRETH },
 					groups = {
-						i(171468),	-- Regal Cloth Scrap (QI!)
-						i(171469),	-- Scorched Plank (QI!)
+						objective(1, {	-- 0/8 Scorched Plank
+							provider = { "i", 171469 },	-- Scorched Plank
+						}),
+						objective(2, {	-- 0/8 Regal Cloth Scrap
+							providers = {
+								{ "i", 171468 },	-- Regal Cloth Scrap
+								{ "o", 339503 },	-- Scorched Battle Standard
+								{ "o", 339504 },	-- Scorched Banner
+							},
+							coords = {
+								{ 37.0, 59.6, REVENDRETH },
+								{ 34.1, 60.3, REVENDRETH },
+							},
+							crs = {
+								157726,	-- Scorched Scavenger
+								157727,	-- Scorched Outcast
+								157731,	-- Scorched Scavenger
+								157740,	-- Marquis Pummeler
+								157784,	-- Scorched Bandit
+								157785,	-- Scorched Bandit
+								166819,	-- Smug Francise
+							},
+						}),
 					},
 				}),
 				q(57427, {	-- Unbearable Light
 					sourceQuests = { 57405 },	-- Chasing Madness
 					provider = { "n", 157639 },	-- Theotar
 					coord = { 38.0, 60.7, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/12 Ash ghouls slain
+							providers = {
+								{ "n", 157732 },	-- Blistering Ash Ghoul
+								{ "n", 166726 },	-- Blistering Ash Ghoul
+								{ "n", 157733 },	-- Crazed Ash Ghoul
+								{ "n", 160857 },	-- Sire Ladinas <The Lightrazed>
+								{ "n", 166727 },	-- Crazed Ash Ghoul
+							},
+						}),
+					},
 				}),
 				q(57442, {	-- Lost in the Desiccation
 					sourceQuests = {
@@ -396,6 +687,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 169105 },	-- Breakfist
 					coord = { 30.4, 45.6, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/100% Sinfall cleared out
+							providers = {
+								{ "n", 158708 },	-- Lingering Monitor
+								{ "n", 166083 },	-- Lingering Monitor
+								{ "n", 158702 },	-- Lurking Monitor
+								{ "n", 158710 },	-- Restless Monitor
+								{ "n", 169115 },	-- Silent Monitor
+								{ "n", 158701 },	-- Grand Monitor Rorok
+							},
+						}),
 						i(177637),	-- Sinfall Arquebus
 						i(177642),	-- Sinfall Darkblade
 						i(177643),	-- Sinfall Duelist's Rapier
@@ -421,6 +722,12 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 59327 },	-- In the Ruin of Rebellion
 					provider = { "n", 158615 },	-- Vorpalia
 					coord = { 42.8, 43.5, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/4 Containers of Dark Will opened
+							provider = { "o", 356397 },	-- Container of Dark Will
+							coord = { 42.5, 49.2, SINFALL_REACHES },
+						}),
+					},
 				}),
 				q(57690, {	-- Cages For All Occasions
 					sourceQuests = { 57689 },	-- Prince Renathal
@@ -432,7 +739,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 158645 },	-- Prince Renathal
 					coord = { 34.6, 18.6, THE_MAW },
 					groups = {
-						i(172446),	-- Renathal's Cage Key (QI!)
+						objective(1, {	-- 0/1 Renathal's Cage Key
+							provider = { "i", 172446 },	-- Renathal's Cage Key
+							coord = { 29.6, 20.8, THE_MAW },
+							cr = 158665,	-- Ghelak the Incarcerator <Mawsworn Keymaster>
+						}),
 					},
 				}),
 				q(57693, {	-- Torghast, Tower of the Damned
@@ -440,6 +751,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 158645 },	-- Prince Renathal
 					coord = { 34.6, 18.6, THE_MAW },
 					groups = {
+						objective(4, {	-- 0/1 Warden of Souls slain
+							provider = { "n", 175401 },	-- Warden of Souls
+						}),
 						i(175731),	-- Stolen Maw Badge
 					},
 				}),
@@ -447,12 +761,31 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 57693 },	-- Torghast, Tower of the Damned
 					provider = { "n", 162688 },	-- Prince Renathal
 					coord = { 25.8, 57.1, SINFALL_REACHES },
+					groups = {
+						objective(1, {	-- 0/1 Meet with Theotar
+							provider = { "n", 165297 },	-- Theotar <The Mad Duke>
+							coord = { 30.4, 65.0, SINFALL_REACHES },
+						}),
+						objective(2, {	-- 0/1 Meet with the Accuser
+							provider = { "n", 165291 },	-- The Accuser <Harvester of Pride>
+							coord = { 43.6, 51.6, REVENDRETH },
+						}),
+						objective(3, {	-- 0/1 Meet with General Draven
+							provider = { "n", 156985 },	-- General Draven
+							coord = { 52.0, 37.6, SINFALL_REACHES },
+						}),
+					},
 				}),
 				------ Chapter 7 ------
 				q(59644, {	-- Blinded By The Light
 					sourceQuests = { 57694 },	-- Refuge of Revendreth
 					provider = { "n", 162688 },	-- Prince Renathal
 					coord = { 52.4, 39.2, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/6 Mirrors aligned
+							provider = { "n", 165547 },	-- Unaligned Mirror
+						}),
+					},
 				}),
 				q(58086, {	-- The Master of Lies
 					sourceQuests = { 59644 },	-- Blinded By The Light
@@ -477,15 +810,28 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 57174 },	-- The Stoneborn
 					provider = { "n", 165859 },	-- Dimwiddle
 					coord = { 60.7, 62.5, REVENDRETH },
+					groups = {
+						objective(2, {	-- 0/1 Courier Araak found
+							provider = { "n", 169238 },	-- Courier Araak
+							coord = { 59.4, 66.6, REVENDRETH },
+						}),
+					},
 				}),
 				q(59712, {	-- The Lay of the Land
 					sourceQuests = { 59710 },	-- A Curious Invitation
 					provider = { "n", 169238 },	-- Courier Araak
 					coord = { 59.5, 66.7, REVENDRETH },
 					groups = {
-						o(349303, {	-- Taskmaster Matyas' Ruminations
+						objective(1, {	-- 0/1 Nadjia checked
+							provider = { "n", 165864 },	-- Nadjia the Mistblade
+							coord = { 60.0, 69.0, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Ruminations on True Names
+							providers = {
+								{ "i", 180177 },	-- Ruminations on True Names
+								{ "o", 349303 },	-- Taskmaster Matyas' Ruminations
+							},
 							coord = { 58.7, 69.3, REVENDRETH },
-							groups = { i(180177) },	-- Ruminations on True Names (QI!)
 						}),
 					},
 				}),
@@ -494,17 +840,38 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 165864 },	-- Nadjia the Mistblade
 					coord = { 59.9, 68.9, REVENDRETH },
 					groups = {
-						o(349381, {	-- Sinstone Fragment
-							coord = { 60.8, 72.1, REVENDRETH },
-							groups = { i(179981) },	-- Chipped Sinstone (QI!)
+						objective(2, {	-- 0/1 Cobwobble questioned
+							provider = { "n", 166541 },	-- Cobwobble
+							coord = { 60.2, 68.4, REVENDRETH },
 						}),
-						o(349380, {	-- Sinstone Fragment
-							coord = { 60.5, 69.8, REVENDRETH },
-							groups = { i(179980) },	-- Cracked Sinstone (QI!)
+						objective(3, {	-- 0/1 Dobwobble questioned
+							provider = { "n", 166543 },	-- Dobwobble
+							coord = { 60.0, 69.6, REVENDRETH },
 						}),
-						o(349379, {	-- Sinstone Fragment (QI!)
+						objective(4, {	-- 0/1 Slobwobble questioned
+							provider = { "n", 166542 },	-- Slobwobble
+							coord = { 61.2, 68.0, REVENDRETH },
+						}),
+						objective(6, {	-- 0/1 Worn Sinstone
+							providers = {
+								{ "i", 179979 },	-- Worn Sinstone
+								{ "o", 349379 },	-- Sinstone Fragment
+							},
 							coord = { 61.0, 67.7, REVENDRETH },
-							groups = { i(179979) },	-- Worn Sinstone (QI!)
+						}),
+						objective(7, {	-- 0/1 Cracked Sinstone
+							providers = {
+								{ "i", 179980 },	-- Cracked Sinstone
+								{ "o", 349380 },	-- Sinstone Fragment
+							},
+							coord = { 60.5, 69.8, REVENDRETH },
+						}),
+						objective(8, {	-- 0/1 Chipped Sinstone
+							providers = {
+								{ "i", 179981 },	-- Chipped Sinstone
+								{ "o", 349381 },	-- Sinstone Fragment
+							},
+							coord = { 60.8, 72.1, REVENDRETH },
 						}),
 						---
 						i(178071),	-- Amice of Pained Absolution
@@ -522,7 +889,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 165864 },	-- Nadjia the Mistblade
 					coord = { 59.9, 68.9, REVENDRETH },
 					groups = {
-						i(177765),	-- Witherfall Special Reserve (QI!)
+						objective(1, {	-- 0/1 Witherfall Special Reserve
+							provider = { "i", 177765 },	-- Witherfall Special Reserve
+							coord = { 63.6, 73.2, REVENDRETH },
+							cr = 166042,	-- Mucksquint
+						}),
 					},
 				}),
 				q(59713, {	-- Active Ingredients
@@ -530,7 +901,18 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 165864 },	-- Nadjia the Mistblade
 					coord = { 59.9, 68.9, REVENDRETH },
 					groups = {
-						o(349385, {	-- Scythe Bloom
+						objective(1, {	-- 0/1 Pristine Venom Gland
+							provider = { "i", 177713 },	-- Pristine Venom Gland
+							crs = {
+								165989,	-- Ebon Crawler
+								166005,	-- Ebon Crawler Hatchling
+							},
+						}),
+						objective(2, {	-- 0/60 Scythe Bloom Pollen
+							providers = {
+								{ "i", 177714 },	-- Scythe Bloom Pollen
+								{ "o", 349385 },	-- Scythe Bloom
+							},
 							coords = {
 								{ 62.3, 70.7, REVENDRETH },
 								{ 62.4, 69.4, REVENDRETH },
@@ -541,9 +923,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 								{ 62.9, 70.1, REVENDRETH },
 								{ 63.1, 68.2, REVENDRETH },
 							},
-							groups = { i(177714) },	-- Scythe Bloom Pollen (QI!)
 						}),
-						i(177713),	-- Pristine Venom Gland (QI!)
 					},
 				}),
 				q(59715, {	-- Message for Matyas
@@ -559,7 +939,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 166081 },	-- Taskmaster Matyas
 					coord = { 60.1, 69.4, REVENDRETH },
 					groups = {
-						i(177881),	-- Nadjia's Sinstone (QI!)
+						objective(2, {	-- 0/1 Nadjia's Sinstone
+							provider = { "i", 177881 },	-- Nadjia's Sinstone
+						}),
 						i(175498),	-- Nightcloaked Pants
 						i(175418),	-- Nightcloaked Vest
 						i(175496),	-- Pantaloons of Pained Absolution
@@ -575,7 +957,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 165864 },	-- Nadjia the Mistblade
 					coord = { 60.1, 69.2, REVENDRETH },
 					groups = {
-						i(179359),	-- Sinstone Fragment (QI!)
+						objective(1, {	-- 0/3 Compelled venthyr freed
+							provider = { "i", 179359 },	-- Sinstone Fragment
+						}),
 						i(178077),	-- Briarbane Signet
 					},
 				}),
@@ -583,6 +967,17 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					sourceQuests = { 59716 },	-- Comfortably Numb
 					provider = { "n", 165864 },	-- Nadjia the Mistblade
 					coord = { 60.1, 69.2, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/12 Matyas' followers killed
+							providers = {
+								{ "n", 166651 },	-- Bladewing Guard
+								{ "n", 166653 },	-- Briarbane Footman
+								{ "n", 166677 },	-- Briarbane Arbalest
+								{ "n", 166652 },	-- Bladewing Guard
+								{ "n", 166654 },	-- Briarbane Cavalier
+							},
+						}),
+					},
 				}),
 				q(59726, {	-- It's a Trap
 					sourceQuests = {
@@ -615,7 +1010,21 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 167489 },	-- Lajos
 					coord = { 62.2, 61.3, REVENDRETH },
 					groups = {
-						i(178565),	-- Suspicious Message (QI!)
+						objective(1, {	-- 0/1 Courier Rokalai clue found
+							provider = { "n", 156295 },	-- Courier Rokalai <Flight Master>
+							coord = { 60.4, 60.6, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Talk to Globknob
+							provider = { "n", 167838 },	-- Globknob
+							coord = { 63.2, 60.8, REVENDRETH },
+						}),
+						objective(3, {	-- 0/1 Suspicious Message
+							provider = { "i", 178565 },	-- Suspicious Message
+						}),
+						objective(4, {	-- 0/1 Manifestation killed
+							provider = { "n", 167543 },	-- Manifestation of Fear
+							coord = { 62.6, 64.6, REVENDRETH },
+						}),
 					},
 				}),
 				q(60178, {	-- And Then There Were None
@@ -623,6 +1032,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 167489 },	-- Lajos
 					coord = { 62.2, 61.3, REVENDRETH },
 					groups = {
+						objective(2, {	-- 0/1 Ilka invited
+							provider = { "n", 168237 },	-- Ilka
+							coord = { 63.2, 60.4, REVENDRETH },
+						}),
 						i(175766),	-- Ilka's Hunting Cloak
 						i(175737),	-- Samu's Inkwell Pendant
 					},
@@ -654,7 +1067,13 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 157846 },	-- Rendle
 					coord = { 72.5, 73.2, REVENDRETH },
 					groups = {
-						i(171966),	-- Gem of Binding (QI!)
+						objective(1, {	-- 0/1 Dredger dredged
+							provider = { "n", 157884 },	-- Ripened Dredger
+							coord = { 72.4, 73.6, REVENDRETH },
+						}),
+						objective(4, {	-- 0/1 Gem of Binding
+							provider = { "i", 171966 },	-- Gem of Binding
+						}),
 					},
 				}),
 				q(57477, {	-- We're Gonna Need a Bigger Dredger
@@ -667,6 +1086,24 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 158001 },	-- Bootus
 					coord = { 72.8, 73.9, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/1 Bootus boarded
+							provider = { "n", 157898 },	-- Bootus
+							coord = { 72.8, 73.8, REVENDRETH },
+						}),
+						objective(2, {	-- 0/25 Devourers slain
+							providers = {
+								{ "n", 157955 },	-- Rampaging Devourer
+								{ "n", 166852 },	-- Rampaging Mite
+							},
+							coords = {
+								{ 73.4, 75.4, REVENDRETH },
+								{ 74.8, 74.4, REVENDRETH },
+							},
+						}),
+						objective(4, {	-- 0/1 Charthox slain
+							provider = { "n", 157954 },	-- Charthox
+							coord = { 75.2, 77.2, REVENDRETH },
+						}),
 						i(177655),	-- Air Bootuses
 						i(177656),	-- Boot-a-Charge Flyers
 						i(177653),	-- Bootus Hardeneds
@@ -689,11 +1126,23 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					},
 					provider = { "n", 160116 },	-- The Accuser
 					coord = { 71.7, 40.3, REVENDRETH },
+					groups = {
+						objective(2, {	-- 0/1 Shattered Soul slain
+							provider = { "n", 160120 },	-- Shattered Soul
+							coord = { 71.6, 40.6, REVENDRETH },
+						}),
+					},
 				}),
 				q(57922, {	-- The Proper Punishment
 					sourceQuests = { 57919 },	-- An Abuse of Power
 					provider = { "n", 160116 },	-- The Accuser
 					coord = { 71.8, 40.3, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Fata the Soulflayer slain
+							provider = { "n", 159677 },	-- Fata the Soulflayer
+							coord = { 65.4, 43.8, REVENDRETH },
+						}),
+					},
 				}),
 				q(57920, {	-- The Proper Souls
 					sourceQuests = { 57919 },	-- An Abuse of Power
@@ -705,9 +1154,25 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 160116 },	-- The Accuser
 					coord = { 71.8, 40.3, REVENDRETH },
 					groups = {
-						i(173696),	-- Venthyr Ritual Dagger (QI!)
-						i(173695),	-- Venthyr Ritual Robes (QI!)
-						i(173697),	-- Venthyr Ritual Tome (QI!)
+						objective(1, {	-- 0/1 Venthyr Ritual Robes
+							provider = { "i", 173695 },	-- Venthyr Ritual Robes
+						}),
+						objective(2, {	-- 0/1 Venthyr Ritual Dagger
+							provider = { "i", 173696 },	-- Venthyr Ritual Dagger
+						}),
+						objective(3, {	-- 0/1 Venthyr Ritual Tome
+							provider = { "i", 173697 },	-- Venthyr Ritual Tome
+							crs = {
+								158893,	-- Depraved Tutor
+								158894,	-- Depraved Caregiver
+								158927,	-- Depraved Disciple
+								159659,	-- Depraved Soulflayer
+								176116,	-- Depraved Tutor
+								176119,	-- Depraved Caregiver
+								176121,	-- Depraved Disciple
+								176132,	-- Depraved Soulflayer
+							},
+						}),
 					},
 				}),
 				q(57923, {	-- Ritual of Absolution
@@ -739,17 +1204,26 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 163073 },	-- Cryptkeeper Kassir
 					coord = { 70.1, 56.1, REVENDRETH },
 					groups = {
-						o(339224, {	-- Temel's Body
+						objective(1, {	-- 0/1 Temel's Body
+							providers = {
+								{ "i", 173737 },	-- Temel's Body
+								{ "o", 339224 },	-- Temel's Body
+							},
 							coord = { 68.9, 53.3, REVENDRETH },
-							groups = { i(173737) },	-- Temel's Body (QI!)
 						}),
-						o(339226, {	-- Temel's Head
+						objective(2, {	-- 0/1 Temel's Wings
+							providers = {
+								{ "i", 173738 },	-- Temel's Wings
+								{ "o", 339225 },	-- Temel's Wings
+							},
+							coord = { 66.1, 53.1, REVENDRETH },
+						}),
+						objective(3, {	-- 0/1 Temel's Head
+							providers = {
+								{ "i", 173739 },	-- Temel's Head
+								{ "o", 339226 },	-- Temel's Head
+							},
 							coord = { 70.2, 53.8, REVENDRETH },
-							groups = { i(173739) },	-- Temel's Head (QI!)
-						}),
-						o(339225, {	-- Temel's Wings
-							coord =  { 66.1, 53.1, REVENDRETH },
-							groups = { i(173738) },	-- Temel's Wings (QI!)
 						}),
 					},
 				}),
@@ -773,6 +1247,12 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					},
 					provider = { "n", 160248 },	-- Archivist Fane
 					coord = { 73.0, 52.0, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Inquisitor Traian slain
+							provider = { "n", 159151 },	-- Inquisitor Traian
+							coord = { 76.0, 51.8, REVENDRETH },
+						}),
+					},
 				}),
 				q(58092, {	-- Halls of Atonement: Your Absolution
 					sourceQuests = { 57929 },	-- Hunting an Inquisitor
@@ -780,6 +1260,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 73.0, 52.0, REVENDRETH },
 					maps = { 1663 },	-- Halls of Atonement
 					groups = {
+						objective(1, {	-- 0/1 Lord Chamberlain slain
+							provider = { "n", 164218 },	-- Lord Chamberlain
+						}),
 						i(184717),	-- Lord Chamberlain's Cloak
 					},
 				}),
@@ -790,7 +1273,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 158038 },	-- Laurent
 					coord = { 26.3, 49.0, REVENDRETH },
 					groups = {
-						i(172074),	-- Laurent's Belongings (QI!)
+						objective(1, {	-- 0/1 Laurent's Belongings
+							provider = { "i", 172074 },	-- Laurent's Belongings
+							coord = { 29.6, 48.6, REVENDRETH },
+							cr = 158165,	-- Costel
+						}),
 						i(175504),	-- Cord of Pained Absolution
 						i(175506),	-- Nightcloaked Waistcord
 						i(175505),	-- Soul Hunter's Cinch
@@ -802,26 +1289,73 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 158038 },	-- Laurent
 					coord = { 26.3, 49.0, REVENDRETH },
 					groups = {
-						i(172085),	-- Mirror Fragment (QI!)
-						i(172086),	-- Mirror Fragment (QI!)
-						i(172087),	-- Mirror Fragment (QI!)
+						objective(2, {	-- 0/1 Mirror Fragment
+							provider = { "i", 172085 },	-- Mirror Fragment
+						}),
+						objective(4, {	-- 0/1 Mirror Fragment
+							provider = { "i", 172086 },	-- Mirror Fragment
+						}),
+						objective(6, {	-- 0/1 Mirror Fragment
+							provider = { "i", 172087 },	-- Mirror Fragment
+						}),
 					},
 				}),
 				q(57571, {	-- Moving Mirrors
 					sourceQuests = { 57532 },	-- Foraging for Fragments
 					provider = { "n", 158205 },	-- Laurent
 					coord = { 24.2, 49.3, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Simone freed
+							provider = { "o", 344792 },	-- Mirror Trap
+							coord = { 22.5, 52.1, REVENDRETH },
+						}),
+					},
 				}),
 				q(57533, {	-- Light Punishment
 					sourceQuests = { 57571 },	-- Moving Mirrors
 					provider = { "n", 158088 },	-- Simone
 					coord = { 24.2, 49.4, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/5 Blistering Outcasts freed
+							provider = { "n", 158424 },	-- Blistering Outcast
+						}),
+						objective(2, {	-- 0/3 Mirror Fragment A
+							provider = { "o", 345352 },	-- Mirror Trap
+							coord = { 21.7, 50.3, REVENDRETH },
+						}),
+						objective(3, {	-- 0/3 Mirror Fragment B
+							provider = { "o", 345351 },	-- Mirror Trap
+							coord = { 22.7, 50.1, REVENDRETH },
+						}),
+						objective(4, {	-- 0/3 Mirror Fragment C
+							provider = { "o", 345350 },	-- Mirror Trap
+							coord = { 22.5, 52.0, REVENDRETH },
+						}),
+						objective(5, {	-- 0/3 Mirror Fragment D
+							provider = { "o", 345349 },	-- Mirror Trap
+							coord = { 23.1, 49.6, REVENDRETH },
+						}),
+						objective(6, {	-- 0/3 Mirror Fragment E
+							provider = { "o", 345340 },	-- Mirror Trap
+							coord = { 22.2, 48.3, REVENDRETH },
+						}),
+					},
 				}),
 				q(57534, {	-- When Only Ash Remains
 					sourceQuests = { 57571 },	-- Moving Mirrors
 					provider = { "n", 158205 },	-- Laurent
 					coord = { 24.2, 49.4, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/10 Ashen Ravager slain
+							providers = {
+								{ "n", 158420 },	-- Ashen Ravager
+								{ "n", 164524 },	-- Ashen Ravager
+							},
+							coords = {
+								{ 21.8, 50.4, REVENDRETH },
+								{ 22.4, 52.0, REVENDRETH },
+							},
+						}),
 						i(175507),	-- Bindings of Pained Absolution
 						i(175716),	-- Emberscorched Band
 						i(175510),	-- Nightcloaked Bracers
@@ -836,6 +1370,15 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					},
 					provider = { "n", 158205 },	-- Laurent
 					coord = { 24.2, 49.4, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/10 Mirror Fragment
+							providers = {
+								{ "i", 172220 },	-- Mirror Fragment
+								{ "o", 348520 },	-- Anima Stores
+							},
+							coord = { 24.9, 54.2, REVENDRETH },
+						}),
+					},
 				}),
 				q(59427, {	-- We Need More Power
 					sourceQuests = {
@@ -844,6 +1387,18 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					},
 					provider = { "n", 158088 },	-- Simone
 					coord = { 24.2, 49.4, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/100% Anima collected
+							providers = {
+								{ "o", 348520 },	-- Anima Stores
+								{ "o", 348527 },	-- Anima Stores
+							},
+							coords = {
+								{ 24.9, 54.2, REVENDRETH },
+								{ 24.3, 51.8, REVENDRETH },
+							},
+						}),
+					},
 				}),
 				q(57536, {	-- Mirror Making, Not Breaking
 					sourceQuests = {
@@ -853,6 +1408,18 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 158205 },	-- Laurent
 					coord = { 24.2, 49.4, REVENDRETH },
 					groups = {
+						objective(2, {	-- 0/1 Speak to Laurent
+							provider = { "n", 164420 },	-- Laurent
+							coord = { 24.2, 49.4, REVENDRETH },
+						}),
+						objective(3, {	-- 0/100% Laurent and Simone defended
+							providers = {
+								{ "n", 158479 },	-- Fiendish Lookout
+								{ "n", 158480 },	-- Stone Legion Enforcer
+								{ "n", 175906 },	-- Fiendish Minion
+							},
+							coord = { 24.6, 50.4, REVENDRETH },
+						}),
 						i(175733),	-- Brimming Ember Shard
 						i(177657),	-- Overflowing Ember Mirror
 					},
@@ -863,7 +1430,14 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 168455 },	-- Sabina
 					coord = { 35.0, 53.9, REVENDRETH },
 					groups = {
-						i(178898),	-- Pungent Swarmer Toxin (QI!)
+						objective(1, {	-- 0/4 Pungent Swarmer Toxin
+							providers = {
+								{ "i", 178898 },	-- Pungent Swarmer Toxin
+								{ "o", 364348 },	-- Bottle of Settling Ash
+							},
+							coord = { 37.8, 59.2, REVENDRETH },
+							cr = 160613,	-- Ravenous Swarm
+						}),
 					},
 				}),
 				q(60468, {	-- Rubble Rummaging
@@ -871,13 +1445,31 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 168455 },	-- Sabina
 					coord = { 35.0, 53.9, REVENDRETH },
 					groups = {
-						i(178904),	-- Shackle Key (QI!)
+						objective(1, {	-- 0/1 Shackle Key
+							provider = { "i", 178904 },	-- Shackle Key
+						}),
 					},
 				}),
 				q(60469, {	-- Safe in the Shadows
 					sourceQuests = { 60467 },	-- A Rousing Aroma
 					provider = { "n", 168455 },	-- Sabina
 					coord = { 35.0, 53.9, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/3 Find Sabina's companions
+							providers = {
+								{ "o", 352120 },	-- Tattered Journal
+								{ "o", 352119 },	-- Stained Dagger
+							},
+							coords = {
+								{ 37.7, 53.5, REVENDRETH },
+								{ 37.7, 53.7, REVENDRETH },
+							},
+						}),
+						objective(2, {	-- 0/1 Search for clues
+							provider = { "o", 352121 },	-- Light Satchel
+							coord = { 37.9, 53.6, REVENDRETH },
+						}),
+					},
 				}),
 				q(60470, {	-- Setting Sabina Free
 					sourceQuests = {
@@ -887,6 +1479,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 168455 },	-- Sabina
 					coord = { 35.0, 53.9, REVENDRETH },
 					groups = {
+						objective(2, {	-- 0/1 Sabina slain
+							provider = { "n", 168525 },	-- Sabina
+							coord = { 35.0, 53.8, REVENDRETH },
+						}),
 						i(175736),	-- Hopebreaker Pendant
 					},
 				}),
@@ -898,7 +1494,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 60.0, 58.0, REVENDRETH },	-- rough coords where NPC will spawn for quest
 					cost = { { "i", 180583, 1 } },	-- Impressionable Gorger Spawn (technically this doesn't stay in your inventory, but i think this is a better way to display it - when it was added as a drop, the rare still showed up as something you needed to do, vs 'cost' that will disappear as soon as this quest is done)
 					groups = {
-						i(182314),	-- Endmire Vineroot (QI!)
+						objective(1, {	-- 0/18 Endmire Vineroot
+							provider = { "i", 182314 },	-- Endmire Vineroot
+						}),
 						i(182590),	-- Vinewormed Coin Pouch
 					},
 				}),
@@ -907,7 +1505,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 174482 },	-- Impressionable Gorger Spawn
 					coord = { 60.0, 58.0, REVENDRETH },	-- rough coords where NPC will spawn for quest
 					groups = {
-						i(182314),	-- Endmire Vineroot (QI!)
+						objective(1, {	-- 0/35 Endmire Vineroot
+							provider = { "i", 182314 },	-- Endmire Vineroot
+						}),
 						i(182591),	-- Vinecovered Infused Rubies
 					},
 				}),
@@ -916,7 +1516,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 174482 },	-- Impressionable Gorger Spawn
 					coord = { 60.0, 58.0, REVENDRETH },	-- rough coords where NPC will spawn for quest
 					groups = {
-						i(182315),	-- Infused Endmire Fruit (QI!)
+						objective(1, {	-- 0/10 Infused Endmire Fruit
+							provider = { "i", 182315 },	-- Infused Endmire Fruit
+						}),
 						i(182592),	-- Infused Endmire Fruit
 					},
 				}),
@@ -925,7 +1527,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 174482 },	-- Impressionable Gorger Spawn
 					coord = { 60.0, 58.0, REVENDRETH },	-- rough coords where NPC will spawn for quest
 					groups = {
-						i(182315),	-- Infused Endmire Fruit (QI!)
+						objective(1, {	-- 0/16 Infused Endmire Fruit
+							provider = { "i", 182315 },	-- Infused Endmire Fruit
+						}),
 						i(182593),	-- Sinrunner Carving
 					},
 				}),
@@ -953,6 +1557,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					provider = { "n", 174482 },	-- Impressionable Gorger Spawn
 					coord = { 60.0, 58.0, REVENDRETH },	-- rough coords where NPC will spawn for quest
 					groups = {
+						objective(1, {	-- 0/1 Unbidden Worldeater slain
+							provider = { "n", 157698 },	-- Unbidden Worldeater
+							coord = { 66.2, 62.0, REVENDRETH },
+						}),
 						i(182589, {	-- Loyal Gorger (MOUNT!)
 							cost = { { "i", 180583, 1 } },	-- Impressionable Gorger Spawn
 							-- tagged with cost here so that it shows under the Rare for the start of the quest chain item
@@ -976,7 +1584,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "n", 156384 },	-- Huntmaster Constantin
 				coord = { 48.5, 68.5, REVENDRETH },
 				groups = {
-					i(174957),	-- Abel's Rapier (QI!)
+					objective(1, {	-- 0/1 Abel's Rapier
+						provider = { "i", 174957 },	-- Abel's Rapier
+						coord = { 48.6, 78.6, REVENDRETH },
+						cr = 163282,	-- Packmother Soulfang
+					}),
 				},
 			}),
 			q(57928, {	-- Atonement Crypt Key
@@ -989,7 +1601,21 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "o", 355296 },	-- Bounty: Beast Control
 				coord = { 49.6, 75.9, REVENDRETH },
 				groups = {
-					i(179719),	-- Anima Lure (QI!)
+					objective(1, {	-- 0/6 Dredbats slain
+						providers = {
+							{ "n", 156395 },	-- Starving Dredbat
+							{ "n", 163037 },	-- Terroize Soul
+							{ "n", 163251 },	-- Bonemauler Packleader
+							{ "n", 169154 },	-- Famished Fangling
+						},
+						coords = {
+							{ 50.2, 75.8, REVENDRETH },
+							{ 51.6, 75.4, REVENDRETH },
+						},
+					}),
+					objective(2, {	-- 0/1 Anima Lure
+						provider = { "i", 179719 },	-- Anima Lure
+					}),
 				},
 			}),
 			q(58717, {	-- Bell of Remembrance
@@ -997,15 +1623,35 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				coord = { 67.0, 33.6, REVENDRETH },
 				customCollect = "SL_COV_VEN",	-- Venthyr
 				crs = { 160716 },	-- Sinstone Rampager
+				groups = {
+					objective(1, {	-- 0/1 Bell of Remembrance
+						providers = {
+							{ "i", 174674 },	-- Bell of Remembrance
+							{ "o", 358040 },	-- Catacombs Cache
+						},
+						coord = { 67.4, 30.3, REVENDRETH },
+						cr = 160716,	-- Sinstone Rampager
+					}),
+				},
 			}),
 			q(60514, {	-- Hunting Trophies
 				sourceQuests = { 59014 },	-- King of the Hill
 				provider = { "n", 156384 },	-- Huntmaster Constantin
 				coord = { 48.5, 68.4, REVENDRETH },
 				groups = {
-					i(179316),	-- Doomfang Skull (QI!)
-					i(178996),	-- Pristine Deathwalker Paw (QI!)
-					i(178997),	-- Prized Fearspinner Fangs (QI!)
+					objective(1, {	-- 0/3 Doomfang Skull
+						providers = {
+							{ "i", 179316 },	-- Doomfang Skull
+							{ "o", 364337 },	-- Hopebreaker Snare
+						},
+						coord = { 50.4, 64.5, REVENDRETH },
+					}),
+					objective(2, {	-- 0/3 Pristine Deathwalker Paw
+						provider = { "i", 178996 },	-- Pristine Deathwalker Paw
+					}),
+					objective(3, {	-- 0/3 Prized Fearspinner Fangs
+						provider = { "i", 178997 },	-- Prized Fearspinner Fangs
+					}),
 				},
 			}),
 			q(60487, {	-- It Used to Be Quiet Here
@@ -1013,14 +1659,22 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "n", 168698 },	-- Chiselgrump
 				coord = { 69.5, 53.3, REVENDRETH },
 				groups = {
-					o(352452, {	-- Dredger Chisel
-						i(179002),	-- Dredger Chisel (QI!)
+					objective(1, {	-- 0/8 Dredger Chisel
+						providers = {
+							{ "i", 179002 },	-- Dredger Chisel
+							{ "o", 352452 },	-- Dredger Chisel
+						},
 					}),
 				},
 			}),
 			q(61432, {	-- Lost Journals
 				provider = { "i", 180834 },	-- Renathal's Journal Pages
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Renathal's Journal Pages
+						provider = { "i", 180834 },	-- Renathal's Journal Pages
+					}),
+				},
 			}),
 			q(62189, {	-- Parasol Components
 				qs = 182738,	-- Bundle of Smuggled Parasol Components (QS!)
@@ -1036,25 +1690,45 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				coord = { 73.2, 34.0, REVENDRETH },
 				customCollect = "SL_COV_VEN",	-- Venthyr
 				groups = {
-					i(174741),	-- Bell of Remembrance (QI!)
+					objective(1, {	-- 0/1 Soul processed
+						provider = { "i", 174741 },	-- Bell of Remembrance
+					}),
 				},
 			}),
 			q(58327, {	-- Snacks for Stonehead
 				description = "Pick up the Hollow Rock at |cFFFFFFFF38.8, 64.3|r, or Stonehead will fling you away when you try to approach the quest.",
 				coord = { 39.2, 65.2, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/50 Gooey Bug Bites
+						providers = {
+							{ "i", 175829 },	-- Gooey Bug Bites
+							{ "o", 364348 },	-- Bottle of Settling Ash
+						},
+						coord = { 37.8, 59.2, REVENDRETH },
+					}),
+					objective(2, {	-- 0/20 Ash Crisps
+						provider = { "i", 175826 },	-- Ash Crisps
+					}),
+					objective(3, {	-- 0/6 Mirror Candy
+						providers = {
+							{ "i", 175828 },	-- Mirror Candy
+							{ "o", 348520 },	-- Anima Stores
+						},
+						coord = { 24.9, 54.2, REVENDRETH },
+					}),
+					objective(4, {	-- 0/1 A Light Snack
+						provider = { "i", 175840 },	-- A Light Snack
+					}),
 					ach(14272),	-- Best Bud With Benefits
-					i(175840),	-- A Light Snack (QI!)
-					i(175826),	-- Ash Crisps (QI!)
-					i(175829),	-- Gooey Bug Bites (QI!)
-					i(175828),	-- Mirror Candy (QI!)
 				},
 			}),
 			q(60480, {	-- The Endmire
 				provider = { "n", 168618 },	-- Tessle the Snitch
 				coord = { 65.1, 63.5, REVENDRETH },
 				groups = {
-					i(175751),	-- Infused Ruby (QI!)
+					objective(1, {	-- 0/5 Infused Ruby
+						provider = { "i", 175751 },	-- Infused Ruby
+					}),
 				},
 			}),
 			q(58060, {	-- The Night Market
@@ -1069,7 +1743,9 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "o", 352490 },	-- Join the Rebellion!
 				coord = { 67.7, 67.6, REVENDRETH },
 				groups = {
-					i(173945),	-- Join the Prince! (QI!)
+					objective(1, {	-- 0/9 Join the Prince!
+						provider = { "i", 173945 },	-- Join the Prince!
+					}),
 					i(177665),	-- Spectral Handkerchief
 				},
 			}),
@@ -1078,6 +1754,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "o", 351885 },	-- Wanted: Aggregate of Doom
 				coord = { 59.1, 69.2, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/1 Aggregate of Doom slain
+						provider = { "n", 165706 },	-- Aggregate of Doom
+						coord = { 61.0, 73.0, REVENDRETH },
+					}),
 					i(180288),	-- Silver-Bladed Excavator
 				},
 			}),
@@ -1086,6 +1766,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "o", 351886 },	-- Wanted: Duke Anton
 				coord = { 60.7, 40.1, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/1 Duke Anton slain
+						provider = { "n", 161647 },	-- Duke Anton <House Briarbane>
+						coord = { 53.0, 38.4, REVENDRETH },
+					}),
 					i(179380),	-- Redelev Purse
 				},
 			}),
@@ -1094,6 +1778,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "o", 351874 },	-- Wanted: Enforcer Kristof
 				coord = { 30.6, 48.9, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/1 Enforcer Kristof slain
+						provider = { "n", 168118 },	-- Enforcer Kristof
+						coord = { 22.8, 55.8, REVENDRETH },
+					}),
 					i(181714),	-- Jeweled Hand Fan
 				},
 			}),
@@ -1101,12 +1789,22 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				sourceQuests = { 57025 },	-- A Plea to Revendreth
 				provider = { "o", 351887 },	-- Wanted: Lord Darion
 				coord = { 60.8, 40.0, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Lord Darion slain
+						provider = { "n", 161620 },	-- Lord Darion <House Redelav>
+						coord = { 54.6, 34.4, REVENDRETH },
+					}),
+				},
 			}),
 			q(60276, {	-- WANTED: Summoner Marcelis
 				sourceQuests = { 57025 },	-- A Plea to Revendreth
 				provider = { "o", 351888 },	-- Wanted: Summoner Marcelis
 				coord = { 30.8, 49.0, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/1 Summoner Marcelis slain
+						provider = { "n", 168093 },	-- Summoner Marcelis
+						coord = { 30.2, 63.8, REVENDRETH },
+					}),
 					i(180459),	-- Desiccation Duster
 				},
 			}),
@@ -1115,6 +1813,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				provider = { "o", 351889 },	-- Wanted: The Pale Doom
 				coord = { 62.2, 63.5, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/1 The Pale Doom slain
+						provider = { "n", 163624 },	-- The Pale Doom
+						coord = { 56.0, 58.4, REVENDRETH },
+					}),
 					i(180458),	-- Writ of Tithe Exemption
 				},
 			}),
@@ -1123,12 +1825,39 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					description = "Probably have to be on quest 57175, Inquisitor Vilhelm's Sinstone for this to show up.",
 					sourceQuests = { 59021 },	-- Herald Their Demise
 					coord = { 65.2, 47.0, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/100% Halls of Atonement purged
+							providers = {
+								{ "n", 164205 },	-- Frantic Mason
+								{ "n", 164209 },	-- Avowed Witness
+								{ "n", 169771 },	-- Soul Monitor
+								{ "n", 164208 },	-- Soul Monitor
+								{ "n", 164220 },	-- Avowed Guarantor
+								{ "n", 163973 },	-- Inquisitor Vilhelm
+								{ "n", 164198 },	-- Doom <The Accuser's Pet>
+								{ "n", 164235 },	-- Avowed Avenger
+								{ "n", 164197 },	-- Justice <The Accuser's Pet>
+								{ "n", 163675 },	-- Burden of Pride
+							},
+						}),
+					},
 				}),
 				q(59211, {	-- Forgotten Village
 					sourceQuests = { 60313 },	-- Dredhollow
 					coord = { 42.0, 79.0, REVENDRETH },
 					lockCriteria = { 1, "lvl", 60 },
 					lvl = { 58, 59 },
+					groups = {
+						objective(1, {	-- 0/100% Dredhollow threats eliminated
+							providers = {
+								{ "n", 168319 },	-- Scavenging Bonemauler
+								{ "n", 155795 },	-- Dread Crawler
+								{ "n", 168321 },	-- Scavenging Alpha
+								{ "n", 168345 },	-- Parched Gorger
+								{ "n", 168374 },	-- Thirsting Mite
+							},
+						}),
+					},
 				}),
 			}),
 			n(BONUS_OBJECTIVES, sharedData({
@@ -1139,12 +1868,40 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				q(62781, {	-- Ash You Like It [Pre-60]
 					coord = { 36.6, 56.0, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/100% Desiccation decimated
+							providers = {
+								{ "n", 157733 },	-- Crazed Ash Ghoul
+								{ "n", 157726 },	-- Scorched Scavenger
+								{ "n", 157732 },	-- Blistering Ash Ghoul
+								{ "n", 175040 },	-- Desiccation Refugee
+								{ "n", 157731 },	-- Scorched Scavenger
+								{ "n", 175052 },	-- Turbulent Cinders
+								{ "o", 364348 },	-- Bottle of Settling Ash
+								{ "n", 157785 },	-- Scorched Bandit
+							},
+						}),
 						i(181334),	-- Essence Extractor
 					},
 				}),
 				q(62784, {	-- Charlatans [Pre-60]
 					coord = { 72.0, 49.0, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/100% Depravity purged
+							providers = {
+								{ "n", 158893 },	-- Depraved Tutor
+								{ "n", 158979 },	-- Silent Proctor
+								{ "n", 176119 },	-- Depraved Caregiver
+								{ "n", 158894 },	-- Depraved Caregiver
+								{ "n", 159659 },	-- Depraved Soulflayer
+								{ "n", 176116 },	-- Depraved Tutor
+								{ "n", 176121 },	-- Depraved Disciple
+								{ "n", 158927 },	-- Depraved Disciple
+								{ "n", 159677 },	-- Fata the Soulflayer
+								{ "n", 176117 },	-- Silent Proctor
+								{ "n", 176132 },	-- Depraved Soulflayer
+								{ "n", 156260 },	-- Depraved Soulflayer
+							},
+						}),
 						i(181189),	-- Darkwing Rebel's Striders
 						i(181179),	-- Sincollector's Leggings
 						i(181185),	-- Soulstalker Breeches
@@ -1154,6 +1911,19 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				q(62780, {	-- Parasites of Reality [Pre-60]
 					coord = { 67.2, 61.0, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/100% Endmire horrors eliminated
+							providers = {
+								{ "n", 160477 },	-- Manifestation of Rage
+								{ "n", 156061 },	-- Devourer Mite
+								{ "n", 160454 },	-- Ravenous Animite
+								{ "n", 160455 },	-- Manifestation of Gluttony
+								{ "n", 157698 },	-- Unbidden Worldeater
+								{ "n", 165206 },	-- Endlurker
+								{ "n", 175077 },	-- Devourer Mite
+								{ "n", 175076 },	-- Leeching Amalgamation
+								{ "n", 175270 },	-- Mired Soul
+							},
+						}),
 						i(181194),	-- Darkwing Rebel's Cinch
 						i(181176),	-- Sincollector's Sandals
 						i(181183),	-- Soulstalker Grips
@@ -1163,6 +1933,15 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				q(62783, {	-- Stalking Fear [Pre-60]
 					coord = { 41.6, 77.6, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/100% Dredhollow threats eliminated
+							providers = {
+								{ "n", 168319 },	-- Scavenging Bonemauler
+								{ "n", 155795 },	-- Dread Crawler
+								{ "n", 168321 },	-- Scavenging Alpha
+								{ "n", 168345 },	-- Parched Gorger
+								{ "n", 168374 },	-- Thirsting Mite
+							},
+						}),
 						i(181195),	-- Darkwing Rebel's Bracers
 						i(181180),	-- Sincollector's Cord
 						i(181187),	-- Soulstalker Bindings
@@ -1172,6 +1951,19 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				q(62782, {	-- The Banewood [Pre-60]
 					coord = { 46.0, 67.0, REVENDRETH },
 					groups = {
+						objective(1, {	-- 0/100% Hunting grounds cleared
+							providers = {
+								{ "n", 156636 },	-- Lurking Fearspinner
+								{ "n", 168862 },	-- Hulking Doomfang
+								{ "n", 168855 },	-- Rotting Deathwalker
+								{ "n", 168850 },	-- Fearspinner Hatchling
+								{ "n", 163960 },	-- Ravenous Thirstlurker
+								{ "n", 163961 },	-- Invasive Mite
+								{ "n", 175037 },	-- Trapped Soul
+								{ "o", 364490 },	-- Soulwatcher Post
+								{ "n", 168724 },	-- Engorged Fearspinner
+							},
+						}),
 						i(181193),	-- Darkwing Rebel's Shoulderguards
 						i(181206),	-- Sincollector's Shoulderpads
 						i(181184),	-- Soulstalker Helm

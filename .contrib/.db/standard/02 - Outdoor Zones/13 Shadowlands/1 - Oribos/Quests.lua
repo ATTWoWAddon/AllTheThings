@@ -20,16 +20,37 @@ maproot(SHADOWLANDS, ORIBOS, {
 					q(60129, {	-- Stranger in an Even Stranger Land
 						sourceQuests = { 59770 },	-- Stand as One
 						coord = { 20.4, 50.3, ORIBOS },
+						groups = {
+							objective(3, {	-- 0/1 Speak to Kah-Delen
+								provider = { "n", 167425 },	-- Overseer Kah-Delen <Will of the Arbiter>
+								coord = { 40.0, 65.6, ORIBOS },
+							}),
+						},
 					}),
 					q(60148, {	-- No Place for the Living
 						sourceQuests = { 60129 },	-- Stranger in an Even Stranger Land
 						provider = { "n", 167425 },	-- Overseer Kah-Delen
 						coord = { 39.7, 66.1, ORIBOS },
+						groups = {
+							objective(1, {	-- 0/1 Speak to the Overseers
+								provider = { "n", 167425 },	-- Overseer Kah-Delen <Will of the Arbiter>
+								coord = { 40.0, 65.6, ORIBOS },
+							}),
+						},
 					}),
 					q(60149, {	-- Audience with the Arbiter
 						sourceQuests = { 60148 },	-- No Place for the Living
 						provider = { "n", 167486 },	-- Tal-Inara
 						coord = { 40.5, 65.9, ORIBOS },
+						groups = {
+							objective(1, {	-- 0/1 Accompany Tal-Inara to visit the Arbiter
+								provider = { "n", 167486 },	-- Tal-Inara <Honored Voice>
+								coord = { 40.4, 65.8, ORIBOS },
+							}),
+							objective(3, {	-- 0/1 Listen to Tal-Inara
+								provider = { "n", 175541 },	-- Tal-Inara <Honored Voice>
+							}),
+						},
 					}),
 					q(60150, {	-- Tether to Home
 						sourceQuests = { 60149 },	-- Audience with the Arbiter
@@ -40,16 +61,48 @@ maproot(SHADOWLANDS, ORIBOS, {
 						sourceQuests = { 60150 },	-- Tether to Home
 						provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 						coord = { 40.0, 65.3, ORIBOS },
+						groups = {
+							objective(1, {	-- 0/1 Speak to the Acolyte
+								provider = { "n", 172378 },	-- Ebon Blade Acolyte
+								coord = { 39.8, 64.2, ORIBOS },
+							}),
+							objective(4, {	-- 0/1 Return to the Overseers
+								provider = { "n", 167424 },	-- Overseer Kah-Sher <Will of the Arbiter>
+								coord = { 40.2, 66.2, ORIBOS },
+							}),
+						},
 					}),
 					q(60152, {	-- The Eternal City
 						sourceQuests = { 60151 },	-- A Doorway Through the Veil
 						provider = { "n", 167424 },	-- Overseer Kah-Sher
 						coord = { 39.7, 66.1, ORIBOS },
+						groups = {
+							objective(2, {	-- 0/1 Speak to the Fatescribe
+								provider = { "n", 164173 },	-- Fatescribe Roh-Tahl <Vision of the Arbiter>
+								coord = { 78.6, 49.0, ORIBOS },
+							}),
+						},
 					}),
 					q(60154, {	-- Understanding the Shadowlands
 						sourceQuests = { 60152 },	-- The Eternal City
 						provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 						coord = { 40.0, 64.8, ORIBOS },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Tal-Inara
+								provider = { "n", 167486 },	-- Tal-Inara <Honored Voice>
+								coord = { 40.4, 65.8, ORIBOS },
+							}),
+							objective(2, {	-- 0/1 Listen to Tal-Inara
+								provider = { "n", 175541 },	-- Tal-Inara <Honored Voice>
+							}),
+							objective(3, {	-- 0/1 Speak to Kah-Sher
+								provider = { "n", 167424 },	-- Overseer Kah-Sher <Will of the Arbiter>
+								coord = { 40.2, 66.2, ORIBOS },
+							}),
+							objective(4, {	-- 0/1 Follow Kah-Sher
+								provider = { "n", 175805 },	-- Overseer Kah-Sher <Will of the Arbiter>
+							}),
+						},
 					}),
 					q(60156, {	-- The Path to Bastion
 						sourceQuests = { 60154 },	-- Understanding the Shadowlands
@@ -69,12 +122,27 @@ maproot(SHADOWLANDS, ORIBOS, {
 					altQuests = { 62704 },	-- The Threads of Fate (can't do this version on a Skip character)
 					provider = { "n", 165557 },	-- Prince Renathal
 					coord = { 50.2, 28.2, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Draven
+							provider = { "n", 171589 },	-- General Draven
+							coord = { 44.6, 69.0, ORIBOS },
+						}),
+						objective(2, {	-- 0/1 Fly with Draven to the Flightmaster
+							provider = { "n", 173188 },	-- General Draven
+							coord = { 50.2, 29.2, REVENDRETH },
+						}),
+					},
 				}),
 				q(57877, {	-- The Looming Dark
 					sourceQuests = { 57876 },	-- The End of the Beginning
 					altQuests = { 62704 },	-- The Threads of Fate (can't do this version on a Skip character)
 					provider = { "n", 159478 },	-- Tal-Inara
 					coord = { 39.2, 69.7, ORIBOS },
+					groups = {
+						objective(1, {	-- 0/1 Listen to Tal-Inara
+							provider = { "n", 172802 },	-- Tal-Inara <Honored Voice>
+						}),
+					},
 				}),
 				q(57878, {	-- Choosing Your Purpose
 					sourceQuests = { 57877 },	-- The Looming Dark
@@ -101,8 +169,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 					sourceQuests = { 60136 },	-- Into Torghast
 					provider = { "n", 162804 },	-- Ve'nari
 					coord = { 46.8, 41.7, THE_MAW },
+					qi = 184544,	-- Attuned Shard (PQI!)
 					groups = {
-						i(184544),	-- Attuned Shard (QI!)
+						objective(3, {	-- 0/1 Warden Arkoban slain
+							provider = { "n", 175123 },	-- Warden Arkoban
+						}),
+						objective(4, {	-- 0/1 Baine Rescued
+							provider = { "n", 175294 },	-- Baine Bloodhoof
+						}),
 						i(184757),	-- Chain of the Purpose-Bound
 					},
 				}),
@@ -112,31 +186,50 @@ maproot(SHADOWLANDS, ORIBOS, {
 					coord = { 39.9, 68.5, ORIBOS },
 					maps = { TORGHAST },
 					groups = {
+						objective(1, {	-- 0/1 Soul-Touched Key
+							provider = { "i", 184198 },	-- Soul-Touched Key
+						}),
 						i(184758),	-- Drape of Inscrutable Purpose
-						i(184198),	-- Soul-Touched Key (QI!)
 					},
 				}),
 				q(62935, {	-- Remnants of Hope
 					sourceQuests = { 62932 },	-- Explore Torghast
 					provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 					coord = { 39.9, 68.5, ORIBOS },
+					groups = {
+						objective(1, {	-- 0/10 Soul Remnants freed
+							providers = {
+								{ "n", 157561 },	-- Bound Soul Remnant
+								{ "n", 169782 },	-- Bound Soul Remnant
+								{ "n", 169787 },	-- Tormented Soul Remnant
+								{ "n", 180672 },	-- Bound Soul Remnant
+								{ "n", 169480 },	-- Heavily Bound Soul Remnant
+								{ "n", 169783 },	-- Bound Soul Remnant
+								{ "n", 169902 },	-- Bound Soul Remnant
+								{ "n", 169666 },	-- Bound Soul Remnant
+								{ "n", 169785 },	-- Bound Soul Remnant
+							},
+						}),
+					},
 				}),
 				q(62938, {	-- Information for a Price
 					sourceQuests = { 62935 },	-- Remnants of Hope
 					provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 					coord = { 39.9, 68.5, ORIBOS },
 					groups = {
-						i(184200),	-- Coded Notes (QI!)
-						i(184199),	-- Ice-Encrusted Debris (QI!)
+						objective(1, {	-- 0/1 Coded Notes
+							provider = { "i", 184200 },	-- Coded Notes
+						}),
+						objective(2, {	-- 0/1 Ice-Encrusted Debris
+							provider = { "i", 184199 },	-- Ice-Encrusted Debris
+						}),
 					},
 				}),
 				q(60139, {	-- Torment Chamber: Jaina
 					sourceQuests = { 62938 },	-- Information for a Price
 					provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 					coord = { 39.9, 68.5, ORIBOS },
-					groups = {
-						i(184550),	-- Attuned Shard (QI!)
-					},
+					qi = 184550,	-- Attuned Shard (PQI!)
 				}),
 				q(62966, {	-- Finding a Witness
 					sourceQuests = { 60139 },	-- Torture Chamber: Jaina
@@ -148,15 +241,20 @@ maproot(SHADOWLANDS, ORIBOS, {
 					provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 					coord = { 39.9, 68.5, ORIBOS },
 					groups = {
-						i(184242),	-- Burnt Totem (QI!)
+						objective(1, {	-- 0/1 Burnt Totem
+							provider = { "i", 184242 },	-- Burnt Totem
+						}),
 					},
 				}),
 				q(60146, {	-- Torment Chamber: Thrall
 					sourceQuests = { 62969 },	-- Lest the Trail Go Cold
 					provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 					coord = { 39.9, 68.5, ORIBOS },
+					qi = 184551,	-- Attuned Shard (PQI!)
 					groups = {
-						i(184551),	-- Attuned Shard (QI!)
+						objective(3, {	-- 0/1 Thrall rescued
+							provider = { "n", 171128 },	-- Thrall
+						}),
 					},
 				}),
 				q(61557, {	-- An Echo in the Darkness
@@ -177,9 +275,15 @@ maproot(SHADOWLANDS, ORIBOS, {
 					provider = { "n", 164079 },	-- Highlord Bolvar Fordragon
 					coord = { 39.9, 68.5, ORIBOS },
 					groups = {
-						i(184276),	-- Length of Light-Infused Chain (QI!)
-						i(184277),	-- Lion Emblem (QI!)
-						i(184278),	-- Royal Ring (QI!)
+						objective(1, {	-- 0/1 Royal Ring
+							provider = { "i", 184278 },	-- Royal Ring
+						}),
+						objective(2, {	-- 0/1 Lion Emblem
+							provider = { "i", 184277 },	-- Lion Emblem
+						}),
+						objective(3, {	-- 0/1 Length of Light-Infused Chain
+							provider = { "i", 184276 },	-- Length of Light-Infused Chain
+						}),
 					},
 				}),
 				q(61730, {	-- The Captive King
@@ -194,6 +298,11 @@ maproot(SHADOWLANDS, ORIBOS, {
 						175912,	-- Thrall (this NPC gives the quest and triggers the RP properly)
 					},
 					coord = { 40.0, 68.4, ORIBOS },
+					groups = {
+						objective(2, {	-- 0/1 Focus on the Helm of Domination
+							provider = { "n", 167591 },	-- Helm of Domination
+						}),
+					},
 				}),
 				q(61559, {	-- A Mourneblade Born
 					sourceQuests = { 61558 },	-- The Highlord's Vision
@@ -236,6 +345,9 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 64.4, 35.8, ORIBOS },
 				timeline = { REMOVED_10_0_2 },
 				groups = {
+					objective(1, {	-- 0/1 Ancient Insignia
+						provider = { "i", 183722 },	-- Ancient Insignia
+					}),
 					i(183251),	-- Memory of a Craven Strategem
 					i(183224),	-- Memory of a Deep Focus Draught
 					i(183210),	-- Memory of a Fel Bombardment
@@ -490,6 +602,22 @@ maproot(SHADOWLANDS, ORIBOS, {
 				provider = { "n", 172431 },	-- Lady Moonberry <Court of Night>
 				coord = { 49.2, 52.2, ARDENWEALD },
 				groups = {
+					objective(1, {	-- 0/100% Aid the Night Fae
+						providers = {
+							{ "n", 164147 },	-- Wrigglemortis
+							{ "n", 167724 },	-- Rotbriar Boggart
+							{ "n", 171688 },	-- Faeflayer
+							{ "n", 167721 },	-- The Slumbering Emperor
+							{ "n", 171451 },	-- Soultwister Cero
+							{ "n", 164450 },	-- Dealer Xy'exa
+							{ "n", 164517 },	-- Tred'ova
+							{ "n", 164558 },	-- Hakkar the Soulflayer
+							{ "n", 166608 },	-- Mueh'zala
+							{ "n", 164501 },	-- Mistcaller
+							{ "n", 164556 },	-- Millhouse Manastorm <Rogue Arcanist>
+							{ "n", 164567 },	-- Ingra Maloch
+						},
+					}),
 					i(179562),	-- Duskwarder Branch
 					i(179517),	-- Duskwarder Censer
 					i(181433),	-- Duskwarder Gavel
@@ -521,6 +649,22 @@ maproot(SHADOWLANDS, ORIBOS, {
 					{ 51.0, 46.8, BASTION },
 				},
 				groups = {
+					objective(1, {	-- 0/100% Aid the Kyrian
+						providers = {
+							{ "n", 158659 },	-- Herculon <Aspirant Assessor>
+							{ "n", 161527 },	-- Sigilback
+							{ "n", 161530 },	-- Cloudtail
+							{ "n", 171189 },	-- Bookkeeper Mnemis
+							{ "n", 160629 },	-- Baedos
+							{ "n", 161528 },	-- Aethon
+							{ "n", 170659 },	-- Basilofos, King of the Hill
+							{ "n", 171300 },	-- Malfunctioning Clawguard
+							{ "n", 160721 },	-- Fallen Acolyte Erisne
+							{ "n", 161529 },	-- Nemaeus
+							{ "n", 170932 },	-- Cloudfeather Guardian
+							{ "n", 162058 },	-- Ventunax
+						},
+					}),
 					i(181635),	-- Honortoll Gavel
 					i(181630),	-- Honortoll Spear
 					i(181627),	-- Lifepath Crossbow
@@ -547,6 +691,22 @@ maproot(SHADOWLANDS, ORIBOS, {
 					{ 49.7, 43.5, SEAT_OF_THE_PRIMUS },
 				},
 				groups = {
+					objective(1, {	-- 0/100% Aid the Necrolords
+						providers = {
+							{ "n", 157294 },	-- Pulsing Leech
+							{ "n", 162586 },	-- Tahonta
+							{ "n", 162711 },	-- Deadly Dapperling
+							{ "n", 162797 },	-- Deepscar <Pit Hound>
+							{ "n", 161105 },	-- Indomitable Schmitd
+							{ "n", 162588 },	-- Gristlebeak
+							{ "n", 162767 },	-- Pesticide
+							{ "n", 162309 },	-- Kul'tharok
+							{ "n", 164255 },	-- Globgrog
+							{ "n", 164451 },	-- Dessia the Decapitator
+							{ "n", 173104 },	-- Mortanis
+							{ "n", 162317 },	-- Gorechop
+						},
+					}),
 					i(181685),	-- Gorewrought Barrier
 					i(181689),	-- Gorewrought Bonesaw
 					i(181693),	-- Gorewrought Crossbow
@@ -579,6 +739,22 @@ maproot(SHADOWLANDS, ORIBOS, {
 					{ 61.4, 60.2, REVENDRETH },	-- Prince Renathal [at Darkhaven, for non-Venthyr]
 				},
 				groups = {
+					objective(1, {	-- 0/100% Aid the Venthyr
+						providers = {
+							{ "n", 155779 },	-- Tomb Burster <Dread Crawler Queen>
+							{ "n", 160392 },	-- Soulstalker Doina
+							{ "n", 164388 },	-- Amalgamation of Light
+							{ "n", 165253 },	-- Tollkeeper Varaboss
+							{ "n", 160385 },	-- Soulstalker Doina
+							{ "n", 160393 },	-- Soulstalker Doina
+							{ "n", 165152 },	-- Leeched Soul
+							{ "n", 166576 },	-- Azgar
+							{ "n", 162099 },	-- General Kaal <Commander of the Stone Legion>
+							{ "n", 162102 },	-- Grand Proctor Beryllia
+							{ "n", 164185 },	-- Echelon
+							{ "n", 165408 },	-- Halkias <The Sin-Stained Goliath>
+						},
+					}),
 					i(181208),	-- Anima-Infused Muck
 					i(181224),	-- Avowed Arcanist's Staff
 					i(181221),	-- Balanced Darkwing Stave
@@ -637,6 +813,24 @@ maproot(SHADOWLANDS, ORIBOS, {
 				lockCriteria = { 1, "lvl", 60 },
 				isDaily = true,
 				-- "able to acquire this quest after skipping the campaign on my fresh level 10"
+				groups = {
+					objective(1, {	-- 0/1 Torghast wing completed
+						providers = {
+							{ "n", 151329 },	-- Warden Skoldus
+							{ "n", 153165 },	-- Custodian Thonar
+							{ "n", 155250 },	-- Decayspeaker
+							{ "n", 156239 },	-- Dark Ascended Corrus
+							{ "n", 169859 },	-- Observer Zelgar <The Third Eye>
+							{ "n", 185009 },	-- Warden Skoldus
+							{ "n", 185017 },	-- Writhing Soulmass
+							{ "n", 185021 },	-- Elder Longbranch
+							{ "n", 185025 },	-- Goxul the Devourer
+							{ "n", 151331 },	-- Cellblock Sentinel
+							{ "n", 153174 },	-- Watchers of Death
+							{ "n", 155251 },	-- Elder Longbranch
+						},
+					}),
+				},
 			}),
 			------ Oribos Return Quests ------
 			------ Ardenweald ------
@@ -712,45 +906,189 @@ maproot(SHADOWLANDS, ORIBOS, {
 				description = "Available while switching back to Kyrian Covenant",
 				provider = { "n", 171787 },	-- Polemarch Adrestes
 				coord = { 36.2, 64.2, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Bastion
+						providers = {
+							{ "n", 158659 },	-- Herculon <Aspirant Assessor>
+							{ "n", 161527 },	-- Sigilback
+							{ "n", 163460 },	-- Dionae
+							{ "n", 170659 },	-- Basilofos, King of the Hill
+							{ "n", 171010 },	-- Corrupted Clawguard
+							{ "n", 171040 },	-- Xixin the Ravening
+							{ "n", 171300 },	-- Malfunctioning Clawguard
+							{ "n", 160629 },	-- Baedos
+							{ "n", 161528 },	-- Aethon
+							{ "n", 167078 },	-- Wingflayer the Cruel
+							{ "n", 170932 },	-- Cloudfeather Guardian
+							{ "n", 171011 },	-- Demi the Relic Hoarder
+						},
+					}),
+				},
 			}),
 			q(62061, {	-- Prove Your Worth
 				description = "Available while switching back to Venthyr Covenant",
 				provider = { "n", 171589 },	-- General Draven
 				coord = { 44.9, 68.9, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Revendreth
+						providers = {
+							{ "n", 155779 },	-- Tomb Burster <Dread Crawler Queen>
+							{ "n", 160393 },	-- Soulstalker Doina
+							{ "n", 161310 },	-- Executioner Adrastia
+							{ "n", 165152 },	-- Leeched Soul
+							{ "n", 165786 },	-- High Inquisitor Vetar
+							{ "n", 166993 },	-- Huntmaster Petrus
+							{ "n", 171705 },	-- Court Crusher
+							{ "n", 171749 },	-- Sloppy
+							{ "n", 158060 },	-- Vinyeti <Vignette Placeholder>
+							{ "n", 160640 },	-- Innervus
+							{ "n", 161825 },	-- Vinyeti <Vignette Placeholder>
+							{ "n", 165206 },	-- Endlurker
+						},
+					}),
+				},
 			}),
 			q(62060, {	-- Prove Your Worth
 				description = "Available while switching back to Night Fae Covenant",
 				provider = { "n", 171795 },	-- Lady Moonberry
 				coord = { 39.8, 60.9, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Ardenweald
+						providers = {
+							{ "n", 160448 },	-- Hunter Vivanna <The Wild Hunt>
+							{ "n", 164093 },	-- Macabre
+							{ "n", 164391 },	-- Old Ardeite
+							{ "n", 166139 },	-- Glimmerdust, As Kil'jaeden <of The Burning Legion>
+							{ "n", 166146 },	-- Niya, As Xavius <Some Kind of Evil Sylvar>
+							{ "n", 167851 },	-- Egg-Tender Leh'go
+							{ "n", 161481 },	-- Vinyeti <Vignette Placeholder>
+							{ "n", 164107 },	-- Gormtamer Tizo
+							{ "n", 165053 },	-- Mymaen
+							{ "n", 166140 },	-- Senthii, As Gul'dan <From an Alternate Timeline>
+							{ "n", 167721 },	-- The Slumbering Emperor
+							{ "n", 163188 },	-- Gormboar
+						},
+					}),
+				},
 			}),
 			q(62059, {	-- Prove Your Worth
 				description = "Available while switching back to Necrolords Covenant",
 				provider = { "n", 171821 },	-- Secutor Mevix
 				coord = { 43.0, 74.3, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Maldraxxus
+						providers = {
+							{ "n", 157058 },	-- Corpsecutter Moroc
+							{ "n", 157308 },	-- Corrupted Sediment
+							{ "n", 157312 },	-- Oily Invertebrate
+							{ "n", 160059 },	-- Taskmaster Xox <Master Taskmaster>
+							{ "n", 162528 },	-- Smorgas the Feaster
+							{ "n", 162690 },	-- Nerissa Heartless
+							{ "n", 162797 },	-- Deepscar <Pit Hound>
+							{ "n", 260900 },	-- Soulfused Champion
+							{ "n", 157125 },	-- Zargox the Reborn
+							{ "n", 157309 },	-- Violet Mistake
+							{ "n", 158406 },	-- Scunner
+							{ "n", 161105 },	-- Indomitable Schmitd
+						},
+					}),
+				},
 			}),
 			q(62368, {	-- Rebuild Our Trust
 				description = "Available while switching back to Kyrian Covenant",
 				sourceQuests = { 62043 },	-- Prove Your Worth
 				provider = { "n", 171787 },	-- Polemarch Adrestes
 				coord = { 36.2, 64.2, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Bastion
+						providers = {
+							{ "n", 158659 },	-- Herculon <Aspirant Assessor>
+							{ "n", 161527 },	-- Sigilback
+							{ "n", 163460 },	-- Dionae
+							{ "n", 170659 },	-- Basilofos, King of the Hill
+							{ "n", 171010 },	-- Corrupted Clawguard
+							{ "n", 171040 },	-- Xixin the Ravening
+							{ "n", 171300 },	-- Malfunctioning Clawguard
+							{ "n", 160629 },	-- Baedos
+							{ "n", 161528 },	-- Aethon
+							{ "n", 167078 },	-- Wingflayer the Cruel
+							{ "n", 170932 },	-- Cloudfeather Guardian
+							{ "n", 171011 },	-- Demi the Relic Hoarder
+						},
+					}),
+				},
 			}),
 			q(62389, {	-- Rebuild Our Trust
 				description = "Available while switching back to Venthyr Covenant",
 				sourceQuests = { 62061 },	-- Prove Your Worth
 				provider = { "n", 171589 },	-- General Draven
 				coord = { 44.9, 68.9, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Revendreth
+						providers = {
+							{ "n", 155779 },	-- Tomb Burster <Dread Crawler Queen>
+							{ "n", 160393 },	-- Soulstalker Doina
+							{ "n", 161310 },	-- Executioner Adrastia
+							{ "n", 165152 },	-- Leeched Soul
+							{ "n", 165786 },	-- High Inquisitor Vetar
+							{ "n", 166993 },	-- Huntmaster Petrus
+							{ "n", 171705 },	-- Court Crusher
+							{ "n", 171749 },	-- Sloppy
+							{ "n", 158060 },	-- Vinyeti <Vignette Placeholder>
+							{ "n", 160640 },	-- Innervus
+							{ "n", 161825 },	-- Vinyeti <Vignette Placeholder>
+							{ "n", 165206 },	-- Endlurker
+						},
+					}),
+				},
 			}),
 			q(62392, {	-- Rebuild Our Trust
 				description = "Available while switching back to Night Fae Covenant",
 				sourceQuests = { 62060 },	-- Prove Your Worth
 				provider = { "n", 171795 },	-- Lady Moonberry
 				coord = { 39.8, 60.9, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Ardenweald
+						providers = {
+							{ "n", 160448 },	-- Hunter Vivanna <The Wild Hunt>
+							{ "n", 164093 },	-- Macabre
+							{ "n", 164391 },	-- Old Ardeite
+							{ "n", 166139 },	-- Glimmerdust, As Kil'jaeden <of The Burning Legion>
+							{ "n", 166146 },	-- Niya, As Xavius <Some Kind of Evil Sylvar>
+							{ "n", 167851 },	-- Egg-Tender Leh'go
+							{ "n", 161481 },	-- Vinyeti <Vignette Placeholder>
+							{ "n", 164107 },	-- Gormtamer Tizo
+							{ "n", 165053 },	-- Mymaen
+							{ "n", 166140 },	-- Senthii, As Gul'dan <From an Alternate Timeline>
+							{ "n", 167721 },	-- The Slumbering Emperor
+							{ "n", 163188 },	-- Gormboar
+						},
+					}),
+				},
 			}),
 			q(62393, {	-- Rebuild Our Trust
 				description = "Available while switching back to Necrolords Covenant",
 				sourceQuests = { 62059 },	-- Prove Your Worth
 				provider = { "n", 171821 },	-- Secutor Mevix
 				coord = { 43.0, 74.3, ORIBOS },
+				groups = {
+					objective(1, {	-- 0/100% Complete Tasks in Maldraxxus
+						providers = {
+							{ "n", 162309 },	-- Kul'tharok
+							{ "n", 164255 },	-- Globgrog
+							{ "n", 164451 },	-- Dessia the Decapitator
+							{ "n", 173104 },	-- Mortanis
+							{ "n", 162317 },	-- Gorechop
+							{ "n", 164266 },	-- Domina Venomblade
+							{ "n", 164967 },	-- Doctor Ickus
+							{ "n", 162329 },	-- Xav the Unfallen
+							{ "n", 164267 },	-- Margrave Stradama
+							{ "n", 157058 },	-- Corpsecutter Moroc
+							{ "n", 157308 },	-- Corrupted Sediment
+							{ "n", 157312 },	-- Oily Invertebrate
+						},
+					}),
+				},
 			}),
 			q(60256, {	-- A Valuable Find: Halls of Atonement
 				sourceQuests = { 60274 },	-- Trading Favors
@@ -761,9 +1099,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178575),	-- Golden Orb of Energy (QI!)
+					objective(1, {	-- 0/1 Golden Orb of Energy
+						providers = {
+							{ "i", 178575 },	-- Golden Orb of Energy
+							{ "o", 354986 },	-- Challenger's Cache
+						},
+						cr = 164218,	-- Lord Chamberlain
+					}),
 					i(178591),	-- Ancient Venthyr Relic
-					i(178575),	-- Golden Orb of Energy (QI!)
 					i(178593),	-- Intricate Fae Groveweave
 					i(178590),	-- Storied Maldraxxian Boneblade
 					i(178592),	-- Venerable Kyrian Defender
@@ -778,7 +1121,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178569),	-- The Origin of Death (QI!)
+					objective(1, {	-- 0/1 The Origin of Death
+						providers = {
+							{ "i", 178569 },	-- The Origin of Death
+							{ "o", 354990 },	-- Challenger's Cache
+						},
+						cr = 162693,	-- Nalthor the Rimebinder
+					}),
 				},
 			}),
 			q(60251, {	-- A Valuable Find: Plaguefall
@@ -790,7 +1139,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178571),	-- A Slimy Correspondence (QI!)
+					objective(1, {	-- 0/1 A Slimy Correspondence
+						providers = {
+							{ "i", 178571 },	-- A Slimy Correspondence
+							{ "o", 354987 },	-- Challenger's Cache
+						},
+						cr = 164267,	-- Margrave Stradama
+					}),
 				},
 			}),
 			q(60257, {	-- A Valuable Find: Sanguine Depths
@@ -802,7 +1157,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178576),	-- Ancient Broker Headpiece (QI!)
+					objective(1, {	-- 0/1 Ancient Broker Headpiece
+						providers = {
+							{ "i", 178576 },	-- Ancient Broker Headpiece
+							{ "o", 354988 },	-- Challenger's Cache
+							{ "o", 355346 },	-- Kaal's Armaments
+						},
+						cr = 162099,	-- General Kaal <Commander of the Stone Legion>
+					}),
 				},
 			}),
 			q(60252, {	-- A Valuable Find: Spires of Ascension
@@ -814,7 +1176,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178570),	-- Fading Memory Glass (QI!)
+					objective(1, {	-- 0/1 Fading Memory Glass
+						providers = {
+							{ "i", 178570 },	-- Fading Memory Glass
+							{ "o", 354989 },	-- Challenger's Cache
+						},
+						cr = 162061,	-- Devos <Paragon of Doubt>
+					}),
 				},
 			}),
 			q(60255, {	-- A Valuable Find: The Other Side
@@ -826,7 +1194,9 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178574),	-- Strange Ritual Mask (QI!)
+					objective(1, {	-- 0/1 Strange Ritual Mask
+						provider = { "i", 178574 },	-- Strange Ritual Mask
+					}),
 				},
 			}),
 			q(60250, {	-- A Valuable Find: Theater of Pain
@@ -838,7 +1208,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178572),	-- Ring of Otherworldly Metal (QI!)
+					objective(1, {	-- 0/1 Ring of Otherworldly Metal
+						providers = {
+							{ "i", 178572 },	-- Ring of Otherworldly Metal
+							{ "o", 354991 },	-- Challenger's Cache
+						},
+						cr = 165946,	-- Mordretha, the Endless Empress
+					}),
 				},
 			}),
 			q(60254, {	-- A Valuable Find: Tirna Scithe
@@ -850,7 +1226,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.4, 43.7, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178573),	-- Unusual Automaton Parts (QI!)
+					objective(1, {	-- 0/1 Unusual Automaton Parts
+						providers = {
+							{ "i", 178573 },	-- Unusual Automaton Parts
+							{ "o", 354972 },	-- Challenger's Cache
+						},
+						cr = 164517,	-- Tred'ova
+					}),
 				},
 			}),
 			q(60244, {	-- Trading Favors: Halls of Atonement
@@ -862,7 +1244,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178583),	-- Tome of Dredger Alchemy (QI!)
+					objective(1, {	-- 0/1 Tome of Dredger Alchemy
+						providers = {
+							{ "i", 178583 },	-- Tome of Dredger Alchemy
+							{ "o", 354986 },	-- Challenger's Cache
+						},
+						cr = 164218,	-- Lord Chamberlain
+					}),
 				},
 			}),
 			q(60242, {	-- Trading Favors: Necrotic Wake
@@ -874,7 +1262,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178577),	-- Nalthor's Phylactery Instructions (QI!)
+					objective(1, {	-- 0/1 Nalthor's Phylactery Instructions
+						providers = {
+							{ "i", 178577 },	-- Nalthor's Phylactery Instructions
+							{ "o", 354990 },	-- Challenger's Cache
+						},
+						cr = 162693,	-- Nalthor the Rimebinder
+					}),
 				},
 			}),
 			q(60248, {	-- Trading Favors: Plaguefall
@@ -886,7 +1280,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178579),	-- Stradama's Lost Ledger (QI!)
+					objective(1, {	-- 0/1 Stradama's Lost Ledger
+						providers = {
+							{ "i", 178579 },	-- Stradama's Lost Ledger
+							{ "o", 354987 },	-- Challenger's Cache
+						},
+						cr = 164267,	-- Margrave Stradama
+					}),
 				},
 			}),
 			q(60243, {	-- Trading Favors: Sanguine Depths
@@ -898,7 +1298,14 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178584),	-- Medallion of Orientation (QI!)
+					objective(1, {	-- 0/1 Medallion of Orientation
+						providers = {
+							{ "i", 178584 },	-- Medallion of Orientation
+							{ "o", 354988 },	-- Challenger's Cache
+							{ "o", 355346 },	-- Kaal's Armaments
+						},
+						cr = 162099,	-- General Kaal <Commander of the Stone Legion>
+					}),
 				},
 			}),
 			q(60249, {	-- Trading Favors: Spires of Ascension
@@ -910,7 +1317,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178578),	-- Strange Doll (QI!)
+					objective(1, {	-- 0/1 Strange Doll
+						providers = {
+							{ "i", 178578 },	-- Strange Doll
+							{ "o", 354989 },	-- Challenger's Cache
+						},
+						cr = 162061,	-- Devos <Paragon of Doubt>
+					}),
 				},
 			}),
 			q(60245, {	-- Trading Favors: The Other Side
@@ -922,7 +1335,9 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178582),	-- Golden Death Mask (QI!)
+					objective(1, {	-- 0/1 Golden Death Mask
+						provider = { "i", 178582 },	-- Golden Death Mask
+					}),
 				},
 			}),
 			q(60247, {	-- Trading Favors: Theater of Pain
@@ -934,7 +1349,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178580),	-- Champion's Coin (QI!)
+					objective(1, {	-- 0/1 Champion's Coin
+						providers = {
+							{ "i", 178580 },	-- Champion's Coin
+							{ "o", 354991 },	-- Challenger's Cache
+						},
+						cr = 165946,	-- Mordretha, the Endless Empress
+					}),
 				},
 			}),
 			q(60246, {	-- Trading Favors: Tirna Scithe
@@ -946,7 +1367,13 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 52.4, 55.3, ORIBOS },
 				_drop = { "g" },	-- Anima Trash
 				groups = {
-					i(178581),	-- Engorged Gorm Larva (QI!)
+					objective(1, {	-- 0/1 Engorged Gorm Larva
+						providers = {
+							{ "i", 178581 },	-- Engorged Gorm Larva
+							{ "o", 354972 },	-- Challenger's Cache
+						},
+						cr = 164517,	-- Tred'ova
+					}),
 				},
 			}),
 		})),

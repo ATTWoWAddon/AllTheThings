@@ -133,6 +133,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(57899, {	-- More Work?
 									provider = { "n", 167745 },	-- Haephus
 									coord = { 42.6, 53.1, ARCHONS_RISE },
+									groups = {
+										objective(1, {	-- 0/1 Command Table activated
+											provider = { "o", 364917 },	-- Elysian Scroll
+											coord = { 43.6, 42.6, ARCHONS_RISE },
+										}),
+									},
 								}),
 								q(63068, {	-- Settling Disputes
 									description = "Requires Renown 4.",

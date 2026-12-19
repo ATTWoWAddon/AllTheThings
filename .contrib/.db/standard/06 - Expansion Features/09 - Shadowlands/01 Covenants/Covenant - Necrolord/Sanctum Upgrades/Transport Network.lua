@@ -21,6 +21,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Becomes available after you build Transport Network tier 1 in your sanctum.",
 									provider = { "n", 161909 },	-- Arkadia Moa
 									coord = { 52.4, 38.4, SEAT_OF_THE_PRIMUS },
+									groups = {
+										objective(1, {	-- 0/1 Transport Network activated
+											provider = { "o", 364976 },	-- Prime Scroll
+											coord = { 58.3, 34.2, SEAT_OF_THE_PRIMUS },
+										}),
+									},
 								}),
 							}),
 						}),

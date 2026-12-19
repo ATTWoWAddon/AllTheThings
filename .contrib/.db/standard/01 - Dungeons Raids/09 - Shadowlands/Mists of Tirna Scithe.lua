@@ -13,6 +13,9 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					provider = { "n", 168032 },	-- Flwngyrr
 					coord = { 48.3, 50.5, ARDENWEALD },
 					groups = {
+						objective(1, {	-- 0/1 Tred'ova slain
+							provider = { "n", 164517 },	-- Tred'ova
+						}),
 						i(184518),	-- Boots of the Oaken Assembly
 						i(184517),	-- Gladechewer Footguards
 						i(184516),	-- Mistveil Sandals

@@ -94,16 +94,32 @@ maproot(SHADOWLANDS, KORTHIA, {
 				------ Chapter 1 ------
 				q(63576, {	-- The First Move
 					sourceQuests = { 62569 },	-- The Jailer's Grasp
+					groups = {
+						objective(1, {	-- 0/1 Speak with Polemarch Adrestes in Oribos
+							provider = { "n", 177136 },	-- Polemarch Adrestes
+							coord = { 41.0, 67.8, ORIBOS },
+						}),
+					},
 				}),
 				q(63856, {	-- A Gathering of Covenants
 					sourceQuests = { 63576 },	-- The First Move
 					provider = { "n", 159478 },	-- Tal-Inara
 					coord = { 39.2, 69.4, ORIBOS },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Tal-Inara
+							provider = { "n", 177571 },	-- Tal-Inara <Honored Voice>
+						}),
+					},
 				}),
 				q(63857, {	-- Voices of the Eternal
 					sourceQuests = { 63856 },	-- A Gathering of Covenants
 					provider = { "n", 159475 },	-- Highlord Bolvar Fordragon
 					coord = { 50.5, 45.1, 1673 },	-- The Crucible
+					groups = {
+						objective(1, {	-- 0/1 Ask Tal-Inara to begin
+							provider = { "n", 177571 },	-- Tal-Inara <Honored Voice>
+						}),
+					},
 				}),
 				q(63578, {	-- The Battle of Ardenweald
 					sourceQuests = { 63857 },	-- Voices of the Eternal
@@ -111,6 +127,10 @@ maproot(SHADOWLANDS, KORTHIA, {
 					coord = { 40.9, 66.2, ORIBOS },
 					maps = { 2005 },	-- Ardenweald (Scenario Map)
 					groups = {
+						objective(1, {	-- 0/1 Mount the Etherwyrm outside the Enclave
+							provider = { "n", 178291 },	-- Etherwyrm
+							coord = { 52.2, 90.0, ORIBOS },
+						}),
 						i(179498),	-- Faesworn Barb
 						i(179564),	-- Faesworn Channeling Root
 						i(179515),	-- Faesworn Falchion
@@ -127,6 +147,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63578 },	-- The Battle of Ardenweald
 					provider = { "n", 177148 },	-- Lady Moonberry
 					coord = { 48.7, 43.3, ARDENWEALD },
+					groups = {
+						objective(1, {	-- 0/1 Check on the Winter Queen
+							provider = { "n", 177460 },	-- Winter Queen
+							coord = { 47.0, 48.6, ARDENWEALD },
+						}),
+					},
 				}),
 				q(63904, {	-- The Heart of Ardenweald
 					sourceQuests = { 63638 },	-- Can't Turn Our Backs
@@ -149,21 +175,46 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63660 },	-- Opening the Maw
 					provider = { "n", 159478 },	-- Tal-Inara
 					coord = { 39.2, 69.4, ORIBOS },	-- Ring of Fates
+					groups = {
+						objective(1, {	-- 0/1 Ve'nari's help gained
+							provider = { "n", 177717 },	-- Ve'nari <Purveyor of Cyphers>
+						}),
+					},
 				}),
 				q(63662, {	-- Mysteries of the Maw
 					sourceQuests = { 63661 },	-- Link to the Maw
 					provider = { "n", 162804 },	-- Ve'nari
 					coord = { 46.8, 41.7, THE_MAW },
+					groups = {
+						objective(1, {	-- 0/1 Animaflow teleporter used
+							provider = { "n", 177246 },	-- Animaflow Teleporter
+						}),
+						objective(2, {	-- 0/1 Ve'nari followed to site
+							provider = { "n", 177819 },	-- Ve'nari
+						}),
+					},
 				}),
 				q(63663, {	-- Korthia, the City of Secrets
 					sourceQuests = { 63662 },	-- Mysteries of the Maw
 					provider = { "n", 177202 },	-- Ve'nari
 					coord = { 58.3, 14.3, KORTHIA },
+					groups = {
+						objective(2, {	-- 0/1 Tal-Galan spoken to
+							provider = { "n", 180469 },	-- Tal-Galan <Keeper of Secrets>
+							coord = { 58.6, 20.4, KORTHIA },
+						}),
+					},
 				}),
 				q(63994, {	-- Who is the Maw Walker?
 					sourceQuests = { 63663 },	-- Korthia, the City of Secrets
 					provider = { "n", 177227 },	-- Tal-Galan
 					coord = { 63.8, 23.7, KORTHIA },
+					groups = {
+						objective(1, {	-- 0/1 Tal-Galan's trial survived
+							provider = { "n", 177227 },	-- Tal-Galan <Keeper of Secrets>
+							coord = { 63.8, 23.6, KORTHIA },
+						}),
+					},
 				}),
 				q(63665, {	-- Opening to Oribos
 					sourceQuests = { 63994 },	-- Who is the Maw Walker?
@@ -185,6 +236,25 @@ maproot(SHADOWLANDS, KORTHIA, {
 						i(187437),	-- Keeper's Respite Defense Report (QI!)
 						i(187439),	-- Mawsworn Movement Report (QI!)
 					},
+					groups = {
+						objective(1, {	-- 0/1 Keeper's Respite Defense Report
+							provider = { "i", 187437 },	-- Keeper's Respite Defense Report
+						}),
+						objective(2, {	-- 0/1 Fauna of Korthia Report
+							provider = { "i", 187436 },	-- Fauna of Korthia Report
+						}),
+						objective(3, {	-- 0/1 Anima Survey Notes
+							provider = { "i", 187438 },	-- Anima Survey Notes
+						}),
+						objective(5, {	-- 0/1 Mawsworn Movement Report
+							provider = { "i", 187439 },	-- Mawsworn Movement Report
+							crs = {
+								177291,	-- Mawsworn Corruptor
+								177292,	-- Mawsworn Mutilator
+								177293,	-- Mawsworn Torturer
+							},
+						}),
+					},
 				}),
 				q(64556, {	-- In Need of Assistance
 					sourceQuests = { 64555 },	-- Surveying Secrets
@@ -201,7 +271,23 @@ maproot(SHADOWLANDS, KORTHIA, {
 					coord = { 61.8, 25.6, KORTHIA },
 					_drop = { "isDaily" },	-- bad API data
 					groups = {
-						i(185754),	-- Devoured Anima (QI!)
+						objective(1, {	-- 0/8 Devoured Anima
+							providers = {
+								{ "i", 185754 },	-- Devoured Anima
+								{ "o", 368385 },	-- Unbroken Anima Container
+								{ "o", 368931 },	-- Anima Offering
+							},
+							coords = {
+								{ 56.4, 20.6, KORTHIA },
+								{ 56.5, 20.6, KORTHIA },
+							},
+							crs = {
+								177582,	-- Nimble Scavenger
+								177645,	-- Melded Gorger
+								177646,	-- Mindseize Controller
+								177683,	-- Hungering Mite
+							},
+						}),
 					},
 				}),
 				q(64561, {	-- Observational Records (Intro-Version)
@@ -210,7 +296,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 					coord = { 64.6, 25.4, KORTHIA },
 					_drop = { "isDaily" },	-- bad API data
 					groups = {
-						i(186170),	-- Observational Record (QI!)
+						objective(1, {	-- 0/5 Observational Record
+							provider = { "i", 186170 },	-- Observational Record
+						}),
 					},
 				}),
 				q(64562, {	-- We Need a Healer - You! (Intro-Version)
@@ -219,7 +307,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 					coord = { 61.4, 23.2, KORTHIA },
 					_drop = { "isDaily" },	-- bad API data
 					groups = {
-						i(187504),	-- Mikanikos' Restorative Contraption (QI!)
+						objective(1, {	-- 0/10 Covenant wounded restored
+							provider = { "i", 187504 },	-- Mikanikos' Restorative Contraption
+						}),
 					},
 				}),
 				------ Chapter 3 ------
@@ -233,7 +323,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 178470 },	-- Ve'nari
 					coord = { 65.9, 23.0, KORTHIA },
 					groups = {
-						i(185966),	-- Ve'nari's Overstuffed Bag (QI!)
+						objective(4, {	-- 0/1 Ve'nari's Overstuffed Bag
+							provider = { "i", 185966 },	-- Ve'nari's Overstuffed Bag
+						}),
 					},
 				}),
 				q(63895, {	-- Grab Bag
@@ -257,7 +349,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177597 },	-- Danica the Reclaimer
 					coord = { 67.2, 55.7, THE_MAW },
 					groups = {
-						i(185738),	-- Helwrought Seal (QI!)
+						objective(1, {	-- 0/1 Helwrought Seal
+							provider = { "i", 185738 },	-- Helwrought Seal
+							coord = { 66.0, 60.0, THE_MAW },
+							cr = 178311,	-- Kjellrun <The Harrower>
+						}),
 					},
 				}),
 				q(63764, {	-- Claim the Sky
@@ -276,7 +372,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177726 },	-- Odyn
 					coord = { 58.3, 83.8, 1971 },	-- Skyhold (Scenario Map)
 					groups = {
-						i(185967),	-- Newly Forged Horn (QI!)
+						objective(3, {	-- 0/1 Newly Forged Horn
+							provider = { "i", 185967 },	-- Newly Forged Horn
+						}),
 					},
 				}),
 				q(63844, {	-- The Chosen Few
@@ -339,11 +437,34 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63703 },	-- Vault of Secrets
 					provider = { "n", 177423 },	-- Tal-Galan
 					coord = { 57.4, 29.9, KORTHIA },
+					groups = {
+						objective(1, {	-- 0/5 Record Keepers rescued
+							provider = { "o", 368236 },	-- Mawsworn Cage
+							coord = { 57.1, 35.2, KORTHIA },
+						}),
+						objective(2, {	-- 0/5 Record Keeper slain
+							provider = { "n", 178010 },	-- Record Keeper
+							coord = { 58.0, 36.4, KORTHIA },
+						}),
+					},
 				}),
 				q(63704, {	-- Vengeance for Korthia
 					sourceQuests = { 63703 },	-- Vault of Secrets
 					provider = { "n", 177423 },	-- Tal-Galan
 					coord = { 57.4, 29.9, KORTHIA },
+					groups = {
+						objective(1, {	-- 0/15 Mawsworn slain
+							providers = {
+								{ "n", 177291 },	-- Mawsworn Corruptor
+								{ "n", 177293 },	-- Mawsworn Torturer
+								{ "n", 178188 },	-- Mawsworn Corruptor
+								{ "n", 179108 },	-- Kroke the Tormented
+								{ "n", 177292 },	-- Mawsworn Mutilator
+								{ "n", 177303 },	-- Mawsworn Demolisher
+								{ "n", 178190 },	-- Mawsworn Mutilator
+							},
+						}),
+					},
 				}),
 				q(63709, {	-- Secrets of the Vault
 					sourceQuests = {
@@ -353,6 +474,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 					},
 					provider = { "n", 177423 },	-- Tal-Galan
 					coord = { 57.4, 29.8, KORTHIA },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Tal-Galan to hear the recording
+							provider = { "n", 177423 },	-- Tal-Galan <Keeper of Secrets>
+							coord = { 57.4, 30.0, KORTHIA },
+						}),
+					},
 				}),
 				q(63710, {	-- The Anima Trail
 					sourceQuests = { 63709 },	-- Secrets of the Vault
@@ -364,7 +491,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177452 },	-- Bonesmith Heirmir
 					coord = { 34.9, 35.3, KORTHIA },
 					groups = {
-						i(185719),	-- Anima-Infused Bones (QI!)
+						objective(1, {	-- 0/50 Anima-Infused Bones
+							provider = { "i", 185719 },	-- Anima-Infused Bones
+						}),
 					},
 				}),
 				q(63712, {	-- Lost Records
@@ -372,7 +501,14 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177451 },	-- Tal-Galan
 					coord = { 34.9, 35.3, KORTHIA },
 					groups = {
-						o(367972, {	-- Cracked Record
+						objective(1, {	-- 0/1 Matrix Beacon activated
+							provider = { "i", 185921 },	-- Matrix Beacon
+						}),
+						objective(2, {	-- 0/3 Cracked Record
+							providers = {
+								{ "i", 185716 },	-- Cracked Record
+								{ "o", 367972 },	-- Cracked Record
+							},
 							coords = {
 								{ 36.9, 34.2, KORTHIA },
 								{ 36.9, 34.5, KORTHIA },
@@ -382,9 +518,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 								{ 38.6, 40.4, KORTHIA },
 								{ 38.6, 40.5, KORTHIA },
 							},
-							groups = { i(185716) },	-- Cracked Record (QI!)
 						}),
-						i(185921),	-- Matrix Beacon (QI!)
 					},
 				}),
 				q(63713, {	-- Hooking Over
@@ -399,11 +533,32 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63713 },	-- Hooking Over
 					provider = { "n", 177451 },	-- Tal-Galan
 					coord = { 34.9, 35.3, KORTHIA },
+					groups = {
+						objective(1, {	-- 0/1 Flayedwing ridden to the Korthian Vault
+							provider = { "n", 178633 },	-- Flayedwing Transporter <Vault Transport>
+							coord = { 47.2, 39.8, KORTHIA },
+						}),
+					},
 				}),
 				q(63717, {	-- Defending the Vault
 					sourceQuests = { 63714 },	-- To the Vault
 					provider = { "n", 177459 },	-- Protector Kah-Rev
 					coord = { 49.5, 65.0, KORTHIA },
+					groups = {
+						objective(1, {	-- 0/100% Mawsworn forces weakened
+							providers = {
+								{ "n", 177389 },	-- Mawsworn Cleaver
+								{ "n", 177397 },	-- Mawsworn Eyeripper
+								{ "n", 177390 },	-- Stygian Bombarder
+								{ "n", 177399 },	-- Howling Shade
+								{ "n", 177394 },	-- Mawsworn Shadetwister
+								{ "n", 177395 },	-- Corrupted Colossus
+								{ "n", 177549 },	-- Death Mote
+								{ "n", 178870 },	-- Injured Defender
+								{ "n", 178871 },	-- Injured Bonebreaker
+							},
+						}),
+					},
 				}),
 				q(63722, {	-- Keepers of Korthia
 					sourceQuests = { 63714 },	-- To the Vault
@@ -412,6 +567,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 						178640,	-- Protector Kah-Rev (Follower)
 					},
 					coord = { 49.5, 65.0, KORTHIA },
+					groups = {
+						objective(1, {	-- 0/1 Tal-Yor rescued
+							provider = { "n", 178654 },	-- Tal-Yor <Keeper of Visions>
+							coord = { 43.8, 67.4, KORTHIA },
+						}),
+						objective(2, {	-- 0/1 Tal-Rahl rescued
+							provider = { "n", 178656 },	-- Tal-Rahl <Keeper of Knowledge>
+							coord = { 44.4, 76.6, KORTHIA },
+						}),
+						objective(3, {	-- 0/1 Tal-Xuhl rescued
+							provider = { "n", 178651 },	-- Tal-Xuhl <Keeper of Tomes>
+							coord = { 56.6, 71.4, KORTHIA },
+						}),
+					},
 				}),
 				q(63725, {	-- Into the Vault
 					sourceQuests = {
@@ -427,6 +596,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177228 },	-- Highlord Bolvar Fordragon
 					coord = { 63.0, 25.6, KORTHIA },
 					groups = {
+						objective(3, {	-- 0/1 Primus defended
+							provider = { "n", 177570 },	-- The Primus
+						}),
 						i(187218, {	-- Tome of Origins (RECIPE!)
 							r(352439, {	-- Vestige of Origins (RECIPE!)
 								requireSkill = BLACKSMITHING,
@@ -463,6 +635,10 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177586 },	-- Baroness Draka
 					coord = { 62.8, 66.0, THE_MAW },
 					groups = {
+						objective(1, {	-- 0/6 Helsworn Soulbreaker slain
+							provider = { "n", 177168 },	-- Helsworn Soulbreaker
+							coord = { 67.4, 55.8, THE_MAW },
+						}),
 						i(185742),	-- Mawsworn Chains (QI!)
 					},
 				}),
@@ -470,13 +646,33 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63612 },	-- The Chains of Command
 					provider = { "n", 177560 },	-- Baroness Draka
 					coord = { 62.8, 66.0, THE_MAW },
+					groups = {
+						objective(1, {	-- 0/4 Death Gates summoned
+							providers = {
+								{ "o", 367636 },	-- Death Gate to Ardenweald
+								{ "o", 368195 },	-- Death Gate to Revendreth
+								{ "o", 368196 },	-- Death Gate to Bastion
+								{ "o", 368401 },	-- Death Gate to Maldraxxus
+							},
+							coords = {
+								{ 67.4, 55.8, THE_MAW },
+								{ 62.5, 51.8, THE_MAW },
+								{ 67.3, 65.4, THE_MAW },
+								{ 66.9, 49.2, THE_MAW },
+							},
+						}),
+					},
 				}),
 				q(63614, {	-- Weapon in Hand
 					sourceQuests = { 63612 },	-- The Chains of Command
 					provider = { "n", 177589 },	-- Thrall
 					coord = { 62.8, 66.0, THE_MAW },
 					groups = {
-						i(185772),	-- Dra'gora (QI!)
+						objective(1, {	-- 0/1 Dra'gora
+							provider = { "i", 185772 },	-- Dra'gora
+							coord = { 62.0, 56.6, THE_MAW },
+							cr = 177129,	-- Weaponmaster Hyrev
+						}),
 					},
 				}),
 				q(63616, {	-- A Job Done Right
@@ -486,21 +682,58 @@ maproot(SHADOWLANDS, KORTHIA, {
 						63614,	-- Weapon in Hand
 					},
 					provider = { "n", 177586 },	-- Baroness Draka
+					groups = {
+						objective(1, {	-- 0/1 Necropolis Beacon placed
+							provider = { "o", 368194 },	-- Necropolis Beacon
+							coord = { 68.5, 52.9, THE_MAW },
+						}),
+					},
 				}),
 				q(63617, {	-- Bending Bars
 					sourceQuests = { 63616 },	-- A Job Done Right
 					provider = { "n", 177586 },	-- Baroness Draka
 					coord = { 68.6, 52.9, THE_MAW },
+					groups = {
+						objective(1, {	-- 0/1 Ironkeeper Salryx slain
+							provider = { "n", 177271 },	-- Ironkeeper Salryx
+							coord = { 65.2, 48.2, THE_MAW },
+						}),
+					},
 				}),
 				q(63619, {	-- Forsworn and Forgotten
 					sourceQuests = { 63617 },	-- Bending Bars
 					provider = { "n", 177288 },	-- Fallen Disciple Nikolon
 					coord = { 65.5, 46.1, THE_MAW },
+					groups = {
+						objective(1, {	-- 0/5 Forsworn Prisoners released
+							providers = {
+								{ "n", 177309 },	-- Forsworn Prisoner
+								{ "n", 177311 },	-- Converted Forsworn
+							},
+							coord = { 69.2, 40.8, THE_MAW },
+						}),
+					},
 				}),
 				q(63618, {	-- What Maldraxxus Does Best
 					sourceQuests = { 63617 },	-- Bending Bars
 					provider = { "n", 177586 },	-- Baroness Draka
 					coord = { 65.2, 48.4, THE_MAW },
+					groups = {
+						objective(1, {	-- 0/10 Helya's Mawsworn slain
+							providers = {
+								{ "n", 177301 },	-- Helsworn Dominator
+								{ "n", 177404 },	-- Mawsworn Obliterator
+								{ "n", 177413 },	-- Avowed Soulbreaker
+								{ "n", 177418 },	-- Chained Bonesculpter
+							},
+							coords = {
+								{ 66.4, 42.4, THE_MAW },
+								{ 65.8, 44.0, THE_MAW },
+								{ 68.0, 42.8, THE_MAW },
+								{ 66.4, 45.0, THE_MAW },
+							},
+						}),
+					},
 				}),
 				q(63620, {	-- A Traitor's Due
 					sourceQuests = {
@@ -508,12 +741,24 @@ maproot(SHADOWLANDS, KORTHIA, {
 						63618,	-- What Maldraxxus Does Best
 					},
 					provider = { "n", 177586 },	-- Baroness Draka
+					groups = {
+						objective(1, {	-- 0/1 Baron Vyraz slain
+							provider = { "n", 177294 },	-- Baron Vyraz
+							coord = { 61.6, 41.4, THE_MAW },
+						}),
+					},
 				}),
 				q(63622, {	-- Victory in Our Name
 					sourceQuests = { 63620 },	-- A Traitor's Due
 					provider = { "n", 178103 },	-- Baroness Draka
 					coord = { 62.0, 41.6, THE_MAW },
 					_drop = { "g" },	-- Anima Trash
+					groups = {
+						objective(1, {	-- 0/1 Death Gate to Korthia taken
+							provider = { "o", 368944 },	-- Death Gate to Korthia
+							coord = { 61.6, 41.0, THE_MAW },
+						}),
+					},
 				}),
 				------ Chapter 6 ------
 				q(63659, {	-- Dreadlords!
@@ -526,8 +771,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63659 },	-- Dreadlords!
 					provider = { "n", 177194 },	-- The Primus
 					coord = { 62.8, 26.2, KORTHIA },
+					qi = 185762,	-- The Unseen Guests Among Us (PQI!)
 					groups = {
-						i(185762),	-- The Unseen Guests Among Us (QI!)
+						objective(1, {	-- 0/1 Meet Baroness Vashj at Sinfall
+							provider = { "n", 177379 },	-- Baroness Vashj <Matron of Spies>
+							coord = { 29.4, 41.8, REVENDRETH },
+						}),
 					},
 				}),
 				q(63646, {	-- Convoy of the Covenants
@@ -535,7 +784,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 168898 },	-- Prince Renathal
 					coord = { 22.9, 43.7, REVENDRETH },
 					groups = {
-						i(185762),	-- The Unseen Guests Among Us (QI!)
+						objective(1, {	-- 0/1 Coordinate with the Princeguard
+							provider = { "i", 185762 },	-- The Unseen Guests Among Us
+						}),
+						objective(2, {	-- 0/1 Ride Prince Renathal's Carriage
+							provider = { "n", 177213 },	-- Prince Renathal's Carriage
+						}),
 					},
 				}),
 				q(63647, {	-- The Unseen Guests
@@ -547,13 +801,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63647 },	-- The Unseen Guests
 					provider = { "n", 177628 },	-- Kael'thas Sunstrider
 					coord = { 36.0, 22.4, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Nal'ragas defeated
+							provider = { "n", 177521 },	-- Nal'ragas
+							coord = { 24.0, 28.8, REVENDRETH },
+						}),
+					},
 				}),
 				q(63649, {	-- Spy vs Spy
 					sourceQuests = { 63647 },	-- The Unseen Guests
 					provider = { "n", 177637 },	-- Baroness Vashj
 					coord = { 36.0, 22.4, REVENDRETH },
+					qi = 185734,	-- Orb of Revelation (PQI!)
 					groups = {
-						i(185734),	-- Orb of Revelation (QI!)
+						objective(1, {	-- 0/5 Dreadlord Infiltrator slain
+							provider = { "n", 177531 },	-- Dreadlord Infiltrator
+						}),
 					},
 				}),
 				q(63650, {	-- De-Infiltration
@@ -563,13 +826,23 @@ maproot(SHADOWLANDS, KORTHIA, {
 					},
 					provider = { "n", 177644 },	-- Prince Renathal
 					coord = { 25.0, 27.9, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Ride Navrataal
+							provider = { "n", 178045 },	-- Navrataal <Bearer of the Stonewright>
+							coord = { 25.0, 27.8, REVENDRETH },
+						}),
+					},
 				}),
 				q(63651, {	-- Cryptograms
 					sourceQuests = { 63650 },	-- De-Infiltration
 					provider = { "n", 178260 },	-- The Stonewright
 					coord = { 54.6, 40.3, SINFALL_REACHES },
+					qi = 185917,	-- Transcribed Infernal Cryptograms (PQI!)
 					groups = {
-						i(185917),	-- Transcribed Infernal Cryptograms (QI!)
+						objective(1, {	-- 0/10 Infernal Cryptogram transcribed
+							provider = { "o", 368301 },	-- Infernal Cryptogram
+							coord = { 60.5, 35.5, SINFALL_REACHES },
+						}),
 						i(185918),	-- Translated Cryptograms
 					},
 				}),
@@ -578,6 +851,14 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 158653 },	-- Prince Renathal
 					coord = { 51.3, 38.1, SINFALL_REACHES },
 					groups = {
+						objective(1, {	-- 0/3 Nathrezim infiltrators slain
+							providers = {
+								{ "n", 178106 },	-- Dreadlord Infiltrator
+								{ "n", 178128 },	-- Lady Mel'tranix
+								{ "n", 178131 },	-- Solenor the Slayer
+								{ "n", 178132 },	-- Lady Kisdranath
+							},
+						}),
 						i(185734),	-- Orb of Revelation (QI!)
 					},
 				}),
@@ -594,6 +875,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 178337 },	-- The Stonewright
 					coord = { 25.2, 45.1, REVENDRETH },
 					_drop = { "g" },	-- Anima Trash
+					groups = {
+						objective(2, {	-- 0/1 Gorgannon slain
+							provider = { "n", 178403 },	-- Gorgannon
+							coord = { 22.6, 45.8, REVENDRETH },
+						}),
+						objective(3, {	-- 0/1 Diathorus the Seeker slain
+							provider = { "n", 178402 },	-- Diathorus the Seeker
+							coord = { 22.6, 45.8, REVENDRETH },
+						}),
+						objective(4, {	-- 0/1 Mal'Ganis confronted
+							provider = { "n", 177514 },	-- Mal'Ganis
+							coord = { 22.6, 45.8, REVENDRETH },
+						}),
+					},
 				}),
 				q(63656, {	-- The Meaning of Wrath
 					sourceQuests = { 63654 },	-- The Nathrezim
@@ -612,12 +907,32 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63672 },	-- A Cry From the Heart
 					provider = { "n", 177434 },	-- Ysera
 					coord = { 47.8, 53.5, ARDENWEALD },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Ysera
+							provider = { "n", 177434 },	-- Ysera
+							coord = { 45.2, 64.8, ARDENWEALD },
+						}),
+						objective(2, {	-- 0/1 Huln Found in Maldraxxus
+							provider = { "n", 177471 },	-- Huln Highmountain
+							coord = { 42.8, 25.2, MALDRAXXUS },
+						}),
+					},
 				}),
 				q(63673, {	-- Hunting Amid Houses [Night Fae]
 					sourceQuests = { 63672 },	-- A Cry From the Heart
 					provider = { "n", 160262 },	-- Ysera
 					coord = { 44.3, 38.8, THE_TRUNK },
 					customCollect = { "SL_COV_NFA" },	-- Night Fae
+					groups = {
+						objective(1, {	-- 0/1 Speak to Ysera
+							provider = { "n", 160262 },	-- Ysera
+							coord = { 44.2, 38.8, THE_TRUNK },
+						}),
+						objective(2, {	-- 0/1 Huln Found in Maldraxxus
+							provider = { "n", 177471 },	-- Huln Highmountain
+							coord = { 42.8, 25.2, MALDRAXXUS },
+						}),
+					},
 				}),
 				q(63990, {	-- The Blade in the Night
 					sourceQuests = {
@@ -626,23 +941,85 @@ maproot(SHADOWLANDS, KORTHIA, {
 					},
 					provider = { "n", 177471 },	-- Huln Highmountain
 					coord = { 42.8, 25.2, MALDRAXXUS },
+					groups = {
+						objective(2, {	-- 0/1 First floor Trap 01
+							provider = { "o", 368669 },	-- Record of War
+							coord = { 42.1, 23.1, MALDRAXXUS },
+						}),
+						objective(3, {	-- 0/1 first floor trap 03
+							provider = { "o", 368755 },	-- Record of War
+							coord = { 42.4, 23.5, MALDRAXXUS },
+						}),
+						objective(4, {	-- 0/1 First floor Trap 02
+							provider = { "o", 368680 },	-- Record of War
+							coord = { 42.0, 23.5, MALDRAXXUS },
+						}),
+						objective(6, {	-- 0/1 second floor trap 2
+							provider = { "o", 368771 },	-- Record of War
+							coord = { 42.2, 23.9, MALDRAXXUS },
+						}),
+						objective(7, {	-- 0/1 second floor trap 1
+							provider = { "o", 368770 },	-- Record of War
+							coord = { 42.0, 23.6, MALDRAXXUS },
+						}),
+						objective(9, {	-- 0/1 floor 3 trap 01
+							provider = { "o", 368887 },	-- Record of War
+							coord = { 41.8, 23.5, MALDRAXXUS },
+						}),
+						objective(10, {	-- 0/1 floor 3 trap 02
+							provider = { "o", 368888 },	-- Record of War
+							coord = { 42.1, 23.4, MALDRAXXUS },
+						}),
+						objective(12, {	-- 0/1 Speak with Khaliiq
+							provider = { "n", 177435 },	-- Khaliiq <Vashj's Devoted>
+							coord = { 52.8, 68.6, MALDRAXXUS },
+						}),
+					},
 				}),
 				q(63674, {	-- By Your Leave
 					sourceQuests = { 63990 },	-- The Blade in the Night
 					provider = { "n", 177435 },	-- Khaliiq
 					coord = { 42.1, 23.2, MALDRAXXUS },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Baroness Vashj
+							provider = { "n", 177436 },	-- Baroness Vashj <Matron of Spies>
+							coord = { 52.8, 68.6, MALDRAXXUS },
+						}),
+					},
 				}),
 				q(63677, {	-- You Can Only Die
 					sourceQuests = { 63674 },	-- By Your Leave
 					provider = { "n", 177435 },	-- Khaliiq
 					coord = { 52.8, 68.6, MALDRAXXUS },
+					groups = {
+						objective(1, {	-- 0/1 Fal'zinge slain
+							provider = { "n", 177729 },	-- Fal'zinge
+							coord = { 74.6, 32.8, MALDRAXXUS },
+						}),
+					},
 				}),
 				q(63676, {	-- You Cannot Hide
 					sourceQuests = { 63674 },	-- By Your Leave
 					provider = { "n", 177435 },	-- Khaliiq
 					coord = { 52.8, 68.6, MALDRAXXUS },
 					groups = {
-						i(185773),	-- Token of Baron Kel'Thuzad's Favor (QI!)
+						objective(1, {	-- 0/1 Drava'ora slain
+							provider = { "n", 177730 },	-- Drava'ora
+							coord = { 72.4, 30.6, MALDRAXXUS },
+						}),
+						objective(2, {	-- 0/10 Token of Baron Kel'Thuzad's Favor
+							providers = {
+								{ "i", 185773 },	-- Token of Baron Kel'Thuzad's Favor
+								{ "o", 355040 },	-- Rune of Rituals
+							},
+							coord = { 63.8, 33.2, MALDRAXXUS },
+							crs = {
+								172557,	-- Lichsworn Guardian
+								172596,	-- Necrotic Acolyte
+								172601,	-- Necrotic Sorcerer
+								173503,	-- Studious Acolyte
+							},
+						}),
 					},
 				}),
 				q(63675, {	-- You Cannot Run
@@ -650,11 +1027,25 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177435 },	-- Khaliiq
 					coord = { 52.8, 68.6, MALDRAXXUS },
 					groups = {
-						i(185761),	-- A Crumpled Subversive Pamphlet (QI!)
-						i(185767),	-- A Folded Missive (QI!)
-						i(185768),	-- A Half-burned Scroll (QI!)
-						i(185769),	-- A Torn Note (QI!)
-						i(185770),	-- Half a Dissolved Letter (QI!)
+						objective(2, {	-- 0/1 A Crumpled Subversive Pamphlet
+							provider = { "i", 185761 },	-- A Crumpled Subversive Pamphlet
+						}),
+						objective(3, {	-- 0/1 A Folded Missive
+							provider = { "i", 185767 },	-- A Folded Missive
+						}),
+						objective(4, {	-- 0/1 A Half-burned Scroll
+							provider = { "i", 185768 },	-- A Half-burned Scroll
+						}),
+						objective(5, {	-- 0/1 A Torn Note
+							provider = { "i", 185769 },	-- A Torn Note
+						}),
+						objective(6, {	-- 0/1 Half a Dissolved Letter
+							provider = { "i", 185770 },	-- Half a Dissolved Letter
+						}),
+						objective(7, {	-- 0/1 Zelmany slain
+							provider = { "n", 177731 },	-- Zelmany
+							coord = { 72.2, 44.8, MALDRAXXUS },
+						}),
 					},
 				}),
 				q(63678, {	-- Akarek Avenged
@@ -674,16 +1065,49 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63679 },	-- Magical Mystery Tour!
 					provider = { "n", 177962 },	-- Lady Moonberry
 					coord = { 25.3, 29.0, REVENDRETH },
+					groups = {
+						objective(3, {	-- 0/1 Speak with Busy Stoneborn
+							provider = { "n", 178221 },	-- Busy Stoneborn
+							coord = { 30.2, 30.0, REVENDRETH },
+						}),
+					},
 				}),
 				q(64091, {	-- Mal'appropriated
 					sourceQuests = { 64092 },	-- Hunting Huln
 					provider = { "n", 179327 },	-- Mal'Ganis
 					coord = { 37.9, 23.4, REVENDRETH },
+					groups = {
+						objective(2, {	-- 0/1 Speak with Stoneborn Detainment Chief
+							provider = { "n", 178254 },	-- Stoneborn Detainment Chief
+							coord = { 38.0, 23.8, REVENDRETH },
+						}),
+					},
 				}),
 				q(64090, {	-- The Big Squeeze
 					sourceQuests = { 64091 },	-- Mal'appropriated
 					provider = { "n", 177968 },	-- Cudgelface
 					coord = { 38.0, 23.7, REVENDRETH },
+					groups = {
+						objective(5, {	-- 0/3 Illusions Defeated
+							providers = {
+								{ "n", 179400 },	-- Sassy Spriggan
+								{ "n", 179401 },	-- Greedy Grove-killing Drust
+								{ "n", 179405 },	-- Scenery Chewing Gorm
+							},
+							coords = {
+								{ 35.8, 22.6, REVENDRETH },
+								{ 35.8, 22.8, REVENDRETH },
+							},
+						}),
+						objective(6, {	-- 0/1 Wrath expunged
+							provider = { "n", 179524 },	-- Greater Burden of Wrath
+							coord = { 35.6, 22.6, REVENDRETH },
+						}),
+						objective(7, {	-- 0/1 Question Agitated Stoneborn again
+							provider = { "n", 178255 },	-- Agitated Stoneborn
+							coord = { 35.6, 22.4, REVENDRETH },
+						}),
+					},
 				}),
 				q(63680, {	-- Out On the Edge
 					sourceQuests = { 64090 },	-- The Big Squeeze
@@ -692,6 +1116,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 						177967,	-- Lady Moonberry <Inconspicuous Stone Fiend>
 					},
 					coord = { 35.6, 22.6, REVENDRETH },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Terrified Stoneborn
+							provider = { "n", 178223 },	-- Terrified Stoneborn
+							coord = { 34.2, 15.8, REVENDRETH },
+						}),
+						objective(2, {	-- 0/1 Huln Found
+							provider = { "n", 177472 },	-- Huln Highmountain
+							coord = { 34.0, 8.8, REVENDRETH },
+						}),
+						objective(4, {	-- 0/1 Speak with the Stonewright
+							provider = { "n", 178412 },	-- The Stonewright <Harvester of Wrath>
+							coord = { 33.8, 9.2, REVENDRETH },
+						}),
+					},
 				}),
 				q(63681, {	-- Back to The Heart
 					sourceQuests = { 63680 },	-- Out On the Edge
@@ -711,6 +1149,10 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177434 },	-- Ysera
 					coord = { 45.3, 64.8, ARDENWEALD },
 					groups = {
+						objective(1, {	-- 0/1 Speak with Ysera to Begin
+							provider = { "n", 177434 },	-- Ysera
+							coord = { 45.2, 64.8, ARDENWEALD },
+						}),
 						i(182171),	-- Hippogryph Soul (SS!)
 					},
 				}),
@@ -719,6 +1161,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 178669 },	-- Winter Queen
 					coord = { 45.2, 65.1, ARDENWEALD },
 					_drop = { "g" },	-- Anima Trash
+					groups = {
+						objective(2, {	-- 0/1 Speak with Ysera
+							provider = { "n", 177434 },	-- Ysera
+							coord = { 45.2, 64.8, ARDENWEALD },
+						}),
+					},
 				}),
 				q(64437, {	-- Inform the Primus
 					sourceQuests = { 63683 },	-- Winter's Sigil
@@ -743,8 +1191,18 @@ maproot(SHADOWLANDS, KORTHIA, {
 						1969,	-- TG108_Floor
 					},
 					groups = {
-						i(185680),	-- Remnant of Justice (QI!)
-						i(185679),	-- Attuned Shard (QI!)
+						objective(1, {	-- 0/1 Use the Attuned Shard at the Wayfinder in Torghast
+							provider = { "i", 185679 },	-- Attuned Shard
+						}),
+						objective(2, {	-- 0/1 Keeper Hazaduum slain
+							provider = { "n", 176579 },	-- Keeper Hazaduum <Protector of the Ossuary>
+						}),
+						objective(3, {	-- 0/1 Portal of Souls entered
+							provider = { "n", 179335 },	-- Portal of Souls
+						}),
+						objective(4, {	-- 0/1 Remnant of Justice
+							provider = { "i", 185680 },	-- Remnant of Justice
+						}),
 					},
 				}),
 				q(63580, {	-- Wounded Memories
@@ -757,21 +1215,87 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 154629 },	-- Thenios
 					coord = { 40.1, 20.0, BASTION },
 					maps = { 827 },	-- Stratholme (Scenario Map)
+					groups = {
+						objective(4, {	-- 0/1 Grain investigated
+							provider = { "n", 177629 },	-- Suspicious Grain
+						}),
+						objective(6, {	-- 0/10 Arthas's followers slain
+							providers = {
+								{ "n", 177588 },	-- Lordaeron Footman
+								{ "n", 177592 },	-- Silver Hand Betrayer
+								{ "n", 177650 },	-- Lordaeron Knight
+							},
+						}),
+						objective(8, {	-- 0/1 Plauged Grain destroyed
+							provider = { "n", 179427 },	-- Plagued Grain
+						}),
+						objective(9, {	-- 0/1 Plauged Grain destroyed
+							provider = { "n", 179425 },	-- Plagued Grain
+						}),
+						objective(10, {	-- 0/1 Plauged Grain destroyed
+							provider = { "n", 179428 },	-- Plagued Grain
+						}),
+						objective(11, {	-- 0/1 Plauged Grain destroyed
+							provider = { "n", 179429 },	-- Plagued Grain
+						}),
+						objective(12, {	-- 0/1 Plauged Grain destroyed
+							provider = { "n", 179430 },	-- Plagued Grain
+						}),
+						objective(13, {	-- 0/1 Plauged Grain destroyed
+							provider = { "n", 179431 },	-- Plagued Grain
+						}),
+					},
 				}),
 				q(63582, {	-- He Was My Student
 					sourceQuests = { 63581 },	-- Step Into the Light
 					provider = { "n", 177116 },	-- Polemarch Adrestes
 					coord = { 39.9, 20.0, BASTION },
+					groups = {
+						objective(3, {	-- 0/1 Arthas Menethil defeated
+							provider = { "n", 177718 },	-- Arthas Menethil
+							coord = { 52.6, 45.2, STORMWIND_CITY },
+						}),
+					},
 				}),
 				q(63583, {	-- I Intend to Live Forever
 					sourceQuests = { 63582 },	-- He Was My Student
 					provider = { "n", 180733 },	-- Uther
 					coord = { 40.1, 20.3, BASTION },
+					groups = {
+						objective(2, {	-- 0/10 Scourge forces slain
+							providers = {
+								{ "n", 177856 },	-- Vicious Ghoul
+								{ "n", 177860 },	-- Desiccated Swordsman
+								{ "n", 177859 },	-- Opengut Abomination
+								{ "n", 177877 },	-- Desiccated Magus
+							},
+							coords = {
+								{ 44.8, 70.8, WESTERN_PLAGUELANDS },
+								{ 41.4, 68.8, WESTERN_PLAGUELANDS },
+								{ 44.4, 69.2, WESTERN_PLAGUELANDS },
+								{ 44.2, 68.2, WESTERN_PLAGUELANDS },
+							},
+						}),
+						objective(3, {	-- 0/5 Scared Citizen rescued
+							provider = { "n", 179521 },	-- Scared Citizen
+							coord = { 42.6, 68.8, WESTERN_PLAGUELANDS },
+						}),
+						objective(4, {	-- 0/1 Arthas confronted
+							provider = { "n", 177886 },	-- Arthas Menethil
+							coord = { 46.0, 69.2, WESTERN_PLAGUELANDS },
+						}),
+					},
 				}),
 				q(63585, {	-- Blind Loyalty
 					sourceQuests = { 63583 },	-- I Intend to Live Forever
 					provider = { "n", 177116 },	-- Polemarch Adrestes
 					coord = { 39.9, 20.0, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kyrian Courier to fly to Elysian Hold
+							provider = { "n", 180719 },	-- Kyrian Courier
+							coord = { 20.8, 22.2, BASTION },
+						}),
+					},
 				}),
 				q(63586, {	-- Compassion in Devotion
 					sourceQuests = { 63585 },	-- Blind Loyalty
@@ -782,6 +1306,32 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63586 },	-- Compassion in Devotion
 					provider = { "n", 177116 },	-- Polemarch Adrestes
 					coord = { 24.3, 30.2, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 South Anima Channeler activated
+							provider = { "o", 368252 },	-- Anima Channeler
+							coord = { 22.8, 25.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 North Anima Channeler activated
+							provider = { "o", 368297 },	-- Anima Channeler
+							coord = { 24.3, 22.9, BASTION },
+						}),
+						objective(3, {	-- 0/1 South Anima Collector activated
+							provider = { "o", 368268 },	-- Anima Collector
+							coord = { 22.6, 23.0, BASTION },
+						}),
+						objective(4, {	-- 0/1 North Anima Collector activated
+							provider = { "o", 368266 },	-- Anima Collector
+							coord = { 22.6, 22.7, BASTION },
+						}),
+						objective(5, {	-- 0/1 South Gate Vesper rang
+							provider = { "o", 368275 },	-- Gate Vesper
+							coord = { 20.7, 24.1, BASTION },
+						}),
+						objective(6, {	-- 0/1 North Gate Vesper rang
+							provider = { "o", 368298 },	-- Gate Vesper
+							coord = { 20.7, 21.7, BASTION },
+						}),
+					},
 				}),
 				q(63588, {	-- Rebuilding Faith
 					sourceQuests = { 63586 },	-- Compassion in Devotion
@@ -793,7 +1343,26 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 177123 },	-- Kleia
 					coord = { 24.2, 30.0, BASTION },
 					groups = {
-						i(185853),	-- Tainted Centurion Core (QI!)
+						objective(1, {	-- 0/5 Tainted Centurion Core
+							providers = {
+								{ "i", 185853 },	-- Tainted Centurion Core
+								{ "o", 334206 },	-- Kyrian Weapon Rack
+								{ "o", 368252 },	-- Anima Channeler
+							},
+							coords = {
+								{ 27.4, 22.3, BASTION },
+								{ 22.8, 25.0, BASTION },
+							},
+							crs = {
+								156561,	-- Automated Defender
+								156562,	-- Dark Sentinel
+								156564,	-- Ravening Guardian
+								166721,	-- Enforcer Asorius
+								168244,	-- Altered Sentinel
+								169987,	-- Darksworn Bulwark
+								175424,	-- Forsworn Nullifier
+							},
+						}),
 					},
 				}),
 				q(63590, {	-- The Vesper Rings
@@ -809,12 +1378,32 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 63590 },	-- The Vesper Rings
 					provider = { "n", 177116 },	-- Polemarch Adrestes
 					coord = { 20.6, 22.8, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kyrian Courier to fly to Elysian Hold
+							provider = { "n", 180719 },	-- Kyrian Courier
+							coord = { 20.8, 22.2, BASTION },
+						}),
+					},
 				}),
 				q(63591, {	-- The Grand Reception
 					sourceQuests = { 63584 },	-- A Triumphant Return
 					provider = { "n", 168517 },	-- Polemarch Kalisthene
 					coord = { 64.0, 19.1, ARCHONS_RISE },
 					maps = { 2017 },	-- Spires of Ascension (Scenario Map)
+					groups = {
+						objective(2, {	-- 0/1 Speak to Uther
+							provider = { "n", 180175 },	-- Uther
+						}),
+						objective(3, {	-- 0/1 Speak to Mikanikos
+							provider = { "n", 180223 },	-- Mikanikos <Forgelite Prime>
+						}),
+						objective(4, {	-- 0/1 Speak to Kleia
+							provider = { "n", 180174 },	-- Kleia
+						}),
+						objective(5, {	-- 0/1 Speak to Pelagos
+							provider = { "n", 180183 },	-- Pelagos
+						}),
+					},
 				}),
 				q(63592, {	-- The New Path
 					sourceQuests = { 63591 },	-- The Grand Reception
@@ -879,9 +1468,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 					provider = { "n", 179978 },	-- The Accuser
 					coord = { 23.1, 45.9, REVENDRETH },
 					customCollect = "SL_COV_VEN",	-- Venthyr
-					groups = {
-						i(187124),	-- Medallion of Wrath (QI!)
-					},
+					qi = 187124,	-- Medallion of Wrath (PQI!)
 				}),
 				q(63645, {	-- The Dawnkeep Prisoner
 					sourceQuests = { 63644 },	-- Dread Tidings
@@ -920,22 +1507,49 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178694 },	-- Scholar Roh-Suir
 				coord = { 59.0, 58.1, KORTHIA },
 				groups = {
-					i(186101),	-- Interrogator's Key (QI!)
+					objective(1, {	-- 0/1 Interrogator's Key
+						provider = { "i", 186101 },	-- Interrogator's Key
+						coord = { 60.6, 53.0, KORTHIA },
+						cr = 178727,	-- Interrogator Tzench
+					}),
 				},
 			}),
 			q(63733, {	-- Carving Out a Path
 				sourceQuests = { 63732 },	-- Interrupt the Interrogations
 				provider = { "n", 178713 },	-- Archivist Roh-Dahl
 				coord = { 58.9, 58.1, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/15 Mawsworn slain
+						providers = {
+							{ "n", 177187 },	-- Empowered Ravager
+							{ "n", 177201 },	-- Mawsworn Warden
+							{ "n", 177189 },	-- Mawsworn Harbinger
+							{ "n", 177204 },	-- Mawsworn Interrogator
+							{ "n", 178665 },	-- Mawsworn Warden
+						},
+					}),
+				},
 			}),
 			q(63734, {	-- The Sundered Staff
 				sourceQuests = { 63732 },	-- Interrupt the Interrogations
 				provider = { "n", 178713 },	-- Archivist Roh-Dahl
 				coord = { 58.9, 58.1, KORTHIA },
 				groups = {
-					i(185760),	-- Lodestaff Handle (QI!)
-					i(185735),	-- Lodestaff Head (QI!)
-					i(185759),	-- Lodestaff Shaft (QI!)
+					objective(1, {	-- 0/1 Lodestaff Head
+						provider = { "i", 185735 },	-- Lodestaff Head
+						coord = { 45.0, 58.0, KORTHIA },
+						cr = 177804,	-- Tezzerak
+					}),
+					objective(2, {	-- 0/1 Lodestaff Shaft
+						provider = { "i", 185759 },	-- Lodestaff Shaft
+						coord = { 49.8, 55.8, KORTHIA },
+						cr = 177803,	-- Painbringer Volklana
+					}),
+					objective(3, {	-- 0/1 Lodestaff Handle
+						provider = { "i", 185760 },	-- Lodestaff Handle
+						coord = { 45.4, 50.4, KORTHIA },
+						cr = 177805,	-- Kavelox the Corruptor
+					}),
 				},
 			}),
 			q(63736, {	-- An Infusion of Anima
@@ -946,6 +1560,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 177928 },	-- Archivist Roh-Dahl
 				coord = { 39.4, 51.3, KORTHIA },
 				groups = {
+					objective(1, {	-- 0/100% Charge the Lodestaff
+						providers = {
+							{ "n", 177198 },	-- Ravenous Scavenger
+							{ "n", 177295 },	-- Colossal Worldeater
+							{ "n", 177245 },	-- Ravenous Gorger
+							{ "n", 178880 },	-- Hungering Mite
+						},
+						coords = {
+							{ 34.6, 44.2, KORTHIA },
+							{ 38.6, 50.0, KORTHIA },
+							{ 52.2, 39.0, KORTHIA },
+							{ 36.8, 50.8, KORTHIA },
+						},
+					}),
 					i(186157),	-- Lodestaff (QI!)
 				},
 			}),
@@ -985,6 +1613,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 63755 },	-- A Matter of Urgency
 				provider = { "n", 177610 },	-- Caretaker Kah-Than
 				coord = { 56.2, 38.8, KORTHIA },
+				groups = {
+					objective(5, {	-- 0/1 Kizesh slain
+						provider = { "n", 178666 },	-- Kizesh
+						coord = { 42.0, 59.6, KORTHIA },
+					}),
+				},
 			}),
 			q(63756, {	-- Rescued from Torment
 				sourceQuests = { 63755 },	-- A Matter of Urgency
@@ -996,10 +1630,31 @@ maproot(SHADOWLANDS, KORTHIA, {
 				qs = 185915,	-- Korthian Artifact (QS!)
 				crs = { 177204 },	-- Mawsworn Interrogator
 				groups = {
-					i(185831),	-- Axe of Storms (QI!)
-					i(185771),	-- Fatescribe's Implement (QI!)
-					i(185827),	-- Korthian Scrollcase (QI!)
-					i(185830),	-- Weight of Judgment (QI!)
+					objective(2, {	-- 0/1 Korthian Scrollcase
+						providers = {
+							{ "i", 185827 },	-- Korthian Scrollcase
+							{ "o", 368989 },	-- Anima Vessel
+							{ "o", 369289 },	-- Spectral Key
+						},
+						coords = {
+							{ 45.7, 54.9, KORTHIA },
+							{ 62.8, 51.5, KORTHIA },
+						},
+					}),
+					objective(3, {	-- 0/1 Weight of Judgment
+						provider = { "i", 185830 },	-- Weight of Judgment
+					}),
+					objective(4, {	-- 0/1 Axe of Storms
+						provider = { "i", 185831 },	-- Axe of Storms
+						crs = {
+							177187,	-- Empowered Ravager
+							177201,	-- Mawsworn Warden
+							177204,	-- Mawsworn Interrogator
+						},
+					}),
+					objective(5, {	-- 0/1 Fatescribe's Implement
+						provider = { "i", 185771 },	-- Fatescribe's Implement
+					}),
 				},
 			}),
 			q(63759, {	-- Redirect the Search
@@ -1023,13 +1678,34 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 177610 },	-- Caretaker Kah-Than
 				coord = { 56.5, 17.4, KORTHIA },
 				groups = {
-					i(185847),	-- Fatescribe's Implement (QI!)
+					objective(1, {	-- 0/1 Illusions dispelled
+						provider = { "i", 185847 },	-- Fatescribe's Implement
+					}),
+					objective(2, {	-- 0/1 [Hidden] Fatescribe kidnapped
+						provider = { "n", 177940 },	-- Fatescribe Roh-Kalo
+					}),
+					objective(3, {	-- 0/1 Azodius slain
+						provider = { "n", 177243 },	-- Azodius
+						coord = { 56.4, 17.2, KORTHIA },
+					}),
 				},
 			}),
 			q(63761, {	-- Revenge Delayed
 				sourceQuests = { 63759 },	-- Redirect the Search
 				provider = { "n", 177850 },	-- Protector Rih-Mat
 				coord = { 55.6, 22.2, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/10 Devourers slain
+						providers = {
+							{ "n", 177582 },	-- Nimble Scavenger
+							{ "n", 177646 },	-- Mindseize Controller
+							{ "n", 180045 },	-- Invading Scavenger
+							{ "n", 177645 },	-- Melded Gorger
+							{ "n", 177683 },	-- Hungering Mite
+							{ "n", 180044 },	-- Invading Mite
+						},
+					}),
+				},
 			}),
 			q(63763, {	-- They Could Be Anyone
 				sourceQuests = { 63762 },	-- Under the Illusion
@@ -1047,14 +1723,38 @@ maproot(SHADOWLANDS, KORTHIA, {
 					{ 61.6, 21.8, KORTHIA },
 				},
 				groups = {
+					objective(1, {	-- 0/1 Codex of Memories
+						provider = { "i", 185916 },	-- Codex of Memories
+					}),
 					i(185636),	-- The Archivists' Codex
-					i(185916),	-- Codex of Memories (QI!)
 				},
 			}),
 			q(64506, {	-- What Must Be Found
 				sourceQuests = { 63861 },	-- Beginning the Collection
 				provider = { "n", 178257 },	-- Archivist Roh-Suir
 				coord = { 62.6, 22.5, KORTHIA },
+				groups = {
+					objective(2, {	-- 0/1 Examine the missing Talisman of the Eternal Scholar
+						provider = { "o", 369521 },	-- Talisman of the Eternal Scholar
+						coord = { 63.0, 23.0, KORTHIA },
+					}),
+					objective(3, {	-- 0/1 Examine missing Rune Chit
+						provider = { "o", 369525 },	-- Rune Chit
+						coord = { 62.7, 23.1, KORTHIA },
+					}),
+					objective(4, {	-- 0/1 Examine missing Singing Steel Ingot
+						provider = { "o", 369524 },	-- Singing Steel Ingot
+						coord = { 62.6, 22.5, KORTHIA },
+					}),
+					objective(5, {	-- 0/1 Examine missing Celestial Shadowlands Chart
+						provider = { "o", 369523 },	-- Celestial Shadowlands Chart
+						coord = { 62.7, 23.0, KORTHIA },
+					}),
+					objective(6, {	-- 0/1 Examine missing Book of Binding: The Mad Witch
+						provider = { "o", 369522 },	-- Book of Binding: The Mad Witch
+						coord = { 62.7, 22.0, KORTHIA },
+					}),
+				},
 			}),
 			q(63899, {	-- Book of Binding: The Mad Witch
 				description = "At the end of the top level of the cave.",
@@ -1064,29 +1764,32 @@ maproot(SHADOWLANDS, KORTHIA, {
 					{ 39.8, 47.6, 2007 },	-- Gromit Hollow
 					{ 27.2, 56.8, KORTHIA },
 				},
+				qi = 187206,	-- Book of Binding: The Mad Witch (PQI!)
 				groups = {
-					i(187206),	-- Book of Binding: The Mad Witch (QI!)
-					i(185971),	-- Crimson Pages (QI!)
+					objective(1, {	-- 0/12 Crimson Pages
+						provider = { "i", 185971 },	-- Crimson Pages
+					}),
 				},
 			}),
 			q(63912, {	-- Celestial Shadowlands Chart
 				sourceQuests = { 64506 },	-- What Must Be Found
 				provider = { "o", 369257 },	-- Celestial Shadowlands Chart
 				coord = { 45.5, 56.0, KORTHIA },
+				qi = 187201,	-- Celestial Shadowlands Chart (PQI!)
 				groups = {
-					i(185757),	-- Afterlife Navigation Research (QI!)
-					i(187201),	-- Celestial Shadowlands Chart (QI!)
+					objective(1, {	-- 0/6 Afterlife Navigation Research
+						provider = { "i", 185757 },	-- Afterlife Navigation Research
+					}),
 				},
 			}),
 			q(63892, {	-- Diviner's Rune Chits
 				description = "The item that starts this quest and the Rune Chits themselves can drop from Korthian treasures.",
 				sourceQuests = { 64506 },	-- What Must Be Found
 				qs = 187055,	-- Pouch of Rune Chits (QS!)
-				cost = { { "i", 185962, 20 } },	-- 20x Rune Chit
+				qi = 185962,	-- Rune Chit (PQI!)
 				groups = {
 					i(187154),	-- Ancient Korthian Runes (TOY!)
 					i(185963),	-- Diviner's Rune Chit (QI!)
-					i(185962),	-- Rune Chit (QI!)
 				},
 			}),
 			q(63911, {	-- Singing Steel Ingot
@@ -1094,6 +1797,54 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "o", 369254 },	-- Singing Steel Ingot
 				coord = { 62.1, 56.8, KORTHIA },
 				groups = {
+					objective(1, {	-- 0/1 Mawsworn slain
+						providers = {
+							{ "n", 176723 },	-- Mawsworn Guard
+							{ "n", 177201 },	-- Mawsworn Warden
+							{ "n", 177292 },	-- Mawsworn Mutilator
+							{ "n", 177394 },	-- Mawsworn Shadetwister
+							{ "n", 177920 },	-- Mawsworn Maul
+							{ "n", 178294 },	-- Lieutenant Voxiferus
+							{ "n", 179305 },	-- Mawsworn Steelshaper
+							{ "n", 179825 },	-- Mawsworn Maul
+							{ "n", 179931 },	-- Relic Breaker Krelva
+							{ "n", 180030 },	-- Opportunistic Corruptor
+							{ "n", 176724 },	-- Mawsworn Harbinger
+							{ "n", 177204 },	-- Mawsworn Interrogator
+						},
+					}),
+					objective(2, {	-- 0/3 Mawsworn slain
+						providers = {
+							{ "n", 176723 },	-- Mawsworn Guard
+							{ "n", 177201 },	-- Mawsworn Warden
+							{ "n", 177292 },	-- Mawsworn Mutilator
+							{ "n", 177394 },	-- Mawsworn Shadetwister
+							{ "n", 177920 },	-- Mawsworn Maul
+							{ "n", 178294 },	-- Lieutenant Voxiferus
+							{ "n", 179305 },	-- Mawsworn Steelshaper
+							{ "n", 179825 },	-- Mawsworn Maul
+							{ "n", 179931 },	-- Relic Breaker Krelva
+							{ "n", 180030 },	-- Opportunistic Corruptor
+							{ "n", 176724 },	-- Mawsworn Harbinger
+							{ "n", 177204 },	-- Mawsworn Interrogator
+						},
+					}),
+					objective(3, {	-- 0/20 Mawsworn slain
+						providers = {
+							{ "n", 176723 },	-- Mawsworn Guard
+							{ "n", 177201 },	-- Mawsworn Warden
+							{ "n", 177292 },	-- Mawsworn Mutilator
+							{ "n", 177394 },	-- Mawsworn Shadetwister
+							{ "n", 177920 },	-- Mawsworn Maul
+							{ "n", 178294 },	-- Lieutenant Voxiferus
+							{ "n", 179305 },	-- Mawsworn Steelshaper
+							{ "n", 179825 },	-- Mawsworn Maul
+							{ "n", 179931 },	-- Relic Breaker Krelva
+							{ "n", 180030 },	-- Opportunistic Corruptor
+							{ "n", 176724 },	-- Mawsworn Harbinger
+							{ "n", 177204 },	-- Mawsworn Interrogator
+						},
+					}),
 					i(187200),	-- Singing Steel Ingot (QI!)
 				},
 			}),
@@ -1111,19 +1862,45 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178257 },	-- Archivist Roh-Suir
 				coord = { 62.7, 22.5, KORTHIA },
 				groups = {
-					i(187863),	-- Key of Ephemera (QI!)
+					objective(2, {	-- 0/1 gorak
+						provider = { "o", 369603 },	-- Gorak Claw Fetish
+						coord = { 63.2, 21.8, KORTHIA },
+					}),
+					objective(3, {	-- 0/1 mask
+						provider = { "o", 369589 },	-- Guise of the Changeling
+						coord = { 63.2, 22.4, KORTHIA },
+					}),
+					objective(4, {	-- 0/1 netherstar
+						provider = { "o", 369590 },	-- The Netherstar
+						coord = { 62.6, 22.9, KORTHIA },
+					}),
+					objective(5, {	-- 0/1 ring
+						provider = { "o", 369599 },	-- Ring of Self-Reflection
+						coord = { 62.9, 23.1, KORTHIA },
+					}),
+					objective(7, {	-- 0/1 Key of Ephemera
+						provider = { "i", 187863 },	-- Key of Ephemera
+					}),
 				},
 			}),
 			q(63924, {	-- Gorak Claw Fetish
 				sourceQuests = { 64511 },	-- Missing Relics
 				qs = 187150,	-- Gorak Claw Fetish (QS!)
 				coord = { 43.5, 57.4, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Key of Many Thoughts
+						provider = { "i", 187614 },	-- Key of Many Thoughts
+					}),
+				},
 			}),
 			q(63921, {	-- Ring of Self Reflection
 				sourceQuests = { 64511 },	-- Missing Relics
 				qs = 187119,	-- Ring of Self-Reflection (QS!)
 				coord = { 43.8, 76.9, KORTHIA },
 				groups = {
+					objective(1, {	-- 0/1 Key of the Inner Chambers
+						provider = { "i", 187613 },	-- Key of the Inner Chambers
+					}),
 					i(187140),	-- Ring of Duplicity (TOY!)
 				},
 			}),
@@ -1131,12 +1908,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 64511 },	-- Missing Relics
 				qs = 187052,	-- The Netherstar (QS!)
 				coord = { 40.6, 41.3, KORTHIA },
+				groups = {
+					objective(2, {	-- 0/1 Key of Flowing Waters
+						provider = { "i", 187612 },	-- Key of Flowing Waters
+					}),
+				},
 			}),
 			q(63909, {	-- Guise of the Changeling
 				sourceQuests = { 64511 },	-- Missing Relics
 				qs = 187047,	-- Guise of the Changeling (QS!)
 				coord = { 41.2, 43.2, KORTHIA },
 				groups = {
+					objective(1, {	-- 0/1 Korthite Crystal Key
+						provider = { "i", 186984 },	-- Korthite Crystal Key
+					}),
 					i(187155),	-- Guise of the Changeling (TOY!)
 				},
 			}),
@@ -1145,6 +1930,24 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178257 },	-- Archivist Roh-Suir
 				coord = { 62.7, 22.5, KORTHIA },
 				minReputation = { FACTION_THE_ARCHIVISTS_CODEX, 3 },	-- Tier 3
+				groups = {
+					objective(2, {	-- 0/1 statue
+						provider = { "o", 369595 },	-- Everliving Statuette
+						coord = { 63.2, 21.4, KORTHIA },
+					}),
+					objective(3, {	-- 0/1 soil
+						provider = { "o", 369594 },	-- Sack of Strange Soil
+						coord = { 63.1, 22.7, KORTHIA },
+					}),
+					objective(4, {	-- 0/1 totem
+						provider = { "o", 369596 },	-- Obelisk of Dark Tidings
+						coord = { 62.8, 23.1, KORTHIA },
+					}),
+					objective(5, {	-- 0/1 drum
+						provider = { "o", 369593 },	-- Drum of the Death Loa
+						coord = { 62.5, 22.1, KORTHIA },
+					}),
+				},
 			}),
 			q(63915, {	-- Drum of the Death Loa
 				provider = { "o", 369287 },	-- Drum of the Death Loa
@@ -1181,14 +1984,34 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178257 },	-- Archivist Roh-Suir
 				coord = { 62.7, 22.5, KORTHIA },
 				minReputation = { FACTION_THE_ARCHIVISTS_CODEX, 4 },	-- Tier 4
+				groups = {
+					objective(2, {	-- 0/1 book
+						provider = { "o", 369597 },	-- Book of Binding: The Tormented Sorcerer
+						coord = { 62.6, 22.1, KORTHIA },
+					}),
+					objective(3, {	-- 0/1 cipher
+						provider = { "o", 369592 },	-- Cipher of Understanding
+						coord = { 63.0, 21.9, KORTHIA },
+					}),
+					objective(4, {	-- 0/1 enigmatic device
+						provider = { "o", 369598 },	-- Enigmatic Decrypting Device
+						coord = { 63.1, 22.6, KORTHIA },
+					}),
+					objective(5, {	-- 0/1 explosive
+						provider = { "o", 369591 },	-- Unstable Explosive Orb
+						coord = { 63.2, 22.4, KORTHIA },
+					}),
+				},
 			}),
 			q(63919, {	-- Book of Binding: The Tormented Sorcerer
 				sourceQuests = { 64526 },	-- Mysterious Rifts
 				provider = { "n", 179956 },	-- Blue Book
 				coord = { 60.8, 34.8, KORTHIA },
+				qi = 187210,	-- Book of Binding: The Tormented Sorcerer (PQI!)
 				groups = {
-					i(187117),	-- Azure Pages (QI!)
-					i(187210),	-- Book of Binding: The Tormented Sorcerer (QI!)
+					objective(1, {	-- 0/10 Azure Pages
+						provider = { "i", 187117 },	-- Azure Pages
+					}),
 				},
 			}),
 			q(63914, {	-- Cipher of Understanding
@@ -1220,6 +2043,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178257 },	-- Archivist Roh-Suir
 				coord = { 62.7, 22.5, KORTHIA },
 				minReputation = { FACTION_THE_ARCHIVISTS_CODEX, 5 },	-- Tier 5
+				groups = {
+					objective(2, {	-- 0/1 carving
+						provider = { "o", 369601 },	-- Lang Family Wood-Carving
+						coord = { 63.1, 22.8, KORTHIA },
+					}),
+					objective(3, {	-- 0/1 sword
+						provider = { "o", 369600 },	-- Shadow Slicing Shortsword
+						coord = { 63.3, 21.2, KORTHIA },
+					}),
+					objective(4, {	-- 0/1 shield
+						provider = { "o", 369537 },	-- Bulwark of Divine Intent
+						coord = { 63.4, 21.2, KORTHIA },
+					}),
+				},
 			}),
 			q(63908, {	-- Bulwark of Divine Intent
 				description = "Requires having purchased |cFF0070ddResearch Report: Ancient Shrines|r, allowing you to interact with the phasing swords.",
@@ -1284,6 +2121,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coords = {
 					{ 62.7, 22.5, KORTHIA },
 					{ 61.6, 21.8, KORTHIA },
+				},
+				groups = {
+					objective(1, {	-- 0/1 Korthian equipment upgraded at Assistant Scholar Kah-Vez
+						provider = { "n", 179929 },	-- Assistant Scholar Kah-Vez <Item Upgrades>
+						coord = { 62.6, 22.0, KORTHIA },
+					}),
 				},
 			}),
 			q(64530, {	-- Gravewing Crystal
@@ -1352,6 +2195,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 62.7, 24.8, KORTHIA },
 				isWeekly = true,
 				groups = {
+					objective(1, {	-- 0/100% Jailer's efforts subdued
+						providers = {
+							{ "n", 177330 },	-- Promathiz <Tormentor of Torghast>
+							{ "n", 177444 },	-- Ylva <Mate of Guarm>
+							{ "n", 177980 },	-- Gruukuuek the Elder <Tormentor of Torghast>
+							{ "n", 178882 },	-- Kazj The Sentinel <Tormentor of Torghast>
+							{ "n", 178898 },	-- Golmak The Monstrosity <Tormentor of Torghast>
+							{ "n", 179460 },	-- Fallen Charger
+							{ "n", 179735 },	-- Torglluun <Lord of Shades>
+							{ "n", 179779 },	-- Deomen the Vortex
+							{ "n", 179811 },	-- Deomen the Vortex
+							{ "n", 179913 },	-- Deadsoul Hatcher
+							{ "n", 180013 },	-- Escaped Wilderling
+							{ "n", 180162 },	-- Ve'rayn <Assets and Liabilities>
+						},
+					}),
 					i(186196, {	-- Death's Advance War Chest
 						sym = {
 							{ "select", "itemID", 187187 },	-- select "Korthian Armaments"
@@ -1415,13 +2274,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178795 },	-- Nadjia the Mistblade
 				coord = { 61.8, 25.2, KORTHIA },
+				groups = {
+					objective(3, {	-- 0/100% Defeat Nadjia in a duel
+						provider = { "n", 179928 },	-- Perfect Strike
+					}),
+				},
 			}),
 			q(63779, {	-- A Semblance of Normalcy
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179134 },	-- Pelagos
 				coord = { 61.7, 24.0, KORTHIA },
 				groups = {
-					i(185750),	-- Shrine Offering (QI!)
+					objective(1, {	-- 0/6 Shrine Offering
+						provider = { "i", 185750 },	-- Shrine Offering
+					}),
 				},
 			}),
 			q(63783, {	-- Anima Reclamation
@@ -1429,7 +2295,23 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178793 },	-- Kael'thas Sunstrider
 				coord = { 61.8, 25.6, KORTHIA },
 				groups = {
-					i(185754),	-- Devoured Anima (QI!)
+					objective(1, {	-- 0/8 Devoured Anima
+						providers = {
+							{ "i", 185754 },	-- Devoured Anima
+							{ "o", 368385 },	-- Unbroken Anima Container
+							{ "o", 368931 },	-- Anima Offering
+						},
+						coords = {
+							{ 56.4, 20.6, KORTHIA },
+							{ 56.5, 20.6, KORTHIA },
+						},
+						crs = {
+							177582,	-- Nimble Scavenger
+							177645,	-- Melded Gorger
+							177646,	-- Mindseize Controller
+							177683,	-- Hungering Mite
+						},
+					}),
 				},
 			}),
 			q(63934, {	-- Assail Mail
@@ -1437,7 +2319,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178802 },	-- Messenger Mnemis
 				coord = { 61.4, 22.4, KORTHIA },
 				groups = {
-					o(368601, {	-- Stolen Message
+					objective(1, {	-- 0/6 Stolen Message
+						providers = {
+							{ "i", 186164 },	-- Stolen Message
+							{ "o", 368601 },	-- Stolen Message
+						},
 						coords = {
 							{ 56.3, 37.7, KORTHIA },
 							{ 56.8, 35.0, KORTHIA },
@@ -1455,7 +2341,6 @@ maproot(SHADOWLANDS, KORTHIA, {
 							{ 61.3, 37.7, KORTHIA },
 							{ 61.5, 37.8, KORTHIA },
 						},
-						groups = { i(186164) },	-- Stolen Message (QI!)
 					}),
 				},
 			}),
@@ -1463,13 +2348,23 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "o", 368772 },	-- Sigilscored Scroll
 				coord = { 64.7, 25.6, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Ensydius the Defiler slain
+						provider = { "n", 177910 },	-- Ensydius the Defiler
+						coord = { 60.2, 51.2, KORTHIA },
+					}),
+				},
 			}),
 			q(63964, {	-- Broker's Bounty: Grimtalon
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "o", 368772 },	-- Sigilscored Scroll
 				coord = { 64.7, 25.6, KORTHIA },
 				groups = {
-					i(187239),	-- Mature Ossified Beak (QI!)
+					objective(1, {	-- 0/1 Mature Ossified Beak
+						provider = { "i", 187239 },	-- Mature Ossified Beak
+						coord = { 31.4, 59.0, KORTHIA },
+						cr = 178906,	-- Grimtalon
+					}),
 				},
 			}),
 			q(63794, {	-- Broker's Bounty: Hungering Behemoth
@@ -1477,64 +2372,160 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "o", 368772 },	-- Sigilscored Scroll
 				coord = { 64.7, 25.6, KORTHIA },
 				groups = {
-					i(186245),	-- Substantial Amount of Devourer Blood (QI!)
+					objective(1, {	-- 0/1 Substantial Amount of Devourer Blood
+						provider = { "i", 186245 },	-- Substantial Amount of Devourer Blood
+						coord = { 37.4, 48.4, KORTHIA },
+						cr = 177913,	-- Hungering Behemoth
+					}),
 				},
 			}),
 			q(63790, {	-- Broker's Bounty: Lord Azzorak
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "o", 368772 },	-- Sigilscored Scroll
 				coord = { 64.7, 25.6, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Lord Azzorak slain
+						provider = { "n", 177917 },	-- Lord Azzorak
+						coord = { 43.8, 67.2, KORTHIA },
+					}),
+				},
 			}),
 			q(63792, {	-- Broker's Bounty: Nocturnus the Unraveler
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "o", 368772 },	-- Sigilscored Scroll
 				coord = { 64.7, 25.6, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Nocturnus the Unraveler slain
+						provider = { "n", 176669 },	-- Nocturnus the Unraveler
+					}),
+				},
 			}),
 			q(63963, {	-- Broker's Bounty: Ripmaul
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "o", 368772 },	-- Sigilscored Scroll
 				coord = { 64.7, 25.6, KORTHIA },
 				groups = {
-					i(187238),	-- Heavy Spiked Hide (QI!)
+					objective(1, {	-- 0/1 Heavy Spiked Hide
+						provider = { "i", 187238 },	-- Heavy Spiked Hide
+						coord = { 46.2, 31.4, KORTHIA },
+						cr = 178907,	-- Ripmaul
+					}),
 				},
 			}),
 			q(63791, {	-- Broker's Bounty: Valdinar the Curseborn
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "o", 368772 },	-- Sigilscored Scroll
 				coord = { 64.7, 25.6, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Valdinar the Curseborn slain
+						provider = { "n", 177911 },	-- Valdinar the Curseborn
+						coord = { 54.6, 53.4, KORTHIA },
+					}),
+				},
 			}),
 			q(64129, {	-- Charge of the Wild Hunt
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178840 },	-- Niya
 				coord = { 61.1, 21.2, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Aldermeigh mounted
+						provider = { "n", 179404 },	-- Aldermeigh
+						coord = { 61.0, 21.2, KORTHIA },
+					}),
+					objective(2, {	-- 0/60 Mawsworn slain
+						providers = {
+							{ "n", 179417 },	-- Mawsworn Guard
+							{ "n", 179438 },	-- Mawsworn Behemoth
+							{ "n", 179445 },	-- Mawsworn Assailer
+						},
+						coords = {
+							{ 43.2, 42.0, KORTHIA },
+							{ 47.4, 44.8, KORTHIA },
+							{ 54.8, 39.4, KORTHIA },
+						},
+					}),
+				},
 			}),
 			q(63787, {	-- Continued Efforts: Mauler's Outlook
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179149 },	-- Baroness Vashj
 				coord = { 60.9, 28.0, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/100% Mauler's Outlook cleared
+						providers = {
+							{ "n", 178527 },	-- Shardhide Alpha
+							{ "n", 178547 },	-- Shardhide Growler
+							{ "n", 178526 },	-- Shardhide Cub
+							{ "n", 178525 },	-- Shardhide Den Mother
+							{ "n", 178528 },	-- Fierce Gromit
+						},
+					}),
+				},
 			}),
 			q(63788, {	-- Continued Efforts: Sanctuary of Guidance
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178800 },	-- Voitha
 				coord = { 61.7, 23.7, KORTHIA },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/100% Sanctuary of Guidance cleansed
+						providers = {
+							{ "n", 177646 },	-- Mindseize Controller
+							{ "n", 177645 },	-- Melded Gorger
+							{ "n", 177683 },	-- Hungering Mite
+							{ "n", 177582 },	-- Nimble Scavenger
+							{ "o", 368931 },	-- Anima Offering
+						},
+					}),
+				},
 			}),
 			q(63789, {	-- Continued Efforts: Scholar's Den
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178807 },	-- Alexandros Mograine
 				coord = { 60.4, 28.5, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/100% Scholar's Den cleared
+						providers = {
+							{ "n", 179108 },	-- Kroke the Tormented
+							{ "n", 179029 },	-- Tormented Demolisher
+							{ "n", 177293 },	-- Mawsworn Torturer
+							{ "n", 177291 },	-- Mawsworn Corruptor
+							{ "n", 178188 },	-- Mawsworn Corruptor
+							{ "n", 177292 },	-- Mawsworn Mutilator
+							{ "n", 177303 },	-- Mawsworn Demolisher
+							{ "n", 178190 },	-- Mawsworn Mutilator
+						},
+					}),
+				},
 			}),
 			q(63785, {	-- Continued Efforts: Seeker's Quorum
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178841 },	-- Hunt-Captain Korayn
 				coord = { 60.9, 21.7, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/100% Seeker's Quorum forces repelled
+						providers = {
+							{ "n", 177187 },	-- Empowered Ravager
+							{ "n", 178660 },	-- Shadecoat Ridgeback
+							{ "n", 177204 },	-- Mawsworn Interrogator
+							{ "n", 177201 },	-- Mawsworn Warden
+							{ "n", 177189 },	-- Mawsworn Harbinger
+							{ "n", 179343 },	-- Mawsworn Weapons
+							{ "n", 177805 },	-- Kavelox the Corruptor
+							{ "n", 177804 },	-- Tezzerak
+							{ "n", 177803 },	-- Painbringer Volklana
+						},
+					}),
+				},
 			}),
 			q(63775, {	-- Cryptograms and Keys
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179082 },	-- Tal-Rahl
 				coord = { 64.1, 23.0, KORTHIA },
 				groups = {
-					i(185746),	-- Stolen Cryptograph (QI!)
+					objective(1, {	-- 0/6 Stolen Cryptograph
+						provider = { "i", 185746 },	-- Stolen Cryptograph
+					}),
 				},
 			}),
 			q(63936, {	-- Devoured Anima
@@ -1542,7 +2533,19 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178797 },	-- Sika
 				coord = { 61.7, 23.9, KORTHIA },
 				groups = {
-					i(186166),	-- Devoured Anima (QI!)
+					objective(1, {	-- 0/12 Devoured Anima
+						providers = {
+							{ "i", 186166 },	-- Devoured Anima
+							{ "o", 368930 },	-- Abandoned Razorwing Egg
+						},
+						coord = { 35.8, 58.4, KORTHIA },
+						crs = {
+							177198,	-- Ravenous Scavenger
+							177245,	-- Ravenous Gorger
+							177295,	-- Colossal Worldeater
+							178880,	-- Hungering Mite
+						},
+					}),
 				},
 			}),
 			q(64080, {	-- Down to Earth
@@ -1557,12 +2560,38 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179194 },	-- Kleia
 				coord = { 61.6, 23.9, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Speak to Kleia to Begin Flight
+						provider = { "n", 179194 },	-- Kleia
+						coord = { 61.6, 24.0, KORTHIA },
+					}),
+					objective(2, {	-- 0/6 Soulfused Abomination shielded
+						provider = { "n", 179849 },	-- Soulfused Abomination
+						coord = { 50.2, 69.4, KORTHIA },
+					}),
+					objective(3, {	-- 0/3 Corrupted Colossus shocked
+						provider = { "n", 179861 },	-- Corrupted Colossus
+					}),
+					objective(4, {	-- 0/40 Allies healed
+						providers = {
+							{ "n", 179814 },	-- Prime Bladeguard
+							{ "n", 179816 },	-- Stoneborn Guardian
+							{ "n", 179815 },	-- Kyrian Guardian
+							{ "n", 179817 },	-- Fae Trickster <The Wild Hunt>
+							{ "n", 179849 },	-- Soulfused Abomination
+						},
+					}),
+				},
 			}),
 			q(63784, {	-- Gold's No Object
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179221 },	-- Rendle
 				coord = { 61.6, 26.0, KORTHIA },
 				groups = {
+					objective(1, {	-- 0/7 Drab Gromit captured
+						provider = { "n", 179344 },	-- Drab Gromit
+						coord = { 51.4, 42.4, KORTHIA },
+					}),
 					i(186690),	-- Gold Filled Barrel
 					i(186680),	-- Gold Filled Boot
 					i(186705),	-- Gold Filled Chalice
@@ -1579,15 +2608,43 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178805 },	-- Emeni
 				coord = { 60.1, 27.5, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/2 Maldraxxi barricade built
+						provider = { "o", 368211 },	-- Maldraxxi Barricade
+						coord = { 62.6, 46.9, KORTHIA },
+					}),
+					objective(3, {	-- 0/1 Skullspike Devastator slain
+						provider = { "n", 179824 },	-- Skullspike Devastator
+						coord = { 62.8, 46.8, KORTHIA },
+					}),
+				},
 			}),
 			q(64065, {	-- Local Reagents
 				sourceQuests = { 63727 },	-- The Primus Returns
 				provider = { "n", 178806 },	-- Plague Deviser Marileth
 				coord = { 60.5, 27.7, KORTHIA },
 				groups = {
-					i(186456),	-- Gromit Foot (QI!)
-					i(186457),	-- Razorwing Spine (QI!)
-					i(186455),	-- Shardhide Talon (QI!)
+					objective(1, {	-- 0/8 Shardhide Talon
+						provider = { "i", 186455 },	-- Shardhide Talon
+						coord = { 59.8, 43.8, KORTHIA },
+						cr = 177299,	-- Shardhide Growler
+					}),
+					objective(2, {	-- 0/6 Gromit Foot
+						providers = {
+							{ "i", 186456 },	-- Gromit Foot
+							{ "o", 369289 },	-- Spectral Key
+						},
+						coord = { 62.8, 51.5, KORTHIA },
+						crs = {
+							177185,	-- Crested Gromit
+							180598,	-- Swagsnout Gromit
+						},
+					}),
+					objective(3, {	-- 0/1 Razorwing Spine
+						provider = { "i", 186457 },	-- Razorwing Spine
+						coord = { 61.0, 51.6, KORTHIA },
+						cr = 177319,	-- Predatory Razorwing
+					}),
 					i(187000),	-- Pattern: Elusive Pet Treat (RECIPE!)
 				},
 			}),
@@ -1596,7 +2653,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178795 },	-- Nadjia the Mistblade
 				coord = { 61.8, 25.1, KORTHIA },
 				groups = {
-					i(185752),	-- Mawsworn Battle Plans (QI!)
+					objective(1, {	-- 0/1 Mawsworn Battle Plans
+						provider = { "i", 185752 },	-- Mawsworn Battle Plans
+						coord = { 41.4, 35.4, KORTHIA },
+						cr = 178294,	-- Lieutenant Voxiferus
+					}),
 				},
 			}),
 			q(63782, {	-- Mawsworn Rituals
@@ -1604,7 +2665,28 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178799 },	-- Arios Riftbearer
 				coord = { 61.5, 23.5, KORTHIA },
 				groups = {
-					i(185753),	-- Mawsworn Grimoire (QI!)
+					objective(1, {	-- 0/8 Mawsworn Grimoire
+						providers = {
+							{ "i", 185753 },	-- Mawsworn Grimoire
+							{ "o", 367989 },	-- Mawsworn Cage
+							{ "o", 369289 },	-- Spectral Key
+						},
+						coords = {
+							{ 56.9, 35.1, KORTHIA },
+							{ 62.8, 51.5, KORTHIA },
+						},
+						crs = {
+							177204,	-- Mawsworn Interrogator
+							177291,	-- Mawsworn Corruptor
+							177394,	-- Mawsworn Shadetwister
+							177803,	-- Painbringer Volklana
+							177830,	-- Mawsworn Gatekeeper
+							178188,	-- Mawsworn Corruptor
+							179456,	-- Mawsworn Siphoner
+							179802,	-- Yarxhov the Pillager
+							179826,	-- Mawsworn Siphoner
+						},
+					}),
 				},
 			}),
 			q(63937, {	-- Nasty, Big, Pointy Teeth
@@ -1612,7 +2694,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178805 },	-- Emeni
 				coord = { 59.9, 27.0, KORTHIA },
 				groups = {
-					i(186095),	-- Gromit Teeth (QI!)
+					objective(1, {	-- 0/6 Gromit Teeth
+						provider = { "i", 186095 },	-- Gromit Teeth
+						coord = { 49.0, 35.4, KORTHIA },
+						cr = 178528,	-- Fierce Gromit
+					}),
 				},
 			}),
 			q(63776, {	-- Observational Records
@@ -1620,7 +2706,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178844 },	-- Ta'nasi
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					i(185758),	-- Observational Record (QI!)
+					objective(1, {	-- 0/5 Observational Record
+						provider = { "i", 185758 },	-- Observational Record
+					}),
 				},
 			}),
 			q(63957, {	-- Observational Records
@@ -1628,7 +2716,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178844 },	-- Ta'nasi
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					i(186168),	-- Observational Record (QI!)
+					objective(1, {	-- 0/5 Observational Record
+						provider = { "i", 186168 },	-- Observational Record
+					}),
 				},
 			}),
 			q(63958, {	-- Observational Records
@@ -1636,8 +2726,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178844 },	-- Ta'nasi
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368625, {	-- Observation Device
-						i(186169),	-- Observational Record (QI!)
+					objective(1, {	-- 0/5 Observational Record
+						providers = {
+							{ "i", 186169 },	-- Observational Record
+							{ "o", 368625 },	-- Observation Device
+						},
 					}),
 				},
 			}),
@@ -1646,8 +2739,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178844 },	-- Ta'nasi
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368626, {	-- Observation Device
-						i(186170),	-- Observational Record (QI!)
+					objective(1, {	-- 0/5 Observational Record
+						providers = {
+							{ "i", 186170 },	-- Observational Record
+							{ "o", 368626 },	-- Observation Device
+						},
 					}),
 				},
 			}),
@@ -1656,8 +2752,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178844 },	-- Ta'nasi
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368628, {	-- Observation Device
-						i(186172),	-- Observational Record (QI!)
+					objective(1, {	-- 0/5 Observational Record
+						providers = {
+							{ "i", 186172 },	-- Observational Record
+							{ "o", 368628 },	-- Observation Device
+						},
 					}),
 				},
 			}),
@@ -1666,8 +2765,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178844 },	-- Ta'nasi
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368627, {	-- Observation Device
-						i(186171),	-- Observational Record (QI!)
+					objective(1, {	-- 0/5 Observational Record
+						providers = {
+							{ "i", 186171 },	-- Observational Record
+							{ "o", 368627 },	-- Observation Device
+						},
 					}),
 				},
 			}),
@@ -1675,13 +2777,29 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178808 },	-- Baroness Draka
 				coord = { 60.7, 27.9, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Moros slain
+						provider = { "n", 179423 },	-- Moros
+						coord = { 44.0, 42.0, KORTHIA },
+					}),
+					objective(2, {	-- 0/1 Oizys slain
+						provider = { "n", 179422 },	-- Oizys
+						coord = { 59.8, 53.2, KORTHIA },
+					}),
+					objective(3, {	-- 0/1 Apate slain
+						provider = { "n", 179424 },	-- Apate
+						coord = { 41.0, 41.0, KORTHIA },
+					}),
+				},
 			}),
 			q(64040, {	-- Once More, with Healing
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179194 },	-- Kleia
 				coord = { 61.6, 24.1, KORTHIA },
 				groups = {
-					i(186445),	-- Mikanikos' Restorative Contraption (QI!)
+					objective(1, {	-- 0/10 Covenant wounded restored
+						provider = { "i", 186445 },	-- Mikanikos' Restorative Contraption
+					}),
 				},
 			}),
 			q(64017, {	-- Oozing with Character (Bloop)
@@ -1716,8 +2834,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178842 },	-- Zayhad, The Builder
 				coord = { 60.9, 21.3, KORTHIA },
 				groups = {
-					o(368602, {	-- Seeping Cone
-						i(186165),	-- Residual Anima (QI!)
+					objective(1, {	-- 0/8 Residual Anima
+						providers = {
+							{ "i", 186165 },	-- Residual Anima
+							{ "o", 368602 },	-- Seeping Cone
+						},
 					}),
 				},
 			}),
@@ -1725,8 +2846,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179134 },	-- Pelagos
 				coord = { 61.7, 24.0, KORTHIA },
+				qi = 186672,	-- Ephemeral Wings (PQI!)
 				groups = {
-					i(186672),	-- Ephemeral Wings (QI!)
+					objective(1, {	-- 0/10 Korthian Memories recovered
+						provider = { "n", 179503 },	-- Korthian Memory
+						coord = { 41.8, 38.0, KORTHIA },
+					}),
 				},
 			}),
 			q(63950, {	-- Razorwing Talons
@@ -1734,7 +2859,13 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178837 },	-- Lord Herne
 				coord = { 61.3, 21.3, KORTHIA },
 				groups = {
-					i(186105),	-- Razorwing Talons (QI!)
+					objective(1, {	-- 0/10 Razorwing Talons
+						providers = {
+							{ "i", 186105 },	-- Razorwing Talons
+							{ "o", 368930 },	-- Abandoned Razorwing Egg
+						},
+						coord = { 35.8, 58.4, KORTHIA },
+					}),
 				},
 			}),
 			q(65266, {	-- Lost Research
@@ -1746,7 +2877,33 @@ maproot(SHADOWLANDS, KORTHIA, {
 				timeline = { ADDED_9_1_5 },
 				isWeekly = true,
 				groups = {
-					i(188740),	-- Korthian Repository (QI!)
+					objective(3, {	-- 0/25 Korthian Repository
+						providers = {
+							{ "i", 188740 },	-- Korthian Repository
+							{ "o", 369437 },	-- Riftbound Cache
+							{ "o", 369438 },	-- Riftbound Cache
+							{ "o", 369439 },	-- Riftbound Cache
+							{ "o", 369440 },	-- Riftbound Cache
+						},
+						coords = {
+							{ 38.0, 35.6, KORTHIA },
+							{ 24.8, 56.0, KORTHIA },
+							{ 55.5, 65.2, KORTHIA },
+							{ 50.8, 32.9, KORTHIA },
+						},
+						crs = {
+							178757,	-- Hungering Manifestation
+							178789,	-- Soulstarved Shadower
+							178820,	-- Famished Darkness
+							179608,	-- Screaming Shade
+							179852,	-- Soulless Vengeance
+							179911,	-- Silent Soulstalker
+							179913,	-- Deadsoul Hatcher
+							179914,	-- Observer Yorik
+							180104,	-- Tangling Bloom
+							180111,	-- Riftborn Scavenger
+						},
+					}),
 				},
 			}),
 			q(63954, {	-- Sealed Secrets
@@ -1754,8 +2911,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178845 },	-- Ve'lonu
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368623, {	-- Drop Box
-						i(186167),	-- Sealed Container (QI!)
+					objective(1, {	-- 0/5 Sealed Container
+						providers = {
+							{ "i", 186167 },	-- Sealed Container
+							{ "o", 368623 },	-- Drop Box
+						},
 					}),
 				},
 			}),
@@ -1764,7 +2924,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178845 },	-- Ve'lonu
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368629, {	-- Drop Box
+					objective(1, {	-- 0/5 Sealed Container
+						providers = {
+							{ "i", 186173 },	-- Sealed Container
+							{ "o", 368629 },	-- Drop Box
+						},
 						coords = {
 							{ 28.0, 51.4, KORTHIA },
 							{ 29.4, 49.2, KORTHIA },
@@ -1773,7 +2937,6 @@ maproot(SHADOWLANDS, KORTHIA, {
 							{ 31.6, 57.6, KORTHIA },
 							{ 33.2, 55.3, KORTHIA },
 						},
-						groups = { i(186173) },	-- Sealed Container (QI!)
 					}),
 				},
 			}),
@@ -1782,8 +2945,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178845 },	-- Ve'lonu
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368631, {	-- Drop Box
-						i(186175),	-- Sealed Container (QI!)
+					objective(1, {	-- 0/5 Sealed Container
+						providers = {
+							{ "i", 186175 },	-- Sealed Container
+							{ "o", 368631 },	-- Drop Box
+						},
 					}),
 				},
 			}),
@@ -1792,7 +2958,9 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178845 },	-- Ve'lonu
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					i(185763),	-- Sealed Container (QI!)
+					objective(1, {	-- 0/5 Sealed Container
+						provider = { "i", 185763 },	-- Sealed Container
+					}),
 				},
 			}),
 			q(63955, {	-- Sealed Secrets
@@ -1800,8 +2968,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178845 },	-- Ve'lonu
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
-					o(368630, {	-- Drop Box
-						i(186174),	-- Sealed Container (QI!)
+					objective(1, {	-- 0/5 Sealed Container
+						providers = {
+							{ "i", 186174 },	-- Sealed Container
+							{ "o", 368630 },	-- Drop Box
+						},
 					}),
 				},
 			}),
@@ -1810,7 +2981,19 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 178838 },	-- Lady Moonberry
 				coord = { 61.2, 21.2, KORTHIA },
 				groups = {
-					i(185751),	-- Mawsworn Emblem (QI!)
+					objective(1, {	-- 0/12 Mawsworn Emblem
+						providers = {
+							{ "i", 185751 },	-- Mawsworn Emblem
+							{ "o", 367989 },	-- Mawsworn Cage
+							{ "o", 368989 },	-- Anima Vessel
+							{ "o", 369289 },	-- Spectral Key
+						},
+						coords = {
+							{ 56.9, 35.1, KORTHIA },
+							{ 45.7, 54.9, KORTHIA },
+							{ 62.8, 51.5, KORTHIA },
+						},
+					}),
 				},
 			}),
 			q(63965, {	-- Slitherwing Egg Rescue
@@ -1823,9 +3006,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 179218 },	-- Theotar
 				coord = { 61.6, 25.7, KORTHIA },
 				groups = {
-					o(369688, {	-- Experimental Korthian Tea
+					objective(4, {	-- 0/1 Experimental Tea
+						providers = {
+							{ "i", 187353 },	-- Experimental Tea
+							{ "o", 369688 },	-- Experimental Korthian Tea
+						},
 						coord = { 36.5, 37.5, KORTHIA },
-						groups = { i(187353) },	-- Experimental Tea (QI!)
 					}),
 				},
 			}),
@@ -1834,56 +3020,126 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 179214 },	-- Bonesmith Heirmir
 				coord = { 63.3, 25.2, KORTHIA },
 				groups = {
-					i(186458),	-- Scrap Metal (QI!)
+					objective(1, {	-- 0/12 Scrap Metal
+						providers = {
+							{ "i", 186458 },	-- Scrap Metal
+							{ "o", 368989 },	-- Anima Vessel
+							{ "o", 369289 },	-- Spectral Key
+						},
+						coords = {
+							{ 45.7, 54.9, KORTHIA },
+							{ 62.8, 51.5, KORTHIA },
+						},
+					}),
 				},
 			}),
 			q(64432, {	-- Strength to Weakness
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179214 },	-- Bonesmith Heirmir
 				coord = { 63.3, 25.2, KORTHIA },
+				groups = {
+					objective(7, {	-- 0/1 Borrhas mounted
+						provider = { "n", 180304 },	-- Borrhas the Cold
+					}),
+					objective(8, {	-- 0/50 Mawsworn slain
+						providers = {
+							{ "n", 180313 },	-- Mawsworn Guard
+							{ "n", 180318 },	-- Empowered Ravager
+							{ "n", 180303 },	-- Uncontrolled Behemoth
+							{ "n", 180316 },	-- Mawsworn Interrogator
+							{ "n", 180319 },	-- Mawsworn Painspike
+						},
+					}),
+				},
 			}),
 			q(63786, {	-- Sweep the Windswept Aerie
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178794 },	-- General Draven
 				coord = { 61.5, 25.2, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/100% Windswept Aerie cleared
+						providers = {
+							{ "n", 178893 },	-- Frenzied Razorwing
+							{ "n", 177197 },	-- Frenzied Razorwing
+							{ "n", 180625 },	-- Frenzied Razorwing
+							{ "n", 177196 },	-- Razorwing Nestguard
+							{ "n", 178894 },	-- Razorwing Matriarch
+							{ "o", 368936 },	-- Territorial Leafpile
+							{ "n", 177374 },	-- Razorwing Hatchling
+							{ "n", 177335 },	-- Flashy Gromit
+							{ "n", 177336 },	-- Zelnithop
+							{ "n", 177334 },	-- Nyemi <Den Mother>
+							{ "n", 177296 },	-- Shardhide Brute
+							{ "n", 177302 },	-- Shardhide Growler
+						},
+					}),
+				},
 			}),
 			q(64089, {	-- Teas and Tinctures
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179218 },	-- Theotar
 				coord = { 61.6, 25.7, KORTHIA },
 				groups = {
-					i(186486),	-- Korthian Herbs (QI!)
+					objective(1, {	-- 0/12 Korthian Herbs
+						provider = { "i", 186486 },	-- Korthian Herbs
+					}),
 				},
 			}),
 			q(64101, {	-- The Proper Procedures
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178790 },	-- The Accuser
 				coord = { 61.8, 25.3, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/5 Anima Vessel collected
+						provider = { "o", 368989 },	-- Anima Vessel
+						coord = { 45.7, 54.9, KORTHIA },
+					}),
+				},
 			}),
 			q(64018, {	-- The Weight of Stone
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178794 },	-- General Draven
 				coord = { 61.5, 25.2, KORTHIA },
+				groups = {
+					objective(3, {	-- 0/10 Anima deployed
+						provider = { "n", 180143 },	-- Anima Canister
+						coord = { 45.6, 75.8, KORTHIA },
+					}),
+				},
 			}),
 			q(64104, {	-- Think of the Critters
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178839 },	-- Dreamweaver
 				coord = { 61.4, 21.4, KORTHIA },
 				groups = {
-					i(186561),	-- Korthian Treat (QI!)
+					objective(1, {	-- 0/6 Critters cared for
+						provider = { "i", 186561 },	-- Korthian Treat
+					}),
 				},
 			}),
 			q(64194, {	-- War Prototype
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 179216 },	-- Mikanikos
 				coord = { 61.4, 23.9, KORTHIA },
+				groups = {
+					objective(1, {	-- 0/1 Atleos activated in Windswept Aerie
+						provider = { "n", 179579 },	-- Atleos <Vanguard Prototype>
+						coord = { 28.8, 52.4, KORTHIA },
+					}),
+					objective(2, {	-- 0/1 Kraxis defeated
+						provider = { "n", 179552 },	-- Kraxis
+						coord = { 26.0, 55.4, KORTHIA },
+					}),
+				},
 			}),
 			q(63778, {	-- We Move Forward
 				sourceQuests = { 64556 },	-- In Need of Assistance
 				provider = { "n", 178840 },	-- Niya
 				coord = { 61.1, 21.2, KORTHIA },
 				groups = {
-					i(185749),	-- Plundered Anima (QI!)
+					objective(1, {	-- 0/8 Plundered Anima
+						provider = { "i", 185749 },	-- Plundered Anima
+					}),
 				},
 			}),
 			q(64043, {	-- We Need a Healer - You!
@@ -1891,6 +3147,17 @@ maproot(SHADOWLANDS, KORTHIA, {
 				provider = { "n", 179216 },	-- Mikanikos
 				coord = { 61.4, 23.2, KORTHIA },
 				groups = {
+					objective(1, {	-- 0/10 Covenant wounded restored
+						providers = {
+							{ "n", 179235 },	-- Kyrian Guardian
+							{ "n", 179237 },	-- Stoneborn Enforcer
+							{ "n", 180554 },	-- Fae Enchanter <The Wild Hunt>
+							{ "n", 180557 },	-- Stoneborn Enforcer
+							{ "n", 179236 },	-- Fae Enchanter <The Wild Hunt>
+							{ "n", 179238 },	-- Prime Bladeguard
+							{ "n", 180556 },	-- Prime Bladeguard
+						},
+					}),
 					i(186448),	-- Mikanikos' Restorative Contraption (QI!)
 				},
 			}),

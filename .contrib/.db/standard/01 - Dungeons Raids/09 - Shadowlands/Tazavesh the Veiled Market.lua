@@ -82,7 +82,13 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					sourceQuests = { 63976 },	-- The Al'ley Cat of Oribos
 					qg = 178908,	-- Al'dalil
 					coord = { 57.1, 31.1, 1672 },	-- Broker's Den
-					qi = 186182,	-- Cartel So Shipping Manifest (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Cartel So Shipping Manifest
+							provider = { "i", 186182 },	-- Cartel So Shipping Manifest
+							coord = { 37.8, 23.2, ORIBOS },
+							cr = 178997,	-- So'danah <Transfer Guard>
+						}),
+					},
 				}),
 				q(63980, {	-- Seeking Smugglers
 					sourceQuests = {
@@ -101,6 +107,11 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					sourceQuests = { 63982 },	-- Above My Station
 					provider = { "n", 158890 },	-- Bounty Hunter Ta'oku
 					coord = { 32.5, 32.4, BASTION },
+					groups = {
+						objective(2, {	-- 0/1 Prototype Aquilon subdued
+							provider = { "n", 178942 },	-- Prototype Aquilon
+						}),
+					},
 				}),
 				q(63984, {	-- Coins for the Ferryman
 					sourceQuests = { 63983 },	-- Dead Drop
@@ -120,6 +131,11 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					provider = { "n", 178908 },	-- Al'dalil
 					coord = { 86.7, 48.3, TAZAVESH_THE_VEILED_MARKET_WORLD },
 					_drop = { "g" },	-- Anima Trash
+					groups = {
+						objective(1, {	-- 0/1 So'leah slain
+							provider = { "n", 177269 },	-- So'leah <Cartel So>
+						}),
+					},
 				}),
 				q(64607, {	-- Tazavesh: A Hard Bargain
 					description = "Requires |cFFFFFFFFPassably-Forged Credentials|r to be equipped to be able to accept the quest.",
@@ -127,6 +143,9 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					provider = { "n", 180750 },	-- Au'manal <Master Forger>
 					cost = { { "i", 185954, 1 } },	-- Passably-Forged Credentials
 					groups = {
+						objective(1, {	-- 0/1 Speak with Fe'tajid
+							provider = { "n", 180322 },	-- Fe'tajid <Bounty Hunter>
+						}),
 						i(187552),	-- Perfectly-Forged Credentials
 					},
 				}),
