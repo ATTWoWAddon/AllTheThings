@@ -2579,7 +2579,6 @@ for key,value in pairs({
 	[3] = "Dinero Real",
 	[4] = "PvP Elite/Gladiador",
 	[5] = "No aprendible",
-	[7] = "Puesto comercial",
 })
 do phases[key].name = value; end
 for key,value in pairs({
@@ -2588,7 +2587,6 @@ for key,value in pairs({
 	[3] = "|cFFAAFFAAEsta cosa está bloqueada detrás de un muro de pago que requiere saldo de Battle.net o dinero real.|r",
 	[4] = "|cFFFFAAAAEsto ya no se puede comprar ni desbloquear como transfiguración a menos que tengas el título PvP requerido, la calificación PvP requerida o estés en el porcentaje superior de esa temporada.|r",
 	[5] = "|cFFFFAAAAEsto no se puede recolectar, aprender ni usar para transfiguración de forma permanente.|r",
-	[7] = "|cFFAAFFAAEste artículo está disponible en el puesto comercial.|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({

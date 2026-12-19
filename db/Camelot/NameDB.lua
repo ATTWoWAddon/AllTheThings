@@ -3267,7 +3267,6 @@ _.PhaseConstants = {
 	NEVER_IMPLEMENTED = 1,
 	REAL_MONEY = 3,
 	REMOVED_FROM_GAME = 2,
-	TRADING_POST = 7,
 	UNLEARNABLE = 5,
 }
 local phases = {
@@ -3296,11 +3295,6 @@ local phases = {
 		name = "Unlearnable",
 		description = "|cFFFFAAAAThis cannot be permanently collected, learned or used for transmog.|r",
 		state = 2,
-	},
-	[7] = {
-		name = "Trading Post",
-		description = "|cFFAAFFAAThis Thing is available in the Trading Post.|r",
-		state = 3,
 	},
 } L.PHASES = phases
 -- Automatic Types

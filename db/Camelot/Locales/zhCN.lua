@@ -2560,7 +2560,6 @@ for key,value in pairs({
 	[3] = "战网点数",
 	[4] = "PvP 精良/角斗士",
 	[5] = "不可学",
-	[7] = "商栈",
 })
 do phases[key].name = value; end
 for key,value in pairs({
@@ -2569,7 +2568,6 @@ for key,value in pairs({
 	[3] = "|cFFAAFFAA该物品需要付费解锁，需使用战网余额或真实货币购买。|r",
 	[4] = "|cFFFFAAAA除非您拥有所需的 PvP 头衔、所需的 PvP 等级或处于该赛季的前 %，否则无法再购买或解锁幻化。|r",
 	[5] = "|cFFFFAAAA这不能永久收集、学习或用于幻化。|r",
-	[7] = "|cFFAAFFAA该物品可在商栈购买。|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({

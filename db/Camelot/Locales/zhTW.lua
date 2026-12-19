@@ -2276,19 +2276,17 @@ localize(ObjectNames, {
 for key,value in pairs({
 	[1] = "從未實裝 [NYI]",
 	[2] = "已從遊戲中移除",
-	[3] = "Battle.net 點數",
-	[4] = "PvP 精良/鬥士",
+	[3] = "真實貨幣",
+	[4] = "PvP 精英／鬥士",
 	[5] = "不可學",
-	[7] = "貿易站",
 })
 do phases[key].name = value; end
 for key,value in pairs({
-	[1] = "|cFFFF0000此項玩家永遠無法獲得。|r",
+	[1] = "|cFFFF0000此內容從未對玩家開放。|r",
 	[2] = "|cFFFF0000此項已從遊戲中刪除。|r",
-	[3] = "|cFFAAFFAA這被鎖定在付費牆後面，例如遊戲內商店、另一個暴雪產品或招兵買馬召集令。|r",
-	[4] = "|cFFFFAAAA除非您擁有所需的 PvP 頭銜、所需的 PvP 等級或處於該賽季的前 %，否則無法再購買或解鎖塑形。|r",
+	[3] = "|cFFAAFFAA此內容需使用 Battle.net點數或真實貨幣付費才能解鎖。|r",
+	[4] = "|cFFFFAAAA除非你擁有所需的 PvP 頭銜、達到所需的 PvP 積分，或曾達到該賽季的排名門檻，否則無法再購買此內容或解鎖其塑形。|r",
 	[5] = "|cFFFFAAAA這不能永久收集、學習或用於塑形。|r",
-	[7] = "|cFFAAFFAA該物品可以在貿易站購買|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({

@@ -2474,6 +2474,5 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[3] = "배틀코인",
-	[7] = "교역소",
 })
 do phases[key].name = value; end

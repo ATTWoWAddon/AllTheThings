@@ -565,11 +565,9 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[2] = "Removido del juego",
-	[7] = "Puesto de venta",
 })
 do phases[key].name = value; end
 for key,value in pairs({
 	[2] = "|cFFFF0000Esto ha sido removido del juego.|r",
-	[7] = "|cFFAAFFAAEste artículo está disponible en el puesto de venta|r",
 })
 do phases[key].description = value; end

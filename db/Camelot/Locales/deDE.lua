@@ -2539,6 +2539,5 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[3] = "Battle.net-Guthaben",
-	[7] = "Handelsposten",
 })
 do phases[key].name = value; end
