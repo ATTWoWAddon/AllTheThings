@@ -198,7 +198,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					}),
 				}),
 				n(ZONE_DROPS, {
-					i(29460),	-- Ethereum Prison Key
+					i(29460, {	-- Ethereum Prison Key
+						description = "If your neighbourhood has the Consortium Consternation endeavour active, consider changing your active neighbourhood or waiting until the endeavour switches to use these. The endeavour severely reduces the drop chance of Ethereum Prisoner unique drops!",
+					}),
 					i(22543, {	-- Formula: Enchant Boots - Fortitude (RECIPE!)
 						cr = 18317,	-- Ethereal Priest
 					}),
