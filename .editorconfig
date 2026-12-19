@@ -281,6 +281,7 @@ insert_final_newline = true
 
 # Path-specific formats and compatibility exceptions.
 
+# Addon entry point, libraries and runtime code.
 [/{AllTheThings.lua,lib/**.lua,src/**.lua}]
 charset = utf-8
 end_of_line = lf
@@ -300,6 +301,7 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# Lua tests and localization files.
 [/{tests,locales}/*.lua]
 charset = utf-8
 end_of_line = lf
@@ -440,6 +442,7 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# Keep CRLF in raw ItemDB Lua imported from WoW SavedVariables.
 [/.contrib/.raw/ItemDB/*.lua]
 charset = utf-8
 end_of_line = crlf
@@ -457,6 +460,8 @@ indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
+
+# Keep generated and imported Lua paths explicit so their formats can be reviewed separately.
 
 # Forever Lua database files
 [/.contrib/.db/forever/**.lua]
@@ -549,6 +554,28 @@ insert_final_newline = true
 
 # Preserve native CRLF line endings for generated Standard Lua outputs.
 [/.contrib/.db/standard/{00 - DB/AssetDB/TBC.lua,00 - Item DB/.dynamic/05 - Mists of Pandaria.lua}]
+charset = utf-8
+end_of_line = crlf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Keep CRLF for the coordinates harvested in WoW Forever. ExplorationPositions.lua
+# contains estimates generated separately by Python.
+[/.contrib/.db/forever/.config/exploration/ExplorationAreaPositionDB.lua]
+charset = utf-8
+end_of_line = crlf
+indent_style = tab
+indent_size = 4
+tab_width = 4
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Keep CRLF for current and legacy WoW exploration exports. Matching the file
+# prefix leaves the Lua post-processors in these directories on LF.
+[/.contrib/.db/{standard,season of discovery}/00 - DB/ExplorationDB/ExplorationDB - *.lua]
 charset = utf-8
 end_of_line = crlf
 indent_style = tab

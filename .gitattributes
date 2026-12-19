@@ -79,7 +79,7 @@ app.config text eol=lf
 # Database sync batch scripts
 .contrib/db-sync/*.cmd text eol=crlf
 
-# Runtime Lua, tests and locales use LF.
+# Runtime Lua, Parser output, tests and locales.
 /AllTheThings.lua text eol=lf
 /db/**/*.lua text eol=lf
 /lib/**/*.lua  text eol=lf
@@ -119,12 +119,14 @@ MiniJSON.cs text eol=crlf
 # Harvester web page
 /.contrib/Harvesters/OpenItems.html text eol=lf
 
+# Check out raw ItemDB Lua with CRLF to match WoW SavedVariables.
 /.contrib/.raw/ItemDB/*.lua text eol=crlf
 /.contrib/.raw/ItemDB/README.txt text eol=lf
 
 # Allow trailing tabs for empty ObjectDB TSV fields.
 /.contrib/.raw/ObjectDB/*.tsv text eol=lf whitespace=-blank-at-eol
 
+# Forever Lua database files
 /.contrib/.db/forever/*.lua text eol=lf
 /.contrib/.db/forever/**/*.lua text eol=lf
 
@@ -159,8 +161,11 @@ MiniJSON.cs text eol=crlf
 "/.contrib/.db/standard/00 - Profession DB/Skill Level Requirements/11 - The War Within.lua" text eol=crlf
 "/.contrib/.db/standard/00 - DB/AssetDB/TBC.lua" text eol=crlf
 
-# Preserve the imported TWW exploration data format in CRLF.
-"/.contrib/.db/standard/00 - DB/ExplorationDB/ExplorationDB - TWW.lua" text eol=crlf
+# Check out current and legacy WoW exploration exports with CRLF.
+# Generated estimates and Lua post-processors keep their own rules.
+/.contrib/.db/forever/.config/exploration/ExplorationAreaPositionDB.lua text eol=crlf
+"/.contrib/.db/season of discovery/00 - DB/ExplorationDB/ExplorationDB - *.lua" text eol=crlf
+"/.contrib/.db/standard/00 - DB/ExplorationDB/ExplorationDB - *.lua" text eol=crlf
 
 # Shared Lua files
 "/.contrib/.db/shared/*.lua" text eol=lf
