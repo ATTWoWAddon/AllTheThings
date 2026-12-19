@@ -1414,11 +1414,17 @@ end
 local function HandleRightClickAlt(self, reference, window)
 	app.AddTomTomWaypoint(reference)
 end
+local function HandleRightClickControl(self, reference, window)
+	-- Ctrl Right Click on a data row adds it to (or removes it from) the Shortcuts at the top of the Main list
+	if self.index > 0 and app.ToggleShortcut then
+		return app.ToggleShortcut(reference)
+	end
+end
 
 ClickHandlers = {
 	RightButton = {
 		{handler = HandleRightClickDefault},
-		-- {ctrl = 1, handler = nil},
+		{ctrl = 1, handler = HandleRightClickControl},
 		-- {shift = 1, ctrl = 1, handler = nil},
 		{shift = 1, handler = HandleRightClickShift},
 		{alt = 1, handler = HandleRightClickAlt},

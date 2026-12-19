@@ -54,6 +54,207 @@ local function GetEarlyRow(self, o)
 	})
 end
 
+-- Shortcuts
+-- Groups the player added with Ctrl + Right Click, listed at the top of the list for quick access. They are kept for
+-- the whole account by where they are in the database (and by their key and ID, in case that moves), and the list
+-- shows copies of them, which are rebuilt from the database whenever it is loaded. The header doesn't count towards
+-- the totals of the list, since everything in it is already counted where it really is.
+local tinsert, tremove, rawget
+	= tinsert, tremove, rawget
+local SavedShortcuts
+local ShortcutsHeader
+local function ShortcutText(key, default)
+	return rawget(L, key) or default
+end
+-- The group in the database which the saved shortcut is
+local function FindShortcutSource(entry)
+	local path = entry.path
+	if path then
+		local hashes = { (">"):split(path) }
+		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes)
+		if ref then return ref end
+	end
+	local key, id = entry.key, entry.id
+	if key and id then
+		return app.SearchForObject(key, id, "key")
+	end
+end
+-- Where the group is in the Main list, e.g. "Zones > Kalimdor > Winterspring"
+local function GetShortcutPathText(o)
+	local root = app:GetDatabaseRoot()
+	local parts = {}
+	while o and o ~= root do
+		tinsert(parts, 1, o.text or "?")
+		o = rawget(o, "parent")
+	end
+	return table.concat(parts, " > ")
+end
+local function OnTooltipForShortcut(t, tooltipInfo)
+	local source = t.__shortcutSource
+	if source then
+		tooltipInfo[#tooltipInfo + 1] = {
+			left = ShortcutText("SHORTCUT_PATH", "Path"),
+			right = GetShortcutPathText(source),
+		}
+	end
+	if app.Settings:GetTooltipSetting("Show:TooltipHelp") then
+		tooltipInfo[#tooltipInfo + 1] = {
+			left = ShortcutText("SHORTCUTS_HELP", "Ctrl + Right Click a row to add it to your Shortcuts, or a Shortcut to remove it"),
+		}
+	end
+end
+-- A copy of the group as it is in the database, which updates along with the list
+local function CreateShortcut(source, entry)
+	local o = app.CloneClassInstance(source)
+	o.parent = ShortcutsHeader
+	o.__shortcut = entry
+	o.__shortcutSource = source
+	local onTooltip = source.OnTooltip
+	o.OnTooltip = function(t, tooltipInfo)
+		if onTooltip then onTooltip(t, tooltipInfo) end
+		OnTooltipForShortcut(t, tooltipInfo)
+	end
+	return o
+end
+local function BuildShortcuts()
+	if not ShortcutsHeader then return end
+	-- (the ones which are already listed stay as they are, e.g. as expanded as they were)
+	local old = {}
+	local g = ShortcutsHeader.g
+	for i=1,#g do
+		old[g[i].__shortcut] = g[i]
+	end
+	g = {}
+	if SavedShortcuts then
+		local source
+		for _,entry in ipairs(SavedShortcuts) do
+			if old[entry] then
+				g[#g + 1] = old[entry]
+			else
+				-- (one which can't be found, e.g. content which isn't in this version of the game, is kept for when it is)
+				source = FindShortcutSource(entry)
+				if source then g[#g + 1] = CreateShortcut(source, entry) end
+			end
+		end
+	end
+	ShortcutsHeader.g = g
+end
+-- Only shown while there is something in it, and never counted towards the totals of the list
+local function OnUpdateForShortcuts(o)
+	local g = o.g
+	o.progress = 0
+	o.total = 0
+	o.costTotal = 0
+	o.upgradeTotal = 0
+	o.visible = g and #g > 0 or false
+	return true
+end
+local function OnClickForShortcuts(row, button)
+	-- (the header itself is no shortcut)
+	return button == "RightButton" and IsControlKeyDown()
+end
+local function OnTooltipForShortcuts(t, tooltipInfo)
+	if not app.Settings:GetTooltipSetting("Show:TooltipHelp") then return end
+	tooltipInfo[#tooltipInfo + 1] = {
+		left = ShortcutText("SHORTCUTS_HELP", "Ctrl + Right Click a row to add it to your Shortcuts, or a Shortcut to remove it"),
+	}
+end
+local function AddShortcutsHeader(rootData)
+	if ShortcutsHeader then return end
+	ShortcutsHeader = app.CreateRawText(ShortcutText("SHORTCUTS", "Shortcuts"), {
+		icon = "Interface\\Icons\\INV_Misc_Book_09",
+		description = ShortcutText("SHORTCUTS_DESC", "The groups you added as Shortcuts, for quick access. They are shared by all of your characters."),
+		parent = rootData,
+		expanded = true,
+		-- (not part of the database: searches and other windows skip it)
+		sourceIgnored = true,
+		IgnoreBuildRequests = true,
+		_nosearch = true,
+		SortPriority = -1000,
+		progress = 0,
+		total = 0,
+		costTotal = 0,
+		upgradeTotal = 0,
+		OnUpdate = OnUpdateForShortcuts,
+		OnClick = OnClickForShortcuts,
+		OnTooltip = OnTooltipForShortcuts,
+		g = {},
+	})
+	tinsert(rootData.g, 1, ShortcutsHeader)
+	BuildShortcuts()
+end
+-- The group a row is a copy of, or the row itself when it is the one in the database
+local function GetShortcutSource(o)
+	local root = app:GetDatabaseRoot()
+	local p = o
+	while p do
+		if p == ShortcutsHeader then break end
+		local parent = rawget(p, "parent")
+		if not parent then
+			if p == root then return o end
+			break
+		end
+		p = parent
+	end
+	local key = o.key
+	local id = key and o[key]
+	if id then
+		return app.SearchForObject(key, id, "key")
+	end
+end
+local function RefreshShortcuts()
+	if not ShortcutsHeader then return end
+	app.DirectGroupUpdate(ShortcutsHeader)
+	local window = app:GetWindow("Prime", true)
+	if window then app.CallbackHandlers.Callback(window.Update, window) end
+end
+-- Ctrl + Right Click on a row (see the click handlers in Window Definitions)
+app.ToggleShortcut = function(o)
+	if not o or o == ShortcutsHeader or not SavedShortcuts then return end
+	-- On a shortcut: remove it
+	local entry = o.__shortcut
+	if entry then
+		for i=#SavedShortcuts,1,-1 do
+			if SavedShortcuts[i] == entry then tremove(SavedShortcuts, i) end
+		end
+		BuildShortcuts()
+		RefreshShortcuts()
+		app.print(ShortcutText("SHORTCUT_REMOVED", "Removed %s from your Shortcuts."):format(o.text or "?"))
+		return true
+	end
+	local source = GetShortcutSource(o)
+	local key = source and source.key
+	if not key or source == app:GetDatabaseRoot() then
+		app.print(ShortcutText("SHORTCUT_NOT_FOUND", "This can't be added as a Shortcut."))
+		return true
+	end
+	local path = app.GenerateSourceHash(source)
+	-- On a group which is already a shortcut: remove it as well
+	for i=#SavedShortcuts,1,-1 do
+		if SavedShortcuts[i].path == path then
+			tremove(SavedShortcuts, i)
+			BuildShortcuts()
+			RefreshShortcuts()
+			app.print(ShortcutText("SHORTCUT_REMOVED", "Removed %s from your Shortcuts."):format(source.text or "?"))
+			return true
+		end
+	end
+	SavedShortcuts[#SavedShortcuts + 1] = { path = path, key = key, id = source[key] }
+	BuildShortcuts()
+	RefreshShortcuts()
+	app.print(ShortcutText("SHORTCUT_ADDED", "Added %s to your Shortcuts."):format(source.text or "?"))
+	return true
+end
+-- The copies in it are updated along with the groups in the database when something is collected
+app.GetShortcutsGroup = function()
+	return ShortcutsHeader
+end
+app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
+	if not accountWideData.Shortcuts then accountWideData.Shortcuts = {} end
+	SavedShortcuts = accountWideData.Shortcuts
+	BuildShortcuts()
+end)
+
 -- Implementation
 app:CreateWindow("Prime", {
 	SettingsGroup = "Main",
@@ -87,6 +288,7 @@ app:CreateWindow("Prime", {
 			self:Toggle();
 		end
 		self:AddEventHandler("OnDataCached", function(self, categories, rootData)
+			AddShortcutsHeader(rootData);
 			self:SetData(rootData);
 		end);
 	end,
