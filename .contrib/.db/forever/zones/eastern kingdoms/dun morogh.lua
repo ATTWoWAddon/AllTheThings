@@ -1949,6 +1949,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 					return t;
 				end]],
 				groups = {
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						lvl = 60,
+					}),
 					recipe(10907, {	-- Mechanostrider Piloting
 						cost = 950000,
 						lvl = 40,
@@ -1967,6 +1975,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 					return t;
 				end]],
 				groups = {
+					recipe(33388, {	-- Apprentice Riding
+						cost = 1000000,
+						lvl = 40,
+					}),
+					recipe(33391, {	-- Journeyman Riding
+						cost = 10000000,
+						lvl = 60,
+					}),
 					recipe(826, {	-- Ram Riding
 						cost = 950000,
 						lvl = 40,
