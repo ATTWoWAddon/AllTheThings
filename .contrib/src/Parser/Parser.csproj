@@ -23,6 +23,8 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Remove="tests\**\*.cs" />
+    <!-- Compile the shared Lua writer into the tool so it needs no extra DLL. -->
+    <Compile Include="..\Shared\LuaFile.cs" Link="Shared\LuaFile.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.Net.Http" />

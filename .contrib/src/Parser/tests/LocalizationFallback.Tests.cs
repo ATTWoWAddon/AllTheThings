@@ -9,6 +9,8 @@ using System.Text.RegularExpressions;
 internal static class LocalizationFallbackTests
 {
 	private static Type framework;
+	private static Type luaFile;
+	private static string luaNewLine;
 	private static int failures;
 	private static int checks;
 	private static string root;
@@ -113,7 +115,10 @@ internal static class LocalizationFallbackTests
 		string caseRoot = Path.Combine(root, caseName);
 		Directory.CreateDirectory(caseRoot);
 		framework.GetMethod("ExportDebugOutputDBs", BindingFlags.NonPublic | BindingFlags.Static).Invoke(null, new object[] { caseRoot });
-		return File.ReadAllText(Path.Combine(caseRoot, ".contrib", "Debugging", "ObjectDB.lua"));
+		string path = Path.Combine(caseRoot, ".contrib", "Debugging", "ObjectDB.lua");
+		string expected = string.Join(luaNewLine, File.ReadAllLines(path)) + luaNewLine;
+		Check(File.ReadAllBytes(path).SequenceEqual(Encoding.UTF8.GetBytes(expected)), "Unexpected debug Lua encoding or line endings");
+		return expected;
 	}
 
 	private static void DebugCases()
@@ -178,7 +183,7 @@ internal static class LocalizationFallbackTests
 	{
 		const BindingFlags flags = BindingFlags.NonPublic | BindingFlags.Static;
 		var validate = (Func<string, string>)Delegate.CreateDelegate(
-			typeof(Func<string, string>), framework.GetMethod("ValidateLuaNewLine", flags));
+			typeof(Func<string, string>), luaFile.GetMethod("ValidateLuaNewLine", flags));
 
 		Run("Lua output accepts LF and CRLF", () =>
 		{
@@ -198,13 +203,49 @@ internal static class LocalizationFallbackTests
 
 		Run("release Lua uses the configured line ending without a BOM", () =>
 		{
-			string newLine = (string)framework.GetField("LuaNewLine", flags).GetValue(null);
 			string path = Path.Combine(root, "MixedNewlines.lua");
 			Directory.CreateDirectory(root);
 			string source = "local a = 1\r\nlocal b = 2\nlocal c = 3\rreturn a + b + c";
-			string expected = string.Join(newLine, "local a = 1", "local b = 2", "local c = 3", "return a + b + c") + newLine;
+			string expected = string.Join(luaNewLine, "local a = 1", "local b = 2", "local c = 3", "return a + b + c") + luaNewLine;
 			framework.GetMethod("WriteReleaseLuaIfDifferent", flags).Invoke(null, new object[] { path, source });
 			Check(File.ReadAllBytes(path).SequenceEqual(Encoding.UTF8.GetBytes(expected)), "Unexpected release Lua bytes");
+		});
+
+		Run("harvested ObjectDB uses the Lua file format", () =>
+		{
+			var export = framework.Assembly.GetType("ATT.ObjectHarvester", true).GetMethod("ExportObjectsToFilePath");
+			var db = new Dictionary<long, IDictionary<string, object>>();
+			string path = Path.Combine(root, "Dynamic", "objects.lua");
+			export.Invoke(null, new object[] { db, path, null });
+			Check(!File.Exists(path), "Empty ObjectDB created a file");
+
+			db.Add(42, new Dictionary<string, object> { { "readable", "Icecrown  " } });
+			export.Invoke(null, new object[] { db, path, "-- first\r\n-- second" });
+			string expected = string.Join(luaNewLine, new[] {
+				"-- first", "-- second", "local ObjectDB = ObjectDB; for objectID,objectData in pairs({",
+				"\t[42] = {", "\t\treadable = \"Icecrown  \",", "\t},", "})", "do ObjectDB[objectID] = objectData; end", ""
+			});
+			Check(File.ReadAllBytes(path).SequenceEqual(Encoding.UTF8.GetBytes(expected)), "Unexpected ObjectDB bytes");
+		});
+
+		Run("generated Lua replaces a stale BOM and keeps a byte-identical file", () =>
+		{
+			Directory.CreateDirectory(root);
+			string path = Path.Combine(root, "headerIDs.lua");
+			string source = "\uFEFFHeaderAssignments = {\r\n\t[\"名\uFEFF字  \"] = -1,\r}\n\nNextHeaderID = -2";
+			string expected = string.Join(luaNewLine, new[] {
+				"HeaderAssignments = {", "\t[\"名\uFEFF字  \"] = -1,", "}", "", "NextHeaderID = -2", ""
+			});
+			File.WriteAllText(path, expected, new UTF8Encoding(true));
+			var write = luaFile.GetMethod("WriteIfDifferent", flags);
+			write.Invoke(null, new object[] { path, source, false });
+			Check(File.ReadAllBytes(path).SequenceEqual(Encoding.UTF8.GetBytes(expected)), "Unexpected ID file bytes");
+
+			// Use an old timestamp so even a fast rewrite is detectable on coarse filesystems.
+			File.SetLastWriteTimeUtc(path, new DateTime(2001, 1, 1, 0, 0, 0, DateTimeKind.Utc));
+			DateTime stamp = File.GetLastWriteTimeUtc(path);
+			write.Invoke(null, new object[] { path, expected, false });
+			Check(File.GetLastWriteTimeUtc(path) == stamp, "Unchanged Lua was rewritten");
 		});
 	}
 
@@ -215,6 +256,8 @@ internal static class LocalizationFallbackTests
 			Check(args.Length == 2, "Expected Parser path and temporary test root.");
 			root = Path.GetFullPath(args[1]);
 			framework = Assembly.LoadFrom(Path.GetFullPath(args[0])).GetType("ATT.Framework", true);
+			luaFile = framework.Assembly.GetType("ATT.LuaFile", true);
+			luaNewLine = (string)luaFile.GetField("LuaNewLine", BindingFlags.NonPublic | BindingFlags.Static).GetValue(null);
 			foreach (string field in new[] { "text", "description", "lore" })
 			{
 				Matrix("synthetic-key", field, "cn", "tw");

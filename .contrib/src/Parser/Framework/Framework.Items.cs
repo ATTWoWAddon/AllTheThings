@@ -240,10 +240,10 @@ namespace ATT
 				}
 
 				// Export all of the Items to the Item DB folder.
-				File.WriteAllText(Path.Combine(directory, "AllItemFiltersByID.lua"), filterBuilder.AppendLine().Append("}").ToString(), Encoding.UTF8);
-				File.WriteAllText(Path.Combine(directory, "AllItemsByID.lua"), builder2.ToString(), Encoding.UTF8);
-				File.WriteAllText(Path.Combine(directory, "AllItems.lua"), ATT.Export.ExportRawLua(allItems).ToString(), Encoding.UTF8);
-				File.WriteAllText(Path.Combine(directory, "ItemsMissingData.lua"), ATT.Export.ExportRawLua(itemsMissingData).ToString(), Encoding.UTF8);
+				LuaFile.WriteIfDifferent(Path.Combine(directory, "AllItemFiltersByID.lua"), filterBuilder.AppendLine().Append("}").ToString());
+				LuaFile.WriteIfDifferent(Path.Combine(directory, "AllItemsByID.lua"), builder2.ToString());
+				LuaFile.WriteIfDifferent(Path.Combine(directory, "AllItems.lua"), ATT.Export.ExportRawLua(allItems).ToString());
+				LuaFile.WriteIfDifferent(Path.Combine(directory, "ItemsMissingData.lua"), ATT.Export.ExportRawLua(itemsMissingData).ToString());
 
 				// Export all items into their respective filter locations
 				var filtersFolder = Path.Combine(directory, "Filters/");

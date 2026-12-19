@@ -5,7 +5,9 @@
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
   <ItemGroup>
+    <!-- Exercise the same writers as the tools without loading their game data. -->
     <Compile Include="../src/TextFile.cs" Link="TextFile.cs" />
+    <Compile Include="../src/Shared/LuaFile.cs" Link="Shared/LuaFile.cs" />
     <Compile Include="TextFile.Tests.cs" />
   </ItemGroup>
 </Project>

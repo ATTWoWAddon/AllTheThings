@@ -5,8 +5,10 @@ using System.Text;
 using System.Text.Json;
 using ATT;
 
+/// <summary>Offline byte-level checks for the shared text and Lua writers.</summary>
 internal static class TextFileTests
 {
+	// Check the bytes before decoding so a BOM cannot disappear during the read.
 	private static string AssertText(string path, string expected, bool expectBom)
 	{
 		byte[] bytes = File.ReadAllBytes(path);
@@ -22,12 +24,29 @@ internal static class TextFileTests
 		return new UTF8Encoding(false, true).GetString(bytes, contentOffset, bytes.Length - contentOffset);
 	}
 
+	// TBC and ordinary exports must now agree on LF. Only compact Parser
+	// exports may collapse blank lines, and spaces in Lua strings are data.
+	private static void CheckLuaOutput(string directory)
+	{
+		const string source = "\uFEFFlocal label = \"名稱  \"\r\n\rreturn label";
+		foreach (string name in new[] { "TBC.lua", "ids.lua" })
+		{
+			string path = Path.Combine(directory, name);
+			LuaFile.WriteIfDifferent(path, source);
+			AssertText(path, "local label = \"名稱  \"\n\nreturn label\n", false);
+			LuaFile.WriteIfDifferent(path, source, compact: true);
+			AssertText(path, "local label = \"名稱  \"\nreturn label\n", false);
+		}
+	}
+
+	// Keep all fixtures in a disposable directory, including on assertion failures.
 	public static void Main()
 	{
 		string directory = Path.Combine(Path.GetTempPath(), "att-text-writer-" + Guid.NewGuid());
 		Directory.CreateDirectory(directory);
 		try
 		{
+			CheckLuaOutput(directory);
 			string path = Path.Combine(directory, "generated.txt");
 			const string content = "-- 名稱 café  \r\n\r\n\t[1] = \"測試\",  \rlast line \t";
 			const string expectedLf = "-- 名稱 café  \n\n\t[1] = \"測試\",  \nlast line \t\n";

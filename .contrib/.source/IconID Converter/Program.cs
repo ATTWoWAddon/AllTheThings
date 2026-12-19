@@ -54,7 +54,10 @@ foreach (var file in Directory.EnumerateFiles("../..", "*.*", SearchOption.AllDi
 			while (startIndex >= 0);
 			if (updatedContents != contents)
 			{
-				File.WriteAllText(file, updatedContents);
+				if (file.EndsWith(".lua"))
+					ATT.LuaFile.WriteIfDifferent(file, updatedContents);
+				else
+					File.WriteAllText(file, updatedContents);
 				Console.WriteLine("Replaced the contents of the files!");
 			}
 		}

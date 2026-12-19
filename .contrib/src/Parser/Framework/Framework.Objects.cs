@@ -10,6 +10,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using static ATT.Export;
+using static ATT.LuaFile;
 using Data = System.Collections.Generic.IDictionary<string, object>;
 
 namespace ATT
@@ -1199,7 +1200,7 @@ namespace ATT
 			public static void ExportDebug(string directory)
 			{
 				// Export all of the Containers
-				File.WriteAllText(Path.Combine(directory, "Categories.lua"), ExportRawLua(AllContainers).ToString(), Encoding.UTF8);
+				LuaFile.WriteIfDifferent(Path.Combine(directory, "Categories.lua"), ExportRawLua(AllContainers).ToString());
 
 				// Export as JSON!
 				File.WriteAllText(Path.Combine(directory, "Categories.json"), ToJSON(AllContainers), Encoding.UTF8);
@@ -1248,7 +1249,7 @@ namespace ATT
 							else listOfItems.Add(itemNameBuilder.ToString());
 						}
 					}
-					File.WriteAllText(Path.Combine(directory, "SortedItems.lua"), builder2.ToString(), Encoding.UTF8);
+					LuaFile.WriteIfDifferent(Path.Combine(directory, "SortedItems.lua"), builder2.ToString());
 
 					// Export the Binding Filtered Dictionary List.
 					builder2.Clear();
@@ -1279,10 +1280,10 @@ namespace ATT
 							builder2.AppendLine();
 						}
 					}
-					File.WriteAllText(Path.Combine(directory, "SortedItemsByFilteredBinding.lua"), builder2.ToString(), Encoding.UTF8);
+					LuaFile.WriteIfDifferent(Path.Combine(directory, "SortedItemsByFilteredBinding.lua"), builder2.ToString());
 
 					// Export all Unsorted.
-					File.WriteAllText(Path.Combine(directory, "Unsorted.lua"), ExportRawLua(unsorted).ToString(), Encoding.UTF8);
+					LuaFile.WriteIfDifferent(Path.Combine(directory, "Unsorted.lua"), ExportRawLua(unsorted).ToString());
 				}
 			}
 
@@ -1422,7 +1423,7 @@ namespace ATT
 
 					string content = locale.ToString();
 					if (!string.IsNullOrEmpty(DATA_REQUIREMENTS)) content = $"if not ({DATA_REQUIREMENTS}) then return; end{LuaNewLine}{content}";
-					WriteIfDifferent(filename, content, LuaNewLine);
+					WriteReleaseLuaIfDifferent(filename, content);
 				}
 			}
 			#endregion
@@ -1473,7 +1474,7 @@ namespace ATT
 						if (entryName != null) builder.Append("\t-- ").Append(entryName);
 					}
 				}
-				File.WriteAllText(Path.Combine(directory, $"{name}.lua"), builder.AppendLine().Append("}").ToString(), Encoding.UTF8);
+				LuaFile.WriteIfDifferent(Path.Combine(directory, $"{name}.lua"), builder.AppendLine().Append("}").ToString());
 			}
 
 			private static void ProcessDB(List<object> list)
