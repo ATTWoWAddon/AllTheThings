@@ -463,7 +463,7 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
-# Keep the Forever skill export separate for its final-newline rule.
+# Generated skill requirements for Forever.
 [/.contrib/.db/forever/.config/exports/Skill Level Requirements.lua]
 charset = utf-8
 end_of_line = lf
@@ -471,7 +471,7 @@ indent_style = tab
 indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true
-insert_final_newline = false
+insert_final_newline = true
 
 # Generated skill requirements for Standard and Season of Discovery.
 # Leave Manual.lua and Manual - Retail.lua on the database defaults.
