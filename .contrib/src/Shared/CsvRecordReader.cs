@@ -5,7 +5,23 @@ using System.Text;
 
 namespace ATT
 {
-	/// <summary>Reads the same logical CSV records in CSVCleaner and WagoData.</summary>
+	/// <summary>Reads one logical CSV record at a time for CSVCleaner and WagoData.</summary>
+	/// <remarks>
+	/// CSVCleaner filters records using <see cref="Text"/> and normalizes line breaks to CRLF
+	/// on output. Parser maps the decoded <see cref="Fields"/> to table properties. Both tools
+	/// treat a quoted translation spanning several lines as one field in a single record.
+	/// </remarks>
+	/// <example>
+	/// These three lines contain a header and one data record.
+	/// <code>
+	/// Name_lang,ID,QuestID
+	/// "Go to ""Icecrown"",
+	/// then return.",6,42
+	/// </code>
+	/// After the first successful <see cref="Read"/>, <see cref="RecordNumber"/> is 2 and
+	/// <see cref="IdIndex"/> is 1. The first field retains the comma and line break, with
+	/// one literal quote on each side of <c>Icecrown</c>.
+	/// </example>
 	internal sealed class CsvRecordReader
 	{
 		private readonly TextReader input;
@@ -13,16 +29,36 @@ namespace ATT
 		private readonly StringBuilder record = new StringBuilder();
 		private readonly StringBuilder field = new StringBuilder();
 
+		/// <summary>Gets the decoded header in file order. It stays available across reads.</summary>
 		public List<string> Headers { get; }
+		/// <summary>Gets the zero-based ID column index, or -1 for a report without an ID column.</summary>
 		public int IdIndex { get; }
+		/// <summary>Counts records starting with the header at 1, ignoring embedded line breaks.</summary>
 		public int RecordNumber { get; private set; }
 
-		/// <summary>Original quoting and whitespace for filtering and writing the current record.</summary>
+		/// <summary>
+		/// Gets the current record with its original quoting, spaces and embedded line breaks.
+		/// The terminating CR, LF or CRLF is excluded so the writer can supply its own.
+		/// </summary>
 		public string Text => record.ToString();
 
-		/// <summary>Decoded values for the current record. Read reuses this list.</summary>
+		/// <summary>Gets the current decoded fields in order, including empty fields.</summary>
+		/// <remarks>
+		/// Each call to <see cref="Read"/> clears and reuses this list, even at end of input.
+		/// Copy any values you need before advancing.
+		/// </remarks>
 		public List<string> Fields { get; } = new List<string>();
 
+		/// <summary>Reads the header into <see cref="Text"/> and <see cref="Fields"/>.</summary>
+		/// <param name="input">A reader that supports <see cref="TextReader.Peek"/>. The caller closes it.</param>
+		/// <param name="wago">
+		/// <see langword="true"/> requires exactly one column named <c>ID</c>, checks row widths
+		/// and rejects text after closing quotes. <see langword="false"/> uses the first ID header
+		/// that matches after trimming and ignoring case. A missing ID is allowed in that mode.
+		/// </param>
+		/// <exception cref="InvalidDataException">
+		/// The input is empty, the header has invalid quoting, or the Wago ID requirement is not met.
+		/// </exception>
 		public CsvRecordReader(TextReader input, bool wago)
 		{
 			this.input = input;
@@ -37,7 +73,15 @@ namespace ATT
 			}
 		}
 
-		/// <summary>Reads one data row, including any newlines inside quoted fields.</summary>
+		/// <summary>Advances past the header or current record to the next data record.</summary>
+		/// <returns>
+		/// <see langword="true"/> for a complete record, including a final record without a line break.
+		/// <see langword="false"/> when no records remain.
+		/// </returns>
+		/// <exception cref="InvalidDataException">
+		/// A quoted field is unterminated or, in Wago mode, a closing quote has unexpected trailing
+		/// text or the record has a different number of fields than the header.
+		/// </exception>
 		public bool Read()
 		{
 			if (!ReadRecord()) return false;
@@ -48,6 +92,16 @@ namespace ATT
 			return true;
 		}
 
+		/// <summary>Splits a header or data record into fields while retaining the original CSV text.</summary>
+		/// <remarks>
+		/// Only a quote at the start of a field opens a quoted section. Inside it, commas and line
+		/// breaks are data, and two consecutive quotes decode to one. Outside it, a comma ends a
+		/// field and CR, LF or CRLF ends the record. A trailing comma adds an empty final field.
+		/// </remarks>
+		/// <returns>Whether a record was read. A blank line yields one empty field.</returns>
+		/// <exception cref="InvalidDataException">
+		/// Input ends inside a quoted field or Wago mode rejects text after the closing quote.
+		/// </exception>
 		private bool ReadRecord()
 		{
 			record.Clear();

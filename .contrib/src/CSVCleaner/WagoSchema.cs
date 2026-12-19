@@ -3,11 +3,38 @@ using System.Globalization;
 using System.Reflection.Metadata;
 using System.Reflection.PortableExecutable;
 
-/// <summary>Checks the CSV columns that WagoData converts when loading one table.</summary>
+/// <summary>Checks Wago CSV values against the table properties in the deployed Parser.exe.</summary>
+/// <remarks>
+/// Build one schema per file from <see cref="CsvRecordReader.Headers"/>. The reader checks
+/// record structure. CSVCleaner calls <see cref="ValidateRow"/> before filtering so a
+/// discarded row cannot hide a conversion error and allow a bad download to replace the cache.
+/// </remarks>
+/// <example>
+/// For <c>QuestLine.deDE.12.1.7.71586.csv</c> with header <c>Name_lang,ID,QuestID</c>,
+/// <see cref="ValidateRow"/> returns <c>6</c> for the <see cref="CsvRecordReader"/> example.
+/// It also accepts <c>,6,42</c> because the name may be empty. The row <c>,6,</c> fails
+/// because Parser expects an <c>Int64</c> for <c>QuestID</c>.
+/// </example>
 internal sealed class WagoSchema
 {
 	private readonly List<(int Index, string Name, SignatureTypeCode Type)> numericColumns = [];
 
+	/// <summary>Maps columns to property types using the Parser.exe beside CSVCleaner.</summary>
+	/// <param name="filepath">
+	/// The file name up to the first period, hyphen or underscore selects the table in
+	/// <c>ATT.DB.Types</c>. Appending a temporary suffix leaves the table name intact.
+	/// </param>
+	/// <param name="headers">
+	/// Decoded column names in file order. The first exact match binds each property.
+	/// Unmatched columns and properties absent from this header are ignored.
+	/// </param>
+	/// <exception cref="IOException">Parser.exe is missing or cannot be read.</exception>
+	/// <exception cref="UnauthorizedAccessException">Access to Parser.exe is denied.</exception>
+	/// <exception cref="BadImageFormatException">The executable or its metadata is malformed.</exception>
+	/// <exception cref="InvalidDataException">
+	/// Parser.exe lacks the shared CSV reader or the named table, or a matched non-ID
+	/// property is an indexer or has no setter.
+	/// </exception>
 	public WagoSchema(string filepath, List<string> headers)
 	{
 		// WagoData takes the table name from the first filename segment. The
@@ -57,7 +84,20 @@ internal sealed class WagoSchema
 		throw new InvalidDataException($"No Wago table named '{table}' in Parser.exe.");
 	}
 
-	/// <summary>Validates every mapped numeric field and returns the ID for sorting.</summary>
+	/// <summary>Checks the current ID and mapped numeric fields without advancing the reader.</summary>
+	/// <param name="record">
+	/// A Wago reader with the same column order used to build this schema, positioned on a
+	/// data record by a successful <see cref="CsvRecordReader.Read"/>.
+	/// </param>
+	/// <returns>The signed 64-bit ID that CSVCleaner can use to sort the row.</returns>
+	/// <remarks>
+	/// Numeric conversion uses invariant culture. String fields may be empty. Integer values
+	/// must fit the declared Int32 or Int64 type, and Single and Double values must be finite.
+	/// </remarks>
+	/// <exception cref="InvalidDataException">
+	/// The ID or a mapped number cannot be parsed, a floating-point value is non-finite,
+	/// or a mapped property has an unsupported type.
+	/// </exception>
 	public long ValidateRow(CsvRecordReader record)
 	{
 		var fields = record.Fields;
