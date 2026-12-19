@@ -8,6 +8,7 @@ Run from the repository root with Python 3.11 or newer:
 Block network access during imports and tests.
 """
 
+import asyncio
 import importlib.util
 import multiprocessing
 import os
@@ -18,10 +19,11 @@ from concurrent.futures import ProcessPoolExecutor
 from contextlib import ExitStack, contextmanager, redirect_stdout
 from io import StringIO
 from pathlib import Path
-from unittest.mock import Mock, patch
+from unittest.mock import AsyncMock, Mock, patch
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
+LOCALIZATION = ROOT / ".contrib/.tools/Localization/object_localization.py"
 HARVESTERS = ROOT / ".contrib/Harvesters/Database Harvester"
 sys.path.insert(0, str(HARVESTERS))
 
@@ -50,6 +52,7 @@ def load_generator(name, path):
     return module
 
 
+localization = load_generator("fixture_localization", LOCALIZATION)
 output = load_generator("TextOutput", HARVESTERS / "TextOutput.py")
 
 
@@ -86,6 +89,113 @@ class GeneratorTestCase(unittest.TestCase):
             expected_bytes = (bom if expect_bom else b"") + expected.encode("utf-8")
             self.assertEqual(contents, expected_bytes)
         return contents
+
+
+class LocalizationTests(GeneratorTestCase):
+    """Convert BOM/CRLF inputs to UTF-8/LF while retaining localized text."""
+
+    def fixture(self, entries):
+        path = self.directory / "ObjectDB.lua"
+        path.write_bytes(
+            (
+                "\ufeff-- Header with intentional spaces  \r\n\r\n"
+                "local ObjectNames = {\r\n" + entries + "}\t \r\n\r\n \t\r\n"
+            ).encode("utf-8")
+        )
+        return path
+
+    def test_sort_and_get_objects_info_preserve_localized_values(self):
+        path = self.fixture('\t[20] = "Étoile  ",\t-- keep  \r\n\t[10] = "繁體中文",\r\n')
+        info = asyncio.run(localization.get_objects_info(None, path))
+        self.assertEqual(
+            [(item.id, item.name) for item in info.objects],
+            [(10, "繁體中文"), (20, "Étoile  ")],
+        )
+        before = self.assert_canonical(
+            path,
+            (
+                "-- Header with intentional spaces  \n\nlocal ObjectNames = {\n"
+                '\t[10] = "繁體中文",\n\t[20] = "Étoile  ",\t-- keep  \n'
+                "}\t \n\n \t\n"
+            ),
+        )
+        asyncio.run(localization.get_objects_info(None, path))
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_localize_objects_updates_todo_and_is_stable(self):
+        path = self.fixture('\t--TODO: [10] = "Original",\t-- Original\r\n')
+        names = AsyncMock(return_value={3: ("本地化  ", localization.GameFlavor.CLASSIC)})
+        with patch.object(localization, "get_localized_names", names):
+            original = asyncio.run(
+                localization.localize_objects(
+                    None, path, localization.LangCode.CHINESE, {10: "Original"}
+                )
+            )
+        self.assertEqual(original, {10: "Original"})
+        before = self.assert_canonical(path)
+        text = before.decode("utf-8", errors="strict")
+        self.assertIn('"本地化  "', text)
+        self.assertIn(
+            "--TODO: This was taken from classic Wowhead", text
+        )
+        with patch.object(
+            localization, "get_localized_names", AsyncMock(return_value={})
+        ):
+            asyncio.run(
+                localization.localize_objects(
+                    None, path, localization.LangCode.CHINESE, original
+                )
+            )
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_get_objects_info_fills_empty_name_at_canonical_boundary(self):
+        path = self.fixture('\t[10] = "",\r\n')
+        with patch.object(
+            localization,
+            "get_localized_obj_name_flavor",
+            AsyncMock(return_value="Étoile  "),
+        ):
+            info = asyncio.run(localization.get_objects_info(None, path))
+        self.assertEqual(info.objects[0].name, "Étoile  ")
+        self.assert_canonical(path)
+        self.assertIn('"Étoile  "', path.read_text(encoding="utf-8"))
+
+    def test_sync_objects_inserts_and_deletes_without_changing_existing_name(self):
+        path = self.fixture('\t[10] = "現有  ",\r\n\t[20] = "Old",\r\n')
+        desired = [
+            localization.Object(10, "Existing", ""),
+            localization.Object(15, "New", ""),
+        ]
+        with patch.object(
+            localization,
+            "get_localized_obj_name",
+            AsyncMock(return_value=("新增  ", localization.GameFlavor.RETAIL)),
+        ):
+            asyncio.run(
+                localization.sync_objects(
+                    None, desired, path, localization.LangCode.CHINESE
+                )
+            )
+        before = self.assert_canonical(path)
+        text = before.decode("utf-8", errors="strict")
+        self.assertIn('"現有  "', text)
+        self.assertIn('[15] = "新增  "', text)
+        self.assertNotIn("[20]", text)
+        asyncio.run(
+            localization.sync_objects(
+                None, desired, path, localization.LangCode.CHINESE
+            )
+        )
+        self.assertEqual(path.read_bytes(), before)
+
+    def test_empty_localization_boundary_stays_empty(self):
+        # A missing file means someone deleted it during a lookup. Start from an
+        # existing empty input so this case only exercises the newline policy.
+        path = self.directory / "empty.lua"
+        path.write_bytes(b"")
+        source, lines = localization._read_lines(path)
+        localization._write_lines(path, source, lines)
+        self.assertEqual(path.read_bytes(), b"")
 
 
 class TextOutputTests(GeneratorTestCase):
