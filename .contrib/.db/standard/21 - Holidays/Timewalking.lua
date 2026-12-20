@@ -7001,7 +7001,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 							timeline = { ADDED_12_1_7 },
 							cost = { { "c", TIMEWARPED_BADGE, 60 } },
 						}),
-						i(287751, {	-- Gardens Of Unity Glass Arch
+						i(287751, {	-- Gardens Of Unity Glass Arch (DECOR!)
 							timeline = { ADDED_12_1_7 },
 							cost = { { "c", TIMEWARPED_BADGE, 150 } },
 						}),

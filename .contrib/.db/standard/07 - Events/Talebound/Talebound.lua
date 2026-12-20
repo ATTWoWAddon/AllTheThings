@@ -297,7 +297,7 @@ root(ROOTS.WorldEvents, {
 					i(234601, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Wings of the Fae Courier
 					i(287098, { cost = { { "c", BOUND_SILVER, 1500 } } }),	-- Witch-Scribe's Haunted Scroll
 				}),
-				n(DECOR, {	-- Exo Note: TODO: Quillgrave decor has no items currently (30-Oct-26)
+				n(DECOR, {
 					i(287902, { cost = { { "c", BOUND_SILVER, 200 } } }),	-- Drust-Carved Rune Marker (DECOR!)
 					i(287904, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Drust-Carved Rune Pillar (DECOR!)
 					i(288745, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Eldritch Looking Glass (DECOR!)
@@ -311,12 +311,12 @@ root(ROOTS.WorldEvents, {
 					i(287906, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Heartsbane Wicker Effigy (DECOR!)
 					i(288749, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Hexed Looking Glass (DECOR!)
 					i(281596, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Ominous Ritual Wall Scroll (DECOR!)
-					rawdecor(15295, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Arcanist's Alembic (DECOR!)
-					rawdecor(15254, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Craftsman's Workmill (DECOR!)
-					rawdecor(21103, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Outfitter's Loom (DECOR!)
-					rawdecor(15296, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Scribe's Gemstation (DECOR!)
-					rawdecor(20937, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Storyteller's Lectern (DECOR!)
-					rawdecor(15294, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Quillgrave Talebound Shadowtome (DECOR!)
+					i(263885, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Arcanist's Alembic (DECOR!)
+					i(263490, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Craftsman's Workmill (DECOR!)
+					i(269638, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Outfitter's Loom (DECOR!)
+					i(263886, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Scribe's Gemstation (DECOR!)
+					i(269576, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Storyteller's Lectern (DECOR!)
+					i(263884, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Quillgrave Talebound Shadowtome (DECOR!)
 					i(288747, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Sanguine Looking Glass (DECOR!)
 					i(287862, { cost = { { "c", BOUND_SILVER, 200 } } }),	-- Sealight Sconce (DECOR!)
 					i(288733, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Storyteller's Cursed Looking Glass (DECOR!)
