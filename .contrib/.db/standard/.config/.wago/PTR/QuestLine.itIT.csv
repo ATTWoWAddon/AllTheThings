@@ -1503,7 +1503,7 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6329,"Legame fraterno","Aiuta due Troll veterani a trovare e salvare una recluta in cerca di vendetta",0,72,0,160871,0
 6343,"Una strada lunga e sanguinolenta",,0,8,0,0,0
 6352,"Segrete di Atal'utek",,0,72,0,0,0
-6355,"Radiant Screams",,0,0,0,0,0
+6355,"Grida Radiose",,0,0,0,0,0
 6385,"Labirinto di Kindo'jan","Serie di missioni settimanale in 6 fasi sbloccata per ottenere 2 pezzi di armatura Mito a tua scelta",0,0,0,0,0
 6392,"Noi serviamo per il sangue e l'onore",,0,72,0,0,0
 6395,"Introduzione Nazjatar - Orda",,0,0,0,0,0
@@ -1511,6 +1511,7 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6397,"Roba di Magni di Nazjatar",,0,0,0,0,0
 6401,Azerite,,0,0,0,0,0
 6407,"Sblocco missioni mondiali delle Isole Disperse",,0,0,0,0,0
+6429,"Mantle Vault Hunts",,0,0,0,0,0
 39,"Avamposto in una terra selvaggia",,0,8,0,0,0
 33,"Costruire il tuo Avamposto",,0,8,0,0,0
 32,"Battaglia per Shattrath",,0,8,0,0,0

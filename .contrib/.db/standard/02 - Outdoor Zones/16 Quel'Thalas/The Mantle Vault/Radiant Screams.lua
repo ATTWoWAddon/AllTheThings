@@ -11,6 +11,7 @@ local RADIANT_SCREAMS = createHeader({
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	n(RADIANT_SCREAMS, {
 		n(ACHIEVEMENTS, {
+			ach(64735),	-- His Fashion Sense is Radiant
 			ach(64601),	-- Radiant Screams: Bloodletting Required
 			ach(64600),	-- Radiant Screams: Contaminant Eradication
 			ach(64599),	-- Radiant Screams: Contaminant Quarantine

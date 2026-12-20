@@ -1474,7 +1474,7 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6121,"Der Ruf der Leere",,0,8,0,0,0
 6122,"12.0 - Endeavor - Niffen - Deliver Mail - Cleanup - Founders Point - (POC)","Enthält Schneckenpostlisten der Gründerspitze",0,0,0,0,0
 6123,"Völlig losgelöst",,0,72,0,0,0
-6401,Azerite,,0,0,0,0,0
+6401,Azerit,,0,0,0,0,0
 6124,"12.0 - Endeavor - Niffen - Deliver Mail - Cleanup - Razorwind - (POC)","Enthält Schneckenpostlisten der Gründerspitze.",0,0,0,0,0
 6128,"Eine feurige Erinnerung",,0,72,0,0,0
 6130,Immersang-Einführung,,0,0,0,0,0
@@ -1541,12 +1541,13 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6329,"Ein Band unter Brüdern","Helft zwei Trollveteranen, einen auf Rache sinnenden Rekruten zu finden und zu retten.",0,72,0,160871,0
 6343,"Ein langer, blutiger Weg",,0,8,0,0,0
 6352,"Die Kammern von Atal'Utek",,0,72,0,0,0
-6355,"Radiant Screams",,0,0,0,0,0
+6355,"Strahlende Schreie",,0,0,0,0,0
 6385,"Das Labyrinth von Kindo'jan","In 6 Schritten wöchentlich freigeschaltete Questreihe, durch die Ihr 2 Mythos-Rüstungsteile Eurer Wahl erhalten könnt",0,0,0,0,0
 6392,"Wir dienen mit Blut und Ehre",,0,72,0,0,0
 6395,"Nazjatar - Intro der Horde",,0,0,0,0,0
 6396,"Nazjatar - Intro der Allianz",,0,0,0,0,0
 6407,"Verheerte Inseln - Weltquests freischalten",,0,0,0,0,0
+6429,"Mantle Vault Hunts",,0,0,0,0,0
 39,"Fuß fassen in einem wilden Land",,0,8,0,0,0
 33,"Bau eines Außenpostens",,0,8,0,0,0
 32,"Die Schlacht um Shattrath",,0,8,0,0,0

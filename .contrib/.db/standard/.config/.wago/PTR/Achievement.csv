@@ -2209,7 +2209,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat the bosses in Baradin Hold while in a guild group.","Baradin Hold Guild Run",,5425,757,-1,0,15087,0,10,53248,4,409548,0,17917,0,0,0,0
 "Earn the Rival title on all of the classes below.","Guild Rivals",,5429,-1,-1,0,15091,0,10,94208,5,236541,0,20008,0,0,0,0
 "Earn the Duelist title on all of the classes below.","Guild Duelists",,5430,-1,-1,0,15091,0,10,94208,6,236542,0,20352,0,0,0,0
-"Earn the Gladiator title on all of the classes below.","Guild Gladiators",,5431,-1,-1,0,15091,0,0,94208,7,236543,0,18689,0,0,0,0
+"Earn the Gladiator title on all of the classes below.","Guild Gladiators",,5431,-1,-1,0,15091,0,10,94208,7,236543,0,18689,0,0,0,0
 "Earn the Commander title on all of the classes below.","Guild Commanders",,5432,-1,1,0,15090,0,10,94208,6,236587,0,7276,0,0,0,0
 "Earn the Champion title on all of the classes below.","Guild Champions",,5433,-1,0,0,15090,0,10,94208,7,236622,0,15546,0,0,0,0
 "Earn the Marshal title on all of the classes below.","Guild Marshals",,5434,-1,1,0,15090,0,10,94208,8,236588,0,15478,0,0,0,0
@@ -13293,36 +13293,36 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Participate in 200 instanced PvP matches.","Champion in Battle","Decor Reward: Healer's Empowerment",61687,-1,-1,61686,95,1,5,132096,51,132147,0,220217,0,0,0,0
 "Participate in 300 instanced PvP matches.","Master in Battle","Decor Reward: Runner's Empowerment",61688,-1,-1,61687,95,1,10,132096,52,132147,0,220219,0,0,0,0
 "Obtain the Echo of Aln'sharan from Aln'sharan in Harandar.","Herald of the Goddess",,61706,-1,-1,0,15269,1,0,133120,16,3229534,0,220454,0,0,0,0
-"Complete the Midnight delves listed below.","Delver of the Depths: Midnight",,61707,-1,-1,0,15571,0,10,143360,6,1786405,0,220407,0,0,0,0
-"Complete the Midnight delves listed below on Tier 4 or higher with lives remaining.","Delver of the Depths II: Midnight",,61708,-1,-1,61707,15571,0,10,143360,7,1786405,0,220443,0,0,0,0
-"Complete the Midnight delves listed below on Tier 8 or higher with lives remaining.","Delver of the Depths III: Midnight",,61709,-1,-1,61708,15571,0,25,143360,8,1786405,0,220432,0,0,0,0
-"Complete the Midnight delves listed below on Tier 11 with lives remaining.","Delver of the Depths IV: Midnight",,61710,-1,-1,61709,15571,0,25,131072,9,1786405,0,220421,0,0,0,0
-"Complete every Midnight delve on Tier 4 or higher with lives remaining as a damage dealer.","Midnight Delver Damage Dealer",,61711,-1,-1,0,15571,0,10,131072,10,135989,0,220457,0,0,0,0
-"Complete every Midnight delve on Tier 8 or higher with lives remaining as a damage dealer.","Midnight Delver Damage Dealer II",,61712,-1,-1,61711,15571,0,10,131072,11,135846,0,220468,0,0,0,0
-"Complete every Midnight delve on Tier 11 with lives remaining as a damage dealer.","Midnight Delver Damage Dealer III",,61713,-1,-1,61712,15571,0,25,131072,12,135845,0,220479,0,0,0,0
-"Complete every Midnight delve on Tier 4 or higher with lives remaining as a healer.","Midnight Delver Healer",,61714,-1,-1,0,15571,0,10,131072,13,135915,0,220490,0,0,0,0
-"Complete every Midnight delve on Tier 8 or higher with lives remaining as a healer.","Midnight Delver Healer II",,61715,-1,-1,61714,15571,0,10,131072,14,135916,0,220501,0,0,0,0
-"Complete every Midnight delve on Tier 11 with lives remaining as a healer.","Midnight Delver Healer III",,61716,-1,-1,61715,15571,0,25,131072,15,135917,0,220512,0,0,0,0
-"Complete every Midnight delve on Tier 4 or higher with lives remaining as a tank.","Midnight Delver Tank",,61717,-1,-1,0,15571,0,10,131072,16,136112,0,220523,0,0,0,0
-"Complete every Midnight delve on Tier 8 or higher with lives remaining as a tank.","Midnight Delver Tank II",,61718,-1,-1,61717,15571,0,10,131072,17,135881,0,220534,0,0,0,0
-"Complete every Midnight delve on Tier 11 with lives remaining as a tank.","Midnight Delver Tank III",,61719,-1,-1,61718,15571,0,25,131072,18,979587,0,220545,0,0,0,0
-"Complete every Midnight delve on Tier 4 or higher with lives remaining as a Damage Dealer, Healer, and Tank.","Midnight Delver",,61720,-1,-1,0,15571,0,30,131072,19,2578727,0,220556,0,0,0,0
-"Complete every Midnight delve on Tier 8 or higher with lives remaining as a Damage Dealer, Healer, and Tank.","Midnight Delver II","Reward: Finery Funds",61721,-1,-1,61720,15571,0,30,132096,20,4887539,0,220560,0,0,0,0
-"Obtain all curios that are available for Valeera Sanguinar.","Curio Enthusiast: Midnight",,61722,-1,-1,0,15571,0,10,131072,22,973911,0,220221,0,0,0,0
-"Obtain all curios that are available for Valeera Sanguinar at rank 4.","Curio Fanatic: Midnight",,61723,-1,-1,61722,15571,0,15,131072,23,973913,0,230432,0,0,0,0
-"Complete each story variant of The Grudge Pit.","The Grudge Pit Stories",,61724,-1,-1,0,15571,0,5,131072,24,5789324,0,220564,0,0,0,0
-"Complete each story variant of Parhelion Plaza.","Parhelion Plaza Stories",,61725,-1,-1,0,15571,0,5,131072,25,252996,0,220600,0,0,0,0
-"Complete each story variant of Collegiate Calamity.","Collegiate Calamity Stories",,61726,-1,-1,0,15571,0,5,131072,26,7137586,0,220588,0,0,0,0
-"Complete each story variant of The Shadow Enclave.","The Shadow Enclave Stories",,61727,-1,-1,0,15571,0,5,131072,27,132291,0,220576,0,0,0,0
-"Complete each story variant of The Darkway.","The Darkway Stories",,61728,-1,-1,0,15571,0,5,131072,28,132299,0,220568,0,0,0,0
-"Complete each story variant of Atal'Aman.","Atal'Aman Stories",,61729,-1,-1,0,15571,0,5,131072,29,7389674,0,220580,0,0,0,0
-"Complete each story variant of Twilight Crypts.","Twilight Crypts Stories",,61730,-1,-1,0,15571,0,5,131072,30,1373907,0,220572,0,0,0,0
-"Complete each story variant of The Gulf of Memory.","The Gulf of Memory Stories",,61731,-1,-1,0,15571,0,5,131072,31,7355375,0,220584,0,0,0,0
-"Complete each story variant of Sunkiller Sanctum.","Sunkiller Sanctum Stories",,61732,-1,-1,0,15571,0,5,131072,32,7137506,0,220596,0,0,0,0
-"Complete each story variant of Shadowguard Point.","Shadowguard Point Stories",,61733,-1,-1,0,15571,0,5,131072,33,6999168,0,220592,0,0,0,0
-"Reach level 90 and complete the Midnight main story campaign on your Warband.","Midnight Delves: Endgame","Unlock: Tier 4 delves in Midnight",61734,-1,-1,61836,15571,0,10,131072,5,6025441,0,220604,0,0,0,0
+"Complete the Midnight delves listed below.","Delver of the Depths: Midnight",,61707,-1,-1,0,15571,0,10,143360,7,1786405,0,220407,0,0,0,0
+"Complete the Midnight delves listed below on Tier 4 or higher with lives remaining.","Delver of the Depths II: Midnight",,61708,-1,-1,61707,15571,0,10,143360,8,1786405,0,220443,0,0,0,0
+"Complete the Midnight delves listed below on Tier 8 or higher with lives remaining.","Delver of the Depths III: Midnight",,61709,-1,-1,61708,15571,0,25,143360,9,1786405,0,220432,0,0,0,0
+"Complete the Midnight delves listed below on Tier 11 with lives remaining.","Delver of the Depths IV: Midnight",,61710,-1,-1,61709,15571,0,25,131072,10,1786405,0,220421,0,0,0,0
+"Complete every Midnight delve on Tier 4 or higher with lives remaining as a damage dealer.","Midnight Delver Damage Dealer",,61711,-1,-1,0,15571,0,10,131072,11,135989,0,220457,0,0,0,0
+"Complete every Midnight delve on Tier 8 or higher with lives remaining as a damage dealer.","Midnight Delver Damage Dealer II",,61712,-1,-1,61711,15571,0,10,131072,12,135846,0,220468,0,0,0,0
+"Complete every Midnight delve on Tier 11 with lives remaining as a damage dealer.","Midnight Delver Damage Dealer III",,61713,-1,-1,61712,15571,0,25,131072,13,135845,0,220479,0,0,0,0
+"Complete every Midnight delve on Tier 4 or higher with lives remaining as a healer.","Midnight Delver Healer",,61714,-1,-1,0,15571,0,10,131072,14,135915,0,220490,0,0,0,0
+"Complete every Midnight delve on Tier 8 or higher with lives remaining as a healer.","Midnight Delver Healer II",,61715,-1,-1,61714,15571,0,10,131072,15,135916,0,220501,0,0,0,0
+"Complete every Midnight delve on Tier 11 with lives remaining as a healer.","Midnight Delver Healer III",,61716,-1,-1,61715,15571,0,25,131072,16,135917,0,220512,0,0,0,0
+"Complete every Midnight delve on Tier 4 or higher with lives remaining as a tank.","Midnight Delver Tank",,61717,-1,-1,0,15571,0,10,131072,17,136112,0,220523,0,0,0,0
+"Complete every Midnight delve on Tier 8 or higher with lives remaining as a tank.","Midnight Delver Tank II",,61718,-1,-1,61717,15571,0,10,131072,18,135881,0,220534,0,0,0,0
+"Complete every Midnight delve on Tier 11 with lives remaining as a tank.","Midnight Delver Tank III",,61719,-1,-1,61718,15571,0,25,131072,19,979587,0,220545,0,0,0,0
+"Complete every Midnight delve on Tier 4 or higher with lives remaining as a Damage Dealer, Healer, and Tank.","Midnight Delver",,61720,-1,-1,0,15571,0,30,131072,20,2578727,0,220556,0,0,0,0
+"Complete every Midnight delve on Tier 8 or higher with lives remaining as a Damage Dealer, Healer, and Tank.","Midnight Delver II","Reward: Finery Funds",61721,-1,-1,61720,15571,0,30,132096,21,4887539,0,220560,0,0,0,0
+"Obtain all curios that are available for Valeera Sanguinar.","Curio Enthusiast: Midnight",,61722,-1,-1,0,15571,0,10,131072,23,973911,0,220221,0,0,0,0
+"Obtain all curios that are available for Valeera Sanguinar at rank 4.","Curio Fanatic: Midnight",,61723,-1,-1,61722,15571,0,15,131072,24,973913,0,230432,0,0,0,0
+"Complete each story variant of The Grudge Pit.","The Grudge Pit Stories",,61724,-1,-1,0,15571,0,5,131072,25,5789324,0,220564,0,0,0,0
+"Complete each story variant of Parhelion Plaza.","Parhelion Plaza Stories",,61725,-1,-1,0,15571,0,5,131072,26,252996,0,220600,0,0,0,0
+"Complete each story variant of Collegiate Calamity.","Collegiate Calamity Stories",,61726,-1,-1,0,15571,0,5,131072,27,7137586,0,220588,0,0,0,0
+"Complete each story variant of The Shadow Enclave.","The Shadow Enclave Stories",,61727,-1,-1,0,15571,0,5,131072,28,132291,0,220576,0,0,0,0
+"Complete each story variant of The Darkway.","The Darkway Stories",,61728,-1,-1,0,15571,0,5,131072,29,132299,0,220568,0,0,0,0
+"Complete each story variant of Atal'Aman.","Atal'Aman Stories",,61729,-1,-1,0,15571,0,5,131072,30,7389674,0,220580,0,0,0,0
+"Complete each story variant of Twilight Crypts.","Twilight Crypts Stories",,61730,-1,-1,0,15571,0,5,131072,31,1373907,0,220572,0,0,0,0
+"Complete each story variant of The Gulf of Memory.","The Gulf of Memory Stories",,61731,-1,-1,0,15571,0,5,131072,32,7355375,0,220584,0,0,0,0
+"Complete each story variant of Sunkiller Sanctum.","Sunkiller Sanctum Stories",,61732,-1,-1,0,15571,0,5,131072,33,7137506,0,220596,0,0,0,0
+"Complete each story variant of Shadowguard Point.","Shadowguard Point Stories",,61733,-1,-1,0,15571,0,5,131072,34,6999168,0,220592,0,0,0,0
+"Reach level 90 and complete the Midnight main story campaign on your Warband.","Midnight Delves: Endgame","Unlock: Tier 4 delves in Midnight",61734,-1,-1,61836,15571,0,10,131072,6,6025441,0,220604,0,0,0,0
 "Complete the optional Harandar storylines listed below.","Sojourner of Harandar",,61739,-1,-1,0,15547,0,10,131072,20,7505704,0,220633,0,0,0,0
-"Complete the Midnight delve achievements listed below.","Delve Loremaster: Midnight",,61741,-1,-1,0,15571,0,25,131072,37,645218,0,220622,0,0,0,0
+"Complete the Midnight delve achievements listed below.","Delve Loremaster: Midnight",,61741,-1,-1,0,15571,0,25,131072,38,645218,0,220622,0,0,0,0
 ,"Parhelion Plaza clears",,61767,-1,-1,0,15572,0,0,1,1,136243,0,220658,0,0,0,0
 ,"Sunkiller Sanctum clears",,61768,-1,-1,0,15572,0,0,1,2,136243,0,220676,0,0,0,0
 ,"Shadowguard Point clears",,61769,-1,-1,0,15572,0,0,1,3,136243,0,220674,0,0,0,0
@@ -13364,9 +13364,9 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete a Tier 11 delve with lives remaining during Midnight Season 1.","Midnight Delves: Tier 11 (Season 1)","Title: High Explorer",61807,-1,-1,61806,15531,0,0,133120,97,6025441,0,220749,0,0,0,0
 "Be one of the first 4000 players in your region to defeat Nullaeus in his lair on Tier ?? without any other players in your party, before the release of the next season of delves.","Fabled Let Me Solo Him: Nullaeus","Title: Fabled Vanquisher of Nullaeus",61808,-1,-1,0,15531,0,0,145408,36,1398085,0,220753,0,0,0,0
 "Outgrow the use of Adventurer Dawncrests during Midnight Season 1.","Adventurer of the Dawn","Character Unlock: Trade Adventurer for Veteran Dawncrests",61809,-1,-1,0,81,0,0,2048,215,7639518,0,220755,0,0,0,0
-"Complete a Tier 1 delve.","Midnight Delves: Tier 1","Unlock: Tier 2 delves in Midnight",61832,-1,-1,0,15571,0,10,131072,2,6025441,0,220765,0,0,0,0
-"Complete a Tier 2 delve.","Midnight Delves: Tier 2","Unlock: Tier 3 delves in Midnight",61835,-1,-1,61832,15571,0,10,131072,3,6025441,0,220767,0,0,0,0
-"Complete a Tier 3 delve.","Midnight Delves: Tier 3",,61836,-1,-1,61835,15571,0,10,131072,4,6025441,0,220769,0,0,0,0
+"Complete a Tier 1 delve.","Midnight Delves: Tier 1","Unlock: Tier 2 delves in Midnight",61832,-1,-1,0,15571,0,10,131072,3,6025441,0,220765,0,0,0,0
+"Complete a Tier 2 delve.","Midnight Delves: Tier 2","Unlock: Tier 3 delves in Midnight",61835,-1,-1,61832,15571,0,10,131072,4,6025441,0,220767,0,0,0,0
+"Complete a Tier 3 delve.","Midnight Delves: Tier 3",,61836,-1,-1,61835,15571,0,10,131072,5,6025441,0,220769,0,0,0,0
 "Complete the Midnight achievements listed below.","Midnight Pathfinder","Reward: Finery Funds",61839,-1,-1,0,15553,0,10,2229248,77,237386,0,220771,0,0,0,0
 "Collect the appearances of a class set from Midnight Season 1.",Quel'Dressed,,61843,-1,-1,0,15259,0,10,131072,58,7454100,0,220775,0,0,0,0
 "Explore the Lands of Midnight.","The Midnight Explorer",,61854,-1,-1,0,97,0,10,131072,13,7488399,0,220789,0,0,0,0
@@ -13378,7 +13378,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Attempt to fly to The Cradle high in the sky above Harandar.","From The Cradle to the Grave",,61860,-1,-1,0,15553,0,5,0,60,464030,0,220854,0,0,0,0
 "Chase an Opportunistic Harrower back to its nest in Voidstorm.","Oh, No You Don't!",,61861,-1,-1,0,15553,0,5,131072,62,7388254,0,220856,0,0,0,0
 ,"<DNT> Brewgarden Tutorial Completed",,61862,-1,-1,0,162,0,0,3276804,13,136243,0,220858,0,0,0,0
-"Find and open all Sturdy Chests hidden in Atal'Aman.","Atal'Aman Discoveries",,61863,-1,-1,0,15571,0,5,131200,38,4203076,0,220861,0,0,0,0
+"Find and open all Sturdy Chests hidden in Atal'Aman.","Atal'Aman Discoveries",,61863,-1,-1,0,15571,0,5,131200,39,4203076,0,220861,0,0,0,0
 "Complete the optional Voidstorm storylines listed below.","Sojourner of Voidstorm",,61864,-1,-1,0,15547,0,10,131072,19,7448210,0,220881,0,0,0,0
 "As a Tank, complete all seasonal dungeons at Mythic Keystone level 10 or higher within the time limit during The War Within Season 3.","The Unbound Tank",,61874,-1,-1,0,15272,0,0,133120,166,134951,0,220898,0,0,0,0
 "As a Healer, complete all seasonal dungeons at Mythic Keystone level 10 or higher within the time limit during The War Within Season 3.","The Unbound Healer",,61875,-1,-1,0,15272,0,0,133120,168,648207,0,220907,0,0,0,0
@@ -13393,17 +13393,17 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Acquire access to all Kit Upgrades in Decor Duel.","The Whole Kit and Caboodle",,61886,-1,-1,0,15574,0,10,131072,9,1392559,0,220968,0,0,0,0
 "Complete all the Decor Duel Achievements.","Disguised to the Nines",,61887,-1,-1,0,15574,0,10,131072,10,1392559,0,220970,0,0,0,0
 ,"<Hidden> Housing Early Access [DNT]","[DNT] Account has the Housing Early access licence.",61890,-1,-1,0,81,0,0,3276804,54,4696085,0,220990,0,0,0,0
-"Find and open all Sturdy Chests hidden in The Shadow Enclave.","The Shadow Enclave Discoveries",,61892,-1,-1,0,15571,0,5,131200,42,4203076,0,221022,0,0,0,0
-"Find and open all Sturdy Chests hidden in Parhelion Plaza.","Parhelion Plaza Discoveries",,61893,-1,-1,0,15571,0,5,131200,43,4203076,0,221030,0,0,0,0
-"Find and open all Sturdy Chests hidden in Collegiate Calamity.","Collegiate Calamity Discoveries",,61894,-1,-1,0,15571,0,5,131200,44,4203076,0,221026,0,0,0,0
-"Find and open all Sturdy Chests hidden in The Darkway.","The Darkway Discoveries",,61895,-1,-1,0,15571,0,5,131200,45,4203076,0,221046,0,0,0,0
-"Find and open all Sturdy Chests hidden in Twilight Crypts.","Twilight Crypts Discoveries",,61896,-1,-1,0,15571,0,5,131200,46,4203076,0,221050,0,0,0,0
-"Find and open all Sturdy Chests hidden in The Grudge Pit.","The Grudge Pit Discoveries",,61897,-1,-1,0,15571,0,5,131200,47,4203076,0,221042,0,0,0,0
-"Find and open all Sturdy Chests hidden in The Gulf of Memory.","The Gulf of Memory Discoveries",,61898,-1,-1,0,15571,0,5,131200,48,4203076,0,221034,0,0,0,0
-"Find and open all Sturdy Chests hidden in Sunkiller Sanctum.","Sunkiller Sanctum Discoveries",,61899,-1,-1,0,15571,0,5,131200,49,4203076,0,221054,0,0,0,0
-"Find and open all Sturdy Chests hidden in Shadowguard Point.","Shadowguard Point Discoveries",,61900,-1,-1,0,15571,0,5,131200,50,4203076,0,221038,0,0,0,0
-"Find and open all Sturdy Chests hidden throughout Midnight delves.","Midnight: Leave No Treasure Unfound","Title: Treasure Seeker",61901,-1,-1,0,15571,0,25,131072,51,4203076,0,221058,0,0,0,0
-"Complete the Midnight delve achievements listed below.","Glory of the Midnight Delver","Mount: Giganto Manis",61906,-1,-1,0,15571,0,25,143360,52,6025441,257199,221069,0,0,0,0
+"Find and open all Sturdy Chests hidden in The Shadow Enclave.","The Shadow Enclave Discoveries",,61892,-1,-1,0,15571,0,5,131200,43,4203076,0,221022,0,0,0,0
+"Find and open all Sturdy Chests hidden in Parhelion Plaza.","Parhelion Plaza Discoveries",,61893,-1,-1,0,15571,0,5,131200,44,4203076,0,221030,0,0,0,0
+"Find and open all Sturdy Chests hidden in Collegiate Calamity.","Collegiate Calamity Discoveries",,61894,-1,-1,0,15571,0,5,131200,45,4203076,0,221026,0,0,0,0
+"Find and open all Sturdy Chests hidden in The Darkway.","The Darkway Discoveries",,61895,-1,-1,0,15571,0,5,131200,46,4203076,0,221046,0,0,0,0
+"Find and open all Sturdy Chests hidden in Twilight Crypts.","Twilight Crypts Discoveries",,61896,-1,-1,0,15571,0,5,131200,47,4203076,0,221050,0,0,0,0
+"Find and open all Sturdy Chests hidden in The Grudge Pit.","The Grudge Pit Discoveries",,61897,-1,-1,0,15571,0,5,131200,48,4203076,0,221042,0,0,0,0
+"Find and open all Sturdy Chests hidden in The Gulf of Memory.","The Gulf of Memory Discoveries",,61898,-1,-1,0,15571,0,5,131200,49,4203076,0,221034,0,0,0,0
+"Find and open all Sturdy Chests hidden in Sunkiller Sanctum.","Sunkiller Sanctum Discoveries",,61899,-1,-1,0,15571,0,5,131200,50,4203076,0,221054,0,0,0,0
+"Find and open all Sturdy Chests hidden in Shadowguard Point.","Shadowguard Point Discoveries",,61900,-1,-1,0,15571,0,5,131200,51,4203076,0,221038,0,0,0,0
+"Find and open all Sturdy Chests hidden throughout Midnight delves.","Midnight: Leave No Treasure Unfound","Title: Treasure Seeker",61901,-1,-1,0,15571,0,25,131072,52,4203076,0,221058,0,0,0,0
+"Complete the Midnight delve achievements listed below.","Glory of the Midnight Delver","Mount: Giganto Manis",61906,-1,-1,0,15571,0,25,143360,53,6025441,257199,221069,0,0,0,0
 "Complete the storylines involving King Mrgl-Mrgl in Borean Tundra, Highmountain, and Zul'Aman.","Mrglgrgl of Grglmrgl","Title: Mrglgrgl of Grglmrgl",61910,-1,-1,0,15547,0,5,131072,12,134169,0,221077,0,0,0,0
 "Defeat Vaelgor & Ezzorak after all players break each Nullzone's tethers within 3 seconds in The Voidspire on Normal difficulty or higher.","Ready, Set, Snap!",,61911,2912,-1,0,15566,0,10,0,25,615099,0,221094,0,0,0,0
 "Construct one of each of the following defenses for the Stormarion Assault.","Anchoring the Defense",,61912,-1,-1,0,15553,0,5,0,57,7431083,0,221137,0,0,0,0
@@ -13518,7 +13518,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Collect all of the lost gnome's writings in Zul'Aman.","Gnome Alone",,62200,-1,-1,0,15553,0,5,131072,83,133740,0,222400,0,0,0,0
 "/kiss all of the ""princess"" frogs in Zul'Aman.","The Frog and the Princesses",,62201,-1,-1,0,15553,0,5,131072,85,2399262,0,222402,0,0,0,0
 "Assist the Spiritpaw Runner in Zul'Aman.","Spiritpaw Marathon",,62202,-1,-1,0,15553,0,5,131072,86,4891426,0,222404,0,0,0,0
-"Complete every Midnight delve on Tier 11 or higher with lives remaining as a Damage Dealer, Healer, and Tank.","Midnight Delver III",,62206,-1,-1,61721,15571,0,50,132096,21,4887539,0,222406,0,0,0,0
+"Complete every Midnight delve on Tier 11 or higher with lives remaining as a Damage Dealer, Healer, and Tank.","Midnight Delver III",,62206,-1,-1,61721,15571,0,50,132096,22,4887539,0,222406,0,0,0,0
 "Catch at least 3 fish during Abyss Anglers dives.","Abyss Anglers: Reinforced Joints","Reward: Unlock Reinforced Joints for purchase from Depthdiver Jeju",62207,-1,-1,0,15553,0,5,131072,117,5728024,0,222422,0,0,0,0
 "Catch at least 25 fish during a single Abyss Anglers dive, and acquire the Reinforced Joints upgrade.","Abyss Anglers: Depth Grease","Reward: Unlock Depth Grease for purchase from Depthdiver Jeju",62208,-1,-1,0,15553,0,5,131072,118,5728024,0,222424,0,0,0,0
 "Catch at least 500 fish from Abyss Angler dives, and acquire the Depth Grease upgrade.","Abyss Anglers: Pahk Trench Fins","Reward: Unlock Pahk Trench Fins for purchase from Depthdiver Jeju",62209,-1,-1,0,15553,0,10,131072,119,5728024,0,222426,0,0,0,0
@@ -13829,7 +13829,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Collect the Skyriding Glyph at Rumbleskar in The Mantle Vault.","Skyriding Glyphs: Rumbleskar",,62852,-1,-1,0,15462,0,0,1179648,1882,5926319,0,0,0,0,0,0
 "Collect the Skyriding Glyph at Shining Reach in The Mantle Vault.","Skyriding Glyphs: Shining Reach",,62853,-1,-1,0,15462,0,0,1179648,1885,5926319,0,0,0,0,0,0
 "Collect the Skyriding Glyph at The Bleedout in The Mantle Vault.","Skyriding Glyphs: The Bleedout",,62854,-1,-1,0,15462,0,0,1179648,1886,5926319,0,0,0,0,0,0
-"Collect the Skyriding Glyph at the Mantle Vents in The Mantle Vault.","Skyriding Glyphs: The Mantle Vents",,62855,-1,-1,0,15462,0,0,1179648,1889,5926319,0,0,0,0,0,0
+"Collect the Skyriding Glyph at the Eastern Conduits in The Mantle Vault.","Skyriding Glyphs: The Eastern Conduits",,62855,-1,-1,0,15462,0,0,1179648,1889,5926319,0,0,0,0,0,0
 "Collect the Skyriding Glyph at Darkwell Terminus in The Mantle Vault.","Skyriding Glyphs: Darkwell Terminus",,62856,-1,-1,0,15462,0,0,1179648,1890,5926319,0,0,0,0,0,0
 "[DNT] Tracking achievement for acquiring 10 moths.","[DNT] Moth Hunt - 10 Moths Acquired",,62857,-1,-1,0,15553,0,0,1179648,156,136243,0,225817,0,0,0,0
 "[DNT] Tracking achievement for acquiring 20 moths.","[DNT] Moth Hunt - 20 Moths Acquired",,62858,-1,-1,0,15553,0,0,1179648,157,136243,0,225938,0,0,0,0
@@ -13883,7 +13883,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Dissipate 5 Storms in Naigtal in Heroic World Tier.","Heroic Climate Strange: Naigtal",,62919,-1,-1,0,15610,0,5,131072,46,775461,0,227826,0,0,0,0
 "Win 50 Solo Shuffle rounds as a Healer at or above Rival I during Midnight Season 2.","Battle Mender: Midnight Season 2","Reward: Seasonal Character Title",62921,-1,-1,0,15270,0,0,145408,10,236249,0,227888,0,0,0,0
 "End Midnight Season 2 in the top 0.1% of the 3v3 arena ladder (requires 150 games won in Midnight Season 2.","Venomous Gladiator: Midnight Season 2","Character Title: Venomous Gladiator",62922,-1,-1,0,15270,0,0,14336,301,236540,0,0,0,0,0,0
-"End Midnight Season 1 in the top 0.1% of the Solo Shuffle ladder (requires 50 games won in Midnight Season 2).","Venomous Legend: Midnight Season 2","Character Title: Venomous Legend",62923,-1,-1,0,15270,0,0,14336,308,236540,0,0,0,0,0,0
+"End Midnight Season 2 in the top 0.1% of the Solo Shuffle ladder (requires 50 games won in Midnight Season 2).","Venomous Legend: Midnight Season 2","Character Title: Venomous Legend",62923,-1,-1,0,15270,0,0,14336,308,236540,0,0,0,0,0,0
 "End Midnight Season 2 in the top 0.1% of the Rated Battleground Blitz ladder (requires 50 games won in Midnight Season 2).","Venomous Marshal: Midnight Season 2","Character Title: Venomous Marshal",62924,-1,1,0,15270,0,0,14336,317,236540,0,0,0,0,0,0
 "End Midnight Season 2 in the top 0.1% of the Rated Battleground Blitz ladder (requires 50 games won in Midnight Season 2).","Venomous Warlord: Midnight Season 2","Character Title: Venomous Warlord",62925,-1,0,0,15270,0,0,14336,320,236540,0,0,0,0,0,0
 "Earn the rank of Combatant I during Midnight Season 2.","Combatant I: Midnight Season 2","Seasonal Character Title: Combatant",62926,-1,-1,0,15270,0,0,14336,550,236543,0,227918,0,0,0,0
@@ -13914,8 +13914,8 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "End Midnight Mythic+ Season 1 with a Mythic+ Rating in the top 1% of all players in your region.","Umbral Champion: Midnight Season 1","Mount: Umbral Ashes",63104,-1,-1,0,15272,0,0,14336,199,618859,277192,228537,0,0,0,0
 "Complete the Prey Journey before Midnight: Season 1 ends.","Big Prey Hunter (Season 1)",,63164,-1,-1,0,81,0,0,133120,2,7493985,0,228804,0,0,0,0
 "Earn 1000 honor in the Coiled Isle while in War Mode.","Tour of Duty: The Coiled Isle","Toy: Ula'tek's Sssacrificial Rain",63167,-1,-1,0,15283,0,10,131072,21,7578705,0,228806,0,0,0,0
-"Find and open all Sturdy Chests hidden in Gnarldor Isle.","Gnarldor Isle Discoveries",,63170,-1,-1,0,15571,0,5,131200,39,4203076,0,228815,0,0,0,0
-"Find and open all Sturdy Chests hidden in The Ring of Glory.","The Ring of Glory Discoveries",,63171,-1,-1,0,15571,0,5,131200,41,4203076,0,228820,0,0,0,0
+"Find and open all Sturdy Chests hidden in Gnarldor Isle.","Gnarldor Isle Discoveries",,63170,-1,-1,0,15571,0,5,131200,40,4203076,0,228815,0,0,0,0
+"Find and open all Sturdy Chests hidden in The Ring of Glory.","The Ring of Glory Discoveries",,63171,-1,-1,0,15571,0,5,131200,42,4203076,0,228820,0,0,0,0
 "Complete the following advanced studies for Lady Darkglen.","Advanced Ritual Site Studies",,63182,-1,-1,0,15608,0,10,0,51,458721,0,228853,0,0,0,0
 "Defeat all of the rare creatures found in the Mantle Vault.","One for the Mantle","Decor Reward: Titan Forge",63209,-1,-1,0,15553,0,10,132096,2,3015742,0,228891,0,0,0,0
 "Aid the Radiant Core by completing the following achievements in the Mantle Vault.","Journey to the Center of Azeroth","Mount: Bloodgem Hunter",63214,-1,-1,0,15553,0,20,131072,18,8452459,291498,228922,0,0,0,0
@@ -13993,10 +13993,10 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Collect the Skyriding Glyph at the Gate of the Serpent's Eye in the Coiled Isles.","Skyriding Glyphs: Gate of the Serpent's Eye",,63430,-1,-1,0,15462,0,0,1179648,1892,5926319,0,0,0,0,0,0
 "Collect all of the following types of offerings from Ofi's Cauldron.","Mysterious Mix Master","Decor Reward: Mysterious Voodoo Mask",63432,-1,-1,0,15553,0,5,132096,51,133778,0,230409,0,0,0,0
 "Complete the Delver's Journey before Midnight: Season 2 ends.","Midnight: Journey's End (Season 2)",,63433,-1,-1,0,15531,0,0,133120,44,6025441,0,230426,0,0,0,0
-"Raise delve companion Valeera to level 70.","Buddy System VII: Valeera",,63434,-1,-1,40461,15571,0,10,131072,53,236568,0,230430,0,0,0,0
-"Raise delve companion Valeera to level 80.","Buddy System VIII: Valeera",,63435,-1,-1,41537,15571,0,10,131072,54,236569,0,230428,0,0,0,0
-"Complete each story variant of The Ring of Glory.","The Ring of Glory Stories",,63436,-1,-1,0,15571,0,5,131072,34,6999168,0,230515,0,0,0,0
-"Complete each story variant of Gnarldor Isle.","Gnarldor Isle Stories",,63437,-1,-1,0,15571,0,5,131072,35,6999168,0,230511,0,0,0,0
+"Raise delve companion Valeera to level 70.","Buddy System VII: Valeera",,63434,-1,-1,0,15571,0,10,131072,54,236568,0,230430,0,0,0,0
+"Raise delve companion Valeera to level 80.","Buddy System VIII: Valeera",,63435,-1,-1,41537,15571,0,10,131072,55,236569,0,230428,0,0,0,0
+"Complete each story variant of The Ring of Glory.","The Ring of Glory Stories",,63436,-1,-1,0,15571,0,5,131072,35,6999168,0,230515,0,0,0,0
+"Complete each story variant of Gnarldor Isle.","Gnarldor Isle Stories",,63437,-1,-1,0,15571,0,5,131072,36,6999168,0,230511,0,0,0,0
 ,"Gnarldor Isle clears",,63438,-1,-1,0,15572,0,0,1,11,136243,0,230531,0,0,0,0
 ,"The Ring of Glory clears",,63439,-1,-1,0,15572,0,0,1,12,136243,0,230533,0,0,0,0
 ,"Venomfall Deeps clears",,63440,-1,-1,0,15572,0,0,1,15,136243,0,230523,0,0,0,0
@@ -14360,7 +14360,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Punt 100 tree attackers during the neighborhood tree defense activity.","Sockin' Around the Winter Veil Tree",,64369,-1,-1,0,156,0,10,131072,28,6712972,0,236745,0,0,0,0
 "Get pummeled 10 times by a Rotten Pummeler during the neighborhood tree defense activity.","Season's Beatings",,64370,-1,-1,0,156,0,10,131072,29,574568,0,236747,0,0,0,0
 "Complete the neighborhood tree defense activity.",Tree-fense,,64372,-1,-1,0,156,0,10,131072,30,7539550,0,236751,0,0,0,0
-"Find and open all Sturdy Chests hidden in Coreway Descent.","Coreway Descent Discoveries",,64379,-1,-1,0,15571,0,5,131200,40,4203076,0,236764,0,0,0,0
+"Find and open all Sturdy Chests hidden in Coreway Descent.","Coreway Descent Discoveries",,64379,-1,-1,0,15571,0,5,131200,41,4203076,0,236764,0,0,0,0
 "[DNT] Defeat Kindo'jan in the Labyrinth on Tier 11 without any other players in your party during Midnight Season 2.","[DNT] Let Me Solo Him: Kindo'jan (copy)","Reward: Loa-Blessed Wayfarer",64380,-1,-1,0,15531,0,0,1179652,32,8269989,283363,236817,0,0,0,0
 "[DNT] Defeat Kindo'jan in the Labyrinth on Tier 11 without any other players in your party during Midnight Season 2.","[DNT] Let Me Solo Him: Kindo'jan (copy) (copy)","Reward: Loa-Blessed Wayfarer",64384,-1,-1,0,15531,0,0,1179652,33,8269989,280820,236819,0,0,0,0
 ,"<DNT> Vendor - Champion Cache",,64385,-1,-1,0,15631,0,0,1179648,34,136243,0,236847,0,0,0,0
@@ -14422,8 +14422,8 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Complete a puzzle in the Tales of the Storyteller.","A Puzzling Tale Reward","Traveling Raven: Voidlight Marl Prism",64446,-1,-1,0,15631,0,0,131076,3,5948083,0,236932,0,0,0,0
 ,"Twilight Combatant",,64450,-1,0,0,15270,0,0,1179648,98,236538,0,236911,0,0,0,0
 ,"Twilight Combatant",,64451,-1,1,0,15270,0,0,1179648,101,236538,0,236913,0,0,0,0
-"Complete each story variant of Coreway Descent.","Coreway Descent Stories",,64452,-1,-1,0,15571,0,5,131072,36,8503564,0,236969,0,0,0,0
-"Raise delve companion Valeera to level 100.","Buddy System X: Valeera",,64454,-1,-1,64463,15571,0,10,131072,56,1033987,0,236990,0,0,0,0
+"Complete each story variant of Coreway Descent.","Coreway Descent Stories",,64452,-1,-1,0,15571,0,5,131072,37,8503564,0,236969,0,0,0,0
+"Raise delve companion Valeera to level 100.","Buddy System X: Valeera",,64454,-1,-1,64463,15571,0,10,131072,57,1033987,0,236990,0,0,0,0
 "Defeat Astalor's Anguish in his lair during Midnight Season 3.","My Anguished Nemesis","Reward: Anguish-Touched Delving Keg",64455,-1,-1,0,15531,0,0,14336,17,7834845,0,236997,0,0,0,0
 "Defeat Astalor's Anguish in his lair on Tier ?? during Midnight Season 3.","Preying on the Strong","Title: the Anguished",64456,-1,-1,0,15531,0,0,14336,24,7493985,0,237000,0,0,0,0
 "Defeat Astalor's Anguish in his lair on Tier ?? without any other players in your party during Midnight Season 3.","Let Me Solo Him: Astalor's Anguish","Reward: Primeval Azerite Golem",64457,-1,-1,0,15531,0,0,14336,30,8655391,0,237002,0,0,0,0
@@ -14431,7 +14431,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Complete the Delver's Journey before Midnight: Season 3 ends.","Midnight: Journey's End (Season 3)",,64459,-1,-1,0,15531,0,0,133120,45,6025441,0,237006,0,0,0,0
 ,"The Letting Chamber clears",,64460,-1,-1,0,15572,0,0,1,16,136243,0,237008,0,0,0,0
 ,"Coreway Descent clears",,64461,-1,-1,0,15572,0,0,1,13,136243,0,237010,0,0,0,0
-"Raise delve companion Valeera to level 80.","Buddy System IX: Valeera",,64463,-1,-1,63435,15571,0,10,131072,55,236569,0,237052,0,0,0,0
+"Raise delve companion Valeera to level 90.","Buddy System IX: Valeera",,64463,-1,-1,63435,15571,0,10,131072,56,614740,0,237052,0,0,0,0
 "Find and hear all the stories throughout the Storyteller's Tales.","Stories Shared","Traveling Raven: Hexed Tiny Tome",64464,-1,-1,0,15631,0,0,131076,13,7815705,0,237164,0,0,0,0
 "Complete all Storyteller Tales and the Final Confrontation on any Difficulty.","The Tale Complete","Traveling Raven: Wood-Cursed Hearthstone",64465,-1,-1,0,15631,0,0,131076,22,4497561,0,237169,0,0,0,0
 "Defeat Vixilath after arming both Titanstrike Cannons with munitions simultaneously, then allowing them to cool down without firing in The Worldcore on Normal difficulty or higher.","The Guns... They've Stopped",,64473,3051,-1,0,15566,0,10,0,83,7137560,0,237208,0,0,0,0
@@ -14474,7 +14474,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 ,"Xal'atath (Normal The Worldcore)",,64514,3051,-1,0,15542,0,0,1,144,136243,0,237404,0,0,0,0
 ,"Xal'atath (Heroic The Worldcore)",,64515,3051,-1,0,15542,0,0,1,145,136243,0,237406,0,0,0,0
 ,"Xal'atath (Mythic The Worldcore)",,64516,3051,-1,0,15542,0,0,1,146,136243,0,237408,0,0,0,0
-"Complete the raid achievements listed below.","Glory of the Worldcore Raider",,64518,-1,-1,0,168,0,25,143360,70,8572854,0,237415,0,0,0,0
+"Complete the raid achievements listed below.","Glory of the Worldcore Raider","Mount: Discordant Core Drake",64518,-1,-1,0,168,0,25,143360,70,8572854,277520,237415,0,0,0,0
 "Defeat the following bosses in The Wolrdcore on Normal difficulty or higher while in a guild group.","The Worldcore Guild Run",,64519,3051,-1,0,15570,0,10,61440,25,8572854,0,237418,0,0,0,0
 "Defeat the following bosses in The Wolrdcore on Heroic difficulty or higher while in a guild group.","Heroic: The Worldcore Guild Run",,64520,3051,-1,0,15570,0,10,61440,26,8572854,0,237427,0,0,0,0
 "Defeat Xal'atath in The Wolrdcore on Mythic difficulty while in a guild group.","Mythic: Xal'atath Guild Run",,64521,3051,-1,0,15570,0,10,61440,27,8572854,0,237436,0,0,0,0
@@ -14491,7 +14491,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Defeat Xal'atath in The Worldcore on Mythic difficulty.","Mythic: Xal'atath","Title: Savior of the Worldcore",64532,3051,-1,0,15566,0,10,0,81,8593048,0,237482,0,0,0,0
 ,"[DNT] Illusion: Twilight",,64554,-1,-1,0,95,0,0,1179648,3,136243,0,237494,0,0,0,0
 "Defeat the following bosses that obstruct access to the Worldsoul within The Worldcore.","Thraegar's Breach",,64556,3051,-1,0,15566,0,10,131072,67,2065610,0,237499,0,0,0,0
-"Defeat the following bosses intercepting the defense systems within The Worldcore.","Path of the Watcher",,64557,3051,-1,0,15566,0,10,131072,68,7137560,0,237500,0,0,0,0
+"Defeat the following bosses intercepting the defense systems within The Worldcore.","Path of the Watcher",,64557,3051,-1,0,15566,0,10,131072,68,2000853,0,237500,0,0,0,0
 "Defeat the following bosses disrupting order within The Worldcore.","Seat of the Architect",,64558,3051,-1,0,15566,0,10,131072,69,8516132,0,237501,0,0,0,0
 "Defeat Xal'atath within The Worldcore.",Midnight,,64559,3051,-1,0,15566,0,10,131072,70,8593048,0,237502,0,0,0,0
 "Defeat Xal'atath in The Worldcore on Heroic difficulty or higher, during Midnight Season 3.","Ahead of the Curve: Xal'atath",,64560,3051,-1,0,15271,0,0,6144,104,8593048,0,237537,0,0,0,0
@@ -14503,33 +14503,32 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Complete one of the achievements or feats of strength listed below:","Core Couture","Reward: Eternal Origination Matrix",64591,-1,-1,0,15259,0,10,131072,63,8593048,0,237700,0,0,0,0
 ,"<DNT> Azerocky Pet Tracking",,64592,-1,-1,0,15547,0,0,1179648,33,136243,0,237736,0,0,0,0
 "[DNT] Unlocks Blood Elf Red Eyes Character Customization","[DNT] Blood Elf Anguish Eyes Unlock",,64593,-1,-1,0,15605,0,0,3276800,71,136243,0,237739,0,0,0,0
-"Complete each of the Radiant Screams achievements below.","Radiant Screams: Memories Awoken",,64594,-1,-1,0,15553,0,0,0,167,136243,0,0,0,0,0,0
-"Complete each of the Radiant Screams achievements below.","Radiant Screams: Thorough Examinations","Reward: Unlock Ensemble: Shadowlord's Vestments for purchase from Surveyor Drazein",64595,-1,-1,0,15553,0,0,0,169,136243,0,0,0,0,0,0
-"Complete each of the Radiant Screams achievements below.","Radiant Screams: Wounds Excised","Reward: Unlock Ensemble: Annhilator's Armor for purchase from Surveyor Drazein",64596,-1,-1,0,15553,0,0,0,170,136243,0,0,0,0,0,0
-"Seal 10 Radiant Wounds.","Radiant Screams: Fresh Incision","Reward: Unlock Azerite Crystal Rocks for purchase from Surveyor Drazein",64597,-1,-1,0,15553,0,0,0,172,136243,0,0,0,0,0,0
-"Seal 50 Radiant Wounds.","Radiant Screams: Halt the Outbreak","Reward: Unlock Large Azerite Shards for purchase from Surveyor Drazein",64598,-1,-1,0,15553,0,0,0,173,136243,0,0,0,0,0,0
-"Seal 5 Greater Radiant Wounds.","Radiant Screams: Contaminant Quarantine","Reward: Unlock Azerite Crystal Rubble for purchase from Surveyor Drazein",64599,-1,-1,0,15553,0,0,0,174,136243,0,0,0,0,0,0
-"Seal 25 Greater Radiant Wounds.","Radiant Screams: Contaminant Eradication","Reward: Unlock Small Azerite Wound for purchase from Surveyor Drazein",64600,-1,-1,0,15553,0,0,0,175,136243,0,0,0,0,0,0
-"Complete the Radiant Screams event 3 times.","Radiant Screams: Bloodletting Required","Reward: Unlock Azerite Crystal Cluster for purchase from Surveyor Drazein",64601,-1,-1,0,15553,0,0,0,176,136243,0,0,0,0,0,0
-"Complete the Radiant Screams event 10 times.","Radiant Screams: Mithridatism","Reward: Unlock Large Azerite Wound for purchase from Surveyor Drazein",64602,-1,-1,0,15553,0,0,0,177,136243,0,0,0,0,0,0
-"Defeat Aranoc 3 times.","Radiant Screams: Underlying Condition",,64603,-1,-1,0,15553,0,0,0,178,136243,0,0,0,0,0,0
-"Complete the quest Screams in the Darkness.","Radiant Screams: The First Cut",,64604,-1,-1,0,15553,0,0,0,180,136243,0,0,0,0,0,0
-"Encounter and defeat every type of Elemental, Humanoid, and Titan memory from a Radiant Scream.","Radiant Screams: Pain of Wounds",,64605,-1,-1,0,15553,0,0,0,182,136243,0,0,0,0,0,0
-"Pulverize 100 chunks of Radiant Shards and Spires.","Radiant Screams: Pain of Plaque",,64606,-1,-1,0,15553,0,0,0,183,136243,0,0,0,0,0,0
-"Return 25 Radiant Essence back to a Radiant Wound from the sky.","Radiant Screams: Pain of Heights",,64607,-1,-1,0,15553,0,0,0,184,136243,0,0,0,0,0,0
-"Stomp out 100 Discordant Azerite from Radiant Screams.","Radiant Screams: Pain of Boils",,64608,-1,-1,0,15553,0,0,0,185,136243,0,0,0,0,0,0
-"Shove Radiant Orbs, Stones, and Boulders 1000 yards on their way back to Radiant Wounds.","Radiant Screams: Pain of Strain",,64609,-1,-1,0,15553,0,0,0,186,136243,0,0,0,0,0,0
-"Collect and return 200 Isolated Globs to Radiant Wounds.","Radiant Screams: Pain of Clot",,64610,-1,-1,0,15553,0,0,0,187,136243,0,0,0,0,0,0
-"Acquire 50 stacks of Radiant Speed by capturing Discordant Runaways for Radiant Wounds.","Radiant Screams: Pain of Fatigue",,64611,-1,-1,0,15553,0,0,0,188,136243,0,0,0,0,0,0
-"Reclaim 500 Treasured Memories from Remembrance Robbers.","Radiant Screams: Pain of Hunger",,64612,-1,-1,0,15553,0,0,0,189,136243,0,0,0,0,0,0
-"Dissect Gargantuan and Hefty Essence 50 times for a Radiant Wound.","Radiant Screams: Pain of Change",,64613,-1,-1,0,15553,0,0,0,190,136243,0,0,0,0,0,0
-"Accept defeat from the enemy who knows you best.","Radiant Screams: Pain of Self",,64614,-1,-1,0,15553,0,0,0,191,136243,0,0,0,0,0,0
-"Relink a Wound with Radiance 100 times.","Radiant Screams: Pain of Weakness",,64615,-1,-1,0,15553,0,0,0,192,136243,0,0,0,0,0,0
-"Complete all of the Radiant Screams achievements listed below.","Radiant Screams: Mitigate the Pain","Reward: Unlock Ruby Rockborer for purchase from Surveyor Drazein",64616,-1,-1,0,15553,0,0,0,181,136243,0,0,0,0,0,0
-"Complete each of the Radiant Screams achievements below.
-[Complete all achievements]","Radiant Screams: The All Purpose Medicine","Title: Scream Queen/King",64617,-1,-1,0,15553,0,0,0,171,136243,0,0,0,0,0,0
-"Complete each of the Radiant Screams achievements below.","Radiant Screams: Its Name is Known","Reward: Unlock Radiant Woundshard for purchase from Surveyor Drazein",64618,-1,-1,0,15553,0,0,0,168,136243,0,0,0,0,0,0
-"Defeat Aranoc 10 times.","Radiant Screams: Debilitation Enduring","Reward: Unlock Crystalwing Screecher for purchase from Surveyor Drazein",64619,-1,-1,0,15553,0,0,0,179,136243,0,0,0,0,0,0
+"Complete each of the Radiant Screams achievements below.","Radiant Screams: Memories Awoken",,64594,-1,-1,0,15553,0,0,131072,167,895888,0,238544,0,0,0,0
+"Complete each of the Radiant Wound types.","Radiant Screams: Thorough Examinations","Reward: Unlock Ensemble: Shadowlord's Vestments for purchase from Surveyor Drazein",64595,-1,-1,0,15553,0,0,131072,170,7548928,0,238565,0,0,0,0
+"Slay every Echo of Torment that Greater Radiant Wounds can bring forth.","Radiant Screams: Wounds Excised","Reward: Unlock Ensemble: Annhilator's Armor for purchase from Surveyor Drazein",64596,-1,-1,0,15553,0,0,131072,171,5927645,0,238549,0,0,0,0
+"Seal 10 Radiant Wounds.","Radiant Screams: Fresh Incision","Reward: Unlock Azerite Crystal Rocks for purchase from Surveyor Drazein",64597,-1,-1,0,15553,0,0,131072,173,2967100,0,238450,0,0,0,0
+"Seal 50 Radiant Wounds.","Radiant Screams: Halt the Outbreak","Reward: Unlock Large Azerite Shards for purchase from Surveyor Drazein",64598,-1,-1,0,15553,0,0,131072,174,3015740,0,238452,0,0,0,0
+"Seal 5 Greater Radiant Wounds.","Radiant Screams: Contaminant Quarantine","Reward: Unlock Azerite Crystal Rubble for purchase from Surveyor Drazein",64599,-1,-1,0,15553,0,0,131072,175,2065601,0,238454,0,0,0,0
+"Seal 25 Greater Radiant Wounds.","Radiant Screams: Contaminant Eradication","Reward: Unlock Small Azerite Wound for purchase from Surveyor Drazein",64600,-1,-1,0,15553,0,0,131072,176,3015741,0,238456,0,0,0,0
+"Complete the Radiant Screams event 3 times.","Radiant Screams: Bloodletting Required","Reward: Unlock Azerite Crystal Cluster for purchase from Surveyor Drazein",64601,-1,-1,0,15553,0,0,131072,177,2967107,0,238458,0,0,0,0
+"Complete the Radiant Screams event 10 times.","Radiant Screams: Mithridatism","Reward: Unlock Large Azerite Wound for purchase from Surveyor Drazein",64602,-1,-1,0,15553,0,0,131072,178,2967105,0,238460,0,0,0,0
+"Defeat Aranoc 3 times.","Radiant Screams: Underlying Condition",,64603,-1,-1,0,15553,0,0,131072,179,8469910,0,238462,0,0,0,0
+"Complete the quest Screams in the Darkness.","Radiant Screams: The First Cut",,64604,-1,-1,0,15553,0,0,131072,172,7569526,0,238466,0,0,0,0
+"Encounter and defeat every type of Elemental, Humanoid, and Titan memory from a Radiant Scream.","Radiant Screams: Pain of Wounds",,64605,-1,-1,0,15553,0,0,0,182,429382,0,238468,0,0,0,0
+"Pulverize 500 chunks of Radiant Shards, Spires, or Living Growths.","Radiant Screams: Pain of Plaque",,64606,-1,-1,0,15553,0,0,131072,183,2032607,0,238478,0,0,0,0
+"Return 50 Radiant Essence back to a Radiant Wound from the sky.","Radiant Screams: Pain of Heights",,64607,-1,-1,0,15553,0,0,131072,184,463835,0,238480,0,0,0,0
+"Stomp out 100 Discordant Azerite from Radiant Screams.","Radiant Screams: Pain of Boils",,64608,-1,-1,0,15553,0,0,131072,185,6035313,0,238494,0,0,0,0
+"Shove Radiant Orbs, Stones, and Boulders 1000 yards on their way back to Radiant Wounds.","Radiant Screams: Pain of Strain",,64609,-1,-1,0,15553,0,0,131072,186,134919,0,238511,0,0,0,0
+"Collect and return 200 Isolated Globs to Radiant Wounds.","Radiant Screams: Pain of Clot",,64610,-1,-1,0,15553,0,0,131072,187,135973,0,238496,0,0,0,0
+"Reach 25 stacks of Radiant Speed by capturing Discordant Runaways for Radiant Wounds.","Radiant Screams: Pain of Fatigue",,64611,-1,-1,0,15553,0,0,131072,188,538536,0,238498,0,0,0,0
+"Reclaim 500 Treasured Memories from Remembrance Robbers.","Radiant Screams: Pain of Envy",,64612,-1,-1,0,15553,0,0,131072,189,7298691,0,238500,0,0,0,0
+"Dissect Gargantuan and Hefty Essence 50 times for a Radiant Wound.","Radiant Screams: Pain of Change",,64613,-1,-1,0,15553,0,0,131072,190,132107,0,238502,0,0,0,0
+"Accept defeat from the enemy who knows you best.","Radiant Screams: Pain of Self",,64614,-1,-1,0,15553,0,0,131072,191,1385910,0,238506,0,0,0,0
+"Relink a Wound with Radiance 100 times.","Radiant Screams: Pain of Weakness",,64615,-1,-1,0,15553,0,0,131072,192,8469897,0,238504,0,0,0,0
+"Complete all of the Radiant Screams achievements listed below.","Radiant Screams: Mitigate the Pain","Reward: Unlock Ruby Rockborer for purchase from Surveyor Drazein",64616,-1,-1,0,15553,0,0,131072,181,135976,0,238520,0,0,0,0
+"Complete each of the Radiant Screams achievements below.","Radiant Screams: The All-Purpose Medicine","Title: Scream Queen/King",64617,-1,-1,0,15553,0,0,131072,169,135919,0,238589,0,0,0,0
+"Complete each of the Radiant Screams achievements below.","Radiant Screams: Its Name is Known","Reward: Unlock Radiant Woundshard for purchase from Surveyor Drazein",64618,-1,-1,0,15553,0,0,131072,168,2967107,0,238532,0,0,0,0
+"Defeat Aranoc 10 times.","Radiant Screams: Debilitation Enduring","Reward: Unlock Crystalwing Screecher for purchase from Surveyor Drazein",64619,-1,-1,0,15553,0,0,131072,180,8469907,0,238464,0,0,0,0
 "Successfully complete a delve with at least one of Astalor's Challenges active.","Agonizing Challenge I",,64620,-1,-1,0,15531,0,0,14336,8,7493985,0,237821,0,0,0,0
 "Successfully complete a delve with at least two of Astalor's Challenges active.","Agonizing Challenge II",,64621,-1,-1,64620,15531,0,0,14336,9,7493985,0,237827,0,0,0,0
 "Successfully complete a delve with at least three of Astalor's Challenges active.","Agonizing Challenge III",,64622,-1,-1,64621,15531,0,0,14336,10,7493985,0,237825,0,0,0,0
@@ -14549,3 +14548,90 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Accomplished one of the following feats during Season 3 of Midnight on your current character:","Midnight Season 3: Eclipse Expert","Item Reward: Crystallized Ordered Manaflux",64723,-1,-1,0,81,0,0,2048,278,8593016,0,238219,0,0,0,0
 "Unlocked your class set bonuses during Midnight Season 3.","Midnight Season 3: Catalyst Unbound","Reward: Ordered Manaflux can drop from additional sources.",64724,-1,-1,0,81,0,0,0,6,971289,0,238250,0,0,0,0
 "Collect all of Azerocky's hats from Radiant Screams.","His Fashion Sense is Radiant",,64735,-1,-1,0,15553,0,10,131072,88,7938545,0,238371,0,0,0,0
+"Complete the following quests in the Mantle Vault.",Boulderdash!,"Decor: Fractalite Pillar",64758,-1,-1,0,15547,0,5,132096,34,1385913,0,238441,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Arcane Mages in your region.","Devouring Champion: Midnight Season 3 (Arcane Mage)","Mount: Netherfire Pegasus",64770,-1,-1,0,15272,0,0,14336,348,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Fire Mages in your region.","Devouring Champion: Midnight Season 3 (Fire Mage)","Mount: Netherfire Pegasus",64771,-1,-1,0,15272,0,0,14336,349,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Frost Mages in your region.","Devouring Champion: Midnight Season 3 (Frost Mage)","Mount: Netherfire Pegasus",64772,-1,-1,0,15272,0,0,14336,350,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Outlaw Rogues in your region.","Devouring Champion: Midnight Season 3 (Outlaw Rogue)","Mount: Netherfire Pegasus",64773,-1,-1,0,15272,0,0,14336,351,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Assassination Rogues in your region.","Devouring Champion: Midnight Season 3 (Assassination Rogue)","Mount: Netherfire Pegasus",64774,-1,-1,0,15272,0,0,14336,352,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Subtlety Rogues in your region.","Devouring Champion: Midnight Season 3 (Subtlety Rogue)","Mount: Netherfire Pegasus",64775,-1,-1,0,15272,0,0,14336,353,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Arms Warriors in your region.","Devouring Champion: Midnight Season 3 (Arms Warrior)","Mount: Netherfire Pegasus",64776,-1,-1,0,15272,0,0,14336,354,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Fury Warriors in your region.","Devouring Champion: Midnight Season 3 (Fury Warrior)","Mount: Netherfire Pegasus",64777,-1,-1,0,15272,0,0,14336,355,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Protection Warriors in your region.","Devouring Champion: Midnight Season 3 (Protection Warrior)","Mount: Netherfire Pegasus",64778,-1,-1,0,15272,0,0,14336,356,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Balance Druids in your region.","Devouring Champion: Midnight Season 3 (Balance Druid)","Mount: Netherfire Pegasus",64779,-1,-1,0,15272,0,0,14336,357,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Feral Druids in your region.","Devouring Champion: Midnight Season 3 (Feral Druid)","Mount: Netherfire Pegasus",64780,-1,-1,0,15272,0,0,14336,358,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Guardian Druids in your region.","Devouring Champion: Midnight Season 3 (Guardian Druid)","Mount: Netherfire Pegasus",64781,-1,-1,0,15272,0,0,14336,359,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Restoration Druids in your region.","Devouring Champion: Midnight Season 3 (Restoration Druid)","Mount: Netherfire Pegasus",64782,-1,-1,0,15272,0,0,14336,360,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Havoc Demon Hunters in your region.","Devouring Champion: Midnight Season 3 (Havoc Demon Hunter)","Mount: Netherfire Pegasus",64783,-1,-1,0,15272,0,0,14336,361,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Vengeance Demon Hunters in your region.","Devouring Champion: Midnight Season 3 (Vengeance Demon Hunter)","Mount: Netherfire Pegasus",64784,-1,-1,0,15272,0,0,14336,362,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Devourer Demon Hunters in your region.","Devouring Champion: Midnight Season 3 (Devourer Demon Hunter)","Mount: Netherfire Pegasus",64785,-1,-1,0,15272,0,0,14336,363,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Holy Priests in your region.","Devouring Champion: Midnight Season 3 (Holy Priest)","Mount: Netherfire Pegasus",64786,-1,-1,0,15272,0,0,14336,364,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Discipline Priests in your region.","Devouring Champion: Midnight Season 3 (Discipline Priest)","Mount: Netherfire Pegasus",64787,-1,-1,0,15272,0,0,14336,365,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Shadow Priests in your region.","Devouring Champion: Midnight Season 3 (Shadow Priest)","Mount: Netherfire Pegasus",64788,-1,-1,0,15272,0,0,14336,366,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Devastation Evokers in your region.","Devouring Champion: Midnight Season 3 (Devastation Evoker)","Mount: Netherfire Pegasus",64789,-1,-1,0,15272,0,0,14336,367,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Preservation Evokers in your region.","Devouring Champion: Midnight Season 3 (Preservation Evoker)","Mount: Netherfire Pegasus",64790,-1,-1,0,15272,0,0,14336,368,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Augmentation Evokers in your region.","Devouring Champion: Midnight Season 3 (Augmentation Evoker)","Mount: Netherfire Pegasus",64791,-1,-1,0,15272,0,0,14336,369,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Affliction Warlocks in your region.","Devouring Champion: Midnight Season 3 (Affliction Warlock)","Mount: Netherfire Pegasus",64792,-1,-1,0,15272,0,0,14336,370,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Demonology Warlocks in your region.","Devouring Champion: Midnight Season 3 (Demonology Warlock)","Mount: Netherfire Pegasus",64793,-1,-1,0,15272,0,0,14336,371,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Destruction Warlocks in your region.","Devouring Champion: Midnight Season 3 (Destruction Warlock)","Mount: Netherfire Pegasus",64794,-1,-1,0,15272,0,0,14336,372,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Holy Paladins in your region.","Devouring Champion: Midnight Season 3 (Holy Paladin)","Mount: Netherfire Pegasus",64795,-1,-1,0,15272,0,0,14336,373,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Protection Paladins in your region.","Devouring Champion: Midnight Season 3 (Protection Paladin)","Mount: Netherfire Pegasus",64796,-1,-1,0,15272,0,0,14336,374,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Retribution Paladins in your region.","Devouring Champion: Midnight Season 3 (Retribution Paladin)","Mount: Netherfire Pegasus",64797,-1,-1,0,15272,0,0,14336,375,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Beast Mastery Hunters in your region.","Devouring Champion: Midnight Season 3 (Beast Mastery Hunter)","Mount: Netherfire Pegasus",64798,-1,-1,0,15272,0,0,14336,376,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Marksmanship Hunters in your region.","Devouring Champion: Midnight Season 3 (Marksmanship Hunter)","Mount: Netherfire Pegasus",64799,-1,-1,0,15272,0,0,14336,377,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Survival Hunters in your region.","Devouring Champion: Midnight Season 3 (Survival Hunter)","Mount: Netherfire Pegasus",64800,-1,-1,0,15272,0,0,14336,378,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Frost Death Knights in your region.","Devouring Champion: Midnight Season 3 (Frost Death Knight)","Mount: Netherfire Pegasus",64801,-1,-1,0,15272,0,0,14336,379,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Blood Death Knights in your region.","Devouring Champion: Midnight Season 3 (Blood Death Knight)","Mount: Netherfire Pegasus",64802,-1,-1,0,15272,0,0,14336,380,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Unholy Death Knights in your region.","Devouring Champion: Midnight Season 3 (Unholy Death Knight)","Mount: Netherfire Pegasus",64803,-1,-1,0,15272,0,0,14336,381,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Brewmaster Monks in your region.","Devouring Champion: Midnight Season 3 (Brewmaster Monk)","Mount: Netherfire Pegasus",64804,-1,-1,0,15272,0,0,14336,382,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Windwalker Monks in your region.","Devouring Champion: Midnight Season 3 (Windwalker Monk)","Mount: Netherfire Pegasus",64805,-1,-1,0,15272,0,0,14336,383,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Mistweaver Monks in your region.","Devouring Champion: Midnight Season 3 (Mistweaver Monk)","Mount: Netherfire Pegasus",64806,-1,-1,0,15272,0,0,14336,384,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Elemental Shamans in your region.","Devouring Champion: Midnight Season 3 (Elemental Shaman)","Mount: Netherfire Pegasus",64807,-1,-1,0,15272,0,0,14336,385,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Enhancement Shamans in your region.","Devouring Champion: Midnight Season 3 (Enhancement Shaman)","Mount: Netherfire Pegasus",64808,-1,-1,0,15272,0,0,14336,386,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 1% of Restoration Shamans in your region.","Devouring Champion: Midnight Season 3 (Restoration Shaman)","Mount: Netherfire Pegasus",64809,-1,-1,0,15272,0,0,14336,387,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 0.1% of all players in your region.","Devouring Hero: Midnight Season 3","Title: The Devouring Hero",64810,-1,-1,0,15272,0,0,14336,388,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Arcane Mages in your region.","Devouring Arcanist: Midnight Season 3","Title: The Devouring Arcanist",64811,-1,-1,0,15272,0,0,14336,308,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Fire Mages in your region.","Devouring Pyromancer: Midnight Season 3","Title: The Devouring Pyromancer",64812,-1,-1,0,15272,0,0,14336,309,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Frost Mages in your region.","Devouring Cryomancer: Midnight Season 3","Title: The Devouring Cryomancer",64813,-1,-1,0,15272,0,0,14336,310,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Outlaw Rogues in your region.","Devouring Brigand: Midnight Season 3","Title: The Devouring Brigand",64814,-1,-1,0,15272,0,0,14336,311,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Assassination Rogues in your region.","Devouring Assassin: Midnight Season 3","Title: The Devouring Assassin",64815,-1,-1,0,15272,0,0,14336,312,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Subtlety Rogues in your region.","Devouring Shadowblade: Midnight Season 3","Title: The Devouring Shadowblade",64816,-1,-1,0,15272,0,0,14336,313,618859,0,0,0,0,0,0
+"Defeat Forgewatcher Eccutus after deploying and defeating one of his prototype holograms.","Hacking the Mainframe",,64817,3051,-1,0,15566,0,10,0,88,3778581,0,238516,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Arms Warriors in your region.","Devouring Executioner: Midnight Season 3","Title: The Devouring Executioner",64818,-1,-1,0,15272,0,0,14336,314,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Fury Warriors in your region.","Devouring Berserker: Midnight Season 3","Title: The Devouring Berserker",64819,-1,-1,0,15272,0,0,14336,315,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Protection Warriors in your region.","Devouring Bulwark: Midnight Season 3","Title: The Devouring Bulwark",64820,-1,-1,0,15272,0,0,14336,316,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Balance Druids in your region.","Devouring Eclipse: Midnight Season 3","Title: The Devouring Eclipse",64821,-1,-1,0,15272,0,0,14336,317,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Feral Druids in your region.","Devouring Predator: Midnight Season 3","Title: The Devouring Predator",64822,-1,-1,0,15272,0,0,14336,318,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Guardian Druids in your region.","Devouring Warden: Midnight Season 3","Title: The Devouring Warden",64823,-1,-1,0,15272,0,0,14336,319,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Restoration Druids in your region.","Devouring Grovetender: Midnight Season 3","Title: The Devouring Grovetender",64824,-1,-1,0,15272,0,0,14336,320,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Havoc Demon Hunters in your region.","Devouring Chaos: Midnight Season 3","Title: The Devouring Chaos",64825,-1,-1,0,15272,0,0,14336,321,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Vengeance Demon Hunters in your region.","Devouring Dominator: Midnight Season 3","Title: The Devouring Dominator",64826,-1,-1,0,15272,0,0,14336,322,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Devourer Demon Hunters in your region.","Devouring Void: Midnight Season 3","Title: The Devouring Void",64827,-1,-1,0,15272,0,0,14336,323,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Holy Priests in your region.","Devouring Light: Midnight Season 3","Title: The Devouring Light",64828,-1,-1,0,15272,0,0,14336,324,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Discipline Priests in your region.","Devouring Twilight: Midnight Season 3","Title: The Devouring Twilight",64829,-1,-1,0,15272,0,0,14336,325,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Shadow Priests in your region.","Devouring Darkness: Midnight Season 3","Title: The Devouring Darkness",64830,-1,-1,0,15272,0,0,14336,326,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Devastation Evokers in your region.","Devouring Destroyer: Midnight Season 3","Title: The Devouring Destroyer",64831,-1,-1,0,15272,0,0,14336,327,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Preservation Evokers in your region.","Devouring Dreamer: Midnight Season 3","Title: The Devouring Dreamer",64832,-1,-1,0,15272,0,0,14336,328,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Augmentation Evokers in your region.","Devouring Chronomancer: Midnight Season 3","Title: The Devouring Chronomancer",64833,-1,-1,0,15272,0,0,14336,329,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Affliction Warlocks in your region.","Devouring Defiler: Midnight Season 3","Title: The Devouring Defiler",64834,-1,-1,0,15272,0,0,14336,330,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Demonology Warlocks in your region.","Devouring Tyrant: Midnight Season 3","Title: The Devouring Tyrant",64835,-1,-1,0,15272,0,0,14336,331,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Destruction Warlocks in your region.","Devouring Hellfire: Midnight Season 3","Title: The Devouring Hellfire",64836,-1,-1,0,15272,0,0,14336,332,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Holy Paladins in your region.","Devouring Radiance: Midnight Season 3","Title: The Devouring Radiance",64837,-1,-1,0,15272,0,0,14336,333,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Protection Paladins in your region.","Devouring Bastion: Midnight Season 3","Title: The Devouring Bastion",64838,-1,-1,0,15272,0,0,14336,334,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Retribution Paladins in your region.","Devouring Crusader: Midnight Season 3","Title: The Devouring Crusader",64839,-1,-1,0,15272,0,0,14336,335,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Beast Mastery Hunters in your region.","Devouring Stampede: Midnight Season 3","Title: The Devouring Stampede",64840,-1,-1,0,15272,0,0,14336,336,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Marksmanship Hunters in your region.","Devouring Sharpshooter: Midnight Season 3","Title: The Devouring Sharpshooter",64841,-1,-1,0,15272,0,0,14336,337,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Survival Hunters in your region.","Devouring Survivalist: Midnight Season 3","Title: The Devouring Survivalist",64842,-1,-1,0,15272,0,0,14336,338,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Frost Death Knights in your region.","Devouring Winter: Midnight Season 3","Title: The Devouring Winter",64843,-1,-1,0,15272,0,0,14336,339,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Blood Death Knights in your region.","Devouring Revenant: Midnight Season 3","Title: The Devouring Revenant",64844,-1,-1,0,15272,0,0,14336,340,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Unholy Death Knights in your region.","Devouring Pestilence: Midnight Season 3","Title: The Devouring Pestilence",64845,-1,-1,0,15272,0,0,14336,341,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Brewmaster Monks in your region.","Devouring Ox: Midnight Season 3","Title: The Devouring Ox",64846,-1,-1,0,15272,0,0,14336,342,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Windwalker Monks in your region.","Devouring Tiger: Midnight Season 3","Title: The Devouring Tiger",64847,-1,-1,0,15272,0,0,14336,343,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Mistweaver Monks in your region.","Devouring Crane: Midnight Season 3","Title: The Devouring Crane",64848,-1,-1,0,15272,0,0,14336,344,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Elemental Shamans in your region.","Devouring Elementalist: Midnight Season 3","Title: The Devouring Elementalist",64849,-1,-1,0,15272,0,0,14336,345,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Enhancement Shamans in your region.","Devouring Tempest: Midnight Season 3","Title: The Devouring Tempest",64850,-1,-1,0,15272,0,0,14336,346,618859,0,0,0,0,0,0
+"End Midnight Mythic+ Season 3 with a Mythic+ Rating in the top 5% of Restoration Shamans in your region.","Devouring Spiritwalker: Midnight Season 3","Title: The Devouring Spiritwalker",64851,-1,-1,0,15272,0,0,14336,347,618859,0,0,0,0,0,0
+"Read all of the Carved Slab entries found in Coreway Descent.","Core Carver",,64852,-1,-1,0,15571,0,5,131072,2,441145,0,238603,0,0,0,0
+"Work with Alonsus Faol and complete the Forsaken paladin quest line.","Order of the Martyr",,64854,-1,-1,0,15547,0,5,131072,35,134916,0,238617,0,0,0,0
+"Guide Keeta and complete the Darkspear paladin quest line.","Different Beginnings",,64855,-1,-1,0,15547,0,5,131072,36,236455,0,238619,0,0,0,0
+"Assist Amara and complete the Kaldorei paladin quest line.","Forging Their Own Path",,64856,-1,-1,0,15547,0,5,131072,37,236449,0,238621,0,0,0,0

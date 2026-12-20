@@ -25601,6 +25601,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 35392,"Slave Watcher Crushto",35389,1,0,25035,0,0
 35393,"6.0 Dungeon - Iron Docks (Challenge)",0,0,4,0,0,0
 35394,"Fleshrender Nok'gar",35393,1,0,25108,0,0
+35395,"Enemy Forces",35393,908,9,0,4,0
 35396,,35395,15,0,26351,18,0
 35397,Auchindoun,0,0,4,0,0,0
 35398,"Vigilant Kaathar",35397,1,0,25102,0,0
@@ -65606,7 +65607,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 84679,"Tyrande found",84678,1,0,47819,0,2080
 84681,"Consuming Maws cleansed",83584,7,5,0,0,10240
 84975,,66990,14,0,48019,7,1
-84977,,66974,14,0,48019,7,1
 84682,"9.0 Dungeon - Sanguine Depths - Catacomb Dungeon (Normal)",0,0,4,0,0,0
 84683,"Kryxis the Voracious defeated",84682,1,0,47820,0,0
 84684,"Executor Tarvold defeated",84682,1,0,47821,1,0
@@ -65822,6 +65822,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 84972,,67022,14,0,48019,7,1
 84973,,67030,14,0,48019,7,1
 84974,,67038,14,0,48019,7,1
+84977,,66974,14,0,48019,7,1
 84978,,66966,14,0,48019,7,1
 84979,,66958,14,0,48019,7,1
 84980,,67006,14,0,48019,7,1
@@ -66054,7 +66055,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 85246,"9.0 Bastion - Level Up - 06 - Courage - 07b - Defeat Amarth - GJC",0,0,4,0,0,4096
 85247,"Amarth the Harvester defeated",85246,1,0,48156,0,0
 86091,,86062,0,0,48640,28,0
-86092,,86062,0,0,48641,29,0
 85248,"9.0 Bastion - Level Up - 06 - Courage - 07b - Defeat Xanzor - GJC",0,0,4,0,0,4096
 85249,"Nalthor the Rimebinder slain",85248,1,0,48157,0,0
 85255,"Apprentice Riding achievement",85254,1,0,48170,0,0
@@ -66680,6 +66680,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 86088,,86062,0,0,48637,25,0
 86089,,86062,0,0,48638,26,0
 86090,,86062,0,0,48639,27,0
+86092,,86062,0,0,48641,29,0
 86093,,86062,0,0,48642,30,0
 86094,,86062,0,0,48643,31,0
 86095,,86062,0,0,48644,32,0
@@ -114832,9 +114833,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 224954,,224953,0,0,113514,0,0
 224955,"12.2 Worldcore - Achievement - Sojourner of the Mantle Vault",0,0,4,0,0,0
 224956,Stonewar,224955,0,4,0,8,8208
-224957,,224956,0,0,113515,0,0
-224958,,224956,0,0,113516,1,0
-224959,,224956,0,0,113517,2,0
+224957,Stonewar,224956,0,0,113515,0,0
 224960,"Null and Void",224955,0,4,0,6,16
 224961,"Corrupted Wildlife slain",222968,3,0,112986,1,32
 224962,Deliveries,224125,21,4,0,1,0
@@ -115219,7 +115218,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225553,,225552,2,0,113793,0,2
 225555,,225554,2,0,113794,0,2
 225557,,225556,2,0,113795,0,2
-225756,"Hal'Hadar Trapped",225755,10,5,0,0,0
 225558,"12.1.5 Labyrinth - Chamber 1a - Scenario X - Restless Dead - Step 3",0,0,4,0,0,0
 225559,"Relics returned",225558,3,0,113798,0,1
 225560,"12.1.5 Labyrinth - Chamber 1a - Scenario X - Restless Dead - Step 4",0,1,4,0,0,0
@@ -115378,6 +115376,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225753,"Fifth Omnium Point",225752,1,0,116401,0,32
 225754,"Spore Motes Freed",225406,1,0,113892,0,0
 225755,"Activate Stasis Traps",0,0,4,0,0,4096
+225756,"Hal'Hadar Trapped",225755,10,5,0,0,0
 225757,"Hal'Hadar Trapped",225756,1,0,113893,0,0
 225758,"Ritual Sites Disrupted",0,1,5,0,0,4096
 225759,,225758,1,0,113894,0,0
@@ -115388,7 +115387,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 225764,"Rumbleskar, The Mantle Vault",225760,0,0,113898,3,16
 225765,"Shining Reach, The Mantle Vault",225760,0,0,113899,4,16
 225766,"The Bleedout, The Mantle Vault",225760,0,0,113900,5,16
-225767,"The Mantle Vents, The Mantle Vault",225760,0,0,113901,6,16
+225767,"The Eastern Conduits, The Mantle Vault",225760,0,0,113901,6,16
 225768,"Darkwell Terminus, The Mantle Vault",225760,0,0,113902,7,16
 225769,"12.1 Delves - Fungarians03 - V04 - Return to Arena (Hufton)",0,0,4,0,0,0
 225770,"Return to the Grudge Pit",225769,0,0,113904,0,0
@@ -116994,7 +116993,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 227383,"Until it is Done",227372,1,0,113991,10,0
 227384,"Aberration Liberation",227372,1,0,113992,11,0
 227385,"Caver Savior",227372,1,0,113993,12,0
-227468,"Power Overload",227463,1,0,115104,3,0
 227386,"One Friend is Plenty",227372,1,0,113994,13,0
 227387,"Defeat 6 rare creatures found in Val.",0,6,8,0,0,1
 227388,Sleet-Rune,227387,1,0,113995,0,0
@@ -117074,6 +117072,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 227464,Mush-Vroom!,227463,1,0,115101,0,0
 227465,"Mashing Mushroom Mana Machines",227463,1,0,115102,1,0
 227466,"Scrubbing Troubles",227463,1,0,115103,2,0
+227468,"Power Overload",227463,1,0,115104,3,0
 227469,"Sporadic Power Drain",227463,1,0,115105,4,0
 227470,"Marsh Mana Spores",227463,1,0,115106,5,0
 227471,"Skiff Joyride",227463,1,0,115107,6,0
@@ -117512,10 +117511,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 228904,"Famished of Maragaz",228891,0,4,0,12,8192
 228905,,228904,0,0,114844,0,0
 228906,,228904,0,0,114845,1,0
-228907,"The Kai-Maea-Ragh",228891,0,4,0,13,8192
-228908,,228907,0,0,114846,0,0
-228909,,228907,0,0,114847,1,0
-228910,,228907,0,0,114848,2,0
+228907,Quicksliver,228891,0,0,120288,13,0
 228911,Pressurewrought,228891,0,0,114839,14,0
 228922,"12.2 Worldcore - Meta Achievement (KNF)",0,0,4,0,0,0
 228923,,228922,0,0,114849,0,32
@@ -117538,7 +117534,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 228974,"Builder's Lost Towel",228960,0,0,114883,13,0
 228975,"Skull of the Outcast",228960,0,0,114884,14,0
 228976,"Hidden Deepskar Hoard",228960,0,0,114885,15,0
-228979,"Singularity of Temptation",228960,0,0,114888,16,0
+228979,"Unstable Shadow Singularity",228960,0,0,114888,16,0
 228980,"Sinter's Gift",228960,0,0,114889,17,0
 228981,,228922,0,0,114890,3,32
 229003,"Run through and collect as much as you can before time runs out",0,0,4,0,0,0
@@ -117690,9 +117686,9 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229202,"3000 rating",229201,3000,0,114051,0,2
 229203,"Earn a 2800 personal rating in Rated Battleground Blitz in Season 42 (Midnight 2)",0,0,4,0,0,0
 229204,"2800 rating",229203,2800,0,114051,0,2
-229533,,229530,12,0,115183,2,1
 229205,"Earn a 2600 personal rating in Rated Battleground Blitz in Season 42 (Midnight 2)",0,0,4,0,0,0
 229206,"2600 rating",229205,2600,0,114051,0,2
+229400,Hard,229398,1,0,115035,1,2
 229207,"Earn a 2400 personal rating in Rated Battleground Blitz in Season 42 (Midnight 2)",0,0,4,0,0,0
 229208,"2400 rating",229207,2400,0,114051,0,2
 229209,"Earn a 2200 personal rating in Rated Battleground Blitz in Season 42 (Midnight 2)",0,0,4,0,0,0
@@ -117771,7 +117767,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229397,"Springstep Rune gathered",229389,1,0,115033,3,0
 229398,"Defeat Azta'rec in his lair before the release of the next season of delves.",0,1,8,0,0,0
 229399,Easy,229398,1,0,115034,0,2
-229400,Hard,229398,1,0,115035,1,2
 229401,"Defeat Azta'rec in his lair on Tier ?? before the release of the next season of delves.",0,0,4,0,0,0
 229402,,229401,1,0,115035,0,2
 229403,"Defeat Azta'rec in his lair on Tier ?? without any other players in your party, before the release of the next season of delves.",0,0,4,0,0,0
@@ -117849,6 +117844,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229530,"12.0.7 Showdowns - Wrapper - Val - Level Up",0,100,9,0,0,12289
 229531,,229530,15,0,115181,0,1
 229532,,229530,12,0,115182,1,1
+229533,,229530,12,0,115183,2,1
 229534,,229530,8,0,115184,3,1
 229535,,229530,4,0,115185,4,1
 229536,,229530,1,0,115186,5,1
@@ -117933,8 +117929,9 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229618,,229617,1,0,111351,0,0
 229619,,229617,1,0,115240,1,0
 229620,"12.1 - Tortollan - Visit Bars - (POC)",0,1500,4,0,0,0
-229621,"Whale's Belly in Stormsong Valley",229620,1,0,115241,0,1
-229622,"The Drunk Tank in Stormsong Valley",229620,1,0,115242,1,1
+229621,"Whale's Belly in Tiragarde Sound",229620,1,0,115241,0,1
+229988,,224213,7,0,115499,8,0
+229622,"The Drunk Tank in Drustvar",229620,1,0,115242,1,1
 229623,"Anchors Down in Stormsong Valley",229620,1,0,115243,2,1
 229624,"The Dive Bar in Zuldazar",229620,1,0,115244,3,1
 229625,"Gral's Grotto in Zuldazar",229620,1,0,115245,4,1
@@ -118013,6 +118010,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229712,"Incense lit",229711,1,0,115317,0,0
 229713,"Burden carried",0,1,8,0,0,0
 229719,"Trial gates cleared",232478,5,0,115318,1,0
+229989,,224213,25,0,115500,9,0
 229761,"12.1 Delves - Ethereals01 - V04 - Intro NPC (Hufton)",0,0,4,0,0,0
 229762,"Wounded ethereal spoken to",229761,0,0,105376,0,0
 229763,"Warbringer Thal'kuur",229606,1,0,115343,18,0
@@ -118092,6 +118090,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229885,"A Shot at the Dark",229883,1,0,115433,1,0
 229886,"Umbral Title Bout",229883,1,0,115434,2,0
 229887,"Exterior Manaforge Translocator",229865,1,0,115435,6,0
+229990,,224213,25,0,115501,10,0
 229892,"12.2 Worldcore - Explore the Mantle Vault",0,0,4,0,0,0
 229893,"The Piston Field",229892,0,0,115438,0,0
 229894,,228922,0,0,115439,4,32
@@ -118166,9 +118165,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 229985,,224213,4,0,115496,4,0
 229986,,224213,4,0,115497,5,0
 229987,,224213,5,0,115498,6,0
-229988,,224213,7,0,115499,8,0
-229989,,224213,25,0,115500,9,0
-229990,,224213,25,0,115501,10,0
 229991,,224213,40,0,115502,11,0
 229992,,224213,40,0,115503,12,0
 229993,,224213,25,0,115504,13,0
@@ -118359,7 +118355,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 230187,"12.1 Delves - Ethereals02 - V04 - Boss (Hufton)",0,0,4,0,0,0
 230188,"Disciple of Vashnik defeated",230187,0,0,60399,0,0
 230189,"Catch Mantle Vault Pets",0,0,4,0,0,0
-230190,"Titan Orb",230189,0,0,115679,0,0
+230190,"Faulty Datacore",230189,0,0,115679,0,0
 230191,"Voidglass Fragment",230189,0,0,115680,1,0
 230192,"Worldsoul Spirit",230189,0,0,115681,2,0
 230193,"Infused Shalecrawler",230189,0,0,115682,3,0
@@ -118474,6 +118470,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 230386,"Survive 50 Waves",0,0,4,0,0,0
 230387,"Survive 50 contiguous waves within a Cursed Keepsake.",230386,51,0,115806,0,2
 230393,"Halls of Origination Bosses (Event Keystone)",0,0,4,0,0,0
+230486,"Gnarldor Isle",220443,1,0,115835,10,0
 230394,"Ammunae, Construct of Life Defeated",230393,1,0,24832,1,0
 230395,"Isiset, Construct of Magic Defeated",230393,1,0,24831,0,0
 230397,"Rajh, Construct of Sun defeated",230393,1,0,34418,3,0
@@ -118556,7 +118553,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 230482,"Gnarldor Isle",220407,1,0,115833,10,0
 230483,"The Ring of Glory",220407,1,0,115834,11,0
 230485,"Complete the Curse Surge ""Progenitor Serpent""",230484,1,0,115860,0,0
-230486,"Gnarldor Isle",220443,1,0,115835,10,0
 230487,"The Ring of Glory",220443,1,0,115847,11,0
 230488,"Gnarldor Isle",220432,1,0,115839,10,0
 230489,"The Ring of Glory",220432,1,0,115851,11,0
@@ -118799,6 +118795,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 230908,,230907,0,0,116134,0,2
 230909,"Statistic - 12.1 Raid - The Venomous Abyss - Nek'zali the Soulcoiler - Normal",0,0,4,0,0,0
 230910,,230909,0,0,116135,0,2
+231044,"Congealed Venom",231037,1,0,116186,6,0
 230911,"Statistic - 12.1 Raid - The Venomous Abyss - Nek'zali the Soulcoiler - Heroic",0,0,4,0,0,0
 230912,,230911,0,0,116111,0,2
 230913,"Statistic - 12.1 Raid - The Venomous Abyss - Nek'zali the Soulcoiler - Mythic",0,0,4,0,0,0
@@ -118868,7 +118865,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 231041,"Siphon Venom",231037,1,0,116181,3,0
 231042,"Scavenged Weapons",231037,1,0,116182,4,0
 231043,"Breath and Bile",231037,1,0,116184,5,0
-231044,"Congealed Venom",231037,1,0,116186,6,0
 231045,"Dragged Below",231037,1,0,116187,7,0
 231046,"Vengeance for the Dead",231037,1,0,116188,8,0
 231047,"Ash to Ash",231037,1,0,116189,9,0
@@ -119596,11 +119592,11 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 232238,"King of Souls defeated",232237,1,0,119156,0,0
 232239,"Defeat Hexbound Defenders 2a-G",0,0,4,0,0,0
 232240,"Defeat Hexbound Defenders",232239,6,0,116095,0,0
-232721,"Noctinaxx defeated",232720,1,0,117106,0,1
 232241,"Defeat the King of Souls 2a-G",0,1,4,0,0,0
 232242,"King of Souls defeated",232241,1,0,119156,0,0
 232243,"Defeat Hexbound Defenders 2b-G",0,0,4,0,0,0
 232244,"Defeat Hexbound Defenders",232243,6,0,116095,0,0
+232369,,232365,2,0,113638,3,0
 232245,"Defeat the King of Souls 2b-G",0,1,4,0,0,0
 232246,"King of Souls defeated",232245,1,0,119156,0,0
 232247,"Defeat Hexbound Defenders 2c-G",0,0,4,0,0,0
@@ -119676,13 +119672,11 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 232360,"Rating Requirement",232359,3600,0,116981,0,2
 232361,,232359,0,1,116984,1,0
 232363,,232362,1,0,116983,0,0
-233037,,233000,1,0,117199,36,2
 232364,"12.1.5 Labyrinth - Chamber 1a - Scenario J - Spirit Bar Fill - TSH",0,0,4,0,0,1
 232365,"Spirits quelled",232364,100,9,0,0,32
 232366,,232365,20,0,113636,0,0
 232367,,232365,8,0,113637,1,0
 232368,,232365,4,0,113639,2,0
-232369,,232365,2,0,113638,3,0
 232370,"12.1.5 Labyrinth - Chamber 2a - Scenario H - Spirit Bar Fill - TSH",0,0,4,0,0,1
 232371,"Spirits quelled",232370,100,9,0,0,32
 232372,,232371,20,0,113636,0,0
@@ -119902,13 +119896,14 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 232704,"Deepskar Foremen defeated",232703,1,0,114939,0,0
 232705,"Monokk Defeated",232703,1,0,114940,1,0
 232706,"Stenvarg Defeated",232703,1,0,114941,2,0
-232707,"Enemy Forces",232703,100,9,0,3,0
+232707,"Enemy Forces",232703,717,9,0,3,0
 232708,,232707,1,0,50191,0,0
 232709,,232707,10,0,50192,1,0
 232710,,232707,100,0,48468,2,0
 232717,"World Quests completed",232716,5,0,117104,0,1
 232719,"Noctinaxx defeated",232718,1,0,117105,0,1
 232720,"Noctinaxx defeated",0,1,8,0,0,0
+232721,"Noctinaxx defeated",232720,1,0,117106,0,1
 232722,"Noctinaxx defeated Heroic",0,1,8,0,0,0
 232723,"Noctinaxx defeated",232722,1,0,117107,0,1
 232724,"Noctinaxx defeated Mythic",0,1,8,0,0,0
@@ -119981,7 +119976,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 232951,"Sullied Revenant slain",232950,1,0,117044,0,0
 232952,"12.1.5 Labyrinth - Chamber 3a - Scenario D - Vilebranch Bar Fill Boss - TSH",0,1,4,0,0,0
 232953,"Sullied Revenant slain",232952,1,0,117044,0,0
-233038,,233000,1,0,117200,37,2
 232954,"12.1.5 Labyrinth - Chamber 3b - Scenario D - Vilebranch Bar Fill Boss - TSH",0,1,4,0,0,0
 232955,"Sullied Revenant slain",232954,1,0,117044,0,0
 232956,"12.1.5 Labyrinth - Chamber 3c - Scenario C - Vilebranch Bar Fill Boss - TSH",0,1,4,0,0,0
@@ -120062,6 +120056,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233034,,233000,1,0,117196,33,2
 233035,,233000,1,0,117197,34,2
 233036,,233000,1,0,117198,35,2
+233037,,233000,1,0,117199,36,2
+233038,,233000,1,0,117200,37,2
 233039,"12.1.5 Labyrinth - Chamber 1a - Scenario G - Looter Bar Fill Boss - TSH",0,1,4,0,0,0
 233040,"Drill Sergeant slain",233039,1,0,114817,0,0
 233043,"12.1.7 GM3 - Achievement - Val'sharah - Mobog",0,0,4,0,0,2
@@ -120130,11 +120126,10 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233111,"Undead Trollbunal slain",233110,1,0,119149,0,0
 233112,"12.1.5 Labyrinth - Chamber 3d - Scenario J - Spirit Bar Fill Boss - TSH",0,1,4,0,0,0
 233113,"Undead Trollbunal slain",233112,1,0,119149,0,0
-233213,"12.0 Delves - TwilightsBlade03 - V5 - Boss Slain",0,0,4,0,0,0
 233114,"12.1.5 Labyrinth - Chamber 3e - Scenario I - Spirit Bar Fill Boss - TSH",0,1,4,0,0,0
 233115,"Undead Trollbunal slain",233114,1,0,119149,0,0
-233124,"Lesser Radiant Wounds sealed",0,0,4,0,0,0
-233125,"Lesser Radiant Wounds sealed",233124,10,0,117220,0,1
+233124,"Radiant Wounds sealed",0,0,4,0,0,0
+233125,"Radiant Wounds sealed",233124,6,0,117220,0,1
 233126,"Greater Radiant Wounds sealed",0,0,4,0,0,0
 233127,"Greater Radiant Wounds sealed",233126,3,0,117221,0,1
 233128,"Radiant Screams sealed",0,0,4,0,0,0
@@ -120200,6 +120195,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233205,"Make it into the library",233204,0,0,117278,1,0
 233206,Holding,233204,3,8,0,0,0
 233207,"Tomekeeper's Key recovered (optional)",233206,0,0,117279,0,0
+233213,"12.0 Delves - TwilightsBlade03 - V5 - Boss Slain",0,0,4,0,0,0
 233214,"Gren-Bal-Dar the Mighty slain",233213,0,0,60399,0,0
 233225,"12.1.7 GM3 - Achievement - Revendreth - Konrad von Sonnesheim",0,0,4,0,0,2
 233226,"Defeat Konrad von Sonnesheim",233225,1,0,117147,0,0
@@ -120265,6 +120261,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233286,,233285,1,0,117289,0,32
 233287,,233285,1,0,117293,1,32
 233288,,233285,1,0,117297,2,32
+234222,,234221,1,0,117796,0,0
 233289,"12.1.7 GM3 - Achievement - Greenthistle Wood Heroic Difficulty",0,0,4,0,0,0
 233290,,233289,1,0,117290,0,32
 233291,,233289,1,0,117294,1,32
@@ -120344,6 +120341,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233375,"12.1.7 GM3 - Quest - Quillgrave - Darkhaven Bosses - Any Difficulty",0,0,4,0,0,4096
 233376,,233375,1,0,117365,0,0
 233377,,233375,1,0,117366,1,0
+233604,"Speak to Ka'tama the Mad",233603,1,0,111078,0,0
 233379,"12.1.7 GM3 - Quest - Quillgrave - Court of Night Bosses - Any Difficulty",0,0,4,0,0,4096
 233380,,233379,1,0,117371,0,0
 233381,,233379,1,0,117372,1,0
@@ -120486,7 +120484,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233596,,233584,0,0,117491,3,0
 233597,,233584,0,0,117489,7,0
 233603,"12.0 Delves - Hextrol - V05 - Talk to NPC (DTM)",0,0,4,0,0,0
-233604,"Speak to Ka'tama the Mad",233603,1,0,111078,0,0
 233605,"12.0 Delves - Hextroll - V05 - Collect Totems",0,1,4,0,0,0
 233606,"Earthgrab Totem",233605,6,0,117496,0,0
 233607,"12.2 Delves - HexTrolls01 - V05 - Roll Over People (DTM)",0,0,4,0,0,0
@@ -120516,7 +120513,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 233672,"Statistic - 12.1.5 Raid - Kithix - Mythic",0,0,4,0,0,0
 233673,,233672,0,0,116994,0,2
 233674,"Leyline echoes heard",0,100,4,0,0,2
-233675,"Leyline echoes heard",233674,100,0,117534,0,1
+233675,"Leyline echoes heard",233674,50,0,117534,0,1
 233676,"Evasive literature captured",0,5,4,0,0,2
 233677,"Evasive literature captured",233676,5,0,117535,0,1
 233683,"12.2 Delves - DevouringHost01 - V05 - Talk to Intro NPC (HUF)",0,0,4,0,0,0
@@ -120562,7 +120559,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 234219,"Aqir Invasion defeated",0,1,5,0,0,8193
 234220,,234219,1,0,117796,0,0
 234221,"Aqir Invasions defeated",0,5,5,0,0,8193
-234222,,234221,1,0,117796,0,0
 234223,"Aqir Invasions defeated",0,10,5,0,0,8193
 234224,,234223,1,0,117796,0,0
 234225,"Aqir Invasions defeated",0,20,5,0,0,8193
@@ -121084,9 +121080,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 235089,"Kirin Tor reputation earned",0,1500,5,0,0,8193
 235090,,235089,1,0,118233,0,0
 235091,,235089,1,0,118234,1,0
-235092,"Kirin Tor represented",0,1,5,0,0,8192
+235092,"Kirin Tor represented",0,1,5,0,0,8193
 235093,,235092,1,0,118235,0,1
-235094,"Knowledge earned",235092,1,0,118236,1,1
 235095,"Recipe looted",0,1,5,0,0,8193
 235096,,235095,1,0,118237,0,0
 235102,"Complete World Quests",235101,3,0,118241,0,1
@@ -121691,11 +121686,11 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 235880,"First Garden Trails Completed",235866,1,0,118736,3,0
 235881,"Second Garden Trails Completed",235866,1,0,118737,4,0
 235882,"Third Garden Trails Completed",235866,1,0,118738,5,0
-235883,"Second Purifying Totem Completed",235870,1,0,118739,1,0
-235884,"Third Purifying Totem Completed",235870,1,0,118739,2,0
+235883,"Second Purifying Totem Completed",235870,1,0,118740,1,0
+235884,"Third Purifying Totem Completed",235870,1,0,118741,2,0
 235885,"First Leaky Pipe Completed",235870,1,0,118743,3,0
-235886,"Second Leaky Pipe Completed",235870,1,0,118739,4,0
-235887,"Third Leaky Pipe Completed",235870,1,0,118739,5,0
+235886,"Second Leaky Pipe Completed",235870,1,0,118744,4,0
+235887,"Third Leaky Pipe Completed",235870,1,0,118745,5,0
 235888,"Watcher's Puzzle Completed",235870,1,0,118742,6,0
 235889,"Second Dream Jumper Completed",235872,1,0,118747,1,0
 235890,"First Rubies Cube Completed",235872,1,0,118748,2,0
@@ -121801,7 +121796,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 236139,,236138,1,0,118835,0,0
 236154,"Arcantina quest completed",0,15,4,0,0,8192
 236155,,236154,1,0,118840,0,1
-236156,"Rickity Cages destroyed",235119,12,0,118841,2,0
+236156,"Rickety Cages destroyed",235119,12,0,118841,2,0
 236160,"12.2 Delves - TwilightsBlade02 - V05 - Rewards Cutoff (HUF)",0,0,4,0,0,0
 236161,,236160,3,0,118298,0,0
 236162,,236160,2,0,118250,1,0
@@ -121994,7 +121989,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 236409,"Maernok, the Nightmare King defeated",236408,1,0,117258,0,0
 236423,"12.1.7 GM3 - Ardenweald - Scenario - Unseelie Princes",0,0,4,0,0,2
 236424,"Unseelie Princes defeated",236423,3,0,119074,0,0
-236437,"Earn enough Honor or Conquest to reach the first rank of the Twilight Combatant's Journey.",0,1667,9,0,0,4096
+236437,"Earn enough Honor or Conquest to reach the first rank of the Twilight Combatant's Journey.",0,2500,9,0,0,4096
 236438,,236437,1,0,119082,0,0
 236448,"12.1.7 GM3 - Revendreth - Scenario - Crusader Boss",0,0,4,0,0,2
 236449,"Konrad von Sonnesheim defeated",236448,1,0,117147,0,0
@@ -122102,7 +122097,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 236783,"12.1.7 GM3 - Stormsong - BOSS 02 - Shrines",0,0,4,0,0,2
 236786,"Eldritch sanctum cleared",236783,3,0,118253,0,0
 236800,"12.2 Delves - Core01 - Campaign - Step 1",0,0,4,0,0,0
-236801,"Find evidence of Arator's passing",236800,0,0,119345,0,0
+236801,"Follow Arator down the Coreway",236800,0,0,119345,0,0
 236802,"12.2 Delves - Core01 - Campaign - Killed Something to Fire Lurking Skardyn Convo",0,0,4,0,0,0
 236803,"12.2 Delves - Core01 - Campaign - Killed Something to Fire Lurking Skardyn Convo",236802,0,0,112887,0,2
 236804,"12.2 Delves - Core01 - Campaign - Open Rune Locks (DTM)",0,0,4,0,0,0
@@ -122207,8 +122202,8 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 236913,"Earn Rated Participation Currency in Midnight Season 3 - Mount (A)",0,0,4,0,0,0
 236914,"Win Rated PvP matches during Midnight Season 3 while at 1000 rating or higher",236913,2400,0,119402,0,1
 236915,"12.2 Delves - DevouringHost02 - V04 - Main (HUF)",0,0,4,0,0,0
-236916,"Enthralled Earthen rescued",236915,70,0,119403,0,0
-236917,"Mind Breakers disabled",236915,7,0,119404,1,0
+236916,"Enthralled Earthen rescued",236915,25,0,119403,0,0
+236917,"Mind Breakers disabled",236915,5,0,119404,1,0
 236926,"Talk to the Traveling Raven",0,0,4,0,0,0
 236927,,236926,1,0,119410,0,0
 236933,"Puzzle Completed",236932,1,0,119937,0,0
@@ -122552,6 +122547,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 237424,,237418,1,0,119632,5,32
 237425,,237418,1,0,119633,6,32
 237426,,237418,1,0,119634,7,32
+237702,,237700,0,0,119815,1,32
 237427,"Heroic: Guild Achievement - The Worldcore",0,0,4,0,0,0
 237428,,237427,1,0,119635,0,32
 237429,,237427,1,0,119636,1,32
@@ -122722,7 +122718,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 237699,,237698,1,0,119814,0,2
 237700,"Achievement: 12.2 Mythic VFX Unlock",0,1,8,0,0,0
 237701,,237700,0,0,119662,0,32
-237702,,237700,0,0,119815,1,32
 237703,,237700,0,0,119816,2,32
 237722,"Speak to Astalor to enable torment warnings",0,0,4,0,0,4096
 237723,,237722,0,0,119842,0,0
@@ -122968,6 +122963,181 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 238389,"Miniscule Horned Helmet",238371,1,0,120277,7,0
 238402,"12.2 - Unlock Radiant Screams",0,0,4,0,0,4096
 238403,,238402,0,0,120287,0,0
+238433,"12.2 Worldcore - Class Set - Purification - Q3 - Defeat Xal'atath",0,0,4,0,0,4096
+238434,"Xal'atath defeated",238433,1,0,120311,0,0
+238441,"12.2 Mantle Vault - Boulder Dash Achievement (ZTO)",0,0,4,0,0,0
+238442,"Boulder Dash: Falling Water",238441,0,0,120318,0,0
+238443,"Boulder Dash: Falling Stones",238441,0,0,120319,1,0
+238444,"Boulder Dash: Falling Boulders",238441,0,0,120320,2,0
+238450,"Radiant Screams Achievement: Seal 10 Small Wounds",0,10,4,0,0,0
+238451,,238450,10,0,120323,0,1
+238452,"Radiant Screams Achievement: Seal 50 Small Wounds",0,10,4,0,0,0
+238453,,238452,50,0,120323,0,1
+238454,"Radiant Screams Achievement: Seal 5 Greater Wounds",0,10,4,0,0,0
+238455,,238454,5,0,120324,0,1
+238456,"Radiant Screams Achievement: Seal 25 Greater Wounds",0,10,4,0,0,0
+238457,,238456,25,0,120324,0,1
+238553,,238549,1,0,120384,3,0
+238458,"Radiant Screams Achievement: Complete Scenario 3 Times",0,10,4,0,0,0
+238459,,238458,3,0,120325,0,1
+238460,"Radiant Screams Achievement: Complete Scenario 10 Times",0,10,4,0,0,0
+238461,,238460,10,0,120325,0,1
+238462,"Radiant Screams Achievement: Slay Bonus Boss 3 Times",0,10,4,0,0,0
+238463,,238462,3,0,120326,0,1
+238464,"Radiant Screams Achievement: Slay Bonus Boss 10 Times",0,10,4,0,0,0
+238465,,238464,10,0,120326,0,1
+238466,"Radiant Screams Achievement: Complete Tutorial Quest",0,10,4,0,0,0
+238467,,238466,1,0,120327,0,0
+238468,"Radiant Screams Achievement: Challenge - Defeat All Manifestations",0,10,4,0,0,0
+238469,"Mote of Pain: Elemental",238468,1,0,120328,0,0
+238470,"Mote of Pain: Mortal",238468,1,0,120329,1,0
+238471,"Mote of Pain: Titan",238468,1,0,120330,2,0
+238472,"Eclipsing Memory: Elemental",238468,1,0,120331,3,0
+238473,"Eclipsing Memory: Mortal",238468,1,0,120332,4,0
+238474,"Eclipsing Memory: Titan",238468,1,0,120333,5,0
+238475,"Wracked Memory: Elemental",238468,1,0,120334,6,0
+238476,"Wracked Memory: Mortal",238468,1,0,120335,7,0
+238477,"Wracked Memory: Titan",238468,1,0,120336,8,0
+238478,"Radiant Screams Achievement: Challenge - 500 Azerite Nodes Interacts/Summon Kills",0,10,4,0,0,0
+238479,,238478,500,0,120337,0,1
+238480,"Radiant Screams Achievement: Challenge - 50 Sky Orbs",0,10,4,0,0,0
+238481,,238480,50,0,120338,0,1
+238482,,232707,4,0,120339,3,0
+238483,,232707,7,0,120340,4,0
+238484,,232707,7,0,120341,5,0
+238485,,232707,1,0,120342,6,0
+238486,,232707,25,0,120343,7,0
+238487,,232707,20,0,120344,8,0
+238494,"Radiant Screams Achievement: Challenge - 100 Bug Squash",0,10,4,0,0,0
+238495,,238494,100,0,120348,0,1
+238496,"Radiant Screams Achievement: Challenge - 200 Globule Orbs",0,10,4,0,0,0
+238497,,238496,200,0,120349,0,1
+238498,"Radiant Screams Achievement: Challenge - Reach 25 Runaway Stacks",0,10,4,0,0,0
+238499,,238498,1,0,120350,0,0
+238500,"Radiant Screams Achievement: Challenge - 500 Treasure Goblin Orbs",0,10,4,0,0,0
+238501,,238500,500,0,120351,0,1
+238502,"Radiant Screams Achievement: Challenge - 50 Split Slimes",0,10,4,0,0,0
+238503,,238502,50,0,120352,0,1
+238504,"Radiant Screams Achievement: Challenge - 100 Vine Pulls",0,10,4,0,0,0
+238505,,238504,100,0,120353,0,1
+238506,"Radiant Screams Achievement: Challenge - Death by Mirror Image",0,1,8,0,0,0
+238507,,238506,1,0,120356,0,0
+238508,,238506,1,0,120357,1,0
+238511,"Radiant Screams Achievement: Challenge - 1000 Boulder Toss Yards",0,10,4,0,0,0
+238512,,238511,1000,0,120359,0,1
+238516,"Defeat Forgewatcher Eccutus after deploying and defeating one of his prototype holograms.",0,0,4,0,0,0
+238517,"Defeat Holographic Hopper",238516,1,0,120360,0,0
+238520,"Radiant Screams Achievement: Meta - Complete Challenge Achievements",0,1,8,0,0,0
+238521,"Pain of Wounds",238520,1,0,120362,0,0
+238522,"Pain of Plaque",238520,1,0,120363,1,0
+238523,"Pain of Heights",238520,1,0,120364,2,0
+238524,"Pain of Boils",238520,1,0,120365,3,0
+238525,"Pain of Strain",238520,1,0,120366,4,0
+238526,"Pain of Clot",238520,1,0,120367,5,0
+238527,"Pain of Fatigue",238520,1,0,120368,6,0
+238528,"Pain of Envy",238520,1,0,120369,7,0
+238529,"Pain of Change",238520,1,0,120370,8,0
+238530,"Pain of Self",238520,1,0,120371,9,0
+238531,"Pain of Weakness",238520,1,0,120372,10,0
+238532,"Radiant Screams Achievement: Meta - Tier 2 Achievements",0,1,4,0,0,0
+238533,"Halt the Outbreak",238532,1,0,120373,0,0
+238534,"Contaminant Eradication",238532,1,0,120374,1,0
+238535,Mithridatism,238532,1,0,120375,2,0
+238536,"Debilitation Enduring",238532,1,0,120376,3,0
+238544,"Radiant Screams Achievement: Meta - Tier 1 Achievements",0,1,4,0,0,0
+238545,"The First Cut",238544,1,0,120418,0,0
+238546,"Contaminant Quarantine",238544,1,0,120378,2,0
+238547,"Bloodletting Required",238544,1,0,120379,3,0
+238548,"Underlying Condition",238544,1,0,120380,4,0
+238549,"Radiant Screams Achievement: Slay Every Greater Wound Miniboss",0,1,4,0,0,0
+238550,,238549,1,0,120381,0,0
+238551,,238549,1,0,120382,1,0
+238552,,238549,1,0,120383,2,0
+238554,,238549,1,0,120385,4,0
+238555,,238549,1,0,120386,5,0
+238556,,238549,1,0,120387,6,0
+238557,,238549,1,0,120388,7,0
+238558,,238549,1,0,120389,8,0
+238559,,238549,1,0,120390,9,0
+238560,,238549,1,0,120391,10,0
+238561,,238549,1,0,120392,11,0
+238562,,238549,1,0,120393,12,0
+238563,,238549,1,0,120394,13,0
+238564,,238549,1,0,120395,14,0
+238565,"Radiant Screams Achievement: Complete Each Wound Activity",0,1,4,0,0,0
+238566,,238565,1,0,120396,0,0
+238567,,238565,1,0,120397,1,0
+238568,,238565,1,0,120398,2,0
+238569,,238565,1,0,120399,3,0
+238570,,238565,1,0,120400,4,0
+238571,,238565,1,0,120401,5,0
+238572,,238565,1,0,120402,6,0
+238573,,238565,1,0,120403,7,0
+238574,,238565,1,0,120404,8,0
+238575,,238565,1,0,120405,9,0
+238576,,238565,1,0,120406,10,0
+238577,,238565,1,0,120407,11,0
+238578,,238565,1,0,120408,12,0
+238579,,238565,1,0,120409,13,0
+238580,,238565,1,0,120410,14,0
+238581,,238565,1,0,120411,15,0
+238582,,238565,1,0,120412,16,0
+238583,,238565,1,0,120413,17,0
+238584,,238565,1,0,120414,18,0
+238585,,238565,1,0,120415,19,0
+238586,,238565,1,0,120416,20,0
+238587,,238565,1,0,120417,21,0
+238588,"Fresh Incision",238544,1,0,120377,1,0
+238589,"Radiant Screams Achievement: Meta - Complete ALL Meta Achievements",0,1,4,0,0,0
+238590,"Memories Awoken",238589,1,0,120419,0,0
+238591,"Its Name is Known",238589,1,0,120420,1,0
+238592,"Thorough Examinations",238589,1,0,120421,2,0
+238593,"Wounds Excised",238589,1,0,120422,3,0
+238594,"Mitigate the Pain",238589,1,0,120423,4,0
+238595,,232707,35,0,120424,9,0
+238596,,232707,25,0,120425,10,0
+238597,,232707,30,0,120426,11,0
+238598,,232707,5,0,120427,12,0
+238599,,232707,4,0,120428,13,0
+238600,,232707,7,0,120429,14,0
+238601,,232707,25,0,120430,15,0
+238602,,232707,1,0,120431,16,0
+238603,"Core Carver",0,0,4,0,0,0
+238604,"Carved Slab: Entry 1",238603,0,0,120432,0,0
+238605,"Carved Slab: Entry 2",238603,0,0,120433,1,0
+238606,"Carved Slab: Entry 3",238603,0,0,120434,2,0
+238607,"Carved Slab: Entry 4",238603,0,0,120435,3,0
+238608,"Carved Slab: Entry 5",238603,0,0,120436,4,0
+238609,"Carved Slab: Entry 6",238603,0,0,120437,5,0
+238610,"Carved Slab: Entry 7",238603,0,0,120438,6,0
+238611,"Carved Slab: Entry 8",238603,0,0,120439,7,0
+238612,"Carved Slab: Entry 9",238603,1,8,0,8,8192
+238613,,238612,0,0,120440,0,2
+238614,,238612,0,0,120441,1,2
+238617,"12.2 Paladins - Achievement - Complete Forsaken Paladin (MPK)",0,0,4,0,0,0
+238618,,238617,0,0,115712,0,0
+238619,"12.2 Paladins - Achievement - Complete Darkspear Paladin (MPK)",0,0,4,0,0,0
+238620,,238619,0,0,120443,0,0
+238621,"12.2 Paladins - Achievement - Complete Kaldorei Paladin (MPK)",0,0,4,0,0,0
+238622,,238621,0,0,120444,0,0
+238623,,219121,0,0,120445,9,2
+238624,,219121,0,0,120446,10,2
+238625,,219450,1,0,120447,12,0
+238626,"Coreway Descent",220545,1,0,120451,12,0
+238627,"Coreway Descent",220534,1,0,120455,12,0
+238628,"Coreway Descent",220523,1,0,120459,12,0
+238629,"Coreway Descent",220512,1,0,120450,12,0
+238630,"Coreway Descent",220501,1,0,120454,12,0
+238631,"Coreway Descent",220490,1,0,120458,12,0
+238632,"Coreway Descent",220479,1,0,120449,12,0
+238633,"Coreway Descent",220468,1,0,120453,12,0
+238634,"Coreway Descent",220457,1,0,120457,12,0
+238635,"Coreway Descent",220421,1,0,120448,12,0
+238636,"Coreway Descent",220432,1,0,120452,12,0
+238637,"Coreway Descent",220443,1,0,120456,12,0
+238638,"Coreway Descent",220407,1,0,120460,12,0
+238639,,236437,2500,0,120461,1,0
+238640,,232707,7,0,120462,17,0
 12374,"Honor the flames of Kalimdor.",0,0,4,0,0,0
 5438,"Catch a fish in each of the specific nodes listed below.",0,0,4,0,0,0
 3835,"Win Alterac Valley while your team controls both mines.",0,0,4,0,0,0
@@ -123266,6 +123436,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 162971,"High Seas Scenario - Bonus Objectives (Horde)",0,0,4,0,0,0
 83675,"Master of Deepwind Gorge",0,0,4,0,0,0
 33509,"Win 100 Arena (3v3) or 40 Rated Battlegrounds in Season 14",0,1,8,0,0,0
+41379,"Collect a Tailoring Work Order",0,1,8,0,0,4096
 33528,"Successfully complete any of the Basic (Silver) trials at the Proving Grounds.",0,1,8,0,0,0
 33926,"Seat and serve as many customers as you can in 5 minutes",0,0,4,0,0,0
 157389,"Seat and serve as many customers as you can in 5 minutes",0,0,4,0,0,0
@@ -123338,7 +123509,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 41370,"Collect an Inscription Work Order",0,1,8,0,0,4096
 41373,"Collect a Jewelcrafting Work Order",0,1,8,0,0,4096
 41376,"Collect a Leatherworking Work Order",0,1,8,0,0,4096
-41379,"Collect a Tailoring Work Order",0,1,8,0,0,4096
 38942,"Earn a Conqueror's Tribute",0,0,4,0,0,4096
 39168,"Nemesis selected",0,1,8,0,0,4096
 39849,"Achievement - Draenor Quest - Garrison Campaign - Alliance",0,0,4,0,0,0
@@ -123548,6 +123718,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 61511,"Gain 2000 reputation with the Army of the Light",0,0,4,0,0,4096
 170328,"7.3 BT Timewalking - Illidan Credit Fix",0,1,8,0,0,4096
 62532,"Complete the Lightforged Unlock Scenario",0,0,4,0,0,4096
+80113,"Summon Bumbles",0,0,4,0,0,4096
 63054,"Reach 2000 in any Rated PvP Bracket during Legion Season 6",0,1,8,0,0,0
 63058,"Reach 2000 in any Rated PvP Bracket during Legion Season 6",0,1,8,0,0,0
 78322,"Obtain the Fierce Gladiator's Mount from Legion Arena Season 5.",0,1,8,0,0,0
@@ -123836,7 +124007,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 80107,"Summon Bumbles",0,0,4,0,0,4096
 80109,"Summon Bumbles",0,0,4,0,0,4096
 80111,"Summon Bumbles",0,0,4,0,0,4096
-80113,"Summon Bumbles",0,0,4,0,0,4096
 80115,"Summon Bumbles",0,0,4,0,0,4096
 80117,"Summon Bumbles",0,0,4,0,0,4096
 80119,"Summon Bumbles",0,0,4,0,0,4096
@@ -124749,7 +124919,6 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 222127,"Complete 3 World Quests in Voidstorm",0,3,5,0,0,4096
 222410,"Complete 3 World Quests in Voidstorm",0,3,5,0,0,4096
 222082,"Defeat all of the rare creatures found in Voidstorm.",0,0,4,0,0,0
-234630,"Deposit Candy at your Neighborhood",0,0,4,0,0,4096
 232505,"12.1 Delves - TwilightsBlade02 - V04 - Step 3: Boss (Hufton)",0,0,4,0,0,0
 222342,"Participate in 3 Battlegrounds",0,3,5,0,0,6144
 222344,"Participate in 3 Battlegrounds",0,3,5,0,0,6144
@@ -124874,6 +125043,7 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 237755,"Find and purge Akil'zon's Roost of intruders on Tier 8 or above.",0,1,4,0,0,4096
 237164,"12.1.7 GM3 - Achievement - Collect the Stories of the Storyteller",0,0,4,0,0,0
 234628,"Deposit Candy at your Neighborhood",0,0,4,0,0,4096
+234630,"Deposit Candy at your Neighborhood",0,0,4,0,0,4096
 237077,"Darkhaven Puzzles Completed",0,0,4,0,0,0
 237175,"Greenthistle Woods Puzzles Completed",0,0,4,0,0,0
 237083,"Greywake's Expedition Puzzles Completed",0,0,4,0,0,0
@@ -124885,4 +125055,3 @@ ID,Description_lang,Parent,Amount,Operator,CriteriaID,OrderIndex,Flags
 237573,"Silver medal or better earned",0,1,5,0,0,8193
 237689,"Complete World Quests in the Mantle Vault",0,3,5,0,0,4096
 238147,"Take the portal to Astalor's Sanctum",0,0,4,0,0,4096
-35395,"Enemy Forces",35393,908,9,0,4,0
