@@ -1772,8 +1772,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(93897, {	-- Home for the Holidays
-			qg = 220307,	-- Holiday Enthusiast
-			coord = { 51.1, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+			qgs = {
+				220307,	-- Holiday Enthusiast
+				220865,	-- Holiday Enthusiast
+			}
+			coords = {
+				{ 51.1, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+				{ 56.7, 28.8, DORNOGAL },
+			},
 			isYearly = true,
 			timeline = { ADDED_12_1_7 },
 		}),

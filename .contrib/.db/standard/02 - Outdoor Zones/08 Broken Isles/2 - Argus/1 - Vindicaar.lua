@@ -868,6 +868,7 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 							i(146793),	-- Man'ari Magus Drape (reported in #errors on 20201113)
 							i(146794),	-- Sargerei Herald's Cloak (reported in #errors on November 21, 2020)
 							i(146795),	-- Terrorfiend Greatcloak (reported in #errors on March 3, 2021)
+							i(150002),	-- Demonic Combatant's Dreadcloak [A]
 						}),
 					}),
 					i(153208, {	-- Relinquished Chestguard

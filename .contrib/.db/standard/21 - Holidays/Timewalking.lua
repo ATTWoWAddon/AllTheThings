@@ -6967,7 +6967,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 					}),
 					filter(COSMETIC, {
 						i(260920, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Emergency Landing Kit
-						i(260917, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Infinite Broodkeeper's Greatstaff
+						i(260917, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Infinite Broodkeeper's Greatstaff
 						i(260923, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Infinite Timeslicer
 						i(260921, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Khan's Ceremonial Crossbow
 						i(260919, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Scavenger's Banner

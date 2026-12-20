@@ -547,7 +547,7 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 
 			-- 9.1.0
 			expansion(EXPANSION.SL, patch(1,0), {
-				q(64110),	--
+				q(64110),	-- kazj the sentinel in the maw event tormenters of torgast
 				q(64115),	--
 				q(64116),	-- Obtained in The Maw
 				q(64117),	-- Tormentors of Torghast related
