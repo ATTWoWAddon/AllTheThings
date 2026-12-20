@@ -10,14 +10,12 @@ local shared = _.LocalizationTables or {}
 local ObjectNames, phases, achievements, achievementCategories, achievementCriterias = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias
 L.ABOUT_TOP = "|cFFFFFFFF  es un addon de rastreo de colecciones que te muestra dónde y cómo conseguirlo todo en el juego! Tenemos una gran comunidad de usuarios en nuestro Discord (enlace abajo) donde puedes preguntar, enviar sugerencias y también reportar errores o objetos que falten. Si encuentras algún coleccionable que no está documentado, puedes decirnos en el Discord, o para los que tengan más conocimiento técnico, tenemos un Git donde puedes contribuir directamente.\n\nSi bien nos esforzamos mucho por el completado, hay muchas cosas que se añaden al juego en cada parche, así que si nos dejamos algo, por favor entiende que somos un equipo pequeño intentando seguir el ritmo de cambios e intentando coleccionar cosas nosotros también. :D\n\nPuedes preguntarme dudas cuando esté haciendo directos e intentaré responderte lo mejor que pueda, incluso si no está relacionado directamente con ATT (programación de addons del WoW también).\n\n- |r|cffff8000Crieve|r"
 L.ACCOUNT_MANAGEMENT_ADD_LINKED = "Agregar personaje vinculado"
-L.ACCOUNT_MANAGEMENT_ADD_LINKED_DESC = "Haz click aquí para conectar un personaje a tu cuenta.\n\nUna vez conectado, haz click en el personaje conectado en la lista de abajo para iniciar una sincronización con él.\n\nNOTA: Tu personaje debe ser de la misma facción (y del mismo servidor si no usas la sincronización de Battle.net) que tu personaje actual para sincronizar."
 L.ACCOUNT_MANAGEMENT_BATTLE_NET_DESC = "Haz click aquí para permitir o no Battle.net. A veces BNET falla. ¡Si pasa, puedes enviar los mensajes a la antigua desactivando esto!"
 L.ACCOUNT_MANAGEMENT_DEBUG_OUTPUT = "Mostrar salida de debug"
 L.ACCOUNT_MANAGEMENT_DEBUG_OUTPUT_DESC = "SOLO activa esto si necesitas la salida de debug (muy abundante) para solucionar problemas."
 L.ACCOUNT_MANAGEMENT_DELETE_SYNC_TARGET_HINT = "Click derecho para eliminar este destino de sincronización"
 L.ACCOUNT_MANAGEMENT_IGNORE_CHARACTER_HINT = "Alt-click derecho para ignorar este personaje"
 L.ACCOUNT_MANAGEMENT_LINKED_CHARACTERS_DESC = "Aquí se muestran todos los personajes conectados que definiste hasta ahora.\n\nHaz click en un personaje conectado en la lista de abajo para iniciar una sincronización con él. El personaje de tu otra cuenta también debe agregar este personaje como personaje conectado.\n\nNOTA: Tu personaje debe poder enviar susurros a los otros personajes conectados (si no usas la sincronización de Battle.net) para sincronizar correctamente."
-L.ACCOUNT_MANAGEMENT_MERGE_CHARACTER_DESC = "Haz click aquí para iniciar la fusión de los datos antiguos del servidor anterior de tu personaje actual. Esto fusiona la mayoría de las tablas en caché más grandes. (Hechizos, misiones, rutas de vuelo, exploración, etc.)"
 L.ACCOUNT_MANAGEMENT_RECALCULATE_DESC = "Haz click aquí para obligar a ATT a recalcular sus estadísticas de toda la cuenta. Esto ocurre automáticamente después de una sincronización o actualización, pero si alguna vez ATT ve que otro personaje hizo algo y tu personaje actual no, y no te da el crédito parcial, puedes hacer click aquí para iniciar ese recálculo manualmente."
 L.ACCOUNT_MANAGEMENT_SERIALIZATION_DEBUGGER_TITLE = "Debugger de serialización"
 L.ACCOUNT_MANAGEMENT_SYNC_ALL_DESC = "Haz click aquí para sincronizar todos tus personajes.\n\nAlt+click para activar o desactivar la sincronización automática de personajes con tus otras cuentas.\n\nPrimero debes tener el personaje guardado en esta cuenta conectando un personaje e iniciando manualmente una sincronización con él. El personaje de tu otra cuenta también debe agregar este personaje como personaje conectado.\n\nNOTA: Tu personaje debe poder enviar susurros a los otros personajes conectados (si no usas la sincronización de Battle.net) para sincronizar correctamente."
@@ -397,6 +395,8 @@ localize(L.HEADER_NAMES, {
 	[-367] = "Defensores de Atal'ai",
 	[-723] = "Invasiones elementales",
 	[-727] = "Ancestros de los calabozos",
+	[-810] = "Cajones arrebatados",
+	[-824] = "Monedas",
 	[-840] = "Travesía de temporada de JcJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {
@@ -409,8 +409,12 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-357] = "Se puede acceder a esta parte del calabozo desde el portal más al oeste. (lado izquierdo)",
 	[-365] = "Stratholme está dividida en dos partes.\n\nEsta parte se conoce comúnmente como la parte \"Viva\" o \"Escarlata\", que ha sido tomado por la Cruzada Escarlata.",
 	[-366] = "Stratholme está dividida en dos partes.\n\nEste lado se conoce comúnmente como la parte de los 'No Muertos' o de la 'Plaga', que la Plaga ha tomado.",
+	[-554] = "A diferencia de la Casa de Subastas habitual, donde se compran objetos a otros jugadores, en el Mercado Negro los artículos son generados y puestos a la venta por PNJ. Estos objetos permanecen disponibles durante un único día. La oferta es variada: abarca desde objetos difíciles de conseguir hasta objetos provenientes del TCG que no se pueden obtener por ninguna otro metodo. Dado que estos objetos aparecen con poca frecuencia, no debe considerarse un método fiable para farmear objetos raros.",
 	[-723] = "Aumentan los informes de invasiones elementales en diferentes partes de Kalimdor. Cada pocos días, una nueva oleada de elementales se abre paso a la fuerza en las regiones de Silithus, el Cráter de Un'Goro, Azshara y Cuna del Invierno, aparentemente con el único propósito de ver hasta dónde pueden penetrar en estos territorios antes de ser repelidos por las fuerzas de la Horda o la Alianza. Investiga estas regiones y ayuda a tus aliados a contrarrestar estas misteriosas invasiones.",
 	[-736] = "Esta sección está para promociones del mundo real que introdujeron contenido extremadamente raro en el juego antes de que algunos de ellos aparecieran en la tienda del juego.",
+	[-808] = "La Autoridad Comercial de Azeroth y Logística y suministros de Durotar pagan por ayudar a transportar mercancías por todo Azeroth. Completa Órdenes de Artesano y Cajones arrebatado para obtener reputación y Favor del mercader; después, utiliza dicho favor con sus vendedores.",
+	[-809] = "Las Libranza lacradas de oficial, de experto y de artesano se pueden encontrar por todo Azeroth y contienen una orden de trabajo aleatoria del rango correspondiente. Cada libranzas inicia una misión de uso único que consiste en entregar un objeto fabricado a un cliente señalado en el mapa; al completarla, obtendrás reputación con la Autoridad Comercial de Azeroth o con Logística y suministros de Durotar. No es necesario que poseas la profesión en cuestión.",
+	[-810] = "Los Cajones arrebatados se obtienen de criaturas de nivel 10 o superior por todo Azeroth. Lee la etiqueta para identificar el envío, llénalo con uno de los lotes indicados para crear un Cajón sellado y entrégalo al representante comercial de tu facción para obtener el Favor del mercader.",
 })
 localize(ObjectNames, {
 	[76] = "Un tarro vacío",

@@ -878,6 +878,11 @@ local function UpdateSearchResults(searchResults, updateFunc, keepSearchCache)
 			SearchForSpecificGroups(found, window.data, hashes)
 		end
 	end
+	-- and the copies in the Shortcuts of the Main list, which aren't the groups in the database
+	local shortcuts = app.GetShortcutsGroup and app.GetShortcutsGroup()
+	if shortcuts and shortcuts.visible then
+		SearchForSpecificGroups(found, shortcuts, hashes)
+	end
 
 	-- apply direct updates to all found groups
 	-- app.PrintDebug("Updating",#found,"groups")

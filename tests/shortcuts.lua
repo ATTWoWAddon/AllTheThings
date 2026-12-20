@@ -1,0 +1,174 @@
+-- Run from the repository root: lua5.1 tests/shortcuts.lua
+-- Exercises the Shortcuts of the Main list (adding, removing and rebuilding them) without the game UI.
+assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
+local root = arg[1] or "."
+local total = 0
+local function read(path)
+	local file = assert(io.open(root .. "/" .. path, "r"))
+	local source = file:read("*a"):gsub("\r\n", "\n")
+	file:close()
+	return source
+end
+local function check(value, message)
+	assert(value, message)
+	total = total + 1
+end
+
+local source = read("src/UI/Windows/Prime.lua")
+local first = assert(source:find("-- Shortcuts\n", 1, true))
+local last = assert(source:find("-- Implementation\n", 1, true))
+local chunk = source:sub(first, last - 1) .. "\nreturn { Add = AddShortcutsHeader, Build = BuildShortcuts }\n"
+
+-- WoW's string.split (only what Prime.lua uses)
+string.split = function(sep, text)
+	local parts = {}
+	for part in (text .. sep):gmatch("(.-)" .. sep:gsub("%p", "%%%0")) do parts[#parts + 1] = part end
+	return unpack(parts)
+end
+
+local function fixture()
+	-- root > Zones > Kalimdor > Winterspring (mapID 83), and a quest elsewhere
+	local rootData = { text = "ATT", hash = "ROOT", key = "ROOT", g = {} }
+	local function add(parent, o)
+		o.parent = parent
+		o.g = o.g or {}
+		parent.g[#parent.g + 1] = o
+		return o
+	end
+	local zones = add(rootData, { text = "Zones", hash = "headerID1", key = "headerID", headerID = 1 })
+	local kalimdor = add(zones, { text = "Kalimdor", hash = "mapID12", key = "mapID", mapID = 12 })
+	local winterspring = add(kalimdor, { text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
+	local quest = add(winterspring, { text = "First One's Free", hash = "questID97266", key = "questID", questID = 97266 })
+	local printed, events = {}, {}
+	local app = {
+		L = {},
+		print = function(text) printed[#printed + 1] = text end,
+		Settings = { GetTooltipSetting = function() return true end },
+		AddEventHandler = function(name, f) events[name] = f end,
+		GetDatabaseRoot = function() return rootData end,
+		CreateRawText = function(text, t) t.text = text; t.key = "strKey"; t.hash = "strKey" .. text; return t end,
+		CloneClassInstance = function(o)
+			local function clone(src)
+				local c = {}
+				for k, v in pairs(src) do c[k] = v end
+				if src.g then
+					c.g = {}
+					for i = 1, #src.g do
+						local child = clone(src.g[i])
+						child.parent = c
+						c.g[i] = child
+					end
+				end
+				return c
+			end
+			return clone(o)
+		end,
+		GenerateSourceHash = function(o)
+			local function gen(g)
+				if g.parent then return gen(g.parent) .. ">" .. g.hash end
+				return g.hash
+			end
+			return gen(o)
+		end,
+		SearchForSourcePath = function(g, hashes, level, count)
+			local function search(list, lvl)
+				if not list then return end
+				for i = 1, #list do
+					if list[i].hash == hashes[lvl] then
+						if lvl == count then return list[i] end
+						return search(list[i].g, lvl + 1)
+					end
+				end
+			end
+			return search(g, level)
+		end,
+		SearchForObject = function(key, id)
+			local found
+			local function walk(o)
+				-- (the real search uses the cache of the database, which has no copies)
+				if found or o.IgnoreBuildRequests then return end
+				if o.key == key and o[key] == id then found = o; return end
+				for i = 1, #(o.g or {}) do walk(o.g[i]) end
+			end
+			walk(rootData)
+			return found
+		end,
+		DirectGroupUpdate = function() end,
+		GetWindow = function() end,
+		CallbackHandlers = { Callback = function() end },
+	}
+	local env = setmetatable({
+		app = app, L = app.L, IsControlKeyDown = function() return true end,
+		tinsert = table.insert, tremove = table.remove,
+	}, { __index = _G })
+	local api = setfenv(assert(loadstring(chunk)), env)()
+	return {
+		app = app, api = api, root = rootData, zones = zones, winterspring = winterspring, quest = quest,
+		printed = printed, events = events,
+	}
+end
+
+-- Saved variables arrive before the database is cached: nothing is built yet, and nothing breaks
+local f = fixture()
+local account = {}
+f.events.OnSavedVariablesAvailable({}, account)
+check(type(account.Shortcuts) == "table" and #account.Shortcuts == 0, "an empty Shortcuts list is created for the account")
+f.api.Add(f.root)
+local header = f.root.g[1]
+check(header and header.text == "Shortcuts", "the Shortcuts header is the first group of the list")
+check(header.sourceIgnored and header.IgnoreBuildRequests, "the header neither counts nor is searched")
+header.OnUpdate(header)
+check(header.visible == false, "the header is hidden while there are no shortcuts")
+
+-- Adding the group itself (a row of the Main list)
+check(f.app.ToggleShortcut(f.winterspring), "Ctrl + Right Click handles the click")
+check(#account.Shortcuts == 1, "the shortcut is saved")
+check(account.Shortcuts[1].path == "ROOT>headerID1>mapID12>mapID83", "the shortcut is saved by its path")
+check(account.Shortcuts[1].key == "mapID" and account.Shortcuts[1].id == 83, "and by its key and ID")
+check(#header.g == 1 and header.g[1] ~= f.winterspring, "the header lists a copy of the group")
+check(header.g[1].parent == header and header.g[1].g[1].parent == header.g[1], "the copy is parented to the header")
+check(f.printed[#f.printed]:find("Added Winterspring", 1, true), "a chat line says it was added")
+header.OnUpdate(header)
+check(header.visible == true and header.total == 0, "the header shows, and starts from no totals of its own")
+
+-- Its tooltip shows where it is in the Main list
+local info = {}
+header.g[1].OnTooltip(header.g[1], info)
+check(info[1].right == "Zones > Kalimdor > Winterspring", "the tooltip shows the path of the shortcut")
+
+-- Adding a copy (e.g. a row of a popout) adds the group in the database instead
+local popoutCopy = { text = "First One's Free", hash = "questID97266", key = "questID", questID = 97266 }
+f.app.ToggleShortcut(popoutCopy)
+check(#account.Shortcuts == 2 and account.Shortcuts[2].path == "ROOT>headerID1>mapID12>mapID83>questID97266",
+	"a copy outside the database is added as the group it is a copy of")
+local kept = header.g[1]
+check(header.g[1] == kept and #header.g == 2, "existing shortcuts are kept when another is added")
+
+-- Ctrl + Right Click on the same group again removes it
+f.app.ToggleShortcut(f.quest)
+check(#account.Shortcuts == 1 and #header.g == 1, "the group which is already a shortcut is removed")
+check(f.printed[#f.printed]:find("Removed First One's Free", 1, true), "a chat line says it was removed")
+
+-- Ctrl + Right Click on a shortcut removes it
+f.app.ToggleShortcut(header.g[1])
+check(#account.Shortcuts == 0 and #header.g == 0, "a shortcut is removed by clicking it")
+
+-- The header itself is no shortcut
+check(not f.app.ToggleShortcut(header), "the header can't be added")
+check(#account.Shortcuts == 0, "nothing is saved for the header")
+
+-- After a reload, the saved shortcuts are rebuilt from the database; unknown ones are kept but not shown
+local g = fixture()
+local saved = { Shortcuts = {
+	{ path = "ROOT>headerID1>mapID12>mapID83", key = "mapID", id = 83 },
+	{ path = "ROOT>headerID9", key = "headerID", id = 9 },
+	{ path = "ROOT>moved>questID97266", key = "questID", id = 97266 },
+} }
+g.events.OnSavedVariablesAvailable({}, saved)
+g.api.Add(g.root)
+local rebuilt = g.root.g[1]
+check(#rebuilt.g == 2, "the shortcuts which can be found are listed")
+check(rebuilt.g[1].mapID == 83 and rebuilt.g[2].questID == 97266, "in the order they were added, found by path or ID")
+check(#saved.Shortcuts == 3, "the one which can't be found is kept")
+
+print(("shortcuts: %d assertions passed"):format(total))

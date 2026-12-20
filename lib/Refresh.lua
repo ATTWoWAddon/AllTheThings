@@ -403,7 +403,22 @@ OneTimeFixFunctions.MoveSoundPacksToProfiles = function()
 		end
 	end
 end
+--- Read the saved links before Account Management builds its window and replaces old identifiers.
+---@param currentCharacter ATTAccountCharacter # Current player, already refreshed by GUID.
+---@param accountWideData table # Account data containing the fix markers.
+---@param characterData table<string, ATTAccountCharacter> # Saved characters by GUID.
+local function MigrateForeverCharacterLinks(currentCharacter, accountWideData, characterData)
+	local windows = AllTheThingsSavedVariables and AllTheThingsSavedVariables.Windows
+	local settings = windows and windows["Account Management"]
+	local links = settings and settings.LinkedCharacters
+	if type(links) == "table" then app.MigrateForeverCharacterLinks(characterData, links) end
+end
+
 local function OneTimeFixes(currentCharacter, accountWideData, characterData)
+	-- Registration marks a fix as applied, so wait for the first login with hidden realms.
+	if app.IsForever and app.HasRegionalUniqueNames and currentCharacter.realm == "" then
+		OneTimeFixFunctions.MigrateForeverCharacterLinks = MigrateForeverCharacterLinks
+	end
 	if not accountWideData.OneTimeFixes then accountWideData.OneTimeFixes = {} end
 	local appliedFixes = accountWideData.OneTimeFixes
 

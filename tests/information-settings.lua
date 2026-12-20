@@ -47,7 +47,9 @@ local settingsSource = read("src/Settings/Settings.lua")
 local defaultsSource = assert(settingsSource:match("local TooltipSettingsBase = (%b{})"))
 local getterSource = assert(settingsSource:match("(settings%.GetTooltipSetting = function%(self, setting%).-\nend)"))
 local setterSource = assert(settingsSource:match("(settings%.SetTooltipSetting = function%(self, setting, value%).-\nend)"))
-local unitConsumerSource = assert(read("src/Modules/Tooltip.lua"):match("(local function TryShowUnitTooltipInfo.-)\n\n%-%- Tooltip API Differences"))
+local tooltipSource = read("src/Modules/Tooltip.lua")
+local serverSource = assert(tooltipSource:match("(local ServerUID = [^\n]+)"))
+local unitConsumerSource = assert(tooltipSource:match("(local function TryShowUnitTooltipInfo.-)\n\n%-%- Tooltip API Differences"))
 
 local Frame = {}
 Frame.__index = Frame
@@ -431,11 +433,13 @@ local function verifyModifiers(fixture)
 		GetPlayerInfoByGUID=function() end,
 	}, {__index=fixture.env})
 	fixture.app.PlayerProgressCacheByGUID = {["Player-fixture"]={3,10,"Fixture Player"}}
-	local preamble = [[local app = ...; local L = app.L; local PLAYER_TOOLTIPS = {}; local ServerUID = "different";
+	local preamble = [[local app = ...; local L = app.L; local PLAYER_TOOLTIPS = {};
 local timeFormatter = {Format=function() return "Fixture age" end};
 local AttachTypicalSearchResults = function() end;
 ]]
-	local process = compile(preamble .. unitConsumerSource .. "\nreturn TryShowUnitTooltipInfo", "actual-unit-tooltip-modifier-consumer", env)(fixture.app)
+	-- An opaque Forever GUID has no server component available for comparison.
+	fixture.app.GUID = fixture.app.IsForever and "Opaque" or "Player-123-ABC"
+	local process = compile(preamble .. serverSource .. "\n" .. unitConsumerSource .. "\nreturn TryShowUnitTooltipInfo", "actual-unit-tooltip-modifier-consumer", env)(fixture.app)
 	local tooltip = {AddDoubleLine=function(_,left,right) captured[left]=right end}
 	local npcGUID = "Creature-0-123-4-55-66-000001"
 	local npcModifiers = {"Alive","Spawned","Layer"}
@@ -472,6 +476,11 @@ local AttachTypicalSearchResults = function() end;
 			local label = key == "SocialProgress" and "Fixture Player" or fixture.app.L[key:upper()]
 			equal(captured[label] ~= nil, value, "Actual unit-tooltip consumer: " .. key
 				.. " (build " .. fixture.app.GameBuildVersion .. ")")
+			if key == "Layer" and value then
+				equal(captured[label], "55", "A local or unknown player server adds no layer prefix")
+				process(tooltip, "Creature-0-999-4-55-66-000001")
+				equal(captured[label], fixture.app.IsForever and "55" or "999-55", "Only comparable servers identify a remote layer")
+			end
 		end
 		controls[key]:Click(false)
 	end
@@ -496,6 +505,13 @@ for _,profile in ipairs(profiles) do
 	for _,debugging in ipairs({false,true}) do
 		local fixture = makeFixture(profile[2], debugging)
 		fixture:Initialize()
+		local regionKey = "Show:CharacterRegion"
+		local showRegionByDefault = profile[1] == "Forever"
+		equal(fixture.settings:GetTooltipSetting(regionKey), showRegionByDefault, "Character region default for " .. profile[1])
+		fixture.settings:SetTooltipSetting(regionKey, not showRegionByDefault)
+		equal(fixture.settings:GetTooltipSetting(regionKey), not showRegionByDefault, "Character region profile override")
+		fixture.settings:SetTooltipSetting(regionKey, nil)
+		equal(fixture.settings:GetTooltipSetting(regionKey), showRegionByDefault, "Reset restores character region default")
 		local initialCreated = #fixture:Checkboxes()
 		fixture:Flush()
 		equal(#fixture:Checkboxes(), initialCreated, "Repeated startup callbacks must reuse controls")

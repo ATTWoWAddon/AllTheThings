@@ -2675,11 +2675,11 @@ for key,value in pairs({
 	[14] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 4 du WoW Classic.|r",
 	[15] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 5 du WoW Classic.|r",
 	[16] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 6 du WoW Classic.|r",
-	[17] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 1 du TBC Classic.|r",
-	[18] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 2 du TBC Classic.|r",
-	[19] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 3 du TBC Classic.|r",
-	[20] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 4 du TBC Classic.|r",
-	[21] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 5 du TBC Classic.|r",
+	[17] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 1 du Burning Crusade Classic.|r",
+	[18] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 2 du Burning Crusade Classic.|r",
+	[19] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 3 du Burning Crusade Classic.|r",
+	[20] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 4 du Burning Crusade Classic.|r",
+	[21] = "|cFFAAFFAACeci n'était pas disponible avant le Phase 5 du Burning Crusade Classic.|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({

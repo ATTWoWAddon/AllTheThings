@@ -492,6 +492,7 @@ localize(L.HEADER_NAMES, {
 	[-337] = "Year 2024",
 	[-338] = "Year 2025",
 	[-339] = "Year 2026",
+	[-340] = "Year 2027",
 	[-341] = "Shared Appearances",
 	[-342] = "Unique Appearance",
 	[-343] = "Bounty",
@@ -1296,6 +1297,7 @@ localize(L.HEADER_ICONS, {
 	[-337] = 134283,
 	[-338] = 134285,
 	[-339] = 134286,
+	[-340] = 134282,
 	[-341] = 1033585,
 	[-342] = 413576,
 	[-343] = 2125377,
@@ -1884,7 +1886,6 @@ _.Modules.Events.SetEventInformation(242, {
 	_.Modules.Events.CreateSchedule({hour=10,minute=0,month=11,monthDay=16,weekday=3,year=2027},{hour=10,minute=0,month=12,monthDay=7,weekday=3,year=2027})
 })
 _.Modules.Events.SetEventInformation(133900, {
-	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=13,weekday=1,year=2026},{hour=23,month=12,monthDay=13,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=20,weekday=1,year=2026},{hour=23,month=12,monthDay=20,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=27,weekday=1,year=2026},{hour=23,month=12,monthDay=27,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=1,monthDay=3,weekday=1,year=2027},{hour=23,month=1,monthDay=3,weekday=1,year=2027}),
@@ -1936,7 +1937,8 @@ _.Modules.Events.SetEventInformation(133900, {
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=21,weekday=1,year=2027},{hour=23,month=11,monthDay=21,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=28,weekday=1,year=2027},{hour=23,month=11,monthDay=28,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=5,weekday=1,year=2027},{hour=23,month=12,monthDay=5,weekday=1,year=2027}),
-	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=12,weekday=1,year=2027},{hour=23,month=12,monthDay=12,weekday=1,year=2027})
+	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=12,weekday=1,year=2027},{hour=23,month=12,monthDay=12,weekday=1,year=2027}),
+	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=19,weekday=1,year=2027},{hour=23,month=12,monthDay=19,weekday=1,year=2027})
 })
 _.Modules.Events.SetEventInformation(133899, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=3,year=2025},{hour=23,minute=59,month=3,monthDay=19,weekday=5,year=2026}),
@@ -9516,6 +9518,7 @@ local ObjectNames = {
 	[352089] = "Supply Baskets",
 	[352181] = "Spriggan-Sized Wand",
 	[352182] = "Spriggan-Sized Polearm",
+	[352239] = "Ripe Purian",
 	[352428] = "Vesper of Virtues",
 	[352433] = "Cache of Eyes",
 	[352452] = "Dredger Chisel",
@@ -9770,6 +9773,7 @@ local ObjectNames = {
 	[360054] = "Sticky Cat",
 	[361387] = "Cultivated Windblossom",
 	[362489] = "Elysian Decree",
+	[363825] = "Silver Strongbox",
 	[363993] = "Lost Library Scroll",
 	[364345] = "A Faintly Glowing Seed",
 	[364482] = "Collected Sinstone Fragments",
@@ -19689,6 +19693,7 @@ local ObjectModels = {
 	[352089] = 3036103,
 	[352181] = 3036134,
 	[352182] = 3036147,
+	[352239] = 3566125,
 	[352428] = 2839472,
 	[352433] = 3638167,
 	[352452] = 929359,
@@ -19943,6 +19948,7 @@ local ObjectModels = {
 	[360054] = 3730958,
 	[361387] = 3051189,
 	[362489] = 3045977,
+	[363825] = 3189120,
 	[363993] = 3045972,
 	[364345] = 3486892,
 	[364482] = 3607334,
@@ -23346,7 +23352,7 @@ local phases = {
 	},
 	[38] = {
 		name = "Ordos - Legendary Cloak",
-		description = "|cFFFFAAAACompleting the Mists of Pandaria legendary cloak questline unlocks access to Ordos, as did earning the legendary cloak appearances in Mists of Pandaria Remix for Retail accounts. Some of Ordos's drops can also be obtained from the Black Market Auction House in Retail.|r",
+		description = "|cFFFFAAAAIn Retail, accounts that previously completed the original Mists of Pandaria legendary cloak questline or earned the legendary cloak appearances in Mists of Pandaria Remix can access Ordos. Some of his drops are also available from the Black Market Auction House. To buy legendary quest rewards from the Blacktalon Quartermaster, the character must have completed the corresponding quests in the original questline.|r",
 		state = 2,
 	},
 } L.PHASES = phases

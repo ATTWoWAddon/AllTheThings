@@ -2198,10 +2198,11 @@ localize(ObjectNames, {
 for key,value in pairs({
 	[1] = "從未實裝 [NYI]",
 	[2] = "已從遊戲中移除",
-	[3] = "Battle.net 點數",
-	[4] = "PvP 精良/鬥士",
+	[3] = "真實貨幣",
+	[4] = "PvP 精英／鬥士",
 	[5] = "不可學",
 	[7] = "貿易站",
+	[11] = "第1階段",
 	[1604] = "大師賽季",
 	[1605] = "探索賽季",
 	[1606] = "第2階段",
@@ -2214,25 +2215,36 @@ for key,value in pairs({
 })
 do phases[key].name = value; end
 for key,value in pairs({
-	[1] = "|cFFFF0000此項玩家永遠無法獲得。|r",
+	[1] = "|cFFFF0000此內容從未對玩家開放。|r",
 	[2] = "|cFFFF0000此項已從遊戲中刪除。|r",
-	[3] = "|cFFAAFFAA這被鎖定在付費牆後面，例如遊戲內商店、另一個暴雪產品或招兵買馬召集令。|r",
-	[4] = "|cFFFFAAAA除非您擁有所需的 PvP 頭銜、所需的 PvP 等級或處於該賽季的前 %，否則無法再購買或解鎖塑形。|r",
+	[3] = "|cFFAAFFAA此內容需使用 Battle.net點數或真實貨幣付費才能解鎖。|r",
+	[4] = "|cFFFFAAAA除非你擁有所需的 PvP 頭銜、達到所需的 PvP 積分，或曾達到該賽季的排名門檻，否則無法再購買此內容或解鎖其塑形。|r",
 	[5] = "|cFFFFAAAA這不能永久收集、學習或用於塑形。|r",
-	[7] = "|cFFAAFFAA該物品可以在貿易站購買|r",
-	[11] = "|cFFAAFFAA該功能直到 Phase 1 的 WoW Classic 才可用。|r",
-	[1606] = "|cFFAAFFAA該功能直到 第2階段 的 Season of Discovery 才可用。|r",
-	[1607] = "|cFFAAFFAA該功能直到 第3階段 的 Season of Discovery 才可用。|r",
-	[1608] = "|cFFAAFFAA該功能直到 第4階段 的 Season of Discovery 才可用。|r",
-	[1609] = "|cFFAAFFAA該功能直到 第5階段 的 Season of Discovery 才可用。|r",
-	[1610] = "|cFFAAFFAA該功能直到 第6階段 的 Season of Discovery 才可用。|r",
-	[1611] = "|cFFAAFFAA該功能直到 第7階段 的 Season of Discovery 才可用。|r",
-	[1612] = "|cFFAAFFAA該功能直到 第8階段 的 Season of Discovery 才可用。|r",
+	[7] = "|cFFAAFFAA此內容可透過貿易站取得。|r",
+	[11] = "|cFFAAFFAA此內容自 第1階段（《魔獸世界》經典版）開放後才可取得。|r",
+	[1604] = "|cFFAAFFAA此內容僅在大師賽季期間開放。|r",
+	[1605] = "|cFFAAFFAA此內容自探索賽季第1階段起開放。|r",
+	[1606] = "|cFFAAFFAA此內容自 第2階段（探索賽季）開放後才可取得。|r",
+	[1607] = "|cFFAAFFAA此內容自 第3階段（探索賽季）開放後才可取得。|r",
+	[1608] = "|cFFAAFFAA此內容自 第4階段（探索賽季）開放後才可取得。|r",
+	[1609] = "|cFFAAFFAA此內容自 第5階段（探索賽季）開放後才可取得。|r",
+	[1610] = "|cFFAAFFAA此內容自 第6階段（探索賽季）開放後才可取得。|r",
+	[1611] = "|cFFAAFFAA此內容自 第7階段（探索賽季）開放後才可取得。|r",
+	[1612] = "|cFFAAFFAA此內容自 第8階段（探索賽季）開放後才可取得。|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({
 	[3] = "|cFFFFAAAA在遊戲的任何版本中，鼓勵使用真實貨幣的行為均不受認可。參與此類內容需自行承擔風險。|r",
-	[1612] = "|cFFFFAAAA包含血色領區團隊副本、新亞法隆的全新戶外與專業技能內容，以及全新的傳說武器任務線。|r",
+	[11] = "|cFFFFAAAA包含熔火之心和奧妮克希亞的巢穴。|r",
+	[1604] = "|cFFFFAAAA如果你的伺服器正在進行大師賽季，請開啟此選項。|r",
+	[1605] = "|cFFFFAAAA包含黑澗深淵團隊副本和梣谷世界 PvP，等級上限為 25 級。|r",
+	[1606] = "|cFFFFAAAA包含諾姆瑞根團隊副本和荊棘谷世界 PvP，並將等級上限提升至 40 級。|r",
+	[1607] = "|cFFFFAAAA包含沉沒的神廟團隊副本，並將等級上限提升至 50 級。|r",
+	[1608] = "|cFFFFAAAA包含熔火之心、奧妮克希亞的巢穴、屠魔峽谷、暴風崖和腐爛之痕，並將等級上限提升至 60 級。|r",
+	[1609] = "|cFFFFAAAA包含黑翼之巢、祖爾格拉布和新的水晶谷團隊副本。|r",
+	[1610] = "|cFFFFAAAA包含安其拉和新的夢魘林地團隊副本。|r",
+	[1611] = "|cFFFFAAAA包含納克薩瑪斯和新的卡拉贊墓穴地城。|r",
+	[1612] = "|cFFFFAAAA包含血色領區團隊副本、新亞法隆的全新戶外與專業技能內容和全新的傳說武器任務線。|r",
 })
 do phases[key].lore = value; end
 for key,value in pairs({

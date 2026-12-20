@@ -6591,7 +6591,6 @@ s(316219)/i(284848),	--
 s(316314)/i(285093),	--
 s(316319)/i(285103),	--
 s(316356)/i(285242),	-- Monster - 2H Mace, Barrow Deeps - Red
-s(316383)/i(285283),	--
 s(317118)/i(285874),	--
 s(317254)/i(286139),	-- Monster - 1H Mace, Barrow Deeps - Red
 s(317255)/i(286140),	-- Monster - Shield, Paladin

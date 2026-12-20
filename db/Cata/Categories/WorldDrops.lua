@@ -3624,7 +3624,7 @@ i(5784,{description="Drops from murlocs Blackfathom Deeps.",maps={221},q=1}),
 i(5523,{description="Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 1-20.",maps={1411,1413,1420,1421,1429,1432,1433,1436,1439,1440,1447,1942,1943,1950},q=1,g={
 i(5503,{q=1}),
 i(5498,{q=2})}}),
-i(6889,{crs={15649,15650,17186,17187,17188,17189,17372,17373,17374,17448},description="Drops from birds, owlkin and striders in entry- and lower level vanilla zones, which can be found all over Azuremyst Isle and Eversong Woods except Ammen Vale and Sunstrider Isle.",maps={1941,1943},q=1}),
+i(6889,{crs={15649,15650,17186,17187,17188,17189,17372,17373,17374,17448},description="Drops from birds, owlkin and striders in entry- and lower level vanilla zones, which can be found all over Azuremyst Isle and Eversong Woods except Ammen Vale and Sunstrider Isle.",q=1}),
 i(4402,{crs={14398},description="Cataclysm messed up with the drop sources for Small Flame Sacs. Supposed to drop from small dragonkin like darters and whelps. Eldreth Darters in The Capital Gardens in Dire Maul seems to be the most reliable source.",maps={234},q=1}),
 i(5465,{coords={
 [1421]={{35.7,13.7}}},crs={1780,1781,1998,1999,2000,2001,7319,12433},description="Drops from spiders in the entry- and lower level vanilla zones like spiders in Silverpine Forest and Teldrassil.",maps={1438},q=1}),

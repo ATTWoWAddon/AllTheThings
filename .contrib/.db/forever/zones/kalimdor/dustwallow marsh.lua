@@ -1082,6 +1082,9 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 64.4, 28.6, MAP.DUSTWALLOW_MARSH },
 				},
 				groups = {
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(285095, {	-- Twitching Eye
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -1105,6 +1108,9 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					i(285100, {	-- Serrated Raptor Teeth
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14231, {	-- Drogoth the Roamer
@@ -1116,6 +1122,9 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 42.8, 22.0, MAP.DUSTWALLOW_MARSH },
 				},
 				groups = {
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(285089, {	-- Swamp Roamer's Band
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),

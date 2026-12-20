@@ -1414,11 +1414,17 @@ end
 local function HandleRightClickAlt(self, reference, window)
 	app.AddTomTomWaypoint(reference)
 end
+local function HandleRightClickControl(self, reference, window)
+	-- Ctrl Right Click on a data row adds it to (or removes it from) the Shortcuts at the top of the Main list
+	if self.index > 0 and app.ToggleShortcut then
+		return app.ToggleShortcut(reference)
+	end
+end
 
 ClickHandlers = {
 	RightButton = {
 		{handler = HandleRightClickDefault},
-		-- {ctrl = 1, handler = nil},
+		{ctrl = 1, handler = HandleRightClickControl},
 		-- {shift = 1, ctrl = 1, handler = nil},
 		{shift = 1, handler = HandleRightClickShift},
 		{alt = 1, handler = HandleRightClickAlt},
@@ -3944,7 +3950,8 @@ OnInitForPopout = function(self, group)
 
 	app.HandleEvent("OnNewPopoutGroup", self.data)
 	-- Sort any content added to the Popout data by the Global sort (not for popped out difficulty groups)
-	if not (self.data.difficultyID or self.data.instanceID) then
+	-- 'skipPopoutSort': the group's content is already in the order it should show (sorting very large lists lags)
+	if not (self.data.difficultyID or self.data.instanceID or self.data.skipPopoutSort) then
 		app.Sort(self.data.g, app.SortDefaults.Global)
 	end
 
