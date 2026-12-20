@@ -21,6 +21,16 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
+# Tool documentation may contain literal code. Use one list to check each file
+# only in the documentation group and fail if a tracked copy is missing.
+$toolXmlDocumentation = @(
+	'.contrib/.tools/Csv.xml',
+	'.contrib/.tools/CsvHelper.xml',
+	'.contrib/.tools/Database.xml',
+	'.contrib/.tools/KeraLua.xml',
+	'.contrib/.tools/Microsoft.Bcl.AsyncInterfaces.xml'
+)
+
 # Check only explicitly scoped text files; legacy sections and binary assets are
 # outside this workflow, and this does not claim to validate every repository file.
 $groups = @{
@@ -46,16 +56,13 @@ $groups = @{
 			':(glob)**/App.config',
 			':(glob)**/app.config',
 			':(glob)**/*.exe.config',
-			':(glob)**/*.dll.config',
-			':(exclude,literal).contrib/.tools/Csv.xml',
-			':(exclude,literal).contrib/.tools/Database.xml',
-			':(exclude,literal).contrib/.tools/KeraLua.xml'
-		)
+			':(glob)**/*.dll.config'
+		) + @($toolXmlDocumentation | ForEach-Object { ":(exclude,literal)$_" })
 		Required = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
 	}
 	'xml-documentation' = @{
-		Pathspecs = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
-		Required = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
+		Pathspecs = $toolXmlDocumentation
+		Required = $toolXmlDocumentation
 	}
 	'documentation' = @{
 		Pathspecs = @(':(glob)**/*.md')
