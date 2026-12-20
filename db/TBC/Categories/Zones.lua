@@ -18191,6 +18191,7 @@ q(482,{coords={
 [1421]={{44.2,39.8}}},lvl=10,qgs={1938},r=1,rwp=40003,sourceQuests={481}}),
 q(435,{coords={
 [1421]={{56.2,9.2}}},lvl=10,qgs={1978},r=1,rwp=40003,g={
+qo(1,{providers={{"n",1978}}}),
 s(118778,3455,{b=1,f=25,q=1})}}),
 q(425,{coords={
 [1421]={{53.4,13.4}}},lvl=10,qgs={1950},r=1,rwp=40003,sourceQuests={430},g={
@@ -18267,7 +18268,7 @@ q(429,{coords={
 [1421]={{53.4,13.4}}},cost={{"i",3164,6}},lvl=10,qgs={1950},r=1,rwp=40003,sourceQuests={428},sym={{"select","itemID",4596}},g={
 r(4508,{description="This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde Alchemists.",itemID=4597,learnedAt=50,q=2,requireSkill=171})}}),
 q(1359,{coords={
-[1421]={{43.4,40.8}}},lvl=10,maps={1458},qgs={1937},qis={6016},r=1,rwp=40003,sourceQuests={3221}})}),
+[1421]={{43.4,40.8}}},lvl=10,maps={1458},qgs={1937},qis={10283},r=1,rwp=40003,sourceQuests={3221}})}),
 h(-46,{
 n(1920,{coords={
 [1421]={{63.4,65.2}}},r=1,rwp=40003,g={

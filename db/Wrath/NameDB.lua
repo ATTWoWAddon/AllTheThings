@@ -5271,7 +5271,7 @@ local phases = {
 	},
 	[17] = {
 		name = "Phase 1",
-		description = "|cFFAAFFAAThis was not available until Phase 1 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 1 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Karazhan, Magtheridon's Lair, and Gruul's Lair.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20505,
@@ -5286,7 +5286,7 @@ local phases = {
 	},
 	[18] = {
 		name = "Phase 2",
-		description = "|cFFAAFFAAThis was not available until Phase 2 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 2 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Serpentshrine Cavern, Tempest Keep: The Eye, and Swift Druid Flight Forms.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20505,
@@ -5310,7 +5310,7 @@ local phases = {
 	},
 	[19] = {
 		name = "Phase 3",
-		description = "|cFFAAFFAAThis was not available until Phase 3 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 3 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Hyjal Summit and the Black Temple in addition to the vast majority of end game daily / faction content.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20506,
@@ -5334,7 +5334,7 @@ local phases = {
 	},
 	[20] = {
 		name = "Phase 4",
-		description = "|cFFAAFFAAThis was not available until Phase 4 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 4 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Zul'Aman.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20506,
@@ -5342,7 +5342,7 @@ local phases = {
 	},
 	[21] = {
 		name = "Phase 5",
-		description = "|cFFAAFFAAThis was not available until Phase 5 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 5 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Sunwell Plateau and the Isle of Quel'Danas daily content.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20508,
@@ -5350,7 +5350,7 @@ local phases = {
 	},
 	[2101] = {
 		name = "Sanctum",
-		description = "|cFFAAFFAAThis was not available until the Sanctum on the Isle of Quel'Danas was completed.|r",
+		description = "|cFFAAFFAAThis became available after the Shattered Sun Offensive retook the Sanctum on the Isle of Quel'Danas.|r",
 		lore = "|cFFFFAAAAIf the Shattered Sun Offensive has retaken the Sanctum and begun retaking the Armory and setting up the Portal on your realm, turn this on.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 30400,

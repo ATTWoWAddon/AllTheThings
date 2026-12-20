@@ -37803,7 +37803,7 @@ s(31531,62849,{b=1,f=4,loc=44})}}),
 q(27746,{awp=40003,coords={
 [21]={{45.3,84.4}}},lvl=7,qgs={46124},r=1,sourceQuests={27601}}),
 q(435,{coords={
-[21]={{56.2,9.2}}},qgs={1978},r=1,rwp=40003,u=2,g={
+[21]={{56.2,9.2}}},crs={1978},qgs={1978},r=1,rwp=40003,u=2,g={
 s(1277,3455,{b=1,f=25,u=2})}}),
 q(27181,{awp=40003,coords={
 [21]={{46.1,50.2}}},crs={45195},lvl=5,qgs={45195},r=1,sourceQuests={27098}}),
@@ -38008,7 +38008,7 @@ q(429,{coords={
 [21]={{53.4,13.4}}},cost={{"i",3164,6}},qgs={1950},r=1,rwp=40003,sourceQuests={428},sym={{"select","itemID",4596}},u=2,g={
 r(4508,{description="This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde Alchemists.",itemID=4597,requireSkill=171,skillID=2485,u=2})}}),
 q(1359,{coords={
-[21]={{43.4,40.8}}},maps={90},qgs={1937},qis={6016},r=1,rwp=40003,sourceQuests={3221},u=2})}),
+[21]={{43.4,40.8}}},maps={90},qgs={1937},qis={10283},r=1,rwp=40003,sourceQuests={3221},u=2})}),
 h(-46,{
 n(1920,{awp=100107,coords={
 [21]={{63.5,58.3}}},description="Found upstairs at the given coordinates.\n\nHorde players who have started questing in the zone should complete the main storyline to prevent phasing issues.",r=1,g={
@@ -88168,6 +88168,7 @@ prof(773,{
 n(92195,{coords={
 [627]={{41.3,37}}},g={
 h(-679,{awp=110207,g={
+r(1317428,{awp=120107,learnedAt=85,requireSkill=773,skillID=2508}),
 r(1260711,{learnedAt=85,requireSkill=773,skillID=2508}),
 r(1263344,{learnedAt=85,requireSkill=773,skillID=2508}),
 r(1313522,{awp=120105,learnedAt=90,requireSkill=773,skillID=2508}),
@@ -122559,10 +122560,15 @@ crit(50056,{achID=14311,id=10})}}),
 o(339587,{coords={
 [1533]={{54.4,81.8},{54.4,82.7}}},g={
 i(173973,{b=1})}}),
+o(352239,{description="Found scattered around the zone. The Ripe Purian is used to open Silver Strongboxes and the Steward's Golden Chest.",sourceQuests={62730},g={
+i(178915,{f=55})}}),
 o(339601,{coords={
 [1533]={{53.5,80.4},{54.4,83.8},{56.1,83}}},cost={{"i",173973,2}},description="Take the |cFFFFFFFFPurian|r from the bench at |cFFFFFFFF54.3, 81.8|r, place them in the tribute bowls at |cFFFFFFFF54.4, 83.8|r and |cFFFFFFFF56.1, 83.0|r, and follow the light to the treasure at |cFFFFFFFF53.5, 80.4|r.",questID=58298,g={
 toy(173984,{b=1}),
 crit(50047,{achID=14311,id=1})}}),
+o(363825,{coords={
+[1533]={{52.8,45.1}}},cost={{"i",180049,1}},description="Opened during The Sweetest Tribute.",questID=62734,sourceQuests={62730},g={
+toy(184418,{b=1,lvl=48})}}),
 o(352754,{cost={{"i",180049,1}},sourceQuests={62733},type="AsGenericObjectContainer",g={
 toy(184418,{b=1,lvl=48}),
 o(352754,{coords={
@@ -122951,7 +122957,6 @@ s(110309,176802,{f=20,lvl=50}),
 s(110307,176800,{f=26,lvl=50}),
 s(110420,176987,{f=6,loc=45,lvl=50}),
 s(110306,176799,{f=20,lvl=50}),
-i(178915,{description="Can be looted from objects scattered around the zone. Used to open Silver Strongboxes and the Steward's Golden Chest.",f=55}),
 s(110304,176797,{f=1,lvl=50}),
 s(110298,176791,{f=6,loc=43,lvl=50}),
 s(110271,176764,{f=6,loc=42,lvl=50}),
@@ -163003,10 +163008,6 @@ q(93612,{awp=120005,coords={
 [2393]={{48.9,64.6}}},isWeekly=1,lvl=90,qgs={256212},g={
 i(250116,{awp=120001,b=1,lvl=90,rwp=120100,u=2}),
 i(274714,{awp=120100,rwp=120200})}}),
-q(93497,{awp=120007,coords={
-[2393]={{48.9,64.6}}},isWeekly=1,qgs={256212},g={
-i(250116,{awp=120001,b=1,lvl=90,rwp=120100,u=2}),
-i(274714,{awp=120100,rwp=120200})}}),
 q(93607,{awp=120007,coords={
 [2393]={{48.9,64.6}}},isWeekly=1,lvl=90,qgs={256212},g={
 i(250116,{awp=120001,b=1,lvl=90,rwp=120100,u=2}),
@@ -168966,14 +168967,14 @@ q(91928,{coords={
 q(91929,{coords={
 [2405]={{26.4,67.6}}},isDaily=1,lvl=90,qgs={244749},qis={248905}}),
 q(54781,{coords={
-[2405]={{26.4,67.6}}},isDaily=1,lvl=90,qgs={244749},qis={248927},r=2,g={
+[2405]={{26.4,67.6}}},isDaily=1,lvl=90,qgs={244749},qis={248927},g={
 o(567209,{coords={
 [2405]={{24.2,68.1},{25.2,66},{25.2,69.7},{25.7,68.5},{26,67.1},{27,66.1},{27.1,69},{27.4,69.8},{28.2,70.2},{29,67.4},{29.9,68.6},{30.4,66.9}}},g={
 i(248929)}})}})}),
 h(-47,{
 i(246951,{b=1}),
 i(248680,{b=1}),
-ah(260940,{providers={{"i",260940},{"i",260979},{"i",268485}},type="i",g={
+ah(260940,{providers={{"i",260940},{"i",260979},{"i",268485},{"i",279526}},type="i",g={
 mnt(1261334,{itemID=257180}),
 p(4983,{itemID=265030,npcID=257908,spellID=1273131}),
 r(1236100,{itemID=256761,requireSkill=333,skillID=2909}),

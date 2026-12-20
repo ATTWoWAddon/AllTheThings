@@ -35634,6 +35634,7 @@ q(27746,{awp=40003,coords={
 [1421]={{45.3,84.4}}},qgs={46124},r=1,sourceQuests={27601}}),
 q(435,{coords={
 [1421]={{56.2,9.2}}},lvl=10,qgs={1978},r=1,rwp=40003,u=2,g={
+qo(1,{providers={{"n",1978}},u=2}),
 s(118778,3455,{b=1,f=25,q=1,u=2})}}),
 q(27181,{awp=40003,coords={
 [1421]={{46.1,50.2}}},qgs={45195},r=1,sourceQuests={27098},g={
@@ -35853,7 +35854,7 @@ q(429,{coords={
 [1421]={{53.4,13.4}}},cost={{"i",3164,6}},lvl=10,qgs={1950},r=1,rwp=40003,sourceQuests={428},sym={{"select","itemID",4596}},u=2,g={
 r(4508,{description="This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde Alchemists.",itemID=4597,learnedAt=50,q=2,requireSkill=171,u=2})}}),
 q(1359,{coords={
-[1421]={{43.4,40.8}}},lvl=10,maps={1458},qgs={1937},qis={6016},r=1,rwp=40003,sourceQuests={3221},u=2})}),
+[1421]={{43.4,40.8}}},lvl=10,maps={1458},qgs={1937},qis={10283},r=1,rwp=40003,sourceQuests={3221},u=2})}),
 h(-46,{
 n(1920,{awp=100107,coords={
 [1421]={{63.5,58.3}}},description="Found upstairs at the given coordinates.\n\nHorde players who have started questing in the zone should complete the main storyline to prevent phasing issues.",r=1,rwp=40003,u=2,g={

@@ -2533,7 +2533,7 @@ i(97832,{lvl=35,spellID=141843,u=2}),
 i(97830,{lvl=35,spellID=141866,u=2}),
 i(97827,{lvl=35,spellID=141863,u=2})}})}}),
 h(-657,_.ResolveQuestData({aqd=
-{icon=464076},awp=50100,hqd=
+{icon=464076},awp=50100,description="The campaign begins in front of Shrine of Seven Stars/Shrine of Two Moons in Vale of Eternal Blossoms.\n\nThe campaign is very segmented and whenever the questline abandones you around the world, you will find the continuation in Domination Point/Lion's Landing when it is available.",hqd=
 {icon=464078},maps={418},g={
 h(-12,{
 ach(8206,{r=1}),
@@ -2693,7 +2693,7 @@ q(32150,{coords={
 q(32400,{coords={
 [418]={{94.5,28.4}}},lvl=15,minReputation={1376,42000},qgs={67940},r=2,sourceQuests={32336,32337,32338}}),
 q(32380,{coords={
-[418]={{89.5,32.5}}},lvl=15,minReputation={1376,3950},qgs={67940},r=2,sourceQuests={32109}}),
+[418]={{89.5,32.5}}},description="Do not ignore the first objective - you are required to buy the portal reagents from Proveditor Grantley and use the portal!",lvl=15,minReputation={1376,3950},qgs={67940},r=2,sourceQuests={32109}}),
 q(32394,{coords={
 [379]={{32.8,26.1}}},lvl=15,qgs={67734},r=2,sourceQuests={32393},g={
 crit(22434,{achID=7928,id=8,r=2})}}),
@@ -2899,7 +2899,7 @@ q(32126,{coords={
 q(32398,{coords={
 [418]={{10.4,53.7}}},lvl=15,minReputation={1375,42000},qgs={67939},r=1,sourceQuests={32412,32413}}),
 q(32327,{coords={
-[57]={{40,50.4}}},lvl=15,qgs={68077},r=1,sourceQuests={32326}}),
+[57]={{40,50.4}}},description="Be aware that ANY abilities will decloak you. Your destination is the burrow under Cenarion Enclave, accessed at coords 38.9, 33.1.",lvl=15,qgs={68077},r=1,sourceQuests={32326}}),
 q(32392,{coords={
 [379]={{32.9,26.3}}},lvl=15,qgs={68337},r=1,sourceQuests={32391},g={
 crit(22452,{achID=7929,id=9,r=1})}}),
@@ -3020,6 +3020,7 @@ n(67881,{coords={
 [418]={{94.4,29.3}}},r=2,g={
 cq(38071,{awp=60100,b=1,cost={{"i",91877,500}},itemID=122202,lvl=10,OnTooltip=_.OnTooltipDB.MusicRollItem,spellID=181577,g={
 crit(27744,{achID=10015,id=8,r=2})}}),
+i(92431,{cost={{"i",91877,5}},f=55,spellID=133790}),
 i(92532,{cost={{"i",91877,2000}},description="Using the Rodent Crate will spawn 5-7 Sumprush Rodents in the surrounding area. Any players may engage in battle with these wild pets, not just the user of the item.|r",f=55,spellID=134148,g={
 p(1128,{npcID=68506})}})}}),
 n(69060,{coords={
