@@ -1457,6 +1457,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Les Anciens de l'Alliance",
 	[-727] = "Les Anciens des donjons",
 	[-728] = "Les Anciens de la Horde",
+	[-825] = "Marchande de Terremine",
 	[-840] = "Voyage de saison JcJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {

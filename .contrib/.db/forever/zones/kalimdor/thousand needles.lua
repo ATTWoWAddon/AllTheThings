@@ -1049,6 +1049,9 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					{ 65.6, 85.6, MAP.THOUSAND_NEEDLES },
 				},
 				groups = {
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(8224),	-- Silithid Ripper
 				},
 			}),

@@ -1448,6 +1448,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Anciãos da Aliança",
 	[-727] = "Anciãos das Masmorras",
 	[-728] = "Anciãos da Horda",
+	[-825] = "Comerciante da Inframina",
 	[-840] = "Jornada da série JxJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {

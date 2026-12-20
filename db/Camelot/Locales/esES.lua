@@ -1500,7 +1500,13 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Ancestros de la Alianza",
 	[-727] = "Ancestros de las mazmorras",
 	[-728] = "Ancestros de la Horda",
+	[-799] = "Libros de la biblioteca",
+	[-808] = "Logística comercial",
+	[-809] = "Libranzas del artesano",
+	[-810] = "Cajones saqueados",
 	[-818] = "Promociones de temporada de Forever",
+	[-824] = "Divisas",
+	[-825] = "Comerciante de Minahonda",
 	[-840] = "Viaje de temporada de JcJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {
@@ -1521,10 +1527,14 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-357] = "Se puede acceder a esta parte de la mazmorra desde el portal más al oeste. (lado izquierdo)",
 	[-365] = "Stratholme está dividida en dos lados.\n\nEste lado se conoce comúnmente como el lado \"Vivo\" o \"Escarlata\", que ha sido tomado por la Cruzada Escarlata.",
 	[-366] = "Stratholme está dividida en dos lados.\n\nEste lado se conoce comúnmente como el lado de los 'Muertos' o del 'Azote', que el Azote ha tomado.",
+	[-554] = "A diferencia de la Casa de Subastas habitual, donde se compran objetos a otros jugadores, en el Mercado Negro los artículos son generados y puestos a la venta por PNJ. Estos objetos permanecen disponibles durante un único día. La oferta es variada: abarca desde objetos difíciles de conseguir hasta objetos provenientes del TCG que no se pueden obtener por ninguna otra vía. Dado que estos objetos aparecen con poca frecuencia, no debe considerarse una vía fiable para farmear objetos raros.",
 	[-721] = "Contiene contenido que está disponible en la Zona actual, pero que se obtiene directamente de otra Zona.",
 	[-723] = "Aumentan los informes de incursiones elementales en diferentes partes de Kalimdor. Cada pocos días, una nueva oleada de elementales se abre paso a la fuerza en las regiones de Silithus, el Cráter de Un'Goro, Azshara y Cuna del Invierno, aparentemente con el único propósito de ver hasta dónde pueden penetrar en estos territorios antes de ser repelidos por las fuerzas de la Horda o la Alianza. Investiga estas regiones y ayuda a tus aliados a contrarrestar estas misteriosas invasiones.",
 	[-735] = "Esta sección está destinada a sistemas introducidos durante una expansión que involucre varias zonas.\nSi una función de expansión es exclusiva de una sola zona, se puede encontrar dentro de esa zona en ATT; de lo contrario, para reducir la duplicación y el tamaño excesivo de la base de datos, se puede encontrar a continuación.",
 	[-736] = "Esta sección está destinada a promociones del mundo real que introdujeron contenido extremadamente raro en el juego antes de que algunos de ellos aparecieran en la tienda del juego.",
+	[-808] = "La Autoridad Comercial de Azeroth y Suministros y Logística de Durotar pagan por ayudar a transportar mercancías por todo Azeroth. Completa Órdenes de Artesano y Cajones saqueados para obtener reputación y Favor de mercader; después, utiliza dicho favor con sus vendedores.",
+	[-809] = "Las Libranzas selladas de oficial, de experto y de artesano se pueden encontrar por todo Azeroth y contienen una orden de trabajo aleatoria del rango correspondiente. Cada libranzas inicia una misión de uso único que consiste en entregar un objeto fabricado a un cliente señalado en el mapa; al completarla, obtendrás reputación con la Autoridad Comercial de Azeroth o con Suministros y Logística de Durotar. No es necesario que poseas la profesión en cuestión.",
+	[-810] = "Los Cajones saqueados se obtienen de criaturas de nivel 10 o superior por todo Azeroth. Lee la etiqueta para identificar el envío, llénalo con uno de los lotes indicados para crear un Cajón sellado y entrégalo al representante comercial de tu facción para obtener el Favor de mercader.",
 	[-818] = "Estas promociones tuvieron lugar durante World of Warcraft: Forever. \n\nEstán enumeradas en el orden en que aparecieron por primera vez.",
 })
 localize(L.HEADER_LORE, {

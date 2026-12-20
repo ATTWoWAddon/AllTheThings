@@ -1445,6 +1445,7 @@ localize(L.HEADER_NAMES, {
 	[-726] = "Die Urahnen der Allianz",
 	[-727] = "Die Urahnen der Dungeons",
 	[-728] = "Die Urahnen der Horde",
+	[-825] = "Händlerin aus Undermine",
 	[-840] = "PvP-Saisonreise",
 })
 localize(L.HEADER_DESCRIPTIONS, {
