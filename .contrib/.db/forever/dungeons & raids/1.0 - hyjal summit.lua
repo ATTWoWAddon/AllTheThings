@@ -172,9 +172,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278313),	-- Cowl of Winter's Grace
 				i(278542),	-- Dreamsap Wristguards
 				i(278480),	-- Foreststalker Treads
-				i(278316, {	-- Froststride Sabatons
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278316),	-- Froststride Sabatons
 				i(278312),	-- Frozen Shoulderpads
 				i(278318),	-- Headdress of Enduring Faith
 				i(278315),	-- Helm of the Unbreakable
@@ -292,6 +290,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279488),	-- Nightsaber Leggings
 				i(278259),	-- Phantom Commander Cloak
 				i(278456),	-- Rootbinder's Boots
+				i(278447),	-- Sacred Glade Talwar
 				i(278457),	-- Starsong Circlet
 			},
 		}),
@@ -301,6 +300,8 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278395, {	-- Band of the Bound Wyrm
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
+				i(278476),	-- Bark of the Scale
+				i(278408),	-- Chaps of Faded Reverie
 				i(278405),	-- Despair's End
 				i(278394),	-- Drake Root Pauldrons
 				i(278429),	-- Dreambound Husk
