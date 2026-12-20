@@ -2795,6 +2795,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					coords = {
 						{ 40.9, 61.5, FOUNDERS_POINT },
 						{ 41.1, 43.2, FOUNDERS_POINT },
+						{ 58.0, 63.9, RAZORWIND_SHORES },
 					},
 				}),
 				o(569209, {	-- Candy Cane Gift Dispenser
