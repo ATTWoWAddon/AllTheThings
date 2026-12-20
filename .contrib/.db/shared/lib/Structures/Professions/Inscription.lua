@@ -276,10 +276,11 @@ COMMON_DRAENOR_INSCRIPTION_RECIPES = applyclassicphase(WOD_PHASE_ONE, sharedData
 }));
 --]]
 LEGION_INSCRIPTION = applyclassicphase(LEGION_PHASE_ONE, bubbleDownFiltered({ timeline = { ADDED_7_0_3_LAUNCH } },FILTERFUNC_recipeID, {
-	n(DECOR, sharedDataSelf({timeline = { ADDED_11_2_7 }}, {
+	n(DECOR, sharedDataSelf({ timeline = { ADDED_11_2_7 } }, {
+		r(1317428, { timeline = { ADDED_12_1_7 }, }),	-- Arcanist's Research Board
 		r(1260711),	-- Covered Square Suramar Table
 		r(1263344),	-- Dalaran Display Shelves
-		r(1313522, { timeline = { ADDED_12_1_5 } });	-- Eredath Artisan's Workbench
+		r(1313522, { timeline = { ADDED_12_1_5 } }),	-- Eredath Artisan's Workbench
 		r(1260719),	-- Nightborne Jeweler's Table
 		r(1260737),	-- Suramar Dresser
 		r(1260730),	-- Suramar Storage Crate
