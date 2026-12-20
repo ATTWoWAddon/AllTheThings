@@ -3338,7 +3338,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			}),
 			q(48653, {	-- A Bejeweled Prison
 				description = "Area: |cFFf09f26Nazmir|r",
-				provider = { "i", 152655 },	-- Restored Eye of Obsidian (QS!)
+				qs = 152655,	-- Restored Eye of Obsidian (QS!)
 				cost = {{ "i", 152656, 5 },},	-- Eye of Obsidian Fragment
 				races = HORDE_ONLY,
 				lvl = 20,

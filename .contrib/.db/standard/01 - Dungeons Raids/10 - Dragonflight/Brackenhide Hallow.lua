@@ -21,6 +21,9 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					provider = { "n", 186480 },	-- Brena
 					coord = { 13.2, 49.6, THE_AZURE_SPAN },
 					groups = {
+						objective(1, {	-- 0/1 Decay source slain
+							provider = { "n", 186121 },	-- Decatriarch Wratheye
+						}),
 						i(193661),	-- Blightweaver's Clutches
 						i(193671),	-- Bloodied Wedding Ring
 						i(193666),	-- Tuskarr Bone Necklace

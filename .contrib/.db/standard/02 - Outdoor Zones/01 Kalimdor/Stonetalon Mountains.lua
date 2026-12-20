@@ -191,6 +191,12 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Zonya the Sadist
+								provider = { "n", 66137 },	-- Zonya the Sadist <Master Pet Tamer>
+								coord = { 59.6, 71.6, STONETALON_MOUNTAINS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -1140,10 +1146,8 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			}),
 			q(25846, {	-- Grundig Darkcloud, Chieftain of the Grimtotem
 				sourceQuest = 25822,	-- Armaments for War
-				providers = {
-					{ "n", 41229 },	-- Force Commander Valen
-					{ "i", 56061 },	-- Alliance Weapon Crates
-				},
+				provider = { "n", 41229 },	-- Force Commander Valen
+				qi = 56061,	-- Alliance Weapon Crates (PQI!)
 				coord = { 71.1, 79.7, STONETALON_MOUNTAINS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1230,7 +1234,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 			}),
 			q(25647, {	-- Illegible Orc Letter
 				sourceQuest = 25640,	-- Bombs Away: Windshear Mine
-				provider = { "i", 55181 },	-- Illegible Orc Letter
+				qs = 55181,	-- Illegible Orc Letter (QS!)
 				coord = { 72.3, 61.7, STONETALON_MOUNTAINS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1632,7 +1636,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				},
 			}),
 			q(26016, {	-- Orders from Base Camp
-				provider = { "i", 56474 },	-- Orders from Base Camp
+				qs = 56474,	-- Orders from Base Camp (QS!)
 				timeline = { ADDED_4_0_3, REMOVED_5_0_4 },
 				races = HORDE_ONLY,
 				crs = { 41937 },	-- Marshal Paltrow

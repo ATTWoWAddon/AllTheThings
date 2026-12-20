@@ -215,6 +215,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 						timeline = { ADDED_5_1_0 },
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Flowing Pandaren Spirit
+								provider = { "n", 68462 },	-- Flowing Pandaren Spirit <Grand Master Pet Tamer>
+								coord = { 61.2, 87.6, DREAD_WASTES },
+							}),
 							i(93147, {	-- Pandaren Spirit Pet Supplies
 								sym = {{"select","itemID",
 									89139,	-- Chain Pet Leash
@@ -238,6 +242,10 @@ maproot(PANDARIA, DREAD_WASTES, {
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Wastewalker Shu
+								provider = { "n", 66739 },	-- Wastewalker Shu <Grand Master Pet Tamer>
+								coord = { 55.0, 37.4, DREAD_WASTES },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -390,7 +398,22 @@ maproot(PANDARIA, DREAD_WASTES, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/8 Gurthani Tablet
-						provider = { "i", 85634 },	-- Gurthani Tablet
+						providers = {
+							{ "i", 85634 },	-- Gurthani Tablet
+							{ "o", 213314 },	-- Gurthani Tablet
+						},
+						coords = {
+							{ 65.9, 27.7, DREAD_WASTES },
+							{ 66.1, 31.4, DREAD_WASTES },
+							{ 66.4, 28.7, DREAD_WASTES },
+							{ 66.9, 29.9, DREAD_WASTES },
+							{ 67.9, 30.8, DREAD_WASTES },
+							{ 68.3, 28.9, DREAD_WASTES },
+							{ 68.8, 20.8, DREAD_WASTES },
+							{ 69.5, 29.9, DREAD_WASTES },
+							{ 69.6, 22.9, DREAD_WASTES },
+							{ 70.0, 25.8, DREAD_WASTES },
+						},
 					}),
 				},
 			}),
@@ -940,8 +963,8 @@ maproot(PANDARIA, DREAD_WASTES, {
 			q(31398, {	-- Falling to Pieces
 				sourceQuest = 31091,	-- Reunited
 				provider = { "o", 214062 },	-- Glowing Amber
-				qi = 86533,	-- Glowing Amber (PQI!)
 				coord = { 41.8, 63.7, DREAD_WASTES },
+				qi = 86533,	-- Glowing Amber (PQI!)
 				groups = {
 					i(84626),	-- Sunset Satin Robe
 					i(84627),	-- Sunset Hide Robes
@@ -1219,7 +1242,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31598, {	-- Kypa'rak's Core
-				provider = { "i", 87871 },	-- Massive Kyparite Core
+				qs = 87871,	-- Massive Kyparite Core (QS!)
 				coord = { 31.8, 57.8, DREAD_WASTES },
 				isDaily = true,
 				cr = 65229,	-- Kypa'rak
@@ -1539,7 +1562,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31023, {	-- Relics of the Swarm
-				provider = { "i", 82870 },	-- Strange Relic
+				qs = 82870,	-- Strange Relic (QS!)
 				coord = { 62.9, 57.8, DREAD_WASTES },
 				cr = 61970,	-- Mistblade Ripper
 				groups = {
@@ -1608,8 +1631,8 @@ maproot(PANDARIA, DREAD_WASTES, {
 				description = "Must be on or have completed |cFFFFD700The Heavens Hum With War|r.",
 				sourceQuest = 31398,	-- Falling to Pieces
 				provider = { "o", 212389 },	-- Scroll of Auspice
-				qi = 84586,	-- Scroll of Auspice (PQI!)
 				coord = { 53.1, 12.4, DREAD_WASTES },
+				qi = 84586,	-- Scroll of Auspice (PQI!)
 				groups = {
 					i(84071),	-- Charm of Ten Songs
 					i(84072),	-- Braid of Ten Songs
@@ -1659,7 +1682,22 @@ maproot(PANDARIA, DREAD_WASTES, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/6 Amber Sap
-						provider = { "i", 85664 },	-- Amber Sap
+						providers = {
+							{ "i", 85664 },	-- Amber Sap
+							{ "o", 213319 },	-- Amber Pot
+						},
+						coords = {
+							{ 10.4, 36.2, DREAD_WASTES },
+							{ 63.9, 19.6, DREAD_WASTES },
+							{ 64.3, 42.1, DREAD_WASTES },
+							{ 65.0, 32.1, DREAD_WASTES },
+							{ 65.4, 21.7, DREAD_WASTES },
+							{ 65.6, 38.2, DREAD_WASTES },
+							{ 65.7, 17.9, DREAD_WASTES },
+							{ 65.8, 34.1, DREAD_WASTES },
+							{ 65.9, 44.4, DREAD_WASTES },
+							{ 66.2, 26.9, DREAD_WASTES },
+						},
 					}),
 				},
 			}),
@@ -1979,7 +2017,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 				},
 			}),
 			q(31599, {	-- The Matriarch's Maw
-				provider = { "i", 87878 },	-- Enormous Kunchong Mandibles
+				qs = 87878,	-- Enormous Kunchong Mandibles (QS!)
 				coords = {
 					{ 42.0, 35.6, DREAD_WASTES },
 					{ 41.6, 34.0, DREAD_WASTES },
@@ -2086,7 +2124,7 @@ maproot(PANDARIA, DREAD_WASTES, {
 			}),
 			q(31677, {	-- The Warlord's Ashes
 				description = "Requires 2 players. One must |cFFFFD700/sit|r on the red rune while the other must |cFFFFD700/lay|r on the green rune.",
-				provider = { "i", 88715 },	-- Ashes of Warlord Gurthan
+				qs = 88715,	-- Ashes of Warlord Gurthan (QS!)
 				coord = { 66.3, 31.7, DREAD_WASTES },
 				isDaily = true,
 				cr = 65502,	-- Warlord Gurthan

@@ -209,97 +209,98 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								n(QUESTS, {
 									q(62976, {	-- Artisan Tool Belt
 										sourceQuests = { 62981 },	-- Blueprint: Artisan Tool Belt
-										provider = { "i", 184578 },	-- Artisan Tool Belt
+										qs = 184578,	-- Artisan Tool Belt (QS!)
 									}),
 									q(60945, {	-- Deep Echo Trident
 										sourceQuests = { 60946 },	-- Blueprint: Deep Echo Trident
-										provider = { "i", 181499 },	-- Deep Echo Trident
+										qs = 181499,	-- Deep Echo Trident (QS!)
 									}),
 									q(61714, {	-- Gilded Abacus
 										sourceQuests = { 62971 },	-- Blueprint: Gilded Abacus
-										provider = { "i", 184580 },	-- Gilded Abacus
+										qs = 184580,	-- Gilded Abacus (QS!)
 									}),
 									q(60497, {	-- Herald's Footpads
 										sourceQuests = { 60496 },	-- Into the Coliseum
 										provider = { "n", 168427 },	-- Artemede
 										coord = { 28.2, 42.4, ARCHONS_RISE },
+										qi = 180464,	-- Blueprint: Herald's Footpads (PQI!)
 										groups = {
 											i(180464),	-- Blueprint: Herald's Footpads
 										},
 									}),
 									q(60974, {	-- Phial of Serenity
 										sourceQuests = { 60973 },	-- Blueprint: Phial of Serenity
-										provider = { "i", 184478 },	-- Phial of Serenity
+										qs = 184478,	-- Phial of Serenity (QS!)
 									}),
 									q(62998, {	-- Ring of Warding
 										sourceQuests = { 62928 },	-- Blueprint: Ring of Warding
-										provider = { "i", 184481 },	-- Ring of Warding
+										qs = 184481,	-- Ring of Warding (QS!)
 									}),
 									q(62995, {	-- Spiritforged Aegis
 										sourceQuests = { 60975 },	-- Blueprint: Spiritforged Aegis
-										provider = { "i", 184475 },	-- Spiritforged Aegis
+										qs = 184475,	-- Spiritforged Aegis (QS!)
 									}),
 									q(62483, {	-- Steward Mail Pouch
 										sourceQuests = { 62970 },	-- Blueprint: Steward Mail Pouch
-										provider = { "i", 184577 },	-- Steward Mail Pouch
+										qs = 184577,	-- Steward Mail Pouch (QS!)
 									}),
 									q(62996, {	-- Vial of Lichfrost
 										sourceQuests = { 62997 },	-- Blueprint: Vial of Lichfrost
-										provider = { "i", 184477 },	-- Vial of Lichfrost
+										qs = 184477,	-- Vial of Lichfrost (QS!)
 									}),
 									q(62986, {	-- Blueprint: Vesper of Calling
-										provider = { "i", 184450 },	-- Blueprint: Vesper of Calling
+										qs = 184450,	-- Blueprint: Vesper of Calling (QS!)
 									}),
 									q(62477, {	-- Blueprint: Skystrider Glider
-										provider = { "i", 183761 },	-- Blueprint: Skystrider Glider
+										qs = 183761,	-- Blueprint: Skystrider Glider (QS!)
 									}),
 									q(61272, {	-- Blueprint: Charm of Discord
-										provider = { "i", 181155 },	-- Blueprint: Charm of Discord
+										qs = 181155,	-- Blueprint: Charm of Discord (QS!)
 									}),
 									q(61304, {	-- Blueprint: Kyrian Smith's Kit
-										provider = { "i", 181165 },	-- Blueprint: Kyrian Smith's Kit
+										qs = 181165,	-- Blueprint: Kyrian Smith's Kit (QS!)
 									}),
 									q(63000, {	-- Blueprint: Charm of Focus
-										provider = { "i", 181238 },	-- Blueprint: Charm of Focus
+										qs = 181238,	-- Blueprint: Charm of Focus (QS!)
 									}),
 									q(62997, {	-- Blueprint: Vial of Lichfrost
-										provider = { "i", 184349 },	-- Blueprint: Vial of Lichfrost
+										qs = 184349,	-- Blueprint: Vial of Lichfrost (QS!)
 									}),
 									q(62928, {	-- Blueprint: Ring of Warding
-										provider = { "i", 184348 },	-- Blueprint: Ring of Warding
+										qs = 184348,	-- Blueprint: Ring of Warding (QS!)
 									}),
 									q(62981, {	-- Blueprint: Artisan Tool Belt
-										provider = { "i", 184414 },	-- Blueprint: Artisan Tool Belt
+										qs = 184414,	-- Blueprint: Artisan Tool Belt (QS!)
 									}),
 									q(62971, {	-- Blueprint: Gilded Abacus
-										provider = { "i", 184411 },	-- Blueprint: Gilded Abacus
+										qs = 184411,	-- Blueprint: Gilded Abacus (QS!)
 									}),
 									q(62486, {	-- Blueprint: Empyrean Refreshment
-										provider = { "i", 183794 },	-- Blueprint: Empyrean Refreshment
+										qs = 183794,	-- Blueprint: Empyrean Refreshment (QS!)
 									}),
 									q(61269, {	-- Blueprint: Charm of Persistence
-										provider = { "i", 181147 },	-- Blueprint: Charm of Persistence
+										qs = 181147,	-- Blueprint: Charm of Persistence (QS!)
 									}),
 									q(60973, {	-- Blueprint: Phial of Serenity
-										provider = { "i", 180495 },	-- Blueprint: Phial of Serenity
+										qs = 180495,	-- Blueprint: Phial of Serenity (QS!)
 									}),
 									q(60946, {	-- Blueprint: Deep Echo Trident
-										provider = { "i", 180472 },	-- Blueprint: Deep Echo Trident
+										qs = 180472,	-- Blueprint: Deep Echo Trident (QS!)
 									}),
 									q(62984, {	-- Blueprint: Medallion of Service
-										provider = { "i", 184445 },	-- Blueprint: Medallion of Service
+										qs = 184445,	-- Blueprint: Medallion of Service (QS!)
 									}),
 									q(60947, {	-- Blueprint: Charm of Fortitude
-										provider = { "i", 180482 },	-- Blueprint: Charm of Fortitude
+										qs = 180482,	-- Blueprint: Charm of Fortitude (QS!)
 									}),
 									q(60975, {	-- Blueprint: Spiritforged Aegis
-										provider = { "i", 180494 },	-- Blueprint: Spiritforged Aegis
+										qs = 180494,	-- Blueprint: Spiritforged Aegis (QS!)
 									}),
 									q(62970, {	-- Blueprint: Steward Mail Pouch
-										provider = { "i", 184407 },	-- Blueprint: Steward Mail Pouch
+										qs = 184407,	-- Blueprint: Steward Mail Pouch (QS!)
 									}),
 									q(61713, {	-- Blueprint: Charm of Quickness
-										provider = { "i", 182162 },	-- Blueprint: Charm of Quickness
+										qs = 182162,	-- Blueprint: Charm of Quickness (QS!)
 									}),
 								}),
 								filter(RECIPES, {
@@ -582,16 +583,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										sourceQuests = { 61361 },	-- Nuuminuuru
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
-										groups = {
-											i(181275),	-- Fountain of Rejuvenation (QI!)
-										},
+										qi = 181275,	-- Fountain of Rejuvenation (PQI!)
 									}),
 									q(60495, {	-- A Suitable Opponent
 										sourceQuests = { 60494 },	-- Your Friend, Dactylis
 										provider = { "n", 168485 },	-- Apolon
 										coord = { 27.8, 41.7, ARCHONS_RISE },
+										qi = 181782,	-- Soul Mirror (PQI!)
 										groups = {
-											i(181782),	-- Soul Mirror (QI!)
+											objective(1, {	-- 0/2 Depleted Goliath overcharged
+												provider = { "n", 168720 },	-- Depleted Goliath
+												coord = { 53.6, 88.8, BASTION },
+											}),
 										},
 									}),
 									q(61358, {	-- Alderyn and Myn'ir
@@ -602,18 +605,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181274, 1 },	-- 1xHeartpiercer Javelin
 										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
+										},
 									}),
 									q(60907, {	-- Ascension Calling: Kleia
-										provider = { "i", 182095 },	-- Ascension Calling: Kleia
+										qs = 182095,	-- Ascension Calling: Kleia (QS!)
 									}),
 									q(62223, {	-- Ascension Calling: Mikanikos
 										sourceQuests = { 58182 },	-- Dismantling the Opposition
-										provider = { "i", 182975 },	-- Ascension Calling: Mikanikos
+										qs = 182975,	-- Ascension Calling: Mikanikos (QS!)
 									}),
 									q(61963, {	-- Called to the Hunt
 										sourceQuests = { 61358 },	-- Alderyn and Myn'ir
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
+										qi = 181274,	-- Heartpiercer Javelin (PQI!)
 									}),
 									q(61362, {	-- Caretaker of Faeries
 										sourceQuests = { 62219 },	-- Fanciful Distractions
@@ -621,7 +630,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 51.4, 33.7, ARDENWEALD },
 										-- Rewards spell 340388 (Trial: Nuuminuuru)
 										groups = {
-											i(182969),	-- Soul Mirror (QI!)
+											objective(1, {	-- 0/1 Memory captured
+												provider = { "i", 182969 },	-- Soul Mirror
+											}),
 										},
 									}),
 									q(61369, {	-- Craven Corinth
@@ -632,6 +643,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181279, 1 },	-- 1xAshfallen Key
 										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
+										},
 									}),
 									q(61356, {	-- Echthra, Dame of Hatred
 										sourceQuests = { 60498 },	-- Overcoming the Trial
@@ -641,13 +657,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181273, 1 },	-- 1xAnointment Oil
 										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
+										},
 									}),
 									q(62219, {	-- Fanciful Distractions
 										sourceQuests = { 62218 },	-- A Fountain for Fae
 										provider = { "n", 173710 },	-- Nuuminuuru
 										coord = { 51.4, 33.7, ARDENWEALD },
 										groups = {
-											i(182974),	-- Riverblossom's Flute (QI!)
+											objective(1, {	-- 0/1 Riverblossom returned
+												provider = { "n", 173711 },	-- Riverblossom
+												coord = { 65.6, 38.6, ARDENWEALD },
+											}),
+											objective(2, {	-- 0/1 Lunarwind returned
+												provider = { "n", 173712 },	-- Lunarwind
+												coord = { 60.4, 52.2, ARDENWEALD },
+											}),
+											objective(3, {	-- 0/1 Flitterfly returned
+												provider = { "n", 173713 },	-- Flitterfly
+												coord = { 52.4, 60.4, ARDENWEALD },
+											}),
+											objective(4, {	-- 0/1 Riverblossom's Flute
+												providers = {
+													{ "i", 182974 },	-- Riverblossom's Flute
+													{ "o", 357727 },	-- Riverblossom's Flute
+												},
+												coord = { 64.9, 41.0, ARDENWEALD },
+											}),
 										},
 									}),
 									q(61357, {	-- Hatred Abated
@@ -656,20 +695,74 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 56.7, 11.6, MALDRAXXUS },
 										-- Rewards spell 337133 "Trial: Echthra"
 										groups = {
-											i(181701),	-- Soul Mirror (QI!)
+											objective(1, {	-- 0/1 Memory captured
+												provider = { "i", 181701 },	-- Soul Mirror
+											}),
 										},
 									}),
 									q(60493, {	-- Humble Gatherer
 										sourceQuests = { 60489 },	-- The Path of Ascension
 										provider = { "n", 168485 },	-- Apolon
 										coord = { 27.8, 41.7, ARCHONS_RISE },
+										groups = {
+											objective(1, {	-- 0/2 Depleted Goliath Core
+												provider = { "i", 179008 },	-- Depleted Goliath Core
+												crs = {
+													160357,	-- Forsworn Punisher
+													164294,	-- Goliath Shieldguard
+													166721,	-- Enforcer Asorius
+													166869,	-- Dark Goliath
+													168318,	-- Forsworn Goliath
+													169987,	-- Darksworn Bulwark
+													170602,	-- Forsworn Goliath
+													170603,	-- Goliath Crusher
+													171009,	-- Enforcer Aegeon
+												},
+											}),
+											objective(2, {	-- 0/6 Tampered Anima Charger
+												providers = {
+													{ "i", 179009 },	-- Tampered Anima Charger
+													{ "o", 336428 },	-- Aspirant's Chest
+													{ "o", 349136 },	-- Forgotten Memorandum
+													{ "o", 357163 },	-- Volatile Centurion Core
+												},
+												coords = {
+													{ 42.9, 83.0, BASTION },
+													{ 55.2, 62.2, BASTION },
+													{ 52.3, 19.9, BASTION },
+												},
+											}),
+											objective(3, {	-- 0/5 Soul Mirror Shard
+												providers = {
+													{ "i", 178995 },	-- Soul Mirror Shard
+													{ "o", 334206 },	-- Kyrian Weapon Rack
+													{ "o", 354849 },	-- Aspirant's Belongings
+													{ "o", 354859 },	-- Worthy Aspirant's Cache
+													{ "o", 355381 },	-- Proclamation of Ambition
+												},
+												coords = {
+													{ 27.4, 22.3, BASTION },
+													{ 32.6, 23.3, BASTION },
+													{ 45.4, 68.5, BASTION },
+													{ 26.2, 24.0, BASTION },
+												},
+											}),
+										},
 									}),
 									q(60496, {	-- Into the Coliseum
 										sourceQuests = { 60495 },	-- A Suitable Opponent
 										provider = { "n", 168427 },	-- Artemede
 										coord = { 28.2, 42.4, ARCHONS_RISE },
 										groups = {
-											i(180481),	-- Curious Blueprint (QI!)
+											objective(2, {	-- 0/1 Kalisthene challenged
+												provider = { "n", 170654 },	-- Kalisthene
+											}),
+											objective(3, {	-- 0/1 Curious Blueprint
+												providers = {
+													{ "i", 180481 },	-- Curious Blueprint
+													{ "o", 354052 },	-- Victor's Chest
+												},
+											}),
 										},
 									}),
 									q(61370, {	-- No Other Way
@@ -677,9 +770,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										-- Rewards spell 340105 (Trial: Craven Corinth)
+										qi = 182623,	-- Soul Mirror (PQI!)
 										groups = {
-											i(182479),	-- Ashfallen Key (QI!)
-											i(182623),	-- Soul Mirror (QI!)
+											objective(2, {	-- 0/1 Craven Corinth subdued
+												provider = { "n", 173455 },	-- Craven Corinth
+												coord = { 34.8, 59.4, REVENDRETH },
+											}),
+											objective(4, {	-- 0/1 Ashfallen Key
+												provider = { "i", 182479 },	-- Ashfallen Key
+											}),
 										},
 									}),
 									q(61361, {	-- Nuuminuuru
@@ -690,29 +789,48 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181275, 1 },	-- 1xFountain of Rejuvenation
 										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
+										},
 									}),
 									q(61489, {	-- Of Hearsay and Heresy
 										sourceQuests = { 61356 },	-- Echthra, Dame of Hatred
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
-										groups = {
-											i(181706),	-- Anointment Oil (QI!)
-										},
+										qi = 181706,	-- Anointment Oil (PQI!)
 									}),
 									q(60498, {	-- Overcoming the Trial
 										sourceQuests = { 61473 },	-- Sourcing Your Own Materials
 										provider = { "n", 168427 },	-- Artemede
 										coord = { 28.2, 42.4, ARCHONS_RISE },
+										groups = {
+											objective(1, {	-- 0/1 Kalisthene defeated
+												provider = { "n", 170654 },	-- Kalisthene
+											}),
+										},
 									}),
 									q(61965, {	-- Piercing the Shell
 										sourceQuests = { 61963 },	-- Called to the Hunt
 										provider = { "n", 173402 },	-- Alderyn
 										coord = { 50.6, 69.9, ARDENWEALD },
+										groups = {
+											objective(3, {	-- 0/1 Fortified Desiccator slain
+												provider = { "n", 173409 },	-- Fortified Desiccator
+												coord = { 51.4, 79.8, ARDENWEALD },
+											}),
+										},
 									}),
 									q(61473, {	-- Sourcing Your Own Materials
 										sourceQuests = { 60497 },	-- Herald's Footpads
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
+										groups = {
+											objective(1, {	-- 0/1 Herald's Footpads
+												provider = { "i", 180579 },	-- Herald's Footpads
+											}),
+										},
 									}),
 									q(61365, {	-- Splinterbark Nightmare
 										description = "Available after defeating Kalisthene, Echthra, and Aldryn & Myn'ir on 'Courage' difficulty.",
@@ -722,6 +840,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181277, 1 },	-- 1xPraetor Resonance Beacon
 										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
+										},
 									}),
 									q(61366, {	-- Tactical Operation
 										sourceQuests = { 61365 },	-- Splinterbark Nightmare
@@ -729,7 +852,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										-- Rewards spell 340108 (Trial: Splinterbark Nightmare)
 										groups = {
-											i(182467),	-- Soul Mirror (QI!)
+											objective(1, {	-- 0/1 Beacon placed
+												provider = { "n", 172491 },	-- Praetor Resonance Beacon
+											}),
+											objective(2, {	-- 0/1 Splinterbark Nightmare subdued
+												provider = { "n", 173438 },	-- Living Nightmare
+												coord = { 33.6, 50.2, ARDENWEALD },
+											}),
+											objective(3, {	-- 0/1 Memory captured
+												provider = { "i", 182467 },	-- Soul Mirror
+											}),
 										},
 									}),
 									q(61360, {	-- The Hunt's Gratitude
@@ -738,12 +870,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 51.7, 78.8, ARDENWEALD },
 										-- Rewards: spell 339523 "Trial: Alderyn and Myn'ir"
 										groups = {
-											i(182580),	-- Soul Mirror (QI!)
+											objective(1, {	-- 0/1 Memory captured
+												provider = { "i", 182580 },	-- Soul Mirror
+											}),
 										},
 									}),
 									q(60489, {	-- The Path of Ascension
 										provider = { "n", 167745 },	-- Haephus
 										coord = { 42.6, 53.1, ARCHONS_RISE },
+										groups = {
+											objective(1, {	-- 0/1 Path of Ascension activated
+												provider = { "o", 364941 },	-- Elysian Scroll
+												coord = { 63.1, 16.6, BASTION },
+											}),
+										},
 									}),
 									q(61490, {	-- War of Information
 										sourceQuests = { 61489 },	-- Of Hearsay and Heresy
@@ -754,9 +894,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											BASTION,
 											REVENDRETH
 										},
+										qi = 181683,	-- Anointed Talisman (PQI!)
 										groups = {
-											i(181683),	-- Anointed Talisman (QI!)
-											i(181699),	-- Echthra's Notes (QI!)
+											objective(5, {	-- 0/1 Echthra's Notes
+												provider = { "i", 181699 },	-- Echthra's Notes
+											}),
 										},
 									}),
 									q(60494, {	-- Your Friend, Dactylis
@@ -766,6 +908,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 179010, 2 },	-- 2xOvercharged Goliath Core
+										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
 										},
 									}),
 								}),
@@ -855,12 +1002,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181280, 1 },	-- 1xHumility's Guard
 										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
+										},
 									}),
 									q(61373, {	-- Azaruux, the Realm Ender
 										description = "Available after defeating Athanos, Mad Mortimer, and Thran'tiok on 'Courage' difficulty.",
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										groups = {
+											objective(5, {	-- 0/1 Anima Conflux connected
+												provider = { "n", 172650 },	-- Anima Conflux
+											}),
+											objective(6, {	-- 0/1 Anima Conflux connected
+												provider = { "n", 172693 },	-- Anima Conflux
+											}),
+											objective(7, {	-- 0/1 Anima Conflux connected
+												provider = { "n", 172697 },	-- Anima Conflux
+											}),
+											objective(8, {	-- 0/1 Anima Conflux connected
+												provider = { "n", 172699 },	-- Anima Conflux
+											}),
 											i(181795),	-- Soul Mirror (QI!)
 										},
 									}),
@@ -876,6 +1040,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										sourceQuests = { 61367 },	-- Thran'tiok
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
+										qi = 181278,	-- Soulseeker Crystal (PQI!)
 									}),
 									q(61436, {	-- Field Trip
 										sourceQuests = { 61363 },	-- Mad Mortimer
@@ -890,16 +1055,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 173495 },	-- Karaxi the Defector
 										coord = { 59.7, 38.0, MALDRAXXUS },
 										groups = {
-											i(182965),	-- Soul Mirror (QI!)
+											objective(1, {	-- 0/1 Memory captured
+												provider = { "i", 182965 },	-- Soul Mirror
+											}),
 										},
 									}),
 									q(61478, {	-- Humble Beginnings
 										sourceQuests = { 61371 },	-- Athanos
 										provider = { "n", 168430 },	-- Dactylis
 										coord = { 29.9, 38.8, ARCHONS_RISE },
-										groups = {
-											i(181471),	-- Humility's Guard (QI!)
-										},
+										qi = 181471,	-- Humility's Guard (PQI!)
 									}),
 									q(61363, {	-- Mad Mortimer
 										description = "Available after defeating Kalisthene on 'Loyalty' difficulty.",
@@ -909,18 +1074,41 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181276, 1 },	-- 1xCatalyst of Creation
 										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
+										},
 									}),
 									q(62053, {	-- Necromantic Power
 										sourceQuests = { 62052 },	-- Exiled by Paranoia
 										provider = { "n", 173495 },	-- Karaxi the Defector
 										coord = { 53.8, 48.8, MALDRAXXUS },
+										groups = {
+											objective(2, {	-- 0/100% Soulseeker Crystal charged
+												providers = {
+													{ "n", 173489 },	-- Stitched Abomination
+													{ "n", 172557 },	-- Lichsworn Guardian
+													{ "n", 172601 },	-- Necrotic Sorcerer
+													{ "n", 172596 },	-- Necrotic Acolyte
+													{ "n", 172627 },	-- Animated Drudge
+													{ "n", 174389 },	-- Lichsworn Failures
+												},
+											}),
+										},
 									}),
 									q(61364, {	-- Oozing with Opportunity
 										sourceQuests = { 61436 },	-- Field Trip
 										provider = { "n", 172141 },	-- Mad Mortimer
 										coord = { 59.2, 71.9, MALDRAXXUS },
 										groups = {
-											i(181460),	-- Soul Mirror (QI!)
+											objective(1, {	-- 0/1 Speak to Mad Mortimer
+												provider = { "n", 172324 },	-- Mad Mortimer
+												coord = { 60.4, 71.4, MALDRAXXUS },
+											}),
+											objective(2, {	-- 0/1 Memory captured
+												provider = { "i", 181460 },	-- Soul Mirror
+											}),
 										},
 									}),
 									q(63169, {	-- Path of Ascension: Alderyn and Myn'ir
@@ -929,6 +1117,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 27.8, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Alderyn and Myn'ir defeated
+												provider = { "n", 172408 },	-- Alderyn <The Wild Hunt>
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -937,6 +1128,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Athanos defeated
+												provider = { "n", 171873 },	-- Athanos <Overpowered Combat Memory>
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -945,6 +1139,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Azaruux defeated
+												provider = { "n", 172333 },	-- Azaruux <The Realm Ender>
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -954,6 +1151,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 27.8, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Craven Corinth defeated
+												provider = { "n", 172412 },	-- Craven Corinth
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -962,6 +1162,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Echthra defeated
+												provider = { "n", 172177 },	-- Echthra <Dame of Hatred>
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -970,6 +1173,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Kalisthene defeated
+												provider = { "n", 170654 },	-- Kalisthene
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -979,6 +1185,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 27.8, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Win as Kleia
+												provider = { "n", 169235 },	-- Kleia
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -995,6 +1204,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Win as Mikanikos
+												provider = { "n", 169236 },	-- Mikanikos <Forgelite Prime>
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -1003,6 +1215,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Nuuminuuru defeated
+												provider = { "n", 172410 },	-- Nuuminuuru <Caretaker of Faeries>
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -1012,6 +1227,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 27.8, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Win as Pelagos
+												provider = { "n", 169233 },	-- Pelagos
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -1020,6 +1238,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Splinterbark Nightmare defeated
+												provider = { "n", 172682 },	-- Splinterbark Nightmare
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -1028,6 +1249,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 28.1, 41.7, ARCHONS_RISE },
 										isWeekly = true,
 										groups = {
+											objective(1, {	-- 0/1 Thran'tiok defeated
+												provider = { "n", 172411 },	-- Thran'tiok
+											}),
 											i(184812),	-- Apolon's Bounty
 										},
 									}),
@@ -1038,6 +1262,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
 											{ "i", 181278, 1 },	-- 1xSoulseeker Crystal
+										},
+										groups = {
+											objective(2, {	-- 0/1 Soul Mirror
+												provider = { "i", 179378 },	-- Soul Mirror
+											}),
 										},
 									}),
 								}),

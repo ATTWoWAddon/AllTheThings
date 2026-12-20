@@ -118,6 +118,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "一罐黏液",
 		},
 	},
+[441051] = {
+		readable = "Chamber Console",
+		model = 4663520,
+		text = {
+			en = "Chamber Console",
+		},
+	},
 [441061] = {
 		readable = "Weathered Etching",
 		model = 200640,
@@ -305,6 +312,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "夢境珍珠",
 		},
 	},
+[441181] = {
+		readable = "Research Cache",
+		model = 5545988,
+		text = {
+			en = "Research Cache",
+		},
+	},
 [441183] = {
 		readable = "Galan's Edict",
 		model = 5502856,
@@ -320,6 +334,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Эдикт Галан",
 			cn = "嘉兰之令",
 			tw = "珈蘭的敕令",
+		},
+	},
+[441189] = {
+		readable = "Stolen Items",
+		model = 1255019,
+		text = {
+			en = "Stolen Items",
+		},
+	},
+[441190] = {
+		readable = "Aelric's Corrupted Tinderbox",
+		model = 5659419,
+		text = {
+			en = "Aelric's Corrupted Tinderbox",
 		},
 	},
 [441222] = {
@@ -354,6 +382,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Камень Освобожденных",
 			cn = "无缚之石",
 			tw = "無縛者之石",
+		},
+	},
+[441225] = {
+		readable = "Deepwalker Crate",
+		model = 5007037,
+		text = {
+			en = "Deepwalker Crate",
 		},
 	},
 [441231] = {
@@ -543,6 +578,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "北方看守者",
 		},
 	},
+[441294] = {
+		readable = "Pile of Coal",
+		model = 5408535,
+		text = {
+			en = "Pile of Coal",
+		},
+	},
 [441310] = {
 		readable = "Moonglow Dragon Egg",
 		model = 200964,
@@ -609,6 +651,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Череп на табличке",
 			cn = "指示牌上的颅骨",
 			tw = "告示牌上的骷髏",
+		},
+	},
+[441527] = {
+		readable = "Luminous Shore-Strangler",
+		model = 4894982,
+		text = {
+			en = "Luminous Shore-Strangler",
+		},
+	},
+[441529] = {
+		readable = "Eyeless Violet",
+		model = 4900382,
+		text = {
+			en = "Eyeless Violet",
 		},
 	},
 [441555] = {
@@ -779,6 +835,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Обветренный мешочек",
 			cn = "啸风之袋",
 			tw = "疾風背袋",
+		},
+	},
+[441625] = {
+		readable = "Nerubian Burrow",
+		model = 5792267,
+		text = {
+			en = "Nerubian Burrow",
 		},
 	},
 [441628] = {
@@ -984,6 +1047,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[441864] = {
+		readable = "Portal to Somewhere",
+		model = 166523,
+		text = {
+			en = "Portal to Somewhere",
+		},
+	},
+[441888] = {
+		readable = "Smashed Accoutrements",
+		model = 3930675,
+		text = {
+			en = "Smashed Accoutrements",
+		},
+	},
 [441909] = {
 		readable = "Head of the Obliterator",
 		model = 203097,
@@ -1052,6 +1129,69 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "守衛聖地",
 		},
 	},
+[441949] = {
+		readable = "Kobold Skeleton",
+		model = 4690427,
+		text = {
+			en = "Kobold Skeleton",
+		},
+	},
+[441950] = {
+		readable = "Waxed Wooden Plank",
+		model = 5524597,
+		text = {
+			en = "Waxed Wooden Plank",
+		},
+	},
+[441952] = {
+		readable = "Earthen Axe",
+		model = 5208340,
+		text = {
+			en = "Earthen Axe",
+		},
+	},
+[441954] = {
+		readable = "Earthen Spear",
+		model = 5383288,
+		text = {
+			en = "Earthen Spear",
+		},
+	},
+[441955] = {
+		readable = "Earthen Shield",
+		model = 5383287,
+		text = {
+			en = "Earthen Shield",
+		},
+	},
+[441956] = {
+		readable = "Earthen Bottle",
+		model = 5100463,
+		text = {
+			en = "Earthen Bottle",
+		},
+	},
+[441957] = {
+		readable = "Earthen Mug",
+		model = 5203798,
+		text = {
+			en = "Earthen Mug",
+		},
+	},
+[442376] = {
+		readable = "Stubborn Moss",
+		model = 4684209,
+		text = {
+			en = "Stubborn Moss",
+		},
+	},
+[442658] = {
+		readable = "Spare Miner's Clothes",
+		model = 5389576,
+		text = {
+			en = "Spare Miner's Clothes",
+		},
+	},
 [442685] = {
 		readable = "Old Chest",
 		model = 196989,
@@ -1084,6 +1224,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Старый ящик",
 			cn = "陈旧的储物箱",
 			tw = "舊木箱",
+		},
+	},
+[442692] = {
+		readable = "Propaganda Hologram",
+		model = 5516443,
+		text = {
+			en = "Propaganda Hologram",
 		},
 	},
 [442718] = {
@@ -1120,6 +1267,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "叢根傘菇",
 		},
 	},
+[443311] = {
+		readable = "Functional Extractor",
+		model = 5248827,
+		text = {
+			en = "Functional Extractor",
+		},
+	},
 [443318] = {
 		readable = "Tree's Treasure",
 		model = 5309796,
@@ -1135,6 +1289,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Древесное сокровище",
 			cn = "树之宝藏",
 			tw = "大樹的寶藏",
+		},
+	},
+[443320] = {
+		readable = "Alliance Banner",
+		model = 1021359,
+		text = {
+			en = "Alliance Banner",
+		},
+	},
+[443523] = {
+		readable = "Elevator Lever",
+		model = 5456938,
+		text = {
+			en = "Elevator Lever",
 		},
 	},
 [443532] = {
@@ -1203,6 +1371,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Тяжелый ларец земельника",
 			cn = "沉重的土灵宝匣",
 			tw = "裝滿的土靈保險箱",
+		},
+	},
+[443990] = {
+		readable = "Titan Artifact",
+		model = 4485608,
+		text = {
+			en = "Titan Artifact",
 		},
 	},
 [443995] = {
@@ -1341,6 +1516,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "受詛咒的鎬",
 		},
 	},
+[444083] = {
+		readable = "Amber Bloom",
+		model = 5636642,
+		text = {
+			en = "Amber Bloom",
+		},
+	},
+[444085] = {
+		readable = "Crimson Charmer",
+		model = 5228461,
+		text = {
+			en = "Crimson Charmer",
+		},
+	},
 [444087] = {
 		readable = "Munderut's Forgotten Stash",
 		model = 5128194,
@@ -1373,6 +1562,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Брошенный ящик с инструментами",
 			cn = "废弃的工具盒",
 			tw = "棄置的工具箱",
+		},
+	},
+[444136] = {
+		readable = "Lamplighter Banner",
+		model = 5567782,
+		text = {
+			en = "Lamplighter Banner",
 		},
 	},
 [444137] = {
@@ -1509,6 +1705,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Купить \"Устричную усладу\" – 5 серебра",
 			cn = "购买牡蛎爆发 - 5银币",
 			tw = "購買牡蠣可不可 - 5枚銀幣",
+		},
+	},
+[444342] = {
+		readable = "Pilfered Supplies",
+		model = 5386312,
+		text = {
+			en = "Pilfered Supplies",
+		},
+	},
+[444345] = {
+		readable = "Hitching Post",
+		model = 5169928,
+		text = {
+			en = "Hitching Post",
+		},
+	},
+[444352] = {
+		readable = "Hitching Post",
+		model = 5169928,
+		text = {
+			en = "Hitching Post",
 		},
 	},
 [444354] = {
@@ -1715,6 +1932,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "狗頭人礦鎬",
 		},
 	},
+[445061] = {
+		readable = "Kobold Trap",
+		model = 3931003,
+		text = {
+			en = "Kobold Trap",
+		},
+	},
+[445231] = {
+		readable = "Spiderling Cage",
+		model = 4996096,
+		text = {
+			en = "Spiderling Cage",
+		},
+	},
 [445275] = {
 		readable = "Royal Sureki Strongbox",
 		model = 5545988,
@@ -1781,6 +2012,19 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Страшный темный сундук",
 			cn = "可怕的黑暗宝箱",
 			tw = "恐怖之暗箱子",
+		},
+	},
+[445550] = {
+		readable = "Broken Extractor",
+		model = 5248827,
+		text = {
+			en = "Broken Extractor",
+		},
+	},
+[445587] = {
+		readable = "Arathi Crate Stacked",
+		text = {
+			en = "Arathi Crate Stacked",
 		},
 	},
 [446097] = {
@@ -1866,6 +2110,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сумка пропавшего разведчика",
 			cn = "丢失的斥候背包",
 			tw = "失蹤斥侯的背包",
+		},
+	},
+[446148] = {
+		readable = "Arcane Tome",
+		model = 4298563,
+		text = {
+			en = "Arcane Tome",
 		},
 	},
 [446151] = {
@@ -2004,6 +2255,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鬆動水晶裂片",
 		},
 	},
+[446357] = {
+		readable = "Chest of Dynamite",
+		model = 5348713,
+		text = {
+			en = "Chest of Dynamite",
+		},
+	},
 [446362] = {
 		readable = "Crimson Charmer",
 		model = 5228461,
@@ -2038,6 +2296,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "琥珀花",
 		},
 	},
+[446365] = {
+		readable = "Arathi Chest",
+		text = {
+			en = "Arathi Chest",
+		},
+	},
 [446366] = {
 		readable = "The Great Vault",
 		model = 5524277,
@@ -2070,6 +2334,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Хранилище памяти",
 			cn = "回忆之箱",
 			tw = "記憶寶箱",
+		},
+	},
+[446414] = {
+		readable = "Webbing",
+		model = 5700692,
+		text = {
+			en = "Webbing",
 		},
 	},
 [446419] = {
@@ -2242,6 +2513,26 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "廢棄物堆",
 		},
 	},
+[446552] = {
+		readable = "Singed Plush",
+		text = {
+			en = "Singed Plush",
+		},
+	},
+[446554] = {
+		readable = "Tinderbox",
+		model = 5659419,
+		text = {
+			en = "Tinderbox",
+		},
+	},
+[446578] = {
+		readable = "Sea Gull Egg",
+		model = 1711713,
+		text = {
+			en = "Sea Gull Egg",
+		},
+	},
 [446580] = {
 		readable = "Radiant Fuel Cache",
 		model = 4860703,
@@ -2257,6 +2548,41 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Тайник с сияющими кристаллами",
 			cn = "光耀燃料宝箱",
 			tw = "發光燃料貯藏箱",
+		},
+	},
+[446584] = {
+		readable = "Salty Bread",
+		model = 5203791,
+		text = {
+			en = "Salty Bread",
+		},
+	},
+[447484] = {
+		readable = "Igneous Core",
+		model = 1282671,
+		text = {
+			en = "Igneous Core",
+		},
+	},
+[447825] = {
+		readable = "Igneous Core",
+		model = 1282671,
+		text = {
+			en = "Igneous Core",
+		},
+	},
+[447826] = {
+		readable = "Igneous Core",
+		model = 1282671,
+		text = {
+			en = "Igneous Core",
+		},
+	},
+[447828] = {
+		readable = "Igneous Core",
+		model = 1282671,
+		text = {
+			en = "Igneous Core",
 		},
 	},
 [449135] = {
@@ -2293,6 +2619,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "放錯地方的工具",
 		},
 	},
+[449187] = {
+		readable = "Carrots for Chopping",
+		model = 5061985,
+		text = {
+			en = "Carrots for Chopping",
+		},
+	},
 [449528] = {
 		readable = "Opal-Mining Tools",
 		model = 5204877,
@@ -2309,6 +2642,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "欧珀开采工具",
 			tw = "蛋白石採礦工具",
 		},
+[449606] = {
+		readable = "Threat Reduction Potion",
+		model = 4227771,
+		text = {
+			en = "Threat Reduction Potion",
+		},
+[449712] = {
+		readable = "Ore Bucket",
+		model = 5239100,
+		text = {
+			en = "Ore Bucket",
+		},
+	},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

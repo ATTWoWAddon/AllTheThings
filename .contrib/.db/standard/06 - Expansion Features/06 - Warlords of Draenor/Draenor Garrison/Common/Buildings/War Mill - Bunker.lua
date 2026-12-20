@@ -16,6 +16,14 @@ root(ROOTS.ExpansionFeatures,
 								120301,	-- Armor Enhancement Token
 								120302,	-- Weapon Enhancement Token
 							}},
+							groups = {
+								objective(1, {	-- 0/25 Iron Horde Scraps
+									providers = {
+										{ "i", 113681 },	-- Iron Horde Scraps
+										{ "o", 239066 },	-- Dwarven Bunker Work Order
+									},
+								}),
+							},
 						}),
 						q(38188, {	-- Scrap Meltdown
 							qg = 79815,	-- Grun'lek
@@ -25,16 +33,40 @@ root(ROOTS.ExpansionFeatures,
 								120301,	-- Armor Enhancement Token
 								120302,	-- Weapon Enhancement Token
 							}},
+							groups = {
+								objective(1, {	-- 0/25 Iron Horde Scraps
+									providers = {
+										{ "i", 113681 },	-- Iron Horde Scraps
+										{ "o", 239067 },	-- War Mill Work Order
+									},
+								}),
+							},
 						}),
 						q(37092, {	-- Scraps of Iron
 							qg = 77377,	-- Kristen Stoneforge <Quartermaster>
 							races = ALLIANCE_ONLY,
-							groups = { i(118365) },	-- Stormwind Tabard
+							groups = {
+								objective(1, {	-- 0/5 Iron Horde Scraps
+									providers = {
+										{ "i", 113681 },	-- Iron Horde Scraps
+										{ "o", 239066 },	-- Dwarven Bunker Work Order
+									},
+								}),
+								i(118365),	-- Stormwind Tabard
+							},
 						}),
 						q(37043, {	-- Scraps of Iron
 							qg = 79815,	-- Grun'lek
 							races = HORDE_ONLY,
-							groups = { i(118372) },	-- Orgrimmar Tabard
+							groups = {
+								objective(1, {	-- 0/5 Iron Horde Scraps
+									providers = {
+										{ "i", 113681 },	-- Iron Horde Scraps
+										{ "o", 239067 },	-- War Mill Work Order
+									},
+								}),
+								i(118372),	-- Orgrimmar Tabard
+							},
 						}),
 					}),
 					n(REWARDS, {

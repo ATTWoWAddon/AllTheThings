@@ -952,7 +952,14 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(65764, {	-- Sepulcher of the First Ones - Heavy is the Crown [N]
 						qg = 184601,	-- Highlord Bolvar Fordragon
-						qi = 190967,	-- Mourne Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Mourne Fragment
+								providers = {
+									{ "i", 190967 },	-- Mourne Fragment
+									{ "o", 375901 },	-- Treasures of the First Ones
+								},
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -974,7 +981,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			Difficulty(DIFFICULTY.RAID.MULTI.HEROIC_PLUS).AddGroups({
 				n(QUESTS, {
 					q(65717, {
-						provider = { "i", 190773 },	-- Carcinized Protoform
+						qs = 190773,	-- Carcinized Protoform (QS!)
 						timeline = { REMOVED_10_0_2_LAUNCH },
 						groups = {
 							i(190771),	-- Carcinized Zerethsteed (MOUNT!)
@@ -1005,7 +1012,14 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(65763, {	-- Sepulcher of the First Ones - Heavy is the Crown [H]
 						qg = 184601,	-- Highlord Bolvar Fordragon
-						qi = 190966,	-- Mourne Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Mourne Fragment
+								providers = {
+									{ "i", 190966 },	-- Mourne Fragment
+									{ "o", 375901 },	-- Treasures of the First Ones
+								},
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -1031,7 +1045,14 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 							184601,	-- Highlord Bolvar Fordragon
 							188683,	-- Knight of the Ebon Blade
 						},	--
-						qi = 190959,	-- Mourne Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Mourne Fragment
+								providers = {
+									{ "i", 190959 },	-- Mourne Fragment
+									{ "o", 375901 },	-- Treasures of the First Ones
+								},
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),

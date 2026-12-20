@@ -111,6 +111,12 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Durin Darkhammer
+								provider = { "n", 66520 },	-- Durin Darkhammer <Master Pet Tamer>
+								coord = { 25.6, 47.6, BURNING_STEPPES },
+							}),
+						},
 					}),
 				},
 			}),
@@ -192,10 +198,8 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				races = HORDE_ONLY,
 			}),
 			q(44926, {	-- A Familiar Axe to Grind
-				providers = {
-					{ "i", 142344 },	-- Broken Axe Blade
-					{ "n", 115805 },	-- Hoddruc Bladebender
-				},
+				provider = { "n", 115805 },	-- Hoddruc Bladebender
+				qs = 142344,	-- Broken Axe Blade (QS!)
 				coord = { 46.8, 44.6, BURNING_STEPPES },
 				timeline = { ADDED_7_1_5 },
 				requireSkill = BLACKSMITHING,
@@ -1120,12 +1124,16 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 					7630,	-- Arcanite
 				},
 				qg = 14437,	-- Gorzeeki Wildeyes
-				qi = 18688,	-- Imp in a Jar
 				coord = { 12.4, 31.6, BURNING_STEPPES },
 				timeline = { REMOVED_4_0_3 },
 				maps = { SCHOLOMANCE },
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Parchment Created
+						provider = { "i", 18688 },	-- Imp in a Jar
+					}),
+				},
 			}),
 			q(28239, {	-- Into the Black Tooth Hovel (A)
 				sourceQuests = { 28202, 28203, 28204, 28205 },	-- A Perfect Costume (A)

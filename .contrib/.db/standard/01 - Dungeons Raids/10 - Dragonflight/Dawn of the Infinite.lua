@@ -754,14 +754,30 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					sourceQuest = 76140,	-- Dawn of the Infinite
 					qg = 205706,	-- Future Chromie
 					coord = { 52.3, 39.5, THALDRASZUS },
+					groups = {
+						objective(1, {	-- 0/1 East Hourglass placed
+							provider = { "o", 402971 },	-- Temporal Hourglass
+							coord = { 57.9, 86.0, THALDRASZUS },
+						}),
+						objective(2, {	-- 0/1 West Hourglass placed
+							provider = { "o", 403853 },	-- Temporal Hourglass
+							coord = { 56.4, 83.2, THALDRASZUS },
+						}),
+						objective(3, {	-- 0/1 North Hourglass placed
+							provider = { "o", 403854 },	-- Temporal Hourglass
+							coord = { 59.4, 78.9, THALDRASZUS },
+						}),
+					},
 				}),
 				q(76142, {	-- On Borrowed Time
 					sourceQuest = 76140,	-- Dawn of the Infinite
 					qg = 205706,	-- Future Chromie
 					coord = { 52.3, 39.5, THALDRASZUS },
-					qis = {
-						206586,	-- Epoch Extractor (QI!)
-						206269,	-- Time-Lost Essence (QI!)
+					qi = 206586,	-- Epoch Extractor (PQI!)
+					groups = {
+						objective(1, {	-- 0/20 Time-Lost Essence
+							provider = { "i", 206269 },	-- Time-Lost Essence
+						}),
 					},
 				}),
 				q(76431),	-- Popped when Future Chromie and Chromie met
@@ -772,7 +788,43 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 					qg = 205707,	-- Chromie
 					coord = { 61.4, 79.7, THALDRASZUS },
-					qi = 206369,	-- Time Trap (QI!)
+					qi = 206369,	-- Time Trap (PQI!)
+					groups = {
+						objective(1, {	-- 0/4 Alternate Chromie investigated
+							providers = {
+								{ "n", 205716 },	-- Chronormoo
+								{ "n", 206049 },	-- CHROME-E
+								{ "n", 206050 },	-- Crowmie
+								{ "n", 206051 },	-- Ol' Chrome
+							},
+							coords = {
+								{ 56.4, 79.6, THALDRASZUS },
+								{ 57.4, 78.0, THALDRASZUS },
+								{ 57.4, 84.0, THALDRASZUS },
+								{ 56.0, 83.6, THALDRASZUS },
+							},
+						}),
+						objective(2, {	-- 0/1 Chronosaurus slain
+							provider = { "n", 206052 },	-- Chronosaurus
+							coord = { 59.8, 79.4, THALDRASZUS },
+						}),
+						objective(3, {	-- 0/1 Chromrgl slain
+							provider = { "n", 206053 },	-- Chromrgl
+							coord = { 58.2, 86.0, THALDRASZUS },
+						}),
+						objective(4, {	-- 0/1 Chromew slain
+							provider = { "n", 206055 },	-- Chromew
+							coord = { 59.4, 78.0, THALDRASZUS },
+						}),
+						objective(5, {	-- 0/1 Growmie slain
+							provider = { "n", 206054 },	-- Growmie
+							coord = { 56.6, 81.6, THALDRASZUS },
+						}),
+						objective(6, {	-- 0/1 C'Thromie slain
+							provider = { "n", 206056 },	-- C'Thromie
+							coord = { 59.2, 81.6, THALDRASZUS },
+						}),
+					},
 				}),
 				q(76144, {	-- Morchie Mayhem
 					sourceQuest = 76143,	-- Chro-me?
@@ -797,7 +849,13 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 				q(76147, {	-- Rewind and Reconcile
 					qs = 206145,	-- Mysterious Time Relic (QS!)
 					-- coord = { ??, ??, 2194 },	-- No coords since it dungeon
-					groups = { i(208390) },	-- Bronze Archive Stone
+					groups = {
+						objective(1, {	-- 0/1 Speak to Nozdormu
+							provider = { "i", 206145 },	-- Mysterious Time Relic
+							cr = 199000,	-- Chrono-Lord Deios
+						}),
+						i(208390),	-- Bronze Archive Stone
+					},
 				}),
 			}),
 			-- #if AFTER 10.1.7

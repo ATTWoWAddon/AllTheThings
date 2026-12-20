@@ -888,10 +888,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29456, {	-- A Captured Banner
-				providers = {
-					{ "i", 71951 },	-- Banner of the Fallen
-					{ "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				},
+				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
+				qs = 71951,	-- Banner of the Fallen (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -901,10 +899,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29443, {	-- A Curious Crystal
-				providers = {
-					{ "i", 71635 },	-- Imbued Crystal
-					{ "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				},
+				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
+				qs = 71635,	-- Imbued Crystal (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -960,10 +956,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			})),
 			q(29446, {	-- A Wondrous Weapon
-				providers = {
-					{ "i", 71638 },	-- Ornate Weapon
-					{ "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				},
+				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
+				qs = 71638,	-- Ornate Weapon (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -973,10 +967,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29444, {	-- An Exotic Egg
-				providers = {
-					{ "i", 71636 },	-- Monstrous Egg
-					{ "n", 14829 },	-- Yebb Neblegear
-				},
+				provider = { "n", 14829 },	-- Yebb Neblegear
+				qs = 71636,	-- Monstrous Egg (QS!)
 				coord = { 51.1, 82.0, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -986,10 +978,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29445, {	-- An Intriguing Grimoire
-				providers = {
-					{ "i", 71637 },	-- Mysterious Grimoire
-					{ "n", 14822 },	-- Sayge
-				},
+				provider = { "n", 14822 },	-- Sayge
+				qs = 71637,	-- Mysterious Grimoire (QS!)
 				coord = { 53.6, 75.6, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -2090,7 +2080,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(36477, {	-- Ring of Promises
-				provider = { "i", 116068 },	-- Ring of Promises
+				qs = 116068,	-- Ring of Promises (QS!)
 				coord = { 74.8, 33.4, DARKMOON_ISLAND },	-- Entrance
 				timeline = { ADDED_6_0_2 },
 				cr = 85531,	-- Erinys
@@ -2314,10 +2304,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29458, {	-- The Captured Journal
-				providers = {
-					{ "i", 71953 },	-- Fallen Adventurer's Journal
-					{ "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				},
+				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
+				qs = 71953,	-- Fallen Adventurer's Journal (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -2392,10 +2380,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29457, {	-- The Enemy's Insignia
-				providers = {
-					{ "i", 71952 },	-- Captured Insignia
-					{ "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				},
+				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
+				qs = 71952,	-- Captured Insignia (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -2405,10 +2391,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29451, {	-- The Master Strategist
-				providers = {
-					{ "i", 71715 },	-- A Treatise on Strategy
-					{ "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				},
+				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
+				qs = 71715,	-- A Treatise on Strategy (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -2462,10 +2446,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(29464, {	-- Tools of Divination
-				providers = {
-					{ "i", 71716 },	-- Soothsayer's Runes
-					{ "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
-				},
+				provider = { "n", 14847 },	-- Professor Thaddeus Paleo <Darkmoon Cards>
+				qs = 71716,	-- Soothsayer's Runes (QS!)
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				maxReputation = { FACTION_DARKMOON_FAIRE, EXALTED },
 				timeline = { ADDED_4_3_0 },
@@ -2566,10 +2548,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7938, {	-- Your Fortune Awaits You... [Deadmines]
-				providers = {
-					{ "i", 19424 },	-- Sayge's Fortune #24
-					{ "o", 180024 },	-- Mysterious Deadmines Chest
-				},
+				provider = { "o", 180024 },	-- Mysterious Deadmines Chest
+				qi = 19424,	-- Sayge's Fortune #24 (PQI!)
 				timeline = { REMOVED_4_3_0 },
 				maps = { DEADMINES },
 				repeatable = true,
@@ -2579,10 +2559,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7937, {	-- Your Fortune Awaits You... [Elwynn Forest]
-				providers = {
-					{ "i", 19423 },	-- Sayge's Fortune #23
-					{ "o", 180025 },	-- Mysterious Eastvale Haystack
-				},
+				provider = { "o", 180025 },	-- Mysterious Eastvale Haystack
+				qs = 19423,	-- Sayge's Fortune #23 (QS!)
 				coord = { 84.7, 64.4, ELWYNN_FOREST },
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
@@ -2592,10 +2570,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7945, {	-- Your Fortune Awaits You... [Mulgore]
-				providers = {
-					{ "i",  19452 },	-- Sayge's Fortune #27
-					{ "o", 180056 },	-- Mysterious Tree Stump
-				},
+				provider = { "o", 180056 },	-- Mysterious Tree Stump
+				qs = 19452,	-- Sayge's Fortune #27 (QS!)
 				coord = { 35.0, 61.5, MULGORE },
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
@@ -2605,10 +2581,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			q(7944, {	-- Your Fortune Awaits You... [Wailing Caverns]
-				providers = {
-					{ "i",  19443 },	-- Sayge's Fortune #25
-					{ "o", 180055 },	-- Mysterious Wailing Caverns Chest
-				},
+				provider = { "o", 180055 },	-- Mysterious Wailing Caverns Chest
+				qs = 19443,	-- Sayge's Fortune #25 (QS!)
 				timeline = { REMOVED_4_3_0 },
 				maps = { WAILING_CAVERNS },
 				repeatable = true,

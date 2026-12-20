@@ -490,10 +490,8 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				},
 			}),
 			q(25772, {	-- Kum'isha's Endeavors
-				providers = {
-					{ "i", 8244 },	-- Flawless Draenethyst Sphere
-					{ "n", 7363 },	-- Kum'isha the Collector
-				},
+				provider = { "n", 7363 },	-- Kum'isha the Collector
+				qs = 8244,	-- Flawless Draenethyst Sphere (QS!)
 				coord = { 48.8, 31.8, BLASTED_LANDS },
 				timeline = { ADDED_4_0_3 },
 				repeatable = true,
@@ -654,10 +652,8 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				},
 			}),
 			q(25771, {	-- One Draenei's Junk...
-				providers = {
-					{ "i", 10593 },	-- Imperfect Draenethyst Sphere
-					{ "n", 7363 },	-- Kum'isha the Collector
-				},
+				provider = { "n", 7363 },	-- Kum'isha the Collector
+				qs = 10593,	-- Imperfect Draenethyst Sphere (QS!)
 				coord = { 48.8, 31.8, BLASTED_LANDS },
 				timeline = { ADDED_4_0_3 },
 				repeatable = true,
@@ -1222,6 +1218,15 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				groups = {
 					objective(1, {	-- 0/15 Satyr Blood
 						provider = { "i", 18603 },	-- Satyr Blood
+						crs = {
+							11451,	-- Wildspawn Satyr
+							11452,	-- Wildspawn Rogue
+							11453,	-- Wildspawn Trickster
+							11454,	-- Wildspawn Betrayer
+							11455,	-- Wildspawn Felsworn
+							11456,	-- Wildspawn Shadowstalker
+							11457,	-- Wildspawn Hellcaller
+						},
 					}),
 				},
 			}),

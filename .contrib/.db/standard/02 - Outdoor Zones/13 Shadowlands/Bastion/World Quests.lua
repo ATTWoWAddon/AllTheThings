@@ -21,41 +21,96 @@ maproot(SHADOWLANDS, BASTION, {
 			q(60623),	-- AHHH! Real Monsters!
 			q(61148, {	-- AHHH! Real Monsters!
 				groups = {
+					objective(1, {	-- 0/1 Enter a Rift
+						provider = { "n", 171514 },	-- Devourer Rift
+					}),
+					objective(2, {	-- 0/1 Visk the All-Consuming slain
+						provider = { "n", 171513 },	-- Visk the All-Consuming
+						coord = { 67.2, 28.2, BASTION },
+					}),
+					objective(3, {	-- 0/1 Exit the Rift
+						provider = { "n", 171829 },	-- Devourer Rift
+					}),
 					i(180789),	-- Devoured Anima (QI!)
 				},
 			}),
 			q(61220),	-- AHHH! Real Monsters!
 			q(60929, {	-- Air Supremacy
 				groups = {
-					i(180465),	-- Xandria's Reach (QI!)
+					objective(1, {	-- 0/1 Xandria's Reach
+						providers = {
+							{ "i", 180465 },	-- Xandria's Reach
+							{ "o", 354059 },	-- Weapon Rack
+						},
+					}),
+					objective(2, {	-- 0/5 Flayedwing riders slain
+						providers = {
+							{ "n", 170803 },	-- Spectral Hateweaver
+							{ "n", 170821 },	-- Cackling Stitchsurgeon
+							{ "n", 170823 },	-- Flayedwing Wraith
+							{ "n", 170820 },	-- Ossein Champion
+							{ "n", 170822 },	-- Flayedwing Wraith
+						},
+					}),
 				},
 			}),
 			q(61434, {	-- Alchemy: Flask of Measured Discipline
 				requireSkill = ALCHEMY,
 				groups = {
+					objective(2, {	-- 0/1 Flask of Measured Discipline
+						provider = { "i", 181859 },	-- Flask of Measured Discipline
+					}),
+					objective(3, {	-- 0/1 Fresh Breezebloom Trimmings
+						providers = {
+							{ "i", 182027 },	-- Fresh Breezebloom Trimmings
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(4, {	-- 0/1 Pulverized Breezebloom
+						provider = { "i", 182026 },	-- Pulverized Breezebloom
+					}),
+					objective(5, {	-- 0/1 Distilled Resolve
+						provider = { "i", 182025 },	-- Distilled Resolve
+					}),
 					r(338195, {u=TRAINING}),	-- Distilled Resolve
 					r(338194, {u=TRAINING}),	-- Flask of Measured Discipline
 					r(338196, {u=TRAINING}),	-- Pulverized Breezebloom
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = { i(182027) },	-- Fresh Breezebloom Trimmings (QI!)
-					}),
-					i(182025),	-- Distilled Resolve (QI!)
-					i(181859),	-- Flask of Measured Discipline (QI!)
-					i(182026),	-- Pulverized Breezebloom (QI!)
 				},
 			}),
 			q(62235, {	-- Allay Their Fears
-				o(357754, {	-- Korinna's Allaying Crook
+				objective(4, {	-- 0/10 Coalesced Anima slain
+					provider = { "n", 175422 },	-- Coalesced Anima
+				}),
+				objective(5, {	-- 0/1 Korinna's Allaying Crook
+					providers = {
+						{ "i", 183045 },	-- Korinna's Allaying Crook
+						{ "o", 357754 },	-- Korinna's Allaying Crook
+					},
 					coord = { 51.3, 59.6, BASTION },
-					groups = { i(183045) },	-- Korinna's Allaying Crook (QI!)
 				}),
 			}),
 			q(59601, {	-- Assault on the Vestibule
-				o(348830, {	-- Depleted Anima Canister
-					i(172451),	-- Weak Anima Mote (QI!)
+				objective(1, {	-- 0/3 Centurion Armor Fragment
+					provider = { "i", 176805 },	-- Centurion Armor Fragment
+					crs = {
+						165311,	-- Forsworn Darkblade
+						165312,	-- Forsworn Phalynx
+					},
 				}),
-				i(176805),	-- Centurion Armor Fragment (QI!)
+				objective(2, {	-- 0/3 Weak Anima Mote
+					providers = {
+						{ "i", 172451 },	-- Weak Anima Mote
+						{ "o", 348830 },	-- Depleted Anima Canister
+					},
+				}),
+				objective(3, {	-- 0/1 Herculon empowered
+					provider = { "n", 165467 },	-- Herculon <Aspirant Assessor>
+					coord = { 42.6, 80.2, BASTION },
+				}),
+				objective(4, {	-- 0/100% Herculon assisted
+					provider = { "n", 165468 },	-- Herculon Assisted
+				}),
 				i(176806),	-- Drained Anima-Core (QI!)
 			}),
 			q(62451),	-- Assault on the Vestibule
@@ -63,16 +118,25 @@ maproot(SHADOWLANDS, BASTION, {
 			q(61564, {	-- Blacksmithing: Polished Kyrian Shield
 				requireSkill = BLACKSMITHING,
 				groups = {
+					objective(2, {	-- 0/1 Polished Kyrian Shield
+						provider = { "i", 181791 },	-- Polished Kyrian Shield
+					}),
+					objective(3, {	-- 0/1 Shattered Kyrian Shield Fragment
+						providers = {
+							{ "i", 181793 },	-- Shattered Kyrian Shield Fragment
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(4, {	-- 0/1 Reforged Kyrian Shield
+						provider = { "i", 181790 },	-- Reforged Kyrian Shield
+					}),
+					objective(5, {	-- 0/1 Tarnished Kyrian Shield
+						provider = { "i", 181792 },	-- Tarnished Kyrian Shield
+					}),
 					r(337619, {u=TRAINING}),	-- Polished Kyrian Shield
 					r(337626, {u=TRAINING}),	-- Reforged Kyrian Shield
 					r(337621, {u=TRAINING}),	-- Tarnished Kyrian Shield
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = { i(181793) },	-- Shattered Kyrian Shield Fragment (QI!)
-					}),
-					i(181791),	-- Polished Kyrian Shield (QI!)
-					i(181790),	-- Reforged Kyrian Shield (QI!)
-					i(181792),	-- Tarnished Kyrian Shield (QI!)
 				},
 			}),
 			q(62058),	-- Centurions, Assemble!
@@ -80,21 +144,42 @@ maproot(SHADOWLANDS, BASTION, {
 			q(61439, {	-- Cooking: Steward Stew
 				requireSkill = COOKING,
 				groups = {
+					objective(2, {	-- 0/1 Steward Stew
+						provider = { "i", 181945 },	-- Steward Stew
+					}),
+					objective(3, {	-- 0/1 Grazer Bones
+						providers = {
+							{ "i", 182024 },	-- Grazer Bones
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(4, {	-- 0/1 Fresh Turnips
+						providers = {
+							{ "i", 182099 },	-- Fresh Turnips
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(5, {	-- 0/1 Fresh Mushrooms
+						providers = {
+							{ "i", 182100 },	-- Fresh Mushrooms
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(6, {	-- 0/1 Fresh Carrots
+						providers = {
+							{ "i", 182098 },	-- Fresh Carrots
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
 					r(338107, {u=TRAINING}),	-- Diced Vegetables
 					r(338106, {u=TRAINING}),	-- Grazer Bone Broth
 					r(338105, {u=TRAINING}),	-- Steward Stew
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = {
-							i(182098),	-- Fresh Carrots (QI!)
-							i(182100),	-- Fresh Mushrooms (QI!)
-							i(182099),	-- Fresh Turnips (QI!)
-							i(182024),	-- Grazer Bones (QI!)
-						},
-					}),
 					i(182022),	-- Diced Vegetables (QI!)
 					i(182023),	-- Grazer Bone Broth (QI!)
-					i(181945),	-- Steward Stew (QI!)
 				},
 			}),
 			q(60534),	-- Disloyal Denizens
@@ -102,44 +187,82 @@ maproot(SHADOWLANDS, BASTION, {
 			q(61629, {	-- Enchanting: True Aim
 				requireSkill = ENCHANTING,
 				groups = {
-					r(338121, {u=TRAINING}),	-- True Aim Spear
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = { i(182021) },	-- Antique Kyrian Javelin (QI!)
+					objective(3, {	-- 0/1 Enchant: True Aim
+						provider = { "i", 181948 },	-- Enchant: True Aim
 					}),
-					i(181948),	-- Enchant: True Aim (QI!)
-					i(182020),	-- Transcendent Dust (QI!)
+					objective(4, {	-- 0/1 Antique Kyrian Javelin
+						providers = {
+							{ "i", 182021 },	-- Antique Kyrian Javelin
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(5, {	-- 0/1 Transcendent Dust
+						provider = { "i", 182020 },	-- Transcendent Dust
+					}),
+					r(338121, {u=TRAINING}),	-- True Aim Spear
 				},
 			}),
 			q(61520, {	-- Enemy of My Mnemis
 				groups = {
-					i(181711),	-- Depleted Centurion Core (QI!)
-					o(356395, {	-- Inert Centurion Core
+					objective(1, {	-- 0/1 Inert Centurion Core
+						providers = {
+							{ "i", 181710 },	-- Inert Centurion Core
+							{ "o", 356395 },	-- Inert Centurion Core
+						},
 						coord = { 50.8, 20.7, BASTION },
-						groups = { i(181710) },	-- Inert Centurion Core (QI!)
 					}),
+					objective(2, {	-- 0/1 Charge the core
+						provider = { "n", 172617 },	-- Charge Core
+					}),
+					objective(3, {	-- 0/100% Charge the core
+						providers = {
+							{ "n", 160355 },	-- Converted Clawguard
+							{ "n", 160356 },	-- Praetorian Artificer
+							{ "n", 160357 },	-- Forsworn Punisher
+							{ "n", 160427 },	-- Praetorian Artificer
+							{ "n", 160426 },	-- Converted Clawguard
+							{ "n", 160460 },	-- Forsworn Punisher
+						},
+					}),
+					objective(4, {	-- 0/1 Forge-Keeper Mnemis activated
+						provider = { "n", 172615 },	-- Forge-Keeper Mnemis
+						coord = { 51.0, 20.6, BASTION },
+					}),
+					i(181711),	-- Depleted Centurion Core (QI!)
 				},
 			}),
 			q(61441, {	-- Engineering: Power Hammer
 				requireSkill = ENGINEERING,
 				groups = {
+					objective(2, {	-- 0/1 Power Hammer
+						provider = { "i", 181951 },	-- Power Hammer
+					}),
+					objective(3, {	-- 0/1 Hardened Bolts
+						provider = { "i", 182017 },	-- Hardened Bolts
+					}),
+					objective(4, {	-- 0/1 Machined Solenium Bar
+						providers = {
+							{ "i", 182018 },	-- Machined Solenium Bar
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(5, {	-- 0/1 Piston Assembly
+						provider = { "i", 182016 },	-- Piston Assembly
+					}),
 					r(338216, {u=TRAINING}),	-- Hardened Bolts
 					r(338214, {u=TRAINING}),	-- Piston Assembly
 					r(338213, {u=TRAINING}),	-- Power Hammer
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = { i(182018) },	-- Machined Solenium Bar (QI!)
-					}),
-					i(182017),	-- Hardened Bolts (QI!)
-					i(182016),	-- Piston Assembly (QI!)
-					i(181951),	-- Power Hammer (QI!)
 				},
 			}),
 			q(59658),	-- Express Dominance
 			q(61442, {	-- Fishing: Glorious Shimmerfin
 				requireSkill = FISHING,
 				groups = {
-					i(181954),	-- Glorious Shimmerfin (QI!)
+					objective(1, {	-- 0/5 Glorious Shimmerfin
+						provider = { "i", 181954 },	-- Glorious Shimmerfin
+					}),
 				},
 			}),
 			q(60844),	-- Flight School: Falling With Style
@@ -155,66 +278,119 @@ maproot(SHADOWLANDS, BASTION, {
 			q(61443, {	-- Herbalism: Windswept Rising Glory
 				requireSkill = HERBALISM,
 				groups = {
-					i(181749),	-- Windswept Rising Glory (QI!)
+					objective(1, {	-- 0/10 Windswept Rising Glory
+						provider = { "i", 181749 },	-- Windswept Rising Glory
+					}),
 				},
 			}),
 			q(59771, {	-- History of Corruption
 				groups = {
-					i(177836),	-- Wingpierce Javelin (QI!)
+					objective(1, {	-- 0/1 Vesper of History rung
+						provider = { "i", 177836 },	-- Wingpierce Javelin
+					}),
+					objective(2, {	-- 0/4 Corrupted Cloudfeather slain
+						provider = { "n", 158256 },	-- Corrupted Cloudfeather
+						coord = { 45.4, 68.0, BASTION },
+					}),
+					objective(3, {	-- 0/6 Voidbound Defender slain
+						provider = { "n", 166120 },	-- Voidbound Defender
+						coord = { 47.2, 64.8, BASTION },
+					}),
 				},
 			}),
 			q(61446, {	-- Inscription: Invocation of Duty
 				requireSkill = INSCRIPTION,
 				groups = {
+					objective(2, {	-- 0/1 Invocation of Duty
+						provider = { "i", 181957 },	-- Invocation of Duty
+					}),
+					objective(3, {	-- 0/1 Opalescent Pigment
+						providers = {
+							{ "i", 182015 },	-- Opalescent Pigment
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(4, {	-- 0/1 Opalescent Ink
+						provider = { "i", 182014 },	-- Opalescent Ink
+					}),
+					objective(5, {	-- 0/1 Borrowed Parchment
+						providers = {
+							{ "i", 182202 },	-- Borrowed Parchment
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(6, {	-- 0/1 Poem on Duty
+						provider = { "i", 182013 },	-- Poem on Duty
+					}),
 					r(338228, {u=TRAINING}),	-- Invocation of Duty
 					r(338230, {u=TRAINING}),	-- Opalescent Ink
 					r(338229, {u=TRAINING}),	-- Poem on Duty
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = {
-							i(182202),	-- Borrowed Parchment (QI!)
-							i(182015),	-- Opalescent Pigment (QI!)
-						},
-					}),
-					i(181957),	-- Invocation of Duty (QI!)
-					i(182014),	-- Opalescent Ink (QI!)
-					i(182013),	-- Poem on Duty (QI!)
 				},
 			}),
 			q(61447, {	-- Jewelcrafting: Gleaming Kyranite Necklace
 				requireSkill = JEWELCRAFTING,
 				groups = {
+					objective(2, {	-- 0/1 Gleaming Kyranite Necklace
+						provider = { "i", 181960 },	-- Gleaming Kyranite Necklace
+					}),
+					objective(3, {	-- 0/1 Borrowed Solenium Nugget
+						providers = {
+							{ "i", 182012 },	-- Borrowed Solenium Nugget
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(4, {	-- 0/1 Borrowed Kyranite
+						providers = {
+							{ "i", 182197 },	-- Borrowed Kyranite
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(5, {	-- 0/1 Solenium Wire
+						provider = { "i", 182011 },	-- Solenium Wire
+					}),
+					objective(6, {	-- 0/1 Kyranite Dangle
+						provider = { "i", 182010 },	-- Kyranite Dangle
+					}),
 					r(338241, {u=TRAINING}),	-- Gleaming Kyranite Necklace
 					r(338242, {u=TRAINING}),	-- Kyranite Dangle
 					r(338243, {u=TRAINING}),	-- Solenium Wire
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = {
-							i(182197),	-- Borrowed Kyranite (QI!)
-							i(182012),	-- Borrowed Solenium Nugget (QI!)
-						},
-					}),
-					i(181960),	-- Gleaming Kyranite Necklace (QI!)
-					i(182010),	-- Kyranite Dangle (QI!)
-					i(182011),	-- Solenium Wire (QI!)
 				},
 			}),
 			q(61449, {	-- Leatherworking: Steelhide Leather Harness
 				requireSkill = LEATHERWORKING,
 				groups = {
+					objective(2, {	-- 0/1 Steelhide Leather Harness
+						provider = { "i", 181965 },	-- Steelhide Leather Harness
+					}),
+					objective(3, {	-- 0/1 Fresh Steelhide
+						providers = {
+							{ "i", 182009 },	-- Fresh Steelhide
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(4, {	-- 0/1 Thick Steelhide Leather
+						providers = {
+							{ "i", 182193 },	-- Thick Steelhide Leather
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(5, {	-- 0/1 Steelhide Sinew
+						providers = {
+							{ "i", 182194 },	-- Steelhide Sinew
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
 					r(338258, {u=TRAINING}),	-- Steelhide Leather Belt
 					r(338257, {u=TRAINING}),	-- Steelhide Leather Harness
 					r(338259, {u=TRAINING}),	-- Steelhide Leather Strap
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = {
-							i(182009),	-- Fresh Steelhide (QI!)
-							i(182194),	-- Steelhide Sinew (QI!)
-							i(182193),	-- Thick Steelhide Leather (QI!)
-						},
-					}),
 					i(182007),	-- Steelhide Leather Belt (QI!)
-					i(181965),	-- Steelhide Leather Harness (QI!)
 					i(182008),	-- Steelhide Leather Strap (QI!)
 				},
 			}),
@@ -225,43 +401,97 @@ maproot(SHADOWLANDS, BASTION, {
 			q(61467, {	-- Mining: Luminous Solenium Cluster
 				requireSkill = MINING,
 				groups = {
-					i(181450),	-- Luminous Solenium Ore (QI!)
+					objective(1, {	-- 0/10 Luminous Solenium Ore
+						provider = { "i", 181450 },	-- Luminous Solenium Ore
+					}),
 				},
 			}),
 			q(61967, {	-- Remedial Lessons
 				groups = {
-					i(182457),	-- Mirror Fragment (QI!)
-					i(182458),	-- Mirror of Ancient Teachings (QI!)
-					o(357469, {	-- Sacred Text
+					objective(1, {	-- 0/3 Ancient Instructors restored
+						provider = { "n", 173426 },	-- Ancient Instructor
+					}),
+					objective(2, {	-- 0/15 Manifestations of Pride slain
+						providers = {
+							{ "n", 156364 },	-- Congealed Pride
+							{ "n", 156434 },	-- Crippling Pride
+						},
+						coord = { 63.2, 42.8, BASTION },
+					}),
+					objective(3, {	-- 0/1 Speak to Voitha
+						provider = { "n", 156327 },	-- Voitha <Hand of Humility>
+						coord = { 66.0, 47.0, BASTION },
+					}),
+					objective(4, {	-- 0/5 Sacred Text
+						providers = {
+							{ "i", 182477 },	-- Sacred Text
+							{ "o", 357469 },	-- Sacred Text
+						},
 						coord = { 67.8, 43.3, BASTION },
-						groups = { i(182477) },	-- Sacred Text (QI!)
+					}),
+					objective(5, {	-- 0/9 Mirror Fragment
+						provider = { "i", 182457 },	-- Mirror Fragment
+						crs = {
+							156333,	-- Darkturned Pupil
+							156779,	-- Fallen Knowledge-Seeker
+						},
+					}),
+					objective(6, {	-- 0/3 Mirror of Ancient Teachings
+						provider = { "i", 182458 },	-- Mirror of Ancient Teachings
 					}),
 				},
 			}),
 			q(61468, {	-- Skinning: Plush Copperfur Pelts
 				requireSkill = SKINNING,
 				groups = {
-					i(181968),	-- Plush Copperfur Pelt (QI!)
+					objective(1, {	-- 0/7 Plush Copperfur Pelt
+						provider = { "i", 181968 },	-- Plush Copperfur Pelt
+						crs = {
+							168464,	-- Copperfur Prowler
+							168731,	-- Copperfur Lurker
+							169390,	-- Copperfur Vulpin
+						},
+					}),
 				},
 			}),
 			q(62258, {	-- Soaring Over Bastion
 				groups = {
-					i(183140),	-- Cloudstrider Antler (QI!)
+					objective(1, {	-- 0/4 Cloudstrider Antler
+						provider = { "i", 183140 },	-- Cloudstrider Antler
+						coord = { 56.8, 44.0, BASTION },
+						cr = 159298,	-- Gilded Cloudstrider
+					}),
+					objective(3, {	-- 0/1 Andira mounted
+						provider = { "n", 160255 },	-- Andira
+						coord = { 56.8, 39.4, BASTION },
+					}),
+					objective(4, {	-- 0/100% Fly through the rings
+						provider = { "n", 173913 },	-- Flight Training Ring
+					}),
 				},
 			}),
 			q(61469, {	-- Tailoring: Woven Gossamer Tunic
 				requireSkill = TAILORING,
 				groups = {
+					objective(2, {	-- 0/1 Woven Gossamer Tunic
+						provider = { "i", 181971 },	-- Woven Gossamer Tunic
+					}),
+					objective(3, {	-- 0/1 Gossamer Thread
+						providers = {
+							{ "i", 182104 },	-- Gossamer Thread
+							{ "o", 356553 },	-- Crafter's Crate
+						},
+						coord = { 52.5, 46.5, BASTION },
+					}),
+					objective(4, {	-- 0/1 Gossamer Cloth
+						provider = { "i", 182103 },	-- Gossamer Cloth
+					}),
+					objective(5, {	-- 0/1 Bolt of Woven Gossamer
+						provider = { "i", 182102 },	-- Bolt of Woven Gossamer
+					}),
 					r(338272, {u=TRAINING}),	-- Bolt of Woven Gossamer
 					r(338273, {u=TRAINING}),	-- Gossamer Cloth
 					r(338271, {u=TRAINING}),	-- Woven Gossamer Tunic
-					o(356553, {	-- Crafter's Crate
-						coord = { 52.5, 46.5, BASTION },
-						groups = { i(182104) },	-- Gossamer Thread (QI!)
-					}),
-					i(182102),	-- Bolt of Woven Gossamer (QI!)
-					i(182103),	-- Gossamer Cloth (QI!)
-					i(181971),	-- Woven Gossamer Tunic (QI!)
 				},
 			}),
 			petbattle(q(61791)),	-- Thenia's Loyal Companions
@@ -280,11 +510,24 @@ maproot(SHADOWLANDS, BASTION, {
 			q(59705, {	-- Things Remembered
 				sym = {{"select","achievementID",14737}},	-- What Bastion Remembered
 				groups = {
-					i(177186),	-- Forgotten Memorandum (QI!)
+					objective(2, {	-- 0/10 Forgotten Memorandum
+						provider = { "i", 177186 },	-- Forgotten Memorandum
+					}),
 				},
 			}),
 			q(62241, {	-- Training Regimen
 				groups = {
+					objective(1, {	-- 0/100% Gatamatos retrieved
+						providers = {
+							{ "n", 159610 },	-- Agitated Etherwyrm
+							{ "n", 173886 },	-- Training Gem
+						},
+						coord = { 55.6, 43.0, BASTION },
+					}),
+					objective(2, {	-- 0/1 Speak to Pelodis
+						provider = { "n", 158765 },	-- Pelodis <Phalynx Master>
+						coord = { 54.8, 41.2, BASTION },
+					}),
 					i(183121),	-- Training Gem (QI!)
 				},
 			}),

@@ -329,6 +329,10 @@ maproot(DRAENOR, GORGROND, {
 						isDaily = true,
 						_drop = { "g" },	-- Drops Polished Pet Charm
 						groups = {
+							objective(1, {	-- 0/1 Defeat Cymre Brightblade
+								provider = { "n", 83837 },	-- Cymre Brightblade <Grand Master Pet Tamer>
+								coord = { 51.0, 70.6, GORGROND },
+							}),
 							-- #if BEFORE 10.2.5
 							i(116415, {	-- Shiny Pet Charm
 								timeline = { REMOVED_10_2_5 },
@@ -356,6 +360,10 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 42.1, 83.4, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Infested Ogron slain
+							provider = { "n", 82062 },	-- Infested Ogron
+							coord = { 42.8, 80.6, GORGROND },
+						}),
 						i(112591),	-- Foundry-Fired Plate Warboots
 						i(112594),	-- Overgrowth Cutter Boots
 						i(112592),	-- Steamburst Treads
@@ -367,6 +375,10 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82274,	-- Cutter
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Infested Ogron slain
+							provider = { "n", 82062 },	-- Infested Ogron
+							coord = { 42.8, 80.6, GORGROND },
+						}),
 						i(112591),	-- Foundry-Fired Plate Warboots
 						i(112594),	-- Overgrowth Cutter Boots
 						i(112592),	-- Steamburst Treads
@@ -387,6 +399,14 @@ maproot(DRAENOR, GORGROND, {
 					qg = 81601,	-- Burrian Coalpart
 					coord = { 42.1, 83.4, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Bodies burned
+							providers = {
+								{ "n", 85563 },	-- Mulching Body
+								{ "n", 85593 },	-- Mulching Body
+							},
+						}),
+					},
 				}),
 				q(35206, {	-- Bushwhacker (A)
 					sourceQuests = {
@@ -399,6 +419,10 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.0, 76.6, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/7 Bloom Weaver slain
+							provider = { "n", 81575 },	-- Bloom Weaver
+							coord = { 43.6, 79.4, GORGROND },
+						}),
 						i(112858),	-- Botani Grower's Ring
 						i(119060),	-- Botani Leafbloomer's Signet
 						i(112860),	-- Botani Mender's Signet
@@ -418,6 +442,10 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.5, 71.4, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/7 Bloom Weaver slain
+							provider = { "n", 81575 },	-- Bloom Weaver
+							coord = { 43.6, 79.4, GORGROND },
+						}),
 						i(112858),	-- Botani Grower's Ring
 						i(119060),	-- Botani Leafbloomer's Signet
 						i(112860),	-- Botani Mender's Signet
@@ -431,7 +459,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 57.0, 71.9, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(232491, {	-- Pollen Pod
+						objective(1, {	-- 0/8 Pollen Pod destroyed
+							providers = {
+								{ "o", 232491 },	-- Pollen Pod
+								{ "i", 113136 },	-- Ancient Growth Sap
+							},
 							coords = {
 								{ 57.7, 71.7, GORGROND },
 								{ 59.3, 67.0, GORGROND },
@@ -446,7 +478,6 @@ maproot(DRAENOR, GORGROND, {
 								{ 62.0, 65.4, GORGROND },
 								{ 63.1, 63.6, GORGROND },
 							},
-							groups = { i(113136) },	-- Ancient Growth Sap (QI!)
 						}),
 					},
 				}),
@@ -456,7 +487,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 57.0, 71.9, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
-						o(232491, {	-- Pollen Pod
+						objective(1, {	-- 0/8 Pollen Pod destroyed
+							providers = {
+								{ "o", 232491 },	-- Pollen Pod
+								{ "i", 113136 },	-- Ancient Growth Sap
+							},
 							coords = {
 								{ 57.7, 71.7, GORGROND },
 								{ 59.3, 67.0, GORGROND },
@@ -471,7 +506,6 @@ maproot(DRAENOR, GORGROND, {
 								{ 62.0, 65.4, GORGROND },
 								{ 63.1, 63.6, GORGROND },
 							},
-							groups = { i(113136) },	-- Ancient Growth Sap (QI!)
 						}),
 					},
 				}),
@@ -480,24 +514,58 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82569,	-- Frenna
 					coord = { 57.0, 71.9, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Ontogen the Harvester slain
+							provider = { "n", 82372 },	-- Ontogen the Harvester
+							coord = { 59.8, 71.0, GORGROND },
+						}),
+					},
 				}),
 				q(35527, {	-- Chapter II: The Harvest (H)
 					sourceQuest = 35505,	-- Lost Lumberjack
 					qg = 82569,	-- Frenna
 					coord = { 57.0, 71.9, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Ontogen the Harvester slain
+							provider = { "n", 82372 },	-- Ontogen the Harvester
+							coord = { 59.8, 71.0, GORGROND },
+						}),
+					},
 				}),
 				q(35650, {	-- Chapter III: Ritual of the Charred (A)
 					sourceQuest = 35505,	-- Lost Lumberjack
 					qg = 82569,	-- Frenna
 					coord = { 57.0, 71.9, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/4 Ancient slain
+							providers = {
+								{ "n", 82284 },	-- Emberbark Ancient
+								{ "n", 82365 },	-- Smoldering Ancient
+								{ "n", 86899 },	-- Tanglebark Ancient
+								{ "n", 82360 },	-- Greenbough Ancient
+								{ "n", 85250 },	-- Fossilwood the Petrified
+							},
+						}),
+					},
 				}),
 				q(35524, {	-- Chapter III: Ritual of the Charred (H)
 					sourceQuest = 35505,	-- Lost Lumberjack
 					qg = 82569,	-- Frenna
 					coord = { 57.0, 71.9, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/4 Ancient slain
+							providers = {
+								{ "n", 82284 },	-- Emberbark Ancient
+								{ "n", 82365 },	-- Smoldering Ancient
+								{ "n", 86899 },	-- Tanglebark Ancient
+								{ "n", 82360 },	-- Greenbough Ancient
+								{ "n", 85250 },	-- Fossilwood the Petrified
+							},
+						}),
+					},
 				}),
 				q(35207, {	-- Coalpart's Revenge
 					sourceQuests = {
@@ -507,6 +575,12 @@ maproot(DRAENOR, GORGROND, {
 					qg = 81601,	-- Burrian Coalpart
 					coord = { 42.9, 82.6, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Dew Master slain
+							provider = { "n", 81553 },	-- Dew Master
+							coord = { 39.8, 82.6, GORGROND },
+						}),
+					},
 				}),
 				q(35433, {	-- Cut Them Down
 					sourceQuests = {
@@ -517,6 +591,12 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82233,	-- Draka
 					coord = { 42.0, 85.8, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Dew Master slain
+							provider = { "n", 81553 },	-- Dew Master
+							coord = { 39.8, 82.6, GORGROND },
+						}),
+					},
 				}),
 				q(35430, {	-- Cutter
 					sourceQuests = {
@@ -552,8 +632,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 47.1, 29.6, 544 },
 					races = HORDE_ONLY,
 					groups = {
-						o(231954, {	-- Doomshot
-							i(112990),	-- Doomshot (QI!)
+						objective(1, {	-- 0/4 Doomshot (Provided)
+							providers = {
+								{ "i", 112990 },	-- Doomshot (Provided)
+								{ "o", 231954 },	-- Doomshot
+							},
 						}),
 					},
 				}),
@@ -563,6 +646,12 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 47.5, 94.0, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Goren Breachers slain
+							providers = {
+								{ "n", 81690 },	-- Acidmouth Breacher
+								{ "n", 81691 },	-- Shardback Breacher
+							},
+						}),
 						i(112874),	-- Abandoned Dark Iron Cudgel
 						i(112872),	-- Abandoned Dark Iron Glaive
 						i(112868),	-- Abandoned Dark Iron Greataxe
@@ -579,6 +668,12 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.4, 93.5, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/7 Goren Breachers slain
+							providers = {
+								{ "n", 81690 },	-- Acidmouth Breacher
+								{ "n", 81691 },	-- Shardback Breacher
+							},
+						}),
 						i(112874),	-- Abandoned Dark Iron Cudgel
 						i(112872),	-- Abandoned Dark Iron Glaive
 						i(112868),	-- Abandoned Dark Iron Greataxe
@@ -622,6 +717,9 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 50.1, 24.2, 545 },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Iyu slain
+							provider = { "n", 78819 },	-- Iyu
+						}),
 						i(112588),	-- Foundry-Fired Plate Chestplate
 						i(112590),	-- Overgrowth Cutter Vest
 						i(112607),	-- Steamburst Robe
@@ -638,6 +736,9 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 49.9, 22.5, 545 },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Iyu slain
+							provider = { "n", 78819 },	-- Iyu
+						}),
 						i(112588),	-- Foundry-Fired Plate Chestplate
 						i(112590),	-- Overgrowth Cutter Vest
 						i(112607),	-- Steamburst Robe
@@ -650,8 +751,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 47.5, 94.0, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(231954, {	-- Doomshot
-							i(112990),	-- Doomshot (QI!)
+						objective(1, {	-- 0/4 Doomshot
+							providers = {
+								{ "i", 112990 },	-- Doomshot
+								{ "o", 231954 },	-- Doomshot
+							},
 						}),
 					},
 				}),
@@ -692,6 +796,18 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.5, 71.5, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Find Meka the Face Chewer
+							provider = { "n", 82215 },	-- Meka the Face Chewer
+							coord = { 47.8, 73.0, GORGROND },
+						}),
+						objective(2, {	-- 0/1 Find Chag the Noseless
+							provider = { "n", 82217 },	-- Chag the Noseless
+							coord = { 48.2, 73.8, GORGROND },
+						}),
+						objective(3, {	-- 0/1 Find Torg Earkeeper
+							provider = { "n", 82193 },	-- Torg Earkeeper
+							coord = { 47.2, 73.2, GORGROND },
+						}),
 						i(112612),	-- Foundry-Fired Plate Girdle
 						i(112615),	-- Overgrowth Cutter Belt
 						i(112613),	-- Steamburst Cord
@@ -717,6 +833,15 @@ maproot(DRAENOR, GORGROND, {
 					qg = 81589,	-- Rangari Kaalya
 					coord = { 46.1, 76.6, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/20 Potent Pollen
+							provider = { "i", 112909 },	-- Potent Pollen
+							crs = {
+								81557,	-- Golden Pollinator
+								81561,	-- Thicket Ravager
+							},
+						}),
+					},
 				}),
 				q(35429, {	-- Pollen Power (H)
 					sourceQuests = {
@@ -726,6 +851,15 @@ maproot(DRAENOR, GORGROND, {
 					qg = 74606,	-- Kaz the Shrieker
 					coord = { 46.5, 71.5, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/20 Potent Pollen
+							provider = { "i", 112909 },	-- Potent Pollen
+							crs = {
+								81557,	-- Golden Pollinator
+								81561,	-- Thicket Ravager
+							},
+						}),
+					},
 				}),
 				q(35255, {	-- Power of the Genesaur (A)
 					sourceQuest = 35235,	-- Iyu
@@ -813,12 +947,14 @@ maproot(DRAENOR, GORGROND, {
 					provider = { "o", 235129 },	-- Enriched Seeds
 					coord = { 49.4, 70.9, GORGROND },
 					races = ALLIANCE_ONLY,
+					qi = 112970,	-- Enriched Seeds (PQI!)
 				}),
 				q(35406, {	-- Super Seeds (H)
 					sourceQuest = 35151,	-- Your Base, Your Choice
 					provider = { "o", 235129 },	-- Enriched Seeds
 					coord = { 49.4, 70.9, GORGROND },
 					races = HORDE_ONLY,
+					qi = 112970,	-- Enriched Seeds (PQI!)
 				}),
 				q(35708, {	-- Tangleheart (A)
 					sourceQuest = 35063,	-- We Need an Outpost
@@ -837,12 +973,40 @@ maproot(DRAENOR, GORGROND, {
 					qg = 81589,	-- Rangari Kaalya
 					coord = { 46.1, 76.6, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Infested slain
+							providers = {
+								{ "n", 81617 },	-- Infested Orc
+								{ "n", 82841 },	-- Infested Behemoth
+								{ "n", 86886 },	-- Infested Behemoth
+							},
+							coords = {
+								{ 48.4, 71.0, GORGROND },
+								{ 48.2, 73.8, GORGROND },
+								{ 47.4, 92.6, GORGROND },
+							},
+						}),
+					},
 				}),
 				q(35400, {	-- The Infested (H)
 					sourceQuest = 36474,	-- The Razorbloom
 					qg = 74593,	-- Draka
 					coord = { 46.5, 71.4, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Infested Orc slain
+							providers = {
+								{ "n", 81617 },	-- Infested Orc
+								{ "n", 82841 },	-- Infested Behemoth
+								{ "n", 86886 },	-- Infested Behemoth
+							},
+							coords = {
+								{ 48.4, 71.0, GORGROND },
+								{ 48.2, 73.8, GORGROND },
+								{ 47.4, 92.6, GORGROND },
+							},
+						}),
+					},
 				}),
 				q(35209, {	-- The Life Spring (A)
 					sourceQuest = 35207,	-- Coalpart's Revenge
@@ -850,6 +1014,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 39.7, 81.2, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Waters of Utrophis
+							provider = { "i", 112905 },	-- Waters of Utrophis
+							coord = { 40.6, 81.8, GORGROND },
+							cr = 75094,	-- Utrophis
+						}),
 						i(118009),	-- Botani Tangle Chain
 						i(119090),	-- Botani Thorn Necklace
 						i(119081),	-- Smoothed Spiritstone
@@ -867,6 +1036,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 42.0, 85.9, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Waters of Utrophis
+							provider = { "i", 112905 },	-- Waters of Utrophis
+							coord = { 40.6, 81.8, GORGROND },
+							cr = 75094,	-- Utrophis
+						}),
 						i(118009),	-- Botani Tangle Chain
 						i(119090),	-- Botani Thorn Necklace
 						i(119081),	-- Smoothed Spiritstone
@@ -883,6 +1057,18 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.0, 76.8, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Find Lera Ashtoes
+							provider = { "n", 81676 },	-- Lera Ashtoes
+							coord = { 47.4, 73.4, GORGROND },
+						}),
+						objective(2, {	-- 0/1 Find Nori Sootstash
+							provider = { "n", 81675 },	-- Nori Sootstash
+							coord = { 48.0, 73.4, GORGROND },
+						}),
+						objective(3, {	-- 0/1 Find Razzlebeard
+							provider = { "n", 81659 },	-- Razzlebeard
+							coord = { 47.6, 72.8, GORGROND },
+						}),
 						i(112612),	-- Foundry-Fired Plate Girdle
 						i(112615),	-- Overgrowth Cutter Belt
 						i(112613),	-- Steamburst Cord
@@ -900,12 +1086,24 @@ maproot(DRAENOR, GORGROND, {
 					provider = { "o", 231903 },	-- Razzlebeard's Report
 					coord = { 47.6, 72.7, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Voice of Iyu slain
+							provider = { "n", 81634 },	-- Voice of Iyu
+							coord = { 49.4, 71.6, GORGROND },
+						}),
+					},
 				}),
 				q(35402, {	-- The Voice of Iyu (H)
 					sourceQuest = 36474,	-- The Razorbloom
 					qg = 74606,	-- Kaz the Shrieker
 					coord = { 46.5, 71.5, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Voice of Iyu slain
+							provider = { "n", 81634 },	-- Voice of Iyu
+							coord = { 49.4, 71.6, GORGROND },
+						}),
+					},
 				}),
 				q(36488, {	-- Thieving Dwarves
 					sourceQuests = {
@@ -922,7 +1120,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 47.5, 94.0, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(231961, {	-- Will of the Genesaur
+						objective(1, {	-- 0/1 Will of the Genesaur
+							providers = {
+								{ "i", 112993 },	-- Will of the Genesaur
+								{ "o", 231961 },	-- Will of the Genesaur
+							},
 							coords = {
 								{ 48.3, 94.2, GORGROND },
 								{ 57.0, 24.6, GORGROND },
@@ -937,7 +1139,6 @@ maproot(DRAENOR, GORGROND, {
 								{ 58.8, 24.2, GORGROND },
 								{ 59.3, 22.7, GORGROND },
 							},
-							groups = { i(112993) },	-- Will of the Genesaur (QI!)
 						}),
 					},
 				}),
@@ -947,7 +1148,11 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.4, 93.5, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
-						o(231961, {	-- Will of the Genesaur
+						objective(1, {	-- 0/1 Will of the Genesaur
+							providers = {
+								{ "i", 112993 },	-- Will of the Genesaur
+								{ "o", 231961 },	-- Will of the Genesaur
+							},
 							coords = {
 								{ 48.3, 94.2, GORGROND },
 								{ 57.0, 24.6, GORGROND },
@@ -962,7 +1167,6 @@ maproot(DRAENOR, GORGROND, {
 								{ 58.8, 24.2, GORGROND },
 								{ 59.3, 22.7, GORGROND },
 							},
-							groups = { i(112993) },	-- Will of the Genesaur (QI!)
 						}),
 					},
 				}),
@@ -971,12 +1175,42 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82274,	-- Cutter
 					coord = { 43.7, 84.0, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Bodies burned
+							providers = {
+								{ "n", 85563 },	-- Mulching Body
+								{ "n", 85593 },	-- Mulching Body
+							},
+						}),
+					},
 				}),
 				n(BONUS_OBJECTIVES, {
 					-- TODO: Check SQ, also probably can't do after a certain level
 					q(36473, {	-- Affliction Ridge
 						sourceQuest = 35151,	-- Your Base, Your Choice
 						coord = { 47.1, 64.4, GORGROND },
+						groups = {
+							objective(1, {	-- 0/25 Monsters slain
+								providers = {
+									{ "n", 80685 },	-- Gronnling Bonebreaker
+									{ "n", 80690 },	-- Goren Gouger
+									{ "n", 80696 },	-- Botani Greensworn
+									{ "n", 80699 },	-- Mandragora Lifedrinker
+									{ "n", 84692 },	-- Gorgrond Ancient
+									{ "n", 80688 },	-- Gorgrond Ancient
+									{ "n", 80691 },	-- Sor the Eradicator
+									{ "n", 80697 },	-- Creeping Vine
+									{ "n", 80700 },	-- Beremus the Overgrowth
+									{ "n", 85538 },	-- Creeping Vine
+									{ "n", 80689 },	-- Gronn Rockthrower
+									{ "n", 80695 },	-- Gorgrond Ogron
+								},
+							}),
+							objective(2, {	-- 0/5 Ancient Seedbearer burned
+								provider = { "n", 85524 },	-- Ancient Seedbearer
+								coord = { 46.0, 63.6, GORGROND },
+							}),
+						},
 					}),
 					q(36476, {	-- South Gronn Canyon
 						sourceQuests = {
@@ -984,6 +1218,28 @@ maproot(DRAENOR, GORGROND, {
 							35151,	-- Your Base, Your Choice
 						},
 						coord = { 45.1, 52.1, GORGROND },
+						groups = {
+							objective(1, {	-- 0/15 Goren or Gronnling slain
+								providers = {
+									{ "n", 81206 },	-- Boneyard Gorger
+									{ "n", 81207 },	-- Drywind Bonepicker
+									{ "n", 81518 },	-- Boneyard Tunneler
+								},
+								coords = {
+									{ 44.6, 52.4, GORGROND },
+									{ 48.0, 52.6, GORGROND },
+									{ 45.6, 52.0, GORGROND },
+								},
+							}),
+							objective(2, {	-- 0/10 Grom'kar Grunt slain
+								provider = { "n", 75091 },	-- Grom'kar Grunt
+								coord = { 47.4, 54.0, GORGROND },
+							}),
+							objective(3, {	-- 0/8 Dying Grom'kar Peon executed
+								provider = { "n", 85540 },	-- Grom'kar Peon
+								coord = { 47.4, 54.8, GORGROND },
+							}),
+						},
 					}),
 					q(36566, {	-- Stonemaul Arena
 						sourceQuests = {
@@ -991,6 +1247,34 @@ maproot(DRAENOR, GORGROND, {
 							35151,	-- Your Base, Your Choice
 						},
 						coord = { 39.9, 66.4, GORGROND },
+						groups = {
+							objective(1, {	-- 0/20 Stonemaul ogre slain
+								providers = {
+									{ "n", 75819 },	-- Stonemaul Guard
+									{ "n", 75835 },	-- Stonemaul Slaver
+								},
+								coords = {
+									{ 38.6, 67.2, GORGROND },
+									{ 40.8, 67.2, GORGROND },
+								},
+							}),
+							objective(2, {	-- 0/15 Keg of Grog destroyed
+								provider = { "o", 235916 },	-- Keg of Grog
+								coord = { 39.0, 68.8, GORGROND },
+							}),
+							objective(3, {	-- 0/1 Slave Hunter Krag slain
+								provider = { "n", 79623 },	-- Slave Hunter Krag
+								coord = { 41.0, 66.4, GORGROND },
+							}),
+							objective(4, {	-- 0/1 Slave Hunter Brol slain
+								provider = { "n", 79621 },	-- Slave Hunter Brol
+								coord = { 40.4, 66.6, GORGROND },
+							}),
+							objective(5, {	-- 0/1 Slave Hunter Mol slain
+								provider = { "n", 79626 },	-- Slave Hunter Mol
+								coord = { 39.0, 68.6, GORGROND },
+							}),
+						},
 					}),
 				}),
 			}),
@@ -1011,6 +1295,15 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.2, 66.6, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/8 Denizens of the Wasteland slain
+							providers = {
+								{ "n", 80685 },	-- Gronnling Bonebreaker
+								{ "n", 80690 },	-- Goren Gouger
+								{ "n", 80695 },	-- Gorgrond Ogron
+								{ "n", 80689 },	-- Gronn Rockthrower
+								{ "n", 80691 },	-- Sor the Eradicator
+							},
+						}),
 						i(112612),	-- Foundry-Fired Plate Girdle
 						i(112615),	-- Overgrowth Cutter Belt
 						i(112613),	-- Steamburst Cord
@@ -1023,6 +1316,15 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 43.5, 65.0, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/8 Denizens of the Wasteland slain
+							providers = {
+								{ "n", 80685 },	-- Gronnling Bonebreaker
+								{ "n", 80690 },	-- Goren Gouger
+								{ "n", 80695 },	-- Gorgrond Ogron
+								{ "n", 80689 },	-- Gronn Rockthrower
+								{ "n", 80691 },	-- Sor the Eradicator
+							},
+						}),
 						i(112612),	-- Foundry-Fired Plate Girdle
 						i(112615),	-- Overgrowth Cutter Belt
 						i(112613),	-- Steamburst Cord
@@ -1049,6 +1351,14 @@ maproot(DRAENOR, GORGROND, {
 					qg = 80856,	-- Rexxar
 					coord = { 46.0, 54.7, GORGROND },
 					groups = {
+						objective(1, {	-- 0/1 Mangled Boulderbreaker slain
+							provider = { "n", 85988 },	-- Mangled Boulderbreaker
+							coord = { 47.8, 54.2, GORGROND },
+						}),
+						objective(2, {	-- 0/1 Gronnslaver Raz slain
+							provider = { "n", 83774 },	-- Gronnslaver Raz
+							coord = { 47.8, 51.8, GORGROND },
+						}),
 						i(112591),	-- Foundry-Fired Plate Warboots
 						i(112594),	-- Overgrowth Cutter Boots
 						i(112592),	-- Steamburst Treads
@@ -1059,7 +1369,19 @@ maproot(DRAENOR, GORGROND, {
 					sourceQuest = 35730,	-- Cauterizing Wounds
 					qg = 82832,	-- Rexxar
 					coord = { 44.2, 61.6, GORGROND },
-					groups = { i(113504) },	-- Basilisk Meat (QI!)
+					groups = {
+						objective(1, {	-- 0/9 Basilisk Meat
+							providers = {
+								{ "i", 113504 },	-- Basilisk Meat
+								{ "o", 233280 },	-- Stoneshamble Basilisk
+							},
+							coord = { 43.3, 60.2, GORGROND },
+							crs = {
+								74962,	-- Stoneshamble Basilisk
+								83405,	-- Decaying Basilisk
+							},
+						}),
+					},
 				}),
 				q(36438, {	-- Beatface vs. Boulder (A)
 					sourceQuests = {
@@ -1089,8 +1411,15 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82832,	-- Rexxar
 					coord = { 44.2, 61.6, GORGROND },
 					groups = {
-						o(233180, {	-- Iron Horde Bonfire
-							i(113398),	-- Burning Log (QI!)
+						objective(1, {	-- 0/1 Burning Log
+							providers = {
+								{ "i", 113398 },	-- Burning Log
+								{ "o", 233180 },	-- Iron Horde Bonfire
+							},
+						}),
+						objective(2, {	-- 0/1 Nisha's wounds cauterized
+							provider = { "n", 82802 },	-- Nisha <Rexxar's Mount>
+							coord = { 44.2, 61.6, GORGROND },
 						}),
 					},
 				}),
@@ -1100,8 +1429,15 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 43.9, 48.8, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(231775, {	-- Heart of the Magnaron
-							i(112680),	-- Heart of the Magnaron (QI!)
+						objective(1, {	-- 0/1 Captain Brak slain
+							provider = { "n", 81254 },	-- Captain Brak
+							coord = { 49.2, 44.8, GORGROND },
+						}),
+						objective(2, {	-- 0/1 Heart of the Magnaron
+							providers = {
+								{ "i", 112680 },	-- Heart of the Magnaron
+								{ "o", 231775 },	-- Heart of the Magnaron
+							},
 						}),
 						--
 						i(112588),	-- Foundry-Fired Plate Chestplate
@@ -1116,6 +1452,17 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 43.9, 48.8, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Captain Brak slain
+							provider = { "n", 81254 },	-- Captain Brak
+							coord = { 49.2, 44.8, GORGROND },
+						}),
+						objective(2, {	-- 0/1 Heart of the Magnaron
+							providers = {
+								{ "i", 112680 },	-- Heart of the Magnaron
+								{ "o", 231775 },	-- Heart of the Magnaron
+							},
+							coord = { 49.7, 43.9, GORGROND },
+						}),
 						i(112588),	-- Foundry-Fired Plate Chestplate
 						i(112590),	-- Overgrowth Cutter Vest
 						i(112607),	-- Steamburst Robe
@@ -1130,6 +1477,12 @@ maproot(DRAENOR, GORGROND, {
 					},
 					qg = 84131,	-- Rexxar
 					coord = { 43.9, 48.8, GORGROND },
+					groups = {
+						objective(1, {	-- 0/1 Scout with Nisha
+							provider = { "n", 83933 },	-- Nisha <Rexxar's Mount>
+							coord = { 43.8, 48.8, GORGROND },
+						}),
+					},
 				}),
 				q(35128, {	-- Fair Warning
 					sourceQuests = {
@@ -1139,6 +1492,12 @@ maproot(DRAENOR, GORGROND, {
 					qg = 80856,	-- Rexxar
 					coord = { 46.0, 54.7, GORGROND },
 					groups = {
+						objective(1, {	-- 0/8 Ogron Spinecrusher slain
+							provider = { "n", 81240 },	-- Ogron Spinecrusher
+						}),
+						objective(2, {	-- 0/1 Borogahn slain
+							provider = { "n", 81043 },	-- Borogahn
+						}),
 						i(118025),	-- Ogron Slayer's Ankleslicer
 						i(118022),	-- Ogron Slayer's Axe
 						i(118029),	-- Ogron Slayer's Club
@@ -1164,6 +1523,18 @@ maproot(DRAENOR, GORGROND, {
 					qg = 79322,	-- Gladiator Akaani
 					coord = { 42.7, 62.9, GORGROND },
 					groups = {
+						objective(1, {	-- 0/1 Free Pitfighter Vaandaam
+							provider = { "o", 233308 },	-- Shackle
+							coord = { 39.2, 67.2, GORGROND },
+						}),
+						objective(2, {	-- 0/1 Free Y'kish
+							provider = { "o", 233317 },	-- Shackle
+							coord = { 39.8, 67.8, GORGROND },
+						}),
+						objective(3, {	-- 0/1 Free Bruto
+							provider = { "o", 233284 },	-- Shackle
+							coord = { 40.3, 64.9, GORGROND },
+						}),
 						i(112617),	-- Foundry-Fired Plate Wristwraps
 						i(112619),	-- Overgrowth Cutter Wristwraps
 						i(112616),	-- Steamburst Wristwraps
@@ -1175,7 +1546,15 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82610,	-- Rangari Erdanii
 					coord = { 46.1, 55.0, GORGROND },
 					races = ALLIANCE_ONLY,
-					groups = { i(112786) },	-- Goren Shell (QI!)
+					groups = {
+						objective(1, {	-- 0/9 Goren Shell
+							provider = { "i", 112786 },	-- Goren Shell
+							crs = {
+								81206,	-- Boneyard Gorger
+								81518,	-- Boneyard Tunneler
+							},
+						}),
+					},
 				}),
 				q(35218, {	-- Iron Horde Orders
 					sourceQuests = {
@@ -1213,6 +1592,12 @@ maproot(DRAENOR, GORGROND, {
 					},
 					qg = 79331,	-- Beatface
 					coord = { 42.6, 63.0, GORGROND },
+					groups = {
+						objective(1, {	-- 0/1 Slay Slavemaster Ok'mok in the Stonemaul Arena
+							provider = { "n", 75864 },	-- Slavemaster Ok'mok
+							coord = { 40.2, 67.4, GORGROND },
+						}),
+					},
 				}),
 				q(36223, {	-- Leave Every Soldier Behind (A)
 					sourceQuest = 36209,	-- What's Under There?
@@ -1220,8 +1605,14 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.1, 55.0, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(233594, {	-- Thukmar's Research
-							i(113629),	-- Thukmar's Intel
+						objective(1, {	-- 0/1 Corporal Thukmar found
+							provider = { "n", 81213 },	-- Corporal Thukmar
+						}),
+						objective(2, {	-- 0/1 Thukmar's Intel
+							providers = {
+								{ "i", 113629 },	-- Thukmar's Intel
+								{ "o", 233594 },	-- Thukmar's Research
+							},
 						}),
 					},
 				}),
@@ -1230,6 +1621,24 @@ maproot(DRAENOR, GORGROND, {
 					qg = 80856,	-- Rexxar
 					coord = { 46.0, 54.7, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Corporal Thukmar found
+							provider = { "n", 81213 },	-- Corporal Thukmar
+						}),
+						objective(2, {	-- 0/1 Thukmar's Intel
+							providers = {
+								{ "i", 113629 },	-- Thukmar's Intel
+								{ "o", 233594 },	-- Thukmar's Research
+							},
+							coords = {
+								{ 42.4, 47.7, GORGROND },
+								{ 44.0, 85.9, GORGROND },
+								{ 44.5, 87.8, GORGROND },
+								{ 45.6, 85.0, GORGROND },
+								{ 46.1, 86.4, GORGROND },
+							},
+						}),
+					},
 				}),
 				q(36833, {	-- May I Be of Service?
 					sourceQuest = 35702,	-- Chains of Iron
@@ -1245,6 +1654,12 @@ maproot(DRAENOR, GORGROND, {
 					},
 					qg = 79320,	-- Kash'drakor
 					coord = { 42.7, 63.0, GORGROND },
+					groups = {
+						objective(1, {	-- 0/1 Rescue Nazgrel
+							provider = { "o", 233369 },	-- Nazgrel's Cage
+							coord = { 36.9, 70.5, GORGROND },
+						}),
+					},
 				}),
 				q(34012, {	-- Need More Teeth
 					sourceQuests = {
@@ -1253,7 +1668,25 @@ maproot(DRAENOR, GORGROND, {
 					},
 					qg = 75008,	-- Prowler Sasha
 					coord = { 41.4, 66.1, GORGROND },
-					groups = { i(108898) },	-- Ogre Tooth (QI!)
+					groups = {
+						objective(1, {	-- 0/30 Ogre Tooth
+							providers = {
+								{ "i", 108898 },	-- Ogre Tooth
+								{ "o", 233284 },	-- Shackle
+								{ "o", 233369 },	-- Nazgrel's Cage
+								{ "o", 233438 },	-- Ogre Cage
+							},
+							coords = {
+								{ 40.3, 64.9, GORGROND },
+								{ 36.9, 70.5, GORGROND },
+								{ 37.3, 70.6, GORGROND },
+							},
+							crs = {
+								75819,	-- Stonemaul Guard
+								75835,	-- Stonemaul Slaver
+							},
+						}),
+					},
 				}),
 				q(35934, {	-- Nisha's Vengeance
 					sourceQuests = {
@@ -1262,13 +1695,25 @@ maproot(DRAENOR, GORGROND, {
 					},
 					qg = 80856,	-- Rexxar
 					coord = { 46.0, 54.7, GORGROND },
+					groups = {
+						objective(1, {	-- 0/10 Grom'kar Grunt slain
+							provider = { "n", 75091 },	-- Grom'kar Grunt
+							coord = { 47.4, 54.0, GORGROND },
+						}),
+					},
 				}),
 				q(35026, {	-- On the Mend
 					sourceQuest = 35730,	-- Cauterizing Wounds
 					qg = 82832,	-- Rexxar
 					coord = { 44.2, 61.6, GORGROND },
 					groups = {
-						i(113009),	-- Quenching Waters (QI!)
+						objective(1, {	-- 0/100 Quenching Waters
+							provider = { "i", 113009 },	-- Quenching Waters
+							crs = {
+								81685,	-- Turbulent Steamfury
+								83458,	-- Rippling Steamfury
+							},
+						}),
 						--
 						i(119064),	-- Steamfury Band
 						i(118039),	-- Steamfury Loop
@@ -1282,6 +1727,12 @@ maproot(DRAENOR, GORGROND, {
 					qg = 75127,	-- Vindicator Maraad
 					coord = { 52.8, 59.6, GORGROND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Ask Rangari Rajess to fly you to Rangari Erdanii
+							provider = { "n", 81074 },	-- Rangari Rajess <Flight Master>
+							coord = { 52.8, 59.4, GORGROND },
+						}),
+					},
 				}),
 				q(35880, {	-- Rage and Wisdom (H)
 					sourceQuest = 35151,	-- Your Base, Your Choice
@@ -1294,13 +1745,26 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82610,	-- Rangari Erdanii
 					coord = { 46.2, 66.6, GORGROND },
 					races = ALLIANCE_ONLY,
-					groups = { i(114967) },	-- Torch (QI!)
+					qi = 114967,	-- Torch (PQI!)
+					groups = {
+						objective(1, {	-- 0/5 Ancient Seedbearer burned
+							provider = { "n", 82392 },	-- Ancient Seedbearer
+							coord = { 44.0, 63.2, GORGROND },
+						}),
+					},
 				}),
 				q(35035, {	-- Seedbearers of Bad News (H)
 					sourceQuest = 35880,	-- Rage and Wisdom
 					qg = 81202,	-- Bony Xuk
 					coord = { 43.5, 65.0, GORGROND },
 					races = HORDE_ONLY,
+					qi = 114967,	-- Torch (PQI!)
+					groups = {
+						objective(1, {	-- 0/5 Ancient Seedbearer burned
+							provider = { "n", 82392 },	-- Ancient Seedbearer
+							coord = { 44.0, 63.2, GORGROND },
+						}),
+					},
 				}),
 				q(34698, {	-- Slave Hunters
 					sourceQuests = {
@@ -1310,9 +1774,21 @@ maproot(DRAENOR, GORGROND, {
 					qg = 79320,	-- Kash'drakor
 					coord = { 42.7, 63.0, GORGROND },
 					groups = {
-						i(108899),	-- Pendant of Brol (QI!)
-						i(111527),	-- Pendant of Krag (QI!)
-						i(111528),	-- Pendant of Mol (QI!)
+						objective(1, {	-- 0/1 Pendant of Brol
+							provider = { "i", 108899 },	-- Pendant of Brol
+							coord = { 40.4, 66.6, GORGROND },
+							cr = 79621,	-- Slave Hunter Brol
+						}),
+						objective(2, {	-- 0/1 Pendant of Krag
+							provider = { "i", 111527 },	-- Pendant of Krag
+							coord = { 41.0, 66.4, GORGROND },
+							cr = 79623,	-- Slave Hunter Krag
+						}),
+						objective(3, {	-- 0/1 Pendant of Mol
+							provider = { "i", 111528 },	-- Pendant of Mol
+							coord = { 39.0, 68.6, GORGROND },
+							cr = 79626,	-- Slave Hunter Mol
+						}),
 					},
 				}),
 				q(36576, {	-- Strike While the Iron is Hot (A)
@@ -1348,7 +1824,11 @@ maproot(DRAENOR, GORGROND, {
 					qg = 77014,	-- Bruto
 					coord = { 36.8, 67.9, GORGROND },
 					groups = {
-						i(109023),	-- Serathil (QI!)
+						objective(1, {	-- 0/1 Serathil
+							provider = { "i", 109023 },	-- Serathil
+							coord = { 36.4, 69.8, GORGROND },
+							cr = 77020,	-- Kor'gall <Chieftain of the Stonemaul Clan>
+						}),
 						--
 						i(112888),	-- Anger of Kor'gall
 						i(112886),	-- Ferocity of Kor'gall
@@ -1361,7 +1841,14 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.1, 55.0, GORGROND },
 					races = ALLIANCE_ONLY,
 					groups = {
-						i(112911),	-- Goren Crystal (QI!)
+						objective(1, {	-- 0/25 Goren Crystal
+							providers = {
+								{ "i", 112911 },	-- Goren Crystal
+								{ "o", 233339 },	-- Goren Crystals
+							},
+							coord = { 44.6, 53.8, GORGROND },
+							cr = 83489,	-- Longtooth Gorger
+						}),
 						--
 						i(112864),	-- Laughing Skull Trophy Necklace
 						i(119085),	-- Xuk's Bad Xuk Charm
@@ -1385,7 +1872,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 					provider = { "o", 233391 },	-- Weaponization Orders
 					coord = { 47.7, 52.0, GORGROND },
-					groups = { i(116909) },	-- Weaponization Orders (PQI!)
+					qi = 116909,	-- Weaponization Orders (PQI!)
 				}),
 				q(35882, {	-- The Interest of Bruto
 					sourceQuest = 34703,	-- The Axe of Kor'gall
@@ -1476,6 +1963,14 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 46.1, 55.0, GORGROND },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/25 Goren Crystal
+							providers = {
+								{ "i", 112911 },	-- Goren Crystal
+								{ "o", 233339 },	-- Goren Crystals
+							},
+							coord = { 44.6, 53.8, GORGROND },
+							cr = 83489,	-- Longtooth Gorger
+						}),
 						i(112864),	-- Laughing Skull Trophy Necklace
 						i(119085),	-- Xuk's Bad Xuk Charm
 						i(119076),	-- Xuk's Fingerbone Pouch
@@ -1492,9 +1987,19 @@ maproot(DRAENOR, GORGROND, {
 					qg = 82610,	-- Rangari Erdanii
 					coord = { 46.1, 55.0, GORGROND },
 					races = ALLIANCE_ONLY,
+					qi = 112958,	-- Goren Disguise (PQI!)
 					groups = {
-						i(112958),	-- Goren Disguise (QI!)
-						i(114963),	-- Grom'kar Dispatch (QI!)
+						objective(2, {	-- 0/1 Consume the Rylak
+							provider = { "n", 86022 },	-- Bluff Rylak
+							coord = { 45.8, 50.4, GORGROND },
+						}),
+						objective(5, {	-- 0/1 Grom'kar Dispatch
+							providers = {
+								{ "i", 114963 },	-- Grom'kar Dispatch
+								{ "o", 234065 },	-- Grom'kar Messenger Corpse
+							},
+							coord = { 43.2, 42.3, GORGROND },
+						}),
 					},
 				}),
 				q(35041, {	-- Xuk It!
@@ -1508,32 +2013,108 @@ maproot(DRAENOR, GORGROND, {
 					qg = 84743,	-- Bony Xuk
 					coord = { 46.1, 55.0, GORGROND },
 					races = HORDE_ONLY,
+					qi = 112958,	-- Goren Disguise (PQI!)
+					groups = {
+						objective(2, {	-- 0/1 Consume the Rylak
+							provider = { "n", 86022 },	-- Bluff Rylak
+							coord = { 45.8, 50.4, GORGROND },
+						}),
+						objective(5, {	-- 0/1 Grom'kar Dispatch
+							providers = {
+								{ "i", 114963 },	-- Grom'kar Dispatch
+								{ "o", 234065 },	-- Grom'kar Messenger Corpse
+							},
+							coord = { 43.2, 42.3, GORGROND },
+						}),
+					},
 				}),
 				q(35202, {	-- Xuk Me, Right?
 					sourceQuest = 35036,	-- Is This One of Yours?
 					qg = 84743,	-- Bony Xuk
 					coord = { 46.1, 55.0, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/9 Goren Shell
+							provider = { "i", 112786 },	-- Goren Shell
+							crs = {
+								81206,	-- Boneyard Gorger
+								81518,	-- Boneyard Tunneler
+							},
+						}),
+					},
 				}),
 				q(35247, {	-- Zero Xuks Given
 					sourceQuest = 35041,	-- Xuk It!
 					qg = 84748,	-- Bony Xuk
 					coord = { 43.8, 48.8, GORGROND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak to Bony Xuk
+							provider = { "n", 84748 },	-- Bony Xuk
+							coord = { 43.8, 48.8, GORGROND },
+						}),
+					},
 				}),
 				n(BONUS_OBJECTIVES, {
 					-- TODO: Check SQ (completed all at L60 in SL)
 					q(36504, {	-- Evermorn Springs
 						sourceQuest = 35151,	-- Your Base, Your Choice
 						coord = { 43.0, 79.9, GORGROND },
+						groups = {
+							objective(1, {	-- 0/10 Bloom Weaver slain
+								provider = { "n", 81575 },	-- Bloom Weaver
+								coord = { 43.6, 79.4, GORGROND },
+							}),
+							objective(2, {	-- 0/1 Infested Ogron slain
+								provider = { "n", 82062 },	-- Infested Ogron
+								coord = { 42.8, 80.6, GORGROND },
+							}),
+							objective(3, {	-- 0/3 Dew Master slain
+								provider = { "n", 81553 },	-- Dew Master
+								coord = { 39.8, 82.6, GORGROND },
+							}),
+						},
 					}),
 					q(36564, {	-- Tangleheart
 						sourceQuest = 35151,	-- Your Base, Your Choice
 						coord = { 60.2, 67.6, GORGROND },
+						groups = {
+							objective(1, {	-- 0/7 Tangleheart Cultivator slain
+								provider = { "n", 82322 },	-- Tangleheart Cultivator
+								coord = { 60.2, 70.0, GORGROND },
+							}),
+							objective(2, {	-- 0/10 Pollen Pod destroyed
+								provider = { "o", 235903 },	-- Pollen Pod
+								coord = { 60.2, 69.9, GORGROND },
+							}),
+							objective(3, {	-- 0/1 Ontogen the Harvester slain
+								provider = { "n", 82372 },	-- Ontogen the Harvester
+								coord = { 59.8, 71.0, GORGROND },
+							}),
+						},
 					}),
 					q(36500, {	-- The Razorbloom
 						sourceQuest = 35151,	-- Your Base, Your Choice
 						coord = { 47.8, 72.8, GORGROND },
+						groups = {
+							objective(1, {	-- 0/12 Infested slain
+								providers = {
+									{ "n", 81617 },	-- Infested Orc
+									{ "n", 82841 },	-- Infested Behemoth
+									{ "n", 86886 },	-- Infested Behemoth
+									{ "n", 81634 },	-- Voice of Iyu
+								},
+								coords = {
+									{ 48.4, 71.0, GORGROND },
+									{ 48.2, 73.8, GORGROND },
+									{ 47.4, 92.6, GORGROND },
+									{ 49.4, 71.6, GORGROND },
+								},
+							}),
+							objective(2, {	-- 0/25 Toxic Slimemold squished
+								provider = { "n", 85732 },	-- Toxic Slimemold
+							}),
+						},
 					}),
 				}),
 			}),
@@ -1543,21 +2124,21 @@ maproot(DRAENOR, GORGROND, {
 				races = ALLIANCE_ONLY,
 			},{
 				q(36092, {	-- Proof of Strength: Ancient Branch (A)
-					provider = { "i", 114029 },	-- Ancient Branch
+					qs = 114029,	-- Ancient Branch (QS!)
 					crs = {
 						81630,	-- Bloom Defender
 						81005,	-- Silent Watcher
 					},
 				}),
 				q(36103, {	-- Proof of Strength: Basilisk Scale (A)
-					provider = { "i", 114035 },	-- Basilisk Scale
+					qs = 114035,	-- Basilisk Scale (QS!)
 					crs = {
 						85694,	-- Mire Basilisk
 						74962,	-- Stoneshamble Basilisk
 					},
 				}),
 				q(36084, {	-- Proof of Strength: Botani Bloom (A)
-					provider = { "i", 114024 },	-- Botani Bloom
+					qs = 114024,	-- Botani Bloom (QS!)
 					crs = {
 						80696,	-- Botani Greensworn
 						81631,	-- Botani Grovetender
@@ -1568,7 +2149,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36105, {	-- Proof of Strength: Elemental Crystal (A)
-					provider = { "i", 114037 },	-- Elemental Crystal
+					qs = 114037,	-- Elemental Crystal (QS!)
 					crs = {
 						78257,	-- Abyssal Earthwarden
 						86439,	-- Earthen Fury
@@ -1578,7 +2159,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(35944, {	-- Proof of Strength: Goren Tooth (A)
-					provider = { "i", 113586 },	-- Acid-Stained Goren Tooth
+					qs = 113586,	-- Acid-Stained Goren Tooth (QS!)
 					crs = {
 						81729,	-- Enraged Gembiter
 						80690,	-- Goren Gouger
@@ -1586,7 +2167,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36081, {	-- Proof of Strength: Gronn Eye (A)
-					provider = { "i", 114022 },	-- Gronn Eye
+					qs = 114022,	-- Gronn Eye (QS!)
 					crs = {
 						81246,	-- Canyon Boulderbreaker
 						80689,	-- Gronn Rockthrower
@@ -1594,22 +2175,22 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36078, {	-- Proof of Strength: Gronnling Scale (A)
-					provider = { "i", 114020 },	-- Gronnling Scale
+					qs = 114020,	-- Gronnling Scale (QS!)
 					crs = {
 						81207,	-- Drywind Bonepicker
 						80685,	-- Gronnling Bonebreaker
 					},
 				}),
 				q(36075, {	-- Proof of Strength: Ogron Horn (A)
-					provider = { "i", 114018 },	-- Worn Ogron Horn
+					qs = 114018,	-- Worn Ogron Horn (QS!)
 					cr = 81240,	-- Ogron Spinecrusher
 				}),
 				q(36090, {	-- Proof of Strength: Orc Thorn (A)
-					provider = { "i", 114026 },	-- Orc Thorn
+					qs = 114026,	-- Orc Thorn (QS!)
 					cr = 81617,	-- Infested Orc
 				}),
 				q(36096, {	-- Proof of Strength: Ravager Claw (A)
-					provider = { "i", 114031 },	-- Ravager Claw
+					qs = 114031,	-- Ravager Claw (QS!)
 					crs = {
 						85516,	-- Cliffscar Ravager
 						83517,	-- Stoneshard Ravager
@@ -1619,7 +2200,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36098, {	-- Proof of Strength: Wasp Stinger (A)
-					provider = { "i", 114033 },	-- Wasp Stinger
+					qs = 114033,	-- Wasp Stinger (QS!)
 					crs = {
 						84852,	-- Heartsting Pollinator
 						85695,	-- Mistcreep Stinger
@@ -1633,21 +2214,21 @@ maproot(DRAENOR, GORGROND, {
 				races = HORDE_ONLY,
 			},{
 				q(36094, {	-- Proof of Strength: Ancient Branch (H)
-					provider = { "i", 114030 },	-- Ancient Branch
+					qs = 114030,	-- Ancient Branch (QS!)
 					crs = {
 						81630,	-- Bloom Defender
 						81005,	-- Silent Watcher
 					},
 				}),
 				q(36104, {	-- Proof of Strength: Basilisk Scale (H)
-					provider = { "i", 114036 },	-- Basilisk Scale
+					qs = 114036,	-- Basilisk Scale (QS!)
 					crs = {
 						85694,	-- Mire Basilisk
 						74962,	-- Stoneshamble Basilisk
 					},
 				}),
 				q(36086, {	-- Proof of Strength: Botani Bloom (H)
-					provider = { "i", 114025 },	-- Botani Bloom
+					qs = 114025,	-- Botani Bloom (QS!)
 					crs = {
 						80696,	-- Botani Greensworn
 						81631,	-- Botani Grovetender
@@ -1658,7 +2239,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36106, {	-- Proof of Strength: Elemental Crystal (H)
-					provider = { "i", 114038 },	-- Elemental Crystal
+					qs = 114038,	-- Elemental Crystal (QS!)
 					crs = {
 						78257,	-- Abyssal Earthwarden
 						86439,	-- Earthen Fury
@@ -1668,7 +2249,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(35948, {	-- Proof of Strength: Goren Tooth (H)
-					provider = { "i", 113590 },	-- Acid-Stained Goren Tooth
+					qs = 113590,	-- Acid-Stained Goren Tooth (QS!)
 					crs = {
 						81729,	-- Enraged Gembiter
 						80690,	-- Goren Gouger
@@ -1676,7 +2257,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36083, {	-- Proof of Strength: Gronn Eye (H)
-					provider = { "i", 114023 },	-- Gronn Eye
+					qs = 114023,	-- Gronn Eye (QS!)
 					crs = {
 						81246,	-- Canyon Boulderbreaker
 						80689,	-- Gronn Rockthrower
@@ -1684,22 +2265,22 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36080, {	-- Proof of Strength: Gronnling Scale (H)
-					provider = { "i", 114021 },	-- Gronnling Scale
+					qs = 114021,	-- Gronnling Scale (QS!)
 					crs = {
 						81207,	-- Drywind Bonepicker
 						80685,	-- Gronnling Bonebreaker
 					},
 				}),
 				q(36076, {	-- Proof of Strength: Ogron Horn (H)
-					provider = { "i", 114019 },	-- Worn Ogron Horn
+					qs = 114019,	-- Worn Ogron Horn (QS!)
 					cr = 81240,	-- Ogron Spinecrusher
 				}),
 				q(36091, {	-- Proof of Strength: Orc Thorn (H)
-					provider = { "i", 114027 },	-- Orc Thorn
+					qs = 114027,	-- Orc Thorn (QS!)
 					cr = 81617,	-- Infested Orc
 				}),
 				q(36097, {	-- Proof of Strength: Ravager Claw (H)
-					provider = { "i", 114032 },	-- Ravager Claw
+					qs = 114032,	-- Ravager Claw (QS!)
 					crs = {
 						85516,	-- Cliffscar Ravager
 						83517,	-- Stoneshard Ravager
@@ -1709,7 +2290,7 @@ maproot(DRAENOR, GORGROND, {
 					},
 				}),
 				q(36101, {	-- Proof of Strength: Wasp Stinger (H)
-					provider = { "i", 114034 },	-- Wasp Stinger
+					qs = 114034,	-- Wasp Stinger (QS!)
 					crs = {
 						84852,	-- Heartsting Pollinator
 						85695,	-- Mistcreep Stinger
@@ -1732,6 +2313,13 @@ maproot(DRAENOR, GORGROND, {
 				qg = 74594,	-- Durotan
 				coord = { 41.4, 74.0, GORGROND },
 				races = HORDE_ONLY,
+				qi = 115534,	-- Penny's Flare Gun (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Fire Penny's Flare Gun
+						provider = { "n", 85147 },	-- Penny Clobberbottom
+						coord = { 45.6, 70.6, GORGROND },
+					}),
+				},
 			}),
 			q(35647, {	-- A Grim Harvest (A)
 				sourceQuests = {
@@ -1741,7 +2329,13 @@ maproot(DRAENOR, GORGROND, {
 				qg = 82476,	-- Khaano
 				coord = { 58.2, 59.9, GORGROND },
 				races = ALLIANCE_ONLY,
-				groups = { i(112394) },	-- Enlarged Stomper Spore Pod (QI!)
+				groups = {
+					objective(1, {	-- 0/3 Enlarged Stomper Spore Pod
+						provider = { "i", 112394 },	-- Enlarged Stomper Spore Pod
+						coord = { 58.6, 62.2, GORGROND },
+						cr = 80739,	-- Fungal Stomper
+					}),
+				},
 			}),
 			q(35030, {	-- A Grim Harvest (H)
 				sourceQuests = {
@@ -1751,12 +2345,25 @@ maproot(DRAENOR, GORGROND, {
 				qg = 80757,	-- Grulkor
 				coord = { 57.2, 61.9, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Enlarged Stomper Spore Pod
+						provider = { "i", 112394 },	-- Enlarged Stomper Spore Pod
+						coord = { 58.6, 62.2, GORGROND },
+						cr = 80739,	-- Fungal Stomper
+					}),
+				},
 			}),
 			q(35065, {	-- A Harvester Has Come
 				sourceQuest = 35033,	-- Welcome to Gorgrond
 				qg = 80921,	-- Rangari D'kaan
 				coord = { 64.2, 51.9, GORGROND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Harvester Ommru slain
+						provider = { "n", 84373 },	-- Harvester Ommru
+						coord = { 63.2, 46.8, GORGROND },
+					}),
+				},
 			}),
 			q(35656, {	-- A Heartfelt Search (A)
 				sourceQuests = {
@@ -1766,6 +2373,12 @@ maproot(DRAENOR, GORGROND, {
 				qg = 82476,	-- Khaano
 				coord = { 58.2, 59.9, GORGROND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Strange Fungus Site inspected
+						provider = { "o", 233046 },	-- Drained Fungal Heart
+						coord = { 58.9, 62.4, GORGROND },
+					}),
+				},
 			}),
 			q(35031, {	-- A Heartfelt Search (H)
 				sourceQuests = {
@@ -1775,6 +2388,12 @@ maproot(DRAENOR, GORGROND, {
 				qg = 80757,	-- Grulkor
 				coord = { 57.2, 61.9, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Strange Fungus Site inspected
+						provider = { "o", 231229 },	-- Drained Fungal Heart
+						coord = { 58.9, 62.4, GORGROND },
+					}),
+				},
 			}),
 			q(36437, {	-- Ambassador to the Ancient (A)
 				sourceQuest = 35063,	-- We Need an Outpost
@@ -1784,18 +2403,37 @@ maproot(DRAENOR, GORGROND, {
 				},
 				coord = { 49.3, 49.6, GORGROND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Talked to Birchus
+						provider = { "n", 81723 },	-- Birchus
+						coord = { 50.2, 47.6, GORGROND },
+					}),
+				},
 			}),
 			q(33685, {	-- Ambassador to the Ancient (H)
 				sourceQuest = 33694,	-- Reagents from Rakthoth
 				qg = 81731,	-- Rakthoth
 				coord = { 49.3, 49.7, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Talked to Birchus
+						provider = { "n", 81723 },	-- Birchus
+						coord = { 50.2, 47.6, GORGROND },
+					}),
+				},
 			}),
 			q(35016, {	-- Basic Skulltaking
 				sourceQuest = 35667,	-- Skulltakers in Crimson Fen
 				qg = 81218,	-- Grulkor
 				coord = { 54.4, 66.6, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Skulltaker Skull
+						provider = { "i", 112640 },	-- Skulltaker Skull
+						coord = { 54.6, 65.6, GORGROND },
+						cr = 80807,	-- Dead Skulltaker
+					}),
+				},
 			}),
 			q(35027, {	-- Clearing the Way
 				sourceQuests = {
@@ -1807,6 +2445,10 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 57.1, 61.9, GORGROND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/6 Fungus Covered Shambler slain
+						provider = { "n", 80721 },	-- Fungus Covered Shambler
+						coord = { 58.0, 59.6, GORGROND },
+					}),
 					i(112596),	-- Foundry-Fired Plate Gauntlets
 					i(112595),	-- Overgrowth Cutter Gloves
 					i(112597),	-- Steamburst Gloves
@@ -1819,6 +2461,11 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 40.4, 71.9, GORGROND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Skothwa's Eye
+						provider = { "i", 114229 },	-- Skothwa's Eye
+						coord = { 41.4, 72.6, GORGROND },
+						cr = 79500,	-- Skothwa <The Skull Eater>
+					}),
 					i(118031),	-- Foundry-Fired Plate Handguards
 					i(118030),	-- Overgrowth Cutter Gauntlets
 					i(118032),	-- Steamburst Handwraps
@@ -1830,6 +2477,12 @@ maproot(DRAENOR, GORGROND, {
 				qg = 84176,	-- Ripfist
 				coord = { 38.7, 73.6, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Acidtooth Devourer slain
+						provider = { "n", 79416 },	-- Acidtooth Devourer
+						coord = { 40.2, 72.4, GORGROND },
+					}),
+				},
 			}),
 			q(36595, {	-- He Drew Aggro...culture
 				sourceQuest = 35828,	-- I Drew Aggro...culture
@@ -1847,6 +2500,10 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 58.9, 62.5, GORGROND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Stop Khaano
+						provider = { "n", 86282 },	-- Khaano <Rangari Scout Master>
+						coord = { 61.0, 61.8, GORGROND },
+					}),
 					i(112603),	-- Foundry-Fired Plate Legguards
 					i(112606),	-- Overgrowth Cutter Breeches
 					i(112604),	-- Steamburst Leggings
@@ -1862,6 +2519,10 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 57.2, 61.9, GORGROND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Stop Grulkor
+						provider = { "n", 86157 },	-- Grulkor <Laughing Skull Headtaker>
+						coord = { 61.0, 61.8, GORGROND },
+					}),
 					i(112603),	-- Foundry-Fired Plate Legguards
 					i(112606),	-- Overgrowth Cutter Breeches
 					i(112604),	-- Steamburst Leggings
@@ -1890,6 +2551,12 @@ maproot(DRAENOR, GORGROND, {
 				qg = 85147,	-- Penny Clobberbottom
 				coord = { 45.6, 70.5, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use Penny's Plunger
+						provider = { "o", 234558 },	-- Penny's Plunger
+						coord = { 45.7, 70.6, GORGROND },
+					}),
+				},
 			}),
 			q(36443, {	-- Laying Dionor to Rest (A)
 				sourceQuest = 36442,	-- Taking the Death Bloom
@@ -1938,6 +2605,10 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 58.2, 59.9, GORGROND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/6 Fungus Covered Shambler slain
+						provider = { "n", 80721 },	-- Fungus Covered Shambler
+						coord = { 58.0, 59.6, GORGROND },
+					}),
 					i(112596),	-- Foundry-Fired Plate Gauntlets
 					i(112595),	-- Overgrowth Cutter Gloves
 					i(112597),	-- Steamburst Gloves
@@ -1947,14 +2618,14 @@ maproot(DRAENOR, GORGROND, {
 			q(35642, {	-- Mysterious Pod (A)
 				description = "Must have accepted or completed |cFF4A54E8Scout Forensics|r in order to obtain the item that starts the Quest.",
 				sourceQuest = 35633,	-- Scout Forensics
-				provider = { "i", 113260 },	-- Glowing Red Pod (QS!)
+				qs = 113260,	-- Glowing Red Pod (QS!)
 				races = ALLIANCE_ONLY,
 				cr = 80714,	-- Fungal Lurcher
 			}),
 			q(35021, {	-- Mysterious Pod (H)
 				description = "Must have accepted or completed |cFFE50D12Basic Skulltaking|r in order to obtain the item that starts the Quest.",
 				sourceQuest = 35016,	-- Basic Skulltaking
-				provider = { "i", 112378 },	-- Glowing Red Pod (QS!)
+				qs = 112378,	-- Glowing Red Pod (QS!)
 				races = HORDE_ONLY,
 				cr = 80714,	-- Fungal Lurcher
 			}),
@@ -1962,6 +2633,7 @@ maproot(DRAENOR, GORGROND, {
 				icon = 133352,
 				provider = { "o", 229330 },	-- Mysterious Ring
 				coord = { 39.6, 39.9, GORGROND },
+				qi = 110459,	-- Mysterious Ring (PQI!)
 			}),
 			q(36495, {	-- News from Talador (A)
 				qg = 75127,	-- Vindicator Maraad
@@ -1995,6 +2667,16 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 49.3, 49.6, GORGROND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/12 Dionor defenders slain
+						providers = {
+							{ "n", 81721 },	-- Dionor Seedpriest
+							{ "n", 81769 },	-- Primal Growth
+						},
+						coords = {
+							{ 49.8, 47.6, GORGROND },
+							{ 49.4, 46.8, GORGROND },
+						},
+					}),
 					i(118034),	-- Foundry-Fired Plate Waistguard
 					i(118037),	-- Overgrowth Cutter Girdle
 					i(118035),	-- Steamburst Waistwrap
@@ -2008,6 +2690,16 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 49.3, 49.7, GORGROND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/12 Dionor defenders slain
+						providers = {
+							{ "n", 81721 },	-- Dionor Seedpriest
+							{ "n", 81769 },	-- Primal Growth
+						},
+						coords = {
+							{ 49.8, 47.6, GORGROND },
+							{ 49.4, 46.8, GORGROND },
+						},
+					}),
 					i(118034),	-- Foundry-Fired Plate Waistguard
 					i(118037),	-- Overgrowth Cutter Girdle
 					i(118035),	-- Steamburst Waistwrap
@@ -2035,7 +2727,11 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 51.0, 51.6, GORGROND },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(232311, {	-- Saberon Stash
+					objective(1, {	-- 0/8 Saberon Herb Bundle
+						providers = {
+							{ "i", 115442 },	-- Saberon Herb Bundle
+							{ "o", 232311 },	-- Saberon Stash
+						},
 						coords = {
 							{ 50.8, 53.9, GORGROND },
 							{ 51.1, 51.1, GORGROND },
@@ -2051,7 +2747,6 @@ maproot(DRAENOR, GORGROND, {
 							{ 53.5, 51.8, GORGROND },
 							{ 53.7, 51.2, GORGROND },
 						},
-						groups = { i(115442) },	-- Saberon Herb Bundle (QI!)
 					}),
 				},
 			}),
@@ -2064,6 +2759,18 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 63.2, 52.2, GORGROND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Find Rangari Kolaan
+						provider = { "n", 81018 },	-- Rangari Kolaan
+						coord = { 59.4, 53.0, GORGROND },
+					}),
+					objective(2, {	-- 0/1 Find Rangari Rajess
+						provider = { "n", 81013 },	-- Rangari Rajess
+						coord = { 57.6, 54.2, GORGROND },
+					}),
+					objective(3, {	-- 0/1 Find Rangari Jonaa
+						provider = { "n", 81020 },	-- Rangari Jonaa
+						coord = { 55.0, 58.4, GORGROND },
+					}),
 					i(118031),	-- Foundry-Fired Plate Handguards
 					i(118030),	-- Overgrowth Cutter Gauntlets
 					i(118032),	-- Steamburst Handwraps
@@ -2074,7 +2781,11 @@ maproot(DRAENOR, GORGROND, {
 				qg = 75593,	-- Rooter
 				coord = { 42.6, 37.8, GORGROND },
 				groups = {
-					o(225596, {	-- Prickly Nopal
+					objective(1, {	-- 0/5 Prickly Nopal
+						providers = {
+							{ "i", 107609 },	-- Prickly Nopal
+							{ "o", 225596 },	-- Prickly Nopal
+						},
 						coords = {
 							{ 39.9, 41.3, GORGROND },
 							{ 40.2, 40.3, GORGROND },
@@ -2085,7 +2796,6 @@ maproot(DRAENOR, GORGROND, {
 							{ 41.9, 39.9, GORGROND },
 							{ 42.5, 39.7, GORGROND },
 						},
-						groups = { i(107609) },	-- Prickly Nopal (QI!)
 					}),
 				},
 			}),
@@ -2098,6 +2808,16 @@ maproot(DRAENOR, GORGROND, {
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Steamscar saberon slain
+						providers = {
+							{ "n", 81738 },	-- Steamscar Warrior
+							{ "n", 81747 },	-- Steamscar Primalist
+						},
+						coords = {
+							{ 52.2, 50.2, GORGROND },
+							{ 52.4, 50.0, GORGROND },
+						},
+					}),
 					i(118014),	-- Steamscar Cudgel
 					i(118013),	-- Steamscar Sabre
 					i(112875),	-- Steamscar Shaman's Barrier
@@ -2113,7 +2833,11 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 51.0, 51.6, GORGROND },
 				races = HORDE_ONLY,
 				groups = {
-					o(232311, {	-- Saberon Stash
+					objective(1, {	-- 0/8 Saberon Herb Bundle
+						providers = {
+							{ "i", 115442 },	-- Saberon Herb Bundle
+							{ "o", 232311 },	-- Saberon Stash
+						},
 						coords = {
 							{ 50.8, 53.9, GORGROND },
 							{ 51.1, 51.1, GORGROND },
@@ -2129,7 +2853,6 @@ maproot(DRAENOR, GORGROND, {
 							{ 53.5, 51.8, GORGROND },
 							{ 53.7, 51.2, GORGROND },
 						},
-						groups = { i(115442) },	-- Saberon Herb Bundle (QI!)
 					}),
 				},
 			}),
@@ -2142,7 +2865,13 @@ maproot(DRAENOR, GORGROND, {
 				qg = 80762,	-- Khaano
 				coord = { 59.3, 56.3, GORGROND },
 				races = ALLIANCE_ONLY,
-				groups = { i(113243) },	-- Rangari Pouch (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Rangari Pouch
+						provider = { "i", 113243 },	-- Rangari Pouch
+						coord = { 59.6, 57.4, GORGROND },
+						cr = 80809,	-- Dead Rangari
+					}),
+				},
 			}),
 			q(36432, {	-- Seeking the Scout
 				sourceQuest = 35063,	-- We Need an Outpost
@@ -2155,6 +2884,12 @@ maproot(DRAENOR, GORGROND, {
 				qg = 81185,	-- Dying Skulltaker
 				coord = { 54.8, 65.2, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/7 Fungal Lurcher slain
+						provider = { "n", 80714 },	-- Fungal Lurcher
+						coord = { 59.4, 57.8, GORGROND },
+					}),
+				},
 			}),
 			q(35667, {	-- Skulltakers in Crimson Fen
 				sourceQuest = 35151,	-- Your Base, Your Choice
@@ -2169,6 +2904,13 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 50.9, 51.4, GORGROND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Saberon Heart
+						provider = { "i", 115443 },	-- Saberon Heart
+						crs = {
+							81738,	-- Steamscar Warrior
+							81747,	-- Steamscar Primalist
+						},
+					}),
 					i(118014),	-- Steamscar Cudgel
 					i(118013),	-- Steamscar Sabre
 					i(112875),	-- Steamscar Shaman's Barrier
@@ -2182,6 +2924,13 @@ maproot(DRAENOR, GORGROND, {
 				qg = 85436,	-- Altauur
 				coord = { 52.8, 51.7, GORGROND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dionor's Death Bloom
+						provider = { "i", 113187 },	-- Dionor's Death Bloom
+						coord = { 54.2, 52.4, GORGROND },
+						cr = 81749,	-- Smokemaster Snarl
+					}),
+				},
 			}),
 			q(33695, {	-- Taking the Death Bloom (H)
 				sourceQuests = {
@@ -2191,6 +2940,13 @@ maproot(DRAENOR, GORGROND, {
 				qg = 82225,	-- Rakthoth
 				coord = { 52.8, 51.7, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dionor's Death Bloom
+						provider = { "i", 113187 },	-- Dionor's Death Bloom
+						coord = { 54.2, 52.4, GORGROND },
+						cr = 81749,	-- Smokemaster Snarl
+					}),
+				},
 			}),
 			q(33543, {	-- The Laughing Skull
 				sourceQuests = {
@@ -2214,8 +2970,11 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 58.2, 59.9, GORGROND },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(231769, {	-- Glowing Mushroom
-						i(112672),	-- Glowing Mushroom (QI!)
+					objective(1, {	-- 0/5 Glowing Mushroom
+						providers = {
+							{ "i", 112672 },	-- Glowing Mushroom
+							{ "o", 231769 },	-- Glowing Mushroom
+						},
 					}),
 				},
 			}),
@@ -2228,16 +2987,36 @@ maproot(DRAENOR, GORGROND, {
 				qg = 80757,	-- Grulkor
 				coord = { 57.1, 61.9, GORGROND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Glowing Mushroom
+						providers = {
+							{ "i", 112672 },	-- Glowing Mushroom
+							{ "o", 231769 },	-- Glowing Mushroom
+						},
+						coords = {
+							{ 56.2, 59.9, GORGROND },
+							{ 57.1, 58.9, GORGROND },
+							{ 57.2, 60.1, GORGROND },
+							{ 57.3, 61.7, GORGROND },
+						},
+					}),
+				},
 			}),
 			q(36632, {	-- The Secrets of Gorgrond
 				qg = 86088,	-- Rangari Kolaan
 				coord = { 42.0, 94.0, GORGROND },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Rangari Yaval to fly to Gorgrond
+						provider = { "n", 84507 },	-- Rangari Yaval <Flight Master>
+						coord = { 46.4, 92.4, GORGROND },
+					}),
+				},
 			}),
 			q(36502, {	-- Trophy of Glory: Biolante (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 116159 },	-- Writhing Green Tendril (QS!)
+				qs = 116159,	-- Writhing Green Tendril (QS!)
 				coords = {
 					{ 60.5, 54.4, GORGROND },
 					{ 61.4, 53.0, GORGROND },
@@ -2249,7 +3028,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(36503, {	-- Trophy of Glory: Biolante (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 116160 },	-- Writhing Green Tendril (QS!)
+				qs = 116160,	-- Writhing Green Tendril (QS!)
 				coords = {
 					{ 60.5, 54.4, GORGROND },
 					{ 61.4, 53.0, GORGROND },
@@ -2261,7 +3040,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35816, {	-- Trophy of Glory: Charl Doomwing (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113457 },	-- Fang of the Doomwing
+				qs = 113457,	-- Fang of the Doomwing (QS!)
 				coords = {
 					{ 47.9, 46.3, GORGROND },
 					{ 46.1, 46.8, GORGROND },
@@ -2272,7 +3051,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35815, {	-- Trophy of Glory: Charl Doomwing (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113456 },	-- Fang of the Doomwing
+				qs = 113456,	-- Fang of the Doomwing (QS!)
 				coords = {
 					{ 47.9, 46.3, GORGROND },
 					{ 46.1, 46.8, GORGROND },
@@ -2283,7 +3062,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35812, {	-- Trophy of Glory: Crater Lord Igneous (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113449 },	-- Chunk of Crater Lord
+				qs = 113449,	-- Chunk of Crater Lord (QS!)
 				coords = {
 					{ 42.9, 59.3, GORGROND },
 					{ 43.9, 59.8, GORGROND },
@@ -2293,7 +3072,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35811, {	-- Trophy of Glory: Crater Lord Igneous (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113448 },	-- Chunk of Crater Lord
+				qs = 113448,	-- Chunk of Crater Lord (QS!)
 				coords = {
 					{ 42.9, 59.3, GORGROND },
 					{ 43.9, 59.8, GORGROND },
@@ -2303,49 +3082,49 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35809, {	-- Trophy of Glory: Dessicus (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113446 },	-- Globe of Dead Water
+				qs = 113446,	-- Globe of Dead Water (QS!)
 				coord = { 38.8, 51.1, GORGROND },
 				races = ALLIANCE_ONLY,
 				cr = 81529,	-- Dessicus
 			}),
 			q(35810, {	-- Trophy of Glory: Dessicus (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113447 },	-- Globe of Dead Water
+				qs = 113447,	-- Globe of Dead Water (QS!)
 				coord = { 38.8, 51.1, GORGROND },
 				races = HORDE_ONLY,
 				cr = 81529,	-- Dessicus
 			}),
 			q(35808, {	-- Trophy of Glory: Erosian (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113445 },	-- Crystallized Steam
+				qs = 113445,	-- Crystallized Steam (QS!)
 				coord = { 51.8, 41.6, GORGROND },
 				races = ALLIANCE_ONLY,
 				cr = 81540,	-- Erosian the Violent
 			}),
 			q(35807, {	-- Trophy of Glory: Erosian (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113444 },	-- Crystallized Steam
+				qs = 113444,	-- Crystallized Steam (QS!)
 				coord = { 51.8, 41.6, GORGROND },
 				races = HORDE_ONLY,
 				cr = 81540,	-- Erosian the Violent
 			}),
 			q(35813, {	-- Trophy of Glory: Fungal Praetorian (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113453 },	-- Precious Mushroom
+				qs = 113453,	-- Precious Mushroom (QS!)
 				coord = { 58.0, 63.7, GORGROND },
 				races = ALLIANCE_ONLY,
 				cr = 80785,	-- Fungal Praetorian
 			}),
 			q(35814, {	-- Trophy of Glory: Fungal Praetorian (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113454 },	-- Precious Mushroom
+				qs = 113454,	-- Precious Mushroom (QS!)
 				coord = { 58.0, 63.7, GORGROND },
 				races = HORDE_ONLY,
 				cr = 80785,	-- Fungal Praetorian
 			}),
 			q(35820, {	-- Trophy of Glory: Khargax the Devourer (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113461 },	-- Shimmering Scale
+				qs = 113461,	-- Shimmering Scale (QS!)
 				coords = {
 					{ 52.3, 67.9, GORGROND },
 					{ 51.5, 67.1, GORGROND },
@@ -2360,7 +3139,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35819, {	-- Trophy of Glory: Khargax the Devourer (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113460 },	-- Shimmering Scale
+				qs = 113460,	-- Shimmering Scale (QS!)
 				coords = {
 					{ 52.3, 67.9, GORGROND },
 					{ 51.5, 67.1, GORGROND },
@@ -2375,7 +3154,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35817, {	-- Trophy of Glory: Roardan the Sky Terror (A)
 				sourceQuest = 35063,	-- We Need an Outpost
-				provider = { "i", 113458 },	-- Ebony Feather
+				qs = 113458,	-- Ebony Feather (QS!)
 				coords = {
 					{ 61.7, 61.7, GORGROND },
 					{ 53.0, 63.1, GORGROND },
@@ -2386,7 +3165,7 @@ maproot(DRAENOR, GORGROND, {
 			}),
 			q(35818, {	-- Trophy of Glory: Roardan the Sky Terror (H)
 				sourceQuest = 35151,	-- Your Base, Your Choice
-				provider = { "i", 113459 },	-- Ebony Feather
+				qs = 113459,	-- Ebony Feather (QS!)
 				coords = {
 					{ 61.7, 61.7, GORGROND },
 					{ 53.0, 63.1, GORGROND },
@@ -2400,6 +3179,12 @@ maproot(DRAENOR, GORGROND, {
 				qg = 82499,	-- Dying Rangari
 				coord = { 59.5, 57.9, GORGROND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/7 Fungal Lurcher slain
+						provider = { "n", 80714 },	-- Fungal Lurcher
+						coord = { 59.4, 57.8, GORGROND },
+					}),
+				},
 			}),
 			q(35834, {	-- Wake of the Genesaur
 				sourceQuest = 35033,	-- Welcome to Gorgrond
@@ -2407,6 +3192,17 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 64.1, 51.7, GORGROND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/9 Wild Overgrowth
+						providers = {
+							{ "n", 84391 },	-- Crimson Mandragora
+							{ "n", 84402 },	-- Podling Scavenger
+							{ "n", 84862 },	-- Podling Trapper
+						},
+						coords = {
+							{ 64.8, 48.6, GORGROND },
+							{ 64.4, 50.6, GORGROND },
+						},
+					}),
 					i(112609),	-- Foundry-Fired Plate Shoulders
 					i(112608),	-- Overgrowth Cutter Spaulders
 					i(112610),	-- Steamburst Mantle
@@ -2424,6 +3220,10 @@ maproot(DRAENOR, GORGROND, {
 				coord = { 39.3, 71.9, GORGROND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Laughing Skull Mask
+						provider = { "i", 107338 },	-- Laughing Skull Mask
+						cr = 75164,	-- Dead Laughing Skull
+					}),
 					i(112609),	-- Foundry-Fired Plate Shoulders
 					i(112608),	-- Overgrowth Cutter Spaulders
 					i(112610),	-- Steamburst Mantle
@@ -2464,50 +3264,252 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 64.0, 40.0, GORGROND },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Everbloom Wilds Assaulted
+							providers = {
+								{ "n", 88729 },	-- Noxious Sproutling
+								{ "n", 89049 },	-- Swarming Lasher
+								{ "n", 86261 },	-- Botani Vine-Weaver
+								{ "n", 86267 },	-- Brine Lasher
+								{ "n", 88279 },	-- Twisted Guardian
+								{ "n", 89019 },	-- Everbloom Shaper
+								{ "n", 86263 },	-- Venomous Ravager
+								{ "n", 88394 },	-- Enthralled Mutant
+								{ "n", 86264 },	-- Everbloom Wasp
+								{ "n", 88261 },	-- Everbloom Waterspeaker
+								{ "n", 88828 },	-- Iron Pyrotech
+								{ "n", 86258 },	-- Nultra
+							},
+						}),
+					},
 				}),
 				q(36814, {	-- Assault on the Everbloom Wilds (H)
 					coord = { 64.0, 40.0, GORGROND },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Everbloom Wilds Assaulted
+							providers = {
+								{ "n", 88729 },	-- Noxious Sproutling
+								{ "n", 89049 },	-- Swarming Lasher
+								{ "n", 86261 },	-- Botani Vine-Weaver
+								{ "n", 86267 },	-- Brine Lasher
+								{ "n", 88279 },	-- Twisted Guardian
+								{ "n", 89019 },	-- Everbloom Shaper
+								{ "n", 86263 },	-- Venomous Ravager
+								{ "n", 88394 },	-- Enthralled Mutant
+								{ "n", 86264 },	-- Everbloom Wasp
+								{ "n", 88261 },	-- Everbloom Waterspeaker
+								{ "n", 88828 },	-- Iron Pyrotech
+								{ "n", 86258 },	-- Nultra
+							},
+						}),
+					},
 				}),
 				q(36383, {	-- Assault on the Pit (A)
 					coord = { 48.4, 25.8, GORGROND },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Blackrock Foundry Assaulted
+							providers = {
+								{ "n", 85124 },	-- Iron Enforcer
+								{ "n", 85128 },	-- Iron Bloodburner
+								{ "n", 85184 },	-- Iron Banshee
+								{ "n", 86500 },	-- Iron Wolf
+								{ "n", 85126 },	-- Iron Warden
+								{ "n", 85177 },	-- Iron Wolf
+								{ "n", 86528 },	-- Iron Deadshot
+								{ "n", 85127 },	-- Iron Cauterizer
+								{ "n", 85180 },	-- Irontusk Trampler
+								{ "n", 86405 },	-- Gruesome Torturer
+								{ "n", 86536 },	-- Iron Bulwark
+								{ "n", 85123 },	-- Drudge Gronn
+							},
+						}),
+					},
 				}),
 				q(36489, {	-- Assault on the Pit (H)
 					coord = { 48.4, 25.8, GORGROND },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Blackrock Foundry Assaulted
+							providers = {
+								{ "n", 85124 },	-- Iron Enforcer
+								{ "n", 85128 },	-- Iron Bloodburner
+								{ "n", 85184 },	-- Iron Banshee
+								{ "n", 86500 },	-- Iron Wolf
+								{ "n", 85126 },	-- Iron Warden
+								{ "n", 85177 },	-- Iron Wolf
+								{ "n", 86528 },	-- Iron Deadshot
+								{ "n", 85127 },	-- Iron Cauterizer
+								{ "n", 85180 },	-- Irontusk Trampler
+								{ "n", 86405 },	-- Gruesome Torturer
+								{ "n", 86536 },	-- Iron Bulwark
+								{ "n", 85123 },	-- Drudge Gronn
+							},
+						}),
+					},
 				}),
 				q(36603, {	-- Brimstone Springs
 					coord = { 40.4, 54.6, GORGROND },
+					groups = {
+						objective(1, {	-- 0/8 Brimfury slain
+							providers = {
+								{ "n", 85742 },	-- Vicious Rockworm
+								{ "n", 85924 },	-- Lesser Brimfury
+							},
+							coord = { 42.4, 54.8, GORGROND },
+						}),
+						objective(2, {	-- 0/15 Sulfuric Ooze slain
+							provider = { "n", 85960 },	-- Sulfuric Ooze
+							coord = { 40.6, 58.8, GORGROND },
+						}),
+						objective(3, {	-- 0/3 Grievous Depthworm slain
+							provider = { "n", 85942 },	-- Grievous Depthworm
+							coord = { 39.8, 57.0, GORGROND },
+						}),
+					},
 				}),
 				q(37921, {	-- Clearing the Docks
 					sourceQuests = { 36615 },	-- My Very Own Castle (A)
 					lvl = 100,
+					groups = {
+						objective(1, {	-- 0/100% Disrupt the Iron Horde Evacuation
+							providers = {
+								{ "n", 89952 },	-- Iron Rearguard
+								{ "n", 90030 },	-- Captain Grathor
+								{ "n", 91595 },	-- Iron Reinforcement
+								{ "n", 91601 },	-- Felsworn Soulpriest <Shadow Council>
+								{ "n", 95618 },	-- Iron Air Reaver
+								{ "n", 89985 },	-- Iron Shieldborn
+								{ "n", 90189 },	-- Foreman Bruntza
+								{ "n", 91597 },	-- Iron Piker
+								{ "n", 92191 },	-- Admiral Knar
+								{ "n", 91593 },	-- Iron Dockhand
+								{ "n", 91599 },	-- Iron Grunt
+								{ "n", 95615 },	-- Iron War Rylak
+							},
+						}),
+					},
 				}),
 				q(38569, {	-- Clearing the Docks
 					sourceQuests = { 36614 },	-- My Very Own Fortress (H)
 					lvl = 100,
+					groups = {
+						objective(1, {	-- 0/100% Disrupt the Iron Horde Evacuation
+							providers = {
+								{ "n", 89952 },	-- Iron Rearguard
+								{ "n", 90030 },	-- Captain Grathor
+								{ "n", 91595 },	-- Iron Reinforcement
+								{ "n", 91601 },	-- Felsworn Soulpriest <Shadow Council>
+								{ "n", 95618 },	-- Iron Air Reaver
+								{ "n", 89985 },	-- Iron Shieldborn
+								{ "n", 90189 },	-- Foreman Bruntza
+								{ "n", 91597 },	-- Iron Piker
+								{ "n", 92191 },	-- Admiral Knar
+								{ "n", 91593 },	-- Iron Dockhand
+								{ "n", 91599 },	-- Iron Grunt
+								{ "n", 95615 },	-- Iron War Rylak
+							},
+						}),
+					},
 				}),
 				q(36571, {	-- Iyun Weald
 					coord = { 61.9, 54.4, GORGROND },
+					groups = {
+						objective(1, {	-- 0/12 Thorny Stabber slain
+							provider = { "n", 80744 },	-- Thorny Stabber
+							coord = { 61.4, 53.6, GORGROND },
+						}),
+						objective(3, {	-- 0/6 Weald Stinger slain
+							provider = { "n", 85807 },	-- Weald Stinger
+							coord = { 61.4, 53.6, GORGROND },
+						}),
+					},
 				}),
 				q(36563, {	-- Mistcreep Mire
 					coord = { 51.9, 66.6, GORGROND },
+					groups = {
+						objective(1, {	-- 0/5 Lernaea Vilescale slain
+							provider = { "n", 85693 },	-- Lernaea Vilescale
+							coord = { 52.4, 66.8, GORGROND },
+						}),
+						objective(2, {	-- 0/25 Hydra Egg broken
+							provider = { "n", 85786 },	-- Hydra Egg
+							coord = { 51.4, 66.0, GORGROND },
+						}),
+					},
 				}),
 				q(35881, {	-- Ruins of the First Bastion
 					coord = { 49.9, 79.5, GORGROND },
+					groups = {
+						objective(1, {	-- 0/20 Frenzied Podlings slain
+							providers = {
+								{ "n", 83449 },	-- Frenzied Forager
+								{ "n", 83450 },	-- Frenzied Spitter
+							},
+							coord = { 51.6, 80.8, GORGROND },
+						}),
+						objective(3, {	-- 0/1 Malkor slain
+							provider = { "n", 83452 },	-- Malkor <The Last Poolkeeper>
+							coord = { 52.0, 81.2, GORGROND },
+						}),
+					},
 				}),
 				q(36520, {	-- Tailthrasher Basin
 					coord = { 45.1, 91.2, GORGROND },
+					groups = {
+						objective(1, {	-- 0/12 Tailthrasher Saberon slain
+							providers = {
+								{ "n", 85703 },	-- Tailthrasher Ambusher
+								{ "n", 85724 },	-- Tailthrasher Brute
+								{ "n", 85733 },	-- Skull Thrash
+								{ "n", 85725 },	-- Tailthrasher Vinebender
+								{ "n", 85770 },	-- Tailthrasher Saberon
+							},
+						}),
+						objective(3, {	-- 0/1 Skull Thrash slain
+							provider = { "n", 85733 },	-- Skull Thrash
+							coord = { 44.4, 88.8, GORGROND },
+						}),
+					},
 				}),
 				q(34724, {	-- The Forgotten Caves
 					coord = { 51.4, 77.8, GORGROND },
+					groups = {
+						objective(1, {	-- 0/12 Pale slain
+							providers = {
+								{ "n", 76465 },	-- Pale Flinger
+								{ "n", 76534 },	-- Pale Spiderwalker
+							},
+							coords = {
+								{ 51.2, 78.6, GORGROND },
+								{ 51.2, 78.4, GORGROND },
+							},
+						}),
+						objective(3, {	-- 0/1 Gorg the Host slain
+							provider = { "n", 76496 },	-- Gorg the Host
+							coord = { 53.6, 79.4, GORGROND },
+						}),
+					},
 				}),
 				q(36480, {	-- Valley of Destruction
 					coord = { 46.4, 47.2, GORGROND },
+					groups = {
+						objective(1, {	-- 0/5 Canyon Boulderbreaker slain
+							provider = { "n", 81246 },	-- Canyon Boulderbreaker
+							coord = { 45.6, 47.4, GORGROND },
+						}),
+						objective(2, {	-- 0/20 Goren Nibbler slain
+							provider = { "n", 81775 },	-- Goren Nibbler
+							coord = { 47.0, 48.4, GORGROND },
+						}),
+						objective(3, {	-- 0/15 Goren Eggs broken
+							provider = { "n", 85567 },	-- Goren Egg
+						}),
+					},
 				}),
 			}),
 		}),

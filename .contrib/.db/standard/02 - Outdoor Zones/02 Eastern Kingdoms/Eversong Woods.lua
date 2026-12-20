@@ -1150,7 +1150,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(8891, {	-- Abandoned Investigations
 					provider = { "o", 181011 },	-- Magister Duskwither's Journal
-					qi = 21783,	-- Magister Duskwither's Journal
+					qi = 21783,	-- Magister Duskwither's Journal (PQI!)
 					coord = { 69.2, 52.1, EVERSONG_WOODS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(8, 8, 1),
@@ -1171,7 +1171,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9360, {	-- Amani Invasion
-					provider = { "i", 23249 },	-- Amani Invasion Plans
+					qs = 23249,	-- Amani Invasion Plans (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(8, 8, 1),
 				}),
@@ -1210,7 +1210,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(8887, {	-- Captain Kelisendra's Lost Rutters
-					provider = { "i", 21776 },	-- Captain Kelisendra's Lost Rutters
+					qs = 21776,	-- Captain Kelisendra's Lost Rutters (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
 				}),
@@ -1437,7 +1437,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(8482, {	-- Incriminating Documents
-					provider = { "i", 20765 },	-- Incriminating Documents
+					qs = 20765,	-- Incriminating Documents (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(4, 4, 1),
 				}),
@@ -1460,7 +1460,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(14081, {	-- Learn to Ride in the Eversong Woods
 					description = "The pamphlet that starts this quest is sent to Blood Elves in their Mailbox upon reaching the specified level.",
-					provider = { "i", 46882 },	-- Riding Training Pamphlet
+					qs = 46882,	-- Riding Training Pamphlet (QS!)
 					timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 					races = { BLOODELF },
 					lockCriteria = { 1,
@@ -1525,7 +1525,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(9, 9, 1),
 				}),
 				q(8474, {	-- Old Whitebark's Pendant
-					provider = { "i", 23228 },	-- Old Whitebark's Pendant
+					qs = 23228,	-- Old Whitebark's Pendant (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(7, 7, 1),
 				}),

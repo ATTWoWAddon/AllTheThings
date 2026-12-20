@@ -86,6 +86,9 @@ maproot(SHADOWLANDS, THE_MAW, {
 								64201,	-- Placing Signet Ring
 							},
 							groups = {
+								objective(1, {	-- 0/1 Containment Orb
+									provider = { "i", 184513 },	-- Containment Orb
+								}),
 								i(186713),	-- Hand of Nilganihmaht (MOUNT!)
 							},
 						}),

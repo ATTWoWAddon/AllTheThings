@@ -157,6 +157,12 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat David Kosse
+								provider = { "n", 66478 },	-- David Kosse <Master Pet Tamer>
+								coord = { 62.8, 54.6, THE_HINTERLANDS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -246,12 +252,22 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				coord = { 63.7, 59.9, THE_HINTERLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Skittering Spiderling
+						provider = { "i", 58120 },	-- Skittering Spiderling
+					}),
+				},
 			}),
 			q(26310, {	-- All That Skitters (H)
 				qg = 42622,	-- Eliza Darkgrin
 				coord = { 67.6, 66.6, THE_HINTERLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Skittering Spiderling
+						provider = { "i", 58120 },	-- Skittering Spiderling
+					}),
+				},
 			}),
 			q(7842, {	-- Another Message to the Wildhammer
 				sourceQuest = 7841,	-- Message to the Wildhammer
@@ -503,6 +519,9 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Tiki Masks Burned
+						provider = { "i", 58209 },	-- Tiki Torch
+					}),
 					i(59249),	-- Vile Branch
 					i(59250),	-- Necklace of Evil Faces
 					i(59251),	-- Jintha'Alor Bracers
@@ -514,6 +533,9 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Tiki Masks Burned
+						provider = { "i", 58209 },	-- Tiki Torch
+					}),
 					i(59288),	-- Vile Branch
 					i(59290),	-- Jintha'Alor Axe
 					i(59289),	-- Necklace of Evil Faces
@@ -528,7 +550,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(485, {	-- Find OOX-09/HL!
 				description = "The item that starts this quest has a chance to drop from any killed creature in The Hinterlands.",
-				provider = { "i", 8704 },	-- OOX-09/HL Distress Beacon
+				qs = 8704,	-- OOX-09/HL Distress Beacon (QS!)
 				lvl = lvlsquish(43, 43, 10),
 			}),
 			q(4297, {	-- Food for Baby
@@ -1012,10 +1034,8 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(9475, {	-- Reclaiming the Eggs
 				sourceQuest = 9476,	-- In Pursuit of Featherbeard
-				providers = {
-					{ "o", 181643 },	-- Featherbeard's Remains
-					{ "i",  23695 },	-- Featherbeard's Map
-				},
+				provider = { "o", 181643 },	-- Featherbeard's Remains
+				qi = 23695,	-- Featherbeard's Map (PQI!)
 				coord = { 37.1, 71.5, THE_HINTERLANDS },
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1134,10 +1154,8 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(2782, {	-- Rin'ji's Secret
 				sourceQuest = 2742,	-- Rin'ji is Trapped!
-				providers = {
-					{ "o", 142127 },	-- Rin'ji's Secret
-					{ "i", 8724 },	-- Rin'ji's Secret
-				},
+				provider = { "o", 142127 },	-- Rin'ji's Secret
+				qi = 8724,	-- Rin'ji's Secret (PQI!)
 				coord = { 86.3, 59.1, THE_HINTERLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1469,6 +1487,11 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				coord = { 63.7, 59.9, THE_HINTERLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Spider Idol
+						provider = { "i", 58228 },	-- Spider Idol
+					}),
+				},
 			}),
 			q(26363, {	-- Summit of Fate (H)
 				sourceQuests = {
@@ -1479,6 +1502,11 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				coord = { 67.8, 66.5, THE_HINTERLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Spider Idol
+						provider = { "i", 58228 },	-- Spider Idol
+					}),
+				},
 			}),
 			q(2937, {	-- Summoning Shadra
 				sourceQuest = 2936,	-- The Spider God
@@ -1624,6 +1652,29 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				coord = { 32.1, 42.5, THE_HINTERLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Highvale Report
+						providers = {
+							{ "i", 61972 },	-- Highvale Report
+							{ "o", 205890 },	-- Highvale Report
+						},
+						coord = { 28.4, 46.1, THE_HINTERLANDS },
+					}),
+					objective(2, {	-- 0/1 Highvale Records
+						providers = {
+							{ "i", 61973 },	-- Highvale Records
+							{ "o", 205891 },	-- Highvale Records
+						},
+						coord = { 31.9, 46.9, THE_HINTERLANDS },
+					}),
+					objective(3, {	-- 0/1 Highvale Notes
+						providers = {
+							{ "i", 61974 },	-- Highvale Notes
+							{ "o", 205892 },	-- Highvale Notes
+						},
+						coord = { 29.6, 48.4, THE_HINTERLANDS },
+					}),
+				},
 			}),
 			q(26238, {	-- The Savage Dwarves
 				sourceQuest = 28574,	-- Warchief's Command: The Hinterlands!
@@ -1773,7 +1824,6 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 					{ "o", 142712 },	-- Venom Bottle
 					{ "o", 142713 },	-- Venom Bottle
 					{ "o", 142714 },	-- Venom Bottle
-					{ "i",   9321 },	-- Venom Bottle
 				},
 				coords = {
 					{ 22.9, 57.8, THE_HINTERLANDS },
@@ -1784,6 +1834,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				maps = { HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				lvl = 40,
+				qi = 9321,	-- Venom Bottle (PQI!)
 			}),
 			q(2938, {	-- Venom to the Undercity
 				sourceQuest = 2937,	-- Summoning Shadra

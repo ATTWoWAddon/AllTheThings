@@ -157,6 +157,12 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Cassandra Kaboom
+								provider = { "n", 66422 },	-- Cassandra Kaboom <Master Pet Tamer>
+								coord = { 39.6, 79.2, SOUTHERN_BARRENS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -438,7 +444,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(24606, {	-- Blood of the Barrens
-				provider = { "i", 49932 },	-- Carved Boar Idol
+				qs = 49932,	-- Carved Boar Idol (QS!)
 				coord = { 42.2, 83.4, SOUTHERN_BARRENS },
 				crs = {
 					37560,	-- Razormane Pathfinder
@@ -561,6 +567,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 45.1, 85.4, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
+				qi = 50383,	-- Mahka's Gift (PQI!)
 			}),
 			q(913, {	-- Cry of the Thunderhawk
 				sourceQuest = 907,	-- Enraged Thunder Lizards
@@ -793,9 +800,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 37910,	-- Crawgol
 				coord = { 41.6, 69.4, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
-				groups = {
-					i(50162),	-- Crawgol's Silithid Field Guide (QI!)
-				},
+				qi = 50162,	-- Crawgol's Silithid Field Guide (PQI!)
 			}),
 			q(24631, {	-- Flightmare
 				qg = 37909,	-- Tomusa
@@ -1041,7 +1046,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(883, {	-- Lakota'mani
-				provider = { "i", 5099 },	-- Hoof of Lakota'mani
+				qs = 5099,	-- Hoof of Lakota'mani (QS!)
 				coord = { 47.6, 51.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1248,7 +1253,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 49.2, 82.1, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
 				lvl = 35,
-				groups = { i(52714) },	-- Dwarven Slug (QI!)
+				qi = 52714,	-- Dwarven Slug (PQI!)
 			}),
 			q(25102, {	-- No Bull
 				qg = 39154,	-- Hurlston Stonesthrow
@@ -1270,7 +1275,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(884, {	-- Owatanka
-				provider = { "i", 5102 },	-- Owatanka's Tailspike
+				qs = 5102,	-- Owatanka's Tailspike (QS!)
 				coord = { 49.6, 59.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1776,13 +1781,13 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(897, {	-- The Harvester
-				provider = { "i", 5138 },	-- Harvester's Head
+				qs = 5138,	-- Harvester's Head (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(24518, {	-- The Low Road
-				provider = { "i", 49776 },	-- Roadway Plans
+				qs = 49776,	-- Roadway Plans (QS!)
 				races = HORDE_ONLY,
 				crs = { 37216 },	-- Honor's Stand Officer
 			}),
@@ -1791,6 +1796,10 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 37570,	-- Naralex
 				coord = { 50.4, 40.7, SOUTHERN_BARRENS },
 				groups = {
+					objective(1, {	-- 0/1 Nightmare Scar Sealed
+						provider = { "n", 37753 },	-- Nightmare Mass
+						coord = { 48.2, 38.6, SOUTHERN_BARRENS },
+					}),
 					i(53161),	-- Wailing Ring
 					i(53160),	-- Vest of the Nightmare Rift
 					i(53159),	-- Naralex's Slippers
@@ -1806,7 +1815,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(3513, {	-- The Runed Scroll
-				provider = { "i", 10621 },	-- Runed Scroll
+				qs = 10621,	-- Runed Scroll (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 15,
@@ -1936,7 +1945,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(885, {	-- Washte Pawne
-				provider = { "i", 5103 },	-- Washte Pawne's Feather
+				qs = 5103,	-- Washte Pawne's Feather (QS!)
 				coord = { 44.8, 78.8, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1952,12 +1961,25 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				groups = {
 					objective(1, {	-- 0/1 Razormane Backstabber
 						provider = { "i", 5093 },	-- Razormane Backstabber
+						crs = {
+							3456,	-- Razormane Pathfinder
+							3457,	-- Razormane Stalker
+							37560,	-- Razormane Pathfinder
+						},
 					}),
 					objective(2, {	-- 0/1 Charred Razormane Wand
 						provider = { "i", 5092 },	-- Charred Razormane Wand
+						crs = {
+							3458,	-- Razormane Seer
+							37661,	-- Razormane Seer
+						},
 					}),
 					objective(3, {	-- 0/1 Razormane War Shield
 						provider = { "i", 5094 },	-- Razormane War Shield
+						crs = {
+							3459,	-- Razormane Warfrenzy
+							37660,	-- Razormane Warfrenzy
+						},
 					}),
 					i(5322),	-- Demolition Hammer
 					i(5323),	-- Everglow Lantern

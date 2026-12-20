@@ -97,18 +97,16 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			n(QUESTS, {
 				q(31055, {	-- Between a Saurok and a Hard Place
 					providers = {
-						{ "i", 83076 },	-- Between a Saurok and a Hard Place (A)
 						{ "i", 83769 },	-- Between a Saurok and a Hard Place (H)
 						{ "n", 61962 },	-- Lorewalker Cho
 					},
+					qs = 83076,	-- Between a Saurok and a Hard Place (A) (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
 				q(31094, {	-- Fish Tales
-					providers = {
-						{ "i", 83771 },	-- Fish Tales
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83771,	-- Fish Tales (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
@@ -122,18 +120,14 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					lvl = lvlsquish(90, 90, 30),
 				})),
 				q(31097, {	-- Heart of the Mantid Swarm
-					providers = {
-						{ "i", 83773 },	-- Heart of the Mantid Swarm
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83773,	-- Heart of the Mantid Swarm (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
 				q(31093, {	-- Hozen in the Mist
-					providers = {
-						{ "i", 83770 },	-- Hozen in the Mist
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83770,	-- Hozen in the Mist (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
@@ -164,18 +158,14 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					lvl = lvlsquish(90, 90, 30),
 				})),
 				q(31103, {	-- The Ballad of Liu Lang
-					providers = {
-						{ "i", 83780 },	-- The Ballad of Liu Lang
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83780,	-- The Ballad of Liu Lang (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
 				q(31095, {	-- The Dark Heart of the Mogu
-					providers = {
-						{ "i", 83772 },	-- The Dark Heart of the Mogu
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83772,	-- The Dark Heart of the Mogu (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
@@ -198,6 +188,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					timeline = { ADDED_5_0_4, REMOVED_5_1_0, ADDED_10_2_7 },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Mishi
+							provider = { "n", 65716 },	-- Mishi <Lorewalker Cho's Companion>
+							coord = { 84.8, 60.0, VALE_OF_ETERNAL_BLOSSOMS },
+						}),
+					},
 				}),
 				q(31368, {	-- The Lorewalkers [H]
 					qg = 64531,	-- Lena Stonebrush
@@ -205,6 +201,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					timeline = { ADDED_5_0_4, REMOVED_5_1_0, ADDED_10_2_7 },
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Mishi
+							provider = { "n", 65716 },	-- Mishi <Lorewalker Cho's Companion>
+							coord = { 84.8, 60.0, VALE_OF_ETERNAL_BLOSSOMS },
+						}),
+					},
 				}),
 				applyclassicphase(MOP_PHASE_ESCALATION, q(32815, {	-- The Old Seer
 					sourceQuests = { 32807 },	-- The Warchief and the Darkness
@@ -213,18 +215,14 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					timeline = { ADDED_5_3_0 },
 				})),
 				q(31102, {	-- The Seven Burdens of Shaohao
-					providers = {
-						{ "i", 83779 },	-- The Seven Burdens of Shaohao
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83779,	-- The Seven Burdens of Shaohao (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
 				q(31100, {	-- The Song of the Yaungol
-					providers = {
-						{ "i", 83777 },	-- The Song of the Yaungol
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83777,	-- The Song of the Yaungol (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),
@@ -251,12 +249,15 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					qg = 63983,	-- Ms. Thai
 					coord = { 83.6, 31.0, VALE_OF_ETERNAL_BLOSSOMS },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Artifact of Pandaria Solved
+							provider = { "n", 64198 },	-- Artifact of Pandaria
+						}),
+					},
 				}),
 				q(31096, {	-- What is Worth Fighting For
-					providers = {
-						{ "i", 83774 },	-- What Is Worth Fighting For
-						{ "n", 61962 },	-- Lorewalker Cho
-					},
+					provider = { "n", 61962 },	-- Lorewalker Cho
+					qs = 83774,	-- What Is Worth Fighting For (QS!)
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					lvl = lvlsquish(90, 90, 30),
 				}),

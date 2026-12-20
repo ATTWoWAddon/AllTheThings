@@ -288,6 +288,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "西爾海姆蛋",
 		},
 	},
+[432826] = {
+		readable = "Flare Box",
+		model = 200995,
+		text = {
+			en = "Flare Box",
+		},
+	},
 [432893] = {
 		readable = "Shipment Crate",
 		model = 5128195,
@@ -320,6 +327,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Груз ящиков",
 			cn = "货箱",
 			tw = "貨箱",
+		},
+	},
+[432955] = {
+		readable = "False-Bottomed Crate",
+		model = 5128195,
+		text = {
+			en = "False-Bottomed Crate",
+		},
+	},
+[432956] = {
+		readable = "False-Bottomed Crate",
+		model = 5128195,
+		text = {
+			en = "False-Bottomed Crate",
+		},
+	},
+[432957] = {
+		readable = "False-Bottomed Crate",
+		model = 5128195,
+		text = {
+			en = "False-Bottomed Crate",
+		},
+	},
+[433084] = {
+		readable = "Dead Earthen",
+		model = 5548261,
+		text = {
+			en = "Dead Earthen",
 		},
 	},
 [433090] = {
@@ -390,6 +425,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "奈幽絲索",
 		},
 	},
+[433308] = {
+		readable = "Arathi Rations",
+		model = 5372691,
+		text = {
+			en = "Arathi Rations",
+		},
+	},
 [433369] = {
 		readable = "War Supply Chest",
 		icon = 132485,
@@ -441,6 +483,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Коробка для сбора",
 			cn = "收割之箱",
 			tw = "採收盒",
+		},
+	},
+[433395] = {
+		readable = "Arathi Rations",
+		model = 5372691,
+		text = {
+			en = "Arathi Rations",
+		},
+	},
+[433396] = {
+		readable = "Arathi Rations",
+		model = 5372691,
+		text = {
+			en = "Arathi Rations",
+		},
+	},
+[433499] = {
+		readable = "Earthen Slate",
+		model = 2005332,
+		text = {
+			en = "Earthen Slate",
 		},
 	},
 [433563] = {
@@ -528,6 +591,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "地底藏寶",
 		},
 	},
+[433767] = {
+		readable = "Drink",
+		model = 5373467,
+		text = {
+			en = "Drink",
+		},
+	},
 [433773] = {
 		readable = "Buried Treasure",
 		model = 5128194,
@@ -596,6 +666,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "地底藏寶",
 		},
 	},
+[433866] = {
+		readable = "Full Mug",
+		model = 5203799,
+		text = {
+			en = "Full Mug",
+		},
+	},
+[433904] = {
+		readable = "Earthen Hammer",
+		model = 5280302,
+		text = {
+			en = "Earthen Hammer",
+		},
+	},
 [433907] = {
 		readable = "Order of Night Propaganda",
 		model = 3166135,
@@ -611,6 +695,41 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Пропаганда ордена Ночи",
 			cn = "玄夜会宣传海报",
 			tw = "黑夜教團宣傳單",
+		},
+	},
+[433984] = {
+		readable = "Kobold Cage",
+		model = 4627251,
+		text = {
+			en = "Kobold Cage",
+		},
+	},
+[433996] = {
+		readable = "Pilfered Supplies",
+		model = 1006564,
+		text = {
+			en = "Pilfered Supplies",
+		},
+	},
+[434001] = {
+		readable = "Pilfered Supplies",
+		model = 5386312,
+		text = {
+			en = "Pilfered Supplies",
+		},
+	},
+[434009] = {
+		readable = "Hitching Post",
+		model = 5169928,
+		text = {
+			en = "Hitching Post",
+		},
+	},
+[434033] = {
+		readable = "Purloined Goods",
+		model = 5351028,
+		text = {
+			en = "Purloined Goods",
 		},
 	},
 [434281] = {
@@ -732,6 +851,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "輻光殘骸",
 		},
 	},
+[434403] = {
+		readable = "Funerary Platform",
+		model = 5488903,
+		text = {
+			en = "Funerary Platform",
+		},
+	},
 [434502] = {
 		readable = "Anglers Supply Box",
 		model = 953811,
@@ -764,6 +890,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Тайник Наперстика",
 			cn = "顶针的箱子",
 			tw = "辛布爾的箱子",
+		},
+	},
+[434528] = {
+		readable = "Stormrider Storage",
+		model = 1725775,
+		text = {
+			en = "Stormrider Storage",
 		},
 	},
 [434554] = {
@@ -970,6 +1103,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "輻光殘骸",
 		},
 	},
+[434813] = {
+		readable = "Blackpowder Barrel",
+		model = 5739783,
+		text = {
+			en = "Blackpowder Barrel",
+		},
+	},
 [434861] = {
 		readable = "Ever-Blossoming Fungi",
 		model = 3802901,
@@ -985,6 +1125,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Вечноцветные грибы",
 			cn = "永绽真菌",
 			tw = "永繁菌",
+		},
+	},
+[434873] = {
+		readable = "Caustic Bloom",
+		model = 4684667,
+		text = {
+			en = "Caustic Bloom",
+		},
+	},
+[434918] = {
+		readable = "Harmonizing Instrument",
+		model = 5519717,
+		text = {
+			en = "Harmonizing Instrument",
+		},
+	},
+[434921] = {
+		readable = "Extractor Bulb",
+		model = 5828246,
+		text = {
+			en = "Extractor Bulb",
+		},
+	},
+[434922] = {
+		readable = "Harmonizing Instrument",
+		model = 5519717,
+		text = {
+			en = "Harmonizing Instrument",
 		},
 	},
 [434924] = {
@@ -1327,6 +1495,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蘇芮基投影儀",
 		},
 	},
+[437254] = {
+		readable = "Ashenfold",
+		model = 1333857,
+		text = {
+			en = "Ashenfold",
+		},
+	},
 [437302] = {
 		readable = "Fisherman's Pouch",
 		model = 5209191,
@@ -1361,6 +1536,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "遺忘的紀念碑",
 		},
 	},
+[437550] = {
+		readable = "Horde Banner",
+		model = 999440,
+		text = {
+			en = "Horde Banner",
+		},
+	},
+[437551] = {
+		readable = "Alliance Banner",
+		model = 1021359,
+		text = {
+			en = "Alliance Banner",
+		},
+	},
+[437554] = {
+		readable = "Horde Banner",
+		model = 999440,
+		text = {
+			en = "Horde Banner",
+		},
+	},
 [437628] = {
 		readable = "Nearly-empty Cask",
 		model = 5525412,
@@ -1393,6 +1589,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Светящийся умбрагриб",
 			cn = "冷光深影菇",
 			tw = "發光的暗影菇",
+		},
+	},
+[437743] = {
+		readable = "Large Horde Banner",
+		model = 999440,
+		text = {
+			en = "Large Horde Banner",
+		},
+	},
+[437755] = {
+		readable = "Large Alliance Banner",
+		model = 1021359,
+		text = {
+			en = "Large Alliance Banner",
+		},
+	},
+[437756] = {
+		readable = "Large Alliance Banner",
+		model = 1021359,
+		text = {
+			en = "Large Alliance Banner",
 		},
 	},
 [437767] = {
@@ -1480,6 +1697,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鍊金器具",
 		},
 	},
+[439251] = {
+		readable = "Cooling Wax Puddle",
+		model = 5350456,
+		text = {
+			en = "Cooling Wax Puddle",
+		},
+	},
+[439252] = {
+		readable = "Large Horde Banner",
+		model = 999440,
+		text = {
+			en = "Large Horde Banner",
+		},
+	},
+[439270] = {
+		readable = "Torch",
+		model = 5347378,
+		text = {
+			en = "Torch",
+		},
+	},
 [439291] = {
 		readable = "Repossessed Goods",
 		model = 5007036,
@@ -1495,6 +1733,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Изъятый товар",
 			cn = "被收回的货物",
 			tw = "回收的貨物",
+		},
+	},
+[439311] = {
+		readable = "Cooling Wax Puddle",
+		model = 5350456,
+		text = {
+			en = "Cooling Wax Puddle",
 		},
 	},
 [439314] = {
@@ -1548,6 +1793,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蘇芮基投影儀",
 		},
 	},
+[439338] = {
+		readable = "Arathi Supplies",
+		model = 5500648,
+		text = {
+			en = "Arathi Supplies",
+		},
+	},
 [439339] = {
 		readable = "Sureki Shadecaster",
 		model = 5516443,
@@ -1599,6 +1851,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "可疑的貨物",
 		},
 	},
+[439451] = {
+		readable = "Elevator Lever",
+		model = 5456938,
+		text = {
+			en = "Elevator Lever",
+		},
+	},
 [439463] = {
 		readable = "Spilled Fire honey",
 		model = 5465249,
@@ -1631,6 +1890,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Сыворотка для снятия паралича",
 			cn = "抗瘫血清",
 			tw = "抗麻痺藥劑",
+		},
+	},
+[439468] = {
+		readable = "Web Spool",
+		model = 5188086,
+		text = {
+			en = "Web Spool",
 		},
 	},
 [439473] = {
@@ -1752,6 +2018,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "殞落的空騎士",
 		},
 	},
+[439567] = {
+		readable = "Ritual Kobyss Spear",
+		model = 5204673,
+		text = {
+			en = "Ritual Kobyss Spear",
+		},
+	},
 [439611] = {
 		readable = "Paralytic Draught",
 		model = 5201696,
@@ -1837,6 +2110,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "星銀礦脈",
 		},
 	},
+[439784] = {
+		readable = "Deepsflayer Nest",
+		model = 1003213,
+		text = {
+			en = "Deepsflayer Nest",
+		},
+	},
 [439789] = {
 		readable = "Dalian Ironlink's Tinderbox",
 		model = 5659419,
@@ -1852,6 +2132,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Трутница Далиана Айронлинка",
 			cn = "达里安·艾恩林克的火绒盒",
 			tw = "達利安‧鐵鍊的引火盒",
+		},
+	},
+[439800] = {
+		readable = "Meaty Bait",
+		model = 337613,
+		text = {
+			en = "Meaty Bait",
 		},
 	},
 [439810] = {
@@ -1904,6 +2191,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "墓地供品位置",
 			tw = "墳墓祭品位置",
 		},
+[439915] = {
+		readable = "Tinker's Workbench",
+		model = 4498649,
+		text = {
+			en = "Tinker's Workbench",
+		},
+[439919] = {
+		readable = "Blacksmith's Table",
+		model = 4498647,
+		text = {
+			en = "Blacksmith's Table",
+		},
+	},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

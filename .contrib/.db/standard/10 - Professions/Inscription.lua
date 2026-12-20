@@ -5021,32 +5021,32 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 					}),
 					q(39942, {	-- Aethrem Crystal
 						description = "There is a chance of getting this quest when milling Aethril.",
-						provider = { "i", 136909 },	-- Aethrem Crystal
+						qs = 136909,	-- Aethrem Crystal (QS!)
 						groups = { r(209658) },	-- Mass Mill Aethril (RECIPE!)
 					}),
 					q(40062, {	-- Bulging Nightmare Pod
 						description = "There is a chance of getting this quest when milling Dreamleaf.",
-						provider = { "i", 136912 },	-- Bulging Nightmare Pod
+						qs = 136912,	-- Bulging Nightmare Pod (QS!)
 						groups = { r(209659) },	-- Mass Mill Dreamleaf (RECIPE!)
 					}),
 					q(40065, {	-- Fjarnsk
 						description = "There is a chance of getting this quest when milling Fjarnskaggl.",
-						provider = { "i", 136916 },	-- Fjarnsk
+						qs = 136916,	-- Fjarnsk (QS!)
 						groups = { r(209661) },	-- Mass Mill Fjarnskaggl (RECIPE!)
 					}),
 					q(39951, {	-- Roseate Essence
 						description = "There is a chance of getting this quest when milling Starlight Rose.",
-						provider = { "i", 136917 },	-- Roseate Essence
+						qs = 136917,	-- Roseate Essence (QS!)
 						groups = { r(209662) },	-- Mass Mill Starlight Rose (RECIPE!)
 					}),
 					q(39952, {	-- Sallow Essence
 						description = "There is a chance of getting this quest when milling Felwort.",
-						provider = { "i", 136918 },	-- Sallow Essence
+						qs = 136918,	-- Sallow Essence (QS!)
 						groups = { r(209664) },	-- Mass Mill Felwort (RECIPE!)
 					}),
 					q(40064, {	-- Woody Seed Cluster
 						description = "There is a chance of getting this quest when milling Foxflower.",
-						provider = { "i", 136915 },	-- Woody Seed Cluster
+						qs = 136915,	-- Woody Seed Cluster (QS!)
 						groups = { r(209660) },	-- Mass Mill Foxflower (RECIPE!)
 					}),
 					q(43929, {	-- Vantus Mastery

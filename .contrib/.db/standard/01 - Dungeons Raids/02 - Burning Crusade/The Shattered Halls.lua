@@ -44,6 +44,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- O'mrogg's Warcloth
 							provider = { "i", 72597 },	-- O'mrogg's Warcloth
+							cr = 16809,	-- Warbringer O'mrogg
 						}),
 					},
 				}),
@@ -70,7 +71,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					lvl = lvlsquish(68, 68, 10),
 					groups = {
 						objective(1, {	-- Fel Iron Bar
-							provider = { "i", 23445 },	-- Fel Iron Bar
+							providers = {
+								{ "i", 23445 },	-- Fel Iron Bar
+								{ "o", 181802 },	-- Adamantite Bound Chest
+							},
 						}),
 						objective(2, {	-- Arcane Dust
 							provider = { "i", 22445 },	-- Arcane Dust
@@ -81,7 +85,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(10754, {	-- Entry Into the Citadel [Alliance]
-					provider = { "i", 31239 },	-- Primed Key Mold
+					qs = 31239,	-- Primed Key Mold (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = { SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
@@ -89,7 +93,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					lvl = lvlsquish(68, 68, 10),
 				}),
 				q(10755, {	-- Entry Into the Citadel [Horde]
-					provider = { "i", 31241 },	-- Primed Key Mold
+					qs = 31241,	-- Primed Key Mold (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = { SHADOWMOON_VALLEY },
 					races = HORDE_ONLY,
@@ -242,6 +246,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- O'mrogg's Warcloth
 							provider = { "i", 72597 },	-- O'mrogg's Warcloth
+							cr = 16809,	-- Warbringer O'mrogg
 						}),
 					},
 				}),
@@ -307,7 +312,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					lvl = lvlsquish(68, 68, 10),
 					groups = {
 						objective(1, {	-- Fel Iron Bar
-							provider = { "i", 23445 },	-- Fel Iron Bar
+							providers = {
+								{ "i", 23445 },	-- Fel Iron Bar
+								{ "o", 181802 },	-- Adamantite Bound Chest
+							},
 						}),
 						objective(2, {	-- Arcane Dust
 							provider = { "i", 22445 },	-- Arcane Dust
@@ -328,6 +336,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Tear of the Earthmother
 							provider = { "i", 30829 },	-- Tear of the Earthmother
+							cr = 16809,	-- Warbringer O'mrogg
 						}),
 					},
 				}),
@@ -341,6 +350,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25808),	-- Rod of Dire Shadows
 						i(25809),	-- Maimfist's Choker
@@ -357,6 +367,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25808),	-- Rod of Dire Shadows
 						i(25809),	-- Maimfist's Choker
@@ -385,6 +396,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25806),	-- Nethekurse's Rod of Torment
 						i(25803),	-- Medallion of the Valiant Guardian
@@ -401,6 +413,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25806),	-- Nethekurse's Rod of Torment
 						i(25803),	-- Medallion of the Valiant Guardian

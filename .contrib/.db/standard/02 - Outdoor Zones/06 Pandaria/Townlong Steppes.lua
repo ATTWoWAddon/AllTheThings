@@ -174,6 +174,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 						timeline = { ADDED_5_1_0 },
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Burning Pandaren Spirit
+								provider = { "n", 68463 },	-- Burning Pandaren Spirit <Grand Master Pet Tamer>
+								coord = { 57.0, 42.2, TOWNLONG_STEPPES },
+							}),
 							i(93146, {	-- Pandaren Spirit Pet Supplies
 								sym = {{"select","itemID",
 									89139,	-- Chain Pet Leash
@@ -197,6 +201,10 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Seeker Zusshi
+								provider = { "n", 66918 },	-- Seeker Zusshi <Grand Master Pet Tamer>
+								coord = { 36.2, 52.2, TOWNLONG_STEPPES },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -797,8 +805,8 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 			q(30899, {	-- In Skilled Hands
 				sourceQuests = { 30976 },	-- Joining the Hunt
 				qg = 62274,	-- Taran Zhu
-				qi = 83023,	-- Shado-Pan Crossbow Bolt Bundle (PQI!)
 				coord = { 54.0, 78.0, TOWNLONG_STEPPES },
+				qi = 83023,	-- Shado-Pan Crossbow Bolt Bundle (PQI!)
 			}),
 			q(31049, {	-- In Sprite Of Everything
 				qgs = {
@@ -835,8 +843,8 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 					30971,	-- Taking Stock
 				},
 				qg = 62124,	-- Initiate Pao-Me
-				qi = 83136,	-- Quiver of Shado-Pan Fire Arrows (PQI!)
 				coord = { 67.3, 80.6, TOWNLONG_STEPPES },
+				qi = 83136,	-- Quiver of Shado-Pan Fire Arrows (PQI!)
 			}),
 			q(30976, {	-- Joining the Hunt
 				sourceQuests = { 30975 },	-- The Taking of Dusklight Bridge
@@ -1069,7 +1077,17 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 						coord = { 66.4, 49.2, TOWNLONG_STEPPES },
 					}),
 					objective(3, {	-- 0/1 Stone Key
-						provider = { "i", 81178 },	-- Stone Key
+						providers = {
+							{ "i", 81178 },	-- Stone Key
+							{ "o", 270999 },	-- Wooden Cage
+						},
+						crs = {
+							60692,	-- Osul Marauder
+							60725,	-- Urang <Osul Champion>
+							60726,	-- Ku-Tong <Osul Champion>
+							60728,	-- Battat <Osul Champion>
+							66289,	-- Osul Spitfire
+						},
 					}),
 				},
 			}),
@@ -1893,6 +1911,16 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 				groups = {
 					objective(1, {	-- 0/1000 Ancient Arcane Powder
 						provider = { "i", 84102 },	-- Ancient Arcane Powder
+						crs = {
+							62285,	-- Shan'ze Ancestor
+							62293,	-- Shan'ze Serpentbinder
+							62440,	-- Shan'ze Illusionist
+							62457,	-- Darkwoods Charmer
+							62515,	-- Shan'ze Beastmaster
+							62520,	-- Darkwoods Charmer
+							62530,	-- Shan'ze Beastmaster
+							62559,	-- Shan'ze Deathspeaker
+						},
 					}),
 				},
 			}),

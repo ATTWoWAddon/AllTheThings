@@ -69,6 +69,20 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Marshal Redpath slain
+								provider = { "n", 49424 },	-- Marshal Redpath
+								coord = { 36.6, 68.6, TIRISFAL_GLADES },
+							}),
+							objective(2, {	-- 0/8 Rotbrain undead slain
+								providers = {
+									{ "n", 49422 },	-- Rotbrain Berserker
+									{ "n", 49423 },	-- Rotbrain Magus
+								},
+								coords = {
+									{ 36.6, 66.4, TIRISFAL_GLADES },
+									{ 37.0, 66.8, TIRISFAL_GLADES },
+								},
+							}),
 							i(3277),	-- Executor Staff
 							i(3276),	-- Deathguard Buckler
 						},
@@ -268,6 +282,14 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/8 Young Night Web Spider slain
+								provider = { "n", 1504 },	-- Young Night Web Spider
+								coord = { 27.2, 59.2, TIRISFAL_GLADES },
+							}),
+							objective(2, {	-- 0/5 Night Web Spider slain
+								provider = { "n", 1505 },	-- Night Web Spider
+								coord = { 26.8, 59.4, TIRISFAL_GLADES },
+							}),
 							i(3270),	-- Flax Vest
 							i(3273),	-- Rugged Mail Vest / Rugged Plate Vest [7.0.3+]
 							i(3272),	-- Zombie Skin Leggings
@@ -370,6 +392,10 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						timeline = { ADDED_4_0_3 },
 						races = { UNDEAD },
 						groups = {
+							objective(1, {	-- 0/6 Scarlet Corpses gathered
+								provider = { "n", 49340 },	-- Scarlet Corpse
+								coord = { 32.0, 63.4, TIRISFAL_GLADES },
+							}),
 							i(11848),	-- Flax Belt
 							i(11849),	-- Rustmetal Bracers
 							i(11850),	-- Short Duskbat Cape
@@ -416,6 +442,16 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/8 Deathknell Scourge slain
+								providers = {
+									{ "n", 1502 },	-- Wretched Ghoul
+									{ "n", 1890 },	-- Rattlecage Skeleton
+								},
+								coords = {
+									{ 31.6, 63.6, TIRISFAL_GLADES },
+									{ 31.6, 64.0, TIRISFAL_GLADES },
+								},
+							}),
 							i(3274),	-- Flax Boots
 							i(11851),	-- Scavenger Tunic
 							i(11852),	-- Roamer's Leggings
@@ -529,6 +565,20 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/4 Scavenger Paw
+								provider = { "i", 3265 },	-- Scavenger Paw
+								crs = {
+									1508,	-- Young Scavenger
+									1509,	-- Ragged Scavenger
+								},
+							}),
+							objective(2, {	-- 0/4 Duskbat Wing
+								provider = { "i", 3264 },	-- Duskbat Wing
+								crs = {
+									1512,	-- Duskbat
+									1513,	-- Mangy Duskbat
+								},
+							}),
 							i(6060),	-- Flax Bracers
 							i(2173),	-- Old Leather Belt
 							i(131605, {	-- Rusty Chain Belt
@@ -623,6 +673,22 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = { UNDEAD },
+						groups = {
+							objective(1, {	-- 0/1 Thick Embalming Fluid
+								providers = {
+									{ "i", 64582 },	-- Thick Embalming Fluid
+									{ "o", 207255 },	-- Thick Embalming Fluid
+								},
+								coord = { 29.7, 72.0, TIRISFAL_GLADES },
+							}),
+							objective(2, {	-- 0/1 Corpse-Stitching Twine
+								providers = {
+									{ "i", 64581 },	-- Corpse-Stitching Twine
+									{ "o", 207256 },	-- Corpse-Stitching Twine
+								},
+								coord = { 29.7, 72.0, TIRISFAL_GLADES },
+							}),
+						},
 					}),
 					q(24964, {	-- The Thrill of the Hunt
 						sourceQuest = 24962,	-- Trail-Worn Scroll
@@ -646,6 +712,13 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
+						qi = 52050,	-- Elreth's Hand Mirror (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Show Lilian her reflection
+								provider = { "n", 38910 },	-- Lilian Voss
+								coord = { 32.6, 65.6, TIRISFAL_GLADES },
+							}),
+						},
 					}),
 					q(24960, {	-- The Wakening
 						sourceQuest = 28652,	-- Caretaker Caice
@@ -659,6 +732,20 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = { UNDEAD },
+						groups = {
+							objective(1, {	-- 0/1 Speak with Lilian Voss
+								provider = { "n", 38895 },	-- Lilian Voss
+								coord = { 30.2, 69.0, TIRISFAL_GLADES },
+							}),
+							objective(2, {	-- 0/1 Speak with Marshal Redpath
+								provider = { "n", 49230 },	-- Marshal Redpath
+								coord = { 30.8, 69.2, TIRISFAL_GLADES },
+							}),
+							objective(3, {	-- 0/1 Speak with Valdred Moray
+								provider = { "n", 49231 },	-- Valdred Moray
+								coord = { 29.4, 69.6, TIRISFAL_GLADES },
+							}),
+						},
 					}),
 					q(26799, {	-- Those That Couldn't Be Saved
 						sourceQuest = 28608,	-- The Shadow Grave
@@ -673,6 +760,10 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						timeline = { ADDED_4_0_3 },
 						races = { UNDEAD },
 						groups = {
+							objective(1, {	-- 0/6 Mindless Zombie slain
+								provider = { "n", 1501 },	-- Mindless Zombie
+								coord = { 29.4, 69.6, TIRISFAL_GLADES },
+							}),
 							i(3275),	-- Flax Gloves
 							i(11847),	-- Battered Cloak
 						},
@@ -697,6 +788,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 						races = { UNDEAD },
 						classes = { HUNTER },
+						qi = 52051,	-- Trail-Worn Scroll (PQI!)
 					}),
 					q(383, {	-- Vital Intelligence
 						sourceQuest = 382,	-- The Red Messenger
@@ -719,6 +811,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
+						qi = 2885,	-- Scarlet Crusade Documents (PQI!)
 					}),
 				}),
 				-- #if AFTER 5.1.0.16309
@@ -1033,10 +1126,8 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				races = HORDE_ONLY,
 			}),
 			q(361, {	-- A Letter Undelivered
-				providers = {
-					{ "i", 2839 },	-- A Letter to Yvette
-					{ "i", 2837 },	-- Thurman's Letter
-				},
+				qs = 2839,	-- A Letter to Yvette (QS!)
+				qi = 2837,	-- Thurman's Letter (PQI!)
 				coord = { 61.6, 52.6, TIRISFAL_GLADES },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1154,7 +1245,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				},
 			}),
 			q(24979, {	-- A Scarlet Letter
-				provider = { "i", 52079 },	-- A Scarlet Letter
+				qs = 52079,	-- A Scarlet Letter (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
@@ -1334,6 +1425,16 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				coord = { 83.2, 68.9, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Scarlet Zealot slain
+						provider = { "n", 1537 },	-- Scarlet Zealot
+						coord = { 51.6, 67.6, TIRISFAL_GLADES },
+					}),
+					objective(2, {	-- 0/4 Scarlet Friar slain
+						provider = { "n", 1538 },	-- Scarlet Friar
+						coord = { 79.6, 56.2, TIRISFAL_GLADES },
+					}),
+				},
 			}),
 			q(24990, {	-- Darkhound Pounding
 				sourceQuests = {
@@ -1470,6 +1571,14 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				coord = { 44.7, 53.6, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Vile Fin captured
+						providers = {
+							{ "n", 38923 },	-- Captured Vile Fin Puddlejumper
+							{ "n", 39078 },	-- Captured Vile Fin Minor Oracle
+						},
+					}),
+				},
 			}),
 			q(365, {	-- Fields of Grief (1/2)
 				qg = 1519,	-- Deathguard Simmer
@@ -1688,6 +1797,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				coord = { 60.1, 52.6, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 3460,	-- Holland's Special Drink (PQI!)
 				groups = {
 					i(57143),	-- Mountaineer's Belt
 					i(131390, {	-- Mountaineer's Waistguard
@@ -1702,6 +1812,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				coord = { 44.6, 53.7, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 3035,	-- Laced Pumpkin (PQI!)
 			}),
 			q(32672, {	-- Learn to Ride
 				-- #if BEFORE 10.1.5
@@ -1727,7 +1838,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			}),
 			q(14089, {	-- Learn to Ride in Tirisfal Glades
 				description = "The pamphlet that starts this quest is sent to Undead in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46881 },	-- Riding Training Pamphlet
+				qs = 46881,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { UNDEAD },
 				lockCriteria = { 1,
@@ -1925,6 +2036,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				qg = 43124,	-- Anette Williams
 				coord = { 58.8, 51.8, TIRISFAL_GLADES },
 				races = { UNDEAD },
+				qi = 16209,	-- Morris's Order (PQI!)
 			}),
 			-- #endif
 			q(1820, {	-- Speak with Coleman
@@ -1963,6 +2075,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				coord = { 54.5, 29.8, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 2831,	-- Devlin's Remains (PQI!)
 			}),
 			-- #if AFTER CATA
 			q(6321, {	-- Supplying Brill [CATA+] / Supplying the Sepulcher
@@ -2097,7 +2210,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			}),
 			q(25030, {	-- The Haunted Mills
 				description = "At the bottom of the |cFFFFD700Agamand Family Crypt|r.",
-				provider = { "i", 3082 },	-- Dargol's Skull
+				qs = 3082,	-- Dargol's Skull (QS!)
 				coord = { 52.8, 26.3, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2232,6 +2345,10 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				groups = {
 					objective(1, {	-- 0/4 Marrowpetal
 						provider = { "i", 52067 },	-- Marrowpetal
+						crs = {
+							3102,	-- Felstalker
+							38300,	-- Spitescale Wavethrasher
+						},
 					}),
 					objective(2, {	-- 0/4 Xavren's Thorn
 						provider = { "i", 52066 },	-- Xavren's Thorn

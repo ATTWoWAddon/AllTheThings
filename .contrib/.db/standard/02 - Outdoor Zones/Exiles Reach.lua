@@ -95,23 +95,25 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.4, 55.2, EXILES_REACH },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o_repeated({	-- Old Spring
-							coord = { 51.8, 51.7, EXILES_REACH },
-							groups = {
-								i(175980),	-- Old Spring (QI!)
-								o(346277),	-- Old Spring
-								o(350814),	-- Old Spring
-							},
+						objective(1, {	-- 0/1 Ice Mote
+							provider = { "i", 175979 },	-- Ice Mote
 						}),
-						o_repeated({	-- Rusted Chains
+						objective(2, {	-- 0/1 Rusted Chain
+							providers = {
+								{ "i", 175981 },	-- Rusted Chain
+								{ "o", 346278 },	-- Rusted Chains
+								{ "o", 350813 },	-- Rusted Chains
+							},
 							coord = { 52.2, 53.1, EXILES_REACH },
-							groups = {
-								i(175981),	-- Rusted Chain (QI!)
-								o(346278),	-- Rusted Chains
-								o(350813),	-- Rusted Chains
-							},
 						}),
-						i(175979),	-- Ice Mote (QI!)
+						objective(3, {	-- 0/1 Old Spring
+							providers = {
+								{ "i", 175980 },	-- Old Spring
+								{ "o", 346277 },	-- Old Spring
+								{ "o", 350814 },	-- Old Spring
+							},
+							coord = { 51.8, 51.7, EXILES_REACH },
+						}),
 					},
 				}),
 				q(59356, {	-- Hunting the Stalker [A]
@@ -125,6 +127,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 161666 },	-- Austin Huxworth
 					coord = { 52.4, 55.2, EXILES_REACH },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(3, {	-- 0/1 Speak with Austin to learn about pet stables
+							provider = { "n", 161666 },	-- Austin Huxworth <Stable Master>
+							coord = { 52.4, 55.2, EXILES_REACH },
+						}),
+					},
 				}),
 				q(59937, {	-- Taming the Wilds [H]
 					sourceQuests = { 59935 },	-- Northbound [H]
@@ -138,23 +146,25 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.4, 55.2, EXILES_REACH },
 					races = HORDE_ONLY,
 					groups = {
-						o_repeated({	-- Old Spring
-							coord = { 51.8, 51.7, EXILES_REACH },
-							groups = {
-								i(175980),	-- Old Spring (QI!)
-								o(346277),	-- Old Spring
-								o(350814),	-- Old Spring
-							},
+						objective(1, {	-- 0/1 Ice Mote
+							provider = { "i", 175979 },	-- Ice Mote
 						}),
-						o_repeated({	-- Rusted Chain
+						objective(2, {	-- 0/1 Rusted Chain
+							providers = {
+								{ "i", 175981 },	-- Rusted Chain
+								{ "o", 346278 },	-- Rusted Chains
+								{ "o", 350813 },	-- Rusted Chains
+							},
 							coord = { 52.2, 53.1, EXILES_REACH },
-							groups = {
-								i(175981),	-- Rusted Chain (QI!)
-								o(346278),	-- Rusted Chains
-								o(350813),	-- Rusted Chains
-							},
 						}),
-						i(175979),	-- Ice Mote (QI!)
+						objective(3, {	-- 0/1 Old Spring
+							providers = {
+								{ "i", 175980 },	-- Old Spring
+								{ "o", 346277 },	-- Old Spring
+								{ "o", 350814 },	-- Old Spring
+							},
+							coord = { 51.8, 51.7, EXILES_REACH },
+						}),
 					},
 				}),
 				q(59953, {	-- Hunting the Stalker [H]
@@ -168,6 +178,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 167215 },	-- Mithdran Dawntracker
 					coord = { 52.4, 55.2, EXILES_REACH },
 					races = HORDE_ONLY,
+					groups = {
+						objective(3, {	-- 0/1 Speak with Mithdran to learn about pet stables
+							provider = { "n", 167215 },	-- Mithdran Dawntracker <Stable Master>
+							coord = { 52.4, 55.4, EXILES_REACH },
+						}),
+					},
 				}),
 			})),
 			cl(MAGE, sharedData({ classes = { MAGE } }, {
@@ -177,7 +193,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.0, 55.2, EXILES_REACH },
 					races = ALLIANCE_ONLY,
 					groups = {
-						i(175975),	-- Meredy's Spell Book (QI!)
+						objective(1, {	-- 0/1 Meredy's Spell Book
+							providers = {
+								{ "i", 175975 },	-- Meredy's Spell Book
+								{ "o", 346273 },	-- Meredy's Spellbook
+							},
+						}),
 					},
 				}),
 				q(59354, {	-- The Best Way to Use Sheep [A]
@@ -185,6 +206,24 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 156886 },	-- Meredy Huntswell
 					coord = { 52.2, 55.4, EXILES_REACH },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Meredy to being sparring
+							provider = { "n", 156886 },	-- Meredy Huntswell
+							coord = { 52.2, 55.4, EXILES_REACH },
+						}),
+						objective(2, {	-- 0/1 Practice Polymorph with Meredy or Cole
+							providers = {
+								{ "n", 164970 },	-- Meredy Huntswell
+								{ "n", 167530 },	-- Horde Grunt
+								{ "n", 168373 },	-- Alliance Soldier
+								{ "n", 171924 },	-- Grunt Throg
+								{ "n", 164971 },	-- Private Cole
+								{ "n", 167529 },	-- Horde Mage
+								{ "n", 168372 },	-- Alliance Mage
+								{ "n", 171917 },	-- Herbert Gloomburst
+							},
+						}),
+					},
 				}),
 				q(59954, {	-- A Mage's Knowledge [H]
 					sourceQuests = { 59947 },	-- Message to Base [H]
@@ -192,7 +231,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.0, 55.2, EXILES_REACH },
 					races = HORDE_ONLY,
 					groups = {
-						i(178229),	-- Herbert's Spell Book (QI!)
+						objective(1, {	-- 0/1 Herbert's Spell Book
+							providers = {
+								{ "i", 178229 },	-- Herbert's Spell Book
+								{ "o", 351335 },	-- Herbert's Spellbook
+							},
+						}),
 					},
 				}),
 				q(59955, {	-- The Best Way to Use Sheep [H]
@@ -200,6 +244,24 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 167309 },	-- Herbert Gloomburst
 					coord = { 52.2, 55.4, EXILES_REACH },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Herbert to begin sparring
+							provider = { "n", 167309 },	-- Herbert Gloomburst
+							coord = { 52.2, 55.4, EXILES_REACH },
+						}),
+						objective(2, {	-- 0/1 Practice Polymorph with Herbert or Throg
+							providers = {
+								{ "n", 164970 },	-- Meredy Huntswell
+								{ "n", 167530 },	-- Horde Grunt
+								{ "n", 168373 },	-- Alliance Soldier
+								{ "n", 171924 },	-- Grunt Throg
+								{ "n", 164971 },	-- Private Cole
+								{ "n", 167529 },	-- Horde Mage
+								{ "n", 168372 },	-- Alliance Mage
+								{ "n", 171917 },	-- Herbert Gloomburst
+							},
+						}),
+					},
 				}),
 			})),
 			cl(MONK, sharedData({ classes = { MONK } }, {
@@ -217,12 +279,23 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 156885 },	-- Kee-La
 					coord = { 52.0, 55.2, EXILES_REACH },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Meditate with Kee-La
+							provider = { "n", 164835 },	-- Kee-La
+							coord = { 52.6, 49.4, EXILES_REACH },
+						}),
+					},
 				}),
 				q(59349, {	-- One Last Spar [A]
 					sourceQuests = { 59347 },	-- A Monk's Focus
 					provider = { "n", 164835 },	-- Kee-La
 					coord = { 52.6, 49.4, EXILES_REACH },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Touch of Death used on Kee-La
+							provider = { "n", 164865 },	-- Kee-La
+						}),
+					},
 				}),
 				q(59934, {	-- Enhanced Combat Tactics [H]
 					sourceQuests = { 59932 },	-- Cooking Meat [H]
@@ -258,6 +331,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 162998 },	-- Yorah
 					coord = { 57.5, 52.2, EXILES_REACH },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(3, {	-- 0/1 Speak with Yorah to lower Divine Shield's cooldown
+							provider = { "n", 162998 },	-- Yorah
+							coord = { 57.6, 52.0, EXILES_REACH },
+						}),
+					},
 				}),
 				q(59958, {	-- A Paladin's Service [H]
 					sourceQuests = { 59950 },	-- Stocking Up on Supplies [H]
@@ -270,6 +349,16 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 167179 },	-- Daelya Twilightsbane
 					coord = { 57.5, 52.2, EXILES_REACH },
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Necrotic altar destroyed
+							provider = { "o", 351423 },	-- Necrotic Altar
+							coord = { 57.4, 52.3, EXILES_REACH },
+						}),
+						objective(3, {	-- 0/1 Speak with Daelya to lower Divine Shield's recharge time
+							provider = { "n", 167179 },	-- Daelya Twilightsbane
+							coord = { 57.6, 52.0, EXILES_REACH },
+						}),
+					},
 				}),
 			})),
 			cl(PRIEST, sharedData({ classes = { PRIEST } }, {
@@ -284,6 +373,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 163108 },	-- Branven Hammerheart
 					coord = { 56.1, 53.6, EXILES_REACH },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Expedition recruits resurrected
+							provider = { "n", 163137 },	-- First Expedition Recruit
+							coord = { 56.2, 53.6, EXILES_REACH },
+						}),
+					},
 				}),
 				q(59961, {	-- A Priest's End [H]
 					sourceQuests = { 59950 },	-- Stocking Up on Supplies [H]
@@ -296,6 +391,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 167188 },	-- Sha'zul
 					coord = { 56.1, 53.6, EXILES_REACH },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Expedition recruits resurrected
+							provider = { "n", 167592 },	-- First Expedition Recruit
+							coord = { 56.2, 53.6, EXILES_REACH },
+						}),
+					},
 				}),
 			})),
 			cl(ROGUE, sharedData({ classes = { ROGUE } }, {
@@ -305,13 +406,13 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.0, 55.2, EXILES_REACH },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o_repeated({	-- Withering Hemlock
-							coord = { 45.1, 54.8, EXILES_REACH },
-							groups = {
-								i(174916),	-- Withering Hemlock (QI!)
-								o(341951),	-- Withering Hemlock
-								o(351426),	-- Withering Hemlock
+						objective(2, {	-- 0/3 Withering Hemlock
+							providers = {
+								{ "i", 174916 },	-- Withering Hemlock
+								{ "o", 341951 },	-- Withering Hemlock
+								{ "o", 351426 },	-- Withering Hemlock
 							},
+							coord = { 45.1, 54.8, EXILES_REACH },
 						}),
 					},
 				}),
@@ -327,13 +428,13 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.0, 55.2, EXILES_REACH },
 					races = HORDE_ONLY,
 					groups = {
-						o_repeated({	-- Withering Hemlock
-							coord = { 45.1, 54.8, EXILES_REACH },
-							groups = {
-								i(174916),	-- Withering Hemlock (QI!)
-								o(341951),	-- Withering Hemlock
-								o(351426),	-- Withering Hemlock
+						objective(2, {	-- 0/3 Withering Hemlock
+							providers = {
+								{ "i", 174916 },	-- Withering Hemlock
+								{ "o", 341951 },	-- Withering Hemlock
+								{ "o", 351426 },	-- Withering Hemlock
 							},
+							coord = { 45.1, 54.8, EXILES_REACH },
 						}),
 					},
 				}),
@@ -350,8 +451,26 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					provider = { "n", 163329 },	-- Ghost Wolf
 					coord = { 52.3, 55.6, EXILES_REACH },
 					groups = {
-						o(342366, {	-- Veil Blossom
-							i(174968),	-- Veil Blossom (QI!)
+						objective(1, {	-- 0/4 Veil Blossom
+							providers = {
+								{ "i", 174968 },	-- Veil Blossom
+								{ "o", 342366 },	-- Veil Blossom
+							},
+						}),
+						objective(2, {	-- 0/1 Blossoms burned on campfire
+							provider = { "o", 342365 },	-- Campfire
+							coord = { 52.3, 55.3, EXILES_REACH },
+						}),
+						objective(3, {	-- 0/3 Captured ghost wolves freed
+							provider = { "n", 163338 },	-- Ghost Wolf
+							coord = { 54.4, 58.2, EXILES_REACH },
+						}),
+						objective(4, {	-- 0/1 Old Grimoire
+							providers = {
+								{ "i", 174947 },	-- Old Grimoire
+								{ "o", 350998 },	-- Old Grimoire
+								{ "o", 342259 },	-- Old Grimoire
+							},
 						}),
 					},
 				}),
@@ -363,7 +482,16 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.0, 55.2, EXILES_REACH },
 					races = ALLIANCE_ONLY,
 					groups = {
-						i(174947),	-- Old Grimoire (QI!)
+						objective(2, {	-- 0/1 Old Grimoire
+							providers = {
+								{ "i", 174947 },	-- Old Grimoire
+								{ "o", 350998 },	-- Old Grimoire
+								{ "o", 342259 },	-- Old Grimoire
+							},
+						}),
+						objective(3, {	-- 0/1 Voidwalker summoned with grimoire
+							provider = { "n", 163218 },	-- Voidwalker
+						}),
 					},
 				}),
 				q(59970, {	-- A Warlock's Bargain [H]
@@ -372,7 +500,16 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					coord = { 52.0, 55.2, EXILES_REACH },
 					races = HORDE_ONLY,
 					groups = {
-						i(174947),	-- Old Grimoire (QI!)
+						objective(2, {	-- 0/1 Old Grimoire
+							providers = {
+								{ "i", 174947 },	-- Old Grimoire
+								{ "o", 350998 },	-- Old Grimoire
+								{ "o", 342259 },	-- Old Grimoire
+							},
+						}),
+						objective(3, {	-- 0/1 Voidwalker summoned with grimoire
+							provider = { "n", 167482 },	-- Voidwalker
+						}),
 					},
 				}),
 			})),
@@ -414,6 +551,11 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				sourceQuests = { 56775 },	-- Warming Up [A]
 				provider = { "n", 160664 },	-- Private Cole
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Spar with Private Cole
+						provider = { "n", 155607 },	-- Private Cole
+					}),
+				},
 			}),
 			q(59927, {	-- Stand Your Ground [H]
 				sourceQuests = { 59926 },	-- Warming Up [H]
@@ -436,7 +578,13 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 61.8, 82.8, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(170549),	-- First Aid Kit (QI!)
+					objective(1, {	-- 0/6 First Aid Kit
+						provider = { "i", 170549 },	-- First Aid Kit
+						crs = {
+							150228,	-- Murloc Spearhunter
+							150229,	-- Murloc Watershaper
+						},
+					}),
 				},
 			}),
 			q(59929, {	-- Murloc Mania [H]
@@ -445,7 +593,13 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 61.8, 82.8, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
-					i(170549),	-- First Aid Kit (QI!)
+					objective(1, {	-- 0/6 First Aid Kit
+						provider = { "i", 170549 },	-- First Aid Kit
+						crs = {
+							150228,	-- Murloc Spearhunter
+							150229,	-- Murloc Watershaper
+						},
+					}),
 				},
 			}),
 			q(54951, {	-- Emergency First Aid [A]
@@ -453,8 +607,20 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 156626 },	-- Captain Garrick / Lady Jaina Proudmoore (Post 11.2.7)
 				coord = { 61.8, 82.8, EXILES_REACH },
 				races = ALLIANCE_ONLY,
+				qi = 168410,	-- First Aid Kit (PQI!)
 				groups = {
-					i(168410),	-- First Aid Kit (PQI!)
+					objective(1, {	-- 0/1 First Aid Kit used on Bjorn Stouthands
+						provider = { "n", 156609 },	-- Bjorn Stouthands
+						coord = { 61.4, 82.4, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/1 First Aid Kit used on Kee-La
+						provider = { "n", 156612 },	-- Kee-La
+						coord = { 61.6, 83.4, EXILES_REACH },
+					}),
+					objective(3, {	-- 0/1 First Aid Kit used on Austin Huxworth
+						provider = { "n", 156610 },	-- Austin Huxworth
+						coord = { 61.4, 82.6, EXILES_REACH },
+					}),
 					--
 					i(174780),	-- Emptied First Aid Kit
 				},
@@ -465,7 +631,17 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 61.8, 82.8, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
-					i(168410),	-- First Aid Kit (PQI!)
+					objective(1, {	-- 0/1 First Aid Kit used on Lana Jordan
+						provider = { "n", 166796 },	-- Lana Jordan
+						coord = { 61.6, 82.2, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/1 First Aid Kit used on Bo
+						provider = { "i", 168410 },	-- First Aid Kit
+					}),
+					objective(3, {	-- 0/1 First Aid Kit used on Mithdran Dawntracker
+						provider = { "n", 166791 },	-- Mithdran Dawntracker
+						coord = { 61.4, 82.6, EXILES_REACH },
+					}),
 					--
 					i(174780),	-- Emptied First Aid Kit
 				},
@@ -488,10 +664,20 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 58.3, 74.6, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(174072),	-- Raw Meat (QI!)
-					o(349962, {	-- Campfire
+					objective(1, {	-- 0/5 Raw Meat
+						provider = { "i", 174072 },	-- Raw Meat
+						crs = {
+							161130,	-- Coastal Goat
+							161131,	-- Prickly Porcupine
+							161133,	-- Coastal Albatross
+						},
+					}),
+					objective(2, {	-- 0/1 Cooked Meat
+						providers = {
+							{ "i", 174074 },	-- Cooked Meat
+							{ "o", 349962 },	-- Campfire
+						},
 						coord = { 58.5, 74.5, EXILES_REACH },
-						groups = { i(174074) },	-- Cooked Meat (QI!)
 					}),
 				},
 			}),
@@ -501,10 +687,20 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 58.3, 74.6, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
-					i(174072),	-- Raw Meat (QI!)
-					o(339769, {	-- Campfire
+					objective(1, {	-- 0/5 Raw Meat
+						provider = { "i", 174072 },	-- Raw Meat
+						crs = {
+							161130,	-- Coastal Goat
+							161131,	-- Prickly Porcupine
+							161133,	-- Coastal Albatross
+						},
+					}),
+					objective(2, {	-- 0/1 Cooked Meat
+						providers = {
+							{ "i", 174074 },	-- Cooked Meat
+							{ "o", 339769 },	-- Campfire
+						},
 						coord = { 58.5, 74.5, EXILES_REACH },
-						groups = { i(174074) },	-- Cooked Meat (QI!)
 					}),
 				},
 			}),
@@ -533,7 +729,14 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 58.3, 74.5, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(167206),	-- Fire Essence (QI!)
+					objective(1, {	-- 0/1 Fire Essence
+						provider = { "i", 167206 },	-- Fire Essence
+						crs = {
+							150246,	-- Kobold Candleholder
+							150247,	-- Kobold Waxcrafter
+							153857,	-- Fire Elemental
+						},
+					}),
 				},
 			}),
 			q(59935, {	-- Northbound [H]
@@ -550,7 +753,14 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 58.3, 74.5, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
-					i(167206),	-- Fire Essence (QI!)
+					objective(1, {	-- 0/1 Fire Essence
+						provider = { "i", 167206 },	-- Fire Essence
+						crs = {
+							150246,	-- Kobold Candleholder
+							150247,	-- Kobold Waxcrafter
+							153857,	-- Fire Elemental
+						},
+					}),
 				},
 			}),
 			q(55186, {	-- Down with the Quilboar [A]
@@ -562,6 +772,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 154327 },	-- Austin Huxworth
 				coord = { 62.7, 69.9, EXILES_REACH },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Geolord Grek'og slain
+						provider = { "n", 151091 },	-- Geolord Grek'og
+						coord = { 59.0, 62.8, EXILES_REACH },
+					}),
+				},
 			}),
 			q(59938, {	-- Down with the Quilboar [H]
 				sourceQuests = {
@@ -572,6 +788,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 166996 },	-- Mithdran Dawntracker
 				coord = { 62.7, 69.9, EXILES_REACH },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Geolord Grek'og slain
+						provider = { "n", 151091 },	-- Geolord Grek'og
+						coord = { 59.0, 62.8, EXILES_REACH },
+					}),
+				},
 			}),
 			q(55184, {	-- Forbidden Quilboar Necromancy [A] / Forbidden Quilboar Shadow Magic [A] (Post 11.2.7)
 				sourceQuests = {
@@ -583,6 +805,16 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 62.7, 69.8, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Quilboar slain
+						providers = {
+							{ "n", 150237 },	-- Quilboar Warrior
+							{ "n", 150238 },	-- Quilboar Geomancer
+						},
+						coords = {
+							{ 62.8, 67.4, EXILES_REACH },
+							{ 62.2, 65.4, EXILES_REACH },
+						},
+					}),
 					i(174789, { timeline = { REMOVED_11_0_0 } }),	-- Dented Plate Mitts
 					i(174788, { timeline = { REMOVED_11_0_0 } }),	-- Linked Mail Gloves
 					i(174786, { timeline = { REMOVED_11_0_0 } }),	-- Stitched Cloth Gloves
@@ -603,6 +835,16 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 62.7, 69.8, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Quilboar slain
+						providers = {
+							{ "n", 150237 },	-- Quilboar Warrior
+							{ "n", 150238 },	-- Quilboar Geomancer
+						},
+						coords = {
+							{ 62.8, 67.4, EXILES_REACH },
+							{ 62.2, 65.4, EXILES_REACH },
+						},
+					}),
 					i(174789, { timeline = { REMOVED_11_0_0 } }),	-- Dented Plate Mitts
 					i(174788, { timeline = { REMOVED_11_0_0 } }),	-- Linked Mail Gloves
 					i(174786, { timeline = { REMOVED_11_0_0 } }),	-- Stitched Cloth Gloves
@@ -621,6 +863,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 149899 },	-- Lindie Springstock
 				coord = { 56.1, 59.1, EXILES_REACH },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use Scout-o-Matic 5000 to scout the area
+						provider = { "n", 156518 },	-- Scout-o-Matic 5000
+						coord = { 56.0, 58.8, EXILES_REACH },
+					}),
+				},
 			}),
 			q(59940, {	-- The Choppy Booster Mk. 5
 				sourceQuests = {
@@ -630,6 +878,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 167019 },	-- Cork Fizzlepop
 				coord = { 56.1, 59.1, EXILES_REACH },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use the Choppy Booster Mk. 5 to scout the area
+						provider = { "n", 167027 },	-- Choppy Booster Mk. 5
+						coord = { 56.0, 58.8, EXILES_REACH },
+					}),
+				},
 			}),
 			q(56034, {	-- Re-sizing the Situation [A]
 				sourceQuests = { 55193 },	-- The Scout-o-Matic 5000
@@ -637,7 +891,9 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 56.1, 59.1, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(170557),	-- Re-Sizer v9.0.1 (QI!)
+					objective(1, {	-- 0/3 Re-Sizer v9.0.1 tested on Wandering Boars
+						provider = { "i", 170557 },	-- Re-Sizer v9.0.1
+					}),
 				},
 			}),
 			q(59941, {	-- Re-sizing the Situation [H]
@@ -646,7 +902,9 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 56.1, 59.1, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
-					i(178051),	-- Re-Sizer v9.0.1 (QI!)
+					objective(1, {	-- 0/3 Re-Sizer v9.0.1 tested on Wandering Boars
+						provider = { "i", 178051 },	-- Re-Sizer v9.0.1
+					}),
 				},
 			}),
 			q(55879, {	-- Ride of the Scientifically Enhanced Boar
@@ -655,6 +913,17 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 56.2, 59.0, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ride the Giant Boar
+						provider = { "n", 156595 },	-- Giant Boar
+						coord = { 56.4, 58.4, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/8 Monstrous Cadaver slain
+						provider = { "n", 165150 },	-- Monstrous Cadaver
+					}),
+					objective(3, {	-- 0/1 Torgok slain
+						provider = { "n", 162817 },	-- Torgok <Binder of Souls>
+						coord = { 51.2, 52.8, EXILES_REACH },
+					}),
 					i(175167),	-- Expeditionary Staff
 					i(175172),	-- Expeditionary Dagger
 					i(175166),	-- Expeditionary Greatsword
@@ -670,6 +939,17 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 56.1, 59.1, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ride the Choppy Booster Mk. 5
+						provider = { "n", 167142 },	-- Choppy Booster Mk. 5
+						coord = { 56.0, 58.8, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/8 Monstrous Cadaver slain
+						provider = { "n", 165150 },	-- Monstrous Cadaver
+					}),
+					objective(3, {	-- 0/1 Torgok slain
+						provider = { "n", 162817 },	-- Torgok <Binder of Souls>
+						coord = { 51.2, 52.8, EXILES_REACH },
+					}),
 					i(175161),	-- Expeditionary Axe
 					i(175163),	-- Expeditionary Quarterstaff
 					i(175165),	-- Expeditionary Greataxe
@@ -720,12 +1000,34 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 156860 },	-- Kee-La
 				coord = { 56.9, 46.2, EXILES_REACH },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Harpies and cohorts slain
+						providers = {
+							{ "n", 152571 },	-- Harpy Snatcher
+							{ "n", 152998 },	-- Hunting Worg
+							{ "n", 169162 },	-- Hunting Worg
+							{ "n", 152843 },	-- Harpy Boltcaller
+							{ "n", 155192 },	-- Harpy Ambusher
+						},
+					}),
+				},
 			}),
 			q(59945, {	-- Harpy Culling [H]
 				sourceQuests = { 59943 },	-- The Harpy Problem [H]
 				provider = { "n", 167291 },	-- Bo
 				coord = { 56.9, 46.2, EXILES_REACH },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Harpies and cohorts slain
+						providers = {
+							{ "n", 152571 },	-- Harpy Snatcher
+							{ "n", 152998 },	-- Hunting Worg
+							{ "n", 169162 },	-- Hunting Worg
+							{ "n", 152843 },	-- Harpy Boltcaller
+							{ "n", 155192 },	-- Harpy Ambusher
+						},
+					}),
+				},
 			}),
 			q(55881, {	-- Purge the Totems [A]
 				sourceQuests = { 55196 },	-- The Harpy Problem [A]
@@ -733,7 +1035,13 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 56.9, 46.2, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(168445),	-- Wand of Delugion (QI!)
+					objective(1, {	-- 0/5 Harpy Totems burned
+						provider = { "o", 327146 },	-- Harpy Totem
+						coord = { 58.8, 43.1, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/1 Wand of Delugion
+						provider = { "i", 168445 },	-- Wand of Delugion
+					}),
 					--
 					i(175200),	-- Expeditionary Cloth Cord
 					i(175202),	-- Expeditionary Leather Belt
@@ -747,7 +1055,13 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 56.9, 46.2, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
-					i(168445),	-- Wand of Delugion (QI!)
+					objective(1, {	-- 0/5 Harpy Totems burned
+						provider = { "o", 350803 },	-- Harpy Totem
+						coord = { 58.7, 43.2, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/1 Wand of Delugion
+						provider = { "i", 168445 },	-- Wand of Delugion
+					}),
 					--
 					i(175238),	-- Expeditionary Cloth Cord
 					i(175233),	-- Expeditionary Leather Belt
@@ -760,12 +1074,22 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 156859 },	-- Henry Garrick
 				coord = { 56.8, 46.1, EXILES_REACH },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 First Aid Kit
+						provider = { "i", 168410 },	-- First Aid Kit
+					}),
+				},
 			}),
 			q(59944, {	-- The Rescue of Herbert Gloomburst
 				sourceQuests = { 59943 },	-- The Harpy Problem [H]
 				provider = { "n", 167290 },	-- Shuja Grimaxe
 				coord = { 56.8, 46.1, EXILES_REACH },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 First Aid Kit
+						provider = { "i", 168410 },	-- First Aid Kit
+					}),
+				},
 			}),
 			q(55882, {	-- Message to Base [A]
 				sourceQuests = {
@@ -817,6 +1141,18 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 51.1, 59.5, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Trapped Expedition Member rescued from cocoons
+						provider = { "o", 339568 },	-- Thick Cocoon
+						coord = { 51.8, 60.1, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/1 Defeat Hrun to rescue Ralia Dreamchaser
+						provider = { "n", 156900 },	-- Hrun the Exiled
+						coord = { 47.6, 60.4, EXILES_REACH },
+					}),
+					objective(3, {	-- 0/1 Ride Ralia Dreamchaser to escape
+						provider = { "n", 156929 },	-- Ralia Dreamchaser
+						coord = { 47.8, 60.2, EXILES_REACH },
+					}),
 					i(175203),	-- Expeditionary Cloth Cuffs
 					i(175206),	-- Expeditionary Leather Bracers
 					i(175205),	-- Expeditionary Mail Armbands
@@ -829,6 +1165,18 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 51.1, 59.5, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Trapped Expedition Member rescued from cocoons
+						provider = { "o", 350796 },	-- Thick Cocoon
+						coord = { 51.8, 60.1, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/1 Defeat Hrun to rescue Crenna Earth-Daughter
+						provider = { "n", 156900 },	-- Hrun the Exiled
+						coord = { 47.6, 60.4, EXILES_REACH },
+					}),
+					objective(3, {	-- 0/1 Ride Crenna Earth-Daughter to escape
+						provider = { "n", 167254 },	-- Crenna Earth-Daughter
+						coord = { 47.8, 60.2, EXILES_REACH },
+					}),
 					i(175234),	-- Expeditionary Cloth Cuffs
 					i(175237),	-- Expeditionary Leather Bracers
 					i(175236),	-- Expeditionary Mail Armbands
@@ -846,12 +1194,24 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 52.2, 55.2, EXILES_REACH },
 				timeline = { ADDED_11_1_7 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak With Quartermaster Richter to Repair All Items
+						provider = { "n", 156800 },	-- Quartermaster Richter <Supplies and Repairs>
+						coord = { 52.2, 55.2, EXILES_REACH },
+					}),
+				},
 			}),
 			q(85679, {	-- Repair Yourself [H]
 				provider = { "n", 167212 },	-- Warlord Breka Grimaxe / Thrall (Post 11.2.7)
 				coord = { 52.4, 55.6, EXILES_REACH },
 				timeline = { ADDED_11_1_7 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Provisioner Jin'hake to Repair All Items
+						provider = { "n", 167213 },	-- Provisioner Jin'hake <Repair and Supplies>
+						coord = { 52.4, 55.6, EXILES_REACH },
+					}),
+				},
 			}),
 			q(56344, {	-- To Darkmaul Citadel [A]
 				sourceQuests = {
@@ -902,12 +1262,24 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				},
 				coord = { 48.9, 49.2, EXILES_REACH },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ask Meredy to perform ogre transformation spell
+						provider = { "n", 156943 },	-- Meredy Huntswell
+						coord = { 49.0, 49.2, EXILES_REACH },
+					}),
+				},
 			}),
 			q(59978, {	-- Right Beneath Their Eyes [H]
 				sourceQuests = { 59975 },	-- To Darkmaul Citadel [H]
 				provider = { "n", 167596 },	-- Warlord Breka Grimaxe / Thrall (Post 11.2.7)
 				coord = { 48.9, 49.3, EXILES_REACH },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ask Herbert to perform ogre transformation spell
+						provider = { "n", 167598 },	-- Herbert Gloomburst
+						coord = { 48.8, 49.4, EXILES_REACH },
+					}),
+				},
 			}),
 			q(55989, {	-- Catapult Destruction [A]
 				sourceQuests = { 55981 },	-- Right Beneath Their Eyes [A]
@@ -921,6 +1293,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				provider = { "n", 156960 },	-- Meredy Huntswell
 				coord = { 40.2, 32.3, EXILES_REACH },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Catapults destroyed
+						provider = { "o", 326651 },	-- Catapult
+						coord = { 46.9, 36.2, EXILES_REACH },
+					}),
+				},
 			}),
 			q(59980, {	-- Catapult Destruction [H]
 				sourceQuests = { 59978 },	-- Right Beneath Their Eyes [H]
@@ -933,6 +1311,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				},
 				coord = { 40.3, 32.4, EXILES_REACH },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Catapults destroyed
+						provider = { "o", 351477 },	-- Catapult
+						coord = { 46.9, 36.2, EXILES_REACH },
+					}),
+				},
 			}),
 			q(55990, {	-- Controlling their Stones [A]
 				sourceQuests = { 55981 },	-- Right Beneath Their Eyes [A]
@@ -940,9 +1324,46 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 40.1, 32.3, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(168599),	-- Ward Stone (QI!)
-					i(168600),	-- Ward Stone (QI!)
-					i(168601),	-- Ward Stone (QI!)
+					objective(1, {	-- 0/1 Ward Stone
+						providers = {
+							{ "i", 168599 },	-- Ward Stone
+							{ "o", 326651 },	-- Catapult
+						},
+						coord = { 46.9, 36.2, EXILES_REACH },
+						crs = {
+							153581,	-- Grunk
+							153582,	-- Wug
+							153583,	-- Jugnug
+						},
+					}),
+					objective(2, {	-- 0/1 Ward Stone
+						providers = {
+							{ "i", 168600 },	-- Ward Stone
+							{ "o", 326651 },	-- Catapult
+						},
+						coord = { 46.9, 36.2, EXILES_REACH },
+						crs = {
+							153581,	-- Grunk
+							153582,	-- Wug
+							153583,	-- Jugnug
+						},
+					}),
+					objective(3, {	-- 0/1 Ward Stone
+						providers = {
+							{ "i", 168601 },	-- Ward Stone
+							{ "o", 326651 },	-- Catapult
+						},
+						coord = { 46.9, 36.2, EXILES_REACH },
+						crs = {
+							153581,	-- Grunk
+							153582,	-- Wug
+							153583,	-- Jugnug
+						},
+					}),
+					objective(4, {	-- 0/3 Disable runes holding Captain Kelra
+						provider = { "o", 339865 },	-- Ogre Runestone
+						coord = { 40.1, 32.5, EXILES_REACH },
+					}),
 				},
 			}),
 			q(59981, {	-- Controlling Their Stones [H]
@@ -951,9 +1372,46 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 40.2, 32.4, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
-					i(168599),	-- Ward Stone (QI!)
-					i(168600),	-- Ward Stone (QI!)
-					i(168601),	-- Ward Stone (QI!)
+					objective(1, {	-- 0/1 Ward Stone
+						providers = {
+							{ "i", 168599 },	-- Ward Stone
+							{ "o", 326651 },	-- Catapult
+						},
+						coord = { 46.9, 36.2, EXILES_REACH },
+						crs = {
+							153581,	-- Grunk
+							153582,	-- Wug
+							153583,	-- Jugnug
+						},
+					}),
+					objective(2, {	-- 0/1 Ward Stone
+						providers = {
+							{ "i", 168600 },	-- Ward Stone
+							{ "o", 326651 },	-- Catapult
+						},
+						coord = { 46.9, 36.2, EXILES_REACH },
+						crs = {
+							153581,	-- Grunk
+							153582,	-- Wug
+							153583,	-- Jugnug
+						},
+					}),
+					objective(3, {	-- 0/1 Ward Stone
+						providers = {
+							{ "i", 168601 },	-- Ward Stone
+							{ "o", 326651 },	-- Catapult
+						},
+						coord = { 46.9, 36.2, EXILES_REACH },
+						crs = {
+							153581,	-- Grunk
+							153582,	-- Wug
+							153583,	-- Jugnug
+						},
+					}),
+					objective(4, {	-- 0/3 Disable runes holding Warlord Thunderwalker
+						provider = { "o", 351476 },	-- Ogre Runestone
+						coord = { 40.1, 32.5, EXILES_REACH },
+					}),
 				},
 			}),
 			q(55988, {	-- Like Ogres to the Slaughter [A]
@@ -962,6 +1420,18 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 40.2, 32.3, EXILES_REACH },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Ogres slain
+						providers = {
+							{ "n", 153239 },	-- Ogre Brute
+							{ "n", 153242 },	-- Ogre Shadowcaster
+							{ "n", 154103 },	-- Ogre Chef
+						},
+						coords = {
+							{ 42.0, 42.6, EXILES_REACH },
+							{ 46.8, 37.8, EXILES_REACH },
+							{ 46.0, 36.8, EXILES_REACH },
+						},
+					}),
 					i(175186),	-- Expeditionary Cloth Gloves
 					i(175184),	-- Expeditionary Leather Gloves
 					i(175187),	-- Expeditionary Mail Gauntlets
@@ -974,6 +1444,18 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 40.2, 32.5, EXILES_REACH },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Ogres slain
+						providers = {
+							{ "n", 153239 },	-- Ogre Brute
+							{ "n", 153242 },	-- Ogre Shadowcaster
+							{ "n", 154103 },	-- Ogre Chef
+						},
+						coords = {
+							{ 42.0, 42.6, EXILES_REACH },
+							{ 46.8, 37.8, EXILES_REACH },
+							{ 46.0, 36.8, EXILES_REACH },
+						},
+					}),
 					i(175218),	-- Expeditionary Cloth Gloves
 					i(175216),	-- Expeditionary Leather Gloves
 					i(175219),	-- Expeditionary Mail Gauntlets
@@ -1027,6 +1509,10 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				races = ALLIANCE_ONLY,
 				_drop = { "g" },
 				groups = {
+					objective(1, {	-- 0/1 Speak to Kalecgos to travel to the Dragon Isles
+						provider = { "n", 244389 },	-- Kalecgos
+						coord = { 39.8, 32.2, EXILES_REACH },
+					}),
 					i(175176),	-- Expeditionary Cloth Robe
 					i(175179),	-- Expeditionary Leather Tunic
 					i(175178),	-- Expeditionary Mail Armor
@@ -1040,6 +1526,10 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				races = HORDE_ONLY,
 				_drop = { "g" },
 				groups = {
+					objective(1, {	-- 0/1 Speak to Kalecgos to travel to the Dragon Isles
+						provider = { "n", 244389 },	-- Kalecgos
+						coord = { 39.8, 32.2, EXILES_REACH },
+					}),
 					i(175208),	-- Expeditionary Cloth Robe
 					i(175211),	-- Expeditionary Leather Tunic
 					i(175210),	-- Expeditionary Mail Armor
@@ -1247,6 +1737,12 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				coord = { 85.8, 31.6, STORMWIND_CITY },
 				timeline = { REMOVED_11_0_2 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(3, {	-- 0/1 Speak with Lady Jaina Proudmoore
+						provider = { "n", 120590 },	-- Lady Jaina Proudmoore
+						coord = { 22.8, 24.8, STORMWIND_CITY },
+					}),
+				},
 			}),
 
 				-- Orgrimmar --
@@ -1389,6 +1885,10 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				timeline = { REMOVED_11_0_2 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(4, {	-- 0/1 Wyvern rode to Princess Talanji's boat
+						provider = { "n", 174453 },	-- Sturdy Wyvern
+						coord = { 50.8, 88.2, ORGRIMMAR },
+					}),
 					i(178942),	-- War-Chain of the Horde
 				},
 			}),
@@ -1404,6 +1904,24 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					"questID", 55991,	-- An End to Beginnings [A]
 					"questID", 59985,	-- An End to Beginnings [H]
 				},
+				groups = {
+					objective(1, {	-- 0/1 First necrotic energy dispersed
+						provider = { "o", 326716 },	-- Ritual Pedestal
+						coord = { 57.6, 49.8, EXILES_REACH },
+					}),
+					objective(2, {	-- 0/1 Second necrotic energy dispersed
+						provider = { "o", 326717 },	-- Ritual Pedestal
+						coord = { 58.3, 49.2, EXILES_REACH },
+					}),
+					objective(3, {	-- 0/1 Third necrotic energy dispersed
+						provider = { "o", 326718 },	-- Ritual Pedestal
+						coord = { 58.9, 50.5, EXILES_REACH },
+					}),
+					objective(4, {	-- 0/1 Fourth necrotic energy dispersed
+						provider = { "o", 326719 },	-- Ritual Pedestal
+						coord = { 58.0, 51.1, EXILES_REACH },
+					}),
+				},
 			}),
 			q(56839, {	-- Killclaw the Terrible
 				sourceQuests = {
@@ -1417,6 +1935,10 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					"questID", 59985,	-- An End to Beginnings [H]
 				},
 				groups = {
+					objective(1, {	-- 0/1 Killclaw the Terrible slain
+						provider = { "n", 153266 },	-- Killclaw the Terrible
+						coord = { 45.2, 54.0, EXILES_REACH },
+					}),
 					i(175229, {	-- Expeditionary Cloth Mantle
 						races = HORDE_ONLY,
 					}),

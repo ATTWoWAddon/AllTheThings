@@ -124,7 +124,13 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					q(31955, {	-- Grand Master Nishi
 						sourceAchievement = 6606,	-- Taming Pandaria
 						isDaily = true,
-						groups = { i(89125) },	-- Sack of Pet Supplies
+						groups = {
+							objective(1, {	-- 0/1 Defeat Farmer Nishi
+								provider = { "n", 66734 },	-- Farmer Nishi <Grand Master Pet Tamer>
+								coord = { 46.0, 43.6, VALLEY_OF_THE_FOUR_WINDS },
+							}),
+							i(89125),	-- Sack of Pet Supplies
+						},
 					}),
 				},
 			}),
@@ -228,12 +234,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							56707,	-- Chin
 							62872,	-- Cranfur the Noodler
 						},
-						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 						coords = {
 							{ 46.2, 45.4, THE_JADE_FOREST },	-- Chin
 							{ 53.5, 76.4, KRASARANG_WILDS },	-- Cranfur the Noodler
 						},
 						-- this had SQs listed, but it was available to me on an alliance character that had done 0 quests in jade forest, not even the intro, so i think it was an oversight.
+						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 					}),
 					q(31279, {	-- Everything I Know About Cooking (H)
 						qgs = {
@@ -241,12 +247,12 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 							59405,	-- Li Goldendraft
 							65528,	-- Nan Thunderfoot
 						},
-						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 						coords = {
 							{ 48.1, 34.5, THE_JADE_FOREST },	-- Graceful Swan
 							{ 83.6, 20.2, VALLEY_OF_THE_FOUR_WINDS },	-- Nan Thunderfoot
 							{ 64.2, 61.3, KUN_LAI_SUMMIT },	-- Li Goldendraft
 						},
+						qi = 86392,	-- Letter to Sungshin Ironpaw (PQI!)
 					}),
 					q(30332, {	-- Fatty Goatsteak
 						sourceQuest = 30257,	-- Learn and Grow V: Halfhill Market
@@ -359,7 +365,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			}),
 			q(30275, {	-- A Crocolisk Tale
 				description = "Kill Manglemaw at the Pools of Purity to spawn Manglemaw's Mother.",
-				provider = { "i", 79238 },	-- Enormous Crocolisk Tail
+				qs = 79238,	-- Enormous Crocolisk Tail (QS!)
 				coord = { 57.7, 25.9, VALLEY_OF_THE_FOUR_WINDS },
 				crs = {
 					58754,	-- Manglemaw
@@ -395,8 +401,8 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 					29913,	-- The Meat They'll Eat
 				},
 				qg = 56205,	-- Liang Thunderfoot
-				qi = 76100,	-- Wayward Lamb (PQI!)
 				coord = { 75.2, 24.1, VALLEY_OF_THE_FOUR_WINDS },
+				qi = 76100,	-- Wayward Lamb (PQI!)
 			}),
 			q(29877, {	-- A Poor Grasp of the Basics
 				sourceQuest = 29907,	-- Chen and Li Li
@@ -805,7 +811,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 			}),
 			q(29758, {	-- Guess Whose Back
-				provider = { "i", 83767 },	-- Krosh's Back
+				qs = 83767,	-- Krosh's Back (QS!)
 				coord = { 64.5, 25.7, VALLEY_OF_THE_FOUR_WINDS },
 				crs = { 56833 },	-- Krosh
 			}),
@@ -1091,8 +1097,8 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			q(29911, {	-- Practically Perfect Produce
 				sourceQuest = 29940,	-- Taking a Crop
 				qg = 56207,	-- Ang Thunderfoot
-				qi = 76110,	-- Crate of Fresh Produce (PQI!)
 				coord = { 81.4, 24.9, VALLEY_OF_THE_FOUR_WINDS },
+				qi = 76110,	-- Crate of Fresh Produce (PQI!)
 			}),
 			q(29910, {	-- Rampaging Rodents
 				sourceQuest = 29909,	-- Low Turnip Turnout
@@ -1206,8 +1212,8 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			q(30117, {	-- Stoneplow Thirsts
 				sourceQuest = 30078,	-- Cleaning House
 				qg = 61026,	-- Emmi
-				qi = 81393,	-- Chen's Full Keg (PQI!)
 				coord = { 36.2, 68.4, VALLEY_OF_THE_FOUR_WINDS },
+				qi = 81393,	-- Chen's Full Keg (PQI!)
 			}),
 			q(30055, {	-- Stormstout's Hops
 				sourceQuests = {

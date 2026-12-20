@@ -212,7 +212,11 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 50.3, 74.4, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(49705)	},	-- Armed Azsharite Core (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Azsharite Core Delivered
+						provider = { "i", 49705 },	-- Armed Azsharite Core
+					}),
+				},
 			}),
 			q(5536, {	-- A Land Filled with Hatred
 				qg = 11548,	-- Loh'atu
@@ -251,6 +255,13 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 26.4, 46.2, AZSHARA },
 				timeline = { REMOVED_1_7_0 },
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Undamaged Hippogryph Feather
+						provider = { "i", 10450 },	-- Undamaged Hippogryph Feather
+						coord = { 48.6, 22.4, AZSHARA },
+						cr = 6377,	-- Thunderhead Stagwing
+					}),
+				},
 			}),
 			q(14432, {	-- A Pale Brew
 				sourceQuest = 14431,	-- The Blackmaw Scar
@@ -260,14 +271,10 @@ maproot(KALIMDOR, AZSHARA, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Briaroot Brew
-						provider = { "i", 49365 },	-- Briaroot Brew
-						crs = {
-							36012,	-- Blackmaw Shaman
-							36013,	-- Blackmaw Warrior
-							36015,	-- Blackmaw Pathfinder
+						providers = {
+							{ "i", 49365 },	-- Briaroot Brew
+							{ "o", 196834 },	-- Briaroot Brew
 						},
-					}),
-					o(196834, {	-- Briaroot Brew
 						coords = {
 							{ 29.4, 39.5, AZSHARA },
 							{ 30.0, 38.6, AZSHARA },
@@ -278,7 +285,11 @@ maproot(KALIMDOR, AZSHARA, {
 							{ 31.0, 34.0, AZSHARA },
 							{ 31.1, 35.1, AZSHARA },
 						},
-						groups = { i(49365) },	-- Briaroot Brew (QI!)
+						crs = {
+							36012,	-- Blackmaw Shaman
+							36013,	-- Blackmaw Warrior
+							36015,	-- Blackmaw Pathfinder
+						},
 					}),
 				},
 			}),
@@ -331,9 +342,11 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 70.3, 36.2, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 49168,	-- Enchanted Azshari Sea Sponge (PQI!)
 				groups = {
-					i(49168),	-- Enchanted Azshari Sea Sponge (QI!)
-					i(49172),	-- Simmering Water Droplet (QI!)
+					objective(1, {	-- 0/20 Simmering Water Droplet
+						provider = { "i", 49172 },	-- Simmering Water Droplet
+					}),
 				},
 			}),
 			q(24497, {	-- Airborne Again
@@ -493,6 +506,11 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups ={ i(49211) },	-- Mound o' Meat (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Secret of Azsharite Discovered
+						provider = { "i", 49211 },	-- Mound o' Meat
+					}),
+				},
 			}),
 			q(3504, {	-- Betrayed (1/4)
 				qg = 4485,	-- Belgrom Rockmaul
@@ -588,6 +606,12 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 13.8, 64.4, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Talrendis Lorekeeper slain
+						provider = { "n", 36849 },	-- Talrendis Lorekeeper
+						coord = { 10.6, 69.8, AZSHARA },
+					}),
+				},
 			}),
 			applyclassicphase(PHASE_FOUR_SUNKEN_TEMPLE_CLASS_QUESTS, q(8153, {	-- Courser Antlers
 				sourceQuest = 8151,	-- The Hunter's Charm
@@ -693,7 +717,12 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 42.6, 25.1, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(49201) },	-- Dingy Wizard Hat (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Approach Archmage Xylem while wearing your Wizard Hat
+						provider = { "i", 49201 },	-- Dingy Wizard Hat
+					}),
+					i(49201),	-- Dingy Wizard Hat (QI!)
+				},
 			}),
 			q(14390, {	-- Easy is Boring
 				sourceQuest = 14389,	-- Wasn't it Obvious?
@@ -1188,6 +1217,11 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 29.6, 66.8, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Kalytha's Secret Learned
+						provider = { "i", 48835 },	-- Kalytha's Ring
+					}),
+				},
 			}),
 			q(14470, {	-- Military Breakthrough
 				sourceQuest = 14468,	-- Another Warm Body
@@ -1298,7 +1332,13 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 42.2, 76.0, AZSHARA },
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
-				groups = { i(49204) },	-- Secret Rocket Plans (QI!)
+				groups = {
+					objective(2, {	-- 0/1 Secret Rocket Plans
+						provider = { "i", 49204 },	-- Secret Rocket Plans
+						coord = { 46.0, 76.0, AZSHARA },
+						cr = 36156,	-- Mutant Goblin
+					}),
+				},
 			}),
 			applyclassicphase(PHASE_FOUR_SUNKEN_TEMPLE_CLASS_QUESTS, q(8255, {	-- Of Coursers We Know
 				sourceQuest = 8254,	-- Cenarion Aid
@@ -1345,6 +1385,34 @@ maproot(KALIMDOR, AZSHARA, {
 					WARRIOR,		-- Arms
 				},
 				_drop = { "c", "classes" },	-- bad API data
+				groups = {
+					objective(3, {	-- 0/1 Kyla Royce Questioned
+						provider = { "n", 115993 },	-- Kyla Royce <Xylem's Apprentice>
+						coord = { 25.8, 39.2, AZSHARA },
+					}),
+					objective(4, {	-- 0/1 Elaine Clayton Questioned
+						provider = { "n", 115994 },	-- Elaine Clayton <Xylem's Apprentice>
+						coord = { 25.4, 39.4, AZSHARA },
+					}),
+					objective(5, {	-- 0/1 Girrum Highdust Questioned
+						provider = { "n", 115995 },	-- Girrum Highdust <Xylem's Apprentice>
+						coord = { 25.4, 38.8, AZSHARA },
+					}),
+					objective(6, {	-- 0/1 Ku'ash Questioned
+						provider = { "n", 115996 },	-- Ku'ash <Xylem's Apprentice>
+						coord = { 25.6, 39.2, AZSHARA },
+					}),
+					objective(7, {	-- 0/1 Wix Cinderspan Questioned
+						provider = { "n", 115997 },	-- Wix Cinderspan <Xylem's Apprentice>
+					}),
+					objective(8, {	-- 0/1 Kimzi Sharpspark Questioned
+						provider = { "n", 115998 },	-- Kimzi Sharpspark <Xylem's Apprentice>
+					}),
+					objective(9, {	-- 0/1 Neal Padley Questioned
+						provider = { "n", 115999 },	-- Neal Padley <Xylem's Apprentice>
+						coord = { 25.4, 39.4, AZSHARA },
+					}),
+				},
 			}),
 			q(26372, {	-- Pre-Flight Checklist
 				sourceQuest = 26361,	-- Smoot's Samophlange
@@ -1359,6 +1427,7 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 20.2, 70.3, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 47819,	-- Crystal Pendant (PQI!)
 			}),
 			q(24453, {	-- Private Chat
 				sourceQuest = 24452,	-- Profitability Scouting
@@ -1394,9 +1463,15 @@ maproot(KALIMDOR, AZSHARA, {
 					WARRIOR,		-- Arms
 				},
 				groups = {
-					i(142374),	-- Fanciful Hat (QI!)
-					i(142365),	-- Magnificent Mantle (QI!)
-					i(142372),	-- Well-Tailored Robes (QI!)
+					objective(4, {	-- 0/1 Magnificent Mantle
+						provider = { "i", 142365 },	-- Magnificent Mantle
+					}),
+					objective(5, {	-- 0/1 Well-Tailored Robes
+						provider = { "i", 142372 },	-- Well-Tailored Robes
+					}),
+					objective(6, {	-- 0/1 Fanciful Hat
+						provider = { "i", 142374 },	-- Fanciful Hat
+					}),
 				},
 			}),
 			q(24452, {	-- Profitability Scouting
@@ -1406,6 +1481,9 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Heart of Arkkoroc identified
+						provider = { "i", 49701 },	-- Stealth Field Generator
+					}),
 					i(53429),	-- Molotov Gloves
 					i(53432),	-- Pricey Bracers
 					i(131365, {	-- Fine-Link Gauntlets
@@ -1524,10 +1602,11 @@ maproot(KALIMDOR, AZSHARA, {
 				races = HORDE_ONLY,
 			}),
 			q(14127, {	-- Return of the Highborne?
-				provider = { "i", 47039 },	-- Scout's Orders
+				qs = 47039,	-- Scout's Orders (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = { 35095 },	-- Talrendis Scout
+				qi = 47040,	-- Scout's Orders (PQI!)
 			}),
 			q(14128, {	-- Return of the Highborne?
 				sourceQuest = 14127,	-- Return of the Highborne?
@@ -1535,6 +1614,7 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 26.8, 76.9, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 47040,	-- Scout's Orders (PQI!)
 			}),
 			q(3421, {	-- Return Trip
 				qg = 8399,	-- Nyrill <Xylem's Apprentice>
@@ -1549,6 +1629,20 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 14.4, 75.5, AZSHARA },
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Detonator Charge 1 Armed
+						provider = { "o", 197344 },	-- Detonator Charge 1 Armed
+						coord = { 15.0, 74.3, AZSHARA },
+					}),
+					objective(2, {	-- 0/1 Detonator Charge 2 Armed
+						provider = { "o", 197345 },	-- Detonator Charge 2 Armed
+						coord = { 15.5, 73.7, AZSHARA },
+					}),
+					objective(3, {	-- 0/1 Detonator Charge 3 Armed
+						provider = { "o", 197346 },	-- Detonator Charge 3 Armed
+						coord = { 15.6, 74.5, AZSHARA },
+					}),
+				},
 			}),
 			q(14129, {	-- Runaway Shredder!
 				sourceQuest = 28496,	-- Warchief's Command: Azshara!
@@ -1568,6 +1662,11 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 43.8, 77.3, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Azsharite Core Delivered
+						provider = { "i", 49132 },	-- Fireliminator X-21
+					}),
+				},
 			}),
 			q(14249, {	-- Shear Will
 				sourceQuest = 14340,	-- Dressed to Impress
@@ -1603,7 +1702,11 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 34.3, 44.8, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 49642,	-- Heart of Arkkoroc (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Gob Squad Flare
+						provider = { "i", 49629 },	-- Gob Squad Flare
+					}),
 					i(53403),	-- Bedlam Gun
 					i(53428),	-- Merger Boots
 					i(53399),	-- Acquisition Bracers
@@ -1720,6 +1823,12 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 29.1, 66.2, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Mountainfoot Miner slain
+						provider = { "n", 35257 },	-- Mountainfoot Miner
+						coord = { 25.6, 69.0, AZSHARA },
+					}),
+				},
 			}),
 			q(14202, {	-- Survey the Lakeshore
 				sourceQuest = 24453,	-- Private Chat
@@ -1727,7 +1836,7 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 29.5, 66.8, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(48665) },	-- Surveyor's Beacon (QI!)
+				qi = 48665,	-- Surveyor's Beacon (PQI!)
 			}),
 			q(14132, {	-- That's Just Rude!
 				sourceQuest = 14130,	-- Friends Come in All Colors
@@ -1798,6 +1907,11 @@ maproot(KALIMDOR, AZSHARA, {
 				sourceQuest = 14129,	-- Runaway Shredder!
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Azshara Lumber
+						provider = { "i", 47050 },	-- Azshara Lumber
+					}),
+				},
 			}),
 			q(24439, {	-- The Conquest of Azshara
 				sourceQuests = {
@@ -1851,9 +1965,12 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
-					o(201579, {	-- Keystone Shard
+					objective(1, {	-- 0/1 Keystone Shard
+						providers = {
+							{ "i", 49094 },	-- Keystone Shard
+							{ "o", 201579 },	-- Keystone Shard
+						},
 						coord = { 57.6, 71.0, AZSHARA },
-						groups = { i(49094) },	-- Keystone Shard (QI!)
 					}),
 				},
 			}),
@@ -2036,7 +2153,12 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 34.4, 44.7, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(49629) },	-- Gob Squad Flare (QI!)
+				groups = {
+					objective(1, {	-- 0/3 Spitelash Runestones destroyed
+						provider = { "i", 49629 },	-- Gob Squad Flare
+					}),
+					i(49629),	-- Gob Squad Flare (QI!)
+				},
 			}),
 			q(14262, {	-- To Gut a Fish
 				sourceQuest = 14258,	-- Mortar the Point
@@ -2225,7 +2347,16 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 50.4, 74.2, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(49132) },	-- Fireliminator X-21 (QI!)
+				qi = 49132,	-- Fireliminator X-21 (PQI!)
+				groups = {
+					objective(1, {	-- 0/8 Lab Fires Extinguished
+						provider = { "n", 36025 },	-- Secret Lab Fires
+					}),
+					objective(2, {	-- 0/6 Research Interns Rescued
+						provider = { "n", 36061 },	-- Research Intern
+						coord = { 49.6, 74.6, AZSHARA },
+					}),
+				},
 			}),
 			q(14462, {	-- Where's My Head?
 				sourceQuest = 24497,	-- Airborne Again
@@ -2245,6 +2376,9 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Dingy Wizard Hat
+						provider = { "i", 49201 },	-- Dingy Wizard Hat
+					}),
 					i(53420),	-- Joanna's Sash
 					i(53401),	-- Asylum Shoes
 					i(131341, {	-- Asylum Boots

@@ -81,6 +81,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				qg = 159694,	-- The Countess
 				coord = { 58.0, 27.5, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/1 Lord Andrei slain
+						provider = { "n", 159664 },	-- Lord Andrei <House Iremoore>
+						coord = { 56.4, 35.6, REVENDRETH },
+					}),
+					objective(2, {	-- 0/1 Ornate Rug burned
+						provider = { "o", 338519 },	-- Ornate Rug
+						coord = { 56.4, 35.5, REVENDRETH },
+					}),
 					i(180917),	-- Soulbreaker's Ebony Leggings
 					i(180919),	-- Ebony Death Shroud Breeches
 					i(180918),	-- Fearstalker's Ebony Leggings
@@ -124,7 +132,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 					180450,	-- Assorted Bolts (QI!)
 					180448,	-- Eroded Heat Sink (QI!)
 					180449,	-- Failed Experiment (QI!)
-					174330,	-- Perfected Circlet Mold (QI!)
+				},
+				groups = {
+					objective(1, {	-- 0/1 Perfected Circlet Mold
+						providers = {
+							{ "i", 174330 },	-- Perfected Circlet Mold
+							{ "o", 353850 },	-- Forge Materials
+						},
+						coord = { 49.9, 15.5, BASTION },
+					}),
 				},
 			}),
 			q(59325, {	-- A Stalwart Ally
@@ -154,6 +170,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 167381,	-- Baroness Draka
 				coord = { 56.3, 66.6, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Carriage chased
+						provider = { "n", 167574 },	-- Supply Carriage
+						coord = { 61.6, 69.2, REVENDRETH },
+					}),
+					objective(2, {	-- 0/1 Provisioner Kraus slain
+						provider = { "n", 167550 },	-- Provisioner Kraus
+						coord = { 61.4, 69.2, REVENDRETH },
+					}),
+				},
 			}),
 			q(57880, {	-- An Estate Within the Old Gate
 				sourceQuest = 60904,	-- Medallion of Desire
@@ -169,6 +195,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 160956,	-- Watcher Emil
 				coord = { 72.6, 37.5, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/12 Archivam Intruders slain
+						providers = {
+							{ "n", 160842 },	-- Nefarious Collector
+							{ "n", 160843 },	-- Thievish Stonefiend
+							{ "n", 160844 },	-- Nefarious Thug
+							{ "n", 161188 },	-- Archivam Intruders
+						},
+						coords = {
+							{ 80.4, 39.8, REVENDRETH },
+							{ 76.6, 40.2, REVENDRETH },
+						},
+					}),
+					objective(2, {	-- 0/5 Excavation Enforcer slain
+						provider = { "n", 160845 },	-- Excavation Enforcer
+						coord = { 74.6, 37.6, REVENDRETH },
+					}),
+				},
 			}),
 			q(57888, {	-- An Invitation to Treachery
 				sourceQuest = 57887,	-- Killing the Messenger
@@ -180,7 +224,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 57727,	-- Stonevigil Unrest
 				qg = 167381,	-- Baroness Draka
 				coord = { 56.3, 66.6, REVENDRETH },
-				groups = { i(180947) },	-- Tithe Collector's Vessel (TOY!)
+				groups = {
+					objective(1, {	-- 0/12 Stoneborn anima drained
+						providers = {
+							{ "n", 158795 },	-- Fiendish Anima Thief
+							{ "n", 158796 },	-- Stonevigil Collector
+							{ "n", 158797 },	-- Gargon Oppressor
+							{ "n", 158831 },	-- The Tithelord's Forces
+						},
+						coords = {
+							{ 56.0, 69.4, REVENDRETH },
+							{ 58.6, 68.0, REVENDRETH },
+							{ 57.8, 68.2, REVENDRETH },
+						},
+					}),
+					i(180947),	-- Tithe Collector's Vessel (TOY!)
+				},
 			}),
 			q(59323, {	-- Anima Awakening
 				sourceQuest = 59321,	-- Sacred Covenant
@@ -203,8 +262,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				qg = 159694,	-- The Countess
 				coord = { 58.0, 27.5, REVENDRETH },
 				groups = {
-					o(338520, {	-- Duskmire Mushroom
-						i(173286),	-- Duskmire Mushroom (QI!)
+					objective(1, {	-- 0/50 Duskmire Mushroom
+						providers = {
+							{ "i", 173286 },	-- Duskmire Mushroom
+							{ "o", 338520 },	-- Duskmire Mushroom
+						},
 					}),
 				},
 			}),
@@ -218,12 +280,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 58443,	-- Continued Care of Kael'thas
 				qg = 161421,	-- The Accuser
 				coord = { 46.4, 51.4, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/4 Blackbale Overseer slain
+						provider = { "n", 161488 },	-- Blackbale Overseer
+						coord = { 49.0, 53.4, REVENDRETH },
+					}),
+				},
 			}),
 			q(58337, {	-- Break Out
 				sourceQuest = 58842,	-- The Curator
 				qg = 161056,	-- Guard Captain Elizabeta
 				coord = { 65.9, 32.2, REVENDRETH },
-				qi = 174040,	-- Chains of Regret (QI!)
+				groups = {
+					objective(1, {	-- 0/6 Escaped Captive returned
+						provider = { "i", 174040 },	-- Chains of Regret
+					}),
+				},
 			}),
 			q(62856, {	-- Building Your Renown
 				sourceQuest = 59323,	-- Anima Awakening
@@ -239,12 +311,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 58842,	-- The Curator
 				qg = 161056,	-- Guard Captain Elizabeta
 				coord = { 65.9, 32.2, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/12 Manifestations slain
+						providers = {
+							{ "n", 160727 },	-- Lingering Malaise
+							{ "n", 169502 },	-- Manifestation of Fatigue
+							{ "n", 169650 },	-- Manifestations
+						},
+						coords = {
+							{ 65.0, 32.6, REVENDRETH },
+							{ 64.6, 32.2, REVENDRETH },
+						},
+					}),
+					objective(2, {	-- 0/3 Sinstone Rampager slain
+						provider = { "n", 160716 },	-- Sinstone Rampager
+						coord = { 65.2, 29.2, REVENDRETH },
+					}),
+				},
 			}),
 			q(59701, {	-- Common Ground
 				description = "Requires Renown 5.",
 				sourceQuests = { 59324, 62921 },	-- Our True Purpose
 				qg = 158653,	-- Prince Renathal
 				coord = { 51.0, 38.0, SINFALL_REACHES },
+				groups = {
+					objective(1, {	-- 0/4 Renathal Banner placed
+						provider = { "o", 349133 },	-- Renathal Banner
+						coord = { 40.5, 50.7, REVENDRETH },
+					}),
+				},
 			}),
 			q(61077, {	-- Confronting Sin
 				description = "Requires Renown 17.",
@@ -274,8 +369,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				qg = 160941,	-- The Curator <Harvester of Avarice>
 				coord = { 72.7, 37.6, REVENDRETH },
 				groups = {
-					o(339837, {	-- Powder Bag
-						i(174098),	-- Death Lotus Powder (QI!)
+					objective(2, {	-- 0/1 Death Lotus Powder
+						providers = {
+							{ "i", 174098 },	-- Death Lotus Powder
+							{ "o", 339837 },	-- Powder Bag
+						},
 					}),
 					o(353305, {	-- Stonebreaker Mallet
 						i(174100),	-- Stonebreaker Mallet (QI!)
@@ -286,17 +384,56 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 58391,	-- Reconnaissance... for my, uh, Recovery
 				qg = 161572,	-- Kael'thas Sunstrider
 				coord = { 69.8, 59.9, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/100% Maldraxxus camp disrupted
+						providers = {
+							{ "n", 161294 },	-- Carved Sniffer <Retained Lookout's Pet>
+							{ "n", 161178 },	-- Retained Trafficker
+							{ "n", 161180 },	-- Maldraxxi Defector
+							{ "n", 169876 },	-- Retained Lookout
+							{ "n", 161179 },	-- Retained Supplier
+							{ "n", 161246 },	-- Heftor
+							{ "n", 161248 },	-- Big Shiny
+							{ "n", 161257 },	-- Stacka
+							{ "n", 161275 },	-- Maldraxxi Anima Crystal
+						},
+					}),
+				},
 			}),
 			q(60995, {	-- Disloyalty
 				sourceQuest = 60993,	-- Citadel of Loyalty
 				qg = 170999,	-- General Draven
 				coord = { 24.3, 29.8, BASTION },
+				groups = {
+					objective(1, {	-- 0/15 Citadel Forsworn slain
+						providers = {
+							{ "n", 156559 },	-- Ardent Warrior
+							{ "n", 156562 },	-- Dark Sentinel
+							{ "n", 157054 },	-- Fallacious Aspirant
+							{ "n", 180551 },	-- Ardent Scholar
+							{ "n", 156560 },	-- Misguided Postulant
+							{ "n", 156564 },	-- Ravening Guardian
+							{ "n", 157212 },	-- Assuming Scholar
+							{ "n", 171222 },	-- Ardent Legionnaire
+							{ "n", 156561 },	-- Automated Defender
+							{ "n", 156815 },	-- Imdomitable
+							{ "n", 157754 },	-- Darksworn Mechanic
+							{ "n", 178728 },	-- Mawsworn Realmbreaker
+						},
+					}),
+				},
 			}),
 			q(60265, {	-- Disrupting the Chain
 				sourceQuest = 57727,	-- Stonevigil Unrest
-				provider = { "i", 178557 },	-- Supply Chain Memo
+				qs = 178557,	-- Supply Chain Memo (QS!)
 				coord = { 57.4, 69.2, REVENDRETH },	-- rough area
-				qi = 178557,	-- Supply Chain Memo (QI!)
+				groups = {
+					objective(3, {	-- 0/1 Supply Chain Memo
+						provider = { "i", 178557 },	-- Supply Chain Memo
+						coord = { 58.6, 68.0, REVENDRETH },
+						cr = 158796,	-- Stonevigil Collector
+					}),
+				},
 			}),
 			q(58384, {	-- Dredgers Left Behind
 				sourceQuest = 58426,	-- In the Shadow of our Failures
@@ -326,45 +463,110 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 171147,	-- General Draven
 				coord = { 24.3, 29.7, BASTION },
-				qi = 180605,	-- Crown of the Harvesters (QI!)
+				qi = 180605,	-- Crown of the Harvesters (PQI!)
+				groups = {
+					objective(3, {	-- 0/1 Echo of Denathrius slain
+						provider = { "n", 171160 },	-- Echo of Denathrius
+						coord = { 20.8, 22.8, BASTION },
+					}),
+				},
 			}),
 			q(57772, {	-- Fangs and Minds
 				sourceQuest = 57727,	-- Stonevigil Unrest
 				qg = 167380,	-- Prince Renathal
 				coord = { 56.3, 66.7, REVENDRETH },
-				qi = 178213,	-- Prince Renathal's Decree (QI!)
+				qi = 178213,	-- Prince Renathal's Decree (PQI!)
+				groups = {
+					objective(1, {	-- 0/8 Stonevigil Citizen inspired
+						provider = { "n", 158799 },	-- Stonevigil Citizen
+						coord = { 56.0, 69.0, REVENDRETH },
+					}),
+				},
 			}),
 			q(60500, {	-- Halls of Atonement: Medallion of Pride
 				sourceQuests = { 59324, 62921 },	-- Our True Purpose
 				provider = { "o", 352520 },	-- Medallion of Pride
 				coord = { 56.8, 30.8, SINFALL_REACHES },
-				qi = 179024,	-- Medallion of Pride (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Medallion of Pride
+						provider = { "i", 179024 },	-- Medallion of Pride
+						cr = 164218,	-- Lord Chamberlain
+					}),
+				},
 			}),
 			q(59676, {	-- Harvester of Desire
 				sourceQuest = 59706,	-- Invitation for the Countess
 				qg = 165658,	-- Cudgelface
 				coord = { 52.4, 35.4, REVENDRETH },
+				groups = {
+					objective(2, {	-- 0/1 Message for the Countess delivered
+						provider = { "n", 165662 },	-- The Countess <Harvester of Desire>
+						coord = { 56.8, 28.6, REVENDRETH },
+					}),
+				},
 			}),
 			q(59711, {	-- Harvester of Envy
 				sourceQuest = 59707,	-- Invitation for the Tithelord
 				qg = 165818,	-- Nadjia the Mistblade
 				coord = { 72.1, 74.9, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Temel dispatched
+						provider = { "n", 165817 },	-- Temel <The Sin Herald>
+						coord = { 72.2, 74.8, REVENDRETH },
+					}),
+					objective(2, {	-- 0/1 Message for the Tithelord delivered
+						provider = { "n", 165820 },	-- The Tithelord <Harvester of Envy>
+						coord = { 77.4, 64.6, REVENDRETH },
+					}),
+				},
 			}),
 			q(59720, {	-- Harvester of Wrath
 				sourceQuest = 59708,	-- Invitation for the Stonewright
 				qg = 165865,	-- General Draven
 				coord = { 40.3, 30.7, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Message to the Stonewright delivered
+						provider = { "n", 165866 },	-- The Stonewright <Harvester of Wrath>
+						coord = { 34.2, 22.0, REVENDRETH },
+					}),
+				},
 			}),
 			q(58656, {	-- Heavy is the Head...
 				sourceQuest = 58630,	-- Crown of the Harvesters
 				qg = 174587,	-- Mikanikos
 				coord = { 51.4, 18.5, BASTION },
+				groups = {
+					objective(1, {	-- 0/1 Crown of the Harvesters
+						provider = { "n", 162124 },	-- Crown of the Harvesters
+						coord = { 51.4, 18.4, BASTION },
+					}),
+					objective(3, {	-- 0/13 Forsworn Punisher slain
+						provider = { "n", 162165 },	-- Forsworn Punisher
+						coord = { 52.4, 16.4, BASTION },
+					}),
+					objective(5, {	-- 0/1 Eastern Colossus slain
+						provider = { "n", 162123 },	-- Operational Colossus
+						coord = { 53.0, 16.8, BASTION },
+					}),
+					objective(6, {	-- 0/1 Northern Colossus slain
+						provider = { "n", 170753 },	-- Operational Colossus
+						coord = { 51.0, 15.6, BASTION },
+					}),
+					objective(7, {	-- 0/1 Western Colossus slain
+						provider = { "n", 170754 },	-- Operational Colossus
+						coord = { 49.0, 15.8, BASTION },
+					}),
+				},
 			}),
 			q(58530, {	-- Hidden Mirror
 				sourceQuest = 61050,	-- How to Wear Seven Medallions
 				qg = 161514,	-- General Draven
 				coord = { 43.8, 46.4, SINFALL_REACHES },
-				qi = 180356,	-- Laurent's Compact Looking Glass (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Hidden Mirror revealed
+						provider = { "i", 180356 },	-- Laurent's Compact Looking Glass
+					}),
+				},
 			}),
 			q(62915, {	-- Home Improvement
 				sourceQuest = 62837,	-- Hopeful News
@@ -415,7 +617,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 57886,	-- A Meal and a Deal
 				qg = 159694,	-- The Countess
 				coord = { 58.0, 27.5, REVENDRETH },
-				qi = 173285,	-- Treasonous Missive (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Treasonous Missive
+						provider = { "i", 173285 },	-- Treasonous Missive
+						coord = { 57.0, 37.0, REVENDRETH },
+						cr = 159731,	-- Redelav Courier
+					}),
+				},
 			}),
 			q(59343, {	-- Kindred Spirits
 				sourceQuest = 59719,	-- The Court
@@ -437,12 +645,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 161436,	-- Kael'thas Sunstrider
 				maps = { REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Lady Ouix'Ara slain
+						provider = { "n", 161770 },	-- Lady Ouix'Ara
+						coord = { 78.8, 62.8, REVENDRETH },
+					}),
+				},
 			}),
 			q(58372, {	-- Lead the Way
 				sourceQuest = 58325,	-- Watcher Emil
 				qg = 160956,	-- Watcher Emil
 				coord = { 65.9, 28.8, REVENDRETH },
 				groups = {
+					objective(1, {	-- 0/1 Speak to Watcher Emil
+						provider = { "n", 160956 },	-- Watcher Emil
+						coord = { 72.6, 37.6, REVENDRETH },
+					}),
 					i(180924),	-- Dread Sentinel's Ebony Girdle
 					i(180927),	-- Ebony Death Shroud Belt
 					i(180926),	-- Fearstalker's Ebony Belt
@@ -461,15 +679,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 			}),
 			q(58389, {	-- Maldraxxian Weapons
 				sourceQuest = 58443,	-- Continued Care of Kael'thas
-				provider = { "i", 174212 },	-- Suspicious Weapon
+				qs = 174212,	-- Suspicious Weapon (QS!)
 				coord = { 48.3, 54.4, REVENDRETH },
 				crs = {
 					161448,	-- Blackbale Lookout
 					161480,	-- Blackbale Extortionist
 				},
+				qi = 174211,	-- Maldraxxian Weapon (PQI!)
 				groups = {
-					i(174211),	-- Maldraxxian Weapon (QI!)
-					i(174212),	-- Suspicious Weapon (QI!)
+					objective(1, {	-- 0/1 Suspicious Weapon
+						providers = {
+							{ "i", 174212 },	-- Suspicious Weapon
+							{ "o", 276201 },	-- Scrolls
+							{ "o", 340005 },	-- Suspicious Crate
+						},
+						coords = {
+							{ 49.1, 54.7, REVENDRETH },
+							{ 52.2, 46.6, REVENDRETH },
+						},
+						crs = {
+							161448,	-- Blackbale Lookout
+							161469,	-- Blackbale Racketeer
+							161480,	-- Blackbale Extortionist
+							161488,	-- Blackbale Overseer
+						},
+					}),
 				},
 			}),
 			q(60935, {	-- Medallion of Avarice
@@ -498,12 +732,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 160941,	-- The Curator <Harvester of Avarice>
 				coord = { 72.7, 37.6, REVENDRETH },
+				qi = 174179,	-- Death Lotus Powder (PQI!)
 				groups = {
-					i(180945),	-- Crypt Gargon (MOUNT!)
-					i(174179),	-- Death Lotus Powder (QI!)
-					o(339869, {	-- Curator's Chest
-						i(174111),	-- Medallion of Avarice (QI!)
+					objective(4, {	-- 0/1 Medallion of Avarice
+						providers = {
+							{ "i", 174111 },	-- Medallion of Avarice
+							{ "o", 339869 },	-- Curator's Chest
+						},
 					}),
+					i(180945),	-- Crypt Gargon (MOUNT!)
 				},
 			}),
 			q(57891, {	-- Mix, Mingle, and Meddle
@@ -526,7 +763,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 58555,	-- A Tense Reunion
 				qg = 160280,	-- Mikanikos
 				coord = { 50.1, 20.6, BASTION },
-				qi = 174466,	-- Mikanikos's Tool Chest (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Mikanikos's Tool Chest
+						provider = { "i", 174466 },	-- Mikanikos's Tool Chest
+						coord = { 52.8, 15.4, BASTION },
+						cr = 161704,	-- Famos <Forsworn Forgelite>
+					}),
+				},
 			}),
 			q(62921, {	-- Our True Purpose
 				sourceQuest = 62920,	-- A Conduit For Change
@@ -546,7 +789,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 160280,	-- Mikanikos
 				coord = { 50.1, 20.5, BASTION },
-				qi = 174061,	-- Phaestus, Genesis of Aeons (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Phaestus, Genesis of Aeons
+						provider = { "i", 174061 },	-- Phaestus, Genesis of Aeons
+						coord = { 49.0, 15.6, BASTION },
+						cr = 160409,	-- Overseer Atticus
+					}),
+				},
 			}),
 			q(57884, {	-- Reclaiming Thornhill Manor
 				sourceQuests = {
@@ -555,6 +804,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 159513,	-- Bogdan
 				coord = { 60.4, 40.1, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Viscount Nicolae slain
+						provider = { "n", 159657 },	-- Viscount Nicolae <House Thornhill>
+						coord = { 61.8, 29.6, REVENDRETH },
+					}),
+				},
 			}),
 			q(58391, {	-- Reconnaissance... for my, uh, Recovery
 				sourceQuests = {
@@ -569,7 +824,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 57880,	-- An Estate Within the Old Gate
 				qg = 159513,	-- Bogdan
 				coord = { 60.4, 40.1, REVENDRETH },
-				qi = 174839,	-- Offer of Employment (QI!)
+				qi = 174839,	-- Offer of Employment (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Speak to Dumitra
+						provider = { "n", 159651 },	-- Dumitra
+						coord = { 58.4, 33.2, REVENDRETH },
+					}),
+					objective(2, {	-- 0/1 Speak to Elena
+						provider = { "n", 159650 },	-- Elena
+						coord = { 61.0, 33.4, REVENDRETH },
+					}),
+					objective(3, {	-- 0/1 Speak to Florin
+						provider = { "n", 159652 },	-- Florin
+						coord = { 59.2, 34.2, REVENDRETH },
+					}),
+				},
 			}),
 			q(61981, {	-- Replenish the Reservoir
 				sourceQuests = { 59324, 62921 },	-- Our True Purpose
@@ -588,6 +857,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				qg = 161526,	-- General Draven
 				coord = { 50.1, 20.6, BASTION },
 				groups = {
+					objective(1, {	-- 0/1 Speak to Theotar
+						provider = { "n", 161534 },	-- Theotar <The Mad Duke>
+						coord = { 49.6, 30.2, BASTION },
+					}),
+					objective(2, {	-- 0/5 Anima Siphons destroyed
+						provider = { "n", 161574 },	-- Concealed Anima Siphon
+						coord = { 51.6, 17.8, BASTION },
+					}),
 					i(180938),	-- Dread Sentinel's Ebony Cloak
 					i(180936),	-- Ebony Death Shroud Cloak
 					i(180937),	-- Fearstalker's Ebony Cloak
@@ -633,8 +910,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 62837,	-- Hopeful News
 				qg = 164079,	-- Highlord Bolvar Fordragon
 				coord = { 40.0, 68.3, ORIBOS },
-				qi = 180202,	-- Soulkeeper Crystal (QI!)
 				groups = {
+					objective(1, {	-- 0/1 Soulkeeper Crystal
+						provider = { "i", 180202 },	-- Soulkeeper Crystal
+					}),
 					i(180909),	-- Ebony Death Shroud Gloves
 					i(180910),	-- Dread Sentinel's Ebony Grips
 					i(180911),	-- Soulbreaker's Ebony Handwraps
@@ -649,10 +928,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				qg = 160941,	-- The Curator <Harvester of Avarice>
 				coord = { 72.7, 37.6, REVENDRETH },
-				qis = {
-					174094,	-- Boian's Fangs (QI!)
-					174095,	-- Daciana's Fangs (QI!)
-					174093,	-- Ionata's Fangs (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Daciana's Fangs
+						provider = { "i", 174095 },	-- Daciana's Fangs
+						coord = { 80.6, 40.0, REVENDRETH },
+						cr = 160848,	-- Examiner Daciana
+					}),
+					objective(2, {	-- 0/1 Boian's Fangs
+						provider = { "i", 174094 },	-- Boian's Fangs
+						coord = { 79.8, 37.2, REVENDRETH },
+						cr = 160847,	-- Examiner Boian
+					}),
+					objective(3, {	-- 0/1 Ionata's Fangs
+						provider = { "i", 174093 },	-- Ionata's Fangs
+						coord = { 77.4, 33.0, REVENDRETH },
+						cr = 160849,	-- Examiner Ionata
+					}),
 				},
 			}),
 			q(57727, {	-- Stonevigil Unrest
@@ -665,6 +956,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 58391,	-- Reconnaissance... for my, uh, Recovery
 				qg = 161572,	-- Kael'thas Sunstrider
 				coord = { 69.8, 59.9, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Heftor slain
+						provider = { "n", 161246 },	-- Heftor
+						coord = { 77.0, 61.0, REVENDRETH },
+					}),
+					objective(2, {	-- 0/1 Stacka slain
+						provider = { "n", 161257 },	-- Stacka
+						coord = { 80.2, 64.4, REVENDRETH },
+					}),
+					objective(3, {	-- 0/1 Big Shiny slain
+						provider = { "n", 161248 },	-- Big Shiny
+						coord = { 80.8, 57.8, REVENDRETH },
+					}),
+				},
 			}),
 			q(62919, {	-- Strengthening the Bond
 				sourceQuest = 62918,	-- Binding Power
@@ -721,6 +1026,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 60935,	-- Medallion of Avarice
 				qg = 158653,	-- Prince Renathal
 				coord = { 51.7, 37.6, SINFALL_REACHES },
+				groups = {
+					objective(1, {	-- 0/1 Speak to the Curator
+						provider = { "n", 160941 },	-- The Curator <Harvester of Avarice>
+						coord = { 72.6, 37.6, REVENDRETH },
+					}),
+				},
 			}),
 			q(63033, {	-- The Highlord Calls
 				sourceQuests = { 59324, 62921 },	-- Our True Purpose
@@ -731,7 +1042,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 57880,	-- An Estate Within the Old Gate
 				qg = 159513,	-- Bogdan
 				coord = { 60.4, 40.1, REVENDRETH },
-				qi = 173180,	-- Ornate Key (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Ornate Key
+						provider = { "i", 173180 },	-- Ornate Key
+						crs = {
+							159727,	-- Redelav Steward
+							159729,	-- Redelav Attendant
+							159730,	-- Redelav Footman
+							159766,	-- Redelav Merchant
+						},
+					}),
+				},
 			}),
 			q(58383, {	-- The Many Sins of Kael'thas Sunstrider
 				sourceQuest = 58382,	-- Someone Worth Saving
@@ -749,8 +1070,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 60996,	-- Face Your Fears
 				qg = 171175,	-- General Draven
 				coord = { 21.0, 22.8, BASTION },
-				qi = 180604,	-- Crown of the Harvesters (QI!)
 				groups = {
+					objective(1, {	-- 0/1 Speak to General Draven to leave
+						provider = { "n", 171175 },	-- General Draven
+						coord = { 21.0, 22.8, BASTION },
+					}),
+					objective(2, {	-- 0/1 Return to Sinfall
+						provider = { "i", 180604 },	-- Crown of the Harvesters
+					}),
 					i(180905),	-- Dread Sentinel's Ebony Greatboots
 					i(180908),	-- Ebony Death Shroud Boots
 					i(180907),	-- Fearstalker's Ebony Sabatons
@@ -763,14 +1090,47 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 161977 },	-- General Draven
 				coord = { 46.3, 15.7, SINFALL_REACHES },
 				qi = 181516,	-- Stone-Laced Infused Ruby (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Chelra the Bladewall revived
+						provider = { "n", 172522 },	-- Chelra the Bladewall <Princeguard Commander>
+					}),
+					objective(2, {	-- 0/10 Venthyr invaders slain
+						providers = {
+							{ "n", 161333 },	-- Darkwall Betrayer
+							{ "n", 161345 },	-- Darkwall Demolisher
+							{ "n", 161344 },	-- Darkwall Vandal
+							{ "n", 161348 },	-- Darkwall Suppresser <Darkfall Betrayer's Pet>
+						},
+						coords = {
+							{ 42.2, 50.0, REVENDRETH },
+							{ 42.4, 50.4, REVENDRETH },
+							{ 41.4, 50.4, REVENDRETH },
+							{ 42.0, 49.2, REVENDRETH },
+						},
+					}),
+				},
 			}),
 			q(58586, {	-- The Right Stuff
 				sourceQuest = 58555,	-- A Tense Reunion
 				qg = 160280,	-- Mikanikos
 				coord = { 50.1, 20.6, BASTION },
-				qis = {
-					173880,	-- Purified Metal (QI!)
-					174465,	-- Tainted Centurion Component (QI!)
+				groups = {
+					objective(1, {	-- 0/5 Purified Metal
+						provider = { "i", 173880 },	-- Purified Metal
+					}),
+					objective(2, {	-- 0/8 Tainted Centurion Component
+						provider = { "i", 174465 },	-- Tainted Centurion Component
+						crs = {
+							160355,	-- Converted Clawguard
+							160356,	-- Praetorian Artificer
+							160357,	-- Forsworn Punisher
+							160426,	-- Converted Clawguard
+							160427,	-- Praetorian Artificer
+							160460,	-- Forsworn Punisher
+							160877,	-- Forsworn Vanguard
+							174467,	-- Converted Clawguard
+						},
+					}),
 				},
 			}),
 			q(62904, {	-- The Souls Plight
@@ -782,8 +1142,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 57729,	-- To the Estate
 				qg = 167689,	-- Prince Renathal
 				coord = { 71.9, 68.8, REVENDRETH },
-				qi = 173976,	-- Medallion of Envy (QI!)
 				groups = {
+					objective(1, {	-- 0/1 Medallion of Envy
+						provider = { "i", 173976 },	-- Medallion of Envy
+						coord = { 77.6, 70.2, REVENDRETH },
+						cr = 158197,	-- The Tithelord <Harvester of Envy>
+					}),
 					i(180921),	-- Dread Sentinel's Ebony Spaulders
 					i(180920),	-- Ebony Death Shroud Spaulders
 					i(180923),	-- Fearstalker's Ebony Monnion
@@ -794,8 +1158,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 58421,	-- Special Access
 				qg = 161298,	-- Nourman <The Doorman>
 				coord = { 77.5, 39.2, REVENDRETH },
-				qi = 174092,	-- Mateo's Mirror Shard (QI!)
 				groups = {
+					objective(1, {	-- 0/1 Mateo's Mirror Shard
+						provider = { "i", 174092 },	-- Mateo's Mirror Shard
+						crs = {
+							160850,	-- Sinkeeper Mateo
+							169786,	-- Sinkeeper Mateo
+						},
+					}),
 					i(180900),	-- Dread Sentinel's Ebony Headgear
 					i(180915),	-- Ebony Death Shroud Hood
 					i(180914),	-- Fearstalker's Ebony Helm
@@ -806,12 +1176,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuest = 58443,	-- Continued Care of Kael'thas
 				qg = 161427,	-- Kael'thas Sunstrider
 				maps = { REVENDRETH },
-				qi = 174278,	-- Orders from the Tithelord (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Orders from the Tithelord
+						provider = { "i", 174278 },	-- Orders from the Tithelord
+						coord = { 51.0, 55.4, REVENDRETH },
+						cr = 161511,	-- Lord Blackbale
+					}),
+				},
 			}),
 			q(60145, {	-- Third Talon Vartox
 				sourceQuest = 57727,	-- Stonevigil Unrest
 				qg = 167381,	-- Baroness Draka
 				coord = { 56.3, 66.6, REVENDRETH },
+				groups = {
+					objective(1, {	-- 0/1 Third Talon Vartox slain
+						provider = { "n", 158361 },	-- Third Talon Vartox <Fist of The Tithelord>
+						coord = { 56.4, 69.0, REVENDRETH },
+					}),
+				},
 			}),
 			q(57729, {	-- To the Estate
 				sourceQuest = 60183,	-- After Them!
@@ -833,6 +1215,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 					{ 72.7, 37.6, REVENDRETH },	-- The Curator
 					{ 66.0, 28.9, REVENDRETH },	-- Forgotten Soul
 				},
+				groups = {
+					objective(2, {	-- 0/1 Guardsman Dorin found
+						provider = { "n", 161386 },	-- Guardsman Dorin
+						coord = { 65.0, 26.8, REVENDRETH },
+					}),
+					objective(3, {	-- 0/1 Watcher Emil found
+						provider = { "n", 160956 },	-- Watcher Emil
+						coord = { 72.6, 37.6, REVENDRETH },
+					}),
+				},
 			}),
 			q(58387, {	-- We Each Must Carry Our Own Sins
 				sourceQuests = {
@@ -850,6 +1242,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 45.3, 28.5, SINFALL_REACHES },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/5 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(62867, {	-- Return Lost Souls (10)
 				description = "Requires Renown 15.",
@@ -858,6 +1264,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 45.3, 28.5, SINFALL_REACHES },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/10 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(62868, {	-- Return Lost Souls (15)
 				description = "Requires Renown 24.",
@@ -866,6 +1286,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 45.3, 28.5, SINFALL_REACHES },
 				timeline = { ADDED_9_0_2_LAUNCH, REMOVED_9_1_5 },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/15 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(62869, {	-- Return Lost Souls (20)
 				description = "Requires Renown 32.",
@@ -873,6 +1307,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				qg = 164738,	-- Tenaval
 				coord = { 45.3, 28.5, SINFALL_REACHES },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/20 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 			q(65105, {	-- Return More Lost Souls
 				sourceQuest = 62869,	-- Return Lost Souls (20)
@@ -880,6 +1328,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 45.3, 28.5, SINFALL_REACHES },
 				timeline = { ADDED_9_1_5 },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/20 Rescue Souls from the Maw
+						providers = {
+							{ "n", 174440 },	-- Astarii Starseeker
+							{ "n", 174457 },	-- Denalan
+							{ "n", 174466 },	-- Ilthalaine
+							{ "n", 174474 },	-- Lost Soul
+							{ "n", 174456 },	-- Jandria
+							{ "n", 174465 },	-- Ferryn
+							{ "n", 174469 },	-- Anaris Windwood
+							{ "n", 174476 },	-- Lost Soul
+						},
+					}),
+				},
 			}),
 		}),
 	}),

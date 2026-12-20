@@ -12,6 +12,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				coord = { 13.9, 49.8, THE_AZURE_SPAN },
 				timeline = { ADDED_10_0_2_LAUNCH },
 				_drop = { "g" },	-- Drop Ultimate Battle-Training Stone
+				groups = {
+					objective(1, {	-- 0/1 Defeat Gwosh in a Pet battle
+						provider = { "n", 196206 },	-- Gwosh <Battle Pet>
+						coord = { 14.2, 47.6, THE_AZURE_SPAN },
+					}),
+				},
 			}),
 			q(70849, {	-- This Calls for a Specialist
 				sourceQuest = 70732,	-- A Practice Bout

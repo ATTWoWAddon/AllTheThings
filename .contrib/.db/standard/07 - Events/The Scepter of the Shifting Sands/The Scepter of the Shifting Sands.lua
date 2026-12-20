@@ -60,7 +60,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 				}),
 				q(8575, {	-- Azuregos's Magical Ledger
 					sourceQuest = 8555,	-- The Charge of the Dragonflights
-					provider = { "i", 20949 },	-- Magical Ledger
+					qs = 20949,	-- Magical Ledger (QS!)
 					qg = 15481,	-- Spirit of Azuregos
 					coord = { 57.0, 85.6, AZSHARA },
 					lvl = 60,
@@ -192,10 +192,8 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 				q(8598, {	-- rAnS0m
 					description = "The dirt is on an island waaaaaay south of Tanaris. You'll need to speak to Meridith to get a buff to swim fast enough to reach the island without dying to Fatigue.",
 					sourceQuest = 8599,	-- Love Song for Narain
-					providers = {
-						{ "o", 180652 },	-- Freshly Dug Dirt
-						{ "i",  21029 },	-- Ransom Letter
-					},
+					provider = { "o", 180652 },	-- Freshly Dug Dirt
+					qi = 21029,	-- Ransom Letter (PQI!)
 					coord = { 59.4, 96.0, TANARIS },
 					lvl = 60,
 				}),
@@ -216,6 +214,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					groups = {
 						objective(1, {	-- 0/1 Narain's Scrying Goggles
 							provider = { "i", 20951 },	-- Narain's Scrying Goggles
+							cr = 11658,	-- Molten Giant
 						}),
 					},
 				}),

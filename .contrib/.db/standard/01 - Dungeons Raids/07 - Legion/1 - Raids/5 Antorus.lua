@@ -415,7 +415,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			n(QUESTS, {
 				q(48954, {	-- Blood of a Titan
-					provider = { "i", 152900 },	-- Blood of the Unmaker
+					qs = 152900,	-- Blood of the Unmaker (QS!)
 					timeline = { ADDED_7_3_0, REMOVED_8_0_1, ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END },
 					groups = { i(152901) },	-- Violet Spellwing (MOUNT!)
 				}),
@@ -552,7 +552,12 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							49076,	-- Antorus, the Burning Throne: Dark Passage (Mythic)
 						},
 						qg = 125512,	-- High Exarch Turalyon
-						qi = 152902,	-- Rune of Passage (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Rune of Passage
+								provider = { "i", 152902 },	-- Rune of Passage
+								cr = 124158,	-- Imonar the Soulhunter
+							}),
+						},
 					}),
 					q(49133, {	-- Antorus, the Burning Throne: The Heart of Argus (Normal)
 						description = "Finishing this quest will grant you immediate access to Aggramar on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
@@ -562,7 +567,12 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							49135,	-- Antorus, the Burning Throne: The Heart of Argus (Mythic)
 						},
 						qg = 125682,	-- Prophet Velen
-						qi = 152908,	-- Sigil of the Dark Titan (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Sigil of the Dark Titan
+								provider = { "i", 152908 },	-- Sigil of the Dark Titan
+								cr = 121975,	-- Aggramar
+							}),
+						},
 					}),
 				}),
 				Boss(WORLDBREAKER),
@@ -594,14 +604,24 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						description = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						altQuests = { 49076 },	-- Antorus, the Burning Throne: Dark Passage (Mythic)
 						qg = 125512,	-- High Exarch Turalyon
-						qi = 152906,	-- Rune of Passage (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Rune of Passage
+								provider = { "i", 152906 },	-- Rune of Passage
+								cr = 124158,	-- Imonar the Soulhunter
+							}),
+						},
 					}),
 					q(49134, {	-- Antorus, the Burning Throne: The Heart of Argus (Heroic)
 						description = "Finishing this quest will grant you immediate access to Aggramar on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						sourceQuests = { 49075 },	-- Antorus, the Burning Throne: Dark Passage (Heroic)
 						altQuests = { 49135 },	-- Antorus, the Burning Throne: The Heart of Argus (Mythic)
 						qg = 125682,	-- Prophet Velen
-						qi = 152909,	-- Sigil of the Dark Titan (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Sigil of the Dark Titan
+								provider = { "i", 152909 },	-- Sigil of the Dark Titan
+								cr = 121975,	-- Aggramar
+							}),
+						},
 					}),
 				}),
 				Boss(WORLDBREAKER),
@@ -622,13 +642,23 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					q(49076, {	-- Antorus, the Burning Throne: Dark Passage (Mythic)
 						description = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Mythic difficulty each week.\n",
 						qg = 125512,	-- High Exarch Turalyon
-						qi = 152907,	-- Rune of Passage (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Rune of Passage
+								provider = { "i", 152907 },	-- Rune of Passage
+								cr = 124158,	-- Imonar the Soulhunter
+							}),
+						},
 					}),
 					q(49135, {	-- Antorus, the Burning Throne: The Heart of Argus (Mythic)
 						description = "Finishing this quest will grant you immediate access to Aggramar on Mythic difficulty each week.\n",
 						sourceQuests = { 49076 },	-- Antorus, the Burning Throne: Dark Passage (Mythic)
 						qg = 125682,	-- Prophet Velen
-						qi = 152910,	-- Sigil of the Dark Titan (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Sigil of the Dark Titan
+								provider = { "i", 152910 },	-- Sigil of the Dark Titan
+								cr = 121975,	-- Aggramar
+							}),
+						},
 					}),
 				}),
 				Boss(WORLDBREAKER, {

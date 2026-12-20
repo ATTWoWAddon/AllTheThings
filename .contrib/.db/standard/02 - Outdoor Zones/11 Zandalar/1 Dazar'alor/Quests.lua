@@ -24,6 +24,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 									provider = { "n", 138706 },	-- Mission Command Table
 									coord = { 51.5, 99.5, DAZARALOR },	-- The Banshee's Wail Location
 									races = HORDE_ONLY,
+									qi = 165726,	-- Mission Report (PQI!)
 								}),
 							},
 						}),
@@ -32,6 +33,11 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.4, 62.6, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Inspect the Mission Command Table at The Great Seal
+									provider = { "n", 147244 },	-- Mission Command Table
+								}),
+							},
 						}),
 					}),
 					header(HEADERS.Item, 165804, {	-- Outpost Upgrade: Vulpera Hideaway
@@ -44,6 +50,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 									provider = { "n", 138704 },	-- Mission Command Table
 									coord = { 51.5, 99.5, DAZARALOR },	-- The Banshee's Wail Location
 									races = HORDE_ONLY,
+									qi = 165803,	-- Mission Report (PQI!)
 								}),
 							},
 						}),
@@ -64,6 +71,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 									provider = { "n", 138704 },	-- Mission Command Table
 									coord = { 51.5, 99.5, DAZARALOR },	-- The Banshee's Wail Location
 									races = HORDE_ONLY,
+									qi = 165752,	-- Mission Report (PQI!)
 								}),
 							},
 						}),
@@ -95,6 +103,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.4, 62.6, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Outpost claimed
+									provider = { "o", 293550 },	-- Horde Banner
+									coord = { 53.4, 77.5, STORMSONG_VALLEY },
+								}),
+							},
 						}),
 					}),
 					header(HEADERS.Item, 161482, {	-- Mudfisher Cove
@@ -118,6 +132,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.4, 62.6, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Outpost claimed
+									provider = { "o", 293297 },	-- Horde Banner
+									coord = { 61.8, 16.5, DRUSTVAR },
+								}),
+							},
 						}),
 						mi(2095, {	-- Wicker Defense
 							sourceQuests = { 52314 },	-- Mudfisher Cove
@@ -161,6 +181,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.4, 62.6, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Outpost claimed
+									provider = { "o", 292868 },	-- Horde Banner
+									coord = { 53.3, 63.2, TIRAGARDE_SOUND },
+								}),
+							},
 						}),
 						mi(2092, {	-- Spare Parts
 							sourceQuests = { 52222 },	-- Stonefist Watch
@@ -204,6 +230,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.4, 62.6, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Outpost claimed
+									provider = { "o", 293734 },	-- Horde Banner
+									coord = { 39.3, 68.2, STORMSONG_VALLEY },
+								}),
+							},
 						}),
 						mi(2093, {	-- Giant Slaying
 							sourceQuests = { 52777 },	-- Stonetusk Watch
@@ -247,6 +279,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.44, 62.67, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Outpost claimed
+									provider = { "o", 293121 },	-- Horde Banner
+									coord = { 66.1, 59.4, DRUSTVAR },
+								}),
+							},
 						}),
 						mi(2094, {	-- Nature Calls
 							sourceQuests = { 52276 },	-- Swiftwind Post
@@ -290,6 +328,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.4, 62.6, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Outpost claimed
+									provider = { "o", 293314 },	-- Horde Banner
+									coord = { 60.4, 25.4, STORMSONG_VALLEY },
+								}),
+							},
 						}),
 					}),
 					header(HEADERS.Item, 161121, {	-- The Wolf's Den
@@ -313,6 +357,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 							provider = { "n", 135691 },	-- Nathanos Blightcaller
 							coord = { 58.4, 62.6, ZULDAZAR },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Outpost claimed
+									provider = { "o", 292390 },	-- Horde Banner
+									coord = { 62.3, 13.5, TIRAGARDE_SOUND },
+								}),
+							},
 						}),
 						mi(1957, {	-- Wolves For The Den
 							sourceQuests = { 52127 },	-- Wolf's Den
@@ -359,10 +409,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 137818 },	-- Myxle "The Searat" Gutwrench
 				coord = { 44.9, 39.6, DAZARALOR },
 				races = HORDE_ONLY,
+				qi = 160267,	-- Tattered Pants (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Scrapped Cloth
+						provider = { "i", 160266 },	-- Scrapped Cloth
+					}),
 					h(ach(13056)),	-- Giving a Scrap (H)
-					i(160266),	-- Scrapped Cloth (QI!)
-					i(160267),	-- Tattered Pants (QI!)
 				},
 			}),
 			q(49122, {	-- A Port in Peril
@@ -382,7 +434,13 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 53.6, 9.4, DAZARALOR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(156839),	-- Pack of Pterrordax Snacks (QI!)
+					objective(1, {	-- 0/1 Pack of Pterrordax Snacks
+						providers = {
+							{ "i", 156839 },	-- Pack of Pterrordax Snacks
+							{ "o", 280984 },	-- Pack of Pterrordax Snacks
+						},
+						coord = { 52.3, 12.1, DAZARALOR },
+					}),
 				},
 			}),
 			q(47437, {	-- Competitive Devotion
@@ -393,12 +451,31 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 126564 },	-- Hexlord Raal
 				coord = { 40.8, 11.4, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Guardian of the Tombs slain
+						provider = { "n", 127072 },	-- Guardian of the Tombs
+						coord = { 40.8, 11.4, DAZARALOR },
+					}),
+					objective(2, {	-- 0/1 Guardian of the Rites slain
+						provider = { "n", 127073 },	-- Guardian of the Rites
+					}),
+					objective(3, {	-- 0/1 Guardian of the Dead slain
+						provider = { "n", 127074 },	-- Guardian of the Dead
+						coord = { 44.4, 16.2, DAZARALOR },
+					}),
+				},
 			}),
 			q(47442, {	-- Curse of Jani
 				sourceQuests = { 47441 },	-- Pests
 				provider = { "n", 126334 },	-- Jani
 				coord = { 35.4, 7.7, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Nokano bitten
+						provider = { "n", 127669 },	-- Nokano
+						coord = { 40.2, 19.0, DAZARALOR },
+					}),
+				},
 			}),
 			q(46929, {	-- Deterrent
 				sourceQuests = { 46926 },	-- Shakedown
@@ -406,8 +483,29 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 50.0, 84.9, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
-					i(160107),	-- Amani Head (QI!)
-					i(158898),	-- Sandfury Head (QI!)
+					objective(1, {	-- 0/6 Amani Head
+						providers = {
+							{ "i", 160107 },	-- Amani Head
+							{ "o", 268897 },	-- Ancient Gong
+						},
+						coord = { 56.2, 87.3, DAZARALOR },
+						cr = 120900,	-- Amani Warrior
+					}),
+					objective(2, {	-- 0/6 Sandfury Head
+						providers = {
+							{ "i", 158898 },	-- Sandfury Head
+							{ "o", 268897 },	-- Ancient Gong
+						},
+						coords = {
+							{ 46.4, 74.1, DAZARALOR },
+							{ 56.2, 87.3, DAZARALOR },
+						},
+						crs = {
+							121017,	-- Sandfury Axe Thrower <Sandfury Tribe>
+							130230,	-- Sandfury Dunerider
+							130242,	-- Sandfury Speaker <Sandfury Troll Ambassador>
+						},
+					}),
 					i(155305),	-- Golden City Greatcloak
 					i(155267),	-- Zanchuli Wristwraps
 					i(155268),	-- Rastari Vambraces
@@ -426,6 +524,10 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 46.0, 13.0, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Dregada slain
+						provider = { "n", 127079 },	-- Dregada
+						coord = { 43.8, 7.6, DAZARALOR },
+					}),
 					i(159102),	-- Raal's Spare Hexxer
 					i(159100),	-- Crimson Cultist Scepter
 					i(159099),	-- Pa'ku Adherent's Talons
@@ -441,6 +543,20 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 133050 },	-- Princess Talanji
 				coord = { 40.1, 69.4, HALL_OF_CHRONICLERS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Lieutenant Sekal questioned
+						provider = { "n", 122229 },	-- Enforcer Sekal
+						coord = { 50.0, 37.4, DAZARALOR },
+					}),
+					objective(3, {	-- 0/1 Bladeguard Gortok questioned
+						provider = { "n", 123243 },	-- Enforcer Gortok
+						coord = { 52.2, 37.6, DAZARALOR },
+					}),
+					objective(4, {	-- 0/1 Lieutenant Dakanji questioned
+						provider = { "n", 122231 },	-- Enforcer Dakanji
+						coord = { 54.4, 35.8, DAZARALOR },
+					}),
+				},
 			}),
 			q(48454, {	-- Evidence of Evil
 				sourceQuests = { 48452 },	-- The Red Market
@@ -464,8 +580,11 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 126560 },	-- Wardruid Loti
 				coord = { 45.0, 23.9, DAZARALOR },
 				races = HORDE_ONLY,
+				qi = 152627,	-- Loti's Totem (PQI!)
 				groups = {
-					i(152627),	-- Loti's Totem (QI!)
+					objective(1, {	-- 0/9 Crimson Cultist slain
+						provider = { "n", 138249 },	-- Crimson Cultist
+					}),
 				},
 			}),
 			q(47439, {	-- Gonk, Lord of the Pack
@@ -475,6 +594,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 42.4, 9.00, DAZARALOR },
 				races = HORDE_ONLY,
 				DisablePartySync = true,
+				groups = {
+					objective(1, {	-- 0/1 Bargain with Gonk
+						provider = { "n", 127444 },	-- Gonk
+						coord = { 48.2, 32.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49421, {	-- Hunting Zul
 				sourceQuests = {	-- one or the other
@@ -503,6 +628,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 122320 },	-- Bladeguard Kaja
 				coord = { 49.9, 31.6, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pterrordax mounted
+						provider = { "n", 122347 },	-- Pterrordax
+						coord = { 58.0, 19.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49917, {	-- Kaja'mite? Kaja'must!
 				sourceQuests = { 49310 },	-- The Prophet's Ploy
@@ -527,6 +658,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 134346 },	-- Toki
 				coord = { 56.3, 91.5, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Toki
+						provider = { "n", 134346 },	-- Toki
+						coord = { 56.2, 91.6, DAZARALOR },
+					}),
+				},
 			}),
 			q(47521, {	-- Midnight in the Garden of the Loa
 				sourceQuests = {
@@ -536,12 +673,34 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 133324 },	-- Hexlord Raal
 				coord = { 42.5, 9.5, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride Ata the Winglord
+						provider = { "n", 127414 },	-- Ata the Winglord
+						coord = { 42.4, 9.8, DAZARALOR },
+					}),
+				},
 			}),
 			q(48405, {	-- Mista Nice
 				sourceQuests = { 48404 },	-- The Scamps
 				provider = { "n", 125312 },	-- Scrollsage Rooka
 				coord = { 55.9, 88.8, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Track down Lair of the Scamps
+						providers = {
+							{ "n", 126003 },	-- Orphan Tak <The Scamps>
+							{ "n", 126004 },	-- Orphan Tik <The Scamps>
+							{ "n", 126005 },	-- Orphan Toe <The Scamps>
+							{ "n", 125996 },	-- Mista Nice <Street Shaman>
+						},
+						coords = {
+							{ 50.4, 89.0, DAZARALOR },
+							{ 50.4, 81.8, DAZARALOR },
+							{ 58.6, 90.6, DAZARALOR },
+							{ 57.2, 87.6, DAZARALOR },
+						},
+					}),
+				},
 			}),
 			q(49768, {	-- Nesingwary's Trek
 				sourceQuests = {
@@ -562,11 +721,37 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 126564 },	-- Hexlord Raal
 				coord = { 42.5, 9.30, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride Ata the Winglord
+						provider = { "n", 127414 },	-- Ata the Winglord
+						coord = { 42.4, 9.8, DAZARALOR },
+					}),
+					objective(2, {	-- 0/1 Bargain with Pa'ku
+						provider = { "n", 127377 },	-- Pa'ku <Lord of Winds>
+						coord = { 71.4, 49.2, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Jump off the cliff
+						providers = {
+							{ "n", 127512 },	-- Pterrordax
+							{ "n", 144161 },	-- Pterrordax
+						},
+						coords = {
+							{ 71.4, 49.0, ZULDAZAR },
+							{ 71.0, 49.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(47441, {	-- Pests
 				provider = { "n", 127665 },	-- Nokano
 				coord = { 40.2, 19.0, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Thieving Snapper slain
+						provider = { "n", 126331 },	-- Thieving Snapper
+						coord = { 40.2, 19.2, DAZARALOR },
+					}),
+				},
 			}),
 			q(47438, {	-- Picking a Side
 				sourceQuests = { 47422 },	-- Dire Situation
@@ -579,12 +764,33 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 126560 },	-- Wardruid Loti
 				coord = { 46.2, 19.1, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Bloodraged Pterrordax slain
+						provider = { "n", 126618 },	-- Bloodraged Pterrordax
+						coord = { 43.2, 20.6, DAZARALOR },
+					}),
+				},
 			}),
 			q(46927, {	-- Punishment of Tal'aman
 				sourceQuests = { 46846 },	-- The Word of Zul
 				provider = { "n", 126684 },	-- Yazma
 				coord = { 50.0, 84.9, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Amani Disciple defeated
+						providers = {
+							{ "n", 120946 },	-- Disciple of Akil'zon
+							{ "n", 120949 },	-- Disciple of Nalorakk
+							{ "n", 120950 },	-- Disciple of Jan'alai
+							{ "n", 120951 },	-- Disciple of Halazzi
+						},
+						coords = {
+							{ 56.0, 86.8, DAZARALOR },
+							{ 56.2, 86.8, DAZARALOR },
+							{ 56.0, 87.0, DAZARALOR },
+						},
+					}),
+				},
 			}),
 			q(46928, {	-- Punishment of Tal'farrak
 				sourceQuests = { 46926 },	-- Shakedown
@@ -592,7 +798,14 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 50.0, 84.9, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152184),	-- Tongue of Gahz'ragon (QI!)
+					objective(1, {	-- 0/3 Tongue of Gahz'ragon
+						providers = {
+							{ "i", 152184 },	-- Tongue of Gahz'ragon
+							{ "o", 268897 },	-- Ancient Gong
+						},
+						coord = { 56.2, 87.3, DAZARALOR },
+						cr = 120850,	-- Gahz'ragon <Spawn of Gahz'rilla>
+					}),
 				},
 			}),
 			q(47518, {	-- Raal
@@ -607,6 +820,10 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 39.4, 13.8, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Crazzak the Heretic slain
+						provider = { "n", 124652 },	-- Crazzak the Heretic <Disciple of Yazma>
+						coord = { 43.6, 7.4, DAZARALOR },
+					}),
 					i(158399),	-- Rastari Wargreaves
 					i(158400),	-- Zanchuli Leggings
 					i(158401),	-- Torcalin Breeches
@@ -625,6 +842,16 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 					{ 50.0, 46.1, DAZARALOR },
 				},
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride Enforcer's Pterrordax to the Throne
+						provider = { "n", 135438 },	-- Enforcer's Pterrordax
+						coord = { 50.0, 82.2, DAZARALOR },
+					}),
+					objective(2, {	-- 0/1 Speak with Princess Talanji
+						provider = { "n", 135440 },	-- Princess Talanji
+						coord = { 48.8, 44.6, DAZARALOR },
+					}),
+				},
 			}),
 			q(47915, {	-- Rescuing the Taken
 				sourceQuests = { 47509 },	-- Terrace of the Chosen
@@ -632,7 +859,11 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 42.6, 21.4, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156923),	-- Fetish of Loti (QI!)
+					objective(1, {	-- 0/1 Fetish of Loti
+						provider = { "i", 156923 },	-- Fetish of Loti
+						coord = { 43.2, 18.0, DAZARALOR },
+						cr = 133297,	-- Hexmother Kala <Fallen Shadra Priestess>
+					}),
 				},
 			}),
 			q(47434, {	-- Restraining Order
@@ -640,12 +871,24 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 126560 },	-- Wardruid Loti
 				coord = { 46.2, 19.1, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Pterrordax Hatchling shoo'd
+						provider = { "n", 126611 },	-- Pterrordax Hatchling
+						coord = { 43.6, 19.0, DAZARALOR },
+					}),
+				},
 			}),
 			q(58582, {	-- Return of the Black Prince
 				description = "Automatically granted.",
 				provider = { "o", 369894 },	-- Urgent Missive
 				coord = { 58.5, 62.6, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Valeera Sanguinar
+						provider = { "n", 161458 },	-- Valeera Sanguinar
+						coord = { 84.8, 34.0, STORMWIND_CITY },
+					}),
+				},
 			}),
 			q(50881, {	-- Royal Report
 				sourceQuests = {
@@ -696,6 +939,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 135691 },	-- Nathanos Blightcaller
 				coord = { 58.4, 62.6, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Captain Rez'okun to set sail
+						provider = { "n", 123000 },	-- Captain Rez'okun
+						coord = { 44.6, 95.4, DAZARALOR },
+					}),
+				},
 			}),
 			q(49758, {	-- Send the Signal!
 				sourceQuests = {
@@ -705,6 +954,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 140590 },	-- Captain Grez'ko
 				coord = { 46.1, 94.5, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Take the Fleet Scout to the far island.
+						provider = { "n", 140566 },	-- Fleet Scout <Breath of Pa'ku>
+						coord = { 55.8, 75.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(57198, {	-- Sense of Obligation
 				sourceQuests = {
@@ -720,12 +975,27 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 135441 },	-- Zolani
 				coord = { 50.0, 85.0, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Dockside Thugs slain
+						providers = {
+							{ "n", 120843 },	-- Amani Thug
+							{ "n", 125458 },	-- Gurubashi Thug
+							{ "n", 125460 },	-- Sandfury Thug
+						},
+						coord = { 57.2, 58.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(46931, {	-- Speaker of the Horde
 				sourceQuests = { 46930 },	-- Rastakhan
 				provider = { "n", 120740 },	-- King Rastakhan
 				coord = { 50.0, 42.8, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Summon the Horde
+						provider = { "n", 121000 },	-- Horde Banner
+					}),
+				},
 			}),
 			q(49488, {	-- Tal'gurub
 				sourceQuests = { 49615 },	-- Trust of a King
@@ -789,6 +1059,11 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 136683 },	-- Trade Prince Gallywix
 				coord = { 58.4, 62.6, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Mogul Razdunk slain
+						provider = { "n", 129232 },	-- Mogul Razdunk
+					}),
+				},
 			}),
 			q(50835, {	-- The Port of Zandalar
 				sourceQuests = { 47514 },	-- Zuldazar
@@ -803,7 +1078,15 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 44.3, 82.1, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152461),	-- Dark Fetishes (QI!)
+					objective(1, {	-- 0/3 Dark Fetishes
+						provider = { "i", 152461 },	-- Dark Fetishes
+						coord = { 42.4, 83.8, DAZARALOR },
+						cr = 126153,	-- Crimson Cultist
+					}),
+					objective(2, {	-- 0/1 Chalice of Calling destroyed
+						provider = { "o", 273454 },	-- Chalice of Calling
+						coord = { 43.0, 83.3, DAZARALOR },
+					}),
 				},
 			}),
 			q(48404, {	-- The Scamps
@@ -811,6 +1094,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 125312 },	-- Scrollsage Rooka
 				coord = { 55.9, 88.8, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Street Scamp stopped
+						provider = { "n", 126034 },	-- Street Scamp
+						coord = { 49.4, 89.8, DAZARALOR },
+					}),
+				},
 			}),
 			q(56030, {	-- The Warchief's Order
 				description = "If not encountered the regular way, this can be obtained via party sync. You need to sync with a character has not yet started BFA. You then need to pick up the quest A Dying World and run it again. Continue up to and finish the quest Infusing the Heart. Then this quest should pop up for you.",
@@ -833,8 +1122,27 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 126684 },	-- Yazma
 				coord = { 50.0, 84.7, DAZARALOR },
 				races = HORDE_ONLY,
+				qi = 152101,	-- The Word of Zul (PQI!)
 				groups = {
-					i(152101),	-- The Word of Zul (QI!)
+					objective(1, {	-- 0/1 Show Nokali the message
+						provider = { "n", 125485 },	-- Nokali the Scarred <Master of Messages>
+						coord = { 51.4, 90.8, DAZARALOR },
+					}),
+					objective(2, {	-- 0/1 Show Volkini the message
+						provider = { "n", 125489 },	-- Doomsayer Volkini <Zul Loyalist>
+						coord = { 53.8, 91.0, DAZARALOR },
+					}),
+					objective(3, {	-- 0/1 Show Dockmaster Cobo the message
+						provider = { "n", 126009 },	-- Dockmaster Cobo
+						coord = { 45.2, 79.8, DAZARALOR },
+					}),
+					objective(4, {	-- 0/20 Concerned Merchant slain
+						provider = { "n", 125881 },	-- Concerned Merchant
+					}),
+					objective(5, {	-- 0/1 Nalu'kana slain
+						provider = { "n", 130196 },	-- Nalu'kana
+						coord = { 51.6, 91.4, DAZARALOR },
+					}),
 				},
 			}),
 			q(51101, {	-- The Wounded King
@@ -856,6 +1164,11 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				races = HORDE_ONLY,
 				isBreadcrumb = true,	-- for "We Need Each Other"
 				u = REMOVED_FROM_GAME,
+				groups = {
+					objective(1, {	-- 0/1 Silithus Portal Stone
+						provider = { "i", 159671 },	-- Silithus Portal Stone
+					}),
+				},
 			}),
 			q(54042, {	-- Trouble in Darkshore
 				provider = { "n", 149471 },	-- Dark Ranger Velonara
@@ -889,12 +1202,31 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				},
 				coord = { 39.4, 13.8, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Eyes and Ears of Yazma slain
+						providers = {
+							{ "n", 123341 },	-- Eye of Yazma
+							{ "n", 123342 },	-- Ear of Yazma
+							{ "n", 124608 },	-- Ear of Yazma
+						},
+						coords = {
+							{ 46.0, 13.6, DAZARALOR },
+							{ 45.2, 15.0, DAZARALOR },
+						},
+					}),
+				},
 			}),
 			q(46957, {	-- Welcome to Zuldazar
 				sourceQuest = 50769,	-- The Stormwind Extraction
 				provider = { "n", 132332 },	-- Princess Talanji
 				coord = { 57.9, 62.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Follow Princess Talanji
+						provider = { "n", 132661 },	-- Princess Talanji
+						coord = { 58.0, 62.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(52131, {	-- We Need Each Other
 				sourceQuests = {
@@ -932,6 +1264,17 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 124629 },	-- Kaza'jin the Wavebinder
 				coord = { 42.6, 21.4, DAZARALOR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Zanchuli traitors slain
+						providers = {
+							{ "n", 123339 },	-- Zanchuli Betrayer
+							{ "n", 124619 },	-- Zanchuli Backstabber
+							{ "n", 139552 },	-- Zanchuli Beserker
+							{ "n", 124549 },	-- Zulian Inquisitor
+							{ "n", 124658 },	-- Zanchuli Beserker
+						},
+					}),
+				},
 			}),
 			q(47514, {	-- Zuldazar
 				-- "we need each other" did not pop up at all during my playthrough on April 11, 2021	-- unsure if it has specific requirements/if it's a breadcrumb/if it was removed
@@ -961,6 +1304,10 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
 				groups = {
+					objective(2, {	-- 0/1 Meet with Princess Talanji
+						provider = { "n", 120904 },	-- Princess Talanji
+						coord = { 43.0, 86.0, NAZMIR },
+					}),
 					i(179383),	-- Royal Zandalari Pendant
 				},
 			}),
@@ -970,6 +1317,10 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 51.8, 11.9, DAZARALOR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Hexlord Raal
+						provider = { "n", 126564 },	-- Hexlord Raal <Zanchuli Council>
+						coord = { 40.8, 11.4, DAZARALOR },
+					}),
 					i(155246),	-- Jambani Grips
 					i(155266),	-- Jambani Waistwrap
 					i(155247),	-- Rastari Gauntlets
@@ -1008,6 +1359,18 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				coord = { 58.4, 62.9, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Captain Dawnsail found
+						provider = { "n", 154895 },	-- Captain Dawnsail
+						coord = { 29.0, 44.8, NAZJATAR },
+					}),
+					objective(2, {	-- 0/1 Captain Holgresh found
+						provider = { "n", 154897 },	-- Captain Holgresh
+						coord = { 59.4, 18.0, NAZJATAR },
+					}),
+					objective(3, {	-- 0/1 Captain Jalazko found
+						provider = { "n", 154898 },	-- Captain Jalazko
+						coord = { 83.6, 33.0, NAZJATAR },
+					}),
 					follower(1182),	-- Dread-Admiral Tattersail
 				},
 			}),
@@ -1028,6 +1391,12 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				provider = { "n", 136683 },	-- Trade Prince Gallywix
 				coord = { 58.5, 62.6, THE_GREAT_SEAL },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Gazlowe
+						provider = { "n", 151138 },	-- Gazlowe
+						coord = { 50.2, 99.0, DAZARALOR },
+					}),
+				},
 			}),
 			q(75874, {	-- Time to Fly
 				description = "Reaching Level 30 will make this quest pop up.",

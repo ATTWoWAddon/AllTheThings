@@ -124,6 +124,12 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Lindsay
+								provider = { "n", 65651 },	-- Lindsay <Master Pet Tamer>
+								coord = { 33.2, 52.6, REDRIDGE_MOUNTAINS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -513,7 +519,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 			q(26519, {	-- He Who Controls the Ettins
 				description = "Once obtained, the Quest has to be completed. It can't be abandoned.",
 				sourceQuest = 26512,	-- Tuning the Gnomecorder
-				provider = { "i", 58898 },	-- Dirt-Stained Scroll (QS!)
+				qs = 58898,	-- Dirt-Stained Scroll (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = {
@@ -797,9 +803,9 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				sourceQuest = 94,	-- A Watchful Eye
 				providers = {
 					{ "o",   31 },	-- Old Lion Statue
-					{ "i", 1083 },	-- Glyph of Azora (QI!)
 					{ "o",   76 },	-- An Empty Jar
 				},
+				qi = 1083,	-- Glyph of Azora (PQI!)
 				coord = { 84.3, 46.9, REDRIDGE_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1360,10 +1366,8 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				},
 			}),
 			q(178, {	-- Theocritus' Retrieval
-				providers = {
-					{ "i", 1962 },	-- Glowing Shadowhide Pendant (QS!)
-					{ "i", 1956 },	-- Faded Shadowhide Pendant (PQI!)
-				},
+				qs = 1962,	-- Glowing Shadowhide Pendant (QS!)
+				qi = 1956,	-- Faded Shadowhide Pendant (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
@@ -1605,6 +1609,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 					}),
 					objective(2, {	-- Blackrock Invasion Plans
 						provider = { "i", 58937 },	-- Blackrock Invasion Plans (QI!)
+						cr = 518,	-- Yowler
 					}),
 					i(60703),	-- Escalation Britches
 					i(60705),	-- Legguards of Invasion

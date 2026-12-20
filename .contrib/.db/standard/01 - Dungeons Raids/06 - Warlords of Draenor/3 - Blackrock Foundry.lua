@@ -726,14 +726,30 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 							37031,	-- Sigil of the Black Hand (Mythic)
 						},
 						qgs = 87225,	-- Goraluk Anvilcrack
-						qis = {
-							118382,	-- Ember of the Mountain (QI!)
-							118383,	-- Heart of Stone (QI!)
-							118384,	-- Sliver of Iron (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Ember of the Mountain
+								provider = { "i", 118382 },	-- Ember of the Mountain
+								crs = {
+									76806,	-- Heart of the Mountain
+									76809,	-- Foreman Feldspar
+								},
+							}),
+							objective(2, {	-- 0/4 Heart of Stone
+								provider = { "i", 118383 },	-- Heart of Stone
+								cr = 77692,	-- Kromog <Legend of the Mountain>
+							}),
+							objective(3, {	-- 0/4 Sliver of Iron
+								provider = { "i", 118384 },	-- Sliver of Iron
+								crs = {
+									77231,	-- Enforcer Sorka
+									77477,	-- Marak the Blooded
+									77557,	-- Admiral Gar'an
+								},
+							}),
 						},
 					}),
 					q(37553, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120277 },	-- Essence of the Iron Conqueror
+						qs = 120277,	-- Essence of the Iron Conqueror (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -756,7 +772,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37540, {	-- Essence of the Iron Conqueror
-						provider = { "i", 119310 },	-- ITEM
+						qs = 119310,	-- ITEM (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -779,7 +795,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37555, {	-- Essence of the Iron Protector
-						provider = { "i", 120279 },	-- Essence of the Iron Protector
+						qs = 120279,	-- Essence of the Iron Protector (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -802,7 +818,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37543, {	-- Essence of the Iron Protector
-						provider = { "i", 119323 },	-- Essence of the Iron Protector
+						qs = 119323,	-- Essence of the Iron Protector (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -825,7 +841,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37554, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120278 },	-- Essence of the Iron Vanquisher
+						qs = 120278,	-- Essence of the Iron Vanquisher (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -848,7 +864,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37541, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 119316 },	-- Essence of the Iron Vanquisher
+						qs = 119316,	-- Essence of the Iron Vanquisher (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -913,14 +929,30 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						description = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						altQuests = { 37031 },	-- Sigil of the Black Hand (Mythic)
 						qg = 87225,	-- Goraluk Anvilcrack
-						qis = {
-							118387,	-- Ember of the Mountain (QI!)
-							118386,	-- Heart of Stone (QI!)
-							118385,	-- Sliver of Iron (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Ember of the Mountain
+								provider = { "i", 118387 },	-- Ember of the Mountain
+								crs = {
+									76806,	-- Heart of the Mountain
+									76809,	-- Foreman Feldspar
+								},
+							}),
+							objective(2, {	-- 0/4 Heart of Stone
+								provider = { "i", 118386 },	-- Heart of Stone
+								cr = 77692,	-- Kromog <Legend of the Mountain>
+							}),
+							objective(3, {	-- 0/4 Sliver of Iron
+								provider = { "i", 118385 },	-- Sliver of Iron
+								crs = {
+									77231,	-- Enforcer Sorka
+									77477,	-- Marak the Blooded
+									77557,	-- Admiral Gar'an
+								},
+							}),
 						},
 					}),
 					q(37557, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120280 },	-- Essence of the Iron Conqueror
+						qs = 120280,	-- Essence of the Iron Conqueror (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -943,7 +975,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37551, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120206 },	-- Essence of the Iron Conqueror
+						qs = 120206,	-- Essence of the Iron Conqueror (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -966,7 +998,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37559, {	-- Essence of the Iron Protector
-						provider = { "i", 120281 },	-- Essence of the Iron Protector
+						qs = 120281,	-- Essence of the Iron Protector (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -989,7 +1021,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37547, {	-- Essence of the Iron Protector
-						provider = { "i", 120207 },	-- Essence of the Iron Protector
+						qs = 120207,	-- Essence of the Iron Protector (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1012,7 +1044,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37558, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120282 },	-- Essence of the Iron Vanquisher
+						qs = 120282,	-- Essence of the Iron Vanquisher (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1035,7 +1067,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37549, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120208 },	-- Essence of the Iron Vanquisher
+						qs = 120208,	-- Essence of the Iron Vanquisher (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1104,14 +1136,30 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					q(37031, {	-- Sigil of the Black Hand (Mythic)
 						description = "The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Mythic difficulty each week.",
 						qg = 87225,	-- Goraluk Anvilcrack
-						qis = {
-							118390,	-- Ember of the Mountain (QI!)
-							118389,	-- Heart of Stone (QI!)
-							118388,	-- Sliver of Iron (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Ember of the Mountain
+								provider = { "i", 118390 },	-- Ember of the Mountain
+								crs = {
+									76806,	-- Heart of the Mountain
+									76809,	-- Foreman Feldspar
+								},
+							}),
+							objective(2, {	-- 0/4 Heart of Stone
+								provider = { "i", 118389 },	-- Heart of Stone
+								cr = 77692,	-- Kromog <Legend of the Mountain>
+							}),
+							objective(3, {	-- 0/4 Sliver of Iron
+								provider = { "i", 118388 },	-- Sliver of Iron
+								crs = {
+									77231,	-- Enforcer Sorka
+									77477,	-- Marak the Blooded
+									77557,	-- Admiral Gar'an
+								},
+							}),
 						},
 					}),
 					q(37560, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120283 },	-- Essence of the Iron Conqueror
+						qs = 120283,	-- Essence of the Iron Conqueror (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1134,7 +1182,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37552, {	-- Essence of the Iron Conqueror
-						provider = { "i", 120209 },	-- Essence of the Iron Conqueror
+						qs = 120209,	-- Essence of the Iron Conqueror (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1157,7 +1205,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37562, {	-- Essence of the Iron Protector
-						provider = { "i", 120284 },	-- Essence of the Iron Protector
+						qs = 120284,	-- Essence of the Iron Protector (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1180,7 +1228,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37548, {	-- Essence of the Iron Protector
-						provider = { "i", 120210 },	-- Essence of the Iron Protector
+						qs = 120210,	-- Essence of the Iron Protector (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1203,7 +1251,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37561, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120285 },	-- Essence of the Iron Vanquisher
+						qs = 120285,	-- Essence of the Iron Vanquisher (QS!)
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types
@@ -1226,7 +1274,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37550, {	-- Essence of the Iron Vanquisher
-						provider = { "i", 120211 },	-- Essence of the Iron Vanquisher
+						qs = 120211,	-- Essence of the Iron Vanquisher (QS!)
 						races = HORDE_ONLY,
 						repeatable = true,
 						_drop = { "g" },	-- API lists all 3 token types

@@ -326,10 +326,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7499, {	-- Codex of Defense
-					providers = {
-						{ "i", 18357 },	-- Codex of Defense
-						{ "n", 14383 },	-- Lorekeeper Kildrath
-					},
+					provider = { "n", 14383 },	-- Lorekeeper Kildrath
+					qs = 18357,	-- Codex of Defense (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { WARRIOR },
@@ -512,10 +510,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					lvl = 54,
 				}),
 				q(7505, {	-- Frost Shock and You
-					providers = {
-						{ "i", 18363 },	-- Frost Shock and You
-						{ "n", 14381 },	-- Lorekeeper Javon
-					},
+					provider = { "n", 14381 },	-- Lorekeeper Javon
+					qs = 18363,	-- Frost Shock and You (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					-- #if BEFORE TBC
@@ -528,10 +524,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7498, {	-- Garona: A Study on Stealth and Treachery
-					providers = {
-						{ "i", 18356 },	-- Garona: A Study on Stealth and Treachery
-						{ "n", 14383 },	-- Lorekeeper Kildrath
-					},
+					provider = { "n", 14383 },	-- Lorekeeper Kildrath
+					qs = 18356,	-- Garona: A Study on Stealth and Treachery (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { ROGUE },
@@ -543,10 +537,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7502, {	-- Harnessing Shadows
-					providers = {
-						{ "i", 18360 },	-- Harnessing Shadows
-						{ "n", 14382 },	-- Lorekeeper Mykos
-					},
+					provider = { "n", 14382 },	-- Lorekeeper Mykos
+					qs = 18360,	-- Harnessing Shadows (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { WARLOCK },
@@ -556,10 +548,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7504, {	-- Holy Bologna: What the Light Won't Tell You
-					providers = {
-						{ "i", 18362 },	-- Holy Bologna: What the Light Won't Tell You
-						{ "n", 14381 },	-- Lorekeeper Javon
-					},
+					provider = { "n", 14381 },	-- Lorekeeper Javon
+					qs = 18362,	-- Holy Bologna: What the Light Won't Tell You (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { PRIEST },
@@ -714,6 +704,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					groups = {
 						objective(1, {	-- 0/1 Book of Incantations
 							provider = { "i", 18261 },	-- Book of Incantations
+							cr = 14354,	-- Pusillin
 						}),
 						i(18410),	-- Sprinter's Sword
 						i(18411),	-- Spry Boots
@@ -727,6 +718,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					groups = {
 						objective(1, {	-- 0/1 Book of Incantations
 							provider = { "i", 18261 },	-- Book of Incantations
+							cr = 14354,	-- Pusillin
 						}),
 					},
 				}),
@@ -760,10 +752,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7500, {	-- The Arcanist's Cookbook
-					providers = {
-						{ "i", 18358 },	-- The Arcanist's Cookbook
-						{ "n", 14383 },	-- Lorekeeper Kildrath
-					},
+					provider = { "n", 14383 },	-- Lorekeeper Kildrath
+					qs = 18358,	-- The Arcanist's Cookbook (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { MAGE },
@@ -800,10 +790,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					},
 				}),
 				q(7506, {	-- The Emerald Dream...
-					providers = {
-						{ "i", 18364 },	-- The Emerald Dream
-						{ "n", 14381 },	-- Lorekeeper Javon
-					},
+					provider = { "n", 14381 },	-- Lorekeeper Javon
+					qs = 18364,	-- The Emerald Dream (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { DRUID },
@@ -896,10 +884,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					}},
 				}),
 				q(7503, {	-- The Greatest Race of Hunters
-					providers = {
-						{ "i", 18361 },	-- The Greatest Race of Hunters
-						{ "n", 14382 },	-- Lorekeeper Mykos
-					},
+					provider = { "n", 14382 },	-- Lorekeeper Mykos
+					qs = 18361,	-- The Greatest Race of Hunters (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { HUNTER },
@@ -923,10 +909,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					isBreadcrumb = true,
 				}),
 				q(7501, {	-- The Light and How To Swing It
-					providers = {
-						{ "i", 18359 },	-- The Light and How to Swing It
-						{ "n", 14382 },	-- Lorekeeper Mykos
-					},
+					provider = { "n", 14382 },	-- Lorekeeper Mykos
+					qs = 18359,	-- The Light and How to Swing It (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = CAPITAL_GARDENS_MAPS,
 					classes = { PALADIN },
@@ -1011,7 +995,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					-- #if BEFORE 4.0.3
 					groups = {
 						objective(1, {	-- 0/1 Gauntlet of Gordok Might
-							provider = { "i", 18336 },	-- Gauntlet of Gordok Might
+							providers = {
+								{ "i", 18336 },	-- Gauntlet of Gordok Might
+								{ "o", 179545 },	-- The Prince's Chest
+							},
+							description = "In the corner of the room that the Prince is in, next to the bookshelves, there is a small chest on the ground that contains the gauntlet. You must kill the Prince in order for the chest to be interactable.",
 						}),
 						i(18367),	-- Gordok's Gauntlets
 						i(18368),	-- Gordok's Gloves
@@ -1199,7 +1187,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 									"This key is required to enter the Gordok Commons and Capital Gardens.",
 									-- #endif
 							}),
-							i(18261),	-- Book of Incantations
 							i(207297, {	-- Grimoire of the Felblaze Imp (CI!)
 								timeline = { ADDED_10_1_5 },
 							}),
@@ -1268,10 +1255,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 							objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 								questID = 8967,	-- The Left Piece of Lord Valthalak's Amulet [WARLOCK, DRUID]
 								provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+								crs = {
+									16080,	-- Mor Grayhoof
+									16118,	-- Kormok
+								},
 							}),
 							objective(2, {	-- 0/1 Right Piece of Lord Valthalak's Amulet
 								questID = 8990,	-- The Right Piece of Lord Valthalak's Amulet [WARRIOR, ROGUE]
 								provider = { "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+								crs = {
+									16080,	-- Mor Grayhoof
+									16097,	-- Isalien
+									16101,	-- Jarien
+									16118,	-- Kormok
+								},
 							}),
 							i(22315),	-- Hammer of Revitalization
 							i(22314),	-- Huntsman's Harpoon
@@ -1746,10 +1743,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					e(410, {	-- Prince Tortheldrin
 						creatureID = 11486,
 						groups = {
-							i(18336, {	-- Gauntlet of Gordok Might
-								description = "In the corner of the room that the Prince is in, next to the bookshelves, there is a small chest on the ground that contains the gauntlet. You must kill the Prince in order for the chest to be interactable.",
-								provider = { "o", 179545 },	-- The Prince's Chest
-							}),
 							i(18392),	-- Distracting Dagger
 							i(18396),	-- Mind Carver
 							i(18376),	-- Timeworn Mace

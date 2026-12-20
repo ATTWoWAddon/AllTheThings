@@ -224,6 +224,9 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 48.2, 86.6, NETHERSTORM },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					groups = {
+						objective(1, {	-- 0/1 Information Gathering
+							provider = { "i", 28607 },	-- Sunfury Disguise
+						}),
 						i(30383),	-- Belt of the Sage
 						i(30386),	-- Bloodguard's Greaves
 						i(30384),	-- Brightdawn Bracers
@@ -411,6 +414,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10973, {	-- A Thousand Worlds
 					qg = 20448,	-- Commander Ameer
 					minReputation = { FACTION_THE_CONSORTIUM, REVERED },
+					groups = {
+						objective(1, {	-- 0/5 Ethereum Prison Key
+							provider = { "i", 29460 },	-- Ethereum Prison Key
+						}),
+					},
 				}),
 				q(10308, {	-- Another Heap of Ethereals
 					description = "Gives reputation through Exalted.",
@@ -418,6 +426,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 19880,	-- Nether-Stalker Khay'ji
 					coord = { 32.4, 64.2, NETHERSTORM },
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Zaxxis Insignia
+							provider = { "i", 29209 },	-- Zaxxis Insignia
+							crs = {
+								18875,	-- Zaxxis Raider
+								19641,	-- Warp-Raider Nesaad
+								19642,	-- Zaxxis Stalker
+								20772,	-- Netherock
+							},
+						}),
+					},
 				}),
 				q(10972, {	-- Ethereum Prisoner I.D. Catalogue
 					sourceQuest = 10971,	-- Ethereum Secrets
@@ -431,6 +450,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10970,	-- A Mission of Mercy
 					qg = 20448,	-- Commander Ameer
 					coord = { 59.5, 32.4, NETHERSTORM },
+					groups = {
+						objective(1, {	-- 0/1 Ethereum Prisoner I.D. Tag
+							provider = { "i", 31957 },	-- Ethereum Prisoner I.D. Tag
+							coord = { 54.6, 40.0, NETHERSTORM },
+							cr = 20520,	-- Ethereum Prisoner
+						}),
+					},
 				}),
 				q(10969, {	-- Seek Out Ameer
 					qg = 22899,	-- Protectorate Advisor Rahim
@@ -443,7 +469,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20448,	-- Commander Ameer
 					coord = { 59.5, 32.4, NETHERSTORM },
 					maps = { BLADES_EDGE_MOUNTAINS },
+					qi = 31994,	-- Ethereum Key Tablet - Alpha (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Evidence from Alpha
+							provider = { "i", 32061 },	-- Evidence from Alpha
+							coord = { 51.2, 11.6, BLADES_EDGE_MOUNTAINS },
+							cr = 20889,	-- Ethereum Prisoner (Group Energy Ball)
+						}),
 						i(32064),	-- Protectorate Treasure Cache
 					},
 				}),
@@ -502,6 +534,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					provider = { "o", 183770 },	-- B'naar Control Console
 					coord = { 23.2, 68.2, NETHERSTORM },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
+					qi = 28580,	-- B'naar Console Transcription (PQI!)
 				}),
 				q(10409, {	-- Deathblow to the Legion
 					sourceQuest = 10410,	-- Ishanah's Help
@@ -509,6 +542,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 24.2, 29.8, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					groups = {
+						objective(1, {	-- 0/1 Socrethar slain
+							provider = { "n", 20132 },	-- Socrethar
+							coord = { 29.4, 13.8, NETHERSTORM },
+						}),
 						i(30369),	-- Cleansed Fel Pauldrons
 						i(30370),	-- Gauntlets of the Redeemed Vindicator
 						i(30371),	-- Lightwarden's Girdle
@@ -538,6 +575,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 19467,	-- Anchorite Karja
 					coord = { 32.0, 64.2, NETHERSTORM },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
+					qi = 29699,	-- Socrethar's Teleportation Stone (PQI!)
 				}),
 				q(10313, {	-- Measuring Warp Energies
 					sourceQuest = 10241,	-- Distraction at Manaforge B'naar
@@ -556,6 +594,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 19467,	-- Anchorite Karja
 					coord = { 32.0, 64.2, NETHERSTORM },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
+					qi = 28571,	-- Blank Scroll (PQI!)
 				}),
 				q(10431, {	-- Outside Assistance
 					sourceQuest = 10328,	-- Sunfury Briefings
@@ -684,6 +723,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10265,	-- Consortium Crystal Collection
 					qg = 19880,	-- Nether-Stalker Khay'ji
 					coord = { 32.4, 64.2, NETHERSTORM },
+					groups = {
+						objective(1, {	-- 0/10 Zaxxis Insignia
+							provider = { "i", 29209 },	-- Zaxxis Insignia
+							crs = {
+								18875,	-- Zaxxis Raider
+								19641,	-- Warp-Raider Nesaad
+								19642,	-- Zaxxis Stalker
+								20772,	-- Netherock
+							},
+						}),
+					},
 				}),
 				q(10314, {	-- A Lingering Suspicion
 					sourceQuest = 10316,	-- Searching for Evidence
@@ -727,7 +777,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10305, {	-- Abjurist Belmara
-					provider = { "i", 29234 },	-- Belmara's Tome
+					qs = 29234,	-- Belmara's Tome (QS!)
 					coord = { 58.6, 88.6, NETHERSTORM },
 					crs = { 19546 },	-- Abjurist Belmara
 					groups = {
@@ -753,6 +803,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10267,	-- Rightful Repossession
 					qg = 20066,	-- Gahruj
 					coord = { 46.7, 56.9, NETHERSTORM },
+					qi = 28934,	-- Surveying Equipment (PQI!)
 				}),
 				q(10176, {	-- Ar'kelos the Guardian
 					sourceQuest = 10209,	-- Summoner Kanthin's Prize
@@ -797,7 +848,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10182, {	-- Battle-Mage Dathric
-					provider = { "i", 29233 },	-- Dathric's Blade
+					qs = 29233,	-- Dathric's Blade (QS!)
 					coord = { 60.6, 87.6, NETHERSTORM },
 					crs = { 19543 },	-- Battle-Mage Dathric
 					groups = {
@@ -812,6 +863,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10924, {	-- Bloody Imp-ossible!
 					qg = 22479,	-- Sab'aoth
 					coord = { 66.4, 67.2, NETHERSTORM },
+					qi = 31815,	-- Zeppit's Crystal (PQI!)
+					groups = {
+						objective(1, {	-- 0/8 Warp Chaser Blood
+							provider = { "i", 31813 },	-- Warp Chaser Blood
+						}),
+					},
 				}),
 				q(10701, {	-- Breaking Down Netherock
 					provider = { "o", 183811 },	-- Wanted Poster
@@ -830,6 +887,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10239,	-- Potential Energy Source
 					qg = 19489,	-- Lieutenant-Sorcerer Morran
 					coord = { 57.6, 86.3, NETHERSTORM },
+					qi = 28725,	-- Rune Activation Device (PQI!)
 					groups = {
 						i(30398),	-- Boots of the Beneficent
 						i(29785),	-- Crimson Mail Bracers
@@ -838,7 +896,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10307, {	-- Cohlien Frostweaver
-					provider = { "i", 29236 },	-- Cohlien's Cap
+					qs = 29236,	-- Cohlien's Cap (QS!)
 					coord = { 59.6, 87.6, NETHERSTORM },
 					crs = { 19545 },	-- Cohlien Frostweaver
 					groups = {
@@ -882,7 +940,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10306, {	-- Conjurer Luminrath
-					provider = { "i", 29235 },	-- Luminrath's Mantle
+					qs = 29235,	-- Luminrath's Mantle (QS!)
 					coord = { 59.8, 85.6, NETHERSTORM },
 					crs = { 19544 },	-- Conjurer Luminrath
 					groups = {
@@ -977,6 +1035,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20482,	-- Image of Commander Ameer
 					coord = { 56.8, 38.7, NETHERSTORM },
 					groups = {
+						objective(1, {	-- 0/1 Protectorate Demolitionist slain
+							provider = { "n", 20802 },	-- Protectorate Demolitionist
+							coord = { 56.6, 42.6, NETHERSTORM },
+						}),
 						i(30335),	-- Druidic Force Boots
 						i(30337),	-- Protectorate Headplate
 						i(30336),	-- Surger's Hand Wraps
@@ -1001,6 +1063,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10423,	-- To the Stormspire
 					qg = 20811,	-- Ghabar
 					coord = { 43.5, 35.1, NETHERSTORM },
+					qi = 29803,	-- Diagnostic Device (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Diagnostic Results
+							provider = { "i", 29769 },	-- Diagnostic Results
+						}),
+					},
 				}),
 				q(10439, {	-- Dimensius the All-Devouring
 					sourceQuest = 10438,	-- On Nethery Wings
@@ -1127,11 +1195,30 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10855, {	-- Fel Reavers, No Thanks!
 					qg = 20471,	-- Nether-Stalker Nauthis
 					coord = { 44.7, 34.9, NETHERSTORM },
+					groups = {
+						objective(2, {	-- 0/5 Condensed Nether Gas
+							provider = { "i", 31653 },	-- Condensed Nether Gas
+							crs = {
+								16949,	-- Gan'arg Mekgineer
+								21233,	-- Legion Fel Cannon
+								21923,	-- Terrorguard Protector
+							},
+						}),
+					},
 				}),
 				q(10256, {	-- Finding the Keymaster
 					sourceQuest = 10176,	-- Ar'kelos the Guardian
 					qg = 19481,	-- Archmage Vargoth
 					coord = { 58.3, 86.4, NETHERSTORM },
+					groups = {
+						objective(2, {	-- 0/1 Apex's Crystal Focus
+							provider = { "i", 28786 },	-- Apex's Crystal Focus
+							crs = {
+								18884,	-- Warp Chaser
+								19940,	-- Apex
+							},
+						}),
+					},
 				}),
 				q(10426, {	-- Flora of the Eco-Domes
 					qg = 20871,	-- Aurine Moonblaze
@@ -1338,6 +1425,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10334, {	-- Needs More Cowbell
 					qg = 20464,	-- Thadell
 					coord = { 57.7, 84.9, NETHERSTORM },
+					qi = 29428,	-- Bessy's Bell (PQI!)
 				}),
 				q(10850, {	-- Nether Gas In a Fel Fire Engine
 					sourceQuest = 10855,	-- Fel Reavers, No Thanks!
@@ -1392,11 +1480,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 19569,	-- Netherologist Coppernickels
 					coord = { 21.2, 55.6, NETHERSTORM },
 					isBreadcrumb = true,	-- for "You're Hired!"
+					qi = 28359,	-- Netherologist's Notes (PQI!)
 				}),
 				q(10438, {	-- On Nethery Wings
 					sourceQuest = 10437,	-- Recipe for Destruction
 					qg = 20907,	-- Professor Dabiri
 					coord = { 60.1, 31.7, NETHERSTORM },
+					groups = {
+						objective(1, {	-- 0/1 Void Conduit Destroyed
+							provider = { "i", 29778 },	-- Phase Disruptor
+						}),
+					},
 				}),
 				q(10234, {	-- One Demon's Trash...
 					sourceQuest = 10333,	-- Help Mama Wheeler
@@ -1472,6 +1566,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10190, {	-- Recharging the Batteries
 					qg = 19578,	-- Bot-Specialist Alley
 					coord = { 31.5, 56.6, NETHERSTORM },
+					groups = {
+						objective(1, {	-- 0/10 Battery Charge Level
+							provider = { "i", 28369 },	-- Battery Recharging Blaster
+						}),
+					},
 				}),
 				q(10437, {	-- Recipe for Destruction
 					qg = 20907,	-- Professor Dabiri
@@ -1491,6 +1590,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10186,	-- You're Hired!
 					qg = 19570,	-- Rocket-Chief Fuselage
 					coord = { 32.7, 65.0, NETHERSTORM },
+					qi = 28526,	-- Etherlithium Matrix Crystals (PQI!)
 				}),
 				q(10266, {	-- Request for Assistance
 					sourceQuest = 10205,	-- Warp-Raider Nesaad
@@ -1599,6 +1699,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10276,	-- Full Triangle
 					qg = 20084,	-- Image of Nexus-Prince Haramad
 					coord = { 45.9, 36.0, NETHERSTORM },
+					qi = 29106,	-- Ata'mal Crystal (PQI!)
 					groups = {
 						i(30258),	-- Chestplate of A'dal
 						i(30256),	-- Pants of the Naaru
@@ -1629,6 +1730,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10335, {	-- Surveying the Ruins
 					qg = 20470,	-- Zephyrion
 					coord = { 44.7, 34.9, NETHERSTORM },
+					qi = 29445,	-- Surveying Markers (PQI!)
 					groups = {
 						i(30255),	-- Chestguard of the Stormspire
 						i(30253),	-- Ethereal Gloves
@@ -1639,6 +1741,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10856,	-- The Best Defense
 					qg = 20471,	-- Nether-Stalker Nauthis
 					coord = { 44.7, 34.9, NETHERSTORM },
+					qi = 31678,	-- Mental Interference Rod (PQI!)
 					groups = {
 						i(31699),	-- Imbued Draenethyst Crystal
 						i(31703),	-- Nether-Stalker's Blade
@@ -1650,6 +1753,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10424,	-- Diagnosis: Critical
 					qg = 20811,	-- Ghabar
 					coord = { 43.5, 35.1, NETHERSTORM },
+					qi = 29770,	-- Experimental Repair Apparatus (PQI!)
 				}),
 				q(10199, {	-- That Little Extra Kick
 					sourceQuest = 10342,	-- Securing the Shaleskin Shale
@@ -1713,6 +1817,9 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20551,	-- Agent Araxes
 					coord = { 59.4, 45.0, NETHERSTORM },
 					groups = {
+						objective(1, {	-- 0/12 Withered Corpses Burned
+							provider = { "i", 29473 },	-- Protectorate Igniter
+						}),
 						i(30519),	-- Boots of the Nexus Warden
 						i(30352),	-- Demolisher's Bracers
 						i(30341),	-- Flesh Handler's Gauntlets
@@ -1720,7 +1827,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10413, {	-- The Horrors of Pollution
-					provider = { "i", 29738 },	-- Vial of Void Horror Ooze
+					qs = 29738,	-- Vial of Void Horror Ooze (QS!)
 					coord = { 54.6, 44.1, NETHERSTORM },
 					crs = { 20779 },	-- Congealed Void Horror
 					groups = {
@@ -1798,16 +1905,36 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10192,	-- Krasus's Compendium
 					qg = 19489,	-- Lieutenant-Sorcerer Morran
 					coord = { 57.6, 86.3, NETHERSTORM },
+					groups = {
+						objective(3, {	-- 0/1 Flaming Torch
+							provider = { "i", 28550 },	-- Flaming Torch
+							crs = {
+								19707,	-- Sunfury Archer
+								19926,	-- Spellreaver Marathelle
+								20221,	-- Sunfury Flamekeeper
+							},
+						}),
+					},
 				}),
 				q(10269, {	-- Triangulation Point One
 					sourceQuest = 10268,	-- An Audience With the Prince
 					qg = 20084,	-- Image of Nexus-Prince Haramad
 					coord = { 45.9, 36.0, NETHERSTORM },
+					groups = {
+						objective(1, {	-- 0/1 First triangulation point discovered
+							provider = { "i", 28962 },	-- Triangulation Device
+						}),
+					},
 				}),
 				q(10275, {	-- Triangulation Point Two
 					sourceQuest = 10269,	-- Triangulation Point One
 					qg = 20092,	-- Dealer Hazzin
 					coord = { 58.3, 31.3, NETHERSTORM },
+					groups = {
+						objective(1, {	-- 0/1 Second triangulation point discovered
+							provider = { "i", 29018 },	-- Triangulation Device
+						}),
+					},
 				}),
 				q(10273, {	-- Troublesome Distractions
 					sourceQuest = 10272,	-- A Promising Start

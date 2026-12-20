@@ -73,6 +73,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 185651 },	-- Akunda the Cataloger
 					coord = { 49.9, 68.4, THE_WAKING_SHORES },
 					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 185085 },	-- Cataloger's Raft
+						}),
 						ach(16758),	-- Ready, Aim, Catalog!
 					},
 				}),
@@ -82,36 +85,76 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					-- The Waking Shores --
 				q(70075, {	-- Cataloging the Waking Shores
 					coord = { 64.1, 58.3, THE_WAKING_SHORES },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 195713 },	-- Cataloger's Raft
+						}),
+					},
 				}),
 				q(70632, {	-- Cataloging the Waking Shores
 					coord = { 55.9, 55.8, THE_WAKING_SHORES },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 195822 },	-- Cataloger's Raft
+						}),
+					},
 				}),
 
 					-- Ohn'ahran Plains --
 				q(70079, {	-- Cataloging the Ohn'ahran Plains
 					coord = { 52.0, 56.8, OHNAHRAN_PLAINS },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 194967 },	-- Cataloger's Raft
+						}),
+					},
 				}),
 				q(70659, {	-- Cataloging the Ohn'ahran Plains
 					coord = { 72.9, 72.8, OHNAHRAN_PLAINS },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 195944 },	-- Cataloger's Raft
+						}),
+					},
 				}),
 
 					-- The Azure Span --
 				q(70100, {	-- Cataloging the Azure Span
 					coord = { 44.1, 60.0, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 195253 },	-- Cataloger's Raft
+						}),
+					},
 				}),
 
 					-- Thaldraszus --
 				q(70110, {	-- Cataloging Thaldraszus
 					coord = { 36.3, 68.8, THALDRASZUS },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 195464 },	-- Cataloger's Raft
+						}),
+					},
 				}),
 				q(70699, {	-- Cataloging Thaldraszus
 					coord = { 51.0, 42.0, THALDRASZUS },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Balloon
+							provider = { "n", 195994 },	-- Cataloger's Balloon
+						}),
+					},
 				}),
 
 					-- Zaralek Cavern --
 				q(75126, {	-- Cataloging Zaralek Cavern
 					coord = { 42.4, 73.8, ZARALEK_CAVERN },
 					timeline = { ADDED_10_1_0 },
+					groups = {
+						objective(1, {	-- 0/1 Ride the Cataloger's Raft
+							provider = { "n", 203070 },	-- Cataloger's Raft
+						}),
+					},
 				}),
 			})),
 		})),

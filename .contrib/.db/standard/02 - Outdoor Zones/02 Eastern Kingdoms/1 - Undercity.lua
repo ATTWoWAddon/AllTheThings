@@ -146,6 +146,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/25 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122339, {	-- Ancient Heirloom Scabbard
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -261,6 +264,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122340, {	-- Timeworn Heirloom Armor Casing
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -381,6 +387,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/8 Brightwater Snail
+						provider = { "i", 69918 },	-- Brightwater Snail
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -408,6 +417,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Severed Abomination Head
+						provider = { "i", 69901 },	-- Severed Abomination Head
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -419,6 +431,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/12 Sewer Cap
+						provider = { "i", 69899 },	-- Sewer Cap
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -632,6 +647,12 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Corpse-Fed Pike
+						provider = { "i", 69909 },	-- Corpse-Fed Pike
+					}),
+					objective(2, {	-- 0/1 Corpse Worm
+						provider = { "i", 69907 },	-- Corpse Worm
+					}),
 					i(69907),	-- Corpse Worm
 					i(67414),	-- Bag of Shiny Things
 				},
@@ -644,6 +665,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Stillwater Lily
+						provider = { "i", 69917 },	-- Stillwater Lily
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -716,6 +740,15 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Feed Bloated Frogs to the Moat Monster
+						provider = { "i", 69999 },	-- Moat Monster Feeding Kit
+					}),
+					objective(2, {	-- 0/1 Alliance Decoy Kit
+						provider = { "i", 69998 },	-- Alliance Decoy Kit
+					}),
+					objective(3, {	-- 0/1 Bloated Frog
+						provider = { "i", 69995 },	-- Bloated Frog
+					}),
 					i(69999, {	-- Moat Monster Feeding Kit
 						i(69995),	-- Bloated Frog
 						i(69998),	-- Alliance Decoy Kit
@@ -736,6 +769,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122338, {	-- Ancient Heirloom Armor Casing
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -794,6 +830,24 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/20 Plump Cockroach
+						providers = {
+							{ "i", 69919 },	-- Plump Cockroach
+							{ "o", 208839 },	-- Cockroach Cabin
+						},
+						coords = {
+							{ 59.3, 42.1, UNDERCITY },
+							{ 60.1, 45.5, UNDERCITY },
+							{ 60.2, 46.7, UNDERCITY },
+							{ 60.4, 43.0, UNDERCITY },
+							{ 60.4, 44.1, UNDERCITY },
+							{ 60.9, 41.4, UNDERCITY },
+							{ 61.4, 34.4, UNDERCITY },
+							{ 61.4, 53.4, UNDERCITY },
+							{ 62.3, 54.5, UNDERCITY },
+							{ 63.1, 34.8, UNDERCITY },
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -914,6 +968,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/8 Giant Flesh-Eating Tadpole
+						provider = { "i", 69905 },	-- Giant Flesh-Eating Tadpole
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1139,6 +1196,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/50 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122341, {	-- Timeworn Heirloom Scabbard
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -1152,6 +1212,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Squirming Slime Mold
+						provider = { "i", 69911 },	-- Squirming Slime Mold
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1236,6 +1299,25 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/25 Bloated Fly
+						providers = {
+							{ "i", 69989 },	-- Bloated Fly
+							{ "o", 208876 },	-- Fly Covered &quot;Meat&quot;
+							{ "o", 208874 },	-- Fly Covered &quot;Meat&quot;
+						},
+						coords = {
+							{ 51.4, 72.4, UNDERCITY },
+							{ 52.3, 73.6, UNDERCITY },
+							{ 52.4, 70.9, UNDERCITY },
+							{ 56.4, 15.9, UNDERCITY },
+							{ 56.7, 17.0, UNDERCITY },
+							{ 68.2, 53.3, UNDERCITY },
+							{ 69.3, 52.1, UNDERCITY },
+							{ 82.4, 65.3, UNDERCITY },
+							{ 82.7, 66.6, UNDERCITY },
+							{ 83.7, 64.7, UNDERCITY },
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),

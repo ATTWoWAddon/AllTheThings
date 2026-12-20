@@ -1427,6 +1427,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "氣球盒子",
 		},
 	},
+[393934] = {
+		readable = "Primordial Anvil",
+		model = 4095168,
+		text = {
+			en = "Primordial Anvil",
+		},
+	},
+[393951] = {
+		readable = "Flamesight Totem",
+		model = 4254016,
+		text = {
+			en = "Flamesight Totem",
+		},
+	},
 [393957] = {
 		readable = "Gold Pile",
 		model = 4217887,

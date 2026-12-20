@@ -16,18 +16,40 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					isWorldQuest = true,
 					lvl = 120,
 					groups = {
-						o(289656, {	-- Mote of Pure Water
-							i(160253),	-- Mote of Pure Water (QI!)
+						objective(1, {	-- 0/3 Mote of Pure Water
+							providers = {
+								{ "i", 160253 },	-- Mote of Pure Water
+								{ "o", 289656 },	-- Mote of Pure Water
+							},
+						}),
+						objective(2, {	-- 0/1 Vol'zith the Whisperer slain
+							provider = { "n", 134069 },	-- Vol'zith the Whisperer
 						}),
 					},
 				}),
 				q(51455, {	-- Shrine of the Storm: Cleansing Fonts
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/4 Cleansing Font entered
+							provider = { "n", 137801 },	-- Cleansing Font
+						}),
+						objective(2, {	-- 0/1 Vol'zith the Whisperer slain
+							provider = { "n", 134069 },	-- Vol'zith the Whisperer
+						}),
+					},
 				}),
 				q(51456, {	-- Shrine of the Storm: Crawling Corruption
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Black Blood slain
+							provider = { "n", 137805 },	-- Black Blood
+						}),
+						objective(2, {	-- 0/1 Vol'zith the Whisperer slain
+							provider = { "n", 134069 },	-- Vol'zith the Whisperer
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

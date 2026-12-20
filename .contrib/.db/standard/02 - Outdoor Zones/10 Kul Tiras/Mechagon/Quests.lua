@@ -23,6 +23,16 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 72.2, 37.2, MECHAGON },
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/12 Tech Scavenger slain
+						providers = {
+							{ "n", 155195 },	-- Tech Scavenger <Venture Co.>
+							{ "n", 155202 },	-- Profit Maker Grifa <Venture Co.>
+							{ "n", 155259 },	-- Lifting Specialist Gogo <Venture Co.>
+							{ "n", 155201 },	-- Share Stealer Wonka <Venture Co.>
+							{ "n", 155204 },	-- Tech Scavenger <Venture Co.>
+							{ "n", 155263 },	-- Problem Solver Skitz <Venture Co.>
+						},
+					}),
 					i(169682, {	-- Venture Co. Rocket Box
 						crs = {
 							155259,	-- Lifting Specialist Gogo
@@ -36,27 +46,92 @@ maproot(KUL_TIRAS, MECHAGON, {
 			q(55688, {	-- A Growing Mystery
 				description = "This quest is only available if you pick up the clue from the |cFFFfffffDirt Pile|r while on |cFFefc400Clues Abound|r.",
 				isDaily = true,
-				groups = { i(168243) },	-- Runestone Fragments (QI!)
+				groups = {
+					objective(1, {	-- 0/10 Runestone Fragments
+						provider = { "i", 168243 },	-- Runestone Fragments
+						crs = {
+							152638,	-- Mutated Lasher
+							152667,	-- Mutated Lashling
+							153542,	-- Mutated Lasher
+						},
+					}),
+				},
 			}),
 			q(56373, {	-- A Gulper Ate the Rolly
 				provider = { "n", 151462 },	-- Danielle Anglers
 				coord = { 37.0, 47.1, MECHAGON },
 				isDaily = true,
-				groups = { i(169391) },	-- Bubble-eyed Rolly (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Rolly Gulper slain
+						provider = { "n", 154816 },	-- Rolly Gulper
+						coord = { 46.8, 28.4, MECHAGON },
+					}),
+					objective(2, {	-- 0/3 Bubble-Eyed Rolly
+						provider = { "i", 169391 },	-- Bubble-Eyed Rolly
+					}),
+				},
 			}),
 			q(55672, {	-- A Historical Mess
 				description = "This quest is only available if you pick up the clue from the |cFFffffffWaterlogged Scroll Case|r while on |cFFefc400Clues Abound|r.",
 				provider = { "n", 152633 },	-- Sir Finley Mrrgglton
 				isDaily = true,
-				groups = { i(168224) },	-- Tortollan Relics (QI!)
+				groups = {
+					objective(1, {	-- 0/12 Tortollan Relics
+						providers = {
+							{ "i", 168224 },	-- Tortollan Relics
+							{ "o", 325904 },	-- Debris Pile
+							{ "o", 325905 },	-- Debris Pile
+							{ "o", 325906 },	-- Ancient Relics
+						},
+						coords = {
+							{ 79.1, 62.7, MECHAGON },
+							{ 83.4, 67.0, MECHAGON },
+							{ 79.4, 73.7, MECHAGON },
+						},
+						cr = 152653,	-- Toxic Lurker
+					}),
+				},
 			}),
 			q(55697, {	-- A Little Leg Work
 				sourceQuest = 55373,	-- Knock 'Em Out The Box
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.4, 38.7, MECHAGON },
 				groups = {
-					i(168281),	-- Mechaspider Leg (QI!)
-					i(168299),	-- Toe Spring (QI!)
+					objective(1, {	-- 0/4 Mechaspider Leg
+						providers = {
+							{ "i", 168281 },	-- Mechaspider Leg
+							{ "o", 326065 },	-- Mechacrawler Legs
+						},
+						coords = {
+							{ 53.9, 30.2, MECHAGON },
+							{ 56.0, 31.3, MECHAGON },
+							{ 57.4, 21.4, MECHAGON },
+							{ 58.1, 27.5, MECHAGON },
+							{ 60.4, 24.2, MECHAGON },
+							{ 61.4, 29.4, MECHAGON },
+							{ 65.3, 24.9, MECHAGON },
+						},
+					}),
+					objective(2, {	-- 0/12 Toe Spring
+						providers = {
+							{ "i", 168299 },	-- Toe Spring
+							{ "o", 326074 },	-- Toe Spring
+						},
+						coord = { 66.5, 24.3, MECHAGON },
+						crs = {
+							148292,	-- Sourback Rider
+							150329,	-- Scrapbone Demolisher
+							151660,	-- Scrapbone Trashtosser
+							151663,	-- Scrapbone Grinder
+							151667,	-- Scrapbone Oilspewer
+							151720,	-- Scrapbone Flamebelcher
+							152960,	-- Scrapbone Grunter
+							154091,	-- Scrapbone Colossus
+							158871,	-- Scrapbone Grunter
+							158872,	-- Scrapbone Grinder
+							158873,	-- Scrapbone Flamebelcher
+						},
+					}),
 				},
 			}),
 			q(56557, {	-- A Little Side Action
@@ -76,7 +151,9 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 70.9, 37.6, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(168430),	-- Clobberbottom's Boomer (QI!)
+					objective(1, {	-- 0/6 Mechagnomes caught safely
+						provider = { "i", 168430 },	-- Clobberbottom's Boomer
+					}),
 				},
 			}),
 			q(56142, {	-- Adapt, Improve, Overcome!
@@ -85,9 +162,38 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 71.8, 35.8, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(169213),	-- Leg Strut XS (QI!)
-					i(169214),	-- Pristine Hound Bolts (QI!)
-					i(169212),	-- Sentry Heel Nut (QI!)
+					objective(1, {	-- 0/20 Pristine Hound Bolts
+						providers = {
+							{ "i", 169214 },	-- Pristine Hound Bolts
+							{ "o", 327586 },	-- Scrap Pile
+						},
+						coord = { 70.9, 38.4, MECHAGON },
+						cr = 149839,	-- Mechanized Scraphound
+					}),
+					objective(2, {	-- 0/4 Leg Strut XS
+						provider = { "i", 169213 },	-- Leg Strut XS
+						coord = { 66.8, 42.6, MECHAGON },
+						cr = 154213,	-- Upgraded Sentry
+					}),
+					objective(3, {	-- 0/2 Sentry Heel Nut
+						providers = {
+							{ "i", 169212 },	-- Sentry Heel Nut
+							{ "o", 327586 },	-- Scrap Pile
+						},
+						coords = {
+							{ 62.4, 29.7, MECHAGON },
+							{ 65.9, 28.4, MECHAGON },
+							{ 66.8, 42.4, MECHAGON },
+							{ 67.0, 38.4, MECHAGON },
+							{ 67.1, 33.4, MECHAGON },
+							{ 67.4, 25.2, MECHAGON },
+							{ 68.2, 29.4, MECHAGON },
+							{ 69.4, 33.0, MECHAGON },
+							{ 69.9, 42.4, MECHAGON },
+							{ 70.9, 38.4, MECHAGON },
+						},
+						cr = 154213,	-- Upgraded Sentry
+					}),
 				},
 			}),
 			q(55463, {	-- Aid from Nordrassil
@@ -95,6 +201,16 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 72.1, 37.2, MECHAGON },
 				isDaily = true,
 				groups = {
+					objective(2, {	-- 0/8 Sawblade Clearcutter slain
+						providers = {
+							{ "n", 151871 },	-- Sawblade Clearcutter
+							{ "n", 152007 },	-- Killsaw
+						},
+						coords = {
+							{ 43.2, 50.0, MECHAGON },
+							{ 39.0, 30.6, MECHAGON },
+						},
+					}),
 					i(168582),	-- Living Sap (QI!)
 				},
 			}),
@@ -103,6 +219,13 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 62.1, 76.8, MECHAGON },
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/12 Rustwing Ravens slain
+						providers = {
+							{ "n", 153269 },	-- Rustwing Raven
+							{ "n", 153293 },	-- Rustwing Scavenger
+						},
+						coord = { 63.2, 77.2, MECHAGON },
+					}),
 					i(169279),	-- Pedram's Marker Pistol (QI!)
 				},
 			}),
@@ -110,7 +233,27 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150630 },	-- Flip Quickcharge
 				coord = { 70.8, 39.1, MECHAGON },
 				groups = {
-					i(167233),	-- Damaged Energy Cell (QI!)
+					objective(1, {	-- 0/10 Damaged Energy Cell
+						providers = {
+							{ "i", 167233 },	-- Damaged Energy Cell
+							{ "o", 322748 },	-- Destroyed Security Turret
+							{ "o", 322762 },	-- Destroyed Security Alarm
+							{ "o", 322764 },	-- Destroyed Scraphound
+							{ "o", 322763 },	-- Dud Missile
+						},
+						coords = {
+							{ 72.4, 32.1, MECHAGON },
+							{ 72.6, 38.2, MECHAGON },
+							{ 70.1, 36.4, MECHAGON },
+							{ 70.3, 31.4, MECHAGON },
+							{ 71.3, 38.4, MECHAGON },
+							{ 73.3, 34.2, MECHAGON },
+							{ 68.4, 35.0, MECHAGON },
+							{ 71.4, 34.0, MECHAGON },
+							{ 69.5, 35.4, MECHAGON },
+							{ 71.0, 32.9, MECHAGON },
+						},
+					}),
 				},
 			}),
 			q(56355, {	-- Battle Tested
@@ -118,6 +261,21 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 151006 },	-- Rocket-Chief Fuselage
 				coord = { 69.7, 33.0, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Mechagon Sentry slain
+						providers = {
+							{ "n", 150667 },	-- Upgraded Sentry
+							{ "n", 153228 },	-- Gear Checker Cogstar <Sentry Champion>
+							{ "n", 154152 },	-- Anodized Sentry
+							{ "n", 161307 },	-- Corroded Sentry
+							{ "n", 152381 },	-- Corroded Sentry
+							{ "n", 154213 },	-- Upgraded Sentry
+							{ "n", 153192 },	-- Sentry Enforcer
+							{ "n", 153888 },	-- Enthralled Sentry
+							{ "n", 155465 },	-- Sentry Ambusher
+						},
+					}),
+				},
 			}),
 			q(56365, {	-- Be Kind, Rewind
 				-- sourceQuest = ,
@@ -127,7 +285,16 @@ maproot(KUL_TIRAS, MECHAGON, {
 					{ 73.6, 35.6, MECHAGON },	-- Current
 				},
 				isDaily = true,
-				groups = { i(169867) },	-- Visual Holo Sphere (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Visual Holo Sphere obtained from Armored Vaultbot
+						provider = { "n", 154968 },	-- Armored Vaultbot
+						coord = { 53.4, 49.6, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Armored Vaultbot Key
+						provider = { "i", 167062 },	-- Armored Vaultbot Key
+					}),
+					i(169867),	-- Visual Holo Sphere (QI!)
+				},
 			}),
 			q(56082, {	-- Bot Rampage
 				provider = { "n", 154101 },	-- Corey Clockbonk
@@ -135,16 +302,58 @@ maproot(KUL_TIRAS, MECHAGON, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				-- don't know if there are SQs or a reputation requirement. i was at 2,500 Honored and this quest was up as a daily when i flew to the island.
+				groups = {
+					objective(1, {	-- 0/15 Attacking bots destroyed
+						providers = {
+							{ "n", 149843 },	-- Motoegg Tender
+							{ "n", 152315 },	-- Sparkweaver Ohm
+							{ "n", 153523 },	-- Enraged Rustbot
+							{ "n", 155081 },	-- Sparkweaver Ohm
+							{ "n", 155352 },	-- Motospider
+							{ "n", 152283 },	-- Rampaging Scrapbot
+							{ "n", 152992 },	-- Rampaging Motospider
+							{ "n", 154219 },	-- Motospider
+							{ "n", 155082 },	-- Motoegg Tender
+							{ "n", 155363 },	-- Motoegg Tender
+							{ "n", 152287 },	-- Motospider
+							{ "n", 152994 },	-- Leaping Bugbot
+						},
+					}),
+				},
 			}),
 			q(56334, {	-- Bots Gone Wild
 				provider = { "n", 154655 },	-- Tyler Swaptech
 				coord = { 59.9, 69.6, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Whirling Zap-O-Matic slain
+						provider = { "n", 154608 },	-- Whirling Zap-O-Matic
+						coord = { 59.2, 77.8, MECHAGON },
+					}),
+				},
 			}),
 			q(55765, {	-- Bugs, Lots of 'Em!
 				provider = { "n", 152932 },	-- Razak Ironsides
 				coord = { 75.8, 34.4, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Motospiders exterminated
+						providers = {
+							{ "n", 149843 },	-- Motoegg Tender
+							{ "n", 152315 },	-- Sparkweaver Ohm
+							{ "n", 154219 },	-- Motospider
+							{ "n", 155349 },	-- Sparkweave Shredder
+							{ "n", 152287 },	-- Motospider
+							{ "n", 152992 },	-- Rampaging Motospider
+							{ "n", 155081 },	-- Sparkweaver Ohm
+							{ "n", 155352 },	-- Motospider
+							{ "n", 152288 },	-- Motospider
+							{ "n", 153000 },	-- Sparkqueen P'Emp
+							{ "n", 155082 },	-- Motoegg Tender
+							{ "n", 155363 },	-- Motoegg Tender
+						},
+					}),
+				},
 			}),
 			q(55055, {	-- Build a Bigger Fish Trap
 				sourceQuest = 55339,	-- Tidying Up
@@ -152,6 +361,9 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 37.0, 47.1, MECHAGON },
 				requireSkill = FISHING,
 				groups = {
+					objective(1, {	-- 0/1 Hundred-Fathom Lure
+						provider = { "i", 167649 },	-- Hundred-Fathom Lure
+					}),
 					i(167649),	-- Hundred-Fathom Lure
 				},
 			}),
@@ -160,7 +372,17 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 70.8, 38.4, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(169807),	-- Salvaged Mechagnome Appendage (QI!)
+					objective(1, {	-- 0/15 Salvaged Mechagnome Appendage
+						providers = {
+							{ "i", 169807 },	-- Salvaged Mechagnome Appendage
+							{ "o", 329909 },	-- Twitching Heap
+						},
+						coord = { 78.0, 55.8, MECHAGON },
+						crs = {
+							155465,	-- Sentry Ambusher
+							155468,	-- Malfunctioning Appendage
+						},
+					}),
 				},
 			}),
 			q(54965, {	-- Chopped Bots	-- TODO: verify sourceQuest. Not always available. Possibly on some kind of a rotation?	-- also popped 55480
@@ -180,10 +402,46 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 70.4, 31.0, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(168234),	-- Ancient Runestone (QI!)
-					i(168236),	-- Hearthstone Card (QI!)
-					i(168223),	-- Old Parchment (QI!)
-					i(168235),	-- Rusty Knife (QI!)
+					objective(2, {	-- 0/1 Old Parchment
+						providers = {
+							{ "i", 168223 },	-- Old Parchment
+							{ "o", 325908 },	-- Waterlogged Scroll Case
+						},
+						coords = {
+							{ 76.3, 59.4, MECHAGON },
+							{ 79.4, 64.1, MECHAGON },
+							{ 79.4, 73.4, MECHAGON },
+							{ 83.8, 70.4, MECHAGON },
+						},
+					}),
+					objective(3, {	-- 0/1 Rusty Knife
+						provider = { "i", 168235 },	-- Rusty Knife
+					}),
+					objective(4, {	-- 0/1 Hearthstone Card
+						providers = {
+							{ "i", 168236 },	-- Hearthstone Card
+							{ "o", 325966 },	-- Hearthstone Card
+						},
+						coords = {
+							{ 76.4, 64.4, MECHAGON },
+							{ 80.3, 70.4, MECHAGON },
+							{ 81.1, 56.0, MECHAGON },
+							{ 83.0, 60.9, MECHAGON },
+						},
+					}),
+					objective(5, {	-- 0/1 Ancient Runestone
+						providers = {
+							{ "i", 168234 },	-- Ancient Runestone
+							{ "o", 325965 },	-- Dirt Pile
+						},
+						coords = {
+							{ 76.3, 59.4, MECHAGON },
+							{ 80.8, 71.6, MECHAGON },
+							{ 81.1, 56.0, MECHAGON },
+							{ 81.4, 60.2, MECHAGON },
+							{ 82.6, 66.5, MECHAGON },
+						},
+					}),
 					i(168256, {	-- Night Elf Ring
 						description = "You need to be on either |cFFFFD700A Growing Mytery|r, |cFFFFD700Time for Heroics|r, |cFFFFD700Deck 'Em|r or |cFFFFD700A Historical Mess|r to get this item.",
 						crs = { 152653 },	-- Toxic Lurker
@@ -217,7 +475,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 75.2, 69.8, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(168754),	-- Adalin's Cards (QI!)
+					objective(1, {	-- 0/1 Adalin's Cards
+						provider = { "i", 168754 },	-- Adalin's Cards
+						coord = { 75.4, 73.4, MECHAGON },
+						cr = 153544,	-- Gluttonous Ooze
+					}),
 				},
 			}),
 			q(55994, {	-- Do Not Drink — don't know if there are any SQs or if this is just up some days
@@ -225,7 +487,15 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 58.9, 31.7, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(168608),	-- Stolen Oil (QI!)
+					objective(1, {	-- 0/12 Stolen Oil
+						providers = {
+							{ "i", 168608 },	-- Stolen Oil
+							{ "o", 326653 },	-- Stolen Oil
+							{ "o", 327673 },	-- Stolen Oil
+						},
+						coord = { 57.9, 29.7, MECHAGON },
+						cr = 151667,	-- Scrapbone Oilspewer
+					}),
 				},
 			}),
 			q(56410, {	-- Discs of Norgannon
@@ -234,8 +504,17 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 72.0, 36.5, MECHAGON },
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Corrupted Data Disc
+						provider = { "i", 169474 },	-- Corrupted Data Disc
+						crs = {
+							150698,	-- Congealed Oil
+							151301,	-- Malfunctioning Scraphound
+							151640,	-- Malfunctioning Scrapbot
+							151792,	-- Slime Elemental
+						},
+					}),
 					q(56425, {	-- Scorched Data Disc
-						provider = { "i", 169595 },	-- Scorched Data Disc
+						qs = 169595,	-- Scorched Data Disc (QS!)
 						isDaily = true,
 						groups = {
 							i(169474),	-- Corrupted Data Disc (QI!)
@@ -253,7 +532,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					q(56421, {	-- Cracked Numeric Cylinder
-						provider = { "i", 169591 },	-- Cracked Numeric Cylinder
+						qs = 169591,	-- Cracked Numeric Cylinder (QS!)
 						isDaily = true,
 						groups = {
 							n(COMMON_BOSS_DROPS, {
@@ -278,7 +557,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					q(56423, {	-- Large Storage Fragment
-						provider = { "i", 169593 },	-- Large Storage Fragment
+						qs = 169593,	-- Large Storage Fragment (QS!)
 						isDaily = true,
 						groups = {
 							n(COMMON_BOSS_DROPS, {
@@ -303,7 +582,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 						},
 					}),
 					q(56424, {	-- Rust Covered Disc
-						provider = { "i", 169594 },	-- Rust Covered Disc
+						qs = 169594,	-- Rust Covered Disc (QS!)
 						isDaily = true,
 						groups = {
 							n(COMMON_BOSS_DROPS, {
@@ -346,7 +625,15 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 59.0, 31.6, MECHAGON },
 				_drop = { "isDaily" },
 				groups = {
-					i(168608),	-- Stolen Oil (QI!)
+					objective(1, {	-- 0/12 Stolen Oil
+						providers = {
+							{ "i", 168608 },	-- Stolen Oil
+							{ "o", 326653 },	-- Stolen Oil
+							{ "o", 327673 },	-- Stolen Oil
+						},
+						coord = { 57.9, 29.7, MECHAGON },
+						cr = 151667,	-- Scrapbone Oilspewer
+					}),
 				},
 			}),
 			q(55734, {	-- Drill Rig Construction
@@ -359,6 +646,9 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.5, 38.7, MECHAGON },
 				groups = {
+					objective(1, {	-- 0/1 500S-Cybergenic Powercore
+						provider = { "i", 167064 },	-- 500S-Cybergenic Powercore
+					}),
 					i(168827),	-- Scrapforged Mechaspider (MOUNT!)
 				},
 			}),
@@ -366,6 +656,23 @@ maproot(KUL_TIRAS, MECHAGON, {
 				sourceQuest = 54083,	-- Grease The Wheels
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.5, 38.7, MECHAGON },
+				groups = {
+					objective(1, {	-- 0/20 Empty Energy Cell
+						providers = {
+							{ "i", 166971 },	-- Empty Energy Cell
+							{ "o", 322020 },	-- Pile of Coins
+							{ "o", 325486 },	-- Empty Energy Cell
+							{ "o", 325659 },	-- Mechanized Chest
+							{ "o", 325660 },	-- Mechanized Chest
+						},
+						coords = {
+							{ 63.4, 38.9, MECHAGON },
+							{ 68.4, 47.9, MECHAGON },
+							{ 53.2, 41.7, MECHAGON },
+							{ 40.0, 54.1, MECHAGON },
+						},
+					}),
+				},
 			}),
 			q(55213, {	-- Energy Cells for Everyone
 				provider = { "n", 150631 },	-- Pristy Quickcharge
@@ -392,7 +699,9 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.5, 38.7, MECHAGON },
 				groups = {
-					i(169153),	-- Recycled Crawler Manifold (QI!)
+					objective(2, {	-- 0/1 Recycled Crawler Manifold
+						provider = { "i", 169153 },	-- Recycled Crawler Manifold
+					}),
 				},
 			}),
 			q(55707, {	-- First One's Free
@@ -400,7 +709,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 152747 },	-- Christy Punchcog
 				coord = { 69.7, 32.3, MECHAGON },
 				groups = {
-					i(168252),	-- Punchcard Satchel (QI!)
+					objective(1, {	-- 0/1 Punchcard Satchel
+						provider = { "i", 168252 },	-- Punchcard Satchel
+						coord = { 51.6, 28.8, MECHAGON },
+						cr = 152779,	-- Moch'k Eight-Thumbs
+					}),
 					i(168752),	-- Omnipurpose Efficient Logic Board
 					i(167556),	-- Subroutine: Overclock
 				},
@@ -410,9 +723,17 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 37.0, 47.1, MECHAGON },
 				requireSkill = FISHING,
 				groups = {
-					i(167671),	-- Anodized Sentry Fish (QI!)
-					i(167670),	-- Jarmouthed Goby (QI!)
-					i(167669),	-- Suction Tube (QI!)
+					objective(1, {	-- 0/1 Anodized Sentry Fish
+						provider = { "i", 167671 },	-- Anodized Sentry Fish
+					}),
+					objective(2, {	-- 0/1 Jarmouthed Goby
+						provider = { "i", 167670 },	-- Jarmouthed Goby
+					}),
+					objective(3, {	-- 0/1 Suction Tube
+						provider = { "i", 167669 },	-- Suction Tube
+						coord = { 46.4, 37.8, MECHAGON },
+						cr = 151602,	-- Scrapbone Fisherman
+					}),
 				},
 			}),
 			q(54083, {	-- Grease The Wheels
@@ -420,21 +741,43 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.5, 38.7, MECHAGON },
 				groups = {
-					i(167076),	-- Grease Trap (QI!)
+					objective(1, {	-- 0/12 Cog Grease collected
+						provider = { "i", 167076 },	-- Grease Trap
+					}),
 				},
 			}),
 			q(56380, {	-- Grounded	-- also popped 56330
 				provider = { "n", 154906 },	-- Brian Pitchspark
 				coord = { 42.8, 29.3, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Aerial Patroller XZ-2 slain
+						provider = { "n", 149850 },	-- Aerial Patroller XZ-2
+						coord = { 40.4, 25.8, MECHAGON },
+					}),
+				},
 			}),
 			q(56301, {	-- Go For The Gold
 				provider = { "n", 154485 },	-- Short John Mithril
 				coord = { 21.5, 81.9, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(169221),	-- Chief's Key (QI!)
-					i(169222),	-- Murloc Treasure (QI!)
+					objective(1, {	-- 0/1 Chief Curglrrmrgur slain
+						provider = { "n", 154491 },	-- Chief Curglrrmrgur
+						coord = { 16.0, 84.8, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Murloc Treasure
+						providers = {
+							{ "i", 169222 },	-- Murloc Treasure
+							{ "o", 327615 },	-- Murloc Treasure
+						},
+						coord = { 16.4, 81.8, MECHAGON },
+					}),
+					objective(3, {	-- 0/1 Chief's Key
+						provider = { "i", 169221 },	-- Chief's Key
+						coord = { 16.0, 84.8, MECHAGON },
+						cr = 154491,	-- Chief Curglrrmrgur
+					}),
 				},
 			}),
 			q(55103, {	-- Ideas Can Come from Anywhere
@@ -442,6 +785,15 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 71.2, 32.3, MECHAGON },
 				minReputation = { FACTION_RUSTBOLT_RESISTANCE, REVERED },
 				groups = {
+					objective(15, {	-- 0/20 Idea Starter
+						provider = { "i", 170542 },	-- Idea Starter
+					}),
+					objective(16, {	-- 0/13 Idea Starter
+						provider = { "i", 170541 },	-- Idea Starter
+					}),
+					objective(17, {	-- 0/34 Idea Starter
+						provider = { "i", 169240 },	-- Idea Starter
+					}),
 					i(169251),	-- Ancient Insect (QI!)
 					i(169224),	-- Big Red Button (QI!)
 					i(169248),	-- Broken Sandals (QI!)
@@ -450,9 +802,6 @@ maproot(KUL_TIRAS, MECHAGON, {
 					i(169229),	-- Exhaust Aromatics (QI!)
 					i(169232),	-- Dud Blast Canister (QI!)
 					i(169228),	-- Hazardous Container (QI!)
-					i(170542),	-- Idea Starter (QI!)
-					i(170541),	-- Idea Starter (QI!)
-					i(169240),	-- Idea Starter (QI!)
 					i(169233),	-- Infinite Loop Spring (QI!)
 					i(169227),	-- Irradiated Bolts (QI!)
 					i(169257),	-- Jagged Rune (QI!)
@@ -482,7 +831,18 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.4, 38.7, MECHAGON },
 				groups = {
-					i(167745),	-- Spiderspring Gear (QI!)
+					objective(1, {	-- 0/10 Spiderspring Gear
+						providers = {
+							{ "i", 167745 },	-- Spiderspring Gear
+							{ "o", 332295 },	-- Stolen Parts
+						},
+						coord = { 62.5, 42.2, MECHAGON },
+						cr = 150997,	-- Steelarm Pillager
+					}),
+					objective(2, {	-- 0/10 Steelarm Pillager slain
+						provider = { "n", 150997 },	-- Steelarm Pillager
+						coord = { 68.2, 40.0, MECHAGON },
+					}),
 				},
 			}),
 			q(55753, {	-- Knock His Bot Off
@@ -490,7 +850,20 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.5, 38.7, MECHAGON },
 				groups = {
-					i(168305),	-- Powercore Schematics (QI!)
+					objective(2, {	-- 0/6 Robots defeated
+						providers = {
+							{ "n", 150877 },	-- Clockwork Automaton
+							{ "n", 150936 },	-- Repeating Wrenchbot
+						},
+						coord = { 61.8, 39.8, MECHAGON },
+					}),
+					objective(3, {	-- 0/2 Clockwork Giants defeated
+						provider = { "n", 150935 },	-- Clockwork Giant
+						coord = { 61.8, 39.8, MECHAGON },
+					}),
+					objective(5, {	-- 0/1 Powercore Schematics
+						provider = { "i", 168305 },	-- Powercore Schematics
+					}),
 				},
 			}),
 			q(56305, {	-- Let's Fish!
@@ -498,11 +871,35 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 151462 },	-- Danielle Anglers
 				coord = { 37.0, 47.1, MECHAGON },
 				requireSkill = FISHING,
+				groups = {
+					objective(1, {	-- 0/1 Deepwater Maw slain
+						provider = { "n", 151569 },	-- Deepwater Maw
+						coord = { 35.4, 43.0, MECHAGON },
+					}),
+				},
 			}),
 			q(54082, {	-- More Power
 				provider = { "n", 150630 },	-- Flip Quickcharge
 				coord = { 70.8, 39.1, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Attach Alpha Wire to Alpha Pylon
+						provider = { "n", 152022 },	-- Alpha Pylon
+						coord = { 65.6, 38.6, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Attach Beta Wire to Beta Pylon
+						provider = { "n", 152026 },	-- Beta Pylon
+						coord = { 67.0, 38.2, MECHAGON },
+					}),
+					objective(3, {	-- 0/1 Attach Gamma Wire to Gamma Pylon
+						provider = { "n", 152027 },	-- Gamma Pylon
+						coord = { 68.6, 38.0, MECHAGON },
+					}),
+					objective(4, {	-- 0/1 Attach Delta Wire to Delta Pylon
+						provider = { "n", 152073 },	-- Delta Pylon
+						coord = { 70.2, 39.0, MECHAGON },
+					}),
+				},
 			}),
 			q(55743, {	-- More Recycling
 				provider = { "o", 326027 },	-- Recyclerizer DX-82
@@ -563,16 +960,47 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 72.7, 38.0, MECHAGON },
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/20 Mechanical Giblets
+						provider = { "i", 169695 },	-- Mechanical Giblets
+						crs = {
+							148292,	-- Sourback Rider
+							150329,	-- Scrapbone Demolisher
+							151660,	-- Scrapbone Trashtosser
+							151663,	-- Scrapbone Grinder
+							151667,	-- Scrapbone Oilspewer
+							151720,	-- Scrapbone Flamebelcher
+							152960,	-- Scrapbone Grunter
+							154091,	-- Scrapbone Colossus
+							158871,	-- Scrapbone Grunter
+							158872,	-- Scrapbone Grinder
+							158873,	-- Scrapbone Flamebelcher
+						},
+					}),
 					i(169381, {	-- OOX-35/MG (PET!)
 						description = "When the quest |cFFFFD700My Chickens are Not for Eating!|r is active, there are Dismantled OOX-35s in the zone that can be repaired for 25 spare parts, rewarding the pet.",
 					}),
-					i(169695),	-- Mechanical Giblets (QI!)
 				},
 			}),
 			q(55731, {	-- My Father's Armies
 				sourceQuest = 55729,	-- The Resistance Needs You!
 				provider = { "n", 152820 },	-- Prince Erazmin
 				coord = { 59.1, 55.1, MECHAGON },
+				groups = {
+					objective(1, {	-- 0/12 Mechagon enemies slain
+						providers = {
+							{ "n", 153066 },	-- Mechanized Crawler
+							{ "n", 153068 },	-- Mechanized Enforcer
+							{ "n", 153862 },	-- Prototype Sentry
+							{ "n", 153067 },	-- Mechanized Coilbearer
+						},
+						coords = {
+							{ 55.8, 61.8, MECHAGON },
+							{ 52.0, 62.6, MECHAGON },
+							{ 58.8, 56.6, MECHAGON },
+							{ 53.2, 55.8, MECHAGON },
+						},
+					}),
+				},
 			}),
 			q(56756, {	-- My Punkin, the Action Figure
 				description = "Once you are exalted with Rustbolt Resistance, this quest is awarded after completing the Toys Like Us daily.",
@@ -580,7 +1008,9 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 72.0, 34.2, MECHAGON },
 				minReputation = { FACTION_RUSTBOLT_RESISTANCE, EXALTED },
 				groups = {
-					i(169882),	-- Sapphronetta Flivvers Action Figure (QI!)
+					objective(1, {	-- 0/1 Sapphronetta Flivvers Action Figure
+						provider = { "i", 169882 },	-- Sapphronetta Flivvers Action Figure
+					}),
 					i(169876),	-- Azeroth Mini: Sapphronetta
 				},
 			}),
@@ -588,18 +1018,68 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 153701 },	-- Dashman Hammerall
 				coord = { 80.8, 18.8, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/40 Motospiders destroyed
+						providers = {
+							{ "n", 149843 },	-- Motoegg Tender
+							{ "n", 152315 },	-- Sparkweaver Ohm
+							{ "n", 154219 },	-- Motospider
+							{ "n", 155349 },	-- Sparkweave Shredder
+							{ "n", 152287 },	-- Motospider
+							{ "n", 152992 },	-- Rampaging Motospider
+							{ "n", 155081 },	-- Sparkweaver Ohm
+							{ "n", 155352 },	-- Motospider
+							{ "n", 152288 },	-- Motospider
+							{ "n", 153000 },	-- Sparkqueen P'Emp
+							{ "n", 155082 },	-- Motoegg Tender
+							{ "n", 155363 },	-- Motoegg Tender
+						},
+					}),
+					objective(3, {	-- 0/5 Reinforced Sparkweave Eggs destroyed with Scrap Bomb
+						provider = { "n", 155341 },	-- Reinforced Sparkweave Egg
+						coord = { 82.0, 16.6, MECHAGON },
+					}),
+					objective(4, {	-- 0/8 Motospider Egg slain
+						provider = { "n", 155343 },	-- Motospider Egg
+						coord = { 82.2, 16.6, MECHAGON },
+					}),
+				},
 			}),
 			q(56558, {	-- Off-the-Books Brawlin' (A)
 				provider = { "n", 155357 },	-- Grumbol Grimhammer
 				coord = { 70.1, 30.7, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/100% Usha's Eyegougers defeated
+						providers = {
+							{ "n", 155403 },	-- Eyegouge Agitator <Usha's Eyegougers>
+							{ "n", 155404 },	-- Eyegouge Renegade <Usha's Eyegougers>
+							{ "n", 155424 },	-- Eyegouge Agitator <Usha's Eyegougers>
+							{ "n", 155420 },	-- Gorehuff <Usha's Eyegougers>
+							{ "n", 155421 },	-- Yazmo the Loota <Usha's Eyegougers>
+							{ "n", 155422 },	-- Frizzle Smashcash <Usha's Eyegougers>
+						},
+					}),
+				},
 			}),
 			q(56552, {	-- Off-the-Books Brawlin' (H)
 				provider = { "n", 155355 },	-- Usha Eyegouge
 				coord = { 70.0, 31.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/100% Grumbol's Hammers defeated
+						providers = {
+							{ "n", 155410 },	-- Hammer Punk <Grumbol's Hammers>
+							{ "n", 155411 },	-- Hammer Outcast <Grumbol's Hammers>
+							{ "n", 155423 },	-- Hammer Punk <Grumbol's Hammers>
+							{ "n", 155415 },	-- Khamdir Ruckus <Grumbol's Hammers>
+							{ "n", 155418 },	-- Gloema Gristle <Grumbol's Hammers>
+							{ "n", 155419 },	-- Fakin' Esmer <Grumbol's Hammers>
+						},
+					}),
+				},
 			}),
 			q(55575, {	-- One Gnome's Trash
 				provider = { "n", 152499 },	-- Moxie Lockspinner
@@ -620,21 +1100,65 @@ maproot(KUL_TIRAS, MECHAGON, {
 				sourceQuests = { 55736 },	-- Welcome to the Resistance
 				provider = { "n", 149816 },	-- Prince Erazmin
 				coord = { 74.0, 36.8, MECHAGON },
+				groups = {
+					objective(1, {	-- 0/1 King Mechagon slain
+						provider = { "n", 150397 },	-- King Mechagon
+					}),
+				},
 			}),
 			q(55815, {	-- Other Interests
 				provider = { "n", 152575 },	-- Steelsage Gao
 				coord = { 73.6, 34.3, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/5 Particularly Dense Rock
+						providers = {
+							{ "i", 167902 },	-- Particularly Dense Rock
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
+					}),
+				},
 			}),
 			q(56172, {	-- Other Interests
 				provider = { "n", 152575 },	-- Steelsage Gao
 				coord = { 73.6, 34.3, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/5 Curious Murloc Horn
+						providers = {
+							{ "i", 167905 },	-- Curious Murloc Horn
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
+					}),
+				},
 			}),
 			q(56173, {	-- Other Interests
 				provider = { "n", 152575 },	-- Steelsage Gao
 				coord = { 73.6, 34.3, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/5 Unidentified Mass
+						providers = {
+							{ "i", 167912 },	-- Unidentified Mass
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
+					}),
+				},
 			}),
 			q(56174, {	-- Other Interests
 				provider = { "n", 152575 },	-- Steelsage Gao
@@ -653,7 +1177,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 				},
 			}),
 			q(56469, {	-- Pirates? I Hate Those Guys!
-				provider = { "i", 169864 },	-- Old Pirate Hat
+				qs = 169864,	-- Old Pirate Hat (QS!)
 				isDaily = true,
 			}),
 			q(56184, {	-- Pirates, Sea Monsters, Robots
@@ -661,17 +1185,30 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 71.7, 38.8, MECHAGON },
 				isDaily = true,
 				groups = {
-					o(327569, {	-- Pirate Chest
-						coord = { 14.7, 82.4, MECHAGON },
-						groups = { i(169164) },	-- Father's Bones (QI!)
-					}),
-					o(327568, {	-- Pirate Chest
+					objective(1, {	-- 0/1 Father's Sword
+						providers = {
+							{ "i", 169165 },	-- Father's Sword
+							{ "o", 327568 },	-- Pirate Chest
+						},
 						coord = { 21.0, 71.4, MECHAGON },
-						groups = { i(169165) },	-- Father's Sword (QI!)
 					}),
-					o(327570, {	-- Pirate Chest
+					objective(2, {	-- 0/1 Father's Clothes
+						providers = {
+							{ "i", 169166 },	-- Father's Clothes
+							{ "o", 327570 },	-- Pirate Chest
+						},
 						coord = { 24.0, 83.5, MECHAGON },
-						groups = { i(169166) },	-- Father's Clothes (QI!)
+					}),
+					objective(3, {	-- 0/1 Father's Bones
+						providers = {
+							{ "i", 169164 },	-- Father's Bones
+							{ "o", 327569 },	-- Pirate Chest
+						},
+						coord = { 14.7, 82.4, MECHAGON },
+					}),
+					objective(4, {	-- 0/1 Ride Macaw to Western Spray
+						provider = { "n", 154340 },	-- Riding Macaw
+						coord = { 72.0, 39.0, MECHAGON },
 					}),
 				},
 			}),
@@ -680,6 +1217,24 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 151006 },	-- Rocket-Chief Fuselage
 				coord = { 69.7, 33.0, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/12 Scrapbone Troggs slain
+						providers = {
+							{ "n", 149847 },	-- Crazed Trogg
+							{ "n", 150389 },	-- Roadtrogg
+							{ "n", 151663 },	-- Scrapbone Grinder
+							{ "n", 151985 },	-- Scrapbone Scavenger
+							{ "n", 152779 },	-- Moch'k Eight-Thumbs
+							{ "n", 158871 },	-- Scrapbone Grunter
+							{ "n", 150156 },	-- Scrapbone Demolisher
+							{ "n", 151308 },	-- Boggac Skullbash
+							{ "n", 151667 },	-- Scrapbone Oilspewer
+							{ "n", 152960 },	-- Scrapbone Grunter
+							{ "n", 158872 },	-- Scrapbone Grinder
+							{ "n", 150167 },	-- Scrapbone Energy-Eater
+						},
+					}),
+				},
 			}),
 			q(55645, {	-- Princely Visit
 				sourceQuest = 54992,	-- The Start of Something Bigger
@@ -716,22 +1271,46 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.4, 38.7, MECHAGON },
 				groups = {
-					i(167175),	-- Sixteen-Servo-Actuator (QI!)
-					i(167176),	-- Strongbox Key (QI!)
+					objective(3, {	-- 0/1 Knuckles defeated
+						provider = { "n", 150940 },	-- Knuckles
+						coord = { 61.8, 39.8, MECHAGON },
+					}),
+					objective(4, {	-- 0/1 Sixteen-Servo-Actuator
+						providers = {
+							{ "i", 167175 },	-- Sixteen-Servo-Actuator
+							{ "o", 322629 },	-- Bondo's Strongbox
+						},
+						coord = { 61.9, 39.9, MECHAGON },
+					}),
+					objective(5, {	-- 0/1 Strongbox Key
+						provider = { "i", 167176 },	-- Strongbox Key
+						coord = { 61.8, 39.8, MECHAGON },
+						cr = 150940,	-- Knuckles
+					}),
 				},
 			}),
 			q(56326, {	-- Ravenous Rescue
 				provider = { "n", 154568 },	-- Pedram Mechanotrax
 				coord = { 62.1, 76.8, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/8 Injured Mechagnomes rescued
+						provider = { "n", 153271 },	-- Injured Mechagnome
+						coord = { 63.2, 77.2, MECHAGON },
+					}),
+				},
 			}),
 			q(56621, {	-- Real Ultimate Power
 				provider = { "n", 150630 },	-- Flip Quickcharge
 				coord = { 70.8, 39.1, MECHAGON },
 				isDaily = true,
 				groups = {
-					i(169824),	-- Discarded Technology (QI!)
-					i(169839),	-- Spark-7143 (QI!)
+					objective(1, {	-- 0/1 Activate Spark-7143 in The Outflow
+						provider = { "i", 169839 },	-- Spark-7143
+					}),
+					objective(2, {	-- 0/15 Discarded Technology
+						provider = { "i", 169824 },	-- Discarded Technology
+					}),
 				},
 			}),
 			q(55211, {	-- Recharging Rustbolt
@@ -740,7 +1319,9 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 70.7, 38.4, MECHAGON },
 				minReputation = { FACTION_RUSTBOLT_RESISTANCE, HONORED },
 				groups = {
-					i(168122),	-- NRG-100 (QI!)
+					objective(3, {	-- 0/1 NRG-100
+						provider = { "i", 168122 },	-- NRG-100
+					}),
 					i(166970),	-- Energy Cell
 				},
 			}),
@@ -786,173 +1367,397 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 153324 },	-- Rico Bugsnapper
 				coord = { 82.9, 23.3, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Trooper Bybee rescued
+						provider = { "n", 153344 },	-- Trooper Bybee <Razak's Roughriders>
+						coord = { 83.8, 14.6, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Trooper Levy rescued
+						provider = { "n", 153336 },	-- Trooper Levy <Razak's Roughriders>
+						coord = { 88.4, 19.2, MECHAGON },
+					}),
+					objective(3, {	-- 0/1 Trooper Katrin rescued
+						provider = { "n", 153342 },	-- Trooper Katrin <Razak's Roughriders>
+						coord = { 88.0, 26.6, MECHAGON },
+					}),
+				},
 			}),
 			q(54086, {	-- Right Bot for the Job	-- 55907 and 56100 also popped
 				sourceQuest = 55608,	-- Shop Project
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.4, 38.7, MECHAGON },
+				groups = {
+					objective(1, {	-- 0/3 Repeating Wrenchbots delivered to Recycler Kerchunk
+						provider = { "n", 149982 },	-- Repeating Wrenchbot
+						coord = { 74.4, 41.2, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Recycler Kerchunk
+						provider = { "n", 150573 },	-- Recycler Kerchunk
+						coord = { 71.4, 38.6, MECHAGON },
+					}),
+				},
 			}),
 			q(56747, {	-- Rustbolt Requisitions: Akunda's Bite (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.3, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Akunda's Bite
+						provider = { "i", 152507 },	-- Akunda's Bite
+						cr = 133870,	-- Diseased Lasher
+					}),
+				},
 			}),
 			q(56749, {	-- Rustbolt Requisitions: Akunda's Bite (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Akunda's Bite
+						provider = { "i", 152507 },	-- Akunda's Bite
+						cr = 133870,	-- Diseased Lasher
+					}),
+				},
 			}),
 			q(56751, {	-- Rustbolt Requisitions: Calcified Bone (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.3, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Calcified Bone
+						provider = { "i", 154165 },	-- Calcified Bone
+					}),
+				},
 			}),
 			q(56750, {	-- Rustbolt Requisitions: Calcified Bone (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Calcified Bone
+						provider = { "i", 154165 },	-- Calcified Bone
+					}),
+				},
 			}),
 			q(56753, {	-- Rustbolt Requisitions: Deep Sea Satin (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.3, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Deep Sea Satin
+						provider = { "i", 152577 },	-- Deep Sea Satin
+					}),
+				},
 			}),
 			q(56752, {	-- Rustbolt Requisitions: Deep Sea Satin (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Deep Sea Satin
+						provider = { "i", 152577 },	-- Deep Sea Satin
+					}),
+				},
 			}),
 			q(56363, {	-- Rustbolt Requisitions: Frenzied Fangtooth (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.3, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Frenzied Fangtooth
+						provider = { "i", 152545 },	-- Frenzied Fangtooth
+					}),
+				},
 			}),
 			q(56364, {	-- Rustbolt Requisitions: Frenzied Fangtooth (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Frenzied Fangtooth
+						provider = { "i", 152545 },	-- Frenzied Fangtooth
+					}),
+				},
 			}),
 			q(56763, {	-- Rustbolt Requisitions: Great Sea Catfish (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.3, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Great Sea Catfish
+						provider = { "i", 152547 },	-- Great Sea Catfish
+						crs = {
+							152274,	-- Bloodfin Murloc
+							152883,	-- Zanj'ir Myrmidon
+							154285,	-- Vengeful Highborne
+						},
+					}),
+				},
 			}),
 			q(56762, {	-- Rustbolt Requisitions: Great Sea Catfish (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Great Sea Catfish
+						provider = { "i", 152547 },	-- Great Sea Catfish
+						crs = {
+							152274,	-- Bloodfin Murloc
+							152883,	-- Zanj'ir Myrmidon
+							154285,	-- Vengeful Highborne
+						},
+					}),
+				},
 			}),
 			q(56761, {	-- Rustbolt Requisitions: Lane Snapper (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Lane Snapper
+						provider = { "i", 152546 },	-- Lane Snapper
+					}),
+				},
 			}),
 			q(56765, {	-- Rustbolt Requisitions: Lane Snapper (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Lane Snapper
+						provider = { "i", 152546 },	-- Lane Snapper
+					}),
+				},
 			}),
 			q(56755, {	-- Rustbolt Requisitions: Monelite Ore (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Monelite Ore
+						provider = { "i", 152512 },	-- Monelite Ore
+						coord = { 70.0, 61.0, MECHAGON },
+						cr = 150825,	-- Irradiated Elemental
+					}),
+				},
 			}),
 			q(56754, {	-- Rustbolt Requisitions: Monelite Ore (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Monelite Ore
+						provider = { "i", 152512 },	-- Monelite Ore
+						coord = { 70.0, 61.0, MECHAGON },
+						cr = 150825,	-- Irradiated Elemental
+					}),
+				},
 			}),
 			q(55378, {	-- Rustbolt Requisitions: Shimmerscale (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Shimmerscale
+						provider = { "i", 153050 },	-- Shimmerscale
+						crs = {
+							151998,	-- Saurolisk Bonenipper
+							152001,	-- Bonepicker
+							153224,	-- Sharptooth Darter
+							153699,	-- Saurolisk Sourback
+						},
+					}),
+				},
 			}),
 			q(55382, {	-- Rustbolt Requisitions: Shimmerscale (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Shimmerscale
+						provider = { "i", 153050 },	-- Shimmerscale
+						crs = {
+							151998,	-- Saurolisk Bonenipper
+							152001,	-- Bonepicker
+							153224,	-- Sharptooth Darter
+							153699,	-- Saurolisk Sourback
+						},
+					}),
+				},
 			}),
 			q(55379, {	-- Rustbolt Requisitions: Star Moss (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Star Moss
+						provider = { "i", 152506 },	-- Star Moss
+					}),
+				},
 			}),
 			q(55383, {	-- Rustbolt Requisitions: Star Moss (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Star Moss
+						provider = { "i", 152506 },	-- Star Moss
+					}),
+				},
 			}),
 			q(55380, {	-- Rustbolt Requisitions: Storm Silver Ore (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Storm Silver Ore
+						provider = { "i", 152579 },	-- Storm Silver Ore
+						crs = {
+							122984,	-- Dazar'ai Colossus
+							128447,	-- Stormbound Conqueror
+							129436,	-- Soul-Trapped Guardian
+							130635,	-- Stonefury
+							133935,	-- Animated Guardian
+							134739,	-- Purification Construct
+							136614,	-- Infused Bedrock
+							136615,	-- Azerite-Infused Elemental
+							137969,	-- Interment Construct
+							141727,	-- Rumbling Exile
+						},
+					}),
+				},
 			}),
 			q(55381, {	-- Rustbolt Requisitions: Storm Silver Ore (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Storm Silver Ore
+						provider = { "i", 152579 },	-- Storm Silver Ore
+						crs = {
+							122984,	-- Dazar'ai Colossus
+							128447,	-- Stormbound Conqueror
+							129436,	-- Soul-Trapped Guardian
+							130635,	-- Stonefury
+							133935,	-- Animated Guardian
+							134739,	-- Purification Construct
+							136614,	-- Infused Bedrock
+							136615,	-- Azerite-Infused Elemental
+							137969,	-- Interment Construct
+							141727,	-- Rumbling Exile
+						},
+					}),
+				},
 			}),
 			q(56760, {	-- Rustbolt Requisitions: Tempest Hide (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/15 Tempest Hide
+						provider = { "i", 154722 },	-- Tempest Hide
+					}),
+				},
 			}),
 			q(56759, {	-- Rustbolt Requisitions: Tempest Hide (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/15 Tempest Hide
+						provider = { "i", 154722 },	-- Tempest Hide
+					}),
+				},
 			}),
 			q(56361, {	-- Rustbolt Requisitions: Tidespray Linen (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Tidespray Linen
+						provider = { "i", 152576 },	-- Tidespray Linen
+					}),
+				},
 			}),
 			q(56362, {	-- Rustbolt Requisitions: Tidespray Linen (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Tidespray Linen
+						provider = { "i", 152576 },	-- Tidespray Linen
+					}),
+				},
 			}),
 			q(56757, {	-- Rustbolt Requisitions: Winter's Kiss (A)
 				provider = { "n", 149813 },	-- Gila Crosswires
 				coord = { 77.7, 40.4, MECHAGON },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Winter's Kiss
+						provider = { "i", 152508 },	-- Winter's Kiss
+						cr = 133870,	-- Diseased Lasher
+					}),
+				},
 			}),
 			q(56758, {	-- Rustbolt Requisitions: Winter's Kiss (H)
 				provider = { "n", 150563 },	-- Skaggit
 				coord = { 73.8, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Winter's Kiss
+						provider = { "i", 152508 },	-- Winter's Kiss
+						cr = 133870,	-- Diseased Lasher
+					}),
+				},
 			}),
 			q(56131, {	-- Security First
 				description = "One-time completion per character.",
 				sourceQuest = 55736,	-- Welcome to the Resistance
 				lvl = { 50 },
 				groups = {
+					objective(1, {	-- 0/3 Rare Enemies slain in Mechagon
+						providers = {
+							{ "n", 149847 },	-- Crazed Trogg
+							{ "n", 150937 },	-- Seaspit
+							{ "n", 151308 },	-- Boggac Skullbash
+							{ "n", 151672 },	-- Mecharantula
+							{ "n", 151933 },	-- Malfunctioning Beastbot
+							{ "n", 152007 },	-- Killsaw
+							{ "n", 152570 },	-- Crazed Trogg
+							{ "n", 153205 },	-- Gemicide
+							{ "n", 154153 },	-- Enforcer KX-T57
+							{ "n", 154701 },	-- Gorged Gear-Cruncher
+							{ "n", 150342 },	-- Earthbreaker Gulroc
+							{ "n", 151124 },	-- Mechagonian Nullifier
+						},
+					}),
 					i(168832),	-- Galvanic Oscillator
 				},
 			}),
@@ -970,9 +1775,19 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 150573 },	-- Recycler Kerchunk
 				coord = { 71.4, 38.7, MECHAGON },
 				groups = {
-					i(168115),	-- Mechanobot Ignition (QI!)
-					i(168113),	-- Multi-Leg Chaindrive (QI!)
-					i(168114),	-- Shellsteel Casing (QI!)
+					objective(1, {	-- 0/1 Mechanobot Ignition
+						provider = { "i", 168115 },	-- Mechanobot Ignition
+					}),
+					objective(2, {	-- 0/1 Shellsteel Casing
+						provider = { "i", 168114 },	-- Shellsteel Casing
+						coord = { 80.2, 55.8, MECHAGON },
+						cr = 152319,	-- Steelplated Hardshell
+					}),
+					objective(3, {	-- 0/1 Multi-Leg Chaindrive
+						provider = { "i", 168113 },	-- Multi-Leg Chaindrive
+						coord = { 86.4, 27.4, MECHAGON },
+						cr = 152315,	-- Sparkweaver Ohm
+					}),
 				},
 			}),
 			q(56740, {	-- S.P.A.R.E. Crates
@@ -987,7 +1802,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 			}),
 			q(56501, {	-- Taking the Air Out
 				description = "Only available during Unprofitable Ventures.",
-				provider = { "i", 169682 },	-- Venture Co. Rocket Box
+				qs = 169682,	-- Venture Co. Rocket Box (QS!)
 				coords = {
 					{ 47.6, 36.8, MECHAGON },	-- Alliance
 					{ 42.6, 41.4, MECHAGON },	-- Horde
@@ -997,7 +1812,22 @@ maproot(KUL_TIRAS, MECHAGON, {
 					155259,	-- Lifting Specialist Gogo <Venture Co.> (Horde)
 					155202,	-- Profit Maker Grifa <Venture Co.> (Alliance)
 				},
-				groups = { i(169681) },	-- BOOM-TASTIC 3000 (QI!)
+				qi = 169681,	-- BOOM-TASTIC 3000 (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Venture Co. Transport destroyed
+						provider = { "n", 155223 },	-- Venture Co. Transport
+						coord = { 41.0, 36.8, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Venture Co. Rocket Box
+						provider = { "i", 169682 },	-- Venture Co. Rocket Box
+						crs = {
+							155201,	-- Share Stealer Wonka <Venture Co.>
+							155202,	-- Profit Maker Grifa <Venture Co.>
+							155259,	-- Lifting Specialist Gogo <Venture Co.>
+							155263,	-- Problem Solver Skitz <Venture Co.>
+						},
+					}),
+				},
 			}),
 			q(55696, {	-- Test Drive
 				sourceQuest = 56175,	-- Emission Free
@@ -1010,7 +1840,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 24.2, 75.3, MECHAGON },
 				isDaily = true,
 				groups = {
-					o(327620, {	-- Family Jewelry
+					objective(1, {	-- 0/75 Family Jewelry
+						providers = {
+							{ "i", 169241 },	-- Family Jewelry
+							{ "o", 327620 },	-- Family Jewelry
+						},
 						coords = {
 							{ 14.4, 83.9, MECHAGON },
 							{ 14.6, 84.1, MECHAGON },
@@ -1030,7 +1864,6 @@ maproot(KUL_TIRAS, MECHAGON, {
 							{ 25.2, 84.7, MECHAGON },
 							{ 25.5, 85.0, MECHAGON },
 						},
-						groups = { i(169241) },	-- Family Jewelry (QI!)
 					}),
 				},
 			}),
@@ -1039,13 +1872,24 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 153982 },	-- Izira Gearsworn
 				coord = { 72.7, 33.9, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Bondo Bigblock slain
+						provider = { "n", 153984 },	-- Bondo Bigblock <Yard King>
+						coord = { 62.0, 39.2, MECHAGON },
+					}),
+				},
 			}),
 			q(55695, {	-- That New Mount Smell
 				provider = { "n", 152321 },	-- Cork Stuttguard
 				coord = { 63.2, 43.0, MECHAGON },
 				isDaily = true,
 				groups = {
-					o_repeated({	-- Golden Cogpaste
+					objective(1, {	-- 0/8 Golden Cogpaste
+						providers = {
+							{ "i", 168246 },	-- Golden Cogpaste
+							{ "o", 325976 },	-- Golden Cogpaste
+							{ "o", 325980 },	-- Golden Cogpaste
+						},
 						coords = {
 							{ 67.0, 63.9, MECHAGON },
 							{ 67.9, 60.4, MECHAGON },
@@ -1062,11 +1906,6 @@ maproot(KUL_TIRAS, MECHAGON, {
 							{ 80.2, 63.2, MECHAGON },
 							{ 80.6, 60.4, MECHAGON },
 							{ 81.4, 63.6, MECHAGON },
-						},
-						groups = {
-							i(168246),	-- Golden Cogpaste (QI!)
-							o(325976),	-- Golden Cogpaste
-							o(325980),	-- Golden Cogpaste
 						},
 					}),
 				},
@@ -1115,11 +1954,40 @@ maproot(KUL_TIRAS, MECHAGON, {
 				description = "This quest is only available if you pick up the clue from the |cFFffffffHearthstone Card|r while on |cFFefc400Clues Abound|r.",
 				provider = { "n", 152633 },	-- Sir Finley Mrrgglton
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Leaona Mistcaller rescued
+						provider = { "n", 153349 },	-- Leona Mistcaller <Explorers League>
+						coord = { 74.0, 59.0, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Dunkin Crackjaw rescued
+						provider = { "n", 153535 },	-- Dunkin Crackjaw <Explorers League>
+						coord = { 85.6, 73.8, MECHAGON },
+					}),
+					objective(3, {	-- 0/1 Adalin Halfheight rescued
+						provider = { "n", 153538 },	-- Adalin Halfheight <Explorers League>
+						coord = { 75.2, 69.8, MECHAGON },
+					}),
+				},
 			}),
 			q(54090, {	-- Toys For Destruction
 				provider = { "n", 151006 },	-- Rocket-Chief Fuselage
 				coord = { 69.7, 33.1, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Rocket-Chief Fuselage to begin
+						provider = { "n", 151006 },	-- Rocket-Chief Fuselage <B.O.O.M. Commander>
+						coord = { 69.8, 33.0, MECHAGON },
+					}),
+					objective(7, {	-- 0/1 Bolt Thrower
+						provider = { "n", 153362 },	-- Bolt Thrower
+					}),
+					objective(8, {	-- 0/1 Lightning Zap 5000 slain
+						provider = { "n", 151744 },	-- Lightning Zap 5000
+					}),
+					objective(9, {	-- 0/1 Volatile Blaster slain
+						provider = { "n", 155754 },	-- Volatile Blaster
+					}),
+				},
 			}),
 			q(56572, {	-- Toys Like Us
 				provider = { "n", 155450 },	-- Jepetto Joybuzz
@@ -1141,7 +2009,14 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 152747 },	-- Christy Punchcog
 				coord = { 69.7, 32.3, MECHAGON },
 				groups = {
-					i(168250),	-- Microcogs (QI!)
+					objective(1, {	-- 0/20 Microcogs
+						provider = { "i", 168250 },	-- Microcogs
+						crs = {
+							152287,	-- Motospider
+							152288,	-- Motospider
+							154219,	-- Motospider
+						},
+					}),
 					i(167555),	-- Pocket-Sized Computation Device
 				},
 			}),
@@ -1149,6 +2024,20 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 155187 },	-- Maokka
 				coord = { 72.1, 37.1, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Pummeller Grey slain
+						provider = { "n", 155228 },	-- Pummeller Grey <Venture Co.>
+						coord = { 41.0, 32.0, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Pummeller Red slain
+						provider = { "n", 155220 },	-- Pummeller Red <Venture Co.>
+						coord = { 44.0, 46.8, MECHAGON },
+					}),
+					objective(3, {	-- 0/1 Pummeller Orange slain
+						provider = { "n", 155227 },	-- Pummeller Orange <Venture Co.>
+						coord = { 40.0, 38.4, MECHAGON },
+					}),
+				},
 			}),
 			q(56083, {	-- Unsafe Work Conditions
 				sourceQuest = 55736,	-- Welcome to the Resistance
@@ -1156,17 +2045,50 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 73.7, 26.0, MECHAGON },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/15 Attacking bots slain
+						providers = {
+							{ "n", 149843 },	-- Motoegg Tender
+							{ "n", 152315 },	-- Sparkweaver Ohm
+							{ "n", 153523 },	-- Enraged Rustbot
+							{ "n", 155081 },	-- Sparkweaver Ohm
+							{ "n", 155352 },	-- Motospider
+							{ "n", 152283 },	-- Rampaging Scrapbot
+							{ "n", 152992 },	-- Rampaging Motospider
+							{ "n", 154219 },	-- Motospider
+							{ "n", 155082 },	-- Motoegg Tender
+							{ "n", 155363 },	-- Motoegg Tender
+							{ "n", 152287 },	-- Motospider
+							{ "n", 152994 },	-- Leaping Bugbot
+						},
+					}),
+				},
 			}),
 			q(56335, {	-- Wanna Charge? Gotta Pay!
 				sourceQuest = 56320,	-- Your First Charge is Free
 				qg = 154534,	-- Flux
 				coord = { 61.4, 37.5, MECHAGON },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Energy Cell
+						provider = { "i", 166970 },	-- Energy Cell
+					}),
+				},
 			}),
 			q(56434, {	-- WANTED: Junkbrat and Roadtrogg
 				provider = { "o", 329641 },	-- Wanted: Junkbrat and Roadtrogg
 				coord = { 67.3, 35.2, MECHAGON },
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Junkbrat slain
+						provider = { "n", 150393 },	-- Junkbrat
+						coord = { 59.0, 42.6, MECHAGON },
+					}),
+					objective(2, {	-- 0/1 Roadtrogg slain
+						provider = { "n", 150389 },	-- Roadtrogg
+						coord = { 58.8, 42.4, MECHAGON },
+					}),
+				},
 			}),
 			q(56508, {	-- Waste Not (picked up while doing "A Direct Approach," but not sure if you have to be on that quest or what the SQs are)
 				provider = { "o", 329715 },	-- Useful Bits and Pieces
@@ -1175,12 +2097,43 @@ maproot(KUL_TIRAS, MECHAGON, {
 					{ 43.0, 41.1, MECHAGON },
 				},
 				isDaily = true,
-				groups = { i(169686) },	-- Useful Bits and Pieces (QI!)
+				groups = {
+					objective(1, {	-- 0/20 Useful Bits and Pieces
+						providers = {
+							{ "i", 169686 },	-- Useful Bits and Pieces
+							{ "o", 329714 },	-- Useful Bits and Pieces
+						},
+						coords = {
+							{ 37.7, 29.9, MECHAGON },
+							{ 39.0, 39.4, MECHAGON },
+							{ 39.3, 32.8, MECHAGON },
+							{ 40.4, 30.4, MECHAGON },
+							{ 41.2, 42.2, MECHAGON },
+							{ 42.1, 48.1, MECHAGON },
+							{ 42.7, 33.1, MECHAGON },
+							{ 43.4, 51.0, MECHAGON },
+							{ 44.2, 33.9, MECHAGON },
+							{ 44.2, 40.3, MECHAGON },
+						},
+					}),
+				},
 			}),
 			q(55995, {	-- We Can Fix It
 				sourceQuest = 55729,	-- The Resistance Needs You!
 				provider = { "n", 150956 },	-- Broken Drill Rig
 				coord = { 56.7, 59.7, MECHAGON },
+				groups = {
+					objective(1, {	-- 0/40 Spare Parts
+						provider = { "i", 166846 },	-- Spare Parts
+					}),
+					objective(2, {	-- 0/1 Energy Cell
+						providers = {
+							{ "i", 170500 },	-- Energy Cell
+							{ "o", 332623 },	-- Mechanized Chest
+						},
+						coord = { 52.4, 61.7, MECHAGON },
+					}),
+				},
 			}),
 			q(55685, {	-- We Come in Peace... and Profit
 				sourceQuest = 55652,	-- Prospectus Bay
@@ -1202,6 +2155,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 154534 },	-- Flux
 				coord = { 61.2, 37.4, MECHAGON },
 				repeatable = true,	-- repeatable when the tower is up to craft filled energy cells
+				groups = {
+					objective(1, {	-- 0/25 Spare Parts
+						provider = { "i", 166846 },	-- Spare Parts
+					}),
+				},
 			}),
 			q(55979, {	-- Iteration is Key
 				description = "You do not lose your Ub3r-Spanner while completing this quest, you simply need to have it in your inventory.",
@@ -1212,167 +2170,171 @@ maproot(KUL_TIRAS, MECHAGON, {
 				requireSkill = ENGINEERING,
 				DisablePartySync = true,
 				groups = {
-					i(168532),	-- Overcharged Mecha-core (QI!)
+					objective(1, {	-- 0/1 Overcharged Mecha-core
+						provider = { "i", 168532 },	-- Overcharged Mecha-core
+						coord = { 62.8, 59.2, MECHAGON },
+						cr = 153570,	-- Overcharged Mechanocrawler
+					}),
 				},
 			}),
 		}),
 		-- Blueprints
 		n(QUESTS, {
 			q(55030, {	-- Blueprint: Scrap Trap
-				provider = { "i", 167042 },	-- Blueprint: Scrap Trap
+				qs = 167042,	-- Blueprint: Scrap Trap (QS!)
 			}),
 			q(55056, {	-- Blueprint: Mechanocat Laser Pointer
-				provider = { "i", 167787 },	-- Blueprint: Mechanocat Laser Pointer
+				qs = 167787,	-- Blueprint: Mechanocat Laser Pointer (QS!)
 			}),
 			q(55057, {	-- Blueprint: Canned Minnows
-				provider = { "i", 167836 },	-- Blueprint: Canned Minnows
+				qs = 167836,	-- Blueprint: Canned Minnows (QS!)
 			}),
 			q(55058, {	-- Blueprint: Vaultbot Key
-				provider = { "i", 167843 },	-- Blueprint: Vaultbot Key
+				qs = 167843,	-- Blueprint: Vaultbot Key (QS!)
 			}),
 			q(55059, {	-- Blueprint: Emergency Repair Kit
-				provider = { "i", 167844 },	-- Blueprint: Emergency Repair Kit
+				qs = 167844,	-- Blueprint: Emergency Repair Kit (QS!)
 			}),
 			q(55060, {	-- Blueprint: Emergency Powerpack
-				provider = { "i", 167845 },	-- Blueprint: Emergency Powerpack
+				qs = 167845,	-- Blueprint: Emergency Powerpack (QS!)
 			}),
 			q(55061, {	-- Blueprint: Mechano-Treat
-				provider = { "i", 167846 },	-- Blueprint: Mechano-Treat
+				qs = 167846,	-- Blueprint: Mechano-Treat (QS!)
 			}),
 			q(55062, {	-- Blueprint: Ultrasafe Transporter: Mechagon
-				provider = { "i", 167847 },	-- Blueprint: Ultrasafe Transporter: Mechagon
+				qs = 167847,	-- Blueprint: Ultrasafe Transporter: Mechagon (QS!)
 			}),
 			q(55063, {	-- Blueprint: G99.99 Landshark
-				provider = { "i", 167871 },	-- Blueprint: G99.99 Landshark
+				qs = 167871,	-- Blueprint: G99.99 Landshark (QS!)
 			}),
 			q(55064, {	-- Blueprint: Rustbolt Gramophone
-				provider = { "i", 168062 },	-- Blueprint: Rustbolt Gramophone
+				qs = 168062,	-- Blueprint: Rustbolt Gramophone (QS!)
 			}),
 			q(55065, {	-- Blueprint: Rustbolt Kegerator
-				provider = { "i", 168063 },	-- Blueprint: Rustbolt Kegerator
+				qs = 168063,	-- Blueprint: Rustbolt Kegerator (QS!)
 			}),
 			q(55066, {	-- Blueprint: Beastbot Powerpack
-				provider = { "i", 168219 },	-- Blueprint: Beastbot Powerpack
+				qs = 168219,	-- Blueprint: Beastbot Powerpack (QS!)
 			}),
 			q(55068, {	-- Blueprint: BAWLD-371
-				provider = { "i", 168248 },	-- Blueprint: BAWLD-371
+				qs = 168248,	-- Blueprint: BAWLD-371 (QS!)
 			}),
 			q(55069, {	-- Blueprint: Protocol Transference Device
-				provider = { "i", 168490 },	-- Blueprint: Protocol Transference Device
+				qs = 168490,	-- Blueprint: Protocol Transference Device (QS!)
 			}),
 			q(55071, {	-- Blueprint: Emergency Rocket Chicken
-				provider = { "i", 168492 },	-- Blueprint: Emergency Rocket Chicken
+				qs = 168492,	-- Blueprint: Emergency Rocket Chicken (QS!)
 			}),
 			q(55072, {	-- Blueprint: Battle Box
-				provider = { "i", 168493 },	-- Blueprint: Battle Box
+				qs = 168493,	-- Blueprint: Battle Box (QS!)
 			}),
 			q(55073, {	-- Blueprint: Rustbolt Resistance Insignia
-				provider = { "i", 168494 },	-- Blueprint: Rustbolt Resistance Insignia
+				qs = 168494,	-- Blueprint: Rustbolt Resistance Insignia (QS!)
 			}),
 			q(55074, {	-- Blueprint: Rustbolt Requisitions
-				provider = { "i", 168495 },	-- Blueprint: Rustbolt Requisitions
+				qs = 168495,	-- Blueprint: Rustbolt Requisitions (QS!)
 			}),
 			q(56145, {	-- Blueprint: Advanced Adventurer Augment
-				provider = { "i", 169112 },	-- Blueprint: Advanced Adventurer Augment
+				qs = 169112,	-- Blueprint: Advanced Adventurer Augment (QS!)
 			}),
 			q(56165, {	-- Blueprint: Extraordinary Adventurer Augment
-				provider = { "i", 169134 },	-- Blueprint: Extraordinary Adventurer Augment
+				qs = 169134,	-- Blueprint: Extraordinary Adventurer Augment (QS!)
 			}),
 			q(56086, {	-- Blueprint: Holographic Digitalization Relay
-				provider = { "i", 168906 },	-- Blueprint: Holographic Digitalization Relay
+				qs = 168906,	-- Blueprint: Holographic Digitalization Relay (QS!)
 			}),
 			q(55075, {	-- Blueprint: Orange Spraybot
-				provider = { "i", 169167 },	-- Blueprint: Orange Spraybot
+				qs = 169167,	-- Blueprint: Orange Spraybot (QS!)
 			}),
 			q(55076, {	-- Blueprint: Green Spraybot
-				provider = { "i", 169168 },	-- Blueprint: Green Spraybot
+				qs = 169168,	-- Blueprint: Green Spraybot (QS!)
 			}),
 			q(55077, {	-- Blueprint: Blue Spraybot
-				provider = { "i", 169169 },	-- Blueprint: Blue Spraybot
+				qs = 169169,	-- Blueprint: Blue Spraybot (QS!)
 			}),
 			q(55078, {	-- Blueprint: Utility Mechanoclaw
-				provider = { "i", 169170 },	-- Blueprint: Utility Mechanoclaw
+				qs = 169170,	-- Blueprint: Utility Mechanoclaw (QS!)
 			}),
 			q(55079, {	-- Blueprint: Microbot XD
-				provider = { "i", 169171 },	-- Blueprint: Microbot XD
+				qs = 169171,	-- Blueprint: Microbot XD (QS!)
 			}),
 			q(55081, {	-- Blueprint: Anti-Gravity Pack
-				provider = { "i", 169173 },	-- Blueprint: Anti-Gravity Pack
+				qs = 169173,	-- Blueprint: Anti-Gravity Pack (QS!)
 			}),
 			q(55083, {	-- Blueprint: Annoy-o-Tron Gang
-				provider = { "i", 169175 },	-- Blueprint: Annoy-o-Tron Gang
+				qs = 169175,	-- Blueprint: Annoy-o-Tron Gang (QS!)
 			}),
 			q(55084, {	-- Blueprint: Encrypted Black Market Radio
-				provider = { "i", 169176 },	-- Blueprint: Encrypted Black Market Radio
+				qs = 169176,	-- Blueprint: Encrypted Black Market Radio (QS!)
 			}),
 			q(55067, {	-- Blueprint: Re-Procedurally Generated Punchcard
-				provider = { "i", 168220 },	-- Blueprint: Re-Procedurally Generated Punchcard
+				qs = 168220,	-- Blueprint: Re-Procedurally Generated Punchcard (QS!)
 			}),
 			q(56087, {	-- Blueprint: Experimental Adventurer Augment
-				provider = { "i", 168908 },	-- Blueprint: Experimental Adventurer Augment
+				qs = 168908,	-- Blueprint: Experimental Adventurer Augment (QS!)
 			}),
 			q(55082, {	-- Blueprint: Rustbolt Pocket Turret
-				provider = { "i", 169174 },	-- Blueprint: Rustbolt Pocket Turret
+				qs = 169174,	-- Blueprint: Rustbolt Pocket Turret (QS!)
 			}),
 			q(55070, {	-- Blueprint: Personal Time Displacer
-				provider = { "i", 168491 },	-- Blueprint: Personal Time Displacer
+				qs = 168491,	-- Blueprint: Personal Time Displacer (QS!)
 			}),
 			q(55080, {	-- Blueprint: Perfectly Timed Differential
-				provider = { "i", 169172 },	-- Blueprint: Perfectly Timed Differential
+				qs = 169172,	-- Blueprint: Perfectly Timed Differential (QS!)
 			}),
 		}),
 		-- Paint Bottles
 		n(QUESTS, {
 			q(56908, {	-- Paint Bottle: Goblin Green
-				provider = { "i", 170147 },	-- Paint Bottle: Goblin Green
+				qs = 170147,	-- Paint Bottle: Goblin Green (QS!)
 			}),
 			q(56907, {	-- Paint Bottle: Nukular Red
-				provider = { "i", 170146 },	-- Paint Bottle: Nukular Red
+				qs = 170146,	-- Paint Bottle: Nukular Red (QS!)
 			}),
 			q(56909, {	-- Paint Bottle: Electric Blue
-				provider = { "i", 170148 },	-- Paint Bottle: Electric Blue
+				qs = 170148,	-- Paint Bottle: Electric Blue (QS!)
 			}),
 		}),
 		-- Paint Vials
 		n(QUESTS, {
 			q(55456, {	-- Paint Vial: Copper Trim
-				provider = { "i", 167795 },	-- Paint Vial: Copper Trim
+				qs = 167795,	-- Paint Vial: Copper Trim (QS!)
 			}),
 			q(55455, {	-- Paint Vial: Mechagon Gold
-				provider = { "i", 167796 },	-- Paint Vial: Mechagon Gold
+				qs = 167796,	-- Paint Vial: Mechagon Gold (QS!)
 			}),
 			q(55452, {	-- Paint Vial: Fel Mint Green
-				provider = { "i", 167792 },	-- Paint Vial: Fel Mint Green
+				qs = 167792,	-- Paint Vial: Fel Mint Green (QS!)
 			}),
 			q(55457, {	-- Paint Vial: Overload Orange
-				provider = { "i", 167793 },	-- Paint Vial: Overload Orange
+				qs = 167793,	-- Paint Vial: Overload Orange (QS!)
 			}),
 			q(55454, {	-- Paint Vial: Lemonade Steel
-				provider = { "i", 167794 },	-- Paint Vial: Lemonade Steel
+				qs = 167794,	-- Paint Vial: Lemonade Steel (QS!)
 			}),
 			q(55517, {	-- Paint Vial: Big-ol Bronze
-				provider = { "i", 168001 },	-- Paint Vial: Big-ol Bronze
+				qs = 168001,	-- Paint Vial: Big-ol Bronze (QS!)
 			}),
 			q(55451, {	-- Paint Vial: Fireball Red
-				provider = { "i", 167790 },	-- Paint Vial: Fireball Red
+				qs = 167790,	-- Paint Vial: Fireball Red (QS!)
 			}),
 		}),
 		-- Vinyls
 		n(QUESTS, {
 			q(56516, {	-- Vinyl: Mimiron's Brainstorm
-				provider = { "i", 169689 },	-- Vinyl: Mimiron's Brainstorm
+				qs = 169689,	-- Vinyl: Mimiron's Brainstorm (QS!)
 			}),
 			q(56517, {	-- Vinyl: Battle of Gnomeregan
-				provider = { "i", 169690 },	-- Vinyl: Battle of Gnomeregan
+				qs = 169690,	-- Vinyl: Battle of Gnomeregan (QS!)
 			}),
 			q(56515, {	-- Vinyl: Gnomeregan Forever
-				provider = { "i", 169688 },	-- Vinyl: Gnomeregan Forever
+				qs = 169688,	-- Vinyl: Gnomeregan Forever (QS!)
 			}),
 			q(56518, {	-- Vinyl: Depths of Ulduar
-				provider = { "i", 169691 },	-- Vinyl: Depths of Ulduar
+				qs = 169691,	-- Vinyl: Depths of Ulduar (QS!)
 			}),
 			q(56519, {	-- Vinyl: Triumph of Gnomeregan
-				provider = { "i", 169692 },	-- Vinyl: Triumph of Gnomeregan
+				qs = 169692,	-- Vinyl: Triumph of Gnomeregan (QS!)
 			}),
 		}),
 	},

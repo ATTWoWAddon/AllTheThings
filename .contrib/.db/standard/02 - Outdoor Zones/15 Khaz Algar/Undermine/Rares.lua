@@ -51,6 +51,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 231329 },	-- De-Pollution Station X1119
 				coord = { 41.2, 91.4, UNDERMINE },
 				isWeekly = true,
+				groups = {
+					objective(2, {	-- 0/1 Darkfuse Precipitant slain
+						provider = { "n", 231310 },	-- Darkfuse Precipitant
+						coord = { 41.4, 92.0, UNDERMINE },
+					}),
+				},
 			}),
 			q(86414, {	-- Magno-Scrapper 9000
 				-- sourceQuests = { 84951 },	-- HQT: Bilgewater Cartel weekly contract
@@ -58,6 +64,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				coord = { 40.0, 22.4, UNDERMINE },
 				isWeekly = true,
 				groups = {
+					objective(2, {	-- 0/1 M.A.G.N.O. slain
+						provider = { "n", 234480 },	-- M.A.G.N.O.
+						coord = { 39.8, 22.0, UNDERMINE },
+					}),
 					o(503440),	-- Discarded Goods
 				},
 			}),
@@ -66,6 +76,12 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				provider = { "n", 234751 },	-- Noggenfogger Recall Technician
 				coord = { 32.0, 76.5, UNDERMINE },
 				isWeekly = true,
+				groups = {
+					objective(2, {	-- 0/1 Giovante slain
+						provider = { "n", 234499 },	-- Giovante <Unwitting Trial>
+						coord = { 31.2, 75.6, UNDERMINE },
+					}),
+				},
 			}),
 			q(86428, {	-- Voltstrike the Charged
 				-- sourceQuests = { 84954 },	-- HQT: Blackwater Cartel weekly contract
@@ -73,6 +89,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				coord = { 61.4, 25.2, UNDERMINE },
 				isWeekly = true,
 				groups = {
+					objective(2, {	-- 0/1 Voltstrike the Charged slain
+						provider = { "n", 233472 },	-- Voltstrike the Charged
+						coord = { 62.8, 26.2, UNDERMINE },
+					}),
 					i(234971),	-- Chunk of Charged Glass (QI!)
 					o(503450),	-- Chunk of Charged Glass
 				},
@@ -83,6 +103,10 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				coord = { 56.7, 79.0, UNDERMINE },
 				isWeekly = true,
 				groups = {
+					objective(2, {	-- 0/1 Scrapchewer slain
+						provider = { "n", 233471 },	-- Scrapchewer <Workplace Liability>
+						coord = { 57.0, 78.8, UNDERMINE },
+					}),
 					i(234970),	-- Partially-Drained Battery (QI!)
 					o(508727),	-- Partially-Drained Battery
 				},

@@ -95,6 +95,12 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Kortas Darkhammer
+								provider = { "n", 66515 },	-- Kortas Darkhammer <Master Pet Tamer>
+								coord = { 35.4, 27.8, SEARING_GORGE },
+							}),
+						},
 					}),
 				},
 			}),
@@ -546,12 +552,12 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			}),
 			q(7704, {	-- Look at the Size of It!
 				providers = {
-					{ "i",  18950 },	-- Chambermaid Pillaclencher's Pillow
 					{ "o", 179832 },	-- Pillamaster's Ornate Pillow
 					{ "n",  14636 },	-- Chambermaid Pillaclencher
 				},
 				timeline = { CREATED_1_12_1, ADDED_3_3_0, REMOVED_4_0_3 },
 				lvl = 45,
+				qi = 18950,	-- Pillamaster's Pillow (PQI!)
 				groups = {
 					i(18951, {	-- Evonice's Landin' Pilla
 						timeline = { CREATED_1_12_1, ADDED_3_3_0 },
@@ -572,6 +578,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 				coord = { 46.0, 29.8, SEARING_GORGE },
 				timeline = { ADDED_4_0_3 },
+				qi = 18950,	-- Pillamaster's Pillow (PQI!)
 				groups = {
 					i(18951, {	-- Evonice's Landin' Pilla
 						timeline = { CREATED_1_12_1, ADDED_3_3_0 },
@@ -1058,14 +1065,12 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
 				-- #endif
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
-				providers = {
-					{ "i",  10443 },	-- Singed Letter
-					{ "o", 175704 },	-- Singed Letter
-				},
+				provider = { "o", 175704 },	-- Singed Letter
 				coord = { 74.5, 19.3, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				qi = 10443,	-- Singed Letter (PQI!)
 			}),
 			q(28055, {	-- Sweet, Horrible Freedom
 				sourceQuest = 28052,	-- Operation: Stir the Cauldron
@@ -1137,10 +1142,8 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 			}),
 			q(3181, {	-- The Horn of the Beast
-				providers = {
-					{ "i", 10000 },	-- Margol's Horn
-					{ "i", 10005 },	-- Margol's Gigantic Horn
-				},
+				qs = 10000,	-- Margol's Horn (QS!)
+				qi = 10005,	-- Margol's Gigantic Horn (PQI!)
 				coord = { 73.0, 77.2, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
 				maps = { LOCH_MODAN },

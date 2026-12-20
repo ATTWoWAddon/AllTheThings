@@ -181,6 +181,9 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					qg = 274915,	-- Valeera Sanguinar
 					coord = { 62.8, 72.0, MAP.MIDNIGHT.EVERSONG_WOODS },
 					groups = {
+						objective(3, {	-- 0/1 Follow Valeera
+							provider = { "n", 248567 },	-- Valeera Sanguinar
+						}),
 						o(693668, {	-- Broken Tablet
 							-- Exo Note: This is here so that tooltip from object 294114 does not bleed onto this one.
 							coord = { 44.5, 68.8, LABYRINTH_KINDOJAN },
@@ -196,6 +199,11 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					sourceQuest = 98833,	-- You Remind Me of the Bird
 					qg = 248567,	-- Valeera Sanguinar
 					coord = { 35.6, 64.8, LABYRINTH_KINDOJAN },
+					groups = {
+						objective(4, {	-- 0/1 Speak to Kinduru
+							provider = { "n", 273571 },	-- Kinduru <Herald of de Loa>
+						}),
+					},
 				}),
 				q(98836, {	-- ...Is Sometimes the Way Back
 					sourceQuest = 98834,	-- The Way Forward...
@@ -255,6 +263,23 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						{ 78.0, 51.4, LABYRINTH_KINDOJAN },
 						{ 84.3, 54.1, LABYRINTH_KINDOJAN },
 						{ 82.9, 65.6, LABYRINTH_KINDOJAN },
+					},
+					groups = {
+						objective(2, {	-- 0/1 Figure 01
+							provider = { "o", 649924 },	-- Small Loa Figurine
+						}),
+						objective(3, {	-- 0/1 Figure 02
+							provider = { "o", 649937 },	-- Small Loa Figurine
+						}),
+						objective(4, {	-- 0/1 Figure 03
+							provider = { "o", 649938 },	-- Small Loa Figurine
+						}),
+						objective(5, {	-- 0/1 Figure 04
+							provider = { "o", 649939 },	-- Small Loa Figurine
+						}),
+						objective(6, {	-- 0/1 Figure 05
+							provider = { "o", 649940 },	-- Small Loa Figurine
+						}),
 					},
 				}),
 				filter(MISC, {

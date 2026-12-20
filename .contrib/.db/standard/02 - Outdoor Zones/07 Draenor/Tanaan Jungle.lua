@@ -296,34 +296,147 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				coord = { 58.4, 60.4, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/15 Iron Horde Naval Manifest
+						providers = {
+							{ "i", 128429 },	-- Iron Horde Naval Manifest
+							{ "o", 239839 },	-- Box of Iron Horde Equipment
+							{ "o", 239979 },	-- Bottle of Machinery Grease
+							{ "o", 243205 },	-- Inferno Shot
+						},
+						coords = {
+							{ 39.6, 33.4, TANAAN_JUNGLE },
+							{ 37.0, 37.8, TANAAN_JUNGLE },
+							{ 39.4, 36.2, TANAAN_JUNGLE },
+						},
+						crs = {
+							89777,	-- Grom'kar Leadslinger
+							89810,	-- Grom'kar Reinforcement
+							89857,	-- Grom'kar Sentry
+							89935,	-- Grom'kar Warsmith
+							89936,	-- Grom'kar Dockhand
+							90024,	-- Sergeant Mor'grak
+							90094,	-- Harbormaster Korak
+							90136,	-- Grom'kar Cauterizer
+							91832,	-- Grom'kar Warrior
+						},
+					}),
+				},
 			}),
 			q(39510, {	-- A Little Wetwork [H]
 				qg = 96014,	-- Shadow Hunter Denjai
 				coord = { 61.6, 45.7, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/15 Iron Horde Naval Manifest
+						providers = {
+							{ "i", 128429 },	-- Iron Horde Naval Manifest
+							{ "o", 239839 },	-- Box of Iron Horde Equipment
+							{ "o", 239979 },	-- Bottle of Machinery Grease
+							{ "o", 243205 },	-- Inferno Shot
+						},
+						coords = {
+							{ 39.6, 33.4, TANAAN_JUNGLE },
+							{ 37.0, 37.8, TANAAN_JUNGLE },
+							{ 39.4, 36.2, TANAAN_JUNGLE },
+						},
+						crs = {
+							89777,	-- Grom'kar Leadslinger
+							89810,	-- Grom'kar Reinforcement
+							89857,	-- Grom'kar Sentry
+							89935,	-- Grom'kar Warsmith
+							89936,	-- Grom'kar Dockhand
+							90024,	-- Sergeant Mor'grak
+							90094,	-- Harbormaster Korak
+							90136,	-- Grom'kar Cauterizer
+							91832,	-- Grom'kar Warrior
+						},
+					}),
+				},
 			}),
 			q(38578, {	-- A Message of Terrible Import	-- aa
 				qg = 90584,	-- Goi'orsh
 				coord = { 44.2, 41.5, TANAAN_JUNGLE },
+				groups = {
+					objective(2, {	-- 0/1 Speak with Lagar the Wise
+						provider = { "n", 90644 },	-- Lagar the Wise <Guardians of the Vault>
+						coord = { 47.2, 70.4, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(39511, {	-- Blood of Fallen Brothers
 				qg = 96014,	-- Shadow Hunter Denjai
 				coord = { 61.6, 45.7, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Vial of Fel Blood
+						providers = {
+							{ "i", 128431 },	-- Vial of Fel Blood
+							{ "o", 240347 },	-- Message to Iskar
+							{ "o", 241431 },	-- Bottle of Netherblade Oil
+							{ "o", 241669 },	-- Siege Equipment Blueprints
+							{ "o", 241728 },	-- Elixir of Reckless Power
+						},
+						coords = {
+							{ 22.1, 39.4, TANAAN_JUNGLE },
+							{ 51.3, 23.7, TANAAN_JUNGLE },
+							{ 48.9, 46.5, TANAAN_JUNGLE },
+							{ 45.9, 47.2, TANAAN_JUNGLE },
+						},
+					}),
+				},
 			}),
 			q(39567, {	-- Bloodied Blades of Zeth'Gol [A]
 				qg = 90974,	-- Vindicator Krethos
 				coord = { 58.4, 60.4, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/25 Bleeding Hollow Ritual Blade
+						providers = {
+							{ "i", 128428 },	-- Bleeding Hollow Ritual Blade
+							{ "o", 241659 },	-- Grappling Hook and Rope
+						},
+						coord = { 20.7, 53.3, TANAAN_JUNGLE },
+						crs = {
+							89699,	-- Bleeding Hollow Hunter
+							89703,	-- Bleeding Hollow Cabalist
+							89705,	-- Bleeding Hollow Impaler
+							90851,	-- Bleeding Hollow Cabalist
+							90884,	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							90885,	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							90888,	-- Drivnul <Master of Rituals>
+							90936,	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+						},
+					}),
+				},
 			}),
 			q(39509, {	-- Bloodied Blades of Zeth'Gol [H]
 				qg = 96014,	-- Shadow Hunter Denjai
 				coord = { 61.6, 45.7, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/25 Bleeding Hollow Ritual Blade
+						providers = {
+							{ "i", 128428 },	-- Bleeding Hollow Ritual Blade
+							{ "o", 241659 },	-- Grappling Hook and Rope
+						},
+						coord = { 20.7, 53.3, TANAAN_JUNGLE },
+						crs = {
+							89699,	-- Bleeding Hollow Hunter
+							89703,	-- Bleeding Hollow Cabalist
+							89705,	-- Bleeding Hollow Impaler
+							90851,	-- Bleeding Hollow Cabalist
+							90884,	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							90885,	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							90888,	-- Drivnul <Master of Rituals>
+							90936,	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+						},
+					}),
+				},
 			}),
 			q(39313, {	-- Bring the Reinforcements [A]
 				sourceQuest = 38445,	-- The Assault Base
@@ -342,18 +455,71 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				coord = { 58.4, 60.4, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Vial of Fel Blood
+						providers = {
+							{ "i", 128431 },	-- Vial of Fel Blood
+							{ "o", 240347 },	-- Message to Iskar
+							{ "o", 241431 },	-- Bottle of Netherblade Oil
+							{ "o", 241669 },	-- Siege Equipment Blueprints
+							{ "o", 241728 },	-- Elixir of Reckless Power
+						},
+						coords = {
+							{ 22.1, 39.4, TANAAN_JUNGLE },
+							{ 51.3, 23.7, TANAAN_JUNGLE },
+							{ 48.9, 46.5, TANAAN_JUNGLE },
+							{ 45.9, 47.2, TANAAN_JUNGLE },
+						},
+					}),
+				},
 			}),
 			q(39586, {	-- Bringing Down the Iron Horde [A]
 				qg = 96147,	-- Parvink
 				coord = { 57.8, 59.8, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/25 Iron Horde Orc Slain
+						providers = {
+							{ "n", 89675 },	-- Commander Org'mok
+							{ "n", 89935 },	-- Grom'kar Warsmith
+							{ "n", 90066 },	-- Felblood Warrior
+							{ "n", 90094 },	-- Harbormaster Korak
+							{ "n", 90226 },	-- Magril the Seer <Shadow Council>
+							{ "n", 90482 },	-- Felsworn Berserker
+							{ "n", 90510 },	-- Iron Siegesmith
+							{ "n", 91251 },	-- Felsworn Bulwark
+							{ "n", 91764 },	-- Felblood Deadeye
+							{ "n", 92262 },	-- Felblood Corruptor <Shadow Council>
+							{ "n", 92411 },	-- Overlord Ma'gruth <Shadow Council>
+							{ "n", 92873 },	-- Felsworn Soultwister
+						},
+					}),
+				},
 			}),
 			q(39532, {	-- Bringing Down the Iron Horde [H]
 				qg = 93396,	-- Nimi Brightcastle
 				coord = { 59.6, 45.9, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/25 Iron Horde Orc Slain
+						providers = {
+							{ "n", 89675 },	-- Commander Org'mok
+							{ "n", 89935 },	-- Grom'kar Warsmith
+							{ "n", 90066 },	-- Felblood Warrior
+							{ "n", 90094 },	-- Harbormaster Korak
+							{ "n", 90226 },	-- Magril the Seer <Shadow Council>
+							{ "n", 90482 },	-- Felsworn Berserker
+							{ "n", 90510 },	-- Iron Siegesmith
+							{ "n", 91251 },	-- Felsworn Bulwark
+							{ "n", 91764 },	-- Felblood Deadeye
+							{ "n", 92262 },	-- Felblood Corruptor <Shadow Council>
+							{ "n", 92411 },	-- Overlord Ma'gruth <Shadow Council>
+							{ "n", 92873 },	-- Felsworn Soultwister
+						},
+					}),
+				},
 			}),
 			q(38446, {	-- Commander in the Field! [A]
 				sourceQuest = 38581,	-- The Battle for the West
@@ -372,53 +538,161 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				coord = { 57.8, 59.8, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Demons Slain
+						providers = {
+							{ "n", 90425 },	-- Felguard
+							{ "n", 90437 },	-- Jax'zor
+							{ "n", 90655 },	-- Eye of the Discordant
+							{ "n", 91052 },	-- Doomguard Legionnaire
+							{ "n", 91871 },	-- Argosh the Destroyer
+							{ "n", 92031 },	-- Infernal Devastator
+							{ "n", 92274 },	-- Painmistress Selora
+							{ "n", 92625 },	-- Doomguard Enforcer
+							{ "n", 93334 },	-- Prophetess of Devastation
+							{ "n", 94015 },	-- Supreme Lord Kazzak
+							{ "n", 95164 },	-- Zemorath
+							{ "n", 95173 },	-- Xalgros
+						},
+					}),
+				},
 			}),
 			q(39519, {	-- Demonslayer of Tanaan [H]
 				qg = 93396,	-- Nimi Brightcastle
 				coord = { 59.6, 45.9, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Demons Slain
+						providers = {
+							{ "n", 90425 },	-- Felguard
+							{ "n", 90437 },	-- Jax'zor
+							{ "n", 90655 },	-- Eye of the Discordant
+							{ "n", 91052 },	-- Doomguard Legionnaire
+							{ "n", 91871 },	-- Argosh the Destroyer
+							{ "n", 92031 },	-- Infernal Devastator
+							{ "n", 92274 },	-- Painmistress Selora
+							{ "n", 92625 },	-- Doomguard Enforcer
+							{ "n", 93334 },	-- Prophetess of Devastation
+							{ "n", 94015 },	-- Supreme Lord Kazzak
+							{ "n", 95164 },	-- Zemorath
+							{ "n", 95173 },	-- Xalgros
+						},
+					}),
+				},
 			}),
 			q(39571, {	-- Disarming Sha'naar [A]
 				qg = 90974,	-- Vindicator Krethos
 				coord = { 58.4, 60.4, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/8 Unrefined Draenic Crystal
+						providers = {
+							{ "i", 128433 },	-- Unrefined Draenic Crystal
+							{ "o", 243794 },	-- Unrefined Draenic Crystal
+						},
+						coords = {
+							{ 24.3, 76.1, TANAAN_JUNGLE },
+							{ 24.3, 77.3, TANAAN_JUNGLE },
+							{ 24.6, 78.4, TANAAN_JUNGLE },
+							{ 24.9, 74.9, TANAAN_JUNGLE },
+							{ 25.2, 79.5, TANAAN_JUNGLE },
+							{ 25.4, 75.9, TANAAN_JUNGLE },
+							{ 26.0, 77.9, TANAAN_JUNGLE },
+							{ 26.2, 74.6, TANAAN_JUNGLE },
+							{ 26.3, 79.0, TANAAN_JUNGLE },
+							{ 27.0, 75.8, TANAAN_JUNGLE },
+						},
+					}),
+				},
 			}),
 			q(39513, {	-- Disarming Sha'naar [H]
 				qg = 96014,	-- Shadow Hunter Denjai
 				coord = { 61.6, 45.7, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/8 Unrefined Draenic Crystal
+						providers = {
+							{ "i", 128433 },	-- Unrefined Draenic Crystal
+							{ "o", 243794 },	-- Unrefined Draenic Crystal
+						},
+						coords = {
+							{ 24.3, 76.1, TANAAN_JUNGLE },
+							{ 24.3, 77.3, TANAAN_JUNGLE },
+							{ 24.6, 78.4, TANAAN_JUNGLE },
+							{ 24.9, 74.9, TANAAN_JUNGLE },
+							{ 25.2, 79.5, TANAAN_JUNGLE },
+							{ 25.4, 75.9, TANAAN_JUNGLE },
+							{ 26.0, 77.9, TANAAN_JUNGLE },
+							{ 26.2, 74.6, TANAAN_JUNGLE },
+							{ 26.3, 79.0, TANAAN_JUNGLE },
+							{ 27.0, 75.8, TANAAN_JUNGLE },
+						},
+					}),
+				},
 			}),
 			q(39573, {	-- Harnessing Their Power [A]
 				qg = 90974,	-- Vindicator Krethos
 				coord = { 58.4, 60.4, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Wargronn Harness
+						provider = { "i", 128434 },	-- Wargronn Harness
+						coord = { 12.8, 56.2, TANAAN_JUNGLE },
+						cr = 90585,	-- Iron Wargronn
+					}),
+				},
 			}),
 			q(39514, {	-- Harnessing Their Power [H]
 				qg = 96014,	-- Shadow Hunter Denjai
 				coord = { 61.6, 45.7, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Wargronn Harness
+						provider = { "i", 128434 },	-- Wargronn Harness
+						coord = { 12.8, 56.2, TANAAN_JUNGLE },
+						cr = 90585,	-- Iron Wargronn
+					}),
+				},
 			}),
 			q(38444, {	-- In, Through, and Beyond! [A]
 				sourceQuest = 38436,	-- Obstacle Course
 				qg = 91923,	-- Exarch Naielle
 				coord = { 69.4, 52.9, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(3, {	-- 0/1 Meet up with Exarch Naielle
+						provider = { "n", 91923 },	-- Exarch Naielle <Rangari Prime>
+						coord = { 62.4, 54.2, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(37934, {	-- In, Through, and Beyond! [H]
 				sourceQuest = 37890,	-- Obstacle Course
 				qg = 90238,	-- Shadow Hunter Mutumba
 				coord = { 69.5, 54.2, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(3, {	-- 0/1 Meet up with Shadow Hunter Mutumba
+						provider = { "n", 90238 },	-- Shadow Hunter Mutumba <Vol'jin's Headhunters>
+						coord = { 69.6, 54.2, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(38599, {	-- Infrastructure Improvements
 				qg = 90991,	-- Lil' Trix
 				coord = { 59.8, 47.5, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- G-X3 Telemetry Beacon
+						provider = { "o", 241443 },	-- G-X3 Telemetry Beacon
+						coord = { 52.8, 27.4, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(39176, {	-- Mastery Of Taladite
 				qg = 94686,	-- Sun-Sage Chakkis
@@ -430,12 +704,32 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				qg = 91913,	-- Exarch Yrel
 				coord = { 73.4, 71.1, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find information on the Bleeding Hollow
+						provider = { "o", 240888 },	-- Letter from Kilrogg
+						coord = { 68.9, 64.9, TANAAN_JUNGLE },
+					}),
+					objective(2, {	-- 0/1 Find information on the cultists
+						provider = { "o", 240889 },	-- Magril's Journal
+						coord = { 74.0, 56.2, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(37890, {	-- Obstacle Course [H]
 				sourceQuest = 37889,	-- The Invasion of Tanaan
 				qg = 89822,	-- Draka
 				coord = { 73.4, 71.2, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find information on the Bleeding Hollow
+						provider = { "o", 240888 },	-- Letter from Kilrogg
+						coord = { 68.9, 64.9, TANAAN_JUNGLE },
+					}),
+					objective(2, {	-- 0/1 Find information on the cultists
+						provider = { "o", 240889 },	-- Magril's Journal
+						coord = { 74.0, 56.2, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(39395, {	-- Oronok's Offer
 				sourceQuests = {
@@ -451,12 +745,22 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				coord = { 58.4, 60.4, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/2 Bonus Objective Areas Complete
+						provider = { "n", 96044 },	-- Bonus Objective Area Complete
+					}),
+				},
 			}),
 			q(39526, {	-- Pressing the Attack [H]
 				qg = 96014,	-- Shadow Hunter Denjai
 				coord = { 61.6, 45.7, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/2 Bonus Objective Areas Complete
+						provider = { "n", 96044 },	-- Bonus Objective Area Complete
+					}),
+				},
 			}),
 			q(39177, {	-- Ruined Construct
 				sourceQuest = 39176,	-- Mastery of Taladite
@@ -473,24 +777,62 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				qg = 92805,	-- Z'tenga the Walker
 				coord = { 55.2, 74.7, TANAAN_JUNGLE },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/1 Akrrilo slain
+						provider = { "n", 92766 },	-- Akrrilo <Shadowhunter of the Blackfang>
+						coord = { 54.2, 80.8, TANAAN_JUNGLE },
+					}),
+					objective(2, {	-- 0/1 Rendarr slain
+						provider = { "n", 92817 },	-- Rendarr <Warshaman of the Blackfang>
+						coord = { 54.2, 80.8, TANAAN_JUNGLE },
+					}),
+					objective(3, {	-- 0/1 Eyepiercer slain
+						provider = { "n", 92819 },	-- Eyepiercer <Crazed Blackfang Warmonger>
+						coord = { 54.2, 80.8, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(39570, {	-- Secrets of the Shadow Council [A]
 				qg = 90974,	-- Vindicator Krethos
 				coord = { 58.4, 60.4, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Shadow Council Missive
+						providers = {
+							{ "i", 128432 },	-- Shadow Council Missive
+							{ "o", 241431 },	-- Bottle of Netherblade Oil
+						},
+						coord = { 51.3, 23.7, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(39512, {	-- Secrets of the Shadow Council [H]
 				qg = 96014,	-- Shadow Hunter Denjai
 				coord = { 61.6, 45.7, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/20 Shadow Council Missive
+						providers = {
+							{ "i", 128432 },	-- Shadow Council Missive
+							{ "o", 241431 },	-- Bottle of Netherblade Oil
+						},
+						coord = { 51.3, 23.7, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(38603, {	-- Setting the Signal
 				sourceQuest = 38445,	-- The Assault Base
 				qg = 92545,	-- Norman Powerspark
 				coord = { 58.1, 58.5, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- Pentangulate-o-tron 2000
+						provider = { "o", 241444 },	-- Pentangulate-o-tron 2000
+						coord = { 59.7, 26.7, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(39422, {	-- Shipyard Report [A]
 				sourceQuest = 38445,	-- The Assault Base
@@ -525,12 +867,32 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				qg = 90309,	-- Exarch Yrel
 				coord = { 58.4, 60.3, TANAAN_JUNGLE },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Talk to Thann to fly to the Iron Front
+						provider = { "n", 90960 },	-- Skyguard Thann <Flight Master>
+						coord = { 57.4, 58.8, TANAAN_JUNGLE },
+					}),
+					objective(2, {	-- 0/1 Speak with Maladaar
+						provider = { "n", 91935 },	-- Exarch Maladaar
+						coord = { 9.8, 53.4, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(38577, {	-- The Battle for the West [H]
 				sourceQuest = 37935,	-- The Assault Base
 				qg = 90481,	-- Draka
 				coord = { 61.5, 45.9, TANAAN_JUNGLE },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Talk to Gargash to fly to the Iron Front
+						provider = { "n", 90550 },	-- Gargash the Diver <Flight Master>
+						coord = { 60.4, 46.4, TANAAN_JUNGLE },
+					}),
+					objective(2, {	-- 0/1 Speak with Durotan
+						provider = { "n", 90553 },	-- Durotan
+						coord = { 9.6, 56.2, TANAAN_JUNGLE },
+					}),
+				},
 			}),
 			q(39582, {	-- Tooth and Claw [A]
 				qg = 96147,	-- Parvink
@@ -554,6 +916,23 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 60.4, 46.7, TANAAN_JUNGLE },
 				},
 				qg = 95424,	-- Dawn-Seeker Krisek
+				groups = {
+					objective(1, {	-- 0/1 Fel-Corrupted Apexis Fragment
+						providers = {
+							{ "i", 128346 },	-- Fel-Corrupted Apexis Fragment
+							{ "o", 240003 },	-- Strange Sapphire
+							{ "o", 240289 },	-- Weathered Axe
+							{ "o", 240543 },	-- Stolen Captain's Chest
+							{ "o", 240577 },	-- The Blade of Kra'nak
+						},
+						coords = {
+							{ 36.3, 43.4, TANAAN_JUNGLE },
+							{ 15.9, 49.7, TANAAN_JUNGLE },
+							{ 17.0, 52.9, TANAAN_JUNGLE },
+							{ 19.3, 40.9, TANAAN_JUNGLE },
+						},
+					}),
+				},
 			}),
 			q(39433, {	-- Unseen Influence
 				allianceQuestData = {
@@ -565,6 +944,23 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				sourceQuest = 39432,	-- Unknowable Power
 				qg = 95424,	-- Dawn-Seeker Krisek
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Fel-Corrupted Apexis Fragment
+						providers = {
+							{ "i", 128346 },	-- Fel-Corrupted Apexis Fragment
+							{ "o", 240003 },	-- Strange Sapphire
+							{ "o", 240289 },	-- Weathered Axe
+							{ "o", 240543 },	-- Stolen Captain's Chest
+							{ "o", 240577 },	-- The Blade of Kra'nak
+						},
+						coords = {
+							{ 36.3, 43.4, TANAAN_JUNGLE },
+							{ 15.9, 49.7, TANAAN_JUNGLE },
+							{ 17.0, 52.9, TANAAN_JUNGLE },
+							{ 19.3, 40.9, TANAAN_JUNGLE },
+						},
+					}),
+				},
 			}),
 			q(38996, {	-- Your Orders, General? (A)
 				races = ALLIANCE_ONLY,
@@ -593,39 +989,181 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 39.0, 38.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 90048 },	-- Iron Horde Equipment Destroyed
+								{ "n", 90433 },	-- Iron Horde Banner
+								{ "n", 91705 },	-- Congealed Ichor
+								{ "n", 89777 },	-- Grom'kar Leadslinger
+								{ "n", 89935 },	-- Grom'kar Warsmith
+								{ "n", 89973 },	-- Grom'kar Beastbreaker
+								{ "n", 90069 },	-- True Iron Bomb
+								{ "n", 90494 },	-- Grom'kar War Rider
+								{ "n", 89810 },	-- Grom'kar Reinforcement
+								{ "n", 89936 },	-- Grom'kar Dockhand
+								{ "n", 90024 },	-- Sergeant Mor'grak
+								{ "n", 90136 },	-- Grom'kar Cauterizer
+							},
+						}),
+					},
 				}),
 				q(37865, {	-- Assault on Ironhold Harbor (H)
 					coord = { 39.0, 38.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 90048 },	-- Iron Horde Equipment Destroyed
+								{ "n", 90433 },	-- Iron Horde Banner
+								{ "n", 91705 },	-- Congealed Ichor
+								{ "n", 89777 },	-- Grom'kar Leadslinger
+								{ "n", 89935 },	-- Grom'kar Warsmith
+								{ "n", 89973 },	-- Grom'kar Beastbreaker
+								{ "n", 90069 },	-- True Iron Bomb
+								{ "n", 90494 },	-- Grom'kar War Rider
+								{ "n", 89810 },	-- Grom'kar Reinforcement
+								{ "n", 89936 },	-- Grom'kar Dockhand
+								{ "n", 90024 },	-- Sergeant Mor'grak
+								{ "n", 90136 },	-- Grom'kar Cauterizer
+							},
+						}),
+					},
 				}),
 				q(39451, {	-- Assault on Ironhold Harbor (A)
 					coord = { 39.0, 38.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 90048 },	-- Iron Horde Equipment Destroyed
+								{ "n", 90433 },	-- Iron Horde Banner
+								{ "n", 91705 },	-- Congealed Ichor
+								{ "n", 89777 },	-- Grom'kar Leadslinger
+								{ "n", 89935 },	-- Grom'kar Warsmith
+								{ "n", 89973 },	-- Grom'kar Beastbreaker
+								{ "n", 90069 },	-- True Iron Bomb
+								{ "n", 90494 },	-- Grom'kar War Rider
+								{ "n", 89810 },	-- Grom'kar Reinforcement
+								{ "n", 89936 },	-- Grom'kar Dockhand
+								{ "n", 90024 },	-- Sergeant Mor'grak
+								{ "n", 90136 },	-- Grom'kar Cauterizer
+							},
+						}),
+					},
 				}),
 				q(39452, {	-- Assault on Ironhold Harbor (H)
 					coord = { 39.0, 38.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 90048 },	-- Iron Horde Equipment Destroyed
+								{ "n", 90433 },	-- Iron Horde Banner
+								{ "n", 91705 },	-- Congealed Ichor
+								{ "n", 89777 },	-- Grom'kar Leadslinger
+								{ "n", 89935 },	-- Grom'kar Warsmith
+								{ "n", 89973 },	-- Grom'kar Beastbreaker
+								{ "n", 90069 },	-- True Iron Bomb
+								{ "n", 90494 },	-- Grom'kar War Rider
+								{ "n", 89810 },	-- Grom'kar Reinforcement
+								{ "n", 89936 },	-- Grom'kar Dockhand
+								{ "n", 90024 },	-- Sergeant Mor'grak
+								{ "n", 90136 },	-- Grom'kar Cauterizer
+							},
+						}),
+					},
 				}),
 				q(38877, {	-- Assault on the Fel Forge (A)
 					coord = { 50.0, 44.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 92616 },	-- Hellfire Siege Tank
+								{ "n", 91901 },	-- Hellfire Shell
+								{ "n", 91760 },	-- Felblood Overseer
+								{ "n", 91721 },	-- Forge Engineer
+								{ "n", 91764 },	-- Felblood Deadeye
+								{ "n", 90066 },	-- Felblood Warrior
+								{ "n", 89754 },	-- Felblood Warlock
+								{ "n", 91908 },	-- Felblood Houndmaster
+								{ "n", 91727 },	-- Executor Riloth
+								{ "n", 91695 },	-- Grand Warlock Nethekurse
+								{ "n", 93034 },	-- Siege Equipment Blueprint
+							},
+						}),
+					},
 				}),
 				q(38876, {	-- Assault on the Fel Forge (H)
 					coord = { 50.0, 44.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 92616 },	-- Hellfire Siege Tank
+								{ "n", 91901 },	-- Hellfire Shell
+								{ "n", 91760 },	-- Felblood Overseer
+								{ "n", 91721 },	-- Forge Engineer
+								{ "n", 91764 },	-- Felblood Deadeye
+								{ "n", 90066 },	-- Felblood Warrior
+								{ "n", 89754 },	-- Felblood Warlock
+								{ "n", 91908 },	-- Felblood Houndmaster
+								{ "n", 91727 },	-- Executor Riloth
+								{ "n", 91695 },	-- Grand Warlock Nethekurse
+								{ "n", 93034 },	-- Siege Equipment Blueprint
+							},
+						}),
+					},
 				}),
 				q(38439, {	-- Assault on the Fel Forge (A)
 					coord = { 50.0, 44.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 92616 },	-- Hellfire Siege Tank
+								{ "n", 91901 },	-- Hellfire Shell
+								{ "n", 91760 },	-- Felblood Overseer
+								{ "n", 91721 },	-- Forge Engineer
+								{ "n", 91764 },	-- Felblood Deadeye
+								{ "n", 90066 },	-- Felblood Warrior
+								{ "n", 89754 },	-- Felblood Warlock
+								{ "n", 91727 },	-- Executor Riloth
+								{ "n", 91695 },	-- Grand Warlock Nethekurse
+								{ "n", 93034 },	-- Siege Equipment Blueprint
+								{ "n", 92647 },	-- Felsmith Damorka
+								{ "n", 89675 },	-- Commander Org'mok
+							},
+						}),
+					},
 				}),
 				q(37970, {	-- Assault on the Fel Forge (H)
 					coord = { 50.0, 44.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 92616 },	-- Hellfire Siege Tank
+								{ "n", 91901 },	-- Hellfire Shell
+								{ "n", 91760 },	-- Felblood Overseer
+								{ "n", 91721 },	-- Forge Engineer
+								{ "n", 91764 },	-- Felblood Deadeye
+								{ "n", 90066 },	-- Felblood Warrior
+								{ "n", 89754 },	-- Felblood Warlock
+								{ "n", 89675 },	-- Commander Org'mok
+								{ "n", 91727 },	-- Executor Riloth
+								{ "n", 91695 },	-- Grand Warlock Nethekurse
+								{ "n", 93034 },	-- Siege Equipment Blueprint
+								{ "n", 92647 },	-- Felsmith Damorka
+							},
+						}),
+					},
 				}),
 				q(38440, {	-- Assault on the Fel Forge (A)
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
@@ -641,19 +1179,89 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 50.0, 44.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 92616 },	-- Hellfire Siege Tank
+								{ "n", 91901 },	-- Hellfire Shell
+								{ "n", 91760 },	-- Felblood Overseer
+								{ "n", 91721 },	-- Forge Engineer
+								{ "n", 91764 },	-- Felblood Deadeye
+								{ "n", 90066 },	-- Felblood Warrior
+								{ "n", 89754 },	-- Felblood Warlock
+								{ "n", 91908 },	-- Felblood Houndmaster
+								{ "n", 91727 },	-- Executor Riloth
+								{ "n", 91695 },	-- Grand Warlock Nethekurse
+								{ "n", 93034 },	-- Siege Equipment Blueprint
+							},
+						}),
+					},
 				}),
 				q(39446, {	-- Assault on the Fel Forge (H)
 					coord = { 50.0, 44.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Iron Horde Forces Thwarted
+							providers = {
+								{ "n", 92616 },	-- Hellfire Siege Tank
+								{ "n", 91901 },	-- Hellfire Shell
+								{ "n", 91760 },	-- Felblood Overseer
+								{ "n", 91721 },	-- Forge Engineer
+								{ "n", 91764 },	-- Felblood Deadeye
+								{ "n", 90066 },	-- Felblood Warrior
+								{ "n", 89754 },	-- Felblood Warlock
+								{ "n", 91908 },	-- Felblood Houndmaster
+								{ "n", 91727 },	-- Executor Riloth
+								{ "n", 91695 },	-- Grand Warlock Nethekurse
+								{ "n", 93034 },	-- Siege Equipment Blueprint
+							},
+						}),
+					},
 				}),
 				q(38868, {	-- Assault on the Ruins of Kra'nak (A)
 					coord = { 23.0, 37.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 90303 },	-- Arakkoa Forces Thwarted
+								{ "n", 90706 },	-- Felflame Orb
+								{ "n", 90789 },	-- Shadow Council Equipment Destroyed
+								{ "n", 90300 },	-- Ritual Circle
+								{ "n", 89748 },	-- Felborn Instructor <Shadow Council>
+								{ "n", 90607 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90649 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94467 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94469 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90312 },	-- Sethekk Neophyte <Shadow Council>
+								{ "n", 90620 },	-- Felborn Enforcer <Shadow Council>
+								{ "n", 90654 },	-- Sethekk Invoker <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(38869, {	-- Assault on the Ruins of Kra'nak (H)
 					coord = { 23.0, 37.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 90303 },	-- Arakkoa Forces Thwarted
+								{ "n", 90706 },	-- Felflame Orb
+								{ "n", 90789 },	-- Shadow Council Equipment Destroyed
+								{ "n", 90300 },	-- Ritual Circle
+								{ "n", 89748 },	-- Felborn Instructor <Shadow Council>
+								{ "n", 90607 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90649 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94467 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94469 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90312 },	-- Sethekk Neophyte <Shadow Council>
+								{ "n", 90620 },	-- Felborn Enforcer <Shadow Council>
+								{ "n", 90654 },	-- Sethekk Invoker <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(38250, {	-- Assault on the Ruins of Kra'nak (A)
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
@@ -669,21 +1277,93 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 23.0, 37.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 90303 },	-- Arakkoa Forces Thwarted
+								{ "n", 90706 },	-- Felflame Orb
+								{ "n", 90789 },	-- Shadow Council Equipment Destroyed
+								{ "n", 90300 },	-- Ritual Circle
+								{ "n", 89748 },	-- Felborn Instructor <Shadow Council>
+								{ "n", 90607 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90649 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94467 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94469 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90312 },	-- Sethekk Neophyte <Shadow Council>
+								{ "n", 90620 },	-- Felborn Enforcer <Shadow Council>
+								{ "n", 90654 },	-- Sethekk Invoker <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(38009, {	-- Assault on the Ruins of Kra'nak (H)
 					coord = { 23.0, 37.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 90303 },	-- Arakkoa Forces Thwarted
+								{ "n", 90706 },	-- Felflame Orb
+								{ "n", 90789 },	-- Shadow Council Equipment Destroyed
+								{ "n", 90300 },	-- Ritual Circle
+								{ "n", 89748 },	-- Felborn Instructor <Shadow Council>
+								{ "n", 90607 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90649 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94467 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94469 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90312 },	-- Sethekk Neophyte <Shadow Council>
+								{ "n", 90620 },	-- Felborn Enforcer <Shadow Council>
+								{ "n", 90654 },	-- Sethekk Invoker <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(39447, {	-- Assault on the Ruins of Kra'nak (A)
 					coord = { 23.0, 37.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 90303 },	-- Arakkoa Forces Thwarted
+								{ "n", 90706 },	-- Felflame Orb
+								{ "n", 90789 },	-- Shadow Council Equipment Destroyed
+								{ "n", 90300 },	-- Ritual Circle
+								{ "n", 89748 },	-- Felborn Instructor <Shadow Council>
+								{ "n", 90607 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90649 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94467 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94469 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90312 },	-- Sethekk Neophyte <Shadow Council>
+								{ "n", 90620 },	-- Felborn Enforcer <Shadow Council>
+								{ "n", 90654 },	-- Sethekk Invoker <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(39448, {	-- Assault on the Ruins of Kra'nak (H)
 					coord = { 23.0, 37.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 90303 },	-- Arakkoa Forces Thwarted
+								{ "n", 90706 },	-- Felflame Orb
+								{ "n", 90789 },	-- Shadow Council Equipment Destroyed
+								{ "n", 90300 },	-- Ritual Circle
+								{ "n", 89748 },	-- Felborn Instructor <Shadow Council>
+								{ "n", 90607 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90649 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94467 },	-- Sethekk Dreadclaw <Shadow Council>
+								{ "n", 94469 },	-- Sethekk Oracle <Shadow Council>
+								{ "n", 90312 },	-- Sethekk Neophyte <Shadow Council>
+								{ "n", 90620 },	-- Felborn Enforcer <Shadow Council>
+								{ "n", 90654 },	-- Sethekk Invoker <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(37968, {	-- Assault on the Temple of Sha'naar (A)
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
@@ -699,21 +1379,93 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 30.0, 71.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Sargerei Forces Thwarted
+							providers = {
+								{ "n", 90286 },	-- Sargerei Felbinder
+								{ "n", 90421 },	-- Sargerei Demonmaster
+								{ "n", 90517 },	-- Felbound Wolf
+								{ "n", 92575 },	-- Sargerei Summoner
+								{ "n", 90295 },	-- Sargerei Nullifier
+								{ "n", 90478 },	-- Sargerei Forces Thwarted
+								{ "n", 90684 },	-- Sargerei Nullifier
+								{ "n", 93349 },	-- Felbound Wolf
+								{ "n", 90302 },	-- Defiled Corpse
+								{ "n", 90425 },	-- Felguard
+								{ "n", 90501 },	-- Fel Pylon
+								{ "n", 90429 },	-- Imp-Master Valessa
+							},
+						}),
+					},
 				}),
 				q(38020, {	-- Assault on the Temple of Sha'naar (H)
 					coord = { 30.0, 71.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Sargerei Forces Thwarted
+							providers = {
+								{ "n", 90286 },	-- Sargerei Felbinder
+								{ "n", 90421 },	-- Sargerei Demonmaster
+								{ "n", 90517 },	-- Felbound Wolf
+								{ "n", 92575 },	-- Sargerei Summoner
+								{ "n", 90295 },	-- Sargerei Nullifier
+								{ "n", 90478 },	-- Sargerei Forces Thwarted
+								{ "n", 90684 },	-- Sargerei Nullifier
+								{ "n", 93349 },	-- Felbound Wolf
+								{ "n", 90302 },	-- Defiled Corpse
+								{ "n", 90425 },	-- Felguard
+								{ "n", 90501 },	-- Fel Pylon
+								{ "n", 90429 },	-- Imp-Master Valessa
+							},
+						}),
+					},
 				}),
 				q(39449, {	-- Assault on the Temple of Sha'naar (A)
 					coord = { 30.0, 71.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Sargerei Forces Thwarted
+							providers = {
+								{ "n", 90286 },	-- Sargerei Felbinder
+								{ "n", 90421 },	-- Sargerei Demonmaster
+								{ "n", 90517 },	-- Felbound Wolf
+								{ "n", 92575 },	-- Sargerei Summoner
+								{ "n", 90295 },	-- Sargerei Nullifier
+								{ "n", 90478 },	-- Sargerei Forces Thwarted
+								{ "n", 90684 },	-- Sargerei Nullifier
+								{ "n", 93349 },	-- Felbound Wolf
+								{ "n", 90302 },	-- Defiled Corpse
+								{ "n", 90425 },	-- Felguard
+								{ "n", 90501 },	-- Fel Pylon
+								{ "n", 90429 },	-- Imp-Master Valessa
+							},
+						}),
+					},
 				}),
 				q(39450, {	-- Assault on the Temple of Sha'naar (H)
 					coord = { 30.0, 71.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Sargerei Forces Thwarted
+							providers = {
+								{ "n", 90286 },	-- Sargerei Felbinder
+								{ "n", 90421 },	-- Sargerei Demonmaster
+								{ "n", 90517 },	-- Felbound Wolf
+								{ "n", 92575 },	-- Sargerei Summoner
+								{ "n", 90295 },	-- Sargerei Nullifier
+								{ "n", 90478 },	-- Sargerei Forces Thwarted
+								{ "n", 90684 },	-- Sargerei Nullifier
+								{ "n", 93349 },	-- Felbound Wolf
+								{ "n", 90302 },	-- Defiled Corpse
+								{ "n", 90425 },	-- Felguard
+								{ "n", 90501 },	-- Fel Pylon
+								{ "n", 90429 },	-- Imp-Master Valessa
+							},
+						}),
+					},
 				}),
 				q(38585, {	-- Assault on the Throne of Kil'jaeden (A)
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
@@ -729,31 +1481,139 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 54.0, 25.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 91939 },	-- Captive Rescued
+								{ "n", 92227 },	-- Crystallized Fel Essence
+								{ "n", 92395 },	-- Drained Infernal Core
+								{ "n", 92453 },	-- Infernal
+								{ "n", 92411 },	-- Overlord Ma'gruth <Shadow Council>
+								{ "n", 92408 },	-- Xanzith the Everlasting
+								{ "n", 91009 },	-- Putre'thar
+								{ "n", 92274 },	-- Painmistress Selora
+								{ "n", 92396 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92398 },	-- Felblood Evoker <Shadow Council>
+								{ "n", 92262 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92397 },	-- Felblood Goliath <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(38588, {	-- Assault on the Throne of Kil'jaeden (H)
 					coord = { 54.0, 25.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 91939 },	-- Captive Rescued
+								{ "n", 92227 },	-- Crystallized Fel Essence
+								{ "n", 92395 },	-- Drained Infernal Core
+								{ "n", 92453 },	-- Infernal
+								{ "n", 92411 },	-- Overlord Ma'gruth <Shadow Council>
+								{ "n", 92408 },	-- Xanzith the Everlasting
+								{ "n", 91009 },	-- Putre'thar
+								{ "n", 92274 },	-- Painmistress Selora
+								{ "n", 92396 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92398 },	-- Felblood Evoker <Shadow Council>
+								{ "n", 92262 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92397 },	-- Felblood Goliath <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(39453, {	-- Assault on the Throne of Kil'jaeden (A)
 					coord = { 54.0, 25.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 91939 },	-- Captive Rescued
+								{ "n", 92227 },	-- Crystallized Fel Essence
+								{ "n", 92395 },	-- Drained Infernal Core
+								{ "n", 92453 },	-- Infernal
+								{ "n", 92411 },	-- Overlord Ma'gruth <Shadow Council>
+								{ "n", 92408 },	-- Xanzith the Everlasting
+								{ "n", 91009 },	-- Putre'thar
+								{ "n", 92274 },	-- Painmistress Selora
+								{ "n", 92396 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92398 },	-- Felblood Evoker <Shadow Council>
+								{ "n", 92262 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92397 },	-- Felblood Goliath <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(39454, {	-- Assault on the Throne of Kil'jaeden (H)
 					coord = { 54.0, 25.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Shadow Council Forces Thwarted
+							providers = {
+								{ "n", 91939 },	-- Captive Rescued
+								{ "n", 92227 },	-- Crystallized Fel Essence
+								{ "n", 92395 },	-- Drained Infernal Core
+								{ "n", 92453 },	-- Infernal
+								{ "n", 92411 },	-- Overlord Ma'gruth <Shadow Council>
+								{ "n", 92408 },	-- Xanzith the Everlasting
+								{ "n", 91009 },	-- Putre'thar
+								{ "n", 92274 },	-- Painmistress Selora
+								{ "n", 92396 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92398 },	-- Felblood Evoker <Shadow Council>
+								{ "n", 92262 },	-- Felblood Corruptor <Shadow Council>
+								{ "n", 92397 },	-- Felblood Goliath <Shadow Council>
+							},
+						}),
+					},
 				}),
 				q(38866, {	-- Battle At The Iron Front (A)
 					-- sourceQuest = 38445,	-- The Assault Base (A)
 					coord = { 14.0, 57.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Battle Aided At The Iron Front
+							providers = {
+								{ "n", 90482 },	-- Felsworn Berserker
+								{ "n", 90510 },	-- Iron Siegesmith
+								{ "n", 91253 },	-- Iron Wolf
+								{ "n", 90483 },	-- Felsworn Berserker
+								{ "n", 90742 },	-- Felsworn Berserker
+								{ "n", 91250 },	-- Iron Warwolf
+								{ "n", 92873 },	-- Felsworn Soultwister
+								{ "n", 90497 },	-- Iron Sniper
+								{ "n", 90743 },	-- Felsworn Berserker
+								{ "n", 91252 },	-- Felsworn Bulwark
+								{ "n", 91251 },	-- Felsworn Bulwark
+								{ "n", 90585 },	-- Iron Wargronn
+							},
+						}),
+					},
 				}),
 				q(38865, {	-- Battle At The Iron Front (H)
 					-- sourceQuest = 37935,	-- The Assault Base (H)
 					coord = { 14.0, 57.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Battle Aided At The Iron Front
+							providers = {
+								{ "n", 90482 },	-- Felsworn Berserker
+								{ "n", 90510 },	-- Iron Siegesmith
+								{ "n", 91253 },	-- Iron Wolf
+								{ "n", 90483 },	-- Felsworn Berserker
+								{ "n", 90742 },	-- Felsworn Berserker
+								{ "n", 91250 },	-- Iron Warwolf
+								{ "n", 92873 },	-- Felsworn Soultwister
+								{ "n", 90497 },	-- Iron Sniper
+								{ "n", 90743 },	-- Felsworn Berserker
+								{ "n", 91252 },	-- Felsworn Bulwark
+								{ "n", 91251 },	-- Felsworn Bulwark
+								{ "n", 90585 },	-- Iron Wargronn
+							},
+						}),
+					},
 				}),
 				q(38046, {	-- Battle At The Iron Front (A)
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
@@ -769,33 +1629,225 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 14.0, 57.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Battle Aided At The Iron Front
+							providers = {
+								{ "n", 90482 },	-- Felsworn Berserker
+								{ "n", 90510 },	-- Iron Siegesmith
+								{ "n", 91253 },	-- Iron Wolf
+								{ "n", 90483 },	-- Felsworn Berserker
+								{ "n", 90742 },	-- Felsworn Berserker
+								{ "n", 91250 },	-- Iron Warwolf
+								{ "n", 92873 },	-- Felsworn Soultwister
+								{ "n", 90497 },	-- Iron Sniper
+								{ "n", 90743 },	-- Felsworn Berserker
+								{ "n", 91252 },	-- Felsworn Bulwark
+								{ "n", 91251 },	-- Felsworn Bulwark
+								{ "n", 90585 },	-- Iron Wargronn
+							},
+						}),
+					},
 				}),
 				q(38054, {	-- Battle At The Iron Front (H)
 					coord = { 14.0, 57.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Battle Aided At The Iron Front
+							providers = {
+								{ "n", 90482 },	-- Felsworn Berserker
+								{ "n", 90510 },	-- Iron Siegesmith
+								{ "n", 91253 },	-- Iron Wolf
+								{ "n", 90483 },	-- Felsworn Berserker
+								{ "n", 90742 },	-- Felsworn Berserker
+								{ "n", 91250 },	-- Iron Warwolf
+								{ "n", 92873 },	-- Felsworn Soultwister
+								{ "n", 90497 },	-- Iron Sniper
+								{ "n", 90743 },	-- Felsworn Berserker
+								{ "n", 91252 },	-- Felsworn Bulwark
+								{ "n", 91251 },	-- Felsworn Bulwark
+								{ "n", 90585 },	-- Iron Wargronn
+							},
+						}),
+					},
 				}),
 				q(39443, {	-- Battle At The Iron Front (A)
 					-- sourceQuest = 38445,	-- The Assault Base (A)
 					coord = { 14.0, 57.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Battle Aided At The Iron Front
+							providers = {
+								{ "n", 90482 },	-- Felsworn Berserker
+								{ "n", 90510 },	-- Iron Siegesmith
+								{ "n", 91253 },	-- Iron Wolf
+								{ "n", 90483 },	-- Felsworn Berserker
+								{ "n", 90742 },	-- Felsworn Berserker
+								{ "n", 91250 },	-- Iron Warwolf
+								{ "n", 92873 },	-- Felsworn Soultwister
+								{ "n", 90497 },	-- Iron Sniper
+								{ "n", 90743 },	-- Felsworn Berserker
+								{ "n", 91252 },	-- Felsworn Bulwark
+								{ "n", 91251 },	-- Felsworn Bulwark
+								{ "n", 90585 },	-- Iron Wargronn
+							},
+						}),
+					},
 				}),
 				q(39444, {	-- Battle At The Iron Front (H)
 					-- sourceQuest = 37935,	-- The Assault Base (H)
 					coord = { 14.0, 57.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Battle Aided At The Iron Front
+							providers = {
+								{ "n", 90482 },	-- Felsworn Berserker
+								{ "n", 90510 },	-- Iron Siegesmith
+								{ "n", 91253 },	-- Iron Wolf
+								{ "n", 90483 },	-- Felsworn Berserker
+								{ "n", 90742 },	-- Felsworn Berserker
+								{ "n", 91250 },	-- Iron Warwolf
+								{ "n", 92873 },	-- Felsworn Soultwister
+								{ "n", 90497 },	-- Iron Sniper
+								{ "n", 90743 },	-- Felsworn Berserker
+								{ "n", 91252 },	-- Felsworn Bulwark
+								{ "n", 91251 },	-- Felsworn Bulwark
+								{ "n", 90585 },	-- Iron Wargronn
+							},
+						}),
+					},
 				}),
 				q(38870, {	-- Bleeding the Bleeding Hollow (A)
 					-- sourceQuest = 38560,	-- Garrison Campaign: The Bane of the Bleeding Hollow
 					coord = { 22.0, 50.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Bleeding Hollow Forces Thwarted
+							providers = {
+								{ "n", 89699 },	-- Bleeding Hollow Hunter
+								{ "n", 89857 },	-- Grom'kar Sentry
+								{ "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								{ "n", 93076 },	-- Captain Ironbeard <The True Scourge of the Iron Seas>
+								{ "n", 89703 },	-- Bleeding Hollow Cabalist
+								{ "n", 90851 },	-- Bleeding Hollow Cabalist
+								{ "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+								{ "n", 92197 },	-- Relgor <Bleeding Hollow Master Scout>
+							},
+						}),
+						objective(3, {	-- 0/1 Bleeding Hollow Impaler
+							provider = { "n", 89705 },	-- Bleeding Hollow Impaler
+							coord = { 20.2, 50.2, TANAAN_JUNGLE },
+						}),
+						objective(5, {	-- 0/1 Drivnul
+							provider = { "n", 90888 },	-- Drivnul <Master of Rituals>
+							coord = { 25.6, 46.2, TANAAN_JUNGLE },
+						}),
+						objective(6, {	-- 0/1 Felblood Overseer
+							provider = { "n", 92706 },	-- Felblood Overseer
+							coord = { 21.4, 52.6, TANAAN_JUNGLE },
+						}),
+						objective(7, {	-- 0/1 Bleeding Hollow Brute
+							provider = { "n", 89706 },	-- Bleeding Hollow Brute
+							coord = { 22.0, 48.6, TANAAN_JUNGLE },
+						}),
+						objective(8, {	-- 0/1 Bilkor the Thrower
+							provider = { "n", 90884 },	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							coord = { 23.6, 52.0, TANAAN_JUNGLE },
+						}),
+						objective(9, {	-- 0/1 Bloodhunter Zulk
+							provider = { "n", 90936 },	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							coord = { 23.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(10, {	-- 0/1 Driss Vile
+							provider = { "n", 93028 },	-- Driss Vile <Iron Horde Master Sniper>
+							coord = { 20.0, 53.8, TANAAN_JUNGLE },
+						}),
+						objective(11, {	-- 0/50 Unused Razor Net Trap slain
+							provider = { "n", 90781 },	-- Unused Razor Net Trap
+						}),
+						objective(12, {	-- 0/34 Blood Ritual Orb slain
+							provider = { "n", 90704 },	-- Blood Ritual Orb
+						}),
+						objective(13, {	-- 0/25 Rogond the Tracker slain
+							provider = { "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							coord = { 20.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(14, {	-- 0/20 Dorg the Bloody slain
+							provider = { "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+							coord = { 22.8, 48.8, TANAAN_JUNGLE },
+						}),
+						objective(15, {	-- 0/9 Remnant of the Blood Moon slain
+							provider = { "n", 91227 },	-- Remnant of the Blood Moon
+							coord = { 22.2, 50.6, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(38871, {	-- Bleeding the Bleeding Hollow (H)
 					-- sourceQuest = 38453,	-- Garrison Campaign: The Bane of the Bleeding Hollow
 					coord = { 22.0, 50.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Bleeding Hollow Forces Thwarted
+							providers = {
+								{ "n", 89699 },	-- Bleeding Hollow Hunter
+								{ "n", 89857 },	-- Grom'kar Sentry
+								{ "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								{ "n", 93076 },	-- Captain Ironbeard <The True Scourge of the Iron Seas>
+								{ "n", 89703 },	-- Bleeding Hollow Cabalist
+								{ "n", 90851 },	-- Bleeding Hollow Cabalist
+								{ "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+								{ "n", 92197 },	-- Relgor <Bleeding Hollow Master Scout>
+							},
+						}),
+						objective(3, {	-- 0/1 Bleeding Hollow Impaler
+							provider = { "n", 89705 },	-- Bleeding Hollow Impaler
+							coord = { 20.2, 50.2, TANAAN_JUNGLE },
+						}),
+						objective(5, {	-- 0/1 Drivnul
+							provider = { "n", 90888 },	-- Drivnul <Master of Rituals>
+							coord = { 25.6, 46.2, TANAAN_JUNGLE },
+						}),
+						objective(6, {	-- 0/1 Felblood Overseer
+							provider = { "n", 92706 },	-- Felblood Overseer
+							coord = { 21.4, 52.6, TANAAN_JUNGLE },
+						}),
+						objective(7, {	-- 0/1 Bleeding Hollow Brute
+							provider = { "n", 89706 },	-- Bleeding Hollow Brute
+							coord = { 22.0, 48.6, TANAAN_JUNGLE },
+						}),
+						objective(8, {	-- 0/1 Bilkor the Thrower
+							provider = { "n", 90884 },	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							coord = { 23.6, 52.0, TANAAN_JUNGLE },
+						}),
+						objective(9, {	-- 0/1 Bloodhunter Zulk
+							provider = { "n", 90936 },	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							coord = { 23.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(10, {	-- 0/1 Driss Vile
+							provider = { "n", 93028 },	-- Driss Vile <Iron Horde Master Sniper>
+							coord = { 20.0, 53.8, TANAAN_JUNGLE },
+						}),
+						objective(11, {	-- 0/50 Unused Razor Net Trap slain
+							provider = { "n", 90781 },	-- Unused Razor Net Trap
+						}),
+						objective(12, {	-- 0/34 Blood Ritual Orb slain
+							provider = { "n", 90704 },	-- Blood Ritual Orb
+						}),
+						objective(13, {	-- 0/25 Rogond the Tracker slain
+							provider = { "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							coord = { 20.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(14, {	-- 0/20 Dorg the Bloody slain
+							provider = { "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+							coord = { 22.8, 48.8, TANAAN_JUNGLE },
+						}),
+						objective(15, {	-- 0/9 Remnant of the Blood Moon slain
+							provider = { "n", 91227 },	-- Remnant of the Blood Moon
+							coord = { 22.2, 50.6, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(38045, {	-- Bleeding the Bleeding Hollow (A)
 					coord = { 58.4, 60.2, TANAAN_JUNGLE },
@@ -811,23 +1863,263 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 					coord = { 22.0, 50.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Bleeding Hollow Forces Thwarted
+							providers = {
+								{ "n", 89699 },	-- Bleeding Hollow Hunter
+								{ "n", 89857 },	-- Grom'kar Sentry
+								{ "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								{ "n", 93076 },	-- Captain Ironbeard <The True Scourge of the Iron Seas>
+								{ "n", 89703 },	-- Bleeding Hollow Cabalist
+								{ "n", 90851 },	-- Bleeding Hollow Cabalist
+								{ "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+								{ "n", 92197 },	-- Relgor <Bleeding Hollow Master Scout>
+							},
+						}),
+						objective(3, {	-- 0/1 Bleeding Hollow Impaler
+							provider = { "n", 89705 },	-- Bleeding Hollow Impaler
+							coord = { 20.2, 50.2, TANAAN_JUNGLE },
+						}),
+						objective(5, {	-- 0/1 Drivnul
+							provider = { "n", 90888 },	-- Drivnul <Master of Rituals>
+							coord = { 25.6, 46.2, TANAAN_JUNGLE },
+						}),
+						objective(6, {	-- 0/1 Felblood Overseer
+							provider = { "n", 92706 },	-- Felblood Overseer
+							coord = { 21.4, 52.6, TANAAN_JUNGLE },
+						}),
+						objective(7, {	-- 0/1 Bleeding Hollow Brute
+							provider = { "n", 89706 },	-- Bleeding Hollow Brute
+							coord = { 22.0, 48.6, TANAAN_JUNGLE },
+						}),
+						objective(8, {	-- 0/1 Bilkor the Thrower
+							provider = { "n", 90884 },	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							coord = { 23.6, 52.0, TANAAN_JUNGLE },
+						}),
+						objective(9, {	-- 0/1 Bloodhunter Zulk
+							provider = { "n", 90936 },	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							coord = { 23.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(10, {	-- 0/1 Driss Vile
+							provider = { "n", 93028 },	-- Driss Vile <Iron Horde Master Sniper>
+							coord = { 20.0, 53.8, TANAAN_JUNGLE },
+						}),
+						objective(11, {	-- 0/50 Unused Razor Net Trap slain
+							provider = { "n", 90781 },	-- Unused Razor Net Trap
+						}),
+						objective(12, {	-- 0/34 Blood Ritual Orb slain
+							provider = { "n", 90704 },	-- Blood Ritual Orb
+						}),
+						objective(13, {	-- 0/25 Rogond the Tracker slain
+							provider = { "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							coord = { 20.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(14, {	-- 0/20 Dorg the Bloody slain
+							provider = { "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+							coord = { 22.8, 48.8, TANAAN_JUNGLE },
+						}),
+						objective(15, {	-- 0/9 Remnant of the Blood Moon slain
+							provider = { "n", 91227 },	-- Remnant of the Blood Moon
+							coord = { 22.2, 50.6, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(38040, {	-- Bleeding the Bleeding Hollow (H)
 					coord = { 22.0, 50.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Bleeding Hollow Forces Thwarted
+							providers = {
+								{ "n", 89699 },	-- Bleeding Hollow Hunter
+								{ "n", 89857 },	-- Grom'kar Sentry
+								{ "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								{ "n", 93076 },	-- Captain Ironbeard <The True Scourge of the Iron Seas>
+								{ "n", 89703 },	-- Bleeding Hollow Cabalist
+								{ "n", 90851 },	-- Bleeding Hollow Cabalist
+								{ "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+								{ "n", 92197 },	-- Relgor <Bleeding Hollow Master Scout>
+							},
+						}),
+						objective(3, {	-- 0/1 Bleeding Hollow Impaler
+							provider = { "n", 89705 },	-- Bleeding Hollow Impaler
+							coord = { 20.2, 50.2, TANAAN_JUNGLE },
+						}),
+						objective(5, {	-- 0/1 Drivnul
+							provider = { "n", 90888 },	-- Drivnul <Master of Rituals>
+							coord = { 25.6, 46.2, TANAAN_JUNGLE },
+						}),
+						objective(6, {	-- 0/1 Felblood Overseer
+							provider = { "n", 92706 },	-- Felblood Overseer
+							coord = { 21.4, 52.6, TANAAN_JUNGLE },
+						}),
+						objective(7, {	-- 0/1 Bleeding Hollow Brute
+							provider = { "n", 89706 },	-- Bleeding Hollow Brute
+							coord = { 22.0, 48.6, TANAAN_JUNGLE },
+						}),
+						objective(8, {	-- 0/1 Bilkor the Thrower
+							provider = { "n", 90884 },	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							coord = { 23.6, 52.0, TANAAN_JUNGLE },
+						}),
+						objective(9, {	-- 0/1 Bloodhunter Zulk
+							provider = { "n", 90936 },	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							coord = { 23.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(10, {	-- 0/1 Driss Vile
+							provider = { "n", 93028 },	-- Driss Vile <Iron Horde Master Sniper>
+							coord = { 20.0, 53.8, TANAAN_JUNGLE },
+						}),
+						objective(11, {	-- 0/50 Unused Razor Net Trap slain
+							provider = { "n", 90781 },	-- Unused Razor Net Trap
+						}),
+						objective(12, {	-- 0/34 Blood Ritual Orb slain
+							provider = { "n", 90704 },	-- Blood Ritual Orb
+						}),
+						objective(13, {	-- 0/25 Rogond the Tracker slain
+							provider = { "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							coord = { 20.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(14, {	-- 0/20 Dorg the Bloody slain
+							provider = { "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+							coord = { 22.8, 48.8, TANAAN_JUNGLE },
+						}),
+						objective(15, {	-- 0/9 Remnant of the Blood Moon slain
+							provider = { "n", 91227 },	-- Remnant of the Blood Moon
+							coord = { 22.2, 50.6, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(39441, {	-- Bleeding the Bleeding Hollow (A)
 					-- sourceQuest = 38560,	-- Garrison Campaign: The Bane of the Bleeding Hollow
 					coord = { 22.0, 50.0, TANAAN_JUNGLE },
 					races = ALLIANCE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Bleeding Hollow Forces Thwarted
+							providers = {
+								{ "n", 89699 },	-- Bleeding Hollow Hunter
+								{ "n", 89857 },	-- Grom'kar Sentry
+								{ "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								{ "n", 93076 },	-- Captain Ironbeard <The True Scourge of the Iron Seas>
+								{ "n", 89703 },	-- Bleeding Hollow Cabalist
+								{ "n", 90851 },	-- Bleeding Hollow Cabalist
+								{ "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+								{ "n", 92197 },	-- Relgor <Bleeding Hollow Master Scout>
+							},
+						}),
+						objective(3, {	-- 0/1 Bleeding Hollow Impaler
+							provider = { "n", 89705 },	-- Bleeding Hollow Impaler
+							coord = { 20.2, 50.2, TANAAN_JUNGLE },
+						}),
+						objective(5, {	-- 0/1 Drivnul
+							provider = { "n", 90888 },	-- Drivnul <Master of Rituals>
+							coord = { 25.6, 46.2, TANAAN_JUNGLE },
+						}),
+						objective(6, {	-- 0/1 Felblood Overseer
+							provider = { "n", 92706 },	-- Felblood Overseer
+							coord = { 21.4, 52.6, TANAAN_JUNGLE },
+						}),
+						objective(7, {	-- 0/1 Bleeding Hollow Brute
+							provider = { "n", 89706 },	-- Bleeding Hollow Brute
+							coord = { 22.0, 48.6, TANAAN_JUNGLE },
+						}),
+						objective(8, {	-- 0/1 Bilkor the Thrower
+							provider = { "n", 90884 },	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							coord = { 23.6, 52.0, TANAAN_JUNGLE },
+						}),
+						objective(9, {	-- 0/1 Bloodhunter Zulk
+							provider = { "n", 90936 },	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							coord = { 23.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(10, {	-- 0/1 Driss Vile
+							provider = { "n", 93028 },	-- Driss Vile <Iron Horde Master Sniper>
+							coord = { 20.0, 53.8, TANAAN_JUNGLE },
+						}),
+						objective(11, {	-- 0/50 Unused Razor Net Trap slain
+							provider = { "n", 90781 },	-- Unused Razor Net Trap
+						}),
+						objective(12, {	-- 0/34 Blood Ritual Orb slain
+							provider = { "n", 90704 },	-- Blood Ritual Orb
+						}),
+						objective(13, {	-- 0/25 Rogond the Tracker slain
+							provider = { "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							coord = { 20.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(14, {	-- 0/20 Dorg the Bloody slain
+							provider = { "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+							coord = { 22.8, 48.8, TANAAN_JUNGLE },
+						}),
+						objective(15, {	-- 0/9 Remnant of the Blood Moon slain
+							provider = { "n", 91227 },	-- Remnant of the Blood Moon
+							coord = { 22.2, 50.6, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 				q(39442, {	-- Bleeding the Bleeding Hollow (H)
 					-- sourceQuest = 38453,	-- Garrison Campaign: The Bane of the Bleeding Hollow
 					coord = { 22.0, 50.0, TANAAN_JUNGLE },
 					races = HORDE_ONLY,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/100% Bleeding Hollow Forces Thwarted
+							providers = {
+								{ "n", 89699 },	-- Bleeding Hollow Hunter
+								{ "n", 89857 },	-- Grom'kar Sentry
+								{ "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+								{ "n", 93076 },	-- Captain Ironbeard <The True Scourge of the Iron Seas>
+								{ "n", 89703 },	-- Bleeding Hollow Cabalist
+								{ "n", 90851 },	-- Bleeding Hollow Cabalist
+								{ "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+								{ "n", 92197 },	-- Relgor <Bleeding Hollow Master Scout>
+							},
+						}),
+						objective(3, {	-- 0/1 Bleeding Hollow Impaler
+							provider = { "n", 89705 },	-- Bleeding Hollow Impaler
+							coord = { 20.2, 50.2, TANAAN_JUNGLE },
+						}),
+						objective(5, {	-- 0/1 Drivnul
+							provider = { "n", 90888 },	-- Drivnul <Master of Rituals>
+							coord = { 25.6, 46.2, TANAAN_JUNGLE },
+						}),
+						objective(6, {	-- 0/1 Felblood Overseer
+							provider = { "n", 92706 },	-- Felblood Overseer
+							coord = { 21.4, 52.6, TANAAN_JUNGLE },
+						}),
+						objective(7, {	-- 0/1 Bleeding Hollow Brute
+							provider = { "n", 89706 },	-- Bleeding Hollow Brute
+							coord = { 22.0, 48.6, TANAAN_JUNGLE },
+						}),
+						objective(8, {	-- 0/1 Bilkor the Thrower
+							provider = { "n", 90884 },	-- Bilkor the Thrower <Bleeding Hollow Spearmaster>
+							coord = { 23.6, 52.0, TANAAN_JUNGLE },
+						}),
+						objective(9, {	-- 0/1 Bloodhunter Zulk
+							provider = { "n", 90936 },	-- Bloodhunter Zulk <Bleeding Hollow Assassin>
+							coord = { 23.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(10, {	-- 0/1 Driss Vile
+							provider = { "n", 93028 },	-- Driss Vile <Iron Horde Master Sniper>
+							coord = { 20.0, 53.8, TANAAN_JUNGLE },
+						}),
+						objective(11, {	-- 0/50 Unused Razor Net Trap slain
+							provider = { "n", 90781 },	-- Unused Razor Net Trap
+						}),
+						objective(12, {	-- 0/34 Blood Ritual Orb slain
+							provider = { "n", 90704 },	-- Blood Ritual Orb
+						}),
+						objective(13, {	-- 0/25 Rogond the Tracker slain
+							provider = { "n", 90885 },	-- Rogond the Tracker <Bleeding Hollow Huntmaster>
+							coord = { 20.4, 49.6, TANAAN_JUNGLE },
+						}),
+						objective(14, {	-- 0/20 Dorg the Bloody slain
+							provider = { "n", 90887 },	-- Dorg the Bloody <Bleeding Hollow Aberration>
+							coord = { 22.8, 48.8, TANAAN_JUNGLE },
+						}),
+						objective(15, {	-- 0/9 Remnant of the Blood Moon slain
+							provider = { "n", 91227 },	-- Remnant of the Blood Moon
+							coord = { 22.2, 50.6, TANAAN_JUNGLE },
+						}),
+					},
 				}),
 			}),
 		}),

@@ -162,13 +162,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 37,
 					groups = {
 						objective(1, {	-- 0/1 Shattered Necklace Ruby
-							provider = { "i", 7669 },	-- Shattered Necklace Ruby
+							providers = {
+								{ "i", 7669 },	-- Shattered Necklace Ruby
+								{ "o", 113757 },	-- Shadowforge Cache
+							},
+							description = "WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",
 						}),
 						objective(2, {	-- 0/1 Shattered Necklace Sapphire
 							provider = { "i", 7670 },	-- Shattered Necklace Sapphire
 						}),
 						objective(3, {	-- 0/1 Shattered Necklace Topaz
-							provider = { "i", 7671 },	-- Shattered Necklace Topaz
+							providers = {
+								{ "i", 7671 },	-- Shattered Necklace Topaz
+								{ "o", 125477 },	-- Conspicuous Urn
+							},
+							description = "In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",
 						}),
 					},
 				}),
@@ -182,13 +190,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 37,
 					groups = {
 						objective(1, {	-- 0/1 Shattered Necklace Ruby
-							provider = { "i", 7669 },	-- Shattered Necklace Ruby
+							providers = {
+								{ "i", 7669 },	-- Shattered Necklace Ruby
+								{ "o", 113757 },	-- Shadowforge Cache
+							},
+							description = "WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",
 						}),
 						objective(2, {	-- 0/1 Shattered Necklace Sapphire
 							provider = { "i", 7670 },	-- Shattered Necklace Sapphire
 						}),
 						objective(3, {	-- 0/1 Shattered Necklace Topaz
-							provider = { "i", 7671 },	-- Shattered Necklace Topaz
+							providers = {
+								{ "i", 7671 },	-- Shattered Necklace Topaz
+								{ "o", 125477 },	-- Conspicuous Urn
+							},
+							description = "In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",
 						}),
 						objective(4, {	-- 0/1 Shattered Necklace Power Source
 							provider = { "i", 7672 },	-- Shattered Necklace Power Source
@@ -227,6 +243,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/1 Shattered Necklace
 							provider = { "i", 7666 },	-- Shattered Necklace
+							crs = {
+								4844,	-- Shadowforge Surveyor
+								4845,	-- Shadowforge Ruffian
+								4846,	-- Shadowforge Digger
+								4851,	-- Stonevault Rockchewer
+								4852,	-- Stonevault Oracle
+								4856,	-- Stonevault Cave Hunter
+							},
 						}),
 					},
 				}),
@@ -393,10 +417,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(2977, {	-- Return to Ironforge
 					sourceQuest = 2954,	-- The Stone Watcher
-					providers = {
-						{ "o", 142343 },	-- Uldum Pedestal
-						{ "i", 6064 },	-- Miniature Platinum Discs
-					},
+					provider = { "o", 142343 },	-- Uldum Pedestal
+					qi = 6064,	-- Miniature Platinum Discs (PQI!)
 					coord = { 37.7, 81.5, TANARIS },
 					timeline = { REMOVED_4_0_3 },
 					maps = { IRONFORGE },
@@ -405,10 +427,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(2967, {	-- Return to Thunder Bluff
 					sourceQuest = 2954,	-- The Stone Watcher
-					providers = {
-						{ "o", 142343 },	-- Uldum Pedestal
-						{ "i", 6064 },	-- Miniature Platinum Discs
-					},
+					provider = { "o", 142343 },	-- Uldum Pedestal
+					qi = 6064,	-- Miniature Platinum Discs (PQI!)
 					coord = { 37.7, 81.5, TANARIS },
 					timeline = { REMOVED_4_0_3 },
 					maps = { THUNDER_BLUFF },
@@ -499,7 +519,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 35,
 					groups = {
 						objective(1, {	-- 0/1 Tablet of Will
-							provider = { "i", 5824 },	-- Tablet of Will
+							providers = {
+								{ "i", 5824 },	-- Tablet of Will
+								{ "o", 142088 },	-- Tablet of Will
+							},
+							description = "Located in the same room as Galgann Firehammer.",
 						}),
 						i(6723),	-- Medal of Courage
 					},
@@ -564,7 +588,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(2198, {	-- The Shattered Necklace
-					provider = { "i", 7666 },	-- Shattered Necklace
+					qs = 7666,	-- Shattered Necklace (QS!)
 					timeline = { REMOVED_4_0_3 },
 					races = ALLIANCE_ONLY,
 					lvl = 37,
@@ -721,30 +745,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						timeline = { REMOVED_4_1_0 },
 					}),
 				}),
-				o(125477, {	-- Conspicuous Urn
-					description = "In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",
-					groups = {
-						i(7671),	-- Shattered Necklace Topaz
-					},
-				}),
-				o(113757, {	-- Shadowforge Cache
-					description = "WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",
-					groups = {
-						i(7669),	-- Shattered Necklace Ruby
-					},
-				}),
 				i(7733, {	-- Staff of Prehistoria
 					description = "Use this on the Keystone in the digsite that has the miniature city to open the door to Ironaya.\n\nThis is a reference to the Raiders of the Lost Ark.",
 					timeline = { REMOVED_4_1_0 },
 					cost = {
 						{ "i", 7740, 1 },	-- Gni'kiv Medallion
 						{ "i", 7741, 1 },	-- The Shaft of Tsol
-					},
-				}),
-				o(142088, {	-- Tablet of Will
-					description = "Located in the same room as Galgann Firehammer.",
-					groups = {
-						i(5824),	-- Tablet of Will
 					},
 				}),
 				o(131474, {	-- The Discs of Norgannon

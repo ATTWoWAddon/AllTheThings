@@ -579,7 +579,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9731, {	-- Drain Schematics
 					sourceQuest = 9718,	-- Balance Must Be Preserved
-					provider = { "i", 24330 },	-- Drain Schematics (QS!)
+					qs = 24330,	-- Drain Schematics (QS!)
 					coords = {	-- Areas where QS! can drop
 						{ 25.5, 42.9, ZANGARMARSH },
 						{ 62.1, 40.7, ZANGARMARSH },
@@ -588,6 +588,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					lvl = lvlsquish(59, 59, 10),
 					groups = {
+						objective(1, {	-- 0/1 Drain Located
+							provider = { "i", 24330 },	-- Drain Schematics
+							crs = {
+								18088,	-- Bloodscale Enchantress
+								18089,	-- Bloodscale Slavedriver
+								18123,	-- Wrekt Slave
+								18340,	-- Steam Pump Overseer
+								20088,	-- Bloodscale Overseer
+								20089,	-- Bloodscale Wavecaller
+							},
+						}),
 						i(27734),	-- Expedition Caster's Band
 						i(27735),	-- Pendant of the Marsh
 						i(27733),	-- Warden's Ring of Precision
@@ -961,6 +972,15 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(61, 61, 10),
+					groups = {
+						objective(1, {	-- 0/10 Mature Spore Sac
+							providers = {
+								{ "i",  24290 },	-- Mature Spore Sac
+								{ "o", 182069 },	-- Mature Spore Sac
+							},
+							coord = { 15.3, 61.9, ZANGARMARSH },
+						}),
+					},
 				}),
 				q(9744, {	-- More Tendrils!
 					sourceQuest = 9743,	-- Natural Enemies
@@ -1314,13 +1334,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(11531, {	-- Strange Engine Part
 					providers = {
 						{ "i",  34469 },	-- Strange Engine Part
-						{ "i",  34474 },	-- Strange Engine Part
 						{ "o", 182952 },	-- Steam Pump Flotsam
 					},
 					requireSkill = FISHING,
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(67, 67, 10),
+					qi = 34474,	-- Strange Engine Part (PQI!)
 				}),
 				q(9903, {	-- The Biggest of Them All
 					sourceQuest = 9845,	-- Angling to Beat the Competition
@@ -1353,7 +1373,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9911,	{	-- The Count of the Marshes
-					provider = { "i", 25459 },	-- "Count" Ungula's Mandible (QS!)
+					qs = 25459,	-- "Count" Ungula's Mandible (QS!)
 					coord = { 32.8, 59.5, ZANGARMARSH },
 					lvl = lvlsquish(62, 62, 10),
 				}),
@@ -1614,7 +1634,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9875, {	-- Uncatalogued Species
 					sourceQuest = 9784,	-- Identify Plant Parts
-					provider = { "i", 24407 },	-- Uncatalogued Species
+					qs = 24407,	-- Uncatalogued Species (QS!)
 					maxReputation = { FACTION_CENARION_EXPEDITION, HONORED },	-- Cenarion Expedition, Honored.
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 942.5 },	-- Cenarion Expedition, Honored
@@ -1733,13 +1753,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9827,	{	-- Withered Basidium [Alliance]
-					provider = { "i", 24483 },	-- Withered Basidium
+					qs = 24483,	-- Withered Basidium (QS!)
 					races = ALLIANCE_ONLY,
 					cr = 18124,	-- Withered Giant
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(9828, {	-- Withered Basidium [Horde]
-					provider = { "i", 24484 },	-- Withered Basidium
+					qs = 24484,	-- Withered Basidium (QS!)
 					races = HORDE_ONLY,
 					cr = 18124,	-- Withered Giant
 					lvl = lvlsquish(60, 60, 10),

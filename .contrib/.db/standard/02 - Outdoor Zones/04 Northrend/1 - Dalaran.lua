@@ -838,13 +838,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							},
 						}),
 						q(13845, {	-- Sealed Vial of Poison
-							providers = {
-								{ "i", 46004 },	-- Sealed Vial of Poison
-								{ "i", 46004 },	-- Sealed Vial of Poison
-								{ "n", 29535 },	-- Alchemist Cinesra <Poison Vendor>
-							},
+							qs = 46004,	-- Sealed Vial of Poison (QS!)
+							provider = { "n", 29535 },	-- Alchemist Cinesra <Poison Vendor>
 							coord = { 63.6, 12.0, NORTHREND_THE_UNDERBELLY },
 							repeatable = true,
+							qi = 46005,	-- Sealed Vial of Poison (PQI!)
 						}),
 					}),
 					n(VENDORS, {
@@ -1893,6 +1891,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29156,	-- Archmage Celindra
 					coord = { 56.3, 46.7, NORTHREND_DALARAN },
 					maps = { CRYSTALSONG_FOREST },
+					groups = {
+						objective(1, {	-- 0/1 Teleport to Violet Stand Crystal used
+							provider = { "o", 191229 },	-- Teleport to Violet Stand Crystal
+							coord = { 56.1, 46.8, NORTHREND_DALARAN },
+						}),
+						objective(2, {	-- 0/1 Teleport to Dalaran Crystal used
+							provider = { "o", 191230 },	-- Teleport to Dalaran Crystal
+							coord = { 15.8, 42.6, CRYSTALSONG_FOREST },
+						}),
+					},
 				}),
 				applyclassicphase(WRATH_PHASE_FOUR, q(24589, {	-- Lord Jaraxxus Must Die!
 					qg = 20735,	-- Archmage Lan'dalock
@@ -2056,6 +2064,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Head of Cyanigosa
 							provider = { "i", 43823 },	-- Head of Cyanigosa
+							cr = 31134,	-- Cyanigosa
 						}),
 					},
 				}),
@@ -2120,6 +2129,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Keristrasza's Broken Heart
 							provider = { "i", 43665 },	-- Keristrasza's Broken Heart
+							cr = 26723,	-- Keristrasza
 						}),
 					},
 				}),
@@ -2184,6 +2194,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Artifact from the Nathrezim Homeworld
 							provider = { "i", 43697 },	-- Artifact from the Nathrezim Homeworld
+							cr = 26533,	-- Mal'Ganis
 						}),
 					},
 				}),
@@ -2489,7 +2500,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/1 Discover the Ghostfish mystery
-							provider = { "i", 45902 },	-- Phantom Ghostfish
+							providers = {
+								{ "i", 45902 },	-- Phantom Ghostfish
+								{ "o", 192057 },	-- Nettlefish School
+							},
 						}),
 						i(46007),	-- Bag of Fishing Treasures
 					},
@@ -2509,6 +2523,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(12791, {	-- The Magical Kingdom of Dalaran (H)
 					qgs = {
@@ -2525,11 +2540,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(12796, {	-- The Magical Kingdom of Dalaran (Zul'Drak)
 					qg = 29169,	-- Magister Teronus III
 					coord = { 40.6, 66.9, ZULDRAK },
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(39210, {	-- The Magical Kingdom of Dalaran (Adventure Guide)
 					description = "Can be acquired through the Adventure Guide.",
@@ -2675,7 +2692,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				})),
 				q(24431, {	-- Waterlogged Recipe
-					provider = { "i", 49667 },	-- Waterlogged Recipe
+					qs = 49667,	-- Waterlogged Recipe (QS!)
 					requireSkill = COOKING,
 					repeatable = true,
 					groups = {
@@ -2683,9 +2700,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(14160, {	-- Writ of Merit
-					provider = { "i", 47246 },	-- Writ of Merit
+					qs = 47246,	-- Writ of Merit (QS!)
 					timeline = { ADDED_3_2_0, REMOVED_3_2_2 },	-- This was a one-time ever quest sent out to JCs during 3.2.0 when they changed Dragon's Eyes.
 					requireSkill = JEWELCRAFTING,
+					qi = 47247,	-- Writ of Merit (PQI!)
 				}),
 				applyclassicphase(WRATH_PHASE_FOUR, q(24588, {	-- XT-002 Deconstructor Must Die!
 					qg = 20735,	-- Archmage Lan'dalock

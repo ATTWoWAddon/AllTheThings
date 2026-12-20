@@ -311,7 +311,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			},
 			q(5582, {	-- Healthy Dragon Scale
 				sourceQuest = 5529,	-- Plagued Hatchlings
-				provider = { "i", 13920 },	-- Healthy Dragon Scale
+				qs = 13920,	-- Healthy Dragon Scale (QS!)
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
@@ -434,10 +434,8 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			}),
 			q(5464, {	-- Menethil's Gift (2/2)
 				sourceQuest = 5463,	-- Menethil's Gift (1/2)
-				providers = {
-					{ "o", 176631 },	-- Menethil's Gift
-					{ "i", 13624 },	-- Soulbound Keepsake
-				},
+				provider = { "o", 176631 },	-- Menethil's Gift
+				qi = 13624,	-- Soulbound Keepsake (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRATHOLME },
 				lvl = 57,
@@ -591,8 +589,8 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				providers = {
 					{ "n", 11286 },	-- Magistrate Marduke
 					{ "i", 13544 },	-- Spectral Essence
-					{ "i", 13585 },	-- Keepsake of Remembrance
 				},
+				qi = 13585,	-- Keepsake of Remembrance (PQI!)
 				coord = { 70.6, 74.1, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 57,

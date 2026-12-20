@@ -80,7 +80,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 		q(36308, {	-- Enchanted Highmaul Bracer (A)
 			description = "This item can drop from any Draenor mob.",
 			altQuests = { 36255 },	-- Enchanted Highmaul Bracer (H)
-			provider = { "i", 115281 },	-- Enchanted Highmaul Bracer
+			qs = 115281,	-- Enchanted Highmaul Bracer (QS!)
 			maps = {
 				FROSTFIRE_RIDGE,
 				GORGROND,
@@ -94,7 +94,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 		q(36255, {	-- Enchanted Highmaul Bracer (H)
 			description = "This item can drop from any Draenor mob.",
 			altQuests = { 36308 },	-- Enchanted Highmaul Bracer (A)
-			provider = { "i", 115008 },	-- Enchanted Highmaul Bracer
+			qs = 115008,	-- Enchanted Highmaul Bracer (QS!)
 			maps = {
 				FROSTFIRE_RIDGE,
 				GORGROND,

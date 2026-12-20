@@ -60,7 +60,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 89268,	-- Lost Legends
 					provider = { "n", 238170 },	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
-					groups = { i(263037) },	-- Replica Wey'nan's Ward (DECOR!)
+					groups = {
+						objective(1, {	-- 0/1 Meditate at the Ancient Visionstone
+							provider = { "n", 241117 },	-- Ancient Visionstone
+						}),
+						i(263037),	-- Replica Wey'nan's Ward (DECOR!)
+					},
 					lockCriteria = { 1, "achID", 61574 },	-- Legends Never Die
 				}),
 			}),
@@ -69,7 +74,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 89268,	-- Lost Legends
 					provider = { "n", 238170 },	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
-					groups = { i(263315) },	-- Bubbling Haranir Cauldron (DECOR!)
+					groups = {
+						objective(1, {	-- 0/1 Meditate at the Ancient Visionstone
+							provider = { "n", 245531 },	-- Ancient Visionstone
+						}),
+						i(263315),	-- Bubbling Haranir Cauldron (DECOR!)
+					},
 					lockCriteria = { 1, "achID", 61574 },	-- Legends Never Die
 				}),
 			}),
@@ -78,7 +88,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 89268,	-- Lost Legends
 					provider = { "n", 238170 },	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
-					groups = { i(263196) },	-- Harandar Glowvine Lantern (DECOR!)
+					groups = {
+						objective(1, {	-- 0/1 Meditate at the Ancient Visionstone
+							provider = { "n", 241541 },	-- Ancient Visionstone
+						}),
+						i(263196),	-- Harandar Glowvine Lantern (DECOR!)
+					},
 					lockCriteria = { 1, "achID", 61574 },	-- Legends Never Die
 				}),
 			}),
@@ -87,7 +102,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 89268,	-- Lost Legends
 					provider = { "n", 238170 },	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
-					groups = { i(264262) },	-- Haranir Whistling Arrow (DECOR!)
+					groups = {
+						objective(1, {	-- 0/1 Meditate at the Ancient Visionstone
+							provider = { "n", 241836 },	-- Ancient Visionstone
+						}),
+						i(264262),	-- Haranir Whistling Arrow (DECOR!)
+					},
 					lockCriteria = { 1, "achID", 61574 },	-- Legends Never Die
 				}),
 			}),
@@ -96,7 +116,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 89268,	-- Lost Legends
 					provider = { "n", 238170 },	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
-					groups = { i(262906) },	-- Harandar Anvil (DECOR!)
+					groups = {
+						objective(1, {	-- 0/1 Meditate at the Ancient Visionstone
+							provider = { "n", 241836 },	-- Ancient Visionstone
+						}),
+						i(262906),	-- Harandar Anvil (DECOR!)
+					},
 					lockCriteria = { 1, "achID", 61574 },	-- Legends Never Die
 				}),
 			}),
@@ -105,7 +130,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 89268,	-- Lost Legends
 					provider = { "n", 238170 },	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
-					groups = { i(263041) },	-- Replica Root of the World (DECOR!)
+					groups = {
+						objective(1, {	-- 0/1 Meditate at the Ancient Visionstone
+							provider = { "n", 241117 },	-- Ancient Visionstone
+						}),
+						i(263041),	-- Replica Root of the World (DECOR!)
+					},
 					lockCriteria = { 1, "achID", 61574 },	-- Legends Never Die
 				}),
 			}),
@@ -114,7 +144,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 90743,	-- Ritual Reinforcement
 					provider = { "n", 238170 },	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
-					groups = { i(253443) },	-- Replica Sky's Hope (DECOR!)
+					groups = {
+						objective(1, {	-- 0/1 Meditate at the Ancient Visionstone
+							provider = { "n", 249257 },	-- Ancient Visionstone
+						}),
+						i(253443),	-- Replica Sky's Hope (DECOR!)
+					},
 					lockCriteria = { 1, "achID", 61574 },	-- Legends Never Die
 				}),
 			}),
@@ -134,9 +169,26 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				provider = { "n", 241541 },	-- Ancient Visionstone
 				coord = { 54.7, 65.1, MAP.MIDNIGHT.HARANDAR },
 				groups = {
-					o(564560, {	-- Aln'hara's Bloom
+					objective(1, {	-- 0/4 Strange wildlife observed
+						providers = {
+							{ "n", 255206 },	-- Rutaani Sapling
+							{ "n", 248227 },	-- Rancidbloom Potatoad
+							{ "n", 248226 },	-- Whispering Petalwing
+							{ "n", 248205 },	-- Auralight Moth
+						},
+						coords = {
+							{ 54.6, 64.2, MAP.MIDNIGHT.HARANDAR },
+							{ 53.6, 66.0, MAP.MIDNIGHT.HARANDAR },
+							{ 53.4, 65.4, MAP.MIDNIGHT.HARANDAR },
+							{ 54.0, 65.0, MAP.MIDNIGHT.HARANDAR },
+						},
+					}),
+					objective(4, {	-- 0/1 Aln'hara's Bloom
+						providers = {
+							{ "i", 248139 },	-- Aln'hara's Bloom
+							{ "o", 564560 },	-- Aln'hara's Bloom
+						},
 						coord = { 55.8, 67.0, MAP.MIDNIGHT.HARANDAR },
-						groups = { i(248139) },	-- Aln'hara's Bloom (QI!)
 					}),
 				},
 			}),
@@ -146,6 +198,41 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				sourceQuest = 88997,	-- Russula's Outreach
 				provider = { "n", 241836 },	-- Ancient Visionstone
 				coord = { 64.6, 38.6, MAP.MIDNIGHT.HARANDAR },
+				groups = {
+					objective(1, {	-- 0/8 Combatants slain
+						providers = {
+							{ "n", 249703 },	-- Rutaani Skirmisher
+							{ "n", 249704 },	-- Fungarian Brawler
+						},
+						coords = {
+							{ 63.8, 38.1, MAP.MIDNIGHT.HARANDAR },
+							{ 63.9, 37.3, MAP.MIDNIGHT.HARANDAR },
+						},
+					}),
+					objective(3, {	-- 0/1 Speak with Roonek
+						provider = { "n", 250551 },	-- Roonek <Grove Chief>
+						coord = { 63.4, 37.4, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(4, {	-- 0/1 Speak with Pustulehelm
+						provider = { "n", 250537 },	-- Pustulehelm <Capwarden>
+						coord = { 62.4, 39.4, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(5, {	-- 0/1 Speak with Russula
+						provider = { "n", 250640 },	-- Russula
+						coord = { 62.4, 38.0, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(6, {	-- 0/3 Consume Rich Soil
+						provider = { "n", 250679 },	-- Rich Soil
+						coord = { 61.6, 38.8, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(7, {	-- 0/8 Warbound combatants subdued
+						providers = {
+							{ "n", 250862 },	-- Warbound Fungarian
+							{ "n", 250863 },	-- Warbound Rutaani
+						},
+						coord = { 61.4, 36.2, MAP.MIDNIGHT.HARANDAR },
+					}),
+				},
 			}),
 			q(92725),	-- The Story of Sky's Hope
 			q(91509, {	-- The Tale of a Stone Falls from the Sky
@@ -153,6 +240,27 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				sourceQuest = 88999,	-- Sky's Hope
 				provider = { "n", 241836 },	-- Ancient Visionstone
 				coord = { 72.3, 55.7, MAP.MIDNIGHT.HARANDAR },
+				groups = {
+					objective(3, {	-- 0/1 &lt;Speak with Tarati&gt;
+						provider = { "n", 249307 },	-- Tarati <Rutaani Elder>
+						coord = { 73.6, 58.4, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(4, {	-- 0/1 &lt;Speak with Thornhat&gt;
+						provider = { "n", 249308 },	-- Thornhat <Fungarian Elder>
+						coord = { 73.4, 57.4, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(5, {	-- 0/1 Commune with Awe'ohna
+						provider = { "n", 249403 },	-- Awe'ohna
+						coord = { 72.6, 57.6, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(6, {	-- 0/100% Fly along Awe'ohna's path and try to reach the Cradle
+						provider = { "n", 249567 },	-- Ring
+					}),
+					objective(7, {	-- 0/1 Blessing ceremony begun
+						provider = { "o", 568428 },	-- Sky's Hope
+						coord = { 71.9, 57.0, MAP.MIDNIGHT.HARANDAR },
+					}),
+				},
 			}),
 			q(92719),	-- The Story of the Cauldron of Echoes
 			q(90889, {	-- Tale of the Echoes of Sai'alyo
@@ -165,6 +273,18 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					243584,	-- Amethryl Petals (QI!)
 					243583,	-- Iridescent Carapace (QI!)
 				},
+				groups = {
+					objective(3, {	-- 0/10 Animated Paint squished
+						providers = {
+							{ "n", 245755 },	-- Animated Paint
+							{ "n", 245777 },	-- Animated Paint
+						},
+						coords = {
+							{ 60.4, 17.0, MAP.MIDNIGHT.HARANDAR },
+							{ 60.6, 16.4, MAP.MIDNIGHT.HARANDAR },
+						},
+					}),
+				},
 			}),
 			q(92724),	-- The Story of the Root of the World
 			q(91508, {	-- Tale of Rootways and Wardens
@@ -172,6 +292,18 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				sourceQuest = 88998,	-- Root of the World
 				provider = { "n", 241836 },	-- Ancient Visionstone
 				coord = { 44.3, 38.3, MAP.MIDNIGHT.HARANDAR },
+				groups = {
+					objective(1, {	-- 0/1 Dying Root inspected
+						provider = { "o", 565735 },	-- Dying Root
+						coord = { 43.1, 37.7, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(2, {	-- 0/1 Bend Roots to Ruilla's Will
+						provider = { "n", 248749 },	-- Bend Roots to Ruilla's Will
+					}),
+					objective(4, {	-- 0/1 Rootway to Azeroth revealed
+						provider = { "n", 248839 },	-- Rootway to Azeroth
+					}),
+				},
 			}),
 			q(92721),	-- The Story of the Echoless Flame
 			q(91506, {	-- Tale of the First Shul'ka and the Flame
@@ -179,6 +311,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				sourceQuest = 88996,	-- The Echoless Flame
 				provider = { "n", 241836 },	-- Ancient Visionstone
 				coord = { 64.6, 38.6, MAP.MIDNIGHT.HARANDAR },
+				groups = {
+					objective(2, {	-- 0/100% Attune to the Echoless Flame
+						provider = { "o", 563492 },	-- Containment Ward
+						coord = { 62.2, 38.6, MAP.MIDNIGHT.HARANDAR },
+					}),
+				},
 			}),
 			q(92716),	-- The Story of Wey'nan's Ward
 			q(90536, {	-- The Tale of Wey'nan's Ward
@@ -186,9 +324,24 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 				sourceQuest = 88993,	-- Wey'nan's Ward
 				provider = { "n", 241117 },	-- Ancient Visionstone
 				coord = { 44.3, 38.3, MAP.MIDNIGHT.HARANDAR },
-				qi = 241611,	-- Zarat's Head (QI!)
 				groups = {
-					o(531174, {	-- Fragrant Mushroom
+					objective(1, {	-- 0/6 Zaratti forces slain
+						providers = {
+							{ "n", 237046 },	-- Zaratti Bloodpetal
+							{ "n", 240970 },	-- Zaratti Fanatic
+							{ "n", 240997 },	-- Zaratti Bloombinder
+						},
+						coords = {
+							{ 43.2, 37.4, MAP.MIDNIGHT.HARANDAR },
+							{ 43.4, 38.2, MAP.MIDNIGHT.HARANDAR },
+							{ 47.2, 50.0, MAP.MIDNIGHT.HARANDAR },
+						},
+					}),
+					objective(3, {	-- 0/1 Fragrant Mushroom Cap
+						providers = {
+							{ "i", 241349 },	-- Fragrant Mushroom Cap
+							{ "o", 531174 },	-- Fragrant Mushroom
+						},
 						coords = {
 							{ 41.1, 35.9, MAP.MIDNIGHT.HARANDAR },
 							{ 41.3, 34.9, MAP.MIDNIGHT.HARANDAR },
@@ -197,7 +350,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 							{ 41.7, 36.3, MAP.MIDNIGHT.HARANDAR },
 							{ 41.8, 36.5, MAP.MIDNIGHT.HARANDAR },
 						},
-						groups = { i(241349) },	-- Fragrant Mushroom Cap (QI!)
+					}),
+					objective(4, {	-- 0/1 Wey'nan slain
+						provider = { "n", 241560 },	-- Wey'nan
+						coord = { 41.2, 35.2, MAP.MIDNIGHT.HARANDAR },
+					}),
+					objective(5, {	-- 0/1 Zarat's Head
+						provider = { "i", 241611 },	-- Zarat's Head
+					}),
+					objective(6, {	-- 0/1 Wey'nan's Ward slain
+						provider = { "n", 241831 },	-- Wey'nan's Ward
 					}),
 				},
 			}),
@@ -238,7 +400,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest =  90738,	-- To the Blossoming Terrace
 					coord = { 58.8, 47.7, MAP.MIDNIGHT.HARANDAR },
 					groups = {
-						o(536214, {	-- Blossom-Bound Nest
+						objective(1, {	-- 0/8 Stolen Belongings
+							providers = {
+								{ "i", 246221 },	-- Stolen Belongings
+								{ "o", 536214 },	-- Blossom-Bound Nest
+							},
 							coords = {
 								{ 59.3, 45.6, MAP.MIDNIGHT.HARANDAR },
 								{ 59.3, 47.4, MAP.MIDNIGHT.HARANDAR },
@@ -247,7 +413,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 								{ 60.3, 43.8, MAP.MIDNIGHT.HARANDAR },
 								{ 60.7, 43.5, MAP.MIDNIGHT.HARANDAR },
 							},
-							groups = { i(246221) },	-- Stolen Belongings (QI!)
 						}),
 					}
 				}),
@@ -255,6 +420,20 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					qg = 243762,	-- Shul'ka Seila
 					sourceQuest =  90738,	-- To the Blossoming Terrace
 					coord = { 58.8, 47.7, MAP.MIDNIGHT.HARANDAR },
+					groups = {
+						objective(1, {	-- 0/1 First Thiever's Nest searched
+							provider = { "n", 246443 },	-- Thiever's Nest
+							coord = { 59.6, 44.4, MAP.MIDNIGHT.HARANDAR },
+						}),
+						objective(2, {	-- 0/1 Second Thiever's Nest searched
+							provider = { "n", 246889 },	-- Thiever's Nest
+							coord = { 60.8, 45.4, MAP.MIDNIGHT.HARANDAR },
+						}),
+						objective(3, {	-- 0/1 Third Thiever's Nest searched
+							provider = { "n", 246442 },	-- Thiever's Nest
+							coord = { 61.8, 44.8, MAP.MIDNIGHT.HARANDAR },
+						}),
+					},
 				}),
 				q(90739, {	-- The Root of Things
 					qg = 243762,	-- Shul'ka Seila
@@ -263,6 +442,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 						90737,	-- Nested Clues
 					},
 					coord = { 58.8, 47.7, MAP.MIDNIGHT.HARANDAR },
+					groups = {
+						objective(2, {	-- 0/1 Seila confronted
+							provider = { "n", 243763 },	-- Shul'ka Seila
+							coord = { 60.8, 45.4, MAP.MIDNIGHT.HARANDAR },
+						}),
+					},
 				}),
 				q(90740, {	-- A Legend to Know
 					sourceQuests = { 90739 },	-- The Root of Things
@@ -273,16 +458,43 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 					sourceQuest = 90740,	-- A Legend to Know
 					qg = 238170,	-- Zur'ashar Kassameh
 					coord = { 54.2, 53.1, MAP.MIDNIGHT.HARANDAR },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Aksem
+							provider = { "n", 243759 },	-- Aksem <High Priest of the Cradle>
+							coord = { 53.4, 49.4, MAP.MIDNIGHT.HARANDAR },
+						}),
+					},
 				}),
 				q(90742, {	-- Shrouded by Aln'hara
 					sourceQuest = 90741,	-- Once More Into the Rift
 					qg = 243795,	-- Orweyna
 					coord = { 61.8, 62.2, MAP.MIDNIGHT.HARANDAR },
+					groups = {
+						objective(3, {	-- 0/100% Water Infused with Aln'hara Essence
+							providers = {
+								{ "n", 241646 },	-- Rift Shade
+								{ "n", 237658 },	-- Lured Manifestation
+								{ "n", 237681 },	-- Decaying Essence
+								{ "n", 237682 },	-- Putrefying Wraith
+								{ "n", 237684 },	-- Coalesced Spirit
+								{ "n", 237683 },	-- Aln Oozeling
+							},
+						}),
+					},
 				}),
 				q(90743, {	-- Ritual Reinforcement
 					sourceQuest = 90741,	-- Once More Into the Rift
 					qg = 243794,	-- Shul'ka Seila
 					coord = { 61.8, 62.2, MAP.MIDNIGHT.HARANDAR },
+					groups = {
+						objective(1, {	-- 0/3 Ritual Offerings made
+							providers = {
+								{ "n", 243799 },	-- Ritual Offering
+								{ "n", 246718 },	-- Ritual Offering
+								{ "n", 246719 },	-- Ritual Offering
+							},
+						}),
+					},
 				}),
 				q(90744, {	-- The Dreamrift: Malformed Mystery
 					sourceQuest = 90743,	-- Ritual Reinforcement

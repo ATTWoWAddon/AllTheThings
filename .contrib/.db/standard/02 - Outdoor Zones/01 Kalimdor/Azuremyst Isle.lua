@@ -32,7 +32,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				groups = {
 					n(QUESTS, {
 						q(9798, {	-- Blood Elf Plans
-							provider = { "i", 24414 },	-- Blood Elf Plans
+							qs = 24414,	-- Blood Elf Plans (QS!)
 							cost = { { "i", 23003, 1 } },	-- Blood Elf Plans
 							races = ALLIANCE_ONLY,
 							lvl = lvlsquish(2, 2, 1),
@@ -584,8 +584,8 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 								{ 80.4, 45.9, AZUREMYST_ISLE },
 								-- #endif
 							},
-							cost = { { "i", 23568, 1 } },	-- Bundle of Vials
 							races = ALLIANCE_ONLY,
+							qi = 23568,	-- Bundle of Vials (PQI!)
 						}),
 						q(10304, {	-- Vindicator Aldar
 							sourceQuest = 9294,	-- Healing the Lake
@@ -865,7 +865,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9616, {	-- Bandits!
-					provider = { "i", 23910 },	-- Blood Elf Communication
+					qs = 23910,	-- Blood Elf Communication (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
 					groups = {
@@ -927,9 +927,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				q(9603, {	-- Beds, Bandages, and Beyond
 					qg = 16553,	-- Caregiver Chellan
 					coord = { 48.3, 49.1, AZUREMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Chellan's List
 					races = { DRAENEI },
 					lvl = lvlsquish(5, 5, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(10350, {	-- Behomat
@@ -1026,10 +1026,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17205,	-- Temper
 					coord = { 59.5, 18.1, AZUREMYST_ISLE },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 23688, 1 } },	-- Hauteur's Ashes
 					classes = { SHAMAN },
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23688,	-- Hauteur's Ashes (PQI!)
 				}),
 				q(9461, {	-- Call of Fire (6/7)
 					sourceQuest = 9468,	-- Call of Fire (5/4)
@@ -1083,9 +1083,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17116,	-- Exarch Menelaous
 					coord = { 47.2, 50.6, AZUREMYST_ISLE },
 					maps = { THE_EXODAR },
-					cost = { { "i", 23928, 1 } },	-- The Exarch's Orders
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23928,	-- The Exarch's Orders (PQI!)
 				}),
 				q(9595, {	-- Control
 					qg = 17481,	-- Semid
@@ -1125,21 +1125,21 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9537,	-- Show Gnomercy
 					qg = 17240,	-- Admiral Odesyus
 					coord = { 47.0, 70.2, AZUREMYST_ISLE },
-					cost = { { "i", 23899, 1 } },	-- Traitor's Communication
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
+					qi = 23899,	-- Traitor's Communication (PQI!)
 				}),
 				q(9453, {	-- Find Acteon!
 					sourceQuest = 9452,	-- Red Snapper - Very Tasty!
 					qg = 17101,	-- Diktynna
 					coord = { 61.0, 54.2, AZUREMYST_ISLE },
-					cost = { { "i", 23672, 1 } },	-- Crate of Red Snapper
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(4, 4, 1),
+					qi = 23672,	-- Crate of Red Snapper (PQI!)
 				}),
 				q(9564, {	-- Gurf's Dignity
 					sourceQuest = 9562,	-- Murlocs... Why Here?  Why Now?
-					provider = { "i", 23850 },	-- Gurf's Dignity
+					qs = 23850,	-- Gurf's Dignity (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(7, 7, 1),
 					groups = {
@@ -1263,9 +1263,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9603,	-- Beds, Bandages, and Beyond
 					qg = 43991,	-- Zaldaan
 					coord = { 49.7, 49.1, AZUREMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Chellan's List
 					races = { DRAENEI },
 					lvl = lvlsquish(5, 5, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(9523, {	-- Precious and Fragile Things Need Special Handling
@@ -1317,7 +1317,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9514, {	-- Rune Covered Tablet
 					sourceQuest = 9506,	-- A Small Start
-					provider = { "i", 23759 },	-- Rune Covered Tablet
+					qs = 23759,	-- Rune Covered Tablet (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(6, 6, 1),
 				}),
@@ -1363,7 +1363,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(8, 8, 1),
 				}),
 				q(9455, {	-- Strange Findings
-					provider = { "i", 23678 },	-- Faintly Glowing Crystal
+					qs = 23678,	-- Faintly Glowing Crystal (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(5, 5, 1),
 				}),
@@ -1507,9 +1507,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9570,	-- The Kurken is Lurkin'
 					qg = 17443,	-- Kurz the Revelator
 					coord = { 46.8, 22.2, AZUREMYST_ISLE },
-					cost = { { "i", 23860, 1 } },	-- The Kurken's Hide
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(7, 7, 1),
+					qi = 23860,	-- The Kurken's Hide (PQI!)
 					groups = {
 						i(24112),	-- Kurkenstoks
 						i(24111),	-- Kurken Hide Jerkin

@@ -39,7 +39,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			timeline = { ADDED_7_3_0 },
 			groups = {
 				q(48040, {	-- Tainted Scraps
-					provider = { "i", 151866 },	-- Tainted Scraps
+					qs = 151866,	-- Tainted Scraps (QS!)
 					maps = {
 						ANTORAN_WASTES,
 						KROKUUN,
@@ -56,7 +56,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			groups = {
 				q(48041, {	-- A Larger Cut
 					sourceQuest = 48040,	-- Tainted Scraps
-					provider = { "i", 151867 },	-- Spoiled Fiendish Leather
+					qs = 151867,	-- Spoiled Fiendish Leather (QS!)
 					maps = {
 						ANTORAN_WASTES,
 						KROKUUN,
@@ -73,7 +73,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			groups = {
 				q(48042, {	-- Order of Operations
 					sourceQuest = 48041,	-- A Larger Cut
-					provider = { "i", 151868 },	-- Corrupted Tooth
+					qs = 151868,	-- Corrupted Tooth (QS!)
 					maps = {
 						ANTORAN_WASTES,
 						KROKUUN,
@@ -87,7 +87,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 		}),
 		header(HEADERS.Spell, 194161, {	-- Stonehide Leather [Rank 1]
 			q(40131, {	-- Stonehide Leather Sample
-				provider = { "i", 129860 },	-- Stonehide Leather Sample
+				qs = 129860,	-- Stonehide Leather Sample (QS!)
 				maps = {
 					AZSUNA,
 					HIGHMOUNTAIN,
@@ -108,7 +108,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 		header(HEADERS.Spell, 194162, {	-- Stonehide Leather [Rank 2]
 			q(40133, {	-- Scrap of Pants
 				sourceQuest = 40132,	-- In One Piece
-				provider = { "i", 129864 },	-- Scrap of Pants
+				qs = 129864,	-- Scrap of Pants (QS!)
 				maps = {
 					AZSUNA,
 					HIGHMOUNTAIN,
@@ -138,7 +138,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 		header(HEADERS.Spell, 194163, {	-- Stonehide Leather [Rank 3]
 			q(40136, {	-- Immaculate Stonehide Leather
 				sourceQuest = 40135,	-- In One Piece
-				provider = { "i", 129866 },	-- Immaculate Stonehide Leather
+				qs = 129866,	-- Immaculate Stonehide Leather (QS!)
 				maps = {
 					AZSUNA,
 					HIGHMOUNTAIN,
@@ -174,7 +174,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 		}),
 		header(HEADERS.Spell, 194164, {	-- Stormscale [Rank 1]
 			q(40141, {	-- Stormscale Sample
-				provider = { "i", 129862 },	-- Stormscale Sample
+				qs = 129862,	-- Stormscale Sample (QS!)
 				maps = {
 					AZSUNA,
 					HIGHMOUNTAIN,
@@ -193,7 +193,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 		header(HEADERS.Spell, 194165, {	-- Stormscale [Rank 2]
 			q(40143, {	-- Unfinished Treatise on the Properties of Stormscale
 				sourceQuest = 40142,	-- The Core of the Stormscale
-				provider = { "i", 129865 },	-- Unfinished Treatise on the Properties of Stormscale
+				qs = 129865,	-- Unfinished Treatise on the Properties of Stormscale (QS!)
 				maps = {
 					AZSUNA,
 					HIGHMOUNTAIN,
@@ -246,7 +246,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			}),
 			q(40151, {	-- Immaculate Stormscale
 				sourceQuest = 40145,	-- Under Down
-				provider = { "i", 129867 },	-- Immaculate Stormscale
+				qs = 129867,	-- Immaculate Stormscale (QS!)
 				maps = {
 					AZSUNA,
 					HIGHMOUNTAIN,
@@ -286,7 +286,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 				i(124116),	-- Felhide
 				header(HEADERS.Spell, 194167, {	-- Felhide [Rank 1]
 					q(40156, {	-- Felhide Sample
-						provider = { "i", 129863 },	-- Felhide Sample
+						qs = 129863,	-- Felhide Sample (QS!)
 						maps = {
 							AZSUNA,
 							HIGHMOUNTAIN,
@@ -406,14 +406,14 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			timeline = { ADDED_8_2_0 },
 			groups = {
 				q(56565, {	-- Hanging by a Thread [A]
-					provider = { "i", 169767 },	-- Deteriorating Cragscales
+					qs = 169767,	-- Deteriorating Cragscales (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						r(302016),	-- Cragscale [Rank 3]
 					},
 				}),
 				q(56566, {	-- Hanging by a Thread [H]
-					provider = { "i", 169779 },	-- Deteriorating Cragscales
+					qs = 169779,	-- Deteriorating Cragscales (QS!)
 					races = HORDE_ONLY,
 					groups = {
 						r(302016),	-- Cragscale [Rank 3]
@@ -425,14 +425,14 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			timeline = { ADDED_8_2_0 },
 			groups = {
 				q(56562, {	-- The Problem with Shrinkage [A]
-					provider = { "i", 169775 },	-- Shriveled Leather Hide
+					qs = 169775,	-- Shriveled Leather Hide (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						r(302011),	-- Dredged Leather [Rank 3]
 					},
 				}),
 				q(56563, {	-- The Problem with Shrinkage [H]
-					provider = { "i", 169772 },	-- Shriveled Leather Hide
+					qs = 169772,	-- Shriveled Leather Hide (QS!)
 					races = HORDE_ONLY,
 					groups = {
 						r(302011),	-- Dredged Leather [Rank 3]
@@ -468,7 +468,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			q(52213, {	-- Ancient Skinning Knife
 				description = "Requires 150 Zandalari Skinning to get the item.",
 				sourceQuest = 51575,	-- Lost But Not Forgotten
-				provider = { "i", 161431 },	-- Ancient Skinning Knife
+				qs = 161431,	-- Ancient Skinning Knife (QS!)
 				races = HORDE_ONLY,
 				groups = {
 					r(257148),	-- Leather Gathering [Rank 3]
@@ -477,7 +477,7 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			q(52224, {	-- Ivory Handled Dagger
 				description = "Requires 150 Kul Tiran Skinning to get the item.",
 				sourceQuest = 52223,	-- Brinepinch
-				provider = { "i", 161424 },	-- Ivory Handled Dagger
+				qs = 161424,	-- Ivory Handled Dagger (QS!)
 				races = ALLIANCE_ONLY,
 				groups = {
 					r(257148),	-- Leather Gathering [Rank 3]

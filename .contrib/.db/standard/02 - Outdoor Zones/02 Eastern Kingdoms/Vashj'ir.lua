@@ -132,7 +132,11 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41910,	-- Humphrey Digsong
 						coord = { 47.3, 49.7, VASHJIR_ABYSSAL_DEPTHS },
 						races = ALLIANCE_ONLY,
+						qi = 56572,	-- Phosphora Fedora (PQI!)
 						groups = {
+							objective(1, {	-- 0/30 Underlight Nibbler
+								provider = { "i", 56569 },	-- Underlight Nibbler
+							}),
 							i(56572),	-- Phosphora Fedora
 						},
 					}),
@@ -221,6 +225,18 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41666,	-- Engineer Hexascrub
 						coord = { 55.5, 72.8, VASHJIR_ABYSSAL_DEPTHS },
 						races = ALLIANCE_ONLY,
+						qi = 56821,	-- Oil Extrusion Pump (PQI!)
+						groups = {
+							objective(1, {	-- 0/4 Terrapin Oil
+								provider = { "i", 56818 },	-- Terrapin Oil
+							}),
+							objective(2, {	-- 0/4 Remora Oil
+								provider = { "i", 56819 },	-- Remora Oil
+							}),
+							objective(3, {	-- 0/4 Hammerhead Oil
+								provider = { "i", 56820 },	-- Hammerhead Oil
+							}),
+						},
 					}),
 					q(26105, {	-- Claim Korthun's End
 						qg = 42115,	-- Hellscream Seadog
@@ -302,6 +318,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						sourceQuest = 26130,	-- Unplug L'ghorek
 						qg = 41600,	-- Erunak Stonespeaker
 						coord = { 42.6, 37.9, VASHJIR_ABYSSAL_DEPTHS },
+						qi = 56822,	-- The Brain of the Unfathomable (PQI!)
 					}),
 					q(26193, {	-- Defending the Rift (A)
 						sourceQuests = {
@@ -312,6 +329,16 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 42.6, 37.8, VASHJIR_ABYSSAL_DEPTHS },
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/15 Kill 15 naga in the Abyssal Breach
+								providers = {
+									{ "n", 42818 },	-- Azsh'ir Warrior
+									{ "n", 42819 },	-- Azsh'ir Depthseeker
+								},
+								coords = {
+									{ 63.4, 46.6, VASHJIR_ABYSSAL_DEPTHS },
+									{ 63.8, 42.6, VASHJIR_ABYSSAL_DEPTHS },
+								},
+							}),
 							i(59604),	-- Submariner's Weighted Treads
 							i(59605),	-- Signet of the Lookout
 							i(59606),	-- Drape of the Helmsman
@@ -326,6 +353,16 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 51.5, 60.8, VASHJIR_ABYSSAL_DEPTHS },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/15 Kill 15 naga in the Abyssal Breach
+								providers = {
+									{ "n", 42818 },	-- Azsh'ir Warrior
+									{ "n", 42819 },	-- Azsh'ir Depthseeker
+								},
+								coords = {
+									{ 63.4, 46.6, VASHJIR_ABYSSAL_DEPTHS },
+									{ 63.8, 42.6, VASHJIR_ABYSSAL_DEPTHS },
+								},
+							}),
 							i(59601),	-- Submariner's Weighted Treads
 							i(59602),	-- Signet of the Lookout
 							i(59603),	-- Drape of the Helmsman
@@ -336,21 +373,44 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41908,	-- Orako
 						coord = { 42.8, 51.0, VASHJIR_ABYSSAL_DEPTHS },
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/4 Coldlight Hunter slain
+								provider = { "n", 41925 },	-- Coldlight Hunter
+								coord = { 45.4, 60.0, VASHJIR_ABYSSAL_DEPTHS },
+							}),
+							objective(2, {	-- 0/4 Coldlight Oracle slain
+								provider = { "n", 41926 },	-- Coldlight Oracle
+								coord = { 47.0, 54.0, VASHJIR_ABYSSAL_DEPTHS },
+							}),
+						},
 					}),
 					q(26019, {	-- Enormous Eel Egg (A)
 						sourceQuest = 26015,	-- Phosphora Hunting
-						provider = { "i", 56571 },	-- Enormous Eel Egg
+						qs = 56571,	-- Enormous Eel Egg (QS!)
 						races = ALLIANCE_ONLY,
 						crs = {
 							41925,	-- Coldlight Hunters
 							41926,	-- Coldlight Oracles
 						},
+						qi = 56570,	-- Enormous Eel Egg (PQI!)
 					}),
 					q(26122, {	-- Environmental Awareness
 						sourceQuest = 26221,	-- Full Circle
 						qg = 41669,	-- Fiasco Sizzlegrin
 						coord = { 51.4, 60.7, VASHJIR_ABYSSAL_DEPTHS },
 						races = HORDE_ONLY,
+						qi = 56821,	-- Oil Extrusion Pump (PQI!)
+						groups = {
+							objective(1, {	-- 0/4 Terrapin Oil
+								provider = { "i", 56818 },	-- Terrapin Oil
+							}),
+							objective(2, {	-- 0/4 Remora Oil
+								provider = { "i", 56819 },	-- Remora Oil
+							}),
+							objective(3, {	-- 0/4 Hammerhead Oil
+								provider = { "i", 56820 },	-- Hammerhead Oil
+							}),
+						},
 					}),
 					q(26132, {	-- Fiends from the Netherworld (A)
 						sourceQuest = 26111,	-- ... It Will Come
@@ -429,6 +489,12 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41908,	-- Orako
 						coord = { 42.8, 51.0, VASHJIR_ABYSSAL_DEPTHS },
 						races = HORDE_ONLY,
+						qi = 56813,	-- Fish Hat (PQI!)
+						groups = {
+							objective(1, {	-- 0/30 Underlight Nibbler
+								provider = { "i", 56569 },	-- Underlight Nibbler
+							}),
+						},
 					}),
 					q(26091, {	-- Here Fishie Fishie 2: Eel-Egg-Trick Boogaloo
 						sourceQuest = 26090,	-- I Brought You This Egg
@@ -436,6 +502,13 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 42.8, 51.0, VASHJIR_ABYSSAL_DEPTHS },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/100% Use Eel-Splosive Device on Devious Great-Eel
+								providers = {
+									{ "n", 41927 },	-- Devious Great-Eel
+									{ "n", 42006 },	-- Weakened Great-Eel
+								},
+								coord = { 44.2, 56.4, VASHJIR_ABYSSAL_DEPTHS },
+							}),
 							i(59654),	-- Shoulderpads of Anguilliform Extinction
 							i(59653),	-- Explosively Decompressed Stompers
 							i(59655),	-- Eel Cutter
@@ -492,6 +565,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41910,	-- Humphrey Digsong
 						coord = { 47.3, 49.7, VASHJIR_ABYSSAL_DEPTHS },
 						races = ALLIANCE_ONLY,
+						qi = 56802,	-- Digsong's Fish and Tips (PQI!)
 						groups = {
 							i(59652),	-- Drag-Resistant Robes
 							i(59651),	-- Grips of the Severed Starfish
@@ -512,6 +586,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41908,	-- Orako
 						coord = { 42.8, 51.0, VASHJIR_ABYSSAL_DEPTHS },
 						races = HORDE_ONLY,
+						qi = 56811,	-- Orako's Report (PQI!)
 						groups = {
 							i(59649),	-- Chum-Coated Robes
 							i(59648),	-- Handguards of the Severed Starfish
@@ -536,7 +611,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					q(26144, {	-- Prisoners (A)
 						description = "Only drops when the |cFFFFD700Ascend No More!|r quest has been accepted or completed.",
 						sourceQuest = 26140,	-- Communing with the Ancient
-						provider = { "i", 57102 },	-- Twilight Cage Key
+						qs = 57102,	-- Twilight Cage Key (QS!)
 						races = ALLIANCE_ONLY,
 						crs = { 41652 },	-- Twilight Champion
 						groups = {
@@ -551,7 +626,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					q(26149, {	-- Prisoners (H)
 						description = "Only drops when the |cFFFFD700Ascend No More!|r quest has been accepted or completed.",
 						sourceQuest = 26140,	-- Communing with the Ancient
-						provider = { "i", 57118 },	-- Twilight Cage Key
+						qs = 57118,	-- Twilight Cage Key (QS!)
 						races = HORDE_ONLY,
 						crs = { 41652 },	-- Twilight Champion
 						groups = {
@@ -695,6 +770,13 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 47.3, 49.7, VASHJIR_ABYSSAL_DEPTHS },
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/100% Use Eel-Splosive Device on Devious Great-Eel
+								providers = {
+									{ "n", 41927 },	-- Devious Great-Eel
+									{ "n", 42006 },	-- Weakened Great-Eel
+								},
+								coord = { 44.2, 56.4, VASHJIR_ABYSSAL_DEPTHS },
+							}),
 							i(59657),	-- Shoulderpads of Anguilliform Extinction
 							i(59656),	-- Explosively Decompressed Stompers
 							i(59658),	-- Eel Cutter
@@ -902,10 +984,8 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(25638, {	-- A Desperate Plea
 						sourceQuest = 25459,	-- Ophidophobia
-						providers = {
-							{ "o", 203128 },	-- Broken Bottle
-							{ "i",  62137 },	-- Soggy Note
-						},
+						provider = { "o", 203128 },	-- Broken Bottle
+						qi = 62137,	-- Soggy Note (PQI!)
 						coord = { 56.4, 30.0, VASHJIR_KELPTHAR_FOREST },
 					}),
 					q(25390, {	-- A Girl's Best Friend
@@ -961,7 +1041,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(27687, {	-- An Opened Can of Whoop Gnash
 						sourceQuest = 25598,	-- Ain't Too Proud to Beg
-						provider = { "i", 62138 },	-- Gnash's Head
+						qs = 62138,	-- Gnash's Head (QS!)
 						coords = {	-- pats up and down
 							{ 51.6, 42.4, VASHJIR_KELPTHAR_FOREST },
 							{ 54.0, 49.0, VASHJIR_KELPTHAR_FOREST },
@@ -985,7 +1065,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25503, {	-- Blackfin's Booty
-						provider = { "i", 54639 },	-- Waterlogged Journal
+						qs = 54639,	-- Waterlogged Journal (QS!)
 						coord = { 51.1, 52.0, VASHJIR_KELPTHAR_FOREST },
 						cr = 41183,	-- Gilblingle
 						groups = {
@@ -1097,11 +1177,9 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(25388, {	-- Crate of Crab Meat
 						sourceQuest = 25587,	-- Gimme Shelter
-						providers = {
-							{ "o", 202871 },	-- Sunken Crate
-							{ "i",  53061 },	-- Crate of Crab Meat
-						},
+						provider = { "o", 202871 },	-- Sunken Crate
 						coord = { 49.6, 40.8, VASHJIR_KELPTHAR_FOREST },
+						qi = 53061,	-- Crate of Crab Meat (PQI!)
 						groups = {
 							-- #if BEFORE MOP
 							i(68609, {	-- Fine-Toothed Comb
@@ -1279,7 +1357,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25467, {	-- Kliklak's Craw
-						provider = { "i", 54345 },	-- Crumpled Treasure Map
+						qs = 54345,	-- Crumpled Treasure Map (QS!)
 						crs = { 40276 },	-- Sabreclaw Skitterer
 						groups = {
 							objective(1, {	-- 0/1 Corroded Key
@@ -1294,11 +1372,15 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						sourceQuest = 25459,	-- Ophidophobia
 						qs = 55186,	-- Lady La-La's Necklace (QS!)
 						cr = 41017,	-- Gilblin Collector
-						qis = {
-							55187,	-- Lady La-La's Medallion (QI!)
-							55188,	-- Medallion Fragment (QI!)
-						},
 						groups = {
+							objective(1, {	-- 0/1 Lady La-La's Medallion
+								provider = { "i", 55187 },	-- Lady La-La's Medallion
+							}),
+							objective(2, {	-- 0/5 Medallion Fragment
+								provider = { "i", 55188 },	-- Medallion Fragment
+								coord = { 55.0, 54.8, VASHJIR_KELPTHAR_FOREST },
+								cr = 41017,	-- Gilblin Collector
+							}),
 							i(59783),	-- Damselfish Shoulderguards
 							i(59784),	-- Dreamfrond Skirt
 							i(59782),	-- Prismatic Periwinkle Band
@@ -1497,11 +1579,17 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41248,	-- Moanah Stormhoof
 						coord = { 46.0, 46.8, VASHJIR_KELPTHAR_FOREST },
 						groups = {
+							objective(1, {	-- 0/1 Tie off the seahorse lure
+								provider = { "n", 39942 },	-- Abyssal Lure
+							}),
+							objective(2, {	-- 0/1 Subdue an Abyssal Seahorse
+								provider = { "n", 39996 },	-- Abyssal Seahorse
+							}),
 							i(54465),	-- Vashj'ir Seahorse (MOUNT!)
 						},
 					}),
 					q(25377, {	-- The Horde's Hoard
-						provider = { "i", 53053 },	-- Tattered Treasure Map
+						qs = 53053,	-- Tattered Treasure Map (QS!)
 						crs = { 39918 },	-- Clacksnap Pincer
 						groups = {
 							objective(1, {	-- 0/1 Horde Chest Key
@@ -1611,6 +1699,11 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 						qg = 41341,	-- Erunak Stonespeaker
 						coord = { 63.8, 59.9, VASHJIR_KELPTHAR_FOREST },
+						groups = {
+							objective(1, {	-- 0/12 Zin'jatar Guardians Eaten Alive
+								provider = { "i", 56576 },	-- Orb of Suggestion
+							}),
+						},
 					}),
 					warchiefscommand(q(27718, {	-- Warchief's Command: Vashj'ir!
 						maps = { ORGRIMMAR, THUNDER_BLUFF, UNDERCITY },	-- Only found in Orgrimmar, Thunder Bluff, & Undercity in Cataclysm.
@@ -1794,13 +1887,17 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 39876,	-- Felora Firewreath
 						coord = { 49.3, 42.7, VASHJIR_SHIMMERING_EXPANSE },
 						groups = {
+							objective(1, {	-- 0/3 Dead Zin'jatar Raiders disposed of
+								provider = { "n", 39911 },	-- Dead Zin'jatar Raider
+								coord = { 50.0, 43.4, VASHJIR_SHIMMERING_EXPANSE },
+							}),
 							i(59764),	-- Cowl of the Leptochelae
 							i(59763),	-- Aquasear Waistguard
 							i(59762),	-- Wentletrap Legplates
 						},
 					}),
 					q(25442, {	-- A Pearl of Wisdom
-						provider = { "i", 54614 },	-- Luminescent Pearl
+						qs = 54614,	-- Luminescent Pearl (QS!)
 						coord = { 67.3, 49.7, VASHJIR_SHIMMERING_EXPANSE },
 						crs = { 40510 },	-- Fathom-Lord Zin'jatar
 						groups = {
@@ -1870,6 +1967,11 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 40639,	-- Engineer Hexascrub
 						coord = { 48.9, 49.2, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/8 Anemone Chemicals Gathered
+								provider = { "i", 54840 },	-- Anemone Chemical Extraction Device
+							}),
+						},
 					}),
 					q(25860, {	-- At All Costs
 						sourceQuests = {
@@ -1893,6 +1995,10 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 39226,	-- Farseer Gadra
 						coord = { 55.9, 13.6, VASHJIR_SHIMMERING_EXPANSE },
 						groups = {
+							objective(2, {	-- 0/1 Fathom-Lord Zin'Jatar Defeated
+								provider = { "n", 40161 },	-- Fathom-Lord Zin'jatar
+								coord = { 55.8, 12.8, VASHJIR_SHIMMERING_EXPANSE },
+							}),
 							i(59767),	-- Ostracod Sandals
 							i(59766),	-- Shoulderguards of Caridean Might
 							i(59765),	-- Damplight Chestplate
@@ -1911,6 +2017,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 40641,	-- Divemaster Birmingham
 						coord = { 48.9, 49.1, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
+						qi = 54884,	-- Hefty Sack of Clams (PQI!)
 						groups = {
 							i(59727),	-- Queen Conch Chestguard
 							i(59726),	-- Sea Star Wristwraps
@@ -1991,6 +2098,12 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41531,	-- Earthmender Duarn
 						coord = { 51.6, 52.2, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
+						qi = 56184,	-- Duarn's Net (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Deepseeker Crab
+								provider = { "i", 56182 },	-- Deepseeker Crab
+							}),
+						},
 					}),
 					q(25989, {	-- Capture the Crab (H)
 						sourceQuests = {
@@ -2000,6 +2113,12 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41531,	-- Earthmender Duarn
 						coord = { 51.6, 52.2, VASHJIR_SHIMMERING_EXPANSE },
 						races = HORDE_ONLY,
+						qi = 56184,	-- Duarn's Net (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Deepseeker Crab
+								provider = { "i", 56182 },	-- Deepseeker Crab
+							}),
+						},
 					}),
 					q(25579, {	-- Caught Off-Guard (A)
 						sourceQuest = 25540,	-- Bellies Await
@@ -2220,11 +2339,26 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						sourceQuest = 25973,	-- Welcome News
 						qg = 41456,	-- Lady Sira'kess
 						coord = { 33.1, 77.9, VASHJIR_SHIMMERING_EXPANSE },
+						groups = {
+							objective(1, {	-- 0/6 Sira'kess Tide Priestesses gathered
+								provider = { "n", 41985 },	-- Sira'kess Tide Priestess
+								coord = { 31.4, 75.6, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+							objective(2, {	-- 0/1 Fathom-Caller Azrajar gathered
+								provider = { "n", 41980 },	-- Fathom-Caller Azrajar
+								coord = { 33.0, 61.0, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+						},
 					}),
 					q(25219, {	-- Don't be Shellfish
 						sourceQuest = 25222,	-- Silver Tide Hollow
 						qg = 39875,	-- Earthmender Duarn
 						coord = { 49.2, 42.5, VASHJIR_SHIMMERING_EXPANSE },
+						groups = {
+							objective(1, {	-- 0/10 Coilshell Sifter
+								provider = { "i", 52975 },	-- Coilshell Sifter
+							}),
+						},
 					}),
 					q(25753, {	-- Fallen But Not Forgotten (A)
 						sourceQuest = 25752,	-- Swift Action
@@ -2298,6 +2432,12 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						sourceQuest = 25973,	-- Welcome News
 						qg = 42077,	-- Lady Naz'jar
 						coord = { 33.1, 75.9, VASHJIR_SHIMMERING_EXPANSE },
+						groups = {
+							objective(1, {	-- 0/8 Naz'jar Honor Guard relieved
+								provider = { "n", 41999 },	-- Naz'jar Honor Guard
+								coord = { 33.4, 73.0, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+						},
 					}),
 					q(25898, {	-- Honor and Privilege (A)
 						sourceQuests = {
@@ -2308,6 +2448,22 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41535,	-- Engineer Hexascrub
 						coord = { 56.9, 80.4, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(2, {	-- 0/1 Fire a rescue flare towards the Alliance ships
+								provider = { "n", 41572 },	-- Rescue Balloon
+							}),
+							objective(3, {	-- 0/1 Rescue Flare
+								providers = {
+									{ "i", 56188 },	-- Rescue Flare
+									{ "o", 203410 },	-- Survival Kit Remnants
+									{ "o", 203403 },	-- Survival Kit Remnants
+								},
+								coords = {
+									{ 50.4, 79.0, VASHJIR_SHIMMERING_EXPANSE },
+									{ 56.4, 80.3, VASHJIR_SHIMMERING_EXPANSE },
+								},
+							}),
+						},
 					}),
 					q(25972, {	-- Honor and Privilege (H)
 						sourceQuests = {
@@ -2318,6 +2474,22 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41770,	-- Fiasco Sizzlegrin
 						coord = { 50.3, 78.9, VASHJIR_SHIMMERING_EXPANSE },
 						races = HORDE_ONLY,
+						groups = {
+							objective(2, {	-- 0/1 Fire a rescue flare towards the Horde ships
+								provider = { "n", 41572 },	-- Rescue Balloon
+							}),
+							objective(3, {	-- 0/1 Rescue Flare
+								providers = {
+									{ "i", 56188 },	-- Rescue Flare
+									{ "o", 203410 },	-- Survival Kit Remnants
+									{ "o", 203403 },	-- Survival Kit Remnants
+								},
+								coords = {
+									{ 50.4, 79.0, VASHJIR_SHIMMERING_EXPANSE },
+									{ 56.4, 80.3, VASHJIR_SHIMMERING_EXPANSE },
+								},
+							}),
+						},
 					}),
 					q(25918, {	-- Hopelessly Gearless (A)
 						sourceQuest = 25917,	-- We Are Not Alone
@@ -2519,9 +2691,12 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(27716, {	-- Piece of the Past (A)
 						sourceQuest = 25540,	-- Bellies Await
-						provider = { "i", 62281 },	-- Ancient Elven Etching (A)
+						qs = 62281,	-- Ancient Elven Etching (A) (QS!)
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Crude Rubbing Kit
+								provider = { "i", 55966 },	-- Crude Rubbing Kit
+							}),
 							i(59697),	-- Keenstone Helm
 							i(59696),	-- Gloves of Transcription
 							i(59698),	-- Scribe's Quill
@@ -2529,9 +2704,12 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 					}),
 					q(27717, {	-- Piece of the Past (H)
 						sourceQuest = 25958,	-- Looking Forward
-						provider = { "i", 62282 },	-- Ancient Elven Etching (H)
+						qs = 62282,	-- Ancient Elven Etching (H) (QS!)
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Crude Rubbing Kit
+								provider = { "i", 55966 },	-- Crude Rubbing Kit
+							}),
 							i(59694),	-- Keenstone Helm
 							i(59693),	-- Gloves of Transcription
 							i(59695),	-- Scribe's Quill
@@ -2596,12 +2774,27 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						sourceQuest = 25858,	-- By Her Lady's Word
 						qg = 41457,	-- Executioner Verathress
 						coord = { 57.1, 85.1, VASHJIR_SHIMMERING_EXPANSE },
+						groups = {
+							objective(1, {	-- 0/1 Kvaldir High-Shaman brought to the executioner
+								provider = { "n", 41457 },	-- Executioner Verathress
+								coord = { 57.0, 85.2, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+						},
 					}),
 					q(25593, {	-- Shelled Salvation
 						sourceQuest = 25996,	-- Waking the Beast
 						qg = 40916,	-- Captain Vilethorn
 						coord = { 51.1, 62.9, VASHJIR_SHIMMERING_EXPANSE },
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/8 Shell Survivors rescued
+								provider = { "n", 39729 },	-- Nespirah Survivor
+								coord = { 53.8, 67.0, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+							objective(2, {	-- 0/8 Spiralung
+								provider = { "i", 55141 },	-- Spiralung
+							}),
+						},
 					}),
 					q(25222, {	-- Silver Tide Hollow
 						sourceQuest = 25221,	-- Rundown
@@ -2612,6 +2805,11 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						sourceQuest = 25900,	-- Making Contact
 						qg = 41531,	-- Earthmender Duarn
 						coord = { 51.6, 52.2, VASHJIR_SHIMMERING_EXPANSE },
+						groups = {
+							objective(1, {	-- 0/8 Pearl Miners rescued
+								provider = { "i", 56178 },	-- Duarn's Rope
+							}),
+						},
 					}),
 					q(25220, {	-- Slippery Threat
 						sourceQuest = 25222,	-- Silver Tide Hollow
@@ -2848,6 +3046,18 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 39882,	-- The Great Sambino
 						coord = { 41.3, 34.2, VASHJIR_SHIMMERING_EXPANSE },
 						groups = {
+							objective(2, {	-- 0/1 Sambino's Modified Stoneskin Totem
+								provider = { "i", 54217 },	-- Sambino's Modified Stoneskin Totem
+							}),
+							objective(3, {	-- 0/1 Sambino's Modified Strength of Earth Totem
+								provider = { "i", 54216 },	-- Sambino's Modified Strength of Earth Totem
+							}),
+							objective(4, {	-- 0/1 Sambino's Modified Stoneclaw Totem
+								provider = { "i", 54214 },	-- Sambino's Modified Stoneclaw Totem
+							}),
+							objective(5, {	-- 0/1 Sambino's Modified Earthbind Totem
+								provider = { "i", 53052 },	-- Sambino's Modified Earthbind Totem
+							}),
 							i(59756),	-- Drill-Guide Belt
 							i(59758),	-- Rockbite Slicer
 							i(59757),	-- Sambino's Old Hammer
@@ -2857,6 +3067,20 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						sourceQuest = 25216,	-- The Great Sambino
 						qg = 39882,	-- The Great Sambino
 						coord = { 41.3, 34.2, VASHJIR_SHIMMERING_EXPANSE },
+						qi = 54608,	-- Sambino's Air Balloon (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Fill Sambino's Air Balloon
+								provider = { "n", 40399 },	-- Sambino's Air Balloon
+							}),
+							objective(2, {	-- 0/1 Sambino's Air Valve
+								providers = {
+									{ "i", 54611 },	-- Sambino's Air Valve
+									{ "o", 202896 },	-- Sambino's Air Valve
+								},
+								coord = { 45.3, 39.8, VASHJIR_SHIMMERING_EXPANSE },
+								cr = 39418,	-- Green Sand Crab
+							}),
+						},
 					}),
 					q(25897, {	-- Unfurling Plan (A)
 						sourceQuest = 25893,	-- Desperate Plan
@@ -2896,6 +3120,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						provider = { "o", 203140 },	-- Broken Prong
 						coord = { 40.4, 75.4, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
+						qi = 59358,	-- Broken Shard (PQI!)
 					}),
 					q(25956, {	-- Upon the Scene of Battle (H)
 						sourceQuests = {
@@ -2905,6 +3130,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						provider = { "o", 203140 },	-- Broken Prong
 						coord = { 40.4, 75.4, VASHJIR_SHIMMERING_EXPANSE },
 						races = HORDE_ONLY,
+						qi = 59358,	-- Broken Shard (PQI!)
 					}),
 					q(25439, {	-- Vengeful Heart
 						sourceQuest = 25359,	-- Toshe's Vengeance
@@ -2945,6 +3171,9 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 49.4, 57.4, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Attune With the Broken Blade's Owner
+								provider = { "i", 55171 },	-- Blade of the Naz'jar Battlemaiden
+							}),
 							i(59709),	-- Wound-Binding Girdle
 							i(59708),	-- Chestguard of the Naz'jar
 							i(59710),	-- Wavespeaker's Focus
@@ -2956,6 +3185,9 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 51.6, 62.7, VASHJIR_SHIMMERING_EXPANSE },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Attune With the Broken Blade's Owner
+								provider = { "i", 55171 },	-- Blade of the Naz'jar Battlemaiden
+							}),
 							i(59706),	-- Wound-Binding Girdle
 							i(59705),	-- Chestguard of the Naz'jar
 							i(59707),	-- Wavespeaker's Focus
@@ -2970,6 +3202,9 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 39.2, 78.6, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Witness the Continuing Story of the Battlemaiden
+								provider = { "i", 55171 },	-- Blade of the Naz'jar Battlemaiden
+							}),
 							i(59691),	-- Battlemaiden's Vision
 							i(59690),	-- Grips of the Kvaldir
 							i(59689),	-- Kvaldir Battle Standard
@@ -2985,6 +3220,9 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						coord = { 39.1, 78.6, VASHJIR_SHIMMERING_EXPANSE },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Witness the Continuing Story of the Battlemaiden
+								provider = { "i", 55171 },	-- Blade of the Naz'jar Battlemaiden
+							}),
 							i(59687),	-- Battlemaiden's Vision
 							i(59686),	-- Grips of the Kvaldir
 							i(59685),	-- Kvaldir Battle Standard
@@ -3006,12 +3244,32 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						qg = 41531,	-- Earthmender Duarn
 						coord = { 51.6, 52.2, VASHJIR_SHIMMERING_EXPANSE },
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Listen as Duarn speaks to Nespirah
+								provider = { "n", 41531 },	-- Earthmender Duarn <The Earthen Ring>
+								coord = { 51.6, 52.2, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+							objective(2, {	-- 0/1 Escape on Erunak's Seahorse
+								provider = { "n", 41776 },	-- Swiftfin Seahorse
+								coord = { 50.2, 55.4, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+						},
 					}),
 					q(25996, {	-- Waking the Beast (H)
 						sourceQuest = 25995,	-- Overseer Idra'kess
 						qg = 41531,	-- Earthmender Duarn
 						coord = { 51.6, 52.2, VASHJIR_SHIMMERING_EXPANSE },
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Listen as Duarn speaks to Nespirah
+								provider = { "n", 41531 },	-- Earthmender Duarn <The Earthen Ring>
+								coord = { 51.6, 52.2, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+							objective(2, {	-- 0/1 Escape on Erunak's Seahorse
+								provider = { "n", 41776 },	-- Swiftfin Seahorse
+								coord = { 50.2, 55.4, VASHJIR_SHIMMERING_EXPANSE },
+							}),
+						},
 					}),
 					q(27443, {	-- The War Has Many Fronts (A)
 						sourceQuest = 26005,	-- A Breath of Fresh Air

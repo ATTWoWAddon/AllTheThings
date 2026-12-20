@@ -137,150 +137,110 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 		-- One-Time Item Drop Quests
 		n(QUESTS, {
 			q(53160, {	-- Ancient Crypt Key
-				providers = {
-					{ "i", 163470 },	-- Ancient Crypt Key
-					{ "n", 61962 },	-- Lorewalker Cho
-				},
+				provider = { "n", 61962 },	-- Lorewalker Cho
+				qs = 163470,	-- Ancient Crypt Key (QS!)
 				coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 			}),
 			q(53171, {	-- Battered Twilight Scale
-				providers = {
-					{ "i", 163478 },	-- Battered Twilight Scale
-					{ "n", 132888 },	-- Eryna
-				},
+				provider = { "n", 132888 },	-- Eryna
+				qs = 163478,	-- Battered Twilight Scale (QS!)
 				coord = { 20.2, 54.6, TWILIGHT_HIGHLANDS },
 			}),
 			q(53163, {	-- Bloodwake Drinking Horn
-				providers = {
-					{ "i", 163472 },	-- Bloodwake Drinking Horn
-					{ "n", 93231 },	-- Vydhar
-				},
+				provider = { "n", 93231 },	-- Vydhar
+				qs = 163472,	-- Bloodwake Drinking Horn (QS!)
 				coord = { 68.4, 54.2, STORMHEIM },
 			}),
 			q(53177, {	-- Broken Compass
-				providers = {
-					{ "i", 163482 },	-- Broken Compass
-					{ "n", 908 },	-- Flora Silverwind
-				},
+				provider = { "n", 908 },	-- Flora Silverwind
+				qs = 163482,	-- Broken Compass (QS!)
 				coord = { 42.0, 74.6, THE_CAPE_OF_STRANGLETHORN },
 			}),
 			q(53181, {	-- Druidic Fur
-				providers = {
-					{ "i", 163485 },	-- Druidic Fur
-					{ "n", 12042 },	-- Loganaar
-				},
+				provider = { "n", 12042 },	-- Loganaar
+				qs = 163485,	-- Druidic Fur (QS!)
 				coord = { 52.6, 40.6, MOONGLADE },
 			}),
 			q(53169, {	-- Elemental Core
-				providers = {
-					{ "i", 163476 },	-- Elemental Core
-					{ "n", 13278 },	-- Duke Hydraxis
-				},
+				provider = { "n", 13278 },	-- Duke Hydraxis
+				qs = 163476,	-- Elemental Core (QS!)
 				coord = { 92.7, 42.0, AZSHARA },	-- TODO: Verify Coords/npcid
 			}),
 			q(53176, {	-- Glittering Scarab
-				providers = {
-					{ "i", 163481 },	-- Glittering Scarab
-					{ "n", 46134 },	-- High Commander Kamses
-				},
+				provider = { "n", 46134 },	-- High Commander Kamses
+				qs = 163481,	-- Glittering Scarab (QS!)
 				coord = { 58.8, 46.2, ULDUM },
 			}),
 			q(53167, {	-- Icetusk Fur Cloak
-				providers = {
-					{ "i", 163474 },	-- Icetusk Fur Cloak
-					{ "n", 26245 },	-- Tua'kea
-				},
+				provider = { "n", 26245 },	-- Tua'kea
+				qs = 163474,	-- Icetusk Fur Cloak (QS!)
 				coord = { 48.0, 76.0, DRAGONBLIGHT },
 			}),
 			q(53168, {	-- Magical Spyglass
-				providers = {
-					{ "i", 163475 },	-- Magical Spyglass
-					{ "n", 2496 },	-- Baron Revilgaz
-				},
+				provider = { "n", 2496 },	-- Baron Revilgaz
+				qs = 163475,	-- Magical Spyglass (QS!)
 				coord = { 41.0, 73.0, THE_CAPE_OF_STRANGLETHORN },
 			}),
 			q(53174, {	-- Murloc Eye
-				providers = {
-					{ "i", 163480 },	-- Murloc Eye
-					{ "n", 98067 },	-- King Mrgl-Mrgl
-				},
+				provider = { "n", 98067 },	-- King Mrgl-Mrgl
+				qs = 163480,	-- Murloc Eye (QS!)
 				coords = {
 					{ 42.6, 10.8, HIGHMOUNTAIN },
 					{ 49.6, 15.8, HIGHMOUNTAIN },
 				},
 			}),
 			q(53155, {	-- Notched Coin
-				providers = {
-					{ "i", 163466 },	-- Notched Coin
-					{ "n", 64365 },	-- Mili Wanderbrew
-				},
+				provider = { "n", 64365 },	-- Mili Wanderbrew
+				qs = 163466,	-- Notched Coin (QS!)
 				coord = { 55.2, 19.2, THE_JADE_FOREST },
 			}),
 			q(53178, {	-- Razorfin Hunting Spear
-				providers = {
-					{ "i", 163483 },	-- Razorfin Hunting Spear
-					{ "n", 58278 },	-- Tired Shushen
-				},
+				provider = { "n", 58278 },	-- Tired Shushen
+				qs = 163483,	-- Razorfin Hunting Spear (QS!)
 				coord = { 29.6, 39.0, KRASARANG_WILDS },
 			}),
 			q(53161, {	-- Ring of the Reefs
-				providers = {
-					{ "i", 163471 },	-- Ring of the Reefs
-					{ "n", 106904 },	-- Valdemar Stormseeker
-				},
+				provider = { "n", 106904 },	-- Valdemar Stormseeker
+				qs = 163471,	-- Ring of the Reefs (QS!)
 				coord = { 60.2, 51.2, STORMHEIM },
 			}),
 			q(53164, {	-- Sonic Stone
-				providers = {
-					{ "i", 163473 },	-- Sonic Stone
-					{ "n", 61584 },	-- Sentinel Commander Qipan
-				},
+				provider = { "n", 61584 },	-- Sentinel Commander Qipan
+				qs = 163473,	-- Sonic Stone (QS!)
 				coord = { 39.4, 62.0, TOWNLONG_STEPPES },
 			}),
 			q(53182, {	-- Strangling Root
-				providers = {
-					{ "i", 163486 },	-- Strangling Root
-					{ "n", 11832 },	-- Keeper Remulos
-				},
+				provider = { "n", 11832 },	-- Keeper Remulos
+				qs = 163486,	-- Strangling Root (QS!)
 				coord = { 36.2, 41.8, MOONGLADE },
 			}),
 			q(53170, {	-- Unscarred Black Scale
-				providers = {
-					{ "i", 163477 },	-- Unscarred Black Scale
-					{ "n", 66306 },	-- Blacktalon Agent
-				},
+				provider = { "n", 66306 },	-- Blacktalon Agent
+				qs = 163477,	-- Unscarred Black Scale (QS!)
 				coord = { 47.8, 68.8, BURNING_STEPPES },	-- TODO: Verify map/npc id
 			}),
 			q(53172, {	-- Venture Co. Business Plan
 				description = "Pats along the road between The Crossroads and Ratchet.",
-				providers = {
-					{ "i", 163479 },	-- Venture Co. Business Plan
-					{ "n", 3658 },	-- Lizzarik
-				},
+				provider = { "n", 3658 },	-- Lizzarik
+				qs = 163479,	-- Venture Co. Business Plan (QS!)
 				coords = {
 					{ 50.2, 59.2, NORTHERN_BARRENS },
 					{ 66.8, 72.6, NORTHERN_BARRENS },
 				},
 			}),
 			q(53180, {	-- Vorus'arak's Carapace
-				providers = {
-					{ "i", 163484 },	-- Vorus'arak's Carapace
-					{ "n", 26653 },	-- Kilix the Unraveler
-				},
+				provider = { "n", 26653 },	-- Kilix the Unraveler
+				qs = 163484,	-- Vorus'arak's Carapace (QS!)
 				coord = { 26.2, 50.6, DRAGONBLIGHT },
 			}),
 			q(53184, {	-- Weathered Pamphlet
-				providers = {
-					{ "i", 163488 },	-- Weathered Pamphlet
-					{ "n", 132832 },	-- Jordle Flangebender
-				},
+				provider = { "n", 132832 },	-- Jordle Flangebender
+				qs = 163488,	-- Weathered Pamphlet (QS!)
 				coord = { 52.0, 30.0, TANARIS },
 			}),
 			q(53183, {	-- Wriggling Mass
-				providers = {
-					{ "i", 163487 },	-- Wriggling Mass
-					{ "n", 132886 },	-- Twilight Hermit
-				},
+				provider = { "n", 132886 },	-- Twilight Hermit
+				qs = 163487,	-- Wriggling Mass (QS!)
 				coord = { 40.0, 76.6, SILITHUS },
 			}),
 		}),
@@ -290,9 +250,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 		},{
 			q(53112, {	-- Azeroth's Tear
 				qg = 130216,	-- Magni Bronzebeard
-				qi = 163217,	-- Azeroth's Tear
 				coord = { 42.2, 44.2, SILITHUS },
-				groups = { i(174502) },	-- Tear of Azeroth
+				groups = {
+					objective(1, {	-- 0/1 Azeroth's Tear
+						provider = { "i", 163217 },	-- Azeroth's Tear
+					}),
+					i(174502),	-- Tear of Azeroth
+				},
 			}),
 			q(53118, {	-- Dented Coin (A)
 				qg = 122370,	-- Cyrus Crestfall

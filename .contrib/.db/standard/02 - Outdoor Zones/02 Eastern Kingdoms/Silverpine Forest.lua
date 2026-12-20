@@ -416,6 +416,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 58.0, 8.9, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 60766,	-- Belmont's Report (PQI!)
 			}),
 			q(516, {	-- Beren's Peril
 				qg = 2121,	-- Shadow Priest Allister
@@ -489,6 +490,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 51.8, 65.0, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 61306,	-- Ambermill Codex (PQI!)
 			}),
 			q(481, {	-- Dalar's Analysis
 				sourceQuest = 478,	-- Maps and Runes
@@ -650,12 +652,16 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 44.9, 41.6, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(60862) },	-- Forsaken Insignia (QI!)
+				groups = {
+					objective(1, {	-- 0/6 Forsaken Insignia
+						provider = { "i", 60862 },	-- Forsaken Insignia
+					}),
+				},
 			}),
 			q(27574, {	-- I Never Forget a Face
 				description = "Available while Lord Godfrey is at your side. Once you complete |cFFFFD700On Her Majesty's Secret Service|r, this quest becomes unobtainable.|r",
 				altQuests = { 27594 },	-- On Her Majesty's Secret Service
-				provider = { "i", 61505 },	-- Partially Digested Head
+				qs = 61505,	-- Partially Digested Head (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				cr = 45896,	-- Marsh Crocolisk
@@ -747,6 +753,9 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Lady Sylvanas Windrunner accompanied to the Sepulcher.
+						provider = { "n", 45051 },	-- Lady Sylvanas Windrunner <Banshee Queen>
+					}),
 					i(245504, {	-- Lordaeron Fence (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -780,10 +789,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(478, {	-- Maps and Runes
 				sourceQuest = 477,	-- Border Crossings
-				providers = {
-					{ "o", 1627 },	-- Dalaran Crate
-					{ "i", 3353 },	-- Rune-inscribed Pendant
-				},
+				provider = { "o", 1627 },	-- Dalaran Crate
+				qi = 3353,	-- Rune-inscribed Pendant (PQI!)
 				coord = { 49.9, 60.4, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -852,6 +859,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 47.0, 43.2, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 61312,	-- Dalaran Archmage's Signet Ring (PQI!)
 			}),
 			q(27096, {	-- Orcs are in Order
 				sourceQuests = {
@@ -863,6 +871,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 44.0, 21.3, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 60811,	-- Admiral's Commendation Letter (PQI!)
 			}),
 			q(27082, {	-- Playing Dirty
 				sourceQuest = 27065,	-- The Warchief's Fleet
@@ -932,6 +941,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 51.8, 65.0, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 61374,	-- Bundle of Torches (PQI!)
 			}),
 			q(441, {	-- Raleigh and the Undercity
 				sourceQuest = 440,	-- The Engraved Ring
@@ -991,10 +1001,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				-- #endif
 			}),
 			q(460, {	-- Resting in Pieces
-				providers = {
-					{ "i", 3317 },	-- A Talking Head
-					{ "o", 1599 },	-- Shallow Grave
-				},
+				provider = { "o", 1599 },	-- Shallow Grave
+				qs = 3317,	-- A Talking Head (QS!)
 				coord = { 65.2, 32.8, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1035,10 +1043,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(439, {	-- Rot Hide Clues
 				sourceQuest = 438,	-- The Decrepit Ferry
-				providers = {
-					{ "o", 1593 },	-- Corpse Laden Boat
-					{ "i", 3234 },	-- Deliah's Ring
-				},
+				provider = { "o", 1593 },	-- Corpse Laden Boat
+				qi = 3234,	-- Deliah's Ring (PQI!)
 				coord = { 58.4, 34.9, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1136,6 +1142,9 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Sea Dog Crate recovered
+						provider = { "n", 44915 },	-- Orc Crate
+					}),
 					i(62841),	-- Bloodfang Vest
 					i(62840),	-- Sober Pup Wristbands
 					i(62842),	-- Steel Thunder Belt
@@ -1223,10 +1232,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(461, {	-- The Hidden Niche
 				sourceQuest = 460,	-- Resting in Pieces
-				providers = {
-					{ "o", 1599 },	-- Shallow Grave
-					{ "i", 3318 },	-- Alaric's Remains
-				},
+				provider = { "o", 1599 },	-- Shallow Grave
+				qi = 3318,	-- Alaric's Remains (PQI!)
 				coord = { 67.8, 24.8, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1241,6 +1248,12 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 57.4, 10.1, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Stand by for Warchief Garrosh Hellscream's arrival
+						provider = { "n", 44629 },	-- Garrosh Hellscream <Warchief>
+						coord = { 57.4, 10.0, SILVERPINE_FOREST },
+					}),
+				},
 			}),
 			q(27065, {	-- The Warchief's Fleet
 				sourceQuest = 27056,	-- Belmont's Report
@@ -1318,6 +1331,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 51.8, 65.0, SILVERPINE_FOREST },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 61312,	-- Dalaran Archmage's Signet Ring (PQI!)
 			}),
 			q(27513, {	-- Transdimensional Warfare: Chapter II
 				sourceQuest = 27512,	-- Transdimensional Warfare: Chapter I
@@ -1387,10 +1401,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(491, {	-- Wand to Bethor
 				sourceQuest = 461,	-- The Hidden Niche
-				providers = {
-					{ "o", 112888 },	-- Dusty Shelf
-					{ "i", 3425 },	-- Woven Wand
-				},
+				provider = { "o", 112888 },	-- Dusty Shelf
+				qi = 3425,	-- Woven Wand (PQI!)
 				coord = { 65.3, 24.8, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNDERCITY },

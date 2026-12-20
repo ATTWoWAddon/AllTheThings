@@ -440,20 +440,34 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						sourceQuests = { 77191 },	-- Handling It
 						provider = { "n", 209601 },	-- Eadweard's Notes
 						coord = { 61.6, 31.2, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/1 Symbiotic Glowspore Grip
+								provider = { "i", 208781 },	-- Symbiotic Glowspore Grip
+							}),
+						},
 					}),
 					q(77791, {	-- Handling It: Symbiotic Glowspore Grip
 						sourceQuests = { 77191 },	-- Handling It
 						provider = { "n", 209601 },	-- Eadweard's Notes
 						coord = { 61.6, 31.2, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/1 Symbiotic Glowspore Grip
+								provider = { "i", 208781 },	-- Symbiotic Glowspore Grip
+							}),
+						},
 					}),
 					q(78155, {	-- Handling It: Radiant Fleck of Ash
 						sourceQuests = { 77833 },	-- Handling It: Concentrated Sophic Vellum
 						provider = { "n", 194837 },	-- Shalasar Glimmerdusk
 						coord = { 62.4, 18.6, OHNAHRAN_PLAINS },
 						qis = {
-							210002,	-- Ashen Dowsing Rod (QI!)
+							210002,	-- Ashen Dowsing Rod (PQI!)
 							210001,	-- Prototype Order Vellum (QI!)
-							208581,	-- Radiant Fleck of Ash (QI!)
+						},
+						groups = {
+							objective(1, {	-- 0/20 Radiant Fleck of Ash
+								provider = { "i", 208581 },	-- Radiant Fleck of Ash
+							}),
 						},
 					}),
 					q(78003, {	-- Handling It: Taut Tethercoil
@@ -462,8 +476,12 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						coord = { 40.2, 64.4, THE_AZURE_SPAN },
 						qis = {
 							209352,	-- Prototype Binding Rune (QI!)
-							208595,	-- Taut Tethercoil (QI!)
-							209996,	-- Tethercoil Rune (QI!)
+							209996,	-- Tethercoil Rune (PQI!)
+						},
+						groups = {
+							objective(1, {	-- 0/50 Taut Tethercoil
+								provider = { "i", 208595 },	-- Taut Tethercoil
+							}),
 						},
 					}),
 					q(77886, {	-- Handling It: Shadowed Dreamleaf
@@ -493,12 +511,21 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 							208846,	-- Restored Dreamleaf (QI!)
 							208576,	-- Thriving Restoration Mote (QI!)
 						},
+						groups = {
+							objective(2, {	-- 0/1 Symbiotic Glowspore Grip
+								provider = { "i", 208781 },	-- Symbiotic Glowspore Grip
+							}),
+						},
 					}),
 					q(78156, {	-- Handling It: Radiant Vellum
 						sourceQuests = { 78155 },	-- Handling It: Radiant Fleck of Ash
 						provider = { "n", 194837 },	-- Shalasar Glimmerdusk
 						coord = { 62.4, 18.6, OHNAHRAN_PLAINS },
+						qi = 210011,	-- Shalasar's Notes on Sophic Magic (PQI!)
 						groups = {
+							objective(1, {	-- 0/1 Shalasar's Sophic Vellum
+								provider = { "i", 210003 },	-- Shalasar's Sophic Vellum
+							}),
 							i(210003, {	-- Shalasar's Sophic Vellum (QI!)
 								cost = {
 									{ "i", 190316, 100 },	-- Awakened Earth
@@ -520,7 +547,11 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						sourceQuests = { 78003 },	-- Handling It: Taut Tethercoil
 						provider = { "n", 194840 },	-- Lydiara Whisperfeather
 						coord = { 40.2, 64.4, THE_AZURE_SPAN },
+						qi = 209349,	-- Lydiara's Notes on Rune Reagents (PQI!)
 						groups = {
+							objective(1, {	-- 0/1 Lydiara's Binding Rune
+								provider = { "i", 209998 },	-- Lydiara's Binding Rune
+							}),
 							i(209998, {	-- Lydiara's Binding Rune (QI!)
 								cost = {
 									{ "i", 194754, 250 },	-- Cosmic Ink
@@ -541,7 +572,11 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						sourceQuests = { 77886 },	-- Handling It: Shadowed Dreamleaf
 						provider = { "n", 194842 },	-- Erden
 						coord = { 82.4, 50.6, OHNAHRAN_PLAINS },
+						qi = 210010,	-- Erden's Notes on Symbiotic Spores (PQI!)
 						groups = {
+							objective(1, {	-- 0/1 Erden's Dreamleaf Grip
+								provider = { "i", 209351 },	-- Erden's Dreamleaf Grip
+							}),
 							i(209351, {	-- Erden's Dreamleaf Grip (QI!)
 								cost = {
 									{ "i", 208212, 5 },	-- Dreaming Essence
@@ -623,6 +658,9 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						-- maps = { 2211 },	-- Aberrus, the Shadowed Crucible
 						-- It seems this subzone is still in The Waking Shores (mapID 2022)
 						groups = {
+							objective(1, {	-- 0/1 Fyr'alath the Dreamrender
+								provider = { "i", 207729 },	-- Fyr'alath the Dreamrender
+							}),
 							i(206448),	-- Fyr'alath the Dreamrender
 							ach(19450),	-- Fyr'alath the Dreamrender
 						},
@@ -990,18 +1028,45 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(78421, {	-- The Power of Dreams
 						sourceQuest = 78355,	-- Essence of a Broken Dream
 						provider = { "n", 210039 },	-- Merithra
-						qis = {
-							210470,	-- Echoed Ephemera (QI!)
-							210472,	-- Igira's Cruel Nightmare (QI!)
-							210473,	-- Larodar's Fiery Reverie (QI!)
-							210475,	-- Smolderon's Delusions of Grandeur (QI!)
-							210474,	-- Tindral's Fowl Fantasia (QI!)
+						groups = {
+							objective(1, {	-- 0/50 Echoed Ephemera
+								provider = { "i", 210470 },	-- Echoed Ephemera
+								crs = {
+									204931,	-- Fyrakk <The Blazing>
+									206172,	-- Nymue <Weaver of the Cycle>
+									208367,	-- Pip <Council of Dreams>
+									208478,	-- Volcoross
+									209333,	-- Gnarlroot <Ancient of War>
+								},
+							}),
+							objective(2, {	-- 0/1 Igira's Cruel Nightmare
+								provider = { "i", 210472 },	-- Igira's Cruel Nightmare
+								cr = 200926,	-- Igira the Cruel
+							}),
+							objective(3, {	-- 0/1 Larodar's Fiery Reverie
+								provider = { "i", 210473 },	-- Larodar's Fiery Reverie
+								cr = 208445,	-- Larodar, Keeper of the Flame
+							}),
+							objective(4, {	-- 0/1 Smolderon's Delusions of Grandeur
+								provider = { "i", 210475 },	-- Smolderon's Delusions of Grandeur
+								crs = {
+									200927,	-- Smolderon <The Firelord>
+									213859,	-- Smolderon
+								},
+							}),
+							objective(5, {	-- 0/1 Tindral's Fowl Fantasia
+								provider = { "i", 210474 },	-- Tindral's Fowl Fantasia
+								cr = 209090,	-- Tindral Sageswift
+							}),
 						},
 					}),
 					q(78429, {	-- The Power of Dreams, Awoken
 						sourceQuest = 78421,	-- The Power of Dreams
 						provider = { "n", 210039 },	-- Merithra
 						groups = {
+							objective(1, {	-- 0/1 Empower the Fused Essence
+								provider = { "i", 210498 },	-- Fused Essence
+							}),
 							i(210498, {	-- Fused Essence
 								i(210494),	-- Incandescent Essence
 							}),
@@ -1013,6 +1078,9 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						provider = { "n", 210039 },	-- Merithra
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Empower the Fused Essence
+								provider = { "i", 210498 },	-- Fused Essence
+							}),
 							i(210494),	-- Incandescent Essence
 						},
 					}),
@@ -1149,7 +1217,12 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 				n(QUESTS, {
 					q(78600, {	-- Amirdrassil, the Dream's Hope: Up in Smoke (N)
 						qg = 210016,	-- Tyrande Whisperwind
-						qi = 210791,	-- Fragment of Emberscar (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Fragment of Emberscar
+								provider = { "i", 210791 },	-- Fragment of Emberscar
+								cr = 200927,	-- Smolderon <The Firelord>
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({
@@ -1202,7 +1275,12 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 				n(QUESTS, {
 					q(78601, {	-- Amirdrassil, the Dream's Hope: Up in Smoke (H)
 						qg = 210016,	-- Tyrande Whisperwind
-						qi = 210792,	-- Fragment of Emberscar (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Fragment of Emberscar
+								provider = { "i", 210792 },	-- Fragment of Emberscar
+								cr = 200927,	-- Smolderon <The Firelord>
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({
@@ -1234,7 +1312,12 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 				n(QUESTS, {
 					q(78602, {	-- Amirdrassil, the Dream's Hope: Up in Smoke (M)
 						qg = 210016,	-- Tyrande Whisperwind
-						qi = 210793,	-- Fragment of Emberscar (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Fragment of Emberscar
+								provider = { "i", 210793 },	-- Fragment of Emberscar
+								cr = 200927,	-- Smolderon <The Firelord>
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({

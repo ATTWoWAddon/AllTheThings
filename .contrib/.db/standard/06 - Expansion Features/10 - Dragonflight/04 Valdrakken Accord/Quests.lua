@@ -236,7 +236,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 187678 },	-- Alexstrasza the Life-Binder
 								coord = { 58.5, 35.7, VALDRAKKEN },
 								groups = {
-									i(197845),	-- Silver Scale (QI!)
+									objective(3, {	-- 0/1 Collect the Silver Scale
+										provider = { "o", 378281 },	-- Silver Scale
+										coord = { 59.2, 37.3, VALDRAKKEN },
+									}),
+									objective(4, {	-- 0/1 Silver Scale
+										provider = { "i", 197845 },	-- Silver Scale
+									}),
 								},
 							}),
 							q(70703, {	-- The Legacy of Tyrhold
@@ -244,7 +250,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 187678 },	-- Alexstrasza the Life-Binder
 								coord = { 58.5, 35.7, VALDRAKKEN },
 								groups = {
-									i(197845),	-- Silver Scale (QI!)
+									objective(3, {	-- 0/1 Place the Silver Scale
+										provider = { "o", 379032 },	-- Silver Scale
+										coord = { 58.1, 58.8, THALDRASZUS },
+									}),
+									objective(4, {	-- 0/1 Activate Tyrhold device
+										provider = { "o", 378286 },	-- Tyrhold Console
+										coord = { 58.1, 58.7, THALDRASZUS },
+									}),
+									objective(5, {	-- 0/1 Silver Scale
+										provider = { "i", 197845 },	-- Silver Scale
+									}),
 								},
 							}),
 							q(67075, {	-- The Magic Within
@@ -252,6 +268,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 192480 },	-- Watcher Koranos
 								coord = { 58.2, 58.8, THALDRASZUS },
 								groups = {
+									objective(1, {	-- 0/6 Find hidden magic
+										provider = { "o", 377962 },	-- Tyrhold Console
+										coord = { 57.8, 55.6, THALDRASZUS },
+									}),
+									objective(2, {	-- 0/1 Place the Silver Scale
+										provider = { "o", 378900 },	-- Silver Scale
+										coord = { 58.1, 58.7, THALDRASZUS },
+									}),
+									objective(3, {	-- 0/1 Tyrhold Conduit
+										provider = { "i", 198355 },	-- Tyrhold Conduit
+									}),
 									i(198355),	-- Tyrhold Conduit
 								}
 							}),
@@ -269,15 +296,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								sourceQuests = { 67077 },	-- Memories of the Past
 								provider = { "n", 192496 },	-- Keeper Tyr
 								coord = { 62.2, 59.2, THALDRASZUS },
+								groups = {
+									objective(1, {	-- 0/1 Place the Silver Scale
+										provider = { "o", 378449 },	-- Silver Scale
+										coord = { 60.5, 58.7, THALDRASZUS },
+									}),
+									objective(2, {	-- 0/1 Activate the Forge
+										provider = { "o", 378450 },	-- Forge Console
+										coord = { 60.5, 58.7, THALDRASZUS },
+									}),
+								},
 							}),
 							q(67079, {	-- Hard Lock Life
 								sourceQuests = { 67078 },	-- Parting Instructions
 								provider = { "n", 192480 },	-- Watcher Koranos
 								coord = { 60.4, 58.9, THALDRASZUS },
 								groups = {
-									i(197862),	-- Primary Security Disc (QI!)
-									i(197863),	-- Secondary Security Disc (QI!)
-									i(198355),	-- Tyrhold Conduit (QI!)
+									objective(1, {	-- 0/1 Primary Security Disc
+										provider = { "i", 197862 },	-- Primary Security Disc
+										coord = { 57.8, 53.6, THALDRASZUS },
+										cr = 192718,	-- Maiden of Diligence
+									}),
+									objective(2, {	-- 0/1 Secondary Security Disc
+										provider = { "i", 197863 },	-- Secondary Security Disc
+										coord = { 57.6, 63.6, THALDRASZUS },
+										cr = 192720,	-- Maiden of Patience
+									}),
+									objective(3, {	-- 0/1 Tyrhold Conduit
+										provider = { "i", 198355 },	-- Tyrhold Conduit
+									}),
 								}
 							}),
 							q(67081, {	-- Halls of Infusion: An Infusion of Materials
@@ -286,7 +333,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 60.5, 58.6, THALDRASZUS },
 								maps = { 2082, 2083 },	-- Halls of Infusion
 								groups = {
-									i(198038),	-- Ancient Titansteel Ingot (QI!)
+									objective(1, {	-- 0/10 Ancient Titansteel Ingot
+										providers = {
+											{ "i", 198038 },	-- Ancient Titansteel Ingot
+											{ "o", 390749 },	-- Challenger's Cache
+										},
+										cr = 189719,	-- Watcher Irideus
+									}),
+									objective(2, {	-- 0/1 Defeat the Primal Tsunami
+										provider = { "n", 189729 },	-- Primal Tsunami
+									}),
 								},
 							}),
 							q(67084, {	-- The Silver Purpose
@@ -294,6 +350,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 192496 },	-- Keeper Tyr
 								coord = { 60.5, 58.6, THALDRASZUS },
 								groups = {
+									objective(1, {	-- 0/1 Place the Ingots
+										provider = { "o", 378706 },	-- Ancient Titansteel Ingots
+										coord = { 60.7, 58.7, THALDRASZUS },
+									}),
+									objective(2, {	-- 0/2 Activate the secondary consoles
+										provider = { "o", 378420 },	-- Forge Console
+										coord = { 60.6, 58.5, THALDRASZUS },
+									}),
 									i(201781),	-- Memory of Tyr
 								},
 							}),
@@ -307,16 +371,41 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								sourceQuests = { 67084 },	-- The Silver Purpose
 								provider = { "n", 198941 },	-- Nozdormu
 								coord = { 60.4, 58.8, THALDRASZUS },
+								groups = {
+									objective(2, {	-- 0/1 Use the portal to the tomb of Tyr
+										provider = { "o", 386485 },	-- Portal to Tomb of Tyr
+										coord = { 60.4, 58.8, THALDRASZUS },
+									}),
+								},
 							}),
 							q(72441, {	-- Breaching the Tomb
 								sourceQuests = { 72440 },	-- Silver Mettle
 								provider = { "n", 198947 },	-- Travard
 								coord = { 39.2, 41.2, 20 },	-- Keeper's Rest
+								groups = {
+									objective(1, {	-- 0/1 Broken Orb Inspected
+										provider = { "o", 384844 },	-- Broken Titan Orb
+									}),
+									objective(2, {	-- 0/1 Titan Orb Activated
+										provider = { "o", 386413 },	-- Titan Orb
+									}),
+								},
 							}),
 							q(72442, {	-- The Remains of Tyr
 								sourceQuests = { 72441 },	-- Breaching the Tomb
 								provider = { "n", 199114 },	-- Watcher Koranos
 								coord = { 38.0, 54.9, 20 },	-- Keeper's Rest
+								groups = {
+									objective(1, {	-- 0/100% Protect Koranos
+										providers = {
+											{ "n", 198946 },	-- Silver Golem
+											{ "n", 202074 },	-- Silver Golem
+											{ "n", 202072 },	-- Silver Golem
+											{ "n", 202075 },	-- Silver Golem
+											{ "n", 198951 },	-- Titan Knowledge Matrix
+										},
+									}),
+								},
 							}),
 							q(72526, {	-- Keeper's Rest
 								sourceQuests = { 72442 },	-- The Remains of Tyr
@@ -366,14 +455,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 206221 },	-- Travard
 								coord = { 17.5, 31.5, THE_AZURE_SPAN },
 								groups = {
+									objective(6, {	-- 0/1 Tyr's Guard Equipment
+										provider = { "i", 206476 },	-- Tyr's Guard Equipment
+									}),
 									i(208198),	-- Tyr's Guard Bulwark
-									i(206476),	-- Tyr's Guard Equipment (QI!)
 								},
 							}),
 							q(75950, {	-- An Exemplar of Order: Hadwin
 								sourceQuests = { 76171 },	-- Walking the Path of Tyr
 								provider = { "n", 204590 },	-- Hadwin
 								coord = { 17.6, 31.4, THE_AZURE_SPAN },
+								groups = {
+									objective(2, {	-- 0/1 Rotpaw slain
+										provider = { "n", 205995 },	-- Decaymonger Rotpaw
+										coord = { 17.4, 38.8, THE_AZURE_SPAN },
+									}),
+								},
 							}),
 							q(75952, {	-- An Exemplar of Order: Nolaki
 								sourceQuests = { 76171 },	-- Walking the Path of Tyr
@@ -385,7 +482,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 204593 },	-- Talthis
 								coord = { 17.5, 31.4, THE_AZURE_SPAN },
 								groups = {
-									i(206204),	-- Recovered Tuskarr Relic (QI!)
+									objective(1, {	-- 0/5 Recovered Tuskarr Relic
+										providers = {
+											{ "i", 206204 },	-- Recovered Tuskarr Relic
+											{ "o", 403464 },	-- Abandoned Tuskarr Relic
+										},
+										coords = {
+											{ 18.3, 35.3, THE_AZURE_SPAN },
+											{ 18.4, 36.3, THE_AZURE_SPAN },
+										},
+									}),
+									objective(2, {	-- 0/1 Return the Tuskarr Relics to Talthis
+										provider = { "o", 403464 },	-- Abandoned Tuskarr Relic
+										coord = { 18.3, 35.3, THE_AZURE_SPAN },
+									}),
 								},
 							}),
 							q(75953, {	-- An Exemplar of Order: Valunei
@@ -423,18 +533,61 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 204667 },	-- Eternus
 								coord = { 60.3, 58.8, THALDRASZUS },
 								maps = { THE_STORM_PEAKS },
+								groups = {
+									objective(2, {	-- 0/100% Protect Travard
+										providers = {
+											{ "n", 206037 },	-- Winterskorn Vrykul
+											{ "n", 206058 },	-- Clockwork Sapper
+											{ "n", 206059 },	-- Stormforged Tactician
+											{ "n", 206060 },	-- Titanium Vanguard
+										},
+										coord = { 53.4, 42.2, THE_STORM_PEAKS },
+									}),
+								},
 							}),
 							q(75637, {	-- The Final Beacon
 								sourceQuests = { 75636 },	-- Tyrangulation
 								provider = { "n", 206682 },	-- Travard
 								coord = { 60.3, 58.7, THALDRASZUS },
 								maps = { 2228 },	-- The Black Empire
+								groups = {
+									objective(4, {	-- 0/1 Deceiver Hr'qoth slain
+										provider = { "n", 206784 },	-- Deceiver Hr'qoth
+									}),
+									objective(5, {	-- 0/100% Protect the Beacon
+										providers = {
+											{ "n", 204670 },	-- Monstrous Behemoth
+											{ "n", 204669 },	-- Umbral Seer
+											{ "n", 204671 },	-- Leeching Parasite
+										},
+									}),
+								},
 							}),
 							q(75638, {	-- Dislocated Disc Located
 								sourceQuests = { 75637 },	-- The Final Beacon
 								provider = { "n", 204605 },	-- Travard
 								coord = { 60.4, 58.9, THALDRASZUS },
 								groups = {
+									objective(1, {	-- 0/1 Speak with Travard
+										provider = { "n", 204605 },	-- Travard <Tyr's Guard>
+										coord = { 60.4, 58.8, THALDRASZUS },
+									}),
+									objective(2, {	-- 0/1 Speak with Nolaki
+										provider = { "n", 204607 },	-- Nolaki <Tyr's Guard>
+										coord = { 60.4, 58.8, THALDRASZUS },
+									}),
+									objective(3, {	-- 0/1 Speak with Talthis
+										provider = { "n", 204606 },	-- Talthis <Tyr's Guard>
+										coord = { 60.4, 59.0, THALDRASZUS },
+									}),
+									objective(4, {	-- 0/1 Speak with Hadwin
+										provider = { "n", 204609 },	-- Hadwin <Tyr's Guard>
+										coord = { 60.4, 59.0, THALDRASZUS },
+									}),
+									objective(5, {	-- 0/1 Speak with Valunei
+										provider = { "n", 204608 },	-- Valunei <Tyr's Guard>
+										coord = { 60.2, 58.8, THALDRASZUS },
+									}),
 									i(208200),	-- Dragon Isles Drakes: Gilded Armor (MM!)
 								},
 							}),
@@ -477,6 +630,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								provider = { "n", 208834 },	-- Nozdormu
 								coord = { 60.4, 58.7, THALDRASZUS },
 								groups = {
+									objective(1, {	-- 0/1 Disc placed
+										provider = { "o", 408047 },	-- Disc of Tyr
+										coord = { 60.5, 58.7, THALDRASZUS },
+									}),
 									i(208798),	-- Recorded Memories of Tyr's Guard (TOY!)
 								},
 							}),
@@ -511,6 +668,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								maps = { THALDRASZUS },
 								-- #endif
 								groups = {
+									objective(2, {	-- 0/1 Letter from Valunei
+										providers = {
+											{ "i", 208826 },	-- Letter from Valunei
+											{ "o", 414068 },	-- Sealed Letter
+										},
+										coord = { 60.8, 63.7, THALDRASZUS },
+									}),
 									i(208199),	-- Tabard of the Tyr's Guard
 								},
 							}),
@@ -697,7 +861,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 187525 },	-- Merithra
 						coord = { 33.2, 51.7, OHNAHRAN_PLAINS },
 						groups = {
-							i(192547),	-- Garden Seed (QI!)
+							objective(1, {	-- 0/12 Garden Seed
+								provider = { "i", 192547 },	-- Garden Seed
+								crs = {
+									187545,	-- Vigorous Lasher
+									187546,	-- Sprouting Lasher
+									190198,	-- Vigorous Lasher
+									194588,	-- Giant Lasher
+								},
+							}),
+							objective(2, {	-- 0/12 Garden Seeds delivered to Sisters
+								provider = { "n", 190209 },	-- Sister of the Garden
+								coord = { 29.4, 50.8, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Cormillia found
+								provider = { "n", 187483 },	-- Cormillia
+								coord = { 29.4, 51.8, OHNAHRAN_PLAINS },
+							}),
 							i(254335, {	-- Springleaf Swatch
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -707,8 +887,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66178 },	-- A Day in the Groves
 						provider = { "n", 187525 },	-- Merithra
 						coord = { 33.2, 51.7, OHNAHRAN_PLAINS },
+						qi = 192555,	-- Borrowed Breath (PQI!)
 						groups = {
-							i(192555),	-- Borrowed Breath (QI!)
+							objective(1, {	-- 0/1 Quercus woken
+								provider = { "n", 187550 },	-- Quercus
+								coord = { 30.0, 52.8, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Dalicus woken
+								provider = { "n", 187777 },	-- Dalicus
+								coord = { 28.6, 51.8, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Asercus woken
+								provider = { "n", 187778 },	-- Asercus
+								coord = { 30.0, 50.4, OHNAHRAN_PLAINS },
+							}),
 							i(257246, {	-- Dreamfriend's Belt
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -737,7 +929,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 28.4, 48.6, OHNAHRAN_PLAINS },
 						groups = {
 							objective(1, {	-- 0/8 Emerald Tear's
-								provider = { "i", 192558 },	-- Emerald Tear (QI!)
+								providers = {
+									{ "i", 192558 },	-- Emerald Tear (QI!)
+									{ "o", 376929 },	-- Emerald Tear
+								},
+								coords = {
+									{ 27.3, 46.3, OHNAHRAN_PLAINS },
+									{ 27.8, 45.1, OHNAHRAN_PLAINS },
+									{ 27.9, 47.5, OHNAHRAN_PLAINS },
+									{ 28.3, 48.6, OHNAHRAN_PLAINS },
+									{ 28.9, 47.0, OHNAHRAN_PLAINS },
+								},
 							}),
 							i(257267, {	-- Dreamfriend's Cap
 								timeline = { ADDED_11_2_7 },
@@ -757,6 +959,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66182 },	-- Gerithus's Research
 						provider = { "n", 189850 },	-- Rymek
 						coord = { 28.4, 48.7, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Frenzied Grovetalon slain
+								provider = { "n", 187507 },	-- Frenzied Grovetalon
+								coord = { 27.8, 45.4, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(66184, {	-- Anchors to Life
 						sourceQuests = {
@@ -766,6 +974,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 189849 },	-- Gerithus
 						coord = { 28.3, 48.6, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/1 Empower First Anchor
+								provider = { "n", 187563 },	-- Infused Anchor
+								coord = { 28.2, 48.6, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Empower Second Anchor
+								provider = { "n", 187583 },	-- Infused Anchor
+								coord = { 28.2, 48.6, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Empower Third Anchor
+								provider = { "n", 187588 },	-- Infused Anchor
+								coord = { 28.4, 48.6, OHNAHRAN_PLAINS },
+							}),
+							objective(4, {	-- 0/1 Wait for Merithra to Arrive
+								provider = { "n", 187509 },	-- Merithra
+								coord = { 28.4, 48.6, OHNAHRAN_PLAINS },
+							}),
 							i(257286, {	-- Dream-Touched Choker
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -781,6 +1005,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 186469 },	-- Somnikus
 						coord = { 21.9, 50.9, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/8 Glacial Tunneler slain
+								provider = { "n", 188360 },	-- Glacial Tunneler
+								coord = { 22.0, 49.8, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/24 Suspicious Permafrost slain
+								provider = { "n", 189870 },	-- Suspicious Permafrost
+								coord = { 22.0, 49.8, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Gerithus Arrives
+								provider = { "n", 190457 },	-- Gerithus <Son of the Dream>
+								coord = { 20.0, 49.2, OHNAHRAN_PLAINS },
+							}),
 							i(257287, {	-- Wistful Signet
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -791,6 +1027,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 189857 },	-- Rymek
 						coord = { 22.0, 50.8, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/6 Give Rymek's Gift to Emerald Guards
+								providers = {
+									{ "n", 189941 },	-- Emerald Scaleguard
+									{ "n", 194684 },	-- Emerald Warden
+								},
+								coords = {
+									{ 22.0, 50.4, OHNAHRAN_PLAINS },
+									{ 22.4, 50.4, OHNAHRAN_PLAINS },
+								},
+							}),
 							i(192744),	-- Rymek's Gift
 							i(257291, {	-- Dreamfriend's Gauntlets
 								timeline = { ADDED_11_2_7 },
@@ -814,6 +1060,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 189857 },	-- Rymek
 						coord = { 22.0, 50.8, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/1 Speak to Rymek in Ancient Bough
+								provider = { "n", 191388 },	-- Rymek
+								coord = { 22.0, 50.8, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Ezralor slain
+								provider = { "n", 188755 },	-- Ezralor <Herald of Frost>
+								coord = { 21.4, 48.8, OHNAHRAN_PLAINS },
+							}),
 							i(257297, {	-- Dreamfriend's Breeches
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -832,12 +1086,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66190 },	-- So Close
 						provider = { "n", 187561 },	-- Merithra
 						coord = { 22.0, 49.1, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Merithra
+								provider = { "n", 187561 },	-- Merithra
+								coord = { 22.0, 49.2, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(66392, {	-- Rallying Nature's Allies
 						sourceQuests = { 66191 },	-- And Yet So Far
 						provider = { "n", 187561 },	-- Merithra
 						coord = { 22.0, 49.2, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/1 Speak to Aronus For a Lift to Shady Sanctuary
+								provider = { "n", 188335 },	-- Aronus <Flight to Shady Sanctuary>
+								coord = { 22.0, 50.2, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/3 Infused Anchors collected
+								provider = { "n", 190626 },	-- Infused Anchor
+								coord = { 30.4, 56.8, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Speak to Koda Steelclaw
+								provider = { "n", 188340 },	-- Koda Steelclaw <Archdruid of the Claw>
+								coord = { 29.4, 55.8, OHNAHRAN_PLAINS },
+							}),
+							objective(4, {	-- 0/1 Speak to Scout Tomul
+								provider = { "n", 194328 },	-- Scout Tomul
+								coord = { 30.0, 58.2, OHNAHRAN_PLAINS },
+							}),
+							objective(5, {	-- 0/1 Speak to Hamuul Runetotem
+								provider = { "n", 188339 },	-- Archdruid Hamuul Runetotem <Cenarion Circle>
+								coord = { 28.4, 60.0, OHNAHRAN_PLAINS },
+							}),
 							i(257299, {	-- Relic of the Somnambulant
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -853,6 +1133,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 187634 },	-- Ysera
 						coord = { 45.8, 60.9, ARDENWEALD },
 						groups = {
+							objective(1, {	-- 0/1 Speak to Malfurion Stormrage
+								provider = { "n", 187636 },	-- Malfurion Stormrage
+								coord = { 45.8, 60.8, ARDENWEALD },
+							}),
 							i(257288, {	-- Loop of Dreams
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -862,6 +1146,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66186 },	-- The Price
 						provider = { "n", 187636 },	-- Malfurion Stormrage
 						coord = { 45.8, 60.8, ARDENWEALD },
+						groups = {
+							objective(2, {	-- 0/3 Activate Globes of Rebirth
+								providers = {
+									{ "n", 189943 },	-- Globe of Rebirth
+									{ "n", 194363 },	-- Globe of Rebirth
+									{ "n", 194365 },	-- Globe of Rebirth
+								},
+								coords = {
+									{ 45.0, 63.8, ARDENWEALD },
+									{ 45.4, 63.6, ARDENWEALD },
+									{ 45.0, 63.2, ARDENWEALD },
+								},
+							}),
+						},
 					}),
 					q(66189, {	-- Step Into the Life
 						sourceQuests = { 66188 },	-- Storm's Rest
@@ -869,6 +1167,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 45.2, 63.6, ARDENWEALD },
 						maps = { 2084 },	-- The Emerald Dreamway
 						groups = {
+							objective(1, {	-- 0/1 Cross into the Emerald Dreamway
+								provider = { "n", 190777 },	-- Cross into the Emerald Dreamway
+							}),
+							objective(2, {	-- 0/100% Emerald Dreamway cleared
+								providers = {
+									{ "n", 188357 },	-- Freezing Front
+									{ "n", 188540 },	-- Drenched Rager
+									{ "n", 194917 },	-- Arctic Summoner
+									{ "n", 194945 },	-- Frost Shard
+									{ "n", 194951 },	-- Frost Shard
+								},
+							}),
+							objective(3, {	-- 0/1 First Infused Anchor placed
+								provider = { "n", 187642 },	-- Infused Anchor
+							}),
+							objective(4, {	-- 0/1 Second Infused Anchor placed
+								provider = { "n", 187643 },	-- Infused Anchor
+							}),
+							objective(5, {	-- 0/1 Third Infused Anchor placed
+								provider = { "n", 187644 },	-- Infused Anchor
+							}),
+							objective(6, {	-- 0/3 Anchors Placed
+								providers = {
+									{ "n", 187642 },	-- Infused Anchor
+									{ "n", 187643 },	-- Infused Anchor
+									{ "n", 187644 },	-- Infused Anchor
+								},
+							}),
+							objective(7, {	-- 0/1 Cross Over Into Ancient Bough
+								provider = { "n", 190027 },	-- Dream Portal
+							}),
 							i(257303, {	-- Dreamfriend's Bracers
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -888,6 +1217,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 187646 },	-- Ysera
 						coord = { 18.7, 51.8, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/6 Deactivate Barrier Moorings
+								provider = { "n", 188383 },	-- Barrier Mooring
+								coord = { 19.4, 50.4, OHNAHRAN_PLAINS },
+							}),
 							i(257307, {	-- Dreamfriend's Mantle
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -907,7 +1240,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 187646 },	-- Ysera
 						coord = { 18.7, 51.8, OHNAHRAN_PLAINS },
 						groups = {
-							i(193221),	-- Volatile Frostfire (QI!)
+							objective(2, {	-- 0/1 Free Gerithus
+								provider = { "n", 187657 },	-- Gerithus <Son of the Dream>
+								coord = { 20.2, 49.0, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/4 Free Emerald Scaleguards or Wardens
+								providers = {
+									{ "n", 190385 },	-- Emerald Scaleguard
+									{ "n", 194700 },	-- Emerald Warden
+								},
+								coords = {
+									{ 19.4, 49.8, OHNAHRAN_PLAINS },
+									{ 18.4, 49.0, OHNAHRAN_PLAINS },
+								},
+							}),
+							objective(4, {	-- 0/5 Volatile Frostfire
+								provider = { "i", 193221 },	-- Volatile Frostfire
+								crs = {
+									188449,	-- Frost Shackler
+									206517,	-- Sentinel of the New Moon
+								},
+							}),
 						},
 					}),
 					q(66635, {	-- Reunited, Once Again
@@ -917,12 +1270,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 						provider = { "n", 187646 },	-- Ysera
 						coord = { 18.7, 51.9, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Speak with Ysera
+								provider = { "n", 187646 },	-- Ysera
+								coord = { 18.6, 51.8, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(66398, {	-- The Emerald Dragonflight
 						sourceQuests = { 66635 },	-- Reunited, Once Again
 						provider = { "n", 187660 },	-- Merithra
 						coord = { 18.8, 51.1, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/1 Speak to Gerithus
+								provider = { "n", 188763 },	-- Gerithus <Son of the Dream>
+								coord = { 18.6, 51.6, OHNAHRAN_PLAINS },
+							}),
 							i(257300, {	-- Seed from the Dream
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -933,6 +1296,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 188787 },	-- Gerithus
 						coord = { 21.9, 76.0, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/1 First Frost Core destroyed
+								provider = { "n", 190004 },	-- Frost Core
+								coord = { 21.0, 76.6, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Second Frost Core destroyed
+								provider = { "n", 190005 },	-- Frost Core
+								coord = { 21.8, 78.4, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/2 Cores Destroyed
+								providers = {
+									{ "n", 190004 },	-- Frost Core
+									{ "n", 190005 },	-- Frost Core
+									{ "n", 188804 },	-- Frostdrake
+								},
+								coords = {
+									{ 21.0, 76.6, OHNAHRAN_PLAINS },
+									{ 21.8, 78.4, OHNAHRAN_PLAINS },
+									{ 21.2, 79.0, OHNAHRAN_PLAINS },
+								},
+							}),
+							objective(4, {	-- 0/1 Wind Barrier Removed
+								provider = { "n", 191146 },	-- Wind Resistance
+							}),
 							i(257312, {	-- Dreamfriend's Boots
 								timeline = { ADDED_11_2_7 },
 							}),
@@ -952,6 +1338,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 188840 },	-- Somnikus
 						coord = { 20.8, 79.7, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/1 Rymek defeated
+								provider = { "n", 188846 },	-- Rymek
+								coord = { 20.2, 81.0, OHNAHRAN_PLAINS },
+							}),
 							i(257314, {	-- Dreamfriend's Chestplate
 								timeline = { ADDED_11_2_7 },
 							}),

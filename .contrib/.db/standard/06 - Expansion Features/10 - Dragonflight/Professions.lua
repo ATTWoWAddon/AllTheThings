@@ -50,6 +50,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 				cost = { { "i", 194728, 3 } },	-- 3x Fiery Spirit++
 				groups = {
+					objective(2, {	-- 0/3 Fiery Spirit
+						provider = { "i", 194729 },	-- Fiery Spirit
+						crs = {
+							188174,	-- Destructive Flames
+							190528,	-- Ashen Spark
+						},
+					}),
+					objective(3, {	-- 0/1 Fiery Spirit
+						provider = { "i", 194727 },	-- Fiery Spirit
+						crs = {
+							188174,	-- Destructive Flames
+							190528,	-- Ashen Spark
+						},
+					}),
 					i(194715),	-- Gatherer's Pouch
 				},
 			}),
@@ -62,6 +76,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					{ 71.7, 81.2, OHNAHRAN_PLAINS },
 				},
 				groups = {
+					objective(1, {	-- 0/1 Miguel's Gift
+						provider = { "i", 194714 },	-- Miguel's Gift
+					}),
+					objective(2, {	-- 0/3 Fiery Spirit
+						provider = { "i", 194729 },	-- Fiery Spirit
+						crs = {
+							188174,	-- Destructive Flames
+							190528,	-- Ashen Spark
+						},
+					}),
+					objective(3, {	-- 0/1 Show Thomas the Gift
+						provider = { "i", 194746 },	-- Thomas's Empty Bottle
+					}),
+					objective(4, {	-- 0/1 Fiery Spirit
+						provider = { "i", 194728 },	-- Fiery Spirit
+						crs = {
+							188174,	-- Destructive Flames
+							190528,	-- Ashen Spark
+						},
+					}),
+					objective(5, {	-- 0/1 Fiery Spirit
+						provider = { "i", 194727 },	-- Fiery Spirit
+						crs = {
+							188174,	-- Destructive Flames
+							190528,	-- Ashen Spark
+						},
+					}),
 					i(202097),	-- Bulging Box of Skins and Scales
 					i(202098),	-- Crowded Crate of Mined Materials
 					i(202100),	-- Populous Pack of Castoff Clothes
@@ -94,6 +135,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					{ 71.7, 81.2, OHNAHRAN_PLAINS },
 				},
 				groups = {
+					objective(2, {	-- 0/1 Wait for Mahra to Craft Your Gear
+						provider = { "n", 192674 },	-- Mahra Treebender <Profession Equipment Specialist>
+						coord = { 61.0, 70.0, THE_WAKING_SHORES },
+					}),
 					i(193487),	-- Alchemist's Hat
 					i(193615),	-- Jeweler's Tool Apron
 					i(193486),	-- Resilient Smock
@@ -116,6 +161,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				provider = { "n", 192539 },	-- Miguel Bright
 				coord = { 39.4, 69.8, VALDRAKKEN },
 				groups = {
+					objective(2, {	-- 0/1 Speak with Miguel
+						provider = { "n", 192539 },	-- Miguel Bright <Artisan's Consortium>
+						coord = { 59.8, 71.6, THE_WAKING_SHORES },
+					}),
 					i(197765),	-- Impossibly Sharp Cutting Knife
 					i(191516),	-- Brood Salt
 					i(190456),	-- Artisan's Mettle
@@ -142,7 +191,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					{ 71.7, 81.2, OHNAHRAN_PLAINS },
 				},
 				groups = {
-					i(197860),	-- Ancient Scrap of Draconic Wisdom (QI!)
+					objective(2, {	-- 0/1 Ancient Scrap of Draconic Wisdom
+						providers = {
+							{ "i", 197860 },	-- Ancient Scrap of Draconic Wisdom
+							{ "o", 378434 },	-- Strange Nest
+						},
+						coord = { 46.1, 59.9, OHNAHRAN_PLAINS },
+					}),
 					i(191784),	-- Dragon Shard of Knowledge
 				},
 			}),
@@ -155,6 +210,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					{ 71.7, 81.2, OHNAHRAN_PLAINS },
 				},
 				groups = {
+					objective(1, {	-- 0/1 Speak with Khadin
+						provider = { "n", 193110 },	-- Khadin <Master Artisan>
+						coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
+					}),
 					i(191784),	-- Dragon Shard of Knowledge
 				},
 			}),
@@ -163,6 +222,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.7, 33.0, OHNAHRAN_PLAINS },
 				groups = {
+					objective(1, {	-- 0/1 Thousandmile slain
+						provider = { "n", 193676 },	-- Thousandmile <The Elderbull>
+						coord = { 49.2, 36.8, OHNAHRAN_PLAINS },
+					}),
+					objective(2, {	-- 0/1 Esoteric Dragon Shard of Knowledge
+						provider = { "i", 198137 },	-- Esoteric Dragon Shard of Knowledge
+						coord = { 49.2, 36.8, OHNAHRAN_PLAINS },
+						cr = 193676,	-- Thousandmile <The Elderbull>
+					}),
 					i(191784),	-- Dragon Shard of Knowledge
 					i(198137),	-- Esoteric Dragon Shard of Knowledge
 				},
@@ -177,6 +245,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					{ 35.4, 58.8, VALDRAKKEN },
 				},
 				groups = {
+					objective(1, {	-- 0/1 Artisan's Consortium rules learned from Azley
+						provider = { "n", 193108 },	-- Azley <Artisan's Consortium>
+						coord = { 72.0, 81.0, OHNAHRAN_PLAINS },
+					}),
 					i(193528),	-- Wildercloth Alchemist's Robe
 					i(193529),	-- Wildercloth Fishing Cap
 					i(193615),	-- Jeweler's Cover
@@ -186,9 +258,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				provider = { "n", 193108 },	-- Azley
 				coord = { 72.0, 81.1, OHNAHRAN_PLAINS },
 				groups = {
-					i(198348),	-- "Custom High-Quality Gear: Better Business with Personal Orders!" (QI!)
-					i(198346),	-- "Order Anything Crafters Make!" (QI!)
-					i(198347),	-- "Public Orders: Fast and Made For You!" (QI!)
+					objective(4, {	-- 0/1 "Order Anything Crafters Make!"
+						provider = { "i", 198346 },	-- "Order Anything Crafters Make!"
+						crs = {
+							193730,	-- Forkriver Goat
+							196212,	-- Meddlesome Goat
+						},
+					}),
+					objective(5, {	-- 0/1 "Custom High-Quality Gear: Better Business with Personal Orders!"
+						provider = { "i", 198348 },	-- "Custom High-Quality Gear: Better Business with Personal Orders!"
+						crs = {
+							193730,	-- Forkriver Goat
+							196212,	-- Meddlesome Goat
+						},
+					}),
+					objective(6, {	-- 0/1 "Public Orders: Fast and Made For You!"
+						provider = { "i", 198347 },	-- "Public Orders: Fast and Made For You!"
+						crs = {
+							193730,	-- Forkriver Goat
+							196212,	-- Meddlesome Goat
+						},
+					}),
 					i(191234),	-- Alchemist's Sturdy Mixing Rod
 					i(198225),	-- Draconium Fisherfriend
 					i(191233),	-- Chef's Smooth Rolling Pin
@@ -204,11 +294,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					{ 35.4, 58.8, VALDRAKKEN },
 				},
 				groups = {
+					objective(1, {	-- 0/1 Bree'jo found
+						provider = { "n", 193778 },	-- Bree'jo <Headstrong Herbalist>
+						coord = { 74.6, 81.0, OHNAHRAN_PLAINS },
+					}),
+					objective(2, {	-- 0/1 Duncan Ironeye found
+						provider = { "n", 193780 },	-- Duncan Ironeye <Stalwart Prospector>
+						coord = { 77.2, 73.0, OHNAHRAN_PLAINS },
+					}),
+					objective(3, {	-- 0/1 Slightly Used Recrafted Armor
+						providers = {
+							{ "i", 198091 },	-- Slightly Used Recrafted Armor
+							{ "o", 378862 },	-- Eznuu
+						},
+						coord = { 67.1, 80.9, OHNAHRAN_PLAINS },
+					}),
+					objective(4, {	-- 0/1 Return to Azley
+						provider = { "n", 193108 },	-- Azley <Artisan's Consortium>
+						coord = { 72.0, 81.0, OHNAHRAN_PLAINS },
+					}),
 					i(201343),	-- Bag of Cloth Armor Reagents
 					i(201352),	-- Bag of Leather Reagents
 					i(201353),	-- Bag of Mail Armor Reagents
 					i(201354),	-- Bag of Plate Armor Reagents
-					i(198091),	-- Slightly Used Recrafted Armor (QI!)
 					i(198048),	-- Titan Training Matrix I
 				},
 			}),
@@ -229,6 +337,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 			q(72783, {	-- Crafting Orders
 				provider = { "n", 196066 },	-- Greyzik Cobblefinger
 				coord = { 84.9, 54.4, VALDRAKKEN },
+				groups = {
+					objective(1, {	-- 0/1 Crafting Orders viewed from Mimzy Sprazzlerock
+						provider = { "n", 185542 },	-- Head Clerk Mimzy Sprazzlerock <Crafting Orders>
+						coord = { 34.6, 62.8, VALDRAKKEN },
+					}),
+				},
 			}),
 			header(HEADERS.Achievement, 16683, {	-- In Tyr's Footsteps
 				------ Chapter 1 ------
@@ -253,6 +367,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 72773 },	-- Learning Ingenuity
 					provider = { "n", 196066 },	-- Greyzik Cobblefinger
 					coord = { 84.2, 54.4, VALDRAKKEN },
+					groups = {
+						objective(9, {	-- 0/1 Activate the Engine of Innovation
+							provider = { "o", 381220 },	-- Engine of Innovation
+							coord = { 83.6, 53.6, VALDRAKKEN },
+						}),
+					},
 				}),
 				------ Chapter 2 ------
 				q(70845, {	-- In Tyr's Footsteps
@@ -272,6 +392,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 70181 },	-- First Challenge of Tyr: Finesse
 					provider = { "n", 195827 },	-- Maiden of Inspiration
 					coord = { 67.1, 30.9, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/1 Return to Engine of Innovation
+							provider = { "o", 380436 },	-- Portal to Valdrakken
+							coord = { 67.2, 30.9, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(70633, {	-- Fueling the Engine
 					sourceQuests = { 70182 },	-- The Sweet Taste of Victory
@@ -296,6 +422,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 70376 },	-- Second Challenge of Tyr: Might
 					provider = { "n", 195924 },	-- Maiden of Inspiration
 					coord = { 66.3, 55.3, VALDRAKKEN },
+					groups = {
+						objective(1, {	-- 0/1 Return to Engine of Innovation
+							provider = { "o", 380845 },	-- Portal to Valdrakken
+							coord = { 66.3, 55.4, OHNAHRAN_PLAINS },
+						}),
+					},
 				}),
 				------ Chapter 4 ------
 				q(70650, {	-- In Tyr's Footsteps: The Waking Shores
@@ -308,9 +440,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "o", 380918 },	-- Broken Ornamented Statue
 					coord = { 63.9, 41.5, THE_WAKING_SHORES },
 					groups = {
-						i(198983),	-- Broken Part: Arm (QI!)
-						i(198982),	-- Broken Part: Head (QI!)
-						i(198984),	-- Broken Part: Shattered Orb (QI!)
+						objective(3, {	-- 0/1 Broken Part: Head
+							providers = {
+								{ "i", 198982 },	-- Broken Part: Head
+								{ "o", 380940 },	-- Broken Head
+							},
+							coord = { 66.3, 34.9, THE_WAKING_SHORES },
+						}),
+						objective(4, {	-- 0/1 Broken Part: Arm
+							providers = {
+								{ "i", 198983 },	-- Broken Part: Arm
+								{ "o", 380941 },	-- Broken Arm
+							},
+							coord = { 64.4, 34.4, THE_WAKING_SHORES },
+						}),
+						objective(5, {	-- 0/1 Broken Part: Shattered Orb
+							provider = { "i", 198984 },	-- Broken Part: Shattered Orb
+							coord = { 65.6, 32.6, THE_WAKING_SHORES },
+							cr = 195678,	-- Qalashi Marauder
+						}),
 					},
 				}),
 				q(70621, {	-- Third Challenge of Tyr: Persistence Embodied
@@ -325,6 +473,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 70621 },	-- Third Challenge of Tyr: Persistence Embodied
 					provider = { "n", 195737 },	-- Maiden of Inspiration
 					coord = { 64.0, 41.3, THE_WAKING_SHORES },
+					groups = {
+						objective(1, {	-- 0/1 Return to Engine of Innovation
+							provider = { "o", 381040 },	-- Portal to Valdrakken
+							coord = { 64.0, 41.4, THE_WAKING_SHORES },
+						}),
+					},
 				}),
 				------ Chapter 5 ------
 				q(70881, {	-- Fourth Challenge of Tyr: Resourcefulness
@@ -333,8 +487,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 83.9, 53.2, VALDRAKKEN },
 					maps = { 2082, 2083 },	-- Halls of Infusion
 					groups = {
+						objective(1, {	-- 0/1 Irideus' Power Core
+							provider = { "i", 200108 },	-- Irideus' Power Core
+							cr = 189719,	-- Watcher Irideus
+						}),
 						i(199197),	-- Bottled Essence
-						i(200108),	-- Irideus' Power Core (QI!)
 					},
 				}),
 				------ Chapter 6 ------
@@ -344,6 +501,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 83.9, 53.2, VALDRAKKEN },
 					timeline = { ADDED_10_0_5 },
 					groups = {
+						objective(1, {	-- 0/1 Irideus' Power Core Attuned
+							provider = { "i", 200120 },	-- Irideus' Power Core
+						}),
 						i(199197),	-- Bottled Essence
 						i(200120),	-- Irideus' Power Core
 					},

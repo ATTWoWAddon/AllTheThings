@@ -208,6 +208,16 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 								{ 56.4, 51.4, ISLE_OF_DORN },
 								{ 49.4, 66.4, THE_PROSCENIUM },
 							},
+							groups = {
+								objective(1, {	-- 0/1 Speak to Brokfor
+									provider = { "n", 217241 },	-- Architect Brokfor
+									coord = { 55.6, 49.8, ISLE_OF_DORN },
+								}),
+								objective(2, {	-- 0/6 Bushy Weeds pulled
+									provider = { "n", 217456 },	-- Bushy Weeds
+									coord = { 55.6, 49.4, ISLE_OF_DORN },
+								}),
+							},
 						}),
 					}),
 					n(REWARDS, {

@@ -185,8 +185,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 204835 },	-- Zenata
 					coord = { 56.3, 43.9, THE_WAKING_SHORES },
 					groups = {
-						o(404849, {	-- Dreadsquall Nest
-							i(205455),	-- Telescope Lens (QI!)
+						objective(1, {	-- 0/1 Telescope Lens
+							providers = {
+								{ "i", 205455 },	-- Telescope Lens
+								{ "o", 404849 },	-- Dreadsquall Nest
+							},
 						}),
 					},
 				}),
@@ -194,8 +197,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 77325 },	-- To the Archives!
 					provider = { "n", 208614 },	-- Roska Rocktooth
 					coord = { 61.5, 31.1, THALDRASZUS },
-					qi = 210956,	-- Archivist's Fire Totem (QI!)
-					groups = { i(205224) },	-- Just a Rock
+					qi = 210956,	-- Archivist's Fire Totem (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Meet Roska outside
+							provider = { "n", 208853 },	-- Roska's Fire Totem
+							coord = { 61.2, 30.4, THALDRASZUS },
+						}),
+						i(205224),	-- Just a Rock
+					},
 				}),
 				q(78762, {	-- Your First Find
 					sourceQuests = { 77267 },	-- Excavation 101
@@ -248,6 +257,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 77327 },	-- Nirobin and the Office
 					provider = { "n", 205967 },	-- Nirobin
 					coord = { 58.4, 36.8, THALDRASZUS },
+					groups = {
+						objective(1, {	-- 0/1 Analyze Relic's Time Era
+							provider = { "o", 403895 },	-- Hourglass of Time
+							coord = { 58.5, 36.8, THALDRASZUS },
+						}),
+						objective(2, {	-- 0/1 Analyze Relic's Origin
+							provider = { "o", 403896 },	-- Compass of Placement
+							coord = { 58.5, 36.8, THALDRASZUS },
+						}),
+						objective(3, {	-- 0/1 Analyze Relic's Context
+							provider = { "o", 403897 },	-- Specimens of Inspiration
+							coord = { 58.5, 36.8, THALDRASZUS },
+						}),
+					},
 				}),
 				q(76241, {	-- Lab Partners with a Squirrel
 					sourceQuests = { 76217 },	-- Living History
@@ -258,6 +281,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 76241 },	-- Lab Partners with a Squirrel
 					provider = { "n", 205975 },	-- Reese
 					coord = { 53.5, 47.5, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(3, {	-- 0/34 Clue Morsel slain
+							provider = { "n", 207012 },	-- Clue Morsel
+							coord = { 53.6, 36.8, THE_FORBIDDEN_REACH },
+						}),
+						objective(4, {	-- 0/1 Return to Nirobin's Office at the Algeth'ar Academy
+							provider = { "o", 406321 },	-- Tome of Archived Isles Research
+							coord = { 58.5, 36.8, THALDRASZUS },
+						}),
+					},
 				}),
 				q(77328, {	-- Back to Headquarters!
 					sourceQuests = { 76242 },	-- A Research Thesis Worth Publishing
@@ -268,8 +301,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 77328 },	-- Back to Headquarters!
 					provider = { "n", 206107 },	-- Eadweard Dalyngrigge
 					coord = { 61.5, 31.2, THALDRASZUS },
-					qi = 212371,	-- Azerothian Archivist Initiation Token (QI!)
 					groups = {
+						objective(1, {	-- 0/1 Purchase Archivist's Buckled Cap
+							provider = { "i", 212371 },	-- Azerothian Archivist Initiation Token
+						}),
 						-- spell(431591),	-- Azerothian Archives: Riverbed, Concord Observatory, and Lost Anethenum Sites (WQ unlock)
 						i(208451, {	-- Archivist's Buckled Cap
 							provider = { "i", 212371 },	-- Azerothian Archivist Initiation Token
@@ -296,8 +331,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 207311 },	-- Zenata
 					coord = { 77.1, 38.4, THE_FORBIDDEN_REACH },
 					groups = {
-						o(405943, {	-- Drakonid Scroll Case
-							i(208202),	-- Neltharion Agent Instructions (QI!)
+						objective(1, {	-- 0/1 Neltharion Agent Instructions
+							providers = {
+								{ "i", 208202 },	-- Neltharion Agent Instructions
+								{ "o", 405943 },	-- Drakonid Scroll Case
+							},
 						}),
 						-- spell(431593),	-- Azerothian Archives: Dragonskull Island, Forbidden Reach Site (WQ unlock)
 					},
@@ -323,10 +361,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 38.1, 49.8, ZARALEK_CAVERN },
 					groups = {
 						-- spell(431594),	-- Azerothian Archives: Igira's Watch, Zaralek Cavern Site (WQ unlock)
-						o(405996, {	-- Ancient Zaqali Trade-bond Tablet
+						objective(1, {	-- 0/1 Ancient Trade-bonded Tablet
+							providers = {
+								{ "i", 208228 },	-- Ancient Trade-bonded Tablet
+								{ "o", 405996 },	-- Ancient Zaqali Trade-bond Tablet
+							},
 							coord = { 42.0, 35.0, ZARALEK_CAVERN },
-							groups = { i(208228) },	-- Ancient Trade-bonded Tablet (QI!)
 						}),
+						-- spell(431594),	-- Azerothian Archives: Igira's Watch, Zaralek Cavern Site (WQ unlock)
 					},
 				}),
 				q(77486, {	-- Excavation: Gaze of Neltharion
@@ -344,6 +386,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 76026 },	-- Surveying the Tower
 					provider = { "n", 207931 },	-- Defaced Dragon Statue
 					coord = { 47.5, 48.5, ZARALEK_CAVERN },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Roska to start the excavation
+							provider = { "i", 210834 },	-- Archivist's Earth Totem
+						}),
+						objective(2, {	-- 0/1 Statue Excavated
+							provider = { "n", 207931 },	-- Defaced Dragon Statue
+							coord = { 47.6, 48.6, ZARALEK_CAVERN },
+						}),
+					},
 				}),
 				q(75604, {	-- Antiquated Antics
 					sourceQuests = { 76032 },	-- Hidden in the Midden
@@ -368,6 +419,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					sourceQuests = { 77100 },	-- Surveying the Cliffside
 					provider = { "n", 208402 },	-- Intact Dragonkin Cache
 					coord = { 14.0, 14.7, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Roska to start the excavation
+							provider = { "i", 210778 },	-- Archivist's Wind Totem
+						}),
+						objective(2, {	-- 0/1 Cache Excavated
+							provider = { "n", 208402 },	-- Intact Dragonkin Cache
+						}),
+					},
 				}),
 				q(77154, {	-- A Taste of the Past
 					sourceQuests = { 77151 },	-- The Cache in the Crag
@@ -376,6 +435,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					-- groups = {
 					-- 	spell(431592),	-- Azerothian Archives: Winglord's Perch, Forbidden Reach Site (WQ unlock)
 					-- },
+					groups = {
+						objective(2, {	-- 0/1 Intact Dragonkin Cache opened
+							provider = { "n", 208985 },	-- Intact Dragonkin Cache
+						}),
+					},
 				}),
 				q(79231, {	-- Back to Headquarters! Again!
 					sourceQuests = { 75604 },	-- Antiquated Antics (TODO: may be it require all 4 quests chain completed, so he can spawn with different coords? Or different qID?)
@@ -399,16 +463,40 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						{ 55.3, 51.4, 2262 },	-- Traitor's Rest
 					},
 					isWeekly = true,
-					groups = { currency(2819) },	-- Archivist Knowledge
+					groups = {
+						objective(1, {	-- 0/1 Complete The Big Dig: Traitor's Rest
+							provider = { "n", 208029 },	-- Doomshadow <Traitor's Ambition>
+							coord = { 27.8, 46.0, THE_AZURE_SPAN },
+						}),
+						currency(2819),	-- Archivist Knowledge
+					},
 				}),
 				q(77760, {	-- Curious Find: Dragonhorn Flute
-					provider = { "i", 208733 },	-- Dragonhorn Flute (QI!)
+					qs = 208733,	-- Dragonhorn Flute (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Dragonhorn Flute
+							provider = { "i", 208733 },	-- Dragonhorn Flute
+							cr = 208029,	-- Doomshadow <Traitor's Ambition>
+						}),
+					},
 				}),
 				q(77766, {	-- Curious Find: Hole-Punched Bakar Tooth
-					provider = { "i", 208737 },	-- Hole-Punched Bakar Tooth (QI!)
+					qs = 208737,	-- Hole-Punched Bakar Tooth (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Hole-Punched Bakar Tooth
+							provider = { "i", 208737 },	-- Hole-Punched Bakar Tooth
+							cr = 208029,	-- Doomshadow <Traitor's Ambition>
+						}),
+					},
 				}),
 				q(77763, {	-- Curious Find: Waterlogged Ledger
-					provider = { "i", 208734 },	-- Waterlogged Ledger (QI!)
+					qs = 208734,	-- Waterlogged Ledger (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Waterlogged Ledger
+							provider = { "i", 208734 },	-- Waterlogged Ledger
+							cr = 208029,	-- Doomshadow <Traitor's Ambition>
+						}),
+					},
 				}),
 			}),
 			n(RARES, {
@@ -488,45 +576,111 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				groups = sharedData({ isWorldQuest = true, }, {
 					q(78662, {	-- Excavation: A Cliffside Full of Caches
 						coord = { 14.9, 18.2, THE_FORBIDDEN_REACH },
-						groups = { i(205224) },	-- Just a Rock
+						groups = {
+							objective(1, {	-- 0/1 Major Find Unearthed
+								provider = { "i", 210778 },	-- Archivist's Wind Totem
+							}),
+							i(205224),	-- Just a Rock
+						},
 					}),
 					q(78645, {	-- Excavation: Buried in the Riverbed
 						coord = { 65.9, 45.7, OHNAHRAN_PLAINS },
-						groups = { i(205224) },	-- Just a Rock
+						groups = {
+							objective(1, {	-- 0/2 Finds Unearthed
+								provider = { "i", 210435 },	-- Archivist's Water Totem
+							}),
+							i(205224),	-- Just a Rock
+						},
 					}),
 					q(78663, {	-- Excavation: Scattered Around the Tower
 						coord = { 47.9, 48.7, ZARALEK_CAVERN },
-						groups = { i(205224) },	-- Just a Rock
+						groups = {
+							objective(1, {	-- 0/2 Finds Unearthed
+								provider = { "i", 210834 },	-- Archivist's Earth Totem
+							}),
+							i(205224),	-- Just a Rock
+						},
 					}),
 					q(78649, {	-- Excavation: Something Big Beneath the Riverbed
 						coord = { 66.4, 46.1, OHNAHRAN_PLAINS },
-						groups = { i(205224) },	-- Just a Rock
+						groups = {
+							objective(1, {	-- 0/1 Major Find Unearthed
+								provider = { "i", 210435 },	-- Archivist's Water Totem
+							}),
+							i(205224),	-- Just a Rock
+						},
 					}),
 					q(78739, {	-- Excavation: The Trove in the Tower
 						coord = { 46.9, 48.8, ZARALEK_CAVERN },
-						groups = { i(205224) },	-- Just a Rock
+						groups = {
+							objective(1, {	-- 0/1 Major Find Unearthed
+								provider = { "i", 210834 },	-- Archivist's Earth Totem
+							}),
+							i(205224),	-- Just a Rock
+						},
 					}),
 					q(78661, {	-- Excavation: Treasures in the Cliffside
 						coord = { 17.1, 16.4, THE_FORBIDDEN_REACH },
-						groups = { i(205224) },	-- Just a Rock
+						groups = {
+							objective(1, {	-- 0/2 Finds Unearthed
+								provider = { "i", 210778 },	-- Archivist's Wind Totem
+							}),
+							i(205224),	-- Just a Rock
+						},
 					}),
 					q(76587, {	-- Research: Centaur of Ohn'ahran Plains
 						coord = { 69.0, 34.3, OHNAHRAN_PLAINS },
+						groups = {
+							objective(2, {	-- 0/100% Information Collected
+								provider = { "n", 207994 },	-- Clue Morsel
+								coord = { 70.2, 41.0, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(76734, {	-- Research: Djaradin of Zaralek Cavern
 						coord = { 44.1, 54.1, ZARALEK_CAVERN },
+						groups = {
+							objective(2, {	-- 0/100% Information Collected
+								provider = { "n", 208080 },	-- Clue Morsel
+								coord = { 41.0, 50.4, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(76911, {	-- Research: Drakonid of the Waking Shores
 						coord = { 56.8, 45.4, THE_WAKING_SHORES },
+						groups = {
+							objective(2, {	-- 0/100% Information Collected
+								provider = { "n", 208134 },	-- Clue Morsel
+								coord = { 56.4, 43.0, THE_WAKING_SHORES },
+							}),
+						},
 					}),
 					q(76739, {	-- Research: Niffen of Zaralek Cavern
 						coord = { 47.6, 48.6, ZARALEK_CAVERN },
+						groups = {
+							objective(2, {	-- 0/100% Information Collected
+								provider = { "n", 208107 },	-- Clue Morsel
+								coord = { 46.0, 51.4, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(77424, {	-- Research: Dracthyr of Forbidden Reach
 						coord = { 53.9, 36.7, THE_FORBIDDEN_REACH },
+						groups = {
+							objective(2, {	-- 0/100% Information Collected
+								provider = { "n", 208941 },	-- Clue Morsel
+								coord = { 55.4, 46.4, THE_FORBIDDEN_REACH },
+							}),
+						},
 					}),
 					q(77362, {	-- Research: Drakonid of Forbidden Reach
 						coord = { 18.2, 13.2, THE_FORBIDDEN_REACH },
+						groups = {
+							objective(2, {	-- 0/100% Information Collected
+								provider = { "n", 208768 },	-- Clue Morsel
+								coord = { 18.2, 13.2, THE_FORBIDDEN_REACH },
+							}),
+						},
 					}),
 					q(78931, {	-- Technoscrying: The Mysteries of Dragonskull Island
 						coord = { 76.8, 38.0, THE_FORBIDDEN_REACH },

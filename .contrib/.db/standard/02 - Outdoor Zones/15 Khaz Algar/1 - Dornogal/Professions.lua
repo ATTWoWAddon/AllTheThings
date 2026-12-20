@@ -10,6 +10,10 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 		},{
 			q(84260, {	-- Crafting to Order
 				groups = {
+					objective(1, {	-- 0/1 Talk to Ardran
+						provider = { "n", 219043 },	-- Clerk Ardran <Crafting Orders>
+						coord = { 59.6, 55.6, DORNOGAL },
+					}),
 					i(228931),	-- Algari Enchanter's Satchel
 					i(228932),	-- Algari Engineer's Satchel ?
 					i(228933),	-- Algari Leatherworker's Satchel
@@ -23,30 +27,72 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			q(84288, {	-- Crafting Orders: Alchemy
 				sourceQuests = { 84260 },	-- Crafting to Order
 				requireSkill = ALCHEMY,
+				groups = {
+					objective(1, {	-- 0/1 Use the alchemist's lab bench
+						provider = { "o", 428997 },	-- Alchemist's Lab Bench
+						coord = { 49.0, 49.6, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(84274, {	-- Crafting Orders: Blacksmithing
 				sourceQuests = { 84260 },	-- Crafting to Order
 				requireSkill = BLACKSMITHING,
+				groups = {
+					objective(1, {	-- 0/1 Use the blacksmith's table
+						provider = { "o", 439919 },	-- Blacksmith's Table
+						coord = { 49.5, 47.9, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(84285, {	-- Crafting Orders: Engineering
 				sourceQuests = { 84260 },	-- Crafting to Order
 				requireSkill = ENGINEERING,
+				groups = {
+					objective(1, {	-- 0/1 Use the engineering table
+						provider = { "o", 439915 },	-- Tinker's Workbench
+						coord = { 49.5, 46.1, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(84287, {	-- Crafting Orders: Inscription
 				sourceQuests = { 84260 },	-- Crafting to Order
 				requireSkill = INSCRIPTION,
+				groups = {
+					objective(1, {	-- 0/1 Use the scribe's drafting table
+						provider = { "o", 429000 },	-- Scribe's Drafting Table
+						coord = { 49.4, 49.8, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(84279, {	-- Crafting Orders: Jewelcrafting
 				sourceQuests = { 84260 },	-- Crafting to Order
 				requireSkill = JEWELCRAFTING,
+				groups = {
+					objective(1, {	-- 0/1 Use the jeweler's bench
+						provider = { "o", 428999 },	-- Jeweler's Bench
+						coord = { 49.6, 49.8, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(84280, {	-- Crafting Orders: Leatherworking
 				sourceQuests = { 84260 },	-- Crafting to Order
 				requireSkill = LEATHERWORKING,
+				groups = {
+					objective(1, {	-- 0/1 Use the leatherworker's tool bench
+						provider = { "o", 428996 },	-- Leatherworker's Tool Bench
+						coord = { 50.8, 46.8, ISLE_OF_DORN },
+					}),
+				},
 			}),
 			q(84281, {	-- Crafting Orders: Tailoring
 				sourceQuests = { 84260 },	-- Crafting to Order
 				requireSkill = TAILORING,
+				groups = {
+					objective(1, {	-- 0/1 Use the tailor's work table
+						provider = { "o", 428998 },	-- Tailor's Work Table
+						coord = { 50.8, 47.9, ISLE_OF_DORN },
+					}),
+				},
 			}),
 		})),
 		prof(ALCHEMY, {

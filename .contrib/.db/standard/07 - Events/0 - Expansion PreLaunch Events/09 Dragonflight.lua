@@ -67,14 +67,14 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 			}),
 			q(70055, {	-- Sigil of Storms [A]
 				sourceQuests = { 70050 },	-- Chasing Storms [A]
-				provider = { "i", 198352 },	-- Sigil of Storms [A]
+				qs = 198352,	-- Sigil of Storms [A] (QS!)
 				groups = {
 					i(199211),	-- Primeval Essence
 				},
 			}),
 			q(69992, {	-- Sigil of Storms [H]
 				sourceQuests = { 69944 },	-- Chasing Storms [H]
-				provider = { "i", 198080 },	-- Sigil of Storms [H]
+				qs = 198080,	-- Sigil of Storms [H] (QS!)
 				groups = {
 					i(199211),	-- Primeval Essence
 				},

@@ -597,201 +597,689 @@ root(ROOTS.ExpansionFeatures,
 					n(WORLD_QUESTS, bubbleDown({ isWorldQuest = true }, {
 						q(54573, {	-- Beastrider Kama (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Beastrider Kama slain
+									provider = { "n", 142709 },	-- Beastrider Kama
+									coord = { 65.4, 70.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54544, {	-- Beastrider Kama (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Beastrider Kama slain
+									provider = { "n", 142709 },	-- Beastrider Kama
+									coord = { 65.4, 70.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54623, {	-- Boulderfist Beatdown (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Boulderfist clan ogres
+									providers = {
+										{ "n", 141942 },	-- Molok the Crusher
+										{ "n", 142112 },	-- Kor'gresh Coldrage
+										{ "n", 142686 },	-- Foulbelly
+										{ "n", 142716 },	-- Man-Hunter Rog
+										{ "n", 141946 },	-- Boulderfist Magus
+										{ "n", 142683 },	-- Ruul Onestone
+										{ "n", 142693 },	-- Boulderfist Ogre
+										{ "n", 141947 },	-- Boulderfist Brute
+										{ "n", 142684 },	-- Kovork
+										{ "n", 142694 },	-- Boulderfist Enforcer
+									},
+								}),
+							},
 						}),
 						q(54616, {	-- Boulderfist Beatdown (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Boulderfist clan ogres slain
+									providers = {
+										{ "n", 141942 },	-- Molok the Crusher
+										{ "n", 142112 },	-- Kor'gresh Coldrage
+										{ "n", 142686 },	-- Foulbelly
+										{ "n", 142716 },	-- Man-Hunter Rog
+										{ "n", 141946 },	-- Boulderfist Magus
+										{ "n", 142683 },	-- Ruul Onestone
+										{ "n", 142693 },	-- Boulderfist Ogre
+										{ "n", 141947 },	-- Boulderfist Brute
+										{ "n", 142684 },	-- Kovork
+										{ "n", 142694 },	-- Boulderfist Enforcer
+									},
+								}),
+							},
 						}),
 						q(54578, {	-- Branchlord Aldrus (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Branchlord Aldrus slain
+									provider = { "n", 142508 },	-- Branchlord Aldrus
+									coord = { 22.0, 21.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54568, {	-- Branchlord Aldrus (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Branchlord Aldrus slain
+									provider = { "n", 142508 },	-- Branchlord Aldrus
+									coord = { 22.0, 21.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54608, {	-- Burning Goliath (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Burning Goliath slain
+									provider = { "n", 141615 },	-- Burning Goliath
+									coord = { 30.4, 44.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54583, {	-- Burning Goliath (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Burning Goliath slain
+									provider = { "n", 141615 },	-- Burning Goliath
+									coord = { 30.4, 44.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54607, {	-- Cresting Goliath (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Cresting Goliath slain
+									provider = { "n", 141618 },	-- Cresting Goliath
+									coord = { 61.8, 31.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54584, {	-- Cresting Goliath (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Cresting Goliath slain
+									provider = { "n", 141618 },	-- Cresting Goliath
+									coord = { 61.8, 31.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54572, {	-- Darbel Montrose (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Darbel Montrose slain
+									provider = { "n", 142688 },	-- Darbel Montrose
+									coord = { 50.6, 36.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54547, {	-- Darbel Montrose (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Darbel Montrose slain
+									provider = { "n", 142688 },	-- Darbel Montrose
+									coord = { 50.6, 36.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54620, {	-- Death to The Defilers (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Defilers slain
+									providers = {
+										{ "n", 142730 },	-- Defiler Arbalest
+										{ "n", 142732 },	-- Defiler Shadow Priest
+										{ "n", 142741 },	-- Doomrider Helgrim <The Defilers>
+										{ "n", 142731 },	-- Defiler Footman
+										{ "n", 142737 },	-- Defiler Cavalry
+									},
+								}),
+							},
 						}),
 						q(54540, {	-- Doomrider Helgrim (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Doomrider Helgrim slain
+									provider = { "n", 142741 },	-- Doomrider Helgrim <The Defilers>
+									coord = { 53.2, 57.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54606, {	-- Echo of Myzrael (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Echo of Myzrael slain
+									provider = { "n", 141668 },	-- Echo of Myzrael
+									coord = { 57.0, 35.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54585, {	-- Echo of Myzrael (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Echo of Myzrael slain
+									provider = { "n", 141668 },	-- Echo of Myzrael
+									coord = { 57.0, 35.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54622, {	-- Executing Exorcisms (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Vengeful Ghosts slain
+									provider = { "n", 142723 },	-- Vengeful Ghost
+									coord = { 26.6, 32.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54614, {	-- Executing Exorcisms (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Vengeful Ghosts slain
+									provider = { "n", 142723 },	-- Vengeful Ghost
+									coord = { 26.6, 32.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54571, {	-- Foulbelly (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Foulbelly slain
+									provider = { "n", 142686 },	-- Foulbelly
+									coord = { 22.2, 50.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54548, {	-- Foulbelly (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Foulbelly slain
+									provider = { "n", 142686 },	-- Foulbelly
+									coord = { 22.2, 50.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54605, {	-- Fozruk (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Fozruk slain
+									provider = { "n", 142433 },	-- Fozruk <Son of Fozruk>
+									coord = { 59.4, 28.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54586, {	-- Fozruk (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Fozruk slain
+									provider = { "n", 142433 },	-- Fozruk <Son of Fozruk>
+									coord = { 59.4, 28.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54570, {	-- Geomancer Flintdagger (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Geomancer Flintdagger slain
+									provider = { "n", 142662 },	-- Geomancer Flintdagger
+									coord = { 79.6, 29.4, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54552, {	-- Geomancer Flintdagger (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Geomancer Flintdagger slain
+									provider = { "n", 142662 },	-- Geomancer Flintdagger
+									coord = { 79.6, 29.4, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54569, {	-- Horrific Apparition(A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Horrific Apparition slain
+									provider = { "n", 142725 },	-- Horrific Apparition
+									coord = { 26.8, 32.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54542, {	-- Horrific Apparition (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Horrific Apparition slain
+									provider = { "n", 142725 },	-- Horrific Apparition
+									coord = { 26.8, 32.6, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54541, {	-- Knight-Captain Aldrin (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Knight-Captain Aldrin slain
+									provider = { "n", 142739 },	-- Knight-Captain Aldrin <League of Arathor>
+									coord = { 48.8, 40.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54567, {	-- Kor'gresh Coldrage(A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Kor'gresh Coldrage slain
+									provider = { "n", 142112 },	-- Kor'gresh Coldrage
+									coord = { 49.0, 83.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54553, {	-- Kor'gresh Coldrage (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Kor'gresh Coldrage slain
+									provider = { "n", 142112 },	-- Kor'gresh Coldrage
+									coord = { 49.0, 83.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54566, {	-- Kovork (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Kovork slain
+									provider = { "n", 142684 },	-- Kovork
+									coord = { 25.4, 48.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54549, {	-- Kovork (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Kovork slain
+									provider = { "n", 142684 },	-- Kovork
+									coord = { 25.4, 48.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54565, {	-- Man-Hunter Rog (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Man-Hunter Rog slain
+									provider = { "n", 142716 },	-- Man-Hunter Rog
+									coord = { 51.8, 76.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54543, {	-- Man-Hunter Rog (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Man-Hunter Rog slain
+									provider = { "n", 142716 },	-- Man-Hunter Rog
+									coord = { 51.8, 76.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54604, {	-- Molok the Crusher (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Molok the Crusher slain
+									provider = { "n", 141942 },	-- Molok the Crusher
+									coord = { 48.0, 78.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54587, {	-- Molok the Crusher (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Molok the Crusher slain
+									provider = { "n", 141942 },	-- Molok the Crusher
+									coord = { 48.0, 78.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54564, {	-- Nimar the Slayer (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Nimar the Slayer slain
+									provider = { "n", 142692 },	-- Nimar the Slayer <Warband Leader>
+									coord = { 67.4, 60.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54545, {	-- Nimar the Slayer (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Nimar the Slayer slain
+									provider = { "n", 142692 },	-- Nimar the Slayer <Warband Leader>
+									coord = { 67.4, 60.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54603, {	-- Overseer Krix (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Overseer Krix slain
+									provider = { "n", 142423 },	-- Overseer Krix
+									coord = { 33.0, 37.4, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54588, {	-- Overseer Krix (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Overseer Krix slain
+									provider = { "n", 142423 },	-- Overseer Krix
+									coord = { 33.0, 37.4, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54602, {	-- Plaguefeather (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Plaguefeather slain
+									provider = { "n", 142435 },	-- Plaguefeather
+									coord = { 36.8, 65.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54589, {	-- Plaguefeather (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Plaguefeather slain
+									provider = { "n", 142435 },	-- Plaguefeather
+									coord = { 36.8, 65.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54601, {	-- Ragebeak (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Ragebeak slain
+									provider = { "n", 142436 },	-- Ragebeak
+									coord = { 18.6, 27.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54590, {	-- Ragebeak (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Ragebeak slain
+									provider = { "n", 142436 },	-- Ragebeak
+									coord = { 18.6, 27.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54600, {	-- Rumbling Goliath (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Rumbling Goliath slain
+									provider = { "n", 141620 },	-- Rumbling Goliath
+									coord = { 29.8, 59.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54591, {	-- Rumbling Goliath (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Rumbling Goliath slain
+									provider = { "n", 141620 },	-- Rumbling Goliath
+									coord = { 29.8, 59.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54563, {	-- Ruul Onestone (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Ruul Onestone slain
+									provider = { "n", 142683 },	-- Ruul Onestone
+									coord = { 42.8, 56.4, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54550, {	-- Ruul Onestone (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Ruul Onestone slain
+									provider = { "n", 142683 },	-- Ruul Onestone
+									coord = { 42.8, 56.4, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54562, {	-- Singer (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Singer slain
+									provider = { "n", 142690 },	-- Singer
+									coord = { 51.0, 40.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54546, {	-- Singer (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Singer slain
+									provider = { "n", 142690 },	-- Singer
+									coord = { 51.0, 40.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54624, {	-- Sins of the Syndicate (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Syndicate members slain
+									providers = {
+										{ "n", 142688 },	-- Darbel Montrose
+										{ "n", 142703 },	-- Syndicate Highwayman
+										{ "n", 142705 },	-- Syndicate Pathstalker
+										{ "n", 142690 },	-- Singer
+										{ "n", 142704 },	-- Syndicate Mercenary
+										{ "n", 142729 },	-- Syndicate Harvest Reaper
+										{ "n", 143433 },	-- Syndicate Harvest Shredder
+									},
+								}),
+							},
 						}),
 						q(54617, {	-- Sins of the Syndicate (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Syndicate members slain
+									providers = {
+										{ "n", 142688 },	-- Darbel Montrose
+										{ "n", 142703 },	-- Syndicate Highwayman
+										{ "n", 142705 },	-- Syndicate Pathstalker
+										{ "n", 142690 },	-- Singer
+										{ "n", 142704 },	-- Syndicate Mercenary
+										{ "n", 142729 },	-- Syndicate Harvest Reaper
+										{ "n", 143433 },	-- Syndicate Harvest Shredder
+									},
+								}),
+							},
 						}),
 						q(54599, {	-- Skullripper (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Skullripper slain
+									provider = { "n", 142437 },	-- Skullripper
+									coord = { 56.8, 45.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54592, {	-- Skullripper (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Skullripper slain
+									provider = { "n", 142437 },	-- Skullripper
+									coord = { 56.8, 45.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54615, {	-- The League Will Lose (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 League of Arathor slain
+									providers = {
+										{ "n", 142733 },	-- Arathor Arbalest
+										{ "n", 142735 },	-- Arathor Faithful
+										{ "n", 142739 },	-- Knight-Captain Aldrin <League of Arathor>
+										{ "n", 142734 },	-- Arathor Defender
+										{ "n", 142736 },	-- Arathor Cavalry
+									},
+								}),
+							},
 						}),
 						q(54598, {	-- Thundering Goliath (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Thundering Goliath slain
+									provider = { "n", 141616 },	-- Thundering Goliath
+									coord = { 46.2, 52.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54593, {	-- Thundering Goliath (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Thundering Goliath slain
+									provider = { "n", 141616 },	-- Thundering Goliath
+									coord = { 46.2, 52.2, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54621, {	-- Twice-Exiled (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Elementals slain
+									providers = {
+										{ "n", 141615 },	-- Burning Goliath
+										{ "n", 141620 },	-- Rumbling Goliath
+										{ "n", 141659 },	-- Rumbling Guardian
+										{ "n", 141725 },	-- Burning Exile
+										{ "n", 141616 },	-- Thundering Goliath
+										{ "n", 141648 },	-- Thundering Guardian
+										{ "n", 141663 },	-- Burning Guardian
+										{ "n", 141726 },	-- Cresting Exile
+										{ "n", 141618 },	-- Cresting Goliath
+										{ "n", 141658 },	-- Cresting Guardian
+										{ "n", 141724 },	-- Thundering Exile
+										{ "n", 141727 },	-- Rumbling Exile
+									},
+								}),
+							},
 						}),
 						q(54613, {	-- Twice-Exiled (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Elementals slain
+									providers = {
+										{ "n", 141615 },	-- Burning Goliath
+										{ "n", 141620 },	-- Rumbling Goliath
+										{ "n", 141659 },	-- Rumbling Guardian
+										{ "n", 141725 },	-- Burning Exile
+										{ "n", 141616 },	-- Thundering Goliath
+										{ "n", 141648 },	-- Thundering Guardian
+										{ "n", 141663 },	-- Burning Guardian
+										{ "n", 141726 },	-- Cresting Exile
+										{ "n", 141618 },	-- Cresting Goliath
+										{ "n", 141658 },	-- Cresting Guardian
+										{ "n", 141724 },	-- Thundering Exile
+										{ "n", 141727 },	-- Rumbling Exile
+									},
+								}),
+							},
 						}),
 						q(54597, {	-- Venomarus (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Venomarus slain
+									provider = { "n", 142438 },	-- Venomarus
+									coord = { 57.2, 54.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54594, {	-- Venomarus (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Venomarus slain
+									provider = { "n", 142438 },	-- Venomarus
+									coord = { 57.2, 54.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54625, {	-- Wiping Out the Witherbark (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Witherbark tribe trolls slain
+									providers = {
+										{ "n", 142021 },	-- Witherbark Troll
+										{ "n", 142674 },	-- Witherbark Shadowcaster
+										{ "n", 142680 },	-- Witherbark Troll
+										{ "n", 142696 },	-- Witherbark Raider
+										{ "n", 142595 },	-- Witherbark Berserker
+										{ "n", 142675 },	-- Witherbark Shadow Hunter
+										{ "n", 142681 },	-- Witherbark Witch Doctor
+										{ "n", 142709 },	-- Beastrider Kama
+										{ "n", 142596 },	-- Witherbark Axe Thrower
+										{ "n", 142676 },	-- Witherbark Headhunter
+										{ "n", 142682 },	-- Zalas Witherbark <Warband Leader>
+										{ "n", 142712 },	-- Witherbark Hunter
+									},
+								}),
+							},
 						}),
 						q(54619, {	-- Wiping Out the Witherbark (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/12 Witherbark tribe trolls slain
+									providers = {
+										{ "n", 142021 },	-- Witherbark Troll
+										{ "n", 142674 },	-- Witherbark Shadowcaster
+										{ "n", 142680 },	-- Witherbark Troll
+										{ "n", 142696 },	-- Witherbark Raider
+										{ "n", 142595 },	-- Witherbark Berserker
+										{ "n", 142675 },	-- Witherbark Shadow Hunter
+										{ "n", 142681 },	-- Witherbark Witch Doctor
+										{ "n", 142709 },	-- Beastrider Kama
+										{ "n", 142596 },	-- Witherbark Axe Thrower
+										{ "n", 142676 },	-- Witherbark Headhunter
+										{ "n", 142682 },	-- Zalas Witherbark <Warband Leader>
+										{ "n", 142712 },	-- Witherbark Hunter
+									},
+								}),
+							},
 						}),
 						q(54596, {	-- Yogursa (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Yogursa slain
+									provider = { "n", 142440 },	-- Yogursa
+									coord = { 14.4, 36.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54595, {	-- Yogursa (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Yogursa slain
+									provider = { "n", 142440 },	-- Yogursa
+									coord = { 14.4, 36.8, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54561, {	-- Zalas Witherbark (A)
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Zalas Witherbark slain
+									provider = { "n", 142682 },	-- Zalas Witherbark <Warband Leader>
+									coord = { 62.8, 81.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 						q(54551, {	-- Zalas Witherbark (H)
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Zalas Witherbark slain
+									provider = { "n", 142682 },	-- Zalas Witherbark <Warband Leader>
+									coord = { 62.8, 81.0, ARATHI_HIGHLANDS },
+								}),
+							},
 						}),
 					})),
 					n(WARFRONT_BATTLE_FOR_STROMGARDE, {	-- Completely separate, distinct Warfont scenario
@@ -934,90 +1422,169 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 66.7, 23.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Akunda's Bite
+											provider = { "i", 152507 },	-- Akunda's Bite
+											cr = 133870,	-- Diseased Lasher
+										}),
+									},
 								}),
 								q(53228, {	-- Arathi Donations: Battle Flag: Phalanx Defense
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Battle Flag: Phalanx Defense
+											provider = { "i", 154706 },	-- Battle Flag: Phalanx Defense
+										}),
+									},
 								}),
 								q(53366, {	-- Arathi Donations: Battle Flag: Rallying Swiftness
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Battle Flag: Rallying Swiftness
+											provider = { "i", 154705 },	-- Battle Flag: Rallying Swiftness
+										}),
+									},
 								}),
 								q(53227, {	-- Arathi Donations: Battle Flag: Spirit of Freedom
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Battle Flag: Spirit of Freedom
+											provider = { "i", 154707 },	-- Battle Flag: Spirit of Freedom
+										}),
+									},
 								}),
 								q(53159, {	-- Arathi Donations: Coarse Leather
 									provider = { "n", 142995 },	-- Charlane
 									coord = { 67.2, 29.2, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/60 Coarse Leather
+											provider = { "i", 152541 },	-- Coarse Leather
+										}),
+									},
 								}),
 								q(53217, {	-- Arathi Donations: Coarse Leather Barding
 									provider = { "n", 142995 },	-- Charlane
 									coord = { 67.2, 29.2, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/5 Coarse Leather Barding
+											provider = { "i", 154166 },	-- Coarse Leather Barding
+										}),
+									},
 								}),
 								q(53211, {	-- Arathi Donations: Coastal Healing Potion
 									provider = { "n", 142993 },	-- Chelsea Strand
 									coord = { 66.7, 23.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/10 Coastal Healing Potion
+											provider = { "i", 152494 },	-- Coastal Healing Potion
+										}),
+									},
 								}),
 								q(53213, {	-- Arathi Donations: Coastal Mana Potion
 									provider = { "n", 142993 },	-- Chelsea Strand
 									coord = { 66.7, 23.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/10 Coastal Mana Potion
+											provider = { "i", 152495 },	-- Coastal Mana Potion
+										}),
+									},
 								}),
 								q(53240, {	-- Arathi Donations: Deadly Solstone
 									provider = { "n", 143004 },	-- Larold Kyne
 									coord = { 67.6, 24.1, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Deadly Solstone
+											providers = {
+												{ "i", 153710 },	-- Deadly Solstone
+												{ "o", 281388 },	-- Jani's Stash
+											},
+										}),
+									},
 								}),
 								q(53363, {	-- Arathi Donations: Drums of the Maelstrom
 									provider = { "n", 142995 },	-- Charlane
 									coord = { 67.2, 29.2, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Drums of the Maelstrom
+											provider = { "i", 154167 },	-- Drums of the Maelstrom
+										}),
+									},
 								}),
 								q(53229, {	-- Arathi Donations: Enchant Ring - Seal of Critical Strike
 									provider = { "n", 143007 },	-- Mae Wagglewand
 									coord = { 66.3, 25.1, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Critical Strike
+											provider = { "i", 153438 },	-- Enchant Ring - Seal of Critical Strike
+										}),
+									},
 								}),
 								q(53230, {	-- Arathi Donations: Enchant Ring - Seal of Versatility
 									provider = { "n", 143007 },	-- Mae Wagglewand
 									coord = { 66.3, 25.1, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Versatility
+											provider = { "i", 153441 },	-- Enchant Ring - Seal of Versatility
+										}),
+									},
 								}),
 								q(53234, {	-- Arathi Donations: F.R.I.E.D.
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 F.R.I.E.D.
+											provider = { "i", 153490 },	-- F.R.I.E.D.
+										}),
+									},
 								}),
 								q(53233, {	-- Arathi Donations: Frost-Laced Ammunition
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Frost-Laced Ammunition
+											provider = { "i", 158377 },	-- Frost-Laced Ammunition
+										}),
+									},
 								}),
 								q(53231, {	-- Arathi Donations: Gloom Dust
 									provider = { "n", 143007 },	-- Mae Wagglewand
 									coord = { 66.3, 25.1, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Gloom Dust
+											provider = { "i", 152875 },	-- Gloom Dust
+										}),
+									},
 								}),
 								q(53265, {	-- Arathi Donations: Gold
 									provider = { "n", 142685 },	-- Paymaster Vauldren
@@ -1030,54 +1597,104 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 67.0, 27.2, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/40 Great Sea Catfish
+											provider = { "i", 152547 },	-- Great Sea Catfish
+											crs = {
+												152274,	-- Bloodfin Murloc
+												152883,	-- Zanj'ir Myrmidon
+												154285,	-- Vengeful Highborne
+											},
+										}),
+									},
 								}),
 								q(53223, {	-- Arathi Donations: Grilled Catfish
 									provider = { "n", 142997 },	-- Senedras
 									coord = { 67.0, 27.2, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/5 Grilled Catfish
+											provider = { "i", 154889 },	-- Grilled Catfish
+										}),
+									},
 								}),
 								q(53232, {	-- Arathi Donations: Incendiary Ammunition
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Incendiary Ammunition
+											provider = { "i", 158203 },	-- Incendiary Ammunition
+										}),
+									},
 								}),
 								q(53361, {	-- Arathi Donations: Meaty Haunch
 									provider = { "n", 142997 },	-- Senedras
 									coord = { 67.0, 27.2, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Meaty Haunch
+											provider = { "i", 154898 },	-- Meaty Haunch
+										}),
+									},
 								}),
 								q(53218, {	-- Arathi Donations: Monel-Hardened Hoofplates
 									provider = { "n", 142994 },	-- Brandal Darkbeard
 									coord = { 66.0, 28.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Monel-Hardened Hoofplates
+											provider = { "i", 152812 },	-- Monel-Hardened Hoofplates
+										}),
+									},
 								}),
 								q(53219, {	-- Arathi Donations: Monel-Hardened Stirrups
 									provider = { "n", 142994 },	-- Brandal Darkbeard
 									coord = { 66.0, 28.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Monel-Hardened Stirrups
+											provider = { "i", 152813 },	-- Monel-Hardened Stirrups
+										}),
+									},
 								}),
 								q(53205, {	-- Arathi Donations: Monelite Ore
 									provider = { "n", 142994 },	-- Brandal Darkbeard
 									coord = { 66.0, 28.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Monelite Ore
+											provider = { "i", 152512 },	-- Monelite Ore
+										}),
+									},
 								}),
 								q(53368, {	-- Arathi Donations: Organic Discombobulation Grenade
 									provider = { "n", 143008 },	-- Norber Togglesprocket
 									coord = { 66.3, 25.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 Organic Discombobulation Grenade
+											provider = { "i", 153487 },	-- Organic Discombobulation Grenade
+										}),
+									},
 								}),
 								q(53224, {	-- Arathi Donations: Seasoned Loins
 									provider = { "n", 142997 },	-- Senedras
 									coord = { 67.0, 27.2, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Seasoned Loins
+											provider = { "i", 154891 },	-- Seasoned Loins
+										}),
+									},
 								}),
 								q(53216, {	-- Arathi Donations: Shimmerscale
 									provider = { "n", 142995 },	-- Charlane
@@ -1090,24 +1707,54 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 66.7, 23.5, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Steelskin Potion
+											provider = { "i", 152557 },	-- Steelskin Potion
+										}),
+									},
 								}),
 								q(53239, {	-- Arathi Donations: Straddling Viridium
 									provider = { "n", 143004 },	-- Larold Kyne
 									coord = { 67.6, 24.1, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/15 Straddling Viridium
+											provider = { "i", 153715 },	-- Straddling Viridium
+										}),
+									},
 								}),
 								q(53226, {	-- Arathi Donations: Tidespray Linen
 									provider = { "n", 142998 },	-- Faella
 									coord = { 67.1, 27.9, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/40 Tidespray Linen
+											providers = {
+												{ "i", 152576 },	-- Tidespray Linen
+												{ "o", 205098 },	-- Ball and Chain
+												{ "o", 208002 },	-- Goblin Teleporter
+												{ "o", 281485 },	-- Stormsong Mead
+											},
+											coords = {
+												{ 37.5, 38.4, BORALUS },
+												{ 28.2, 66.6, BORALUS },
+												{ 64.9, 83.7, BORALUS },
+											},
+										}),
+									},
 								}),
 								q(53238, {	-- Arathi Donations: Versatile Kyanite
 									provider = { "n", 143004 },	-- Larold Kyne
 									coord = { 67.6, 24.1, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Versatile Kyanite
+											provider = { "i", 153712 },	-- Versatile Kyanite
+										}),
+									},
 								}),
 								q(53334, {	-- Arathi Donations: War Resources
 									provider = { "n", 142700 },	-- Quartermaster Peregrin
@@ -1120,18 +1767,33 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 67.5, 23.8, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 War-Scroll of Battle Shout
+											provider = { "i", 158202 },	-- War-Scroll of Battle Shout
+										}),
+									},
 								}),
 								q(53236, {	-- Arathi Donations: War-Scroll of Fortitude
 									provider = { "n", 143005 },	-- Liao
 									coord = { 67.5, 23.8, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 War-Scroll of Fortitude
+											provider = { "i", 158204 },	-- War-Scroll of Fortitude
+										}),
+									},
 								}),
 								q(53235, {	-- Arathi Donations: War-Scroll of Intellect
 									provider = { "n", 143005 },	-- Liao
 									coord = { 67.5, 23.8, BORALUS },
 									races = ALLIANCE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 War-Scroll of Intellect
+											provider = { "i", 158201 },	-- War-Scroll of Intellect
+										}),
+									},
 								}),
 
 								q(56136, {	-- Heroic Warfront: The Battle For Stromgarde [Tier 3]
@@ -1141,6 +1803,9 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									_drop = { "g" },	-- bnet api has horde box
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Boralus
+											provider = { "n", 140552 },	-- War Table
+										}),
 										i(169197, {	-- Warfronts Equipment Cache
 											n(BACK, {
 												sym = GenerateRewardsSymlinkForModID(FACTION_HEADER_ALLIANCE, 23, BACK),
@@ -1175,6 +1840,12 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 65.89, 26.03, BORALUS },
 									races = ALLIANCE_ONLY,
 									lockCriteria = {1,"questID", 53206},	-- Battle for Stromgarde unlock flag (A)
+									groups = {
+										objective(1, {	-- 0/1 Yvera Dawnwing slain
+											provider = { "n", 143380 },	-- Yvera Dawnwing <Portal Trainer>
+											coord = { 66.4, 24.8, BORALUS },
+										}),
+									},
 								}),
 								q(53414, {	-- Warfront: The Battle For Stromgarde [Tier 3]
 									provider = { "n", 142721 },	-- Ralston Karn <Recruitment Officer>
@@ -1183,6 +1854,9 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									_drop = { "g" },	-- bnet api has horde box
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Boralus
+											provider = { "n", 140552 },	-- War Table
+										}),
 										i(164578, {	-- Warfronts Equipment Cache
 											modID = 6,
 											groups = {
@@ -1212,90 +1886,174 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.2, 95.5, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Akunda's Bite
+											provider = { "i", 152507 },	-- Akunda's Bite
+											cr = 133870,	-- Diseased Lasher
+										}),
+									},
 								}),
 								q(53248, {	-- Arathi Donations: Battle Flag: Phalanx Defense
 									provider = { "n", 142975 },	-- Seamstress Vessa
 									coord = { 52.5, 93.3, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Battle Flag: Phalanx Defense
+											provider = { "i", 154706 },	-- Battle Flag: Phalanx Defense
+										}),
+									},
 								}),
 								q(53365, {	-- Arathi Donations: Battle Flag: Rallying Swiftness
 									provider = { "n", 142975 },	-- Seamstress Vessa
 									coord = { 52.5, 93.3, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Battle Flag: Rallying Swiftness
+											provider = { "i", 154705 },	-- Battle Flag: Rallying Swiftness
+										}),
+									},
 								}),
 								q(53247, {	-- Arathi Donations: Battle Flag: Spirit of Freedom
 									provider = { "n", 142975 },	-- Seamstress Vessa
 									coord = { 52.5, 93.3, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Battle Flag: Spirit of Freedom
+											provider = { "i", 154707 },	-- Battle Flag: Spirit of Freedom
+										}),
+									},
 								}),
 								q(52928, {	-- Arathi Donations: Coarse Leather
 									provider = { "n", 142970 },	-- Kuma Longhoof
 									coord = { 53.4, 92.6, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/60 Coarse Leather
+											provider = { "i", 152541 },	-- Coarse Leather
+											crs = {
+												130256,	-- Amani Bear
+												130257,	-- Amani Battle Bear
+												136796,	-- Smuggled Crawg
+											},
+										}),
+									},
 								}),
 								q(53243, {	-- Arathi Donations: Coarse Leather Barding
 									provider = { "n", 142970 },	-- Kuma Longhoof
 									coord = { 53.4, 92.6, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/5 Coarse Leather Barding
+											provider = { "i", 154166 },	-- Coarse Leather Barding
+										}),
+									},
 								}),
 								q(53242, {	-- Arathi Donations: Coastal Healing Potion
 									provider = { "n", 142159 },	-- Zen'kin
 									coord = { 51.2, 95.5, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/10 Coastal Healing Potion
+											provider = { "i", 152494 },	-- Coastal Healing Potion
+										}),
+									},
 								}),
 								q(53241, {	-- Arathi Donations: Coastal Mana Potion
 									provider = { "n", 142159 },	-- Zen'kin
 									coord = { 51.2, 95.5, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/10 Coastal Mana Potion
+											provider = { "i", 152495 },	-- Coastal Mana Potion
+										}),
+									},
 								}),
 								q(53256, {	-- Arathi Donations: Deadly Solstone
 									provider = { "n", 142977 },	-- Meredith Swane
 									coord = { 51.9, 93.1, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Deadly Solstone
+											providers = {
+												{ "i", 153710 },	-- Deadly Solstone
+												{ "o", 281388 },	-- Jani's Stash
+											},
+										}),
+									},
 								}),
 								q(53364, {	-- Arathi Donations: Drums of the Maelstrom
 									provider = { "n", 142970 },	-- Kuma Longhoof
 									coord = { 53.4, 92.6, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Drums of the Maelstrom
+											provider = { "i", 154167 },	-- Drums of the Maelstrom
+										}),
+									},
 								}),
 								q(53254, {	-- Arathi Donations: Enchant Ring - Seal of Critical Strike
 									provider = { "n", 142992 },	-- Uma'wi
 									coord = { 52.7, 93.3, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Critical Strike
+											provider = { "i", 153438 },	-- Enchant Ring - Seal of Critical Strike
+										}),
+									},
 								}),
 								q(53253, {	-- Arathi Donations: Enchant Ring - Seal of Versatility
 									provider = { "n", 142992 },	-- Uma'wi
 									coord = { 52.7, 93.3, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Enchant Ring - Seal of Versatility
+											provider = { "i", 153441 },	-- Enchant Ring - Seal of Versatility
+										}),
+									},
 								}),
 								q(53259, {	-- Arathi Donations: F.R.I.E.D.
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 F.R.I.E.D.
+											provider = { "i", 153490 },	-- F.R.I.E.D.
+										}),
+									},
 								}),
 								q(53261, {	-- Arathi Donations: Frost-Laced Ammunition
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Frost-Laced Ammunition
+											provider = { "i", 158377 },	-- Frost-Laced Ammunition
+										}),
+									},
 								}),
 								q(53255, {	-- Arathi Donations: Gloom Dust
 									provider = { "n", 142992 },	-- Uma'wi
 									coord = { 52.7, 93.3, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Gloom Dust
+											provider = { "i", 152875 },	-- Gloom Dust
+										}),
+									},
 								}),
 								q(52930, {	-- Arathi Donations: Gold
 									provider = { "n", 142157 },	-- Paymaster Grintooth
@@ -1308,54 +2066,111 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 53.8, 94.4, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/40 Great Sea Catfish
+											provider = { "i", 152547 },	-- Great Sea Catfish
+											crs = {
+												152274,	-- Bloodfin Murloc
+												152883,	-- Zanj'ir Myrmidon
+												154285,	-- Vengeful Highborne
+											},
+										}),
+									},
 								}),
 								q(53263, {	-- Arathi Donations: Grilled Catfish
 									provider = { "n", 142973 },	-- Mai-Lu
 									coord = { 53.8, 94.4, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/5 Grilled Catfish
+											provider = { "i", 154889 },	-- Grilled Catfish
+										}),
+									},
 								}),
 								q(53260, {	-- Arathi Donations: Incendiary Ammunition
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Incendiary Ammunition
+											provider = { "i", 158203 },	-- Incendiary Ammunition
+										}),
+									},
 								}),
 								q(53362, {	-- Arathi Donations: Meaty Haunch
 									provider = { "n", 142973 },	-- Mai-Lu
 									coord = { 53.8, 94.4, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Meaty Haunch
+											provider = { "i", 154898 },	-- Meaty Haunch
+											crs = {
+												130229,	-- Glasshide Basilisk
+												130256,	-- Amani Bear
+												130257,	-- Amani Battle Bear
+												130754,	-- Muddy Riverbeast
+												136796,	-- Smuggled Crawg
+											},
+										}),
+									},
 								}),
 								q(53245, {	-- Arathi Donations: Monel-Hardened Hoofplates
 									provider = { "n", 142969 },	-- Logarr
 									coord = { 52.6, 94.8, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Monel-Hardened Hoofplates
+											provider = { "i", 152812 },	-- Monel-Hardened Hoofplates
+										}),
+									},
 								}),
 								q(53246, {	-- Arathi Donations: Monel-Hardened Stirrups
 									provider = { "n", 142969 },	-- Logarr
 									coord = { 52.6, 94.8, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Monel-Hardened Stirrups
+											provider = { "i", 152813 },	-- Monel-Hardened Stirrups
+										}),
+									},
 								}),
 								q(52929, {	-- Arathi Donations: Monelite Ore
 									provider = { "n", 142969 },	-- Logarr
 									coord = { 52.6, 94.8, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Monelite Ore
+											provider = { "i", 152512 },	-- Monelite Ore
+										}),
+									},
 								}),
 								q(53367, {	-- Arathi Donations: Organic Discombobulation Grenade
 									provider = { "n", 142983 },	-- Swizzle Fizzcrank
 									coord = { 53.0, 94.8, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 Organic Discombobulation Grenade
+											provider = { "i", 153487 },	-- Organic Discombobulation Grenade
+										}),
+									},
 								}),
 								q(53262, {	-- Arathi Donations: Seasoned Loins
 									provider = { "n", 142973 },	-- Mai-Lu
 									coord = { 53.8, 94.4, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Seasoned Loins
+											provider = { "i", 154891 },	-- Seasoned Loins
+										}),
+									},
 								}),
 								q(53244, {	-- Arathi Donations: Shimmerscale
 									provider = { "n", 142970 },	-- Kuma Longhoof
@@ -1368,24 +2183,56 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.2, 95.5, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/2 Steelskin Potion
+											provider = { "i", 152557 },	-- Steelskin Potion
+										}),
+									},
 								}),
 								q(53258, {	-- Arathi Donations: Straddling Viridium
 									provider = { "n", 142977 },	-- Meredith Swane
 									coord = { 51.9, 93.1, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/15 Straddling Viridium
+											provider = { "i", 153715 },	-- Straddling Viridium
+										}),
+									},
 								}),
 								q(53249, {	-- Arathi Donations: Tidespray Linen
 									provider = { "n", 142975 },	-- Seamstress Vessa
 									coord = { 52.5, 93.3, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/40 Tidespray Linen
+											providers = {
+												{ "i", 152576 },	-- Tidespray Linen
+												{ "o", 268897 },	-- Ancient Gong
+												{ "o", 290129 },	-- War Supply Crate
+												{ "o", 293876 },	-- Idol of Gonk
+												{ "o", 293878 },	-- Greater Idol of Gonk
+											},
+											coords = {
+												{ 56.2, 87.3, DAZARALOR },
+												{ 51.3, 68.7, DAZARALOR },
+												{ 50.4, 11.3, DAZARALOR },
+												{ 50.5, 12.4, DAZARALOR },
+											},
+										}),
+									},
 								}),
 								q(53257, {	-- Arathi Donations: Versatile Kyanite
 									provider = { "n", 142977 },	-- Meredith Swane
 									coord = { 51.9, 93.1, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/20 Versatile Kyanite
+											provider = { "i", 153712 },	-- Versatile Kyanite
+										}),
+									},
 								}),
 								q(53335, {	-- Arathi Donations: War Resources
 									provider = { "n", 142158 },	-- Quartermaster Rauka
@@ -1398,18 +2245,33 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 53.6, 92.1, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 War-Scroll of Battle Shout
+											provider = { "i", 158202 },	-- War-Scroll of Battle Shout
+										}),
+									},
 								}),
 								q(53250, {	-- Arathi Donations: War-Scroll of Fortitude
 									provider = { "n", 142981 },	-- Merill Redgrave
 									coord = { 53.6, 92.1, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 War-Scroll of Fortitude
+											provider = { "i", 158204 },	-- War-Scroll of Fortitude
+										}),
+									},
 								}),
 								q(53252, {	-- Arathi Donations: War-Scroll of Intellect
 									provider = { "n", 142981 },	-- Merill Redgrave
 									coord = { 53.6, 92.1, DAZARALOR },
 									races = HORDE_ONLY,
 									isWeekly = true,
+									groups = {
+										objective(1, {	-- 0/3 War-Scroll of Intellect
+											provider = { "i", 158201 },	-- War-Scroll of Intellect
+										}),
+									},
 								}),
 								q(56137, {	-- Heroic Warfront: The Battle For Stromgarde [Tier 3]
 									sourceQuests = { 53212 },	-- Back to Zuldazar
@@ -1418,6 +2280,9 @@ root(ROOTS.ExpansionFeatures,
 									races = HORDE_ONLY,
 									isWeekly = true,
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Zuldazar
+											provider = { "n", 131752 },	-- War Table
+										}),
 										i(169196, {	-- Warfronts Equipment Cache
 											n(BACK, {
 												sym = GenerateRewardsSymlinkForModID(FACTION_HEADER_HORDE, 23, BACK),
@@ -1456,6 +2321,12 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 52.9, 94.4, DAZARALOR },
 									races = HORDE_ONLY,
 									lockCriteria = {1,"questID", 53220},	-- Battle for Stromgarde unlock flag
+									groups = {
+										objective(1, {	-- 0/1 Druza Netherfang slain
+											provider = { "n", 143388 },	-- Druza Netherfang <Portal Trainer>
+											coord = { 51.8, 94.4, DAZARALOR },
+										}),
+									},
 								}),
 								q(53416, {	-- Warfront: The Battle For Stromgarde [Tier 3]
 									sourceQuest = 53212,	-- Back to Zuldazar
@@ -1464,6 +2335,9 @@ root(ROOTS.ExpansionFeatures,
 									races = HORDE_ONLY,
 									isWeekly = true,
 									groups = {
+										objective(1, {	-- 0/1 View the War Table in Zuldazar
+											provider = { "n", 131752 },	-- War Table
+										}),
 										i(164577, {	-- Warfronts Equipment Cache
 											modID = 6,
 											groups = {
@@ -1501,6 +2375,12 @@ root(ROOTS.ExpansionFeatures,
 									races = ALLIANCE_ONLY,
 									lockCriteria = {1,"questID", 53206},	-- Battle for Stromgarde unlock flag (A)
 									isBreadcrumb = true,
+									groups = {
+										objective(1, {	-- 0/1 Yvera Dawnwing slain
+											provider = { "n", 143172 },	-- Yvera Dawnwing <Portal Trainer>
+											coord = { 21.6, 64.8, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(53212, {	-- Back to Zuldazar
 									sourceQuest = 53210,	-- Touring the Front
@@ -1509,6 +2389,12 @@ root(ROOTS.ExpansionFeatures,
 									races = HORDE_ONLY,
 									lockCriteria = {1,"questID", 53220},	-- Battle for Stromgarde unlock flag
 									isBreadcrumb = true,
+									groups = {
+										objective(1, {	-- 0/1 Druza Netherfang slain
+											provider = { "n", 143381 },	-- Druza Netherfang <Portal Trainer>
+											coord = { 27.2, 29.8, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(53153, {	-- Death to the Defilers
 									sourceQuest = 53198,	-- Back to Boralus
@@ -1522,6 +2408,15 @@ root(ROOTS.ExpansionFeatures,
 									u = REMOVED_FROM_GAME,
 									_drop = { "g" },	-- bnet api has horde box
 									groups = {
+										objective(1, {	-- 0/20 Defilers slain
+											providers = {
+												{ "n", 142730 },	-- Defiler Arbalest
+												{ "n", 142732 },	-- Defiler Shadow Priest
+												{ "n", 142741 },	-- Doomrider Helgrim <The Defilers>
+												{ "n", 142731 },	-- Defiler Footman
+												{ "n", 142737 },	-- Defiler Cavalry
+											},
+										}),
 										-- #if BEFORE SL
 										-- this is distorting actual live rewards
 										i(164578, {	-- Warfronts Equipment Cache (A)
@@ -1538,6 +2433,20 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 19.26, 61.77, ARATHI_HIGHLANDS },
 									races = ALLIANCE_ONLY,
 									lockCriteria = {1,"questID", 53206},	-- Battle for Stromgarde unlock flag (A)
+									groups = {
+										objective(1, {	-- 0/1 Check on Foreman Tully
+											provider = { "n", 143318 },	-- Foreman Tully
+											coord = { 27.4, 56.8, ARATHI_HIGHLANDS },
+										}),
+										objective(2, {	-- 0/1 Check on Lumbering Leo
+											provider = { "n", 143321 },	-- Lumbering Leo
+											coord = { 12.0, 52.2, ARATHI_HIGHLANDS },
+										}),
+										objective(3, {	-- 0/1 View the battleground with Grayson Bell
+											provider = { "n", 142008 },	-- Grayson Bell <Gryphon Master>
+											coord = { 18.2, 67.8, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(53210, {	-- Touring the Front (H)
 									sourceQuest = 53208,	-- To The Front
@@ -1545,12 +2454,35 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 26.1, 35.5, ARATHI_HIGHLANDS },
 									races = HORDE_ONLY,
 									lockCriteria = {1,"questID", 53220},	-- Battle for Stromgarde unlock flag
+									groups = {
+										objective(1, {	-- 0/1 Check on Foreman Drogg
+											provider = { "n", 143372 },	-- Foreman Drogg
+											coord = { 33.2, 36.4, ARATHI_HIGHLANDS },
+										}),
+										objective(2, {	-- 0/1 Check on Graul
+											provider = { "n", 143373 },	-- Graul <Mill Foreman>
+											coord = { 21.0, 25.8, ARATHI_HIGHLANDS },
+										}),
+										objective(3, {	-- 0/1 View the battleground with Flightgineer Krazzle
+											provider = { "n", 143323 },	-- Flightgineer Krazzle <Flight Master>
+											coord = { 26.0, 36.0, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(53154, {	-- The League Will Lose [Horde]
 									races = HORDE_ONLY,
 									repeatable = true,
 									u = REMOVED_FROM_GAME,
 									groups = {
+										objective(1, {	-- 0/20 League of Arathor slain
+											providers = {
+												{ "n", 142733 },	-- Arathor Arbalest
+												{ "n", 142735 },	-- Arathor Faithful
+												{ "n", 142739 },	-- Knight-Captain Aldrin <League of Arathor>
+												{ "n", 142734 },	-- Arathor Defender
+												{ "n", 142736 },	-- Arathor Cavalry
+											},
+										}),
 										-- #if BEFORE SL
 										-- this is distorting actual live rewards
 										i(164577, {	-- Warfronts Equipment Cache (H)
@@ -1575,43 +2507,91 @@ root(ROOTS.ExpansionFeatures,
 								}),
 								q(53677, {	-- Beasts of Newstead
 									races = ALLIANCE_ONLY,
+									groups = {
+										objective(1, {	-- 0/1 See what Vindicator Banra has to offer
+											provider = { "n", 143139 },	-- Vindicator Banra
+											coord = { 41.6, 40.4, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(53670, {	-- Beasts of Newstead
 									races = HORDE_ONLY,
+									groups = {
+										objective(1, {	-- 0/1 See what Kodo Rider Tanauk has to offer
+											provider = { "n", 134209 },	-- Kodo Rider Tanauk
+											coord = { 41.6, 40.4, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(47283, {	-- Chop, Chop
 									races = HORDE_ONLY,
-									qis = {
-										156531,	-- Freshly-Chopped Wood (QI!)
-										156514,	-- Sturdy Axe (QI!)
+									groups = {
+										objective(1, {	-- 0/1 Sturdy Axe
+											providers = {
+												{ "i", 156514 },	-- Sturdy Axe
+												{ "o", 279749 },	-- Sturdy Axe
+											},
+										}),
+										objective(3, {	-- 0/5 Freshly-Chopped Wood
+											providers = {
+												{ "i", 156531 },	-- Freshly-Chopped Wood
+												{ "o", 279752 },	-- Pile of Wood
+											},
+										}),
 									},
 								}),
 								q(52118, {	-- Cutting Out the Competition
 									qg = 139446,	-- Lumbering Leo
 									coord = { 36.5, 59.6, 1044 },	-- Arathi Highlands
 									races = ALLIANCE_ONLY,
-									qis = {
-										156531,	-- Freshly-Chopped Wood (QI!)
-										161130,	-- Sturdy Axe (QI!)
+									groups = {
+										objective(1, {	-- 0/1 Sturdy Axe
+											providers = {
+												{ "i", 161130 },	-- Sturdy Axe
+												{ "o", 279749 },	-- Sturdy Axe
+											},
+										}),
+										objective(3, {	-- 0/5 Freshly-Chopped Wood
+											providers = {
+												{ "i", 156531 },	-- Freshly-Chopped Wood
+												{ "o", 279752 },	-- Pile of Wood
+											},
+										}),
 									},
 								}),
 								q(53678, {	-- Establishing a Connection
 									races = ALLIANCE_ONLY,
-									qi = 164622,	-- Grayson's Note (QI!)
+									groups = {
+										objective(1, {	-- 0/1 Flight taken to Stromgarde Keep
+											provider = { "i", 164622 },	-- Grayson's Note
+										}),
+									},
 								}),
 								q(53668, {	-- Flightgineer's Network
 									races = HORDE_ONLY,
-									qi = 164598,	-- Krazzle's Scribbled Note (QI!)
+									groups = {
+										objective(1, {	-- 0/1 Flight taken to Ar'gorok
+											provider = { "i", 164598 },	-- Krazzle's Scribbled Note
+										}),
+									},
 								}),
 								q(52439, {	-- Iron Stores
 									races = ALLIANCE_ONLY,
-									qi = 159728,	-- Heavy Iron Key (QI!)
+									groups = {
+										objective(1, {	-- 0/1 Iron Stores accessed
+											provider = { "i", 159728 },	-- Heavy Iron Key
+										}),
+									},
 								}),
 								q(51082, {	-- Iron Stores
 									qg = 131750,	-- Lug'ruk
 									coord = { 61.4, 25.6, 943 },
 									races = HORDE_ONLY,
-									qi = 159728,	-- Heavy Iron Key (QI!)
+									groups = {
+										objective(1, {	-- 0/1 Iron Stores accessed
+											provider = { "i", 159728 },	-- Heavy Iron Key
+										}),
+									},
 								}),
 								q(53672, {	-- Ready for Battle
 									qg = 139727,	-- Sergeant Matthew Walker
@@ -1637,9 +2617,21 @@ root(ROOTS.ExpansionFeatures,
 									qg = 144612,	-- Arcanist Ilira
 									coord = { 69.5, 47.6, 943 },
 									races = HORDE_ONLY,
+									groups = {
+										objective(1, {	-- 0/1 See what Kraga Tidefury has to offer
+											provider = { "n", 124459 },	-- Kraga Tidefury
+											coord = { 67.2, 47.4, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(53676, {	-- The Circle's Power
 									races = ALLIANCE_ONLY,
+									groups = {
+										objective(1, {	-- 0/1 See what Justine Frost has to offer
+											provider = { "n", 139479 },	-- Justine Frost
+											coord = { 67.2, 47.4, ARATHI_HIGHLANDS },
+										}),
+									},
 								}),
 								q(53675, {	-- Welcome to the Workshop
 									races = ALLIANCE_ONLY,

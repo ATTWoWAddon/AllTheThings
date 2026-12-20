@@ -98,6 +98,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							91071,	-- Trader Joseph
 						},
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Trader Roused
+								provider = { "i", 118418 },	-- Mug of Rousing Coffee
+							}),
+						},
 					}),
 					q(37062, {	-- Tricks of the Trade
 						qgs = {
@@ -115,6 +120,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							91070,	-- Fayla Fairfeather
 						},
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Trader Roused
+								provider = { "i", 118418 },	-- Mug of Rousing Coffee
+							}),
+						},
 					}),
 				}),
 				n(VENDORS, {

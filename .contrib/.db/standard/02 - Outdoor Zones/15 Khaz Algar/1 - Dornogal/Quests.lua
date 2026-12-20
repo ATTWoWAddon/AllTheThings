@@ -9,7 +9,12 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			qg = 223533,	-- Custodian Khubon
 			coord = { 49.8, 54.1, DORNOGAL },
 			timeline = { ADDED_11_0_2, REMOVED_11_1_0_SEASONSTART },
-			groups = { i(211297) },	-- Fractured Spark of Omens
+			groups = {
+				objective(1, {	-- 0/1 Fractured Spark of Omens
+					provider = { "i", 211297 },	-- Fractured Spark of Omens
+				}),
+				i(211297),	-- Fractured Spark of Omens
+			},
 		}),
 		q(82042, {	-- The Better Part of Valorstones
 			provider = { "n", 219226 },	-- Vaskarn
@@ -35,7 +40,12 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			qg = 223533,	-- Custodian Khubon
 			coord = { 49.8, 54.1, DORNOGAL },
 			timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0 },
-			groups = { i(230905) },	-- Fractured Spark of Fortunes
+			groups = {
+				objective(1, {	-- 0/1 Fractured Spark of Fortunes
+					provider = { "i", 230905 },	-- Fractured Spark of Fortunes
+				}),
+				i(230905),	-- Fractured Spark of Fortunes
+			},
 		}),
 		q(90660, {	-- A Golden Circumstance
 			sourceQuest = 86369,	-- A Sparkling Fortune
@@ -122,7 +132,9 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			provider = { "n", 229336 },	-- Overseer Hyggred
 			coord = { 52.1, 45.5, DORNOGAL },
 			groups = {
-				i(228378),	-- Pristine Council's Seal (QI!)
+				objective(1, {	-- 0/1 Pristine Council's Seal
+					provider = { "i", 228378 },	-- Pristine Council's Seal
+				}),
 			},
 		}),
 		q(82296, {	-- The Power of Creation
@@ -139,6 +151,12 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			-- breadcrumb to the lvl 80 campaign, test if locked when skipped
 			provider = { "n", 206017 },	-- Brann Bronzebeard
 			coord = { 47.4, 44.4, DORNOGAL },
+			groups = {
+				objective(1, {	-- 0/1 Speak to Moira
+					provider = { "n", 216149 },	-- Moira Thaurissan <Queen of the Dark Iron>
+					coord = { 36.0, 80.2, DORNOGAL },
+				}),
+			},
 		}),
 		q(84365, {	-- Something on the Horizon
 			-- sourceQuests = { 83621 },	-- HQT (I'm not sure if there any other way to get it)
@@ -149,6 +167,11 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			-- sourceQuests = { 83621 },	-- HQT (I'm not sure if there any other way to get it)
 			provider = { "n", 206017 },	-- Brann Bronzebeard
 			coord = { 47.4, 44.4, DORNOGAL },
+			groups = {
+				objective(1, {	-- 0/1 Zone chosen from Scouting Map
+					provider = { "n", 227038 },	-- Scouting Map
+				}),
+			},
 		}),
 		q(83552, {	-- Azj-Kahet
 			-- sourceQuests = { 83621 },
@@ -204,6 +227,11 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 			provider = { "n", 226623 },	-- Biergoth
 			coord = { 46.6, 48.2, DORNOGAL },
 			timeline = { ADDED_11_1_0 },
+			groups = {
+				objective(1, {	-- 0/1 Geezle Gigazap defeated
+					provider = { "n", 226404 },	-- Geezle Gigazap
+				}),
+			},
 		}),
 		q(83458, {	-- Priory of the Sacred Flame
 			provider = { "n", 226623 },	-- Biergoth

@@ -12,6 +12,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					sourceQuests = { 79354 },	-- The Machine Speakers
 					provider = { "n", 225533 },	-- Therkan
 					coord = { 47.3, 31.6, THE_RINGING_DEEPS },
+					groups = {
+						objective(1, {	-- 0/4 Diagnostics Collected
+							provider = { "o", 452513 },	-- Diagnostic Console
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

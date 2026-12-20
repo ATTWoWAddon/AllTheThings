@@ -162,7 +162,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				})),
 				q(7507, {	-- Nostro's Compendium
 					description = "You get this quest by looting Nostro's Compendium from bosses in Dire Maul.\n\nYou can also buy it on the Auction House for a hefty price!",
-					provider = { "i", 18401 },	-- Nostro's Compendium of Dragon Slaying
+					qs = 18401,	-- Nostro's Compendium of Dragon Slaying (QS!)
 					timeline = { REMOVED_3_3_0 },
 					maps = { DIRE_MAUL },
 					classes = { WARRIOR, PALADIN },
@@ -324,13 +324,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(7495, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Victory for the Alliance
-					provider = { "i", 18423 },	-- Head of Onyxia (A)
+					qs = 18423,	-- Head of Onyxia (A) (QS!)
 					maps = { STORMWIND_CITY },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(60, 60, 30),
 				})),
 				q(7490, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Victory for the Horde
-					provider = { "i", 18422 },	-- Head of Onyxia (H)
+					qs = 18422,	-- Head of Onyxia (H) (QS!)
 					maps = { ORGRIMMAR },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(60, 60, 30),

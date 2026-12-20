@@ -90,11 +90,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 98519 },	-- Initiate Da-Nel
 							maps = { LEGION_DALARAN },
 							-- Available, last check: 8.3
+							groups = {
+								objective(2, {	-- 0/1 Travel to Peak of Serenity by Zen Pilgrimage or Dalaran portal
+									provider = { "n", 98514 },	-- Pilgrimage
+								}),
+								objective(3, {	-- 0/1 Speak with Master Hight
+									provider = { "n", 97778 },	-- Master Hight <Grand Master>
+									coord = { 48.6, 43.2, KUN_LAI_SUMMIT },
+								}),
+							},
 						}),
 						q(40236, {	-- The Dawning Light
 							sourceQuests = { 12103 },	-- Before The Storm
 							provider = { "n", 99181 },	-- Fearsome Jang
 							coord = { 51.3, 54.4, THE_WANDERING_ISLE },
+							groups = {
+								objective(1, {	-- 0/1 Accompany Fearsome Jang
+									provider = { "n", 99181 },	-- Fearsome Jang <Senior Master Tiger>
+									coord = { 51.2, 54.4, THE_WANDERING_ISLE_STARTING_ZONE },
+								}),
+							},
 						}),
 						-- Artifact
 						q(40636, {	-- Prepare To Strike
@@ -122,14 +137,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuestNumRequired = 1,
 								provider = { "n", 100438 },	-- Iron-Body Ponshu
 								coord = { 51.4, 48.5, THE_WANDERING_ISLE },
+								groups = {
+									objective(1, {	-- 0/1 Speak with Tak-Tak
+										provider = { "n", 101880 },	-- Tak-Tak
+										coord = { 45.0, 25.0, THE_JADE_FOREST },
+									}),
+								},
 							}),
 							q(42768, {	-- The Riddle of Purity
 								sourceQuests = { 42762 },	-- The Wanderer's Companion
 								provider = { "n", 108700 },	-- The Monkey King
 								coord = { 41.6, 27.4, THE_JADE_FOREST },
+								qi = 173703,	-- Purity Jug (PQI!)
 								groups = {
-									i(138477),	-- Pure Water Core (QI!)
-									i(173703),	-- Purity Jug (QI!)
+									objective(1, {	-- 0/1 Pure Water Core
+										provider = { "i", 138477 },	-- Pure Water Core
+										coord = { 63.0, 26.0, VALLEY_OF_THE_FOUR_WINDS },
+										cr = 108848,	-- Water Spirit
+									}),
 								},
 							}),
 							q(42766, {	-- The Riddle of the Barrel
@@ -137,9 +162,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								provider = { "n", 108700 },	-- The Monkey King
 								coord = { 41.6, 27.4, THE_JADE_FOREST },
 								groups = {
-									o(251337, {	-- Barrel of Odd Smelling Brew
+									objective(1, {	-- 0/1 Odd Smelling Brew
+										providers = {
+											{ "i", 138624 },	-- Odd Smelling Brew
+											{ "o", 251337 },	-- Barrel of Odd Smelling Brew
+										},
 										coord = { 51.5, 64.5, VALLEY_OF_THE_FOUR_WINDS },
-										groups = { i(138624) },	-- Odd Smelling Brew (QI!)
 									}),
 								},
 							}),
@@ -147,11 +175,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuests = { 42762 },	-- The Wanderer's Companion
 								provider = { "n", 108700 },	-- The Monkey King
 								coord = { 41.6, 27.4, THE_JADE_FOREST },
+								qi = 173704,	-- Granary Jug (PQI!)
 								groups = {
-									i(173704, {	-- Granary Jug (QI!)
-										timeline = { ADDED_9_0_1 },
-									}),
-									o_repeated({	-- Sack of Roasted Grain
+									objective(1, {	-- 0/5 Sack of Roasted Grain
+										providers = {
+											{ "i", 138623 },	-- Sack of Roasted Grain
+											{ "o", 251422 },	-- Sack of Roasted Grain
+											{ "o", 251424 },	-- Sack of Roasted Grain
+										},
 										coords = {
 											{ 51.1, 60.8, VALLEY_OF_THE_FOUR_WINDS },
 											{ 51.3, 63.3, VALLEY_OF_THE_FOUR_WINDS },
@@ -161,11 +192,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 											{ 52.6, 63.5, VALLEY_OF_THE_FOUR_WINDS },
 											{ 53.1, 60.8, VALLEY_OF_THE_FOUR_WINDS },
 										},
-										groups = {
-											i(138623),	-- Sack of Roasted Grain (QI!)
-											o(251422),	-- Sack of Roasted Grain
-											o(251424),	-- Sack of Roasted Grain
-										},
+									}),
+									i(173704, {	-- Granary Jug (QI!)
+										timeline = { ADDED_9_0_1 },
 									}),
 								},
 							}),
@@ -187,6 +216,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuests = { 42957 },	-- Journey to the East
 								provider = { "n", 109187 },	-- The Monkey King
 								coord = { 55.3, 58.1, THE_JADE_FOREST },
+								groups = {
+									objective(1, {	-- 0/1 Brewpot Set
+										provider = { "o", 251490 },	-- Campfire
+										coord = { 55.3, 58.4, THE_JADE_FOREST },
+									}),
+								},
 							}),
 							q(42765, {	-- The Trial at the Temple
 								sourceQuests = { 42868 },	-- The Monkey King's Challenge
@@ -215,6 +250,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 51.4, 48.4, THE_WANDERING_ISLE },
 								maps = { 728 },	-- Terrace of Endless Spring (Scenario Map)
 								groups = {
+									objective(1, {	-- 0/1 Speak with Tak-Tak
+										provider = { "n", 101880 },	-- Tak-Tak
+										coord = { 45.0, 25.0, THE_JADE_FOREST },
+									}),
+									objective(2, {	-- 0/1 Acquire Sheilun
+										provider = { "n", 102479 },	-- Sheilun <Staff of the Mists>
+									}),
 									o(256913, {
 										coord = { 39.6, 48.0, 728 },	-- Terrace of Endless Spring (Scenario Map)
 										groups = {
@@ -237,17 +279,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuestNumRequired = 1,
 								provider = { "n", 100438 },	-- Iron-Body Ponshu
 								coord = { 51.4, 48.5, THE_WANDERING_ISLE },
+								groups = {
+									objective(1, {	-- 0/1 Speak with Li Li Stormstout
+										provider = { "n", 100475 },	-- Li Li Stormstout
+										coord = { 49.2, 58.6, THE_WANDERING_ISLE_STARTING_ZONE },
+									}),
+								},
 							}),
 							q(40633, {	-- Off To Adventure!
 								sourceQuests = { 40569 },	-- The Legend of the Sands
 								provider = { "n", 100475 },	-- Li Li Stormstout
 								coord = { 49.2, 58.6, THE_WANDERING_ISLE },
+								groups = {
+									objective(1, {	-- 0/1 Ride Li Li's kite to Ramkahen
+										provider = { "n", 102531 },	-- Li Li's Kite
+										coord = { 50.6, 58.6, THE_WANDERING_ISLE_STARTING_ZONE },
+									}),
+								},
 							}),
 							q(40634, {	-- Thunder on the Sands
 								sourceQuests = { 40633 },	-- Off To Adventure!
 								provider = { "n", 47684 },	-- King Phaoris
 								coord = { 54.9, 32.8, ULDUM },
-								groups = { i(132560) },	-- Essence of the Whirlwind (QI!)
+								groups = {
+									objective(1, {	-- 0/1 Essence of the Whirlwind
+										provider = { "i", 132560 },	-- Essence of the Whirlwind
+										coord = { 45.6, 14.4, ULDUM },
+										cr = 100556,	-- Nader
+									}),
+								},
 							}),
 							q(40570, {	-- Into The Heavens
 								sourceQuests = { 40634 },	-- Thunder on the Sands
@@ -255,7 +315,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 54.9, 32.8, ULDUM },
 								maps = { 716 },	-- Skywall (Scenario Map)
 								groups = {
-									i(132745),	-- Essence of the Whirlwind (QI!)
+									objective(1, {	-- 0/1 Use the Essence of the Whirlwind
+										provider = { "n", 100668 },	-- Mystical Whirlwind
+									}),
+									objective(2, {	-- 0/1 Obtain the Fists of the Heavens
+										provider = { "i", 132745 },	-- Essence of the Whirlwind
+									}),
 									o(248086, {	-- Fists of the Heavens
 										coord = { 35.7, 82.9, 716 },	-- Skywall (Scenario Map)
 										groups = {
@@ -369,22 +434,51 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41905 },	-- Report From Tian Monastery
 							provider = { "n", 100438 },	-- Iron-Body Ponshu
 							coord = { 51.4, 48.4, THE_WANDERING_ISLE },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Tak-Tak
+									provider = { "n", 104976 },	-- Tak-Tak's Kite
+								}),
+							},
 						}),
 						q(41729, {	-- Slowing the Spread
 							description = "You can get this quest after taking the flight to Tian Monastery during |cffffff00The Defense of Tian Monastery|r.",
 							sourceQuests = { 41905 },	-- Report from Tian Monastery
 							provider = { "n", 104745 },	-- Instructor Myang
 							coord = { 38.3, 25.8, THE_JADE_FOREST },
+							groups = {
+								objective(1, {	-- 0/3 Fel Spreaders destroyed
+									provider = { "n", 104823 },	-- Fel Spreader
+									coord = { 41.6, 23.8, THE_JADE_FOREST },
+								}),
+							},
 						}),
 						q(41730, {	-- Desperate Strike
 							sourceQuests = { 41728 },	-- The Defense of Tian Monastery
 							provider = { "n", 104784 },	-- Taran Zhu
 							coord = { 38.9, 25.1, THE_JADE_FOREST },
+							groups = {
+								objective(1, {	-- 0/20 Demons slain
+									providers = {
+										{ "n", 104754 },	-- Felspreader Imp
+										{ "n", 104758 },	-- Felguard Invader
+									},
+									coord = { 41.6, 23.6, THE_JADE_FOREST },
+								}),
+							},
 						}),
 						q(41731, {	-- Storm, Earth, and Fire
 							sourceQuests = { 41728 },	-- The Defense of Tian Monastery
 							provider = { "n", 104784 },	-- Taran Zhu
 							coord = { 38.9, 25.1, THE_JADE_FOREST },
+							groups = {
+								objective(2, {	-- 0/5 Fel Fires put out
+									provider = { "n", 104841 },	-- Fel Fire
+								}),
+								objective(3, {	-- 0/5 Tainted Ale barrels destroyed
+									provider = { "n", 104834 },	-- Tainted Ale
+									coord = { 41.6, 25.2, THE_JADE_FOREST },
+								}),
+							},
 						}),
 						q(41732, {	-- The Hand of Keletress
 							sourceQuests = {
@@ -394,12 +488,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 104850 },	-- The Monkey King
 							coord = { 42.0, 25.5, THE_JADE_FOREST },
+							groups = {
+								objective(1, {	-- 0/1 Skola Greatsword slain
+									provider = { "n", 104756 },	-- Skola Greatsword <Tideskorn Captain>
+									coord = { 44.0, 25.0, THE_JADE_FOREST },
+								}),
+							},
 						}),
 						q(41733, {	-- Rebuilding the Order
 							sourceQuests = { 41732 },	-- The Hand of Keletress
 							provider = { "n", 104744 },	-- High Elder Cloudfall
 							coord = { 45.4, 25.0, THE_JADE_FOREST },
 							groups = {
+								objective(1, {	-- 0/1 Speak to Tak-Tak
+									provider = { "n", 104976 },	-- Tak-Tak's Kite
+								}),
 								artifact(342),	-- Fu Zan, the Wanderer's Companion
 								artifact(511),	-- Sheilun, Staff of the Mists
 								artifact(530),	-- Fists of the Heavens [Main Hand]
@@ -449,18 +552,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 98945 },	-- Lao Shu
 							coord = { 49.0, 58.4, THE_WANDERING_ISLE },
 							repeatable = true,	-- repeatable quest during "An Ample Stockpile"
+							groups = {
+								objective(1, {	-- 0/5 Silkweave Bandage
+									provider = { "i", 133940 },	-- Silkweave Bandage
+								}),
+							},
 						}),
 						q(43058, {	-- Spiced Rib Roast
 							altQuests = { 43054 },	-- An Ample Stockpile
 							provider = { "n", 98945 },	-- Lao Shu
 							coord = { 49.0, 58.4, THE_WANDERING_ISLE },
 							repeatable = true,	-- repeatable quest during "An Ample Stockpile"
+							groups = {
+								objective(1, {	-- 0/5 Spiced Rib Roast
+									provider = { "i", 133564 },	-- Spiced Rib Roast
+								}),
+							},
 						}),
 						q(43060, {	-- Highmountain Salmon
 							altQuests = { 43054 },	-- An Ample Stockpile
 							provider = { "n", 98945 },	-- Lao Shu
 							coord = { 49.0, 58.4, THE_WANDERING_ISLE },
 							repeatable = true,	-- repeatable quest during "An Ample Stockpile"
+							groups = {
+								objective(1, {	-- 0/5 Highmountain Salmon
+									provider = { "i", 124109 },	-- Highmountain Salmon
+									crs = {
+										95935,	-- Ormgul the Pestilent
+										97793,	-- Flamescale
+									},
+								}),
+							},
 						}),
 						-- Chapter 3
 						q(41849, {	-- The Iron Fist
@@ -476,22 +598,70 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41849 },	-- The Iron Fist
 							provider = { "n", 105045 },	-- Angus Ironfist
 							coord = { 62.9, 59.5, STORMHEIM },
-							groups = { i(136406) },	-- Dravax's Key (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Free Sylara Steelsong
+									provider = { "n", 105054 },	-- Sylara Steelsong
+									coord = { 64.2, 57.4, STORMHEIM },
+								}),
+								objective(2, {	-- 0/1 Dravax's Key
+									provider = { "i", 136406 },	-- Dravax's Key
+									coord = { 65.4, 57.8, STORMHEIM },
+									cr = 97890,	-- Dravax
+								}),
+							},
 						}),
 						q(41851, {	-- Quelling the Tide
 							sourceQuests = { 41850 },	-- The Master of Swords
 							provider = { "n", 105088 },	-- Sylara Steelsong
 							coord = { 64.2, 57.0, STORMHEIM },
+							groups = {
+								objective(1, {	-- 0/16 Gates of Valor enemies slain
+									providers = {
+										{ "n", 95620 },	-- Servant of Skovald
+										{ "n", 97825 },	-- Felskorn Cleaver
+										{ "n", 97942 },	-- Ravathes
+										{ "n", 105129 },	-- Soulgazer
+										{ "n", 113171 },	-- Felskorn Cleaver
+										{ "n", 97816 },	-- Felskorn Zealot
+										{ "n", 97851 },	-- Felskorn Chosen
+										{ "n", 97944 },	-- Muorg
+										{ "n", 112479 },	-- Felskorn Oathbinder
+										{ "n", 97821 },	-- Felskorn Oathbinder
+										{ "n", 97859 },	-- Karuas
+										{ "n", 112480 },	-- Servant of Skovald
+									},
+								}),
+							},
 						}),
 						q(41852, {	-- No Monk Left Behind
 							sourceQuests = { 41850 },	-- The Master of Swords
 							provider = { "n", 105072 },	-- Angus Ironfist
 							coord = { 64.2, 57.0, STORMHEIM },
+							groups = {
+								objective(1, {	-- 0/6 Tortured Prisoners freed
+									provider = { "n", 105107 },	-- Broken Temple Prisoner
+									coord = { 66.6, 68.2, STORMHEIM },
+								}),
+							},
 						}),
 						q(41853, {	-- Zero to Hiro
 							sourceQuests = { 41850 },	-- The Master of Swords
 							provider = { "n", 105072 },	-- Angus Ironfist
 							coord = { 64.2, 57.0, STORMHEIM },
+							groups = {
+								objective(1, {	-- 0/1 Storm Brew stolen
+									provider = { "n", 105105 },	-- Storm Brew
+									coord = { 67.0, 64.0, STORMHEIM },
+								}),
+								objective(2, {	-- 0/1 Rescue Hiro
+									provider = { "n", 105057 },	-- Hiro
+									coord = { 66.6, 70.2, STORMHEIM },
+								}),
+								objective(3, {	-- 0/1 Soulgazer slain
+									provider = { "n", 105129 },	-- Soulgazer
+									coord = { 66.8, 70.2, STORMHEIM },
+								}),
+							},
 						}),
 						q(41854, {	-- Brick by Brick
 							sourceQuests = {
@@ -530,12 +700,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 100438 },	-- Iron-Body Ponshu
 							coord = { 51.4, 48.4, THE_WANDERING_ISLE },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Aegira
+									provider = { "n", 102843 },	-- Aegira <Apprentice>
+									coord = { 63.0, 21.2, STORMHEIM },
+								}),
+							},
 						}),
 						q(41039, {	-- Stolen Knowledge
 							sourceQuests = { 41038 },	-- The Mead Master
 							provider = { "n", 102843 },	-- Aegira
 							coord = { 62.1, 20.2, STORMHEIM },
-							groups = { i(133995) },	-- Storm Brew Recipe (QI!)
+							groups = {
+								objective(5, {	-- 0/1 Storm Brew Recipe
+									provider = { "i", 133995 },	-- Storm Brew Recipe
+									coord = { 44.6, 72.2, STORMHEIM },
+									cr = 102852,	-- Morjirn
+								}),
+							},
 						}),
 						q(41910, {	-- Freya's Spring
 							sourceQuests = { 41039 },	-- Stolen Knowledge
@@ -557,7 +739,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41039 },	-- Stolen Knowledge
 							provider = { "n", 102996 },	-- Aegira (Broken Temple Brewmaster)
 							maps = { STORMHEIM },
-							groups = { i(139033) },	-- Amaranthine Hops (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Fleuris Asterleaf spoken to
+									provider = { "n", 109738 },	-- Fleuris Asterleaf <Herb Trader>
+									coord = { 56.2, 73.8, VALSHARAH },
+								}),
+								objective(3, {	-- 0/1 Amaranthine Hops
+									provider = { "i", 139033 },	-- Amaranthine Hops
+								}),
+							},
 						}),
 						q(41086, {	-- A Peaceful World
 							sourceQuests = { 41911 },	-- Amaranthine Hops
@@ -575,8 +765,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 103049 },	-- Melba
 							maps = { 703, 704, 705 },	-- Halls of Valor
 							groups = {
-								o(246953, {	-- Odyn's Cauldron
-									i(134005),	-- Odyn's Cauldron (QI!)
+								objective(1, {	-- 0/1 Odyn's Cauldron
+									providers = {
+										{ "i", 134005 },	-- Odyn's Cauldron
+										{ "o", 246953 },	-- Odyn's Cauldron
+									},
 								}),
 							},
 						}),
@@ -594,6 +787,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 100438 },	-- Iron-Body Ponshu
 							coord = { 51.4, 48.4, THE_WANDERING_ISLE },
 							groups = {
+								objective(1, {	-- 0/1 Speak to Tak-Tak
+									provider = { "n", 109850 },	-- Tak-Tak's Kite
+								}),
+								objective(6, {	-- 0/1 Lady Keletress slain
+									provider = { "n", 104755 },	-- Lady Keletress <Sister of Anguish>
+									coord = { 27.2, 65.4, THE_WANDERING_ISLE_STARTING_ZONE },
+								}),
 								title(329),	-- Grandmaster <Name>
 								i(139731),	-- Grandmaster's Tunic
 								i(142056),	-- Arcanum of the Order
@@ -685,7 +885,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 53.6, 53.3, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(268448, {	-- Fel Cauldron
+								objective(1, {	-- 0/5 Vial of Liquid Felflame
+									providers = {
+										{ "i", 146310 },	-- Vial of Liquid Felflame
+										{ "o", 268448 },	-- Fel Cauldron
+									},
 									coords = {
 										{ 57.3, 43.5, BROKEN_SHORE },
 										{ 57.3, 46.6, BROKEN_SHORE },
@@ -702,10 +906,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 										{ 60.9, 42.1, BROKEN_SHORE },
 										{ 62.2, 38.4, BROKEN_SHORE },
 									},
-									groups = { i(146310) },	-- Vial of Liquid Felflame (QI!)
 								}),
-								i(146312),	-- Demonic Ash (QI!)
-								i(146311),	-- Flask of Fel Blood (QI!)
+								objective(2, {	-- 0/3 Flask of Fel Blood
+									provider = { "i", 146311 },	-- Flask of Fel Blood
+									crs = {
+										117255,	-- Felskorn Warbringer
+										119837,	-- Felskorn Infuser
+										120376,	-- Felskorn Initiate
+										121334,	-- Felskorn Initiate
+										121335,	-- Felskorn Infuser
+										121338,	-- Felskorn Warbringer
+									},
+								}),
+								objective(3, {	-- 0/3 Demonic Ash
+									provider = { "i", 146312 },	-- Demonic Ash
+									crs = {
+										117186,	-- Vengeful Wrathguard
+										117278,	-- Felfire Incinerator
+										121336,	-- Felfire Incinerator
+									},
+								}),
 							},
 						}),
 						q(45545, {	-- Barrel Toss
@@ -713,13 +933,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 117305 },	-- Brewer Almai
 							coord = { 53.6, 53.3, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(146308) },	-- Barrel of Storm Brew (QI!)
+							qi = 146308,	-- Barrel of Storm Brew (PQI!)
+							groups = {
+								objective(1, {	-- 0/5 Fel Brew Spreader slain
+									provider = { "n", 117201 },	-- Fel Brew Spreader
+									coord = { 57.6, 49.0, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45449, {	-- Alchemist Korlya
 							sourceQuests = { 45459 },	-- Storming the Legion
 							provider = { "n", 117305 },	-- Brewer Almai
 							coord = { 53.6, 53.3, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Alchemist Korlya slain
+									provider = { "n", 117277 },	-- Alchemist Korlya
+									coord = { 61.2, 42.2, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(46320, {	-- Hope For a Cure
 							sourceQuests = {
@@ -736,13 +968,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 119765 },	-- Spirit of Brewmaster Blanche
 							coord = { 50.5, 57.8, THE_WANDERING_ISLE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(2, {	-- 0/1 Curative Brew
+									provider = { "i", 146401 },	-- Curative Brew
+								}),
+							},
 						}),
 						q(45771, {	-- A Time for Everything
 							sourceQuests = { 45442 },	-- Not Felling Well
 							provider = { "n", 119765 },	-- Spirit of Brewmaster Blanche
 							coord = { 50.5, 57.8, THE_WANDERING_ISLE },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(146401) },	-- Curative Brew (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Iron-Body Ponshu cured
+									provider = { "i", 146401 },	-- Curative Brew
+								}),
+							},
 						}),
 						q(45790, {	-- Champion: Almai
 							sourceQuests = { 45771 },	-- A Time for Everything
@@ -762,6 +1003,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 120758 },	-- Master Bu
 							coord = { 32.3, 43.3, THE_WANDERING_ISLE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Listen to Master Bu's Story
+									provider = { "n", 120758 },	-- Master Bu
+									coord = { 32.2, 43.2, THE_WANDERING_ISLE_STARTING_ZONE },
+								}),
+							},
 						}),
 						q(46342, {	-- Return to the Broken Peak
 							sourceQuests = { 46341 },	-- The Tale of Ban-Lu
@@ -780,7 +1027,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 120744 },	-- Smelly Mountaintop
 							coord = { 47.9, 49.0, KUN_LAI_SUMMIT },
 							timeline = { ADDED_7_2_0 },
-							groups = { i(147314) },	-- Part of Smelly's Luckydo (QI!)
+							groups = {
+								objective(1, {	-- 0/3 Part of Smelly's Luckydo
+									provider = { "i", 147314 },	-- Part of Smelly's Luckydo
+									crs = {
+										120797,	-- Dookya
+										120798,	-- Hozen Crag-Leaper
+										120799,	-- Hozen Snowthumper
+									},
+								}),
+							},
 						}),
 						q(46346, {	-- The Shadow of Ban-Lu
 							sourceQuests = { 46344 },	-- Smelly's Luckydo
@@ -793,6 +1049,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 120722 },	-- Master Bu
 							coord = { 36.5, 48.2, KUN_LAI_SUMMIT },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak with Commander Shen-li
+									provider = { "n", 120747 },	-- Commander Shen-Li
+									coord = { 36.8, 47.6, KUN_LAI_SUMMIT },
+								}),
+								objective(2, {	-- 0/100% Squish Sha Remnants
+									provider = { "n", 120768 },	-- Manifestation of Anger
+									coord = { 35.2, 43.0, KUN_LAI_SUMMIT },
+								}),
+							},
 						}),
 						q(46348, {	-- The River to Ban-Lu
 							sourceQuests = { 46347 },	-- Clean-up on Aisle Sha
@@ -806,7 +1072,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 74.4, 88.7, KUN_LAI_SUMMIT },
 							timeline = { ADDED_7_2_0 },
 							groups = {
-								o(268813, {	-- Moon Lily
+								objective(1, {	-- 0/6 Moon Lily
+									providers = {
+										{ "i", 147313 },	-- Moon Lily
+										{ "o", 268813 },	-- Moon Lily
+									},
 									coords = {
 										{ 72.6, 43.1, KUN_LAI_SUMMIT },
 										{ 72.7, 37.4, KUN_LAI_SUMMIT },
@@ -817,7 +1087,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 										{ 74.1, 47.2, KUN_LAI_SUMMIT },
 										{ 74.3, 47.9, KUN_LAI_SUMMIT },
 									},
-									groups = { i(147313) },	-- Moon Lily (QI!)
 								}),
 							},
 						}),
@@ -851,6 +1120,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 99179 },	-- Master Hsu
 							coord = { 52.8, 59.6, THE_WANDERING_ISLE },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Talk to Number Nine Jia
+									provider = { "n", 98939 },	-- Number Nine Jia <Class Hall Upgrades>
+									coord = { 53.0, 59.6, THE_WANDERING_ISLE_STARTING_ZONE },
+								}),
+							},
 						}),
 					}),
 					n(SPECIAL,{

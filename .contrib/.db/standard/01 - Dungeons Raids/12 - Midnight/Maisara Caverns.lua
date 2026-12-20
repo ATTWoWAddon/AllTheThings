@@ -38,6 +38,14 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 					sourceQuests = { 92084 },	-- Halazzi's Guile
 					qg = 244521,	-- Kul'amara the Fierce <Witherbark Tribe>
 					coord = { 44.1, 34.5, MAP.MIDNIGHT.ZULAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Vordaza slain
+							provider = { "n", 248595 },	-- Vordaza
+						}),
+						objective(2, {	-- 0/1 Rak'tul slain
+							provider = { "n", 248605 },	-- Rak'tul <Vessel of Souls>
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS).AddGroups({

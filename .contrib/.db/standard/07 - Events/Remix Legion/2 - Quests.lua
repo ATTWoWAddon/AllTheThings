@@ -394,7 +394,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		q(92688, {	-- Bronze Simulacrum
-			provider = { "i", 247808 },	-- Bronze Simulacrum (QS!)
+			qs = 247808,	-- Bronze Simulacrum (QS!)
 		}),
 		q(89418, {	-- A Fixed Point in Time
 			sourceQuest = 89417,	-- Infinite Meetings

@@ -16,6 +16,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "沉重的變數節杖",
 		},
 	},
+[513694] = {
+		readable = "Support Beam",
+		model = 5203882,
+		text = {
+			en = "Support Beam",
+		},
+	},
 [516153] = {
 		readable = "Dented Crate",
 		text = {
@@ -264,6 +271,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "血草灌木",
 		},
 	},
+[516295] = {
+		readable = "Loa Incense",
+		model = 6654755,
+		text = {
+			en = "Loa Incense",
+		},
+	},
 [516296] = {
 		readable = "Sureki Cage",
 		model = 4996096,
@@ -313,6 +327,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Глянцевый каштан",
 			cn = "透光果实",
 			tw = "閃耀的樹果",
+		},
+	},
+[516306] = {
+		readable = "Plant Platter",
+		model = 3870813,
+		text = {
+			en = "Plant Platter",
 		},
 	},
 [516357] = {

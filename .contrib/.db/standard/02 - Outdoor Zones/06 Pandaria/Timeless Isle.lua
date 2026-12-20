@@ -943,6 +943,12 @@ maproot(PANDARIA, {
 				q(33211, {	-- A Timeless Question
 					qg = 73570,	-- Senior Historian Evelyna <The Timewalkers>
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Answered Evelyna's question
+							provider = { "n", 73570 },	-- Senior Historian Evelyna <The Timewalkers>
+							coord = { 65.0, 50.6, TIMELESS_ISLE },
+						}),
+					},
 				}),
 				q(33161, {	-- A Timeless Tour
 					sourceQuests = {
@@ -956,13 +962,21 @@ maproot(PANDARIA, {
 					sourceQuest = 33338,	-- Empowering the Hourglass
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
-					qi = 105930,	-- Vision of Time (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Vision of Time used
+							provider = { "i", 105930 },	-- Vision of Time
+						}),
+					},
 				}),
 				q(33378, {	-- Courting Destiny
 					sourceQuest = 33377,	-- Hidden Threads
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
-					qi = 105934,	-- Vision of Time (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Vision of Time used
+							provider = { "i", 105934 },	-- Vision of Time
+						}),
+					},
 				}),
 				q(33342, {	-- Drive Back The Flame
 					sourceQuest = 33341,	-- Wayshrines Of The Celestials
@@ -973,18 +987,31 @@ maproot(PANDARIA, {
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
 					isWeekly = true,
-					groups = { i(105715) },	-- Epoch Stone (QI!)
+					groups = {
+						objective(1, {	-- 0/50 Epoch Stone
+							provider = { "i", 105715 },	-- Epoch Stone
+						}),
+					},
 				}),
 				q(33377, {	-- Hidden Threads
 					sourceQuest = 33376,	-- Seeking Fate
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
-					qi = 105933,	-- Vision of Time (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Vision of Time used
+							provider = { "i", 105933 },	-- Vision of Time
+						}),
+					},
 				}),
 				q(33332, {	-- Hints From The Past
 					sourceQuest = 33228,	-- Time In Your Hands
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
+					groups = {
+						objective(1, {	-- 0/1 Time-Worn Journal
+							provider = { "i", 103977 },	-- Time-Worn Journal
+						}),
+					},
 				}),
 				q(33231, {	-- Journey to the Timeless Isle (A)
 					sourceQuests = {
@@ -1011,12 +1038,22 @@ maproot(PANDARIA, {
 					qg = 73626,	-- Little Tommy Newcomer
 					coord = { 34.7, 60.3, TIMELESS_ISLE },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Defeat Little Tommy Newcomer
+							provider = { "n", 73626 },	-- Little Tommy Newcomer
+							coord = { 34.6, 60.4, TIMELESS_ISLE },
+						}),
+					},
 				}),
 				q(33379, {	-- One Final Turn
 					sourceQuest = 33378,	-- Courting Destiny
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
-					qi = 105935,	-- Vision of Time (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Vision of Time used
+							provider = { "i", 105935 },	-- Vision of Time
+						}),
+					},
 				}),
 				q(33374, {	-- Path of the Mistwalker
 					sourceQuest = 33341,	-- Wayshrines Of The Celestials
@@ -1028,18 +1065,46 @@ maproot(PANDARIA, {
 						103643,	-- Dew of Eternal Morning
 						103641,	-- Singing Crystal
 					}},
+					groups = {
+						objective(1, {	-- 0/20 Elite creatures vanquished
+							providers = {
+								{ "n", 71826 },	-- Scary Sprite
+								{ "n", 72764 },	-- Great Turtle
+								{ "n", 72771 },	-- Damp Shambler
+								{ "n", 72841 },	-- Death Adder
+								{ "n", 72892 },	-- Ordon Oathguard
+								{ "n", 72897 },	-- Blazebound Chanter
+								{ "n", 73718 },	-- Southsea Lookout
+								{ "n", 71908 },	-- Skunky Brew Alemental
+								{ "n", 72765 },	-- Elder Great Turtle
+								{ "n", 72777 },	-- Gulp Frog
+								{ "n", 72844 },	-- Ironfur Great Bull
+								{ "n", 72894 },	-- Ordon Fire-Watcher
+							},
+						}),
+					},
 				}),
 				q(33375, {	-- Refining The Vision
 					sourceQuest = 33337,	-- A Vision in Time
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
-					qi = 105931,	-- Vision of Time (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Vision of Time used
+							provider = { "i", 105931 },	-- Vision of Time
+						}),
+					},
 				}),
 				q(32974, {	-- Rolo's Riddle #1
 					description = "The riddle can be found in |cFFFFFFFFGlinting Sand|r along the coast of the island. Find the first clue at the stone columns near the weekly Gleaming Treasure Chest (|cFFFFFFFF49.4, 69.3|r).",
-					providers = {
-						{ "i", 102225 },	-- Rolo's Riddle
-						{ "o", 222684 },	-- Glinting Sand
+					provider = { "o", 222684 },	-- Glinting Sand
+					qs = 102225,	-- Rolo's Riddle (QS!)
+					groups = {
+						objective(1, {	-- 0/1 First clue found
+							providers = {
+								{ "i", 102225 },	-- Rolo's Riddle
+								{ "o", 222684 },	-- Glinting Sand
+							},
+						}),
 					},
 				}),
 				q(32975, {	-- Rolo's Riddle #2
@@ -1057,6 +1122,9 @@ maproot(PANDARIA, {
 					},
 					coord = { 34.5, 26.5, TIMELESS_ISLE },
 					groups = {
+						objective(1, {	-- 0/1 Treasure found
+							provider = { "n", 72755 },	-- Rolo's Treasure
+						}),
 						ach(8730),	-- Rolo's Riddle
 						i(104013),	-- Timeless Cloth Armor Cache
 						i(104012),	-- Timeless Leather Armor Cache
@@ -1068,13 +1136,35 @@ maproot(PANDARIA, {
 					sourceQuest = 33375,	-- Refining The Vision
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
-					qi = 105932,	-- Vision of Time (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Vision of Time used
+							provider = { "i", 105932 },	-- Vision of Time
+						}),
+					},
 				}),
 				q(33334, {	-- Strong Enough To Survive
 					sourceQuest = 33333,	-- Timeless Treasures
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
 					isWeekly = true,
+					groups = {
+						objective(1, {	-- 0/5 Rare creatures vanquished
+							providers = {
+								{ "n", 71864 },	-- Spelurk
+								{ "n", 72049 },	-- Cranegnasher
+								{ "n", 72775 },	-- Bufo
+								{ "n", 73157 },	-- Rock Moss
+								{ "n", 73163 },	-- Imperial Python
+								{ "n", 73170 },	-- Watcher Osu
+								{ "n", 73174 },	-- Archiereus of Flame
+								{ "n", 73281 },	-- Dread Ship Vazuvius
+								{ "n", 73854 },	-- Cranegnasher
+								{ "n", 71919 },	-- Zhu-Gon the Sour
+								{ "n", 72193 },	-- Karkanos <The Gushing Maw>
+								{ "n", 72808 },	-- Tsavo'ka <Ghost in the Darkness>
+							},
+						}),
+					},
 				}),
 				q(33343, {	-- The Archiereus Of Flame
 					sourceQuests = {
@@ -1082,18 +1172,34 @@ maproot(PANDARIA, {
 						33374,	-- Path of the Mistwalker
 					},
 					qg = 73303,	-- Emperor Shaohao
-					groups = { i(103982) },	-- Burden of Eternity
+					groups = {
+						objective(1, {	-- 0/1 Archiereus of Flame slain
+							provider = { "n", 73666 },	-- Archiereus of Flame
+							coord = { 34.6, 31.2, TIMELESS_ISLE },
+						}),
+						i(103982),	-- Burden of Eternity
+					},
 				}),
 				q(33336, {	-- The Essence of Time
 					sourceQuest = 33161,	-- A Timeless Tour
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
-					qi = 105715,	-- Epoch Stone (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Epoch Stone
+							provider = { "i", 105715 },	-- Epoch Stone
+						}),
+					},
 				}),
 				q(33335, {	-- The Last Emperor
 					sourceQuest = 33228,	-- Time In Your Hands
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
+					groups = {
+						objective(1, {	-- 0/1 Speak with Emperor Shaohao
+							provider = { "n", 73303 },	-- Emperor Shaohao
+							coord = { 42.8, 55.2, TIMELESS_ISLE },
+						}),
+					},
 				}),
 				q(33228, {	-- Time In Your Hands
 					sourceQuests = {
@@ -1103,6 +1209,14 @@ maproot(PANDARIA, {
 					qg = 72870,	-- Kairoz
 					coords = { 34.6, 53.6, TIMELESS_ISLE },
 					groups = {
+						objective(1, {	-- 0/1 Meet Mistweaver Ai
+							provider = { "n", 73305 },	-- Mistweaver Ai <Timeless Artifacts>
+							coord = { 42.8, 55.6, TIMELESS_ISLE },
+						}),
+						objective(2, {	-- 0/1 Meet Mistweaver Ku
+							provider = { "n", 73306 },	-- Mistweaver Ku <Lost Treasures of Shaohao>
+							coord = { 42.8, 54.8, TIMELESS_ISLE },
+						}),
 						i(104013),	-- Timeless Cloth Armor Cache
 						i(104012),	-- Timeless Leather Armor Cache
 						i(104010),	-- Timeless Mail Armor Cache
@@ -1130,6 +1244,12 @@ maproot(PANDARIA, {
 				q(33341, {	-- Wayshrines Of The Celestials
 					sourceQuest = 33340,	-- Timeless Nutriment
 					qg = 73303,	-- Emperor Shaohao
+					groups = {
+						objective(1, {	-- 0/1 Celestial blessing requested
+							provider = { "o", 222776 },	-- Time-Lost Shrine
+							coord = { 22.8, 29.3, TIMELESS_ISLE },
+						}),
+					},
 				}),
 			}),
 			n(RARES, {

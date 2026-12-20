@@ -6,7 +6,15 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 	n(QUESTS, {
 		q(49007, {	-- Commander on Deck!
 			description = "Collect |cFFFFFFFFSmashed Portal Generator|r, |cFFFFFFFFConductive Sheath|r, |cFFFFFFFFArc Circuit|r and |cFFFFFFFFPower Cell|r from the elite Demons on the Terminus docks and ship, and combine them to create |cFFFFFFFFVishax's Portal Generator|r.\n\nOnce you create the item you will get a follow-up Quest to power up the portal to the rare.",
-			provider = { "i", 152965 },	-- Vishax's Portal Generator (QS!)
+			qs = 152965,	-- Vishax's Portal Generator (QS!)
+			groups = {
+				objective(1, {	-- 0/1 Use Vishax's Portal
+					provider = { "n", 127943 },	-- Vishax's Portal
+				}),
+				objective(2, {	-- 0/1 Vishax's Portal Generator
+					provider = { "i", 152965 },	-- Vishax's Portal Generator
+				}),
+			},
 		}),
 		q(48605, {	-- Commander's Downfall
 			sourceQuests = { 48513 },	-- Invasion Point Offensive
@@ -58,6 +66,15 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 				{ "i", 152993, 1 },	-- Ur'zul Bone
 				{ "i", 152992, 1 },	-- Imp Bone
 				{ "i", 152991, 1 },	-- Fiend Bone
+			},
+			groups = {
+				objective(1, {	-- 0/1 Call of the Devourer
+					provider = { "i", 152786 },	-- Call of the Devourer
+					crs = {
+						126171,	-- Tormented Ritualist
+						126193,	-- Antoran Defender
+					},
+				}),
 			},
 		}),
 	}),

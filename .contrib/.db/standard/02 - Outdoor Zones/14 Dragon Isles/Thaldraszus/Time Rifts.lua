@@ -313,6 +313,17 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						provider = { "n", 207756 },	-- Murloc You
 						coord = { 57.1, 63.2, 2199 },	-- Tyrhold Reservoir (Scenario Map) / follow player
 						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
 							i(207008),	-- A Fish (QI!)
 						},
 					}),
@@ -324,27 +335,55 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76453, {	-- A Stony Reception
-						provider = { "i", 206859 },	-- Chipped Stone Tabled (QI!)
+						qs = 206859,	-- Chipped Stone Tabled (QS!)
 						coord = { 45.7, 23.9, AZQROTH },
 					}),
 					q(76547, {	-- All That Glitters..
-						provider = { "i", 207003 },	-- Gilded Vase (QI!)
+						qs = 207003,	-- Gilded Vase (QS!)
 						coord = { 40.1, 39.7, AZMOURNE },
 					}),
 					q(76362, {	-- An Antlered Skull
-						provider = { "i", 206578 },	-- An Antlered Skull (QI!)
+						qs = 206578,	-- An Antlered Skull (QS!)
 						coord = { 75.1, 41.9, AZEWRATH },
 					}),
 					q(76521, {	-- Buzzing Boffins
 						provider = { "n", 207509 },	-- Boffins
 						coord = { 77.5, 64.1, 2199 },	-- Tyrhold Reservoir (Scenario Map)
 						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
+							objective(2, {	-- 0/1 Work with Soridormi to find a solution
+								provider = { "n", 204450 },	-- Soridormi
+								coord = { 51.0, 57.0, THALDRASZUS },
+							}),
 							i(206957),	-- Boffins (QI!)
 						},
 					}),
 					q(76404, {	-- Cogs in a Machine
-						provider = { "i", 206602 },	-- Mechanical Cog (QI!)
+						qs = 206602,	-- Mechanical Cog (QS!)
 						coord = { 57.7, 64.2, 2199 },	-- Tyrhold Reservoir (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
+						},
 					}),
 					q(76533, {	-- Dangerous Documentation
 						provider = { "n", 207525 },	-- Watcher's Log
@@ -354,17 +393,41 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(76546, {	-- Mantid Methodology
-						provider = { "i", 206998 },	-- Amber Sword (QI!)
+						qs = 206998,	-- Amber Sword (QS!)
 						coord = { 63.5, 65.4, 2199 },	-- Tyrhold Reservoir (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
+						},
 					}),
 					q(76449, {	-- The Endless Conflict
-						provider = { "i", 206749 },	-- Oil-Soaked Log Book (QI!)
+						qs = 206749,	-- Oil-Soaked Log Book (QS!)
 						coord = { 12.0, 30.9, THE_WARLANDS },
 					}),
 					q(76459, {	-- The Resistance
 						provider = { "n", 207297 },	-- Ellemayne
 						coord = { 67.4, 63.4, 2199 },	-- Tyrhold Reservoir (Scenario Map)
 						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
 							i(206775),	-- Map to Suramar (QI!)
 						},
 					}),
@@ -375,19 +438,56 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							{ 39.7, 58.0, 2199 },	-- Tyrhold Reservoir (Scenario Map)
 						},
 						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
 							i(206638),	-- Azmourne's Corrupted Ashbringer (QI!)
 						},
 					}),
 					q(76351, {	-- Titanic Beasts
-						provider = { "i", 206564 },	-- Time-Displaced Titanic Disc (QI!)
+						qs = 206564,	-- Time-Displaced Titanic Disc (QS!)
 						coords = {
 							{ 55.0, 57.5, ULDEROTH },
 							{ 45.8, 72.1, 2199 },	-- Tyrhold Reservoir (Scenario Map)
 						},
+						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
+						},
 					}),
 					q(76544, {	-- Wasteland Warriors
-						provider = { "i", 206984 },	-- Blood-Soaked Book (QI!)
+						qs = 206984,	-- Blood-Soaked Book (QS!)
 						coord = { 71.2, 70.2, 2199 },	-- Tyrhold Reservoir (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/1 Time Rift Completed
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
+						},
 					}),
 					q(77236, {	-- When Time Needs Mending
 						description = "Can be completed once per Account per week.\n\nNote: Having this quest active will block picking up 'To Soridormi's Aid' (77679) on any character which logs in while this quest is active.",
@@ -400,6 +500,17 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						maxReputation = { FACTION_SORIDORMI, 5 },
 						isWeekly = true,
 						groups = {
+							objective(1, {	-- 0/1 Complete a Time Rift
+								providers = {
+									{ "n", 207330 },	-- Gill'dan
+									{ "n", 208202 },	-- The Lich King
+									{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+									{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+									{ "n", 208201 },	-- Freya <Planetary Overseer>
+									{ "n", 208203 },	-- Fury of N'zoth
+									{ "n", 208206 },	-- Overlord Mechagon
+								},
+							}),
 							i(208090, {	-- Contained Paracausality
 								i(207030, {	-- Dilated Time Capsule (10.1.5)
 									timeline = { REMOVED_10_2_0 },

@@ -74,6 +74,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									sourceQuests = { 62915 },	-- Home Improvement
 									provider = { "n", 172605 },	-- Foreman Flatfinger
 									coord = { 55.3, 27.1, SINFALL_REACHES },
+									groups = {
+										objective(1, {	-- 0/1 Mirror Network activated
+											provider = { "o", 364950 },	-- Scroll of Dark Empowerment
+											coord = { 41.2, 45.0, SINFALL_REACHES },
+										}),
+									},
 								}),
 							}),
 						}),
@@ -302,7 +308,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 167160 },	-- Laurent
 										coord = { 47.3, 57.5, SINFALL_REACHES },
 										groups = {
-											i(182112),	-- Handcrafted Mirror Repair Kit (QI!)
+											objective(1, {	-- 0/1 Handcrafted Mirror Repair Kit
+												provider = { "i", 182112 },	-- Handcrafted Mirror Repair Kit
+											}),
 										},
 									}),
 								}),

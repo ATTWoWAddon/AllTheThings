@@ -1978,6 +1978,12 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Julia Stevens
+								provider = { "n", 64330 },	-- Julia Stevens <Aspiring Pet Tamer>
+								coord = { 41.6, 83.6, ELWYNN_FOREST },
+							}),
+						},
 					}),
 				},
 			}),
@@ -2314,6 +2320,10 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				classes = { PRIEST },
 				lvl = 5,
 				groups = {
+					objective(1, {	-- 0/1 Heal Guard Roberts
+						provider = { "n", 12423 },	-- Guard Roberts
+						coord = { 48.0, 67.6, ELWYNN_FOREST },
+					}),
 					i(16605),	-- Friar's Robes of the Light
 				},
 			}),
@@ -2434,7 +2444,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			}),
 			q(14079, {	-- Learn to Ride in Elwynn Forest
 				description = "The pamphlet that starts this quest is sent to Humans in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46875 },	-- Riding Training Pamphlet
+				qs = 46875,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { HUMAN },
 				lockCriteria = { 1,
@@ -2635,10 +2645,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			-- #endif
 			q(71, {	-- Report to Thomas
 				sourceQuest = 45,	-- Discover Rolf's Fate
-				providers = {
-					{ "o",  56 },	-- Rolf's corpse
-					{ "i", 735 },	-- Rolf and Malakai's Medallions (PQI!)
-				},
+				provider = { "o", 56 },	-- Rolf's corpse
+				qi = 735,	-- Rolf and Malakai's Medallions (PQI!)
 				coord = { 79.8, 55.5, ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(7, 7, 1),

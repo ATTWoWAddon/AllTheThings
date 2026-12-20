@@ -11,23 +11,47 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(43639, {	-- The Arcway: Arcanist Down
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Arcanist Naran rescued
+							provider = { "n", 111060 },	-- Arcanist Naran
+						}),
+					},
 				}),
 				q(43637, {	-- The Arcway: Clogged Drain
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Sludge Face slain
+							provider = { "n", 111021 },	-- Sludge Face
+						}),
+					},
 				}),
 				q(43640, {	-- The Arcway: Creeping Suspicions
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Nightforged Keystone
+							provider = { "i", 139618 },	-- Nightforged Keystone
+							cr = 98779,	-- Creepier Crate
+						}),
+					},
 				}),
 				q(43638, {	-- The Arcway: Silver Serpent
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Silver Serpent slain
+							provider = { "n", 111052 },	-- Silver Serpent
+						}),
+					},
 				}),
 				q(43641, {	-- The Arcway: Wandering Plague
 					isWorldQuest = true,
 					lvl = 110,
 					groups = {
+						objective(1, {	-- 0/1 The Rat King slain
+							provider = { "n", 111057 },	-- The Rat King
+						}),
 						i(141053, {	-- Technique: Glyph of Polymorphic Proportions (RECIPE!)
 							description = "The rare that drops this glyph is only available during the WQ The Arcway: Wandering Plague.",
 							cr = 111057,	-- The Rat King

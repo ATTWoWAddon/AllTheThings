@@ -198,8 +198,12 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					29663,	-- The Lesson of the Balanced Rock
 				},
 				qg = 54975,	-- Aysa Cloudsinger
-				qi = 73183,	-- Snowblossom Petals (QI!)
 				coord = { 65.6, 42.6, THE_WANDERING_ISLE_STARTING_ZONE },
+				groups = {
+					objective(1, {	-- 0/1 Snowblossom Petals
+						provider = { "i", 73183 },	-- Snowblossom Petals
+					}),
+				},
 			}),
 			q(29665, {	-- From Bad to Worse
 				sourceQuest = 29796,	-- Urgent News
@@ -713,10 +717,8 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 			}),
 			q(29782, {	-- Stronger Than Bone
 				sourceQuest = 29778,	-- Rewritten Wisdoms
-				providers = {
-					{ "o", 209673 },	-- Jade Tiger Pillar
-					{ "i",  76174 },	-- Jade Tiger Pillar (QI!)
-				},
+				provider = { "o", 209673 },	-- Jade Tiger Pillar
+				qi = 76174,	-- Jade Tiger Pillar (PQI!)
 				coord = { 26.4, 33.7, THE_WANDERING_ISLE_STARTING_ZONE },
 				groups = {
 					i(157020, {	-- Humble Cudgel
@@ -963,7 +965,13 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				classes = { HUNTER },
 				groups = {
 					objective(1, {	-- Loot and Equip a Trainee's Crossbow
-						provider = { "i", 73211 },	-- Trainee's Crossbow
+						providers = {
+							{ "i", 73211 },	-- Trainee's Crossbow
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210016 },	-- Weapon Rack
+						},
 					}),
 				},
 			}),
@@ -977,14 +985,33 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				groups = {
 					-- #if AFTER 9.0.1
 					objective(1, {	-- Loot and Equip a Trainee's Axe
-						provider = { "i", 76391 },	-- Trainee's Axe
+						providers = {
+							{ "i", 76391 },	-- Trainee's Axe
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 210020 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210019 },	-- Weapon Rack
+						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Shield
-						provider = { "i", 73213 },	-- Trainee's Shield
+						providers = {
+							{ "i", 73213 },	-- Trainee's Shield
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 210020 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210019 },	-- Weapon Rack
+						},
 					}),
 					-- #else
 					objective(1, {	-- Loot and Equip a Trainee's Sword
-						provider = { "i", 73210 },	-- Trainee's Sword
+						providers = {
+							{ "i", 73210 },	-- Trainee's Sword
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 210020 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+						},
 					}),
 					-- #endif
 				},
@@ -1003,10 +1030,20 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				},
 				groups = {
 					objective(1, {	-- Loot and Equip a Trainee's Spellblade
-						provider = { "i", 76390 },	-- Trainee's Spellblade
+						providers = {
+							{ "i", 76390 },	-- Trainee's Spellblade
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210015 },	-- Weapon Rack
+						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Hand Fan
-						provider = { "i", 76392 },	-- Trainee's Hand Fan
+						providers = {
+							{ "i", 76392 },	-- Trainee's Hand Fan
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210015 },	-- Weapon Rack
+						},
 					}),
 				},
 			}),
@@ -1019,10 +1056,20 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				classes = { PRIEST },
 				groups = {
 					objective(1, {	-- Loot and Equip a Trainee's Mace
-						provider = { "i", 73207 },	-- Trainee's Mace
+						providers = {
+							{ "i", 73207 },	-- Trainee's Mace
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210017 },	-- Weapon Rack
+						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Book of Prayers
-						provider = { "i", 76393 },	-- Trainee's Book of Prayers
+						providers = {
+							{ "i", 76393 },	-- Trainee's Book of Prayers
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210017 },	-- Weapon Rack
+						},
 					}),
 				},
 			}),
@@ -1035,7 +1082,12 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				classes = { MONK },
 				groups = {
 					objective(1, {	-- Loot and Equip a Trainee's Staff
-						provider = { "i", 73209 },	-- Trainee's Staff
+						providers = {
+							{ "i", 73209 },	-- Trainee's Staff
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+						},
 					}),
 				},
 			}),
@@ -1048,10 +1100,20 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				classes = { ROGUE },
 				groups = {
 					objective(1, {	-- Loot and Equip a Trainee's Dagger
-						provider = { "i", 73208 },	-- Trainee's Dagger
+						providers = {
+							{ "i", 73208 },	-- Trainee's Dagger
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210018 },	-- Weapon Rack
+						},
 					}),
 					objective(2, {	-- Loot and Equip a Second Trainee's Dagger
-						provider = { "i", 73212 },	-- Trainee's Dagger
+						providers = {
+							{ "i", 73212 },	-- Trainee's Dagger
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210018 },	-- Weapon Rack
+						},
 					}),
 				},
 			}),
@@ -1064,10 +1126,24 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				classes = { SHAMAN },
 				groups = {
 					objective(1, {	-- Loot and Equip a Trainee's Axe
-						provider = { "i", 76391 },	-- Trainee's Axe
+						providers = {
+							{ "i", 76391 },	-- Trainee's Axe
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 210020 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210019 },	-- Weapon Rack
+						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Shield
-						provider = { "i", 73213 },	-- Trainee's Shield
+						providers = {
+							{ "i", 73213 },	-- Trainee's Shield
+							{ "o", 195519 },	-- Weapon Rack
+							{ "o", 210005 },	-- Weapon Rack
+							{ "o", 210020 },	-- Weapon Rack
+							{ "o", 181627 },	-- Weapon Rack
+							{ "o", 210019 },	-- Weapon Rack
+						},
 					}),
 				},
 			}),

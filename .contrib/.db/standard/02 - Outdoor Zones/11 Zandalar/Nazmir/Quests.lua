@@ -27,12 +27,23 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 122102 },	-- Hanzabu
 				coord = { 36.6, 54.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Blood Witch Najima slain
+						provider = { "n", 122204 },	-- Blood Witch Najima
+						coord = { 38.4, 50.0, NAZMIR },
+					}),
+				},
 			}),
 			q(49348, {	-- A Desecrated Temple
 				sourceQuests = { 47880 },	-- A Tribute for Death
 				provider = { "n", 122688 },	-- Bwonsamdi
 				coord = { 39.5, 24.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Vile Desecration destroyed
+						provider = { "n", 129086 },	-- Vile Desecration
+					}),
+				},
 			}),
 			q(47493, {	-- A Lonely Spirit
 				sourceQuests = {
@@ -50,8 +61,11 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 120551 },	-- Krag'wa the Huge
 				coord = { 75.3, 56.4, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 151237,	-- Glowfly Bottle (PQI!)
 				groups = {
-					i(151237),	-- Glowfly Bottle (QI!)
+					objective(1, {	-- 0/25 Beautiful Glowflies collected
+						provider = { "n", 123121 },	-- Beautiful Glowfly
+					}),
 					i(158972),	-- Alluring Glowfly Lantern
 					i(158975),	-- Gilded Lilypad
 				},
@@ -61,8 +75,11 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 133338 },	-- Rokhan
 				coord = { 48.3, 53.4, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 156931,	-- Wand of Embers (PQI!)
 				groups = {
-					i(156931),	-- Wand of Embers (QI!)
+					objective(1, {	-- 0/8 Blood Troll Huts burned
+						provider = { "n", 133336 },	-- Blood Troll Structure
+					}),
 				},
 			}),
 			q(54964, {	-- A One-Way Ticket to the Heart
@@ -74,6 +91,11 @@ maproot(ZANDALAR, NAZMIR, {
 					REMOVED_8_2_0,	-- Retired with the implementation of 8.2
 					ADDED_9_2_0,	-- Reported available again 2022-03-21
 				},
+				groups = {
+					objective(1, {	-- 0/1 Waygate opened
+						provider = { "n", 150139 },	-- K'thxx the Void Hunter
+					}),
+				},
 			}),
 			q(48402, {	-- A Poisonous Touch
 				sourceQuests = { 47525 },	-- Staying Hidden
@@ -81,12 +103,23 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 69.1, 50.4, NAZMIR },
 				races = HORDE_ONLY,
 				-- SQ needs confirmation. i didn't see it until after i finished "staying hidden" and picked up the next 2 quests for the area, but maybe it opens sooner. was NOT available with 0 prereqs prior to starting dazar'alor.
+				groups = {
+					objective(1, {	-- 0/5 Bloodhunter Trolls Poisoned
+						provider = { "n", 126038 },	-- Bloodhunter Trolls Poisoned
+					}),
+				},
 			}),
 			q(47263, {	-- A Time of Revelation
 				sourceQuests = { 47262 },	-- Ending the Blood Trolls
 				provider = { "n", 130844 },	-- Princess Talanji
 				coord = { 45.2, 71.1, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Talanji at the overlook
+						provider = { "n", 131146 },	-- Princess Talanji
+						coord = { 45.4, 68.6, NAZMIR },
+					}),
+				},
 			}),
 			q(47880, {	-- A Tribute for Death
 				sourceQuests = { 47868 },	-- The Necropolis
@@ -100,7 +133,14 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 75.3, 56.4, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(151040),	-- Chunky Meat (QI!)
+					objective(1, {	-- 0/35 Chunky Meat
+						provider = { "i", 151040 },	-- Chunky Meat
+						crs = {
+							123090,	-- Angry Dreadcroc
+							123096,	-- Frogmarsh Razormaw
+							124631,	-- Frogmarsh Riverbeast
+						},
+					}),
 				},
 			}),
 			q(49366, {	-- Aid the Wounded
@@ -108,6 +148,11 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "o", 278197 },	-- Vial of Antidote
 				coord = { 64.0, 50.3, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Antidote administered
+						provider = { "i", 153676 },	-- Vial of Liquid
+					}),
+				},
 			}),
 			q(48857, {	-- All Hope is Lost
 				sourceQuests = {
@@ -117,10 +162,26 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127212 },	-- Kal'dran
 				coord = { 30.9, 52.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Calm down Kal'dran
+						provider = { "n", 127212 },	-- Kal'dran <Talanji's Retainer>
+						coord = { 31.0, 52.0, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Empowered Kal'dran slain
+						provider = { "n", 127394 },	-- Empowered Kal'dran
+						coord = { 29.2, 56.8, NAZMIR },
+					}),
+				},
 			}),
 			q(50976, {	-- An Ancient Curse
 				provider = { "o", 287081 },	-- Ancient Tablet
 				coord = { 52.9, 75.9, NAZMIR },
+				groups = {
+					objective(2, {	-- 0/1 Aiji the Accursed slain
+						provider = { "n", 133505 },	-- Aiji the Accursed
+						coord = { 53.0, 72.0, NAZMIR },
+					}),
+				},
 			}),
 			q(50933, {	-- An Unfortunate Event
 				provider = { "n", 135784 },	-- Imperial Guard
@@ -133,6 +194,10 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 49.3, 57.1, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Grand Ma'da Ateena slain
+						provider = { "n", 133472 },	-- Grand Ma'da Ateena <The Blood Matriarch>
+						coord = { 50.6, 57.8, NAZMIR },
+					}),
 					azeriteItem(155335),	-- Death-Pledged Shoulderguards
 					azeriteItem(159011),	-- Death-Pledged Hauberk
 					azeriteItem(155334),	-- Loa Speaker's Epaulets
@@ -156,13 +221,30 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 129165 },	-- Guard Satao
 				coord = { 63.1, 52.6, NAZMIR },
 				races = HORDE_ONLY,
-				groups = { i(153678) },	-- Sample Bottle (QI!)
+				qi = 153678,	-- Sample Bottle (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Western Blood Orb drained
+						provider = { "n", 129414 },	-- Western Blood Orb
+					}),
+					objective(2, {	-- 0/1 Eastern Blood Orb drained
+						provider = { "n", 131680 },	-- Eastern Blood Orb
+					}),
+					objective(3, {	-- 0/1 Southern Blood Orb drained
+						provider = { "n", 131681 },	-- Southern Blood Orb
+					}),
+				},
 			}),
 			q(49779, {	-- Bad to the Bone
 				sourceQuests = { 49778 },	-- Don't Go into the Light
 				provider = { "n", 130930 },	-- Zaluto
 				coord = { 24.1, 53.2, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Bone Raptor slain
+						provider = { "n", 130735 },	-- Bone Raptor
+						coord = { 24.4, 45.8, NAZMIR },
+					}),
+				},
 			}),
 			q(49067, {	-- Beseeching Bwonsamdi
 				sourceQuests = { 49064 },	-- Torga, the Turtle Loa
@@ -179,6 +261,11 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 133941 },	-- Minor Corruption
 				coord = { 69.2, 33.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Corrupted Energy destroyed
+						provider = { "n", 131286 },	-- Corrupted Energy
+					}),
+				},
 			}),
 			q(49440, {	-- Blood Troll on the Outside
 				sourceQuests = { 49278 },	-- Spiritual Restoration
@@ -186,7 +273,13 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 39.5, 43.9, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152785),	-- Jomubu's Juju Powder (QI!)
+					objective(2, {	-- 0/1 Speak to Witch Doctor Kejabu to complete the ritual
+						provider = { "n", 122795 },	-- Witch Doctor Kejabu
+						coord = { 39.6, 43.8, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Jomubu's Juju Powder
+						provider = { "i", 152785 },	-- Jomubu's Juju Powder
+					}),
 				},
 			}),
 			q(49941, {	-- Bone Procession
@@ -198,9 +291,13 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131253 },	-- Titan Keeper Hezrel
 				coord = { 68.6, 35.0, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 156528,	-- Titan Manipulator (PQI!)
 				groups = {
-					i(156527),	-- Reanimated Monstrosity Bones (QI!)
-					i(156528),	-- Titan Manipulator (QI!)
+					objective(1, {	-- 0/15 Reanimated Monstrosity Bones
+						provider = { "i", 156527 },	-- Reanimated Monstrosity Bones
+						coord = { 69.4, 33.4, NAZMIR },
+						cr = 131285,	-- Reanimated Monstrosity
+					}),
 					i(159078),	-- Potency Manipulator
 				},
 			}),
@@ -212,7 +309,16 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126079 },	-- Kol'jun Deathwalker
 				coord = { 38.9, 59.9, NAZMIR },
 				groups = {
-					i(153346),	-- Cursed Bone (QI!)
+					objective(1, {	-- 0/40 Cursed Bone
+						provider = { "i", 153346 },	-- Cursed Bone
+						crs = {
+							126107,	-- Kel'vax Skeleton Shaper
+							126112,	-- Kel'vax Warrior
+							126113,	-- Kel'vax Brute
+							126117,	-- Bound Scavenger
+							128934,	-- Phylactery Guardian
+						},
+					}),
 				},
 			}),
 			q(50079, {	-- Boom goes the Bomb
@@ -223,8 +329,17 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 132988 },	-- Patch
 				coord = { 44.9, 68.3, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 156847,	-- Seaforium Smoke Grenade (PQI!)
 				groups = {
-					i(156847),	-- Seaforium Smoke Grenade (QI!)
+					objective(1, {	-- 0/1 First Barricade destroyed
+						provider = { "n", 133020 },	-- Barricade
+					}),
+					objective(2, {	-- 0/1 Second Barricade destroyed
+						provider = { "n", 133026 },	-- Barricade
+					}),
+					objective(3, {	-- 0/1 Third Barricade destroyed
+						provider = { "n", 133027 },	-- Barricade
+					}),
 					i(159827),	-- Bomb-samdi Mojo Bombs
 				},
 			}),
@@ -232,7 +347,9 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 130481 },	-- Shinga Deathwalker
 				coord = { 39.0, 59.9, NAZMIR },
 				groups = {
-					i(153178),	-- Cremation Torch (QI!)
+					objective(1, {	-- 0/10 Defiled corpses burned
+						provider = { "i", 153178 },	-- Cremation Torch
+					}),
 				}
 			}),
 			q(49781, {	-- Catch Me if you Can
@@ -243,8 +360,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 130930 },	-- Zaluto
 				coord = { 24.1, 53.2, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 156481,	-- Jin'Tiki's Empowered Fetish (PQI!)
 				groups = {
-					i(156481),	-- Jin'Tiki's Empowered Fetish (QI!)
+					objective(1, {	-- 0/1 Ride Zaluto's raptor to defeat Zulajin
+						provider = { "n", 134395 },	-- Riding Raptor
+						coord = { 24.2, 53.2, NAZMIR },
+					}),
 					i(155556),	-- Jin'Tiki's Signet
 					i(159046),	-- Loa Speaker's Footpads
 					i(159048),	-- Ritual Flayer's Treads
@@ -267,6 +388,10 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 56.5, 26.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Summoner Yarz slain
+						provider = { "n", 127935 },	-- Summoner Yarz
+						coord = { 61.0, 18.2, NAZMIR },
+					}),
 					i(158981),	-- Death-Pledged Footguards
 					i(158974),	-- Fen Summoner's Cloak
 					i(158980),	-- Loa Speaker's Slippers
@@ -282,6 +407,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127215 },	-- Shadow Hunter Da'jul
 				coord = { 31.0, 52.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Zardrax Conduit slain
+						provider = { "n", 127255 },	-- Zardrax Conduit
+						coord = { 29.8, 57.4, NAZMIR },
+					}),
+				},
 			}),
 			q(54147, {	-- Confront the Val'kyr
 				sourceQuests = { 53781 },	-- Eyir
@@ -289,6 +420,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 61.2, 68.1, STORMHEIM },
 				races = HORDE_ONLY,
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Escort the Spirit of Vol'jin to Eyir
+						provider = { "n", 146865 },	-- Restless Spirit
+					}),
+				},
 			}),
 			q(49980, {	-- Containment Procedure
 				sourceQuests = {
@@ -300,6 +436,14 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 72.5, 29.4, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Speak to Titan Keeper Hezrel
+						provider = { "n", 131253 },	-- Titan Keeper Hezrel
+						coord = { 68.6, 35.0, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Grand Ma'da Ateena defeated
+						provider = { "n", 131515 },	-- Grand Ma'da Ateena <The Blood Matriarch>
+						coord = { 72.8, 29.0, NAZMIR },
+					}),
 					i(159085),	-- Ancient Loa-Blessed Mace
 					i(159086),	-- Corrupted Tribe Headsmasher
 					i(159083),	-- Degraded Empire Shortblade
@@ -317,12 +461,24 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131253 },	-- Titan Keeper Hezrel
 				coord = { 66.9, 38.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Blood-Infused Lasher slain
+						provider = { "n", 131168 },	-- Blood-Infused Lasher
+						coord = { 66.4, 37.6, NAZMIR },
+					}),
+				},
 			}),
 			q(49379, {	-- Crawg Free Zone
 				sourceQuests = { 49370 },	-- Rescue the Chronicler
 				provider = { "n", 129164 },	-- Chronicler Jabari
 				coord = { 62.7, 53.5, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Battle Crawg slain
+						provider = { "n", 128780 },	-- Battle Crawg
+						coord = { 61.6, 56.4, NAZMIR },
+					}),
+				},
 			}),
 			q(48573, {	-- Crocolisk Life
 				sourceQuests = { 48669 },	-- Urok, Terror of the Wetlands
@@ -330,7 +486,9 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 38.8, 77.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152596),	-- Sur'jan's Ritual Dagger (QI!)
+					objective(1, {	-- 0/8 Snapjaw mojo absorbed
+						provider = { "i", 152596 },	-- Sur'jan's Ritual Dagger
+					}),
 				},
 			}),
 			q(49132, {	-- Crushing the Skullcrushers
@@ -338,6 +496,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127960 },	-- Lashk
 				coord = { 58.5, 13.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Loa-Gutter Skullcrusher slain
+						provider = { "n", 127919 },	-- Loa-Gutter Skullcrusher
+						coord = { 56.0, 19.4, NAZMIR },
+					}),
+				},
 			}),
 			q(49479, {	-- Didn't Stop to Think if They Should
 				sourceQuests = {
@@ -348,6 +512,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126346 },	-- Chadwick Paxton
 				coord = { 25.9, 36.1, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Skycaller Gem empowered
+						provider = { "i", 154892 },	-- Skycaller Gem
+						cr = 126316,	-- Fangcaller Sithis
+					}),
+				},
 			}),
 			q(49778, {	-- Don't Go into the Light
 				sourceQuests = {
@@ -359,7 +529,13 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 24.1, 53.1, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156519),	-- Camoflauge Kit (QI!)
+					objective(1, {	-- 0/1 Zaluto Cured
+						provider = { "n", 130930 },	-- Zaluto <Imperial Guard Captain>
+						coord = { 24.2, 53.2, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Camoflauge Kit
+						provider = { "i", 156519 },	-- Camoflauge Kit
+					}),
 				},
 			}),
 			q(49569, {	-- Down by the Riverside
@@ -370,14 +546,24 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126213 },	-- Princess Talanji
 				coord = { 67.4, 42.2, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Patch to board the barge
+						provider = { "n", 130056 },	-- Patch <Gob Squad>
+						coord = { 65.6, 45.0, NAZMIR },
+					}),
+				},
 			}),
 			q(49071, {	-- Dreadtick Combustion
 				sourceQuests = { 49067 },	-- Beseeching Bwonsamdi
 				provider = { "n", 127960 },	-- Lashk
 				coord = { 56.5, 26.7, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 153024,	-- Scroll of Combustion (PQI!)
 				groups = {
-					i(153024),	-- Scroll of Combustion (QI!)
+					objective(1, {	-- 0/5 Dreadtick Leechers blown up
+						provider = { "n", 127925 },	-- Dreadtick Leecher
+						coord = { 58.8, 22.0, NAZMIR },
+					}),
 				},
 			}),
 			q(49378, {	-- Earn Their Trust
@@ -385,6 +571,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 129164 },	-- Chronicler Jabari
 				coord = { 62.7, 53.5, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Crawgling bonded
+						provider = { "n", 128808 },	-- Crawgling
+						coord = { 62.2, 52.8, NAZMIR },
+					}),
+				},
 			}),
 			q(47262, {	-- Ending the Blood Trolls
 				sourceQuests = {
@@ -394,6 +586,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 121241 },	-- Princess Talanji
 				coord = { 45.6, 74.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Grand Ma'da Ateena slain
+						provider = { "n", 121504 },	-- Grand Ma'da Ateena <The Blood Matriarch>
+						coord = { 45.0, 71.8, NAZMIR },
+					}),
+				},
 			}),
 			q(47660, {	-- Fallen Idols
 				sourceQuests = { 47525 },	-- Staying Hidden
@@ -401,6 +599,9 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 68.6, 46.6, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Stolen Idol of Krag'wa
+						provider = { "i", 151113 },	-- Stolen Idol of Krag'wa
+					}),
 					o_repeated({
 						i(151113),	-- Stolen Idol of Krag'wa
 						o(271648),	-- Stolen Idol of Krag'wa
@@ -418,6 +619,15 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 82.4, 27.3, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/40 Naga forces slain
+						provider = { "n", 123657 },	-- Main Objective
+					}),
+					objective(3, {	-- 0/10 Objective 1 slain
+						provider = { "n", 123797 },	-- Objective 1
+					}),
+					objective(4, {	-- 0/1 Grobathan slain
+						provider = { "n", 123486 },	-- Grobathan
+					}),
 					i(158993),	-- Death-Pledged Legguards
 					i(158992),	-- Loa Speaker's Trousers
 					i(158991),	-- Nazmani Warplate Wargreaves
@@ -431,6 +641,21 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 65.6, 17.9, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Hand of Fate summoned in Blood Coast
+						provider = { "n", 131613 },	-- Hand of Fate
+					}),
+					objective(2, {	-- 0/50 Undead destroyed
+						providers = {
+							{ "n", 127902 },	-- Enslaved Remains
+							{ "n", 127903 },	-- Reanimated Horror
+							{ "n", 138816 },	-- Loa-Gutter Summoner
+						},
+						coords = {
+							{ 64.6, 18.0, NAZMIR },
+							{ 63.2, 16.0, NAZMIR },
+							{ 63.2, 15.0, NAZMIR },
+						},
+					}),
 					i(158973),	-- Band of Destiny
 					i(153058),	-- Scroll of Fate's Hand (PQI!)
 				},
@@ -440,12 +665,34 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126289 },	-- Chadwick Paxton (with no legs)
 				coord = { 28.6, 43.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Chadwick Paxton's legs recovered
+						providers = {
+							{ "n", 126297 },	-- Chadwick's Legs
+							{ "n", 126299 },	-- Paxton's Legs
+							{ "n", 129661 },	-- Chadwick's Torso
+						},
+					}),
+					objective(2, {	-- 0/1 Chadwick Paxton fixed
+						provider = { "n", 126289 },	-- Chadwick Paxton
+						coord = { 28.6, 43.8, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Chadwick's Torso slain
+						provider = { "n", 129661 },	-- Chadwick's Torso
+					}),
+				},
 			}),
 			q(47245, {	-- Getting the Message
 				sourceQuests = { 49902 },	-- To Gloom Hollow
 				provider = { "n", 131213 },	-- Rokhan
 				coord = { 67.3, 42.3, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Disturbance investigated
+						provider = { "o", 272409 },	-- Message Rocket
+						coord = { 68.4, 43.9, NAZMIR },
+					}),
+				},
 			}),
 			q(50808, {	-- Halting the Empire's Fall
 				sourceQuests = { 51244 },	-- What Rots Beneath
@@ -454,6 +701,10 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				-- is this a breadcrumb?
 				groups = {
+					objective(1, {	-- 0/1 Rokhan flight path
+						provider = { "n", 137113 },	-- Rokhan
+						coord = { 51.8, 65.6, NAZMIR },
+					}),
 					i(245491, {	-- Bwonsamdi's Golden Gong (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -467,6 +718,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 123544 },	-- Patch
 				coord = { 82.3, 27.2, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Lord Slithin slain
+						provider = { "n", 123550 },	-- Lord Slithin
+						coord = { 78.6, 25.4, NAZMIR },
+					}),
+				},
 			}),
 			q(49079, {	-- Hir'eek, the Bat Loa
 				sourceQuests = {
@@ -477,7 +734,13 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 33.3, 45.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(153694),	-- Poisoned Dagger (PQI!)
+					objective(1, {	-- 0/1 Speak with Jo'chunga within the blood ritual pool
+						provider = { "i", 153694 },	-- Poisoned Dagger
+					}),
+					objective(2, {	-- 0/1 Hir'eek weakened
+						provider = { "n", 129395 },	-- Hir'eek <Lord of the Midnight Sky>
+						coord = { 31.8, 46.6, NAZMIR },
+					}),
 				},
 			}),
 			q(48890, {	-- How to Be a Blood Troll
@@ -485,6 +748,15 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127391 },	-- Bloodseeker Jo'chunga
 				coord = { 33.3, 45.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Unproven Drudge tested
+						providers = {
+							{ "n", 126933 },	-- Unproven Drudge
+							{ "n", 127075 },	-- Prisoner Binding
+						},
+						coord = { 32.2, 47.6, NAZMIR },
+					}),
+				},
 			}),
 			q(49935, {	-- How to Repair a Titan Keeper
 				sourceQuests = { 49932 },	-- Slumber No More
@@ -492,10 +764,17 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 66.9, 38.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156522),	-- Keeper Bolcan's Core (QI!)
-					o(281417, {	-- Keeper Shavras's Core
+					objective(1, {	-- 0/1 Keeper Shavras's Core
+						providers = {
+							{ "i", 156521 },	-- Keeper Shavras's Core
+							{ "o", 281417 },	-- Keeper Shavras's Core
+						},
 						coord = { 69.3, 39.8, NAZMIR },
-						groups = { i(156521) },	-- Keeper Shavras's Core (QI!)
+					}),
+					objective(2, {	-- 0/1 Keeper Bolcan's Core
+						provider = { "i", 156522 },	-- Keeper Bolcan's Core
+						coord = { 66.2, 33.8, NAZMIR },
+						cr = 131256,	-- Titan Keeper Bolcan
 					}),
 				},
 			}),
@@ -507,8 +786,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127215 },	-- Shadow Hunter Da'jul
 				coord = { 31.0, 52.0, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 153483,	-- Modified Blood Fetish (PQI!)
 				groups = {
-					i(153483),	-- Modified Blood Fetish (QI!)
+					objective(1, {	-- 0/3 Reconstructed Terror slain
+						provider = { "n", 127253 },	-- Reconstructed Terror
+						coord = { 30.0, 57.2, NAZMIR },
+					}),
 				},
 			}),
 			q(47659, {	-- Hunt the Hunter
@@ -517,6 +800,10 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 68.6, 46.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Warmother Boatema slain
+						provider = { "n", 123328 },	-- Warmother Boatema
+						coord = { 68.2, 51.4, NAZMIR },
+					}),
 					i(155383),	-- Bloody Warmother's Greatcloak
 					i(159040),	-- Death-Pledged Bindings
 					i(159038),	-- Loa Speaker's Bands
@@ -547,8 +834,12 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 				coord = { 47.2, 79.8, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 154724,	-- Ceremonial Torch (PQI!)
 				groups = {
-					i(154724),	-- Ceremonial Torch (QI!)
+					objective(1, {	-- 0/5 Dead Zandalari burned
+						provider = { "n", 121296 },	-- Dead Zandalari
+						coord = { 48.6, 79.8, NAZMIR },
+					}),
 					i(155322),	-- Death-Pledged Gauntlets
 					i(155329),	-- Death-Pledged Leggings
 					i(155321),	-- Loa Speaker's Gloves
@@ -573,7 +864,21 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 33.3, 45.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152989),	-- Kruga's Poisoned Claw (QI!)
+					objective(1, {	-- 0/1 Wardrummer Saljo removed
+						provider = { "n", 127999 },	-- Wardrummer Saljo
+						coord = { 31.4, 43.2, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Wardrummer Sheej removed
+						provider = { "n", 129380 },	-- Wardrummer Sheej
+						coord = { 35.2, 46.8, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Wardrummer Gix removed
+						provider = { "n", 129381 },	-- Wardrummer Gix
+						coord = { 31.2, 49.6, NAZMIR },
+					}),
+					objective(4, {	-- 0/1 Kruga's Poisoned Claw
+						provider = { "i", 152989 },	-- Kruga's Poisoned Claw
+					}),
 				},
 			}),
 			q(49382, {	-- It Seems You've Made a Friend
@@ -588,6 +893,9 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				-- verify whether or not "crawg free zone" is needed
 				groups = {
+					objective(1, {	-- 0/1 Krag'wa sought out
+						provider = { "n", 131747 },	-- See Krag'wa
+					}),
 					i(156566),	-- Dart (PET!)
 				},
 			}),
@@ -600,6 +908,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127961 },	-- Princess Talanji
 				coord = { 56.5, 26.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Jungo, Herald of G'huun slain
+						provider = { "n", 128184 },	-- Jungo, Herald of G'huun
+						coord = { 61.0, 18.0, NAZMIR },
+					}),
+				},
 			}),
 			q(47919, {	-- Just Say No to Cannibalism
 				sourceQuests = { 47924 },	-- Profanity Filter
@@ -608,6 +922,20 @@ maproot(ZANDALAR, NAZMIR, {
 					124933,	-- Kajosh
 				},
 				coord = { 51.7, 33.2, NAZMIR },
+				groups = {
+					objective(1, {	-- 0/1 Corpse Monger Nog'shra slain
+						provider = { "n", 124978 },	-- Corpse Monger Nog'shra
+						coord = { 49.2, 33.2, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Corpse Monger Yon'gi slain
+						provider = { "n", 124977 },	-- Corpse Monger Yon'gi
+						coord = { 50.4, 35.4, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Corpse Monger Jal'aka slain
+						provider = { "n", 124976 },	-- Corpse Monger Jal'aka
+						coord = { 49.6, 38.4, NAZMIR },
+					}),
+				},
 			}),
 			q(48478, {	-- Kel'vax's Home
 				sourceQuests = {
@@ -616,7 +944,29 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 				provider = { "n", 126080 },	-- Shinga Deathwalker
 				coord = { 39.0, 59.9, NAZMIR },
+				qi = 154130,	-- Spirit Powder (PQI!)
 				groups = {	-- quest is neutral, but rewards are Horde-only
+					objective(1, {	-- 0/1 Repaired Phylactery
+						providers = {
+							{ "i", 152468 },	-- Repaired Phylactery
+							{ "o", 278337 },	-- Repaired Phylactery
+						},
+						coord = { 40.9, 52.0, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Ancient Phylactery
+						providers = {
+							{ "i", 154136 },	-- Ancient Phylactery
+							{ "o", 278341 },	-- Ancient Phylactery
+						},
+						coord = { 39.4, 57.4, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Pristine Phylactery
+						providers = {
+							{ "i", 154137 },	-- Pristine Phylactery
+							{ "o", 278342 },	-- Pristine Phylactery
+						},
+						coord = { 38.4, 54.5, NAZMIR },
+					}),
 					i(158943, {	-- Nazmani Warplate Treads
 						races = HORDE_ONLY,
 					}),
@@ -641,39 +991,49 @@ maproot(ZANDALAR, NAZMIR, {
 					i(155341, {	-- Nazmani Warplate Vambraces
 						races = HORDE_ONLY,
 					}),
-					o(278341, {	-- Ancient Phylactery
-						coord = { 39.4, 57.4, NAZMIR },
-						groups = { i(154136) },	-- Ancient Phylactery (QI!)
-					}),
-					o(278342, {	-- Pristine Phylactery
-						coord = { 38.4, 54.5, NAZMIR },
-						groups = { i(154137) },	-- Pristine Phylactery (QI!)
-					}),
-					o(278337, {	-- Repaired Phylactery
-						coord = { 40.9, 52.0, NAZMIR },
-						groups = { i(152468) },	-- Repaired Phylactery (QI!)
-					}),
-					i(154130),	-- Spirit Powder (QI!)
 				},
 			}),
 			q(47998, {	-- Killing Cannibals
 				sourceQuests = { 47924 },	-- Profanity Filter
 				provider = { "n", 124933 },	-- Kajosh
 				coord = { 51.7, 33.2, NAZMIR },
+				groups = {
+					objective(1, {	-- 0/10 Natha'vor Cannibal slain
+						provider = { "n", 124688 },	-- Natha'vor Cannibal
+						coord = { 49.4, 36.4, NAZMIR },
+					}),
+				},
 			}),
 			q(47697, {	-- Krag'wa's Aid
 				sourceQuests = { 47696 },	-- Krag'wa the Terrible
 				provider = { "n", 124641 },	-- Shadow Hunter Mutumba
 				coord = { 75.1, 56.5, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Return to Gloom Hollow
+						provider = { "n", 124675 },	-- Gloom Hollow
+					}),
+				},
 			}),
 			q(48090, {	-- Krag'wa's Chosen
 				sourceQuest = 47918,	-- To Serve Krag'wa
 				provider = { "n", 125317 },	-- Shadow Hunter Narez
 				coord = { 77.7, 53.2, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 158071,	-- Empowerment Potion (PQI!)
 				groups = {
-					i(158071),	-- Empowerment Potion (QI!)
+					objective(1, {	-- 0/1 Wag'shash the Bold rescued
+						provider = { "n", 125329 },	-- Wag'shash the Bold
+						coord = { 82.4, 55.8, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Krol'dra the Wise rescued
+						provider = { "n", 125507 },	-- Krol'dra the Wise
+						coord = { 80.4, 50.2, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Wok'grug the Clever rescued
+						provider = { "n", 125508 },	-- Wok'grug the Clever
+						coord = { 79.4, 53.8, NAZMIR },
+					}),
 				},
 			}),
 			q(47696, {	-- Krag'wa the Terrible
@@ -682,6 +1042,17 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 75.3, 56.4, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/100 Blood troll forces slain
+						providers = {
+							{ "n", 123440 },	-- Bloodhunter War Slave
+							{ "n", 123442 },	-- Unliving Battlebeast <Ren'Zuli's Mount>
+							{ "n", 126089 },	-- Bloodhunter Warrior
+							{ "n", 123439 },	-- Bloodhunter War-Witch
+							{ "n", 123441 },	-- Bloodhunter Warmother
+							{ "n", 123443 },	-- Bloodbound Raptor
+							{ "n", 124628 },	-- Ren'Zuli <The Loahunter>
+						},
+					}),
 					i(159015),	-- Death-Pledged Boots
 					i(158986),	-- Death-Pledged Gloves
 					i(158985),	-- Loa Speaker's Handwraps
@@ -702,6 +1073,18 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 130844 },	-- Princess Talanji
 				coord = { 47.2, 79.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Blood trolls slain
+						providers = {
+							{ "n", 120606 },	-- Blood Troll Hexxer
+							{ "n", 120607 },	-- Blood Troll Brutalizer
+						},
+						coords = {
+							{ 48.6, 79.8, NAZMIR },
+							{ 48.2, 78.4, NAZMIR },
+						},
+					}),
+				},
 			}),
 			q(49130, {	-- Loa-Free Diet
 				sourceQuests = { 49126 },	-- Forcing Fate's Hand
@@ -709,7 +1092,13 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 58.5, 13.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(153070),	-- Parts of Torga (QI!)
+					objective(1, {	-- 0/6 Parts of Torga
+						provider = { "i", 153070 },	-- Parts of Torga
+						crs = {
+							127921,	-- Loa-Gutter Butcher
+							128048,	-- Loa-Gutter Darter
+						},
+					}),
 				},
 			}),
 			q(48800, {	-- Mark of the Bat
@@ -721,9 +1110,21 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 33.3, 45.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(153672),	-- Vashera's Talisman (QI!)
-					i(153671),	-- Yialu's Talisman (QI!)
-					i(153674),	-- Zu'Anji's Talisman (QI!)
+					objective(1, {	-- 0/1 Yialu's Talisman
+						provider = { "i", 153671 },	-- Yialu's Talisman
+						coord = { 33.6, 49.2, NAZMIR },
+						cr = 126891,	-- Blood Witch Yialu
+					}),
+					objective(2, {	-- 0/1 Vashera's Talisman
+						provider = { "i", 153672 },	-- Vashera's Talisman
+						coord = { 30.8, 45.2, NAZMIR },
+						cr = 126888,	-- Blood Witch Vashera
+					}),
+					objective(3, {	-- 0/1 Zu'Anji's Talisman
+						provider = { "i", 153674 },	-- Zu'Anji's Talisman
+						coord = { 32.6, 49.2, NAZMIR },
+						cr = 126890,	-- Blood Priestess Zu'Anji
+					}),
 					i(159075),	-- Bloodhex Talisman
 					i(158970),	-- Death-Pledged Vambraces
 					i(158968),	-- Loa Speaker's Wraps
@@ -741,9 +1142,15 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 34.0, 78.6, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156621),	-- Sur'jan's Helm (QI!)
-					i(156620),	-- Sur'jan's Left Shoulderpad (QI!)
-					i(156619),	-- Sur'jan's Right Shoulderpad (QI!)
+					objective(1, {	-- 0/1 Sur'jan's Helm
+						provider = { "i", 156621 },	-- Sur'jan's Helm
+					}),
+					objective(2, {	-- 0/1 Sur'jan's Left Shoulderpad
+						provider = { "i", 156620 },	-- Sur'jan's Left Shoulderpad
+					}),
+					objective(3, {	-- 0/1 Sur'jan's Right Shoulderpad
+						provider = { "i", 156619 },	-- Sur'jan's Right Shoulderpad
+					}),
 				},
 			}),
 			q(54940, {	-- Necessity is the MOTHER
@@ -756,18 +1163,33 @@ maproot(ZANDALAR, NAZMIR, {
 					ADDED_9_2_0,	-- Reported available again 2022-03-21
 				},
 				maps = { 1382 },	-- Uldir (Scenario)
+				groups = {
+					objective(1, {	-- 0/1 East Console activated
+						provider = { "o", 321736 },	-- Waygate Console
+					}),
+					objective(2, {	-- 0/1 West Console activated
+						provider = { "o", 322588 },	-- Waygate Console
+					}),
+				},
 			}),
 			q(49125, {	-- Negative Blood
 				sourceQuests = { 49120 },	-- Speaking with the Dead
 				provider = { "n", 127958 },	-- Kisha
 				coord = { 56.5, 26.7, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 160559,	-- Scroll of Purification (PQI!)
 				groups = {
-					o(280347, {	-- Scroll of Fate's Hand
-						coord = { 62.3, 24.6, NAZMIR },
-						groups = { i(156568) },	-- Damaged Scroll of Fate's Hand (QI!)
+					objective(1, {	-- 0/8 Corrupted Loa Blood destroyed
+						provider = { "n", 138536 },	-- Corrupted Loa Blood
+						coord = { 62.0, 24.4, NAZMIR },
 					}),
-					i(160559),	-- Scroll of Purification (QI!)
+					objective(2, {	-- 0/1 Damaged Scroll of Fate's Hand
+						providers = {
+							{ "i", 156568 },	-- Damaged Scroll of Fate's Hand
+							{ "o", 280347 },	-- Scroll of Fate's Hand
+						},
+						coord = { 62.3, 24.6, NAZMIR },
+					}),
 				},
 			}),
 			q(47597, {	-- No Goblin Left Behind
@@ -775,6 +1197,18 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 123178 },	-- Patch
 				coord = { 74.5, 38.9, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Grit rescued
+						provider = { "n", 123233 },	-- Grit <Gob Squad>
+						coord = { 77.0, 32.6, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Newt rescued
+						provider = { "n", 123234 },	-- Newt <Gob Squad>
+					}),
+					objective(3, {	-- 0/1 Volt rescued
+						provider = { "n", 123237 },	-- Volt <Gob Squad>
+					}),
+				},
 			}),
 			q(48498, {	-- No Mercy for Sithis
 				sourceQuests = { 48496 },	-- Reuniting the Company
@@ -782,7 +1216,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 26.6, 37.9, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(154892),	-- Skycaller Gem (QI!)
+					objective(1, {	-- 0/1 Skycaller Gem
+						provider = { "i", 154892 },	-- Skycaller Gem
+						coord = { 25.6, 37.8, NAZMIR },
+						cr = 126316,	-- Fangcaller Sithis
+					}),
 				},
 			}),
 			q(49776, {	-- No Problem Tar Can't Solve
@@ -791,7 +1229,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 24.1, 53.1, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(155913),	-- Sticky Tar (QI!)
+					objective(1, {	-- 0/6 Sticky Tar
+						provider = { "i", 155913 },	-- Sticky Tar
+						coord = { 20.6, 51.6, NAZMIR },
+						cr = 130720,	-- Tar Ooze
+					}),
 				},
 			}),
 			q(49955, {	-- Not Fit for This Plane
@@ -803,6 +1245,20 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131253 },	-- Titan Keeper Hezrel
 				coord = { 68.6, 35.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Faceless Ones destroyed
+						providers = {
+							{ "n", 131150 },	-- Faceless Corruptor
+							{ "n", 131151 },	-- Faceless Destroyer
+							{ "n", 131152 },	-- Faceless Subjugator
+						},
+						coords = {
+							{ 70.6, 32.4, NAZMIR },
+							{ 71.2, 30.0, NAZMIR },
+							{ 70.6, 30.8, NAZMIR },
+						},
+					}),
+				},
 			}),
 			q(49377, {	-- Off With Her Head
 				sourceQuests = { 49366 },	-- Aid the Wounded
@@ -810,7 +1266,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 63.1, 52.6, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(153572),	-- Nagla's Head (QI!)
+					objective(1, {	-- 0/1 Nagla's Head
+						provider = { "i", 153572 },	-- Nagla's Head
+						coord = { 62.0, 57.0, NAZMIR },
+						cr = 128770,	-- Warmother Nagla
+					}),
 					i(159089),	-- Amaki Scalper
 					i(159095),	-- Bloodhunter Greatblade
 					i(159091),	-- Bloodrite Sticker
@@ -828,12 +1288,36 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127216 },	-- Zardrax the Empowerer
 				coord = { 30.9, 52.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Listen to Zardrax
+						provider = { "n", 127216 },	-- Zardrax the Empowerer
+						coord = { 31.0, 52.0, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Break free of Zardrax's control
+						provider = { "n", 127384 },	-- Zardrax the Empowerer
+						coord = { 31.0, 52.0, NAZMIR },
+					}),
+				},
 			}),
 			q(49777, {	-- On the Run
 				sourceQuests = { 50933 },	-- An Unfortunate Event
 				provider = { "n", 130930 },	-- Zaluto
 				coord = { 24.1, 53.1, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Razjuto exiled
+						provider = { "n", 131135 },	-- Razjuto
+						coord = { 21.4, 55.0, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Mojoba exiled
+						provider = { "n", 131132 },	-- Mojoba
+						coord = { 23.4, 47.6, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Teshyambi exiled
+						provider = { "n", 131129 },	-- Teshyambi
+						coord = { 21.2, 50.4, NAZMIR },
+					}),
+				},
 			}),
 			q(48869, {	-- Payback's a Lich
 				sourceQuests = {
@@ -845,6 +1329,10 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 30.9, 52.1, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Zardrax the Empowerer slain
+						provider = { "n", 127298 },	-- Zardrax the Empowerer
+						coord = { 31.4, 57.6, NAZMIR },
+					}),
 					i(155378),	-- Zardax's Tattered Drape
 					i(155374),	-- Death Defier's Aegis
 					i(155375),	-- Ghoulish Blood Idol
@@ -855,6 +1343,15 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 133125 },	-- Princess Talanji
 				coord = { 45.2, 60.5, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Petition Krag'wa for aid
+						provider = { "n", 140283 },	-- Krag'wa the Huge
+						coord = { 45.2, 60.6, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Krag'wa ridden
+						provider = { "n", 140314 },	-- Krag'wa Ridden
+					}),
+				},
 			}),
 			q(47598, {	-- Pilfering and Fencing
 				sourceQuests = {
@@ -865,7 +1362,15 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 82.2, 27.3, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(151202),	-- Ancient Titan Relics (QI!)
+					objective(1, {	-- 0/20 Ancient Titan Relics
+						provider = { "i", 151202 },	-- Ancient Titan Relics
+						crs = {
+							123588,	-- Vilescale Warrior
+							125229,	-- Vilescale Tidebinder
+							125240,	-- Vilescale Hydromancer
+							125242,	-- Vilescale Scavenger
+						},
+					}),
 				},
 			}),
 			q(49078, {	-- Poisoning the Brood
@@ -877,7 +1382,9 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 33.3, 45.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(153012),	-- Poisoned Mojo Flask (QI!)
+					objective(1, {	-- 0/5 Tamed Warspawn poisoned
+						provider = { "i", 153012 },	-- Poisoned Mojo Flask
+					}),
 				},
 			}),
 			q(48825, {	-- Power Denied
@@ -886,14 +1393,21 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 30.9, 52.0, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(153482),	-- Blood Fetish (QI!)
+					objective(1, {	-- 0/1 Blood Fetish
+						provider = { "i", 153482 },	-- Blood Fetish
+						coord = { 33.0, 58.6, NAZMIR },
+						cr = 127225,	-- Hexxer Nana'kwug
+					}),
 				},
 			}),
 			q(47924, {	-- Profanity Filter
 				provider = { "n", 124666 },	-- Kajosh
 				coord = { 55.1, 36.7, NAZMIR },
+				qi = 151849,	-- Scroll of Inferno (PQI!)
 				groups = {
-					i(151849),	-- Scroll of Inferno (QI!)
+					objective(1, {	-- 0/5 Profane Totem destroyed
+						provider = { "n", 124949 },	-- Profane Totem
+					}),
 				},
 			}),
 			q(49957, {	-- Protocol Recovery
@@ -906,7 +1420,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 68.6, 35.0, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156537),	-- Containment Protocol (QI!)
+					objective(1, {	-- 0/1 Containment Protocol
+						provider = { "i", 156537 },	-- Containment Protocol
+						coord = { 72.6, 29.2, NAZMIR },
+						cr = 131153,	-- Overlord Kraxis
+					}),
 				},
 			}),
 			q(48574, {	-- Pulling Fangs
@@ -915,7 +1433,13 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 38.8, 77.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152595),	-- Saurid Teeth (QI!)
+					objective(1, {	-- 0/40 Saurid Teeth
+						provider = { "i", 152595 },	-- Saurid Teeth
+						crs = {
+							126689,	-- Sickly Saurid
+							127000,	-- Sickly Saurid
+						},
+					}),
 				},
 			}),
 			q(50076, {	-- Rally the Warriors
@@ -923,20 +1447,48 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 121288 },	-- Princess Talanji
 				coord = { 39.3, 78.1, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Talanji's Speech Heard
+						provider = { "n", 121288 },	-- Princess Talanji
+						coord = { 39.2, 79.0, NAZMIR },
+					}),
+				},
 			}),
 			q(47602, {	-- Ready For Action
 				sourceQuests = { 47601 },	-- Field Evaluation
 				provider = { "n", 123878 },	-- Patch
 				coord = { 81.4, 26.2, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Obtain ride from Newt's Emergency Rocket
+						provider = { "n", 125244 },	-- Newt's Emergency Rocket
+						coord = { 81.4, 26.2, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Newt's Rocket Ready
+						provider = { "n", 125245 },	-- Newt <Gob Squad>
+						coord = { 81.4, 26.2, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Return to Talanji
+						provider = { "n", 121288 },	-- Princess Talanji
+						coord = { 39.2, 79.0, NAZMIR },
+					}),
+				},
 			}),
 			q(49780, {	-- Recovering Ancient Fire
 				sourceQuests = { 49778 },	-- Don't Go into the Light
 				provider = { "n", 131231 },	-- Jin'Tiki
 				coord = { 24.1, 53.1, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 156480,	-- Jin'Tiki's Fetish (PQI!)
 				groups = {
-					i(156480),	-- Jin'Tiki's Fetish (QI!)
+					objective(1, {	-- 0/4 Fire mojo absorbed
+						providers = {
+							{ "n", 131202 },	-- Statue 01
+							{ "n", 134402 },	-- Statue 02
+							{ "n", 134403 },	-- Statue 03
+							{ "n", 134404 },	-- Statue 04
+						},
+					}),
 				},
 			}),
 			q(49937, {	-- Recovering Remnants
@@ -945,7 +1497,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 66.9, 38.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156524),	-- Titan Plating (QI!)
+					objective(1, {	-- 0/25 Titan Plating
+						provider = { "i", 156524 },	-- Titan Plating
+						coord = { 69.8, 39.2, NAZMIR },
+						cr = 131169,	-- Nazwathan Spectre
+					}),
 				},
 			}),
 			q(47491, {	-- Remnants of the Damned
@@ -954,9 +1510,12 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 39.5, 24.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					o(278691, {	-- Sarcophagus Lid
+					objective(1, {	-- 0/6 Decaying Bloodstone
+						providers = {
+							{ "i", 150753 },	-- Decaying Bloodstone
+							{ "o", 278691 },	-- Sarcophagus Lid
+						},
 						coord = { 39.6, 34.9, NAZMIR },
-						groups = { i(150753) },	-- Decaying Bloodstone (QI!)
 					}),
 				},
 			}),
@@ -965,20 +1524,39 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131213 },	-- Rokhan
 				coord = { 67.4, 42.4, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Patch located
+						provider = { "n", 123178 },	-- Patch <Gob Squad>
+						coord = { 74.6, 38.8, NAZMIR },
+					}),
+				},
 			}),
 			q(49370, {	-- Rescue the Chronicler
 				sourceQuests = { 49366 },	-- Aid the Wounded
 				provider = { "n", 129165 },	-- Guard Satao
 				coord = { 63.1, 52.6, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Chronicler Jabari released
+						provider = { "n", 129164 },	-- Chronicler Jabari
+						coord = { 62.6, 53.4, NAZMIR },
+					}),
+				},
 			}),
 			q(48473, {	-- Respecting the Rites
 				provider = { "n", 130481 },	-- Shinga Deathwalker
 				coord = { 39.0, 59.9, NAZMIR },
 				groups = {
-					o(281361, {	-- Ritual Powder
+					objective(1, {	-- 0/5 Ritual Torches lit
+						provider = { "o", 277693 },	-- Ritual Torch
+						coord = { 40.2, 62.3, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Ritual Powder
+						providers = {
+							{ "i", 157793 },	-- Ritual Powder
+							{ "o", 281361 },	-- Ritual Powder
+						},
 						coord = { 41.3, 62.7, NAZMIR },
-						groups = { i(157793) },	-- Ritual Powder (QI!)
 					}),
 				}
 			}),
@@ -988,6 +1566,17 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 25.9, 36.1, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/20 Enraged Sethrak slain
+						providers = {
+							{ "n", 126406 },	-- Enraged Sethrak Ravager
+							{ "n", 126407 },	-- Enraged Sethrak Warden
+							{ "n", 129865 },	-- Enraged Sethrak Warden
+						},
+						coords = {
+							{ 27.0, 38.8, NAZMIR },
+							{ 27.0, 39.0, NAZMIR },
+						},
+					}),
 					i(153519),	-- Skycaller Gem (QI!)
 				},
 			}),
@@ -996,6 +1585,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131253 },	-- Titan Keeper Hezrel
 				coord = { 72.4, 29.3, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride Titan Keeper Hezrel back to Gloom Hollow
+						provider = { "n", 131501 },	-- Titan Keeper Hezrel
+						coord = { 71.8, 30.2, NAZMIR },
+					}),
+				},
 			}),
 			q(48496, {	-- Reuniting the Company
 				sourceQuests = { 48492 },	-- Getting a Leg Up
@@ -1003,6 +1598,22 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 28.6, 43.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Anna Bizrim rescued
+						provider = { "o", 273585 },	-- Sethrak Cage
+						coord = { 26.3, 40.4, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Timothy Zartlin rescued
+						provider = { "o", 273679 },	-- Sethrak Cage
+						coord = { 27.5, 38.7, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Clayton Backston rescued
+						provider = { "o", 273680 },	-- Sethrak Cage
+						coord = { 27.5, 41.2, NAZMIR },
+					}),
+					objective(4, {	-- 0/1 Ingrid Bellix rescued
+						provider = { "o", 273678 },	-- Sethrak Cage
+						coord = { 26.6, 38.1, NAZMIR },
+					}),
 					i(158950),	-- Death-Pledged Grips
 					i(155342),	-- Death-Pledged Wristguards
 					i(158949),	-- Loa Speaker's Grips
@@ -1021,8 +1632,12 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 				coord = { 74.7, 39.0, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 151363,	-- Ticker's Rocket Launcher (PQI!)
 				groups = {
-					i(151363),	-- Ticker's Rocket Launcher (QI!)
+					objective(1, {	-- 0/4 Vilescale Behemoth slain
+						provider = { "n", 123461 },	-- Vilescale Behemoth
+						coord = { 80.8, 33.6, NAZMIR },
+					}),
 					i(159002),	-- Death-Pledged Girdle
 					i(159001),	-- Loa Speaker's Cinch
 					i(159000),	-- Nazmani Warplate Waistguard
@@ -1038,8 +1653,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126713 },	-- Sur'jan
 				coord = { 34.0, 78.7, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 152610,	-- Sur'jan's Grappling Hook (PQI!)
 				groups = {
-					i(152610),	-- Sur'jan's Grappling Hook (QI!)
+					objective(1, {	-- 0/8 Primal Skyterror slain
+						provider = { "n", 126702 },	-- Primal Skyterror
+						coord = { 35.8, 85.4, NAZMIR },
+					}),
 				},
 			}),
 			q(49131, {	-- Sanctifying Ground
@@ -1047,6 +1666,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127961 },	-- Princess Talanji
 				coord = { 58.5, 13.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Sanctifying Totem placed
+						provider = { "n", 128179 },	-- Sanctifying Totem
+						coord = { 55.6, 21.5, NAZMIR },
+					}),
+				},
 			}),
 			q(47925, {	-- Shoak's on the Menu
 				description = "You must complete this storyline for Shoak to appear in Gloom Hollow.",
@@ -1057,6 +1682,10 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 				coord = { 51.7, 33.2, NAZMIR },
 				groups = {
+					objective(2, {	-- 0/1 Shoak slain
+						provider = { "n", 124774 },	-- Shoak
+						coord = { 49.4, 39.2, NAZMIR },
+					}),
 					n(FACTION_HEADER_ALLIANCE, {
 						description = "Alliance rewards are only earned when completing this on a Horde character, not as Alliance.",
 						races = ALLIANCE_ONLY,
@@ -1088,6 +1717,20 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126346 },	-- Chadwick Paxton
 				coord = { 28.6, 43.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Sethrak forces slain
+						providers = {
+							{ "n", 126288 },	-- Sethrak Ravager
+							{ "n", 126314 },	-- Sethrak Warden
+							{ "n", 126342 },	-- Sethrak Skycaller
+							{ "n", 129901 },	-- Sethrak Warbringer
+						},
+						coords = {
+							{ 27.4, 39.8, NAZMIR },
+							{ 28.0, 40.4, NAZMIR },
+						},
+					}),
+				},
 			}),
 			q(49932, {	-- Slumber No More
 				sourceQuests = {
@@ -1098,9 +1741,15 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 67.4, 41.9, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					o(280480, {	-- Damaged Core
+					objective(1, {	-- 0/1 Deactivated titan keeper awakened
+						provider = { "n", 131299 },	-- Deactivated Titan Keeper
+					}),
+					objective(2, {	-- 0/1 Damaged Core
+						providers = {
+							{ "i", 156593 },	-- Damaged Core
+							{ "o", 280480 },	-- Titan Keeper Data Core
+						},
 						coord = { 66.9, 38.8, NAZMIR },
-						groups = { i(156593) },	-- Damaged Core (QI!)
 					}),
 				},
 			}),
@@ -1110,7 +1759,13 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 39.6, 43.9, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152785),	-- Jomubu's Juju Powder (QI!)
+					objective(1, {	-- 0/1 Find Bloodseeker Jo'chunga
+						provider = { "n", 127128 },	-- Bloodseeker Jo'chunga
+						coord = { 32.4, 46.2, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Jomubu's Juju Powder
+						provider = { "i", 152785 },	-- Jomubu's Juju Powder
+					}),
 				},
 			}),
 			q(47249, {	-- Soulbound
@@ -1125,6 +1780,10 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 39.5, 24.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Grand Ma'da Ateena slain
+						provider = { "n", 122711 },	-- Grand Ma'da Ateena <The Blood Matriarch>
+						coord = { 39.4, 30.2, NAZMIR },
+					}),
 					i(155347),	-- Bloodrite Headchopper
 					i(155344),	-- Ceremonial Limb Chopper
 					i(155350),	-- Death Sworn Blade
@@ -1140,6 +1799,18 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 128096 },	-- Bwonsamdi
 				coord = { 56.5, 26.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Blood troll souls claimed
+						providers = {
+							{ "n", 127928 },	-- Loa-Gutter Drudge
+							{ "n", 127978 },	-- Loa-Gutter Hexxer
+						},
+						coords = {
+							{ 59.4, 20.2, NAZMIR },
+							{ 59.0, 22.8, NAZMIR },
+						},
+					}),
+				},
 			}),
 			q(49120, {	-- Speaking with the Dead
 				sourceQuests = {
@@ -1157,6 +1828,17 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 39.5, 43.9, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/3 Drained Spirits restored
+						providers = {
+							{ "n", 128875 },	-- Drained Spirit
+							{ "n", 128898 },	-- Drained Spirit
+							{ "n", 128902 },	-- Drained Spirit
+							{ "n", 134363 },	-- Drained Spirit
+							{ "n", 128885 },	-- Tiki of the Hearth
+							{ "n", 128899 },	-- Tiki of the Storehouse
+							{ "n", 134365 },	-- Tiki of Stables
+						},
+					}),
 					i(153514),	-- Hanzabu's Charm (QI!)
 				},
 			}),
@@ -1175,6 +1857,12 @@ maproot(ZANDALAR, NAZMIR, {
 					REMOVED_8_2_0,	-- Retired with the implementation of 8.2
 					ADDED_9_2_0,	-- Reported available again 2022-03-21
 				},
+				groups = {
+					objective(1, {	-- 0/1 Brann's Flying Machine boarded
+						provider = { "n", 149869 },	-- Brann's Flying Machine
+						coord = { 58.0, 50.6, NAZMIR },
+					}),
+				},
 			}),
 			q(49477, {	-- Surprise Backup
 				provider = { "o", 278577 },	-- Torn Horde Missive
@@ -1189,6 +1877,12 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 				provider = { "n", 136608 },	-- Jani
 				coord = { 53.9, 74.1, NAZMIR },
+				groups = {
+					objective(2, {	-- 0/1 Cursed Coin planted
+						provider = { "o", 281406 },	-- Cursed Coin
+						coord = { 59.7, 68.7, NAZMIR },
+					}),
+				},
 			}),
 			q(50082, {	-- Target of Opportunity
 				sourceQuests = {
@@ -1199,6 +1893,10 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 44.1, 62.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Meet with Talanji
+						provider = { "n", 133401 },	-- Princess Talanji
+						coord = { 44.2, 62.8, NAZMIR },
+					}),
 					i(159036),	-- Death-Pledged Chain
 					i(159027),	-- Death-Pledged Breeches
 					i(159035),	-- Loa Speaker's Cincture
@@ -1222,6 +1920,12 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126713 },	-- Sur'jan
 				coord = { 34.0, 78.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Skyterror egg destroyed
+						provider = { "o", 273827 },	-- Skyterror Egg
+						coord = { 33.7, 86.1, NAZMIR },
+					}),
+				},
 			}),
 			q(47247, {	-- That Which Haunts the Dead
 				sourceQuests = { 47880 },	-- A Tribute for Death
@@ -1229,6 +1933,14 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 39.5, 24.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Warlord Malaja slain
+						provider = { "n", 122664 },	-- Warlord Malaja
+						coord = { 43.2, 30.0, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Hex Priestess Tizeja slain
+						provider = { "n", 122666 },	-- Hex Priestess Tizeja
+						coord = { 36.2, 29.8, NAZMIR },
+					}),
 					i(155338),	-- Death-Pledged Belt
 					i(159052),	-- Death-Pledged Grasps
 					i(155337),	-- Loa Speaker's Cord
@@ -1250,6 +1962,21 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 121288 },	-- Princess Talanji
 				coord = { 39.3, 77.6, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Meet Talanji at Bloodfire Ravine
+						provider = { "n", 132131 },	-- Princess Talanji
+					}),
+					objective(2, {	-- 0/8 Blood Trolls slain
+						providers = {
+							{ "n", 132132 },	-- Objective
+							{ "n", 132316 },	-- Bloodfire Hexxer
+							{ "n", 132710 },	-- Bloodfire Venomspitter
+							{ "n", 132315 },	-- Bloodfire Battle-Slave
+							{ "n", 132678 },	-- Bloodfire Necromancer
+							{ "n", 132230 },	-- Warmother Molaka
+						},
+					}),
+				},
 			}),
 			q(48584, {	-- The Blood of My Enemies
 				sourceQuests = {
@@ -1260,9 +1987,15 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 126713 },
 				coord = { 34.0, 78.6, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 156618,	-- Sur'jan's Dreadtick Gasser (PQI!)
 				groups = {
-					i(152611),	-- Coagulated Dreadtick Blood (QI!)
-					i(156618),	-- Sur'jan's Dreadtick Gasser (QI!)
+					objective(1, {	-- 0/45 Coagulated Dreadtick Blood
+						provider = { "i", 152611 },	-- Coagulated Dreadtick Blood
+						crs = {
+							126749,	-- Dreadtick Latcher
+							134057,	-- Dreadtick Latcher
+						},
+					}),
 				},
 			}),
 			q(50083, {	-- The Crawg Ma'da
@@ -1271,7 +2004,18 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 45.4, 58.6, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156868),	-- Crawg Poison Gland (QI!)
+					objective(1, {	-- 0/1 Crawg Poison Gland
+						provider = { "i", 156868 },	-- Crawg Poison Gland
+						coord = { 47.4, 54.8, NAZMIR },
+						cr = 133173,	-- Vicious War Crawg
+					}),
+					objective(2, {	-- 0/1 Amaka the Crawg Ma'da slain
+						providers = {
+							{ "n", 133172 },	-- Amaka the Crawg Ma'da
+							{ "n", 140538 },	-- Amaka the Crawg Ma'da
+						},
+						coord = { 47.0, 54.0, NAZMIR },
+					}),
 				},
 			}),
 			q(48480, {	-- The Fall of Kel'vax
@@ -1281,6 +2025,12 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 				provider = { "n", 126080 },	-- Shinga Deathwalker
 				coord = { 39.0, 59.9, NAZMIR },
+				groups = {
+					objective(1, {	-- 0/1 Kel'vax Deathwalker slain
+						provider = { "n", 126126 },	-- Kel'vax Deathwalker
+						coord = { 41.8, 57.6, NAZMIR },
+					}),
+				},
 			}),
 			q(49432, {	-- The Forlorn Soul
 				sourceQuests = {
@@ -1291,6 +2041,12 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 42.5, 31.3, NAZMIR },
 				races = HORDE_ONLY,
 				-- SQ needs verification.
+				groups = {
+					objective(2, {	-- 0/1 Matron Shaazula subdued
+						provider = { "n", 126616 },	-- The Matron Shaazula
+						coord = { 39.6, 34.8, NAZMIR },
+					}),
+				},
 			}),
 			q(47623, {	-- The Last Witch Doctor of Krag'wa
 				sourceQuests = {
@@ -1301,7 +2057,12 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 75.3, 56.3, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(157805),	-- Scepter of Rebirth (QI!)
+					objective(1, {	-- 0/1 Scepter of Rebirth
+						provider = { "i", 157805 },	-- Scepter of Rebirth
+					}),
+					objective(2, {	-- 0/1 Ritual performed
+						provider = { "n", 123128 },	-- Ritual Performed
+					}),
 				},
 			}),
 			q(47868, {	-- The Necropolis
@@ -1318,18 +2079,34 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 132333 },	-- Princess Talanji
 				coord = { 44.9, 68.6, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Zandalari Soldiers healed
+						provider = { "n", 132985 },	-- Zandalari Soldier
+						coord = { 45.0, 67.0, NAZMIR },
+					}),
+				},
 			}),
 			q(47241, {	-- The Shadow of Death
 				sourceQuests = { 47188 },	-- The Aid of the Loa
 				provider = { "n", 121288 },	-- Princess Talanji
 				coord = { 39.2, 79.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(4, {	-- 0/1 Hanzabu slain
+						provider = { "n", 122956 },	-- Hanzabu
+					}),
+				},
 			}),
 			q(51302, {	-- The Underrot: Sealing G'huun's Corruption
 				sourceQuests = { 51244 },	-- What Rots Beneath
 				provider = { "n", 137112 },	-- Titan Keeper Hezrel
 				coord = { 51.7, 65.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Unbound Abomination slain
+						provider = { "n", 133007 },	-- Unbound Abomination
+					}),
+				},
 			}),
 			q(47596, {	-- There Is No Plan "B"
 				sourceQuests = {
@@ -1340,17 +2117,26 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 82.3, 27.2, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					o(271747, {	-- Broken Elevating Gears
-						coord = { 79.2, 27.5, NAZMIR },
-						groups = { i(151209) },	-- Broken Elevating Gears (QI!)
-					}),
-					o(271746, {	-- Damaged Artillery Barrel
+					objective(1, {	-- 0/1 Damaged A.M.O.D. Barrel
+						providers = {
+							{ "i", 151208 },	-- Damaged A.M.O.D. Barrel
+							{ "o", 271746 },	-- Damaged Artillery Barrel
+						},
 						coord = { 77.7, 25.5, NAZMIR },
-						groups = { i(151208) },	-- Damaged A.M.O.D. Barrel (QI!)
 					}),
-					o(271748, {	-- Shattered Firing Mechanism
+					objective(2, {	-- 0/1 Broken Elevating Gears
+						providers = {
+							{ "i", 151209 },	-- Broken Elevating Gears
+							{ "o", 271747 },	-- Broken Elevating Gears
+						},
+						coord = { 79.2, 27.5, NAZMIR },
+					}),
+					objective(3, {	-- 0/1 Shattered Firing Mechanism
+						providers = {
+							{ "i", 151210 },	-- Shattered Firing Mechanism
+							{ "o", 271748 },	-- Shattered Firing Mechanism
+						},
 						coord = { 79.5, 22.2, NAZMIR },
-						groups = { i(151210) },	-- Shattered Firing Mechanism (QI!)
 					}),
 				},
 			}),
@@ -1363,7 +2149,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 34.0, 78.7, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152600),	-- Jarkadiax's Eye (QI!)
+					objective(1, {	-- 0/1 Jarkadiax's Eye
+						provider = { "i", 152600 },	-- Jarkadiax's Eye
+						coord = { 34.0, 86.0, NAZMIR },
+						cr = 126703,	-- Jarkadiax
+					}),
 					i(155377),	-- Drained Bone Band
 					i(159074),	-- Jarkadiax's Other Eye
 				},
@@ -1375,9 +2165,12 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				-- SQ needs verification.
 				groups = {
-					o(270991, {	-- Ancient Urn
+					objective(1, {	-- 0/1 Valjabu's Tusk Ring
+						providers = {
+							{ "i", 150754 },	-- Valjabu's Tusk Ring
+							{ "o", 270991 },	-- Ancient Urn
+						},
 						coord = { 40.4, 26.4, NAZMIR },
-						groups = { i(150754) },	-- Valjabu's Tusk Ring (QI!)
 					}),
 				},
 			}),
@@ -1386,6 +2179,20 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127958 },	-- Kisha
 				coord = { 56.5, 26.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Tortollans recruited
+						providers = {
+							{ "n", 131208 },	-- Crez
+							{ "n", 131209 },	-- Korkush
+							{ "n", 131210 },	-- Yash
+						},
+						coords = {
+							{ 55.6, 39.6, NAZMIR },
+							{ 60.2, 46.0, NAZMIR },
+							{ 63.8, 47.6, NAZMIR },
+						},
+					}),
+				},
 			}),
 			q(49081, {	-- To Kill a Loa
 				sourceQuests = { 49079 },	-- Hir'eek, the Bat Loa
@@ -1393,6 +2200,10 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 31.3, 46.8, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Hir'eek slain
+						provider = { "n", 128074 },	-- Hir'eek <Lord of the Midnight Sky>
+						coord = { 29.2, 46.4, NAZMIR },
+					}),
 					azeriteItem(155313),	-- Death-Pleged Chestguard
 					azeriteItem(155325),	-- Death-Pledged Helm
 					azeriteItem(155324),	-- Loa Speaker's Hood
@@ -1423,14 +2234,24 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 127960 },	-- Lashk
 				coord = { 39.4, 44.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Meet Kisha
+						provider = { "n", 127958 },	-- Kisha
+						coord = { 55.6, 39.4, NAZMIR },
+					}),
+				},
 			}),
 			q(49160, {	-- Torga's Eternal Return
 				sourceQuests = { 49136 },	-- Jungo, Herald of G'huun
 				provider = { "n", 127960 },	-- Lashk
 				coord = { 56.5, 26.7, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 153131,	-- Scroll of Eternal Return (PQI!)
 				groups = {
-					i(153131),	-- Scroll of Eternal Return (QI!)
+					objective(1, {	-- 0/1 Torga's spirit put to rest
+						provider = { "n", 128235 },	-- Torga
+						coord = { 56.4, 26.6, NAZMIR },
+					}),
 				},
 			}),
 			q(47540, {	-- Totemic Restoration
@@ -1447,6 +2268,11 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 132624 },	-- Zandalari War Priest
 				coord = { 42.3, 72.5, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Reanimating Totems destroyed
+						provider = { "n", 132342 },	-- Reanimating Totem
+					}),
+				},
 			}),
 			q(49949, {	-- Unwelcome Undead
 				sourceQuests = {
@@ -1457,12 +2283,32 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131253 },	-- Titan Keeper Hezrel
 				coord = { 68.6, 35.0, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Nazwathan undead slain
+						providers = {
+							{ "n", 131155 },	-- Nazwathan Guardian
+							{ "n", 131156 },	-- Nazwathan Hulk
+							{ "n", 131157 },	-- Nazwathan Blood Bender
+						},
+						coords = {
+							{ 69.0, 34.0, NAZMIR },
+							{ 71.8, 34.2, NAZMIR },
+							{ 68.8, 31.6, NAZMIR },
+						},
+					}),
+				},
 			}),
 			q(49082, {	-- Upward and Onward
 				sourceQuests = { 49081 },	-- To Kill a Loa
 				provider = { "n", 128276 },	-- Jo'chunga
 				coord = { 31.2, 46.7, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Witch Doctor Kejabu informed
+						provider = { "n", 122795 },	-- Witch Doctor Kejabu
+						coord = { 39.6, 43.8, NAZMIR },
+					}),
+				},
 			}),
 			q(48669, {	-- Urok, Terror of the Wetlands
 				sourceQuests = { 47188 },	-- The Aid of the Loa
@@ -1478,12 +2324,24 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131872 },	-- Sur'jan
 				coord = { 28.8, 72.5, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Urok slain
+						provider = { "n", 123757 },	-- Urok
+						coord = { 25.8, 73.6, NAZMIR },
+					}),
+				},
 			}),
 			q(48092, {	-- Vengeance of the Frogs
 				sourceQuest = 47918,	-- To Serve Krag'wa
 				provider = { "n", 125317 },	-- Shadow Hunter Narez
 				coord = { 77.7, 53.2, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Priestess Zaldraxia slain
+						provider = { "n", 125328 },	-- Priestess Zaldraxia
+						coord = { 85.2, 54.8, NAZMIR },
+					}),
+				},
 			}),
 			q(49956, {	-- Void is Prohibited
 				sourceQuests = {
@@ -1494,26 +2352,58 @@ maproot(ZANDALAR, NAZMIR, {
 				provider = { "n", 131253 },	-- Titan Keeper Hezrel
 				coord = { 68.6, 35.0, NAZMIR },
 				races = HORDE_ONLY,
+				qi = 156542,	-- Void Disruptor (PQI!)
+				groups = {
+					objective(1, {	-- 0/4 Void Portal sealed
+						provider = { "n", 131458 },	-- Void Portal
+					}),
+				},
 			}),
 			q(52480, {	-- WANTED: Ayame (A)
 				provider = { "o", 293568 },	-- Wanted Poster
 				coord = { 62.3, 41.3, NAZMIR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ayame's Head
+						provider = { "i", 162118 },	-- Ayame's Head
+						coord = { 58.2, 33.8, NAZMIR },
+						cr = 133980,	-- Ayame <The Creeping Death>
+					}),
+				},
 			}),
 			q(52477, {	-- WANTED: Ayame (H)
 				provider = { "o", 293567 },	-- Wanted Poster
 				coord = { 67.2, 40.8, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ayame's Head
+						provider = { "i", 162118 },	-- Ayame's Head
+						coord = { 58.2, 33.8, NAZMIR },
+						cr = 133980,	-- Ayame <The Creeping Death>
+					}),
+				},
 			}),
 			q(51139, {	-- WANTED: Tojek (A)
 				provider = { "o", 287327 },	-- Scouting Report
 				coord = { 62.1, 41.0, NAZMIR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Tojek slain
+						provider = { "n", 136381 },	-- Tojek <The Iron Horned>
+						coord = { 27.0, 67.0, NAZMIR },
+					}),
+				},
 			}),
 			q(51089, {	-- WANTED: Tojek (H)
 				provider = { "o", 287232 },	-- Scouting Report
 				coord = { 39.5, 79.9, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Tojek slain
+						provider = { "n", 136381 },	-- Tojek <The Iron Horned>
+						coord = { 27.0, 67.0, NAZMIR },
+					}),
+				},
 			}),
 			q(47250, {	-- We'll Meet Again
 				sourceQuests = { 47249 },	-- Soulbound
@@ -1532,6 +2422,12 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 50.5, 58.3, NAZMIR },
 				races = HORDE_ONLY,
 				-- is this a breadcrumb?
+				groups = {
+					objective(2, {	-- 0/1 Titan Keeper Hezrel spoken to
+						provider = { "n", 137112 },	-- Titan Keeper Hezrel
+						coord = { 51.8, 65.8, NAZMIR },
+					}),
+				},
 			}),
 			q(49774, {	-- Won't Leaf Him to Die
 				sourceQuests = { 50933 },	-- An Unfortunate Event
@@ -1539,8 +2435,11 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 24.1, 53.1, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					o(279293, {	-- Sweetleaf Bush
-						i(155912),	-- Sweetleaf (QI!)
+					objective(1, {	-- 0/8 Sweetleaf
+						providers = {
+							{ "i", 155912 },	-- Sweetleaf
+							{ "o", 279293 },	-- Sweetleaf Bush
+						},
 					}),
 				},
 			}),
@@ -1557,6 +2456,24 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 39.5, 24.6, NAZMIR },
 				races = HORDE_ONLY,
 				lvl = 120,
+				groups = {
+					objective(1, {	-- 0/1 Bwonsamdi's Death Gate to Icecrown used
+						provider = { "o", 311151 },	-- Bwondsamdi's Death Gate to Icecrown
+						coord = { 39.6, 24.8, NAZMIR },
+					}),
+					objective(2, {	-- 0/1 Speak with Talanji in Icecrown
+						provider = { "n", 146984 },	-- Princess Talanji
+					}),
+					objective(3, {	-- 0/1 Scourge Transporter used
+						provider = { "o", 315955 },	-- Scourge Transporter
+					}),
+					objective(4, {	-- 0/1 Lich King confronted
+						provider = { "n", 146986 },	-- The Lich King
+					}),
+					objective(5, {	-- 0/1 Escape the Frozen Throne
+						provider = { "o", 311159 },	-- Bwondsamdi's Death Gate
+					}),
+				},
 			}),
 			q(53782, {	-- Mysteries of Death
 				sourceQuests = {
@@ -1574,7 +2491,17 @@ maproot(ZANDALAR, NAZMIR, {
 				coord = { 31.0, 52.0, NAZMIR },
 				races = HORDE_ONLY,
 				groups = {
-					i(152727),	-- Da'jul's Fire Mojo (QI!)
+					objective(1, {	-- 0/1 Da'jul's Fire Mojo
+						provider = { "i", 152727 },	-- Da'jul's Fire Mojo
+					}),
+					objective(2, {	-- 0/3 Skeletal Mound destroyed
+						providers = {
+							{ "n", 127347 },	-- Skeletal Mound 02
+							{ "n", 127357 },	-- Skeletal Mound
+							{ "n", 127346 },	-- Skeletal Mound 01
+							{ "n", 127348 },	-- Skeletal Mound 03
+						},
+					}),
 				},
 			}),
 			q(54145, {	-- The Loa of Death
@@ -1598,45 +2525,162 @@ maproot(ZANDALAR, NAZMIR, {
 							47247,	-- That Which Haunts the Dead
 							47491,	-- Remnants of the Damned
 						},
+						groups = {
+							objective(1, {	-- 0/100% Corrupted Spirits disrupted
+								providers = {
+									{ "n", 123039 },	-- Corrupted Spirit
+									{ "n", 126661 },	-- Oathbound Guardian
+									{ "n", 127737 },	-- Acolyte of Tizeja
+									{ "n", 126650 },	-- Corrupted Acolyte
+									{ "n", 127719 },	-- Ancient Warrior Spirit
+									{ "n", 122754 },	-- Gee'dae the Cursed
+									{ "n", 127711 },	-- Seeping Corruption
+									{ "n", 127738 },	-- Seeping Corruption
+								},
+							}),
+						},
 					}),
 					q(47996, {	-- Mawfiend Extermination
 						sourceQuests = {
 							47924,	-- Profanity Filter
 						},
+						groups = {
+							objective(1, {	-- 0/100% Mawfiend threat elimated
+								providers = {
+									{ "n", 126014 },	-- Young Mawfiend
+									{ "n", 125992 },	-- Stalking Mawfiend
+									{ "n", 126055 },	-- Tamed Mawfiend
+									{ "n", 126017 },	-- Mawfiend Food
+								},
+								coords = {
+									{ 53.6, 32.4, NAZMIR },
+									{ 52.6, 33.6, NAZMIR },
+								},
+							}),
+						},
 					}),
 					q(48093, {	-- Nagating the Threat
 						description = "This Bonus Objective pops up after accepting |cffffff00A Krag'wa's Chosen|r.",
+						groups = {
+							objective(1, {	-- 0/100% Disrupt Naga Encampment
+								providers = {
+									{ "n", 125393 },	-- Vilescale Guardian
+									{ "n", 125392 },	-- Vilescale Mana Taster
+									{ "o", 272754 },	-- Frog Container
+									{ "n", 125978 },	-- Frogseeker Slave
+									{ "n", 125437 },	-- Vilescale Monstrosity
+								},
+							}),
+						},
 					}),
 					q(48588, {	-- Purge the Infection
 						sourceQuests = {
 							48584,	-- The Blood of My Enemies
 							48590,	-- My Head and Shoulders
 						},
+						groups = {
+							objective(1, {	-- 0/100% Infected saurolisks and eggs destroyed
+								providers = {
+									{ "n", 131855 },	-- Infected Saurolisk Egg
+									{ "n", 127132 },	-- Infected Saurolisk
+								},
+								coord = { 31.0, 74.4, NAZMIR },
+							}),
+						},
 					}),
 					q(50080, {	-- Raiding the Raiders
 						description = "This Bonus Objective pops up after accepting |cffffff00A Message of Blood and Fire|r.",
 						sourceQuests = { 50083 },	-- The Crawg Ma'da
 						groups = {
+							objective(1, {	-- 0/100% Assault Koramar
+								providers = {
+									{ "n", 133181 },	-- Nazmani Ritualist
+									{ "n", 133347 },	-- Nazmani Ravager
+									{ "n", 135074 },	-- Nazmani Drudge IGC
+									{ "n", 133279 },	-- Nazmani Drudge
+									{ "n", 135020 },	-- Nazmani Ritualist IGC
+									{ "n", 133122 },	-- Nazmani Warrior
+									{ "n", 133358 },	-- Sanguine Disciple
+									{ "n", 133357 },	-- Tamed Bloodswarmer
+									{ "n", 133304 },	-- Zandalari Captive
+								},
+							}),
 							i(157029),	-- Bag of Zandalari Supplies (QI!)
 						},
 					}),
 					q(48852, {	-- Stopping Zardrax
 						sourceQuests = { 48854 },	-- Offer of Power
+						groups = {
+							objective(1, {	-- 0/100% Weaken Zardrax's Followers
+								providers = {
+									{ "n", 127224 },	-- Empowered Worshipper
+									{ "n", 127247 },	-- Returned Predator
+									{ "n", 127246 },	-- Empowered Totem
+								},
+								coords = {
+									{ 30.6, 54.8, NAZMIR },
+									{ 32.4, 57.0, NAZMIR },
+								},
+							}),
+						},
 					}),
 					q(47756, {	-- The Libation's Liberation
 						sourceQuests = {
 							47631,	-- Rendezvous with the Libation
+						},
+						groups = {
+							objective(1, {	-- 0/100% Vilescale Naga defeated
+								providers = {
+									{ "n", 123539 },	-- Injured Sailor
+									{ "n", 123450 },	-- Vilescale Fathom-Hunter
+									{ "n", 123453 },	-- Vilescale Sorceress
+									{ "n", 123832 },	-- Vilescale Slaver
+								},
+								coords = {
+									{ 79.6, 31.6, NAZMIR },
+									{ 77.6, 36.0, NAZMIR },
+									{ 76.6, 36.4, NAZMIR },
+								},
+							}),
 						},
 					}),
 					q(51689, {	-- Tortollan Rescue
 						sourceQuests = {
 							49125,	-- Negative Blood
 						},
+						groups = {
+							objective(1, {	-- 0/100% Thwart blood troll plans
+								providers = {
+									{ "n", 127910 },	-- Crawg Rider
+									{ "n", 128005 },	-- Blood Crawg
+									{ "n", 128371 },	-- Loa-Gutter Impaler
+									{ "n", 127915 },	-- Loa-Gutter Scavenger
+									{ "n", 128267 },	-- Crawg Rider
+									{ "n", 128001 },	-- Tortollan Captive
+								},
+							}),
+						},
 					}),
 					q(49406, {	-- Zalamar Slaughter
 						sourceQuests = {
 							49078,	-- Poisoning the Brood
 							48800,	-- Mark of the Bat
+						},
+						groups = {
+							objective(1, {	-- 0/100% Zalamar Disrupted
+								providers = {
+									{ "n", 126807 },	-- Obedient Drudge
+									{ "n", 126931 },	-- Warspawn Rider
+									{ "n", 127142 },	-- Zalamar Warrior
+									{ "n", 126846 },	-- Warspawn Rider
+									{ "n", 127060 },	-- Blood Crawg
+									{ "n", 127145 },	-- Zalamar Bloodsinger
+									{ "n", 127176 },	-- Crawg Spawnling
+									{ "o", 276269 },	-- Blood Troll Cage
+									{ "o", 276506 },	-- Mojo Brewing Cauldron
+									{ "n", 129335 },	-- Zandalari Sacrifice
+								},
+							}),
 						},
 					}),
 				}),

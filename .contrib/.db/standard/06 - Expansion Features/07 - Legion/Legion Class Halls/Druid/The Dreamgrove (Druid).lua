@@ -314,16 +314,40 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							{ 42.3, 44.3, SILITHUS },
 							-- #endif
 						},
+						groups = {
+							objective(1, {	-- 0/1 Speak to Zen'tabra
+								provider = { "n", 103136 },	-- Zen'tabra
+								coord = { 43.6, 53.2, MOONGLADE },
+							}),
+							objective(2, {	-- 0/1 Find Naralex's Camp
+								provider = { "n", 103184 },	-- Naralex's Camp
+							}),
+							objective(3, {	-- 0/1 Locate and Speak to Naralex
+								provider = { "n", 103133 },	-- Naralex
+								coord = { 40.2, 70.6, MOONGLADE },
+							}),
+						},
 					}),
 					q(40644, {	-- The Dreamway
 						sourceQuests = { 41106 },	-- Call of the Wilds
 						provider = { "n", 101064 },	-- Archdruid Hamuul Runetotem
 						coord = { 56.2, 32.0, MOONGLADE },
+						groups = {
+							objective(1, {	-- 0/1 Accompany Archdruid Runetotem
+								provider = { "n", 101064 },	-- Archdruid Hamuul Runetotem
+								coord = { 56.2, 32.0, MOONGLADE },
+							}),
+						},
 					}),
 					q(40645, {	-- To The Dreamgrove
 						sourceQuests = { 40644 },	-- The Dreamway
 						provider = { "n", 103875 },	-- Malfurion Stormrage
 						coord = { 66.8, 60.4, MOONGLADE },
+						groups = {
+							objective(2, {	-- 0/1 Travel with Remulos
+								provider = { "n", 103489 },	-- Keeper Remulos
+							}),
+						},
 					}),
 					-- Artifact
 					q(40646, {	-- Weapons of Legend
@@ -367,6 +391,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 40784 },	-- Its Rightful Place
 							provider = { "n", 101651 },	-- Belysra Starbreeze
 							coord = { 48.8, 34.2, DUSKWOOD },
+							groups = {
+								objective(1, {	-- 0/1 Ride Grove Hippogryph to Mistmantle
+									provider = { "n", 160158 },	-- Grove Hippogryph
+									coord = { 49.4, 34.0, DUSKWOOD },
+								}),
+							},
 						}),
 						q(40834, {	-- Following the Curse
 							sourceQuests = { 40785 },	-- A Foe in the Dark
@@ -377,6 +407,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 40834 },	-- Following the Curse
 							provider = { "n", 100729 },	-- Revil Kost
 							coord = { 52.4, 34.4, DEADWIND_PASS },
+							groups = {
+								objective(1, {	-- 0/1 Ariden's Camp investigated
+									provider = { "o", 245789 },	-- Battered Journal
+									coord = { 52.3, 34.0, DEADWIND_PASS },
+								}),
+							},
 						}),
 						q(40837, {	-- The Deadwind Hunt
 							sourceQuests = { 40835 },	-- Disturbing the Past
@@ -432,7 +468,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 42428 },	-- The Shrine of Ashamane
 							provider = { "n", 107392 },	-- Delandros Shimmermoon
 							coord = { 70.4, 46.7, VALSHARAH },
-							groups = { i(140772) },	-- Tel'andu Seed (QI!)
+							groups = {
+								objective(1, {	-- 0/3 Tel'andu Seed
+									provider = { "i", 140772 },	-- Tel'andu Seed
+								}),
+								objective(2, {	-- 0/1 Asthalor Duskmoon slain
+									provider = { "n", 113000 },	-- Asthalor Duskmoon
+									coord = { 70.0, 42.4, VALSHARAH },
+								}),
+								objective(3, {	-- 0/1 Iyseelar Dewsong slain
+									provider = { "n", 113002 },	-- Iyseelar Dewsong
+									coord = { 71.0, 38.2, VALSHARAH },
+								}),
+								objective(4, {	-- 0/1 Emtheas Trueeye slain
+									provider = { "n", 113006 },	-- Emtheas Trueeye
+									coord = { 71.6, 43.0, VALSHARAH },
+								}),
+							},
 						}),
 						q(42440, {	-- The Shrine in Peril
 							sourceQuests = {
@@ -441,13 +493,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							provider = { "n", 107392 },	-- Delandros Shimmermoon
 							coord = { 73.2, 42.6, VALSHARAH },
+							groups = {
+								objective(2, {	-- 0/1 Algromon slain
+									provider = { "n", 114768 },	-- Algromon
+								}),
+							},
 						}),
 						q(42430, {	-- The Fangs of Ashamane
 							sourceQuests = { 42440 },	-- The Shrine in Peril
 							provider = { "n", 107392 },	-- Delandros Shimmermoon
 							coord = { 73.8, 38.4, VALSHARAH },
 							groups = {
-								i(138136),	-- Shell of Clear Speech (PQI!)
+								objective(1, {	-- 0/1 Ebonfang Mounted
+									provider = { "n", 107729 },	-- Ebonfang <Delandros' Mount>
+									coord = { 73.8, 38.4, VALSHARAH },
+								}),
+								objective(2, {	-- 0/1 Obtain the Fangs of Ashamane
+									provider = { "i", 138136 },	-- Shell of Clear Speech
+								}),
 								o(250386, {	-- Fangs of Ashamane
 									coord = { 54.9, 20.5, 693 },	-- Falanaar Arcway
 									groups = {
@@ -497,9 +560,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							coord = { 39.2, 18.7, VALSHARAH },
 							groups = {
-								o(248583, {	-- Flask of Moonwell Water
+								objective(1, {	-- 0/1 Flask of Moonwell Water
+									providers = {
+										{ "i", 135563 },	-- Flask of Moonwell Water
+										{ "o", 248583 },	-- Flask of Moonwell Water
+									},
 									coord = { 35.7, 25.5, THE_DREAMGROVE },
-									groups = { i(135563) },	-- Flask of Moonwell Water (QI!)
+								}),
+								objective(3, {	-- 0/1 Take Stonepaw's Hippogryph to Lea Stonepaw
+									provider = { "n", 160164 },	-- Stonepaw's Hippogryph
+									coord = { 50.4, 29.8, GRIZZLY_HILLS },
 								}),
 							},
 						}),
@@ -508,6 +578,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 104535 },	-- Lea Stonepaw
 							coord = { 51.3, 36.8, GRIZZLY_HILLS },
 							timeline = { REMOVED_9_0_1 },
+							groups = {
+								objective(1, {	-- 0/3 Offerings to Ursol
+									provider = { "i", 136358 },	-- Offerings to Ursol
+								}),
+							},
 						}),
 						q(41790, {	-- The First Trial of Ursol
 							sourceQuests = {
@@ -524,11 +599,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41790 },	-- The First Trial of Ursol
 							provider = { "n", 104385 },	-- Ursol
 							coord = { 50.5, 37.6, GRIZZLY_HILLS },
+							groups = {
+								objective(1, {	-- 0/1 Overcome the second of Ursol's trials
+									provider = { "n", 104545 },	-- Ursol's Second Trial
+								}),
+								objective(2, {	-- 0/9 Ancestral Warrior slain
+									providers = {
+										{ "n", 104936 },	-- Ancestral Warrior
+										{ "n", 104937 },	-- Ancestral Shaman
+										{ "n", 105110 },	-- Ancestral Shaman
+									},
+									coords = {
+										{ 50.8, 37.4, GRIZZLY_HILLS },
+										{ 51.2, 37.0, GRIZZLY_HILLS },
+									},
+								}),
+							},
 						}),
 						q(41792, {	-- The Third Trial of Ursol
 							sourceQuests = { 41791 },	-- The Second Trial of Ursol
 							provider = { "n", 104385 },	-- Ursol
 							coord = { 50.5, 37.6, GRIZZLY_HILLS },
+							groups = {
+								objective(1, {	-- 0/1 Speak with Ursol to begin the third trial
+									provider = { "n", 104981 },	-- Ursol's Third Trial
+								}),
+								objective(2, {	-- 0/1 Protect Lea Stonepaw
+									provider = { "n", 104535 },	-- Lea Stonepaw
+									coord = { 51.2, 36.8, GRIZZLY_HILLS },
+								}),
+							},
 						}),
 						q(40647, {	-- When Dreams Become Nightmares
 							sourceQuests = { 41792 },	-- The Third Trial of Ursol
@@ -585,9 +685,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 113525 },	-- Mylune
 							coord = { 52.6, 52.8, THE_DREAMGROVE },
 							groups = {
-								o(247901, {	-- Empty Cup
+								objective(1, {	-- 0/1 Cup of Moonwater
+									providers = {
+										{ "i", 135501 },	-- Cup of Moonwater
+										{ "o", 247901 },	-- Empty Cup
+									},
 									coord = { 36.1, 26.5, THE_DREAMGROVE },
-									groups = { i(135501) },	-- Cup of Moonwater (QI!)
 								}),
 							},
 						}),
@@ -657,7 +760,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuestNumRequired = 1,
 						provider = { "n", 101195 },	-- Rensar Greathoof
 						coord = { 44.5, 51.1, THE_DREAMGROVE },
-						groups = { i(134550) },	-- The Seed of Ages (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Plant the Seed of Ages
+								provider = { "i", 134550 },	-- The Seed of Ages
+							}),
+						},
 					}),
 					q(40651, {	-- The Seed of Ages
 						sourceQuests = { 41255 },	-- Sowing The Seed
@@ -673,6 +780,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 97923 },	-- Rensar Greathoof
 						coord = { 30.9, 54.2, THE_DREAMGROVE },
+						groups = {
+							objective(1, {	-- 0/1 Walk with Archdruid Greathoof
+								provider = { "n", 101195 },	-- Rensar Greathoof <Archdruid of the Grove>
+								coord = { 44.8, 51.6, THE_DREAMGROVE },
+							}),
+						},
 					}),
 					-- Start Zone
 					q(40652, {	-- Word on the Winds
@@ -722,6 +835,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42584 },	-- Sister Lilith
 						provider = { "n", 98002 },	-- Skylord Omnuron
 						coord = { 52.6, 51.4, THE_DREAMGROVE },
+						groups = {
+							objective(1, {	-- 0/1 Treants trained
+								provider = { "n", 109375 },	-- Dreamgrove Treants
+								coord = { 36.6, 25.0, THE_DREAMGROVE },
+							}),
+						},
 					}),
 					q(42586, {	-- A Glade Defense
 						sourceQuests = { 42585 },	-- Recruiting the Troops
@@ -744,6 +863,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42032 },	-- Sampling the Nightmare
 						provider = { "n", 98002 },	-- Skylord Omnuron
 						coord = { 52.6, 51.4, THE_DREAMGROVE },
+						groups = {
+							objective(3, {	-- 0/1 Malevolent Lasher slain
+								provider = { "n", 110391 },	-- Malevolent Lasher
+								coord = { 71.2, 75.8, THE_DREAMGROVE },
+							}),
+						},
 					}),
 					q(42033, {	-- Malorne's Refuge
 						sourceQuests = { 42031 },	-- Dire Growth
@@ -756,6 +881,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 105903 },	-- Broll Bearmantle
 						coord = { 57.2, 71.3, VALSHARAH },
 						lvl = 103,
+						groups = {
+							objective(1, {	-- 0/5 Darkfiend Raider slain
+								providers = {
+									{ "n", 105897 },	-- Darkfiend Raider
+									{ "n", 105920 },	-- Darkfiend Raider
+									{ "n", 105942 },	-- Darkfiend Lieutenant
+								},
+								coords = {
+									{ 58.4, 70.6, VALSHARAH },
+									{ 57.2, 68.8, VALSHARAH },
+									{ 58.2, 68.8, VALSHARAH },
+								},
+							}),
+							objective(2, {	-- 0/1 Sylendra Gladesong saved
+								provider = { "n", 105882 },	-- Sylendra Gladesong
+								coord = { 57.2, 68.8, VALSHARAH },
+							}),
+						},
 					}),
 					q(42035, {	-- Tracking the Enemy
 						sourceQuests = { 42034 },	-- Grip of Nightmare
@@ -768,7 +911,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 106883 },	-- Sylendra Gladesong
 						coord = { 59.8, 75.2, VALSHARAH },
 						lvl = 103,
-						groups = { i(136804) },	-- Idol of the Wild (QI!)
+						groups = {
+							objective(2, {	-- 0/1 Idol of the Wild
+								provider = { "i", 136804 },	-- Idol of the Wild
+								coord = { 67.6, 75.2, VALSHARAH },
+								cr = 106042,	-- Kalazzius the Guileful
+							}),
+						},
 					}),
 					q(40654, {	-- Druids of the Claw
 						sourceQuests = { 42036 },	-- Idol of the Wilds
@@ -813,28 +962,54 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 112544 },	-- Keeper Remulos
 						coord = { 31.1, 36.5, 715 },
 						lvl = 103,
-						groups = { i(139469) },	-- Essence of Ferocity (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Essence of Ferocity
+								provider = { "i", 139469 },	-- Essence of Ferocity
+								cr = 99868,	-- Fenryr
+							}),
+						},
 					}),
 					q(44077, {	-- Eye of Azshara: Essence of Balance
 						sourceQuests = { 43991 },	-- The Protectors
 						provider = { "n", 112548 },	-- Keeper Remulos
 						coord = { 30.7, 50.8, 715 },
 						lvl = 103,
-						groups = { i(140312) },	-- Essence of Balance (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Essence of Balance
+								provider = { "i", 140312 },	-- Essence of Balance
+								cr = 96028,	-- Wrath of Azshara
+							}),
+						},
 					}),
 					q(44074, {	-- Neltharion's Lair: Essence of Tenacity
 						sourceQuests = { 43991 },	-- The Protectors
 						provider = { "n", 112546 },	-- Keeper Remulos
 						coord = { 34.7, 62.5, 715 },
 						lvl = 103,
-						groups = { i(140311) },	-- Essence of Tenacity (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Essence of Tenacity
+								provider = { "i", 140311 },	-- Essence of Tenacity
+								cr = 91003,	-- Rokmora
+							}),
+							objective(2, {	-- 0/1 Dargrul slain
+								provider = { "n", 91007 },	-- Dargrul <The Underking>
+							}),
+						},
 					}),
 					q(44076, {	-- Darkheart Thicket: Essence of Regrowth
 						sourceQuests = { 43991 },	-- The Protectors
 						provider = { "n", 112549 },	-- Glimmer of Aessina
 						coord = { 40.9, 59.0, 715 },
 						lvl = 103,
-						groups = { i(140313) },	-- Essence of Regrowth (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Essence of Regrowth
+								provider = { "i", 140313 },	-- Essence of Regrowth
+								cr = 103344,	-- Oakheart
+							}),
+							objective(2, {	-- 0/1 Shade of Xavius slain
+								provider = { "n", 99192 },	-- Shade of Xavius
+							}),
+						},
 					}),
 					q(42040, {	-- The Way to Nordrassil
 						sourceQuests = {
@@ -853,12 +1028,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42040 },	-- The Way to Nordrassil
 						provider = { "n", 106204 },	-- Archdruid Hamuul Runetotem
 						coord = { 43.4, 30.6, 715 },
+						groups = {
+							objective(1, {	-- 0/12 Nightmare aberrations slain
+								providers = {
+									{ "n", 106213 },	-- Nightmare Lasher
+									{ "n", 106214 },	-- Swamp Horror
+									{ "n", 106222 },	-- Witherheart
+									{ "n", 107479 },	-- Nightmare Hydra
+								},
+							}),
+						},
 					}),
 					q(42042, {	-- Teensy Weensies!
 						sourceQuests = { 42040 },	-- The Way to Nordrassil
 						provider = { "n", 106136 },	-- Mylune
 						coord = { 45.0, 32.3, 715 },
-						groups = { i(136840) },	-- Mylune's Flute (QI!)
+						qi = 136840,	-- Mylune's Flute (PQI!)
+						groups = {
+							objective(1, {	-- 0/15 Teensy Weensy Fae Dragons saved
+								provider = { "n", 106226 },	-- Teensy Weensy Fae Dragon
+							}),
+						},
 					}),
 					q(42044, {	-- A Dying Dream
 						sourceQuests = {
@@ -868,11 +1058,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 106204 },	-- Archdruid Hamuul Runetotem
 						coord = { 43.4, 30.6, 715 },
+						groups = {
+							objective(1, {	-- 0/1 Witherheart slain
+								provider = { "n", 106222 },	-- Witherheart
+							}),
+						},
 					}),
 					q(42045, {	-- Communing with Malorne
 						sourceQuests = { 42044 },	-- A Dying Dream
 						provider = { "n", 106204 },	-- Archdruid Hamuul Runetotem
 						coord = { 43.4, 30.6, 715 },
+						groups = {
+							objective(2, {	-- 0/1 Speak to Keeper Remulos
+								provider = { "n", 106250 },	-- Keeper Remulos
+								coord = { 60.4, 23.6, MOUNT_HYJAL },
+							}),
+						},
 					}),
 					q(42046, {	-- A New Beginning
 						sourceQuests = { 42045 },	-- Communing with Malorne
@@ -898,7 +1099,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42045 },	-- Communing with Malorne
 						provider = { "n", 98008 },	-- Brightwing
 						coord = { 39.6, 45.5, 715 },
-						groups = { i(138993) },	-- Rarefied Water (QI!)
+						groups = {
+							objective(1, {	-- 0/25 Rarefied Water
+								provider = { "i", 138993 },	-- Rarefied Water
+							}),
+							objective(2, {	-- 0/1 Wrath of Azshara slain
+								provider = { "n", 96028 },	-- Wrath of Azshara
+							}),
+						},
 					}),
 					q(43365, {	-- The Cycle Continues
 						sourceQuests = { 42045 },	-- Communing with Malorne
@@ -910,7 +1118,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42045 },	-- Communing with Malorne
 						provider = { "n", 98008 },	-- Brightwing
 						coord = { 39.6, 45.5, 715 },
-						groups = { i(139374) },	-- Pendant of Starlight (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Pendant of Starlight
+								provider = { "i", 139374 },	-- Pendant of Starlight
+								coord = { 32.4, 24.0, VALSHARAH },
+								cr = 110536,	-- Abyssal Queen Sha'rathra
+							}),
+						},
 					}),
 					q(43368, {	-- Champion: Brightwing
 						sourceQuests = {
@@ -939,6 +1153,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							106250,	-- Keeper Remulos
 						},
 						coord = { 44.9, 50.0, THE_DREAMGROVE },
+						groups = {
+							objective(1, {	-- 0/3 Blood of Sargeras
+								provider = { "i", 124124 },	-- Blood of Sargeras
+							}),
+						},
 					}),
 					q(91614, {	-- Focusing the Energies (Remix)
 						sourceQuests = {
@@ -961,7 +1180,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 103832 },	-- Keeper Remulos
 						coord = { 44.9, 50.0, THE_DREAMGROVE },
-						groups = { i(137119) },	-- Shard of Nightmare (QI!)
+						groups = {
+							objective(1, {	-- 0/10 Shard of Nightmare
+								provider = { "i", 137119 },	-- Shard of Nightmare
+							}),
+						},
 					}),
 					q(42051, {	-- Enter Nightmare
 						sourceQuests = {
@@ -984,6 +1207,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42050 },	-- Defenders of the Dream
 						provider = { "n", 107132 },	-- Keeper Remulos
 						coord = { 61.4, 65.6, MALORNE_NIGHTMARE },
+						groups = {
+							objective(1, {	-- 0/1 Yvelyn spoken to
+								provider = { "n", 107166 },	-- Yvelyn
+								coord = { 65.0, 62.4, MALORNE_NIGHTMARE },
+							}),
+							objective(2, {	-- 0/100% War of the Ancients won
+								providers = {
+									{ "n", 107140 },	-- Plague Imp
+									{ "n", 107160 },	-- Fel Talon
+									{ "n", 107161 },	-- Felhound
+									{ "n", 107142 },	-- Felguard Legionnaire
+									{ "n", 107144 },	-- Wrathguard
+									{ "n", 107143 },	-- Infernal Siegebreaker
+									{ "n", 106906 },	-- Archimonde
+								},
+							}),
+						},
 					}),
 					q(42054, {	-- Archimonde, the Defiler
 						sourceQuests = { 42053 },	-- The War of the Ancients
@@ -995,12 +1235,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							107215,	-- Guardian of the Dream
 						},
 						coord = { 61.6, 65.6, MALORNE_NIGHTMARE },
+						groups = {
+							objective(1, {	-- 0/1 Archimonde slain
+								provider = { "n", 106906 },	-- Archimonde
+								coord = { 27.0, 31.4, MALORNE_NIGHTMARE },
+							}),
+						},
 					}),
 					q(42055, {	-- The Demi-God's Return
 						sourceQuests = { 42054 },	-- Archimonde, the Defiler
 						provider = { "n", 106905 },	-- Malorne
 						coord = { 66.1, 66.8, MALORNE_NIGHTMARE },
 						groups = {
+							objective(1, {	-- 0/1 Return to the Dreamgrove and receive Malorne's gift
+								provider = { "n", 107448 },	-- Malorne
+							}),
 							i(139723),	-- Robes of the Dreamgrove
 							title(327),	-- Archdruid <Name>
 						},
@@ -1019,6 +1268,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coords = {	-- Depends on the accepted quests, can be at one or both of the locations
 							{ 32.6, 53.9, THE_DREAMGROVE },
 							{ 44.7, 52.0, THE_DREAMGROVE },
+						},
+						groups = {
+							objective(1, {	-- 0/1 Xavius slain
+								provider = { "n", 103769 },	-- Xavius <Nightmare Lord>
+							}),
 						},
 					}),
 					q(43409, {	-- A Hero's Weapon
@@ -1055,6 +1309,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							119982,	-- Druid of the Talon
 						},
 						coord = { 40.9, 42.6, MOUNT_HYJAL },
+						groups = {
+							objective(1, {	-- 0/15 Legion invaders slain
+								providers = {
+									{ "n", 115758 },	-- Felbood Dreadblade
+									{ "n", 115770 },	-- Felbood Legionnaire
+									{ "n", 119976 },	-- Felsorrow Assailant
+									{ "n", 115768 },	-- Hellish Imp
+								},
+								coords = {
+									{ 41.6, 44.4, MOUNT_HYJAL },
+									{ 41.6, 44.6, MOUNT_HYJAL },
+									{ 40.0, 44.8, MOUNT_HYJAL },
+									{ 41.6, 43.8, MOUNT_HYJAL },
+								},
+							}),
+						},
 					}),
 					q(45532, {	-- Mother's Orders
 						sourceQuest = 44869,	-- Talon Terror
@@ -1063,6 +1333,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							119982,	-- Druid of the Talon
 						},
 						coord = { 40.9, 42.6, MOUNT_HYJAL },
+						groups = {
+							objective(1, {	-- 0/1 Mother Mirenda slain
+								provider = { "n", 116624 },	-- Mother Mirenda
+								coord = { 40.6, 43.6, MOUNT_HYJAL },
+							}),
+						},
 					}),
 					q(44888, {	-- Aviana's Grace
 						sourceQuests = {
@@ -1087,6 +1363,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							120041,	-- Druid of the Talon
 						},
 						coord = { 68.0, 54.8, MOONGLADE },
+						groups = {
+							objective(1, {	-- 0/1 Goldrinn awoken
+								provider = { "n", 115750 },	-- Goldrinn <Ancient>
+								coord = { 69.4, 47.8, MOONGLADE },
+							}),
+						},
 					}),
 					q(45528, {	-- The Befouled Barrows
 						sourceQuests = { 44921 },	-- Lone Wolf
@@ -1095,6 +1377,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							120041,	-- Druid of the Talon
 						},
 						coord = { 68.0, 54.8, MOONGLADE },
+						groups = {
+							objective(1, {	-- 0/3 Legion Portal destroyed
+								provider = { "n", 117109 },	-- Legion Portal
+								coord = { 67.2, 44.8, MOONGLADE },
+							}),
+						},
 					}),
 					q(46924, {	-- The Wolf's Tale
 						sourceQuests = {
@@ -1106,6 +1394,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							120041,	-- Druid of the Talon
 						},
 						maps = { MOONGLADE },
+						groups = {
+							objective(1, {	-- 0/1 Goldrinn found
+								provider = { "n", 115750 },	-- Goldrinn <Ancient>
+								coord = { 69.4, 47.8, MOONGLADE },
+							}),
+						},
 					}),
 					q(45426, {	-- Nature's Advance
 						sourceQuests = { 46924 },	-- The Wolf's Tale
@@ -1124,6 +1418,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							120084,	-- Druid of the Talon
 						},
 						coord = { 43.5, 58.3, BROKEN_SHORE },
+						groups = {
+							objective(1, {	-- 0/5 Injured Druid healed
+								provider = { "n", 120104 },	-- Injured Druid
+								coord = { 38.2, 44.8, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(46675, {	-- To Track a Demon
 						sourceQuests = { 46674 },	-- The Preservation of Nature
@@ -1132,7 +1432,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							120084,	-- Druid of the Talon
 						},
 						coord = { 43.5, 58.3, BROKEN_SHORE },
-						groups = { i(147282) },	-- Impsorrow Missive (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Impsorrow Missive
+								provider = { "i", 147282 },	-- Impsorrow Missive
+								crs = {
+									116518,	-- Felguard Legionnaire
+									120031,	-- Felsorrow Conqueror
+								},
+							}),
+						},
 					}),
 					q(46677, {	-- Prick of a Thistle
 						sourceQuests = {
@@ -1144,6 +1452,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							120084,	-- Druid of the Talon
 						},
 						maps = { BROKEN_SHORE },
+						groups = {
+							objective(1, {	-- 0/1 Commander Katith'rax slain
+								provider = { "n", 120095 },	-- Commander Katith'rax
+								coord = { 32.2, 32.4, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(45425, {	-- Grovebound
 						sourceQuests = { 46677 },	-- Prick of a Thistle
@@ -1174,7 +1488,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 106299 },	-- Thisalee Crow
 						coord = { 31.1, 4.2, THE_DREAMGROVE },
 						groups = {
-							i(146798),	-- Corrupted Idol of Aviana (QI!)
+							objective(1, {	-- 0/1 Corrupted Idol of Aviana
+								provider = { "i", 146798 },	-- Corrupted Idol of Aviana
+								coord = { 39.0, 28.6, AZSUNA },
+								cr = 120771,	-- Infazzar the Shade
+							}),
 							--
 							mount(231437),	-- Archdruid's Lunarwing Form (MOUNT!)
 							mount(241857),	-- Archdruid's Lunarwing Form (MOUNT!)
@@ -1199,6 +1517,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 98002 },	-- Skylord Omnuron
 						coord = { 52.6, 51.4, THE_DREAMGROVE },
 						timeline = { ADDED_7_2_0 },
+						groups = {
+							objective(1, {	-- 0/1 Talk to Leafbeard the Storied
+								provider = { "n", 97989 },	-- Leafbeard the Storied <Ancient of Lore>
+								coord = { 33.2, 29.0, THE_DREAMGROVE },
+							}),
+						},
 					}),
 				}),
 				n(SPECIAL, {

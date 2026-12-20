@@ -268,13 +268,11 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(13831, {	-- A Troubling Prescription
 				sourceQuest = 13528,	-- Buzzbox 723
-				providers = {
-					{ "o", 194714 },	-- Disgusting Workbench
-					{ "i",  45898 },	-- Apothecary Furrows' Notes
-				},
+				provider = { "o", 194714 },	-- Disgusting Workbench
 				coord = { 57.4, 33.8, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 45898,	-- Apothecary Furrows' Notes (PQI!)
 			}),
 			q(13542, {	-- Against the Wind
 				qg = 3694,	-- Sentinel Selarin
@@ -433,105 +431,87 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(4723, {	-- Beached Sea Creature (1/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175233 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175233 },	-- Beached Sea Creature
 				coord = { 42.0, 31.6, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4728, {	-- Beached Sea Creature (2/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175226 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175226 },	-- Beached Sea Creature
 				coord = { 36.0, 70.8, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4730, {	-- Beached Sea Creature (3/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175227 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175227 },	-- Beached Sea Creature
 				coord = { 32.7, 80.9, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4733, {	-- Beached Sea Creature (4/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175230 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175230 },	-- Beached Sea Creature
 				coord = { 31.2, 87.4, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 			}),
 			q(4722, {	-- Beached Sea Turtle (1/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176190 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176190 },	-- Beached Sea Turtle
 				coord = { 37.2, 62.2, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 			}),
 			q(4725, {	-- Beached Sea Turtle (2/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176197 },	-- Beached Sea Turtle
-					{ "i",  12292 },	-- Strangely Marked Box
-				},
+				provider = { "o", 176197 },	-- Beached Sea Turtle
 				coord = { 44.2, 20.7, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 			}),
 			q(4727, {	-- Beached Sea Turtle (3/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176196 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176196 },	-- Beached Sea Turtle
 				coord = { 53.1, 18.1, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 			}),
 			q(4731, {	-- Beached Sea Turtle (4/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176198 },	-- Beached Sea Turtle
-					{ "i",  12292 },	-- Strangely Marked Box
-				},
+				provider = { "o", 176198 },	-- Beached Sea Turtle
 				coord = { 31.7, 83.7, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 			}),
 			q(4732, {	-- Beached Sea Turtle (5/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176191 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176191 },	-- Beached Sea Turtle
 				coord = { 31.2, 85.6, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 			}),
 			q(13557, {	-- Bearer of Good Fortune
-				provider = { "i", 44927 },	-- Corruptor's Master Key
+				qs = 44927,	-- Corruptor's Master Key (QS!)
 				coord = { 57.6, 33.6, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -559,6 +539,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { ADDED_8_0_1 },
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(120, 120, 50),
+				qi = 163386,	-- Bloodied Sentinel's Glaive (PQI!)
 			}),
 			q(53129, {	-- Bloodied Sentinel's Glaive (Horde)
 				provider = { "o", 296536 },	-- Bloodied Sentinel's Glaive
@@ -566,6 +547,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { ADDED_8_0_1 },
 				races = HORDE_ONLY,
 				lvl = lvlsquish(120, 120, 50),
+				qi = 163386,	-- Bloodied Sentinel's Glaive (PQI!)
 			}),
 			q(1002, {	-- Buzzbox 323
 				sourceQuest = 1001,	-- Buzzbox 411
@@ -866,7 +848,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(13591, {	-- Disturbing Connections
 				sourceQuest = 13515,	-- Ending the Threat
-				provider = { "i", 46318 },	-- Hellscream's Missive
+				qs = 46318,	-- Hellscream's Missive (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				cr = 32862,	-- Jor'kil the Soulripper
@@ -1435,7 +1417,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(13506, {	-- Reason to Worry
 				sourceQuest = 13589,	-- The Shatterspear Invaders
-				provider = { "i", 44979 },	-- Overseer's Orders
+				qs = 44979,	-- Overseer's Orders (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = { 32863 },	-- Shatterspear Overseer
@@ -1485,10 +1467,8 @@ maproot(KALIMDOR, DARKSHORE, {
 			-- #endif
 			q(950, {	-- Return to Onu
 				sourceQuest = 949,	-- The Twilight Camp
-				providers = {
-					{ "o", 12666 },	-- Twilight Tome
-					{ "i", 5272 },	-- Insane Scribbles
-				},
+				provider = { "o", 12666 },	-- Twilight Tome
+				qi = 5272,	-- Insane Scribbles (PQI!)
 				coord = { 38.7, 86.1, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2208,13 +2188,17 @@ maproot(KALIMDOR, DARKSHORE, {
 				sourceQuest = 948,	-- Onu
 				providers = {
 					{ "n", 3616 },	-- Onu
-					{ "i", 5251 },	-- Phial of Scrying
 					{ "o", 10076 },	-- Scrying Bowl
 				},
 				coord = { 43.5, 76.3, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/1 Enter the Master's Glaive
+						provider = { "i", 5251 },	-- Phial of Scrying
+					}),
+				},
 			}),
 			q(13900, {	-- The Offering to Azshara
 				sourceQuest = 13899,	-- The Darkscale Warlord
@@ -2240,7 +2224,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(968, {	-- The Powers Below
-				provider = { "i", 5352 },	-- Book: The Powers Below
+				qs = 5352,	-- Book: The Powers Below (QS!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
@@ -2742,7 +2726,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(28529, {	-- Writings of the Void
 				description = "Jump into the whirlpool.",
-				provider = { "i", 64450 },	-- Writings of the Dark Herald
+				qs = 64450,	-- Writings of the Dark Herald (QS!)
 				coord = { 52.4, 32.0, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,

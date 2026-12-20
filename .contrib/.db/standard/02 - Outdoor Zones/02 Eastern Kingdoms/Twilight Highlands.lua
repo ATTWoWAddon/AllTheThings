@@ -319,6 +319,12 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 					q(31974, {	-- Goz Banefury
 						sourceAchievement = 7525,	-- Taming Cataclysm
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Goz Banefury
+								provider = { "n", 66822 },	-- Goz Banefury <Master Pet Tamer>
+								coord = { 56.6, 56.8, TWILIGHT_HIGHLANDS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -362,6 +368,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46513,	-- Initiate Goldmine
 				coord = { 34.2, 86.6, TWILIGHT_HIGHLANDS },
 				groups = {
+					objective(2, {	-- 0/1 Fire Portal Controller
+						provider = { "i", 62394 },	-- Fire Portal Controller
+						coord = { 36.2, 84.0, TWILIGHT_HIGHLANDS },
+						cr = 46611,	-- Magmatooth <Initiate Goldmine's Fire Elemental>
+					}),
 					i(63711),	-- Magma-Proof Sandals
 					i(63710),	-- Widener's Bracers
 					i(63709),	-- Lava-Melted Legplates
@@ -439,6 +450,12 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 78.7, 76.8, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Wait to be launched from Flintlocke's Cannon
+						provider = { "n", 49180 },	-- Flintlocke's Cannon
+					}),
+					objective(2, {	-- 0/1 Destroy the Skyshredder
+						provider = { "i", 64660 },	-- Flintlocke's Explosives
+					}),
 					i(68014),	-- Flintlocke's Chuckshooter
 				},
 			}),
@@ -646,6 +663,9 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 45528,	-- Calen
 				coord = { 29.3, 26.0, TWILIGHT_HIGHLANDS },
 				groups = {
+					objective(1, {	-- 0/1 Twilight Portal destroyed
+						provider = { "i", 61385 },	-- Flashgrowth Mote
+					}),
 					i(63780),	-- Dragonmender Waistguard
 					i(63775),	-- Helm of Verdant Explosion
 					-- #if BEFORE MOP
@@ -708,6 +728,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 49252,	-- Fargo Flintlocke
 				coord = { 81.0, 79.3, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Cannon Powder
+						provider = { "i", 64585 },	-- Cannon Powder
+					}),
+				},
 			}),
 			q(27496, {	-- Call in the Artillery (A)
 				sourceQuest = 28248,	-- Victors' Point
@@ -835,6 +860,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 43191,	-- Gregor
 				coord = { 76.6, 49.4, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				qi = 58932,	-- Crate of Dragonmaw Bandages (PQI!)
 				groups = {
 					i(63896),	-- Blood-Bind Sandals
 					i(63895),	-- Dragonheart Bracers
@@ -991,6 +1017,10 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 45522,	-- Velastrasza
 				coord = { 29.8, 31.2, TWILIGHT_HIGHLANDS },
 				groups = {
+					objective(1, {	-- 0/5 Vermillion Menders Defended
+						provider = { "n", 45746 },	-- Vermillion Mender
+						coord = { 27.8, 31.6, TWILIGHT_HIGHLANDS },
+					}),
 					i(63777),	-- Flashseal Sandals
 					i(63779),	-- Vermillion Belt
 					i(63778),	-- Safeguard Spaulders
@@ -1175,6 +1205,10 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 77.6, 16.6, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/15 Wildhammer Stormtalon slain
+						provider = { "n", 49683 },	-- Wildhammer Stormtalon
+						coord = { 74.6, 16.8, TWILIGHT_HIGHLANDS },
+					}),
 					i(63864),	-- Gunnery Gloves
 					i(63863),	-- Rivetproof Chestguard
 					i(63862),	-- Tool-Bracing Armguards
@@ -1217,12 +1251,20 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				sourceQuest = 27564,	-- In Defense of the Redoubt
 				qg = 45518,	-- Lirastrasza
 				coord = { 29.3, 26.0, TWILIGHT_HIGHLANDS },
+				groups = {
+					objective(1, {	-- 0/6 Vermillion Egg
+						provider = { "i", 61317 },	-- Vermillion Egg
+					}),
+				},
 			}),
 			q(27752, {	-- Fight Like a Wildhammer
 				qg = 48010,	-- Low Shaman Blundy
 				coord = { 49.7, 29.1, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Keg of Thundermar Ale
+						provider = { "i", 62330 },	-- Keg of Thundermar Ale
+					}),
 					i(63819),	-- Keg-Stealer Bracers
 					i(63818),	-- Blundy's Breastplate
 					i(63820),	-- Barrel Opener
@@ -1234,6 +1276,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 49.6, 29.2, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Keg of Thundermar Ale
+						provider = { "i", 62330 },	-- Keg of Thundermar Ale
+					}),
+				},
 			}),
 			q(28378, {	-- Find Fanny
 				sourceQuest = 28377,	-- Rescue at Glopgut's Hollow
@@ -1524,6 +1571,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46313,	-- Narkrall Rakeclaw
 				coord = { 54.8, 44.2, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Baited Black Drake Captured
+						provider = { "i", 62917 },	-- Gryphon Carcass Bait
+					}),
+				},
 			}),
 			q(28108, {	-- If The Key Fits (A)
 				sourceQuests = {
@@ -1554,6 +1606,14 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 76.6, 49.6, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/10 Dragonmaw Enforcer slain
+						provider = { "n", 43575 },	-- Dragonmaw Enforcer
+						coord = { 76.6, 50.6, TWILIGHT_HIGHLANDS },
+					}),
+					objective(3, {	-- 0/4 Dragonmaw Warlock slain
+						provider = { "n", 43394 },	-- Dragonmaw Warlock
+						coord = { 76.6, 50.6, TWILIGHT_HIGHLANDS },
+					}),
 					i(63889),	-- Shackle-Shatter Wand
 					i(63890),	-- Ring of Rebellion
 					-- #if BEFORE MOP
@@ -1617,6 +1677,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 49000,	-- Patch
 				coord = { 82.1, 80.0, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				qi = 64584,	-- Induction Samophlange (PQI!)
 				groups = {
 					i(63829),	-- Shocktrooper Hood
 					i(63828),	-- Aerial Assault Legguards
@@ -1629,6 +1690,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46090,	-- Juice Gnugat
 				coord = { 78.4, 62.5, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				qi = 65613,	-- Patent Application (PQI!)
 			}),
 			q(28599, {	-- Kurdran's Waitin'
 				sourceQuest = 28598,	-- Aiming High
@@ -1679,6 +1741,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				sourceQuest = 27504,	-- Even Dragons Bleed
 				qg = 45562,	-- Baleflame
 				coord = { 29.7, 31.3, TWILIGHT_HIGHLANDS },
+				groups = {
+					objective(1, {	-- 0/6 Dragonkin corpse reclaimed
+						provider = { "i", 61323 },	-- Ruby Seeds
+					}),
+				},
 			}),
 			q(26549, {	-- Madness
 				sourceQuest = 26539,	-- Stalled Negotiations
@@ -1787,6 +1854,12 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46243,	-- Initiate Goldmine
 				coord = { 37.5, 88.6, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Goldmine to get in the cart
+						provider = { "n", 46472 },	-- Initiate Goldmine
+						coord = { 38.2, 93.8, TWILIGHT_HIGHLANDS },
+					}),
+				},
 			}),
 			q(28885, {	-- Mr. Goldmine's Wild Ride (H)
 				sourceQuests = {
@@ -1797,6 +1870,12 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46243,	-- Initiate Goldmine
 				coord = { 37.5, 88.7, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Goldmine to get in the cart
+						provider = { "n", 46472 },	-- Initiate Goldmine
+						coord = { 38.2, 93.8, TWILIGHT_HIGHLANDS },
+					}),
+				},
 			}),
 			q(26784, {	-- Muddied Waters
 				sourceQuest = 26786,	-- Securing the Beach Head
@@ -1899,6 +1978,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 47751,	-- Buunu
 				coord = { 36.3, 37.9, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				qi = 67537,	-- The Light of Souls (PQI!)
 				groups = {
 					i(63840),	-- Juju of Nimbleness
 					i(63839),	-- Harmlight Token
@@ -2004,6 +2084,10 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 45.7, 71.7, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Accompany Cayden through Dunwald Market Row
+						provider = { "n", 46174 },	-- Cayden Dunwald
+						coord = { 47.8, 74.4, TWILIGHT_HIGHLANDS },
+					}),
 					i(63843),	-- Blood-Soaked Ale Mug
 					i(63842),	-- World-Queller Focus
 					i(63841),	-- Tank-Commander Insignia
@@ -2105,6 +2189,13 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 49441,	-- Flashbang Rothman
 				coord = { 77.6, 16.6, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				qi = 65162,	-- Emergency Pool Pony (PQI!)
+				groups = {
+					objective(1, {	-- 0/10 Krazzworks Laborers rescued
+						provider = { "n", 49548 },	-- Krazzworks Laborer
+						coord = { 73.0, 19.2, TWILIGHT_HIGHLANDS },
+					}),
+				},
 			}),
 			q(27659, {	-- Portal Overlord
 				description = "Aetharon can be found on a floating island above the ground.",
@@ -2253,6 +2344,9 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 77.6, 16.6, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Faulty Valves sealed
+						provider = { "i", 65146 },	-- Blast Tape
+					}),
 					i(63858),	-- Cartographer's Chestguard
 					i(63857),	-- Techie's Hard Hat
 					i(63856),	-- Crazed Pilot's Gloves
@@ -2362,6 +2456,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				sourceQuest = 28171,	-- And the Sky Streaked Red
 				qg = 47904,	-- Velastrasza
 				coord = { 59.0, 69.8, TWILIGHT_HIGHLANDS },
+				groups = {
+					objective(1, {	-- 0/1 Alexstrasza's Tear planted
+						provider = { "i", 63139 },	-- Alexstrasza's Tear
+					}),
+				},
 			}),
 			q(27433, {	-- Shredderectomy
 				sourceQuest = 27338,	-- Our Boys on the Shore
@@ -2389,6 +2488,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 45168,	-- Fargo Flintlocke
 				coord = { 77.0, 69.8, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				qi = 61282,	-- Crate of Abused Parts (PQI!)
 				groups = {
 					i(63887),	-- Tread-Bind Spaulders
 					i(63886),	-- Nature-Crush Helm
@@ -2400,28 +2500,54 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46143,	-- Flynn Dunwald
 				coord = { 45.9, 65.4, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Dunwald Victims found
+						provider = { "n", 46609 },	-- Dunwald Victim
+						coord = { 51.8, 70.2, TWILIGHT_HIGHLANDS },
+					}),
+				},
 			}),
 			q(27588, {	-- Signal the Attack (A)
 				sourceQuest = 27494,	-- Move the Mountain
 				qg = 45668,	-- Kurdran Wildhammer
 				coord = { 43.3, 57.3, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Attack signaled
+						provider = { "i", 61511 },	-- Attack Signal
+					}),
+				},
 			}),
 			q(27498, {	-- Signal the Attack (A)
 				description = "Automatically granted.",
 				sourceQuest = 27494,	-- Move the Mountain
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Attack signaled
+						provider = { "i", 61511 },	-- Attack Signal
+					}),
+				},
 			}),
 			q(27499, {	-- Signal the Attack (H)
 				description = "Automatically granted.",
 				sourceQuest = 27495,	-- Move the Mountain
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Attack signaled
+						provider = { "i", 61511 },	-- Attack Signal
+					}),
+				},
 			}),
 			q(27590, {	-- Signal the Attack (H)
 				sourceQuest = 27495,	-- Move the Mountain
 				qg = 45658,	-- Warlord Zaela
 				coord = { 45.2, 75.3, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Attack signaled
+						provider = { "i", 61511 },	-- Attack Signal
+					}),
+				},
 			}),
 			q(27302, {	-- Simple Solutions
 				sourceQuest = 27299,	-- Torn Ground
@@ -2453,6 +2579,10 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 45.2, 87.8, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Skullcrusher the Mountain slain
+						provider = { "n", 46732 },	-- Skullcrusher the Mountain <Chosen of Cho'gall>
+						coord = { 45.2, 87.8, TWILIGHT_HIGHLANDS },
+					}),
 					a(ach(5320)),	-- King of the Mountain (Alliance)
 					i(63708),	-- Overly Intelligent Robes
 					i(63707),	-- Shaw's Finest Leggings
@@ -2466,6 +2596,10 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 45.3, 87.9, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Skullcrusher the Mountain slain
+						provider = { "n", 46732 },	-- Skullcrusher the Mountain <Chosen of Cho'gall>
+						coord = { 45.2, 87.8, TWILIGHT_HIGHLANDS },
+					}),
 					h(ach(5321)),	-- King of the Mountain (Horde)
 					i(63704),	-- Overly Intelligent Robes
 					i(63703),	-- Garona's Finest Leggings
@@ -2512,6 +2646,7 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46850,	-- Mackay Firebeard
 				coord = { 62.5, 48.3, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				qi = 66939,	-- Forgehammer Weapons (PQI!)
 				groups = {
 					i(63867),	-- Forge-Hold Gloves
 					i(63866),	-- Camp-Cleaner Chestguard
@@ -2729,12 +2864,14 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				provider = { "o", 206569 },	-- Eye of Twilight
 				coord = { 57.9, 33.5, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				qi = 62804,	-- Eye of Twilight (PQI!)
 			}),
 			q(27954, {	-- The Eyes Have It (H)
 				sourceQuest = 27951,	-- We All Must Sacrifice
 				provider = { "o", 206569 },	-- Eye of Twilight
 				coord = { 57.9, 33.5, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				qi = 62804,	-- Eye of Twilight (PQI!)
 			}),
 			q(27999, {	-- The Fate of the Doyles
 				sourceQuest = 27808,	-- Stubborn as a Doyle
@@ -2827,6 +2964,11 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46804,	-- Keegan Firebeard
 				coord = { 60.1, 57.9, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Wildhammer Water Bucket
+						provider = { "i", 62508 },	-- Wildhammer Water Bucket
+					}),
+				},
 			}),
 			q(27538, {	-- The Perfect Poultice
 				sourceQuest = 27516,	-- Wings Over Highbank
@@ -2847,6 +2989,13 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46812,	-- Edana Mullan
 				coord = { 50.8, 60.2, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				qi = 62592,	-- Charred Highland Birch (PQI!)
+				groups = {
+					objective(1, {	-- 0/8 Mullan Gryphons found and returned
+						provider = { "n", 46968 },	-- Mullan Gryphon
+						coord = { 56.8, 64.0, TWILIGHT_HIGHLANDS },
+					}),
+				},
 			}),
 			q(27607, {	-- The Southern Flank
 				sourceQuest = 26840,	-- Return to the Highlands
@@ -2858,6 +3007,20 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				sourceQuest = 27378,	-- The Worldbreaker
 				qg = 48059,	-- Earthcaller Yevaa
 				coord = { 48.7, 16.6, TWILIGHT_HIGHLANDS },
+				groups = {
+					objective(1, {	-- 0/1 Save Hargoth Dimblaze
+						provider = { "n", 48731 },	-- Hargoth Dimblaze <The Earthen Ring>
+					}),
+					objective(2, {	-- 0/1 Save Stormcaller Jalara
+						provider = { "n", 48732 },	-- Stormcaller Jalara <The Earthen Ring>
+					}),
+					objective(3, {	-- 0/1 Save Earthmender Duarn
+						provider = { "n", 48733 },	-- Earthmender Duarn <The Earthen Ring>
+					}),
+					objective(4, {	-- 0/1 Save Stormcaller Mylra
+						provider = { "n", 48734 },	-- Stormcaller Mylra <The Earthen Ring>
+					}),
+				},
 			}),
 			q(27545, {	-- The Way is Open
 				sourceQuest = 27537,	-- Any Portal in a Storm
@@ -2977,6 +3140,12 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 45669,	-- Cassius the White
 				coord = { 43.4, 57.3, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to the Squad commander
+						provider = { "n", 46076 },	-- SI:7 Squad Commander
+						coord = { 39.0, 64.0, TWILIGHT_HIGHLANDS },
+					}),
+				},
 			}),
 			q(27503, {	-- Up to the Citadel (H)
 				sourceQuests = {
@@ -2986,6 +3155,12 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 45665,	-- Lady Cozwynn
 				coord = { 45.3, 75.3, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to the Squad commander
+						provider = { "n", 46117 },	-- Kor'kron Squad Commander
+						coord = { 38.8, 64.0, TWILIGHT_HIGHLANDS },
+					}),
+				},
 			}),
 			q(28248, {	-- Victors' Point
 				sourceQuest = 28247,	-- Last of Her Kind
@@ -3049,6 +3224,9 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 27.7, 63.8, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Artifact information extracted
+						provider = { "i", 62503 },	-- Water of Life
+					}),
 					i(63719),	-- Soulgrowth Spaulders
 					i(63718),	-- Grips of the Damned Mind
 					i(63720),	-- Mindsear Shanker
@@ -3060,6 +3238,9 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				coord = { 27.6, 63.8, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Artifact information extracted
+						provider = { "i", 62503 },	-- Water of Life
+					}),
 					i(63716),	-- Soulgrowth Spaulders
 					i(63715),	-- Grips of the Damned Mind
 					i(63717),	-- Mindsear Shanker
@@ -3117,6 +3298,17 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 46143,	-- Flynn Dunwald
 				coord = { 45.9, 65.4, TWILIGHT_HIGHLANDS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Twilight guests welcomed to Dunwald
+						providers = {
+							{ "n", 46144 },	-- Twilight Pillager
+							{ "n", 46183 },	-- Twilight Scavenger
+							{ "n", 46527 },	-- Twilight Ambusher
+							{ "n", 46145 },	-- Bloodgorged Ettin <Bloodeye Clan>
+							{ "n", 46526 },	-- Twilight Shadeprowler
+						},
+					}),
+				},
 			}),
 			q(27743, {	-- While We're Here
 				sourceQuests = { 27720, 28885 },	-- Mr. Goldmine's Wild Ride (A/H)
@@ -3153,6 +3345,20 @@ maproot(EASTERN_KINGDOMS, TWILIGHT_HIGHLANDS, {
 				qg = 47751,	-- Buunu
 				coord = { 36.3, 37.9, TWILIGHT_HIGHLANDS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Windspeaker Charm
+						providers = {
+							{ "i", 63085 },	-- Windspeaker Charm
+							{ "o", 206786 },	-- Windspeaker Pylon
+						},
+						coord = { 39.3, 47.4, TWILIGHT_HIGHLANDS },
+					}),
+					objective(2, {	-- 0/5 Breath of the Vortex
+						provider = { "i", 63089 },	-- Breath of the Vortex
+						coord = { 40.6, 47.8, TWILIGHT_HIGHLANDS },
+						cr = 47728,	-- Storm Vortex
+					}),
+				},
 			}),
 			q(28588, {	-- Wildhammer Infestation
 				sourceQuest = 28583,	-- Krazzworks

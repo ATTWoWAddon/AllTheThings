@@ -231,6 +231,33 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Stormwatcher's Head
+							providers = {
+								{ "i", 39667 },	-- Stormwatcher's Head
+								{ "o", 191179 },	-- Stormwatcher's Head
+							},
+							coords = {
+								{ 22.9, 40.7, SHOLAZAR_BASIN },
+								{ 23.1, 38.7, SHOLAZAR_BASIN },
+								{ 23.1, 39.7, SHOLAZAR_BASIN },
+								{ 23.2, 37.6, SHOLAZAR_BASIN },
+								{ 25.4, 32.5, SHOLAZAR_BASIN },
+								{ 25.8, 33.6, SHOLAZAR_BASIN },
+								{ 25.8, 34.6, SHOLAZAR_BASIN },
+								{ 26.2, 35.6, SHOLAZAR_BASIN },
+								{ 26.8, 33.1, SHOLAZAR_BASIN },
+								{ 27.5, 35.6, SHOLAZAR_BASIN },
+							},
+						}),
+						objective(2, {	-- 0/1 Venture Co. Explosives
+							provider = { "i", 39651 },	-- Venture Co. Explosives
+							crs = {
+								28123,	-- Venture Co. Excavator
+								28124,	-- Venture Co. Ruffian
+							},
+						}),
+					},
 				}),
 				q(12702, {	-- Chicken Party!
 					sourceQuest = 12692,	-- Return of the Lich Hunter
@@ -239,6 +266,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					qi = 38689,	-- Chicken Net (PQI!)
+					groups = {
+						objective(1, {	-- 0/12 Captured Chicken
+							provider = { "i", 38483 },	-- Captured Chicken
+						}),
+					},
 				}),
 				q(12582, {	-- Frenzyheart Champion
 					description = "In the battle with Artruis during the quest |cFFefc400A Hero's Burden|r, the NPC left alive determines which faction you are aligned with.\n\nZepik alive: Allied with Frenzyheart\n\nJaloot alive: Allied with Oracles\n\nYou can repeat this quest as often as you like to switch from one faction to the other.\n\nWARNING: Switching factions will reduce your existing reputation to HONORED.",
@@ -253,6 +286,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/50 Sparktouched Gorloc slain
+							providers = {
+								{ "n", 28111 },	-- Sparktouched Warrior
+								{ "n", 28112 },	-- Sparktouched Oracle
+							},
+							coords = {
+								{ 32.4, 73.4, SHOLAZAR_BASIN },
+								{ 32.6, 76.2, SHOLAZAR_BASIN },
+							},
+						}),
+						objective(2, {	-- 0/1 Oracle Blood
+							provider = { "i", 39265 },	-- Oracle Blood
+							crs = {
+								28111,	-- Sparktouched Warrior
+								28112,	-- Sparktouched Oracle
+							},
+						}),
+					},
 				}),
 				q(12734, {	-- Rejek: First Blood
 					sourceQuest = 12692,	-- Return of the Lich Hunter
@@ -267,6 +319,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					qi = 39577,	-- Rejek's Blade (PQI!)
 				}),
 				q(12692, {	-- Return of the Lich Hunter
 					sourceQuest = 12582,	-- Frenzyheart Champion
@@ -280,6 +333,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/30 Sparktouched Gorloc
+							providers = {
+								{ "n", 28111 },	-- Sparktouched Warrior
+								{ "n", 28112 },	-- Sparktouched Oracle
+							},
+							coords = {
+								{ 32.4, 73.4, SHOLAZAR_BASIN },
+								{ 32.6, 76.2, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				q(12741, {	-- Strength of the Tempest
 					sourceQuest = 12692,	-- Return of the Lich Hunter
@@ -294,6 +359,27 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 True Power of the Tempest
+							provider = { "i", 39614 },	-- True Power of the Tempest
+						}),
+						objective(2, {	-- 0/3 Essence of the Monsoon
+							provider = { "i", 39616 },	-- Essence of the Monsoon
+							crs = {
+								28858,	-- Storm Revenant
+								28862,	-- Aqueous Spirit
+								28877,	-- Stormwatcher
+							},
+						}),
+						objective(3, {	-- 0/3 Essence of the Storm
+							provider = { "i", 39643 },	-- Essence of the Storm
+							crs = {
+								28858,	-- Storm Revenant
+								28862,	-- Aqueous Spirit
+								28877,	-- Stormwatcher
+							},
+						}),
+					},
 				}),
 				q(12732, {	-- The Heartblood's Strength
 					sourceQuest = 12692,	-- Return of the Lich Hunter
@@ -308,6 +394,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					qi = 39574,	-- Rejek's Vial (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Suntouched Heartblood
+							provider = { "i", 39575 },	-- Suntouched Heartblood
+						}),
+						objective(2, {	-- 0/1 Matriarch's Heartblood
+							provider = { "i", 39573 },	-- Matriarch's Heartblood
+							coord = { 59.6, 23.6, SHOLAZAR_BASIN },
+							cr = 29044,	-- Goretalon Matriarch
+						}),
+						objective(3, {	-- 0/1 Suntouched Water
+							provider = { "i", 39576 },	-- Suntouched Water
+						}),
+					},
 				}),
 				q(12759, {	-- Tools of War
 					sourceQuest = 12692,	-- Return of the Lich Hunter
@@ -316,6 +416,39 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_FRENZYHEART_TRIBE, FRIENDLY },
 					maxReputation = { FACTION_FRENZYHEART_TRIBE, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/50 Sparktouched Gorloc
+							providers = {
+								{ "n", 28111 },	-- Sparktouched Warrior
+								{ "n", 28112 },	-- Sparktouched Oracle
+							},
+							coords = {
+								{ 32.4, 73.4, SHOLAZAR_BASIN },
+								{ 32.6, 76.2, SHOLAZAR_BASIN },
+							},
+						}),
+						objective(2, {	-- 0/1 Volatile Trap
+							providers = {
+								{ "i", 39696 },	-- Volatile Trap
+								{ "o", 191210 },	-- Zepik's Trap Stash
+							},
+							coord = { 23.9, 83.1, SHOLAZAR_BASIN },
+						}),
+						objective(3, {	-- 0/1 Ensnaring Trap
+							providers = {
+								{ "i", 39695 },	-- Ensnaring Trap
+								{ "o", 191210 },	-- Zepik's Trap Stash
+							},
+							coord = { 23.9, 83.1, SHOLAZAR_BASIN },
+						}),
+						objective(4, {	-- 0/1 Spike Bomb
+							providers = {
+								{ "i", 39697 },	-- Spike Bomb
+								{ "o", 191210 },	-- Zepik's Trap Stash
+							},
+							coord = { 23.9, 83.1, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 
 				-- The Oracles dailies
@@ -332,6 +465,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_THE_ORACLES, FRIENDLY },
 					maxReputation = { FACTION_THE_ORACLES, EXALTED },
 					isDaily = true,
+					qi = 39572,	-- Chime of Cleansing (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Spirit of Atha slain
+							provider = { "n", 29033 },	-- Spirit of Atha
+							coord = { 39.2, 41.0, SHOLAZAR_BASIN },
+						}),
+						objective(2, {	-- 0/1 Spirit of Ha-Khalan slain
+							provider = { "n", 29018 },	-- Spirit of Ha-Khalan
+							coord = { 49.6, 62.2, SHOLAZAR_BASIN },
+						}),
+						objective(3, {	-- 0/1 Spirit of Koosu slain
+							provider = { "n", 29034 },	-- Spirit of Koosu
+							coord = { 48.2, 69.4, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12704, {	-- Appeasing the Great Rain Stone
 					sourceQuest = 12695,	-- Return of the Friendly Dryskin
@@ -386,6 +534,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_THE_ORACLES, FRIENDLY },
 					maxReputation = { FACTION_THE_ORACLES, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/30 Frenzyheart Attacker
+							providers = {
+								{ "n", 28078 },	-- Frenzyheart Ravager
+								{ "n", 28079 },	-- Frenzyheart Hunter
+							},
+							coords = {
+								{ 22.0, 79.4, SHOLAZAR_BASIN },
+								{ 25.6, 81.4, SHOLAZAR_BASIN },
+							},
+						}),
+						objective(2, {	-- 0/1 Energized Polished Crystal
+							provider = { "i", 39748 },	-- Energized Polished Crystal
+						}),
+					},
 				}),
 				q(12695, {	-- Return of the Friendly Dryskin
 					sourceQuest = 12689,	-- Hand of the Oracles
@@ -449,6 +612,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_THE_ORACLES, FRIENDLY },
 					maxReputation = { FACTION_THE_ORACLES, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/50 Frenzyheart Attacker slain
+							providers = {
+								{ "n", 28078 },	-- Frenzyheart Ravager
+								{ "n", 28079 },	-- Frenzyheart Hunter
+							},
+							coords = {
+								{ 22.0, 79.4, SHOLAZAR_BASIN },
+								{ 25.6, 81.4, SHOLAZAR_BASIN },
+							},
+						}),
+						objective(2, {	-- 0/1 Tainted Crystal
+							provider = { "i", 39266 },	-- Tainted Crystal
+							crs = {
+								28078,	-- Frenzyheart Ravager
+								28079,	-- Frenzyheart Hunter
+							},
+						}),
+					},
 				}),
 
 				q(12581, {	-- A Hero's Burden
@@ -459,6 +641,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28122,	-- Moodle
 					coord = { 74.1, 50.7, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Artruis the Heartless slain
+							provider = { "n", 28659 },	-- Artruis the Heartless
+							coord = { 72.2, 57.4, SHOLAZAR_BASIN },
+						}),
 						i(39475),	-- Artruis' Focus Stone
 						i(39485),	-- Blood-Infused Pendant
 						i(39483),	-- Choker of Binding
@@ -472,6 +658,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28374,	-- Zootfizzle
 					coord = { 42.1, 28.8, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/1 Shattertusk Mammoth Delivered
+							provider = { "i", 38627 },	-- Mammoth Harness
+						}),
+					},
 				}),
 				q(12536, {	-- A Rough Ride
 					sourceQuests = {
@@ -480,16 +671,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28082,	-- High-Shaman Rakjak
 					coord = { 54.9, 69.1, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/1 Captive Crocolisk slain
+							provider = { "n", 28298 },	-- Captive Crocolisk
+							coord = { 57.2, 68.4, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12804, {	-- A Steak Fit for a Hunter
 					sourceQuest = 12520,	-- Rhino Mastery: The Test
 					qg = 28046,	-- Korg the Cleaver
 					coord = { 26.7, 59.5, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/5 Longneck Grazer Steak
+							provider = { "i", 40394 },	-- Longneck Grazer Steak
+							crs = {
+								28001,	-- Dreadsaber
+								28129,	-- Longneck Grazer
+							},
+						}),
+					},
 				}),
 				q(12691, {	-- A Timeworn Coffer
 					provider = { "o", 190768 },	-- Timeworn Coffer
 					coord = { 80.4, 55.8, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Huge Stone Key
+							provider = { "i", 39227 },	-- Huge Stone Key
+							coord = { 80.2, 55.0, SHOLAZAR_BASIN },
+							cr = 28069,	-- Sholazar Guardian
+						}),
 						i(39348),	-- Aged Watcher's Legwraps
 						i(39402),	-- Binding of the Ancient Keeper
 						i(39438),	-- Rockhandler's Gloves
@@ -505,12 +716,42 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12523,	-- Have a Part, Give a Part
 					qg = 28746,	-- Pilot Vic
 					coord = { 49.9, 61.5, SHOLAZAR_BASIN },
+					qi = 40390,	-- Vic's Emergency Air Tank (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Vic's Keys
+							providers = {
+								{ "i", 39264 },	-- Vic's Keys
+								{ "o", 190778 },	-- Raised Mud
+							},
+							coords = {
+								{ 47.3, 62.4, SHOLAZAR_BASIN },
+								{ 47.4, 63.5, SHOLAZAR_BASIN },
+								{ 48.2, 64.6, SHOLAZAR_BASIN },
+								{ 48.3, 62.1, SHOLAZAR_BASIN },
+								{ 49.2, 64.5, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				q(12561, {	-- An Issue of Trust
 					sourceQuest = 12803,	-- Force of Nature
 					qg = 27801,	-- Avatar of Freya
 					coord = { 64.5, 48.6, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/6 Blighted Corpse slain
+							providers = {
+								{ "n", 28101 },	-- Blighted Corpse
+								{ "n", 28641 },	-- Blighted Corpse
+							},
+							coords = {
+								{ 66.6, 40.2, SHOLAZAR_BASIN },
+								{ 75.2, 50.0, SHOLAZAR_BASIN },
+							},
+						}),
+						objective(2, {	-- 0/10 Bonescythe Ravager slain
+							provider = { "n", 28108 },	-- Bonescythe Ravager
+							coord = { 74.0, 58.2, SHOLAZAR_BASIN },
+						}),
 						i(39363),	-- Binding of Purified Corpses
 						i(39406),	-- Splattered Zombie Wristguards
 						i(39439),	-- Skeleton Smashers
@@ -521,6 +762,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12526,	-- Rhino Mastery: The Chase
 					qg = 28191,	-- Oracle Soo-rahm
 					coord = { 25.5, 66.5, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/5 Intact Cobra Fang
+							provider = { "i", 38505 },	-- Intact Cobra Fang
+							crs = {
+								28002,	-- Mangal Crocolisk
+								28011,	-- Emperor Cobra
+								29036,	-- Servant of Freya
+							},
+						}),
+					},
 				}),
 				q(12574, {	-- Back So Soon?
 					sourceQuests = {
@@ -535,16 +786,32 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28092,	-- The Etymidian
 					coord = { 47.4, 9.2, UNGORO_CRATER },
 					lvl = 66,
+					qi = 38708,	-- Omega Rune (PQI!)
 				}),
 				q(12683, {	-- Burning to Help
 					qg = 28771,	-- Colvin Norrington
 					coord = { 42.0, 28.6, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/5 Sputum Samples Collected
+							provider = { "i", 39164 },	-- Sample Container
+						}),
+						objective(2, {	-- 0/5 Bittertide Hydra slain
+							provider = { "n", 28003 },	-- Bittertide Hydra
+							coord = { 40.8, 41.4, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12569, {	-- Crocolisk Mastery: The Ambush
 					sourceQuest = 12560,	-- Crocolisk Mastery: The Plan
 					qg = 28032,	-- Debaar
 					coord = { 27.2, 59.8, SHOLAZAR_BASIN },
+					qi = 38564,	-- Sandfern Disguise (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Bushwhacker's Jaw
+							provider = { "i", 38559 },	-- Bushwhacker's Jaw
+							coord = { 46.4, 63.4, SHOLAZAR_BASIN },
+							cr = 28317,	-- Bushwhacker
+						}),
 						i(39331),	-- Tooth-Marked Girdle
 						i(39374),	-- Crocscale Moccasins
 						i(39461),	-- Muck-Stained Carapace
@@ -555,6 +822,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12551,	-- Crocolisk Mastery: The Trial
 					qg = 28032,	-- Debaar
 					coord = { 27.2, 59.8, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/5 Sandfern
+							providers = {
+								{ "i", 38553 },	-- Sandfern
+								{ "o", 190533 },	-- Sandfern
+							},
+							coords = {
+								{ 21.3, 61.4, SHOLAZAR_BASIN },
+								{ 22.7, 60.2, SHOLAZAR_BASIN },
+								{ 23.0, 61.6, SHOLAZAR_BASIN },
+								{ 23.9, 59.7, SHOLAZAR_BASIN },
+								{ 24.0, 60.9, SHOLAZAR_BASIN },
+								{ 26.4, 62.3, SHOLAZAR_BASIN },
+								{ 26.7, 60.9, SHOLAZAR_BASIN },
+								{ 29.4, 61.4, SHOLAZAR_BASIN },
+								{ 29.4, 63.9, SHOLAZAR_BASIN },
+								{ 33.4, 37.8, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				q(12551, {	-- Crocolisk Mastery: The Trial
 					sourceQuests = {
@@ -563,6 +850,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28032,	-- Debaar
 					coord = { 27.2, 59.8, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/15 Mangal Crocolisk slain
+							provider = { "n", 28002 },	-- Mangal Crocolisk
+							coord = { 22.2, 60.2, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12608, {	-- Cultist Incursion
 					sourceQuest = 12612,	-- The Fallen Pillar
@@ -576,12 +869,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28031,	-- Buck Cantwell
 					coord = { 26.6, 59.0, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/15 Dreadsaber slain
+							provider = { "n", 28001 },	-- Dreadsaber
+							coord = { 20.8, 72.2, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12558, {	-- Dreadsaber Mastery: Ready to Pounce
 					sourceQuest = 12550,	-- Dreadsaber Mastery: Stalking the Prey
 					qg = 28031,	-- Buck Cantwell
 					coord = { 26.6, 59.0, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Shango's Pelt
+							provider = { "i", 38523 },	-- Shango's Pelt
+							coord = { 34.0, 32.2, SHOLAZAR_BASIN },
+							cr = 28297,	-- Shango
+						}),
 						i(39323),	-- Scrap-Hide Spaulders
 						i(39375),	-- Dreadsaber Tooth Shoulderpads
 						i(39429),	-- Pauldrons of Swift Replenishment
@@ -593,6 +897,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12549,	-- Dreadsaber Mastery: Becoming a Predator
 					qg = 28031,	-- Buck Cantwell
 					coord = { 26.6, 59.0, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/3 Shango Track identified
+							provider = { "o", 190700 },	-- Dreadsaber Track
+							coord = { 38.1, 41.9, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12688, {	-- Engineering a Disaster
 					qg = 28787,	-- Engineer Helice
@@ -603,6 +913,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27801,	-- Avatar of Freya
 					coord = { 64.5, 48.6, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/8 Cultist Infiltrator slain
+							provider = { "n", 28373 },	-- Cultist Infiltrator <Cult of the Damned>
+							coord = { 55.2, 40.6, SHOLAZAR_BASIN },
+						}),
 						i(39365),	-- Lifewarden's Raiment
 						i(39385),	-- Helm of the Ancient Horn
 						i(39441),	-- Treads of Bound Life
@@ -616,7 +930,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28138,	-- Elder Harkek
 					coord = { 55.4, 69.6, SHOLAZAR_BASIN },
+					qi = 38689,	-- Chicken Net (PQI!)
 					groups = {
+						objective(1, {	-- 0/12 Captured Chicken
+							provider = { "i", 38483 },	-- Captured Chicken
+						}),
 						i(39337),	-- Stained Coop Warmer
 						i(39383),	-- Egg-Warming Boots
 						i(39435),	-- Straw-Lined Leggings
@@ -632,6 +950,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12574,	-- Back So Soon?
 					qg = 28114,	-- Mistcaller Soo-gan
 					coord = { 42.1, 38.6, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/8 Frenzyheart Spearbearer slain
+							provider = { "n", 28080 },	-- Frenzyheart Spearbearer
+							coord = { 40.8, 19.8, SHOLAZAR_BASIN },
+						}),
+						objective(2, {	-- 0/6 Frenzyheart Scavenger slain
+							provider = { "n", 28081 },	-- Frenzyheart Scavenger
+							coord = { 40.6, 20.8, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12570, {	-- Fortunate Misunderstandings
 					sourceQuest = 12540,	-- Just Following Orders
@@ -653,17 +981,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12570,	-- Fortunate Misunderstandings
 					qg = 28120,	-- Lafoo
 					coord = { 54.4, 56.3, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/6 Shiny Treasures
+							providers = {
+								{ "i", 38575 },	-- Shiny Treasures
+								{ "o", 181574 },	-- Glowing Crystal
+							},
+							cr = 28372,	-- Glinting Bug
+						}),
+					},
 				}),
 				q(12523, {	-- Have a Part, Give a Part
 					sourceQuest = 12522,	-- Need an Engine, Take an Engine
 					qg = 28033,	-- Weslex Quickwrench
 					coord = { 25.3, 58.4, SHOLAZAR_BASIN },
 					groups = {
-						o_repeated({
-							i(38349),	-- Venture Co. Spare Parts (QI!)
-							o(190453),	-- Venture Co. Spare Parts
-							o(190454),	-- Venture Co. Spare Parts
-							o(190455),	-- Venture Co. Spare Parts
+						objective(1, {	-- 0/7 Venture Co. Spare Parts
+							providers = {
+								{ "i", 38349 },	-- Venture Co. Spare Parts
+								{ "o", 190453 },	-- Venture Co. Spare Parts
+								{ "o", 190454 },	-- Venture Co. Spare Parts
+								{ "o", 190455 },	-- Venture Co. Spare Parts
+							},
 						}),
 					},
 				}),
@@ -701,6 +1040,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28497,	-- Chad
 					coord = { 26.8, 58.9, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Golden Engagement Ring
+							provider = { "i", 38642 },	-- Golden Engagement Ring
+						}),
 						i(39479),	-- Cloak of Renewed Hope
 						i(39446),	-- Pauldrons of Resolution
 						i(39466),	-- Boots of Dominance
@@ -719,6 +1061,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28328,	-- Drostan
 					coord = { 27.0, 59.8, SHOLAZAR_BASIN },
+					qi = 38573,	-- RJR Rifle (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Shot apple on Lucky Wilhelm's Head
+							provider = { "n", 28053 },	-- Apple
+						}),
+					},
 				}),
 				q(12651, {	-- Lakeside Landing
 					sourceQuests = {
@@ -734,12 +1082,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12578,	-- The Angry Gorloc
 					qg = 28122,	-- Moodle
 					coord = { 74.1, 50.7, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/10 Lifeblood Shard
+							providers = {
+								{ "i", 39063 },	-- Lifeblood Shard
+								{ "o", 190696 },	-- Mosswalker Possesions
+								{ "o", 190702 },	-- Lifeblood Shard
+							},
+							coords = {
+								{ 70.4, 54.6, SHOLAZAR_BASIN },
+								{ 71.4, 58.7, SHOLAZAR_BASIN },
+								{ 72.0, 53.7, SHOLAZAR_BASIN },
+								{ 73.1, 52.6, SHOLAZAR_BASIN },
+								{ 73.3, 59.3, SHOLAZAR_BASIN },
+								{ 74.0, 49.6, SHOLAZAR_BASIN },
+								{ 74.3, 53.7, SHOLAZAR_BASIN },
+								{ 74.5, 48.1, SHOLAZAR_BASIN },
+								{ 75.3, 50.0, SHOLAZAR_BASIN },
+								{ 75.4, 52.4, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				q(12537, {	-- Lightning Definitely Strikes Twice
 					sourceQuest = 12536,	-- A Rough Ride
 					qg = 28216,	-- Zepik the Gorloc Hunter
 					coord = { 46.2, 39.4, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Sabotage the Mistwhisper Weather Shrine
+							provider = { "i", 38510 },	-- Skyreach Crystal Clusters
+						}),
 						i(39347),	-- Gloves of the Crackling Storm
 						i(39400),	-- Static-Dispersing Shoulderpads
 						i(39437),	-- Belt of Trapped Lightning
@@ -750,12 +1122,25 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12570,	-- Fortunate Misunderstandings
 					qg = 28027,	-- High-Oracle Soo-say
 					coord = { 54.5, 56.3, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/10 Emperor Cobra slain
+							provider = { "n", 28011 },	-- Emperor Cobra
+							coord = { 56.2, 55.2, SHOLAZAR_BASIN },
+						}),
+						objective(2, {	-- 0/1 Venomtip slain
+							provider = { "n", 28358 },	-- Venomtip
+							coord = { 57.4, 52.2, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12573, {	-- Making Peace
 					sourceQuest = 12571,	-- Make the Bad Snake Go Away
 					qg = 28027,	-- High-Oracle Soo-say
 					coord = { 54.5, 56.3, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Extend Peace Offering to Shaman Vekjik
+							provider = { "i", 40364 },	-- Rainspeaker Peace Offering
+						}),
 						i(39672),	-- Drape of the Offered Branch
 						i(39674),	-- Cloak of the Buzzing Swarm
 						i(39673),	-- Lightning Beetle's Cape
@@ -766,6 +1151,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12532,	-- Flown the Coop!
 					qg = 28082,	-- High-Shaman Rakjak
 					coord = { 54.9, 69.1, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/8 Skyreach Crystal Cluster
+							providers = {
+								{ "i", 38504 },	-- Skyreach Crystal Cluster
+								{ "o", 190500 },	-- Skyreach Crystal Formation
+							},
+							coords = {
+								{ 45.9, 81.9, SHOLAZAR_BASIN },
+								{ 47.4, 80.8, SHOLAZAR_BASIN },
+								{ 47.6, 83.1, SHOLAZAR_BASIN },
+								{ 47.8, 81.9, SHOLAZAR_BASIN },
+								{ 49.1, 86.7, SHOLAZAR_BASIN },
+								{ 49.9, 84.4, SHOLAZAR_BASIN },
+								{ 50.3, 86.0, SHOLAZAR_BASIN },
+								{ 50.8, 87.8, SHOLAZAR_BASIN },
+								{ 51.3, 84.4, SHOLAZAR_BASIN },
+								{ 51.9, 88.0, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				q(12658, {	-- My Pet Roc
 					sourceQuests = {
@@ -774,13 +1179,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28374,	-- Zootfizzle
 					coord = { 42.1, 28.8, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/7 Roc Egg
+							providers = {
+								{ "i", 38705 },	-- Roc Egg
+								{ "o", 190660 },	-- Roc Egg
+							},
+							coords = {
+								{ 15.1, 68.9, SHOLAZAR_BASIN },
+								{ 51.1, 21.7, SHOLAZAR_BASIN },
+								{ 52.0, 23.9, SHOLAZAR_BASIN },
+								{ 52.1, 27.2, SHOLAZAR_BASIN },
+								{ 53.2, 21.1, SHOLAZAR_BASIN },
+								{ 53.2, 22.3, SHOLAZAR_BASIN },
+								{ 53.4, 24.4, SHOLAZAR_BASIN },
+								{ 54.4, 27.9, SHOLAZAR_BASIN },
+								{ 55.3, 22.4, SHOLAZAR_BASIN },
+								{ 55.4, 25.0, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				q(12522, {	-- Need an Engine, Take an Engine
 					qg = 28033,	-- Weslex Quickwrench
 					coord = { 25.3, 58.4, SHOLAZAR_BASIN },
 					groups = {
-						o(190447, {	-- Flying Machine Engine
-							i(38334),	-- Flying Machine Engine (QI!)
+						objective(1, {	-- 0/1 Flying Machine Engine
+							providers = {
+								{ "i", 38334 },	-- Flying Machine Engine
+								{ "o", 190447 },	-- Flying Machine Engine
+							},
 						}),
 					},
 				}),
@@ -794,6 +1222,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28376,	-- Dorian Drakestalker
 					coord = { 42.3, 28.7, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Broodmother Slivina slain
+							provider = { "n", 28467 },	-- Broodmother Slivina
+							coord = { 46.6, 20.8, SHOLAZAR_BASIN },
+						}),
 						ach(938, {	-- The Snows of Northrend
 							i(248807, {	-- Nesingwary Mounted Shoveltusk Head (DECOR!)
 								timeline = { ADDED_11_2_7 },
@@ -827,6 +1259,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28771,	-- Colvin Norrington
 					coord = { 42.0, 28.6, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/5 Twisted Roc Talon
+							provider = { "i", 39161 },	-- Twisted Roc Talon
+							coord = { 54.8, 24.0, SHOLAZAR_BASIN },
+							cr = 28004,	-- Goretalon Roc
+						}),
 						i(39368),	-- Field Researcher's Boots
 						i(39413),	-- Hydrafang Breeches
 						i(39445),	-- Roc Hunter's Bracer
@@ -838,6 +1275,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27801,	-- Avatar of Freya
 					coord = { 64.6, 48.7, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/200 Scourge Minions destroyed
+							providers = {
+								{ "n", 28218 },	-- Snowblind Ghoul
+								{ "n", 28220 },	-- Frostbitten Corpse
+								{ "n", 28242 },	-- Risen Reaver
+								{ "n", 28212 },	-- Bythius the Flesh-Shaper
+								{ "n", 28103 },	-- Urgreth of the Thousand Tombs
+								{ "n", 28208 },	-- Hailscorn
+							},
+						}),
 						i(40290),	-- Gaze of the Punishing Construct
 						i(40291),	-- Helm of the Avenging Protector
 						i(40292),	-- Headguard of Vast Destruction
@@ -857,7 +1304,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12561,	-- An Issue of Trust
 					qg = 27801,	-- Avatar of Freya
 					coord = { 64.5, 48.5, SHOLAZAR_BASIN },
+					qi = 38657,	-- Freya's Ward (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Thalgran Blightbringer slain
+							provider = { "n", 28443 },	-- Thalgran Blightbringer
+							coord = { 66.6, 44.4, SHOLAZAR_BASIN },
+						}),
 						i(39367),	-- Cowl of the Purifier
 						i(39412),	-- Scourgebane Treads
 						i(39444),	-- Keeper's Touch
@@ -875,6 +1327,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27986,	-- Hemet Nesingwary
 					coord = { 27.0, 58.6, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Farunn's Horn
+							provider = { "i", 38522 },	-- Farunn's Horn
+							coord = { 47.0, 43.4, SHOLAZAR_BASIN },
+							cr = 28288,	-- Farunn
+						}),
 						i(39333),	-- Nimblefoot Moccasins
 						i(39377),	-- Toenail Belt
 						i(39431),	-- Shaved Rhinohorn Chestguard
@@ -891,11 +1348,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 27986,	-- Hemet Nesingwary
 					coord = { 27.0, 58.6, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/15 Shardhorn Rhino slain
+							provider = { "n", 28009 },	-- Shardhorn Rhino
+							coord = { 25.2, 56.2, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12805, {	-- Salvaging Life's Strength
 					sourceQuest = 12611,	-- Returned Sevenfold
 					qg = 27801,	-- Avatar of Freya
 					coord = { 64.5, 48.5, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/8 Lifeblood Energy Recovered
+							provider = { "i", 40397 },	-- Lifeblood Gem
+						}),
+					},
 				}),
 				q(12605, {	-- Securing the Bait
 					sourceQuests = {
@@ -905,6 +1373,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28376,	-- Dorian Drakestalker
 					coord = { 42.3, 28.7, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/6 Primordial Hatchling
+							provider = { "i", 38600 },	-- Primordial Hatchling
+						}),
+					},
 				}),
 				q(12603, {	-- Sharpening Your Talons
 					sourceQuests = {
@@ -914,6 +1387,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28376,	-- Dorian Drakestalker
 					coord = { 42.3, 28.7, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/6 Primordial Drake slain
+							provider = { "n", 28378 },	-- Primordial Drake
+							coord = { 48.0, 22.4, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12634, {	-- Some Make Lemonade, Some Make Liquor
 					sourceQuests = {
@@ -923,16 +1402,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29157,	-- Grimbooze Thunderbrew
 					coord = { 26.7, 60.0, SHOLAZAR_BASIN },
 					groups = {
-						o(190622, {	-- Sturdy Vine
-							o(190623, {	-- Papaya
-								i(38655),	-- Papaya (QI!)
-							}),
-							o(190624, {	-- Orange
-								i(38656),	-- Orange (QI!)
-							}),
-							o(190625, {	-- Banana Bunch
-								i(38653),	-- Banana Bunch (QI!)
-							}),
+						objective(1, {	-- 0/1 Orange
+							providers = {
+								{ "i", 38656 },	-- Orange
+								{ "o", 190622 },	-- Sturdy Vine
+								{ "o", 190624 },	-- Orange
+							},
+						}),
+						objective(2, {	-- 0/2 Banana Bunch
+							providers = {
+								{ "i", 38653 },	-- Banana Bunch
+								{ "o", 190622 },	-- Sturdy Vine
+								{ "o", 190625 },	-- Banana Bunch
+							},
+						}),
+						objective(3, {	-- 0/1 Papaya
+							providers = {
+								{ "i", 38655 },	-- Papaya
+								{ "o", 190622 },	-- Sturdy Vine
+								{ "o", 190623 },	-- Papaya
+							},
 						}),
 					},
 				}),
@@ -941,8 +1430,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29157,	-- Grimbooze Thunderbrew
 					coord = { 26.7, 60.0, SHOLAZAR_BASIN },
 					groups = {
-						o(190643, {	-- Thunderbrew's Jungle Punch
-							i(38688),	-- Thunderbrew's Jungle Punch (QI!)
+						objective(1, {	-- 0/1 Thunderbrew's Jungle Punch
+							providers = {
+								{ "i", 38688 },	-- Thunderbrew's Jungle Punch
+								{ "o", 190643 },	-- Thunderbrew's Jungle Punch
+							},
 						}),
 					},
 				}),
@@ -952,6 +1444,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 47.4, 9.2, UNGORO_CRATER },
 					lvl = 66,
 					groups = {
+						objective(1, {	-- 0/1 Omega Rune
+							provider = { "i", 38708 },	-- Omega Rune
+							cr = 28601,	-- High Cultist Herenn
+						}),
 						i(39366),	-- Spaulders of the Runeseeker
 						i(39411),	-- Legguards of Guided Travel
 						i(39442),	-- Seeing-Eye Belt
@@ -967,11 +1463,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12528,	-- Playing Along
 					qg = 28082,	-- High-Shaman Rakjak
 					coord = { 54.9, 69.1, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/8 Hardknuckle Forager slain
+							provider = { "n", 28098 },	-- Hardknuckle Forager
+							coord = { 57.6, 71.2, SHOLAZAR_BASIN },
+						}),
+						objective(2, {	-- 0/6 Hardknuckle Charger slain
+							provider = { "n", 28096 },	-- Hardknuckle Charger
+							coord = { 61.2, 72.0, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12544, {	-- The Bones of Nozronn
 					sourceQuest = 12543,	-- An Offering for Soo-rahm
 					qg = 28191,	-- Oracle Soo-rahm
 					coord = { 25.5, 66.5, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/1 Location of Farunn revealed
+							provider = { "i", 38519 },	-- Soo-Rahm's Incense
+						}),
+					},
 				}),
 				q(12548, {	-- The Etymidian
 					sourceQuest = 12613,	-- Powering the Waygate - The Makers' Overlook
@@ -988,6 +1499,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28328,	-- Drostan
 					coord = { 27.0, 59.9, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/60 Game Animals Killed
+							providers = {
+								{ "n", 28001 },	-- Dreadsaber
+								{ "n", 28009 },	-- Shardhorn Rhino
+								{ "n", 28297 },	-- Shango
+								{ "n", 28379 },	-- Shattertusk Mammoth
+								{ "n", 28002 },	-- Mangal Crocolisk
+								{ "n", 28011 },	-- Emperor Cobra
+								{ "n", 28378 },	-- Primordial Drake
+								{ "n", 28380 },	-- Shattertusk Bull
+							},
+						}),
 						i(39330),	-- Fingers of Dextrous Decimation
 						i(39373),	-- Bracers of Rapid Death
 						i(39428),	-- Faceguard of Flawless Aim
@@ -1001,12 +1524,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 27801,	-- Avatar of Freya
 					coord = { 64.5, 48.6, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/1 The Lifewarden's Wrath
+							provider = { "i", 38684 },	-- Freya's Horn
+						}),
+					},
 				}),
 				q(12575, {	-- The Lost Mistwhisper Treasure
 					sourceQuest = 12574,	-- Back So Soon?
 					qg = 28114,	-- Mistcaller Soo-gan
 					coord = { 42.1, 38.6, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Warlord Tartek slain
+							provider = { "n", 28105 },	-- Warlord Tartek
+							coord = { 41.4, 19.6, SHOLAZAR_BASIN },
+						}),
+						objective(2, {	-- 0/1 Mistwhisper Treasure
+							providers = {
+								{ "i", 38601 },	-- Mistwhisper Treasure
+								{ "o", 190578 },	-- Mistwhisper Treasure
+							},
+							coord = { 41.6, 19.6, SHOLAZAR_BASIN },
+						}),
 						i(39336),	-- Bracers of Prompt Reclamation
 						i(39380),	-- Legguards of the Aggressive Emissary
 						i(39433),	-- Clear Earthen Scalemail
@@ -1017,6 +1556,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12536,	-- A Rough Ride
 					qg = 28216,	-- Zepik the Gorloc Hunter
 					coord = { 46.2, 39.4, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/12 Mistwhisper Gorloc
+							providers = {
+								{ "n", 28109 },	-- Mistwhisper Warrior
+								{ "n", 28110 },	-- Mistwhisper Oracle
+							},
+							coords = {
+								{ 46.2, 38.6, SHOLAZAR_BASIN },
+								{ 45.8, 39.0, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				q(12580, {	-- The Mosswalker Savior
 					sourceQuest = 12578,	-- The Angry Gorloc
@@ -1027,6 +1578,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12651,	-- Lakeside Landing
 					qg = 28568,	-- Tamara Wobblesprocket
 					coord = { 50.4, 62.1, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/1 Pitch's Remains
+							provider = { "i", 38703 },	-- Pitch's Remains
+							coord = { 50.4, 77.0, SHOLAZAR_BASIN },
+							cr = 28097,	-- Pitch
+						}),
+					},
 				}),
 				q(12534, {	-- The Sapphire Queen
 					sourceQuests = {
@@ -1036,6 +1594,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28138,	-- Elder Harkek
 					coord = { 55.5, 69.6, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Stinger of the Sapphire Queen
+							provider = { "i", 38477 },	-- Stinger of the Sapphire Queen
+							crs = {
+								28085,	-- Sapphire Hive Drone
+								28087,	-- Sapphire Hive Queen
+							},
+						}),
 						i(39346),	-- Chitin-Reinforced Hood
 						i(39387),	-- Stinger-Proof Chestguard
 						i(39436),	-- Insect-Filtering Faceguard
@@ -1054,6 +1619,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12532,	-- Flown the Coop!
 					qg = 28138,	-- Elder Harkek
 					coord = { 55.4, 69.6, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/1 Claw of Serfex
+							provider = { "i", 38473 },	-- Claw of Serfex
+							coord = { 51.4, 86.4, SHOLAZAR_BASIN },
+							cr = 28083,	-- Serfex the Reaver
+						}),
+					},
 				}),
 				q(12533, {	-- The Wasp Hunter's Apprentice
 					sourceQuests = {
@@ -1062,15 +1634,44 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 28082,	-- High-Shaman Rakjak
 					coord = { 54.9, 69.1, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/6 Sapphire Hive Wasp slain
+							provider = { "n", 28086 },	-- Sapphire Hive Wasp
+							coord = { 58.4, 79.6, SHOLAZAR_BASIN },
+						}),
+						objective(2, {	-- 0/9 Sapphire Hive Drone slain
+							provider = { "n", 28085 },	-- Sapphire Hive Drone
+							coord = { 57.4, 81.0, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12530, {	-- Tormenting the Softknuckles
 					sourceQuest = 12528,	-- Playing Along
 					qg = 28214,	-- Goregek the Gorilla Hunter
 					coord = { 55.0, 69.1, SHOLAZAR_BASIN },
+					qi = 38467,	-- Softknuckle Poker (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Hardknuckle Matriarch slain
+							provider = { "n", 28213 },	-- Hardknuckle Matriarch
+							coord = { 67.6, 74.2, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12524, {	-- Venture Co. Misadventure
 					qg = 28032,	-- Debaar
 					coord = { 27.2, 59.8, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/15 Venture Company members killed
+							providers = {
+								{ "n", 28123 },	-- Venture Co. Excavator
+								{ "n", 28124 },	-- Venture Co. Ruffian
+							},
+							coords = {
+								{ 35.6, 47.2, SHOLAZAR_BASIN },
+								{ 35.6, 46.8, SHOLAZAR_BASIN },
+							},
+						}),
+					},
 				}),
 				warchiefscommand(q(49535, {	-- Warchief's Command: Sholazar Basin!
 					timeline = { ADDED_7_3_5 },
@@ -1081,6 +1682,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12608,	-- Cultist Incursion
 					qg = 27801,	-- Avatar of Freya
 					coord = { 64.5, 48.6, SHOLAZAR_BASIN },
+					groups = {
+						objective(1, {	-- 0/4 Unstable Explosives destroyed
+							provider = { "o", 190590 },	-- Unstable Explosives
+							coord = { 55.6, 43.9, SHOLAZAR_BASIN },
+						}),
+					},
 				}),
 				q(12489, {	-- Welcome to Sholazar Basin
 					sourceQuests = {
@@ -1108,6 +1715,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 28032,	-- Debaar
 					coord = { 27.2, 59.8, SHOLAZAR_BASIN },
 					groups = {
+						objective(1, {	-- 0/1 Foreman Swindlegrin slain
+							provider = { "n", 28186 },	-- Foreman Swindlegrin
+							coord = { 35.8, 50.4, SHOLAZAR_BASIN },
+						}),
+						objective(2, {	-- 0/1 Meatpie slain
+							provider = { "n", 28188 },	-- Meatpie <Swindlegrin's Bodyguard>
+							coord = { 35.8, 50.4, SHOLAZAR_BASIN },
+						}),
 						i(39332),	-- Ogre-Crushing Wristguards
 						i(39376),	-- Bracers of the Rejuvenated Forest
 						i(39430),	-- Spitelinked Bracers

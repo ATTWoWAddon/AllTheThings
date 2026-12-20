@@ -12,10 +12,12 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(43445),	-- Air Superiority
 		q(44802),	-- Ancient Guidance
 		q(44769, {	-- Arming the Populace
-			o_repeated({	-- Nightborne Arms Cache
-				o(254491),	-- Nightborne Arms Cache
-				o(266032),	-- Nightborne Arms Cache
-				i(142216),	-- Nightborne Armaments (QI!)
+			objective(2, {	-- 0/1 Nightborne Armaments
+				providers = {
+					{ "i", 142216 },	-- Nightborne Armaments
+					{ "o", 254491 },	-- Nightborne Arms Cache
+					{ "o", 266032 },	-- Nightborne Arms Cache
+				},
 			}),
 		}),
 		q(44780),	-- Backlash
@@ -35,23 +37,48 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(41447, {	-- Burning Felslate Deposits
 			requireSkill = MINING,
 			groups = {
-				i(141250),	-- Burning Felslate (QI!)
+				objective(1, {	-- 0/10 Burning Felslate
+					provider = { "i", 141250 },	-- Burning Felslate
+				}),
 			},
 		}),
 		petbattle(q(41990)),	-- Chopped
 		q(45307),	-- Claws for Alarm!
 		petbattle(q(41914)),	-- Clear the Catacombs
 		q(42151, {	-- Clear the Skies
+			objective(1, {	-- 0/1 Legion Ammunition
+				provider = { "i", 141022 },	-- Legion Ammunition
+			}),
+			objective(2, {	-- 0/12 Sinister Shriekers shot down
+				provider = { "n", 101900 },	-- Sinister Shrieker
+				coord = { 31.2, 65.2, SURAMAR },
+			}),
 			i(141022),	-- Legion Ammunition
 		}),
 		q(44067, {	-- Consolidating Power
+			qi = 141253,	-- Nightblade Pendant (PQI!)
 			groups = {
-				i(141253),	-- Nightblade Pendant (QI!)
+				objective(1, {	-- 0/1 Callus slain
+					provider = { "n", 112489 },	-- Callus
+					coord = { 59.8, 58.4, SURAMAR },
+				}),
+				objective(2, {	-- 0/1 Garion slain
+					provider = { "n", 112530 },	-- Garion
+					coord = { 61.8, 61.0, SURAMAR },
+				}),
+				objective(3, {	-- 0/1 Leleyna slain
+					provider = { "n", 112531 },	-- Leleyna
+					coord = { 57.8, 62.0, SURAMAR },
+				}),
 			},
 		}),
 		q(44867),	-- Contain their Advance
 		q(44816, {	-- Continued Exposure
-			groups = { i(142509) },	-- Withered Targeting Orb (QI!)
+			groups = {
+				objective(1, {	-- 0/9 Withered Exposed to Volatile Fel
+					provider = { "i", 142509 },	-- Withered Targeting Orb
+				}),
+			},
 		}),
 		q(41195),	-- Culling Ambervale
 		q(44856),	-- Cut the Cattitude
@@ -66,11 +93,21 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(44119),	-- DANGER: Volshax, Breaker of Will
 		q(41446, {	-- Darkened Felslate Deposits
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/10 Darkened Felslate
+					provider = { "i", 141249 },	-- Darkened Felslate
+				}),
+			},
 		}),
 		q(44801),	-- Defending Shal'aran
 		q(43778),	-- Enigmatic
 		q(41347, {	-- Extra-Rancid Felhound Hide
 			requireSkill = SKINNING,
+			groups = {
+				objective(1, {	-- 0/12 Extra-Rancid Felhound Hide
+					provider = { "i", 134819 },	-- Extra-Rancid Felhound Hide
+				}),
+			},
 		}),
 		q(41572, {	-- Felhide
 			requireSkill = SKINNING,
@@ -83,12 +120,27 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		}),
 		q(41508, {	-- Felslate Basilisks
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/60 Felslate-Encrusted Spike
+					provider = { "i", 134105 },	-- Felslate-Encrusted Spike
+				}),
+			},
 		}),
 		q(41509, {	-- Felslate Basilisks
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/60 Felslate-Encrusted Spike
+					provider = { "i", 134105 },	-- Felslate-Encrusted Spike
+				}),
+			},
 		}),
 		q(41352, {	-- Felslate Basilisks
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/60 Felslate-Encrusted Spike
+					provider = { "i", 134105 },	-- Felslate-Encrusted Spike
+				}),
+			},
 		}),
 		q(41523, {	-- Felwort
 			requireSkill = HERBALISM,
@@ -102,32 +154,94 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(43930),	-- Fiends of Tel'anor
 		q(41304, {	-- Flourishing Starlight Roses
 			requireSkill = HERBALISM,
+			groups = {
+				objective(1, {	-- 0/10 Flourishing Starlight Rose Petals
+					provider = { "i", 140989 },	-- Flourishing Starlight Rose Petals
+				}),
+			},
 		}),
 		petbattle(q(40337)),	-- Flummoxed
 		q(43932),	-- Forces of Oppression
 		q(42209, {	-- Freeing the Taken
-			i(138301),	-- Control Orb (QI!
+			objective(1, {	-- 0/4 Prisoners freed
+				providers = {
+					{ "n", 108068 },	-- Accused Suramar Citizen
+					{ "n", 108070 },	-- Accused Suramar Citizen
+				},
+				coords = {
+					{ 44.4, 66.6, SURAMAR },
+					{ 44.8, 67.4, SURAMAR },
+				},
+			}),
+			objective(2, {	-- 0/20 Control Orb
+				provider = { "i", 138301 },	-- Control Orb
+			}),
 		}),
 		q(41448, {	-- Heavy Felslate Deposits
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/10 Heavy Felslate
+					provider = { "i", 141251 },	-- Heavy Felslate
+				}),
+			},
 		}),
 		q(44811),	-- Help on the Way
 		q(42071),	-- Honoring the Past
 		q(41280, {	-- Huge Runescale Koi
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/10 Huge Runescale Koi
+					provider = { "i", 134574 },	-- Huge Runescale Koi
+				}),
+			},
 		}),
 		q(41616, {	-- Huge Runescale Koi
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/10 Huge Runescale Koi
+					provider = { "i", 134574 },	-- Huge Runescale Koi
+				}),
+			},
 		}),
 		q(41617, {	-- Huge Runescale Koi
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/10 Huge Runescale Koi
+					provider = { "i", 134574 },	-- Huge Runescale Koi
+				}),
+			},
 		}),
 		q(44805),	-- In the Thick of It
 		q(41538, {	-- Iridescent Starlight Roses
 			requireSkill = HERBALISM,
+			groups = {
+				objective(1, {	-- 0/10 Iridescent Starlight Rose Petals
+					provider = { "i", 140991 },	-- Iridescent Starlight Rose Petals
+				}),
+			},
 		}),
 		q(42169),	-- Left for Dead
 		q(44813, {	-- Ley Line Interference
+			objective(1, {	-- 0/1 Southeast Siphon destroyed
+				provider = { "n", 116007 },	-- Ley Line Siphon
+				coord = { 56.4, 45.4, SURAMAR },
+			}),
+			objective(2, {	-- 0/1 Southwest Siphon destroyed
+				provider = { "n", 116061 },	-- Ley Line Siphon
+				coord = { 54.0, 44.0, SURAMAR },
+			}),
+			objective(3, {	-- 0/1 Northeast Siphon destroyed
+				provider = { "n", 116058 },	-- Ley Line Siphon
+				coord = { 56.6, 41.4, SURAMAR },
+			}),
+			objective(4, {	-- 0/1 Northwest Siphon destroyed
+				provider = { "n", 116060 },	-- Ley Line Siphon
+				coord = { 55.2, 39.8, SURAMAR },
+			}),
+			objective(5, {	-- 0/1 Central Siphon destroyed
+				provider = { "n", 116062 },	-- Ley Line Siphon
+				coord = { 56.0, 40.2, SURAMAR },
+			}),
 			i(142446),	-- Leysight Spectacles (QI!)
 		}),
 		q(43774),	-- Ley Race
@@ -136,81 +250,196 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(45032),	-- Like the Wind
 		q(41279, {	-- Lively Runescale Koi
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/10 Lively Runescale Koi
+					provider = { "i", 134573 },	-- Lively Runescale Koi
+				}),
+			},
 		}),
 		q(41605, {	-- Lively Runescale Koi
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/10 Lively Runescale Koi
+					provider = { "i", 134573 },	-- Lively Runescale Koi
+				}),
+			},
 		}),
 		q(41604, {	-- Lively Runescale Koi
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/10 Lively Runescale Koi
+					provider = { "i", 134573 },	-- Lively Runescale Koi
+				}),
+			},
 		}),
 		q(41537, {	-- Lively Starlight Roses
 			requireSkill = HERBALISM,
+			groups = {
+				objective(1, {	-- 0/10 Lively Starlight Rose Petals
+					provider = { "i", 140990 },	-- Lively Starlight Rose Petals
+				}),
+			},
 		}),
 		q(41461, {	-- Malevolent Felslate Outcropping
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/1 Malevolent Felslate
+					provider = { "i", 141247 },	-- Malevolent Felslate
+				}),
+			},
 		}),
 		petbattle(q(41931)),	-- Mana Tap
 		q(42880),	-- Meeting their Quota
 		q(41305, {	-- Nightborne Herb Trader
 			requireSkill = HERBALISM,
+			groups = {
+				objective(1, {	-- 0/1 Gloryndel's Satchel
+					provider = { "i", 135502 },	-- Gloryndel's Satchel
+					coord = { 38.6, 61.8, SURAMAR },
+					cr = 104344,	-- Gloryndel <Herb Trader>
+				}),
+			},
 		}),
 		q(44857, {	-- Not There, Not Then, Not Forever
+			objective(1, {	-- 0/100% Purify the corruption
+				provider = { "n", 106764 },	-- Darkfiend Despoiler
+				coord = { 18.2, 22.4, SURAMAR },
+			}),
 			i(137189),	-- Satyr Horn (QI!)
 		}),
 		q(41353, {	-- Odious Felslate Outcropping
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/1 Odious Felslate
+					provider = { "i", 141246 },	-- Odious Felslate
+				}),
+			},
 		}),
 		q(42830),	-- Pest Management
 		q(41357, {	-- Primordial Felslate Deposits
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/10 Primordial Felslate
+					provider = { "i", 141248 },	-- Primordial Felslate
+				}),
+			},
 		}),
 		q(41349, {	-- Rock-Hard Crab Chitin
 			requireSkill = SKINNING,
+			groups = {
+				objective(1, {	-- 0/12 Rock-Hard Crab Chitin
+					provider = { "i", 134822 },	-- Rock-Hard Crab Chitin
+				}),
+			},
 		}),
 		q(44812),	-- Running on Empty
 		q(44799),	-- Safe Keeping
 		q(42962, {	-- Secret Correspondence
+			objective(1, {	-- 0/3 Stack of Letters
+				providers = {
+					{ "i", 137601 },	-- Stack of Letters
+					{ "o", 250086 },	-- Cask of Arcwine
+					{ "o", 266285 },	-- The Magistrix Will Fall!
+				},
+				coords = {
+					{ 49.2, 76.6, SURAMAR },
+					{ 46.9, 72.0, SURAMAR },
+				},
+				cr = 106919,	-- Nightborne Courier
+			}),
 			i(137299),	-- Nightborne Spellblade (QI!)
-			i(137601),	-- Stack of Letters (QI!)
 		}),
 		q(42725, {	-- Sharing the Wealth
-			o_repeated({	-- Bottle of Arcwine
-				groups = {
-					i(137295),	-- Bottle of Arcwine (QI!)
-					o(250239),	-- Bottle of Arcwine
-					o(250240),	-- Bottle of Arcwine
-					o(254446),	-- Bottle of Arcwine
-					o(254643),	-- Bottle of Arcwine
-					o(254645),	-- Bottle of Arcwine
-					o(254648),	-- Bottle of Arcwine
-					o(254650),	-- Bottle of Arcwine
-					o(254654),	-- Bottle of Arcwine
+			objective(1, {	-- 0/20 Bottle of Arcwine
+				providers = {
+					{ "i", 137295 },	-- Bottle of Arcwine
+					{ "o", 250239 },	-- Bottle of Arcwine
+					{ "o", 250240 },	-- Bottle of Arcwine
+					{ "o", 254446 },	-- Bottle of Arcwine
+					{ "o", 254643 },	-- Bottle of Arcwine
+					{ "o", 254645 },	-- Bottle of Arcwine
+					{ "o", 254648 },	-- Bottle of Arcwine
+					{ "o", 254650 },	-- Bottle of Arcwine
+					{ "o", 254654 },	-- Bottle of Arcwine
 				},
 			}),
 		}),
 		q(41354, {	-- Shattered Felslate Seams
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/6 Shattered Felslate
+					provider = { "i", 141252 },	-- Shattered Felslate
+				}),
+			},
 		}),
 		q(44815, {	-- Sick of the Sycophants
+			objective(1, {	-- 0/20 Loyalist Sycophants slain
+				providers = {
+					{ "n", 111489 },	-- Loyalist Sycophant
+					{ "n", 111490 },	-- Loyalist Sycophant
+				},
+				coord = { 59.8, 58.4, SURAMAR },
+			}),
 			i(142401),	-- Telemancy Orbs (QI!)
 		}),
 		q(42090, {	-- Skittering Subjects
+			objective(1, {	-- 0/12 Leyline Spiderlings collected
+				provider = { "i", 140916 },	-- Satchel of Locklimb Powder
+			}),
 			i(140916),	-- Satchel of Locklimb Powder (QI!)
 		}),
 		q(41558, {	-- Slab of Bacon
 			requireSkill = COOKING,
-			groups = { i(135511) },	-- Thick Slab of Bacon (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Thick Slab of Bacon
+					provider = { "i", 135511 },	-- Thick Slab of Bacon
+					crs = {
+						103681,	-- Well-Fed Ironhorn Bull
+						103784,	-- Well-Fed Lion Seal
+						103785,	-- Well-Fed Bear
+						103786,	-- Well-Fed Musken
+						103787,	-- Baconlisk
+					},
+				}),
+			},
 		}),
 		q(41557, {	-- Slab of Bacon
 			requireSkill = COOKING,
-			groups = { i(135511) },	-- Thick Slab of Bacon (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Thick Slab of Bacon
+					provider = { "i", 135511 },	-- Thick Slab of Bacon
+					crs = {
+						103681,	-- Well-Fed Ironhorn Bull
+						103784,	-- Well-Fed Lion Seal
+						103785,	-- Well-Fed Bear
+						103786,	-- Well-Fed Musken
+						103787,	-- Baconlisk
+					},
+				}),
+			},
 		}),
 		q(41262, {	-- Slab of Bacon
 			requireSkill = COOKING,
-			groups = { i(135511) },	-- Thick Slab of Bacon (QI!)
+			groups = {
+				objective(1, {	-- 0/1 Thick Slab of Bacon
+					provider = { "i", 135511 },	-- Thick Slab of Bacon
+					crs = {
+						103681,	-- Well-Fed Ironhorn Bull
+						103784,	-- Well-Fed Lion Seal
+						103785,	-- Well-Fed Bear
+						103786,	-- Well-Fed Musken
+						103787,	-- Baconlisk
+					},
+				}),
+			},
 		}),
 		q(41539, {	-- Sparkling Starlight Roses
 			requireSkill = HERBALISM,
+			groups = {
+				objective(1, {	-- 0/10 Sparkling Starlight Rose Petals
+					provider = { "i", 140992 },	-- Sparkling Starlight Rose Petals
+				}),
+			},
 		}),
 		q(41301, {	-- Starlight Rose Cluster
 			requireSkill = HERBALISM,
@@ -225,6 +454,12 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(41351),	-- Supplies Needed: Stonehide Leather
 		q(41283, {	-- The Angler Mangler
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/1 Gobo slain
+					provider = { "n", 104331 },	-- Gobo <The Angler Mangler>
+					coord = { 25.8, 15.8, SURAMAR },
+				}),
+			},
 		}),
 		q(43435),	-- The Battle Rages On
 		q(42089),	-- The Fallen Ones
@@ -240,11 +475,19 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(41667, {	-- Vantus Rune Work Order: Xavius
 			requireSkill = INSCRIPTION,
 			groups = {
+				objective(1, {	-- 0/1 Vantus Rune: Xavius
+					provider = { "i", 128991 },	-- Vantus Rune: Xavius
+				}),
 				i(137771),	-- Vantus Rune Technique: Xavius [Rank 3] (RECIPE!)
 			},
 		}),
 		q(41346, {	-- Velvety Stalker Hide
 			requireSkill = SKINNING,
+			groups = {
+				objective(1, {	-- 0/12 Velvety Stalker Hide
+					provider = { "i", 134818 },	-- Velvety Stalker Hide
+				}),
+			},
 		}),
 		q(44017),	-- WANTED: Apothecary Faldren
 		q(44032),	-- WANTED: Apothecary Faldren (rare wq)
@@ -383,54 +626,113 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(41643, {	-- Work Order: Battlebound Leggings
 			requireSkill = LEATHERWORKING,
 			groups = {
+				objective(1, {	-- 0/1 Battlebound Leggings
+					provider = { "i", 128896 },	-- Battlebound Leggings
+				}),
 				i(137909),	-- Pattern: Battlebound Leggings [Rank 3] (RECIPE!)
 			},
 		}),
 		q(41679, {	-- Work Order: Deployable Bullet Dispenser
 			requireSkill = ENGINEERING,
 			groups = {
+				objective(1, {	-- 0/1 Deployable Bullet Dispenser
+					provider = { "i", 132509 },	-- Deployable Bullet Dispenser
+				}),
 				i(137719),	-- Schematic: Deployable Bullet Dispenser [Rank 3] (RECIPE!)
 			},
 		}),
 		q(41314, {	-- Work Order: Felslate
 			requireSkill = MINING,
+			groups = {
+				objective(1, {	-- 0/40 Felslate
+					provider = { "i", 123919 },	-- Felslate
+					crs = {
+						99764,	-- Felsoul Crusher
+						101868,	-- Felfire Basilisk
+						104895,	-- Felslate Basilisk
+						114113,	-- Felslate Basilisk
+					},
+				}),
+			},
 		}),
 		q(41637, {	-- Work Order: Leystone Pauldrons
 			requireSkill = BLACKSMITHING,
 			groups = {
+				objective(1, {	-- 0/1 Leystone Pauldrons
+					provider = { "i", 123896 },	-- Leystone Pauldrons
+				}),
 				i(123938),	-- Plans: Leystone Pauldrons [Rank 3] (RECIPE!)
 			},
 		}),
 		q(41655, {	-- Work Order: Queen's Opal Pendant
 			requireSkill = JEWELCRAFTING,
 			groups = {
+				objective(1, {	-- 0/1 Queen's Opal Pendant
+					provider = { "i", 136712 },	-- Queen's Opal Pendant
+				}),
 				i(137866),	-- Design: Queen's Opal Pendant [Rank 3] (RECIPE!)
 			},
 		}),
 		q(41282, {	-- Work Order: Runescale Koi
 			requireSkill = FISHING,
+			groups = {
+				objective(1, {	-- 0/40 Runescale Koi
+					provider = { "i", 124111 },	-- Runescale Koi
+				}),
+			},
 		}),
 		q(41649, {	-- Work Order: Silkweave Slippers
 			requireSkill = TAILORING,
 			groups = {
+				objective(1, {	-- 0/1 Silkweave Slippers
+					provider = { "i", 126988 },	-- Silkweave Slippers
+				}),
 				i(138014),	-- Pattern: Silkweave Slippers [Rank 3] (RECIPE!)
 			},
 		}),
 		q(41661, {	-- Work Order: Skystep Potions
 			requireSkill = ALCHEMY,
 			groups = {
+				objective(1, {	-- 0/5 Skystep Potion
+					provider = { "i", 127841 },	-- Skystep Potion
+				}),
 				i(127924),	-- Recipe: Skystep Potion [Rank 2] (RECIPE!)
 			},
 		}),
 		q(41302, {	-- Work Order: Starlight Roses
 			requireSkill = HERBALISM,
+			groups = {
+				objective(1, {	-- 0/10 Starlight Rose
+					provider = { "i", 124105 },	-- Starlight Rose
+					coord = { 34.2, 48.8, SURAMAR },
+					cr = 98233,	-- Withered Hungerer
+				}),
+			},
 		}),
 		q(41350, {	-- Work Order: Stonehide Leather
 			requireSkill = SKINNING,
+			groups = {
+				objective(1, {	-- 0/40 Stonehide Leather
+					provider = { "i", 124113 },	-- Stonehide Leather
+					crs = {
+						99584,	-- Ravenous Magehunter
+						101900,	-- Sinister Shrieker
+						103326,	-- Mana Saber
+						104224,	-- Suramar Snarler
+						104404,	-- Thicket Hunter
+						108314,	-- Felsoul Ravener
+						110253,	-- Moonfeather Prowler
+						113198,	-- Trapped Thicket Hunter
+					},
+				}),
+			},
 		}),
 		q(41673, {	-- Work Order: Word of Mastery
 			requireSkill = ENCHANTING,
 			groups = {
+				objective(1, {	-- 0/1 Enchant Ring - Word of Mastery
+					provider = { "i", 128539 },	-- Enchant Ring - Word of Mastery
+				}),
 				i(128598),	-- Formula: Enchant Ring - Word of Mastery [Rank 3] (RECIPE!)
 			},
 		}),

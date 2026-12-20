@@ -90,8 +90,8 @@ root(ROOTS.Zones, {
 					{ "o", 206111 },	-- [SW]
 					{ "o", 207321 },	-- [DA]
 					{ "o", 207320 },	-- [IF]
-					{ "i", 156477 },	-- Special Duty Assignments
 				},
+				qi = 156477,	-- Special Duty Assignments (PQI!)
 				timeline = { ADDED_7_3_5 },
 				isBreadcrumb = true,
 				u = REMOVED_FROM_GAME,

@@ -67,6 +67,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									provider = { "n", 92218 },	-- Thrymjaris <Mother of the Thorignir>
 									coord = { 40.8, 80.8, STORMHEIM },
 									groups = {
+										objective(1, {	-- 0/1 Audience with Thunderaan
+											provider = { "n", 110990 },	-- Thunderaan <The Windlord>
+											coord = { 41.0, 80.6, STORMHEIM },
+										}),
 										i(139536, {	-- Emanation of the Winds
 											artifact(881),	-- The Dreadblades [Main Hand]
 											-- artifact(881),	-- The Dreadblades [Off-Hand]
@@ -124,6 +128,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 40839,	-- The Final Shadow
 							provider = { "n", 101513 },	-- Lord Jorach Ravenholdt
 							coord = { 41.3, 78.1, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(1, {	-- 0/1 Tethys' plan considered
+									provider = { "n", 94159 },	-- Fleet Admiral Tethys
+									coord = { 41.4, 72.8, THE_HALL_OF_SHADOWS },
+								}),
+								objective(2, {	-- 0/1 Valeera's plan considered
+									provider = { "n", 98102 },	-- Valeera Sanguinar
+									coord = { 42.2, 77.0, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 						q(44034, {	-- Another Worthy Blade
 							sourceQuest = 40997,	-- Lethal Efficiency
@@ -147,10 +161,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 42.3, 75.9, THE_HALL_OF_SHADOWS },
 								maps = { BLASTED_LANDS },
 								groups = {
+									objective(1, {	-- 0/1 Travel to Blasted Lands
+										provider = { "i", 173531 },	-- Blasted Lands Scroll
+									}),
+									objective(2, {	-- 0/1 Caden Shadowgaze slain
+										provider = { "n", 107683 },	-- Caden Shadowgaze
+										coord = { 37.0, 29.4, BLASTED_LANDS },
+									}),
+									objective(3, {	-- 0/1 Coded Message
+										provider = { "i", 137676 },	-- Coded Message
+										coord = { 37.0, 29.4, BLASTED_LANDS },
+										cr = 107683,	-- Caden Shadowgaze
+									}),
 									i(173531, {	-- Blasted Lands Scroll (QI!)
 										timeline = { ADDED_9_0_1 },
 									}),
-									i(137676),	-- Coded Message (QI!)
 								},
 							}),
 							q(42502, {	-- No Sanctuary
@@ -164,10 +189,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 42.3, 75.9, THE_HALL_OF_SHADOWS },
 								maps = { DUSKWOOD },
 								groups = {
+									objective(1, {	-- 0/1 Travel to Duskwood
+										provider = { "i", 173530 },	-- Duskwood Scroll
+									}),
+									objective(2, {	-- 0/1 Felcaller Whitley slain
+										provider = { "n", 107736 },	-- Felcaller Whitley
+										coord = { 19.0, 54.4, DUSKWOOD },
+									}),
+									objective(3, {	-- 0/1 Fel Cipher
+										provider = { "i", 137678 },	-- Fel Cipher
+										coord = { 19.0, 54.4, DUSKWOOD },
+										cr = 107736,	-- Felcaller Whitley
+									}),
 									i(173530, {	-- Duskwood Scroll (QI!)
 										timeline = { ADDED_9_0_1 },
 									}),
-									i(137678),	-- Fel Cipher (QI!)
 								},
 							}),
 							q(42503, {	-- Codebreaker
@@ -176,22 +212,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									42502,	-- No Sanctuary
 								},
 								maps = { BLASTED_LANDS, DUSKWOOD },
-								groups = { i(138102) },	-- Coded Message (PQI!)
+								groups = {
+									objective(1, {	-- 0/1 Read the Coded Message
+										provider = { "i", 138102 },	-- Coded Message
+									}),
+								},
 							}),
 							q(42539, {	-- Cloak and Dagger
 								sourceQuest = 42503,	-- Codebreaker
 								maps = { BLASTED_LANDS, DUSKWOOD },
+								qi = 173527,	-- Duskwood Scroll (PQI!)
 								groups = {
-									o(250678, {	-- Blood of the Innocent
+									objective(1, {	-- 0/1 Skull of the Innocent
+										providers = {
+											{ "i", 138112 },	-- Skull of the Innocent
+											{ "o", 250682 },	-- Skull of the Innocent
+										},
+										coord = { 73.9, 48.4, DUSKWOOD },
+									}),
+									objective(2, {	-- 0/1 Blood of the Innocent
+										providers = {
+											{ "i", 138113 },	-- Blood of the Innocent
+											{ "o", 250678 },	-- Blood of the Innocent
+										},
 										coord = { 73.6, 43.7, DUSKWOOD },
-										groups = { i(138113) },	-- Blood of the Innocent (QI!)
+									}),
+									objective(3, {	-- 0/1 Attempt to kill Althea Ebonlocke
+										provider = { "n", 107837 },	-- Commander Althea Ebonlocke <Leader of The Night Watch>
+										coord = { 71.8, 46.8, DUSKWOOD },
 									}),
 									i(173527, {	-- Duskwood Scroll (QI!)
 										timeline = { ADDED_9_0_1 },
-									}),
-									o(250682, {	-- Skull of the Innocent
-										coord = { 73.9, 48.4, DUSKWOOD },
-										groups = { i(138112) },	-- Skull of the Innocent (QI!)
 									}),
 								},
 							}),
@@ -289,16 +340,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuestNumRequired = 1,
 								provider = { "n", 98102 },	-- Valeera Sanguinar
 								coord = { 40.8, 75.4, THE_HALL_OF_SHADOWS },
-								groups = { i(136602) },	-- Valeera's Note (PQI!)
+								groups = {
+									objective(1, {	-- 0/1 Desmond Gravesorrow's intel
+										provider = { "n", 105332 },	-- Desmond Gravesorrow
+										coord = { 27.6, 64.0, LEGION_DALARAN },
+									}),
+									objective(2, {	-- 0/1 Val'zuun's intel
+										provider = { "n", 105333 },	-- Val'zuun
+										coord = { 67.8, 62.6, LEGION_THE_UNDERBELLY },
+									}),
+									objective(3, {	-- 0/1 Lucian Trias' intel
+										provider = { "i", 136602 },	-- Valeera's Note
+									}),
+								},
 							}),
 							q(41920, {	-- A Matter of Finesse
 								sourceQuest = 41919,	-- The Shadows Reveal
 								provider = { "n", 98102 },	-- Valeera Sanguinar
 								coord = { 51.6, 70.4, LEGION_DALARAN },
 								groups = {
-									o(248876, {	-- Rune of Portals
+									objective(2, {	-- 0/1 Encounter Archmage Celindra
+										provider = { "n", 105400 },	-- Archmage Celindra <Portal Trainer>
+										coord = { 54.8, 47.0, LEGION_DALARAN },
+									}),
+									objective(4, {	-- 0/1 Rune of Portals
+										providers = {
+											{ "i", 136603 },	-- Rune of Portals
+											{ "o", 248876 },	-- Rune of Portals
+										},
 										coord = { 53.8, 47.4, LEGION_DALARAN },
-										groups = { i(136603) },	-- Rune of Portals (QI!)
 									}),
 								},
 							}),
@@ -306,6 +376,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								sourceQuest = 41920,	-- A Matter of Finesse
 								provider = { "n", 98102 },	-- Valeera Sanguinar
 								coord = { 67.9, 63.1, LEGION_THE_UNDERBELLY },
+								groups = {
+									objective(1, {	-- 0/1 Akaari confronted
+										provider = { "n", 105450 },	-- Akaari Shadowgore
+										coord = { 47.8, 41.0, LEGION_DALARAN },
+									}),
+								},
 							}),
 							q(41922, {	-- Traitor!
 								sourceQuest = 41921,	-- Closing In
@@ -352,6 +428,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuestNumRequired = 1,
 							provider = { "n", 101513 },	-- Lord Jorach Ravenholdt
 							coord = { 41.4, 78.0, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(3, {	-- 0/1 Vanessa VanCleef defeated
+									provider = { "n", 102534 },	-- Vanessa VanCleef
+									coord = { 42.4, 67.2, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 						q(40994, {	-- Right Tools for the Job
 							sourceQuest = 40950,	-- Honoring Success
@@ -364,6 +446,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 102594 },	-- Marin Noggenfogger
 							coord = { 30.4, 70.4, THE_HALL_OF_SHADOWS },
 							timeline = { REMOVED_8_0_1 },
+							groups = {
+								objective(1, {	-- 0/1 Marin Noggenfogger convinced
+									provider = { "n", 102594 },	-- Marin Noggenfogger <Baron of Gadgetzan>
+									coord = { 30.8, 69.4, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 						-- Start Legion Zone
 						q(40996, {	-- Delegation
@@ -421,11 +509,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 42140,	-- A More Wretched Hive of Scum and Villainy
 							provider = { "n", 98092 },	-- Nikki the Gossip
 							coord = { 37.7, 44.9, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(1, {	-- 0/1 Gang of Bandits trained
+									provider = { "n", 106407 },	-- Gang of Bandits
+									coord = { 31.8, 27.8, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 						q(43014, {	-- The Big Bad Wolfe
 							sourceQuest = 43013,	-- The School of Roguery
 							provider = { "n", 98092 },	-- Nikki the Gossip
 							coord = { 37.8, 45.0, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(2, {	-- 0/1 Winstone Wolfe
+									provider = { "i", 139002 },	-- Winstone Wolfe
+								}),
+							},
 						}),
 						q(43015, {	-- What Winstone Suggests
 							sourceQuest = 43014,	-- The Big Bad Wolfe
@@ -438,9 +537,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 101513 },	-- Lord Jorach Ravenholdt
 							coord = { 41.4, 78.0, THE_HALL_OF_SHADOWS },
 							groups = {
-								o(253072, {	-- SI:7 Missive
+								objective(2, {	-- 0/1 SI:7 Missive
+									providers = {
+										{ "i", 140278 },	-- SI:7 Missive
+										{ "o", 253072 },	-- SI:7 Missive
+									},
 									coord = { 81.4, 70.0, THE_HALL_OF_SHADOWS },
-									groups = { i(140278) },	-- SI:7 Missive (QI!)
 								}),
 							},
 						}),
@@ -453,7 +555,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 43829,	-- Spy vs. Spy
 							provider = { "n", 101513 },	-- Lord Jorach Ravenholdt
 							coord = { 41.3, 78.1, THE_HALL_OF_SHADOWS },
-							groups = { i(140395, {f=COSMETIC}) },	-- Stylish Spy Glasses (QI!) [Source is learnable, so treat as Cosmetic]
+							qi = 140395,	-- Stylish Spy Glasses (QI!) [Source is learnable, so treat as Cosmetic] (PQI!)
+							groups = {
+								objective(2, {	-- 0/1 Blood trail followed
+									provider = { "n", 112486 },	-- Blood trail followed
+								}),
+							},
 						}),
 						q(44116, {	-- Mystery at Citrine Bay
 							sourceQuest = 44041,	-- The Bloody Truth
@@ -464,13 +571,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 44116,	-- Mystery at Citrine Bay
 							provider = { "n", 112959 },	-- Fleet Admiral Tethys
 							coord = { 77.2, 55.0, STORMHEIM },
-							groups = { i(140730) },	-- SI:7 Orders (QI!)
+							groups = {
+								objective(1, {	-- 0/1 SI:7 Orders
+									provider = { "i", 140730 },	-- SI:7 Orders
+									crs = {
+										108029,	-- Plundering Corsair <The Red Blade>
+										108030,	-- Blood-Crazed Swashbuckler <The Red Blade>
+										108032,	-- Captain Broketooth <The Red Blade>
+									},
+								}),
+							},
 						}),
 						q(44117, {	-- Time Flies When Yer Havin' Rum!
 							sourceQuest = 44116,	-- Mystery at Citrine Bay
 							provider = { "n", 112959 },	-- Fleet Admiral Tethys
 							coord = { 77.2, 55.0, STORMHEIM },
 							groups = {
+								objective(1, {	-- 0/10 Red Blade Rum
+									providers = {
+										{ "i", 140729 },	-- Red Blade Rum
+										{ "o", 254077 },	-- Rum Cask
+									},
+									coords = {
+										{ 75.1, 52.1, STORMHEIM },
+										{ 75.3, 49.2, STORMHEIM },
+										{ 76.6, 49.4, STORMHEIM },
+									},
+								}),
 								o(254072, {	-- Red Blade Rum
 									coords = {
 										{ 74.4, 53.8, STORMHEIM },
@@ -478,14 +605,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 										{ 75.3, 51.5, STORMHEIM },
 										{ 76.1, 49.9, STORMHEIM },
 										{ 76.1, 52.2, STORMHEIM },
-									},
-									groups = { i(140729) },	-- Red Blade Rum (QI!)
-								}),
-								o(254077, {	-- Rum Cask
-									coords = {
-										{ 75.1, 52.1, STORMHEIM },
-										{ 75.3, 49.2, STORMHEIM },
-										{ 76.6, 49.4, STORMHEIM },
 									},
 									groups = { i(140729) },	-- Red Blade Rum (QI!)
 								}),
@@ -525,6 +644,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 43841,	-- Convincin' Old Yancey
 							provider = { "n", 94159 },	-- Fleet Admiral Tethys
 							coord = { 41.2, 74.3, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(1, {	-- 0/1 Speak with Yancey Grillsen
+									provider = { "n", 106083 },	-- Yancey Grillsen <Bloodsail Recruiter>
+									coord = { 47.4, 40.8, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 						q(44181, {	-- Champion: Fleet Admiral Tethys
 							sourceQuest = 43852,	-- Fancy Lads and Buccaneers
@@ -541,6 +666,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 44181,	-- Champion: Fleet Admiral Tethys
 							provider = { "n", 98102 },	-- Valeera Sanguinar
 							coord = { 40.8, 75.3, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(1, {	-- 0/20 Aethril
+									provider = { "i", 124101 },	-- Aethril
+									crs = {
+										98232,	-- Withered Hungerer
+										118716,	-- Bilespray Lasher
+									},
+								}),
+							},
 						}),
 						q(91620, {	-- Noggenfogger's Reasonable Request (Remix)
 							sourceQuest = 44181,	-- Champion: Fleet Admiral Tethys
@@ -557,13 +691,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 102594 },	-- Marin Noggenfogger
 							coord = { 30.5, 70.4, THE_HALL_OF_SHADOWS },
 							groups = {
-								o(254254, {	-- Gallywix's Key Ring
+								objective(3, {	-- 0/1 Gallywix's Safe Key
+									providers = {
+										{ "i", 140811 },	-- Gallywix's Safe Key
+										{ "o", 254254 },	-- Gallywix's Key Ring
+									},
 									coord = { 20.1, 59.0, AZSHARA },
-									groups = { i(140811) },	-- Gallywix's Safe Key (QI!)
 								}),
-								o(254255, {	-- Gallywix's Safe
+								objective(4, {	-- 0/1 Love Potion #6
+									providers = {
+										{ "i", 140814 },	-- Love Potion #6
+										{ "o", 254255 },	-- Gallywix's Safe
+									},
 									coord = { 19.9, 56.1, AZSHARA },
-									groups = { i(140814) },	-- Love Potion #6 (QI!)
 								}),
 							},
 						}),
@@ -577,7 +717,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 44181,	-- Champion: Fleet Admiral Tethys
 							provider = { "n", 98102 },	-- Valeera Sanguinar
 							coord = { 40.8, 75.3, THE_HALL_OF_SHADOWS },
-							groups = { i(137677) },	-- Fel Blood (QI!)
+							groups = {
+								objective(1, {	-- 0/50 Fel Blood
+									provider = { "i", 137677 },	-- Fel Blood
+								}),
+							},
 						}),
 						q(43253, {	-- Maw of Souls: Ancient Vrykul Legends
 							sourceQuests = {
@@ -610,16 +754,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 43250 },	-- Off to Court
 							provider = { "n", 110164 },	-- Valeera Sanguinar
 							coord = { 40.4, 52.9, VALSHARAH },
+							groups = {
+								objective(1, {	-- 0/1 Cesta Stargazer slain
+									provider = { "n", 110399 },	-- Cesta Stargazer
+									coord = { 37.6, 51.4, VALSHARAH },
+								}),
+								objective(2, {	-- 0/1 Mandrel Nightsbane slain
+									provider = { "n", 110400 },	-- Mandrel Nightsbane
+									coord = { 39.4, 54.6, VALSHARAH },
+								}),
+								objective(3, {	-- 0/1 T'rel Moonblade slain
+									provider = { "n", 110401 },	-- T'rel Moonblade
+									coord = { 38.0, 52.8, VALSHARAH },
+								}),
+							},
 						}),
 						q(43251, {	-- In Search of the Eye
 							sourceQuests = { 43250 },	-- Off to Court
 							provider = { "n", 110164 },	-- Valeera Sanguinar
 							coord = { 40.4, 52.9, VALSHARAH },
 							groups = {
+								objective(1, {	-- 0/1 Ravencourt Ledger
+									providers = {
+										{ "i", 139290 },	-- Ravencourt Ledger
+										{ "o", 251959 },	-- Ancient Elven Chest
+									},
+								}),
 								o(251959, {	-- Ancient Elven Chest
 									i(139317),	-- Broken Ancient Weapon
 									i(139316),	-- Moldy Scrap of Parchment
-									i(139290),	-- Ravencourt Ledger (QI!)
 									i(139318),	-- Torn Fragment of Cloth
 								}),
 							},
@@ -632,7 +795,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 110164 },	-- Valeera Sanguinar
 							coord = { 40.4, 52.9, VALSHARAH },
 							maps = { 751, 752, 753, 754, 755, 756 },	-- Black Rook Hold
-							groups = { i(139319) },	-- The Raven's Eye
+							groups = {
+								objective(1, {	-- 0/1 The Raven's Eye
+									provider = { "i", 139319 },	-- The Raven's Eye
+									cr = 98970,	-- Latosius
+								}),
+								i(139319),	-- The Raven's Eye
+							},
 						}),
 						q(42680, {	-- Deciphering the Letter
 							sourceQuests = { 42678 },	-- Black Rook Hold: Into Black Rook Hold
@@ -680,22 +849,53 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 43508,	-- The Captive Spymaster
 							provider = { "n", 110793 },	-- Taoshi
 							coord = { 27.0, 89.1, SURAMAR },
+							groups = {
+								objective(1, {	-- 0/1 Vaultwarden Umbra slain
+									provider = { "n", 110861 },	-- Vaultwarden Umbra
+									coord = { 27.2, 88.8, SURAMAR },
+								}),
+								objective(2, {	-- 0/1 See Right Fel Lock Bunnies
+									provider = { "n", 113209 },	-- Fel Lock - Channeler Right
+								}),
+							},
 						}),
 						q(37448, {	-- A Simple Plan
 							sourceQuest = 37666,	-- Picking a Fight
 							provider = { "n", 110953 },	-- Master Mathias Shaw
 							coord = { 40.5, 77.9, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(1, {	-- 0/1 Mathias Shaw's plan
+									provider = { "n", 110953 },	-- Master Mathias Shaw <Leader of SI:7>
+									coord = { 42.2, 77.0, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 						q(37494, {	-- Under Cover of Darkness
 							sourceQuests = { 37448 },	-- A Simple Plan
 							provider = { "n", 98100 },	-- Taoshi
 							coord = { 40.6, 77.0, THE_HALL_OF_SHADOWS },
+							groups = {
+								objective(2, {	-- 0/1 Fleet Admiral's rowboat in Stormwind
+									provider = { "n", 111046 },	-- Fleet Admiral Tethys
+									coord = { 35.6, 60.0, STORMWIND_CITY },
+								}),
+							},
 						}),
 						q(37689, {	-- The Imposter
 							sourceQuests = { 37494 },	-- Under Cover of Darkness
 							provider = { "n", 111049 },	-- Master Mathias Shaw
 							coord = { 35.6, 60.0, STORMWIND_CITY },
 							groups = {
+								objective(1, {	-- 0/1 2nd Grapple Point reached
+									provider = { "n", 111189 },	-- 2nd Grapple Point
+								}),
+								objective(3, {	-- 0/15 Hay Bales
+									provider = { "n", 111249 },	-- Hay Bale
+								}),
+								objective(4, {	-- 0/1 Speak with Mathias Shaw
+									provider = { "n", 111313 },	-- Master Mathias Shaw <Leader of SI:7>
+									coord = { 81.0, 61.0, STORMWIND_CITY },
+								}),
 								i(139739),	-- Chestguard of the Uncrowned
 								title(338),	-- Shadowblade <Name>
 							},
@@ -782,7 +982,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 57.7, 63.5, AZSUNA },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
-							groups = { i(142116) },	-- Fel-Infused Gunpowder Cache (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Fel-Infused Gunpowder Cache
+									provider = { "i", 142116 },	-- Fel-Infused Gunpowder Cache
+									coord = { 59.2, 78.0, AZSUNA },
+									cr = 115242,	-- Master Gunner Prix
+								}),
+							},
 						}),
 						q(46323, {	-- What's the Cache? (H)
 							sourceQuest = 46322,	-- The Pirate's Bay
@@ -790,7 +996,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 57.7, 63.5, AZSUNA },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
-							groups = { i(142116) },	-- Fel-Infused Gunpowder Cache (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Fel-Infused Gunpowder Cache
+									provider = { "i", 142116 },	-- Fel-Infused Gunpowder Cache
+									coord = { 59.2, 78.0, AZSUNA },
+									cr = 115242,	-- Master Gunner Prix
+								}),
+							},
 						}),
 						q(45835, {	-- False Orders (A)
 							sourceQuest = 45833,	-- The Pirate's Bay
@@ -798,6 +1010,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 57.7, 63.5, AZSUNA },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 First False Orders planted
+									provider = { "o", 267492 },	-- False Orders
+									coord = { 61.0, 68.3, AZSUNA },
+								}),
+								objective(2, {	-- 0/1 Second False Orders planted
+									provider = { "o", 268458 },	-- False Orders
+									coord = { 59.5, 72.6, AZSUNA },
+								}),
+							},
 						}),
 						q(46324, {	-- False Orders (H)
 							sourceQuest = 46322,	-- The Pirate's Bay
@@ -805,6 +1027,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 57.7, 63.5, AZSUNA },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 First False Orders planted
+									provider = { "o", 267492 },	-- False Orders
+									coord = { 61.0, 68.3, AZSUNA },
+								}),
+								objective(2, {	-- 0/1 Second False Orders planted
+									provider = { "o", 268458 },	-- False Orders
+									coord = { 59.5, 72.6, AZSUNA },
+								}),
+							},
 						}),
 						q(45073, {	-- Loot and Plunder!
 							sourceQuests = {
@@ -814,6 +1046,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 118125 },	-- Fleet Admiral Tethys
 							coord = { 57.7, 63.6, AZSUNA },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/8 Blacksail Booty burned
+									provider = { "n", 116035 },	-- Blacksail Booty
+									coord = { 59.8, 70.4, AZSUNA },
+								}),
+							},
 						}),
 						q(45848, {	-- Fit For a Pirate
 							sourceQuests = {
@@ -850,6 +1088,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 101513 },	-- Lord Jorach Ravenholdt
 							coord = { 41.4, 78.0, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Aludane Whitecloud
+									providers = {
+										{ "n", 96813 },	-- Aludane Whitecloud <Flight Master>
+										{ "n", 100559 },	-- Lassa Skymane <Flight Master>
+									},
+									coords = {
+										{ 69.8, 50.8, LEGION_DALARAN },
+										{ 59.2, 65.0, HIGHMOUNTAIN },
+									},
+								}),
+							},
 						}),
 						q(45573, {	-- Rise Up (A)
 							sourceQuest = 45571,	-- A Bit of Espionage
@@ -857,6 +1107,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 70.1, 47.0, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/8 Demons slain
+									providers = {
+										{ "n", 117289 },	-- Felblade Sentry
+										{ "n", 117291 },	-- Jadepyre Magus
+										{ "n", 117294 },	-- Dread Warbringer
+									},
+									coords = {
+										{ 76.0, 35.8, BROKEN_SHORE },
+										{ 71.8, 40.8, BROKEN_SHORE },
+										{ 72.0, 38.2, BROKEN_SHORE },
+									},
+								}),
+							},
 						}),
 						q(45576, {	-- Rise Up (H)
 							sourceQuest = 45571,	-- A Bit of Espionage
@@ -864,6 +1128,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 70.1, 47.0, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/8 Demons slain
+									providers = {
+										{ "n", 117289 },	-- Felblade Sentry
+										{ "n", 117291 },	-- Jadepyre Magus
+										{ "n", 117294 },	-- Dread Warbringer
+									},
+									coords = {
+										{ 76.0, 35.8, BROKEN_SHORE },
+										{ 71.8, 40.8, BROKEN_SHORE },
+										{ 72.0, 38.2, BROKEN_SHORE },
+									},
+								}),
+							},
 						}),
 						q(45628, {	-- This Time, Leave a Trail (A)
 							sourceQuest = 45573,	-- Rise Up
@@ -871,6 +1149,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 71.6, 41.9, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Rappel used
+									provider = { "n", 117258 },	-- Rappel Point
+								}),
+								objective(2, {	-- 0/1 Fel-Infused Gunpowder Cache picked up
+									provider = { "o", 267041 },	-- Fel-Infused Gunpowder Cache
+									coord = { 72.0, 42.2, BROKEN_SHORE },
+								}),
+								objective(3, {	-- 0/4 Felfire Explosives placed
+									provider = { "o", 267175 },	-- Felfire Explosive
+									coord = { 72.6, 40.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(45629, {	-- This Time, Leave a Trail (H)
 							sourceQuest = 45576,	-- Rise Up
@@ -878,6 +1169,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 71.6, 41.9, BROKEN_SHORE },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Rappel used
+									provider = { "n", 117258 },	-- Rappel Point
+								}),
+								objective(2, {	-- 0/1 Fel-Infused Gunpowder Cache picked up
+									provider = { "o", 267041 },	-- Fel-Infused Gunpowder Cache
+									coord = { 72.0, 42.2, BROKEN_SHORE },
+								}),
+								objective(3, {	-- 0/4 Felfire Explosives placed
+									provider = { "o", 267180 },	-- Felfire Explosive
+									coord = { 72.6, 40.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(46260, {	-- Meld Into the Shadows (A)
 							sourceQuest = 45628,	-- This Time, Leave a Trail
@@ -924,7 +1228,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 20.0, 21.4, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_0 },
 							races = ALLIANCE_ONLY,
-							groups = { mount(231434) },	-- Shadowblade's Murderous Omen (MOUNT!)
+							groups = {
+								objective(1, {	-- 0/1 Listen to Lilian's plan
+									provider = { "n", 98099 },	-- Lilian Voss
+									coord = { 20.0, 21.4, THE_HALL_OF_SHADOWS },
+								}),
+								objective(6, {	-- 0/1 Malfunctioning Crawler Mine used
+									provider = { "n", 215719 },	-- Malfunctioning Crawler Mine
+								}),
+								mount(231434),	-- Shadowblade's Murderous Omen (MOUNT!)
+							},
 						}),
 						q(46178, {	-- Hiding in Plain Sight (H)
 							sourceQuest = 46103,	-- Dread Infiltrators
@@ -932,7 +1245,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 20.0, 21.4, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_0 },
 							races = HORDE_ONLY,
-							groups = { mount(231434) },	-- Shadowblade's Murderous Omen (MOUNT!)
+							groups = {
+								objective(1, {	-- 0/1 Listen to Lilian's plan
+									provider = { "n", 98099 },	-- Lilian Voss
+									coord = { 20.0, 21.4, THE_HALL_OF_SHADOWS },
+								}),
+								mount(231434),	-- Shadowblade's Murderous Omen (MOUNT!)
+							},
 						}),
 						-- Side Quest
 						q(47591, {	-- Wanna Buy a Lamp?
@@ -946,24 +1265,49 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 103792 },	-- Griftah
 							coord = { 45.4, 27.6, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_5 },
+							groups = {
+								objective(1, {	-- 0/1 Dubious Lamp
+									provider = { "i", 151749 },	-- Dubious Lamp
+								}),
+							},
 						}),
 						q(47592, {	-- Shine Bright Like a Diamond
 							sourceQuest = 47591,	-- Wanna Buy a Lamp?
 							provider = { "n", 103792 },	-- Griftah
 							coord = { 45.4, 27.6, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_5 },
+							groups = {
+								objective(1, {	-- 0/1 Certified Organic Lamp Shining Kit
+									provider = { "i", 151181 },	-- Certified Organic Lamp Shining Kit
+								}),
+							},
 						}),
 						q(47603, {	-- The Mysterious, Magnificent Al'Abas
 							sourceQuest = 47592,	-- Shine Bright Like a Diamond
 							provider = { "n", 123087 },	-- Al'Abas
 							coord = { 45.0, 26.8, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_5 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Al'Abas
+									provider = { "n", 123087 },	-- Al'Abas <The Magnificent>
+									coord = { 45.8, 26.2, THE_HALL_OF_SHADOWS },
+								}),
+								objective(2, {	-- 0/1 Polished Lamp
+									provider = { "i", 151197 },	-- Polished Lamp
+								}),
+							},
 						}),
 						q(47604, {	-- In the Land of Magic
 							sourceQuest = 47603,	-- The Mysterious, Magnificent Al'Abas
 							provider = { "n", 123087 },	-- Al'Abas
 							coord = { 45.0, 26.8, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_5 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Al'Abas
+									provider = { "n", 123087 },	-- Al'Abas <The Magnificent>
+									coord = { 45.8, 26.2, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 						q(47605, {	-- Coins of Air
 							sourceQuest = 47604,	-- In the Land of Magic
@@ -977,14 +1321,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 123087 },	-- Al'Abas
 							coord = { 45.0, 26.8, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_5 },
-							groups = { i(151143) },	-- Shining Lamp of Al'Abas
+							groups = {
+								objective(1, {	-- 0/1 Lamp of Al'Abas
+									provider = { "i", 151131 },	-- Lamp of Al'Abas
+								}),
+								i(151143),	-- Shining Lamp of Al'Abas
+							},
 						}),
 						q(47607, {	-- High Fash-Djinn
 							sourceQuest = 47606,	-- Loyalty Is Its Own Reward
 							provider = { "n", 123087 },	-- Al'Abas
 							coord = { 45.0, 26.8, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_5 },
-							groups = { i(151144) },	-- Gleaming Lamp of Al'Abas
+							groups = {
+								objective(1, {	-- 0/1 Shining Lamp of Al'Abas
+									provider = { "i", 151143 },	-- Shining Lamp of Al'Abas
+								}),
+								i(151144),	-- Gleaming Lamp of Al'Abas
+							},
 						}),
 						q(47594, {	-- I'll Take Those, Thanks!
 							sourceQuest = 47605,	-- Coins of Air
@@ -1038,6 +1392,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 98092 },	-- Nikki the Gossip
 							coord = { 37.7, 44.8, THE_HALL_OF_SHADOWS },
 							timeline = { ADDED_7_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Talk to Winstone Wolfe
+									provider = { "n", 105998 },	-- Winstone Wolfe <The Wolf>
+									coord = { 45.4, 70.2, THE_HALL_OF_SHADOWS },
+								}),
+							},
 						}),
 					}),
 					n(SPECIAL, {
@@ -1054,9 +1414,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 							q(44159, {	-- A Ticket for Marin
 								sourceQuest = 44180,	-- Champion: Marin Noggenfogger
-								provider = { "i", 140774 },	-- Vault Ticket
+								qs = 140774,	-- Vault Ticket (QS!)
 								coord = { 30.5, 70.4, THE_HALL_OF_SHADOWS },
 								isWeekly = true,
+								groups = {
+									objective(2, {	-- 0/1 Vault Ticket
+										provider = { "i", 140774 },	-- Vault Ticket
+									}),
+								},
 							}),
 							n(REWARDS, {
 								description = "These are common rewards",

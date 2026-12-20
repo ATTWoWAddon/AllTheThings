@@ -97,8 +97,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 					q(72291, {	-- Story of a Memorable Victory
 						-- sourceQuests = { 70940 },	-- Tuskarr Champion's Tales
-						provider = { "i", 201470 },	-- Story of a Memorable Victory
+						qs = 201470,	-- Story of a Memorable Victory (QS!)
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Derelict Sunglasses
+								provider = { "i", 200586 },	-- Derelict Sunglasses
+								coord = { 40.4, 45.2, THALDRASZUS },
+								cr = 197346,	-- Mudgatu
+							}),
+						},
 					}),
 					q(72875, {	-- Dragon Isles Supplies
 						provider = { "n", 193006 },	-- Murik
@@ -207,7 +214,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 188301 },	-- Guard Hakota
 						coord = { 55.1, 38.3, THE_WAKING_SHORES },
 						groups = {
-							i(191855),	-- Qalashi Trophy (QI!)
+							objective(1, {	-- 0/1 Qalashi Trophy
+								provider = { "i", 191855 },	-- Qalashi Trophy
+								coord = { 65.4, 31.8, THE_WAKING_SHORES },
+								cr = 197260,	-- Flameshaper Lorak
+							}),
 						},
 					}),
 					q(66410, {	-- Worst Impressions
@@ -219,9 +230,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66410 },	-- Worst Impressions
 						provider = { "n", 188283 },	-- Elder Unujaak
 						coord = { 53.7, 37.9, THE_WAKING_SHORES },
+						qi = 192191,	-- Tuskarr Fishing Net (PQI!)
 						groups = {
-							i(192191),	-- Tuskarr Fishing Net (QI!)
-							i(191858),	-- Succulent Snapper Meat (QI!)
+							objective(2, {	-- 0/6 Succulent Snapper Meat
+								provider = { "i", 191858 },	-- Succulent Snapper Meat
+								coord = { 52.8, 35.4, THE_WAKING_SHORES },
+								cr = 188334,	-- Agitated Snapper
+							}),
 						},
 					}),
 					q(66417, {	-- Salvaging Supplies
@@ -229,8 +244,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 188285 },	-- Crafter Kuliqa
 						coord = { 53.6, 38.0, THE_WAKING_SHORES },
 						groups = {
-							i(191863),	-- Waterlogged Wood (QI!)
-							i(191862),	-- Whalebone Fragment (QI!)
+							objective(1, {	-- 0/8 Whalebone Fragment
+								providers = {
+									{ "i", 191862 },	-- Whalebone Fragment
+									{ "o", 376805 },	-- Whalebone Fragment
+								},
+								coords = {
+									{ 51.0, 36.2, THE_WAKING_SHORES },
+									{ 51.4, 34.9, THE_WAKING_SHORES },
+									{ 52.4, 36.0, THE_WAKING_SHORES },
+									{ 52.8, 34.9, THE_WAKING_SHORES },
+									{ 53.9, 35.7, THE_WAKING_SHORES },
+								},
+							}),
+							objective(2, {	-- 0/30 Waterlogged Wood
+								providers = {
+									{ "i", 191863 },	-- Waterlogged Wood
+									{ "o", 376802 },	-- Pile of Driftwood
+									{ "o", 376801 },	-- Pile of Driftwood
+								},
+								coords = {
+									{ 52.3, 34.4, THE_WAKING_SHORES },
+									{ 52.7, 36.1, THE_WAKING_SHORES },
+									{ 53.4, 34.3, THE_WAKING_SHORES },
+									{ 51.2, 35.0, THE_WAKING_SHORES },
+								},
+							}),
 						},
 					}),
 					q(66413, {	-- Encroaching Heat
@@ -238,11 +277,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "o", 384405 },	-- Half-Boiled Fish
 						coord = { 53.1, 35.3, THE_WAKING_SHORES },
 						groups = {
+							objective(1, {	-- 0/1 Half-Boiled Fish
+								provider = { "i", 191859 },	-- Half-Boiled Fish
+							}),
 							i(201787),	-- Recipe: Filet of Fangs (RECIPE!)
 							i(201786),	-- Recipe: Salt-Baked Fishcake (RECIPE!)
 							i(201785),	-- Recipe: Seamoth Surprise (RECIPE!)
 							i(201784),	-- Recipe: Timely Demise (RECIPE!)
-							i(191859),	-- Half-Boiled Fish (QI!)
 						},
 					}),
 					q(66418, {	-- Testing the Tuskarrsenal
@@ -276,9 +317,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 187323 },	-- Tutaqan
 						coord = { 53.9, 41.3, THE_WAKING_SHORES },
 						groups = {
-							i(200188),	-- Broken Fishing Pole (QI!)
-							i(200191),	-- Ottuk Lure (QI!)
-							i(200190),	-- Stuffed Duckling Toy (QI!)
+							objective(5, {	-- 0/1 Broken Fishing Pole
+								providers = {
+									{ "i", 200188 },	-- Broken Fishing Pole
+									{ "o", 381654 },	-- Broken Fishing Pole
+								},
+								coord = { 54.4, 41.0, THE_WAKING_SHORES },
+							}),
+							objective(6, {	-- 0/1 Stuffed Duckling Toy
+								providers = {
+									{ "i", 200190 },	-- Stuffed Duckling Toy
+									{ "o", 381655 },	-- Stuffed Duckling Toy
+								},
+								coord = { 52.9, 39.3, THE_WAKING_SHORES },
+							}),
+							objective(7, {	-- 0/1 Ottuk Lure
+								provider = { "i", 200191 },	-- Ottuk Lure
+							}),
 						},
 					}),
 					q(66443, {	-- Calling the Hunting Party
@@ -291,6 +346,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 187323 },	-- Tutaqan
 						coord = { 53.9, 38.1, THE_WAKING_SHORES },
 						groups = {
+							objective(1, {	-- 0/1 Zhurtan the Riverboiler slain
+								provider = { "n", 188687 },	-- Zhurtan the Riverboiler
+								coord = { 48.6, 46.0, THE_WAKING_SHORES },
+							}),
 							r(390631),	-- Ottuk Taming (CI!)
 							i(201783),	-- Tutaqan's Commendation
 						},
@@ -395,8 +454,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 					q(72292, {	-- Story of a Spectacular Victory
 						-- sourceQuests = { 70978 },	-- Dragon Isles Champion's Tales (inaccurate)
-						provider = { "i", 201471 },	-- Story of a Spectacular Victory
+						qs = 201471,	-- Story of a Spectacular Victory (QS!)
 						isWeekly = true,
+						groups = {
+							objective(1, {	-- 0/1 Derelict Sunglasses
+								provider = { "i", 200586 },	-- Derelict Sunglasses
+								coord = { 40.4, 45.2, THALDRASZUS },
+								cr = 197346,	-- Mudgatu
+							}),
+						},
 					}),
 					q(72280, {	-- Dragon Isles Supplies
 						provider = { "n", 193006 },	-- Murik

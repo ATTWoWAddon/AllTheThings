@@ -123,6 +123,9 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				coord = { 52.0, 49.8, UNGORO_CRATER },
 				timeline = { ADDED_4_0_3 },
 				groups = {
+					objective(1, {	-- 0/1 Escort Ringo to Marshal's Stand
+						provider = { "i", 11804 },	-- Spraggle's Canteen
+					}),
 					i(53566),	-- Woodland Leggings
 					i(53567),	-- Clayridge Headpiece
 					i(53568),	-- Jeweled Legguards
@@ -135,6 +138,9 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				timeline = { REMOVED_4_0_3 },
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Escort Ringo to Spraggle Frock at Marshal's Refuge
+						provider = { "i", 11804 },	-- Spraggle's Canteen
+					}),
 					i(11910),	-- Bejeweled Legguards
 					i(11911),	-- Treetop Leggings
 					i(11913),	-- Clayridge Helm
@@ -162,10 +168,36 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				timeline = { ADDED_7_2_0 },
 				requireSkill = BLACKSMITHING,
 				groups = {
-					i(142388),	-- Bleached Stegodon Spike (QI!)
-					i(142387),	-- Calcified Diemetradon Scale (QI!)
-					i(142386),	-- Mostly Powerful Mojo (QI!)
-					i(142385),	-- Stolen Enchanted Thorium Bar (QI!)
+					objective(1, {	-- 0/5 Stolen Enchanted Thorium Bar
+						provider = { "i", 142385 },	-- Stolen Enchanted Thorium Bar
+						crs = {
+							6513,	-- Un'Goro Stomper
+							6514,	-- Un'Goro Gorilla
+							6516,	-- Un'Goro Thunderer
+							9622,	-- U'cha
+						},
+					}),
+					objective(2, {	-- 0/5 Mostly Powerful Mojo
+						provider = { "i", 142386 },	-- Mostly Powerful Mojo
+						cr = 6560,	-- Stone Guardian
+					}),
+					objective(3, {	-- 0/2 Calcified Diemetradon Scale
+						provider = { "i", 142387 },	-- Calcified Diemetradon Scale
+						crs = {
+							9162,	-- Young Diemetradon
+							9163,	-- Diemetradon
+							9164,	-- Elder Diemetradon
+						},
+					}),
+					objective(4, {	-- 0/2 Bleached Stegodon Spike
+						provider = { "i", 142388 },	-- Bleached Stegodon Spike
+						crs = {
+							6501,	-- Stegodon
+							6502,	-- Plated Stegodon
+							6503,	-- Spiked Stegodon
+							6504,	-- Thunderstomp Stegodon
+						},
+					}),
 				},
 			}),
 			q(4142, {	-- A Visit to Gregan
@@ -222,12 +254,10 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				},
 			}),
 			q(24866, {	-- An Abandoned Research Camp
-				providers = {
-					{ "o", 161521 },	-- Research Equipment
-					{ "i",  11112 },	-- Research Equipment
-				},
+				provider = { "o", 161521 },	-- Research Equipment
 				coord = { 38.5, 66.1, UNGORO_CRATER },
 				timeline = { ADDED_4_0_3 },
+				qi = 11112,	-- Research Equipment (PQI!)
 			}),
 			q(24703, {	-- An Important Lesson
 				qg = 38237,	-- Maximillian of Northshire
@@ -323,6 +353,24 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				races = HORDE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/1 Bloodpetal Sprout
+						providers = {
+							{ "i", 11315 },	-- Bloodpetal Sprout
+							{ "o", 164958 },	-- Bloodpetal Sprout
+						},
+						coords = {
+							{ 24.2, 53.8, UNGORO_CRATER },
+							{ 24.8, 49.4, UNGORO_CRATER },
+							{ 25.9, 55.4, UNGORO_CRATER },
+							{ 26.4, 37.4, UNGORO_CRATER },
+							{ 27.8, 46.1, UNGORO_CRATER },
+							{ 27.8, 67.3, UNGORO_CRATER },
+							{ 28.9, 59.2, UNGORO_CRATER },
+							{ 29.3, 42.3, UNGORO_CRATER },
+							{ 29.8, 71.6, UNGORO_CRATER },
+							{ 29.9, 31.5, UNGORO_CRATER },
+						},
+					}),
 					i(11320, {	-- Bloodpetal Zapper
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -344,6 +392,12 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				qg = 38274,	-- Garl Stormclaw
 				coord = { 70.8, 76.6, UNGORO_CRATER },
 				timeline = { ADDED_4_0_3 },
+				qi = 50441,	-- Garl's Net (PQI!)
+				groups = {
+					objective(1, {	-- 0/4 Un'Goro Lasher Seed
+						provider = { "i", 50253 },	-- Un'Goro Lasher Seed
+					}),
+				},
 			}),
 			q(24714, {	-- Chasing A-Me 01
 				sourceQuest = 24701,	-- Marshal's Refuse
@@ -891,12 +945,10 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			}),
 			-- #endif
 			q(24865, {	-- Is This Stuff Still Good?
-				providers = {
-					{ "o", 161526 },	-- Crate of Foodstuffs
-					{ "i",  11113 },	-- Crate of Foodstuffs
-				},
+				provider = { "o", 161526 },	-- Crate of Foodstuffs
 				coord = { 68.5, 36.5, UNGORO_CRATER },
 				timeline = { ADDED_4_0_3 },
+				qi = 11113,	-- Crate of Foodstuffs (PQI!)
 			}),
 			q(3844, {	-- It's a Secret to Everybody (1/3)
 				provider = { "o", 161505 },	-- A Wrecked Raft
@@ -906,10 +958,8 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			}),
 			q(3845, {	-- It's a Secret to Everybody (2/3)
 				sourceQuest = 3844,	-- It's a Secret to Everybody (1/3)
-				providers = {
-					{ "i",  11107 },	-- A Small Pack
-					{ "o", 161504 },	-- A Small Pack
-				},
+				provider = { "o", 161504 },	-- A Small Pack
+				qi = 11107,	-- A Small Pack (PQI!)
 				coord = { 63.1, 68.5, UNGORO_CRATER },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 47,
@@ -1182,6 +1232,9 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				timeline = { ADDED_7_2_0 },
 				requireSkill = BLACKSMITHING,
 				groups = {
+					objective(1, {	-- 0/1 Desconstruct the Broken Darkspear
+						provider = { "i", 142389 },	-- Broken Darkspear
+					}),
 					i(142389),	-- Broken Darkspear (QI!)
 				},
 			}),
@@ -1907,12 +1960,12 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				-- #endif
 			})),
 			q(45044, {	-- Weapon No More
-				provider = { "i", 142377 },	-- Badly Broken Dark Spear
+				qs = 142377,	-- Badly Broken Dark Spear (QS!)
 				timeline = { ADDED_7_2_0 },
 				requireSkill = BLACKSMITHING,
 			}),
 			q(3884, {	-- Williden's Journal
-				provider = { "i", 11116 },	-- A Mangled Journal
+				qs = 11116,	-- A Mangled Journal (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 48,
 			}),

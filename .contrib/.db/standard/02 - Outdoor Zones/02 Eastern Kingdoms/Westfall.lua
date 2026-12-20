@@ -118,6 +118,12 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Old MacDonald
+								provider = { "n", 65648 },	-- Old MacDonald <Master Pet Tamer>
+								coord = { 60.8, 18.6, WESTFALL },
+							}),
+						},
 					}),
 				},
 			}),
@@ -200,26 +206,22 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(136, {	-- Captain Sanders' Hidden Treasure (1/4)
-				provider = { "i", 1357 },	-- Captain Sanders' Treasure Map (QS!)
+				qs = 1357,	-- Captain Sanders' Treasure Map (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
 			}),
 			q(138, {	-- Captain Sanders' Hidden Treasure (2/4)
 				sourceQuest = 136,	-- Captain Sanders' Hidden Treasure (1/4)
-				providers = {
-					{ "o",   35 },	-- Captain's Footlocker
-					{ "i", 1358 },	-- A Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 35 },	-- Captain's Footlocker
+				qi = 1358,	-- A Clue to Sander's Treasure (PQI!)
 				coord = { 25.9, 47.77, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
 			}),
 			q(139, {	-- Captain Sanders' Hidden Treasure (3/4)
 				sourceQuest = 138,	-- Captain Sanders' Hidden Treasure (2/4)
-				providers = {
-					{ "o",   36 },	-- Broken Barrel
-					{ "i", 1361 },	-- Another Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 36 },	-- Broken Barrel
+				qi = 1361,	-- Another Clue to Sander's Treasure (PQI!)
 				coord = { 40.50, 47.82, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
@@ -228,9 +230,9 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				sourceQuest = 139,	-- Captain Sanders' Hidden Treasure (3/4)
 				providers = {
 					{ "o",   34 },	-- Old Jug
-					{ "i", 1362 },	-- Final Clue to Sanders' Treasure (PQI!)
 					{ "o",   33 },	-- Locked Chest
 				},
+				qi = 1362,	-- Final Clue to Sanders' Treasure (PQI!)
 				coords = {
 					{ 40.62, 17.01, WESTFALL },
 					{ 25.97, 16.90, WESTFALL },
@@ -245,7 +247,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(26353, {	-- Captain Sanders' Hidden Treasure (1/4)
-				provider = { "i", 1357 },	-- Captain Sanders' Treasure Map (QS!)
+				qs = 1357,	-- Captain Sanders' Treasure Map (QS!)
 				coord = { 49.2, 9.80, WESTFALL },
 				timeline = { ADDED_4_0_3 },
 				crs = {
@@ -263,30 +265,24 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26354, {	-- Captain Sanders' Hidden Treasure (2/4)
 				sourceQuest = 26353,	-- Captain Sanders' Hidden Treasure (1/4)
-				providers = {
-					{ "o", 307330 },	-- Captain's Footlocker
-					{ "i",   1358 },	-- A Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307330 },	-- Captain's Footlocker
 				coord = { 25.9, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1358,	-- A Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26355, {	-- Captain Sanders' Hidden Treasure (3/4)
 				sourceQuest = 26354,	-- Captain Sanders' Hidden Treasure (2/4)
-				providers = {
-					{ "o", 307307 },	-- Broken Barrel
-					{ "i",   1361 },	-- Another Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307307 },	-- Broken Barrel
 				coord = { 40.5, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1361,	-- Another Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26356, {	-- Captain Sanders' Hidden Treasure (4/4)
 				sourceQuest = 26355,	-- Captain Sanders' Hidden Treasure (3/4)
-				providers = {
-					{ "o", 307277 },	-- Old Jug
-					{ "i",   1362 },	-- Final Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307277 },	-- Old Jug
 				coord = { 40.6, 17.0, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1362,	-- Final Clue to Sanders' Treasure (PQI!)
 				groups = {
 					i(3343),	-- Captain Sanders' Booty Bag
 					i(3344),	-- Captain Sanders' Sash
@@ -370,7 +366,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26296, {	-- Evidence Collection
 				sourceQuest = 26292,	-- To Moonbrook
-				provider = { "i", 58117 },	-- Red Bandana (QS!)
+				qs = 58117,	-- Red Bandana (QS!)
 				coord = { 42.6, 69.4, WESTFALL },	-- center of area where Moonbrook Thugs spawn
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -457,6 +453,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				races = ALLIANCE_ONLY,
 				lvl = 8,
 				-- #if BEFORE CATA
+				qi = 1971,	-- Furlbrow's Deed (PQI!)
 				groups = {
 					i(5057),	-- Ripe Watermelon
 					i(4656),	-- Small Pumpkin
@@ -477,7 +474,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26252, {	-- Heart of the Watcher
 				sourceQuest = 26236,	-- Shakedown at the Saldean's
-				provider = { "i", 57935 },	-- Harvest Watcher Heart
+				qs = 57935,	-- Harvest Watcher Heart (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				cr = 114,	-- Harvest Watcher

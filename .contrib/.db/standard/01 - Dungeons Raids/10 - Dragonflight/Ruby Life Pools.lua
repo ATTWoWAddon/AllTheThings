@@ -24,6 +24,14 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					sourceQuests = { 66118 },	-- Basalt Assault
 					provider = { "n", 187145 },	-- Kildrumeh
 					coord = { 60.0, 76.0, THE_WAKING_SHORES },
+					groups = {
+						objective(1, {	-- 0/1 Kyrakka slain
+							provider = { "n", 190484 },	-- Kyrakka
+						}),
+						objective(2, {	-- 0/1 Erkhart Stormvein slain
+							provider = { "n", 190485 },	-- Erkhart Stormvein
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

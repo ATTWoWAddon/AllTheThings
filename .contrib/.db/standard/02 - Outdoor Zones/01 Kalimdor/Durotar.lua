@@ -41,6 +41,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { DRUID },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(24779, {	-- A Rough Start (Hunter)
 						sourceQuest = 24777,	-- The Basics: Hitting Things (Hunter)
@@ -53,6 +60,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { HUNTER },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(24753, {	-- A Rough Start (Mage)
 						sourceQuest = 24751,	-- The Basics: Hitting Things (Mage)
@@ -65,6 +79,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { MAGE },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(31160, {	-- A Rough Start (Monk)
 						sourceQuest = 31158,	-- The Basics: Hitting Things (Monk)
@@ -72,6 +93,13 @@ maproot(KALIMDOR, DUROTAR, {
 						coord = { 52.6, 51.8, ECHO_ISLES },
 						timeline = { ADDED_5_0_4 },
 						classes = { MONK },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(24785, {	-- A Rough Start (Priest)
 						sourceQuest = 24783,	-- The Basics: Hitting Things (Priest)
@@ -84,6 +112,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { PRIEST },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(24773, {	-- A Rough Start (Rogue)
 						sourceQuest = 24770,	-- The Basics: Hitting Things (Rogue)
@@ -96,6 +131,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { ROGUE },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(24761, {	-- A Rough Start (Shaman)
 						sourceQuest = 24759,	-- The Basics: Hitting Things (Shaman)
@@ -108,6 +150,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { SHAMAN },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(26275, {	-- A Rough Start (Warlock)
 						sourceQuest = 26273,	-- The Basics: Hitting Things (Warlock)
@@ -120,6 +169,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { WARLOCK },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(24641, {	-- A Rough Start (Warrior)
 						sourceQuest = 24639,	-- The Basics: Hitting Things (Warrior)
@@ -132,6 +188,13 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { WARRIOR },
+						groups = {
+							objective(1, {	-- 0/6 Wildmane Cat Pelt
+								provider = { "i", 50222 },	-- Wildmane Cat Pelt
+								coord = { 55.4, 39.4, ECHO_ISLES },
+								cr = 38046,	-- Wildmane Cat
+							}),
+						},
 					}),
 					q(24622, {	-- A Troll's Truest Companion
 						sourceQuest = 25064,	-- Moraya
@@ -178,6 +241,14 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						}, ALL_CLASSES),
 						groups = {
+							objective(1, {	-- 0/1 Speak with Vol'jin at Spitescale Cove
+								provider = { "n", 38225 },	-- Vol'jin
+								coord = { 69.0, 72.4, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Zar'jira slain
+								provider = { "n", 38306 },	-- Zar'jira <The Sea Witch>
+								coord = { 60.6, 16.0, ECHO_ISLES },
+							}),
 							i(52879),	-- Sea Witch's Bracers
 							i(52884),	-- Footsteps of the Fallen Friend
 							i(131828, {	-- Spitescale Stompers
@@ -229,6 +300,11 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						}, ALL_CLASSES),
 						groups = {
+							objective(1, {	-- 0/1 Naj'tess' Orb of Corruption
+								provider = { "i", 50018 },	-- Naj'tess' Orb of Corruption
+								coord = { 37.2, 68.0, ECHO_ISLES },
+								cr = 39072,	-- Naj'tess
+							}),
 							i(131826, {	-- Bloodtalon Chain Vest
 								timeline = { ADDED_7_0_3 },
 							}),
@@ -257,6 +333,13 @@ maproot(KALIMDOR, DUROTAR, {
 							EVOKER
 							-- #endif
 						}, ALL_CLASSES),
+						groups = {
+							objective(1, {	-- 0/5 Fresh Crawler Meat
+								provider = { "i", 52080 },	-- Fresh Crawler Meat
+								coord = { 65.0, 55.8, ECHO_ISLES },
+								cr = 39004,	-- Pygmy Surf Crawler
+							}),
+						},
 					}),
 					q(24624, {	-- Mercy for the Lost
 						sourceQuest = 24622,	-- A Troll's Truest Companion
@@ -278,6 +361,12 @@ maproot(KALIMDOR, DUROTAR, {
 							EVOKER
 							-- #endif
 						}, ALL_CLASSES),
+						groups = {
+							objective(1, {	-- 0/8 Corrupted Bloodtalon slain
+								provider = { "n", 37961 },	-- Corrupted Bloodtalon
+								coord = { 61.6, 91.8, DUROTAR },
+							}),
+						},
 					}),
 					q(25064, {	-- Moraya
 						sourceQuests = {	-- More Than Expected (All Classes)
@@ -436,6 +525,18 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						}, ALL_CLASSES),
 						groups = {
+							objective(1, {	-- 0/12 Spitescale Naga
+								providers = {
+									{ "n", 38300 },	-- Spitescale Wavethrasher
+									{ "n", 38301 },	-- Spitescale Siren
+									{ "n", 38302 },	-- Manifestation of the Sea Witch
+								},
+								coords = {
+									{ 69.0, 71.8, DUROTAR },
+									{ 69.0, 79.4, DUROTAR },
+									{ 61.0, 16.6, ECHO_ISLES },
+								},
+							}),
 							i(52878),	-- Merciless Hands
 							i(52886),	-- Spitescale Breastplate
 							i(52883),	-- Cold Focus Leggings
@@ -456,6 +557,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { DRUID },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52870),	-- Darkspear Druidic Staff
 						},
 					}),
@@ -471,6 +580,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { HUNTER },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52872),	-- Darkspear Hunter's Bow
 						},
 					}),
@@ -486,6 +603,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { MAGE },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52873),	-- Darkspear Magic Weaver Tunic
 						},
 					}),
@@ -496,6 +621,14 @@ maproot(KALIMDOR, DUROTAR, {
 						timeline = { ADDED_5_0_4 },
 						classes = { MONK },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(85574),	-- Darkspear Monk's Staff
 						},
 					}),
@@ -511,6 +644,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { PRIEST },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52874),	-- Darkspear Soothsayer Robes
 						},
 					}),
@@ -526,6 +667,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { ROGUE },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52889),	-- Blooded Darkspear Dagger
 						},
 					}),
@@ -541,6 +690,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { SHAMAN },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52875),	-- Darkspear Shamanic Staff
 						},
 					}),
@@ -556,6 +713,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { WARLOCK },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52873),	-- Darkspear Magic Weaver Tunic
 						},
 					}),
@@ -571,6 +736,14 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						classes = { WARRIOR },
 						groups = {
+							objective(1, {	-- 0/1 Speak to a Darkspear Jailor
+								provider = { "n", 39062 },	-- Darkspear Jailor
+								coord = { 67.4, 84.2, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Captive Spitescale Scout slain
+								provider = { "n", 38142 },	-- Captive Spitescale Scout
+								coord = { 67.4, 83.8, DUROTAR },
+							}),
 							i(52876),	-- Darkspear Battle Axe
 						},
 					}),
@@ -594,6 +767,11 @@ maproot(KALIMDOR, DUROTAR, {
 							EVOKER
 							-- #endif
 						}, ALL_CLASSES),
+						groups = {
+							objective(1, {	-- 0/12 Bloodtalon Hatchlings rescued
+								provider = { "i", 52283 },	-- Bloodtalon Whistle
+							}),
+						},
 					}),
 					q(25073, {	-- Sen'jin Village
 						sourceQuest = 24814,	-- An Ancient Enemy
@@ -637,6 +815,11 @@ maproot(KALIMDOR, DUROTAR, {
 							EVOKER
 							-- #endif
 						}, ALL_CLASSES),
+						groups = {
+							objective(1, {	-- 0/8 Territorial Fetish placed
+								provider = { "i", 52065 },	-- Territorial Fetish
+							}),
+						},
 					}),
 					q(24766, {	-- The Arts of a Druid
 						sourceQuest = 24768,	-- Proving Pit (Druid)
@@ -756,6 +939,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { DRUID },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(24777, {	-- The Basics: Hitting Things (Hunter)
 						sourceQuest = 24776,	-- The Rise of the Darkspear (Hunter)
@@ -768,6 +957,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { HUNTER },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(24751, {	-- The Basics: Hitting Things (Mage)
 						sourceQuest = 24750,	-- The Rise of the Darkspear (Mage)
@@ -780,6 +975,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { MAGE },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(31158, {	-- The Basics: Hitting Things (Monk)
 						sourceQuest = 31159,	-- The Rise of the Darkspear (Monk)
@@ -787,6 +988,12 @@ maproot(KALIMDOR, DUROTAR, {
 						coord = { 52.6, 51.8, ECHO_ISLES },
 						timeline = { ADDED_5_0_4 },
 						classes = { MONK },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(24783, {	-- The Basics: Hitting Things (Priest)
 						sourceQuest = 24782,	-- The Rise of the Darkspear (Priest)
@@ -799,6 +1006,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { PRIEST },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(24771, {	-- The Basics: Hitting Things (Rogue)
 						sourceQuest = 24770,	-- The Rise of the Darkspear (Rogue)
@@ -811,6 +1024,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { ROGUE },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(24759, {	-- The Basics: Hitting Things (Shaman)
 						sourceQuest = 24758,	-- The Rise of the Darkspear (Shaman)
@@ -823,6 +1042,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { SHAMAN },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(26273, {	-- The Basics: Hitting Things (Warlock)
 						sourceQuest = 26272,	-- The Rise of the Darkspear (Warlock)
@@ -835,6 +1060,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { WARLOCK },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(24639, {	-- The Basics: Hitting Things (Warrior)
 						sourceQuest = 24607,	-- The Rise of the Darkspear (Warrior)
@@ -847,6 +1078,12 @@ maproot(KALIMDOR, DUROTAR, {
 							-- #endif
 						},
 						classes = { WARRIOR },
+						groups = {
+							objective(1, {	-- 0/6 Tiki Target slain
+								provider = { "n", 38038 },	-- Tiki Target
+								coord = { 64.8, 84.0, DUROTAR },
+							}),
+						},
 					}),
 					q(24764, {	-- The Rise of the Darkspear (Druid)
 						qg = 37951,	-- Jin'thala
@@ -966,7 +1203,15 @@ maproot(KALIMDOR, DUROTAR, {
 							EVOKER
 							-- #endif
 						}, ALL_CLASSES),
+						qi = 50053,	-- Bloodtalon Lasso (PQI!)
 						groups = {
+							objective(1, {	-- 0/1 Capture Swiftclaw
+								provider = { "n", 37989 },	-- Swiftclaw
+								coord = { 45.2, 85.0, ECHO_ISLES },
+							}),
+							objective(2, {	-- 0/1 Return Swiftclaw to the Raptor Pens
+								provider = { "n", 38002 },	-- Swiftclaw
+							}),
 							i(52882),	-- Swift Plate Armbands
 							i(52877),	-- Moraya's Belt
 							i(131825, {	-- Wrangler's Chain Cinch
@@ -1058,6 +1303,15 @@ maproot(KALIMDOR, DUROTAR, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/5 Felstalker slain
+								provider = { "n", 3102 },	-- Felstalker
+								coord = { 45.4, 55.4, DUROTAR },
+							}),
+							objective(2, {	-- 0/1 Burning Blade Medallion
+								provider = { "i", 4859 },	-- Burning Blade Medallion
+								coord = { 15.2, 53.4, DUROTAR },
+								cr = 3183,	-- Yarrog Baneshadow
+							}),
 							i(53361),	-- Burning Blade Coven Gloves
 							i(53367),	-- Fargaze Armbands
 							i(131850, {	-- Coven Hollow Wristguards
@@ -1138,6 +1392,7 @@ maproot(KALIMDOR, DUROTAR, {
 						timeline = { ADDED_5_0_4, REMOVED_7_0_3 },
 						races = { ORC },
 						classes = { MONK },
+						qi = 85196,	-- Calligraphed Parchment (PQI!)
 					}),
 					q(25147, {	-- Charge (Orc)
 						sourceQuest = 2383,	-- Simple Parchment
@@ -1380,7 +1635,12 @@ maproot(KALIMDOR, DUROTAR, {
 						coord = { 46.0, 63.4, VALLEY_OF_TRIALS },
 						timeline = { ADDED_6_0_2 },
 						races = HORDE_ONLY,
-						groups = { i(16114) },	-- Foreman's Backpack (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Sleeping Lazy Peons awakened
+								provider = { "i", 16114 },	-- Foreman's Blackjack
+							}),
+							i(16114),	-- Foreman's Blackjack (QI!)
+						},
 					}),
 					q(25134, {	-- Lazy Peons (replaced by 37446)
 						qg = 11378,	-- Foreman Thazz'ril
@@ -1617,6 +1877,22 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Thazz'ril's Pick
+								providers = {
+									{ "i", 16332 },	-- Thazz'ril's Pick
+									{ "o", 178087 },	-- Thazz'ril's Pick
+								},
+								coords = {
+									{ 41.2, 52.2, DUROTAR },
+									{ 41.4, 50.4, DUROTAR },
+									{ 41.4, 53.8, DUROTAR },
+									{ 42.5, 53.1, DUROTAR },
+									{ 43.8, 53.8, DUROTAR },
+									{ 77.9, 49.5, DUROTAR },
+								},
+							}),
+						},
 					}),
 					q(6394, {	-- Thazz'ril's Pick
 						sourceQuest = 5441,	-- Lazy Peons
@@ -1827,6 +2103,12 @@ maproot(KALIMDOR, DUROTAR, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Zunta
+								provider = { "n", 66126 },	-- Zunta <Aspiring Pet Tamer>
+								coord = { 43.8, 28.8, DUROTAR },
+							}),
+						},
 					}),
 				},
 			}),
@@ -2004,7 +2286,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(832, {	-- Burning Shadows
-				provider = { "i", 4903 },	-- Eye of Burning Shadow
+				qs = 4903,	-- Eye of Burning Shadow (QS!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { ORGRIMMAR },
 				races = HORDE_ONLY,
@@ -2126,6 +2408,10 @@ maproot(KALIMDOR, DUROTAR, {
 				classes = { DEMONHUNTER },
 				lvl = lvlsquish(98, 98, 10),
 				groups = {
+					objective(1, {	-- 0/1 Warn Warchief Sylvanas
+						provider = { "n", 100866 },	-- Lady Sylvanas Windrunner <Warchief>
+						coord = { 45.6, 15.8, DUROTAR },
+					}),
 					i(129104),	-- Brand of the Banshee Queen
 				},
 			}),
@@ -2285,6 +2571,10 @@ maproot(KALIMDOR, DUROTAR, {
 				classes = { PRIEST },
 				lvl = 5,
 				groups = {
+					objective(1, {	-- 0/1 Heal and fortify Grunt Kor'ja
+						provider = { "n", 12430 },	-- Grunt Kor'ja
+						coord = { 53.0, 46.6, DUROTAR },
+					}),
 					i(16606),	-- Juju Hex Robes
 				},
 			}),
@@ -2398,6 +2688,9 @@ maproot(KALIMDOR, DUROTAR, {
 				classes = { MAGE },
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/4 Ju-Ju Heaps Destroyed
+						provider = { "o", 102986 },	-- Ju-Ju Heap
+					}),
 					i(7508),	-- Ley Orb
 					i(9513),	-- Ley Staff
 				},
@@ -2436,7 +2729,7 @@ maproot(KALIMDOR, DUROTAR, {
 			}),
 			q(14088, {	-- Learn to Ride in Durotar
 				description = "The pamphlet that starts this quest is sent to Trolls in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46883 },	-- Riding Training Pamphlet
+				qs = 46883,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { TROLL },
 				lockCriteria = { 1,
@@ -2455,6 +2748,10 @@ maproot(KALIMDOR, DUROTAR, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/4 Injured Razor Hill Grunt Rescued
+						provider = { "n", 39270 },	-- Injured Razor Hill Grunt
+						coord = { 59.0, 43.4, DUROTAR },
+					}),
 					i(53384),	-- Razor Hill Grunt's Bracers
 				},
 			}),
@@ -2513,6 +2810,16 @@ maproot(KALIMDOR, DUROTAR, {
 				timeline = { ADDED_7_0_3 },
 				races = HORDE_ONLY,
 				lvl = lvlsquish(98, 98, 10),
+				groups = {
+					objective(1, {	-- 0/1 Inspect Catapult
+						provider = { "o", 247491 },	-- Forsaken Catapult
+						coord = { 61.4, 9.8, DUROTAR },
+					}),
+					objective(3, {	-- 0/1 Speak with Dread-Captain Tattersail
+						provider = { "n", 96689 },	-- Dread-Captain Tattersail <Captain of the Windrunner>
+						coord = { 61.4, 8.8, DUROTAR },
+					}),
+				},
 			}),
 			q(25261, {	-- Margoz
 				sourceQuest = 25260,	-- Fizzled
@@ -2550,9 +2857,8 @@ maproot(KALIMDOR, DUROTAR, {
 				timeline = { ADDED_4_0_3 },
 				races = { GOBLIN },
 				-- noted as not necessary 2022-04-17
+				qi = 52581,	-- SI:7 Emblem (PQI!)
 				groups = {
-					i(52581),	-- SI:7 Emblem (QI!)
-					--
 					i(67154, {	-- Staff of the Unwelcome (CATA)
 						timeline = { REMOVED_6_0_2 },
 					}),
@@ -3030,9 +3336,10 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(830, {	-- The Admiral's Orders (1/2)
-				provider = { "i", 4881 },	-- Aged Envelope
+				qs = 4881,	-- Aged Envelope (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 4883,	-- Admiral Proudmoore's Orders (PQI!)
 			}),
 			q(831, {	-- The Admiral's Orders (2/2)
 				sourceQuest = 830,	-- The Admiral's Orders (1/2)
@@ -3257,6 +3564,22 @@ maproot(KALIMDOR, DUROTAR, {
 				races = HORDE_ONLY,
 				lvl = lvlsquish(98, 98, 10),
 				groups = {
+					objective(4, {	-- 0/1 Warmed up with a duel
+						providers = {
+							{ "n", 108722 },	-- Ramall Trueoak
+							{ "n", 108744 },	-- Tessa Wybroff
+							{ "n", 108748 },	-- Audra Stoneshield
+							{ "n", 108752 },	-- Ciarra Neil
+							{ "n", 108756 },	-- Navea the Purifier
+							{ "n", 108765 },	-- Seona Fireweaver
+							{ "n", 113544 },	-- Neejala
+							{ "n", 113946 },	-- Karn Steelhoof
+							{ "n", 113950 },	-- Lonan
+							{ "n", 113954 },	-- Argonis Solheart
+							{ "n", 113959 },	-- Shappa
+							{ "n", 108723 },	-- Kihra
+						},
+					}),
 					i(141294),	-- Mark of Orgrimmar
 				},
 			}),
@@ -3346,6 +3669,12 @@ maproot(KALIMDOR, DUROTAR, {
 				timeline = { ADDED_8_1_0 },
 				races = HORDE_ONLY,
 				lvl = lvlsquish(120, 120, 50),
+				groups = {
+					objective(1, {	-- 0/1 Join Vol'jin in the Shadows
+						provider = { "n", 146290 },	-- Spirit of Vol'jin
+						coord = { 46.0, 16.0, DUROTAR },
+					}),
+				},
 			}),
 			q(834, {	-- Winds in the Desert
 				qg = 3293,	-- Rezlak

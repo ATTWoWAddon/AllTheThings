@@ -371,6 +371,10 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					groups = {
 						objective(1, {	-- 0/10 Sugar Minnow
 							provider = { "i", 79046 },	-- Sugar Minnow (QI!)
+							crs = {
+								151583,	-- Secret Fish
+								197531,	-- Secret Fish
+							},
 						}),
 					},
 				}),
@@ -711,6 +715,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					qg = 58420,	-- Instructor Windblade
 					coord = { 58.5, 43.7, THE_JADE_FOREST },
 					minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, REVERED },
+					groups = {
+						objective(1, {	-- 0/1 Follow Instructor Windblade
+							provider = { "n", 58444 },	-- Instructor Windblade <Serpent Master>
+							coord = { 58.6, 43.6, THE_JADE_FOREST },
+						}),
+					},
 				}),
 				q(30187, {	-- Flight Training: In Due Course
 					sourceQuest = 30145,	-- Flight Training: Full Speed Ahead
@@ -811,6 +821,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					-- picked the blue and got this one, but some notes indicate all colors now grant this quest.
 					-- i picked "wait, i changed my mind about my egg" and switched to green/yellow, and they gave 30140 and 30141, respectively. swapping back to blue switched the quest back to 30139.
 					-- completing one version of the quest completes them all, so altQuests is unnecessary here.
+					groups = {
+						objective(1, {	-- 0/1 Blue Serpent Egg
+							provider = { "i", 78962 },	-- Blue Serpent Egg
+						}),
+					},
 				}),
 				q(30140, {	-- The Rider's Journey (green egg)
 					sourceQuest = 30138,	-- Choosing the One
@@ -819,6 +834,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ "n", 58225 },	-- Instructor Tong
 					},
 					coord = { 65.3, 31.6, THE_JADE_FOREST },
+					groups = {
+						objective(1, {	-- 0/1 Green Serpent Egg
+							provider = { "i", 78960 },	-- Green Serpent Egg
+						}),
+					},
 				}),
 				q(30141, {	-- The Rider's Journey (yellow egg)
 					sourceQuest = 30138,	-- Choosing the One
@@ -827,12 +847,22 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ "n", 58225 },	-- Instructor Tong
 					},
 					coord = { 65.3, 31.6, THE_JADE_FOREST },
+					groups = {
+						objective(1, {	-- 0/1 Yellow Serpent Egg
+							provider = { "i", 78961 },	-- Yellow Serpent Egg
+						}),
+					},
 				}),
 				q(30143, {	-- They Grow Like Weeds
 					sourceQuest = 30142,	-- It's A...
 					qg = 58564,	-- Elder Anli
 					coord = { 57.6, 44.9, THE_JADE_FOREST },
 					minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, REVERED },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Instructor Windblade
+							provider = { "n", 58572 },	-- Instructor Windblade <Serpent Master>
+						}),
+					},
 				}),
 				q(30134, {	-- Wild Things
 					sourceQuests = {

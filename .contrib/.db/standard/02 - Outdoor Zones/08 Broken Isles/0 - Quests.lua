@@ -47,8 +47,11 @@ maproot(BROKEN_ISLES, {
 						coord = { 48.0, 25.7, AZSUNA },
 						maps = { 713 },	-- Eye of Azshara
 						groups = {
-							o(245934, {	-- Heart of Zin-Azshari
-								i(132738),	-- Heart of Zin-Azshari (QI!)
+							objective(1, {	-- 0/1 Heart of Zin-Azshari
+								providers = {
+									{ "i", 132738 },	-- Heart of Zin-Azshari
+									{ "o", 245934 },	-- Heart of Zin-Azshari
+								},
 							}),
 						},
 					}),
@@ -57,6 +60,9 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 100482 },	-- Senegos
 						coord = { 48.0, 25.7, AZSUNA },
 						groups = {
+							objective(1, {	-- 0/1 Vainglorious Draught
+								provider = { "i", 139631 },	-- Vainglorious Draught
+							}),
 							i(139631, {	-- Vainglorious Draught (QI!)
 								coord = { 46.9, 41.4, AZSUNA },
 								cr = 107376,	-- Veridis Fallon <Court of Farondis Emissary>
@@ -69,13 +75,32 @@ maproot(BROKEN_ISLES, {
 						coord = { 48.0, 25.7, AZSUNA },
 						maps = { 733 },	-- Darkheart Thicket
 						groups = {
-							i(139633),	-- Corrupted Essence (QI!)
+							objective(1, {	-- 0/1 Corrupted Essence
+								provider = { "i", 139633 },	-- Corrupted Essence
+								cr = 103344,	-- Oakheart
+							}),
 						},
 					}),
 					q(43518, {	-- Tempering Darkness
 						sourceQuests = { 40668 },	-- Eye of Azshara: The Heart of Zin-Azshari
 						provider = { "n", 110773 },	-- Archmage Kalec <Kirin Tor>
 						coord = { 48.0, 25.7, AZSUNA },
+						groups = {
+							objective(1, {	-- 0/5 Blood of Sargeras
+								providers = {
+									{ "i", 124124 },	-- Blood of Sargeras
+									{ "o", 248043 },	-- Felhide Gargantuan
+									{ "o", 248044 },	-- Felhide Gargantuan
+									{ "o", 248045 },	-- Felhide Gargantuan
+								},
+								coords = {
+									{ 27.8, 48.9, AZSUNA },
+									{ 41.5, 70.8, AZSUNA },
+									{ 29.8, 58.0, AZSUNA },
+								},
+								cr = 115675,	-- Young Bloodgazer
+							}),
+						},
 					}),
 					q(43519, {	-- Lucid Strength
 						sourceQuests = {
@@ -102,8 +127,14 @@ maproot(BROKEN_ISLES, {
 						coord = { 48.0, 25.7, AZSUNA },
 						maps = { 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, },	-- The Emerald Nightmare
 						groups = {
-							i(139671),	-- Deathglare Iris (QI!)
-							i(139672),	-- Horn of the Nightmare Lord (QI!)
+							objective(1, {	-- 0/1 Deathglare Iris
+								provider = { "i", 139671 },	-- Deathglare Iris
+								cr = 105393,	-- Il'gynoth <The Heart of Corruption>
+							}),
+							objective(2, {	-- 0/1 Horn of the Nightmare Lord
+								provider = { "i", 139672 },	-- Horn of the Nightmare Lord
+								cr = 103769,	-- Xavius <Nightmare Lord>
+							}),
 						},
 					}),
 					q(43521, {	-- The Emerald Nightmare: Essence of Power
@@ -115,6 +146,9 @@ maproot(BROKEN_ISLES, {
 						coord = { 48.0, 25.7, AZSUNA },
 						maps = { 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, },	-- The Emerald Nightmare
 						groups = {
+							objective(1, {	-- 0/10 Corrupted Essence
+								provider = { "i", 139706 },	-- Corrupted Essence
+							}),
 							i(139771, {	-- Seething Essence
 								i(139706),	-- Corrupted Essence (QI!)
 							}),
@@ -149,6 +183,11 @@ maproot(BROKEN_ISLES, {
 						sourceQuests = { 43527 },	-- Saving the Guard
 						provider = { "n", 101083 },	-- Thalrenus Rivertree
 						coord = { 37.8, 47.3, SURAMAR },
+						groups = {
+							objective(1, {	-- 0/1 Scroll of Elun'dris
+								provider = { "i", 139780 },	-- Scroll of Elun'dris
+							}),
+						},
 					}),
 					q(43525, {	-- Vault of the Wardens: Borrowing Without Asking
 						sourceQuests = { 40673 },	-- Lost Knowledge
@@ -156,8 +195,11 @@ maproot(BROKEN_ISLES, {
 						coord = { 37.8, 47.3, SURAMAR },
 						maps = { 710, 711, 712, },	-- Vault of the Wardens
 						groups = {
-							o(252443, {	-- Containment Crystal
-								i(139788),	-- Containment Crystal (QI!)
+							objective(1, {	-- 0/1 Containment Crystal
+								providers = {
+									{ "i", 139788 },	-- Containment Crystal
+									{ "o", 252443 },	-- Containment Crystal
+								},
 							}),
 						},
 					}),
@@ -166,6 +208,12 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 101080 },	-- Syrana Starweaver
 						coord = { 37.9, 47.3, SURAMAR },
 						maps = { 749 },	-- The Arcway
+						groups = {
+							objective(1, {	-- 0/1 Eon Winder
+								provider = { "i", 139787 },	-- Eon Winder
+								cr = 98208,	-- Advisor Vandros
+							}),
+						},
 					}),
 					q(43524, {	-- Court of Stars: Literary Perfection
 						sourceQuests = { 40673 },	-- Lost Knowledge
@@ -173,8 +221,11 @@ maproot(BROKEN_ISLES, {
 						coord = { 37.9, 47.4, SURAMAR },
 						maps = { 761, 762, 763 },	-- Court of Stars
 						groups = {
-							o(252410, {	-- Scrolls, Sigils, and the Nightborne Way
-								i(139782),	-- Wards, Sigils, and the Nightborne Way (QI!)
+							objective(1, {	-- 0/1 Wards, Sigils, and the Nightborne Way
+								providers = {
+									{ "i", 139782 },	-- Wards, Sigils, and the Nightborne Way
+									{ "o", 252410 },	-- Scrolls, Sigils, and the Nightborne Way
+								},
 							}),
 						},
 					}),
@@ -186,6 +237,19 @@ maproot(BROKEN_ISLES, {
 						},
 						provider = { "n", 101080 },	-- Syrana Starweaver
 						coord = { 37.9, 47.3, SURAMAR },
+						groups = {
+							objective(1, {	-- 0/1 Twisted Runebindings
+								provider = { "i", 132751 },	-- Twisted Runebindings
+								coord = { 27.6, 50.6, AZSUNA },
+								cr = 101130,	-- Vizuul the Twisted
+							}),
+							objective(2, {	-- 0/5 Legion Portal Fragment
+								provider = { "i", 132749 },	-- Legion Portal Fragment
+							}),
+							objective(3, {	-- 0/1 Greater Legion Portal Stone
+								provider = { "i", 132750 },	-- Greater Legion Portal Stone
+							}),
+						},
 					}),
 					q(43526, {	-- A True Test
 						sourceQuests = { 40678 },	-- Twisted Power
@@ -209,8 +273,11 @@ maproot(BROKEN_ISLES, {
 						coord = { 62.7, 68.1, STORMHEIM },
 						maps = { 706, 707, 708 },	-- Maw of Souls
 						groups = {
-							o(245849, {	-- The Svalnguard
-								i(132440),	-- The Svalnguard (QI!)
+							objective(2, {	-- 0/1 The Svalnguard
+								providers = {
+									{ "i", 132440 },	-- The Svalnguard
+									{ "o", 245849 },	-- The Svalnguard
+								},
 							}),
 						},
 					}),
@@ -219,6 +286,23 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 100738 },	-- Ashildir
 						coord = { 62.7, 68.1, STORMHEIM },
 						maps = { AZSUNA, HIGHMOUNTAIN },
+						groups = {
+							objective(1, {	-- 0/1 Thunderhorn Flank
+								provider = { "i", 132462 },	-- Thunderhorn Flank
+								coord = { 47.8, 39.6, STORMHEIM },
+								cr = 100838,	-- Thunderhorn
+							}),
+							objective(2, {	-- 0/1 Spinesever's Spine
+								provider = { "i", 132463 },	-- Spinesever's Spine
+								coord = { 39.2, 13.4, HIGHMOUNTAIN },
+								cr = 100841,	-- Spinesever
+							}),
+							objective(3, {	-- 0/1 Leytusk Steak
+								provider = { "i", 132464 },	-- Leytusk Steak
+								coord = { 16.6, 58.4, SURAMAR },
+								cr = 100846,	-- Leytusk
+							}),
+						},
 					}),
 					q(40672, {	-- Neltharion's Lair: Presentation is Key
 						sourceQuest = 40613,	-- Maw of Souls: Retrieving the Svalnguard
@@ -226,12 +310,14 @@ maproot(BROKEN_ISLES, {
 						coord = { 62.7, 68.1, STORMHEIM },
 						maps = { 731 },	-- Neltharion's Lair
 						groups = {
-							o_repeated({	-- Adamantium Casing Scrap
-								i(132744),	-- Adamantium Casing Scrap (QI!)
-								o(245935),	-- Adamantium Casing Scrap
-								o(245936),	-- Adamantium Casing Scrap
-								o(245937),	-- Adamantium Casing Scrap
-								o(245938),	-- Adamantium Casing Scrap
+							objective(1, {	-- 0/4 Adamantium Casing Scrap
+								providers = {
+									{ "i", 132744 },	-- Adamantium Casing Scrap
+									{ "o", 245935 },	-- Adamantium Casing Scrap
+									{ "o", 245936 },	-- Adamantium Casing Scrap
+									{ "o", 245937 },	-- Adamantium Casing Scrap
+									{ "o", 245938 },	-- Adamantium Casing Scrap
+								},
 							}),
 						},
 					}),
@@ -267,18 +353,49 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 101083 },	-- Thalrenus Rivertree
 						coord = { 37.8, 47.3, SURAMAR },
 						maps = { 764, 765, 766, 767, 768, 769, 770, 771, 772 },	-- The Nighthold
+						groups = {
+							objective(1, {	-- 0/1 Trilliax Core
+								provider = { "i", 140196 },	-- Trilliax Core
+								cr = 104288,	-- Trilliax
+							}),
+							objective(2, {	-- 0/1 Millennia Tome
+								provider = { "i", 140197 },	-- Millennia Tome
+								crs = {
+									105297,	-- Elisande <Grand Magistrix>
+									105474,	-- Elisande
+									106643,	-- Elisande <Grand Magistrix>
+								},
+							}),
+						},
 					}),
 					q(43531, {	-- The Nighthold: Into the Nighthold
 						sourceQuest = 43898,	-- Preparing to Move
 						provider = { "n", 111826 },	-- Archmage Kalec
 						coord = { 37.8, 47.4, SURAMAR },
 						maps = { 764, 765, 766, 767, 768, 769, 770, 771, 772 },	-- The Nighthold
+						groups = {
+							objective(1, {	-- 0/8 Nightshard
+								providers = {
+									{ "i", 140199 },	-- Nightshard
+									{ "o", 248513 },	-- Felbound Chest
+								},
+							}),
+						},
 					}),
 					q(43532, {	-- The Nighthold: Darkness Calls
 						sourceQuest = 43898,	-- Preparing to Move
 						provider = { "n", 111826 },	-- Archmage Kalec
 						coord = { 37.8, 47.4, SURAMAR },
 						maps = { 764, 765, 766, 767, 768, 769, 770, 771, 772 },	-- The Nighthold
+						groups = {
+							objective(1, {	-- 0/1 Eye of Gul'dan
+								providers = {
+									{ "i", 140198 },	-- Eye of Gul'dan
+									{ "o", 266483 },	-- Gift of the Nightborne
+								},
+								cr = 111022,	-- The Demon Within
+							}),
+						},
 					}),
 					q(43533, {	-- Balance of Power
 						sourceQuests = {
@@ -399,14 +516,26 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 90417 },	-- Archmage Khadgar
 						coord = { 28.9, 48.4, LEGION_DALARAN },
 						classes = exclude(PALADIN, ALL_CLASSES),
-						groups = { i(140574) },	-- Mysterious Lightbound Object (QI!)
+						groups = {
+							objective(4, {	-- 0/1 Mysterious Lightbound Object
+								provider = { "i", 140574 },	-- Mysterious Lightbound Object
+								coord = { 94.4, 67.0, SURAMAR },
+								cr = 112477,	-- Yorg Murkmouth <King of the Shiny Things>
+							}),
+						},
 					}),
 					q(44257, {	-- A Falling Star (Paladin)
 						sourceQuests = { 42866 },	-- A Sign From The Sky
 						provider = { "n", 90417 },	-- Archmage Khadgar
 						coord = { 28.9, 48.4, LEGION_DALARAN },
 						classes = { PALADIN },
-						groups = { i(140574) },	-- Mysterious Lightbound Object (QI!)
+						groups = {
+							objective(4, {	-- 0/1 Mysterious Lightbound Object
+								provider = { "i", 140574 },	-- Mysterious Lightbound Object
+								coord = { 94.4, 67.0, SURAMAR },
+								cr = 112477,	-- Yorg Murkmouth <King of the Shiny Things>
+							}),
+						},
 					}),
 					q(44004, {	-- Bringer of the Light
 						description = "This quest sends you to a scenario involving The Exodar and Prophet Velen. Before you kill the final boss, make sure to do everything contained within!",
@@ -418,7 +547,9 @@ maproot(BROKEN_ISLES, {
 						coord = { 27.5, 35.8, AEGWYNNS_GALLERY },
 						maps = { 775, 776 },	-- Scenario: In Defense of the Exodar
 						groups = {
-							i(140319),	-- Khadgar's Beacon (QI!)
+							objective(2, {	-- 0/1 Khadgar's Beacon
+								provider = { "i", 140319 },	-- Khadgar's Beacon
+							}),
 							--
 							i(140614),	-- Amice of Steadfast Allies
 							i(140616),	-- Annihilator's Mantle
@@ -444,6 +575,10 @@ maproot(BROKEN_ISLES, {
 								provider = { "n", 110695 },	-- Farseer Nobundo
 								coord = { 44.9, 9.3, 775 },	-- The Exodar
 								groups = {
+									objective(5, {	-- 0/1 Karzak the Impaler slain
+										provider = { "n", 110781 },	-- Karzak the Impaler
+										coord = { 44.8, 9.2, THE_EXODAR },
+									}),
 									i(140608),	-- Boots of the Broken
 									i(140604),	-- Britches of Elemental Protection
 									i(140606),	-- Earth-Crushing Sabatons
@@ -461,7 +596,7 @@ maproot(BROKEN_ISLES, {
 						sourceQuest = 44004,	-- Bringer of the Light
 						provider = { "n", 90417 },	-- Archmage Khadgar
 						coord = { 28.7, 48.5, LEGION_DALARAN },
-						groups = { i(140763) },	-- Light's Heart (QI!)
+						qi = 140763,	-- Light's Heart (PQI!)
 					}),
 					q(44337, {	-- Goddess Watch Over You
 						description = "There are two versions of this quest: One for players that have already finished the quest chain to recover the Tears of Elune and one for those that haven't yet.\n\nThis one is for players that have.",
@@ -481,7 +616,11 @@ maproot(BROKEN_ISLES, {
 						},
 						provider = { "n", 90417 },	-- Archmage Khadgar
 						coord = { 28.9, 48.4, LEGION_DALARAN },
-						groups = { i(141351) },	-- Tear of Elune (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Uncover the Secrets of Light's Heart
+								provider = { "i", 141351 },	-- Tear of Elune
+							}),
+						},
 					}),
 					q(44464, {	-- Awakenings
 						sourceQuest = 44448,	-- In the House of Light and Shadow
@@ -506,6 +645,11 @@ maproot(BROKEN_ISLES, {
 									113829,	-- Captain Jarod Shadowsong
 								},
 								coord = { 38.7, 53.1, 793 },	-- Scenario: Black Rook Hold
+								groups = {
+									objective(1, {	-- 0/1 Lothros slain
+										provider = { "n", 113786 },	-- Lothros
+									}),
+								},
 							}),
 							q(44415, {	-- The Red Axe
 								description = "This quest can only be completed while in the Ravencrest's Legacy scenario.",
@@ -516,6 +660,11 @@ maproot(BROKEN_ISLES, {
 									113829,	-- Captain Jarod Shadowsong
 								},
 								coord = { 40.4, 53.0, 793 },	-- Scenario: Black Rook Hold
+								groups = {
+									objective(1, {	-- 0/3 Unstable Portals closed
+										provider = { "n", 113824 },	-- Unstable Portal
+									}),
+								},
 							}),
 							q(44416, {	-- Hunter of Night
 								description = "This quest can only be completed while in the Ravencrest's Legacy scenario.",
@@ -524,6 +673,9 @@ maproot(BROKEN_ISLES, {
 								provider = { "n", 113355 },	-- Broxigar the Red
 								coord = { 43.8, 50.3, 793 },	-- Scenario: Black Rook Hold
 								groups = {
+									objective(1, {	-- 0/1 Malvingeroth slain
+										provider = { "n", 113825 },	-- Malvingeroth <Hunter of Night>
+									}),
 									i(139932),	-- Belt of Shadowsong
 									i(140002),	-- Broxigar's Girdle
 									i(139902),	-- Defiler's Cord
@@ -544,12 +696,20 @@ maproot(BROKEN_ISLES, {
 					q(44480, {	-- In My Father's House
 						sourceQuest = 44479,	-- Ravencrest's Legacy
 						provider = { "n", 113857 },	-- Light's Heart
-						groups = { i(249230, { timeline = { ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END }}) },	-- Temple of Zin-Malor Scroll (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Witness Illidan's Resilience
+								provider = { "i", 249230 },	-- Temple of Zin-Malor Scroll
+							}),
+							i(249230, { timeline = { ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END }}),	-- Temple of Zin-Malor Scroll (QI!)
+						},
 					}),
 					q(44496, {	-- Destiny Unfulfilled
 						description = "There are three versions of this quest: One for Demon Hunters, one for players that have defeated Illidan in the Black Temple, and one for players that haven't.\n\nThis one is for players that haven't killed him.",
 						sourceQuest = 44480,	-- In My Father's House
 						groups = {
+							objective(1, {	-- 0/1 Experience True Betrayal
+								provider = { "i", 249229 },	-- Black Temple Scroll
+							}),
 							i(249229, { timeline = { ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END }}),	-- Black Temple Scroll (QI!)
 							i(121745),	-- Helm of the Betrayed
 							i(139909),	-- Illidari High Lord's Cowl
@@ -563,6 +723,9 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 113857 },	-- Light's Heart
 						classes = { HUNTER, DEMONHUNTER },
 						groups = {
+							objective(1, {	-- 0/1 Experience True Betrayal
+								provider = { "i", 249229 },	-- Black Temple Scroll
+							}),
 							i(249229, { timeline = { ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END }}),	-- Black Temple Scroll (QI!)
 							i(121745),	-- Helm of the Betrayed
 							i(139909),	-- Illidari High Lord's Cowl
@@ -575,6 +738,9 @@ maproot(BROKEN_ISLES, {
 						sourceQuest = 44480,	-- In My Father's House
 						provider = { "n", 113857 },	-- Light's Heart
 						groups = {
+							objective(1, {	-- 0/1 Experience True Betrayal
+								provider = { "i", 249229 },	-- Black Temple Scroll
+							}),
 							i(249229, { timeline = { ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END }}),	-- Black Temple Scroll (QI!)
 							i(121745),	-- Helm of the Betrayed
 							i(139909),	-- Illidari High Lord's Cowl
@@ -606,8 +772,14 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 89398 },	-- Allari the Souleater <Illidari>
 						coord = { 43.3, 43.2, AZSUNA },
 						maps = { 703, 704, 705 },	-- Halls of Valor
+						qi = 143661,	-- Soul Prism of the Illidari (PQI!)
 						groups = {
-							i(143661),	-- Soul Prism of the Illidari (QI!)
+							objective(1, {	-- 0/1 Helya slain
+								provider = { "n", 114537 },	-- Helya
+							}),
+							objective(2, {	-- 0/1 Illidan Stormrage's Soul claimed
+								provider = { "n", 116697 },	-- Illidan Stormrage
+							}),
 							i(139988),	-- Blazing Purpose Mantle
 							i(140021),	-- Crusader's Inferno Pauldrons
 							i(139941),	-- Gloves of the Shadow's Return
@@ -634,11 +806,25 @@ maproot(BROKEN_ISLES, {
 					}),
 					q(41368, {	-- Lost Mail
 						description = "To get this quest, you must find a small envelope near a mailbox in Broken Isles Dalaran. It can spawn in multiple places and has a long respawn timer. If you don't want to wait, you can try to find Lost Mail for sale on the Auction House.",
-						provider = { "i", 134859 },	-- Lost Mail (QS!)
+						qs = 134859,	-- Lost Mail (QS!)
+						groups = {
+							objective(1, {	-- 0/1 Lost Mail
+								providers = {
+									{ "i", 134859 },	-- Lost Mail
+									{ "o", 247797 },	-- Lost Mail
+								},
+								coord = { 38.6, 48.6, LEGION_DALARAN },
+							}),
+						},
 					}),
 					q(41411, {	-- Lost Mail
 						description = "If you don't want to camp out to start the questline, you can try to find Lost Mail for sale on the Auction House. (Players who complete the questline will get a piece of mail that can be traded or sold.)",
-						provider = { "i", 135479 },	-- Lost Mail (QS!)
+						qs = 135479,	-- Lost Mail (QS!)
+						groups = {
+							objective(1, {	-- 0/1 Lost Mail
+								provider = { "i", 135479 },	-- Lost Mail
+							}),
+						},
 					}),
 					q(46278, {	-- Return to Sender
 						description = "After turning in the Lost Mail to Madam Goya in the Underbelly, you'll receive a letter from the Postmaster instructing you to report for duty!  Use the Mail Tube at the coordinates provided to head down to the mail room.",
@@ -656,15 +842,24 @@ maproot(BROKEN_ISLES, {
 						qg = 103976,	-- The Postmaster
 						coord = { 38.6, 40.8, LEGION_DALARAN },
 						maps = { 701 },	-- Icecrown Citadel (scenario version)
-						qi = 134857,	-- Invincible's Reins (QI!)
+						groups = {
+							objective(2, {	-- 0/1 Invincible's Reins
+								provider = { "i", 134857 },	-- Invincible's Reins
+							}),
+							objective(3, {	-- 0/1 Nexus-Lord Ashaal slain
+								provider = { "n", 132999 },	-- Nexus-Lord Ashaal
+							}),
+						},
 					}),
 					q(41394, {	-- Service with a Smile
 						sourceQuest = 41367,	-- Priority Delivery
 						qg = 52562,	-- Johnny Awesome
 						coord = { 68.6, 73.1, FERALAS },
-						qis = {
-							135464,	-- Bulging Sack of Gold (QI!)
-							135463,	-- Invincible's Reins (QI!)
+						qi = 135463,	-- Invincible's Reins (PQI!)
+						groups = {
+							objective(1, {	-- 0/1 Bulging Sack of Gold
+								provider = { "i", 135464 },	-- Bulging Sack of Gold
+							}),
 						},
 					}),
 					q(41395, {	-- Due Reward

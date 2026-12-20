@@ -1247,13 +1247,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				races = HORDE_ONLY,
 			}),
 			q(24745, {	-- Something is in the Air (and it Ain't Love) (A)
-				provider = { "i", 50320 },	-- Faded Lovely Greeting Card (A)
+				qs = 50320,	-- Faded Lovely Greeting Card (A) (QS!)
 				timeline = { ADDED_3_3_2, REMOVED_10_2_5 },
 				maps = { SHADOWFANG_KEEP },
 				races = ALLIANCE_ONLY,
 			}),
 			q(14483, {	-- Something is in the Air (and it Ain't Love) (H)
-				provider = { "i", 49641 },	-- Faded Lovely Greeting Card (H)
+				qs = 49641,	-- Faded Lovely Greeting Card (H) (QS!)
 				timeline = { ADDED_3_3_2, REMOVED_10_2_5 },
 				maps = { SHADOWFANG_KEEP },
 				races = HORDE_ONLY,

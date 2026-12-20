@@ -70,6 +70,12 @@ root(ROOTS.ExpansionFeatures,
 						ADDED_6_0_2,
 						REMOVED_7_0_3,
 					},
+					groups = {
+						objective(1, {	-- 0/1 Pure Solium Band
+							provider = { "i", 114780 },	-- Pure Solium Band
+							cr = 76266,	-- High Sage Viryx
+						}),
+					},
 				}),
 				q(35989, {	-- Khadgar's Task
 					sourceQuest = 36157,	-- Spires of the Betrayer
@@ -96,6 +102,12 @@ root(ROOTS.ExpansionFeatures,
 						ADDED_6_0_2,
 						REMOVED_7_0_3,
 					},
+					groups = {
+						objective(1, {	-- 0/1 Core of Flame
+							provider = { "i", 113682 },	-- Core of Flame
+							cr = 74790,	-- Gug'rokk <Bloodmaul Slave Traders>
+						}),
+					},
 				}),
 				q(35991, {	-- Core of Iron
 					sourceQuest = 35989,	-- Khadgar's Task
@@ -105,6 +117,14 @@ root(ROOTS.ExpansionFeatures,
 						ADDED_6_0_2,
 						REMOVED_7_0_3,
 					},
+					groups = {
+						objective(1, {	-- 0/1 Core of Iron
+							providers = {
+								{ "i", 114107 },	-- Core of Iron
+								{ "o", 233775 },	-- Engine Access
+							},
+						}),
+					},
 				}),
 				q(35992, {	-- Core of Life
 					sourceQuest = 35989,	-- Khadgar's Task
@@ -113,6 +133,12 @@ root(ROOTS.ExpansionFeatures,
 					timeline = {
 						ADDED_6_0_2,
 						REMOVED_7_0_3,
+					},
+					groups = {
+						objective(1, {	-- 0/1 Core of Life
+							provider = { "i", 114138 },	-- Core of Life
+							cr = 83846,	-- Yalnu
+						}),
 					},
 				}),
 				q(36158, {	-- Draenor's Secret Power
@@ -136,6 +162,15 @@ root(ROOTS.ExpansionFeatures,
 					timeline = {
 						ADDED_6_0_2,
 						REMOVED_7_0_3,
+					},
+					groups = {
+						objective(1, {	-- 0/1 Corrupted Blood of Teron'gor
+							providers = {
+								{ "i", 114240 },	-- Corrupted Blood of Teron'gor
+								{ "o", 237542 },	-- Corrupted Blood
+							},
+							cr = 77734,	-- Teron'gor <Shadow Council>
+						}),
 					},
 				}),
 				q(35994, {	-- Eyes of the Archmage
@@ -177,6 +212,9 @@ root(ROOTS.ExpansionFeatures,
 						REMOVED_7_0_3,
 					},
 					groups = {
+						objective(1, {	-- 0/1 Spirit of Kairozdormu slain
+							provider = { "n", 89324 },	-- Spirit of Kairozdormu
+						}),
 						un(REMOVED_FROM_GAME, ach(9640)),	-- Chapter I: Call of the Archmage
 					},
 				}),
@@ -209,6 +247,14 @@ root(ROOTS.ExpansionFeatures,
 						REMOVED_7_0_3,
 					},
 					groups = {
+						objective(1, {	-- 0/1 Felbreaker's Tome
+							provider = { "i", 115288 },	-- Felbreaker's Tome
+							cr = 79015,	-- Ko'ragh <Breaker of Magic>
+						}),
+						objective(2, {	-- 0/1 Sigil of the Sorcerer King
+							provider = { "i", 115289 },	-- Sigil of the Sorcerer King
+							cr = 77428,	-- Imperator Mar'gok <Sorcerer King>
+						}),
 						i(115288, {	-- Felbreaker's Tome (QI!)
 							cr = 79015,	-- Ko'ragh <Breaker of Magic>
 						}),
@@ -319,6 +365,12 @@ root(ROOTS.ExpansionFeatures,
 						REMOVED_7_0_3,
 					},
 					groups = {
+						objective(1, {	-- 0/3 Elemental Tablet
+							provider = { "i", 115509 },	-- Elemental Tablet
+						}),
+						objective(2, {	-- 0/1 Elemental Rune
+							provider = { "i", 115510 },	-- Elemental Rune
+						}),
 						un(REMOVED_FROM_GAME, ach(9642, { crit(26488) }) ),	-- Chapter III: The Foundry Falls
 					},
 				}),
@@ -330,6 +382,15 @@ root(ROOTS.ExpansionFeatures,
 						ADDED_6_0_3_LAUNCH,
 						REMOVED_7_0_3,
 					},
+					groups = {
+						objective(1, {	-- 0/1 Heart of the Fury
+							provider = { "i", 115479 },	-- Heart of the Fury
+							crs = {
+								76806,	-- Heart of the Mountain
+								76809,	-- Foreman Feldspar
+							},
+						}),
+					},
 				}),
 				q(36010, {	-- Flamebender's Tome
 					sourceQuest = 36007,	-- Touch of the Kirin-Tor
@@ -339,6 +400,15 @@ root(ROOTS.ExpansionFeatures,
 						ADDED_6_0_3_LAUNCH,
 						REMOVED_7_0_3,
 					},
+					groups = {
+						objective(1, {	-- 0/1 Flamebender's Tome
+							provider = { "i", 115493 },	-- Flamebender's Tome
+							crs = {
+								76814,	-- Flamebender Ka'graz <Shaman of the Burning Blade>
+								88624,	-- Winter Veil Flamebender Ka'graz
+							},
+						}),
+					},
 				}),
 				q(36012, {	-- Reverse Piracy
 					sourceQuest = 36007,	-- Touch of the Kirin-Tor
@@ -347,6 +417,14 @@ root(ROOTS.ExpansionFeatures,
 					timeline = {
 						ADDED_6_0_3_LAUNCH,
 						REMOVED_7_0_3,
+					},
+					groups = {
+						objective(1, {	-- 0/1 Draenic Thaumaturgical Orb
+							providers = {
+								{ "i", 115494 },	-- Draenic Thaumaturgical Orb
+								{ "o", 234745 },	-- Stolen Sha'tari Vault
+							},
+						}),
 					},
 				}),
 				q(40237, {	-- Work Work Stoppage
@@ -377,6 +455,10 @@ root(ROOTS.ExpansionFeatures,
 						REMOVED_7_0_3,
 					},
 					groups = {
+						objective(1, {	-- 0/1 Blackhand's Severed Arm
+							provider = { "i", 115523 },	-- Blackhand's Severed Arm
+							cr = 77325,	-- Blackhand <Warlord of the Blackrock>
+						}),
 						un(REMOVED_FROM_GAME, ach(9642, { crit(26487) }) ),	-- Chapter III: The Foundry Falls
 					},
 				}),
@@ -449,6 +531,16 @@ root(ROOTS.ExpansionFeatures,
 						ADDED_6_1_0,
 						REMOVED_7_0_3,
 					},
+					groups = {
+						objective(1, {	-- 0/15 Shadow Council Members Slain
+							providers = {
+								{ "n", 88663 },	-- Dark Enforcer <Shadow Council>
+								{ "n", 88664 },	-- Shadow Council Ritualist <Shadow Council>
+								{ "n", 88667 },	-- Unblinking Watcher <Shadow Council>
+								{ "n", 90549 },	-- Dentarg <The Dominator>
+							},
+						}),
+					},
 				}),
 				q(37834, {	-- Orb of Dominion
 					sourceQuest = 36017,	-- Prisoner of the Mind
@@ -457,6 +549,14 @@ root(ROOTS.ExpansionFeatures,
 					timeline = {
 						ADDED_6_1_0,
 						REMOVED_7_0_3,
+					},
+					groups = {
+						objective(2, {	-- 0/1 Orb of Dominion
+							providers = {
+								{ "i", 122155 },	-- Orb of Dominion
+								{ "o", 240124 },	-- Orb of Dominion
+							},
+						}),
 					},
 				}),
 				q(37836, {	-- Breaking Badness
@@ -484,6 +584,14 @@ root(ROOTS.ExpansionFeatures,
 					timeline = {
 						ADDED_6_1_0,
 						REMOVED_7_0_3,
+					},
+					groups = {
+						objective(2, {	-- 0/1 Locate Iron Horde Intel
+							provider = { "o", 239978 },	-- Iron Horde Missives
+						}),
+						objective(3, {	-- 0/1 Spy on Gul'dan
+							provider = { "o", 240010 },	-- Convenient Hiding Spot
+						}),
 					},
 				}),
 				q(37838, {	-- My Garona
@@ -544,6 +652,9 @@ root(ROOTS.ExpansionFeatures,
 						REMOVED_7_0_3,
 					},
 					groups = {
+						objective(1, {	-- 0/1 Draenic Sea Chart
+							provider = { "i", 128693 },	-- Draenic Sea Chart
+						}),
 						un(REMOVED_FROM_GAME, i(128693)),	-- Draenic Sea Chart
 					},
 				}),
@@ -562,6 +673,11 @@ root(ROOTS.ExpansionFeatures,
 						ADDED_6_2_0,
 						REMOVED_7_0_3,
 					},
+					groups = {
+						objective(1, {	-- 0/33 Tome of Chaos
+							provider = { "i", 127115 },	-- Tome of Chaos
+						}),
+					},
 				}),
 				q(39003, {	-- Cooking the Books
 					sourceQuest = 39000,	-- We Don't Need No Library Card
@@ -573,6 +689,12 @@ root(ROOTS.ExpansionFeatures,
 					timeline = {
 						ADDED_6_2_0,
 						REMOVED_7_0_3,
+					},
+					groups = {
+						objective(3, {	-- 0/1 Confront Cordana
+							provider = { "n", 94054 },	-- Cordana Felsong <Warden>
+							coord = { 85.2, 31.6, TALADOR },
+						}),
 					},
 				}),
 				q(37839, {	-- Light Be With You

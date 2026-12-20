@@ -51,10 +51,8 @@ maproot(KALIMDOR, MULGORE, {
 						},
 					}),
 					q(24857, {	-- Attack on Camp Narache
-						providers = {
-							{ "o", 3076 },	-- Dirt-stained Map
-							{ "i", 4850 },	-- Bristleback Attack Plans
-						},
+						provider = { "o", 3076 },	-- Dirt-stained Map
+						qi = 4850,	-- Bristleback Attack Plans (PQI!)
 						coord = { 63.3, 82.6, MULGORE },
 						timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 						races = HORDE_ONLY,
@@ -68,8 +66,8 @@ maproot(KALIMDOR, MULGORE, {
 						providers = {
 							{ "i", 4851 },	-- Dirt-stained Map
 							{ "o", 3076 },	-- Dirt-stained Map
-							{ "i", 4850 },	-- Bristleback Attack Plans
 						},
+						qi = 4850,	-- Bristleback Attack Plans (PQI!)
 						coord = { 63.3, 82.6, MULGORE },
 						timeline = { REMOVED_3_3_0 },
 						races = HORDE_ONLY,
@@ -146,6 +144,7 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_5_0_4, REMOVED_7_0_3 },
 						races = { TAUREN },
 						classes = { MONK },
+						qi = 85203,	-- Calligraphed Note (PQI!)
 					}),
 					q(27015, {	-- Consecrated Note
 						qg = 44927,	-- Rohaku Stonehoof
@@ -159,6 +158,7 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 						races = { TAUREN },
 						classes = { PALADIN },
+						qi = 60752,	-- Consecrated Note (PQI!)
 					}),
 					q(1462, {	-- Earth Sapta
 						sourceQuest = 1519,	-- Call of Earth (1/3)
@@ -208,7 +208,7 @@ maproot(KALIMDOR, MULGORE, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
-						groups = { i(49539) },	-- Adana's Torch (QI!)
+						qi = 49539,	-- Adana's Torch (PQI!)
 					}),
 					q(14458, {	-- Go to Adana
 						sourceQuest = 24852,	-- Our Tribe, Imprisoned
@@ -235,6 +235,7 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 						races = { TAUREN },
 						classes = { PRIEST },
+						qi = 60751,	-- Hallowed Note (PQI!)
 					}),
 					q(27066, {	-- Healing in a Flash [Cata] / Learning the Word [MoP+] (Tauren)
 						sourceQuest = 27014,	-- Hallowed Note
@@ -258,7 +259,12 @@ maproot(KALIMDOR, MULGORE, {
 						},
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
-						groups = { i(50465) },	-- Water Pitcher (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Offering Placed
+								provider = { "i", 50465 },	-- Water Pitcher
+							}),
+							i(50465),	-- Water Pitcher (QI!)
+						},
 					}),
 					q(24852, {	-- Our Tribe, Imprisoned
 						sourceQuest = 14452,	-- Rite of Strength
@@ -273,6 +279,10 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/4 Braves Freed
+								provider = { "o", 202112 },	-- Quilboar Cage
+								coord = { 52.1, 80.2, MULGORE },
+							}),
 							i(57198),	-- Red Cloud Gloves
 							i(131867, {	-- Red Cloud Handwraps
 								timeline = { ADDED_7_0_3 },
@@ -317,7 +327,10 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
-							i(49535),	-- Stolen Rifle (QI!)
+							objective(1, {	-- 0/7 Stolen Rifle
+								provider = { "i", 49535 },	-- Stolen Rifle
+								cr = 36708,	-- Bristleback Gun Thief
+							}),
 							--
 							i(57201),	-- Robes of the Sun
 							i(57218),	-- Rabbit Chaser's Leggings
@@ -343,7 +356,10 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
-							i(50473),	-- Mane of Thornmantle (QI!)
+							objective(1, {	-- 0/1 Mane of Thornmantle
+								provider = { "i", 50473 },	-- Mane of Thornmantle
+								cr = 36712,	-- Chief Squealer Thornmantle
+							}),
 							--
 							i(57203),	-- Slippers of High Honor
 							i(57220),	-- Sunwalker's Belt
@@ -366,6 +382,11 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/6 Bristleback Invaders slain
+								providers = {
+									{ "n", 36943 },	-- Bristleback Invader
+								},
+							}),
 							i(57199),	-- Sun Bleached Bracer
 							i(131868, {	-- Sun Bleached Armbands
 								timeline = { ADDED_7_0_3 },
@@ -487,6 +508,9 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/7 Bristleback Thorncaller slain
+								provider = { "n", 36697 },	-- Bristleback Thorncaller
+							}),
 							i(57232),	-- Thorn-Proof Wristguard
 							i(57200),	-- Thorncaller Trousers
 							i(57217),	-- Thorned Cinch
@@ -511,6 +535,10 @@ maproot(KALIMDOR, MULGORE, {
 						timeline = { ADDED_4_0_3 },
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/10 Armored Battleboar slain
+								provider = { "n", 36696 },	-- Armored Battleboar
+								coord = { 45.2, 88.8, MULGORE },
+							}),
 							i(57202),	-- Scarred Battleboar Chest
 							i(131869, {	-- Scarred Battleboar Breastplate
 								timeline = { ADDED_7_0_3 },
@@ -930,7 +958,7 @@ maproot(KALIMDOR, MULGORE, {
 			}),
 			q(14087, {	-- Learn to Ride in Mulgore
 				description = "The pamphlet that starts this quest is sent to Tauren in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46884 },	-- Riding Training Pamphlet
+				qs = 46884,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { TAUREN },
 				lockCriteria = { 1,
@@ -1514,7 +1542,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 				races = HORDE_ONLY,
 				lvl = lvlsquish(5, 5, 1),
-				groups = { i(4834) },	-- Venture Co. Documents (QI!)
+				qi = 4834,	-- Venture Co. Documents (PQI!)
 			}),
 			q(14491, {	-- The Restless Earth
 				sourceQuest = 14438,	-- Sharing the Land
@@ -1567,6 +1595,9 @@ maproot(KALIMDOR, MULGORE, {
 				timeline = { ADDED_4_0_3 },
 				races = { TAUREN },
 				groups = {
+					objective(1, {	-- 0/1 Well Cleansed
+						provider = { "i", 5415 },	-- Thunderhorn Cleansing Totem
+					}),
 					i(5415),	-- Thunderhorn Cleansing Totem (QI!)
 					i(57235),	-- Bloodhoof War Shield
 					i(57226),	-- Touch of Dawn
@@ -1670,6 +1701,9 @@ maproot(KALIMDOR, MULGORE, {
 				timeline = { ADDED_4_0_3 },
 				races = { TAUREN },
 				groups = {
+					objective(1, {	-- 0/1 Cleanse the Wildmane Well
+						provider = { "i", 5416 },	-- Wildmane Cleansing Totem
+					}),
 					i(5416),	-- Wildmane Cleansing Totem (QI!)
 					i(57238),	-- Cliff Running Boots
 					i(57229),	-- Duskwatcher's Leggings
@@ -1730,6 +1764,9 @@ maproot(KALIMDOR, MULGORE, {
 				timeline = { ADDED_4_0_3 },
 				races = { TAUREN },
 				groups = {
+					objective(1, {	-- 0/1 Well Cleansed
+						provider = { "i", 5411 },	-- Winterhoof Cleansing Totem
+					}),
 					i(5411),	-- Winterhoof Cleansing Totem (QI!)
 					i(57221),	-- Legs of the Long Day
 					i(57205),	-- Plains Hunter Guards

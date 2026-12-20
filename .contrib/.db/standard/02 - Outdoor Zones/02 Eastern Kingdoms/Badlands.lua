@@ -286,7 +286,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 					objective(1, {	-- 0/1 Ambassador Infernus' Bracer
 						provider = { "i", 4621 },	-- Ambassador Infernus' Bracer
 						coord = { 42.1, 28.9, BADLANDS },
-						qg = 2745,	-- Ambassador Infernus
+						cr = 2745,	-- Ambassador Infernus
 					}),
 					i(4987),	-- Dwarf Captain's Sword
 				},
@@ -425,6 +425,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Sign of the Earth
 						provider = { "i", 4640 },	-- Sign of the Earth
+						cr = 2944,	-- Boss Tho'grun
 					}),
 				},
 			}),
@@ -438,9 +439,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Blacklash's Bindings
 						provider = { "i", 4615 },	-- Blacklash's Bindings
+						cr = 2757,	-- Blacklash
 					}),
 					objective(2, {	-- 0/1 Chains of Hematus
 						provider = { "i", 4645 },	-- Chains of Hematus
+						cr = 2759,	-- Hematus
 					}),
 					i(11193),	-- Blazewind Breastplate
 					i(11196),	-- Mindburst Medallion
@@ -577,19 +580,20 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			q(737, {	-- Forbidden Knowledge
 				allianceQuestData = {
 					qg = 2786,	-- Gerrig Bonegrip
-					qi = 4647,	-- Yagyin's Digest (QI!)
 					sourceQuest = 735,	-- The Star, the Hand and the Heart [A]
 					coord = { 50.8, 5.6, IRONFORGE },
 				},
 				hordeQuestData = {
 					qg = 2934,	-- Keeper Bel'dugur
-					qi = 4647,	-- Yagyin's Digest (QI!)
 					sourceQuest = 736,	-- The Star, the Hand and the Heart [H]
 					coord = { 53.7, 54.5, UNDERCITY },
 				},
 				timeline = { REMOVED_4_0_3 },
 				lvl = 30,
-				groups = { i(4984) },	-- Skull of Impending Doom
+				qi = 4647,	-- Yagyin's Digest (PQI!)
+				groups = {
+					i(4984),	-- Skull of Impending Doom
+				},
 			}),
 			q(27878, {	-- Forcible Acquisition
 				qg = 46758,	-- Aoren Sunglow
@@ -918,13 +922,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			}),
 			q(27794, {	-- Return to Blam (A)
 				sourceQuest = 27912,	-- The Titans' Trove
-				providers = {
-					{ "o", 206374 },	-- Trove of the Watchers
-					{ "i",  62497 },	-- Eye of the Watchers
-				},
+				provider = { "o", 206374 },	-- Trove of the Watchers
 				coord = { 50.3, 53.3, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 62497,	-- Eye of the Watchers (PQI!)
 				groups = {
 					i(63176),	-- Well Cushioned Boots
 					i(63175),	-- Hieronymus' Belt
@@ -936,13 +938,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			}),
 			q(27888, {	-- Return to Blam (H)
 				sourceQuest = 27913,	-- The Titans' Trove
-				providers = {
-					{ "o", 206374 },	-- Trove of the Watchers
-					{ "i",  62497 },	-- Eye of the Watchers
-				},
+				provider = { "o", 206374 },	-- Trove of the Watchers
 				coord = { 50.2, 53.2, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 62497,	-- Eye of the Watchers (PQI!)
 				groups = {
 					i(63179),	-- Well Cushioned Boots
 					i(63178),	-- Hieronymus' Belt
@@ -954,6 +954,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 46654,	-- Rhea
 				coord = { 66.4, 55.5, BADLANDS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/1 Discover Rhea's true identity
+						provider = { "n", 46654 },	-- Rhea
+						coord = { 66.4, 55.4, BADLANDS },
+					}),
+				},
 			}),
 			q(27858, {	-- Rheastrasza's Gift (A)
 				sourceQuest = 27832,	-- The Hidden Clutch
@@ -961,6 +967,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 16.0, 33.4, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Wait for Rhea to retrieve the egg
+						provider = { "n", 46654 },	-- Rhea
+						coord = { 66.4, 55.4, BADLANDS },
+					}),
+				},
 			}),
 			q(27898, {	-- Rheastrasza's Gift (H)
 				sourceQuest = 27897,	-- The Hidden Clutch
@@ -968,6 +980,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 15.9, 33.3, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Wait for Rhea to retrieve the egg
+						provider = { "n", 46654 },	-- Rhea
+						coord = { 66.4, 55.4, BADLANDS },
+					}),
+				},
 			}),
 			q(733, {	-- Scrounging
 				sourceQuest = 718,	-- Mirages
@@ -1270,6 +1288,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 47.9, 50.9, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sentinel's Game Completed
+						provider = { "n", 46398 },	-- Sentinel's Pawn
+					}),
+				},
 			}),
 			q(27886, {	-- The Sentinel's Game (H)
 				sourceQuest = 27884,	-- The Sentinel's Pawn
@@ -1277,6 +1300,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 47.9, 50.9, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sentinel's Game Completed
+						provider = { "n", 46398 },	-- Sentinel's Pawn
+					}),
+				},
 			}),
 			q(27797, {	-- The Sentinel's Pawn (A)
 				sourceQuest = 27792,	-- All's Fair in Love, War, and Archaeology
@@ -1289,10 +1317,14 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			q(27884, {	-- The Sentinel's Pawn (H)
 				sourceQuest = 27882,	-- It's Not About History, It's About Power
 				qg = 46757,	-- High Examiner Tae'thelan Bloodwatcher
-				qi = 62490,	-- Sentinel's Pawn
 				coord = { 52.0, 51.2, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sentinel's Pawn
+						provider = { "i", 62490 },	-- Sentinel's Pawn
+					}),
+				},
 			}),
 			{	-- The Sorrow and the Fury
 				qg = 46654,	-- Rhea
@@ -1591,6 +1623,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Sign of the Earth
 						provider = { "i", 4640 },	-- Sign of the Earth
+						cr = 2944,	-- Boss Tho'grun
 					}),
 				},
 			}),
@@ -1604,9 +1637,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Blacklash's Bindings
 						provider = { "i", 4615 },	-- Blacklash's Bindings
+						cr = 2757,	-- Blacklash
 					}),
 					objective(2, {	-- 0/1 Chains of Hematus
 						provider = { "i", 4645 },	-- Chains of Hematus
+						cr = 2759,	-- Hematus
 					}),
 					i(11193),	-- Blazewind Breastplate
 					i(11194),	-- Prismscale Hauberk

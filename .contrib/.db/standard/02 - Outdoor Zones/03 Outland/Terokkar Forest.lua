@@ -498,12 +498,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10913, {	-- An Improper Burial	-- aa
 					qg = 22446,	-- Commander Ra'vaj
 					coord = { 31.0, 76.1, TEROKKAR_FOREST },
+					qi = 31769,	-- Sha'tari Torch (PQI!)
 				}),
 				q(10013, {	-- An Unseen Hand
 					sourceQuest = 10000,	-- An Unwelcome Presence
 					provider = { "o", 182549 },	-- Fel Orc Plans
 					coord = { 67.9, 53.5, TEROKKAR_FOREST },
 					races = HORDE_ONLY,
+					qi = 25765,	-- Fel Orc Plans (PQI!)
 				}),
 				q(10000, {	-- An Unwelcome Presence
 					qg = 18383,	-- Kurgatok
@@ -597,7 +599,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 44.3, 26.3, TEROKKAR_FOREST },
 				}),
 				q(10880, {	-- Cabal Orders	-- aa
-					provider = { "i", 31707 },	-- Cabal Orders
+					qs = 31707,	-- Cabal Orders (QS!)
 					crs = {
 						21661,	-- Cabal Skirmisher
 						21902,	-- Cabal Spell-Weaver
@@ -678,6 +680,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					provider = { "o", 182549 },	-- Fel Orc Plans
 					coord = { 67.9, 53.5, TEROKKAR_FOREST },
 					races = ALLIANCE_ONLY,
+					qi = 25765,	-- Fel Orc Plans (PQI!)
 				}),
 				q(10920, {	-- For the Fallen
 					qg = 22462,	-- Vindicator Haylen
@@ -852,6 +855,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10849,	-- Seek Out Kirrik
 					qg = 22365,	-- Ethan
 					coord = { 37.7, 51.3, TEROKKAR_FOREST },
+					groups = {
+						objective(2, {	-- 0/4 Veil Skith Prison Key
+							provider = { "i", 31655 },	-- Veil Skith Prison Key
+							crs = {
+								18452,	-- Skithian Dreadhawk
+								18453,	-- Skithian Windripper
+								18541,	-- Urdak
+								18685,	-- Okrek
+							},
+						}),
+					},
 				}),
 				q(9993, {	-- Olemba Seed Oil
 					sourceQuests = {
@@ -940,6 +954,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10847,	-- The Eyes of Skettis
 					qg = 22292,	-- Rilak the Redeemed
 					coord = { 52.5, 21.0, SHATTRATH_CITY },
+					qi = 31662,	-- Rilak's Missive (PQI!)
 				}),
 				q(10898, {	-- Skywing	-- aa
 					qg = 22424,	-- Skywing
@@ -1169,6 +1184,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 69.6, 44.6, TEROKKAR_FOREST },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 The Final Code
+							provider = { "i", 29912 },	-- The Final Code
+							crs = {
+								1410,	-- Firewing Bloodwarder
+								18554,	-- Sharth Voldoun
+							},
+						}),
 						i(31784),	-- Ancient Terokkar Hood
 						i(31783),	-- Bloodfire Leggings
 						i(31785),	-- Edge of Inevitability
@@ -1181,6 +1203,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 63.2, 42.3, TEROKKAR_FOREST },
 					races = HORDE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 The Final Code
+							provider = { "i", 29912 },	-- The Final Code
+							crs = {
+								1410,	-- Firewing Bloodwarder
+								18554,	-- Sharth Voldoun
+							},
+						}),
 						i(31784),	-- Ancient Terokkar Hood
 						i(31783),	-- Bloodfire Leggings
 						i(31785),	-- Edge of Inevitability
@@ -1466,6 +1495,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10849,	-- Seek Out Kirrik
 					qg = 22272,	-- Kirrik the Awakened
 					coord = { 37.6, 51.6, TEROKKAR_FOREST },
+					groups = {
+						objective(1, {	-- 0/1 Attempt to purify the Darkstone of Terrok
+							provider = { "i", 31610 },	-- Rod of Purification
+						}),
+					},
 				}),
 				q(10842, {	-- Vengeful Souls
 					-- sourceQuest = 10852,	-- Missing Friends
@@ -1523,6 +1557,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					provider = { "o", 182588 },	-- Wanted Poster
 					coord = { 49.8, 45.3, TEROKKAR_FOREST },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/20 Bonelasher slain
+							provider = { "n", 18470 },	-- Bonelasher
+							coord = { 48.4, 59.4, TEROKKAR_FOREST },
+						}),
+					},
 				}),
 				warchiefscommand(q(39182, {	-- Warchief's Command: Terokkar Forest!
 					timeline = { ADDED_6_2_0 },
@@ -1535,6 +1575,9 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 50.2, 46.4, TEROKKAR_FOREST },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Help Malukaz Summon the Wolf Spirit
+							provider = { "i", 31344 },	-- Ceremonial Incense
+						}),
 						i(25974),	-- Helm of Lupine Cunning
 						i(25977),	-- Helm of Lupine Ferocity
 						i(25976),	-- Helm of Lupine Grace
@@ -1546,12 +1589,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18446,	-- Earthbinder Tavgren
 					coord = { 44.3, 26.3, TEROKKAR_FOREST },
 					races = ALLIANCE_ONLY,
+					qi = 25746,	-- Box of Parts (PQI!)
 				}),
 				q(9995, {	-- What Are These Things? (H)
 					sourceQuest = 9990,	-- Investigate Tuurem
 					qg = 18446,	-- Earthbinder Tavgren
 					coord = { 44.3, 26.3, TEROKKAR_FOREST },
 					races = HORDE_ONLY,
+					qi = 25746,	-- Box of Parts (PQI!)
 				}),
 				q(10008, {	-- What Happens in Terokkar Stays in Terokkar
 					qg = 18566,	-- Shadowstalker Kaide

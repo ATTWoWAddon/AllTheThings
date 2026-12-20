@@ -239,7 +239,7 @@ maproot(KALIMDOR, FELWOOD, {
 				},
 			}),
 			q(5202, {	-- A Strange Red Key
-				provider = { "i", 13140 },	-- Blood Red Key
+				qs = 13140,	-- Blood Red Key (QS!)
 				timeline = { REMOVED_4_0_3 },
 				crs = {
 					7118,	-- Jaedenar Darkweaver
@@ -828,6 +828,11 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 47341,	-- Arcanist Delaris
 				coord = { 41.9, 72.0, FELWOOD },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/1 Impsy captured
+						provider = { "i", 62899 },	-- Enchanted Imp Sack
+					}),
+				},
 			}),
 			q(28126, {	-- Dousing the Flames of Protection
 				sourceQuest = 28119,	-- Purity from Corruption
@@ -1011,7 +1016,7 @@ maproot(KALIMDOR, FELWOOD, {
 			}),
 			q(939, {	-- Flute of Xavaric
 				sourceQuest = 4906,	-- Further Corruption
-				provider = { "i", 11668 },	-- Flute of Xavaric
+				qs = 11668,	-- Flute of Xavaric (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 49,
@@ -1179,6 +1184,12 @@ maproot(KALIMDOR, FELWOOD, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Shredder oiled
+						provider = { "i", 63513 },	-- Darla's Grapple
+					}),
+					objective(2, {	-- 0/1 Irontree Oilcan
+						provider = { "i", 63515 },	-- Irontree Oilcan
+					}),
 					i(65344),	-- Overworked Shoulders
 					i(65347),	-- Shredder Operator's Helmet
 					i(65350),	-- Efficiency Spell Mace
@@ -1191,6 +1202,7 @@ maproot(KALIMDOR, FELWOOD, {
 				coord = { 42.0, 71.7, FELWOOD },
 				timeline = { ADDED_4_0_3 },
 				isBreadcrumb = true,
+				qi = 63091,	-- Arcanist's Herbs (PQI!)
 			}),
 			q(7603, {	-- Kroshius' Infernal Core
 				sourceQuest = 7602,	-- Flawless Fel Essence
@@ -1234,10 +1246,8 @@ maproot(KALIMDOR, FELWOOD, {
 			}),
 			q(5085, {	-- Mystery Goo
 				sourceQuest = 5084,	-- Falling to Corruption
-				providers = {
-					{ "o", 176091 },	-- Deadwood Cauldron
-					{ "i", 12813 },	-- Flask of Mystery Goo
-				},
+				provider = { "o", 176091 },	-- Deadwood Cauldron
+				qi = 12813,	-- Flask of Mystery Goo (PQI!)
 				coord = { 60.2, 5.9, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 52,
@@ -1328,9 +1338,11 @@ maproot(KALIMDOR, FELWOOD, {
 					{ 47.5, 30.3, KALIMDOR },
 				},
 				timeline = { ADDED_4_0_3 },
+				qi = 12922,	-- Empty Canteen (PQI!)
 				groups = {
-					i(12907),	-- Corrupt Moonwell Water (QI!)
-					i(12922),	-- Empty Canteen (QI!)
+					objective(1, {	-- 0/1 Corrupt Moonwell Water
+						provider = { "i", 12907 },	-- Corrupt Moonwell Water
+					}),
 				},
 			}),
 			q(28228, {	-- Rejoining the Forest
@@ -1395,6 +1407,12 @@ maproot(KALIMDOR, FELWOOD, {
 				provider = { "o", 206585 },	-- Totem of Ruumbo
 				coord = { 51.4, 83.7, FELWOOD },
 				timeline = { ADDED_4_0_3 },
+				qi = 62819,	-- Ruumbo's Honey Stick (PQI!)
+				groups = {
+					objective(1, {	-- 0/10 Deadwood Honey Glob
+						provider = { "i", 62820 },	-- Deadwood Honey Glob
+					}),
+				},
 			}),
 			q(27994, {	-- Ruumbo Demands Justice
 				sourceQuest = 28100,	-- A Talking Totem
@@ -1960,6 +1978,12 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 48044,	-- Flourishing Protector (mobileNPC)
 				coord = { 48.7, 25.2, FELWOOD },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/1 Withered Protector slain
+						provider = { "n", 7149 },	-- Withered Protector
+						coord = { 53.0, 24.0, FELWOOD },
+					}),
+				},
 			}),
 			q(5385, {	-- The Remains of Trey Lightforge
 				sourceQuest = 5204,	-- Retribution of the Light

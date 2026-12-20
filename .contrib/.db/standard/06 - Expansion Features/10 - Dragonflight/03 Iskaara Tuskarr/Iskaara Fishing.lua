@@ -195,7 +195,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 197700 },	-- Gruff Fisher
 					coord = { 58.6, 34.4, THE_AZURE_SPAN },
 					groups = {
-						i(200646),	-- Gruff Fisher's Net (QI!)
+						objective(1, {	-- 0/1 Gruff Fisher's Net
+							provider = { "i", 200646 },	-- Gruff Fisher's Net
+						}),
 					},
 				}),
 				q(72069, {	-- Subglacial Refill
@@ -207,7 +209,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 197597 },	-- Cautious Fisher
 					coord = { 57.2, 65.3, THALDRASZUS },
 					groups = {
-						i(200667),	-- Grim Morsel (QI!)
+						objective(1, {	-- 0/1 Grim Morsel
+							provider = { "i", 200667 },	-- Grim Morsel
+							crs = {
+								193634,	-- Swog'ranka <Lunker>
+								193710,	-- Seereel, the Spring <Lunker>
+								193735,	-- Moth'go Deeploom <Lunker>
+								197411,	-- Astray Splasher <Lunker>
+							},
+						}),
 					},
 				}),
 				q(72074, {	-- Highland Habitat

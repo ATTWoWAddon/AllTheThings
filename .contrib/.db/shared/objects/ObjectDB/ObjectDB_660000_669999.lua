@@ -917,6 +917,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鐘",
 		},
 	},
+[660565] = {
+		readable = "Weapons Crate",
+		model = 6391991,
+		text = {
+			en = "Weapons Crate",
+		},
+	},
 [660600] = {
 		readable = "Gatehouse Door",
 		model = 198590,
@@ -1190,6 +1197,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蛇魂戰利品",
 		},
 	},
+[661396] = {
+		readable = "Venomfall Font",
+		model = 7277192,
+		text = {
+			en = "Venomfall Font",
+		},
+	},
 [661446] = {
 		readable = "Smooth Boulder",
 		model = 190103,
@@ -1307,6 +1321,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Статуя Малорна",
 			cn = "玛洛恩雕像",
 			tw = "瑪洛尼雕像",
+		},
+	},
+[661830] = {
+		readable = "Supply Crate",
+		model = 6391990,
+		text = {
+			en = "Supply Crate",
 		},
 	},
 [664122] = {
@@ -1553,6 +1574,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Упакованные тоники",
 			cn = "包装好的补剂",
 			tw = "包裝好的藥水",
+		},
+	},
+[667734] = {
+		readable = "Venom Fountain",
+		text = {
+			en = "Venom Fountain",
 		},
 	},
 [668003] = {

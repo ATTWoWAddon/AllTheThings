@@ -225,6 +225,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						q(31931, {	-- Beegle Blastfuse
 							sourceAchievement = 6605,	-- Taming Northrend
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Defeat Beegle Blastfuse
+									provider = { "n", 66635 },	-- Beegle Blastfuse <Master Pet Tamer>
+									coord = { 28.6, 33.8, HOWLING_FJORD },
+								}),
+							},
 						}),
 					},
 				}),
@@ -234,6 +240,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11459,	-- Zeh'gehn Sez
 					qg = 24537,	-- Handsome Terry
 					coord = { 35.6, 80.2, HOWLING_FJORD },
+					groups = {
+						objective(1, {	-- 0/1 Scalawag Frog
+							provider = { "i", 35803 },	-- Scalawag Frog
+						}),
+						objective(2, {	-- 0/1 Shiny Knife
+							provider = { "i", 35813 },	-- Shiny Knife
+						}),
+					},
 				}),
 				q(11282, {	-- A Lesson in Fear
 					sourceQuest = 11295,	-- The Offensive Begins
@@ -258,6 +272,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 23804,	-- Orfus of Kamagua
 					coord = { 40.2, 60.2, HOWLING_FJORD },
+					qi = 34624,	-- Bundle of Vrykul Artifacts (PQI!)
+					groups = {
+						objective(3, {	-- 0/1 Frozen Heart of Isuldof Returned
+							provider = { "n", 24877 },	-- Isuldof Iceheart
+							coord = { 59.6, 79.4, HOWLING_FJORD },
+						}),
+						objective(4, {	-- 0/1 Ancient Armor of the Kvaldir Returned
+							provider = { "n", 24875 },	-- Windan of the Kvaldir
+							coord = { 61.8, 80.0, HOWLING_FJORD },
+						}),
+					},
 				}),
 				q(11305, {	-- A Tailor-Made Formula
 					sourceQuest = 11304,	-- New Agamand
@@ -285,6 +310,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24283,	-- Peppy Wrongnozzle
 					coord = { 30.7, 41.6, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 33627,	-- Peppy's Special Mix (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Peppy's Mix Administered To The Vrykul Prisoner
+							provider = { "n", 24284 },	-- Dragonflayer Vrykul Prisoner
+							coord = { 29.4, 43.4, HOWLING_FJORD },
+						}),
+					},
 				}),
 				q(12481, {	-- Adding Injury to Insult
 					sourceQuest = 11303,	-- The Ambush
@@ -325,6 +357,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 44.8, 31.4, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Westguard Command Insignia
+							provider = { "i", 33311 },	-- Westguard Command Insignia
+						}),
 						i(35909),	-- Sun-Fired Striders
 						i(35910),	-- Shaleground Bracers
 						i(35904),	-- Puissance-Infused Pendant
@@ -337,6 +372,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 29.6, 5.6, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Garwal slain
+							provider = { "n", 24277 },	-- Garwal
+							coord = { 29.4, 16.8, HOWLING_FJORD },
+						}),
+						objective(2, {	-- 0/1 Worg Disguise
+							provider = { "i", 33618 },	-- Worg Disguise
+						}),
 						i(35913),	-- Gholamweave Leggings
 						i(35915),	-- Darksteel Ringmail Greaves
 						i(35916),	-- Worgblood Berserker's Hauberk
@@ -349,6 +391,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 29.6, 5.6, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Garwal slain
+							provider = { "n", 24277 },	-- Garwal
+							coord = { 29.4, 16.8, HOWLING_FJORD },
+						}),
+						objective(2, {	-- 0/1 Worg Disguise
+							provider = { "i", 33618 },	-- Worg Disguise
+						}),
 						i(35913),	-- Gholamweave Leggings
 						i(35915),	-- Darksteel Ringmail Greaves
 						i(35916),	-- Worgblood Berserker's Hauberk
@@ -416,6 +465,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 59.8, 61.4, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Secrets of Nifflevar Uncovered
+							provider = { "i", 33774 },	-- Incense Burner
+						}),
 						i(35832),	-- Blauvelt's Special Occasion Gloves
 						i(35834),	-- Nimblefinger Scaled Gloves
 						i(35835),	-- Antique Reinforced Legguards
@@ -427,9 +479,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24251,	-- Chief Plaguebringer Harris
 					coord = { 53.5, 66.3, HOWLING_FJORD },
 					races = HORDE_ONLY,
+					qi = 34023,	-- Empty Apothecary's Flask (PQI!)
 					groups = {
-						i(33617),	-- Balanced Concoction (QI!)
-						i(34023),	-- Empty Apothecary's Flask (QI!)
+						objective(1, {	-- 0/1 Balanced Concoction
+							provider = { "i", 33617 },	-- Balanced Concoction
+						}),
+						objective(2, {	-- 0/1 Empty Apothecary's Flask
+							provider = { "i", 33614 },	-- Empty Apothecary's Flask
+						}),
+						objective(3, {	-- 0/1 Flask of Vrykul Blood
+							provider = { "i", 33615 },	-- Flask of Vrykul Blood
+						}),
+						objective(4, {	-- 0/1 Unstable Mix
+							provider = { "i", 33616 },	-- Unstable Mix
+						}),
 						i(34024),	-- Flask of Vrykul Blood (QI!)
 					}
 				}),
@@ -487,14 +550,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24218,	-- Apothecary Grick
 					coord = { 25.9, 24.4, HOWLING_FJORD },
 					races = HORDE_ONLY,
+					qi = 33554,	-- Grick's Bonesaw (PQI!)
 					groups = {
+						objective(1, {	-- 0/12 Deranged Explorer Brain
+							provider = { "i", 33558 },	-- Deranged Explorer Brain
+						}),
 						i(35865),	-- Arcanum Shield
 						i(35863),	-- Earth-Infused Leggings
 						i(35864),	-- Fizznik's Patented Earwarmer
 						i(35866),	-- Master Artilleryman Boots
 						--
-						i(33558),	-- Deranged Explorer Brain (QI!)
-						i(33554),	-- Grick's Bonesaw (QI!)
 					},
 				}),
 				q(11153, {	-- Break the Blockade
@@ -764,6 +829,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 53.0, 66.9, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Proto-Drake Plague Results Observed
+							provider = { "i", 33441 },	-- Tillinghast's Plagued Meat
+						}),
 						i(35875),	-- Beneficent Skullcap
 						i(35871),	-- Indigo Robe of Replenishment
 						i(35873),	-- Interlinked Chain Girdle
@@ -795,11 +863,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24634,	-- Lieutenant Icehammer
 					coord = { 64.4, 46.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 34051,	-- Alliance Banner (PQI!)
 				}),
 				q(11507, {	-- Elder Atuik and Kamagua
 					sourceQuest = 11504,	-- The Dead Rise!
 					qg = 23804,	-- Orfus of Kamagua
 					coord = { 40.2, 60.2, HOWLING_FJORD },
+					qi = 34226,	-- Orfus' Bundle (PQI!)
 				}),
 				q(11406, {	-- Everything Must Be Ready
 					sourceQuest = 11332,	-- Mission: Plague This!
@@ -836,6 +906,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24750,	-- Hidalgo the Master Falconer
 					coord = { 75.2, 64.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 34121,	-- Trained Rock Falcon (PQI!)
+					groups = {
+						objective(1, {	-- 0/10 Fjord Hawk
+							provider = { "i", 34120 },	-- Fjord Hawk
+						}),
+						objective(2, {	-- 0/10 Fjord Grub
+							providers = {
+								{ "i", 34102 },	-- Fjord Grub
+								{ "o", 186938 },	-- Loose Rock
+							},
+							coords = {
+								{ 64.9, 68.1, HOWLING_FJORD },
+								{ 65.1, 66.4, HOWLING_FJORD },
+								{ 65.2, 69.8, HOWLING_FJORD },
+								{ 65.8, 71.5, HOWLING_FJORD },
+								{ 66.1, 66.1, HOWLING_FJORD },
+								{ 66.3, 67.9, HOWLING_FJORD },
+								{ 66.3, 70.0, HOWLING_FJORD },
+								{ 67.3, 70.2, HOWLING_FJORD },
+								{ 67.3, 73.6, HOWLING_FJORD },
+								{ 67.4, 65.0, HOWLING_FJORD },
+							},
+						}),
+					},
 				}),
 				q(11456, {	-- Feeding the Survivors
 					qg = 24755,	-- Elder Atuik
@@ -853,6 +947,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 53.5, 66.3, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 Plagued Vrykul Sprayed
+							provider = { "i", 33621 },	-- Plague Spray
+						}),
 						i(35857),	-- Munificent Bulwark
 						i(35858),	-- Tome of Alacrity
 						--
@@ -889,6 +986,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11434,	-- Forgotten Treasure
 					qg = 24541,	-- Taruk
 					coord = { 36.3, 80.4, HOWLING_FJORD },
+					groups = {
+						objective(1, {	-- 0/1 "Silvermoon" Harry's Debt
+							provider = { "i", 34115 },	-- "Silvermoon" Harry's Debt
+						}),
+					},
 				}),
 				q(12918, {	-- Gem Perfection (A)
 					qg = 26915,	-- Ounhulo
@@ -935,10 +1037,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 53.5, 66.3, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
-					groups = { i(37027) },	-- Blight Specimen (QI!)
+					qi = 37027,	-- Blight Specimen (PQI!)
 				}),
 				q(11237, {	-- Gjalerbron Attack Plans (A)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33289 },	-- Gjalerbron Attack Plans
+					qs = 33289,	-- Gjalerbron Attack Plans (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						23990,	-- Gjalerbron Rune-Caster
@@ -948,7 +1050,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11266, {	-- Gjalerbron Attack Plans (H)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33347 },	-- Gjalerbron Attack Plans
+					qs = 33347,	-- Gjalerbron Attack Plans (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						23990,	-- Gjalerbron Rune-Caster
@@ -979,13 +1081,23 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24060,	-- Westguard Sergeant
 					coord = { 44.8, 31.4, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/20 Winterskorn Vrykul Dismembered
+							provider = { "i", 33310 },	-- The Sergeant's Machete
+						}),
+					},
 				}),
 				q(11257, {	-- Gruesome, But Necessary (H)
 					sourceQuest = 11256,	-- Skorn Must Fall!
 					qg = 24130,	-- Winterhoof Brave
 					coord = { 44.7, 29.9, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33342) },	-- The Brave's Machete (QI!)
+					groups = {
+						objective(1, {	-- 0/20 Winterskorn Vrykul Dismembered
+							provider = { "i", 33342 },	-- The Brave's Machete
+						}),
+						i(33342),	-- The Brave's Machete (QI!)
+					},
 				}),
 				q(11232, {	-- Guide Our Sights
 					sourceQuest = 11230,	-- Ambushed!
@@ -1002,6 +1114,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						{ 59.3, 55.4, HOWLING_FJORD },	-- NPC
 					},
 					races = ALLIANCE_ONLY,
+					qi = 33485,	-- Sacred Artifact (PQI!)
 				}),
 				q(11430, {	-- Harpoon Master Yavus
 					sourceQuest = 11429,	-- Drop it then Rock It!
@@ -1056,6 +1169,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 31.2, 43.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 37003,	-- Alliance Missive (PQI!)
 				}),
 				q(11329, {	-- I'll Try Anything!
 					qg = 24056,	-- Christopher Sloan
@@ -1175,7 +1289,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24634,	-- Lieutenant Icehammer
 					coord = { 64.4, 46.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 34032,	-- Harpoon Control Mechanism (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Dragonflayer Defender slain
+							provider = { "n", 24533 },	-- Dragonflayer Defender
+							coord = { 65.2, 53.6, HOWLING_FJORD },
+						}),
 						i(35841),	-- Frost-Trimmed Gauntlets
 						i(35842),	-- Azure Chain Hauberk
 						i(35843),	-- Ramshorn-Inlaid Shoulders
@@ -1183,7 +1302,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11395, {	-- It's a Scourge Device (A)
-					provider = { "i", 33961 },	-- Scourge Device
+					qs = 33961,	-- Scourge Device (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						23645,	-- Mur'ghoul Corrupter
@@ -1194,7 +1313,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11398, {	-- It's a Scourge Device (H)
-					provider = { "i", 33962 },	-- Scourge Device
+					qs = 33962,	-- Scourge Device (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						23645,	-- Mur'ghoul Corrupter
@@ -1208,6 +1327,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11464,	-- Gambling Debt
 					qg = 24541,	-- Taruk
 					coord = { 36.3, 80.4, HOWLING_FJORD },
+					groups = {
+						objective(1, {	-- 0/1 Jack Adams' Debt
+							provider = { "i", 34116 },	-- Jack Adams' Debt
+						}),
+						objective(2, {	-- 0/1 Rusty Iron Key
+							provider = { "i", 34117 },	-- Rusty Iron Key
+						}),
+					},
 				}),
 				q(11428, {	-- Keeper Witherleaf
 					sourceQuests = {
@@ -1272,7 +1399,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 79.1, 31.2, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
-						i(33238),	-- Crow Meat (QI!)
+						objective(1, {	-- 0/5 Plaguehound Fed
+							provider = { "i", 33221 },	-- Plaguehound Cage
+						}),
+						objective(2, {	-- 0/5 Crow Meat
+							provider = { "i", 33238 },	-- Crow Meat
+							crs = {
+								23945,	-- Fjord Crow
+								24128,	-- Wild Worg
+							},
+						}),
 						i(33221),	-- Plaguehound Cage (QI!)
 					},
 				}),
@@ -1282,6 +1418,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 64.4, 46.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Go Harpoon Surfing
+							provider = { "i", 34078 },	-- Icehammer's Harpoon Controller
+						}),
 						i(34078)	-- Icehammer's Harpoon Controller
 					},
 				}),
@@ -1333,14 +1472,24 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24376,	-- Researcher Aderan
 					coord = { 62.5, 16.5, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
-					groups = { i(33806) },	-- Runeseeking Pick (QI!)
+					groups = {
+						objective(1, {	-- 0/4 Runed Stone Giant Corpse Analyzed
+							provider = { "i", 33806 },	-- Runeseeking Pick
+						}),
+						i(33806),	-- Runeseeking Pick (QI!)
+					},
 				}),
 				q(11365, {	-- March of the Giants (H)
 					sourceQuest = 11275,	-- Making the Horn
 					qg = 24390,	-- Sage Edan
 					coord = { 48.0, 10.4, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33806) },	-- Runeseeking Pick (QI!)
+					groups = {
+						objective(1, {	-- 0/4 Runed Stone Giant Corpses Analyzed
+							provider = { "i", 33806 },	-- Runeseeking Pick
+						}),
+						i(33806),	-- Runeseeking Pick (QI!)
+					},
 				}),
 				q(11349, {	-- Mastering the Runes (A)
 					sourceQuest = 11346,	-- The Book of Runes
@@ -1375,6 +1524,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 23728,	-- Guard Captain Zorek
 					coord = { 60.1, 62.4, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 34032,	-- Harpoon Control Mechanism (PQI!)
 				}),
 				q(11480, {	-- Meet Number Two
 					sourceQuest = 11479,	-- "Crowleg" Dan
@@ -1411,6 +1561,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 23906,	-- Scout Knowles
 					coord = { 44.4, 57.5, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 33620,	-- Apothecary's Package (PQI!)
 				}),
 				q(11327, {	-- Mission: Package Retrieval
 					sourceQuest = 11202,	-- Mission: Eternal Flame
@@ -1431,6 +1582,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 28.8, 44.1, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Plague Tank Hits
+							provider = { "i", 33634 },	-- Orehammer's Precision Bombs
+						}),
 						i(35893),	-- Coldstone-Inlaid Waistguard
 						i(35892),	-- Flamebinder Handwraps
 						i(35894),	-- Purestrike Bracers
@@ -1507,7 +1661,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24126,	-- Apothecary Lysander
 					coord = { 78.5, 28.9, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33619) },	-- Lysander's Strain (QI!)
+					qi = 33619,	-- Lysander's Strain (PQI!)
 				}),
 				q(11501, {	-- News From the East
 					sourceQuests = {
@@ -1529,6 +1683,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					requireSkill = COOKING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/4 Chilled Meat
+							provider = { "i", 43013 },	-- Chilled Meat
+						}),
 						recipe(57421),	-- Northern Stew
 					},
 				}),
@@ -1539,6 +1696,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					requireSkill = COOKING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/4 Chilled Meat
+							provider = { "i", 43013 },	-- Chilled Meat
+						}),
 						recipe(57421),	-- Northern Stew
 					},
 				}),
@@ -1547,14 +1707,68 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24038,	-- Father Levariol
 					coord = { 28.8, 43.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
-					groups = { i(33284) },	-- Gjalerbron Cage Key (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Gjalerbron Prisoner Freed
+							provider = { "n", 24035 },	-- Gjalerbron Prisoner
+							coord = { 34.8, 15.2, HOWLING_FJORD },
+						}),
+						objective(2, {	-- 0/1 Gjalerbron Cage Key
+							provider = { "i", 33284 },	-- Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
+						}),
+						objective(3, {	-- 0/1 Large Gjalerbron Cage Key
+							provider = { "i", 33290 },	-- Large Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
+						}),
+					},
 				}),
 				q(11265, {	-- Of Keys and Cages (H)
 					sourceQuest = 11261,	-- The Conqueror of Skorn!
 					qg = 24135,	-- Greatmother Ankha
 					coord = { 48.1, 10.6, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33284) },	-- Gjalerbron Cage Key (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Gjalerbron Prisoner Freed
+							provider = { "n", 24035 },	-- Gjalerbron Prisoner
+							coord = { 34.8, 15.2, HOWLING_FJORD },
+						}),
+						objective(2, {	-- 0/1 Gjalerbron Cage Key
+							provider = { "i", 33284 },	-- Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
+						}),
+						objective(3, {	-- 0/1 Large Gjalerbron Cage Key
+							provider = { "i", 33290 },	-- Large Gjalerbron Cage Key
+							crs = {
+								23989,	-- Gjalerbron Sleep-Watcher
+								23990,	-- Gjalerbron Rune-Caster
+								23991,	-- Gjalerbron Warrior
+								23992,	-- Putrid Wight
+								23993,	-- Sepulchral Overseer
+								24018,	-- Necro Overlord Mezhen
+							},
+						}),
+					},
 				}),
 				q(12297, {	-- Of Traitors and Treason
 					sourceQuest = 11250,	-- All Hail the Conqueror of Skorn!
@@ -1562,6 +1776,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 28.8, 44.1, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 37003,	-- Alliance Missive (PQI!)
 				}),
 				q(11190, {	-- One Size Does Not Fit All
 					qg = 23770,	-- Cannoneer Ely
@@ -1609,6 +1824,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 78.8, 48.8, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 34132,	-- Donny's Letter (PQI!)
 				}),
 				q(11309, {	-- Parts for the Job
 					sourceQuest = 11308,	-- Time for Cleanup
@@ -1659,6 +1875,27 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 23546,	-- Vice Admiral Keller
 					coord = { 60.4, 61.1, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/3 Captured Valgarde Prisoner Rescued
+							providers = {
+								{ "n", 24086 },	-- Captured Valgarde Priest
+								{ "n", 24089 },	-- Captured Valgarde Warrior
+								{ "n", 24088 },	-- Captured Valgarde Mage
+								{ "n", 24090 },	-- Captured Valgarde Paladin
+							},
+							coord = { 58.8, 54.2, HOWLING_FJORD },
+						}),
+						objective(2, {	-- 0/3 Dragonflayer Cage Key
+							provider = { "i", 33308 },	-- Dragonflayer Cage Key
+							crs = {
+								23651,	-- Dragonflayer Tribesman
+								23658,	-- Dragonflayer Death Weaver
+								23660,	-- Dragonflayer Thane
+								24475,	-- Bloodthirsty Worg
+								24635,	-- Dragonflayer Harpooner
+							},
+						}),
+					},
 				}),
 				q(11474, {	-- Problems on the High Bluff
 					sourceQuest = 11448,	-- The Explorers' League Outpost
@@ -1699,6 +1936,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 60.4, 61.1, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/8 Valgarde Scout Rescued
+							provider = { "o", 186565 },	-- Ceremonial Dragonflayer Harpoon
+							coord = { 57.0, 56.9, HOWLING_FJORD },
+						}),
 						i(35809),	-- Earthspike
 						i(35811),	-- Elekk-Horn Crossbow
 						i(35810),	-- Pacifying Pummeler
@@ -1725,6 +1966,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						{ 56.9, 53.7, HOWLING_FJORD },	-- NPC
 					},
 					races = ALLIANCE_ONLY,
+					qi = 33387,	-- Glorenfeld's Package (PQI!)
 					groups = {
 						i(35820),	-- Deacon's Wraps
 						i(35818),	-- Stretch-Hide Spaulders
@@ -1737,6 +1979,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 31.2, 24.3, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/7 Winterhoof Longrunner Freed
+							provider = { "n", 24211 },	-- Freed Winterhoof Longrunner
+							coord = { 30.4, 16.8, HOWLING_FJORD },
+						}),
 						i(35896),	-- Icestriker Bands
 						i(35898),	-- Reinforced Tuskhide Hauberk
 						i(35899),	-- Bloodbinder's Girdle
@@ -1801,6 +2047,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24117,	-- Lurielle
 					coord = { 61.4, 22.8, HOWLING_FJORD },
 					groups = {
+						objective(1, {	-- 0/8 Spores frozen
+							provider = { "i", 33607 },	-- Enchanted Ice Core
+						}),
 						i(39074),	-- Drape of Distilled Hatred
 						i(39072),	-- Blacksoul Protector's Hauberk
 						i(39073),	-- Root of the Everlasting
@@ -1811,18 +2060,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 23978,	-- Explorer Abigail
 					coord = { 31.6, 41.4, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Abandoned Pack Mule Sent Packing
+							provider = { "n", 23977 },	-- Abandoned Pack Mule
+							coord = { 34.2, 36.6, HOWLING_FJORD },
+						}),
+					},
 				}),
 				q(11424, {	-- Shield Hill
 					qg = 24252,	-- "Hacksaw" Jenny
 					coord = { 53.6, 65.2, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Ancient Vrykul Bone
+							provider = { "i", 34043 },	-- Ancient Vrykul Bone
+							crs = {
+								24871,	-- Risen Vrykul Ancestor
+								24872,	-- Blood Shade
+								105736,	-- Unquiet Dead
+							},
+						}),
 						i(35893),	-- Coldstone-Inlaid Waistguard
 						i(35895),	-- Emeraldscale Pauldrons
 						i(35892),	-- Flamebinder Handwraps
 						i(35894),	-- Purestrike Bracers
 						--
-						i(34043),	-- Ancient Vrykul Bone (QI!)
 					},
 				}),
 				q(11155, {	-- Shoveltusk Soup Again?
@@ -1958,7 +2220,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11249, {	-- Stop the Ascension! (A)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33314 },	-- Vrykul Scroll of Ascension
+					qs = 33314,	-- Vrykul Scroll of Ascension (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						23662,	-- Winterskorn Woodsman
@@ -1983,7 +2245,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11260, {	-- Stop the Ascension! (H)	-- TODO: Verify if this drops all the time
-					provider = { "i", 33345 },	-- Vrykul Scroll of Ascension
+					qs = 33345,	-- Vrykul Scroll of Ascension (QS!)
 					races = HORDE_ONLY,
 					crs = {
 						23662,	-- Winterskorn Woodsman
@@ -2060,6 +2322,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 78.5, 28.9, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/16 North Fleet Reservist Infected
+							provider = { "i", 33349 },	-- Plague Vials
+						}),
 						i(35842),	-- Azure Chain Hauberk
 						i(35841),	-- Frost-Trimmed Gauntlets
 						i(35843),	-- Ramshorn-Inlaid Shoulders
@@ -2114,10 +2379,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 62.2, 17.2, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
 					groups = {
-						i(33778),	-- Book of Runes - Chapter 1 (QI!)
-						i(33779),	-- Book of Runes - Chapter 2 (QI!)
-						i(33780),	-- Book of Runes - Chapter 3 (QI!)
-						i(33781),	-- The Book of Runes (QI!)
+						objective(1, {	-- 0/1 The Book of Runes
+							provider = { "i", 33781 },	-- The Book of Runes
+						}),
+						objective(2, {	-- 0/1 Book of Runes - Chapter 1
+							provider = { "i", 33778 },	-- Book of Runes - Chapter 1
+							crs = {
+								23796,	-- Iron Rune Binder
+								24030,	-- Iron Rune Stonecaller
+								24212,	-- Iron Rune Guardian
+								24316,	-- Iron Rune Sentinel
+							},
+						}),
+						objective(3, {	-- 0/1 Book of Runes - Chapter 2
+							provider = { "i", 33779 },	-- Book of Runes - Chapter 2
+							coord = { 71.8, 23.6, HOWLING_FJORD },
+							cr = 24316,	-- Iron Rune Sentinel
+						}),
+						objective(4, {	-- 0/1 Book of Runes - Chapter 3
+							provider = { "i", 33780 },	-- Book of Runes - Chapter 3
+							crs = {
+								23796,	-- Iron Rune Binder
+								24030,	-- Iron Rune Stonecaller
+								24212,	-- Iron Rune Guardian
+							},
+						}),
 					},
 				}),
 				q(11350, {	-- The Book of Runes (H)
@@ -2126,10 +2412,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 49.2, 12.2, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
-						i(33778),	-- Book of Runes - Chapter 1 (QI!)
-						i(33779),	-- Book of Runes - Chapter 2 (QI!)
-						i(33780),	-- Book of Runes - Chapter 3 (QI!)
-						i(33781),	-- The Book of Runes (QI!)
+						objective(1, {	-- 0/1 The Book of Runes
+							provider = { "i", 33781 },	-- The Book of Runes
+						}),
+						objective(2, {	-- 0/1 Book of Runes - Chapter 1
+							provider = { "i", 33778 },	-- Book of Runes - Chapter 1
+							crs = {
+								23796,	-- Iron Rune Binder
+								24030,	-- Iron Rune Stonecaller
+								24212,	-- Iron Rune Guardian
+								24316,	-- Iron Rune Sentinel
+							},
+						}),
+						objective(3, {	-- 0/1 Book of Runes - Chapter 2
+							provider = { "i", 33779 },	-- Book of Runes - Chapter 2
+							coord = { 71.8, 23.6, HOWLING_FJORD },
+							cr = 24316,	-- Iron Rune Sentinel
+						}),
+						objective(4, {	-- 0/1 Book of Runes - Chapter 3
+							provider = { "i", 33780 },	-- Book of Runes - Chapter 3
+							crs = {
+								23796,	-- Iron Rune Binder
+								24030,	-- Iron Rune Stonecaller
+								24212,	-- Iron Rune Guardian
+							},
+						}),
 					},
 				}),
 				q(11322, {	-- The Cleansing (A)
@@ -2166,6 +2473,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 44.7, 29.9, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Winterhoof Emblem
+							provider = { "i", 33340 },	-- Winterhoof Emblem
+						}),
 						i(35909),	-- Sun-Fired Striders
 						i(35910),	-- Shaleground Bracers
 						i(35904),	-- Puissance-Infused Pendant
@@ -2239,13 +2549,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					provider = { "o", 186585 },	-- Dragonskin Scroll
 					coord = { 75.9, 19.7, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33411) },	-- Dragonskin Map (QI!)
+					qi = 33411,	-- Dragonskin Map (PQI!)
 				}),
 				q(11343, {	-- The Echo of Ymiron
 					sourceQuest = 11333,	-- Into the World of Spirits
 					qg = 23975,	-- Thoralius the Wise
 					coord = { 59.8, 61.4, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Secrets of Wyrmskull Uncovered
+							provider = { "i", 33637 },	-- Incense Burner
+						}),
+					},
 				}),
 				q(11423, {	-- The Enemy's Legacy
 					qg = 24548,	-- Scribe Seguine
@@ -2287,12 +2602,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 23548,	-- Beltrand McSorf
 					coord = { 60.1, 61.0, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 34088,	-- McSorf's Bundle (PQI!)
 				}),
 				q(11314, {	-- The Fallen Sisters
 					sourceQuest = 11313,	-- Spirits of the Ice
 					qg = 24117,	-- Lurielle
 					coord = { 61.4, 22.8, HOWLING_FJORD },
-					groups = { i(33606) },	-- Lurielle's Pendant (QI!)
+					groups = {
+						objective(1, {	-- 0/7 Chill Nymphs Freed
+							provider = { "i", 33606 },	-- Lurielle's Pendant
+						}),
+						i(33606),	-- Lurielle's Pendant (QI!)
+					},
 				}),
 				q(11455, {	-- The Fragrance of Money
 					sourceQuest = 11434,	-- Forgotten Treasure
@@ -2394,14 +2715,24 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24376,	-- Researcher Aderan
 					coord = { 62.5, 16.5, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
-					groups = { i(33819) },	-- Rune Sample (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Compare Runes with the Broken Tablet
+							provider = { "i", 33819 },	-- Rune Sample
+						}),
+						i(33819),	-- Rune Sample (QI!)
+					},
 				}),
 				q(11366, {	-- The Lodestone (H)
 					sourceQuest = 11365,	-- March of the Giants
 					qg = 24390,	-- Sage Edan
 					coord = { 48.0, 10.4, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33819) },	-- Rune Sample (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Compare Runes with the Broken Tablet
+							provider = { "i", 33819 },	-- Rune Sample
+						}),
+						i(33819),	-- Rune Sample (QI!)
+					},
 				}),
 				q(11519, {	-- The Lost Shield of the Aesirites
 					sourceQuest = 11510,	-- "Scoodles"
@@ -2464,6 +2795,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24750,	-- Hidalgo the Master Falconer
 					coord = { 75.2, 64.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 34111,	-- Trained Rock Falcon (PQI!)
+					groups = {
+						objective(1, {	-- 0/5 Fjord Turkey
+							provider = { "i", 34112 },	-- Fjord Turkey
+						}),
+						objective(2, {	-- 0/5 Fjord Grub
+							providers = {
+								{ "i", 34102 },	-- Fjord Grub
+								{ "o", 186938 },	-- Loose Rock
+							},
+							coords = {
+								{ 64.9, 68.1, HOWLING_FJORD },
+								{ 65.1, 66.4, HOWLING_FJORD },
+								{ 65.2, 69.8, HOWLING_FJORD },
+								{ 65.8, 71.5, HOWLING_FJORD },
+								{ 66.1, 66.1, HOWLING_FJORD },
+								{ 66.3, 67.9, HOWLING_FJORD },
+								{ 66.3, 70.0, HOWLING_FJORD },
+								{ 67.3, 70.2, HOWLING_FJORD },
+								{ 67.3, 73.6, HOWLING_FJORD },
+								{ 67.4, 65.0, HOWLING_FJORD },
+							},
+						}),
+					},
 				}),
 				q(11299, {	-- The Ring of Judgment
 					description = "Inside the |cFFFFD700Utgarde Catacombs|r.",
@@ -2480,14 +2835,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24328,	-- Prospector Belvar
 					coord = { 62.2, 17.2, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
-					groups = { i(33796) },	-- Rune of Command (QI!)
+					qi = 33796,	-- Rune of Command (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Binder Murdis slain
+							provider = { "n", 24334 },	-- Binder Murdis
+							coord = { 71.6, 24.4, HOWLING_FJORD },
+						}),
+					},
 				}),
 				q(11352, {	-- The Rune of Command (H)
 					sourceQuest = 11351,	-- Mastering the Runes
 					qg = 24362,	-- Longrunner Pembe
 					coord = { 49.2, 12.2, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33796) },	-- Rune of Command (QI!)
+					qi = 33796,	-- Rune of Command (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Binder Murdis slain
+							provider = { "n", 24334 },	-- Binder Murdis
+							coord = { 71.6, 24.4, HOWLING_FJORD },
+						}),
+					},
 				}),
 				q(11530, {	-- The Shield of the Aesirites
 					sourceQuest = 11529,	-- Sorlof's Booty
@@ -2507,6 +2874,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						{ 43.2, 77.7, HOWLING_FJORD },
 						{ 41.1, 76.2, HOWLING_FJORD },
 					},
+					qi = 34238,	-- The Shield of the Aesirites (PQI!)
 				}),
 				q(11288, {	-- The Shining Light
 					description = "Inside the |cFFFFD700Utgarde Catacombs|r. You need to pick up |cFFFFD700The Path to Payback|r first to see this quest.",
@@ -2533,7 +2901,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11452, {	-- The Slumbering King (A)
-					provider = { "i", 34090 },	-- Mezhen's Writings
+					qs = 34090,	-- Mezhen's Writings (QS!)
 					races = ALLIANCE_ONLY,
 					crs = { 24018 },	-- Necro Overlord Mezhen
 					groups = {
@@ -2543,7 +2911,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11453, {	-- The Slumbering King (H)
-					provider = { "i", 34091 },	-- Mezhen's Writings
+					qs = 34091,	-- Mezhen's Writings (QS!)
 					races = HORDE_ONLY,
 					crs = { 24018 },	-- Necro Overlord Mezhen
 					groups = {
@@ -2592,6 +2960,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 24.6, 58.8, HOWLING_FJORD },
 					maxReputation = { FACTION_THE_KALUAK, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Reef Bull led to a Reef Cow
+							provider = { "i", 40946 },	-- Anuniaq's Net
+						}),
+					},
 				}),
 				q(11229, {	-- The Windrunner Fleet
 					sourceQuest = 11221,	-- Reports from the Field
@@ -2618,7 +2991,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24750,	-- Hidalgo the Master Falconer
 					coord = { 75.2, 64.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 34124,	-- Trained Rock Falcon (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Fjord Hawk Egg
+							provider = { "i", 34123 },	-- Fjord Hawk Egg
+						}),
 						i(35860),	-- Flexible Leather Footwraps
 						i(35859),	-- Fire-Purifying Tunic
 						i(35861),	-- Inescapable Girdle
@@ -2637,13 +3014,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 52.0, 67.3, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
-					groups = { i(37027) },	-- Blight Specimen (QI!)
+					qi = 37027,	-- Blight Specimen (PQI!)
 				}),
 				q(11291, {	-- To Westguard Keep!
 					sourceQuest = 11290,	-- Dragonflayer Battle Plans
 					qg = 23546,	-- Vice Admiral Keller
 					coord = { 60.4, 61.1, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					qi = 33488,	-- Dragonflayer Battle Plans (PQI!)
 				}),
 				q(11475, {	-- Tools to Get the Job Done
 					sourceQuest = 11474,	-- Problems on the High Bluff
@@ -2714,6 +3092,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24750,	-- Hidalgo the Master Falconer
 					coord = { 75.2, 64.9, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Fjord Grub
+							providers = {
+								{ "i", 34102 },	-- Fjord Grub
+								{ "o", 186938 },	-- Loose Rock
+							},
+							coords = {
+								{ 64.9, 68.1, HOWLING_FJORD },
+								{ 65.1, 66.4, HOWLING_FJORD },
+								{ 65.2, 69.8, HOWLING_FJORD },
+								{ 65.8, 71.5, HOWLING_FJORD },
+								{ 66.1, 66.1, HOWLING_FJORD },
+								{ 66.3, 67.9, HOWLING_FJORD },
+								{ 66.3, 70.0, HOWLING_FJORD },
+								{ 67.3, 70.2, HOWLING_FJORD },
+								{ 67.3, 73.6, HOWLING_FJORD },
+								{ 67.4, 65.0, HOWLING_FJORD },
+							},
+						}),
+					},
 				}),
 				q(11188, {	-- Two Wrongs...
 					sourceQuest = 11187,	-- Mage-Lieutenant Malister
@@ -2734,7 +3132,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 23780,	-- High Executor Anselm
 					coord = { 78.6, 31.2, HOWLING_FJORD },
 					races = HORDE_ONLY,
-					groups = { i(33278) },	-- Burning Torch (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Fallen Combatant burned
+							providers = {
+								{ "n", 24008 },	-- Fallen Combatant
+								{ "n", 24009 },	-- Alliance Corpse
+								{ "n", 24010 },	-- Forsaken Corpse
+								{ "n", 24146 },	-- North Fleet Corpse
+							},
+							coord = { 76.2, 33.2, HOWLING_FJORD },
+						}),
+						i(33278),	-- Burning Torch (QI!)
+					},
 				}),
 				warchiefscommand(q(49533, {	-- Warchief's Command: Howling Fjord!
 					timeline = { ADDED_7_3_5 },
@@ -2747,6 +3156,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 53.6, 65.2, HOWLING_FJORD },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/20 Plagued Vrykul exterminated
+							provider = { "i", 33613 },	-- Abomination Assembly Kit
+						}),
 						i(35860),	-- Flexible Leather Footwraps
 						i(35859),	-- Fire-Purifying Tunic
 						i(35861),	-- Inescapable Girdle
@@ -2760,6 +3172,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 24139,	-- Gil Grisert
 					coord = { 62.5, 16.8, HOWLING_FJORD },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Learn Steelfeather's Secret
+							provider = { "i", 34026 },	-- Feathered Charm
+						}),
+					},
 				}),
 				q(11483, {	-- We Can Rebuild It
 					sourceQuest = 11475,	-- Tools to Get the Job Done

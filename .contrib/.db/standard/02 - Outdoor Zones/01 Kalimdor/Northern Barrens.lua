@@ -132,6 +132,10 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 						isDaily = true,
 						-- CRIEVE NOTE: Not sure if there's a source achievement or quest required to do first.
 						groups = {
+							objective(1, {	-- 0/1 Defeat Crysa
+								provider = { "n", 115286 },	-- Crysa <Flying Pet Tamer>
+								coord = { 63.6, 35.8, NORTHERN_BARRENS },
+							}),
 							i(142447, {	-- Torn Sack of Pet Supplies
 								i(142448),	-- Albino Buzzard (PET!)
 								i(89587),	-- Porcupette (PET!)
@@ -150,6 +154,12 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Dagra the Fierce
+								provider = { "n", 66135 },	-- Dagra the Fierce <Master Pet Tamer>
+								coord = { 58.6, 53.0, NORTHERN_BARRENS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -256,6 +266,11 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 3448,	-- Tonga Runetotem
 				coord = { 49.5, 58.6, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Tonga's Eyes Taken to Summit
+						provider = { "i", 46782 },	-- Tonga's Totem
+					}),
+				},
 			}),
 			q(13992, {	-- A Little Diversion
 				qg = 34613,	-- Ta'jari
@@ -522,10 +537,8 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 			}),
 			q(1527, {	-- Call of Fire (5/5)
 				sourceQuest = 1526,	-- Call of Fire (4/5)
-				providers = {
-					{ "o", 61934 },	-- Brazier of the Dormant Flame
-					{ "i", 6654 },	-- Torch of the Eternal Flame
-				},
+				provider = { "o", 61934 },	-- Brazier of the Dormant Flame
+				qi = 6654,	-- Torch of the Eternal Flame (PQI!)
 				coord = { 38.9, 58.2, DUROTAR },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -604,7 +617,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				groups = {
 					objective(1, {	-- 0/1 Filled Brown Waterskin
 						providers = {
-							{ "i", 7766 },	-- Filled Brown Waterskin
+							{ "i", 7769 },	-- Filled Brown Waterskin
 							{ "i", 7766 },	-- Empty Brown Waterskin
 						},
 						coord = { 44.0, 77.0, THE_BARRENS },
@@ -717,6 +730,9 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				repeatable = true,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/1 Water Sapta
+						provider = { "i", 6637 },	-- Water Sapta
+					}),
 					i(6637),	-- Water Sapta
 				},
 			}),
@@ -768,10 +784,8 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				},
 			}),
 			q(819, {	-- Chen's Empty Keg (1/3)
-				providers = {
-					{ "o", 3238 },	-- Chen's Empty Keg
-					{ "i", 4926 },	-- Chen's Empty Keg
-				},
+				provider = { "o", 3238 },	-- Chen's Empty Keg
+				qs = 4926,	-- Chen's Empty Keg (QS!)
 				coords = {
 					{ 37.9, 16.1, THE_BARRENS },
 					{ 43.8, 12.2, THE_BARRENS },
@@ -871,6 +885,11 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 3391,	-- Gazlowe
 				coord = { 68.4, 69.0, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ship Schematics
+						provider = { "i", 46827 },	-- Ship Schematics
+					}),
+				},
 			}),
 			q(29086, {	-- Competition Schmompetition
 				qg = 3442,	-- Sputtervalve
@@ -1046,6 +1065,11 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 34578,	-- Rocco Whipshank
 				coord = { 54.6, 41.4, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Crossroads Caravan Escorted
+						provider = { "i", 46714 },	-- Halga's "Street Sweeper"
+					}),
+				},
 			}),
 			q(13949, {	-- Crossroads Caravan Pickup
 				sourceQuests = {
@@ -1056,6 +1080,9 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				coord = { 67.3, 38.7, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Caravan Escorted
+						provider = { "i", 46714 },	-- Halga's "Street Sweeper"
+					}),
 					i(59536),	-- Bloodeye Belt
 					i(59537),	-- Kranal's Vest
 					i(59538),	-- Caravan Escort's Gloves
@@ -1140,6 +1167,11 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 34513,	-- Togrik
 				coord = { 56.5, 40.4, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Razormane Prisoner Delivered
+						provider = { "i", 46722 },	-- Grol'dom Net
+					}),
+				},
 			}),
 			q(881, {	-- Echeyakee
 				sourceQuests = {
@@ -1715,6 +1747,9 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				coord = { 48.6, 58.2, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Fungal Culture Planted
+						provider = { "i", 46789 },	-- Fungal Cultures
+					}),
 					i(59545),	-- Fuzzy Gloves
 					i(59546),	-- Ointment-Coated Bracers
 					i(131328, {	-- Ointment-Coated Handwraps
@@ -2245,6 +2280,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				maps = { SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
+				qi = 10414,	-- Sample Snapjaw Shell (PQI!)
 				groups = {
 					i(59557, {	-- Belt of Unwanted Aid
 						timeline = { ADDED_4_0_1, REMOVED_4_0_3 },
@@ -2437,6 +2473,21 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				coord = { 62.2, 17.4, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Samophlange Manual
+						provider = { "i", 11149 },	-- Samophlange Manual
+					}),
+					objective(2, {	-- 0/1 Samophlange Manual Cover
+						provider = { "i", 11147 },	-- Samophlange Manual Cover
+						coord = { 65.0, 11.8, NORTHERN_BARRENS },
+						cr = 9336,	-- Boss Copperplug
+					}),
+					objective(3, {	-- 0/5 Samophlange Manual Page
+						provider = { "i", 11148 },	-- Samophlange Manual Page
+						crs = {
+							3283,	-- Venture Co. Enforcer
+							3286,	-- Venture Co. Overseer
+						},
+					}),
 					i(59547),	-- Out-of-Date Manual
 					i(59548),	-- Scrap Metal Shield
 				},
@@ -2486,6 +2537,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 9316,	-- Wenikee Boltbucket
 				coord = { 44.3, 24.9, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				qi = 46801,	-- Re-Engineered Samophlange Wreckage (PQI!)
 			}),
 			-- #if BEFORE CATA
 			q(6386, {	-- Return to the Crossroads.
@@ -2592,6 +2644,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				coord = { 50.3, 25.6, NORTHERN_BARRENS },
 				timeline = { ADDED_4_0_6 },
 				races = HORDE_ONLY,
+				qi = 5054,	-- Samophlange (PQI!)
 				groups = {
 					i(59568, {	-- Painstakingly Crafted Belt
 						timeline = { ADDED_4_0_3 },
@@ -2648,10 +2701,8 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 			}),
 			q(902, {	-- Samophlange (4/4)
 				sourceQuest = 901,	-- Samophlange (3/4)
-				providers = {
-					{ "o", 4141 },	-- Control Console
-					{ "i", 5054 },	-- Samophlange
-				},
+				provider = { "o", 4141 },	-- Control Console
+				qi = 5054,	-- Samophlange (PQI!)
 				coord = { 52.41, 11.60, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
@@ -2696,6 +2747,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 3442,	-- Sputtervalve
 				coord = { 62.3, 17.5, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				qi = 11142,	-- Broken Samophlange (PQI!)
 			}),
 			q(2996, {	-- Seeking Strahad (Orgrimmar)
 				qg = 5875,	-- Gan'rul Bloodeye
@@ -3516,6 +3568,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 8582,	-- Kadrak
 				coord = { 42.6, 14.9, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				qi = 45012,	-- Vial of Gorat's Blood (PQI!)
 			}),
 			q(28876, {	-- To the Mor'Shan Ramparts!
 				qg = 3429,	-- Thork
@@ -3830,6 +3883,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				coord = { 62.6, 16.9, NORTHERN_BARRENS },
 				timeline = { ADDED_4_0_6 },
 				races = HORDE_ONLY,
+				qi = 11146,	-- Broken and Battered Samophlange (PQI!)
 			}),
 			q(3921, {	-- Wenikee Boltbucket
 				sourceQuest = 902,	-- Samophlange (4/4)
@@ -3853,6 +3907,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 3390,	-- Apothecary Helbrim
 				coord = { 48.6, 58.2, NORTHERN_BARRENS },
 				races = HORDE_ONLY,
+				qi = 46794,	-- Helbrim's Research (PQI!)
 			}),
 		}),
 		n(RARES, {

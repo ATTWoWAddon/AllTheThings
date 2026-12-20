@@ -906,7 +906,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(62054, {	-- Castle Nathria: Getting a Head [Normal]
 						qg = 172653,	-- General Draven
-						qi = 182601,	-- Sludgefist's Head (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Sludgefist's Head
+								provider = { "i", 182601 },	-- Sludgefist's Head
+								cr = 164407,	-- Sludgefist
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -978,7 +983,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(62055, {	-- Castle Nathria: Getting a Head [Heroic]
 						qg = 172653,	-- General Draven
-						qi = 182602,	-- Sludgefist's Head (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Sludgefist's Head
+								provider = { "i", 182602 },	-- Sludgefist's Head
+								cr = 164407,	-- Sludgefist
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),
@@ -1035,7 +1045,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				n(QUESTS, {
 					q(62056, {	-- Castle Nathria: Getting a Head [Mythic]
 						qg = 172653,	-- General Draven
-						qi = 182603,	-- Sludgefist's Head (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Sludgefist's Head
+								provider = { "i", 182603 },	-- Sludgefist's Head
+								cr = 164407,	-- Sludgefist
+							}),
+						},
 					}),
 				}),
 				ZoneDrops(),

@@ -16,7 +16,13 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 					modelScale = 2,
 					lvl = 120,
 					groups = {
-						i(155661),	-- Pristine Kubiline Shards (QI!)
+						objective(1, {	-- 0/1 Runic Warrior Investigated
+							provider = { "n", 153173 },	-- Runic Warrior
+							coord = { 40.0, 56.0, DRUSTVAR },
+						}),
+						objective(2, {	-- 0/6 Pristine Kubiline Shards
+							provider = { "i", 155661 },	-- Pristine Kubiline Shards
+						}),
 						i(155830),	-- Runic Core (QI!)
 					},
 				}),

@@ -37,6 +37,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isWorldQuest = true,
 				isWeekly = true,
 				groups = {
+					objective(1, {	-- 0/100% Cleanse N'Zoth's corruption
+						providers = {
+							{ "n", 158963 },	-- Void Keeper
+							{ "n", 153907 },	-- Putrid Ichor
+							{ "n", 163705 },	-- Deephive Swarmborn
+							{ "n", 153179 },	-- Drowned Adherent
+							{ "n", 153956 },	-- Drowned Zealot
+							{ "n", 157523 },	-- Eye of the Empire
+							{ "n", 163703 },	-- Deephive Soldier
+							{ "n", 153348 },	-- Living Infestation
+							{ "n", 153910 },	-- Tidal Corruptor
+							{ "n", 154451 },	-- Squidtail Screamer
+							{ "n", 161342 },	-- Maddening Bile
+						},
+					}),
 					n(QUESTS, sharedData({
 						isDaily = true,
 					}, {
@@ -45,6 +60,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154444 },	-- Stormspeaker Qian
 							coord = { 44.7, 73.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/7 Squidtail Screamer slain
+									provider = { "n", 154451 },	-- Squidtail Screamer
+									coord = { 81.0, 64.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58468, {	-- A Growing Darkness
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -64,7 +85,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 156003 },	-- Lorewalker Cho
 							coord = { 83.7, 27.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
-								i(174744),	-- Artifact of the Black Empire (QI!)
+								objective(1, {	-- 0/3 Artifact of the Black Empire
+									provider = { "i", 174744 },	-- Artifact of the Black Empire
+								}),
 								o(334220, {	-- Black Empire Cache placeholder [Until we find the otherIDs]
 									coords = {
 										{ 52.7, 39.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },	-- 57197
@@ -141,11 +164,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 161404 },	-- Taran Zhu
 							coord = { 66.3, 40.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/8 Putrid Ichor slain
+									provider = { "n", 153907 },	-- Putrid Ichor
+									coord = { 46.8, 56.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58464, {	-- Deephive Decimation
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 161405 },	-- Taoshi
 							coord = { 67.0, 40.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/10 Deephive mantid slain
+									providers = {
+										{ "n", 153905 },	-- Deephive Chosen
+										{ "n", 163704 },	-- Deephive Voidsinger
+										{ "n", 163703 },	-- Deephive Soldier
+										{ "n", 163705 },	-- Deephive Swarmborn
+									},
+									coords = {
+										{ 41.0, 66.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 68.4, 59.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 70.0, 58.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 69.4, 63.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
+							},
 						}),
 						q(58422, {	-- Mark of the Conquerors
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -155,6 +200,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						q(58460, {	-- Marshals of Madness
 							provider = { "n", 154444 },	-- Stormspeaker Qian
 							coord = { 44.7, 73.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Faceless minions slain
+									providers = {
+										{ "n", 153903 },	-- Faceless Conqueror
+										{ "n", 153904 },	-- Faceless Tormentor
+										{ "n", 154329 },	-- Depthsborn Binder
+									},
+									coords = {
+										{ 54.0, 42.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 80.8, 34.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 78.8, 54.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
+							},
 						}),
 						q(58595, {	-- Pillars of Oblivion
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -165,16 +224,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 161404 },	-- Taran Zhu <Lord of the Shado-Pan>
 							coord = { 66.4, 40.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Captive pandaren freed
+									provider = { "o", 341357 },	-- Torment Cell
+									coord = { 52.1, 42.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58463, {	-- Spawns of Madness
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 161404 },	-- Taran Zhu
 							coord = { 66.3, 40.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/10 Fleshbeast slain
+									providers = {
+										{ "n", 153348 },	-- Living Infestation
+										{ "n", 153906 },	-- Living Infestation
+										{ "n", 157267 },	-- Escaped Mutation
+									},
+									coords = {
+										{ 41.0, 66.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 43.6, 41.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 45.0, 45.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
+							},
 						}),
 						q(58469, {	-- Tears in the Vale
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154261 },	-- Chi-Ji
 							coord = { 83.8, 49.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/3 Void Tears closed
+									provider = { "n", 158963 },	-- Void Keeper
+									coord = { 68.0, 43.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58423, {	-- The Strongest Among Them
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -185,19 +270,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 161404 },	-- Taran Zhu
 							coord = { 66.3, 40.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Ancient Pandaren Spirit released
+									provider = { "n", 153341 },	-- Ancient Pandaren Spirit
+									coord = { 49.6, 65.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58461, {	-- Tomes of Ancient Madness
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 156003 },	-- Lorewalker Cho
 							coord = { 83.7, 27.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
-								i(174196),	-- Tome of Ancient Madness (QI!)
+								objective(1, {	-- 0/8 Tome of Ancient Madness
+									provider = { "i", 174196 },	-- Tome of Ancient Madness
+									crs = {
+										153179,	-- Drowned Adherent
+										153910,	-- Tidal Corruptor
+										153956,	-- Drowned Zealot
+										154332,	-- Voidtender Malketh
+										154447,	-- Brother Meller
+										154559,	-- Deeplord Zrihj
+										157176,	-- The Forgotten
+									},
+								}),
 							},
 						}),
 						q(58462, {	-- Windows to the Soul
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154261 },	-- Chi-Ji
 							coord = { 83.8, 48.9, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Eye of the Empire slain
+									provider = { "n", 153908 },	-- Eye of the Empire
+									coord = { 51.8, 67.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 					})),
 					n(RARES, sharedData({
@@ -275,12 +383,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}, {
 						q(56076, {	-- Abyssal Ritual
 							coord = { 74.2, 40.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Depths Monstrosity slain
+									provider = { "n", 153171 },	-- Depths Monstrosity
+									coord = { 74.4, 39.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(56163, {	-- Bound Guardian
 							coord = { 60.5, 43.3, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Depthsborn Binder slain
+									provider = { "n", 154200 },	-- Depthsborn Binder
+									coord = { 61.4, 43.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+								objective(2, {	-- 0/1 Pristine Droplet slain
+									provider = { "n", 154187 },	-- Pristine Droplet
+									coord = { 60.4, 43.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(56180, {	-- Bound Guardian
 							coord = { 79.6, 54.3, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Depthsborn Binder slain
+									providers = {
+										{ "n", 154329 },	-- Depthsborn Binder
+										{ "n", 154559 },	-- Deeplord Zrihj
+										{ "n", 154328 },	-- Pristine Droplet
+									},
+									coords = {
+										{ 78.8, 54.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 66.8, 68.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 79.6, 54.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
+							},
 						}),
 						q(58442, {	-- Consuming Maw
 							coord = { 81.4, 49.5, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
@@ -293,18 +431,45 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(57146, {	-- Corruption Tear
 							coord = { 74.2, 40.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Corruption Tear slain
+									provider = { "n", 156472 },	-- Corruption Tear
+								}),
+							},
 						}),
 						q(56099, {	-- Font of Corruption
 							coord = { 60.4, 67.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Font of Corruption slain
+									provider = { "n", 154118 },	-- Font of Corruption
+								}),
+							},
 						}),
 						q(57379, {	-- Infested Jade Statue
 							coord = { 76.4, 51.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Twitching Eye slain
+									provider = { "n", 157532 },	-- Twitching Eye
+								}),
+							},
 						}),
 						q(56090, {	-- Protecting the Stout
 							coord = { 42.4, 67.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Vshj'ix the Seeker slain
+									provider = { "n", 154104 },	-- Vshj'ix the Seeker
+									coord = { 41.0, 66.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57375, {	-- Pulsating Mound
 							coord = { 69.2, 21.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Living Growth slain
+									provider = { "n", 157529 },	-- Living Growth
+									coord = { 69.0, 21.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(56177, {	-- Void Conduit
 							coords = {
@@ -345,6 +510,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isWorldQuest = true,
 				isWeekly = true,
 				groups = {
+					objective(1, {	-- 0/100% Push back the mogu forces
+						providers = {
+							{ "n", 155950 },	-- Anima Globule
+							{ "n", 156675 },	-- Zan-Tien Scout
+							{ "n", 156708 },	-- Zan-tien Quilen
+							{ "n", 153106 },	-- Dokani Bloodshaper
+							{ "n", 155959 },	-- Deathbound Servant
+							{ "n", 156046 },	-- Zan-tien Quilen
+							{ "n", 163411 },	-- Zan-Tien Raider
+							{ "n", 153094 },	-- Zan-Tien Raider
+							{ "n", 153107 },	-- Dokani Shadewalker
+							{ "n", 156043 },	-- Zan-Tien Raider
+							{ "n", 156535 },	-- Enslaved Clearscale
+							{ "n", 163422 },	-- Zan-tien Quilen
+						},
+					}),
 					n(QUESTS, {
 						-- Assault questline
 						q(57067, {	-- Mogu at the Gates	-- showed up when the Warring Clans assault was up. is there a pre-req?
@@ -358,6 +539,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								{ 43.9, 4.9, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 								{ 55.5, 91.1, KUN_LAI_SUMMIT },
 							},
+							groups = {
+								objective(1, {	-- 0/1 Chen's Kite mounted
+									provider = { "n", 156354 },	-- Chen's Kite
+									coord = { 55.6, 91.2, KUN_LAI_SUMMIT },
+								}),
+							},
 						}),
 					}),
 					-- Dailies
@@ -369,6 +556,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 158673 },	-- Kun Autumnlight
 							coord = { 38.4, 75.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
+								objective(1, {	-- 0/5 Petrified Warrior freed
+									provider = { "n", 156153 },	-- Petrified Warrior
+									coord = { 29.0, 39.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
 								i(170497),	-- Stoneshaper Rod
 							},
 						}),
@@ -376,11 +567,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154444 },	-- Stormspeaker Qian
 							coord = { 44.7, 73.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Mogu Statues destroyed
+									provider = { "n", 156335 },	-- Mogu Statue
+								}),
+							},
 						}),
 						q(58476, {	-- Bringing the Thunder
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 158674 },	-- Anji Autumnlight
 							coord = { 38.4, 75.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/12 Zan-Tien mogu slain
+									providers = {
+										{ "n", 153094 },	-- Zan-Tien Raider
+										{ "n", 157156 },	-- Torsheg <Zan-Tien Warlord>
+										{ "n", 157345 },	-- Zan-Tien Subjugator
+										{ "n", 153095 },	-- Zan-Tien Caller
+										{ "n", 157160 },	-- Houndlord Ren
+										{ "n", 157443 },	-- Xiln the Mountain
+										{ "n", 163411 },	-- Zan-Tien Raider
+									},
+								}),
+							},
 						}),
 						q(57720, {	-- Champions of the Mogu
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -392,18 +601,57 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 154677 },	-- Forgemaster Han <Repairs>
 							coord = { 43.8, 71.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
-								i(174747),	-- Mogu Armament (QI!)
+								objective(1, {	-- 0/10 Mogu Armament
+									providers = {
+										{ "i", 174747 },	-- Mogu Armament
+										{ "o", 341805 },	-- Mogu Weapon
+										{ "o", 341804 },	-- Mogu Weapon
+										{ "o", 341803 },	-- Mogu Weapon
+									},
+									coords = {
+										{ 8.4, 36.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 10.4, 41.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 10.5, 28.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 10.9, 36.3, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 14.9, 32.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 16.0, 42.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 18.0, 37.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 18.9, 43.5, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 20.6, 28.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 22.8, 39.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
 							},
 						}),
 						q(58479, {	-- Lightning Crashes
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154444 },	-- Stormspeaker Qian
 							coord = { 44.7, 73.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Lightning Rod destroyed
+									provider = { "o", 332584 },	-- Lightning Rod
+									coord = { 46.9, 56.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58478, {	-- No Stone Unbroken
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154444 },	-- Stormspeaker Qian
 							coord = { 44.7, 73.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/10 Baruk mogu slain
+									providers = {
+										{ "n", 153099 },	-- Baruk Protector
+										{ "n", 155957 },	-- Baruk Stoneshaper
+										{ "n", 157171 },	-- Heixi the Stonelord
+									},
+									coords = {
+										{ 20.2, 18.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 28.8, 39.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 28.4, 40.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
+							},
 						}),
 						q(58487, {	-- Plunder the Plunderers
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -430,19 +678,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 158673 },	-- Kun Autumnlight
 							coord = { 38.4, 75.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Blood Fonts destroyed
+									provider = { "n", 156079 },	-- Blood Font
+									coord = { 51.0, 63.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57721, {	-- Spoils of War
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154677 },	-- Forgemaster Han
 							coord = { 43.9, 71.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
-								i(172463),	-- Salvaged Mogu Armor (QI!)
+								objective(1, {	-- 0/12 Salvaged Mogu Armor
+									providers = {
+										{ "i", 172463 },	-- Salvaged Mogu Armor
+										{ "o", 339731 },	-- Spirit Reliquary
+									},
+									coord = { 23.2, 37.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
 							},
 						}),
 						q(58740, {	-- Subjugated Serpents
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 158674 },	-- Anji Autumnlight
 							coord = { 38.4, 75.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/4 Onyx Warserpent slain
+									provider = { "n", 153208 },	-- Onyx Warserpent
+									coord = { 14.8, 27.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58477, {	-- Through Blood and Dirt and Bone
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -587,6 +853,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}, {
 						q(58367, {	-- Baruk Demolisher
 							coord = { 22.5, 36.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Baruk Demolisher slain
+									provider = { "n", 161070 },	-- Baruk Demolisher
+									coord = { 22.4, 36.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57087, {	-- Baruk Obliterator
 							coord = { 31.3, 28.9, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
@@ -596,12 +868,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(57339, {	-- Construction Ritual
 							coord = { 25.2, 17.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Tiger Statue slain
+									provider = { "n", 157389 },	-- Tiger Statue
+								}),
+							},
 						}),
 						q(57158, {	-- Electric Empowerment
 							coord = { 15.0, 23.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Menek the Infused slain
+									provider = { "n", 156549 },	-- Menek the Infused
+									coord = { 14.6, 23.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58370, {	-- Empowered Demolisher
 							coord = { 26.7, 16.9, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Baruk Demolisher slain
+									provider = { "n", 161089 },	-- Baruk Demolisher
+									coord = { 26.4, 16.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57171, {	-- Goldbough Guardian
 							coord = { 20.4, 12.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
@@ -611,14 +900,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(57299, {	-- Mysterious Sarcophagus
 							coord = { 50.0, 63.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Screaming Soul slain
+									provider = { "n", 157298 },	-- Screaming Soul
+									coord = { 50.2, 64.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57323, {	-- Serpent Binding
 							coord = { 24.7, 47.9, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Haofeng slain
+									provider = { "n", 157341 },	-- Haofeng
+									coord = { 24.6, 47.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57256, {	-- Stormchosen Arena
 							coord = { 17.0, 45.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 						}),
 						q(57049, {	-- Vault of Souls
+							objective(1, {	-- 0/1 Guardian of the Vault slain
+								provider = { "n", 156271 },	-- Guardian of the Vault
+								coord = { 19.6, 7.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							}),
 							-- coord?
 						}),
 						q(57023, {	-- Weighted Mogu Artifact
@@ -652,7 +957,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isWorldQuest = true,
 				isWeekly = true,
 				groups = {
-					i(169888),	-- Ooze-covered Amber (QI!)
 					n(QUESTS, {
 						-- Assault questline
 						q(56617, {	-- A Unified Swarm
@@ -673,9 +977,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							qg = 155582,	-- Taoshi
 							coord = { 45.3, 16.4, DREAD_WASTES },
 							groups = {
-								i(169866),	-- Corrupted Amber Chunk (QI!)
 								objective(1, {	-- 0/8 Corrupted Amber Chunk
-									provider = { "i", 169866 },	-- Corrupted Amber Chunk (QI!)
+									provider = { "i", 169866 },	-- Corrupted Amber Chunk
 									crs = {
 										155542,	-- Zara'thik Ambersinger
 										155544,	-- Zara'thik Rootguard
@@ -689,16 +992,43 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56574,	-- Reflections in Amber
 							qg = 155562,	-- Shado-Pan Master (Taoshi follower)
 							coord = { 44.8, 19.1, DREAD_WASTES },
+							groups = {
+								objective(1, {	-- 0/12 Kor'thik mantid slain
+									providers = {
+										{ "n", 155554 },	-- Kor'thik Wingguard
+										{ "n", 155555 },	-- Kor'thik Deepblade
+										{ "n", 155556 },	-- Kor'thik Saptender
+									},
+									coord = { 44.6, 19.0, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56645, {	-- Heart of the Swarm
 							sourceQuest = 56617,	-- A Unified Swarm
 							qg = 155707,	-- Taoshi
 							coord = { 53.2, 39.5, DREAD_WASTES },
+							groups = {
+								objective(1, {	-- 0/1 Ride the Shado-Pan Kite
+									provider = { "n", 155494 },	-- Shado-Pan Kite
+									coord = { 53.2, 39.4, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56575, {	-- Once More Into Kor'vess
 							sourceQuest = 56574,	-- Reflections in Amber
 							provider = { "n", 155487 },	-- Taoshi
 							coord = { 13.9, 77.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Amber Taps investigated
+									provider = { "n", 155456 },	-- Amber Taps
+								}),
+								objective(2, {	-- 0/1 Mark of the Empress investigated
+									provider = { "n", 155458 },	-- Mark of the Empress
+								}),
+								objective(3, {	-- 0/1 Heartroot of Kypari Kor investigated
+									provider = { "n", 155459 },	-- Heartwood of Kypari Kor
+								}),
+							},
 						}),
 						q(56616, {	-- Old Faces, New Problems
 							sourceQuests = {
@@ -707,10 +1037,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							qg = 155582,	-- Taoshi
 							coord = { 45.3, 16.4, DREAD_WASTES },
+							groups = {
+								objective(1, {	-- 0/1 Watcher Vl'thax slain
+									provider = { "n", 155471 },	-- Watcher Vl'thax
+									coord = { 47.8, 17.0, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56574, {	-- Reflections in Amber
 							description = "Quest item drops from many rares during Mantid Assault.",
-							provider = { "i", 169888 },	-- Ooze-covered Amber
+							qs = 169888,	-- Ooze-covered Amber (QS!)
 							crs = {
 								160825,	-- Amber-Shaper Esh'ri
 								160872,	-- Destroyer Krox'tazar
@@ -722,6 +1058,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								160867,	-- Kzit'kovok
 								160922,	-- Needler Zhesalla
 							},
+							groups = {
+								objective(1, {	-- 0/1 Ooze-covered Amber
+									provider = { "i", 169888 },	-- Ooze-covered Amber
+								}),
+							},
 						}),
 						q(56578, {	-- Rotten at the Roots
 							sourceQuests = {
@@ -730,6 +1071,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 							qg = 155562,	-- Shadow-Pan Master (Taoshi follower)
 							coord = { 43.1, 13.0, DREAD_WASTES },	-- can really be picked up anywhere
+							groups = {
+								objective(1, {	-- 0/1 Shal'xik the Nameless slain
+									provider = { "n", 155551 },	-- Shal'xik the Nameless
+									coord = { 45.4, 14.8, DREAD_WASTES },
+								}),
+								objective(2, {	-- 0/1 Binder Zz'jalix slain
+									provider = { "n", 155547 },	-- Binder Zz'jalix
+									coord = { 45.2, 18.8, DREAD_WASTES },
+								}),
+								objective(3, {	-- 0/1 Ri'lij the Dreamer slain
+									provider = { "n", 155550 },	-- Ri'lij the Dreamer
+									coord = { 42.6, 14.8, DREAD_WASTES },
+								}),
+								objective(4, {	-- 0/1 Caller Vzj'ax slain
+									provider = { "n", 155548 },	-- Caller Vzj'ax
+									coord = { 42.6, 18.6, DREAD_WASTES },
+								}),
+							},
 						}),
 						q(56647, {	-- The Mantid Threat
 							sourceQuest = 56645,	-- Heart of the Swarm
@@ -750,7 +1109,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 154677 },	-- Forgemaster Han <Repairs>
 							coord = { 43.8, 71.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
-								i(174762),	-- Amber Blade (QI!)
+								objective(1, {	-- 0/12 Amber Blade
+									provider = { "i", 174762 },	-- Amber Blade
+								}),
 							},
 						}),
 						q(58754, {	-- Champions of the Swarm
@@ -762,11 +1123,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154444 },	-- Stormspeaker Qian
 							coord = { 44.7, 73.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/10 Vil'thik Larva squashed
+									provider = { "o", 334940 },	-- Vil'thik Larva
+									coord = { 18.6, 67.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58756, {	-- Dread Menders
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 161405 },	-- Taoshi
 							coord = { 37.2, 79.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Mantid ambercasters slain
+									providers = {
+										{ "n", 153255 },	-- Vil'thik Amber-Mender
+										{ "n", 157757 },	-- Vil'thik Amber-Shaper
+										{ "n", 160825 },	-- Amber-Shaper Esh'ri
+										{ "n", 162887 },	-- Zara'thik Depthspeaker
+										{ "n", 153273 },	-- Zara'thik Depthspeaker
+										{ "n", 157942 },	-- Klaxxi Wakener
+										{ "n", 161371 },	-- Zara'thik Ambershaper
+										{ "n", 163379 },	-- Zara'thik Depthspeaker
+										{ "n", 157724 },	-- Vil'thik Amber-Mender
+										{ "n", 157984 },	-- Vil'thik Amber-Mender
+									},
+								}),
+							},
 						}),
 						q(58763, {	-- Halting Production
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -777,6 +1160,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 158674 },	-- Anji Autumnlight
 							coord = { 38.4, 75.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/4 Kunchong Destroyer slain
+									providers = {
+										{ "n", 153278 },	-- Kunchong Destroyer
+										{ "n", 160872 },	-- Destroyer Krox'tazar
+										{ "n", 161672 },	-- Kri'vin
+									},
+									coords = {
+										{ 31.2, 60.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 15.0, 37.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 13.6, 56.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
+							},
 						}),
 						q(58765, {	-- Siege Breaker
 							sourceQuest = 56771,	-- Time-Lost Warriors
@@ -793,23 +1190,71 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							provider = { "n", 158673 },	-- Kun Autumnlight
 							coord = { 38.4, 75.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
-								i(174763),	-- Golden Lotus Supplies (QI!)
+								objective(1, {	-- 0/3 Golden Lotus Supplies
+									providers = {
+										{ "i", 174763 },	-- Golden Lotus Supplies
+										{ "o", 341469 },	-- Ambered Coffer
+										{ "o", 339465 },	-- Ambered Cache
+										{ "o", 339464 },	-- Ambered Cache
+										{ "o", 339468 },	-- Ambered Cache
+										{ "o", 339467 },	-- Ambered Cache
+										{ "o", 339466 },	-- Ambered Cache
+									},
+									coords = {
+										{ 21.4, 62.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 15.9, 19.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 17.4, 26.3, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 19.0, 13.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 21.0, 14.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 21.8, 23.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 21.9, 28.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 25.4, 28.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 26.4, 11.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 27.0, 18.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
 							},
 						}),
 						q(58762, {	-- Taken by the Swarm
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 158673 },	-- Kun Autumnlight
 							coord = { 38.4, 75.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/6 Golden Lotus prisoner freed
+									provider = { "o", 341470 },	-- Hardened Amber Cage
+									coord = { 17.5, 68.3, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58757, {	-- Testing the Untested
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 154444 },	-- Stormspeaker Qian
 							coord = { 44.7, 73.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/12 Vil'thik Swarmborn slain
+									provider = { "n", 157808 },	-- Vil'thik Swarmborn
+									coord = { 6.4, 43.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(58759, {	-- The Empress' Guard
 							sourceQuest = 56771,	-- Time-Lost Warriors
 							provider = { "n", 161405 },	-- Taoshi
 							coord = { 37.2, 79.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/8 Zara'thik mantid slain
+									providers = {
+										{ "n", 157792 },	-- Zara'thik Hive-Guard
+										{ "n", 158052 },	-- Zara'thik Skirmisher
+										{ "n", 161371 },	-- Zara'thik Ambershaper
+										{ "n", 162884 },	-- Zara'thik Skirmisher
+										{ "n", 162886 },	-- Zara'thik Hive-Guard
+										{ "n", 157793 },	-- Zara'thik Soldier
+										{ "n", 161370 },	-- Zara'thik Swarmguard
+										{ "n", 162885 },	-- Zara'thik Soldier
+									},
+								}),
+							},
 						}),
 					})),
 					-- Common Items dropped by any rare
@@ -909,12 +1354,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}, {
 						q(57445, {	-- Chin's Noodle Cart
 							coord = { 29.14, 60.89, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Vil'thik Quickblade slain
+									providers = {
+										{ "n", 157617 },	-- Vil'thik Quickblade
+										{ "n", 157621 },	-- Vil'thik Ambersinger
+									},
+									coords = {
+										{ 29.2, 60.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 29.4, 60.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
+								}),
+							},
 						}),
 						q(57085, {	-- Empowered War Wagon
 							coord = { 11.0, 64.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Shadow-Pan Munitions slain
+									provider = { "n", 156300 },	-- Shadow-Pan Munitions
+								}),
+								objective(2, {	-- 0/1 Empowered War Wagon slain
+									provider = { "n", 156289 },	-- Empowered War Wagon
+									coord = { 10.6, 64.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57521, {	-- Empowered War Wagon
 							coord = { 09.0, 27.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Shadow-Pan Munitions slain
+									provider = { "n", 156300 },	-- Shadow-Pan Munitions
+								}),
+								objective(2, {	-- 0/1 Empowered War Wagon slain
+									provider = { "n", 158037 },	-- Empowered War Wagon
+									coord = { 9.0, 26.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57540, {	-- Kunchong Incubator
 							coord = { 18.58, 65.75, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
@@ -927,30 +1402,79 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						q(57384, {	-- Mending Monstrosity
 							coord = { 19.0, 72.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Mending Amber slain
+									provider = { "n", 157552 },	-- Mending Amber
+								}),
+								objective(2, {	-- 0/1 Hovok slain
+									provider = { "n", 153241 },	-- Hovok
+									coord = { 19.4, 72.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57404, {	-- Ravager Hive
 							coord = { 27.0, 47.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 						}),
 						q(57484, {	-- Ritual of Wakening
 							coord = { 16.9, 45.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Klaxxi Wakener slain
+									provider = { "n", 157942 },	-- Klaxxi Wakener
+									coord = { 17.4, 45.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+								objective(2, {	-- 0/1 Unearthed Paragon slain
+									provider = { "n", 157934 },	-- Unearthed Paragon
+									coord = { 16.8, 46.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57542, {	-- Swarm Caller
 							coord = { 31.1, 61.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Swarm Caller slain
+									provider = { "n", 158114 },	-- Swarm Caller
+									coord = { 31.0, 61.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57517, {	-- Swarm Caller
 							coord = { 25.7, 36.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Swarm Caller slain
+									provider = { "n", 158033 },	-- Swarm Caller
+									coord = { 25.6, 36.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57519, {	-- Swarm Caller
 							coord = { 27.0, 17.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Swarm Caller slain
+									provider = { "n", 158036 },	-- Swarm Caller
+									coord = { 27.0, 17.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57453, {	-- Swarm Caller
 							coord = { 14.0, 33.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Swarm Caller slain
+									provider = { "n", 157718 },	-- Swarm Caller
+									coord = { 14.2, 33.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 						q(57476, {	-- Vil'thik Feeding Grounds
 							coord = { 11.3, 40.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 						}),
 						q(57508, {	-- Zara'thik War Banner
 							coord = { 11.0, 48.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							groups = {
+								objective(1, {	-- 0/1 Commander I'juk slain
+									provider = { "n", 157985 },	-- Commander I'juk
+									coord = { 10.8, 48.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+								}),
+							},
 						}),
 					})),
 					n(ZONE_DROPS, {
@@ -1017,13 +1541,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						sourceQuest = 56537,	-- The Mysterious Sigil
 						provider = { "n", 156003 },	-- Lorewalker Cho
 						coord = { 83.7, 27.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+						groups = {
+							objective(1, {	-- 0/1 The Serpent Masters read
+								provider = { "o", 332549 },	-- The Serpent Masters
+								coord = { 83.5, 27.9, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							}),
+							objective(2, {	-- 0/1 Power through Blood read
+								provider = { "o", 332550 },	-- Power through Blood
+								coord = { 83.0, 27.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							}),
+							objective(3, {	-- 0/1 Will of Stone read
+								provider = { "o", 332551 },	-- Will of Stone
+								coord = { 83.2, 28.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							}),
+							objective(4, {	-- 0/1 The Origins of the Mogu read
+								provider = { "o", 332552 },	-- The Origins of the Mogu
+								coord = { 84.1, 29.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							}),
+						},
 					}),
 					q(56539, {	-- Finding the Rajani
 						sourceQuest = 56538,	-- Clans of the Mogu
 						provider = { "n", 156003 },	-- Lorewalker Cho
 						coord = { 83.7, 27.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 						groups = {
-							i(170384),	-- Mogu Scouting Report (QI!)
+							objective(1, {	-- 0/1 Mogu Scouting Report
+								provider = { "i", 170384 },	-- Mogu Scouting Report
+							}),
 						},
 					}),
 					q(56540, {	-- Proof of Tenacity
@@ -1031,7 +1575,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						provider = { "n", 154444 },	-- Stormspeaker Qian
 						coord = { 44.7, 73.9, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 						groups = {
-							i(170385),	-- Conqueror's Trophy (QI!)
+							objective(1, {	-- 0/1 Conqueror's Trophy
+								provider = { "i", 170385 },	-- Conqueror's Trophy
+								crs = {
+									153326,	-- Vil'raxx
+									157156,	-- Torsheg <Zan-Tien Warlord>
+									161672,	-- Kri'vin
+								},
+							}),
 							-- Plate
 							i(173837),	-- Malignant Leviathan's Hauberk
 							i(173836),	-- Malignant Leviathan's Helm
@@ -1075,6 +1626,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						sourceQuest = 56539,	-- Finding the Rajani
 						provider = { "n", 154532 },	-- Magni Bronzebeard
 						coord = { 83.1, 27.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+						groups = {
+							objective(2, {	-- 0/1 Walk with Stormspeaker Qian
+								provider = { "n", 154444 },	-- Stormspeaker Qian
+								coord = { 44.6, 74.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							}),
+							objective(3, {	-- 0/1 Speak with Ra-Den
+								provider = { "n", 154418 },	-- Ra-den <Keeper of Storms>
+								coord = { 45.0, 74.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+							}),
+						},
 					}),
 					-- These are 'accepted' in order to cause the map to show the current Assault area, and can be clicked in chat
 					q(57564, {	-- Mantid Assault Tracker

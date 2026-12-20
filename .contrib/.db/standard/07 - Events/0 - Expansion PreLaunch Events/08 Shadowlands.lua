@@ -230,7 +230,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				lvl = { 50 },
 			}),
 			q(61112, {	-- A Hunger for Flesh (A)
-				provider = { "i", 180712 },	-- Partially Digested Cloth
+				qs = 180712,	-- Partially Digested Cloth (QS!)
 				maps = { STORMWIND_CITY },
 				crs = {
 					174621,	-- Bloodthirsty Ghoul
@@ -247,7 +247,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				lvl = { 50 },
 			}),
 			q(61114, {	-- A Hunger for Flesh (H)
-				provider = { "i", 180719 },	-- Partially Digested Leather
+				qs = 180719,	-- Partially Digested Leather (QS!)
 				maps = { ORGRIMMAR },
 				crs = {
 					174621,	-- Bloodthirsty Ghoul

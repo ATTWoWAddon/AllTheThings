@@ -516,7 +516,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(98226, {	-- The Venomous Abyss: Deception Unmasked [N]
 						qg = 262667,	-- Zul'jarra
-						qi = 280007,	-- Mask Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Mask Fragment
+								provider = { "i", 280007 },	-- Mask Fragment
+								cr = 259854,	-- Hex Lord Malacrass
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -556,7 +561,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(98228, {	-- The Venomous Abyss: Deception Unmasked [H]
 						qg = 262667,	-- Zul'jarra
-						qi = 280089,	-- Mask Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Mask Fragment
+								provider = { "i", 280089 },	-- Mask Fragment
+								cr = 259854,	-- Hex Lord Malacrass
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -583,7 +593,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(98229, {	-- The Venomous Abyss: Deception Unmasked [M]
 						qg = 262667,	-- Zul'jarra
-						qi = 280090,	-- Mask Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Mask Fragment
+								provider = { "i", 280090 },	-- Mask Fragment
+								cr = 259854,	-- Hex Lord Malacrass
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),

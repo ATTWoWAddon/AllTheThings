@@ -523,6 +523,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "戮日者聖所",
 		},
 	},
+[612363] = {
+		readable = "Empty Basket",
+		model = 3857153,
+		text = {
+			en = "Empty Basket",
+		},
+	},
 [612364] = {
 		readable = "Shadowguard Point",
 		model = 6320139,
@@ -1215,6 +1222,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "遺忘的壁畫",
 		},
 	},
+[613830] = {
+		readable = "The Shadow Shard",
+		model = 1044086,
+		text = {
+			en = "The Shadow Shard",
+		},
+	},
 [613836] = {
 		readable = "Burning Keystone",
 		model = 202450,
@@ -1351,6 +1365,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "傳送之門",
 		},
 	},
+[614413] = {
+		readable = "Forgotten Urn",
+		model = 6870560,
+		text = {
+			en = "Forgotten Urn",
+		},
+	},
 [614483] = {
 		readable = "Peculiar Cauldron",
 		model = 6865595,
@@ -1426,6 +1447,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "霜害外袍",
 		},
 	},
+[614650] = {
+		readable = "Root of War",
+		model = 5913217,
+		text = {
+			en = "Root of War",
+		},
+	},
+[614672] = {
+		readable = "Root of War",
+		model = 5913218,
+		text = {
+			en = "Root of War",
+		},
+	},
 [614679] = {
 		readable = "Crest of Lordaeron",
 		model = 5835628,
@@ -1458,6 +1493,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Миска для краски",
 			cn = "颜料碗",
 			tw = "顏料碗",
+		},
+	},
+[615898] = {
+		readable = "Swamp Apple",
+		text = {
+			en = "Swamp Apple",
 		},
 	},
 [615902] = {
@@ -1611,6 +1652,76 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Забытый нефрит",
 			cn = "被遗忘的宝箱",
 			tw = "被遺忘的儲物箱",
+		},
+	},
+[616260] = {
+		readable = "Blacksmith's Table",
+		model = 4541192,
+		text = {
+			en = "Blacksmith's Table",
+		},
+	},
+[616381] = {
+		readable = "Tinker's Workbench",
+		model = 4541193,
+		text = {
+			en = "Tinker's Workbench",
+		},
+	},
+[616382] = {
+		readable = "Scribe's Drafting Table",
+		model = 4541195,
+		text = {
+			en = "Scribe's Drafting Table",
+		},
+	},
+[616383] = {
+		readable = "Leatherworker's Tool Bench",
+		model = 4541197,
+		text = {
+			en = "Leatherworker's Tool Bench",
+		},
+	},
+[616384] = {
+		readable = "Alchemist's Lab Bench",
+		model = 4541191,
+		text = {
+			en = "Alchemist's Lab Bench",
+		},
+	},
+[616491] = {
+		readable = "Child-Sized Broken Dagger",
+		model = 3461654,
+		text = {
+			en = "Child-Sized Broken Dagger",
+		},
+	},
+[616568] = {
+		readable = "Gut-Piercing Spear",
+		model = 6794073,
+		text = {
+			en = "Gut-Piercing Spear",
+		},
+	},
+[616570] = {
+		readable = "Head-Hewing Sword",
+		model = 6935791,
+		text = {
+			en = "Head-Hewing Sword",
+		},
+	},
+[616575] = {
+		readable = "Void Gate",
+		model = 7390203,
+		text = {
+			en = "Void Gate",
+		},
+	},
+[616629] = {
+		readable = "Antique Tuskarr Teapot",
+		model = 196466,
+		text = {
+			en = "Antique Tuskarr Teapot",
 		},
 	},
 [616681] = {
@@ -2202,6 +2313,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Чертопоротник",
 			cn = "炼狱花",
 			tw = "螢光蕨",
+		},
+	},
+[617994] = {
+		readable = "Amani War Drum",
+		model = 6153822,
+		text = {
+			en = "Amani War Drum",
 		},
 	},
 [618016] = {
@@ -3003,6 +3121,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "探究營火",
 		},
 	},
+[618960] = {
+		readable = "Summoning Pylon",
+		model = 6224354,
+		text = {
+			en = "Summoning Pylon",
+		},
+	},
 [619217] = {
 		readable = "Overtaken Voidcaster",
 		model = 511490,
@@ -3020,6 +3145,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "受壓制的虛無法師",
 		},
 	},
+[619345] = {
+		readable = "Bonfire",
+		model = 7109403,
+		text = {
+			en = "Bonfire",
+		},
+	},
+[619349] = {
+		readable = "Rock Giant Sinew",
+		model = 6684007,
+		text = {
+			en = "Rock Giant Sinew",
+		},
+	},
+[619406] = {
+		readable = "Weathered Shrine Piece",
+		model = 6684005,
+		text = {
+			en = "Weathered Shrine Piece",
+		},
+	},
 [619450] = {
 		readable = "Lady's Tear Moss",
 		model = 1115597,
@@ -3035,6 +3181,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Мох \"Девичьи слезы\"",
 			-- TODO: cn = "",
 			tw = "女士之淚苔蘚",
+		},
+	},
+[619613] = {
+		readable = "Pilfered Amani Tablet",
+		model = 6212411,
+		text = {
+			en = "Pilfered Amani Tablet",
 		},
 	},
 [619616] = {
@@ -3527,6 +3680,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "Waterlogged Crate",
 			tw = "浸水的木箱",
 		},
+[619935] = {
+		readable = "Rotted Swampwood",
+		text = {
+			en = "Rotted Swampwood",
+		},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

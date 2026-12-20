@@ -111,6 +111,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/1 Head of Baron Rivendare
 							provider = { "i", 13251 },	-- Head of Baron Rivendare
+							cr = 45412,	-- Lord Aurius Rivendare
 						}),
 					},
 				}),
@@ -488,7 +489,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(5262, {	-- The Truth Comes Crashing Down
 					sourceQuest = 5251,	-- The Archivist
-					provider = { "i", 13250 },	-- Head of Balnazzar
+					qs = 13250,	-- Head of Balnazzar (QS!)
 					timeline = { REMOVED_4_0_3 },
 					lvl = 55,
 				}),
@@ -920,10 +921,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 								questID = 8968,	-- The Left Piece of Lord Valthalak's Amulet [HUNTER, ROGUE]
 								provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+								crs = {
+									16080,	-- Mor Grayhoof
+									16118,	-- Kormok
+								},
 							}),
 							objective(2, {	-- 0/1 Right Piece of Lord Valthalak's Amulet
 								questID = 8991,	-- The Right Piece of Lord Valthalak's Amulet [PRIEST, MAGE]
 								provider = { "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+								crs = {
+									16080,	-- Mor Grayhoof
+									16097,	-- Isalien
+									16101,	-- Jarien
+									16118,	-- Kormok
+								},
 							}),
 							i(22329),	-- Scepter of Interminable Focus
 							i(22327),	-- Amulet of the Redeemed

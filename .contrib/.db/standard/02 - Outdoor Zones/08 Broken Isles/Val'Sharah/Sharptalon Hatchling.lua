@@ -45,6 +45,9 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					sourceQuest = 45005,	-- The Uncongenial Faction
 					provider = { "n", 115786 },	-- Sharptalon Hatchling
 					groups = {
+						objective(1, {	-- 0/1 Dirty Spoon
+							provider = { "i", 142500 },	-- Dirty Spoon
+						}),
 						i(142496),	-- Dirty Spoon (TOY!)
 					},
 				}),
@@ -52,6 +55,10 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					sourceQuest = 45017,	-- Sharptalon Team Rumble
 					provider = { "n", 115786 },	-- Sharptalon Hatchling
 					groups = {
+						objective(2, {	-- 0/1 Injured Sharptalon Matriarch healed
+							provider = { "n", 116141 },	-- Injured Sharptalon Matriarch
+							coord = { 47.0, 10.4, VALSHARAH },
+						}),
 						i(137580),	-- Viridian Sharptalon (MOUNT!)
 					},
 				}),

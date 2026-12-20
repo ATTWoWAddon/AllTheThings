@@ -73,6 +73,55 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						{ 58.0, 34.6, THE_AZURE_SPAN },
 					},
 					groups = {
+						objective(1, {	-- 0/1 Forgemaster Slain
+							providers = {
+								{ "n", 201625 },	-- Forgemaster Kraglin
+								{ "n", 203709 },	-- Forgemaster Algrin
+							},
+							coords = {
+								{ 74.0, 72.0, OHNAHRAN_PLAINS },
+								{ 55.4, 34.8, THE_AZURE_SPAN },
+							},
+						}),
+						objective(2, {	-- 0/5 Ward of Igira
+							providers = {
+								{ "i", 203430 },	-- Ward of Igira
+								{ "o", 387517 },	-- Infusing Hammer
+							},
+							coords = {
+								{ 73.8, 71.3, OHNAHRAN_PLAINS },
+								{ 52.9, 33.0, THE_AZURE_SPAN },
+							},
+							crs = {
+								200451,	-- Zaqali Blazestalker
+								200452,	-- Zaqali Heatbinder
+								200453,	-- Zaqali Cragslasher
+								200454,	-- Zaqali Firecaller
+								200931,	-- Primal Nightflame
+								201097,	-- Zaqali Cragslasher
+								201218,	-- Shadowflame Primalist
+								201439,	-- Trueborn Dropflame
+								202439,	-- Zaqali Wingripper
+							},
+						}),
+						objective(3, {	-- 0/5 Ward of Fyrakk
+							providers = {
+								{ "i", 203683 },	-- Ward of Fyrakk
+								{ "o", 387515 },	-- Molten Slag
+								{ "o", 387516 },	-- Infused Spear
+							},
+							coords = {
+								{ 74.5, 71.7, OHNAHRAN_PLAINS },
+								{ 74.0, 71.9, OHNAHRAN_PLAINS },
+								{ 54.8, 33.2, THE_AZURE_SPAN },
+								{ 54.7, 35.7, THE_AZURE_SPAN },
+							},
+							crs = {
+								201054,	-- Crimson Oldblood <Crucible Guardian>
+								203699,	-- Half-bound Rageflame <Crucible Guardian>
+								203703,	-- Flamebringer Rageblood <Crucible Guardian>
+							},
+						}),
 						ach(18867, {	-- Through the Ashes and Flames
 							timeline = { ADDED_10_1_7 },
 						}),
@@ -82,27 +131,60 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				q(74573, {	-- Aerial Support
 					provider = { "n", 201648 },	-- Somnikus
 					coord = { 75.2, 69.2, OHNAHRAN_PLAINS },
+					groups = {
+						objective(1, {	-- 0/3 Primalist Portals weakened
+							providers = {
+								{ "n", 203460 },	-- Primalist Portal
+								{ "n", 203485 },	-- Primalist Portal
+								{ "n", 203488 },	-- Primalist Portal
+							},
+							coords = {
+								{ 73.4, 70.0, OHNAHRAN_PLAINS },
+								{ 73.0, 72.4, OHNAHRAN_PLAINS },
+								{ 74.8, 72.0, OHNAHRAN_PLAINS },
+							},
+						}),
+					},
 				}),
 				q(74570, {	-- Aid Our Wounded
 					provider = { "n", 201861 },	-- Tigari Khan
 					coord = { 75.6, 69.1, OHNAHRAN_PLAINS },
 					groups = {
+						objective(1, {	-- 0/6 Allies healed
+							provider = { "i", 203731 },	-- Enchanted Bandage
+						}),
 						i(203731),	-- Enchanted Bandage
 					},
 				}),
 				q(75168, {	-- Air Control
 					provider = { "n", 201090 },	-- Mayla Highmountain
 					coord = { 74.9, 69.6, OHNAHRAN_PLAINS },
+					groups = {
+						objective(1, {	-- 0/4 Primal Nightflames knocked to the ground or slain
+							provider = { "n", 200931 },	-- Primal Nightflame
+							coord = { 76.0, 71.0, OHNAHRAN_PLAINS },
+						}),
+					},
 				}),
 				q(74571, {	-- Clear a Path
 					provider = { "n", 201876 },	-- Baine Bloodhoof
 					coord = { 75.1, 69.6, OHNAHRAN_PLAINS },
+					groups = {
+						objective(1, {	-- 0/6 Djaradin Barricades Destroyed
+							provider = { "o", 386634 },	-- Djaradin Barricade
+							coord = { 75.1, 70.0, OHNAHRAN_PLAINS },
+						}),
+					},
 				}),
 				q(74569, {	-- Deny Them Resources
 					provider = { "n", 201860 },	-- Khanam Matra Sarest
 					coord = { 75.6, 69.9, OHNAHRAN_PLAINS },
 					groups = {
-						o(386649, {
+						objective(1, {	-- 0/6 Suffused Ingots
+							providers = {
+								{ "i", 204699 },	-- Suffused Ingots
+								{ "o", 386649 },	-- Infusion Supplies
+							},
 							coords = {
 								{ 73.3, 70.1, OHNAHRAN_PLAINS },
 								{ 73.3, 71.0, OHNAHRAN_PLAINS },
@@ -111,12 +193,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								{ 74.4, 72.3, OHNAHRAN_PLAINS },
 								{ 74.5, 71.5, OHNAHRAN_PLAINS },
 							},
-							groups = { i(204699) },	-- Suffused Ingots (QI!)
 						}),
 					},
 				}),
 				q(74775, {	-- Disciple of Fyrakk: Kretchenwrath
-					provider = { "i", 204071 },	-- Head of Kretchenwrath
+					qs = 204071,	-- Head of Kretchenwrath (QS!)
 					-- maps = { OHNAHRAN_PLAINS },
 					isWeekly = IGNORED_VALUE,	-- One-Time
 					_drop = { "g" },	-- Drop Crest
@@ -132,26 +213,65 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				q(74572, {	-- Make it Rain
 					provider = { "n", 201861 },	-- Tigari Khan
 					coord = { 75.6, 69.1, OHNAHRAN_PLAINS },
+					groups = {
+						objective(2, {	-- 0/100% Extinguish Fires
+							provider = { "n", 201864 },	-- Extinguishable Fire
+						}),
+					},
 				}),
 				q(74568, {	-- They Who Would Burn Us
 					provider = { "n", 201090 },	-- Mayla Highmountain
 					coord = { 74.9, 69.6, OHNAHRAN_PLAINS },
+					groups = {
+						objective(1, {	-- 0/12 Fyrakk's Forces Slain
+							providers = {
+								{ "n", 200420 },	-- Shadowflame Phoenix
+								{ "n", 200452 },	-- Zaqali Heatbinder
+								{ "n", 200931 },	-- Primal Nightflame
+								{ "n", 201218 },	-- Shadowflame Primalist
+								{ "n", 201625 },	-- Forgemaster Kraglin
+								{ "n", 203411 },	-- Shadeisethal <Disciple of Fyrakk>
+								{ "n", 203703 },	-- Flamebringer Rageblood <Crucible Guardian>
+								{ "n", 204207 },	-- Burned Ravager
+								{ "n", 200449 },	-- Raging Shadowflame
+								{ "n", 200453 },	-- Zaqali Cragslasher
+								{ "n", 201054 },	-- Crimson Oldblood <Crucible Guardian>
+								{ "n", 201341 },	-- Zaqali Hauler
+							},
+						}),
+					},
 				}),
 				q(75181, {	-- Volunteer Fire Fighters
 					provider = { "n", 201861 },	-- Tigari Khan
 					coord = { 75.6, 69.1, OHNAHRAN_PLAINS },
+					groups = {
+						objective(2, {	-- 0/100% Fires extinguished
+							provider = { "n", 203262 },	-- Extinguishable Fire
+						}),
+					},
 				}),
 					-- Azure Span --
 				q(75375, {	-- Burning Ice
 					provider = { "n", 203603 },	-- Brena
 					coord = { 58.6, 34.3, THE_AZURE_SPAN },
+					groups = {
+						objective(2, {	-- 0/100% Extinguish Fires
+							provider = { "n", 203724 },	-- Extinguishable Fire
+						}),
+					},
 				}),
 				q(75373, {	-- Charge of the Ottuk Brigade
 					provider = { "n", 203601 },	-- Blubberwall
 					coord = { 57.7, 34.4, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Djaradin Barricades Destroyed
+							provider = { "o", 398093 },	-- Djaradin Barricade
+							coord = { 57.2, 34.4, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 				q(75239, {	-- Disciple of Fyrakk: Shadeisethal
-					provider = { "i", 204683 },	-- Head of Shadeisethal
+					qs = 204683,	-- Head of Shadeisethal (QS!)
 					-- maps = { THE_AZURE_SPAN },
 					isWeekly = IGNORED_VALUE,	-- One-Time
 					_drop = { "g" },	-- Drop Crest
@@ -163,14 +283,43 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				q(75372, {	-- Drive Them Before Us
 					provider = { "n", 203601 },	-- Blubberwall
 					coord = { 57.7, 34.4, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/12 Fyrakk's Forces Slain
+							providers = {
+								{ "n", 200420 },	-- Shadowflame Phoenix
+								{ "n", 200452 },	-- Zaqali Heatbinder
+								{ "n", 200931 },	-- Primal Nightflame
+								{ "n", 201218 },	-- Shadowflame Primalist
+								{ "n", 201625 },	-- Forgemaster Kraglin
+								{ "n", 203411 },	-- Shadeisethal <Disciple of Fyrakk>
+								{ "n", 203703 },	-- Flamebringer Rageblood <Crucible Guardian>
+								{ "n", 204207 },	-- Burned Ravager
+								{ "n", 200449 },	-- Raging Shadowflame
+								{ "n", 200453 },	-- Zaqali Cragslasher
+								{ "n", 201054 },	-- Crimson Oldblood <Crucible Guardian>
+								{ "n", 201341 },	-- Zaqali Hauler
+							},
+						}),
+					},
 				}),
 				q(75383, {	-- Hideaway No More
 					provider = { "n", 203604 },	-- Old Grimtusk
 					coord = { 58.4, 33.4, THE_AZURE_SPAN },
+					groups = {
+						objective(2, {	-- 0/100% Fires extinguished
+							provider = { "n", 203720 },	-- Extinguishable Fire
+						}),
+					},
 				}),
 				q(75377, {	-- Maintaining the Barricade
 					provider = { "n", 203522 },	-- Archmage Khadgar
 					coord = { 58.4, 34.4, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/4 Primal Nightflames knocked to the ground or slain
+							provider = { "n", 200931 },	-- Primal Nightflame
+							coord = { 76.0, 71.0, OHNAHRAN_PLAINS },
+						}),
+					},
 				}),
 				q(75384, {	-- Payback's a Mammoth
 					provider = { "n", 203604 },	-- Old Grimtusk
@@ -179,14 +328,52 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				q(75382, {	-- Portal Combat
 					provider = { "n", 203520 },	-- Stellagosa
 					coord = { 57.9, 34.5, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/3 Primalist Portals weakened
+							providers = {
+								{ "n", 203801 },	-- Primalist Portal
+								{ "n", 203802 },	-- Primalist Portal
+								{ "n", 203803 },	-- Primalist Portal
+							},
+							coords = {
+								{ 56.2, 30.8, THE_AZURE_SPAN },
+								{ 53.8, 32.2, THE_AZURE_SPAN },
+								{ 55.0, 34.2, THE_AZURE_SPAN },
+							},
+						}),
+					},
 				}),
 				q(75376, {	-- Suffuse, Reuse, Recycle
 					provider = { "n", 203522 },	-- Archmage Khadgar
 					coord = { 58.4, 34.5, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Suffused Ingots
+							providers = {
+								{ "i", 204699 },	-- Suffused Ingots
+								{ "o", 398094 },	-- Infusion Supplies
+								{ "o", 386649 },	-- Infusion Supplies
+							},
+							coords = {
+								{ 52.9, 32.9, THE_AZURE_SPAN },
+								{ 53.2, 31.2, THE_AZURE_SPAN },
+								{ 54.0, 30.2, THE_AZURE_SPAN },
+								{ 54.4, 31.4, THE_AZURE_SPAN },
+								{ 55.1, 32.4, THE_AZURE_SPAN },
+								{ 55.3, 35.2, THE_AZURE_SPAN },
+								{ 55.7, 30.3, THE_AZURE_SPAN },
+								{ 56.1, 32.6, THE_AZURE_SPAN },
+							},
+						}),
+					},
 				}),
 				q(75374, {	-- To Defend the Span
 					provider = { "n", 203603 },	-- Brena
 					coord = { 58.6, 34.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/6 Allies healed
+							provider = { "i", 203731 },	-- Enchanted Bandage
+						}),
+					},
 				}),
 			})),
 			n(RARES, sharedData({ isWeekly = true }, {
@@ -343,9 +530,45 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 			n(WORLD_QUESTS, sharedData({ isWorldQuest = true }, {
 				q(74501, {	-- Suffusion Camp: Cinderwind
 					coord = { 75.1, 69.3, OHNAHRAN_PLAINS },
+					groups = {
+						objective(1, {	-- 0/100% Suffusion Crucible looted
+							providers = {
+								{ "n", 201054 },	-- Crimson Oldblood <Crucible Guardian>
+								{ "n", 203698 },	-- Rampant Shadowflame <Crucible Guardian>
+								{ "n", 203699 },	-- Half-bound Rageflame <Crucible Guardian>
+								{ "n", 203700 },	-- Flamebringer Shaman <Crucible Guardian>
+							},
+							coord = { 73.6, 71.8, OHNAHRAN_PLAINS },
+						}),
+						objective(2, {	-- 0/100% Suffusion Mold looted
+							providers = {
+								{ "n", 201625 },	-- Forgemaster Kraglin
+								{ "n", 203709 },	-- Forgemaster Algrin
+							},
+							coord = { 74.0, 72.0, OHNAHRAN_PLAINS },
+						}),
+					},
 				}),
 				q(75280, {	-- Suffusion Camp: Frostburn
 					coord = { 56.2, 27.3, THE_AZURE_SPAN },
+					groups = {
+						objective(1, {	-- 0/100% Suffusion Crucible looted
+							providers = {
+								{ "n", 201054 },	-- Crimson Oldblood <Crucible Guardian>
+								{ "n", 203698 },	-- Rampant Shadowflame <Crucible Guardian>
+								{ "n", 203699 },	-- Half-bound Rageflame <Crucible Guardian>
+								{ "n", 203700 },	-- Flamebringer Shaman <Crucible Guardian>
+							},
+							coord = { 73.6, 71.8, OHNAHRAN_PLAINS },
+						}),
+						objective(2, {	-- 0/100% Suffusion Mold looted
+							providers = {
+								{ "n", 201625 },	-- Forgemaster Kraglin
+								{ "n", 203709 },	-- Forgemaster Algrin
+							},
+							coord = { 55.4, 34.8, THE_AZURE_SPAN },
+						}),
+					},
 				}),
 			})),
 			n(ZONE_DROPS, {

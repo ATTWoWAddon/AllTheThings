@@ -965,6 +965,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "隱密藏匿物",
 		},
 	},
+[674213] = {
+		readable = "Stolen Artifacts",
+		model = 6379069,
+		text = {
+			en = "Stolen Artifacts",
+		},
+	},
 [675629] = {
 		readable = "Broken Urn",
 		model = 6870563,
@@ -1689,6 +1696,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "結實的箱子",
 		},
 	},
+[676747] = {
+		readable = "Mislaid Treasure",
+		text = {
+			en = "Mislaid Treasure",
+		},
+	},
 [676759] = {
 		readable = "Sturdy Chest",
 		text = {
@@ -1735,6 +1748,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Прочный сундук",
 			cn = "坚固宝箱",
 			tw = "結實的箱子",
+		},
+	},
+[677411] = {
+		readable = "Mislaid Treasure",
+		text = {
+			en = "Mislaid Treasure",
 		},
 	},
 [677414] = {
@@ -1970,6 +1989,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: cn = "",
 			-- TODO: tw = "",
 		},
+[679038] = {
+		readable = "Mural",
+		model = 7498516,
+		text = {
+			en = "Mural",
+		},
+[679039] = {
+		readable = "Mural",
+		model = 7498518,
+		text = {
+			en = "Mural",
+		},
+[679040] = {
+		readable = "Mural",
+		model = 7498517,
+		text = {
+			en = "Mural",
+		},
+	},
+	},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

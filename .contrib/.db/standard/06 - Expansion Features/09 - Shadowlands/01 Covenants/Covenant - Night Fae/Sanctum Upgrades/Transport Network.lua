@@ -34,6 +34,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(63073, {	-- A Mycelial Network
 									provider = { "n", 165702 },	-- Zayhad, The Builder
 									coord = { 39.6, 55.0, THE_ROOTS },
+									groups = {
+										objective(1, {	-- 0/1 Transportation Network activated
+											provider = { "o", 364972 },	-- Fae Scroll
+											coord = { 54.0, 33.2, THE_ROOTS },
+										}),
+									},
 								}),
 								q(57459, {	-- Fighting For Fungus
 									sourceQuests = {
@@ -42,26 +48,44 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 									provider = { "n", 157710 },	-- Cortinarius
 									coord = { 29.5, 34.8, ARDENWEALD },
+									groups = {
+										objective(1, {	-- 0/1 Speak with Cortinarius
+											provider = { "n", 157710 },	-- Cortinarius
+											coord = { 33.2, 36.4, ARDENWEALD },
+										}),
+									},
 								}),
 								q(57455, {	-- Mushroom For Improvement
 									sourceQuests = { 57454 },	-- Silence in the Stalks
 									provider = { "n", 157710 },	-- Cortinarius
 									coord = { 33.2, 36.3, ARDENWEALD },
 									groups = {
-										i(171989),	-- Pouch of Spores (QI!)
+										objective(1, {	-- 0/15 Mushrooms planted
+											provider = { "i", 171989 },	-- Pouch of Spores
+										}),
 									},
 								}),
 								q(57463, {	-- My Way or the Hyphae
 									sourceQuests = { 57459 },	-- Fighting For Fungus
 									provider = { "n", 166982 },	-- Marasmius
 									coord = { 29.5, 34.6, ARDENWEALD },
+									groups = {
+										objective(1, {	-- 0/30 Masked Invader slain
+											provider = { "n", 158098 },	-- Masked Invader
+											coord = { 31.0, 32.6, ARDENWEALD },
+										}),
+									},
 								}),
 								q(57458, {	-- Ring Repairs
 									sourceQuests = { 57454 },	-- Silence in the Stalks
 									provider = { "n", 157710 },	-- Cortinarius
 									coord = { 33.2, 36.3, ARDENWEALD },
+									qi = 172084,	-- Fungal Beacon (PQI!)
 									groups = {
-										i(172084),	-- Fungal Beacon (QI!)
+										objective(1, {	-- 0/6 Damaged Mushrooms healed
+											provider = { "n", 157772 },	-- Damaged Mushroom
+											coord = { 32.2, 35.8, ARDENWEALD },
+										}),
 									},
 								}),
 								q(57454, {	-- Silence in the Stalks
@@ -74,7 +98,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 166982 },	-- Marasmius
 									coord = { 29.5, 34.6, ARDENWEALD },
 									groups = {
-										i(178033),	-- Talkative Spore (QI!)
+										objective(1, {	-- 0/1 Plant the Talkative Spore
+											provider = { "i", 178033 },	-- Talkative Spore
+										}),
 									},
 								}),
 							}),
@@ -86,22 +112,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							}, {
 								q(62606, {	-- A Blackthorn Blend
 									groups = {
-										i(183840),	-- Blackthorn Clay (QI!)
+										objective(1, {	-- 0/6 Blackthorn Clay
+											providers = {
+												{ "i", 183840 },	-- Blackthorn Clay
+												{ "o", 358528 },	-- Cracked Vertosol
+											},
+										}),
 									},
 								}),
 								q(62608, {	-- A Royal Treat
 									groups = {
-										i(183837),	-- Royal Peat (QI!)
+										objective(1, {	-- 0/6 Royal Peat
+											providers = {
+												{ "i", 183837 },	-- Royal Peat
+												{ "o", 358527 },	-- Rich Topsoil
+											},
+										}),
 									},
 								}),
 								q(60175, {	-- A Taste of Tirna Noch
 									groups = {
-										i(178215),	-- Leafy Loam (QI!)
+										objective(1, {	-- 0/6 Leafy Loam
+											providers = {
+												{ "i", 178215 },	-- Leafy Loam
+												{ "o", 350997 },	-- Pile of Loam
+											},
+										}),
 									},
 								}),
 								q(62607, {	-- Glittering Gritty Goodness
 									groups = {
-										i(183836),	-- Shimmersilt (QI!)
+										objective(1, {	-- 0/6 Shimmersilt
+											providers = {
+												{ "i", 183836 },	-- Shimmersilt
+												{ "o", 358526 },	-- Shimmering Soil
+											},
+										}),
 									},
 								}),
 								q(62614),	-- Hyphae Patrol: Eventide Grove
@@ -140,25 +186,69 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(62263),	-- Go Beyond! (2)
 								q(62459, {	-- Go Beyond! (3)
 									groups = {
-										i(183725),	-- Moth Net (QI!)
+										objective(2, {	-- 0/8 Selenia Moth netted
+											provider = { "n", 174339 },	-- Selenia Moth
+											coord = { 18.8, 36.2, ARDENWEALD },
+										}),
+										objective(3, {	-- 0/8 Moth Net
+											provider = { "i", 183725 },	-- Moth Net
+										}),
 									},
 								}),
 								q(62417, {	-- Go Beyond! (4)
 									groups = {
-										i(183697),	-- Night Lily (QI!)
+										objective(2, {	-- 0/8 Night Lily
+											providers = {
+												{ "i", 183697 },	-- Night Lily
+												{ "o", 358369 },	-- Night Lily
+											},
+										}),
 									},
 								}),
 								q(60188, {	-- Go Beyond! (5)
 									groups = {
-										i(178464),	-- Discarded Harp (QI!)
-										i(178465),	-- Giant Silk Bundle (QI!)
+										objective(2, {	-- 0/1 Discarded Harp
+											providers = {
+												{ "i", 178464 },	-- Discarded Harp
+												{ "o", 351425 },	-- Discarded Harp
+											},
+											coord = { 18.6, 39.8, ARDENWEALD },
+										}),
+										objective(3, {	-- 0/1 Lonely Matriarch soothed
+											provider = { "n", 167480 },	-- The Lonely Matriarch
+											coord = { 18.2, 37.6, ARDENWEALD },
+										}),
+										objective(4, {	-- 0/1 Giant Silk Bundle
+											providers = {
+												{ "i", 178465 },	-- Giant Silk Bundle
+												{ "o", 351427 },	-- Very Large Silk Bundle
+											},
+											coord = { 18.3, 37.7, ARDENWEALD },
+										}),
 									},
 								}),
 								q(62400),	-- Go Beyond! (6)
 								q(62465, {	-- Go Beyond! (7)
 									groups = {
-										i(183792),	-- Artisan's Implement (QI!)
-										i(183791),	-- Pilfered Materials (QI!)
+										objective(2, {	-- 0/1 Speak with Lyri
+											provider = { "n", 174417 },	-- Lyri <Artisan of the Mists>
+											coord = { 50.4, 7.6, ARDENWEALD },
+										}),
+										objective(3, {	-- 0/6 Pilfered Materials
+											provider = { "i", 183791 },	-- Pilfered Materials
+											crs = {
+												174381,	-- Stranded Witch Doctor
+												174384,	-- Stranded Spriggan
+											},
+										}),
+										objective(4, {	-- 0/1 Artisan's Implement
+											provider = { "i", 183792 },	-- Artisan's Implement
+											crs = {
+												174381,	-- Stranded Witch Doctor
+												174383,	-- Shifting Dread
+												174384,	-- Stranded Spriggan
+											},
+										}),
 									},
 								}),
 							})),

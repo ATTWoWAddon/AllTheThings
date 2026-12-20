@@ -211,6 +211,12 @@ maproot(KALIMDOR, ASHENVALE, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Analynn
+								provider = { "n", 66136 },	-- Analynn <Master Pet Tamer>
+								coord = { 20.2, 29.6, ASHENVALE },
+							}),
+						},
 					}),
 				},
 			}),
@@ -321,6 +327,16 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.7, 36.9, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Ashenvale Wreckers destroyed
+						provider = { "n", 33283 },	-- Ashenvale Wrecker
+						coord = { 26.0, 38.6, ASHENVALE },
+					}),
+					objective(2, {	-- 0/10 Horde Invaders slain
+						provider = { "n", 33334 },	-- Horde Invader
+						coord = { 26.8, 40.8, ASHENVALE },
+					}),
+				},
 			}),
 			q(13919, {	-- A Trip to the Moonwell
 				sourceQuest = 26475,	-- Elune's Tear
@@ -328,6 +344,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 37.4, 51.8, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Tear of Elune Cleansed.
+						provider = { "i", 46389 },	-- Elune's Tear
+					}),
+				},
 			}),
 			q(26457, {	-- Agents of Destruction
 				qg = 17287,	-- Sentinel Luciel Starwhisper
@@ -388,6 +409,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 59.1, 60.0, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 46715,	-- Sanctified Moonstones (PQI!)
 				groups = {
 					i(56676),	-- Whitemoon Gloves
 					i(56677),	-- Belt of Healing Charms
@@ -428,6 +450,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 82.5, 53.7, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Secret Signal Powder
+						provider = { "i", 45710 },	-- Secret Signal Powder
+					}),
+				},
 			}),
 			q(6503, {	-- Ashenvale Outrunners
 				qg = 12867,	-- Kuray'bin
@@ -458,6 +485,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 34.9, 49.8, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Astranaar fire extinguished
+						provider = { "i", 46094 },	-- Bucket of Water
+					}),
+				},
 			}),
 			q(13848, {	-- Bad News Bear-er
 				sourceQuest = 13805,	-- Pierce Their Heart!
@@ -472,6 +504,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.8, 36.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 45065,	-- Unbathed Concoction (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Bathed Concoction
+						provider = { "i", 45066 },	-- Bathed Concoction
+					}),
+				},
 			}),
 			q(26473, {	-- Bathran's Hair
 				qg = 33204,	-- Evenar Stillwhisper
@@ -661,6 +699,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 83.8, 63.1, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Demon Gates closed
+						provider = { "i", 45545 },	-- Gnarl's Bough
+					}),
+				},
 			}),
 			q(13958, {	-- Condition Critical!
 				sourceQuest = 13947,	-- Blastranaar!
@@ -670,7 +713,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = HORDE_ONLY,
 			}),
 			q(13868, {	-- Corrupting Influence?
-				provider = { "i", 46128 },	-- Troll Charm
+				qs = 46128,	-- Troll Charm (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				crs = {
@@ -791,6 +834,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.8, 22.0, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 45025,	-- Bag of Bathran's Hair (PQI!)
 			}),
 			q(13806, {	-- Demon Duty
 				sourceQuest = 26449,	-- Never Again!
@@ -798,6 +842,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 73.8, 61.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Demon Portals Interrupted
+						provider = { "o", 194612 },	-- Ritual Gem
+						coord = { 81.2, 50.7, ASHENVALE },
+					}),
+				},
 			}),
 			q(26444, {	-- Destroy the Legion [Alliance]
 				qg = 17303,	-- Vindicator Vedaar
@@ -866,38 +916,28 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 			}),
 			q(26443, {	-- Diabolical Plans [Alliance]
-				providers = {
-					{ "i", 23777 },	-- Diabolical Plans
-				},
+				qs = 23777,	-- Diabolical Plans (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = {
-					i(23780),	-- Diabolical Plans (QI!)
-				},
+				qi = 23780,	-- Diabolical Plans (PQI!)
 			}),
 			q(9520, {	-- Diabolical Plans [Alliance]
-				providers = {
-					{ "i", 23777 },	-- Diabolical Plans
-					{ "i", 23780 },	-- Diabolical Plans
-				},
+				qs = 23777,	-- Diabolical Plans (QS!)
+				qi = 23780,	-- Diabolical Plans (PQI!)
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 27,
 			}),
 			q(26447, {	-- Diabolical Plans [Horde]
-				providers = {
-					{ "i", 23797 },	-- Diabolical Plans
-					{ "i", 23798 },	-- Diabolical Plans
-				},
+				qs = 23797,	-- Diabolical Plans (QS!)
+				qi = 23798,	-- Diabolical Plans (PQI!)
 				coord = { 81.5, 69.1, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 			}),
 			q(9535, {	-- Diabolical Plans [Horde]
-				providers = {
-					{ "i", 23797 },	-- Diabolical Plans
-					{ "i", 23798 },	-- Diabolical Plans
-				},
+				qs = 23797,	-- Diabolical Plans (QS!)
+				qi = 23798,	-- Diabolical Plans (PQI!)
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 27,
@@ -936,6 +976,18 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.9, 22.0, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Horde at Bathran's Haunt slain
+						providers = {
+							{ "n", 3733 },	-- Forsaken Herbalist
+							{ "n", 3734 },	-- Orc Overseer
+						},
+						coords = {
+							{ 32.0, 23.4, ASHENVALE },
+							{ 32.2, 23.2, ASHENVALE },
+						},
+					}),
+				},
 			}),
 			q(26476, {	-- Dryad Delivery
 				sourceQuest = 26475,	-- Elune's Tear
@@ -943,6 +995,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 36.6, 49.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 5463,	-- Glowing Gem (PQI!)
 			}),
 			-- #if BEFORE CATA
 			q(1016, {	-- Elemental Bracers [Vanilla] / Retaking Mystral Lake [CATA+]
@@ -1053,6 +1106,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 64.2, 84.4, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 45012,	-- Vial of Gorat's Blood (PQI!)
 			}),
 			q(26463, {	-- Finding Teronis
 				sourceQuest = 13623,	-- Delivery For Orendil
@@ -1114,9 +1168,16 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 89.5, 48.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 46316,	-- Orc-Hair Braid (PQI!)
 				groups = {
-					o(194997, {	-- Thorned Bloodcup
-						groups = { i(46315) },	-- Thorned Bloodcup (QI!)
+					objective(1, {	-- 0/1 Bloodcup Braid
+						provider = { "i", 46314 },	-- Bloodcup Braid
+					}),
+					objective(2, {	-- 0/8 Thorned Bloodcup
+						providers = {
+							{ "i", 46315 },	-- Thorned Bloodcup
+							{ "o", 194997 },	-- Thorned Bloodcup
+						},
 					}),
 					i(46316, {	-- Orc-Hair Braid (QI!)
 						i(46314),	-- Bloodcup Braid (QI!)
@@ -1151,6 +1212,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 35.1, 71.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Krom'gar Incinerator slain
+						provider = { "n", 34353 },	-- Krom'gar Incinerator
+						coord = { 73.2, 47.8, STONETALON_MOUNTAINS },
+					}),
+				},
 			}),
 			heroscall(q(28492, {	-- Hero's Call: Ashenvale! (breadcrumb quest for 13594, not available if 26408 is completed) (max level 23)
 				timeline = { ADDED_4_0_3 },
@@ -1314,6 +1381,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Mystlash Hydra Oil
+						provider = { "i", 46366 },	-- Mystlash Hydra Oil
+					}),
 					i(56715),	-- Oily Bracers
 					i(56716),	-- Alighted Boots
 					i(56717),	-- Mystlash Bracers
@@ -1416,6 +1486,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 82.5, 53.7, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Ashenvale Oaks Chopped Down
+						provider = { "i", 45807 },	-- Splintertree Axe
+					}),
+				},
 			}),
 			q(13640, {	-- Management Material
 				sourceQuest = 13628,	-- Got Lumber?
@@ -1444,6 +1519,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 49.9, 67.2, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 46769,	-- Tweedle's Pow-Pow Powder (PQI!)
 			}),
 			q(13808, {	-- Mission Improbable
 				sourceQuest = 13805,	-- Pierce Their Heart!
@@ -1637,6 +1713,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.8, 36.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 5460,	-- Orendil's Cure (PQI!)
 			}),
 			q(1020, {	-- Orendil's Cure
 				sourceQuest = 1010,	-- Bathran's Hair
@@ -1654,6 +1731,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Forest Heart Corrupted
+						provider = { "i", 45683 },	-- Tainted Blood of the Kaldorei
+					}),
 					i(56727),	-- Scrupleless Bracers
 					i(56728),	-- Bloodtaint Boots
 					i(56729),	-- Forest Heart Piercer
@@ -1669,6 +1749,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Fel Fires Siphoned
+						provider = { "i", 45478 },	-- Reinforced Canister
+					}),
 					i(56649),	-- Folly's Edge
 					i(56650),	-- Felfire-Tainted Vest
 					i(56651),	-- Legguards of Abandoned Virtue
@@ -1909,6 +1992,7 @@ maproot(KALIMDOR, ASHENVALE, {
 					-- #if BEFORE WRATH
 					objective(1, {	-- 0/1 Ran Bloodtooth's Skull
 						provider = { "i", 5388 },	-- Ran Bloodtooth's Skull
+						cr = 3696,	-- Ran Bloodtooth
 					}),
 					objective(2, {	-- 0/1 Dartol's Rod of Transformation
 						provider = { "i", 5462 },	-- Dartol's Rod of Transformation
@@ -1990,6 +2074,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 59.0, 58.8, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Laughing Sister's Corpse
+						provider = { "i", 46543 },	-- Laughing Sister's Corpse
+					}),
+				},
 			}),
 			q(13869, {	-- Recover the Remains
 				sourceQuest = 26454,	-- A Shameful Waste
@@ -1997,7 +2086,27 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 83.8, 63.1, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
-				groups = { i(23776) },	-- Warsong Lumber (QI!)
+				groups = {
+					objective(1, {	-- 0/10 Warsong Lumber
+						providers = {
+							{ "i", 23776 },	-- Warsong Lumber
+							{ "o", 181687 },	-- Warsong Lumber Pile
+							{ "o", 181686 },	-- Warsong Lumber Pile
+						},
+						coords = {
+							{ 83.1, 60.2, ASHENVALE },
+							{ 83.8, 58.0, ASHENVALE },
+							{ 83.8, 59.1, ASHENVALE },
+							{ 84.5, 60.5, ASHENVALE },
+							{ 85.5, 59.1, ASHENVALE },
+							{ 85.7, 62.2, ASHENVALE },
+							{ 86.3, 52.8, ASHENVALE },
+							{ 86.7, 56.3, ASHENVALE },
+							{ 86.8, 55.0, ASHENVALE },
+							{ 86.8, 61.0, ASHENVALE },
+						},
+					}),
+				},
 			}),
 			q(26456, {	-- Report from the Northern Front
 				sourceQuest = 13935,	-- Defend the Tree!
@@ -2005,6 +2114,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 59.0, 58.8, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 23778,	-- Sentinel Melyria's Report (PQI!)
 			}),
 			q(9521, {	-- Report from the Northern Front
 				qg = 17287,	-- Sentinel Luciel Starwhisper <Silverwing Sentinels>
@@ -2027,7 +2137,14 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.7, 36.9, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 45044,	-- Cloak of Cenarius (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Feero's Holy Hammer
+						provider = { "i", 45042 },	-- Feero's Holy Hammer
+					}),
+					objective(2, {	-- 0/1 The Purifier's Prayer Book
+						provider = { "i", 45043 },	-- The Purifier's Prayer Book
+					}),
 					i(45044),	-- Cloak of Cenarius
 					i(56630),	-- Delgren's Leggings
 					i(56631),	-- Onaeya's Gloves
@@ -2098,6 +2215,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 59.2, 59.7, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 46721,	-- Dartol's Rod (PQI!)
 			}),
 			q(26466, {	-- Ruuzel
 				sourceQuest = 26465,	-- The Ancient Statuettes
@@ -2293,7 +2411,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				-- #if BEFORE CATA
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
 				-- #endif
-				provider = { "i", 16304 },	-- Shadumbra's Head
+				qs = 16304,	-- Shadumbra's Head (QS!)
 				coords = {
 					-- #if AFTER CATA
 					{ 61.4, 50.2, ASHENVALE },
@@ -2309,7 +2427,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				-- #if BEFORE CATA
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
 				-- #endif
-				provider = { "i", 16305 },	-- Sharptalon's Claw
+				qs = 16305,	-- Sharptalon's Claw (QS!)
 				coords = {
 					-- #if AFTER CATA
 					{ 73.2, 73.6, ASHENVALE },
@@ -2342,6 +2460,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 37.9, 43.8, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Broken Wagon exploded
+						provider = { "i", 46701 },	-- Tweedle's Improvised Explosive
+					}),
+				},
 			}),
 			q(13962, {	-- Stalemate
 				sourceQuest = 13958,	-- Condition Critical!
@@ -2349,6 +2472,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 59.9, 53.2, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Keeper Ordanus slain
+						provider = { "n", 4273 },	-- Keeper Ordanus
+						coord = { 62.0, 51.0, ASHENVALE },
+					}),
+				},
 			}),
 			-- #if BEFORE CATA
 			q(25, {		-- Stonetalon Standstill / Simmer Down Now [CATA+]
@@ -2369,6 +2498,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 86.5, 43.7, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Ritual Gems disturbed
+						provider = { "o", 194464 },	-- Ritual Gems disturbed
+						coord = { 81.7, 49.4, ASHENVALE },
+					}),
+				},
 			}),
 			q(976, {	-- Supplies to Auberdine
 				sourceQuest = 973,	-- The Tower of Althalaxx (5/9)
@@ -2475,7 +2610,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(1918, {	-- The Befouled Element
 				sourceQuest = 25,	-- Stonetalon Standstill / Simmer Down Now [CATA]
-				provider = { "i", 16408 },	-- Befouled Water Globe
+				qs = 16408,	-- Befouled Water Globe (QS!)
 				coord = { 50.8, 71.6, ASHENVALE },
 				races = HORDE_ONLY,
 				cr = 12759,	-- Tideress
@@ -2957,6 +3092,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 26.8, 36.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 5463,	-- Glowing Gem (PQI!)
 			}),
 			q(13866, {	-- To The Ramparts!
 				sourceQuest = 24463,	-- Probing into Ashenvale
@@ -3036,6 +3172,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Furbolg uprising started.
+						provider = { "i", 46781 },	-- Dartol's Rod
+					}),
 					i(56694),	-- Silverwind Bracers
 					i(56695),	-- Wolfrunner Boots
 					i(56696),	-- Legacy of Teronis
@@ -3062,7 +3201,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				-- #if BEFORE CATA
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
 				-- #endif
-				provider = { "i", 16303 },	-- Ursangous's Paw
+				qs = 16303,	-- Ursangous's Paw (QS!)
 				coords = {
 					-- #if AFTER CATA
 					{ 40.4, 66.4, ASHENVALE },
@@ -3121,6 +3260,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Lord Magmathar slain
+						provider = { "n", 34333 },	-- Lord Magmathar
+					}),
 					i(56683),	-- Blossom of the Earthen Ring
 					i(56684),	-- Subduer's Gloves
 					i(56685),	-- Belt of Equilibrium
@@ -3139,6 +3281,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Lord Magmathar slain
+						provider = { "n", 34333 },	-- Lord Magmathar
+					}),
 					i(56686),	-- Blossom of the Earthen Ring
 					i(56687),	-- Subduer's Gloves
 					i(56688),	-- Belt of Equilibrium
@@ -3267,6 +3412,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				coord = { 36.6, 49.6, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 46310,	-- Troll Charm (PQI!)
 			}),
 		}),
 		n(RARES, {

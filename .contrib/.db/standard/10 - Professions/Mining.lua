@@ -1838,21 +1838,21 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(48034, {	-- Empyrium Deposit Chunk
-					provider = { "i", 151860 },	-- Empyrium Deposit Chunk
+					qs = 151860,	-- Empyrium Deposit Chunk (QS!)
 					groups = {
 						r(247848),	-- Empyrium Deposit [Rank 1]
 					},
 				}),
 				q(48035, {	-- Angling For a Better Strike
 					sourceQuests = { 48034 },	-- Empyrium Deposit Chunk
-					provider = { "i", 151861 },	-- Empyrium Dust
+					qs = 151861,	-- Empyrium Dust (QS!)
 					groups = {
 						r(247849),	-- Empyrium Deposit [Rank 2]
 					},
 				}),
 				q(48036, {	-- Precision Perfected
 					sourceQuests = { 48035 },	-- Angling For a Better Strike
-					provider = { "i", 151862 },	-- Unusable Empyrium Core
+					qs = 151862,	-- Unusable Empyrium Core (QS!)
 					groups = {
 						r(247850),	-- Empyrium Deposit [Rank 3]
 					},
@@ -2119,21 +2119,21 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(48037, {	-- Empyrium Seam Chunk
-					provider = { "i", 151863 },	-- Empyrium Seam Chunk
+					qs = 151863,	-- Empyrium Seam Chunk (QS!)
 					groups = {
 						r(247851),	-- Empyrium Seam [Rank 1]
 					},
 				}),
 				q(48038, {	-- Don't Just Pick At It
 					sourceQuests = { 48037 },	-- Empyrium Seam Chunk
-					provider = { "i", 151864 },	-- Embedded Empyrium Ore
+					qs = 151864,	-- Embedded Empyrium Ore (QS!)
 					groups = {
 						r(247852),	-- Empyrium Seam [Rank 2]
 					},
 				}),
 				q(48039, {	-- Balancing the Break
 					sourceQuests = { 48038 },	-- Don't Just Pick At It
-					provider = { "i", 151865 },	-- Empyrium Bits
+					qs = 151865,	-- Empyrium Bits (QS!)
 					groups = {
 						r(247853),	-- Empyrium Seam [Rank 3]
 					},
@@ -2155,7 +2155,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(38795, {	-- Felslate Deposit Sample
-					provider = { "i", 124496 },	-- Felslate Deposit Sample
+					qs = 124496,	-- Felslate Deposit Sample (QS!)
 					groups = {
 						r(184492),	-- Felslate Deposit [Rank 1]
 					},
@@ -2165,7 +2165,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 						38799,	-- Darkheart Thicket: Nal'ryssa's Sisters
 						38795,	-- Felslate Deposit Sample
 					},
-					provider = { "i", 124499 },	-- Ore-Bound Eye
+					qs = 124499,	-- Ore-Bound Eye (QS!)
 					groups = {
 						r(184493),	-- Felslate Deposit [Rank 2]
 					},
@@ -2192,7 +2192,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(38796, {	-- Felslate Seam Sample
-					provider = { "i", 124497 },	-- Felslate Seam Sample
+					qs = 124497,	-- Felslate Seam Sample (QS!)
 					groups = {
 						r(184496),	-- Felslate Seam [Rank 1]
 					},
@@ -2202,7 +2202,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 						38799,	-- Darkheart Thicket: Nal'ryssa's Sisters
 						38796,	-- Felslate Seam Sample
 					},
-					provider = { "i", 124500 },	-- Severed Arm
+					qs = 124500,	-- Severed Arm (QS!)
 					groups = {
 						r(184497),	-- Felslate Seam [Rank 2]
 					},
@@ -2230,7 +2230,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(38806, {	-- Infernal Brimstone Sample
-					provider = { "i", 124502 },	-- Infernal Brimstone Sample
+					qs = 124502,	-- Infernal Brimstone Sample (QS!)
 					groups = {
 						r(184504),	-- Infernal Brimstone [Rank 1]
 					},
@@ -2302,7 +2302,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(38777, {	-- Leystone Deposit Sample
-					provider = { "i", 124489 },	-- Leystone Deposit Sample
+					qs = 124489,	-- Leystone Deposit Sample (QS!)
 					groups = {
 						r(184454),	-- Leystone Deposit [Rank 1]
 					},
@@ -2312,7 +2312,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 						38777,	-- Leystone Deposit Sample
 						38787,	-- The Legend of Rethu Ironhorn
 					},
-					provider = { "i", 124492 },	-- Torn Journal Page
+					qs = 124492,	-- Torn Journal Page (QS!)
 					groups = {
 						r(184456),	-- Leystone Deposit [Rank 2]
 					},
@@ -2339,7 +2339,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(38784, {	-- Leystone Seam Sample
-					provider = { "i", 124490 },	-- Leystone Seam Sample
+					qs = 124490,	-- Leystone Seam Sample (QS!)
 					groups = {
 						r(184484),	-- Leystone Seam [Rank 1]
 					},
@@ -2349,7 +2349,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 						38784,	-- Leystone Seam Sample
 						38787,	-- The Legend of Rethu Ironhorn
 					},
-					provider = { "i", 124493 },	-- Battered Mining Pick
+					qs = 124493,	-- Battered Mining Pick (QS!)
 					groups = {
 						r(184485),	-- Leystone Seam [Rank 2]
 					},
@@ -2376,7 +2376,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(38797, {	-- Living Felslate Sample
-					provider = { "i", 124498 },	-- Living Felslate Sample
+					qs = 124498,	-- Living Felslate Sample (QS!)
 					groups = {
 						r(184500),	-- Living Felslate [Rank 1]
 					},
@@ -2386,7 +2386,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 						38799,	-- Darkheart Thicket: Nal'ryssa's Sisters
 						38797,	-- Living Felslate Sample
 					},
-					provider = { "i", 124501 },	-- Ore-Choked Heart
+					qs = 124501,	-- Ore-Choked Heart (QS!)
 					groups = {
 						r(184501),	-- Living Felslate [Rank 2]
 					},
@@ -2417,7 +2417,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			},
 			groups = {
 				q(38785, {	-- Living Leystone Sample
-					provider = { "i", 124491 },	-- Living Leystone Sample
+					qs = 124491,	-- Living Leystone Sample (QS!)
 					groups = {
 						r(184488),	-- Living Leystone [Rank 1]
 					},
@@ -2427,7 +2427,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 						38785,	-- Living Leystone Sample
 						38787,	-- The Legend of Rethu Ironhorn
 					},
-					provider = { "i", 124494 },	-- Chunk of Horn
+					qs = 124494,	-- Chunk of Horn (QS!)
 					groups = {
 						r(184489),	-- Living Leystone [Rank 2]
 					},
@@ -2816,7 +2816,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				q(48767, {	-- Seams Familiar
 					description = "This can drop from |cFFFFD700Monelite Seam|r at any mining level. You can only turn it in at Level 150 Kul Tiran Mining.",
 					sourceQuests = { 48764 },	-- Don't Pick a Fight
-					provider = { "i", 160905 },	-- Lost Anchor Necklace
+					qs = 160905,	-- Lost Anchor Necklace (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						r(253344),	-- Monelite Seam [Rank 3]
@@ -2825,7 +2825,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				q(51971, {	-- An Exquisite Brooch
 					description = "This can drop from |cFFFFD700Monelite Seam|r at any mining level. You can only turn it in at Level 150 Zandalari Mining.",
 					sourceQuests = { 51965 },	-- Lending a Hand
-					provider = { "i", 160944 },	-- An Exquisite Brooch
+					qs = 160944,	-- An Exquisite Brooch (QS!)
 					coord = { 44.0, 39.0, DAZARALOR },
 					races = HORDE_ONLY,
 					groups = {
@@ -2843,14 +2843,14 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			maps = { NAZJATAR },
 			groups = {
 				q(56103, {	-- Ounces of Osmenite [A]
-					provider = { "i", 168939 },	-- Osmenite Shards [A]
+					qs = 168939,	-- Osmenite Shards [A] (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						r(296147),	-- Osmenite Deposit [Rank 3]
 					},
 				}),
 				q(56431, {	-- Ounces of Osmenite [H]
-					provider = { "i", 169597 },	-- Osmenite Shards [H]
+					qs = 169597,	-- Osmenite Shards [H] (QS!)
 					races = HORDE_ONLY,
 					groups = {
 						r(296147),	-- Osmenite Deposit [Rank 3]
@@ -2864,14 +2864,14 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			maps = { NAZJATAR },
 			groups = {
 				q(56126, {	-- Seams to be a Problem [A]
-					provider = { "i", 168954 },	-- Osmenite Dust [A]
+					qs = 168954,	-- Osmenite Dust [A] (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						r(296143),	-- Osmenite Seam [Rank 3]
 					},
 				}),
 				q(56432, {	-- Seams to be a Problem [H]
-					provider = { "i", 169598 },	-- Osmenite Dust [H]
+					qs = 169598,	-- Osmenite Dust [H] (QS!)
 					races = HORDE_ONLY,
 					groups = {
 						r(296143),	-- Osmenite Seam [Rank 3]
@@ -2898,7 +2898,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			groups = {
 				q(52044, {	-- An Exceptional Platinum Shard [A]
 					description = "This can drop from |cFFFFD700Platinum Deposits|r and |cFFFFD700Rich Platinum Deposits|r at any mining level. You can only turn it in at Level 150 Kul Tiran Mining.",
-					provider = { "i", 161078 },	-- Exceptional Platinum Shard [A]
+					qs = 161078,	-- Exceptional Platinum Shard [A] (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						r(253340),	-- Platinum Deposit [Rank 2]
@@ -2906,7 +2906,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				}),
 				q(52046, {	-- An Exceptional Platinum Shard [H]
 					description = "This can drop from |cFFFFD700Platinum Deposits|r and |cFFFFD700Rich Platinum Deposits|r at any mining level. You can only turn it in at Level 150 Zandalari Mining.",
-					provider = { "i", 161079 },	-- Exceptional Platinum Shard [H]
+					qs = 161079,	-- Exceptional Platinum Shard [H] (QS!)
 					races = HORDE_ONLY,
 					groups = {
 						r(253340),	-- Platinum Deposit [Rank 2]
@@ -2915,7 +2915,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				q(52049, {	-- X Marks the Plat!
 					description = "This can drop from |cFFFFD700Platinum Deposits|r and |cFFFFD700Rich Platinum Deposits|r at any mining level. You can only turn it in at Level 150 Kul Tiran Mining.",
 					sourceQuests = { 52044 },	-- An Exceptional Platinum Shard [A]
-					provider = { "i", 161085 },	-- Tattered Map
+					qs = 161085,	-- Tattered Map (QS!)
 					races = ALLIANCE_ONLY,
 					groups = {
 						i(161085),	-- Tattered Map (QI!)
@@ -2924,7 +2924,7 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				q(52053, {	-- The Platinum Map
 					description = "This can drop from |cFFFFD700Platinum Deposits|r and |cFFFFD700Rich Platinum Deposits|r at any mining level. You can only turn it in at Level 150 Zandalari Mining.",
 					sourceQuests = { 52046 },	-- An Exceptional Platinum Shard [H]
-					provider = { "i", 161088 },	-- Platinum Map
+					qs = 161088,	-- Platinum Map (QS!)
 					races = HORDE_ONLY,
 				}),
 				q(52050, {	-- A More Challenging Career
@@ -5782,10 +5782,10 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			q(91420, {	-- Swap Meet
 				description = "Obtained the first time you harvest Desolate Deposit.",
 				providers = {
-					{ "i", 246504 },	-- Inscrutable Ore (QS!)
 					{ "o", 523491 },	-- Desolate Deposit
 					{ "o", 523512 },	-- Rich Desolate Deposit
 				},
+				qs = 246504,	-- Inscrutable Ore (QS!)
 				timeline = { ADDED_11_2_0 },
 			}),
 		}),

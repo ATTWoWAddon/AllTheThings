@@ -358,6 +358,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				maps = { STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 22,
+				qi = 2944,	-- Cursed Eye of Paleth (PQI!)
 				groups = {
 					i(2943),	-- Eye of Paleth
 				},
@@ -721,6 +722,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,	-- for "Fight the Flood"
+				qi = 55977,	-- Mountaineer's Ale (PQI!)
 			}),
 			q(290, {	-- Lifting the Curse
 				sourceQuest = 289,	-- The Cursed Crew
@@ -786,6 +788,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				-- possibly requires The Threat of Flame?
+				qi = 57259,	-- Ferilon's Care Package (PQI!)
 			}),
 			q(25926, {	-- Mired in Hatred
 				qg = 41503,	-- Rethiel the Greenwarden
@@ -818,6 +821,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				qi = 56005,	-- Slabchisel Report (PQI!)
 			}),
 			q(294, {	-- Ormer's Revenge (1/3)
 				qg = 1078,	-- Ormer Ironbraid
@@ -907,10 +911,8 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				description = "This quest gets marked as completed when you complete the quest 'Return the Statuette' (25805).",
 				-- #endif
 				sourceQuest = 285,	-- Search More Hovels
-				providers = {
-					{ "o", 259 },	-- Half-buried Barrel
-					{ "i", 2625 },	-- Menethil Statuette
-				},
+				provider = { "o", 259 },	-- Half-buried Barrel
+				qi = 2625,	-- Menethil Statuette (PQI!)
 				coord = { 14.0, 34.8, WETLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -926,6 +928,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				coord = { 13.9, 34.7, WETLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 2625,	-- Menethil Statuette (PQI!)
 				groups = {
 					i(59085),	-- Breastplate of the Lost Paladin
 					i(59084),	-- Boran's Shoulderguards
@@ -1150,6 +1153,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 22,
+				qi = 2944,	-- Cursed Eye of Paleth (PQI!)
 				groups = {
 					i(2944),	-- Cursed Eye of Paleth
 				},
@@ -1160,6 +1164,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				coord = { 14.3, 24.0, WETLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 2944,	-- Cursed Eye of Paleth (PQI!)
 				groups = {
 					i(2944),	-- Cursed Eye of Paleth
 					i(59092),	-- Haunted Pauldrons
@@ -1172,7 +1177,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(25736, {	-- The Floodsurge Core
 				sourceQuest = 25734,	-- Down in Thelgen Rock
-				provider = { "i", 55243 },	-- Floodsurge Core
+				qs = 55243,	-- Floodsurge Core (QS!)
 				coord = { 47.6, 65.6, WETLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1307,10 +1312,8 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(632, {	-- The Thandol Span (2/3)
 				sourceQuest = 631,	-- The Thandol Span (1/3)
-				providers = {
-					{ "o", 2652 },	-- Ebenezer Rustlocke's Corpse
-					{ "i", 4429 },	-- Deepfury's Orders
-				},
+				provider = { "o", 2652 },	-- Ebenezer Rustlocke's Corpse
+				qi = 4429,	-- Deepfury's Orders (PQI!)
 				coord = { 51.3, 8.0, WETLANDS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

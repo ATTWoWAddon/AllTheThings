@@ -39,6 +39,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 						{ 36.6, 76.6, SHRINE_OF_SEVEN_STARS },
 					},
 					classes = exclude(ROGUE, ALL_CLASSES),
+					qi = 87261,	-- Mysterious Note (PQI!)
 				}),
 				q(31489, {	-- Stranger in a Strange Land
 					providers = {
@@ -51,6 +52,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 						{ 36.6, 76.6, SHRINE_OF_SEVEN_STARS },
 					},
 					classes = { ROGUE },
+					qi = 87262,	-- Mysterious Note (PQI!)
 				}),
 				q(31454, {	-- A Legend in the Making
 					sourceQuests = {
@@ -210,6 +212,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					provider = { "n", 64616 },	-- Wrathion <The Black Prince>
 					coord = { 54.6, 72.6, THE_VEILED_STAIR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Warlord Bloodhilt slain
+							provider = { "n", 67461 },	-- Warlord Bloodhilt
+							coord = { 12.2, 54.6, KRASARANG_WILDS },
+						}),
+					},
 				}),
 				q(32430, {	-- A Change of Command (H)
 					sourceQuests = {
@@ -219,6 +227,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					provider = { "n", 64616 },	-- Wrathion <The Black Prince>
 					coord = { 54.6, 72.6, THE_VEILED_STAIR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 High Marshal Twinbraid slain
+							provider = { "n", 67801 },	-- High Marshal Twinbraid
+							coord = { 86.2, 25.0, KRASARANG_WILDS },
+						}),
+					},
 				}),
 				pvp(q(32389, {	-- The Lion Roars
 					sourceQuests = {
@@ -313,6 +327,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					provider = { "n", 69782 },	-- Wrathion <The Black Prince>
 					coord = { 54.6, 72.6, THE_VEILED_STAIR },
 					cost = { { "i", 72095, 40 } },	-- 40 Trillium Bar
+					groups = {
+						objective(1, {	-- 0/20 Secrets of the Empire
+							provider = { "i", 94593 },	-- Secrets of the Empire
+						}),
+					},
 				}),
 				q(32593, {	-- The Thunder Forge
 					sourceQuests = {
@@ -326,6 +345,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					sourceQuests = { 32593 },	-- The Thunder Forge
 					provider = { "n", 70100 },	-- Wrathion
 					coord = { 60.0, 28.6, ISLE_OF_THUNDER },
+					groups = {
+						objective(1, {	-- 0/1 Unlock the Foot of Lei Shen
+							provider = { "i", 95432 },	-- Lightning Lance
+						}),
+						objective(2, {	-- 0/1 Tempered Lightning Lance
+							provider = { "i", 95433 },	-- Tempered Lightning Lance
+						}),
+					},
 				}),
 				q(32595, {	-- The Crown of Heaven
 					sourceQuests = { 32594 },	-- Spirit of the Storm Lord
@@ -343,6 +370,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					provider = { "n", 70476 },	-- Wrathion <The Black Prince>
 					coord = { 75.2, 76.4, THE_VEILED_STAIR },
 					maps = { 508, 509, 510, 511, 512, 513, 514, 515 },	-- Throne of Thunder
+					groups = {
+						objective(1, {	-- 0/12 Titan Runestone
+							provider = { "i", 94594 },	-- Titan Runestone
+						}),
+					},
 				}),
 				q(32597, {	-- Heart of the Thunder King
 					sourceQuests = { 32595 },	-- The Crown of Heaven
@@ -350,6 +382,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					coord = { 54.6, 72.6, THE_VEILED_STAIR },
 					maps = { 508, 509, 510, 511, 512, 513, 514, 515 },	-- Throne of Thunder
 					groups = {
+						objective(1, {	-- 0/1 Heart of the Thunder King
+							provider = { "i", 94867 },	-- Heart of the Thunder King
+						}),
 						ach(7535),	-- Chapter III: Two Princes
 					},
 				}),
@@ -438,6 +473,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					sourceQuests = { 33088 },	-- A Timeless Discovery
 					provider = { "n", 72695 },	-- Wrathion <The Black Prince>
 					coord = { 34.6, 53.8, TIMELESS_ISLE },
+					groups = {
+						objective(1, {	-- 0/1 Defeat Yu'lon in combat
+							provider = { "n", 71955 },	-- Yu'lon <The Jade Serpent>
+							coord = { 42.5, 62.2, TIMELESS_ISLE },
+						}),
+						objective(2, {	-- 0/1 Defeat Chi-Ji in combat
+							provider = { "n", 71952 },	-- Chi-Ji <The Red Crane>
+							coord = { 35.5, 48.2, TIMELESS_ISLE },
+						}),
+						objective(3, {	-- 0/1 Defeat Xuen in combat
+							provider = { "n", 71953 },	-- Xuen <The White Tiger>
+							coord = { 35.7, 62.7, TIMELESS_ISLE },
+						}),
+						objective(4, {	-- 0/1 Defeat Niuzao in combat
+							provider = { "n", 71954 },	-- Niuzao <The Black Ox>
+							coord = { 42.4, 48.4, TIMELESS_ISLE },
+						}),
+					},
 				}),
 				q(33104, {	-- A Pandaren Legend
 					sourceQuests = {
@@ -447,6 +500,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					provider = { "n", 72695 },	-- Wrathion <The Black Prince>
 					coord = { 34.6, 53.8, TIMELESS_ISLE },
 					sym = {{ "select", "itemID", 102457 }},	-- Timeless Essence of the Black Dragonflight
+					groups = {
+						objective(1, {	-- 0/1 Meet Wrathion at the Seat of Knowledge
+							provider = { "n", 72723 },	-- Wrathion <The Black Prince>
+							coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
+						}),
+					},
 				}),
 				q(33105, {	-- Judgment of the Black Prince
 					sourceQuests = { 33104 },	-- A Pandaren Legend
@@ -454,6 +513,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					coord = { 83.2, 29.6, VALE_OF_ETERNAL_BLOSSOMS },
 					maps = { 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570 },	-- Siege of Orgrimmar
 					groups = {
+						objective(1, {	-- 0/1 Garrosh Hellscream slain
+							provider = { "n", 71865 },	-- Garrosh Hellscream <Warchief>
+						}),
 						ach(8325),	-- Chapter V: Judgment of the Black Prince
 						title(306, {	-- <Name>, Legend of Pandaria
 							timeline = { ADDED_6_0_2 },

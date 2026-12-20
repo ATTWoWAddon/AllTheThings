@@ -114,11 +114,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 41120,	-- Making Arrangements (Altruis)
 							qg = 103156,	-- Altruis the Sufferer
 							coord = { 65.6, 67.2, LEGION_DALARAN },
+							groups = {
+								objective(1, {	-- 0/1 Convince Warden Alturas
+									provider = { "n", 96313 },	-- Warden Alturas
+									coord = { 65.8, 67.8, LEGION_DALARAN },
+								}),
+								objective(3, {	-- 0/1 Taldath interrogated
+									providers = {
+										{ "n", 94731 },	-- Taldath the Destroyer
+										{ "n", 94900 },	-- Taldath the Destroyer
+									},
+								}),
+							},
 						}),
 						q(39051, {	-- By Any Means (Kayn)
 							sourceQuest = 40819,	-- Making Arrangements (Kayn)
 							qg = 94902,	-- Kayn Sunfury
 							coord = { 65.3, 66.9, LEGION_DALARAN },
+							groups = {
+								objective(1, {	-- 0/1 Convince Warden Alturas
+									provider = { "n", 96313 },	-- Warden Alturas
+									coord = { 65.8, 67.8, LEGION_DALARAN },
+								}),
+								objective(3, {	-- 0/1 Taldath interrogated
+									providers = {
+										{ "n", 94731 },	-- Taldath the Destroyer
+										{ "n", 94900 },	-- Taldath the Destroyer
+									},
+								}),
+							},
 						}),
 						q(41119, {	-- The Hunt (Altruis)
 							sourceQuest = 41121,	-- By Any Means (Altruis)
@@ -197,9 +221,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							qg = 90417,	-- Archmage Khadgar
 							coord = { 28.5, 48.3, LEGION_DALARAN },
 							groups = {
-								o(248521, {	-- Crystallized Soul
+								objective(1, {	-- 0/1 Follow Archmage Khadgar
+									provider = { "n", 90417 },	-- Archmage Khadgar
+									coord = { 28.8, 48.4, LEGION_DALARAN },
+								}),
+								objective(2, {	-- 0/1 Crystallized Soul
+									providers = {
+										{ "i", 136385 },	-- Crystallized Soul
+										{ "o", 248521 },	-- Crystallized Soul
+									},
 									coord = { 26.5, 45.1, LEGION_DALARAN },
-									groups = { i(136385) },	-- Crystallized Soul (QI!)
 								}),
 							},
 						}),
@@ -289,11 +320,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 41060,	-- Unbridled Power (Altruis)
 						qg = 95237,	-- Altruis the Sufferer
 						coord = { 58.6, 58.9, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Battlelord Gaardoun
+								provider = { "n", 98650 },	-- Battlelord Gaardoun <Ashtongue Captain>
+								coord = { 56.4, 54.4, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+							objective(2, {	-- 0/1 Follow Battlelord Gaardoun
+								provider = { "n", 103047 },	-- Battlelord Gaardoun <Ashtongue Captain>
+								coord = { 56.2, 54.6, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(41062, {	-- Spoils of Victory (Kayn)
 						sourceQuest = 41037,	-- Unbridled Power (Kayn)
 						qg = 95240,	-- Kayn Sunfury
 						coord = { 58.6, 58.9, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Battlelord Gaardoun
+								provider = { "n", 98650 },	-- Battlelord Gaardoun <Ashtongue Captain>
+								coord = { 56.4, 54.4, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+							objective(2, {	-- 0/1 Follow Battlelord Gaardoun
+								provider = { "n", 103047 },	-- Battlelord Gaardoun <Ashtongue Captain>
+								coord = { 56.2, 54.6, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(41064, {	-- Cursed Forge of the Nathrezim
 						sourceQuests = {
@@ -308,6 +359,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 98646,	-- Jace Darkweaver
 						coord = { 59.0, 74.0, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						lvl = 110,
+						groups = {
+							objective(2, {	-- 0/1 Kil'jaeden's Offer
+								provider = { "n", 108957 },	-- Kil'jaeden <The Deceiver>
+							}),
+						},
 					}),
 					q(43412, {	-- A Hero's Weapon
 						sourceQuest = 44214,	-- One More Thing
@@ -342,7 +398,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 98648,	-- Allari the Souleater
 						coord = { 55.6, 50.1, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						lvl = 110,
-						groups = { i(138482) },	-- Sovereign Soul (QI!)
+						groups = {
+							objective(1, {	-- 0/15 Sovereign Soul
+								provider = { "i", 138482 },	-- Sovereign Soul
+							}),
+						},
 					}),
 					q(42801, {	-- Back in Black
 						sourceQuest = 42594,	-- Move Like No Other
@@ -358,6 +418,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 103761,	-- Kor'vas Bloodthorn
 						coord = { 59.1, 58.7, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 						lvl = 101,
+						groups = {
+							objective(1, {	-- 0/1 Ashtongue Warriors trained
+								provider = { "n", 109971 },	-- Ashtongue Warriors
+								coord = { 56.8, 55.2, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(44223, {	-- Champion Armaments
 						description = "Requires the |cFFFFD700Fel Armaments|r order hall upgrade.",
@@ -459,12 +525,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 98632,	-- Matron Mother Malevolence
 						coord = { 59.4, 50.5, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 						lvl = 103,
+						groups = {
+							objective(3, {	-- 0/1 Akama confronted
+								provider = { "n", 108090 },	-- Akama
+							}),
+						},
 					}),
 					q(42921, {	-- Confrontation at the Black Temple (Kayn)
 						sourceQuest = 42801,	-- Back in Black
 						qg = 98632,	-- Matron Mother Malevolence
 						coord = { 59.4, 50.5, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 						lvl = 103,
+						groups = {
+							objective(3, {	-- 0/1 Akama confronted
+								provider = { "n", 108090 },	-- Akama
+							}),
+						},
 					}),
 					q(42732, {	-- Deadlier Warglaives
 						sourceQuest = 44694,	-- One Battle at a Time
@@ -472,12 +548,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 55.6, 50.1, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						timeline = { REMOVED_8_0_1 },
 						lvl = 110,
+						groups = {
+							objective(1, {	-- 0/1 Obliterum
+								provider = { "i", 124125 },	-- Obliterum
+							}),
+						},
 					}),
 					q(42787, {	-- Deal With It Personally
 						sourceQuest = 42731,	-- Working With the Wardens
 						qg = 108782,	-- Belath Dawnblade
 						coord = { 57.5, 53.2, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 						lvl = 110,
+						groups = {
+							objective(1, {	-- 0/1 Devouring Darkness slain
+								provider = { "n", 100495 },	-- Devouring Darkness
+								coord = { 54.4, 41.2, HIGHMOUNTAIN },
+							}),
+							objective(2, {	-- 0/1 Hertha Grimdottir slain
+								provider = { "n", 103223 },	-- Hertha Grimdottir
+								coord = { 61.4, 39.6, SURAMAR },
+							}),
+							objective(3, {	-- 0/1 Theryssia slain
+								provider = { "n", 92423 },	-- Theryssia
+								coord = { 38.0, 52.8, VALSHARAH },
+							}),
+						},
 					}),
 					q(45339, {	-- Defense of the Fel Hammer
 						sourceQuests = {
@@ -496,6 +591,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 42681,	-- Loramus, Is That You?
 						qg = 103761,	-- Kor'vas Bloodthorn
 						coord = { 59.1, 58.8, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+						groups = {
+							objective(1, {	-- 0/1 Loramus' story
+								provider = { "n", 110599 },	-- Loramus Thalipedes <Class Hall Upgrades>
+								coord = { 55.6, 62.2, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(41099, {	-- Direct Our Wrath (Altruis)
 						sourceQuest = 41067,	-- Time is of the Essence
@@ -517,6 +618,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 103732,	-- Tylos Darksight
 						coord = { 54.0, 46.7, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						lvl = 110,
+						groups = {
+							objective(1, {	-- 0/1 Talk to Loramus Thalipedes
+								provider = { "n", 108527 },	-- Loramus Thalipedes <Class Hall Upgrades>
+								coord = { 55.4, 62.0, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(46152, {	-- Furthering Knowledge
 						u = REMOVED_FROM_GAME,
@@ -526,6 +633,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 108782,	-- Belath Dawnblade
 						coord = { 58.3, 51.1, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 						lvl = 103,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Ariana Fireheart
+								provider = { "n", 103760 },	-- Ariana Fireheart <Illidari>
+								coord = { 58.0, 38.2, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(43878, {	-- Hitting the Books
 						u = REMOVED_FROM_GAME,
@@ -558,7 +671,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						coord = { 57.7, 51.7, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						lvl = 10,
-						qi = 137690,	-- Blood Offering (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Blood Offering made
+								provider = { "i", 137690 },	-- Blood Offering
+							}),
+						},
 					}),
 					q(39741, {	-- Into Our Ranks (Altruis)
 						sourceQuest = 42634,	-- Confrontation at the Black Temple (Altruis)
@@ -584,21 +701,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 59.0, 74.0, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						lvl = 110,
 						groups = {
-							o(252070, {	-- Fel Engine Ignition
-								coord = { 28.5, 52.2, AZSUNA },
-								groups = { i(139404) },	-- Fel Engine Ignition (QI!)
-							}),
-							o(251771, {	-- Fel Engine Injector
+							objective(2, {	-- 0/1 Fel Engine Injector
+								providers = {
+									{ "i", 138483 },	-- Fel Engine Injector
+									{ "o", 251771 },	-- Fel Engine Injector
+								},
 								coord = { 33.8, 73.6, SURAMAR },
-								groups = { i(138483) },	-- Fel Engine Injector (QI!)
 							}),
-							o(251774, {	-- Soul Configuration Matrix
+							objective(3, {	-- 0/1 Soul Configuration Matrix
+								providers = {
+									{ "i", 138484 },	-- Soul Configuration Matrix
+									{ "o", 251774 },	-- Soul Configuration Matrix
+								},
 								coord = { 34.7, 67.8, SURAMAR },
-								groups = { i(138484) },	-- Soul Configuration Matrix (QI!)
 							}),
-							o(251784, {	-- Vile Spirit Converter
+							objective(5, {	-- 0/1 Fel Engine Ignition
+								providers = {
+									{ "i", 139404 },	-- Fel Engine Ignition
+									{ "o", 252070 },	-- Fel Engine Ignition
+								},
+								coord = { 28.5, 52.2, AZSUNA },
+							}),
+							objective(6, {	-- 0/1 Vile Spirit Converter
+								providers = {
+									{ "i", 138485 },	-- Vile Spirit Converter
+									{ "o", 251784 },	-- Vile Spirit Converter
+								},
 								coord = { 32.5, 53.8, AZSUNA },
-								groups = { i(138485) },	-- Vile Spirit Converter (QI!)
 							}),
 						},
 					}),
@@ -649,9 +778,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 107968,	-- Archmage Lan'dalock
 						coord = { 26.0, 52.0, LEGION_DALARAN },
 						groups = {
-							o(250993, {	-- Grimoire of Arcane Ways
+							objective(3, {	-- 0/1 Crate inspected
+								provider = { "n", 108001 },	-- Suspicious-Looking Crate
+								coord = { 43.6, 46.6, LEGION_DALARAN },
+							}),
+							objective(9, {	-- 0/1 Grimoire of Arcane Ways
+								providers = {
+									{ "i", 138139 },	-- Grimoire of Arcane Ways
+									{ "o", 250993 },	-- Grimoire of Arcane Ways
+								},
 								coord = { 59.8, 49.2, LEGION_DALARAN },
-								groups = { i(138139) },	-- Grimoire of Arcane Ways (QI!)
 							}),
 						},
 					}),
@@ -693,7 +829,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 117709,	-- Lady S'theno
 						coord = { 52.1, 21.3, BROKEN_SHORE },
 						groups = {
-							o(267353, {	-- Stabilizing Crystal
+							objective(1, {	-- 0/3 Stabilizing Crystal
+								providers = {
+									{ "i", 143918 },	-- Stabilizing Crystal
+									{ "o", 267353 },	-- Stabilizing Crystal
+								},
 								coords = {
 									{ 64.1, 18.4, BROKEN_SHORE },
 									{ 65.9, 22.1, BROKEN_SHORE },
@@ -703,7 +843,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 68.3, 20.4, BROKEN_SHORE },
 									{ 68.4, 18.1, BROKEN_SHORE },
 								},
-								groups = { i(143918) },	-- Stabilizing Crystal (QI!)
 							}),
 						},
 					}),
@@ -721,12 +860,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 112666,	-- Asha Ravensong
 						isBreadcrumb = true,
 						lvl = 101,
+						groups = {
+							objective(2, {	-- 0/1 Return to Battlelord Gaardoun
+								provider = { "n", 103025 },	-- Battlelord Gaardoun <Ashtongue Captain>
+								coord = { 56.6, 54.8, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(44087, {	-- Return to the Fel Hammer (Kayn)
 						sourceQuest = 41069,	-- Direct Our Wrath
 						qg = 112666,	-- Asha Ravensong
 						isBreadcrumb = true,
 						lvl = 101,
+						groups = {
+							objective(2, {	-- 0/1 Return to Battlelord Gaardoun
+								provider = { "n", 103025 },	-- Battlelord Gaardoun <Ashtongue Captain>
+								coord = { 56.6, 54.8, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(42670, {	-- Rise, Champions (Altruis)
 						sourceQuests = {
@@ -755,23 +906,53 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 42736,	-- Rune Ruination (must be in log)
 						provider = { "o", 251220 },	-- Ragnar's Runestone
 						coord = { 64.9, 58.9, STORMHEIM },
+						groups = {
+							objective(1, {	-- 0/1 Stormforged Grapple Launcher
+								provider = { "i", 138111 },	-- Stormforged Grapple Launcher
+							}),
+							objective(2, {	-- 0/1 Ragnar's Rune
+								provider = { "i", 127284 },	-- Ragnar's Rune
+								coord = { 45.6, 69.2, STORMHEIM },
+								cr = 108579,	-- Runelord Ragnar
+							}),
+						},
 					}),
 					q(42739, {	-- Rune Ruination: Runesage Floki
 						sourceQuest = 42736,	-- Rune Ruination (must be in log)
 						provider = { "o", 251221 },	-- Floki's Runestone
 						coord = { 64.9, 58.9, STORMHEIM },
+						groups = {
+							objective(1, {	-- 0/1 Floki's Rune
+								provider = { "i", 130083 },	-- Floki's Rune
+								coord = { 60.4, 46.0, STORMHEIM },
+								cr = 108580,	-- Runesage Floki
+							}),
+						},
 					}),
 					q(42737, {	-- Rune Ruination: Runeskeld Rollo
 						description = "If the game doesn't properly display the mob's location, Rollo can be found in the cliffside room at 71.4, 39.0.",
 						sourceQuest = 42736,	-- Rune Ruination (must be in log)
 						provider = { "o", 251218 },	-- Rollo's Runestone
 						coord = { 64.9, 58.9, STORMHEIM },
+						groups = {
+							objective(1, {	-- 0/1 Rollo's Rune
+								provider = { "i", 130082 },	-- Rollo's Rune
+								coord = { 71.2, 38.2, STORMHEIM },
+								cr = 108578,	-- Runeskeld Rollo
+							}),
+						},
 					}),
 					q(45330, {	-- Scouting Party
 						sourceQuest = 45301,	-- Taking Charge
 						qg = 116448,	-- Kor'vas Bloodthorn
 						coord = { 74.2, 41.7, 719 },
 						lvl = 110,
+						groups = {
+							objective(2, {	-- 0/1 Lady S'theno found
+								provider = { "n", 117481 },	-- Lady S'theno <Coilskar Captain>
+								coord = { 61.8, 54.6, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+						},
 					}),
 					q(42802, {	-- Securing Mardum
 						sourceQuests = {
@@ -781,6 +962,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 98632,	-- Matron Mother Malevolence
 						coord = { 59.5, 50.6, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 						lvl = 103,
+						groups = {
+							objective(2, {	-- 0/1 Ariana Fireheart
+								provider = { "i", 140378 },	-- Ariana Fireheart
+							}),
+						},
 					}),
 					q(42749, {	-- Strange Bedfellows
 						sourceQuests = {
@@ -790,6 +976,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						qg = 108576,	-- Malace Shade
 						coord = { 64.9, 58.9, STORMHEIM },
+						groups = {
+							objective(1, {	-- 0/1 Malace met
+								provider = { "n", 108648 },	-- Malace Shade <The Wardens>
+								coord = { 66.4, 63.6, STORMHEIM },
+							}),
+							objective(2, {	-- 0/1 Lochaber slain
+								provider = { "n", 108663 },	-- Lochaber
+								coord = { 66.6, 63.8, STORMHEIM },
+							}),
+						},
 					}),
 					q(45301, {	-- Taking Charge
 						sourceQuest = 46159,	-- An Urgent Message
@@ -826,12 +1022,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qg = 98646,	-- Jace Darkweaver
 						coord = { 59.0, 74.0, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						lvl = 110,
+						groups = {
+							objective(5, {	-- 0/1 Caria Felsoul slain
+								provider = { "n", 109108 },	-- Caria Felsoul
+							}),
+							objective(6, {	-- 0/1 Varedis Felsoul slain
+								provider = { "n", 109109 },	-- Varedis Felsoul
+							}),
+						},
 					}),
 					q(42809, {	-- The Invasion of Niskara (Kayn)
 						sourceQuest = 42810,	-- A Final Offer
 						qg = 98646,	-- Jace Darkweaver
 						coord = { 59.0, 74.0, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 						lvl = 110,
+						groups = {
+							objective(5, {	-- 0/1 Caria Felsoul slain
+								provider = { "n", 109108 },	-- Caria Felsoul
+							}),
+							objective(6, {	-- 0/1 Varedis Felsoul slain
+								provider = { "n", 109109 },	-- Varedis Felsoul
+							}),
+						},
 					}),
 					q(44161, {	-- Things Gaardoun Needs (Altruis)
 						sourceQuests = {
@@ -867,7 +1079,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 60.1, 50.8, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 						maps = { 861 },	-- Mardum, the Shattered Abyss (scenario)
 						lvl = 110,
-						groups = { mount(229417) },	-- Slayer's Felbroken Shrieker (MOUNT!)
+						groups = {
+							objective(1, {	-- 0/1 Speak with Kyra Lightblade
+								provider = { "n", 116490 },	-- Kyra Lightblade <Illidari Flight Master>
+								coord = { 58.0, 18.8, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
+							}),
+							mount(229417),	-- Slayer's Felbroken Shrieker (MOUNT!)
+						},
 					}),
 					q(42776, {	-- Two Worthies
 						sourceQuest = 42775,	-- The Crux of the Plan
@@ -894,17 +1112,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					q(42752, {	-- Vault of the Wardens: Vault Break-In (not sure why there are 2 versions, but they complete each other)
 						sourceQuest = 42749,	-- Strange Bedfellows
 						maps = { STORMHEIM },
-						qi = 138397,	-- Sargerite Keystone (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Sargerite Keystone
+								provider = { "i", 138397 },	-- Sargerite Keystone
+								cr = 95888,	-- Cordana Felsong
+							}),
+						},
 					}),
 					q(42753, {	-- Vault of the Wardens: Vault Break-In (not sure why there are 2 versions, but they complete each other)
 						sourceQuest = 42749,	-- Strange Bedfellows
 						maps = { STORMHEIM },
-						qi = 138397,	-- Sargerite Keystone (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Sargerite Keystone
+								provider = { "i", 138397 },	-- Sargerite Keystone
+								cr = 95888,	-- Cordana Felsong
+							}),
+						},
 					}),
 					q(45798, {	-- War'zuul the Provoker
 						sourceQuest = 45385,	-- We Must be Prepared!
 						qg = 117709,	-- Lady S'theno
 						coord = { 52.1, 21.3, BROKEN_SHORE },
+						groups = {
+							objective(1, {	-- 0/1 War'zuul the Provoker slain
+								provider = { "n", 117958 },	-- War'zuul the Provoker
+								coord = { 64.4, 16.0, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(45385, {	-- We Must be Prepared!
 						sourceQuest = 45339,	-- Defense of the Fel Hammer

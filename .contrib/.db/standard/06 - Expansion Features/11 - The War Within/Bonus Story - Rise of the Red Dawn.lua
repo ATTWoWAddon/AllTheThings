@@ -20,9 +20,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					provider = { "n", 231748 },	-- Maggie Wiltshire
 					coord = { 20.5, 39.6, 2372 },	-- Is it like 3rd version of Arathi?
 					groups = {
-						o(474102, {	-- Ellie
-							coord = { 14.2, 41.9, 2372 },	-- Arathi Highlands
-							groups = { i(230000) },	-- Ellie (QI!)
+						objective(3, {	-- 0/1 Ellie
+							providers = {
+								{ "i", 230000 },	-- Ellie
+								{ "o", 474102 },	-- Ellie
+							},
+							coord = { 14.2, 41.9, 2372 },
 						}),
 					},
 				}),
@@ -31,6 +34,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					provider = { "n", 230174 },	-- Walker Gresham
 					coord = { 20.5, 39.3, 2372 },	-- Arathi Highlands
 					groups = {
+						objective(1, {	-- 0/10 Barrel of Tar
+							providers = {
+								{ "i", 229094 },	-- Barrel of Tar
+								{ "o", 503465 },	-- Barrels of Tar
+							},
+							coords = {
+								{ 14.7, 41.0, 2372 },
+								{ 16.2, 39.9, 2372 },
+								{ 16.6, 42.2, 2372 },
+							},
+						}),
+						objective(2, {	-- 0/10 Stolen Torches
+							provider = { "i", 229095 },	-- Stolen Torches
+							crs = {
+								230020,	-- Defias Ringleader
+								230021,	-- Defias Lookout
+								230199,	-- Defias Bandit
+							},
+						}),
 						o(474113, {	-- Barrel of Tar
 							coords = {
 								{ 15.0, 42.7, 2372 },	-- Arathi Highlands
@@ -39,20 +61,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 							},
 							groups = { i(229094) },	-- Barrel of Tar (QI!)
 						}),
-						o(503465, {	-- Barrels of Tar
-							coords = {
-								{ 14.7, 41.0, 2372 },	-- Arathi Highlands
-								{ 16.2, 39.9, 2372 },	-- Arathi Highlands
-								{ 16.6, 42.2, 2372 },	-- Arathi Highlands
-							},
-							groups = { i(229094) },	-- Barrel of Tar (QI!)
-						}),
-						i(229095),	-- Stolen Torches (QI!)
 					},
 				}),
 				q(84640, {	-- Emblematic of Things to Come
 					sourceQuests = { 84638 },	-- Trouble in the Highlands
-					provider = { "i", 228963 },	-- Unfamiliar Emblem
+					qs = 228963,	-- Unfamiliar Emblem (QS!)
 					-- coord = { 18.3, 40.1, 2372 },
 				}),
 				q(84641, {	-- Ill Tidings
@@ -94,7 +107,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					provider = { "n", 229940 },	-- Colonel Veronica Nials
 					coord = { 17.5, 59.5, 2372 },
 					groups = {
-						i(235345),	-- Familiar Emblem (QI!)
+						objective(2, {	-- 0/1 Familiar Emblem
+							provider = { "i", 235345 },	-- Familiar Emblem
+						}),
 					},
 				}),
 				q(84651, {	-- A Familiar Face
@@ -151,6 +166,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					sourceQuests = { 84707 },	-- To See a Troll
 					provider = { "n", 230151 },	-- Overlord Geya'rah
 					coord = { 54.4, 63.2, 2372 },
+					groups = {
+						objective(1, {	-- 0/15 Witherbark troll slain
+							providers = {
+								{ "n", 230273 },	-- Witherbark Axe Thrower
+								{ "n", 230278 },	-- Witherbark Raider
+								{ "n", 230283 },	-- Witherbark Fisher
+								{ "n", 230285 },	-- Witherbark Bonebreaker
+								{ "n", 242969 },	-- Witherbark Headhunter
+								{ "n", 230276 },	-- Witherbark Headhunter
+								{ "n", 230279 },	-- Witherbark Witch Doctor
+								{ "n", 230284 },	-- Witherbark Shadow Hunter
+							},
+						}),
+					},
 				}),
 				q(84708, {	-- The Syndicate Strikes Back
 					sourceQuests = {
@@ -169,6 +198,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					sourceQuests = { 84708 },	-- The Syndicate Strikes Back
 					provider = { "n", 231770 },	-- Eitrigg
 					coord = { 69.7, 40.9, 2372 },
+					groups = {
+						objective(1, {	-- 0/100% Retake Hammerfall
+							providers = {
+								{ "n", 230340 },	-- Syndicate Torchthrower
+								{ "n", 230338 },	-- Syndicate Pyromancer
+								{ "n", 230342 },	-- Imposter Refugee
+								{ "n", 230332 },	-- Syndicate Battle Shredder
+							},
+						}),
+					},
 				}),
 				q(84710, {	-- Once Bitten Twice Shy
 					sourceQuests = { 84708 },	-- The Syndicate Strikes Back
@@ -209,7 +248,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					coord = { 17.7, 60.3, 2372 },
 					races = ALLIANCE_ONLY,
 					groups = {
-						i(231878),	-- Articles of Proof (QI!)
+						objective(1, {	-- 0/20 Articles of Proof
+							provider = { "i", 231878 },	-- Articles of Proof
+						}),
 						i(231879),	-- Defias Bandana (QI!)
 						i(231880),	-- Orange Bandana (QI!)
 						i(231883),	-- Scarlet Crusade Tabard (QI!)
@@ -272,12 +313,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					coord = { 27.9, 25.7, 2372 },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/20 Stolen Ironforge Supplies
+							provider = { "i", 235996 },	-- Stolen Ironforge Supplies
+						}),
 						i(235999),	-- Bundle of Heavy Silk Bandages (QI!)
 						i(236001),	-- Cans of Loch Frenzy (QI!)
 						i(236000),	-- Pack of Heavy Armor Kits (QI!)
 						i(235998),	-- Packages of Blood Sausage (QI!)
 						i(235997),	-- Skins of Dwarven Stout (QI!)
-						i(235996),	-- Stolen Ironforge Supplies (QI!)
 					},
 				}),
 				q(84716, {	-- Returning to Stromgarde // HORDE_ONLY
@@ -300,6 +343,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					provider = { "n", 231837 },	-- Faerin Lothar
 					coord = { 19.4, 59.1, 2372 },
 					groups = {
+						objective(1, {	-- 0/1 Joseph the Enlightened slain
+							provider = { "n", 231777 },	-- Joseph the Enlightened
+						}),
 						h(i(239135)),	-- Hammerfall Tabard (COSMETIC!)
 						a(i(239136)),	-- Stromgarde Tabard (COSMETIC!)
 					},

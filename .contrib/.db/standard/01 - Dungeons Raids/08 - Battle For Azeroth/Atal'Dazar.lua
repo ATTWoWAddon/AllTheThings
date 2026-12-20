@@ -20,14 +20,38 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				q(49888, {	-- Atal'Dazar: A Little Mojo
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/3 Enchanted Tiki Mask slain
+							provider = { "n", 131123 },	-- Enchanted Tiki Mask
+						}),
+						objective(2, {	-- 0/1 Yazma slain
+							provider = { "n", 122968 },	-- Yazma
+						}),
+					},
 				}),
 				q(49809, {	-- Atal'Dazar: From the Shadows
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Shadowblade Razi slain
+							provider = { "n", 130912 },	-- Shadowblade Razi
+						}),
+						objective(2, {	-- 0/1 Yazma slain
+							provider = { "n", 122968 },	-- Yazma
+						}),
+					},
 				}),
 				q(49800, {	-- Atal'Dazar: Spiders!
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/5 Creepy Spiders squished
+							provider = { "n", 130903 },	-- Creepy Spider
+						}),
+						objective(2, {	-- 0/1 Yazma slain
+							provider = { "n", 122968 },	-- Yazma
+						}),
+					},
 				}),
 			}),
 			n(MYTHIC_PLUS, sharedDataSelf({ timeline = { ADDED_10_2_0, REMOVED_10_2_6_SEASON_FOUR } }, {

@@ -3618,10 +3618,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				},
 			}),
 			q(12133, {	-- Smash the Pumpkin (Alliance)
-				providers = {
-					{ "o", 186887 },	-- Large Jack-o'-Lantern
-					{ "i", 36876 },	-- Scorched Holy Symbol
-				},
+				provider = { "o", 186887 },	-- Large Jack-o'-Lantern
+				qi = 36876,	-- Scorched Holy Symbol (PQI!)
 				coords = {
 					{ 60.8, 53.6, AZUREMYST_ISLE },
 					{ 53.4, 51.5, DUN_MOROGH },
@@ -3634,10 +3632,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 				sym = {{ "select", "itemID", 34077 }},	-- Crudely Wrapped Gift
 			}),
 			q(12155, {	-- Smash the Pumpkin (Horde)
-				providers = {
-					{ "o", 186887 },	-- Large Jack-o'-Lantern
-					{ "i", 36876 },	-- Scorched Holy Symbol
-				},
+				provider = { "o", 186887 },	-- Large Jack-o'-Lantern
+				qi = 36876,	-- Scorched Holy Symbol (PQI!)
 				coords = {
 					{ 52.6, 41.5, DUROTAR },
 					{ 47.2, 46.4, EVERSONG_WOODS },
@@ -3929,10 +3925,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 					}),
 					objective(2, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					-- #else
 					objective(1, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					objective(2, {	-- 0/5 Arcane Powder
 						provider = { "i", 17020 },	-- Arcane Powder
@@ -3961,10 +3965,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 					}),
 					objective(2, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					-- #else
 					objective(1, {	-- 0/5 Crystal Vial
 						provider = { "i", 3371 },	-- Crystal Vial
+						crs = {
+							169885,	-- Torval <Shrouded Alchemist>
+							170079,	-- Edgar the Collector
+						},
 					}),
 					objective(2, {	-- 0/5 Arcane Powder
 						provider = { "i", 17020 },	-- Arcane Powder
@@ -4113,10 +4125,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			q(29411, {	-- What Now? (Alliance)
 				description = "Does not matter who you give it to, you still get the pet!",
 				sourceQuest = 29403,	-- The Collector's Agent (Alliance)
-				providers = {
-					{ "o", 209072 },	-- Stolen Crate
-					{ "i", 71057 },	-- Recovered Crate
-				},
+				provider = { "o", 209072 },	-- Stolen Crate
+				qi = 71057,	-- Recovered Crate (PQI!)
 				coord = { 55.3, 43.5, STORMWIND_CITY },
 				timeline = { ADDED_4_2_2 },
 				races = ALLIANCE_ONLY,
@@ -4125,10 +4135,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 			q(29428, {	-- What Now? (Horde)
 				description = "Does not matter who you give it to, you still get the pet!",
 				sourceQuest = 29427,	-- The Collector's Agent (Horde)
-				providers = {
-					{ "o", 209094 },	-- Stolen Crate
-					{ "i", 71057 },	-- Recovered Crate
-				},
+				provider = { "o", 209094 },	-- Stolen Crate
+				qi = 71057,	-- Recovered Crate (PQI!)
 				coord = { 65.8, 74.8, TIRISFAL_GLADES },
 				timeline = { ADDED_4_2_2 },
 				maps = { ORGRIMMAR },

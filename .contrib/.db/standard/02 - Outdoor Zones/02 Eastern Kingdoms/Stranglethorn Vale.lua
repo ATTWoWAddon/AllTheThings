@@ -385,6 +385,22 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				minReputation = { FACTION_BLOODSAIL_BUCCANEERS, FRIENDLY },
 				lvl = lvlsquish(55, 55, 10),
 				groups = {
+					objective(1, {	-- 0/1 Baron Revilgaz slain
+						provider = { "n", 2496 },	-- Baron Revilgaz
+						-- #if AFTER CATA
+						coord = { 41.0, 73.0, THE_CAPE_OF_STRANGLETHORN },
+						-- #else
+						coord = { 27.2, 76.9, STRANGLETHORN_VALE },
+						-- #endif
+					}),
+					objective(2, {	-- 0/1 Fleet Master Seahorn slain
+						provider = { "n", 2487 },	-- Fleet Master Seahorn <Blackwater Raiders>
+						-- #if AFTER CATA
+						coord = { 41.0, 73.2, THE_CAPE_OF_STRANGLETHORN },
+						-- #else
+						coord = { 27.2, 77.0, STRANGLETHORN_VALE },
+						-- #endif
+					}),
 					i(12185),	-- Bloodsail Admiral's Hat
 				},
 			}),
@@ -1089,7 +1105,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				},
 			}),
 			q(594, {	-- Message in a Bottle (1/2)
-				provider = { "i", 4098 },	-- Carefully Folded Note
+				qs = 4098,	-- Carefully Folded Note (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 45,
 			}),
@@ -1902,10 +1918,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(328, {	-- The Hidden Key
 				sourceQuest = 200,	-- Bookie Herod
-				providers = {
-					{ "o", 287 },	-- Bookie Herod's Records
-					{ "i", 2719 },	-- Small Brass Key
-				},
+				provider = { "o", 287 },	-- Bookie Herod's Records
+				qi = 2719,	-- Small Brass Key (PQI!)
 				coord = { 43.7, 9.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1943,7 +1957,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(8552, {	-- The Monogrammed Sash
 				altQuests = { 620 },	-- The Monogrammed Sash [Old]
-				provider = { "i", 3985 },	-- Monogrammed Sash
+				qs = 3985,	-- Monogrammed Sash (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 35,
 			}),
@@ -1997,10 +2011,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(329, {	-- The Spy Revealed!
 				sourceQuest = 328,	-- The Hidden Key
-				providers = {
-					{ "o", 288 },	-- Bookie Herod's Strongbox
-					{ "i", 2720 },	-- Muddy Note
-				},
+				provider = { "o", 288 },	-- Bookie Herod's Strongbox
+				qi = 2720,	-- Muddy Note (PQI!)
 				coord = { 32.2, 27.8, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2009,7 +2021,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			q(578, {	-- The Stone of the Tides
 				sourceQuest = 616,	-- The Haunted Isle
 				qg = 2496,	-- Baron Revilgaz
-				qi = 3898,	-- Library Scrip
+				qi = 3898,	-- Library Scrip (PQI!)
 				coord = { 27.2, 76.9, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,

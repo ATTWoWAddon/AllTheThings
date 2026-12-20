@@ -359,10 +359,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 	n(QUESTS, {
 		q(10952, {	-- A Trip to the Dark Portal [Alliance - Draenei]
 			sourceQuest = 10943,	-- Children's Week
-			providers = {
-				{ "i", 31881 },	-- Draenei Orphan Whistle
-				{ "n", 22818 },	-- Draenei Orphan
-			},
+			provider = { "n", 22818 },	-- Draenei Orphan
+			qi = 31881,	-- Draenei Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY, HELLFIRE_PENINSULA },
 			races = ALLIANCE_ONLY,
@@ -377,10 +375,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(10951, {	-- A Trip to the Dark Portal [Horde - Blood Elf]
 			sourceQuest = 10942,	-- Children's Week
-			providers = {
-				{ "i", 31880 },	-- Blood Elf Orphan Whistle
-				{ "n", 22817 },	-- Blood Elf Orphan
-			},
+			provider = { "n", 22817 },	-- Blood Elf Orphan
+			qi = 31880,	-- Blood Elf Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY, HELLFIRE_PENINSULA },
 			races = HORDE_ONLY,
@@ -398,10 +394,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				13956,	-- Meeting a Great One
 				13954,	-- The Dragon Queen
 			},
-			providers = {
-				{ "i", 46397 },	-- Oracle Orphan Whistle
-				{ "n", 33533 },	-- Oracle Orphan
-			},
+			provider = { "n", 33533 },	-- Oracle Orphan
+			qi = 46397,	-- Oracle Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = {
 				NORTHREND_DALARAN,
@@ -436,10 +430,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				13955,	-- The Dragon Queen
 				13957,	-- The Mighty Hemet Nesingwary
 			},
-			providers = {
-				{ "i", 46396 },	-- Wolvar Orphan Whistle
-				{ "n", 33532 },	-- Wolvar Orphan
-			},
+			provider = { "n", 33532 },	-- Wolvar Orphan
+			qi = 46396,	-- Wolvar Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = {
 				NORTHREND_DALARAN,
@@ -546,10 +538,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(10950, {	-- Auchindoun and the Ring of Observance [Alliance - Draenei]
 			sourceQuest = 10943,	-- Children's Week
-			providers = {
-				{ "i", 31881 },	-- Draenei Orphan Whistle
-				{ "n", 22818 },	-- Draenei Orphan
-			},
+			provider = { "n", 22818 },	-- Draenei Orphan
+			qi = 31881,	-- Draenei Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY, TEROKKAR_FOREST },
 			races = ALLIANCE_ONLY,
@@ -650,10 +640,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				53862,	-- The Squid Shrine [Alliance - Kul Tiran]
 				53861,	-- Yo Ho, Yo Ho! [Alliance - Kul Tiran]
 			},
-			providers = {
-				{ "i", 164772 },	-- Kul Tiran Orphan Whistle
-				{ "n", 145394 },	-- Liam
-			},
+			provider = { "n", 145394 },	-- Liam
+			qi = 164772,	-- Kul Tiran Orphan Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = { BORALUS, DRUSTVAR },
 			races = ALLIANCE_ONLY,
@@ -693,9 +681,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 			sourceQuest = 10956,	-- The Seat of the Naaru
 			providers = {
 				{ "n", 17538 },	-- O'ros
-				{ "i", 31881 },	-- Draenei Orphan Whistle
 				{ "n", 22818 },	-- Draenei Orphan
 			},
+			qi = 31881,	-- Draenei Orphan Whistle (PQI!)
 			coord = { 57.6, 41.2, THE_EXODAR },
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY },
@@ -814,10 +802,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(29093, {	-- Cruisin' the Chasm [Alliance - Human]
 			sourceQuest = 1468,	-- Children's Week [Alliance - Human]
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			provider = { "n", 14305 },	-- Human Orphan
+			qi = 18598,	-- Human Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = { STORMWIND_CITY },
 			races = ALLIANCE_ONLY,
@@ -870,10 +856,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(10945, {	-- Hch'uu and the Mushroom People [Horde - Blood Elf]
 			sourceQuest = 10942,	-- Children's Week
-			providers = {
-				{ "i", 31880 },	-- Blood Elf Orphan Whistle
-				{ "n", 22817 },	-- Blood Elf Orphan
-			},
+			provider = { "n", 22817 },	-- Blood Elf Orphan
+			qi = 31880,	-- Blood Elf Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY, ZANGARMARSH },
 			races = HORDE_ONLY,
@@ -890,10 +874,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(13930, {	-- Home Of The Bear-Men [Neutral - Wolvar]
 			sourceQuest = 13927,	-- Little Orphan Kekek Of The Wolvar
-			providers = {
-				{ "i", 46396 },	-- Wolvar Orphan Whistle
-				{ "n", 33532 },	-- Wolvar Orphan
-			},
+			provider = { "n", 33532 },	-- Wolvar Orphan
+			qi = 46396,	-- Wolvar Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, GRIZZLY_HILLS },
 			isYearly = true,
@@ -914,10 +896,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				53967,	-- The Frogmarsh
 				53968,	-- The Shifting Pack
 			},
-			providers = {
-				{ "i", 164965 },	-- Casteless Zandalari Whistle
-				{ "n", 145463 },	-- Casteless Zandalari
-			},
+			provider = { "n", 145463 },	-- Casteless Zandalari
+			qi = 164965,	-- Casteless Zandalari Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = {
 				THE_GREAT_SEAL,	-- Dazar'alor
@@ -959,10 +939,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(10954, {	-- Jheel is at Aeris Landing! [Alliance - Draenei]
 			sourceQuest = 10943,	-- Children's Week
-			providers = {
-				{ "i", 31881 },	-- Draenei Orphan Whistle
-				{ "n", 22818 },	-- Draenei Orphan
-			},
+			provider = { "n", 22818 },	-- Draenei Orphan
+			qi = 31881,	-- Draenei Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY, NAGRAND },
 			races = ALLIANCE_ONLY,
@@ -987,10 +965,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				-- #endif
 				29106,	-- The Biggest Diamond Ever! [Alliance - Human]
 			},
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			provider = { "n", 14305 },	-- Human Orphan
+			qi = 18598,	-- Human Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = { STORMWIND_CITY },
 			races = ALLIANCE_ONLY,
@@ -1033,10 +1009,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				-- #endif
 				29176,	-- The Fallen Chieftain [Horde - Orc]
 			},
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			provider = { "n", 14444 },	-- Orcish Orphan
+			qi = 18597,	-- Orcish Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = {
 				ORGRIMMAR,
@@ -1071,9 +1045,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		q(13927, {	-- Little Orphan Kekek Of The Wolvar [Neutral - Wolvar - START]
 			providers = {
 				{ "n", 34365 },	-- Orphan Matron Aria
-				{ "i", 46396 },	-- Wolvar Orphan Whistle
 				{ "n", 33532 },	-- Wolvar Orphan
 			},
+			qi = 46396,	-- Wolvar Orphan Whistle (PQI!)
 			coord = { 49.37, 63.26, NORTHREND_DALARAN },
 			timeline = { ADDED_3_0_2 },
 			isYearly = true,
@@ -1085,9 +1059,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		q(13926, {	-- Little Orphan Roo Of The Oracles [Neutral - Oracles - START]
 			providers = {
 				{ "n", 34365 },	-- Orphan Matron Aria
-				{ "i", 46397 },	-- Oracle Orphan Whistle
 				{ "n", 33533 },	-- Oracle Orphan
 			},
+			qi = 46397,	-- Oracle Orphan Whistle (PQI!)
 			coord = { 49.37, 63.26, NORTHREND_DALARAN },
 			timeline = { ADDED_3_0_2 },
 			isYearly = true,
@@ -1098,10 +1072,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(53966, {	-- Loa of Winds [Horde - Zandalari]
 			sourceQuest = 53965,	-- Children's Week
-			providers = {
-				{ "i", 164965 },	-- Casteless Zandalari Whistle
-				{ "n", 145463 },	-- Casteless Zandalari
-			},
+			provider = { "n", 145463 },	-- Casteless Zandalari
+			qi = 164965,	-- Casteless Zandalari Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = {
 				ZULDAZAR,
@@ -1141,10 +1113,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(29107, {	-- Malfurion Has Returned! [Alliance - Human] (removed)
 			sourceQuest = 1468,	-- Children's Week [Alliance - Human]
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			provider = { "n", 14305 },	-- Human Orphan
+			qi = 18598,	-- Human Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1, REMOVED_8_0_1 },
 			maps = { STORMWIND_CITY, DARNASSUS },
 			races = ALLIANCE_ONLY,
@@ -1163,10 +1133,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				13929,	-- The Biggest Tree Ever!
 				13933,	-- The Bronze Dragonshrine [Neutral - Oracles]
 			},
-			providers = {
-				{ "i", 46397 },	-- Oracle Orphan Whistle
-				{ "n", 33533 },	-- Oracle Orphan
-			},
+			provider = { "n", 33533 },	-- Oracle Orphan
+			qi = 46397,	-- Oracle Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, SHOLAZAR_BASIN, UNGORO_CRATER },
 			isYearly = true,
@@ -1188,10 +1156,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				10945,	-- Hch'uu and the Mushroom People
 				10953,	-- Visit the Throne of the Elements
 			},
-			providers = {
-				{ "i", 31880 },	-- Blood Elf Orphan Whistle
-				{ "n", 22817 },	-- Blood Elf Orphan
-			},
+			provider = { "n", 22817 },	-- Blood Elf Orphan
+			qi = 31880,	-- Blood Elf Orphan Whistle (PQI!)
 			timeline = { ADDED_2_4_0 },
 			maps = { SHATTRATH_CITY, SILVERMOON_CITY },
 			races = HORDE_ONLY,
@@ -1212,10 +1178,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(54130, {	-- Our New Friends [Alliance - Human]
 			sourceQuest = 1468,	-- Children's Week [Alliance - Human]
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			provider = { "n", 14305 },	-- Human Orphan
+			qi = 18598,	-- Human Orphan Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = { STORMWIND_CITY },
 			races = ALLIANCE_ONLY,
@@ -1229,10 +1193,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(13950, {	-- Playmates! [Neutral - Oracles]
 			sourceQuest = 13926,	-- Little Orphan Roo Of The Oracles
-			providers = {
-				{ "i", 46397 },	-- Oracle Orphan Whistle
-				{ "n", 33533 },	-- Oracle Orphan
-			},
+			provider = { "n", 33533 },	-- Oracle Orphan
+			qi = 46397,	-- Oracle Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, BOREAN_TUNDRA },
 			isYearly = true,
@@ -1250,10 +1212,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(13951, {	-- Playmates! [Neutral - Wolvar]
 			sourceQuest = 13927,	-- Little Orphan Kekek Of The Wolvar
-			providers = {
-				{ "i", 46396 },	-- Wolvar Orphan Whistle
-				{ "n", 33532 },	-- Wolvar Orphan
-			},
+			provider = { "n", 33532 },	-- Wolvar Orphan
+			qi = 46396,	-- Wolvar Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, DRAGONBLIGHT },
 			isYearly = true,
@@ -1271,10 +1231,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				53970,	-- The Sethrak Queen
 			},
 			providers = {
-				{ "i", 164965 },	-- Casteless Zandalari Whistle
 				{ "n", 145463 },	-- Casteless Zandalari
 				{ "n", 131346 },	-- Caretaker Padae
 			},
+			qi = 164965,	-- Casteless Zandalari Whistle (PQI!)
 			coord = { 54.64, 84.61, DAZARALOR },	-- Caretaker Padae
 			timeline = { ADDED_8_0_1 },
 			maps = {
@@ -1292,10 +1252,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				53864,	-- Shapeshifters
 			},
 			providers = {
-				{ "i", 164772 },	-- Kul Tiran Orphan Whistle
 				{ "n", 145394 },	-- Liam
 				{ "n", 145291 },	-- Orphan Matron Westerson
 			},
+			qi = 164772,	-- Kul Tiran Orphan Whistle (PQI!)
 			coord = { 48.01, 40.28, BORALUS },	-- Orphan Matron Westerson
 			timeline = { ADDED_8_0_1 },
 			races = ALLIANCE_ONLY,
@@ -1305,10 +1265,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(29146, {	-- Ridin' the Rocketway [Horde - Orc]
 			sourceQuest = 172,	-- Children's Week [Horde - Orc]
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			provider = { "n", 14444 },	-- Orcish Orphan
+			qi = 18597,	-- Orcish Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = {
 				ORGRIMMAR,
@@ -1331,10 +1289,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				53862,	-- The Squid Shrine [Alliance - Kul Tiran]
 				53861,	-- Yo Ho, Yo Ho! [Alliance - Kul Tiran]
 			},
-			providers = {
-				{ "i", 164772 },	-- Kul Tiran Orphan Whistle
-				{ "n", 145394 },	-- Liam
-			},
+			provider = { "n", 145394 },	-- Liam
+			qi = 164772,	-- Kul Tiran Orphan Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = { BORALUS, DRUSTVAR },
 			races = ALLIANCE_ONLY,
@@ -1371,10 +1327,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(54146, {	-- Strong New Allies [Horde - Orc]
 			sourceQuest = 172,	-- Children's Week [Horde - Orc]
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			provider = { "n", 14444 },	-- Orcish Orphan
+			qi = 18597,	-- Orcish Orphan Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = {
 				86,	-- Orgrimmar: The Drag
@@ -1390,10 +1344,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(29167, {	-- The Banshee Queen [Horde - Orc] (removed)
 			sourceQuest = 172,	-- Children's Week [Horde - Orc]
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			provider = { "n", 14444 },	-- Orcish Orphan
+			qi = 18597,	-- Orcish Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1, REMOVED_8_0_1 },
 			maps = {
 				ORGRIMMAR,
@@ -1412,10 +1364,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(29106, {	-- The Biggest Diamond Ever! [Alliance - Human]
 			sourceQuest = 1468,	-- Children's Week [Alliance - Human]
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			provider = { "n", 14305 },	-- Human Orphan
+			qi = 18598,	-- Human Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = { STORMWIND_CITY, IRONFORGE, 1361 },
 			races = ALLIANCE_ONLY,
@@ -1434,10 +1384,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(13929, {	-- The Biggest Tree Ever! [Neutral - Oracles]
 			sourceQuest = 13926,	-- Little Orphan Roo Of The Oracles
-			providers = {
-				{ "i", 46397 },	-- Oracle Orphan Whistle
-				{ "n", 33533 },	-- Oracle Orphan
-			},
+			provider = { "n", 33533 },	-- Oracle Orphan
+			qi = 46397,	-- Oracle Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, GRIZZLY_HILLS },
 			isYearly = true,
@@ -1471,10 +1419,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(13933, {	-- The Bronze Dragonshrine [Neutral - Oracles]
 			sourceQuest = 13926,	-- Little Orphan Roo Of The Oracles
-			providers = {
-				{ "i", 46397 },	-- Oracle Orphan Whistle
-				{ "n", 33533 },	-- Oracle Orphan
-			},
+			provider = { "n", 33533 },	-- Oracle Orphan
+			qi = 46397,	-- Oracle Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, DRAGONBLIGHT },
 			isYearly = true,
@@ -1491,10 +1437,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(13934, {	-- The Bronze Dragonshrine [Neutral - Wolvar]
 			sourceQuest = 13927,	-- Little Orphan Kekek Of The Wolvar
-			providers = {
-				{ "i", 46396 },	-- Wolvar Orphan Whistle
-				{ "n", 33532 },	-- Wolvar Orphan
-			},
+			provider = { "n", 33532 },	-- Wolvar Orphan
+			qi = 46396,	-- Wolvar Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, DRAGONBLIGHT },
 			isYearly = true,
@@ -1515,10 +1459,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				13929,	-- The Biggest Tree Ever!
 				13933,	-- The Bronze Dragonshrine [Neutral - Oracles]
 			},
-			providers = {
-				{ "i", 46397 },	-- Oracle Orphan Whistle
-				{ "n", 33533 },	-- Oracle Orphan
-			},
+			provider = { "n", 33533 },	-- Oracle Orphan
+			qi = 46397,	-- Oracle Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, DRAGONBLIGHT },
 			isYearly = true,
@@ -1536,10 +1478,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				13951,	-- Playmates! [Neutral - Wolvar]
 				13934,	-- The Bronze Dragonshrine [Neutral - Wolvar]
 			},
-			providers = {
-				{ "i", 46396 },	-- Wolvar Orphan Whistle
-				{ "n", 33532 },	-- Wolvar Orphan
-			},
+			provider = { "n", 33532 },	-- Wolvar Orphan
+			qi = 46396,	-- Wolvar Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, DRAGONBLIGHT },
 			isYearly = true,
@@ -1553,10 +1493,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(29176, {	-- The Fallen Chieftain [Horde - Orc]
 			sourceQuest = 172,	-- Children's Week [Horde - Orc]
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			provider = { "n", 14444 },	-- Orcish Orphan
+			qi = 18597,	-- Orcish Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = {
 				ORGRIMMAR,
@@ -1576,10 +1514,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(53967, {	-- The Frogmarsh [Horde - Zandalari]
 			sourceQuest = 53965,	-- Children's Week
-			providers = {
-				{ "i", 164965 },	-- Casteless Zandalari Whistle
-				{ "n", 145463 },	-- Casteless Zandalari
-			},
+			provider = { "n", 145463 },	-- Casteless Zandalari
+			qi = 164965,	-- Casteless Zandalari Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = {
 				THE_GREAT_SEAL,	-- Dazar'alor
@@ -1606,10 +1542,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				13951,	-- Playmates! [Neutral - Wolvar]
 				13934,	-- The Bronze Dragonshrine [Neutral - Wolvar]
 			},
-			providers = {
-				{ "i", 46396 },	-- Wolvar Orphan Whistle
-				{ "n", 33532 },	-- Wolvar Orphan
-			},
+			provider = { "n", 33532 },	-- Wolvar Orphan
+			qi = 46396,	-- Wolvar Orphan Whistle (PQI!)
 			timeline = { ADDED_3_0_2 },
 			maps = { NORTHREND_DALARAN, SHOLAZAR_BASIN },
 			isYearly = true,
@@ -1623,10 +1557,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(53859, {	-- The Mountain Folk [Alliance - Kul Tiran]
 			sourceQuest = 53811,	-- Children's Week [Alliance - Kul Tiran]
-			providers = {
-				{ "i", 164772 },	-- Kul Tiran Orphan Whistle
-				{ "n", 145394 },	-- Liam
-			},
+			provider = { "n", 145394 },	-- Liam
+			qi = 164772,	-- Kul Tiran Orphan Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = { BORALUS, TIRAGARDE_SOUND },
 			races = ALLIANCE_ONLY,
@@ -1645,10 +1577,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				10952,	-- A Trip to the Dark Portal
 				10954,	-- Jheel is at Aeris Landing!
 			},
-			providers = {
-				{ "i", 31881 },	-- Draenei Orphan Whistle
-				{ "n", 22818 },	-- Draenei Orphan
-			},
+			provider = { "n", 22818 },	-- Draenei Orphan
+			qi = 31881,	-- Draenei Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY, THE_EXODAR },
 			races = ALLIANCE_ONLY,
@@ -1670,10 +1600,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				53967,	-- The Frogmarsh
 				53968,	-- The Shifting Pack
 			},
-			providers = {
-				{ "i", 164965 },	-- Casteless Zandalari Whistle
-				{ "n", 145463 },	-- Casteless Zandalari
-			},
+			provider = { "n", 145463 },	-- Casteless Zandalari
+			qi = 164965,	-- Casteless Zandalari Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = {
 				THE_GREAT_SEAL,	-- Dazar'alor
@@ -1697,10 +1625,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(53968, {	-- The Shifting Pack [Horde - Zandalari]
 			sourceQuest = 53965,	-- Children's Week
-			providers = {
-				{ "i", 164965 },	-- Casteless Zandalari Whistle
-				{ "n", 145463 },	-- Casteless Zandalari
-			},
+			provider = { "n", 145463 },	-- Casteless Zandalari
+			qi = 164965,	-- Casteless Zandalari Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = {
 				THE_GREAT_SEAL,	-- Dazar'alor
@@ -1740,10 +1666,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(53862, {	-- The Squid Shrine [Alliance - Kul Tiran]
 			sourceQuest = 53811,	-- Children's Week [Alliance - Kul Tiran]
-			providers = {
-				{ "i", 164772 },	-- Kul Tiran Orphan Whistle
-				{ "n", 145394 },	-- Liam
-			},
+			provider = { "n", 145394 },	-- Liam
+			qi = 164772,	-- Kul Tiran Orphan Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = { BORALUS, STORMSONG_VALLEY },
 			races = ALLIANCE_ONLY,
@@ -1762,10 +1686,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				10952,	-- A Trip to the Dark Portal
 				10954,	-- Jheel is at Aeris Landing!
 			},
-			providers = {
-				{ "i", 31881 },	-- Draenei Orphan Whistle
-				{ "n", 22818 },	-- Draenei Orphan
-			},
+			provider = { "n", 22818 },	-- Draenei Orphan
+			qi = 31881,	-- Draenei Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { TANARIS, SHATTRATH_CITY, CAVERNS_OF_TIME },
 			races = ALLIANCE_ONLY,
@@ -1792,10 +1714,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				10945,	-- Hch'uu and the Mushroom People
 				10953,	-- Visit the Throne of the Elements
 			},
-			providers = {
-				{ "i", 31880 },	-- Blood Elf Orphan Whistle
-				{ "n", 22817 },	-- Blood Elf Orphan
-			},
+			provider = { "n", 22817 },	-- Blood Elf Orphan
+			qi = 31880,	-- Blood Elf Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { TANARIS, SHATTRATH_CITY, CAVERNS_OF_TIME },
 			races = HORDE_ONLY,
@@ -1818,10 +1738,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(10953, {	-- Visit the Throne of the Elements [Horde - Blood Elf]
 			sourceQuest = 10942,	-- Children's Week
-			providers = {
-				{ "i", 31880 },	-- Blood Elf Orphan Whistle
-				{ "n", 22817 },	-- Blood Elf Orphan
-			},
+			provider = { "n", 22817 },	-- Blood Elf Orphan
+			qi = 31880,	-- Blood Elf Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0 },
 			maps = { SHATTRATH_CITY, NAGRAND },
 			races = HORDE_ONLY,
@@ -1843,10 +1761,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				10945,	-- Hch'uu and the Mushroom People [Horde - Blood Elf]
 				10953,	-- Visit the Throne of the Elements [Horde - Blood Elf]
 			},
-			providers = {
-				{ "i", 31880 },	-- Blood Elf Orphan Whistle
-				{ "n", 22817 },	-- Blood Elf Orphan
-			},
+			provider = { "n", 22817 },	-- Blood Elf Orphan
+			qi = 31880,	-- Blood Elf Orphan Whistle (PQI!)
 			timeline = { ADDED_2_1_0, REMOVED_2_4_0 },
 			maps = { SHATTRATH_CITY, SILVERMOON_CITY },
 			races = HORDE_ONLY,
@@ -1861,10 +1777,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(53861, {	-- Yo Ho, Yo Ho! [Alliance - Kul Tiran]
 			sourceQuest = 53811,	-- Children's Week [Alliance - Kul Tiran]
-			providers = {
-				{ "i", 164772 },	-- Kul Tiran Orphan Whistle
-				{ "n", 145394 },	-- Liam
-			},
+			provider = { "n", 145394 },	-- Liam
+			qi = 164772,	-- Kul Tiran Orphan Whistle (PQI!)
 			timeline = { ADDED_8_0_1 },
 			maps = { BORALUS, TIRAGARDE_SOUND },
 			races = ALLIANCE_ONLY,
@@ -1916,10 +1830,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				-- #endif
 				29106,	-- The Biggest Diamond Ever! [Alliance - Human]
 			},
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			provider = { "n", 14305 },	-- Human Orphan
+			qi = 18598,	-- Human Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = { STORMWIND_CITY },
 			races = ALLIANCE_ONLY,
@@ -1972,10 +1884,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				-- #endif
 				29176,	-- The Fallen Chieftain [Horde - Orc]
 			},
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			provider = { "n", 14444 },	-- Orcish Orphan
+			qi = 18597,	-- Orcish Orphan Whistle (PQI!)
 			timeline = { ADDED_4_0_1 },
 			maps = {
 				ORGRIMMAR,

@@ -263,34 +263,74 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(44934, {	-- The Nighthold: Creepy Crawlers
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Kar'zun slain
+							provider = { "n", 116008 },	-- Kar'zun
+						}),
+					},
 				}),
 				q(44932, {	-- The Nighthold: Ettin Your Foot In The Door
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Torm the Brute slain
+							provider = { "n", 115914 },	-- Torm the Brute
+						}),
+					},
 				}),
 				q(44937, {	-- The Nighthold: Focused Power
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/2 Nightwell Diviner slain
+							provider = { "n", 116395 },	-- Nightwell Diviner
+						}),
+					},
 				}),
 				q(44935, {	-- The Nighthold: Gilded Guardian
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Gilded Guardian slain
+							provider = { "n", 112712 },	-- Gilded Guardian <Spellblade's Construct>
+						}),
+					},
 				}),
 				q(44938, {	-- The Nighthold: Love Tap
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/100% Eliminate Elisande's Private Attendants
+							provider = { "n", 117240 },	-- Wily Sycophant
+						}),
+					},
 				}),
 				q(44939, {	-- The Nighthold: Seeds of Destruction
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Doomlash slain
+							provider = { "n", 115853 },	-- Doomlash
+						}),
+					},
 				}),
 				q(44936, {	-- The Nighthold: Supply Routes
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Flightmaster Volnath slain
+							provider = { "n", 116004 },	-- Flightmaster Volnath <Flight Master>
+						}),
+					},
 				}),
 				q(44933, {	-- The Nighthold: Wailing In The Night
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Ariadne slain
+							provider = { "n", 115847 },	-- Ariadne
+						}),
+					},
 				}),
 			}),
 			n(QUESTS, {
@@ -527,8 +567,13 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							45383,	-- The Nighthold: Talisman of the Shal'dorei (Mythic)
 						},
 						qg = 110791,	-- First Arcanist Thalyssra
-						qi = 143656,	-- Echo of Time (QI!)
-						groups = { ig(141324) },	-- Talisman of the Shal'dorei (Normal)
+						groups = {
+							objective(1, {	-- 0/4 Echo of Time
+								provider = { "i", 143656 },	-- Echo of Time
+								cr = 106643,	-- Elisande <Grand Magistrix>
+							}),
+							ig(141324),	-- Talisman of the Shal'dorei (Normal)
+						},
 					}),
 				}),
 				Boss(SKORPYRON),
@@ -670,8 +715,13 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						description = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						altQuests = { 45383 },	-- The Nighthold: Talisman of the Shal'dorei (Mythic)
 						qg = 110791,	-- First Arcanist Thalyssra
-						qi = 143657,	-- Echo of Time (QI!)
-						groups = { ig(141325) },	-- Talisman of the Shal'dorei (Heroic)
+						groups = {
+							objective(1, {	-- 0/4 Echo of Time
+								provider = { "i", 143657 },	-- Echo of Time
+								cr = 106643,	-- Elisande <Grand Magistrix>
+							}),
+							ig(141325),	-- Talisman of the Shal'dorei (Heroic)
+						},
 					}),
 				}),
 				Boss(SKORPYRON),
@@ -805,8 +855,13 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					q(45383, {	-- The Nighthold: Talisman of the Shal'dorei (Mythic)
 						description = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Mythic difficulty each week.\n",
 						qg = 110791,	-- First Arcanist Thalyssra
-						qi = 143658,	-- Echo of Time (QI!)
-						groups = { ig(141326) },	-- Talisman of the Shal'dorei (Mythic)
+						groups = {
+							objective(1, {	-- 0/4 Echo of Time
+								provider = { "i", 143658 },	-- Echo of Time
+								cr = 106643,	-- Elisande <Grand Magistrix>
+							}),
+							ig(141326),	-- Talisman of the Shal'dorei (Mythic)
+						},
 					}),
 				}),
 				Boss(SKORPYRON, {

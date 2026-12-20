@@ -177,10 +177,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 					coord = { 51.5, 58.2, ZULDAZAR },
 					races = HORDE_ONLY,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Speak to a Rastari Guard at The Mugambala
+							provider = { "n", 137719 },	-- Rastari Guard
+							coord = { 51.6, 58.4, ZULDAZAR },
+						}),
+					},
 				}),
 			})),
 			q(50393, {	-- A Child of Pa'ku
-				provider = { "i", 157782 },	-- Pterrordax Egg
+				qs = 157782,	-- Pterrordax Egg (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(48399, {	-- A Dark (Iron) Tide
@@ -188,6 +194,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 131580 },	-- Apprentice Telemancer Astrandis
 				coord = { 40.0, 76.5, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/7 Dark Iron dwarves slain
+						providers = {
+							{ "n", 131814 },	-- Dark Iron Grenadier
+							{ "n", 132188 },	-- Dark Iron Earthbreaker
+						},
+						coords = {
+							{ 38.6, 72.6, ZULDAZAR },
+							{ 39.4, 72.8, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(55251, {	-- A Daughter of Torcali #1
 				sourceQuests = { 55258 },	-- Sleep, Eat, Repeat
@@ -195,6 +213,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.1, 41.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Child of Torcali rescued
+						providers = {
+							{ "n", 135304 },	-- Territorial Razorwing
+							{ "n", 151931 },	-- Child of Torcali
+						},
+						coords = {
+							{ 62.0, 45.6, ZULDAZAR },
+							{ 65.0, 42.0, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(55243, {	-- A Daughter of Torcali #2
 				sourceQuests = { 55507 },	-- Torcali's Blessing
@@ -202,6 +232,15 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.1, 41.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Child of Torcali rescued
+						providers = {
+							{ "n", 152296 },	-- Hungry Savagelands Juvenile
+							{ "n", 152299 },	-- Child of Torcali
+						},
+						coord = { 71.0, 34.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50331, {	-- A Different Outcome
 				sourceQuests = { 51407 },	-- Find Their Words
@@ -231,6 +270,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.2, 41.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Meatminder Teki slain
+						provider = { "n", 135249 },	-- Meatminder Teki
+						coord = { 66.8, 41.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(55252, {	-- A Loa Without a Temple
 				sourceQuests = { 55254 },	-- An Unending Sleep
@@ -238,7 +283,15 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.8, 42.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(167545),	-- L'kala's Offering (QI!)
+					objective(1, {	-- 0/1 Visit the Shrine of Torcali
+						provider = { "n", 148363 },	-- Torcali
+					}),
+					objective(2, {	-- 0/1 Follow the spirit
+						provider = { "i", 167545 },	-- L'kala's Offering
+					}),
+					objective(3, {	-- 0/5 Torcali's Trail slain
+						provider = { "n", 151253 },	-- Torcali's Trail
+					}),
 				},
 			}),
 			q(48317, {	-- A Nose for Magic
@@ -257,6 +310,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.8, 50.9, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon rescued
+						providers = {
+							{ "n", 135303 },	-- Kua'fon
+							{ "n", 135304 },	-- Territorial Razorwing
+						},
+						coords = {
+							{ 70.8, 50.8, ZULDAZAR },
+							{ 62.0, 45.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(50838, {	-- A Nose for Ptrouble #2
 				sourceQuests = { 50412 },	-- Back to the Nest
@@ -265,6 +330,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				cost = { { "i", 158906, 8 } },	-- 8x Shimmerfin Flesh
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon rescued
+						providers = {
+							{ "n", 135464 },	-- Kua'fon
+							{ "n", 135466 },	-- Dreadcoil Aggressor
+						},
+						coords = {
+							{ 70.6, 51.0, ZULDAZAR },
+							{ 79.6, 37.2, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(50860, {	-- A Nose for Ptrouble #3
 				sourceQuests = { 50900 },	-- Maybe When You're Older
@@ -272,6 +349,22 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.8, 50.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon rescued
+						providers = {
+							{ "n", 135504 },	-- Kua'fon
+							{ "n", 135508 },	-- Kil'Tawan <Mate of Tia'Kawan>
+							{ "n", 135510 },	-- Azuresail the Ancient
+							{ "n", 135512 },	-- Thunderfoot
+						},
+						coords = {
+							{ 70.8, 50.6, ZULDAZAR },
+							{ 69.0, 30.8, ZULDAZAR },
+							{ 67.0, 26.6, ZULDAZAR },
+							{ 67.8, 29.0, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(50396, {	-- A Pterrible Fate
 				sourceQuests = { 52447 },	-- Room to Grow
@@ -284,8 +377,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 151257 },	-- Torcali
 				coord = { 68.2, 29.7, ZULDAZAR },
 				races = HORDE_ONLY,
+				qi = 167546,	-- Blessed Offering (PQI!)
 				groups = {
-					i(167546),	-- Blessed Offering (QI!)
+					objective(1, {	-- 0/1 Deliver Torcali's Blessing to your direhorn
+						provider = { "n", 151283 },	-- Direhorn Hatchling
+						coord = { 68.2, 41.8, ZULDAZAR },
+					}),
 				},
 			}),
 			q(49289, {	-- A Special Stone
@@ -295,10 +392,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 				provider = { "n", 128925 },	-- Deyon
 				coord = { 75.2, 61.5, ZULDAZAR },
+				qi = 157539,	-- Scroll of Storm Control (PQI!)
 				groups = {
-					i(157543),	-- Orders from Nazjatar (QI!)
-					i(157539),	-- Scroll of Storm Control (QI!)
-					i(157554),	-- Stone Fragment (QI!)
+					objective(1, {	-- 0/1 Orders from Nazjatar
+						provider = { "i", 157543 },	-- Orders from Nazjatar
+						coord = { 76.4, 61.2, ZULDAZAR },
+						cr = 128712,	-- Tidemistress Nazesh
+					}),
+					objective(2, {	-- 0/1 Stone Fragment
+						providers = {
+							{ "i", 157554 },	-- Stone Fragment
+							{ "o", 289519 },	-- Fractured Azerite
+						},
+						coord = { 76.6, 61.4, ZULDAZAR },
+					}),
 					i(159151),	-- Tidemistress Greatcloak
 					i(158440),	-- Rastari Waistplate
 					i(158441),	-- Zanchuli Cord
@@ -311,17 +418,40 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 124083 },	-- Zolani
 				coord = { 76.6, 16.2, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Navigation chamber searched
+						provider = { "o", 290996 },	-- Temple of Rezan Map
+						coord = { 81.3, 19.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47584, {	-- A Thorn in the Side
 				sourceQuests = { 49768 },	-- Nesingwary's Trek
 				provider = { "n", 123026 },	-- Erak the Aloof
 				coord = { 67.4, 17.7, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/12 Ankylodons slain
+						providers = {
+							{ "n", 123093 },	-- Ankylodon Bull
+							{ "n", 123095 },	-- Ankylodon
+						},
+						coords = {
+							{ 65.6, 22.6, ZULDAZAR },
+							{ 68.2, 18.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(50397, {	-- Aerial Aspirations
 				sourceQuests = { 52748 },	-- Eyes on the Skies
 				provider = { "n", 133682 },	-- Kua'fon
 				coord = { 75.2, 49.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Survive the fall
+						provider = { "n", 135788 },	-- Survive
+					}),
+				},
 			}),
 			q(49871, {	-- Against the Tide
 				sourceQuests = { 49754 },	-- Not "Only Zul"
@@ -329,7 +459,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 54.3, 87.0, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156473),	-- Empowered Fire Mojo (QI!)
+					objective(1, {	-- 0/1 Warlord Xiar slain
+						provider = { "n", 130742 },	-- Warlord Xiar
+						coord = { 54.6, 90.2, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Signal Fire lit
+						provider = { "i", 156473 },	-- Empowered Fire Mojo
+					}),
 				},
 			}),
 			q(49801, {	-- Aggressive Mating Strategy
@@ -338,7 +474,14 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 64.0, 35.4, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(155904),	-- Razorwing Bile Sac (QI!)
+					objective(1, {	-- 0/8 Razorwing Bile Sac
+						provider = { "i", 155904 },	-- Razorwing Bile Sac
+						crs = {
+							131554,	-- Invasive Razorwing
+							131558,	-- Invasive Razorwing
+							133321,	-- Razorwing Defender
+						},
+					}),
 				},
 			}),
 			q(52855, {	-- Alchemy is an Inexact Science
@@ -347,11 +490,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.7, 42.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					o(293960, {	-- Crown of Torcali
+					objective(1, {	-- 0/1 Crown of Torcali
+						providers = {
+							{ "i", 162586 },	-- Crown of Torcali
+							{ "o", 293960 },	-- Crown of Torcali
+						},
 						coord = { 70.5, 34.6, ZULDAZAR },
-						groups = { i(162586) },	-- Crown of Torcali (QI!)
 					}),
-					i(162587),	-- Dustwing Incandescence (QI!)
+					objective(2, {	-- 0/8 Incandescent Dustwing slain
+						provider = { "n", 123012 },	-- Incandescent Dustwing
+						coord = { 69.2, 35.6, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/8 Dustwing Incandescence
+						provider = { "i", 162587 },	-- Dustwing Incandescence
+					}),
 				},
 			}),
 			q(55254, {	-- An Unending Sleep
@@ -366,9 +518,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 76.4, 16.2, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156827),	-- Aged Crab Foam (QI!)
-					i(156824),	-- Brutosaur Scale (QI!)
-					i(156809),	-- Envenomed Puffer Spine (QI!)
+					objective(1, {	-- 0/1 Envenomed Puffer Spine
+						provider = { "i", 156809 },	-- Envenomed Puffer Spine
+						cr = 133159,	-- Spiny Puffer
+					}),
+					objective(2, {	-- 0/1 Brutosaur Scale
+						provider = { "i", 156824 },	-- Brutosaur Scale
+						coord = { 78.6, 13.2, ZULDAZAR },
+						cr = 132681,	-- Laelani
+					}),
+					objective(3, {	-- 0/1 Aged Crab Foam
+						provider = { "i", 156827 },	-- Aged Crab Foam
+						coord = { 79.4, 21.6, ZULDAZAR },
+						cr = 132650,	-- Ol' Bubbly
+					}),
 				},
 			}),
 			q(50043, {	-- Archaeological Efficiency (H)
@@ -376,8 +539,28 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 131580 },	-- Apprentice Telemancer Astrandis
 				coord = { 43.9, 72.1, ZULDAZAR },
 				races = HORDE_ONLY,
+				qi = 156596,	-- Sweeper Beacon (PQI!)
 				groups = {
-					o_repeated({	-- Xibalan Fossil
+					objective(1, {	-- 0/50 Xibalan Fossil Fragment
+						providers = {
+							{ "i", 156597 },	-- Xibalan Fossil Fragment
+							{ "o", 280490 },	-- Xibalan Fossil
+							{ "o", 280491 },	-- Xibalan Fossil
+							{ "o", 280493 },	-- Xibalan Fossil
+							{ "o", 280495 },	-- Xibalan Fossil
+							{ "o", 280496 },	-- Xibalan Fossil
+							{ "o", 280497 },	-- Xibalan Fossil
+							{ "o", 280500 },	-- Xibalan Fossil
+							{ "o", 280501 },	-- Xibalan Fossil
+							{ "o", 287048 },	-- Xibalan Fossil
+							{ "o", 287049 },	-- Xibalan Fossil
+							{ "o", 287050 },	-- Xibalan Fossil
+							{ "o", 287051 },	-- Xibalan Fossil
+							{ "o", 287052 },	-- Xibalan Fossil
+							{ "o", 287053 },	-- Xibalan Fossil
+							{ "o", 287054 },	-- Xibalan Fossil
+							{ "o", 287055 },	-- Xibalan Fossil
+						},
 						coords = {
 							{ 41.1, 75.0, ZULDAZAR },
 							{ 41.3, 73.5, ZULDAZAR },
@@ -388,27 +571,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 							{ 42.8, 72.9, ZULDAZAR },
 							{ 42.9, 73.5, ZULDAZAR },
 						},
-						groups = {
-							o(280490),	-- Xibalan Fossil
-							o(280491),	-- Xibalan Fossil
-							o(280493),	-- Xibalan Fossil
-							o(280495),	-- Xibalan Fossil
-							o(280496),	-- Xibalan Fossil
-							o(280497),	-- Xibalan Fossil
-							o(280500),	-- Xibalan Fossil
-							o(280501),	-- Xibalan Fossil
-							o(287048),	-- Xibalan Fossil
-							o(287049),	-- Xibalan Fossil
-							o(287050),	-- Xibalan Fossil
-							o(287051),	-- Xibalan Fossil
-							o(287052),	-- Xibalan Fossil
-							o(287053),	-- Xibalan Fossil
-							o(287054),	-- Xibalan Fossil
-							o(287055),	-- Xibalan Fossil
-							i(156597),	-- Xibalan Fossil Fragment (QI!)
-						},
 					}),
-					i(156596),	-- Sweeper Beacon (QI!)
 				},
 			}),
 			q(49492, {	-- Arrogance of Vol'jamba
@@ -421,6 +584,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 62.9, 28.2, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Voice of Vol'jamba silenced
+						provider = { "n", 130209 },	-- Voice of Vol'jamba
+					}),
+					objective(2, {	-- 0/1 Eyes of Vol'jamba blinded
+						provider = { "n", 130208 },	-- Eyes of Vol'jamba
+					}),
+					objective(3, {	-- 0/1 Spite of Vol'jamba thwarted
+						provider = { "n", 130197 },	-- Spite of Vol'jamba
+						coord = { 64.0, 28.4, ZULDAZAR },
+					}),
 					i(155300),	-- Jambani Deflector
 					i(159763),	-- Jambani Hex Focus
 					i(155302),	-- Idol of Vol'jamba
@@ -431,6 +604,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 129757 },	-- King Rastakhan
 				coord = { 42.7, 37.7, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Yazma slain
+						provider = { "n", 122968 },	-- Yazma
+					}),
+				},
 			}),
 			q(49969, {	-- Awaken a God
 				sourceQuests = {
@@ -440,7 +618,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 125039 },	-- Trader Kro
 				coord = { 79.2, 42.3, ZULDAZAR },
 				groups = {
-					i(156539),	-- Chunk of Naga Flesh (QI!)
+					objective(1, {	-- 0/12 Chunk of Naga Flesh
+						provider = { "i", 156539 },	-- Chunk of Naga Flesh
+						crs = {
+							125037,	-- Dreadcoil Myrmidon
+							125174,	-- Dreadcoil Seeker
+						},
+					}),
 				},
 			}),
 			q(55244, {	-- Away From the Herd
@@ -449,8 +633,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.2, 41.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				qi = 168304,	-- Squeaky Raptor (PQI!)
 				groups = {
-					i(168304),	-- Squeaky Raptor (QI!)
+					objective(1, {	-- 0/1 Play with Child of Torcali
+						provider = { "n", 152258 },	-- Child of Torcali
+						coord = { 68.2, 41.8, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/5 Child of Torcali slain
+						provider = { "n", 153002 },	-- Child of Torcali
+						coord = { 68.2, 41.8, ZULDAZAR },
+					}),
 				},
 			}),
 			q(55249, {	-- Away From the Herd
@@ -462,7 +654,17 @@ maproot(ZANDALAR, ZULDAZAR, {
 				-- the quest directive is slightly different	-- this one says "help your direhorn cheer up" and the one i got repeatedly says "play with your direhorn."
 				-- according to wowhead, this one comes from the NPC listed under "provider" here, and the one i got comes from 152258. so possibly from a different place in the storyline?
 				groups = {
-					i(168304),	-- Squeaky Raptor (QI!)
+					objective(1, {	-- 0/1 Play with Child of Torcali
+						providers = {
+							{ "n", 151286 },	-- Child of Torcali
+							{ "n", 152258 },	-- Child of Torcali
+							{ "n", 153002 },	-- Child of Torcali
+						},
+						coord = { 68.2, 41.8, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/5 Throw Toy
+						provider = { "i", 168304 },	-- Squeaky Raptor
+					}),
 				},
 			}),
 			q(50412, {	-- Back to the Nest
@@ -476,6 +678,14 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 131475 },	-- Shrine of Gral
 				coord = { 82.8, 42.3, ZULDAZAR },
 				groups = {
+					objective(1, {	-- 0/1 Summoner Siavass slain
+						provider = { "n", 125087 },	-- Summoner Siavass
+						coord = { 83.6, 44.2, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Whispering Horror slain
+						provider = { "n", 131487 },	-- Whispering Horror
+						coord = { 83.6, 44.2, ZULDAZAR },
+					}),
 					i(159765),	-- Empowered Shark's Tooth
 					i(155308),	-- Whispering Seawitch's Ring
 				},
@@ -487,6 +697,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 				provider = { "n", 133490 },	-- Jani
 				coord = { 66.2, 16.6, ZULDAZAR },
+				groups = {
+					objective(2, {	-- 0/1 Stink Bombs planted
+						provider = { "o", 281251 },	-- Bullet Box
+						coord = { 67.5, 17.7, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50074, {	-- Brutal Boost
 				sourceQuests = {
@@ -496,7 +712,9 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 64.1, 35.3, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156475),	-- Aggression Formula (QI!)
+					objective(1, {	-- 0/1 Aggression Formula administered
+						provider = { "i", 156475 },	-- Aggression Formula
+					}),
 				},
 			}),
 			q(47229, {	-- Bulwark of Torcali
@@ -507,6 +725,23 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 121601 },	-- Rokhan
 				coord = { 56.9, 19.1, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride Old Rotana
+						provider = { "n", 128521 },	-- Old Rotana <Bulwark of Torcali>
+						coord = { 56.8, 19.8, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/100% Blood Troll forces destroyed
+						providers = {
+							{ "n", 121744 },	-- Blood Troll
+							{ "n", 128587 },	-- Risen Gargantuan
+							{ "n", 121810 },	-- Blood Minion
+						},
+						coords = {
+							{ 58.0, 20.0, ZULDAZAR },
+							{ 57.2, 19.8, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(49286, {	-- Caged Wisdom
 				sourceQuests = {
@@ -516,7 +751,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 128889 },	-- Deyon
 				coord = { 73.7, 61.0, ZULDAZAR },
 				groups = {
-					i(154708),	-- Nazeshi Cage Key (QI!)
+					objective(1, {	-- 0/1 Nazeshi Cage Key
+						provider = { "i", 154708 },	-- Nazeshi Cage Key
+						coord = { 74.4, 59.8, ZULDAZAR },
+						cr = 128728,	-- Sli'thrus <Nazeshi Jailer>
+					}),
 				},
 			}),
 			q(49425, {	-- City of Gold
@@ -527,11 +766,39 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 129703 },	-- Hexlord Raal
 				coord = { 49.6, 38.0, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride Ata the Winglord
+						provider = { "n", 129701 },	-- Ata the Winglord
+						coord = { 49.6, 37.8, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/75 Forces of Zul slain
+						providers = {
+							{ "n", 129704 },	-- Battlebeast
+							{ "n", 129705 },	-- Disciple of Zul
+						},
+						coords = {
+							{ 45.8, 36.0, ZULDAZAR },
+							{ 48.6, 37.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(48014, {	-- Clear the Riffraff
 				sourceQuests = { 50331 },	-- A Different Outcome (breadcrumb)
 				provider = { "n", 125047 },	-- Rokor
 				coord = { 81.3, 45.8, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/6 Brackfin Gilbins slain
+						providers = {
+							{ "n", 137710 },	-- Brackfin Scavenger
+							{ "n", 137780 },	-- Brackfin Binder
+						},
+						coords = {
+							{ 80.0, 44.4, ZULDAZAR },
+							{ 80.2, 45.2, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(51249, {	-- Crabulous Feast
 				provider = { "n", 135803 },	-- J'eebi
@@ -540,7 +807,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				-- "the wreckoning" and "the things they carried" are available with ZERO prereqs, before starting zuldazar. this + "productive pests" are not. unsure what unlocks them.
 				-- could be literally anything from the dazar'alor intro through to "terrace of the chosen" or "mistress of lies," which unlock the breadcrumb that brings you to this area
 				groups = {
-					i(159934),	-- Large Lump of Crab Meat (QI!)
+					objective(1, {	-- 0/7 Large Lump of Crab Meat
+						provider = { "i", 159934 },	-- Large Lump of Crab Meat
+						coord = { 76.2, 52.6, ZULDAZAR },
+						cr = 137255,	-- Derelict Hexapod
+					}),
 				},
 			}),
 			q(49148, {	-- Crumbling Apart
@@ -553,7 +824,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 47.9, 60.4, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(153529),	-- Condensed Thunder (QI!)
+					objective(1, {	-- 0/8 Stormbound Conqueror slain
+						provider = { "n", 128447 },	-- Stormbound Conqueror
+						coord = { 47.8, 66.4, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Condensed Thunder
+						provider = { "i", 153529 },	-- Condensed Thunder
+						crs = {
+							127778,	-- Kao-Tien Stormbinder
+							128586,	-- Enthralled Tempest
+							133865,	-- Kao-Tien Subjugator
+						},
+					}),
 				},
 			}),
 			q(49785, {	-- Destroy the Weapon
@@ -561,6 +843,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 130750 },	-- Captain Grez'ko
 				coord = { 54.7, 89.7, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Kill Reo'kah
+						provider = { "n", 130725 },	-- Reo'kah
+						coord = { 57.4, 75.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51998, {	-- DGH: Now With Real Direhorn
 				sourceQuests = {
@@ -572,13 +860,31 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.8, 42.6, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(160975),	-- Partially Digested Direhorn Flesh (QI!)
+					objective(1, {	-- 0/8 Partially Digested Direhorn Flesh
+						provider = { "i", 160975 },	-- Partially Digested Direhorn Flesh
+						crs = {
+							122113,	-- Pterrordax Skyrender
+							133854,	-- Wild Pterrorchick
+						},
+					}),
 				},
 			}),
 			q(47583, {	-- Die, Die, Diemetradon
 				sourceQuests = { 49768 },	-- Nesingwary's Trek
 				provider = { "n", 123022 },	-- Tracker Burke
 				coord = { 67.6, 17.7, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/8 Venomous Diemetradon slain
+						providers = {
+							{ "n", 123098 },	-- Venomous Diemetradon
+							{ "n", 144496 },	-- Venomous Diemetradon
+						},
+						coords = {
+							{ 69.0, 19.6, ZULDAZAR },
+							{ 68.6, 24.0, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(47259, {	-- Direhorn Daycare
 				sourceQuests = { 47226 },	-- The Orphaned Hatchling
@@ -595,11 +901,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.8, 42.6, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					o_repeated({
-						i(150347),	-- Steaming Fresh Carrion (QI!)
-						o(291234),	-- Steaming Fresh Carrion
-						o(291235),	-- Steaming Fresh Carrion
-						o(291236),	-- Steaming Fresh Carrion
+					objective(1, {	-- 0/10 Steaming Fresh Carrion
+						providers = {
+							{ "i", 150347 },	-- Steaming Fresh Carrion
+							{ "o", 291234 },	-- Steaming Fresh Carrion
+							{ "o", 291235 },	-- Steaming Fresh Carrion
+							{ "o", 291236 },	-- Steaming Fresh Carrion
+						},
 					}),
 				},
 			}),
@@ -625,7 +933,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				cost = { { "i", 159139, 1 } },	-- 1x Lightweight Skyterror Barding
 				races = HORDE_ONLY,
 				groups = {
-					i(159138),	-- Berserker Skull (QI!)
+					objective(1, {	-- 0/1 Berserker Skull
+						provider = { "i", 159138 },	-- Berserker Skull
+					}),
+					objective(3, {	-- 0/1 Kua'fon dressed for success
+						provider = { "n", 141544 },	-- Kua'fon
+						coord = { 75.2, 49.4, ZULDAZAR },
+					}),
 				},
 			}),
 			q(55245, {	-- Eat Like a Direhorn
@@ -634,6 +948,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.2, 41.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Meatminder Teki slain
+						provider = { "n", 135249 },	-- Meatminder Teki
+						coord = { 66.8, 41.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49149, {	-- Embrace the Voodoo
 				sourceQuests = {
@@ -644,6 +964,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 127837 },	-- Kaza'jin the Wavebinder
 				coord = { 48.1, 60.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Spirit Obelisk activated
+						provider = { "n", 128468 },	-- Spirit Obelisk
+					}),
+				},
 			}),
 			q(49495, {	-- Enforcing Fate
 				sourceQuests = {
@@ -655,8 +980,24 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 65.7, 30.2, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(160523),	-- Seal of Implacable Fate (QI!)
-					i(160524),	-- Zul's Ire (QI!)
+					objective(2, {	-- 0/1 Urn of Voices Placed
+						provider = { "n", 131217 },	-- Urn of Voices
+					}),
+					objective(3, {	-- 0/1 Urn of Voices Placed
+						provider = { "n", 131232 },	-- Urn of Voices
+					}),
+					objective(4, {	-- 0/1 Urn of Voices Adjusted
+						provider = { "n", 131218 },	-- Urn of Voices
+					}),
+					objective(5, {	-- 0/1 Potion swapped
+						provider = { "n", 138407 },	-- Potion
+					}),
+					objective(6, {	-- 0/1 Zul's Ire
+						provider = { "i", 160524 },	-- Zul's Ire
+					}),
+					objective(7, {	-- 0/1 Seal of Implacable Fate
+						provider = { "i", 160523 },	-- Seal of Implacable Fate
+					}),
 				},
 			}),
 			q(55246, {	-- Even Greener Pastures
@@ -665,12 +1006,27 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.1, 41.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Child of Torcali found
+						provider = { "n", 152280 },	-- Child of Torcali
+						coord = { 62.0, 41.2, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Child of Torcali returned to pen
+						provider = { "n", 151864 },	-- Hatchling returned to pen
+					}),
+				},
 			}),
 			q(52748, {	-- Eyes on the Skies
 				sourceQuests = { 50900 },	-- Maybe When You're Older
 				provider = { "n", 135308 },	-- Wingminder Goja
 				coord = { 70.8, 51.0, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Pa'ku Move
+						provider = { "n", 135595 },	-- Pa'ku <Lord of Winds>
+						coord = { 72.4, 57.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50930, {	-- Falling with Style
 				sourceQuests = { 50900 },	-- Maybe When You're Older
@@ -678,6 +1034,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.8, 50.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Ride the Kite
+						provider = { "n", 135753 },	-- Huge Dragon Kite
+						coord = { 70.8, 50.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49663, {	-- False Prophecies
 				sourceQuests = { 49905 },	-- Plot Twist
@@ -691,7 +1053,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.9, 50.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(158885),	-- Shimmerfin Flesh (QI!)
+					objective(2, {	-- 0/8 Shimmerfin Flesh
+						provider = { "i", 158885 },	-- Shimmerfin Flesh
+						coord = { 77.0, 50.0, ZULDAZAR },
+						cr = 135412,	-- Fatty Shimmerfin
+					}),
 				},
 			}),
 			q(51407, {	-- Find Their Words
@@ -704,18 +1070,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 					{ 75.2, 61.5, ZULDAZAR },	-- Deyon
 					{ 70.6, 64.9, ZULDAZAR },	-- Akru
 				},
-				groups = {
-					i(157543),	-- Orders from Nazjatar (QI!)
-				},
+				qi = 157543,	-- Orders from Nazjatar (PQI!)
 			}),
 			q(50268, {	-- Give it a Little Juice
 				sourceQuests = { 50252 },	-- Mating Season Halftime
 				provider = { "n", 130905 },	-- Cala Cruzpot
 				coord = { 64.0, 35.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				qi = 156860,	-- Aggression Formula (PQI!)
 				groups = {
-					i(156860),	-- Aggression Formula (QI!)
-					i(160752),	-- Voodoo'ed Aggression Formula (QI!)
+					objective(1, {	-- 0/1 Voodoo'ed Aggression Formula
+						provider = { "i", 160752 },	-- Voodoo'ed Aggression Formula
+					}),
 				},
 			}),
 			q(48400, {	-- Grand Theft Telemancy (H)
@@ -724,6 +1090,14 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 40.0, 76.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Urda Direflame slain
+						provider = { "n", 132189 },	-- Urda Direflame
+						coord = { 39.0, 72.6, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Telemancy beacon placed
+						provider = { "o", 281422 },	-- Telemancy Beacon
+						coord = { 39.1, 72.5, ZULDAZAR },
+					}),
 					i(158422),	-- Jambani Treads
 					i(158419),	-- Rastari Treads
 					i(155310),	-- Reliquary Explorer's Drape
@@ -739,6 +1113,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.1, 41.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(2, {	-- 0/1 Hatchling returned to pen
+						provider = { "n", 151864 },	-- Hatchling returned to pen
+					}),
+				},
 			}),
 			q(47418, {	-- Growing Pains
 				sourceQuests = {
@@ -749,7 +1128,9 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.8, 42.6, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(147897),	-- Direhorn Growth Hormone (QI!)
+					objective(1, {	-- 0/1 Hatchling Fed DGH
+						provider = { "i", 147897 },	-- Direhorn Growth Hormone
+					}),
 				},
 			}),
 			q(50466, {	-- He's Gone Mad!
@@ -757,6 +1138,10 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 123005 },	-- Hemet Nesingwary
 				coord = { 67.5, 17.7, ZULDAZAR },
 				groups = {
+					objective(1, {	-- 0/1 Wildtusk slain
+						provider = { "n", 123653 },	-- Wildtusk
+						coord = { 70.8, 26.4, ZULDAZAR },
+					}),
 					i(158447),	-- Jambani Armguards
 					i(158423),	-- Jambani Gloves
 					i(158445),	-- Rastari Armguards
@@ -781,6 +1166,10 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 138669 },	-- Hemet Nesingwary
 				coord = { 63.5, 16.1, ZULDAZAR },
 				groups = {	-- The rewards are Horde-only.
+					objective(1, {	-- 0/1 Headhunter Jo slain
+						provider = { "n", 123007 },	-- Headhunter Jo
+						coord = { 63.0, 15.8, ZULDAZAR },
+					}),
 					i(159120, {	-- Great Hunt Warglaive
 						races = HORDE_ONLY,
 					}),
@@ -819,7 +1208,17 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 72.1, 21.2, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(151384),	-- Traitorous Zandalari Head (QI!)
+					objective(1, {	-- 0/12 Traitorous Zandalari Head
+						providers = {
+							{ "i", 151384 },	-- Traitorous Zandalari Head
+							{ "o", 272388 },	-- Training Gate
+						},
+						coord = { 71.8, 24.7, ZULDAZAR },
+						crs = {
+							124066,	-- Atal'zul Zealot
+							124069,	-- Zanchuli Oathbreaker
+						},
+					}),
 				},
 			}),
 			q(52857, {	-- Held For Observation
@@ -828,7 +1227,9 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.7, 42.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(162589),	-- Alexxi's Foolproof Remedy (QI!)
+					objective(1, {	-- 0/1 Alexxi's remedy administered
+						provider = { "i", 162589 },	-- Alexxi's Foolproof Remedy
+					}),
 				},
 			}),
 			q(55796, {	-- Heresy at the Crossroad
@@ -842,6 +1243,19 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 129740 },	-- Gonk
 				coord = { 49.3, 44.3, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/100% Ruin wrought.
+						providers = {
+							{ "n", 129540 },	-- Skykiller Ballista
+							{ "n", 129504 },	-- Disciple of Zul
+							{ "n", 129515 },	-- Kao-Tien Battlemaster
+						},
+						coords = {
+							{ 49.0, 40.8, ZULDAZAR },
+							{ 49.0, 38.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(49884, {	-- Hope's Blue Light
 				sourceQuests = { 49785 },	-- Destroy the Weapon
@@ -849,7 +1263,9 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 57.8, 76.6, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156473),	-- Empowered Fire Mojo (QI!)
+					objective(2, {	-- 0/1 Empowered Fire Mojo
+						provider = { "i", 156473 },	-- Empowered Fire Mojo
+					}),
 					i(158667),	-- Blue Flame Spelltorch
 					i(159124),	-- Golden Fleet Buckler
 					i(159155),	-- Jambani Handguards
@@ -866,18 +1282,43 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 124655 },	-- King Rastakhan
 				coord = { 72.0, 21.0, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Rezan the Hunter cleansed
+						provider = { "n", 124794 },	-- Rezan the Hunter
+					}),
+					objective(4, {	-- 0/1 Rezan the Conqueror cleansed
+						provider = { "n", 124830 },	-- Rezan the Conqueror
+					}),
+					objective(6, {	-- 0/1 Rezan the King cleansed
+						provider = { "n", 124831 },	-- Rezan the King
+					}),
+				},
 			}),
 			q(47261, {	-- How to Train Your Direhorn
 				sourceQuests = { 47418 },	-- Growing Pains
 				provider = { "n", 121706 },	-- Beastlord L'kala
 				coord = { 66.8, 42.5, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Talk to Training Master B'khor
+						provider = { "n", 122009 },	-- Kraal Master B'khor
+						coord = { 67.6, 43.4, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Meet Pinky
+						provider = { "n", 122311 },	-- Pinky
+						coord = { 69.2, 45.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47706, {	-- Hunt for King K'tal
 				provider = { "o", 271706 },	-- Hunters' Board
 				coord = { 67.4, 17.9, ZULDAZAR },
 				groups = {
-					i(151169),	-- Skull of K'tal (QI!)
+					objective(1, {	-- 0/1 Skull of K'tal
+						provider = { "i", 151169 },	-- Skull of K'tal
+						coord = { 71.2, 21.6, ZULDAZAR },
+						cr = 123502,	-- King K'tal
+					}),
 				},
 			}),
 			q(47586, {	-- Hunting the Hunter
@@ -889,18 +1330,48 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 				provider = { "n", 123019 },	-- Huntmaster Vol'ka
 				coord = { 67.5, 17.7, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/1 Nesingwary's last camp found
+						provider = { "o", 271559 },	-- Nesingwary's Campfire
+						coord = { 62.5, 19.3, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Suspicious trap found
+						provider = { "o", 271561 },	-- Dwarf Trap
+						coord = { 61.5, 18.0, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Prized possession found
+						provider = { "o", 271558 },	-- Nesingwary's Favorite Rifle
+						coord = { 62.3, 16.9, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49678, {	-- I Spy a Spire
 				sourceQuests = { 49940 },	-- Sandscar Breach (breadcrumb)
 				provider = { "n", 130450 },	-- Bladeguard Sonji
 				coord = { 47.3, 25.0, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Sethrak Spire destroyed
+						provider = { "o", 278583 },	-- Sethrak Spire
+						coord = { 46.4, 24.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51680, {	-- In Bwonsamdi's Shadow
 				sourceQuests = { 51101 },	-- The Wounded King
 				provider = { "n", 124083 },	-- Zolani
 				coord = { 76.7, 16.3, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Jamil Abul'housin
+						provider = { "n", 132637 },	-- Jamil Abul'housin <The Royal Physician>
+						coord = { 76.4, 16.0, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Speak to Jol the Ancient
+						provider = { "n", 124063 },	-- Jol the Ancient
+						coord = { 76.4, 16.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51539, {	-- Inform the Horde!
 				sourceQuests = {
@@ -917,6 +1388,9 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 71.5, 49.4, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Hope For Rescue
+						provider = { "n", 154348 },	-- Hope for Rescue
+					}),
 					ach(13573, {	-- How to Ptrain Your Pterrordax
 						races = HORDE_ONLY,
 					}),
@@ -927,6 +1401,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 132267 },	-- Bently Greaseflare
 				coord = { 51.6, 50.6, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Kaja'mite Steam Vent scanned
+						provider = { "o", 279389 },	-- Kaja'mite Steam Vent
+						coord = { 49.6, 54.7, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49775, {	-- Key to the Brig
 				sourceQuests = { 49758 },	-- Send the Signal!
@@ -934,7 +1414,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 54.4, 87.0, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(155882),	-- Brig Key (QI!)
+					objective(1, {	-- 0/1 Brig Key
+						provider = { "i", 155882 },	-- Brig Key
+						coord = { 51.6, 86.8, ZULDAZAR },
+						cr = 130795,	-- Quartermaster Garza
+					}),
 					i(159942),	-- Zul Adherent's Band
 				},
 			}),
@@ -943,6 +1427,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 51.6, 50.6, ZULDAZAR },
 				races = HORDE_ONLY,
 				-- kaja'mite ore dust was available before starting the intro to dazar'alor, but this quest wasn't. what unlocks it?
+				groups = {
+					objective(1, {	-- 0/1 King Da'ka slain
+						provider = { "n", 130948 },	-- King Da'ka <Lord of the Mists>
+						coord = { 46.8, 50.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51111, {	-- King or Prey
 				sourceQuests = {
@@ -960,6 +1450,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.7, 51.0, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon deterred
+						provider = { "n", 136589 },	-- Kua'fon
+						coord = { 70.6, 51.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51147, {	-- Kua'fon's Day Off #2
 				sourceQuests = { 50900 },	-- Maybe When You're Older
@@ -967,17 +1463,47 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.8, 50.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon sent home
+						provider = { "n", 136581 },	-- Kua'fon
+						coord = { 70.8, 50.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49681, {	-- Lil' Tika
 				provider = { "n", 130468 },	-- Lil' Tika
 				coord = { 46.2, 23.3, ZULDAZAR },
 				races = HORDE_ONLY,
 				-- unknown prereq, isn't available prior to starting dazar'alor like the other quests in the area
+				groups = {
+					objective(1, {	-- 0/1 Lil' Tika released
+						provider = { "n", 130468 },	-- Lil' Tika
+						coord = { 46.2, 23.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49287, {	-- Lost Chelonians
 				sourceQuests = { 49286 },	-- Caged Wisdom
 				provider = { "n", 128889 },	-- Deyon
 				coord = { 73.7, 61.0, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/1 Kono freed
+						provider = { "n", 129712 },	-- Kono <Tortollan Seekers>
+						coord = { 73.8, 65.8, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Rauloo freed
+						provider = { "n", 129708 },	-- Rauloo the Hardened <Tortollan Seekers>
+						coord = { 75.0, 66.4, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Akru freed
+						provider = { "n", 129710 },	-- Akru <Tortollan Seekers>
+						coord = { 77.0, 66.4, ZULDAZAR },
+					}),
+					objective(4, {	-- 0/1 Crosh freed
+						provider = { "n", 129709 },	-- Crosh <Tortollan Seekers>
+						coord = { 77.2, 64.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50842, {	-- Mast Effect
 				sourceQuests = { 50412 },	-- Back to the Nest
@@ -986,6 +1512,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				cost = { { "i", 158906, 8 } },	-- 8x Shimmerfin Flesh
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon rescued
+						provider = { "n", 135481 },	-- Kua'fon
+						coord = { 70.6, 51.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50252, {	-- Mating Season Halftime
 				sourceQuests = {
@@ -1013,10 +1545,21 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 76.4, 16.2, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(160568),	-- Ancient Tortollan Scroll (QI!)
-					i(160566),	-- Astringent Spices (QI!)
-					i(160569),	-- Clotting Powder (QI!)
-					i(160567),	-- Sea Urchin Brine (QI!)
+					objective(2, {	-- 0/100% Assist Jol
+						provider = { "n", 138589 },	-- Help Jol
+					}),
+					objective(3, {	-- 0/1 Ancient Tortollan Scroll
+						provider = { "i", 160568 },	-- Ancient Tortollan Scroll
+					}),
+					objective(4, {	-- 0/1 Astringent Spices
+						provider = { "i", 160566 },	-- Astringent Spices
+					}),
+					objective(5, {	-- 0/1 Clotting Powder
+						provider = { "i", 160569 },	-- Clotting Powder
+					}),
+					objective(6, {	-- 0/1 Sea Urchin Brine
+						provider = { "i", 160567 },	-- Sea Urchin Brine
+					}),
 				},
 			}),
 			q(47528, {	-- Mistress of Lies
@@ -1031,6 +1574,14 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Vol'kaal defeated
+						provider = { "n", 122866 },	-- Vol'kaal <Zanchuli Council>
+						coord = { 47.2, 28.0, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Yazma defeated
+						provider = { "n", 122864 },	-- Yazma <Zanchuli Council>
+						coord = { 47.2, 27.8, ZULDAZAR },
+					}),
 					i(159105),	-- Spy Mistress Chopper
 					i(159106),	-- Venom Queen Longbow
 					i(159107),	-- Shadra Disciple's Hexknife
@@ -1045,8 +1596,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 130929 },	-- Witch Doctor Jangalar
 				coord = { 64.1, 35.3, ZULDAZAR },
 				races = HORDE_ONLY,
+				qi = 155911,	-- Jangalar's Voodoo Totem (PQI!)
 				groups = {
-					i(155911),	-- Jangalar's Voodoo Totem (QI!)
+					objective(1, {	-- 0/1 Gentle Ben'jin 'voodoo'-ed
+						provider = { "n", 130921 },	-- Gentle Ben'jin <Endangered Species>
+						coord = { 63.0, 37.0, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Irritable Maka'fon 'voodoo'-ed
+						provider = { "n", 130922 },	-- Irritable Maka'fon <Endangered Species>
+						coord = { 64.0, 39.2, ZULDAZAR },
+					}),
 				},
 			}),
 			q(55795, {	-- Mountain On the Move
@@ -1076,6 +1635,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 62.8, 32.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/2 Concoctions "Improved"
+						providers = {
+							{ "n", 129924 },	-- Atal'jamba Iri
+							{ "n", 129720 },	-- Atal'jamba Ungo
+						},
+						coords = {
+							{ 63.0, 29.0, ZULDAZAR },
+							{ 65.0, 33.0, ZULDAZAR },
+						},
+					}),
 					i(161139),	-- Spirit Twister's Band
 					i(155255),	-- Rastari Legguards
 					i(155257),	-- Zanchuli Legwraps
@@ -1088,6 +1657,22 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 124083 },	-- Zolani
 				coord = { 76.7, 16.3, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Zeb'ahari villagers rescued
+						providers = {
+							{ "n", 132706 },	-- Zeb'ahari Fishermon
+							{ "n", 132708 },	-- Zeb'ahari Mender
+							{ "n", 132709 },	-- Zeb'ahari Villager
+							{ "n", 132717 },	-- Zeb'ahari Beastkeeper
+						},
+						coords = {
+							{ 80.8, 14.6, ZULDAZAR },
+							{ 80.0, 13.2, ZULDAZAR },
+							{ 79.4, 16.2, ZULDAZAR },
+							{ 78.2, 14.4, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(52317, {	-- No Ptake, Only Throw
 				sourceQuests = { 50412 },	-- Back to the Nest
@@ -1096,7 +1681,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
-					i(162024),	-- Kua'fon's Favorite Skull (QI!)
+					objective(1, {	-- 0/1 Play with Kua'fon
+						provider = { "n", 141025 },	-- Kua'fon
+						coord = { 70.6, 51.0, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/5 Throw Skull
+						provider = { "i", 162024 },	-- Kua'fon's Favorite Skull
+					}),
 				},
 			}),
 			q(49145, {	-- No Troll Left Behind
@@ -1105,6 +1696,19 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 47.9, 60.4, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/12 Rastari Defenders rallied
+						providers = {
+							{ "n", 128963 },	-- Rastari Defender
+							{ "n", 129203 },	-- Rastari Defender
+							{ "n", 129204 },	-- Rastari Defender
+							{ "n", 129205 },	-- Rastari Defender
+						},
+						coords = {
+							{ 45.8, 62.4, ZULDAZAR },
+							{ 45.6, 60.4, ZULDAZAR },
+							{ 46.8, 60.6, ZULDAZAR },
+						},
+					}),
 					i(153524),	-- Rastari Skull Whistle (QI!)
 				},
 			}),
@@ -1113,6 +1717,19 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 130821 },	-- Wavemaster Lanfa
 				coord = { 45.3, 52.0, 1176 },	-- Upper Deck
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Purge Zul's forces
+						providers = {
+							{ "n", 130808 },	-- Zulian Crewman
+							{ "n", 130840 },	-- Lei-zhi Oppressor
+							{ "n", 131281 },	-- Lei-zhi Slaver
+						},
+						coords = {
+							{ 51.6, 86.8, ZULDAZAR },
+							{ 53.2, 87.2, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(50963, {	-- Of Dark Deeds and Dark Days
 				sourceQuests = { 49426 },	-- The King's Gambit
@@ -1131,6 +1748,19 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 154607 },	-- Image of Torcali
 				coord = { 60.8, 0.9, DAZARALOR },	-- on the very edge
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Southern Wayshrine restored
+						provider = { "n", 152021 },	-- Wanderer's Wayshrine
+					}),
+					objective(2, {	-- 0/1 Speak to Koo'li
+						provider = { "n", 152115 },	-- Koo'li
+						coord = { 62.0, 49.6, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Spinethrash slain
+						provider = { "n", 152114 },	-- Spinethrash
+						coord = { 62.2, 50.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50798, {	-- Out on a Limb
 				sourceQuests = { 50402 },	-- SKREEEEE! (#1, prior to Nature Versus Nurture, during which this quest is available)
@@ -1138,6 +1768,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.7, 50.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon rescued
+						provider = { "n", 135296 },	-- Kua'fon
+						coord = { 70.8, 50.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47734, {	-- Partners in Heresy
 				sourceQuests = {
@@ -1147,13 +1783,35 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 124655 },	-- King Rastakhan
 				coord = { 74.9, 24.9, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Darkweaver Ji'tan slain
+						provider = { "n", 124085 },	-- Darkweaver Ji'tan <Zanchuli Loyalist>
+						coord = { 75.2, 23.2, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Soulrender Gao'tan slain
+						provider = { "n", 124088 },	-- Soulrender Gao'tan <Zanchuli Loyalist>
+						coord = { 75.0, 26.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49284, {	-- Perfect Tidings
 				sourceQuests = { 49283 },	-- Who Seeks the Seekers?
 				provider = { "n", 129586 },	-- Batu
 				coord = { 70.5, 65.2, ZULDAZAR },
+				qi = 154704,	-- Scroll of Seeking (PQI!)
 				groups = {
-					i(154704),	-- Scroll of Seeking (QI!)
+					objective(1, {	-- 0/1 Clue 1 found
+						provider = { "o", 278336 },	-- Tortollan Traveling Pack
+						coord = { 71.2, 64.6, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Clue 2 found
+						provider = { "o", 278348 },	-- Tortollan Scroll
+						coord = { 72.6, 63.0, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Clue 3 found
+						provider = { "o", 278349 },	-- Tortollan Scroll Case
+						coord = { 74.0, 62.1, ZULDAZAR },
+					}),
 				},
 			}),
 			q(49905, {	-- Plot Twist
@@ -1161,10 +1819,30 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 129907 },	-- Zul the Prophet
 				coord = { 65.7, 30.2, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Confront Vol'jamba
+						provider = { "n", 130294 },	-- Vol'jamba
+						coord = { 65.6, 30.6, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Vol'jamba slain
+						provider = { "n", 131241 },	-- Vol'jamba
+						coord = { 65.6, 30.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47585, {	-- Predatory
 				provider = { "n", 123118 },	-- Trapper Custer
 				coord = { 68.9, 19.4, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/1 Find Ranger Paalu
+						provider = { "n", 123117 },	-- Ranger Paalu
+						coord = { 70.6, 22.0, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Find Marksman Julyen
+						provider = { "n", 123113 },	-- Marksman Julyen
+						coord = { 67.8, 25.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47258, {	-- Prepare for a Siege
 				sourceQuests = { 47229 },	-- Bulwark of Torcali
@@ -1178,6 +1856,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "o", 290750 },	-- Jambani Stockpile
 				coord = { 65.3, 28.3, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Jambani stockpiles destroyed
+						provider = { "n", 138399 },	-- Jambani stockpiles burned
+					}),
+				},
 			}),
 			q(51248, {	-- Productive Pests
 				provider = { "n", 135855 },	-- Teekay Treadlebobbin
@@ -1185,12 +1868,33 @@ maproot(ZANDALAR, ZULDAZAR, {
 				races = HORDE_ONLY,
 				-- "the wreckoning" and "the things they carried" are available with ZERO prereqs, before starting zuldazar. this + "crabulous" are not. unsure what unlocks them.
 				-- could be literally anything from the dazar'alor intro through to "terrace of the chosen" or "mistress of lies," which unlock the breadcrumb that brings you to this area
+				groups = {
+					objective(1, {	-- 0/5 Bugs collected
+						providers = {
+							{ "n", 137200 },	-- Mosquito
+							{ "n", 137834 },	-- Sand Borer
+						},
+						coords = {
+							{ 76.4, 51.0, ZULDAZAR },
+							{ 74.6, 51.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(50887, {	-- Ptrust Fall
 				sourceQuests = { 50886 },	-- Surrogate Wings
 				provider = { "n", 135308 },	-- Wingminder Goja
 				coord = { 70.8, 51.0, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride the kite
+						provider = { "n", 135550 },	-- Huge Dragon Kite
+						coord = { 70.6, 51.0, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/100% Confidence Built
+						provider = { "n", 135577 },	-- Build Confidence
+					}),
+				},
 			}),
 			q(47312, {	-- Queenfeather
 				sourceQuests = {	-- probably!  might be available as early as picking up "the orphaned hatchling" or turning in "the missing handler."
@@ -1201,7 +1905,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 69.0, 40.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(160945),	-- Queenfeather's Plume (QI!)
+					objective(1, {	-- 0/1 Queenfeather's Plume
+						provider = { "i", 160945 },	-- Queenfeather's Plume
+						coord = { 71.0, 40.2, ZULDAZAR },
+						cr = 139365,	-- Queenfeather <Savagemane Matriarch>
+					}),
 				},
 			}),
 			q(51678, {	-- Rastakhan's Might
@@ -1210,7 +1918,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 76.7, 16.1, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156861),	-- Skull of Windcaller Ula'jan (QI!)
+					objective(1, {	-- 0/1 Skull of Windcaller Ula'jan
+						provider = { "i", 156861 },	-- Skull of Windcaller Ula'jan
+						coord = { 81.2, 19.6, ZULDAZAR },
+						cr = 133140,	-- Windcaller Ula'jan
+					}),
 					i(155242),	-- Rastari Warboots
 					i(155243),	-- Zanchuli Slippers
 					i(155244),	-- Torcalin Boots
@@ -1227,6 +1939,10 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.8, 42.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/9 Irritable Diemetradon slain
+						provider = { "n", 126562 },	-- Irritable Diemetradon
+						coord = { 69.0, 47.6, ZULDAZAR },
+					}),
 					i(159764),	-- Enraged Diemetradon Fin
 					i(158390),	-- Jambani Striders
 					i(158387),	-- Rastari Footguards
@@ -1247,12 +1963,28 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 121599 },	-- King Rastakhan
 				coord = { 60.3, 22.0, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Ride the Old Rotana
+						provider = { "n", 128309 },	-- Old Rotana <Bulwark of Torcali>
+						coord = { 61.0, 20.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(55505, {	-- Roo'li's Memory
 				sourceQuests = { 55506 },	-- One Road Ends
 				provider = { "n", 152115 },	-- Koo'li
 				coord = { 62.0, 49.6, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Collect Roo'li's Remains
+						provider = { "n", 152117 },	-- Roo'li
+						coord = { 62.0, 49.6, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Speak to Torcali
+						provider = { "n", 151257 },	-- Torcali <Loa of Wanderers>
+						coord = { 68.4, 29.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(52447, {	-- Room to Grow
 				sourceQuests = { 50412 },	-- Back to the Nest
@@ -1267,8 +1999,23 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 				provider = { "n", 125041 },	-- Scrollsage Goji
 				coord = { 79.2, 42.1, ZULDAZAR },
+				qi = 151859,	-- Scroll of Illusion (PQI!)
 				groups = {
-					i(151859),	-- Scroll of Illusion (QI!)
+					objective(1, {	-- 0/1 Fetishes of Gral disguised
+						provider = { "n", 125171 },	-- Fetishes of Gral
+					}),
+					objective(2, {	-- 0/1 Chest of Pearls disguised
+						provider = { "n", 125169 },	-- Chest of Pearls
+					}),
+					objective(3, {	-- 0/1 Cask of Blessed Water disguised
+						provider = { "n", 125170 },	-- Cask of Blessed Water
+					}),
+					objective(4, {	-- 0/1 Gral's Tooth disguised
+						provider = { "n", 125173 },	-- Gral's Tooth
+					}),
+					objective(5, {	-- 0/1 Voice of the Ocean disguised
+						provider = { "n", 131406 },	-- Voice of the Ocean
+					}),
 				},
 			}),
 			q(49288, {	-- Scrollhunters
@@ -1276,7 +2023,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 128889 },	-- Deyon
 				coord = { 73.7, 61.0, ZULDAZAR },
 				groups = {
-					i(153022),	-- Tortollan Scroll (QI!)
+					objective(1, {	-- 0/5 Tortollan Scroll
+						providers = {
+							{ "i", 153022 },	-- Tortollan Scroll
+							{ "o", 271667 },	-- Naga Cage
+							{ "o", 278189 },	-- Nazeshi Cage
+						},
+						coords = {
+							{ 77.1, 66.5, ZULDAZAR },
+							{ 75.1, 66.5, ZULDAZAR },
+						},
+						cr = 128604,	-- Nazeshi Tempest-Wielder
+					}),
 				},
 			}),
 			q(47235, {	-- Scrying for the Eye
@@ -1299,6 +2057,15 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 145190 },	-- Princess Talanji
 				coord = { 66.4, 70.8, ZANCHUL_HALL_OF_THE_HIGH_PRIESTS },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/10 Shades destroyed
+						providers = {
+							{ "n", 145231 },	-- Shade
+							{ "n", 149667 },	-- Shade
+						},
+						coord = { 50.4, 77.2, ORGRIMMAR },
+					}),
+				},
 			}),
 			q(49147, {	-- Show of Strength
 				sourceQuests = {
@@ -1310,6 +2077,14 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 47.9, 60.4, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Jao-Ti the Thunderous slain
+						provider = { "n", 128474 },	-- Jao-Ti the Thunderous
+						coord = { 48.0, 64.4, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Subjugator Zheng slain
+						provider = { "n", 128472 },	-- Subjugator Zheng
+						coord = { 45.8, 66.4, ZULDAZAR },
+					}),
 					i(155304),	-- Stormbinder Signet Ring
 					i(158412),	-- Zanchuli Cuffs
 					i(158413),	-- Rastari Bracers
@@ -1328,9 +2103,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 130905 },	-- Cala Cruzpot
 				coord = { 64.0, 35.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				qi = 156867,	-- Voodoo'ed Aggression Formula (PQI!)
 				groups = {
-					i(156922),	-- Gloomtail's Head (QI!)
-					i(156867),	-- Voodoo'ed Aggression Formula (QI!)
+					objective(3, {	-- 0/1 Gloomtail's Head
+						provider = { "i", 156922 },	-- Gloomtail's Head
+						coord = { 65.0, 42.0, ZULDAZAR },
+						cr = 131555,	-- Gloomtail <Invasive Species Alpha>
+					}),
 				},
 			}),
 			q(50791, {	-- Skree...
@@ -1339,12 +2118,27 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.7, 50.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon soothed
+						provider = { "n", 135272 },	-- Kua'fon
+						coord = { 70.8, 50.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50402, {	-- SKREEEEE! (#1)
 				sourceQuests = { 50394 },	-- Your Problem Now
 				provider = { "n", 133678 },	-- Kua'fon
 				coord = { 70.8, 50.9, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Infant Dino Kibble
+						provider = { "i", 157779 },	-- Infant Dino Kibble
+					}),
+					objective(3, {	-- 0/1 Meatminder Teki slain
+						provider = { "n", 135249 },	-- Meatminder Teki
+						coord = { 66.8, 41.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50796, {	-- SKREEEEE! (#2)
 				sourceQuests = { 50402 },	-- SKREEEEE!
@@ -1352,6 +2146,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.7, 50.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon fed
+						provider = { "n", 135279 },	-- Kua'fon
+						coord = { 70.8, 50.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50839, {	-- SKREEEEE! (#3)
 				sourceQuests = { 50412 },	-- Back to the Nest
@@ -1359,6 +2159,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.7, 50.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon fed
+						provider = { "n", 135455 },	-- Kua'fon
+						coord = { 70.6, 51.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50841, {	-- SKREEEEE! (#4)
 				sourceQuests = { 50900 },	-- Maybe When You're Older
@@ -1366,6 +2172,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.8, 50.6, ZULDAZAR },
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Kua'fon fed
+						provider = { "n", 135502 },	-- Kua'fon
+						coord = { 70.8, 50.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49680, {	-- Skycaller Soltok
 				sourceQuests = { 49940 },	-- Sandscar Breach (breadcrumb)
@@ -1373,6 +2185,10 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 47.3, 25.0, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Skycaller Soltok slain
+						provider = { "n", 130412 },	-- Skycaller Soltok
+						coord = { 45.2, 26.2, ZULDAZAR },
+					}),
 					i(155311),	-- Soltok's Drape
 					i(155309),	-- Lightning Caller's Band
 				},
@@ -1383,6 +2199,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.1, 41.7, ZULDAZAR },
 				cost = { { "i", 157779, 3 } },	-- 3x Infant Dino Kibble
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Meatminder Teki slain
+						provider = { "n", 135249 },	-- Meatminder Teki
+						coord = { 66.8, 41.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49146, {	-- Spirits' Belongings
 				sourceQuests = { 49122 },	-- A Port in Peril
@@ -1390,17 +2212,26 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 47.1, 60.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					o(277886, {	-- Grimoire of the Other Side
-						coord = { 46.8, 61.9, ZULDAZAR },
-						groups = { i(153526) },	-- Grimoire of the Other Side (QI!)
-					}),
-					o(277444, {	-- Reclaimed Bijous
+					objective(1, {	-- 0/1 Reclaimed Bijous
+						providers = {
+							{ "i", 153525 },	-- Reclaimed Bijous
+							{ "o", 277444 },	-- Reclaimed Bijous
+						},
 						coord = { 45.6, 60.4, ZULDAZAR },
-						groups = { i(153525) },	-- Reclaimed Bijous (QI!)
 					}),
-					o(277447, {	-- Venerated Remains
+					objective(2, {	-- 0/1 Grimoire of the Other Side
+						providers = {
+							{ "i", 153526 },	-- Grimoire of the Other Side
+							{ "o", 277886 },	-- Grimoire of the Other Side
+						},
+						coord = { 46.8, 61.9, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Venerated Remains
+						providers = {
+							{ "i", 153527 },	-- Venerated Remains
+							{ "o", 277447 },	-- Venerated Remains
+						},
 						coord = { 45.8, 62.4, ZULDAZAR },
-						groups = { i(153527) },	-- Venerated Remains (QI!)
 					}),
 				},
 			}),
@@ -1412,6 +2243,19 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 137075 },	-- Lieutenant Dennis Grimtale
 				coord = { 76.6, 48.5, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Seaforium Bomb Placed
+						provider = { "o", 288601 },	-- Inconspicuous Seaforium Bomb
+						coord = { 80.1, 57.1, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Captain Sarai Naut slain
+						provider = { "n", 141521 },	-- Captain Sarai Naut
+						coord = { 80.0, 57.0, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Alliance Boat slain
+						provider = { "n", 137418 },	-- Alliance Boat
+					}),
+				},
 			}),
 			q(50886, {	-- Surrogate Wings
 				sourceQuests = { 50396 },	-- A Pterrible Fate
@@ -1419,7 +2263,9 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 71.4, 49.2, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(158913),	-- Huge Dragon Kite (QI!)
+					objective(1, {	-- 0/1 Huge Dragon Kite
+						provider = { "i", 158913 },	-- Huge Dragon Kite
+					}),
 				},
 			}),
 			q(47963, {	-- The Ancient One
@@ -1427,36 +2273,95 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 133653 },	-- Hexlord Raal
 				coord = { 50.7, 29.6, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pa'ku rescued
+						provider = { "n", 124756 },	-- Pa'ku <Lord of Winds>
+						coord = { 49.6, 26.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47329, {	-- The Bloodwatcher Legacy
 				sourceQuests = { 47257 },	-- The Bones of Xibala
 				provider = { "n", 131582 },	-- Examiner Tae'shara Bloodwatcher
 				coord = { 43.9, 72.1, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/100% Fossil Revealed
+						provider = { "n", 131707 },	-- Dirt Pile
+					}),
+					objective(2, {	-- 0/1 First Dirt Pile
+						provider = { "n", 131799 },	-- Dirt Pile
+					}),
+				},
 			}),
 			q(50395, {	-- The Call of the Skies
 				sourceQuests = { 52305 },	-- Nature Versus Nurture
 				provider = { "n", 133678 },	-- Kua'fon
 				coord = { 70.8, 50.9, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Watch the hatchling take the leap
+						provider = { "n", 135392 },	-- Hatchling takes the leap
+					}),
+				},
 			}),
 			q(55503, {	-- The Direhorn and the Saurid
 				sourceQuests = { 55504 },	-- Wayshrines of Zuldazar
 				provider = { "n", 154607 },	-- Image of Torcali
 				coord = { 52.4, 23.2, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Visit the central Wayshrine
+						provider = { "n", 154609 },	-- Wanderer's Wayshrine
+					}),
+					objective(3, {	-- 0/1 Confront Jani
+						provider = { "n", 154611 },	-- Jani <Loa of Scavengers>
+						coord = { 58.0, 27.6, ZULDAZAR },
+					}),
+					objective(4, {	-- 0/1 Central Wayshrine restored
+						provider = { "n", 152020 },	-- Wanderer's Wayshrine
+					}),
+				},
 			}),
 			q(55797, {	-- The Direhorn Mother's Fury
 				sourceQuests = { 55796 },	-- Heresy at the Crossroad
 				provider = { "n", 151999 },	-- Jo'nok, Bulwark of Torcali <Zanchuli Council>
 				coord = { 28.6, 89.6, NAZMIR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/100% Path to Wayshrine cleared
+						providers = {
+							{ "n", 153137 },	-- Heretical Warmother
+							{ "n", 153139 },	-- Irreverent Drudge
+							{ "n", 153138 },	-- Profane Bloodspeaker
+							{ "n", 153136 },	-- Defiling Spearthrower
+						},
+					}),
+					objective(3, {	-- 0/1 Blaspheming Horror slain
+						provider = { "n", 153225 },	-- Blaspheming Horror
+						coord = { 23.0, 74.4, NAZMIR },
+					}),
+				},
 			}),
 			q(49424, {	-- The Full Prophecy
 				sourceQuests = { 49965 },	-- The Warpack
 				provider = { "n", 129561 },	-- Wardruid Loti
 				coord = { 49.3, 44.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 The Word of Zul I read
+						provider = { "o", 280348 },	-- The Word of Zul I
+						coord = { 48.8, 39.4, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 The Word of Zul II read
+						provider = { "o", 280349 },	-- The Word of Zul II
+						coord = { 49.0, 40.6, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 The Word of Zul III read
+						provider = { "o", 280350 },	-- The Word of Zul III
+						coord = { 48.8, 42.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50381, {	-- The Great Hat Robbery
 				sourceQuests = {
@@ -1465,10 +2370,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 				provider = { "n", 133612 },	-- Jani
 				coord = { 61.9, 46.9, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/3 Caravan Brutosaur bitten
+						provider = { "n", 133615 },	-- Caravan Brutosaur
+						coord = { 63.4, 45.4, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Tik'su's Hat stolen
+						provider = { "n", 133614 },	-- Tik'su <Big Mon Merchant>
+						coord = { 63.2, 45.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(53476, {	-- The Great Sea Scrolls
 				description = "You receive the item that starts this quest from looting any treasure chest.",
-				provider = { "i", 163856 },	-- Ancient Pilgrimage Scrollcasing
+				qs = 163856,	-- Ancient Pilgrimage Scrollcasing (QS!)
 				maps = {
 					NAZMIR,
 					VOLDUN,
@@ -1478,8 +2393,8 @@ maproot(ZANDALAR, ZULDAZAR, {
 					DRUSTVAR,
 				},
 				_drop = { "g" },
+				qi = 163853,	-- Pilgrimage Scroll (PQI!)
 				groups = {
-					i(163853),	-- Pilgrimage Scroll (QI!)
 					i(163852),	-- Tortollan Pilgrimage Scroll (QI!)
 					azeriteItem(163863),	-- Bartered Vrykul Cowl
 					azeriteItem(163864),	-- Bartered Vrykul Facemask
@@ -1496,8 +2411,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 130929 },	-- Witch Doctor Jangalar
 				coord = { 64.1, 35.3, ZULDAZAR },
 				races = HORDE_ONLY,
+				qi = 156925,	-- Offering of Gloomtail's Head (PQI!)
 				groups = {
-					i(156925),	-- Offering of Gloomtail's Head (QI!)
+					objective(1, {	-- 0/1 Jangalar and Cala followed
+						provider = { "n", 133372 },	-- Questgivers Followed
+					}),
 					i(159123),	-- Jambani Barrier
 					i(158666),	-- Jambani Voodoo Focus
 					i(159147),	-- Jambani Walkers
@@ -1511,6 +2429,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 122760 },	-- Wardruid Loti
 				coord = { 50.7, 29.7, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Gonk rescued
+						provider = { "n", 124827 },	-- Gonk
+						coord = { 48.4, 32.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(50943, {	-- The Joy of Flight
 				sourceQuests = { 50942 },	-- Dress for the Slide, Not the Ride
@@ -1523,12 +2447,29 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 138520 },	-- Zeb'ahari Villager
 				coord = { 79.4, 16.8, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Loa-Speaker Kihara slain
+						provider = { "n", 132979 },	-- Loa-Speaker Kihara
+						coord = { 78.6, 20.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47204, {	-- The New Frontline
 				sourceQuests = { 47201 },	-- Rokhan
 				provider = { "n", 121601 },	-- Rokhan
 				coord = { 56.9, 19.1, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Blood Troll forces slain
+						providers = {
+							{ "n", 121566 },	-- Blood Troll
+							{ "n", 121581 },	-- Blood Troll
+							{ "n", 122078 },	-- Savage Cursespitter
+							{ "n", 121577 },	-- Reckless Cutter
+							{ "n", 121584 },	-- Blood Hexxer
+						},
+					}),
+				},
 			}),
 			q(47226, {	-- The Orphaned Hatchling
 				sourceQuests = { 50538 },	-- The Missing Handler
@@ -1542,6 +2483,10 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 49.6, 64.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Ride Scarbeak to King Rastakhan's throne
+						provider = { "n", 129417 },	-- Scarbeak
+						coord = { 48.2, 60.2, ZULDAZAR },
+					}),
 					azeriteItem(155250),	-- Rastari Helm
 					azeriteItem(155260),	-- Rastari Pauldrons
 					azeriteItem(155252),	-- Torcalin Coif
@@ -1568,8 +2513,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 64.1, 35.3, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					o(279044, {	-- Zandalari Rushes
-						groups = { i(155916) },	-- Fragrant Rushes (QI!)
+					objective(1, {	-- 0/7 Fragrant Rushes
+						providers = {
+							{ "i", 155916 },	-- Fragrant Rushes
+							{ "o", 279044 },	-- Zandalari Rushes
+						},
 					}),
 				},
 			}),
@@ -1579,7 +2527,15 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 76.5, 16.0, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(156834),	-- Traitor's Blood (QI!)
+					objective(1, {	-- 0/12 Traitor's Blood
+						provider = { "i", 156834 },	-- Traitor's Blood
+						crs = {
+							132618,	-- Atal'zul Assassin
+							132722,	-- Atal'zul Executioner
+							133175,	-- Atal'zul Executioner
+							135493,	-- Shadowy Image
+						},
+					}),
 				},
 			}),
 			q(48015, {	-- The Scrolls of Gral
@@ -1590,17 +2546,26 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 125047 },	-- Rokor
 				coord = { 81.3, 45.8, ZULDAZAR },
 				groups = {
-					o(272563, {	-- Edicts of Gral
-						coord = { 80.8, 43.3, ZULDAZAR },
-						groups = { i(151852) },	-- Edicts of Gral (QI!)
-					}),
-					o(272561, {	-- Scroll of Purify
-						coord = { 80.0, 44.5, ZULDAZAR },
-						groups = { i(151854) },	-- Scroll of Purify (QI!)
-					}),
-					o(272562, {	-- Waves of Power
+					objective(1, {	-- 0/1 Waves of Power
+						providers = {
+							{ "i", 151853 },	-- Waves of Power
+							{ "o", 272562 },	-- Waves of Power
+						},
 						coord = { 80.5, 45.0, ZULDAZAR },
-						groups = { i(151853) },	-- Waves of Power (QI!)
+					}),
+					objective(2, {	-- 0/1 Scroll of Purify
+						providers = {
+							{ "i", 151854 },	-- Scroll of Purify
+							{ "o", 272561 },	-- Scroll of Purify
+						},
+						coord = { 80.0, 44.5, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Edicts of Gral
+						providers = {
+							{ "i", 151852 },	-- Edicts of Gral
+							{ "o", 272563 },	-- Edicts of Gral
+						},
+						coord = { 80.8, 43.3, ZULDAZAR },
 					}),
 				},
 			}),
@@ -1609,6 +2574,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 131354 },	-- Beastmother Jabati
 				coord = { 47.3, 25.1, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Sethrak Invader slain
+						providers = {
+							{ "n", 130411 },	-- Sethrak Invader
+							{ "n", 130414 },	-- Sethrak Skycaller
+							{ "n", 130415 },	-- Krolusk Warcrawler
+						},
+						coords = {
+							{ 45.2, 26.2, ZULDAZAR },
+							{ 45.2, 23.8, ZULDAZAR },
+							{ 45.6, 23.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(47737, {	-- The Temple of Rezan
 				sourceQuests = {
@@ -1626,9 +2605,21 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 76.6, 48.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(159836),	-- Scouting Map (QI!)
-					i(159835),	-- Ship's Manifest (QI!)
-					i(159837),	-- Unsent Letter (QI!)
+					objective(1, {	-- 0/1 Unsent Letter
+						provider = { "i", 159837 },	-- Unsent Letter
+						coord = { 76.4, 52.6, ZULDAZAR },
+						cr = 137082,	-- Medic Hunt
+					}),
+					objective(2, {	-- 0/1 Scouting Map
+						provider = { "i", 159836 },	-- Scouting Map
+						coord = { 76.6, 51.0, ZULDAZAR },
+						cr = 137084,	-- Sailor Jaseon
+					}),
+					objective(3, {	-- 0/1 Ship's Manifest
+						provider = { "i", 159835 },	-- Ship's Manifest
+						coord = { 74.6, 51.6, ZULDAZAR },
+						cr = 137089,	-- Sergeant Wayne
+					}),
 				},
 			}),
 			q(55247, {	-- The Trust You've Earned
@@ -1637,7 +2628,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.3, 41.8, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(168325),	-- Direhorn Saddle (QI!)
+					objective(1, {	-- 0/1 Direhorn Saddle
+						providers = {
+							{ "i", 168325 },	-- Direhorn Saddle
+							{ "o", 326127 },	-- Direhorn Saddle
+						},
+						coord = { 66.9, 42.4, ZULDAZAR },
+					}),
 				},
 			}),
 			q(55462, {	-- The Wanderer's Call
@@ -1651,12 +2648,40 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 132637 },	-- Jamil Abul'housin
 				coord = { 76.5, 16.0, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Speak to Rezan
+						provider = { "n", 133068 },	-- Rezan <Loa of Kings>
+						coord = { 77.0, 13.2, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Retrieve Rastakhan's soul
+						provider = { "n", 133107 },	-- King Rastakhan
+						coord = { 76.8, 13.2, ZULDAZAR },
+					}),
+					objective(4, {	-- 0/1 Rastakhan's Spirit Visible slain
+						provider = { "n", 138698 },	-- Rastakhan's Spirit Visible
+					}),
+					objective(5, {	-- 0/1 Restore Rastakhan's soul to his body
+						provider = { "n", 132631 },	-- King Rastakhan
+						coord = { 76.4, 16.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51246, {	-- The Wreckoning
 				sourceQuests = { 51555 },	-- Keep Them On Task
 				provider = { "n", 137075 },	-- Lieutenant Dennis Grimtale
 				coord = { 76.6, 48.5, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 7th Legion Sailor slain
+						providers = {
+							{ "n", 135858 },	-- 7th Legion Sailor
+							{ "n", 136075 },	-- Injured Shipwrecked Sailor
+							{ "n", 137849 },	-- 7th Legion Windfinder
+							{ "n", 135863 },	-- 7th Legion Sailor
+							{ "n", 136897 },	-- Injured Shipwrecked Sailor
+						},
+					}),
+				},
 			}),
 			q(50154, {	-- They Say It's a Delicacy
 				sourceQuests = { 49810 },	-- Monstrous Matchmaker
@@ -1664,7 +2689,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 64.1, 35.3, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					i(155917),	-- Partially Digested Pod (QI!)
+					objective(1, {	-- 0/25 Partially Digested Pod
+						providers = {
+							{ "i", 155917 },	-- Partially Digested Pod
+							{ "o", 290136 },	-- Rivermud
+						},
+						coord = { 62.5, 38.9, ZULDAZAR },
+						crs = {
+							126722,	-- Diemetradon
+							126725,	-- Elder Diemetradon
+							126726,	-- Young Diemetradon
+						},
+					}),
 				},
 			}),
 			q(47198, {	-- They Want Us Alive
@@ -1673,6 +2709,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 60.39, 22.03, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/8 Wounded Captives rescued
+						providers = {
+							{ "n", 121596 },	-- Wounded Captive
+							{ "n", 121898 },	-- Bloodbelly Flyer
+						},
+						coords = {
+							{ 60.0, 21.0, ZULDAZAR },
+							{ 59.8, 20.0, ZULDAZAR },
+						},
+					}),
 					i(147833),	-- Antitoxin (QI!)
 				},
 			}),
@@ -1685,22 +2731,58 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 127837 },	-- Kaza'jin the Wavebinder
 				coord = { 49.6, 64.5, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Warlord Kao slain
+						provider = { "n", 127766 },	-- Warlord Kao
+						coord = { 50.2, 65.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47200, {	-- Ticks
 				sourceQuests = { 47199 },	-- The Blood Gate
 				provider = { "n", 121599 },	-- King Rastakhan
 				coord = { 60.39, 22.03, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Bloodbelly Flyer slain
+						providers = {
+							{ "n", 121896 },	-- Bloodbelly Flyer
+							{ "n", 121898 },	-- Bloodbelly Flyer
+							{ "n", 128344 },	-- Bloodbelly Flyer
+						},
+						coords = {
+							{ 57.8, 20.0, ZULDAZAR },
+							{ 59.8, 20.0, ZULDAZAR },
+							{ 60.0, 21.0, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(49285, {	-- Tiny Treasures
 				sourceQuests = { 49283 },	-- Who Seeks the Seekers?
 				provider = { "n", 128888 },	-- Koba
 				coord = { 70.2, 65.0, ZULDAZAR },
 				groups = {
+					objective(1, {	-- 0/1 Amphibious Lab Enclosure
+						providers = {
+							{ "i", 156865 },	-- Amphibious Lab Enclosure
+							{ "o", 278231 },	-- Amphibious Lab Enclosure
+						},
+						coord = { 71.7, 64.1, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Hatchling's First Alchemy Stone
+						providers = {
+							{ "i", 156866 },	-- Hatchling's First Alchemy Stone
+							{ "o", 278233 },	-- Hatchling's First Alchemy Stone
+						},
+						coord = { 73.2, 67.2, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/1 Spitzy
+						provider = { "i", 156869 },	-- Spitzy
+						coord = { 73.0, 64.8, ZULDAZAR },
+						cr = 133192,	-- Spitzy
+					}),
 					i(156871),	-- Spitzy (TOY!)
-					i(156865),	-- Amphibious Lab Enclosure (QI!)
-					i(156866),	-- Hatchling's First Alchemy Stone (QI!)
-					i(156869),	-- Spitzy (QI!)
 				},
 			}),
 			q(55507, {	-- Torcali's Blessing
@@ -1708,6 +2790,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 151257 },	-- Torcali <Loa of Wanderers>
 				coord = { 68.2, 29.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Child of Torcali returned to nest
+						providers = {
+							{ "n", 151286 },	-- Child of Torcali
+							{ "n", 152258 },	-- Child of Torcali
+							{ "n", 153002 },	-- Child of Torcali
+						},
+						coord = { 68.2, 41.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47741, {	-- To Sacrifice a Loa
 				sourceQuests = { 47734 },	-- Partners in Heresy
@@ -1715,6 +2807,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 74.9, 24.9, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Vilnak'dor slain
+						provider = { "n", 133570 },	-- Vilnak'dor
+						coord = { 76.0, 24.8, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Loa Sacrifice Ritual distrupted
+						provider = { "n", 94249 },	-- Disrupt the Ritual
+					}),
+					objective(3, {	-- 0/1 Escape the Temple of Rezan
+						provider = { "n", 138933 },	-- Escape the Temple of Rezan
+					}),
 					i(245493, {	-- Idol of Rezan, Loa of Kings (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -1725,9 +2827,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 145225 },	-- Spirit of Vol'jin
 				coord = { 67.6, 72.8, ZANCHUL_HALL_OF_THE_HIGH_PRIESTS },
 				races = HORDE_ONLY,
-				groups = {
-					i(165401),	-- The Glaive of Vol'jin (QI!)
-				},
+				qi = 165401,	-- The Glaive of Vol'jin (PQI!)
 			}),
 			q(55798, {	-- Wander Not Alone
 				sourceQuests = { 55797 },	-- The Direhorn Mother's Fury
@@ -1742,29 +2842,69 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "o", 287229 },	-- Wanted: Dark Chronicler
 				coord = { 44.3, 72.2, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dark Chronicler slain
+						provider = { "n", 136428 },	-- Dark Chronicler <Voice of the Bones>
+						coord = { 44.0, 76.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51069, {	-- WANTED: Darkspeaker Jo'la
 				provider = { "o", 287185 },	-- Wanted: Darkspeaker Jo'la
 				coord = { 63.7, 10.2, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/1 Darkspeaker Jo'la slain
+						provider = { "n", 134760 },	-- Darkspeaker Jo'la <Adherent of Zul>
+						coord = { 65.2, 10.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51980, {	-- WANTED: Jabra'kan
 				provider = { "o", 291291 },	-- Wanted: Poacher
 				coord = { 69.0, 40.9, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Jabra'kan the Poacher slain
+						provider = { "n", 139440 },	-- Jabra'kan the Poacher
+						coord = { 67.2, 37.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51072, {	-- WANTED: Prime Thumpknuckle (H)
 				provider = { "o", 287189 },	-- Wanted: Dangerous Beasts
 				coord = { 51.6, 45.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Prime Thumpknuckle slain
+						provider = { "n", 136334 },	-- Prime Thumpknuckle
+						coord = { 52.6, 45.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51071, {	-- WANTED: Sabertusk Empress (H)
 				provider = { "o", 287189 },	-- Wanted: Dangerous Beasts
 				coord = { 51.6, 45.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sabertusk Empress slain
+						provider = { "n", 129323 },	-- Sabertusk Empress
+						coord = { 52.2, 47.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51091, {	-- WANTED: Ten'gor and Nol'ixwan
 				provider = { "o", 271706 },	-- Hunters' Board
 				coord = { 67.4, 17.9, ZULDAZAR },
+				groups = {
+					objective(1, {	-- 0/1 Nol'ixwan slain
+						provider = { "n", 130741 },	-- Nol'ixwan <The Ancient>
+						coord = { 61.6, 25.2, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Ten'gor slain
+						provider = { "n", 130713 },	-- Ten'gor <The Insatiable>
+						coord = { 61.8, 25.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(47205, {	-- Warmother
 				sourceQuests = { 47201 },	-- Rokhan
@@ -1772,6 +2912,10 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 56.9, 19.10, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Warmother Shazraka slain
+						provider = { "n", 121585 },	-- Warmother Shazraka
+						coord = { 58.0, 18.0, ZULDAZAR },
+					}),
 					i(158653),	-- Bloodsiege Drape
 					i(162453),	-- Shazraka's Curse Ring
 				},
@@ -1782,10 +2926,25 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 68.2, 29.6, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					o_repeated({
-						o(325476),	-- Direbloom
-						o(325478),	-- Direbloom
-						i(168005),	-- Mature Direbloom Petal (QI!)
+					objective(1, {	-- 0/1 Northern Wayshrine restored
+						provider = { "n", 152019 },	-- Wanderer's Wayshrine
+					}),
+					objective(2, {	-- 0/1 Speak to Kofu
+						provider = { "n", 152041 },	-- Kofu <Wagoneer>
+						coord = { 52.4, 23.2, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/30 Mature Direbloom Petal
+						providers = {
+							{ "i", 168005 },	-- Mature Direbloom Petal
+							{ "o", 325476 },	-- Direbloom
+							{ "o", 325478 },	-- Direbloom
+						},
+					}),
+					objective(4, {	-- 0/30 Mature Direbloom slain
+						provider = { "n", 152044 },	-- Mature Direbloom
+					}),
+					objective(5, {	-- 0/30 Mature Direbloom slain
+						provider = { "n", 152050 },	-- Mature Direbloom
 					}),
 				},
 			}),
@@ -1799,8 +2958,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 66.8, 42.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					o(270040, {	-- Nearly-hatching Pterrordax Egg
-						i(150272),	-- Nearly-hatching Pterrordax Egg (QI!)
+					objective(1, {	-- 0/8 Nearly-hatching Pterrordax Egg
+						providers = {
+							{ "i", 150272 },	-- Nearly-hatching Pterrordax Egg
+							{ "o", 270040 },	-- Nearly-hatching Pterrordax Egg
+						},
 					}),
 				},
 			}),
@@ -1813,7 +2975,14 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 41.4, 72.2, HALL_OF_CHRONICLERS },
 				minReputation = { FACTION_ZANDALARI_EMPIRE, EXALTED },
 				races = HORDE_ONLY,
-				groups = { i(164944) },	-- The Bloodied Glaive of Vol'jin (QI!)
+				groups = {
+					objective(1, {	-- 0/1 The Bloodied Glaive of Vol'jin
+						providers = {
+							{ "i", 164944 },	-- The Bloodied Glaive of Vol'jin
+							{ "o", 309488 },	-- The Bloodied Glaive of Vol'jin
+						},
+					}),
+				},
 			}),
 			q(50940, {	-- Wisdom of the Wingless
 				sourceQuests = { 50397 },	-- Aerial Aspirations
@@ -1831,12 +3000,40 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 127815 },	-- Zolani
 				coord = { 47.9, 60.4, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Mogu Invaders slain
+						providers = {
+							{ "n", 127762 },	-- Kao-Tien Marauder
+							{ "n", 127805 },	-- Charged Sentinel
+							{ "n", 133865 },	-- Kao-Tien Subjugator
+						},
+						coords = {
+							{ 46.6, 60.4, ZULDAZAR },
+							{ 46.4, 60.6, ZULDAZAR },
+							{ 46.6, 62.0, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(47228, {	-- Xibalan Ecology (H)
 				sourceQuests = { 47329 },	-- The Bloodwatcher Legacy
 				provider = { "n", 131582 },	-- Examiner Tae'shara Bloodwatcher
 				coord = { 43.9, 72.1, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Xibalan predator slain
+						providers = {
+							{ "n", 131624 },	-- Xibalan Ravasaur
+							{ "n", 131632 },	-- Xibalan Apex
+							{ "n", 131672 },	-- Young Xibalan Apex
+						},
+						coords = {
+							{ 42.4, 72.2, ZULDAZAR },
+							{ 40.4, 75.4, ZULDAZAR },
+							{ 41.2, 75.4, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(50394, {	-- Your Problem Now
 				sourceQuests = { 50393 },	-- A Child of Pa'ku
@@ -1860,6 +3057,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 64.4, 28.5, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/9 Mindslaves freed
+						providers = {
+							{ "n", 129752 },	-- Mindslaved Gurubashi
+							{ "n", 130219 },	-- Mindslaved Berserker
+						},
+						coords = {
+							{ 65.8, 30.6, ZULDAZAR },
+							{ 64.6, 28.2, ZULDAZAR },
+						},
+					}),
 					i(155458),	-- Mindbreaker Chant (QI!)
 				},
 			}),
@@ -1868,12 +3075,32 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 124062 },	-- King Rastakhan
 				coord = { 76.7, 16.1, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Mutinous Zandalari slain
+						providers = {
+							{ "n", 132967 },	-- Atal'zul Chosen
+							{ "n", 133135 },	-- Atal'zul Fatesinger
+							{ "n", 133136 },	-- Rastakhan's Might Mutineer
+						},
+						coords = {
+							{ 81.2, 19.6, ZULDAZAR },
+							{ 81.2, 19.8, ZULDAZAR },
+							{ 81.0, 20.6, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(49494, {	-- Zuvembi Brew
 				sourceQuests = { 49492 },	-- Arrogance of Vol'jamba
 				provider = { "n", 129907 },	-- Zul the Prophet
 				coord = { 64.4, 28.5, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Zuvembi Brewer Zekal slain
+						provider = { "n", 130260 },	-- Zuvembi Brewer Zekal
+						coord = { 64.8, 27.2, ZULDAZAR },
+					}),
+				},
 			}),
 			q(53449, {	-- Apes of Wrath
 				provider = { "n", 129589 },	-- The Monkey King
@@ -1889,8 +3116,28 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 131763 },	-- Excavator Morgrum Emberflint
 				coord = { 41.3, 71.5, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				qi = 159640,	-- Elemental Summoning Stone (PQI!)
 				groups = {
-					o_repeated({	-- Xibalan Fossil
+					objective(1, {	-- 0/50 Xibalan Fossil Fragment
+						providers = {
+							{ "i", 156597 },	-- Xibalan Fossil Fragment
+							{ "o", 280490 },	-- Xibalan Fossil
+							{ "o", 280491 },	-- Xibalan Fossil
+							{ "o", 280493 },	-- Xibalan Fossil
+							{ "o", 280495 },	-- Xibalan Fossil
+							{ "o", 280496 },	-- Xibalan Fossil
+							{ "o", 280497 },	-- Xibalan Fossil
+							{ "o", 280500 },	-- Xibalan Fossil
+							{ "o", 280501 },	-- Xibalan Fossil
+							{ "o", 287048 },	-- Xibalan Fossil
+							{ "o", 287049 },	-- Xibalan Fossil
+							{ "o", 287050 },	-- Xibalan Fossil
+							{ "o", 287051 },	-- Xibalan Fossil
+							{ "o", 287052 },	-- Xibalan Fossil
+							{ "o", 287053 },	-- Xibalan Fossil
+							{ "o", 287054 },	-- Xibalan Fossil
+							{ "o", 287055 },	-- Xibalan Fossil
+						},
 						coords = {
 							{ 41.1, 75.0, ZULDAZAR },
 							{ 41.3, 73.5, ZULDAZAR },
@@ -1901,27 +3148,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 							{ 42.8, 72.9, ZULDAZAR },
 							{ 42.9, 73.5, ZULDAZAR },
 						},
-						groups = {
-							o(280490),	-- Xibalan Fossil
-							o(280491),	-- Xibalan Fossil
-							o(280493),	-- Xibalan Fossil
-							o(280495),	-- Xibalan Fossil
-							o(280496),	-- Xibalan Fossil
-							o(280497),	-- Xibalan Fossil
-							o(280500),	-- Xibalan Fossil
-							o(280501),	-- Xibalan Fossil
-							o(287048),	-- Xibalan Fossil
-							o(287049),	-- Xibalan Fossil
-							o(287050),	-- Xibalan Fossil
-							o(287051),	-- Xibalan Fossil
-							o(287052),	-- Xibalan Fossil
-							o(287053),	-- Xibalan Fossil
-							o(287054),	-- Xibalan Fossil
-							o(287055),	-- Xibalan Fossil
-							i(156597),	-- Xibalan Fossil Fragment (QI!)
-						},
 					}),
-					i(159640),	-- Elemental Summoning Stone (QI!)
 				},
 			}),
 			q(49491, {	-- Fuel for the Voodoo
@@ -1930,7 +3157,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 63.5, 31.7, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
-					o(278453, {	-- Voodoo Totem
+					objective(1, {	-- 0/8 Voodoo Totem
+						providers = {
+							{ "i", 154901 },	-- Voodoo Totem
+							{ "o", 278453 },	-- Voodoo Totem
+						},
 						coords = {
 							{ 62.5, 28.4, ZULDAZAR },
 							{ 62.7, 29.1, ZULDAZAR },
@@ -1943,7 +3174,6 @@ maproot(ZANDALAR, ZULDAZAR, {
 							{ 64.4, 33.9, ZULDAZAR },
 							{ 64.7, 33.0, ZULDAZAR },
 						},
-						groups = { i(154901) },	-- Voodoo Totem (QI!)
 					}),
 				},
 			}),
@@ -1951,11 +3181,27 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 143792 },	-- Tsunga
 				coord = { 50.2, 54.6, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Peace-Loving Gorillas released
+						provider = { "o", 298868 },	-- Cage
+						coord = { 49.4, 54.1, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Tsunga slain
+						provider = { "n", 143792 },	-- Tsunga
+						coord = { 50.2, 54.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49920, {	-- Gorilla Warfare (H)
 				provider = { "n", 130947 },	-- Tsunga
 				coord = { 50.2, 54.6, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Peace-Loving Gorillas released
+						provider = { "o", 280787 },	-- Cage
+						coord = { 50.0, 54.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49428, {	-- Grand Theft Telemancy (A)
 				sourceQuests = { 49282 },	-- Morgrum's Extended Survey
@@ -1963,7 +3209,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 44.4, 73.4, ZULDAZAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(159743),	-- Breath of Xibala (QI!)
+					objective(1, {	-- 0/1 Third Telemancer Syranel slain
+						provider = { "n", 135866 },	-- Third Telemancer Syranel
+						coord = { 47.2, 72.0, ZULDAZAR },
+					}),
+					objective(2, {	-- 0/1 Breath of Xibala
+						provider = { "i", 159743 },	-- Breath of Xibala
+					}),
+					objective(3, {	-- 0/1 Breath of Xibala
+						provider = { "n", 136440 },	-- Breath of Xibala
+					}),
 				},
 			}),
 			q(53450, {	-- King Da'ka (A)
@@ -1971,6 +3226,12 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 143787 },	-- Flap-Flap
 				coord = { 51.4, 53.0, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 King Da'ka slain
+						provider = { "n", 130948 },	-- King Da'ka <Lord of the Mists>
+						coord = { 46.8, 50.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49282, {	-- Morgrum's Extended Survey
 				sourceQuests = {
@@ -1993,6 +3254,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 131763 },	-- Excavator Morgrum Emberflint
 				coord = { 44.4, 73.4, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Horde forces slain
+						providers = {
+							{ "n", 135864 },	-- Nightborne Envoy
+							{ "n", 135865 },	-- Zandalari Drudge
+						},
+						coords = {
+							{ 46.8, 71.4, ZULDAZAR },
+							{ 46.6, 72.0, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			q(52210, {	-- Sending Out An SOS
 				sourceQuests = {
@@ -2011,6 +3284,14 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 43.6, 39.2, ZULDAZAR },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Speak with King Rastakhan
+						provider = { "n", 129491 },	-- King Rastakhan
+						coord = { 39.0, 27.0, DAZARALOR },
+					}),
+					objective(3, {	-- 0/1 Get Rastakhan to safety
+						provider = { "n", 129757 },	-- King Rastakhan
+						coord = { 42.6, 37.6, ZULDAZAR },
+					}),
 					azeriteItem(155239),	-- Rastari Breastplate
 					azeriteItem(161143),	-- Rastari Helmet
 					azeriteItem(161141),	-- Torcalin Headguard
@@ -2035,39 +3316,94 @@ maproot(ZANDALAR, ZULDAZAR, {
 				provider = { "n", 131777 },	-- Acadia Chistlestone
 				coord = { 41.2, 71.4, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Excavation Elemental slain
+						provider = { "n", 135879 },	-- Excavation Elemental
+						coord = { 41.4, 71.6, ZULDAZAR },
+					}),
+					objective(3, {	-- 0/7 Generic Dirt Piles
+						provider = { "n", 136097 },	-- Dirt Pile
+					}),
+					objective(4, {	-- 0/1 First Dirt Pile
+						provider = { "n", 136099 },	-- Dirt Pile
+					}),
+				},
 			}),
 			q(49490, {	-- The Urn of Voices
 				sourceQuests = { 49488 },	-- Tal'gurub
 				provider = { "n", 129907 },	-- Zul the Prophet
 				coord = { 62.8, 32.5, ZULDAZAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/30 Ounces of Soul
+						provider = { "n", 130072 },	-- Ounces of Soul
+					}),
+				},
 			}),
 			q(53453, {	-- To Stomp or Not To Stomp
 				sourceQuests = { 53449 },	-- Apes of Wrath
 				provider = { "n", 143787 },	-- Flap-Flap
 				coord = { 51.4, 53.0, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Kaja'mite Steam Vent collapsed
+						provider = { "o", 298896 },	-- Kaja'mite Steam Vent
+						coord = { 50.3, 54.8, ZULDAZAR },
+					}),
+				},
 			}),
 			q(51085, {	-- WANTED: Dark Chronicler (A)
 				provider = { "o", 287228 },	-- Wanted: Dark Chronicler
 				coord = { 40.7, 71.1, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dark Chronicler slain
+						provider = { "n", 136428 },	-- Dark Chronicler <Voice of the Bones>
+						coord = { 44.0, 76.4, ZULDAZAR },
+					}),
+				},
 			}),
 			q(53337, {	-- WANTED: Prime Thumpknuckle (A)
 				provider = { "o", 287189 },	-- Wanted: Dangerous Beasts
 				coord = { 51.6, 45.4, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Prime Thumpknuckle slain
+						provider = { "n", 136334 },	-- Prime Thumpknuckle
+						coord = { 52.6, 45.0, ZULDAZAR },
+					}),
+				},
 			}),
 			q(53336, {	-- WANTED: Sabertusk Empress (A)
 				provider = { "o", 287189 },	-- Wanted: Dangerous Beasts
 				coord = { 51.6, 45.4, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sabertusk Empress slain
+						provider = { "n", 129323 },	-- Sabertusk Empress
+						coord = { 52.2, 47.6, ZULDAZAR },
+					}),
+				},
 			}),
 			q(49060, {	-- Xibalan Ecology (A)
 				sourceQuests = { 49276 },	-- The Thrill of Exploration
 				provider = { "n", 131777 },	-- Acadia Chistlestone
 				coord = { 41.2, 71.4, ZULDAZAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Xibalan predator slain
+						providers = {
+							{ "n", 131624 },	-- Xibalan Ravasaur
+							{ "n", 131632 },	-- Xibalan Apex
+							{ "n", 131672 },	-- Young Xibalan Apex
+						},
+						coords = {
+							{ 42.4, 72.2, ZULDAZAR },
+							{ 40.4, 75.4, ZULDAZAR },
+							{ 41.2, 75.4, ZULDAZAR },
+						},
+					}),
+				},
 			}),
 			-- unsorted
 			q(50954, {	-- Zandalar Forever!
@@ -2086,7 +3422,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 			}),
 			q(54756, {	-- Garbage for the Garbage God
-				provider = { "i", 166507 },	-- Jani's First Offering
+				qs = 166507,	-- Jani's First Offering (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(54757, {	-- The Loa of Scavengers
@@ -2107,6 +3443,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 					q(47797, {	-- Occupation Hazard
 						sourceQuest = 47737,	-- The Temple of Rezan
 						coord = { 73.6, 26.3, ZULDAZAR },
+						groups = {
+							objective(1, {	-- 0/100% Liberate the Temple of Rezan.
+								providers = {
+									{ "n", 133499 },	-- Kao-Tien Pillager <Zanchuli Loyalist>
+									{ "n", 124249 },	-- Priest of Rezan
+									{ "o", 272388 },	-- Training Gate
+								},
+								coords = {
+									{ 74.0, 28.2, ZULDAZAR },
+									{ 71.6, 24.6, ZULDAZAR },
+									{ 71.8, 24.7, ZULDAZAR },
+								},
+							}),
+						},
 					}),
 					q(49918),	-- Gorilla Gorge
 					q(50178),	-- Trouble in the Rootway

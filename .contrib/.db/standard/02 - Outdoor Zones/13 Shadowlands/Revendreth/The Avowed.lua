@@ -117,6 +117,22 @@ maproot(SHADOWLANDS, REVENDRETH, {
 							provider = { "n", 167332 },	-- Gresit
 							coord = { 71.7, 40.3, REVENDRETH },
 							isWeekly = true,
+							groups = {
+								objective(1, {	-- 0/1 Inquisitor slain
+									providers = {
+										{ "n", 156916 },	-- Inquisitor Sorin
+										{ "n", 159151 },	-- Inquisitor Traian
+										{ "n", 159154 },	-- High Inquisitor Magda
+										{ "n", 159157 },	-- Grand Inquisitor Aurica
+										{ "n", 156918 },	-- Inquisitor Otilia
+										{ "n", 159152 },	-- High Inquisitor Gabi
+										{ "n", 159155 },	-- High Inquisitor Dacian
+										{ "n", 156919 },	-- Inquisitor Petre
+										{ "n", 159153 },	-- High Inquisitor Radu
+										{ "n", 159156 },	-- Grand Inquisitor Nicu
+									},
+								}),
+							},
 						}),
 					}),
 					n(RARES, {

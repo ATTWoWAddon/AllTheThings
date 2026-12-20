@@ -20,16 +20,44 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				q(51287, {	-- Tol Dagor: Sealed Supplies
 					isWorldQuest = true,
 					lvl = 50,
-					qi = 159831,	-- Sealed Kul Tiran Crate (QI!)
+					groups = {
+						objective(1, {	-- 0/6 Sealed Kul Tiran Crate
+							providers = {
+								{ "i", 159831 },	-- Sealed Kul Tiran Crate
+								{ "o", 288424 },	-- Sealed Kul Tiran Crate
+							},
+						}),
+						objective(2, {	-- 0/1 Overseer Korgus slain
+							provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
+						}),
+					},
 				}),
 				q(51297, {	-- Tol Dagor: Shorefront Property
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Liskorath slain
+							provider = { "n", 137098 },	-- Liskorath
+						}),
+						objective(2, {	-- 0/1 Overseer Korgus slain
+							provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
+						}),
+					},
 				}),
 				q(51296, {	-- Tol Dagor: The Overseer's Pride
 					isWorldQuest = true,
 					lvl = 50,
-					qi = 159834,	-- The Pride of Kul Tiras (QI!)
+					groups = {
+						objective(1, {	-- 0/1 The Pride of Kul Tiras
+							providers = {
+								{ "i", 159834 },	-- The Pride of Kul Tiras
+								{ "o", 288434 },	-- The Pride of Kul Tiras
+							},
+						}),
+						objective(2, {	-- 0/1 Overseer Korgus slain
+							provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {

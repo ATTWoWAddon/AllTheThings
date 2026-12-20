@@ -44,7 +44,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				q(6564, {	-- Allegiance to the Old Gods (1/2)
 					description = "For this to drop, you need to be on the Essence of Aku'Mai quest.",
 					sourceQuest = 6563,	-- The Essence of Aku'Mai [Pre-CATA]
-					provider = { "i", 16790 },	-- Damp Note
+					qs = 16790,	-- Damp Note (QS!)
 					timeline = { REMOVED_4_0_3 },
 					races = HORDE_ONLY,
 					cr = 4802,	-- Blackfathom Tide Priestess
@@ -104,7 +104,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(6922, {	-- Baron Aquanis
-					provider = { "i", 16782 },	-- Strange Water Globe
+					qs = 16782,	-- Strange Water Globe (QS!)
 					timeline = { REMOVED_6_0_2 },
 					maps = { ASHENVALE },
 					races = HORDE_ONLY,
@@ -319,6 +319,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/8 Corrupted Brain Stem
 							provider = { "i", 5952 },	-- Corrupted Brain Stem
+							crs = {
+								4788,	-- Fallenroot Satyr
+								4789,	-- Fallenroot Rogue
+								4802,	-- Blackfathom Tide Priestess
+								4803,	-- Blackfathom Oracle
+								74476,	-- Domina
+							},
 						}),
 						i(56682),	-- Band of the Skull Crusher
 						i(56679),	-- Dissector

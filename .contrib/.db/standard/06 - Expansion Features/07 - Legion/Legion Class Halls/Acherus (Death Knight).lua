@@ -117,6 +117,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							maps = { 714 },	-- Niskara (Scenario Map)
 							groups = {
+								objective(1, {	-- 0/1 Ride Zeomus to the Broken Shore
+									provider = { "n", 102403 },	-- Zeomus <Duke Lankral's Mount>
+									coord = { 73.0, 47.6, LEGION_DALARAN },
+								}),
+								objective(2, {	-- 0/1 Enter into the Legion Portal
+									provider = { "n", 102414 },	-- Legion Portal
+									coord = { 32.0, 32.0, BROKEN_SHORE },
+								}),
+								objective(3, {	-- 0/1 Obtain the Maw of the Damned
+									provider = { "n", 101478 },	-- Maw of the Damned
+								}),
 								o(247566, {	-- Maw of the Damned
 									coords = { 64.6, 60.0, 714 },	-- Niskara (Scenario Map)
 									groups = {
@@ -146,6 +157,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 							maps = { 698, 700, 701 },	-- Icecrown Citadel (Scenario Map)
 							groups = {
+								objective(2, {	-- 0/1 Obtain the Blades of the Fallen Prince
+									provider = { "n", 94390 },	-- Blades of the Fallen Prince
+								}),
 								o_repeated({	-- Fragment of Frostmourne
 									coords = {
 										{ 51.5, 41.5, 700 },	-- Icecrown Citadel (Scenario Map)
@@ -218,6 +232,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuest = 40931,	-- Following the Curse
 							provider = { "n", 100729 },	-- Revil Kost
 							coord = { 52.3, 34.5, DEADWIND_PASS },
+							groups = {
+								objective(1, {	-- 0/1 Ariden's Camp investigated
+									provider = { "o", 245789 },	-- Battered Journal
+									coord = { 52.3, 34.0, DEADWIND_PASS },
+								}),
+							},
 						}),
 						q(40933, {	-- A Grisly Task
 							sourceQuest = 40932,	-- Disturbing the Past
@@ -262,6 +282,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 101282 },	-- Revil Kost
 							coord = { 68.4, 27.0, 46 },	-- Karazhan Catacombs
 							isBreadcrumb = true,
+							groups = {
+								objective(2, {	-- 0/1 Obtain the Mark of the Lich King
+									provider = { "n", 102598 },	-- Mark of the Lich King
+								}),
+							},
 						}),
 						q(40987, {	-- The Call of Vengeance (Bad)
 							description = "Obtainable if you attack Revil Kost",
@@ -269,6 +294,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 101282 },	-- Revil Kost
 							coord = { 68.4, 27.0, 46 },	-- Karazhan Catacombs
 							isBreadcrumb = true,
+							groups = {
+								objective(2, {	-- 0/1 Obtain the Mark of the Lich King
+									provider = { "n", 102598 },	-- Mark of the Lich King
+								}),
+							},
 						}),
 					}),
 					q(39757, {	-- Keeping Your Edge
@@ -327,6 +357,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 42449,	-- Return of the Four Horsemen
 						provider = { "n", 107554 },	-- Thassarian
 						coord = { 47.3, 17.7, DUROTAR },
+						groups = {
+							objective(1, {	-- 0/1 Nazgrim raised
+								provider = { "n", 107719 },	-- Nazgrim Raised
+							}),
+						},
 					}),
 					-- Learn Mission Table & Research
 					q(44550, {	-- Called to Acherus
@@ -365,6 +400,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 43265,	-- Spread the Word
 						provider = { "n", 93568 },	-- Siouxsie the Banshee
 						coord = { 49.7, 51.3, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
+						groups = {
+							objective(1, {	-- 0/1 Train a Pack of Ghouls
+								provider = { "n", 106388 },	-- Pack of Ghouls
+								coord = { 99.2, 61.2, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(43267, {	-- Troops in the Field
 						sourceQuest = 43266,	-- Recruiting the Troops
@@ -394,12 +435,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 42533,	-- The Ruined Kingdom
 						provider = { "n", 107806 },	-- Prince Galen Trollbane
 						coord = { 19.4, 67.3, ARATHI_HIGHLANDS },
+						groups = {
+							objective(1, {	-- 0/10 Witherbark Supplies defiled
+								provider = { "o", 250650 },	-- Witherbark Supplies
+								coord = { 17.6, 68.1, ARATHI_HIGHLANDS },
+							}),
+						},
 					}),
 					q(42534, {	-- Our Oldest Enemies
 						sourceQuest = 42533,	-- The Ruined Kingdom
 						provider = { "n", 107806 },	-- Prince Galen Trollbane
 						coord = { 19.4, 67.3, ARATHI_HIGHLANDS },
-						groups = { i(138142) },	-- Head of Ojin'ba (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Head of Ojin'ba
+								provider = { "i", 138142 },	-- Head of Ojin'ba
+								coord = { 12.0, 69.6, ARATHI_HIGHLANDS },
+								cr = 108236,	-- Ojin'ba <Witherbark Chieftess>
+							}),
+							objective(2, {	-- 0/15 Witherbark Trolls slain
+								providers = {
+									{ "n", 107792 },	-- Witherbark Witch Doctor
+									{ "n", 107794 },	-- Witherbark Axe Thrower
+									{ "n", 108235 },	-- Witherbark Trolls
+									{ "n", 107793 },	-- Witherbark Headhunter
+									{ "n", 107795 },	-- Witherbark Bloodrager
+								},
+							}),
+						},
 					}),
 					q(42536, {	-- Regicide
 						sourceQuests = {
@@ -408,12 +470,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 108042 },	-- Thassarian
 						coord = { 19.6, 67.0, ARATHI_HIGHLANDS },
-						groups = { i(138148) },	-- Trol'Kalar (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Trol'Kalar
+								provider = { "i", 138148 },	-- Trol'Kalar
+								coord = { 21.6, 59.8, ARATHI_HIGHLANDS },
+								cr = 108044,	-- Prince Galen Trollbane <Fallen Prince of Stromgarde>
+							}),
+						},
 					}),
 					q(42537, {	-- The King Rises
 						sourceQuest = 42536,	-- Regicide
 						provider = { "n", 108042 },	-- Thassarian
 						coord = { 23.4, 61.4, ARATHI_HIGHLANDS },
+						groups = {
+							objective(2, {	-- 0/1 Trollbane raised
+								provider = { "n", 108261 },	-- Trollbane raised
+							}),
+						},
 					}),
 					q(44243, {	-- Champion: Thoras Trollbane
 						sourceQuest = 42537,	-- The King Rises
@@ -459,14 +532,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 111480 },	-- Salanar the Horseman
 						coord = { 36.2, 56.1, ACHERUS_THE_EBON_HOLD_THE_HEART_OF_ACHERUS },
 						maps = { 731 },	-- Neltharion's Lair
-						groups = { i(139537) },	-- Braid of the Underking (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Braid of the Underking
+								provider = { "i", 139537 },	-- Braid of the Underking
+								cr = 91007,	-- Dargrul <The Underking>
+							}),
+						},
 					}),
 					q(43572, {	-- Darkheart Thicket: The Nightmare Lash
 						sourceQuest = 43571,	-- Neltharion's Lair: Braid of the Underking
 						provider = { "n", 111480 },	-- Salanar the Horseman
 						coord = { 36.2, 56.1, ACHERUS_THE_EBON_HOLD_THE_HEART_OF_ACHERUS },
 						maps = { 733 },	-- Darkheart Thicket
-						groups = { i(139538) },	-- Nightmare Lash (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Nightmare Lash
+								provider = { "i", 139538 },	-- Nightmare Lash
+								cr = 99192,	-- Shade of Xavius
+							}),
+						},
 					}),
 					q(42818, {	-- The Scarlet Assault
 						sourceQuests = {
@@ -475,16 +558,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 93437 },	-- Highlord Darion Mograine
 						coord = { 51.1, 50.5, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
+						groups = {
+							objective(1, {	-- 0/1 Travel to Scarlet Monastery
+								provider = { "n", 114441 },	-- Travel to Scarlet Monestary
+							}),
+						},
 					}),
 					q(42821, {	-- Raising an Army
 						sourceQuest = 42818,	-- The Scarlet Assault
 						provider = { "n", 109221 },	-- Thassarian
 						maps = { SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN, SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN_LEVEL2 },	-- Scarlet Monastery (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/6 Mass graves raised
+								provider = { "o", 251504 },	-- Mass Grave
+							}),
+						},
 					}),
 					q(42882, {	-- The Scarlet Massacre
 						sourceQuest = 42818,	-- The Scarlet Assault
 						provider = { "n", 109221 },	-- Thassarian
 						maps = { SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN, SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN_LEVEL2 },	-- Scarlet Monastery (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/16 Scarlet Crusaders slain
+								providers = {
+									{ "n", 108840 },	-- Scarlet Archer
+									{ "n", 108842 },	-- Scarlet Cleric
+									{ "n", 108844 },	-- Scarlet Evoker
+									{ "n", 108841 },	-- Scarlet Champion
+									{ "n", 108843 },	-- Scarlet Templar
+									{ "n", 114253 },	-- Scarlet Champion
+								},
+							}),
+						},
 					}),
 					q(42823, {	-- The Scarlet Commander
 						sourceQuests = {
@@ -493,11 +598,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 109221 },	-- Thassarian
 						maps = { SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN, SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN_LEVEL2 },	-- Scarlet Monastery (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/1 High Commander Goodchilde slain
+								provider = { "n", 108837 },	-- High Commander Goodchilde
+							}),
+						},
 					}),
 					q(42824, {	-- The Zealot Rises
 						sourceQuest = 42823,	-- The Scarlet Commander
 						provider = { "n", 109221 },	-- Thassarian
 						maps = { SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN, SCARLET_MONASTERY_DEATH_KNIGHT_CAMPAIGN_LEVEL2 },	-- Scarlet Monastery (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/1 Whitemane raised
+								provider = { "n", 109371 },	-- Whitemane raised
+							}),
+						},
 					}),
 					q(44245, {	-- Champion: High Inquisitor Whitemane
 						sourceQuest = 42824,	-- The Zealot Rises
@@ -514,9 +629,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 63.1, 69.4, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
 						maps = { 710, 711, 712 },	-- Vault of the Wardens
 						groups = {
-							i(141307),	-- Beating Fel-Heart (QI!)
-							i(141308),	-- Demonic Entrails (QI!)
-							i(141309),	-- Eye of the Warden (QI!)
+							objective(1, {	-- 0/1 Beating Fel-Heart
+								provider = { "i", 141307 },	-- Beating Fel-Heart
+								cr = 96015,	-- Inquisitor Tormentorum
+							}),
+							objective(2, {	-- 0/1 Demonic Entrails
+								provider = { "i", 141308 },	-- Demonic Entrails
+								cr = 95887,	-- Glazer
+							}),
+							objective(3, {	-- 0/1 Eye of the Warden
+								provider = { "i", 141309 },	-- Eye of the Warden
+								cr = 95888,	-- Cordana Felsong
+							}),
 						},
 					}),
 					q(44246, {	-- Champion: Rottgut
@@ -558,14 +682,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 111480 },	-- Salanar the Horseman
 						coord = { 36.2, 56.1, ACHERUS_THE_EBON_HOLD_THE_HEART_OF_ACHERUS },
 						maps = { 706, 707, 708 },	-- Maw of Souls
-						groups = { i(140162) },	-- Maul of the Dead (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Maul of the Dead
+								providers = {
+									{ "i", 140162 },	-- Maul of the Dead
+									{ "o", 246036 },	-- Waterlogged Cache of Ancient Relics
+								},
+							}),
+						},
 					}),
 					q(44282, {	-- Eye of Azshara: The Frozen Soul
 						sourceQuest = 43928,	-- Aggregates of Anguish
 						provider = { "n", 93555 },	-- Amal'thazad
 						coord = { 58.1, 31.1, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
 						maps = { 713 },	-- Eye of Azshara
-						groups = { i(141302) },	-- Frozen Soul Pendant (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Frozen Soul Pendant
+								provider = { "i", 141302 },	-- Frozen Soul Pendant
+								cr = 96028,	-- Wrath of Azshara
+							}),
+						},
 					}),
 					q(44247, {	-- Champion: Amal'thazad
 						sourceQuest = 44282,	-- Eye of Azshara: The Frozen Soul
@@ -586,6 +722,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 93437 },	-- Highlord Darion Mograine
 						coord = { 51.6, 50.0, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
 						groups = {
+							objective(1, {	-- 0/1 Arrive at Light's Hope Chapel
+								provider = { "n", 109923 },	-- Arrive At Mograine
+							}),
+							objective(3, {	-- 0/1 Fourth Horseman raised
+								provider = { "n", 112651 },	-- Fourth Horseman
+							}),
 							title(328),	-- Deathlord
 							i(139673),	-- Deathlord's Chestguard
 						},
@@ -643,13 +785,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 119539 },	-- Minerva Ravensorrow
 						coord = { 47.8, 19.2, 823 },	-- Pit of Saron (Scenario Map)
 						groups = {
-							i(143676),	-- Rimefang's Harness (QI!)
+							objective(1, {	-- 0/1 Rimefang's Harness
+								provider = { "i", 143676 },	-- Rimefang's Harness
+								cr = 116827,	-- Andjor Dragontamer
+							}),
 						},
 					}),
 					q(45399, {	-- Severing the Sveldrek
 						sourceQuest = 45240,	-- Making Preparations
 						provider = { "n", 119539 },	-- Minerva Ravensorrow
 						coord = { 47.8, 19.2, 823 },	-- Pit of Saron (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/8 Sveldrek risen
+								provider = { "n", 119575 },	-- Risen Sveldrek
+							}),
+						},
 					}),
 					q(45331, {	-- Return to Acherus
 						sourceQuests = {
@@ -663,16 +813,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 45331,	-- Return to Acherus
 						provider = { "n", 113695 },	-- Highlord Darion Mograine
 						coord = { 27.0, 28.9, ACHERUS_THE_EBON_HOLD_THE_HEART_OF_ACHERUS },
+						groups = {
+							objective(1, {	-- 0/1 Teleporter slain
+								provider = { "n", 116565 },	-- Teleporter
+							}),
+							objective(2, {	-- 0/1 Speak with Grimwing
+								provider = { "n", 93465 },	-- Grimwing <Flight Master>
+								coord = { 97.4, 56.0, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(46305, {	-- Thorim's Flame
 						sourceQuest = 44775,	-- The Peak of Bones
 						provider = { "n", 116737 },	-- Minerva Ravensorrow (mobileNPC)
 						coord = { 51.3, 84.3, STORMHEIM },
+						groups = {
+							objective(1, {	-- 0/1 Drekirjar Shrine-Keeper convinced
+								provider = { "n", 119647 },	-- Drekirjar Shrine-Keeper
+								coord = { 47.8, 83.0, STORMHEIM },
+							}),
+						},
 					}),
 					q(44783, {	-- From Bones They Rise
 						sourceQuest = 44775,	-- The Peak of Bones
 						provider = { "n", 116737 },	-- Minerva Ravensorrow (mobileNPC)
 						coord = { 51.3, 84.3, STORMHEIM },
+						groups = {
+							objective(1, {	-- 0/4 Deceased Thorignir revived
+								provider = { "n", 115283 },	-- Deceased Thorignir
+							}),
+						},
 					}),
 					q(44787, {	-- The Bonemother
 						sourceQuests = {
@@ -681,16 +851,43 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 116737 },	-- Minerva Ravensorrow (mobileNPC)
 						maps = { STORMHEIM },
+						groups = {
+							objective(2, {	-- 0/1 Daumyr slain
+								provider = { "n", 115284 },	-- Daumyr <Broodmother of Bones>
+								coord = { 50.8, 84.2, STORMHEIM },
+							}),
+						},
 					}),
 					q(45243, {	-- On Daumyr's Wings
 						sourceQuest = 44787,	-- The Bonemother
 						provider = { "n", 113695 },	-- Highlord Darion Mograine
 						coord = { 27.0, 28.9, ACHERUS_THE_EBON_HOLD_THE_HEART_OF_ACHERUS },
+						groups = {
+							objective(1, {	-- 0/1 Daumyr mounted
+								provider = { "n", 116130 },	-- Daumyr <Broodmother of Bones>
+								coord = { 97.0, 56.2, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(45103, {	-- We Ride!
 						sourceQuest = 45243,	-- On Daumyr's Wings
 						provider = { "n", 116128 },	-- Highlord Darion Mograine
 						coord = { 51.6, 21.8, BROKEN_SHORE },
+						groups = {
+							objective(2, {	-- 0/100 Demons killed
+								providers = {
+									{ "n", 116138 },	-- Wrathguard Soulbreaker
+									{ "n", 116276 },	-- Chaosborn Champion
+									{ "n", 116267 },	-- Chaosbolt Felweaver
+									{ "n", 116286 },	-- Felguard Legionnaire
+								},
+								coords = {
+									{ 56.8, 34.8, BROKEN_SHORE },
+									{ 55.8, 36.4, BROKEN_SHORE },
+									{ 56.6, 34.6, BROKEN_SHORE },
+								},
+							}),
+						},
 					}),
 					q(46050, {	-- Champion: Minerva Ravensorrow
 						sourceQuest = 45103,	-- We Ride!
@@ -712,6 +909,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 46720,	-- Frozen Memories
 						coord = { 44.7, 4.4, ICECROWN },
 						maps = { 860 },	-- The Ruby Sanctum (Scenario Map)
+						groups = {
+							objective(1, {	-- 0/1 Trizormu interrogated
+								provider = { "n", 27938 },	-- Trizormu <Trade Goods>
+								coord = { 60.2, 54.8, DRAGONBLIGHT },
+							}),
+							objective(2, {	-- 0/1 Steward Tariolstrasz interrogated
+								provider = { "n", 26443 },	-- Tariolstrasz <Steward of Wyrmrest Temple>
+								coord = { 57.8, 54.2, DRAGONBLIGHT },
+							}),
+							objective(3, {	-- 0/1 Ruby Sanctum infiltrated
+								provider = { "n", 120220 },	-- Ruby Keeper
+							}),
+						},
 					}),
 					q(46813, {	-- The Lost Glacier
 						sourceQuest = 46812,	-- Draconic Secrets
@@ -746,6 +956,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 93568 },	-- Siouxsie the Banshee
 						coord = { 49.7, 51.3, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
 						timeline = { ADDED_7_2_0 },
+						groups = {
+							objective(1, {	-- 0/1 Talk to Archivist Zubashi
+								provider = { "n", 97485 },	-- Archivist Zubashi <Class Hall Upgrades>
+								coord = { 48.2, 53.4, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
+							}),
+						},
 					}),
 				}),
 				n(SPECIAL, {

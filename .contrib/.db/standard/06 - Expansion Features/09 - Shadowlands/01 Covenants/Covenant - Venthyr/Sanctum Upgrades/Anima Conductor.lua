@@ -70,6 +70,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(63066, {	-- Sanctum Upgrade: Anima Conductor
 									provider = { "n", 172605 },	-- Foreman Flatfinger
 									coord = { 55.4, 27.0, SINFALL_REACHES },
+									groups = {
+										objective(1, {	-- 0/1 Anima Conductor activated
+											provider = { "o", 364984 },	-- Scroll of Dark Empowerment
+											coord = { 51.1, 51.9, SINFALL_DEPTHS },
+										}),
+									},
 								}),
 								q(60721, {	-- The Anima Must Flow
 									sourceQuests = { 63066 },	-- Sanctum Upgrade: Anima Conductor
@@ -106,8 +112,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									-- sourceQuests = { ? },	--
 									provider = { "n", 173038 },	-- John the Reanimator
 									coord = { 71.5, 76.3, REVENDRETH },
+									qi = 182291,	-- Anima Cage (PQI!)
 									groups = {
-										i(182291),	-- Anima Cage (QI!)
+										objective(1, {	-- 0/15 Stoneborn Allies awakened
+											provider = { "n", 173137 },	-- Stoneborn Ally
+										}),
 									},
 								}),
 								q(61733, {	-- Big Bag of Creepers
@@ -115,12 +124,49 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 173127 },	-- Thinman
 									coord = { 71.4, 74.4, REVENDRETH },
 									groups = {
-										i(182583),	-- Mire Creeper (QI!)
+										objective(1, {	-- 0/20 Mire Creepers collected
+											provider = { "n", 173493 },	-- Mire Creeper
+										}),
+										objective(2, {	-- 0/1 Mire Creeper
+											provider = { "i", 182583 },	-- Mire Creeper
+										}),
 									},
 								}),
 								q(61734, {	-- Census of Sins
 									provider = { "n", 173532 },	-- Lady Sinrender
 									coord = { 72.2, 75.8, REVENDRETH },
+									groups = {
+										objective(1, {	-- 0/1 Lost Sinstones inspected
+											providers = {
+												{ "o", 357517 },	-- Tazerath of Seven Seas of Sand
+												{ "o", 357594 },	-- Faedra Ambershade
+												{ "o", 357524 },	-- Archetus the Mad Designer
+												{ "o", 357587 },	-- Shan Bu
+												{ "o", 357593 },	-- Prophet Kheva
+												{ "o", 357591 },	-- Devin
+												{ "o", 357595 },	-- General Dugall
+												{ "o", 357523 },	-- Kil'brek the Consumer
+												{ "o", 357589 },	-- Irmaat
+												{ "o", 357518 },	-- Sentinel Shal'raven
+												{ "o", 357522 },	-- High Priestess Navi DeRolan
+												{ "o", 357592 },	-- Janus the Dragonslayer
+												{ "o", 357590 },	-- Dresh-Khevan
+												{ "o", 357596 },	-- Nal Fizzletongue
+												{ "o", 357598 },	-- Theolen Krastinov
+												{ "o", 357597 },	-- Sharth Voldoun
+											},
+											coords = {
+												{ 70.1, 70.1, REVENDRETH },
+												{ 66.5, 30.9, REVENDRETH },
+												{ 71.7, 61.1, REVENDRETH },
+												{ 55.1, 35.9, REVENDRETH },
+												{ 69.6, 53.4, REVENDRETH },
+												{ 71.4, 36.2, REVENDRETH },
+												{ 78.4, 36.3, REVENDRETH },
+												{ 56.3, 71.2, REVENDRETH },
+											},
+										}),
+									},
 								}),
 								q(61707, {	-- Crumbled Reality
 									provider = { "n", 173036 },	-- Thickman
@@ -133,36 +179,139 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									-- sourceQuests = { ? },	--
 									provider = { "n", 173251 },	-- Edict of Doom: Dredbats
 									coord = { 71.6, 76.9, REVENDRETH },
+									groups = {
+										objective(1, {	-- 0/25 Dredbats slain
+											providers = {
+												{ "n", 156077 },	-- Fiendish Terrorwing
+												{ "n", 157828 },	-- Ruinous Dredbat
+												{ "n", 159079 },	-- Fanged Dredbat
+												{ "n", 161206 },	-- Fanged Dredbat
+												{ "n", 165290 },	-- Harika the Horrid
+												{ "n", 168725 },	-- Lurking Teether
+												{ "n", 156395 },	-- Starving Dredbat
+												{ "n", 158976 },	-- Shrieking Evedweller
+												{ "n", 159080 },	-- Fangling
+												{ "n", 161207 },	-- Fangling
+												{ "n", 168338 },	-- Lurking Dredbat
+												{ "n", 169154 },	-- Famished Fangling
+											},
+										}),
+									},
 								}),
 								q(61848, {	-- Edict of Doom: Sinstone Golems
 									-- sourceQuests = { ? },	--
 									provider = { "n", 173629 },	-- Edict of Doom: Sinstone Golems
 									coord = { 71.6, 76.8, REVENDRETH },
+									groups = {
+										objective(1, {	-- 0/4 Sinstone golems destroyed
+											providers = {
+												{ "n", 159233 },	-- Sinstone Construct
+												{ "n", 162658 },	-- Dark Cathedral
+												{ "n", 164557 },	-- Shard of Halkias
+												{ "n", 169763 },	-- Sinstone Glutton
+												{ "n", 160716 },	-- Sinstone Rampager
+												{ "n", 162659 },	-- Overgrown Stonewalker
+												{ "n", 165408 },	-- Halkias <The Sin-Stained Goliath>
+												{ "n", 170434 },	-- Amalgamation of Sin
+												{ "n", 162481 },	-- Sinstone Hoarder
+												{ "n", 162660 },	-- Sinstone Crusher
+												{ "n", 165706 },	-- Aggregate of Doom
+												{ "n", 171705 },	-- Court Crusher
+											},
+										}),
+									},
 								}),
 								q(61845, {	-- Edict of Doom: Devourers
 									-- sourceQuests = { ? },	--
 									provider = { "n", 173247 },	-- Edict of Doom: Devourers
 									coord = { 71.6, 76.8, REVENDRETH },
+									groups = {
+										objective(1, {	-- 0/20 Devourers slain
+											providers = {
+												{ "n", 155589 },	-- Dread Gorger
+												{ "n", 157869 },	-- Charthox
+												{ "n", 160421 },	-- Devourer Mite
+												{ "n", 160811 },	-- Encroaching Mite
+												{ "n", 165206 },	-- Endlurker
+												{ "n", 166521 },	-- Famu the Infinite
+												{ "n", 171735 },	-- Uninvited Scavenger
+												{ "n", 172812 },	-- Animus Mite
+												{ "n", 156061 },	-- Devourer Mite
+												{ "n", 157892 },	-- Ravaging Devourer
+												{ "n", 160436 },	-- Shackled Gorger
+												{ "n", 160812 },	-- Encroaching Mite
+											},
+										}),
+									},
 								}),
 								q(61732, {	-- Old Habits Never Die
 									provider = { "n", 173042 },	-- Second Talon Shenraa
 									coord = { 72.3, 76.0, REVENDRETH },
+									groups = {
+										objective(1, {	-- 0/10 Hoarded Anima Cage pillaged
+											provider = { "o", 357344 },	-- Hoarded Anima Cage
+											coord = { 66.6, 51.7, REVENDRETH },
+										}),
+									},
 								}),
 								q(61847, {	-- Overdue Purging
 									provider = { "n", 173087 },	-- Ironwing Fraado
 									coord = { 71.4, 76.3, REVENDRETH },
+									groups = {
+										objective(1, {	-- 0/30 Manifestations destroyed
+											providers = {
+												{ "n", 159616 },	-- Burden of Pride
+												{ "n", 160477 },	-- Manifestation of Rage
+												{ "n", 161114 },	-- Expunged Arrogance
+												{ "n", 165176 },	-- Prideful Leecher
+												{ "n", 169502 },	-- Manifestation of Fatigue
+												{ "n", 172818 },	-- Manifestation of Envy
+												{ "n", 160195 },	-- Burden of Pride
+												{ "n", 160521 },	-- Manifestation of Envy
+												{ "n", 163675 },	-- Burden of Pride
+												{ "n", 166685 },	-- Manifestation of Greed
+												{ "n", 169981 },	-- Manifestation of Dread
+												{ "n", 172820 },	-- Manifestation of Pride
+											},
+										}),
+									},
 								}),
 								q(61849, {	-- Take the Bite Out of 'Em
 									provider = { "n", 173630 },	-- Partially-eaten Iger
 									coord = { 71.2, 74.4, REVENDRETH },
 									groups = {
-										i(182692),	-- Venthyr Fang (QI!)
+										objective(1, {	-- 0/40 Venthyr Fang
+											providers = {
+												{ "i", 182692 },	-- Venthyr Fang
+												{ "o", 334362 },	-- Anima Collector
+												{ "o", 357593 },	-- Prophet Kheva
+											},
+											coords = {
+												{ 75.6, 68.9, REVENDRETH },
+												{ 69.6, 53.4, REVENDRETH },
+											},
+										}),
 									},
 								}),
 							})),
 							n(WORLD_QUESTS, {
 								q(60601, {	-- Darkwing Drills
 									isWorldQuest = true,
+									groups = {
+										objective(2, {	-- 0/100% Training progress
+											providers = {
+												{ "n", 169362 },	-- Stone Fiend
+												{ "n", 169364 },	-- Ardent Loyalist
+												{ "n", 169365 },	-- Venerable Denizen
+												{ "n", 169367 },	-- Conscripted Vassal
+												{ "n", 169368 },	-- Stone Legion Lookout
+												{ "n", 169369 },	-- Stone Legion Warden
+												{ "n", 169370 },	-- Merciless Tormentor
+												{ "n", 169371 },	-- Stone Legion Destroyer
+												{ "n", 169372 },	-- Stone Legion Commander
+											},
+										}),
+									},
 								}),
 							}),
 						}),

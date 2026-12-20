@@ -279,6 +279,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_7_0_3 },
 						races = { DWARF },
 						classes = { PALADIN },
+						qi = 9563,	-- Consecrated Rune (PQI!)
 					}),
 					q(24493, {	-- Don't Forget About Us
 						description = "Only available during |cFFFFD700Pack Your Bags|r.",
@@ -371,6 +372,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_4_0_3 },
 						races = { GNOME },
 						classes = { ROGUE },
+						qi = 9558,	-- Encrypted Memorandum (PQI!)
 					}),
 					q(3109, {	-- Encrypted Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
@@ -394,6 +396,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_7_0_3 },
 						races = { DWARF },
 						classes = { ROGUE },
+						qi = 9550,	-- Encrypted Rune (PQI!)
 					}),
 					q(3108, {	-- Etched Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
@@ -417,6 +420,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_7_0_3 },
 						races = { DWARF },
 						classes = { HUNTER },
+						qi = 9566,	-- Etched Rune (PQI!)
 					}),
 					q(24530, {	-- Oh, A Hunter's Life For Me
 						sourceQuest = 3108,	-- Etched Rune
@@ -578,6 +582,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_4_0_3 },
 						races = { GNOME },
 						classes = { MAGE },
+						qi = 9573,	-- Glyphic Memorandum (PQI!)
 					}),
 					q(3110, {	-- Hallowed Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
@@ -601,6 +606,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_7_0_3 },
 						races = { DWARF },
 						classes = { PRIEST },
+						qi = 9556,	-- Hallowed Rune (PQI!)
 					}),
 					q(24469, {	-- Hold the Line!
 						qg = 37081,	-- Joren Ironstock
@@ -851,6 +857,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_4_0_3 },
 						races = { GNOME },
 						classes = { WARRIOR },
+						qi = 9544,	-- Simple Memorandum (PQI!)
 					}),
 					q(3106, {	-- Simple Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
@@ -874,6 +881,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						timeline = { REMOVED_7_0_3 },
 						races = { DWARF },
 						classes = { WARRIOR },
+						qi = 9543,	-- Simple Rune (PQI!)
 					}),
 					q(24531, {	-- Getting Battle-Ready
 						sourceQuest = 3106,	-- Simple Rune
@@ -988,6 +996,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 							-- #endif
 						},
 						classes = { WARLOCK },
+						qi = 9577,	-- Tainted Rune (PQI!)
 					}),
 					q(26904, {	-- Harnessing the Flames
 						sourceQuest = 3115,	-- Tainted Memorandum
@@ -1344,6 +1353,10 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 								isDaily = true,
 								-- CRIEVE NOTE: Not sure if there's a source achievement or quest required to do first.
 								groups = {
+									objective(1, {	-- 0/1 Defeat Bert
+										provider = { "n", 124617 },	-- Environeer Bert <Leprous Pet Tamer>
+										coord = { 43.0, 73.6, DUN_MOROGH },
+									}),
 									i(151638, {	-- Leprous Sack of Pet Supplies
 										i(151645),	-- Dibbler (PET!)
 									}),
@@ -2392,10 +2405,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(417, {	-- A Pilot's Revenge
 				sourceQuest = 419,	-- The Lost Pilot
-				providers = {
-					{ "o", 2059 },	-- A Dwarven Corpse
-					{ "i", 3117 },	-- Hildelve's Journal (PQI!)
-				},
+				provider = { "o", 2059 },	-- A Dwarven Corpse
+				qi = 3117,	-- Hildelve's Journal (PQI!)
 				coord = { 79.7, 36.2, DUN_MOROGH },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2412,10 +2423,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(26855, {	-- A Pilot's Revenge
 				sourceQuest = 26854,	-- The Lost Pilot
-				providers = {
-					{ "o", 2059 },	-- A Dwarven Corpse
-					{ "i", 3117 },	-- Hildelve's Journal (PQI!)
-				},
+				provider = { "o", 2059 },	-- A Dwarven Corpse
+				qi = 3117,	-- Hildelve's Journal (PQI!)
 				coord = { 87.6, 50.2, DUN_MOROGH },
 				timeline = { ADDED_4_0_3 },
 				maps = { LOCH_MODAN },
@@ -2461,21 +2470,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						provider = { "i", 60496 },	-- Tender Boar Ribs (QI!)
 						cr = 1125,	-- Crag Boar
 					}),
-					-- #else
-					objective(1, {	-- 0/6 Crag Boar Rib
-						provider = { "i", 2886 },	-- Tender Boar Ribs
-						crs = {
-							1125,	-- Crag Boar
-							1126,	-- Large Crag Boar
-							1127,	-- Elder Crag Boar
-							1689,	-- Scarred Crag Boar
-						},
-					}),
 					-- #endif
-					objective(2, {	-- 0/1 Rhapsody Malt
-						provider = { "i", 2894 },	-- Rhapsody Malt
-						cr = 1247,	-- Crag Boar
-					}),
 					i(2888),	-- Beer Basted Boar Ribs
 					i(2889),	-- Recipe: Beer Basted Boar Ribs (RECIPE!)
 				},
@@ -2497,10 +2492,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						groups = {
 							q(311, {	-- Return to Marleth
 								sourceQuest = 310,	-- Bitter Rivals
-								providers = {
-									{ "o",  270 },	-- Unguarded Thunder Ale Barrel
-									{ "i", 2666 },	-- Barrel of Thunder Ale (QI!)
-								},
+								provider = { "o", 270 },	-- Unguarded Thunder Ale Barrel
+								qi = 2666,	-- Barrel of Thunder Ale (PQI!)
 								coord = { 47.7, 52.7, DUN_MOROGH },
 								races = ALLIANCE_ONLY,
 								lvl = 2,
@@ -2941,7 +2934,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(14084, {	-- Learn to Ride in Dun Morogh
 				description = "The pamphlet that starts this quest is sent to Gnomes in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46878 },	-- Riding Training Pamphlet (QS!)
+				qs = 46878,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 				races = { GNOME },
 				lockCriteria = { 1,
@@ -2955,7 +2948,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(14083, {	-- Learn to Ride in Dun Morogh
 				description = "The pamphlet that starts this quest is sent to Dwarves in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46877 },	-- Riding Training Pamphlet (QS!)
+				qs = 46877,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 				races = { DWARF },
 				lockCriteria = { 1,
@@ -3296,15 +3289,6 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				races = ALLIANCE_ONLY,
 				lvl = 2,
 				groups = {
-					objective(1, {	-- 0/4 Chunk of Boar Meat
-						provider = { "i", 769 },	-- Chunk of Boar Meat
-						crs = {
-							1125,	-- Crag Boar
-							1126,	-- Large Crag Boar
-							1127,	-- Elder Crag Boar
-							1689,	-- Scarred Crag Boar
-						},
-					}),
 					objective(2, {	-- 0/2 Thick Bear Fur
 						provider = { "i", 6952 },	-- Thick Bear Fur (QI!)
 						crs = {

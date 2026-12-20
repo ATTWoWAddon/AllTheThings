@@ -20,7 +20,17 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 36.8, 50.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(156515),	-- Lucille's Sewing Kit (QI!)
+					objective(1, {	-- 0/6 Candle lit
+						provider = { "o", 278378 },	-- Candle
+						coord = { 36.9, 50.0, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Lucille's Sewing Kit
+						providers = {
+							{ "i", 156515 },	-- Lucille's Sewing Kit
+							{ "o", 279388 },	-- Lucille's Pack
+						},
+						coord = { 36.9, 50.1, DRUSTVAR },
+					}),
 				},
 			}),
 			q(50327, {	-- A Little 'Pick Me Up'
@@ -38,6 +48,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 34.6, 30.71, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- May be available earlier; needs confirmation.
+				groups = {
+					objective(1, {	-- 0/8 Miners rescued
+						provider = { "n", 132377 },	-- Bleak Hills Miner
+						coord = { 35.6, 31.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50903, {	-- A Missing Master
 				sourceQuests = { 49939 },	-- So Long, Sister
@@ -58,6 +74,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 70.0, 42.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Lucille untied
+						provider = { "n", 125380 },	-- Lucille Waycrest
+						coord = { 70.0, 42.8, DRUSTVAR },
+					}),
 					i(155126),	-- Reade's Waraxe
 					i(155152),	-- Witchrend Greatsword
 					i(155148),	-- Silverwood Spire
@@ -77,7 +97,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 136234 },	-- Cesi Loosecannon
 				coord = { 22.8, 46.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
-				qi = 159143,	-- Tranquil Charm (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Tranquil Charm
+						provider = { "i", 159143 },	-- Tranquil Charm
+					}),
+				},
 			}),
 			q(50175, {	-- An Eight-Legged Curse
 				sourceQuests = { 50149 },	-- A Weather Eye
@@ -85,11 +109,37 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 34.6, 30.71, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- May be available earlier; needs confirmation.
+				groups = {
+					objective(1, {	-- 0/20 Bilefang spiders slain
+						providers = {
+							{ "n", 132317 },	-- Bilefang Hunter
+							{ "n", 132318 },	-- Bilefang Skitterer
+							{ "n", 132399 },	-- Bilefang Skitterer
+						},
+						coords = {
+							{ 36.6, 32.0, DRUSTVAR },
+							{ 33.8, 30.0, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(53463, {	-- An Eight-Legged Curse
 				provider = { "n", 143871 },	-- Foreman Cogbutton
 				coord = { 34.6, 30.6, DRUSTVAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Bilefang spiders slain
+						providers = {
+							{ "n", 132317 },	-- Bilefang Hunter
+							{ "n", 132318 },	-- Bilefang Skitterer
+							{ "n", 132399 },	-- Bilefang Skitterer
+						},
+						coords = {
+							{ 36.6, 32.0, DRUSTVAR },
+							{ 33.8, 30.0, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(49807, {	-- A New Order
 				sourceQuests = {
@@ -102,7 +152,18 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 36.8, 50.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(156532),	-- Inquisitor's Regalia (QI!)
+					objective(1, {	-- 0/5 Recruits inducted
+						providers = {
+							{ "n", 131103 },	-- Captain Joan Cleardawn <Waycrest Guard>
+							{ "n", 131111 },	-- Lieutenant Sterntide <Waycrest Guard>
+							{ "n", 122110 },	-- Falconer Notley <Waycrest Guard>
+							{ "n", 122112 },	-- Ensign Yorrick <Waycrest Guard>
+							{ "n", 122115 },	-- Ensign Mace <Waycrest Guard>
+						},
+					}),
+					objective(2, {	-- 0/1 Lucille's orders issued
+						provider = { "i", 156532 },	-- Inquisitor's Regalia
+					}),
 					azeriteItem(155107),	-- Banisher Cowl
 					azeriteItem(155104),	-- Waycrest Militia Helmet
 					azeriteItem(160888),	-- Banisher Jerkin
@@ -131,7 +192,17 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 31.4, 30.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(156853),	-- Battered Hand Cannon (QI!)
+					objective(1, {	-- 0/1 Speak with Angus Ballaster
+						provider = { "n", 132193 },	-- Angus Ballaster <Blacksmith>
+						coord = { 24.4, 37.0, DRUSTVAR },
+					}),
+					objective(5, {	-- 0/1 Battered Hand Cannon
+						providers = {
+							{ "i", 156853 },	-- Battered Hand Cannon
+							{ "o", 281137 },	-- Assorted Salvage
+						},
+						coord = { 31.9, 29.7, DRUSTVAR },
+					}),
 				},
 			}),
 			q(50450, {	-- An Offensive Harvest
@@ -140,7 +211,16 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 27.0, 25.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(157807),	-- Aromatic Onion (QI!)
+					objective(1, {	-- 0/7 Aromatic Onion
+						providers = {
+							{ "i", 157807 },	-- Aromatic Onion
+							{ "o", 281379 },	-- Aromatic Onion
+						},
+						coords = {
+							{ 27.3, 24.6, DRUSTVAR },
+							{ 27.3, 25.7, DRUSTVAR },
+						},
+					}),
 				},
 			}),
 			q(48113, {	-- A Pungent Solution
@@ -149,7 +229,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 70.0, 42.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(272769, {	-- Onion
+					objective(1, {	-- 0/1 Juicy Onion
+						providers = {
+							{ "i", 151934 },	-- Juicy Onion
+							{ "o", 272769 },	-- Onion
+						},
 						coords = {
 							{ 65.4, 42.4, DRUSTVAR },
 							{ 65.4, 42.5, DRUSTVAR },
@@ -158,14 +242,13 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 							{ 66.5, 42.5, DRUSTVAR },
 							{ 66.6, 42.1, DRUSTVAR },
 						},
-						groups = { i(151934) },	-- Juicy Onion (QI!)
 					}),
 				},
 			}),
 			q(48522, {	-- A Revealing Missive
 				description = "This quest appears to drop from whichever Sister you kill last.",
 				sourceQuests = { 48520 },	-- The Three Sisters
-				provider = { "i", 152587 },	-- Levae's Missive (QS!)
+				qs = 152587,	-- Levae's Missive (QS!)
 				races = ALLIANCE_ONLY,
 				crs = {
 					126144,	-- Sister Ashwell
@@ -185,6 +268,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 20.8, 46.0, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(2, {	-- 0/1 Century Sauce
+						provider = { "i", 159678 },	-- Century Sauce
+					}),
+				},
 			}),
 			q(48941, {	-- A Slight Detour
 				sourceQuests = { 49259 },	-- And Justice For All
@@ -197,6 +285,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 131636 },	-- Marshal Everit Reade
 				coord = { 31.36, 30.31, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Angus Ballaster found
+						provider = { "n", 132193 },	-- Angus Ballaster <Blacksmith>
+						coord = { 24.4, 37.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50454, {	-- A Traitor's Death
 				sourceQuests = { 50453 },	-- Barrier Buster (must be ON quest to pick up this one)
@@ -204,6 +298,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 31.3, 30.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Captain Goodspeed slain
+						provider = { "n", 133841 },	-- Captain Goodspeed
+						coord = { 29.0, 19.2, DRUSTVAR },
+					}),
 					i(158599),	-- Wickerwoven Grips
 					i(158600),	-- Banisher Handwraps
 					i(158601),	-- Crone-Seeker's Handguards
@@ -219,6 +317,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 131448 },	-- Warren Ashton
 				coord = { 25.2, 67.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Warren Ashton
+						provider = { "n", 131448 },	-- Warren Ashton <Master Alchemist>
+						coord = { 25.2, 67.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50149, {	-- A Weather Eye
 				sourceQuests = { 50003 },	-- The First Watch
@@ -226,13 +330,21 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 31.2, 29.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(156855),	-- Falconer's Whistle (QI!)
+					objective(1, {	-- 0/1 Falconer's Whistle
+						provider = { "i", 156855 },	-- Falconer's Whistle
+					}),
 				},
 			}),
 			q(53462, {	-- All Wrapped Up
 				provider = { "n", 143871 },
 				coord = { 34.6, 30.6, DRUSTVAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Miners rescued
+						provider = { "n", 132377 },	-- Bleak Hills Miner
+						coord = { 35.6, 31.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50453, {	-- Barrier Buster
 				sourceQuests = { 50446 },	-- Witchrending
@@ -240,7 +352,18 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 31.7, 29.5, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(157800),	-- Blasting Powder (QI!)
+					objective(1, {	-- 0/5 Blasting Powder
+						providers = {
+							{ "i", 157800 },	-- Blasting Powder
+							{ "o", 281387 },	-- Blasting Powder
+						},
+						coords = {
+							{ 29.0, 19.1, DRUSTVAR },
+							{ 29.2, 21.1, DRUSTVAR },
+							{ 29.3, 22.6, DRUSTVAR },
+							{ 29.5, 20.1, DRUSTVAR },
+						},
+					}),
 				},
 			}),
 			q(47947, {	-- Big Bad Wolves
@@ -248,6 +371,15 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 124786 },	-- Thomas Staughton
 				coord = { 63.2, 27.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Spellbound beasts slain
+						providers = {
+							{ "n", 124814 },	-- Hexed Howler
+							{ "n", 128513 },	-- Animated Guardian
+						},
+						coord = { 63.4, 30.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48883, {	-- Big Gulls Won't Die
 				sourceQuests = { 48880, 48904 },	-- Mean Gulls & Take the Bait
@@ -255,6 +387,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 71.7, 50.4, DRUSTVAR },
 				-- May also require "The Reel Deal;" needs confirmation.
 				groups = {
+					objective(1, {	-- 0/1 Brinebeak slain
+						provider = { "n", 127553 },	-- Brinebeak
+						coord = { 71.4, 49.2, DRUSTVAR },
+					}),
 					i(155459),	-- Anglin' Art's Sandals
 					i(155468),	-- Anglin' Art's Treads
 					i(155476),	-- Anglin' Art's Waders
@@ -267,6 +403,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 133101 },	-- Samantha Sweet
 				coord = { 21.1, 55.0, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(6, {	-- 0/1 Return Samantha's gear
+						provider = { "n", 133101 },	-- Samantha Sweet
+						coord = { 21.2, 55.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50761, {	-- Blood in the Chapel
 				sourceQuests = { 50760 },	-- From This Day Forward
@@ -274,6 +416,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 23.2, 12.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/10 Red Hand Assassin slain
+						provider = { "n", 134926 },	-- Red Hand Assassin
+						coord = { 23.2, 12.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(52075, {	-- Boned
 				sourceQuests = { 52074 },	-- Deliverance
@@ -281,6 +429,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 61.9, 59.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/8 Vengeful Bones slain
+						provider = { "n", 128703 },	-- Vengeful Bones
+						coord = { 59.4, 66.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50238, {	-- Bramblethorn
 				sourceQuests = { 49939 },	-- So Long, Sister
@@ -289,7 +443,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
-					i(156830),	-- Lord Sharptooth (QI!)
+					objective(1, {	-- 0/1 Lord Sharptooth
+						provider = { "i", 156830 },	-- Lord Sharptooth
+						coord = { 24.8, 68.6, DRUSTVAR },
+						cr = 132734,	-- Bramblethorn
+					}),
 				},
 			}),
 			q(50001, {	-- Breaking Hag
@@ -297,6 +455,18 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 131879 },	-- Inquisitor Cleardawn
 				coord = { 26.9, 65.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Briarwood Monsters slain
+						providers = {
+							{ "n", 131372 },	-- Briarwood Hound
+							{ "n", 131388 },	-- Briarwood Subjugator
+							{ "n", 133036 },	-- Briarwood Sentry
+							{ "n", 131373 },	-- Briarwood Invader
+							{ "n", 131883 },	-- Briarwood Invader
+							{ "n", 135486 },	-- Briarwood Evoker
+						},
+					}),
+				},
 			}),
 			q(50457, {	-- Break on Through
 				sourceQuests = { 50453 },	-- Barrier Buster
@@ -328,7 +498,9 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 45.2, 45.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(162526),	-- Drust Runestone (QI!)
+					objective(1, {	-- 0/6 Drust Runestone
+						provider = { "i", 162526 },	-- Drust Runestone
+					}),
 				},
 			}),
 			q(49803, {	-- Changing of the Guard
@@ -336,6 +508,28 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 129643 },	-- Marshal Everit Reade
 				coord = { 36.9, 50.0, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Captain Cleardawn recruited
+						provider = { "n", 131103 },	-- Captain Joan Cleardawn <Waycrest Guard>
+						coord = { 36.8, 50.0, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Ensign Yorrick recruited
+						provider = { "n", 122112 },	-- Ensign Yorrick <Waycrest Guard>
+						coord = { 36.8, 50.0, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Lieutenant Sterntide recruited
+						provider = { "n", 131111 },	-- Lieutenant Sterntide <Waycrest Guard>
+						coord = { 36.8, 50.0, DRUSTVAR },
+					}),
+					objective(4, {	-- 0/1 Ensign Mace recruited
+						provider = { "n", 122115 },	-- Ensign Mace <Waycrest Guard>
+						coord = { 36.8, 50.0, DRUSTVAR },
+					}),
+					objective(5, {	-- 0/1 Falconer Notley recruited
+						provider = { "n", 122110 },	-- Falconer Notley <Waycrest Guard>
+						coord = { 36.8, 50.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48683, {	-- Changing Seasons
 				sourceQuests = { 48682 },	-- A Simple Sacrifice
@@ -343,6 +537,19 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 56.5, 23.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Follow Edwin
+						providers = {
+							{ "n", 126979 },	-- Edwin Maldus
+							{ "n", 127418 },	-- Edwin Maldus
+						},
+						coords = {
+							{ 59.4, 22.0, DRUSTVAR },
+							{ 56.4, 24.0, DRUSTVAR },
+						},
+					}),
+					objective(2, {	-- 0/1 Wicker Man burned
+						provider = { "n", 127292 },	-- Wicker Man
+					}),
 					i(158592),	-- Wickerwood Torch
 					i(158594),	-- Barbthorn Bulwark
 					i(158615),	-- Wickerwoven Belt
@@ -356,8 +563,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "o", 273814 },	-- Bladed Charm
 				coord = { 70.0, 62.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				qi = 152590,	-- Wicker Charm (PQI!)
 				groups = {
-					i(152590),	-- Wicker Charm (QI!)
+					objective(1, {	-- 0/1 Dormant Ravager controlled
+						provider = { "n", 130606 },	-- Dormant Ravager
+						coord = { 70.0, 63.0, DRUSTVAR },
+					}),
 				},
 			}),
 			q(49295, {	-- Clear-Cutting
@@ -365,12 +576,27 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 126310 },	-- Evelyn Pare
 				coord = { 70.0, 60.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Curseformed Familiar slain
+						provider = { "n", 126151 },	-- Curseformed Familiar
+						coord = { 69.4, 60.4, DRUSTVAR },
+					}),
+				},
 			}),
 			q(49898, {	-- Clear Victory
 				sourceQuests = { 49807 },	-- A New Order
 				provider = { "n", 135085 },	-- Captain Lilian Nottley
 				coord = { 39.7, 57.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Drust Skeletons slain
+						providers = {
+							{ "n", 130849 },	-- Fallen Defender
+							{ "n", 137758 },	-- Drust Evoker
+						},
+						coord = { 39.6, 57.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50445, {	-- Controlling the Situation
 				sourceQuests = { 50370 },	-- Deeper Into the Woods
@@ -378,7 +604,18 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 24.5, 56.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(157821),	-- Control Charm (QI!)
+					objective(1, {	-- 0/5 Control Charm
+						providers = {
+							{ "i", 157821 },	-- Control Charm
+							{ "o", 298459 },	-- Heartsbane Scroll
+							{ "o", 298555 },	-- Wicker Charm
+						},
+						coords = {
+							{ 57.6, 30.0, DRUSTVAR },
+							{ 24.7, 50.7, DRUSTVAR },
+						},
+						cr = 137587,	-- Haunted Servitor
+					}),
 					i(158557),	-- Heartsbane Charm
 				},
 			}),
@@ -397,6 +634,19 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 126310 },	-- Evelyn Pare
 				coord = { 70.0, 60.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/25 Heartsbane minions slain
+						providers = {
+							{ "n", 126410 },	-- Heartsbane Acolyte
+							{ "n", 129059 },	-- Curseformed Servitor
+							{ "n", 131669 },	-- Jagged Hound
+							{ "n", 137851 },	-- Blighted Essence
+							{ "n", 129058 },	-- Curseformed Thrasher
+							{ "n", 129656 },	-- Thornhound
+							{ "n", 137850 },	-- Blighted Fiend
+						},
+					}),
+				},
 			}),
 			q(47950, {	-- Cured Ham
 				sourceQuests = { 47949 },	-- That's Not My Fetish
@@ -405,8 +655,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- May have additional source quests; needs confirmation.
 				groups = {
-					i(151793),	-- Pig Fetish (QI!)
-					i(153432),	-- Pig Fetish (QI!)
+					objective(1, {	-- 0/1 Pig Effigy burned
+						provider = { "i", 153432 },	-- Pig Fetish
+					}),
+					objective(2, {	-- 0/1 Pig Fetish
+						provider = { "i", 151793 },	-- Pig Fetish
+					}),
 				},
 			}),
 			q(50092, {	-- Curiously Strong
@@ -415,6 +669,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 25.3, 67.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/20 Fires extinguished
+						providers = {
+							{ "n", 132696 },	-- Small Fire
+							{ "n", 132719 },	-- Large Fire
+						},
+					}),
 					i(156828),	-- Frost Potion (QI!)
 				},
 			}),
@@ -424,6 +684,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 20.8, 46.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Gary Cofferdam slain
+						provider = { "n", 136294 },	-- Gary Cofferdam <Irontide Raiders>
+						coord = { 21.4, 43.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50370, {	-- Deeper Into the Woods
 				sourceQuests = { 50327 },	-- A Little 'Pick Me Up'
@@ -448,7 +714,20 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- May be available earlier; needs confirmation.
 				groups = {
-					i(156663),	-- Quality Salvage (QI!)
+					objective(1, {	-- 0/10 Quality Salvage
+						providers = {
+							{ "i", 156663 },	-- Quality Salvage
+							{ "o", 281103 },	-- Quality Salvage
+							{ "o", 281104 },	-- Quality Salvage
+							{ "o", 281105 },	-- Quality Salvage
+						},
+						coords = {
+							{ 25.9, 36.4, DRUSTVAR },
+							{ 25.3, 36.7, DRUSTVAR },
+							{ 24.5, 35.9, DRUSTVAR },
+						},
+						cr = 131530,	-- Hexthralled Guardsman
+					}),
 				},
 			}),
 			q(48963, {	-- Diversionary Tactics
@@ -460,6 +739,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 44.7, 28.5, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- May only require "Yeti to Rumble;" needs confirmation.
+				groups = {
+					objective(1, {	-- 0/1 Frostmange slain
+						provider = { "n", 127794 },	-- Frostmange
+						coord = { 45.2, 28.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(49890, {	-- Drustfall
 				sourceQuests = {
@@ -471,6 +756,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Awarded "Clear Victory" criteria. Presumably this should be awarded by the "Clear Victory" quest, but "Drustfall" must also be required for the criteria.
 				groups = {
+					objective(2, {	-- 0/1 Runekeeper Construct slain
+						provider = { "n", 130946 },	-- Runekeeper Construct
+						coord = { 40.4, 62.6, DRUSTVAR },
+					}),
 					i(158581),	-- Shimmering Quicksilver Drape
 					i(155573),	-- Rowanwood Loop
 				},
@@ -480,6 +769,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 133839 },	-- Harris Hocking
 				coord = { 27.0, 25.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Scavenging Boar slain
+						provider = { "n", 133822 },	-- Scavenging Boar
+						coord = { 27.8, 25.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(52149, {	-- Everburning
 				sourceQuests = {
@@ -490,7 +785,13 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 36.8, 50.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(161247),	-- Marshal's Regalia (QI!)
+					objective(1, {	-- 0/1 Speak to Lucille to begin ceremony
+						provider = { "n", 129642 },	-- Lucille Waycrest
+						coord = { 36.8, 50.0, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Present Regalia
+						provider = { "i", 161247 },	-- Marshal's Regalia
+					}),
 				},
 			}),
 			q(51001, {	-- Every Day I'm Smugglin'
@@ -499,6 +800,20 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 20.9, 43.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/5 Smuggled Goods
+						providers = {
+							{ "i", 159680 },	-- Smuggled Goods
+							{ "o", 287160 },	-- Smuggled Goods
+						},
+						coords = {
+							{ 17.2, 45.9, DRUSTVAR },
+							{ 18.4, 45.4, DRUSTVAR },
+							{ 18.8, 46.5, DRUSTVAR },
+							{ 18.9, 47.7, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(50063, {	-- Fighting with Fire
 				sourceQuests = { 50036 },	-- A Weapon of Old
@@ -506,8 +821,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 25.2, 67.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Awarded "Fighting with Fire" criteria.
+				qi = 156710,	-- Liquid Fire Flask (PQI!)
 				groups = {
-					i(156710),	-- Liquid Fire Flask (QI!)
+					objective(1, {	-- 0/3 Briarwood Bulwark slain
+						provider = { "n", 133072 },	-- Briarwood Bulwark
+						coord = { 24.2, 66.2, DRUSTVAR },
+					}),
 					i(155162),	-- Band of Wortcunning
 					i(155159),	-- Waycrest Inquisitor's Cloak
 				},
@@ -524,6 +843,18 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 125093 },	-- Fallhaven Villager
 				coord = { 60.8, 30.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Enthralled Wildlife slain
+						providers = {
+							{ "n", 124885 },	-- Bewitched Darkmaw
+							{ "n", 124890 },	-- Ensorcelled Bonepicker
+						},
+						coords = {
+							{ 58.8, 29.8, DRUSTVAR },
+							{ 59.4, 28.2, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(48947, {	-- Gol Koval
 				sourceQuests = { 49259 },	-- And Justice For All
@@ -539,6 +870,15 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 33.4, 65.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Greenstalker slain
+						providers = {
+							{ "n", 135868 },	-- Greenstalker
+							{ "n", 135869 },	-- Greenstalker
+						},
+						coord = { 34.4, 61.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48165, {	-- Harmful If Swallowed
 				sourceQuests = { 48111 },	-- Trial by Superstition
@@ -546,7 +886,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 70.0, 42.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(151935),	-- Intact Venom Gland (QI!)
+					objective(1, {	-- 0/5 Intact Venom Gland
+						provider = { "i", 151935 },	-- Intact Venom Gland
+						coord = { 69.8, 39.8, DRUSTVAR },
+						cr = 125452,	-- Shallows Saurolisk
+					}),
 				},
 			}),
 			q(52485, {	-- Hatred's Focus
@@ -555,7 +899,15 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 45.2, 45.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(162527),	-- Korvash's Skull (QI!)
+					objective(1, {	-- 0/1 Unearth Korvash's Bones
+						provider = { "o", 294027 },	-- Korvash's Bones
+						coord = { 39.3, 65.4, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Korvash's Skull
+						provider = { "i", 162527 },	-- Korvash's Skull
+						coord = { 39.2, 65.4, DRUSTVAR },
+						cr = 142097,	-- Korvash
+					}),
 				},
 			}),
 			q(50585, {	-- Hexecutioner
@@ -563,6 +915,22 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 131636 },	-- Marshal Everit Reade
 				coord = { 31.0, 20.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/13 Heartsbane witches slain
+						providers = {
+							{ "n", 134237 },	-- Heartsbane Disciple
+							{ "n", 134239 },	-- Coven Hexcaller
+							{ "n", 134240 },	-- Coven Headmistress
+							{ "n", 134310 },	-- Heartsbane Disciple
+						},
+						coords = {
+							{ 31.0, 16.8, DRUSTVAR },
+							{ 30.4, 17.6, DRUSTVAR },
+							{ 35.6, 11.8, DRUSTVAR },
+							{ 32.6, 19.8, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(50456, {	-- Hexed Hatchlings
 				sourceQuests = { 50446 },	-- Witchrending
@@ -571,14 +939,22 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- May be available earlier; needs confirmation.
 				-- Not required for "Drust Do It."
+				qi = 157845,	-- Falconer's Whistle (PQI!)
 				groups = {
-					i(157845),	-- Falconer's Whistle (QI!)
+					objective(1, {	-- 0/7 Wicker Charms destroyed
+						provider = { "n", 134051 },	-- Wicker Charm
+					}),
 				},
 			}),
 			q(49806, {	-- Hidden Dealings
 				sourceQuests = { 49804 },	-- Sharp Thinking
 				qs = 156517,	-- Hastily Drawn Map (QS!)
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Sister Littlefield slain
+						provider = { "n", 131364 },	-- Sister Littlefield <Heartsbane Coven>
+					}),
+				},
 			}),
 			q(50177, {	-- Hold the Barricade!
 				sourceQuests = {
@@ -589,6 +965,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 25.7, 70.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Inquisitor Cleardawn
+						provider = { "n", 131879 },	-- Inquisitor Cleardawn <Order of Embers>
+						coord = { 25.8, 70.2, DRUSTVAR },
+					}),
 					i(160202),	-- Banisher Bands
 					i(158624),	-- Banisher Strap
 					i(160203),	-- Crone-Seeker's Bands
@@ -613,6 +993,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 129983 },	-- Inquisitor Cleardawn
 				coord = { 40.2, 56.4, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Weary Spirit released
+						provider = { "n", 135055 },	-- Weary Spirit
+						coord = { 38.4, 59.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48519, {	-- Hope They Can't Swim
 				sourceQuests = {
@@ -638,21 +1024,23 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			}),
 			q(51134, {	-- If Bones Could Talk
 				sourceQuests = { 48941 },	-- A Slight Detour
-				provider = { "i", 159748 },	-- Rune-Etched Bone (QS!)
+				qs = 159748,	-- Rune-Etched Bone (QS!)
 				races = ALLIANCE_ONLY,
 				-- Needs confirmation	-- the quest didn't auto-pop and I didn't notice the item in my bags until later. This source is based on a wowhead comment.
 				-- Not required for "Drust Do It."
 				groups = {
-					i(159746),	-- Pristine Rune-Etched Bone (QI!)
+					objective(1, {	-- 0/1 Pristine Rune-Etched Bone
+						provider = { "i", 159746 },	-- Pristine Rune-Etched Bone
+						coord = { 45.4, 30.0, DRUSTVAR },
+						cr = 136490,	-- Awakened Dead
+					}),
 				},
 			}),
 			q(48882, {	-- I Like Fish Guts and I Cannot Lie
 				sourceQuests = { 48880 },	-- Mean Gulls (must be ON quest for this one to appear)
 				provider = { "o", 276513 },	-- Intact Mudfish
 				coord = { 70.7, 50.8, DRUSTVAR },
-				groups = {
-					i(152845),	-- Mudfish Innards (QI!)
-				},
+				qi = 152845,	-- Mudfish Innards (PQI!)
 			}),
 			q(49805, {	-- Implements of Ill Intent
 				sourceQuests = { 49443 },	-- A Lesson in Witch Hunting
@@ -677,12 +1065,24 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 133098 },	-- Inquisitor Cleardawn
 				coord = { 24.5, 56.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Gorak Tul slain
+						provider = { "n", 134004 },	-- Gorak Tul <Lord of the Blighted Lands>
+						coord = { 27.4, 59.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(52487, {	-- Into Darkness
 				sourceQuests = { 52486 },	-- Waycrest Manor: Draining the Heartsbane
 				provider = { "n", 129642 },	-- Lucille Waycrest
 				coord = { 36.9, 50.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Meet with Katherine
+						provider = { "n", 141785 },	-- Katherine Proudmoore
+						coord = { 44.8, 62.6, BORALUS },
+					}),
+				},
 			}),
 			q(50172, {	-- Into the Crimsonwood
 				sourceQuests = { 50063 },	-- Fighting with Fire
@@ -708,7 +1108,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- May be available earlier; needs confirmation.
 				-- Not required for "Drust Do It."
 				groups = {
-					o(281326, {	-- Falcon Cage
+					objective(2, {	-- 0/5 Falconer's Key
+						providers = {
+							{ "i", 157840 },	-- Falconer's Key
+							{ "o", 281326 },	-- Falcon Cage
+						},
 						coords = {
 							{ 31.8, 25.5, DRUSTVAR },
 							{ 31.9, 24.2, DRUSTVAR },
@@ -716,7 +1120,6 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 							{ 31.4, 24.2, DRUSTVAR },
 							{ 31.3, 24.8, DRUSTVAR },
 						},
-						groups = { i(157840) },	-- Falconer's Key (QI!)
 					}),
 				},
 			}),
@@ -748,6 +1151,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 59.8, 48.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Sister Westwood slain
+						provider = { "n", 126245 },	-- Sister Westwood
+						coord = { 59.0, 50.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50967, {	-- Lost in the Woods
 				sourceQuests = { 48622 },	-- The Vanishing Lord
@@ -763,30 +1172,95 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 24.5, 56.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Matron Elsbeth Garrick slain
+						providers = {
+							{ "n", 133103 },	-- Matron Elsbeth Garrick
+							{ "n", 137593 },	-- Matron Elsbeth Garrick
+						},
+						coord = { 19.6, 53.6, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Matron Stefania Denholm slain
+						providers = {
+							{ "n", 137594 },	-- Matron Stefania Denholm
+							{ "n", 137595 },	-- Matron Stefania Denholm
+						},
+						coord = { 19.6, 53.6, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Matron Wilona Blackwood slain
+						providers = {
+							{ "n", 137596 },	-- Matron Wilona Blackwood
+							{ "n", 137597 },	-- Matron Wilona Blackwood
+						},
+						coord = { 19.6, 53.6, DRUSTVAR },
+					}),
 					i(158175),	-- Weakening Potion (QI!)
 				},
 			}),
 			q(48880, {	-- Mean Gulls
 				provider = { "n", 127558 },	-- Art Hughie
 				coord = { 71.7, 50.4, DRUSTVAR },
+				groups = {
+					objective(1, {	-- 0/10 Ravenous Gull slain
+						provider = { "n", 127530 },	-- Ravenous Gull
+						coord = { 71.0, 52.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48792, {	-- Menace to Society
 				sourceQuests = { 48948 },	-- The North Pass Caverns
 				provider = { "n", 127015 },	-- Thaddeus "Gramps" Rifthold
 				coord = { 53.9, 27.0, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Bonegnasher trogg slain
+						providers = {
+							{ "n", 127092 },	-- Bonegnasher Skullcrusher
+							{ "n", 127127 },	-- Bonegnasher Earthcaller
+						},
+						coords = {
+							{ 52.0, 24.0, DRUSTVAR },
+							{ 51.6, 22.0, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(48679, {	-- Mind the Hives
 				sourceQuests = { 48678 },	-- Questionable Offerings
 				provider = { "n", 127080 },	-- Lord Autumnvale
 				coord = { 59.4, 21.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Save Edwin
+						providers = {
+							{ "n", 126979 },	-- Edwin Maldus
+							{ "n", 127418 },	-- Edwin Maldus
+						},
+						coords = {
+							{ 59.4, 22.0, DRUSTVAR },
+							{ 56.4, 24.0, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(48804, {	-- Mistakes Were Made
 				sourceQuests = { 48793 },	-- The Adventurer's Society
 				provider = { "n", 127157 },	-- Marcus Howlingdale
 				coord = { 51.4, 23.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Jonathan Presterby saved
+						provider = { "n", 127158 },	-- Jonathan "Johnny" Presterby <Adventurer's Society>
+						coord = { 52.6, 21.0, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Amelia Tidecrest saved
+						provider = { "n", 127159 },	-- Amelia Tidecrest <Adventurer's Society>
+						coord = { 51.6, 21.4, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Euphemia Batten-Chase saved
+						provider = { "n", 127160 },	-- Euphemia Batten-Chase <Adventurer's Society>
+						coord = { 50.6, 22.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(52483, {	-- Nightmare Catcher
 				sourceQuests = { 52482 },	-- The Old Bear
@@ -794,8 +1268,20 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 45.2, 45.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(162525),	-- Ancient Sinew (QI!)
-					i(162524),	-- Intact Drust Bone (QI!)
+					objective(1, {	-- 0/4 Intact Drust Bone
+						provider = { "i", 162524 },	-- Intact Drust Bone
+						crs = {
+							130849,	-- Fallen Defender
+							137758,	-- Drust Evoker
+						},
+					}),
+					objective(2, {	-- 0/9 Ancient Sinew
+						provider = { "i", 162525 },	-- Ancient Sinew
+						crs = {
+							130849,	-- Fallen Defender
+							137758,	-- Drust Evoker
+						},
+					}),
 				},
 			}),
 			q(50306, {	-- Odds and Ends
@@ -804,8 +1290,28 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 20.6, 57.4, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(156951),	-- Bag of Reagents (QI!)
-					i(156950),	-- Organic Matter Sample (QI!)
+					objective(1, {	-- 0/4 Organic Matter Sample
+						providers = {
+							{ "i", 156950 },	-- Organic Matter Sample
+							{ "o", 281152 },	-- Cuirass
+						},
+						coord = { 21.1, 57.6, DRUSTVAR },
+						cr = 133116,	-- Timber Mongrel
+					}),
+					objective(2, {	-- 0/3 Bag of Reagents
+						providers = {
+							{ "i", 156951 },	-- Bag of Reagents
+							{ "o", 281146 },	-- Boots
+							{ "o", 281147 },	-- Gauntlet
+							{ "o", 281148 },	-- Sword
+						},
+						coords = {
+							{ 21.3, 57.1, DRUSTVAR },
+							{ 22.0, 55.9, DRUSTVAR },
+							{ 21.9, 57.0, DRUSTVAR },
+						},
+						cr = 133111,	-- Hexwood Seer
+					}),
 					i(158595),	-- Ashenwood Defender
 					i(160194),	-- Banisher Grasps
 					i(160195),	-- Crone-Seeker's Mitts
@@ -829,9 +1335,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 23.3, 17.4, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
-				groups = {
-					i(158654),	-- Treadward's Ring (QI!)
-				},
+				qi = 158654,	-- Treadward's Ring (PQI!)
 			}),
 			q(50911, {	-- One Man Against the Horde
 					-- sourceQuests = {  },	-- UNKNOWN - this quest was bugged/not appearing when I quested through the zone, so not sure if it has a specific prereq or only access to Kul Tiras in general
@@ -839,6 +1343,21 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 135673 },	-- Scout McKellis
 				coord = { 34.6, 39.7, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Horde slain
+						providers = {
+							{ "n", 135541 },	-- Bilgewater Incinerator
+							{ "n", 135549 },	-- Krazzlefrazz Officer
+							{ "n", 135554 },	-- Krazzlefrazz Guard
+							{ "n", 135561 },	-- Bilgewater Worker
+						},
+						coords = {
+							{ 39.2, 37.4, DRUSTVAR },
+							{ 35.8, 37.4, DRUSTVAR },
+							{ 38.0, 38.2, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(50978, {	-- Out With the Old Boss
 				sourceQuests = {
@@ -851,6 +1370,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
+					objective(1, {	-- 0/1 Richard Tornsail slain
+						provider = { "n", 136474 },	-- Richard Tornsail <Irontide Raiders>
+						coord = { 19.4, 43.8, DRUSTVAR },
+					}),
 					i(158640),	-- Boss o' the Port
 					i(158642),	-- Tornsail Skull Cracker
 					i(158639),	-- Innkeep's Slyshiv
@@ -891,7 +1414,17 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
-					i(158654),	-- Treadward's Ring (QI!)
+					objective(2, {	-- 0/1 Treadward's Ring
+						providers = {
+							{ "i", 158654 },	-- Treadward's Ring
+							{ "o", 282657 },	-- Skeleton
+							{ "o", 282389 },	-- Forgotten Bones
+						},
+						coords = {
+							{ 24.3, 14.9, DRUSTVAR },
+							{ 23.3, 12.7, DRUSTVAR },
+						},
+					}),
 				},
 			}),
 			q(48184, {	-- Pieces of History
@@ -899,6 +1432,23 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 129983 },	-- Inquisitor Cleardawn
 				coord = { 40.2, 56.4, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 First Stone examined
+						provider = { "n", 131193 },	-- Carved Stone Clue One
+					}),
+					objective(2, {	-- 0/1 Second Stone examined
+						provider = { "n", 131196 },	-- Carved Stone Clue Two
+					}),
+					objective(3, {	-- 0/1 Third Stone examined
+						provider = { "n", 131198 },	-- Carved Stone Clue Three
+					}),
+					objective(4, {	-- 0/1 Fourth Stone examined
+						provider = { "n", 131223 },	-- Carved Stone Clue Four
+					}),
+					objective(5, {	-- 0/1 Fifth Stone examined
+						provider = { "n", 135221 },	-- Carved Stone Clue Five
+					}),
+				},
 			}),
 			q(47948, {	-- Pork Chop
 				sourceQuests = { 47945 },	-- To Market, To Market
@@ -906,6 +1456,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 63.2, 27.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Roland Hacksaw slain
+						provider = { "n", 124882 },	-- Roland Hacksaw <Butcher>
+						coord = { 63.8, 30.8, DRUSTVAR },
+					}),
 					i(155150),	-- Swinestained Saber
 					i(158641),	-- Pork-Chopper Pike
 					i(155139),	-- Mad-Butcher's Mallet
@@ -936,7 +1490,20 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 34.6, 39.7, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(159076),	-- Azerite Powder (QI!)
+					objective(1, {	-- 0/6 Azerite Powder
+						providers = {
+							{ "i", 159076 },	-- Azerite Powder
+							{ "o", 284422 },	-- Crate of Azerite
+						},
+						coords = {
+							{ 36.3, 33.8, DRUSTVAR },
+							{ 36.4, 35.4, DRUSTVAR },
+							{ 37.4, 37.1, DRUSTVAR },
+							{ 37.9, 35.6, DRUSTVAR },
+							{ 38.4, 34.4, DRUSTVAR },
+							{ 38.5, 36.7, DRUSTVAR },
+						},
+					}),
 				},
 			}),
 			q(50173, {	-- Precious Metals
@@ -945,7 +1512,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 31.4, 30.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(280802, {	-- Silver Nugget
+					objective(1, {	-- 0/10 Silver Nugget
+						providers = {
+							{ "i", 156722 },	-- Silver Nugget
+							{ "o", 280802 },	-- Silver Nugget
+						},
 						coords = {
 							{ 34.2, 30.4, DRUSTVAR },
 							{ 35.2, 30.4, DRUSTVAR },
@@ -956,7 +1527,6 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 							{ 36.0, 31.5, DRUSTVAR },
 							{ 36.7, 32.1, DRUSTVAR },
 						},
-						groups = { i(156722) },	-- Silver Nugget (QI!)
 					}),
 				},
 			}),
@@ -965,7 +1535,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 36.4, 25.8, DRUSTVAR },
 				races = HORDE_ONLY,
 				groups = {
-					o(280802, {	-- Silver Nugget
+					objective(1, {	-- 0/10 Silver Nugget
+						providers = {
+							{ "i", 156722 },	-- Silver Nugget
+							{ "o", 280802 },	-- Silver Nugget
+						},
 						coords = {
 							{ 34.2, 30.4, DRUSTVAR },
 							{ 35.2, 30.4, DRUSTVAR },
@@ -976,7 +1550,6 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 							{ 36.0, 31.5, DRUSTVAR },
 							{ 36.7, 32.1, DRUSTVAR },
 						},
-						groups = { i(156722) },	-- Silver Nugget (QI!)
 					}),
 				},
 			}),
@@ -985,6 +1558,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 127080 },	-- Lord Autumnvale
 				coord = { 59.4, 21.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Witness Autumnvale's Ritual
+						provider = { "n", 127080 },	-- Lord Autumnvale <The Wickerites>
+						coord = { 59.4, 22.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(49242, {	-- Quill or Be Quilled
 				sourceQuests = { 48111 },	-- Trial by Superstition
@@ -992,6 +1571,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 66.9, 42.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- May be available slightly earlier; needs confirmation.
+				groups = {
+					objective(1, {	-- 0/6 Invasive Quillrat slain
+						provider = { "n", 125401 },	-- Invasive Quillrat
+						coord = { 66.4, 42.4, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48180, {	-- Really Big Problem
 				sourceQuests = {
@@ -1003,6 +1588,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- May have other/later sourceQuests; needs confirmation.
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Ancient Sentinel slain
+						provider = { "n", 126542 },	-- Ancient Sentinel
+						coord = { 58.6, 64.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50449, {	-- Reeking Refuge
 				sourceQuests = { 50253 },	-- An Improvised Arsenal
@@ -1017,9 +1608,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 29.2, 29.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- May be available earlier; needs confirmation.
-				groups = {
-					i(157806),	-- Personal Keepsake (QI!)
-				},
+				qi = 157806,	-- Personal Keepsake (PQI!)
 			}),
 			q(50912, {	-- Remix to Ignition
 				-- sourceQuests = {  },	-- UNKNOWN - this quest was bugged/not appearing when I quested through the zone, so not sure if it has a specific prereq or only access to Kul Tiras in general
@@ -1027,7 +1616,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 34.7, 40.0, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(160101),	-- Goldspark's Ignition Key (QI!)
+					objective(1, {	-- 0/1 Goldspark's Ignition Key
+						provider = { "i", 160101 },	-- Goldspark's Ignition Key
+						coord = { 38.6, 33.6, DRUSTVAR },
+						cr = 135693,	-- Drelix Goldspark
+					}),
 				},
 			}),
 			-- Not required for "Drust Do It."
@@ -1038,6 +1631,19 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
+					objective(1, {	-- 0/10 Injured healed
+						providers = {
+							{ "n", 125506 },	-- Jasper Whitewater
+							{ "n", 128761 },	-- Injured Companion
+							{ "n", 129083 },	-- Edwin Ironwood
+							{ "n", 129089 },	-- Rose Black
+							{ "n", 129091 },	-- Cassandra Pine
+							{ "n", 128742 },	-- Injured Ranger
+							{ "n", 129082 },	-- Injured Thornspeaker
+							{ "n", 129084 },	-- Justin Wargsbane
+							{ "n", 129090 },	-- Lynn Hightide
+						},
+					}),
 					i(158607),	-- Wickerwoven Pants
 					i(158608),	-- Banisher Pants
 					i(158609),	-- Crone-Seeker's Links
@@ -1054,9 +1660,27 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 51.8, 22.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(152699),	-- "Ancient Potsherds" (QI!)
-					i(152703),	-- "Genuine Titan Disc" (QI!)
-					i(152704),	-- "Relic of the Makers" (QI!)
+					objective(1, {	-- 0/1 "Relic of the Makers"
+						providers = {
+							{ "i", 152704 },	-- "Relic of the Makers"
+							{ "o", 276259 },	-- &quot;Relic of the Makers&quot;
+						},
+						coord = { 50.8, 20.3, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 "Genuine Titan Disc"
+						providers = {
+							{ "i", 152703 },	-- "Genuine Titan Disc"
+							{ "o", 276258 },	-- &quot;Genuine Titan Disc&quot;
+						},
+						coord = { 51.6, 22.0, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 "Ancient Potsherds"
+						providers = {
+							{ "i", 152699 },	-- "Ancient Potsherds"
+							{ "o", 276257 },	-- &quot;Ancient Potsherds&quot;
+						},
+						coord = { 51.1, 22.4, DRUSTVAR },
+					}),
 				},
 			}),
 			q(50584, {	-- Ruinous Rituals
@@ -1064,6 +1688,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 131636 },	-- Marshal Everit Reade
 				coord = { 31.0, 20.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Blighted Horror slain
+						provider = { "n", 137568 },	-- Blighted Horror
+						coord = { 31.0, 19.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(52488, {	-- Runic Resistance
 				sourceQuests = { 52487 },	-- Into Darkness
@@ -1078,7 +1708,17 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
-					i(158719),	-- Lord Waycrest's Notes (QI!)
+					objective(1, {	-- 0/1 Speak to Lord Waycrest
+						provider = { "n", 132994 },	-- Lord Arthur Waycrest
+						coord = { 24.2, 15.0, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Lord Waycrest's Notes
+						providers = {
+							{ "i", 158719 },	-- Lord Waycrest's Notes
+							{ "o", 282432 },	-- Rug
+						},
+						coord = { 24.3, 15.0, DRUSTVAR },
+					}),
 				},
 			}),
 			q(48943, {	-- Salvage Rights
@@ -1096,7 +1736,9 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- Picked up after turning in "Drustfall."
 				-- Not required for "Drust Do It."
 				groups = {
-					i(160406),	-- Mountain Sapling (QI!)
+					objective(1, {	-- 0/6 Mountain Sapling
+						provider = { "i", 160406 },	-- Mountain Sapling
+					}),
 				},
 			}),
 			q(47946, {	-- Save Their Bacon
@@ -1104,12 +1746,36 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 124786 },	-- Thomas Staughton
 				coord = { 63.2, 27.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Trevor Hightide freed
+						provider = { "n", 124844 },	-- Trevor Hightide
+						coord = { 64.2, 28.2, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Travis Daybreak freed
+						provider = { "n", 129488 },	-- Travis Daybreak
+						coord = { 63.6, 29.2, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Kyle Sailford freed
+						provider = { "n", 129489 },	-- Kyle Sailford
+						coord = { 64.6, 30.2, DRUSTVAR },
+					}),
+					objective(4, {	-- 0/1 Burke Stevenson freed
+						provider = { "n", 129490 },	-- Burke Stevenson
+						coord = { 64.0, 31.4, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48518, {	-- Save Who We Can
 				sourceQuests = { 48171 },	-- The Curse of Fletcher's Hollow
 				provider = { "n", 126310 },	-- Evelyn Pare
 				coord = { 70.0, 60.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Frightened Woodsman rallied
+						provider = { "n", 126159 },	-- Frightened Woodsman
+						coord = { 70.6, 59.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50265, {	-- Saving Master Ashton
 				sourceQuests = { 50172 },	-- Into the Crimsonwood
@@ -1117,7 +1783,22 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 20.6, 57.4, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(156859),	-- Cage Key (QI!)
+					objective(1, {	-- 0/1 Master Ashton freed
+						provider = { "n", 133105 },	-- Warren Ashton <Master Alchemist>
+						coord = { 20.6, 57.4, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Cage Key
+						providers = {
+							{ "i", 156859 },	-- Cage Key
+							{ "o", 281148 },	-- Sword
+							{ "o", 281152 },	-- Cuirass
+						},
+						coords = {
+							{ 21.9, 57.0, DRUSTVAR },
+							{ 21.1, 57.6, DRUSTVAR },
+						},
+						cr = 133112,	-- Hexwood Binder
+					}),
 				},
 			}),
 			q(48475, {	-- Seeing Spirits
@@ -1128,7 +1809,9 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- May have additional sourceQuests; needs confirmation. Picked up after turning in "And Justice For All."
 				-- Not required for "Drust Do It."
 				groups = {
-					i(152480),	-- Gravebloom (QI!)
+					objective(1, {	-- 0/10 Gravebloom
+						provider = { "i", 152480 },	-- Gravebloom
+					}),
 					i(152481),	-- Gravebloom Salve (QI!)
 				},
 			}),
@@ -1138,6 +1821,13 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 36.8, 50.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Corlain Refugee tested
+						providers = {
+							{ "n", 129575 },	-- Corlain Refugee
+							{ "n", 129641 },	-- Corlain Refugee
+						},
+						coord = { 37.8, 50.2, DRUSTVAR },
+					}),
 					i(156518),	-- Lucille's Sewing Needle (QI!)
 					i(163607),	-- Lucille's Sewing Needle (TOY!)
 				},
@@ -1148,6 +1838,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 19.8, 44.3, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Miranda freed
+						provider = { "n", 136143 },	-- Miranda
+						coord = { 20.6, 43.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(47968, {	-- Signs and Portents
 				sourceQuests = { 48622, },	-- The Vanishing Lord
@@ -1163,6 +1859,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 131879 },	-- Inquisitor Cleardawn
 				coord = { 25.7, 70.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sister Noella Briarwood slain
+						provider = { "n", 132395 },	-- Sister Noella Briarwood
+						coord = { 25.0, 71.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50251, {	-- Spell Bound
 				sourceQuests = { 50001 },	-- Breaking Hag
@@ -1170,6 +1872,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 26.1, 66.4, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,	-- Quest is not obtainable after a certain point in the quest chain
+				groups = {
+					objective(2, {	-- 0/30 Captive Villager slain
+						provider = { "n", 131579 },	-- Captive Villager
+						coord = { 26.2, 66.4, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48476, {	-- Split Party
 				sourceQuests = { 48475 },	-- Seeing Spirits
@@ -1183,6 +1891,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 125394 },	-- Constable Henry Framer
 				coord = { 70.1, 42.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Lucille Waycrest
+						provider = { "n", 125380 },	-- Lucille Waycrest
+						coord = { 70.0, 42.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50533, {	-- Stick It To 'Em!
 				sourceQuests = { 50481 },	-- In the Hall of the Drust King
@@ -1191,6 +1905,16 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Awarded "Stick It To 'Em!" criteria & overall "Drust Do It." achievement.
 				groups = {
+					objective(2, {	-- 0/100% Destroy Witch Forces
+						providers = {
+							{ "n", 134185 },	-- Hexwood Seer
+							{ "n", 134187 },	-- Hexwood Binder
+							{ "n", 134208 },	-- Crimson Evoker
+							{ "n", 134186 },	-- Timber Mongrel
+							{ "n", 134188 },	-- Timber Mongrel
+							{ "n", 134211 },	-- Heartwood Soldier
+						},
+					}),
 					i(158064),	-- Greater Control Charm (QI!)
 				},
 			}),
@@ -1212,6 +1936,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 31.0, 20.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Marshal Everit Reade slain
+						provider = { "n", 134366 },	-- Marshal Everit Reade <Waycrest Guard>
+						coord = { 32.8, 15.4, DRUSTVAR },
+					}),
 					azeriteItem(155112),	-- Wickerwoven Robe
 					azeriteItem(155115),	-- Wickerwoven Amice
 					azeriteItem(155095),	-- Banisher Tunic
@@ -1237,15 +1965,19 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 27.4, 11.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				lvl = 20,
-				groups = {
-					i(159156),	-- Sweete's Orders (QI!)
-				},
+				qi = 159156,	-- Sweete's Orders (PQI!)
 			}),
 			q(48904, {	-- Take the Bait
 				provider = { "n", 127558 },	-- Art Hughie
 				coord = { 71.7, 50.4, DRUSTVAR },
 				groups = {
-					i(152865),	-- Snapclaw Meat (QI!)
+					objective(1, {	-- 0/15 Snapclaw Meat
+						provider = { "i", 152865 },	-- Snapclaw Meat
+						crs = {
+							127526,	-- Scavenging Snapclaw
+							127630,	-- Agitated Snapclaw
+						},
+					}),
 				},
 			}),
 			q(48986, {	-- Take the High Road
@@ -1261,6 +1993,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
+					objective(3, {	-- 0/1 Conjured Horror slain
+						provider = { "n", 122673 },	-- Conjured Horror
+						coord = { 58.0, 47.8, DRUSTVAR },
+					}),
 					i(155567),	-- Mr. Munchykins
 					i(155569),	-- Mayor Striggs
 					i(155565),	-- Trunksy
@@ -1271,6 +2007,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 143908 },	-- Mangled Body
 				coord = { 54.6, 49.0, DRUSTVAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(3, {	-- 0/1 Conjured Horror slain
+						provider = { "n", 122673 },	-- Conjured Horror
+						coord = { 58.0, 47.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(47289, {	-- Teddies and Tea
 				sourceQuests = { 48622 },	-- The Vanishing Lord
@@ -1279,9 +2021,27 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- May have additional sourceQuests; needs confirmation. Picked up after turning in "And Justice For All."
 				-- Not required for "Drust Do It."
 				groups = {
-					i(154875),	-- Mayor Striggs (QI!)
-					i(154894),	-- Mr. Munchykins (QI!)
-					i(154874),	-- Trunksy (QI!)
+					objective(1, {	-- 0/1 Mr. Munchykins
+						providers = {
+							{ "i", 154894 },	-- Mr. Munchykins
+							{ "o", 278417 },	-- Mr. Munchykins
+						},
+						coord = { 55.6, 38.4, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Trunksy
+						providers = {
+							{ "i", 154874 },	-- Trunksy
+							{ "o", 278416 },	-- Trunksy
+						},
+						coord = { 55.4, 39.7, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Mayor Striggs
+						providers = {
+							{ "i", 154875 },	-- Mayor Striggs
+							{ "o", 278418 },	-- Mayor Striggs
+						},
+						coord = { 56.3, 38.2, DRUSTVAR },
+					}),
 				},
 			}),
 			q(48853, {	-- Terminal Degree
@@ -1290,6 +2050,14 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 50.6, 24.3, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Cragg the Stoneshaker slain
+						provider = { "n", 127125 },	-- Cragg the Stoneshaker <Bonegnasher Chief>
+						coord = { 49.8, 23.6, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Nigel Rifthold freed
+						provider = { "n", 127156 },	-- Nigel Rifthold <Adventurer's Society>
+						coord = { 49.4, 23.4, DRUSTVAR },
+					}),
 					i(160262),	-- Relic of the Makers
 				},
 			}),
@@ -1308,9 +2076,27 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 53.9, 27.0, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(152677),	-- A Beginner's Guide to Archaeology (QI!)
-					i(152676),	-- Half-eaten Journal (QI!)
-					i(152685),	-- Is it a Rock? How to Identify Relics (QI!)
+					objective(2, {	-- 0/1 A Beginner's Guide to Archaeology
+						providers = {
+							{ "i", 152677 },	-- A Beginner's Guide to Archaeology
+							{ "o", 276254 },	-- Beginner's Guide to Archaeology
+						},
+						coord = { 53.4, 23.3, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Is it a Rock? How to Identify Relics
+						providers = {
+							{ "i", 152685 },	-- Is it a Rock? How to Identify Relics
+							{ "o", 276255 },	-- Is it a Rock? How to Identify Relics
+						},
+						coord = { 53.0, 22.4, DRUSTVAR },
+					}),
+					objective(4, {	-- 0/1 Half-eaten Journal
+						providers = {
+							{ "i", 152676 },	-- Half-eaten Journal
+							{ "o", 276253 },	-- Half-eaten Journal
+						},
+						coord = { 51.8, 24.2, DRUSTVAR },
+					}),
 				},
 			}),
 			q(48198, {	-- The Burden of Proof
@@ -1320,6 +2106,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Awarded "The Burden of Proof" criteria.
 				groups = {
+					objective(1, {	-- 0/1 Speak with Constable Framer
+						provider = { "n", 125394 },	-- Constable Henry Framer
+						coord = { 70.0, 42.8, DRUSTVAR },
+					}),
 					i(155102),	-- Wickerwoven Gloves
 					i(155100),	-- Banisher Gloves
 					i(155103),	-- Crone-Seeker's Gloves
@@ -1347,6 +2137,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Awarded "The Final Effigy" criteria
 				groups = {
+					objective(2, {	-- 0/1 Deathcursed Terror slain
+						provider = { "n", 128345 },	-- Deathcursed Terror
+						coord = { 55.8, 35.0, DRUSTVAR },
+					}),
 					i(155109),	-- Wickerwoven Leggings
 					i(155111),	-- Banisher Breeches
 					i(155110),	-- Crone-Seeker's Legguards
@@ -1363,6 +2157,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 32.0, 30.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Sister Adela slain
+						provider = { "n", 131671 },	-- Sister Adela
+						coord = { 31.2, 29.8, DRUSTVAR },
+					}),
 					i(155163),	-- Rise-Breacher's Band
 					i(155156),	-- First-Watcher's Lantern
 					i(155155),	-- Waycrest Inquisitor's Shield
@@ -1380,6 +2178,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 61.8, 59.3, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Meet Arthur Tradewind
+						provider = { "n", 143161 },	-- Arthur Tradewind <The Thornspeakers>
+						coord = { 43.6, 39.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48183, {	-- The Hills Are Alive
 				sourceQuests = { 52074 },	-- Deliverance
@@ -1388,7 +2192,17 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
-					i(152394),	-- Runic Power Core (QI!)
+					objective(1, {	-- 0/6 Runic Power Core
+						providers = {
+							{ "i", 152394 },	-- Runic Power Core
+							{ "o", 298459 },	-- Heartsbane Scroll
+						},
+						coord = { 57.6, 30.0, DRUSTVAR },
+						crs = {
+							126355,	-- Awoken Guardian
+							126542,	-- Ancient Sentinel
+						},
+					}),
 				},
 			}),
 			q(50762, {	-- The Lady's Fate
@@ -1398,7 +2212,21 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
-					i(158914),	-- Assassin's Orders (QI!)
+					objective(1, {	-- 0/1 Lady Waycrest found
+						provider = { "n", 133006 },	-- Lady Meredith Waycrest
+						coord = { 24.2, 15.0, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Roland the Knife slain
+						provider = { "n", 134992 },	-- Roland the Knife <The Red Hand>
+						coord = { 24.2, 15.0, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Assassin's Orders
+						providers = {
+							{ "i", 158914 },	-- Assassin's Orders
+							{ "o", 282662 },	-- Assassin's Orders
+						},
+						coord = { 24.3, 15.0, DRUSTVAR },
+					}),
 				},
 			}),
 			q(48523, {	-- The Murderous Matron
@@ -1410,6 +2238,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 126310 },	-- Evelyn Pare
 				coord = { 70.0, 60.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Matron Levae slain
+						provider = { "n", 126441 },	-- Matron Levae
+						coord = { 68.6, 67.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48948, {	-- The North Pass Caverns
 				sourceQuests = { 47982 },	-- The Final Effigy
@@ -1423,6 +2257,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 129642 },	-- Lucille Waycrest
 				coord = { 36.9, 50.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Ulfar
+						provider = { "n", 141894 },	-- Ulfar <High Thornspeaker>
+						coord = { 45.2, 45.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(48946, {	-- The Order of Embers
 				sourceQuests = { 48945 },	-- The Ruins of Gol Var
@@ -1431,7 +2271,13 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Awarder "The Order of Embers" criteria.
 				groups = {
-					i(153053),	-- Tome of Silver and Ash (QI!)
+					objective(1, {	-- 0/1 Tome of Silver and Ash
+						providers = {
+							{ "i", 153053 },	-- Tome of Silver and Ash
+							{ "o", 277323 },	-- Tome of Silver and Ash
+						},
+						coord = { 42.6, 25.3, DRUSTVAR },
+					}),
 				},
 			}),
 			q(48881, {	-- The Reel Deal
@@ -1439,6 +2285,9 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "o", 276515 },	-- Fishing Rod
 				coord = { 71.1, 52.3, DRUSTVAR },
 				groups = {
+					objective(1, {	-- 0/5 Fishing Rod reeled in
+						provider = { "n", 127548 },	-- Fishing Rod
+					}),
 					i(152868, {	-- Anglin' Art's Mudfish Bait
 						i(7307),	-- Flesh Eating Worm
 					}),
@@ -1455,12 +2304,31 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 127715 },	-- Lucille Waycrest
 				coord = { 44.9, 27.5, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Escort Lucille into Gol Var
+						provider = { "n", 128113 },	-- Lucille Waycrest
+					}),
+				},
 			}),
 			q(48520, {	-- The Three Sisters
 				sourceQuests = { 48519 },	-- Hope They Can't Swim
 				provider = { "n", 126310 },	-- Evelyn Pare
 				coord = { 70.0, 60.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sister Ashwell slain
+						provider = { "n", 126144 },	-- Sister Ashwell
+						coord = { 68.6, 63.6, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Sister Early slain
+						provider = { "n", 126522 },	-- Sister Early
+						coord = { 70.4, 63.0, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Sister Mooring slain
+						provider = { "n", 126523 },	-- Sister Mooring
+						coord = { 70.0, 62.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(53434, {	-- The Vanishing Lord
 				altQuests = { 48622 },	-- The Vanishing Lord
@@ -1473,6 +2341,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 					{ 71.76, 40.61, DRUSTVAR },	-- Guardsman Bray <Waycrest Guard>
 				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Meet with Cyril White
+						provider = { "n", 130419 },	-- Cyril White <Mayor of Fallhaven>
+						coord = { 56.2, 35.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(45079, {	-- The Village of Glenbrook (A)
 				sourceQuests = { 47428 },	-- Kitty?
@@ -1480,12 +2354,36 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 55.6, 41.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Mary Hayes
+						provider = { "n", 122490 },	-- Mary Hayes
+					}),
+					objective(2, {	-- 0/1 Jonathan Hayes
+						provider = { "n", 122491 },	-- Jonathan Hayes
+						coord = { 57.0, 46.4, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Samuel Hawthorne
+						provider = { "n", 122492 },	-- Samuel Hawthorne
+					}),
+				},
 			}),
 			q(53464, {	-- The Village of Glenbrook (H)
 				sourceQuests = { 47428 },	-- Kitty?
 				provider = { "o", 270917 },	-- Glenbrook Register
 				coord = { 55.6, 41.1, DRUSTVAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Mary Hayes
+						provider = { "n", 122490 },	-- Mary Hayes
+					}),
+					objective(2, {	-- 0/1 Jonathan Hayes
+						provider = { "n", 122491 },	-- Jonathan Hayes
+						coord = { 57.0, 46.4, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Samuel Hawthorne
+						provider = { "n", 122492 },	-- Samuel Hawthorne
+					}),
+				},
 			}),
 			q(48108, {	-- The Waycrest Daughter
 				sourceQuests = { 47982 },	-- The Final Effigy
@@ -1504,12 +2402,30 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 125385 },	-- Marshal Everit Reade
 				coord = { 69.7, 43.1, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Watchful Raven slain
+						provider = { "n", 125411 },	-- Watchful Raven
+						coord = { 69.0, 43.4, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/6 Darkmaw Prowler slain
+						provider = { "n", 125464 },	-- Darkmaw Prowler
+						coord = { 68.4, 43.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50965, {	-- Those Who Remain
 				sourceQuests = { 48622 },	-- The Vanishing Lord
 				qs = 160027,	-- Ashenwood Relic (QS!)
 				races = ALLIANCE_ONLY,
-				qi = 159350,	-- Ashenwood Relic (QI!)
+				groups = {
+					objective(1, {	-- 0/8 Ashenwood Relic
+						provider = { "i", 159350 },	-- Ashenwood Relic
+						crs = {
+							135901,	-- Bloodbough Funggarian
+							135902,	-- Bloodbough Fungalmancer
+						},
+					}),
+				},
 			}),
 			q(51445, {	-- Thros, the Blighted Lands
 				sourceQuests = { 52488 },	-- Runic Resistance
@@ -1560,6 +2476,24 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 61.9, 59.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(2, {	-- 0/1 Cairne one
+						provider = { "o", 273050 },	-- Minor Ancient Cairn
+						coord = { 60.9, 61.1, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Cairne two
+						provider = { "o", 278735 },	-- Minor Ancient Cairn
+						coord = { 62.4, 64.7, DRUSTVAR },
+					}),
+					objective(4, {	-- 0/1 Cairne three
+						provider = { "o", 278736 },	-- Minor Ancient Cairn
+						coord = { 59.4, 63.8, DRUSTVAR },
+					}),
+					objective(5, {	-- 0/1 Cairne Four
+						provider = { "o", 278738 },	-- Minor Ancient Cairn
+						coord = { 59.4, 66.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50583, {	-- To the Other Side
 				sourceQuests = { 50457 },	-- Break on Through
@@ -1574,13 +2508,21 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(50897, {	-- Turn the Heat Around
-				provider = { "i", 158918 },	-- Bilgewater Patented Flamethrower (QS!)
+				qs = 158918,	-- Bilgewater Patented Flamethrower (QS!)
 				coord = { 38.5, 35.5, DRUSTVAR },	-- General area where QS! can be looted
 				races = ALLIANCE_ONLY,
 				cr = 135541,	-- Bilgewater Incinerator
 				-- Not required for "Drust Do It."
+				qi = 158928,	-- Bilgewater Patented Flamethrower (PQI!)
 				groups = {
-					i(158928),	-- Bilgewater Patented Flamethrower (QI!)
+					objective(1, {	-- 0/6 Mining Supplies destroyed
+						provider = { "n", 135619 },	-- Bilgewater Mining Machine
+					}),
+					objective(2, {	-- 0/1 Bilgewater Patented Flamethrower
+						provider = { "i", 158918 },	-- Bilgewater Patented Flamethrower
+						coord = { 39.2, 37.4, DRUSTVAR },
+						cr = 135541,	-- Bilgewater Incinerator
+					}),
 				},
 			}),
 			q(48944, {	-- Unlocking History
@@ -1594,6 +2536,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "o", 290419 },	-- Wanted Poster
 				coord = { 55.7, 34.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Rindlewoe slain
+						provider = { "n", 129783 },	-- Rindlewoe
+						coord = { 52.4, 27.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(51356, {	-- WANTED: Sister Lilias
 				sourceQuests = { 50253 },	-- An Improvised Arsenal
@@ -1602,7 +2550,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
 				groups = {
-					i(160026),	-- Sister Lilias' Head (QI!)
+					objective(1, {	-- 0/1 Sister Lilias' Head
+						provider = { "i", 160026 },	-- Sister Lilias' Head
+						coord = { 27.0, 19.8, DRUSTVAR },
+						cr = 137371,	-- Sister Lilias <Heartsbane Coven>
+					}),
 				},
 			}),
 			q(51390, {	-- WANTED: The Crimson Cutthroats
@@ -1611,6 +2563,20 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 26.4, 72.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 Mareen Sherwood slain
+						provider = { "n", 137551 },	-- Mareen Sherwood <The Crimson Cutthroats>
+						coord = { 29.6, 65.6, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Wallis Crowder slain
+						provider = { "n", 137550 },	-- Wallis Crowder <The Crimson Cutthroats>
+						coord = { 29.6, 65.4, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Thorn Sutton slain
+						provider = { "n", 137548 },	-- Thorn Sutton <The Crimson Cutthroats>
+						coord = { 29.6, 65.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(52033, {	-- WANTED: The Rime Huntress
 				sourceQuests = { 48622 },	-- The Vanishing Lord
@@ -1619,10 +2585,22 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				-- May have additional sourceQuests; needs confirmation. Picked up after turning in "The Order of Embers."
 				-- Not required for "Drust Do It."
+				groups = {
+					objective(1, {	-- 0/1 The Rime Huntress slain
+						provider = { "n", 136697 },	-- The Rime Huntress
+						coord = { 45.0, 39.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(51240, {	-- WANTED: Anchorface
 				provider = { "o", 288214 },	-- Wanted Poster
 				coord = { 19.57, 43.65, DRUSTVAR },
+				groups = {
+					objective(1, {	-- 0/1 Anchorface slain
+						provider = { "n", 137011 },	-- Anchorface
+						coord = { 18.4, 43.4, DRUSTVAR },
+					}),
+				},
 			}),
 			q(53459, {	-- WANTED: Sister Lilias
 				sourceQuests = { 51234 },	-- Krazzlefrazz Outpost
@@ -1631,24 +2609,54 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
-					i(160026),	-- Sister Lilias' Head (QI!)
+					objective(1, {	-- 0/1 Sister Lilias' Head
+						provider = { "i", 160026 },	-- Sister Lilias' Head
+						coord = { 27.0, 19.8, DRUSTVAR },
+						cr = 137371,	-- Sister Lilias <Heartsbane Coven>
+					}),
 				},
 			}),
 			q(53455, {	-- WANTED: The Crimson Cutthroats
 				provider = { "o", 288214 },	-- Wanted Poster
 				coord = { 19.57, 43.65, DRUSTVAR },
+				groups = {
+					objective(1, {	-- 0/1 Mareen Sherwood slain
+						provider = { "n", 137551 },	-- Mareen Sherwood <The Crimson Cutthroats>
+						coord = { 29.6, 65.6, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Wallis Crowder slain
+						provider = { "n", 137550 },	-- Wallis Crowder <The Crimson Cutthroats>
+						coord = { 29.6, 65.4, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Thorn Sutton slain
+						provider = { "n", 137548 },	-- Thorn Sutton <The Crimson Cutthroats>
+						coord = { 29.6, 65.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(53456, {	-- WANTED: The Rime Huntress
 				sourceQuests = { 51234 },	-- Krazzlefrazz Outpost
 				provider = { "o", 298858 },	-- Wanted Poster
 				coord = { 37.51, 25.8, DRUSTVAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 The Rime Huntress slain
+						provider = { "n", 136697 },	-- The Rime Huntress
+						coord = { 45.0, 39.6, DRUSTVAR },
+					}),
+				},
 			}),
 			q(53458, {	-- WANTED: The Rindlewoe
 				sourceQuests = { 51234 },	-- Krazzlefrazz Outpost
 				provider = { "o", 298858 },	-- Wanted Poster
 				coord = { 37.51, 25.8, DRUSTVAR },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Rindlewoe slain
+						provider = { "n", 129783 },	-- Rindlewoe
+						coord = { 52.4, 27.8, DRUSTVAR },
+					}),
+				},
 			}),
 			q(52486, {	-- Waycrest Manor: Draining the Heartsbane
 				sourceQuests = {
@@ -1659,12 +2667,22 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 141159 },	-- Ulfar
 				coord = { 45.2, 45.8, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Gorak Tul defeated
+						provider = { "n", 131864 },	-- Gorak Tul <Lord of the Blighted Lands>
+					}),
+				},
 			}),
 			q(50639, {	-- Waycrest Manor: The Fallen Mother
 				sourceQuests = { 50588 },	-- Storming the Manor
 				provider = { "n", 131638 },	-- Lucille Waycrest
 				coord = { 32.8, 15.3, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Lady Waycrest slain
+						provider = { "n", 131545 },	-- Lady Waycrest
+					}),
+				},
 			}),
 			q(48677, {	-- Wicker Worship
 				sourceQuests = { 48622 },	-- The Vanishing Lord
@@ -1678,6 +2696,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 124922 },	-- Helena Gentle
 				coord = { 60.5, 31.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Helena Gentle slain
+						provider = { "n", 124953 },	-- Helena Gentle
+						coord = { 57.8, 28.0, DRUSTVAR },
+					}),
+				},
 			}),
 			q(50446, {	-- Witchrending
 				sourceQuests = { 50253 },	-- An Improvised Arsenal
@@ -1685,6 +2709,18 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				coord = { 31.4, 30.2, DRUSTVAR },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Matron Ceridwen slain
+						provider = { "n", 133307 },	-- Matron Ceridwen
+						coord = { 29.2, 27.8, DRUSTVAR },
+					}),
+					objective(2, {	-- 0/1 Matron Adeline slain
+						provider = { "n", 133350 },	-- Matron Adeline
+						coord = { 30.2, 29.0, DRUSTVAR },
+					}),
+					objective(3, {	-- 0/1 Matron Letitia slain
+						provider = { "n", 133351 },	-- Matron Letitia
+						coord = { 27.2, 29.2, DRUSTVAR },
+					}),
 					i(156926),	-- Witchrend (QI!)
 					i(158584),	-- Wickerwoven Sandals
 					i(158585),	-- Banisher Walkers
@@ -1701,12 +2737,30 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				provider = { "n", 133098 },	-- Inquisitor Cleardawn
 				coord = { 24.5, 56.6, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Captive Villagers freed
+						providers = {
+							{ "n", 133099 },	-- Captive Villager
+							{ "n", 133100 },	-- Captive Villager
+						},
+						coords = {
+							{ 24.8, 59.0, DRUSTVAR },
+							{ 26.0, 52.6, DRUSTVAR },
+						},
+					}),
+				},
 			}),
 			q(48942, {	-- Yeti to Rumble
 				sourceQuests = { 48941 },	-- A Slight Detour
 				provider = { "n", 127715 },	-- Lucille Waycrest
 				coord = { 46.1, 33.4, DRUSTVAR },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Chillfur Yeti slain
+						provider = { "n", 127682 },	-- Chillfur Yeti
+						coord = { 45.6, 34.0, DRUSTVAR },
+					}),
+				},
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- #if AFTER MID
@@ -1718,28 +2772,124 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				},{
 					q(48525, {	-- Break Them to Splinters
 						sourceQuest = 48519,	-- Hope They Can't Swim
+						groups = {
+							objective(1, {	-- 0/100% Reclaim Fletcher's Hollow
+								providers = {
+									{ "n", 126506 },	-- Ensorcelled Pig Heart
+									{ "n", 126629 },	-- Captured Villager
+									{ "n", 126151 },	-- Curseformed Familiar
+									{ "n", 137748 },	-- Grotesque Thrall
+									{ "n", 130083 },	-- Curseformed Ravager
+									{ "n", 137842 },	-- Grotesque Thrall
+								},
+							}),
+						},
 					}),
 					q(48474, {	-- Crypt Keepers
 						description = "You must accept the quest |cffffff00Seeing Spirits|r in order for this Bonus Objective to activate.",
 						sourceQuest = 48475,	-- Seeing Spirits
+						groups = {
+							objective(1, {	-- 0/100% Cemetery cleansed
+								providers = {
+									{ "n", 126264 },	-- Enraged Spirit
+									{ "n", 126263 },	-- Soulgorged Gravestalker
+									{ "o", 273797 },	-- Neglected Headstone
+								},
+								coords = {
+									{ 60.0, 45.6, DRUSTVAR },
+									{ 60.6, 45.5, DRUSTVAR },
+								},
+							}),
+						},
 					}),
 					q(47969, {	-- Fallhaven's Curse
 						description = "You must accept the quest |cffffff00Signs and Portents|r in order for this Bonus Objective to activate.",
 						sourceQuest = 47968,	-- Signs and Portents
+						groups = {
+							objective(1, {	-- 0/100% Combat the curse
+								providers = {
+									{ "n", 124170 },	-- Fallhaven Pig
+									{ "n", 124382 },	-- Bonepicker Raven
+									{ "n", 124173 },	-- Blightfly Swarm
+									{ "n", 124548 },	-- Betsy <Shelvey's Prized Pig>
+								},
+								coords = {
+									{ 58.2, 33.8, DRUSTVAR },
+									{ 53.2, 35.2, DRUSTVAR },
+									{ 58.4, 33.4, DRUSTVAR },
+								},
+							}),
+						},
 					}),
 					q(48181),	-- Nooooope
 					q(48680, {	-- Not the Bees!
 						sourceQuest = 48678,	-- Questionable Offerings
+						groups = {
+							objective(1, {	-- 0/100% Drive back the Barbthorn Swarm
+								providers = {
+									{ "n", 127038 },	-- Barbthorn Hive
+									{ "n", 126974 },	-- Barbthorn Worker
+									{ "n", 126973 },	-- Barbthorn Drone
+									{ "n", 127333 },	-- Barbthorn Queen
+									{ "o", 290145 },	-- Abandoned Effigy
+									{ "o", 290146 },	-- Abandoned Effigy
+								},
+							}),
+						},
 					}),
 					q(50959),	-- Plundering Pirates
 					q(50448, {	-- Reclaiming Corlain
 						sourceQuest = 50253,	-- An Improvised Arsenal
+						groups = {
+							objective(1, {	-- 0/100% Combat the Heartsbane Coven
+								providers = {
+									{ "n", 131530 },	-- Hexthralled Guardsman
+									{ "n", 131534 },	-- Hexthralled Guardsman
+									{ "n", 131529 },	-- Hexthralled Crossbowman
+									{ "n", 131538 },	-- Heartsbane Sister
+									{ "n", 131547 },	-- Splintered Servitor
+									{ "n", 131548 },	-- Splintered Fiend
+									{ "n", 133365 },	-- Dormant Servitor
+									{ "o", 281356 },	-- Cursed Effigy
+									{ "o", 281186 },	-- Wicker Bundle
+								},
+							}),
+						},
 					}),
 					q(45972, {	-- The Accursed Thicket
 						sourceQuest = 47428,	-- Kitty?
+						groups = {
+							objective(1, {	-- 0/100% Purge the woods
+								providers = {
+									{ "n", 129764 },	-- Hexcrazed Doe
+									{ "n", 122961 },	-- Cursed Game-Hawk
+									{ "n", 128361 },	-- Hexcrazed Greatstag
+									{ "o", 271176 },	-- Bewitching Fetish
+									{ "o", 271186 },	-- Disturbing Charm
+									{ "o", 277191 },	-- Disturbing Charm
+									{ "o", 277192 },	-- Disturbing Charm
+									{ "o", 277193 },	-- Disturbing Charm
+									{ "n", 129835 },	-- Gorehorn <Trophy Buck>
+									{ "n", 129877 },	-- Ensorcelled Hare
+									{ "n", 129904 },	-- Cottontail Matron
+								},
+							}),
+						},
 					}),
 					q(50091, {	-- Village Repair
 						sourceQuest = 49939,	-- So Long, Sister
+						groups = {
+							objective(1, {	-- 0/100% Destroy signs of witchcraft
+								providers = {
+									{ "n", 131372 },	-- Briarwood Hound
+									{ "n", 131388 },	-- Briarwood Subjugator
+									{ "n", 133036 },	-- Briarwood Sentry
+									{ "n", 131373 },	-- Briarwood Invader
+									{ "n", 131883 },	-- Briarwood Invader
+									{ "n", 135486 },	-- Briarwood Evoker
+								},
+							}),
+						},
 					}),
 				}),
 			}),
@@ -1747,6 +2897,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			-- Unknown
 			q(50195, {	-- Bilgemaul's Brigade
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Captain Bilgemaul slain
+						provider = { "n", 132432 },	-- Captain Bilgemaul
+					}),
+				},
 			}),
 			q(48604, {	-- Home Again, Home Again
 				races = ALLIANCE_ONLY,
@@ -1754,12 +2909,25 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			q(54627),	-- Paragon of the Order of Embers
 			q(48515, {	-- Silver Blades
 				races = ALLIANCE_ONLY,
+				qi = 155906,	-- Tarnished Silver Blade (PQI!)
 			}),
 			q(50206, {	-- Strike Back
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Dread-Admiral Tattersail slain
+						provider = { "n", 132451 },	-- Dread-Admiral Tattersail <Admiral of the Banshee's Wail>
+					}),
+				},
 			}),
 			q(48808, {	-- Thesis Statement
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Thesis Paper Page
+						provider = { "i", 152705 },	-- Thesis Paper Page
+						coord = { 51.8, 24.2, DRUSTVAR },
+						cr = 127699,	-- Tamed Boar
+					}),
+				},
 			}),
 ]]--
 		}),

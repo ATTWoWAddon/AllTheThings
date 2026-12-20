@@ -15,6 +15,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[650224] = {
+		readable = "Cage Controls",
+		model = 5928055,
+		text = {
+			en = "Cage Controls",
+		},
+	},
 [650227] = {
 		readable = "Azgalor's Remains",
 		text = {
@@ -5472,6 +5479,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[652056] = {
+		readable = "Black-Venom Grouper",
+		model = 1994490,
+		text = {
+			en = "Black-Venom Grouper",
+		},
+	},
 [652228] = {
 		readable = "Dwarven Heirloom",
 		ignorewowhead = true,
@@ -5689,6 +5703,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Ядовитый оберег",
 			cn = "毒液结界",
 			tw = "毒液結界",
+		},
+	},
+[653484] = {
+		readable = "Potent Ossified Relic",
+		model = 6153816,
+		text = {
+			en = "Potent Ossified Relic",
 		},
 	},
 [653515] = {
@@ -6260,6 +6281,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Хал'хадарское мини-хранилище",
 			cn = "哈尔哈达尔口袋仓库",
 			tw = "赫哈達儲物口袋",
+		},
+	},
+[655349] = {
+		readable = "Forgotten Altar",
+		model = 6153808,
+		text = {
+			en = "Forgotten Altar",
+		},
+	},
+[655555] = {
+		readable = "Tyr's Security Disc",
+		model = 4391083,
+		text = {
+			en = "Tyr's Security Disc",
 		},
 	},
 [655738] = {
@@ -7410,6 +7445,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "皮皮",
 		},
 	},
+[657946] = {
+		readable = "Mana Spore Sac",
+		model = 202229,
+		text = {
+			en = "Mana Spore Sac",
+		},
+	},
+[657951] = {
+		readable = "Mana Spore Sac",
+		model = 202229,
+		text = {
+			en = "Mana Spore Sac",
+		},
+	},
+[657959] = {
+		readable = "Crate of Pilfered Tributes",
+		model = 1694525,
+		text = {
+			en = "Crate of Pilfered Tributes",
+		},
+	},
 [658087] = {
 		readable = "Abundantly Bountiful Heavy Trunk",
 		model = 5128194,
@@ -7901,6 +7957,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "糖罐",
 			tw = "糖果桶",
 		},
+[659962] = {
+		readable = "Wood Debris Pile",
+		model = 4329937,
+		text = {
+			en = "Wood Debris Pile",
+		},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

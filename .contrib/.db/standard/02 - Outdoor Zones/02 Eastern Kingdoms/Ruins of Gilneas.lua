@@ -95,7 +95,7 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 			q(27322, {	-- Korok's Second Head
 				description = "If Forward Commander Onslaught is dead, you can turn this quest in to |cFFFFD700Deathguard Podrig|r at |cFFFFD700The Sepulcher|r.",
 				sourceQuest = 27290,	-- To Forsaken Forward Command
-				provider = { "i", 60956 },	-- Korok's Second Head
+				qs = 60956,	-- Korok's Second Head (QS!)
 				races = HORDE_ONLY,
 				crs = { 45301, 46657 },	-- Korok the Colossus
 				groups = {
@@ -227,6 +227,12 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 					},
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 Meet with Genn Greymane at Stormwind Harbor
+							provider = { "n", 214538 },	-- Genn Greymane <King of Gilneas>
+							coord = { 35.8, 28.4, STORMWIND_CITY },
+						}),
+					},
 				}),
 				q(78597, {	-- Clandestine Movements
 					qg = 212916,	-- Deathguard Elite
@@ -236,6 +242,12 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 					},
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 Meet with Lilian and Calia in Pyrewood Village
+							provider = { "n", 210965 },	-- Calia Menethil <The Pallid Lady>
+							coord = { 43.6, 73.2, SILVERPINE_FOREST },
+						}),
+					},
 				}),
 				q(78177, {	-- To Gilneas (A)
 					sourceQuest = 78596,	-- Summons to Lord Greymane
@@ -325,6 +337,12 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 					},
 					qg = 210905,	-- Princess Tess Greymane
 					-- coord = { 57.0, 53.0, RUINS_OF_GILNEAS },	-- Spawns with you.
+					groups = {
+						objective(1, {	-- 0/1 Open the gate to Gilneas
+							provider = { "o", 410897 },	-- Gilneas Gate
+							coord = { 56.0, 58.6, RUINS_OF_GILNEAS },
+						}),
+					},
 				}),
 				q(78186, {	-- Crushing the Crusade
 					sourceQuest = 78185,	-- Hounds of War

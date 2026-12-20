@@ -12,37 +12,109 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 59773 },	-- Seek the Ascended
 					provider = { "n", 166227 },	-- Kleia
 					coord = { 37.3, 76.4, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kleia
+							provider = { "n", 166227 },	-- Kleia
+							coord = { 37.4, 76.4, BASTION },
+						}),
+						objective(2, {	-- 0/1 Follow Kleia
+							provider = { "n", 165107 },	-- Kleia
+							coord = { 48.2, 72.6, BASTION },
+						}),
+					},
 				}),
 				q(57102, {	-- Pardon Our Dust
 					sourceQuests = { 59774 },	-- Welcome to Eternity
 					provider = { "n", 165107 },	-- Kleia
 					coord = { 41.8, 78.1, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Pick up an Anima Canister
+							provider = { "n", 166223 },	-- Anima Canister
+						}),
+						objective(2, {	-- 0/100% Anima recovered
+							providers = {
+								{ "n", 166161 },	-- Anima
+								{ "n", 166163 },	-- Centurion Goliath
+								{ "n", 156398 },	-- Centurion Goliath
+								{ "n", 166164 },	-- Centurion Colossus
+							},
+							coords = {
+								{ 42.4, 78.8, BASTION },
+								{ 42.6, 78.0, BASTION },
+								{ 42.6, 78.4, BASTION },
+							},
+						}),
+					},
 				}),
 				q(57584, {	-- A Fate Most Noble
 					sourceQuests = { 57102 },	-- Pardon Our Dust
 					provider = { "n", 158281 },	-- Greeter Mnemis
 					coord = { 41.9, 78.0, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Greeter Mnemis
+							provider = { "n", 158281 },	-- Greeter Mnemis
+							coord = { 42.2, 78.2, BASTION },
+						}),
+					},
 				}),
 				q(60735, {	-- Trouble in Paradise
 					sourceQuests = { 57584 },	-- A Fate Most Noble
 					provider = { "n", 165107 },	-- Kleia
 					coord = { 41.8, 78.1, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kleia
+							provider = { "n", 165107 },	-- Kleia
+							coord = { 48.2, 72.6, BASTION },
+						}),
+					},
 				}),
 				q(57261, {	-- Walk the Path, Aspirant
 					sourceQuests = { 60735 },	-- Trouble in Paradise
 					provider = { "n", 166306 },	-- Kalisthene
 					coord = { 42.2, 78.1, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Travel with Kleia
+							provider = { "n", 170415 },	-- Travel with Kleia
+						}),
+						objective(2, {	-- 0/1 See Bastion through Kleia's eyes
+							provider = { "n", 170416 },	-- See Bastion through Kleia's eyes
+						}),
+					},
 				}),
 				q(57676, {	-- The Things That Haunt Us
 					sourceQuests = { 57261 },	-- Walk the Path, Aspirant
 					provider = { "n", 165107 },	-- Kleia
 					coord = { 48.3, 72.7, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Enter the cave
+							provider = { "n", 158662 },	-- Cave Entrance
+						}),
+						objective(2, {	-- 0/12 Memories slain
+							providers = {
+								{ "n", 158628 },	-- Clinging Memory
+								{ "n", 158629 },	-- Bitter Memory
+							},
+							coords = {
+								{ 47.8, 72.0, BASTION },
+								{ 47.8, 71.8, BASTION },
+							},
+						}),
+					},
 				}),
 				q(57677, {	-- A Soulbind In Need
 					sourceQuests = { 57261 },	-- Walk the Path, Aspirant
 					provider = { "n", 165107 },	-- Kleia
 					coord = { 48.3, 72.7, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Enter the cave
+							provider = { "n", 158662 },	-- Cave Entrance
+						}),
+						objective(2, {	-- 0/1 Find Pelagos
+							provider = { "n", 166323 },	-- Pelagos
+						}),
+						objective(3, {	-- 0/1 Excruciating Memory slain
+							provider = { "n", 158630 },	-- Excruciating Memory
+						}),
 						i(175626),	-- Courageous Aspirant's Breeches
 						i(175625),	-- Humble Aspirant's Leggings
 						i(175623),	-- Judicious Aspirant's Legguards
@@ -57,6 +129,12 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 165107 },	-- Kleia
 					coord = { 48.3, 72.7, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Ride Theonara
+							provider = { "n", 158686 },	-- Theonara
+							coord = { 48.0, 74.0, BASTION },
+						}),
+					},
 				}),
 				q(57710, {	-- A Life of Service
 					sourceQuests = { 57709 },	-- The Aspirant's Crucible
@@ -77,7 +155,16 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 158807 },	-- Forgelite Sophone
 					coord = { 52.5, 82.7, BASTION },
 					groups = {
-						i(177954),	-- Condensed Anima Mote (QI!)
+						objective(1, {	-- 0/1 Activate the Anima Extractor
+							provider = { "n", 166599 },	-- Anima Extractor
+						}),
+						objective(3, {	-- 0/1 Condensed Anima Mote
+							providers = {
+								{ "i", 177954 },	-- Condensed Anima Mote
+								{ "o", 349706 },	-- Anima Canister
+							},
+							coord = { 54.9, 79.4, BASTION },
+						}),
 					},
 				}),
 				q(57263, {	-- The Cycle of Anima: Etherwyrms
@@ -85,7 +172,13 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 166577 },	-- Sika
 					coord = { 52.7, 82.5, BASTION },
 					groups = {
-						i(172516),	-- Glowing Viscera (QI!)
+						objective(1, {	-- 0/25 Glowing Viscera
+							provider = { "i", 172516 },	-- Glowing Viscera
+							crs = {
+								157274,	-- Languishing Etherwyrm
+								157277,	-- Starved Etherwyrm
+							},
+						}),
 					},
 				}),
 				q(57267, {	-- The Cycle of Anima: Flower Power
@@ -93,7 +186,9 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 166577 },	-- Sika
 					coord = { 52.7, 82.5, BASTION },
 					groups = {
-						i(172518),	-- Adrima's Lily (QI!)
+						objective(1, {	-- 0/6 Adrima's Lily
+							provider = { "i", 172518 },	-- Adrima's Lily
+						}),
 					},
 				}),
 				q(59920, {	-- Light the Forge, Forgelite
@@ -104,12 +199,28 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 158807 },	-- Forgelite Sophone
 					coord = { 52.5, 82.7, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Carry raw materials
+							provider = { "n", 166743 },	-- Carry Raw Materials
+						}),
+						objective(2, {	-- 0/2 Clear the vents
+							provider = { "n", 166744 },	-- Anima Forge Vent
+							coord = { 52.8, 83.4, BASTION },
+						}),
+					},
 				}),
 				q(57713, {	-- The Work of One's Hands
 					sourceQuests = { 59920 },	-- Light the Forge, Forgelite
 					provider = { "n", 158807 },	-- Forgelite Sophone
 					coord = { 52.9, 83.4, BASTION },
 					groups = {
+						objective(3, {	-- 0/1 Open a vent
+							provider = { "n", 159391 },	-- Anima Forge Vent
+							coord = { 52.8, 83.4, BASTION },
+						}),
+						objective(4, {	-- 0/1 Hold the heat steady
+							provider = { "n", 159338 },	-- Hold the heat steady
+						}),
 						i(173318),	-- Waylight Breastplate
 						i(173319),	-- Waylight Chainmail
 						i(173320),	-- Waylight Tunic
@@ -125,11 +236,34 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 57908 },	-- The True Crucible Awaits
 					provider = { "n", 158861 },	-- Pelagos
 					coord = { 51.7, 80.9, BASTION },
+					groups = {
+						objective(1, {	-- 0/8 Combat meditations completed
+							providers = {
+								{ "n", 159504 },	-- Sparring Aspirant
+								{ "n", 159505 },	-- Sparring Aspirant
+							},
+							coord = { 50.4, 80.4, BASTION },
+						}),
+					},
 				}),
 				q(57288, {	-- Assessing Your Strength
 					sourceQuests = { 57908 },	-- The True Crucible Awaits
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 51.7, 81.0, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Archilon defeated
+							provider = { "n", 158867 },	-- Archilon
+							coord = { 50.6, 82.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Epilon defeated
+							provider = { "n", 158869 },	-- Epilon
+							coord = { 50.6, 79.0, BASTION },
+						}),
+						objective(3, {	-- 0/1 Straticus defeated
+							provider = { "n", 158870 },	-- Straticus
+							coord = { 50.2, 80.4, BASTION },
+						}),
+					},
 				}),
 				q(57714, {	-- Assessing Your Spirit
 					sourceQuests = {
@@ -139,6 +273,10 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 81.6, 80.9, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Athanos challenged
+							provider = { "n", 158891 },	-- Athanos <Overtuned Sparring Assistant>
+							coord = { 51.2, 80.6, BASTION },
+						}),
 						i(173326),	-- Sparring Trainer's Gauntlets
 						i(173328),	-- Sparring Trainer's Gloves
 						i(173325),	-- Sparring Trainer's Grips
@@ -155,6 +293,22 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 159583 },	-- Kleia
 					coord = { 57.2, 86.5, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Don the vestments
+							provider = { "n", 159588 },	-- Don the Vestments
+						}),
+						objective(2, {	-- 0/1 Bathe in the pool
+							provider = { "n", 158330 },	-- Bathe in the Pool
+						}),
+						objective(3, {	-- 0/1 Ring the Vespers of Clarity
+							provider = { "n", 159590 },	-- Ring Bell
+						}),
+						objective(4, {	-- 0/1 Speak to Kleia
+							provider = { "n", 159583 },	-- Kleia
+							coord = { 57.2, 86.4, BASTION },
+						}),
+						objective(5, {	-- 0/3 Peer into Soul Mirror
+							provider = { "n", 159592 },	-- Soul Mirror
+						}),
 						i(173324),	-- Boots of Inner Calm
 						i(173323),	-- Contemplative Striders
 						i(173321),	-- Footguards of Self-Reflection
@@ -166,72 +320,228 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { DEATHKNIGHT },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60217, {	-- The Archon's Answer (Demon Hunter)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { DEMONHUNTER },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60218, {	-- The Archon's Answer (Druid)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { DRUID },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60219, {	-- The Archon's Answer (Hunter)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { HUNTER },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60220, {	-- The Archon's Answer (Mage)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { MAGE },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60221, {	-- The Archon's Answer (Monk)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { MONK },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60222, {	-- The Archon's Answer (Paladin)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { PALADIN },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60223, {	-- The Archon's Answer (Priest)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { PRIEST },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60224, {	-- The Archon's Answer (Rogue)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { ROGUE },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60225, {	-- The Archon's Answer (Shaman)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { SHAMAN },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60226, {	-- The Archon's Answer (Warlock)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { WARLOCK },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(60229, {	-- The Archon's Answer (Warrior)
 					sourceQuests = { 57266 },	-- The First Cleansing
 					provider = { "n", 158862 },	-- Kleia
 					coord = { 55.6, 86.4, BASTION },
 					classes = { WARRIOR },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Kalisthene
+							provider = { "n", 156217 },	-- Kalisthene
+							coord = { 53.4, 87.0, BASTION },
+						}),
+						objective(2, {	-- 0/1 Kleia Arrives
+							provider = { "n", 158862 },	-- Kleia
+							coord = { 55.6, 86.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Accept Kalisthene's gift
+							provider = { "n", 159749 },	-- Accept Kalisthene's gift
+						}),
+					},
 				}),
 				q(58174, {	-- All An Aspirant Can Do
 					sourceQuests = {
@@ -261,11 +571,47 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 57270 },	-- The Temple of Purity
 					provider = { "n", 159762 },	-- Eridia
 					coord = { 54.1, 73.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Aid Disciple Fotima
+							providers = {
+								{ "n", 159840 },	-- Disciple Fotima
+								{ "n", 160654 },	-- Danysia's Burden
+							},
+							coord = { 57.2, 71.4, BASTION },
+						}),
+						objective(2, {	-- 0/1 Aid Disciple Helene
+							provider = { "n", 160636 },	-- Disciple Helene
+							coord = { 58.0, 75.8, BASTION },
+						}),
+						objective(3, {	-- 0/1 Aid Disciple Lykaste
+							provider = { "n", 159841 },	-- Disciple Lykaste
+							coord = { 60.0, 73.6, BASTION },
+						}),
+						objective(4, {	-- 0/16 Galistos' Burden slain
+							provider = { "n", 160694 },	-- Galistos' Burden
+							coord = { 58.0, 75.6, BASTION },
+						}),
+						objective(5, {	-- 0/4 Galistos' Burden slain
+							provider = { "n", 176620 },	-- Galistos' Burden
+						}),
+						objective(6, {	-- 0/3 Galistos' Burden slain
+							provider = { "n", 176619 },	-- Galistos' Burden
+						}),
+						objective(7, {	-- 0/2 Galistos' Burden slain
+							provider = { "n", 176621 },	-- Galistos' Burden
+						}),
+					},
 				}),
 				q(57264, {	-- On The Edge of a Revelation
 					sourceQuests = { 57270 },	-- The Temple of Purity
 					provider = { "n", 157673 },	-- Disciple Kosmas
 					coord = { 56.7, 74.4, BASTION },
+					groups = {
+						objective(1, {	-- 0/11 Aspirants inspired to action
+							provider = { "n", 157242 },	-- Vulnerable Aspirant
+							coord = { 57.2, 70.8, BASTION },
+						}),
+					},
 				}),
 				q(57716, {	-- A Wayward Disciple?
 					sourceQuests = {
@@ -275,6 +621,14 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 159762 },	-- Eridia
 					coord = { 59.4, 78.0, BASTION },
 					groups = {
+						objective(2, {	-- 0/1 Find the missing disciple
+							provider = { "n", 159896 },	-- Disciple Nikolon
+							coord = { 59.8, 69.2, BASTION },
+						}),
+						objective(3, {	-- 0/1 Escort Disciple Nikolon to Eridia
+							provider = { "n", 159762 },	-- Eridia <Hand of Purity>
+							coord = { 54.0, 73.6, BASTION },
+						}),
 						i(173343),	-- Belt of Uncertain Devotion
 						i(173342),	-- Cinch of Uncertain Devotion
 						i(173340),	-- Cincture of Uncertain Devotion
@@ -285,12 +639,38 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 57716 },	-- A Wayward Disciple?
 					provider = { "n", 159762 },	-- Eridia
 					coord = { 54.1, 73.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Assist Eridia
+							providers = {
+								{ "n", 159906 },	-- Eridia <Hand of Purity>
+								{ "n", 159911 },	-- Nikolon's Despair
+							},
+							coords = {
+								{ 60.2, 78.0, BASTION },
+								{ 60.0, 77.8, BASTION },
+							},
+						}),
+						objective(2, {	-- 0/1 Speak to Fallen Disciple Nikolon
+							provider = { "n", 159900 },	-- Fallen Disciple Nikolon
+							coord = { 60.0, 77.8, BASTION },
+						}),
+						objective(3, {	-- 0/1 Speak to Eridia
+							provider = { "n", 159762 },	-- Eridia <Hand of Purity>
+							coord = { 54.0, 73.6, BASTION },
+						}),
+					},
 				}),
 				q(57037, {	-- A Once Sweet Sound
 					sourceQuests = { 57717 },	-- Step Back From That Ledge, My Friend
 					provider = { "n", 159762 },	-- Eridia
 					coord = { 59.3, 77.0, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Vesper of Purity cleansed
+							provider = { "n", 157622 },	-- Vesper of Purity
+						}),
+						objective(2, {	-- 0/1 Vesper of Harmony cleansed
+							provider = { "n", 157625 },	-- Vesper of Harmony
+						}),
 						i(176335),	-- Chime of Melodic Reflection
 						i(176333),	-- Melody Defender's Bulwark
 					},
@@ -300,23 +680,31 @@ maproot(SHADOWLANDS, BASTION, {
 					altQuests = { 60292 },	-- Dangerous Discourse
 					provider = { "o", 344726  },	-- Dark Sermon
 					coord = { 57.2, 71.8, BASTION },
-					groups = {
-						i(171215),	-- Dark Sermon (QI!)
-					},
+					qi = 171215,	-- Dark Sermon (PQI!)
 				}),
 				q(60292, {	-- Dangerous Discourse
 					sourceQuests = { 57717 },	-- Step Back From That Ledge, My Friend
 					altQuests = { 57719 },	-- Dangerous Discourse
 					provider = { "n", 159762 },	-- Eridia
 					coord = { 61.2, 74.3, BASTION },
-					groups = {
-						i(171215),	-- Dark Sermon (QI!)
-					},
+					qi = 171215,	-- Dark Sermon (PQI!)
 				}),
 				q(59147, {	-- The Hand of Purification
 					sourceQuests = { 57717 },	-- Step Back From That Ledge, My Friend
 					provider = { "n", 159762 },	-- Eridia
 					coord = { 59.3, 77.0, BASTION },
+					groups = {
+						objective(1, {	-- 0/100% Temple "cleansed"
+							providers = {
+								{ "n", 157558 },	-- Rising Despair
+								{ "n", 157560 },	-- Congealed Doubt
+								{ "n", 157599 },	-- Forsworn Acolyte
+								{ "n", 157557 },	-- Forsworn Recruit
+								{ "n", 168119 },	-- Terrified Steward
+								{ "n", 157660 },	-- Forsworn Ascended
+							},
+						}),
+					},
 				}),
 				q(57446, {	-- The Enemy You Know
 					sourceQuests = {
@@ -327,12 +715,39 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 159762 },	-- Kleia
 					coord = { 61.3, 74.4, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Follow Eridia
+							provider = { "n", 164377 },	-- Eridia <Hand of Purity>
+							coord = { 61.2, 74.4, BASTION },
+						}),
+						objective(2, {	-- 0/1 Speak to Kosmas
+							provider = { "n", 164378 },	-- Disciple Kosmas
+							coord = { 63.4, 72.0, BASTION },
+						}),
+						objective(4, {	-- 0/1 Central Vesper struck
+							provider = { "n", 164256 },	-- Purity Vesper
+						}),
+						objective(5, {	-- 0/1 South Vesper struck
+							provider = { "n", 164257 },	-- Purity Vesper
+						}),
+						objective(6, {	-- 0/1 North Vesper struck
+							provider = { "n", 164254 },	-- Purity Vesper
+						}),
+					},
 				}),
 				q(57269, {	-- The Hand of Doubt
 					sourceQuests = { 57446 },	-- The Enemy You Know
 					provider = { "n", 157673 },	-- Disciple Kosmas
 					coord = { 64.2, 71.4, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Speak to Disciple Kosmas
+							provider = { "n", 157673 },	-- Disciple Kosmas
+							coord = { 56.6, 74.4, BASTION },
+						}),
+						objective(2, {	-- 0/1 Defeat Lysonia
+							provider = { "n", 168299 },	-- Lysonia <Hand of Doubt>
+							coord = { 64.4, 71.2, BASTION },
+						}),
 						i(176337),	-- Skytone Quickblade
 						i(176388),	-- Guidenote Dagger
 						i(176390),	-- Silverchime Gavel
@@ -348,25 +763,41 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 57269 },	-- The Hand of Doubt
 					provider = { "n", 157687 },	-- Vesiphone
 					coord = { 64.4, 71.0, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Fly with Vesiphone
+							provider = { "n", 157687 },	-- Vesiphone <Paragon of Purity>
+							coord = { 64.6, 71.0, BASTION },
+						}),
+					},
 				}),
 				------ Chapter 4 ------
 				q(58976, {	-- Chasing a Memory
 					sourceQuests = { 57447 },	-- Purity's Prerogative
 					provider = { "n", 156238 },	-- Kleia
 					coord = { 53.8, 73.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Kleia arrives
+							provider = { "n", 167038 },	-- Kleia
+							coord = { 54.4, 64.2, BASTION },
+						}),
+					},
 				}),
 				q(58771, {	-- Directions Not Included
 					sourceQuests = { 58976 },	-- Chasing a Memory
 					provider = { "n", 167034 },	-- Mikanikos
 					coord = { 54.7, 64.1, BASTION },
 					groups = {
-						i(178092),	-- Battered Scroll (QI!)
-						o_repeated({
-							i(178046),	-- Locus Manual (QI!)
-							o(350064),	-- Battered Scrollcase
-							o(350065),	-- Creased Scroll
-							o(350066),	-- Dusty Scroll Bundle
-							o(350067),	-- Tattered Scroll
+						objective(1, {	-- 0/1 Locus Manual
+							providers = {
+								{ "i", 178046 },	-- Locus Manual
+								{ "o", 350064 },	-- Battered Scrollcase
+								{ "o", 350065 },	-- Creased Scroll
+								{ "o", 350066 },	-- Dusty Scroll Bundle
+								{ "o", 350067 },	-- Tattered Scroll
+							},
+						}),
+						objective(2, {	-- 0/12 Battered Scroll
+							provider = { "i", 178092 },	-- Battered Scroll
 						}),
 					},
 				}),
@@ -375,7 +806,13 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 167034 },	-- Mikanikos
 					coord = { 54.7, 64.1, BASTION },
 					groups = {
-						i(178094),	-- Centurion Core (QI!)
+						objective(1, {	-- 0/12 Centurion Core
+							provider = { "i", 178094 },	-- Centurion Core
+							crs = {
+								166867,	-- Converted Praetor
+								166869,	-- Dark Goliath
+							},
+						}),
 					},
 				}),
 				q(58800, {	-- The Mnemonic Locus
@@ -386,6 +823,9 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 167034 },	-- Mikanikos
 					coord = { 57.1, 61.6, BASTION },
 					groups = {
+						objective(1, {	-- 0/7 Conduits activated
+							provider = { "n", 167039 },	-- Anima Conduit
+						}),
 						i(175704),	-- Reverberating Silver Band
 					},
 				}),
@@ -394,7 +834,19 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 167034 },	-- Mikanikos
 					coord = { 57.5, 61.8, BASTION },
 					groups = {
-						i(183802),	-- Memory of the Forsworn (QI!)
+						objective(1, {	-- 0/1 Speak to Mikanikos
+							provider = { "n", 167034 },	-- Mikanikos <Forgelite Prime>
+							coord = { 57.2, 55.2, BASTION },
+						}),
+						objective(2, {	-- 0/10 Memory of the Forsworn
+							provider = { "i", 183802 },	-- Memory of the Forsworn
+							coord = { 57.4, 61.8, BASTION },
+							cr = 162492,	-- Forsworn Memory Fragment
+						}),
+						objective(3, {	-- 0/1 Imbue the Fragment of Lysonia
+							provider = { "n", 167551 },	-- Fragment of Lysonia
+							coord = { 57.6, 61.6, BASTION },
+						}),
 					},
 				}),
 				q(58978, {	-- Lysonia's Truth
@@ -407,6 +859,14 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 167034 },	-- Mikanikos
 					coord = { 57.2, 55.3, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Speak to Mikanikos
+							provider = { "n", 167034 },	-- Mikanikos <Forgelite Prime>
+							coord = { 57.2, 55.2, BASTION },
+						}),
+						objective(2, {	-- 0/1 Locus-Keeper Mnemis defeated
+							provider = { "n", 167036 },	-- Locus-Keeper Mnemis
+							coord = { 57.2, 55.2, BASTION },
+						}),
 						i(173331),	-- Courageous Aspirant's Helm
 						i(173330),	-- Humble Aspirant's Helm
 						i(173315),	-- Judicious Aspirant's Helm
@@ -418,13 +878,19 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 167035 },	-- Locus-Keeper Mnemis
 					coord = { 57.2, 55.2, BASTION },
 					groups = {
-						o(350889, {	-- Cache of the Archon
-							coord = { 60.6, 61.9, BASTION },
-							groups = { i(178146) },	-- Carved Kyrian Idol (QI!)
-						}),
-						o(350888, {	-- Cache of the Paragons
+						objective(2, {	-- 0/1 Ceremonial Offering
+							providers = {
+								{ "i", 178145 },	-- Ceremonial Offering
+								{ "o", 350888 },	-- Cache of the Paragons
+							},
 							coord = { 59.9, 58.2, BASTION },
-							groups = { i(178145) },	-- Ceremonial Offering (QI!)
+						}),
+						objective(4, {	-- 0/1 Carved Kyrian Idol
+							providers = {
+								{ "i", 178146 },	-- Carved Kyrian Idol
+								{ "o", 350889 },	-- Cache of the Archon
+							},
+							coord = { 60.6, 61.9, BASTION },
 						}),
 					},
 				}),
@@ -432,11 +898,55 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 58980 },	-- Mnemis, At Your Service
 					provider = { "n", 167035 },	-- Locus-Keeper Mnemis
 					coord = { 58.8, 65.2, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Gain entry to the Vault of the Archon
+							provider = { "n", 167367 },	-- Gain Entry
+						}),
+						objective(4, {	-- 0/1 Follow Mikanikos
+							provider = { "n", 167498 },	-- Mikanikos <Forgelite Prime>
+							coord = { 57.8, 68.4, BASTION },
+						}),
+						objective(5, {	-- 0/1 Help Kleia
+							provider = { "n", 167499 },	-- Kleia
+							coord = { 57.8, 66.8, BASTION },
+						}),
+						objective(6, {	-- 0/5 Forsworn slain
+							providers = {
+								{ "n", 167508 },	-- Umbral Phalynx
+								{ "n", 167509 },	-- Forsworn Researcher
+								{ "n", 167510 },	-- Dark Vault-Seeker
+							},
+							coord = { 57.8, 66.8, BASTION },
+						}),
+					},
 				}),
 				q(60180, {	-- A Paragon's Reflection
 					sourceQuests = { 58843 },	-- The Vault of the Archon
 					provider = { "n", 167504 },	-- Vault-Keeper Mnemis
 					coord = { 56.1, 67.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Final Memory Revealed
+							provider = { "n", 167379 },	-- Final Memory Revealed
+						}),
+						objective(2, {	-- 0/1 The Archon
+							provider = { "n", 167514 },	-- Eye of the Archon
+						}),
+						objective(3, {	-- 0/1 Paragon of Purity
+							provider = { "n", 167516 },	-- Eye of Purity
+						}),
+						objective(4, {	-- 0/1 Paragon of Wisdom
+							provider = { "n", 167513 },	-- Eye of Wisdom
+						}),
+						objective(5, {	-- 0/1 Paragon of Courage
+							provider = { "n", 167511 },	-- Eye of Courage
+						}),
+						objective(6, {	-- 0/1 Paragon of Humility
+							provider = { "n", 167515 },	-- Eye of Humility
+						}),
+						objective(7, {	-- 0/1 Paragon of Loyalty
+							provider = { "n", 174542 },	-- Eye of Loyalty
+						}),
+					},
 				}),
 				q(60013, {	-- Leave it to Mnemis
 					sourceQuests = { 60180 },	-- A Paragon's Reflection
@@ -491,6 +1001,12 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 60005 },	-- Imminent Danger
 					provider = { "n", 167873 },	-- Thanikos
 					coord = { 41.7, 55.1, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Thanikos
+							provider = { "n", 167873 },	-- Thanikos <Hand of Courage>
+							coord = { 41.8, 55.2, BASTION },
+						}),
+					},
 				}),
 				q(60009, {	-- Fight Another Day
 					sourceQuests = { 60006 },	-- Now or Never
@@ -504,15 +1020,45 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 60006 },	-- Now or Never
 					provider = { "n", 167134 },	-- Thanikos
 					coord = { 40.5, 55.2, BASTION },
+					groups = {
+						objective(1, {	-- 0/100% House of Constructs forces slain
+							providers = {
+								{ "n", 166925 },	-- Rotting Discard
+								{ "n", 166930 },	-- Skullboar Spinebreaker
+								{ "n", 166928 },	-- Decrepit Bilespawn
+								{ "n", 166931 },	-- Bonewrought Thrasher
+								{ "n", 166932 },	-- Hulking Warflesh
+								{ "n", 167151 },	-- Frail Spotter
+							},
+						}),
+					},
 				}),
 				q(60007, {	-- Stay Scrappy
 					sourceQuests = { 60006 },	-- Now or Never
 					provider = { "n", 167135 },	-- Mikanikos
 					coord = { 40.7, 55.5, BASTION },
 					groups = {
-						i(178043),	-- Anima Conflux (QI!)
-						i(178041),	-- Archonic Resonator (QI!)
-						i(178042),	-- Eternity Plating (QI!)
+						objective(1, {	-- 0/1 Anima Conflux
+							providers = {
+								{ "i", 178043 },	-- Anima Conflux
+								{ "o", 349976 },	-- Anima Conflux
+							},
+							coord = { 40.8, 52.3, BASTION },
+						}),
+						objective(2, {	-- 0/1 Eternity Plating
+							providers = {
+								{ "i", 178042 },	-- Eternity Plating
+								{ "o", 349975 },	-- Eternity Plating
+							},
+							coord = { 39.7, 52.6, BASTION },
+						}),
+						objective(3, {	-- 0/1 Archonic Resonator
+							providers = {
+								{ "i", 178041 },	-- Archonic Resonator
+								{ "o", 349974 },	-- Archonic Resonator
+							},
+							coord = { 39.4, 49.0, BASTION },
+						}),
 					},
 				}),
 				q(60053, {	-- Clear as Crystal
@@ -532,6 +1078,17 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 167164 },	-- Thanikos
 					groups = {
+						objective(2, {	-- 0/1 Necrotic Summoner slain
+							providers = {
+								{ "n", 166926 },	-- Necrotic Summoner
+								{ "n", 166936 },	-- Keeneye Bowman
+								{ "n", 166941 },	-- War Wraith
+								{ "n", 168593 },	-- Undying Soldier
+								{ "n", 166935 },	-- Undying Soldier
+								{ "n", 166937 },	-- Dauntless Champion
+								{ "n", 167404 },	-- Dauntless Champion
+							},
+						}),
 						i(178140),	-- Archonic Resonator (QI!)
 					},
 				}),
@@ -543,6 +1100,10 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 167423 },	-- Thanikos
 					coord = { 39.4, 55.2, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Speak to Thanikos
+							provider = { "n", 167423 },	-- Thanikos <Hand of Courage>
+							coord = { 39.4, 55.2, BASTION },
+						}),
 						i(173338),	-- Waylight Shoulderpads
 						i(173336),	-- Waylight Epaulets
 						i(173339),	-- Waylight Shoulderguards
@@ -553,12 +1114,24 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 60054 },	-- The Final Countdown
 					provider = { "n", 167460 },	-- Thanikos
 					coord = { 38.9, 55.2, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Speak to Thanikos
+							provider = { "n", 167460 },	-- Thanikos <Hand of Courage>
+							coord = { 39.0, 55.2, BASTION },
+						}),
+					},
 				}),
 				------ Chapter 7 ------
 				q(60056, {	-- Follow the Path
 					sourceQuests = { 60055 },	-- A Time for Courage
 					provider = { "n", 167583 },	-- Disciple Apolon
 					coord = { 40.9, 55.1, BASTION },
+					groups = {
+						objective(3, {	-- 0/1 Navarros slain
+							provider = { "n", 159423 },	-- Navarros <Flight Master>
+							coord = { 51.4, 46.8, BASTION },
+						}),
+					},
 				}),
 				q(61096, {	-- The Arbiter's Will
 					sourceQuests = { 60056 },	-- Follow the Path
@@ -586,6 +1159,17 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 59554 },	-- A Fine Journey
 					provider = { "n", 158078 },	-- Keeper Mnemis
 					coord = { 46.9, 63.4, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Meditate on first scroll
+							provider = { "n", 158612 },	-- Scroll of Remembrance
+						}),
+						objective(2, {	-- 0/1 Meditate on second scroll
+							provider = { "n", 164752 },	-- Scroll of Remembrance
+						}),
+						objective(3, {	-- 0/1 Meditate on third scroll
+							provider = { "n", 164762 },	-- Scroll of Remembrance
+						}),
+					},
 				}),
 				q(57551, {	-- Agthia's Path
 					sourceQuests = { 57549 },	-- In Agthia's Memory
@@ -596,16 +1180,45 @@ maproot(SHADOWLANDS, BASTION, {
 					sourceQuests = { 57551 },	-- Agthia's Path
 					provider = { "n", 158178 },	-- Agthian Defender
 					coord = { 46.4, 63.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/5 Wounded Kyrian healed
+							provider = { "n", 158319 },	-- Wounded Defender
+							coord = { 44.4, 65.6, BASTION },
+						}),
+					},
 				}),
 				q(57552, {	-- Warriors of the Void
 					sourceQuests = { 57551 },	-- Agthia's Path
 					provider = { "n", 158181 },	-- Agthia
 					coord = { 46.5, 63.4, BASTION },
+					groups = {
+						objective(1, {	-- 0/15 Void forces slain
+							providers = {
+								{ "n", 158160 },	-- Seething Voidripper
+								{ "n", 158177 },	-- Void Lasher
+								{ "n", 166317 },	-- Voidbound Commander
+								{ "n", 167204 },	-- Seething Voidripper
+								{ "n", 173966 },	-- Seething Voidripper
+								{ "n", 158161 },	-- Voidguard Invader
+								{ "n", 158256 },	-- Corrupted Cloudfeather
+								{ "n", 166319 },	-- Twisted Voidcaller
+								{ "n", 173963 },	-- Vile Oozeling
+								{ "n", 250245 },	-- Seething Voidripper
+								{ "n", 158162 },	-- Vile Oozeling
+								{ "n", 167203 },	-- Void Lasher
+							},
+						}),
+					},
 				}),
 				q(57554, {	-- Wicked Gateways
 					sourceQuests = { 57551 },	-- Agthia's Path
 					provider = { "n", 158181 },	-- Agthia
 					coord = { 46.5, 63.4, BASTION },
+					groups = {
+						objective(1, {	-- 0/3 Void Portal destroyed
+							provider = { "n", 158238 },	-- Void Portal
+						}),
+					},
 				}),
 				q(57555, {	-- Shadow's Fall
 					sourceQuests = {
@@ -616,6 +1229,10 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 158181 },	-- Agthia
 					coord = { 46.5, 63.4, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Tezulat the Annihilator slain
+							provider = { "n", 158290 },	-- Tezulat the Annihilator
+							coord = { 44.8, 68.6, BASTION },
+						}),
 						i(175719),	-- Agitha's Void-Tinged Speartip
 					},
 				}),
@@ -626,7 +1243,11 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 164640 },	-- Kowalskos
 					coord = { 42.8, 42.7, BASTION },
 					groups = {
-						i(175791),	-- Ariella's Wing (QI!)
+						objective(1, {	-- 0/1 Ariella's Wing
+							provider = { "i", 175791 },	-- Ariella's Wing
+							coord = { 47.6, 36.2, BASTION },
+							cr = 164819,	-- Ariella
+						}),
 					},
 				}),
 				q(59263, {	-- Feathers of Flight
@@ -647,7 +1268,24 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 164640 },	-- Kowalskos
 					coord = { 42.8, 42.7, BASTION },
 					groups = {
-						i(175968),	-- Animyllis Bloom (QI!)
+						objective(1, {	-- 0/10 Animyllis Bloom
+							providers = {
+								{ "i", 175968 },	-- Animyllis Bloom
+								{ "o", 346108 },	-- Animyllis Bloom
+							},
+							coords = {
+								{ 40.8, 43.0, BASTION },
+								{ 41.5, 45.9, BASTION },
+								{ 41.6, 44.1, BASTION },
+								{ 43.6, 47.0, BASTION },
+								{ 45.2, 47.1, BASTION },
+								{ 47.7, 47.7, BASTION },
+								{ 49.4, 46.1, BASTION },
+								{ 49.7, 53.8, BASTION },
+								{ 50.1, 48.8, BASTION },
+								{ 50.3, 50.4, BASTION },
+							},
+						}),
 					},
 				}),
 				q(59351, {	-- Strings and Things
@@ -655,7 +1293,9 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 164640 },	-- Kowalskos
 					coord = { 42.8, 42.7, BASTION },
 					groups = {
-						i(175967),	-- Etherwyrm Filament (QI!)
+						objective(1, {	-- 0/10 Etherwyrm Filament
+							provider = { "i", 175967 },	-- Etherwyrm Filament
+						}),
 					},
 				}),
 				q(59311, {	-- How to Catch a Glimmerfly
@@ -666,7 +1306,9 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 164640 },	-- Kowalskos
 					coord = { 42.8, 42.7, BASTION },
 					groups = {
-						i(176812),	-- Animyllis Bloom (QI!)
+						objective(1, {	-- 0/5 Glimmerflies captured
+							provider = { "i", 176812 },	-- Animyllis Bloom
+						}),
 						i(180839),	-- Helpful Glimmerfly (PET!)
 					},
 				}),
@@ -691,15 +1333,47 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 158004 },	-- Zosime
 					coord = { 51.3, 59.6, BASTION },
 					groups = {
-						i(172039),	-- Comfy Comfort Pillow (QI!)
-						i(172036),	-- Kala's Slobber Ball (QI!)
-						i(172037),	-- Mister Mikanikos (QI!)
+						objective(1, {	-- 0/1 Kala's Slobber Ball
+							providers = {
+								{ "i", 172036 },	-- Kala's Slobber Ball
+								{ "o", 335610 },	-- Kala's Slobber Ball
+							},
+							coord = { 51.1, 58.7, BASTION },
+						}),
+						objective(2, {	-- 0/1 Mister Mikanikos
+							providers = {
+								{ "i", 172037 },	-- Mister Mikanikos
+								{ "o", 335611 },	-- Mister Mikanikos
+							},
+							coord = { 49.6, 60.0, BASTION },
+						}),
+						objective(3, {	-- 0/1 Comfy Comfort Pillow
+							providers = {
+								{ "i", 172039 },	-- Comfy Comfort Pillow
+								{ "o", 335612 },	-- Comfy Comfort Pillow
+							},
+							coord = { 52.9, 58.1, BASTION },
+						}),
 					},
 				}),
 				q(57538, {	-- Disturbing the Peace
 					sourceQuests = { 57529 },	-- Garden in Turmoil
 					provider = { "n", 158004 },	-- Zosime
 					coord = { 51.3, 59.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/10 Anima-Starved creatures slain
+							providers = {
+								{ "n", 158054 },	-- Anima-Starved Wyrm
+								{ "n", 175039 },	-- Anima-Starved Cloudfeather
+								{ "n", 158110 },	-- Anima-Starved Cloudfeather
+								{ "n", 175038 },	-- Anima-Starved Wyrm
+							},
+							coords = {
+								{ 49.6, 59.8, BASTION },
+								{ 51.8, 54.8, BASTION },
+							},
+						}),
+					},
 				}),
 				q(57547, {	-- A Test of Courage
 					sourceQuests = {
@@ -708,13 +1382,29 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 158004 },	-- Zosime
 					coord = { 51.3, 59.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Bell of Remembrance rung
+							provider = { "o", 335614 },	-- Vesper of Remembrance
+							coord = { 51.8, 54.8, BASTION },
+						}),
+					},
 				}),
 				q(57568, {	-- Tough Love
 					sourceQuests = { 57547 },	-- A Test of Courage
 					provider = { "n", 158004 },	-- Zosime
 					coord = { 51.2, 56.8, BASTION },
 					groups = {
-						i(172141),	-- Korinna's Allaying Crook (QI!)
+						objective(1, {	-- 0/1 Kala slain
+							provider = { "n", 158254 },	-- Kala
+							coord = { 46.0, 56.8, BASTION },
+						}),
+						objective(2, {	-- 0/1 Korinna's Allaying Crook
+							providers = {
+								{ "i", 172141 },	-- Korinna's Allaying Crook
+								{ "o", 335637 },	-- Korinna's Allaying Crook
+							},
+							coord = { 45.9, 56.7, BASTION },
+						}),
 						i(175616),	-- Courageous Aspirant's Gloves
 						i(175619),	-- Humble Aspirant's Gauntlets
 						i(175617),	-- Judicious Aspirant's Gauntlets
@@ -727,13 +1417,37 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 159248 },	-- Haetio
 					coord = { 36.6, 37.6, BASTION },
 					groups = {
-						i(175277),	-- Forsworn Uniform Piece (QI!)
-						i(173029),	-- Quartermaster's Insignia (QI!)
+						objective(1, {	-- 0/3 Forsworn Uniform Piece
+							provider = { "i", 175277 },	-- Forsworn Uniform Piece
+							crs = {
+								164371,	-- Forsworn Looter
+								164380,	-- Forsworn Vandal
+							},
+						}),
+						objective(2, {	-- 0/1 Quartermaster's Insignia
+							provider = { "i", 173029 },	-- Quartermaster's Insignia
+							coord = { 40.4, 40.8, BASTION },
+							cr = 159319,	-- Quartermaster Taelica
+						}),
 					},
 				}),
 				q(59207, {	-- Unshackled Knowledge
 					provider = { "n", 159248 },	-- Haetio
 					coord = { 36.6, 37.6, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Curator Lano freed
+							provider = { "n", 165961 },	-- Curator Lano
+							coord = { 39.0, 40.2, BASTION },
+						}),
+						objective(2, {	-- 0/1 Librarian Eratus freed
+							provider = { "n", 165962 },	-- Librarian Eratus
+							coord = { 40.0, 40.4, BASTION },
+						}),
+						objective(3, {	-- 0/1 Historian Tyrana freed
+							provider = { "n", 165963 },	-- Historian Tyrana
+							coord = { 38.8, 38.8, BASTION },
+						}),
+					},
 				}),
 				q(57861, {	-- Just Act Natural
 					sourceQuests = {
@@ -748,7 +1462,13 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 159272 },	-- Artificer Ligiea
 					coord = { 42.7, 39.3, BASTION },
 					groups = {
-						i(175754),	-- Mark of Humility (QI!)
+						objective(1, {	-- 0/1 Mark of Humility
+							providers = {
+								{ "i", 175754 },	-- Mark of Humility
+								{ "o", 345453 },	-- Kalliope's Cache
+							},
+							coord = { 40.4, 36.6, BASTION },
+						}),
 					},
 				}),
 				q(57914, {	-- Mark of Knowledge
@@ -756,7 +1476,21 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 159272 },	-- Artificer Ligiea
 					coord = { 42.7, 39.3, BASTION },
 					groups = {
-						i(175755),	-- Mark of Knowledge (QI!)
+						objective(1, {	-- 0/1 Forsworn Interrogator questioned
+							provider = { "n", 164543 },	-- Forsworn Interrogator
+							coord = { 41.8, 37.6, BASTION },
+						}),
+						objective(2, {	-- 0/1 Forsworn Researcher questioned
+							provider = { "n", 164505 },	-- Forsworn Researcher
+							coord = { 42.0, 37.0, BASTION },
+						}),
+						objective(4, {	-- 0/1 Mark of Knowledge
+							providers = {
+								{ "i", 175755 },	-- Mark of Knowledge
+								{ "o", 345454 },	-- Kalliope's Cache
+							},
+							coord = { 42.6, 34.7, BASTION },
+						}),
 					},
 				}),
 				q(57966, {	-- You Go First
@@ -766,31 +1500,47 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 159272 },	-- Artificer Ligiea
 					coord = { 43.1, 38.4, BASTION },
+					groups = {
+						objective(2, {	-- 0/1 First Guardian of Kalliope slain
+							provider = { "n", 160110 },	-- First Guardian of Kalliope
+							coord = { 43.4, 38.6, BASTION },
+						}),
+						objective(3, {	-- 0/1 Disarm the first set of traps
+							provider = { "n", 159802 },	-- Trap Switch
+						}),
+						objective(4, {	-- 0/1 Disarm the second set of traps
+							provider = { "n", 159809 },	-- Trap Switch
+						}),
+						objective(5, {	-- 0/1 Disarm the third set of traps
+							provider = { "n", 159810 },	-- Trap Switch
+						}),
+					},
 				}),
 				q(57989, {	-- The Spear of Kalliope
 					sourceQuests = { 57966 },	-- You Go First
 					provider = { "n", 159272 },	-- Artificer Ligiea
 					coord = { 61.8, 50.3, 1714 },	-- Third Chamber of Kalliope
 					groups = {
-						i(173354),	-- Spear of Kalliope (QI!)
+						objective(1, {	-- 0/1 Artificer Ligiea slain
+							provider = { "n", 164604 },	-- Artificer Ligiea
+						}),
+						objective(2, {	-- 0/1 Spear of Kalliope
+							provider = { "i", 173354 },	-- Spear of Kalliope
+						}),
 					},
 				}),
 				q(60906, {	-- Rightful Resting Place [Non-Kyrian]
 					sourceQuests = { 57989 },	-- The Spear of Kalliope
 					provider = { "n", 159248 },	-- Haetio
 					coord = { 43.2, 38.5, BASTION },
-					groups = {
-						i(180452),	-- Spear of Kalliope (QI!)
-					},
+					qi = 180452,	-- Spear of Kalliope (PQI!)
 				}),
 				q(57967, {	-- Rightful Resting Place [Kyrian]
 					sourceQuests = { 57989 },	-- The Spear of Kalliope
 					provider = { "n", 159248 },	-- Haetio
 					coord = { 43.2, 38.5, BASTION },
 					customCollect = "SL_COV_KYR",
-					groups = {
-						i(180452),	-- Spear of Kalliope (QI!)
-					},
+					qi = 180452,	-- Spear of Kalliope (PQI!)
 				}),
 			}),
 			header(HEADERS.AchCriteria, 14801.05, {	-- Pride or Unit
@@ -818,19 +1568,35 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 157696 },	-- Nemea
 					coord = { 57.2, 39.2, BASTION },
+					groups = {
+						objective(1, {	-- 0/5 Tamed Larion met
+							provider = { "n", 158767 },	-- Tamed Larion
+							coord = { 56.8, 39.2, BASTION },
+						}),
+					},
 				}),
 				q(58038, {	-- All Natural Chews
 					sourceQuests = { 58037 },	-- Part of the Pride
 					provider = { "n", 157696 },	-- Nemea
 					coord = { 57.2, 39.2, BASTION },
 					groups = {
-						i(173690),	-- Cloudstrider Antler (QI!)
+						objective(1, {	-- 0/5 Cloudstrider Antler
+							provider = { "i", 173690 },	-- Cloudstrider Antler
+							coord = { 56.8, 44.0, BASTION },
+							cr = 159298,	-- Gilded Cloudstrider
+						}),
 					},
 				}),
 				q(58039, {	-- Larion at Large
 					sourceQuests = { 58037 },	-- Part of the Pride
 					provider = { "n", 157696 },	-- Nemea
 					coord = { 57.2, 39.2, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Andira retrieved
+							provider = { "n", 160189 },	-- Andira
+							coord = { 55.2, 44.2, BASTION },
+						}),
+					},
 				}),
 				q(58040, {	-- With Lance and Larion
 					sourceQuests = {
@@ -839,8 +1605,12 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 157696 },	-- Nemea
 					coord = { 57.2, 39.2, BASTION },
+					qi = 173692,	-- Nemea's Javelin (PQI!)
 					groups = {
-						i(173692),	-- Nemea's Javelin (QI!)
+						objective(1, {	-- 0/5 Cloudfeather Greatwing slain
+							provider = { "n", 159192 },	-- Cloudfeather Greatwing
+							coord = { 56.4, 47.6, BASTION },
+						}),
 					},
 				}),
 				q(58041, {	-- Providing for the Pack
@@ -851,7 +1621,11 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 157696 },	-- Nemea
 					coord = { 57.2, 39.2, BASTION },
 					groups = {
-						i(173702),	-- Cloudfeather Essence (QI!)
+						objective(1, {	-- 0/10 Cloudfeather Essence
+							provider = { "i", 173702 },	-- Cloudfeather Essence
+							coord = { 56.2, 48.0, BASTION },
+							cr = 159289,	-- Juvenile Cloudfeather
+						}),
 					},
 				}),
 				q(58042, {	-- On Larion Wings
@@ -862,6 +1636,13 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 157696 },	-- Nemea
 					coord = { 57.2, 39.2, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Andira mounted
+							provider = { "n", 160255 },	-- Andira
+							coord = { 56.8, 39.4, BASTION },
+						}),
+						objective(2, {	-- 0/100% Fly through the rings
+							provider = { "n", 160184 },	-- Flight Training Ring
+						}),
 						i(173335),	-- Courageous Aspirant's Breeches
 						i(173334),	-- Humble Aspirant's Leggings
 						i(173332),	-- Judicious Aspirant's Legguards
@@ -885,6 +1666,12 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 158765 },	-- Pelodis
 					coord = { 54.7, 41.1, BASTION },
+					groups = {
+						objective(1, {	-- 0/1 Gatamatos found
+							provider = { "n", 159641 },	-- Gatamatos
+							coord = { 54.8, 43.6, BASTION },
+						}),
+					},
 				}),
 				q(57932, {	-- Resource Drain
 					sourceQuests = {
@@ -894,7 +1681,9 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 159609 },	-- Hopo
 					coord = { 54.7, 41.2, BASTION },
 					groups = {
-						i(173691),	-- Anima Drainer (QI!)
+						objective(1, {	-- 0/5 Cloudstrider anima drained
+							provider = { "i", 173691 },	-- Anima Drainer
+						}),
 					},
 				}),
 				q(57933, {	-- We Can Rebuild Him
@@ -905,7 +1694,24 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 158765 },	-- Pelodis
 					coord = { 54.7, 41.1, BASTION },
 					groups = {
-						i(173307),	-- Reinforced Armor (QI!)
+						objective(2, {	-- 0/1 Gatamatos brought to build rig
+							provider = { "n", 159835 },	-- Gatamatos
+							coord = { 54.6, 40.4, BASTION },
+						}),
+						objective(3, {	-- 0/3 Forgefire Engineers escorted
+							provider = { "n", 159793 },	-- Forgefire Engineer
+						}),
+						objective(4, {	-- 0/9 Forgefire Engineer slain
+							provider = { "n", 159410 },	-- Forgefire Engineer
+							coord = { 54.4, 41.0, BASTION },
+						}),
+						objective(6, {	-- 0/5 Reinforced Armor
+							providers = {
+								{ "i", 173307 },	-- Reinforced Armor
+								{ "o", 338631 },	-- Reinforced Armor
+							},
+							coord = { 54.4, 41.0, BASTION },
+						}),
 					},
 				}),
 				q(57934, {	-- Combat Drills
@@ -918,6 +1724,9 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 158765 },	-- Pelodis
 					coord = { 54.7, 41.1, BASTION },
 					groups = {
+						objective(1, {	-- 0/100% Gatamatos retrieved
+							provider = { "n", 160022 },	-- Training Gem
+						}),
 						i(173269),	-- Training Gem (QI!)
 					},
 				}),
@@ -926,6 +1735,10 @@ maproot(SHADOWLANDS, BASTION, {
 					provider = { "n", 159609 },	-- Hopo
 					coord = { 54.7, 41.2, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Leonid slain
+							provider = { "n", 159612 },	-- Leonid
+							coord = { 56.0, 40.0, BASTION },
+						}),
 						i(175615),	-- Courageous Aspirant's Boots
 						i(175638),	-- Courageous Aspirant's Wristwraps
 						i(175614),	-- Humble Aspirant's Sabatons
@@ -952,6 +1765,16 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 157696 },	-- Nemea
 					coord = { 57.2, 39.2, BASTION },
+					groups = {
+						objective(2, {	-- 0/1 Speak to Pelodis
+							provider = { "n", 158765 },	-- Pelodis <Phalynx Master>
+							coord = { 54.8, 41.2, BASTION },
+						}),
+						objective(3, {	-- 0/1 Speak to Nemea
+							provider = { "n", 157696 },	-- Nemea <Larion Master>
+							coord = { 57.2, 39.2, BASTION },
+						}),
+					},
 				}),
 				q(58103, {	-- Pride or Unit (Pelodis - Phalynx)
 					sourceQuests = {	-- requires completion of both chains. both quests are available, it's just which NPC you want to pick it up from/which one you're nearest
@@ -960,6 +1783,16 @@ maproot(SHADOWLANDS, BASTION, {
 					},
 					provider = { "n", 158765 },	-- Pelodis
 					coord = { 54.7, 41.1, BASTION },
+					groups = {
+						objective(2, {	-- 0/1 Speak to Pelodis
+							provider = { "n", 158765 },	-- Pelodis <Phalynx Master>
+							coord = { 54.8, 41.2, BASTION },
+						}),
+						objective(3, {	-- 0/1 Speak to Nemea
+							provider = { "n", 157696 },	-- Nemea <Larion Master>
+							coord = { 57.2, 39.2, BASTION },
+						}),
+					},
 				}),
 			}),
 			------ Gift Storyline ------
@@ -971,26 +1804,37 @@ maproot(SHADOWLANDS, BASTION, {
 				provider = { "n", 160598 },	-- Klystere
 				coord = { 47.8, 73.2, BASTION },
 				groups = {
-					i(178885),	-- Cloudstrider Pelt (QI!)
-					i(178891),	-- Elysian Thread (QI!)
-					i(178890),	-- Larion Plume (QI!)
+					objective(1, {	-- 0/1 Elysian Thread
+						provider = { "i", 178891 },	-- Elysian Thread
+					}),
+					objective(2, {	-- 0/4 Cloudstrider Pelt
+						provider = { "i", 178885 },	-- Cloudstrider Pelt
+						coord = { 49.4, 73.6, BASTION },
+						cr = 168442,	-- Cloudstrider Grazer
+					}),
+					objective(3, {	-- 0/12 Larion Plume
+						provider = { "i", 178890 },	-- Larion Plume
+						coord = { 50.2, 74.6, BASTION },
+						cr = 157761,	-- Larion Sire
+					}),
 				},
 			}),
 			q(62714, {	-- A Gift for An Acolyte
 				sourceQuests = { 60466 },	-- The Old Ways
 				provider = { "n", 160598 },	-- Klystere
 				coord = { 47.8, 73.2, BASTION },
-				groups = {
-					i(183966),	-- Klystere's Gift (QI!)
-				},
+				qi = 183966,	-- Klystere's Gift (PQI!)
 			}),
 			q(62715, {	-- More Than A Gift
 				sourceQuests = { 62714 },	-- A Gift for An Acolyte
 				provider = { "n", 174900 },	-- Acolyte Amalthina
 				coord = { 53.8, 73.8, BASTION },
 				groups = {
-					o(361387, {	-- Cultivated Windblossom
-						groups = { i(183967) },	-- Cultivated Windblossom (QI!)
+					objective(1, {	-- 0/1 Cultivated Windblossom
+						providers = {
+							{ "i", 183967 },	-- Cultivated Windblossom
+							{ "o", 361387 },	-- Cultivated Windblossom
+						},
 					}),
 				},
 			}),
@@ -1003,14 +1847,53 @@ maproot(SHADOWLANDS, BASTION, {
 					{ 58.0, 75.8, BASTION },
 					{ 61.0, 74.4, BASTION },
 				},
+				groups = {
+					objective(1, {	-- 0/3 Forsworn Ascended slain
+						provider = { "n", 157660 },	-- Forsworn Ascended
+						coord = { 60.6, 72.8, BASTION },
+					}),
+				},
 			}),
 			q(62730, {	-- Fruit of the Gods
 				provider = { "n", 170284 },	-- Elios
 				coord = { 53.2, 46.4, BASTION },
+				groups = {
+					objective(1, {	-- 0/1 Ripe Purian
+						providers = {
+							{ "i", 178915 },	-- Ripe Purian
+							{ "o", 352239 },	-- Ripe Purian
+						},
+						coords = {
+							{ 22.5, 25.0, BASTION },
+							{ 23.6, 25.6, BASTION },
+							{ 24.7, 17.9, BASTION },
+							{ 25.6, 23.0, BASTION },
+							{ 25.7, 34.3, BASTION },
+							{ 26.3, 30.4, BASTION },
+							{ 27.6, 21.0, BASTION },
+							{ 31.6, 33.2, BASTION },
+							{ 32.1, 21.3, BASTION },
+							{ 32.1, 23.0, BASTION },
+						},
+					}),
+				},
 			}),
 			q(62200, {	-- Functioning Anima Core
-				provider = { "i", 182759 },	-- Functioning Anima Core
+				qs = 182759,	-- Functioning Anima Core (QS!)
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Functioning Anima Core
+						providers = {
+							{ "i", 182759 },	-- Functioning Anima Core
+							{ "o", 336428 },	-- Aspirant's Chest
+						},
+						coord = { 42.9, 83.0, BASTION },
+						crs = {
+							171009,	-- Enforcer Aegeon
+							171300,	-- Malfunctioning Clawguard
+						},
+					}),
+				},
 			}),
 			q(62718, {	-- Hero's Rest
 				sourceQuests = { 57266 },	-- The First Cleansing
@@ -1023,15 +1906,49 @@ maproot(SHADOWLANDS, BASTION, {
 				provider = { "n", 157138 },	-- Aspirant Akimos
 				coord = { 55.3, 83.4, BASTION },
 				groups = {
-					i(173023),	-- Bear Witness: The Watcher's Code (QI!)
-					i(173025),	-- The Infinite Treatises (QI!)
-					i(173024),	-- Worlds Beyond Counting (QI!)
+					objective(1, {	-- 0/1 The Infinite Treatises
+						provider = { "i", 173025 },	-- The Infinite Treatises
+						coord = { 53.0, 82.4, BASTION },
+						cr = 159278,	-- Aspirant Ikaran
+					}),
+					objective(2, {	-- 0/1 Worlds Beyond Counting
+						provider = { "i", 173024 },	-- Worlds Beyond Counting
+						coord = { 56.0, 82.8, BASTION },
+						cr = 159277,	-- Aspirant Leda
+					}),
+					objective(3, {	-- 0/1 Bear Witness: The Watcher's Code
+						provider = { "i", 173023 },	-- Bear Witness: The Watcher's Code
+						crs = {
+							157274,	-- Languishing Etherwyrm
+							157277,	-- Starved Etherwyrm
+						},
+					}),
 				},
 			}),
 			q(62733, {	-- The Sweetest Tribute
 				sourceQuests = { 62730 },	-- Fruit of the Gods
 				provider = { "n", 170284 },	-- Elios
 				coord = { 53.2, 46.4, BASTION },
+				groups = {
+					objective(1, {	-- 0/1 Silver Strongbox Opened
+						providers = {
+							{ "i", 178915 },	-- Ripe Purian
+							{ "o", 352239 },	-- Ripe Purian
+						},
+						coords = {
+							{ 22.5, 25.0, BASTION },
+							{ 23.6, 25.6, BASTION },
+							{ 24.7, 17.9, BASTION },
+							{ 25.6, 23.0, BASTION },
+							{ 25.7, 34.3, BASTION },
+							{ 26.3, 30.4, BASTION },
+							{ 27.6, 21.0, BASTION },
+							{ 31.6, 33.2, BASTION },
+							{ 32.1, 21.3, BASTION },
+							{ 32.1, 23.0, BASTION },
+						},
+					}),
+				},
 			}),
 			q(60316, {	-- WANTED: Altered Sentinel
 				sourceQuests = {
@@ -1051,6 +1968,10 @@ maproot(SHADOWLANDS, BASTION, {
 				provider = { "o", 352028 },	-- Wanted Scroll
 				coord = { 49.1, 72.8, BASTION },
 				groups = {
+					objective(1, {	-- 0/1 Altered Sentinel slain
+						provider = { "n", 168244 },	-- Altered Sentinel
+						coord = { 51.0, 75.2, BASTION },
+					}),
 					i(173349),	-- Misfiring Centurion Controller
 				},
 			}),
@@ -1058,9 +1979,13 @@ maproot(SHADOWLANDS, BASTION, {
 				sourceQuests = { 60735 },	-- Trouble in Paradise
 				provider = { "o", 352027 },	-- Wanted Scroll
 				coord = { 53.2, 46.4, BASTION },
+				qi = 178791,	-- Carved Cloudfeather Call (PQI!)
 				groups = {
-					i(178791),	-- Carved Cloudfeather Call (QI!)
-					i(178790),	-- Umbral Plume (QI!)
+					objective(1, {	-- 0/1 Umbral Plume
+						provider = { "i", 178790 },	-- Umbral Plume
+						coord = { 56.2, 48.0, BASTION },
+						cr = 168402,	-- Darkwing
+					}),
 					i(175762),	-- Larion Tamer's Cloak
 				},
 			}),
@@ -1069,7 +1994,11 @@ maproot(SHADOWLANDS, BASTION, {
 				provider = { "o", 352027 },	-- Wanted Scroll
 				coord = { 53.2, 46.4, BASTION },
 				groups = {
-					i(178683),	-- Gorgebeak's Bill (QI!)
+					objective(1, {	-- 0/1 Gorgebeak's Bill
+						provider = { "i", 178683 },	-- Gorgebeak's Bill
+						coord = { 49.0, 46.6, BASTION },
+						cr = 168240,	-- Gorgebeak
+					}),
 					i(173345),	-- Cranefeather Bracers
 					i(173346),	-- Beakblockers
 					i(173347),	-- Down-Lined Wristguards
@@ -1077,8 +2006,15 @@ maproot(SHADOWLANDS, BASTION, {
 				},
 			}),
 			q(62170, {	-- You'll Never Walk Alone
-				provider = { "i", 182693 },	-- Lost Disciple's Notes
+				qs = 182693,	-- Lost Disciple's Notes (QS!)
 				coord = { 59.3, 60.9, BASTION },
+				groups = {
+					objective(1, {	-- 0/1 'Misplaced' Anima Tolls
+						provider = { "i", 179363 },	-- 'Misplaced' Anima Tolls
+						coord = { 66.4, 71.2, REVENDRETH },
+						cr = 165253,	-- Tollkeeper Varaboss
+					}),
+				},
 			}),
 			q(62916, {	-- Your Next Best Friend
 				sourceQuests = { 59196 },	-- Go in Service
@@ -1089,6 +2025,19 @@ maproot(SHADOWLANDS, BASTION, {
 			n(BONUS_OBJECTIVES, {
 				q(59015, {	-- Hostile Recollection
 					coord = { 56.9, 59.9, BASTION },
+					groups = {
+						objective(1, {	-- 0/100% Repel the Forsworn threat
+							providers = {
+								{ "n", 166863 },	-- Forsworn Investigator
+								{ "n", 166875 },	-- Dark Vault-Seeker
+								{ "n", 166872 },	-- Umbral Phalynx
+								{ "n", 166866 },	-- Misled Steward
+								{ "n", 166873 },	-- Forsworn Researcher
+								{ "n", 167387 },	-- Depleted Clawguard
+								{ "n", 167366 },	-- Feed Steward
+							},
+						}),
+					},
 				}),
 			}),
 			n(BONUS_OBJECTIVES, sharedData({
@@ -1099,6 +2048,22 @@ maproot(SHADOWLANDS, BASTION, {
 				q(62737, {	-- Aspirant For a Day [Pre-60]
 					coord = { 54.1, 80.4, BASTION },
 					groups = {
+						objective(1, {	-- 0/100% Aid the aspirants
+							providers = {
+								{ "n", 157274 },	-- Languishing Etherwyrm
+								{ "n", 157277 },	-- Starved Etherwyrm
+								{ "n", 159504 },	-- Sparring Aspirant
+								{ "n", 159505 },	-- Sparring Aspirant
+								{ "n", 161279 },	-- Sparring Aspirant
+								{ "n", 158867 },	-- Archilon
+								{ "n", 158869 },	-- Epilon
+								{ "n", 158870 },	-- Straticus
+								{ "n", 174958 },	-- Tidy the Sparring Area
+								{ "n", 161530 },	-- Cloudtail
+								{ "n", 161527 },	-- Sigilback
+								{ "n", 161529 },	-- Nemaeus
+							},
+						}),
 						o(363993, {	-- Lost Library Scroll
 							coords = {
 								{ 52.9, 78.4, BASTION },
@@ -1128,12 +2093,33 @@ maproot(SHADOWLANDS, BASTION, {
 				q(62735, {	-- Hostile Recollection [Pre-60]
 					coord = { 56.9, 59.9, BASTION },
 					groups = {
+						objective(1, {	-- 0/100% Repel the Forsworn threat
+							providers = {
+								{ "n", 166863 },	-- Forsworn Investigator
+								{ "n", 166875 },	-- Dark Vault-Seeker
+								{ "n", 166872 },	-- Umbral Phalynx
+								{ "n", 166866 },	-- Misled Steward
+								{ "n", 166873 },	-- Forsworn Researcher
+								{ "n", 176380 },	-- Depleted Clawguard
+								{ "n", 167366 },	-- Feed Steward
+							},
+						}),
 						i(181703),	-- Skychime Necklace
 					},
 				}),
 				q(62732, {	-- Locus Focus [Pre-60]
 					coord = { 54.7, 64.1, BASTION },
 					groups = {
+						objective(1, {	-- 0/100% Defend the Mnemonic Locus
+							providers = {
+								{ "n", 166863 },	-- Forsworn Investigator
+								{ "n", 166866 },	-- Misled Steward
+								{ "n", 166867 },	-- Converted Praetor
+								{ "n", 166869 },	-- Dark Goliath
+								{ "n", 174934 },	-- Orphaned Memory
+								{ "n", 174935 },	-- Soul Mirror Repaired
+							},
+						}),
 						i(181575),	-- Spiritmender's Cord
 						i(181587),	-- Soulbearer's Belt
 						i(181603),	-- Forgehand's Chain
@@ -1143,6 +2129,22 @@ maproot(SHADOWLANDS, BASTION, {
 				q(62736, {	-- Maldraxxi Eviction Notice [Pre-60]
 					coord = { 40.4, 53.6, BASTION },
 					groups = {
+						objective(1, {	-- 0/100% Repel the Maldraxxi threat
+							providers = {
+								{ "n", 166941 },	-- War Wraith
+								{ "n", 167151 },	-- Frail Spotter
+								{ "n", 166925 },	-- Rotting Discard
+								{ "n", 166930 },	-- Skullboar Spinebreaker
+								{ "n", 166928 },	-- Decrepit Bilespawn
+								{ "n", 166931 },	-- Bonewrought Thrasher
+								{ "n", 166932 },	-- Hulking Warflesh
+								{ "o", 364041 },	-- Banner
+								{ "o", 363995 },	-- Banner
+								{ "o", 363994 },	-- Noxious Barrel
+								{ "o", 363996 },	-- Bone Spike
+								{ "o", 363997 },	-- Bone Spike
+							},
+						}),
 						i(181569),	-- Spiritmender's Robe
 						i(181577),	-- Soulbearer's Vest
 						i(181591),	-- Forgehand's Hauberk
@@ -1152,6 +2154,20 @@ maproot(SHADOWLANDS, BASTION, {
 				q(62705, {	-- Scour the Temple [Pre-60]
 					coord = { 58.4, 75.2, BASTION },
 					groups = {
+						objective(1, {	-- 0/100% Defend the temple
+							providers = {
+								{ "n", 157558 },	-- Rising Despair
+								{ "n", 157560 },	-- Congealed Doubt
+								{ "n", 157599 },	-- Forsworn Acolyte
+								{ "n", 157557 },	-- Forsworn Recruit
+								{ "n", 174875 },	-- Terrified Steward
+								{ "n", 157660 },	-- Forsworn Ascended
+								{ "n", 157622 },	-- Vesper of Purity
+								{ "n", 157625 },	-- Vesper of Harmony
+								{ "n", 160721 },	-- Fallen Acolyte Erisne
+								{ "n", 174876 },	-- Forsworn Axiom
+							},
+						}),
 						i(181721),	-- Ascendent Valor Signet
 					},
 				}),

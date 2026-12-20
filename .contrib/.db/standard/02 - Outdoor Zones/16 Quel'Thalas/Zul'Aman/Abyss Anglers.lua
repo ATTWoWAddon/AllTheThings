@@ -108,7 +108,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					coord = { 68.2, 20.2, MAP.MIDNIGHT.ZULAMAN },
 				}),
 				q(94840, {	-- Blessings of The Depths
-					provider = { "i", 265749 },	-- Idol of the Depths
+					qs = 265749,	-- Idol of the Depths (QS!)
+					groups = {
+						objective(1, {	-- 0/1 Idol of the Depths
+							provider = { "i", 265749 },	-- Idol of the Depths
+						}),
+					},
 				}),
 				n(BONUS_OBJECTIVES, {	-- Appears as a Bonus Objective quest every time you dive
 					q(92447, {	-- Abyss Anglers

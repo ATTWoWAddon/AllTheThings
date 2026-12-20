@@ -45,7 +45,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			n(QUESTS, {
 				q(64861, {	-- Kismetric Disc
 					sourceQuests = { 64230 },	-- Cyphers of the First Ones
-					provider = { "i", 187792 },	-- Kismetric Disc
+					qs = 187792,	-- Kismetric Disc (QS!)
 					groups = {
 						i(190062, {	-- Wicked Pocopoc
 							questID = 65530,
@@ -54,11 +54,11 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				q(65674, {	-- What Is This Thing?
 					sourceQuests = { 64230 },	-- Cyphers of the First Ones
-					provider = { "i", 190579 },	-- Unformed Essence
+					qs = 190579,	-- Unformed Essence (QS!)
 				}),
 				q(66579, {	-- Sounds of Healing
 					sourceQuests = { 65219 },	-- Jiro to Hero
-					provider = { "i", 192444 },	-- Resonating Disc
+					qs = 192444,	-- Resonating Disc (QS!)
 					timeline = { ADDED_9_2_5 },
 				}),
 				-- Puzzle Quests
@@ -83,16 +83,31 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					sourceQuests = { 64230 },	-- Cyphers of the First Ones
 					provider = { "n", 181397 },	-- Cypher Console
 					coord = { 33.8, 49.4, ZERETH_MORTIS },
+					groups = {
+						objective(1, {	-- 0/1 Aealic advancements investigated
+							provider = { "n", 184642 },	-- Aealic
+						}),
+					},
 				}),
 				q(65432, {	-- Further Research: Dealic
 					sourceQuests = { 65431 },	-- Further Research: Aealic
 					provider = { "n", 177958 },	-- Firim
 					coord = { 33.8, 49.4, ZERETH_MORTIS },
+					groups = {
+						objective(1, {	-- 0/1 Dealic advancements investigated
+							provider = { "n", 184643 },	-- Dealic
+						}),
+					},
 				}),
 				q(65433, {	-- Further Research: Trebalim
 					sourceQuests = { 65432 },	-- Further Research: Dealic
 					provider = { "n", 181397 },	-- Cypher Console
 					coord = { 33.8, 49.4, ZERETH_MORTIS },
+					groups = {
+						objective(1, {	-- 0/1 Trebalim advancements investigated
+							provider = { "n", 184644 },	-- Trebalim
+						}),
+					},
 				}),
 				q(65700, {	-- Core Control
 					description = "Requires Dealic Understanding.",
@@ -111,13 +126,48 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					sourceQuests = { 64772 },	-- Broken Circle
 					provider = { "n", 181098 },	-- Olea Pau
 					coord = { 38.0, 39.8, ZERETH_MORTIS },
+					groups = {
+						objective(1, {	-- 0/100% Devourers slain
+							providers = {
+								{ "n", 181110 },	-- Scavenging Mite
+								{ "n", 181108 },	-- Insatiable Breaker
+								{ "n", 181146 },	-- Warped Goliath
+							},
+							coords = {
+								{ 39.0, 40.4, ZERETH_MORTIS },
+								{ 37.4, 35.4, ZERETH_MORTIS },
+								{ 38.6, 31.0, ZERETH_MORTIS },
+							},
+						}),
+					},
 				}),
 				q(64713, {	-- Picking Up the Pieces... Literally
 					sourceQuests = { 64772 },	-- Broken Circle
 					provider = { "n", 180919 },	-- Olea Novi
 					coord = { 36.7, 37.7, ZERETH_MORTIS },
 					groups = {
-						i(187615),	-- Orb Fragment (QI!)
+						objective(1, {	-- 0/30 Orb Fragment
+							providers = {
+								{ "i", 187615 },	-- Orb Fragment
+								{ "o", 375178 },	-- Orb Fragments
+								{ "o", 375180 },	-- Orb Fragments
+								{ "o", 375179 },	-- Orb Fragments
+								{ "o", 370514 },	-- Orb Fragments
+								{ "o", 370515 },	-- Orb Fragments
+								{ "o", 370177 },	-- Orb Fragments
+							},
+							coords = {
+								{ 37.9, 33.6, ZERETH_MORTIS },
+								{ 38.4, 40.7, ZERETH_MORTIS },
+								{ 39.1, 38.4, ZERETH_MORTIS },
+								{ 40.6, 36.1, ZERETH_MORTIS },
+								{ 36.8, 37.7, ZERETH_MORTIS },
+								{ 37.3, 35.2, ZERETH_MORTIS },
+								{ 39.0, 34.0, ZERETH_MORTIS },
+								{ 39.0, 37.4, ZERETH_MORTIS },
+								{ 40.9, 38.5, ZERETH_MORTIS },
+							},
+						}),
 					},
 				}),
 				q(65370, {	-- Gut Check
@@ -125,7 +175,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 181102 },	-- Olea Manu
 					coord = { 38.2, 35.3, ZERETH_MORTIS },
 					groups = {
-						i(189450),	-- Crescendal (QI!)
+						objective(1, {	-- 0/1 Crescendal
+							provider = { "i", 189450 },	-- Crescendal
+							crs = {
+								181108,	-- Insatiable Breaker
+								181109,	-- Voracious Stalker
+								181287,	-- Gorged Runefeaster
+							},
+						}),
 					},
 				}),
 				q(64775, {	-- Mawdified Behavior
@@ -137,7 +194,15 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 180984 },	-- Hanoa the Exile
 					coord = { 39.5, 31.9, ZERETH_MORTIS },
 					groups = {
-						i(189493),	-- Black Steel Fragment (QI!)
+						objective(1, {	-- 0/1 The Unraveller slain
+							provider = { "n", 181145 },	-- The Unraveller
+							coord = { 38.4, 30.4, ZERETH_MORTIS },
+						}),
+						objective(2, {	-- 0/1 Black Steel Fragment
+							provider = { "i", 189493 },	-- Black Steel Fragment
+							coord = { 38.4, 30.4, ZERETH_MORTIS },
+							cr = 181145,	-- The Unraveller
+						}),
 					},
 				}),
 				q(64739, {	-- Zovaal's Grasp
@@ -160,7 +225,24 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 181174 },	-- Olea Pau
 					coord = { 42.3, 31.5, ZERETH_MORTIS },
 					groups = {
-						i(187950),	-- Warped Flesh (QI!)
+						objective(1, {	-- 0/30 Warped Flesh
+							providers = {
+								{ "i", 187950 },	-- Warped Flesh
+								{ "o", 373497 },	-- Mawsteel Shard
+							},
+							coord = { 45.8, 23.5, ZERETH_MORTIS },
+							crs = {
+								181111,	-- The Cosmic Hungerer
+								181112,	-- Warped Mastermind
+								181113,	-- Warped Orb Smasher
+								181114,	-- Warped Pack Hunter
+								181115,	-- Engorged Mite
+								181116,	-- Dematerializing Worldeater
+								182798,	-- Twisted Warpcrafter
+								183535,	-- Warped Goliath
+								183538,	-- Warped Stalker
+							},
+						}),
 					},
 				}),
 				q(65219, {	-- Jiro to Hero
@@ -183,13 +265,50 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					sourceQuests = { 64641 },	-- Mysterious Greenery
 					provider = { "n", 179900 },	-- Koh Shira
 					coord = { 60.5, 70.0, ZERETH_MORTIS },
+					groups = {
+						objective(1, {	-- 0/15 Untamed enemies slain
+							providers = {
+								{ "n", 179005 },	-- Annelid Mudborer
+								{ "n", 180826 },	-- Forgotten Geomental
+								{ "n", 181223 },	-- Gaiagantic
+								{ "n", 184660 },	-- Adrift Core
+								{ "n", 179007 },	-- Overgrown Geomental
+								{ "n", 179961 },	-- Forgotten Defender
+								{ "n", 181075 },	-- Annelid Mudborer
+								{ "n", 181980 },	-- Forgotten Geomental
+								{ "n", 179959 },	-- Aged Mauler
+								{ "n", 179962 },	-- Annelid Roamer
+								{ "n", 181221 },	-- Bygone Geomental
+								{ "n", 182374 },	-- Time-Scarred Geomental
+							},
+						}),
+					},
 				}),
 				q(64643, {	-- Scavenging A Solution
 					sourceQuests = { 64641 },	-- Mysterious Greenery
 					provider = { "n", 179923 },	-- Koh Riva
 					coord = { 60.5, 70.1, ZERETH_MORTIS },
 					groups = {
-						i(187131),	-- Automa Internals (QI!)
+						objective(1, {	-- 0/8 Automa Internals
+							providers = {
+								{ "i", 187131 },	-- Automa Internals
+								{ "o", 370353 },	-- Abandoned Automa
+								{ "o", 370352 },	-- Abandoned Automa
+								{ "o", 370082 },	-- Abandoned Automa
+							},
+							coords = {
+								{ 58.9, 75.4, ZERETH_MORTIS },
+								{ 62.6, 68.1, ZERETH_MORTIS },
+								{ 63.9, 71.7, ZERETH_MORTIS },
+								{ 60.4, 74.8, ZERETH_MORTIS },
+								{ 61.2, 70.3, ZERETH_MORTIS },
+								{ 61.9, 72.9, ZERETH_MORTIS },
+								{ 63.2, 69.3, ZERETH_MORTIS },
+								{ 60.0, 75.8, ZERETH_MORTIS },
+								{ 62.0, 74.5, ZERETH_MORTIS },
+								{ 62.9, 73.4, ZERETH_MORTIS },
+							},
+						}),
 					},
 				}),
 				q(64644, {	-- A Splash of the Eternal
@@ -200,7 +319,17 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 180702 },	-- Glimmercane
 					coord = { 60.7, 69.8, ZERETH_MORTIS },
 					groups = {
-						i(187925),	-- Eternal Water (QI!)
+						objective(1, {	-- 0/1 Speak to Glimmercane
+							provider = { "n", 180776 },	-- Glimmercane
+							coord = { 60.2, 72.2, ZERETH_MORTIS },
+						}),
+						objective(3, {	-- 0/1 Eternal Water
+							providers = {
+								{ "i", 187925 },	-- Eternal Water
+								{ "o", 373440 },	-- Eternal Water
+							},
+							coord = { 60.1, 72.3, ZERETH_MORTIS },
+						}),
 					},
 				}),
 				q(64645, {	-- Moment of Truth
@@ -217,9 +346,18 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					sourceQuests = { 64645 },	-- Moment of Truth
 					provider = { "o", 375021 },	-- Perished Automa
 					coord = { 29.3, 15.3, 2027 },
+					qi = 187620,	-- Winding Seed (PQI!)
 					groups = {
-						i(187619),	-- Winding Seed (QI!)
-						i(187620),	-- Winding Seed (QI!)
+						objective(1, {	-- 0/3 Winding Seed
+							providers = {
+								{ "i", 187619 },	-- Winding Seed
+								{ "o", 369781 },	-- Neglected Conductor
+							},
+							crs = {
+								180819,	-- Forgotten Caretaker
+								180932,	-- Aged Mauler
+							},
+						}),
 					},
 				}),
 				q(64648, {	-- Reap What We Have Sown
@@ -230,6 +368,9 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 180800 },	-- Koh Shira
 					coord = { 39.3, 55.5, 2027 },
 					groups = {
+						objective(1, {	-- 0/1 Charged Constructor slain
+							provider = { "n", 180777 },	-- Charged Constructor
+						}),
 						i(190985),	-- Crystallic Cryptic Mask
 						i(190991),	-- Crystallic Enigmatic Epaulets
 						i(190997),	-- Crystallic Numerus Crown

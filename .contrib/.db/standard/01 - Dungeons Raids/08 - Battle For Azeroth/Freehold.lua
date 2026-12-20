@@ -14,14 +14,38 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				q(52454, {	-- Freehold: Dread Captain Vandegrim
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Dread Captain Vandegrim slain
+							provider = { "n", 135050 },	-- Dread Captain Vandegrim <The Drowned Buccaneer>
+						}),
+						objective(2, {	-- 0/1 Harlan Sweete slain
+							provider = { "n", 126983 },	-- Harlan Sweete <Lord of the Irontide>
+						}),
+					},
 				}),
 				q(52456, {	-- Freehold: Veteran Man O' War
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Veteran Man O' War slain
+							provider = { "n", 135353 },	-- Veteran Man O' War <Keeper of the Plank>
+						}),
+						objective(2, {	-- 0/1 Harlan Sweete slain
+							provider = { "n", 126983 },	-- Harlan Sweete <Lord of the Irontide>
+						}),
+					},
 				}),
 				q(52458, {	-- Freehold: Pieces of Eight
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/8 Pieces of Eight collected
+							provider = { "n", 136107 },	-- Piece of Eight
+						}),
+						objective(2, {	-- 0/1 Harlan Sweete slain
+							provider = { "n", 126983 },	-- Harlan Sweete <Lord of the Irontide>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

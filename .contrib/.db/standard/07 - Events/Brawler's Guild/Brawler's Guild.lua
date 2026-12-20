@@ -521,7 +521,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 			-- MOP
 			applyclassicphase(MOP_PHASE_ESCALATION, sharedData({ timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH } }, {
 				q(32836, {	-- A Knockoff Grumplefloot
-					provider = { "i", 97978 },	-- Knockoff Grumplefloot
+					qs = 97978,	-- Knockoff Grumplefloot (QS!)
 				}),
 				q(32837, {	-- Grandpa Grumplefloot
 					sourceQuest = 32836,	-- A Knockoff Grumplefloot
@@ -564,7 +564,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32840, {	-- Boom Boom's Fuse
-					provider = { "i", 97980 },	-- Hozen-Fur Fuse
+					qs = 97980,	-- Hozen-Fur Fuse (QS!)
 				}),
 				q(32841, {	-- Master Boom Boom
 					sourceQuest = 32840,	-- Boom Boom's Fuse
@@ -585,7 +585,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32842, {	-- Teeth Like Swords
-					provider = { "i", 97981 },	-- Impeccably Sharp Tooth
+					qs = 97981,	-- Impeccably Sharp Tooth (QS!)
 				}),
 				q(32843, {	-- Razorgrin
 					sourceQuest = 32842,	-- Teeth Like Swords
@@ -628,7 +628,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32846, {	-- Modified Chomping Apparatus
-					provider = { "i", 97983 },	-- Modified Chomping Apparatus
+					qs = 97983,	-- Modified Chomping Apparatus (QS!)
 				}),
 				q(32847, {	-- Mecha-Bruce
 					sourceQuest = 32846,	-- Modified Chomping Apparatus
@@ -649,7 +649,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32848, {	-- Frost-Tipped Eggshell
-					provider = { "i", 97984 },	-- Frost-Tipped Eggshell
+					qs = 97984,	-- Frost-Tipped Eggshell (QS!)
 				}),
 				q(32849, {	-- Dippy and Doopy
 					sourceQuest = 32848,	-- Frost-Tipped Eggshell
@@ -673,7 +673,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32850, {	-- Last Year's Model
-					provider = { "i", 97985 },	-- Dusty Old Robot
+					qs = 97985,	-- Dusty Old Robot (QS!)
 				}),
 				q(32851, {	-- Blingtron 3000
 					sourceQuest = 32850,	-- Last Year's Model
@@ -694,7 +694,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32852, {	-- The Digmaster's Earthblade
-					provider = { "i", 97986 },	-- Digmaster's Earthblade
+					qs = 97986,	-- Digmaster's Earthblade (QS!)
 				}),
 				q(32853, {	-- Mingus Diggs
 					sourceQuest = 32852,	-- The Digmaster's Earthblade
@@ -715,7 +715,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32854, {	-- Well-Worn Blindfold
-					provider = { "i", 97987 },	-- Well-Worn Blindfold
+					qs = 97987,	-- Well-Worn Blindfold (QS!)
 				}),
 				q(32855, {	-- The Blind Hero
 					sourceQuest = 32854,	-- Well-Worn Blindfold
@@ -757,7 +757,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					},
 				}),
 				q(32858, {	-- Raptorhide Boxing Gloves
-					provider = { "i", 97990 },	-- Raptorhide Boxing Gloves
+					qs = 97990,	-- Raptorhide Boxing Gloves (QS!)
 				}),
 				q(32859, {	-- Ty'thar
 					sourceQuest = 32858,	-- Raptorhide Boxing Gloves

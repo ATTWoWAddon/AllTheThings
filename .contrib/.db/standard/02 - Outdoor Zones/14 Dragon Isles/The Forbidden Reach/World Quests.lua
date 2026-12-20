@@ -75,6 +75,24 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				})),
 				q(75257, {	-- The War Creche
 					coord = { 66.9, 5.6, THE_FORBIDDEN_REACH },
+					groups = {
+						objective(1, {	-- 0/100% War Creche Subdued
+							providers = {
+								{ "n", 203424 },	-- Drakonid Crechebound
+								{ "n", 187131 },	-- Drakonid Crechebound
+								{ "n", 187138 },	-- Drakonid Crechebound
+								{ "n", 200284 },	-- Spellsworn Keeper
+								{ "n", 203368 },	-- Spellsworn Crecheguard
+								{ "n", 203389 },	-- Spellsworn Laborer
+								{ "n", 203436 },	-- Blazing Archflame
+								{ "n", 200960 },	-- Warden Entrix <Hand of Lapisagos>
+								{ "n", 200978 },	-- Pyrachniss
+								{ "n", 200285 },	-- Conjured Guardian
+								{ "n", 200286 },	-- Ancient Construct
+								{ "n", 203434 },	-- Arcane Behemoth
+							},
+						}),
+					},
 				}),
 			}),
 		}),

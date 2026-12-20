@@ -21,7 +21,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 56.7, 50.5, VOLDUN },	-- Vulpera Hideaway
 				races = HORDE_ONLY,
 				groups = {
-					i(150759),	-- Restorative Balm (QI!)
+					objective(1, {	-- 0/1 Restorative Balm applied
+						provider = { "i", 150759 },	-- Restorative Balm
+					}),
 				},
 			}),
 			q(50817, {	-- A Charming Tail
@@ -29,8 +31,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 135400 },	-- Jenoh
 				coord = { 29.5, 59.3, VOLDUN },
 				races = HORDE_ONLY,
+				qi = 158883,	-- Charming Flute (PQI!)
 				groups = {
-					i(158883),	-- Charming Flute (QI!)
+					objective(1, {	-- 0/15 Strand Cobra sent home
+						provider = { "n", 135084 },	-- Strand Cobra Hatchling
+						coord = { 30.0, 59.8, VOLDUN },
+					}),
 				},
 			}),
 			q(48322, {	-- A Goldtusk Greeting
@@ -52,6 +58,22 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 137629 },	-- Mekaru
 				coord = { 54.8, 42.4, VOLDUN },	-- The Brine Basin
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Buzzards fed
+						providers = {
+							{ "n", 124016 },	-- Saltspine Krolusk
+							{ "n", 124019 },	-- Brine Beetle
+							{ "n", 133234 },	-- Krolusk Dunemite
+							{ "n", 136664 },	-- Bonebeak Vulture
+						},
+						coords = {
+							{ 58.2, 39.2, VOLDUN },
+							{ 58.0, 40.8, VOLDUN },
+							{ 57.4, 41.2, VOLDUN },
+							{ 57.4, 40.6, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(49334, {	-- A Powerful Prisoner
 				sourceQuests = { 47324 },	-- Unlikely Allies
@@ -78,6 +100,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134134 },	-- Tulu
 				coord = { 58.5, 11.8, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Tortaka freed
+						provider = { "n", 137172 },	-- Tortaka Tribesman
+						coord = { 61.0, 13.4, VOLDUN },
+					}),
+				},
 			}),
 			q(49139, {	-- An Army's Arsenal
 				sourceQuests = {
@@ -88,12 +116,30 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 129451 },	-- Omi
 				coord = { 45.3, 46.2, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Specter of Jam'jen slain
+						provider = { "n", 129507 },	-- Specter of Jam'jen
+						coord = { 48.2, 44.4, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Specter of Mugabu slain
+						provider = { "n", 129506 },	-- Specter of Mugabu
+						coord = { 46.0, 42.8, VOLDUN },
+					}),
+				},
 			}),
 			q(47322, {	-- Aided Escape
 				provider = { "n", 137631 },	-- Neri
 				coord = { 54.6, 42.4, VOLDUN },	-- The Brine Basin
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Hakasi rescued
+						provider = { "n", 122762 },	-- Hakasi
+						coord = { 56.4, 39.2, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Kipp rescued
+						provider = { "n", 122764 },	-- Kipp
+						coord = { 54.8, 40.2, VOLDUN },
+					}),
 					i(155388),	-- Exiled Veteran's Treads
 					i(155389),	-- Lastwind Sandals
 					i(155390),	-- Resilient Outcast's Boots
@@ -115,6 +161,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 128152 },	-- Akunda
 				coord = { 53.2, 91.6, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Visit the Altar of Akunda
+						provider = { "o", 290773 },	-- Altar of Akunda
+						coord = { 53.2, 92.0, VOLDUN },
+					}),
+				},
 			}),
 			q(49664, {	-- Allies in Anarchy
 				sourceQuests = { 50745 },	-- Infiltrating the Empire
@@ -128,7 +180,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 42.1, 76.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(152570),	-- Alpaca Whistle (QI!)
+					objective(1, {	-- 0/6 Alpacas herded
+						provider = { "i", 152570 },	-- Alpaca Whistle
+					}),
 				},
 			}),
 			q(51364, {	-- An Explosive Exit
@@ -140,6 +194,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 60.9, 32.6, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Board Nisha's wagon
+						provider = { "n", 137492 },	-- Nisha's Wagon
+					}),
 					i(161188),	-- Fangcaller's Staff
 					i(155443),	-- Sandcaster's Conductive Scimitar
 					i(161190),	-- Sandscout's Kris
@@ -163,6 +220,19 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 				coord = { 65.9, 36.6, VOLDUN },	-- Shrouded Hollow
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Sethrak slain
+						providers = {
+							{ "n", 123772 },	-- Sethrak Sandscout
+							{ "n", 123774 },	-- Sethrak Aggressor
+							{ "n", 123776 },	-- Sethrak Skycaller
+							{ "n", 133110 },	-- TEMP Warden
+							{ "n", 123773 },	-- Sethrak Ravager
+							{ "n", 123775 },	-- Sethrak Warden
+							{ "n", 133078 },	-- Sethrak Warbringer
+						},
+					}),
+				},
 			}),
 			q(51357, {	-- Armed and Ready
 				sourceQuests = { 47315 },	-- Into the Dunes
@@ -179,6 +249,11 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 126576 },	-- Razgaji
 				coord = { 43.3, 75.4, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Villagers armed
+						provider = { "n", 138390 },	-- Villagers Armed
+					}),
+				},
 			}),
 			q(50617, {	-- Atul'Aman
 				sourceQuests = { 50751 },	-- Sanctuary Under Siege
@@ -194,6 +269,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 135180 },	-- Nerin Solvis
 				coord = { 26.1, 73.6, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Enraged Azermental slain
+						provider = { "n", 135349 },	-- Enraged Azermental
+						coord = { 25.8, 64.6, VOLDUN },
+					}),
+				},
 			}),
 			q(51602, {	-- Bandit Blades
 				sourceQuests = { 48846 },	-- Liquid Motivation
@@ -201,14 +282,17 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.3, 75.4, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o(290712, {	-- Sandworn Blade
-						i(160515),	-- Sandworn Blade (QI!)
+					objective(1, {	-- 0/8 Sandworn Blade
+						providers = {
+							{ "i", 160515 },	-- Sandworn Blade
+							{ "o", 290712 },	-- Sandworn Blade
+						},
 					}),
 				},
 			}),
 			q(48329, {	-- Beaten But Not Broken
 				sourceQuests = { 50746 },	-- Crater Conquered
-				provider = { "i", 158909 },	-- Beastbreaker Cage Key
+				qs = 158909,	-- Beastbreaker Cage Key (QS!)
 				coord = { 49.1, 38.3, VOLDUN },
 				races = HORDE_ONLY,
 			}),
@@ -218,7 +302,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 58.5, 11.8, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(160657),	-- Ring of Tides (QI!)
+					objective(1, {	-- 0/1 Ring of Tides
+						provider = { "i", 160657 },	-- Ring of Tides
+					}),
 					i(155450),	-- Ring of Tides
 				},
 			}),
@@ -227,24 +313,39 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 128696 },	-- Zissiah
 				coord = { 27.2, 53.8, VOLDUN },	-- Terrace of the Devoted
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Faithless slain
+						providers = {
+							{ "n", 128660 },	-- Faithless Aggressor
+							{ "n", 128662 },	-- Faithless Warden
+							{ "n", 128665 },	-- Faithless Skycaller
+							{ "n", 129008 },	-- Faithless Sandscout
+							{ "n", 134321 },	-- Faithless Aggressor
+							{ "n", 128661 },	-- Faithless Ravager
+							{ "n", 128664 },	-- Faithless Sentry
+							{ "n", 129007 },	-- Faithless Sentry
+							{ "n", 134320 },	-- Faithless Ravager
+						},
+					}),
+				},
 			}),
 			q(49333, {	-- Building Our Arsenal
 				provider = { "n", 128691 },	-- Izarn
 				coord = { 32.3, 48.3, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o_repeated({	-- Sethrak Weapon
+					objective(1, {	-- 0/20 Sethrak Weapon
+						providers = {
+							{ "i", 153556 },	-- Sethrak Weapon
+							{ "o", 278190 },	-- Sethrak Weapon
+							{ "o", 278192 },	-- Sethrak Weapon
+						},
 						coords = {
 							{ 35.4, 46.5, VOLDUN },
 							{ 35.6, 47.8, VOLDUN },
 							{ 37.4, 47.3, VOLDUN },
 							{ 37.7, 47.2, VOLDUN },
 							{ 38.4, 47.7, VOLDUN },
-						},
-						groups = {
-							o(278190),	-- Sethrak Weapon
-							o(278192),	-- Sethrak Weapon
-							i(153556),	-- Sethrak Weapon (QI!)
 						},
 					}),
 				},
@@ -254,8 +355,11 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 135179 },	-- Merd Archfeld
 				coord = { 26.2, 73.6, VOLDUN },
 				races = HORDE_ONLY,
+				qi = 158725,	-- Target Painter (PQI!)
 				groups = {
-					i(158725),	-- Target Painter (QI!)
+					objective(1, {	-- 0/5 Target identified
+						provider = { "n", 135080 },	-- Target
+					}),
 				},
 			}),
 			q(51775, {	-- Camp Lastwind
@@ -274,7 +378,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 35.0, 80.4, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(153419),	-- Captain Gulnaku's Key (QI!)
+					objective(5, {	-- 0/1 Captain Gulnaku's Key
+						provider = { "i", 153419 },	-- Captain Gulnaku's Key
+						coord = { 31.8, 79.2, VOLDUN },
+						cr = 128299,	-- Captain Gulnaku
+					}),
 					i(163633, {	-- Captain Gulnaku's Treasure
 						description = "Contains a small amount of gold and some green gems.",
 					}),
@@ -290,12 +398,36 @@ maproot(ZANDALAR, VOLDUN, {
 					139069,	-- First Mate Redmond <Ashvane Trading Co.>
 				},
 				coord = { 44.6, 86.9, VOLDUN },
+				groups = {
+					objective(1, {	-- 0/1 Captain Hartford slain
+						provider = { "n", 139164 },	-- Captain Hartford <Ashvane Trading Co.>
+						coord = { 43.2, 90.6, VOLDUN },
+					}),
+				},
 			}),
 			q(51991, {	-- Charging the Batteries
 				sourceQuests = { 52129 },	-- Power Problems
 				provider = { "n", 140046 },	-- Rozzy
 				coord = { 28.5, 68.5, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use the Lectric Frequency Modulator
+						provider = { "n", 143377 },	-- Lectric Frequency Modulator
+					}),
+					objective(2, {	-- 0/100% Feed lashers to the ranishu
+						providers = {
+							{ "n", 139492 },	-- Caromzar Cactus
+							{ "n", 139772 },	-- Ridge Lasher
+							{ "n", 139929 },	-- Cracked Pricklevine
+							{ "n", 142895 },	-- Golden Lash
+						},
+						coords = {
+							{ 29.4, 68.0, VOLDUN },
+							{ 29.8, 67.8, VOLDUN },
+							{ 29.4, 69.4, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(48887, {	-- Cleanse the Mind
 				sourceQuests = {
@@ -306,6 +438,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 127992 },	-- Akunda the Exalted
 				coord = { 53.2, 90.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Inner Demon slain
+						provider = { "n", 138292 },	-- Inner Demon
+						coord = { 52.2, 83.4, VOLDUN },
+					}),
+				},
 			}),
 			q(47874, {	-- Clearing the Fog
 				sourceQuests = { 50913 },	-- Akunda's Blessing
@@ -324,7 +462,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 61.9, 22.1, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(151763),	-- Crab Trap (QI!)
+					objective(1, {	-- 0/8 Clampclaw Clackers
+						provider = { "i", 151763 },	-- Crab Trap
+					}),
 				},
 			}),
 			q(49261, {	-- Crabby Crew Stew
@@ -333,7 +473,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 44.6, 88.2, VOLDUN },
 				-- races = HORDE_ONLY,	-- via #errors 20201105-14:19
 				groups = {
-					i(151627),	-- Lumpy Crab Meat (QI!)
+					objective(1, {	-- 0/8 Lumpy Crab Meat
+						provider = { "i", 151627 },	-- Lumpy Crab Meat
+						coord = { 44.2, 88.6, VOLDUN },
+						cr = 124567,	-- Sand Scuttler
+					}),
 				},
 			}),
 			q(50746, {	-- Crater Conquered
@@ -351,7 +495,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.5, 59.8, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(153593),	-- Bloodcrest's Giant Rib (QI!)
+					objective(1, {	-- 0/1 Bloodcrest's Giant Rib
+						provider = { "i", 153593 },	-- Bloodcrest's Giant Rib
+						coord = { 42.4, 64.0, VOLDUN },
+						cr = 133853,	-- Bloodcrest
+					}),
 					i(160021),	-- Exiled Veteran's Waistplate
 					i(160022),	-- Lastwind Cincture
 					i(160023),	-- Scorching Sands Waistwrap
@@ -368,7 +516,13 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.0, 75.5, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
 				groups = {
-					i(152397),	-- Scorpashi Stinger (QI!)
+					objective(1, {	-- 0/7 Scorpashi Stinger
+						provider = { "i", 152397 },	-- Scorpashi Stinger
+						crs = {
+							122153,	-- Scorpashi Venomtail
+							125882,	-- Scorpashi Direclaw
+						},
+					}),
 				},
 			}),
 			q(51145, {	-- Curse of Jani
@@ -376,12 +530,30 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 136559 },	-- Jani
 				coord = { 36.2, 36.8, VOLDUN },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Quartermaster Alfin bitten
+						provider = { "n", 136563 },	-- Quartermaster Alfin
+						coord = { 36.6, 32.2, VOLDUN },
+					}),
+				},
 			}),
 			q(47870, {	-- Dead Men Tell No Tales
 				sourceQuests = { 51773 },	-- The Ashvane Threat
 				provider = { "n", 124468 },	-- Randall Redmond
 				coord = { 45.6, 82.3, VOLDUN },
 				groups = {	-- quest is neutral, but rewards are horde-only
+					objective(1, {	-- 0/1 Gunner Erikson slain
+						provider = { "n", 124647 },	-- Gunner Erikson <Ashvane Trading Co.>
+						coord = { 46.6, 87.2, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Boatswain Hendricks slain
+						provider = { "n", 124648 },	-- Boatswain Hendricks <Ashvane Trading Co.>
+						coord = { 47.8, 87.0, VOLDUN },
+					}),
+					objective(3, {	-- 0/1 First Mate Perry slain
+						provider = { "n", 124650 },	-- First Mate Perry <Ashvane Trading Co.>
+						coord = { 46.8, 87.8, VOLDUN },
+					}),
 					i(161168, {	-- Scorching Sands Grasps
 						races = HORDE_ONLY,
 					}),
@@ -414,6 +586,12 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 55.63, 36.23, 1009 },	-- The Blood Font (Vol'dun)
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Jakra'zet slain
+						providers = {
+							{ "n", 134781 },	-- Jakra'zet Slain
+							{ "n", 134846 },	-- General Jakra'zet <Zanchuli Council>
+						},
+					}),
 					azeriteItem(155396),	-- Exiled Veteran's Helm
 					azeriteItem(161158),	-- Exiled Veteran's Spaulders
 					azeriteItem(155397),	-- Lastwind Hood
@@ -438,7 +616,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 48.0, 36.3, VOLDUN },	-- Vorrik's Sanctum
 				races = HORDE_ONLY,
 				groups = {
-					i(160510),	-- Vorrik's Staff (QI!)
+					objective(1, {	-- 0/6 Suppression Spire drained
+						provider = { "i", 160510 },	-- Vorrik's Staff
+					}),
 				},
 			}),
 			q(47501, {	-- Dirty Work for Dirty Drinks
@@ -447,7 +627,16 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.5, 60.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(150923),	-- Caustic Scorpid Blood (QI!)
+					objective(1, {	-- 0/20 Caustic Scorpid Blood
+						provider = { "i", 150923 },	-- Caustic Scorpid Blood
+						crs = {
+							122749,	-- Deathsnap Caretaker
+							122750,	-- Deathsnap Hatchling
+							123571,	-- Deathsnap Carver
+							123572,	-- Deathsnap Hatchling
+							129259,	-- Deathsnap Elder
+						},
+					}),
 				},
 			}),
 			q(50748, {	-- Don't Drop It... Yet
@@ -456,7 +645,16 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 48.0, 36.3, VOLDUN },	-- Vorrik's Sanctum
 				races = HORDE_ONLY,
 				groups = {
-					i(154896),	-- Volatile Lightning Bomb (QI!)
+					objective(1, {	-- 0/6 Volatile Lightning Bomb
+						provider = { "i", 154896 },	-- Volatile Lightning Bomb
+						crs = {
+							129811,	-- Ridge Beastbreaker
+							129821,	-- Ridge Muzzler
+							129831,	-- Ridge Subjugator
+							129927,	-- Ridge Skycaller
+							145694,	-- Ridge Muzzler
+						},
+					}),
 				},
 			}),
 			q(49676, {	-- Dressed for Battle
@@ -468,6 +666,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 65.9, 36.6, VOLDUN },	-- Shrouded Hollow
 				races = HORDE_ONLY,
 				groups = {
+					objective(3, {	-- 0/1 Explosives found
+						provider = { "o", 289311 },	-- Explosives
+						coord = { 61.9, 33.7, VOLDUN },
+					}),
 					i(155414),	-- Exiled Veteran's Armguards
 					i(159982),	-- Exiled Veteran's Crushers
 					i(155413),	-- Lastwind Bands
@@ -493,7 +695,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.0, 75.5, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
 				groups = {
-					i(158678),	-- Antivenom (QI!)
+					objective(1, {	-- 0/1 Restorative Balm applied
+						provider = { "i", 158678 },	-- Antivenom
+					}),
 				},
 			}),
 			q(48996, {	-- Ending the Madness
@@ -502,6 +706,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 52.2, 79.8, VOLDUN },	-- Valley of Sorrows
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Akunda the Exalted slain
+						provider = { "n", 128147 },	-- Akunda the Exalted
+						coord = { 53.2, 91.0, VOLDUN },
+					}),
 					azeriteItem(155404),	-- Lastwind Robes
 					azeriteItem(155407),	-- Lastwind Mantle
 					azeriteItem(155386),	-- Resilient Outcast's Hauberk
@@ -531,6 +739,20 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134164 },	-- Amre
 				coord = { 47.4, 72.8, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Sethrak slain
+						providers = {
+							{ "n", 127406 },	-- Sethrak Relic Hunter
+							{ "n", 134103 },	-- Sethrak Site Guardian
+							{ "n", 134408 },	-- Foreman Jethek
+						},
+						coords = {
+							{ 49.0, 73.2, VOLDUN },
+							{ 48.0, 73.8, VOLDUN },
+							{ 49.8, 74.6, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(50596, {	-- Exterminate the Vermin
 				description = "Use the Scepter of Prescience in the building at 47.73 to get the snake disguise to pick up this quest.",
@@ -543,6 +765,12 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 				races = HORDE_ONLY,
 				crs = { 134245 },	-- Scepter of Prescience
+				groups = {
+					objective(1, {	-- 0/3 Excavator freed
+						provider = { "n", 134422 },	-- Ahjani Excavator
+						coord = { 49.4, 77.4, VOLDUN },
+					}),
+				},
 			}),
 			q(49040, {	-- Fond Farewells
 				description = "This version is available before completing Ending the Madness.",
@@ -550,9 +778,7 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 127691 },	-- Jorak
 				coord = { 52.8, 89.2, VOLDUN },
 				races = HORDE_ONLY,
-				groups = {
-					i(153016),	-- Sealed Scroll (QI!)
-				},
+				qi = 153016,	-- Sealed Scroll (PQI!)
 			}),
 			q(49731, {	-- Fond Farewells
 				description = "This version is available after completing Ending the Madness.",
@@ -560,9 +786,7 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 128339 },	-- Jorak
 				coord = { 52.9, 89.1, VOLDUN },
 				races = HORDE_ONLY,
-				groups = {
-					i(153016),	-- Sealed Scroll (QI!)
-				},
+				qi = 153016,	-- Sealed Scroll (PQI!)
 			}),
 			q(49002, {	-- Forced Grounding
 				sourceQuests = { 50746 },	-- Crater Conquered
@@ -570,8 +794,12 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.1, 38.8, VOLDUN },	-- Rakjan's Peak
 				races = HORDE_ONLY,
 				-- SQ needs verification.
+				qi = 154893,	-- Faithless Trapper's Spear (PQI!)
 				groups = {
-					i(154893),	-- Faithless Trapper's Spear (QI!)
+					objective(1, {	-- 0/1 Fangcaller Hrillik slain
+						provider = { "n", 129848 },	-- Fangcaller Hrillik
+						coord = { 47.2, 38.8, VOLDUN },
+					}),
 					i(161166),	-- Faithless Skyrider's Focus
 					i(161167),	-- Faithless Skyrider's Shield
 				},
@@ -591,7 +819,12 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 56.7, 50.5, VOLDUN },	-- Vulpera Hideaway
 				races = HORDE_ONLY,
 				groups = {
-					i(160448),	-- Pricklevine Juice (QI!)
+					objective(1, {	-- 0/8 Pricklevine Juice
+						provider = { "i", 160448 },	-- Pricklevine Juice
+					}),
+					objective(2, {	-- 0/8 Vibrant Pricklevine slain
+						provider = { "n", 138107 },	-- Vibrant Pricklevine
+					}),
 				},
 			}),
 			q(49262, {	-- Gang Bustin'
@@ -606,7 +839,13 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 26.2, 73.6, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(158707),	-- Pile of Sand (QI!)
+					objective(1, {	-- 0/20 Pile of Sand
+						provider = { "i", 158707 },	-- Pile of Sand
+						crs = {
+							135006,	-- Siroccan
+							136225,	-- Sirocite
+						},
+					}),
 				},
 			}),
 			q(47503, {	-- Gozda'kun the Slaver
@@ -617,12 +856,24 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 138749 },	-- Rhan'ka
 				coord = { 37.4, 51.1, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Gozda'kun the Slaver slain
+						provider = { "n", 133924 },	-- Gozda'kun the Slaver
+						coord = { 47.2, 58.6, VOLDUN },
+					}),
+				},
 			}),
 			q(48549, {	-- Grozztok the Blackheart
 				sourceQuests = { 47959 },	-- The Warguard's Trail
 				provider = { "n", 126696 },	-- Jorak
 				coord = { 53.2, 66.2, VOLDUN },	-- Withering Gulch
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Grozztok the Blackheart slain
+						provider = { "n", 126697 },	-- Grozztok the Blackheart
+						coord = { 49.4, 64.8, VOLDUN },
+					}),
+				},
 			}),
 			q(51718, {	-- Harvesting "Honey"
 				sourceQuests = { 51717 },	-- The Best Honey in Vol'dun
@@ -630,7 +881,18 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 40.4, 55.3, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(157541),	-- Bilewing Stinger (QI!)
+					objective(1, {	-- 0/12 Bilewing Stinger
+						provider = { "i", 157541 },	-- Bilewing Stinger
+						crs = {
+							124172,	-- Bilewing Infester
+							124177,	-- Bilewing Creeper
+							124187,	-- Bilewing Queen
+							124188,	-- Bilewing Creeper
+							124536,	-- Bilewing Crippler
+							158638,	-- Bilewing Crippler
+							158639,	-- Bilewing Creeper
+						},
+					}),
 				},
 			}),
 			q(47570, {	-- Hidden Motives
@@ -639,7 +901,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 61.9, 22.3, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(157866),	-- Invasion Plans (QI!)
+					objective(1, {	-- 0/1 Invasion Plans
+						provider = { "i", 157866 },	-- Invasion Plans
+						coord = { 64.4, 22.8, VOLDUN },
+						cr = 134250,	-- Overseer Zarjish
+					}),
 				},
 			}),
 			q(48315, {	-- Hollow, Empty Eyes
@@ -648,12 +914,15 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 48.8, 74.4, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
 				groups = {
-					o(281558, {	-- Glittering Sapphire
+					objective(1, {	-- 0/2 Glittering Sapphire
+						providers = {
+							{ "i", 157864 },	-- Glittering Sapphire
+							{ "o", 281558 },	-- Glittering Sapphire
+						},
 						coords = {
 							{ 49.9, 73.2, VOLDUN },
 							{ 51.0, 72.4, VOLDUN },
 						},
-						groups = { i(157864) },	-- Glittering Sapphire (QI!)
 					}),
 				},
 			}),
@@ -686,13 +955,29 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 126576 },	-- Razgaji
 				coord = { 43.3, 75.3, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Razgaji escorted
+						provider = { "n", 138147 },	-- Razgaji Escorted
+					}),
+				},
 			}),
 			q(47939, {	-- If the Key Fits...
 				provider = { "n", 128422 },	-- Keerin
 				coord = { 47.5, 86.0, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(151777),	-- Ashvane Trader Key (QI!)
+					objective(1, {	-- 0/6 Ashvane Trader Key
+						provider = { "i", 151777 },	-- Ashvane Trader Key
+						crs = {
+							124635,	-- Ashvane Enforcer <Ashvane Trading Co.>
+							124638,	-- Ashvane Prospector
+							124639,	-- Redrock Laborer
+							124672,	-- Ashvane Prospector
+							124673,	-- Ashvane Prospector
+							128540,	-- Ashvane Taskmaster
+							135766,	-- Redrock Laborer
+						},
+					}),
 				},
 			}),
 			q(49001, {	-- Inconvenient Spirits
@@ -700,6 +985,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 129453 },	-- Kenzou
 				coord = { 45.3, 46.2, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Tortured Spirit slain
+						provider = { "n", 129672 },	-- Tortured Spirit
+						coord = { 45.4, 46.6, VOLDUN },
+					}),
+				},
 			}),
 			q(50745, {	-- Infiltrating the Empire
 				sourceQuests = { 49662 },	-- The Missing Key
@@ -732,6 +1023,18 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 135111 },	-- Vorrik
 				coord = { 51.9, 28.7, VOLDUN },	-- Skycallers' Spire
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/75 Faithless purged
+						providers = {
+							{ "n", 135965 },	-- Faithless Acolyte
+							{ "n", 135967 },	-- Korthek's Student
+							{ "n", 135990 },	-- Faithless Eradicator
+							{ "n", 135966 },	-- Faithless Scrollkeeper
+							{ "n", 135968 },	-- Faithless Scrollkeeper
+							{ "n", 135970 },	-- Faithless Spireguard
+						},
+					}),
+				},
 			}),
 			q(48888, {	-- It Springs Eternal
 				sourceQuests = {
@@ -742,12 +1045,40 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 127992 },	-- Akunda the Exalted
 				coord = { 53.2, 90.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Scavengers or Howlers slain
+						providers = {
+							{ "n", 134718 },	-- Redrock Scavenger
+							{ "n", 134744 },	-- Redrock Howler
+						},
+						coords = {
+							{ 52.0, 86.0, VOLDUN },
+							{ 51.6, 84.4, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(47573, {	-- Jungleweb Infestation
 				sourceQuests = { 47965 },	-- The Ruined Temple
 				provider = { "n", 134134 },	-- Tulu
 				coord = { 58.5, 11.8, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Jungleweb Crawler slain
+						providers = {
+							{ "n", 123813 },	-- Jungleweb Crawler
+							{ "n", 136341 },	-- Jungleweb Hunter
+						},
+						coords = {
+							{ 59.6, 14.8, VOLDUN },
+							{ 60.4, 17.8, VOLDUN },
+						},
+					}),
+					objective(2, {	-- 0/30 Hatchlings squished
+						provider = { "n", 123826 },	-- Jungleweb Hatchling
+						coord = { 59.4, 14.4, VOLDUN },
+					}),
+				},
 			}),
 			q(50979, {	-- Just a Nip
 				sourceQuests = { 50818 },	-- A Lost Flute
@@ -755,7 +1086,13 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 29.5, 59.3, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(159675),	-- Atrivax Gel Sample (QI!)
+					objective(1, {	-- 0/10 Atrivax Gel Sample
+						provider = { "i", 159675 },	-- Atrivax Gel Sample
+						crs = {
+							136109,	-- Atrivax Lasher
+							136144,	-- Atrivax Lashlet
+						},
+					}),
 				},
 			}),
 			q(50834, {	-- Keep It Down!
@@ -771,6 +1108,25 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 56.7, 50.5, VOLDUN },	-- Vulpera Hideaway
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/6 Knickknacks
+						provider = { "i", 151273 },	-- Knickknacks
+					}),
+					objective(2, {	-- 0/6 Roaring Idol
+						providers = {
+							{ "i", 151278 },	-- Roaring Idol
+							{ "o", 271839 },	-- Sethrak Cage
+						},
+						coord = { 54.8, 40.3, VOLDUN },
+						crs = {
+							122745,	-- Faithless Sandscout
+							122746,	-- Faithless Skycaller
+							122782,	-- Faithless Mender
+							123863,	-- Faithless Aggressor
+							123864,	-- Faithless Ravager
+							123865,	-- Faithless Champion
+							123866,	-- Faithless Flayer
+						},
+					}),
 					i(151273, {	-- Knickknacks (QI!)
 						i(144299),	-- Chipped Statuette (QI!)
 						i(151276),	-- Cloudy Potion (QI!)
@@ -799,6 +1155,26 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 130667 },	-- Warguard Rakera
 				coord = { 52.8, 89.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Meerah
+						provider = { "n", 126235 },	-- Meerah
+						coord = { 53.2, 66.0, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Ride Meerah's Caravan
+						provider = { "n", 127742 },	-- Meerah's Caravan
+					}),
+					objective(3, {	-- 0/3 Sandfury Assassin slain
+						providers = {
+							{ "n", 128209 },	-- Sandfury Assassin
+							{ "n", 128295 },	-- Sandfury Assassin
+							{ "n", 128296 },	-- Sandfury Assassin
+						},
+						coords = {
+							{ 47.8, 82.2, VOLDUN },
+							{ 47.6, 82.0, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(48553, {	-- Let it Flow
 				sourceQuests = { 51829 },	-- Ranah's Wrench
@@ -828,7 +1204,15 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.2, 76.9, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(160499),	-- Zanchuli Reserve (QI!)
+					objective(1, {	-- 0/1 Zanchuli Reserve
+						provider = { "n", 143719 },	-- Zanchuli Reserve
+					}),
+					objective(2, {	-- 0/1 Zanchuli Reserve
+						provider = { "i", 160499 },	-- Zanchuli Reserve
+					}),
+					objective(3, {	-- 0/1 Rum delivered to Zauljin
+						provider = { "n", 138311 },	-- Rum Delivered
+					}),
 				},
 			}),
 			q(48324, {	-- Lost in Zem'lan
@@ -842,6 +1226,17 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134148 },	-- Maaz
 				coord = { 47.2, 72.8, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Statue of Korthek inspected
+						provider = { "n", 134089 },	-- Keeper Korthek
+					}),
+					objective(3, {	-- 0/1 Statue of Vorrik inspected
+						provider = { "n", 134067 },	-- Keeper Vorrik
+					}),
+					objective(4, {	-- 0/1 Statue of Sulthis inspected
+						provider = { "n", 134090 },	-- Keeper Sulthis
+					}),
+				},
 			}),
 			q(49666, {	-- Make Them Fear Us
 				sourceQuests = { 49664 },	-- Allies in Anarchy
@@ -849,7 +1244,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 46.1, 33.2, VOLDUN },	-- Crater of Conquerors
 				races = HORDE_ONLY,
 				groups = {
-					i(158884),	-- Vulpera Banners (QI!)
+					objective(1, {	-- 0/12 Vulpera Banners planted
+						provider = { "i", 158884 },	-- Vulpera Banners
+					}),
 				},
 			}),
 			q(47578, {	-- Mark of the Loa
@@ -857,6 +1254,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 123052 },	-- Kimbul
 				coord = { 56.6, 10.3, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Blessing received
+						provider = { "o", 292535 },	-- Altar of Kimbul
+						coord = { 56.3, 9.9, VOLDUN },
+					}),
+				},
 			}),
 			q(51057, {	-- Maroon 'em with Fire
 				sourceQuests = {
@@ -866,6 +1269,11 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 136309 },	-- First Mate Jamboya
 				coord = { 35.3, 83.1, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Pillaging canoes burned
+						provider = { "i", 159774 },	-- Undying Torch
+					}),
+				},
 			}),
 			q(47497, {	-- Meet the Goldtusk Gang
 				sourceQuests = { 48327 },	-- A Strange Delivery (breadcrumb)
@@ -885,9 +1293,13 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 55.2, 48.4, VOLDUN },	-- The Prickly Grove
 				races = HORDE_ONLY,
 				-- SQ needs confirmation. was not available with 0 prereqs, picked it up after "an explosive exit" while on "restorative venom" and "freshly squeezed"
+				qi = 159729,	-- Sandstinger Remedy (PQI!)
 				groups = {
+					objective(1, {	-- 0/7 Sable Polecat revived
+						provider = { "n", 135004 },	-- Sable Polecat
+						coord = { 54.2, 49.2, VOLDUN },
+					}),
 					i(158464),	-- Poda (PET!)
-					i(159729),	-- Sandstinger Remedy (QI!)
 				},
 			}),
 			q(51668, {	-- Mojambo
@@ -895,7 +1307,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 126576 },	-- Razgaji
 				coord = { 43.4, 75.3, VOLDUN },
 				races = HORDE_ONLY,
+				qi = 160525,	-- Tongo's Head (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Mojambo slain
+						provider = { "n", 138113 },	-- Mojambo
+						coord = { 43.4, 74.0, VOLDUN },
+					}),
 					i(155424),	-- Mozesha's Hexblade
 					i(155419),	-- Sezahjin's Chopper
 					i(160029),	-- Mojambo's Stabber
@@ -909,7 +1326,6 @@ maproot(ZANDALAR, VOLDUN, {
 					i(161297, { races = ALLIANCE_ONLY }),	-- Hacksaw Skinning Knife
 					--
 					i(158879),	-- Bloodstained Message
-					i(160525),	-- Tongo's Head (QI!)
 				},
 			}),
 			q(50980, {	-- My Hungry Neighbor
@@ -921,6 +1337,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 29.5, 59.3, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Territorial Hydra slain
+						provider = { "n", 140050 },	-- Territorial Hydra
+						coord = { 28.0, 61.2, VOLDUN },
+					}),
 					i(160847),	-- Guardian Cobra Hatchling (PET!)
 					i(160005),	-- Exiled Veteran's Footguards
 					i(160006),	-- Lastwind Treads
@@ -944,7 +1364,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.6, 76.7, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(152566),	-- Dung Beetle Innards (QI!)
+					objective(1, {	-- 0/8 Dung Beetle Innards
+						provider = { "i", 152566 },	-- Dung Beetle Innards
+						coord = { 40.4, 73.6, VOLDUN },
+						cr = 126645,	-- Vol'duni Dunecrawler
+					}),
 					i(163841),	-- Dung Beetle Surprise
 				},
 			}),
@@ -954,7 +1378,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.0, 75.5, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
 				groups = {
-					o(273193, {	-- Prickly Plum
+					objective(1, {	-- 0/6 Prickly Plum Cactus
+						providers = {
+							{ "i", 152393 },	-- Prickly Plum Cactus
+							{ "o", 273193 },	-- Prickly Plum
+						},
 						coords = {
 							{ 45.6, 73.5, VOLDUN },
 							{ 45.7, 71.8, VOLDUN },
@@ -967,7 +1395,6 @@ maproot(ZANDALAR, VOLDUN, {
 							{ 47.7, 70.2, VOLDUN },
 							{ 48.0, 70.6, VOLDUN },
 						},
-						groups = { i(152393) },	-- Prickly Plum Cactus (QI!)
 					}),
 				},
 			}),
@@ -980,6 +1407,11 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134133 },	-- Teekcha
 				coord = { 58.5, 11.8, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Offering delivered
+						provider = { "n", 134501 },	-- Offering Delivered
+					}),
+				},
 			}),
 			q(48684, {	-- On the Move
 				sourceQuests = {
@@ -989,6 +1421,15 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 122289 },	-- Bladeguard Kaja
 				coord = { 53.2, 66.0, VOLDUN },	-- Withering Gulch
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Meerah
+						provider = { "n", 126235 },	-- Meerah
+						coord = { 53.2, 66.0, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Ride Meerah's caravan
+						provider = { "n", 127575 },	-- Meerah's Caravan
+					}),
+				},
 			}),
 			q(51060, {	-- Our Share of the Plunder
 				sourceQuests = { 51059 },	-- The Golden Isle
@@ -996,12 +1437,14 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 30.2, 86.4, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o_repeated({
-						i(152659),	-- Cursed Treasure of Zem'lan (QI!)
-						o(272622),	-- Cursed Treasure
-						o(287490),	-- Cursed Treasure
-						o(287493),	-- Cursed Treasure
-						o(287314),	-- Disturbed Sand
+					objective(1, {	-- 0/12 Cursed Treasure of Zem'lan
+						providers = {
+							{ "i", 152659 },	-- Cursed Treasure of Zem'lan
+							{ "o", 272622 },	-- Cursed Treasure
+							{ "o", 287490 },	-- Cursed Treasure
+							{ "o", 287493 },	-- Cursed Treasure
+							{ "o", 287314 },	-- Disturbed Sand
+						},
 					}),
 				},
 			}),
@@ -1015,6 +1458,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 136562 },	-- Quartermaster Alfin
 				coord = { 36.6, 32.4, VOLDUN },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Thieving Snapper slain
+						provider = { "n", 136566 },	-- Thieving Snapper
+						coord = { 36.6, 32.4, VOLDUN },
+					}),
+				},
 			}),
 			q(49677, {	-- Plans for Attack
 				sourceQuests = {
@@ -1024,7 +1473,11 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				-- no coords for this one. you pick it up from Nisha anywhere in the Abandoned Burrows
 				groups = {
-					i(158651),	-- Nisha's Attack Plans (QI!)
+					objective(1, {	-- 0/1 Nisha's Attack Plans
+						provider = { "i", 158651 },	-- Nisha's Attack Plans
+						coord = { 61.0, 32.6, VOLDUN },
+						cr = 130466,	-- Fangcaller Sraka
+					}),
 				},
 			}),
 			q(50535, {	-- Power of the Overseer
@@ -1036,7 +1489,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.2, 72.8, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
 				groups = {
-					i(157855),	-- Azerite Shard (QI!)
+					objective(1, {	-- 0/1 Azerite Shard
+						provider = { "i", 157855 },	-- Azerite Shard
+						coord = { 48.8, 76.6, VOLDUN },
+						cr = 134121,	-- Overseer Nerzet
+					}),
 				},
 			}),
 			q(52129, {	-- Power Problems
@@ -1051,7 +1508,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 53.2, 90.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
 				groups = {
-					i(153029),	-- Rorgog's Antennae (QI!)
+					objective(1, {	-- 0/1 Rorgog's Antennae
+						provider = { "i", 153029 },	-- Rorgog's Antennae
+						coord = { 56.0, 83.6, VOLDUN },
+						cr = 134052,	-- Rorgog the Devourer
+					}),
 					i(159979),	-- Rorgog's Antenna
 					i(155451),	-- Akunda Adherent's Cloak
 				},
@@ -1071,22 +1532,42 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 128696 },	-- Zissiah
 				coord = { 27.2, 53.8, VOLDUN },	-- Terrace of the Devoted
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Banners burned
+						provider = { "o", 277899 },	-- Sethrak War Banner
+						coord = { 29.4, 53.9, VOLDUN },
+					}),
+					objective(2, {	-- 0/2 Cannons crushed
+						provider = { "n", 129076 },	-- Sethrak Cannon
+						coord = { 29.4, 53.8, VOLDUN },
+					}),
+					objective(3, {	-- 0/2 Spires shattered
+						provider = { "o", 277911 },	-- Sethrak Spire
+						coord = { 28.9, 51.4, VOLDUN },
+					}),
+				},
 			}),
 			q(51829, {	-- Ranah's Wrench
 				provider = { "o", 291143 },	-- Ranah's Wrench
 				coord = { 50.7, 64.7, VOLDUN },	-- Atul'aman
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
-				groups = {
-					i(160747),	-- Ranah's Wrench (QI!)
-				},
+				qi = 160747,	-- Ranah's Wrench (PQI!)
 			}),
 			q(48332, {	-- Ranishu Are Resources
 				provider = { "n", 129451 },	-- Omi
 				coord = { 45.3, 46.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(154713),	-- Ranishu Stomach (QI!)
+					objective(1, {	-- 0/25 Ranishu Stomach
+						provider = { "i", 154713 },	-- Ranishu Stomach
+						crs = {
+							129464,	-- Ranishu Nibbler
+							129473,	-- Ranishu Nibbler
+							129474,	-- Ranishu Ravager
+							135727,	-- Ranishu Ravager
+						},
+					}),
 				},
 			}),
 			q(49665, {	-- Ready to Riot
@@ -1106,21 +1587,33 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 51.9, 28.7, VOLDUN },	-- Skycallers' Spire
 				races = HORDE_ONLY,
 				groups = {
-					o(290757, {	-- Blood of the Fallen Loa
-						coord = { 49.6, 24.4, VOLDUN },
-						groups = { i(160528) },	-- Blood of the Fallen Loa (QI!)
-					}),
-					o(282451, {	-- Rebirth Creed
+					objective(1, {	-- 0/1 Rebirth Creed
+						providers = {
+							{ "i", 158722 },	-- Rebirth Creed
+							{ "o", 282451 },	-- Rebirth Creed
+						},
 						coord = { 49.9, 28.4, VOLDUN },
-						groups = { i(158722) },	-- Rebirth Creed (QI!)
 					}),
-					o(290756, {	-- Sethraliss Sight Stone
-						coord = { 48.3, 26.2, VOLDUN },
-						groups = { i(160527) },	-- Sethraliss Sight Stone (QI!)
-					}),
-					o(290755, {	-- Skull of the First Skycaller
+					objective(2, {	-- 0/1 Skull of the First Skycaller
+						providers = {
+							{ "i", 160526 },	-- Skull of the First Skycaller
+							{ "o", 290755 },	-- Skull of the First Skycaller
+						},
 						coord = { 50.2, 26.7, VOLDUN },
-						groups = { i(160526) },	-- Skull of the First Skycaller (QI!)
+					}),
+					objective(3, {	-- 0/1 Sethraliss Sight Stone
+						providers = {
+							{ "i", 160527 },	-- Sethraliss Sight Stone
+							{ "o", 290756 },	-- Sethraliss Sight Stone
+						},
+						coord = { 48.3, 26.2, VOLDUN },
+					}),
+					objective(4, {	-- 0/1 Blood of the Fallen Loa
+						providers = {
+							{ "i", 160528 },	-- Blood of the Fallen Loa
+							{ "o", 290757 },	-- Blood of the Fallen Loa
+						},
+						coord = { 49.6, 24.4, VOLDUN },
 					}),
 				},
 			}),
@@ -1132,6 +1625,15 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 127989 },	-- Meijani
 				coord = { 53.0, 78.8, VOLDUN },	-- Valley of Sorrows
 				races = HORDE_ONLY,
+				groups = {
+					objective(2, {	-- 0/3 Fractured Memory slain
+						providers = {
+							{ "n", 138414 },	-- Fractured Memory
+							{ "n", 140463 },	-- Distorted Memory
+						},
+						coord = { 52.2, 79.6, VOLDUN },
+					}),
+				},
 			}),
 			q(48871, {	-- Rescue the Relics
 				sourceQuests = { 50536 },	-- Magic Decoder Device
@@ -1139,8 +1641,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.2, 72.8, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
 				groups = {
-					o(281608, {	-- Relic of the Keepers
-						i(152787),	-- Relic of the Keepers (QI!)
+					objective(1, {	-- 0/8 Relic of the Keepers
+						providers = {
+							{ "i", 152787 },	-- Relic of the Keepers
+							{ "o", 281608 },	-- Relic of the Keepers
+						},
 					}),
 				},
 			}),
@@ -1150,7 +1655,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.7, 60.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o(278242, {	-- Whistlebloom Juicy Fruit
+					objective(1, {	-- 0/10 Whistlebloom Juicy Fruit
+						providers = {
+							{ "i", 151022 },	-- Whistlebloom Juicy Fruit
+							{ "o", 278242 },	-- Whistlebloom Juicy Fruit
+						},
 						coords = {
 							{ 40.4, 61.6, VOLDUN },
 							{ 40.4, 62.8, VOLDUN },
@@ -1161,7 +1670,6 @@ maproot(ZANDALAR, VOLDUN, {
 							{ 42.7, 62.6, VOLDUN },
 							{ 43.2, 62.0, VOLDUN },
 						},
-						groups = { i(151022) },	-- Whistlebloom Juicy Fruit (QI!)
 					}),
 				},
 			}),
@@ -1171,7 +1679,13 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 56.7, 50.5, VOLDUN },	-- Vulpera Hideaway
 				races = HORDE_ONLY,
 				groups = {
-					i(160441),	-- Sandstinger Venom Gland (QI!)
+					objective(1, {	-- 0/15 Sandstinger Venom Gland
+						provider = { "i", 160441 },	-- Sandstinger Venom Gland
+						crs = {
+							122678,	-- Venomous Sandstinger
+							130329,	-- Sandstinger Drone
+						},
+					}),
 				},
 			}),
 			q(47498, {	-- Rhan'ka's Lost Friend
@@ -1180,9 +1694,12 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.5, 60.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o(271794, {	-- Deathsnap Elder
+					objective(1, {	-- 0/1 Zulsan's Cracked Skull
+						providers = {
+							{ "i", 150916 },	-- Zulsan's Cracked Skull
+							{ "o", 271794 },	-- Zulsan
+						},
 						coord = { 36.9, 50.4, VOLDUN },
-						groups = { i(150916) },	-- Zulsan's Cracked Skull (QI!)
 					}),
 				},
 			}),
@@ -1190,6 +1707,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134611 },	-- Seriah
 				coord = { 32.6, 48.4, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Temple Defenders rescued
+						provider = { "o", 277910 },	-- Sethrak Cage
+						coord = { 35.9, 47.7, VOLDUN },
+					}),
+				},
 			}),
 			q(48840, {	-- Ruins-Level Marketing
 				sourceQuests = { 48322 },	-- A Goldtusk Greeting
@@ -1207,7 +1730,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 53.2, 90.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
 				groups = {
-					o(277285,{	-- Sacred Remains
+					objective(1, {	-- 0/6 Sacred Remains
+						providers = {
+							{ "i", 153028 },	-- Sacred Remains
+							{ "o", 277285 },	-- Sacred Remains
+						},
 						coords = {
 							{ 53.7, 86.9, VOLDUN },
 							{ 54.0, 88.7, VOLDUN },
@@ -1219,7 +1746,6 @@ maproot(ZANDALAR, VOLDUN, {
 							{ 55.5, 84.4, VOLDUN },
 							{ 55.9, 84.9, VOLDUN },
 						},
-						groups = { i(153028) },	-- Sacred Remains (QI!)
 					}),
 				},
 			}),
@@ -1242,20 +1768,43 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "o", 276187 },	-- Junji
 				coord = { 43.3, 78.6, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Scaleclaw Saurolisk slain
+						providers = {
+							{ "n", 126984 },	-- Scaleclaw Saurolisk
+							{ "n", 127776 },	-- Scaleclaw Broodmother
+							{ "n", 128390 },	-- Saurolisk <NOT USED>
+						},
+						coords = {
+							{ 43.4, 78.8, VOLDUN },
+							{ 44.4, 80.2, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(47871, {	-- Seafaring Necessities
 				sourceQuests = { 51773 },	-- The Ashvane Threat
 				provider = { "n", 124468 },	-- Randall Redmond
 				coord = { 45.6, 82.3, VOLDUN },
 				groups = {
-					i(151628),	-- Seafaring Hat (QI!)
-					o(272292, {
-						coord = { 47.9, 87.1, VOLDUN },
-						groups = { i(151629) },	-- Nautical Map (QI!)
+					objective(1, {	-- 0/1 Seafaring Hat
+						provider = { "i", 151628 },	-- Seafaring Hat
+						coord = { 46.2, 86.2, VOLDUN },
+						cr = 124593,	-- Expedition Leader Augustus <Ashvane Trading Co.>
 					}),
-					o(272294, {
+					objective(2, {	-- 0/1 Nautical Map
+						providers = {
+							{ "i", 151629 },	-- Nautical Map
+							{ "o", 272292 },	-- Nautical Map
+						},
+						coord = { 47.9, 87.1, VOLDUN },
+					}),
+					objective(3, {	-- 0/1 Weathered Spyglass
+						providers = {
+							{ "i", 151631 },	-- Weathered Spyglass
+							{ "o", 272294 },	-- Weathered Spyglass
+						},
 						coord = { 46.7, 87.2, VOLDUN },
-						groups = { i(151631) },	-- Weathered Spyglass (QI!)
 					}),
 				},
 			}),
@@ -1264,6 +1813,16 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 130341 },	-- Bladeguard Kaja
 				coord = { 56.8, 50.5, VOLDUN },	-- Vulpera Hideaway
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Tarkaj found
+						provider = { "o", 271014 },	-- Tarkaj's Warblade
+						coord = { 54.6, 39.4, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Jorana found
+						provider = { "n", 122729 },	-- Bladeguard Jorana
+						coord = { 57.4, 40.6, VOLDUN },
+					}),
+				},
 			}),
 			q(47716, {	-- Searching the Ruins
 				sourceQuests = { 48896 },	-- Knowledge of the Past
@@ -1277,14 +1836,17 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 56.7, 50.5, VOLDUN },	-- Vulpera Hideaway
 				races = HORDE_ONLY,
 				groups = {
-					o(271844, {	-- Rakera's Journal Page
+					objective(1, {	-- 0/4 Rakera's Journal Page
+						providers = {
+							{ "i", 151346 },	-- Rakera's Journal Page
+							{ "o", 271844 },	-- Rakera's Journal Page
+						},
 						coords = {
 							{ 52.8, 41.8, VOLDUN },
 							{ 52.8, 46.4, VOLDUN },
 							{ 55.8, 48.7, VOLDUN },
 							{ 56.3, 43.9, VOLDUN },
 						},
-						groups = { i(151346) },	-- Rakera's Journal Page (QI!)
 					}),
 					i(158936),	-- Rakera's Journal
 				},
@@ -1302,6 +1864,20 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 53.0, 78.8, VOLDUN },	-- Valley of Sorrows
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/4 Distorted Memory slain
+						provider = { "n", 138198 },	-- Distorted Memory
+						coord = { 52.8, 78.0, VOLDUN },
+					}),
+					objective(2, {	-- 0/8 Fractured Memory slain
+						providers = {
+							{ "n", 138199 },	-- Fractured Memory
+							{ "n", 138396 },	-- Fractured Memory
+						},
+						coords = {
+							{ 52.6, 76.4, VOLDUN },
+							{ 52.8, 77.6, VOLDUN },
+						},
+					}),
 					i(155455),	-- Ring of Akunda's Chosen
 					i(161268),	-- Lastwind Bracers
 					i(161270),	-- Scorching Sands Wristguards
@@ -1319,13 +1895,21 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 45.3, 46.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(154051),	-- Salvaged Soulcatcher Totem (QI!)
+					objective(1, {	-- 0/5 Golem souls siphoned
+						provider = { "i", 154051 },	-- Salvaged Soulcatcher Totem
+					}),
 				},
 			}),
 			q(49335, {	-- Skycaller Slaughter
 				provider = { "n", 128691 },	-- Izarn
 				coord = { 32.6, 48.4, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Faithless Skycaller slain
+						provider = { "n", 128678 },	-- Faithless Skycaller
+						coord = { 36.0, 46.0, VOLDUN },
+					}),
+				},
 			}),
 			q(48534, {	-- Snarltooth's Last Laugh
 				sourceQuests = {
@@ -1337,7 +1921,11 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				-- SQ needs verification.
 				groups = {
-					i(152573),	-- Snarltooth's Head (QI!)
+					objective(1, {	-- 0/1 Snarltooth's Head
+						provider = { "i", 152573 },	-- Snarltooth's Head
+						coord = { 42.8, 84.2, VOLDUN },
+						cr = 126644,	-- Snarltooth
+					}),
 				},
 			}),
 			q(48790, {	-- Stolen Goods
@@ -1346,29 +1934,50 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.3, 75.4, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o(282633, {
-						coord = { 40.8, 74.5, VOLDUN },
-						groups = { i(158903) },	-- Alpaca Butter (QI!)
+					objective(1, {	-- 0/6 Stolen supplies
+						provider = { "n", 135491 },	-- Stolen Supplies
 					}),
-					o(282635, {
-						coord = { 40.7, 74.5, VOLDUN },
-						groups = { i(158904) },	-- Alpaca Hides (QI!)
-					}),
-					o(282632, {
-						coord = { 40.0, 75.6, VOLDUN },
-						groups = { i(158902) },	-- Fresh Water (QI!)
-					}),
-					o(282634, {
-						coord = { 40.0, 75.2, VOLDUN },
-						groups = { i(158901) },	-- Hyena Jerky (QI!)
-					}),
-					o(282631, {
+					objective(2, {	-- 0/1 Medicinal Herbs
+						providers = {
+							{ "i", 158876 },	-- Medicinal Herbs
+							{ "o", 282631 },	-- Medicinal Herbs
+						},
 						coord = { 40.1, 75.4, VOLDUN },
-						groups = { i(158876) },	-- Medicinal Herbs (QI!)
 					}),
-					o(282636, {
+					objective(3, {	-- 0/1 Hyena Jerky
+						providers = {
+							{ "i", 158901 },	-- Hyena Jerky
+							{ "o", 282634 },	-- Hyena Jerky
+						},
+						coord = { 40.0, 75.2, VOLDUN },
+					}),
+					objective(4, {	-- 0/1 Fresh Water
+						providers = {
+							{ "i", 158902 },	-- Fresh Water
+							{ "o", 282632 },	-- Fresh Water
+						},
+						coord = { 40.0, 75.6, VOLDUN },
+					}),
+					objective(5, {	-- 0/1 Alpaca Butter
+						providers = {
+							{ "i", 158903 },	-- Alpaca Butter
+							{ "o", 282633 },	-- Alpaca Butter
+						},
+						coord = { 40.8, 74.5, VOLDUN },
+					}),
+					objective(6, {	-- 0/1 Alpaca Hides
+						providers = {
+							{ "i", 158904 },	-- Alpaca Hides
+							{ "o", 282635 },	-- Alpaca Hides
+						},
+						coord = { 40.7, 74.5, VOLDUN },
+					}),
+					objective(7, {	-- 0/1 Sezahjin's Meat Pies
+						providers = {
+							{ "i", 158905 },	-- Sezahjin's Meat Pies
+							{ "o", 282636 },	-- Sezahjin's Meat Pies
+						},
 						coord = { 40.8, 74.4, VOLDUN },
-						groups = { i(158905) },	-- Sezahjin's Meat Pies (QI!)
 					}),
 				},
 			}),
@@ -1378,7 +1987,13 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 53.2, 66.2, VOLDUN },	-- Withering Gulch
 				races = HORDE_ONLY,
 				groups = {
-					i(152660),	-- Weathered Satchel (QI!)
+					objective(1, {	-- 0/5 Weathered Satchel
+						provider = { "i", 152660 },	-- Weathered Satchel
+						crs = {
+							129276,	-- Sandfury Assassin
+							133465,	-- Sandfury Assassin
+						},
+					}),
 					i(161275),	-- Exiled Veteran's Armbands
 					i(155400),	-- Exiled Veteran's Wargreaves
 					i(155401),	-- Lastwind Trousers
@@ -1399,8 +2014,8 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "o", 281583 },	-- Ancient Reliquary
 				coord = { 48.8, 74.2, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
+				qi = 157865,	-- Sulthis' Stone (PQI!)
 				groups = {
-					i(157865),	-- Sulthis' Stone (QI!)
 					i(159984),	-- Exiled Veteran's Girdle
 					i(159988),	-- Exiled Veteran's Stompers
 					i(159985),	-- Lastwind Sash
@@ -1416,6 +2031,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "o", 278368 },	-- Tattered Note
 				coord = { 54.5, 34.2, VOLDUN },	-- Slithering Gulch
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Shath'kar slain
+						provider = { "n", 129754 },	-- Shath'kar
+						coord = { 54.6, 33.2, VOLDUN },
+					}),
+				},
 			}),
 			q(50551, {	-- Temple of Sethraliss: Avatar of the Loa
 				sourceQuests = { 50702 },	-- Defeat Jakra'zet
@@ -1450,6 +2071,20 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 123729 },	-- Volni
 				coord = { 42.7, 61.0, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Whistlebloom predators slain
+						providers = {
+							{ "n", 129287 },	-- Whistlebloom Drone
+							{ "n", 129289 },	-- Whistlebloom Harvester
+							{ "n", 133887 },	-- Whistlebloom Hatchling
+							{ "n", 133901 },	-- Whistlebloom Impaler
+							{ "n", 129288 },	-- Whistlebloom Sentry
+							{ "n", 129298 },	-- Whistlebloom Drone
+							{ "n", 133888 },	-- Whistlebloom Hunter
+							{ "n", 137356 },	-- Whistlebloom Hatchling
+						},
+					}),
+				},
 			}),
 			q(47873, {	-- The Captain's Cache
 				sourceQuests = { 51810 },	-- Captain Hartford
@@ -1470,8 +2105,15 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 123052 },	-- Kimbul
 				coord = { 56.6, 10.3, VOLDUN },
 				races = HORDE_ONLY,
+				qi = 151826,	-- Spirit Mask (PQI!)
 				groups = {
-					i(151826),	-- Spirit Mask (QI!)
+					objective(1, {	-- 0/1 Spirit Mask worn
+						provider = { "n", 138897 },	-- Spirit Mask
+					}),
+					objective(2, {	-- 0/1 Summoner Mepjila slain
+						provider = { "n", 131633 },	-- Summoner Mepjila <The Tide Sorceress>
+						coord = { 60.8, 13.2, VOLDUN },
+					}),
 				},
 			}),
 			q(51053, {	-- The Day the Port Fell
@@ -1480,7 +2122,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 35.4, 83.7, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(159747),	-- First Mate Jamboya's Medallion (QI!)
+					objective(1, {	-- 0/1 Jamboya's memory witnessed
+						provider = { "i", 159747 },	-- First Mate Jamboya's Medallion
+					}),
 				},
 			}),
 			q(47571, {	-- The Elder's Wisdom
@@ -1492,6 +2136,11 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134098 },	-- Torka
 				coord = { 61.9, 22.3, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Plans delivered
+						provider = { "n", 134279 },	-- Plans Delivered
+					}),
+				},
 			}),
 			q(50550, {	-- The Fall of Emperor Korthek
 				sourceQuests = {
@@ -1502,6 +2151,14 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 51.9, 28.7, VOLDUN },	-- Skycallers' Spire
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Vorrik
+						provider = { "n", 135111 },	-- Vorrik
+						coord = { 52.0, 28.8, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Emperor Korthek slain
+						provider = { "n", 134601 },	-- Emperor Korthek
+						coord = { 52.0, 27.0, VOLDUN },
+					}),
 					i(155417),	-- Keeper's Crescent
 					i(155440),	-- Korthek's Greatstaff
 					i(160032),	-- Korthek's Staff
@@ -1539,17 +2196,26 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 37.4, 51.1, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o(271793, {	-- Grenja's Skull
-						coord = { 47.5, 58.1, VOLDUN },
-						groups = { i(151220) },	-- Grenja's Skull (QI!)
-					}),
-					o(271792, {	-- Man'zul's Skull
+					objective(1, {	-- 0/1 Man'zul's Skull
+						providers = {
+							{ "i", 151218 },	-- Man'zul's Skull
+							{ "o", 271792 },	-- Man'zul's Skull
+						},
 						coord = { 47.0, 59.8, VOLDUN },
-						groups = { i(151218) },	-- Man'zul's Skull (QI!)
 					}),
-					o(271795, {	-- Volni's Skull
+					objective(2, {	-- 0/1 Volni's Skull
+						providers = {
+							{ "i", 151219 },	-- Volni's Skull
+							{ "o", 271795 },	-- Volni's Skull
+						},
 						coord = { 46.4, 57.8, VOLDUN },
-						groups = { i(151219) },	-- Volni's Skull (QI!)
+					}),
+					objective(3, {	-- 0/1 Grenja's Skull
+						providers = {
+							{ "i", 151220 },	-- Grenja's Skull
+							{ "o", 271793 },	-- Grenja's Skull
+						},
+						coord = { 47.5, 58.1, VOLDUN },
 					}),
 					i(161176),	-- Sunbeaten Oasis Band
 					i(161177),	-- Resilient Outcast's Handlers
@@ -1567,9 +2233,21 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 35.3, 83.1, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(153351),	-- Idol of Binding (QI!)
-					i(151021),	-- Idol of Immortality (QI!)
-					i(153352),	-- Idol of Sacrifice (QI!)
+					objective(1, {	-- 0/1 Idol of Binding
+						provider = { "i", 153351 },	-- Idol of Binding
+						coord = { 34.0, 81.2, VOLDUN },
+						cr = 128346,	-- Quartermaster Boonzali
+					}),
+					objective(2, {	-- 0/1 Idol of Immortality
+						provider = { "i", 151021 },	-- Idol of Immortality
+						coord = { 34.2, 77.6, VOLDUN },
+						cr = 128454,	-- Da Cabin Boy
+					}),
+					objective(3, {	-- 0/1 Idol of Sacrifice
+						provider = { "i", 153352 },	-- Idol of Sacrifice
+						coord = { 33.2, 77.6, VOLDUN },
+						cr = 136446,	-- Master Gunner Torwec
+					}),
 					i(155456),	-- Zem'lan Crewman's Cloak
 					i(159976),	-- Liberated Idol of Binding
 				},
@@ -1583,6 +2261,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 129519 },	-- Vorrik
 				coord = { 27.5, 52.5, VOLDUN },	-- Sanctuary of the Devoted
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Vorrik
+						provider = { "n", 129519 },	-- Vorrik
+						coord = { 27.6, 52.6, VOLDUN },
+					}),
+				},
 			}),
 			q(49667, {	-- The Little Ones
 				sourceQuests = { 50745 },	-- Infiltrating the Empire
@@ -1590,6 +2274,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.9, 36.4, VOLDUN },	-- Vorrik's Sanctum
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Appraiser Versik slain
+						provider = { "n", 130396 },	-- Appraiser Versik
+						coord = { 48.4, 32.2, VOLDUN },
+					}),
 					i(160019),	-- Exiled Veteran's Gauntlets
 					i(159992),	-- Exiled Veteran's Legguards
 					i(160018),	-- Lastwind Gloves
@@ -1611,7 +2299,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.5, 86.1, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(153420),	-- Morrison's Master Key (QI!)
+					objective(1, {	-- 0/1 Morrison's Master Key
+						provider = { "i", 153420 },	-- Morrison's Master Key
+						coord = { 49.6, 88.2, VOLDUN },
+						cr = 128418,	-- Overseer Morrison <Ashvane Trading Co.>
+					}),
 				},
 			}),
 			q(49662, {	-- The Missing Key
@@ -1626,7 +2318,9 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 52.8, 89.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
 				groups = {
-					i(152894),	-- Jorak's Offering (QI!)
+					objective(1, {	-- 0/1 Jorak's Offering
+						provider = { "i", 152894 },	-- Jorak's Offering
+					}),
 				},
 			}),
 			q(47965, {	-- The Ruined Temple
@@ -1651,6 +2345,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 53.8, 69.4, VOLDUN },	-- Withering Gulch
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Colossal Water Cobra slain
+						provider = { "n", 127169 },	-- Colossal Water Cobra
+						coord = { 55.4, 69.2, VOLDUN },
+					}),
 					i(155392),	-- Scorching Sands Grips
 					i(155393),	-- Exiled Veteran's Handguards
 					i(155394),	-- Lastwind Grips
@@ -1672,7 +2370,16 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 45.3, 46.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(153699),	-- Sandspinner Silk (QI!)
+					objective(1, {	-- 0/6 Sandspinner Silk
+						provider = { "i", 153699 },	-- Sandspinner Silk
+						crs = {
+							129496,	-- Sandspinner Weaver
+							129497,	-- Sandspinner Spiderling
+							129498,	-- Sandspinner Spiderling
+							129500,	-- Sandspinner Stalker
+							129505,	-- Sandspinner Hunter
+						},
+					}),
 				},
 			}),
 			q(51772, {	-- The Tortaka Tribe
@@ -1691,6 +2398,15 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 130341 },	-- Bladeguard Kaja
 				coord = { 56.8, 50.4, VOLDUN },	-- Vulpera Hideaway
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Meerah
+						provider = { "n", 122583 },	-- Meerah
+						coord = { 56.8, 50.4, VOLDUN },
+					}),
+					objective(2, {	-- 0/1 Ride Meerah's Caravan
+						provider = { "n", 127656 },	-- Meerah's Caravan
+					}),
+				},
 			}),
 			q(51055, {	-- The Yard Arm of the Law
 				sourceQuests = { 51054 },	-- Overdue Mutiny
@@ -1703,8 +2419,11 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134098 },	-- Torka
 				coord = { 61.9, 22.3, VOLDUN },
 				races = HORDE_ONLY,
+				qi = 160585,	-- Soulcaller Scroll (PQI!)
 				groups = {
-					i(160585),	-- Soulcaller Scroll (QI!)
+					objective(1, {	-- 0/8 Spirits interrogated
+						provider = { "n", 138750 },	-- Spirit Questioned
+					}),
 				},
 			}),
 			q(48657, {	-- They Might Be Delicious
@@ -1713,8 +2432,11 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.3, 78.6, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					o(275099, {	-- Saurolisk Egg
-						i(152647),	-- Saurolisk Egg (QI!)
+					objective(1, {	-- 0/10 Saurolisk Egg
+						providers = {
+							{ "i", 152647 },	-- Saurolisk Egg
+							{ "o", 275099 },	-- Saurolisk Egg
+						},
 					}),
 					i(159997),	-- Exiled Veteran's Vambraces
 					i(159978),	-- Junji's Egg Timer
@@ -1728,6 +2450,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 45.3, 46.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Golem power source revealed
+						provider = { "n", 138923 },	-- Malfunctioning Golem
+						coord = { 47.0, 50.4, VOLDUN },
+					}),
 					i(161181),	-- Golem Socket Band
 					i(159977),	-- Vindictive Golem Core
 				},
@@ -1741,6 +2467,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 29.0, 88.3, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Pirate-King Zem'lan slain
+						provider = { "n", 127025 },	-- Pirate-King Zem'lan
+						coord = { 28.6, 88.4, VOLDUN },
+					}),
 					i(161172),	-- Scorching Sands Footgear
 					i(161173),	-- Resilient Outcast's Footgear
 					i(161174),	-- Lastwind Footgear
@@ -1757,7 +2487,15 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 43.3, 75.4, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
-					i(158875),	-- Tongo's Head (QI!)
+					objective(1, {	-- 0/1 Tongo's Head
+						provider = { "i", 158875 },	-- Tongo's Head
+						crs = {
+							135326,	-- Tongo
+							138113,	-- Mojambo
+							138124,	-- Mojambo
+							138126,	-- Zandalari Exile
+						},
+					}),
 				},
 			}),
 			q(48894, {	-- Trial of Truth
@@ -1768,6 +2506,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 127992 },	-- Akunda the Exalted
 				coord = { 53.2, 90.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak your true name to Akunda the Exalted
+						provider = { "n", 127992 },	-- Akunda the Exalted
+						coord = { 53.2, 90.2, VOLDUN },
+					}),
+				},
 			}),
 			q(50328, {	-- Unconventional Aromatics
 				sourceQuests = { 51718 },	-- Harvesting "Honey"
@@ -1783,6 +2527,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 134533 },	-- Serrik
 				coord = { 47.0, 75.7, VOLDUN },	-- Zul'Ahjin
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pterrordax mounted
+						provider = { "n", 134544 },	-- Serrik's Pterrordax
+						coord = { 46.8, 75.4, VOLDUN },
+					}),
+				},
 			}),
 			q(49669, {	-- Unleash the Beasts
 				sourceQuests = { 49668 },	-- Light Up the Gulch
@@ -1790,6 +2540,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 55.4, 35.0, VOLDUN },	-- Slithering Gulch
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Crawg Tamer Traskniss slain
+						provider = { "n", 135042 },	-- Crawg Tamer Traskniss
+						coord = { 55.4, 31.0, VOLDUN },
+					}),
 					i(161182),	-- Cracked Crawg Shackles
 				},
 			}),
@@ -1798,6 +2552,21 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 135099 },	-- Kiro
 				coord = { 55.4, 35.0, VOLDUN },	-- Slithering Gulch
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Faithless slain
+						providers = {
+							{ "n", 129650 },	-- Faithless Beastlord
+							{ "n", 129772 },	-- Faithless Deadeye
+							{ "n", 136191 },	-- Faithless Suppressor
+							{ "n", 138611 },	-- Faithless Tamer
+						},
+						coords = {
+							{ 55.4, 33.8, VOLDUN },
+							{ 56.0, 32.4, VOLDUN },
+							{ 55.4, 31.8, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(48987, {	-- Valley of Sorrows
 				sourceQuests = { 48715 },	-- Akunda Awaits
@@ -1813,42 +2582,94 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 135110 },	-- Vorrik
 				coord = { 47.1, 39.1, VOLDUN },	-- Rakjan's Peak
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Rakjan the Unbroken mounted
+						provider = { "n", 129763 },	-- Rakjan the Unbroken
+						coord = { 47.2, 39.2, VOLDUN },
+					}),
+					objective(2, {	-- 0/60 Faithless slain
+						providers = {
+							{ "n", 135186 },	-- Faithless Oppressor
+							{ "n", 135187 },	-- Faithless Ravager
+							{ "n", 135188 },	-- Faithless Slaver
+							{ "n", 135214 },	-- Electric Wall
+						},
+						coords = {
+							{ 53.8, 36.2, VOLDUN },
+							{ 54.0, 36.4, VOLDUN },
+						},
+					}),
+				},
 			}),
 			q(48991, {	-- Vile Infestation
 				sourceQuests = { 48895 },	-- The Perfect Offering
 				provider = { "n", 127992 },	-- Akunda the Exalted
 				coord = { 53.2, 90.2, VOLDUN },	-- Temple of Akunda
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Ranishu Gorger slain
+						provider = { "n", 133565 },	-- Ranishu Gorger
+						coord = { 54.8, 86.6, VOLDUN },
+					}),
+				},
 			}),
 			q(48533, {	-- Vol'duni Fried Chicken
 				sourceQuests = { 48529 },	-- Hungry Mouths to Feed
 				provider = { "n", 126108 },	-- Sezahjin
 				coord = { 43.6, 76.7, VOLDUN },
 				races = HORDE_ONLY,
+				qi = 152572,	-- Sezahjin's Trusty Vulture Bow (PQI!)
 				groups = {
-					i(152571),	-- Roasted Buzzard (QI!)
-					i(152572),	-- Sezahjin's Trusty Vulture Bow (QI!)
+					objective(1, {	-- 0/8 Roasted Buzzard
+						provider = { "i", 152571 },	-- Roasted Buzzard
+						coord = { 44.0, 72.4, VOLDUN },
+						cr = 126502,	-- Fattened Buzzard
+					}),
 				},
 			}),
 			q(51164, {	-- WANTED: Cobra Excursion Participants
 				provider = { "o", 287442 },	-- Wanted: Cobra Excursion Participants
 				coord = { 43.6, 59.9, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sevriss slain
+						provider = { "n", 136593 },	-- Sevriss
+						coord = { 39.8, 59.4, VOLDUN },
+					}),
+				},
 			}),
 			q(51165, {	-- WANTED: Sandscout Vesarik
 				provider = { "o", 287441 },	-- Wanted: Sandscout Vesarik
 				coord = { 26.9, 52.7, VOLDUN },	-- Terrace of the Devoted
+				groups = {
+					objective(1, {	-- 0/1 Sandscout Vesarik slain
+						provider = { "n", 136596 },	-- Sandscout Vesarik
+						coord = { 42.6, 46.2, VOLDUN },
+					}),
+				},
 			}),
 			q(51162, {	-- WANTED: Taz'raka the Traitor
 				provider = { "o", 287440 },	-- Wanted: Taz'raka
 				coord = { 38.8, 77.0, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Taz'raka the Traitor slain
+						provider = { "n", 136595 },	-- Taz'raka the Traitor
+						coord = { 35.6, 70.8, VOLDUN },
+					}),
+				},
 			}),
 			q(51161, {	-- WANTED: Za'roco
 				sourceQuests = { 51668 },	-- Mojambo
 				provider = { "o", 287398 },	-- Wanted: Za'roco
 				coord = { 43.1, 76.5, VOLDUN },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Za'roco the Grifter slain
+						provider = { "n", 136601 },	-- Za'roco the Grifter
+						coord = { 47.0, 73.4, VOLDUN },
+					}),
+				},
 			}),
 			q(48585, {	-- Wasteland Survivor
 				sourceQuests = { 50794 },	-- I've Got Your Back
@@ -1857,10 +2678,12 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				-- SQ needs verification. i saw it before turning in "i heard you lost the herd," not sure if it pops up any earlier than this.
 				groups = {
-					o_repeated({
-						i(152601),	-- Scavenged Supplies (QI!)
-						o(273836),	-- Backpack
-						o(273837),	-- Supply Pouch
+					objective(1, {	-- 0/10 Scavenged Supplies
+						providers = {
+							{ "i", 152601 },	-- Scavenged Supplies
+							{ "o", 273836 },	-- Backpack
+							{ "o", 273837 },	-- Supply Pouch
+						},
 					}),
 				},
 			}),
@@ -1870,7 +2693,17 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 53.8, 69.4, VOLDUN },	-- Withering Gulch
 				races = HORDE_ONLY,
 				groups = {
-					i(152644),	-- Thistlevine Seeds (QI!)
+					objective(2, {	-- 0/10 Thistlevine Seeds
+						providers = {
+							{ "i", 152644 },	-- Thistlevine Seeds
+							{ "o", 290129 },	-- War Supply Crate
+						},
+						coord = { 53.2, 84.2, VOLDUN },
+						crs = {
+							126817,	-- Carnivorous Thistlevine
+							127152,	-- Carnivorous Seedling
+						},
+					}),
 				},
 			}),
 			q(48551, {	-- Wither Without Water
@@ -1878,8 +2711,12 @@ maproot(ZANDALAR, VOLDUN, {
 				provider = { "n", 126814 },	-- Ranah
 				coord = { 53.8, 69.4, VOLDUN },	-- Withering Gulch
 				races = HORDE_ONLY,
+				qi = 152630,	-- Ranah's Watering Can (PQI!)
 				groups = {
-					i(152630),	-- Ranah's Watering Can (QI!)
+					objective(1, {	-- 0/10 Withered Thistlevines watered
+						provider = { "n", 126816 },	-- Withered Thistlevine
+						coord = { 53.2, 68.4, VOLDUN },
+					}),
 				},
 			}),
 			q(47576, {	-- Wrath of the Tiger
@@ -1888,6 +2725,33 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 56.6, 10.3, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/45 Naga slain
+						providers = {
+							{ "n", 135871 },	-- Stormcoil Invader
+							{ "n", 135873 },	-- Stormcoil Sorceress <NOT USED>
+							{ "n", 135881 },	-- Stormcoil Berserker
+							{ "n", 135872 },	-- Stormcoil Dragoon
+							{ "n", 135880 },	-- Stormcoil Tide-Hunter
+						},
+					}),
+					objective(3, {	-- 0/1 Stormcoil Invader slain
+						providers = {
+							{ "n", 135871 },	-- Stormcoil Invader
+							{ "n", 135873 },	-- Stormcoil Sorceress <NOT USED>
+							{ "n", 135881 },	-- Stormcoil Berserker
+							{ "n", 135872 },	-- Stormcoil Dragoon
+							{ "n", 135880 },	-- Stormcoil Tide-Hunter
+						},
+					}),
+					objective(4, {	-- 0/30 Stormcoil Invader slain
+						providers = {
+							{ "n", 135871 },	-- Stormcoil Invader
+							{ "n", 135873 },	-- Stormcoil Sorceress <NOT USED>
+							{ "n", 135881 },	-- Stormcoil Berserker
+							{ "n", 135872 },	-- Stormcoil Dragoon
+							{ "n", 135880 },	-- Stormcoil Tide-Hunter
+						},
+					}),
 					i(161187),	-- Exiled Veteran's Leg Armor
 					i(161183),	-- Honorable Tiger's Cloak
 					i(161186),	-- Lastwind Pants
@@ -1907,6 +2771,10 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 45.3, 46.2, VOLDUN },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Zak'rajan the Undying slain
+						provider = { "n", 129434 },	-- Zak'rajan the Undying
+						coord = { 47.2, 41.6, VOLDUN },
+					}),
 					i(155421),	-- Jam'jen's Shortbow
 					i(155445),	-- Mugabu's Soulwand
 					i(155432),	-- Soul-Cursed Skullcracker
@@ -1936,10 +2804,40 @@ maproot(ZANDALAR, VOLDUN, {
 						sourceQuests = {
 							51054,	-- Overdue Mutiny
 						},
+						groups = {
+							objective(1, {	-- 0/100% Assault the Port of Zem'lan
+								providers = {
+									{ "n", 128299 },	-- Captain Gulnaku
+									{ "n", 128454 },	-- Da Cabin Boy
+									{ "n", 128346 },	-- Quartermaster Boonzali
+									{ "n", 128453 },	-- Witchdoctor Yoksa
+									{ "n", 136446 },	-- Master Gunner Torwec
+									{ "n", 125299 },	-- Soultainted Cobra
+									{ "n", 128714 },	-- Kuntho
+									{ "n", 128723 },	-- Grunka
+									{ "n", 128736 },	-- Navigator Rama'xu
+									{ "n", 128743 },	-- Sek'thun
+									{ "n", 128748 },	-- Quartermaster Gran
+									{ "n", 128757 },	-- Lookout Sezza
+								},
+							}),
+						},
 					}),
 					q(50805, {	-- Skycaller Shutdown
 						sourceQuests = {
 							50751,	-- Sanctuary Under Siege
+						},
+						groups = {
+							objective(1, {	-- 0/100% Disrupt the Skycallers' Spire
+								providers = {
+									{ "o", 282461 },	-- Lightning Focus
+									{ "n", 129778 },	-- Faithless Skycaller
+									{ "n", 134742 },	-- Faithless Skycaller
+									{ "n", 130509 },	-- Faithless Acolyte
+									{ "n", 135287 },	-- Faithless Guardian
+									{ "n", 134716 },	-- Faithless Commander
+								},
+							}),
 						},
 					}),
 				}),

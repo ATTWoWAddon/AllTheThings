@@ -17,7 +17,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200124),	-- Disoriented Wishtail (QI!)
+							objective(1, {	-- 0/1 Disoriented Wishtail
+								provider = { "i", 200124 },	-- Disoriented Wishtail
+								coord = { 23.4, 32.8, THE_AZURE_SPAN },
+								cr = 186962,	-- Cascade
+							}),
 						},
 					}),
 					q(71001, {	-- Wanted: Earthbound Primordial Core
@@ -26,7 +30,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200200),	-- Earthbound Primordial Core (QI!)
+							objective(1, {	-- 0/1 Earthbound Primordial Core
+								providers = {
+									{ "i", 200200 },	-- Earthbound Primordial Core
+									{ "o", 390748 },	-- Challenger's Cache
+									{ "o", 381660 },	-- Earthbound Primordial Core
+								},
+							}),
 						},
 					}),
 					q(70975, {	-- Wanted: Everblazing Fireheart
@@ -35,7 +45,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200119),	-- Everblazing Fireheart (QI!)
+							objective(1, {	-- 0/1 Everblazing Fireheart
+								provider = { "i", 200119 },	-- Everblazing Fireheart
+								coord = { 54.6, 21.4, THE_WAKING_SHORES },
+								cr = 195915,	-- Firava the Rekindler
+							}),
 						},
 					}),
 					q(71005, {	-- Wanted: Fangfall
@@ -63,7 +77,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200162),	-- Lost Tuskarr Kite (QI!)
+							objective(1, {	-- 0/1 Lost Tuskarr Kite
+								provider = { "i", 200162 },	-- Lost Tuskarr Kite
+							}),
 						},
 					}),
 					q(71004, {	-- Wanted: Ohuna Mass-Binding Totem
@@ -72,7 +88,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200134),	-- Ohuna Mass-Binding Totem (QI!)
+							objective(1, {	-- 0/1 Ohuna Mass-Binding Totem
+								provider = { "i", 200134 },	-- Ohuna Mass-Binding Totem
+								coord = { 59.8, 66.8, OHNAHRAN_PLAINS },
+								cr = 193669,	-- Prozela Galeshot <Stormcaller Headmaster>
+							}),
 						},
 					}),
 					q(71008, {	-- Wanted: Stoneheart's Stone Heart
@@ -81,7 +101,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200125),	-- Stoneheart's Stone Heart (QI!)
+							objective(1, {	-- 0/1 Stoneheart's Stone Heart
+								provider = { "i", 200125 },	-- Stoneheart's Stone Heart
+								coord = { 60.6, 49.6, THE_AZURE_SPAN },
+								cr = 187387,	-- Stoneheart
+							}),
 						},
 					}),
 					q(71010, {	-- Wanted: Temporal Spyglass
@@ -90,7 +114,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200122),	-- Temporal Spyglass (QI!)
+							objective(1, {	-- 0/1 Temporal Spyglass
+								provider = { "i", 200122 },	-- Temporal Spyglass
+								coord = { 36.8, 85.6, THALDRASZUS },
+								cr = 193668,	-- Lookout Mordren
+							}),
 						},
 					}),
 					q(71011, {	-- Wanted: Torrential Lily
@@ -99,7 +127,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200123),	-- Torrential Lily (QI!)
+							objective(1, {	-- 0/1 Torrential Lily
+								provider = { "i", 200123 },	-- Torrential Lily
+								coord = { 54.6, 62.6, THALDRASZUS },
+								cr = 189243,	-- Alora Mistbreeze
+							}),
 						},
 					}),
 					q(70965, {	-- Wanted: Watcher's Golden Girdle
@@ -108,7 +140,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							i(200117),	-- Watcher's Golden Girdle (QI!)
+							objective(1, {	-- 0/1 Watcher's Golden Girdle
+								provider = { "i", 200117 },	-- Watcher's Golden Girdle
+								coord = { 67.6, 55.6, THE_WAKING_SHORES },
+								cr = 187745,	-- Disoriented Watcher
+							}),
 						},
 					}),
 					q(70997, {	-- Wanted: Ruby Lifeband
@@ -117,8 +153,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
 						isWeekly = true,
 						groups = {
-							o(381652, {	-- Ruby Lifeband
-								i(200179),	-- Ruby Lifeband (QI!)
+							objective(1, {	-- 0/1 Ruby Lifeband
+								providers = {
+									{ "i", 200179 },	-- Ruby Lifeband
+									{ "o", 381652 },	-- Ruby Lifeband
+								},
 							}),
 						},
 					}),
@@ -371,13 +410,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66012 },	-- The Sealed Door
 						provider = { "n", 186870 },	-- Naleidea Rivergleam
 						coord = { 54.5, 55.7, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/1 Inspect the Broken Watcher
+								provider = { "o", 376932 },	-- Broken Watcher
+								coord = { 54.4, 55.7, THALDRASZUS },
+							}),
+							objective(2, {	-- 0/1 Inspect the Door
+								provider = { "o", 376116 },	-- Titan Door
+								coord = { 54.5, 55.6, THALDRASZUS },
+							}),
+							objective(3, {	-- 0/1 Inspect the Snapped Staff
+								provider = { "o", 376957 },	-- Broken Watcher Staff
+								coord = { 54.3, 55.4, THALDRASZUS },
+							}),
+						},
 					}),
 					q(66673, {	-- Speak to Koranos
 						sourceQuests = { 66013 },	-- Investigate the Door
 						provider = { "n", 186870 },	-- Naleidea Rivergleam
 						coord = { 54.5, 55.7, THALDRASZUS },
 						groups = {
-							i(197958),	-- Watcher Log (QI!)
+							objective(2, {	-- 0/1 Search the Archives for the Watcher Log
+								provider = { "o", 384759 },	-- Watcher Log
+								coord = { 34.8, 25.1, VALDRAKKEN },
+							}),
+							objective(9, {	-- 0/1 Watcher Log
+								provider = { "i", 197958 },	-- Watcher Log
+							}),
 						},
 					}),
 					q(66094, {	-- The Ruins of Szar Skeleth
@@ -400,22 +459,80 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 191159 },	-- Toddy Whiskers
 						coord = { 40.0, 67.5, OHNAHRAN_PLAINS },
 						groups = {
-							i(193070),	-- The Insight of Tyr (QI!)
+							objective(1, {	-- 0/1 Reclaimer Makko slain
+								provider = { "n", 191536 },	-- Reclaimer Makko
+								coord = { 44.0, 64.2, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 The Insight of Tyr
+								provider = { "i", 193070 },	-- The Insight of Tyr
+								coord = { 44.0, 64.2, OHNAHRAN_PLAINS },
+								cr = 191536,	-- Reclaimer Makko
+							}),
 						},
 					}),
 					q(70766, {	-- The Fractured Flame
 						sourceQuests = { 70507 },	-- The Insight of Tyr
-						provider = { "i", 199790 },	-- Makko's Journal Cover
+						qs = 199790,	-- Makko's Journal Cover (QS!)
 						coord = { 44.0, 66.0, OHNAHRAN_PLAINS },
+						qi = 199792,	-- Makko's Journal - Page One (PQI!)
 						groups = {
+							objective(2, {	-- 0/1 Makko's Journal - Page Two
+								provider = { "i", 199793 },	-- Makko's Journal - Page Two
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
+							}),
+							objective(3, {	-- 0/1 Makko's Journal - Page Three
+								provider = { "i", 199794 },	-- Makko's Journal - Page Three
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
+							}),
+							objective(4, {	-- 0/1 Makko's Journal - Page Four
+								provider = { "i", 199795 },	-- Makko's Journal - Page Four
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
+							}),
+							objective(5, {	-- 0/1 Makko's Journal - Page Five
+								provider = { "i", 199796 },	-- Makko's Journal - Page Five
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
+							}),
+							objective(6, {	-- 0/1 Makko's Journal - Page Six
+								provider = { "i", 199797 },	-- Makko's Journal - Page Six
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
+							}),
 							i(203598),	-- Makko's Journal Cover (QI!)
 							i(200295),	-- Makko's Complete Journal (QI!) [book]
-							i(199792),	-- Makko's Journal - Page One (QI!)
-							i(199793),	-- Makko's Journal - Page Two (QI!)
-							i(199794),	-- Makko's Journal - Page Three (QI!)
-							i(199795),	-- Makko's Journal - Page Four (QI!)
-							i(199796),	-- Makko's Journal - Page Five (QI!)
-							i(199797),	-- Makko's Journal - Page Six (QI!)
 						},
 					}),
 					q(70503, {	-- The Vigilance of Tyr
@@ -423,11 +540,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 193350 },	-- Naleidea Rivergleam
 						coord = { 53.9, 50.7, THE_AZURE_SPAN },
 						groups = {
-							i(200473),	-- Agitated Fragment (QI!)
-							i(200478),	-- Far-Flung Fragment (QI!)
-							i(200480),	-- Half Swallowed Sliver (QI!)
-							i(200471),	-- Magnetized Splinter (QI!)
-							i(200474),	-- Tarasek Pillaged Piece (QI!)
+							objective(1, {	-- 0/6 Magnetized Splinter
+								providers = {
+									{ "i", 200471 },	-- Magnetized Splinter
+									{ "o", 381738 },	-- Magnetized Splinter
+								},
+								coord = { 54.1, 50.0, THE_AZURE_SPAN },
+							}),
+							objective(2, {	-- 0/4 Agitated Fragment
+								provider = { "i", 200473 },	-- Agitated Fragment
+								crs = {
+									197024,	-- Crystallized Horror
+									197045,	-- Agitated Shard
+								},
+							}),
+							objective(3, {	-- 0/2 Tarasek Pillaged Piece
+								provider = { "i", 200474 },	-- Tarasek Pillaged Piece
+								coord = { 54.6, 49.4, THE_AZURE_SPAN },
+								cr = 197085,	-- Tarasek Scavenger <The Sundered Flame>
+							}),
+							objective(4, {	-- 0/1 Far-Flung Fragment
+								providers = {
+									{ "i", 200478 },	-- Far-Flung Fragment
+									{ "o", 381911 },	-- Far-Flung Fragment
+								},
+								coord = { 55.0, 49.7, THE_AZURE_SPAN },
+							}),
+							objective(5, {	-- 0/1 Half Swallowed Sliver
+								provider = { "i", 200480 },	-- Half Swallowed Sliver
+							}),
 						},
 					}),
 					q(66814, {	-- The Judgement of Tyr
@@ -435,7 +576,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 190855 },	-- Naleidea Rivergleam
 						coord = { 62.2, 18.3, THALDRASZUS },
 						groups = {
-							i(193072),	-- The Judgment of Tyr (QI!)
+							objective(3, {	-- 0/2 Defeat the Ambushers
+								providers = {
+									{ "n", 190911 },	-- Restless Proto-Drake
+									{ "n", 190913 },	-- Ghostly Proto-Whelp
+									{ "n", 196926 },	-- Sundered Lookout
+								},
+								coord = { 62.8, 16.8, THALDRASZUS },
+							}),
+							objective(5, {	-- 0/2 Defeat the Ambushers
+								providers = {
+									{ "n", 190920 },	-- Restless Proto-Drake
+									{ "n", 190921 },	-- Disturbed Proto-Whelp
+									{ "n", 196927 },	-- Sundered Vanguard
+								},
+								coord = { 63.2, 16.0, THALDRASZUS },
+							}),
+							objective(7, {	-- 0/3 Defeat the Ambushers
+								providers = {
+									{ "n", 190925 },	-- Sundered Assassin (1/1)
+									{ "n", 196928 },	-- Sundered Assassin
+									{ "n", 190924 },	-- Sundered Shadetalon
+									{ "n", 196911 },	-- Sundered Shadetalon
+									{ "n", 199546 },	-- Sundered Lookout
+								},
+							}),
+							objective(16, {	-- 0/1 The Judgment of Tyr
+								providers = {
+									{ "i", 193072 },	-- The Judgment of Tyr
+									{ "o", 377159 },	-- Judgment of Tyr
+								},
+								coord = { 64.5, 15.1, THALDRASZUS },
+							}),
 						},
 					}),
 					q(66128, {	-- Next Steps
@@ -738,16 +910,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 67722 },	-- Break on Through
 						provider = { "n", 191838 },	-- Toddy Whiskers
 						coord = { 54.2, 55.4, THALDRASZUS },
+						groups = {
+							objective(1, {	-- 0/1 Ascend the scaffolding to the location of the third watcher
+								provider = { "i", 195042 },	-- Repaired Titan Staff
+							}),
+						},
 					}),
 					q(66173, {	-- Hall of Samples
 						sourceQuests = { 66636 },	-- The Other Side
 						provider = { "n", 192820 },	-- Toddy Whiskers
 						coord = { 55.1, 56.2, THALDRASZUS },
+						groups = {
+							objective(10, {	-- 0/1 Activate the Security Console
+								provider = { "o", 376353 },	-- Security Console
+								coord = { 57.2, 52.8, THALDRASZUS },
+							}),
+						},
 					}),
 					q(66174, {	-- Hall of the Aspects
 						sourceQuests = { 66636 },	-- The Other Side
 						provider = { "n", 192820 },	-- Toddy Whiskers
 						coord = { 55.1, 56.2, THALDRASZUS },
+						groups = {
+							objective(8, {	-- 0/1 Neltharion Console Accessed
+								provider = { "o", 376274 },	-- Security Console
+								coord = { 58.2, 53.1, THALDRASZUS },
+							}),
+						},
 					}),
 					q(71152, {	-- Back to the Main Hall
 						sourceQuests = {
@@ -768,6 +957,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 192820 },	-- Toddy Whiskers
 						coord = { 55.1, 56.2, THALDRASZUS },
 						groups = {
+							objective(2, {	-- 0/1 Use Vigilance Key
+								provider = { "o", 377058 },	-- Vigilance Key
+								coord = { 55.0, 56.1, THALDRASZUS },
+							}),
+							objective(3, {	-- 0/1 Use Burden Key
+								provider = { "o", 377054 },	-- Burden Key
+								coord = { 55.1, 56.2, THALDRASZUS },
+							}),
+							objective(4, {	-- 0/1 Use Judgment Key
+								provider = { "o", 377059 },	-- Judgment Key
+								coord = { 55.1, 56.3, THALDRASZUS },
+							}),
+							objective(8, {	-- 0/3 Titan Disc
+								providers = {
+									{ "i", 192768 },	-- Titan Disc
+									{ "o", 377062 },	-- Tyr's Judgment
+									{ "o", 377064 },	-- Tyr's Burden
+									{ "o", 377063 },	-- Try's Vigilance
+								},
+								coord = { 55.8, 57.1, THALDRASZUS },
+							}),
 							i(192768),	-- Titan Disc
 						},
 					}),

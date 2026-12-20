@@ -90,7 +90,7 @@ maproot(KALIMDOR, {
 						-- Void Focus quests
 						q(57275, {	-- Something in Your Mind
 							description = "Can be made with any crafting profession.",
-							provider = { "i", 171320 },	-- Void Focus
+							qs = 171320,	-- Void Focus (QS!)
 						}),
 						q(57464, {	-- Maintaining Focus (A)
 							sourceQuest = 57275,	-- Something in Your Mind
@@ -123,7 +123,17 @@ maproot(KALIMDOR, {
 							coord = { 53.1, 70.9, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
 							groups = {
-								i(169292),	-- Charged Scale of the Blue Aspect (QI!)
+								objective(1, {	-- 0/1 Meet Kalecgos at the top of the Nexus
+									provider = { "n", 152720 },	-- Kalecgos <Emissary of the Blue Dragonflight>
+									coord = { 28.0, 26.2, BOREAN_TUNDRA },
+								}),
+								objective(3, {	-- 0/1 Charged Scale of the Blue Aspect
+									providers = {
+										{ "i", 169292 },	-- Charged Scale of the Blue Aspect
+										{ "o", 329611 },	-- Charged Scale of the Blue Aspect
+									},
+									coord = { 27.6, 26.7, BOREAN_TUNDRA },
+								}),
 								i(168614),	-- Charged Scale of the Blue Aspect
 							},
 						}),
@@ -188,6 +198,14 @@ maproot(KALIMDOR, {
 							qg = 152385,	-- Highmountain Shaman (Ebonhorn)
 							coord = { 18.9, 58.0, 1472 },	-- The Dragon's Spine
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak To Navarrogg
+									provider = { "n", 151963 },	-- Navarrogg <Stonedark Leader>
+								}),
+								objective(2, {	-- 0/1 Spiritwalker Ebonhorn met in Chamber of Heart
+									provider = { "n", 151964 },	-- Spiritwalker Ebonhorn
+								}),
+							},
 						}),
 						q(56374, {	-- A Titanic Problem
 							sourceQuest = 58506,	-- Network Diagnostics
@@ -212,6 +230,11 @@ maproot(KALIMDOR, {
 							coord = { 50.0, 59.2, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
 							maps = { 1474 },	-- Maelstrom (Scenario)
+							groups = {
+								objective(1, {	-- 0/1 Speak to MOTHER to Travel to the Maelstrom
+									provider = { "n", 152194 },	-- MOTHER
+								}),
+							},
 						}),
 						q(55737, {	-- At the Azerite Time
 							sourceQuest = 55735,	-- Defending the Maelstrom
@@ -265,6 +288,16 @@ maproot(KALIMDOR, {
 							qg = 151825,	-- Merithra of the Dream
 							coord = { 46.5, 39.7, 1475 },	-- The Emerald Dream
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/3 Grips of Horror slain
+									provider = { "n", 151872 },	-- Grips of Horror
+									coord = { 59.2, 43.8, EMERALD_DREAM },
+								}),
+								objective(2, {	-- 0/1 Void Horror slain
+									provider = { "n", 151836 },	-- Void Horror
+									coord = { 47.4, 51.0, EMERALD_DREAM },
+								}),
+							},
 						}),
 						q(57290, {	-- Beginning the Descent
 							sourceQuest = 57222,	-- Investigating the Halls
@@ -272,12 +305,21 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/1 See Wrathion Outside Blackwing Descent
+									provider = { "n", 157664 },	-- Wrathion <The Black Prince>
+								}),
+								objective(2, {	-- 0/1 Dark Inquisitor Xanesh slain
+									provider = { "n", 157281 },	-- Dark Inquisitor Xanesh
+								}),
+								objective(5, {	-- 0/1 Corrupt Black Dragonscales
+									providers = {
+										{ "i", 171219 },	-- Corrupt Black Dragonscales
+										{ "o", 334696 },	-- Corrupt Black Dragonscales
+									},
+									coord = { 47.3, 68.6, 1539 },
+								}),
 								i(169223, {	-- Ashjra'kamas, Shroud of Resolve
 									bonusID = 6272,	-- Rank 1 Appearance
-								}),
-								o(334696, {	-- Corrupt Black Dragonscales
-									coord = { 47.3, 68.6, 1539 },	-- Blackwing Descent (Scenario)
-									groups = { i(171219) },	-- Corrupt Black Dragonscales (QI!)
 								}),
 								i(172072),	-- Experimental Vial
 							},
@@ -292,7 +334,12 @@ maproot(KALIMDOR, {
 								ADDED_9_2_0,	-- Reported available again 2022-03-21
 							},
 							groups = {
-								i(170483),	-- Torn Journal Page #16 (QI!)
+								objective(2, {	-- 0/1 Sleepless Interrogator slain
+									provider = { "n", 154859 },	-- Sleepless Interrogator
+								}),
+								objective(3, {	-- 0/1 Torn Journal Page #16
+									provider = { "i", 170483 },	-- Torn Journal Page #16
+								}),
 								i(171348),	-- Torn Scroll of Unearthly Rituals
 							},
 						}),
@@ -312,12 +359,33 @@ maproot(KALIMDOR, {
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
+							groups = {
+								objective(3, {	-- 0/1 Ysedra the Darkener slain
+									provider = { "n", 157483 },	-- Ysedra the Darkener
+								}),
+							},
 						}),
 						q(55735, {	-- Defending the Maelstrom
 							sourceQuest = 55732,	-- An Old Scar
 							qg = 152815,	-- Magni Bronzebeard
 							coord = { 33.7, 54.6, 1474 },	-- Maelstrom (Scenario)
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/100% Defend the Maelstrom by defeating enemies and healing wounds
+									providers = {
+										{ "n", 152850 },	-- Azerite Wound
+										{ "n", 152834 },	-- Azerite Skitterer
+										{ "n", 152835 },	-- Crystalized Azerite
+										{ "n", 152842 },	-- Injured Geomancer
+										{ "n", 152836 },	-- Azerite Borer
+										{ "n", 152866 },	-- Hardened Azerite
+										{ "n", 154284 },	-- Overloaded Totem
+									},
+								}),
+								objective(2, {	-- 0/1 Azerite Giant slain
+									provider = { "n", 152833 },	-- Azerite Giant
+								}),
+							},
 						}),
 						q(57373, {	-- Descending Into Madness
 							sourceQuest = 57362,	-- Deeper Into the Darkness
@@ -356,9 +424,15 @@ maproot(KALIMDOR, {
 							coord = { 17.5, 62.1, 1472 },	-- The Dragon's Spine
 							timeline = { ADDED_8_2_0 },
 							groups = {
-								o(324039, {	-- Petrified Dragon Scale
-									coord = { 18.9, 57.8, 1472 },	-- Neltharion's Lair (Scenario)
-									groups = { i(167830) },	-- Petrified Ebony Scale (QI!)
+								objective(2, {	-- 0/1 Ma'haat the Indomitable defeated
+									provider = { "n", 151739 },	-- Ma'haat the Indomitable
+								}),
+								objective(4, {	-- 0/1 Petrified Ebony Scale
+									providers = {
+										{ "i", 167830 },	-- Petrified Ebony Scale
+										{ "o", 324039 },	-- Petrified Dragon Scale
+									},
+									coord = { 18.9, 57.8, 1472 },
 								}),
 							},
 						}),
@@ -367,6 +441,17 @@ maproot(KALIMDOR, {
 							qg = 151704,	-- Valithria Dreamwalker
 							coord = { 27.1, 55.9, 1471 },	-- Emerald Dreamway
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Thessera woken
+									provider = { "n", 151708 },	-- Thessera
+								}),
+								objective(2, {	-- 0/1 Verdisa woken
+									provider = { "n", 151707 },	-- Verdisa
+								}),
+								objective(3, {	-- 0/1 Karkarius woken
+									provider = { "n", 151705 },	-- Karkarius
+								}),
+							},
 						}),
 						q(59000, {	-- Elements of Corruption
 							sourceQuests = { 56377 },	-- Forging Onward
@@ -381,6 +466,11 @@ maproot(KALIMDOR, {
 							coord = { 51.6, 57.2, VALSHARAH },
 							timeline = { ADDED_8_2_0 },
 							maps = { 1471 },	-- Emerald Dreamway
+							groups = {
+								objective(1, {	-- 0/1 Speak with Merithra to Enter the Dreamway
+									provider = { "n", 151682 },	-- Merithra of the Dream <Daughter of Ysera>
+								}),
+							},
 						}),
 						q(57010, {	-- Harnessing the Power
 							sourceQuest = 55618,	-- The Heart Forge
@@ -394,6 +484,21 @@ maproot(KALIMDOR, {
 							qg = 152095,	-- Magni Bronzebeard
 							coord = { 62.0, 24.9, MOUNT_HYJAL },
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/100% Restore Nordrassil by defeating enemies and healing wounds
+									providers = {
+										{ "n", 152106 },	-- Azerite Wound
+										{ "n", 152097 },	-- Roiling Azerite
+										{ "n", 152098 },	-- Azerite Droplet
+										{ "n", 152100 },	-- Frantic Faerie Dragon
+										{ "n", 152136 },	-- Azerite Gorger
+									},
+								}),
+								objective(2, {	-- 0/1 Azerite Leviathan slain
+									provider = { "n", 152572 },	-- Azerite Leviathan
+									coord = { 61.0, 25.8, MOUNT_HYJAL },
+								}),
+							},
 						}),
 						q(55390, {	-- In Darkness, I Dream
 							description = "Your Heart of Azeroth needs to be 54 to start the questline.",
@@ -411,7 +516,27 @@ maproot(KALIMDOR, {
 							},
 							sym = {{ "select", "itemID", 168613 }},	-- Tempered Scale of the Scarlet Broodmother
 							groups = {
-								i(168280),	-- Lost Scale of the Scarlet Broodmother (QI!)
+								objective(1, {	-- 0/1 Speak with Kalecgos
+									provider = { "n", 152720 },	-- Kalecgos <Emissary of the Blue Dragonflight>
+									coord = { 28.0, 26.2, BOREAN_TUNDRA },
+								}),
+								objective(2, {	-- 0/1 Alexstrasza reached
+									provider = { "n", 152769 },	-- Alexstrasza the Life-Binder <Queen of the Dragons>
+								}),
+								objective(4, {	-- 0/1 Vexiona confronted
+									provider = { "n", 151798 },	-- Vexiona
+									coord = { 46.8, 86.4, TWILIGHT_HIGHLANDS },
+								}),
+								objective(5, {	-- 0/1 Lost Scale of the Scarlet Broodmother
+									providers = {
+										{ "i", 168280 },	-- Lost Scale of the Scarlet Broodmother
+										{ "o", 328341 },	-- Blazing Scale
+									},
+								}),
+								objective(6, {	-- 0/1 Ride Corastrasza to Silithus
+									provider = { "n", 153148 },	-- Corastrasza
+									coord = { 34.0, 38.8, SILITHUS },
+								}),
 							},
 						}),
 						q(52428, {	-- Infusing the Heart
@@ -425,7 +550,9 @@ maproot(KALIMDOR, {
 								{ 50.3, 54.4, CHAMBER_OF_HEART },
 							},
 							groups = {
-								i(159671),	-- Silithus Portal Stone (QI!)
+								objective(4, {	-- 0/1 Silithus Portal Stone
+									provider = { "i", 159671 },	-- Silithus Portal Stone
+								}),
 								i(160909),	-- Crown of the Champion
 								i(160913),	-- Crown of the Champion
 								i(160917),	-- Mantle of the Champion
@@ -457,13 +584,20 @@ maproot(KALIMDOR, {
 							qg = 152206,	-- Magni Bronzebeard
 							coord = { 50.1, 59.1, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to MOTHER
+									provider = { "n", 152194 },	-- MOTHER
+								}),
+							},
 						}),
 						q(57374, {	-- Into the Darkest Depths
 							sourceQuest = 58634,	-- Opening the Gateway
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
-							groups = { currency(1719) },	-- Corrupted Mementos
+							groups = {
+								currency(1719),	-- Corrupted Mementos
+							},
 						}),
 						q(56167, {	-- Investigating the Highlands
 							description = "Your Heart of Azeroth needs to be 60 to start the questline.",
@@ -477,6 +611,16 @@ maproot(KALIMDOR, {
 							qg = 152206,	-- Magni Bronzebeard
 							coord = { 50.1, 59.1, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
+							groups = {
+								objective(1, {	-- 0/1 Meet with Magni
+									provider = { "n", 154532 },	-- Magni Bronzebeard <The Speaker>
+									coord = { 87.4, 35.2, STORMWIND_CITY },
+								}),
+								objective(2, {	-- 0/1 Speak to the Mogu Warrior
+									provider = { "n", 155336 },	-- Mogu Warrior
+									coord = { 59.6, 39.2, KUN_LAI_SUMMIT },
+								}),
+							},
 						}),
 						q(58876, {	-- Lost Flight
 							qs = 174863,	-- Spawn of Vexiona (QS!)
@@ -494,6 +638,11 @@ maproot(KALIMDOR, {
 							qg = 152206,	-- Magni Bronzebeard
 							coord = { 50.1, 59.1, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to MOTHER
+									provider = { "n", 152194 },	-- MOTHER
+								}),
+							},
 						}),
 						q(58506, {	-- Network Diagnostics
 							sourceQuests = {
@@ -509,6 +658,16 @@ maproot(KALIMDOR, {
 							qg = 151693,	-- Merithra of the Dream
 							coord = { 44.1, 30.7, 1471 },	-- Emerald Dreamway
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/20 Void invaders slain
+									providers = {
+										{ "n", 151752 },	-- Voidswarm
+										{ "n", 151754 },	-- Void Haunt
+										{ "n", 151755 },	-- Shadehound
+										{ "n", 151756 },	-- Terror Beast
+									},
+								}),
+							},
 						}),
 						q(58632, {	-- Ny'alotha, the Waking City: The Corruptor's End
 							sourceQuest = 58631,	-- Into Dreams
@@ -526,11 +685,18 @@ maproot(KALIMDOR, {
 								ADDED_9_2_0,	-- Reported available again 2022-03-21
 							},
 							groups = {
-								i(169652),	-- Bolt of Embroidered Cloth
-								o(329645, {	-- Wrathion's Journal Page
-									coord = { 75.4, 45.1, 46 },	-- Karazan Catacombs
-									groups = { i(170490) },	-- Torn Journal Page #58 (QI!)
+								objective(4, {	-- 0/1 Torn Journal Page #58
+									providers = {
+										{ "i", 170490 },	-- Torn Journal Page #58
+										{ "o", 329645 },	-- Wrathion's Journal Page
+									},
+									coord = { 75.4, 45.1, 46 },
 								}),
+								objective(5, {	-- 0/1 X'korr the Compelling slain
+									provider = { "n", 154858 },	-- X'korr the Compelling
+									coord = { 68.4, 32.0, DEADWIND_PASS },
+								}),
+								i(169652),	-- Bolt of Embroidered Cloth
 								o(332577, {	-- Burnt Journal Page
 									coord = { 73.4, 48.9, 46 },	-- Karazan Catacombs
 									groups = { i(170491) },	-- Burnt Journal Page
@@ -550,13 +716,16 @@ maproot(KALIMDOR, {
 							coord = { 50.1, 59.1, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
-								o(341445, {	-- Chamber of Heart Relay
+								objective(1, {	-- 0/1 Chamber of Heart Relay activated
+									provider = { "o", 341445 },	-- Chamber of Heart Relay
 									coord = { 56.9, 64.7, REPAIRED_CHAMBER_OF_HEART },
 								}),
-								o(341449, {	-- Engine of Nalak'sha Relay
+								objective(2, {	-- 0/1 Engine of Nalak'sha Relay activated
+									provider = { "o", 341449 },	-- Engine of Nalak'sha Relay
 									coord = { 50.1, 74.7, REPAIRED_CHAMBER_OF_HEART },
 								}),
-								o(341450, {	-- Forge of Origination Relay
+								objective(3, {	-- 0/1 Forge of Origination Relay activated
+									provider = { "o", 341450 },	-- Forge of Origination Relay
 									coord = { 43.4, 64.8, REPAIRED_CHAMBER_OF_HEART },
 								}),
 							},
@@ -573,8 +742,10 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/2 Torn Page of "Fear and Flesh"
+									provider = { "i", 174783 },	-- Torn Page of "Fear and Flesh"
+								}),
 								i(171354),	-- Horrific Core
-								i(174783),	-- Torn Page of "Fear and Flesh" (QI!)
 							},
 						}),
 						q(57395, {	-- Reconstructing "Fear and Flesh" (Rank 8)
@@ -583,8 +754,10 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/2 Torn Page of "Fear and Flesh"
+									provider = { "i", 174783 },	-- Torn Page of "Fear and Flesh"
+								}),
 								i(171354),	-- Horrific Core
-								i(174783),	-- Torn Page of "Fear and Flesh" (QI!)
 							},
 						}),
 						q(57396, {	-- Reconstructing "Fear and Flesh" (Rank 9)
@@ -593,8 +766,10 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/4 Torn Page of "Fear and Flesh"
+									provider = { "i", 174783 },	-- Torn Page of "Fear and Flesh"
+								}),
 								i(171354),	-- Horrific Core
-								i(174783),	-- Torn Page of "Fear and Flesh" (QI!)
 							},
 						}),
 						q(57403, {	-- Reconstructing "Fear and Flesh" (Rank 10)
@@ -603,8 +778,10 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/4 Torn Page of "Fear and Flesh"
+									provider = { "i", 174783 },	-- Torn Page of "Fear and Flesh"
+								}),
 								i(171354),	-- Horrific Core
-								i(174783),	-- Torn Page of "Fear and Flesh" (QI!)
 							},
 						}),
 						q(57397, {	-- Reconstructing "Fear and Flesh" (Rank 11)
@@ -613,8 +790,10 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/4 Torn Page of "Fear and Flesh"
+									provider = { "i", 174783 },	-- Torn Page of "Fear and Flesh"
+								}),
 								i(171354),	-- Horrific Core
-								i(174783),	-- Torn Page of "Fear and Flesh" (QI!)
 							},
 						}),
 						q(57391, {	-- Reconstructing "The Curse of Stone" (Rank 3)
@@ -623,8 +802,14 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/1 Torn Page of "The Curse of Stone"
+									providers = {
+										{ "i", 171353 },	-- Torn Page of "The Curse of Stone"
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
+								}),
 								i(171335),	-- Corrupting Core
-								i(171353),	-- Torn Page of "The Curse of Stone" (QI!)
 							},
 						}),
 						q(57392, {	-- Reconstructing "The Curse of Stone" (Rank 4)
@@ -633,8 +818,14 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/1 Torn Page of "The Curse of Stone"
+									providers = {
+										{ "i", 171353 },	-- Torn Page of "The Curse of Stone"
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
+								}),
 								i(171335),	-- Corrupting Core
-								i(171353),	-- Torn Page of "The Curse of Stone" (QI!)
 							},
 						}),
 						q(57402, {	-- Reconstructing "The Curse of Stone" (Rank 5)
@@ -643,8 +834,14 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/1 Torn Page of "The Curse of Stone"
+									providers = {
+										{ "i", 171353 },	-- Torn Page of "The Curse of Stone"
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
+								}),
 								i(171335),	-- Corrupting Core
-								i(171353),	-- Torn Page of "The Curse of Stone" (QI!)
 							},
 						}),
 						q(57399, {	-- Reconstructing "The Final Truth" (Rank 13)
@@ -653,7 +850,15 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
-								i(174785),	-- Torn Page of "The Final Truth" (QI!)
+								objective(1, {	-- 0/2 Torn Page of "The Final Truth"
+									providers = {
+										{ "i", 174785 },	-- Torn Page of "The Final Truth"
+										{ "o", 332707 },	-- Corrupted Chest
+										{ "o", 332708 },	-- Corrupted Chest
+										{ "o", 334761 },	-- Corrupted Chest
+										{ "o", 334760 },	-- Corrupted Chest
+									},
+								}),
 								i(171355),	-- Voidborn Core
 							},
 						}),
@@ -663,7 +868,15 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
-								i(174785),	-- Torn Page of "The Final Truth" (QI!)
+								objective(1, {	-- 0/2 Torn Page of "The Final Truth"
+									providers = {
+										{ "i", 174785 },	-- Torn Page of "The Final Truth"
+										{ "o", 332707 },	-- Corrupted Chest
+										{ "o", 332708 },	-- Corrupted Chest
+										{ "o", 334761 },	-- Corrupted Chest
+										{ "o", 334760 },	-- Corrupted Chest
+									},
+								}),
 								i(171355),	-- Voidborn Core
 							},
 						}),
@@ -673,8 +886,16 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/2 Torn Page of "The Final Truth"
+									providers = {
+										{ "i", 174785 },	-- Torn Page of "The Final Truth"
+										{ "o", 332707 },	-- Corrupted Chest
+										{ "o", 332708 },	-- Corrupted Chest
+										{ "o", 334761 },	-- Corrupted Chest
+										{ "o", 334760 },	-- Corrupted Chest
+									},
+								}),
 								i(171355),	-- Voidborn Core
-								i(174785),	-- Torn Page of "The Final Truth" (QI!)
 							},
 						}),
 						q(57378, {	-- Remnants of a Shattered World (Rank 2)
@@ -683,8 +904,14 @@ maproot(KALIMDOR, {
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
 							groups = {
+								objective(1, {	-- 0/1 The Curse of Stone
+									providers = {
+										{ "i", 174777 },	-- The Curse of Stone
+										{ "o", 334758 },	-- Corrupted Chest
+										{ "o", 332704 },	-- Corrupted Chest
+									},
+								}),
 								i(171335),	-- Corrupting Core
-								i(174777),	-- The Curse of Stone (QI!)
 							},
 						}),
 						q(56261, {	-- Return to the Heart (A)
@@ -722,14 +949,26 @@ maproot(KALIMDOR, {
 								REMOVED_8_3_0,	-- (removed with 8.3)
 								ADDED_9_2_0,	-- Reported available again 2022-03-21
 							},
-							groups = { i(169653) },	-- Potion of Mental Clarity (QI!)
+							groups = {
+								objective(2, {	-- 0/1 Spiritwalker Ebonhorn treated
+									provider = { "n", 154481 },	-- Spiritwalker Ebonhorn
+								}),
+								i(169653),	-- Potion of Mental Clarity (QI!)
+							},
 						}),
 						q(55394, {	-- Shards of Emerald
 							sourceQuest = 55392,	-- Enter the Dreamway
 							qg = 151693,	-- Merithra of the Dream
 							coord = { 44.1, 30.7, 1471 },	-- Emerald Dreamway
 							timeline = { ADDED_8_2_0 },
-							groups = { i(167802) },	-- Emerald Shard (QI!)
+							groups = {
+								objective(1, {	-- 0/7 Emerald Shard
+									providers = {
+										{ "i", 167802 },	-- Emerald Shard
+										{ "o", 324070 },	-- Emerald Shard
+									},
+								}),
+							},
 						}),
 						q(56186, {	-- Spies to the Left and Right
 							sourceQuests = {
@@ -743,7 +982,15 @@ maproot(KALIMDOR, {
 								REMOVED_8_3_0,	-- (removed with 8.3)
 								ADDED_9_2_0,	-- Reported available again 2022-03-21
 							},
-							groups = { i(170471) },	-- Torn Journal Page #7 (QI!)
+							groups = {
+								objective(2, {	-- 0/6 Lurking Observer slain
+									provider = { "n", 154529 },	-- Lurking Observer
+									coord = { 54.6, 74.0, THE_VEILED_STAIR },
+								}),
+								objective(3, {	-- 0/1 Torn Journal Page #7
+									provider = { "i", 170471 },	-- Torn Journal Page #7
+								}),
+							},
 						}),
 						q(57393, {	-- Stepping Through the Darkness (Rank 6)
 							sourceQuest = 57402,	-- Reconstructing "The Curse of Stone"
@@ -763,6 +1010,11 @@ maproot(KALIMDOR, {
 							qg = 151641,	-- Spiritwalker Ebonhorn
 							coord = { 49.4, 68.3, HIGHMOUNTAIN },
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Navarrogg
+									provider = { "n", 151643 },	-- Navarrogg <Stonedark Leader>
+								}),
+							},
 						}),
 						q(53406, {	-- The Chamber of Heart (third HoA upgrade)
 							description = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Revered with Champions of Azeroth.",
@@ -771,6 +1023,11 @@ maproot(KALIMDOR, {
 							coord = { 42.1, 44.3, SILITHUS },
 							timeline = { REMOVED_8_2_0 },
 							lvl = 120,
+							groups = {
+								objective(3, {	-- 0/1 Silithus Portal Stone
+									provider = { "i", 159671 },	-- Silithus Portal Stone
+								}),
+							},
 						}),
 						q(55618, {	-- The Heart Forge
 							sourceQuest = 55497,	-- A Friendly Face
@@ -790,7 +1047,12 @@ maproot(KALIMDOR, {
 							qg = 130216,	-- Magni Bronzebeard
 							coord = { 42.2, 44.2, SILITHUS },
 							groups = {
-								i(159671),	-- Silithus Portal Stone (QI!)
+								objective(3, {	-- 0/1 Speak to Magni within the Chamber of Heart
+									provider = { "n", 136907 },	-- Magni Bronzebeard <The Speaker>
+								}),
+								objective(5, {	-- 0/1 Silithus Portal Stone
+									provider = { "i", 159671 },	-- Silithus Portal Stone
+								}),
 								i(158075),	-- Heart of Azeroth
 							},
 						}),
@@ -800,12 +1062,23 @@ maproot(KALIMDOR, {
 							coord = { 42.1, 44.3, SILITHUS },
 							timeline = { REMOVED_8_2_0 },
 							lvl = 120,
+							groups = {
+								objective(2, {	-- 0/1 Silithus Portal Stone
+									provider = { "i", 159671 },	-- Silithus Portal Stone
+								}),
+							},
 						}),
 						q(55398, {	-- The Long Awake
 							sourceQuest = 55396,	-- The Stuff Dreams Are Made Of
 							qg = 151887,	-- Merithra of the Dream
 							coord = { 46.5, 39.7, 1475 },	-- The Emerald Dream
 							timeline = { ADDED_8_2_0 },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Merithra to leave the Emerald Dream
+									provider = { "n", 151887 },	-- Merithra of the Dream <Daughter of Ysera>
+									coord = { 45.2, 40.0, EMERALD_DREAM },
+								}),
+							},
 						}),
 						q(56537, {	-- The Mysterious Sigil
 							sourceQuest = 56536,	-- It's Never Easy
@@ -820,6 +1093,11 @@ maproot(KALIMDOR, {
 							timeline = { REMOVED_10_1_5 },
 							races = ALLIANCE_ONLY,
 							-- TODO: likely this is technically a breadcrumb as well, if someone tests heading to Stormwind after receiving their neck and not picking this up...
+							groups = {
+								objective(2, {	-- 0/1 Silithus Portal Stone
+									provider = { "i", 159671 },	-- Silithus Portal Stone
+								}),
+							},
 						}),
 						q(53031, {	-- The Speaker's Imperative (H)
 							sourceQuest = 52428,	-- Infusing the Heart
@@ -829,16 +1107,26 @@ maproot(KALIMDOR, {
 							races = HORDE_ONLY,
 							isBreadcrumb = true,
 							-- was unable to enter the chamber to acquire this quest once i left the chamber of heart after receiving my neck
+							groups = {
+								objective(2, {	-- 0/1 Silithus Portal Stone
+									provider = { "i", 159671 },	-- Silithus Portal Stone
+								}),
+							},
 						}),
 						q(55396, {	-- The Stuff Dreams Are Made Of
 							sourceQuest = 55397,	-- Before I Wake
 							qg = 151825,	-- Merithra of the Dream
 							coord = { 46.5, 39.7, 1475 },	-- The Emerald Dream
 							timeline = { ADDED_8_2_0 },
+							qi = 167831,	-- Emerald Shards (PQI!)
 							groups = {
-								i(167831),	-- Emerald Shards (QI!)
+								objective(3, {	-- 0/1 Reforged Dreamglow Dragonscale
+									providers = {
+										{ "i", 167875 },	-- Reforged Dreamglow Dragonscale
+										{ "o", 324410 },	-- Reforged Emerald Essence
+									},
+								}),
 								i(168612),	-- Dreamglow Dragonscale
-								i(167875),	-- Reforged Dreamglow Dragonscale (QI!)
 							},
 						}),
 						q(61872, {	-- To Current Matters (A)
@@ -870,7 +1158,11 @@ maproot(KALIMDOR, {
 								REMOVED_8_3_0,	-- (removed with 8.3)
 								ADDED_9_2_0,	-- Reported available again 2022-03-21
 							},
-							groups = { i(170486) },	-- Torn Journal Page #25 (QI!)
+							groups = {
+								objective(2, {	-- 0/1 Torn Journal Page #25
+									provider = { "i", 170486 },	-- Torn Journal Page #25
+								}),
+							},
 						}),
 						q(53405, {	-- Unlocking the Heart's Potential (second HoA upgrade)
 							description = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Honored with Champions of Azeroth.",
@@ -879,6 +1171,11 @@ maproot(KALIMDOR, {
 							coord = { 42.1, 44.3, SILITHUS },
 							timeline = { REMOVED_8_2_0 },
 							lvl = 120,
+							groups = {
+								objective(2, {	-- 0/1 Silithus Portal Stone
+									provider = { "i", 159671 },	-- Silithus Portal Stone
+								}),
+							},
 						}),
 						q(56263, {	-- Unlocking the Power (A)
 							description = "Your Heart of Azeroth needs to be 70 to start the questline.",
@@ -935,7 +1232,14 @@ maproot(KALIMDOR, {
 							maps = {
 								1475,	-- The Emerald Dream
 							},
-							groups = { i(167831) },	-- Emerald Shards (QI!)
+							groups = {
+								objective(1, {	-- 0/1 Speak to Merithra to travel deeper into the Dream
+									provider = { "n", 151693 },	-- Merithra of the Dream <Daughter of Ysera>
+								}),
+								objective(2, {	-- 0/1 Emerald Shards
+									provider = { "i", 167831 },	-- Emerald Shards
+								}),
+							},
 						}),
 						q(55752, {	-- We Stand United
 							sourceQuest = 56401,	-- A Bolt from the Blue
@@ -943,8 +1247,16 @@ maproot(KALIMDOR, {
 							coord = { 33.7, 54.6, 1474 },
 							timeline = { ADDED_8_2_0 },
 							groups = {
+								objective(1, {	-- 0/1 Speak to Magni
+									provider = { "n", 152206 },	-- Magni Bronzebeard <The Speaker>
+								}),
+								objective(2, {	-- 0/1 Charged Scale of the Blue Aspect
+									providers = {
+										{ "i", 169292 },	-- Charged Scale of the Blue Aspect
+										{ "o", 329611 },	-- Charged Scale of the Blue Aspect
+									},
+								}),
 								i(169768),	-- Heart of a Champion (TOY!)
-								i(169292),	-- Charged Scale of the Blue Aspect (QI!)
 							},
 						}),
 						q(58615, {	-- Whispers in the Dark
@@ -1032,6 +1344,9 @@ maproot(KALIMDOR, {
 								ADDED_9_2_0,	-- Reported available again 2022-03-21
 							},
 							groups = {
+								objective(1, {	-- 0/1 Wrathion's Journal delivered to MOTHER
+									provider = { "i", 170493 },	-- Wrathion's Journal
+								}),
 								i(170493),	-- Wrathion's Journal (QI!)
 							},
 						}),
@@ -1256,7 +1571,18 @@ maproot(KALIMDOR, {
 				q(50229, {	-- A Wee Bit O' Cloth
 					provider = { "o", 280948 },	-- Twilight Outhouse
 					coord = { 29.6, 69.6, SILITHUS },
-					groups = { i(156797) },	-- Twilight Silk (QI!)
+					groups = {
+						objective(1, {	-- 0/8 Twilight Silk
+							provider = { "i", 156797 },	-- Twilight Silk
+							crs = {
+								131907,	-- Twilight Ritualist
+								131908,	-- Twilight Survivor
+								132199,	-- Twilight Earthbreaker
+								132203,	-- Michiel Voidstrider <Twilight Overlord>
+								132591,	-- Ogmot the Mad
+							},
+						}),
+					},
 				}),
 				q(50372, {	-- Desert Research (A)
 					sourceQuests = {
@@ -1278,7 +1604,18 @@ maproot(KALIMDOR, {
 					qg = 131963,	-- Nolan Speed
 					coord = { 69.4, 17.6, SILITHUS },
 					races = ALLIANCE_ONLY,
-					groups = { i(156711) },	-- Mysterious Ore (QI!)
+					groups = {
+						objective(1, {	-- 0/8 Mysterious Ore
+							provider = { "i", 156711 },	-- Mysterious Ore
+							crs = {
+								132042,	-- Bilgewater Mook
+								132055,	-- Bilgewater Prospector
+								132062,	-- Bilgewater Laborer
+								132164,	-- Bilgewater Shredder
+								133019,	-- Lazy Prospector
+							},
+						}),
+					},
 				}),
 				q(50046, {	-- It's a Sabotage
 					-- #if BEFORE 8.0.1
@@ -1299,26 +1636,46 @@ maproot(KALIMDOR, {
 					qg = 132606,	-- Tammy Tinkspinner
 					coord = { 69.4, 19.0, SILITHUS },
 					races = ALLIANCE_ONLY,
-					groups = { i(156795) },	-- Silithid Broodling (QI!)
+					groups = {
+						objective(1, {	-- 0/12 Silithid Broodling
+							provider = { "i", 156795 },	-- Silithid Broodling
+						}),
+					},
 				}),
 				q(50231, {	-- Larvae By The Dozen (H)
 					sourceQuest = 50358,	-- Desert Research (H)
 					qg = 132040,	-- Pixni Rustbomb
 					coord = { 66.9, 56.5, SILITHUS },
 					races = HORDE_ONLY,
-					groups = { i(156795) },	-- Silithid Broodling (QI!)
+					groups = {
+						objective(1, {	-- 0/12 Silithid Broodling
+							provider = { "i", 156795 },	-- Silithid Broodling
+						}),
+					},
 				}),
 				q(50053, {	-- Lazy Prospectors
 					sourceQuest = 49982,	-- Witness to the Wound
 					qg = 132147,	-- Grol Warblade
 					coord = { 65.9, 54.7, SILITHUS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Prospectors motivated
+							provider = { "n", 133019 },	-- Lazy Prospector
+							coord = { 60.6, 39.8, SILITHUS },
+						}),
+					},
 				}),
 				q(50052, {	-- No Spies Allowed
 					sourceQuest = 49982,	-- Witness to the Wound
 					qg = 132045,	-- Gizmax Greasebolt
 					coord = { 66.9, 56.5, SILITHUS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 SI:7 Operative slain
+							provider = { "n", 131957 },	-- SI:7 Operative
+							coord = { 60.6, 39.8, SILITHUS },
+						}),
+					},
 				}),
 				q(50374, {	-- The Blood of Azeroth (A)
 					sourceQuest = 50049,	-- The Speaker's Perspective (A)
@@ -1360,14 +1717,38 @@ maproot(KALIMDOR, {
 					qg = 132606,	-- Tammy Tinkspinner
 					coord = { 69.4, 19.0, SILITHUS },
 					races = ALLIANCE_ONLY,
-					groups = { i(156794) },	-- Silithid Brain (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Silithid Brain
+							provider = { "i", 156794 },	-- Silithid Brain
+							crs = {
+								131892,	-- Silithid Sentinel
+								131893,	-- Silithid Drone
+								131895,	-- Silithid Spitfire
+								132578,	-- Qroshekx
+								132580,	-- Ssinkrix
+								132584,	-- Xaarshej
+							},
+						}),
+					},
 				}),
 				q(50230, {	-- The Source of Power (H)
 					sourceQuest = 50358,	-- Desert Research (H)
 					qg = 132040,	-- Pixni Rustbomb
 					coord = { 66.9, 56.5, SILITHUS },
 					races = HORDE_ONLY,
-					groups = { i(156794) },	-- Silithid Brain (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Silithid Brain
+							provider = { "i", 156794 },	-- Silithid Brain
+							crs = {
+								131892,	-- Silithid Sentinel
+								131893,	-- Silithid Drone
+								131895,	-- Silithid Spitfire
+								132578,	-- Qroshekx
+								132580,	-- Ssinkrix
+								132584,	-- Xaarshej
+							},
+						}),
+					},
 				}),
 				q(50056, {	-- The Speaker's Call (A)
 					sourceQuest = 50374,	-- The Blood of Azeroth (A)
@@ -1375,12 +1756,24 @@ maproot(KALIMDOR, {
 					coord = { 69.4, 17.6, SILITHUS },
 					races = ALLIANCE_ONLY,
 					u = REMOVED_FROM_GAME,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Laurette Royston
+							provider = { "n", 132995 },	-- Laurette Royston <Flight Specialist>
+							coord = { 69.0, 20.2, SILITHUS },
+						}),
+					},
 				}),
 				q(50300, {	-- The Speaker's Call (H)
 					sourceQuest = 50364,	-- The Blood of Azeroth (H)
 					qg = 132147,	-- Grol Warblade
 					races = HORDE_ONLY,
 					u = REMOVED_FROM_GAME,
+					groups = {
+						objective(1, {	-- 0/1 Speak with Urok Windcleaver
+							provider = { "n", 132140 },	-- Urok Windcleaver <Flight Specialist>
+							coord = { 65.4, 51.0, SILITHUS },
+						}),
+					},
 				}),
 				q(50049, {	-- The Speaker's Perspective (A)
 					sourceQuest = 50373,	-- A Recent Arrival
@@ -1402,14 +1795,26 @@ maproot(KALIMDOR, {
 					qg = 131963,	-- Nolan Speed
 					coord = { 69.4, 17.6, SILITHUS },
 					races = ALLIANCE_ONLY,
-					groups = { i(156796) },	-- Michiel Voidstrider's Head (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Michiel Voidstrider's Head
+							provider = { "i", 156796 },	-- Michiel Voidstrider's Head
+							coord = { 26.8, 71.6, SILITHUS },
+							cr = 132203,	-- Michiel Voidstrider
+						}),
+					},
 				}),
 				q(50232, {	-- The Twilight Survivor (H)
 					sourceQuest = 50053,	-- Lazy Prospectors
 					qg = 132147,	-- Grol Warblade
 					coord = { 65.9, 54.7, SILITHUS },
 					races = HORDE_ONLY,
-					groups = { i(156796) },	-- Michiel Voidstrider's Head (QI!)
+					groups = {
+						objective(1, {	-- 0/1 Michiel Voidstrider's Head
+							provider = { "i", 156796 },	-- Michiel Voidstrider's Head
+							coord = { 26.8, 71.6, SILITHUS },
+							cr = 132203,	-- Michiel Voidstrider
+						}),
+					},
 				}),
 				q(49981, {	-- Witness to the Wound (A)
 					sourceQuest = 49976,	-- Gifts of the Fallen

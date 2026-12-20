@@ -41,14 +41,44 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				q(51213, {	-- Waycrest Manor: No need to Hag-gle
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Matron Christiane slain
+							provider = { "n", 134112 },	-- Matron Christiane
+						}),
+						objective(2, {	-- 0/1 Gorak Tul slain
+							provider = { "n", 131864 },	-- Gorak Tul <Lord of the Blighted Lands>
+						}),
+					},
 				}),
 				q(51216, {	-- Waycrest Manor: Something to Crow About
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Corvus slain
+							provider = { "n", 136945 },	-- Corvus
+						}),
+						objective(2, {	-- 0/1 Gorak Tul slain
+							provider = { "n", 131864 },	-- Gorak Tul <Lord of the Blighted Lands>
+						}),
+					},
 				}),
 				q(51212, {	-- Waycrest Manor: Witchy Kitchen
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Executive Chef Daniel slain
+							provider = { "n", 131601 },	-- Executive Chef Daniel
+						}),
+						objective(2, {	-- 0/1 Roast Chef Rhonda slain
+							provider = { "n", 131611 },	-- Roast Chef Rhonda
+						}),
+						objective(3, {	-- 0/1 Sauciere Samuel slain
+							provider = { "n", 131607 },	-- Sauciere Samuel
+						}),
+						objective(4, {	-- 0/1 Gorak Tul slain
+							provider = { "n", 131864 },	-- Gorak Tul <Lord of the Blighted Lands>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {

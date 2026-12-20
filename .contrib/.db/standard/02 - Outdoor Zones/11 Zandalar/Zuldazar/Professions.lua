@@ -16,7 +16,16 @@ maproot(ZANDALAR, ZULDAZAR, {
 					modelScale = 2,
 					lvl = 120,
 					groups = {
-						i(155666),	-- Eye of Dazar (QI!)
+						objective(1, {	-- 0/1 Eye of Dazar
+							providers = {
+								{ "i", 155666 },	-- Eye of Dazar
+								{ "o", 326601 },	-- Eye of Dazar
+								{ "o", 323361 },	-- Eye of Dazar
+							},
+						}),
+						objective(2, {	-- 0/1 Yazma slain
+							provider = { "n", 122968 },	-- Yazma
+						}),
 					},
 				}),
 			}),

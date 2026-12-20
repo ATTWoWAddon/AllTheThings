@@ -419,10 +419,8 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			q(1527, {	-- Call of Fire (5/5)
 				sourceQuest = 1526,	-- Call of Fire (4/5)
-				providers = {
-					{ "o", 61934 },	-- Brazier of the Dormant Flame
-					{ "i", 6654 },	-- Torch of the Eternal Flame
-				},
+				provider = { "o", 61934 },	-- Brazier of the Dormant Flame
+				qi = 6654,	-- Torch of the Eternal Flame (PQI!)
 				coord = { 38.9, 58.2, DUROTAR },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -501,7 +499,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					objective(1, {	-- 0/1 Filled Brown Waterskin
 						providers = {
-							{ "i", 7766 },	-- Filled Brown Waterskin
+							{ "i", 7769 },	-- Filled Brown Waterskin
 							{ "i", 7766 },	-- Empty Brown Waterskin
 						},
 						coord = { 44.0, 77.0, THE_BARRENS },
@@ -614,6 +612,9 @@ maproot(KALIMDOR, THE_BARRENS, {
 				repeatable = true,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/1 Water Sapta
+						provider = { "i", 6637 },	-- Water Sapta
+					}),
 					i(6637),	-- Water Sapta
 				},
 			}),
@@ -669,10 +670,8 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(819, {	-- Chen's Empty Keg (1/3)
-				providers = {
-					{ "o", 3238 },	-- Chen's Empty Keg
-					{ "i", 4926 },	-- Chen's Empty Keg
-				},
+				provider = { "o", 3238 },	-- Chen's Empty Keg
+				qs = 4926,	-- Chen's Empty Keg (QS!)
 				coords = {
 					{ 37.9, 16.1, THE_BARRENS },
 					{ 43.8, 12.2, THE_BARRENS },
@@ -1693,7 +1692,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(883, {	-- Lakota'mani
-				provider = { "i", 5099 },	-- Hoof of Lakota'mani
+				qs = 5099,	-- Hoof of Lakota'mani (QS!)
 				coord = { 47.6, 51.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1839,6 +1838,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				maps = { SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
+				qi = 10414,	-- Sample Snapjaw Shell (PQI!)
 				groups = {
 					i(59557, {	-- Belt of Unwanted Aid
 						timeline = { ADDED_4_0_1, REMOVED_4_0_3 },
@@ -1899,7 +1899,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 20,
 			}),
 			q(884, {	-- Owatanka
-				provider = { "i", 5102 },	-- Owatanka's Tailspike
+				qs = 5102,	-- Owatanka's Tailspike (QS!)
 				coord = { 49.6, 59.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2262,10 +2262,8 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			q(902, {	-- Samophlange (4/4)
 				sourceQuest = 901,	-- Samophlange (3/4)
-				providers = {
-					{ "o", 4141 },	-- Control Console
-					{ "i", 5054 },	-- Samophlange
-				},
+				provider = { "o", 4141 },	-- Control Console
+				qi = 5054,	-- Samophlange (PQI!)
 				coord = { 52.41, 11.60, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
@@ -2976,7 +2974,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(897, {	-- The Harvester
-				provider = { "i", 5138 },	-- Harvester's Head
+				qs = 5138,	-- Harvester's Head (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -3029,7 +3027,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 9,
 			}),
 			q(3513, {	-- The Runed Scroll
-				provider = { "i", 10621 },	-- Runed Scroll
+				qs = 10621,	-- Runed Scroll (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 15,
@@ -3382,7 +3380,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(885, {	-- Washte Pawne
-				provider = { "i", 5103 },	-- Washte Pawne's Feather
+				qs = 5103,	-- Washte Pawne's Feather (QS!)
 				coord = { 44.8, 78.8, MAP.THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -3411,12 +3409,25 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					objective(1, {	-- 0/1 Razormane Backstabber
 						provider = { "i", 5093 },	-- Razormane Backstabber
+						crs = {
+							3456,	-- Razormane Pathfinder
+							3457,	-- Razormane Stalker
+							37560,	-- Razormane Pathfinder
+						},
 					}),
 					objective(2, {	-- 0/1 Charred Razormane Wand
 						provider = { "i", 5092 },	-- Charred Razormane Wand
+						crs = {
+							3458,	-- Razormane Seer
+							37661,	-- Razormane Seer
+						},
 					}),
 					objective(3, {	-- 0/1 Razormane War Shield
 						provider = { "i", 5094 },	-- Razormane War Shield
+						crs = {
+							3459,	-- Razormane Warfrenzy
+							37660,	-- Razormane Warfrenzy
+						},
 					}),
 					i(5322),	-- Demolition Hammer
 					i(5323),	-- Everglow Lantern

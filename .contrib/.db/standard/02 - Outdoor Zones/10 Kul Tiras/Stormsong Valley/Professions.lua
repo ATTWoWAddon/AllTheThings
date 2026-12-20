@@ -16,7 +16,9 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					modelScale = 2,
 					lvl = 50,
 					groups = {
-						i(155590),	-- Shard of Golden Beryl (QI!)
+						objective(1, {	-- 0/20 Shard of Golden Beryl
+							provider = { "i", 155590 },	-- Shard of Golden Beryl
+						}),
 					},
 				}),
 			}),

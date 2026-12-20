@@ -92,6 +92,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 43688 },	-- Shard of Darkness
 							coord = { 49.8, 72.2, SANCTUM_OF_LIGHT },
 							groups = {
+								objective(2, {	-- 0/1 Speak to Tyrosus
+									provider = { "n", 112508 },	-- Lord Maxwell Tyrosus
+									coord = { 97.6, 56.2, BROKEN_SHORE },
+								}),
 								i(139566, {	-- Heart of Corruption
 									artifact(865),	-- Retribution Hidden Artifact Appearance
 								}),
@@ -125,6 +129,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					q(38710, {	-- An Urgent Gathering
 						provider = { "n", 92909 },	-- Lord Maxwell Tyrosus
 						maps = { LEGION_DALARAN },
+						groups = {
+							objective(1, {	-- 0/1 Travard gathered
+								provider = { "n", 108692 },	-- Travard <Tyr's Guard>
+								coord = { 58.2, 42.4, LEGION_DALARAN },
+							}),
+							objective(2, {	-- 0/1 Orik Trueheart gathered
+								provider = { "n", 108693 },	-- Orik Trueheart
+								coord = { 41.6, 37.4, LEGION_DALARAN },
+							}),
+						},
 					}),
 					q(40408, {	-- Weapons of Legend
 						sourceQuests = { 38710 },	-- An Urgent Gathering
@@ -202,12 +216,34 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 42000 },	-- Seeker of Truth
 							provider = { "n", 105689 },	-- Orik Trueheart
 							coord = { 72.6, 49.8, LEGION_DALARAN },
+							groups = {
+								objective(1, {	-- 0/1 Ride Hippogryph to Shield Hill
+									provider = { "n", 160085 },	-- Argent Hippogryph
+									coord = { 72.8, 50.0, LEGION_DALARAN },
+								}),
+							},
 						}),
 						q(42005, {	-- The End of the Saga
 							sourceQuests = { 42002 },	-- To Northrend
 							provider = { "n", 105724 },	-- Orik Trueheart
 							coord = { 56.8, 78.7, HOWLING_FJORD },
-							groups = { i(136710) },	-- Aura Stone (QI!)
+							groups = {
+								objective(2, {	-- 0/1 Grave 3
+									provider = { "o", 251288 },	-- Gravestone
+									coord = { 62.2, 82.1, HOWLING_FJORD },
+								}),
+								objective(3, {	-- 0/1 Grave 1
+									provider = { "o", 249044 },	-- Gravestone
+									coord = { 58.8, 79.8, HOWLING_FJORD },
+								}),
+								objective(4, {	-- 0/1 Grave 2
+									provider = { "o", 249045 },	-- Gravestone
+									coord = { 60.3, 80.5, HOWLING_FJORD },
+								}),
+								objective(6, {	-- 0/1 Aura Stone
+									provider = { "i", 136710 },	-- Aura Stone
+								}),
+							},
 						}),
 						q(42017, {	-- Shrine of the Truthguard
 							sourceQuests = { 42005 },	-- The End of the Saga
@@ -243,6 +279,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								{ 74.6, 47.8, LEGION_DALARAN },
 							},
 							groups = {
+								objective(1, {	-- 0/1 Hearth to Uther's Tomb
+									provider = { "i", 173537 },	-- Glowing Hearthstone
+								}),
 								i(173537, {	-- Glowing Hearthstone (QI!)
 									timeline = { ADDED_9_0_1 },
 								}),
@@ -257,11 +296,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 42770 },	-- Seeking Guidance
 							provider = { "n", 108778 },	-- Mehlar Dawnblade
 							coord = { 51.3, 79.0, WESTERN_PLAGUELANDS },
+							groups = {
+								objective(1, {	-- 0/9 Spirits exorcised
+									providers = {
+										{ "n", 108815 },	-- Anguished Spectre
+										{ "n", 108824 },	-- Disturbed Resident
+										{ "n", 108847 },	-- Disturbed Resident
+										{ "n", 110635 },	-- Cannoneer Dargal
+									},
+									coords = {
+										{ 51.0, 76.2, WESTERN_PLAGUELANDS },
+										{ 50.4, 80.2, WESTERN_PLAGUELANDS },
+										{ 49.8, 77.6, WESTERN_PLAGUELANDS },
+										{ 50.2, 80.2, WESTERN_PLAGUELANDS },
+									},
+								}),
+							},
 						}),
 						q(42773, {	-- The Light Reveals
 							sourceQuests = { 42771 },	-- Keeping the Peace
 							provider = { "n", 108776 },	-- Lord Maxwell Tyrosus
 							coord = { 51.6, 81.9, WESTERN_PLAGUELANDS },
+							groups = {
+								objective(1, {	-- 0/1 Join Maxwell Tyrosus in the tomb
+									provider = { "n", 108776 },	-- Lord Maxwell Tyrosus
+									coord = { 52.0, 83.2, WESTERN_PLAGUELANDS },
+								}),
+							},
 						}),
 						q(42774, {	-- Hope Prevails
 							sourceQuests = { 42773 },	-- The Light Reveals
@@ -278,6 +339,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 90369 },	-- Lord Maxwell Tyrosus
 							coord = { 74.3, 53.2, EASTERN_PLAGUELANDS },
 							groups = {
+								objective(3, {	-- 0/1 Balnazzar slain
+									provider = { "n", 90981 },	-- Balnazzar
+								}),
 								o(247318, {	-- The Ashbringer
 									coord = { 26.8, 61.4, 676 },	-- Broken Shore (Scenario Map)
 									groups = {
@@ -332,6 +396,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuestNumRequired = 1,
 						provider = { "n", 100031 },	-- Lord Maxwell Tyrosus
 						coord = { 63.0, 37.2, SANCTUM_OF_LIGHT },
+						groups = {
+							objective(1, {	-- 0/1 Walk with Lord Maxwell Tyrosus
+								provider = { "n", 100031 },	-- Lord Maxwell Tyrosus
+								coord = { 78.0, 46.6, EASTERN_PLAGUELANDS },
+							}),
+						},
 					}),
 					q(44250, {	-- Champion of the Light
 						sourceQuests = { 38566 },	-- A United Force
@@ -381,6 +451,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42847 },	-- Dark Storms
 						provider = { "n", 90250 },	-- Lord Grayson Shadowbreaker <Mission Specialist>
 						coord = { 52.3, 78.1, SANCTUM_OF_LIGHT },
+						groups = {
+							objective(1, {	-- 0/1 Train Squires
+								provider = { "n", 106401 },	-- Squad of Squires
+								coord = { 76.8, 48.6, EASTERN_PLAGUELANDS },
+							}),
+						},
 					}),
 					q(42849, {	-- Wrath and Justice
 						sourceQuests = { 42848 },	-- Recruiting the Troops
@@ -401,6 +477,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 44153 },	-- Light's Charge
 						provider = { "n", 90250 },	-- Lord Grayson Shadowbreaker <Mission Specialist>
 						coord = { 52.3, 78.1, SANCTUM_OF_LIGHT },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Justicar Julia Celeste outside
+								provider = { "n", 99995 },	-- Justicar Julia Celeste
+								coord = { 72.8, 54.4, EASTERN_PLAGUELANDS },
+							}),
+							objective(2, {	-- 0/1 Speak to Vindicator Boros
+								provider = { "n", 94175 },	-- Vindicator Boros <Triumvirate of the Hand>
+								coord = { 76.4, 50.2, EASTERN_PLAGUELANDS },
+							}),
+							objective(3, {	-- 0/1 Speak to Lady Liadrin
+								provider = { "n", 98252 },	-- Lady Liadrin
+							}),
+							objective(4, {	-- 0/1 Speak to Aponi Brightmane
+								provider = { "n", 90251 },	-- Aponi Brightmane <Sunwalker Chieftain>
+								coord = { 76.4, 50.2, EASTERN_PLAGUELANDS },
+							}),
+							objective(5, {	-- 0/1 Speak to Arator the Redeemed
+								provider = { "n", 99997 },	-- Arator
+								coord = { 79.0, 45.0, EASTERN_PLAGUELANDS },
+							}),
+						},
 					}),
 					q(42919, {	-- The Scion's Legacy
 						sourceQuests = { 42867 },	-- Meeting of the Silver Hand
@@ -442,6 +539,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 42886 },	-- To Faronaar
 						provider = { "n", 109356 },	-- Vindicator Boros
 						coord = { 45.9, 51.6, AZSUNA },
+						groups = {
+							objective(1, {	-- 0/20 Faronaar demons slain
+								providers = {
+									{ "n", 89731 },	-- Fel Seeker
+									{ "n", 90660 },	-- Burning Hellion
+									{ "n", 93619 },	-- Infernal Brutalizer
+									{ "n", 103162 },	-- Eredar Supplicant
+									{ "n", 103363 },	-- Soultorn Jailer
+									{ "n", 119517 },	-- Frenzied Dedicant
+									{ "n", 90230 },	-- Wrathguard Invader
+									{ "n", 90661 },	-- Eredar Supplicant
+									{ "n", 93622 },	-- Mortiferous
+									{ "n", 103176 },	-- Mo'arg Crusher
+									{ "n", 119466 },	-- Dread Captor
+									{ "n", 90663 },	-- Lord Perdition
+								},
+							}),
+						},
 					}),
 					q(43462, {	-- Mother Ozram
 						sourceQuests = { 42887 },	-- This Is Retribution
@@ -450,6 +565,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							109434,	-- Silver Hand Knight
 						},
 						coord = { 30.6, 44.9, AZSUNA },
+						groups = {
+							objective(1, {	-- 0/1 Mother Ozram slain
+								provider = { "n", 110619 },	-- Mother Ozram
+								coord = { 31.2, 50.6, AZSUNA },
+							}),
+						},
 					}),
 					q(42888, {	-- Communication Orbs
 						sourceQuests = { 42887 },	-- This Is Retribution
@@ -469,7 +590,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							109434,	-- Silver Hand Knight
 						},
 						maps = { AZSUNA },
-						groups = { i(139388) },	-- Codex of Command (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Codex of Command
+								provider = { "i", 139388 },	-- Codex of Command
+								coord = { 26.0, 53.4, AZSUNA },
+								cr = 109427,	-- Jarvox
+							}),
+						},
 					}),
 					q(42852, {	-- Champion: Justicar Julia Celeste
 						sourceQuests = { 42890 },	-- The Codex of Command
@@ -512,13 +639,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43486 },	-- Cracking the Codex
 						provider = { "n", 110571 },	-- Delas Moonfang
 						coord = { 44.6, 23.1, LEGION_DALARAN },
-						groups = { i(139445) },	-- Fel Lexicon (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Fel Lexicon
+								provider = { "i", 139445 },	-- Fel Lexicon
+								cr = 102282,	-- Lord Malgath
+							}),
+						},
 					}),
 					q(43488, {	-- Blood of Our Enemy
 						sourceQuests = { 43486 },	-- Cracking the Codex
 						provider = { "n", 110571 },	-- Delas Moonfang
 						coord = { 44.6, 23.1, LEGION_DALARAN },
-						groups = { i(139465) },	-- Flask of Demon Blood (QI!)
+						groups = {
+							objective(1, {	-- 0/5 Flask of Demon Blood
+								provider = { "i", 139465 },	-- Flask of Demon Blood
+							}),
+						},
 					}),
 					q(43535, {	-- Translation: Danger!
 						sourceQuests = {
@@ -544,6 +680,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 66.2, 26.1, AZSUNA },
 						maps = { 748 },	-- Niskara (Scenario Map)
 						groups = {
+							objective(3, {	-- 0/1 Aponi Brightmane freed
+								provider = { "n", 110749 },	-- Aponi Brightmane <Sunwalker Chieftain>
+							}),
 							i(139540),	-- Aponi's Journal Page (QI!)
 						},
 					}),
@@ -551,6 +690,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43490 },	-- Aponi's Trail
 						provider = { "n", 110969 },	-- Aponi Brightmane
 						coord = { 48.9, 63.7, 748 },
+						groups = {
+							objective(3, {	-- 0/1 Projected Image discovered
+								provider = { "n", 111015 },	-- Projected Image
+							}),
+							objective(4, {	-- 0/1 Brood Queen Aramis slain
+								provider = { "n", 110972 },	-- Brood Queen Aramis
+							}),
+						},
 					}),
 					q(43491, {	-- Allies of the Light
 						sourceQuests = { 43490 },	-- Aponi's Trail
@@ -559,6 +706,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							110969,	-- Aponi Brightmane
 						},
 						coord = { 48.9, 63.7, 748 },
+						groups = {
+							objective(1, {	-- 0/5 Allies rescued
+								providers = {
+									{ "n", 110939 },	-- Diseased Silver Hand Knight
+									{ "n", 110977 },	-- Injured Conclave Priest
+									{ "n", 110978 },	-- Fallen Conclave Priest
+									{ "n", 110979 },	-- Trapped Silver Hand Knight
+								},
+							}),
+							objective(2, {	-- 0/1 Arator the Redeemer rescued
+								provider = { "n", 110980 },	-- Arator
+							}),
+							objective(3, {	-- 0/1 Delas Moonfang rescued
+								provider = { "n", 110866 },	-- Delas Moonfang <Priestess of the Moon>
+								coord = { 76.4, 50.2, EASTERN_PLAGUELANDS },
+							}),
+						},
 					}),
 					q(43541, {	-- United As One
 						sourceQuests = {
@@ -579,6 +743,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43541 },	-- United As One
 						provider = { "n", 110866 },	-- Delas Moonfang
 						coord = { 48.5, 71.3, LIGHTS_HOPE_CHAPEL },
+						groups = {
+							objective(3, {	-- 0/1 Go to the dais and induct Delas Moonfang into the Silver Hand
+								provider = { "n", 113299 },	-- Delas Moonfang <Priestess of the Moon>
+								coord = { 78.2, 46.2, EASTERN_PLAGUELANDS },
+							}),
+						},
 					}),
 					q(43933, {	-- Champion: Delas Moonfang
 						sourceQuests = { 43934 },	-- A New Path
@@ -594,6 +764,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 90250 },	-- Lord Grayson Shadowbreaker
 						coord = { 52.3, 78.1, LIGHTS_HOPE_CHAPEL },
+						groups = {
+							objective(1, {	-- 0/3 Blood of Sargeras
+								provider = { "i", 124124 },	-- Blood of Sargeras
+							}),
+						},
 					}),
 					q(91619, {	-- Blood of Sargeras (Remix)
 						sourceQuests = {
@@ -611,7 +786,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 90250 },	-- Lord Grayson Shadowbreaker
 						coord = { 52.3, 78.1, LIGHTS_HOPE_CHAPEL },
-						groups = { i(139634) },	-- Lumenstone (QI!)
+						groups = {
+							objective(1, {	-- 0/50 Lumenstone
+								provider = { "i", 139634 },	-- Lumenstone
+							}),
+						},
 					}),
 					q(43699, {	-- Defenders of the World
 						sourceQuests = {
@@ -691,23 +870,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 45890 },	-- Ancestors and Enemies
 						provider = { "n", 119209 },	-- Erelyn Moonfang
 						coord = { 66.8, 53.4, VALSHARAH },
+						groups = {
+							objective(1, {	-- 0/1 Darkbinder Elissath slain
+								provider = { "n", 119214 },	-- Darkbinder Elissath
+								coord = { 65.6, 59.6, VALSHARAH },
+							}),
+						},
 					}),
 					q(45145, {	-- Moonfang Family Relics
 						sourceQuests = { 46259 },	-- Darkbinder Dilemma
 						provider = { "n", 119209 },	-- Erelyn Moonfang
 						coord = { 66.8, 53.4, VALSHARAH },
 						groups = {
-							o(266595, {	-- Moonfang Chest
-								coord = { 65.9, 50.9, VALSHARAH },
-								groups = { i(143332) },	-- Blank Scroll (QI!)
-							}),
-							o(266588, {	-- Moonfang Chest
+							objective(2, {	-- 0/1 Felstone Pendant
+								providers = {
+									{ "i", 143330 },	-- Felstone Pendant
+									{ "o", 266588 },	-- Moonfang Chest
+								},
 								coord = { 64.8, 51.3, VALSHARAH },
-								groups = { i(143330) },	-- Felstone Pendant (QI!)
 							}),
-							o(266594, {	-- Moonfang Chest
+							objective(3, {	-- 0/1 Nerus' Journal
+								providers = {
+									{ "i", 143331 },	-- Nerus' Journal
+									{ "o", 266594 },	-- Moonfang Chest
+								},
 								coord = { 66.9, 53.1, VALSHARAH },
-								groups = { i(143331) },	-- Nerus' Journal (QI!)
+							}),
+							objective(4, {	-- 0/1 Blank Scroll
+								providers = {
+									{ "i", 143332 },	-- Blank Scroll
+									{ "o", 266595 },	-- Moonfang Chest
+								},
+								coord = { 65.9, 50.9, VALSHARAH },
 							}),
 						},
 					}),
@@ -715,7 +909,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 45145 },	-- Moonfang Family Relics
 						provider = { "n", 109102 },	-- Delas Moonfang
 						coord = { 59.1, 32.6, LIGHTS_HOPE_CHAPEL },
-						groups = { i(137677) },	-- Fel Blood (QI!)
+						groups = {
+							objective(1, {	-- 0/10 Fel Blood
+								provider = { "i", 137677 },	-- Fel Blood
+							}),
+						},
 					}),
 					q(45147, {	-- Felstone Destruction
 						sourceQuests = { 45146 },	-- Runic Reading
@@ -726,6 +924,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 45147 },	-- Felstone Destruction
 						provider = { "n", 119545 },	-- Nerus Moonfang
 						coord = { 58.9, 31.9, LIGHTS_HOPE_CHAPEL },
+						groups = {
+							objective(1, {	-- 0/1 Oathbinder Zorak slain
+								provider = { "n", 116478 },	-- Oathbinder Zorak
+								coord = { 55.0, 18.0, BROKEN_SHORE },
+							}),
+						},
 					}),
 					q(45149, {	-- Ending the Crescent Curse
 						sourceQuests = { 45147 },	-- Felstone Destruction
@@ -789,7 +993,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 48.2, 41.0, LEGION_DALARAN },
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
-						groups = { i(143845) },	-- "Jewelry" (QI!)
+						groups = {
+							objective(1, {	-- 0/1 "Jewelry"
+								provider = { "i", 143845 },	-- "Jewelry"
+								crs = {
+									95937,	-- Hill Ettin
+									102886,	-- Hill Ettin
+								},
+							}),
+						},
 					}),
 					q(45566, {	-- A Knight's Belongings
 						sourceQuests = { 45562 },	-- Kneel and Be Squired!
@@ -798,7 +1010,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
 						groups = {
-							o(267031, {	-- Sack of Armor
+							objective(1, {	-- 0/1 Helm of Greatness
+								providers = {
+									{ "i", 143777 },	-- Helm of Greatness
+									{ "o", 267031 },	-- Sack of Armor
+								},
 								coords = {
 									{ 44.3, 9.4, HIGHMOUNTAIN },
 									{ 44.8, 11.2, HIGHMOUNTAIN },
@@ -814,12 +1030,89 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 54.0, 13.0, HIGHMOUNTAIN },
 									{ 55.3, 15.2, HIGHMOUNTAIN },
 								},
-								groups = {
-									i(143890),	-- Boots of Kicking (QI!)
-									i(143891),	-- Gauntless of Huge Grapsing (QI!)
-									i(143777),	-- Helm of Greatness (QI!)
-									i(143782),	-- Pants of Wonderment (QI!)
-									i(143889),	-- Spaulders of Hugeness (QI!)
+							}),
+							objective(2, {	-- 0/1 Spaulders of Hugeness
+								providers = {
+									{ "i", 143889 },	-- Spaulders of Hugeness
+									{ "o", 267031 },	-- Sack of Armor
+								},
+								coords = {
+									{ 44.3, 9.4, HIGHMOUNTAIN },
+									{ 44.8, 11.2, HIGHMOUNTAIN },
+									{ 44.9, 7.5, HIGHMOUNTAIN },
+									{ 45.0, 7.4, HIGHMOUNTAIN },
+									{ 46.2, 9.1, HIGHMOUNTAIN },
+									{ 47.2, 7.4, HIGHMOUNTAIN },
+									{ 49.5, 7.1, HIGHMOUNTAIN },
+									{ 49.6, 9.4, HIGHMOUNTAIN },
+									{ 50.8, 9.6, HIGHMOUNTAIN },
+									{ 51.8, 11.3, HIGHMOUNTAIN },
+									{ 53.0, 11.4, HIGHMOUNTAIN },
+									{ 54.0, 13.0, HIGHMOUNTAIN },
+									{ 55.3, 15.2, HIGHMOUNTAIN },
+								},
+							}),
+							objective(3, {	-- 0/1 Pants of Wonderment
+								providers = {
+									{ "i", 143782 },	-- Pants of Wonderment
+									{ "o", 267031 },	-- Sack of Armor
+								},
+								coords = {
+									{ 44.3, 9.4, HIGHMOUNTAIN },
+									{ 44.8, 11.2, HIGHMOUNTAIN },
+									{ 44.9, 7.5, HIGHMOUNTAIN },
+									{ 45.0, 7.4, HIGHMOUNTAIN },
+									{ 46.2, 9.1, HIGHMOUNTAIN },
+									{ 47.2, 7.4, HIGHMOUNTAIN },
+									{ 49.5, 7.1, HIGHMOUNTAIN },
+									{ 49.6, 9.4, HIGHMOUNTAIN },
+									{ 50.8, 9.6, HIGHMOUNTAIN },
+									{ 51.8, 11.3, HIGHMOUNTAIN },
+									{ 53.0, 11.4, HIGHMOUNTAIN },
+									{ 54.0, 13.0, HIGHMOUNTAIN },
+									{ 55.3, 15.2, HIGHMOUNTAIN },
+								},
+							}),
+							objective(4, {	-- 0/1 Boots of Kicking
+								providers = {
+									{ "i", 143890 },	-- Boots of Kicking
+									{ "o", 267031 },	-- Sack of Armor
+								},
+								coords = {
+									{ 44.3, 9.4, HIGHMOUNTAIN },
+									{ 44.8, 11.2, HIGHMOUNTAIN },
+									{ 44.9, 7.5, HIGHMOUNTAIN },
+									{ 45.0, 7.4, HIGHMOUNTAIN },
+									{ 46.2, 9.1, HIGHMOUNTAIN },
+									{ 47.2, 7.4, HIGHMOUNTAIN },
+									{ 49.5, 7.1, HIGHMOUNTAIN },
+									{ 49.6, 9.4, HIGHMOUNTAIN },
+									{ 50.8, 9.6, HIGHMOUNTAIN },
+									{ 51.8, 11.3, HIGHMOUNTAIN },
+									{ 53.0, 11.4, HIGHMOUNTAIN },
+									{ 54.0, 13.0, HIGHMOUNTAIN },
+									{ 55.3, 15.2, HIGHMOUNTAIN },
+								},
+							}),
+							objective(5, {	-- 0/1 Gauntless of Huge Grapsing
+								providers = {
+									{ "i", 143891 },	-- Gauntless of Huge Grapsing
+									{ "o", 267031 },	-- Sack of Armor
+								},
+								coords = {
+									{ 44.3, 9.4, HIGHMOUNTAIN },
+									{ 44.8, 11.2, HIGHMOUNTAIN },
+									{ 44.9, 7.5, HIGHMOUNTAIN },
+									{ 45.0, 7.4, HIGHMOUNTAIN },
+									{ 46.2, 9.1, HIGHMOUNTAIN },
+									{ 47.2, 7.4, HIGHMOUNTAIN },
+									{ 49.5, 7.1, HIGHMOUNTAIN },
+									{ 49.6, 9.4, HIGHMOUNTAIN },
+									{ 50.8, 9.6, HIGHMOUNTAIN },
+									{ 51.8, 11.3, HIGHMOUNTAIN },
+									{ 53.0, 11.4, HIGHMOUNTAIN },
+									{ 54.0, 13.0, HIGHMOUNTAIN },
+									{ 55.3, 15.2, HIGHMOUNTAIN },
 								},
 							}),
 						},
@@ -854,9 +1147,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 92183 },	-- Alard Schmied
 						coord = { 44.5, 28.7, LEGION_DALARAN },
 						groups = {
-							o(267765, {	-- Plated Barding
+							objective(1, {	-- 0/1 Plated Barding
+								providers = {
+									{ "i", 144294 },	-- Plated Barding
+									{ "o", 267765 },	-- Plated Barding
+								},
 								coord = { 44.6, 28.4, LEGION_DALARAN },
-								groups = { i(144294) },	-- Plated Barding (QI!)
+							}),
+							objective(2, {	-- 0/1 Alard Schmied slain
+								provider = { "n", 92183 },	-- Alard Schmied <Blacksmithing Trainer>
+								coord = { 44.4, 28.8, LEGION_DALARAN },
+							}),
+							objective(3, {	-- 0/1 Return to Grayson
+								provider = { "n", 90250 },	-- Lord Grayson Shadowbreaker <Mission Specialist>
+								coord = { 76.8, 50.8, EASTERN_PLAGUELANDS },
 							}),
 						},
 					}),
@@ -866,6 +1170,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 55.8, 16.2, HIGHMOUNTAIN },
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
+						groups = {
+							objective(2, {	-- 0/1 Send Pimento Home
+								provider = { "n", 117243 },	-- Pimento <Maximillian's Steed>
+								coord = { 49.2, 7.8, HIGHMOUNTAIN },
+							}),
+						},
 					}),
 					q(45644, {	-- Oh Doloria, My Sweet Doloria
 						sourceQuests = {
@@ -885,9 +1195,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							24707,	-- The Ballad of Maximillian
 							46045,	-- Champion: Nerus Moonfang
 						},
-						provider = { "i", 143900 },	-- Letter from Maximillian
+						qs = 143900,	-- Letter from Maximillian (QS!)
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
+						groups = {
+							objective(3, {	-- 0/1 Letter from Maximillian
+								provider = { "i", 143900 },	-- Letter from Maximillian
+							}),
+						},
 					}),
 					q(45770, {	-- Stirring in the Shadows
 						sourceQuests = { 46074 },	-- Leather to Legendary
@@ -911,7 +1226,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 55.8, 16.2, HIGHMOUNTAIN },
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
-						groups = { i(143840) },	-- Excaliberto (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Excaliberto
+								provider = { "i", 143840 },	-- Excaliberto
+								crs = {
+									97919,	-- Swamprock Marshstomper
+									97920,	-- Swamprock Reedweaver
+									117683,	-- Swamprock Reedweaver
+								},
+							}),
+						},
 					}),
 					q(45813, {	-- Where Art Thou, My Sweet
 						sourceQuests = { 45645 },	-- A Fool's Errand
@@ -919,7 +1243,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 48.6, 40.9, LEGION_DALARAN },
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
-						groups = { follower(1001) },	-- Maximillian of Northshire
+						groups = {
+							objective(1, {	-- 0/1 Ask Ol' Toomba
+								provider = { "n", 107772 },	-- Ol' Toomba
+								coord = { 48.8, 40.6, LEGION_DALARAN },
+							}),
+							objective(2, {	-- 0/1 Ask Emilia Baumoon
+								provider = { "n", 112947 },	-- Emilia Baumoon
+								coord = { 46.6, 39.2, LEGION_DALARAN },
+							}),
+							objective(3, {	-- 0/1 Ask Crixa
+								provider = { "n", 113901 },	-- Crixa
+								coord = { 48.0, 41.0, LEGION_DALARAN },
+							}),
+							follower(1001),	-- Maximillian of Northshire
+						},
 					}),
 					q(46151, {	-- Furthering Knowledge
 						u = REMOVED_FROM_GAME,

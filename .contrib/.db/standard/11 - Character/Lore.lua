@@ -144,7 +144,7 @@ root(ROOTS.Character, n(LORE, {
 				}),
 				q(63501, {	-- It's Called Borrowing
 					sourceQuests = { 63498 },	-- Brawl or Brew
-					provider = { "i", 184894 },	-- Thurgaden's Designs
+					qs = 184894,	-- Thurgaden's Designs (QS!)
 					qis = {
 						184916,	-- Boiling Flamecore (QI!)
 						184917,	-- Flamepoint Engraver (QI!)

@@ -36,22 +36,59 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(43711, {	-- Black Rook Hold: ... With Fire!
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Ancient Widow slain
+							provider = { "n", 98637 },	-- Ancient Widow
+						}),
+						objective(2, {	-- 0/1 Dantalionax slain
+							provider = { "n", 99611 },	-- Dantalionax <Betrayer of Hope>
+						}),
+					},
 				}),
 				q(43712, {	-- Black Rook Hold: The Mad Arcanist
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Archmage Galeorn slain
+							provider = { "n", 111068 },	-- Archmage Galeorn
+						}),
+						objective(2, {	-- 0/1 Dantallionax slain
+							provider = { "n", 99611 },	-- Dantalionax <Betrayer of Hope>
+						}),
+					},
 				}),
 				q(43642, {	-- Black Rook Hold: The Sorrow
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(2, {	-- 0/1 Dantalionax slain
+							provider = { "n", 99611 },	-- Dantalionax <Betrayer of Hope>
+						}),
+					},
 				}),
 				q(43762, {	-- Black Rook Hold: Traitor's Demise
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Kelorn Nightblade slain
+							provider = { "n", 111361 },	-- Kelorn Nightblade
+						}),
+						objective(2, {	-- 0/1 Dantallionax slain
+							provider = { "n", 99611 },	-- Dantalionax <Betrayer of Hope>
+						}),
+					},
 				}),
 				q(43714, {	-- Black Rook Hold: Worst of the Worst
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Braxas the Fleshcarver slain
+							provider = { "n", 111290 },	-- Braxas the Fleshcarver
+						}),
+						objective(2, {	-- 0/1 Dantallionax slain
+							provider = { "n", 99611 },	-- Dantalionax <Betrayer of Hope>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

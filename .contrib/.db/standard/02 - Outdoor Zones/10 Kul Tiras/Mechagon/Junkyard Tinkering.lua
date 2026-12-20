@@ -165,11 +165,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 				}),
 				n(QUESTS, {
 					q(55534, {	-- Rustbolt Gramophone
-						provider = { "i", 167069 },	-- Rustbolt Gramophone
+						qs = 167069,	-- Rustbolt Gramophone (QS!)
 						coord = { 71.4, 32.6, MECHAGON },
 					}),
 					q(55535, {	-- The Tipsy Tinkerer
-						provider = { "i", 168047 },	-- Rustbolt Kegerator
+						qs = 168047,	-- Rustbolt Kegerator (QS!)
 						coord = { 71.4, 32.6, MECHAGON },
 					}),
 				}),

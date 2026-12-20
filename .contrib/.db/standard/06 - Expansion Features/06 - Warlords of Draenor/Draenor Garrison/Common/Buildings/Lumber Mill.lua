@@ -38,10 +38,20 @@ root(ROOTS.ExpansionFeatures,
 						q(36189, {	-- Easing into Lumberjacking
 							qg = 84248,	-- Justin Timberlord <Work Orders>
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Timber Sample
+									provider = { "i", 114827 },	-- Timber Sample
+								}),
+							},
 						}),
 						q(36137, {	-- Easing into Lumberjacking
 							qg = 84247,	-- Lumber Lord Oktron <Work Orders>
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Timber Sample
+									provider = { "i", 114827 },	-- Timber Sample
+								}),
+							},
 						}),
 						q(36296, {	-- Phylarch the Evergreen
 							description = "Chance to spawn when you cut down trees with a rank 3 lumbermill in your garrison. After spawning 3 times, he will become your follower.",
@@ -52,29 +62,68 @@ root(ROOTS.ExpansionFeatures,
 							sourceQuest = 36429,	-- The Rise and Fall of Barov Industries: Weldon Barov
 							qg = 85413,	-- Weldon Barov <Barov Industries>
 							races = ALLIANCE_ONLY,
-							groups = { i(116154) },	-- Barov Lumberjack Caller
+							groups = {
+								objective(1, {	-- 0/1 Head of Alexi Barov
+									provider = { "i", 116152 },	-- Head of Alexi Barov
+									coord = { 81.4, 33.0, DRAENOR_NAGRAND },
+									cr = 85446,	-- Alexi Barov <Barov Industries>
+								}),
+								i(116154),	-- Barov Lumberjack Caller
+							},
 						}),
 						q(36449, {	-- Reduction in Force
 							description = "Weldon Barov must be an active follower (ideally assigned to a building) to be available to give this quest.",
 							sourceQuest = 36427,	-- The Rise and Fall of Barov Industries: Alexi Barov
 							qg = 85414,	-- Alexi Barov <Barov Industries>
 							races = HORDE_ONLY,
-							groups = { i(116154) },	-- Barov Lumberjack Caller
+							groups = {
+								objective(1, {	-- 0/1 Head of Weldon Barov
+									provider = { "i", 116153 },	-- Head of Weldon Barov
+									coord = { 76.2, 67.4, DRAENOR_NAGRAND },
+									cr = 85447,	-- Weldon Barov <Barov Industries>
+								}),
+								i(116154),	-- Barov Lumberjack Caller
+							},
 						}),
 						q(36194, {	-- Sharper Blades, Bigger Timber
 							description = "Requires Lumber Mill level 2",
 							qg = 84248,	-- Justin Timberlord <Work Orders>
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Timber Sample
+									provider = { "i", 114898 },	-- Timber Sample
+								}),
+							},
 						}),
 						q(36142, {	-- Sharper Blades, Bigger Timber
 							description = "Requires Lumber Mill level 2",
 							qg = 84247,	-- Lumber Lord Oktron <Work Orders>
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Timber Sample
+									provider = { "i", 114898 },	-- Timber Sample
+								}),
+							},
 						}),
 						q(36813, {	-- Subversive Infestation
 							description = "This Quest requires a Level 3 Lumber Mill as well as the Follower Phylarch the Green either active or attached to the Lumber Mill.",
 							qg = 84889,	-- Phylarch the Evergreen
-							groups = { i(117398) },	-- Everbloom Seed Pouch
+							groups = {
+								objective(1, {	-- 0/3 Depleted Everbloom Seed
+									provider = { "i", 117436 },	-- Depleted Everbloom Seed
+								}),
+								objective(2, {	-- 0/1 Phylarch's Research
+									providers = {
+										{ "i", 117434 },	-- Phylarch's Research
+										{ "o", 236462 },	-- Phylarch's Research
+									},
+								}),
+								objective(3, {	-- 0/1 Xeri'tac's Venom Gland
+									provider = { "i", 117435 },	-- Xeri'tac's Venom Gland
+									cr = 84550,	-- Xeri'tac
+								}),
+								i(117398),	-- Everbloom Seed Pouch
+							},
 						}),
 						q(36429, {	-- The Rise and Fall of Barov Industries: Weldon Barov
 							description = "Weldon Barov is found at various locations in Draenor. He is stuck under a log and you need the lumber mill to get him out of there.",
@@ -124,28 +173,70 @@ root(ROOTS.ExpansionFeatures,
 							description = "This Quest requires a Level 3 Lumber Mill.",
 							qg = 84248,	-- Justin Timberlord <Work Orders>
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Timber Sample
+									provider = { "i", 114899 },	-- Timber Sample
+								}),
+							},
 						}),
 						q(36182, {	-- Tree-i-cide
 							description = "This Quest requires a Level 3 Lumber Mill.",
 							qg = 84247,	-- Lumber Lord Oktron <Work Orders>
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Timber Sample
+									provider = { "i", 114899 },	-- Timber Sample
+								}),
+							},
 						}),
 						q(36192, {	-- Turning Timber into Profit
 							sourceQuest = 36189,	-- Easing into Lumberjacking
 							qg = 84248,	-- Justin Timberlord <Work Orders>
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/10 Timber
+									provider = { "i", 114781 },	-- Timber
+								}),
+							},
 						}),
 						q(36138, {	-- Turning Timber into Profit
 							sourceQuest = 36137,	-- Easing into Lumberjacking
 							qg = 84247,	-- Lumber Lord Oktron <Work Orders>
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/10 Timber
+									provider = { "i", 114781 },	-- Timber
+								}),
+							},
 						}),
 						n(85199, {	-- Petrified Ancient
 							description = "These will appear as nodes on your mini-map as trees do after you have built your Level 2 Lumber Mill.",
 							groups = {
 								q(36385, {	-- Legacy of the Ancients
-									provider = { "i", 115467 },	-- Barkskin Tome
-									groups = { i(115506) },	-- Treessassin's Guise (TOY!)
+									qs = 115467,	-- Barkskin Tome (QS!)
+									groups = {
+										objective(1, {	-- 0/1 Heart of Kuruk
+											provider = { "i", 115476 },	-- Heart of Kuruk
+											coord = { 46.6, 52.4, DRAENOR_SHADOWMOON_VALLEY },
+											cr = 85271,	-- Kuruk the Ancient
+										}),
+										objective(2, {	-- 0/1 Trunk of Autuk
+											provider = { "i", 115477 },	-- Trunk of Autuk
+											coord = { 81.0, 57.4, DRAENOR_NAGRAND },
+											cr = 85274,	-- Autuk the Ancient
+										}),
+										objective(3, {	-- 0/1 Twig of Loruk
+											provider = { "i", 115478 },	-- Twig of Loruk
+											coord = { 63.0, 35.0, GORGROND },
+											cr = 85272,	-- Loruk the Ancient
+										}),
+										objective(4, {	-- 0/1 Roots of Hanuk
+											provider = { "i", 115480 },	-- Roots of Hanuk
+											coord = { 52.8, 55.6, SPIRES_OF_ARAK },
+											cr = 85273,	-- Hanuk the Ancient
+										}),
+										i(115506),	-- Treessassin's Guise (TOY!)
+									},
 								}),
 							},
 						}),

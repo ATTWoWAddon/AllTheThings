@@ -112,7 +112,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				lvl = 50,
 			})),
 			q(522, {	-- Assassin's Contract
-				provider = { "i", 3668 },	-- Assassin's Contract
+				qs = 3668,	-- Assassin's Contract (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
@@ -305,8 +305,8 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 					{ "o", 1738 },	-- Syndicate Documents
 					{ "o", 1739 },	-- Syndicate Documents
 					{ "o", 1740 },	-- Syndicate Documents
-					{ "i", 3521 },	-- Cleverly Encrypted Letter
 				},
+				qi = 3521,	-- Cleverly Encrypted Letter (PQI!)
 				coord = { 58.3, 68.0, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { HILLSBRAD_FOOTHILLS },
@@ -318,8 +318,8 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 					{ "o", 1738 },	-- Syndicate Documents
 					{ "o", 1739 },	-- Syndicate Documents
 					{ "o", 1740 },	-- Syndicate Documents
-					{ "i", 3718 },	-- Foreboding Plans
 				},
+				qi = 3718,	-- Foreboding Plans (PQI!)
 				coord = { 58.3, 68.0, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { HILLSBRAD_FOOTHILLS },
@@ -620,10 +620,8 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				},
 			}),
 			q(551, {	-- The Ensorcelled Parchment
-				providers = {
-					{ "i", 3706 },	-- Ensorcelled Parchment
-					{ "o", 1765 },	-- Worn Wooden Chest
-				},
+				provider = { "o", 1765 },	-- Worn Wooden Chest
+				qi = 3706,	-- Ensorcelled Parchment (PQI!)
 				coord = { 39.2, 14.8, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { HILLSBRAD_FOOTHILLS },
@@ -632,13 +630,16 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 			}),
 			q(6681, {	-- The Manor, Ravenholdt
 				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
-				providers = {
-					{ "i", 17125 },	-- Seal of Ravenholdt
-					{ "i", 17126 },	-- Seal of Ravenholdt
-				},
+				qs = 17126,	-- Seal of Ravenholdt (QS!)
+				qi = 17125,	-- Seal of Ravenholdt (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				classes = { ROGUE },
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Rite of Cunning
+						provider = { "i", 17125 },	-- Seal of Ravenholdt
+					}),
+				},
 			}),
 			q(1713, {	-- The Summoning
 				sourceQuest = 1712,	-- Cyclonian

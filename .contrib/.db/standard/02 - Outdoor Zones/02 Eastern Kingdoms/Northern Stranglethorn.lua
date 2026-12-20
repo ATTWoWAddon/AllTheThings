@@ -130,6 +130,12 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Steven Lisbane
+								provider = { "n", 63194 },	-- Steven Lisbane <Master Pet Tamer>
+								coord = { 46.0, 40.4, NORTHERN_STRANGLETHORN },
+							}),
+						},
 					}),
 				},
 			}),
@@ -182,10 +188,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26325, {	-- A Nose for This Sort of Thing (H)
 				sourceQuest = 26323,	-- Favored Skull
-				providers = {
-					{ "o", 2076 },	-- Bubbling Cauldron
-					{ "i", 58165 },	-- Lashtail Raptor Egg Fragment
-				},
+				provider = { "o", 2076 },	-- Bubbling Cauldron
+				qi = 58165,	-- Lashtail Raptor Egg Fragment (PQI!)
 				coord = { 38.5, 48.7, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1177,13 +1181,14 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26407, {	-- Mosh'Ogg Handiwork
 				description = "Typically drops during |cFFFFD700The Defense of Grom'gol: Ogre Oppression|r.",
-				provider = { "i", 58491 },	-- Disfigured Mosh'Ogg Hand
+				qs = 58491,	-- Disfigured Mosh'Ogg Hand (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = {
 					1142,	-- Mosh'Ogg Brute
 					1144,	-- Mosh'Ogg Witch Doctor
 				},
+				qi = 58492,	-- Disfigured Mosh'Ogg Hand (PQI!)
 			}),
 			q(26300, {	-- Nezzliok Will Know
 				sourceQuest = 26299,	-- Headhunting
@@ -1623,10 +1628,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26332, {	-- Skullsplitter Mojo
 				sourceQuest = 26330,	-- Who's a Big Troll?
-				providers = {
-					{ "o", 2076 },	-- Bubbling Cauldron
-					{ "i", 58165 },	-- Lashtail Raptor Egg Fragment
-				},
+				provider = { "o", 2076 },	-- Bubbling Cauldron
+				qi = 58165,	-- Lashtail Raptor Egg Fragment (PQI!)
 				coord = { 38.5, 48.7, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2304,10 +2307,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(328, {	-- The Hidden Key
 				sourceQuest = 200,	-- Bookie Herod
-				providers = {
-					{ "o", 287 },	-- Bookie Herod's Records
-					{ "i", 2719 },	-- Small Brass Key
-				},
+				provider = { "o", 287 },	-- Bookie Herod's Records
+				qi = 2719,	-- Small Brass Key (PQI!)
 				coord = { 43.7, 9.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2470,10 +2471,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(329, {	-- The Spy Revealed!
 				sourceQuest = 328,	-- The Hidden Key
-				providers = {
-					{ "o", 288 },	-- Bookie Herod's Strongbox
-					{ "i", 2720 },	-- Muddy Note
-				},
+				provider = { "o", 288 },	-- Bookie Herod's Strongbox
+				qi = 2720,	-- Muddy Note (PQI!)
 				coord = { 32.2, 27.8, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2727,10 +2726,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26330, {	-- Who's a Big Troll
 				sourceQuest = 26325,	-- A Nose for This Sort of Thing
-				providers = {
-					{ "o", 2076 },	-- Bubbling Cauldron
-					{ "i", 58165 },	-- Lashtail Raptor Egg Fragment
-				},
+				provider = { "o", 2076 },	-- Bubbling Cauldron
+				qi = 58165,	-- Lashtail Raptor Egg Fragment (PQI!)
 				coord = { 38.5, 48.7, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,

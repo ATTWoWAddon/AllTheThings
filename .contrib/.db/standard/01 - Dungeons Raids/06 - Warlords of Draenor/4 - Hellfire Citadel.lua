@@ -440,7 +440,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 							"questID", 39505,	-- The Fel Spire (Mythic)
 						},
 						DisablePartySync = true,
-						qi = 128419,	-- Fel Essence (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Fel Essence
+								provider = { "i", 128419 },	-- Fel Essence
+							}),
+						},
 					}),
 					q(39499, {	-- Well of Souls (Normal)
 						description = "Finishing this quest will grant you immediate access to the Upper Citadel on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
@@ -450,7 +454,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 							"questID", 39501,	-- Well of Souls (Mythic)
 						},
 						DisablePartySync = true,
-						qi = 128416,	-- Soul Remnant (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Soul Remnant
+								provider = { "i", 128416 },	-- Soul Remnant
+							}),
+						},
 					}),
 				}),
 				n(ZONE_DROPS, {
@@ -938,11 +946,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						timeline = { REMOVED_7_0_3 },
 						lvl = 100,
 						groups = {
+							objective(1, {	-- 0/1 Accompany Malfurion to Lake Elune'ara
+								provider = { "n", 102553 },	-- Malfurion Stormrage
+								coord = { 36.4, 41.6, MOONGLADE },
+							}),
 							i(128422),	-- Grove Warden (MOUNT!)
 						},
 					}),
 					q(40904, {	-- Shadow of the Defiler
-						provider = { "i", 133762 },	-- Remnant of Chaos
+						qs = 133762,	-- Remnant of Chaos (QS!)
 						timeline = { REMOVED_7_0_3 },
 						maps = { MOONGLADE },
 					}),
@@ -952,14 +964,22 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						qg = 95659,	-- Archmage Khadgar
 						lockCriteria = { 1, "questID", 39505 },	-- The Fel Spire (Mythic)
 						DisablePartySync = true,
-						qi = 128420,	-- Fel Essence (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Fel Essence
+								provider = { "i", 128420 },	-- Fel Essence
+							}),
+						},
 					}),
 					q(39500, {	-- Well of Souls (Heroic)
 						description = "Finishing this quest will grant you immediate access to the Upper Citadel on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						qg = 95659,	-- Archmage Khadgar
 						lockCriteria = { 1, "questID", 39501 },	-- Well of Souls (Mythic)
 						DisablePartySync = true,
-						qi = 128417,	-- Soul Remnant (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Soul Remnant
+								provider = { "i", 128417 },	-- Soul Remnant
+							}),
+						},
 					}),
 				}),
 				n(ZONE_DROPS, {
@@ -1448,12 +1468,20 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						description = "Finishing this quest will grant you immediate access to the Destructor's Rise on Mythic difficulty each week.",
 						sourceQuests = { 39501 },	-- Well of Souls (Mythic)
 						qg = 95659,	-- Archmage Khadgar
-						qi = 128421,	-- Fel Essence (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Fel Essence
+								provider = { "i", 128421 },	-- Fel Essence
+							}),
+						},
 					}),
 					q(39501, {	-- Well of Souls (Mythic)
 						description = "Finishing this quest will grant you immediate access to the Upper Citadel on Mythic difficulty each week.",
 						qg = 95659,	-- Archmage Khadgar
-						qi = 128418,	-- Soul Remnant (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Soul Remnant
+								provider = { "i", 128418 },	-- Soul Remnant
+							}),
+						},
 					}),
 				}),
 				n(ZONE_DROPS, {

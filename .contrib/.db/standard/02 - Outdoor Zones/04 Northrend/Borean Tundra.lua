@@ -359,6 +359,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25381,	-- Bloodmage Laurith
 					coord = { 52.0, 52.5, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Bloodspore Flower Used
+							provider = { "i", 34978 },	-- Pollinated Bloodspore Flower
+						}),
+					},
 				}),
 				q(11727, {	-- A Time for Heroes
 					sourceQuest = 11672,	-- Enlistment Day
@@ -384,6 +389,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11587,	-- Prison Break
 					qg = 25262,	-- Librarian Donathan
 					coord = { 45.2, 33.3, BOREAN_TUNDRA },
+					qi = 34691,	-- Arcane Binder (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Captured Beryl Sorcerer
+							provider = { "n", 25474 },	-- Captured Beryl Sorcerer
+						}),
+					},
 				}),
 				q(13413, {	-- Aces High!
 					sourceQuest = 13412,	-- Corastrasza
@@ -485,6 +496,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25376,	-- Imperean
 					coord = { 46.5, 9.3, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Simmer has submitted
+							provider = { "n", 25416 },	-- Simmer
+							coord = { 50.8, 15.2, BOREAN_TUNDRA },
+						}),
+						objective(2, {	-- 0/1 Churn has submitted
+							provider = { "n", 25418 },	-- Churn
+							coord = { 45.8, 12.8, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				q(11690, {	-- Bring 'Em Back Alive
 					sourceQuest = 11688,	-- Damned Filthy Swine
@@ -492,6 +513,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 37.9, 52.3, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/8 Kodo rescued
+							provider = { "i", 34954 },	-- Torp's Kodo Snaffle
+						}),
 						i(36885),	-- Marshwalker Chestpiece
 						i(36887),	-- Mightstone Pauldrons
 						i(36884),	-- Transborean Cover
@@ -566,6 +590,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25809,	-- Archdruid Lathorius
 					coord = { 57.1, 44.3, BOREAN_TUNDRA },
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/15 Nesingwary Lackey Ear
+							provider = { "i", 35188 },	-- Nesingwary Lackey Ear
+						}),
+					},
 				}),
 				q(11692, {	-- Check in With Bixie
 					sourceQuest = 11710,	-- What's the Matter with the Transmatter?
@@ -636,6 +665,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25379,	-- Warden Nork Bloodfrenzy
 					coord = { 43.7, 54.4, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Alliance Deserter Delivered
+							provider = { "i", 34971 },	-- Warsong Flare Gun
+						}),
+					},
 				}),
 				q(11932, {	-- Cowards and Fools
 					sourceQuest = 11604,	-- A Deserter
@@ -714,6 +748,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 77.3, 36.8, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Mechazod's Head
+							provider = { "i", 35486 },	-- Mechazod's Head
+							coord = { 64.4, 23.4, BOREAN_TUNDRA },
+							cr = 25834,	-- Gearmaster Mechazod
+						}),
 						i(37522),	-- Earthborn Greaves
 						i(37547),	-- Fireborn Warhammer
 						i(37537),	-- Stave of the Spiritcaller
@@ -726,7 +765,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25780,	-- Abner Fizzletorque
 					coord = { 57.0, 20.1, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 34981,	-- Shake-n-Quake 5000 Control Unit (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Lord Kryxix slain
+							provider = { "n", 25629 },	-- Lord Kryxix
+						}),
+						objective(2, {	-- 0/1 Deploy the Shake-n-Quake 5000
+							provider = { "n", 25794 },	-- Shake-n-Quake 5000
+							coord = { 70.0, 36.4, BOREAN_TUNDRA },
+						}),
 						i(37516),	-- Chilled Greaves
 						i(37437),	-- Plainhunter's Chestpiece
 						i(37375),	-- Rhinohide Gloves
@@ -764,6 +811,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26117,	-- Raelorasz
 					coord = { 33.3, 34.5, BOREAN_TUNDRA },
 					groups = {
+						objective(1, {	-- 0/1 Captured Nexus Drake
+							provider = { "i", 35506 },	-- Raelorasz's Spear
+						}),
 						i(37382),	-- Charred Drakehide Belt
 						i(37435),	-- Flame-Infused Bindings
 						i(37513),	-- Helm of the Crimson Drakonid
@@ -776,17 +826,46 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 33.3, 34.5, BOREAN_TUNDRA },
 					maxReputation = { FACTION_THE_WYRMREST_ACCORD, EXALTED },
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Captured Nexus Drake
+							provider = { "i", 35506 },	-- Raelorasz's Spear
+						}),
+					},
 				}),
 				q(11866, {	-- Ears of Our Enemies
 					sourceQuest = 11864,	-- A Mission Statement
 					qg = 25809,	-- Archdruid Lathorius
 					coord = { 57.1, 44.3, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/15 Nesingwary Lackey Ear
+							provider = { "i", 35188 },	-- Nesingwary Lackey Ear
+							crs = {
+								24613,	-- Mammoth Calf
+								24614,	-- Wooly Mammoth
+								24637,	-- Great Reef Shark
+								25680,	-- Marsh Caribou
+								25800,	-- Clam Master K
+								25806,	-- Loot Crazed Poacher
+								25836,	-- Loot Crazed Diver
+								25839,	-- Northsea Mercenary
+								25843,	-- Northsea Thug
+								25880,	-- Minion of Kaw
+								25979,	-- Loot Crazed Hunter
+								208182,	-- Crazed Looter
+							},
+						}),
+					},
 				}),
 				q(11795, {	-- Emergency Protocol: Section 8.2, Paragraph C
 					sourceQuest = 11728,	-- Lupus Pupus
 					qg = 25807,	-- Iggy "Tailspin" Cogtoggle
 					coord = { 61.6, 35.7, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Fizzcrank Pilot's Insignia
+							provider = { "i", 35126 },	-- Fizzcrank Pilot's Insignia
+						}),
+					},
 				}),
 				q(11796, {	-- Emergency Protocol: Section 8.2, Paragraph D
 					sourceQuest = 11795,	-- Emergency Protocol: Section 8.2, Paragraph C
@@ -798,6 +877,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25984,	-- Crashed Recon Pilot
 					coord = { 64.0, 35.7, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					qi = 35276,	-- Gnomish Emergency Toolkit (PQI!)
 				}),
 				q(11792, {	-- Enemies of the Light
 					sourceQuest = 11791,	-- Notify Arlos
@@ -918,6 +998,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 34.5, 46.4, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Varidus the Flenser slain
+							provider = { "n", 25618 },	-- Varidus the Flenser <Cult of the Damned>
+							coord = { 35.0, 46.2, BOREAN_TUNDRA },
+						}),
 						i(37475),	-- Benign Crusader's Plate
 						i(37277),	-- Ermine Ruff Cloak
 						i(37545),	-- Graven Shoveltusk Pendant
@@ -940,12 +1024,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25780,	-- Abner Fizzletorque
 					coord = { 57.0, 20.1, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Barrels of Oil Collected
+							provider = { "i", 34975 },	-- Portable Oil Collector
+						}),
+					},
 				}),
 				q(11793, {	-- Further Investigation
 					sourceQuest = 11792,	-- Enemies of the Light
 					qg = 25285,	-- Harbinger Vurenn
 					coord = { 56.6, 72.4, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 35122,	-- Cultist Communique (PQI!)
 				}),
 				q(11619, {	-- Gamel the Cruel
 					sourceQuest = 11613,	-- Karuk's Oath
@@ -1070,6 +1160,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 58.1, 18.3, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Crafty's Blaster Tested
+							provider = { "i", 34812 },	-- Crafty's Ultra-Advanced Proto-Typical Shortening Blaster
+						}),
 						i(37388),	-- Reinforced Elastic Band
 						i(37428),	-- Ring-Ridden Wrist Protectors
 						i(37526),	-- Thin Dexterity Enhancing Tube
@@ -1080,6 +1173,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11612,	-- Reclaiming the Quarry
 					qg = 25292,	-- Etaruk
 					coord = { 54.2, 36.1, BOREAN_TUNDRA },
+					groups = {
+						objective(4, {	-- 0/3 Gnomish Grenade
+							provider = { "i", 34772 },	-- Gnomish Grenade
+							crs = {
+								25353,	-- Beryl Treasure Hunter
+								25355,	-- Beryl Hound
+								25449,	-- Beryl Reclaimer
+							},
+						}),
+					},
 				}),
 				q(11869, {	-- Happy as a Clam
 					sourceQuest = 11864,	-- A Mission Statement
@@ -1152,6 +1255,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11864,	-- A Mission Statement
 					qg = 25809,	-- Archdruid Lathorius
 					coord = { 57.1, 44.3, BOREAN_TUNDRA },
+					qi = 35228,	-- D.E.H.T.A. Trap Smasher (PQI!)
+					groups = {
+						objective(1, {	-- 0/8 Mammoth Calf Freed
+							provider = { "n", 25850 },	-- Trapped Mammoth Calf
+							coord = { 56.4, 37.8, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				heroscall(q(28709, {	-- Hero's Call: Borean Tundra! [7.3.5+] / Hero's Call: Northrend!
 					timeline = { ADDED_4_0_3 },
@@ -1234,6 +1344,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 58.1, 18.3, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Warsong Banner Planted in Magmothregar
+							provider = { "i", 34871 },	-- Crafty's Sack
+						}),
+						objective(2, {	-- 0/1 Warsong Orc Disguise
+							provider = { "i", 34870 },	-- Warsong Orc Disguise
+						}),
 						i(37054),	-- Frostbiter
 						i(37231),	-- Frostspeaker Collar
 						i(37073),	-- Hungering Greatstaff
@@ -1261,10 +1377,29 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25477,	-- Crafty Wobblesprocket
 					coord = { 58.1, 18.3, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 34801,	-- Crafty's Shopping List (PQI!)
 					groups = {
-						o(187697, {	-- Crafty's Tools
+						objective(1, {	-- 0/1 Crafty's Tools
+							providers = {
+								{ "i", 34802 },	-- Crafty's Tools
+								{ "o", 187697 },	-- Crafty's Tools
+							},
 							coord = { 64.5, 23.1, BOREAN_TUNDRA },
-							groups = { i(34802) },	-- Crafty's Tools (QI!)
+						}),
+						objective(2, {	-- 0/1 Overcharged Capacitor
+							provider = { "i", 39682 },	-- Overcharged Capacitor
+							crs = {
+								33113,	-- Flame Leviathan
+								33293,	-- XT-002 Deconstructor
+								33432,	-- Leviathan Mk II
+							},
+						}),
+						objective(3, {	-- 0/1 A Handful of Rocknar's Grit
+							provider = { "i", 34804 },	-- A Handful of Rocknar's Grit
+							crs = {
+								25514,	-- Rocknar
+								26202,	-- Ziggurat Defender
+							},
 						}),
 					},
 				}),
@@ -1273,6 +1408,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25425,	-- Farseer Grimwalker's Spirit
 					coord = { 56.1, 9.1, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Farseer Grimwalker set free
+							provider = { "n", 25425 },	-- Farseer Grimwalker's Spirit
+							coord = { 56.2, 9.0, BOREAN_TUNDRA },
+						}),
+						objective(2, {	-- 0/1 Kaganishu's Fetish
+							provider = { "i", 34781 },	-- Kaganishu's Fetish
+							crs = {
+								25427,	-- Kaganishu
+								25428,	-- Magmoth Shaman
+							},
+						}),
+					},
 				}),
 				q(11613, {	-- Karuk's Oath
 					sourceQuests = {
@@ -1381,7 +1529,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11609,	-- Picking Up the Pieces
 					provider = { "o", 187565 },	-- Elder Atkanok
 					coord = { 54.6, 35.7, BOREAN_TUNDRA },
+					qi = 34715,	-- Tuskarr Ritual Object (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Elder Kesuk's ceremony completed
+							provider = { "n", 25397 },	-- Elder Kesuk
+							coord = { 50.8, 32.4, BOREAN_TUNDRA },
+						}),
+						objective(2, {	-- 0/1 Elder Sagani's ceremony completed
+							provider = { "n", 25398 },	-- Elder Sagani
+							coord = { 52.8, 34.0, BOREAN_TUNDRA },
+						}),
+						objective(3, {	-- 0/1 Elder Takret's ceremony completed
+							provider = { "n", 25399 },	-- Elder Takret
+							coord = { 52.2, 31.2, BOREAN_TUNDRA },
+						}),
 						i(37514),	-- Freed Shackles
 						i(37548),	-- Iceflow Collar
 						i(37227),	-- Seafarer Mantle
@@ -1395,6 +1556,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 25197,	-- King Mrgl-Mrgl
 					coord = { 43.5, 13.9, BOREAN_TUNDRA },
+					qi = 34598,	-- The King's Empty Conch (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 The King's Filled Conch
+							provider = { "i", 34623 },	-- The King's Filled Conch
+						}),
+					},
 				}),
 				q(11788, {	-- Lefty Loosey, Righty Tighty
 					sourceQuest = 11712,	-- Re-Cursive
@@ -1426,6 +1593,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25849,	-- Fezzix Geartwist
 					coord = { 77.4, 36.9, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					qi = 35272,	-- Jenny's Whistle (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Return Jenny to safety without losing cargo
+							provider = { "n", 25969 },	-- Jenny <Fezzix's Pack Mule>
+						}),
+					},
 				}),
 				q(11601, {	-- Lost and Found
 					sourceQuest = 11600,	-- The Late William Allerton
@@ -1457,6 +1630,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					provider = { "o", 187905 },	-- Massive Glowing Egg
 					coord = { 48.5, 59.0, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					qi = 34982,	-- Massive Glowing Egg (PQI!)
 				}),
 				q(11730, {	-- Master and Servant
 					sourceQuest = 11729,	-- The Ultrasonic Screwdriver
@@ -1464,6 +1638,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 58.1, 18.3, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/15 Robots reprogrammed
+							provider = { "i", 35116 },	-- The Ultrasonic Screwdriver
+						}),
 						i(37479),	-- Amberplate Legguards
 						i(37270),	-- Layered Frost Robes
 						i(37353),	-- Reinforced Caribou-Hide Helm
@@ -1475,20 +1652,43 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25982,	-- Sage Earth and Sky
 					coord = { 77.2, 38.4, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Storm mastered
+							provider = { "n", 26045 },	-- Storm Tempest
+							coord = { 77.0, 38.6, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				q(11676, {	-- Merciful Freedom
 					sourceQuest = 11618,
 					qg = 25438,	-- Shadowstalker Canarius
 					coord = { 37.9, 52.5, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
-					groups = { i(34908) },	-- Scourge Cage Key (QI!)
+					groups = {
+						objective(1, {	-- 0/5 Scourge Prisoner Freed
+							provider = { "n", 25610 },	-- Scourge Prisoner
+							coord = { 36.6, 53.0, BOREAN_TUNDRA },
+						}),
+						objective(2, {	-- 0/5 Scourge Cage Key
+							provider = { "i", 34908 },	-- Scourge Cage Key
+							crs = {
+								25600,	-- Unliving Swine
+								25609,	-- En'kilah Necrolord <Cult of the Damned>
+								25611,	-- Warsong Aberration
+								25655,	-- Bane <Minion of Varidus>
+							},
+						}),
+					},
 				}),
 				q(11616, {	-- Message to Hellscream
 					sourceQuest = 11615,	-- Nerub'ar Secrets
 					qg = 25394,	-- Shadowstalker Barthus
 					coord = { 43.2, 55.0, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
-					groups = { i(11616) },	-- Barthus' Note (QI!)
+					qi = 34720,	-- Barthus' Note (PQI!)
+					groups = {
+						i(11616),	-- Barthus' Note (QI!)
+					},
 				}),
 				q(11698, {	-- Might As Well Wipe Out the Scourge
 					sourceQuest = 11694,	-- There's Something Going On In Those Caves
@@ -1535,17 +1735,30 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(11576, {	-- Monitoring the Rift: Cleftcliff Anomaly
 					qg = 25291,	-- Librarian Garren
 					coord = { 44.9, 33.3, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/1 Cleftcliff Anomaly Reading Taken
+							provider = { "i", 34669 },	-- Arcanometer
+						}),
+					},
 				}),
 				q(11582, {	-- Monitoring the Rift: Sundered Chasm
 					sourceQuest = 11576,	-- Monitoring the Rift: Cleftcliff Anomaly
 					qg = 25291,	-- Librarian Garren
 					coord = { 44.9, 33.3, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/1 Sundered Chasm Reading Taken
+							provider = { "i", 34669 },	-- Arcanometer
+						}),
+					},
 				}),
 				q(12728, {	-- Monitoring the Rift: Winterfin Cavern
 					sourceQuest = 11582,	-- Monitoring the Rift: Sundered Chasm
 					qg = 25291,	-- Librarian Garren
 					coord = { 44.9, 33.3, BOREAN_TUNDRA },
 					groups = {
+						objective(1, {	-- 0/1 Winterfin Cavern Reading Taken
+							provider = { "i", 34669 },	-- Arcanometer
+						}),
 						i(37282),	-- Cavernous Gauntlets
 						i(37471),	-- Girdle of Ripped Space
 						i(37320),	-- Spaulders of Echoing Truth
@@ -1572,6 +1785,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(11967, {	-- Mustering the Reds
 					sourceQuest = 11957,	-- Saragosa's End
 					qg = 26206,	-- Keristrasza
+					groups = {
+						objective(1, {	-- 0/1 Augmented Arcane Prison
+							provider = { "i", 35671 },	-- Augmented Arcane Prison
+						}),
+					},
 				}),
 				q(11884, {	-- Nedar, Lord of Rhinos...
 					sourceQuest = 11864,	-- A Mission Statement
@@ -1595,7 +1813,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25328,	-- Shadowstalker Luther
 					coord = { 40.0, 52.0, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
-					groups = { i(34719) },	-- Luther's Journal (QI!)
+					qi = 34719,	-- Luther's Journal (PQI!)
 				}),
 				q(11647, {	-- Neutralizing the Cauldrons
 					sourceQuest = 11633,	-- Blending In
@@ -1627,6 +1845,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 57.93, 71.54, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/4 Chilled Meat
+							provider = { "i", 43013 },	-- Chilled Meat
+						}),
 						recipe(57421),	-- Northern Stew
 					},
 				}),
@@ -1635,6 +1856,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 42.0, 54.1, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/4 Chilled Meat
+							provider = { "i", 43013 },	-- Chilled Meat
+						}),
 						recipe(57421),	-- Northern Stew
 					},
 				}),
@@ -1704,6 +1928,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25197,	-- King Mrgl-Mrgl
 					coord = { 43.4, 13.9, BOREAN_TUNDRA },
 					groups = {
+						objective(1, {	-- 0/20 Winterfin Tadpole rescued
+							provider = { "n", 25201 },	-- Winterfin Tadpole
+							coord = { 40.6, 17.4, BOREAN_TUNDRA },
+						}),
 						i(37034),	-- Lobstrock Slicer
 						i(37527),	-- Shimmering Band
 						i(37508),	-- Sinking Pauldrons
@@ -1715,6 +1943,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26083,	-- Gerald Green
 					coord = { 58.2, 62.8, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 35706,	-- Crate of Farshire Ore (PQI!)
 				}),
 				q(11661, {	-- Orabus the Helmsman
 					sourceQuest = 11660,	-- Horn of the Ancient Mariner
@@ -1737,6 +1966,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 77.4, 36.9, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Steam Cured Hide
+							provider = { "i", 35289 },	-- Steam Cured Hide
+						}),
+						objective(2, {	-- 0/5 Uncured Caribou Hide
+							provider = { "i", 35288 },	-- Uncured Caribou Hide
+							crs = {
+								25680,	-- Marsh Caribou
+								25686,	-- Gorloc Gibberer
+								25687,	-- Gorloc Steam Belcher
+								25750,	-- Oil-soaked Caribou
+								25806,	-- Loot Crazed Poacher
+							},
+						}),
 						i(37388),	-- Reinforced Elastic Band
 						i(37428),	-- Ring-Ridden Wrist Protectors
 						i(37526),	-- Thin Dexterity Enhancing Tube
@@ -1851,15 +2093,40 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					qg = 25262,	-- Librarian Donathan
 					coord = { 45.2, 33.3, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/1 Arcane Prisoners Rescued
+							providers = {
+								{ "n", 25318 },	-- Arcane Prisoner
+								{ "n", 25320 },	-- Arcane Prisoner
+							},
+							coord = { 42.6, 36.8, BOREAN_TUNDRA },
+						}),
+						objective(2, {	-- 0/1 Beryl Prison Key
+							provider = { "i", 34688 },	-- Beryl Prison Key
+							crs = {
+								25316,	-- Beryl Sorcerer
+								25585,	-- Beryl Mage Hunter
+							},
+						}),
+					},
 				}),
 				q(11594, {	-- Put Them to Rest
 					sourceQuest = 11591,	-- Report to Steeljaw's Caravan
 					qg = 25336,	-- Grunt Ragefist
 					coord = { 48.3, 19.3, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/20 Taunka spirits laid to rest
+							providers = {
+								{ "n", 25350 },	-- Risen Longrunner
+								{ "n", 25351 },	-- Ghostly Sage
+							},
+							coord = { 48.4, 23.6, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				q(11941, {	-- Puzzling...
-					provider = { "i", 35648 },	-- Scintillating Fragment
+					qs = 35648,	-- Scintillating Fragment (QS!)
 					crs = { 25719 },	-- Coldarra Spellbinder
 				}),
 				q(11697, {	-- Rats, Tinky Went into the Necropolis!
@@ -1873,7 +2140,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25747,	-- Jinky Wingnut
 					coord = { 57.4, 18.7, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 34973,	-- Re-Cursive Transmatter Injection (PQI!)
 					groups = {
+						objective(1, {	-- 0/6 Fizzcrank Gnome cursed & ported
+							provider = { "n", 25773 },	-- Fizzcrank Survivor
+						}),
 						i(37517),	-- Chilled Pauldrons
 						i(37234),	-- Layered Frost Hood
 						i(37356),	-- Rhinohide Wristwraps
@@ -1925,6 +2196,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11671,	-- A Race Against Time
 					qg = 25262,	-- Librarian Donathan
 					coord = { 45.2, 33.3, BOREAN_TUNDRA },
+					qi = 34909,	-- Salrand's Broken Key (PQI!)
 				}),
 				q(11618, {	-- Reinforcements Incoming...
 					sourceQuest = 11616,	-- Message to Hellscream
@@ -1943,7 +2215,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26084,	-- Jeremiah Hawning
 					coord = { 58.1, 62.9, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 35943,	-- Jeremiah's Tools (PQI!)
 					groups = {
+						objective(1, {	-- 0/5 Harvest Collector Rewired
+							provider = { "n", 25993 },	-- Converted Collector
+						}),
 						i(37403),	-- Marshwalker Boots
 						i(37482),	-- Mightstone Legplates
 						i(37206),	-- Weathered Worker Cloak
@@ -1992,6 +2268,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25376,	-- Imperean
 					coord = { 46.5, 9.3, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					qi = 34778,	-- Imperean's Primal (PQI!)
 				}),
 				q(11689, {	-- Return with the Bad News
 					sourceQuest = 11687,	-- The Doctor and the Lich-Lord
@@ -2065,11 +2342,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25780,	-- Abner Fizzletorque
 					coord = { 57.0, 20.1, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 34920,	-- Map of the Geyser Fields (PQI!)
 				}),
 				q(11684, {	-- Scouting the Sinkholes (H)
 					qg = 24702,	-- Greatfather Mahan
 					coord = { 77.0, 37.8, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					qi = 34920,	-- Map of the Geyser Fields (PQI!)
 				}),
 				q(11910, {	-- Secrets of the Ancients
 					qg = 25314,	-- Archmage Berinand
@@ -2104,6 +2383,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25516,	-- Snow Tracker Grumm
 					coord = { 87.5, 19.9, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Blood Globes Shattered
+							provider = { "n", 25534 },	-- En'kilah Blood Globe
+							coord = { 88.0, 21.0, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				q(11628, {	-- Shrouds of the Scourge
 					sourceQuest = 11894,	-- Patching Up
@@ -2122,17 +2407,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25602,	-- Greatmother Taiga
 					coord = { 77.3, 36.8, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					qi = 35401,	-- The Greatmother's Soulcatcher (PQI!)
+					groups = {
+						objective(1, {	-- 0/10 Gnome soul captured
+							provider = { "n", 26096 },	-- Gnome Soul
+						}),
+					},
 				}),
 				q(11961, {	-- Spirits Watch Over Us
 					sourceQuest = 11950,	-- Muahit's Wisdom
 					qg = 26218,	-- Elder Muahit
 					coord = { 67.2, 54.8, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/1 Issliruk's Totem
+							provider = { "i", 35701 },	-- Issliruk's Totem
+						}),
+					},
 				}),
 				q(11969, {	-- Springing the Trap
 					sourceQuest = 11967,	-- Mustering the Reds
 					qg = 26117,	-- Raelorasz
 					coord = { 33.3, 34.5, BOREAN_TUNDRA },
 					groups = {
+						objective(1, {	-- 0/1 Malygos Lured
+							provider = { "i", 44950 },	-- Raelorasz' Spark
+						}),
 						i(37080),	-- Crimson Will
 						i(37076),	-- Fiery Prod
 						i(37078),	-- Rod of the Crimson Keeper
@@ -2147,6 +2446,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 74.6, 23.6, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Plague Cauldron neutralized
+							provider = { "i", 34913 },	-- Highmesa's Cleansing Seeds
+						}),
 						i(37507),	-- Chilled Shoulderplates
 						i(37427),	-- Plainhunter's Waistband
 						i(37391),	-- Rhinohide Mask
@@ -2224,6 +2526,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 58.2, 62.7, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/8 Farshire Grain burnt
+							provider = { "i", 35491 },	-- Wendy's Torch
+						}),
 						i(37481),	-- Chestguard of Salved Wounds
 						i(37404),	-- Floodplain Cover
 						i(37524),	-- Scout's Signet Ring
@@ -2240,6 +2545,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 42.0, 56.1, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 Warsong Peon Freed
+							provider = { "n", 25270 },	-- Warsong Peon
+							coord = { 42.6, 58.4, BOREAN_TUNDRA },
+						}),
 						i(37403),	-- Marshwalker Boots
 						i(37482),	-- Mightstone Legplates
 						i(37206),	-- Weathered Worker Cloak
@@ -2312,6 +2621,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11646,	-- The Borean Inquisition
 					qg = 25480,	-- Librarian Normantis
 					coord = { 46.3, 32.8, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/1 Prisoner Interrogated
+							provider = { "i", 34811 },	-- Neural Needler
+						}),
+					},
 				}),
 				q(11892, {	-- The Assassination of Harold Lane
 					sourceQuests = {
@@ -2390,6 +2704,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 75.5, 35.7, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Lord Kryxix slain
+							provider = { "n", 25629 },	-- Lord Kryxix
+						}),
+						objective(2, {	-- 0/1 Nerubian tunnels collapsed
+							provider = { "i", 34968 },	-- The Horn of Elemental Fury
+						}),
 						i(37516),	-- Chilled Greaves
 						i(37437),	-- Plainhunter's Chestpiece
 						i(37375),	-- Rhinohide Gloves
@@ -2466,6 +2786,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 57.4, 18.7, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Mechazod's Head
+							provider = { "i", 35486 },	-- Mechazod's Head
+							coord = { 64.4, 23.4, BOREAN_TUNDRA },
+							cr = 25834,	-- Gearmaster Mechazod
+						}),
 						i(37442),	-- Chilled Mail Boots
 						i(37530),	-- Icy Ripper Fang
 						i(37274),	-- Mender's Cover
@@ -2487,11 +2812,34 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(11605, {	-- The Honored Ancestors
 					provider = { "o", 187565 },	-- Elder Atkanok
 					coord = { 54.6, 35.7, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/1 Elder Kesuk identified
+							provider = { "o", 187662 },	-- "Elder Kesuk"
+							coord = { 50.9, 32.4, BOREAN_TUNDRA },
+						}),
+						objective(2, {	-- 0/1 Elder Sagani identified
+							provider = { "o", 187663 },	-- "Elder Sagani"
+							coord = { 52.9, 34.0, BOREAN_TUNDRA },
+						}),
+						objective(3, {	-- 0/1 Elder Takret identified
+							provider = { "o", 187664 },	-- "Elder Takret"
+							coord = { 52.3, 31.2, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				q(11593, {	-- The Honored Dead
 					qg = 25336,	-- Grunt Ragefist
 					coord = { 48.3, 19.3, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Fallen Caravan Guards & Workers Torched
+							providers = {
+								{ "n", 25342 },	-- Dead Caravan Guard <Warsong Offensive>
+								{ "n", 25343 },	-- Dead Caravan Worker <Warsong Offensive>
+							},
+							coord = { 48.6, 23.8, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				q(11695, {	-- The Horn of Elemental Fury
 					sourceQuest = 11685,	-- The Heart of the Elements
@@ -2545,6 +2893,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25385,	-- William Allerton
 					coord = { 56.0, 55.4, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
+					qi = 34695,	-- Enlistment Card (PQI!)
 					groups = {
 						i(37483),	-- Seabone Heaume
 						i(37207),	-- Seafarer Boots
@@ -2562,6 +2911,24 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11605,	-- The Honored Ancestors
 					provider = { "o", 187565 },	-- Elder Atkanok
 					coord = { 54.6, 35.7, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/3 Kaskala Craftsman spirits freed
+							provider = { "n", 25321 },	-- Kaskala Craftsman
+							coord = { 52.8, 33.8, BOREAN_TUNDRA },
+						}),
+						objective(2, {	-- 0/3 Kaskala Shaman spirits freed
+							provider = { "n", 25322 },	-- Kaskala Shaman
+							coord = { 51.4, 31.4, BOREAN_TUNDRA },
+						}),
+						objective(3, {	-- 0/6 Core of Malice
+							provider = { "i", 34711 },	-- Core of Malice
+							crs = {
+								25353,	-- Beryl Treasure Hunter
+								25355,	-- Beryl Hound
+								25449,	-- Beryl Reclaimer
+							},
+						}),
+					},
 				}),
 				q(11708, {	-- The Mechagnomes
 					sourceQuest = 11707,	-- Distress Call
@@ -2591,6 +2958,34 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 32.2, 54.0, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/100 Scourge Unit obliterated
+							providers = {
+								{ "n", 25331 },	-- Nerub'ar Destroyer
+								{ "n", 25352 },	-- Scourge Overlord
+								{ "n", 27874 },	-- Minion of Thel'zan
+								{ "n", 244604 },	-- Stitched Warsong Horror
+								{ "n", 25332 },	-- Stitched Warsong Horror
+								{ "n", 25463 },	-- Soldier of the Frozen Wastes
+								{ "n", 25619 },	-- Nerub'ar Warrior
+								{ "n", 28144 },	-- Mindless Aberration (Unkillable)
+								{ "n", 25333 },	-- Undying Aggressor
+								{ "n", 25469 },	-- Mindless Aberration
+								{ "n", 25622 },	-- Nerub'ar Tunneler
+								{ "n", 244597 },	-- Soldier of the Frozen Wastes
+							},
+						}),
+						objective(2, {	-- 0/3 Injured Warsong Soldier rescued
+							providers = {
+								{ "n", 27106 },	-- Injured Warsong Warrior
+								{ "n", 27108 },	-- Injured Warsong Shaman
+								{ "n", 27110 },	-- Injured Warsong Engineer
+								{ "n", 27107 },	-- Injured Warsong Mage
+							},
+							coords = {
+								{ 35.0, 59.0, BOREAN_TUNDRA },
+								{ 35.8, 58.0, BOREAN_TUNDRA },
+							},
+						}),
 						i(37476),	-- Grek'lor's Breastplate of Bloodrage
 						i(37276),	-- Grek'lor's Loungewear
 						i(37446),	-- Tank Commander's Treads
@@ -2602,6 +2997,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25983,	-- Dorain Frosthoof
 					coord = { 77.6, 36.9, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Energy collected
+							provider = { "i", 35281 },	-- Windsoul Totem
+						}),
+					},
 				}),
 				q(11797, {	-- The Siege
 					sourceQuest = 11727,	-- A Time for Heroes
@@ -2636,6 +3036,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11563,	-- Grmmurggll Mrllggrl Glrggl!!!
 					qg = 25205,	-- Mrmrglmr
 					coord = { 41.9, 12.7, BOREAN_TUNDRA },
+					qi = 34619,	-- King Mrgl-Mrgl's Spare Suit (PQI!)
 				}),
 				q(11907, {	-- The Sub-Chieftains
 					sourceQuest = 11896,	-- Weakness to Lightning
@@ -2689,7 +3090,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11729, {	-- The Ultrasonic Screwdriver
-					provider = { "i", 34984 },	-- The Ultrasonic Screwdriver
+					qs = 34984,	-- The Ultrasonic Screwdriver (QS!)
 					races = ALLIANCE_ONLY,
 					crs = {
 						25753,	-- Sentry-bot 57-K
@@ -2737,6 +3138,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 73.4, 18.7, BOREAN_TUNDRA },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Plague Cauldron Neutralized
+							provider = { "i", 34915 },	-- Bixie's Inhibiting Powder
+						}),
 						i(37507),	-- Chilled Shoulderplates
 						i(37427),	-- Plainhunter's Waistband
 						i(37391),	-- Rhinohide Mask
@@ -2787,6 +3191,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25380,	-- Primal Mighthorn
 					coord = { 52.1, 52.8, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					qi = 34980,	-- Head of Gammothra (PQI!)
 					groups = {
 						i(37405),	-- Marshwalker Pauldrons
 						i(37480),	-- Mightstone Helm
@@ -2798,6 +3203,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11864,	-- A Mission Statement
 					qg = 25811,	-- Zaza
 					coord = { 56.7, 44.0, BOREAN_TUNDRA },
+					qi = 35127,	-- Pile of Fake Furs (PQI!)
+					groups = {
+						objective(1, {	-- 0/8 Nesingwary Trapper Trapped
+							provider = { "n", 25835 },	-- Nesingwary Trapper
+							coord = { 57.6, 46.2, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				q(11614, {	-- Untold Truths
 					sourceQuest = 11598,	-- Taking Back Mightstone Quarry
@@ -2827,7 +3239,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11654, {	-- The Spire of Blood
-					provider = { "i", 34815 },	-- Vial of Fresh Blood
+					qs = 34815,	-- Vial of Fresh Blood (QS!)
 					races = HORDE_ONLY,
 					crs = { 26115 },	-- Darkfallen Bloodbearer
 				}),
@@ -2837,6 +3249,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 50.2, 9.7, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Farseer Grimwalker's fate divined
+							provider = { "i", 34779 },	-- Imperean's Primal
+						}),
 						i(37442),	-- Chilled Mail Boots
 						i(37530),	-- Icy Ripper Fang
 						i(37274),	-- Mender's Cover
@@ -2868,6 +3283,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 25982,	-- Sage Earth and Sky
 					coord = { 77.2, 38.4, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/15 Robots weakened and destroyed
+							provider = { "i", 35352 },	-- Sage's Lightning Rod
+						}),
+					},
 				}),
 				q(11963, {	-- Weapons for Farshire
 					sourceQuest = 11962,	-- One Last Delivery
@@ -2883,7 +3303,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				q(11632, {	-- What the Cold Wind Brings...
 					description = "Must kill |cFFFFD700Ith'rix the Harvester|r during the Warsong Hold attack, then loot the carapace.",
-					provider = { "i", 34777 },	-- Ith'rix's Hardened Carapace
+					qs = 34777,	-- Ith'rix's Hardened Carapace (QS!)
 					coord = { 43.1, 56.7, BOREAN_TUNDRA },
 					races = HORDE_ONLY,
 					groups = {
@@ -2921,6 +3341,21 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11571,	-- Learning to Communicate
 					qg = 25197,	-- King Mrgl-Mrgl
 					coord = { 43.5, 13.9, BOREAN_TUNDRA },
+					groups = {
+						objective(1, {	-- 0/5 Winterfin Clam
+							providers = {
+								{ "i", 34597 },	-- Winterfin Clam
+								{ "o", 187367 },	-- Winterfin Clam
+							},
+							coord = { 41.2, 16.3, BOREAN_TUNDRA },
+							crs = {
+								25210,	-- Keymaster Urmgrgl
+								25215,	-- Winterfin Shorestriker
+								25216,	-- Winterfin Oracle
+								25217,	-- Winterfin Warrior
+							},
+						}),
+					},
 				}),
 				q(11927, {	-- Word on the Street
 					sourceQuest = 11897,	-- Plug the Sinkholes

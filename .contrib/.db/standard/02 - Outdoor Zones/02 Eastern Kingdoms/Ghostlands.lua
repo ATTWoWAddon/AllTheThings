@@ -743,7 +743,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 				q(9162, {	-- Hints of the Past
 					sourceQuest = 9161,	-- The Traitor's Shadow
 					provider = { "o", 181150 },	-- Dusty Journal
-					qi = 22706,	-- Dar'Khan's Journal
+					qi = 22706,	-- Dar'Khan's Journal (PQI!)
 					coord = { 79.6, 17.5, GHOSTLANDS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
@@ -1087,7 +1087,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(9, 9, 1),
 				}),
 				q(9175, {	-- The Lady's Necklace
-					provider = { "i", 22597 },	-- The Lady's Necklace
+					qs = 22597,	-- The Lady's Necklace (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 				}),

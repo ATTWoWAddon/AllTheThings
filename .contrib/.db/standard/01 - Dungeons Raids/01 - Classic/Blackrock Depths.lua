@@ -74,7 +74,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(QUESTS, {
 				q(7604, {	-- A Binding Contract
-					provider = { "i", 18628 },	-- Thorium Brotherhood Contract
+					qs = 18628,	-- Thorium Brotherhood Contract (QS!)
 					lvl = lvlsquish(60, 60, 20),
 					groups = {
 						i(18592),	-- Plans: Sulfuron Hammer (RECIPE!)
@@ -88,7 +88,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					description = "After completing the Abandoned Hope quest, kill trash until this item drops for you. If your group has not yet killed the Dark Keeper, they have a fairly high chance to drop this item as well.",
 					-- #endif
 					sourceQuest = 4242,	-- Abandoned Hope
-					provider = { "i", 11446 },	-- A Crumpled Up Note
+					qs = 11446,	-- A Crumpled Up Note (QS!)
 					timeline = { REMOVED_3_0_2 },
 					races = ALLIANCE_ONLY,
 					lvl = 50,
@@ -311,6 +311,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/1 Lost Thunderbrew Recipe
 							provider = { "i", 11312 },	-- Lost Thunderbrew Recipe
+							crs = {
+								9537,	-- Hurley Blackbreath
+								9541,	-- Blackbreath Crony
+							},
 						}),
 						i(12000),	-- Limb Cleaver
 						i(11964),	-- Swiftstrike Cudgel
@@ -408,6 +412,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/1 Lost Thunderbrew Recipe
 							provider = { "i", 11312 },	-- Lost Thunderbrew Recipe
+							crs = {
+								9537,	-- Hurley Blackbreath
+								9541,	-- Blackbreath Crony
+							},
 						}),
 						i(12000),	-- Limb Cleaver
 						i(11964),	-- Swiftstrike Cudgel
@@ -1268,7 +1276,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 50,
 					groups = {
 						objective(1, {	-- 0/1 The Heart of the Mountain
-							provider = { "i", 11309 },	-- The Heart of the Mountain
+							providers = {
+								{ "i", 11309 },	-- The Heart of the Mountain
+								{ "o", 165554 },	-- Heart of the Mountain
+							},
+							description = "This spawns after defeating Watchman Doomgrip.",
 						}),
 					},
 				}),
@@ -1423,6 +1435,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						objective(2, {	-- 0/10 Intact Elemental Core
 							provider = { "i", 11269 },	-- Intact Elemental Core
+							crs = {
+								8905,	-- Warbringer Construct
+								8906,	-- Ragereaver Golem
+								8907,	-- Wrath Hammer Construct
+								8908,	-- Molten War Golem
+							},
 						}),
 						i(12110),	-- Raincaster Drape
 						i(12109),	-- Azure Moon Amice
@@ -2476,12 +2494,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								i(11966),	-- Small Sack of Coins
 								i(11937),	-- Fat Sack of Coins
 								i(11944),	-- Dark Iron Baby Booties
-							},
-						}),
-						o(165554, {	-- Heart of the Mountain
-							description = "This spawns after defeating Watchman Doomgrip.",
-							groups = {
-								i(11309),	-- The Heart of the Mountain
 							},
 						}),
 						o(161495, {	-- Secret Safe

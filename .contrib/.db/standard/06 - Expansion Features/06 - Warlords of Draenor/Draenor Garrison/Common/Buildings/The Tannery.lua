@@ -35,10 +35,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					q(36642, {	-- Your First Leatherworking Work Order
 						qg = 77383,	-- Anders Longstitch
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Leatherworking Work Order Started
+								provider = { "n", 86112 },	-- Leatherworking Work Order
+							}),
+							objective(2, {	-- 0/1 Leatherworking Work Order
+								provider = { "i", 116840 },	-- Leatherworking Work Order
+							}),
+						},
 					}),
 					q(37574, {	-- Your First Leatherworking Work Order
 						qg = 79834,	-- Murne Greenhoof
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Leatherworking Work Order Started
+								provider = { "n", 86112 },	-- Leatherworking Work Order
+							}),
+							objective(2, {	-- 0/1 Leatherworking Work Order
+								provider = { "i", 116840 },	-- Leatherworking Work Order
+							}),
+						},
 					}),
 				}),
 				filter(RECIPES, {

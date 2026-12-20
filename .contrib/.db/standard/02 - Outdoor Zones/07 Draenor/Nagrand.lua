@@ -408,6 +408,10 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 						isDaily = true,
 						_drop = { "g" },	-- Drops Polished Pet Charm
 						groups = {
+							objective(1, {	-- 0/1 Defeat Tarr the Terrible
+								provider = { "n", 87110 },	-- Tarr the Terrible <Grand Master Pet Tamer>
+								coord = { 56.2, 9.8, DRAENOR_NAGRAND },
+							}),
 							-- #if BEFORE 10.2.5
 							i(116415, {	-- Shiny Pet Charm
 								timeline = { REMOVED_10_2_5 },
@@ -424,6 +428,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79743,	-- Vindicator Mo'mor
 				coord = { 66.7, 68.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Mo'mor's Holy Hammer
+						providers = {
+							{ "i", 111577 },	-- Mo'mor's Holy Hammer
+							{ "o", 230652 },	-- Mo'mor's Holy Hammer
+						},
+						coord = { 65.9, 63.0, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34769, {	-- A Choice to Make [A]
 				sourceQuest = 34746,	-- Shields Down!
@@ -441,6 +454,19 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				sourceQuest = 35146,	-- The Good Doctor
 				qg = 84861,	-- A Fascinating Fungus
 				coord = { 86.6, 28.3, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/12 Fungal Spores
+						providers = {
+							{ "i", 115276 },	-- Fungal Spores
+							{ "o", 234101 },	-- Spore Sac
+						},
+						coord = { 88.0, 21.8, DRAENOR_NAGRAND },
+						crs = {
+							84706,	-- Spore Giant
+							84726,	-- Spore Giant
+						},
+					}),
+				},
 			}),
 			q(35632, {	-- A Lesson in Archaeology
 				sourceQuests = {
@@ -454,6 +480,13 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				sourceQuest = 34810,	-- Gazmolf Futzwangler and the Highmaul Crusade
 				qg = 79201,	-- Gazmolf Futzwangler
 				coord = { 71.1, 52.3, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/4 Earthen Core
+						provider = { "i", 111874 },	-- Earthen Core
+						coord = { 70.2, 52.0, DRAENOR_NAGRAND },
+						cr = 80144,	-- Raging Crusher
+					}),
+				},
 			}),
 			q(35663, {	-- A Lesson in Teamwork
 				sourceQuests = {
@@ -463,6 +496,29 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79201,	-- Gazmolf Futzwangler
 				coord = { 71.1, 52.3, DRAENOR_NAGRAND },
 				groups = {
+					objective(1, {	-- 0/10 Mysterious Artifact
+						providers = {
+							{ "i", 113272 },	-- Mysterious Artifact
+							{ "o", 233036 },	-- Mysterious Artifact
+							{ "o", 233053 },	-- Ancient Reliquary
+						},
+						coords = {
+							{ 33.9, 53.8, DRAENOR_NAGRAND },
+							{ 54.3, 44.6, DRAENOR_NAGRAND },
+							{ 54.3, 45.6, DRAENOR_NAGRAND },
+							{ 55.3, 68.2, DRAENOR_NAGRAND },
+							{ 55.9, 66.9, DRAENOR_NAGRAND },
+							{ 56.8, 36.8, DRAENOR_NAGRAND },
+							{ 57.1, 38.0, DRAENOR_NAGRAND },
+							{ 64.5, 49.0, DRAENOR_NAGRAND },
+							{ 65.7, 49.9, DRAENOR_NAGRAND },
+							{ 66.2, 48.9, DRAENOR_NAGRAND },
+						},
+						crs = {
+							79402,	-- Highmaul Laborer
+							82619,	-- Highmaul Archaeologian
+						},
+					}),
 					i(114890),	-- Excavated Highmaul Doohickey
 					i(114887),	-- Excavated Highmaul Knicknack
 					i(114888),	-- Excavated Highmaul Thingamabob
@@ -473,15 +529,18 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80434,	-- Gar'rok
 				coord = { 75.0, 22.7, DRAENOR_NAGRAND },
 				groups = {
-					o(231091, {	-- Ember Blossom
+					objective(1, {	-- 0/1 Ember Blossom
+						providers = {
+							{ "i", 112089 },	-- Ember Blossom
+							{ "o", 231091 },	-- Ember Blossom
+						},
 						coord = { 70.6, 10.0, DRAENOR_NAGRAND },
-						groups = { i(112089) },	-- Ember Blossom (QI!)
 					}),
 				},
 			}),
 			q(33928, {	-- A Wrong of Earth and Fire
 				description = "Starts dropping during |cFFFFD700Elemental Attunement|r.",
-				provider = { "i", 113080 },	-- A Molten Core
+				qs = 113080,	-- A Molten Core (QS!)
 				coord = { 68.9, 10.1, DRAENOR_NAGRAND },
 				cr = 80586,	-- Magmire
 			}),
@@ -493,7 +552,18 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 					{ 85.4, 38.7, DRAENOR_NAGRAND },	-- Abu'gar's Missing Reel
 					{ 38.4, 49.3, DRAENOR_NAGRAND },	-- Abu'Gar's Favorite Lure
 				},
-				groups = { follower(209) },	-- Abu'gar
+				groups = {
+					objective(1, {	-- 0/1 Abu'Gar's Favorite Lure
+						provider = { "i", 114245 },	-- Abu'Gar's Favorite Lure
+					}),
+					objective(2, {	-- 0/1 Abu'Gar's Finest Reel
+						provider = { "i", 114243 },	-- Abu'Gar's Finest Reel
+					}),
+					objective(3, {	-- 0/1 Abu'Gar's Vitality
+						provider = { "i", 114242 },	-- Abu'Gar's Vitality
+					}),
+					follower(209),	-- Abu'gar
+				},
 			}),
 			q(35059, {	-- Along the Riverside
 				sourceQuests = {
@@ -522,6 +592,30 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 84459,	-- Rangari Saardar
 				coord = { 49.4, 16.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/5 Rangari Patrollers saved
+						provider = { "n", 84458 },	-- Rangari Patroller
+						coord = { 47.8, 17.6, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Restorative Goldcap
+						providers = {
+							{ "i", 114926 },	-- Restorative Goldcap
+							{ "o", 234003 },	-- Restorative Goldcap
+						},
+						coords = {
+							{ 45.3, 13.1, DRAENOR_NAGRAND },
+							{ 45.3, 14.8, DRAENOR_NAGRAND },
+							{ 45.8, 18.0, DRAENOR_NAGRAND },
+							{ 46.1, 10.6, DRAENOR_NAGRAND },
+							{ 46.4, 15.6, DRAENOR_NAGRAND },
+							{ 46.5, 9.6, DRAENOR_NAGRAND },
+							{ 46.9, 8.2, DRAENOR_NAGRAND },
+							{ 46.9, 17.1, DRAENOR_NAGRAND },
+							{ 47.2, 18.9, DRAENOR_NAGRAND },
+							{ 47.6, 11.8, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(34943, {	-- An Old Friend
 				sourceQuests = {
@@ -541,6 +635,14 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 63.5, 61.8, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Vindicator Yrel at the Gates of Grommashar
+						provider = { "n", 81404 },	-- Vindicator Yrel
+						coord = { 74.6, 69.4, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Garrosh Hellscream dealt with
+						provider = { "n", 82133 },	-- Garrosh Hellscream <Warlord of the Warsong>
+						coord = { 71.4, 84.4, DRAENOR_NAGRAND },
+					}),
 					i(118156),	-- Coif of Grasping Earth
 					i(118154),	-- Grounded Headguard
 					i(118157),	-- Thunderbolt Tanned Helmet
@@ -557,6 +659,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 82.8, 45.0, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Durotan at the Gates of Grommashar
+						provider = { "n", 81414 },	-- Durotan <Warchief of the Frostwolf Clan>
+					}),
+					objective(2, {	-- 0/1 Garrosh Hellscream dealt with
+						provider = { "n", 82133 },	-- Garrosh Hellscream <Warlord of the Warsong>
+					}),
 					i(118156),	-- Coif of Grasping Earth
 					i(118154),	-- Grounded Headguard
 					i(118157),	-- Thunderbolt Tanned Helmet
@@ -575,6 +683,20 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80161,	-- Lantresor of the Blade
 				coord = { 85.4, 54.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Burning Blade forces at Hallvalor slain
+						providers = {
+							{ "n", 80191 },	-- Blademaster Trainee <Burning Blade Clan>
+							{ "n", 80197 },	-- Burning Flameseer <Burning Blade Clan>
+							{ "n", 80205 },	-- Hallvalor Villager <Burning Blade Clan>
+						},
+						coords = {
+							{ 85.6, 53.2, DRAENOR_NAGRAND },
+							{ 85.0, 55.4, DRAENOR_NAGRAND },
+							{ 86.0, 56.8, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(35143, {	-- Blood of the Burning Blade
 				description = "Only available if you do not accept |cFFFFD700The Friend of My Enemy|r from Thrall.",
@@ -583,6 +705,20 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80161,	-- Lantresor of the Blade
 				coord = { 85.4, 54.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Burning Blade forces at Hallvalor slain
+						providers = {
+							{ "n", 80191 },	-- Blademaster Trainee <Burning Blade Clan>
+							{ "n", 80197 },	-- Burning Flameseer <Burning Blade Clan>
+							{ "n", 80205 },	-- Hallvalor Villager <Burning Blade Clan>
+						},
+						coords = {
+							{ 85.6, 53.2, DRAENOR_NAGRAND },
+							{ 85.0, 55.4, DRAENOR_NAGRAND },
+							{ 86.0, 56.8, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(35921, {	-- Bread and Circuses
 				sourceQuest = 35062,	-- Lok-rath is Secured
@@ -637,6 +773,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 44.8, 19.7, 551 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(3, {	-- 0/1 Garrison Blueprints
+						providers = {
+							{ "i", 112020 },	-- Garrison Blueprints
+							{ "o", 230946 },	-- Garrison Blueprints
+						},
+					}),
 					i(114700),	-- Beastrider Spaulders
 					i(114701),	-- Plainsthunder Shoulders
 					i(114703),	-- Stormsteppe Pauldrons
@@ -647,24 +789,61 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 88240,	-- Shadow Hunter Mok'e
 				coord = { 52.3, 19.1, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Cerulean Clacker slain
+						provider = { "n", 84425 },	-- Cerulean Clacker
+						coord = { 48.6, 17.8, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Overgrown Heart
+						provider = { "i", 118943 },	-- Overgrown Heart
+						coord = { 46.6, 11.0, DRAENOR_NAGRAND },
+						cr = 84403,	-- Plaguebloom
+					}),
+				},
 			}),
 			q(35170, {	-- Consumed by Vengeance
 				sourceQuest = 35167,	-- Lost in Nagrand
 				qg = 82688,	-- Olgra
 				coord = { 74.1, 37.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Worgskin the Savage slain
+						provider = { "n", 82702 },	-- Worgskin the Savage <Warsong Clan>
+						coord = { 70.6, 35.8, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35398, {	-- Dark Binding
 				sourceQuest = 35372,	-- The Call of Oshu'gun
 				qg = 82179,	-- Vindicator Nobundo
 				coord = { 55.5, 55.9, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Elemental spirits liberated
+						providers = {
+							{ "n", 81375 },	-- Enslaved Fire Spirit
+							{ "n", 81410 },	-- Enslaved Water Spirit
+							{ "n", 81409 },	-- Enslaved Earth Spirit
+							{ "n", 81578 },	-- Pale Subjugator
+						},
+					}),
+				},
 			}),
 			q(35144, {	-- Dark Binding
 				sourceQuest = 35232,	-- The Call of Oshu'gun
 				qg = 81335,	-- Farseer Drek'Thar
 				coord = { 55.5, 55.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/10 Elemental spirits liberated
+						providers = {
+							{ "n", 81375 },	-- Enslaved Fire Spirit
+							{ "n", 81410 },	-- Enslaved Water Spirit
+							{ "n", 81409 },	-- Enslaved Earth Spirit
+							{ "n", 81578 },	-- Pale Subjugator
+						},
+					}),
+				},
 			}),
 			q(34512, {	-- Declawing the Competition
 				sourceQuests = {
@@ -673,6 +852,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 				qg = 79310,	-- Pyxni Pennypocket
 				coord = { 78.5, 48.5, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/10 Saberon Claw
+						providers = {
+							{ "i", 110714 },	-- Saberon Claw
+							{ "o", 230115 },	-- Sabermaw Cage
+						},
+						coord = { 73.8, 60.5, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(36285, {	-- Dirgemire
 				sourceQuests = {
@@ -681,6 +869,13 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 				qg = 84861,	-- A Fascinating Fungus
 				coord = { 86.6, 28.3, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/1 Fungal Brain
+						provider = { "i", 115277 },	-- Fungal Brain
+						coord = { 84.6, 17.2, DRAENOR_NAGRAND },
+						cr = 84649,	-- Dirgemire
+					}),
+				},
 			}),
 			q(35083, {	-- Disrupt the Rituals
 				sourceQuests = {
@@ -703,7 +898,26 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80593,	-- Incineratus
 				coord = { 71.3, 17.8, DRAENOR_NAGRAND },
 				groups = {
-					o(230979, {	-- Living Water
+					objective(1, {	-- 0/4 Living Earth
+						provider = { "i", 112084 },	-- Living Earth
+						coord = { 78.8, 18.6, DRAENOR_NAGRAND },
+						cr = 80382,	-- Unstable Earth Spirit
+					}),
+					objective(2, {	-- 0/4 Living Wind
+						provider = { "i", 112085 },	-- Living Wind
+						coord = { 82.0, 15.4, DRAENOR_NAGRAND },
+						cr = 80381,	-- Corrupted Wind Spirit
+					}),
+					objective(3, {	-- 0/4 Living Flame
+						provider = { "i", 112082 },	-- Living Flame
+						coord = { 70.6, 8.4, DRAENOR_NAGRAND },
+						cr = 80380,	-- Volatile Fire Spirit
+					}),
+					objective(4, {	-- 0/4 Living Water
+						providers = {
+							{ "i", 112083 },	-- Living Water
+							{ "o", 230979 },	-- Living Water
+						},
 						coords = {
 							{ 74.2, 12.4, DRAENOR_NAGRAND },
 							{ 74.2, 12.6, DRAENOR_NAGRAND },
@@ -715,11 +929,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 							{ 80.2, 18.4, DRAENOR_NAGRAND },
 							{ 80.2, 18.5, DRAENOR_NAGRAND },
 						},
-						groups = { i(112083) },	-- Living Water (QI!)
 					}),
-					i(112084),	-- Living Earth (QI!)
-					i(112082),	-- Living Flame (QI!)
-					i(112085),	-- Living Wind (QI!)
 					--
 					i(119066),	-- Seal of Falling Snow
 					i(119074),	-- Seal of Rumbling Earth
@@ -732,18 +942,70 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				sourceQuest = 35393,	-- Spiritual Matters
 				qg = 80866,	-- Dahaka
 				coord = { 40.3, 56.7, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/8 Tormented Echoes slain
+						providers = {
+							{ "n", 80748 },	-- Tormented Echo
+							{ "n", 88721 },	-- Void-Crazed Spirit
+							{ "n", 80749 },	-- Tormented Echo
+							{ "n", 88720 },	-- Void-Crazed Spirit
+						},
+						coords = {
+							{ 39.4, 57.0, DRAENOR_NAGRAND },
+							{ 40.4, 68.6, DRAENOR_NAGRAND },
+							{ 37.4, 53.0, DRAENOR_NAGRAND },
+							{ 41.2, 68.4, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(35333, {	-- Elemental Attunement
 				sourceQuest = 35331,	-- Called to the Throne
 				qg = 82138,	-- Vindicator Nobundo
 				coord = { 71.7, 19.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Attune to the Earth
+						provider = { "o", 230961 },	-- Pillar of Earth
+						coord = { 79.3, 11.8, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Attune to the Wind
+						provider = { "o", 230962 },	-- Pillar of Wind
+						coord = { 78.3, 24.2, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Attune to the Flame
+						provider = { "o", 230963 },	-- Pillar of Flame
+						coord = { 67.5, 9.3, DRAENOR_NAGRAND },
+					}),
+					objective(4, {	-- 0/1 Attune to the Water
+						provider = { "o", 230964 },	-- Pillar of Water
+						coord = { 73.9, 10.6, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34891, {	-- Elemental Attunement
 				sourceQuest = 34965,	-- Called to the Throne
 				qg = 80597,	-- Farseer Drek'Thar
 				coord = { 71.7, 19.6, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Attune to the Earth
+						provider = { "o", 230961 },	-- Pillar of Earth
+						coord = { 79.3, 11.8, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Attune to the Wind
+						provider = { "o", 230962 },	-- Pillar of Wind
+						coord = { 78.3, 24.2, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Attune to the Flame
+						provider = { "o", 230963 },	-- Pillar of Flame
+						coord = { 67.5, 9.3, DRAENOR_NAGRAND },
+					}),
+					objective(4, {	-- 0/1 Attune to the Water
+						provider = { "o", 230964 },	-- Pillar of Water
+						coord = { 73.9, 10.6, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35596, {	-- Feline Friends Forever
 				description = "Kill |cFFFFD700Bolkar the Cruel|r to loot |cFFFFD700Goldmane's Cage Key|r, then use the key on the cage.",
@@ -756,6 +1018,26 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				sourceQuest = 34869,	-- Tastes Like Chicken
 				qg = 81955,	-- Digrem Orebar
 				coord = { 79.2, 52.6, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/15 Nagrand Cherry
+						providers = {
+							{ "i", 113083 },	-- Nagrand Cherry
+							{ "o", 232100 },	-- Nagrand Cherry
+						},
+						coords = {
+							{ 51.2, 52.2, DRAENOR_NAGRAND },
+							{ 51.3, 49.7, DRAENOR_NAGRAND },
+							{ 51.4, 45.8, DRAENOR_NAGRAND },
+							{ 53.1, 48.1, DRAENOR_NAGRAND },
+							{ 53.2, 50.5, DRAENOR_NAGRAND },
+							{ 54.2, 47.9, DRAENOR_NAGRAND },
+							{ 54.4, 51.6, DRAENOR_NAGRAND },
+							{ 55.0, 49.6, DRAENOR_NAGRAND },
+							{ 56.3, 49.4, DRAENOR_NAGRAND },
+							{ 56.4, 57.0, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(34810, {	-- Gazmolf Futzwangler and the Highmaul Crusade
 				sourceQuests = {
@@ -770,6 +1052,10 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79312,	-- Greezlex Fizzpinch
 				coord = { 78.9, 58.8, DRAENOR_NAGRAND },
 				groups = {
+					objective(1, {	-- 0/6 Goblin Traders Saved
+						provider = { "o", 230115 },	-- Sabermaw Cage
+						coord = { 73.8, 60.5, DRAENOR_NAGRAND },
+					}),
 					i(114881),	-- Sabermaw Mauler's Gorget
 					i(114882),	-- Sabermaw Mystic's Pendant
 					i(114880),	-- Sabermaw Scarfang's Choker
@@ -783,6 +1069,10 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80864,	-- Gar'rok
 				coord = { 40.4, 56.7, DRAENOR_NAGRAND },
 				groups = {
+					objective(1, {	-- 0/1 Golmash Hellscream slain
+						provider = { "n", 80747 },	-- Golmash Hellscream
+						coord = { 37.4, 55.6, DRAENOR_NAGRAND },
+					}),
 					i(119082),	-- Ancestral Warsong Talisman
 					i(118159),	-- Eroded Warsong Pendant
 					i(118158),	-- Sunbleached Warsong Chain
@@ -794,6 +1084,26 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				sourceQuest = 34810,	-- Gazmolf Futzwangler and the Highmaul Crusade
 				qg = 82658,	-- Trixi Leroux
 				coord = { 71.1, 52.4, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/8 Nagrand Antiquity
+						providers = {
+							{ "i", 111891 },	-- Nagrand Antiquity
+							{ "o", 230866 },	-- Loose Soil
+						},
+						coords = {
+							{ 63.2, 54.5, DRAENOR_NAGRAND },
+							{ 63.4, 52.9, DRAENOR_NAGRAND },
+							{ 63.8, 51.4, DRAENOR_NAGRAND },
+							{ 64.3, 55.4, DRAENOR_NAGRAND },
+							{ 65.9, 56.4, DRAENOR_NAGRAND },
+							{ 66.1, 53.0, DRAENOR_NAGRAND },
+							{ 66.3, 54.8, DRAENOR_NAGRAND },
+							{ 67.1, 51.7, DRAENOR_NAGRAND },
+							{ 67.4, 56.6, DRAENOR_NAGRAND },
+							{ 67.9, 54.9, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(34893, {	-- Guardians of the Plateau
 				sourceQuests = {
@@ -802,11 +1112,39 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 				qg = 80593,	-- Incineratus
 				coord = { 71.3, 17.8, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/1 Unstable Earth Guardian slain
+						provider = { "n", 80374 },	-- Unstable Earth Guardian
+						coord = { 81.6, 14.6, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Corrupted Wind Guardian slain
+						provider = { "n", 80375 },	-- Corrupted Wind Guardian
+						coord = { 79.6, 25.2, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Volatile Flame Guardian slain
+						provider = { "n", 80376 },	-- Volatile Flame Guardian
+						coord = { 66.6, 8.6, DRAENOR_NAGRAND },
+					}),
+					objective(4, {	-- 0/1 Tainted Water Guardian slain
+						provider = { "n", 80377 },	-- Tainted Water Guardian
+						coord = { 75.2, 13.8, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34932, {	-- Guise of the Deceiver
 				sourceQuest = 34894,	-- A Rare Bloom
 				qg = 80434,	-- Gar'rok
 				coord = { 75.0, 22.7, DRAENOR_NAGRAND },
+				groups = {
+					objective(2, {	-- 0/1 Challe defeated
+						providers = {
+							{ "n", 80483 },	-- Challe
+							{ "n", 80504 },	-- Challe
+							{ "n", 80510 },	-- Challe
+						},
+						coord = { 77.8, 23.2, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			heroscall(q(49567, {	-- Hero's Call: Nagrand! (Draenor)
 				timeline = { ADDED_7_3_5 },
@@ -818,6 +1156,21 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80429,	-- Shadow Hunter Kajassa
 				coord = { 68.5, 64.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Warsong forces at Telaar slain
+						providers = {
+							{ "n", 79744 },	-- Warsong Raider <Warsong Clan>
+							{ "n", 79753 },	-- Invading Warsinger <Warsong Clan>
+							{ "n", 79755 },	-- Savage Warwolf
+							{ "n", 86846 },	-- Savage Warwolf
+						},
+						coords = {
+							{ 65.2, 65.4, DRAENOR_NAGRAND },
+							{ 68.2, 67.0, DRAENOR_NAGRAND },
+							{ 65.6, 68.4, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(35068, {	-- If They Won't Surrender...
 				sourceQuest = 35060,	-- Terms of Surrender
@@ -825,6 +1178,18 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 55.4, 42.0, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Lok-rath enemy forces slain
+						providers = {
+							{ "n", 80253 },	-- Warsong Wolf Master <Warsong Clan>
+							{ "n", 80254 },	-- Nagrand Raider <Warsong Clan>
+							{ "n", 80255 },	-- Lok-rath Windtamer <Warsong Clan>
+							{ "n", 80964 },	-- Iron Cannoneer <Iron Horde>
+						},
+						coords = {
+							{ 55.6, 43.2, DRAENOR_NAGRAND },
+							{ 55.8, 43.2, DRAENOR_NAGRAND },
+						},
+					}),
 					i(118150),	-- Beastrider Bracers
 					i(118148),	-- Plainsthunder Bracers
 					i(118149),	-- Stormsteppe Bracers
@@ -837,6 +1202,18 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 55.4, 42.0, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Lok-rath enemy forces slain
+						providers = {
+							{ "n", 80253 },	-- Warsong Wolf Master <Warsong Clan>
+							{ "n", 80254 },	-- Nagrand Raider <Warsong Clan>
+							{ "n", 80255 },	-- Lok-rath Windtamer <Warsong Clan>
+							{ "n", 80964 },	-- Iron Cannoneer <Iron Horde>
+						},
+						coords = {
+							{ 55.6, 43.2, DRAENOR_NAGRAND },
+							{ 55.8, 43.2, DRAENOR_NAGRAND },
+						},
+					}),
 					i(118150),	-- Beastrider Bracers
 					i(118148),	-- Plainsthunder Bracers
 					i(118149),	-- Stormsteppe Bracers
@@ -849,6 +1226,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 63.4, 61.4, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Tall Buck's Tail
+						provider = { "i", 113104 },	-- Tall Buck's Tail
+						coord = { 57.8, 69.0, DRAENOR_NAGRAND },
+						cr = 82116,	-- Tall Buck <King of the Breezestriders>
+					}),
 					i(114698),	-- Beastrider Breeches
 					i(114695),	-- Plainsthunder Legguards
 					i(114697),	-- Stormsteppe Leggings
@@ -861,6 +1243,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 82.5, 43.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Tall Buck's Tail
+						provider = { "i", 113104 },	-- Tall Buck's Tail
+						coord = { 57.8, 69.0, DRAENOR_NAGRAND },
+						cr = 82116,	-- Tall Buck <King of the Breezestriders>
+					}),
 					i(114698),	-- Beastrider Breeches
 					i(114695),	-- Plainsthunder Legguards
 					i(114697),	-- Stormsteppe Leggings
@@ -871,6 +1258,13 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				sourceQuest = 35393,	-- Spiritual Matters
 				qg = 80864,	-- Gar'rok
 				coord = { 40.4, 56.7, DRAENOR_NAGRAND },
+				qi = 112396,	-- Spirit Torch (PQI!)
+				groups = {
+					objective(1, {	-- 0/6 Light the Ceremonial Pyres
+						provider = { "o", 231210 },	-- Ceremonial Pyre
+						coord = { 39.3, 57.1, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35062, {	-- Lok-rath is Secured
 				sourceQuest = 35061,	-- The Pride of Lok-rath
@@ -894,6 +1288,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 82727,	-- Meatgut
 				coord = { 78.3, 52.5, DRAENOR_NAGRAND },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/20 Hearty Soup Bone
+						providers = {
+							{ "i", 113578 },	-- Hearty Soup Bone
+							{ "o", 230115 },	-- Sabermaw Cage
+						},
+						coord = { 73.8, 60.5, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34956, {	-- Meet Me in the Cavern
 				sourceQuests = {
@@ -930,6 +1333,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80003,	-- Thrall
 				coord = { 82.8, 45.0, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Lazy Peons motivated
+						provider = { "n", 79906 },	-- Lazy Peon
+						coord = { 82.8, 45.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34516, {	-- My Precious!
 				sourceQuest = 34598,	-- The Missing Caravan
@@ -940,6 +1349,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				icon = 135188,
 				provider = { "o", 229344 },	-- Buried Timewarped Staff
 				coord = { 46.3, 16.0, DRAENOR_NAGRAND },
+				qi = 110471,	-- Mysterious Staff (PQI!)
 			}),
 			q(34900, {	-- New Babies
 				sourceQuest = 34819,	-- Fruitful Ventures
@@ -963,6 +1373,19 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 85.4, 54.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Blademaster's Banner
+						providers = {
+							{ "i", 111947 },	-- Blademaster's Banner
+							{ "o", 233814 },	-- Burning Blade Locker
+						},
+						coords = {
+							{ 84.9, 55.4, DRAENOR_NAGRAND },
+							{ 85.6, 53.0, DRAENOR_NAGRAND },
+							{ 85.8, 57.0, DRAENOR_NAGRAND },
+							{ 87.2, 58.1, DRAENOR_NAGRAND },
+							{ 88.8, 52.9, DRAENOR_NAGRAND },
+						},
+					}),
 					i(114687),	-- Beastrider Gloves
 					i(114688),	-- Plainsthunder Gauntlets
 					i(114690),	-- Stormsteppe Gauntlets
@@ -975,6 +1398,19 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 85.4, 54.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Blademaster's Banner
+						providers = {
+							{ "i", 113508 },	-- Blademaster's Banner
+							{ "o", 233815 },	-- Burning Blade Locker
+						},
+						coords = {
+							{ 84.8, 55.5, DRAENOR_NAGRAND },
+							{ 85.6, 53.0, DRAENOR_NAGRAND },
+							{ 85.8, 57.0, DRAENOR_NAGRAND },
+							{ 87.2, 58.2, DRAENOR_NAGRAND },
+							{ 88.8, 52.9, DRAENOR_NAGRAND },
+						},
+					}),
 					i(114694),	-- Beastrider Helm
 					i(114691),	-- Plainsthunder Helm
 					i(114693),	-- Stormsteppe Helm
@@ -987,6 +1423,16 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 78.7, 69.2, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/15 Ogres at Mar'gok's Overwatch slain
+						providers = {
+							{ "n", 79022 },	-- Gorian Gladiator
+							{ "n", 79070 },	-- Gorian Cohort
+							{ "n", 79650 },	-- Highmaul Emissary Guard
+							{ "n", 79023 },	-- Gorian Arcanist
+							{ "n", 79107 },	-- Thorg <Gorian Armsmaster>
+							{ "n", 79927 },	-- Bulgorg the Wind Slayer
+						},
+					}),
 					i(114686),	-- Beastrider Boots
 					i(114683),	-- Plainsthunder Warboots
 					i(114685),	-- Stormsteppe Sabatons
@@ -999,6 +1445,16 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 83.0, 67.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/15 Ogres at Mar'gok's Overwatch slain
+						providers = {
+							{ "n", 79022 },	-- Gorian Gladiator
+							{ "n", 79070 },	-- Gorian Cohort
+							{ "n", 79650 },	-- Highmaul Emissary Guard
+							{ "n", 79023 },	-- Gorian Arcanist
+							{ "n", 79107 },	-- Thorg <Gorian Armsmaster>
+							{ "n", 79927 },	-- Bulgorg the Wind Slayer
+						},
+					}),
 					i(114686),	-- Beastrider Boots
 					i(114683),	-- Plainsthunder Warboots
 					i(114685),	-- Stormsteppe Sabatons
@@ -1013,6 +1469,21 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79282,	-- Rangari Eleena
 				coord = { 78.7, 69.2, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Crulgorosh's Orders
+						providers = {
+							{ "i", 111066 },	-- Crulgorosh's Orders
+							{ "o", 230650 },	-- Box of Ogre Research
+						},
+						coord = { 81.6, 72.4, DRAENOR_NAGRAND },
+						cr = 79267,	-- Crulgorosh <Highmaul Magister>
+					}),
+					objective(2, {	-- 0/1 Thulgork's Orders
+						provider = { "i", 111065 },	-- Thulgork's Orders
+						coord = { 83.0, 70.4, DRAENOR_NAGRAND },
+						cr = 79266,	-- Thulgork <Highmaul Magister>
+					}),
+				},
 			}),
 			q(35157, {	-- Obtaining Ogre Offensive Orders
 				sourceQuests = {
@@ -1022,6 +1493,21 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79281,	-- Akrosh
 				coord = { 83.0, 67.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Crulgorosh's Orders
+						providers = {
+							{ "i", 111066 },	-- Crulgorosh's Orders
+							{ "o", 230650 },	-- Box of Ogre Research
+						},
+						coord = { 81.6, 72.4, DRAENOR_NAGRAND },
+						cr = 79267,	-- Crulgorosh <Highmaul Magister>
+					}),
+					objective(2, {	-- 0/1 Thulgork's Orders
+						provider = { "i", 111065 },	-- Thulgork's Orders
+						coord = { 83.0, 70.4, DRAENOR_NAGRAND },
+						cr = 79266,	-- Thulgork <Highmaul Magister>
+					}),
+				},
 			}),
 			q(34717, {	-- Operation: Just Arrowhead
 				description = "This version is offered if you do not leave Rangari Ogir's area after turning in Operation: Surprise Party.",
@@ -1029,6 +1515,21 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79722,	-- Rangari Ogir
 				coord = { 65.8, 68.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Warsong forces at Telaar slain
+						providers = {
+							{ "n", 79744 },	-- Warsong Raider <Warsong Clan>
+							{ "n", 79753 },	-- Invading Warsinger <Warsong Clan>
+							{ "n", 79755 },	-- Savage Warwolf
+							{ "n", 86846 },	-- Savage Warwolf
+						},
+						coords = {
+							{ 65.2, 65.4, DRAENOR_NAGRAND },
+							{ 68.2, 67.0, DRAENOR_NAGRAND },
+							{ 65.6, 68.4, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(34720, {	-- Operation: Just Arrowhead
 				description = "This version is offered if you left Rangari Ogir's area after turning in Operation: Surprise Party.",
@@ -1036,24 +1537,58 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79722,	-- Rangari Ogir
 				coord = { 65.8, 68.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Warsong forces at Telaar slain
+						providers = {
+							{ "n", 79744 },	-- Warsong Raider <Warsong Clan>
+							{ "n", 79753 },	-- Invading Warsinger <Warsong Clan>
+							{ "n", 79755 },	-- Savage Warwolf
+							{ "n", 86846 },	-- Savage Warwolf
+						},
+						coords = {
+							{ 65.2, 65.4, DRAENOR_NAGRAND },
+							{ 68.2, 67.0, DRAENOR_NAGRAND },
+							{ 65.6, 68.4, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(34682, {	-- Operation: Surprise Party
 				sourceQuest = 34678,	-- Up and Running
 				qg = 79674,	-- Thaelin Darkanvil
 				coord = { 63.0, 61.9, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Thaelin's Copter used
+						provider = { "n", 79676 },	-- Thaelin's Copter
+					}),
+				},
 			}),
 			q(35350, {	-- Queen of the Clefthoof
 				sourceQuest = 35337,	-- That Pounding Sound
 				qg = 82092,	-- Kia Herman
 				coord = { 63.5, 61.4, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Horn of Banthar
+						provider = { "i", 113105 },	-- Horn of Banthar
+						coord = { 71.8, 52.0, DRAENOR_NAGRAND },
+						cr = 82119,	-- Banthar
+					}),
+				},
 			}),
 			q(35375, {	-- Queen of the Clefthoof
 				sourceQuest = 35374,	-- That Pounding Sound
 				qg = 82078,	-- Shadow Hunter Taz
 				coord = { 82.5, 43.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Horn of Banthar
+						provider = { "i", 113105 },	-- Horn of Banthar
+						coord = { 71.8, 52.0, DRAENOR_NAGRAND },
+						cr = 82119,	-- Banthar
+					}),
+				},
 			}),
 			q(34596, {	-- Reglakk's Research
 				sourceQuest = 34593,	-- Obtaining Ogre Offensive Orders
@@ -1095,6 +1630,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				provider = { "o", 231901 },	-- Ogre Scrolls
 				coord = { 81.3, 70.3, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Boxes of Ogre Research destroyed
+						provider = { "o", 230650 },	-- Box of Ogre Research
+						coord = { 81.6, 72.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35156, {	-- Removing the Paper Trail
 				icon = 454060,
@@ -1102,6 +1643,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				provider = { "o", 231901 },	-- Ogre Scrolls
 				coord = { 81.3, 70.3, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Boxes of Ogre Research destroyed
+						provider = { "o", 231806 },	-- Box of Ogre Research
+						coord = { 81.6, 72.3, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34877, {	-- Removing the Reinforcements
 				sourceQuests = {
@@ -1111,17 +1658,33 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 81144,	-- Rangari Eleena
 				coord = { 84.0, 76.8, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Portal to Highmaul destroyed
+						provider = { "n", 80357 },	-- Portal to Highmaul
+					}),
+				},
 			}),
 			q(35159, {	-- Removing the Reinforcements
 				sourceQuest = 35157,	-- Obtaining Ogre Offensive Orders
 				qg = 81361,	-- Dalgorsh
 				coord = { 83.7, 76.8, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Portal to Highmaul destroyed
+						provider = { "n", 81374 },	-- Portal to Highmaul
+					}),
+				},
 			}),
 			q(34665, {	-- Ring of Trials: Captain Boomspark
 				sourceQuest = 34664,	-- Ring of Trials: Hol'yelaa
 				qg = 79188,	-- Dexyl Deadblade
 				coord = { 79.4, 50.2, DRAENOR_NAGRAND },
+				groups = {
+					objective(2, {	-- 0/1 Captain Boomspark slain
+						provider = { "n", 79690 },	-- The Burninator
+						coord = { 78.0, 50.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34662, {	-- Ring of Trials: Crushmaul
 				sourceQuests = {
@@ -1132,22 +1695,44 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 				qg = 79188,	-- Dexyl Deadblade
 				coord = { 79.4, 50.2, DRAENOR_NAGRAND },
+				groups = {
+					objective(2, {	-- 0/1 Crushmaul slain
+						provider = { "n", 76702 },	-- Crushmaul
+						coord = { 77.8, 50.2, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34664, {	-- Ring of Trials: Hol'yelaa
 				sourceQuest = 34663,	-- Ring of Trials: Raketalon
 				qg = 79188,	-- Dexyl Deadblade
 				coord = { 79.4, 50.2, DRAENOR_NAGRAND },
+				groups = {
+					objective(2, {	-- 0/1 Hol'yelaa slain
+						provider = { "n", 79480 },	-- Hol'yelaa
+						coord = { 77.8, 50.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34663, {	-- Ring of Trials: Raketalon
 				sourceQuest = 34662,	-- Ring of Trials: Crushmaul
 				qg = 79188,	-- Dexyl Deadblade
 				coord = { 79.4, 50.2, DRAENOR_NAGRAND },
+				groups = {
+					objective(2, {	-- 0/1 Raketalon slain
+						provider = { "n", 82670 },	-- Raketalon
+						coord = { 78.0, 50.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34666, {	-- Ring of Trials: Roakk the Zealot
 				sourceQuest = 34665,	-- Ring of Trials: Captain Boomspark
 				qg = 79188,	-- Dexyl Deadblade
 				coord = { 79.4, 50.2, DRAENOR_NAGRAND },
 				groups = {
+					objective(2, {	-- 0/1 Roakk the Zealot slain
+						provider = { "n", 79490 },	-- Roakk the Zealot
+						coord = { 78.0, 50.4, DRAENOR_NAGRAND },
+					}),
 					i(114711),	-- Beastrider Wristwraps
 					i(114709),	-- Plainsthunder Wristwraps
 					i(114710),	-- Stormsteppe Wristwraps
@@ -1163,6 +1748,14 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 66.7, 68.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Arkonite Crystal destroyed
+						provider = { "n", 79919 },	-- Arkonite Crystal
+					}),
+					objective(2, {	-- 0/1 Garrison Blueprints
+						provider = { "i", 111619 },	-- Garrison Blueprints
+						coord = { 66.8, 65.8, DRAENOR_NAGRAND },
+						cr = 79839,	-- Packleader Kargora <Warsong Clan>
+					}),
 					i(114700),	-- Beastrider Spaulders
 					i(114701),	-- Plainsthunder Shoulders
 					i(114703),	-- Stormsteppe Pauldrons
@@ -1179,6 +1772,13 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 68.5, 64.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Packleader Kargora slain
+						provider = { "n", 79839 },	-- Packleader Kargora <Warsong Clan>
+						coord = { 66.8, 65.8, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Arkonite Shield destroyed
+						provider = { "n", 80457 },	-- Arkonite Crystal
+					}),
 					i(114707),	-- Beastrider Belt
 					i(114704),	-- Plainsthunder Girdle
 					i(114706),	-- Stormsteppe Belt
@@ -1189,18 +1789,56 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80451,	-- Rangari Keilnei
 				coord = { 68.5, 64.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Northeast crystal
+						provider = { "o", 231070 },	-- Telaari Crystal
+						coord = { 66.4, 62.3, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Northwest crystal
+						provider = { "o", 231078 },	-- Telaari Crystal
+						coord = { 65.1, 63.8, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Southeast crystal
+						provider = { "o", 231080 },	-- Telaari Crystal
+						coord = { 68.0, 67.8, DRAENOR_NAGRAND },
+					}),
+					objective(4, {	-- 0/1 Southwest crystal
+						provider = { "o", 231079 },	-- Telaari Crystal
+						coord = { 64.9, 67.8, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35338, {	-- Shooting the Breeze [A]
 				sourceQuest = 34769,	-- A Choice to Make
 				qg = 82094,	-- Rangari Laara
 				coord = { 63.4, 61.4, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/24 Breezestrider Horn
+						provider = { "i", 113102 },	-- Breezestrider Horn
+						crs = {
+							78277,	-- Breezestrider Colt
+							78278,	-- Breezestrider Talbuk
+							78279,	-- Breezestrider Stallion
+						},
+					}),
+				},
 			}),
 			q(35376, {	-- Shooting the Breeze [H]
 				sourceQuest = 34899,	-- A Choice to Make
 				qg = 82080,	-- Stalker Ogka
 				coord = { 82.5, 43.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/24 Breezestrider Horn
+						provider = { "i", 113102 },	-- Breezestrider Horn
+						crs = {
+							78277,	-- Breezestrider Colt
+							78278,	-- Breezestrider Talbuk
+							78279,	-- Breezestrider Stallion
+						},
+					}),
+				},
 			}),
 			q(35084, {	-- Silence the Call
 				sourceQuests = {
@@ -1215,6 +1853,20 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 					{ 52.0, 68.8, DRAENOR_NAGRAND },
 				},
 				groups = {
+					objective(1, {	-- 0/1 Ritualist Kuhlrath slain
+						provider = { "n", 81142 },	-- Ritualist Kuhlrath
+						coord = { 54.6, 67.2, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/10 Warsong shaman slain
+						providers = {
+							{ "n", 81019 },	-- Warsong Axe-Singer
+							{ "n", 81054 },	-- Warsong Windcaller
+						},
+						coords = {
+							{ 52.0, 61.8, DRAENOR_NAGRAND },
+							{ 52.2, 63.0, DRAENOR_NAGRAND },
+						},
+					}),
 					i(114889),	-- Kuhlrath's Cursed Totem
 					i(114886),	-- Twisted Elemental Focus
 					i(114891),	-- Void-Touched Totem
@@ -1225,19 +1877,29 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 81097,	-- Lieutenant K. K. Lee
 				coord = { 55.4, 42.0, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 War Machines destroyed
+						provider = { "n", 81050 },	-- Iron Horde War Machine
+					}),
+				},
 			}),
 			q(35099, {	-- Silence the War Machines
 				sourceQuest = 35096,	-- Terms of Surrender
 				qg = 81194,	-- Senior Sergeant Igerdes
 				coord = { 55.4, 42.0, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 War Machines destroyed
+						provider = { "n", 81051 },	-- Iron Horde War Machine
+					}),
+				},
 			}),
 			q(35356, {	-- Someone's Missing Arrow
-				provider = { "i", 113107 },	-- Rangari Arrow
+				qs = 113107,	-- Rangari Arrow (QS!)
 				races = ALLIANCE_ONLY,
 			}),
 			q(35377, {	-- Someone's Missing Axe
-				provider = { "i", 113109 },	-- Frostwolf Axe
+				qs = 113109,	-- Frostwolf Axe (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(35393, {	-- Spiritual Matters
@@ -1266,6 +1928,20 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 				qg = 81955,	-- Digrem Orebar
 				coord = { 79.2, 52.6, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/10 Raw Windroc
+						providers = {
+							{ "i", 113085 },	-- Raw Windroc
+							{ "o", 230115 },	-- Sabermaw Cage
+						},
+						coord = { 73.8, 60.5, DRAENOR_NAGRAND },
+						crs = {
+							79398,	-- Windroc
+							79851,	-- Ravenous Windroc
+							79854,	-- Ravenous Windroc
+						},
+					}),
+				},
 			}),
 			q(35060, {	-- Terms of Surrender
 				sourceQuests = {
@@ -1290,18 +1966,38 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 81134,	-- Fallen Alliance Soldier
 				coord = { 56.1, 43.7, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Shagor's Collar
+						provider = { "i", 112620 },	-- Shagor's Collar
+						coord = { 58.2, 43.4, DRAENOR_NAGRAND },
+						cr = 80263,	-- Shagor <Terror of Nagrand>
+					}),
+				},
 			}),
 			q(35101, {	-- Terror of Nagrand
 				sourceQuest = 35096,	-- Terms of Surrender
 				qg = 81195,	-- Fallen Horde Soldier
 				coord = { 56.1, 43.7, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Shagor's Collar
+						provider = { "i", 112620 },	-- Shagor's Collar
+						coord = { 58.2, 43.4, DRAENOR_NAGRAND },
+						cr = 80263,	-- Shagor <Terror of Nagrand>
+					}),
+				},
 			}),
 			q(35140, {	-- THAELIN!
 				sourceQuest = 35061,	-- The Pride of Lok-rath
 				qg = 81039,	-- Vindicator Yrel
 				coord = { 61.9, 40.5, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Baby Goren captured
+						provider = { "n", 81255 },	-- Baby Goren
+						coord = { 62.0, 40.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35337, {	-- That Pounding Sound
 				sourceQuest = 34769,	-- A Choice to Make
@@ -1309,6 +2005,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 63.5, 61.4, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/12 Pair of Leatherhide Ears
+						provider = { "i", 113100 },	-- Pair of Leatherhide Ears
+						crs = {
+							78574,	-- Ancient Leatherhide
+							78575,	-- Leatherhide Clefthoof
+							78576,	-- Leatherhide Calf
+							81898,	-- Leatherhide Bull
+						},
+					}),
 					i(118137),	-- Plainshunter Blackjack
 					i(118135),	-- Plainshunter Claws
 					i(118136),	-- Plainshunter Dagger
@@ -1323,6 +2028,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 82.5, 43.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/12 Pair of Leatherhide Ears
+						provider = { "i", 113100 },	-- Pair of Leatherhide Ears
+						crs = {
+							78574,	-- Ancient Leatherhide
+							78575,	-- Leatherhide Clefthoof
+							78576,	-- Leatherhide Calf
+							81898,	-- Leatherhide Bull
+						},
+					}),
 					i(118137),	-- Plainshunter Blackjack
 					i(118135),	-- Plainshunter Claws
 					i(118136),	-- Plainshunter Dagger
@@ -1336,18 +2050,45 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80161,	-- Lantresor of the Blade
 				coord = { 85.4, 54.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Lantresor's Blade
+						provider = { "i", 111938 },	-- Lantresor's Blade
+						coord = { 86.0, 54.0, DRAENOR_NAGRAND },
+						cr = 80236,	-- Instructor Luhk <The Keen-Eyed>
+					}),
+				},
 			}),
 			q(34849, {	-- The Blade Itself
 				sourceQuest = 34818,	-- They Call Him Lantresor of the Blade
 				qg = 80161,	-- Lantresor of the Blade
 				coord = { 85.4, 54.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Lantresor's Blade
+						provider = { "i", 111938 },	-- Lantresor's Blade
+						coord = { 86.0, 54.0, DRAENOR_NAGRAND },
+						cr = 80236,	-- Instructor Luhk <The Keen-Eyed>
+					}),
+				},
 			}),
 			q(34916, {	-- The Blessing of Samedi
 				qg = 80429,	-- Shadow Hunter Kajassa
 				coord = { 68.5, 64.5, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				qi = 112166,	-- Samedi Fetish (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Shadow Hunter J'wan blessed
+						provider = { "n", 80462 },	-- Shadow Hunter J'wan
+						coord = { 65.2, 65.0, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Shadow Hunter Maloa blessed
+						provider = { "n", 80464 },	-- Shadow Hunter Maloa
+						coord = { 66.6, 68.6, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Shadow Hunter Spar'kuhl
+						provider = { "n", 80463 },	-- Shadow Hunter Spar'kuhl
+						coord = { 68.4, 67.0, DRAENOR_NAGRAND },
+					}),
 					i(114687),	-- Beastrider Gloves
 					i(114688),	-- Plainsthunder Gauntlets
 					i(114690),	-- Stormsteppe Gauntlets
@@ -1381,6 +2122,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 46.0, 32.7, 553 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Enter the Sanctum of the Naaru
+						provider = { "n", 81989 },	-- Decimatus
+					}),
+					objective(2, {	-- 0/1 Decimatus slain
+						providers = {
+							{ "n", 81556 },	-- K'ure
+							{ "n", 81989 },	-- Decimatus
+						},
+					}),
 					i(245425, {	-- Hanging Draenethyst Light (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -1403,6 +2153,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 46.0, 32.7, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Enter the Sanctum of the Naaru
+						provider = { "n", 81989 },	-- Decimatus
+					}),
+					objective(2, {	-- 0/1 Decimatus slain
+						providers = {
+							{ "n", 81556 },	-- K'ure
+							{ "n", 81989 },	-- Decimatus
+						},
+					}),
 					i(118126),	-- Void-Warped Oshu'gun Crossbow
 					i(118127),	-- Void-Warped Oshu'gun Dagger
 					i(118125),	-- Void-Warped Oshu'gun Greatmaul
@@ -1417,7 +2176,11 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 88500,	-- Murgok
 				coord = { 79.4, 30.2, DRAENOR_NAGRAND },
 				groups = {
-					o(238850, {	-- Ancient Snarlpaw Skull
+					objective(1, {	-- 0/10 Ancient Snarlpaw Skull
+						providers = {
+							{ "i", 119184 },	-- Ancient Snarlpaw Skull
+							{ "o", 238850 },	-- Ancient Snarlpaw Skull
+						},
 						coords = {
 							{ 77.6, 28.6, DRAENOR_NAGRAND },
 							{ 78.2, 24.4, DRAENOR_NAGRAND },
@@ -1435,7 +2198,6 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 							{ 81.3, 27.4, DRAENOR_NAGRAND },
 							{ 81.6, 27.8, DRAENOR_NAGRAND },
 						},
-						groups = { i(119184) },	-- Ancient Snarlpaw Skull (QI!)
 					}),
 				},
 			}),
@@ -1472,6 +2234,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 82181,	-- Vindicator Nobundo
 				coord = { 46.0, 32.7, 553 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Heart of the Fury
+						provider = { "i", 113077 },	-- Heart of the Fury
+						cr = 80592,	-- Gordawg <Fury of Earth>
+					}),
+				},
 			}),
 			q(34271, {	-- The Fate of Gordawg
 				sourceQuests = {
@@ -1481,6 +2249,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 81953,	-- Farseer Drek'Thar
 				coord = { 46.0, 32.7, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Heart of the Fury
+						provider = { "i", 113077 },	-- Heart of the Fury
+						cr = 80592,	-- Gordawg <Fury of Earth>
+					}),
+				},
 			}),
 			q(34952, {	-- The Friend o' My Enemy
 				description = "This quest is only available if you do not accept |cFFFFD700Blood of the Burning Blade|r from Lantresor of the Blade.",
@@ -1489,6 +2263,20 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79954,	-- Hansel Heavyhands
 				coord = { 63.5, 61.8, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Burning Blade forces at Hallvalor slain
+						providers = {
+							{ "n", 80191 },	-- Blademaster Trainee <Burning Blade Clan>
+							{ "n", 80197 },	-- Burning Flameseer <Burning Blade Clan>
+							{ "n", 80205 },	-- Hallvalor Villager <Burning Blade Clan>
+						},
+						coords = {
+							{ 85.6, 53.2, DRAENOR_NAGRAND },
+							{ 85.0, 55.4, DRAENOR_NAGRAND },
+							{ 86.0, 56.8, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(34826, {	-- The Friend of My Enemy
 				description = "This quest is only available if you do not accept |cFFFFD700Blood of the Burning Blade|r from Lantresor of the Blade.",
@@ -1497,6 +2285,20 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 80003,	-- Thrall
 				coord = { 82.8, 45.0, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/15 Burning Blade forces at Hallvalor slain
+						providers = {
+							{ "n", 80191 },	-- Blademaster Trainee <Burning Blade Clan>
+							{ "n", 80197 },	-- Burning Flameseer <Burning Blade Clan>
+							{ "n", 80205 },	-- Hallvalor Villager <Burning Blade Clan>
+						},
+						coords = {
+							{ 85.6, 53.2, DRAENOR_NAGRAND },
+							{ 85.0, 55.4, DRAENOR_NAGRAND },
+							{ 86.0, 56.8, DRAENOR_NAGRAND },
+						},
+					}),
+				},
 			}),
 			q(35146, {	-- The Good Doctor
 				qg = 84632,	-- Marybelle Walsh
@@ -1557,24 +2359,70 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 					{ 46.8, 57.5, DRAENOR_NAGRAND },
 					{ 52.0, 68.8, DRAENOR_NAGRAND },
 				},
+				groups = {
+					objective(1, {	-- 0/6 Void Portals collapsed
+						provider = { "o", 231892 },	-- Void Portal
+						coord = { 50.1, 59.5, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34718, {	-- The Others
 				sourceQuest = 34716,	-- Mo'mor Might Know
 				qg = 79743,	-- Vindicator Mo'mor
 				coord = { 66.7, 68.6, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Arbiter Khan rescued
+						provider = { "n", 79761 },	-- Arbiter Khan <Hand of Argus>
+						coord = { 65.2, 65.0, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Caregiver Felaani & Isel rescued
+						provider = { "n", 79758 },	-- Caregiver Felaani <Innkeeper>
+						coord = { 68.4, 67.0, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Hansel Heavyhands rescued
+						provider = { "n", 79762 },	-- Hansel Heavyhands
+						coord = { 67.6, 64.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35397, {	-- The Pale Threat
 				sourceQuest = 35372,	-- The Call of Oshu'gun
 				qg = 82179,	-- Vindicator Nobundo
 				coord = { 55.5, 55.9, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Greyseer slain
+						provider = { "n", 81309 },	-- Greyseer
+					}),
+					objective(2, {	-- 0/6 Pale orcs slain
+						providers = {
+							{ "n", 81303 },	-- Pale Subjugator
+							{ "n", 81578 },	-- Pale Subjugator
+							{ "n", 81308 },	-- Pale Skulker
+							{ "n", 81782 },	-- Pale Shade
+						},
+					}),
+				},
 			}),
 			q(35145, {	-- The Pale Threat
 				sourceQuest = 35232,	-- The Call of Oshu'gun
 				qg = 81335,	-- Farseer Drek'Thar
 				coord = { 55.5, 55.9, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Greyseer slain
+						provider = { "n", 81309 },	-- Greyseer
+					}),
+					objective(2, {	-- 0/6 Pale orcs slain
+						providers = {
+							{ "n", 81303 },	-- Pale Subjugator
+							{ "n", 81578 },	-- Pale Subjugator
+							{ "n", 81308 },	-- Pale Skulker
+							{ "n", 81782 },	-- Pale Shade
+						},
+					}),
+				},
 			}),
 			q(35061, {	-- The Pride of Lok-rath
 				sourceQuest = 35060,	-- Terms of Surrender
@@ -1582,6 +2430,10 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 55.5, 42.0, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Uruk Foecleaver slain
+						provider = { "n", 80264 },	-- Uruk Foecleaver <Warsong Commander of Lok-rath>
+						coord = { 55.6, 47.4, DRAENOR_NAGRAND },
+					}),
 					i(118142),	-- Beastrider Belt
 					i(118139),	-- Plainsthunder Waistguard
 					i(118141),	-- Stormsteppe Chain Belt
@@ -1594,6 +2446,10 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 55.5, 42.0, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Uruk Foecleaver slain
+						provider = { "n", 80264 },	-- Uruk Foecleaver <Warsong Commander of Lok-rath>
+						coord = { 55.6, 47.4, DRAENOR_NAGRAND },
+					}),
 					i(118142),	-- Beastrider Belt
 					i(118139),	-- Plainsthunder Waistguard
 					i(118141),	-- Stormsteppe Chain Belt
@@ -1639,6 +2495,27 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 84861,	-- A Fascinating Fungus
 				coord = { 86.6, 28.3, DRAENOR_NAGRAND },
 				groups = {
+					objective(1, {	-- 0/1 Research Journal
+						providers = {
+							{ "i", 115272 },	-- Research Journal
+							{ "o", 234178 },	-- Research Journal
+						},
+						coord = { 88.9, 19.8, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Expedition Supplies
+						providers = {
+							{ "i", 115275 },	-- Expedition Supplies
+							{ "o", 234176 },	-- Expedition Supplies
+						},
+						coord = { 86.1, 20.4, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Anti-Fungal Boots
+						providers = {
+							{ "i", 115274 },	-- Anti-Fungal Boots
+							{ "o", 234169 },	-- Anti-fungal Boots
+						},
+						coord = { 91.8, 21.7, DRAENOR_NAGRAND },
+					}),
 					i(116830),	-- Researcher's Ring
 					i(119063),	-- Sporebat Glowpod Ring
 					i(119071),	-- Sporebat Glowtail Loop
@@ -1659,6 +2536,10 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 					{ 52.0, 68.8, DRAENOR_NAGRAND },
 				},
 				groups = {
+					objective(1, {	-- 0/1 Invalidus slain
+						provider = { "n", 81215 },	-- Invalidus
+						coord = { 52.4, 63.4, DRAENOR_NAGRAND },
+					}),
 					i(118143),	-- Beastrider Gauntlets
 					i(118144),	-- Plainsthunder Handguards
 					i(118146),	-- Stormsteppe Grips
@@ -1674,15 +2555,49 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 					{ 46.8, 57.5, DRAENOR_NAGRAND },
 					{ 52.0, 68.8, DRAENOR_NAGRAND },
 				},
+				groups = {
+					objective(1, {	-- 0/10 Void Terror slain
+						provider = { "n", 81216 },	-- Void Terror
+						coord = { 52.0, 67.0, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/15 Void Tendril slain
+						provider = { "n", 81230 },	-- Void Tendril
+						coord = { 52.6, 68.0, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35271, {	-- The Warsong Threat [H]
 				provider = { "o", 232024 },	-- Warsong Attack Plans
 				coord = { 51.8, 62.0, DRAENOR_NAGRAND },
 				races = HORDE_ONLY,
 				groups = {
-					o(233351, {	-- Mixed Unit Tactics
+					objective(1, {	-- 0/1 Warsong Command Brief
+						providers = {
+							{ "i", 113550 },	-- Warsong Command Brief
+							{ "o", 233350 },	-- Warsong Command Brief
+						},
+						coord = { 52.4, 55.8, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Mixed Unit Tactics
+						providers = {
+							{ "i", 113549 },	-- Mixed Unit Tactics
+							{ "o", 233351 },	-- Mixed Unit Tactics
+						},
 						coord = { 47.1, 56.1, DRAENOR_NAGRAND },
-						groups = { i(113549) },	-- Mixed Unit Tactics (QI!)
+					}),
+					objective(3, {	-- 0/1 Warsong Outrider Orders
+						providers = {
+							{ "i", 113551 },	-- Warsong Outrider Orders
+							{ "o", 233349 },	-- Warsong Outrider Orders
+						},
+						coord = { 51.9, 67.8, DRAENOR_NAGRAND },
+					}),
+					objective(4, {	-- 0/1 Nagrand Scouting Report
+						providers = {
+							{ "i", 113552 },	-- Nagrand Scouting Report
+							{ "o", 232025 },	-- Nagrand Scouting Report
+						},
+						coord = { 54.6, 67.1, DRAENOR_NAGRAND },
 					}),
 				},
 			}),
@@ -1691,15 +2606,57 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 51.8, 62.0, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(233351, {	-- Mixed Unit Tactics
+					objective(1, {	-- 0/1 Warsong Command Brief
+						providers = {
+							{ "i", 113550 },	-- Warsong Command Brief
+							{ "o", 233350 },	-- Warsong Command Brief
+						},
+						coord = { 52.4, 55.8, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Mixed Unit Tactics
+						providers = {
+							{ "i", 113549 },	-- Mixed Unit Tactics
+							{ "o", 233351 },	-- Mixed Unit Tactics
+						},
 						coord = { 47.1, 56.1, DRAENOR_NAGRAND },
-						groups = { i(113549) },	-- Mixed Unit Tactics (QI!)
+					}),
+					objective(3, {	-- 0/1 Warsong Outrider Orders
+						providers = {
+							{ "i", 113551 },	-- Warsong Outrider Orders
+							{ "o", 233349 },	-- Warsong Outrider Orders
+						},
+						coord = { 51.9, 67.8, DRAENOR_NAGRAND },
+					}),
+					objective(4, {	-- 0/1 Nagrand Scouting Report
+						providers = {
+							{ "i", 113552 },	-- Nagrand Scouting Report
+							{ "o", 232025 },	-- Nagrand Scouting Report
+						},
+						coord = { 54.6, 67.1, DRAENOR_NAGRAND },
 					}),
 				},
 			}),
 			q(37981, {	-- The World Famous Ring of Blood!
 				description = "The item that starts this quest has a chance to drop from any of the daily bounties offered in your garrison (Renzik 'The Shiv' for Alliance and Shadow Hunter Ty'jin for Horde).\n\nThe item isn't looted, but will pop directly into your inventory when the quest mob dies. If it doesn't drop the first time, you can camp the mob for more chances. You'll get a total of three invitations, which you can sell or trade.\n",
-				provider = { "i", 122190 },	-- Ring of Blood Invitation
+				qs = 122190,	-- Ring of Blood Invitation (QS!)
+				groups = {
+					objective(1, {	-- 0/1 Skull Chewer pulverized
+						provider = { "n", 85375 },	-- Skull Chewer
+						coord = { 56.0, 13.6, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Fracktus shattered
+						provider = { "n", 85376 },	-- Fracktus
+						coord = { 56.2, 13.6, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Rotvine cut down
+						provider = { "n", 85377 },	-- Rotvine
+						coord = { 56.0, 13.6, DRAENOR_NAGRAND },
+					}),
+					objective(4, {	-- 0/1 Dreshax stomped
+						provider = { "n", 85380 },	-- Dreshax <The Corpse Mauler>
+						coord = { 56.2, 13.6, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34951, {	-- They Call Him Lantresor of the Blade
 				sourceQuest = 34769,	-- A Choice to Make
@@ -1717,6 +2674,15 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				sourceQuest = 34598,	-- The Missing Caravan
 				qg = 79312,	-- Greezlex Fizzpinch
 				coord = { 78.9, 58.8, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/10 Stolen Goods
+						providers = {
+							{ "i", 110719 },	-- Stolen Goods
+							{ "o", 230148 },	-- Stolen Goods
+						},
+						coord = { 75.5, 59.6, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(35085, {	-- Through the Nether
 				sourceQuests = {
@@ -1729,6 +2695,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 					{ 51.8, 58.8, DRAENOR_NAGRAND },
 					{ 46.8, 57.5, DRAENOR_NAGRAND },
 					{ 52.0, 68.8, DRAENOR_NAGRAND },
+				},
+				groups = {
+					objective(1, {	-- 0/1 Travel Into the Twisting Nether
+						provider = { "o", 232147 },	-- Nether Beacon
+						coord = { 50.3, 70.4, DRAENOR_NAGRAND },
+					}),
 				},
 			}),
 			q(35148, {	-- Trouble at the Overwatch
@@ -1750,6 +2722,29 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				qg = 79576,	-- Rangari D'kaan
 				coord = { 63.5, 61.8, DRAENOR_NAGRAND },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Assorted Engineering Parts
+						providers = {
+							{ "i", 112963 },	-- Assorted Engineering Parts
+							{ "o", 231886 },	-- Assorted Engineering Parts
+						},
+						coord = { 62.1, 62.1, DRAENOR_NAGRAND },
+					}),
+					objective(2, {	-- 0/1 Prop Rotor
+						providers = {
+							{ "i", 112957 },	-- Prop Rotor
+							{ "o", 231884 },	-- Prop Rotor
+						},
+						coord = { 63.7, 61.6, DRAENOR_NAGRAND },
+					}),
+					objective(3, {	-- 0/1 Transmission Flywheel
+						providers = {
+							{ "i", 112962 },	-- Transmission Flywheel
+							{ "o", 231885 },	-- Transmission Flywheel
+						},
+						coord = { 63.6, 62.4, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			q(34513, {	-- WANTED: Razorpaw!
 				sourceQuests = {
@@ -1758,6 +2753,12 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				},
 				provider = { "o", 230303 },	-- Bounty Board
 				coord = { 78.9, 58.9, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/1 Razorpaw slain
+						provider = { "n", 79002 },	-- Razorpaw
+						coord = { 75.0, 62.2, DRAENOR_NAGRAND },
+					}),
+				},
 			}),
 			warchiefscommand(q(49549, {	-- Warchief's Command: Nagrand! (Draenor)
 				timeline = { ADDED_7_3_5 },
@@ -1767,61 +2768,327 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 			q(36273, {	-- Whacking Weeds
 				qg = 84632,	-- Marybelle Walsh
 				coord = { 77.4, 47.3, DRAENOR_NAGRAND },
+				groups = {
+					objective(1, {	-- 0/20 Spiteleaf podlings slain
+						providers = {
+							{ "n", 84653 },	-- Spiteleaf Sprout
+							{ "n", 84656 },	-- Spiteleaf Stabber
+							{ "n", 84863 },	-- King Bippy Bop <King of the Spiteleaves and the First Podlings>
+							{ "n", 85012 },	-- Spiteleaf Stabber
+							{ "n", 84654 },	-- Spiteleaf Spitter
+							{ "n", 84657 },	-- Spiteleaf Mender
+							{ "n", 85010 },	-- Spiteleaf Spitter
+							{ "n", 84655 },	-- Spiteleaf Squirt
+							{ "n", 85011 },	-- Spiteleaf Sprout
+						},
+					}),
+				},
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- TODO: Check SQ
 				q(37629, {	-- Assault on Mok'gol Watchpost (A)
 					coord = { 44.0, 36.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Disrupt the Warsong
+							providers = {
+								{ "n", 72571 },	-- Mok'gol Brutalizer
+								{ "n", 86657 },	-- Mok'gol Grunt
+								{ "n", 86955 },	-- Sunspring Warsong Minus Mob
+								{ "n", 86656 },	-- Nagrand Savager
+								{ "n", 86660 },	-- Mok'gol Raider
+								{ "n", 87264 },	-- Warsong Totem
+								{ "n", 83049 },	-- Packleader Vor'gash <Warsong Clan>
+								{ "n", 86659 },	-- Mok'gol Wolfsong
+								{ "n", 86957 },	-- Sunspring Warsong Tier 1
+								{ "n", 87385 },	-- Mok'gol Raider
+								{ "n", 86658 },	-- Mok'gol Pack-Leader
+								{ "n", 86960 },	-- Dahrok Boneshatter
+							},
+						}),
+					},
 				}),
 				q(37630, {	-- Assault on Mok'gol Watchpost (H)
 					coord = { 44.0, 36.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Disrupt the Warsong
+							providers = {
+								{ "n", 72571 },	-- Mok'gol Brutalizer
+								{ "n", 86657 },	-- Mok'gol Grunt
+								{ "n", 86955 },	-- Sunspring Warsong Minus Mob
+								{ "n", 86656 },	-- Nagrand Savager
+								{ "n", 86660 },	-- Mok'gol Raider
+								{ "n", 87264 },	-- Warsong Totem
+								{ "n", 83049 },	-- Packleader Vor'gash <Warsong Clan>
+								{ "n", 86659 },	-- Mok'gol Wolfsong
+								{ "n", 86957 },	-- Sunspring Warsong Tier 1
+								{ "n", 87385 },	-- Mok'gol Raider
+								{ "n", 86658 },	-- Mok'gol Pack-Leader
+								{ "n", 86960 },	-- Dahrok Boneshatter
+							},
+						}),
+					},
 				}),
 				q(36818, {	-- Assault on Mok'gol Watchpost (A)
 					coord = { 44.0, 36.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Disrupt the Warsong
+							providers = {
+								{ "n", 72571 },	-- Mok'gol Brutalizer
+								{ "n", 86657 },	-- Mok'gol Grunt
+								{ "n", 86955 },	-- Sunspring Warsong Minus Mob
+								{ "n", 86656 },	-- Nagrand Savager
+								{ "n", 86660 },	-- Mok'gol Raider
+								{ "n", 87264 },	-- Warsong Totem
+								{ "n", 83049 },	-- Packleader Vor'gash <Warsong Clan>
+								{ "n", 86659 },	-- Mok'gol Wolfsong
+								{ "n", 86957 },	-- Sunspring Warsong Tier 1
+								{ "n", 87385 },	-- Mok'gol Raider
+								{ "n", 86658 },	-- Mok'gol Pack-Leader
+								{ "n", 86960 },	-- Dahrok Boneshatter
+							},
+						}),
+					},
 				}),
 				q(36819, {	-- Assault on Mok'gol Watchpost (H)
 					coord = { 44.0, 36.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Disrupt the Warsong
+							providers = {
+								{ "n", 72571 },	-- Mok'gol Brutalizer
+								{ "n", 86657 },	-- Mok'gol Grunt
+								{ "n", 86955 },	-- Sunspring Warsong Minus Mob
+								{ "n", 86656 },	-- Nagrand Savager
+								{ "n", 86660 },	-- Mok'gol Raider
+								{ "n", 87264 },	-- Warsong Totem
+								{ "n", 83049 },	-- Packleader Vor'gash <Warsong Clan>
+								{ "n", 86659 },	-- Mok'gol Wolfsong
+								{ "n", 86957 },	-- Sunspring Warsong Tier 1
+								{ "n", 87385 },	-- Mok'gol Raider
+								{ "n", 86658 },	-- Mok'gol Pack-Leader
+								{ "n", 86960 },	-- Dahrok Boneshatter
+							},
+						}),
+					},
 				}),
 				q(37627, {	-- Assault on the Broken Precipice (A)
 					coord = { 39.0, 18.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Exploit the conflict at the Broken Precipice
+							providers = {
+								{ "n", 83575 },	-- Sledgebasher
+								{ "n", 83641 },	-- Sledgebasher
+								{ "n", 87640 },	-- Minus Mob
+								{ "n", 83577 },	-- Arcanist Earthsmasher
+								{ "n", 83645 },	-- Arcanist Earthsmasher
+								{ "n", 88116 },	-- Pit Slayer's Trophy
+								{ "n", 83570 },	-- Defiant Drudge
+								{ "n", 83655 },	-- Brokyo
+								{ "n", 87538 },	-- Vizier Dar'gud
+								{ "n", 87642 },	-- Tier 1 Mob
+								{ "n", 83640 },	-- Dominating Drudge
+								{ "n", 83831 },	-- Broken Drudge
+							},
+						}),
+					},
 				}),
 				q(37628, {	-- Assault on the Broken Precipice (H)
 					coord = { 39.0, 18.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Exploit the conflict at the Broken Precipice
+							providers = {
+								{ "n", 83575 },	-- Sledgebasher
+								{ "n", 83641 },	-- Sledgebasher
+								{ "n", 87640 },	-- Minus Mob
+								{ "n", 83577 },	-- Arcanist Earthsmasher
+								{ "n", 83645 },	-- Arcanist Earthsmasher
+								{ "n", 88116 },	-- Pit Slayer's Trophy
+								{ "n", 83570 },	-- Defiant Drudge
+								{ "n", 83655 },	-- Brokyo
+								{ "n", 87538 },	-- Vizier Dar'gud
+								{ "n", 87642 },	-- Tier 1 Mob
+								{ "n", 83640 },	-- Dominating Drudge
+								{ "n", 83831 },	-- Broken Drudge
+							},
+						}),
+					},
 				}),
 				q(36816, {	-- Assault on the Broken Precipice (A)
 					coord = { 39.0, 18.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Exploit the conflict at the Broken Precipice
+							providers = {
+								{ "n", 83575 },	-- Sledgebasher
+								{ "n", 83641 },	-- Sledgebasher
+								{ "n", 87640 },	-- Minus Mob
+								{ "n", 83577 },	-- Arcanist Earthsmasher
+								{ "n", 83645 },	-- Arcanist Earthsmasher
+								{ "n", 88116 },	-- Pit Slayer's Trophy
+								{ "n", 83570 },	-- Defiant Drudge
+								{ "n", 83655 },	-- Brokyo
+								{ "n", 87538 },	-- Vizier Dar'gud
+								{ "n", 87642 },	-- Tier 1 Mob
+								{ "n", 83640 },	-- Dominating Drudge
+								{ "n", 83831 },	-- Broken Drudge
+							},
+						}),
+					},
 				}),
 				q(36817, {	-- Assault on the Broken Precipice (H)
 					coord = { 39.0, 18.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Exploit the conflict at the Broken Precipice
+							providers = {
+								{ "n", 83575 },	-- Sledgebasher
+								{ "n", 83641 },	-- Sledgebasher
+								{ "n", 87640 },	-- Minus Mob
+								{ "n", 83577 },	-- Arcanist Earthsmasher
+								{ "n", 83645 },	-- Arcanist Earthsmasher
+								{ "n", 88116 },	-- Pit Slayer's Trophy
+								{ "n", 83570 },	-- Defiant Drudge
+								{ "n", 83655 },	-- Brokyo
+								{ "n", 87538 },	-- Vizier Dar'gud
+								{ "n", 87642 },	-- Tier 1 Mob
+								{ "n", 83640 },	-- Dominating Drudge
+								{ "n", 83831 },	-- Broken Drudge
+							},
+						}),
+					},
 				}),
 				q(36820, {	-- Assault on the Gorian Proving Grounds (A)
 					coord = { 57.0, 17.0, DRAENOR_NAGRAND },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Dominate the Gorian Proving Grounds
+							providers = {
+								{ "n", 84760 },	-- Nascent Brawler
+								{ "n", 88200 },	-- Minus Mob
+								{ "n", 88497 },	-- Exotic Beast Merchant
+								{ "n", 88524 },	-- Larva Pit Fodder
+								{ "n", 88930 },	-- Highmaul Pit Slave
+								{ "n", 87310 },	-- Drunken Scrapper
+								{ "n", 88478 },	-- Nascent Brawler
+								{ "n", 88498 },	-- Pit Beast Handler
+								{ "n", 88525 },	-- Reaver Pit Fodder
+								{ "n", 88946 },	-- Highmaul Pit Slave
+								{ "n", 88199 },	-- Goren Pit Fodder
+								{ "n", 88496 },	-- Pit Beast Handler
+							},
+						}),
+					},
 				}),
 				q(36821, {	-- Assault on the Gorian Proving Grounds (H)
 					coord = { 57.0, 17.0, DRAENOR_NAGRAND },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/100% Dominate the Gorian Proving Grounds
+							providers = {
+								{ "n", 84760 },	-- Nascent Brawler
+								{ "n", 88200 },	-- Minus Mob
+								{ "n", 88497 },	-- Exotic Beast Merchant
+								{ "n", 88524 },	-- Larva Pit Fodder
+								{ "n", 88930 },	-- Highmaul Pit Slave
+								{ "n", 87310 },	-- Drunken Scrapper
+								{ "n", 88478 },	-- Nascent Brawler
+								{ "n", 88498 },	-- Pit Beast Handler
+								{ "n", 88525 },	-- Reaver Pit Fodder
+								{ "n", 88946 },	-- Highmaul Pit Slave
+								{ "n", 88199 },	-- Goren Pit Fodder
+								{ "n", 88496 },	-- Pit Beast Handler
+							},
+						}),
+					},
 				}),
 				q(35379, {	-- Hemet's Happy Hunting Grounds
 					coord = { 87.7, 46.8, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/15 Nagrand Prowler slain
+							provider = { "n", 81902 },	-- Nagrand Prowler
+							coord = { 88.8, 46.2, DRAENOR_NAGRAND },
+						}),
+						objective(2, {	-- 0/1 Lupe slain
+							provider = { "n", 82205 },	-- Lupe
+							coord = { 87.6, 45.0, DRAENOR_NAGRAND },
+						}),
+						objective(3, {	-- 0/1 Loup slain
+							provider = { "n", 82209 },	-- Loup
+							coord = { 87.6, 45.8, DRAENOR_NAGRAND },
+						}),
+						objective(4, {	-- 0/1 Big Pete slain
+							provider = { "n", 82202 },	-- Big Pete
+							coord = { 88.6, 44.0, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 				q(34723, {	-- Ironfist Harbor
 					coord = { 40.0, 74.4, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/30 Orc Soldiers slain
+							providers = {
+								{ "n", 79581 },	-- Iron Guard
+								{ "n", 79588 },	-- General Kull'krosh <Commander of Ironfist Harbor>
+								{ "n", 79725 },	-- Captain Ironbeard <Scourge of the Iron Seas>
+								{ "n", 79754 },	-- Warsong Initiate
+								{ "n", 79584 },	-- Iron Arbalester
+								{ "n", 79591 },	-- Warsong Initiate
+								{ "n", 79736 },	-- Captain Bashgar <Elite Blackrock Miner>
+								{ "n", 80080 },	-- Bolkar the Cruel <Iron Horde Scout Leader>
+							},
+						}),
+						objective(2, {	-- 0/12 Dock Supply Crates destroyed
+							provider = { "o", 230653 },	-- Iron Supply Crate
+							coord = { 38.6, 75.2, DRAENOR_NAGRAND },
+						}),
+						objective(3, {	-- 0/1 Highmaul Emissary Rezlorg slain
+							provider = { "n", 79651 },	-- Rezlorg <Highmaul Emissary>
+							coord = { 38.2, 73.2, DRAENOR_NAGRAND },
+						}),
+						objective(4, {	-- 0/1 Iron Horde Commander Kull'krosh slain
+							provider = { "n", 79588 },	-- General Kull'krosh <Commander of Ironfist Harbor>
+							coord = { 37.6, 71.6, DRAENOR_NAGRAND },
+						}),
+					},
 				}),
 				q(37280, {	-- Snarlpaw Ledge
 					coord = { 79.1, 29.0, DRAENOR_NAGRAND },
+					groups = {
+						objective(1, {	-- 0/6 Frightened spirits released
+							providers = {
+								{ "n", 88811 },	-- Frightened Spirit
+								{ "n", 88812 },	-- Frightened Spirit
+								{ "n", 88813 },	-- Saberon Ambusher
+							},
+							coords = {
+								{ 78.6, 28.2, DRAENOR_NAGRAND },
+								{ 78.2, 29.4, DRAENOR_NAGRAND },
+							},
+						}),
+						objective(2, {	-- 0/15 Snarlpaw saberon slain
+							providers = {
+								{ "n", 88358 },	-- Snarlpaw Razortooth
+								{ "n", 88363 },	-- Snarlpaw Shadowfang
+								{ "n", 88365 },	-- Snarlpaw Bloodtracker
+								{ "n", 88361 },	-- Boneseer Cold-Eye
+							},
+							coords = {
+								{ 77.6, 28.6, DRAENOR_NAGRAND },
+								{ 79.6, 28.8, DRAENOR_NAGRAND },
+								{ 78.4, 26.0, DRAENOR_NAGRAND },
+								{ 79.6, 30.2, DRAENOR_NAGRAND },
+							},
+						}),
+					},
 				}),
 			}),
 		}),

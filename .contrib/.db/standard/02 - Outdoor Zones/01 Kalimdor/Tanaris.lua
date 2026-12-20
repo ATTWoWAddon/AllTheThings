@@ -1250,6 +1250,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Blisterpaw Hyenas Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			q(25021, {	-- Blood to Thrive
 				qg = 38927,	-- Mazoga
@@ -1321,6 +1326,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Glasshide Basilisks Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			{
 				allianceQuestData = q(4508, {	-- Calm Before the Storm (1/2) [A]
@@ -1652,7 +1662,7 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			q(351, {	-- Find OOX-17/TN!
 				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
-				provider = { "i", 8623 },	-- OOX-17/TN Distress Beacon
+				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
 				lvl = lvlsquish(43, 43, 15),
 			}),
 			q(25565, {	-- Fragments of Language (A)
@@ -1804,6 +1814,9 @@ maproot(KALIMDOR, TANARIS, {
 				races = HORDE_ONLY,
 				lvl = 120,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Gallywix
+						provider = { "n", 136683 },	-- Trade Prince Gallywix
+					}),
 					i(165845),	-- Feathers (PET!)
 				},
 			}),
@@ -2025,14 +2038,12 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			q(3914, {	-- Linken's Sword
 				sourceQuest = 3913,	-- A Grave Situation
-				providers = {
-					{ "o", 148504 },	-- A Conspicuous Gravestone
-					{ "i",  11162 },	-- Linken's Superior Sword
-				},
+				provider = { "o", 148504 },	-- A Conspicuous Gravestone
 				coord = { 53.9, 29.0, TANARIS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNGORO_CRATER },
 				lvl = 47,
+				qi = 11162,	-- Linken's Superior Sword (PQI!)
 			}),
 			q(25054, {	-- Lootin' Plunder
 				sourceQuest = 25050,	-- Rocket Rescue (A)
@@ -2295,6 +2306,10 @@ maproot(KALIMDOR, TANARIS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/40 Southsea Blockader slain
+						provider = { "n", 40583 },	-- Southsea Blockader
+						coord = { 62.4, 29.4, TANARIS },
+					}),
 					i(56859),	-- Nasmira's Soup Stirrer
 					i(56860),	-- Dud Bomb
 					i(56861),	-- Salvaged Steamwheedle Helm
@@ -2311,6 +2326,10 @@ maproot(KALIMDOR, TANARIS, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/40 Southsea Blockader slain
+						provider = { "n", 40583 },	-- Southsea Blockader
+						coord = { 62.4, 29.4, TANARIS },
+					}),
 					i(56863),	-- Nasmira's Soup Stirrer
 					i(56864),	-- Dud Bomb
 					i(56865),	-- Salvaged Steamwheedle Helm
@@ -2341,7 +2360,7 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 41.8, 57.4, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(52047) },	-- Sandscraper's Scarab (QI!)
+				qi = 52047,	-- Sandscraper's Scarab (PQI!)
 			}),
 			q(25091, {	-- Sandsorrow Watch
 				sourceQuest = 25115,	-- Blisterpaw Butchery
@@ -2372,6 +2391,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/12 Fire Rocs Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			q(3520, {	-- Screecher Spirits
 				qg = 8579,	-- Yeh'kinya
@@ -2452,7 +2476,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(2876, {	-- Ship Schedules
-				provider = { "i", 9250 },	-- Ship Schedule
+				qs = 9250,	-- Ship Schedule (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 40,
 			}),
@@ -2466,9 +2490,9 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 54.4, 27.2, TANARIS },
 				timeline = { REMOVED_3_0_2 },	-- Originally supposed to be removed in 4.0.3, but Wrath Classic was weird.
 				cost = {
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-					{ "i", 10559, 6 },	-- Mithril Tube
+					{ "i", 4384, 5 },	-- Explosive Sheep
+					{ "i", 4394, 20 },	-- Big Iron Bomb
+					{ "i", 10507, 20 },	-- Solid Dynamite
 				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
@@ -2701,13 +2725,11 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(25421, {	-- The Grand Tablet (A)
-				providers = {
-					{ "o", 202474 },	-- Antediluvean Chest
-					{ "i",  52470 },	-- The Grand Tablet (QI!)
-				},
+				provider = { "o", 202474 },	-- Antediluvean Chest
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 52470,	-- The Grand Tablet (PQI!)
 				groups = {
 					i(56897),	-- Hieroglyphic Helm
 					i(56898),	-- Translation Boots
@@ -2715,13 +2737,11 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(25107, {	-- The Grand Tablet (H)
-				providers = {
-					{ "o", 202474 },	-- Antediluvean Chest
-					{ "i",  52470 },	-- The Grand Tablet (QI!)
-				},
+				provider = { "o", 202474 },	-- Antediluvean Chest
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 52470,	-- The Grand Tablet (PQI!)
 				groups = {
 					i(56900),	-- Hieroglyphic Helm
 					i(56901),	-- Translation Boots
@@ -3042,7 +3062,12 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 44.5, 52.6, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(52038) },	-- Refurbished Ogre Suit (QI!)
+				groups = {
+					objective(1, {	-- 0/10 "Signatures" Obtained
+						provider = { "i", 52038 },	-- Refurbished Ogre Suit
+					}),
+					i(52038),	-- Refurbished Ogre Suit (QI!)
+				},
 			}),
 			q(2875, {	-- WANTED: Andre Firebeard
 				providers = {
