@@ -759,14 +759,8 @@ if BuyAllBackend then
 			if myToken == token then OnSettled(); end
 		end);
 	end);
-	-- Searches for the job's item, unless it turns out to be over its price limit once loaded
+	-- Searches for the job's item
 	SearchJob = function(job)
-		if job.checkLimit and job.price > GetMaximumPriceForItem(job.itemID) then
-			total = total - 1;
-			-- No query was sent, so move on right away: waiting 0.3 seconds for each of these made the end of a
-			-- long run (where most queued items turn out to be over the limit) take 20+ seconds
-			return ProcessNext();
-		end
 		Query(function() Backend.Search(job) end);
 	end
 	ProcessNext = function()
@@ -812,34 +806,32 @@ if BuyAllBackend then
 			end
 		end);
 	end
-	StartBuyAll = function(group)
-		if running then
-			app.print(L.AUCTIONS_BUY_ALL_RUNNING or "Buy All is already running.");
-			return;
-		end
-		if not Backend.IsOpen() then
-			app.print(L.AUCTIONS_BUY_ALL_OPEN_AH or "Open the Auction House to use Buy All.");
-			return;
-		end
+	-- Fills the queue with the rows the Appearances list shows (the same checks as the window's VisibilityFilter)
+	-- and returns how many candidates still wait for their vendor price, which the Maximum Above Vendor Price needs.
+	local function BuildQueue(group)
 		wipe(queue);
-		local seen = {};
-		local maxPrice, known;
+		local seen, pending = {}, 0;
+		local itemID, price, maxPrice, known;
 		for _,o in ipairs(group.g or app.EmptyTable) do
-			local itemID, price = o.itemID, o.price;
+			itemID, price = o.itemID, o.price;
 			-- Only things ATT tracks as collectible and still missing (some items have an appearance
 			-- but aren't collectible, e.g. profession tools like the Arclight Spanner).
-			-- Items whose vendor price isn't loaded yet are checked against their limit once they load.
-			if itemID and price and price > 0 then
+			if itemID and price and price > 0 and o.collectible and not o.collected and not o.saved and not seen[itemID] then
 				maxPrice, known = GetMaximumPriceForItem(itemID);
-				if (price <= maxPrice or (not known and price <= MaximumPrice)) and o.collectible and not o.collected
-					and not o.saved and (o.visible ~= false or not known) and not seen[itemID] then
+				if not known then
+					pending = pending + 1;
+				elseif price <= maxPrice and app.VisibilityFilter(o) then
 					seen[itemID] = true;
-					queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price, checkLimit = not known };
+					queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price };
 				end
 			end
 		end
+		return pending;
+	end
+	local function BeginBuyAll()
 		total, bought = #queue, 0;
 		if total < 1 then
+			running = false;
 			app.print(L.AUCTIONS_BUY_ALL_NOTHING or "There are no uncollected appearances within your Maximum Price to buy.");
 			return;
 		end
@@ -853,6 +845,36 @@ if BuyAllBackend then
 		end
 		running = true;
 		ProcessNext();
+	end
+	-- How long (seconds) Buy All waits for missing vendor prices before it starts without those items
+	local PRICE_WAIT, PRICE_WAIT_STEP = 10, 0.5;
+	StartBuyAll = function(group)
+		if running then
+			app.print(L.AUCTIONS_BUY_ALL_RUNNING or "Buy All is already running.");
+			return;
+		end
+		if not Backend.IsOpen() then
+			app.print(L.AUCTIONS_BUY_ALL_OPEN_AH or "Open the Auction House to use Buy All.");
+			return;
+		end
+		-- Items whose vendor price isn't loaded yet aren't in the list until it loads (the window then refreshes),
+		-- so wait for those first: Buy All must only buy what the list shows.
+		local pending = BuildQueue(group);
+		if pending < 1 then return BeginBuyAll(); end
+		running = true;
+		app.print((rawget(L, "AUCTIONS_BUY_ALL_LOADING") or "Loading the vendor prices of %d items first..."):format(pending));
+		local waited = 0;
+		local function Wait()
+			if not running then return end
+			if not Backend.IsOpen() then return Finish() end
+			waited = waited + PRICE_WAIT_STEP;
+			pending = BuildQueue(group);
+			if pending > 0 and waited < PRICE_WAIT then
+				return C_Timer_After(PRICE_WAIT_STEP, Wait);
+			end
+			BeginBuyAll();
+		end
+		C_Timer_After(PRICE_WAIT_STEP, Wait);
 	end
 	-- Stop if the Auction House closes mid-run.
 	local closer = CreateFrame("Frame");
