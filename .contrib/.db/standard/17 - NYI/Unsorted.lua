@@ -2965,7 +2965,7 @@ root(ROOTS.Unsorted, {
 			i(275574),	-- [PH] Broomstick Spice - Red
 			i(275655),	-- Venom Serpent - White
 			i(275703),	-- ArcaneGolem2 Pet - Red
-			i(276138),	-- Any Ingredient [DNT
+			i(276138),	-- Any Ingredient [DNT]
 			i(276142),	-- Corrosive Palimpsest
 			i(276407),	-- [PH] Rainbow Axe - 1h - Purple
 			i(276411),	-- [PH] Rainbow Axe - 2h - Purple
