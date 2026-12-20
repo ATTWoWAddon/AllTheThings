@@ -465,13 +465,15 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
 			cost = {
-				{ "i", 16722, 1 },	-- Lightforge Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/15 Winterspring Blood Sample
 					provider = { "i", 21928 },	-- Winterspring Blood Sample
+				}),
+				objective(2, {	-- 0/1 Lightforge Bracers
+					cost = {{ "i", 16722, 1 }},	-- Lightforge Bracers
 				}),
 				i(226985),	-- Soulforge Wristguards
 				i(226977),	-- Soulforge Bindings
@@ -509,13 +511,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
-			cost = {
-				{ "i", 16725, 1 },	-- Lightforge Boots
-				{ "i", 16728, 1 },	-- Lightforge Legplates
-				{ "i", 16729, 1 },	-- Lightforge Spaulders
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Lightforge Boots
+					cost = {{ "i", 16725, 1 }},	-- Lightforge Boots
+				}),
+				objective(2, {	-- 0/1 Lightforge Legplates
+					cost = {{ "i", 16728, 1 }},	-- Lightforge Legplates
+				}),
+				objective(3, {	-- 0/1 Lightforge Spaulders
+					cost = {{ "i", 16729, 1 }},	-- Lightforge Spaulders
+				}),
 				i(227368, {	-- Merciful Boots, Legs, and Shoulders Set
 					-- Holy
 					i(226983),	-- Soulforge Treads
@@ -586,12 +592,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.BLACKROCK_DEPTHS, MAP.STRATHOLME },
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
-			cost = {
-				{ "i", 16723, 1 },	-- Lightforge Belt
-				{ "i", 16724, 1 },	-- Lightforge Gauntlets
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Lightforge Belt
+					cost = {{ "i", 16723, 1 }},	-- Lightforge Belt
+				}),
+				objective(2, {	-- 0/1 Lightforge Gauntlets
+					cost = {{ "i", 16724, 1 }},	-- Lightforge Gauntlets
+				}),
 				i(227343, {	-- Merciful Gloves and Belt Set
 					-- Holy
 					i(226982),	-- Soulforge Fists
@@ -652,12 +660,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
-			cost = {
-				{ "i", 16727, 1 },	-- Lightforge Helm
-				{ "i", 16726, 1 },	-- Lightforge Breastplate
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Lightforge Helm
+					cost = {{ "i", 16727, 1 }},	-- Lightforge Helm
+				}),
+				objective(2, {	-- 0/1 Lightforge Breastplate
+					cost = {{ "i", 16726, 1 }},	-- Lightforge Breastplate
+				}),
 				i(227390, {	-- Merciful Helm and Chestpiece Set
 					-- Holy
 					i(226981),	-- Soulforge Crown
@@ -1011,7 +1021,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
 			cost = {
-				{ "i", 16671, 1 },	-- Bindings of Elements
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
@@ -1025,6 +1034,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						11736,	-- Stonelash Pincer
 						11735,	-- Stonelash Scorpid
 					},
+				}),
+				objective(2, {	-- 0/1 Bindings of Elements
+					cost = {{ "i", 16671, 1 }},	-- Bindings of Elements
 				}),
 				i(227001),	-- Bindings of The Five Thunders
 				i(227009),	-- Bracers of The Five Thunders
@@ -1085,13 +1097,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
-			cost = {
-				{ "i", 16670, 1 },	-- Boots of Elements
-				{ "i", 16668, 1 },	-- Kilt of Elements
-				{ "i", 16669, 1 },	-- Pauldrons of Elements
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Boots of Elements
+					cost = {{ "i", 16670, 1 }},	-- Boots of Elements
+				}),
+				objective(2, {	-- 0/1 Kilt of Elements
+					cost = {{ "i", 16668, 1 }},	-- Kilt of Elements
+				}),
+				objective(3, {	-- 0/1 Pauldrons of Elements
+					cost = {{ "i", 16669, 1 }},	-- Pauldrons of Elements
+				}),
 				i(227375, {	-- Relief's Boots, Legs, and Shoulders Set
 					-- Restoration
 					i(227015),	-- Greaves of The Five Thunders
@@ -1154,12 +1170,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
-			cost = {
-				{ "i", 16673, 1 },	-- Cord of Elements
-				{ "i", 16672, 1 },	-- Gauntlets of Elements
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Cord of Elements
+					cost = {{ "i", 16673, 1 }},	-- Cord of Elements
+				}),
+				objective(2, {	-- 0/1 Gauntlets of Elements
+					cost = {{ "i", 16672, 1 }},	-- Gauntlets of Elements
+				}),
 				i(227350, {	-- Relief's Gloves and Belt Set
 					-- Restoration
 					i(227014),	-- Grasp of The Five Thunders
@@ -1223,12 +1241,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
-			cost = {
-				{ "i", 16667, 1 },	-- Coif of Elements
-				{ "i", 16666, 1 },	-- Vest of Elements
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Coif of Elements
+					cost = {{ "i", 16667, 1 }},	-- Coif of Elements
+				}),
+				objective(2, {	-- 0/1 Vest of Elements
+					cost = {{ "i", 16666, 1 }},	-- Vest of Elements
+				}),
 				i(227397, {	-- Relief's Helm and Chestpiece Set
 					-- Restoration
 					i(227013),	-- Crown of The Five Thunders
@@ -1538,8 +1558,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16014,	-- Mux Manascrambler
 			coord = { 52.4, 27.2, MAP.TANARIS },
 			maps = { MAP.WINTERSPRING },
-			cost = { { "i", 21939, 1 } },	-- Fel Elemental Rod
 			lvl = 58,
+			groups = {
+				objective(1, {	-- 0/1 Fel Elemental Rod
+					cost = {{ "i", 21939, 1 }},	-- Fel Elemental Rod
+				}),
+			},
 		}),
 		{	-- A Supernatural Device
 			allianceQuestData = q(8922, {	-- A Supernatural Device [A]
@@ -1601,13 +1625,21 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sourceQuest = 8946,	-- Proof of Life
 			qg = 16016,	-- Anthion Harmon
 			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
-			cost = {
-				{ "i", 11371, 3 },	-- Dark Iron Bar
-				{ "i", 12810, 20 },	-- Enchanted Leather
-				{ "i", 14342, 3 },	-- Mooncloth
-				{ "i", 15407, 4 },	-- Cured Rugged Hide
-			},
 			lvl = 58,
+			groups = {
+				objective(1, {	-- 0/3 Dark Iron Bar
+					cost = {{ "i", 11371, 3 }},	-- 3x Dark Iron Bar
+				}),
+				objective(2, {	-- 0/20 Enchanted Leather
+					cost = {{ "i", 12810, 20 }},	-- 20x Enchanted Leather
+				}),
+				objective(3, {	-- 0/3 Mooncloth
+					cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+				}),
+				objective(4, {	-- 0/4 Cured Rugged Hide
+					cost = {{ "i", 15407, 4 }},	-- 4x Cured Rugged Hide
+				}),
+			},
 		}),
 		{	-- Back to the Beginning
 			allianceQuestData = q(8997, {	-- Back to the Beginning [A]
@@ -1767,11 +1799,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = { { "i", 13512, 1 } },	-- Flask of Supreme Power
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/40 Blackrock Bracer
 					provider = { "i", 22138 },	-- Blackrock Bracer
+				}),
+				objective(2, {	-- 0/1 Flask of Supreme Power
+					cost = {{ "i", 13512, 1 }},	-- Flask of Supreme Power
 				}),
 			},
 		}),
@@ -1891,9 +1925,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = { { "i", 22048, 1 } },	-- Lord Valthalak's Amulet
 			cr = 16042,	-- Lord Valthalak
 			lvl = 58,
+			groups = {
+				objective(2, {	-- 0/1 Lord Valthalak's Amulet
+					cost = {{ "i", 22048, 1 }},	-- Lord Valthalak's Amulet
+				}),
+			},
 		}),
 		q(8986, {	-- More Components of Importance [DRUID, PALADIN, SHAMAN]
 			sourceQuest = 8970,	-- I See Alcaz Island In Your Future...
@@ -1986,9 +2024,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = { { "i", 22056, 1 } },	-- Brazier of Beckoning [Lord Valthalak]
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Brazier of Beckoning [Lord Valthalak]
+					cost = {{ "i", 22056, 1 }},	-- Brazier of Beckoning [Lord Valthalak]
+				}),
 				i(22057),	-- Brazier of Invocation
 				i(22344),	-- Brazier of Invocation: User's Manual
 			},
@@ -2042,13 +2082,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			coord = { 52.4, 27.2, MAP.TANARIS },
 			maps = { MAP.BURNING_STEPPES },
 			cost = {
-				{ "i", 16006, 1 },	-- Delicate Arcanite Converter
-				{ "i", 16203, 4 },	-- Greater Eternal Essence
-				{ "i", 13423, 10 },	-- Stonescale Oil
 				{ "g", 400000 },	-- 40g
 			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Delicate Arcanite Converter
+					cost = {{ "i", 16006, 1 }},	-- Delicate Arcanite Converter
+				}),
+				objective(2, {	-- 0/4 Greater Eternal Essence
+					cost = {{ "i", 16203, 4 }},	-- 4x Greater Eternal Essence
+				}),
+				objective(3, {	-- 0/10 Stonescale Oil
+					cost = {{ "i", 13423, 10 }},	-- 10x Stonescale Oil
+				}),
 				objective(4, {	-- 0/25 Volcanic Ash
 					providers = {
 						{ "i",  22338 },	-- Volcanic Ash
@@ -2070,14 +2116,16 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				237,	-- Court of the Highborne
 				238,	-- Prison of Immol'Thar
 			},
-			cost = {
-				{ "i", 20520, 4 },	-- Dark Rune
-				{ "i", 14344, 8 },	-- Large Brilliant Shard
-			},
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Jeering Spectre's Essence
 					provider = { "i", 22224 },	-- Jeering Spectre's Essence
+				}),
+				objective(2, {	-- 0/4 Dark Rune
+					cost = {{ "i", 20520, 4 }},	-- 4x Dark Rune
+				}),
+				objective(3, {	-- 0/8 Large Brilliant Shard
+					cost = {{ "i", 14344, 8 }},	-- 8x Large Brilliant Shard
 				}),
 			},
 		}),

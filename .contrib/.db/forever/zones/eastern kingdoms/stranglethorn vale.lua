@@ -359,9 +359,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				sourceQuest = 7810,	-- Arena Master
 				qg = 14508,	-- Short John Mithril
 				coord = { 29.6, 47.4, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 18706, 12 } },	-- Arena Master (trinket)
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/12 Arena Master (trinket)
+						cost = {{ "i", 18706, 12 }},	-- 12x Arena Master (trinket)
+					}),
 					i(19024),	-- Arena Grand Master
 				},
 			})),
@@ -390,10 +392,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			q(204, {	-- Bad Medicine
 				qg = 733,	-- Sergeant Yohwa
 				coord = { 38.0, 3.3, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 2633, 7 } },	-- Jungle Remedy
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/7 Jungle Remedy
+						cost = {{ "i", 2633, 7 }},	-- 7x Jungle Remedy
+					}),
 					objective(2, {	-- 0/1 Venom Fern Extract
 						providers = {
 							{ "i", 2634 },	-- Venom Fern Extract

@@ -108,14 +108,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 			q(565, {	-- Bartolo's Yeti Fur Cloak
 				qg = 2438,	-- Bartolo Ginsetti
 				coord = { 49.4, 55.5, MAP.HILLSBRAD_FOOTHILLS },
-				cost = {
-					{ "i", 2997, 1 },	-- Bolt of Woolen Cloth
-					{ "i", 2321, 1 },	-- Fine Thread
-					{ "i", 3719, 1 },	-- Hillman's Cloak
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Bolt of Woolen Cloth
+						cost = {{ "i", 2997, 1 }},	-- Bolt of Woolen Cloth
+					}),
+					objective(2, {	-- 0/1 Fine Thread
+						cost = {{ "i", 2321, 1 }},	-- Fine Thread
+					}),
+					objective(3, {	-- 0/1 Hillman's Cloak
+						cost = {{ "i", 3719, 1 }},	-- Hillman's Cloak
+					}),
 					objective(4, {	-- 0/10 Yeti Fur
 						provider = { "i", 3720 },	-- Yeti Fur
 						crs = {
@@ -457,10 +461,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				qg = 2055,	-- Master Apothecary Faranell
 				qi = 3508,	-- Mudsnout Mixture
 				coord = { 48.89, 69.21, MAP.UNDERCITY },
-				cost = { { "i", 3388, 1 } },	-- Lesser Troll's Blood Elixir
 				races = HORDE_ONLY,
 				lvl = 24,
 				groups = {
+					objective(1, {	-- 0/1 Lesser Troll's Blood Elixir
+						cost = {{ "i", 3388, 1 }},	-- Lesser Troll's Blood Elixir
+					}),
 					objective(2, {	-- 0/5 Daggerspine Scale
 						provider = { "i", 3509 },	-- Daggerspine Scale
 						crs = {

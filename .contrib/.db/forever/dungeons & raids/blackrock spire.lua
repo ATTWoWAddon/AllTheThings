@@ -134,15 +134,23 @@ instanceroot(229, {	-- Blackrock Spire
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
 				maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 10 },	-- Frayed Abomination Stitching
-					{ "i", 12360, 5 },	-- Arcanite Bar
-					{ "i", 12753, 5 },	-- Skin of Shadow
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/10 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 10 }},	-- 10x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/5 Arcanite Bar
+						cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+					}),
+					objective(4, {	-- 0/5 Skin of Shadow
+						cost = {{ "i", 12753, 5 }},	-- 5x Skin of Shadow
+					}),
 					i(12757),	-- Breastplate of Bloodthirst
 				},
 			}),
@@ -151,14 +159,20 @@ instanceroot(229, {	-- Blackrock Spire
 				provider = { "o", 176192 },	-- Catalogue of the Wayward
 				coord = { 39.4, 66.7, MAP.WESTERN_PLAGUELANDS },
 				maps = { MAP.STRATHOLME, MAP.EASTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 12871, 1 },	-- Chromatic Carapace
-					{ "i", 12607, 10 },	-- Brilliant Chromatic Scale
-					{ "i", 12735, 10 },	-- Frayed Abomination Stitching
-					{ "i", 12938, 10 },	-- Blood of Heroes
-				},
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Chromatic Carapace
+						cost = {{ "i", 12871, 1 }},	-- Chromatic Carapace
+					}),
+					objective(2, {	-- 0/10 Brilliant Chromatic Scale
+						cost = {{ "i", 12607, 10 }},	-- 10x Brilliant Chromatic Scale
+					}),
+					objective(3, {	-- 0/10 Blood of Heroes
+						cost = {{ "i", 12938, 10 }},	-- 10x Blood of Heroes
+					}),
+					objective(4, {	-- 0/10 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 10 }},	-- 10x Frayed Abomination Stitching
+					}),
 					i(12895),	-- Breastplate of the Chromatic Flight
 				},
 			}),
@@ -168,15 +182,23 @@ instanceroot(229, {	-- Blackrock Spire
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
 				maps = { MAP.STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 5 },	-- Frayed Abomination Stitching
-					{ "i", 12363, 8 },	-- Arcanite Crystal
-					{ "i", 12734, 5 },	-- Enchanted Scarlet Thread
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/5 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 5 }},	-- 5x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/8 Arcanite Crystal
+						cost = {{ "i", 12363, 8 }},	-- 8x Arcanite Crystal
+					}),
+					objective(4, {	-- 0/5 Enchanted Scarlet Thread
+						cost = {{ "i", 12734, 5 }},	-- 5x Enchanted Scarlet Thread
+					}),
 					i(12752),	-- Cap of the Scarlet Savant
 				},
 			}),
@@ -352,15 +374,21 @@ instanceroot(229, {	-- Blackrock Spire
 				sourceQuest = 5103,	-- Hot Fiery Death
 				qg = 10637,	-- Malyfous Darkhammer <The Thorium Brotherhood>
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
-				cost = {
-					{ "i", 12812, 1 },	-- Unfired Plate Gauntlets
-					{ "i", 12655, 6 },	-- Enchanted Thorium Bar
-					{ "i", 7078, 2 },	-- Essence of Fire
-					{ "i", 7910, 4 },	-- Star Ruby
-				},
 				requireSkill = ARMORSMITH,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/1 Unfired Plate Gauntlets
+						cost = {{ "i", 12812, 1 }},	-- Unfired Plate Gauntlets
+					}),
+					objective(2, {	-- 0/6 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 6 }},	-- 6x Enchanted Thorium Bar
+					}),
+					objective(3, {	-- 0/2 Essence of Fire
+						cost = {{ "i", 7078, 2 }},	-- 2x Essence of Fire
+					}),
+					objective(4, {	-- 0/4 Star Ruby
+						cost = {{ "i", 7910, 4 }},	-- 4x Star Ruby
+					}),
 					i(12699),	-- Plans: Fiery Plate Gauntlets (RECIPE!)
 					i(12631),	-- Fiery Plate Gauntlets
 				},
@@ -433,15 +461,23 @@ instanceroot(229, {	-- Blackrock Spire
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
 				maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 5 },	-- Frayed Abomination Stitching
-					{ "i", 12360, 5 },	-- Arcanite Bar
-					{ "i", 12736, 5 },	-- Frostwhisper's Embalming Fluid
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/5 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 5 }},	-- 5x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/5 Arcanite Bar
+						cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+					}),
+					objective(4, {	-- 0/5 Frostwhisper's Embalming Fluid
+						cost = {{ "i", 12736, 5 }},	-- 5x Frostwhisper's Embalming Fluid
+					}),
 					i(12756),	-- Leggings of Arcana
 				},
 			}),
@@ -450,14 +486,20 @@ instanceroot(229, {	-- Blackrock Spire
 				provider = { "o", 176192 },	-- Catalogue of the Wayward
 				coord = { 39.4, 66.7, MAP.WESTERN_PLAGUELANDS },
 				maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME, MAP.EASTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 12871, 1 },	-- Chromatic Carapace
-					{ "i", 12607, 10 },	-- Brilliant Chromatic Scale
-					{ "i", 12938, 10 },	-- Blood of Heroes
-					{ "i", 12753, 5 },	-- Skin of Shadow
-				},
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Chromatic Carapace
+						cost = {{ "i", 12871, 1 }},	-- Chromatic Carapace
+					}),
+					objective(2, {	-- 0/10 Brilliant Chromatic Scale
+						cost = {{ "i", 12607, 10 }},	-- 10x Brilliant Chromatic Scale
+					}),
+					objective(3, {	-- 0/10 Blood of Heroes
+						cost = {{ "i", 12938, 10 }},	-- 10x Blood of Heroes
+					}),
+					objective(4, {	-- 0/5 Skin of Shadow
+						cost = {{ "i", 12753, 5 }},	-- 5x Skin of Shadow
+					}),
 					i(12903),	-- Legguards of the Chromatic Defier
 					i(12945),	-- Legplates of the Chromatic Defier
 				},
@@ -567,13 +609,21 @@ instanceroot(229, {	-- Blackrock Spire
 			q(4742, {	-- Seal of Ascension (1/2)
 				description = "Pickup this quest by going up to the hidden ledge in LBRS and speaking to the Infiltrator.",
 				qg = 10299,	-- Scarshield Infiltrator <Scarshield Legion>
-				cost = {
-					{ "i", 12336, 1 },	-- Gemstone of Spirestone
-					{ "i", 12335, 1 },	-- Gemstone of Smolderthorn
-					{ "i", 12337, 1 },	-- Gemstone of Bloodaxe
-					{ "i", 12219, 1 },	-- Unadorned Seal of Ascension
-				},
 				lvl = 57,
+				groups = {
+					objective(1, {	-- 0/1 Gemstone of Spirestone
+						cost = {{ "i", 12336, 1 }},	-- Gemstone of Spirestone
+					}),
+					objective(2, {	-- 0/1 Gemstone of Smolderthorn
+						cost = {{ "i", 12335, 1 }},	-- Gemstone of Smolderthorn
+					}),
+					objective(3, {	-- 0/1 Gemstone of Bloodaxe
+						cost = {{ "i", 12337, 1 }},	-- Gemstone of Bloodaxe
+					}),
+					objective(4, {	-- 0/1 Unadorned Seal of Ascension
+						cost = {{ "i", 12219, 1 }},	-- Unadorned Seal of Ascension
+					}),
+				},
 			}),
 			q(4743, {	-- Seal of Ascension (2/2)
 				description = "Ask your party to come with you to Dustwallow Marsh. You will not be able to solo this quest.\n\nOnly one person can complete this quest per Emberstrife cooldown. Your party will need to kill Emberstrife to reset the cooldown. (Respawn is about 5 minutes.)",

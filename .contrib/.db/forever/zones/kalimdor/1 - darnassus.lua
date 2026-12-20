@@ -217,17 +217,25 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 			}),
 			q(7798, {	-- A Donation of Silk
 				qg = 14725,	-- Raedon Duskstriker
-				cost = { { "i", 4306, 60 } },	-- 60x Silk Cloth
 				coord = { 64.0, 23.0, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7792, {	-- A Donation of Wool
 				qg = 14725,	-- Raedon Duskstriker
-				cost = { { "i", 2592, 60 } },	-- 60x Wool Cloth
 				coord = { 64.0, 23.0, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(5647, {	-- A Lack of Fear
 				altQuests = {

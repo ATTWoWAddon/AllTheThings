@@ -249,9 +249,13 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				qg = 5353,	-- Itharius
 				qs = 10589,	-- Oathstone of Ysera's Dragonflight (QS!)
 				coord = { 13.7, 71.7, MAP.SWAMP_OF_SORROWS },
-				cost = { { "i", 10455, 1 } },	-- Chained Essence of Eranikus
 				lvl = 48,
 				OnUpdate = ESSENCE_OF_ERANIKUS_PART_TWO_OnUpdate,
+				groups = {
+					objective(1, {	-- 0/1 Chained Essence of Eranikus
+						cost = {{ "i", 10455, 1 }},	-- Chained Essence of Eranikus
+					}),
+				},
 			}),
 			q(3528, {	-- The God Hakkar
 				sourceQuest = 4787,	-- The Ancient Egg

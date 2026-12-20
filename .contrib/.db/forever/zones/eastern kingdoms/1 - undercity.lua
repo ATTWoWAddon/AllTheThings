@@ -267,11 +267,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					q(4561, {	-- Testing for Impurities - Un'Goro Crater
 						provider = { "o", 174848 },	-- Testing Equipment
 						coord = { 47.7, 73.3, MAP.UNDERCITY },
-						cost = { { "i", 12235, 1 } },	-- Un'Goro Slime Sample
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 48,
 						groups = {
+							objective(1, {	-- 0/1 Un'Goro Slime Sample
+								cost = {{ "i", 12235, 1 }},	-- Un'Goro Slime Sample
+							}),
 							i(15102, {	-- Un'Goro Tested Sample
 								description = "Might contain nothing. Bring way more slime samples than you need.",
 								groups = {
@@ -347,11 +349,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 					q(4661, {	-- Testing for Corruption - Felwood
 						provider = { "o", 174848 },	-- Testing Equipment
 						coord = { 47.7, 73.3, MAP.UNDERCITY },
-						cost = { { "i", 12230, 1 } },	-- Felwood Slime Sample
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 48,
 						groups = {
+							objective(1, {	-- 0/1 Felwood Slime Sample
+								cost = {{ "i", 12230, 1 }},	-- Felwood Slime Sample
+							}),
 							i(15103, {	-- Corrupt Tested Sample
 								description = "Might contain nothing. Bring way more slime samples than you need.",
 								groups = {
@@ -508,11 +512,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				qg = 4568,	-- Anastasia Hartwell <Mage Trainer>
 				coord = { 85.0, 10.2, MAP.UNDERCITY },
 				maps = { MAP.SILVERPINE_FOREST },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = HORDE_ONLY,
 				classes = { MAGE },
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
 					objective(2, {	-- 0/6 Dalaran Mana Gem
 						provider = { "i", 7293 },	-- Dalaran Mana Gem
 						crs = {

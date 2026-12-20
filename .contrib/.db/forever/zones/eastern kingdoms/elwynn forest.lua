@@ -670,10 +670,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				sourceQuest = 91736,	-- Applejack Still
 				qg = 955,	-- Sergeant De Vries <Morale Officer>
 				coord = { 24.0, 73.0, MAP.ELWYNN_FOREST },
-				cost = { { "i", 247824, 1 } },	-- Thunder Applejack
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 7,
+				groups = {
+					objective(1, {	-- 0/1 Thunder Applejack
+						cost = {{ "i", 247824, 1 }},	-- Thunder Applejack
+					}),
+				},
 			}),
 			q(91753, {	-- An Enchanting Lesson
 				qg = 11072,	-- Kitta Firewind <Artisan Enchanter>
@@ -726,12 +730,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 			q(91736, {	-- Applejack Still
 				provider = { "o", 562131 },	-- Applejack Still
 				coord = { 24.6, 58.0, MAP.ELWYNN_FOREST },
-				cost = { { "i", 4536, 4 } },	-- Shiny Red Apple
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				groups = {
+					objective(1, {	-- 0/4 Shiny Red Apple
+						cost = {{ "i", 4536, 4 }},	-- 4x Shiny Red Apple
+					}),
 					i(247824),	-- Thunder Applejack
 				},
 			}),

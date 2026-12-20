@@ -437,33 +437,49 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4338, 60 }},	-- Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(99199, {	-- A Donation of Runecloth
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 14047, 60 }},	-- Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(99197, {	-- A Donation of Silk
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4306, 60 }},	-- Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(99196, {	-- A Donation of Wool
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 2592, 60 }},	-- Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(833, {	-- A Sacred Burial
 				qg = 3233,	-- Lorekeeper Raintotem
@@ -489,10 +505,14 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maxReputation = { FACTION_WINDSHAPERS, EXALTED },
-				cost = {{ "i", 14047, 20 }},	-- Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(97927, {	-- Camping 101: Alchemy [Mulgore]
 				sourceQuest = 96605,	-- The Great Outdoors [Mulgore]

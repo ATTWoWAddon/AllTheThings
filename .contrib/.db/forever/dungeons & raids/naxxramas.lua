@@ -126,15 +126,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22353, 1 },	-- Desecrated Helmet
-									{ "i", 22375, 15 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 5 },	-- Arcanite Bar
-									{ "i", 20725, 1 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Helmet
+										cost = {{ "i", 22353, 1 }},	-- Desecrated Helmet
+									}),
+									objective(2, {	-- 0/15 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 15 }},	-- 15x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/5 Arcanite Bar
+										cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+									}),
+									objective(4, {	-- 0/1 Nexus Crystal
+										cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+									}),
 									i(22418),	-- Dreadnaught Helmet
 								},
 							}),
@@ -142,15 +148,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22354, 1 },	-- Desecrated Pauldrons
-									{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 2 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Pauldrons
+										cost = {{ "i", 22354, 1 }},	-- Desecrated Pauldrons
+									}),
+									objective(2, {	-- 0/12 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/2 Arcanite Bar
+										cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22419),	-- Dreadnaught Pauldrons
 								},
 							}),
@@ -158,15 +170,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22349, 1 },	-- Desecrated Breastplate
-									{ "i", 22375, 25 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Breastplate
+										cost = {{ "i", 22349, 1 }},	-- Desecrated Breastplate
+									}),
+									objective(2, {	-- 0/25 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 25 }},	-- 25x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22416),	-- Dreadnaught Breastplate
 								},
 							}),
@@ -174,15 +192,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22355, 1 },	-- Desecrated Bracers
-									{ "i", 22375, 6 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 20725, 1 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Bracers
+										cost = {{ "i", 22355, 1 }},	-- Desecrated Bracers
+									}),
+									objective(2, {	-- 0/6 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 6 }},	-- 6x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/1 Nexus Crystal
+										cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+									}),
 									i(22423),	-- Dreadnaught Bracers
 								},
 							}),
@@ -190,15 +214,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22357, 1 },	-- Desecrated Gauntlets
-									{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 5 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Gauntlets
+										cost = {{ "i", 22357, 1 }},	-- Desecrated Gauntlets
+									}),
+									objective(2, {	-- 0/8 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/5 Cured Rugged Hide
+										cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+									}),
 									i(22421),	-- Dreadnaught Gauntlets
 								},
 							}),
@@ -206,15 +236,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22356, 1 },	-- Desecrated Waistguard
-									{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 5 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Waistguard
+										cost = {{ "i", 22356, 1 }},	-- Desecrated Waistguard
+									}),
+									objective(2, {	-- 0/8 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/5 Cured Rugged Hide
+										cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+									}),
 									i(22422),	-- Dreadnaught Waistguard
 								},
 							}),
@@ -222,15 +258,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22352, 1 },	-- Desecrated Legplates
-									{ "i", 22375, 20 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Legplates
+										cost = {{ "i", 22352, 1 }},	-- Desecrated Legplates
+									}),
+									objective(2, {	-- 0/20 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 20 }},	-- 20x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22417),	-- Dreadnaught Legplates
 								},
 							}),
@@ -238,15 +280,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 								coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22358, 1 },	-- Desecrated Sabatons
-									{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 2 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Sabatons
+										cost = {{ "i", 22358, 1 }},	-- Desecrated Sabatons
+									}),
+									objective(2, {	-- 0/12 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/2 Arcanite Bar
+										cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22420),	-- Dreadnaught Sabatons
 								},
 							}),
@@ -256,15 +304,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22360, 1 },	-- Desecrated Headpiece
-									{ "i", 22375, 15 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 5 },	-- Arcanite Bar
-									{ "i", 15407, 2 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Headpiece
+										cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+									}),
+									objective(2, {	-- 0/15 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 15 }},	-- 15x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/5 Arcanite Bar
+										cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Cured Rugged Hide
+										cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+									}),
 									i(22428),	-- Redemption Headpiece
 								},
 							}),
@@ -272,15 +326,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22361, 1 },	-- Desecrated Spaulders
-									{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 2 },	-- Arcanite Bar
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Spaulders
+										cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+									}),
+									objective(2, {	-- 0/12 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/2 Arcanite Bar
+										cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22429),	-- Redemption Spaulders
 								},
 							}),
@@ -288,15 +348,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22350, 1 },	-- Desecrated Tunic
-									{ "i", 22375, 25 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Tunic
+										cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+									}),
+									objective(2, {	-- 0/25 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 25 }},	-- 25x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22425),	-- Redemption Tunic
 								},
 							}),
@@ -304,15 +370,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22362, 1 },	-- Desecrated Wristguards
-									{ "i", 22375, 6 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 2 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Wristguards
+										cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+									}),
+									objective(2, {	-- 0/6 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 6 }},	-- 6x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Cured Rugged Hide
+										cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+									}),
 									i(22424),	-- Redemption Wristguards
 								},
 							}),
@@ -320,15 +392,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22364, 1 },	-- Desecrated Handguards
-									{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 5 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Handguards
+										cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+									}),
+									objective(2, {	-- 0/8 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/5 Cured Rugged Hide
+										cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+									}),
 									i(22426),	-- Redemption Handguards
 								},
 							}),
@@ -336,15 +414,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22363, 1 },	-- Desecrated Girdle
-									{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Girdle
+										cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+									}),
+									objective(2, {	-- 0/8 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+									}),
 									i(22431),	-- Redemption Girdle
 								},
 							}),
@@ -352,15 +436,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22359, 1 },	-- Desecrated Legguards
-									{ "i", 22375, 20 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Legguards
+										cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+									}),
+									objective(2, {	-- 0/20 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 20 }},	-- 20x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22427),	-- Redemption Legguards
 								},
 							}),
@@ -368,15 +458,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22365, 1 },	-- Desecrated Boots
-									{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-									{ "i", 12360, 2 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Boots
+										cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+									}),
+									objective(2, {	-- 0/12 Wartorn Plate Scrap
+										cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+									}),
+									objective(3, {	-- 0/2 Arcanite Bar
+										cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22430),	-- Redemption Boots
 								},
 							}),
@@ -386,15 +482,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22360, 1 },	-- Desecrated Headpiece
-									{ "i", 22374, 15 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Headpiece
+										cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+									}),
+									objective(2, {	-- 0/15 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 15 }},	-- 15x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22438),	-- Cryptstalker Headpiece
 								},
 							}),
@@ -402,15 +504,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22361, 1 },	-- Desecrated Spaulders
-									{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 2 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Spaulders
+										cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+									}),
+									objective(2, {	-- 0/12 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/2 Arcanite Bar
+										cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22439),	-- Cryptstalker Spaulders
 								},
 							}),
@@ -418,15 +526,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22350, 1 },	-- Desecrated Tunic
-									{ "i", 22374, 25 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Tunic
+										cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+									}),
+									objective(2, {	-- 0/25 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 25 }},	-- 25x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22436),	-- Cryptstalker Tunic
 								},
 							}),
@@ -434,15 +548,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22362, 1 },	-- Desecrated Wristguards
-									{ "i", 22374, 6 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 2 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Wristguards
+										cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+									}),
+									objective(2, {	-- 0/6 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 6 }},	-- 6x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Cured Rugged Hide
+										cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+									}),
 									i(22443),	-- Cryptstalker Wristguards
 								},
 							}),
@@ -450,15 +570,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22364, 1 },	-- Desecrated Handguards
-									{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 5 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Handguards
+										cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+									}),
+									objective(2, {	-- 0/8 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/5 Cured Rugged Hide
+										cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+									}),
 									i(22441),	-- Cryptstalker Handguards
 								},
 							}),
@@ -466,15 +592,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22363, 1 },	-- Desecrated Girdle
-									{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Girdle
+										cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+									}),
+									objective(2, {	-- 0/8 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+									}),
 									i(22442),	-- Cryptstalker Girdle
 								},
 							}),
@@ -482,15 +614,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22359, 1 },	-- Desecrated Legguards
-									{ "i", 22374, 20 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 3 },	-- Arcanite Bar
-									{ "i", 15407, 5 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Legguards
+										cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+									}),
+									objective(2, {	-- 0/20 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 20 }},	-- 20x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/3 Arcanite Bar
+										cost = {{ "i", 12360, 3 }},	-- 3x Arcanite Bar
+									}),
+									objective(4, {	-- 0/5 Cured Rugged Hide
+										cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+									}),
 									i(22437),	-- Cryptstalker Legguards
 								},
 							}),
@@ -498,15 +636,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 								coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22365, 1 },	-- Desecrated Boots
-									{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Boots
+										cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+									}),
+									objective(2, {	-- 0/12 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+									}),
 									i(22440),	-- Cryptstalker Boots
 								},
 							}),
@@ -652,15 +796,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22367, 1 },	-- Desecrated Circlet
-									{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 3 },	-- Mooncloth
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Circlet
+										cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+									}),
+									objective(2, {	-- 0/15 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/3 Mooncloth
+										cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+									}),
 									i(22514),	-- Circlet of Faith
 								},
 							}),
@@ -668,15 +818,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-									{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 2 },	-- Mooncloth
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Shoulderpads
+										cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+									}),
+									objective(2, {	-- 0/12 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22515),	-- Shoulderpads of Faith
 								},
 							}),
@@ -684,15 +840,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22351, 1 },	-- Desecrated Robe
-									{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Robe
+										cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+									}),
+									objective(2, {	-- 0/25 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22512),	-- Robe of Faith
 								},
 							}),
@@ -700,29 +862,39 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22369, 1 },	-- Desecrated Bindings
-									{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-									{ "i", 12363, 1 },	-- Arcane Crystal
-									{ "i", 20725, 1 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Bindings
+										cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+									}),
+									objective(2, {	-- 0/6 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/1 Arcane Crystal
+										cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+									}),
+									objective(4, {	-- 0/1 Nexus Crystal
+										cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+									}),
 									i(22519),	-- Bindings of Faith
 								},
 							}),
 							q(9116, {	-- Gloves of Faith
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
-								cost = {
-									{ "i", 22371, 1 },	-- Desecrated Gloves
-									{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Gloves
+										cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+									}),
+									objective(2, {	-- 0/8 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
 									i(22517),	-- Gloves of Faith
 								},
 							}),
@@ -730,15 +902,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22370, 1 },	-- Desecrated Belt
-									{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-									{ "i", 12363, 2 },	-- Arcane Crystal
-									{ "i", 14342, 2 },	-- Mooncloth
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Belt
+										cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+									}),
+									objective(2, {	-- 0/8 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Arcane Crystal
+										cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+									}),
+									objective(4, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
 									i(22518),	-- Belt of Faith
 								},
 							}),
@@ -746,15 +924,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22366, 1 },	-- Desecrated Leggings
-									{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Leggings
+										cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+									}),
+									objective(2, {	-- 0/20 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22513),	-- Leggings of Faith
 								},
 							}),
@@ -762,15 +946,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 71.7, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22372, 1 },	-- Desecrated Sandals
-									{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 2 },	-- Mooncloth
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Sandals
+										cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+									}),
+									objective(2, {	-- 0/12 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22516),	-- Sandals of Faith
 								},
 							}),
@@ -780,15 +970,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22360, 1 },	-- Desecrated Headpiece
-									{ "i", 22374, 15 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Headpiece
+										cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+									}),
+									objective(2, {	-- 0/15 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 15 }},	-- 15x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22466),	-- Earthshatter Headpiece
 								},
 							}),
@@ -796,15 +992,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22361, 1 },	-- Desecrated Spaulders
-									{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 2 },	-- Arcanite Bar
-									{ "i", 14342, 2 },	-- Mooncloth
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Spaulders
+										cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+									}),
+									objective(2, {	-- 0/12 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/2 Arcanite Bar
+										cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
 									i(22467),	-- Earthshatter Spaulders
 								},
 							}),
@@ -812,15 +1014,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22350, 1 },	-- Desecrated Tunic
-									{ "i", 22374, 25 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 4 },	-- Arcanite Bar
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Tunic
+										cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+									}),
+									objective(2, {	-- 0/25 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 25 }},	-- 25x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/4 Arcanite Bar
+										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22464),	-- Earthshatter Tunic
 								},
 							}),
@@ -828,15 +1036,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22362, 1 },	-- Desecrated Wristguards
-									{ "i", 22374, 6 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 2 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Wristguards
+										cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+									}),
+									objective(2, {	-- 0/6 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 6 }},	-- 6x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/2 Cured Rugged Hide
+										cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+									}),
 									i(22471),	-- Earthshatter Wristguards
 								},
 							}),
@@ -844,15 +1058,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22364, 1 },	-- Desecrated Handguards
-									{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 15407, 5 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Handguards
+										cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+									}),
+									objective(2, {	-- 0/8 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/5 Cured Rugged Hide
+										cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+									}),
 									i(22469),	-- Earthshatter Handguards
 								},
 							}),
@@ -860,15 +1080,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22363, 1 },	-- Desecrated Girdle
-									{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Girdle
+										cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+									}),
+									objective(2, {	-- 0/8 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+									}),
 									i(22470),	-- Earthshatter Girdle
 								},
 							}),
@@ -876,15 +1102,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22359, 1 },	-- Desecrated Legguards
-									{ "i", 22374, 20 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 3 },	-- Arcanite Bar
-									{ "i", 15407, 5 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Legguards
+										cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+									}),
+									objective(2, {	-- 0/20 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 20 }},	-- 20x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/3 Arcanite Bar
+										cost = {{ "i", 12360, 3 }},	-- 3x Arcanite Bar
+									}),
+									objective(4, {	-- 0/5 Cured Rugged Hide
+										cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+									}),
 									i(22465),	-- Earthshatter Legguards
 								},
 							}),
@@ -892,15 +1124,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 								coord = { 71.3, 49.3, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22365, 1 },	-- Desecrated Boots
-									{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-									{ "i", 12360, 1 },	-- Arcanite Bar
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Boots
+										cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+									}),
+									objective(2, {	-- 0/12 Wartorn Chain Scrap
+										cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+									}),
+									objective(3, {	-- 0/1 Arcanite Bar
+										cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+									}),
 									i(22468),	-- Earthshatter Boots
 								},
 							}),
@@ -910,15 +1148,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22367, 1 },	-- Desecrated Circlet
-									{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 3 },	-- Mooncloth
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Circlet
+										cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+									}),
+									objective(2, {	-- 0/15 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/3 Mooncloth
+										cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+									}),
 									i(22498),	-- Frostfire Circlet
 								},
 							}),
@@ -926,15 +1170,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-									{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 2 },	-- Mooncloth
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Shoulderpads
+										cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+									}),
+									objective(2, {	-- 0/12 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22499),	-- Frostfire Shoulderpads
 								},
 							}),
@@ -942,15 +1192,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22351, 1 },	-- Desecrated Robe
-									{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Robe
+										cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+									}),
+									objective(2, {	-- 0/25 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22496),	-- Frostfire Robe
 								},
 							}),
@@ -958,15 +1214,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22369, 1 },	-- Desecrated Bindings
-									{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-									{ "i", 12363, 1 },	-- Arcane Crystal
-									{ "i", 20725, 1 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Bindings
+										cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+									}),
+									objective(2, {	-- 0/6 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/1 Arcane Crystal
+										cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+									}),
+									objective(4, {	-- 0/1 Nexus Crystal
+										cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+									}),
 									i(22503),	-- Frostfire Bindings
 								},
 							}),
@@ -974,14 +1236,18 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22371, 1 },	-- Desecrated Gloves
-									{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Gloves
+										cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+									}),
+									objective(2, {	-- 0/8 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
 									i(22501),	-- Frostfire Gloves
 								},
 							}),
@@ -989,15 +1255,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22370, 1 },	-- Desecrated Belt
-									{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-									{ "i", 12363, 2 },	-- Arcane Crystal
-									{ "i", 14342, 2 },	-- Mooncloth
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Belt
+										cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+									}),
+									objective(2, {	-- 0/8 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Arcane Crystal
+										cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+									}),
+									objective(4, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
 									i(22502),	-- Frostfire Belt
 								},
 							}),
@@ -1005,15 +1277,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22366, 1 },	-- Desecrated Leggings
-									{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Leggings
+										cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+									}),
+									objective(2, {	-- 0/20 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22497),	-- Frostfire Leggings
 								},
 							}),
@@ -1021,15 +1299,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 								coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22372, 1 },	-- Desecrated Sandals
-									{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 2 },	-- Mooncloth
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Sandals
+										cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+									}),
+									objective(2, {	-- 0/12 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22500),	-- Frostfire Sandals
 								},
 							}),
@@ -1040,14 +1324,20 @@ root(ROOTS.Instances, {
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
 								cost = {
-									{ "i", 22367, 1 },	-- Desecrated Circlet
-									{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 3 },	-- Mooncloth
 									{ "i", 14344, 3 },	-- Large Brilliant Shard
 								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Circlet
+										cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+									}),
+									objective(2, {	-- 0/15 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/3 Mooncloth
+										cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+									}),
 									i(22506),	-- Plagueheart Circlet
 								},
 							}),
@@ -1055,15 +1345,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-									{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 2 },	-- Mooncloth
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Shoulderpads
+										cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+									}),
+									objective(2, {	-- 0/12 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22507),	-- Plagueheart Shoulderpads
 								},
 							}),
@@ -1071,15 +1367,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22351, 1 },	-- Desecrated Robe
-									{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Robe
+										cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+									}),
+									objective(2, {	-- 0/25 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22504),	-- Plagueheart Robe
 								},
 							}),
@@ -1087,15 +1389,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22369, 1 },	-- Desecrated Bindings
-									{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-									{ "i", 12363, 1 },	-- Arcane Crystal
-									{ "i", 20725, 1 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Bindings
+										cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+									}),
+									objective(2, {	-- 0/6 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/1 Arcane Crystal
+										cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+									}),
+									objective(4, {	-- 0/1 Nexus Crystal
+										cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+									}),
 									i(22511),	-- Plagueheart Bindings
 								},
 							}),
@@ -1103,14 +1411,18 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22371, 1 },	-- Desecrated Gloves
-									{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Gloves
+										cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+									}),
+									objective(2, {	-- 0/8 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
 									i(22509),	-- Plagueheart Gloves
 								},
 							}),
@@ -1118,15 +1430,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22370, 1 },	-- Desecrated Belt
-									{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 2 },	-- Mooncloth
-									{ "i", 12363, 2 },	-- Arcane Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Belt
+										cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+									}),
+									objective(2, {	-- 0/8 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Arcane Crystal
+										cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+									}),
+									objective(4, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
 									i(22510),	-- Plagueheart Belt
 								},
 							}),
@@ -1134,15 +1452,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22366, 1 },	-- Desecrated Leggings
-									{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 4 },	-- Mooncloth
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Leggings
+										cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+									}),
+									objective(2, {	-- 0/20 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/4 Mooncloth
+										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+									}),
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+									}),
 									i(22505),	-- Plagueheart Leggings
 								},
 							}),
@@ -1150,15 +1474,21 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 22372, 1 },	-- Desecrated Sandals
-									{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-									{ "i", 14342, 2 },	-- Mooncloth
-									{ "i", 15407, 3 },	-- Cured Rugged Hide
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
+									objective(1, {	-- 0/1 Desecrated Sandals
+										cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+									}),
+									objective(2, {	-- 0/12 Wartorn Cloth Scrap
+										cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+									}),
+									objective(3, {	-- 0/2 Mooncloth
+										cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Cured Rugged Hide
+										cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+									}),
 									i(22508),	-- Plagueheart Sandals
 								},
 							}),
@@ -1323,15 +1653,23 @@ root(ROOTS.Instances, {
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 							cost = {
-								{ "i", 22682, 5 },	-- Frozen Rune
-								{ "i",  7080, 2 },	-- Essence of Water
-								{ "i", 14048, 4 },	-- Bolt of Runecloth
-								{ "i", 14227, 4 },	-- Ironweb Spider Silk
 								{ "g", 2000000 },	-- 200g
 							},
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/5 Frozen Rune
+									cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+								}),
+								objective(2, {	-- 0/4 Bolt of Runecloth
+									cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+								}),
+								objective(3, {	-- 0/2 Essence of Water
+									cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+								}),
+								objective(4, {	-- 0/4 Ironweb Spider Silk
+									cost = {{ "i", 14227, 4 }},	-- 4x Ironweb Spider Silk
+								}),
 								i(22658),	-- Glacial Cloak
 							},
 						}),
@@ -1340,16 +1678,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 5 },	-- Frozen Rune
-								{ "i",  7080, 4 },	-- Essence of Water
-								{ "i", 14048, 4 },	-- Bolt of Runecloth
-								{ "i", 14227, 2 },	-- Ironweb Spider Silk
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { PRIEST, MAGE, WARLOCK },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/5 Frozen Rune
+									cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+								}),
+								objective(2, {	-- 0/4 Bolt of Runecloth
+									cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+								}),
+								objective(3, {	-- 0/4 Essence of Water
+									cost = {{ "i", 7080, 4 }},	-- 4x Essence of Water
+								}),
+								objective(4, {	-- 0/2 Ironweb Spider Silk
+									cost = {{ "i", 14227, 2 }},	-- 2x Ironweb Spider Silk
+								}),
 								i(22654),	-- Glacial Gloves
 							},
 						}),
@@ -1359,16 +1705,24 @@ root(ROOTS.Instances, {
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 							cost = {
-								{ "i", 22682, 8 },	-- Frozen Rune
-								{ "i",  7080, 6 },	-- Essence of Water
-								{ "i", 14048, 8 },	-- Bolt of Runecloth
-								{ "i", 14227, 4 },	-- Ironweb Spider Silk
 								{ "g", 3000000 },	-- 300g
 							},
 							classes = { PRIEST, MAGE, WARLOCK },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/8 Frozen Rune
+									cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+								}),
+								objective(2, {	-- 0/8 Bolt of Runecloth
+									cost = {{ "i", 14048, 8 }},	-- 8x Bolt of Runecloth
+								}),
+								objective(3, {	-- 0/6 Essence of Water
+									cost = {{ "i", 7080, 6 }},	-- 6x Essence of Water
+								}),
+								objective(4, {	-- 0/4 Ironweb Spider Silk
+									cost = {{ "i", 14227, 4 }},	-- 4x Ironweb Spider Silk
+								}),
 								i(22652),	-- Glacial Vest
 							},
 						}),
@@ -1377,16 +1731,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 4 },	-- Frozen Rune
-								{ "i",  7080, 2 },	-- Essence of Water
-								{ "i", 14048, 2 },	-- Bolt of Runecloth
-								{ "i", 14227, 2 },	-- Ironweb Spider Silk
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { PRIEST, MAGE, WARLOCK },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/4 Frozen Rune
+									cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+								}),
+								objective(2, {	-- 0/2 Bolt of Runecloth
+									cost = {{ "i", 14048, 2 }},	-- 2x Bolt of Runecloth
+								}),
+								objective(3, {	-- 0/2 Essence of Water
+									cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+								}),
+								objective(4, {	-- 0/2 Ironweb Spider Silk
+									cost = {{ "i", 14227, 2 }},	-- 2x Ironweb Spider Silk
+								}),
 								i(22655),	-- Glacial Wrists
 							},
 						}),
@@ -1395,16 +1757,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 4 },	-- Frozen Rune
-								{ "i", 7080, 2 },	-- Essence of Water
-								{ "i", 12359, 12 },	-- Thorium Bar
-								{ "i", 12360, 2 },	-- Arcanite Bar
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { WARRIOR, PALADIN },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/4 Frozen Rune
+									cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+								}),
+								objective(2, {	-- 0/12 Thorium Bar
+									cost = {{ "i", 12359, 12 }},	-- 12x Thorium Bar
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Essence of Water
+									cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+								}),
 								i(22671),	-- Icebane Bracers
 							},
 						}),
@@ -1414,16 +1784,24 @@ root(ROOTS.Instances, {
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 							cost = {
-								{ "i", 22682, 8 },	-- Frozen Rune
-								{ "i", 7080, 4 },	-- Essence of Water
-								{ "i", 12359, 16 },	-- Thorium Bar
-								{ "i", 12360, 2 },	-- Arcanite Bar
 								{ "g", 3000000 },	-- 300g
 							},
 							classes = { WARRIOR, PALADIN },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/8 Frozen Rune
+									cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+								}),
+								objective(2, {	-- 0/16 Thorium Bar
+									cost = {{ "i", 12359, 16 }},	-- 16x Thorium Bar
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/4 Essence of Water
+									cost = {{ "i", 7080, 4 }},	-- 4x Essence of Water
+								}),
 								i(22669),	-- Icebane Breastplate
 							},
 						}),
@@ -1432,16 +1810,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 5 },	-- Frozen Rune
-								{ "i", 7080, 2 },	-- Essence of Water
-								{ "i", 12359, 12 },	-- Thorium Bar
-								{ "i", 12360, 2 },	-- Arcanite Bar
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { WARRIOR, PALADIN },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/5 Frozen Rune
+									cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+								}),
+								objective(2, {	-- 0/12 Thorium Bar
+									cost = {{ "i", 12359, 12 }},	-- 12x Thorium Bar
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Essence of Water
+									cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+								}),
 								i(22670),	-- Icebane Gauntlets
 							},
 						}),
@@ -1450,16 +1836,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 4 },	-- Frozen Rune
-								{ "i",  7080, 5 },	-- Essence of Water
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-								{ "i", 15408, 16 },	-- Heavy Scorpid Scale
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { HUNTER, SHAMAN },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/4 Frozen Rune
+									cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+								}),
+								objective(2, {	-- 0/16 Heavy Scorpid Scale
+									cost = {{ "i", 15408, 16 }},	-- 16x Heavy Scorpid Scale
+								}),
+								objective(3, {	-- 0/5 Essence of Water
+									cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(22665),	-- Icy Scale Bracers
 							},
 						}),
@@ -1469,16 +1863,24 @@ root(ROOTS.Instances, {
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 							cost = {
-								{ "i", 22682, 8 },	-- Frozen Rune
-								{ "i",  7080, 7 },	-- Essence of Water
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 15408, 24 },	-- Heavy Scorpid Scale
 								{ "g", 3000000 },	-- 300g
 							},
 							classes = { HUNTER, SHAMAN },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/8 Frozen Rune
+									cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+								}),
+								objective(2, {	-- 0/24 Heavy Scorpid Scale
+									cost = {{ "i", 15408, 24 }},	-- 24x Heavy Scorpid Scale
+								}),
+								objective(3, {	-- 0/7 Essence of Water
+									cost = {{ "i", 7080, 7 }},	-- 7x Essence of Water
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(22664),	-- Icy Scale Breastplate
 							},
 						}),
@@ -1487,16 +1889,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 5 },	-- Frozen Rune
-								{ "i",  7080, 5 },	-- Essence of Water
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-								{ "i", 15408, 16 },	-- Heavy Scorpid Scale
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { HUNTER, SHAMAN },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/5 Frozen Rune
+									cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+								}),
+								objective(2, {	-- 0/16 Heavy Scorpid Scale
+									cost = {{ "i", 15408, 16 }},	-- 16x Heavy Scorpid Scale
+								}),
+								objective(3, {	-- 0/5 Essence of Water
+									cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(22666),	-- Icy Scale Gauntlets
 							},
 						}),
@@ -1512,16 +1922,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 4 },	-- Frozen Rune
-								{ "i",  7080, 3 },	-- Essence of Water
-								{ "i", 12810, 12 },	-- Enchanted Leather
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { ROGUE, DRUID },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/4 Frozen Rune
+									cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+								}),
+								objective(2, {	-- 0/12 Enchanted Leather
+									cost = {{ "i", 12810, 12 }},	-- 12x Enchanted Leather
+								}),
+								objective(3, {	-- 0/3 Essence of Water
+									cost = {{ "i", 7080, 3 }},	-- 3x Essence of Water
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(22663),	-- Polar Bracers
 							},
 						}),
@@ -1530,16 +1948,24 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 5 },	-- Frozen Rune
-								{ "i",  7080, 3 },	-- Essence of Water
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-								{ "i", 12810, 12 },	-- Enchanted Leather
 								{ "g", 2000000 },	-- 200g
 							},
 							classes = { ROGUE, DRUID },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/5 Frozen Rune
+									cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+								}),
+								objective(2, {	-- 0/12 Enchanted Leather
+									cost = {{ "i", 12810, 12 }},	-- 12x Enchanted Leather
+								}),
+								objective(3, {	-- 0/3 Essence of Water
+									cost = {{ "i", 7080, 3 }},	-- 3x Essence of Water
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(22662),	-- Polar Gloves
 							},
 						}),
@@ -1549,16 +1975,24 @@ root(ROOTS.Instances, {
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 							cost = {
-								{ "i", 22682, 8 },	-- Frozen Rune
-								{ "i",  7080, 5 },	-- Essence of Water
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 12810, 16 },	-- Enchanted Leather
 								{ "g", 3000000 },	-- 300g
 							},
 							classes = { ROGUE, DRUID },
 							lvl = 60,
 							OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 							groups = {
+								objective(1, {	-- 0/8 Frozen Rune
+									cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+								}),
+								objective(2, {	-- 0/16 Enchanted Leather
+									cost = {{ "i", 12810, 16 }},	-- 16x Enchanted Leather
+								}),
+								objective(3, {	-- 0/5 Essence of Water
+									cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(22661),	-- Polar Tunic
 							},
 						}),
@@ -1566,13 +2000,17 @@ root(ROOTS.Instances, {
 							sourceQuest = 9229,	-- The Fate of Ramaldni
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22682, 1 },	-- Frozen Rune
-								{ "i", 12361, 1 },	-- Blue Sapphire
-								{ "i", 12360, 1 },	-- Arcanite Bar
-							},
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Frozen Rune
+									cost = {{ "i", 22682, 1 }},	-- Frozen Rune
+								}),
+								objective(2, {	-- 0/1 Blue Sapphire
+									cost = {{ "i", 12361, 1 }},	-- Blue Sapphire
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
 								i(22707),	-- Ramaladni's Icy Grasp
 							},
 						}),
@@ -1597,13 +2035,21 @@ root(ROOTS.Instances, {
 							coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, HONORED },
 							cost = {
-								{ "i", 12363, 5 },	-- Arcane Crystal
 								{ "i", 14344, 2 },	-- Large Brilliant Shard
-								{ "i", 20725, 2 },	-- Nexus Crystal
-								{ "i", 12811, 1 },	-- Righteous Orb
 								{ "g", 600000 },	-- 60g
 							},
 							lvl = 60,
+							groups = {
+								objective(1, {	-- 0/5 Arcane Crystal
+									cost = {{ "i", 12363, 5 }},	-- 5x Arcane Crystal
+								}),
+								objective(2, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
+								objective(3, {	-- 0/1 Righteous Orb
+									cost = {{ "i", 12811, 1 }},	-- Righteous Orb
+								}),
+							},
 						}),
 						q(9122, {	-- The Dread Citadel - Naxxramas [Revered]
 							altQuests = {
@@ -1615,11 +2061,17 @@ root(ROOTS.Instances, {
 							coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, REVERED },
 							cost = {
-								{ "i", 12363, 2 },	-- Arcane Crystal
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 300000 },	-- 30g
 							},
 							lvl = 60,
+							groups = {
+								objective(1, {	-- 0/2 Arcane Crystal
+									cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+								}),
+								objective(2, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
+							},
 						}),
 						q(9120, {	-- The Fall of Kel'Thuzad
 							qs = 22520,	-- The Phylactery of Kel'Thuzad (QS!)
@@ -1645,13 +2097,19 @@ root(ROOTS.Instances, {
 							qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 							coord = { 71.2, 49.9, MAP.EASTERN_PLAGUELANDS },
 							cost = {
-								{ "i", 22682, 2 },	-- Frozen Rune
-								{ "i",  7080, 2 },	-- Essence of Water
-								{ "i", 12361, 2 },	-- Blue Sapphire
 								{ "g", 300000 },	-- 30g
 							},
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/2 Frozen Rune
+									cost = {{ "i", 22682, 2 }},	-- 2x Frozen Rune
+								}),
+								objective(2, {	-- 0/2 Essence of Water
+									cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+								}),
+								objective(3, {	-- 0/2 Blue Sapphire
+									cost = {{ "i", 12361, 2 }},	-- 2x Blue Sapphire
+								}),
 								i(22700),	-- Glacial Leggings
 								i(22699),	-- Icebane Leggings
 								i(22702),	-- Icy Scale Leggings

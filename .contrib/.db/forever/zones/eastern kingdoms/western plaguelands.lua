@@ -398,10 +398,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				sourceQuest = 8415,	-- Chillwind Point [TBC+] / Chillwind Camp
 				qg = 10838,	-- Commander Ashlam Valorfist
 				coord = { 42.8, 84.0, MAP.WESTERN_PLAGUELANDS },
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				classes = { PALADIN },
 				races = ALLIANCE_PALADINS,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- 20x Minion's Scourgestone
+					}),
+				},
 			}),
 			q(5218, {	-- Felstone Field Cauldron
 				sourceQuests = {

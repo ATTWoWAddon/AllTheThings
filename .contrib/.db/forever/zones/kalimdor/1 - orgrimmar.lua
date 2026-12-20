@@ -461,7 +461,6 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			q(96875, {	-- Beasts of Thunder Ridge
 				qg = 5811,	-- Kamari <Journeyman Leatherworker>
 				coord = { 63.2, 44.4, MAP.ORGRIMMAR },
-				cost = { { "i", 4231, 2 } },	-- 2x Cured Light Hide
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				requireSkill = LEATHERWORKING,
@@ -474,6 +473,9 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 							3130,	-- Thunder Lizard
 						},
 						coord = { 40.0, 24.1, MAP.DUROTAR },
+					}),
+					objective(2, {	-- 0/2 Cured Light Hide
+						cost = {{ "i", 4231, 2 }},	-- 2x Cured Light Hide
 					}),
 					i(277716),	-- Pattern: Light Leather Reagent Bag (RECIPE!)
 				},

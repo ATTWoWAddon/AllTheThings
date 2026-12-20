@@ -412,10 +412,12 @@ root(ROOTS.WorldEvents, {
 				q(9153, {	-- Under the Shadow
 					qg = 16361,	-- Commander Thomas Helleran <The Argent Dawn>
 					coord = { 71.3, 50.8, MAP.EASTERN_PLAGUELANDS },
-					cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 					isYearly = true,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- 0/10 Necrotic Rune
+							cost = {{ "i", 22484, 10 }},	-- 10x Necrotic Rune
+						}),
 						i(23123),	-- Blessed Wizard Oil
 						i(23122),	-- Consecrated Sharpening Stone
 					},

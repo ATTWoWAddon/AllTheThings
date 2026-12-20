@@ -638,10 +638,12 @@ root(ROOTS.Instances, {
 					qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 					coord = { 15.1, 16.0, MAP.STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, EXALTED },	-- Zandalari Tribe
-					cost = { { "i", 19858, 15 } },	-- Zandalar Honor Token
 					repeatable = true,
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/15 Zandalar Honor Token
+							cost = {{ "i", 19858, 15 }},	-- 15x Zandalar Honor Token
+						}),
 						i(20077),	-- Zandalar Signet of Might
 						i(20076),	-- Zandalar Signet of Mojo
 						i(20078),	-- Zandalar Signet of Serenity
@@ -683,10 +685,12 @@ root(ROOTS.Instances, {
 					qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 					coord = { 15.1, 16.0, MAP.STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19858, 1 } },	-- Zandalar Honor Token
 					repeatable = true,
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Zandalar Honor Token
+							cost = {{ "i", 19858, 1 }},	-- Zandalar Honor Token
+						}),
 						i(20080),	-- Sheen of Zanza
 						i(20079),	-- Spirit of Zanza
 						i(20081),	-- Swiftness of Zanza

@@ -274,13 +274,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				requireSkill = ENGINEERING,
-				cost = {
-					{ "i", 255007, 8 },	-- Golem Isospring
-					{ "i", 4363, 4 },	-- Copper Modulator
-					{ "i", 4405, 1 },	-- Crude Scope
-				},
 				lvl = 8,
 				groups = {
+					objective(1, {	-- 0/8 Golem Isospring
+						cost = {{ "i", 255007, 8 }},	-- 8x Golem Isospring
+					}),
+					objective(2, {	-- 0/4 Copper Modulator
+						cost = {{ "i", 4363, 4 }},	-- 4x Copper Modulator
+					}),
+					objective(3, {	-- 0/1 Crude Scope
+						cost = {{ "i", 4405, 1 }},	-- Crude Scope
+					}),
 					i(277132),	-- Harvester Override Signalcaster
 					i(277470),	-- Schematic: Harvester Override Signalcaster (RECIPE!)
 				},
@@ -363,16 +367,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				qg = 249713,	-- Odd Child
 				coord = { 41.0, 79.0, MAP.WESTFALL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {
-					{ "i", 3371, 5 },	-- Empty Vial
-					{ "i", 765, 5 },	-- Silverleaf
-					{ "i", 2447, 5 },	-- Peacebloom
-				},
 				requireSkill = ALCHEMY,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				sym = {{ "select", "itemID", 118 }},	-- Minor Healing Potion
 				groups = {
+					objective(1, {	-- 0/5 Empty Vial
+						cost = {{ "i", 3371, 5 }},	-- 5x Empty Vial
+					}),
+					objective(2, {	-- 0/5 Peacebloom
+						cost = {{ "i", 2447, 5 }},	-- 5x Peacebloom
+					}),
+					objective(3, {	-- 0/5 Silverleaf
+						cost = {{ "i", 765, 5 }},	-- 5x Silverleaf
+					}),
 					i(249905),	-- Scribbled I.O.U.
 				},
 			}),
@@ -380,12 +388,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				qg = 249713,	-- Odd Child
 				coord = { 41.0, 79.0, MAP.WESTFALL },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
 				requireSkill = ALCHEMY,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				sym = {{ "select", "itemID", 4596 }},	-- Minor Discolored Healing Potion
 				groups = {
+					objective(1, {	-- 0/3 Murloc Eye
+						cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
+					}),
 					i(4597),	-- Recipe: Minor Discolored Healing Potion (RECIPE!)
 				},
 			}),

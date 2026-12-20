@@ -81,8 +81,12 @@ instanceroot(228, {	-- Blackrock Depths
 				altQuests = { 4023 },	-- A Taste of Flame
 				qg = 9459,	-- Cyrus Therepentous
 				coord = { 95.09, 31.56, MAP.BURNING_STEPPES },
-				cost = {{ "i", 10575, 1 }},	-- Black Dragonflight Molt
 				lvl = 52,
+				groups = {
+					objective(1, {	-- 0/1 Black Dragonflight Molt
+						cost = {{ "i", 10575, 1 }},	-- Black Dragonflight Molt
+					}),
+				},
 			}),
 			q(4023, {	-- A Taste of Flame (1/2) (B)
 				altQuests = { 4022 },	-- A Taste of Flame (1/2) (A)
@@ -224,37 +228,57 @@ instanceroot(228, {	-- Blackrock Depths
 			q(6646, {	-- Favor Amongst the Brotherhood, Blood of the Mountain
 				qg = 12944,	-- Lokhtos Darkbargainer
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-				cost = {{ "i", 11382, 1 }},	-- Blood of the Mountain
 				repeatable = true,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Blood of the Mountain
+						cost = {{ "i", 11382, 1 }},	-- Blood of the Mountain
+					}),
+				},
 			}),
 			q(6645, {	-- Favor Amongst the Brotherhood, Core Leather
 				qg = 12944,	-- Lokhtos Darkbargainer
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-				cost = {{ "i", 17012, 2 }},	-- Core Leather
 				repeatable = true,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/2 Core Leather
+						cost = {{ "i", 17012, 2 }},	-- 2x Core Leather
+					}),
+				},
 			}),
 			q(6642, {	-- Favor Amongst the Brotherhood, Dark Iron Ore
 				qg = 12944,	-- Lokhtos Darkbargainer
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-				cost = {{ "i", 11370, 10 }},	-- Dark Iron Ore
 				repeatable = true,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/10 Dark Iron Ore
+						cost = {{ "i", 11370, 10 }},	-- 10x Dark Iron Ore
+					}),
+				},
 			}),
 			q(6643, {	-- Favor Amongst the Brotherhood, Fiery Core
 				qg = 12944,	-- Lokhtos Darkbargainer
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-				cost = {{ "i", 17010, 1 }},	-- Fiery Core
 				repeatable = true,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Fiery Core
+						cost = {{ "i", 17010, 1 }},	-- Fiery Core
+					}),
+				},
 			}),
 			q(6644, {	-- Favor Amongst the Brotherhood, Lava Core
 				qg = 12944,	-- Lokhtos Darkbargainer
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-				cost = {{ "i", 17011, 1 }},	-- Lava Core
 				repeatable = true,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Lava Core
+						cost = {{ "i", 17011, 1 }},	-- Lava Core
+					}),
+				},
 			}),
 			--]]
 			q(97197, {	-- Fragment of the Firelands
@@ -458,8 +482,12 @@ instanceroot(228, {	-- Blackrock Depths
 			}),
 			q(4295, {	-- Rocknot's Ale
 				qg = 9503,	-- Private Rocknot
-				cost = { { "i", 11325, 2 } },	-- Dark Iron Ale Mug
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/2 Dark Iron Ale Mug
+						cost = {{ "i", 11325, 2 }},	-- 2x Dark Iron Ale Mug
+					}),
+				},
 			}),
 			q(6402, {	-- Stormwind Rendezvous
 				sourceQuest = 4322,	-- Jail Break!
@@ -692,16 +720,20 @@ instanceroot(228, {	-- Blackrock Depths
 			q(4083, {	-- The Spectral Chalice
 				description = "If you are a miner with 230 skill, speak with Gloom'rel to have him summon the Spectral Chalice.\n\nAfter you deposit the required items, speak to Gloom'rel again to learn how to smelt Dark Iron Ore.",
 				provider = { "o", 164869 },	-- Spectral Chalice
-				cost = {
-					{ "i", 3577, 20 },	-- 20x Gold Bar
-					{ "i", 7910, 2 },	-- 2x Star Ruby
-					{ "i", 6037, 10 },	-- 10x Truesilver Bar
-				},
 				requireSkill = MINING,
 				learnedAt = 230,
 				cr = 9037,	-- Gloom'rel
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/2 Star Ruby
+						cost = {{ "i", 7910, 2 }},	-- 2x Star Ruby
+					}),
+					objective(2, {	-- 0/20 Gold Bar
+						cost = {{ "i", 3577, 20 }},	-- 20x Gold Bar
+					}),
+					objective(3, {	-- 0/10 Truesilver Bar
+						cost = {{ "i", 6037, 10 }},	-- 10x Truesilver Bar
+					}),
 					r(14891),	-- Smelt Dark Iron
 				},
 			}),

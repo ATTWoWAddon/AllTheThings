@@ -181,8 +181,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 13459, 3 } },	-- Greater Shadow Protection Potion
 				groups = {
+					objective(1, {	-- 0/3 Greater Shadow Protection Potion
+						cost = {{ "i", 13459, 3 }},	-- 3x Greater Shadow Protection Potion
+					}),
 					i(250979),	-- Recipe: Greater Spellblasting Potion
 					i(250985),	-- Recipe: Greater Frenzy Potion
 				},
@@ -277,8 +279,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 3855, 2 } },	-- Massive Iron Axe
 				groups = {
+					objective(1, {	-- 0/2 Massive Iron Axe
+						cost = {{ "i", 3855, 2 }},	-- 2x Massive Iron Axe
+					}),
 					i(251390),	-- Plans: Hard Gold Gauntlet
 					i(251458),	-- Plans: Iron Morningstar
 				},
@@ -585,17 +589,25 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 253140,	-- Molkar <Gelkis Clan Quartermaster>
 				coord = { 35.6, 92.0, MAP.DESOLACE },
 				maxReputation = { FACTION_GELKIS_CLAN_CENTAUR, EXALTED },
-				cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Carved Centaur Totem
+						cost = {{ "i", 254432, 5 }},	-- 5x Carved Centaur Totem
+					}),
+				},
 			}),
 			q(92811, {	-- Economic Warfare (Magram)
 				qg = 253139,	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
 				maxReputation = { FACTION_MAGRAM_CLAN_CENTAUR, EXALTED },
-				cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Carved Centaur Totem
+						cost = {{ "i", 254432, 5 }},	-- 5x Carved Centaur Totem
+					}),
+				},
 			}),
 			q(5421, {	-- Fish in a Bucket
 				description =
@@ -741,8 +753,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 10008, 1 } },	-- White Bandit Mask
 				groups = {
+					objective(1, {	-- 0/1 White Bandit Mask
+						cost = {{ "i", 10008, 1 }},	-- White Bandit Mask
+					}),
 					i(254682),	-- Pattern: Stormcloth Gloves
 					i(253974),	-- Pattern: Silk Reagent Bag
 				},
@@ -923,8 +937,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 5739, 1 } },	-- Barbaric Harness
 				groups = {
+					objective(1, {	-- 0/1 Barbaric Harness
+						cost = {{ "i", 5739, 1 }},	-- Barbaric Harness
+					}),
 					i(252833),	-- Pattern: Mystic Thick Armor Kit
 					i(252883),	-- Pattern: Blue Suede Armor
 				},
@@ -942,8 +958,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
-				cost = { { "i", 11135, 3 } },	-- Greater Mystic Essence
 				groups = {
+					objective(1, {	-- 0/3 Greater Mystic Essence
+						cost = {{ "i", 11135, 3 }},	-- 3x Greater Mystic Essence
+					}),
 					i(249486),	-- Formula: Enchant Bracer - Lesser Agility
 					i(249489),	-- Formula: Enchant Bracer - Lesser Healing Power
 				},

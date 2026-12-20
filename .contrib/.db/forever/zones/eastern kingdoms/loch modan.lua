@@ -628,11 +628,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				coord = { 34.0, 46.6, LOCH_MODAN },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maps = { ARATHI_HIGHLANDS },
-				cost = {{ "i", 2841, 10 }},	-- Bronze Bar
 				requireSkill = MINING,
 				races = ALLIANCE_ONLY,
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Bronze Bar
+						cost = {{ "i", 2841, 10 }},	-- 10x Bronze Bar
+					}),
 					i(3576),	-- Tin Bar
 				},
 			}),

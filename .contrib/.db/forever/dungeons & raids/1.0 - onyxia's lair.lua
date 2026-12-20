@@ -21,10 +21,12 @@ instanceroot(760, {	-- Onyxia's Lair
 				--sourceQuest = 7633,	-- An Introduction (requires Molten Core)
 				qg = 14525,	-- Stoma the Ancient
 				coord = { 47.0, 24.48, MAP.FELWOOD },
-				cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
 				classes = { HUNTER },
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Mature Black Dragon Sinew
+						cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
+					}),
 					i(18724),	-- Enchanted Black Dragon Sinew
 				},
 			}),
@@ -33,10 +35,12 @@ instanceroot(760, {	-- Onyxia's Lair
 				qg = 14526,	-- Hastat the Ancient
 				coord = { 47.0, 24.48, MAP.FELWOOD },
 				maps = { MAP.WINTERSPRING },
-				cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
 				classes = { HUNTER },
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Mature Blue Dragon Sinew
+						cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
+					}),
 					i(18714),	-- Ancient Sinew Wrapped Lamina
 				},
 			}),

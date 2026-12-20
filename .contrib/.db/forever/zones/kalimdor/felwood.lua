@@ -157,10 +157,14 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 					{ 28.4, 78.2, MAP.STORMWIND_CITY },
 					{ 86.0, 15.6, MAP.UNDERCITY },
 				},
-				cost = { { "i", 14256, 1 } },	-- Felcloth
 				races = HORDE_ONLY,
 				classes = { WARLOCK },
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Felcloth
+						cost = {{ "i", 14256, 1 }},	-- Felcloth
+					}),
+				},
 			}),
 			q(4261, {	-- Ancient Spirit
 				sourceQuest = 4442,	-- Purified!

@@ -189,33 +189,49 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.8, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4338, 60 }},	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(99194, {	-- A Donation of Runecloth
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.8, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 14047, 60 }},	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(99192, {	-- A Donation of Silk
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.9, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4306, 60 }},	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(99191, {	-- A Donation of Wool
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.9, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 2592, 60 }},	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(8233, {	-- A Simple Request
 				allianceQuestData = {
@@ -400,10 +416,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qi = 6929,	-- Bath'rah's Parchment
 				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
 				maps = { MAP.ARATHI_HIGHLANDS, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 3357, 8 } },	-- Liferoot
 				classes = { WARRIOR },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/8 Liferoot
+						cost = {{ "i", 3357, 8 }},	-- 8x Liferoot
+					}),
 					objective(2, {	-- 0/30 Bloodscalp Tusk
 						provider = { "i", 3901 },	-- Bloodscalp Tusk
 						crs = {
@@ -468,14 +486,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					{ 22.8, 19.4, MAP.THUNDER_BLUFF },	-- Beram Skychaser
 				},
 				races = HORDE_SHAMANS,
-				cost = {
-					{ "i", 7067, 1 },	-- Elemental Earth
-					{ "i", 7068, 1 },	-- Elemental Fire
-					{ "i", 7069, 1 },	-- Elemental Air
-					{ "i", 7070, 1 },	-- Elemental Water
-				},
 				classes = { SHAMAN },
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Elemental Air
+						cost = {{ "i", 7069, 1 }},	-- Elemental Air
+					}),
+					objective(2, {	-- 0/1 Elemental Fire
+						cost = {{ "i", 7068, 1 }},	-- Elemental Fire
+					}),
+					objective(3, {	-- 0/1 Elemental Earth
+						cost = {{ "i", 7067, 1 }},	-- Elemental Earth
+					}),
+					objective(4, {	-- 0/1 Elemental Water
+						cost = {{ "i", 7070, 1 }},	-- Elemental Water
+					}),
+				},
 			}),
 			q(8235, {	-- Encoded Fragments
 				sourceQuest = 8234,	-- Sealed Azure Bag
@@ -578,9 +604,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
-				cost = {{ "i", 16885, 5 }},	-- Heavy Junkbox
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/5 Heavy Junkbox
+						cost = {{ "i", 16885, 5 }},	-- 5x Heavy Junkbox
+					}),
+				},
 			}),
 			q(514, {	-- Letter to Stormpike
 				sourceQuest = 511,	-- Encrypted Letter
@@ -607,14 +637,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qg = 6176,	-- Bath'rah the Windwatcher
 				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
 				races = ALLIANCE_SHAMANS,
-				cost = {
-					{ "i", 7067, 1 },	-- Elemental Earth
-					{ "i", 7068, 1 },	-- Elemental Fire
-					{ "i", 7069, 1 },	-- Elemental Air
-					{ "i", 7070, 1 },	-- Elemental Water
-				},
 				classes = { SHAMAN },
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Elemental Air
+						cost = {{ "i", 7069, 1 }},	-- Elemental Air
+					}),
+					objective(2, {	-- 0/1 Elemental Earth
+						cost = {{ "i", 7067, 1 }},	-- Elemental Earth
+					}),
+					objective(3, {	-- 0/1 Elemental Fire
+						cost = {{ "i", 7068, 1 }},	-- Elemental Fire
+					}),
+					objective(4, {	-- 0/1 Elemental Water
+						cost = {{ "i", 7070, 1 }},	-- Elemental Water
+					}),
+				},
 			}),
 			q(98471, {	-- Message from the Supreme Magister
 				-- TODO: Wowhead doesn't list the quest giver yet. Meet Elaadrin Evengale at the cliffs overlooking The Uplands.

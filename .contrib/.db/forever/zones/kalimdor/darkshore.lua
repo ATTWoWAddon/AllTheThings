@@ -527,11 +527,13 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 				sourceQuest = 6122,	-- The Principal Source [A]
 				qg = 3702,	-- Alanndarian Nightsong
 				coord = { 37.6, 40.6, MAP.DARKSHORE },
-				cost = { { "i", 2449, 5 } },	-- Earthroot
 				races = ALLIANCE_ONLY,
 				classes = { DRUID },
 				lvl = 14,
 				groups = {
+					objective(1, {	-- 0/5 Earthroot
+						cost = {{ "i", 2449, 5 }},	-- 5x Earthroot
+					}),
 					objective(2, {	-- 0/12 Lunar Fungus
 						providers = {
 							{ "i",  15851 },	-- Lunar Fungus

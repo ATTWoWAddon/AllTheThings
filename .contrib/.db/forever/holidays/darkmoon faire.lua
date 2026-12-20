@@ -68,10 +68,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.2, 35.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 15564, 8 } },	-- Rugged Armor Kit
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/8 Rugged Armor Kit
+						cost = {{ "i", 15564, 8 }},	-- 8x Rugged Armor Kit
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -82,10 +84,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.8, 39.8, MAP.MULGORE },
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 7945, 1 } },	-- Big Black Mace
 				lvl = 30,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Big Black Mace
+						cost = {{ "i", 7945, 1 }},	-- Big Black Mace
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -96,9 +100,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.2, 35.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 2309, 3 } },	-- Embossed Leather Boots
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/3 Embossed Leather Boots
+						cost = {{ "i", 2309, 3 }},	-- 3x Embossed Leather Boots
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -109,10 +115,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.2, 35.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 2314, 3 } },	-- Toughened Leather Armor
 				lvl = 10,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/3 Toughened Leather Armor
+						cost = {{ "i", 2314, 3 }},	-- 3x Toughened Leather Armor
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -123,9 +131,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.8, 39.8, MAP.MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 3240, 10 } },	-- Coarse Weightstone
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Coarse Weightstone
+						cost = {{ "i", 3240, 10 }},	-- 10x Coarse Weightstone
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -136,9 +146,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.1, 37.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 4363, 5 } },	-- Copper Modulator
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Copper Modulator
+						cost = {{ "i", 4363, 5 }},	-- 5x Copper Modulator
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -149,10 +161,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.2, 35.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 8185, 1 } },	-- Turtle Scale Leggings
 				lvl = 30,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Turtle Scale Leggings
+						cost = {{ "i", 8185, 1 }},	-- Turtle Scale Leggings
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -215,10 +229,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 11404, 10 } },	-- Evil Bat Eye
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Evil Bat Eye
+						cost = {{ "i", 11404, 10 }},	-- 10x Evil Bat Eye
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -229,10 +245,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 19933, 10 } },	-- Glowing Scorpid Blood
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Glowing Scorpid Blood
+						cost = {{ "i", 19933, 10 }},	-- 10x Glowing Scorpid Blood
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -243,10 +261,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.1, 37.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 9313, 36 } },	-- Green Firework
 				lvl = 20,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/36 Green Firework
+						cost = {{ "i", 9313, 36 }},	-- 36x Green Firework
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -257,10 +277,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.8, 39.8, MAP.MULGORE },
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 3835, 3 } },	-- Green Iron Bracers
 				lvl = 20,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/3 Green Iron Bracers
+						cost = {{ "i", 3835, 3 }},	-- 3x Green Iron Bracers
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -271,10 +293,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.8, 39.8, MAP.MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 3486, 7 } },	-- Heavy Grinding Stone
 				lvl = 10,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/7 Heavy Grinding Stone
+						cost = {{ "i", 3486, 7 }},	-- 7x Heavy Grinding Stone
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -285,10 +309,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.1, 37.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 11590, 6 } },	-- Mechanical Repair Kit
 				lvl = 30,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/6 Mechanical Repair Kit
+						cost = {{ "i", 11590, 6 }},	-- 6x Mechanical Repair Kit
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -299,10 +325,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 43.5, 71.1, MAP.ELWYNN_FOREST },
 					{ 36.2, 35.2, MAP.MULGORE },
 				},
-				cost = { { "i", 15564, 8 } },	-- Rugged Armor Kit
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/8 Rugged Armor Kit
+						cost = {{ "i", 15564, 8 }},	-- 8x Rugged Armor Kit
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -313,10 +341,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 40.2, 69.7, MAP.ELWYNN_FOREST },
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
-				cost = { { "i", 11404, 10 } },	-- Evil Bat Eye
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Evil Bat Eye
+						cost = {{ "i", 11404, 10 }},	-- 10x Evil Bat Eye
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -327,10 +357,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 40.5, 69.9, MAP.ELWYNN_FOREST },
 					{ 37.8, 39.8, MAP.MULGORE },
 				},
-				cost = { { "i", 12644, 8 } },	-- Dense Grinding Stone
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/8 Dense Grinding Stone
+						cost = {{ "i", 12644, 8 }},	-- 8x Dense Grinding Stone
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -341,10 +373,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 40.2, 69.7, MAP.ELWYNN_FOREST },
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
-				cost = { { "i", 19933, 10 } },	-- Glowing Scorpid Blood
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Glowing Scorpid Blood
+						cost = {{ "i", 19933, 10 }},	-- 10x Glowing Scorpid Blood
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -355,10 +389,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 41.7, 70.7, MAP.ELWYNN_FOREST },
 					{ 37.1, 37.2, MAP.MULGORE },
 				},
-				cost = { { "i", 15994, 6 } },	-- Thorium Widget
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/6 Thorium Widget
+						cost = {{ "i", 15994, 6 }},	-- 6x Thorium Widget
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -369,10 +405,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.8, 39.8, MAP.MULGORE },
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 12644, 8 } },	-- Dense Grinding Stone
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/8 Dense Grinding Stone
+						cost = {{ "i", 12644, 8 }},	-- 8x Dense Grinding Stone
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -383,9 +421,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 5134, 5 } },	-- Small Furry Paw
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Small Furry Paw
+						cost = {{ "i", 5134, 5 }},	-- 5x Small Furry Paw
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -396,10 +436,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 4582, 5 } },	-- Soft Bushy Tail
 				lvl = 20,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Soft Bushy Tail
+						cost = {{ "i", 4582, 5 }},	-- 5x Soft Bushy Tail
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -446,10 +488,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.2, 35.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 5739, 3 } },	-- Barbaric Harness
 				lvl = 20,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/3 Barbaric Harness
+						cost = {{ "i", 5739, 3 }},	-- 3x Barbaric Harness
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -460,10 +504,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.1, 37.2, MAP.MULGORE },
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 15994, 6 } },	-- Thorium Widget
 				lvl = 40,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/6 Thorium Widget
+						cost = {{ "i", 15994, 6 }},	-- 6x Thorium Widget
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -474,10 +520,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 11407, 5 } },	-- Torn Bear Pelt
 				lvl = 10,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Torn Bear Pelt
+						cost = {{ "i", 11407, 5 }},	-- 5x Torn Bear Pelt
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -488,10 +536,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MAP.MULGORE },
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 5117, 5 } },	-- Vibrant Plume
 				lvl = 30,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Vibrant Plume
+						cost = {{ "i", 5117, 5 }},	-- 5x Vibrant Plume
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),
@@ -502,10 +552,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.0, 37.4, MAP.MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 4375, 7 } },	-- Whirring Bronze Gizmo
 				lvl = 10,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/7 Whirring Bronze Gizmo
+						cost = {{ "i", 4375, 7 }},	-- 7x Whirring Bronze Gizmo
+					}),
 					currency(515),	-- Darkmoon Prize Ticket
 				},
 			}),

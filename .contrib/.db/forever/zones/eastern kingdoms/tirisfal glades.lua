@@ -627,7 +627,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				races = HORDE_PALADINS,
 				classes = { PALADIN },
 				lvl = 12,
-				cost = { { "i", 2589, 10 } },	-- 10x Linen Cloth
+				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
+				},
 			}),
 			q(94435, {	-- A Lesson in Divinity
 				qg = 257648,	-- Tanis Alderwood
@@ -899,10 +903,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 						qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
 						coord = { 22.2, 63.4, MAP.EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 13724, 20 },	-- Enriched Manna Biscuit
 							{ "g", 500000 },	-- 50g
 						},
 						groups = {
+							objective(1, {	-- 0/20 Enriched Manna Biscuit
+								cost = {{ "i", 13724, 20 }},	-- 20x Enriched Manna Biscuit
+							}),
 							i(18775),	-- Manna-Enriched Horse Feed
 						},
 					}),
@@ -1854,7 +1860,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			q(375, {	-- The Chill of Death
 				qg = 1521,	-- Gretchen Dedmar
 				coord = { 61.9, 52.7, MAP.TIRISFAL_GLADES },
-				cost = { { "i", 2320, 1 } },	-- Coarse Thread
 				races = HORDE_ONLY,
 				lvl = 7,
 				groups = {
@@ -1864,6 +1869,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 							1553,	-- Greater Duskbat
 							1554,	-- Vampiric Duskbat
 						},
+					}),
+					objective(2, {	-- 0/1 Coarse Thread
+						cost = {{ "i", 2320, 1 }},	-- Coarse Thread
 					}),
 					i(3833),	-- Adept's Cloak
 					i(5939),	-- Sewing Gloves
@@ -1891,13 +1899,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				qg = 246378,	-- Danitha Morr
 				coord = { 22.0, 44.6, MAP.TIRISFAL_GLADES },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { PALADIN },
 				races = HORDE_PALADINS,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(408, {	-- The Family Crypt
 				sourceQuest = 355,	-- Speak with Sevren

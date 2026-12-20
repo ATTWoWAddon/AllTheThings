@@ -626,13 +626,15 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 				sourceQuest = 79192,	-- Stepping Stones
 				provider = { "o", 424082 },	-- Firepit
 				coord = { 40.6, 52.4, STONETALON_MOUNTAINS },
-				cost = {
-					{ "i", 4470, 1 },	-- Simple Wood
-					{ "i", 4471, 1 },	-- Flint and Tinder
-				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Simple Wood
+						cost = {{ "i", 4470, 1 }},	-- Simple Wood
+					}),
+					objective(2, {	-- 0/1 Flint and Tinder
+						cost = {{ "i", 4471, 1 }},	-- Flint and Tinder
+					}),
 					i(4471),	-- Flint and Tinder
 				},
 			}),

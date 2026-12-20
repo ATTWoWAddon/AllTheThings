@@ -69,11 +69,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 			q(4449, {	-- Caught!
 				provider = { "o", 173265 },	-- Wooden Outhouse
 				coord = { 65.5, 62.2, MAP.SEARING_GORGE },
-				cost = { { "i", 4306, 15 } },	-- Silk Cloth
 				lvl = 43,
 				groups = {
 					objective(1, {	-- 0/8 Dark Iron Geologist
 						provider = { "n", 5839 },	-- Dark Iron Geologist
+					}),
+					objective(2, {	-- 0/15 Silk Cloth
+						cost = {{ "i", 4306, 15 }},	-- 15x Silk Cloth
 					}),
 				},
 			}),

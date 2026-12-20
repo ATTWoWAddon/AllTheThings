@@ -83,10 +83,12 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15282,	-- Aurel Goldleaf
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-				cost = { { "i", 20515, 1 } },	-- Abyssal Scepter
 				lvl = 58,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/1 Abyssal Scepter
+						cost = {{ "i", 20515, 1 }},	-- Abyssal Scepter
+					}),
 					i(22725),	-- Band of Cenarius
 				},
 			}),
@@ -144,10 +146,12 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-				cost = { { "i", 20515, 3 } },	-- Abyssal Scepter
 				repeatable = true,
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/3 Abyssal Scepter
+						cost = {{ "i", 20515, 3 }},	-- 3x Abyssal Scepter
+					}),
 					i(20602, {	-- Chest of Spoils
 						groups = {
 							i(20721),	-- Band of the Cultist
@@ -182,14 +186,20 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15540,	-- Windcaller Kaldon
 				coord = { 50.0, 36.4, MAP.SILITHUS },
 				maxReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-				cost = {
-					{ "i", 20802, 1 },	-- Cenarion Combat Badge
-					{ "i", 20800, 1 },	-- Cenarion Logistics Badge
-					{ "i", 20801, 1 },	-- Cenarion Tactical Badge
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
+				groups = {
+					objective(1, {	-- 0/1 Cenarion Combat Badge
+						cost = {{ "i", 20802, 1 }},	-- Cenarion Combat Badge
+					}),
+					objective(2, {	-- 0/1 Cenarion Logistics Badge
+						cost = {{ "i", 20800, 1 }},	-- Cenarion Logistics Badge
+					}),
+					objective(3, {	-- 0/1 Cenarion Tactical Badge
+						cost = {{ "i", 20801, 1 }},	-- Cenarion Tactical Badge
+					}),
+				},
 			}),
 			q(8382, {	-- Armaments of War [DRUID]
 				sourceQuest = 8315,	-- The Calling
@@ -281,54 +291,62 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8780, {	-- Armor Kits for the Field (A)
 				qs = 21263,	-- Logistics Task Briefing VII (A) (QS!)
-				cost = {
-					{ "i", 15564, 8 },	-- Rugged Armor Kit
-					{ "i", 4265, 8 },	-- Heavy Armor Kit
-				},
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/8 Rugged Armor Kit
+						cost = {{ "i", 15564, 8 }},	-- 8x Rugged Armor Kit
+					}),
+					objective(2, {	-- 0/8 Heavy Armor Kit
+						cost = {{ "i", 4265, 8 }},	-- 8x Heavy Armor Kit
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8787, {	-- Armor Kits for the Field (H)
 				qs = 21264,	-- Logistics Task Briefing VII (H) (QS!)
-				cost = {
-					{ "i", 15564, 8 },	-- Rugged Armor Kit
-					{ "i", 4265, 8 },	-- Heavy Armor Kit
-				},
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/8 Rugged Armor Kit
+						cost = {{ "i", 15564, 8 }},	-- 8x Rugged Armor Kit
+					}),
+					objective(2, {	-- 0/8 Heavy Armor Kit
+						cost = {{ "i", 4265, 8 }},	-- 8x Heavy Armor Kit
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
 				},
 			}),
 			q(8781, {	-- Arms for the Field (A)
 				qs = 21260,	-- Logistics Task Briefing VI (A) (QS!)
-				cost = { { "i", 3853, 2 } },	-- Moonsteel Broadsword
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/2 Moonsteel Broadsword
+						cost = {{ "i", 3853, 2 }},	-- 2x Moonsteel Broadsword
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8786, {	-- Arms for the Field (H)
 				qs = 21261,	-- Logistics Task Briefing VI (H) (QS!)
-				cost = { { "i", 3855, 3 } },	-- Massive Iron Axe
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/3 Massive Iron Axe
+						cost = {{ "i", 3855, 3 }},	-- 3x Massive Iron Axe
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
 				},
@@ -355,56 +373,68 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8496, {	-- Bandages for the Field (A)
 				qs = 20806,	-- Logistics Task Briefing X (A) (QS!)
-				cost = {
-					{ "i", 14530, 30 },	-- Heavy Runecloth Bandage
-					{ "i", 8545, 30 },	-- Heavy Mageweave Bandage
-					{ "i", 6451, 30 },	-- Heavy Silk Bandage
-				},
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/30 Heavy Runecloth Bandage
+						cost = {{ "i", 14530, 30 }},	-- 30x Heavy Runecloth Bandage
+					}),
+					objective(2, {	-- 0/30 Heavy Mageweave Bandage
+						cost = {{ "i", 8545, 30 }},	-- 30x Heavy Mageweave Bandage
+					}),
+					objective(3, {	-- 0/30 Heavy Silk Bandage
+						cost = {{ "i", 6451, 30 }},	-- 30x Heavy Silk Bandage
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8810, {	-- Bandages for the Field (H)
 				qs = 21385,	-- Logistics Task Briefing X (H) (QS!)
-				cost = {
-					{ "i", 14530, 30 },	-- Heavy Runecloth Bandage
-					{ "i", 8545, 30 },	-- Heavy Mageweave Bandage
-					{ "i", 6451, 30 },	-- Heavy Silk Bandage
-				},
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/30 Heavy Runecloth Bandage
+						cost = {{ "i", 14530, 30 }},	-- 30x Heavy Runecloth Bandage
+					}),
+					objective(2, {	-- 0/30 Heavy Mageweave Bandage
+						cost = {{ "i", 8545, 30 }},	-- 30x Heavy Mageweave Bandage
+					}),
+					objective(3, {	-- 0/30 Heavy Silk Bandage
+						cost = {{ "i", 6451, 30 }},	-- 30x Heavy Silk Bandage
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
 				},
 			}),
 			q(8540, {	-- Boots for the Guard (A)
 				qs = 20939,	-- Logistics Task Briefing II (A) (QS!)
-				cost = { { "i", 7936, 3 } },	-- Ornate Mithril Boots
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/3 Ornate Mithril Boots
+						cost = {{ "i", 7936, 3 }},	-- 3x Ornate Mithril Boots
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8805, {	-- Boots for the Guard (H)
 				qs = 21379,	-- Logistics Task Briefing II (H) (QS!)
-				cost = { { "i", 7936, 3 } },	-- Ornate Mithril Boots
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/3 Ornate Mithril Boots
+						cost = {{ "i", 7936, 3 }},	-- 3x Ornate Mithril Boots
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
 				},
@@ -504,16 +534,22 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15176,	-- Vargus
 				coord = { 51.2, 38.9, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-				cost = {
-					{ "i", 20802, 15 },	-- Cenarion Combat Badge
-					{ "i", 20800, 20 },	-- Cenarion Logistics Badge
-					{ "i", 20801, 20 },	-- Cenarion Tactical Badge
-					{ "i", 21508, 1 },	-- Mark of Cenarius
-				},
 				repeatable = true,
 				lvl = 54,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/15 Cenarion Combat Badge
+						cost = {{ "i", 20802, 15 }},	-- 15x Cenarion Combat Badge
+					}),
+					objective(2, {	-- 0/20 Cenarion Logistics Badge
+						cost = {{ "i", 20800, 20 }},	-- 20x Cenarion Logistics Badge
+					}),
+					objective(3, {	-- 0/20 Cenarion Tactical Badge
+						cost = {{ "i", 20801, 20 }},	-- 20x Cenarion Tactical Badge
+					}),
+					objective(4, {	-- 0/1 Mark of Cenarius
+						cost = {{ "i", 21508, 1 }},	-- Mark of Cenarius
+					}),
 					i(21188),	-- Fist of Cenarius
 					i(21190),	-- Wrath of Cenarius
 					i(21180),	-- Earthstrike
@@ -571,47 +607,59 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8497, {	-- Desert Survival Kits (A)
 				qs = 20807,	-- Logistics Task Briefing I (A) (QS!)
-				cost = {
-					{ "i", 7079, 4 },	-- Globe of Water
-					{ "i", 19440, 4 },	-- Powerful Anti-Venom
-					{ "i", 20452, 4 },	-- Smoked Desert Dumplings
-				},
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/4 Globe of Water
+						cost = {{ "i", 7079, 4 }},	-- 4x Globe of Water
+					}),
+					objective(2, {	-- 0/4 Powerful Anti-Venom
+						cost = {{ "i", 19440, 4 }},	-- 4x Powerful Anti-Venom
+					}),
+					objective(3, {	-- 0/4 Smoked Desert Dumplings
+						cost = {{ "i", 20452, 4 }},	-- 4x Smoked Desert Dumplings
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8856, {	-- Desert Survival Kits (A)
 				qi = 20807,	-- Logistics Task Briefing I (A)
-				cost = {
-					{ "i", 7079, 4 },	-- Globe of Water
-					{ "i", 19440, 4 },	-- Powerful Anti-Venom
-					{ "i", 20452, 4 },	-- Smoked Desert Dumplings
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/4 Globe of Water
+						cost = {{ "i", 7079, 4 }},	-- 4x Globe of Water
+					}),
+					objective(2, {	-- 0/4 Powerful Anti-Venom
+						cost = {{ "i", 19440, 4 }},	-- 4x Powerful Anti-Venom
+					}),
+					objective(3, {	-- 0/4 Smoked Desert Dumplings
+						cost = {{ "i", 20452, 4 }},	-- 4x Smoked Desert Dumplings
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8804, {	-- Desert Survival Kits (H)
 				qs = 21378,	-- Logistics Task Briefing I (H) (QS!)
-				cost = {
-					{ "i", 7079, 4 },	-- Globe of Water
-					{ "i", 19440, 4 },	-- Powerful Anti-Venom
-					{ "i", 20452, 4 },	-- Smoked Desert Dumplings
-				},
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 55,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/4 Globe of Water
+						cost = {{ "i", 7079, 4 }},	-- 4x Globe of Water
+					}),
+					objective(2, {	-- 0/4 Powerful Anti-Venom
+						cost = {{ "i", 19440, 4 }},	-- 4x Powerful Anti-Venom
+					}),
+					objective(3, {	-- 0/4 Smoked Desert Dumplings
+						cost = {{ "i", 20452, 4 }},	-- 4x Smoked Desert Dumplings
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
 				},
@@ -653,36 +701,44 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, MAP.SILITHUS },
 				maxReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-				cost = { { "i", 20404, 10 } },	-- Encrypted Twilight Text
 				repeatable = true,
 				lvl = 57,
+				groups = {
+					objective(1, {	-- 0/10 Encrypted Twilight Text
+						cost = {{ "i", 20404, 10 }},	-- 10x Encrypted Twilight Text
+					}),
+				},
 			}),
 			q(8783, {	-- Extraordinary Materials (A)
 				qs = 21265,	-- Logistics Task Briefing IX (A) (QS!)
-				cost = {
-					{ "i", 12655, 2 },	-- Enchanted Thorium Bar
-					{ "i", 12810, 2 },	-- Enchanted Leather
-				},
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/2 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 2 }},	-- 2x Enchanted Thorium Bar
+					}),
+					objective(2, {	-- 0/2 Enchanted Leather
+						cost = {{ "i", 12810, 2 }},	-- 2x Enchanted Leather
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8809, {	-- Extraordinary Materials (H)
 				qs = 21381,	-- Logistics Task Briefing IX (H) (QS!)
-				cost = {
-					{ "i", 12655, 2 },	-- Enchanted Thorium Bar
-					{ "i", 12810, 2 },	-- Enchanted Leather
-				},
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/2 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 2 }},	-- 2x Enchanted Thorium Bar
+					}),
+					objective(2, {	-- 0/2 Enchanted Leather
+						cost = {{ "i", 12810, 2 }},	-- 2x Enchanted Leather
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
 				},
@@ -787,30 +843,38 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8541, {	-- Grinding Stones for the Guard (A)
 				qs = 20940,	-- Logistics Task Briefing III (A) (QS!)
-				cost = {
-					{ "i", 12644, 10 },	-- Dense Grinding Stone
-					{ "i", 7966, 10 },	-- Solid Grinding Stone
-					{ "i", 3486, 10 },	-- Heavy Grinding Stone
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/10 Dense Grinding Stone
+						cost = {{ "i", 12644, 10 }},	-- 10x Dense Grinding Stone
+					}),
+					objective(2, {	-- 0/10 Solid Grinding Stone
+						cost = {{ "i", 7966, 10 }},	-- 10x Solid Grinding Stone
+					}),
+					objective(3, {	-- 0/10 Heavy Grinding Stone
+						cost = {{ "i", 3486, 10 }},	-- 10x Heavy Grinding Stone
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8806, {	-- Grinding Stones for the Guard (H)
 				qs = 21380,	-- Logistics Task Briefing III (H) (QS!)
-				cost = {
-					{ "i", 12644, 10 },	-- Dense Grinding Stone
-					{ "i", 7966, 10 },	-- Solid Grinding Stone
-					{ "i", 3486, 10 },	-- Heavy Grinding Stone
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/10 Dense Grinding Stone
+						cost = {{ "i", 12644, 10 }},	-- 10x Dense Grinding Stone
+					}),
+					objective(2, {	-- 0/10 Solid Grinding Stone
+						cost = {{ "i", 7966, 10 }},	-- 10x Solid Grinding Stone
+					}),
+					objective(3, {	-- 0/10 Heavy Grinding Stone
+						cost = {{ "i", 3486, 10 }},	-- 10x Heavy Grinding Stone
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
 				},
@@ -907,22 +971,28 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				sourceQuest = 8313,	-- Sharing the Knowledge
 				qg = 15174,	-- Calandrath <Innkeeper>
 				coord = { 51.8, 39.0, MAP.SILITHUS },
-				cost = { { "i", 20452, 10 } },	-- Smoked Desert Dumplings
 				requireSkill = COOKING,
 				learnedAt = 285,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/10 Smoked Desert Dumplings
+						cost = {{ "i", 20452, 10 }},	-- 10x Smoked Desert Dumplings
+					}),
+				},
 			}),
 			q(8341, {	-- Lords of the Council
 				sourceQuest = 8343,	-- Goldleaf's Discovery
 				qg = 15282,	-- Aurel Goldleaf
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-				cost = {
-					{ "i", 14344, 5 },	-- Large Brilliant Shard
-					{ "i", 20514, 3 },	-- Abyssal Signet
-				},
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/5 Large Brilliant Shard
+						cost = {{ "i", 14344, 5 }},	-- 5x Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/3 Abyssal Signet
+						cost = {{ "i", 20514, 3 }},	-- 3x Abyssal Signet
+					}),
 					i(20451),	-- Twilight Cultist Ring of Lordship
 				},
 			}),
@@ -1000,9 +1070,11 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-				cost = { { "i", 20515, 1 } },	-- Abyssal Scepter
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/1 Abyssal Scepter
+						cost = {{ "i", 20515, 1 }},	-- Abyssal Scepter
+					}),
 					i(20602, {	-- Chest of Spoils
 						groups = {
 							i(20721),	-- Band of the Cultist
@@ -1052,30 +1124,38 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8779, {	-- Scrying Materials (A)
 				qs = 21259,	-- Logistics Task Briefing V (A) (QS!)
-				cost = {
-					{ "i", 12364, 1 },	-- Huge Emerald
-					{ "i", 14344, 1 },	-- Large Brilliant Shard
-					{ "i", 11178, 1 },	-- Large Radiant Shard
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/1 Large Brilliant Shard
+						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/1 Large Radiant Shard
+						cost = {{ "i", 11178, 1 }},	-- Large Radiant Shard
+					}),
+					objective(3, {	-- 0/1 Huge Emerald
+						cost = {{ "i", 12364, 1 }},	-- Huge Emerald
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8807, {	-- Scrying Materials (H)
 				qs = 21382,	-- Logistics Task Briefing V (H) (QS!)
-				cost = {
-					{ "i", 12364, 1 },	-- Huge Emerald
-					{ "i", 14344, 1 },	-- Large Brilliant Shard
-					{ "i", 11178, 1 },	-- Large Radiant Shard
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/1 Large Brilliant Shard
+						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/1 Large Radiant Shard
+						cost = {{ "i", 11178, 1 }},	-- Large Radiant Shard
+					}),
+					objective(3, {	-- 0/1 Huge Emerald
+						cost = {{ "i", 12364, 1 }},	-- Huge Emerald
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
 				},
@@ -1083,8 +1163,12 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			q(8318, {	-- Secret Communication
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, MAP.SILITHUS },
-				cost = { { "i", 20404, 10 } },	-- Encrypted Twilight Text
 				lvl = 57,
+				groups = {
+					objective(1, {	-- 0/10 Encrypted Twilight Text
+						cost = {{ "i", 20404, 10 }},	-- 10x Encrypted Twilight Text
+					}),
+				},
 			}),
 			q(8280, {	-- Securing the Supply Lines
 				sourceQuests = {
@@ -1137,16 +1221,22 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15176,	-- Vargus
 				coord = { 51.2, 38.9, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-				cost = {
-					{ "i", 20802, 15 },	-- Cenarion Combat Badge
-					{ "i", 20800, 20 },	-- Cenarion Logistics Badge
-					{ "i", 20801, 17 },	-- Cenarion Tactical Badge
-					{ "i", 21515, 1 },	-- Mark of Remulos
-				},
 				repeatable = true,
 				lvl = 54,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/15 Cenarion Combat Badge
+						cost = {{ "i", 20802, 15 }},	-- 15x Cenarion Combat Badge
+					}),
+					objective(2, {	-- 0/20 Cenarion Logistics Badge
+						cost = {{ "i", 20800, 20 }},	-- 20x Cenarion Logistics Badge
+					}),
+					objective(3, {	-- 0/17 Cenarion Tactical Badge
+						cost = {{ "i", 20801, 17 }},	-- 17x Cenarion Tactical Badge
+					}),
+					objective(4, {	-- 0/1 Mark of Remulos
+						cost = {{ "i", 21515, 1 }},	-- Mark of Remulos
+					}),
 					i(21184),	-- Deeprock Bracers
 					i(21185),	-- Earthcalm Orb
 					i(21186),	-- Rockfury Bracers
@@ -1168,9 +1258,13 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				sourceQuest = 8323,	-- True Believers
 				qg = 15194,	-- Hermit Ortell
 				coord = { 67.0, 69.6, MAP.SILITHUS },
-				cost = { { "i", 20404, 10 } },	-- Encrypted Twilight Text
 				repeatable = true,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/10 Encrypted Twilight Text
+						cost = {{ "i", 20404, 10 }},	-- 10x Encrypted Twilight Text
+					}),
+				},
 			}),
 			q(8275, {	-- Taking Back Silithus (A)
 				qg = 15187,	-- Cenarion Emissary Jademoon
@@ -1382,32 +1476,40 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8778, {	-- The Ironforge Brigade Needs Explosives!
 				qs = 21257,	-- Logistics Task Briefing IV (A) (QS!)
-				cost = {
-					{ "i", 15992, 10 },	-- Dense Blasting Powder
-					{ "i", 9061, 5 },	-- Goblin Rocket Fuel
-					{ "i", 8956, 6 },	-- Oil of Immolation
-				},
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/6 Oil of Immolation
+						cost = {{ "i", 8956, 6 }},	-- 6x Oil of Immolation
+					}),
+					objective(2, {	-- 0/5 Goblin Rocket Fuel
+						cost = {{ "i", 9061, 5 }},	-- 5x Goblin Rocket Fuel
+					}),
+					objective(3, {	-- 0/10 Dense Blasting Powder
+						cost = {{ "i", 15992, 10 }},	-- 10x Dense Blasting Powder
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8785, {	-- The Orgrimmar Legion Needs Mojo!
 				qs = 21258,	-- Logistics Task Briefing IV (H) (QS!)
-				cost = {
-					{ "i", 8152, 6 },	-- Flask of Big Mojo
-					{ "i", 8956, 8 },	-- Oil of Immolation
-					{ "i", 12804, 6 },	-- Powerful Mojo
-				},
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/8 Oil of Immolation
+						cost = {{ "i", 8956, 8 }},	-- 8x Oil of Immolation
+					}),
+					objective(2, {	-- 0/6 Flask of Big Mojo
+						cost = {{ "i", 8152, 6 }},	-- 6x Flask of Big Mojo
+					}),
+					objective(3, {	-- 0/6 Powerful Mojo
+						cost = {{ "i", 12804, 6 }},	-- 6x Powerful Mojo
+					}),
 					CENARION_LOGISTICS_BADGE,
 					FOLLOWUP_LOGISTICS_ASSIGNMENT_H,
 				},
@@ -1487,15 +1589,19 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8829, {	-- The Ultimate Deception
 				qs = 21514,	-- Logistics Task Briefing XI (QS!)
-				cost = {
-					{ "i", 12735, 3 },	-- Frayed Abomination Stitching
-					{ "i", 12753, 1 },	-- Skin of Shadow
-					{ "i", 20407, 1 },	-- Twilight Cultist Robe
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/1 Skin of Shadow
+						cost = {{ "i", 12753, 1 }},	-- Skin of Shadow
+					}),
+					objective(2, {	-- 0/3 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 3 }},	-- 3x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/1 Twilight Cultist Robe
+						cost = {{ "i", 20407, 1 }},	-- Twilight Cultist Robe
+					}),
 					i(21515),	-- Mark of Remulos
 				},
 			}),
@@ -1503,8 +1609,12 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				sourceQuest = 8279,	-- The Twilight Lexicon
 				qg = 15194,	-- Hermit Ortell
 				coord = { 67.0, 69.6, MAP.SILITHUS },
-				cost = { { "i", 20404, 10 } },	-- Encrypted Twilight Text
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/10 Encrypted Twilight Text
+						cost = {{ "i", 20404, 10 }},	-- 10x Encrypted Twilight Text
+					}),
+				},
 			}),
 			q(8498, {	-- Twilight Battle Orders
 				qs = 20943,	-- Tactical Task Briefing X (QS!)
@@ -1551,13 +1661,15 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15282,	-- Aurel Goldleaf
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-				cost = {
-					{ "i", 14344, 5 },	-- Large Brilliant Shard
-					{ "i", 20514, 3 },	-- Abyssal Signet
-				},
 				repeatable = true,
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/3 Abyssal Signet
+						cost = {{ "i", 20514, 3 }},	-- 3x Abyssal Signet
+					}),
+					objective(2, {	-- 0/5 Large Brilliant Shard
+						cost = {{ "i", 14344, 5 }},	-- 5x Large Brilliant Shard
+					}),
 					i(20451),	-- Twilight Cultist Ring of Lordship
 				},
 			}),
@@ -1571,30 +1683,38 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 			q(8782, {	-- Uniform Supplies (A)
 				qs = 21262,	-- Logistics Task Briefing VIII (A) (QS!)
-				cost = {
-					{ "i", 14048, 2 },	-- Bolt of Runecloth
-					{ "i", 14227, 1 },	-- Ironweb Spider Silk
-					{ "i", 14342, 1 },	-- Mooncloth
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/1 Mooncloth
+						cost = {{ "i", 14342, 1 }},	-- Mooncloth
+					}),
+					objective(2, {	-- 0/2 Bolt of Runecloth
+						cost = {{ "i", 14048, 2 }},	-- 2x Bolt of Runecloth
+					}),
+					objective(3, {	-- 0/1 Ironweb Spider Silk
+						cost = {{ "i", 14227, 1 }},	-- Ironweb Spider Silk
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_A,
 				},
 			}),
 			q(8808, {	-- Uniform Supplies (H)
 				qs = 21384,	-- Logistics Task Briefing VIII (H) (QS!)
-				cost = {
-					{ "i", 14048, 2 },	-- Bolt of Runecloth
-					{ "i", 14227, 1 },	-- Ironweb Spider Silk
-					{ "i", 14342, 1 },	-- Mooncloth
-				},
 				repeatable = true,
 				lvl = 60,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/1 Mooncloth
+						cost = {{ "i", 14342, 1 }},	-- Mooncloth
+					}),
+					objective(2, {	-- 0/2 Bolt of Runecloth
+						cost = {{ "i", 14048, 2 }},	-- 2x Bolt of Runecloth
+					}),
+					objective(3, {	-- 0/1 Ironweb Spider Silk
+						cost = {{ "i", 14227, 1 }},	-- Ironweb Spider Silk
+					}),
 					CENARION_LOGISTICS_BADGE,
 					LOGISTICS_ASSIGNMENT_H,
 				},
@@ -1614,15 +1734,19 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15176,	-- Vargus
 				coord = { 51.2, 38.9, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-				cost = {
-					{ "i", 20802, 7 },	-- Cenarion Combat Badge
-					{ "i", 20800, 4 },	-- Cenarion Logistics Badge
-					{ "i", 20801, 4 },	-- Cenarion Tactical Badge
-				},
 				repeatable = true,
 				lvl = 54,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/7 Cenarion Combat Badge
+						cost = {{ "i", 20802, 7 }},	-- 7x Cenarion Combat Badge
+					}),
+					objective(2, {	-- 0/4 Cenarion Logistics Badge
+						cost = {{ "i", 20800, 4 }},	-- 4x Cenarion Logistics Badge
+					}),
+					objective(3, {	-- 0/4 Cenarion Tactical Badge
+						cost = {{ "i", 20801, 4 }},	-- 4x Cenarion Tactical Badge
+					}),
 					i(21181),	-- Grace of Earth
 					i(21182),	-- Band of Earthen Might
 					i(21183),	-- Earthpower Vest
@@ -1633,15 +1757,19 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15176,	-- Vargus
 				coord = { 51.2, 38.9, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
-				cost = {
-					{ "i", 20802, 5 },	-- Cenarion Combat Badge
-					{ "i", 20800, 3 },	-- Cenarion Logistics Badge
-					{ "i", 20801, 7 },	-- Cenarion Tactical Badge
-				},
 				repeatable = true,
 				lvl = 54,
 				timeline = { TIMELINE.CREATED_1_60_1 },	-- AQ war effort, not live yet
 				groups = {
+					objective(1, {	-- 0/5 Cenarion Combat Badge
+						cost = {{ "i", 20802, 5 }},	-- 5x Cenarion Combat Badge
+					}),
+					objective(2, {	-- 0/3 Cenarion Logistics Badge
+						cost = {{ "i", 20800, 3 }},	-- 3x Cenarion Logistics Badge
+					}),
+					objective(3, {	-- 0/7 Cenarion Tactical Badge
+						cost = {{ "i", 20801, 7 }},	-- 7x Cenarion Tactical Badge
+					}),
 					i(21178),	-- Gloves of Earthen Power
 					i(21179),	-- Band of Earthen Wrath
 					i(21187),	-- Earthweave Cloak

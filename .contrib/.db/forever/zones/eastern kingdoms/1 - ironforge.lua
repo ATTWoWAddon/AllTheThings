@@ -464,12 +464,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 				coord = { 51.2, 42.4, MAP.IRONFORGE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
-				cost = {
-					{ "i", 3860, 25 },	-- Mithril Bar
-					{ "i", 4234, 15 },	-- Heavy Leather
-					{ "i", 3821, 5 },	-- Goldthorn
-				},
 				groups = {
+					objective(1, {	-- 0/25 Mithril Bar
+						cost = {{ "i", 3860, 25 }},	-- 25x Mithril Bar
+					}),
+					objective(2, {	-- 0/15 Heavy Leather
+						cost = {{ "i", 4234, 15 }},	-- 15x Heavy Leather
+					}),
+					objective(3, {	-- 0/5 Goldthorn
+						cost = {{ "i", 3821, 5 }},	-- 5x Goldthorn
+					}),
 					i(270877),	-- Alchemy Sign
 					i(270878),	-- Blacksmithing Sign
 					i(270880),	-- Enchanting Sign

@@ -278,13 +278,17 @@ instanceroot(246, {	-- Scholomance
 			q(7667, {	-- Material Assistance
 				qg = 13417,	-- Sagorne Creststrider
 				coord = { 39.2, 48.4, MAP.ORGRIMMAR },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { SHAMAN },
 				races = HORDE_SHAMANS,
 				lvl = 58,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(5463, {	-- Menethil's Gift (1/2)
 				description = "Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",

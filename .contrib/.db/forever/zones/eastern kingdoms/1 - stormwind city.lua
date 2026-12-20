@@ -324,9 +324,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				qg = 11026,	-- Sprite Jumpsprocket <Journeyman Engineer>
 				coord = { 61.8, 30.8, MAP.STORMWIND_CITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = { { "i", 4358, 10 } },	-- Rough Dynamite
 				races = ALLIANCE_ONLY,
 				lvl = 9,
+				groups = {
+					objective(1, {	-- 0/10 Rough Dynamite
+						cost = {{ "i", 4358, 10 }},	-- 10x Rough Dynamite
+					}),
+				},
 			}),
 			q(5645, {	-- A Lack of Fear
 				altQuests = {
@@ -930,16 +934,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				qg = 267118,	-- Gilbert Gray
 				coord = { 26.2, 47.0, MAP.STORMWIND_CITY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {
-					{ "i", 6529, 1 },	-- Shiny Bauble
-					{ "i", 6530, 3 },	-- Nightcrawlers
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				sym = {{ "select", "itemID",
 					6290,	-- Brilliant Smallfish
 					5095,	-- Rainbow Fin Albacore
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Shiny Bauble
+						cost = {{ "i", 6529, 1 }},	-- Shiny Bauble
+					}),
+					objective(2, {	-- 0/3 Nightcrawlers
+						cost = {{ "i", 6530, 3 }},	-- 3x Nightcrawlers
+					}),
+				},
 			}),
 			q(6184, {	-- Flint Shadowmore
 				sourceQuest = 6183,	-- Honor the Dead
@@ -996,11 +1004,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				qg = 5497,	-- Jennea Cannon <Mage Trainer>
 				coord = { 49.5, 85.8, MAP.STORMWIND_CITY },
 				maps = { MAP.LOCH_MODAN },
-				cost = {{ "i", 2589, 10 }},	-- Linen Cloth
 				races = { HUMAN, GNOME },
 				classes = { MAGE },
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
 					objective(2, {	-- 0/6 Charged Rift Gem
 						providers = {
 							{ "i", 7249 },	-- Charged Rift Gem
@@ -1227,10 +1237,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				qg = 7766,	-- Tyrion
 				coord = { 73.2, 35.7, MAP.STORMWIND_CITY },
 				maps = { MAP.ELWYNN_FOREST },
-				cost = {{ "i", 4306, 3 }},	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 16,
 				groups = {
+					objective(1, {	-- 0/3 Silk Cloth
+						cost = {{ "i", 4306, 3 }},	-- 3x Silk Cloth
+					}),
 					objective(2, {	-- 0/2 Clara's Fresh Apple
 						providers = {
 							{ "i",   8683 },	-- Clara's Fresh Apple
@@ -2081,10 +2093,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				sourceQuest = 2608,	-- The Touch of Zanzil (2/3)
 				qg = 7207,	-- Doc Mixilpixil
 				coord = { 80.1, 69.9, MAP.STORMWIND_CITY },
-				cost = {
-					{ "i", 3372, 1 },	-- Leaded Vial
-					{ "i", 4371, 1 },	-- Bronze Tube
-				},
 				races = ALLIANCE_ONLY,
 				classes = { ROGUE },
 				lvl = 20,
@@ -2096,6 +2104,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 							1302,	-- Bernard Gump <Florist>
 							1303,	-- Felicia Gump <Herbalism Supplies>
 						},
+					}),
+					objective(2, {	-- 0/1 Leaded Vial
+						cost = {{ "i", 3372, 1 }},	-- Leaded Vial
+					}),
+					objective(3, {	-- 0/1 Bronze Tube
+						cost = {{ "i", 4371, 1 }},	-- Bronze Tube
 					}),
 					objective(4, {	-- 0/1 Spool of Light Chartreuse Silk Thread
 						providers = {

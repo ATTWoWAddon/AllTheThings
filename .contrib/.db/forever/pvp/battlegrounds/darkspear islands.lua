@@ -29,62 +29,94 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 			q(98887, {	-- Conflict at Darkspear Islands [Level 30]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				-- TODO: One of 98887/98888 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 30, 39 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98888, {	-- Conflict at Darkspear Islands [Level 30]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				lvl = { 30, 39 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98889, {	-- Conflict at Darkspear Islands [Level 40]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				-- TODO: One of 98889/98890 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 40, 49 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98890, {	-- Conflict at Darkspear Islands [Level 40]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				lvl = { 40, 49 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98891, {	-- Conflict at Darkspear Islands [Level 50]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				-- TODO: One of 98891/98892 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 50, 59 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98892, {	-- Conflict at Darkspear Islands [Level 50]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				lvl = { 50, 59 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98893, {	-- Conflict at Darkspear Islands [Level 60]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				-- TODO: One of 98893/98894 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 60, 69 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98894, {	-- Conflict at Darkspear Islands [Level 60]
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = HORDE_ONLY,
 				lvl = { 60, 69 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98919, {	-- Conquering the Island
 				-- TODO: Wowhead doesn't list the quest giver yet. Turned in to Nizook Boof at The Merchant Coast.
@@ -96,62 +128,94 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 			q(98895, {	-- Darkspear Islands Clash [Level 30]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				lvl = { 30, 39 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98896, {	-- Darkspear Islands Clash [Level 30]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = { 30, 39 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98897, {	-- Darkspear Islands Clash [Level 40]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				lvl = { 40, 49 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98898, {	-- Darkspear Islands Clash [Level 40]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = { 40, 49 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98899, {	-- Darkspear Islands Clash [Level 50]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				-- TODO: One of 98899/98900 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 50, 59 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98900, {	-- Darkspear Islands Clash [Level 50]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				lvl = { 50, 59 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98901, {	-- Darkspear Islands Clash [Level 60]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				-- TODO: One of 98901/98902 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 60, 69 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98902, {	-- Darkspear Islands Clash [Level 60]
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
-				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
 				lvl = { 60, 69 },
+				groups = {
+					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
+						cost = {{ "i", 274895, 3 }},	-- 3x Darkspear Islands Mark of Honor
+					}),
+				},
 			}),
 			q(98912, {	-- Darkspear's Advanced Care Package [Level 50]
 				qg = 263570,	-- Creeg Bothunk <Darkspear Raiders Quartermaster>

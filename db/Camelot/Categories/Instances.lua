@@ -198,8 +198,9 @@ s(223415,226932,{b=1,c={8},f=4,loc=42}),
 crit(120120,{achID=62054,id=11})}})}),
 cl(2,{
 q(84150,{awp=16001,c={2},coords={
-[1455]={{43.5,52.5}}},cost={{"i",16722,1},{"g",200000}},lvl=58,maps={317,476,1452},qgs={230319},r=2,g={
+[1455]={{43.5,52.5}}},cost=200000,lvl=58,maps={317,476,1452},qgs={230319},r=2,g={
 qo(1,{providers={{"i",21928}}}),
+qo(2,{cost={{"i",16722,1}}}),
 s(223468,226985,{b=1,c={2},f=7,loc=43}),
 s(223460,226977,{b=1,c={2},f=7,loc=43}),
 s(223453,226970,{b=1,c={2},f=7,loc=43})}}),
@@ -211,7 +212,10 @@ s(223468,226985,{b=1,c={2},f=7,loc=43}),
 s(223460,226977,{b=1,c={2},f=7,loc=43}),
 s(223453,226970,{b=1,c={2},f=7,loc=43})}}),
 q(84182,{awp=16001,c={2},coords={
-[1423]={{26.2,11.3}}},cost={{"i",16729,1},{"i",16728,1},{"i",16725,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=2,sourceQuests={9015},g={
+qo(1,{cost={{"i",16725,1}}}),
+qo(2,{cost={{"i",16728,1}}}),
+qo(3,{cost={{"i",16729,1}}}),
 i(227368,{b=1,g={
 s(223466,226983,{b=1,c={2},f=7,loc=47}),
 s(223463,226980,{b=1,c={2},f=7,loc=46}),
@@ -242,7 +246,9 @@ s(223474,226991,{b=1,c={2},f=7,loc=47}),
 s(223471,226988,{b=1,c={2},f=7,loc=46}),
 s(223470,226987,{b=1,c={2},f=7,loc=41})}})}}),
 q(84166,{awp=16001,c={2},coords={
-[1455]={{43.5,52.5}}},cost={{"i",16724,1},{"i",16723,1}},lvl=58,maps={242,317},qgs={230319},r=2,sourceQuests={8977},g={
+[1455]={{43.5,52.5}}},lvl=58,maps={242,317},qgs={230319},r=2,sourceQuests={8977},g={
+qo(1,{cost={{"i",16723,1}}}),
+qo(2,{cost={{"i",16724,1}}}),
 i(227343,{b=1,g={
 s(223465,226982,{b=1,c={2},f=7,loc=44}),
 s(223461,226978,{b=1,c={2},f=7,loc=45})}}),
@@ -266,7 +272,9 @@ i(227345,{b=1,g={
 s(223473,226990,{b=1,c={2},f=7,loc=44}),
 s(223469,226986,{b=1,c={2},f=7,loc=45})}})}}),
 q(84198,{awp=16001,c={2},coords={
-[1455]={{43.5,52.5}}},cost={{"i",16726,1},{"i",16727,1}},lvl=58,maps={250,476},qgs={230319},r=2,sourceQuests={8997},g={
+[1455]={{43.5,52.5}}},lvl=58,maps={250,476},qgs={230319},r=2,sourceQuests={8997},g={
+qo(1,{cost={{"i",16727,1}}}),
+qo(2,{cost={{"i",16726,1}}}),
 i(227390,{b=1,g={
 s(223464,226981,{b=1,c={2},f=7,loc=40}),
 s(223467,226984,{b=1,c={2},f=7,loc=42})}}),
@@ -408,8 +416,9 @@ s(223484,227001,{b=1,c={7},f=6,loc=43}),
 s(223492,227009,{b=1,c={7},f=6,loc=43}),
 s(223500,227017,{b=1,c={7},f=6,loc=43})}}),
 q(84160,{awp=16001,c={7},coords={
-[1454]={{35,38}}},cost={{"i",16671,1},{"g",200000}},lvl=58,maps={317,476,1451},qgs={230317},r=1,g={
+[1454]={{35,38}}},cost=200000,lvl=58,maps={317,476,1451},qgs={230317},r=1,g={
 qo(1,{crs={11735,11736,11737,11738,11739},providers={{"i",22381}}}),
+qo(2,{cost={{"i",16671,1}}}),
 s(223484,227001,{b=1,c={7},f=6,loc=43}),
 s(223492,227009,{b=1,c={7},f=6,loc=43}),
 s(223500,227017,{b=1,c={7},f=6,loc=43})}}),
@@ -431,7 +440,10 @@ s(223506,227023,{b=1,c={7},f=6,loc=47}),
 s(223503,227020,{b=1,c={7},f=6,loc=46}),
 s(223502,227019,{b=1,c={7},f=6,loc=41})}})}}),
 q(84192,{awp=16001,c={7},coords={
-[1423]={{26.2,11.3}}},cost={{"i",16669,1},{"i",16668,1},{"i",16670,1}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+[1423]={{26.2,11.3}}},lvl=58,maps={250,317},qgs={16016},qis={22047},r=1,sourceQuests={9015},g={
+qo(1,{cost={{"i",16670,1}}}),
+qo(2,{cost={{"i",16668,1}}}),
+qo(3,{cost={{"i",16669,1}}}),
 i(227375,{b=1,g={
 s(223498,227015,{b=1,c={7},f=6,loc=47}),
 s(223495,227012,{b=1,c={7},f=6,loc=46}),
@@ -458,7 +470,9 @@ i(227352,{b=1,g={
 s(223505,227022,{b=1,c={7},f=6,loc=44}),
 s(223501,227018,{b=1,c={7},f=6,loc=45})}})}}),
 q(84176,{awp=16001,c={7},coords={
-[1454]={{35,38}}},cost={{"i",16672,1},{"i",16673,1}},lvl=58,maps={250},qgs={230317},r=1,sourceQuests={8978},g={
+[1454]={{35,38}}},lvl=58,maps={250},qgs={230317},r=1,sourceQuests={8978},g={
+qo(1,{cost={{"i",16673,1}}}),
+qo(2,{cost={{"i",16672,1}}}),
 i(227350,{b=1,g={
 s(223497,227014,{b=1,c={7},f=6,loc=44}),
 s(223493,227010,{b=1,c={7},f=6,loc=45})}}),
@@ -483,7 +497,9 @@ s(223504,227021,{b=1,c={7},f=6,loc=40}),
 s(223507,227024,{b=1,c={7},f=6,loc=42})}}),
 crit(120115,{achID=62054,id=10})}}),
 q(84208,{awp=16001,c={7},coords={
-[1454]={{35,38}}},cost={{"i",16666,1},{"i",16667,1}},lvl=58,maps={250,476},qgs={230317},r=1,sourceQuests={8998},g={
+[1454]={{35,38}}},lvl=58,maps={250,476},qgs={230317},r=1,sourceQuests={8998},g={
+qo(1,{cost={{"i",16667,1}}}),
+qo(2,{cost={{"i",16666,1}}}),
 i(227397,{b=1,g={
 s(223496,227013,{b=1,c={7},f=6,loc=40}),
 s(223499,227016,{b=1,c={7},f=6,loc=42})}}),
@@ -610,7 +626,8 @@ q(8925,{coords={
 qo(1,{coords={
 [1428]={{36,56.4}}},crs={16043},providers={{"i",21938}}})}}),
 q(8928,{coords={
-[1446]={{52.4,27.2}}},cost={{"i",21939,1}},lvl=58,maps={1452},qgs={16014},sourceQuests={8925}}),
+[1446]={{52.4,27.2}}},lvl=58,maps={1452},qgs={16014},sourceQuests={8925},g={
+qo(1,{cost={{"i",21939,1}}})}}),
 q(8922,{coords={
 [1455]={{43.5,52.6}}},lvl=58,maps={1446},qgs={16013,230319},qis={21985},r=2,sourceQuests={84147,84148,84149,84150,84151,84152,84153,84154,97447}}),
 q(8923,{coords={
@@ -618,7 +635,11 @@ q(8923,{coords={
 q(8948,{coords={
 [1423]={{26.2,11.3}}},lvl=58,maps={234,235,236,237,238},qgs={16016},qis={21983},sourceQuests={8947}}),
 q(8947,{coords={
-[1423]={{26.2,11.3}}},cost={{"i",15407,4},{"i",14342,3},{"i",12810,20},{"i",11371,3}},lvl=58,qgs={16016},sourceQuests={8946}}),
+[1423]={{26.2,11.3}}},lvl=58,qgs={16016},sourceQuests={8946},g={
+qo(1,{cost={{"i",11371,3}}}),
+qo(2,{cost={{"i",12810,20}}}),
+qo(3,{cost={{"i",14342,3}}}),
+qo(4,{cost={{"i",15407,4}}})}}),
 q(8997,{lvl=58,maps={33,1455},qgs={16033},r=2,sourceQuests={8996}}),
 q(8998,{lvl=58,maps={33,1454},qgs={16033},r=1,sourceQuests={8996}}),
 q(8960,{coords={
@@ -640,8 +661,9 @@ q(8949,{lvl=58,maps={234,235,236,237,238,250},qgs={16032},sourceQuests={8948},g=
 qo(1,{providers={{"i",21982}}}),
 i(22150,{b=1,f=51}),
 i(22149,{b=1,f=51})}}),
-q(8994,{cost={{"i",13512,1}},lvl=58,maps={33,250},qgs={16033},qis={22048},sourceQuests={8989,8990,8991,8992},g={
-qo(1,{providers={{"i",22138}}})}}),
+q(8994,{lvl=58,maps={33,250},qgs={16033},qis={22048},sourceQuests={8989,8990,8991,8992},g={
+qo(1,{providers={{"i",22138}}}),
+qo(2,{cost={{"i",13512,1}}})}}),
 q(8924,{coords={
 [1446]={{52.4,27.2}}},lvl=58,maps={1423,1451,1452},qgs={16014},sourceQuests={8921},g={
 qo(1,{cost={{"i",9061,1}},crs={12178,12179},providers={{"i",21937},{"i",21946}}}),
@@ -653,7 +675,8 @@ q(8929,{coords={
 [1455]={{43.53,52.64}}},cost={{"i",22115,1}},lvl=58,maps={317,1423},qgs={16013},r=2,sourceQuests={84163,84164,84165,84166,84167,84168,84169,84170,97448}}),
 q(8930,{coords={
 [1454]={{34.95,38.29}}},cost={{"i",22115,1}},lvl=58,maps={317,1423},qgs={16012},r=1,sourceQuests={84171,84172,84173,84174,84175,84176,84177,84178,97412}}),
-q(8995,{cost={{"i",22048,1}},crs={16042},lvl=58,maps={33,250},qgs={16033},qis={22056},sourceQuests={8994}}),
+q(8995,{crs={16042},lvl=58,maps={33,250},qgs={16033},qis={22056},sourceQuests={8994},g={
+qo(2,{cost={{"i",22048,1}}})}}),
 q(8986,{c={2,7,11},cost={{"i",22115,1}},lvl=58,maps={33,1451},qgs={16033},sourceQuests={8970},g={
 qo(1,{crs={11730,11731,11732,11733,11734},providers={{"i",22226}}}),
 i(22192,{b=1,f=55,spellID=27653}),
@@ -671,7 +694,8 @@ qo(1,{crs={7428,7429},providers={{"i",22227}}}),
 i(22192,{b=1,f=55,spellID=27653}),
 i(22193,{b=1,f=55,spellID=27652})}}),
 q(8946,{lvl=58,maps={317,1423},qgs={16031},qis={22139},sourceQuests={8945}}),
-q(8996,{cost={{"i",22056,1}},lvl=58,maps={33,250},qgs={16073},sourceQuests={8995},g={
+q(8996,{lvl=58,maps={33,250},qgs={16073},sourceQuests={8995},g={
+qo(1,{cost={{"i",22056,1}}}),
 i(22057,{b=1,spellID=27203}),
 i(22344,{b=1})}}),
 q(8977,{coords={
@@ -685,12 +709,17 @@ qo(1,{providers={{"i",21986}}}),
 qo(2,{providers={{"i",22047}}}),
 i(21986,{b=1,description="Long after Classic is over, you can use this item to summon Unobtainable bosses and earn quite a bit of gold doing so for Transmog and other purposes. Save this item forever.",spellID=27517})}}),
 q(8921,{coords={
-[1446]={{52.4,27.2}}},cost={{"i",13423,10},{"i",16203,4},{"i",16006,1},{"g",400000}},lvl=58,maps={1428},qgs={16014},sourceQuests={8922,8923},g={
+[1446]={{52.4,27.2}}},cost=400000,lvl=58,maps={1428},qgs={16014},sourceQuests={8922,8923},g={
+qo(1,{cost={{"i",16006,1}}}),
+qo(2,{cost={{"i",16203,4}}}),
+qo(3,{cost={{"i",13423,10}}}),
 qo(4,{crs={10078},providers={{"i",22338},{"o",181098}}}),
 i(22320,{b=1}),
 i(21946,{b=1,spellID=27433})}}),
-q(8950,{cost={{"i",14344,8},{"i",20520,4}},lvl=58,maps={234,235,236,237,238},qgs={16032},sourceQuests={8949},g={
-qo(1,{providers={{"i",22224}}})}}),
+q(8950,{lvl=58,maps={234,235,236,237,238},qgs={16032},sourceQuests={8949},g={
+qo(1,{providers={{"i",22224}}}),
+qo(2,{cost={{"i",20520,4}}}),
+qo(3,{cost={{"i",14344,8}}})}}),
 q(8968,{c={3,4},cost={{"i",22115,1}},lvl=58,maps={33,317},qgs={16033},sourceQuests={8964},g={
 qo(1,{providers={{"i",22051},{"n",16101}}}),
 qo(2,{providers={{"i",22051},{"n",16102}}}),
@@ -1472,7 +1501,8 @@ q(4282,{lvl=50,qgs={9023},r=2,sourceQuests={4264},g={
 qo(1,{providers={{"i",11464}}}),
 qo(2,{providers={{"i",11465}}})}}),
 q(4022,{altQuests={4023},coords={
-[1428]={{95.09,31.56}}},cost={{"i",10575,1}},description="If you completed the quest 'Trinkets...' in Searing Gorge, you can complete this quest immediately without having to fight the elite dragon by bringing the Black Dragonflight Molt with you.",lvl=52,qgs={9459},sourceQuests={3481}}),
+[1428]={{95.09,31.56}}},description="If you completed the quest 'Trinkets...' in Searing Gorge, you can complete this quest immediately without having to fight the elite dragon by bringing the Black Dragonflight Molt with you.",lvl=52,qgs={9459},sourceQuests={3481},g={
+qo(1,{cost={{"i",10575,1}}})}}),
 q(4023,{altQuests={4022},coords={
 [1428]={{95.09,31.56}}},lvl=52,qgs={9459},g={
 qo(1,{coords={
@@ -1578,7 +1608,8 @@ qo(1,{providers={{"i",11313}}}),
 s(160419,11963,{f=5,loc=41}),
 s(160425,12049,{f=6,loc=42}),
 s(160375,11865,{f=4,loc=47})}}),
-q(4295,{cost={{"i",11325,2}},qgs={9503},repeatable=1}),
+q(4295,{qgs={9503},repeatable=1,g={
+qo(1,{cost={{"i",11325,2}}})}}),
 q(6402,{coords={
 [1428]={{84.7,69}}},lvl=50,qgs={9560},r=2,sourceQuests={4322}}),
 q(4361,{lvl=50,qgs={9021},r=2,sourceQuests={4342}}),
@@ -1640,7 +1671,10 @@ q(3701,{coords={
 [1455]={{38.37,55.31}}},lvl=50,maps={1428},qgs={8879},r=2,sourceQuests={3702},g={
 qo(1,{providers={{"o",153556}}}),
 i(12102,{b=1,f=52})}}),
-q(4083,{cost={{"i",6037,10},{"i",7910,2},{"i",3577,20}},crs={9037},description="If you are a miner with 230 skill, speak with Gloom'rel to have him summon the Spectral Chalice.\n\nAfter you deposit the required items, speak to Gloom'rel again to learn how to smelt Dark Iron Ore.",learnedAt=230,lvl=40,providers={{"o",164869}},requireSkill=186,g={
+q(4083,{crs={9037},description="If you are a miner with 230 skill, speak with Gloom'rel to have him summon the Spectral Chalice.\n\nAfter you deposit the required items, speak to Gloom'rel again to learn how to smelt Dark Iron Ore.",learnedAt=230,lvl=40,providers={{"o",164869}},requireSkill=186,g={
+qo(1,{cost={{"i",7910,2}},requireSkill=186}),
+qo(2,{cost={{"i",3577,20}},requireSkill=186}),
+qo(3,{cost={{"i",6037,10}},requireSkill=186}),
 r(14891,{learnedAt=230,requireSkill=186,skillID=2946})}}),
 q(4183,{coords={
 [1428]={{85.8,69}}},lvl=48,qgs={9562},qis={11366},r=2,sourceQuests={4182}}),
@@ -1926,13 +1960,25 @@ q(6602,{coords={
 qo(1,{providers={{"i",16663}}}),
 i(16309,{b=1,f=51,lvl=50})}}),
 q(5068,{coords={
-[1452]={{61,38.8}}},cost={{"i",12753,5},{"i",12360,5},{"i",12735,10},{"i",12731,1},{"g",500000}},lvl=57,maps={317,476},qgs={10637},repeatable=1,sourceQuests={5047},g={
+[1452]={{61,38.8}}},cost=500000,lvl=57,maps={317,476},qgs={10637},repeatable=1,sourceQuests={5047},g={
+qo(1,{cost={{"i",12731,1}}}),
+qo(2,{cost={{"i",12735,10}}}),
+qo(3,{cost={{"i",12360,5}}}),
+qo(4,{cost={{"i",12753,5}}}),
 s(160621,12757,{f=5,loc=42})}}),
 q(5166,{coords={
-[1422]={{39.4,66.7}}},cost={{"i",12938,10},{"i",12735,10},{"i",12607,10},{"i",12871,1}},lvl=57,maps={317,1423},providers={{"o",176192}},sourceQuests={5164},g={
+[1422]={{39.4,66.7}}},lvl=57,maps={317,1423},providers={{"o",176192}},sourceQuests={5164},g={
+qo(1,{cost={{"i",12871,1}}}),
+qo(2,{cost={{"i",12607,10}}}),
+qo(3,{cost={{"i",12938,10}}}),
+qo(4,{cost={{"i",12735,10}}}),
 s(160677,12895,{f=7,loc=42})}}),
 q(5063,{coords={
-[1452]={{61,38.8}}},cost={{"i",12734,5},{"i",12363,8},{"i",12735,5},{"i",12731,1},{"g",500000}},lvl=57,maps={317},qgs={10637},repeatable=1,sourceQuests={5047},g={
+[1452]={{61,38.8}}},cost=500000,lvl=57,maps={317},qgs={10637},repeatable=1,sourceQuests={5047},g={
+qo(1,{cost={{"i",12731,1}}}),
+qo(2,{cost={{"i",12735,5}}}),
+qo(3,{cost={{"i",12363,8}}}),
+qo(4,{cost={{"i",12734,5}}}),
 s(160617,12752,{c={5,7,8,9,11},f=4,loc=40})}}),
 q(5164,{coords={
 [1422]={{39.4,66.8}}},lvl=57,qgs={10976},sourceQuests={5162}}),
@@ -1978,7 +2024,11 @@ q(84377,{awp=16001,description="Turning this quest in will cause the Might of St
 q(97883,{awp=16001,coords={
 [1453]={{78.4,70.6}}},lvl=60,qgs={332},qis={278836},r=2,sourceQuests={84377}}),
 q(5124,{coords={
-[1452]={{61,38.8}}},cost={{"i",7910,4},{"i",7078,2},{"i",12655,6},{"i",12812,1}},lvl=55,qgs={10637},requireSkill=9788,sourceQuests={5103},g={
+[1452]={{61,38.8}}},lvl=55,qgs={10637},requireSkill=9788,sourceQuests={5103},g={
+qo(1,{cost={{"i",12812,1}},requireSkill=9788}),
+qo(2,{cost={{"i",12655,6}},requireSkill=9788}),
+qo(3,{cost={{"i",7078,2}},requireSkill=9788}),
+qo(4,{cost={{"i",7910,4}},requireSkill=9788}),
 r(16655,{b=1,itemID=12699,learnedAt=265,requireSkill=9788,skillID=2938}),
 s(160593,12631,{f=7,loc=44,lvl=53,requireSkill=9788,spellID=7721})}}),
 q(4974,{coords={
@@ -2001,10 +2051,18 @@ q(4729,{coords={
 qo(1,{crs={10221},description="Can be pulled outside of the room without engaging the boss.",providers={{"i",12262},{"i",12263}}}),
 p(89,{itemID=12264,npcID=10259,spellID=15999})}}),
 q(5067,{coords={
-[1452]={{61,38.8}}},cost={{"i",12736,5},{"i",12360,5},{"i",12735,5},{"i",12731,1},{"g",500000}},lvl=57,maps={317,476},qgs={10637},repeatable=1,sourceQuests={5047},g={
+[1452]={{61,38.8}}},cost=500000,lvl=57,maps={317,476},qgs={10637},repeatable=1,sourceQuests={5047},g={
+qo(1,{cost={{"i",12731,1}}}),
+qo(2,{cost={{"i",12735,5}}}),
+qo(3,{cost={{"i",12360,5}}}),
+qo(4,{cost={{"i",12736,5}}}),
 s(160620,12756,{f=5,loc=46})}}),
 q(5167,{coords={
-[1422]={{39.4,66.7}}},cost={{"i",12753,5},{"i",12938,10},{"i",12607,10},{"i",12871,1}},lvl=57,maps={317,476,1423},providers={{"o",176192}},sourceQuests={5164},g={
+[1422]={{39.4,66.7}}},lvl=57,maps={317,476,1423},providers={{"o",176192}},sourceQuests={5164},g={
+qo(1,{cost={{"i",12871,1}}}),
+qo(2,{cost={{"i",12607,10}}}),
+qo(3,{cost={{"i",12938,10}}}),
+qo(4,{cost={{"i",12753,5}}}),
 s(160680,12903,{f=6,loc=46}),
 s(160696,12945,{f=6,loc=46})}}),
 q(5126,{coords={
@@ -2038,7 +2096,11 @@ qo(1,{providers={{"n",10220}}}),
 s(162615,15824,{f=4,loc=42}),
 s(162617,15827,{f=6,loc=42}),
 s(162616,15825,{f=5,loc=42})}}),
-q(4742,{cost={{"i",12219,1},{"i",12337,1},{"i",12335,1},{"i",12336,1}},description="Pickup this quest by going up to the hidden ledge in LBRS and speaking to the Infiltrator.",lvl=57,qgs={10299}}),
+q(4742,{description="Pickup this quest by going up to the hidden ledge in LBRS and speaking to the Infiltrator.",lvl=57,qgs={10299},g={
+qo(1,{cost={{"i",12336,1}}}),
+qo(2,{cost={{"i",12335,1}}}),
+qo(3,{cost={{"i",12337,1}}}),
+qo(4,{cost={{"i",12219,1}}})}}),
 q(4743,{description="Ask your party to come with you to Dustwallow Marsh. You will not be able to solo this quest.\n\nOnly one person can complete this quest per Emberstrife cooldown. Your party will need to kill Emberstrife to reset the cooldown. (Respawn is about 5 minutes.)",lvl=57,maps={1445},qgs={10299},sourceQuests={4742},g={
 qo(1,{crs={10321},providers={{"i",12300},{"i",12323},{"i",12324}}}),
 i(12339,{
@@ -2501,7 +2563,9 @@ h(-31,{
 faction(809,{icon=133736,maps={236,237,238},OnTooltip=function(t,tooltipInfo)local reputation=t.reputation if reputation<42000 then	_.Modules.FactionData.AddReputationTooltipInfo(tooltipInfo,reputation,"Libram Turn Ins",200,42000)end	end}),
 faction(169,{icon=133784,maps={235,1413,1434,1444,1446,1452},OnTooltip=function(t,tooltipInfo)tooltipInfo[#tooltipInfo+1]={left="This is a hidden reputation. It might not count towards reputation achievements.",r=1,g=1,b=1,wrap=true}local reputation=t.reputation if reputation<42000 then	local addRepInfo=_.Modules.FactionData.AddReputationTooltipInfo if reputation<20999 then	tooltipInfo[#tooltipInfo+1]={left="To 11999 Honored:",r=1,g=1,b=1}addRepInfo(tooltipInfo,reputation," Kill Venture Co. (STV)",2.5,20999)addRepInfo(tooltipInfo,reputation," Kill Southsea Pirates. (Tanaris & Barrens)",2.5,20999)end	addRepInfo(tooltipInfo,reputation,"Complete Zapping Quests (Feralas)",25,42000)addRepInfo(tooltipInfo,reputation,"Complete Free Knot! (Dire Maul)",150,42000)addRepInfo(tooltipInfo,reputation,"Complete The Gordok Ogre Suit (Dire Maul)",50,42000)end	end})}),
 h(-45,{
-q(1193,{cost={{"i",3829,1},{"i",15994,1}},description="Use the items on the Broken Trap to trap Guard Slip'kik. It takes a few seconds to finish fixing the trap.\n\nYou must activate this trap in order to do the Tribute Run.",lvl=56,maps={235},providers={{"o",179485}},repeatable=1}),
+q(1193,{description="Use the items on the Broken Trap to trap Guard Slip'kik. It takes a few seconds to finish fixing the trap.\n\nYou must activate this trap in order to do the Tribute Run.",lvl=56,maps={235},providers={{"o",179485}},repeatable=1,g={
+qo(1,{cost={{"i",15994,1}}}),
+qo(2,{cost={{"i",3829,1}}})}}),
 q(27118,{description="You must trap Guard Slip'kik in order to qualify for the full Tribute loot table.",lvl=42,maps={235},providers={{"o",179485}},repeatable=1}),
 q(5527,{coords={
 [1450]={{51.7,45.1}}},description="The character must first visit Dire Maul, so that the Moonglade NPC will offer a conversation that unlocks the quest.",lvl=56,maps={1451},qgs={11801},g={
@@ -2529,8 +2593,10 @@ q(7494,{coords={
 [1453]={{54.8,62.6}},
 [1455]={{30.5,67}},
 [1457]={{39,63.6}}},isBreadcrumb=1,lvl=54,maps={1444},nextQuests={7488},qgs={2198,10877,10878},r=2}),
-q(5525,{cost={{"i",18250,1}},description="Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",lvl=54,maps={235},qgs={14338}}),
-q(7429,{cost={{"i",18250,1}},description="Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",lvl=54,maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,sourceQuests={5525}}),
+q(5525,{description="Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",lvl=54,maps={235},qgs={14338},g={
+qo(1,{cost={{"i",18250,1}}})}}),
+q(7429,{description="Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",lvl=54,maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,sourceQuests={5525},g={
+qo(1,{cost={{"i",18250,1}}})}}),
 q(7505,{c={7},lvl=54,maps={236,237,238},qgs={14381},qss={18363},g={
 i(18471,{f=53,spellID=1318476})}}),
 q(7498,{c={4},lvl=54,maps={236,237,238},qgs={14383},qss={18356},g={
@@ -2551,13 +2617,29 @@ qo(1,{providers={{"i",18426}}}),
 s(163570,18491,{f=20}),
 s(304964,270125,{awp=16001,b=1,f=6,loc=43}),
 s(304963,270124,{awp=16001,b=1,f=5,loc=43})}}),
-q(98685,{awp=16001,cost={{"i",12363,1},{"i",14344,2},{"i",18335,1},{"i",282712,1}},lvl=54,maps={236,237,238},qgs={14368},g={
+q(98685,{awp=16001,lvl=54,maps={236,237,238},qgs={14368},g={
+qo(1,{cost={{"i",282712,1}}}),
+qo(2,{cost={{"i",18335,1}}}),
+qo(3,{cost={{"i",14344,2}}}),
+qo(4,{cost={{"i",12363,1}}}),
 i(282707,{b=1,questID=98724,spellID=1314331})}}),
-q(7484,{cost={{"i",12753,2},{"i",14344,4},{"i",18335,1},{"i",18333,1}},lvl=57,maps={236,237,238},maxReputation={809,42000},qgs={14368},repeatable=1,sourceQuests={7481,7482},g={
+q(7484,{lvl=57,maps={236,237,238},maxReputation={809,42000},qgs={14368},repeatable=1,sourceQuests={7481,7482},g={
+qo(1,{cost={{"i",18333,1}}}),
+qo(2,{cost={{"i",18335,1}}}),
+qo(3,{cost={{"i",14344,4}}}),
+qo(4,{cost={{"i",12753,2}}}),
 i(18330,{b=1,spellID=22844})}}),
-q(7485,{cost={{"i",12735,1},{"i",14344,2},{"i",18335,1},{"i",18334,1}},lvl=57,maps={236,237,238},maxReputation={809,42000},qgs={14368},repeatable=1,sourceQuests={7481,7482},g={
+q(7485,{lvl=57,maps={236,237,238},maxReputation={809,42000},qgs={14368},repeatable=1,sourceQuests={7481,7482},g={
+qo(1,{cost={{"i",18334,1}}}),
+qo(2,{cost={{"i",18335,1}}}),
+qo(3,{cost={{"i",14344,2}}}),
+qo(4,{cost={{"i",12735,1}}}),
 i(18331,{b=1,spellID=22846})}}),
-q(7483,{cost={{"i",12938,2},{"i",14344,2},{"i",18335,1},{"i",18332,1}},lvl=57,maps={236,237,238},maxReputation={809,42000},qgs={14368},repeatable=1,sourceQuests={7481,7482},g={
+q(7483,{lvl=57,maps={236,237,238},maxReputation={809,42000},qgs={14368},repeatable=1,sourceQuests={7481,7482},g={
+qo(1,{cost={{"i",18332,1}}}),
+qo(2,{cost={{"i",18335,1}}}),
+qo(3,{cost={{"i",14344,2}}}),
+qo(4,{cost={{"i",12938,2}}}),
 i(18329,{b=1,spellID=22840})}}),
 q(7441,{coords={
 [1444]={{76.7,37.2}}},lvl=54,maps={239},qgs={14355},g={
@@ -2575,9 +2657,17 @@ i(18468,{f=53})}}),
 q(98830,{awp=16001,lvl=52,qis={284660}}),
 q(7506,{c={11},lvl=54,maps={236,237,238},qgs={14381},qss={18364},g={
 i(18470,{f=53,spellID=1318478})}}),
-q(5518,{cost={{"i",18240,1},{"i",14341,2},{"i",8170,8},{"i",14048,4}},lvl=56,maps={235},qgs={14338},g={
+q(5518,{lvl=56,maps={235},qgs={14338},g={
+qo(1,{cost={{"i",14048,4}}}),
+qo(2,{cost={{"i",8170,8}}}),
+qo(3,{cost={{"i",14341,2}}}),
+qo(4,{cost={{"i",18240,1}}}),
 i(18258,{description="Before using this, clear the trash before Captain Kromcrush. Tell your group to stay back while you talk to Kromcrush with this disguise on. If they aggro him, your group will fail the Tribute Run.",lvl=55,spellID=22736})}}),
-q(5519,{cost={{"i",18240,1},{"i",14341,2},{"i",8170,8},{"i",14048,4}},lvl=56,maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,sourceQuests={5518},g={
+q(5519,{lvl=56,maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,sourceQuests={5518},g={
+qo(1,{cost={{"i",14048,4}}}),
+qo(2,{cost={{"i",8170,8}}}),
+qo(3,{cost={{"i",14341,2}}}),
+qo(4,{cost={{"i",18240,1}}}),
 i(18258,{lvl=55,spellID=22736})}}),
 q(5528,{description="With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",lvl=56,maps={235},qgs={14322},sym={{"select","itemID",18269,18284}}}),
 q(7503,{c={3},lvl=54,maps={236,237,238},qgs={14382},qss={18361},g={
@@ -2967,7 +3057,9 @@ q(2926,{coords={
 [1426]={{45.8,49.2}}},lvl=20,qgs={1268},r=2,sourceQuests={2927},g={
 qo(1,{crs={6329},providers={{"i",9283},{"i",9284}}})}}),
 q(2948,{coords={
-[1455]={{36.2,3.8}}},cost={{"i",1206,1},{"i",2842,1},{"i",9362,1},{"g",3000}},lvl=28,qgs={6826},r=2,sourceQuests={2947},g={
+[1455]={{36.2,3.8}}},cost={{"i",9362,1},{"g",3000}},lvl=28,qgs={6826},r=2,sourceQuests={2947},g={
+qo(1,{cost={{"i",2842,1}}}),
+qo(2,{cost={{"i",1206,1}}}),
 i(9538,{f=52})}}),
 q(2843,{coords={
 [1434]={{27.6,77.4}}},lvl=20,qgs={7853},r=1,sourceQuests={2842},g={
@@ -2983,7 +3075,9 @@ s(304897,270045,{awp=16001,b=1,f=5,loc=44})}}),
 q(2925,{coords={
 [1457]={{59.2,45.2}}},isBreadcrumb=1,lvl=24,nextQuests={2924},qgs={6142},r=2}),
 q(2950,{coords={
-[1454]={{75.8,25.2}}},cost={{"i",1206,1},{"i",2842,1},{"i",9362,1},{"g",3000}},lvl=28,qgs={3412},r=1,sourceQuests={2949},g={
+[1454]={{75.8,25.2}}},cost={{"i",9362,1},{"g",3000}},lvl=28,qgs={3412},r=1,sourceQuests={2949},g={
+qo(1,{cost={{"i",2842,1}}}),
+qo(2,{cost={{"i",1206,1}}}),
 i(9588,{f=52})}}),
 q(2947,{lvl=28,maps={1455},providers={{"o",142487}},r=2,sourceQuests={2945},g={
 i(9362,{b=1,f=52})}}),
@@ -3011,20 +3105,26 @@ q(2962,{coords={
 [1426]={{45.8,49.2}}},lvl=20,qgs={1268},r=2,sourceQuests={2926},g={
 qo(1,{crs={6219},providers={{"i",9364},{"i",9365}}})}}),
 ah(142487,{type="o",g={
-q(2951,{cost={{"i",9308,1}},providers={{"o",142487}}}),
-q(4601,{cost={{"i",9308,1}},providers={{"o",15084}}}),
-q(4602,{cost={{"i",9308,1}},providers={{"o",15085}}}),
+q(2951,{providers={{"o",142487}},g={
+qo(1,{cost={{"i",9308,1}}})}}),
+q(4601,{providers={{"o",15084}},g={
+qo(1,{cost={{"i",9308,1}}})}}),
+q(4602,{providers={{"o",15085}},g={
+qo(1,{cost={{"i",9308,1}}})}}),
 q(2952,{cost={{"i",9308,1}},providers={{"o",142487}},sourceQuests={2951},g={
 i(9363,{b=1})}}),
 q(4605,{cost={{"i",9308,1}},providers={{"o",15084}},sourceQuests={4601},g={
 i(9363,{b=1})}}),
 q(4606,{cost={{"i",9308,1}},providers={{"o",15085}},sourceQuests={4602},g={
 i(9363,{b=1})}}),
-q(2953,{cost={{"i",9308,1}},providers={{"o",142487}},repeatable=1,sourceQuests={2952},g={
+q(2953,{providers={{"o",142487}},repeatable=1,sourceQuests={2952},g={
+qo(1,{cost={{"i",9308,1}}}),
 i(9363,{b=1})}}),
-q(4603,{cost={{"i",9308,1}},providers={{"o",15084}},repeatable=1,sourceQuests={4605},g={
+q(4603,{providers={{"o",15084}},repeatable=1,sourceQuests={4605},g={
+qo(1,{cost={{"i",9308,1}}}),
 i(9363,{b=1})}}),
-q(4604,{cost={{"i",9308,1}},providers={{"o",15085}},repeatable=1,sourceQuests={4606},g={
+q(4604,{providers={{"o",15085}},repeatable=1,sourceQuests={4606},g={
+qo(1,{cost={{"i",9308,1}}}),
 i(9363,{b=1})}})}}),
 q(2923,{coords={
 [1453]={{51.6,48.6}}},isBreadcrumb=1,lvl=20,maps={1455},nextQuests={2922},qgs={7917},r=2})}),
@@ -3952,7 +4052,9 @@ qo(1,{providers={{"i",13725}}})}}),
 q(5522,{coords={
 [1428]={{65.2,23.8}}},lvl=57,qgs={10267},qis={13761},sourceQuests={4735}}),
 q(7667,{c={7},coords={
-[1454]={{39.2,48.4}}},cost={{"i",18335,1},{"i",12800,1}},lvl=58,qgs={13417},races={2,6,8,96}}),
+[1454]={{39.2,48.4}}},lvl=58,qgs={13417},races={2,6,8,96},g={
+qo(1,{cost={{"i",12800,1}}}),
+qo(2,{cost={{"i",18335,1}}})}}),
 q(5463,{coords={
 [1423]={{71.9,48.3}}},description="Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",lvl=57,maps={317},qgs={11036},qis={13585},sourceQuests={5462}}),
 q(5464,{lvl=57,maps={317},providers={{"o",176631}},qis={13624},sourceQuests={5463}}),
@@ -4288,7 +4390,8 @@ i(17045,{f=52})}}),
 q(5861,{coords={
 [1423]={{5.2,35.5}}},lvl=52,qgs={1855},qis={14872},sourceQuests={5848}}),
 q(5243,{coords={
-[1423]={{71.8,48.3}}},cost={{"i",13180,5}},description="When mousing over the crates, look for 'Requires: Disarm Trap'. If you see this, it's a trap and shouldn't be touched.\n\nIf you are a dwarf, use find treasure and on the mini map it will show a dot for the holy water in the crate. It will only show crates with items in it on the mini map and not bad crates.",lvl=55,qgs={11036},sym={{"select","itemID",6149,3928}},g={
+[1423]={{71.8,48.3}}},description="When mousing over the crates, look for 'Requires: Disarm Trap'. If you see this, it's a trap and shouldn't be touched.\n\nIf you are a dwarf, use find treasure and on the mini map it will show a dot for the holy water in the crate. It will only show crates with items in it on the mini map and not bad crates.",lvl=55,qgs={11036},sym={{"select","itemID",6149,3928}},g={
+qo(1,{cost={{"i",13180,5}}}),
 s(160898,13216,{f=4,loc=40}),
 i(13217,{f=52})}}),
 q(5944,{coords={
@@ -4343,7 +4446,8 @@ q(5214,{coords={
 [1423]={{71.8,48.4}}},lvl=55,qgs={11033},g={
 qo(1,{crs={11058},providers={{"i",13172}}}),
 i(13171,{f=53,spellID=17283})}}),
-q(5122,{cost={{"i",12845,1}},qgs={10917},repeatable=1}),
+q(5122,{qgs={10917},repeatable=1,g={
+qo(1,{cost={{"i",12845,1}}})}}),
 q(5281,{coords={
 [1423]={{70,53.7}}},lvl=55,qgs={11038}}),
 q(5282,{coords={
@@ -5052,7 +5156,8 @@ s(164257,20255,{f=5,loc=47,spellID=17746})}}),
 q(3373,{description="Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",lvl=48,providers={{"o",148512}},qss={10454},g={
 i(10455,{f=53,spellID=12766})}}),
 q(3374,{coords={
-[1435]={{13.7,71.7}}},cost={{"i",10455,1}},description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",lvl=48,OnUpdate=function(t)if not t.collected and _.IsQuestFlaggedCompleted(3373)and _.WOWAPI.GetItemCount(10455,true)<1 then	if not settings.AccountWide.Quests then	t.u=2 else	t.u=nil end	t.description="|cffaa0000You have completed the previous quest, but deleted the item needed to complete this quest. As such, you'll be unable to complete the quest chain. Sorry!|r" end	end,qgs={5353},qss={10589},sourceQuests={3373}}),
+[1435]={{13.7,71.7}}},description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",lvl=48,OnUpdate=function(t)if not t.collected and _.IsQuestFlaggedCompleted(3373)and _.WOWAPI.GetItemCount(10455,true)<1 then	if not settings.AccountWide.Quests then	t.u=2 else	t.u=nil end	t.description="|cffaa0000You have completed the previous quest, but deleted the item needed to complete this quest. As such, you'll be unable to complete the quest chain. Sorry!|r" end	end,qgs={5353},qss={10589},sourceQuests={3373},g={
+qo(1,{cost={{"i",10455,1}}})}}),
 q(3528,{coords={
 [1446]={{66.8,22.4}}},lvl=40,qgs={8579},sourceQuests={4787},g={
 qo(1,{crs={8443},providers={{"i",10465},{"i",10662},{"i",10663}}}),
@@ -5197,7 +5302,8 @@ qo(2,{providers={{"i",7670}}}),
 qo(3,{providers={{"i",7671}}}),
 qo(4,{providers={{"i",7672}}})}}),
 q(2199,{coords={
-[1455]={{36.4,3.6}}},cost={{"i",2842,5}},lvl=37,qgs={6826},r=2,sourceQuests={2198}}),
+[1455]={{36.4,3.6}}},lvl=37,qgs={6826},r=2,sourceQuests={2198},g={
+qo(1,{cost={{"i",2842,5}}})}}),
 q(2283,{coords={
 [1454]={{59.4,36.8}}},lvl=37,qgs={6986},r=1,g={
 qo(1,{providers={{"i",7666}}})}}),
@@ -5230,7 +5336,10 @@ q(2342,{coords={
 qo(1,{coords={
 [1432]={{33.9,93}}},providers={{"i",8026},{"o",124388}}})}}),
 q(3375,{coords={
-[1455]={{36.4,3.6}}},cost={{"i",1708,1},{"i",3857,1},{"i",3827,1}},lvl=37,qgs={6826},r=2,repeatable=1,sourceQuests={2199},g={
+[1455]={{36.4,3.6}}},lvl=37,qgs={6826},r=2,repeatable=1,sourceQuests={2199},g={
+qo(1,{cost={{"i",3827,1}}}),
+qo(2,{cost={{"i",3857,1}}}),
+qo(3,{cost={{"i",1708,1}}}),
 i(7667,{spellID=9489})}}),
 q(2204,{lvl=37,qss={7667},r=2,sourceQuests={2201},g={
 qo(1,{providers={{"i",7672}}})}}),

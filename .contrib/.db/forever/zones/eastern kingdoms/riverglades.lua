@@ -1578,10 +1578,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(95162, {	-- Paletusk Harvesting
 				qg = 256728,	-- Na'zok
 				coord = { 70.6, 28.0, MAP.RIVERGLADES },
-				cost = { { "i", 769, 10 } },	-- Chunk of Boar Meat
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/10 Chunk of Boar Meat
+						cost = {{ "i", 769, 10 }},	-- 10x Chunk of Boar Meat
+					}),
 					i(274977),	-- Recipe: Plain Ol' Paletusk
 				},
 			}),
@@ -1981,10 +1983,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				sourceQuestNumRequired = 1,
 				qg = 263440,	-- Hamur
 				coord = { 67.2, 21.6, MAP.RIVERGLADES },
-				cost = { { "i", 3241, 10 } },	-- Heavy Weightstone
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/10 Heavy Weightstone
+						cost = {{ "i", 3241, 10 }},	-- 10x Heavy Weightstone
+					}),
 					i(251460),	-- Plans: Mithril Warhammer
 				},
 			}),

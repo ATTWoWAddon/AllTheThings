@@ -368,10 +368,12 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				qi = 7516,	-- Tabetha's Instructions
 				coord = { 46.0, 57.0, MAP.DUSTWALLOW_MARSH },
 				maps = { MAP.ARATHI_HIGHLANDS },
-				cost = { { "i", 1529, 1 } },	-- Jade
 				classes = { MAGE },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Jade
+						cost = {{ "i", 1529, 1 }},	-- Jade
+					}),
 					objective(2, {	-- 0/1 Bolt Charged Bramble
 						providers = {
 							{ "i", 7272 },	-- Bolt Charged Bramble
@@ -412,9 +414,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				sourceQuest = 1206,	-- Jarl Needs Eyes
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, MAP.DUSTWALLOW_MARSH },
-				cost = { { "i", 3853, 1 } },	-- Moonsteel Broadsword
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Moonsteel Broadsword
+						cost = {{ "i", 3853, 1 }},	-- Moonsteel Broadsword
+					}),
 					i(5016),	-- Artisan's Trousers
 					i(9622),	-- Reedknot Ring
 					i(270052, {	-- Swamp Ring
