@@ -4,22 +4,28 @@
 Tests Wago CSV validation and cleanup using temporary files and the local .NET runtime.
 .NOTES
 Use a 64-bit shell and keep the matching Parser.exe beside CSVCleaner.dll.
+For a separate publish directory, supply the original Parser build directory
+so Windows PowerShell can also load the .NET Framework dependencies.
 The multiline cases load the formatted files through WagoData in Parser.exe.
 .EXAMPLE
 .\Wago.Tests.ps1 -CleanerPath ..\..\..\.tools\CSVCleaner.dll
 .EXAMPLE
 dotnet publish ..\CSVCleaner.csproj -c Release
-.\Wago.Tests.ps1 -CleanerPath ..\..\..\.tools\publish\CSVCleaner.dll
+.\Wago.Tests.ps1 -CleanerPath ..\..\..\.tools\publish\CSVCleaner.dll -ParserDirectory ..\..\..\.tools
 #>
 [CmdletBinding()]
 param(
-	[string] $CleanerPath = (Join-Path $PSScriptRoot '..\..\..\.tools\CSVCleaner.dll')
+	[string] $CleanerPath = (Join-Path $PSScriptRoot '..\..\..\.tools\CSVCleaner.dll'),
+	[string] $ParserDirectory
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $cleaner = (Resolve-Path -LiteralPath $CleanerPath).ProviderPath
-$parserPath = Join-Path (Split-Path -Parent $cleaner) 'Parser.exe'
+$cleanerDirectory = Split-Path -Parent $cleaner
+$parserPath = Join-Path $cleanerDirectory 'Parser.exe'
+if (!$ParserDirectory) { $ParserDirectory = $cleanerDirectory }
+$ParserDirectory = (Resolve-Path -LiteralPath $ParserDirectory).ProviderPath
 if (-not (Test-Path -LiteralPath $parserPath -PathType Leaf)) {
 	throw "Missing Parser.exe beside $cleaner. Wago validation requires the Parser metadata."
 }
@@ -38,7 +44,26 @@ function Assert-CleanerExit {
 }
 
 $directory = Join-Path ([IO.Path]::GetTempPath()) ('ATT-Wago-' + [Guid]::NewGuid().ToString('N'))
+# Parser is loaded from bytes, so the host cannot probe its build directory or
+# use Parser.exe.config's version redirects. Share one copy of each dependency
+# across the test without locking the developer's files after the test finishes.
+$csvLibraries = @{}
+$resolveCsv = [ResolveEventHandler] {
+	param($sender, $eventArgs)
+	$name = [Reflection.AssemblyName]::new($eventArgs.Name).Name
+	if ($name -notin @(
+		'CsvHelper', 'Microsoft.Bcl.AsyncInterfaces', 'System.Buffers', 'System.Memory',
+		'System.Numerics.Vectors', 'System.Runtime.CompilerServices.Unsafe', 'System.Threading.Tasks.Extensions'
+	)) { return $null }
+	if (!$csvLibraries.ContainsKey($name)) {
+		$library = Join-Path $ParserDirectory "$name.dll"
+		if (![IO.File]::Exists($library)) { return $null }
+		$csvLibraries[$name] = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($library))
+	}
+	return $csvLibraries[$name]
+}
 [void] [IO.Directory]::CreateDirectory($directory)
+[AppDomain]::CurrentDomain.add_AssemblyResolve($resolveCsv)
 try {
 	$current = Join-Path $directory 'Item.2.0.0.2.csv'
 	$older = Join-Path $directory 'Item.1.0.0.1.csv'
@@ -177,5 +202,6 @@ try {
 	Write-Host 'Wago CSV validation and cleanup tests passed.'
 }
 finally {
+	[AppDomain]::CurrentDomain.remove_AssemblyResolve($resolveCsv)
 	Remove-Item -LiteralPath $directory -Recurse -Force
 }
