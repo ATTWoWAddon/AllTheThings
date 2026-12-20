@@ -28,7 +28,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			q(93628),	-- A Shadowed Path Through Time
 			q(93611),	-- A Shattered Path Through Time
 			q(93612, { timeline = { ADDED_12_0_5 } }),	-- A Shrouded Path Through Time
-			q(93497, { timeline = { ADDED_12_0_7 } }),	-- A Soaring Path Through Time
 			q(93607, { timeline = { ADDED_12_0_7 } }),	-- An Original Path Through Time
 		})),
 		n(QUESTS, sharedData({			-- No Cache Quests
