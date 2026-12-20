@@ -852,6 +852,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					groups = {
 						objective(1, {	-- 0/1 Speak to Nozdormu
 							provider = { "i", 206145 },	-- Mysterious Time Relic
+							cr = 199000,	-- Chrono-Lord Deios
 						}),
 						i(208390),	-- Bronze Archive Stone
 					},

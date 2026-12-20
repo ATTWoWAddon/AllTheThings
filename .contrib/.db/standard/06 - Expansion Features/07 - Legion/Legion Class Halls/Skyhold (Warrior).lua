@@ -729,6 +729,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/1 Greater Demonic Runestone
 									provider = { "i", 139453 },	-- Greater Demonic Runestone
+									crs = {
+										98970,	-- Latosius
+										99611,	-- Dantalionax <Betrayer of Hope>
+									},
 								}),
 							},
 						}),

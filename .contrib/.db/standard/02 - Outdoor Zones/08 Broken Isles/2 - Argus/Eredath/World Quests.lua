@@ -232,6 +232,13 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 				}),
 				objective(2, {	-- 0/3 Vigilant Power Crystal
 					provider = { "i", 152357 },	-- Vigilant Power Crystal
+					crs = {
+						124430,	-- Vilefiend Tracker
+						124432,	-- Antoran Drudge
+						124435,	-- Antoran Fiendmaster
+						124444,	-- Demonfly Acidmaw
+						124448,	-- Antoran Despoiler
+					},
 				}),
 			},
 		}),

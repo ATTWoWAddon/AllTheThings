@@ -2062,9 +2062,17 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				groups = {
 					objective(1, {	-- 0/1 Ritual Knife
 						provider = { "i", 162423 },	-- Ritual Knife
+						crs = {
+							137202,	-- Fallen Hullwarden
+							137212,	-- Abyssal Prophet
+						},
 					}),
 					objective(2, {	-- 0/1 Ritual Lantern
 						provider = { "i", 162425 },	-- Ritual Lantern
+						crs = {
+							137202,	-- Fallen Hullwarden
+							137212,	-- Abyssal Prophet
+						},
 					}),
 					objective(3, {	-- 0/1 Ritual Robes
 						provider = { "i", 162429 },	-- Ritual Robes

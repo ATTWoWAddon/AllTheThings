@@ -138,12 +138,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								groups = {
 									objective(2, {	-- 0/1 The Edict of Fire
 										provider = { "i", 139432 },	-- The Edict of Fire
+										crs = {
+											110582,	-- Xioliang
+											110765,	-- Memory of Ra-den
+										},
 									}),
 									objective(3, {	-- 0/1 The Edict of Stone
 										provider = { "i", 139433 },	-- The Edict of Stone
+										crs = {
+											110660,	-- Zhu of the Eternal Stone
+											110765,	-- Memory of Ra-den
+										},
 									}),
 									objective(4, {	-- 0/1 The Edict of the Storm
 										provider = { "i", 139434 },	-- The Edict of the Storm
+										crs = {
+											110675,	-- Thunder Serpent Nalak'Ra
+											110765,	-- Memory of Ra-den
+										},
 									}),
 									objective(5, {	-- 0/8 Mogu Spirits Purged
 										providers = {
@@ -556,6 +568,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/1 Scepter of Storms
 									provider = { "i", 138995 },	-- Scepter of Storms
+									cr = 91789,	-- Lady Hatecoil
 								}),
 								objective(2, {	-- 0/1 Wrath of Azshara slain
 									provider = { "n", 96028 },	-- Wrath of Azshara
@@ -753,6 +766,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/1 Earthen Amulet
 									provider = { "i", 138999 },	-- Earthen Amulet
+									cr = 91007,	-- Dargrul <The Underking>
 								}),
 							},
 						}),
@@ -988,12 +1002,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/3 Fire Power Core
 									provider = { "i", 146888 },	-- Fire Power Core
+									crs = {
+										118315,	-- Earthtwisting Defiler
+										120276,	-- Flamecrashing Ravager
+									},
 								}),
 								objective(2, {	-- 0/3 Water Power Core
 									provider = { "i", 146889 },	-- Water Power Core
+									crs = {
+										118315,	-- Earthtwisting Defiler
+										120276,	-- Flamecrashing Ravager
+									},
 								}),
 								objective(3, {	-- 0/3 Earth Power Core
 									provider = { "i", 146890 },	-- Earth Power Core
+									crs = {
+										118315,	-- Earthtwisting Defiler
+										120276,	-- Flamecrashing Ravager
+									},
 								}),
 								objective(4, {	-- 0/3 Air Power Core
 									provider = { "i", 146891 },	-- Air Power Core

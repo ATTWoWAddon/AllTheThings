@@ -1049,6 +1049,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									groups = {
 										objective(1, {	-- 0/30 Soft Vulpin Fur
 											provider = { "i", 182354 },	-- Soft Vulpin Fur
+											crs = {
+												168436,	-- Goldenpaw Vulpin
+												168464,	-- Copperfur Prowler
+												168731,	-- Copperfur Lurker
+												168943,	-- Goldenpaw Stalker
+												169114,	-- Goldenpaw Lurker
+												169390,	-- Copperfur Vulpin
+												169921,	-- Ghostpelt Vulpin
+												170241,	-- Dreadfur Vulpin
+												170333,	-- Goldenpaw Prowler
+											},
 										}),
 										objective(2, {	-- 0/30 Reclaimed Lumber
 											provider = { "i", 182362 },	-- Reclaimed Lumber
@@ -1275,12 +1286,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									groups = {
 										objective(1, {	-- 0/12 Shrouded Mirror Shard
 											provider = { "i", 182097 },	-- Shrouded Mirror Shard
+											crs = {
+												158439,	-- Shrouded Arcanist
+												158473,	-- Shrouded Shardsetter
+												158617,	-- Shrouded Marauder
+												158622,	-- Shrouded Arcanist
+												164533,	-- Shrouded Outcast
+												167467,	-- Shrouded Ritualist
+											},
 										}),
 										objective(2, {	-- 0/12 Scorched Mirror Fragment
 											provider = { "i", 183912 },	-- Scorched Mirror Fragment
+											crs = {
+												160345,	-- Blistering Inquisitor
+												160375,	-- Feral Ritualist
+											},
 										}),
 										objective(3, {	-- 0/3 Ashen Core
 											provider = { "i", 183919 },	-- Ashen Core
+											crs = {
+												163575,	-- Ash Crawler
+												163816,	-- Greater Ash Crawler
+												163861,	-- Miniscule Ash Crawler
+											},
 										}),
 										i(176127),	-- Contract: Mystery Mirrors (EC!)
 									},

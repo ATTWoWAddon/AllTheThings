@@ -34,6 +34,18 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						}),
 						objective(2, {	-- 0/3 Obsidian Journal
 							provider = { "i", 201263 },	-- Obsidian Journal
+							crs = {
+								189227,	-- Qalashi Hunter
+								189235,	-- Overseer Lahar
+								189266,	-- Qalashi Trainee
+								189340,	-- Chargath, Bane of Scales
+								189901,	-- Warlord Sargha
+								189905,	-- High Thaumaturge Fural
+								192786,	-- Qalashi Plunderer
+								192787,	-- Qalashi Spinecrusher
+								192788,	-- Qalashi Thaumaturge
+								193293,	-- Qalashi Warden
+							},
 						}),
 						objective(3, {	-- 0/1 Research Tome
 							provider = { "i", 201266 },	-- Research Tome

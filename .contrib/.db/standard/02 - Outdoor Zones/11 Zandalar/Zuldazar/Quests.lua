@@ -516,6 +516,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				groups = {
 					objective(1, {	-- 0/1 Envenomed Puffer Spine
 						provider = { "i", 156809 },	-- Envenomed Puffer Spine
+						cr = 133159,	-- Spiny Puffer
 					}),
 					objective(2, {	-- 0/1 Brutosaur Scale
 						provider = { "i", 156824 },	-- Brutosaur Scale

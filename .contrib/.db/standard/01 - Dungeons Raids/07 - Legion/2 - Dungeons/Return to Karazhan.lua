@@ -170,9 +170,19 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					groups = {
 						objective(1, {	-- 0/1 Bouquet of Roses
 							provider = { "i", 143551 },	-- Bouquet of Roses
+							crs = {
+								114251,	-- Galindre
+								114261,	-- Toe Knee
+								114328,	-- Coggleston
+							},
 						}),
 						objective(2, {	-- 0/1 Positive Review
 							provider = { "i", 143552 },	-- Positive Review
+							crs = {
+								114541,	-- Spectral Patron
+								114542,	-- Ghostly Philanthropist
+								116550,	-- Spectral Patron
+							},
 						}),
 						objective(3, {	-- 0/1 Little Red's Cape
 							provider = { "i", 143555 },	-- Little Red's Cape

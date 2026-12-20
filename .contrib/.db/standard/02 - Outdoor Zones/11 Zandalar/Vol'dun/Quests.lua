@@ -629,6 +629,13 @@ maproot(ZANDALAR, VOLDUN, {
 				groups = {
 					objective(1, {	-- 0/20 Caustic Scorpid Blood
 						provider = { "i", 150923 },	-- Caustic Scorpid Blood
+						crs = {
+							122749,	-- Deathsnap Caretaker
+							122750,	-- Deathsnap Hatchling
+							123571,	-- Deathsnap Carver
+							123572,	-- Deathsnap Hatchling
+							129259,	-- Deathsnap Elder
+						},
 					}),
 				},
 			}),
@@ -640,6 +647,13 @@ maproot(ZANDALAR, VOLDUN, {
 				groups = {
 					objective(1, {	-- 0/6 Volatile Lightning Bomb
 						provider = { "i", 154896 },	-- Volatile Lightning Bomb
+						crs = {
+							129811,	-- Ridge Beastbreaker
+							129821,	-- Ridge Muzzler
+							129831,	-- Ridge Subjugator
+							129927,	-- Ridge Skycaller
+							145694,	-- Ridge Muzzler
+						},
 					}),
 				},
 			}),
@@ -869,6 +883,15 @@ maproot(ZANDALAR, VOLDUN, {
 				groups = {
 					objective(1, {	-- 0/12 Bilewing Stinger
 						provider = { "i", 157541 },	-- Bilewing Stinger
+						crs = {
+							124172,	-- Bilewing Infester
+							124177,	-- Bilewing Creeper
+							124187,	-- Bilewing Queen
+							124188,	-- Bilewing Creeper
+							124536,	-- Bilewing Crippler
+							158638,	-- Bilewing Crippler
+							158639,	-- Bilewing Creeper
+						},
 					}),
 				},
 			}),
@@ -945,6 +968,15 @@ maproot(ZANDALAR, VOLDUN, {
 				groups = {
 					objective(1, {	-- 0/6 Ashvane Trader Key
 						provider = { "i", 151777 },	-- Ashvane Trader Key
+						crs = {
+							124635,	-- Ashvane Enforcer <Ashvane Trading Co.>
+							124638,	-- Ashvane Prospector
+							124639,	-- Redrock Laborer
+							124672,	-- Ashvane Prospector
+							124673,	-- Ashvane Prospector
+							128540,	-- Ashvane Taskmaster
+							135766,	-- Redrock Laborer
+						},
 					}),
 				},
 			}),
@@ -2340,6 +2372,13 @@ maproot(ZANDALAR, VOLDUN, {
 				groups = {
 					objective(1, {	-- 0/6 Sandspinner Silk
 						provider = { "i", 153699 },	-- Sandspinner Silk
+						crs = {
+							129496,	-- Sandspinner Weaver
+							129497,	-- Sandspinner Spiderling
+							129498,	-- Sandspinner Spiderling
+							129500,	-- Sandspinner Stalker
+							129505,	-- Sandspinner Hunter
+						},
 					}),
 				},
 			}),

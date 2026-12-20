@@ -1668,6 +1668,13 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				groups = {
 					objective(1, {	-- 0/6 Giant Gorm Gris
 						provider = { "i", 172221 },	-- Giant Gorm Gris
+						crs = {
+							158364,	-- Gorm Ravener
+							165398,	-- Egg-Tender Tiom
+							165400,	-- Egg-Tender Bloome
+							165401,	-- Egg-Tender Erys
+							171827,	-- Angry Egg-Tender
+						},
 					}),
 				},
 			}),

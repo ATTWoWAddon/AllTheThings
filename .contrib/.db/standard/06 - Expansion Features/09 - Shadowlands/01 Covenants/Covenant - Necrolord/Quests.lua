@@ -923,6 +923,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 					}),
 					objective(2, {	-- 0/1 Loose Stitch's Key
 						provider = { "i", 175796 },	-- Loose Stitch's Key
+						cr = 160750,	-- Loose Stitch <Salvage Master>
 					}),
 				},
 			}),

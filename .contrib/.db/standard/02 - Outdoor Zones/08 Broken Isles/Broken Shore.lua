@@ -1989,12 +1989,24 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					}),
 					objective(2, {	-- 0/3 Water Power Core
 						provider = { "i", 147285 },	-- Water Power Core
+						crs = {
+							120636,	-- Twisted Elementalist
+							120639,	-- Twisted Felstriker
+						},
 					}),
 					objective(3, {	-- 0/3 Earth Power Core
 						provider = { "i", 147284 },	-- Earth Power Core
+						crs = {
+							120636,	-- Twisted Elementalist
+							120639,	-- Twisted Felstriker
+						},
 					}),
 					objective(4, {	-- 0/3 Air Power Core
 						provider = { "i", 147283 },	-- Air Power Core
+						crs = {
+							120636,	-- Twisted Elementalist
+							120639,	-- Twisted Felstriker
+						},
 					}),
 				},
 			}),

@@ -36,6 +36,17 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				groups = {
 					objective(1, {	-- 0/12 Bristly Musken Hide
 						provider = { "i", 134812 },	-- Bristly Musken Hide
+						crs = {
+							96611,	-- Angerhoof Bull
+							97820,	-- Bristlefur Musken
+							100838,	-- Thunderhorn
+							103786,	-- Well-Fed Musken
+							105640,	-- Bound Goat
+							107803,	-- Wild Plains Runehorn
+							107805,	-- Plains Runehorn Bull
+							107852,	-- Stout Highlands Runehorn
+							108538,	-- Highlands Runehorn
+						},
 					}),
 				},
 			}),

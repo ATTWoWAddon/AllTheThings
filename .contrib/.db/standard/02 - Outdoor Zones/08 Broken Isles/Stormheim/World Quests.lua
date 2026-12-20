@@ -663,6 +663,13 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			groups = {
 				objective(1, {	-- 0/40 Stormray
 					provider = { "i", 124110 },	-- Stormray
+					crs = {
+						178133,	-- Murkbrine Wavejumper
+						178139,	-- Murkbrine Shellcrusher
+						178141,	-- Murkbrine Scalebinder
+						178142,	-- Murkbrine Fishmancer
+						178163,	-- Murkbrine Shorerunner
+					},
 				}),
 			},
 		}),

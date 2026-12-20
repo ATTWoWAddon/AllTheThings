@@ -255,6 +255,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								}),
 								objective(4, {	-- 0/1 Warmonger's Voidplate
 									provider = { "i", 277116 },	-- Warmonger's Voidplate
+									cr = 265200,	-- Ignedus
 								}),
 							},
 						}),

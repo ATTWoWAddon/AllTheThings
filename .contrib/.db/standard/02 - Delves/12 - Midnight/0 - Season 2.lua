@@ -280,6 +280,13 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						}),
 						objective(3, {	-- 0/6 Sizzling Venom
 							provider = { "i", 277949 },	-- Sizzling Venom
+							crs = {
+								268908,	-- Coiling Writhewatcher
+								268909,	-- Crushcoil Warrior
+								268910,	-- Venomcaller Acolyte
+								268911,	-- Frilled Spitter
+								268912,	-- Steelscale Defender
+							},
 						}),
 						objective(4, {	-- 0/1 Venomfall Font sample
 							provider = { "o", 661396 },	-- Venomfall Font

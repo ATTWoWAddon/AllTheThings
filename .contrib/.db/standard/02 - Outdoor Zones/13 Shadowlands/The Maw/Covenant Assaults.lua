@@ -954,12 +954,29 @@ maproot(SHADOWLANDS, THE_MAW, {
 						groups = {
 							objective(1, {	-- 0/1 Mawsworn Ritual Book
 								provider = { "i", 186300 },	-- Mawsworn Ritual Book
+								crs = {
+									176131,	-- Crucible Magus
+									178786,	-- Mawsworn Soulbreaker
+									179285,	-- Provoked Magus
+								},
 							}),
 							objective(2, {	-- 0/10 Mawsworn Missive Scrap
 								provider = { "i", 186309 },	-- Mawsworn Missive Scrap
+								crs = {
+									164047,	-- Crucible Guard
+									176198,	-- Mawsworn Shackler
+									179217,	-- Mawsworn Regulator
+									179260,	-- Mawsworn Regulator
+									179284,	-- Provoked Regulator
+								},
 							}),
 							objective(3, {	-- 0/15 Dark Marrow
 								provider = { "i", 186310 },	-- Dark Marrow
+								crs = {
+									169780,	-- Resonant Misery
+									171179,	-- Crucible Soulseeker
+									178572,	-- Furious Shade
+								},
 							}),
 						},
 					}),

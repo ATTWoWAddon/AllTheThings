@@ -1209,12 +1209,19 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			groups = {
 				objective(1, {	-- 0/4 Axetail Eyeball
 					provider = { "i", 133960 },	-- Axetail Eyeball
+					cr = 100100,	-- Axetail Basilisk
 				}),
 				objective(2, {	-- 0/1 Sashj'tar Air Bladder
 					provider = { "i", 133961 },	-- Sashj'tar Air Bladder
+					crs = {
+						100949,	-- Sashj'tar Lancer
+						100950,	-- Sashj'tar Enchantress
+						102828,	-- Sashj'tar Sandcrusher
+					},
 				}),
 				objective(3, {	-- 0/1 Siren Blood
 					provider = { "i", 133962 },	-- Siren Blood
+					cr = 102796,	-- Siren Naz'jul
 				}),
 			},
 		}),
@@ -2003,12 +2010,15 @@ maproot(BROKEN_ISLES, SURAMAR, {
 				}),
 				objective(4, {	-- 0/1 Intact Crab Shell
 					provider = { "i", 138239 },	-- Intact Crab Shell
+					cr = 109803,	-- Leyscar Scuttler
 				}),
 				objective(5, {	-- 0/1 Snapping Crab Claw
 					provider = { "i", 138240 },	-- Snapping Crab Claw
+					cr = 109803,	-- Leyscar Scuttler
 				}),
 				objective(6, {	-- 0/1 Crab Oil
 					provider = { "i", 138238 },	-- Crab Oil
+					cr = 109803,	-- Leyscar Scuttler
 				}),
 			},
 		}),

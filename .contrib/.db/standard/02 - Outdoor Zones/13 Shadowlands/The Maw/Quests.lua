@@ -211,6 +211,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 					groups = {
 						objective(1, {	-- 0/1 Afflictor's Key
 							provider = { "i", 178558 },	-- Afflictor's Key
+							cr = 167834,	-- Phael the Afflictor
 						}),
 						objective(3, {	-- 0/1 Interact: Right Lock
 							provider = { "o", 351722 },	-- Mawforged Lock
@@ -230,6 +231,13 @@ maproot(SHADOWLANDS, THE_MAW, {
 						}),
 						objective(2, {	-- 0/10 Mawsworn Key
 							provider = { "i", 178553 },	-- Mawsworn Key
+							crs = {
+								167704,	-- Tremaculum Sentinel
+								167937,	-- Mawsworn Shackler
+								167942,	-- Mawsworn Willbreaker
+								174313,	-- Mawsworn Interceptor
+								175269,	-- Tremaculum Warden
+							},
 						}),
 					},
 				}),
@@ -269,6 +277,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 					groups = {
 						objective(1, {	-- 0/1 Wither Blade
 							provider = { "i", 180050 },	-- Wither Blade
+							cr = 169687,	-- Mawsworn Soulrender
 						}),
 					},
 				}),

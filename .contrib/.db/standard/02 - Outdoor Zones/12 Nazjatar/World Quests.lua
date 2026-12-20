@@ -68,6 +68,15 @@ maproot(NAZJATAR, {
 				q(57354, {	-- Overdue
 					objective(1, {	-- 0/8 Shirakess Grimoire
 						provider = { "i", 171262 },	-- Shirakess Grimoire
+						crs = {
+							145323,	-- Shirakess Enthraller
+							145333,	-- Shirakess Apprentice
+							149004,	-- Shirakess Overseer
+							152724,	-- Shirakess Subjugator
+							152822,	-- Broken Blackfin
+							152827,	-- Shirakess Voidreaver
+							153843,	-- Shirakess Voidtwister
+						},
 					}),
 				}),
 				petbattle(q(56385)),	-- Pearlhusk Crawler

@@ -848,12 +848,22 @@ maproot(ZANDALAR, NAZMIR, {
 				groups = {
 					objective(1, {	-- 0/30 Saurid Feather
 						provider = { "i", 158191 },	-- Saurid Feather
+						crs = {
+							128585,	-- Shore Saurid
+							128616,	-- Shore Saurid Matriarch
+						},
 					}),
 					objective(2, {	-- 0/5 Diremaw Hide
 						provider = { "i", 158193 },	-- Diremaw Hide
+						cr = 128620,	-- Diremaw
 					}),
 					objective(3, {	-- 0/3 Pterrordax Wingclaw
 						provider = { "i", 158192 },	-- Pterrordax Wingclaw
+						crs = {
+							128647,	-- Seaspray Hatchling
+							128653,	-- Young Seaspray
+							128658,	-- Seaspray Pterrordax
+						},
 					}),
 				},
 			}),
@@ -862,12 +872,22 @@ maproot(ZANDALAR, NAZMIR, {
 				groups = {
 					objective(1, {	-- 0/30 Saurid Feather
 						provider = { "i", 158191 },	-- Saurid Feather
+						crs = {
+							128585,	-- Shore Saurid
+							128616,	-- Shore Saurid Matriarch
+						},
 					}),
 					objective(2, {	-- 0/5 Diremaw Hide
 						provider = { "i", 158193 },	-- Diremaw Hide
+						cr = 128620,	-- Diremaw
 					}),
 					objective(3, {	-- 0/3 Pterrordax Wingclaw
 						provider = { "i", 158192 },	-- Pterrordax Wingclaw
+						crs = {
+							128647,	-- Seaspray Hatchling
+							128653,	-- Young Seaspray
+							128658,	-- Seaspray Pterrordax
+						},
 					}),
 				},
 			}),

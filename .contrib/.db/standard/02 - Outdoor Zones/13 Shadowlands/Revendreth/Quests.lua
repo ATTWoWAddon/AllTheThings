@@ -1156,9 +1156,29 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					groups = {
 						objective(1, {	-- 0/1 Venthyr Ritual Robes
 							provider = { "i", 173695 },	-- Venthyr Ritual Robes
+							crs = {
+								158893,	-- Depraved Tutor
+								158894,	-- Depraved Caregiver
+								158927,	-- Depraved Disciple
+								159659,	-- Depraved Soulflayer
+								176116,	-- Depraved Tutor
+								176119,	-- Depraved Caregiver
+								176121,	-- Depraved Disciple
+								176132,	-- Depraved Soulflayer
+							},
 						}),
 						objective(2, {	-- 0/1 Venthyr Ritual Dagger
 							provider = { "i", 173696 },	-- Venthyr Ritual Dagger
+							crs = {
+								158893,	-- Depraved Tutor
+								158894,	-- Depraved Caregiver
+								158927,	-- Depraved Disciple
+								159659,	-- Depraved Soulflayer
+								176116,	-- Depraved Tutor
+								176119,	-- Depraved Caregiver
+								176121,	-- Depraved Disciple
+								176132,	-- Depraved Soulflayer
+							},
 						}),
 						objective(3, {	-- 0/1 Venthyr Ritual Tome
 							provider = { "i", 173697 },	-- Venthyr Ritual Tome
@@ -1518,6 +1538,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					groups = {
 						objective(1, {	-- 0/10 Infused Endmire Fruit
 							provider = { "i", 182315 },	-- Infused Endmire Fruit
+							crs = {
+								156061,	-- Devourer Mite
+								159676,	-- Animus Mite
+								160421,	-- Devourer Mite
+								160454,	-- Ravenous Animite
+								160811,	-- Encroaching Mite
+								160812,	-- Encroaching Mite
+								163961,	-- Invasive Mite
+								175077,	-- Devourer Mite
+							},
 						}),
 						i(182592),	-- Infused Endmire Fruit
 					},
@@ -1529,6 +1559,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					groups = {
 						objective(1, {	-- 0/16 Infused Endmire Fruit
 							provider = { "i", 182315 },	-- Infused Endmire Fruit
+							crs = {
+								156061,	-- Devourer Mite
+								159676,	-- Animus Mite
+								160421,	-- Devourer Mite
+								160454,	-- Ravenous Animite
+								160811,	-- Encroaching Mite
+								160812,	-- Encroaching Mite
+								163961,	-- Invasive Mite
+								175077,	-- Devourer Mite
+							},
 						}),
 						i(182593),	-- Sinrunner Carving
 					},
@@ -1708,6 +1748,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					}),
 					objective(2, {	-- 0/20 Ash Crisps
 						provider = { "i", 175826 },	-- Ash Crisps
+						crs = {
+							163575,	-- Ash Crawler
+							163816,	-- Greater Ash Crawler
+							163861,	-- Miniscule Ash Crawler
+						},
 					}),
 					objective(3, {	-- 0/6 Mirror Candy
 						providers = {

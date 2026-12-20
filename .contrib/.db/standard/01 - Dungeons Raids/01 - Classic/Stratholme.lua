@@ -111,6 +111,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/1 Head of Baron Rivendare
 							provider = { "i", 13251 },	-- Head of Baron Rivendare
+							cr = 45412,	-- Lord Aurius Rivendare
 						}),
 					},
 				}),

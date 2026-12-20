@@ -535,6 +535,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Braid of the Underking
 								provider = { "i", 139537 },	-- Braid of the Underking
+								cr = 91007,	-- Dargrul <The Underking>
 							}),
 						},
 					}),
@@ -546,6 +547,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Nightmare Lash
 								provider = { "i", 139538 },	-- Nightmare Lash
+								cr = 99192,	-- Shade of Xavius
 							}),
 						},
 					}),
@@ -629,12 +631,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Beating Fel-Heart
 								provider = { "i", 141307 },	-- Beating Fel-Heart
+								cr = 96015,	-- Inquisitor Tormentorum
 							}),
 							objective(2, {	-- 0/1 Demonic Entrails
 								provider = { "i", 141308 },	-- Demonic Entrails
+								cr = 95887,	-- Glazer
 							}),
 							objective(3, {	-- 0/1 Eye of the Warden
 								provider = { "i", 141309 },	-- Eye of the Warden
+								cr = 95888,	-- Cordana Felsong
 							}),
 						},
 					}),
@@ -691,6 +696,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Frozen Soul Pendant
 								provider = { "i", 141302 },	-- Frozen Soul Pendant
+								cr = 96028,	-- Wrath of Azshara
 							}),
 						},
 					}),

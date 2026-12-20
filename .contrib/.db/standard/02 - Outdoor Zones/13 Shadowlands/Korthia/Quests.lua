@@ -493,6 +493,15 @@ maproot(SHADOWLANDS, KORTHIA, {
 					groups = {
 						objective(1, {	-- 0/50 Anima-Infused Bones
 							provider = { "i", 185719 },	-- Anima-Infused Bones
+							crs = {
+								177352,	-- Shardhide Mauler
+								177353,	-- Shardhide Scraper
+								177354,	-- Shardhide Dominator
+								177355,	-- Voracious Razorwing
+								177356,	-- Razorwing Gnasher
+								177385,	-- Shardhide Pulverizer
+								180103,	-- Shardhide Scraper
+							},
 						}),
 					},
 				}),
@@ -1643,6 +1652,12 @@ maproot(SHADOWLANDS, KORTHIA, {
 					}),
 					objective(3, {	-- 0/1 Weight of Judgment
 						provider = { "i", 185830 },	-- Weight of Judgment
+						crs = {
+							177187,	-- Empowered Ravager
+							177201,	-- Mawsworn Warden
+							177204,	-- Mawsworn Interrogator
+							178665,	-- Mawsworn Warden
+						},
 					}),
 					objective(4, {	-- 0/1 Axe of Storms
 						provider = { "i", 185831 },	-- Axe of Storms

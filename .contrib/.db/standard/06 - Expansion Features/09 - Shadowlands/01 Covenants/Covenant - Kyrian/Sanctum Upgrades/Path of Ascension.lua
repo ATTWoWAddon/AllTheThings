@@ -703,6 +703,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										groups = {
 											objective(1, {	-- 0/2 Depleted Goliath Core
 												provider = { "i", 179008 },	-- Depleted Goliath Core
+												crs = {
+													160357,	-- Forsworn Punisher
+													164294,	-- Goliath Shieldguard
+													166721,	-- Enforcer Asorius
+													166869,	-- Dark Goliath
+													168318,	-- Forsworn Goliath
+													169987,	-- Darksworn Bulwark
+													170602,	-- Forsworn Goliath
+													170603,	-- Goliath Crusher
+													171009,	-- Enforcer Aegeon
+												},
 											}),
 											objective(2, {	-- 0/6 Tampered Anima Charger
 												providers = {

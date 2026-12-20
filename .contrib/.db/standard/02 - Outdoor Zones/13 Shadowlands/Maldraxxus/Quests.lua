@@ -653,15 +653,43 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					groups = {
 						objective(5, {	-- 0/1 Marileth's Journal - Page One
 							provider = { "i", 180235 },	-- Marileth's Journal - Page One
+							crs = {
+								160048,	-- Plaguedoused Remnant
+								167923,	-- Diseased Remnant
+								167948,	-- Infectious Monstrosity
+								171130,	-- Degenerative Experiment
+								171217,	-- Reconstructed Life
+							},
 						}),
 						objective(6, {	-- 0/1 Marileth's Journal - Page Two
 							provider = { "i", 180236 },	-- Marileth's Journal - Page Two
+							crs = {
+								160048,	-- Plaguedoused Remnant
+								167923,	-- Diseased Remnant
+								167948,	-- Infectious Monstrosity
+								171130,	-- Degenerative Experiment
+								171217,	-- Reconstructed Life
+							},
 						}),
 						objective(7, {	-- 0/1 Marileth's Journal - Page Three
 							provider = { "i", 180237 },	-- Marileth's Journal - Page Three
+							crs = {
+								160048,	-- Plaguedoused Remnant
+								167923,	-- Diseased Remnant
+								167948,	-- Infectious Monstrosity
+								171130,	-- Degenerative Experiment
+								171217,	-- Reconstructed Life
+							},
 						}),
 						objective(8, {	-- 0/1 Marileth's Journal - Page Four
 							provider = { "i", 180238 },	-- Marileth's Journal - Page Four
+							crs = {
+								160048,	-- Plaguedoused Remnant
+								167923,	-- Diseased Remnant
+								167948,	-- Infectious Monstrosity
+								171130,	-- Degenerative Experiment
+								171217,	-- Reconstructed Life
+							},
 						}),
 					},
 				}),

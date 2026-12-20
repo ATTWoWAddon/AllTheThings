@@ -546,6 +546,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/1 Unclaimed Soul
 									provider = { "i", 138988 },	-- Unclaimed Soul
+									cr = 98542,	-- Amalgam of Souls
 								}),
 							},
 						}),
@@ -680,6 +681,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/1 Felsworn Heart
 									provider = { "i", 138989 },	-- Felsworn Heart
+									cr = 95888,	-- Cordana Felsong
 								}),
 							},
 						}),
@@ -945,6 +947,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/1 Overcharged Fel Core
 									provider = { "i", 144443 },	-- Overcharged Fel Core
+									crs = {
+										118180,	-- Dread Vizier Gra'tork
+										118840,	-- Lord Commander Alexius
+										118975,	-- Xeritas
+										119579,	-- Fel Commander Erixtol
+									},
 								}),
 							},
 						}),

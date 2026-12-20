@@ -798,6 +798,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							groups = {
 								objective(1, {	-- 0/1 The Raven's Eye
 									provider = { "i", 139319 },	-- The Raven's Eye
+									cr = 98970,	-- Latosius
 								}),
 								i(139319),	-- The Raven's Eye
 							},

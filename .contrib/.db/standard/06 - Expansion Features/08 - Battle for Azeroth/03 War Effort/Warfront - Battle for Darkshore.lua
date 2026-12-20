@@ -837,6 +837,11 @@ root(ROOTS.ExpansionFeatures,
 								}),
 								objective(2, {	-- 0/6 Darkscale Key
 									provider = { "i", 166273 },	-- Darkscale Key
+									crs = {
+										147265,	-- Twilight Stonebinder
+										147314,	-- Darkscale Looter
+										148020,	-- Darkscale Brute
+									},
 								}),
 							},
 						}),
@@ -899,6 +904,11 @@ root(ROOTS.ExpansionFeatures,
 								}),
 								objective(2, {	-- 0/6 Darkscale Key
 									provider = { "i", 166273 },	-- Darkscale Key
+									crs = {
+										147265,	-- Twilight Stonebinder
+										147314,	-- Darkscale Looter
+										148020,	-- Darkscale Brute
+									},
 								}),
 							},
 						}),
@@ -1652,6 +1662,18 @@ root(ROOTS.ExpansionFeatures,
 									groups = {
 										objective(1, {	-- 0/30 Storm Silver Ore
 											provider = { "i", 152579 },	-- Storm Silver Ore
+											crs = {
+												122984,	-- Dazar'ai Colossus
+												128447,	-- Stormbound Conqueror
+												129436,	-- Soul-Trapped Guardian
+												130635,	-- Stonefury
+												133935,	-- Animated Guardian
+												134739,	-- Purification Construct
+												136614,	-- Infused Bedrock
+												136615,	-- Azerite-Infused Elemental
+												137969,	-- Interment Construct
+												141727,	-- Rumbling Exile
+											},
 										}),
 									},
 								}),
@@ -2087,6 +2109,18 @@ root(ROOTS.ExpansionFeatures,
 									groups = {
 										objective(1, {	-- 0/30 Storm Silver Ore
 											provider = { "i", 152579 },	-- Storm Silver Ore
+											crs = {
+												122984,	-- Dazar'ai Colossus
+												128447,	-- Stormbound Conqueror
+												129436,	-- Soul-Trapped Guardian
+												130635,	-- Stonefury
+												133935,	-- Animated Guardian
+												134739,	-- Purification Construct
+												136614,	-- Infused Bedrock
+												136615,	-- Azerite-Infused Elemental
+												137969,	-- Interment Construct
+												141727,	-- Rumbling Exile
+											},
 										}),
 									},
 								}),

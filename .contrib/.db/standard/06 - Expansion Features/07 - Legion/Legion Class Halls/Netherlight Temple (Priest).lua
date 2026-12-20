@@ -1014,6 +1014,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Lens of the Tides
 								provider = { "i", 139464 },	-- Lens of the Tides
+								cr = 91789,	-- Lady Hatecoil
 							}),
 							objective(2, {	-- 0/1 Wrath of Azshara slain
 								provider = { "n", 96028 },	-- Wrath of Azshara
@@ -1027,6 +1028,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Spark of Light
 								provider = { "i", 139485 },	-- Spark of Light
+								cr = 95833,	-- Hyrja
 							}),
 						},
 					}),

@@ -729,12 +729,22 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						groups = {
 							objective(1, {	-- 0/4 Ember of the Mountain
 								provider = { "i", 118382 },	-- Ember of the Mountain
+								crs = {
+									76806,	-- Heart of the Mountain
+									76809,	-- Foreman Feldspar
+								},
 							}),
 							objective(2, {	-- 0/4 Heart of Stone
 								provider = { "i", 118383 },	-- Heart of Stone
+								cr = 77692,	-- Kromog <Legend of the Mountain>
 							}),
 							objective(3, {	-- 0/4 Sliver of Iron
 								provider = { "i", 118384 },	-- Sliver of Iron
+								crs = {
+									77231,	-- Enforcer Sorka
+									77477,	-- Marak the Blooded
+									77557,	-- Admiral Gar'an
+								},
 							}),
 						},
 					}),
@@ -922,12 +932,22 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						groups = {
 							objective(1, {	-- 0/4 Ember of the Mountain
 								provider = { "i", 118387 },	-- Ember of the Mountain
+								crs = {
+									76806,	-- Heart of the Mountain
+									76809,	-- Foreman Feldspar
+								},
 							}),
 							objective(2, {	-- 0/4 Heart of Stone
 								provider = { "i", 118386 },	-- Heart of Stone
+								cr = 77692,	-- Kromog <Legend of the Mountain>
 							}),
 							objective(3, {	-- 0/4 Sliver of Iron
 								provider = { "i", 118385 },	-- Sliver of Iron
+								crs = {
+									77231,	-- Enforcer Sorka
+									77477,	-- Marak the Blooded
+									77557,	-- Admiral Gar'an
+								},
 							}),
 						},
 					}),
@@ -1119,12 +1139,22 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						groups = {
 							objective(1, {	-- 0/4 Ember of the Mountain
 								provider = { "i", 118390 },	-- Ember of the Mountain
+								crs = {
+									76806,	-- Heart of the Mountain
+									76809,	-- Foreman Feldspar
+								},
 							}),
 							objective(2, {	-- 0/4 Heart of Stone
 								provider = { "i", 118389 },	-- Heart of Stone
+								cr = 77692,	-- Kromog <Legend of the Mountain>
 							}),
 							objective(3, {	-- 0/4 Sliver of Iron
 								provider = { "i", 118388 },	-- Sliver of Iron
+								crs = {
+									77231,	-- Enforcer Sorka
+									77477,	-- Marak the Blooded
+									77557,	-- Admiral Gar'an
+								},
 							}),
 						},
 					}),

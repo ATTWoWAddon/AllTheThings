@@ -474,6 +474,18 @@ maproot(KUL_TIRAS, BORALUS, {
 				groups = {
 					objective(1, {	-- 0/10 Storm Silver Ore
 						provider = { "i", 152579 },	-- Storm Silver Ore
+						crs = {
+							122984,	-- Dazar'ai Colossus
+							128447,	-- Stormbound Conqueror
+							129436,	-- Soul-Trapped Guardian
+							130635,	-- Stonefury
+							133935,	-- Animated Guardian
+							134739,	-- Purification Construct
+							136614,	-- Infused Bedrock
+							136615,	-- Azerite-Infused Elemental
+							137969,	-- Interment Construct
+							141727,	-- Rumbling Exile
+						},
 					}),
 				},
 			}),
@@ -555,6 +567,14 @@ maproot(KUL_TIRAS, BORALUS, {
 				groups = {
 					objective(1, {	-- 0/1 Scrimshaw Ledger
 						provider = { "i", 158677 },	-- Scrimshaw Ledger
+						crs = {
+							134725,	-- Scrimshaw Thug
+							134838,	-- Scrimshaw Footpad
+							134840,	-- Scrimshaw Underboss
+							135107,	-- Scrimshaw Thug
+							138603,	-- Don Adams <The Don>
+							151111,	-- Scrimshaw Thug
+						},
 					}),
 					objective(2, {	-- 0/1 Don Adams slain
 						provider = { "n", 138603 },	-- Don Adams <The Don>

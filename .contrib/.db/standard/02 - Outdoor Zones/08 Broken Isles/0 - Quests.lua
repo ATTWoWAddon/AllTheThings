@@ -77,6 +77,7 @@ maproot(BROKEN_ISLES, {
 						groups = {
 							objective(1, {	-- 0/1 Corrupted Essence
 								provider = { "i", 139633 },	-- Corrupted Essence
+								cr = 103344,	-- Oakheart
 							}),
 						},
 					}),
@@ -128,9 +129,11 @@ maproot(BROKEN_ISLES, {
 						groups = {
 							objective(1, {	-- 0/1 Deathglare Iris
 								provider = { "i", 139671 },	-- Deathglare Iris
+								cr = 105393,	-- Il'gynoth <The Heart of Corruption>
 							}),
 							objective(2, {	-- 0/1 Horn of the Nightmare Lord
 								provider = { "i", 139672 },	-- Horn of the Nightmare Lord
+								cr = 103769,	-- Xavius <Nightmare Lord>
 							}),
 						},
 					}),
@@ -353,9 +356,15 @@ maproot(BROKEN_ISLES, {
 						groups = {
 							objective(1, {	-- 0/1 Trilliax Core
 								provider = { "i", 140196 },	-- Trilliax Core
+								cr = 104288,	-- Trilliax
 							}),
 							objective(2, {	-- 0/1 Millennia Tome
 								provider = { "i", 140197 },	-- Millennia Tome
+								crs = {
+									105297,	-- Elisande <Grand Magistrix>
+									105474,	-- Elisande
+									106643,	-- Elisande <Grand Magistrix>
+								},
 							}),
 						},
 					}),

@@ -148,6 +148,16 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			groups = {
 				objective(1, {	-- 0/12 Fatty Lion Seal Skin
 					provider = { "i", 134807 },	-- Fatty Lion Seal Skin
+					crs = {
+						89013,	-- Azsuna Lion Seal
+						89016,	-- Ravyn-Drath
+						103784,	-- Well-Fed Lion Seal
+						108423,	-- Salthide Seal
+						109653,	-- Marblub the Massive
+						111409,	-- Isle Lion Seal
+						112878,	-- Water Wolf
+						120323,	-- Weary Lion Seal
+					},
 				}),
 			},
 		}),
@@ -340,6 +350,14 @@ maproot(BROKEN_ISLES, AZSUNA, {
 		q(42105, {	-- Mixology Mix-up
 			objective(1, {	-- 0/20 Intact Murloc Eye
 				provider = { "i", 136838 },	-- Intact Murloc Eye
+				crs = {
+					88099,	-- Salteye Hookblade
+					88101,	-- Salteye Tide-Shaman
+					89865,	-- Mrrgrl the Tide Reaver
+					107439,	-- Salteye Beastfeeder
+					109174,	-- Salteye Spearguard
+					113866,	-- Salteye Clam Vanquisher
+				},
 			}),
 			objective(2, {	-- 0/1 Egg of Gangamesh
 				providers = {

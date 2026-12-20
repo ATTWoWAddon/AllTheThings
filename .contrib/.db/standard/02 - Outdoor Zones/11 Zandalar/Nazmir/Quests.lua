@@ -311,6 +311,13 @@ maproot(ZANDALAR, NAZMIR, {
 				groups = {
 					objective(1, {	-- 0/40 Cursed Bone
 						provider = { "i", 153346 },	-- Cursed Bone
+						crs = {
+							126107,	-- Kel'vax Skeleton Shaper
+							126112,	-- Kel'vax Warrior
+							126113,	-- Kel'vax Brute
+							126117,	-- Bound Scavenger
+							128934,	-- Phylactery Guardian
+						},
 					}),
 				},
 			}),
@@ -508,6 +515,7 @@ maproot(ZANDALAR, NAZMIR, {
 				groups = {
 					objective(1, {	-- 0/1 Skycaller Gem empowered
 						provider = { "i", 154892 },	-- Skycaller Gem
+						cr = 126316,	-- Fangcaller Sithis
 					}),
 				},
 			}),

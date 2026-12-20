@@ -2072,6 +2072,15 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/1 Mgglurky's Mugglrgl
 						provider = { "i", 168647 },	-- Mgglurky's Mugglrgl
+						crs = {
+							152273,	-- Bloodfin Tidecaller
+							152274,	-- Bloodfin Murloc
+							152367,	-- Bloodfin Forager
+							152368,	-- Bloodfin Raider
+							152369,	-- Bloodfin Oracle
+							153250,	-- Hoarder Moarrgl
+							155212,	-- Engorged Bloodfin Murloc
+						},
 					}),
 				},
 			}),
@@ -2156,6 +2165,15 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/1 Mgglurky's Mugglrgl
 						provider = { "i", 168647 },	-- Mgglurky's Mugglrgl
+						crs = {
+							152273,	-- Bloodfin Tidecaller
+							152274,	-- Bloodfin Murloc
+							152367,	-- Bloodfin Forager
+							152368,	-- Bloodfin Raider
+							152369,	-- Bloodfin Oracle
+							153250,	-- Hoarder Moarrgl
+							155212,	-- Engorged Bloodfin Murloc
+						},
 					}),
 				},
 			}),
@@ -2400,6 +2418,13 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/15 Fresh Unagi
 						provider = { "i", 169234 },	-- Fresh Unagi
+						crs = {
+							145338,	-- Abyssal Eel
+							149707,	-- Coral Slitherer
+							152554,	-- Abyssal Spawn
+							152556,	-- Chasm-Haunter
+							155698,	-- Fanged Guardian
+						},
 					}),
 				},
 			}),
@@ -3536,6 +3561,14 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/15 Living Droplet
 						provider = { "i", 168809 },	-- Living Droplet
+						crs = {
+							152672,	-- Tide Surger
+							152676,	-- Living Water
+							153896,	-- Water Elemental
+							153998,	-- Tidespring Surger
+							154202,	-- Living Water
+							155918,	-- Tidespring Servant
+						},
 					}),
 				},
 			}),
@@ -3819,6 +3852,15 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/20 Hydra Scale
 						provider = { "i", 168519 },	-- Hydra Scale
+						crs = {
+							145340,	-- Siltridge Hydra
+							152541,	-- Siltridge Marauder
+							152543,	-- Voidscale Hydra
+							152544,	-- Voidscale Trenchstalker
+							152546,	-- Stonemaw Devourer
+							152547,	-- Stonemaw Hydra
+							152548,	-- Scale Matriarch Gratinax
+						},
 					}),
 				},
 			}),
@@ -3831,6 +3873,15 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/20 Hydra Scale
 						provider = { "i", 168519 },	-- Hydra Scale
+						crs = {
+							145340,	-- Siltridge Hydra
+							152541,	-- Siltridge Marauder
+							152543,	-- Voidscale Hydra
+							152544,	-- Voidscale Trenchstalker
+							152546,	-- Stonemaw Devourer
+							152547,	-- Stonemaw Hydra
+							152548,	-- Scale Matriarch Gratinax
+						},
 					}),
 				},
 			}),
@@ -3914,6 +3965,13 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/1 Void Cache Key
 						provider = { "i", 168260 },	-- Void Cache Key
+						crs = {
+							145323,	-- Shirakess Enthraller
+							145333,	-- Shirakess Apprentice
+							152724,	-- Shirakess Subjugator
+							152827,	-- Shirakess Voidreaver
+							153843,	-- Shirakess Voidtwister
+						},
 					}),
 				},
 			}),
@@ -3927,6 +3985,13 @@ maproot(NAZJATAR, {
 				groups = {
 					objective(1, {	-- 0/1 Void Cache Key
 						provider = { "i", 168260 },	-- Void Cache Key
+						crs = {
+							145323,	-- Shirakess Enthraller
+							145333,	-- Shirakess Apprentice
+							152724,	-- Shirakess Subjugator
+							152827,	-- Shirakess Voidreaver
+							153843,	-- Shirakess Voidtwister
+						},
 					}),
 				},
 			}),

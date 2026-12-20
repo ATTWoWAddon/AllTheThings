@@ -474,18 +474,58 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						groups = {
 							objective(2, {	-- 0/1 Makko's Journal - Page Two
 								provider = { "i", 199793 },	-- Makko's Journal - Page Two
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
 							}),
 							objective(3, {	-- 0/1 Makko's Journal - Page Three
 								provider = { "i", 199794 },	-- Makko's Journal - Page Three
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
 							}),
 							objective(4, {	-- 0/1 Makko's Journal - Page Four
 								provider = { "i", 199795 },	-- Makko's Journal - Page Four
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
 							}),
 							objective(5, {	-- 0/1 Makko's Journal - Page Five
 								provider = { "i", 199796 },	-- Makko's Journal - Page Five
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
 							}),
 							objective(6, {	-- 0/1 Makko's Journal - Page Six
 								provider = { "i", 199797 },	-- Makko's Journal - Page Six
+								crs = {
+									195918,	-- Enthralled Shellcracker
+									195959,	-- Enraptured Lancer
+									195960,	-- Beguiled Aquamancer
+									195961,	-- Mesmerized Healer
+									195962,	-- Captivated Shellwarden
+									196048,	-- Enraptured Hunter
+								},
 							}),
 							i(203598),	-- Makko's Journal Cover (QI!)
 							i(200295),	-- Makko's Complete Journal (QI!) [book]

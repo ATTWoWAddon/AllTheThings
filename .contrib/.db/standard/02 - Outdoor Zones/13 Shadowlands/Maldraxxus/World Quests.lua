@@ -428,12 +428,28 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				groups = {
 					objective(1, {	-- 0/1 Lich Battle Plan
 						provider = { "i", 174231 },	-- Lich Battle Plan
+						crs = {
+							161388,	-- Necromantic Scourer
+							161390,	-- Darkhound Hunter
+							161395,	-- Stalwart Death Elemental
+							161396,	-- Tyrannizer Leprutis
+						},
 					}),
 					objective(2, {	-- 0/1 Vyraz Tactical Plan
 						provider = { "i", 174232 },	-- Vyraz Tactical Plan
+						crs = {
+							161397,	-- Champion Maddux
+							161398,	-- Vyraz Bladesworn
+						},
 					}),
 					objective(3, {	-- 0/1 Construct Field Plan
 						provider = { "i", 174233 },	-- Construct Field Plan
+						crs = {
+							161376,	-- Steelspine Veteran
+							161881,	-- Injured Steelspine
+							161890,	-- Fleshscarred Scavenger
+							172630,	-- Gogan The Breacher
+						},
 					}),
 				},
 			}),
@@ -441,9 +457,16 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				groups = {
 					objective(2, {	-- 0/8 Corpselouse Bristles
 						provider = { "i", 176846 },	-- Corpselouse Bristles
+						crs = {
+							158053,	-- Corpselouse Mother
+							158566,	-- Corpselouse Spawnling
+							165561,	-- Bloated Corpselouse
+							174118,	-- Engorged Bonegnawer
+						},
 					}),
 					objective(3, {	-- 0/1 Sour Suckle's Antenna
 						provider = { "i", 176847 },	-- Sour Suckle's Antenna
+						cr = 165549,	-- Sour Suckle
 					}),
 				},
 			}),

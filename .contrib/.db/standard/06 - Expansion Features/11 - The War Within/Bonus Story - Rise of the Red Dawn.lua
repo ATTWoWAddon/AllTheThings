@@ -47,6 +47,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 						}),
 						objective(2, {	-- 0/10 Stolen Torches
 							provider = { "i", 229095 },	-- Stolen Torches
+							crs = {
+								230020,	-- Defias Ringleader
+								230021,	-- Defias Lookout
+								230199,	-- Defias Bandit
+							},
 						}),
 						o(474113, {	-- Barrel of Tar
 							coords = {

@@ -1041,15 +1041,22 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 							}),
 							objective(2, {	-- 0/1 Igira's Cruel Nightmare
 								provider = { "i", 210472 },	-- Igira's Cruel Nightmare
+								cr = 200926,	-- Igira the Cruel
 							}),
 							objective(3, {	-- 0/1 Larodar's Fiery Reverie
 								provider = { "i", 210473 },	-- Larodar's Fiery Reverie
+								cr = 208445,	-- Larodar, Keeper of the Flame
 							}),
 							objective(4, {	-- 0/1 Smolderon's Delusions of Grandeur
 								provider = { "i", 210475 },	-- Smolderon's Delusions of Grandeur
+								crs = {
+									200927,	-- Smolderon <The Firelord>
+									213859,	-- Smolderon
+								},
 							}),
 							objective(5, {	-- 0/1 Tindral's Fowl Fantasia
 								provider = { "i", 210474 },	-- Tindral's Fowl Fantasia
+								cr = 209090,	-- Tindral Sageswift
 							}),
 						},
 					}),

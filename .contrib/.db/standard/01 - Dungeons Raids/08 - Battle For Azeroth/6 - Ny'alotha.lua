@@ -404,12 +404,15 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						groups = {
 							objective(1, {	-- 0/4 Titan Core
 								provider = { "i", 174063 },	-- Titan Core
+								cr = 156866,	-- Ra-den
 							}),
 							objective(2, {	-- 0/4 Prophetic Eye
 								provider = { "i", 174913 },	-- Prophetic Eye
+								cr = 158328,	-- Il'gynoth
 							}),
 							objective(3, {	-- 0/4 Dragon Heart
 								provider = { "i", 174910 },	-- Dragon Heart
+								cr = 157354,	-- Vexiona
 							}),
 						},
 					}),
@@ -448,12 +451,15 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						groups = {
 							objective(1, {	-- 0/4 Titan Core
 								provider = { "i", 174064 },	-- Titan Core
+								cr = 156866,	-- Ra-den
 							}),
 							objective(2, {	-- 0/4 Prophetic Eye
 								provider = { "i", 174911 },	-- Prophetic Eye
+								cr = 158328,	-- Il'gynoth
 							}),
 							objective(3, {	-- 0/4 Dragon Heart
 								provider = { "i", 174909 },	-- Dragon Heart
+								cr = 157354,	-- Vexiona
 							}),
 						},
 					}),
@@ -479,12 +485,15 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						groups = {
 							objective(1, {	-- 0/4 Titan Core
 								provider = { "i", 174065 },	-- Titan Core
+								cr = 156866,	-- Ra-den
 							}),
 							objective(2, {	-- 0/4 Prophetic Eye
 								provider = { "i", 174912 },	-- Prophetic Eye
+								cr = 158328,	-- Il'gynoth
 							}),
 							objective(3, {	-- 0/4 Dragon Heart
 								provider = { "i", 174908 },	-- Dragon Heart
+								cr = 157354,	-- Vexiona
 							}),
 						},
 					}),

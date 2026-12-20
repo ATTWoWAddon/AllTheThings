@@ -965,6 +965,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Essence of Ferocity
 								provider = { "i", 139469 },	-- Essence of Ferocity
+								cr = 99868,	-- Fenryr
 							}),
 						},
 					}),
@@ -976,6 +977,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Essence of Balance
 								provider = { "i", 140312 },	-- Essence of Balance
+								cr = 96028,	-- Wrath of Azshara
 							}),
 						},
 					}),
@@ -987,6 +989,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Essence of Tenacity
 								provider = { "i", 140311 },	-- Essence of Tenacity
+								cr = 91003,	-- Rokmora
 							}),
 							objective(2, {	-- 0/1 Dargrul slain
 								provider = { "n", 91007 },	-- Dargrul <The Underking>
@@ -1001,6 +1004,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Essence of Regrowth
 								provider = { "i", 140313 },	-- Essence of Regrowth
+								cr = 103344,	-- Oakheart
 							}),
 							objective(2, {	-- 0/1 Shade of Xavius slain
 								provider = { "n", 99192 },	-- Shade of Xavius

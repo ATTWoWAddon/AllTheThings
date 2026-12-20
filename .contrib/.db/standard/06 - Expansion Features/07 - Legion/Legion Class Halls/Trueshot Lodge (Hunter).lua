@@ -761,6 +761,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Nightmare Oak
 								provider = { "i", 138270 },	-- Nightmare Oak
+								cr = 103344,	-- Oakheart
 							}),
 							objective(2, {	-- 0/1 Shade of Xavius slain
 								provider = { "n", 99192 },	-- Shade of Xavius

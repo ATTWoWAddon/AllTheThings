@@ -1394,6 +1394,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										groups = {
 											objective(2, {	-- 0/1 Inquisitor's Crypt Key
 												provider = { "i", 182957 },	-- Inquisitor's Crypt Key
+												crs = {
+													158893,	-- Depraved Tutor
+													158894,	-- Depraved Caregiver
+													158927,	-- Depraved Disciple
+													159659,	-- Depraved Soulflayer
+													176116,	-- Depraved Tutor
+													176119,	-- Depraved Caregiver
+													176121,	-- Depraved Disciple
+													176132,	-- Depraved Soulflayer
+												},
 											}),
 											objective(4, {	-- 0/12 Depraved forces slain
 												providers = {

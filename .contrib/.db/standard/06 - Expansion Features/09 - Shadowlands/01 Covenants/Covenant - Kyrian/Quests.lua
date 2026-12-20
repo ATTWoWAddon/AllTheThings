@@ -941,9 +941,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				groups = {
 					objective(2, {	-- 0/1 Inane Drabblings
 						provider = { "i", 176082 },	-- Inane Drabblings
+						cr = 161621,	-- Chalice Courier
 					}),
 					objective(3, {	-- 0/1 A Personal Affront
 						provider = { "i", 176083 },	-- A Personal Affront
+						cr = 161621,	-- Chalice Courier
 					}),
 					objective(4, {	-- 0/1 List of Demands
 						provider = { "i", 176084 },	-- List of Demands
@@ -952,6 +954,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 					}),
 					objective(5, {	-- 0/1 Rumors of Favor
 						provider = { "i", 174333 },	-- Rumors of Favor
+						cr = 161621,	-- Chalice Courier
 					}),
 				},
 			}),

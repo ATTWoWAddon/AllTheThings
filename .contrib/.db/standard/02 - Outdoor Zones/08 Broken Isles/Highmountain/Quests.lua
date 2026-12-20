@@ -1016,6 +1016,7 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 				}),
 				objective(2, {	-- 0/1 Hammer of Khaz'goroth
 					provider = { "i", 128765 },	-- Hammer of Khaz'goroth
+					cr = 91007,	-- Dargrul <The Underking>
 				}),
 			},
 		}),

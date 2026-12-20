@@ -642,6 +642,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Fel Lexicon
 								provider = { "i", 139445 },	-- Fel Lexicon
+								cr = 102282,	-- Lord Malgath
 							}),
 						},
 					}),

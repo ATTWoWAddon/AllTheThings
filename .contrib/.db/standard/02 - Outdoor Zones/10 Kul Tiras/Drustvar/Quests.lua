@@ -1237,6 +1237,10 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				groups = {
 					objective(1, {	-- 0/4 Intact Drust Bone
 						provider = { "i", 162524 },	-- Intact Drust Bone
+						crs = {
+							130849,	-- Fallen Defender
+							137758,	-- Drust Evoker
+						},
 					}),
 					objective(2, {	-- 0/9 Ancient Sinew
 						provider = { "i", 162525 },	-- Ancient Sinew

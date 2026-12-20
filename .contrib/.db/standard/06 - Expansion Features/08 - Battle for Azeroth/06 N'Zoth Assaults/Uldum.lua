@@ -671,6 +671,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							groups = {
 								objective(1, {	-- 0/1 Sun King's Decree
 									provider = { "i", 174451 },	-- Sun King's Decree
+									crs = {
+										151880,	-- Amathet Suntouched
+										151960,	-- Suntouched Acolyte
+										152233,	-- Suntouched Ritualist
+										157157,	-- Muminah the Incandescent
+										157170,	-- Acolyte Taspu
+									},
 								}),
 							},
 						}),
@@ -779,6 +786,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							groups = {
 								objective(1, {	-- 0/6 Rugged Hyena Pelt
 									provider = { "i", 174008 },	-- Rugged Hyena Pelt
+									crs = {
+										151807,	-- Tamed Dunerunner
+										151943,	-- Amathet Hunter
+										151945,	-- Scavenging Dunerunner
+										152657,	-- Tat the Bonechewer
+										157033,	-- Slaver's Dunerunner
+										157034,	-- Amathet Slaver
+										157120,	-- Fangtaker Orsa
+									},
 								}),
 							},
 						}),
@@ -841,6 +857,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							groups = {
 								objective(1, {	-- 0/6 Writ of the Sun King
 									provider = { "i", 173986 },	-- Writ of the Sun King
+									crs = {
+										151880,	-- Amathet Suntouched
+										151960,	-- Suntouched Acolyte
+										152233,	-- Suntouched Ritualist
+										157157,	-- Muminah the Incandescent
+										157170,	-- Acolyte Taspu
+									},
 								}),
 								currency(1755),	-- Coalescing Visions
 							},
@@ -1447,6 +1470,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							groups = {
 								objective(1, {	-- 0/6 Wastewander Coin
 									provider = { "i", 169432 },	-- Wastewander Coin
+									crs = {
+										159561,	-- Wastewander Warrior
+										159562,	-- Wastewander Laborer
+										159563,	-- Wastewander Tracker
+										159564,	-- Wastewander Exterminator
+										159565,	-- Wastewander Mender
+									},
 								}),
 							},
 						}),

@@ -713,6 +713,11 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				groups = {
 					objective(1, {	-- 0/1 Fire Essence
 						provider = { "i", 167206 },	-- Fire Essence
+						crs = {
+							150246,	-- Kobold Candleholder
+							150247,	-- Kobold Waxcrafter
+							153857,	-- Fire Elemental
+						},
 					}),
 				},
 			}),
@@ -732,6 +737,11 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				groups = {
 					objective(1, {	-- 0/1 Fire Essence
 						provider = { "i", 167206 },	-- Fire Essence
+						crs = {
+							150246,	-- Kobold Candleholder
+							150247,	-- Kobold Waxcrafter
+							153857,	-- Fire Elemental
+						},
 					}),
 				},
 			}),

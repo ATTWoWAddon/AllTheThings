@@ -742,6 +742,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 					}),
 					objective(2, {	-- 0/20 Fresh Ravasaur Bits
 						provider = { "i", 166460 },	-- Fresh Ravasaur Bits
+						crs = {
+							122060,	-- Direhorn Cow
+							122224,	-- Direhorn Bull
+							122504,	-- Savagemane Ravasaur
+							131560,	-- Feral Ravasaur
+							139365,	-- Queenfeather <Savagemane Matriarch>
+							139703,	-- Young Savagelands Devilsaur
+							139706,	-- Savagelands Devilsaur
+							148871,	-- Voidcrafted Ravasaur
+							148896,	-- Voidcrafted Ravasaur
+							152296,	-- Hungry Savagelands Juvenile
+						},
 					}),
 				},
 			}),

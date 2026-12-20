@@ -256,6 +256,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				groups = {
 					objective(4, {	-- 0/1 "Order Anything Crafters Make!"
 						provider = { "i", 198346 },	-- "Order Anything Crafters Make!"
+						crs = {
+							193730,	-- Forkriver Goat
+							196212,	-- Meddlesome Goat
+						},
 					}),
 					objective(5, {	-- 0/1 "Custom High-Quality Gear: Better Business with Personal Orders!"
 						provider = { "i", 198348 },	-- "Custom High-Quality Gear: Better Business with Personal Orders!"
@@ -266,6 +270,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 					objective(6, {	-- 0/1 "Public Orders: Fast and Made For You!"
 						provider = { "i", 198347 },	-- "Public Orders: Fast and Made For You!"
+						crs = {
+							193730,	-- Forkriver Goat
+							196212,	-- Meddlesome Goat
+						},
 					}),
 					i(191234),	-- Alchemist's Sturdy Mixing Rod
 					i(198225),	-- Draconium Fisherfriend

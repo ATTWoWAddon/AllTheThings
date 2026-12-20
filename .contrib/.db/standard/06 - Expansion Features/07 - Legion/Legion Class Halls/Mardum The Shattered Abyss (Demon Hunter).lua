@@ -1115,6 +1115,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Sargerite Keystone
 								provider = { "i", 138397 },	-- Sargerite Keystone
+								cr = 95888,	-- Cordana Felsong
 							}),
 						},
 					}),
@@ -1124,6 +1125,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = {
 							objective(1, {	-- 0/1 Sargerite Keystone
 								provider = { "i", 138397 },	-- Sargerite Keystone
+								cr = 95888,	-- Cordana Felsong
 							}),
 						},
 					}),
