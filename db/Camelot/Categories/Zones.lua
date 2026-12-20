@@ -11445,7 +11445,7 @@ mnt(13819)}}),
 q(4486,{c={2},coords={
 [1455]={{23.6,6.6}}},isBreadcrumb=1,lvl=40,nextQuests={1661},qgs={5149},races={1,3}}),
 q(4485,{c={2},coords={
-[1453]={{49.6,49.9}}},isBreadcrumb=1,lvl=40,nextQuests={1661},qgs={5491},races={1,3}}),
+[1455]={{27.4,12}}},isBreadcrumb=1,lvl=40,nextQuests={1661},qgs={6179},races={1,3}}),
 q(1649,{c={2},coords={
 [1453]={{50.5,47.5}}},lvl=20,qss={6776},races={1,3},sourceQuests={1793,1794}}),
 q(1650,{c={2},coords={
