@@ -317,9 +317,8 @@ instanceroot(2981, {	-- Hyjal Summit
 			groups = {
 				i(280207),	-- Amalgamation Splitter
 				i(280212),	-- Band of Fallen Ambition
-				i(279026, {	-- Corrupted Chestguard of the Harbinger
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(280205),	-- Cloak of Wild Majesty
+				i(279026),	-- Corrupted Chestguard of the Harbinger
 				i(279025, {	-- Corrupted Chestguard of the Sentinel
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
@@ -329,6 +328,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				}),
 				i(278481),	-- Final Bloom Spaulders
 				i(279482),	-- Mantle of Malignant Ascension
+				i(280210),	-- Ritualforged Breastplate
 				i(278477, {	-- Sorlandris, Branch of a Thousand Shapes
 					timeline = { TIMELINE.CREATED_1_60_1 },
 				}),
