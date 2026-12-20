@@ -320,14 +320,11 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(280212),	-- Band of Fallen Ambition
 				i(280205),	-- Cloak of Wild Majesty
 				i(279026),	-- Corrupted Chestguard of the Harbinger
-				i(279025, {	-- Corrupted Chestguard of the Sentinel
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(279025),	-- Corrupted Chestguard of the Sentinel
 				i(279024),	-- Corrupted Chestguard of the Warden
-				i(280213, {	-- Darkened Apotheosis Signet
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(280213),	-- Darkened Apotheosis Signet
 				i(278481),	-- Final Bloom Spaulders
+				i(278495),	-- King's Covenant
 				i(279482),	-- Mantle of Malignant Ascension
 				i(280210),	-- Ritualforged Breastplate
 				i(278477, {	-- Sorlandris, Branch of a Thousand Shapes
