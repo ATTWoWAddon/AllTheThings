@@ -690,7 +690,8 @@ local OtherCharacterCompletedQuests = setmetatable({}, {
 	__index = function(t,key)
 		local charquests
 		for _,character in next,ATTCharacterData do
-			charquests = character.Quests
+			-- the Warband Cache only counts when the player chose to count it
+			charquests = not (character.isWarbandCache and character.ignored) and character.Quests
 			if charquests and charquests[key] then
 				t[key] = true
 				return true
@@ -700,6 +701,8 @@ local OtherCharacterCompletedQuests = setmetatable({}, {
 		-- app.PrintDebug("AnyCharacterCompletedQuests=false",key)
 	end
 })
+-- the Warband Cache can change which quests other 'characters' have completed
+app.WipeOtherCharacterCompletedQuests = function() wipe(OtherCharacterCompletedQuests) end
 local IsPartySyncActive = false;
 local CollectibleAsQuest = function(t)
 	-- consolidated representation of whether a Thing can be collectible via QuestID
