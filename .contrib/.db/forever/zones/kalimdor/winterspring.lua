@@ -284,6 +284,15 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				races = ALLIANCE_ONLY,
 				lvl = 52,
 			}),
+			q(97266, {	-- First One's Free
+				qg = 266861,	-- Nelanna Keeneye <Quartermaster>
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					i(277519),	-- Nelanna's Enchanted Jewel
+				},
+			}),
 			q(4806, {	-- Frostmaul E'ko
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari

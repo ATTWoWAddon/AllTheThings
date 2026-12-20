@@ -69,30 +69,40 @@ do
 	-- RecipeDB => [RecipeID][ReagentID]=ReagentCount
 	-- local RecipeReagentDB = setmetatable({}, app.MetaTable.AutoTable)
 	-- TODO: probably have parser generate CraftedItemDB for simpler use
-	local function GetFirstCraftingOutputRecipe(thing)
-		local itemID = type(thing) == "table" and thing.itemID or tonumber(thing)
-		if not itemID then end
-
+	-- Reading all of the ReagentsDB for every scanned group takes milliseconds per group, so it is read once per scan
+	-- into these lookups: CraftedItemRecipes[itemID] = recipeID, RecipeReagents[recipeID][reagentID] = count
+	local CraftedItemRecipes, RecipeReagents
+	local function BuildRecipeLookups()
+		CraftedItemRecipes, RecipeReagents = {}, {}
+		local itemID, reagents
 		for reagent,recipes in pairs(app.ReagentsDB) do
 			for recipeID,info in pairs(recipes) do
-				if info[1] == itemID then
-					-- TODO: some potential to prioritize recipes known by the current character
-					return recipeID
+				itemID = info[1]
+				-- TODO: some potential to prioritize recipes known by the current character
+				if itemID and not CraftedItemRecipes[itemID] then
+					CraftedItemRecipes[itemID] = recipeID
 				end
+				reagents = RecipeReagents[recipeID]
+				if not reagents then
+					reagents = {}
+					RecipeReagents[recipeID] = reagents
+				end
+				reagents[reagent] = info[2]
 			end
 		end
 	end
+	local function GetFirstCraftingOutputRecipe(thing)
+		local itemID = type(thing) == "table" and thing.itemID or tonumber(thing)
+		if not itemID then return end
+
+		if not CraftedItemRecipes then BuildRecipeLookups() end
+		return CraftedItemRecipes[itemID]
+	end
 	-- TODO: probably have parser generate RecipeDB for simpler use
+	local EmptyReagents = {}
 	local function GetRecipeReagents(findRecipeID)
-		local recipeInfo = {}
-		for reagent,recipes in pairs(app.ReagentsDB) do
-			for recipeID,info in pairs(recipes) do
-				if recipeID == findRecipeID then
-					recipeInfo[reagent] = info[2]
-				end
-			end
-		end
-		return recipeInfo
+		if not RecipeReagents then BuildRecipeLookups() end
+		return RecipeReagents[findRecipeID] or EmptyReagents
 	end
 
 	local function AddGroupRecipe(o, Collector)
@@ -263,6 +273,8 @@ do
 		if not Collector:CheckStatusForScan() then return end
 
 		Collector:UpdateStatus()
+		-- the ReagentsDB may have changed since the last scan (/att harvest-reagents)
+		CraftedItemRecipes, RecipeReagents = nil, nil
 		wipe(Collector.InfoGroup.g)
 		local runner = Collector.Runner
 		runner.Run(StartUpdating, Collector)

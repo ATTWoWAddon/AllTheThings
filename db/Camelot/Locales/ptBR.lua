@@ -1689,7 +1689,12 @@ localize(ObjectNames, {
 	[19602] = "Plano de Engenharia da Empreendimentos S.A.",
 	[19603] = "Documentos da Empreendimentos S.A.",
 	[19861] = "Diário de Henrig Monocelha",
+	[19868] = "Destroços de Carro-foguete",
 	[19869] = "Destroços de Carro-foguete",
+	[19870] = "Destroços de Carro-foguete",
+	[19871] = "Destroços de Carro-foguete",
+	[19872] = "Destroços de Carro-foguete",
+	[19873] = "Destroços de Carro-foguete",
 	[19877] = "Armário de Velinde",
 	[19901] = "Círculo de Encarceramento",
 	[19904] = "Rapé de Mok'Morokk",
@@ -2228,6 +2233,7 @@ localize(ObjectNames, {
 	[423898] = "Livro Misterioso",
 	[423899] = "Pergaminhos",
 	[423900] = "Livro Encharcado",
+	[423901] = "Livro",
 	[424002] = "Caixote de Suprimentos de Kurzen",
 	[424005] = "Lixo de Bolso",
 	[424006] = "Algibeira Enrolada às Pressas",
@@ -2442,6 +2448,5 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[3] = "Saldo Battle.net",
-	[7] = "Posto Comercial",
 })
 do phases[key].name = value; end

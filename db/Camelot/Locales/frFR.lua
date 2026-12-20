@@ -1701,7 +1701,12 @@ localize(ObjectNames, {
 	[19602] = "Plans d'ingénieur de la KapitalRisk.",
 	[19603] = "Documents de la KapitalRisk.",
 	[19861] = "Journal d'Henrig Lonebrow",
+	[19868] = "Décombres de chariot explosif",
 	[19869] = "Décombres de chariot explosif",
+	[19870] = "Décombres de chariot explosif",
+	[19871] = "Décombres de chariot explosif",
+	[19872] = "Décombres de chariot explosif",
+	[19873] = "Décombres de chariot explosif",
 	[19877] = "Placard de Velinde",
 	[19901] = "Cercle d'emprisonnement",
 	[19904] = "Tabac de Mok'Morokk",
@@ -2300,6 +2305,7 @@ localize(ObjectNames, {
 	[423898] = "Livre mystérieux",
 	[423899] = "Parchemins",
 	[423900] = "Livre détrempé",
+	[423901] = "Livre",
 	[424002] = "Caisse de fournitures de Kurzen",
 	[424005] = "Litière de poche",
 	[424006] = "Besace roulée à la hâte",
@@ -2545,6 +2551,5 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[3] = "Porte-monnaie Battle.net",
-	[7] = "Comptoir",
 })
 do phases[key].name = value; end

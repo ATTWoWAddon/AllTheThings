@@ -441,16 +441,24 @@ local AttachTypicalSearchResults = function() end;
 	local npcModifiers = {"Alive","Spawned","Layer"}
 	local modifiers = {"SocialProgress"}
 	if fixture.app.SpawnGUIDsObfuscated then
-		-- Older profiles can retain overrides for the NPC settings hidden on Forever and retail 12.1.7+.
+		-- Forever and retail 12.1.7+ keep the NPC spawn settings as Debug-only types (to check in game whether
+		-- Blizzard reverts the obfuscation); older profiles can retain overrides for them.
 		local types = fixture:Types()
 		for _,key in ipairs(npcModifiers) do
-			equal(types[key], nil, "Obfuscated GUIDs omit the " .. key .. " information type")
-			equal(controls[key], nil, "Obfuscated GUIDs hide the " .. key .. " checkbox")
-			settings:SetTooltipSetting(key, true)
+			check(types[key] ~= nil, "Obfuscated GUIDs keep the " .. key .. " information type")
+			equal(types[key].text, "DEBUG: " .. fixture.app.L[key:upper()], "Obfuscated GUIDs label " .. key .. " as debug")
 		end
-		process(tooltip, npcGUID)
-		for _,key in ipairs(npcModifiers) do
-			equal(captured[fixture.app.L[key:upper()]], nil, "Obfuscated GUIDs suppress the " .. key .. " row")
+		if fixture.debug then
+			for _,key in ipairs(npcModifiers) do modifiers[#modifiers + 1] = key end
+		else
+			for _,key in ipairs(npcModifiers) do
+				equal(controls[key], nil, "Obfuscated GUIDs hide the " .. key .. " checkbox")
+				settings:SetTooltipSetting(key, true)
+			end
+			process(tooltip, npcGUID)
+			for _,key in ipairs(npcModifiers) do
+				equal(captured[fixture.app.L[key:upper()]], nil, "Obfuscated GUIDs suppress the " .. key .. " row")
+			end
 		end
 	else
 		for _,key in ipairs(npcModifiers) do modifiers[#modifiers + 1] = key end

@@ -71,8 +71,9 @@ local MaxCopyExceptions = {
 -- Optional (Track:BattlePetMaxCopies): a species is only 'saved' once the most copies the game allows are owned.
 -- It still counts as one collected Thing as soon as one copy is owned.
 local MAX_COPIES_SETTING = "Track:BattlePetMaxCopies"
+-- (Forever has no pet battles, so neither option applies there)
 local function IsTrackingMaxCopies()
-	return app.Settings:Get(MAX_COPIES_SETTING)
+	return not app.IsForever and app.Settings:Get(MAX_COPIES_SETTING)
 end
 -- Returns the owned count and the copy limit of the species
 local function GetOwnedAndLimit(speciesID)
@@ -85,7 +86,7 @@ end
 local MAX_PROGRESSION_SETTING = "Track:BattlePetMaxProgression"
 local MAX_PET_LEVEL, RARE_QUALITY = 25, 4
 local function IsTrackingMaxProgression()
-	return C_PetJournal_GetPetStats and app.Settings:Get(MAX_PROGRESSION_SETTING)
+	return not app.IsForever and C_PetJournal_GetPetStats and app.Settings:Get(MAX_PROGRESSION_SETTING)
 end
 local function IsTrackingCopiesOrProgression()
 	return IsTrackingMaxCopies() or IsTrackingMaxProgression()

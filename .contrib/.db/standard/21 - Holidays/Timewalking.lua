@@ -6917,7 +6917,17 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 				},
 				isWeekly = true,
 				lvl = 80,
-				groups = { i(250116) },	-- Cache of Quel'Thalas Treasures
+				groups = {
+					i(250116, {	-- Cache of Quel'Thalas Treasures
+						timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
+					}),
+					i(274714, {	-- Cache of Amani Treasures
+						timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
+					}),
+					i(288232, {	-- Cache of Worldcore Treasures
+						timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+					}),
+				},
 			}),
 			q(93852, {	-- Lost Iridescent Flightstone
 				qs = 262918,	-- Lost Iridescent Flightstone (QS!)

@@ -330,7 +330,6 @@ q(8299),	-- Cut Arathor Supply Lines	 CLASSIC:Cut Arathor Supply Lines	 TBC:Cut 
 q(8301),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(8303),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(8305),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(8411),	-- [DEPRECATED] Mastering the Elements	 CLASSIC:Mastering the Elements	 TBC:Mastering the Elements	 WOTLK:Mastering the Elements	 CATA:	 MOP:
 q(8444),	-- <NYI> <TXT> gossip shade of ambermoon	 CLASSIC:<NYI> <TXT> gossip shade of ambermoon	 TBC:<NYI> <TXT> gossip shade of ambermoon	 WOTLK:<NYI> <TXT> gossip shade of ambermoon	 CATA:	 MOP:
 q(8445),	-- <NYI> <TXT> gossip shade of ambermoon	 CLASSIC:<NYI> <TXT> gossip shade of ambermoon	 TBC:<NYI> <TXT> gossip shade of ambermoon	 WOTLK:<NYI> <TXT> gossip shade of ambermoon	 CATA:	 MOP:
 q(8446),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
@@ -675,7 +674,6 @@ q(79719),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79731),	-- CLASSIC:The Troll Scroll	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79905),	-- CLASSIC:A Taste of Knowledge	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79942),	-- TBC:	 WOTLK:	 CATA:	 MOP:
-q(79953),	-- CLASSIC:A Ludite's Guide to Caring for Your Demonic Pet	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(79961),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79973),	-- TBC:	 WOTLK:	 CATA:	 MOP:
 q(79977),	-- TBC:	 WOTLK:	 CATA:	 MOP:
@@ -1472,7 +1470,6 @@ q(96920),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97078),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97235),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97252),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(97266),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97268),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97269),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(97272),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:

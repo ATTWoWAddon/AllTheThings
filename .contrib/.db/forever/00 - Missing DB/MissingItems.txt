@@ -1171,7 +1171,6 @@ i(5259),	-- Monster - Bow, Red
 i(5260),	-- Monster - Bow, Brown
 i(5261),	-- Monster - Bow, Gray
 i(5262),	-- Monster - Bow, Dark Brown
-i(5263),	-- Pocket Lint
 i(5264),	-- Complimentary Beer Token
 i(5265),	-- Watered-down Beer
 i(5268),	-- Cracked Silithid Shell
@@ -5269,7 +5268,6 @@ i(215458),	-- Enclosed Message
 i(215459),	-- Enclosed Message
 i(215460),	-- Enclosed Message
 i(215468),	-- Orders from the Grand Crusader
-i(215824),	-- A Luddite's Guide to Caring for Your Demonic Pet
 i(216491),	-- Shipment of Stranglethorn Lumber
 i(216492),	-- Whistle of the Mottled Raptor
 i(216523),	-- Rusted Cage Key
@@ -6833,7 +6831,6 @@ i(277490),	-- Scroll of the Saber
 i(277503),	-- Scroll of Imbue Spellbreak
 i(277504),	-- Scroll of Wit
 i(277518),	-- Last Week's Ration
-i(277519),	-- Nelanna's Enchanted Jewel
 i(277555),	-- Monster - Shield, Skyborne (Gray)
 i(277648),	-- Stormwind Library Card
 i(277649),	-- Undercity Library Card

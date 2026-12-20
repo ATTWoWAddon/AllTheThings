@@ -1927,8 +1927,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			}),
 			q(1661, {	-- The Tome of Nobility
 				sourceQuests = {
-					4485,	-- The Tome of Nobility (Stormwind City)
-					4486,	-- The Tome of Nobility (Ironforge)
+					4485,	-- The Tome of Nobility (Tiza Battleforge)
+					4486,	-- The Tome of Nobility (Brandur Ironhammer)
 				},
 				qg = 6171,	-- Duthorian Rall
 				coord = { 50.5, 47.5, MAP.STORMWIND_CITY },
@@ -1939,7 +1939,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 					mount(13819),	-- Summon Warhorse
 				},
 			}),
-			q(4486, {	-- The Tome of Nobility (Ironforge)
+			q(4486, {	-- The Tome of Nobility (Brandur Ironhammer)
 				qg = 5149,	-- Brandur Ironhammer <Paladin Trainer>
 				coord = { 23.6, 6.6, MAP.IRONFORGE },
 				races = ALLIANCE_PALADINS,
@@ -1947,9 +1947,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				isBreadcrumb = true,
 				lvl = 40,
 			}),
-			q(4485, {	-- The Tome of Nobility (Stormwind City)
-				qg = 5491,	-- Arthur the Faithful <Paladin Trainer>
-				coord = { 49.6, 49.9, MAP.STORMWIND_CITY },
+			q(4485, {	-- The Tome of Nobility (Tiza Battleforge)
+				qg = 6179,	-- Tiza Battleforge
+				coord = { 27.4, 12.0, MAP.IRONFORGE },
 				races = ALLIANCE_PALADINS,
 				classes = { PALADIN },
 				isBreadcrumb = true,

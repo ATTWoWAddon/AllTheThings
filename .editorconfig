@@ -265,6 +265,20 @@ tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
 
+# RFC 4180 section 2 uses CRLF between CSV records and treats spaces as field data.
+# https://www.rfc-editor.org/rfc/rfc4180.html#section-2
+# RFC 7111 section 5.1 recommends UTF-8 when text/csv omits the charset.
+# https://www.rfc-editor.org/rfc/rfc7111.html#section-5.1
+# ATT also omits the BOM and ends the last record with CRLF.
+[*.csv]
+charset = utf-8
+end_of_line = crlf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = false
+insert_final_newline = true
+
 # Path-specific formats and compatibility exceptions.
 
 [/{AllTheThings.lua,lib/**.lua,src/**.lua}]

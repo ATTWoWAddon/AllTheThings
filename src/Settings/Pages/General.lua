@@ -339,7 +339,7 @@ for _,group in ipairs(Groups) do
 				local cb = CreateTrackingCheckbox(thing);
 				cb:SetPoint("TOPLEFT", content, "TOPLEFT", TRACK_X, y);
 				if thing.isTransmog then CreateTransmogExtras(cb); end
-				if thing.isBattlePets then CreateBattlePetExtras(cb); end
+				if thing.isBattlePets and not app.IsForever then CreateBattlePetExtras(cb); end
 				if thing.extras then
 					for _,extra in ipairs(thing.extras) do
 						if extra then

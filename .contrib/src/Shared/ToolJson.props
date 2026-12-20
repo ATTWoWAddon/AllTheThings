@@ -16,7 +16,7 @@
   </ItemGroup>
   <ItemGroup Condition="'$(AttJsonLegacyApiOnly)' != 'true' And '$(AttJsonBackend)' == 'SystemTextJson'">
     <Compile Include="$(MSBuildThisFileDirectory)..\Json\SystemTextJsonBackend.cs" Link="Shared\SystemTextJsonBackend.cs" />
-    <PackageReference Include="System.Text.Json" Version="[10.0.15]" Condition="$([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)')) == '.NETFramework'" />
+    <PackageReference Include="System.Text.Json" Version="[10.0.16]" Condition="$([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)')) == '.NETFramework'" />
   </ItemGroup>
   <PropertyGroup Condition="'$(AttJsonLegacyApiOnly)' != 'true' And '$(AttJsonBackend)' == 'NewtonsoftJson'">
     <DefineConstants>$(DefineConstants);ATT_USE_NEWTONSOFTJSON</DefineConstants>

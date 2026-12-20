@@ -439,6 +439,10 @@ localize(ObjectNames, {
 	[19015] = "Lágrima de Elune cubierta de hollín",
 	[19599] = "Tesoro de El Cubil del Espolón",
 	[19869] = "Escombros de coche cohete",
+	[19870] = "Escombros de coche cohete",
+	[19871] = "Escombros de coche cohete",
+	[19872] = "Escombros de coche cohete",
+	[19873] = "Escombros de coche cohete",
 	[19904] = "Barril de tabaco de Mok'Morokk",
 	[20985] = "Porquería blanda",
 	[21015] = "Huellas de pezuñas",
@@ -561,11 +565,9 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[2] = "Removido del juego",
-	[7] = "Puesto de venta",
 })
 do phases[key].name = value; end
 for key,value in pairs({
 	[2] = "|cFFFF0000Esto ha sido removido del juego.|r",
-	[7] = "|cFFAAFFAAEste artículo está disponible en el puesto de venta|r",
 })
 do phases[key].description = value; end

@@ -232,6 +232,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 				providers = {
 					{ "i", 268485 },	-- Victorious Stormarion Pinnacle Cache (Pre-Season)
 					{ "i", 260979 },	-- Victorious Stormarion Cache
+					{ "i", 279526 },	-- Victorious Stormarion Pinnacle Cache (Season 2)
 				},
 				timeline = { ADDED_12_0_1_SEASONSTART },
 				groups = {

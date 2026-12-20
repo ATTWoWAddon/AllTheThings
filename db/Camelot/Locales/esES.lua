@@ -1766,7 +1766,12 @@ localize(ObjectNames, {
 	[19602] = "Planos de ingeniería de Ventura y Cía.",
 	[19603] = "Documentos de Ventura y Cía.",
 	[19861] = "Diario de Henrig Soliceja",
+	[19868] = "Restos del coche cohete",
 	[19869] = "Restos del coche cohete",
+	[19870] = "Restos del coche cohete",
+	[19871] = "Restos del coche cohete",
+	[19872] = "Restos del coche cohete",
+	[19873] = "Restos del coche cohete",
 	[19877] = "Armario de Velinde",
 	[19901] = "Círculo de Encarcelamiento",
 	[19904] = "Barril de tabaco Mok'Morokk",
@@ -2359,6 +2364,7 @@ localize(ObjectNames, {
 	[423898] = "Libro misterioso",
 	[423899] = "Pergaminos",
 	[423900] = "Libro empapado",
+	[423901] = "Libro",
 	[424002] = "Cajón de suministros Kurzen",
 	[424005] = "Basura de bolsillo",
 	[424006] = "Cartera enrollada a toda prisa",
@@ -2573,7 +2579,6 @@ for key,value in pairs({
 	[3] = "Dinero Real",
 	[4] = "PvP Elite/Gladiador",
 	[5] = "No aprendible",
-	[7] = "Puesto comercial",
 })
 do phases[key].name = value; end
 for key,value in pairs({
@@ -2582,7 +2587,6 @@ for key,value in pairs({
 	[3] = "|cFFAAFFAAEsta cosa está bloqueada detrás de un muro de pago que requiere saldo de Battle.net o dinero real.|r",
 	[4] = "|cFFFFAAAAEsto ya no se puede comprar ni desbloquear como transfiguración a menos que tengas el título PvP requerido, la calificación PvP requerida o estés en el porcentaje superior de esa temporada.|r",
 	[5] = "|cFFFFAAAAEsto no se puede recolectar, aprender ni usar para transfiguración de forma permanente.|r",
-	[7] = "|cFFAAFFAAEste artículo está disponible en el puesto comercial.|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({

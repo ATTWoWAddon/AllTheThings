@@ -1785,12 +1785,23 @@ local InformationTypes = {
 		end,
 	}),
 };
-if not app.SpawnGUIDsObfuscated then
+do
 	-- Only displayed in NPC Tooltips that are alive and exist in the world.
-	-- Forever and retail 12.1.7+ obfuscate the spawn time and layer in NPC GUIDs, so these are hidden there.
-	tinsert(InformationTypes, CreateInformationType("Alive", { text = L.ALIVE, priority = 0, IsStandaloneProperty = false }));
-	tinsert(InformationTypes, CreateInformationType("Spawned", { text = L.SPAWNED, priority = 0, IsStandaloneProperty = false }));
-	tinsert(InformationTypes, CreateInformationType("Layer", { text = L.LAYER, priority = 1, IsStandaloneProperty = false }));
+	-- Forever and retail 12.1.7+ obfuscate the spawn time and layer in NPC GUIDs, so there these are Debug-only
+	-- (shown while debugging, to check in game whether Blizzard ever reverts it).
+	local obfuscated = app.SpawnGUIDsObfuscated;
+	local function SpawnInfoType(key, text, priority)
+		return CreateInformationType(key, {
+			text = obfuscated and ("DEBUG: " .. text) or text,
+			priority = priority,
+			IsStandaloneProperty = false,
+			SettingsGroup = obfuscated and "Debug" or nil,
+			HideCheckBox = obfuscated and not app.Debugging or nil,
+		});
+	end
+	tinsert(InformationTypes, SpawnInfoType("Alive", L.ALIVE, 0));
+	tinsert(InformationTypes, SpawnInfoType("Spawned", L.SPAWNED, 0));
+	tinsert(InformationTypes, SpawnInfoType("Layer", L.LAYER, 1));
 end
 if app.GameBuildVersion >= 70000 then
 	tinsert(InformationTypes, CreateInformationType("artifactID", { text = L.ARTIFACT_ID }));

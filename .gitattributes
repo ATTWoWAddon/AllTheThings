@@ -1,6 +1,9 @@
 # Repository-wide text and line-ending defaults
 * text=auto
 
+# Preserve CSV source bytes and field whitespace.
+*.csv -text whitespace=cr-at-eol,-blank-at-eol
+
 # Windows batch and shell scripts
 *.bat text eol=crlf
 *.sh text eol=lf

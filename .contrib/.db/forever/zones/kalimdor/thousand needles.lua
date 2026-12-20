@@ -563,7 +563,17 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					objective(1, {	-- 0/30 Rocket Car Parts
 						providers = {
 							{ "i", 5798 },	-- Rocket Car Parts
+							{ "o", 19868 },	-- Rocket Car Rubble
 							{ "o", 19869 },	-- Rocket Car Rubble
+							{ "o", 19870 },	-- Rocket Car Rubble
+							{ "o", 19871 },	-- Rocket Car Rubble
+							{ "o", 19872 },	-- Rocket Car Rubble
+							{ "o", 19873 },	-- Rocket Car Rubble
+						},
+						coords = {
+							{ 83.1, 64.7, MAP.THOUSAND_NEEDLES },
+							{ 83.6, 56.2, MAP.THOUSAND_NEEDLES },
+							{ 85.9, 59.6, MAP.THOUSAND_NEEDLES },
 						},
 					}),
 				},
@@ -940,6 +950,8 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_SHAMANS,
 				classes = { SHAMAN },
+				lockCriteria = { 1, "questID", 79366 },	-- Heed My Call
+				isBreadcrumb = true,
 				-- TODO: Wowhead Forever lists "Requires level 100" (changed from 30), yet Data for Azeroth shows Forever players completing it (seen Nov 27, 2026). Find out when Bath'rah offers it.
 			}),
 			q(1191, {	-- Zamek's Distraction

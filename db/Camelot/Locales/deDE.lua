@@ -1690,7 +1690,12 @@ localize(ObjectNames, {
 	[19602] = "Konstruktionspläne der Venture Co.",
 	[19603] = "Dokumente der Venture Co.",
 	[19861] = "Henrik Lonebrows Tagebuch",
+	[19868] = "Raketenwagentrümmer",
 	[19869] = "Raketenwagentrümmer",
+	[19870] = "Raketenwagentrümmer",
+	[19871] = "Raketenwagentrümmer",
+	[19872] = "Raketenwagentrümmer",
+	[19873] = "Raketenwagentrümmer",
 	[19877] = "Velindes Spind",
 	[19901] = "Kreis der Gefangenschaft",
 	[19904] = "Mok’Morokks Schnupftabak",
@@ -2291,6 +2296,7 @@ localize(ObjectNames, {
 	[423898] = "Mysteriöses Buch",
 	[423899] = "Schriftrollen",
 	[423900] = "Durchnässtes Buch",
+	[423901] = "Buch",
 	[424002] = "Kurzens Vorratskiste",
 	[424005] = "Taschenmüll",
 	[424006] = "Hastig eingerollter Beutel",
@@ -2533,6 +2539,5 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[3] = "Battle.net-Guthaben",
-	[7] = "Handelsposten",
 })
 do phases[key].name = value; end

@@ -4,6 +4,7 @@
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_LANDFALL, {
 	n(KRASARANG_WILDS_CAMPAIGN, {
+		description = "The campaign begins in front of Shrine of Seven Stars/Shrine of Two Moons in Vale of Eternal Blossoms.\n\nThe campaign is very segmented and whenever the questline abandones you around the world, you will find the continuation in Domination Point/Lion's Landing when it is available.",
 		aqd = {
 			icon = 464076,
 		},
@@ -766,6 +767,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32380, {	-- The Best Around
+						description = "Do not ignore the first objective - you are required to buy the portal reagents from Proveditor Grantley and use the portal!",
 						sourceQuests = { 32109 },	-- Lion's Landing
 						qg = 67940,	-- Admiral Taylor
 						coord = { 89.5, 32.5, KRASARANG_WILDS },
@@ -1601,7 +1603,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 							i(92802),	-- Legacy of the Korune (QI!)
 							i(92803),	-- Sealed Korune Artifact (QI!)
 						},
-					}),q(32368, {	-- Memory Wine
+					}),
+					q(32368, {	-- Memory Wine
 						sourceQuests = { 32448 },	-- Ties with the Past
 						qg = 68287,	-- Baine Bloodhoof
 						coord = { 60.3, 55.2, KUN_LAI_SUMMIT },
@@ -1829,6 +1832,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32327, {	-- The Darnassus Mission
+						description = "Be aware that ANY abilities will decloak you. Your destination is the burrow under Cenarion Enclave, accessed at coords 38.9, 33.1.",
 						sourceQuests = { 32326 },	-- Insertion
 						qg = 68077,	-- Fanlyr Silverthorn
 						coord = { 40.0, 50.4, TELDRASSIL },
@@ -1837,7 +1841,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						sourceQuests = { 32391 },	-- The Ruins of Korune
 						qg = 68337,	-- Ishi
 						coord = { 32.9, 26.3, KUN_LAI_SUMMIT },
-					}),q(32320, {	-- The Horde Is Family
+					}),
+					q(32320, {	-- The Horde Is Family
 						sourceQuests = { 32319 },	-- Find Thrall!
 						qg = 68025,	-- Thrall
 						coords = {
@@ -1997,7 +2002,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						qg = 67880,	-- Blood Guard Gro'tash
 						coord = { 9.0, 51.3, KRASARANG_WILDS },
 						isDaily = true,
-					}),q(32448, {	-- Ties with the Past
+					}),
+					q(32448, {	-- Ties with the Past
 						sourceQuests = { 32363 },	-- The Kun-Lai Expedition
 						qg = 68287,	-- Baine Bloodhoof
 						coord = { 60.3, 55.2, KUN_LAI_SUMMIT },
@@ -2268,6 +2274,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						i(122202, {	-- Music Roll: High Seas
 							cost = { { "i", 91877, 500 } },	-- 500x Domination Point Commission
 							timeline = { ADDED_6_1_0 },
+						}),
+						i(92431, {	-- Portal Reagents: Stormwind
+							cost = { { "i", 91877, 5 } },	-- 5x Domination Point Commission
 						}),
 						i(92532, {	-- Rodent Crate
 							description = "Using the Rodent Crate will spawn 5-7 Sumprush Rodents in the surrounding area. Any players may engage in battle with these wild pets, not just the user of the item.|r",

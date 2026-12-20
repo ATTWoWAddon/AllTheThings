@@ -113,7 +113,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
-				-- TODO: One of 98897/98898 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 40, 49 },
 			}),
 			q(98898, {	-- Darkspear Islands Clash [Level 40]
@@ -121,6 +120,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				cost = { { "i", 274895, 3 } },	-- Darkspear Islands Mark of Honor
 				races = ALLIANCE_ONLY,
+				repeatable = true,
 				lvl = { 40, 49 },
 			}),
 			q(98899, {	-- Darkspear Islands Clash [Level 50]
