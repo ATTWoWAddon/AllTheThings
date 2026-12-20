@@ -61,6 +61,7 @@ local sections = {
 		{ type = "check", key = "CompletedBy", text = L.COMPLETED_BY_CHECKBOX, tooltip = L.COMPLETED_BY_CHECKBOX_TOOLTIP, requires = ENABLED },
 		{ type = "check", key = "KnownBy", text = L.KNOWN_BY_CHECKBOX, tooltip = L.KNOWN_BY_CHECKBOX_TOOLTIP, requires = ENABLED },
 		{ type = "check", key = "UsefulFor", text = L.USEFUL_FOR_CHECKBOX, tooltip = L.USEFUL_FOR_CHECKBOX_TOOLTIP, requires = ENABLED },
+		app.IsForever and { type = "check", key = "Show:CharacterRegion", text = L.SHOW_CHARACTER_REGION_CHECKBOX, tooltip = L.SHOW_CHARACTER_REGION_CHECKBOX_TOOLTIP },
 		{ type = "check", key = "GroupByRealm", advanced = true, text = L.GROUP_BY_REALM_CHECKBOX, tooltip = L.GROUP_BY_REALM_CHECKBOX_TOOLTIP.."\n\n"..L.CHARACTER_LIST_GROUPING_DESC, indent = 1, requires = ENABLED, requiresAny = CHARACTERS },
 		{ type = "check", key = "GroupByFaction", advanced = true, text = L.GROUP_BY_FACTION_CHECKBOX, tooltip = L.GROUP_BY_FACTION_CHECKBOX_TOOLTIP.."\n\n"..L.CHARACTER_LIST_GROUPING_DESC, indent = 1, requires = ENABLED, requiresAny = CHARACTERS },
 	} },
@@ -79,11 +80,13 @@ local WRAPPED = { wrap = true };
 local CONTAINED_SAMPLES, SHOWN_SAMPLES = 8, 4;
 
 local function AddCharacters(preview, kind)
-	local name = UnitName("player") or UNKNOWN;
+	local name = GetUnitName("player") or UNKNOWN;
 	local byRealm, byFaction = settings:GetTooltipSetting("GroupByRealm"), settings:GetTooltipSetting("GroupByFaction");
 	if byRealm or byFaction then
 		local realm = byRealm and GetRealmName() or nil;
-		if realm == "" then realm = UNKNOWN; end	-- Forever has no realm names
+		if realm == "" then
+			realm = app.IsForever and app.GetCharacterPartitionLabel(app.CurrentCharacter) or UNKNOWN;
+		end
 		local faction = byFaction and select(2, UnitFactionGroup("player")) or nil;
 		preview:AddLine(kind:format(""), nil, LABEL);
 		preview:AddLine((realm and faction and (realm .. ", " .. faction) or realm or faction or UNKNOWN) .. " (1)", nil, INDENTED);

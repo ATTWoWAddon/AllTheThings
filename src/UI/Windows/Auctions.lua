@@ -359,14 +359,14 @@ end
 if QueryAuctionItems and PlaceAuctionBid and GetAuctionItemInfo and GetNumAuctionItems then
 	-- Classic Auction House: search by name (not exact, so random-suffix variants match), keep only this itemID,
 	-- page through the results, buy by list index.
-	local CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, UnitName
-		= CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, UnitName;
+	local CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, GetUnitName
+		= CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, GetUnitName;
 	local PAGE_SIZE = NUM_AUCTION_ITEMS_PER_PAGE or 50;
 	local MAX_PAGES = 20;
 	-- Returns the buyout of the auction at index if it is an active, buyout-able auction of itemID that isn't ours
 	local function GetBuyout(index, itemID)
 		local _, _, _, _, _, _, _, _, _, buyoutPrice, _, _, _, owner, _, saleStatus, id = GetAuctionItemInfo("list", index);
-		if id == itemID and saleStatus == 0 and buyoutPrice and buyoutPrice > 0 and (not owner or owner ~= UnitName("player")) then
+		if id == itemID and saleStatus == 0 and buyoutPrice and buyoutPrice > 0 and (not owner or owner ~= GetUnitName("player")) then
 			return buyoutPrice;
 		end
 	end

@@ -286,40 +286,7 @@ local knownBy = {};
 ---@field factionID integer? # Horde or Alliance faction ID used for the localized group label.
 ---@field ignored boolean? # Excludes the character from tooltip lists.
 
---- Shortens local or realm-grouped character names while preserving colors and quantities.
----@param character ATTCharacterIdentity? # Saved UI text and actual realm to format; nil yields "???".
----@param realmName string # Exact local realm name returned by GetRealmName.
----@param normalizedRealmName string # Normalized local realm name returned by GetNormalizedRealmName.
----@param stripRealm boolean? # Also remove a remote saved realm when it is already shown by a group heading.
----@return string displayName # Saved UI text with the matching realm suffix omitted, retaining colors and quantities.
-local function GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm)
-	if not character then return "???"; end
-	local text = character.text or "???";
-	local realm = character.realm;
-	if stripRealm and realm ~= realmName and realm ~= normalizedRealmName then
-		realmName, normalizedRealmName = realm, realm;
-	end
-	if not realm then return text; end
-	if realm ~= "" and realm ~= realmName and realm ~= normalizedRealmName then return text; end
-	local ending = text:match(" %(x%d+%)$") or "";
-	local display = text:sub(1, #text - #ending);
-	if display:sub(-2) == "|r" then
-		display = display:sub(1, -3);
-		ending = "|r" .. ending;
-	end
-	-- Realmless clients (WoW Forever) save names as "Name-"; drop the empty realm suffix.
-	if realm == "" then
-		if display:sub(-1) == "-" then return display:sub(1, -2) .. ending; end
-		return text;
-	end
-	-- Compare suffixes literally so spaces and realm punctuation retain their meaning.
-	local suffix = "-" .. realmName;
-	if display:sub(-#suffix) ~= suffix then suffix = "-" .. normalizedRealmName; end
-	if suffix ~= "-" and display:sub(-#suffix) == suffix then
-		return display:sub(1, -#suffix - 1) .. ending;
-	end
-	return text;
-end
+local GetCharacterDisplayName = app.GetCharacterDisplayName;
 --- Return the localized faction label for a character.
 ---@param character ATTTooltipCharacter # Character record whose faction is displayed.
 ---@return string factionName # Localized Horde or Alliance label, or Unknown when no faction is saved.
@@ -328,24 +295,14 @@ local function GetCharacterFactionName(character)
 	if character.factionID == Enum.FlightPathFaction.Alliance then return FACTION_ALLIANCE; end
 	return UNKNOWN;
 end
---- Return the saved realm label or Unknown.
----@param character ATTTooltipCharacter # Character record whose realm is displayed.
----@return string realmName # Saved realm, or Unknown when it is missing.
-local function GetCharacterRealmName(character)
-	local realm = character.realm;
-	return realm and realm ~= "" and realm or UNKNOWN;
-end
 --- Compare characters by enabled realm and faction groups, then by plain name.
 ---@param a ATTTooltipCharacter # First character record.
 ---@param b ATTTooltipCharacter # Second character record.
----@param groupByRealm boolean # Whether to group characters by realm.
+---@param labels table<ATTTooltipCharacter, string>? # Visible realm or ruleset headings for this list.
 ---@param groupByFaction boolean # Whether to group characters by faction.
 ---@return boolean precedes # Whether the first character sorts before the second.
-local function SortCharactersForGrouping(a, b, groupByRealm, groupByFaction)
-	if groupByRealm then
-		local realmA, realmB = GetCharacterRealmName(a), GetCharacterRealmName(b);
-		if realmA ~= realmB then return realmA < realmB; end
-	end
+local function SortCharactersForGrouping(a, b, labels, groupByFaction)
+	if labels and labels[a] ~= labels[b] then return labels[a] < labels[b]; end
 	if groupByFaction then
 		local factionA, factionB = GetCharacterFactionName(a), GetCharacterFactionName(b);
 		if factionA ~= factionB then return factionA < factionB; end
@@ -368,13 +325,24 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 		local groupByRealm = settings:GetTooltipSetting("GroupByRealm");
 		local groupByFaction = settings:GetTooltipSetting("GroupByFaction");
 		if groupByRealm or groupByFaction then
+			-- Compute the visible heading once per row and reuse it for sorting and grouping.
+			local labels;
+			if groupByRealm then
+				labels = {};
+				local hidden = app.IsForever and realmName == "";
+				for _,character in ipairs(knownBy) do
+					local label = character.realm;
+					if hidden then label = app.GetCharacterPartitionLabel(character); end
+					labels[character] = label and label ~= "" and label or UNKNOWN;
+				end
+			end
 			app.Sort(knownBy,
 				--- Apply the current grouping settings when sorting character records.
 				---@param a ATTTooltipCharacter # First character record.
 				---@param b ATTTooltipCharacter # Second character record.
 				---@return boolean precedes # Whether the first character sorts before the second.
 				function(a, b)
-					return SortCharactersForGrouping(a, b, groupByRealm, groupByFaction);
+					return SortCharactersForGrouping(a, b, labels, groupByFaction);
 				end);
 			local names, realm, faction, titleAdded = {}, nil, nil, nil;
 			--- Append the current group header and names, then clear its name buffer.
@@ -396,13 +364,13 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 						tooltipInfo[#tooltipInfo+1] = { left = kind:format(""), r = 1, g = 0.82, b = 0 }
 						titleAdded = true;
 					end
-					local characterRealm = groupByRealm and GetCharacterRealmName(character) or nil;
+					local characterRealm = labels and labels[character];
 					local characterFaction = groupByFaction and GetCharacterFactionName(character) or nil;
 					if characterRealm ~= realm or characterFaction ~= faction then
 						FlushGroup();
 						realm, faction = characterRealm, characterFaction;
 					end
-					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, groupByRealm));
+					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, groupByRealm and realmName ~= ""));
 				end
 			end
 			FlushGroup();

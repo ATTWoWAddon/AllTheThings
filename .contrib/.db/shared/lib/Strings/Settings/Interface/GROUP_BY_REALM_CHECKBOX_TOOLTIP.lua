@@ -1,3 +1,23 @@
+-- #if FOREVER
+createLocalizationString({
+	readable = "Group characters by ruleset (PvE, PvP, RP-PvE, RP-PvP or Hardcore). Showing regions splits each group by region.",
+	constant = "GROUP_BY_REALM_CHECKBOX_TOOLTIP",
+	export = true,
+	text = {
+		en = "Group characters by ruleset (PvE, PvP, RP-PvE, RP-PvP or Hardcore). Showing regions splits each group by region.",
+		de = "Gruppiert Charaktere nach Regelwerk (PvE, PvP, RP-PvE, RP-PvP oder Hardcore). Bei aktivierter Regionsanzeige werden die Gruppen zusätzlich nach Region getrennt.",	-- TODO: verify it.
+		es = "Agrupa a los personajes por conjunto de reglas (PvE, PvP, RP-PvE, RP-PvP o Hardcore). Si muestras las regiones, cada grupo se divide por región.",	-- TODO: verify it.
+		mx = "Agrupa a los personajes por conjunto de reglas (PvE, PvP, RP-PvE, RP-PvP o Hardcore). Si muestras las regiones, cada grupo se divide por región.",	-- TODO: verify it.
+		fr = "Regroupe les personnages par ensemble de règles (PvE, PvP, RP-PvE, RP-PvP ou Hardcore). Si vous affichez les régions, chaque groupe est subdivisé par région.",	-- TODO: verify it.
+		it = "Raggruppa i personaggi per set di regole (PvE, PvP, RP-PvE, RP-PvP o Hardcore). Se mostri le regioni, ogni gruppo viene suddiviso per regione.",	-- TODO: verify it.
+		ko = "캐릭터를 규칙별로 묶습니다(PvE, PvP, RP-PvE, RP-PvP, Hardcore). 지역을 표시하면 각 그룹이 지역별로 나뉩니다.",	-- TODO: verify it.
+		pt = "Agrupa os personagens por conjunto de regras (PvE, PvP, RP-PvE, RP-PvP ou Hardcore). Ao exibir as regiões, cada grupo é dividido por região.",	-- TODO: verify it.
+		ru = "Группировать персонажей по набору правил (PvE, PvP, RP-PvE, RP-PvP или Hardcore). При отображении регионов каждая группа дополнительно разделяется по регионам.",	-- TODO: verify it.
+		cn = "按游戏规则（PvE、PvP、RP-PvE、RP-PvP 或 Hardcore）分组角色。开启地区显示后，同一规则下的角色会按地区分开列出。",	-- TODO: verify it.
+		tw = "依遊戲規則（PvE、PvP、RP-PvE、RP-PvP 或 Hardcore）將角色分組。開啟地區顯示後，同一規則下的角色會依地區分開列出。",	-- TODO: verify it.
+	},
+})
+-- #else
 createLocalizationString({
 	readable = "Group character lists in Known By, Completed By, Owned By, and Useful For tooltip information by realm. This option can be used together with Group Characters by Faction.",
 	constant = "GROUP_BY_REALM_CHECKBOX_TOOLTIP",
@@ -16,3 +36,4 @@ createLocalizationString({
 		tw = "將指標提示中「已知」、「已完成」、「已擁有」和「適用角色」的角色列表依伺服器分組。此選項可與「依陣營分組角色」同時啟用。",
 	},
 })
+-- #endif
