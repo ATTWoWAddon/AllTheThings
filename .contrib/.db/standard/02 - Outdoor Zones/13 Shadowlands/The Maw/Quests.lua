@@ -562,7 +562,25 @@ maproot(SHADOWLANDS, THE_MAW, {
 				coord = { 22.1, 48.0, THE_MAW },
 				groups = {
 					objective(1, {	-- 0/8 Ebon Runeblade
-						provider = { "i", 184511 },	-- Ebon Runeblade
+						providers = {
+							{ "i", 184511 },	-- Ebon Runeblade
+							{ "o", 364904 },	-- Ebon Runeblade
+							{ "o", 364905 },	-- Ebon Runeblade
+							{ "o", 364903 },	-- Ebon Runeblade
+							{ "o", 364901 },	-- Ebon Runeblade
+						},
+						coords = {
+							{ 17.8, 50.4, THE_MAW },
+							{ 18.4, 48.4, THE_MAW },
+							{ 18.9, 57.4, THE_MAW },
+							{ 19.6, 47.9, THE_MAW },
+							{ 20.2, 54.4, THE_MAW },
+							{ 20.3, 56.2, THE_MAW },
+							{ 20.9, 45.7, THE_MAW },
+							{ 21.4, 42.3, THE_MAW },
+							{ 21.6, 44.4, THE_MAW },
+							{ 21.7, 55.0, THE_MAW },
+						},
 					}),
 				},
 			}),
@@ -599,7 +617,20 @@ maproot(SHADOWLANDS, THE_MAW, {
 				coord = { 47.2, 82.7, THE_MAW },
 				groups = {
 					objective(1, {	-- 0/15 Stygic Ore
-						provider = { "i", 184585 },	-- Stygic Ore
+						providers = {
+							{ "i", 184585 },	-- Stygic Ore
+							{ "o", 364995 },	-- Stygic Ore Vein
+						},
+						coords = {
+							{ 46.0, 82.1, THE_MAW },
+							{ 47.2, 82.4, THE_MAW },
+							{ 47.3, 80.4, THE_MAW },
+							{ 47.4, 79.4, THE_MAW },
+							{ 47.9, 84.5, THE_MAW },
+							{ 48.4, 79.4, THE_MAW },
+							{ 48.6, 82.4, THE_MAW },
+							{ 49.0, 81.2, THE_MAW },
+						},
 					}),
 				},
 			}),
@@ -763,7 +794,23 @@ maproot(SHADOWLANDS, THE_MAW, {
 				coord = { 46.4, 62.3, THE_MAW },
 				groups = {
 					objective(1, {	-- 0/18 Torn Journal Page
-						provider = { "i", 184579 },	-- Torn Journal Page
+						providers = {
+							{ "i", 184579 },	-- Torn Journal Page
+							{ "o", 364991 },	-- Torn Pages
+							{ "o", 364992 },	-- Torn Page
+						},
+						coords = {
+							{ 45.2, 75.9, THE_MAW },
+							{ 45.8, 64.2, THE_MAW },
+							{ 46.4, 67.4, THE_MAW },
+							{ 47.0, 62.6, THE_MAW },
+							{ 48.4, 66.3, THE_MAW },
+							{ 50.1, 73.4, THE_MAW },
+							{ 44.7, 69.2, THE_MAW },
+							{ 44.8, 65.5, THE_MAW },
+							{ 45.5, 76.9, THE_MAW },
+							{ 45.7, 71.3, THE_MAW },
+						},
 					}),
 				},
 			}),

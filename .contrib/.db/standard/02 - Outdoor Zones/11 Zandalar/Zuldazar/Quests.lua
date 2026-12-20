@@ -400,7 +400,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 						cr = 128712,	-- Tidemistress Nazesh
 					}),
 					objective(2, {	-- 0/1 Stone Fragment
-						provider = { "i", 157554 },	-- Stone Fragment
+						providers = {
+							{ "i", 157554 },	-- Stone Fragment
+							{ "o", 289519 },	-- Fractured Azerite
+						},
+						coord = { 76.6, 61.4, ZULDAZAR },
 					}),
 					i(159151),	-- Tidemistress Greatcloak
 					i(158440),	-- Rastari Waistplate
@@ -2625,7 +2629,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Direhorn Saddle
-						provider = { "i", 168325 },	-- Direhorn Saddle
+						providers = {
+							{ "i", 168325 },	-- Direhorn Saddle
+							{ "o", 326127 },	-- Direhorn Saddle
+						},
+						coord = { 66.9, 42.4, ZULDAZAR },
 					}),
 				},
 			}),
@@ -2756,10 +2764,18 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 70.2, 65.0, ZULDAZAR },
 				groups = {
 					objective(1, {	-- 0/1 Amphibious Lab Enclosure
-						provider = { "i", 156865 },	-- Amphibious Lab Enclosure
+						providers = {
+							{ "i", 156865 },	-- Amphibious Lab Enclosure
+							{ "o", 278231 },	-- Amphibious Lab Enclosure
+						},
+						coord = { 71.7, 64.1, ZULDAZAR },
 					}),
 					objective(2, {	-- 0/1 Hatchling's First Alchemy Stone
-						provider = { "i", 156866 },	-- Hatchling's First Alchemy Stone
+						providers = {
+							{ "i", 156866 },	-- Hatchling's First Alchemy Stone
+							{ "o", 278233 },	-- Hatchling's First Alchemy Stone
+						},
+						coord = { 73.2, 67.2, ZULDAZAR },
 					}),
 					objective(3, {	-- 0/1 Spitzy
 						provider = { "i", 156869 },	-- Spitzy
@@ -2961,7 +2977,10 @@ maproot(ZANDALAR, ZULDAZAR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 The Bloodied Glaive of Vol'jin
-						provider = { "i", 164944 },	-- The Bloodied Glaive of Vol'jin
+						providers = {
+							{ "i", 164944 },	-- The Bloodied Glaive of Vol'jin
+							{ "o", 309488 },	-- The Bloodied Glaive of Vol'jin
+						},
 					}),
 				},
 			}),

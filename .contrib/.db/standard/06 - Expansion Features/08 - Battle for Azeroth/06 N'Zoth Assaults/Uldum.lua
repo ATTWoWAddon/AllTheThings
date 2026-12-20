@@ -629,7 +629,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							lvl = 120,
 							groups = {
 								objective(1, {	-- 0/6 Amathet Artifact
-									provider = { "i", 174450 },	-- Amathet Artifact
+									providers = {
+										{ "i", 174450 },	-- Amathet Artifact
+										{ "o", 340653 },	-- Amathet Artifact
+										{ "o", 340650 },	-- Amathet Artifact
+										{ "o", 340652 },	-- Amathet Artifact
+									},
+									coords = {
+										{ 71.8, 61.8, NZOTH_ASSAULT_ULDUM },
+										{ 72.4, 60.7, NZOTH_ASSAULT_ULDUM },
+										{ 72.9, 59.3, NZOTH_ASSAULT_ULDUM },
+										{ 72.9, 62.8, NZOTH_ASSAULT_ULDUM },
+										{ 73.4, 61.6, NZOTH_ASSAULT_ULDUM },
+										{ 73.8, 60.4, NZOTH_ASSAULT_ULDUM },
+										{ 74.1, 63.2, NZOTH_ASSAULT_ULDUM },
+										{ 74.9, 61.8, NZOTH_ASSAULT_ULDUM },
+										{ 75.1, 59.9, NZOTH_ASSAULT_ULDUM },
+									},
 								}),
 							},
 						}),
@@ -846,7 +862,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							lvl = 120,
 							groups = {
 								objective(1, {	-- 0/6 Titan Artifact
-									provider = { "i", 168043 },	-- Titan Artifact
+									providers = {
+										{ "i", 168043 },	-- Titan Artifact
+										{ "o", 325618 },	-- Titan Artifact
+										{ "o", 325620 },	-- Titan Artifact
+										{ "o", 325619 },	-- Titan Artifact
+									},
+									coords = {
+										{ 63.0, 28.8, NZOTH_ASSAULT_ULDUM },
+										{ 63.0, 30.3, NZOTH_ASSAULT_ULDUM },
+										{ 63.1, 25.3, NZOTH_ASSAULT_ULDUM },
+										{ 63.1, 32.0, NZOTH_ASSAULT_ULDUM },
+										{ 64.2, 33.7, NZOTH_ASSAULT_ULDUM },
+										{ 64.3, 25.9, NZOTH_ASSAULT_ULDUM },
+										{ 64.8, 28.4, NZOTH_ASSAULT_ULDUM },
+										{ 65.0, 24.8, NZOTH_ASSAULT_ULDUM },
+										{ 65.0, 27.3, NZOTH_ASSAULT_ULDUM },
+										{ 65.8, 34.5, NZOTH_ASSAULT_ULDUM },
+									},
 								}),
 							},
 						}),
@@ -1239,7 +1272,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 									coord = { 22.4, 64.2, NZOTH_ASSAULT_ULDUM },
 								}),
 								objective(3, {	-- 0/1 Fire Bomb
-									provider = { "i", 174325 },	-- Fire Bomb
+									providers = {
+										{ "i", 174325 },	-- Fire Bomb
+										{ "o", 342260 },	-- Crate of Fire Bombs
+										{ "o", 340079 },	-- Crate of Fire Bombs
+									},
+									coords = {
+										{ 18.8, 63.2, NZOTH_ASSAULT_ULDUM },
+										{ 19.8, 65.0, NZOTH_ASSAULT_ULDUM },
+										{ 19.9, 60.7, NZOTH_ASSAULT_ULDUM },
+										{ 21.3, 61.6, NZOTH_ASSAULT_ULDUM },
+										{ 21.7, 64.4, NZOTH_ASSAULT_ULDUM },
+										{ 23.4, 65.4, NZOTH_ASSAULT_ULDUM },
+										{ 23.8, 59.1, NZOTH_ASSAULT_ULDUM },
+										{ 24.4, 55.3, NZOTH_ASSAULT_ULDUM },
+										{ 24.4, 65.2, NZOTH_ASSAULT_ULDUM },
+										{ 24.5, 60.7, NZOTH_ASSAULT_ULDUM },
+									},
 								}),
 							},
 						}),
@@ -1305,7 +1354,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							coord = { 42.4, 55.9, NZOTH_ASSAULT_ULDUM },
 							groups = {
 								objective(1, {	-- 0/6 Fuel Canister
-									provider = { "i", 173366 },	-- Fuel Canister
+									providers = {
+										{ "i", 173366 },	-- Fuel Canister
+										{ "o", 338853 },	-- Fuel Canister
+									},
+									coords = {
+										{ 43.1, 57.8, NZOTH_ASSAULT_ULDUM },
+										{ 43.3, 59.0, NZOTH_ASSAULT_ULDUM },
+										{ 43.4, 54.8, NZOTH_ASSAULT_ULDUM },
+										{ 43.8, 61.4, NZOTH_ASSAULT_ULDUM },
+										{ 44.3, 58.3, NZOTH_ASSAULT_ULDUM },
+										{ 45.4, 54.8, NZOTH_ASSAULT_ULDUM },
+										{ 45.7, 59.4, NZOTH_ASSAULT_ULDUM },
+										{ 46.4, 57.9, NZOTH_ASSAULT_ULDUM },
+										{ 47.9, 53.8, NZOTH_ASSAULT_ULDUM },
+									},
 								}),
 							},
 						}),
@@ -1811,7 +1874,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						DisablePartySync = true,
 						groups = {
 							objective(1, {	-- 0/8 Zan-tien Generator Part
-								provider = { "i", 175003 },	-- Zan-tien Generator Part
+								providers = {
+									{ "i", 175003 },	-- Zan-tien Generator Part
+									{ "o", 343624 },	-- Zan-tien Generator Part
+									{ "o", 343625 },	-- Zan-tien Generator Part
+								},
 							}),
 						},
 					}),
@@ -1841,7 +1908,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						DisablePartySync = true,
 						groups = {
 							objective(1, {	-- 0/1 Solar Emanator
-								provider = { "i", 174996 },	-- Solar Emanator
+								providers = {
+									{ "i", 174996 },	-- Solar Emanator
+									{ "o", 343607 },	-- Solar Emanator
+								},
+								coord = { 61.7, 29.9, NZOTH_ASSAULT_ULDUM },
 							}),
 						},
 					}),

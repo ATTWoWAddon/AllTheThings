@@ -602,7 +602,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							coord = { 43.8, 71.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
 								objective(1, {	-- 0/10 Mogu Armament
-									provider = { "i", 174747 },	-- Mogu Armament
+									providers = {
+										{ "i", 174747 },	-- Mogu Armament
+										{ "o", 341805 },	-- Mogu Weapon
+										{ "o", 341804 },	-- Mogu Weapon
+										{ "o", 341803 },	-- Mogu Weapon
+									},
+									coords = {
+										{ 8.4, 36.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 10.4, 41.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 10.5, 28.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 10.9, 36.3, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 14.9, 32.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 16.0, 42.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 18.0, 37.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 18.9, 43.5, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 20.6, 28.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 22.8, 39.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
 								}),
 							},
 						}),
@@ -1174,7 +1191,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							coord = { 38.4, 75.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
 								objective(1, {	-- 0/3 Golden Lotus Supplies
-									provider = { "i", 174763 },	-- Golden Lotus Supplies
+									providers = {
+										{ "i", 174763 },	-- Golden Lotus Supplies
+										{ "o", 341469 },	-- Ambered Coffer
+										{ "o", 339465 },	-- Ambered Cache
+										{ "o", 339464 },	-- Ambered Cache
+										{ "o", 339468 },	-- Ambered Cache
+										{ "o", 339467 },	-- Ambered Cache
+										{ "o", 339466 },	-- Ambered Cache
+									},
+									coords = {
+										{ 21.4, 62.6, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 15.9, 19.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 17.4, 26.3, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 19.0, 13.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 21.0, 14.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 21.8, 23.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 21.9, 28.1, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 25.4, 28.2, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 26.4, 11.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+										{ 27.0, 18.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
+									},
 								}),
 							},
 						}),

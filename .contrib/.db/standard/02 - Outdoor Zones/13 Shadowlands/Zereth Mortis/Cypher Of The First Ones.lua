@@ -147,7 +147,26 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 36.7, 37.7, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/30 Orb Fragment
-							provider = { "i", 187615 },	-- Orb Fragment
+							providers = {
+								{ "i", 187615 },	-- Orb Fragment
+								{ "o", 375178 },	-- Orb Fragments
+								{ "o", 375180 },	-- Orb Fragments
+								{ "o", 375179 },	-- Orb Fragments
+								{ "o", 370514 },	-- Orb Fragments
+								{ "o", 370515 },	-- Orb Fragments
+								{ "o", 370177 },	-- Orb Fragments
+							},
+							coords = {
+								{ 37.9, 33.6, ZERETH_MORTIS },
+								{ 38.4, 40.7, ZERETH_MORTIS },
+								{ 39.1, 38.4, ZERETH_MORTIS },
+								{ 40.6, 36.1, ZERETH_MORTIS },
+								{ 36.8, 37.7, ZERETH_MORTIS },
+								{ 37.3, 35.2, ZERETH_MORTIS },
+								{ 39.0, 34.0, ZERETH_MORTIS },
+								{ 39.0, 37.4, ZERETH_MORTIS },
+								{ 40.9, 38.5, ZERETH_MORTIS },
+							},
 						}),
 					},
 				}),
@@ -271,7 +290,24 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 60.5, 70.1, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/8 Automa Internals
-							provider = { "i", 187131 },	-- Automa Internals
+							providers = {
+								{ "i", 187131 },	-- Automa Internals
+								{ "o", 370353 },	-- Abandoned Automa
+								{ "o", 370352 },	-- Abandoned Automa
+								{ "o", 370082 },	-- Abandoned Automa
+							},
+							coords = {
+								{ 58.9, 75.4, ZERETH_MORTIS },
+								{ 62.6, 68.1, ZERETH_MORTIS },
+								{ 63.9, 71.7, ZERETH_MORTIS },
+								{ 60.4, 74.8, ZERETH_MORTIS },
+								{ 61.2, 70.3, ZERETH_MORTIS },
+								{ 61.9, 72.9, ZERETH_MORTIS },
+								{ 63.2, 69.3, ZERETH_MORTIS },
+								{ 60.0, 75.8, ZERETH_MORTIS },
+								{ 62.0, 74.5, ZERETH_MORTIS },
+								{ 62.9, 73.4, ZERETH_MORTIS },
+							},
 						}),
 					},
 				}),
@@ -288,7 +324,11 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 							coord = { 60.2, 72.2, ZERETH_MORTIS },
 						}),
 						objective(3, {	-- 0/1 Eternal Water
-							provider = { "i", 187925 },	-- Eternal Water
+							providers = {
+								{ "i", 187925 },	-- Eternal Water
+								{ "o", 373440 },	-- Eternal Water
+							},
+							coord = { 60.1, 72.3, ZERETH_MORTIS },
 						}),
 					},
 				}),

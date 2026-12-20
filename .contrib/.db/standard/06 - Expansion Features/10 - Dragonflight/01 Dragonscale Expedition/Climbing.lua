@@ -51,7 +51,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							provider = { "n", 186920 },	-- Handhold
 						}),
 						objective(3, {	-- 0/1 Clinging Gustbloom Sample
-							provider = { "i", 191138 },	-- Clinging Gustbloom Sample
+							providers = {
+								{ "i", 191138 },	-- Clinging Gustbloom Sample
+								{ "o", 376244 },	-- Clinging Gustbloom
+							},
+							coord = { 63.3, 49.8, THE_WAKING_SHORES },
 						}),
 						ach(16624),	-- Which Knot Was It Again?
 					},

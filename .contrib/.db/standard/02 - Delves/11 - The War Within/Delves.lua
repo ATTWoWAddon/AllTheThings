@@ -2043,7 +2043,11 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			isMonthly = true,	-- closest we have to 'seasonal' right now
 			groups = {
 				objective(3, {	-- 0/1 Cracked Keystone
-					provider = { "i", 242919 },	-- Cracked Keystone
+					providers = {
+						{ "i", 242919 },	-- Cracked Keystone
+						{ "o", 464761 },	-- Bountiful Heavy Trunk
+						{ "o", 464729 },	-- Bountiful Heavy Trunk
+					},
 				}),
 			},
 		}),
@@ -2295,7 +2299,13 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		q(82709, {	-- Delves: Percussive Archaeology
 			groups = {
 				objective(1, {	-- 0/30 Khaz Algar Archaeological Fragments
-					provider = { "i", 224146 },	-- Khaz Algar Archaeological Fragments
+					providers = {
+						{ "i", 224146 },	-- Khaz Algar Archaeological Fragments
+						{ "o", 416265 },	-- Pilfered Trunk
+						{ "o", 451831 },	-- Pilfered Trunk
+						{ "o", 413563 },	-- Heavy Trunk
+						{ "o", 464761 },	-- Bountiful Heavy Trunk
+					},
 				}),
 			},
 		}),

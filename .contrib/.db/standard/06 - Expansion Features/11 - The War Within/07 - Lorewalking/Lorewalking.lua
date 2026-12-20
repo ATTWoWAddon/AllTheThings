@@ -651,7 +651,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 									coord = { 60.8, 63.8, THALDRASZUS },
 								}),
 								objective(6, {	-- 0/1 Letter from Valunei
-									provider = { "i", 208826 },	-- Letter from Valunei
+									providers = {
+										{ "i", 208826 },	-- Letter from Valunei
+										{ "o", 414068 },	-- Sealed Letter
+									},
+									coord = { 60.8, 63.7, THALDRASZUS },
 								}),
 								i(282709),	-- Lorewalker's Notes: Keeper Tyr
 							},

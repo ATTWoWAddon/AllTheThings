@@ -1195,7 +1195,11 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Strange Ritual Mask
-						provider = { "i", 178574 },	-- Strange Ritual Mask
+						providers = {
+							{ "i", 178574 },	-- Strange Ritual Mask
+							{ "o", 354985 },	-- Challenger's Cache
+							{ "o", 355295 },	-- Dusty Cache of Ancient Treasure
+						},
 					}),
 				},
 			}),
@@ -1336,7 +1340,11 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Golden Death Mask
-						provider = { "i", 178582 },	-- Golden Death Mask
+						providers = {
+							{ "i", 178582 },	-- Golden Death Mask
+							{ "o", 354985 },	-- Challenger's Cache
+							{ "o", 355295 },	-- Dusty Cache of Ancient Treasure
+						},
 					}),
 				},
 			}),

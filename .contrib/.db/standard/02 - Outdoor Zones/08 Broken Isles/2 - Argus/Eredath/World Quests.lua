@@ -76,13 +76,25 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 		q(48097, {	-- Gatekeeper's Review: Cunning
 			groups = {
 				objective(1, {	-- 0/1 Fragment of Acuity
-					provider = { "i", 151126 },	-- Fragment of Acuity
+					providers = {
+						{ "i", 151126 },	-- Fragment of Acuity
+						{ "o", 276395 },	-- Cache of Acuity
+						{ "o", 271668 },	-- Cache of Acuity
+					},
 				}),
 				objective(2, {	-- 0/1 Fragment of Wit
-					provider = { "i", 151127 },	-- Fragment of Wit
+					providers = {
+						{ "i", 151127 },	-- Fragment of Wit
+						{ "o", 276396 },	-- Cache of Wit
+						{ "o", 271669 },	-- Cache of Wit
+					},
 				}),
 				objective(3, {	-- 0/1 Fragment of Guile
-					provider = { "i", 151128 },	-- Fragment of Guile
+					providers = {
+						{ "i", 151128 },	-- Fragment of Guile
+						{ "o", 276397 },	-- Cache of Guile
+						{ "o", 271670 },	-- Cache of Guile
+					},
 				}),
 			},
 		}),

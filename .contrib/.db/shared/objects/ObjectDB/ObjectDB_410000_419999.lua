@@ -1581,6 +1581,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "元素淤泥堆",
 		},
 	},
+[413563] = {
+		readable = "Heavy Trunk",
+		text = {
+			en = "Heavy Trunk",
+		},
+	},
 [413590] = {
 		readable = "Bountiful Coffer",
 		model = 5869301,
@@ -2925,6 +2931,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Таинственные формулы",
 			-- TODO: cn = "",
 			-- TODO: tw = "",
+		},
+	},
+[416265] = {
+		readable = "Pilfered Trunk",
+		text = {
+			en = "Pilfered Trunk",
 		},
 	},
 [416310] = {

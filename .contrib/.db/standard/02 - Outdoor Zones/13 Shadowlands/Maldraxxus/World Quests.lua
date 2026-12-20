@@ -38,7 +38,11 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 						provider = { "i", 182048 },	-- Crushed Bones
 					}),
 					objective(5, {	-- 0/1 Bones of Defeated Enemies
-						provider = { "i", 182049 },	-- Bones of Defeated Enemies
+						providers = {
+							{ "i", 182049 },	-- Bones of Defeated Enemies
+							{ "o", 356879 },	-- Crafter's Crate
+						},
+						coord = { 50.3, 53.2, MALDRAXXUS },
 					}),
 					r(338199, {u=TRAINING}),	-- Brutal Oil
 					r(338200, {u=TRAINING}),	-- Crushed Bones

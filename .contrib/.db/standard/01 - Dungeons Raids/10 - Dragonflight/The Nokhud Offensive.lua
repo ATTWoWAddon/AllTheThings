@@ -54,10 +54,18 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					coord = { 31.4, 71.0, OHNAHRAN_PLAINS },	-- Follows you
 					groups = {
 						objective(1, {	-- 0/1 Sarantuya the Ever-True
-							provider = { "i", 200115 },	-- Sarantuya the Ever-True
+							providers = {
+								{ "i", 200115 },	-- Sarantuya the Ever-True
+								{ "o", 381966 },	-- Challenger's Cache
+								{ "o", 385357 },	-- Ancestors' Treasure Trove
+							},
 						}),
 						objective(2, {	-- 0/1 Batubar the Relentless
-							provider = { "i", 200100 },	-- Batubar the Relentless
+							providers = {
+								{ "i", 200100 },	-- Batubar the Relentless
+								{ "o", 381966 },	-- Challenger's Cache
+								{ "o", 385357 },	-- Ancestors' Treasure Trove
+							},
 						}),
 						objective(3, {	-- 0/1 Place Teera's Bow
 							provider = { "o", 377538 },	-- Teera's Bow

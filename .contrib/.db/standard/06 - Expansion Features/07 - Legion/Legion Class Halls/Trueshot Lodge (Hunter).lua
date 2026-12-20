@@ -505,7 +505,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								provider = { "n", 110075 },	-- Campfire
 							}),
 							objective(5, {	-- 0/1 Wood
-								provider = { "i", 137609 },	-- Wood
+								providers = {
+									{ "i", 137609 },	-- Wood
+									{ "o", 251615 },	-- Dying Tree
+									{ "o", 251969 },	-- Dying Tree
+								},
+								coords = {
+									{ 35.5, 40.6, HIGHMOUNTAIN },
+									{ 35.8, 37.7, HIGHMOUNTAIN },
+									{ 36.7, 36.4, HIGHMOUNTAIN },
+									{ 37.0, 38.6, HIGHMOUNTAIN },
+									{ 37.1, 37.6, HIGHMOUNTAIN },
+								},
 							}),
 							objective(6, {	-- 0/1 Raw Meat
 								provider = { "i", 137612 },	-- Raw Meat

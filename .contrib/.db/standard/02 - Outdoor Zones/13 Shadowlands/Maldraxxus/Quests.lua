@@ -187,7 +187,11 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					coord = { 38.9, 65.1, MALDRAXXUS },
 					groups = {
 						objective(2, {	-- 0/1 Unfinished Blade
-							provider = { "i", 178662 },	-- Unfinished Blade
+							providers = {
+								{ "i", 178662 },	-- Unfinished Blade
+								{ "o", 351873 },	-- Unfinished Blade
+							},
+							coord = { 37.1, 68.5, MALDRAXXUS },
 						}),
 						i(175471),	-- Corpse-Stitcher's Cord
 						i(175470),	-- Cruel Executioner's Girdle
@@ -301,7 +305,17 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					coord = { 50.3, 67.7, MALDRAXXUS },
 					groups = {
 						objective(1, {	-- 0/3 Anima-charged Maldracite
-							provider = { "i", 174934 },	-- Anima-charged Maldracite
+							providers = {
+								{ "i", 174934 },	-- Anima-charged Maldracite
+								{ "o", 342099 },	-- Anima-charged Maldracite
+							},
+							coords = {
+								{ 61.4, 49.0, MALDRAXXUS },
+								{ 62.0, 52.0, MALDRAXXUS },
+								{ 63.3, 48.9, MALDRAXXUS },
+								{ 63.3, 52.7, MALDRAXXUS },
+								{ 64.4, 52.3, MALDRAXXUS },
+							},
 						}),
 					},
 				}),
@@ -322,7 +336,22 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					coord = { 50.3, 67.7, MALDRAXXUS },
 					groups = {
 						objective(1, {	-- 0/8 Maldracite Dust
-							provider = { "i", 178684 },	-- Maldracite Dust
+							providers = {
+								{ "i", 178684 },	-- Maldracite Dust
+								{ "o", 344765 },	-- Jar of Ground Maldracite
+							},
+							coords = {
+								{ 68.4, 51.7, MALDRAXXUS },
+								{ 69.8, 52.9, MALDRAXXUS },
+								{ 70.8, 47.7, MALDRAXXUS },
+								{ 71.1, 53.2, MALDRAXXUS },
+								{ 71.4, 49.8, MALDRAXXUS },
+								{ 72.0, 48.0, MALDRAXXUS },
+								{ 72.2, 55.3, MALDRAXXUS },
+								{ 72.5, 51.6, MALDRAXXUS },
+								{ 72.8, 53.2, MALDRAXXUS },
+								{ 73.2, 48.7, MALDRAXXUS },
+							},
 						}),
 					},
 				}),
@@ -1039,7 +1068,24 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 					coord = { 54.4, 48.6, MALDRAXXUS },
 					groups = {
 						objective(1, {	-- 0/12 Weapons of the Fallen
-							provider = { "i", 174324 },	-- Weapons of the Fallen
+							providers = {
+								{ "i", 174324 },	-- Weapons of the Fallen
+								{ "o", 349509 },	-- Discarded Weapon
+								{ "o", 340074 },	-- Discarded Weapon
+								{ "o", 340072 },	-- Discarded Weapon
+								{ "o", 340073 },	-- Discarded Weapon
+							},
+							coords = {
+								{ 48.2, 48.1, MALDRAXXUS },
+								{ 51.2, 45.4, MALDRAXXUS },
+								{ 51.4, 49.4, MALDRAXXUS },
+								{ 48.9, 45.0, MALDRAXXUS },
+								{ 49.9, 48.2, MALDRAXXUS },
+								{ 49.0, 49.3, MALDRAXXUS },
+								{ 50.8, 46.5, MALDRAXXUS },
+								{ 52.4, 48.0, MALDRAXXUS },
+								{ 51.1, 44.4, MALDRAXXUS },
+							},
 						}),
 					},
 				}),
@@ -1322,7 +1368,22 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 							provider = { "i", 174749 },	-- Bone Splinter
 						}),
 						objective(2, {	-- 0/10 Juicy Nibbler
-							provider = { "i", 174751 },	-- Juicy Nibbler
+							providers = {
+								{ "i", 174751 },	-- Juicy Nibbler
+								{ "o", 341455 },	-- Juicy Nibbler
+							},
+							coords = {
+								{ 42.9, 51.4, MALDRAXXUS },
+								{ 43.0, 48.7, MALDRAXXUS },
+								{ 43.0, 50.1, MALDRAXXUS },
+								{ 43.2, 52.4, MALDRAXXUS },
+								{ 44.1, 50.4, MALDRAXXUS },
+								{ 44.2, 52.5, MALDRAXXUS },
+								{ 44.2, 54.1, MALDRAXXUS },
+								{ 44.3, 48.4, MALDRAXXUS },
+								{ 44.3, 55.4, MALDRAXXUS },
+								{ 44.4, 46.0, MALDRAXXUS },
+							},
 						}),
 					},
 				}),
@@ -1339,7 +1400,22 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 							coord = { 42.4, 48.4, MALDRAXXUS },
 						}),
 						objective(2, {	-- 0/10 Juicy Nibbler
-							provider = { "i", 174751 },	-- Juicy Nibbler
+							providers = {
+								{ "i", 174751 },	-- Juicy Nibbler
+								{ "o", 341455 },	-- Juicy Nibbler
+							},
+							coords = {
+								{ 42.9, 51.4, MALDRAXXUS },
+								{ 43.0, 48.7, MALDRAXXUS },
+								{ 43.0, 50.1, MALDRAXXUS },
+								{ 43.2, 52.4, MALDRAXXUS },
+								{ 44.1, 50.4, MALDRAXXUS },
+								{ 44.2, 52.5, MALDRAXXUS },
+								{ 44.2, 54.1, MALDRAXXUS },
+								{ 44.3, 48.4, MALDRAXXUS },
+								{ 44.3, 55.4, MALDRAXXUS },
+								{ 44.4, 46.0, MALDRAXXUS },
+							},
 						}),
 						objective(3, {	-- 0/1 Bone Splinter
 							provider = { "i", 174749 },	-- Bone Splinter

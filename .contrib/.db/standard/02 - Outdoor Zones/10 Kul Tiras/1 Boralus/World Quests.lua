@@ -61,7 +61,22 @@ maproot(KUL_TIRAS, BORALUS, {
 						coord = { 21.4, 79.0, BORALUS },
 					}),
 					objective(2, {	-- 0/8 Cannonball
-						provider = { "i", 159926 },	-- Cannonball
+						providers = {
+							{ "i", 159926 },	-- Cannonball
+							{ "o", 288587 },	-- Cannonball
+						},
+						coords = {
+							{ 16.2, 89.0, BORALUS },
+							{ 16.3, 86.5, BORALUS },
+							{ 16.6, 90.0, BORALUS },
+							{ 16.8, 84.3, BORALUS },
+							{ 17.1, 87.7, BORALUS },
+							{ 17.5, 85.3, BORALUS },
+							{ 17.8, 89.6, BORALUS },
+							{ 18.2, 83.4, BORALUS },
+							{ 18.4, 87.0, BORALUS },
+							{ 19.1, 85.3, BORALUS },
+						},
 					}),
 				},
 			}),
@@ -74,7 +89,23 @@ maproot(KUL_TIRAS, BORALUS, {
 						coord = { 71.0, 49.4, TIRAGARDE_SOUND },
 					}),
 					objective(2, {	-- 0/8 Crawler Mine Parts
-						provider = { "i", 164742 },	-- Crawler Mine Parts
+						providers = {
+							{ "i", 164742 },	-- Crawler Mine Parts
+							{ "o", 311182 },	-- Crawler Mine Parts
+							{ "o", 307434 },	-- Crawler Mine Parts
+						},
+						coords = {
+							{ 21.8, 71.0, BORALUS },
+							{ 22.4, 73.4, BORALUS },
+							{ 22.4, 74.5, BORALUS },
+							{ 22.4, 76.8, BORALUS },
+							{ 23.7, 71.5, BORALUS },
+							{ 25.1, 63.4, BORALUS },
+							{ 25.1, 75.5, BORALUS },
+							{ 25.4, 70.3, BORALUS },
+							{ 25.6, 66.4, BORALUS },
+							{ 26.0, 73.6, BORALUS },
+						},
 					}),
 					objective(3, {	-- 0/1 Use remote mine controls
 						provider = { "o", 307424 },	-- Remote Mine Controls
@@ -126,7 +157,11 @@ maproot(KUL_TIRAS, BORALUS, {
 				lvl = 110,
 				groups = {
 					objective(1, {	-- 0/1 Bot Scrambler
-						provider = { "i", 165841 },	-- Bot Scrambler
+						providers = {
+							{ "i", 165841 },	-- Bot Scrambler
+							{ "o", 311822 },	-- Bot Scrambler
+							{ "o", 311583 },	-- Bot Scrambler
+						},
 					}),
 					objective(2, {	-- 0/4 Siege Shredders scrambled
 						provider = { "n", 144705 },	-- Siege Shredder
@@ -683,7 +718,13 @@ maproot(KUL_TIRAS, BORALUS, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/5 Kubiline
-						provider = { "i", 153702 },	-- Kubiline
+						providers = {
+							{ "i", 153702 },	-- Kubiline
+							{ "o", 322604 },	-- Precious Geode
+							{ "o", 322615 },	-- Precious Geode
+							{ "o", 322619 },	-- Precious Geode
+							{ "o", 281898 },	-- Dazar's Forgotten Chest
+						},
 					}),
 				},
 			}),

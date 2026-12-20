@@ -6185,6 +6185,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[405948] = {
+		readable = "Ancient Draenic Relic",
+		model = 1037393,
+		text = {
+			en = "Ancient Draenic Relic",
+		},
+	},
 [405958] = {
 		readable = "Sealed Kaldorei Scroll",
 		model = 1124091,

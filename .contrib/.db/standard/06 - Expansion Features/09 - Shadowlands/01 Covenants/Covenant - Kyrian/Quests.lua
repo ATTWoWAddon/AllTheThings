@@ -584,7 +584,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "n", 162679 },	-- Willowblossom
 				groups = {
 					objective(4, {	-- 0/1 Wreath of Night's Veil Flowers
-						provider = { "i", 174845 },	-- Wreath of Night's Veil Flowers
+						providers = {
+							{ "i", 174845 },	-- Wreath of Night's Veil Flowers
+							{ "o", 341814 },	-- Wreath of Night's Veil Flowers
+						},
 					}),
 					objective(5, {	-- 0/1 "Enrich" Lady Moonberry's Soap
 						provider = { "n", 165736 },	-- Lady Moonberry's Soap
@@ -617,16 +620,84 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 50.6, 52.1, REVENDRETH },
 				groups = {
 					objective(2, {	-- 0/1 Crimson Cravat
-						provider = { "i", 174336 },	-- Crimson Cravat
+						providers = {
+							{ "i", 174336 },	-- Crimson Cravat
+							{ "o", 340308 },	-- Garment Trunk
+						},
+						coords = {
+							{ 48.1, 52.6, REVENDRETH },
+							{ 49.5, 54.5, REVENDRETH },
+							{ 50.4, 48.8, REVENDRETH },
+							{ 52.1, 47.3, REVENDRETH },
+							{ 52.9, 43.3, REVENDRETH },
+							{ 53.0, 44.8, REVENDRETH },
+							{ 55.3, 43.7, REVENDRETH },
+						},
+						crs = {
+							161191,	-- Chalice Resident
+							161195,	-- Chalice Resident
+							161274,	-- District Aristocrat
+						},
 					}),
 					objective(3, {	-- 0/1 Iron Skull Belt Buckle
-						provider = { "i", 176052 },	-- Iron Skull Belt Buckle
+						providers = {
+							{ "i", 176052 },	-- Iron Skull Belt Buckle
+							{ "o", 340308 },	-- Garment Trunk
+						},
+						coords = {
+							{ 48.1, 52.6, REVENDRETH },
+							{ 49.5, 54.5, REVENDRETH },
+							{ 50.4, 48.8, REVENDRETH },
+							{ 52.1, 47.3, REVENDRETH },
+							{ 52.9, 43.3, REVENDRETH },
+							{ 53.0, 44.8, REVENDRETH },
+							{ 55.3, 43.7, REVENDRETH },
+						},
+						crs = {
+							161191,	-- Chalice Resident
+							161195,	-- Chalice Resident
+							161274,	-- District Aristocrat
+						},
 					}),
 					objective(4, {	-- 0/1 Pleated Cape
-						provider = { "i", 176053 },	-- Pleated Cape
+						providers = {
+							{ "i", 176053 },	-- Pleated Cape
+							{ "o", 340308 },	-- Garment Trunk
+						},
+						coords = {
+							{ 48.1, 52.6, REVENDRETH },
+							{ 49.5, 54.5, REVENDRETH },
+							{ 50.4, 48.8, REVENDRETH },
+							{ 52.1, 47.3, REVENDRETH },
+							{ 52.9, 43.3, REVENDRETH },
+							{ 53.0, 44.8, REVENDRETH },
+							{ 55.3, 43.7, REVENDRETH },
+						},
+						crs = {
+							161191,	-- Chalice Resident
+							161195,	-- Chalice Resident
+							161274,	-- District Aristocrat
+						},
 					}),
 					objective(5, {	-- 0/1 Thigh High Boots
-						provider = { "i", 176054 },	-- Thigh High Boots
+						providers = {
+							{ "i", 176054 },	-- Thigh High Boots
+							{ "o", 340308 },	-- Garment Trunk
+						},
+						coords = {
+							{ 48.1, 52.6, REVENDRETH },
+							{ 49.5, 54.5, REVENDRETH },
+							{ 50.4, 48.8, REVENDRETH },
+							{ 52.1, 47.3, REVENDRETH },
+							{ 52.9, 43.3, REVENDRETH },
+							{ 53.0, 44.8, REVENDRETH },
+							{ 55.3, 43.7, REVENDRETH },
+						},
+						crs = {
+							161191,	-- Chalice Resident
+							161195,	-- Chalice Resident
+							161274,	-- District Aristocrat
+						},
 					}),
 					objective(6, {	-- 0/1 Lace-Up Bracers
 						providers = {
@@ -696,7 +767,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						coord = { 45.2, 65.4, ARDENWEALD },
 					}),
 					objective(3, {	-- 0/1 Vessel of Ardenweald
-						provider = { "i", 175153 },	-- Vessel of Ardenweald
+						providers = {
+							{ "i", 175153 },	-- Vessel of Ardenweald
+							{ "o", 344608 },	-- Vessel of Ardenweald
+						},
+						coord = { 45.3, 65.6, ARDENWEALD },
 					}),
 				},
 			}),
@@ -711,13 +786,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 50.1, 20.6, BASTION },
 				groups = {
 					objective(1, {	-- 0/1 Soulsteel Clamps
-						provider = { "i", 173882 },	-- Soulsteel Clamps
+						providers = {
+							{ "i", 173882 },	-- Soulsteel Clamps
+							{ "o", 339352 },	-- Soulsteel Clamps
+						},
+						coord = { 51.1, 18.4, BASTION },
 					}),
 					objective(2, {	-- 0/1 Sparkling Driftglobe Core
-						provider = { "i", 173909 },	-- Sparkling Driftglobe Core
+						providers = {
+							{ "i", 173909 },	-- Sparkling Driftglobe Core
+							{ "o", 339436 },	-- Sparkling Driftglobe Core
+						},
+						coord = { 53.0, 18.2, BASTION },
 					}),
 					objective(3, {	-- 0/1 Gracepetal Incense Burner
-						provider = { "i", 173910 },	-- Gracepetal Incense Burner
+						providers = {
+							{ "i", 173910 },	-- Gracepetal Incense Burner
+							{ "o", 339461 },	-- Gracepetal Incense Burner
+						},
+						coord = { 49.9, 17.3, BASTION },
 					}),
 				},
 			}),
@@ -1321,7 +1408,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 31.0, 29.1, MALDRAXXUS },
 				groups = {
 					objective(1, {	-- 0/1 Fleshshaper's Heart
-						provider = { "i", 182334 },	-- Fleshshaper's Heart
+						providers = {
+							{ "i", 182334 },	-- Fleshshaper's Heart
+							{ "o", 357258 },	-- Fleshshaper's Heart
+						},
+						coord = { 30.9, 29.1, MALDRAXXUS },
 					}),
 				},
 			}),
@@ -1340,7 +1431,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						provider = { "n", 165122 },	-- Bramble Blockage
 					}),
 					objective(3, {	-- 0/1 Ripened Anima Seed
-						provider = { "i", 176446 },	-- Ripened Anima Seed
+						providers = {
+							{ "i", 176446 },	-- Ripened Anima Seed
+							{ "o", 348723 },	-- Ripened Anima Seed
+						},
 					}),
 				},
 			}),
@@ -1388,7 +1482,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						coord = { 40.0, 60.0, REVENDRETH },
 					}),
 					objective(2, {	-- 0/1 Seal of Contrition
-						provider = { "i", 174498 },	-- Seal of Contrition
+						providers = {
+							{ "i", 174498 },	-- Seal of Contrition
+							{ "o", 348930 },	-- Seal of Contrition
+						},
+						coord = { 39.8, 60.0, REVENDRETH },
 					}),
 				},
 			}),
@@ -1474,7 +1572,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						coord = { 78.2, 38.8, REVENDRETH },
 					}),
 					objective(7, {	-- 0/1 The Countess's Sinstone
-						provider = { "i", 174454 },	-- The Countess's Sinstone
+						providers = {
+							{ "i", 174454 },	-- The Countess's Sinstone
+							{ "o", 340640 },	-- The Countess's Sinstone
+						},
+						coord = { 78.4, 39.1, REVENDRETH },
 					}),
 					i(181286),	-- Halo of the Selfless
 				},

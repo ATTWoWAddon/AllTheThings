@@ -76,7 +76,11 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						cr = 249039,	-- Lurking Stormray
 					}),
 					objective(2, {	-- 0/6 Domanaar Snack Pack
-						provider = { "i", 248929 },	-- Domanaar Snack Pack
+						providers = {
+							{ "i", 248929 },	-- Domanaar Snack Pack
+							{ "o", 566083 },	-- Stormarion Supplies
+							{ "o", 567209 },	-- Stormarion Supplies
+						},
 					}),
 				},
 			}),
@@ -355,10 +359,45 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Bilge Rat Orders
-						provider = { "i", 153680 },	-- Bilge Rat Orders
+						providers = {
+							{ "i", 153680 },	-- Bilge Rat Orders
+							{ "o", 278308 },	-- Irontide Recruiting Poster
+						},
+						coords = {
+							{ 76.3, 83.7, TIRAGARDE_SOUND },
+							{ 76.5, 84.8, TIRAGARDE_SOUND },
+							{ 77.6, 84.7, TIRAGARDE_SOUND },
+						},
+						crs = {
+							128991,	-- Vulpera Padfoot <The Bilge Rats>
+							128994,	-- Bristleback Horker <The Bilge Rats>
+							128997,	-- Brinescale Wavecaller <The Bilge Rats>
+							129009,	-- Vulpera Mixologist <The Bilge Rats>
+							129140,	-- Ookin Crewman <The Bilge Rats>
+							129252,	-- Brinescale Gladiator <The Bilge Rats>
+							176273,	-- Bristleback Horker <The Bilge Rats>
+							176275,	-- Vulpera Mixologist <The Bilge Rats>
+						},
 					}),
 					objective(2, {	-- 0/1 Cutwater Corsair Orders
-						provider = { "i", 153681 },	-- Cutwater Corsair Orders
+						providers = {
+							{ "i", 153681 },	-- Cutwater Corsair Orders
+							{ "o", 278308 },	-- Irontide Recruiting Poster
+						},
+						coords = {
+							{ 76.3, 83.7, TIRAGARDE_SOUND },
+							{ 76.5, 84.8, TIRAGARDE_SOUND },
+							{ 77.6, 84.7, TIRAGARDE_SOUND },
+						},
+						crs = {
+							129013,	-- Cutwater Knife Juggler
+							129025,	-- Cutwater Duelist
+							129029,	-- Cutwater Reaver
+							129030,	-- Cutwater Scoundrel
+							129067,	-- Cutwater Card Shark
+							176271,	-- Cutwater Duelist
+							176276,	-- Cutwater Reaver
+						},
 					}),
 					objective(3, {	-- 0/1 Blacktooth Bruiser Orders
 						providers = {
@@ -373,10 +412,45 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Bilge Rat Orders
-						provider = { "i", 153680 },	-- Bilge Rat Orders
+						providers = {
+							{ "i", 153680 },	-- Bilge Rat Orders
+							{ "o", 278308 },	-- Irontide Recruiting Poster
+						},
+						coords = {
+							{ 76.3, 83.7, TIRAGARDE_SOUND },
+							{ 76.5, 84.8, TIRAGARDE_SOUND },
+							{ 77.6, 84.7, TIRAGARDE_SOUND },
+						},
+						crs = {
+							128991,	-- Vulpera Padfoot <The Bilge Rats>
+							128994,	-- Bristleback Horker <The Bilge Rats>
+							128997,	-- Brinescale Wavecaller <The Bilge Rats>
+							129009,	-- Vulpera Mixologist <The Bilge Rats>
+							129140,	-- Ookin Crewman <The Bilge Rats>
+							129252,	-- Brinescale Gladiator <The Bilge Rats>
+							176273,	-- Bristleback Horker <The Bilge Rats>
+							176275,	-- Vulpera Mixologist <The Bilge Rats>
+						},
 					}),
 					objective(2, {	-- 0/1 Cutwater Corsair Orders
-						provider = { "i", 153681 },	-- Cutwater Corsair Orders
+						providers = {
+							{ "i", 153681 },	-- Cutwater Corsair Orders
+							{ "o", 278308 },	-- Irontide Recruiting Poster
+						},
+						coords = {
+							{ 76.3, 83.7, TIRAGARDE_SOUND },
+							{ 76.5, 84.8, TIRAGARDE_SOUND },
+							{ 77.6, 84.7, TIRAGARDE_SOUND },
+						},
+						crs = {
+							129013,	-- Cutwater Knife Juggler
+							129025,	-- Cutwater Duelist
+							129029,	-- Cutwater Reaver
+							129030,	-- Cutwater Scoundrel
+							129067,	-- Cutwater Card Shark
+							176271,	-- Cutwater Duelist
+							176276,	-- Cutwater Reaver
+						},
 					}),
 					objective(3, {	-- 0/1 Blacktooth Bruiser Orders
 						providers = {
@@ -690,7 +764,11 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				coord = { 77.10, 76.25, TIRAGARDE_SOUND },
 				groups = {
 					objective(1, {	-- 0/1 "Sea Dog" Grog
-						provider = { "i", 152667 },	-- "Sea Dog" Grog
+						providers = {
+							{ "i", 152667 },	-- "Sea Dog" Grog
+							{ "o", 276235 },	-- &quot;Sea Dog&quot; Grog
+						},
+						coord = { 77.2, 76.1, TIRAGARDE_SOUND },
 					}),
 				},
 			}),
@@ -1037,7 +1115,22 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Bootleg Weapon Crate
-						provider = { "i", 159673 },	-- Bootleg Weapon Crate
+						providers = {
+							{ "i", 159673 },	-- Bootleg Weapon Crate
+							{ "o", 287091 },	-- Bootleg Weapon Crate
+						},
+						coords = {
+							{ 62.4, 62.8, BORALUS },
+							{ 63.7, 62.6, BORALUS },
+							{ 63.8, 59.1, BORALUS },
+							{ 63.9, 63.8, BORALUS },
+							{ 64.8, 65.4, BORALUS },
+							{ 65.4, 63.0, BORALUS },
+							{ 65.9, 58.4, BORALUS },
+							{ 66.1, 60.5, BORALUS },
+							{ 66.3, 61.6, BORALUS },
+							{ 66.4, 64.4, BORALUS },
+						},
 					}),
 					objective(2, {	-- 0/1 Mattius "The Gun" Grubb slain
 						provider = { "n", 136198 },	-- Mattius "The Gun" Grubb
@@ -1253,7 +1346,22 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 			q(51847),	-- Tort Jaw
 			q(53078, {	-- Treasure in the Tides (H)
 				objective(1, {	-- 0/8 Proudmoore Supply Crate
-					provider = { "i", 163099 },	-- Proudmoore Supply Crate
+					providers = {
+						{ "i", 163099 },	-- Proudmoore Supply Crate
+						{ "o", 296159 },	-- Washed Up Cargo
+					},
+					coords = {
+						{ 86.2, 79.0, TIRAGARDE_SOUND },
+						{ 87.4, 79.4, TIRAGARDE_SOUND },
+						{ 87.4, 80.5, TIRAGARDE_SOUND },
+						{ 87.6, 82.4, TIRAGARDE_SOUND },
+						{ 87.6, 83.5, TIRAGARDE_SOUND },
+						{ 88.1, 78.4, TIRAGARDE_SOUND },
+						{ 89.1, 78.4, TIRAGARDE_SOUND },
+						{ 90.0, 73.9, TIRAGARDE_SOUND },
+						{ 90.3, 75.0, TIRAGARDE_SOUND },
+						{ 90.3, 79.4, TIRAGARDE_SOUND },
+					},
 				}),
 				objective(2, {	-- 0/6 Wailing Siren slain
 					provider = { "n", 126440 },	-- Wailing Siren
@@ -1262,7 +1370,22 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 			}),
 			q(52155, {	-- Treasure in the Tides (A)
 				objective(1, {	-- 0/8 Proudmoore Supply Crate
-					provider = { "i", 163099 },	-- Proudmoore Supply Crate
+					providers = {
+						{ "i", 163099 },	-- Proudmoore Supply Crate
+						{ "o", 296159 },	-- Washed Up Cargo
+					},
+					coords = {
+						{ 86.2, 79.0, TIRAGARDE_SOUND },
+						{ 87.4, 79.4, TIRAGARDE_SOUND },
+						{ 87.4, 80.5, TIRAGARDE_SOUND },
+						{ 87.6, 82.4, TIRAGARDE_SOUND },
+						{ 87.6, 83.5, TIRAGARDE_SOUND },
+						{ 88.1, 78.4, TIRAGARDE_SOUND },
+						{ 89.1, 78.4, TIRAGARDE_SOUND },
+						{ 90.0, 73.9, TIRAGARDE_SOUND },
+						{ 90.3, 75.0, TIRAGARDE_SOUND },
+						{ 90.3, 79.4, TIRAGARDE_SOUND },
+					},
 				}),
 				objective(2, {	-- 0/6 Wailing Siren slain
 					provider = { "n", 126440 },	-- Wailing Siren
@@ -1288,7 +1411,11 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						cr = 141510,	-- Commander Hallewell
 					}),
 					objective(2, {	-- 0/1 Vigil Hill Documents
-						provider = { "i", 162449 },	-- Vigil Hill Documents
+						providers = {
+							{ "i", 162449 },	-- Vigil Hill Documents
+							{ "o", 293688 },	-- Vigil Hill Documents
+						},
+						coord = { 53.4, 57.2, TIRAGARDE_SOUND },
 					}),
 				},
 			}),
@@ -1316,7 +1443,12 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Grizzek's Rocket Hop
-						provider = { "i", 165943 },	-- Grizzek's Rocket Hop
+						providers = {
+							{ "i", 165943 },	-- Grizzek's Rocket Hop
+							{ "o", 315934 },	-- Grizzek's Rocket Hop
+							{ "o", 316969 },	-- Grizzek's Rocket Hop
+							{ "o", 312184 },	-- Grizzek's Rocket Hop
+						},
 					}),
 				},
 			}),

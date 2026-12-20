@@ -86,7 +86,16 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/12 Hawk Egg
-						provider = { "i", 152817 },	-- Hawk Egg
+						providers = {
+							{ "i", 152817 },	-- Hawk Egg
+							{ "o", 276485 },	-- Hawk Nest
+						},
+						coords = {
+							{ 75.1, 61.1, TIRAGARDE_SOUND },
+							{ 75.4, 62.9, TIRAGARDE_SOUND },
+							{ 76.6, 61.4, TIRAGARDE_SOUND },
+							{ 76.8, 62.5, TIRAGARDE_SOUND },
+						},
 					}),
 				},
 			}),
@@ -272,7 +281,16 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/4 Spotted Gryphon Egg
-						provider = { "i", 155828 },	-- Spotted Gryphon Egg
+						providers = {
+							{ "i", 155828 },	-- Spotted Gryphon Egg
+							{ "o", 278777 },	-- Spotted Gryphon Egg
+						},
+						coords = {
+							{ 44.1, 19.6, TIRAGARDE_SOUND },
+							{ 44.6, 18.2, TIRAGARDE_SOUND },
+							{ 45.7, 17.1, TIRAGARDE_SOUND },
+							{ 45.8, 18.5, TIRAGARDE_SOUND },
+						},
 					}),
 				},
 			}),
@@ -981,7 +999,16 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Reclaimed Axe
-						provider = { "i", 158063 },	-- Reclaimed Axe
+						providers = {
+							{ "i", 158063 },	-- Reclaimed Axe
+							{ "o", 281909 },	-- Abandoned Axe
+						},
+						coords = {
+							{ 67.4, 17.3, TIRAGARDE_SOUND },
+							{ 67.4, 19.4, TIRAGARDE_SOUND },
+							{ 68.0, 18.4, TIRAGARDE_SOUND },
+							{ 68.4, 19.7, TIRAGARDE_SOUND },
+						},
 					}),
 				},
 			}),
@@ -1282,13 +1309,25 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						coord = { 86.4, 81.2, TIRAGARDE_SOUND },
 					}),
 					objective(4, {	-- 0/1 Steel Lunchbox
-						provider = { "i", 153185 },	-- Steel Lunchbox
+						providers = {
+							{ "i", 153185 },	-- Steel Lunchbox
+							{ "o", 277375 },	-- Steel Lunchbox
+						},
+						coord = { 88.3, 72.9, TIRAGARDE_SOUND },
 					}),
 					objective(5, {	-- 0/1 Silver Compass
-						provider = { "i", 153186 },	-- Silver Compass
+						providers = {
+							{ "i", 153186 },	-- Silver Compass
+							{ "o", 277376 },	-- Silver Compass
+						},
+						coord = { 88.3, 78.2, TIRAGARDE_SOUND },
 					}),
 					objective(6, {	-- 0/1 Tin Robot
-						provider = { "i", 153187 },	-- Tin Robot
+						providers = {
+							{ "i", 153187 },	-- Tin Robot
+							{ "o", 277377 },	-- Tin Robot
+						},
+						coord = { 87.7, 75.1, TIRAGARDE_SOUND },
 					}),
 				},
 			}),
@@ -1311,13 +1350,25 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						coord = { 86.4, 81.2, TIRAGARDE_SOUND },
 					}),
 					objective(4, {	-- 0/1 Steel Lunchbox
-						provider = { "i", 153185 },	-- Steel Lunchbox
+						providers = {
+							{ "i", 153185 },	-- Steel Lunchbox
+							{ "o", 277375 },	-- Steel Lunchbox
+						},
+						coord = { 88.3, 72.9, TIRAGARDE_SOUND },
 					}),
 					objective(5, {	-- 0/1 Silver Compass
-						provider = { "i", 153186 },	-- Silver Compass
+						providers = {
+							{ "i", 153186 },	-- Silver Compass
+							{ "o", 277376 },	-- Silver Compass
+						},
+						coord = { 88.3, 78.2, TIRAGARDE_SOUND },
 					}),
 					objective(6, {	-- 0/1 Tin Robot
-						provider = { "i", 153187 },	-- Tin Robot
+						providers = {
+							{ "i", 153187 },	-- Tin Robot
+							{ "o", 277377 },	-- Tin Robot
+						},
+						coord = { 87.7, 75.1, TIRAGARDE_SOUND },
 					}),
 				},
 			}),
@@ -1434,7 +1485,11 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Dockmaster's Records
-						provider = { "i", 152721 },	-- Dockmaster's Records
+						providers = {
+							{ "i", 152721 },	-- Dockmaster's Records
+							{ "o", 276274 },	-- Dockmaster's Strongbox
+						},
+						coord = { 79.1, 78.8, TIRAGARDE_SOUND },
 					}),
 					objective(2, {	-- 0/1 Dockmaster's Key
 						provider = { "i", 152722 },	-- Dockmaster's Key
@@ -1488,7 +1543,11 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(2, {	-- 0/1 Walters' Chemistry Kit
-						provider = { "i", 157857 },	-- Walters' Chemistry Kit
+						providers = {
+							{ "i", 157857 },	-- Walters' Chemistry Kit
+							{ "o", 281547 },	-- Walters' Chemistry Kit
+						},
+						coord = { 76.1, 57.4, TIRAGARDE_SOUND },
 					}),
 				},
 			}),
@@ -1661,7 +1720,11 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 "Sea Dog" Grog
-						provider = { "i", 152667 },	-- "Sea Dog" Grog
+						providers = {
+							{ "i", 152667 },	-- "Sea Dog" Grog
+							{ "o", 276235 },	-- &quot;Sea Dog&quot; Grog
+						},
+						coord = { 77.2, 76.1, TIRAGARDE_SOUND },
 					}),
 				},
 			}),
@@ -2002,7 +2065,20 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/6 Sticky Bee Honey
-						provider = { "i", 153595 },	-- Sticky Bee Honey
+						providers = {
+							{ "i", 153595 },	-- Sticky Bee Honey
+							{ "o", 278257 },	-- Beehive
+						},
+						coords = {
+							{ 45.4, 18.9, TIRAGARDE_SOUND },
+							{ 45.4, 20.4, TIRAGARDE_SOUND },
+							{ 45.4, 22.4, TIRAGARDE_SOUND },
+							{ 46.4, 19.6, TIRAGARDE_SOUND },
+							{ 46.5, 21.2, TIRAGARDE_SOUND },
+							{ 47.4, 18.1, TIRAGARDE_SOUND },
+							{ 47.5, 19.3, TIRAGARDE_SOUND },
+							{ 48.5, 18.3, TIRAGARDE_SOUND },
+						},
 					}),
 					objective(2, {	-- 0/8 Scruffhide Bear slain
 						provider = { "n", 129002 },	-- Scruffhide Bear
@@ -2068,7 +2144,24 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(2, {	-- 0/1 Cutwater Corsair Orders
-						provider = { "i", 153681 },	-- Cutwater Corsair Orders
+						providers = {
+							{ "i", 153681 },	-- Cutwater Corsair Orders
+							{ "o", 278308 },	-- Irontide Recruiting Poster
+						},
+						coords = {
+							{ 76.3, 83.7, TIRAGARDE_SOUND },
+							{ 76.5, 84.8, TIRAGARDE_SOUND },
+							{ 77.6, 84.7, TIRAGARDE_SOUND },
+						},
+						crs = {
+							129013,	-- Cutwater Knife Juggler
+							129025,	-- Cutwater Duelist
+							129029,	-- Cutwater Reaver
+							129030,	-- Cutwater Scoundrel
+							129067,	-- Cutwater Card Shark
+							176271,	-- Cutwater Duelist
+							176276,	-- Cutwater Reaver
+						},
 					}),
 					objective(3, {	-- 0/1 Blacktooth Bruiser Orders
 						providers = {
@@ -2365,7 +2458,10 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
 					}),
 					objective(2, {	-- 0/1 Ashvane Skeleton Key
-						provider = { "i", 162008 },	-- Ashvane Skeleton Key
+						providers = {
+							{ "i", 162008 },	-- Ashvane Skeleton Key
+							{ "o", 293959 },	-- Ashvane Skeleton Keys
+						},
 					}),
 					objective(3, {	-- 0/1 Speak with Flynn Fairwind at Harbormaster's Office
 						provider = { "n", 140732 },	-- Flynn Fairwind

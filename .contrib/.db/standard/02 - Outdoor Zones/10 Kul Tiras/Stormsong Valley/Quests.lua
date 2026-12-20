@@ -131,7 +131,25 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/12 Old Ship Parts
-						provider = { "i", 158724 },	-- Old Ship Parts
+						providers = {
+							{ "i", 158724 },	-- Old Ship Parts
+							{ "o", 287468 },	-- Old Ship Part
+							{ "o", 287466 },	-- Old Ship Part
+							{ "o", 287467 },	-- Old Ship Part
+							{ "o", 287463 },	-- Old Ship Part
+						},
+						coords = {
+							{ 45.3, 54.4, STORMSONG_VALLEY },
+							{ 45.9, 57.4, STORMSONG_VALLEY },
+							{ 47.8, 55.4, STORMSONG_VALLEY },
+							{ 49.4, 58.0, STORMSONG_VALLEY },
+							{ 51.0, 55.1, STORMSONG_VALLEY },
+							{ 51.9, 58.9, STORMSONG_VALLEY },
+							{ 47.4, 54.4, STORMSONG_VALLEY },
+							{ 48.2, 58.9, STORMSONG_VALLEY },
+							{ 49.1, 53.8, STORMSONG_VALLEY },
+							{ 46.3, 53.7, STORMSONG_VALLEY },
+						},
 					}),
 					i(158682),	-- Anchor-Strapped Barrier
 					i(158684),	-- Salvage-Hunter's Torch
@@ -237,10 +255,18 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(2, {	-- 0/1 Tarnished Locket
-						provider = { "i", 156578 },	-- Tarnished Locket
+						providers = {
+							{ "i", 156578 },	-- Tarnished Locket
+							{ "o", 280553 },	-- Tarnished Locket
+						},
+						coord = { 48.9, 71.3, STORMSONG_VALLEY },
 					}),
 					objective(3, {	-- 0/1 Battered Toy Sword
-						provider = { "i", 156577 },	-- Battered Toy Sword
+						providers = {
+							{ "i", 156577 },	-- Battered Toy Sword
+							{ "o", 280552 },	-- Battered Sword
+						},
+						coord = { 50.1, 71.4, STORMSONG_VALLEY },
 					}),
 				},
 			}),
@@ -468,7 +494,18 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/8 Horde Explosive
-						provider = { "i", 155877 },	-- Horde Explosive
+						providers = {
+							{ "i", 155877 },	-- Horde Explosive
+							{ "o", 278824 },	-- Horde Explosive
+						},
+						coords = {
+							{ 54.4, 62.9, STORMSONG_VALLEY },
+							{ 55.2, 65.3, STORMSONG_VALLEY },
+							{ 55.4, 61.4, STORMSONG_VALLEY },
+							{ 56.2, 66.8, STORMSONG_VALLEY },
+							{ 56.5, 62.5, STORMSONG_VALLEY },
+							{ 56.9, 61.4, STORMSONG_VALLEY },
+						},
 					}),
 					objective(2, {	-- 0/2 Demolishers destroyed
 						provider = { "n", 137622 },	-- Demolisher
@@ -768,7 +805,11 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						coord = { 25.8, 55.2, STORMSONG_VALLEY },
 					}),
 					objective(2, {	-- 0/1 Slagshot Slammer
-						provider = { "i", 157783 },	-- Slagshot Slammer
+						providers = {
+							{ "i", 157783 },	-- Slagshot Slammer
+							{ "o", 281305 },	-- Slagshot Slammer
+						},
+						coord = { 25.9, 55.2, STORMSONG_VALLEY },
 					}),
 					objective(3, {	-- 0/3 Mountains of fish
 						provider = { "o", 281317 },	-- Slagshot Fishflayer
@@ -874,7 +915,11 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						},
 					}),
 					objective(2, {	-- 0/1 Brewmaster's Treatise Vol. 1
-						provider = { "i", 156628 },	-- Brewmaster's Treatise Vol. 1
+						providers = {
+							{ "i", 156628 },	-- Brewmaster's Treatise Vol. 1
+							{ "o", 280646 },	-- Brewmaster's Treatise Vol. 1
+						},
+						coord = { 69.1, 69.3, STORMSONG_VALLEY },
 					}),
 				},
 			}),
@@ -1156,7 +1201,22 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/7 Tidal Beacon
-						provider = { "i", 158183 },	-- Tidal Beacon
+						providers = {
+							{ "i", 158183 },	-- Tidal Beacon
+							{ "o", 281832 },	-- Tidal Beacon
+						},
+						coords = {
+							{ 30.8, 43.7, STORMSONG_VALLEY },
+							{ 32.3, 41.0, STORMSONG_VALLEY },
+							{ 32.4, 44.9, STORMSONG_VALLEY },
+							{ 33.2, 42.7, STORMSONG_VALLEY },
+							{ 33.4, 40.7, STORMSONG_VALLEY },
+							{ 33.4, 43.9, STORMSONG_VALLEY },
+							{ 34.2, 41.8, STORMSONG_VALLEY },
+							{ 34.6, 43.5, STORMSONG_VALLEY },
+							{ 35.6, 41.7, STORMSONG_VALLEY },
+							{ 36.1, 42.9, STORMSONG_VALLEY },
+						},
 					}),
 				},
 			}),
@@ -1391,7 +1451,11 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 River Carnations
-						provider = { "i", 160558 },	-- River Carnations
+						providers = {
+							{ "i", 160558 },	-- River Carnations
+							{ "o", 290820 },	-- River Carnations
+						},
+						coord = { 51.6, 75.2, STORMSONG_VALLEY },
 					}),
 				},
 			}),
@@ -1401,7 +1465,21 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/8 Sack of Grain
-						provider = { "i", 155878 },	-- Sack of Grain
+						providers = {
+							{ "i", 155878 },	-- Sack of Grain
+							{ "o", 278827 },	-- Sack of Grain
+						},
+						coords = {
+							{ 51.6, 63.0, STORMSONG_VALLEY },
+							{ 51.7, 64.0, STORMSONG_VALLEY },
+							{ 52.6, 66.4, STORMSONG_VALLEY },
+							{ 52.8, 65.3, STORMSONG_VALLEY },
+							{ 53.8, 65.3, STORMSONG_VALLEY },
+							{ 54.4, 67.2, STORMSONG_VALLEY },
+							{ 55.2, 69.4, STORMSONG_VALLEY },
+							{ 55.7, 70.6, STORMSONG_VALLEY },
+							{ 55.9, 67.9, STORMSONG_VALLEY },
+						},
 					}),
 				},
 			}),
@@ -1447,7 +1525,14 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				-- unknown SQ. possibly #50909, 'never outgunned'?
 				groups = {
 					objective(1, {	-- 0/1 Bundle of Dynamite
-						provider = { "i", 160738 },	-- Bundle of Dynamite
+						providers = {
+							{ "i", 160738 },	-- Bundle of Dynamite
+							{ "o", 291135 },	-- Bundle of Dynamite
+						},
+						coords = {
+							{ 46.8, 37.0, STORMSONG_VALLEY },
+							{ 47.7, 38.4, STORMSONG_VALLEY },
+						},
 					}),
 					objective(2, {	-- 0/16 Warfang Miner slain
 						providers = {
@@ -1886,7 +1971,11 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						provider = { "n", 135588 },	-- Rod of Tides
 					}),
 					objective(2, {	-- 0/1 Rod of Tides
-						provider = { "i", 159157 },	-- Rod of Tides
+						providers = {
+							{ "i", 159157 },	-- Rod of Tides
+							{ "o", 286953 },	-- Rod of Tides
+						},
+						coord = { 59.1, 38.8, STORMSONG_VALLEY },
 					}),
 				},
 			}),
@@ -2015,7 +2104,15 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				qi = 156717,	-- Sticky Boot (PQI!)
 				groups = {
 					objective(1, {	-- 0/3 Journal Pages
-						provider = { "i", 156808 },	-- Journal Pages
+						providers = {
+							{ "i", 156808 },	-- Journal Pages
+							{ "o", 280756 },	-- Discarded Pages
+						},
+						coords = {
+							{ 72.3, 70.4, STORMSONG_VALLEY },
+							{ 72.4, 68.6, STORMSONG_VALLEY },
+							{ 73.4, 72.2, STORMSONG_VALLEY },
+						},
 					}),
 				},
 			}),
@@ -2240,7 +2337,16 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Stolen Crate
-						provider = { "i", 158735 },	-- Stolen Crate
+						providers = {
+							{ "i", 158735 },	-- Stolen Crate
+							{ "o", 282477 },	-- Stolen Stormsong Supplies
+						},
+						coords = {
+							{ 42.7, 78.9, STORMSONG_VALLEY },
+							{ 44.6, 78.7, STORMSONG_VALLEY },
+							{ 46.4, 80.1, STORMSONG_VALLEY },
+							{ 47.4, 77.1, STORMSONG_VALLEY },
+						},
 					}),
 				},
 			}),

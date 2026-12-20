@@ -105,7 +105,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 50.3, 21.4, BASTION },
 									groups = {
 										objective(1, {	-- 0/20 Blessed Armament
-											provider = { "i", 180946 },	-- Blessed Armament
+											providers = {
+												{ "i", 180946 },	-- Blessed Armament
+												{ "o", 355497 },	-- Blessed Armament
+												{ "o", 355499 },	-- Blessed Armaments
+												{ "o", 355498 },	-- Blessed Armaments
+												{ "o", 355496 },	-- Blessed Armament
+												{ "o", 355495 },	-- Blessed Armament
+												{ "o", 355494 },	-- Blessed Armament
+											},
+											coords = {
+												{ 40.3, 58.9, BASTION },
+												{ 40.8, 52.3, BASTION },
+												{ 24.6, 23.2, BASTION },
+												{ 27.4, 23.3, BASTION },
+												{ 38.1, 59.2, BASTION },
+												{ 24.4, 26.4, BASTION },
+												{ 25.0, 18.7, BASTION },
+												{ 26.8, 26.4, BASTION },
+												{ 38.1, 52.2, BASTION },
+												{ 50.4, 79.4, BASTION },
+											},
 										}),
 									},
 								}),

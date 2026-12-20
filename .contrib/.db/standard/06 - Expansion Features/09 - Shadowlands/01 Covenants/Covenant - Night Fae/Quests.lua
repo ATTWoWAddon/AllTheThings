@@ -878,7 +878,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						cr = 164033,	-- Darkwarren Matriarch
 					}),
 					objective(4, {	-- 0/1 A Secret Never Spoken
-						provider = { "i", 175154 },	-- A Secret Never Spoken
+						providers = {
+							{ "i", 175154 },	-- A Secret Never Spoken
+							{ "o", 344607 },	-- A Secret Never Spoken
+						},
+						coord = { 44.7, 56.2, ARDENWEALD },
 					}),
 				},
 			}),
@@ -1058,7 +1062,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 43.7, 69.0, ARDENWEALD },
 				groups = {
 					objective(1, {	-- 0/12 Nox Root
-						provider = { "i", 182958 },	-- Nox Root
+						providers = {
+							{ "i", 182958 },	-- Nox Root
+							{ "o", 357710 },	-- Nox Root
+						},
+						coords = {
+							{ 34.2, 71.4, ARDENWEALD },
+							{ 34.4, 68.0, ARDENWEALD },
+							{ 34.4, 72.5, ARDENWEALD },
+							{ 34.8, 66.3, ARDENWEALD },
+							{ 34.8, 69.1, ARDENWEALD },
+							{ 35.2, 64.4, ARDENWEALD },
+							{ 35.8, 72.9, ARDENWEALD },
+							{ 35.9, 71.8, ARDENWEALD },
+							{ 36.2, 67.4, ARDENWEALD },
+							{ 36.6, 66.0, ARDENWEALD },
+						},
 					}),
 				},
 			}),

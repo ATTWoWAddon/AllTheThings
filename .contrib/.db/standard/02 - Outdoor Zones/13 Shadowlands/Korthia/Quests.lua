@@ -297,7 +297,23 @@ maproot(SHADOWLANDS, KORTHIA, {
 					_drop = { "isDaily" },	-- bad API data
 					groups = {
 						objective(1, {	-- 0/5 Observational Record
-							provider = { "i", 186170 },	-- Observational Record
+							providers = {
+								{ "i", 186170 },	-- Observational Record
+								{ "o", 369780 },	-- Observation Device
+								{ "o", 368626 },	-- Observation Device
+							},
+							coords = {
+								{ 27.9, 48.4, KORTHIA },
+								{ 28.2, 46.3, KORTHIA },
+								{ 28.4, 51.9, KORTHIA },
+								{ 29.0, 54.6, KORTHIA },
+								{ 29.6, 48.4, KORTHIA },
+								{ 29.8, 53.3, KORTHIA },
+								{ 30.7, 45.4, KORTHIA },
+								{ 30.8, 59.8, KORTHIA },
+								{ 31.4, 56.1, KORTHIA },
+								{ 31.6, 51.1, KORTHIA },
+							},
 						}),
 					},
 				}),
@@ -1037,19 +1053,39 @@ maproot(SHADOWLANDS, KORTHIA, {
 					coord = { 52.8, 68.6, MALDRAXXUS },
 					groups = {
 						objective(2, {	-- 0/1 A Crumpled Subversive Pamphlet
-							provider = { "i", 185761 },	-- A Crumpled Subversive Pamphlet
+							providers = {
+								{ "i", 185761 },	-- A Crumpled Subversive Pamphlet
+								{ "o", 368197 },	-- Suspicious Communication
+							},
+							coord = { 65.4, 28.4, MALDRAXXUS },
 						}),
 						objective(3, {	-- 0/1 A Folded Missive
-							provider = { "i", 185767 },	-- A Folded Missive
+							providers = {
+								{ "i", 185767 },	-- A Folded Missive
+								{ "o", 368198 },	-- Suspicious Communication
+							},
+							coord = { 67.5, 28.4, MALDRAXXUS },
 						}),
 						objective(4, {	-- 0/1 A Half-burned Scroll
-							provider = { "i", 185768 },	-- A Half-burned Scroll
+							providers = {
+								{ "i", 185768 },	-- A Half-burned Scroll
+								{ "o", 368199 },	-- Suspicious Communication
+							},
+							coord = { 70.6, 35.0, MALDRAXXUS },
 						}),
 						objective(5, {	-- 0/1 A Torn Note
-							provider = { "i", 185769 },	-- A Torn Note
+							providers = {
+								{ "i", 185769 },	-- A Torn Note
+								{ "o", 368200 },	-- Suspicious Communication
+							},
+							coord = { 70.1, 31.3, MALDRAXXUS },
 						}),
 						objective(6, {	-- 0/1 Half a Dissolved Letter
-							provider = { "i", 185770 },	-- Half a Dissolved Letter
+							providers = {
+								{ "i", 185770 },	-- Half a Dissolved Letter
+								{ "o", 368201 },	-- Suspicious Communication
+							},
+							coord = { 71.6, 32.6, MALDRAXXUS },
 						}),
 						objective(7, {	-- 0/1 Zelmany slain
 							provider = { "n", 177731 },	-- Zelmany
@@ -1210,7 +1246,10 @@ maproot(SHADOWLANDS, KORTHIA, {
 							provider = { "n", 179335 },	-- Portal of Souls
 						}),
 						objective(4, {	-- 0/1 Remnant of Justice
-							provider = { "i", 185680 },	-- Remnant of Justice
+							providers = {
+								{ "i", 185680 },	-- Remnant of Justice
+								{ "o", 368983 },	-- The First Paladin
+							},
 						}),
 					},
 				}),
@@ -1668,7 +1707,28 @@ maproot(SHADOWLANDS, KORTHIA, {
 						},
 					}),
 					objective(5, {	-- 0/1 Fatescribe's Implement
-						provider = { "i", 185771 },	-- Fatescribe's Implement
+						providers = {
+							{ "i", 185771 },	-- Fatescribe's Implement
+							{ "o", 368989 },	-- Anima Vessel
+						},
+						coords = {
+							{ 44.0, 56.0, KORTHIA },
+							{ 44.6, 52.8, KORTHIA },
+							{ 45.7, 54.9, KORTHIA },
+							{ 46.2, 49.4, KORTHIA },
+							{ 46.9, 50.5, KORTHIA },
+							{ 47.5, 55.7, KORTHIA },
+							{ 49.0, 52.2, KORTHIA },
+							{ 49.2, 48.7, KORTHIA },
+							{ 50.3, 54.0, KORTHIA },
+							{ 53.0, 49.6, KORTHIA },
+						},
+						crs = {
+							177187,	-- Empowered Ravager
+							177201,	-- Mawsworn Warden
+							177204,	-- Mawsworn Interrogator
+							178665,	-- Mawsworn Warden
+						},
 					}),
 				},
 			}),
@@ -1793,7 +1853,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 				qi = 187201,	-- Celestial Shadowlands Chart (PQI!)
 				groups = {
 					objective(1, {	-- 0/6 Afterlife Navigation Research
-						provider = { "i", 185757 },	-- Afterlife Navigation Research
+						providers = {
+							{ "i", 185757 },	-- Afterlife Navigation Research
+							{ "o", 368107 },	-- Vault Attendant
+						},
+						coords = {
+							{ 43.6, 55.4, KORTHIA },
+							{ 44.8, 58.2, KORTHIA },
+							{ 44.9, 51.9, KORTHIA },
+							{ 45.7, 54.8, KORTHIA },
+							{ 46.1, 50.0, KORTHIA },
+							{ 47.4, 51.2, KORTHIA },
+							{ 49.3, 48.4, KORTHIA },
+							{ 49.4, 52.2, KORTHIA },
+							{ 50.4, 53.4, KORTHIA },
+							{ 51.7, 54.6, KORTHIA },
+						},
 					}),
 				},
 			}),
@@ -2025,7 +2100,11 @@ maproot(SHADOWLANDS, KORTHIA, {
 				qi = 187210,	-- Book of Binding: The Tormented Sorcerer (PQI!)
 				groups = {
 					objective(1, {	-- 0/10 Azure Pages
-						provider = { "i", 187117 },	-- Azure Pages
+						providers = {
+							{ "i", 187117 },	-- Azure Pages
+							{ "o", 369299 },	-- Azure Pages
+						},
+						coord = { 60.3, 32.3, KORTHIA },
 					}),
 				},
 			}),
@@ -2301,7 +2380,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 61.7, 24.0, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/6 Shrine Offering
-						provider = { "i", 185750 },	-- Shrine Offering
+						providers = {
+							{ "i", 185750 },	-- Shrine Offering
+							{ "o", 368596 },	-- Offering
+						},
+						coords = {
+							{ 51.4, 20.1, KORTHIA },
+							{ 52.2, 15.8, KORTHIA },
+							{ 52.4, 17.1, KORTHIA },
+							{ 53.4, 14.8, KORTHIA },
+							{ 53.8, 21.3, KORTHIA },
+							{ 54.2, 23.9, KORTHIA },
+							{ 54.7, 15.1, KORTHIA },
+							{ 54.9, 13.5, KORTHIA },
+							{ 55.7, 20.6, KORTHIA },
+							{ 56.2, 18.1, KORTHIA },
+						},
 					}),
 				},
 			}),
@@ -2539,7 +2633,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 64.1, 23.0, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/6 Stolen Cryptograph
-						provider = { "i", 185746 },	-- Stolen Cryptograph
+						providers = {
+							{ "i", 185746 },	-- Stolen Cryptograph
+							{ "o", 368166 },	-- Cryptogram
+						},
+						coords = {
+							{ 43.2, 66.4, KORTHIA },
+							{ 44.1, 56.0, KORTHIA },
+							{ 44.7, 52.4, KORTHIA },
+							{ 44.7, 78.1, KORTHIA },
+							{ 45.3, 66.8, KORTHIA },
+							{ 46.2, 49.4, KORTHIA },
+							{ 47.3, 51.0, KORTHIA },
+							{ 47.4, 54.9, KORTHIA },
+							{ 49.4, 72.5, KORTHIA },
+							{ 49.9, 70.0, KORTHIA },
+						},
 					}),
 				},
 			}),
@@ -2722,7 +2831,18 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/5 Observational Record
-						provider = { "i", 185758 },	-- Observational Record
+						providers = {
+							{ "i", 185758 },	-- Observational Record
+							{ "o", 368177 },	-- Observation Device
+						},
+						coords = {
+							{ 55.8, 37.0, KORTHIA },
+							{ 57.4, 37.2, KORTHIA },
+							{ 59.0, 33.4, KORTHIA },
+							{ 60.1, 34.7, KORTHIA },
+							{ 61.8, 37.9, KORTHIA },
+							{ 62.4, 34.3, KORTHIA },
+						},
 					}),
 				},
 			}),
@@ -2732,7 +2852,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/5 Observational Record
-						provider = { "i", 186168 },	-- Observational Record
+						providers = {
+							{ "i", 186168 },	-- Observational Record
+							{ "o", 368624 },	-- Observation Device
+						},
+						coords = {
+							{ 41.4, 60.4, KORTHIA },
+							{ 44.1, 56.9, KORTHIA },
+							{ 44.7, 54.0, KORTHIA },
+							{ 45.4, 49.4, KORTHIA },
+							{ 45.8, 56.3, KORTHIA },
+							{ 47.4, 50.9, KORTHIA },
+							{ 47.4, 55.9, KORTHIA },
+							{ 49.2, 48.3, KORTHIA },
+							{ 49.3, 54.1, KORTHIA },
+							{ 49.6, 56.1, KORTHIA },
+						},
 					}),
 				},
 			}),
@@ -2974,7 +3109,20 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 64.6, 25.4, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/5 Sealed Container
-						provider = { "i", 185763 },	-- Sealed Container
+						providers = {
+							{ "i", 185763 },	-- Sealed Container
+							{ "o", 368192 },	-- Drop Box
+						},
+						coords = {
+							{ 56.1, 37.4, KORTHIA },
+							{ 56.8, 34.9, KORTHIA },
+							{ 57.9, 36.4, KORTHIA },
+							{ 59.4, 33.1, KORTHIA },
+							{ 60.2, 38.8, KORTHIA },
+							{ 60.3, 36.2, KORTHIA },
+							{ 60.9, 33.3, KORTHIA },
+							{ 61.3, 37.7, KORTHIA },
+						},
 					}),
 				},
 			}),
@@ -3096,7 +3244,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 61.6, 25.7, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/12 Korthian Herbs
-						provider = { "i", 186486 },	-- Korthian Herbs
+						providers = {
+							{ "i", 186486 },	-- Korthian Herbs
+							{ "o", 368957 },	-- Korthian Herb
+						},
+						coords = {
+							{ 36.0, 42.4, KORTHIA },
+							{ 38.3, 45.4, KORTHIA },
+							{ 38.9, 31.4, KORTHIA },
+							{ 39.4, 48.1, KORTHIA },
+							{ 41.0, 45.8, KORTHIA },
+							{ 41.2, 38.1, KORTHIA },
+							{ 41.4, 36.4, KORTHIA },
+							{ 42.0, 31.9, KORTHIA },
+							{ 42.8, 39.4, KORTHIA },
+							{ 43.1, 46.3, KORTHIA },
+						},
 					}),
 				},
 			}),
@@ -3153,7 +3316,22 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 61.1, 21.2, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/8 Plundered Anima
-						provider = { "i", 185749 },	-- Plundered Anima
+						providers = {
+							{ "i", 185749 },	-- Plundered Anima
+							{ "o", 368293 },	-- Anima Urn
+						},
+						coords = {
+							{ 56.4, 37.7, KORTHIA },
+							{ 56.6, 34.3, KORTHIA },
+							{ 57.1, 38.7, KORTHIA },
+							{ 57.4, 37.4, KORTHIA },
+							{ 59.1, 33.9, KORTHIA },
+							{ 59.8, 36.0, KORTHIA },
+							{ 60.4, 34.7, KORTHIA },
+							{ 60.6, 32.9, KORTHIA },
+							{ 61.0, 37.9, KORTHIA },
+							{ 62.4, 34.4, KORTHIA },
+						},
 					}),
 				},
 			}),

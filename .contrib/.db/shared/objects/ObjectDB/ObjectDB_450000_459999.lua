@@ -245,6 +245,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Heavy Trunk",
 		},
 	},
+[451831] = {
+		readable = "Pilfered Trunk",
+		text = {
+			en = "Pilfered Trunk",
+		},
+	},
 [451937] = {
 		readable = "Backup Substation Terminal",
 		model = 4901302,
@@ -363,6 +369,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		model = 6159482,
 		text = {
 			en = "Revolution Graffiti",
+		},
+	},
+[452634] = {
+		readable = "Knicknack's Red Candle",
+		model = 3184589,
+		text = {
+			en = "Knicknack's Red Candle",
+		},
+	},
+[452635] = {
+		readable = "Knicknack's Potion Bottle",
+		model = 5100461,
+		text = {
+			en = "Knicknack's Potion Bottle",
+		},
+	},
+[452637] = {
+		readable = "Knicknack's Definitely Rubies",
+		model = 5607518,
+		text = {
+			en = "Knicknack's Definitely Rubies",
+		},
+	},
+[452642] = {
+		readable = "Knicknack's Enbiggener",
+		model = 5202154,
+		text = {
+			en = "Knicknack's Enbiggener",
 		},
 	},
 [452686] = {

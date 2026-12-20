@@ -1513,7 +1513,10 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									groups = {
 										objective(1, {	-- 0/20 Deadly Solstone
-											provider = { "i", 153710 },	-- Deadly Solstone
+											providers = {
+												{ "i", 153710 },	-- Deadly Solstone
+												{ "o", 281388 },	-- Jani's Stash
+											},
 										}),
 									},
 								}),
@@ -1979,7 +1982,10 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									groups = {
 										objective(1, {	-- 0/20 Deadly Solstone
-											provider = { "i", 153710 },	-- Deadly Solstone
+											providers = {
+												{ "i", 153710 },	-- Deadly Solstone
+												{ "o", 281388 },	-- Jani's Stash
+											},
 										}),
 									},
 								}),
@@ -2521,10 +2527,16 @@ root(ROOTS.ExpansionFeatures,
 									races = HORDE_ONLY,
 									groups = {
 										objective(1, {	-- 0/1 Sturdy Axe
-											provider = { "i", 156514 },	-- Sturdy Axe
+											providers = {
+												{ "i", 156514 },	-- Sturdy Axe
+												{ "o", 279749 },	-- Sturdy Axe
+											},
 										}),
 										objective(3, {	-- 0/5 Freshly-Chopped Wood
-											provider = { "i", 156531 },	-- Freshly-Chopped Wood
+											providers = {
+												{ "i", 156531 },	-- Freshly-Chopped Wood
+												{ "o", 279752 },	-- Pile of Wood
+											},
 										}),
 									},
 								}),
@@ -2534,10 +2546,16 @@ root(ROOTS.ExpansionFeatures,
 									races = ALLIANCE_ONLY,
 									groups = {
 										objective(1, {	-- 0/1 Sturdy Axe
-											provider = { "i", 161130 },	-- Sturdy Axe
+											providers = {
+												{ "i", 161130 },	-- Sturdy Axe
+												{ "o", 279749 },	-- Sturdy Axe
+											},
 										}),
 										objective(3, {	-- 0/5 Freshly-Chopped Wood
-											provider = { "i", 156531 },	-- Freshly-Chopped Wood
+											providers = {
+												{ "i", 156531 },	-- Freshly-Chopped Wood
+												{ "o", 279752 },	-- Pile of Wood
+											},
 										}),
 									},
 								}),

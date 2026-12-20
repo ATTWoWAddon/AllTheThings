@@ -759,7 +759,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								coord = { 42.5, 73.6, 1644 },	-- Ember Court
 								groups = {
 									objective(1, {	-- 0/10 Stolen Memento
-										provider = { "i", 182186 },	-- Stolen Memento
+										providers = {
+											{ "i", 182186 },	-- Stolen Memento
+											{ "o", 356885 },	-- Stolen Memento
+										},
 									}),
 								},
 							}),
@@ -1028,16 +1031,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									-- TODO: might also be tied to purchase of Staff: Stage Crew, which i purchased right after scenario
 									groups = {
 										objective(1, {	-- 0/1 Fresh Ardenweald Anima
-											provider = { "i", 182360 },	-- Fresh Ardenweald Anima
+											providers = {
+												{ "i", 182360 },	-- Fresh Ardenweald Anima
+												{ "o", 357336 },	-- Fresh Ardenweald Anima
+											},
 										}),
 										objective(2, {	-- 0/1 Fresh Bastion Anima
-											provider = { "i", 182358 },	-- Fresh Bastion Anima
+											providers = {
+												{ "i", 182358 },	-- Fresh Bastion Anima
+												{ "o", 357335 },	-- Fresh Bastion Anima
+											},
 										}),
 										objective(3, {	-- 0/1 Fresh Maldraxxus Anima
-											provider = { "i", 182359 },	-- Fresh Maldraxxus Anima
+											providers = {
+												{ "i", 182359 },	-- Fresh Maldraxxus Anima
+												{ "o", 357337 },	-- Fresh Maldraxxus Anima
+											},
 										}),
 										objective(4, {	-- 0/1 Fresh Revendreth Anima
-											provider = { "i", 182361 },	-- Fresh Revendreth Anima
+											providers = {
+												{ "i", 182361 },	-- Fresh Revendreth Anima
+												{ "o", 357338 },	-- Fresh Revendreth Anima
+											},
+											coord = { 76.8, 64.8, REVENDRETH },
 										}),
 										i(181533),	-- Stock: Anima Samples (EC!)
 									},
@@ -1106,7 +1122,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									isWorldQuest = true,	-- shows up in /attwq without this despite having no attached collectibles
 									groups = {
 										objective(1, {	-- 0/1 Banana Beef Pudding
-											provider = { "i", 172069 },	-- Banana Beef Pudding
+											providers = {
+												{ "i", 172069 },	-- Banana Beef Pudding
+												{ "o", 356717 },	-- Droman Aliothe's Substantial Tribute
+												{ "o", 344588 },	-- Stewart's Stewpendous Stew
+											},
+											coord = { 41.4, 49.1, BASTION },
 										}),
 										objective(2, {	-- 0/30 Aethereal Meat
 											provider = { "i", 172052 },	-- Aethereal Meat
@@ -1172,16 +1193,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									minReputation = { FACTION_THE_EMBER_COURT, HONORED },
 									groups = {
 										objective(1, {	-- 0/1 Band Promotional Posters
-											provider = { "i", 182302 },	-- Band Promotional Posters
+											providers = {
+												{ "i", 182302 },	-- Band Promotional Posters
+												{ "o", 357159 },	-- Stack of Promotional Posters
+											},
+											coord = { 55.2, 43.7, REVENDRETH },
 										}),
 										objective(5, {	-- 0/1 Confiscated Instruments
-											provider = { "i", 182310 },	-- Confiscated Instruments
+											providers = {
+												{ "i", 182310 },	-- Confiscated Instruments
+												{ "o", 357156 },	-- Confiscated Instruments
+											},
+											coord = { 52.9, 43.3, REVENDRETH },
 										}),
 										objective(6, {	-- 0/1 Confiscated Stage Lights
-											provider = { "i", 182311 },	-- Confiscated Stage Lights
+											providers = {
+												{ "i", 182311 },	-- Confiscated Stage Lights
+												{ "o", 357205 },	-- Confiscated Stage Lights
+											},
+											coord = { 52.2, 46.9, REVENDRETH },
 										}),
 										objective(7, {	-- 0/1 Confiscated Stage Props
-											provider = { "i", 182312 },	-- Confiscated Stage Props
+											providers = {
+												{ "i", 182312 },	-- Confiscated Stage Props
+												{ "o", 357206 },	-- Confiscated Stage Props
+											},
+											coord = { 50.4, 48.5, REVENDRETH },
 										}),
 										i(176132),	-- Contract: Lost Chalice Band (EC!)
 									},
@@ -1237,7 +1274,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											provider = { "i", 181367 },	-- Ta Cartel Restock List
 										}),
 										objective(4, {	-- 0/1 Glenzu Original
-											provider = { "i", 181356 },	-- Glenzu Original
+											providers = {
+												{ "i", 181356 },	-- Glenzu Original
+												{ "o", 358380 },	-- Glenzu Original
+											},
 										}),
 										i(176128),	-- Contract: Mortal Reminders (EC!)
 									},
@@ -1369,7 +1409,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											cr = 171337,	-- Bloated Lootfly
 										}),
 										objective(2, {	-- 0/50 Candle Wax Chunk
-											provider = { "i", 181473 },	-- Candle Wax Chunk
+											providers = {
+												{ "i", 181473 },	-- Candle Wax Chunk
+												{ "o", 357526 },	-- Empty Water Bucket
+												{ "o", 355945 },	-- Candle Drip
+												{ "o", 355943 },	-- Large Candle Stub
+												{ "o", 355944 },	-- Small Candle Stub
+											},
+											coords = {
+												{ 63.3, 61.4, REVENDRETH },
+												{ 60.6, 60.5, REVENDRETH },
+												{ 61.7, 60.5, REVENDRETH },
+												{ 61.9, 64.4, REVENDRETH },
+												{ 62.3, 62.3, REVENDRETH },
+												{ 61.8, 59.4, REVENDRETH },
+												{ 63.2, 60.3, REVENDRETH },
+											},
 										}),
 										i(176126),	-- Contract: Traditional Theme (EC!)
 									},
@@ -1957,16 +2012,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									minReputation = { FACTION_THE_EMBER_COURT, FRIENDLY },
 									groups = {
 										objective(1, {	-- 0/1 Forgotten Sweetcheese
-											provider = { "i", 182355 },	-- Forgotten Sweetcheese
+											providers = {
+												{ "i", 182355 },	-- Forgotten Sweetcheese
+												{ "o", 357334 },	-- Forgotten Sweetcheese
+											},
 										}),
 										objective(2, {	-- 0/1 Aged Windcheese
-											provider = { "i", 182356 },	-- Aged Windcheese
+											providers = {
+												{ "i", 182356 },	-- Aged Windcheese
+												{ "o", 357333 },	-- Aged Windcheese
+											},
 										}),
 										objective(3, {	-- 0/1 Soggy Kelpcheese
-											provider = { "i", 182357 },	-- Soggy Kelpcheese
+											providers = {
+												{ "i", 182357 },	-- Soggy Kelpcheese
+												{ "o", 357332 },	-- Soggy Kelpcheese
+											},
 										}),
 										objective(4, {	-- 0/1 Sourbread Yeast Starter
-											provider = { "i", 182365 },	-- Sourbread Yeast Starter
+											providers = {
+												{ "i", 182365 },	-- Sourbread Yeast Starter
+												{ "o", 357341 },	-- Abandoned Jar
+											},
 										}),
 										i(181532),	-- Stock: Appetizers (EC!)
 									},

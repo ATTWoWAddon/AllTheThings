@@ -849,10 +849,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				_drop = { "g" },	-- make items stop showing up that are not actually rewarded by this quest
 				groups = {
 					objective(2, {	-- 0/8 Assorted Curios
-						provider = { "i", 182734 },	-- Assorted Curios
+						providers = {
+							{ "i", 182734 },	-- Assorted Curios
+							{ "o", 357633 },	-- Broker Shipment
+						},
 					}),
 					objective(3, {	-- 0/1 Domination Blade
-						provider = { "i", 182735 },	-- Domination Blade
+						providers = {
+							{ "i", 182735 },	-- Domination Blade
+							{ "o", 357633 },	-- Broker Shipment
+						},
 					}),
 				},
 			}),
@@ -1112,7 +1118,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				-- coordinates vary because it's on a moving ship/necropolis
 				groups = {
 					objective(1, {	-- 0/1 Bindings of Fleshcrafting
-						provider = { "i", 182249 },	-- Bindings of Fleshcrafting
+						providers = {
+							{ "i", 182249 },	-- Bindings of Fleshcrafting
+							{ "o", 357094 },	-- Foreman's Chest
+						},
 					}),
 				},
 			}),

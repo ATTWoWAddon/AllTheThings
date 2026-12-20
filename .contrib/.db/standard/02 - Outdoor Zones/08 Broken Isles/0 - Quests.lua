@@ -375,7 +375,10 @@ maproot(BROKEN_ISLES, {
 						maps = { 764, 765, 766, 767, 768, 769, 770, 771, 772 },	-- The Nighthold
 						groups = {
 							objective(1, {	-- 0/8 Nightshard
-								provider = { "i", 140199 },	-- Nightshard
+								providers = {
+									{ "i", 140199 },	-- Nightshard
+									{ "o", 248513 },	-- Felbound Chest
+								},
 							}),
 						},
 					}),

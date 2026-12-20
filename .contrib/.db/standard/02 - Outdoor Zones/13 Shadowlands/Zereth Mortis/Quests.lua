@@ -51,10 +51,18 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 28.9, 53.5, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/1 Quadrangular Object
-							provider = { "i", 187845 },	-- Quadrangular Object
+							providers = {
+								{ "i", 187845 },	-- Quadrangular Object
+								{ "o", 370501 },	-- Quadrangular Object
+							},
+							coord = { 27.2, 52.7, ZERETH_MORTIS },
 						}),
 						objective(2, {	-- 0/1 Triangular Object
-							provider = { "i", 187846 },	-- Triangular Object
+							providers = {
+								{ "i", 187846 },	-- Triangular Object
+								{ "o", 370502 },	-- Triangular Object
+							},
+							coord = { 27.2, 54.4, ZERETH_MORTIS },
 						}),
 					},
 				}),
@@ -1539,7 +1547,21 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 33.7, 59.8, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/10 Suspicious Papers
-							provider = { "i", 187626 },	-- Suspicious Papers
+							providers = {
+								{ "i", 187626 },	-- Suspicious Papers
+								{ "o", 370402 },	-- Hidden Notes
+								{ "o", 370401 },	-- Hidden Satchel
+								{ "o", 370394 },	-- Hidden Equipment
+							},
+							coords = {
+								{ 33.1, 57.0, ZERETH_MORTIS },
+								{ 33.2, 55.9, ZERETH_MORTIS },
+								{ 34.6, 56.1, ZERETH_MORTIS },
+								{ 35.4, 57.8, ZERETH_MORTIS },
+								{ 34.4, 58.4, ZERETH_MORTIS },
+								{ 32.9, 59.1, ZERETH_MORTIS },
+								{ 33.7, 54.7, ZERETH_MORTIS },
+							},
 						}),
 					},
 				}),
@@ -1841,7 +1863,23 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				coord = { 61.2, 51.5, ZERETH_MORTIS },
 				groups = {
 					objective(1, {	-- 0/10 Strange Artifact
-						provider = { "i", 188738 },	-- Strange Artifact
+						providers = {
+							{ "i", 188738 },	-- Strange Artifact
+							{ "o", 374928 },	-- Buried Artifact
+							{ "o", 374927 },	-- Buried Artifact
+						},
+						coords = {
+							{ 47.2, 42.4, ZERETH_MORTIS },
+							{ 47.7, 47.6, ZERETH_MORTIS },
+							{ 48.8, 45.4, ZERETH_MORTIS },
+							{ 48.9, 44.4, ZERETH_MORTIS },
+							{ 49.2, 47.2, ZERETH_MORTIS },
+							{ 50.1, 45.1, ZERETH_MORTIS },
+							{ 51.2, 45.9, ZERETH_MORTIS },
+							{ 52.3, 47.2, ZERETH_MORTIS },
+							{ 52.7, 45.9, ZERETH_MORTIS },
+							{ 48.4, 42.4, ZERETH_MORTIS },
+						},
 					}),
 				},
 			}),
@@ -2215,7 +2253,18 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						coord = { 65.8, 45.8, ZERETH_MORTIS },
 					}),
 					objective(2, {	-- 0/6 Sacred Relic
-						provider = { "i", 187996 },	-- Sacred Relic
+						providers = {
+							{ "i", 187996 },	-- Sacred Relic
+							{ "o", 373479 },	-- Sacred Relic
+						},
+						coords = {
+							{ 64.2, 48.1, ZERETH_MORTIS },
+							{ 65.1, 45.8, ZERETH_MORTIS },
+							{ 65.2, 43.8, ZERETH_MORTIS },
+							{ 65.4, 42.4, ZERETH_MORTIS },
+							{ 66.4, 43.8, ZERETH_MORTIS },
+							{ 66.4, 45.2, ZERETH_MORTIS },
+						},
 					}),
 				},
 			}),

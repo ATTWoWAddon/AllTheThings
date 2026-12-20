@@ -98,7 +98,19 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 71.4, 38.7, MECHAGON },
 				groups = {
 					objective(1, {	-- 0/4 Mechaspider Leg
-						provider = { "i", 168281 },	-- Mechaspider Leg
+						providers = {
+							{ "i", 168281 },	-- Mechaspider Leg
+							{ "o", 326065 },	-- Mechacrawler Legs
+						},
+						coords = {
+							{ 53.9, 30.2, MECHAGON },
+							{ 56.0, 31.3, MECHAGON },
+							{ 57.4, 21.4, MECHAGON },
+							{ 58.1, 27.5, MECHAGON },
+							{ 60.4, 24.2, MECHAGON },
+							{ 61.4, 29.4, MECHAGON },
+							{ 65.3, 24.9, MECHAGON },
+						},
 					}),
 					objective(2, {	-- 0/12 Toe Spring
 						providers = {
@@ -164,7 +176,23 @@ maproot(KUL_TIRAS, MECHAGON, {
 						cr = 154213,	-- Upgraded Sentry
 					}),
 					objective(3, {	-- 0/2 Sentry Heel Nut
-						provider = { "i", 169212 },	-- Sentry Heel Nut
+						providers = {
+							{ "i", 169212 },	-- Sentry Heel Nut
+							{ "o", 327586 },	-- Scrap Pile
+						},
+						coords = {
+							{ 62.4, 29.7, MECHAGON },
+							{ 65.9, 28.4, MECHAGON },
+							{ 66.8, 42.4, MECHAGON },
+							{ 67.0, 38.4, MECHAGON },
+							{ 67.1, 33.4, MECHAGON },
+							{ 67.4, 25.2, MECHAGON },
+							{ 68.2, 29.4, MECHAGON },
+							{ 69.4, 33.0, MECHAGON },
+							{ 69.9, 42.4, MECHAGON },
+							{ 70.9, 38.4, MECHAGON },
+						},
+						cr = 154213,	-- Upgraded Sentry
 					}),
 				},
 			}),
@@ -206,7 +234,25 @@ maproot(KUL_TIRAS, MECHAGON, {
 				coord = { 70.8, 39.1, MECHAGON },
 				groups = {
 					objective(1, {	-- 0/10 Damaged Energy Cell
-						provider = { "i", 167233 },	-- Damaged Energy Cell
+						providers = {
+							{ "i", 167233 },	-- Damaged Energy Cell
+							{ "o", 322748 },	-- Destroyed Security Turret
+							{ "o", 322762 },	-- Destroyed Security Alarm
+							{ "o", 322764 },	-- Destroyed Scraphound
+							{ "o", 322763 },	-- Dud Missile
+						},
+						coords = {
+							{ 72.4, 32.1, MECHAGON },
+							{ 72.6, 38.2, MECHAGON },
+							{ 70.1, 36.4, MECHAGON },
+							{ 70.3, 31.4, MECHAGON },
+							{ 71.3, 38.4, MECHAGON },
+							{ 73.3, 34.2, MECHAGON },
+							{ 68.4, 35.0, MECHAGON },
+							{ 71.4, 34.0, MECHAGON },
+							{ 69.5, 35.4, MECHAGON },
+							{ 71.0, 32.9, MECHAGON },
+						},
 					}),
 				},
 			}),
@@ -357,16 +403,44 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 				groups = {
 					objective(2, {	-- 0/1 Old Parchment
-						provider = { "i", 168223 },	-- Old Parchment
+						providers = {
+							{ "i", 168223 },	-- Old Parchment
+							{ "o", 325908 },	-- Waterlogged Scroll Case
+						},
+						coords = {
+							{ 76.3, 59.4, MECHAGON },
+							{ 79.4, 64.1, MECHAGON },
+							{ 79.4, 73.4, MECHAGON },
+							{ 83.8, 70.4, MECHAGON },
+						},
 					}),
 					objective(3, {	-- 0/1 Rusty Knife
 						provider = { "i", 168235 },	-- Rusty Knife
 					}),
 					objective(4, {	-- 0/1 Hearthstone Card
-						provider = { "i", 168236 },	-- Hearthstone Card
+						providers = {
+							{ "i", 168236 },	-- Hearthstone Card
+							{ "o", 325966 },	-- Hearthstone Card
+						},
+						coords = {
+							{ 76.4, 64.4, MECHAGON },
+							{ 80.3, 70.4, MECHAGON },
+							{ 81.1, 56.0, MECHAGON },
+							{ 83.0, 60.9, MECHAGON },
+						},
 					}),
 					objective(5, {	-- 0/1 Ancient Runestone
-						provider = { "i", 168234 },	-- Ancient Runestone
+						providers = {
+							{ "i", 168234 },	-- Ancient Runestone
+							{ "o", 325965 },	-- Dirt Pile
+						},
+						coords = {
+							{ 76.3, 59.4, MECHAGON },
+							{ 80.8, 71.6, MECHAGON },
+							{ 81.1, 56.0, MECHAGON },
+							{ 81.4, 60.2, MECHAGON },
+							{ 82.6, 66.5, MECHAGON },
+						},
 					}),
 					i(168256, {	-- Night Elf Ring
 						description = "You need to be on either |cFFFFD700A Growing Mytery|r, |cFFFFD700Time for Heroics|r, |cFFFFD700Deck 'Em|r or |cFFFFD700A Historical Mess|r to get this item.",
@@ -693,7 +767,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 						coord = { 16.0, 84.8, MECHAGON },
 					}),
 					objective(2, {	-- 0/1 Murloc Treasure
-						provider = { "i", 169222 },	-- Murloc Treasure
+						providers = {
+							{ "i", 169222 },	-- Murloc Treasure
+							{ "o", 327615 },	-- Murloc Treasure
+						},
+						coord = { 16.4, 81.8, MECHAGON },
 					}),
 					objective(3, {	-- 0/1 Chief's Key
 						provider = { "i", 169221 },	-- Chief's Key
@@ -1034,7 +1112,15 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/5 Particularly Dense Rock
-						provider = { "i", 167902 },	-- Particularly Dense Rock
+						providers = {
+							{ "i", 167902 },	-- Particularly Dense Rock
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
 					}),
 				},
 			}),
@@ -1044,7 +1130,15 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/5 Curious Murloc Horn
-						provider = { "i", 167905 },	-- Curious Murloc Horn
+						providers = {
+							{ "i", 167905 },	-- Curious Murloc Horn
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
 					}),
 				},
 			}),
@@ -1054,7 +1148,15 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/5 Unidentified Mass
-						provider = { "i", 167912 },	-- Unidentified Mass
+						providers = {
+							{ "i", 167912 },	-- Unidentified Mass
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
 					}),
 				},
 			}),
@@ -1174,7 +1276,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 						coord = { 61.8, 39.8, MECHAGON },
 					}),
 					objective(4, {	-- 0/1 Sixteen-Servo-Actuator
-						provider = { "i", 167175 },	-- Sixteen-Servo-Actuator
+						providers = {
+							{ "i", 167175 },	-- Sixteen-Servo-Actuator
+							{ "o", 322629 },	-- Bondo's Strongbox
+						},
+						coord = { 61.9, 39.9, MECHAGON },
 					}),
 					objective(5, {	-- 0/1 Strongbox Key
 						provider = { "i", 167176 },	-- Strongbox Key
@@ -1993,7 +2099,22 @@ maproot(KUL_TIRAS, MECHAGON, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/20 Useful Bits and Pieces
-						provider = { "i", 169686 },	-- Useful Bits and Pieces
+						providers = {
+							{ "i", 169686 },	-- Useful Bits and Pieces
+							{ "o", 329714 },	-- Useful Bits and Pieces
+						},
+						coords = {
+							{ 37.7, 29.9, MECHAGON },
+							{ 39.0, 39.4, MECHAGON },
+							{ 39.3, 32.8, MECHAGON },
+							{ 40.4, 30.4, MECHAGON },
+							{ 41.2, 42.2, MECHAGON },
+							{ 42.1, 48.1, MECHAGON },
+							{ 42.7, 33.1, MECHAGON },
+							{ 43.4, 51.0, MECHAGON },
+							{ 44.2, 33.9, MECHAGON },
+							{ 44.2, 40.3, MECHAGON },
+						},
 					}),
 				},
 			}),
@@ -2006,7 +2127,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 						provider = { "i", 166846 },	-- Spare Parts
 					}),
 					objective(2, {	-- 0/1 Energy Cell
-						provider = { "i", 170500 },	-- Energy Cell
+						providers = {
+							{ "i", 170500 },	-- Energy Cell
+							{ "o", 332623 },	-- Mechanized Chest
+						},
+						coord = { 52.4, 61.7, MECHAGON },
 					}),
 				},
 			}),

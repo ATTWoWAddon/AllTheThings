@@ -121,7 +121,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							},
 						}),
 						objective(2, {	-- 0/5 Windtossed Feather
-							provider = { "i", 194452 },	-- Windtossed Feather
+							providers = {
+								{ "i", 194452 },	-- Windtossed Feather
+								{ "o", 377560 },	-- Windtossed Feather
+							},
+							coords = {
+								{ 76.8, 79.6, OHNAHRAN_PLAINS },
+								{ 78.0, 77.4, OHNAHRAN_PLAINS },
+								{ 78.3, 73.8, OHNAHRAN_PLAINS },
+								{ 78.4, 80.1, OHNAHRAN_PLAINS },
+								{ 78.8, 75.2, OHNAHRAN_PLAINS },
+								{ 79.0, 76.2, OHNAHRAN_PLAINS },
+								{ 79.4, 73.9, OHNAHRAN_PLAINS },
+								{ 79.4, 79.7, OHNAHRAN_PLAINS },
+								{ 79.5, 77.4, OHNAHRAN_PLAINS },
+							},
 						}),
 					},
 				}),
@@ -163,7 +177,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							},
 						}),
 						objective(2, {	-- 0/8 Nokhud Armament
-							provider = { "i", 199477 },	-- Nokhud Armament
+							providers = {
+								{ "i", 199477 },	-- Nokhud Armament
+								{ "o", 381190 },	-- Nokhud Spear
+								{ "o", 381192 },	-- Nokhud Axe
+								{ "o", 381191 },	-- Nokhud Shield
+							},
+							coords = {
+								{ 41.3, 39.4, OHNAHRAN_PLAINS },
+								{ 41.6, 40.6, OHNAHRAN_PLAINS },
+								{ 40.4, 40.8, OHNAHRAN_PLAINS },
+							},
 						}),
 					},
 				}),
@@ -271,7 +295,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 71.4, 31.0, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/12 River Whelk
-							provider = { "i", 192603 },	-- River Whelk
+							providers = {
+								{ "i", 192603 },	-- River Whelk
+								{ "o", 377055 },	-- Submerged Basket
+							},
+							coords = {
+								{ 74.0, 26.3, OHNAHRAN_PLAINS },
+								{ 74.1, 25.3, OHNAHRAN_PLAINS },
+								{ 75.3, 24.3, OHNAHRAN_PLAINS },
+								{ 76.0, 26.2, OHNAHRAN_PLAINS },
+							},
 						}),
 					},
 				}),
@@ -338,7 +371,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 71.4, 31.0, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/8 Fragrant Bloom
-							provider = { "i", 191839 },	-- Fragrant Bloom
+							providers = {
+								{ "i", 191839 },	-- Fragrant Bloom
+								{ "o", 376034 },	-- Fragrant Bloom
+							},
+							coords = {
+								{ 81.4, 25.8, OHNAHRAN_PLAINS },
+								{ 81.4, 30.4, OHNAHRAN_PLAINS },
+								{ 81.8, 27.0, OHNAHRAN_PLAINS },
+								{ 81.8, 28.2, OHNAHRAN_PLAINS },
+								{ 83.2, 28.7, OHNAHRAN_PLAINS },
+								{ 83.4, 24.0, OHNAHRAN_PLAINS },
+								{ 83.4, 25.0, OHNAHRAN_PLAINS },
+							},
 						}),
 						objective(2, {	-- 0/6 Mudfin Pouch
 							provider = { "i", 191840 },	-- Mudfin Pouch

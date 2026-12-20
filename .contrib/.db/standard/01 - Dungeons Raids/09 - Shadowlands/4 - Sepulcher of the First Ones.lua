@@ -954,7 +954,10 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						qg = 184601,	-- Highlord Bolvar Fordragon
 						groups = {
 							objective(1, {	-- 0/4 Mourne Fragment
-								provider = { "i", 190967 },	-- Mourne Fragment
+								providers = {
+									{ "i", 190967 },	-- Mourne Fragment
+									{ "o", 375901 },	-- Treasures of the First Ones
+								},
 							}),
 						},
 					}),
@@ -1011,7 +1014,10 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						qg = 184601,	-- Highlord Bolvar Fordragon
 						groups = {
 							objective(1, {	-- 0/4 Mourne Fragment
-								provider = { "i", 190966 },	-- Mourne Fragment
+								providers = {
+									{ "i", 190966 },	-- Mourne Fragment
+									{ "o", 375901 },	-- Treasures of the First Ones
+								},
 							}),
 						},
 					}),
@@ -1041,7 +1047,10 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},	--
 						groups = {
 							objective(1, {	-- 0/4 Mourne Fragment
-								provider = { "i", 190959 },	-- Mourne Fragment
+								providers = {
+									{ "i", 190959 },	-- Mourne Fragment
+									{ "o", 375901 },	-- Treasures of the First Ones
+								},
 							}),
 						},
 					}),

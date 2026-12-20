@@ -753,7 +753,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							coord = { 48.0, 65.3, NAIGTAL },
 							groups = {
 								objective(2, {	-- 0/5 Mana Spore
-									provider = { "i", 269934 },	-- Mana Spore
+									providers = {
+										{ "i", 269934 },	-- Mana Spore
+										{ "o", 657946 },	-- Mana Spore Sac
+									},
+									coords = {
+										{ 43.2, 57.3, NAIGTAL },
+										{ 44.0, 62.9, NAIGTAL },
+										{ 46.4, 63.8, NAIGTAL },
+										{ 48.0, 65.4, NAIGTAL },
+										{ 50.1, 60.8, NAIGTAL },
+									},
 								}),
 							},
 						}),
@@ -763,7 +773,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							coord = { 63.1, 55.0, NAIGTAL },
 							groups = {
 								objective(2, {	-- 0/5 Mana Spore
-									provider = { "i", 276276 },	-- Mana Spore
+									providers = {
+										{ "i", 276276 },	-- Mana Spore
+										{ "o", 657951 },	-- Mana Spore Sac
+									},
 								}),
 							},
 						}),

@@ -305,14 +305,39 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Grizzek's Rocket Hop
-						provider = { "i", 165943 },	-- Grizzek's Rocket Hop
+						providers = {
+							{ "i", 165943 },	-- Grizzek's Rocket Hop
+							{ "o", 315934 },	-- Grizzek's Rocket Hop
+							{ "o", 316969 },	-- Grizzek's Rocket Hop
+							{ "o", 312184 },	-- Grizzek's Rocket Hop
+						},
+						coord = { 37.3, 51.8, DRUSTVAR },
 					}),
 					objective(2, {	-- 0/8 Shadoweye Scout slain
 						provider = { "n", 146819 },	-- Shadoweye Scout
 						coord = { 36.0, 49.8, DRUSTVAR },
 					}),
 					objective(3, {	-- 0/8 Spy Gear
-						provider = { "i", 165656 },	-- Spy Gear
+						providers = {
+							{ "i", 165656 },	-- Spy Gear
+							{ "o", 311147 },	-- Spy Gear
+							{ "o", 311149 },	-- Spy Gear
+							{ "o", 311148 },	-- Spy Gear
+							{ "o", 310747 },	-- Spy Gear
+							{ "o", 311143 },	-- Spy Gear
+							{ "o", 311140 },	-- Spy Gear
+						},
+						coords = {
+							{ 37.1, 50.2, DRUSTVAR },
+							{ 37.3, 48.5, DRUSTVAR },
+							{ 37.3, 51.9, DRUSTVAR },
+							{ 37.4, 47.4, DRUSTVAR },
+							{ 35.7, 51.1, DRUSTVAR },
+							{ 36.1, 49.8, DRUSTVAR },
+							{ 36.3, 53.2, DRUSTVAR },
+							{ 38.1, 52.9, DRUSTVAR },
+							{ 38.4, 47.1, DRUSTVAR },
+						},
 					}),
 				},
 			}),
@@ -1309,7 +1334,17 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						coord = { 71.0, 52.0, DRUSTVAR },
 					}),
 					objective(2, {	-- 0/9 Mudfish Innards
-						provider = { "i", 167097 },	-- Mudfish Innards
+						providers = {
+							{ "i", 167097 },	-- Mudfish Innards
+							{ "o", 302939 },	-- Intact Mudfish
+							{ "o", 290775 },	-- Intact Mudfish
+						},
+						coords = {
+							{ 70.0, 49.8, DRUSTVAR },
+							{ 70.4, 52.2, DRUSTVAR },
+							{ 70.4, 54.3, DRUSTVAR },
+							{ 69.6, 55.6, DRUSTVAR },
+						},
 					}),
 					objective(3, {	-- 0/5 Fishing Rod reeled in
 						provider = { "n", 144217 },	-- Fishing Rod
@@ -1324,7 +1359,17 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						coord = { 71.0, 52.0, DRUSTVAR },
 					}),
 					objective(2, {	-- 0/9 Mudfish Innards
-						provider = { "i", 167097 },	-- Mudfish Innards
+						providers = {
+							{ "i", 167097 },	-- Mudfish Innards
+							{ "o", 302939 },	-- Intact Mudfish
+							{ "o", 290775 },	-- Intact Mudfish
+						},
+						coords = {
+							{ 70.0, 49.8, DRUSTVAR },
+							{ 70.4, 52.2, DRUSTVAR },
+							{ 70.4, 54.3, DRUSTVAR },
+							{ 69.6, 55.6, DRUSTVAR },
+						},
 					}),
 					objective(3, {	-- 0/5 Fishing Rods reeled in
 						provider = { "n", 144217 },	-- Fishing Rod
@@ -1486,7 +1531,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Golden Beryl
-						provider = { "i", 153700 },	-- Golden Beryl
+						providers = {
+							{ "i", 153700 },	-- Golden Beryl
+							{ "o", 322616 },	-- Precious Geode
+							{ "o", 322617 },	-- Precious Geode
+							{ "o", 322618 },	-- Precious Geode
+						},
 					}),
 				},
 			}),
@@ -1521,7 +1571,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Rubellite
-						provider = { "i", 153701 },	-- Rubellite
+						providers = {
+							{ "i", 153701 },	-- Rubellite
+							{ "o", 322618 },	-- Precious Geode
+							{ "o", 322619 },	-- Precious Geode
+							{ "o", 322615 },	-- Precious Geode
+						},
 					}),
 				},
 			}),

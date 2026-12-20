@@ -142,7 +142,11 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 61.5, 51.6, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/1 Protoform Catalyst
-							provider = { "i", 189499 },	-- Protoform Catalyst
+							providers = {
+								{ "i", 189499 },	-- Protoform Catalyst
+								{ "o", 375227 },	-- Protoform Catalyst
+							},
+							coord = { 61.3, 51.6, ZERETH_MORTIS },
 						}),
 					},
 				}),
@@ -152,10 +156,22 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 70.2, 28.6, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/1 Cervid Lattice
-							provider = { "i", 189500 },	-- Cervid Lattice
+							providers = {
+								{ "i", 189500 },	-- Cervid Lattice
+								{ "o", 375223 },	-- Repository Vault
+							},
+							coord = { 70.6, 27.3, ZERETH_MORTIS },
 						}),
 						objective(2, {	-- 0/3 Protoform Tool
-							provider = { "i", 189501 },	-- Protoform Tool
+							providers = {
+								{ "i", 189501 },	-- Protoform Tool
+								{ "o", 375222 },	-- Protoform Tool
+							},
+							coords = {
+								{ 70.1, 27.7, ZERETH_MORTIS },
+								{ 70.7, 29.1, ZERETH_MORTIS },
+								{ 71.3, 27.8, ZERETH_MORTIS },
+							},
 						}),
 						i(189500),	-- Cervid Lattice
 						i(189457),	-- Schematic: Deathrunner (RECIPE!)

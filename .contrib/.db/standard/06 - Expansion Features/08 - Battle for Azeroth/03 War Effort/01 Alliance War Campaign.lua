@@ -653,7 +653,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						races = ALLIANCE_ONLY,
 						groups = {
 							objective(1, {	-- 0/8 Bundle of Supplies
-								provider = { "i", 160249 },	-- Bundle of Supplies
+								providers = {
+									{ "i", 160249 },	-- Bundle of Supplies
+									{ "o", 287955 },	-- 7th Legion Supply Crate
+								},
+								coords = {
+									{ 77.4, 52.0, ZULDAZAR },
+									{ 78.4, 52.1, ZULDAZAR },
+									{ 79.3, 53.3, ZULDAZAR },
+									{ 80.1, 55.1, ZULDAZAR },
+									{ 80.2, 51.2, ZULDAZAR },
+									{ 80.7, 52.6, ZULDAZAR },
+									{ 81.1, 53.9, ZULDAZAR },
+									{ 81.4, 51.6, ZULDAZAR },
+									{ 82.1, 56.6, ZULDAZAR },
+									{ 82.2, 52.9, ZULDAZAR },
+								},
 							}),
 						},
 					}),
@@ -718,7 +733,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						races = ALLIANCE_ONLY,
 						groups = {
 							objective(1, {	-- 0/9 Firelands Slag
-								provider = { "i", 159910 },	-- Firelands Slag
+								providers = {
+									{ "i", 159910 },	-- Firelands Slag
+									{ "o", 288475 },	-- Firelands Slag
+								},
+								coords = {
+									{ 39.0, 72.5, ZULDAZAR },
+									{ 39.1, 73.8, ZULDAZAR },
+								},
 							}),
 						},
 					}),
@@ -1938,7 +1960,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						races = ALLIANCE_ONLY,
 						groups = {
 							objective(1, {	-- 0/12 Azerite Infused Ore
-								provider = { "i", 165759 },	-- Azerite Infused Ore
+								providers = {
+									{ "i", 165759 },	-- Azerite Infused Ore
+									{ "o", 311527 },	-- Crate of Ore
+									{ "o", 312307 },	-- Azerite Infused Ore
+								},
+								coords = {
+									{ 32.6, 70.6, ZULDAZAR },
+									{ 33.9, 67.8, ZULDAZAR },
+									{ 33.9, 69.4, ZULDAZAR },
+									{ 34.6, 71.4, ZULDAZAR },
+									{ 34.9, 66.9, ZULDAZAR },
+									{ 35.3, 69.4, ZULDAZAR },
+									{ 35.7, 71.8, ZULDAZAR },
+									{ 35.9, 67.9, ZULDAZAR },
+									{ 36.4, 70.5, ZULDAZAR },
+									{ 36.8, 71.5, ZULDAZAR },
+								},
 							}),
 						},
 					}),
@@ -2277,19 +2315,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						races = ALLIANCE_ONLY,
 						groups = {
 							objective(2, {	-- 0/1 Suspiciously Encrypted Letter
-								provider = { "i", 167065 },	-- Suspiciously Encrypted Letter
+								providers = {
+									{ "i", 167065 },	-- Suspiciously Encrypted Letter
+									{ "o", 322031 },	-- Suspicious Correspondence
+								},
+								coord = { 79.1, 78.8, TIRAGARDE_SOUND },
 							}),
 							objective(3, {	-- 0/1 An Annotated Recipe
-								provider = { "i", 167149 },	-- An Annotated Recipe
+								providers = {
+									{ "i", 167149 },	-- An Annotated Recipe
+									{ "o", 322677 },	-- Suspicious Correspondence
+								},
+								coord = { 77.6, 76.4, TIRAGARDE_SOUND },
 							}),
 							objective(4, {	-- 0/1 A Pile of Betting Slips
-								provider = { "i", 167151 },	-- A Pile of Betting Slips
+								providers = {
+									{ "i", 167151 },	-- A Pile of Betting Slips
+									{ "o", 322678 },	-- Suspicious Correspondence
+								},
+								coord = { 78.0, 76.4, TIRAGARDE_SOUND },
 							}),
 							objective(5, {	-- 0/1 Ashvane Shipping Record
-								provider = { "i", 167153 },	-- Ashvane Shipping Record
+								providers = {
+									{ "i", 167153 },	-- Ashvane Shipping Record
+									{ "o", 322679 },	-- Suspicious Correspondence
+								},
+								coord = { 78.6, 77.8, TIRAGARDE_SOUND },
 							}),
 							objective(6, {	-- 0/1 Bad Poetry
-								provider = { "i", 167154 },	-- Bad Poetry
+								providers = {
+									{ "i", 167154 },	-- Bad Poetry
+									{ "o", 322680 },	-- Suspicious Correspondence
+								},
+								coord = { 78.2, 79.0, TIRAGARDE_SOUND },
 							}),
 						},
 					}),

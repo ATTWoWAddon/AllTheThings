@@ -99,7 +99,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 67.5, 68.5, REVENDRETH },
 					groups = {
 						objective(1, {	-- 0/1 Anima Canister
-							provider = { "i", 174102 },	-- Anima Canister
+							providers = {
+								{ "i", 174102 },	-- Anima Canister
+								{ "o", 339848 },	-- Anima Canister
+							},
+							coord = { 68.8, 63.8, REVENDRETH },
 						}),
 					},
 				}),
@@ -236,7 +240,16 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 64.7, 49.9, REVENDRETH },
 					groups = {
 						objective(2, {	-- 0/1 Inquisitor Stelia's Sinstone
-							provider = { "i", 174930 },	-- Inquisitor Stelia's Sinstone
+							providers = {
+								{ "i", 174930 },	-- Inquisitor Stelia's Sinstone
+								{ "o", 343620 },	-- Inquisitor Stelia's Sinstone
+							},
+							coords = {
+								{ 68.5, 53.3, REVENDRETH },
+								{ 68.9, 55.3, REVENDRETH },
+								{ 70.3, 55.2, REVENDRETH },
+								{ 70.4, 53.7, REVENDRETH },
+							},
 						}),
 						i(174998),	-- Avowed Crypt Key (QI!)
 					},
@@ -270,13 +283,25 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 67.4, 53.5, REVENDRETH },
 					groups = {
 						objective(2, {	-- 0/1 Hidden Sinstone Fragment
-							provider = { "i", 171100 },	-- Hidden Sinstone Fragment
+							providers = {
+								{ "i", 171100 },	-- Hidden Sinstone Fragment
+								{ "o", 344629 },	-- Hidden Sinstone Fragment
+							},
+							coord = { 67.8, 51.6, REVENDRETH },
 						}),
 						objective(3, {	-- 0/1 Hidden Sinstone Fragment
-							provider = { "i", 171102 },	-- Hidden Sinstone Fragment
+							providers = {
+								{ "i", 171102 },	-- Hidden Sinstone Fragment
+								{ "o", 344695 },	-- Hidden Sinstone Fragment
+							},
+							coord = { 65.3, 51.1, REVENDRETH },
 						}),
 						objective(4, {	-- 0/1 Hidden Sinstone Fragment
-							provider = { "i", 171101 },	-- Hidden Sinstone Fragment
+							providers = {
+								{ "i", 171101 },	-- Hidden Sinstone Fragment
+								{ "o", 344727 },	-- Hidden Sinstone Fragment
+							},
+							coord = { 64.9, 48.4, REVENDRETH },
 						}),
 						objective(16, {	-- 0/1 Inquisitor Sinstones
 							provider = { "i", 171103 },	-- Inquisitor Sinstones
@@ -1019,7 +1044,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 							coord = { 63.2, 60.8, REVENDRETH },
 						}),
 						objective(3, {	-- 0/1 Suspicious Message
-							provider = { "i", 178565 },	-- Suspicious Message
+							providers = {
+								{ "i", 178565 },	-- Suspicious Message
+								{ "o", 351763 },	-- Rubbish Pile
+							},
+							coord = { 63.6, 61.1, REVENDRETH },
 						}),
 						objective(4, {	-- 0/1 Manifestation killed
 							provider = { "n", 167543 },	-- Manifestation of Fear
@@ -1072,7 +1101,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 							coord = { 72.4, 73.6, REVENDRETH },
 						}),
 						objective(4, {	-- 0/1 Gem of Binding
-							provider = { "i", 171966 },	-- Gem of Binding
+							providers = {
+								{ "i", 171966 },	-- Gem of Binding
+								{ "o", 334949 },	-- Sack of Dredger Supplies
+							},
+							coord = { 74.2, 73.0, REVENDRETH },
 						}),
 					},
 				}),
@@ -1310,13 +1343,25 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 26.3, 49.0, REVENDRETH },
 					groups = {
 						objective(2, {	-- 0/1 Mirror Fragment
-							provider = { "i", 172085 },	-- Mirror Fragment
+							providers = {
+								{ "i", 172085 },	-- Mirror Fragment
+								{ "o", 335622 },	-- Mirror Fragment
+							},
+							coord = { 25.7, 48.4, REVENDRETH },
 						}),
 						objective(4, {	-- 0/1 Mirror Fragment
-							provider = { "i", 172086 },	-- Mirror Fragment
+							providers = {
+								{ "i", 172086 },	-- Mirror Fragment
+								{ "o", 335623 },	-- Mirror Fragment
+							},
+							coord = { 25.4, 47.4, REVENDRETH },
 						}),
 						objective(6, {	-- 0/1 Mirror Fragment
-							provider = { "i", 172087 },	-- Mirror Fragment
+							providers = {
+								{ "i", 172087 },	-- Mirror Fragment
+								{ "o", 335624 },	-- Mirror Fragment
+							},
+							coord = { 25.0, 48.0, REVENDRETH },
 						}),
 					},
 				}),
@@ -1515,7 +1560,23 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					cost = { { "i", 180583, 1 } },	-- Impressionable Gorger Spawn (technically this doesn't stay in your inventory, but i think this is a better way to display it - when it was added as a drop, the rare still showed up as something you needed to do, vs 'cost' that will disappear as soon as this quest is done)
 					groups = {
 						objective(1, {	-- 0/18 Endmire Vineroot
-							provider = { "i", 182314 },	-- Endmire Vineroot
+							providers = {
+								{ "i", 182314 },	-- Endmire Vineroot
+								{ "o", 358404 },	-- Endmire Vineroot
+								{ "o", 358406 },	-- Endmire Vineroot
+							},
+							coords = {
+								{ 55.6, 59.6, REVENDRETH },
+								{ 56.2, 58.4, REVENDRETH },
+								{ 56.6, 59.7, REVENDRETH },
+								{ 57.6, 60.5, REVENDRETH },
+								{ 58.5, 57.6, REVENDRETH },
+								{ 59.5, 58.3, REVENDRETH },
+								{ 60.1, 56.9, REVENDRETH },
+								{ 61.2, 55.4, REVENDRETH },
+								{ 61.4, 47.8, REVENDRETH },
+								{ 61.7, 48.8, REVENDRETH },
+							},
 						}),
 						i(182590),	-- Vinewormed Coin Pouch
 					},
@@ -1526,7 +1587,23 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 60.0, 58.0, REVENDRETH },	-- rough coords where NPC will spawn for quest
 					groups = {
 						objective(1, {	-- 0/35 Endmire Vineroot
-							provider = { "i", 182314 },	-- Endmire Vineroot
+							providers = {
+								{ "i", 182314 },	-- Endmire Vineroot
+								{ "o", 358404 },	-- Endmire Vineroot
+								{ "o", 358406 },	-- Endmire Vineroot
+							},
+							coords = {
+								{ 55.6, 59.6, REVENDRETH },
+								{ 56.2, 58.4, REVENDRETH },
+								{ 56.6, 59.7, REVENDRETH },
+								{ 57.6, 60.5, REVENDRETH },
+								{ 58.5, 57.6, REVENDRETH },
+								{ 59.5, 58.3, REVENDRETH },
+								{ 60.1, 56.9, REVENDRETH },
+								{ 61.2, 55.4, REVENDRETH },
+								{ 61.4, 47.8, REVENDRETH },
+								{ 61.7, 48.8, REVENDRETH },
+							},
 						}),
 						i(182591),	-- Vinecovered Infused Rubies
 					},
@@ -1687,10 +1764,32 @@ maproot(SHADOWLANDS, REVENDRETH, {
 						coord = { 50.4, 64.5, REVENDRETH },
 					}),
 					objective(2, {	-- 0/3 Pristine Deathwalker Paw
-						provider = { "i", 178996 },	-- Pristine Deathwalker Paw
+						providers = {
+							{ "i", 178996 },	-- Pristine Deathwalker Paw
+							{ "o", 364337 },	-- Hopebreaker Snare
+						},
+						coords = {
+							{ 43.4, 68.3, REVENDRETH },
+							{ 44.6, 69.8, REVENDRETH },
+							{ 50.4, 64.5, REVENDRETH },
+						},
+						cr = 168855,	-- Rotting Deathwalker
 					}),
 					objective(3, {	-- 0/3 Prized Fearspinner Fangs
-						provider = { "i", 178997 },	-- Prized Fearspinner Fangs
+						providers = {
+							{ "i", 178997 },	-- Prized Fearspinner Fangs
+							{ "o", 364337 },	-- Hopebreaker Snare
+						},
+						coords = {
+							{ 43.4, 68.3, REVENDRETH },
+							{ 44.6, 69.8, REVENDRETH },
+							{ 50.4, 64.5, REVENDRETH },
+						},
+						crs = {
+							156636,	-- Lurking Fearspinner
+							168724,	-- Engorged Fearspinner
+							168850,	-- Fearspinner Hatchling
+						},
 					}),
 				},
 			}),
@@ -1712,7 +1811,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Renathal's Journal Pages
-						provider = { "i", 180834 },	-- Renathal's Journal Pages
+						providers = {
+							{ "i", 180834 },	-- Renathal's Journal Pages
+							{ "o", 353405 },	-- Lid
+							{ "o", 351541 },	-- Secret Treasure
+						},
 					}),
 				},
 			}),
@@ -1772,7 +1875,20 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				coord = { 65.1, 63.5, REVENDRETH },
 				groups = {
 					objective(1, {	-- 0/5 Infused Ruby
-						provider = { "i", 175751 },	-- Infused Ruby
+						providers = {
+							{ "i", 175751 },	-- Infused Ruby
+							{ "o", 352431 },	-- Stolen Infused Ruby
+						},
+						coords = {
+							{ 64.9, 64.3, REVENDRETH },
+							{ 65.8, 63.3, REVENDRETH },
+							{ 65.9, 58.8, REVENDRETH },
+							{ 65.9, 61.7, REVENDRETH },
+							{ 66.0, 65.3, REVENDRETH },
+							{ 66.7, 57.4, REVENDRETH },
+							{ 67.7, 61.0, REVENDRETH },
+							{ 67.9, 59.4, REVENDRETH },
+						},
 					}),
 				},
 			}),
@@ -1789,7 +1905,17 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				coord = { 67.7, 67.6, REVENDRETH },
 				groups = {
 					objective(1, {	-- 0/9 Join the Prince!
-						provider = { "i", 173945 },	-- Join the Prince!
+						providers = {
+							{ "i", 173945 },	-- Join the Prince!
+							{ "o", 339508 },	-- Join the Rebellion!
+						},
+						coords = {
+							{ 67.3, 66.1, REVENDRETH },
+							{ 68.4, 64.2, REVENDRETH },
+							{ 68.4, 67.9, REVENDRETH },
+							{ 68.6, 66.7, REVENDRETH },
+							{ 68.9, 65.5, REVENDRETH },
+						},
 					}),
 					i(177665),	-- Spectral Handkerchief
 				},

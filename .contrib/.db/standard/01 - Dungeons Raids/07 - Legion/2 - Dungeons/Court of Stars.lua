@@ -22,7 +22,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					lvl = 110,
 					groups = {
 						objective(1, {	-- 0/6 Duskwatch Weaponry
-							provider = { "i", 138432 },	-- Duskwatch Weaponry
+							providers = {
+								{ "i", 138432 },	-- Duskwatch Weaponry
+								{ "o", 251316 },	-- Duskwatch Weaponry
+							},
 						}),
 					},
 				}),
@@ -40,7 +43,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					lvl = 110,
 					groups = {
 						objective(1, {	-- 0/9 Cultivated Manabloom
-							provider = { "i", 138435 },	-- Cultivated Manabloom
+							providers = {
+								{ "i", 138435 },	-- Cultivated Manabloom
+								{ "o", 251323 },	-- Cultivated Manabloom
+							},
 						}),
 					},
 				}),

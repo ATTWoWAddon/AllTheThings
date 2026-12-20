@@ -165,7 +165,18 @@ maproot(ZANDALAR, VOLDUN, {
 						},
 					}),
 					objective(3, {	-- 0/1 Unstable Azerite Grenade
-						provider = { "i", 164741 },	-- Unstable Azerite Grenade
+						providers = {
+							{ "i", 164741 },	-- Unstable Azerite Grenade
+							{ "o", 307028 },	-- Azerite Grenades
+						},
+						coords = {
+							{ 32.3, 51.4, VOLDUN },
+							{ 32.4, 47.2, VOLDUN },
+							{ 32.9, 50.4, VOLDUN },
+							{ 33.7, 47.2, VOLDUN },
+							{ 33.7, 48.5, VOLDUN },
+							{ 34.1, 45.8, VOLDUN },
+						},
 					}),
 				},
 			}),
@@ -193,7 +204,18 @@ maproot(ZANDALAR, VOLDUN, {
 						},
 					}),
 					objective(3, {	-- 0/1 Unstable Azerite Grenade
-						provider = { "i", 164741 },	-- Unstable Azerite Grenade
+						providers = {
+							{ "i", 164741 },	-- Unstable Azerite Grenade
+							{ "o", 307028 },	-- Azerite Grenades
+						},
+						coords = {
+							{ 32.3, 51.4, VOLDUN },
+							{ 32.4, 47.2, VOLDUN },
+							{ 32.9, 50.4, VOLDUN },
+							{ 33.7, 47.2, VOLDUN },
+							{ 33.7, 48.5, VOLDUN },
+							{ 34.1, 45.8, VOLDUN },
+						},
 					}),
 				},
 			}),
@@ -333,7 +355,10 @@ maproot(ZANDALAR, VOLDUN, {
 			q(51780, {	-- Dinner for Dolly and Dot
 				groups = {
 					objective(1, {	-- 0/12 Speckled Egg
-						provider = { "i", 155679 },	-- Speckled Egg
+						providers = {
+							{ "i", 155679 },	-- Speckled Egg
+							{ "o", 278594 },	-- Speckled Egg
+						},
 					}),
 					objective(2, {	-- 0/6 Buzzard Meat
 						provider = { "i", 155680 },	-- Buzzard Meat
@@ -724,7 +749,13 @@ maproot(ZANDALAR, VOLDUN, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Grizzek's Rocket Hop
-						provider = { "i", 165943 },	-- Grizzek's Rocket Hop
+						providers = {
+							{ "i", 165943 },	-- Grizzek's Rocket Hop
+							{ "o", 315934 },	-- Grizzek's Rocket Hop
+							{ "o", 316969 },	-- Grizzek's Rocket Hop
+							{ "o", 312184 },	-- Grizzek's Rocket Hop
+						},
+						coord = { 39.1, 35.2, VOLDUN },
 					}),
 					objective(5, {	-- 0/6 Trueshot Marksman slain
 						providers = {
@@ -826,7 +857,10 @@ maproot(ZANDALAR, VOLDUN, {
 			q(51836, {	-- Sourcing Resources
 				groups = {
 					objective(1, {	-- 0/8 Azerite Sack
-						provider = { "i", 160755 },	-- Azerite Sack
+						providers = {
+							{ "i", 160755 },	-- Azerite Sack
+							{ "o", 291154 },	-- Large Azerite Sack
+						},
 					}),
 				},
 			}),
@@ -928,7 +962,27 @@ maproot(ZANDALAR, VOLDUN, {
 						coord = { 37.4, 52.2, VOLDUN },
 					}),
 					objective(3, {	-- 0/8 Spy Gear
-						provider = { "i", 165656 },	-- Spy Gear
+						providers = {
+							{ "i", 165656 },	-- Spy Gear
+							{ "o", 311147 },	-- Spy Gear
+							{ "o", 311149 },	-- Spy Gear
+							{ "o", 311148 },	-- Spy Gear
+							{ "o", 310747 },	-- Spy Gear
+							{ "o", 311143 },	-- Spy Gear
+							{ "o", 311140 },	-- Spy Gear
+						},
+						coords = {
+							{ 34.7, 52.7, VOLDUN },
+							{ 35.0, 48.6, VOLDUN },
+							{ 35.1, 50.1, VOLDUN },
+							{ 35.4, 54.6, VOLDUN },
+							{ 36.1, 49.9, VOLDUN },
+							{ 37.3, 52.0, VOLDUN },
+							{ 37.3, 54.1, VOLDUN },
+							{ 37.4, 50.7, VOLDUN },
+							{ 35.8, 52.4, VOLDUN },
+							{ 36.3, 48.7, VOLDUN },
+						},
 					}),
 				},
 			}),
@@ -1150,7 +1204,12 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Golden Beryl
-						provider = { "i", 153700 },	-- Golden Beryl
+						providers = {
+							{ "i", 153700 },	-- Golden Beryl
+							{ "o", 322616 },	-- Precious Geode
+							{ "o", 322617 },	-- Precious Geode
+							{ "o", 322618 },	-- Precious Geode
+						},
 					}),
 				},
 			}),
@@ -1159,7 +1218,13 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Kyanite
-						provider = { "i", 153705 },	-- Kyanite
+						providers = {
+							{ "i", 153705 },	-- Kyanite
+							{ "o", 322604 },	-- Precious Geode
+							{ "o", 322615 },	-- Precious Geode
+							{ "o", 322617 },	-- Precious Geode
+							{ "o", 282647 },	-- Jani's Stash
+						},
 					}),
 				},
 			}),
@@ -1178,7 +1243,12 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Rubellite
-						provider = { "i", 153701 },	-- Rubellite
+						providers = {
+							{ "i", 153701 },	-- Rubellite
+							{ "o", 322618 },	-- Precious Geode
+							{ "o", 322619 },	-- Precious Geode
+							{ "o", 322615 },	-- Precious Geode
+						},
 					}),
 				},
 			}),

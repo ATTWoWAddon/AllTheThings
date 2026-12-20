@@ -348,7 +348,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 58.4, 34.5, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/6 Suffused Ingots
-							provider = { "i", 204699 },	-- Suffused Ingots
+							providers = {
+								{ "i", 204699 },	-- Suffused Ingots
+								{ "o", 398094 },	-- Infusion Supplies
+								{ "o", 386649 },	-- Infusion Supplies
+							},
+							coords = {
+								{ 52.9, 32.9, THE_AZURE_SPAN },
+								{ 53.2, 31.2, THE_AZURE_SPAN },
+								{ 54.0, 30.2, THE_AZURE_SPAN },
+								{ 54.4, 31.4, THE_AZURE_SPAN },
+								{ 55.1, 32.4, THE_AZURE_SPAN },
+								{ 55.3, 35.2, THE_AZURE_SPAN },
+								{ 55.7, 30.3, THE_AZURE_SPAN },
+								{ 56.1, 32.6, THE_AZURE_SPAN },
+							},
 						}),
 					},
 				}),

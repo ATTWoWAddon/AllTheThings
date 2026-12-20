@@ -148,7 +148,22 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				coord = { 44.6, 30.9, ZERETH_MORTIS },
 				groups = {
 					objective(1, {	-- 0/8 Enigmatic Scrolls
-						provider = { "i", 188118 },	-- Enigmatic Scrolls
+						providers = {
+							{ "i", 188118 },	-- Enigmatic Scrolls
+							{ "o", 373485 },	-- Enigmatic Scrolls
+						},
+						coords = {
+							{ 40.2, 24.4, ZERETH_MORTIS },
+							{ 40.4, 26.4, ZERETH_MORTIS },
+							{ 41.3, 23.8, ZERETH_MORTIS },
+							{ 42.0, 26.5, ZERETH_MORTIS },
+							{ 42.3, 23.8, ZERETH_MORTIS },
+							{ 42.9, 27.7, ZERETH_MORTIS },
+							{ 43.0, 26.3, ZERETH_MORTIS },
+							{ 43.4, 22.1, ZERETH_MORTIS },
+							{ 43.4, 23.7, ZERETH_MORTIS },
+							{ 44.2, 27.1, ZERETH_MORTIS },
+						},
 					}),
 					objective(2, {	-- 0/12 Warped Creatures slain
 						providers = {
@@ -169,7 +184,20 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				coord = { 63.0, 58.0, ZERETH_MORTIS },
 				groups = {
 					objective(1, {	-- 0/40 Hexagonal Nectar
-						provider = { "i", 188529 },	-- Hexagonal Nectar
+						providers = {
+							{ "i", 188529 },	-- Hexagonal Nectar
+							{ "o", 373616 },	-- Ripening Nectar
+						},
+						coords = {
+							{ 61.9, 59.9, ZERETH_MORTIS },
+							{ 62.4, 56.7, ZERETH_MORTIS },
+							{ 62.4, 61.0, ZERETH_MORTIS },
+							{ 63.4, 60.8, ZERETH_MORTIS },
+							{ 63.7, 59.1, ZERETH_MORTIS },
+							{ 63.9, 62.1, ZERETH_MORTIS },
+							{ 64.0, 57.4, ZERETH_MORTIS },
+							{ 64.5, 60.3, ZERETH_MORTIS },
+						},
 					}),
 				},
 			}),

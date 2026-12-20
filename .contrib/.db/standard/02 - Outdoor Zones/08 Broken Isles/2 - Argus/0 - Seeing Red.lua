@@ -42,7 +42,11 @@ maproot(BROKEN_ISLES, ARGUS, {
 							coord = { 72.8, 33.8, KROKUUN },
 						}),
 						objective(3, {	-- 0/1 Brilliant Star
-							provider = { "i", 208203 },	-- Brilliant Star
+							providers = {
+								{ "i", 208203 },	-- Brilliant Star
+								{ "o", 405948 },	-- Ancient Draenic Relic
+							},
+							coord = { 73.3, 33.8, KROKUUN },
 						}),
 					},
 				}),
@@ -82,7 +86,11 @@ maproot(BROKEN_ISLES, ARGUS, {
 					coord = { 73.0, 32.3, KROKUUN },
 					groups = {
 						objective(1, {	-- 0/1 Brilliant Star
-							provider = { "i", 208203 },	-- Brilliant Star
+							providers = {
+								{ "i", 208203 },	-- Brilliant Star
+								{ "o", 405948 },	-- Ancient Draenic Relic
+							},
+							coord = { 73.3, 33.8, KROKUUN },
 						}),
 						ach(18854),	-- Seeing Red
 						i(208658),	-- Mirror of Humility (TOY!)

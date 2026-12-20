@@ -192,7 +192,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 				groups = {
 					objective(2, {	-- 0/1 Ancient Scrap of Draconic Wisdom
-						provider = { "i", 197860 },	-- Ancient Scrap of Draconic Wisdom
+						providers = {
+							{ "i", 197860 },	-- Ancient Scrap of Draconic Wisdom
+							{ "o", 378434 },	-- Strange Nest
+						},
+						coord = { 46.1, 59.9, OHNAHRAN_PLAINS },
 					}),
 					i(191784),	-- Dragon Shard of Knowledge
 				},
@@ -299,7 +303,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 77.2, 73.0, OHNAHRAN_PLAINS },
 					}),
 					objective(3, {	-- 0/1 Slightly Used Recrafted Armor
-						provider = { "i", 198091 },	-- Slightly Used Recrafted Armor
+						providers = {
+							{ "i", 198091 },	-- Slightly Used Recrafted Armor
+							{ "o", 378862 },	-- Eznuu
+						},
+						coord = { 67.1, 80.9, OHNAHRAN_PLAINS },
 					}),
 					objective(4, {	-- 0/1 Return to Azley
 						provider = { "n", 193108 },	-- Azley <Artisan's Consortium>
@@ -433,10 +441,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 63.9, 41.5, THE_WAKING_SHORES },
 					groups = {
 						objective(3, {	-- 0/1 Broken Part: Head
-							provider = { "i", 198982 },	-- Broken Part: Head
+							providers = {
+								{ "i", 198982 },	-- Broken Part: Head
+								{ "o", 380940 },	-- Broken Head
+							},
+							coord = { 66.3, 34.9, THE_WAKING_SHORES },
 						}),
 						objective(4, {	-- 0/1 Broken Part: Arm
-							provider = { "i", 198983 },	-- Broken Part: Arm
+							providers = {
+								{ "i", 198983 },	-- Broken Part: Arm
+								{ "o", 380941 },	-- Broken Arm
+							},
+							coord = { 64.4, 34.4, THE_WAKING_SHORES },
 						}),
 						objective(5, {	-- 0/1 Broken Part: Shattered Orb
 							provider = { "i", 198984 },	-- Broken Part: Shattered Orb

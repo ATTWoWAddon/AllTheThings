@@ -684,7 +684,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						maps = { 706, 707, 708 },	-- Maw of Souls
 						groups = {
 							objective(1, {	-- 0/1 Maul of the Dead
-								provider = { "i", 140162 },	-- Maul of the Dead
+								providers = {
+									{ "i", 140162 },	-- Maul of the Dead
+									{ "o", 246036 },	-- Waterlogged Cache of Ancient Relics
+								},
 							}),
 						},
 					}),

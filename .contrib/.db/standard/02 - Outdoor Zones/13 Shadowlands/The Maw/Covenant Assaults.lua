@@ -256,7 +256,23 @@ maproot(SHADOWLANDS, THE_MAW, {
 								coord = { 39.0, 49.6, THE_MAW },
 							}),
 							objective(4, {	-- 0/25 Trueheart Spear
-								provider = { "i", 185829 },	-- Trueheart Spear
+								providers = {
+									{ "i", 185829 },	-- Trueheart Spear
+									{ "o", 368222 },	-- Trueheart Spear
+									{ "o", 368218 },	-- Trueheart Spear
+								},
+								coords = {
+									{ 33.0, 40.4, THE_MAW },
+									{ 34.3, 36.1, THE_MAW },
+									{ 35.1, 40.6, THE_MAW },
+									{ 35.7, 45.4, THE_MAW },
+									{ 36.6, 33.0, THE_MAW },
+									{ 37.6, 47.3, THE_MAW },
+									{ 39.4, 36.0, THE_MAW },
+									{ 40.0, 44.9, THE_MAW },
+									{ 40.2, 40.4, THE_MAW },
+									{ 40.4, 50.7, THE_MAW },
+								},
 							}),
 						},
 					}),
@@ -335,7 +351,19 @@ maproot(SHADOWLANDS, THE_MAW, {
 						coord = { 43.1, 44.3, THE_MAW },
 						groups = {
 							objective(2, {	-- 0/4 Soulsteel Ember
-								provider = { "i", 185839 },	-- Soulsteel Ember
+								providers = {
+									{ "i", 185839 },	-- Soulsteel Ember
+									{ "o", 368253 },	-- Soulsteel Ember
+								},
+								coords = {
+									{ 32.5, 41.3, THE_MAW },
+									{ 34.4, 36.2, THE_MAW },
+									{ 35.0, 44.8, THE_MAW },
+									{ 36.2, 37.2, THE_MAW },
+									{ 36.4, 43.6, THE_MAW },
+									{ 38.9, 39.8, THE_MAW },
+									{ 41.8, 42.2, THE_MAW },
+								},
 							}),
 							objective(3, {	-- 0/4 Enraged Forgeshard slain
 								provider = { "n", 178055 },	-- Enraged Forgeshard
@@ -996,7 +1024,11 @@ maproot(SHADOWLANDS, THE_MAW, {
 						coord = { 22.2, 43.6, THE_MAW },
 						groups = {
 							objective(1, {	-- 0/1 Angry Needler Nest
-								provider = { "i", 186569 },	-- Angry Needler Nest
+								providers = {
+									{ "i", 186569 },	-- Angry Needler Nest
+									{ "o", 369014 },	-- Angry Needler Nest
+								},
+								coord = { 22.3, 43.8, THE_MAW },
 							}),
 							objective(3, {	-- 0/1 Gkeca, Herald of Regret slain
 								provider = { "n", 179380 },	-- Gkeca <Herald of Regret>
@@ -1370,7 +1402,21 @@ maproot(SHADOWLANDS, THE_MAW, {
 								},
 							}),
 							objective(2, {	-- 0/6 Ghastly Crown
-								provider = { "i", 185912 },	-- Ghastly Crown
+								providers = {
+									{ "i", 185912 },	-- Ghastly Crown
+									{ "o", 354937 },	-- Pain Conduit
+								},
+								coords = {
+									{ 24.7, 17.3, THE_MAW },
+									{ 26.9, 14.8, THE_MAW },
+									{ 31.1, 15.2, THE_MAW },
+								},
+								crs = {
+									168233,	-- Ghastly Willbreaker
+									178143,	-- Flameforge Master
+									178490,	-- Ghastly Willbreaker
+									178577,	-- Willbreaker Champion
+								},
 							}),
 							objective(3, {	-- 0/6 Shade Eyes
 								providers = {

@@ -642,7 +642,11 @@ maproot(ZANDALAR, NAZMIR, {
 						coord = { 50.4, 17.2, NAZMIR },
 					}),
 					objective(2, {	-- 0/1 Alliance Supplies
-						provider = { "i", 166726 },	-- Alliance Supplies
+						providers = {
+							{ "i", 166726 },	-- Alliance Supplies
+							{ "o", 316978 },	-- Alliance Supplies
+						},
+						coord = { 50.4, 17.3, NAZMIR },
 					}),
 				},
 			}),
@@ -1124,7 +1128,13 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Kubiline
-						provider = { "i", 153702 },	-- Kubiline
+						providers = {
+							{ "i", 153702 },	-- Kubiline
+							{ "o", 322604 },	-- Precious Geode
+							{ "o", 322615 },	-- Precious Geode
+							{ "o", 322619 },	-- Precious Geode
+							{ "o", 281898 },	-- Dazar's Forgotten Chest
+						},
 					}),
 				},
 			}),
@@ -1201,7 +1211,12 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Solstone
-						provider = { "i", 153703 },	-- Solstone
+						providers = {
+							{ "i", 153703 },	-- Solstone
+							{ "o", 322616 },	-- Precious Geode
+							{ "o", 322619 },	-- Precious Geode
+							{ "o", 322618 },	-- Precious Geode
+						},
 					}),
 				},
 			}),

@@ -137,7 +137,11 @@ root(ROOTS.ExpansionFeatures, {
 					classes = exclude(PRIEST, ALL_CLASSES),
 					groups = {
 						objective(1, {	-- 0/1 Xal'atath fed
-							provider = { "i", 164761 },	-- Xal'atath, Blade of the Black Empire
+							providers = {
+								{ "i", 164761 },	-- Xal'atath, Blade of the Black Empire
+								{ "o", 307091 },	-- Ominous Whispering Dagger
+							},
+							coord = { 40.5, 36.4, STORMSONG_VALLEY },
 						}),
 					},
 				}),
@@ -159,7 +163,11 @@ root(ROOTS.ExpansionFeatures, {
 					classes = exclude(PRIEST, ALL_CLASSES),
 					groups = {
 						objective(1, {	-- 0/1 Xal'atath fed
-							provider = { "i", 164761 },	-- Xal'atath, Blade of the Black Empire
+							providers = {
+								{ "i", 164761 },	-- Xal'atath, Blade of the Black Empire
+								{ "o", 307091 },	-- Ominous Whispering Dagger
+							},
+							coord = { 71.4, 30.2, ZULDAZAR },
 						}),
 					},
 				}),
@@ -189,7 +197,14 @@ root(ROOTS.ExpansionFeatures, {
 							provider = { "n", 145920 },	-- Void Stone
 						}),
 						objective(2, {	-- 0/1 Stop the ritual
-							provider = { "i", 164761 },	-- Xal'atath, Blade of the Black Empire
+							providers = {
+								{ "i", 164761 },	-- Xal'atath, Blade of the Black Empire
+								{ "o", 307091 },	-- Ominous Whispering Dagger
+							},
+							coords = {
+								{ 71.4, 30.2, ZULDAZAR },
+								{ 40.5, 36.4, STORMSONG_VALLEY },
+							},
 						}),
 						objective(3, {	-- 0/1 Void Stone
 							providers = {

@@ -42,7 +42,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			coord = { 59.2, 52.0, ECHO_ISLES },
 			groups = {
 				objective(1, {	-- 0/1 The Glaive of Vol'jin
-					provider = { "i", 160323 },	-- The Glaive of Vol'jin
+					providers = {
+						{ "i", 160323 },	-- The Glaive of Vol'jin
+						{ "o", 290456 },	-- The Glaive of Vol'jin
+					},
+					coord = { 61.9, 66.3, ECHO_ISLES },
 				}),
 			},
 		}),

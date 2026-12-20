@@ -3200,7 +3200,10 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			coord = { 37.0, 46.2, SURAMAR },
 			groups = {
 				objective(1, {	-- 0/1 Suramar Leyline Map
-					provider = { "i", 138394 },	-- Suramar Leyline Map
+					providers = {
+						{ "i", 138394 },	-- Suramar Leyline Map
+						{ "o", 251641 },	-- Suramar Leyline Map
+					},
 				}),
 			},
 		}),

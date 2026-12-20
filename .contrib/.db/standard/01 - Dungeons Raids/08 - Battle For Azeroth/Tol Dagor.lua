@@ -22,7 +22,10 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					lvl = 50,
 					groups = {
 						objective(1, {	-- 0/6 Sealed Kul Tiran Crate
-							provider = { "i", 159831 },	-- Sealed Kul Tiran Crate
+							providers = {
+								{ "i", 159831 },	-- Sealed Kul Tiran Crate
+								{ "o", 288424 },	-- Sealed Kul Tiran Crate
+							},
 						}),
 						objective(2, {	-- 0/1 Overseer Korgus slain
 							provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
@@ -46,7 +49,10 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					lvl = 50,
 					groups = {
 						objective(1, {	-- 0/1 The Pride of Kul Tiras
-							provider = { "i", 159834 },	-- The Pride of Kul Tiras
+							providers = {
+								{ "i", 159834 },	-- The Pride of Kul Tiras
+								{ "o", 288434 },	-- The Pride of Kul Tiras
+							},
 						}),
 						objective(2, {	-- 0/1 Overseer Korgus slain
 							provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>

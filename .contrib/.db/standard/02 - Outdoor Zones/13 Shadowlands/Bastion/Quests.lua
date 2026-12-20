@@ -159,7 +159,11 @@ maproot(SHADOWLANDS, BASTION, {
 							provider = { "n", 166599 },	-- Anima Extractor
 						}),
 						objective(3, {	-- 0/1 Condensed Anima Mote
-							provider = { "i", 177954 },	-- Condensed Anima Mote
+							providers = {
+								{ "i", 177954 },	-- Condensed Anima Mote
+								{ "o", 349706 },	-- Anima Canister
+							},
+							coord = { 54.9, 79.4, BASTION },
 						}),
 					},
 				}),
@@ -1035,13 +1039,25 @@ maproot(SHADOWLANDS, BASTION, {
 					coord = { 40.7, 55.5, BASTION },
 					groups = {
 						objective(1, {	-- 0/1 Anima Conflux
-							provider = { "i", 178043 },	-- Anima Conflux
+							providers = {
+								{ "i", 178043 },	-- Anima Conflux
+								{ "o", 349976 },	-- Anima Conflux
+							},
+							coord = { 40.8, 52.3, BASTION },
 						}),
 						objective(2, {	-- 0/1 Eternity Plating
-							provider = { "i", 178042 },	-- Eternity Plating
+							providers = {
+								{ "i", 178042 },	-- Eternity Plating
+								{ "o", 349975 },	-- Eternity Plating
+							},
+							coord = { 39.7, 52.6, BASTION },
 						}),
 						objective(3, {	-- 0/1 Archonic Resonator
-							provider = { "i", 178041 },	-- Archonic Resonator
+							providers = {
+								{ "i", 178041 },	-- Archonic Resonator
+								{ "o", 349974 },	-- Archonic Resonator
+							},
+							coord = { 39.4, 49.0, BASTION },
 						}),
 					},
 				}),
@@ -1253,7 +1269,22 @@ maproot(SHADOWLANDS, BASTION, {
 					coord = { 42.8, 42.7, BASTION },
 					groups = {
 						objective(1, {	-- 0/10 Animyllis Bloom
-							provider = { "i", 175968 },	-- Animyllis Bloom
+							providers = {
+								{ "i", 175968 },	-- Animyllis Bloom
+								{ "o", 346108 },	-- Animyllis Bloom
+							},
+							coords = {
+								{ 40.8, 43.0, BASTION },
+								{ 41.5, 45.9, BASTION },
+								{ 41.6, 44.1, BASTION },
+								{ 43.6, 47.0, BASTION },
+								{ 45.2, 47.1, BASTION },
+								{ 47.7, 47.7, BASTION },
+								{ 49.4, 46.1, BASTION },
+								{ 49.7, 53.8, BASTION },
+								{ 50.1, 48.8, BASTION },
+								{ 50.3, 50.4, BASTION },
+							},
 						}),
 					},
 				}),
@@ -1303,13 +1334,25 @@ maproot(SHADOWLANDS, BASTION, {
 					coord = { 51.3, 59.6, BASTION },
 					groups = {
 						objective(1, {	-- 0/1 Kala's Slobber Ball
-							provider = { "i", 172036 },	-- Kala's Slobber Ball
+							providers = {
+								{ "i", 172036 },	-- Kala's Slobber Ball
+								{ "o", 335610 },	-- Kala's Slobber Ball
+							},
+							coord = { 51.1, 58.7, BASTION },
 						}),
 						objective(2, {	-- 0/1 Mister Mikanikos
-							provider = { "i", 172037 },	-- Mister Mikanikos
+							providers = {
+								{ "i", 172037 },	-- Mister Mikanikos
+								{ "o", 335611 },	-- Mister Mikanikos
+							},
+							coord = { 49.6, 60.0, BASTION },
 						}),
 						objective(3, {	-- 0/1 Comfy Comfort Pillow
-							provider = { "i", 172039 },	-- Comfy Comfort Pillow
+							providers = {
+								{ "i", 172039 },	-- Comfy Comfort Pillow
+								{ "o", 335612 },	-- Comfy Comfort Pillow
+							},
+							coord = { 52.9, 58.1, BASTION },
 						}),
 					},
 				}),
@@ -1356,7 +1399,11 @@ maproot(SHADOWLANDS, BASTION, {
 							coord = { 46.0, 56.8, BASTION },
 						}),
 						objective(2, {	-- 0/1 Korinna's Allaying Crook
-							provider = { "i", 172141 },	-- Korinna's Allaying Crook
+							providers = {
+								{ "i", 172141 },	-- Korinna's Allaying Crook
+								{ "o", 335637 },	-- Korinna's Allaying Crook
+							},
+							coord = { 45.9, 56.7, BASTION },
 						}),
 						i(175616),	-- Courageous Aspirant's Gloves
 						i(175619),	-- Humble Aspirant's Gauntlets
@@ -1416,7 +1463,11 @@ maproot(SHADOWLANDS, BASTION, {
 					coord = { 42.7, 39.3, BASTION },
 					groups = {
 						objective(1, {	-- 0/1 Mark of Humility
-							provider = { "i", 175754 },	-- Mark of Humility
+							providers = {
+								{ "i", 175754 },	-- Mark of Humility
+								{ "o", 345453 },	-- Kalliope's Cache
+							},
+							coord = { 40.4, 36.6, BASTION },
 						}),
 					},
 				}),
@@ -1434,7 +1485,11 @@ maproot(SHADOWLANDS, BASTION, {
 							coord = { 42.0, 37.0, BASTION },
 						}),
 						objective(4, {	-- 0/1 Mark of Knowledge
-							provider = { "i", 175755 },	-- Mark of Knowledge
+							providers = {
+								{ "i", 175755 },	-- Mark of Knowledge
+								{ "o", 345454 },	-- Kalliope's Cache
+							},
+							coord = { 42.6, 34.7, BASTION },
 						}),
 					},
 				}),
@@ -1651,7 +1706,11 @@ maproot(SHADOWLANDS, BASTION, {
 							coord = { 54.4, 41.0, BASTION },
 						}),
 						objective(6, {	-- 0/5 Reinforced Armor
-							provider = { "i", 173307 },	-- Reinforced Armor
+							providers = {
+								{ "i", 173307 },	-- Reinforced Armor
+								{ "o", 338631 },	-- Reinforced Armor
+							},
+							coord = { 54.4, 41.0, BASTION },
 						}),
 					},
 				}),
@@ -1800,7 +1859,22 @@ maproot(SHADOWLANDS, BASTION, {
 				coord = { 53.2, 46.4, BASTION },
 				groups = {
 					objective(1, {	-- 0/1 Ripe Purian
-						provider = { "i", 178915 },	-- Ripe Purian
+						providers = {
+							{ "i", 178915 },	-- Ripe Purian
+							{ "o", 352239 },	-- Ripe Purian
+						},
+						coords = {
+							{ 22.5, 25.0, BASTION },
+							{ 23.6, 25.6, BASTION },
+							{ 24.7, 17.9, BASTION },
+							{ 25.6, 23.0, BASTION },
+							{ 25.7, 34.3, BASTION },
+							{ 26.3, 30.4, BASTION },
+							{ 27.6, 21.0, BASTION },
+							{ 31.6, 33.2, BASTION },
+							{ 32.1, 21.3, BASTION },
+							{ 32.1, 23.0, BASTION },
+						},
 					}),
 				},
 			}),
@@ -1857,7 +1931,22 @@ maproot(SHADOWLANDS, BASTION, {
 				coord = { 53.2, 46.4, BASTION },
 				groups = {
 					objective(1, {	-- 0/1 Silver Strongbox Opened
-						provider = { "i", 178915 },	-- Ripe Purian
+						providers = {
+							{ "i", 178915 },	-- Ripe Purian
+							{ "o", 352239 },	-- Ripe Purian
+						},
+						coords = {
+							{ 22.5, 25.0, BASTION },
+							{ 23.6, 25.6, BASTION },
+							{ 24.7, 17.9, BASTION },
+							{ 25.6, 23.0, BASTION },
+							{ 25.7, 34.3, BASTION },
+							{ 26.3, 30.4, BASTION },
+							{ 27.6, 21.0, BASTION },
+							{ 31.6, 33.2, BASTION },
+							{ 32.1, 21.3, BASTION },
+							{ 32.1, 23.0, BASTION },
+						},
 					}),
 				},
 			}),

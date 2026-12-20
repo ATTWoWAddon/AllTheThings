@@ -38,7 +38,11 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Raimond's Secret Ingredient
-						provider = { "i", 163780 },	-- Raimond's Secret Ingredient
+						providers = {
+							{ "i", 163780 },	-- Raimond's Secret Ingredient
+							{ "o", 298774 },	-- Raimond's Secret Ingredient
+						},
+						coord = { 74.1, 72.7, STORMSONG_VALLEY },
 					}),
 				},
 			}),

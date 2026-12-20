@@ -38,7 +38,10 @@ maproot(SHADOWLANDS, BASTION, {
 			q(60929, {	-- Air Supremacy
 				groups = {
 					objective(1, {	-- 0/1 Xandria's Reach
-						provider = { "i", 180465 },	-- Xandria's Reach
+						providers = {
+							{ "i", 180465 },	-- Xandria's Reach
+							{ "o", 354059 },	-- Weapon Rack
+						},
 					}),
 					objective(2, {	-- 0/5 Flayedwing riders slain
 						providers = {

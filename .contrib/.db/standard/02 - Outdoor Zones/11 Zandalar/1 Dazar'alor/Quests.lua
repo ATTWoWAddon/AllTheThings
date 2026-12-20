@@ -435,7 +435,11 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Pack of Pterrordax Snacks
-						provider = { "i", 156839 },	-- Pack of Pterrordax Snacks
+						providers = {
+							{ "i", 156839 },	-- Pack of Pterrordax Snacks
+							{ "o", 280984 },	-- Pack of Pterrordax Snacks
+						},
+						coord = { 52.3, 12.1, DAZARALOR },
 					}),
 				},
 			}),
@@ -488,7 +492,19 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 						cr = 120900,	-- Amani Warrior
 					}),
 					objective(2, {	-- 0/6 Sandfury Head
-						provider = { "i", 158898 },	-- Sandfury Head
+						providers = {
+							{ "i", 158898 },	-- Sandfury Head
+							{ "o", 268897 },	-- Ancient Gong
+						},
+						coords = {
+							{ 46.4, 74.1, DAZARALOR },
+							{ 56.2, 87.3, DAZARALOR },
+						},
+						crs = {
+							121017,	-- Sandfury Axe Thrower <Sandfury Tribe>
+							130230,	-- Sandfury Dunerider
+							130242,	-- Sandfury Speaker <Sandfury Troll Ambassador>
+						},
 					}),
 					i(155305),	-- Golden City Greatcloak
 					i(155267),	-- Zanchuli Wristwraps

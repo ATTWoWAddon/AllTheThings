@@ -58,7 +58,10 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			q(52936, {	-- A New Era
 				groups = {
 					objective(1, {	-- 0/1 Plague Barrel Sack
-						provider = { "i", 162627 },	-- Plague Barrel Sack
+						providers = {
+							{ "i", 162627 },	-- Plague Barrel Sack
+							{ "o", 294086 },	-- Plague Barrel Sack
+						},
 					}),
 					objective(2, {	-- 0/12 Stormsong forces slain
 						providers = {
@@ -161,7 +164,10 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			q(52986, {	-- A Wicked Vessel
 				groups = {
 					objective(1, {	-- 0/1 Tidal Kris
-						provider = { "i", 162650 },	-- Tidal Kris
+						providers = {
+							{ "i", 162650 },	-- Tidal Kris
+							{ "o", 294176 },	-- Tidal Kris
+						},
 					}),
 					objective(2, {	-- 0/15 K'thir slain
 						providers = {
@@ -371,7 +377,22 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Stormsong Supplies
-						provider = { "i", 161123 },	-- Stormsong Supplies
+						providers = {
+							{ "i", 161123 },	-- Stormsong Supplies
+							{ "o", 292557 },	-- Stormsong Supplies
+						},
+						coords = {
+							{ 42.2, 76.3, STORMSONG_VALLEY },
+							{ 42.4, 75.1, STORMSONG_VALLEY },
+							{ 42.6, 78.9, STORMSONG_VALLEY },
+							{ 43.6, 78.4, STORMSONG_VALLEY },
+							{ 44.6, 74.7, STORMSONG_VALLEY },
+							{ 44.7, 77.1, STORMSONG_VALLEY },
+							{ 44.8, 79.0, STORMSONG_VALLEY },
+							{ 45.8, 75.3, STORMSONG_VALLEY },
+							{ 45.8, 80.3, STORMSONG_VALLEY },
+							{ 46.2, 77.1, STORMSONG_VALLEY },
+						},
 					}),
 					objective(2, {	-- 0/8 Battle-Piglets borrowed
 						provider = { "n", 134014 },	-- Grazing Battle-Piglet
@@ -383,7 +404,22 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Stormsong Supplies
-						provider = { "i", 161123 },	-- Stormsong Supplies
+						providers = {
+							{ "i", 161123 },	-- Stormsong Supplies
+							{ "o", 292557 },	-- Stormsong Supplies
+						},
+						coords = {
+							{ 42.2, 76.3, STORMSONG_VALLEY },
+							{ 42.4, 75.1, STORMSONG_VALLEY },
+							{ 42.6, 78.9, STORMSONG_VALLEY },
+							{ 43.6, 78.4, STORMSONG_VALLEY },
+							{ 44.6, 74.7, STORMSONG_VALLEY },
+							{ 44.7, 77.1, STORMSONG_VALLEY },
+							{ 44.8, 79.0, STORMSONG_VALLEY },
+							{ 45.8, 75.3, STORMSONG_VALLEY },
+							{ 45.8, 80.3, STORMSONG_VALLEY },
+							{ 46.2, 77.1, STORMSONG_VALLEY },
+						},
 					}),
 					objective(2, {	-- 0/8 Battle-Piglets borrowed
 						provider = { "n", 134014 },	-- Grazing Battle-Piglet
@@ -951,7 +987,15 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						},
 					}),
 					objective(6, {	-- 0/1 Abyssal Beacon
-						provider = { "i", 162635 },	-- Abyssal Beacon
+						providers = {
+							{ "i", 162635 },	-- Abyssal Beacon
+							{ "o", 294126 },	-- Abyssal Beacon
+						},
+						coords = {
+							{ 65.9, 41.1, STORMSONG_VALLEY },
+							{ 67.1, 45.6, STORMSONG_VALLEY },
+							{ 68.0, 39.4, STORMSONG_VALLEY },
+						},
 					}),
 				},
 			}),
@@ -985,7 +1029,24 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/8 Lost Supplies
-						provider = { "i", 162540 },	-- Lost Supplies
+						providers = {
+							{ "i", 162540 },	-- Lost Supplies
+							{ "o", 293773 },	-- Lost Supplies
+							{ "o", 293772 },	-- Lost Supplies
+							{ "o", 293771 },	-- Lost Supplies
+						},
+						coords = {
+							{ 61.4, 71.9, STORMSONG_VALLEY },
+							{ 62.3, 78.2, STORMSONG_VALLEY },
+							{ 62.4, 70.8, STORMSONG_VALLEY },
+							{ 62.8, 72.4, STORMSONG_VALLEY },
+							{ 62.8, 76.4, STORMSONG_VALLEY },
+							{ 64.3, 76.4, STORMSONG_VALLEY },
+							{ 64.4, 77.6, STORMSONG_VALLEY },
+							{ 65.1, 73.9, STORMSONG_VALLEY },
+							{ 65.5, 78.0, STORMSONG_VALLEY },
+							{ 63.2, 73.7, STORMSONG_VALLEY },
+						},
 					}),
 					objective(2, {	-- 0/8 Stonejaw Saurolisk slain
 						providers = {
@@ -1069,7 +1130,11 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/16 Blackpowder Ore
-						provider = { "i", 165889 },	-- Blackpowder Ore
+						providers = {
+							{ "i", 165889 },	-- Blackpowder Ore
+							{ "o", 321011 },	-- Blackpowder Ore
+							{ "o", 321010 },	-- Blackpowder Ore
+						},
 					}),
 				},
 			}),
@@ -1249,14 +1314,22 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/3 Stolen Supplies
-						provider = { "i", 157784 },	-- Stolen Supplies
+						providers = {
+							{ "i", 157784 },	-- Stolen Supplies
+							{ "o", 296464 },	-- Damp Crates
+							{ "o", 281312 },	-- Stolen Supplies
+						},
 					}),
 				},
 			}),
 			q(53345, {	-- Plunder and Provisions
 				groups = {
 					objective(1, {	-- 0/3 Stolen Supplies
-						provider = { "i", 157784 },	-- Stolen Supplies
+						providers = {
+							{ "i", 157784 },	-- Stolen Supplies
+							{ "o", 296464 },	-- Damp Crates
+							{ "o", 281312 },	-- Stolen Supplies
+						},
 					}),
 				},
 			}),
@@ -1340,7 +1413,14 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Tidal Kris
-						provider = { "i", 162650 },	-- Tidal Kris
+						providers = {
+							{ "i", 162650 },	-- Tidal Kris
+							{ "o", 294176 },	-- Tidal Kris
+						},
+						coords = {
+							{ 67.2, 42.8, STORMSONG_VALLEY },
+							{ 67.3, 43.9, STORMSONG_VALLEY },
+						},
 					}),
 					objective(2, {	-- 0/15 K'thir slain
 						providers = {
@@ -2193,7 +2273,13 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Kyanite
-						provider = { "i", 153705 },	-- Kyanite
+						providers = {
+							{ "i", 153705 },	-- Kyanite
+							{ "o", 322604 },	-- Precious Geode
+							{ "o", 322615 },	-- Precious Geode
+							{ "o", 322617 },	-- Precious Geode
+							{ "o", 282647 },	-- Jani's Stash
+						},
 					}),
 				},
 			}),
@@ -2241,7 +2327,12 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Solstone
-						provider = { "i", 153703 },	-- Solstone
+						providers = {
+							{ "i", 153703 },	-- Solstone
+							{ "o", 322616 },	-- Precious Geode
+							{ "o", 322619 },	-- Precious Geode
+							{ "o", 322618 },	-- Precious Geode
+						},
 					}),
 				},
 			}),
@@ -2290,7 +2381,13 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Viridium
-						provider = { "i", 153704 },	-- Viridium
+						providers = {
+							{ "i", 153704 },	-- Viridium
+							{ "o", 322616 },	-- Precious Geode
+							{ "o", 322617 },	-- Precious Geode
+							{ "o", 322604 },	-- Precious Geode
+							{ "o", 282647 },	-- Jani's Stash
+						},
 					}),
 				},
 			}),

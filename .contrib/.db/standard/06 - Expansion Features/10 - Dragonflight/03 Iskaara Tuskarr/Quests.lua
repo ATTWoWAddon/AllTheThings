@@ -245,10 +245,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 53.6, 38.0, THE_WAKING_SHORES },
 						groups = {
 							objective(1, {	-- 0/8 Whalebone Fragment
-								provider = { "i", 191862 },	-- Whalebone Fragment
+								providers = {
+									{ "i", 191862 },	-- Whalebone Fragment
+									{ "o", 376805 },	-- Whalebone Fragment
+								},
+								coords = {
+									{ 51.0, 36.2, THE_WAKING_SHORES },
+									{ 51.4, 34.9, THE_WAKING_SHORES },
+									{ 52.4, 36.0, THE_WAKING_SHORES },
+									{ 52.8, 34.9, THE_WAKING_SHORES },
+									{ 53.9, 35.7, THE_WAKING_SHORES },
+								},
 							}),
 							objective(2, {	-- 0/30 Waterlogged Wood
-								provider = { "i", 191863 },	-- Waterlogged Wood
+								providers = {
+									{ "i", 191863 },	-- Waterlogged Wood
+									{ "o", 376802 },	-- Pile of Driftwood
+									{ "o", 376801 },	-- Pile of Driftwood
+								},
+								coords = {
+									{ 52.3, 34.4, THE_WAKING_SHORES },
+									{ 52.7, 36.1, THE_WAKING_SHORES },
+									{ 53.4, 34.3, THE_WAKING_SHORES },
+									{ 51.2, 35.0, THE_WAKING_SHORES },
+								},
 							}),
 						},
 					}),
@@ -298,10 +318,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 53.9, 41.3, THE_WAKING_SHORES },
 						groups = {
 							objective(5, {	-- 0/1 Broken Fishing Pole
-								provider = { "i", 200188 },	-- Broken Fishing Pole
+								providers = {
+									{ "i", 200188 },	-- Broken Fishing Pole
+									{ "o", 381654 },	-- Broken Fishing Pole
+								},
+								coord = { 54.4, 41.0, THE_WAKING_SHORES },
 							}),
 							objective(6, {	-- 0/1 Stuffed Duckling Toy
-								provider = { "i", 200190 },	-- Stuffed Duckling Toy
+								providers = {
+									{ "i", 200190 },	-- Stuffed Duckling Toy
+									{ "o", 381655 },	-- Stuffed Duckling Toy
+								},
+								coord = { 52.9, 39.3, THE_WAKING_SHORES },
 							}),
 							objective(7, {	-- 0/1 Ottuk Lure
 								provider = { "i", 200191 },	-- Ottuk Lure

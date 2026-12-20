@@ -122,7 +122,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									coord = { 49.0, 36.0, MALDRAXXUS },
 									groups = {
 										objective(1, {	-- 0/30 Abomination Parts
-											provider = { "i", 183600 },	-- Abomination Parts
+											providers = {
+												{ "i", 183600 },	-- Abomination Parts
+												{ "o", 358343 },	-- Spare Part
+												{ "o", 358342 },	-- Spare Part
+												{ "o", 358341 },	-- Barrel of Parts
+											},
+											coords = {
+												{ 25.6, 34.7, MALDRAXXUS },
+												{ 25.7, 37.0, MALDRAXXUS },
+												{ 27.2, 32.4, MALDRAXXUS },
+												{ 27.4, 34.3, MALDRAXXUS },
+												{ 31.6, 31.4, MALDRAXXUS },
+												{ 32.7, 29.1, MALDRAXXUS },
+												{ 33.9, 26.2, MALDRAXXUS },
+												{ 34.7, 29.3, MALDRAXXUS },
+												{ 35.2, 24.0, MALDRAXXUS },
+												{ 49.4, 20.8, MALDRAXXUS },
+											},
 										}),
 									},
 								}),

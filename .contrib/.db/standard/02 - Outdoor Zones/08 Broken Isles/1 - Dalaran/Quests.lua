@@ -1139,7 +1139,10 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			provider = { "n", 93538 },	-- Dariness the Learned
 			groups = {
 				objective(1, {	-- 0/1 Mana Focus
-					provider = { "i", 143537 },	-- Mana Focus
+					providers = {
+						{ "i", 143537 },	-- Mana Focus
+						{ "o", 266592 },	-- Medivh's Footlocker
+					},
 				}),
 			},
 		}),

@@ -1480,7 +1480,18 @@ maproot(NAZJATAR, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/10 Vent Kelp Sprout
-						provider = { "i", 168433 },	-- Vent Kelp Sprout
+						providers = {
+							{ "i", 168433 },	-- Vent Kelp Sprout
+							{ "o", 326255 },	-- Vent Kelp
+						},
+						coords = {
+							{ 37.9, 48.7, NAZJATAR },
+							{ 42.4, 48.1, NAZJATAR },
+							{ 43.9, 46.7, NAZJATAR },
+							{ 43.9, 47.9, NAZJATAR },
+							{ 44.2, 50.4, NAZJATAR },
+							{ 45.3, 47.4, NAZJATAR },
+						},
 					}),
 				},
 			}),
@@ -1521,7 +1532,17 @@ maproot(NAZJATAR, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/10 Imbued Pearl
-						provider = { "i", 168577 },	-- Imbued Pearl
+						providers = {
+							{ "i", 168577 },	-- Imbued Pearl
+							{ "o", 326648 },	-- Imbued Pearl
+						},
+						coords = {
+							{ 60.0, 28.9, NAZJATAR },
+							{ 60.1, 29.9, NAZJATAR },
+							{ 61.2, 28.4, NAZJATAR },
+							{ 61.4, 30.5, NAZJATAR },
+							{ 62.7, 29.2, NAZJATAR },
+						},
 					}),
 				},
 			}),
@@ -2204,16 +2225,96 @@ maproot(NAZJATAR, {
 				sym = { { "select", "itemID", 168093 } },	-- Grimy Manapearl Bracelet
 				groups = {
 					objective(1, {	-- 0/1 Sweet Sea Vegetable
-						provider = { "i", 167915 },	-- Sweet Sea Vegetable
+						providers = {
+							{ "i", 167915 },	-- Sweet Sea Vegetable
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
+						coords = {
+							{ 25.6, 31.2, NAZJATAR },
+							{ 25.8, 33.1, NAZJATAR },
+							{ 26.0, 28.7, NAZJATAR },
+							{ 26.9, 34.0, NAZJATAR },
+							{ 27.1, 27.0, NAZJATAR },
+							{ 27.2, 31.9, NAZJATAR },
+							{ 27.9, 38.4, NAZJATAR },
+							{ 28.9, 43.4, NAZJATAR },
+							{ 29.3, 40.3, NAZJATAR },
+							{ 30.2, 42.4, NAZJATAR },
+						},
 					}),
 					objective(2, {	-- 0/1 Unidentified Mass
-						provider = { "i", 167912 },	-- Unidentified Mass
+						providers = {
+							{ "i", 167912 },	-- Unidentified Mass
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
+						coords = {
+							{ 25.6, 31.2, NAZJATAR },
+							{ 25.8, 33.1, NAZJATAR },
+							{ 26.0, 28.7, NAZJATAR },
+							{ 26.9, 34.0, NAZJATAR },
+							{ 27.1, 27.0, NAZJATAR },
+							{ 27.2, 31.9, NAZJATAR },
+							{ 27.9, 38.4, NAZJATAR },
+							{ 28.9, 43.4, NAZJATAR },
+							{ 29.3, 40.3, NAZJATAR },
+							{ 30.2, 42.4, NAZJATAR },
+						},
 					}),
 					objective(3, {	-- 0/1 Flatulent Fish
-						provider = { "i", 167906 },	-- Flatulent Fish
+						providers = {
+							{ "i", 167906 },	-- Flatulent Fish
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
+						coords = {
+							{ 25.6, 31.2, NAZJATAR },
+							{ 25.8, 33.1, NAZJATAR },
+							{ 26.0, 28.7, NAZJATAR },
+							{ 26.9, 34.0, NAZJATAR },
+							{ 27.1, 27.0, NAZJATAR },
+							{ 27.2, 31.9, NAZJATAR },
+							{ 27.9, 38.4, NAZJATAR },
+							{ 28.9, 43.4, NAZJATAR },
+							{ 29.3, 40.3, NAZJATAR },
+							{ 30.2, 42.4, NAZJATAR },
+						},
 					}),
 					objective(4, {	-- 0/1 Slimy Naga Eyeball
-						provider = { "i", 167896 },	-- Slimy Naga Eyeball
+						providers = {
+							{ "i", 167896 },	-- Slimy Naga Eyeball
+							{ "o", 334732 },	-- Glimmering Chest
+							{ "o", 334733 },	-- Glimmering Chest
+							{ "o", 334735 },	-- Glimmering Chest
+							{ "o", 334734 },	-- Glimmering Chest
+							{ "o", 334736 },	-- Glimmering Chest
+							{ "o", 322413 },	-- Glimmering Chest
+						},
+						coords = {
+							{ 25.6, 31.2, NAZJATAR },
+							{ 25.8, 33.1, NAZJATAR },
+							{ 26.0, 28.7, NAZJATAR },
+							{ 26.9, 34.0, NAZJATAR },
+							{ 27.1, 27.0, NAZJATAR },
+							{ 27.2, 31.9, NAZJATAR },
+							{ 27.9, 38.4, NAZJATAR },
+							{ 28.9, 43.4, NAZJATAR },
+							{ 29.3, 40.3, NAZJATAR },
+							{ 30.2, 42.4, NAZJATAR },
+						},
 					}),
 				},
 			}),
@@ -3321,7 +3422,18 @@ maproot(NAZJATAR, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/8 Scroll of Shirakess
-						provider = { "i", 168841 },	-- Scroll of Shirakess
+						providers = {
+							{ "i", 168841 },	-- Scroll of Shirakess
+							{ "o", 327257 },	-- Scroll of Shirakess
+						},
+						coords = {
+							{ 56.7, 14.1, NAZJATAR },
+							{ 57.7, 10.8, NAZJATAR },
+							{ 59.3, 12.5, NAZJATAR },
+							{ 59.9, 13.6, NAZJATAR },
+							{ 61.0, 14.3, NAZJATAR },
+							{ 61.3, 13.1, NAZJATAR },
+						},
 					}),
 				},
 			}),
@@ -3443,7 +3555,19 @@ maproot(NAZJATAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/20 Eternal Ornament
-						provider = { "i", 169329 },	-- Eternal Ornament
+						providers = {
+							{ "i", 169329 },	-- Eternal Ornament
+							{ "o", 327682 },	-- Azshara Chest
+						},
+						crs = {
+							150653,	-- Blackwater Behemoth
+							150859,	-- Za'qul
+							151881,	-- Abyssal Commander Sivara
+							152128,	-- Orgozoa
+							152236,	-- Lady Ashvane
+							152364,	-- Radiance of Azshara
+							152852,	-- Pashmar the Fanatical
+						},
 					}),
 				},
 			}),
@@ -3454,7 +3578,19 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/20 Eternal Ornament
-						provider = { "i", 169329 },	-- Eternal Ornament
+						providers = {
+							{ "i", 169329 },	-- Eternal Ornament
+							{ "o", 327682 },	-- Azshara Chest
+						},
+						crs = {
+							150653,	-- Blackwater Behemoth
+							150859,	-- Za'qul
+							151881,	-- Abyssal Commander Sivara
+							152128,	-- Orgozoa
+							152236,	-- Lady Ashvane
+							152364,	-- Radiance of Azshara
+							152852,	-- Pashmar the Fanatical
+						},
 					}),
 				},
 			}),
@@ -3518,7 +3654,11 @@ maproot(NAZJATAR, {
 						coord = { 68.2, 50.6, NAZJATAR },
 					}),
 					objective(2, {	-- 0/1 Memory Core
-						provider = { "i", 169207 },	-- Memory Core
+						providers = {
+							{ "i", 169207 },	-- Memory Core
+							{ "o", 327583 },	-- Waterlogged Chest
+						},
+						coord = { 68.3, 50.6, NAZJATAR },
 					}),
 					objective(3, {	-- 0/1 Fate of Professor Elryna witnessed
 						provider = { "i", 169209 },	-- Scroll of Bursting Power
@@ -4374,19 +4514,44 @@ maproot(NAZJATAR, {
 						provider = { "i", 168081 },	-- Brinestone Pickaxe
 					}),
 					objective(2, {	-- 0/1 Violet Brinestone Shard
-						provider = { "i", 168037 },	-- Violet Brinestone Shard
+						providers = {
+							{ "i", 168037 },	-- Violet Brinestone Shard
+							{ "o", 325615 },	-- Brinestone Deposit
+						},
+						coord = { 36.3, 13.0, NAZJATAR },
+						cr = 152176,	-- Brinestone Deposit
 					}),
 					objective(3, {	-- 0/1 Fiery Brinestone Shard
-						provider = { "i", 168048 },	-- Fiery Brinestone Shard
+						providers = {
+							{ "i", 168048 },	-- Fiery Brinestone Shard
+							{ "o", 325655 },	-- Brinestone Deposit
+						},
+						coord = { 35.8, 10.7, NAZJATAR },
+						cr = 152222,	-- Brinestone Deposit
 					}),
 					objective(4, {	-- 0/1 Jade Brinestone Shard
-						provider = { "i", 168050 },	-- Jade Brinestone Shard
+						providers = {
+							{ "i", 168050 },	-- Jade Brinestone Shard
+							{ "o", 325657 },	-- Brinestone Deposit
+						},
+						coord = { 37.6, 10.4, NAZJATAR },
+						cr = 152221,	-- Brinestone Deposit
 					}),
 					objective(5, {	-- 0/1 Azure Brinestone Shard
-						provider = { "i", 168051 },	-- Azure Brinestone Shard
+						providers = {
+							{ "i", 168051 },	-- Azure Brinestone Shard
+							{ "o", 325658 },	-- Brinestone Deposit
+						},
+						coord = { 35.3, 13.7, NAZJATAR },
+						cr = 152223,	-- Brinestone Deposit
 					}),
 					objective(6, {	-- 0/1 Amber Brinestone Shard
-						provider = { "i", 168049 },	-- Amber Brinestone Shard
+						providers = {
+							{ "i", 168049 },	-- Amber Brinestone Shard
+							{ "o", 325656 },	-- Brinestone Deposit
+						},
+						coord = { 35.4, 11.9, NAZJATAR },
+						cr = 152220,	-- Brinestone Deposit
 					}),
 					objective(7, {	-- 0/5 Brinestone Shards placed
 						providers = {
@@ -4478,7 +4643,22 @@ maproot(NAZJATAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/6 Iridescent Pearl
-						provider = { "i", 168810 },	-- Iridescent Pearl
+						providers = {
+							{ "i", 168810 },	-- Iridescent Pearl
+							{ "o", 327198 },	-- Iridescent Pearl
+						},
+						coords = {
+							{ 37.1, 15.3, NAZJATAR },
+							{ 38.0, 14.0, NAZJATAR },
+							{ 38.4, 16.0, NAZJATAR },
+							{ 38.6, 12.5, NAZJATAR },
+							{ 39.3, 10.2, NAZJATAR },
+							{ 39.6, 12.4, NAZJATAR },
+							{ 39.8, 15.4, NAZJATAR },
+							{ 40.0, 14.1, NAZJATAR },
+							{ 40.0, 16.9, NAZJATAR },
+							{ 40.7, 12.7, NAZJATAR },
+						},
 					}),
 				},
 			}),
@@ -4489,7 +4669,22 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/6 Iridescent Pearl
-						provider = { "i", 168810 },	-- Iridescent Pearl
+						providers = {
+							{ "i", 168810 },	-- Iridescent Pearl
+							{ "o", 327198 },	-- Iridescent Pearl
+						},
+						coords = {
+							{ 37.1, 15.3, NAZJATAR },
+							{ 38.0, 14.0, NAZJATAR },
+							{ 38.4, 16.0, NAZJATAR },
+							{ 38.6, 12.5, NAZJATAR },
+							{ 39.3, 10.2, NAZJATAR },
+							{ 39.6, 12.4, NAZJATAR },
+							{ 39.8, 15.4, NAZJATAR },
+							{ 40.0, 14.1, NAZJATAR },
+							{ 40.0, 16.9, NAZJATAR },
+							{ 40.7, 12.7, NAZJATAR },
+						},
 					}),
 				},
 			}),

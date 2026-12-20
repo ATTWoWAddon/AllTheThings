@@ -605,7 +605,13 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/5 Viridium
-						provider = { "i", 153704 },	-- Viridium
+						providers = {
+							{ "i", 153704 },	-- Viridium
+							{ "o", 322616 },	-- Precious Geode
+							{ "o", 322617 },	-- Precious Geode
+							{ "o", 322604 },	-- Precious Geode
+							{ "o", 282647 },	-- Jani's Stash
+						},
 					}),
 				},
 			}),

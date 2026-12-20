@@ -53,7 +53,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					lvl = 45,
 					groups = {
 						objective(1, {	-- 0/3 Book of Exalted Deeds
-							provider = { "i", 137110 },	-- Book of Exalted Deeds
+							providers = {
+								{ "i", 137110 },	-- Book of Exalted Deeds
+								{ "o", 249777 },	-- Book of Exalted Deeds
+								{ "o", 249778 },	-- Book of Exalted Deeds
+							},
 						}),
 						objective(2, {	-- 0/1 Odyn defeated
 							provider = { "n", 95676 },	-- Odyn

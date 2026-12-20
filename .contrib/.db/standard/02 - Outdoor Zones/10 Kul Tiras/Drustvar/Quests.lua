@@ -25,7 +25,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						coord = { 36.9, 50.0, DRUSTVAR },
 					}),
 					objective(3, {	-- 0/1 Lucille's Sewing Kit
-						provider = { "i", 156515 },	-- Lucille's Sewing Kit
+						providers = {
+							{ "i", 156515 },	-- Lucille's Sewing Kit
+							{ "o", 279388 },	-- Lucille's Pack
+						},
+						coord = { 36.9, 50.1, DRUSTVAR },
 					}),
 				},
 			}),
@@ -193,7 +197,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						coord = { 24.4, 37.0, DRUSTVAR },
 					}),
 					objective(5, {	-- 0/1 Battered Hand Cannon
-						provider = { "i", 156853 },	-- Battered Hand Cannon
+						providers = {
+							{ "i", 156853 },	-- Battered Hand Cannon
+							{ "o", 281137 },	-- Assorted Salvage
+						},
+						coord = { 31.9, 29.7, DRUSTVAR },
 					}),
 				},
 			}),
@@ -204,7 +212,14 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/7 Aromatic Onion
-						provider = { "i", 157807 },	-- Aromatic Onion
+						providers = {
+							{ "i", 157807 },	-- Aromatic Onion
+							{ "o", 281379 },	-- Aromatic Onion
+						},
+						coords = {
+							{ 27.3, 24.6, DRUSTVAR },
+							{ 27.3, 25.7, DRUSTVAR },
+						},
 					}),
 				},
 			}),
@@ -338,7 +353,16 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Blasting Powder
-						provider = { "i", 157800 },	-- Blasting Powder
+						providers = {
+							{ "i", 157800 },	-- Blasting Powder
+							{ "o", 281387 },	-- Blasting Powder
+						},
+						coords = {
+							{ 29.0, 19.1, DRUSTVAR },
+							{ 29.2, 21.1, DRUSTVAR },
+							{ 29.3, 22.6, DRUSTVAR },
+							{ 29.5, 20.1, DRUSTVAR },
+						},
 					}),
 				},
 			}),
@@ -778,7 +802,16 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- Not required for "Drust Do It."
 				groups = {
 					objective(1, {	-- 0/5 Smuggled Goods
-						provider = { "i", 159680 },	-- Smuggled Goods
+						providers = {
+							{ "i", 159680 },	-- Smuggled Goods
+							{ "o", 287160 },	-- Smuggled Goods
+						},
+						coords = {
+							{ 17.2, 45.9, DRUSTVAR },
+							{ 18.4, 45.4, DRUSTVAR },
+							{ 18.8, 46.5, DRUSTVAR },
+							{ 18.9, 47.7, DRUSTVAR },
+						},
 					}),
 				},
 			}),
@@ -1382,7 +1415,15 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- Not required for "Drust Do It."
 				groups = {
 					objective(2, {	-- 0/1 Treadward's Ring
-						provider = { "i", 158654 },	-- Treadward's Ring
+						providers = {
+							{ "i", 158654 },	-- Treadward's Ring
+							{ "o", 282657 },	-- Skeleton
+							{ "o", 282389 },	-- Forgotten Bones
+						},
+						coords = {
+							{ 24.3, 14.9, DRUSTVAR },
+							{ 23.3, 12.7, DRUSTVAR },
+						},
 					}),
 				},
 			}),
@@ -1450,7 +1491,18 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/6 Azerite Powder
-						provider = { "i", 159076 },	-- Azerite Powder
+						providers = {
+							{ "i", 159076 },	-- Azerite Powder
+							{ "o", 284422 },	-- Crate of Azerite
+						},
+						coords = {
+							{ 36.3, 33.8, DRUSTVAR },
+							{ 36.4, 35.4, DRUSTVAR },
+							{ 37.4, 37.1, DRUSTVAR },
+							{ 37.9, 35.6, DRUSTVAR },
+							{ 38.4, 34.4, DRUSTVAR },
+							{ 38.5, 36.7, DRUSTVAR },
+						},
 					}),
 				},
 			}),
@@ -1609,13 +1661,25 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 "Relic of the Makers"
-						provider = { "i", 152704 },	-- "Relic of the Makers"
+						providers = {
+							{ "i", 152704 },	-- "Relic of the Makers"
+							{ "o", 276259 },	-- &quot;Relic of the Makers&quot;
+						},
+						coord = { 50.8, 20.3, DRUSTVAR },
 					}),
 					objective(2, {	-- 0/1 "Genuine Titan Disc"
-						provider = { "i", 152703 },	-- "Genuine Titan Disc"
+						providers = {
+							{ "i", 152703 },	-- "Genuine Titan Disc"
+							{ "o", 276258 },	-- &quot;Genuine Titan Disc&quot;
+						},
+						coord = { 51.6, 22.0, DRUSTVAR },
 					}),
 					objective(3, {	-- 0/1 "Ancient Potsherds"
-						provider = { "i", 152699 },	-- "Ancient Potsherds"
+						providers = {
+							{ "i", 152699 },	-- "Ancient Potsherds"
+							{ "o", 276257 },	-- &quot;Ancient Potsherds&quot;
+						},
+						coord = { 51.1, 22.4, DRUSTVAR },
 					}),
 				},
 			}),
@@ -1649,7 +1713,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						coord = { 24.2, 15.0, DRUSTVAR },
 					}),
 					objective(2, {	-- 0/1 Lord Waycrest's Notes
-						provider = { "i", 158719 },	-- Lord Waycrest's Notes
+						providers = {
+							{ "i", 158719 },	-- Lord Waycrest's Notes
+							{ "o", 282432 },	-- Rug
+						},
+						coord = { 24.3, 15.0, DRUSTVAR },
 					}),
 				},
 			}),
@@ -1954,13 +2022,25 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- Not required for "Drust Do It."
 				groups = {
 					objective(1, {	-- 0/1 Mr. Munchykins
-						provider = { "i", 154894 },	-- Mr. Munchykins
+						providers = {
+							{ "i", 154894 },	-- Mr. Munchykins
+							{ "o", 278417 },	-- Mr. Munchykins
+						},
+						coord = { 55.6, 38.4, DRUSTVAR },
 					}),
 					objective(2, {	-- 0/1 Trunksy
-						provider = { "i", 154874 },	-- Trunksy
+						providers = {
+							{ "i", 154874 },	-- Trunksy
+							{ "o", 278416 },	-- Trunksy
+						},
+						coord = { 55.4, 39.7, DRUSTVAR },
 					}),
 					objective(3, {	-- 0/1 Mayor Striggs
-						provider = { "i", 154875 },	-- Mayor Striggs
+						providers = {
+							{ "i", 154875 },	-- Mayor Striggs
+							{ "o", 278418 },	-- Mayor Striggs
+						},
+						coord = { 56.3, 38.2, DRUSTVAR },
 					}),
 				},
 			}),
@@ -1997,13 +2077,25 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(2, {	-- 0/1 A Beginner's Guide to Archaeology
-						provider = { "i", 152677 },	-- A Beginner's Guide to Archaeology
+						providers = {
+							{ "i", 152677 },	-- A Beginner's Guide to Archaeology
+							{ "o", 276254 },	-- Beginner's Guide to Archaeology
+						},
+						coord = { 53.4, 23.3, DRUSTVAR },
 					}),
 					objective(3, {	-- 0/1 Is it a Rock? How to Identify Relics
-						provider = { "i", 152685 },	-- Is it a Rock? How to Identify Relics
+						providers = {
+							{ "i", 152685 },	-- Is it a Rock? How to Identify Relics
+							{ "o", 276255 },	-- Is it a Rock? How to Identify Relics
+						},
+						coord = { 53.0, 22.4, DRUSTVAR },
 					}),
 					objective(4, {	-- 0/1 Half-eaten Journal
-						provider = { "i", 152676 },	-- Half-eaten Journal
+						providers = {
+							{ "i", 152676 },	-- Half-eaten Journal
+							{ "o", 276253 },	-- Half-eaten Journal
+						},
+						coord = { 51.8, 24.2, DRUSTVAR },
 					}),
 				},
 			}),
@@ -2129,7 +2221,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						coord = { 24.2, 15.0, DRUSTVAR },
 					}),
 					objective(3, {	-- 0/1 Assassin's Orders
-						provider = { "i", 158914 },	-- Assassin's Orders
+						providers = {
+							{ "i", 158914 },	-- Assassin's Orders
+							{ "o", 282662 },	-- Assassin's Orders
+						},
+						coord = { 24.3, 15.0, DRUSTVAR },
 					}),
 				},
 			}),
@@ -2176,7 +2272,11 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- Awarder "The Order of Embers" criteria.
 				groups = {
 					objective(1, {	-- 0/1 Tome of Silver and Ash
-						provider = { "i", 153053 },	-- Tome of Silver and Ash
+						providers = {
+							{ "i", 153053 },	-- Tome of Silver and Ash
+							{ "o", 277323 },	-- Tome of Silver and Ash
+						},
+						coord = { 42.6, 25.3, DRUSTVAR },
 					}),
 				},
 			}),

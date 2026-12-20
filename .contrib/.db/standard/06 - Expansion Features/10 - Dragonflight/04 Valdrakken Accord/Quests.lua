@@ -483,7 +483,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 17.5, 31.4, THE_AZURE_SPAN },
 								groups = {
 									objective(1, {	-- 0/5 Recovered Tuskarr Relic
-										provider = { "i", 206204 },	-- Recovered Tuskarr Relic
+										providers = {
+											{ "i", 206204 },	-- Recovered Tuskarr Relic
+											{ "o", 403464 },	-- Abandoned Tuskarr Relic
+										},
+										coords = {
+											{ 18.3, 35.3, THE_AZURE_SPAN },
+											{ 18.4, 36.3, THE_AZURE_SPAN },
+										},
 									}),
 									objective(2, {	-- 0/1 Return the Tuskarr Relics to Talthis
 										provider = { "o", 403464 },	-- Abandoned Tuskarr Relic
@@ -922,7 +929,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 28.4, 48.6, OHNAHRAN_PLAINS },
 						groups = {
 							objective(1, {	-- 0/8 Emerald Tear's
-								provider = { "i", 192558 },	-- Emerald Tear (QI!)
+								providers = {
+									{ "i", 192558 },	-- Emerald Tear (QI!)
+									{ "o", 376929 },	-- Emerald Tear
+								},
+								coords = {
+									{ 27.3, 46.3, OHNAHRAN_PLAINS },
+									{ 27.8, 45.1, OHNAHRAN_PLAINS },
+									{ 27.9, 47.5, OHNAHRAN_PLAINS },
+									{ 28.3, 48.6, OHNAHRAN_PLAINS },
+									{ 28.9, 47.0, OHNAHRAN_PLAINS },
+								},
 							}),
 							i(257267, {	-- Dreamfriend's Cap
 								timeline = { ADDED_11_2_7 },

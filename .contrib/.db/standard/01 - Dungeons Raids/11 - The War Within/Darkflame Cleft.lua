@@ -14,16 +14,28 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					coord = { 46.5, 30.3, THE_RINGING_DEEPS },
 					groups = {
 						objective(1, {	-- 0/3 Knicknack's Red Candle
-							provider = { "i", 224773 },	-- Knicknack's Red Candle
+							providers = {
+								{ "i", 224773 },	-- Knicknack's Red Candle
+								{ "o", 452634 },	-- Knicknack's Red Candle
+							},
 						}),
 						objective(2, {	-- 0/1 Knicknack's Potion Bottle
-							provider = { "i", 224774 },	-- Knicknack's Potion Bottle
+							providers = {
+								{ "i", 224774 },	-- Knicknack's Potion Bottle
+								{ "o", 452635 },	-- Knicknack's Potion Bottle
+							},
 						}),
 						objective(3, {	-- 0/1 Knicknack's Definitely Rubies
-							provider = { "i", 224775 },	-- Knicknack's Definitely Rubies
+							providers = {
+								{ "i", 224775 },	-- Knicknack's Definitely Rubies
+								{ "o", 452637 },	-- Knicknack's Definitely Rubies
+							},
 						}),
 						objective(4, {	-- 0/1 Knicknack's Enbiggener
-							provider = { "i", 224778 },	-- Knicknack's Enbiggener
+							providers = {
+								{ "i", 224778 },	-- Knicknack's Enbiggener
+								{ "o", 452642 },	-- Knicknack's Enbiggener
+							},
 						}),
 					},
 				}),

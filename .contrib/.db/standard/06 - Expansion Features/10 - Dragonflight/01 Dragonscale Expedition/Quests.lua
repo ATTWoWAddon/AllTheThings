@@ -31,7 +31,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						isWeekly = true,
 						groups = {
 							objective(1, {	-- 0/1 Earthbound Primordial Core
-								provider = { "i", 200200 },	-- Earthbound Primordial Core
+								providers = {
+									{ "i", 200200 },	-- Earthbound Primordial Core
+									{ "o", 390748 },	-- Challenger's Cache
+									{ "o", 381660 },	-- Earthbound Primordial Core
+								},
 							}),
 						},
 					}),
@@ -556,7 +560,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								cr = 197085,	-- Tarasek Scavenger <The Sundered Flame>
 							}),
 							objective(4, {	-- 0/1 Far-Flung Fragment
-								provider = { "i", 200478 },	-- Far-Flung Fragment
+								providers = {
+									{ "i", 200478 },	-- Far-Flung Fragment
+									{ "o", 381911 },	-- Far-Flung Fragment
+								},
+								coord = { 55.0, 49.7, THE_AZURE_SPAN },
 							}),
 							objective(5, {	-- 0/1 Half Swallowed Sliver
 								provider = { "i", 200480 },	-- Half Swallowed Sliver
@@ -594,7 +602,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								},
 							}),
 							objective(16, {	-- 0/1 The Judgment of Tyr
-								provider = { "i", 193072 },	-- The Judgment of Tyr
+								providers = {
+									{ "i", 193072 },	-- The Judgment of Tyr
+									{ "o", 377159 },	-- Judgment of Tyr
+								},
+								coord = { 64.5, 15.1, THALDRASZUS },
 							}),
 						},
 					}),
@@ -958,7 +970,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 55.1, 56.3, THALDRASZUS },
 							}),
 							objective(8, {	-- 0/3 Titan Disc
-								provider = { "i", 192768 },	-- Titan Disc
+								providers = {
+									{ "i", 192768 },	-- Titan Disc
+									{ "o", 377062 },	-- Tyr's Judgment
+									{ "o", 377064 },	-- Tyr's Burden
+									{ "o", 377063 },	-- Try's Vigilance
+								},
+								coord = { 55.8, 57.1, THALDRASZUS },
 							}),
 							i(192768),	-- Titan Disc
 						},

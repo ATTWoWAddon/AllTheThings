@@ -699,7 +699,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										_drop = { "g" },
 										groups = {
 											objective(4, {	-- 0/1 Malleable Flesh
-												provider = { "i", 183743 },	-- Malleable Flesh
+												providers = {
+													{ "i", 183743 },	-- Malleable Flesh
+													{ "o", 350074 },	-- Construct Parts
+												},
+												coord = { 55.0, 68.6, MALDRAXXUS },
 											}),
 										},
 									}),
@@ -916,7 +920,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 24.1, 38.7, MALDRAXXUS },
 										groups = {
 											objective(1, {	-- 0/1 Emeni's Magnificent Skin
-												provider = { "i", 174520 },	-- Emeni's Magnificent Skin
+												providers = {
+													{ "i", 174520 },	-- Emeni's Magnificent Skin
+													{ "o", 355879 },	-- Faldo's Keepsakes
+												},
+												coord = { 21.1, 38.8, MALDRAXXUS },
 											}),
 											i(181456),	-- Faldo's Key (QI!)
 										},
@@ -1306,7 +1314,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												provider = { "i", 183142 },	-- Call Professor
 											}),
 											objective(2, {	-- 0/4 Broken Artifact
-												provider = { "i", 183596 },	-- Broken Artifact
+												providers = {
+													{ "i", 183596 },	-- Broken Artifact
+													{ "o", 358339 },	-- Pile of Debris
+												},
+												coords = {
+													{ 69.1, 32.4, MALDRAXXUS },
+													{ 69.9, 36.3, MALDRAXXUS },
+													{ 70.0, 33.6, MALDRAXXUS },
+													{ 70.4, 31.3, MALDRAXXUS },
+													{ 70.5, 37.3, MALDRAXXUS },
+													{ 71.0, 33.0, MALDRAXXUS },
+													{ 71.0, 35.8, MALDRAXXUS },
+													{ 71.5, 36.8, MALDRAXXUS },
+												},
 											}),
 											objective(3, {	-- 0/1 Intriguing Ancient Relic
 												providers = {
@@ -1660,7 +1681,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										_drop = { "g", "isDaily" },	-- Superior Parts is included from API
 										groups = {
 											objective(1, {	-- 0/4 Maldraxxi Bone Marrow
-												provider = { "i", 177879 },	-- Maldraxxi Bone Marrow
+												providers = {
+													{ "i", 177879 },	-- Maldraxxi Bone Marrow
+													{ "o", 349574 },	-- Maldraxxi Bone Marrow
+												},
+												coord = { 59.4, 33.4, MALDRAXXUS },
 											}),
 										},
 									}),

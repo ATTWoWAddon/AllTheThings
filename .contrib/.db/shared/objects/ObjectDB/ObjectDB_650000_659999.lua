@@ -7445,6 +7445,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "皮皮",
 		},
 	},
+[657946] = {
+		readable = "Mana Spore Sac",
+		model = 202229,
+		text = {
+			en = "Mana Spore Sac",
+		},
+	},
+[657951] = {
+		readable = "Mana Spore Sac",
+		model = 202229,
+		text = {
+			en = "Mana Spore Sac",
+		},
+	},
 [657959] = {
 		readable = "Crate of Pilfered Tributes",
 		model = 1694525,

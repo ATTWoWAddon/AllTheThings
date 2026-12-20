@@ -185,7 +185,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						objective(3, {	-- 0/1 Little Red's Cape
-							provider = { "i", 143555 },	-- Little Red's Cape
+							providers = {
+								{ "i", 143555 },	-- Little Red's Cape
+								{ "o", 266754 },	-- Little Red's Cape
+							},
 						}),
 						objective(4, {	-- 0/1 Violet Seal of the Archmage
 							provider = { "i", 142461 },	-- Violet Seal of the Archmage
@@ -227,7 +230,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					lvl = 110,
 					groups = {
 						objective(1, {	-- 0/1 Box of 'New' Horseshoes
-							provider = { "i", 143550 },	-- Box of 'New' Horseshoes
+							providers = {
+								{ "i", 143550 },	-- Box of 'New' Horseshoes
+								{ "o", 266746 },	-- Box of 'New' Horseshoes
+							},
 						}),
 						objective(2, {	-- 0/1 Box of 'New' Horseshoes delivered
 							provider = { "n", 116578 },	-- Horseshoes
@@ -244,7 +250,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							provider = { "n", 114247 },	-- The Curator
 						}),
 						objective(2, {	-- 0/1 Empty Box of Motivator Crystals
-							provider = { "i", 143549 },	-- Empty Box of Motivator Crystals
+							providers = {
+								{ "i", 143549 },	-- Empty Box of Motivator Crystals
+								{ "o", 266743 },	-- Box of Spare Motivators
+							},
 						}),
 						objective(3, {	-- 0/1 Violet Seal of the Archmage
 							provider = { "i", 142460 },	-- Violet Seal of the Archmage

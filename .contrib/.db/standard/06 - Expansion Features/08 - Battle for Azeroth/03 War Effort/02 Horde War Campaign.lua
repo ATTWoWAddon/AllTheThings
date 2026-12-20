@@ -1172,7 +1172,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							races = HORDE_ONLY,
 							groups = {
 								objective(1, {	-- 0/5 Tome of Tidesage Research
-									provider = { "i", 162106 },	-- Tome of Tidesage Research
+									providers = {
+										{ "i", 162106 },	-- Tome of Tidesage Research
+										{ "o", 293511 },	-- Tome of Tidesage Research
+										{ "o", 293510 },	-- Tome of Tidesage Research
+									},
+									coords = {
+										{ 64.0, 79.4, BORALUS },
+										{ 64.1, 75.3, BORALUS },
+										{ 67.0, 75.2, BORALUS },
+										{ 69.8, 84.0, BORALUS },
+										{ 70.7, 85.1, BORALUS },
+										{ 60.4, 85.3, BORALUS },
+										{ 62.8, 82.4, BORALUS },
+										{ 66.0, 78.4, BORALUS },
+										{ 66.3, 85.2, BORALUS },
+										{ 67.4, 81.3, BORALUS },
+									},
 								}),
 							},
 						}),

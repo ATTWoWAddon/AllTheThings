@@ -182,7 +182,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 173277 },	-- Teendynneetll
 									groups = {
 										objective(1, {	-- 0/10 Night Lilly
-											provider = { "i", 182659 },	-- Night Lilly
+											providers = {
+												{ "i", 182659 },	-- Night Lilly
+												{ "o", 357582 },	-- Night Lilly
+											},
 										}),
 									},
 								}),
@@ -190,7 +193,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 173277 },	-- Teendynneetll
 									groups = {
 										objective(1, {	-- 0/13 Anima-Infused Silk
-											provider = { "i", 183041 },	-- Anima-Infused Silk
+											providers = {
+												{ "i", 183041 },	-- Anima-Infused Silk
+												{ "o", 357729 },	-- Collector
+											},
 										}),
 									},
 								}),
@@ -206,7 +212,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 173277 },	-- Teendynneetll
 									groups = {
 										objective(1, {	-- 0/30 Thistledrop Dew
-											provider = { "i", 182333 },	-- Thistledrop Dew
+											providers = {
+												{ "i", 182333 },	-- Thistledrop Dew
+												{ "o", 357257 },	-- Large Thistledrop
+												{ "o", 357256 },	-- Thistledrop Growth
+												{ "o", 357255 },	-- Thistledrop Frond
+											},
 										}),
 									},
 								}),
@@ -607,7 +618,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 70.8, 37.0, ARDENWEALD },
 									}),
 									objective(3, {	-- 0/1 Fae Flute
-										provider = { "i", 182611 },	-- Fae Flute
+										providers = {
+											{ "i", 182611 },	-- Fae Flute
+											{ "o", 357519 },	-- Fae Flute
+										},
+										coord = { 62.8, 35.2, ARDENWEALD },
 									}),
 								}),
 								q(61394, {	-- Gormling Piper: Tranquil Pools
@@ -641,7 +656,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 61.4, 37.6, ARDENWEALD },
 									}),
 									objective(3, {	-- 0/1 Fae Flute
-										provider = { "i", 182189 },	-- Fae Flute
+										providers = {
+											{ "i", 182189 },	-- Fae Flute
+											{ "o", 357148 },	-- Fae Flute
+										},
+										coord = { 62.8, 35.2, ARDENWEALD },
 									}),
 								}),
 								q(62051, {	-- Gormling Toss: Spirit Glen

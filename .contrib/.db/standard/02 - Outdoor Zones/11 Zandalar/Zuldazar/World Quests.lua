@@ -332,7 +332,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/1 X-52 Delevitator
-						provider = { "i", 165878 },	-- X-52 Delevitator
+						providers = {
+							{ "i", 165878 },	-- X-52 Delevitator
+							{ "o", 312047 },	-- X52 Delevitator
+						},
+						coord = { 77.4, 55.4, ZULDAZAR },
 					}),
 					objective(2, {	-- 0/10 Pterrordax repelled
 						provider = { "n", 147839 },	-- Pterrordax Rider
@@ -680,7 +684,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 						coord = { 82.8, 42.2, ZULDAZAR },
 					}),
 					objective(2, {	-- 0/4 Scroll of Gral
-						provider = { "i", 158068 },	-- Scroll of Gral
+						providers = {
+							{ "i", 158068 },	-- Scroll of Gral
+							{ "o", 281652 },	-- Scroll of Gral
+						},
+						coords = {
+							{ 78.2, 37.8, ZULDAZAR },
+							{ 80.3, 37.2, ZULDAZAR },
+							{ 80.8, 38.4, ZULDAZAR },
+							{ 81.0, 39.7, ZULDAZAR },
+							{ 81.1, 40.7, ZULDAZAR },
+							{ 82.3, 39.4, ZULDAZAR },
+							{ 83.1, 37.9, ZULDAZAR },
+							{ 83.4, 39.4, ZULDAZAR },
+						},
 					}),
 				},
 			}),
@@ -692,7 +709,20 @@ maproot(ZANDALAR, ZULDAZAR, {
 						coord = { 82.8, 42.2, ZULDAZAR },
 					}),
 					objective(2, {	-- 0/4 Scroll of Gral
-						provider = { "i", 158068 },	-- Scroll of Gral
+						providers = {
+							{ "i", 158068 },	-- Scroll of Gral
+							{ "o", 281652 },	-- Scroll of Gral
+						},
+						coords = {
+							{ 78.2, 37.8, ZULDAZAR },
+							{ 80.3, 37.2, ZULDAZAR },
+							{ 80.8, 38.4, ZULDAZAR },
+							{ 81.0, 39.7, ZULDAZAR },
+							{ 81.1, 40.7, ZULDAZAR },
+							{ 82.3, 39.4, ZULDAZAR },
+							{ 83.1, 37.9, ZULDAZAR },
+							{ 83.4, 39.4, ZULDAZAR },
+						},
 					}),
 				},
 			}),

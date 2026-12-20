@@ -49,7 +49,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					timeline = { REMOVED_11_1_0_SEASONSTART },
 					groups = {
 						objective(1, {	-- 0/1 Release the Radiant Echo
-							provider = { "i", 220520 },	-- Radiant Echo
+							providers = {
+								{ "i", 220520 },	-- Radiant Echo
+								{ "o", 455759 },	-- Hulking Raptorial Claw
+								{ "o", 413590 },	-- Bountiful Coffer
+							},
 						}),
 					},
 				}),
@@ -58,7 +62,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0_SEASONSTART },
 					groups = {
 						objective(1, {	-- 0/1 Release the Radiant Echo
-							provider = { "i", 235897 },	-- Radiant Echo
+							providers = {
+								{ "i", 235897 },	-- Radiant Echo
+								{ "o", 507768 },	-- Jettisoned Pile of Goblin-Bucks
+								{ "o", 413590 },	-- Bountiful Coffer
+							},
 						}),
 					},
 				}),
@@ -67,7 +75,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TWW, {
 					timeline = { ADDED_11_2_0_SEASONSTART },
 					groups = {
 						objective(1, {	-- 0/1 Release the Radiant Echo
-							provider = { "i", 246771 },	-- Radiant Echo
+							providers = {
+								{ "i", 246771 },	-- Radiant Echo
+								{ "o", 413563 },	-- Heavy Trunk
+								{ "o", 547532 },	-- Ky'veza's Etheric Cache
+								{ "o", 413590 },	-- Bountiful Coffer
+							},
 						}),
 					},
 				}),

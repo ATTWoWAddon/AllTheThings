@@ -113,28 +113,40 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(62606, {	-- A Blackthorn Blend
 									groups = {
 										objective(1, {	-- 0/6 Blackthorn Clay
-											provider = { "i", 183840 },	-- Blackthorn Clay
+											providers = {
+												{ "i", 183840 },	-- Blackthorn Clay
+												{ "o", 358528 },	-- Cracked Vertosol
+											},
 										}),
 									},
 								}),
 								q(62608, {	-- A Royal Treat
 									groups = {
 										objective(1, {	-- 0/6 Royal Peat
-											provider = { "i", 183837 },	-- Royal Peat
+											providers = {
+												{ "i", 183837 },	-- Royal Peat
+												{ "o", 358527 },	-- Rich Topsoil
+											},
 										}),
 									},
 								}),
 								q(60175, {	-- A Taste of Tirna Noch
 									groups = {
 										objective(1, {	-- 0/6 Leafy Loam
-											provider = { "i", 178215 },	-- Leafy Loam
+											providers = {
+												{ "i", 178215 },	-- Leafy Loam
+												{ "o", 350997 },	-- Pile of Loam
+											},
 										}),
 									},
 								}),
 								q(62607, {	-- Glittering Gritty Goodness
 									groups = {
 										objective(1, {	-- 0/6 Shimmersilt
-											provider = { "i", 183836 },	-- Shimmersilt
+											providers = {
+												{ "i", 183836 },	-- Shimmersilt
+												{ "o", 358526 },	-- Shimmering Soil
+											},
 										}),
 									},
 								}),
@@ -186,21 +198,32 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(62417, {	-- Go Beyond! (4)
 									groups = {
 										objective(2, {	-- 0/8 Night Lily
-											provider = { "i", 183697 },	-- Night Lily
+											providers = {
+												{ "i", 183697 },	-- Night Lily
+												{ "o", 358369 },	-- Night Lily
+											},
 										}),
 									},
 								}),
 								q(60188, {	-- Go Beyond! (5)
 									groups = {
 										objective(2, {	-- 0/1 Discarded Harp
-											provider = { "i", 178464 },	-- Discarded Harp
+											providers = {
+												{ "i", 178464 },	-- Discarded Harp
+												{ "o", 351425 },	-- Discarded Harp
+											},
+											coord = { 18.6, 39.8, ARDENWEALD },
 										}),
 										objective(3, {	-- 0/1 Lonely Matriarch soothed
 											provider = { "n", 167480 },	-- The Lonely Matriarch
 											coord = { 18.2, 37.6, ARDENWEALD },
 										}),
 										objective(4, {	-- 0/1 Giant Silk Bundle
-											provider = { "i", 178465 },	-- Giant Silk Bundle
+											providers = {
+												{ "i", 178465 },	-- Giant Silk Bundle
+												{ "o", 351427 },	-- Very Large Silk Bundle
+											},
+											coord = { 18.3, 37.7, ARDENWEALD },
 										}),
 									},
 								}),

@@ -31,7 +31,16 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 							coord = { 68.2, 18.4, ARDENWEALD },
 						}),
 						objective(6, {	-- 0/1 Night Lily
-							provider = { "i", 178747 },	-- Night Lily
+							providers = {
+								{ "i", 178747 },	-- Night Lily
+								{ "o", 352058 },	-- Night Lily
+							},
+							coords = {
+								{ 67.4, 19.9, ARDENWEALD },
+								{ 67.5, 17.1, ARDENWEALD },
+								{ 67.5, 18.3, ARDENWEALD },
+								{ 68.9, 17.8, ARDENWEALD },
+							},
 						}),
 					},
 				}),
@@ -323,7 +332,16 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					coord = { 66.9, 26.5, ARDENWEALD },
 					groups = {
 						objective(1, {	-- 0/6 Drained Wildseed
-							provider = { "i", 180126 },	-- Drained Wildseed
+							providers = {
+								{ "i", 180126 },	-- Drained Wildseed
+								{ "o", 353152 },	-- Drained Wildseed
+							},
+							coords = {
+								{ 67.2, 27.3, ARDENWEALD },
+								{ 67.4, 26.0, ARDENWEALD },
+								{ 68.5, 26.5, ARDENWEALD },
+								{ 68.9, 28.8, ARDENWEALD },
+							},
 						}),
 					},
 				}),
@@ -744,7 +762,24 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					coord = { 68.4, 57.4, ARDENWEALD },
 					groups = {
 						objective(1, {	-- 0/40 Plundered Anima
-							provider = { "i", 180287 },	-- Plundered Anima
+							providers = {
+								{ "i", 180287 },	-- Plundered Anima
+								{ "o", 353680 },	-- Fae Basket
+								{ "o", 353765 },	-- Fae Basket
+								{ "o", 353751 },	-- Fae Basket
+								{ "o", 353763 },	-- Fae Basket
+							},
+							coords = {
+								{ 68.3, 56.4, ARDENWEALD },
+								{ 69.3, 53.2, ARDENWEALD },
+								{ 69.4, 55.2, ARDENWEALD },
+								{ 70.0, 54.2, ARDENWEALD },
+								{ 70.4, 57.0, ARDENWEALD },
+								{ 70.5, 52.8, ARDENWEALD },
+								{ 70.9, 55.8, ARDENWEALD },
+								{ 71.0, 54.2, ARDENWEALD },
+								{ 72.0, 56.2, ARDENWEALD },
+							},
 						}),
 					},
 				}),
@@ -772,7 +807,11 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 							coord = { 71.6, 54.6, ARDENWEALD },
 						}),
 						objective(2, {	-- 0/1 Heart of Tirna Noch
-							provider = { "i", 174269 },	-- Heart of Tirna Noch
+							providers = {
+								{ "i", 174269 },	-- Heart of Tirna Noch
+								{ "o", 340028 },	-- Heart of Tirna Noch
+							},
+							coord = { 71.7, 54.7, ARDENWEALD },
 						}),
 					},
 				}),
@@ -1070,7 +1109,16 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					qi = 178143,	-- Silkstrider Harp (PQI!)
 					groups = {
 						objective(1, {	-- 0/4 Raw Silkstrider Silk
-							provider = { "i", 178144 },	-- Raw Silkstrider Silk
+							providers = {
+								{ "i", 178144 },	-- Raw Silkstrider Silk
+								{ "o", 350886 },	-- Raw Silkstrider Silk
+							},
+							coords = {
+								{ 35.0, 28.7, ARDENWEALD },
+								{ 36.2, 28.1, ARDENWEALD },
+								{ 37.6, 27.6, ARDENWEALD },
+								{ 38.6, 26.3, ARDENWEALD },
+							},
 						}),
 					},
 				}),
@@ -1130,7 +1178,11 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					coord = { 64.8, 38.9, ARDENWEALD },
 					groups = {
 						objective(1, {	-- 0/1 Depleted Wildseed
-							provider = { "i", 172953 },	-- Depleted Wildseed
+							providers = {
+								{ "i", 172953 },	-- Depleted Wildseed
+								{ "o", 337092 },	-- Depleted Wildseed
+							},
+							coord = { 65.0, 38.9, ARDENWEALD },
 						}),
 						objective(2, {	-- 0/1 Depleted Wildseed placed
 							provider = { "o", 338109 },	-- Depleted Wildseed
@@ -1387,7 +1439,16 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					coord = { 56.4, 29.2, ARDENWEALD },
 					groups = {
 						objective(1, {	-- 0/6 River Sediment
-							provider = { "i", 173187 },	-- River Sediment
+							providers = {
+								{ "i", 173187 },	-- River Sediment
+								{ "o", 338476 },	-- Water Bucket
+							},
+							coords = {
+								{ 55.2, 26.6, ARDENWEALD },
+								{ 56.2, 27.2, ARDENWEALD },
+								{ 56.9, 28.3, ARDENWEALD },
+								{ 58.1, 27.4, ARDENWEALD },
+							},
 						}),
 					},
 				}),
@@ -1440,13 +1501,25 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					qi = 173798,	-- Battered Journal (PQI!)
 					groups = {
 						objective(1, {	-- 0/1 Stained Journal Page
-							provider = { "i", 155876 },	-- Stained Journal Page
+							providers = {
+								{ "i", 155876 },	-- Stained Journal Page
+								{ "o", 278825 },	-- Stained Journal Page
+							},
+							coord = { 73.4, 34.3, ARDENWEALD },
 						}),
 						objective(2, {	-- 0/1 Crumpled Journal Page
-							provider = { "i", 173873 },	-- Crumpled Journal Page
+							providers = {
+								{ "i", 173873 },	-- Crumpled Journal Page
+								{ "o", 339340 },	-- Crumpled Journal Page
+							},
+							coord = { 71.9, 38.2, ARDENWEALD },
 						}),
 						objective(3, {	-- 0/1 Torn Journal Page
-							provider = { "i", 173872 },	-- Torn Journal Page
+							providers = {
+								{ "i", 173872 },	-- Torn Journal Page
+								{ "o", 339339 },	-- Torn Journal Page
+							},
+							coord = { 73.4, 33.8, ARDENWEALD },
 						}),
 						i(183851),	-- Withergrove Shardling
 					},
@@ -1509,7 +1582,17 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					coord = { 74.3, 32.3, ARDENWEALD },
 					groups = {
 						objective(1, {	-- 0/8 Animacone
-							provider = { "i", 177878 },	-- Animacone
+							providers = {
+								{ "i", 177878 },	-- Animacone
+								{ "o", 349512 },	-- Animacone
+							},
+							coords = {
+								{ 73.7, 31.4, ARDENWEALD },
+								{ 75.2, 34.0, ARDENWEALD },
+								{ 75.7, 29.0, ARDENWEALD },
+								{ 75.8, 30.7, ARDENWEALD },
+								{ 76.8, 30.6, ARDENWEALD },
+							},
 						}),
 					},
 				}),
@@ -1553,7 +1636,16 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					coord = { 53.4, 58.7, ARDENWEALD },
 					groups = {
 						objective(2, {	-- 0/5 Primrose's Pyrotechnic Powder
-							provider = { "i", 174078 },	-- Primrose's Pyrotechnic Powder
+							providers = {
+								{ "i", 174078 },	-- Primrose's Pyrotechnic Powder
+								{ "o", 339514 },	-- Faerie Belongings
+							},
+							coords = {
+								{ 51.6, 61.4, ARDENWEALD },
+								{ 51.8, 59.4, ARDENWEALD },
+								{ 52.8, 61.7, ARDENWEALD },
+								{ 53.1, 62.7, ARDENWEALD },
+							},
 						}),
 					},
 				}),
@@ -1683,7 +1775,18 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				coord = { 47.5, 26.2, ARDENWEALD },
 				groups = {
 					objective(1, {	-- 0/6 Treated Gorm Husk
-						provider = { "i", 172218 },	-- Treated Gorm Husk
+						providers = {
+							{ "i", 172218 },	-- Treated Gorm Husk
+							{ "o", 335776 },	-- Intact Husk
+						},
+						coords = {
+							{ 47.4, 22.4, ARDENWEALD },
+							{ 48.1, 26.2, ARDENWEALD },
+							{ 48.8, 21.7, ARDENWEALD },
+							{ 48.9, 25.2, ARDENWEALD },
+							{ 49.0, 23.9, ARDENWEALD },
+							{ 49.5, 22.8, ARDENWEALD },
+						},
 					}),
 				},
 			}),

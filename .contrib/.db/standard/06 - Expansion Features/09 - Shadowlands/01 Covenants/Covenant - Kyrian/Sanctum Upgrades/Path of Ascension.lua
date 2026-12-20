@@ -681,7 +681,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												coord = { 52.4, 60.4, ARDENWEALD },
 											}),
 											objective(4, {	-- 0/1 Riverblossom's Flute
-												provider = { "i", 182974 },	-- Riverblossom's Flute
+												providers = {
+													{ "i", 182974 },	-- Riverblossom's Flute
+													{ "o", 357727 },	-- Riverblossom's Flute
+												},
+												coord = { 64.9, 41.0, ARDENWEALD },
 											}),
 										},
 									}),
@@ -754,7 +758,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												provider = { "n", 170654 },	-- Kalisthene
 											}),
 											objective(3, {	-- 0/1 Curious Blueprint
-												provider = { "i", 180481 },	-- Curious Blueprint
+												providers = {
+													{ "i", 180481 },	-- Curious Blueprint
+													{ "o", 354052 },	-- Victor's Chest
+												},
 											}),
 										},
 									}),

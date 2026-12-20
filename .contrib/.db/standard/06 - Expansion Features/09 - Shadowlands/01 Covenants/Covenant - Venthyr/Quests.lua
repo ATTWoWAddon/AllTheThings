@@ -135,7 +135,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				},
 				groups = {
 					objective(1, {	-- 0/1 Perfected Circlet Mold
-						provider = { "i", 174330 },	-- Perfected Circlet Mold
+						providers = {
+							{ "i", 174330 },	-- Perfected Circlet Mold
+							{ "o", 353850 },	-- Forge Materials
+						},
+						coord = { 49.9, 15.5, BASTION },
 					}),
 				},
 			}),

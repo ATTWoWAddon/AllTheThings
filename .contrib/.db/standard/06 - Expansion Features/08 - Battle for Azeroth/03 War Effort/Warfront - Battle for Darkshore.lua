@@ -1393,7 +1393,10 @@ root(ROOTS.ExpansionFeatures,
 									lvl = 50,
 									groups = {
 										objective(1, {	-- 0/1 Sturdy Axe
-											provider = { "i", 166713 },	-- Sturdy Axe
+											providers = {
+												{ "i", 166713 },	-- Sturdy Axe
+												{ "o", 316971 },	-- Sturdy Axe
+											},
 										}),
 										objective(3, {	-- 0/5 Freshly-Harvested Wood
 											provider = { "i", 166387 },	-- Freshly-Harvested Wood
@@ -1549,7 +1552,10 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 67.6, 24.1, BORALUS },
 									groups = {
 										objective(1, {	-- 0/20 Masterful Kubiline
-											provider = { "i", 153713 },	-- Masterful Kubiline
+											providers = {
+												{ "i", 153713 },	-- Masterful Kubiline
+												{ "o", 281388 },	-- Jani's Stash
+											},
 										}),
 									},
 								}),
@@ -1616,7 +1622,12 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 67.6, 24.1, BORALUS },
 									groups = {
 										objective(1, {	-- 0/20 Scarlet Diamond
-											provider = { "i", 154121 },	-- Scarlet Diamond
+											providers = {
+												{ "i", 154121 },	-- Scarlet Diamond
+												{ "o", 322618 },	-- Precious Geode
+												{ "o", 322615 },	-- Precious Geode
+												{ "o", 322619 },	-- Precious Geode
+											},
 										}),
 									},
 								}),
@@ -1996,7 +2007,10 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.9, 93.1, DAZARALOR },
 									groups = {
 										objective(1, {	-- 0/20 Masterful Kubiline
-											provider = { "i", 153713 },	-- Masterful Kubiline
+											providers = {
+												{ "i", 153713 },	-- Masterful Kubiline
+												{ "o", 281388 },	-- Jani's Stash
+											},
 										}),
 									},
 								}),
@@ -2063,7 +2077,12 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.9, 93.1, DAZARALOR },
 									groups = {
 										objective(1, {	-- 0/20 Scarlet Diamond
-											provider = { "i", 154121 },	-- Scarlet Diamond
+											providers = {
+												{ "i", 154121 },	-- Scarlet Diamond
+												{ "o", 322618 },	-- Precious Geode
+												{ "o", 322615 },	-- Precious Geode
+												{ "o", 322619 },	-- Precious Geode
+											},
 										}),
 									},
 								}),

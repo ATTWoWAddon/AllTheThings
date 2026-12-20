@@ -302,7 +302,11 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					isMonthly = true,	-- This quest resets every season (at least) and is not reliably collectible
 					groups = {
 						objective(3, {	-- 0/1 Cracked Keystone
-							provider = { "i", 253245 },	-- Cracked Keystone
+							providers = {
+								{ "i", 253245 },	-- Cracked Keystone
+								{ "o", 623259 },	-- Pilfered Trunk
+								{ "o", 584518 },	-- Bountiful Heavy Trunk
+							},
 						}),
 					},
 				}),

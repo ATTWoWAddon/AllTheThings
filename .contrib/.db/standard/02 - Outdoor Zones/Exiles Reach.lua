@@ -194,7 +194,10 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Meredy's Spell Book
-							provider = { "i", 175975 },	-- Meredy's Spell Book
+							providers = {
+								{ "i", 175975 },	-- Meredy's Spell Book
+								{ "o", 346273 },	-- Meredy's Spellbook
+							},
 						}),
 					},
 				}),
@@ -229,7 +232,10 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/1 Herbert's Spell Book
-							provider = { "i", 178229 },	-- Herbert's Spell Book
+							providers = {
+								{ "i", 178229 },	-- Herbert's Spell Book
+								{ "o", 351335 },	-- Herbert's Spellbook
+							},
 						}),
 					},
 				}),
@@ -460,7 +466,11 @@ maproot(EXILES_REACH, bubbleDownSelf({
 							coord = { 54.4, 58.2, EXILES_REACH },
 						}),
 						objective(4, {	-- 0/1 Old Grimoire
-							provider = { "i", 174947 },	-- Old Grimoire
+							providers = {
+								{ "i", 174947 },	-- Old Grimoire
+								{ "o", 350998 },	-- Old Grimoire
+								{ "o", 342259 },	-- Old Grimoire
+							},
 						}),
 					},
 				}),
@@ -473,7 +483,11 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(2, {	-- 0/1 Old Grimoire
-							provider = { "i", 174947 },	-- Old Grimoire
+							providers = {
+								{ "i", 174947 },	-- Old Grimoire
+								{ "o", 350998 },	-- Old Grimoire
+								{ "o", 342259 },	-- Old Grimoire
+							},
 						}),
 						objective(3, {	-- 0/1 Voidwalker summoned with grimoire
 							provider = { "n", 163218 },	-- Voidwalker
@@ -487,7 +501,11 @@ maproot(EXILES_REACH, bubbleDownSelf({
 					races = HORDE_ONLY,
 					groups = {
 						objective(2, {	-- 0/1 Old Grimoire
-							provider = { "i", 174947 },	-- Old Grimoire
+							providers = {
+								{ "i", 174947 },	-- Old Grimoire
+								{ "o", 350998 },	-- Old Grimoire
+								{ "o", 342259 },	-- Old Grimoire
+							},
 						}),
 						objective(3, {	-- 0/1 Voidwalker summoned with grimoire
 							provider = { "n", 167482 },	-- Voidwalker

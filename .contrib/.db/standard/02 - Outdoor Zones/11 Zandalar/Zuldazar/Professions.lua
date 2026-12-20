@@ -17,7 +17,11 @@ maproot(ZANDALAR, ZULDAZAR, {
 					lvl = 120,
 					groups = {
 						objective(1, {	-- 0/1 Eye of Dazar
-							provider = { "i", 155666 },	-- Eye of Dazar
+							providers = {
+								{ "i", 155666 },	-- Eye of Dazar
+								{ "o", 326601 },	-- Eye of Dazar
+								{ "o", 323361 },	-- Eye of Dazar
+							},
 						}),
 						objective(2, {	-- 0/1 Yazma slain
 							provider = { "n", 122968 },	-- Yazma
