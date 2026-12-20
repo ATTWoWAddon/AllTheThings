@@ -204,67 +204,111 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 							qg = 87393,	-- Sallee Silverclamp
 							coord = { 50.4, 41.3, DRAENOR_NAGRAND },
 							repeatable = true,
-							cost = { { "i", 118100, 1 } },	-- 1x Highmaul Relic
+							groups = {
+								objective(1, {	-- 0/1 Highmaul Relic
+									cost = {{ "i", 118100, 1 }},	-- Highmaul Relic
+								}),
+							},
 						}),
 						q(37210, {	-- Aogexon's Fang
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118654, 1 } },	-- 1x Aogexon's Fang
+							groups = {
+								objective(1, {	-- 0/1 Aogexon's Fang
+									cost = {{ "i", 118654, 1 }},	-- Aogexon's Fang
+								}),
+							},
 						}),
 						q(37211, {	-- Bergruu's Horn
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118655, 1 } },	-- 1x Bergruu's Horn
+							groups = {
+								objective(1, {	-- 0/1 Bergruu's Horn
+									cost = {{ "i", 118655, 1 }},	-- Bergruu's Horn
+								}),
+							},
 						}),
 						q(37221, {	-- Dekorhan's Tusk
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118656, 1 } },	-- 1x Dekorhan's Tusk
+							groups = {
+								objective(1, {	-- 0/1 Dekorhan's Tusk
+									cost = {{ "i", 118656, 1 }},	-- Dekorhan's Tusk
+								}),
+							},
 						}),
 						q(37222, {	-- Direhoof's Hide
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118657, 1 } },	-- 1x Direhoof's Hide
+							groups = {
+								objective(1, {	-- 0/1 Direhoof's Hide
+									cost = {{ "i", 118657, 1 }},	-- Direhoof's Hide
+								}),
+							},
 						}),
 						q(35147, {	-- Fragments of the Past
 							qg = 87393,	-- Sallee Silverclamp
 							coord = { 50.4, 41.3, DRAENOR_NAGRAND },
-							cost = { { "i", 118099, 20 } },	-- 1x Gorian Artifact Fragment
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/20 Gorian Artifact Fragment
+									cost = {{ "i", 118099, 20 }},	-- 20x Gorian Artifact Fragment
+								}),
+							},
 						}),
 						q(37223, {	-- Gagrog's Skull
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118658, 1 } },	-- 1x Gagrog's Skull
+							groups = {
+								objective(1, {	-- 0/1 Gagrog's Skull
+									cost = {{ "i", 118658, 1 }},	-- Gagrog's Skull
+								}),
+							},
 						}),
 						q(37224, {	-- Mu'gra's Head
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118659, 1 } },	-- 1x Mu'gra's Head
+							groups = {
+								objective(1, {	-- 0/1 Mu'gra's Head
+									cost = {{ "i", 118659, 1 }},	-- Mu'gra's Head
+								}),
+							},
 						}),
 						q(37225, {	-- Thek'talon's Talon
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118660, 1 } },	-- 1x Thek'talon's Talon
+							groups = {
+								objective(1, {	-- 0/1 Thek'talon's Talon
+									cost = {{ "i", 118660, 1 }},	-- Thek'talon's Talon
+								}),
+							},
 						}),
 						q(37520, {	-- Vileclaw's Claw
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 120172, 1 } },	-- 1x Vileclaw's Claw
+							groups = {
+								objective(1, {	-- 0/1 Vileclaw's Claw
+									cost = {{ "i", 120172, 1 }},	-- Vileclaw's Claw
+								}),
+							},
 						}),
 						q(37226, {	-- Xelganak's Stinger
 							qg = 87706,	-- Gazmolf Futzwangler
 							coord = { 50.3, 41.1, DRAENOR_NAGRAND },
 							isDaily = true,
-							cost = { { "i", 118661, 1 } },	-- 1x Xelganak's Stinger
+							groups = {
+								objective(1, {	-- 0/1 Xelganak's Stinger
+									cost = {{ "i", 118661, 1 }},	-- Xelganak's Stinger
+								}),
+							},
 						}),
 					}),
 					n(RARES, {

@@ -500,7 +500,7 @@ i(20403,{b=1,q=2})}}),
 q(8729,{coords={
 [1446]={{65.2,18.6}}},lvl=60,maps={1447},qgs={11811},sourceQuests={8728},g={
 qo(1,{coords={
-[1447]={{65,55}}},cost={{"i",21136,1}},crs={15571},description="This summons a 40 man raid boss.",providers={{"i",21137},{"o",180669}}}),
+[1447]={{65,55}}},crs={15571},description="This summons a 40 man raid boss.",providers={{"i",21136},{"i",21137},{"o",180669}}}),
 i(21526,{b=1,f=52,lvl=60,q=4}),
 s(164649,21527,{b=1,f=4,loc=42,lvl=60,q=4})}}),
 q(8576,{coords={

@@ -403,7 +403,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						sourceQuestNumRequired = 1,
 						provider = { "n", 201426 },	-- Myrrit
 						coord = { 55.6, 57.4, ZARALEK_CAVERN },
-						cost = { { "i", 204791, 1 } },	-- 1x Squishy Snack
 						groups = {
 							objective(1, {	-- 0/1 Talk to Effervesta
 								provider = { "n", 202778 },	-- Effervesta <Lady Redolence>
@@ -412,6 +411,9 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 							objective(2, {	-- 0/1 Give Myrrit the good news
 								provider = { "n", 201426 },	-- Myrrit <Sniffenseeker>
 								coord = { 55.6, 57.4, ZARALEK_CAVERN },
+							}),
+							objective(3, {	-- 0/1 Squishy Snack
+								cost = {{ "i", 204791, 1 }},	-- Squishy Snack
 							}),
 						},
 					}),

@@ -419,10 +419,12 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				qg = 272,	-- Chef Grual
 				coord = { 73.8, 43.5, DUSKWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2251, 6 } },	-- Gooey Spider Leg
 				races = ALLIANCE_ONLY,
 				lvl = 17,
 				groups = {
+					objective(1, {	-- 0/6 Gooey Spider Leg
+						cost = {{ "i", 2251, 6 }},	-- 6x Gooey Spider Leg
+					}),
 					i(3683),	-- Recipe: Gooey Spider Cake (RECIPE!)
 				},
 			}),
@@ -639,9 +641,13 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				qg = 276,	-- Viktori Prism'Antras
 				coord = { 79.8, 48.0, DUSKWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4371, 1 } },	-- Bronze Tube
 				races = ALLIANCE_ONLY,
 				lvl = 20,
+				groups = {
+					objective(1, {	-- 0/1 Bronze Tube
+						cost = {{ "i", 4371, 1 }},	-- Bronze Tube
+					}),
+				},
 			}),
 			q(175, {	-- Look To The Stars (2/4)
 				sourceQuest = 174,	-- Look To The Stars (1/4)
@@ -1015,13 +1021,15 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				qg = 272,	-- Chef Grual
 				coord = { 73.8, 43.5, DUSKWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 1015, 10 },	-- Lean Wolf Flank
-					{ "i", 2665, 1 },	-- Stormwind Seasoning Herbs
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 18,
 				groups = {
+					objective(1, {	-- 0/10 Lean Wolf Flank
+						cost = {{ "i", 1015, 10 }},	-- 10x Lean Wolf Flank
+					}),
+					objective(2, {	-- 0/1 Stormwind Seasoning Herbs
+						cost = {{ "i", 2665, 1 }},	-- Stormwind Seasoning Herbs
+					}),
 					i(1017),	-- Seasoned Wolf Kabob
 					i(2701),	-- Recipe: Seasoned Wolf Kabob (RECIPE!)
 				},

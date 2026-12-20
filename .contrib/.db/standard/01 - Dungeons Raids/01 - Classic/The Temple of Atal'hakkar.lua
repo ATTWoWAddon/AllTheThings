@@ -356,8 +356,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							providers = {
 								{ "n", 8443 },	-- Avatar of Hakkar
 								{ "n", 8440 },	-- Shade of Hakkar
+								{ "i", 10465 },	-- Egg of Hakkar
 							},
-							cost = { { "i", 10465, 1 } },	-- Egg of Hakkar
 						}),
 					},
 				}),
@@ -392,12 +392,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 40,
 					groups = {
 						objective(1, {	-- 0/1 Filled Egg of Hakkar
-							provider = { "i", 10662 },	-- Filled Egg of Hakkar
-							cr = 8443,	-- Avatar of Hakkar
-							cost = {
-								{ "i", 10465, 1 },	-- Egg of Hakkar
-								{ "i", 10663, 1 },	-- Essence of Hakkar
+							providers = {
+								{ "i", 10662 },	-- Filled Egg of Hakkar
+								{ "i", 10465 },	-- Egg of Hakkar
+								{ "i", 10663 },	-- Essence of Hakkar
 							},
+							cr = 8443,	-- Avatar of Hakkar
 						}),
 						i(10749),	-- Avenguard Helm
 						i(10750),	-- Lifeforce Dirk

@@ -410,9 +410,9 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 							providers = {
 								{ "i",  21137 },	-- Blue Scepter Shard
 								{ "o", 180669 },	-- Swirling Maelstrom
+								{ "i", 21136 },	-- Arcanite Buoy
 							},
 							description = "This summons a 40 man raid boss.",
-							cost = { { "i", 21136, 1 } },	-- Arcanite Buoy
 							coord = { 65.0, 55.0, AZSHARA },
 							cr = 15571,	-- Maws
 						}),

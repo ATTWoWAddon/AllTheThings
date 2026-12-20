@@ -54,9 +54,13 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				sourceQuest = 3841,	-- An Orphan Looking For a Home
 				qg = 9238,	-- Quentin
 				coord = { 78.4, 74.7, THOUSAND_NEEDLES },
-				cost = { { "i", 3825, 2 } },	-- Elixir of Fortitude
 				races = ALLIANCE_ONLY,
 				lvl = 38,
+				groups = {
+					objective(1, {	-- 0/2 Elixir of Fortitude
+						cost = {{ "i", 3825, 2 }},	-- 2x Elixir of Fortitude
+					}),
+				},
 			}),
 			q(4821, {	-- Alien Egg
 				qg = 10539,	-- Hagar Lightninghoof
@@ -254,9 +258,9 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 						providers = {
 							{ "i", 5852 },	-- Fuel Regulator Blueprints
 							{ "o", 20691 },	-- Cozzle's Footlocker
+							{ "i", 5851 },	-- Cozzle's Key
 						},
 						coord = { 43.33, 20.33, STRANGLETHORN_VALE },
-						cost = { { "i", 5851, 1 } },	-- Cozzle's Key
 					}),
 					i(5851, {	-- Cozzle's Key
 						coord = { 42.6, 18.6, STRANGLETHORN_VALE },
@@ -350,9 +354,13 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				sourceQuest = 1194,	-- Rizzle's Schematics
 				qg = 4630,	-- Pozzik
 				coord = { 80.0, 75.8, THOUSAND_NEEDLES },
-				cost = { { "i", 5833, 4 } },	-- Indurium Ore
 				repeatable = true,
 				lvl = 29,
+				groups = {
+					objective(1, {	-- 0/4 Indurium Ore
+						cost = {{ "i", 5833, 4 }},	-- 4x Indurium Ore
+					}),
+				},
 			}),
 			q(1190, {	-- Keeping Pace
 				sourceQuest = 1137,	-- News for Fizzle

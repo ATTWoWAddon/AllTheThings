@@ -473,15 +473,21 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 					STORMWIND_CITY,
 					WESTFALL,
 				},
-				cost = {
-					{ "i", 1942, 1 },	-- Bottle of Moonshine
-					{ "i", 1941, 1 },	-- Cask of Merlot
-					{ "i", 1262, 1 },	-- Keg of Thunderbrew
-					{ "i", 1939, 1 },	-- Skin of Sweet Rum
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 				groups = {
+					objective(1, {	-- 0/1 Keg of Thunderbrew
+						cost = {{ "i", 1262, 1 }},	-- Keg of Thunderbrew
+					}),
+					objective(2, {	-- 0/1 Cask of Merlot
+						cost = {{ "i", 1941, 1 }},	-- Cask of Merlot
+					}),
+					objective(3, {	-- 0/1 Bottle of Moonshine
+						cost = {{ "i", 1942, 1 }},	-- Bottle of Moonshine
+					}),
+					objective(4, {	-- 0/1 Skin of Sweet Rum
+						cost = {{ "i", 1939, 1 }},	-- Skin of Sweet Rum
+					}),
 					i(1270),	-- Finely Woven Cloak
 					i(10456),	-- A Bulging Coin Purse
 				},
@@ -902,10 +908,12 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				qg = 381,	-- Dockmaster Baren
 				coord = { 27.7, 47.3, REDRIDGE_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 1468, 8 } },	-- Murloc Fin
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/8 Murloc Fin
+						cost = {{ "i", 1468, 8 }},	-- 8x Murloc Fin
+					}),
 					i(3567),	-- Dwarven Fishing Pole
 				},
 			}),
@@ -978,15 +986,19 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				qg = 343,	-- Chef Breanna
 				coord = { 22.7, 44.0, REDRIDGE_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2296, 5 },	-- Great Goretusk Snout
-					{ "i", 1080, 5 },	-- Tough Condor Meat
-					{ "i", 1081, 5 },	-- Crisp Spider Meat
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 15,
 				sym = {{ "select", "itemID", 1082 }},	-- Redridge Goulash
 				groups = {
+					objective(1, {	-- 0/5 Great Goretusk Snout
+						cost = {{ "i", 2296, 5 }},	-- 5x Great Goretusk Snout
+					}),
+					objective(2, {	-- 0/5 Tough Condor Meat
+						cost = {{ "i", 1080, 5 }},	-- 5x Tough Condor Meat
+					}),
+					objective(3, {	-- 0/5 Crisp Spider Meat
+						cost = {{ "i", 1081, 5 }},	-- 5x Crisp Spider Meat
+					}),
 					i(2699),	-- Recipe: Redridge Goulash (RECIPE!)
 				},
 			}),
@@ -1016,9 +1028,13 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				qg = 341,	-- Foreman Oslow
 				coord = { 32.2, 48.6, REDRIDGE_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2798, 5 } },	-- Rethban Ore
 				races = ALLIANCE_ONLY,
 				lvl = 20,
+				groups = {
+					objective(1, {	-- 0/5 Rethban Ore
+						cost = {{ "i", 2798, 5 }},	-- 5x Rethban Ore
+					}),
+				},
 			}),
 			q(26563, {	-- Return of the Bravo Company
 				sourceQuest = 26562,	-- And Last But Not Least... Danforth

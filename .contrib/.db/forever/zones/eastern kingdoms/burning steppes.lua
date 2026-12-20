@@ -189,15 +189,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				qg = 9836,	-- Mathredis Firestar
 				coord = { 65.0, 23.6, MAP.BURNING_STEPPES },
 				cost = {
-					{ "i", 11754, 1 },	-- Black Diamond
-					{ "i", 8411, 1 },	-- Lung Juice Cocktail
-					{ "i", 11733, 1 },	-- Libram of Constitution
-					{ "i", 11952, 4 },	-- Night Dragon's Breath
 					{ "g", 300000 },	-- 30g
 				},
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Black Diamond
+						cost = {{ "i", 11754, 1 }},	-- Black Diamond
+					}),
+					objective(2, {	-- 0/1 Lung Juice Cocktail
+						cost = {{ "i", 8411, 1 }},	-- Lung Juice Cocktail
+					}),
+					objective(3, {	-- 0/1 Libram of Constitution
+						cost = {{ "i", 11733, 1 }},	-- Libram of Constitution
+					}),
+					objective(4, {	-- 0/4 Night Dragon's Breath
+						cost = {{ "i", 11952, 4 }},	-- 4x Night Dragon's Breath
+					}),
 					i(11642),	-- Lesser Arcanum of Constitution
 				},
 			}),
@@ -205,15 +213,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				qg = 9836,	-- Mathredis Firestar
 				coord = { 65.0, 23.6, MAP.BURNING_STEPPES },
 				cost = {
-					{ "i", 11754, 1 },	-- Black Diamond
-					{ "i", 11567, 4 },	-- Crystal Spire
-					{ "i", 11751, 1 },	-- Burning Essence
-					{ "i", 11736, 1 },	-- Libram of Resilience
 					{ "g", 300000 },	-- 30g
 				},
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Black Diamond
+						cost = {{ "i", 11754, 1 }},	-- Black Diamond
+					}),
+					objective(2, {	-- 0/4 Crystal Spire
+						cost = {{ "i", 11567, 4 }},	-- 4x Crystal Spire
+					}),
+					objective(3, {	-- 0/1 Burning Essence
+						cost = {{ "i", 11751, 1 }},	-- Burning Essence
+					}),
+					objective(4, {	-- 0/1 Libram of Resilience
+						cost = {{ "i", 11736, 1 }},	-- Libram of Resilience
+					}),
 					i(11644),	-- Lesser Arcanum of Resilience
 				},
 			}),
@@ -221,15 +237,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				qg = 9836,	-- Mathredis Firestar
 				coord = { 65.0, 23.6, MAP.BURNING_STEPPES },
 				cost = {
-					{ "i", 11754, 1 },	-- Black Diamond
-					{ "i", 11752, 1 },	-- Black Blood of the Tormented
-					{ "i", 8424, 1 },	-- Gizzard Gum
-					{ "i", 11732, 1 },	-- Libram of Rumination
 					{ "g", 300000 },	-- 30g
 				},
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Black Diamond
+						cost = {{ "i", 11754, 1 }},	-- Black Diamond
+					}),
+					objective(2, {	-- 0/1 Black Blood of the Tormented
+						cost = {{ "i", 11752, 1 }},	-- Black Blood of the Tormented
+					}),
+					objective(3, {	-- 0/1 Gizzard Gum
+						cost = {{ "i", 8424, 1 }},	-- Gizzard Gum
+					}),
+					objective(4, {	-- 0/1 Libram of Rumination
+						cost = {{ "i", 11732, 1 }},	-- Libram of Rumination
+					}),
 					i(11622),	-- Lesser Arcanum of Rumination
 				},
 			}),
@@ -237,15 +261,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				qg = 9836,	-- Mathredis Firestar
 				coord = { 65.0, 23.6, MAP.BURNING_STEPPES },
 				cost = {
-					{ "i", 11754, 1 },	-- Black Diamond
-					{ "i", 11734, 1 },	-- Libram of Tenacity
-					{ "i", 11564, 4 },	-- Crystal Ward
-					{ "i", 11753, 1 },	-- Eye of Kajal
 					{ "g", 300000 },	-- 30g
 				},
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Black Diamond
+						cost = {{ "i", 11754, 1 }},	-- Black Diamond
+					}),
+					objective(2, {	-- 0/1 Libram of Tenacity
+						cost = {{ "i", 11734, 1 }},	-- Libram of Tenacity
+					}),
+					objective(3, {	-- 0/4 Crystal Ward
+						cost = {{ "i", 11564, 4 }},	-- 4x Crystal Ward
+					}),
+					objective(4, {	-- 0/1 Eye of Kajal
+						cost = {{ "i", 11753, 1 }},	-- Eye of Kajal
+					}),
 					i(11643),	-- Lesser Arcanum of Tenacity
 				},
 			}),
@@ -253,15 +285,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				qg = 9836,	-- Mathredis Firestar
 				coord = { 65.0, 23.6, MAP.BURNING_STEPPES },
 				cost = {
-					{ "i", 11754, 1 },	-- Black Diamond
-					{ "i", 11737, 1 },	-- Libram of Voracity
-					{ "i", 11951, 4 },	-- Whipper Root Tuber
-					{ "i", 11563, 4 },	-- Crystal Force
 					{ "g", 300000 },	-- 30g
 				},
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Black Diamond
+						cost = {{ "i", 11754, 1 }},	-- Black Diamond
+					}),
+					objective(2, {	-- 0/1 Libram of Voracity
+						cost = {{ "i", 11737, 1 }},	-- Libram of Voracity
+					}),
+					objective(3, {	-- 0/4 Whipper Root Tuber
+						cost = {{ "i", 11951, 4 }},	-- 4x Whipper Root Tuber
+					}),
+					objective(4, {	-- 0/4 Crystal Force
+						cost = {{ "i", 11563, 4 }},	-- 4x Crystal Force
+					}),
 					i(11647),	-- Lesser Arcanum of Voracity
 					i(11648),	-- Lesser Arcanum of Voracity
 					i(11649),	-- Lesser Arcanum of Voracity
@@ -360,12 +400,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BURNING_STEPPES, {
 				sourceQuest = 7564,	-- Wildeyes
 				qg = 14436,	-- Mor'zul Bloodbringer
 				coord = { 12.6, 31.6, MAP.BURNING_STEPPES },
-				cost = {
-					{ "i", 14344, 6 },	-- Large Brilliant Shard
-					{ "i", 11370, 25 },	-- Dark Iron Ore
-				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/6 Large Brilliant Shard
+						cost = {{ "i", 14344, 6 }},	-- 6x Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/25 Dark Iron Ore
+						cost = {{ "i", 11370, 25 }},	-- 25x Dark Iron Ore
+					}),
+				},
 			}),
 			q(7564, {	-- Wildeyes
 				sourceQuest = 7563,	-- Rage of Blood

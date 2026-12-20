@@ -296,30 +296,46 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 			q(7817, {	-- A Donation of Mageweave
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, MAP.UNDERCITY },
-				cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7818, {	-- A Donation of Runecloth
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, MAP.UNDERCITY },
-				cost = { { "i", 14047, 60 } },	-- Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7814, {	-- A Donation of Silk
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, MAP.UNDERCITY },
-				cost = { { "i", 4306, 60 } },	-- Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7813, {	-- A Donation of Wool
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, MAP.UNDERCITY },
-				cost = { { "i", 2592, 60 } },	-- Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(4293, {	-- A Sample of Slime...
 				qg = 10136,	-- Chemist Fuely
@@ -362,10 +378,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, MAP.UNDERCITY },
 				maxReputation = { FACTION_UNDERCITY, EXALTED },
-				cost = { { "i", 14047, 20 } },	-- Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(1847, {	-- Brutal Legguards
 				sourceQuest = 1846,	-- Dragonmaw Shinbones
@@ -437,8 +457,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/8 Sturdy Dragonmaw Shinbone
-						provider = { "i", 7134 },	-- Sturdy Dragonmaw Shinbone
-						cost = { { "i", 7131, 1 } },	-- Dragonmaw Shinbone
+						providers = {
+							{ "i", 7134 },	-- Sturdy Dragonmaw Shinbone
+							{ "i", 7131 },	-- Dragonmaw Shinbone
+						},
 						crs = {
 							2091,	-- Chieftain Nek'rosh
 							1037,	-- Dragonmaw Battlemaster
@@ -696,8 +718,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 48,
 				groups = {
 					objective(1, {	-- 0/1 Merged Ooze Sample
-						provider = { "i", 12291 },	-- Merged Ooze Sample
-						cost = { { "i", 12288, 1 } },	-- Encased Corrupt Ooze
+						providers = {
+							{ "i", 12291 },	-- Merged Ooze Sample
+							{ "i", 12288 },	-- Encased Corrupt Ooze
+						},
 						crs = {
 							6557,	-- Primal Ooze
 							9621,	-- Gargantuan Ooze
@@ -805,23 +829,31 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/1 Filled Vial Labeled #1
-						provider = { "i", 10691 },	-- Filled Vial Labeled #1
-						cost = { { "i", 10687, 1 } },	-- Empty Vial Labeled #1
+						providers = {
+							{ "i", 10691 },	-- Filled Vial Labeled #1
+							{ "i", 10687 },	-- Empty Vial Labeled #1
+						},
 						coord = { 48.0, 60.0, MAP.AZSHARA },
 					}),
 					objective(2, {	-- 0/1 Filled Vial Labeled #2
-						provider = { "i", 10692 },	-- Filled Vial Labeled #2
-						cost = { { "i", 10688, 1 } },	-- Empty Vial Labeled #2
+						providers = {
+							{ "i", 10692 },	-- Filled Vial Labeled #2
+							{ "i", 10688 },	-- Empty Vial Labeled #2
+						},
 						coord = { 47.0, 51.0, MAP.AZSHARA },
 					}),
 					objective(3, {	-- 0/1 Filled Vial Labeled #3
-						provider = { "i", 10693 },	-- Filled Vial Labeled #3
-						cost = { { "i", 10689, 1 } },	-- Empty Vial Labeled #3
+						providers = {
+							{ "i", 10693 },	-- Filled Vial Labeled #3
+							{ "i", 10689 },	-- Empty Vial Labeled #3
+						},
 						coord = { 48.0, 48.0, MAP.AZSHARA },
 					}),
 					objective(4, {	-- 0/1 Filled Vial Labeled #4
-						provider = { "i", 10694 },	-- Filled Vial Labeled #4
-						cost = { { "i", 10690, 1 } },	-- Empty Vial Labeled #4
+						providers = {
+							{ "i", 10694 },	-- Filled Vial Labeled #4
+							{ "i", 10690 },	-- Empty Vial Labeled #4
+						},
 						coord = { 47.0, 46.0, MAP.AZSHARA },
 					}),
 					i(10695, {	-- Box of Empty Vials
@@ -917,8 +949,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Incubus slain
-						provider = { "n", 185335 },	-- Summoned Incubus
-						cost = { { "i", 190181, 1 } },	-- Lovers' Hearts
+						providers = {
+							{ "n", 185335 },	-- Summoned Incubus
+							{ "i", 190181 },	-- Lovers' Hearts
+						},
 					}),
 					recipe(713),	-- Summon Incubus
 					i(22243),	-- Small Soul Pouch
@@ -934,8 +968,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Succubus slain
-						provider = { "n", 5677 },	-- Summoned Succubus
-						cost = { { "i", 6286, 1 } },	-- Pure Hearts
+						providers = {
+							{ "n", 5677 },	-- Summoned Succubus
+							{ "i", 6286 },	-- Pure Hearts
+						},
 					}),
 					recipe(712),	-- Summon Succubus
 					i(22243),	-- Small Soul Pouch
@@ -951,8 +987,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.UNDERCITY, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Voidwalker slain
-						provider = { "n", 5676 },	-- Summoned Voidwalker
-						cost = { { "i", 6284, 1 } },	-- Runes of Summoning
+						providers = {
+							{ "n", 5676 },	-- Summoned Voidwalker
+							{ "i", 6284 },	-- Runes of Summoning
+						},
 					}),
 					recipe(697),	-- Summon Voidwalker
 				},

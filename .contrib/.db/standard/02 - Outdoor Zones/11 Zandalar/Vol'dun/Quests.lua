@@ -937,9 +937,11 @@ maproot(ZANDALAR, VOLDUN, {
 				-- sourceQuests = { },
 				provider = { "n", 136559 },	-- Jani <Loa of Scavengers>
 				coord = { 36.2, 36.8, VOLDUN },
-				cost = { { "i", 168970, 1 } },	-- Trashmaster's Mantle
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Trashmaster's Mantle
+						cost = {{ "i", 168970, 1 }},	-- Trashmaster's Mantle
+					}),
 					i(169394),	-- Richly Appointed Drape
 					title(324),	-- Trashmaster
 				},

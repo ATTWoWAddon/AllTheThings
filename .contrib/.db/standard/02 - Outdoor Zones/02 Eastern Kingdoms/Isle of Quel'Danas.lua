@@ -1425,8 +1425,10 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_FIVE, {
 					lvl = lvlsquish(70, 70, 25),
 					groups = {
 						objective(1, {	-- 0/5 Cleansed Ata'mal Metal
-							provider = { "i", 34501 },	-- Cleansed Ata'mal Metal
-							cost = { { "i",  34500, 1 } },	-- Ata'mal Armament
+							providers = {
+								{ "i", 34501 },	-- Cleansed Ata'mal Metal
+								{ "i", 34500 },	-- Ata'mal Armament
+							},
 							crs = {
 								22084,	-- Shadowmoon Chosen <Servant of Illidan>
 								22081,	-- Shadowmoon Darkweaver <Servant of Illidan>
@@ -1465,8 +1467,10 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_FIVE, {
 					lvl = lvlsquish(70, 70, 25),
 					groups = {
 						objective(1, {	-- 0/10 Greengill Slave freed
-							provider = { "n", 25084 },	-- Greengill Slave
-							cost = { { "i", 34483, 1 } },	-- Orb of Murloc Control
+							providers = {
+								{ "n", 25084 },	-- Greengill Slave
+								{ "i", 34483 },	-- Orb of Murloc Control
+							},
 							cr = 25073,	-- Darkspine Siren
 						}),
 					},
@@ -1507,8 +1511,8 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_FIVE, {
 							providers = {
 								{ "i",  34479 },	-- Darkspine Iron Ore
 								{ "o", 187264 },	-- Darkspine Ore Chest
+								{ "i", 34477 },	-- Darkspine Chest Key
 							},
-							cost = { { "i", 34477, 1 } },	-- Darkspine Chest Key
 							cr = 25060,	-- Darkspine Myrmidon
 						}),
 					},
@@ -1655,8 +1659,8 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_FIVE, {
 							providers = {
 								{ "i",  34479 },	-- Darkspine Iron Ore
 								{ "o", 187264 },	-- Darkspine Ore Chest
+								{ "i", 34477 },	-- Darkspine Chest Key
 							},
-							cost = { { "i", 34477, 1 } },	-- Darkspine Chest Key
 							cr = 25060,	-- Darkspine Myrmidon
 						}),
 					},
@@ -1694,8 +1698,8 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_FIVE, {
 								{ "i", 34254 },	-- Razorthorn Root
 								{ "o", 187072 },	-- Razorthorn Root
 								{ "n", 24922 },	-- Razorthorn Ravager
+								{ "i", 34255 },	-- Razorthorn Flayer Gland
 							},
-							cost = { { "i", 34255, 1 } },	-- Razorthorn Flayer Gland
 						}),
 					},
 				})),
@@ -1712,8 +1716,8 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_FIVE, {
 								{ "i", 34254 },	-- Razorthorn Root
 								{ "o", 187072 },	-- Razorthorn Root
 								{ "n", 24922 },	-- Razorthorn Ravager
+								{ "i", 34255 },	-- Razorthorn Flayer Gland
 							},
-							cost = { { "i", 34255, 1 } },	-- Razorthorn Flayer Gland
 						}),
 					},
 				})),

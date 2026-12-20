@@ -685,7 +685,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				groups = {
 					objective(1, {	-- 0/3 Luminous Residue
 						provider = { "i", 247884 },	-- Luminous Residue
-						cost = {{ "i", 247883, 3 }},	-- Crude Wax Effigy
+						cost = {{ "i", 247883, 3 }},	-- 3x Crude Wax Effigy
 					}),
 				},
 			}),
@@ -1153,8 +1153,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 						providers = {
 							{ "i",  6782 },	-- Marshal Haggard's Badge (QI!)
 							{ "o", 85563 },	-- Dead-tooth's Strongbox
+							{ "i", 6783 },	-- Dead-tooth's Key
 						},
-						cost = { { "i", 6783, 1 } },	-- Dead-tooth's Key
 						coord = { 89.2, 80.6, MAP.ELWYNN_FOREST },
 						cr = 6093,	-- Dead-Tooth Jack
 					}),
@@ -1312,10 +1312,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 			q(16, {	-- Give Gerard a Drink
 				qg = 255,	-- Gerard Tiller
 				coord = { 43.0, 85.6, MAP.ELWYNN_FOREST },
-				cost = { { "i", 159, 1 } },	-- Refreshing Spring Water
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				sym = {{ "select", "itemID", 4536 }},	-- Shiny Red Apple
+				groups = {
+					objective(1, {	-- 0/1 Refreshing Spring Water
+						cost = {{ "i", 159, 1 }},	-- Refreshing Spring Water
+					}),
+				},
 			}),
 			q(47, {	-- Gold Dust Exchange
 				qg = 241,	-- Remy "Two Times"

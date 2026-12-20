@@ -163,8 +163,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					lvl = lvlsquish(72, 72, 15),
 					groups = {
 						objective(1, {	-- 0/1 Ichor-Stained Cloth
-							provider = { "i", 43215 },	-- Ichor-Stained Cloth
-							cost = { { "i", 43214, 1 } },	-- Kurzel's Blouse Scrap
+							providers = {
+								{ "i", 43215 },	-- Ichor-Stained Cloth
+								{ "i", 43214 },	-- Kurzel's Blouse Scrap
+							},
 							cr = 26631,	-- Novos the Summoner
 						}),
 						i(44368),	-- Accused Wristguards

@@ -1020,9 +1020,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								}),
 								q(61351, {	-- Ancient Sinstone (+Formal)
 									provider = { "n", 164965 },	-- Prince Renathal
-									cost = { { "i", 181248, 1 } },	-- 1x Ancient Sinstone
 									isWeekly = true,	-- i guess?
 									crs = { 171705 },	-- Court Crusher
+									groups = {
+										objective(1, {	-- 0/1 Ancient Sinstone
+											cost = {{ "i", 181248, 1 }},	-- Ancient Sinstone
+										}),
+									},
 								}),
 								q(61899, {	-- Anima Tastings
 									provider = { "n", 165494 },	-- Hips
@@ -1643,10 +1647,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 165496 },	-- Watchmaster Boromod
 									coord = { 32.1, 41.6, REVENDRETH },
 									cost = {
-										{ "i", 172416, 1 },	-- Enchant Bracers - Shaded Hearthing
 										{ "c", 1820, 20 },	-- 20x Infused Ruby
 									},
 									repeatable = true,
+									groups = {
+										objective(2, {	-- 0/1 Enchant Bracers - Shaded Hearthing
+											cost = {{ "i", 172416, 1 }},	-- Enchant Bracers - Shaded Hearthing
+										}),
+									},
 								}),
 								q(62094, {	-- Restock: Exploratory Meals
 									altQuests = { 63765 },	-- Unseen Hero of the Party
@@ -1694,10 +1702,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 165494 },	-- Hips
 									coord = { 30.7, 41.7, REVENDRETH },
 									cost = {
-										{ "i", 170554, 1 },	-- 1x Vigil's Torch
 										{ "c", 1820, 20 },	-- 20x Infused Ruby
 									},
 									repeatable = true,
+									groups = {
+										objective(2, {	-- 0/1 Vigil's Torch
+											cost = {{ "i", 170554, 1 }},	-- Vigil's Torch
+										}),
+									},
 								}),
 								q(62076, {	-- Restock: Free Press
 									altQuests = { 63765 },	-- Unseen Hero of the Party
@@ -1715,12 +1727,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 165490 },	-- Picky Stefan
 									coord = { 29.0, 44.2, REVENDRETH },
 									cost = {
-										{ "i", 168583, 1 },	-- 1x Widowbloom
-										{ "i", 168589, 1 },	-- 1x Marrowroot
 										{ "c", 1820, 20 },	-- 20x Infused Ruby
 									},
 									repeatable = true,
 									-- showed up after Week 1 Ember Court
+									groups = {
+										objective(2, {	-- 0/1 Widowbloom
+											cost = {{ "i", 168583, 1 }},	-- Widowbloom
+										}),
+										objective(3, {	-- 0/1 Marrowroot
+											cost = {{ "i", 168589, 1 }},	-- Marrowroot
+										}),
+									},
 								}),
 								q(62087, {	-- Restock: Imported Dinnerware
 									altQuests = { 63765 },	-- Unseen Hero of the Party
@@ -1770,13 +1788,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 165490 },	-- Picky Stefan
 									coord = { 29.0, 44.3, REVENDRETH },
 									cost = {
-										{ "i", 172069, 1 },	-- 1x Banana Beef Pudding
 										{ "i", 172068, 1 },	-- 1x Pickled Meat Smoothie
-										{ "i", 172051, 1 },	-- 1x Steak a la Mode
 										{ "c", 1820, 20 },	-- 20x Infused Ruby
 									},
 									repeatable = true,
 									-- showed up after Week 4 Ember Court
+									groups = {
+										objective(2, {	-- 0/1 Banana Beef Pudding
+											cost = {{ "i", 172069, 1 }},	-- Banana Beef Pudding
+										}),
+										objective(3, {	-- 0/1 Steak a la Mode
+											cost = {{ "i", 172051, 1 }},	-- Steak a la Mode
+										}),
+									},
 								}),
 								q(62069, {	-- Restock: Sinstones
 									altQuests = { 63765 },	-- Unseen Hero of the Party
@@ -1836,10 +1860,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 165496 },	-- Watchmaster Boromod
 									coord = { 32.1, 41.6, REVENDRETH },
 									cost = {
-										{ "i", 184090, 1 },	-- 1x Potion of the Psychopomp's Speed
 										{ "c", 1820, 20 },	-- 20x Infused Ruby
 									},
 									repeatable = true,
+									groups = {
+										objective(2, {	-- 0/1 Potion of the Psychopomp's Speed
+											cost = {{ "i", 184090, 1 }},	-- Potion of the Psychopomp's Speed
+										}),
+									},
 								}),
 								q(62109, {	-- Restock: Surveillance Equipment
 									altQuests = { 63765 },	-- Unseen Hero of the Party
@@ -1857,11 +1885,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									provider = { "n", 165496 },	-- Watchmaster Boromod
 									coord = { 32.1, 41.6, REVENDRETH },
 									cost = {
-										{ "i", 172903, 1 },	-- 1x Nutcracker Grenade
-										{ "i", 172904, 1 },	-- 1x Shadow Land Mine
 										{ "c", 1820, 20 },	-- 20x Infused Ruby
 									},
 									repeatable = true,
+									groups = {
+										objective(2, {	-- 0/1 Nutcracker Grenade
+											cost = {{ "i", 172903, 1 }},	-- Nutcracker Grenade
+										}),
+										objective(3, {	-- 0/1 Shadow Land Mine
+											cost = {{ "i", 172904, 1 }},	-- Shadow Land Mine
+										}),
+									},
 								}),
 								q(60236, {	-- RSVP: Cryptkeeper Kassir
 									sourceQuests = {
@@ -1894,10 +1928,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										{ "i", 180973, 1 },	-- Necklace of Dredbat Fangs
 										{ "i", 180971, 1 },	-- Aquamarine Cartel Chit
 										{ "i", 180970, 1 },	-- Teregeer Crystal
-										{ "i", 180774, 1 },	-- Preserved Berries
 									},
 									isDaily = true,	-- according to the API!
 									groups = {
+										objective(1, {	-- 0/1 Preserved Berries
+											cost = {{ "i", 180774, 1 }},	-- Preserved Berries
+										}),
 										i(176121),	-- RSVP: Droman Aliothe
 									},
 								}),
@@ -2112,13 +2148,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182970, 1 } },	-- 1x Burgleclipped Portrait
+									groups = {
+										objective(1, {	-- 0/1 Burgleclipped Portrait
+											cost = {{ "i", 182970, 1 }},	-- Burgleclipped Portrait
+										}),
+									},
 								}),
 								q(62174, {	-- A Proper Cover
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182973, 1 } },	-- 1x Leather Dredger Coif
+									groups = {
+										objective(1, {	-- 0/1 Leather Dredger Coif
+											cost = {{ "i", 182973, 1 }},	-- Leather Dredger Coif
+										}),
+									},
 								}),
 								q(62206, {	-- Ardenweald Etiquette
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
@@ -2144,27 +2188,43 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 187133, 1 } },	-- 1x Bewitching Little Hat
+									groups = {
+										objective(1, {	-- 0/1 Bewitching Little Hat
+											cost = {{ "i", 187133, 1 }},	-- Bewitching Little Hat
+										}),
+									},
 								}),
 								q(62178, {	-- Black Muck Dye
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182702, 1 } },	-- 1x Black Muck Dye
 									repeatable = true,
+									groups = {
+										objective(1, {	-- 0/1 Black Muck Dye
+											cost = {{ "i", 182702, 1 }},	-- Black Muck Dye
+										}),
+									},
 								}),
 								q(62179, {	-- Blue Muck Dye
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182705, 1 } },	-- 1x Vial of Blue Muck Dye
 									repeatable = true,
+									groups = {
+										objective(1, {	-- 0/1 Vial of Blue Muck Dye
+											cost = {{ "i", 182705, 1 }},	-- Vial of Blue Muck Dye
+										}),
+									},
 								}),
 								q(62181, {	-- Bubbling Red Muck Dye
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182703, 1 } },	-- 1x Bubbling Red Muck Dye
 									repeatable = true,
+									groups = {
+										objective(1, {	-- 0/1 Bubbling Red Muck Dye
+											cost = {{ "i", 182703, 1 }},	-- Bubbling Red Muck Dye
+										}),
+									},
 								}),
 								q(61764, {	-- Dredging up a Name
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
@@ -2175,8 +2235,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61764 },	-- Dredging up a Name
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 184446, 1 } },	-- 1x Vial of Blue Muck Dye
 									-- you dye your Dredger Butler's clothes blue here, but you don't get achievement credit until you do the "Blue Muck Dye" quest. the questID for it triggers when completing this, but doesn't count for the achievement. thanks, blizz!
+									groups = {
+										objective(1, {	-- 0/1 Vial of Blue Muck Dye
+											cost = {{ "i", 184446, 1 }},	-- Vial of Blue Muck Dye
+										}),
+									},
 								}),
 								q(61763, {	-- Dredging Up an Assistant
 									sourceQuests = { 61762 },	-- Making a Smarter Dredger
@@ -2193,8 +2257,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182704, 1 } },	-- 1x Green Muck Dye
 									repeatable = true,
+									groups = {
+										objective(1, {	-- 0/1 Green Muck Dye
+											cost = {{ "i", 182704, 1 }},	-- Green Muck Dye
+										}),
+									},
 								}),
 								q(61766, {	-- Homegrown Help
 									-- sourceQuests = {  },	-- TODO: upgrade to Tier 2 without doing any Tier 1 quests to verify SQ
@@ -2215,14 +2283,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182967, 1 } },	-- 1x Dredger's Long Sleeved Doublet
 									-- repeatable = true,
+									groups = {
+										objective(1, {	-- 0/1 Dredger's Long Sleeved Doublet
+											cost = {{ "i", 182967, 1 }},	-- Dredger's Long Sleeved Doublet
+										}),
+									},
 								}),
 								q(62175, {	-- Looking Fabulous
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182971, 1 } },	-- 1x Fabius's Portrait
+									groups = {
+										objective(1, {	-- 0/1 Fabius's Portrait
+											cost = {{ "i", 182971, 1 }},	-- Fabius's Portrait
+										}),
+									},
 								}),
 								q(62208, {	-- Maldraxxi Protocols
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
@@ -2238,14 +2314,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 183842, 1 } },	-- 1x Sinrunner Pony Reins
+									groups = {
+										objective(1, {	-- 0/1 Sinrunner Pony Reins
+											cost = {{ "i", 183842, 1 }},	-- Sinrunner Pony Reins
+										}),
+									},
 								}),
 								q(61762, {	-- Making a Smarter Dredger
 									sourceQuests = { 61851 },	-- Shades of Muck
 									provider = { "n", 157846 },	-- Rendle
 									coord = { 72.5, 73.2, REVENDRETH },
-									cost = { { "i", 182298, 1 } },	-- 1x Kaja'Extreme
 									groups = {
+										objective(1, {	-- 0/1 Kaja'Extreme
+											cost = {{ "i", 182298, 1 }},	-- Kaja'Extreme
+										}),
 										i(184448),	-- Spicy Scorchshrooms (QI!)
 									},
 								}),
@@ -2253,7 +2335,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 183843, 1 } },	-- 1x Juvenile Dredbat Harness
+									groups = {
+										objective(1, {	-- 0/1 Juvenile Dredbat Harness
+											cost = {{ "i", 183843, 1 }},	-- Juvenile Dredbat Harness
+										}),
+									},
 								}),
 								q(61851, {	-- Shades of Muck
 									sourceQuests = { 61766 },	-- Homegrown Help
@@ -2264,25 +2350,41 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182712, 1 } },	-- 1x Dredger's Short Sleeved Doublet
+									groups = {
+										objective(1, {	-- 0/1 Dredger's Short Sleeved Doublet
+											cost = {{ "i", 182712, 1 }},	-- Dredger's Short Sleeved Doublet
+										}),
+									},
 								}),
 								q(64509, {	-- Stylish Cover
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 187256, 1 } },	-- 1x Hips' Spare Fedora
+									groups = {
+										objective(1, {	-- 0/1 Hips' Spare Fedora
+											cost = {{ "i", 187256, 1 }},	-- Hips' Spare Fedora
+										}),
+									},
 								}),
 								q(62176, {	-- The Spikey Look
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 182972, 1 } },	-- 1x Critter Two-Thumbs Portrait
 									-- repeatable = true,
+									groups = {
+										objective(1, {	-- 0/1 Critter Two-Thumbs Portrait
+											cost = {{ "i", 182972, 1 }},	-- Critter Two-Thumbs Portrait
+										}),
+									},
 								}),
 								q(63765, {	-- Unseen Hero of the Party
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
 									sourceQuests = { 61763 },	-- Dredging Up an Assistant
 									provider = { "n", 172854 },	-- Dredger Butler
-									cost = { { "i", 185741, 1 } },	-- 1x Restock and Repair, Tips and Tricks for Keeping the Party Going
+									groups = {
+										objective(1, {	-- 0/1 Restock and Repair, Tips and Tricks for Keeping the Party Going
+											cost = {{ "i", 185741, 1 }},	-- Restock and Repair, Tips and Tricks for Keeping the Party Going
+										}),
+									},
 								}),
 								q(62205, {	-- Venthyr Ettiquette
 									description = "Summon your |cFF006211Dredger Butler|r from the Pet Journal.",
@@ -2431,36 +2533,52 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											-- initially picked up right after picking up RSVP: Rendle and Cudgelface
 											provider = { "n", 165302 },	-- Rendle
 											coord = { 62.5, 76.6, SINFALL_DEPTHS },
-											cost = { { "i", 180760, 1 } },	-- 1x Crown of the Righteous
 											customCollect = "SL_COV_VEN",	-- marking specifically for 'contains' section
 											repeatable = true,
+											groups = {
+												objective(1, {	-- 0/1 Crown of the Righteous
+													cost = {{ "i", 180760, 1 }},	-- Crown of the Righteous
+												}),
+											},
 										}),
 										q(62558, {	-- Sootible Hat: Fae Revel Masque
 											-- sourceQuests = {  },	-- TODO: unknown
 											-- initially picked up right after picking up RSVP: Rendle and Cudgelface
 											provider = { "n", 165302 },	-- Rendle
 											coord = { 62.5, 76.6, SINFALL_DEPTHS },
-											cost = { { "i", 180755, 1 } },	-- 1x Fae Revel Masque
 											customCollect = "SL_COV_VEN",	-- marking specifically for 'contains' section
 											repeatable = true,
+											groups = {
+												objective(1, {	-- 0/1 Fae Revel Masque
+													cost = {{ "i", 180755, 1 }},	-- Fae Revel Masque
+												}),
+											},
 										}),
 										q(62556, {	-- Sootible Hat: Pink Party Hat
 											-- sourceQuests = {  },	-- TODO: unknown
 											-- initially picked up right after picking up RSVP: Rendle and Cudgelface
 											provider = { "n", 165302 },	-- Rendle
 											coord = { 62.5, 76.6, SINFALL_DEPTHS },
-											cost = { { "i", 180752, 1 } },	-- 1x Pink Party Hat
 											customCollect = "SL_COV_VEN",	-- marking specifically for 'contains' section
 											repeatable = true,
+											groups = {
+												objective(1, {	-- 0/1 Pink Party Hat
+													cost = {{ "i", 180752, 1 }},	-- Pink Party Hat
+												}),
+											},
 										}),
 										q(62554, {	-- Sootible Hat: Red Noggin Candle
 											-- sourceQuests = {  },	-- TODO: unknown
 											-- initially picked up right after picking up RSVP: Rendle and Cudgelface
 											provider = { "n", 165302 },	-- Rendle
 											coord = { 62.5, 76.6, SINFALL_DEPTHS },
-											cost = { { "i", 180751, 1 } },	-- 1x Red Noggin Candle
 											customCollect = "SL_COV_VEN",	-- marking specifically for 'contains' section
 											repeatable = true,
+											groups = {
+												objective(1, {	-- 0/1 Red Noggin Candle
+													cost = {{ "i", 180751, 1 }},	-- Red Noggin Candle
+												}),
+											},
 										}),
 										i(176118),	-- RSVP: Rendle and Cudgelface
 									},

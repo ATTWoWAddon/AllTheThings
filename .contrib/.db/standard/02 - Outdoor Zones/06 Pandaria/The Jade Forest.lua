@@ -1523,9 +1523,9 @@ maproot(PANDARIA, {
 								{ "n",  55201 },	-- Jinyu Prisoner
 								{ "n",  55490 },	-- Alliance Prisoner
 								{ "o", 209586 },	-- Hozen Cage
+								{ "i", 74260 },	-- Bamboo Key
 							},
 							coord = { 54.2, 82.6, THE_JADE_FOREST },
-							cost = { { "i", 74260, 6 } },	-- Bamboo Key (QI!)
 						}),
 						i(74260, {	-- Bamboo Key (QI!)
 							coord = { 54.6, 81.4, THE_JADE_FOREST },
@@ -1829,9 +1829,9 @@ maproot(PANDARIA, {
 							providers = {
 								{ "n", 59434 },	-- Sha Remnant
 								{ "n", 59454 },	-- Sha Remnant
+								{ "i", 80074 },	-- Celestial Jade
 							},
 							coord = { 48.8, 61.8, THE_JADE_FOREST },
-							cost = { { "i", 80074, 6 } },	-- Celestial Jade (QI!)
 						}),
 						o(210921, {	-- Celestial Jade
 							coord = { 48.4, 60.6, THE_JADE_FOREST },

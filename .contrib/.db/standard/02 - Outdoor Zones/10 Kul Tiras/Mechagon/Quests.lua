@@ -688,10 +688,14 @@ maproot(KUL_TIRAS, MECHAGON, {
 					{ 55.8, 62.7, MECHAGON },
 					{ 53.5, 61.5, MECHAGON },
 				},
-				cost = { { "i", 168946, 1 } },	-- Bundle of Recyclable Parts
 				repeatable = true,
 				sym = {
 					{"select","questID",55743},{"pop"},	-- Sub-groups from Quest 55743 (More Recycling)
+				},
+				groups = {
+					objective(1, {	-- 0/1 Bundle of Recyclable Parts
+						cost = {{ "i", 168946, 1 }},	-- Bundle of Recyclable Parts
+					}),
 				},
 			}),
 			q(56168, {	-- Factory Refurbished
@@ -909,9 +913,11 @@ maproot(KUL_TIRAS, MECHAGON, {
 					{ 55.8, 62.7, MECHAGON },
 					{ 53.5, 61.5, MECHAGON },
 				},
-				cost = { { "i", 168946, 1 } },	-- Bundle of Recyclable Parts
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Bundle of Recyclable Parts
+						cost = {{ "i", 168946, 1 }},	-- Bundle of Recyclable Parts
+					}),
 					i(168264, {	-- Recycling Requisition
 						questID = 55148,
 						repeatable = true,
@@ -1164,8 +1170,12 @@ maproot(KUL_TIRAS, MECHAGON, {
 				provider = { "n", 152575 },	-- Steelsage Gao
 				coord = { 73.6, 34.3, MECHAGON },
 				maps = { NAZJATAR },
-				cost = { { "i", 167903, 5 } },	-- Disintegrating Sand Sculpture
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/5 Disintegrating Sand Sculpture
+						cost = {{ "i", 167903, 5 }},	-- 5x Disintegrating Sand Sculpture
+					}),
+				},
 			}),
 			q(56746, {	-- Our Direct Line
 				description = "Quest is offered once you have completed |cFFFFD700Other Interests|r dailies three times.",

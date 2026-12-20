@@ -71,33 +71,49 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20612,	-- Sorim Lightsong
 					coord = { 56.6, 52.5, SILVERMOON_CITY },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 					races = HORDE_ONLY,
 					lvl = 40,
+					groups = {
+						objective(1, {	-- 0/60 Mageweave Cloth
+							cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+						}),
+					},
 				}),
 				q(10362, {	-- A Donation of Runecloth
 					qg = 20612,	-- Sorim Lightsong
 					coord = { 56.6, 52.5, SILVERMOON_CITY },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 14047, 60 } },	-- Runecloth
 					races = HORDE_ONLY,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/60 Runecloth
+							cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+						}),
+					},
 				}),
 				q(10360, {	-- A Donation of Silk
 					qg = 20612,	-- Sorim Lightsong
 					coord = { 56.6, 52.5, SILVERMOON_CITY },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 4306, 60 } },	-- Silk Cloth
 					races = HORDE_ONLY,
 					lvl = 26,
+					groups = {
+						objective(1, {	-- 0/60 Silk Cloth
+							cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+						}),
+					},
 				}),
 				q(10359, {	-- A Donation of Wool
 					qg = 20612,	-- Sorim Lightsong
 					coord = { 56.6, 52.5, SILVERMOON_CITY },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 2592, 60 } },	-- Wool Cloth
 					races = HORDE_ONLY,
 					lvl = 12,
+					groups = {
+						objective(1, {	-- 0/60 Wool Cloth
+							cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+						}),
+					},
 				}),
 				q(9723, {	-- A Gesture of Commitment
 					sourceQuest = 9722,	-- The Master's Path
@@ -106,15 +122,25 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 92.0, 38.8, SILVERMOON_CITY },
 					timeline = { REMOVED_4_0_3 },
 					cost = {
-						{ "i", 14047, 40 },	-- Runecloth
-						{ "i", 8838, 10 },	-- Sungrass
-						{ "i", 12360, 6 },	-- Arcanite Bar
-						{ "i", 20520, 5 },	-- Dark Rune
 						{ "g", 1500000 },	-- 150g
 					},
 					classes = { PALADIN },
 					races = { BLOODELF },
 					lvl = lvlsquish(60, 60, 1),
+					groups = {
+						objective(1, {	-- 0/40 Runecloth
+							cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+						}),
+						objective(2, {	-- 0/6 Arcanite Bar
+							cost = {{ "i", 12360, 6 }},	-- 6x Arcanite Bar
+						}),
+						objective(3, {	-- 0/10 Sungrass
+							cost = {{ "i", 8838, 10 }},	-- 10x Sungrass
+						}),
+						objective(4, {	-- 0/5 Dark Rune
+							cost = {{ "i", 20520, 5 }},	-- 5x Dark Rune
+						}),
+					},
 				}),
 				-- #if ANYCLASSIC
 				q(64319, {	-- A Study in Power
@@ -149,10 +175,14 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20612,	-- Sorim Lightsong
 					coord = { 56.6, 52.5, SILVERMOON_CITY },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 14047, 20 } },	-- Runecloth
 					races = HORDE_ONLY,
 					repeatable = true,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/20 Runecloth
+							cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+						}),
+					},
 				}),
 				q(9627, {	-- Allegiance to the Horde [Blood Elf Only]
 					sourceQuest = 9626,	-- Meeting the Orcs

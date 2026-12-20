@@ -151,11 +151,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 							sourceQuest = 96271,	-- Cursed Existence (Day 5)
 							qg = 264611,	-- Du'gal
 							coord = { 50.6, 63.8, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
-							g = { i(273838) },	-- Spirit of Tok'jara (MOUNT!)
 							groups = {
 								objective(2, {	-- 0/15 Essence of Tok'jara recovered
 									provider = { "n", 264799 },	-- Essence of Tok'jara
 								}),
+								i(273838),	-- Spirit of Tok'jara (MOUNT!)
 							},
 						}),
 						q(96349, {	-- Ancestral Gems (Daily)

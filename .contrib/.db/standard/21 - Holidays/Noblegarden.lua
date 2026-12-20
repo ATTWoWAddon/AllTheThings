@@ -473,8 +473,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(NOBLEGARDEN_HEADER, {
 			isYearly = true,
 			groups = {
 				objective(1, {	-- 0/10 Noblegarden Chocolate
-					provider = { "i", NOBLEGARDEN_CHOCOLATE },
-					cost = { { "i", 44802, 1 } },	-- Borrowed Egg Basket
+					providers = {
+						{ "i", NOBLEGARDEN_CHOCOLATE },
+						{ "i", 44802 },	-- Borrowed Egg Basket
+					},
 				}),
 				i(44802, {	-- Borrowed Egg Basket
 					-- #if BEFORE 10.0.5
@@ -517,8 +519,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(NOBLEGARDEN_HEADER, {
 			isYearly = true,
 			groups = {
 				objective(1, {	-- 0/10 Noblegarden Chocolate
-					provider = { "i", NOBLEGARDEN_CHOCOLATE },
-					cost = { { "i", 44802, 1 } },	-- Borrowed Egg Basket
+					providers = {
+						{ "i", NOBLEGARDEN_CHOCOLATE },
+						{ "i", 44802 },	-- Borrowed Egg Basket
+					},
 				}),
 				i(44802, {	-- Borrowed Egg Basket
 					-- #if BEFORE 10.0.5

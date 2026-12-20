@@ -930,11 +930,13 @@ maproot(ZANDALAR, ZULDAZAR, {
 				sourceQuests = { 50940 },	-- Wisdom of the Wingless
 				provider = { "n", 135801 },	-- Hexlord Raal
 				coord = { 70.6, 50.6, ZULDAZAR },
-				cost = { { "i", 159139, 1 } },	-- 1x Lightweight Skyterror Barding
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Berserker Skull
 						provider = { "i", 159138 },	-- Berserker Skull
+					}),
+					objective(2, {	-- 0/1 Lightweight Skyterror Barding
+						cost = {{ "i", 159139, 1 }},	-- Lightweight Skyterror Barding
 					}),
 					objective(3, {	-- 0/1 Kua'fon dressed for success
 						provider = { "n", 141544 },	-- Kua'fon

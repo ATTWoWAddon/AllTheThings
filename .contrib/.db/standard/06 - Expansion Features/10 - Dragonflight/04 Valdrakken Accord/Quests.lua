@@ -32,30 +32,46 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 195768 },	-- Sorotis
 						coord = { 26.0, 40.0, VALDRAKKEN },
 						maxReputation = { FACTION_VALDRAKKEN_ACCORD, 30 },
-						cost = { { "i", 199906, 1 } },	-- 1x Titan Relic
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Titan Relic
+								cost = {{ "i", 199906, 1 }},	-- Titan Relic
+							}),
+						},
 					}),
 					q(70841, {	-- More Titan Relics
 						provider = { "n", 195768 },	-- Sorotis
 						coord = { 26.0, 40.0, VALDRAKKEN },
 						maxReputation = { FACTION_VALDRAKKEN_ACCORD, 30 },
-						cost = { { "i", 199906, 5 } },	-- 5x Titan Relic
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Titan Relic
+								cost = {{ "i", 199906, 5 }},	-- 5x Titan Relic
+							}),
+						},
 					}),
 					------ BoA Titan Relic ------
 					q(71042, {	-- A Titan Relic
 						provider = { "n", 195768 },	-- Sorotis
 						coord = { 26.0, 40.0, VALDRAKKEN },
 						maxReputation = { FACTION_VALDRAKKEN_ACCORD, 30 },
-						cost = { { "i", 200450, 1 } },	-- 1x Titan Relic
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Titan Relic
+								cost = {{ "i", 200450, 1 }},	-- Titan Relic
+							}),
+						},
 					}),
 					q(71043, {	-- More Titan Relics
 						provider = { "n", 195768 },	-- Sorotis
 						coord = { 26.0, 40.0, VALDRAKKEN },
 						maxReputation = { FACTION_VALDRAKKEN_ACCORD, 30 },
-						cost = { { "i", 200450, 5 } },	-- 5x Titan Relic
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Titan Relic
+								cost = {{ "i", 200450, 5 }},	-- 5x Titan Relic
+							}),
+						},
 					}),
 				}, {	-- RENOWN 3 --
 					q(70880, {	-- To Cook With Finery

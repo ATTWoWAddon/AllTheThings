@@ -996,14 +996,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26915,	-- Ounhulo
 					coord = { 59.8, 63.8, HOWLING_FJORD },
 					timeline = { ADDED_3_0_3, REMOVED_4_0_3 },
-					cost = {
-						{ "i", 36929, 2 },	-- Huge Citrine
-						{ "i", 36932, 2 },	-- Dark Jade
-						{ "i", 36926, 2 },	-- Shadow Crystal
-					},
 					requireSkill = JEWELCRAFTING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Huge Citrine
+							cost = {{ "i", 36929, 2 }},	-- 2x Huge Citrine
+						}),
+						objective(2, {	-- 0/2 Dark Jade
+							cost = {{ "i", 36932, 2 }},	-- 2x Dark Jade
+						}),
+						objective(3, {	-- 0/2 Shadow Crystal
+							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
+						}),
 						i(41888, {	-- Small Velvet Bag
 							description = "Contains a 'perfect' gem.",
 						}),
@@ -1016,14 +1020,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26960,	-- Carter Tiffens
 					coord = { 79.2, 28.8, HOWLING_FJORD },
 					timeline = { ADDED_3_0_3, REMOVED_4_0_3 },
-					cost = {
-						{ "i", 36929, 2 },	-- Huge Citrine
-						{ "i", 36932, 2 },	-- Dark Jade
-						{ "i", 36926, 2 },	-- Shadow Crystal
-					},
 					requireSkill = JEWELCRAFTING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Huge Citrine
+							cost = {{ "i", 36929, 2 }},	-- 2x Huge Citrine
+						}),
+						objective(2, {	-- 0/2 Dark Jade
+							cost = {{ "i", 36932, 2 }},	-- 2x Dark Jade
+						}),
+						objective(3, {	-- 0/2 Shadow Crystal
+							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
+						}),
 						i(41888, {	-- Small Velvet Bag
 							description = "Contains a 'perfect' gem.",
 						}),

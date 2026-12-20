@@ -100,8 +100,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 							},
 						}),
 						q(58129, {	-- Grand Inquisitor Sinstone
-							cost = { { "i", 180451, 10 } },	-- 10x Grand Inquisitor's Sinstone Fragment
 							groups = {
+								objective(1, {	-- 0/10 Grand Inquisitor's Sinstone Fragment
+									cost = {{ "i", 180451, 10 }},	-- 10x Grand Inquisitor's Sinstone Fragment
+								}),
 								i(173795, {	-- Grand Inquisitor Sinstone
 									sym = {{"select","itemID",
 										173008,	-- Grand Inquisitor Aurica's Sinstone

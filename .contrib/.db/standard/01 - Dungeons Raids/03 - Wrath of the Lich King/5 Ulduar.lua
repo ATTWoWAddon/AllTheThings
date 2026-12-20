@@ -41,8 +41,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						provider = { "o", 194555 },	-- Archivum Console
 						groups = {
 							objective(1, {	-- 0/1 Reforged Hammer of Ancient Kings
-								provider = { "i", 45897 },	-- Reforged Hammer of Ancient Kings
-								cost = { { "i", 45896, 1 } },	-- Unbound Fragments of Val'anyr
+								providers = {
+									{ "i", 45897 },	-- Reforged Hammer of Ancient Kings
+									{ "i", 45896 },	-- Unbound Fragments of Val'anyr
+								},
 								cr = 33288,	-- Yogg-Saron
 							}),
 							i(46017)	-- Val'anyr, Hammer of Ancient Kings
@@ -1243,8 +1245,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								provider = { "o", 194555 },	-- Archivum Console
 								groups = {
 									objective(1, {	-- 0/1 Reforged Hammer of Ancient Kings
-										provider = { "i", 45897 },	-- Reforged Hammer of Ancient Kings
-										cost = { { "i", 45896, 1 } },	-- Unbound Fragments of Val'anyr
+										providers = {
+											{ "i", 45897 },	-- Reforged Hammer of Ancient Kings
+											{ "i", 45896 },	-- Unbound Fragments of Val'anyr
+										},
 										cr = 33288,	-- Yogg-Saron
 									}),
 									i(46017)	-- Val'anyr, Hammer of Ancient Kings

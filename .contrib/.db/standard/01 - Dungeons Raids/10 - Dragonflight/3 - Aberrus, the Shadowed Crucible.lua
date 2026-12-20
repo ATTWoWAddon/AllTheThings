@@ -362,12 +362,16 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						sourceQuests = { 74913 },	-- Memories of an Artifact
 						provider = { "n", 187669 },	-- Nozdormu
 						coord = { 60.8, 39.2, VALDRAKKEN },
-						cost = {
-							{ "i", 204854, 1 },	-- 1x Immaculate Coalescing Dracothyst
-							{ "i", 204856, 1 },	-- 1x Inspired Order Recalibrator
-							{ "i", 204832, 1 },	-- 1x Reclaimed Gauntlet Chassis
-						},
 						groups = {
+							objective(1, {	-- 0/1 Reclaimed Gauntlet Chassis
+								cost = {{ "i", 204832, 1 }},	-- Reclaimed Gauntlet Chassis
+							}),
+							objective(2, {	-- 0/1 Immaculate Coalescing Dracothyst
+								cost = {{ "i", 204854, 1 }},	-- Immaculate Coalescing Dracothyst
+							}),
+							objective(3, {	-- 0/1 Inspired Order Recalibrator
+								cost = {{ "i", 204856, 1 }},	-- Inspired Order Recalibrator
+							}),
 							objective(4, {	-- 0/1 Legendary recipes taught with Memories of the Oathbinder
 								provider = { "i", 204274 },	-- Ancient Memories
 							}),

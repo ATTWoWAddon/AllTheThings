@@ -2486,10 +2486,12 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					q(308, {	-- Distracting Jarven
 						qg = 1373,	-- Jarven Thunderbrew
 						coord = { 47.6, 52.6, DUN_MOROGH },
-						cost = { { "i", 2686, 1 } },	-- Thunder Ale
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Thunder Ale
+								cost = {{ "i", 2686, 1 }},	-- Thunder Ale
+							}),
 							q(311, {	-- Return to Marleth
 								sourceQuest = 310,	-- Bitter Rivals
 								provider = { "o", 270 },	-- Unguarded Thunder Ale Barrel
@@ -2519,11 +2521,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13328, 1 } },	-- Black Ram
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18785, 18786, 18787 } },
+				groups = {
+					objective(1, {	-- 0/1 Black Ram
+						cost = {{ "i", 13328, 1 }},	-- Black Ram
+					}),
+				},
 			}),
 			q(26380, {	-- Bound for Kharanos
 				qg = 42933,	-- Ciara Deepstone
@@ -2723,11 +2729,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13329, 1 } },	-- Frost Ram
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18785, 18786, 18787 } },
+				groups = {
+					objective(1, {	-- 0/1 Frost Ram
+						cost = {{ "i", 13329, 1 }},	-- Frost Ram
+					}),
+				},
 			}),
 			q(25724, {	-- Frostmane Aggression
 				sourceQuest = 26373,	-- On to Kharanos
@@ -2853,11 +2863,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13327, 1 } },	-- Icy Blue Mechanostrider Mod A
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18772, 18773, 18774 } },
+				groups = {
+					objective(1, {	-- 0/1 Icy Blue Mechanostrider Mod A
+						cost = {{ "i", 13327, 1 }},	-- Icy Blue Mechanostrider Mod A
+					}),
+				},
 			}),
 			q(5626, {	-- In Favor of the Light
 				qg = 837,	-- Branstock Khalder <Priest Trainer>
@@ -3252,10 +3266,12 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				coord = { 49.6, 48.4, DUN_MOROGH },
 				timeline = { REMOVED_4_0_3 },
 				maps = { WETLANDS },
-				cost = { { "i", 3340, 6 } },	-- Incendicite Ore
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/6 Incendicite Ore
+						cost = {{ "i", 3340, 6 }},	-- 6x Incendicite Ore
+					}),
 					i(3565),	-- Beerstained Gloves
 				},
 			}),
@@ -3819,11 +3835,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13326, 1 } },	-- White Mechanostrider Mod A
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18772, 18773, 18774 } },
+				groups = {
+					objective(1, {	-- 0/1 White Mechanostrider Mod A
+						cost = {{ "i", 13326, 1 }},	-- White Mechanostrider Mod A
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

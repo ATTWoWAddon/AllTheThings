@@ -2670,11 +2670,15 @@ maproot(KALIMDOR, DUROTAR, {
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13317, 1 } },	-- Ivory Raptor (MOUNT!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18788, 18789, 18790 } },
+				groups = {
+					objective(1, {	-- 0/1 Ivory Raptor (MOUNT!)
+						cost = {{ "i", 13317, 1 }},	-- Ivory Raptor (MOUNT!)
+					}),
+				},
 			}),
 			q(1884, {	-- Ju-Ju Heaps
 				sourceQuests = {
@@ -2916,7 +2920,7 @@ maproot(KALIMDOR, DUROTAR, {
 						lvl = 7,
 						groups = {
 							objective(1, {	-- 0/4 Venomtail Poison Sac
-								cost = { { "i", 4886, 4 } },	-- Venomtail Poison Sac
+								provider = { "i", 4886 },	-- Venomtail Poison Sac
 								crs = {
 									3226,	-- Corrupted Scorpid
 									5823,	-- Death Flayer
@@ -3029,11 +3033,15 @@ maproot(KALIMDOR, DUROTAR, {
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 8586, 1 } },	-- Mottled Red Raptor (MOUNT!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18788, 18789, 18790 } },
+				groups = {
+					objective(1, {	-- 0/1 Mottled Red Raptor (MOUNT!)
+						cost = {{ "i", 8586, 1 }},	-- Mottled Red Raptor (MOUNT!)
+					}),
+				},
 			}),
 			q(823, {	-- Report to Orgnil
 				sourceQuest = 805,	-- Report to Sen'jin Village

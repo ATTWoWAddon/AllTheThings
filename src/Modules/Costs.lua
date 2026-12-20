@@ -1087,6 +1087,32 @@ end	-- Cost Collector Handling
 local function BuildCost(group)
 	local cost = group.cost;
 	cost = cost and type(cost) == "table" and cost;
+	-- the cost of a quest can be on its Objectives (which a popout may already have moved into their own header)
+	if group.questID and group.g then
+		local objectiveCosts
+		local function AddObjectiveCosts(g)
+			local o, ocost
+			for i=1,#g do
+				o = g[i]
+				if o.objectiveID then
+					ocost = o.cost
+					if type(ocost) == "table" then
+						if not objectiveCosts then
+							objectiveCosts = {}
+							if cost then
+								for j=1,#cost do objectiveCosts[#objectiveCosts + 1] = cost[j] end
+							end
+						end
+						for j=1,#ocost do objectiveCosts[#objectiveCosts + 1] = ocost[j] end
+					end
+				elseif o.g and o.__type == "RawText" then
+					AddObjectiveCosts(o.g)
+				end
+			end
+		end
+		AddObjectiveCosts(group.g)
+		if objectiveCosts then cost = objectiveCosts end
+	end
 	local providers = group.providers;
 	local qss = group.qss
 	if not cost and not providers and not qss then return end

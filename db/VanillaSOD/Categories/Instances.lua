@@ -685,17 +685,17 @@ qo(1,{providers={{"i",22052},{"n",16118}}}),
 qo(2,{providers={{"i",21984}}})}}),
 q(8990,{c={1,4},cost={{"i",22115,1}},lvl=58,maps={33,234,239},qgs={16033},sourceQuests={8985},g={
 qo(1,{providers={{"i",22050},{"n",16097}}}),
-qo(2,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}}})}}),
+qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
 q(8989,{c={2,7,11},cost={{"i",22115,1}},lvl=58,maps={33,250,251,252,253,254,255},qgs={16033},sourceQuests={8986},g={
 qo(1,{providers={{"i",22049},{"n",16080}}}),
-qo(2,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}}})}}),
+qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
 q(8991,{c={5,8},cost={{"i",22115,1}},lvl=58,maps={33,317},qgs={16033},sourceQuests={8987},g={
 qo(1,{providers={{"i",22051},{"n",16101}}}),
 qo(2,{providers={{"i",22051},{"n",16102}}}),
-qo(3,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}}})}}),
+qo(3,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
 q(8992,{c={3,9},cost={{"i",22115,1}},lvl=58,maps={33,476},qgs={16033},sourceQuests={8988},g={
 qo(1,{providers={{"i",22052},{"n",16118}}}),
-qo(2,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}}})}}),
+qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
 q(8961,{cost={{"i",22115,1}},lvl=58,maps={33,242,250,251,252,253,254,255,1420,1422,1423,1451},qgs={16033},sourceQuests={8960,9032},g={
 qo(1,{providers={{"i",21987}}}),
 qo(2,{providers={{"i",21988}}}),
@@ -743,7 +743,7 @@ qo(4,{providers={{"i",17330}}}),
 ach(2496)}}),
 q(6804,{coords={
 [1447]={{79.2,73.6}}},lvl=55,maps={1423},qgs={13278},g={
-qo(1,{cost={{"i",17310,1}},crs={8519,8520,8521,8522},providers={{"i",17309}}})}}),
+qo(1,{crs={8519,8520,8521,8522},providers={{"i",17309},{"i",17310}}})}}),
 q(6805,{coords={
 [1447]={{79.2,73.6}}},lvl=55,maps={1451},qgs={13278},g={
 qo(1,{providers={{"n",11744}}}),
@@ -1737,7 +1737,7 @@ s(163649,18715,{b=1,c={3},description="Go back to Felwood after having completed
 q(84556,{awp=11503,c={1,2,4},crs={14368},lvl=60,maps={234},phase=1608,qss={228695},sourceQuests={84555}}),
 q(7508,{c={1,2},crs={14368},lvl=60,maps={234},qss={18513},rwp=11503,sourceQuests={7507},u=2}),
 q(84557,{awp=11503,c={1,2,4},lvl=60,maps={234},phase=1608,qgs={14368},sourceQuests={84556},g={
-qo(1,{cost={{"i",18488,1}},crs={10184},description="Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",providers={{"i",18492}}}),
+qo(1,{crs={10184},description="Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",providers={{"i",18488},{"i",18492}}}),
 i(18488,{cost={{"i",18489,1}},description="Once the boss uses her Breath attack on your Unfired Ancient Blade, loot this item from the ground and then impale the corpse of Onyxia once you defeat her.",providers={{"o",179562}},q=4}),
 i(18489,{b=1,description="Place this in front of Onyxia's Breath attack during 'The Forging of Quel'Serrar' quest.\n\nYou may want to delay placing this item on the ground until the breath goes on cooldown during Phase 3.\n\nAs a note you can heat the blade in Phase 1 or 3. The Heated Ancient Blade has a deterioration time of 20 minutes. This is NOT a cooldown. Once the time runs out it will not change back into the Unfired Ancient Blade. It will instead disappear from your inventory and you will have to get a replacement for it by returning to DM, abandoning the quest, and reaccepting.",q=4}),
 s(224720,228679,{b=1,c={1,2,4},f=25,lvl=60,q=4})}}),
@@ -2750,7 +2750,7 @@ q(8240,{coords={
 i(19858,{b=1,q=2,u=2})}}),
 q(8201,{coords={
 [1434]={{15.3,15.5}}},lvl=58,qgs={14910},qis={19883},rwp=11504,u=2,g={
-qo(1,{cost={{"i",19881,5},{"i",19883,1}},providers={{"i",19880}},u=2}),
+qo(1,{providers={{"i",19880},{"i",19881},{"i",19883}},u=2}),
 s(164252,20216,{b=1,f=5,loc=45,q=3,u=2}),
 s(164251,20215,{b=1,f=6,loc=45,q=3,u=2}),
 s(164249,20213,{b=1,f=7,loc=45,q=3,u=2}),
@@ -3248,7 +3248,7 @@ q(8240,{coords={
 i(19858,{b=1,q=2})}}),
 q(8201,{coords={
 [1434]={{15.3,15.5}}},lvl=58,qgs={14910},qis={19883},g={
-qo(1,{cost={{"i",19881,5},{"i",19883,1}},providers={{"i",19880}}}),
+qo(1,{providers={{"i",19880},{"i",19881},{"i",19883}}}),
 s(164252,20216,{b=1,f=5,loc=45,q=3}),
 s(164251,20215,{b=1,f=6,loc=45,q=3}),
 s(164249,20213,{b=1,f=7,loc=45,q=3}),
@@ -6761,7 +6761,7 @@ qo(1,{coords={
 [1428]={{93.2,32.6}}},crs={9461},providers={{"i",10575}}})}}),
 q(4024,{coords={
 [1428]={{95.09,31.56}}},qgs={9459},sourceQuests={4022,4023},g={
-qo(1,{cost={{"i",11231,1}},crs={9016},providers={{"i",11230}}}),
+qo(1,{crs={9016},providers={{"i",11230},{"i",11231}}}),
 s(160432,12066,{b=1,f=3,q=2}),
 s(160433,12082,{b=1,f=5,loc=41,q=2}),
 s(160434,12083,{b=1,f=4,loc=45,q=2})}}),
@@ -6887,7 +6887,7 @@ qo(1,{providers={{"i",8846}}}),
 qo(2,{coords={
 [1447]={{68,17}}},crs={6146,6147,6148},providers={{"i",11405}}}),
 qo(3,{coords={
-[1449]={{31,49}}},cost={{"i",11412,1}},providers={{"i",11413}}}),
+[1449]={{31,49}}},providers={{"i",11412},{"i",11413}}}),
 s(160418,11962,{b=1,f=4,loc=43,q=3}),
 s(160376,11866,{b=1,f=5,loc=45,q=3})}}),
 q(4004,{lvl=48,maps={1454},qgs={8929},r=1,sourceQuests={4003},g={
@@ -7345,7 +7345,7 @@ qo(1,{providers={{"i",16663}}}),
 i(16309,{b=1,f=51,lvl=50,q=3})}}),
 q(4735,{coords={
 [1428]={{65.2,23.8}}},lvl=57,qgs={10267},sourceQuests={4734},g={
-qo(1,{cost={{"i",12287,1},{"i",12144,1}},providers={{"i",12241},{"o",175124}}})}}),
+qo(1,{providers={{"i",12144},{"i",12241},{"i",12287},{"o",175124}}})}}),
 q(4734,{coords={
 [1428]={{65.2,23.8}}},lvl=57,qgs={10267},sourceQuests={4907},g={
 qo(1,{providers={{"i",12286},{"o",175124}}}),
@@ -7388,7 +7388,7 @@ q(5103,{description="At the bottom floor of Lower Blackrock Spire near the lava.
 i(12812,{b=1,providers={{"o",176089}},q=3,requireSkill=9788})}}),
 q(4729,{coords={
 [1428]={{65.8,22}}},lvl=55,qgs={10260},g={
-qo(1,{cost={{"i",12262,1}},crs={10221},description="Can be pulled outside of the room without engaging the boss.",providers={{"i",12263}}}),
+qo(1,{crs={10221},description="Can be pulled outside of the room without engaging the boss.",providers={{"i",12262},{"i",12263}}}),
 p(89,{b=1,itemID=12264,petTypeID=8,q=1,spellID=15999})}}),
 q(5067,{coords={
 [1452]={{61,38.8}}},cost={{"i",12736,5},{"i",12360,5},{"i",12735,5},{"i",12731,1},{"g",500000}},lvl=57,maps={317,476},qgs={10637},repeatable=1,sourceQuests={5047},g={
@@ -7430,7 +7430,7 @@ s(162617,15827,{b=1,f=6,loc=42,q=2}),
 s(162616,15825,{b=1,f=5,loc=42,q=2})}}),
 q(4742,{cost={{"i",12219,1},{"i",12337,1},{"i",12335,1},{"i",12336,1}},description="Pickup this quest by going up to the hidden ledge in LBRS and speaking to the Infiltrator.",lvl=57,qgs={10299}}),
 q(4743,{description="Ask your party to come with you to Dustwallow Marsh. You will not be able to solo this quest.\n\nOnly one person can complete this quest per Emberstrife cooldown. Your party will need to kill Emberstrife to reset the cooldown. (Respawn is about 5 minutes.)",lvl=57,maps={1445},qgs={10299},sourceQuests={4742},g={
-qo(1,{cost={{"i",12300,1},{"i",12323,1}},crs={10321},providers={{"i",12324}}}),
+qo(1,{crs={10321},providers={{"i",12300},{"i",12323},{"i",12324}}}),
 i(12339,{b=1,q=1,g={
 i(12323,{b=1,description="Use this once the dragon reaches 10-20% health.",q=1}),
 i(12300,{b=1,description="Use this once the dragon reaches 10% health. Instruct your party NOT to kill Emberstrife.",q=1})}}),
@@ -7446,7 +7446,7 @@ o(175385,{description="This is the white tablet leaning up against the wall in t
 i(12358,{q=1})}})}}),
 q(5127,{coords={
 [1452]={{63.8,73.8}}},learnedAt=275,lvl=55,qgs={10918},requireSkill=9788,sourceQuests={5126},sym={{"select","itemID",9224}},g={
-qo(1,{cost={{"i",12848,1}},crs={10899},providers={{"i",12847}},requireSkill=9788}),
+qo(1,{crs={10899},providers={{"i",12847},{"i",12848}},requireSkill=9788}),
 qo(2,{providers={{"i",12806}},requireSkill=9788}),
 r(16667,{b=1,itemID=12696,learnedAt=285,q=3,requireSkill=9788}),
 i(12849,{b=1,q=2,requireSkill=9788})}}),
@@ -7939,7 +7939,7 @@ qo(1,{coords={
 [1451]={{63.2,55.4}}},providers={{"i",22201},{"o",179565}}})}}),
 q(5526,{coords={
 [1450]={{51.7,45.1}}},lvl=56,qgs={11801},sourceQuests={5527},g={
-qo(1,{cost={{"i",18501,1},{"i",18539,1}},providers={{"i",18540}}}),
+qo(1,{providers={{"i",18501},{"i",18539},{"i",18540}}}),
 s(163602,18535,{b=1,f=8,q=3}),
 s(163603,18536,{b=1,f=1,q=3})}}),
 q(84550,{awp=11503,c={1},lvl=54,maps={236,237,238},qgs={14383},qss={228692},g={
@@ -8387,7 +8387,7 @@ q(2924,{coords={
 qo(1,{description="These are scattered throughout the instance. They are loud mechanical mailboxes.",providers={{"i",9278},{"o",142344}},u=2})}}),
 q(2926,{coords={
 [1426]={{45.8,49.2}}},lvl=20,qgs={1268},r=2,sourceQuests={2927},u=2,g={
-qo(1,{cost={{"i",9283,1}},crs={6329},providers={{"i",9284}},u=2})}}),
+qo(1,{crs={6329},providers={{"i",9283},{"i",9284}},u=2})}}),
 q(2948,{coords={
 [1455]={{36.2,3.8}}},cost={{"i",1206,1},{"i",2842,1},{"i",9362,1},{"g",3000}},lvl=28,qgs={6826},r=2,sourceQuests={2947},u=2,g={
 i(9538,{b=1,f=52,q=3,u=2})}}),
@@ -8430,7 +8430,7 @@ s(159434,9625,{b=1,f=6,loc=46,q=3,u=2}),
 s(159433,9624,{b=1,f=5,loc=46,q=3,u=2})}}),
 q(2962,{coords={
 [1426]={{45.8,49.2}}},lvl=20,qgs={1268},r=2,sourceQuests={2926},u=2,g={
-qo(1,{cost={{"i",9364,1}},crs={6219},providers={{"i",9365}},u=2})}}),
+qo(1,{crs={6219},providers={{"i",9364},{"i",9365}},u=2})}}),
 q(2923,{coords={
 [1453]={{40.6,30}}},isBreadcrumb=1,lvl=20,maps={1455},nextQuests={2922},qgs={7917},r=2,u=2})}}),
 h(-47,{u=2,g={
@@ -8500,7 +8500,7 @@ q(80136,{coords={
 qo(1,{description="These are scattered throughout the instance. They are loud mechanical mailboxes.",providers={{"i",9278},{"o",142344}}})}}),
 q(80139,{coords={
 [1426]={{45.8,49.2}}},lvl=40,qgs={1268},r=2,sourceQuests={2927},g={
-qo(1,{cost={{"i",9283,1}},crs={6329},providers={{"i",9284}}})}}),
+qo(1,{crs={6329},providers={{"i",9283},{"i",9284}}})}}),
 q(80131,{coords={
 [1455]={{36.2,3.8}}},cost={{"i",1206,1},{"i",2842,1},{"i",216662,1},{"g",3000}},lvl=40,qgs={6826},r=2,sourceQuests={79987},g={
 i(216673,{b=1,f=52,q=3})}}),
@@ -8567,7 +8567,7 @@ i(213346,{b=1,f=51,lvl=40,q=4}),
 i(213345,{b=1,f=51,lvl=40,q=4})}}),
 q(80182,{coords={
 [1426]={{45.8,49.2}}},lvl=40,qgs={1268},r=2,sourceQuests={80139},g={
-qo(1,{cost={{"i",9364,1}},crs={6219},providers={{"i",9365}}})}}),
+qo(1,{crs={6219},providers={{"i",9364},{"i",9365}}})}}),
 q(79626,{cost={{"i",213427,1},{"g",3000}},lvl=40,providers={{"o",422483}}}),
 q(79704,{cost={{"i",213427,1},{"g",3000}},lvl=40,providers={{"o",422483}},repeatable=1,sourceQuests={79705},g={
 i(213641,{b=1,q=3,g={
@@ -8589,7 +8589,7 @@ q(80138,{coords={
 [1453]={{40.6,30}}},isBreadcrumb=1,lvl=40,maps={1455},nextQuests={80137},qgs={7917},r=2}),
 q(79982,{coords={
 [1444]={{84.2,43.8}}},lvl=40,qgs={218237},sourceQuests={79981},g={
-qo(1,{cost={{"i",216645,1},{"i",216635,1}},providers={{"i",216636}}}),
+qo(1,{providers={{"i",216635},{"i",216636},{"i",216645}}}),
 i(213735,{b=1,q=3})}})}),
 h(-58,{
 n(217689,{description="Located in the Clean Zone.",sourceQuests={79705},g={
@@ -8928,7 +8928,7 @@ i(17773,{b=1,f=51,q=2}),
 i(17772,{b=1,f=51,q=2})}}),
 q(7067,{coords={
 [1443]={{50.5,86.7}}},lvl=39,qgs={13717},qis={17781},g={
-qo(1,{cost={{"i",17765,1},{"i",17764,1},{"i",17763,1},{"i",17762,1},{"i",17761,1},{"i",17757,1}},providers={{"i",17758}}}),
+qo(1,{providers={{"i",17757},{"i",17758},{"i",17761},{"i",17762},{"i",17763},{"i",17764},{"i",17765}}}),
 i(17757,{coords={
 [1443]={{28.1,62.4}}},crs={13718},q=1}),
 i(17761,{b=1,coords={
@@ -8951,7 +8951,7 @@ s(163409,17775,{b=1,f=4,loc=42,q=2}),
 s(163411,17777,{b=1,f=6,loc=42,q=2})}}),
 q(7041,{coords={
 [1443]={{68.4,8.8}}},lvl=41,qgs={11715},r=2,g={
-qo(1,{cost={{"i",17696,1}},description="Use the Filled Cerulean Vial on the vines and then kill the Scions that are spawned.",providers={{"n",13696}}}),
+qo(1,{description="Use the Filled Cerulean Vial on the vines and then kill the Scions that are spawned.",providers={{"i",17696},{"n",13696}}}),
 i(17696,{coords={
 [1443]={{38,58}}},cost={{"i",17693,1}},description="Stand in the Orange Pool of water just outside the Orange Path of Maraudon and use this item to create the filled vial.",q=1}),
 s(163408,17770,{b=1,f=7,loc=44,q=2}),
@@ -8959,7 +8959,7 @@ s(163412,17778,{b=1,f=5,loc=45,q=2}),
 i(17768,{b=1,f=52,q=2})}}),
 q(7029,{coords={
 [1443]={{23.2,70.3}}},lvl=41,qgs={11823},r=1,g={
-qo(1,{cost={{"i",17696,1}},description="Use the Filled Cerulean Vial on the vines and then kill the Scions that are spawned.",providers={{"n",13696}}}),
+qo(1,{description="Use the Filled Cerulean Vial on the vines and then kill the Scions that are spawned.",providers={{"i",17696},{"n",13696}}}),
 i(17696,{coords={
 [1443]={{38,58}}},cost={{"i",17693,1}},description="Stand in the Orange Pool of water just outside the Orange Path of Maraudon and use this item to create the filled vial.",q=1}),
 s(163408,17770,{b=1,f=7,loc=44,q=2}),
@@ -9464,11 +9464,11 @@ qo(3,{providers={{"o",176545}}})}}),
 q(5801,{coords={
 [1446]={{51.5,28.8}}},lvl=55,maps={1449},qgs={5411},r=2,sourceQuests={5538},g={
 qo(1,{coords={
-[1449]={{49.6,47.6}}},cost={{"i",12359,2},{"i",14644,1}},providers={{"i",14645}}})}}),
+[1449]={{49.6,47.6}}},cost={{"i",12359,2}},providers={{"i",14644},{"i",14645}}})}}),
 q(5802,{coords={
 [1446]={{51.5,28.8}}},lvl=55,maps={1449},qgs={5411},r=1,sourceQuests={5514},g={
 qo(1,{coords={
-[1449]={{49.6,47.6}}},cost={{"i",12359,2},{"i",14644,1}},providers={{"i",14645}}})}}),
+[1449]={{49.6,47.6}}},cost={{"i",12359,2}},providers={{"i",14644},{"i",14645}}})}}),
 q(5582,{lvl=55,maxReputation={529,42000},qss={13920},repeatable=1,sourceQuests={5529}}),
 q(5384,{coords={
 [1422]={{70.2,73.7}}},lvl=55,qgs={11216},sourceQuests={5515},g={
@@ -9481,7 +9481,7 @@ q(5515,{coords={
 qo(1,{providers={{"i",13725}}})}}),
 q(7647,{c={2},coords={
 [1453]={{37.6,32.6}}},lvl=60,qgs={928},qis={18804},r=2,sourceQuests={7646},g={
-qo(1,{cost={{"i",18749,1}},crs={14516,14568},providers={{"i",18799}}}),
+qo(1,{crs={14516,14568},providers={{"i",18749},{"i",18799}}}),
 qo(2,{providers={{"i",18792}}}),
 mnt(23214,{c={2},lvl=60,r=2}),
 crit(8906,{achID=2358,id=1})}}),
@@ -9805,7 +9805,7 @@ q(1098,{coords={
 s(157245,3324,{b=1,f=4,loc=41,q=2})}}),
 q(78261,{c={4},coords={
 [1421]={{47.1,71.1}}},lvl=20,phase=1605,providers={{"o",410369}},qis={210186},g={
-qo(1,{cost={{"i",210213,1},{"i",210212,1}},description="Once you've gotten both of the half keys from pick pocketing the npcs, combine them and bring the twin key to the ornamented chest in the stables.",providers={{"i",210183},{"i",210209},{"o",410528}}})}}),
+qo(1,{description="Once you've gotten both of the half keys from pick pocketing the npcs, combine them and bring the twin key to the ornamented chest in the stables.",providers={{"i",210183},{"i",210209},{"i",210212},{"i",210213},{"o",410528}}})}}),
 q(78307,{c={4},coords={
 [1421]={{47.1,71.1}}},description="15 minutes or so after you turn in the first part of the Horn of Xelthos, you'll receive another mail from C and be able to loot the rune from the dead drop outside of SFK.",lvl=20,phase=1605,providers={{"o",410369}},sourceQuests={78261},g={
 i(203994,{b=1,c={4},f=55,q=2,g={
@@ -10457,7 +10457,7 @@ q(3374,{coords={
 [1435]={{13.7,71.7}}},cost={{"i",10455,1}},description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",lvl=48,OnUpdate=function(t)if not t.collected and _.IsQuestFlaggedCompleted(3373)and _.WOWAPI.GetItemCount(10455,true)<1 then	if not settings.AccountWide.Quests then	t.u=2 else	t.u=nil end	t.description="|cffaa0000You have completed the previous quest, but deleted the item needed to complete this quest. As such, you'll be unable to complete the quest chain. Sorry!|r" end	end,providers={{"i",10589}},qgs={5353},sourceQuests={3373},u=2}),
 q(3528,{coords={
 [1446]={{66.8,22.4}}},lvl=40,qgs={8579},sourceQuests={4787},u=2,g={
-qo(1,{cost={{"i",10663,1},{"i",10465,1}},crs={8443},providers={{"i",10662}},u=2}),
+qo(1,{crs={8443},providers={{"i",10465},{"i",10662},{"i",10663}},u=2}),
 s(160147,10749,{b=1,f=7,loc=40,q=3,u=2}),
 s(160148,10750,{b=1,f=20,q=3,u=2}),
 s(160149,10751,{b=1,f=4,loc=40,q=3,u=2})}}),
@@ -10655,7 +10655,7 @@ qo(1,{coords={
 i(220689,{b=1,f=4,loc=43,lvl=50,q=3})}}),
 q(82095,{coords={
 [1446]={{66.8,22.4}}},lvl=50,qgs={8579},sourceQuests={4787},g={
-qo(1,{cost={{"i",10663,1},{"i",10465,1}},crs={8443},providers={{"i",10662}}}),
+qo(1,{crs={8443},providers={{"i",10465},{"i",10662},{"i",10663}}}),
 s(219401,221781,{b=1,f=7,loc=40,q=3}),
 s(219808,223329,{b=1,f=20,q=3}),
 s(219807,223328,{b=1,f=4,loc=40,q=3})}}),

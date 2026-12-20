@@ -280,72 +280,112 @@ maproot(KALIMDOR, FELWOOD, {
 			q(2523, {	-- Corrupted Songflower
 				provider = { "o", 171942 },	-- Corrupted Songflower
 				coord = { 48.3, 75.6, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(2878, {	-- Corrupted Songflower
 				provider = { "o", 174594 },	-- Corrupted Songflower
 				coord = { 63.3, 22.6, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(3363, {	-- Corrupted Songflower
 				provider = { "o", 174595 },	-- Corrupted Songflower
 				coord = { 63.9, 6.1, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4113, {	-- Corrupted Songflower
 				provider = { "o", 164886 },	-- Corrupted Songflower
 				coord = { 52.9, 87.8, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4114, {	-- Corrupted Songflower
 				provider = { "o", 174596 },	-- Corrupted Songflower
 				coord = { 55.8, 10.5, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4116, {	-- Corrupted Songflower
 				provider = { "o", 174597 },	-- Corrupted Songflower
 				coord = { 50.6, 13.9, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4118, {	-- Corrupted Songflower
 				provider = { "o", 174598 },	-- Corrupted Songflower
 				coord = { 34.4, 52.2, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4401, {	-- Corrupted Songflower
 				provider = { "o", 171939 },	-- Corrupted Songflower
 				coord = { 46.0, 85.2, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4464, {	-- Corrupted Songflower
 				provider = { "o", 174712 },	-- Corrupted Songflower
 				coord = { 40.2, 56.6, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4465, {	-- Corrupted Songflower
 				provider = { "o", 174713 },	-- Corrupted Songflower
 				coord = { 40.1, 44.4, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4117, {	-- Corrupted Whipper Root
 				provider = { "o", 164888 },	-- Corrupted Whipper Root
@@ -669,9 +709,13 @@ maproot(KALIMDOR, FELWOOD, {
 				altQuests = { 8419 },	-- An Imp's Request
 				qg = 14470,	-- Impsy <Niby's Minion>
 				coord = { 41.6, 45.0, FELWOOD },
-				cost = { { "i", 14256, 1 } },	-- Felcloth
 				classes = { WARLOCK },
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Felcloth
+						cost = {{ "i", 14256, 1 }},	-- Felcloth
+					}),
+				},
 			}),
 			q(7603, {	-- Kroshius' Infernal Core
 				sourceQuest = 7602,	-- Flawless Fel Essence
@@ -833,12 +877,14 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4101,	-- Cleansing Felwood (A)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -846,13 +892,15 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5884,	-- Salve via Gathering (1/2)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -860,12 +908,14 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4102,	-- Cleansing Felwood (H)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -873,13 +923,15 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5889,	-- Salve via Gathering (1/2)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -887,10 +939,12 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4101,	-- Cleansing Felwood (A)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -898,11 +952,13 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5882,	-- Salve via Hunting (1/2)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -910,10 +966,12 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4102,	-- Cleansing Felwood (H)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -921,11 +979,13 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5887,	-- Salve via Hunting (1/2)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -933,12 +993,14 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4101,	-- Cleansing Felwood (A)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -946,13 +1008,15 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5883,	-- Salve via Mining (1/2)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -960,12 +1024,14 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4102,	-- Cleansing Felwood (H)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -973,13 +1039,15 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5888,	-- Salve via Mining (1/2)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -987,12 +1055,14 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4101,	-- Cleansing Felwood (A)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1000,13 +1070,15 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5885,	-- Salve via Skinning (1/2)
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1014,12 +1086,14 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 4102,	-- Cleansing Felwood (H)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1027,13 +1101,15 @@ maproot(KALIMDOR, FELWOOD, {
 				sourceQuest = 5890,	-- Salve via Skinning (1/2)
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1336,10 +1412,14 @@ maproot(KALIMDOR, FELWOOD, {
 				coord = { 36.0, 44.6, FELWOOD },
 				cost = {
 					{ "i", 18802, 1 },	-- Shadowy Potion
-					{ "i", 18687, 1 },	-- Xorothian Stardust
 				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Xorothian Stardust
+						cost = {{ "i", 18687, 1 }},	-- Xorothian Stardust
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

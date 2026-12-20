@@ -443,8 +443,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20448,	-- Commander Ameer
 					coord = { 59.5, 32.4, NETHERSTORM },
 					maxReputation = { FACTION_THE_CONSORTIUM, EXALTED },
-					cost = { { "i", 31957, 1 } },	-- Ethereum Prisoner I.D. Tag
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ethereum Prisoner I.D. Tag
+							cost = {{ "i", 31957, 1 }},	-- Ethereum Prisoner I.D. Tag
+						}),
+					},
 				}),
 				q(10971, {	-- Ethereum Secrets
 					sourceQuest = 10970,	-- A Mission of Mercy

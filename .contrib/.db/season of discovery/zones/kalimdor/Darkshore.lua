@@ -70,9 +70,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 12,
 				groups = {
 					objective(1, {	-- 0/1 Moonwell Water Tube
-						provider = { "i", 14339 },	-- Moonwell Water Tube
+						providers = {
+							{ "i", 14339 },	-- Moonwell Water Tube
+							{ "i", 14338 },	-- Empty Water Tube
+						},
 						coord = { 37.0, 43.0, DARKSHORE },
-						cost = { { "i", 14338, 1 } },	-- Empty Water Tube
 					}),
 				},
 			}),
@@ -350,12 +352,14 @@ maproot(KALIMDOR, DARKSHORE, {
 			q(2178, {	-- Easy Strider Living
 				qg = 3702,	-- Alanndarian Nightsong
 				coord = { 37.7, 40.7, DARKSHORE },
-				cost = { { "i", 5469, 5 } },	-- Strider Meat
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				lvl = 9,
 				sym = {{ "select", "itemID", 5477 }},	-- Strider Stew
 				groups = {
+					objective(1, {	-- 0/5 Strider Meat
+						cost = {{ "i", 5469, 5 }},	-- 5x Strider Meat
+					}),
 					i(5486),	-- Recipe: Strider Stew (RECIPE!)
 				},
 			}),
@@ -673,15 +677,13 @@ maproot(KALIMDOR, DARKSHORE, {
 						providers = {
 							{ "i",  12355 },	-- Talisman of Corruption
 							{ "o", 177624 },	-- Xabraxxis' Demon Bag
+							{ "i", 12347 },	-- Filled Cleansing Bowl
+							{ "i", 12341 },	-- Blackwood Fruit Sample
+							{ "i", 12342 },	-- Blackwood Grain Sample
+							{ "i", 12343 },	-- Blackwood Nut Sample
 						},
 						coords = {
 							{ 52.5, 33.5, DARKSHORE },
-						},
-						cost = {
-							{ "i", 12347, 1 },	-- Filled Cleansing Bowl
-							{ "i", 12341, 1 },	-- Blackwood Fruit Sample
-							{ "i", 12342, 1 },	-- Blackwood Grain Sample
-							{ "i", 12343, 1 },	-- Blackwood Nut Sample
 						},
 						cr = 10373,	-- Xabraxxis
 					}),
@@ -717,9 +719,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 11,
 				groups = {
 					objective(1, {	-- 0/1 Cliffspring River Sample
-						provider = { "i", 12349 },	-- Cliffspring River Sample
+						providers = {
+							{ "i", 12349 },	-- Cliffspring River Sample
+							{ "i", 12350 },	-- Empty Sampling Tube
+						},
 						coord = { 50.76, 25.56, DARKSHORE },
-						cost = { { "i", 12350, 1 } },	-- Empty Sampling Tube
 					}),
 				},
 			}),
@@ -743,11 +747,13 @@ maproot(KALIMDOR, DARKSHORE, {
 				description = "Talk to Gubber Blump after accepting the quest to learn Fishing. Buy a Fishing Pole for 23c and a Shiny Bauble for 50c from Gubber Blump. Start fishing next to Gubber Blump to catch the fish required for the quest.",
 				qg = 10216,	-- Gubber Blump
 				coord = { 36.1, 44.9, DARKSHORE },
-				cost = { { "i", 12238, 6 } },	-- Darkshore Grouper
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 Darkshore Grouper
+						cost = {{ "i", 12238, 6 }},	-- 6x Darkshore Grouper
+					}),
 					i(12225),	-- Blump Family Fishing Pole
 				},
 			}),

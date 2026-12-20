@@ -384,10 +384,12 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 					{ 84.4, 80.3, ALTERAC_MOUNTAINS },
 				},
 				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
-				cost = { { "i", 16885, 5 } },	-- Heavy Junkbox
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/5 Heavy Junkbox
+						cost = {{ "i", 16885, 5 }},	-- 5x Heavy Junkbox
+					}),
 					i(20086, {	-- Dusksteel Throwing Knife [Classic] / Broken Dusksteel Throwing Knife [TBC]
 						timeline = { ADDED_1_11_1 },
 					}),
@@ -517,10 +519,14 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				qg = 6766,	-- Ravenholdt Guard <Assassin's League>
 				coord = { 85.2, 79.4, ALTERAC_MOUNTAINS },
 				maxReputation = { FACTION_RAVENHOLDT, FRIENDLY },
-				cost = { { "i", 17124, 1 } },	-- Syndicate Emblem
 				classes = { ROGUE },
 				repeatable = true,
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Syndicate Emblem
+						cost = {{ "i", 17124, 1 }},	-- Syndicate Emblem
+					}),
+				},
 			}),
 			q(508, {	-- Taretha's Gift
 				sourceQuest = 507,	-- Lord Aliden Perenolde
@@ -661,10 +667,12 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				altQuests = { 533 },	-- Infiltration (Can only be completed while on this quest)
 				qg = 2333,	-- Henchman Valik
 				coord = { 57.15, 69.50, ALTERAC_MOUNTAINS },
-				cost = { { "i", 3703, 1 } },	-- Southshore Stout
 				races = HORDE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Southshore Stout
+						cost = {{ "i", 3703, 1 }},	-- Southshore Stout
+					}),
 					i(3601),	-- Syndicate Missive
 				},
 			}),

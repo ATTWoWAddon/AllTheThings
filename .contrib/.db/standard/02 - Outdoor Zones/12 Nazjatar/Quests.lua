@@ -342,9 +342,11 @@ maproot(NAZJATAR, {
 				sourceQuest = 56346,	-- Ancient Technology
 				qg = 154257,	-- Instructor Ulooaka
 				coord = { 37.9, 52.9, NAZJATAR },
-				cost = { { "i", 171247, 15 } },	-- 15x Abyssal Shard
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/15 Abyssal Shard
+						cost = {{ "i", 171247, 15 }},	-- 15x Abyssal Shard
+					}),
 					objective(2, {	-- 0/15 Abyssal Shard
 						provider = { "i", 169326 },	-- Abyssal Shard
 					}),
@@ -354,9 +356,11 @@ maproot(NAZJATAR, {
 				sourceQuest = 56354,	-- Ancient Technology
 				qg = 154408,	-- Rolm
 				coord = { 49.3, 61.8, NAZJATAR },
-				cost = { { "i", 171247, 15 } },	-- 15x Abyssal Shard
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/15 Abyssal Shard
+						cost = {{ "i", 171247, 15 }},	-- 15x Abyssal Shard
+					}),
 					objective(2, {	-- 0/15 Abyssal Shard
 						provider = { "i", 169326 },	-- Abyssal Shard
 					}),
@@ -390,8 +394,12 @@ maproot(NAZJATAR, {
 					},
 					maxReputation = {FACTION_THE_UNSHACKLED,EXALTED},
 				},
-				cost = { { "i", 170184, 1 } },	-- Ancient Reefwalker Bark
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Ancient Reefwalker Bark
+						cost = {{ "i", 170184, 1 }},	-- Ancient Reefwalker Bark
+					}),
+				},
 			}),
 			q(56346, {	-- Ancient Technology
 				description = "This quest is not available unless you have 150 in Kul Tiran Alchemy, Blacksmithing, Engineering, Jewelcrafting, Leatherworking, or Tailoring.",
@@ -1557,14 +1565,22 @@ maproot(NAZJATAR, {
 				qg = 150202,	-- Hunter Akana
 				races = ALLIANCE_ONLY,
 				repeatable = true,
-				cost = { { "i", 170176, 1 } },	-- 1x Fathom Ray Wing
+				groups = {
+					objective(1, {	-- 0/1 Fathom Ray Wing
+						cost = {{ "i", 170176, 1 }},	-- Fathom Ray Wing
+					}),
+				},
 			}),
 			q(56972, {	-- Fathom Ray Wing [H]
 				qg = 149904,	-- Neri Sharpfin
 				coord = { 50.2, 64.8, NAZJATAR },
 				races = HORDE_ONLY,
 				repeatable = true,
-				cost = { { "i", 170176, 1 } },	-- 1x Fathom Ray Wing
+				groups = {
+					objective(1, {	-- 0/1 Fathom Ray Wing
+						cost = {{ "i", 170176, 1 }},	-- Fathom Ray Wing
+					}),
+				},
 			}),
 			q(56149, {	-- Feed Them All (A)
 				description = "Requires |cFFFFD700Hunter Akana|r as your friend.",
@@ -2615,8 +2631,12 @@ maproot(NAZJATAR, {
 					coord = { 49.2, 62.2, NAZJATAR },	-- Horde
 					maxReputation = { FACTION_THE_UNSHACKLED, EXALTED },
 				},
-				cost = { { "i", 170183, 1 } },	-- Reefwalker Bark
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Reefwalker Bark
+						cost = {{ "i", 170183, 1 }},	-- Reefwalker Bark
+					}),
+				},
 			}),
 			q(56788, {	-- Reclaimed Treasure
 				description = "Offered when |cFFFFD700Bladesman Inowari|r reaches Rank 5.",

@@ -32,24 +32,40 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					q(36948, {	-- Auctioning for Parts
 						description = "Completing this quest grants you the ability to access the Auction House from your Garrison.",
 						qg = 87206,	-- Ancient Trading Mechanism
-						cost = {
-							{ "i", 118375, 1 },	-- 1x Arcane Crystal Module
-							{ "i", 118376, 1 },	-- 1x Auction Control Module
-							{ "i", 118379, 1 },	-- 1x Cyclical Power Module
-							{ "i", 118378, 1 },	-- 1x Super Cooling Module
-						},
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Arcane Crystal Module
+								cost = {{ "i", 118375, 1 }},	-- Arcane Crystal Module
+							}),
+							objective(2, {	-- 0/1 Auction Control Module
+								cost = {{ "i", 118376, 1 }},	-- Auction Control Module
+							}),
+							objective(3, {	-- 0/1 Super Cooling Module
+								cost = {{ "i", 118378, 1 }},	-- Super Cooling Module
+							}),
+							objective(4, {	-- 0/1 Cyclical Power Module
+								cost = {{ "i", 118379, 1 }},	-- Cyclical Power Module
+							}),
+						},
 					}),
 					q(37014, {	-- Auctioning for Parts
 						description = "Completing this quest grants you the ability to access the Auction House from your Garrison.",
 						qg = 86806,	-- Ancient Trading Mechanism
-						cost = {
-							{ "i", 118375, 1 },	-- 1x Arcane Crystal Module
-							{ "i", 118376, 1 },	-- 1x Auction Control Module
-							{ "i", 118379, 1 },	-- 1x Cyclical Power Module
-							{ "i", 118378, 1 },	-- 1x Super Cooling Module
-						},
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Arcane Crystal Module
+								cost = {{ "i", 118375, 1 }},	-- Arcane Crystal Module
+							}),
+							objective(2, {	-- 0/1 Auction Control Module
+								cost = {{ "i", 118376, 1 }},	-- Auction Control Module
+							}),
+							objective(3, {	-- 0/1 Super Cooling Module
+								cost = {{ "i", 118378, 1 }},	-- Super Cooling Module
+							}),
+							objective(4, {	-- 0/1 Cyclical Power Module
+								cost = {{ "i", 118379, 1 }},	-- Cyclical Power Module
+							}),
+						},
 					}),
 					i(118375, {	-- Arcane Crystal Module
 						cost = {

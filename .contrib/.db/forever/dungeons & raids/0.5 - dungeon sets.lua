@@ -1787,28 +1787,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						{ "i", 21937 },	-- Scorched Ectoplasm
 						{ "i", 21946 },	-- Ectoplasmic Distiller
 					},
+					cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 					crs = {
 						12178,	-- Tortured Druid
 						12179,	-- Tortured Sentinel
 					},
-					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 				objective(2, {	-- 0/12 Frozen Ectoplasm
 					providers = {
 						{ "i", 21936 },	-- Frozen Ectoplasm
 						{ "i", 21946 },	-- Ectoplasmic Distiller
 					},
+					cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 					crs = {
 						7524,	-- Anguished Highborne
 						7523,	-- Suffering Highborne
 					},
-					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 				objective(3, {	-- 0/12 Stable Ectoplasm
 					providers = {
 						{ "i", 21935 },	-- Stable Ectoplasm
 						{ "i", 21946 },	-- Ectoplasmic Distiller
 					},
+					cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 					crs = {
 						8542,	-- Death Singer
 						8539,	-- Eyeless Watcher
@@ -1816,7 +1817,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						8540,	-- Torn Screamer
 						8538,	-- Unseen Servant
 					},
-					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 			},
 		}),
@@ -2188,11 +2188,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					},
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
-					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
-					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+					providers = {
+						{ "i", 22048 },	-- Lord Valthalak's Amulet
+						{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},
@@ -2212,11 +2212,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					},
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
-					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
-					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+					providers = {
+						{ "i", 22048 },	-- Lord Valthalak's Amulet
+						{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},
@@ -2242,11 +2242,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					},
 				}),
 				objective(3, {	-- 0/1 Lord Valthalak's Amulet
-					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
-					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+					providers = {
+						{ "i", 22048 },	-- Lord Valthalak's Amulet
+						{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},
@@ -2270,11 +2270,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					},
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
-					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
-					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+					providers = {
+						{ "i", 22048 },	-- Lord Valthalak's Amulet
+						{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},

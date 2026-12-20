@@ -1070,14 +1070,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26997,	-- Alestos
 					coord = { 57.4, 72.2, BOREAN_TUNDRA },
 					timeline = { ADDED_3_0_3, REMOVED_4_0_3 },
-					cost = {
-						{ "i", 36929, 2 },	-- Huge Citrine
-						{ "i", 36932, 2 },	-- Dark Jade
-						{ "i", 36926, 2 },	-- Shadow Crystal
-					},
 					requireSkill = JEWELCRAFTING,
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Huge Citrine
+							cost = {{ "i", 36929, 2 }},	-- 2x Huge Citrine
+						}),
+						objective(2, {	-- 0/2 Dark Jade
+							cost = {{ "i", 36932, 2 }},	-- 2x Dark Jade
+						}),
+						objective(3, {	-- 0/2 Shadow Crystal
+							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
+						}),
 						i(41888, {	-- Small Velvet Bag
 							description = "Contains a 'perfect' gem.",
 						}),
@@ -1090,14 +1094,18 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26982,	-- Geba'li
 					coord = { 41.6, 53.4, BOREAN_TUNDRA },
 					timeline = { ADDED_3_0_3, REMOVED_4_0_3 },
-					cost = {
-						{ "i", 36929, 2 },	-- Huge Citrine
-						{ "i", 36932, 2 },	-- Dark Jade
-						{ "i", 36926, 2 },	-- Shadow Crystal
-					},
 					requireSkill = JEWELCRAFTING,
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/2 Huge Citrine
+							cost = {{ "i", 36929, 2 }},	-- 2x Huge Citrine
+						}),
+						objective(2, {	-- 0/2 Dark Jade
+							cost = {{ "i", 36932, 2 }},	-- 2x Dark Jade
+						}),
+						objective(3, {	-- 0/2 Shadow Crystal
+							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
+						}),
 						i(41888, {	-- Small Velvet Bag
 							description = "Contains a 'perfect' gem.",
 						}),

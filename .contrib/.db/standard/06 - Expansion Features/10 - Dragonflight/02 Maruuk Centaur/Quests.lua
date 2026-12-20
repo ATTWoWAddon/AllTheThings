@@ -37,44 +37,68 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 195454 },	-- Hunt Instructor Basku
 						coord = { 64.0, 41.0, OHNAHRAN_PLAINS },
 						maxReputation = { FACTION_MARUUK_CENTAUR, 25 },
-						cost = { { "i", 200093, 1 } },	-- 1x Centaur Hunting Trophy
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Centaur Hunting Trophy
+								cost = {{ "i", 200093, 1 }},	-- Centaur Hunting Trophy
+							}),
+						},
 					}),
 					q(70929, {	-- More Hunting Trophies
 						provider = { "n", 195454 },	-- Hunt Instructor Basku
 						coord = { 64.0, 41.0, OHNAHRAN_PLAINS },
 						maxReputation = { FACTION_MARUUK_CENTAUR, 25 },
-						cost = { { "i", 200093, 5 } },	-- 5x Centaur Hunting Trophy
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Centaur Hunting Trophy
+								cost = {{ "i", 200093, 5 }},	-- 5x Centaur Hunting Trophy
+							}),
+						},
 					}),
 					q(72868, {	-- More Hunting Trophies
 						provider = { "n", 195454 },	-- Hunt Instructor Basku
 						coord = { 64.0, 41.0, OHNAHRAN_PLAINS },
 						maxReputation = { FACTION_MARUUK_CENTAUR, 25 },
-						cost = { { "i", 200093, 20 } },	-- 20x Centaur Hunting Trophy
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/20 Centaur Hunting Trophy
+								cost = {{ "i", 200093, 20 }},	-- 20x Centaur Hunting Trophy
+							}),
+						},
 					}),
 					------ BoA Centaur Hunting Trophy ------
 					q(71038, {	-- Hunting Trophy
 						provider = { "n", 195454 },	-- Hunt Instructor Basku
 						coord = { 64.0, 41.0, OHNAHRAN_PLAINS },
 						maxReputation = { FACTION_MARUUK_CENTAUR, 25 },
-						cost = { { "i", 200447, 1 } },	-- 1x Centaur Hunting Trophy
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Centaur Hunting Trophy
+								cost = {{ "i", 200447, 1 }},	-- Centaur Hunting Trophy
+							}),
+						},
 					}),
 					q(71039, {	-- More Hunting Trophies
 						provider = { "n", 195454 },	-- Hunt Instructor Basku
 						coord = { 64.0, 41.0, OHNAHRAN_PLAINS },
 						maxReputation = { FACTION_MARUUK_CENTAUR, 25 },
-						cost = { { "i", 200447, 5 } },	-- 5x Centaur Hunting Trophy
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Centaur Hunting Trophy
+								cost = {{ "i", 200447, 5 }},	-- 5x Centaur Hunting Trophy
+							}),
+						},
 					}),
 					q(72869, {	-- More Hunting Trophies
 						provider = { "n", 195454 },	-- Hunt Instructor Basku
 						coord = { 64.0, 41.0, OHNAHRAN_PLAINS },
 						maxReputation = { FACTION_MARUUK_CENTAUR, 25 },
-						cost = { { "i", 200447, 20 } },	-- 20x Centaur Hunting Trophy
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/20 Centaur Hunting Trophy
+								cost = {{ "i", 200447, 20 }},	-- 20x Centaur Hunting Trophy
+							}),
+						},
 					}),
 				}, {	-- RENOWN 3 --
 					q(72117, {	-- Cultural Exchange

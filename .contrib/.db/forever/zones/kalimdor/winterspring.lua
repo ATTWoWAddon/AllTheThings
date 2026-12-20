@@ -297,10 +297,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12436, 3 } },	-- Frostmaul E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Frostmaul E'ko
+						cost = {{ "i", 12436, 3 }},	-- 3x Frostmaul E'ko
+					}),
 					i(12460),	-- Juju Might
 				},
 			}),
@@ -308,10 +310,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12430, 3 } },	-- Frostsaber E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Frostsaber E'ko
+						cost = {{ "i", 12430, 3 }},	-- 3x Frostsaber E'ko
+					}),
 					i(12450),	-- Juju Flurry
 				},
 			}),
@@ -376,10 +380,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12435, 3 } },	-- Ice Thistle E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Ice Thistle E'ko
+						cost = {{ "i", 12435, 3 }},	-- 3x Ice Thistle E'ko
+					}),
 					i(12459),	-- Juju Escape
 				},
 			}),
@@ -409,12 +415,16 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				qg = 16416,	-- Bronn Fitzwrench
 				coord = { 59.8, 39.7, MAP.WINTERSPRING },
 				maxReputation = { FACTION_EVERLOOK, NEUTRAL },	-- Everlook, must be less than Neutral
-				cost = {
-					{ "i", 14047, 40 },	-- Runecloth
-					{ "i", 3857, 4 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/40 Runecloth
+						cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+					}),
+					objective(2, {	-- 0/4 Coal
+						cost = {{ "i", 3857, 4 }},	-- 4x Coal
+					}),
+				},
 			}),
 			q(978, {	-- Moontouched Wildkin
 				sourceQuest = 3661,	-- Favored of Elune?
@@ -504,10 +514,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12432, 3 } },	-- Shardtooth E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Shardtooth E'ko
+						cost = {{ "i", 12432, 3 }},	-- 3x Shardtooth E'ko
+					}),
 					i(12455),	-- Juju Ember
 				},
 			}),
@@ -584,9 +596,9 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 						providers = {
 							{ "n", 10737 },	-- Shy-Rotam
 							{ "o", 177684 },	-- Stone of Shy-Rotam
+							{ "i", 12733 },	-- Sacred Frostsaber Meat
 						},
 						coord = { 49.8, 9.8, MAP.WINTERSPRING },
-						cost = { { "i", 12733, 1 } },	-- Sacred Frostsaber Meat
 					}),
 					i(12733, {	-- Sacred Frostsaber Meat
 						crs = {
@@ -850,10 +862,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12433, 3 } },	-- Wildkin E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Wildkin E'ko
+						cost = {{ "i", 12433, 3 }},	-- 3x Wildkin E'ko
+					}),
 					i(12458),	-- Juju Guile
 				},
 			}),
@@ -861,10 +875,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12431, 3 } },	-- Winterfall E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Winterfall E'ko
+						cost = {{ "i", 12431, 3 }},	-- 3x Winterfall E'ko
+					}),
 					i(12451),	-- Juju Power
 				},
 			}),

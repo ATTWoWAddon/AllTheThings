@@ -304,12 +304,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 21465,	-- David Wayne
 					coord = { 77.4, 38.6, TEROKKAR_FOREST },
 					maps = { SHATTRATH_CITY },
-					cost = {
-						{ "i", 23784, 1 },	-- Adamantite Frame
-						{ "i", 23793, 4 },	-- Heavy Knothide Leather
-					},
 					lvl = lvlsquish(67, 67, 25),
 					groups = {
+						objective(1, {	-- 0/1 Adamantite Frame
+							cost = {{ "i", 23784, 1 }},	-- Adamantite Frame
+						}),
+						objective(2, {	-- 0/4 Heavy Knothide Leather
+							cost = {{ "i", 23793, 4 }},	-- 4x Heavy Knothide Leather
+						}),
 						objective(3, {	-- Demon Warding Totem
 							providers = { "i", 30823 },	-- Demon Warding Totem
 						}),
@@ -1087,8 +1089,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 22214,	-- Harbinger Saronen
 					coord = { 62.2, 29.8, SHADOWMOON_VALLEY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
-					cost = { { "i", 30809, 10 } },	-- Mark of Sargeras
 					lvl = lvlsquish(68, 68, 25),
+					groups = {
+						objective(1, {	-- 0/10 Mark of Sargeras
+							cost = {{ "i", 30809, 10 }},	-- 10x Mark of Sargeras
+						}),
+					},
 				}),
 				{	-- Minions of the Shadow Council
 					allianceQuestData = q(10582, {	-- Minions of the Shadow Council (A)
@@ -1117,9 +1123,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 62.2, 29.8, SHADOWMOON_VALLEY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_THE_ALDOR, EXALTED },
-					cost = { { "i", 30809, 10 } },	-- Mark of Sargeras
 					repeatable = true,
 					lvl = lvlsquish(68, 68, 25),
+					groups = {
+						objective(1, {	-- 0/10 Mark of Sargeras
+							cost = {{ "i", 30809, 10 }},	-- 10x Mark of Sargeras
+						}),
+					},
 				}),
 				q(10823, {	-- More Sunfury Signets
 					sourceQuests = { 10824, 10656 },	-- Sunfury Signets (SMV or Shattrath)
@@ -1127,9 +1137,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 56.2, 58.7, SHADOWMOON_VALLEY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_THE_SCRYERS, EXALTED },
-					cost = { { "i", 30810, 10 } },	-- Sunfury Signet
 					repeatable = true,
 					lvl = lvlsquish(68, 68, 25),
+					groups = {
+						objective(1, {	-- 0/10 Sunfury Signet
+							cost = {{ "i", 30810, 10 }},	-- 10x Sunfury Signet
+						}),
+					},
 				}),
 				q(10814, {	-- Neltharaku's Tale
 					sourceQuest = 10811,	-- Seek Out Neltharaku
@@ -1326,9 +1340,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 62.2, 29.8, SHADOWMOON_VALLEY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_THE_ALDOR, EXALTED },
-					cost = { { "i", 30809, 1 } },	-- Mark of Sargeras
 					repeatable = true,
 					lvl = lvlsquish(68, 68, 25),
+					groups = {
+						objective(1, {	-- 0/1 Mark of Sargeras
+							cost = {{ "i", 30809, 1 }},	-- Mark of Sargeras
+						}),
+					},
 				}),
 				q(10822, {	-- Single Sunfury Signet
 					sourceQuests = { 10824, 10656 },	-- Sunfury Signets (SMV or Shattrath)
@@ -1336,9 +1354,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 56.2, 58.7, SHADOWMOON_VALLEY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_THE_SCRYERS, EXALTED },
-					cost = { { "i", 30810, 1 } },	-- Sunfury Signet
 					repeatable = true,
 					lvl = lvlsquish(68, 68, 25),
+					groups = {
+						objective(1, {	-- 0/1 Sunfury Signet
+							cost = {{ "i", 30810, 1 }},	-- Sunfury Signet
+						}),
+					},
 				}),
 				q(10780, {	-- Sketh'lon Feathers
 					sourceQuest = 10778,	-- The Rod of Lianthe
@@ -1389,8 +1411,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 22211,	-- Battlemage Vyara
 					coord = { 56.2, 58.7, SHADOWMOON_VALLEY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
-					cost = { { "i", 30810, 10 } },	-- Sunfury Signet
 					lvl = lvlsquish(68, 68, 25),
+					groups = {
+						objective(1, {	-- 0/10 Sunfury Signet
+							cost = {{ "i", 30810, 10 }},	-- 10x Sunfury Signet
+						}),
+					},
 				}),
 				{	-- Tabards of the Illidari
 					allianceQuestData = q(10775, {	-- Tabards of the Illidari (A)

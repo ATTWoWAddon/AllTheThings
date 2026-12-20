@@ -254,7 +254,11 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						},
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
-						cost = { { "i", 197790, 1 } },	-- Roast Duck Delight
+						groups = {
+							objective(1, {	-- 0/1 Roast Duck Delight
+								cost = {{ "i", 197790, 1 }},	-- Roast Duck Delight
+							}),
+						},
 					}),
 					q(72458, {	-- Tag, You're Anxious
 						sourceQuests = { 72457 },	-- A Home-Cooked Meal

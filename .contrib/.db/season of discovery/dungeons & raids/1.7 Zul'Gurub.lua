@@ -584,10 +584,10 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				lvl = 58,
 				groups = {
 					objective(1, {	-- 0/1 Gurubashi Head Collection
-						provider = { "i", 19880 },	-- Gurubashi Head Collection
-						cost = {
-							{ "i", 19883, 1 },	-- Sacred Cord
-							{ "i", 19881, 5 },	-- Channeler's Head
+						providers = {
+							{ "i", 19880 },	-- Gurubashi Head Collection
+							{ "i", 19883 },	-- Sacred Cord
+							{ "i", 19881 },	-- Channeler's Head
 						},
 					}),
 					i(20216),	-- Belt of Preserved Heads
@@ -1903,10 +1903,10 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 						lvl = 58,
 						groups = {
 							objective(1, {	-- 0/1 Gurubashi Head Collection
-								provider = { "i", 19880 },	-- Gurubashi Head Collection
-								cost = {
-									{ "i", 19883, 1 },	-- Sacred Cord
-									{ "i", 19881, 5 },	-- Channeler's Head
+								providers = {
+									{ "i", 19880 },	-- Gurubashi Head Collection
+									{ "i", 19883 },	-- Sacred Cord
+									{ "i", 19881 },	-- Channeler's Head
 								},
 							}),
 							i(20216),	-- Belt of Preserved Heads

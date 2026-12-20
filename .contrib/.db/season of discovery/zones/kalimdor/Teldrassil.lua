@@ -647,14 +647,18 @@ maproot(KALIMDOR, TELDRASSIL, {
 				coords = {
 					{ 56.0, 57.8, TELDRASSIL },
 				},
-				cost = {
-					{ "i", 2454, 6 },	-- Elixir of Lion's Strength
-					{ "i", 5997, 2 },	-- Elixir of Minor Defense
-				},
 				requireSkill = ALCHEMY,
 				races = ALLIANCE_ONLY,
 				lvl = 4,
 				_drop = { "g" },	-- Earthroot and Mageroyal
+				groups = {
+					objective(1, {	-- 0/6 Elixir of Lion's Strength
+						cost = {{ "i", 2454, 6 }},	-- 6x Elixir of Lion's Strength
+					}),
+					objective(2, {	-- 0/2 Elixir of Minor Defense
+						cost = {{ "i", 5997, 2 }},	-- 2x Elixir of Minor Defense
+					}),
+				},
 			}),
 			q(2259, {	-- Erion Shadewhisper
 				sourceQuest = 2241,	-- The Apple Falls
@@ -797,10 +801,12 @@ maproot(KALIMDOR, TELDRASSIL, {
 			q(4161, {	-- Recipe of the Kaldorei
 				qg = 6286,	-- Zarrin
 				coord = { 57.0, 61.2, TELDRASSIL },
-				cost = { { "i", 5465, 7 } },	-- Small Spider Leg
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Small Spider Leg
+						cost = {{ "i", 5465, 7 }},	-- 7x Small Spider Leg
+					}),
 					i(5482),	-- Recipe: Kaldorei Spider Kabob (RECIPE!)
 				},
 			}),

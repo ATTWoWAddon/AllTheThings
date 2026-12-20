@@ -63,17 +63,25 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20604,	-- Dugiru <Alliance Cloth Quartermaster>
 					coord = { 63.5, 67.7, THE_EXODAR },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 					races = ALLIANCE_ONLY,
 					lvl = 40,
+					groups = {
+						objective(1, {	-- 0/60 Mageweave Cloth
+							cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+						}),
+					},
 				}),
 				q(10357, {	-- A Donation of Runecloth
 					qg = 20604,	-- Dugiru <Alliance Cloth Quartermaster>
 					coord = { 63.5, 67.7, THE_EXODAR },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 					races = ALLIANCE_ONLY,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/60 Runecloth
+							cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+						}),
+					},
 				}),
 				{	-- A Donation of Silk
 					qg = 20604,	-- Dugiru <Alliance Cloth Quartermaster>
@@ -111,10 +119,14 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 63.5, 67.7, THE_EXODAR },
 					maxReputation = { FACTION_EXODAR, EXALTED },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/20 Runecloth
+							cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+						}),
+					},
 				}),
 				q(9551, {	-- Call of Air (1/4) [The Exodar]
 					qg = 17219,	-- Sulaa <Shaman Trainer>

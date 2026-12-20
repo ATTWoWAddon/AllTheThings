@@ -278,30 +278,46 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			q(7794, {	-- A Donation of Mageweave
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coord = { 53.9, 81.7, MAP.STORMWIND_CITY },
-				cost = {{ "i", 4338, 60 }},	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7795, {	-- A Donation of Runecloth
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coord = { 53.9, 81.7, MAP.STORMWIND_CITY },
-				cost = {{ "i", 14047, 60 }},	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7793, {	-- A Donation of Silk
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coord = { 53.9, 81.7, MAP.STORMWIND_CITY },
-				cost = {{ "i", 4306, 60 }},	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7791, {	-- A Donation of Wool
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coord = { 53.9, 81.7, MAP.STORMWIND_CITY },
-				cost = {{ "i", 2592, 60 }},	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(92749, {	-- A Dynamite Plan
 				sourceQuest = 92748,	-- Explosive Consultation (1/2)
@@ -456,10 +472,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coord = { 53.9, 81.7, MAP.STORMWIND_CITY },
 				maxReputation = { FACTION_STORMWIND, EXALTED },
-				cost = {{ "i", 14047, 20 }},	-- Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(396, {	-- An Audience with the King
 				sourceQuest = 395,	-- Brotherhood's End
@@ -642,15 +662,25 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				coord = { 59.7, 33.8, MAP.STORMWIND_CITY },
 				maps = { MAP.STRATHOLME },
 				cost = {
-					{ "i", 13180, 5 },	-- Stratholme Holy Water
-					{ "i", 8836, 10 },	-- Arthas' Tears
-					{ "i", 14047, 40 },	-- Runecloth
-					{ "i", 12360, 6 },	-- Arcanite Bar
 					{ "g", 1500000 },	-- 150g
 				},
 				classes = { PALADIN },
 				races = ALLIANCE_PALADINS,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/5 Stratholme Holy Water
+						cost = {{ "i", 13180, 5 }},	-- 5x Stratholme Holy Water
+					}),
+					objective(2, {	-- 0/10 Arthas' Tears
+						cost = {{ "i", 8836, 10 }},	-- 10x Arthas' Tears
+					}),
+					objective(3, {	-- 0/40 Runecloth
+						cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+					}),
+					objective(4, {	-- 0/6 Arcanite Bar
+						cost = {{ "i", 12360, 6 }},	-- 6x Arcanite Bar
+					}),
+				},
 			}),
 			q(94821, {	-- Confounding Flash
 				altQuests = {
@@ -1606,8 +1636,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Incubus slain
-						provider = { "n", 185335 },	-- Summoned Incubus
-						cost = { { "i", 190186, 1 } },	-- Wooden Figurine
+						providers = {
+							{ "n", 185335 },	-- Summoned Incubus
+							{ "i", 190186 },	-- Wooden Figurine
+						},
 					}),
 					recipe(713),	-- Summon Incubus
 					i(22243),	-- Small Soul Pouch
@@ -1622,8 +1654,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Succubus slain
-						provider = { "n", 5677 },	-- Summoned Succubus
-						cost = { { "i", 6913, 1 } },	-- Heartswood Core
+						providers = {
+							{ "n", 5677 },	-- Summoned Succubus
+							{ "i", 6913 },	-- Heartswood Core
+						},
 					}),
 					recipe(712),	-- Summon Succubus
 					i(22243),	-- Small Soul Pouch
@@ -1638,8 +1672,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Voidwalker slain
-						provider = { "n", 5676 },	-- Summoned Voidwalker
-						cost = { { "i", 6928, 1 } },	-- Bloodstone Choker
+						providers = {
+							{ "n", 5676 },	-- Summoned Voidwalker
+							{ "i", 6928 },	-- Bloodstone Choker
+						},
 					}),
 					recipe(697),	-- Summon Voidwalker
 				},
@@ -1656,13 +1692,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				sourceQuest = 7644,	-- Blessed Arcanite Barding
 				qg = 928,	-- Lord Grayson Shadowbreaker <Paladin Trainer>
 				coord = { 48.6, 50.0, MAP.STORMWIND_CITY },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { PALADIN },
 				races = ALLIANCE_PALADINS,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(6182, {	-- The First and the Last
 				qg = 1748,	-- Highlord Bolvar Fordragon
@@ -1775,12 +1815,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 			q(2758, {	-- The Origins of Smithing
 				qg = 7798,	-- Hank the Hammer
 				coord = { 63.0, 36.4, MAP.STORMWIND_CITY },
-				cost = {{ "i", 6040, 6 }},	-- Golden Scale Bracers
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/6 Golden Scale Bracers
+						cost = {{ "i", 6040, 6 }},	-- 6x Golden Scale Bracers
+					}),
 					i(9367, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
 						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
 					}),
@@ -1855,10 +1897,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				sourceQuest = 1643,	-- The Tome of Divinity (4/10)
 				qg = 6174,	-- Stephanie Turner
 				coord = { 63.8, 72.2, MAP.STORMWIND_CITY },
-				cost = {{ "i", 2589, 10 }},	-- Linen Cloth
 				races = { HUMAN },
 				classes = { PALADIN },
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
+				},
 			}),
 			q(1780, {	-- The Tome of Divinity (6/10)
 				sourceQuest = 1644,	-- The Tome of Divinity (5/10)
@@ -2134,9 +2180,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 									tw = "考古學家的推車",
 								},
 							}) },
+							{ "i", 190308 },	-- Burning Torch
 						},
 						coord = { 26.0, 22.0, MAP.ASHENVALE },
-						cost = {{ "i", 190308, 1 }},	-- Burning Torch
 					}),
 					i(190308, {	-- 0/1 Burning Torch
 						description = "You can light the torch using a campfire. If you don't have the cooking skill (or mats), you can go to the campfire near Talen at 15,31. Once lit, toss the torch on to the Archaeologist's Cart.",

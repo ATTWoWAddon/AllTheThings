@@ -692,10 +692,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 52.2, 48.8, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						objective(1, {	-- 0/3 Plant Green Cabbage Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 79102, 3 } },	-- 3x Green Cabbage Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 79102, 3 }},	-- 3x Green Cabbage Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 						objective(2, {	-- 0/3 Harvest Green Cabbages
@@ -818,10 +816,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 52.2, 48.8, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						objective(1, {	-- 0/4 Plant Striped Melons
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 89329, 4 } },	-- 4x Striped Melon Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 89329, 4 }},	-- 4x Striped Melon Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 						objective(2, {	-- 0/4 Harvest Striped Melons
@@ -959,10 +955,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 53.2, 51.6, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						objective(1, {	-- 0/1 Plant Scallion Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 80591, 1 } },	-- 1x Scallion Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 80591, 1 }},	-- Scallion Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 						objective(2, {	-- 0/1 Harvest Ripe Scallions
@@ -1090,10 +1084,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 44.2, 34.2, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						objective(1, {	-- 0/2 Plant Juicycrunch Carrot Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 80590, 2 } },	-- 2x Juicycrunch Carrot Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 80590, 2 }},	-- 2x Juicycrunch Carrot Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 						objective(2, {	-- 0/2 Harvest Juicycrunch Carrots
@@ -1134,10 +1126,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 54.7, 47.0, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						objective(1, {	-- 0/3 Plant Witchberry Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 89326, 3 } },	-- 3x Witchberry Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 89326, 3 }},	-- 3x Witchberry Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 						objective(2, {	-- 0/3 Harvest Witchberries
@@ -1300,29 +1290,23 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			}, {
 				q(31672, {	-- A Pumpkin-y Perfume
 					objective(1, {	-- Plant Mogu Pumpkin Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80592, 1 }},	-- Mogu Pumpkin Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80592, 1 } },	-- 1x Mogu Pumpkin Seeds
 					}),
 				}),
 				q(31942, {	-- It's Melon Time
 					objective(1, {	-- Plant Striped Melon Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 89329, 1 }},	-- Striped Melon Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 89329, 1 } },	-- 1x Striped Melon Seeds
 					}),
 				}),
 				q(31673, {	-- Red Blossom Leeks, You Make the Croc-in' World Go Down
 					objective(1, {	-- Plant Red Blossom Leek Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80593, 1 }},	-- Red Blossom Leek Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80593, 1 } },	-- 1x Red Blossom Leek Seeds
 					}),
 				}),
 				q(30337, {	-- Simian Sabotage
@@ -1357,11 +1341,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31941, {	-- Squash Those Foul Odors
 					objective(1, {	-- Plant Jade Squash Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 89328, 1 }},	-- Jade Squash Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 89328, 1 } },	-- 1x Jade Squash Seeds
 					}),
 				}),
 				q(30335, {	-- Stalling the Ravage
@@ -1395,20 +1377,16 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31670, {	-- That Dangling Carrot
 					objective(1, {	-- Plant Juicycrunch Carrot Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80590, 1 }},	-- Juicycrunch Carrot Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80590, 1 } },	-- 1x Juicycrunch Carrot Seeds
 					}),
 				}),
 				q(31669, {	-- The Cabbage Test
 					objective(1, {	-- Plant Green Cabbage Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 79102, 1 }},	-- Green Cabbage Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 79102, 1 } },	-- 1x Green Cabbage Seeds
 					}),
 				}),
 				q(30336, {	-- The Kunzen Hunter-Chief
@@ -1431,38 +1409,30 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(31674, {	-- The Pink Turnip Challenge
 					objective(1, {	-- Plant Pink Turnip Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80594, 1 }},	-- Pink Turnip Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80594, 1 } },	-- 1x Pink Turnip Seeds
 					}),
 				}),
 				q(31675, {	-- The White Turnip Treatment
 					objective(1, {	-- Plant White Turnip Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80595, 1 }},	-- White Turnip Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80595, 1 } },	-- 1x White Turnip Seeds
 					}),
 				}),
 				q(31943, {	-- Which Berries? Witchberries.
 					objective(1, {	-- Plant Witchberry Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 89326, 1 }},	-- Witchberry Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 89326, 1 } },	-- 1x Witchberry Seeds
 					}),
 				}),
 				q(31671, {	-- Why Not Scallions?
 					objective(1, {	-- Plant Scallion Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80591, 1 }},	-- Scallion Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80591, 1 } },	-- 1x Scallion Seeds
 					}),
 				}),
 			})),
@@ -1479,7 +1449,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 53.0, 52.0, VALLEY_OF_THE_FOUR_WINDS },
 						{ 34.4, 46.8, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74647, 5 } },	-- 5x Valley Stir Fry
+					groups = {
+						objective(1, {	-- 0/5 Valley Stir Fry
+							cost = {{ "i", 74647, 5 }},	-- 5x Valley Stir Fry
+						}),
+					},
 				}),
 				q(30471, {	-- A Gift For Chee Chee
 					qg = 64464,	-- Andi
@@ -1520,7 +1494,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 53.0, 51.6, VALLEY_OF_THE_FOUR_WINDS },
 						{ 31.6, 58.0, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74651, 5 } },	-- 5x Shrimp Dumplings
+					groups = {
+						objective(1, {	-- 0/5 Shrimp Dumplings
+							cost = {{ "i", 74651, 5 }},	-- 5x Shrimp Dumplings
+						}),
+					},
 				}),
 				q(30474, {	-- A Gift For Ella
 					qg = 64464,	-- Andi
@@ -1561,16 +1539,22 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 48.3, 33.9, VALLEY_OF_THE_FOUR_WINDS },
 						{ 48.2, 33.8, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74654, 5 } },	-- 5x Wildfowl Roast
+					groups = {
+						objective(1, {	-- 0/5 Wildfowl Roast
+							cost = {{ "i", 74654, 5 }},	-- 5x Wildfowl Roast
+						}),
+					},
 				}),
 				q(30475, {	-- A Gift For Fung
 					qg = 64464,	-- Andi
 					coord = { 52.7, 50.4, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						objective(1, {	-- 0/1 Grilled Plainshawk Leg
-							provider = { "i", 80233 },	-- Grilled Plainshawk Leg (QI!)
+							providers = {
+								{ "i", 80233 },	-- Grilled Plainshawk Leg (QI!)
+								{ "i", 80232 },	-- Bloody Plainshawk Leg
+							},
 							coord = { 53.0, 51.4, VALLEY_OF_THE_FOUR_WINDS },
-							cost = { { "i", 80232, 1 } },	-- 1x Bloody Plainshawk Leg (QI!)
 							cr = 58712,	-- Kol Ironpaw <Master of the Grill>
 						}),
 						i(80232, {	-- Bloody Plainshawk Leg (QI!)
@@ -1599,7 +1583,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 52.8, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 						{ 41.6, 30.0, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74655, 5 } },	-- 5x Twin Fish Platter
+					groups = {
+						objective(1, {	-- 0/5 Twin Fish Platter
+							cost = {{ "i", 74655, 5 }},	-- 5x Twin Fish Platter
+						}),
+					},
 				}),
 				q(30473, {	-- A Gift For Fish
 					qg = 64464,	-- Andi
@@ -1635,7 +1623,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			}, {
 				q(30390, {	-- A Dish for Gina
 					description = "This quest becomes available when you have the food in your inventory.",
-					cost = { { "i", 74644, 5 } },	-- 5x Swirling Mist Soup
+					groups = {
+						objective(1, {	-- 0/5 Swirling Mist Soup
+							cost = {{ "i", 74644, 5 }},	-- 5x Swirling Mist Soup
+						}),
+					},
 				}),
 				q(30479, {	-- A Gift For Gina
 					qg = 64464,	-- Andi
@@ -1690,7 +1682,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 53.0, 51.7, VALLEY_OF_THE_FOUR_WINDS },
 						{ 44.6, 34.0, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74642, 5 } },	-- 5x Charbroiled Tiger Steak
+					groups = {
+						objective(1, {	-- 0/5 Charbroiled Tiger Steak
+							cost = {{ "i", 74642, 5 }},	-- 5x Charbroiled Tiger Steak
+						}),
+					},
 				}),
 				q(30477, {	-- A Gift For Haohan
 					qg = 64464,	-- Andi
@@ -1719,19 +1715,23 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			}, {
 				q(30439, {	-- A Dish for Jogu
 					description = "This quest becomes available when you have the food in your inventory.",
-					cost = { { "i", 74643, 5 } },	-- 5x Sauteed Carrots
+					groups = {
+						objective(1, {	-- 0/5 Sauteed Carrots
+							cost = {{ "i", 74643, 5 }},	-- 5x Sauteed Carrots
+						}),
+					},
 				}),
 				q(30478, {	-- A Gift For Jogu
 					qg = 64464,	-- Andi
 					coord = { 52.7, 50.4, VALLEY_OF_THE_FOUR_WINDS },
 					groups = {
 						objective(1, {	-- 0/1 Apple-Berry Hooch
-							provider = { "i", 80236 },	-- Apple-Berry Hooch (QI!)
-							coord = { 53.0, 52.0, VALLEY_OF_THE_FOUR_WINDS },
-							cost = {
-								{ "i", 80234, 8 },	-- 8x Yoon's Apple
-								{ "i", 80235, 50 },	-- 50x Yoon's Craneberry
+							providers = {
+								{ "i", 80236 },	-- Apple-Berry Hooch (QI!)
+								{ "i", 80234 },	-- Yoon's Apple
+								{ "i", 80235 },	-- Yoon's Craneberry
 							},
+							coord = { 53.0, 52.0, VALLEY_OF_THE_FOUR_WINDS },
 							cr = 58717,	-- Bobo Ironpaw <Master of the Brew>
 						}),
 						o(211020, {	-- Yoon's Apples
@@ -1767,7 +1767,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 53.1, 51.9, VALLEY_OF_THE_FOUR_WINDS },
 						{ 31.0, 53.0, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74649, 5 } },	-- 5x Braised Turtle
+					groups = {
+						objective(1, {	-- 0/5 Braised Turtle
+							cost = {{ "i", 74649, 5 }},	-- 5x Braised Turtle
+						}),
+					},
 				}),
 				q(30476, {	-- A Gift For Old Hillpaw
 					qg = 64464,	-- Andi
@@ -1803,7 +1807,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 53.1, 52.0, VALLEY_OF_THE_FOUR_WINDS },
 						{ 29.6, 30.6, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74645, 5 } },	-- 5x Eternal Blossom Fish
+					groups = {
+						objective(1, {	-- 0/5 Eternal Blossom Fish
+							cost = {{ "i", 74645, 5 }},	-- 5x Eternal Blossom Fish
+						}),
+					},
 				}),
 				q(30472, {	-- A Gift For Sho
 					qg = 64464,	-- Andi
@@ -1846,7 +1854,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						{ 53.0, 51.8, VALLEY_OF_THE_FOUR_WINDS },
 						{ 45.0, 33.8, VALLEY_OF_THE_FOUR_WINDS },
 					},
-					cost = { { "i", 74652, 5 } },	-- 5x Fire Spirit Salmon
+					groups = {
+						objective(1, {	-- 0/5 Fire Spirit Salmon
+							cost = {{ "i", 74652, 5 }},	-- 5x Fire Spirit Salmon
+						}),
+					},
 				}),
 				q(30470, {	-- A Gift For Tina
 					qg = 64464,	-- Andi
@@ -1920,10 +1932,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Plant Red Blossom Leek Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 80593, 8 } },	-- 8x Red Blossom Leek Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 80593, 8 }},	-- 8x Red Blossom Leek Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 					},
@@ -1955,10 +1965,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Plant Juicycrunch Carrot Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 80590, 8 } },	-- 8x Juicycrunch Carrot Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 80590, 8 }},	-- 8x Juicycrunch Carrot Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 					},
@@ -1988,11 +1996,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(32647, {	-- Work Order: Golden Lotus I
 					objective(1, {	-- 0/8 Plant White Turnip Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80595, 8 }},	-- 8x White Turnip Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80595, 8 } },	-- 8x White Turnip Seeds
 					}),
 				}),
 				q(32648, {	-- Work Order: Golden Lotus II
@@ -2021,10 +2027,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Plant Witchberry Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 89326, 8 } },	-- 8x Witchberry Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 89326, 8 }},	-- 8x Witchberry Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 					},
@@ -2054,11 +2058,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(32649, {	-- Work Order: Shado-Pan I
 					objective(1, {	-- 0/8 Plant Green Cabbage Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 79102, 8 }},	-- 8x Green Cabbage Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 79102, 8 } },	-- 8x Green Cabbage Seeds
 					}),
 				}),
 				q(32650, {	-- Work Order: Shado-Pan II
@@ -2086,10 +2088,8 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Plant Scallion Seeds
-							providers = {
-								{ "n", 59990 },	-- Tilled Soil
-							},
-							cost = { { "i", 80591, 8 } },	-- 8x Scallion Seeds
+							provider = { "n", 59990 },	-- Tilled Soil
+							cost = {{ "i", 80591, 8 }},	-- 8x Scallion Seeds
 							coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
 						}),
 					},
@@ -2118,12 +2118,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(32653, {	-- Work Order: The August Celestials I
 					objective(1, {	-- 0/8 Plant Striped Melon Seeds
-						providers = {
-							{ "i", 89329 },	-- Striped Melon Seeds
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 89329, 8 }},	-- 8x Striped Melon Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 89329, 8 } },	-- 8x Striped Melon Seeds
 					}),
 				}),
 				q(32657, {	-- Work Order: The August Celestials II
@@ -2149,11 +2146,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				}),
 				q(32658, {	-- Work Order: The Klaxxi I
 					objective(1, {	-- 0/8 Plant Mogu Pumpkin Seeds
-						providers = {
-							{ "n", 59990 },	-- Tilled Soil
-						},
+						provider = { "n", 59990 },	-- Tilled Soil
+						cost = {{ "i", 80592, 8 }},	-- 8x Mogu Pumpkin Seeds
 						coord = { 52.0, 48.6, VALLEY_OF_THE_FOUR_WINDS },
-						cost = { { "i", 80592, 8 } },	-- 8x Mogu Pumpkin Seeds
 					}),
 				}),
 				q(32659, {	-- Work Order: The Klaxxi II
@@ -2188,24 +2183,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30400, {	-- A Blue Feather for Chee Chee
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30399, {	-- A Jade Cat for Chee Chee
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30398, {	-- A Lovely Apple for Chee Chee
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30401, {	-- A Marsh Lily for Chee Chee
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30397, {	-- A Ruby Shard for Chee Chee
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Ella
@@ -2219,27 +2234,45 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30382, {	-- A Blue Feather for Ella
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
-					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
-				}),
-				q(30381, {	-- A Jade Cat for Ella
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
-					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
-				}),
-				q(30189, {	-- A Lovely Apple for Ella
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
 					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
+				}),
+				q(30381, {	-- A Jade Cat for Ella
+					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
+				}),
+				q(30189, {	-- A Lovely Apple for Ella
+					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
 						i(79320),	-- Half a Lovely Apple
 					},
 				}),
 				q(30383, {	-- A Marsh Lily for Ella
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30160, {	-- A Ruby Shard for Ella
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Farmer Fung
@@ -2253,24 +2286,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30419, {	-- A Blue Feather for Farmer Fung
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30418, {	-- A Jade Cat for Farmer Fung
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30417, {	-- A Lovely Apple for Farmer Fung
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30420, {	-- A Marsh Lily for Farmer Fung
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30416, {	-- A Ruby Shard for Farmer Fung
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Fish Fellreed
@@ -2284,24 +2337,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30425, {	-- A Blue Feather for Fish
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30424, {	-- A Jade Cat for Fish
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30423, {	-- A Lovely Apple for Fish
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30426, {	-- A Marsh Lily for Fish
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30422, {	-- A Ruby Shard for Fish
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Gina Mudclaw
@@ -2312,24 +2385,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30388, {	-- A Blue Feather for Gina
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30387, {	-- A Jade Cat for Gina
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30380, {	-- A Lovely Apple for Gina
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30389, {	-- A Marsh Lily for Gina
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30379, {	-- A Ruby Shard for Gina
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Haohan Mudclaw
@@ -2343,24 +2436,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30412, {	-- A Blue Feather for Haohan
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30411, {	-- A Jade Cat for Haohan
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30410, {	-- A Lovely Apple for Haohan
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30413, {	-- A Marsh Lily for Haohan
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30409, {	-- A Ruby Shard for Haohan
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Jogu the Drunk
@@ -2371,24 +2484,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30437, {	-- A Blue Feather for Jogu
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30436, {	-- A Jade Cat for Jogu
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30435, {	-- A Lovely Apple for Jogu
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30438, {	-- A Marsh Lily for Jogu
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30434, {	-- A Ruby Shard for Jogu
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Old Hillpaw
@@ -2402,24 +2535,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30394, {	-- A Blue Feather for Old Hillpaw
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30393, {	-- A Jade Cat for Old Hillpaw
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30392, {	-- A Lovely Apple for Old Hillpaw
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30395, {	-- A Marsh Lily for Old Hillpaw
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30391, {	-- A Ruby Shard for Old Hillpaw
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Sho
@@ -2433,24 +2586,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30406, {	-- A Blue Feather for Sho
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30405, {	-- A Jade Cat for Sho
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30404, {	-- A Lovely Apple for Sho
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30407, {	-- A Marsh Lily for Sho
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30403, {	-- A Ruby Shard for Sho
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({	-- Tillers Repeatable Quests: Tina Mudclaw
@@ -2464,24 +2637,44 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				repeatable = true,
 			}, {
 				q(30431, {	-- A Blue Feather for Tina
-					cost = { { "i", 79265, 1 } },	-- 1x Blue Feather
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Blue Feather
+							cost = {{ "i", 79265, 1 }},	-- Blue Feather
+						}),
+					},
 				}),
 				q(30430, {	-- A Jade Cat for Tina
-					cost = { { "i", 79266, 1 } },	-- 1x Jade Cat
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Jade Cat
+							cost = {{ "i", 79266, 1 }},	-- Jade Cat
+						}),
+					},
 				}),
 				q(30429, {	-- A Lovely Apple for Tina
-					cost = { { "i", 79267, 1 } },	-- 1x Lovely Apple
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Lovely Apple
+							cost = {{ "i", 79267, 1 }},	-- Lovely Apple
+						}),
+					},
 				}),
 				q(30432, {	-- A Marsh Lily for Tina
-					cost = { { "i", 79268, 1 } },	-- 1x Marsh Lily
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(540),
+					groups = {
+						objective(1, {	-- 0/1 Marsh Lily
+							cost = {{ "i", 79268, 1 }},	-- Marsh Lily
+						}),
+					},
 				}),
 				q(30428, {	-- A Ruby Shard for Tina
-					cost = { { "i", 79264, 1 } },	-- 1x Ruby Shard
 					OnUpdate = FUNCTION_TEMPLATES.GenerateOnUpdateForRepeatableQuestBuddyReputationWithCost(900),
+					groups = {
+						objective(1, {	-- 0/1 Ruby Shard
+							cost = {{ "i", 79264, 1 }},	-- Ruby Shard
+						}),
+					},
 				}),
 			})),
 			n(TREASURES, {

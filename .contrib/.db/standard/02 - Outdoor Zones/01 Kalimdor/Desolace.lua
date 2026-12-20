@@ -447,9 +447,9 @@ maproot(KALIMDOR, DESOLACE, {
 						providers = {
 							{ "i",  15803 },	-- Book of the Ancients
 							{ "o", 177673 },	-- Serpent Statue
+							{ "i", 15766 },	-- Gem of the Serpent
 						},
 						coord = { 28.2, 6.4, DESOLACE },
-						cost = { { "i", 15766, 1 } },	-- Gem of the Serpent
 						cr = 12369,	-- Lord Kragaru
 					}),
 					i(16791),	-- Silkstream Cuffs
@@ -998,9 +998,11 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = lvlsquish(34, 34, 10),
 				groups = {
 					objective(1, {	-- 0/8 Ghost-o-plasm
-						provider = { "i", 15849 },	-- Ghost-o-plasm
+						providers = {
+							{ "i", 15849 },	-- Ghost-o-plasm
+							{ "i", 15848 },	-- Crate of Ghost Magnets
+						},
 						coord = { 65.0, 91.0, DESOLACE },
-						cost = { { "i", 15848, 1 } },	-- Crate of Ghost Magnets
 						cr = 11560,	-- Magrami Spectre
 					}),
 					i(15864),	-- Condor Bracers
@@ -1030,8 +1032,12 @@ maproot(KALIMDOR, DESOLACE, {
 				coord = { 74.8, 68.0, DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4392, 1 } },	-- Advanced Target Dummy
 				lvl = 30,
+				groups = {
+					objective(1, {	-- 0/1 Advanced Target Dummy
+						cost = {{ "i", 4392, 1 }},	-- Advanced Target Dummy
+					}),
+				},
 			}),
 			q(14260, {	-- Going Deep
 				sourceQuest = 14257,	-- Slitherblade Slaughter
@@ -1230,8 +1236,10 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),
@@ -1248,8 +1256,10 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),

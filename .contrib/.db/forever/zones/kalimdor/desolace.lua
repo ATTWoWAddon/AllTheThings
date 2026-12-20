@@ -318,9 +318,9 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 						providers = {
 							{ "i",  15803 },	-- Book of the Ancients
 							{ "o", 177673 },	-- Serpent Statue
+							{ "i", 15766 },	-- Gem of the Serpent
 						},
 						coord = { 28.2, 6.4, MAP.DESOLACE },
-						cost = { { "i", 15766, 1 } },	-- Gem of the Serpent
 						cr = 12369,	-- Lord Kragaru
 					}),
 					i(16791),	-- Silkstream Cuffs
@@ -451,7 +451,6 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			q(5386, {	-- Catch of the Day
 				qg = 11259,	-- Nataka Longhorn
 				coord = { 55.4, 55.8, MAP.DESOLACE },
-				cost = { { "i", 13546, 2 } },	-- Bloodbelly Fish
 				races = HORDE_ONLY,
 				lvl = 32,
 				sym = {{ "select", "itemID",
@@ -459,6 +458,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					4304,	-- Thick Leather
 					4338,	-- Mageweave Cloth
 				}},
+				groups = {
+					objective(1, {	-- 0/2 Bloodbelly Fish
+						cost = {{ "i", 13546, 2 }},	-- 2x Bloodbelly Fish
+					}),
+				},
 			}),
 			q(1387, {	-- Centaur Bounty [A]
 				qg = 5752,	-- Corporal Melkins
@@ -629,9 +633,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 34,
 				groups = {
 					objective(1, {	-- 0/8 Ghost-o-plasm
-						provider = { "i", 15849 },	-- Ghost-o-plasm
+						providers = {
+							{ "i", 15849 },	-- Ghost-o-plasm
+							{ "i", 15848 },	-- Crate of Ghost Magnets
+						},
 						coord = { 65.0, 91.0, MAP.DESOLACE },
-						cost = { { "i", 15848, 1 } },	-- Crate of Ghost Magnets
 						cr = 11560,	-- Magrami Spectre
 					}),
 					i(15864),	-- Condor Bracers
@@ -659,9 +665,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 5398,	-- Warug
 				coord = { 74.8, 68.0, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
-				cost = { { "i", 4392, 1 } },	-- Advanced Target Dummy
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Advanced Target Dummy
+						cost = {{ "i", 4392, 1 }},	-- Advanced Target Dummy
+					}),
 					i(269901, {	-- Schematic: Centaur Banner Deployment Device (RECIPE!)
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -764,8 +772,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, MAP.DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),
@@ -782,8 +792,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, MAP.DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),
@@ -801,8 +813,8 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 						providers = {
 							{ "i", 6077 },	-- Maraudine Key Fragment
 							{ "o", 138497 },	-- Mouthpiece Mount
+							{ "i", 6074 },	-- War Horn Mouthpiece
 						},
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
 						coords = {
 							{ 29.6, 50.6, MAP.DESOLACE },
 							{ 29.7, 53.4, MAP.DESOLACE },

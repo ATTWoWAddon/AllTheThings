@@ -1437,11 +1437,13 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				qg = 1950,	-- Rane Yorick
 				coord = { 53.4, 13.4, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3164, 6 } },	-- Discolored Worg Heart
 				races = HORDE_ONLY,
 				lvl = 10,
 				sym = {{ "select", "itemID", 4596 }},	-- Discolored Healing Potion
 				groups = {
+					objective(1, {	-- 0/6 Discolored Worg Heart
+						cost = {{ "i", 3164, 6 }},	-- 6x Discolored Worg Heart
+					}),
 					i(4597, {	-- Recipe: Discolored Healing Potion (RECIPE!)
 						description = "This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde Alchemists.",
 					}),

@@ -30,16 +30,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 186448 },	-- Elder Poa
 						coord = { 12.4, 49.3, THE_AZURE_SPAN },
 						maxReputation = { FACTION_ISKAARA_TUSKARR, 30 },
-						cost = { { "i", 200071, 1 } },	-- 1x Sacred Tuskarr Totem
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Sacred Tuskarr Totem
+								cost = {{ "i", 200071, 1 }},	-- Sacred Tuskarr Totem
+							}),
+						},
 					}),
 					q(70927, {	-- More Stolen Totems
 						sourceQuests = { 70936 },	-- Stolen Tuskarr Totems
 						provider = { "n", 186448 },	-- Elder Poa
 						coord = { 12.4, 49.3, THE_AZURE_SPAN },
 						maxReputation = { FACTION_ISKAARA_TUSKARR, 30 },
-						cost = { { "i", 200071, 5 } },	-- 5x Sacred Tuskarr Totem
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Sacred Tuskarr Totem
+								cost = {{ "i", 200071, 5 }},	-- 5x Sacred Tuskarr Totem
+							}),
+						},
 					}),
 					------ BoA Sacred Tuskarr Totem ------
 					q(71040, {	-- Stolen Totems
@@ -47,16 +55,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 186448 },	-- Elder Poa
 						coord = { 12.4, 49.3, THE_AZURE_SPAN },
 						maxReputation = { FACTION_ISKAARA_TUSKARR, 30 },
-						cost = { { "i", 200449, 1 } },	-- 1x Sacred Tuskarr Totem
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Sacred Tuskarr Totem
+								cost = {{ "i", 200449, 1 }},	-- Sacred Tuskarr Totem
+							}),
+						},
 					}),
 					q(71041, {	-- More Stolen Totems
 						sourceQuests = { 70936 },	-- Stolen Tuskarr Totems
 						provider = { "n", 186448 },	-- Elder Poa
 						coord = { 12.4, 49.3, THE_AZURE_SPAN },
 						maxReputation = { FACTION_ISKAARA_TUSKARR, 30 },
-						cost = { { "i", 200449, 5 } },	-- 5x Sacred Tuskarr Totem
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Sacred Tuskarr Totem
+								cost = {{ "i", 200449, 5 }},	-- 5x Sacred Tuskarr Totem
+							}),
+						},
 					}),
 				}, {	-- RENOWN 3 --
 					q(70938, {	-- Community Feasts

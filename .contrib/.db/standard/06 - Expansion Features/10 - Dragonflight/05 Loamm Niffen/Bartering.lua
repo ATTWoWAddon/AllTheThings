@@ -53,56 +53,96 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {
 					q(75286, {	-- Blacksmith's Back
 						altQuests = { 75288, 75304, 75289, 75309, 75351, 75301, 75307, 75308 },
-						cost = { { "i", 191304, 10 } },	-- 10x Sturdy Expedition Shovel
+						groups = {
+							objective(1, {	-- 0/10 Sturdy Expedition Shovel
+								cost = {{ "i", 191304, 10 }},	-- 10x Sturdy Expedition Shovel
+							}),
+						},
 					}),
 					q(75288, {	-- Enchanted Tales with Topuiz
 						altQuests = { 75286, 75304, 75289, 75309, 75351, 75301, 75307, 75308 },
-						cost = {
-							{ "i", 200034, 5 },	-- 5x Enchant Cloak - Writ of Avoidance+++
-							{ "i", 200035, 5 },	-- 5x Enchant Cloak - Writ of Leech+++
-							{ "i", 200036, 5 },	-- 5x Enchant Cloak - Writ of Speed+++
+						groups = {
+							objective(1, {	-- 0/5 Enchant Cloak - Writ of Leech+++
+								cost = {{ "i", 200035, 5 }},	-- 5x Enchant Cloak - Writ of Leech+++
+							}),
+							objective(2, {	-- 0/5 Enchant Cloak - Writ of Speed+++
+								cost = {{ "i", 200036, 5 }},	-- 5x Enchant Cloak - Writ of Speed+++
+							}),
+							objective(3, {	-- 0/5 Enchant Cloak - Writ of Avoidance+++
+								cost = {{ "i", 200034, 5 }},	-- 5x Enchant Cloak - Writ of Avoidance+++
+							}),
 						},
 					}),
 					q(75304, {	-- I Need... a Tailor
 						altQuests = { 75286, 75288, 75289, 75309, 75351, 75301, 75307, 75308 },
-						cost = { { "i", 193930, 75 } },	-- 75x Vibrant Wildercloth Bolt++
+						groups = {
+							objective(1, {	-- 0/75 Vibrant Wildercloth Bolt++
+								cost = {{ "i", 193930, 75 }},	-- 75x Vibrant Wildercloth Bolt++
+							}),
+						},
 					}),
 					q(75289, {	-- Ink Master
 						altQuests = { 75286, 75288, 75304, 75309, 75351, 75301, 75307, 75308 },
-						cost = {
-							{ "i", 198423, 30 },	-- 30x Shimmering Pigment+++
-							{ "i", 194767, 15 },	-- 15x Chilled Rune++
+						groups = {
+							objective(1, {	-- 0/30 Shimmering Pigment+++
+								cost = {{ "i", 198423, 30 }},	-- 30x Shimmering Pigment+++
+							}),
+							objective(2, {	-- 0/15 Chilled Rune++
+								cost = {{ "i", 194767, 15 }},	-- 15x Chilled Rune++
+							}),
 						},
 					}),
 					q(75309, {	-- If a Gem Isn't Pretty
 						altQuests = { 75286, 75288, 75304, 75289, 75351, 75301, 75307, 75308 },
-						cost = {
-							{ "i", 192855, 5 },	-- 5x Alexstraszite+++
-							{ "i", 193370, 50 },	-- 50x Silken Gemdust+++
-							{ "i", 192861, 5 },	-- 5x Ysemerald+++
+						groups = {
+							objective(1, {	-- 0/50 Silken Gemdust+++
+								cost = {{ "i", 193370, 50 }},	-- 50x Silken Gemdust+++
+							}),
+							objective(2, {	-- 0/5 Alexstraszite+++
+								cost = {{ "i", 192855, 5 }},	-- 5x Alexstraszite+++
+							}),
+							objective(3, {	-- 0/5 Ysemerald+++
+								cost = {{ "i", 192861, 5 }},	-- 5x Ysemerald+++
+							}),
 						},
 					}),
 					q(75351, {	-- Keep a Leather Eye Open
 						altQuests = { 75286, 75288, 75304, 75289, 75309, 75301, 75307, 75308 },
-						cost = { { "i", 193470, 10 } },	-- 10x Feral Hide Drums
+						groups = {
+							objective(1, {	-- 0/10 Feral Hide Drums
+								cost = {{ "i", 193470, 10 }},	-- 10x Feral Hide Drums
+							}),
+						},
 					}),
 					q(75301, {	-- Mistie's Mix Magic
 						altQuests = { 75286, 75288, 75304, 75289, 75309, 75351, 75307, 75308 },
-						cost = {
-							{ "i", 191386, 50 },	-- 50x Aerated Mana Potion+++
-							{ "i", 191497, 15 },	-- 15x Omnium Draconis++
+						groups = {
+							objective(1, {	-- 0/50 Aerated Mana Potion+++
+								cost = {{ "i", 191386, 50 }},	-- 50x Aerated Mana Potion+++
+							}),
+							objective(2, {	-- 0/15 Omnium Draconis++
+								cost = {{ "i", 191497, 15 }},	-- 15x Omnium Draconis++
+							}),
 						},
 					}),
 					q(75307, {	-- Road to Season City
 						altQuests = { 75286, 75288, 75304, 75289, 75309, 75351, 75301, 75308 },
-						cost = {
-							{ "i", 197793, 40 },	-- 40x Yusa's Hearty Stew
-							{ "i", 197794, 5 },	-- 5x Grand Banquet of the Kalu'ak
+						groups = {
+							objective(1, {	-- 0/40 Yusa's Hearty Stew
+								cost = {{ "i", 197793, 40 }},	-- 40x Yusa's Hearty Stew
+							}),
+							objective(2, {	-- 0/5 Grand Banquet of the Kalu'ak
+								cost = {{ "i", 197794, 5 }},	-- 5x Grand Banquet of the Kalu'ak
+							}),
 						},
 					}),
 					q(75308, {	-- Scrybbil Engineering
 						altQuests = { 75286, 75288, 75304, 75289, 75309, 75351, 75301, 75307 },
-						cost = { { "i", 198225, 2 } },	-- 2x Draconium Fisherfriend
+						groups = {
+							objective(1, {	-- 0/2 Draconium Fisherfriend
+								cost = {{ "i", 198225, 2 }},	-- 2x Draconium Fisherfriend
+							}),
+						},
 					}),
 				})),
 				n(REWARDS, {

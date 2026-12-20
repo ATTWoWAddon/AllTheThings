@@ -968,13 +968,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 177289 },	-- Scourge Cauldron
 				coord = { 46.2, 52.0, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(9444, {	-- Defiling Uther's Tomb
 				sourceQuest = 9443,	-- The So-Called Mark of the Lightbringer
@@ -1033,13 +1039,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 176361 },	-- Scourge Cauldron
 				coord = { 37.2, 56.9, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13357, 6 },	-- Osseous Agitator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/6 Osseous Agitator
+						cost = {{ "i", 13357, 6 }},	-- 6x Osseous Agitator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(26933, {	-- Foes Before Hoes
 				sourceQuest = 26931,	-- Foxes and Hounds
@@ -1087,13 +1099,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 176392 },	-- Scourge Cauldron
 				coord = { 62.5, 58.6, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13354, 4 },	-- Ectoplasmic Resonator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/4 Ectoplasmic Resonator
+						cost = {{ "i", 13354, 4 }},	-- 4x Ectoplasmic Resonator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(27053, {	-- Gahrron's Withering Cauldron
 				sourceQuests = {
@@ -1460,10 +1478,14 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				coord = { 83.2, 71.2, TIRISFAL_GLADES },
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				maps = { UNDERCITY },
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				classes = { PALADIN },
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- 20x Minion's Scourgestone
+					}),
+				},
 			}),
 			q(27011, {	-- Redpine Thievery
 				sourceQuest = 27013,	-- Too Close for Comfort
@@ -2292,10 +2314,10 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Good Luck Charm
-						provider = { "i", 12723 },	-- Good Luck Charm
-						cost = {
-							{ "i", 12721, 1 },	-- Good Luck Half-Charm
-							{ "i", 12722, 1 },	-- Good Luck Other-Half-Charm
+						providers = {
+							{ "i", 12723 },	-- Good Luck Charm
+							{ "i", 12721 },	-- Good Luck Half-Charm
+							{ "i", 12722 },	-- Good Luck Other-Half-Charm
 						},
 					}),
 					i(13473),	-- Felstone Good Luck Charm
@@ -2521,13 +2543,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 176393 },	-- Scourge Cauldron
 				coord = { 53.0, 65.7, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(26953, {	-- Zen'Kiki, the Druid
 				qg = 44456,	-- Adrine Towhide

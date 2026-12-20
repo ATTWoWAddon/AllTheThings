@@ -86,7 +86,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 					{ 66.9, 12.7, THE_AZURE_SPAN },
 				},
 				minReputation = { FACTION_WINTERPELT_FURBOLG, UNFRIENDLY+2050 },
-				cost = { { "i", 202017, 5 } },	-- 5x Liberated Furbolg Artifacts
+				groups = {
+					objective(1, {	-- 0/5 Liberated Furbolg Artifacts
+						cost = {{ "i", 202017, 5 }},	-- 5x Liberated Furbolg Artifacts
+					}),
+				},
 			}),
 			q(72586, {	-- Additional Academic Acquisitions
 				sourceQuests = {
@@ -96,9 +100,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				minReputation = { FACTION_WINTERPELT_FURBOLG, UNFRIENDLY+2050 },
 				maxReputation = { FACTION_WINTERPELT_FURBOLG, EXALTED },
-				cost = { { "i", 202017, 5 } },	-- 5x Liberated Furbolg Artifacts
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Liberated Furbolg Artifacts
+						cost = {{ "i", 202017, 5 }},	-- 5x Liberated Furbolg Artifacts
+					}),
 					spell(403661),	-- Knowledge: Winterpelt
 				}
 			}),
@@ -110,9 +116,11 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 				coord = { 66.9, 12.7, THE_AZURE_SPAN },
 				minReputation = { FACTION_WINTERPELT_FURBOLG, UNFRIENDLY+2050 },
 				maxReputation = { FACTION_WINTERPELT_FURBOLG, EXALTED },
-				cost = { { "i", 202018, 1 } },	-- 1x Intact Scribe Stick
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Intact Scribe Stick
+						cost = {{ "i", 202018, 1 }},	-- Intact Scribe Stick
+					}),
 					spell(403661),	-- Knowledge: Winterpelt
 				}
 			}),

@@ -844,8 +844,8 @@ maproot(KALIMDOR, MULGORE, {
 						providers = {
 							{ "i", 4703 },	-- Broken Tools
 							{ "o", 1685 },	-- Forge
+							{ "i", 4702 },	-- Prospector's Pick
 						},
-						cost = { { "i", 4702, 5 } },	-- Prospector's Pick
 						coord = { 34.0, 46.0, MULGORE },
 						crs = {
 							2990,	-- Bael'dun Appraiser
@@ -1045,11 +1045,15 @@ maproot(KALIMDOR, MULGORE, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 15292, 1 } },	-- Green Kodo (MOUNT!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18794, 18795, 18793 } },
+				groups = {
+					objective(1, {	-- 0/1 Green Kodo (MOUNT!)
+						cost = {{ "i", 15292, 1 }},	-- Green Kodo (MOUNT!)
+					}),
+				},
 			}),
 			q(7662, {	-- New Kodo - Teal
 				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
@@ -1062,11 +1066,15 @@ maproot(KALIMDOR, MULGORE, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 15293, 1 } },	-- Teal Kodo (MOUNT!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18794, 18795, 18793 } },
+				groups = {
+					objective(1, {	-- 0/1 Teal Kodo (MOUNT!)
+						cost = {{ "i", 15293, 1 }},	-- Teal Kodo (MOUNT!)
+					}),
+				},
 			}),
 			q(20440, {	-- Poison Water
 				qg = 2948,	-- Mull Thunderhorn

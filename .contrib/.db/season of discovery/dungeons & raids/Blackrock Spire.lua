@@ -253,10 +253,8 @@ instanceroot(229, {	-- Blackrock Spire
 						providers = {
 							{ "i",  12241 },	-- Collected Dragon Egg
 							{ "o", 175124 },	-- Rookery Egg
-						},
-						cost = {
-							{ "i", 12144, 1 },	-- Eggscilloscope
-							{ "i", 12287, 1 },	-- Collectronic Module
+							{ "i", 12144 },	-- Eggscilloscope
+							{ "i", 12287 },	-- Collectronic Module
 						},
 					}),
 				},
@@ -420,9 +418,11 @@ instanceroot(229, {	-- Blackrock Spire
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Caged Worg Pup
-						provider = { "i", 12263 },	-- Caged Worg Pup
+						providers = {
+							{ "i", 12263 },	-- Caged Worg Pup
+							{ "i", 12262 },	-- Empty Worg Pup Cage
+						},
 						description = "Can be pulled outside of the room without engaging the boss.",
-						cost = { { "i", 12262, 1 } },	-- Empty Worg Pup Cage
 						cr = 10221,	-- Bloodaxe Worg Pup
 					}),
 					i(12264),	-- Worg Pup (PET!)
@@ -583,10 +583,10 @@ instanceroot(229, {	-- Blackrock Spire
 				lvl = 57,
 				groups = {
 					objective(1, {	-- 0/1 Forged Seal of Ascension
-						provider = { "i", 12324 },	-- Forged Seal of Ascension
-						cost = {
-							{ "i", 12323, 1 },	-- Unforged Seal of Ascension
-							{ "i", 12300, 1 },	-- Orb of Draconic Energy
+						providers = {
+							{ "i", 12324 },	-- Forged Seal of Ascension
+							{ "i", 12323 },	-- Unforged Seal of Ascension
+							{ "i", 12300 },	-- Orb of Draconic Energy
 						},
 						cr = 10321,	-- Emberstrife
 					}),
@@ -644,8 +644,10 @@ instanceroot(229, {	-- Blackrock Spire
 				sym = {{ "select", "itemID", 9224 }},	-- Elixir of Demonslaying
 				groups = {
 					objective(1, {	-- 0/1 Soul Stained Pike
-						provider = { "i", 12847 },	-- Soul Stained Pike
-						cost = { { "i", 12848, 1 } },	-- Blood Stained Pike
+						providers = {
+							{ "i", 12847 },	-- Soul Stained Pike
+							{ "i", 12848 },	-- Blood Stained Pike
+						},
 						cr = 10899,	-- Goraluk Anvilcrack
 					}),
 					objective(2, {	-- 0/1 Unforged Rune Covered Breastplate

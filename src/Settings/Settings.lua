@@ -335,6 +335,7 @@ local GeneralSettingsBase = {
 		["Show:Bounties"] = true,
 		["Show:OnlyActiveEvents"] = true,
 		["Show:PetBattles"] = true,
+		["Show:PreCollectibleObjectives"] = true,
 		["Show:Skyriding"] = true,
 		["Show:UnavailablePersonalLoot"] = true,
 		["Hide:PvP"] = false,

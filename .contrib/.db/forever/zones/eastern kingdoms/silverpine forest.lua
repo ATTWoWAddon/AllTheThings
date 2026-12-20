@@ -806,8 +806,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Tortured Soul slain
-						cost = {{ "i", 210713, 1 }},	-- Tortured Soul (PQI!)
-						provider = { "n", 212753 },	-- Tortured Soul
+						providers = {
+							{ "n", 212753 },	-- Tortured Soul
+							{ "i", 210713 },	-- Tortured Soul
+						},
 						coord = { 58.0, 69.8, MAP.SILVERPINE_FOREST },
 					}),
 					i(281673),	-- Loop of Sacrifice

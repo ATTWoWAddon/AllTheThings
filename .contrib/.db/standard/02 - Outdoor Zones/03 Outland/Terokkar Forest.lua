@@ -304,11 +304,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					timeline = { ADDED_2_1_0 },
 					groups = {
 						objective(1, {	-- 0/1 Adversarial Bloodlines
-							provider = { "i", 32742 },	-- Adversarial Bloodlines
+							providers = {
+								{ "i", 32742 },	-- Adversarial Bloodlines
+								{ "i", 32741 },	-- Shabby Arakkoa Disguise
+							},
 							coord = { 67.0, 79.6, TEROKKAR_FOREST },
 							cr = 23363,	-- Sahaak <Keeper of Scrolls>
 							cost = {
-								{ "i", 32741, 1 },	-- Shabby Arakkoa Disguise
 								{ "g", 30000 },	-- 3g
 							},
 						}),

@@ -165,8 +165,12 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				sourceQuest = 4243,	-- Chasing A-Me 01 (1/3)
 				qg = 9623,	-- A-Me 01
 				coord = { 67.6, 16.8, UNGORO_CRATER },
-				cost = { { "i", 10561, 1 } },	-- Mithril Casing
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/1 Mithril Casing
+						cost = {{ "i", 10561, 1 }},	-- Mithril Casing
+					}),
+				},
 			}),
 			q(4245, {	-- Chasing A-Me 01 (3/3)
 				sourceQuest = 4244,	-- Chasing A-Me 01 (2/3)
@@ -178,13 +182,15 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				sourceQuest = 4321,	-- Making Sense of It
 				provider = { "o", 164955 },	-- Northern Crystal Pylon
 				coord = { 56.6, 12.5, UNGORO_CRATER },
-				cost = {
-					{ "i", 11186, 10 },	-- Red Power Crystal
-					{ "i", 11188, 10 },	-- Yellow Power Crystal
-				},
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Red Power Crystal
+						cost = {{ "i", 11186, 10 }},	-- 10x Red Power Crystal
+					}),
+					objective(2, {	-- 0/10 Yellow Power Crystal
+						cost = {{ "i", 11188, 10 }},	-- 10x Yellow Power Crystal
+					}),
 					i(11566),	-- Crystal Charge
 				},
 			}),
@@ -192,13 +198,15 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				sourceQuest = 4321,	-- Making Sense of It
 				provider = { "o", 164957 },	-- Eastern Crystal Pylon
 				coord = { 77.3, 50.0, UNGORO_CRATER },
-				cost = {
-					{ "i", 11185, 10 },	-- Green Power Crystal
-					{ "i", 11184, 10 },	-- Blue Power Crystal
-				},
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Green Power Crystal
+						cost = {{ "i", 11185, 10 }},	-- 10x Green Power Crystal
+					}),
+					objective(2, {	-- 0/10 Blue Power Crystal
+						cost = {{ "i", 11184, 10 }},	-- 10x Blue Power Crystal
+					}),
 					i(11563),	-- Crystal Force
 				},
 			}),
@@ -206,13 +214,15 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				sourceQuest = 4321,	-- Making Sense of It
 				provider = { "o", 164955 },	-- Northern Crystal Pylon
 				coord = { 56.6, 12.5, UNGORO_CRATER },
-				cost = {
-					{ "i", 11188, 10 },	-- Yellow Power Crystal
-					{ "i", 11185, 10 },	-- Green Power Crystal
-				},
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Yellow Power Crystal
+						cost = {{ "i", 11188, 10 }},	-- 10x Yellow Power Crystal
+					}),
+					objective(2, {	-- 0/10 Green Power Crystal
+						cost = {{ "i", 11185, 10 }},	-- 10x Green Power Crystal
+					}),
 					i(11562),	-- Crystal Restore
 				},
 			}),
@@ -220,13 +230,15 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				sourceQuest = 4321,	-- Making Sense of It
 				provider = { "o", 164957 },	-- Eastern Crystal Pylon
 				coord = { 77.3, 50.0, UNGORO_CRATER },
-				cost = {
-					{ "i", 11184, 10 },	-- Blue Power Crystal
-					{ "i", 11188, 10 },	-- Yellow Power Crystal
-				},
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Blue Power Crystal
+						cost = {{ "i", 11184, 10 }},	-- 10x Blue Power Crystal
+					}),
+					objective(2, {	-- 0/10 Yellow Power Crystal
+						cost = {{ "i", 11188, 10 }},	-- 10x Yellow Power Crystal
+					}),
 					i(11567),	-- Crystal Spire
 				},
 			}),
@@ -234,13 +246,15 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				sourceQuest = 4321,	-- Making Sense of It
 				provider = { "o", 164956 },	-- Western Crystal Pylon
 				coord = { 23.5, 50.0, UNGORO_CRATER },
-				cost = {
-					{ "i", 11186, 10 },	-- Red Power Crystal
-					{ "i", 11185, 10 },	-- Green Power Crystal
-				},
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Red Power Crystal
+						cost = {{ "i", 11186, 10 }},	-- 10x Red Power Crystal
+					}),
+					objective(2, {	-- 0/10 Green Power Crystal
+						cost = {{ "i", 11185, 10 }},	-- 10x Green Power Crystal
+					}),
 					i(11564),	-- Crystal Ward
 				},
 			}),
@@ -248,35 +262,47 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 				sourceQuest = 4321,	-- Making Sense of It
 				provider = { "o", 164956 },	-- Western Crystal Pylon
 				coord = { 23.5, 50.0, UNGORO_CRATER },
-				cost = {
-					{ "i", 11186, 10 },	-- Red Power Crystal
-					{ "i", 11184, 10 },	-- Blue Power Crystal
-				},
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Red Power Crystal
+						cost = {{ "i", 11186, 10 }},	-- 10x Red Power Crystal
+					}),
+					objective(2, {	-- 0/10 Blue Power Crystal
+						cost = {{ "i", 11184, 10 }},	-- 10x Blue Power Crystal
+					}),
 					i(11565),	-- Crystal Yield
 				},
 			}),
 			q(4284, {	-- Crystals of Power
 				qg = 9117,	-- J.D. Collie
 				coord = { 41.8, 2.6, UNGORO_CRATER },
-				cost = {
-					{ "i", 11184, 7 },	-- Blue Power Crystal
-					{ "i", 11185, 7 },	-- Green Power Crystal
-					{ "i", 11186, 7 },	-- Red Power Crystal
-					{ "i", 11188, 7 },	-- Yellow Power Crystal
-				},
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/7 Red Power Crystal
+						cost = {{ "i", 11186, 7 }},	-- 7x Red Power Crystal
+					}),
+					objective(2, {	-- 0/7 Yellow Power Crystal
+						cost = {{ "i", 11188, 7 }},	-- 7x Yellow Power Crystal
+					}),
+					objective(3, {	-- 0/7 Green Power Crystal
+						cost = {{ "i", 11185, 7 }},	-- 7x Green Power Crystal
+					}),
+					objective(4, {	-- 0/7 Blue Power Crystal
+						cost = {{ "i", 11184, 7 }},	-- 7x Blue Power Crystal
+					}),
+				},
 			}),
 			q(5150, {	-- Dadanga is Hungry!
 				qg = 9274,	-- Dadanga
 				qi = 15699,	-- Small Brown-wrapped Package
 				coord = { 43.6, 7.2, UNGORO_CRATER },
-				cost = { { "i", 11315, 15 } },	-- Bloodpetal Sprout
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/15 Bloodpetal Sprout
+						cost = {{ "i", 11315, 15 }},	-- 15x Bloodpetal Sprout
+					}),
 					i(13481, {	-- Recipe: Elixir of Brute Force (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),

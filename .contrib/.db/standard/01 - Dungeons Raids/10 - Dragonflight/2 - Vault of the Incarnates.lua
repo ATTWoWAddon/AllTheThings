@@ -590,15 +590,23 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					provider = { "n", 197095 },	-- Lillian Brightmoon
 					coord = { 35.2, 24.6, VALDRAKKEN },
 					maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
-					cost = { { "i", 201411, 1 } },	-- 1x Ancient Vault Artifact
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ancient Vault Artifact
+							cost = {{ "i", 201411, 1 }},	-- Ancient Vault Artifact
+						}),
+					},
 				}),
 				q(72260, {	-- Vault Artifacts
 					provider = { "n", 197095 },	-- Lillian Brightmoon
 					coord = { 35.2, 24.6, VALDRAKKEN },
 					maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
-					cost = { { "i", 201411, 5 } },	-- 5x Ancient Vault Artifact
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/5 Ancient Vault Artifact
+							cost = {{ "i", 201411, 5 }},	-- 5x Ancient Vault Artifact
+						}),
+					},
 				}),
 			}),
 			n(ZONE_DROPS, {

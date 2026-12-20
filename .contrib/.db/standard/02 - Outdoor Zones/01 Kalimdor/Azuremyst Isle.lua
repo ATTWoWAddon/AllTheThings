@@ -1010,8 +1010,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
 						objective(1, {	-- 0/1 Hauteur's Ashes
-							provider = { "i", 23688 },	-- Hauteur's Ashes
-							cost = { { "i", 23682, 1 } },	-- Ritual Torch
+							providers = {
+								{ "i", 23688 },	-- Hauteur's Ashes
+								{ "i", 23682 },	-- Ritual Torch
+							},
 							coord = { 11.4, 82.2, AZUREMYST_ISLE },
 							cr = 17206,	-- Hauteur
 						}),
@@ -1309,8 +1311,8 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "i",  23614 },	-- Red Snapper
 								{ "o", 181616 },	-- School of Red Snapper
+								{ "i", 23654 },	-- Draenei Fishing Net
 							},
-							cost = { { "i", 23654, 1 } },	-- Draenei Fishing Net
 						}),
 					},
 					_drop = { "g" },	-- Shiny Bauble
@@ -1383,9 +1385,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
 						objective(1, {	-- Death Ravager slain
-							provider = { "n", 17556 },	-- Death Ravager
+							providers = {
+								{ "n", 17556 },	-- Death Ravager
+								{ "i", 23925 },	-- Ravager Cage Key
+							},
 							coord = { 54.0, 9.6, AZUREMYST_ISLE },
-							cost = { { "i", 23925, 1 } },	-- Ravager Cage Key
 						}),
 						i(23925, {	-- Ravager Cage Key
 							cr = 17199,	-- Ravager Specimen
@@ -1456,10 +1460,12 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				q(9454, {	-- The Great Moongraze Hunt (1/2)
 					qg = 17110,	-- Acteon
 					coord = { 49.8, 51.9, AZUREMYST_ISLE },
-					cost = { { "i", 23676, 6 } },	-- Moongraze Stag Tenderloin
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(4, 4, 1),
 					groups = {
+						objective(1, {	-- 0/6 Moongraze Stag Tenderloin
+							cost = {{ "i", 23676, 6 }},	-- 6x Moongraze Stag Tenderloin
+						}),
 						i(27686),	-- Recipe: Roasted Moongraze Tenderloin (RECIPE!)
 					},
 				}),

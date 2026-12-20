@@ -603,9 +603,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181274, 1 },	-- 1xHeartpiercer Javelin
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xHeartpiercer Javelin
+												cost = {{ "i", 181274, 1 }},	-- 1xHeartpiercer Javelin
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -641,9 +643,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181279, 1 },	-- 1xAshfallen Key
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xAshfallen Key
+												cost = {{ "i", 181279, 1 }},	-- 1xAshfallen Key
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -655,9 +659,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181273, 1 },	-- 1xAnointment Oil
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xAnointment Oil
+												cost = {{ "i", 181273, 1 }},	-- 1xAnointment Oil
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -787,9 +793,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181275, 1 },	-- 1xFountain of Rejuvenation
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xFountain of Rejuvenation
+												cost = {{ "i", 181275, 1 }},	-- 1xFountain of Rejuvenation
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -838,9 +846,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181277, 1 },	-- 1xPraetor Resonance Beacon
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xPraetor Resonance Beacon
+												cost = {{ "i", 181277, 1 }},	-- 1xPraetor Resonance Beacon
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -907,9 +917,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 27.8, 41.7, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 179010, 2 },	-- 2xOvercharged Goliath Core
 										},
 										groups = {
+											objective(1, {	-- 0/2 2xOvercharged Goliath Core
+												cost = {{ "i", 179010, 2 }},	-- 2x 2xOvercharged Goliath Core
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -1000,9 +1012,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181280, 1 },	-- 1xHumility's Guard
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xHumility's Guard
+												cost = {{ "i", 181280, 1 }},	-- 1xHumility's Guard
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -1072,9 +1086,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181276, 1 },	-- 1xCatalyst of Creation
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xCatalyst of Creation
+												cost = {{ "i", 181276, 1 }},	-- 1xCatalyst of Creation
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),
@@ -1261,9 +1277,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 29.9, 38.8, ARCHONS_RISE },
 										cost = {
 											{ "i", SOUL_MIRROR, 1 },
-											{ "i", 181278, 1 },	-- 1xSoulseeker Crystal
 										},
 										groups = {
+											objective(1, {	-- 0/1 1xSoulseeker Crystal
+												cost = {{ "i", 181278, 1 }},	-- 1xSoulseeker Crystal
+											}),
 											objective(2, {	-- 0/1 Soul Mirror
 												provider = { "i", 179378 },	-- Soul Mirror
 											}),

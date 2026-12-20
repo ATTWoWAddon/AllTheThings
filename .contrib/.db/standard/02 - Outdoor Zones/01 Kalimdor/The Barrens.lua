@@ -158,20 +158,28 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(5042, {	-- Agamaggan's Strength
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(880, {	-- Altered Beings
 				sourceQuests = {
@@ -266,9 +274,13 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 1 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/1 Blood Shard
+						cost = {{ "i", 5075, 1 }},	-- Blood Shard
+					}),
+				},
 			}),
 			q(1838, {	-- Brutal Armor
 				sourceQuest = 1825,	-- Speak with Thun'grim
@@ -777,18 +789,26 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 6266,	-- Menara Voidrender
 				coord = { 62.4, 35.4, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5770, 1 } },	-- Robes of Arcana
 				classes = { WARLOCK },
 				lvl = 31,
+				groups = {
+					objective(1, {	-- 0/1 Robes of Arcana
+						cost = {{ "i", 5770, 1 }},	-- Robes of Arcana
+					}),
+				},
 			}),
 			q(4781, {	-- Components for the Enchanted Gold Bloodrobe (2/5)
 				sourceQuest = 1796,	-- Components for the Enchanted Gold Bloodrobe (1/5)
 				qg = 6266,	-- Menara Voidrender
 				coord = { 62.4, 35.4, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3577, 1 } },	-- Gold Bar
 				classes = { WARLOCK },
 				lvl = 31,
+				groups = {
+					objective(1, {	-- 0/1 Gold Bar
+						cost = {{ "i", 3577, 1 }},	-- Gold Bar
+					}),
+				},
 			}),
 			q(4782, {	-- Components for the Enchanted Gold Bloodrobe (3/5)
 				sourceQuest = 4781,	-- Components for the Enchanted Gold Bloodrobe (2/5)
@@ -1002,12 +1022,14 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 3443,	-- Grub
 				coord = { 55.31, 31.79, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5051, 8 } },	-- Dig Rat
 				requireSkill = COOKING,
 				races = HORDE_ONLY,
 				lvl = 15,
 				sym = {{ "select", "itemID", 5478 }},	-- Dig Rat Stew
 				groups = {
+					objective(1, {	-- 0/8 Dig Rat
+						cost = {{ "i", 5051, 8 }},	-- 8x Dig Rat
+					}),
 					i(10919),	-- Apothecary Gloves
 					i(5487, {	-- Recipe: Dig Rat Stew (RECIPE!)
 						timeline = { REMOVED_4_3_0 },
@@ -1574,9 +1596,11 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Ishamuhale's Fang
-						provider = { "i", 5101 },	-- Ishamuhale's Fang
+						providers = {
+							{ "i", 5101 },	-- Ishamuhale's Fang
+							{ "i", 10338 },	-- Fresh Zhevra Carcass
+						},
 						coord = { 59.8, 30.6, THE_BARRENS },
-						cost = { { "i", 10338, 1 } },	-- Fresh Zhevra Carcass
 						cr = 3257,	-- Ishamuhale
 					}),
 					-- #if BEFORE 4.0.3
@@ -1766,12 +1790,16 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 16418,	-- Mupsi Shacklefridd
 				coord = { 61.22, 37.86, THE_BARRENS },
 				lockCriteria = { 1, "factionID", 470.4 },	-- Ratchet, Neutral
-				cost = {
-					{ "i", 2589, 40 },	-- Linen Cloth
-					{ "i", 3371, 4 },	-- Empty Vial
-				},
 				repeatable = true,
 				lvl = lvlsquish(10, 10, 5),
+				groups = {
+					objective(1, {	-- 0/40 Linen Cloth
+						cost = {{ "i", 2589, 40 }},	-- 40x Linen Cloth
+					}),
+					objective(2, {	-- 0/4 Empty Vial
+						cost = {{ "i", 3371, 4 }},	-- 4x Empty Vial
+					}),
+				},
 			}),
 			q(896, {	-- Miner's Fortune
 				qg = 3453,	-- Wharfmaster Dizzywig
@@ -2078,10 +2106,14 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(6541, {	-- Report to Kadrak (The Barrens)
 				qg = 3429,	-- Thork
@@ -2194,10 +2226,14 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(866,	{	-- Root Samples
 				description = "To access this quest, you must have at least 40 skill in Herbalism.",
@@ -2281,10 +2317,10 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Samophlange Manual
-						provider = { "i", 11149 },	-- Samophlange Manual
-						cost = {
-							{ "i", 11147, 1 },	-- Samophlange Manual Cover
-							{ "i", 11148, 5 },	-- Samophlange Manual Page
+						providers = {
+							{ "i", 11149 },	-- Samophlange Manual
+							{ "i", 11147 },	-- Samophlange Manual Cover
+							{ "i", 11148 },	-- Samophlange Manual Page
 						},
 					}),
 					i(11854),	-- Samophlange Screwdriver
@@ -2505,10 +2541,14 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 10 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/10 Blood Shard
+						cost = {{ "i", 5075, 10 }},	-- 10x Blood Shard
+					}),
+				},
 			}),
 			q(888, {	-- Stolen Booty
 				sourceQuest = 892,	-- The Missing Shipment (2/2)
@@ -2681,35 +2721,47 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					-- #if AFTER CATA
 					objective(1, {	-- Visit Red Raptor Nest
-						provider = { "o", 6906 },	-- Red Raptor Nest
+						providers = {
+							{ "o", 6906 },	-- Red Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 49.67, 75.14, NORTHERN_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(2, {	-- Visit Yellow Raptor Nest
-						provider = { "o", 6908 },	-- Yellow Raptor Nest
+						providers = {
+							{ "o", 6908 },	-- Yellow Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 48.02, 76.13, NORTHERN_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(3, {	-- Visit Blue Raptor Nest
-						provider = { "o", 6907 },	-- Blue Raptor Nest
+						providers = {
+							{ "o", 6907 },	-- Blue Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 48.57, 74.82, NORTHERN_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					-- #else
 					objective(1, {	-- Visit Blue Raptor Nest
-						provider = { "o", 6907 },	-- Blue Raptor Nest
+						providers = {
+							{ "o", 6907 },	-- Blue Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.59, 46.10, THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(2, {	-- Visit Yellow Raptor Nest
-						provider = { "o", 6908 },	-- Yellow Raptor Nest
+						providers = {
+							{ "o", 6908 },	-- Yellow Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.46, 46.57, THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(3, {	-- Visit Red Raptor Nest
-						provider = { "o", 6906 },	-- Red Raptor Nest
+						providers = {
+							{ "o", 6906 },	-- Red Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.03, 46.48, THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					-- #endif
 					i(5165, {	-- Sunscale Feather
@@ -2749,8 +2801,10 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- Summoned Felhunter slain
-						provider = { "n", 6268 },	-- Summoned Felhunter
-						cost = { { "i", 6999, 1 } },	-- Tome of the Cabal
+						providers = {
+							{ "n", 6268 },	-- Summoned Felhunter
+							{ "i", 6999 },	-- Tome of the Cabal
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(691),	-- Summon Felhunter
@@ -3455,10 +3509,14 @@ maproot(KALIMDOR, THE_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

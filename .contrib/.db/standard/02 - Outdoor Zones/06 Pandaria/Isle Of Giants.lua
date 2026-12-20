@@ -44,20 +44,32 @@ maproot(PANDARIA, {
 			n(QUESTS, {
 				q(32613, {	-- Giant Dinosaur Bone
 					qg = 70022,	-- Ku'ma <The Bone Collector>
-					cost = { { "i", 94288, 1 } },	-- Giant Dinosaur Bone
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Giant Dinosaur Bone
+							cost = {{ "i", 94288, 1 }},	-- Giant Dinosaur Bone
+						}),
+					},
 				}),
 				q(32614, {	-- More Giant Dinosaur Bones
 					qg = 70022,	-- Ku'ma <The Bone Collector>
-					cost = { { "i", 94288, 9 } },	-- Giant Dinosaur Bone
 					repeatable = true,
 					_drop = { "g" },
+					groups = {
+						objective(1, {	-- 0/9 Giant Dinosaur Bone
+							cost = {{ "i", 94288, 9 }},	-- 9x Giant Dinosaur Bone
+						}),
+					},
 				}),
 				q(32615, {	-- Many More Giant Dinosaur Bones
 					qg = 70022,	-- Ku'ma <The Bone Collector>
-					cost = { { "i", 94288, 99 } },	-- Giant Dinosaur Bone
 					repeatable = true,
 					_drop = { "g" },
+					groups = {
+						objective(1, {	-- 0/99 Giant Dinosaur Bone
+							cost = {{ "i", 94288, 99 }},	-- 99x Giant Dinosaur Bone
+						}),
+					},
 				}),
 				q(32616, {	-- A Large Pile of Dinosaur Bones
 					qg = 70022,	-- Ku'ma <The Bone Collector>
@@ -67,9 +79,11 @@ maproot(PANDARIA, {
 				}),
 				q(32617, {	-- A Mountain of Dinosaur Bones
 					qg = 70022,	-- Ku'ma <The Bone Collector>
-					cost = { { "i", 94288, 9999 } },	-- Giant Dinosaur Bone
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/9999 Giant Dinosaur Bone
+							cost = {{ "i", 94288, 9999 }},	-- 9999x Giant Dinosaur Bone
+						}),
 						ach(8092, {	-- I've Got 9999 Problems but a Bone-White Primal Raptor Ain't One
 							provider = { "i", 94290 },	-- Bone-White Primal Raptor
 							f = MOUNTS,

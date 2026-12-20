@@ -725,10 +725,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 					q(308, {	-- Distracting Jarven
 						qg = 1373,	-- Jarven Thunderbrew
 						coord = { 47.6, 52.6, MAP.DUN_MOROGH },
-						cost = {{ "i", 2686, 1 }},	-- Thunder Ale
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Thunder Ale
+								cost = {{ "i", 2686, 1 }},	-- Thunder Ale
+							}),
 							q(311, {	-- Return to Marleth
 								sourceQuest = 310,	-- Bitter Rivals
 								provider = { "o", 270 },	-- Unguarded Thunder Ale Barrel
@@ -1356,10 +1358,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 				qg = 1377,	-- Pilot Stonegear
 				coord = { 49.6, 48.4, MAP.DUN_MOROGH },
 				maps = { WETLANDS },
-				cost = {{ "i", 3340, 6 }},	-- Incendicite Ore
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/6 Incendicite Ore
+						cost = {{ "i", 3340, 6 }},	-- 6x Incendicite Ore
+					}),
 					i(3565),	-- Beerstained Gloves
 				},
 			}),

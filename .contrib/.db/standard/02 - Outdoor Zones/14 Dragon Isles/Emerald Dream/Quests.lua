@@ -1835,7 +1835,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				sourceQuests = { 78398 },	-- A Dash of Minerals...
 				provider = { "n", 209458 },	-- Dewy Sapling
 				coord = { 48.6, 67.8, EMERALD_DREAM },
-				cost = { { "i", 208647, 1 } },	-- Primed Emerald Dream Fertilizer (QI!)
 				groups = {
 					objective(8, {	-- 0/5 Tel'Abim Banana
 						provider = { "i", 4537 },	-- Tel'Abim Banana
@@ -1858,6 +1857,9 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					}),
 					objective(11, {	-- 0/1 Combined Fertilizer Ingredients
 						provider = { "i", 208646 },	-- Combined Fertilizer Ingredients
+					}),
+					objective(13, {	-- 0/1 Primed Emerald Dream Fertilizer (QI!)
+						cost = {{ "i", 208647, 1 }},	-- Primed Emerald Dream Fertilizer (QI!)
 					}),
 					i(208644, {	-- Lasher Plant Matter (QI!)
 						providers = {

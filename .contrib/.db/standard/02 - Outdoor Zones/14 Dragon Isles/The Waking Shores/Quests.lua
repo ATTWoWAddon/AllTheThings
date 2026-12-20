@@ -1942,16 +1942,28 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				q(65875, {	-- A Dragon's Day Off
 					provider = { "n", 192662 },
 					coord = { 20.1, 39.5, THE_WAKING_SHORES },
-					cost = {
-						{ "i", 195543, 1 },	-- 1x Riptide Brew
-						{ "i", 197737, 1 },	-- 1x Popfizz Punch
-						{ "i", 197738, 1 },	-- 1x Flameslinger Rum
-						{ "i", 197739, 1 },	-- 1x Happy Trigger Sour
-						{ "i", 198045, 1 },	-- 1x Slam Bam Swill
-						{ "i", 198043, 1 },	-- 1x Stealthy Elven Port
-						{ "i", 198044, 1 },	-- 1x Whirlwind Wine
-					},
 					groups = {
+						objective(1, {	-- 0/1 Flameslinger Rum
+							cost = {{ "i", 197738, 1 }},	-- Flameslinger Rum
+						}),
+						objective(2, {	-- 0/1 Riptide Brew
+							cost = {{ "i", 195543, 1 }},	-- Riptide Brew
+						}),
+						objective(3, {	-- 0/1 Popfizz Punch
+							cost = {{ "i", 197737, 1 }},	-- Popfizz Punch
+						}),
+						objective(4, {	-- 0/1 Happy Trigger Sour
+							cost = {{ "i", 197739, 1 }},	-- Happy Trigger Sour
+						}),
+						objective(5, {	-- 0/1 Slam Bam Swill
+							cost = {{ "i", 198045, 1 }},	-- Slam Bam Swill
+						}),
+						objective(6, {	-- 0/1 Whirlwind Wine
+							cost = {{ "i", 198044, 1 }},	-- Whirlwind Wine
+						}),
+						objective(7, {	-- 0/1 Stealthy Elven Port
+							cost = {{ "i", 198043, 1 }},	-- Stealthy Elven Port
+						}),
 						i(198622),	-- Spyragos (PET!)
 					},
 				}),

@@ -259,10 +259,12 @@ maproot(KALIMDOR, DARKSHORE, {
 				qg = 33175,	-- Johnathan Staats
 				coord = { 52.3, 18.0, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
-				cost = { { "i", 12238, 4 } },	-- Darkshore Grouper
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/4 Darkshore Grouper
+						cost = {{ "i", 12238, 4 }},	-- 4x Darkshore Grouper
+					}),
 					i(46337),	-- Staats' Fishing Pole
 				},
 			}),
@@ -357,9 +359,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 12,
 				groups = {
 					objective(1, {	-- 0/1 Moonwell Water Tube
-						provider = { "i", 14339 },	-- Moonwell Water Tube
+						providers = {
+							{ "i", 14339 },	-- Moonwell Water Tube
+							{ "i", 14338 },	-- Empty Water Tube
+						},
 						coord = { 37.0, 43.0, DARKSHORE },
-						cost = { { "i", 14338, 1 } },	-- Empty Water Tube
 					}),
 				},
 			}),
@@ -865,12 +869,14 @@ maproot(KALIMDOR, DARKSHORE, {
 				qg = 3702,	-- Alanndarian Nightsong
 				coord = { 37.7, 40.7, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5469, 5 } },	-- Strider Meat
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				lvl = 9,
 				sym = {{ "select", "itemID", 5477 }},	-- Strider Stew
 				groups = {
+					objective(1, {	-- 0/5 Strider Meat
+						cost = {{ "i", 5469, 5 }},	-- 5x Strider Meat
+					}),
 					i(5486),	-- Recipe: Strider Stew (RECIPE!)
 				},
 			}),
@@ -1797,12 +1803,10 @@ maproot(KALIMDOR, DARKSHORE, {
 						providers = {
 							{ "i",  44887 },	-- Blessed Herb Bundle
 							{ "o", 194106 },	-- Ancient Bear Statue
+							{ "i", 44886 },	-- Fleetfoot's Tailfeathers
+							{ "i", 44888 },	-- Bear's Paw Bundle
 						},
 						coord = { 45.3, 76.8, DARKSHORE },
-						cost = {
-							{ "i", 44886, 1 },	-- Fleetfoot's Tailfeathers
-							{ "i", 44888, 1 },	-- Bear's Paw Bundle
-						},
 					}),
 					i(44886, {	-- Fleetfoot's Tailfeathers
 						coord = { 45.6, 79.0, DARKSHORE },
@@ -1836,15 +1840,13 @@ maproot(KALIMDOR, DARKSHORE, {
 						providers = {
 							{ "i",  12355 },	-- Talisman of Corruption
 							{ "o", 177624 },	-- Xabraxxis' Demon Bag
+							{ "i", 12347 },	-- Filled Cleansing Bowl
+							{ "i", 12341 },	-- Blackwood Fruit Sample
+							{ "i", 12342 },	-- Blackwood Grain Sample
+							{ "i", 12343 },	-- Blackwood Nut Sample
 						},
 						coords = {
 							{ 52.5, 33.5, DARKSHORE },
-						},
-						cost = {
-							{ "i", 12347, 1 },	-- Filled Cleansing Bowl
-							{ "i", 12341, 1 },	-- Blackwood Fruit Sample
-							{ "i", 12342, 1 },	-- Blackwood Grain Sample
-							{ "i", 12343, 1 },	-- Blackwood Nut Sample
 						},
 						cr = 10373,	-- Xabraxxis
 					}),
@@ -1912,9 +1914,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 11,
 				groups = {
 					objective(1, {	-- 0/1 Cliffspring River Sample
-						provider = { "i", 12349 },	-- Cliffspring River Sample
+						providers = {
+							{ "i", 12349 },	-- Cliffspring River Sample
+							{ "i", 12350 },	-- Empty Sampling Tube
+						},
 						coord = { 50.76, 25.56, DARKSHORE },
-						cost = { { "i", 12350, 1 } },	-- Empty Sampling Tube
 					}),
 				},
 			}),
@@ -2046,11 +2050,13 @@ maproot(KALIMDOR, DARKSHORE, {
 				qg = 10216,	-- Gubber Blump
 				coord = { 36.1, 44.9, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12238, 6 } },	-- Darkshore Grouper
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 Darkshore Grouper
+						cost = {{ "i", 12238, 6 }},	-- 6x Darkshore Grouper
+					}),
 					i(12225),	-- Blump Family Fishing Pole
 				},
 			}),
@@ -2357,8 +2363,10 @@ maproot(KALIMDOR, DARKSHORE, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Ancient Slotted Device
-						provider = { "i", 46387 },	-- Ancient Slotted Device
-						cost = { { "i", 46702, 5 } },	-- Ancient Device Fragment
+						providers = {
+							{ "i", 46387 },	-- Ancient Slotted Device
+							{ "i", 46702 },	-- Ancient Device Fragment
+						},
 					}),
 					o(195055, {	-- Buried Debris
 						description = "Use the detector to spawn these on the beach.",

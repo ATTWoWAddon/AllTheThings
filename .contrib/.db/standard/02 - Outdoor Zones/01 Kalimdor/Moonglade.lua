@@ -137,8 +137,8 @@ maproot(KALIMDOR, MOONGLADE, {
 							{ "n", 12138 },	-- Lunaclaw
 							{ "n", 12144 },	-- Lunaclaw Spirit
 							{ "o", 177525 },	-- Moonkin Stone
+							{ "i", 15208 },	-- Cenarion Moondust
 						},
-						cost = { { "i", 15208, 1 } },	-- Cenarion Moondust
 						coord = { 43.0, 45.0, DARKSHORE },
 					}),
 					-- #if BEFORE 4.0.3
@@ -178,8 +178,8 @@ maproot(KALIMDOR, MOONGLADE, {
 							{ "n", 12138 },	-- Lunaclaw
 							{ "n", 12144 },	-- Lunaclaw Spirit
 							{ "o", 177525 },	-- Moonkin Stone
+							{ "i", 15710 },	-- Cenarion Lunardust
 						},
-						cost = { { "i", 15710, 1 } },	-- Cenarion Lunardust
 						coord = { 42.0, 60.0, THE_BARRENS },
 					}),
 					-- #if BEFORE 4.0.3
@@ -553,8 +553,10 @@ maproot(KALIMDOR, MOONGLADE, {
 				lvl = 14,
 				groups = {
 					objective(1, {	-- 0/1 Filled Cliffspring Falls Sampler
-						provider = { "i", 15845 },	-- Filled Cliffspring Falls Sampler
-						cost = { { "i", 15844, 1 } },	-- Empty Cliffspring Falls Sampler
+						providers = {
+							{ "i", 15845 },	-- Filled Cliffspring Falls Sampler
+							{ "i", 15844 },	-- Empty Cliffspring Falls Sampler
+						},
 						coord = { 54.9, 33.3, DARKSHORE },
 					}),
 				},
@@ -570,8 +572,10 @@ maproot(KALIMDOR, MOONGLADE, {
 				lvl = 14,
 				groups = {
 					objective(1, {	-- 0/1 Filled Dreadmist Falls Sampler
-						provider = { "i", 15843 },	-- Filled Dreadmist Falls Sampler
-						cost = { { "i", 15842, 1 } },	-- Empty Dreadmist Falls Sampler
+						providers = {
+							{ "i", 15843 },	-- Filled Dreadmist Falls Sampler
+							{ "i", 15842 },	-- Empty Dreadmist Falls Sampler
+						},
 						coord = { 47.0, 18.0, THE_BARRENS },
 					}),
 				},
@@ -594,7 +598,6 @@ maproot(KALIMDOR, MOONGLADE, {
 							{ "i", 15877 },	-- Shrine Bauble
 							{ "o", 177785 },	-- Bauble Container
 						},
-						cost = { { "i", 15877, 1 } },	-- Shrine Bauble
 						coords = {
 							{ 54.1, 50.1, MOONGLADE },
 							{ 36.4, 40.2, MOONGLADE },
@@ -622,10 +625,10 @@ maproot(KALIMDOR, MOONGLADE, {
 				lvl = 16,
 				groups = {
 					objective(1, {	-- 0/1 Pendant of the Sea Lion
-						provider = { "i", 15885 },	-- Pendant of the Sea Lion
-						cost = {
-							{ "i", 15882, 1 },	-- Half Pendant of Aquatic Endurance
-							{ "i", 15883, 1 },	-- Half Pendant of Aquatic Agility
+						providers = {
+							{ "i", 15885 },	-- Pendant of the Sea Lion
+							{ "i", 15882 },	-- Half Pendant of Aquatic Endurance
+							{ "i", 15883 },	-- Half Pendant of Aquatic Agility
 						},
 					}),
 					-- #if BEFORE 4.0.3

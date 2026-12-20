@@ -467,13 +467,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9138,	-- Suncrown Village
 					qg = 16253,	-- Master Chef Mouldier
 					coord = { 48.4, 30.9, GHOSTLANDS },
-					cost = {
-						{ "i", 22644, 5 },	-- Crunchy Spider Leg
-					},
 					races = HORDE_ONLY,
 					lvl = lvlsquish(12, 12, 1),
 					sym = {{ "select", "itemID", 22645 }},	-- Crunchy Spider Surprise
 					groups = {
+						objective(1, {	-- 0/5 Crunchy Spider Leg
+							cost = {{ "i", 22644, 5 }},	-- 5x Crunchy Spider Leg
+						}),
 						i(22647),	-- Recipe: Crunchy Spider Surprise (RECIPE!)
 					},
 				}),
@@ -859,13 +859,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9216,	-- Rotting Hearts
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22641, 10 },	-- Rotting Heart
-					},
 					races = HORDE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Rotting Heart
+							cost = {{ "i", 22641, 10 }},	-- 10x Rotting Heart
+						}),
 						i(22779),	-- Scourgebane Draught
 					},
 				}),
@@ -873,13 +873,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9218,	-- Spinal Dust
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22642, 10 },	-- Spinal Dust
-					},
 					races = HORDE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Spinal Dust
+							cost = {{ "i", 22642, 10 }},	-- 10x Spinal Dust
+						}),
 						i(22778),	-- Scourgebane Infusion
 					},
 				}),
@@ -961,12 +961,12 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9155,	-- Down the Dead Scar
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22641, 10 },	-- Rotting Heart
-					},
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Rotting Heart
+							cost = {{ "i", 22641, 10 }},	-- 10x Rotting Heart
+						}),
 						i(22779),	-- Scourgebane Draught
 					},
 				}),
@@ -1020,12 +1020,12 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9155,	-- Down the Dead Scar
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22642, 10 },	-- Spinal Dust
-					},
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Spinal Dust
+							cost = {{ "i", 22642, 10 }},	-- 10x Spinal Dust
+						}),
 						i(22778),	-- Scourgebane Infusion
 					},
 				}),

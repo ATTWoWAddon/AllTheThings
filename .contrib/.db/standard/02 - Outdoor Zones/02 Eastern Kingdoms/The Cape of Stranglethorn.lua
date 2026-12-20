@@ -719,18 +719,24 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				coord = { 26.95, 77.21, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				maps = { ARATHI_HIGHLANDS },
-				cost = { { "i", 4278, 4 } },	-- Lesser Bloodstone Ore
 				races = ALLIANCE_ONLY,
 				lvl = 32,
+				groups = {
+					objective(1, {	-- 0/4 Lesser Bloodstone Ore
+						cost = {{ "i", 4278, 4 }},	-- 4x Lesser Bloodstone Ore
+					}),
+				},
 			}),
 			q(38399, {	-- Fencing the Rose
 				qg = 2542,	-- Catelyn the Blade
 				coord = { 41.3, 74.1, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_6_2_0 },
-				cost = { { "i", 90561, 1 } },	-- Eternium Rose
 				requireSkill = ENGINEERING,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Eternium Rose
+						cost = {{ "i", 90561, 1 }},	-- Eternium Rose
+					}),
 					i(122677, {	-- Bag of Gold
 						description = "Contains 200g.",
 					}),
@@ -1555,16 +1561,20 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				qg = 7406,	-- Oglethorpe Obnoticus <Master Gnome Engineer>
 				coord = { 43.0, 72.0, STRANGLETHORN_VALE },
 				timeline = { REMOVED_3_0_2 },	-- Originally supposed to be removed in 4.0.3, but Wrath Classic was weird.
-				cost = {
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-					{ "i", 10559, 6 },	-- Mithril Tube
-				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				races = HORDE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/6 Mithril Tube
+						cost = {{ "i", 10559, 6 }},	-- 6x Mithril Tube
+					}),
+					objective(2, {	-- 0/1 Accurate Scope
+						cost = {{ "i", 4407, 1 }},	-- Accurate Scope
+					}),
+					objective(3, {	-- 0/2 Advanced Target Dummy
+						cost = {{ "i", 4392, 2 }},	-- 2x Advanced Target Dummy
+					}),
 					i(10790),	-- Gnome Engineer Membership Card
 				},
 			}),
@@ -2155,12 +2165,16 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				qg = 16399,	-- Bloodsail Traitor
 				coord = { 48.4, 63.2, THE_CAPE_OF_STRANGLETHORN },
 				maxReputation = { FACTION_BOOTY_BAY, NEUTRAL },	-- Booty Bay, must be less than Neutral
-				cost = {
-					{ "i", 4306, 40 },	-- Silk Cloth
-					{ "i", 2604, 4 },	-- Red Dye
-				},
 				repeatable = true,
 				lvl = lvlsquish(30, 30, 1),
+				groups = {
+					objective(1, {	-- 0/40 Silk Cloth
+						cost = {{ "i", 4306, 40 }},	-- 40x Silk Cloth
+					}),
+					objective(2, {	-- 0/4 Red Dye
+						cost = {{ "i", 2604, 4 }},	-- 4x Red Dye
+					}),
+				},
 			}),
 			q(26699, {	-- Turning the Brashtide
 				sourceQuest = 26698,	-- Seeking Seahorn

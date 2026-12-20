@@ -76,10 +76,10 @@ instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
 					objective(1, {	-- 0/10 Elementium Bar
 						provider = { "i", 17771 },	-- Elementium Bar
 						cost = {
-							{ "i", 18562,  10 },	-- Elementium Ore
+							{ "i", 18562, 10 },	-- Elementium Ore
 							{ "i", 12360, 100 },	-- Arcanite Bar
-							{ "i", 17010,  10 },	-- Fiery Core
-							{ "i", 18567,  30 },	-- Elemental Flex
+							{ "i", 17010, 10 },	-- Fiery Core
+							{ "i", 18567, 30 },	-- Elemental Flex
 						},
 					}),
 					objective(2, {	-- 0/1 Essence of the Firelord
@@ -102,10 +102,10 @@ instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
 					objective(1, {	-- 0/10 Elementium Bar
 						provider = { "i", 17771 },	-- Elementium Bar
 						cost = {
-							{ "i", 18562,  10 },	-- Elementium Ore
+							{ "i", 18562, 10 },	-- Elementium Ore
 							{ "i", 12360, 100 },	-- Arcanite Bar
-							{ "i", 17010,  10 },	-- Fiery Core
-							{ "i", 18567,  30 },	-- Elemental Flex
+							{ "i", 17010, 10 },	-- Fiery Core
+							{ "i", 18567, 30 },	-- Elemental Flex
 						},
 					}),
 					objective(2, {	-- 0/1 Essence of the Firelord

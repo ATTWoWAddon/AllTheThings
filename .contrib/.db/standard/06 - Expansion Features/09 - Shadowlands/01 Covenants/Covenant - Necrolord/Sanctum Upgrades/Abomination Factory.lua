@@ -1895,8 +1895,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										sourceQuests = { 61638 },	-- Iron Solution
 										provider = { "n", 167150 },	-- Rathan
 										coord = { 55.1, 68.8, MALDRAXXUS },
-										cost = { { "i", 183717, 1 } },	-- 1x Bindings of Wellbeing
 										groups = {
+											objective(1, {	-- 0/1 Bindings of Wellbeing
+												cost = {{ "i", 183717, 1 }},	-- Bindings of Wellbeing
+											}),
 											header(HEADERS.Quest, 61637, {	-- Triggered after recruiting Unity
 												questID = 58412,
 												-- achievement_criteria

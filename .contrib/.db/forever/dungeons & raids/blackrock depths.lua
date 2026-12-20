@@ -106,8 +106,10 @@ instanceroot(228, {	-- Blackrock Depths
 				coord = { 95.09, 31.56, MAP.BURNING_STEPPES },
 				groups = {
 					objective(1, {	-- 0/1 Encased Fiery Essence
-						provider = { "i", 11230 },	-- Encased Fiery Essence
-						cost = { { "i", 11231, 1 } },	-- Altered Black Dragonflight Molt
+						providers = {
+							{ "i", 11230 },	-- Encased Fiery Essence
+							{ "i", 11231 },	-- Altered Black Dragonflight Molt
+						},
 						cr = 9016,	-- Bael'Gar
 					}),
 					i(12066),	-- Shaleskin Cape
@@ -573,8 +575,10 @@ instanceroot(228, {	-- Blackrock Depths
 						},
 					}),
 					objective(3, {	-- 0/1 Nagmara's Filled Vial
-						provider = { "i", 11413 },	-- Nagmara's Filled Vial
-						cost = { { "i", 11412, 1 } },	-- Nagmara's Vial
+						providers = {
+							{ "i", 11413 },	-- Nagmara's Filled Vial
+							{ "i", 11412 },	-- Nagmara's Vial
+						},
 						coord = { 31.0, 49.0, MAP.UNGORO_CRATER },
 					}),
 					i(11962),	-- Manacle Cuffs

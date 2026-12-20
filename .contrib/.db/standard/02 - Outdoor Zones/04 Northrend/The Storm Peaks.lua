@@ -366,8 +366,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 32540,	-- Lillehoff
 					coord = { 66.1, 61.4, THE_STORM_PEAKS },
 					maxReputation = { FACTION_THE_SONS_OF_HODIR, EXALTED },
-					cost = { { "i", 42780, 10 } },	-- 10x Relic of Ulduar
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Relic of Ulduar
+							cost = {{ "i", 42780, 10 }},	-- 10x Relic of Ulduar
+						}),
+					},
 				}),
 				q(13011, {	-- Culling Jorcuttar
 					qg = 30105,	-- King Jokkum
@@ -375,9 +379,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					minReputation = { FACTION_THE_SONS_OF_HODIR, FRIENDLY },
 					groups = {
 						objective(1, {	-- 0/1 Jorcuttar slain
-							provider = { "n", 30340 },	-- Jorcuttar
+							providers = {
+								{ "n", 30340 },	-- Jorcuttar
+								{ "i", 42733 },	-- Icemaw Bear Flank
+							},
 							coord = { 54.6, 60.8, THE_STORM_PEAKS },
-							cost = { { "i", 42733, 1 } },	-- Icemaw Bear Flank
 						}),
 						i(42733, {	-- Icemaw Bear Flank
 							providers = {
@@ -413,8 +419,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 32594,	-- Calder <Blacksmithing Supplies>
 					coord = { 67.0, 60.8, THE_STORM_PEAKS },
 					maxReputation = { FACTION_THE_SONS_OF_HODIR, EXALTED },
-					cost = { { "i", 44724, 1 } },	-- Everfrost Chip
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Everfrost Chip
+							cost = {{ "i", 44724, 1 }},	-- Everfrost Chip
+						}),
+					},
 				}),
 				q(12977, {	-- Hodir's Call
 					sourceQuest = 12976,	-- A Monument to the Fallen
@@ -656,14 +666,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12870, {	-- Ancient Relics (A)
 					qg = 29744,	-- Rork Sharpchin
 					coord = { 28.8, 74.0, THE_STORM_PEAKS },
-					cost = { { "i", 42780, 10 } },	-- 10x Relic of Ulduar
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Relic of Ulduar
+							cost = {{ "i", 42780, 10 }},	-- 10x Relic of Ulduar
+						}),
+					},
 				}),
 				q(12882, {	-- Ancient Relics (H)
 					qg = 30472,	-- Olut Alegut
 					coord = { 36.9, 49.5, THE_STORM_PEAKS },
-					cost = { { "i", 42780, 10 } },	-- 10x Relic of Ulduar
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Relic of Ulduar
+							cost = {{ "i", 42780, 10 }},	-- 10x Relic of Ulduar
+						}),
+					},
 				}),
 				q(12875, {	-- An Experienced Guide
 					sourceQuest = 12874,	-- Fervor of the Frostborn

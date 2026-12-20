@@ -172,12 +172,12 @@ instanceroot(246, {	-- Scholomance
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Unfinished Skeleton Key
-						provider = { "i", 14645 },	-- Unfinished Skeleton Key
-						coord = { 49.6, 47.6, MAP.UNGORO_CRATER },
-						cost = {
-							{ "i", 14644, 1 },	-- Skeleton Key Mold
-							{ "i", 12359, 2 },	-- Thorium Bar
+						providers = {
+							{ "i", 14645 },	-- Unfinished Skeleton Key
+							{ "i", 14644 },	-- Skeleton Key Mold
 						},
+						cost = {{ "i", 12359, 2 }},	-- 2x Thorium Bar
+						coord = { 49.6, 47.6, MAP.UNGORO_CRATER },
 					}),
 				},
 			},
@@ -198,8 +198,10 @@ instanceroot(246, {	-- Scholomance
 				lvl = 60,
 				groups = {
 					objective(1, {	-- 0/1 Charger's Redeemed Soul
-						provider = { "i", 18799 },	-- Charger's Redeemed Soul
-						cost = { { "i", 18749, 1 } },	-- Charger's Lost Soul
+						providers = {
+							{ "i", 18799 },	-- Charger's Redeemed Soul
+							{ "i", 18749 },	-- Charger's Lost Soul
+						},
 						crs = {
 							14516,	-- Death Knight Darkreaver
 							14568,	-- Darkreaver's Fallen Charger

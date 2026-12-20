@@ -568,7 +568,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				groups = {
 					objective(1, {	-- 0/3 Luminous Residue
 						provider = { "i", 247884 },	-- Luminous Residue
-						cost = {{ "i", 275724, 3 }},	-- Hexed Pendant
+						cost = {{ "i", 275724, 3 }},	-- 3x Hexed Pendant
 					}),
 				},
 			}),
@@ -1220,7 +1220,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 						lvl = 7,
 						groups = {
 							objective(1, {	-- 0/4 Venomtail Poison Sac
-								cost = { { "i", 4886, 4 } },	-- Venomtail Poison Sac
+								provider = { "i", 4886 },	-- Venomtail Poison Sac
 								crs = {
 									3226,	-- Corrupted Scorpid
 									5823,	-- Death Flayer

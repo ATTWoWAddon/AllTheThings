@@ -313,10 +313,10 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Divined Scroll
-						provider = { "i", 5455 },	-- Divined Scroll
-						cost = {
-							{ "i", 5456, 1 },	-- Divining Scroll
-							{ "i", 12220, 5 },	-- Intact Elemental Bracer
+						providers = {
+							{ "i", 5455 },	-- Divined Scroll
+							{ "i", 5456 },	-- Divining Scroll
+							{ "i", 12220 },	-- Intact Elemental Bracer
 						},
 					}),
 					i(5456),	-- Divining Scroll
@@ -532,9 +532,9 @@ maproot(KALIMDOR, ASHENVALE, {
 						providers = {
 							{ "i",  16976 },	-- Murgut's Totem
 							{ "o", 178227 },	-- Murgut's Totem Basket
+							{ "i", 16972 },	-- Karang's Banner
 						},
 						coord = { 56.5, 63.5, ASHENVALE },
-						cost = { { "i", 16972, 1 } },	-- Karang's Banner
 						cr = 12918,	-- Chief Murgut
 					}),
 					i(17005),	-- Boorguard Tunic
@@ -661,9 +661,9 @@ maproot(KALIMDOR, ASHENVALE, {
 						providers = {
 							{ "i", 5464 },	-- Iron Shaft
 							{ "o", 19022 },	-- Worn Chest
+							{ "i", 5475 },	-- Wooden Key
 						},
 						coord = { 54.4, 35.3, ASHENVALE },
-						cost = { { "i", 5475, 1 } },	-- Wooden Key
 						crs = {
 							3834,	-- Crazed Ancient
 							3919,	-- Withered Ancient
@@ -1049,30 +1049,30 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 23,
 				groups = {
 					objective(1, {	-- Shredder Operating Manual - Chapter 1
-						provider = { "i", 16642 },	-- Shredder Operating Manual - Chapter 1
-						cost = {
-							{ "i", 16645, 1 },	-- Shredder Operating Manual - Page 1
-							{ "i", 16646, 1 },	-- Shredder Operating Manual - Page 2
-							{ "i", 16647, 1 },	-- Shredder Operating Manual - Page 3
-							{ "i", 16648, 1 },	-- Shredder Operating Manual - Page 4
+						providers = {
+							{ "i", 16642 },	-- Shredder Operating Manual - Chapter 1
+							{ "i", 16645 },	-- Shredder Operating Manual - Page 1
+							{ "i", 16646 },	-- Shredder Operating Manual - Page 2
+							{ "i", 16647 },	-- Shredder Operating Manual - Page 3
+							{ "i", 16648 },	-- Shredder Operating Manual - Page 4
 						},
 					}),
 					objective(2, {	-- Shredder Operating Manual - Chapter 2
-						provider = { "i", 16643 },	-- Shredder Operating Manual - Chapter 2
-						cost = {
-							{ "i", 16649, 1 },	-- Shredder Operating Manual - Page 5
-							{ "i", 16650, 1 },	-- Shredder Operating Manual - Page 6
-							{ "i", 16651, 1 },	-- Shredder Operating Manual - Page 7
-							{ "i", 16652, 1 },	-- Shredder Operating Manual - Page 8
+						providers = {
+							{ "i", 16643 },	-- Shredder Operating Manual - Chapter 2
+							{ "i", 16649 },	-- Shredder Operating Manual - Page 5
+							{ "i", 16650 },	-- Shredder Operating Manual - Page 6
+							{ "i", 16651 },	-- Shredder Operating Manual - Page 7
+							{ "i", 16652 },	-- Shredder Operating Manual - Page 8
 						},
 					}),
 					objective(3, {	-- Shredder Operating Manual - Chapter 3
-						provider = { "i", 16644 },	-- Shredder Operating Manual - Chapter 3
-						cost = {
-							{ "i", 16653, 1 },	-- Shredder Operating Manual - Page 9
-							{ "i", 16654, 1 },	-- Shredder Operating Manual - Page 10
-							{ "i", 16655, 1 },	-- Shredder Operating Manual - Page 11
-							{ "i", 16656, 1 },	-- Shredder Operating Manual - Page 12
+						providers = {
+							{ "i", 16644 },	-- Shredder Operating Manual - Chapter 3
+							{ "i", 16653 },	-- Shredder Operating Manual - Page 9
+							{ "i", 16654 },	-- Shredder Operating Manual - Page 10
+							{ "i", 16655 },	-- Shredder Operating Manual - Page 11
+							{ "i", 16656 },	-- Shredder Operating Manual - Page 12
 						},
 					}),
 					i(16740),	-- Shredder Operating Gloves

@@ -157,8 +157,10 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				lvl = 24,
 				groups = {
 					objective(1, {	-- 0/1 Thalanaar Moonwell Water
-						provider = { "i", 23670 },	-- Thalanaar Moonwell Water
-						cost = { { "i", 23675, 1 } },	-- Robotron Control Unit
+						providers = {
+							{ "i", 23670 },	-- Thalanaar Moonwell Water
+							{ "i", 23675 },	-- Robotron Control Unit
+						},
 						coord = { 9.45, 18.71, THOUSAND_NEEDLES },
 					}),
 				},
@@ -206,9 +208,13 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				qg = 9238,	-- Quentin
 				coord = { 78.4, 74.7, THOUSAND_NEEDLES },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3825, 2 } },	-- Elixir of Fortitude
 				races = ALLIANCE_ONLY,
 				lvl = 38,
+				groups = {
+					objective(1, {	-- 0/2 Elixir of Fortitude
+						cost = {{ "i", 3825, 2 }},	-- 2x Elixir of Fortitude
+					}),
+				},
 			}),
 			q(4821, {	-- Alien Egg
 				qg = 10539,	-- Hagar Lightninghoof
@@ -1011,9 +1017,9 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 						providers = {
 							{ "i", 5852 },	-- Fuel Regulator Blueprints
 							{ "o", 20691 },	-- Cozzle's Footlocker
+							{ "i", 5851 },	-- Cozzle's Key
 						},
 						coord = { 43.33, 20.33, STRANGLETHORN_VALE },
-						cost = { { "i", 5851, 1 } },	-- Cozzle's Key
 					}),
 					-- #if BEFORE 4.0.3
 					i(5851, {	-- Cozzle's Key
@@ -1331,9 +1337,13 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				qg = 4630,	-- Pozzik
 				coord = { 80.0, 75.8, THOUSAND_NEEDLES },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5833, 4 } },	-- Indurium Ore
 				repeatable = true,
 				lvl = 29,
+				groups = {
+					objective(1, {	-- 0/4 Indurium Ore
+						cost = {{ "i", 5833, 4 }},	-- 4x Indurium Ore
+					}),
+				},
 			}),
 			q(27329, {	-- Invoking the Serpent [A]
 				sourceQuest = 27357,	-- The Captive Bride [A]

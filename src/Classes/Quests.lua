@@ -2099,12 +2099,50 @@ end
 -- never counts with (the same way the copies of a Battle Pet are shown, see BattlePet): its name carries the
 -- progress ("3/8 ..."), 'saved' is its checkmark, and this keeps it (and what it is inside of) in the list while its
 -- quest is in the quest log. A finished one is listed as other completed Things are.
+-- A pre-collectible Objective is one with a 'cost' and no providers: what it asks for can be gathered before its
+-- quest is accepted. (With providers, the cost is what is used up to get those while on the quest.)
+-- With "Show Pre-collectible Objectives" it is listed inside its quest while the quest is not done, without keeping
+-- the quest in the list by itself as an Objective of a quest in the quest log does.
+local ShowPreCollectibleObjectives
+local function CachePreCollectibleSetting()
+	ShowPreCollectibleObjectives = app.Settings:Get("Show:PreCollectibleObjectives")
+end
+app.AddEventHandler("OnStartup", function()
+	CachePreCollectibleSetting()
+	app.AddEventHandler("OnSettingsRefreshed", CachePreCollectibleSetting)
+end)
 local function OnSetVisibilityForObjective(t)
 	local Collectibles = app.Settings.Collectibles;
 	if not (Collectibles.Quests and Collectibles.QuestObjectives) then return; end
 	local questID = t.questID;
-	if questID and C_QuestLog_IsOnQuest(questID) and (not t.saved or app.CollectedItemVisibilityFilter(t)) then
-		return 2;
+	if not questID then return; end
+	if C_QuestLog_IsOnQuest(questID) then
+		if not t.saved or app.CollectedItemVisibilityFilter(t) then
+			return 2;
+		end
+	elseif ShowPreCollectibleObjectives and t.cost and not t.providers and not t.saved then
+		-- (in a popout the Objectives are inside of their own header, which only shows for an Objective which keeps it)
+		local parent = t.parent;
+		return (parent and parent.questID) and true or 2;
+	end
+end
+-- The first Item or Currency of the cost of a pre-collectible Objective, which names it outside of the quest log
+local GetItemInfo, GetItemIcon = app.WOWAPI.GetItemInfo, app.WOWAPI.GetItemIcon;
+local function GetObjectiveCostInfo(t)
+	local cost = t.cost;
+	if type(cost) ~= "table" then return; end
+	local c, id, name, icon, _
+	for i=1,#cost do
+		c = cost[i];
+		id = c[2];
+		if c[1] == "i" then
+			name, _, _, _, _, _, _, _, _, icon = GetItemInfo(id);
+			if not icon then icon = GetItemIcon(id); end
+		elseif c[1] == "c" then
+			local info = C_CurrencyInfo and C_CurrencyInfo.GetCurrencyInfo and C_CurrencyInfo.GetCurrencyInfo(id);
+			if info then name, icon = info.name, info.iconFileID; end
+		end
+		if name or icon then return name, icon, c[3]; end
 	end
 end
 app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
@@ -2116,15 +2154,22 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 				local objective = objectives[t.objectiveID];
 				if objective and not IsRetrieving(objective.text) then return objective.text; end
 			end
-			return app.GetNameFromProviders(t)
-				or (t.spellID and GetSpellName(t.spellID))
-				or RETRIEVING_DATA;
+			local name = app.GetNameFromProviders(t)
+				or (t.spellID and GetSpellName(t.spellID));
+			if name then return name; end
+			local _, count;
+			name, _, count = GetObjectiveCostInfo(t);
+			if name then
+				return (count and count > 1) and (name .. " x" .. count) or name;
+			end
+			return RETRIEVING_DATA;
 		end
 		return "INVALID: Must be relative to a Quest Object.";
 	end,
 	icon = function(t)
 		return app.GetIconFromProviders(t)
 			or (t.spellID and GetSpellIcon(t.spellID))
+			or select(2, GetObjectiveCostInfo(t))
 			or (ObjectiveHasCreature(t) and GetCreatureObjectiveIcon())
 			or (t.parent and t.parent.icon) or 311226;
 	end,
@@ -2162,9 +2207,12 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 	-- An Objective isn't collectible, but the items it uses (its providers) are still costs while its quest is in the
 	-- quest log and the Objective isn't finished, as they were before Objectives stopped being collectible
 	-- (e.g. Troll Temper in Zul'Farrak)
+	-- The cost of a pre-collectible Objective is handed in with the quest, so it is needed until the quest is done,
+	-- whether or not the quest is in the quest log and the Objective is finished
 	collectibleAsCost = function(t)
 		local parent = t.parent;
 		if parent and parent.collectible and not parent.collected then
+			if t.cost and not t.providers then return true; end
 			local questID = t.questID;
 			return questID and C_QuestLog_IsOnQuest(questID) and not t.collected;
 		end
@@ -2599,7 +2647,7 @@ if app.SupportsObjectives then
 			if g then
 				for k=1,#g do
 					o = g[k];
-					if o.objectiveID and o.providers then
+					if o.objectiveID and (o.providers or o.cost) then
 						app.HandleEvent("OnSearchResultUpdate", o);
 					end
 				end

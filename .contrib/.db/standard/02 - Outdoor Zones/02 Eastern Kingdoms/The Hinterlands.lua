@@ -1773,9 +1773,13 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				qg = 7884,	-- Fraggar Thundermantle
 				coord = { 14.8, 44.6, THE_HINTERLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 9259, 5 } },	-- Troll Tribal Necklace
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/5 Troll Tribal Necklace
+						cost = {{ "i", 9259, 5 }},	-- 5x Troll Tribal Necklace
+					}),
+				},
 			}),
 			q(2881, {	-- Troll Necklace Bounty
 				sourceQuest = 2880,	-- Troll Necklace Bounty
@@ -1789,10 +1793,14 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 					-- #endif
 				},
 				timeline = { REMOVED_2_0_3 },
-				cost = { { "i", 9259, 5 } },	-- Troll Tribal Necklace
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/5 Troll Tribal Necklace
+						cost = {{ "i", 9259, 5 }},	-- 5x Troll Tribal Necklace
+					}),
+				},
 			}),
 			q(2934, {	-- Undamaged Venom Sac
 				sourceQuest = 2933,	-- Venom Bottles

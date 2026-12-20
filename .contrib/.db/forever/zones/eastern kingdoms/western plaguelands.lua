@@ -380,13 +380,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 177289 },	-- Scourge Cauldron
 				coord = { 46.2, 52.0, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(8414, {	-- Dispelling Evil
 				sourceQuest = 8415,	-- Chillwind Point [TBC+] / Chillwind Camp
@@ -404,13 +410,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 176361 },	-- Scourge Cauldron
 				coord = { 37.2, 56.9, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13357, 6 },	-- Osseous Agitator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/6 Osseous Agitator
+						cost = {{ "i", 13357, 6 }},	-- 6x Osseous Agitator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(5227, {	-- Gahrron's Withering Cauldron
 				sourceQuests = {
@@ -419,13 +431,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 176392 },	-- Scourge Cauldron
 				coord = { 62.5, 58.6, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13354, 4 },	-- Ectoplasmic Resonator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/4 Ectoplasmic Resonator
+						cost = {{ "i", 13354, 4 }},	-- 4x Ectoplasmic Resonator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			{	-- Glyphed Oaken Branch
 				allianceQuestData = q(4986, {	-- Glyphed Oaken Branch [A]
@@ -869,10 +887,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Good Luck Charm
-						provider = { "i", 12723 },	-- Good Luck Charm
-						cost = {
-							{ "i", 12721, 1 },	-- Good Luck Half-Charm
-							{ "i", 12722, 1 },	-- Good Luck Other-Half-Charm
+						providers = {
+							{ "i", 12723 },	-- Good Luck Charm
+							{ "i", 12721 },	-- Good Luck Half-Charm
+							{ "i", 12722 },	-- Good Luck Other-Half-Charm
 						},
 					}),
 					i(13473),	-- Felstone Good Luck Charm
@@ -926,13 +944,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 176393 },	-- Scourge Cauldron
 				coord = { 53.0, 65.7, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

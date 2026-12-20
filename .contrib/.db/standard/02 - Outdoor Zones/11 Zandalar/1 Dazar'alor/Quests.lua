@@ -616,9 +616,11 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				-- sourceQuests = { },
 				provider = { "n", 126334 },	-- Jani <Loa of Scavengers>
 				coord = { 35.3, 7.70, DAZARALOR },
-				cost = { { "i", 168970, 1 } },	-- Trashmaster's Mantle
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Trashmaster's Mantle
+						cost = {{ "i", 168970, 1 }},	-- Trashmaster's Mantle
+					}),
 					i(169394),	-- Richly Appointed Drape
 					title(324),	-- Trashmaster
 				},

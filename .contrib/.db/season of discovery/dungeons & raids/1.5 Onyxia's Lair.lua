@@ -267,10 +267,12 @@ instanceroot(760, {	-- Onyxia's Lair
 				lvl = 60,
 				groups = {
 					objective(1, {	-- 0/1 Treated Ancient Blade
-						provider = { "i", 18492 },	-- Treated Ancient Blade
+						providers = {
+							{ "i", 18492 },	-- Treated Ancient Blade
+							{ "i", 18488 },	-- Heated Ancient Blade
+						},
 						description = "Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",
 						cr = 10184,	-- Onyxia
-						cost = { { "i", 18488, 1 } },	-- Heated Ancient Blade
 					}),
 					{
 						itemID = 18488,	-- Heated Ancient Blade

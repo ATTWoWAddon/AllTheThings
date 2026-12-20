@@ -326,10 +326,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					},
 					provider = { "n", 69782 },	-- Wrathion <The Black Prince>
 					coord = { 54.6, 72.6, THE_VEILED_STAIR },
-					cost = { { "i", 72095, 40 } },	-- 40 Trillium Bar
 					groups = {
 						objective(1, {	-- 0/20 Secrets of the Empire
 							provider = { "i", 94593 },	-- Secrets of the Empire
+						}),
+						objective(2, {	-- 0/40 40 Trillium Bar
+							cost = {{ "i", 72095, 40 }},	-- 40x 40 Trillium Bar
 						}),
 					},
 				}),

@@ -130,33 +130,49 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7823, {	-- A Donation of Runecloth
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7821, {	-- A Donation of Silk
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- 60x Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7820, {	-- A Donation of Wool
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- 60x Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(7825, {	-- Additional Runecloth [Thunder Bluff]
 				sourceQuest = 7823,	-- A Donation of Runecloth
@@ -164,10 +180,14 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				maxReputation = { FACTION_THUNDER_BLUFF, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(936, {	-- Assisting Arch Druid Runetotem [Orgrimmar]
 				qg = 6929,	-- Innkeeper Gryshka
@@ -335,11 +355,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					-- #endif
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, THUNDER_BLUFF },
-				cost = { { "i", 2318, 12 } },	-- 12x Light Leather
 				requireSkill = SKINNING,
 				races = HORDE_ONLY,
 				lvl = 4,
 				groups = {
+					objective(1, {	-- 0/12 Light Leather
+						cost = {{ "i", 2318, 12 }},	-- 12x Light Leather
+					}),
 					i(131214, {	-- Animal Scale Belt
 						timeline = { ADDED_7_0_3 },
 					}),
@@ -423,10 +445,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				qg = 9087,	-- Bashana Runetotem
 				coord = { 70.8, 33.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = HORDE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -435,11 +459,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				qg = 9087,	-- Bashana Runetotem
 				coord = { 70.8, 33.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -707,9 +733,11 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Filled Etched Phial
-						provider = { "i", 5868 },	-- Filled Etched Phial
+						providers = {
+							{ "i", 5868 },	-- Filled Etched Phial
+							{ "i", 5867 },	-- Etched Phial
+						},
 						coord = { 60.0, 72.0, ASHENVALE },
-						cost = { { "i", 5867, 1 } },	-- 1x Etched Phial
 					}),
 					-- #if BEFORE 4.0.3
 					i(5867, {	-- Etched Phial
@@ -781,9 +809,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				coord = { 78.4, 28.4, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNGORO_CRATER },
-				cost = { { "i", 11018, 20 } },	-- 20x Un'Goro Soil
 				races = HORDE_ONLY,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/20 Un'Goro Soil
+						cost = {{ "i", 11018, 20 }},	-- 20x Un'Goro Soil
+					}),
+				},
 			}),
 			q(264, {	-- Until Death Do Us Part
 				qg = 5543,	-- Clarice Foster

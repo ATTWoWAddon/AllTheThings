@@ -162,10 +162,12 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					TIRISFAL_GLADES,
 					WESTFALL,
 				},
-				cost = { { "i", 11109, 1 } },	-- Special Chicken Feed
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Special Chicken Feed
+						cost = {{ "i", 11109, 1 }},	-- Special Chicken Feed
+					}),
 					i(11110, {	-- Westfall Chicken (PET!)
 						description = "A Horde player can get this pet if they have an Alliance character complete the quest itself and allow the Horde player to loot the egg.",
 					}),
@@ -223,11 +225,13 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			q(22, {		-- Goretusk Liver Pie
 				qg = 235,	-- Salma Saldean
 				coord = { 56.4, 30.6, WESTFALL },
-				cost = { { "i", 723, 8 } },	-- Goretusk Liver
 				races = ALLIANCE_ONLY,
 				lvl = 9,
 				sym = {{ "select", "itemID", 724 }},	-- Goretusk Liver Pie
 				groups = {
+					objective(1, {	-- 0/8 Goretusk Liver
+						cost = {{ "i", 723, 8 }},	-- 8x Goretusk Liver
+					}),
 					i(2697),	-- Recipe: Goretusk Liver Pie (RECIPE!)
 				},
 			}),
@@ -408,9 +412,13 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				sourceQuest = 49,	-- Sweet Amber (2/5)
 				qg = 239,	-- Grimbooze Thunderbrew
 				coord = { 44.6, 80.2, WESTFALL },
-				cost = { { "i", 6037, 1 } },	-- Truesilver Bar
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/1 Truesilver Bar
+						cost = {{ "i", 6037, 1 }},	-- Truesilver Bar
+					}),
+				},
 			}),
 			q(51, {		-- Sweet Amber (4/5)
 				sourceQuest = 50,	-- Sweet Amber (3/5)
@@ -611,10 +619,12 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			q(117, {	-- Thunderbrew
 				qg = 239,	-- Grimbooze Thunderbrew
 				coord = { 44.6, 80.2, WESTFALL },
-				cost = { { "i", 1274, 5 } },	-- Hops
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Hops
+						cost = {{ "i", 1274, 5 }},	-- 5x Hops
+					}),
 					i(1262),	-- Keg of Thunderbrew
 				},
 			}),
@@ -633,12 +643,14 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					{ "i", 729, 3 },	-- Stringy Vulture Meat
 					{ "i", 730, 3 },	-- Murloc Eye
 					{ "i", 731, 3 },	-- Goretusk Snout
-					{ "i", 732, 3 },	-- Okra
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 9,
 				sym = {{ "select", "itemID", 733 }},	-- Westfall Stew
 				groups = {
+					objective(1, {	-- 0/3 Okra
+						cost = {{ "i", 732, 3 }},	-- 3x Okra
+					}),
 					i(728),	-- Recipe: Westfall Stew (RECIPE!)
 					i(1479),	-- Salma's Oven Mitts
 					i(2225),	-- Sharp Kitchen Knife

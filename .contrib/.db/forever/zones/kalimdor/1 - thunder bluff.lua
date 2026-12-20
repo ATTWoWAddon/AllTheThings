@@ -217,40 +217,60 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 			q(7822, {	-- A Donation of Mageweave
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, MAP.THUNDER_BLUFF },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7823, {	-- A Donation of Runecloth
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, MAP.THUNDER_BLUFF },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7821, {	-- A Donation of Silk
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, MAP.THUNDER_BLUFF },
-				cost = { { "i", 4306, 60 } },	-- 60x Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7820, {	-- A Donation of Wool
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, MAP.THUNDER_BLUFF },
-				cost = { { "i", 2592, 60 } },	-- 60x Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(7825, {	-- Additional Runecloth [Thunder Bluff]
 				sourceQuest = 7823,	-- A Donation of Runecloth
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, MAP.THUNDER_BLUFF },
 				maxReputation = { FACTION_THUNDER_BLUFF, EXALTED },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(936, {	-- Assisting Arch Druid Runetotem [Orgrimmar]
 				qg = 6929,	-- Innkeeper Gryshka
@@ -384,11 +404,13 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					"This quest becomes available at Skinning skill level 1 when the character level requirement is met.",
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, MAP.THUNDER_BLUFF },
-				cost = { { "i", 2318, 12 } },	-- 12x Light Leather
 				requireSkill = SKINNING,
 				races = HORDE_ONLY,
 				lvl = 4,
 				groups = {
+					objective(1, {	-- 0/12 Light Leather
+						cost = {{ "i", 2318, 12 }},	-- 12x Light Leather
+					}),
 					i(5936),	-- Animal Skin Belt
 					i(4962),	-- Double-layered Gloves
 				},
@@ -467,10 +489,12 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				sourceQuest = 3782,	-- Morrowgrain Research (1/2)
 				qg = 9087,	-- Bashana Runetotem
 				coord = { 70.8, 33.8, MAP.THUNDER_BLUFF },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = HORDE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -478,11 +502,13 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				sourceQuest = 3786,	-- Morrowgrain Research (2/2)
 				qg = 9087,	-- Bashana Runetotem
 				coord = { 70.8, 33.8, MAP.THUNDER_BLUFF },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -577,9 +603,11 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Filled Etched Phial
-						provider = { "i", 5868 },	-- Filled Etched Phial
+						providers = {
+							{ "i", 5868 },	-- Filled Etched Phial
+							{ "i", 5867 },	-- Etched Phial
+						},
 						coord = { 60.0, 72.0, MAP.ASHENVALE },
-						cost = { { "i", 5867, 1 } },	-- 1x Etched Phial
 					}),
 					i(5867, {	-- Etched Phial
 						cr = 4054,	-- Laughing Sister
@@ -643,12 +671,12 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				description = "While on this quest, buy a Bundle of Herbs from Nida Winterhoof, a Bundle of Dried Cedar Twigs from Nata Dawnstrider, Sinew Thread from Mahu and Ceremonial Flint and Tinder from Naal Mistrunner (1 copper each). Combine them into Prepared Incense, then spread it at the ceremonial site on the south-facing cliff of Hunter Rise.",
 				groups = {
 					objective(1, {	-- 0/1 Prepared Incense
-						provider = { "i", 278078 },	-- Prepared Incense
-						cost = {
-							{ "i", 278079, 1 },	-- Bundle of Herbs
-							{ "i", 278080, 1 },	-- Bundle of Dried Cedar Twigs
-							{ "i", 278081, 1 },	-- Sinew Thread
-							{ "i", 278083, 1 },	-- Ceremonial Flint and Tinder
+						providers = {
+							{ "i", 278078 },	-- Prepared Incense
+							{ "i", 278079 },	-- Bundle of Herbs
+							{ "i", 278080 },	-- Bundle of Dried Cedar Twigs
+							{ "i", 278081 },	-- Sinew Thread
+							{ "i", 278083 },	-- Ceremonial Flint and Tinder
 						},
 					}),
 					objective(2, {	-- Spread incense
@@ -667,9 +695,13 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 				qg = 5769,	-- Arch Druid Hamuul Runetotem
 				coord = { 78.4, 28.4, MAP.THUNDER_BLUFF },
 				maps = { MAP.UNGORO_CRATER },
-				cost = { { "i", 11018, 20 } },	-- 20x Un'Goro Soil
 				races = HORDE_ONLY,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/20 Un'Goro Soil
+						cost = {{ "i", 11018, 20 }},	-- 20x Un'Goro Soil
+					}),
+				},
 			}),
 			q(264, {	-- Until Death Do Us Part
 				qg = 5543,	-- Clarice Foster

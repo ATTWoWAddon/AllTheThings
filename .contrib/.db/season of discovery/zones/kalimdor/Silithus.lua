@@ -107,9 +107,11 @@ maproot(KALIMDOR, SILITHUS, {
 			q(8361, {	-- Abyssal Contacts
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, SILITHUS },
-				cost = { { "i", 20513, 1 } },	-- Abyssal Crest
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Abyssal Crest
+						cost = {{ "i", 20513, 1 }},	-- Abyssal Crest
+					}),
 					i(20603, {	-- Bag of Spoils
 						i(20694),	-- Glowing Black Orb
 						i(20693),	-- Weighted Cloak
@@ -121,10 +123,12 @@ maproot(KALIMDOR, SILITHUS, {
 				sourceQuest = 8361,	-- Abyssal Contacts
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, SILITHUS },
-				cost = { { "i", 20513, 3 } },	-- Abyssal Crest
 				repeatable = true,
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/3 Abyssal Crest
+						cost = {{ "i", 20513, 3 }},	-- 3x Abyssal Crest
+					}),
 					i(20603, {	-- Bag of Spoils
 						i(20694),	-- Glowing Black Orb
 						i(20693),	-- Weighted Cloak
@@ -153,10 +157,12 @@ maproot(KALIMDOR, SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
-				cost = { { "i", 20514, 3 } },	-- Abyssal Signet
 				repeatable = true,
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/3 Abyssal Signet
+						cost = {{ "i", 20514, 3 }},	-- 3x Abyssal Signet
+					}),
 					i(20601, {	-- Sack of Spoils
 						i(20695),	-- Abyssal War Beads
 						i(20696),	-- Crystal Spiked Maul
@@ -602,12 +608,14 @@ maproot(KALIMDOR, SILITHUS, {
 				qg = 15282,	-- Aurel Goldleaf
 				coord = { 52.0, 38.2, SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
-				cost = {
-					{ "i", 14344, 1 },	-- Large Brilliant Shard
-					{ "i", 20513, 3 },	-- Abyssal Crest
-				},
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/1 Large Brilliant Shard
+						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/3 Abyssal Crest
+						cost = {{ "i", 20513, 3 }},	-- 3x Abyssal Crest
+					}),
 					i(20422),	-- Twilight Cultist Medallion of Station
 				},
 			}),
@@ -903,13 +911,15 @@ maproot(KALIMDOR, SILITHUS, {
 				sourceQuest = 8332,	-- Dukes of the Council
 				qg = 15282,	-- Aurel Goldleaf
 				coord = { 52.0, 38.2, SILITHUS },
-				cost = {
-					{ "i", 14344, 1 },	-- Large Brilliant Shard
-					{ "i", 20513, 3 },	-- Abyssal Crest
-				},
 				repeatable = true,
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/1 Large Brilliant Shard
+						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/3 Abyssal Crest
+						cost = {{ "i", 20513, 3 }},	-- 3x Abyssal Crest
+					}),
 					i(20422),	-- Twilight Cultist Medallion of Station
 				},
 			}),
@@ -1097,9 +1107,11 @@ maproot(KALIMDOR, SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
-				cost = { { "i", 20514, 1 } },	-- Abyssal Signet
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/1 Abyssal Signet
+						cost = {{ "i", 20514, 1 }},	-- Abyssal Signet
+					}),
 					i(20601, {	-- Sack of Spoils
 						i(20695),	-- Abyssal War Beads
 						i(20696),	-- Crystal Spiked Maul

@@ -1138,12 +1138,14 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					sourceQuests = { 65837 },	-- Trouble In The Pines
 					provider = { "n", 190025 },	-- Scout Watu
 					coord = { 81.0, 58.9, OHNAHRAN_PLAINS },
-					cost = { { "i", 193890, 1 } },	-- 1x Diced Meat
 					qi = 193892,	-- Wish's Whistle (PQI!)
 					groups = {
 						objective(3, {	-- 0/5 Lost Argali saved
 							provider = { "n", 190041 },	-- Lost Argali
 							coord = { 81.6, 63.8, OHNAHRAN_PLAINS },
+						}),
+						objective(4, {	-- 0/1 Diced Meat
+							cost = {{ "i", 193890, 1 }},	-- Diced Meat
 						}),
 						i(193892),	-- Wish's Whistle
 					},
@@ -1720,12 +1722,16 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					sourceQuests = { 66676 },	-- Sneaking In
 					provider = { "n", 190022 },	-- Godoloto
 					coord = { 56.5, 73.3, OHNAHRAN_PLAINS },
-					cost = {
-						{ "i", 201929, 3 },	-- 3x Stolen Breath of Ohn'ahra
-						{ "i", 201323, 1 },	-- 1x Essence of Awakening
-						{ "i", 191507, 1 },	-- 1x Exultant Incense+++
-					},
 					groups = {
+						objective(1, {	-- 0/3 Stolen Breath of Ohn'ahra
+							cost = {{ "i", 201929, 3 }},	-- 3x Stolen Breath of Ohn'ahra
+						}),
+						objective(2, {	-- 0/1 Exultant Incense+++
+							cost = {{ "i", 191507, 1 }},	-- Exultant Incense+++
+						}),
+						objective(3, {	-- 0/1 Essence of Awakening
+							cost = {{ "i", 201323, 1 }},	-- Essence of Awakening
+						}),
 						mount(395644),	-- Divine Kiss of Ohn'ahra (MOUNT!)
 						ach(19461, {	-- Kissed by the Wind
 							timeline = { ADDED_10_2_0 },
@@ -1740,7 +1746,11 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 56.1, 77.0, OHNAHRAN_PLAINS },
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
-						{ "i", 192615, 20 },	-- 20x Fluorescent Fluid
+					},
+					groups = {
+						objective(1, {	-- 0/20 Fluorescent Fluid
+							cost = {{ "i", 192615, 20 }},	-- 20x Fluorescent Fluid
+						}),
 					},
 				}),
 				q(71197, {	-- To Tame A Thunderspine
@@ -1749,7 +1759,11 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 56.1, 77.0, OHNAHRAN_PLAINS },
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
-						{ "i", 192658, 20 },	-- 20x High-Fiber Leaf
+					},
+					groups = {
+						objective(1, {	-- 0/20 High-Fiber Leaf
+							cost = {{ "i", 192658, 20 }},	-- 20x High-Fiber Leaf
+						}),
 					},
 				}),
 				q(71198, {	-- To Tame A Thunderspine
@@ -1758,7 +1772,11 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 56.1, 77.0, OHNAHRAN_PLAINS },
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
-						{ "i", 194966, 10 },	-- 10x Thousandbite Piranha
+					},
+					groups = {
+						objective(1, {	-- 0/10 Thousandbite Piranha
+							cost = {{ "i", 194966, 10 }},	-- 10x Thousandbite Piranha
+						}),
 					},
 				}),
 				q(71199, {	-- To Tame A Thunderspine
@@ -1767,7 +1785,11 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 56.1, 77.0, OHNAHRAN_PLAINS },
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
-						{ "i", 192636, 20 },	-- 10x Woolly Mountain Pelt
+					},
+					groups = {
+						objective(1, {	-- 0/20 Woolly Mountain Pelt
+							cost = {{ "i", 192636, 20 }},	-- 20x Woolly Mountain Pelt
+						}),
 					},
 				}),
 				q(71195, {	-- To Tame A Thunderspine
@@ -1776,7 +1798,11 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 57.7, 72.3, OHNAHRAN_PLAINS },
 					cost = {
 						{ "c", DRAGON_SUPPLIES, 150 },
-						{ "i", 200598, 1 },	-- 1x Meluun's Green Curry
+					},
+					groups = {
+						objective(1, {	-- 0/1 Meluun's Green Curry
+							cost = {{ "i", 200598, 1 }},	-- Meluun's Green Curry
+						}),
 					},
 				}),
 				q(71209, {	-- Beast of the Plains
@@ -1814,12 +1840,14 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					sourceQuests = { 65806 },	-- Maruukai
 					provider = { "n", 190192 },	-- Windsage Dawa
 					coord = { 62.8, 35.4, OHNAHRAN_PLAINS },
-					cost = { { "i", 199919, 1 } },	-- 1x Yak Milk Pudding
 					groups = {
 						objective(4, {	-- 0/1 Arbhog's Horns
 							provider = { "i", 200258 },	-- Arbhog's Horns
 							coord = { 57.2, 42.6, OHNAHRAN_PLAINS },
 							cr = 196897,	-- Old Arbhog
+						}),
+						objective(5, {	-- 0/1 Yak Milk Pudding
+							cost = {{ "i", 199919, 1 }},	-- Yak Milk Pudding
 						}),
 					},
 				}),

@@ -315,10 +315,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					lvl = 56,
 					groups = {
 						objective(1, {	-- 0/1 Sealed Reliquary of Purity
-							provider = { "i", 18540 },	-- Sealed Reliquary of Purity
-							cost = {
-								{ "i", 18539, 1 },	-- Reliquary of Purity
-								{ "i", 18501, 1 },	-- Felvine Shard
+							providers = {
+								{ "i", 18540 },	-- Sealed Reliquary of Purity
+								{ "i", 18539 },	-- Reliquary of Purity
+								{ "i", 18501 },	-- Felvine Shard
 							},
 						}),
 						i(18535),	-- Milli's Shield
@@ -743,10 +743,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					lvl = lvlsquish(36, 36, 15),
 					groups = {
 						objective(1, {	-- 0/1 Sealed Reliquary of Purity
-							provider = { "i", 18540 },	-- Sealed Reliquary of Purity
-							cost = {
-								{ "i", 18539, 1 },	-- Reliquary of Purity
-								{ "i", 18501, 1 },	-- Felvine Shard
+							providers = {
+								{ "i", 18540 },	-- Sealed Reliquary of Purity
+								{ "i", 18539 },	-- Reliquary of Purity
+								{ "i", 18501 },	-- Felvine Shard
 							},
 						}),
 					},

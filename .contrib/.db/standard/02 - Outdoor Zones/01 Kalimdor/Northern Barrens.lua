@@ -919,18 +919,26 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 6266,	-- Menara Voidrender
 				coord = { 62.4, 35.4, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5770, 1 } },	-- Robes of Arcana
 				classes = { WARLOCK },
 				lvl = 31,
+				groups = {
+					objective(1, {	-- 0/1 Robes of Arcana
+						cost = {{ "i", 5770, 1 }},	-- Robes of Arcana
+					}),
+				},
 			}),
 			q(4781, {	-- Components for the Enchanted Gold Bloodrobe (2/5)
 				sourceQuest = 1796,	-- Components for the Enchanted Gold Bloodrobe (1/5)
 				qg = 6266,	-- Menara Voidrender
 				coord = { 62.4, 35.4, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3577, 1 } },	-- Gold Bar
 				classes = { WARLOCK },
 				lvl = 31,
+				groups = {
+					objective(1, {	-- 0/1 Gold Bar
+						cost = {{ "i", 3577, 1 }},	-- Gold Bar
+					}),
+				},
 			}),
 			q(4782, {	-- Components for the Enchanted Gold Bloodrobe (3/5)
 				sourceQuest = 4781,	-- Components for the Enchanted Gold Bloodrobe (2/5)
@@ -1839,35 +1847,47 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				groups = {
 					-- #if AFTER CATA
 					objective(1, {	-- Visit Red Raptor Nest
-						provider = { "o", 6906 },	-- Red Raptor Nest
+						providers = {
+							{ "o", 6906 },	-- Red Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 49.67, 75.14, NORTHERN_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(2, {	-- Visit Yellow Raptor Nest
-						provider = { "o", 6908 },	-- Yellow Raptor Nest
+						providers = {
+							{ "o", 6908 },	-- Yellow Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 48.02, 76.13, NORTHERN_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(3, {	-- Visit Blue Raptor Nest
-						provider = { "o", 6907 },	-- Blue Raptor Nest
+						providers = {
+							{ "o", 6907 },	-- Blue Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 48.57, 74.82, NORTHERN_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					-- #else
 					objective(1, {	-- Visit Blue Raptor Nest
-						provider = { "o", 6907 },	-- Blue Raptor Nest
+						providers = {
+							{ "o", 6907 },	-- Blue Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.59, 46.10, THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(2, {	-- Visit Yellow Raptor Nest
-						provider = { "o", 6908 },	-- Yellow Raptor Nest
+						providers = {
+							{ "o", 6908 },	-- Yellow Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.46, 46.57, THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(3, {	-- Visit Red Raptor Nest
-						provider = { "o", 6906 },	-- Red Raptor Nest
+						providers = {
+							{ "o", 6906 },	-- Red Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.03, 46.48, THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					-- #endif
 					i(5165, {	-- Sunscale Feather
@@ -2129,12 +2149,16 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 					-- #endif
 				},
 				maxReputation = { FACTION_RATCHET, NEUTRAL },	-- Ratchet, must be less than Neutral
-				cost = {
-					{ "i", 2589, 40 },	-- Linen Cloth
-					{ "i", 3371, 4 },	-- Empty Vial
-				},
 				repeatable = true,
 				lvl = lvlsquish(10, 10, 5),
+				groups = {
+					objective(1, {	-- 0/40 Linen Cloth
+						cost = {{ "i", 2589, 40 }},	-- 40x Linen Cloth
+					}),
+					objective(2, {	-- 0/4 Empty Vial
+						cost = {{ "i", 3371, 4 }},	-- 4x Empty Vial
+					}),
+				},
 			}),
 			q(29015, {	-- Miner's Fortune
 				sourceQuest = 14004,	-- Return to Samophlanger
@@ -2215,8 +2239,8 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 						providers = {
 							{ "i",   8073 },	-- Cache of Zanzil's Altered Mixture
 							{ "o", 129127 },	-- Gallywix's Lockbox
+							{ "i", 8072 },	-- Silixiz's Tower Key
 						},
-						cost = { { "i", 8072, 1 } },	-- Silixiz's Tower Key
 					}),
 					i(7678,	{	-- Recipe: Thistle Tea (RECIPE!)
 						timeline = { REMOVED_1_3_0 },
@@ -2720,10 +2744,10 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Samophlange Manual
-						provider = { "i", 11149 },	-- Samophlange Manual
-						cost = {
-							{ "i", 11147, 1 },	-- Samophlange Manual Cover
-							{ "i", 11148, 5 },	-- Samophlange Manual Page
+						providers = {
+							{ "i", 11149 },	-- Samophlange Manual
+							{ "i", 11147 },	-- Samophlange Manual Cover
+							{ "i", 11148 },	-- Samophlange Manual Page
 						},
 					}),
 					i(11854),	-- Samophlange Screwdriver
@@ -3162,8 +3186,10 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- Summoned Felhunter slain
-						provider = { "n", 6268 },	-- Summoned Felhunter
-						cost = { { "i", 6999, 1 } },	-- Tome of the Cabal
+						providers = {
+							{ "n", 6268 },	-- Summoned Felhunter
+							{ "i", 6999 },	-- Tome of the Cabal
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(691),	-- Summon Felhunter

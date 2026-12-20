@@ -616,8 +616,8 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 						providers = {
 							{ "n",  41410 },	-- Captured Mosshide
 							{ "o", 203282 },	-- Gnoll Cage
+							{ "i", 56081 },	-- Trapper's Key
 						},
-						cost = { { "i", 56081, 6 } },	-- Trapper's Key
 						cr = 41409,	-- Dark Iron Trapper
 					}),
 				},
@@ -1344,7 +1344,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				lvl = 22,
 				groups = {
 					objective(1, {	-- 0/1 Flagon of Dwarven Honeymead
-						cost = { { "i", 2594, 1 } },	-- Flagon of Dwarven Honeymead
+						cost = {{ "i", 2594, 1 }},	-- Flagon of Dwarven Honeymead
 						coord = { 10.6, 60.8, WETLANDS },
 						cr = 1464,	-- Innkeeper Helbrek <Innkeeper>
 					}),

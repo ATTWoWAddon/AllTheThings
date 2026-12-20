@@ -707,8 +707,10 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				lvl = 33,
 				groups = {
 					objective(1, {	-- 0/1 Grimtotem Battle Plan
-						provider = { "i", 33051 },	-- Grimtotem Battle Plan
-						cost = { { "i", 33050, 4 } },	-- Grimtotem Note
+						providers = {
+							{ "i", 33051 },	-- Grimtotem Battle Plan
+							{ "i", 33050 },	-- Grimtotem Note
+						},
 						cr = 23714,	-- Grimtotem Elder
 					}),
 				},
@@ -1164,9 +1166,11 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				lvl = 30,
 				groups = {
 					objective(2, {	-- 0/1 Bolt Charged Bramble
-						provider = { "i", 7272 },	-- Bolt Charged Bramble
+						providers = {
+							{ "i", 7272 },	-- Bolt Charged Bramble
+							{ "i", 7273 },	-- Witherbark Totem Stick
+						},
 						coord = { 52.0, 51.0, ARATHI_HIGHLANDS },
-						cost = { { "i", 7273, 10 } },	-- Witherbark Totem Stick
 						crs = {
 							2554,	-- Witherbark Axe Thrower
 							2558,	-- Witherbark Berserker
@@ -1815,8 +1819,10 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				lvl = 33,
 				groups = {
 					objective(1, {	-- 0/5 Theramore Prisoners Freed
-						provider = { "n", 23720 },	-- Theramore Prisoner
-						cost = { { "i", 33061, 1 } },	-- Grimtotem Key
+						providers = {
+							{ "n", 23720 },	-- Theramore Prisoner
+							{ "i", 33061 },	-- Grimtotem Key
+						},
 						crs = {
 							23592,	-- Grimtotem Breaker
 							23714,	-- Grimtotem Elder
@@ -2796,8 +2802,10 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				lvl = 33,
 				groups = {
 					objective(1, {	-- 0/1 Grimtotem Battle Plan
-						provider = { "i", 33051 },	-- Grimtotem Battle Plan
-						cost = { { "i", 33050, 4 } },	-- Grimtotem Note
+						providers = {
+							{ "i", 33051 },	-- Grimtotem Battle Plan
+							{ "i", 33050 },	-- Grimtotem Note
+						},
 						cr = 23714,	-- Grimtotem Elder
 					}),
 				},

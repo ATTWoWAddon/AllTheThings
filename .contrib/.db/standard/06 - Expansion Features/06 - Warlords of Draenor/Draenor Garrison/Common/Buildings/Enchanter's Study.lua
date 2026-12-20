@@ -16,8 +16,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							{ 35.2, 34.0, LUNARFALL },
 							{ 40.8, 54.8, FROSTWALL },
 						},
-						cost = { { "i", 109693, 50 } },	-- 50x Draenic Dust
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/50 Draenic Dust
+								cost = {{ "i", 109693, 50 }},	-- 50x Draenic Dust
+							}),
+						},
 					}),
 					q(36310, {	-- The Arakkoan Enchanter [A]
 						sourceQuest = 36308,	-- Enchanted Highmaul Bracer

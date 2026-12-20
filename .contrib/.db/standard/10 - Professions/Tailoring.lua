@@ -61,12 +61,12 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Sample of Primal Mooncloth
-							provider = { "i", 31530 },	-- Sample of Primal Mooncloth
-							coord = { 80.0, 65.0, ZANGARMARSH },
-							cost = {
-								{ "i", 31524, 1 },	-- Square of Imbued Netherweave
-								{ "i", 31525, 1 },	-- Vial of Primal Reagents
+							providers = {
+								{ "i", 31530 },	-- Sample of Primal Mooncloth
+								{ "i", 31524 },	-- Square of Imbued Netherweave
+								{ "i", 31525 },	-- Vial of Primal Reagents
 							},
+							coord = { 80.0, 65.0, ZANGARMARSH },
 						}),
 						r(MOONCLOTH_TAILORING),
 						i(31522, {	-- Primal Mooncloth Supplies
@@ -108,11 +108,11 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Nether-wraith Essence
-							provider = { "i", 31741 },	-- Nether-wraith Essence
-							cr = 22408,	-- Furious Nether-wraith
-							cost = {
-								{ "i", 31742, 1 },	-- Nether-wraith Beacon
+							providers = {
+								{ "i", 31741 },	-- Nether-wraith Essence
+								{ "i", 31742 },	-- Nether-wraith Beacon
 							},
+							cr = 22408,	-- Furious Nether-wraith
 						}),
 						r(SPELLFIRE_TAILORING),
 					},

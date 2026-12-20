@@ -16,8 +16,12 @@ local HARIKA_THE_HORRID = n(165290, {	-- Harika the Horrid
 			description = "This quest is offered in order to make Harika attackable.\n\nSeek out a Dredhollow Bolt in Dredhollow north-east from here.\nAfter completing the quest, talk to Wingsmash and tell him to Smash.",
 			provider = { "n", 165327 },	-- Wingsmash
 			coord = { 46.30, 77.7, REVENDRETH },
-			cost = { { "i", 176397, 1 } },	-- 1x Dredhollow Bolt
 			repeatable = true,
+			groups = {
+				objective(1, {	-- 0/1 Dredhollow Bolt
+					cost = {{ "i", 176397, 1 }},	-- Dredhollow Bolt
+				}),
+			},
 		}),
 		o(348676, {	-- Ballista Bolt
 			coords = {

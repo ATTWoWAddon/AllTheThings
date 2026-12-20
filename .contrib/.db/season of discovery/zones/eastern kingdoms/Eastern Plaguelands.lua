@@ -381,9 +381,11 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					{ 81.6, 60.0, EASTERN_PLAGUELANDS },
 				},
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = { { "i", 12844, 25 } },	-- Argent Dawn Valor Token
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/25 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 25 }},	-- 25x Argent Dawn Valor Token
+					}),
 					i(18182),	-- Chromatic Mantle of the Dawn
 				},
 			}),
@@ -405,10 +407,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				coords = {
 					{ 81.4, 59.8, EASTERN_PLAGUELANDS },
 				},
-				cost = { { "i", 12843, 1 } },	-- Corruptor's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Corruptor's Scourgestone
+						cost = {{ "i", 12843, 1 }},	-- Corruptor's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
@@ -738,10 +742,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				coords = {
 					{ 81.4, 59.8, EASTERN_PLAGUELANDS },
 				},
-				cost = { { "i", 12841, 10 } },	-- Invader's Scourgestones
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Invader's Scourgestones
+						cost = {{ "i", 12841, 10 }},	-- 10x Invader's Scourgestones
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
@@ -751,8 +757,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					{ 81.6, 60.0, EASTERN_PLAGUELANDS },
 				},
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = { { "i", 12844, 10 } },	-- Argent Dawn Valor Token
 				lvl = 55,
+				groups = {
+					objective(1, {	-- 0/10 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 10 }},	-- 10x Argent Dawn Valor Token
+					}),
+				},
 			}),
 			q(5206, {	-- Marauders of Darrowshire
 				sourceQuests = {
@@ -782,10 +792,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				coords = {
 					{ 81.4, 59.8, EASTERN_PLAGUELANDS },
 				},
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- 20x Minion's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
@@ -864,11 +876,11 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Pamela's Doll
-						provider = { "i", 12885 },	-- Pamela's Doll
-						cost = {
-							{ "i", 12886, 1 },	-- Pamela's Doll's Head
-							{ "i", 12887, 1 },	-- Pamela's Doll's Left Side
-							{ "i", 12888, 1 },	-- Pamela's Doll's Right Side
+						providers = {
+							{ "i", 12885 },	-- Pamela's Doll
+							{ "i", 12886 },	-- Pamela's Doll's Head
+							{ "i", 12887 },	-- Pamela's Doll's Left Side
+							{ "i", 12888 },	-- Pamela's Doll's Right Side
 						},
 					}),
 				},
@@ -1023,13 +1035,21 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				coords = {
 					{ 80.6, 58.0, EASTERN_PLAGUELANDS },
 				},
-				cost = {
-					{ "i", 10562, 8 },	-- Hi-Explosive Bomb
-					{ "i", 10560, 8 },	-- Unstable Trigger
-					{ "i", 12359, 2 },	-- Thorium Bar
-					{ "i", 11128, 1 },	-- Golden Rod
-				},
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/2 Thorium Bar
+						cost = {{ "i", 12359, 2 }},	-- 2x Thorium Bar
+					}),
+					objective(2, {	-- 0/1 Golden Rod
+						cost = {{ "i", 11128, 1 }},	-- Golden Rod
+					}),
+					objective(3, {	-- 0/8 Hi-Explosive Bomb
+						cost = {{ "i", 10562, 8 }},	-- 8x Hi-Explosive Bomb
+					}),
+					objective(4, {	-- 0/8 Unstable Trigger
+						cost = {{ "i", 10560, 8 }},	-- 8x Unstable Trigger
+					}),
+				},
 			}),
 			applyclassicphase(SOD_PHASE_FOUR, q(84590, {	-- The Balance of Light and Shadow
 				sourceQuest = 7621,	-- A Warning

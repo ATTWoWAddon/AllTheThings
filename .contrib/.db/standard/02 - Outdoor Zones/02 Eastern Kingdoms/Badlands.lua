@@ -381,8 +381,10 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/3 Vessel of Dragon's Blood
-						provider = { "i", 7867 },	-- Vessel of Dragon's Blood
-						cost = { { "i", 7866, 1 } },	-- Empty Thaumaturgy Vessel
+						providers = {
+							{ "i", 7867 },	-- Vessel of Dragon's Blood
+							{ "i", 7866 },	-- Empty Thaumaturgy Vessel
+						},
 						cr = 2726,	-- Scorched Guardian
 					}),
 					i(7870, {	-- Thaumaturgy Vessel Lockbox
@@ -402,10 +404,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2817,	-- Rigglefuzz
 				coord = { 42.39, 52.93, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3404, 4 } },	-- Buzzard Wing
 				lvl = 33,
 				sym = {{ "select", "itemID", 4457 }},	-- Barbecued Buzzard Wing
 				groups = {
+					objective(1, {	-- 0/4 Buzzard Wing
+						cost = {{ "i", 3404, 4 }},	-- 4x Buzzard Wing
+					}),
 					i(4609),	-- Recipe: Barbecued Buzzard Wing (available from a vendor still) (RECIPE!)
 				},
 			}),
@@ -455,8 +459,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2921,	-- Lotwil Veriatus
 				coord = { 26.0, 44.9, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3829, 1 } },	-- Frost Oil
 				lvl = 35,
+				groups = {
+					objective(1, {	-- 0/1 Frost Oil
+						cost = {{ "i", 3829, 1 }},	-- Frost Oil
+					}),
+				},
 			}),
 			q(1419, {	-- Coyote Thieves
 				qg = 5394,	-- Neeka Bloodscar
@@ -636,8 +644,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2921,	-- Lotwil Veriatus
 				coord = { 26.0, 44.9, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4389, 1 } },	-- Gyrochronatom
 				lvl = 35,
+				groups = {
+					objective(1, {	-- 0/1 Gyrochronatom
+						cost = {{ "i", 4389, 1 }},	-- Gyrochronatom
+					}),
+				},
 			}),
 			q(27833, {	-- Half-Ton Holdouts
 				qg = 46972,	-- Terrance Storm
@@ -790,12 +802,14 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2920,	-- Lucien Tosselwrench
 				coord = { 25.8, 44.2, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 929, 1 },	-- Healing Potion
-					{ "i", 3823, 1 },	-- Lesser Invisibility Potion
-				},
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/1 Healing Potion
+						cost = {{ "i", 929, 1 }},	-- Healing Potion
+					}),
+					objective(2, {	-- 0/1 Lesser Invisibility Potion
+						cost = {{ "i", 3823, 1 }},	-- Lesser Invisibility Potion
+					}),
 					i(4624),	-- Recipe: Lesser Stoneshield Potion (RECIPE!)
 					i(4623),	-- Lesser Stoneshield Potion
 				},
@@ -882,9 +896,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 42.39, 52.93, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRANGLETHORN_VALE },
-				cost = { { "i", 4611, 9 } },	-- Blue Pearl
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/9 Blue Pearl
+						cost = {{ "i", 4611, 9 }},	-- 9x Blue Pearl
+					}),
 					i(4086),	-- Flash Rifle
 					i(5248),	-- Flash Wand
 					-- #if BEFORE 4.0.3
@@ -1067,9 +1083,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2920,	-- Lucien Tosselwrench
 				coord = { 25.8, 44.4, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2868, 1 } },	-- Patterned Bronze Bracers
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/1 Patterned Bronze Bracers
+						cost = {{ "i", 2868, 1 }},	-- Patterned Bronze Bracers
+					}),
 					i(4979),	-- Enchanted Stonecloth Bracers
 				},
 			}),
@@ -1371,9 +1389,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 						cr = 2417,	-- Grel'borg the Miser
 					}),
 					objective(2, {	-- 0/1 Hand of Dagun
-						provider = { "i", 4641 },	-- Hand of Dagun
+						providers = {
+							{ "i", 4641 },	-- Hand of Dagun
+							{ "i", 4639 },	-- Enchanted Sea Kelp
+						},
 						coord = { 60.4, 12.2, DUSTWALLOW_MARSH },
-						cost = { { "i", 4639, 1 } },	-- Enchanted Sea Kelp
 						cr = 2937,	-- Dagun the Ravenous
 					}),
 					objective(3, {	-- 0/1 The Legacy Heart

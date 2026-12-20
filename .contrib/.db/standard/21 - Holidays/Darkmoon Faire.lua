@@ -2026,7 +2026,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 							{ "i", 72058 },	-- Crunchy Frog
 							{ "i", 72056 },	-- Plump Frogs
 						},
-						cost = { { "i", 30817, 5 } },	-- x5 Simple Flour
+						cost = {{ "i", 30817, 5 }},	-- 5x Simple Flour
 					}),
 					DARKMOON_GAME_TOKEN,
 					DARKMOON_PRIZE_TICKET,
@@ -2536,7 +2536,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 							{ "i", 71972 },	-- Prophetic Ink
 							{ "i", 71971 },	-- Bundle of Exotic Herbs
 						},
-						cost = { { "i", 39354, 5 } },	-- Light Parchment
+						cost = {{ "i", 39354, 5 }},	-- 5x Light Parchment
 					}),
 					DARKMOON_GAME_TOKEN,
 					DARKMOON_PRIZE_TICKET,

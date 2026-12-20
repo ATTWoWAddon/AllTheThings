@@ -1628,9 +1628,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					sourceQuest = 34284,	-- Garrison Campaign: The Search for Owynn Graddock
 					qg = 78056,	-- Owynn Graddock <SI:7>
 					coord = { 48.8, 14.6, FROSTFIRE_RIDGE },
-					cost = { { "i", 110116, 1 } },	-- Bloodmaul Shackle Key
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Bloodmaul Shackle Key
+							cost = {{ "i", 110116, 1 }},	-- Bloodmaul Shackle Key
+						}),
 						objective(2, {	-- 0/1 Owynn's Shackle Unlocked
 							provider = { "o", 228534 },	-- Owynn's Shackle
 							coord = { 48.8, 14.7, FROSTFIRE_RIDGE },
@@ -1641,12 +1643,18 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					sourceQuest = 34281,	-- Out of the Chains
 					qg = 78056,	-- Owynn Graddock <SI:7>
 					coord = { 48.8, 14.6, FROSTFIRE_RIDGE },
-					cost = {
-						{ "i", 110229, 1 },	-- Owynn's Armor
-						{ "i", 110232, 1 },	-- Owynn's Dagger
-						{ "i", 110149, 1 },	-- Owynn's Mace
-					},
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Owynn's Armor
+							cost = {{ "i", 110229, 1 }},	-- Owynn's Armor
+						}),
+						objective(2, {	-- 0/1 Owynn's Dagger
+							cost = {{ "i", 110232, 1 }},	-- Owynn's Dagger
+						}),
+						objective(3, {	-- 0/1 Owynn's Mace
+							cost = {{ "i", 110149, 1 }},	-- Owynn's Mace
+						}),
+					},
 				}),
 				q(34286, {	-- Seeking the Truth
 					sourceQuest = 34285,	-- Gearing Up
@@ -1685,8 +1693,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					sourceQuest = 34362,	-- The Shadow Gate
 					qg = 78428,	-- Orlana Strongbrow
 					coord = { 39.6, 23.4, FROSTFIRE_RIDGE },
-					cost = { { "i", 110378, 5 } },	-- Borgal's Totem
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Borgal's Totem
+							cost = {{ "i", 110378, 5 }},	-- 5x Borgal's Totem
+						}),
+					},
 				}),
 				q(34289, {	-- Soulgrinder Survivor
 					sourceQuests = {
@@ -4022,14 +4034,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 34.5, 33.0, LUNARFALL },
 					{ 40.2, 56.0, FROSTWALL },
 				},
-				cost = {
-					{ "i", 109125, 10 },	-- 10x Fireweed
-					{ "i", 109126, 10 },	-- 10x Gorgrond Flytrap
-					{ "i", 109128, 10 },	-- 10x Nagrand Arrowbloom
-					{ "i", 109127, 10 },	-- 10x Starflower
-					{ "i", 109129, 10 },	-- 10x Talador Orchid
-				},
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/10 Fireweed
+						cost = {{ "i", 109125, 10 }},	-- 10x Fireweed
+					}),
+					objective(2, {	-- 0/10 Starflower
+						cost = {{ "i", 109127, 10 }},	-- 10x Starflower
+					}),
+					objective(3, {	-- 0/10 Talador Orchid
+						cost = {{ "i", 109129, 10 }},	-- 10x Talador Orchid
+					}),
+					objective(4, {	-- 0/10 Gorgrond Flytrap
+						cost = {{ "i", 109126, 10 }},	-- 10x Gorgrond Flytrap
+					}),
+					objective(5, {	-- 0/10 Nagrand Arrowbloom
+						cost = {{ "i", 109128, 10 }},	-- 10x Nagrand Arrowbloom
+					}),
+				},
 			}),
 			q(36953, {	-- It's a Matter of Strategy
 				providers = {
@@ -4313,8 +4335,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 40.4, 56.2, FROSTWALL },
 					{ 34.6, 33.0, LUNARFALL },
 				},
-				cost = { { "i", 110609, 50 } },	-- 50x Raw Beast Hide
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/50 Raw Beast Hide
+						cost = {{ "i", 110609, 50 }},	-- 50x Raw Beast Hide
+					}),
+				},
 			}),
 			q(37288, {	-- Resources in Ashran
 				-- sourceQuests = {  },	--
@@ -4434,8 +4460,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					91034,	-- Calvo Klyne (Horde)
 					91025,	-- Dorothy "Two" (Alliance)
 				},
-				cost = { { "i", 111557, 50 } },	-- 50x Sumptuous Fur
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/50 Sumptuous Fur
+						cost = {{ "i", 111557, 50 }},	-- 50x Sumptuous Fur
+					}),
+				},
 			}),
 			q(34674, {	-- Taking the Fight to Nagrand
 				description = WOD_CHROMIE_TIME_DESCRIPTION,

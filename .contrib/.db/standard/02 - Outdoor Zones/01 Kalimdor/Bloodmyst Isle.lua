@@ -266,8 +266,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 20,
 					groups = {
 						objective(1, {	-- 0/1 Filled Bota Bag
-							provider = { "i", 23750 },	-- Filled Bota Bag
-							cost = { { "i", 23749, 1 } },	-- Empty Bota Bag
+							providers = {
+								{ "i", 23750 },	-- Filled Bota Bag
+								{ "i", 23749 },	-- Empty Bota Bag
+							},
 							coord = { 33.0, 37.0, ASHENVALE },
 						}),
 					},
@@ -282,9 +284,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 20,
 					groups = {
 						objective(1, {	-- 0/1 Head of Tel'athion
-							provider = { "i", 23997 },	-- Head of Tel'athion
+							providers = {
+								{ "i", 23997 },	-- Head of Tel'athion
+								{ "i", 23751 },	-- Skin of Purest Water
+							},
 							coord = { 25.8, 40.8, BLOODMYST_ISLE },
-							cost = { { "i", 23751, 1 } },	-- Skin of Purest Water
 							cr = 17359,	-- Tel'athion the Impure
 						}),
 					},
@@ -490,8 +494,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(16, 16, 1),
 					groups = {
 						objective(1, {	-- 0/1 Bloodmyst Water Sample
-							provider = { "i", 24317 },	-- Bloodmyst Water Sample
-							cost = { { "i", 24318, 1 } },	-- Water Sample Flask
+							providers = {
+								{ "i", 24317 },	-- Bloodmyst Water Sample
+								{ "i", 24318 },	-- Water Sample Flask
+							},
 							coord = { 34.0, 33.0, BLOODMYST_ISLE },
 						}),
 					},
@@ -688,10 +694,12 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				q(9641, {	-- Irradiated Crystal Shards
 					qg = 17684,	-- Vindicator Boros
 					coord = { 55.4, 55.2, BLOODMYST_ISLE },
-					cost = { { "i", 23984, 10 } },	-- Irradiated Crystal Shard
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(13, 13, 1),
 					groups = {
+						objective(1, {	-- 0/10 Irradiated Crystal Shard
+							cost = {{ "i", 23984, 10 }},	-- 10x Irradiated Crystal Shard
+						}),
 						i(23985),	-- Crystal of Vitality
 						i(23986),	-- Crystal of Insight
 						i(23989),	-- Crystal of Ferocity
@@ -722,9 +730,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "i",  23878 },	-- Impact Site Crystal Sample
 								{ "o", 181779 },	-- Impact Site Crystal
+								{ "i", 23875 },	-- Crystal Mining Pick
 							},
 							coord = { 58.0, 83.0, BLOODMYST_ISLE },
-							cost = { { "i", 23875, 1 } },	-- Crystal Mining Pick
 						}),
 						i(26006),	-- Crystal-Flecked Pants
 						i(26032),	-- Crystal-Studded Legguards
@@ -802,8 +810,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
 						objective(1, {	-- Matis the Cruel captured
-							provider = { "n", 17664 },	-- Matis the Cruel
-							cost = { { "i", 24278, 1 } },	-- Flare Gun
+							providers = {
+								{ "n", 17664 },	-- Matis the Cruel
+								{ "i", 24278 },	-- Flare Gun
+							},
 							coord = { 27.4, 51.4, BLOODMYST_ISLE },
 						}),
 						-- #if AFTER LEGION
@@ -818,11 +828,13 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9641,	-- Irradiated Crystal Shards
 					qg = 17684,	-- Vindicator Boros
 					coord = { 55.4, 55.2, BLOODMYST_ISLE },
-					cost = { { "i", 23984, 10 } },	-- Irradiated Crystal Shard
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(13, 13, 1),
 					groups = {
+						objective(1, {	-- 0/10 Irradiated Crystal Shard
+							cost = {{ "i", 23984, 10 }},	-- 10x Irradiated Crystal Shard
+						}),
 						i(23985),	-- Crystal of Vitality
 						i(23986),	-- Crystal of Insight
 						i(23989),	-- Crystal of Ferocity
@@ -911,9 +923,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(19, 19, 1),
 					groups = {
 						objective(1, {	-- Razormaw slain
-							provider = { "n", 17592 },	-- Razormaw
+							providers = {
+								{ "n", 17592 },	-- Razormaw
+								{ "i", 24221 },	-- Bundle of Dragon Bones
+							},
 							coord = { 72.8, 20.8, BLOODMYST_ISLE },
-							cost = { { "i", 24221, 1 } },	-- Bundle of Dragon Bones
 						}),
 						i(24348),	-- Breastplate of the Dragon Slayer
 						-- #if AFTER LEGION
@@ -975,9 +989,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
 						objective(1, {	-- Princess Stillpine Saved
-							provider = { "n", 17682 },	-- Princess Stillpine
+							providers = {
+								{ "n", 17682 },	-- Princess Stillpine
+								{ "i", 24099 },	-- The High Chief's Key
+							},
 							coord = { 64.2, 76.7, BLOODMYST_ISLE },
-							cost = { { "i", 24099, 1 } },	-- The High Chief's Key
 							cr = 17702,	-- High Chief Bristlelimb
 						}),
 						-- #if AFTER LEGION
@@ -1081,8 +1097,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
 						objective(1, {	-- 0/1 Axxarien Crystal Sample
-							provider = { "i", 23880 },	-- Axxarien Crystal Sample
-							cost = { { "i", 23877, 1 } },	-- Crystal Mining Pick
+							providers = {
+								{ "i", 23880 },	-- Axxarien Crystal Sample
+								{ "i", 23877 },	-- Crystal Mining Pick
+							},
 							coord = { 41.0, 29.0, BLOODMYST_ISLE },
 						}),
 					},
@@ -1157,8 +1175,8 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "i",  23879 },	-- Altered Crystal Sample
 								{ "o", 181780 },	-- Altered Bloodmyst Crystal
+								{ "i", 23876 },	-- Crystal Mining Pick
 							},
-							cost = { { "i", 23876, 1 } },	-- Crystal Mining Pick
 							coord = { 45.0, 47.0, BLOODMYST_ISLE },
 						}),
 					},

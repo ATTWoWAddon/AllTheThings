@@ -564,9 +564,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 			q(8249, {	-- Junkboxes Needed (1/2)
 				qg = 6707,	-- Fahrad <Grand Master Rogue>
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
-				cost = {{ "i", 16885, 5 }},	-- Heavy Junkbox
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/5 Heavy Junkbox
+						cost = {{ "i", 16885, 5 }},	-- 5x Heavy Junkbox
+					}),
 					i(20086),	-- Dusksteel Throwing Knife
 				},
 			}),
@@ -770,10 +772,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qg = 6766,	-- Ravenholdt Guard <Assassin's League>
 				coord = { 85.2, 79.4, MAP.ALTERAC_MOUNTAINS },
 				maxReputation = { FACTION_RAVENHOLDT, FRIENDLY },
-				cost = {{ "i", 17124, 1 }},	-- Syndicate Emblem
 				classes = { ROGUE },
 				repeatable = true,
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Syndicate Emblem
+						cost = {{ "i", 17124, 1 }},	-- Syndicate Emblem
+					}),
+				},
 			}),
 			q(96779, {	-- Syndicate Sabotage
 				qg = 13085,	-- Myrokos Silentform
@@ -940,10 +946,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				lockCriteria = { 1, "questID", 533 },	-- Infiltration (Can only be completed while on this quest)
 				qg = 2333,	-- Henchman Valik
 				coord = { 57.15, 69.50, MAP.ALTERAC_MOUNTAINS },
-				cost = { { "i", 3703, 1 } },	-- Southshore Stout
 				races = HORDE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Southshore Stout
+						cost = {{ "i", 3703, 1 }},	-- Southshore Stout
+					}),
 					i(3601),	-- Syndicate Missive
 				},
 			}),

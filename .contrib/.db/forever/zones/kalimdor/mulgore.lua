@@ -853,8 +853,8 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						providers = {
 							{ "i", 4703 },	-- Broken Tools
 							{ "o", 1685 },	-- Forge
+							{ "i", 4702 },	-- Prospector's Pick
 						},
-						cost = { { "i", 4702, 5 } },	-- Prospector's Pick
 						coord = { 34.0, 46.0, MAP.MULGORE },
 						crs = {
 							2990,	-- Bael'dun Appraiser

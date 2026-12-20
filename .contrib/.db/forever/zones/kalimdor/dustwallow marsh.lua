@@ -373,9 +373,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				lvl = 30,
 				groups = {
 					objective(2, {	-- 0/1 Bolt Charged Bramble
-						provider = { "i", 7272 },	-- Bolt Charged Bramble
+						providers = {
+							{ "i", 7272 },	-- Bolt Charged Bramble
+							{ "i", 7273 },	-- Witherbark Totem Stick
+						},
 						coord = { 52.0, 51.0, MAP.ARATHI_HIGHLANDS },
-						cost = { { "i", 7273, 10 } },	-- Witherbark Totem Stick
 						crs = {
 							2554,	-- Witherbark Axe Thrower
 							2558,	-- Witherbark Berserker

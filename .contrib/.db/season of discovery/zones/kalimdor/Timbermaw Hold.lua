@@ -82,9 +82,13 @@ maproot(KALIMDOR, {
 					qg = 11556,	-- Salfa
 					coord = { 27.8, 34.6, WINTERSPRING },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
-					cost = { { "i", 21383, 5 } },	-- Winterfall Spirit Beads
 					repeatable = true,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/5 Winterfall Spirit Beads
+							cost = {{ "i", 21383, 5 }},	-- 5x Winterfall Spirit Beads
+						}),
+					},
 				}),
 				q(8461, {	-- Deadwood of the North
 					qg = 15395,	-- Nafien
@@ -111,9 +115,13 @@ maproot(KALIMDOR, {
 					qg = 11554,	-- Grazle
 					coord = { 50.9, 85.0, FELWOOD },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
-					cost = { { "i", 21377, 5 } },	-- Deadwood Headdress Feather
 					repeatable = true,
 					lvl = 45,
+					groups = {
+						objective(1, {	-- 0/5 Deadwood Headdress Feather
+							cost = {{ "i", 21377, 5 }},	-- 5x Deadwood Headdress Feather
+						}),
+					},
 				}),
 				applyclassicphase(SOD_PHASE_FOUR, q(84777, {	-- Feathers for Nafien
 					sourceQuest = 8460,	-- Timbermaw Ally
@@ -131,9 +139,13 @@ maproot(KALIMDOR, {
 					coord = { 64.8, 8.2, FELWOOD },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 					timeline = { REMOVED_1_15_3 },
-					cost = { { "i", 21377, 5 } },	-- Deadwood Headdress Feather
 					repeatable = true,
 					lvl = 45,
+					groups = {
+						objective(1, {	-- 0/5 Deadwood Headdress Feather
+							cost = {{ "i", 21377, 5 }},	-- 5x Deadwood Headdress Feather
+						}),
+					},
 				}),
 				q(6031, {	-- Runecloth
 					qg = 11557,	-- Meilosh
@@ -141,9 +153,11 @@ maproot(KALIMDOR, {
 						{ 65.6, 2.8, FELWOOD },
 					},
 					minReputation = { FACTION_TIMBERMAW_HOLD, FRIENDLY },
-					cost = { { "i", 14047, 30 } },	-- Runecloth
 					lvl = 40,
 					groups = {
+						objective(1, {	-- 0/30 Runecloth
+							cost = {{ "i", 14047, 30 }},	-- 30x Runecloth
+						}),
 						i(15822),	-- Shadowskin Spaulders
 						i(15823),	-- Bricksteel Gauntlets
 					},
@@ -154,10 +168,12 @@ maproot(KALIMDOR, {
 						{ 65.6, 2.8, FELWOOD },
 					},
 					minReputation = { FACTION_TIMBERMAW_HOLD, FRIENDLY },
-					cost = { { "i", 14342, 2 } },	-- Mooncloth
 					requireSkill = TAILORING,
 					lvl = 40,
 					groups = {
+						objective(1, {	-- 0/2 Mooncloth
+							cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+						}),
 						recipe(19435),	-- Mooncloth Boots
 					},
 				}),
@@ -198,9 +214,11 @@ maproot(KALIMDOR, {
 					lvl = 45,
 					groups = {
 						objective(1, {	-- 0/1 Essence of Xandivious
-							provider = { "i", 21145 },	-- Essence of Xandivious
+							providers = {
+								{ "i", 21145 },	-- Essence of Xandivious
+								{ "i", 21144 },	-- Demon Summoning Torch
+							},
 							coord = { 68.0, 37.6, WINTERSPRING },
-							cost = { { "i", 21144, 1 } },	-- Demon Summoning Torch
 							cr = 15623,	-- Xandivious
 						}),
 						i(21326),	-- Defender of the Timbermaw

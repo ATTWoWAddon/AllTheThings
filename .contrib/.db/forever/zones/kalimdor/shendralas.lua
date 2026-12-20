@@ -184,9 +184,11 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 						},
 					}),
 					objective(2, {	-- 0/3 Imbued Tears
-						provider = { "i", 254840 },	-- Imbued Tears
+						providers = {
+							{ "i", 254840 },	-- Imbued Tears
+							{ "i", 254432 },	-- Carved Centaur Totem
+						},
 						coord = { 74.8, 68.0, MAP.DESOLACE },
-						cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
 						cr = 5398,	-- Warug
 					}),
 				},
@@ -447,14 +449,18 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 						coord = { 46.0, 78.1, MAP.SHENDRALAS },
 					}),
 					objective(2, {	-- 0/1 Western pylon repaired
-						provider = { "i", 271882 },	-- Pile of Pylon Parts (PQI!)
+						providers = {
+							{ "i", 271882 },	-- Pile of Pylon Parts (PQI!)
+							{ "i", 255667 },	-- Coalesced Mana Crystal
+						},
 						coord = { 43.7, 34.6, MAP.SHENDRALAS },
-						cost = {{ "i", 255667, 4 }},	-- 4x Coalesced Mana Crystal
 					}),
 					objective(3, {	-- 0/1 Eastern pylon repaired
-						provider = { "i", 271882 },	-- Pile of Pylon Parts (PQI!)
+						providers = {
+							{ "i", 271882 },	-- Pile of Pylon Parts (PQI!)
+							{ "i", 255667 },	-- Coalesced Mana Crystal
+						},
 						coord = { 73.5, 23.1, MAP.SHENDRALAS },
-						cost = {{ "i", 255667, 4 }},	-- 4x Coalesced Mana Crystal
 					}),
 					i(255667, {	-- Coalesced Mana Crystal
 						coords = {

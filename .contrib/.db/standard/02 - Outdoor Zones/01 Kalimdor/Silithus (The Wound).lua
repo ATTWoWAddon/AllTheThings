@@ -96,21 +96,33 @@ maproot(KALIMDOR, {
 							sourceQuest = 57275,	-- Something in Your Mind
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 63.9, REPAIRED_CHAMBER_OF_HEART },
-							cost = { { "i", 171176, 20 } },	-- 20x Shred of Insanity
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/20 Shred of Insanity
+									cost = {{ "i", 171176, 20 }},	-- 20x Shred of Insanity
+								}),
+							},
 						}),
 						q(57276, {	-- Maintaining Focus (H)
 							sourceQuest = 57275,	-- Something in Your Mind
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 63.9, REPAIRED_CHAMBER_OF_HEART },
-							cost = { { "i", 171176, 20 } },	-- 20x Shred of Insanity
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/20 Shred of Insanity
+									cost = {{ "i", 171176, 20 }},	-- 20x Shred of Insanity
+								}),
+							},
 						}),
 						q(57462, {	-- Dream Catcher
 							sourceQuests = { 57276, 57464 },	-- Maintaining Focus (A, H)
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 63.9, REPAIRED_CHAMBER_OF_HEART },
-							cost = { { "i", 171176, 200 } },	-- 200x Shred of Insanity
+							groups = {
+								objective(1, {	-- 0/200 Shred of Insanity
+									cost = {{ "i", 171176, 200 }},	-- 200x Shred of Insanity
+								}),
+							},
 						}),
 					})),
 					n(QUESTS, {
@@ -997,8 +1009,10 @@ maproot(KALIMDOR, {
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
-							cost = { { "i", 174782, 1 } },	-- Fear and Flesh
 							groups = {
+								objective(1, {	-- 0/1 Fear and Flesh
+									cost = {{ "i", 174782, 1 }},	-- Fear and Flesh
+								}),
 								i(169223, {	-- Ashjra'kamas, Shroud of Resolve
 									bonusID = 6277,	-- (Rank 6 Appearance)
 								}),
@@ -1212,8 +1226,10 @@ maproot(KALIMDOR, {
 							qg = 155496,	-- Wrathion
 							coord = { 46.1, 64.0, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_3_0 },
-							cost = { { "i", 174784, 1 } },	-- The Final Truth
 							groups = {
+								objective(1, {	-- 0/1 The Final Truth
+									cost = {{ "i", 174784, 1 }},	-- The Final Truth
+								}),
 								i(169223, {	-- Ashjra'kamas, Shroud of Resolve
 									bonusID = 6283,	-- (Rank 12 Appearance)
 								}),

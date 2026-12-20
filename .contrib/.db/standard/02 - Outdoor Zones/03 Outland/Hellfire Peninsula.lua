@@ -1219,11 +1219,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						{ "o", 185302 },	-- Fei Fei's Cache
 					},
 					coord = { 56.4, 62.9, HELLFIRE_PENINSULA },
-					cost = { { "i", 31799, 1 } },	-- Fei Fei Doggy Treat
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(58, 58, 10),
 					groups = {
+						objective(1, {	-- 0/1 Fei Fei Doggy Treat
+							cost = {{ "i", 31799, 1 }},	-- Fei Fei Doggy Treat
+						}),
 						i(31795),	-- Draenei Prayer Beads
 					},
 				}),
@@ -1344,9 +1346,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(9563, {	-- Gaining Mirren's Trust
 					qg = 16851,	-- Mirren Longbeard
 					coord = { 23.9, 72.3, HELLFIRE_PENINSULA },
-					cost = { { "i", 23848, 1 } },	-- Nethergarde Bitter
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(60, 60, 10),
+					groups = {
+						objective(1, {	-- 0/1 Nethergarde Bitter
+							cost = {{ "i", 23848, 1 }},	-- Nethergarde Bitter
+						}),
+					},
 				}),
 				q(10382, {	-- Go to the Front
 					sourceQuest = 10163,	-- Mission: The Abyssal Shelf
@@ -1381,10 +1387,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(58, 58, 10),
 					groups = {
 						objective(1, {	-- 0/8 Purified Helboar Meat
-							provider = { "i", 23248 },	-- Purified Helboar Meat
-							cost = {
-								{ "i", 23268, 1 },	-- Purification Mixture
-								{ "i", 23270, 1 },	-- Tainted Helboar Meat
+							providers = {
+								{ "i", 23248 },	-- Purified Helboar Meat
+								{ "i", 23268 },	-- Purification Mixture
+								{ "i", 23270 },	-- Tainted Helboar Meat
 							},
 							crs = {
 								16863,	-- Deranged Helboar

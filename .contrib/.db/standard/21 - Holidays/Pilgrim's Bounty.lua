@@ -242,9 +242,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Candied Sweet Potato
-							provider = { "i", 44839 },	-- Candied Sweet Potato
+							providers = {
+								{ "i", 44839 },	-- Candied Sweet Potato
+								{ "i", 44855 },	-- Teldrassil Sweet Potato
+							},
 							cost = {
-								{ "i", 44855, 5 },	-- Teldrassil Sweet Potato
 								{ "i", 44853, 5 },	-- Honey
 								{ "i", 44835, 5 },	-- Autumnal Herbs
 							},
@@ -259,9 +261,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Candied Sweet Potato
-							provider = { "i", 44839 },	-- Candied Sweet Potato
+							providers = {
+								{ "i", 44839 },	-- Candied Sweet Potato
+								{ "i", 46797 },	-- Mulgore Sweet Potato
+							},
 							cost = {
-								{ "i", 46797, 5 },	-- Mulgore Sweet Potato
 								{ "i", 44853, 5 },	-- Honey
 								{ "i", 44835, 5 },	-- Autumnal Herbs
 							},
@@ -292,11 +296,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Cranberry Chutney
-							provider = { "i", 44840 },	-- Cranberry Chutney
-							cost = {
-								{ "i", 44854, 5 },	-- Tangy Wetland Cranberries
-								{ "i", 44853, 5 },	-- Honey
+							providers = {
+								{ "i", 44840 },	-- Cranberry Chutney
+								{ "i", 44854 },	-- Tangy Wetland Cranberries
 							},
+							cost = {{ "i", 44853, 5 }},	-- 5x Honey
 						}),
 					},
 				}),
@@ -308,11 +312,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Cranberry Chutney
-							provider = { "i", 44840 },	-- Cranberry Chutney
-							cost = {
-								{ "i", 46793, 5 },	-- Tangy Southfury Cranberries
-								{ "i", 44853, 5 },	-- Honey
+							providers = {
+								{ "i", 44840 },	-- Cranberry Chutney
+								{ "i", 46793 },	-- Tangy Southfury Cranberries
 							},
+							cost = {{ "i", 44853, 5 }},	-- 5x Honey
 						}),
 					},
 				}),
@@ -423,11 +427,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Pumpkin Pie
-							provider = { "i", 44836 },	-- Pumpkin Pie
-							cost = {
-								{ "i", 46784, 5 },	-- Ripe Elwynn Pumpkin
-								{ "i", 44853, 5 },	-- Honey
+							providers = {
+								{ "i", 44836 },	-- Pumpkin Pie
+								{ "i", 46784 },	-- Ripe Elwynn Pumpkin
 							},
+							cost = {{ "i", 44853, 5 }},	-- 5x Honey
 						}),
 					},
 				}),
@@ -439,11 +443,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Pumpkin Pie
-							provider = { "i", 44836 },	-- Pumpkin Pie
-							cost = {
-								{ "i", 46796, 5 },	-- Ripe Tirisfal Pumpkin
-								{ "i", 44853, 5 },	-- Honey
+							providers = {
+								{ "i", 44836 },	-- Pumpkin Pie
+								{ "i", 46796 },	-- Ripe Tirisfal Pumpkin
 							},
+							cost = {{ "i", 44853, 5 }},	-- 5x Honey
 						}),
 					},
 				}),
@@ -533,11 +537,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Spice Bread Stuffing
-							provider = { "i", 44837 },	-- Spice Bread Stuffing
-							cost = {
-								{ "i", 30816, 5 },	-- Spice Bread
-								{ "i", 44835, 5 },	-- Autumnal Herbs
+							providers = {
+								{ "i", 44837 },	-- Spice Bread Stuffing
+								{ "i", 30816 },	-- Spice Bread
 							},
+							cost = {{ "i", 44835, 5 }},	-- 5x Autumnal Herbs
 						}),
 					},
 				}),
@@ -551,11 +555,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 					isYearly = true,
 					groups = {
 						objective(1, {	-- 0/5 Spice Bread Stuffing
-							provider = { "i", 44837 },	-- Spice Bread Stuffing
-							cost = {
-								{ "i", 30816, 5 },	-- Spice Bread
-								{ "i", 44835, 5 },	-- Autumnal Herbs
+							providers = {
+								{ "i", 44837 },	-- Spice Bread Stuffing
+								{ "i", 30816 },	-- Spice Bread
 							},
+							cost = {{ "i", 44835, 5 }},	-- 5x Autumnal Herbs
 						}),
 					},
 				}),

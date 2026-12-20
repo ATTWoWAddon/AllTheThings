@@ -31,13 +31,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			q(2583, {	-- A Boar's Vitality
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8392, 3 },	-- Blasted Boar Lung
-					{ "i", 8393, 2 },	-- Scorpok Pincer
-					{ "i", 8394, 1 },	-- Basilisk Brain
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Blasted Boar Lung
+						cost = {{ "i", 8392, 3 }},	-- 3x Blasted Boar Lung
+					}),
+					objective(2, {	-- 0/2 Scorpok Pincer
+						cost = {{ "i", 8393, 2 }},	-- 2x Scorpok Pincer
+					}),
+					objective(3, {	-- 0/1 Basilisk Brain
+						cost = {{ "i", 8394, 1 }},	-- Basilisk Brain
+					}),
 					i(8411),	-- Lung Juice Cocktail
 				},
 			}),
@@ -112,22 +116,26 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			q(3501, {	-- Everything Counts In Large Amounts
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, MAP.BLASTED_LANDS },
-				cost = { { "i", 10593, 1 } },	-- Imperfect Draenethyst Fragment
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Imperfect Draenethyst Fragment
+						cost = {{ "i", 10593, 1 }},	-- Imperfect Draenethyst Fragment
+					}),
 					i(12122),	-- Kum'isha's Junk
 				},
 			}),
 			q(2602, {	-- Infallible Mind
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8394, 10 },	-- Basilisk Brain
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Basilisk Brain
+						cost = {{ "i", 8394, 10 }},	-- 10x Basilisk Brain
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
 					i(8423),	-- Cerebral Cortex Compound
 				},
 			}),
@@ -143,11 +151,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				sourceQuest = 2521,	-- To Serve Kum'isha
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, MAP.BLASTED_LANDS },
-				cost = { { "i", 8244, 1 } },	-- Flawless Draenethyst Sphere
 				timeline = { TIMELINE.REMOVED_1_60_1 },
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Flawless Draenethyst Sphere
+						cost = {{ "i", 8244, 1 }},	-- Flawless Draenethyst Sphere
+					}),
 					i(10752),	-- Emerald Encrusted Chest
 				},
 			}),
@@ -167,10 +177,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				sourceQuest = 3501,	-- Everything Counts In Large Amounts
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, MAP.BLASTED_LANDS },
-				cost = { { "i", 10593, 1 } },	-- Imperfect Draenethyst Fragment
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Imperfect Draenethyst Fragment
+						cost = {{ "i", 10593, 1 }},	-- Imperfect Draenethyst Fragment
+					}),
 					i(12122),	-- Kum'isha's Junk
 				},
 			}),
@@ -185,14 +197,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				sourceQuest = 2581,	-- Snickerfang Jowls
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8391, 3 },	-- Snickerfang Jowl
-					{ "i", 8392, 2 },	-- Blasted Boar Lung
-					{ "i", 8393, 1 },	-- Scorpok Pincer
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Snickerfang Jowl
+						cost = {{ "i", 8391, 3 }},	-- 3x Snickerfang Jowl
+					}),
+					objective(2, {	-- 0/2 Blasted Boar Lung
+						cost = {{ "i", 8392, 2 }},	-- 2x Blasted Boar Lung
+					}),
+					objective(3, {	-- 0/1 Scorpok Pincer
+						cost = {{ "i", 8393, 1 }},	-- Scorpok Pincer
+					}),
 					i(8410),	-- R.O.I.D.S.
 				},
 			}),
@@ -208,27 +224,35 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				sourceQuest = 2585,	-- The Decisive Striker
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8393, 3 },	-- Scorpok Pincer
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-					{ "i", 8392, 1 },	-- Blasted Boar Lung
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Scorpok Pincer
+						cost = {{ "i", 8393, 3 }},	-- 3x Scorpok Pincer
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
+					objective(3, {	-- 0/1 Blasted Boar Lung
+						cost = {{ "i", 8392, 1 }},	-- Blasted Boar Lung
+					}),
 					i(8412),	-- Ground Scorpok Assay
 				},
 			}),
 			q(2581, {	-- Snickerfang Jowls
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8391, 3 },	-- Snickerfang Jowl
-					{ "i", 8392, 2 },	-- Blasted Boar Lung
-					{ "i", 8393, 1 },	-- Scorpok Pincer
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Snickerfang Jowl
+						cost = {{ "i", 8391, 3 }},	-- 3x Snickerfang Jowl
+					}),
+					objective(2, {	-- 0/2 Blasted Boar Lung
+						cost = {{ "i", 8392, 2 }},	-- 2x Blasted Boar Lung
+					}),
+					objective(3, {	-- 0/1 Scorpok Pincer
+						cost = {{ "i", 8393, 1 }},	-- Scorpok Pincer
+					}),
 					i(8410),	-- R.O.I.D.S.
 				},
 			}),
@@ -236,27 +260,33 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				sourceQuest = 2583,	-- A Boar's Vitality
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8392, 3 },	-- Blasted Boar Lung
-					{ "i", 8393, 2 },	-- Scorpok Pincer
-					{ "i", 8394, 1 },	-- Basilisk Brain
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Blasted Boar Lung
+						cost = {{ "i", 8392, 3 }},	-- 3x Blasted Boar Lung
+					}),
+					objective(2, {	-- 0/2 Scorpok Pincer
+						cost = {{ "i", 8393, 2 }},	-- 2x Scorpok Pincer
+					}),
+					objective(3, {	-- 0/1 Basilisk Brain
+						cost = {{ "i", 8394, 1 }},	-- Basilisk Brain
+					}),
 					i(8411),	-- Lung Juice Cocktail
 				},
 			}),
 			q(2604, {	-- Spiritual Domination
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8396, 10 },	-- Vulture Gizzard
-					{ "i", 8391, 2 },	-- Snickerfang Jowl
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Vulture Gizzard
+						cost = {{ "i", 8396, 10 }},	-- 10x Vulture Gizzard
+					}),
+					objective(2, {	-- 0/2 Snickerfang Jowl
+						cost = {{ "i", 8391, 2 }},	-- 2x Snickerfang Jowl
+					}),
 					i(8424),	-- Gizzard Gum
 				},
 			}),
@@ -274,8 +304,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 						providers = {
 							{ "i",  18605 },	-- Imprisoned Doomguard
 							{ "o", 179644 },	-- Imprisoned Doomguard
+							{ "i", 18601 },	-- Glowing Crystal Prison
 						},
-						cost = { { "i", 18601, 1 } },	-- Glowing Crystal Prison
 						cr = 12396,	-- Doomguard Commander
 					}),
 					{
@@ -288,12 +318,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			q(2601, {	-- The Basilisk's Bite
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8394, 10 },	-- Basilisk Brain
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Basilisk Brain
+						cost = {{ "i", 8394, 10 }},	-- 10x Basilisk Brain
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
 					i(8423),	-- Cerebral Cortex Compound
 				},
 			}),
@@ -312,13 +344,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			q(2585, {	-- The Decisive Striker
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8393, 3 },	-- Scorpok Pincer
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-					{ "i", 8392, 1 },	-- Blasted Boar Lung
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Scorpok Pincer
+						cost = {{ "i", 8393, 3 }},	-- 3x Scorpok Pincer
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
+					objective(3, {	-- 0/1 Blasted Boar Lung
+						cost = {{ "i", 8392, 1 }},	-- Blasted Boar Lung
+					}),
 					i(8412),	-- Ground Scorpok Assay
 				},
 			}),
@@ -389,10 +425,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			q(2521, {	-- To Serve Kum'isha
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, MAP.BLASTED_LANDS },
-				cost = { { "i", 8244, 1 } },	-- Flawless Draenethyst Sphere
 				timeline = { TIMELINE.REMOVED_1_60_1 },
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Flawless Draenethyst Sphere
+						cost = {{ "i", 8244, 1 }},	-- Flawless Draenethyst Sphere
+					}),
 					i(10752),	-- Emerald Encrusted Chest
 				},
 			}),
@@ -420,12 +458,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			q(2603, {	-- Vulture's Vigor
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, MAP.BLASTED_LANDS },
-				cost = {
-					{ "i", 8396, 10 },	-- Vulture Gizzard
-					{ "i", 8391, 2 },	-- Snickerfang Jowl
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Vulture Gizzard
+						cost = {{ "i", 8396, 10 }},	-- 10x Vulture Gizzard
+					}),
+					objective(2, {	-- 0/2 Snickerfang Jowl
+						cost = {{ "i", 8391, 2 }},	-- 2x Snickerfang Jowl
+					}),
 					i(8424),	-- Gizzard Gum
 				},
 			}),

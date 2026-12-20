@@ -363,8 +363,10 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Full Leaden Collection Phial
-						provider = { "i", 9284 },	-- Full Leaden Collection Phial
-						cost = { { "i", 9283, 1 } },	-- Empty Leaden Collection Phial
+						providers = {
+							{ "i", 9284 },	-- Full Leaden Collection Phial
+							{ "i", 9283 },	-- Empty Leaden Collection Phial
+						},
 						cr = 6329,	-- Irradiated Pillager
 					}),
 				},
@@ -528,8 +530,10 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 High Potency Radioactive Fallout
-						provider = { "i", 9365 },	-- High Potency Radioactive Fallout
-						cost = { { "i", 9364, 1 } },	-- Heavy Leaden Collection Phial
+						providers = {
+							{ "i", 9365 },	-- High Potency Radioactive Fallout
+							{ "i", 9364 },	-- Heavy Leaden Collection Phial
+						},
 						cr = 6219,	-- Corrosive Lurker
 					}),
 				},
@@ -689,8 +693,10 @@ instanceroot(231, {	-- Gnomeregan
 						lvl = 40,
 						groups = {
 							objective(1, {	-- 0/1 Full Leaden Collection Phial
-								provider = { "i", 9284 },	-- Full Leaden Collection Phial
-								cost = { { "i", 9283, 1 } },	-- Empty Leaden Collection Phial
+								providers = {
+									{ "i", 9284 },	-- Full Leaden Collection Phial
+									{ "i", 9283 },	-- Empty Leaden Collection Phial
+								},
 								cr = 6329,	-- Irradiated Pillager
 							}),
 						},
@@ -934,8 +940,10 @@ instanceroot(231, {	-- Gnomeregan
 						lvl = 40,
 						groups = {
 							objective(1, {	-- 0/1 High Potency Radioactive Fallout
-								provider = { "i", 9365 },	-- High Potency Radioactive Fallout
-								cost = { { "i", 9364, 1 } },	-- Heavy Leaden Collection Phial
+								providers = {
+									{ "i", 9365 },	-- High Potency Radioactive Fallout
+									{ "i", 9364 },	-- Heavy Leaden Collection Phial
+								},
 								cr = 6219,	-- Corrosive Lurker
 							}),
 						},
@@ -1019,10 +1027,10 @@ instanceroot(231, {	-- Gnomeregan
 						lvl = 40,
 						groups = {
 							objective(1, {	-- 0/1 Charged Voidcore
-								provider = { "i", 216636 },	-- Charged Voidcore
-								cost = {
-									{ "i", 216635, 1 },	-- Spent Voidcore
-									{ "i", 216645, 1 },	-- Mote of Darkness
+								providers = {
+									{ "i", 216636 },	-- Charged Voidcore
+									{ "i", 216635 },	-- Spent Voidcore
+									{ "i", 216645 },	-- Mote of Darkness
 								},
 							}),
 							i(213735),	-- Pristine G-7 C.O.R.E. Processor

@@ -349,8 +349,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/10 Miniaturization Residue
-						provider = { "i", 18956 },	-- Miniaturization Residue
-						cost = { { "i", 18904, 1 } },	-- Zorbin's Ultra-Shrinker
+						providers = {
+							{ "i", 18956 },	-- Miniaturization Residue
+							{ "i", 18904 },	-- Zorbin's Ultra-Shrinker
+						},
 						crs = {
 							5358,	-- Cliff Giant
 							5360,	-- Deep Strider
@@ -506,8 +508,10 @@ maproot(KALIMDOR, FERALAS, {
 				timeline = { ADDED_4_0_3 },
 				groups = {
 					objective(1, {	-- 0/1 Edana's Dark Heart
-						provider = { "i", 9528 },	-- Edana's Dark Heart
-						cost = { { "i", 9530, 1 } },	-- Horn of Hatetalon
+						providers = {
+							{ "i", 9528 },	-- Edana's Dark Heart
+							{ "i", 9530 },	-- Horn of Hatetalon
+						},
 						coord = { 40.6, 8.6, FERALAS },
 						cr = 8075,	-- Edana Hatetalon
 					}),
@@ -538,8 +542,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/1 Edana's Dark Heart
-						provider = { "i", 9528 },	-- Edana's Dark Heart
-						cost = { { "i", 9530, 1 } },	-- Horn of Hatetalon
+						providers = {
+							{ "i", 9528 },	-- Edana's Dark Heart
+							{ "i", 9530 },	-- Horn of Hatetalon
+						},
 						coord = { 40.6, 8.6, FERALAS },
 						cr = 8075,	-- Edana Hatetalon
 					}),
@@ -657,8 +663,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/8 Faerie Dragon Muisek
-						provider = { "i", 9596 },	-- Faerie Dragon Muisek
-						cost = { { "i", 9620, 1 } },	-- Faerie Dragon Muisek Vessel
+						providers = {
+							{ "i", 9596 },	-- Faerie Dragon Muisek
+							{ "i", 9620 },	-- Faerie Dragon Muisek Vessel
+						},
 						crs = {
 							5278,	-- Sprite Darter
 							5276,	-- Sprite Dragon
@@ -762,8 +770,8 @@ maproot(KALIMDOR, FERALAS, {
 						providers = {
 							{ "n", 7997 },	-- Captured Sprite Darter
 							{ "n", 5278 },	-- Sprite Darter
+							{ "i", 12301 },	-- Bamboo Cage Key
 						},
-						cost = { { "i", 12301, 1 } },	-- Bamboo Cage Key
 					}),
 				},
 			}),
@@ -831,8 +839,8 @@ maproot(KALIMDOR, FERALAS, {
 						providers = {
 							{ "i",   9463 },	-- Gordunni Cobalt
 							{ "o", 144064 },	-- Gordunni Dirt Mound
+							{ "i", 9466 },	-- Orwin's Shovel
 						},
-						cost = { { "i", 9466, 1 } },	-- Orwin's Shovel
 					}),
 					i(9658),	-- Boots of the Maharishi
 					i(9660),	-- Stargazer Cloak
@@ -887,8 +895,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/10 Hippogryph Muisek
-						provider = { "i", 9595 },	-- Hippogryph Muisek
-						cost = { { "i", 9619, 1 } },	-- Hippogryph Muisek Vessel
+						providers = {
+							{ "i", 9595 },	-- Hippogryph Muisek
+							{ "i", 9619 },	-- Hippogryph Muisek Vessel
+						},
 						crs = {
 							5347,	-- Antilus the Soarer
 							5300,	-- Frayfeather Hippogryph
@@ -1135,10 +1145,14 @@ maproot(KALIMDOR, FERALAS, {
 				qg = 7879,	-- Quintis Jonespyre
 				coord = { 32.4, 43.8, FERALAS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 5 } },	-- Morrowgrain
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/5 Morrowgrain
+						cost = {{ "i", 11040, 5 }},	-- 5x Morrowgrain
+					}),
+				},
 			}),
 			q(25346, {	-- Mountain Giant Muisek
 				sourceQuest = 25345,	-- Faerie Dragon Muisek
@@ -1162,8 +1176,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/7 Mountain Giant Muisek
-						provider = { "i", 9597 },	-- Mountain Giant Muisek
-						cost = { { "i", 9621, 1 } },	-- Mountain Giant Muisek Vessel
+						providers = {
+							{ "i", 9597 },	-- Mountain Giant Muisek
+							{ "i", 9621 },	-- Mountain Giant Muisek Vessel
+						},
 						crs = {
 							5358,	-- Cliff Giant
 							5357,	-- Land Walker
@@ -1727,8 +1743,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/10 Wildkin Muisek
-						provider = { "i", 9594 },	-- Wildkin Muisek
-						cost = { { "i", 9618, 1 } },	-- Wildkin Muisek Vessel
+						providers = {
+							{ "i", 9594 },	-- Wildkin Muisek
+							{ "i", 9618 },	-- Wildkin Muisek Vessel
+						},
 						cr = 2927,	-- Vicious Owlbeast
 					}),
 				},
@@ -2103,10 +2121,12 @@ maproot(KALIMDOR, FERALAS, {
 				qg = 7879,	-- Quintis Jonespyre
 				coord = { 32.4, 43.8, FERALAS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 10 } },	-- Morrowgrain
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11888),	-- Quintis' Research Gloves
 					i(11889),	-- Bark Iron Pauldrons
 				},
@@ -2179,13 +2199,13 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 42,
 				groups = {
 					objective(1, {	-- 0/1 Stave of Equinex
-						provider = { "i", 9306 },	-- Stave of Equinex
-						cost = {
-							{ "i", 9263, 1 },	-- Troyas' Stave
-							{ "i", 9258, 1 },	-- Byltan Essence
-							{ "i", 9256, 1 },	-- Imbel Essence
-							{ "i", 9255, 1 },	-- Lahassa Essence
-							{ "i", 9257, 1 },	-- Samha Essence
+						providers = {
+							{ "i", 9306 },	-- Stave of Equinex
+							{ "i", 9263 },	-- Troyas' Stave
+							{ "i", 9258 },	-- Byltan Essence
+							{ "i", 9256 },	-- Imbel Essence
+							{ "i", 9255 },	-- Lahassa Essence
+							{ "i", 9257 },	-- Samha Essence
 						},
 					}),
 					-- #if BEFORE 4.0.3
@@ -2289,8 +2309,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/3 Treant Muisek
-						provider = { "i", 9593 },	-- Treant Muisek
-						cost = { { "i", 9606, 1 } },	-- Treant Muisek Vessel
+						providers = {
+							{ "i", 9593 },	-- Treant Muisek
+							{ "i", 9606 },	-- Treant Muisek Vessel
+						},
 						cr = 7584,	-- Wandering Forest Walker
 					}),
 				},
@@ -2690,8 +2712,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/15 Miniaturization Residue
-						provider = { "i", 18956 },	-- Miniaturization Residue
-						cost = { { "i", 18904, 1 } },	-- Zorbin's Ultra-Shrinker
+						providers = {
+							{ "i", 18956 },	-- Miniaturization Residue
+							{ "i", 18904 },	-- Zorbin's Ultra-Shrinker
+						},
 						crs = {
 							5358,	-- Cliff Giant
 							5360,	-- Deep Strider

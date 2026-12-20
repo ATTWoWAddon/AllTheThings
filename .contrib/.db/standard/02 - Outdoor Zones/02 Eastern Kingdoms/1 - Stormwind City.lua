@@ -682,9 +682,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7795, {	-- A Donation of Runecloth
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
@@ -696,9 +700,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7793, {	-- A Donation of Silk
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
@@ -710,9 +718,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7791, {	-- A Donation of Wool
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
@@ -724,9 +736,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(26190, {	-- A Fisherman's Feast
 				qg = 42288,	-- Robby Flay
@@ -969,10 +985,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				maxReputation = { FACTION_STORMWIND, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(62567, {	-- Adventurers Wanted: Chromie's Call
 				qg = 167032,	-- Chromie <Emissary of the Bronze Dragonflight>
@@ -1394,15 +1414,25 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRATHOLME },
 				cost = {
-					{ "i", 13180, 5 },	-- Stratholme Holy Water
-					{ "i", 8836, 10 },	-- Arthas' Tears
-					{ "i", 14047, 40 },	-- Runecloth
-					{ "i", 12360, 6 },	-- Arcanite Bar
 					{ "g", 1500000 },	-- 150g
 				},
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/5 Stratholme Holy Water
+						cost = {{ "i", 13180, 5 }},	-- 5x Stratholme Holy Water
+					}),
+					objective(2, {	-- 0/10 Arthas' Tears
+						cost = {{ "i", 8836, 10 }},	-- 10x Arthas' Tears
+					}),
+					objective(3, {	-- 0/40 Runecloth
+						cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+					}),
+					objective(4, {	-- 0/6 Arcanite Bar
+						cost = {{ "i", 12360, 6 }},	-- 6x Arcanite Bar
+					}),
+				},
 			}),
 			q(46274, {	-- Consoling the King
 				sourceQuest = 46272,	-- Summons to the Keep
@@ -3097,8 +3127,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Incubus slain
-						provider = { "n", 185335 },	-- Summoned Incubus
-						cost = { { "i", 190186, 1 } },	-- Wooden Figurine
+						providers = {
+							{ "n", 185335 },	-- Summoned Incubus
+							{ "i", 190186 },	-- Wooden Figurine
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(713),	-- Summon Incubus
@@ -3123,8 +3155,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Succubus slain
-						provider = { "n", 5677 },	-- Summoned Succubus
-						cost = { { "i", 6913, 1 } },	-- Heartswood Core
+						providers = {
+							{ "n", 5677 },	-- Summoned Succubus
+							{ "i", 6913 },	-- Heartswood Core
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(712),	-- Summon Succubus
@@ -3148,8 +3182,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Voidwalker slain
-						provider = { "n", 5676 },	-- Summoned Voidwalker
-						cost = { { "i", 6928, 1 } },	-- Bloodstone Choker
+						providers = {
+							{ "n", 5676 },	-- Summoned Voidwalker
+							{ "i", 6928 },	-- Bloodstone Choker
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(697),	-- Summon Voidwalker
@@ -3189,13 +3225,17 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(28826, {	-- The Eye of the Storm
 				sourceQuest = 28825,	-- A Personal Summons
@@ -3480,12 +3520,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 6040, 6 } },	-- Golden Scale Bracers
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/6 Golden Scale Bracers
+						cost = {{ "i", 6040, 6 }},	-- 6x Golden Scale Bracers
+					}),
 					i(9367, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
 						-- #if BEFORE 4.0.3
 						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
@@ -3623,10 +3665,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = { HUMAN },
 				classes = { PALADIN },
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
+				},
 			}),
 			q(1780, {	-- The Tome of Divinity (6/10)
 				sourceQuest = 1644,	-- The Tome of Divinity (5/10)
@@ -4136,9 +4182,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 									tw = "考古學家的推車",
 								},
 							}) },
+							{ "i", 190308 },	-- Burning Torch
 						},
 						coord = { 26.0, 22.0, ASHENVALE },
-						cost = { { "i", 190308, 1 } },	-- Burning Torch
 					}),
 					i(190308, {	-- 0/1 Burning Torch
 						description = "You can light the torch using a campfire. If you don't have the cooking skill (or mats), you can go to the campfire near Talen at 15,31. Once lit, toss the torch on to the Archaeologist's Cart.",

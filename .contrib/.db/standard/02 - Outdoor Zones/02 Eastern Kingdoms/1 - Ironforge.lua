@@ -179,65 +179,97 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				qg = 14724,	-- Bubulo Acerbus
 				coord = { 74.1, 48.1, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7804, {	-- A Donation of Mageweave
 				qg = 14723,	-- Mistina Steelshield
 				coord = { 43.2, 31.9, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7811, {	-- A Donation of Runecloth
 				qg = 14724,	-- Bubulo Acerbus
 				coord = { 74.1, 48.1, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7805, {	-- A Donation of Runecloth
 				qg = 14723,	-- Mistina Steelshield
 				coord = { 43.2, 31.9, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7808, {	-- A Donation of Silk
 				qg = 14724,	-- Bubulo Acerbus
 				coord = { 74.1, 48.1, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7803, {	-- A Donation of Silk
 				qg = 14723,	-- Mistina Steelshield
 				coord = { 43.2, 31.9, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7802, {	-- A Donation of Wool
 				qg = 14723,	-- Mistina Steelshield
 				coord = { 43.2, 31.9, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(7807, {	-- A Donation of Wool
 				qg = 14724,	-- Bubulo Acerbus
 				coord = { 74.1, 48.1, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			applyclassicphase(CATA_PHASE_ONE, q(29352, {	-- A Fowl Shortage
 				qg = 5159,	-- Daryl Riknussun
@@ -322,13 +354,17 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				lvl = 48,
 				groups = {
 					objective(1, {	-- 0/6 Filled Cursed Ooze Jar
-						provider = { "i", 11947 },	-- Filled Cursed Ooze Jar
-						cost = { { "i", 11914, 1 } },	-- Empty Cursed Ooze Jar
+						providers = {
+							{ "i", 11947 },	-- Filled Cursed Ooze Jar
+							{ "i", 11914 },	-- Empty Cursed Ooze Jar
+						},
 						cr = 7086,	-- Cursed Ooze
 					}),
 					objective(2, {	-- 0/6 Filled Tainted Ooze Jar
-						provider = { "i", 11949 },	-- Filled Tainted Ooze Jar
-						cost = { { "i", 11948, 1 } },	-- Empty Tainted Ooze Jar
+						providers = {
+							{ "i", 11949 },	-- Filled Tainted Ooze Jar
+							{ "i", 11948 },	-- Empty Tainted Ooze Jar
+						},
 						cr = 7092,	-- Tainted Ooze
 					}),
 					-- #if ANYCLASSIC
@@ -349,8 +385,10 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/10 Filled Pure Sample Jar
-						provider = { "i", 11954 },	-- Filled Pure Sample Jar
-						cost = { { "i", 11953, 1 } },	-- Empty Pure Sample Jar
+						providers = {
+							{ "i", 11954 },	-- Filled Pure Sample Jar
+							{ "i", 11953 },	-- Empty Pure Sample Jar
+						},
 						crs = {
 							6556,	-- Muculent Slime
 							6557,	-- Primal Ooze
@@ -389,10 +427,14 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				coord = { 43.2, 31.9, IRONFORGE },
 				maxReputation = { FACTION_IRONFORGE, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(7812, {	-- Additional Runecloth [Gnomeregan Exiles]
 				sourceQuest = 7811,	-- A Donation of Runecloth
@@ -400,10 +442,14 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				coord = { 74.1, 48.1, IRONFORGE },
 				maxReputation = { FACTION_GNOMEREGAN, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(3450, {	-- An Easy Pickup
 				sourceQuest = 3448,	-- Passing the Burden
@@ -641,14 +687,16 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				qg = 6031,	-- Tormus Deepforge
 				coord = { 48.6, 43.0, IRONFORGE },
 				maps = { REDRIDGE_MOUNTAINS },
-				cost = {
-					{ "i", 2857, 4 },	-- Runed Copper Belt
-					{ "i", 6214, 4 },	-- Heavy Copper Maul
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 60,
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/4 Runed Copper Belt
+						cost = {{ "i", 2857, 4 }},	-- 4x Runed Copper Belt
+					}),
+					objective(2, {	-- 0/4 Heavy Copper Maul
+						cost = {{ "i", 6214, 4 }},	-- 4x Heavy Copper Maul
+					}),
 					i(6735, {	-- Plans: Ironforge Breastplate (RECIPE!)
 						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
 					}),
@@ -772,12 +820,16 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				coord = { 71.9, 51.9, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
 				maps = { STONETALON_MOUNTAINS },
-				cost = {
-					{ "i", 2455, 4 },	-- Minor Mana Potion
-					{ "i", 2458, 2 },	-- Elixir of Minor Fortitude
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 17,
+				groups = {
+					objective(1, {	-- 0/4 Minor Mana Potion
+						cost = {{ "i", 2455, 4 }},	-- 4x Minor Mana Potion
+					}),
+					objective(2, {	-- 0/2 Elixir of Minor Fortitude
+						cost = {{ "i", 2458, 2 }},	-- 2x Elixir of Minor Fortitude
+					}),
+				},
 			}),
 			q(1074, {	-- Ineptitude + Chemicals = Fun (2/2)
 				sourceQuest = 1073,	-- Ineptitude + Chemicals = Fun (1/2)
@@ -1114,16 +1166,20 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				qg = 7944,	-- Tinkmaster Overspark <Master Gnome Engineer>
 				coord = { 69.8, 50.2, IRONFORGE },
 				timeline = { REMOVED_3_0_2 },	-- Originally supposed to be removed in 4.0.3, but Wrath Classic was weird.
-				cost = {
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-					{ "i", 10559, 6 },	-- Mithril Tube
-				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/6 Mithril Tube
+						cost = {{ "i", 10559, 6 }},	-- 6x Mithril Tube
+					}),
+					objective(2, {	-- 0/1 Accurate Scope
+						cost = {{ "i", 4407, 1 }},	-- Accurate Scope
+					}),
+					objective(3, {	-- 0/2 Advanced Target Dummy
+						cost = {{ "i", 4392, 2 }},	-- 2x Advanced Target Dummy
+					}),
 					i(10790),	-- Gnome Engineer Membership Card
 				},
 			}),
@@ -1148,14 +1204,16 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				qg = 6031,	-- Tormus Deepforge
 				coord = { 48.5, 43.0, IRONFORGE },
 				maps = { LOCH_MODAN },
-				cost = {
-					{ "i", 2845, 6 },	-- Copper Axe
-					{ "i", 2851, 6 },	-- Copper Chain Belt
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 30,
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/6 Copper Axe
+						cost = {{ "i", 2845, 6 }},	-- 6x Copper Axe
+					}),
+					objective(2, {	-- 0/6 Copper Chain Belt
+						cost = {{ "i", 2851, 6 }},	-- 6x Copper Chain Belt
+					}),
 					-- #if AFTER TBC
 					i(33792, {	-- Plans: Heavy Copper Longsword (RECIPE!)
 						-- #if BEOFRE MOP
@@ -1183,12 +1241,10 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 							{ "i",  69978 },	-- Gnomish Bait-o-Matic
 							{ "i",  69979 },	-- Bait-o-Matic Blueprints
 							{ "o", 208864 },	-- Rat Trap
+							{ "i", 6529 },	-- Shiny Bauble
+							{ "i", 69980 },	-- Rat Trap
 						},
-						cost = {
-							{ "i", 6529, 5 },	-- Shiny Bauble
-							{ "i", 69980, 3 },	-- Rat Trap
-							{ "i", 39684, 1 },	-- Hair Trigger
-						},
+						cost = {{ "i", 39684, 1 }},	-- Hair Trigger
 					}),
 					i(67414),	-- Bag of Shiny Things
 				},
@@ -1209,8 +1265,10 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Overspark's Signed Pledge
-						provider = { "i", 11283 },	-- Overspark's Signed Pledge
-						cost = { { "i", 10793, 1 } },	-- Overspark's Pledge of Secrecy
+						providers = {
+							{ "i", 11283 },	-- Overspark's Signed Pledge
+							{ "i", 10793 },	-- Overspark's Pledge of Secrecy
+						},
 					}),
 				},
 			}),
@@ -1314,10 +1372,14 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				qg = 6175,	-- John Turner
 				coord = { 27.6, 70.6, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = { DWARF },
 				classes = { PALADIN },
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
+				},
 			}),
 			q(1778, {	-- The Tome of Divinity (4/8)
 				sourceQuest = 1648,	-- The Tome of Divinity (3/8)

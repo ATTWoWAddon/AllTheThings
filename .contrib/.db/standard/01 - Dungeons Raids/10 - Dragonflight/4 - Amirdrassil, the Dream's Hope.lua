@@ -424,12 +424,18 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						sourceQuests = { 77093 },	-- The Shadowflame Axe
 						provider = { "n", 206107 },	-- Eadweard Dalyngrigge
 						coord = { 61.6, 31.2, THALDRASZUS },
-						cost = {
-							{ "i", 208577, 1 },	-- 1x Symbiotic Glowspore Grip
-							{ "i", 208592, 1 },	-- 1x Rune of Shadowbinding
-							{ "i", 208578, 1 },	-- 1x Concentrated Sophic Vellum
-						},
 						qi = 208781,	-- Symbiotic Glowspore Grip (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Symbiotic Glowspore Grip
+								cost = {{ "i", 208577, 1 }},	-- Symbiotic Glowspore Grip
+							}),
+							objective(2, {	-- 0/1 Rune of Shadowbinding
+								cost = {{ "i", 208592, 1 }},	-- Rune of Shadowbinding
+							}),
+							objective(3, {	-- 0/1 Concentrated Sophic Vellum
+								cost = {{ "i", 208578, 1 }},	-- Concentrated Sophic Vellum
+							}),
+						},
 					}),
 					q(77833, {	-- Handling It: Concentrated Sophic Vellum
 						sourceQuests = { 77191 },	-- Handling It
@@ -624,13 +630,19 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						sourceQuests = { 78159 },	-- Handling It: Glowspore Grip
 						provider = { "n", 194842 },	-- Erden
 						coord = { 82.4, 50.6, OHNAHRAN_PLAINS },
-						cost = {
-							{ "i", 190329, 5 },	-- Awakened Frost
-							{ "i", 208212, 1 },	-- Dreaming Essence
-							{ "i", 204460, 100 },	-- Zaralek Glowspores
-						},
 						isDaily = true,
 						qi = 210918,	-- Adaptive Cooling Salve (QI!)
+						groups = {
+							objective(1, {	-- 0/100 Zaralek Glowspores
+								cost = {{ "i", 204460, 100 }},	-- 100x Zaralek Glowspores
+							}),
+							objective(2, {	-- 0/5 Awakened Frost
+								cost = {{ "i", 190329, 5 }},	-- 5x Awakened Frost
+							}),
+							objective(3, {	-- 0/1 Dreaming Essence
+								cost = {{ "i", 208212, 1 }},	-- Dreaming Essence
+							}),
+						},
 					}),
 					q(78160, {	-- To the Test: Symbiotic Glowspore Grip
 						sourceQuests = { 78159 },	-- Handling It: Glowspore Grip

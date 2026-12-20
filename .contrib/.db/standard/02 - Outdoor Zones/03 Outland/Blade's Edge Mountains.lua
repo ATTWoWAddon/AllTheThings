@@ -221,9 +221,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(65, 65, 20),
 					groups = {
 						objective(1, {	-- 0/1 Grulloc's Sack
-							provider = { "i", 31349 },	-- Grulloc's Sack
+							providers = {
+								{ "i", 31349 },	-- Grulloc's Sack
+								{ "i", 31350 },	-- Huffer's Whistle
+							},
 							coord = { 60.6, 48.6, BLADES_EDGE_MOUNTAINS },
-							cost = { { "i", 31350, 1 } },	-- Huffer's Whistle (Provided)
 							cr = 20216,	-- Grulloc
 						}),
 					},
@@ -1222,11 +1224,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 76.1, 60.3, BLADES_EDGE_MOUNTAINS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(65, 65, 20),
-					cost = {
-						{ "i", 31670, 3 },	-- Raptor Ribs
-						{ "i", 31671, 3 },	-- Serpent Flesh
-					},
 					groups = {
+						objective(1, {	-- 0/3 Raptor Ribs
+							cost = {{ "i", 31670, 3 }},	-- 3x Raptor Ribs
+						}),
+						objective(2, {	-- 0/3 Serpent Flesh
+							cost = {{ "i", 31671, 3 }},	-- 3x Serpent Flesh
+						}),
 						i(31674),	-- Recipe: Crunchy Serpent (RECIPE!)
 						i(31675),	-- Recipe: Mok'Nathal Shortribs (RECIPE!)
 					},
@@ -1423,10 +1427,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10974,	-- Stasis Chambers of Bash'ir
 					qg = 22919,	-- Image of Commander Ameer
 					coord = { 52.8, 15.0, BLADES_EDGE_MOUNTAINS },
-					cost = { { "i", 29460, 5 } },	-- Ethereum Prison Key
 					repeatable = true,
 					lvl = lvlsquish(70, 70, 20),
 					groups = {
+						objective(1, {	-- 0/5 Ethereum Prison Key
+							cost = {{ "i", 29460, 5 }},	-- 5x Ethereum Prison Key
+						}),
 						i(29750),	-- Ethereum Stasis Chamber Key
 					},
 				}),
@@ -1840,8 +1846,8 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "n", 22932 },	-- Sai'kkal the Elder
 								{ "i", 32244 },	-- Seer's Stone (PQI!)
+								{ "i", 32567 },	-- Aether Ray Eye
 							},
-							cost = { { "i", 32567, 1 } },	-- Aether Ray Eye
 							cr = 22181,	-- Aether Ray
 						}),
 					},
@@ -1951,8 +1957,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10974,	-- Stasis Chambers of Bash'ir
 					qg = 22919,	-- Image of Commander Ameer
 					coord = { 52.8, 15.0, BLADES_EDGE_MOUNTAINS },
-					cost = { { "i", 31941, 1 } },	-- Mark of the Nexus-King
 					lvl = lvlsquish(70, 70, 20),
+					groups = {
+						objective(1, {	-- 0/1 Mark of the Nexus-King
+							cost = {{ "i", 31941, 1 }},	-- Mark of the Nexus-King
+						}),
+					},
 				}),
 				q(9795, {	-- The Ogre Threat
 					qg = 18013,	-- Shadow Hunter Denjai

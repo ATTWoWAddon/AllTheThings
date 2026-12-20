@@ -909,18 +909,26 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					-- #endif
 					qg = 18408,	-- Warden Moi'bff Jill
 					coord = { 54.8, 70.8, NAGRAND },
-					cost = { { "i", 25433, 10 } },	-- Obsidian Warbeads
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Obsidian Warbeads
+							cost = {{ "i", 25433, 10 }},	-- 10x Obsidian Warbeads
+						}),
+					},
 				}),
 				q(10477, {	-- More Warbeads!
 					sourceQuest = 10476,	-- Fierce Enemies
 					qg = 18408,	-- Warden Moi'bff Jill
 					coord = { 54.8, 70.8, NAGRAND },
 					maxReputation = { FACTION_KURENAI, EXALTED },
-					cost = { { "i", 25433, 10 } },	-- Obsidian Warbeads
 					races = ALLIANCE_ONLY,
 					lockCriteria = { 1, "factionID", 978.8 },	-- Kurenai, Exalted
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Obsidian Warbeads
+							cost = {{ "i", 25433, 10 }},	-- 10x Obsidian Warbeads
+						}),
+					},
 				}),
 				q(9885, {	-- Membership Benefits
 					qg = 18265,	-- Gezhe <The Consortium>
@@ -984,31 +992,47 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 31.4, 57.8, NAGRAND },
 					minReputation = { FACTION_THE_CONSORTIUM, FRIENDLY },
 					maxReputation = { FACTION_THE_CONSORTIUM, EXALTED },
-					cost = { { "i", 25433, 10 } },	-- Obsidian Warbeads
 					lockCriteria = { 1, "factionID", 933.8 },	-- The Consortium, Exalted
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Obsidian Warbeads
+							cost = {{ "i", 25433, 10 }},	-- 10x Obsidian Warbeads
+						}),
+					},
 				}),
 				q(10478, {	-- More Warbeads!
 					sourceQuest = 10479,	-- Proving Your Strength
 					qg = 18407,	-- Warden Bullrok
 					coord = { 55.8, 37.8, NAGRAND },
 					maxReputation = { FACTION_THE_MAGHAR, EXALTED },
-					cost = { { "i", 25433, 10 } },	-- Obsidian Warbeads
 					races = HORDE_ONLY,
 					lockCriteria = { 1, "factionID", 941.8 },	-- The Maghar, Exalted
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Obsidian Warbeads
+							cost = {{ "i", 25433, 10 }},	-- 10x Obsidian Warbeads
+						}),
+					},
 				}),
 				q(10479, {	-- Proving Your Strength
 					qg = 18407,	-- Warden Bullrok
 					coord = { 55.8, 37.8, NAGRAND },
-					cost = { { "i", 25433, 10 } },	-- Obsidian Warbeads
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/10 Obsidian Warbeads
+							cost = {{ "i", 25433, 10 }},	-- 10x Obsidian Warbeads
+						}),
+					},
 				}),
 				q(9893, {	-- Obsidian Warbeads
 					qg = 18265,	-- Gezhe <The Consortium>
 					coord = { 31.4, 57.8, NAGRAND },
 					minReputation = { FACTION_THE_CONSORTIUM, FRIENDLY },
-					cost = { { "i", 25433, 10 } },	-- Obsidian Warbeads
+					groups = {
+						objective(1, {	-- 0/10 Obsidian Warbeads
+							cost = {{ "i", 25433, 10 }},	-- 10x Obsidian Warbeads
+						}),
+					},
 				}),
 				q(9882, {	-- Stealing from Thieves
 					qg = 18265,	-- Gezhe <The Consortium>
@@ -1690,8 +1714,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					qg = 18180,	-- Hemet Nesingwary
 					coord = { 71.5, 40.8, NAGRAND },
-					cost = { { "i", 24505, 1 } },	-- Heart of Tusker
 					groups = {
+						objective(1, {	-- 0/1 Heart of Tusker
+							cost = {{ "i", 24505, 1 }},	-- Heart of Tusker
+						}),
 						i(24505, {	-- Heart of Tusker
 							coord = { 44.2, 65.2, NAGRAND },
 							cr = 18290,	-- Tusker <Queen of the Elekk>

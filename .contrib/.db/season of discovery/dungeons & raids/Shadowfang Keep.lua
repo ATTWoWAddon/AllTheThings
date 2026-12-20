@@ -70,12 +70,10 @@ instanceroot(64, {	-- Shadowfang Keep
 							{ "i", 210183 },	-- Horn of Xelthos
 							{ "o", 410528 },	-- Ornamented Chest
 							{ "i", 210209 },	-- Twin Key
+							{ "i", 210212 },	-- Brother's Half-Key
+							{ "i", 210213 },	-- Sister's Half-Key
 						},
 						description = "Once you've gotten both of the half keys from pick pocketing the npcs, combine them and bring the twin key to the ornamented chest in the stables.",
-						cost = {
-							{ "i", 210212, 1 },	-- Brother's Half-Key
-							{ "i", 210213, 1 },	-- Sister's Half-Key
-						},
 					}),
 				},
 			})),

@@ -2224,8 +2224,12 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 65849 },	-- To Iskaara
 					provider = { "n", 193877 },	-- Lukoturukk
 					coord = { 14.1, 49.4, THE_AZURE_SPAN },
-					cost = { { "i", 194967, 5 } },	-- 5x Aileron Seamoth
 					requireSkill = FISHING,
+					groups = {
+						objective(1, {	-- 0/5 Aileron Seamoth
+							cost = {{ "i", 194967, 5 }},	-- 5x Aileron Seamoth
+						}),
+					},
 				}),
 			}),
 			header(HEADERS.AchCriteria, 16580.07, {	-- The Weave of a Tale
@@ -2267,8 +2271,10 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					sourceQuests = { 66218 },	-- Scampering Scamps
 					provider = { "n", 187674 },	-- Neelo
 					coord = { 10.6, 46.9, THE_AZURE_SPAN },
-					cost = { { "i", 192153, 7 } },	-- 7x Frigidfish
 					groups = {
+						objective(1, {	-- 0/7 Frigidfish
+							cost = {{ "i", 192153, 7 }},	-- 7x Frigidfish
+						}),
 						i(201295),	-- Neelo's Spare Blanket
 					},
 				}),

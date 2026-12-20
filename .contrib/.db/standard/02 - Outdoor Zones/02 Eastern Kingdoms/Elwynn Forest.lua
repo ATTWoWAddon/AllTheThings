@@ -2195,8 +2195,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 						providers = {
 							{ "i",  6782 },	-- Marshal Haggard's Badge (QI!)
 							{ "o", 85563 },	-- Dead-tooth's Strongbox
+							{ "i", 6783 },	-- Dead-tooth's Key
 						},
-						cost = { { "i", 6783, 1 } },	-- Dead-tooth's Key
 						coord = { 89.2, 80.6, ELWYNN_FOREST },
 						cr = 6093,	-- Dead-Tooth Jack
 					}),
@@ -2330,10 +2330,14 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			q(16, {	-- Give Gerard a Drink
 				qg = 255,	-- Gerard Tiller
 				coord = { 43.0, 85.6, ELWYNN_FOREST },
-				cost = { { "i", 159, 1 } },	-- Refreshing Spring Water
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				sym = {{ "select", "itemID", 4536 }},	-- Shiny Red Apple
+				groups = {
+					objective(1, {	-- 0/1 Refreshing Spring Water
+						cost = {{ "i", 159, 1 }},	-- Refreshing Spring Water
+					}),
+				},
 			}),
 			q(47, {	-- Gold Dust Exchange
 				qg = 241,	-- Remy "Two Times"
@@ -2512,11 +2516,15 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12354, 1 } },	-- Palomino (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18777, 18776, 18778 } },
+				groups = {
+					objective(1, {	-- 0/1 Palomino (MOUNT!)
+						cost = {{ "i", 12354, 1 }},	-- Palomino (MOUNT!)
+					}),
+				},
 			}),
 			q(86, {	-- Pie for Billy
 				sourceQuest = 85,	-- Lost Necklace
@@ -2843,11 +2851,15 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12353, 1 } },	-- White Stallion (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18777, 18776, 18778 } },
+				groups = {
+					objective(1, {	-- 0/1 White Stallion (MOUNT!)
+						cost = {{ "i", 12353, 1 }},	-- White Stallion (MOUNT!)
+					}),
+				},
 			}),
 			q(106, {	-- Young Lovers
 				-- #if AFTER CATA

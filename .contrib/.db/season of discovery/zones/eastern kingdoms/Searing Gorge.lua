@@ -503,13 +503,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				coord = { 38.8, 28.5, SEARING_GORGE },
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 4234, 10 },	-- Heavy Leather
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/10 Heavy Leather
+						cost = {{ "i", 4234, 10 }},	-- 10x Heavy Leather
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(8241, {	-- Restoring Fiery Flux Supplies via Iron
 				sourceQuest = 7722,	-- What the Flux?
@@ -517,13 +523,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				coord = { 38.8, 28.5, SEARING_GORGE },
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 3575, 4 },	-- Iron Bar
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/4 Iron Bar
+						cost = {{ "i", 3575, 4 }},	-- 4x Iron Bar
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(7736, {	-- Restoring Fiery Flux Supplies via Kingsblood
 				sourceQuest = 7722,	-- What the Flux?
@@ -531,13 +543,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				coord = { 38.8, 28.5, SEARING_GORGE },
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 3356, 4 },	-- Kingsblood
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/4 Kingsblood
+						cost = {{ "i", 3356, 4 }},	-- 4x Kingsblood
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(3566, {	-- Rise, Obsidion!
 				sourceQuest = 3372,	-- Release Them

@@ -18,16 +18,24 @@ maproot(KALIMDOR, DARNASSUS, {
 			q(7799, {	-- A Donation of Mageweave
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, DARNASSUS },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7800, {	-- A Donation of Runecloth
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, DARNASSUS },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			{	-- A Donation of Silk
 				qg = 14725,	-- Raedon Duskstriker
@@ -69,10 +77,14 @@ maproot(KALIMDOR, DARNASSUS, {
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, DARNASSUS },
 				maxReputation = { FACTION_DARNASSUS, EXALTED },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(5678, {	-- Arcane Feedback [Stormwind City]
 				altQuests = {
@@ -197,7 +209,6 @@ maproot(KALIMDOR, DARNASSUS, {
 					{ 38.3, 15.3, DARNASSUS },
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12302, 1 } },	-- 1x Ancient Frostsaber (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
@@ -206,6 +217,11 @@ maproot(KALIMDOR, DARNASSUS, {
 					18767,
 					18902
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Ancient Frostsaber (MOUNT!)
+						cost = {{ "i", 12302, 1 }},	-- Ancient Frostsaber (MOUNT!)
+					}),
+				},
 			}),
 			q(952, {	-- Grove of the Ancients
 				sourceQuest = 940,	-- Teldrassil
@@ -239,15 +255,19 @@ maproot(KALIMDOR, DARNASSUS, {
 				coords = {
 					{ 64.4, 22.2, DARNASSUS },
 				},
-				cost = {
-					{ "i", 2309, 5 },	-- 5x Embossed Leather Boots
-					{ "i", 2310, 5 },	-- 5x Embossed Leather Cloak
-					{ "i", 4239, 1 },	-- 1x Embossed Leather Gloves
-				},
 				requireSkill = LEATHERWORKING,
 				races = ALLIANCE_ONLY,
 				lvl = 8,
 				groups = {
+					objective(1, {	-- 0/1 Embossed Leather Gloves
+						cost = {{ "i", 4239, 1 }},	-- Embossed Leather Gloves
+					}),
+					objective(2, {	-- 0/5 Embossed Leather Boots
+						cost = {{ "i", 2309, 5 }},	-- 5x Embossed Leather Boots
+					}),
+					objective(3, {	-- 0/5 Embossed Leather Cloak
+						cost = {{ "i", 2310, 5 }},	-- 5x Embossed Leather Cloak
+					}),
 					i(6710),	-- Pattern: Moonglow Vest (RECIPE!)
 				},
 			}),
@@ -266,10 +286,12 @@ maproot(KALIMDOR, DARNASSUS, {
 				sourceQuest = 3781,	-- Morrowgrain Research (1/2)
 				qg = 4217,	-- Mathrengyl Bearwalker
 				coord = { 35.2, 8.0, DARNASSUS },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -277,11 +299,13 @@ maproot(KALIMDOR, DARNASSUS, {
 				sourceQuest = 3785,	-- Morrowgrain Research (2/2)
 				qg = 4217,	-- Mathrengyl Bearwalker
 				coord = { 35.2, 8.0, DARNASSUS },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -300,7 +324,6 @@ maproot(KALIMDOR, DARNASSUS, {
 					{ 38.3, 15.3, DARNASSUS },
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12303, 1 } },	-- 1x Nightsaber (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
@@ -309,6 +332,11 @@ maproot(KALIMDOR, DARNASSUS, {
 					18767,
 					18902
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Nightsaber (MOUNT!)
+						cost = {{ "i", 12303, 1 }},	-- Nightsaber (MOUNT!)
+					}),
+				},
 			}),
 			q(2520, {	-- Sathrah's Sacrifice
 				sourceQuest = 2518,	-- Tears of the Moon
@@ -501,9 +529,13 @@ maproot(KALIMDOR, DARNASSUS, {
 				qg = 3516,	-- Arch Druid Fandral Staghelm
 				coord = { 35.2, 9.0, DARNASSUS },
 				maps = { UNGORO_CRATER },
-				cost = { { "i", 11018, 20 } },	-- 20x Un'Goro Soil
 				races = ALLIANCE_ONLY,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/20 Un'Goro Soil
+						cost = {{ "i", 11018, 20 }},	-- 20x Un'Goro Soil
+					}),
+				},
 			}),
 			q(1038, {	-- Velinde's Effects
 				sourceQuest = 1037,	-- Velinde Starsong (Ashenvale)

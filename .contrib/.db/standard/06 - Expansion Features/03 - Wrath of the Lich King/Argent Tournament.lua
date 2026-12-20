@@ -3786,11 +3786,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						maps = { PIT_OF_SARON },
 						groups = {
 							objective(1, {	-- 0/1 Reforged Quel'Delar
-								provider = { "i", 49739 },	-- Reforged Quel'Delar
-								cost = {
-									{ "i", 49718, 5 },	-- Infused Saronite Bar
-									{ "i", 49740, 1 },	-- Remnants of Quel'Delar
-									{ "i", 49723, 1 },	-- The Forgemaster's Hammer
+								providers = {
+									{ "i", 49739 },	-- Reforged Quel'Delar
+									{ "i", 49718 },	-- Infused Saronite Bar
+									{ "i", 49740 },	-- Remnants of Quel'Delar
+									{ "i", 49723 },	-- The Forgemaster's Hammer
 								},
 								cr = 36494,	-- Forgemaster Garfrost
 							}),
@@ -3972,11 +3972,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WRATH, applyclassicphase(WRATH
 						maps = { PIT_OF_SARON },
 						groups = {
 							objective(1, {	-- 0/1 Reforged Quel'Delar
-								provider = { "i", 49739 },	-- Reforged Quel'Delar
-								cost = {
-									{ "i", 49718, 5 },	-- Infused Saronite Bar
-									{ "i", 49740, 1 },	-- Remnants of Quel'Delar
-									{ "i", 49723, 1 },	-- The Forgemaster's Hammer
+								providers = {
+									{ "i", 49739 },	-- Reforged Quel'Delar
+									{ "i", 49718 },	-- Infused Saronite Bar
+									{ "i", 49740 },	-- Remnants of Quel'Delar
+									{ "i", 49723 },	-- The Forgemaster's Hammer
 								},
 								cr = 36494,	-- Forgemaster Garfrost
 							}),

@@ -1748,10 +1748,12 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 					-- #endif
 				},
 				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
-				cost = { { "i", 16885, 5 } },	-- Heavy Junkbox
 				repeatable = true,
 				lvl = lvlsquish(50, 50, 20),
 				groups = {
+					objective(1, {	-- 0/5 Heavy Junkbox
+						cost = {{ "i", 16885, 5 }},	-- 5x Heavy Junkbox
+					}),
 					i(20086, {	-- Dusksteel Throwing Knife [Classic] / Broken Dusksteel Throwing Knife [TBC]
 						timeline = {
 							ADDED_1_11_1,
@@ -2399,10 +2401,14 @@ Click Leave vehicle and repeat steps 3-8"]],
 				coord = { 85.2, 79.4, ALTERAC_MOUNTAINS },
 				maxReputation = { FACTION_RAVENHOLDT, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 17124, 1 } },	-- Syndicate Emblem
 				classes = { ROGUE },
 				repeatable = true,
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Syndicate Emblem
+						cost = {{ "i", 17124, 1 }},	-- Syndicate Emblem
+					}),
+				},
 			}),
 			q(508, {	-- Taretha's Gift (Alterac Mountains)
 				sourceQuest = 507,	-- Lord Aliden Perenolde
@@ -2809,10 +2815,12 @@ Click Leave vehicle and repeat steps 3-8"]],
 				qg = 2333,	-- Henchman Valik
 				coord = { 57.15, 69.50, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3703, 1 } },	-- Southshore Stout
 				races = HORDE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Southshore Stout
+						cost = {{ "i", 3703, 1 }},	-- Southshore Stout
+					}),
 					i(3601),	-- Syndicate Missive
 				},
 			}),

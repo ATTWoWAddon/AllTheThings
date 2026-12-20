@@ -312,20 +312,28 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(5042, {	-- Agamaggan's Strength
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(24944, {	-- Back in the Fight
 				sourceQuest = 24941,	-- Langridge Shot
@@ -467,9 +475,13 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 1 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/1 Blood Shard
+						cost = {{ "i", 5075, 1 }},	-- Blood Shard
+					}),
+				},
 			}),
 			q(24863, {	-- Breaking the Siege
 				qg = 38378,	-- Commander Walpole
@@ -621,12 +633,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3443,	-- Grub
 				coord = { 55.31, 31.79, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5051, 8 } },	-- Dig Rat
 				requireSkill = COOKING,
 				races = HORDE_ONLY,
 				lvl = 15,
 				sym = {{ "select", "itemID", 5478 }},	-- Dig Rat Stew
 				groups = {
+					objective(1, {	-- 0/8 Dig Rat
+						cost = {{ "i", 5051, 8 }},	-- 8x Dig Rat
+					}),
 					i(10919),	-- Apothecary Gloves
 					i(5487, {	-- Recipe: Dig Rat Stew (RECIPE!)
 						timeline = { REMOVED_4_3_0 },
@@ -1008,9 +1022,11 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Ishamuhale's Fang
-						provider = { "i", 5101 },	-- Ishamuhale's Fang
+						providers = {
+							{ "i", 5101 },	-- Ishamuhale's Fang
+							{ "i", 10338 },	-- Fresh Zhevra Carcass
+						},
 						coord = { 59.8, 30.6, THE_BARRENS },
-						cost = { { "i", 10338, 1 } },	-- Fresh Zhevra Carcass
 						cr = 3257,	-- Ishamuhale
 					}),
 					-- #if BEFORE 4.0.3
@@ -1360,10 +1376,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(26687, {	-- Reinforcements From Theramore
 				sourceQuest = 25182,	-- Kill 'em All!
@@ -1474,10 +1494,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(24862, {	-- Running the Gauntlet
 				qg = 38378,	-- Commander Walpole
@@ -1650,10 +1674,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 10 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/10 Blood Shard
+						cost = {{ "i", 5075, 10 }},	-- 10x Blood Shard
+					}),
+				},
 			}),
 			q(24519, {	-- Stalling the Survey
 				sourceQuest = 24518,	-- The Low Road
@@ -2012,10 +2040,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(25082, {	-- Working the Bugs Out
 				qg = 39085,	-- Logan Talonstrike

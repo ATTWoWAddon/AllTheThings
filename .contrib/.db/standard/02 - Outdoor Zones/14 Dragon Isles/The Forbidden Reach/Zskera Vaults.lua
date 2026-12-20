@@ -304,9 +304,11 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					sourceQuests = { 74502 },	-- Complimentary Gift
 					provider = { "n", 201714 },	-- Prototype Tinker-Tron
 					coord = { 24.7, 52.0, THE_FORBIDDEN_REACH },
-					cost = { { "i", 203701, 1 } },	-- 1x Neltharion Gift Token
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Neltharion Gift Token
+							cost = {{ "i", 203701, 1 }},	-- Neltharion Gift Token
+						}),
 						i(203700, {	-- Tattered Gift Package
 							i(204079),	-- Gilded Mechafrog (PET!)
 						}),
