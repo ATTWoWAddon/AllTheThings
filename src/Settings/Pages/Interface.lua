@@ -10,9 +10,6 @@ local function UpdatePopouts()
 		if window.dynamic and window:IsVisible() then window:Update(true); end
 	end
 end
-local function RedrawWindows()
-	app.CallbackEvent("OnRedrawWindows");
-end
 
 settings.CreateOptionSections(child, {
 	{ title = L.WINDOWS_PAGE, options = {
@@ -22,8 +19,8 @@ settings.CreateOptionSections(child, {
 	} },
 	{ title = L.INTERFACE_GROUP_ROWS, options = {
 		{ type = "check", key = "Adjust:RowIndents", advanced = true, text = L.ADJUST_ROW_INDENTS_CHECKBOX, tooltip = L.ADJUST_ROW_INDENTS_TOOLTIP },
-		{ type = "check", key = "IconPortraits", text = L.SHOW_ICON_PORTRAIT_CHECKBOX, tooltip = L.SHOW_ICON_PORTRAIT_CHECKBOX_TOOLTIP, OnChanged = RedrawWindows },
-		{ type = "check", key = "IconPortraitsForQuests", advanced = true, text = L.SHOW_ICON_PORTRAIT_FOR_QUESTS_CHECKBOX, tooltip = L.SHOW_ICON_PORTRAIT_FOR_QUESTS_CHECKBOX_TOOLTIP, indent = 1, requires = { "IconPortraits" }, OnChanged = RedrawWindows },
+		{ type = "check", key = "IconPortraits", text = L.SHOW_ICON_PORTRAIT_CHECKBOX, tooltip = L.SHOW_ICON_PORTRAIT_CHECKBOX_TOOLTIP },
+		{ type = "check", key = "IconPortraitsForQuests", advanced = true, text = L.SHOW_ICON_PORTRAIT_FOR_QUESTS_CHECKBOX, tooltip = L.SHOW_ICON_PORTRAIT_FOR_QUESTS_CHECKBOX_TOOLTIP, indent = 1, requires = { "IconPortraits" } },
 		{ type = "check", key = "Models", text = L.SHOW_MODELS_CHECKBOX, tooltip = L.SHOW_MODELS_CHECKBOX_TOOLTIP },
 	} },
 	{ title = L.INTERFACE_GROUP_PROGRESS, options = {
