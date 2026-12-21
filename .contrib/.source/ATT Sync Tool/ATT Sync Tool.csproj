@@ -19,8 +19,13 @@
     <Optimize>true</Optimize>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="KeraLua" Version="[1.4.11]" />
-    <PackageReference Include="NLua" Version="[1.7.9]" />
+    <!--
+      MSBuild generates the KeraLua binding redirect in ATT Sync Tool.exe.config
+      when NLua needs it. A fixed version in App.config would go stale when
+      Dependabot updates KeraLua in Directory.Packages.props.
+    -->
+    <PackageReference Include="KeraLua" />
+    <PackageReference Include="NLua" />
     <ProjectReference Include="..\Database\Database.csproj" />
   </ItemGroup>
 </Project>
