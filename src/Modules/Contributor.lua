@@ -1078,6 +1078,7 @@ MobileDB.GameObject = {
 	[177217] = true,	-- Gordok Courtyard Door
 	[177219] = true,	-- Gordok Inner Door
 	[177221] = true,	-- Door
+	[177241] = true,	-- Araj's Phylactery (q:105, q:211)
 	[177243] = true,	-- Demon Portal (q:5581)
 	[177464] = true,	-- Large Termite Mound
 	[177789] = true,	-- Augustus' Receipt Book (q:27534)
