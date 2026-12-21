@@ -153,9 +153,9 @@ local function Walk(rows)
 
 	-- What if: the memory which not writing a field would save, counting only the Things whose hash part gets smaller
 	local whatIf = {
-		{ name = "sourceParent read from the original of a copy (its '__o')", bytes = 0, count = 0 },
-		{ name = "b not written when 1", bytes = 0, count = 0 },
-		{ name = "both together", bytes = 0, count = 0 },
+		{ name = "b not written when 1, on every Thing (nothing else changes)", bytes = 0, count = 0 },
+		{ name = "b = 1 as the default of Things with a sourceID: the ones with b = 1 lose the field", bytes = 0, count = 0 },
+		{ name = "  ... and the ones without a b need one then: memory ADDED, and Things which grow", bytes = 0, count = 0 },
 		{ name = "one field less on every Thing (any field)", bytes = 0, count = 0 },
 		{ name = "two fields less on every Thing (any fields)", bytes = 0, count = 0 },
 	}
@@ -170,6 +170,7 @@ local function Walk(rows)
 	end
 	local sinceYield, extrasQueued = 0, false
 	local copyCount, copyBytes = 0, 0
+	local sourceCount, sourceBound, sourceUnbound = 0, 0, 0
 	while true do
 	if head > tail then
 		if extrasQueued then break end
@@ -237,17 +238,27 @@ local function Walk(rows)
 			row.fields = (row.fields or 0) + hashSize
 			local size = capacity <= 4 and 4 or capacity <= 8 and 8 or capacity <= 16 and 16 or 32
 			row[size] = (row[size] or 0) + 1
-			local original = rawget(t, "__o")
-			local counters = 0
-			if original ~= nil then
+			if rawget(t, "__o") ~= nil then
 				copyCount = copyCount + 1
 				copyBytes = copyBytes + bytes
-				if type(original) == "table" and rawget(t, "sourceParent") == rawget(original, "parent") then counters = 1 end
 			end
-			local hidden = rawget(t, "b") == 1 and 1 or 0
-			WhatIf(1, capacity, hashSize, counters)
-			WhatIf(2, capacity, hashSize, hidden)
-			WhatIf(3, capacity, hashSize, counters + hidden)
+			local b = rawget(t, "b")
+			WhatIf(1, capacity, hashSize, b == 1 and 1 or 0)
+			if rawget(t, "sourceID") ~= nil then
+				sourceCount = sourceCount + 1
+				if b == 1 then
+					sourceBound = sourceBound + 1
+					WhatIf(2, capacity, hashSize, 1)
+				elseif b == nil then
+					sourceUnbound = sourceUnbound + 1
+					local added = (HashCapacity(hashSize + 1) - capacity) * NODE_BYTES
+					if added > 0 then
+						local row = whatIf[3]
+						row.bytes = row.bytes + added
+						row.count = row.count + 1
+					end
+				end
+			end
 			WhatIf(4, capacity, hashSize, hashSize > 1 and 1 or 0)
 			WhatIf(5, capacity, hashSize, hashSize > 2 and 2 or 0)
 		elseif isFrame then
@@ -314,6 +325,8 @@ local function Walk(rows)
 		local row = whatIf[i]
 		Line("%8.2f MB | %8d Things | %s", row.bytes / MB, row.count, row.name)
 	end
+	Line("Things with a sourceID: %d, of which %d have b = 1 and %d have no b. Net of the default: %.2f MB saved",
+		sourceCount, sourceBound, sourceUnbound, (whatIf[2].bytes - whatIf[3].bytes) / MB)
 	Section("Fields on Things (56 bytes each, before rounding up to a power of two):", byField, "Things")
 	Section("Other tables by the field which holds them:", byKey, "tables")
 
