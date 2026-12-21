@@ -77,6 +77,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qs = 18628,	-- Thorium Brotherhood Contract (QS!)
 					lvl = lvlsquish(60, 60, 20),
 					groups = {
+						objective(1, {	-- 0/1 Sulfuron Ingot
+							provider = { "i", 17203 },	-- Sulfuron Ingot
+							cr = 11988,	-- Golemagg the Incinerator
+						}),
 						i(18592),	-- Plans: Sulfuron Hammer (RECIPE!)
 						i(256673, {	-- Stormwind Forge (DECOR!)
 							timeline = { ADDED_11_2_7 },
@@ -117,8 +121,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 9459,	-- Cyrus Therepentous
 					coord = { 95.09, 31.56, BURNING_STEPPES },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 10575, 1 } },	-- Black Dragonflight Molt
 					lvl = 52,
+					groups = {
+						objective(1, {	-- 0/1 Black Dragonflight Molt
+							cost = {{ "i", 10575, 1 }},	-- Black Dragonflight Molt
+						}),
+					},
 				}),
 				q(4023, {	-- A Taste of Flame (1/2) (B)
 					altQuests = { 4022 },	-- A Taste of Flame (1/2) (A)
@@ -262,37 +270,57 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				q(6646, {	-- Favor Amongst the Brotherhood, Blood of the Mountain
 					qg = 12944,	-- Lokhtos Darkbargainer
 					maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-					cost = { { "i", 11382, 1 } },	-- Blood of the Mountain
 					repeatable = true,
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/1 Blood of the Mountain
+							cost = {{ "i", 11382, 1 }},	-- Blood of the Mountain
+						}),
+					},
 				}),
 				q(6645, {	-- Favor Amongst the Brotherhood, Core Leather
 					qg = 12944,	-- Lokhtos Darkbargainer
 					maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-					cost = { { "i", 17012, 2 } },	-- Core Leather
 					repeatable = true,
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/2 Core Leather
+							cost = {{ "i", 17012, 2 }},	-- 2x Core Leather
+						}),
+					},
 				}),
 				q(6642, {	-- Favor Amongst the Brotherhood, Dark Iron Ore
 					qg = 12944,	-- Lokhtos Darkbargainer
 					maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-					cost = { { "i", 11370, 10 } },	-- Dark Iron Ore
 					repeatable = true,
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/10 Dark Iron Ore
+							cost = {{ "i", 11370, 10 }},	-- 10x Dark Iron Ore
+						}),
+					},
 				}),
 				q(6643, {	-- Favor Amongst the Brotherhood, Fiery Core
 					qg = 12944,	-- Lokhtos Darkbargainer
 					maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-					cost = { { "i", 17010, 1 } },	-- Fiery Core
 					repeatable = true,
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/1 Fiery Core
+							cost = {{ "i", 17010, 1 }},	-- Fiery Core
+						}),
+					},
 				}),
 				q(6644, {	-- Favor Amongst the Brotherhood, Lava Core
 					qg = 12944,	-- Lokhtos Darkbargainer
 					maxReputation = { FACTION_THORIUM_BROTHERHOOD, EXALTED },
-					cost = { { "i", 17011, 1 } },	-- Lava Core
 					repeatable = true,
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/1 Lava Core
+							cost = {{ "i", 17011, 1 }},	-- Lava Core
+						}),
+					},
 				}),
 				q(4122, {	-- Grark Lorkrub
 					sourceQuests = 4082,	-- KILL ON SIGHT: High Ranking Dark Iron Officials
@@ -1009,8 +1037,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				q(4295, {	-- Rocknot's Ale
 					qg = 9503,	-- Private Rocknot
-					cost = { { "i", 11325, 2 } },	-- Dark Iron Ale Mug
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/2 Dark Iron Ale Mug
+							cost = {{ "i", 11325, 2 }},	-- 2x Dark Iron Ale Mug
+						}),
+					},
 				}),
 				q(28401, {	-- Slaves of the Firelord (A)
 					sourceQuest = 28287,	-- Meet with Farseer Umbrua / Meet with Mulric Boldrock [SL+]
@@ -1031,7 +1063,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 					classes = { SHAMAN },
 					races = ALLIANCE_ONLY,
+					qi = 64312,	-- Totem of Freedom (PQI!)
 					groups = {
+						objective(1, {	-- 0/6 Fireguards freed
+							provider = { "n", 48516 },	-- Fireguard's Essence
+						}),
 						i(65640),	-- Mask of the Farseer
 						i(65622),	-- Headcover of the Farseer
 					},
@@ -1055,8 +1091,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 					classes = { SHAMAN },
 					races = HORDE_ONLY,
-					qi = 64312,	-- Totem of Freedom (QI!)
+					qi = 64312,	-- Totem of Freedom (PQI!)
 					groups = {
+						objective(1, {	-- 0/6 Fireguards freed
+							provider = { "n", 48516 },	-- Fireguard's Essence
+						}),
 						i(65643),	-- Mask of the Speaker
 						i(65630),	-- Headcover of the Speaker
 					},
@@ -1081,6 +1120,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					races = ALLIANCE_ONLY,
 					classes = { WARLOCK },
 					groups = {
+						objective(1, {	-- 0/6 Elemental Binding Stone
+							provider = { "i", 64308 },	-- Elemental Binding Stone
+						}),
 						i(65621),	-- Horns of Justified Sins
 					},
 				}),
@@ -1104,6 +1146,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { WARLOCK },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/6 Elemental Binding Stone
+							provider = { "i", 64308 },	-- Elemental Binding Stone
+						}),
 						i(65627),	-- Horns of the Left Hand Path
 					},
 				}),
@@ -1141,7 +1186,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 					races = ALLIANCE_ONLY,
 					classes = { ROGUE },
+					qi = 64341,	-- Fast-Acting Poison (PQI!)
 					groups = {
+						objective(1, {	-- 0/6 Poison Grain Rations
+							provider = { "o", 207165 },	-- Grain Rations
+						}),
 						i(65624),	-- SI:7 Special Issue Facemask
 					},
 				}),
@@ -1164,7 +1213,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 					classes = { ROGUE },
 					races = HORDE_ONLY,
+					qi = 64341,	-- Fast-Acting Poison (PQI!)
 					groups = {
+						objective(1, {	-- 0/6 Poison Grain Rations
+							provider = { "o", 207165 },	-- Grain Rations
+						}),
 						i(65629),	-- Facemask of the Shattered Hand
 					},
 				}),
@@ -1232,6 +1285,17 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { HUNTER },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Elemental Golem Blueprints
+							provider = { "i", 64303 },	-- Elemental Golem Blueprints
+							cr = 8983,	-- Golem Lord Argelmach
+						}),
+						objective(2, {	-- 0/5 Elemental Module
+							provider = { "i", 64304 },	-- Elemental Module
+							crs = {
+								8906,	-- Ragereaver Golem
+								8907,	-- Wrath Hammer Construct
+							},
+						}),
 						i(65619),	-- Helm of the Crown
 					},
 				}),
@@ -1255,6 +1319,17 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { HUNTER },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Elemental Golem Blueprints
+							provider = { "i", 64303 },	-- Elemental Golem Blueprints
+							cr = 8983,	-- Golem Lord Argelmach
+						}),
+						objective(2, {	-- 0/5 Elemental Module
+							provider = { "i", 64304 },	-- Elemental Module
+							crs = {
+								8906,	-- Ragereaver Golem
+								8907,	-- Wrath Hammer Construct
+							},
+						}),
 						i(65628),	-- Helm of the Great Hunter
 					},
 				}),
@@ -1373,6 +1448,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					races = ALLIANCE_ONLY,
 					classes = { MAGE },
 					groups = {
+						objective(1, {	-- 0/6 Twilight Emissary slain
+							provider = { "n", 8913 },	-- Twilight Emissary
+						}),
+						objective(2, {	-- 0/1 Loregrain's Grimoire
+							provider = { "i", 64305 },	-- Loregrain's Grimoire
+							cr = 9024,	-- Pyromancer Loregrain
+						}),
 						i(65620),	-- Hood of the Royal Wizard
 					},
 				}),
@@ -1396,6 +1478,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { MAGE },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/6 Twilight Emissary slain
+							provider = { "n", 8913 },	-- Twilight Emissary
+						}),
+						objective(2, {	-- 0/1 Loregrain's Grimoire
+							provider = { "i", 64305 },	-- Loregrain's Grimoire
+							cr = 9024,	-- Pyromancer Loregrain
+						}),
 						i(65626),	-- Hood of the Arcane Path
 					},
 				}),
@@ -1490,15 +1579,19 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				q(4083, {	-- The Spectral Chalice
 					description = "If you are a miner with 230 skill, speak with Gloom'rel to have him summon the Spectral Chalice.\n\nAfter you deposit the required items, speak to Gloom'rel again to learn how to smelt Dark Iron Ore.",
 					provider = { "o", 164869 },	-- Spectral Chalice
-					cost = {
-						{ "i", 3577, 20 },	-- 20x Gold Bar
-						{ "i", 7910, 2 },	-- 2x Star Ruby
-						{ "i", 6037, 10 },	-- 10x Truesilver Bar
-					},
 					requireSkill = MINING,
 					cr = 9037,	-- Gloom'rel
 					lvl = 40,
 					groups = {
+						objective(1, {	-- 0/2 Star Ruby
+							cost = {{ "i", 7910, 2 }},	-- 2x Star Ruby
+						}),
+						objective(2, {	-- 0/20 Gold Bar
+							cost = {{ "i", 3577, 20 }},	-- 20x Gold Bar
+						}),
+						objective(3, {	-- 0/10 Truesilver Bar
+							cost = {{ "i", 6037, 10 }},	-- 10x Truesilver Bar
+						}),
 						r(14891),	-- Smelt Dark Iron
 					},
 				}),
@@ -1592,6 +1685,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PALADIN },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/5 Elemental-Imbued Weapon
+							provider = { "i", 64313 },	-- Elemental-Imbued Weapon
+						}),
 						i(65623),	-- Helm of the Order
 						i(65641),	-- Faceguard of the Order
 						i(65646),	-- Headguard of the Order
@@ -1605,6 +1701,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PALADIN },
 					races = { TAUREN },
 					groups = {
+						objective(2, {	-- 0/5 Elemental-Imbued Weapon
+							provider = { "i", 64313 },	-- Elemental-Imbued Weapon
+						}),
 						i(65631),	-- Helm of the Sunwalker
 						i(65644),	-- Faceguard of the Sunwalker
 						i(65647),	-- Headguard of the Sunwalker
@@ -1636,6 +1735,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PALADIN },
 					races = { BLOODELF },
 					groups = {
+						objective(2, {	-- 0/5 Elemental-Imbued Weapon
+							provider = { "i", 64313 },	-- Elemental-Imbued Weapon
+						}),
 						i(65632),	-- Helm of the Order
 						i(65645),	-- Faceguard of the Order
 						i(65648),	-- Headguard of the Order
@@ -1689,6 +1791,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(50, 50, 20),
 					groups = {
+						objective(1, {	-- 0/6 Fireguard Destroyer slain
+							provider = { "n", 8911 },	-- Fireguard Destroyer
+						}),
+						objective(2, {	-- 0/1 General's Attack Plans
+							provider = { "i", 64302 },	-- General's Attack Plans
+							cr = 9033,	-- General Angerforge
+						}),
 						i(65618),	-- Faceguard of the Crown
 						i(65639),	-- Headguard of the Crown
 					},
@@ -1702,6 +1811,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					races = HORDE_ONLY,
 					lvl = lvlsquish(50, 50, 20),
 					groups = {
+						objective(1, {	-- 0/6 Fireguard Destroyer slain
+							provider = { "n", 8911 },	-- Fireguard Destroyer
+						}),
+						objective(2, {	-- 0/1 General's Attack Plans
+							provider = { "i", 64302 },	-- General's Attack Plans
+							cr = 9033,	-- General Angerforge
+						}),
 						i(65625),	-- Faceguard of the Horde
 						i(65642),	-- Headguard of the Horde
 					},
@@ -1981,7 +2097,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PRIEST },
 					races = { BLOODELF },
 					lvl = lvlsquish(50, 50, 20),
+					qi = 63428,	-- Glowing Torch (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Copies of The Twilight Creed burned
+							provider = { "o", 207088 },	-- The Twilight Creed
+						}),
 						i(65634),	-- Crown of the Sunchaser
 					},
 				}),
@@ -1993,7 +2113,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PRIEST },
 					races = { GOBLIN },
 					lvl = lvlsquish(50, 50, 20),
+					qi = 63428,	-- Glowing Torch (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Copies of The Twilight Creed burned
+							provider = { "o", 207088 },	-- The Twilight Creed
+						}),
 						i(65637),	-- Crown of Golden Worship
 					},
 				}),
@@ -2005,7 +2129,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PRIEST },
 					races = { UNDEAD },
 					lvl = lvlsquish(50, 50, 20),
+					qi = 63428,	-- Glowing Torch (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Copies of The Twilight Creed burned
+							provider = { "o", 207088 },	-- The Twilight Creed
+						}),
 						i(65633),	-- Crown of Forsaken Faith
 					},
 				}),
@@ -2017,7 +2145,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PRIEST },
 					races = { TAUREN },
 					lvl = lvlsquish(50, 50, 20),
+					qi = 63428,	-- Glowing Torch (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Copies of The Twilight Creed burned
+							provider = { "o", 207088 },	-- The Twilight Creed
+						}),
 						i(65635),	-- Crown of the Earthmother
 						-- You get these when completing the quest
 						i(141979),	-- Crown of the Hallowed
@@ -2034,7 +2166,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					classes = { PRIEST },
 					races = { TROLL },
 					lvl = lvlsquish(50, 50, 20),
+					qi = 63428,	-- Glowing Torch (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Copies of The Twilight Creed burned
+							provider = { "o", 207088 },	-- The Twilight Creed
+						}),
 						i(65636),	-- Crown of the Shadow-Walker
 					},
 				}),
@@ -2057,7 +2193,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 					classes = { PRIEST },
 					races = ALLIANCE_ONLY,
+					qi = 63428,	-- Glowing Torch (PQI!)
 					groups = {
+						objective(1, {	-- 0/8 Copies of The Twilight Creed burned
+							provider = { "o", 207088 },	-- The Twilight Creed
+						}),
 						i(65616),	-- Crown of the Hallowed
 						-- you are supposed to get these when doing the quest, but i completed it on 2 characters and haven't received them :) possible unknown race requirement?
 						-- Crieve note: The following items are still sourceless on WoWHead, so it's quite possible the intent was to make versions for Allied Races, but Blizzard realized that'd be dumb and smacked the intern that was doing the dumb.
@@ -2073,6 +2213,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 45894,	-- Prospector Seymour
 					timeline = { ADDED_4_0_3 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 General Angerforge slain
+							provider = { "n", 9033 },	-- General Angerforge
+						}),
+						objective(2, {	-- 0/1 Golem Lord Argelmach slain
+							provider = { "n", 8983 },	-- Golem Lord Argelmach
+						}),
+					},
 				}),
 				q(27568, {	-- Infiltrating Shadowforge City [Alliance]
 					qg = 45891,	-- Oralius
@@ -2099,26 +2247,54 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 45820,	-- Razal'blade
 					timeline = { ADDED_4_0_3 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 General Angerforge slain
+							provider = { "n", 9033 },	-- General Angerforge
+						}),
+						objective(2, {	-- 0/1 Golem Lord Argelmach slain
+							provider = { "n", 8983 },	-- Golem Lord Argelmach
+						}),
+					},
 				}),
 				q(27596, {	-- The Heart of the Mountain
 					qg = 45850,	-- Maxwort Uberglint
 					timeline = { ADDED_4_0_3 },
+					groups = {
+						objective(1, {	-- 0/1 The Heart of the Mountain
+							provider = { "i", 11309 },	-- The Heart of the Mountain
+						}),
+					},
 				}),
 				q(27603, {	-- The Sealed Gate
 					qg = 45849,	-- Tinkee Steamboil
 					timeline = { ADDED_4_0_3 },
+					groups = {
+						objective(1, {	-- 0/1 Bael'Gar slain
+							provider = { "n", 9016 },	-- Bael'Gar
+						}),
+					},
 				}),
 				q(27567, {	-- Twilight?! No! [Alliance]
 					sourceQuest = 27565,	-- Into the Prison [Alliance]
 					qg = 45898,	-- Kevin Dawson
 					timeline = { ADDED_4_0_3 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 High Interrogator Gerstahn slain
+							provider = { "n", 9018 },	-- High Interrogator Gerstahn <Twilight's Hammer Interrogator>
+						}),
+					},
 				}),
 				q(27581, {	-- Twilight?! No! [Horde]
 					sourceQuest = 27579,	-- Into the Prison [Horde]
 					qg = 45818,	-- Lexlort
 					timeline = { ADDED_4_0_3 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 High Interrogator Gerstahn slain
+							provider = { "n", 9018 },	-- High Interrogator Gerstahn <Twilight's Hammer Interrogator>
+						}),
+					},
 				}),
 				q(27578, {	-- Morgan's Fruition
 					sourceQuest = 27573,	-- The Dark Iron Pact [Alliance]
@@ -2126,6 +2302,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Emperor Dagran Thaurissan slain
+							provider = { "n", 9019 },	-- Emperor Dagran Thaurissan
+						}),
 						i(65956),	-- Maxwell's Cloak
 						i(65932),	-- Thaurissan's Breastplate
 						i(65980),	-- Dark Iron Band
@@ -2137,6 +2316,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Emperor Dagran Thaurissan slain
+							provider = { "n", 9019 },	-- Emperor Dagran Thaurissan
+						}),
 						i(68054),	-- Dark Iron Band
 						i(68052),	-- Kargath Cloak
 						i(68053),	-- Thaurissan's Breastplate
@@ -2147,24 +2329,62 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 45899,	-- Mountaineer Orfus
 					timeline = { ADDED_4_0_3 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Ambassador Flamelash slain
+							provider = { "n", 9156 },	-- Ambassador Flamelash
+						}),
+						objective(2, {	-- 0/1 Doom'rel slain
+							provider = { "n", 9039 },	-- Doom'rel
+						}),
+					},
 				}),
 				q(27591, {	-- The Dark Iron Pact [Horde]
 					sourceQuest = 27589,	-- The Grim Guzzler [Horde]
 					qg = 45824,	-- Thunderheart
 					timeline = { ADDED_4_0_3 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Ambassador Flamelash slain
+							provider = { "n", 9156 },	-- Ambassador Flamelash
+						}),
+						objective(2, {	-- 0/1 Doom'rel slain
+							provider = { "n", 9039 },	-- Doom'rel
+						}),
+					},
 				}),
 				q(27571, {	-- The Grim Guzzler [Alliance]
 					sourceQuest = 27569,	-- Dark Iron Tacticians
 					qg = 45888,	-- Mayara Brightwing
 					timeline = { ADDED_4_0_3 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Hurley Blackbreath slain
+							provider = { "n", 9537 },	-- Hurley Blackbreath
+						}),
+						objective(2, {	-- 0/1 Plugger Spazzring slain
+							provider = { "n", 9499 },	-- Plugger Spazzring
+						}),
+						objective(3, {	-- 0/1 Ribbly Screwspigot slain
+							provider = { "n", 9543 },	-- Ribbly Screwspigot
+						}),
+					},
 				}),
 				q(27589, {	-- The Grim Guzzler [Horde]
 					sourceQuest = 27585,	-- The 109th Division
 					qg = 45817,	-- Hierophant Theodora Mulvadania
 					timeline = { ADDED_4_0_3 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Hurley Blackbreath slain
+							provider = { "n", 9537 },	-- Hurley Blackbreath
+						}),
+						objective(2, {	-- 0/1 Plugger Spazzring slain
+							provider = { "n", 9499 },	-- Plugger Spazzring
+						}),
+						objective(3, {	-- 0/1 Ribbly Screwspigot slain
+							provider = { "n", 9543 },	-- Ribbly Screwspigot
+						}),
+					},
 				}),
 			}),
 			n(TREASURES, {

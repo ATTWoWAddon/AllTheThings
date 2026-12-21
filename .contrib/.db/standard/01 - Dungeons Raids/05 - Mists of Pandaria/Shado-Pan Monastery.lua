@@ -64,6 +64,9 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					qg = 56541,	-- Master Snowdrift
 					coord = { 29.5, 73.0, SHADOPAN_MONASTERY },
 					groups = {
+						objective(1, {	-- 0/1 Sha of Violence slain
+							provider = { "n", 56719 },	-- Sha of Violence
+						}),
 						i(87327),	-- Cloudstriker Cord
 						i(87332),	-- Cord of Disturbed Dreams
 						i(87324),	-- Cord of Sha Savagery

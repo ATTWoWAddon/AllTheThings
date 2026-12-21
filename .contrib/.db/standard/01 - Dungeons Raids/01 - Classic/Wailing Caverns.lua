@@ -230,6 +230,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						qg = 3442,	-- Sputtervalve <Tinkers' Union>
 						coord = { 63.0, 37.2, THE_BARRENS },
 						timeline = { REMOVED_4_0_3 },
+						groups = {
+							objective(1, {	-- 0/1 Speak with someone in Ratchet about the Glowing Shard
+								provider = { "i", 10441 },	-- Glowing Shard
+							}),
+						},
 					}),
 				},
 			}),

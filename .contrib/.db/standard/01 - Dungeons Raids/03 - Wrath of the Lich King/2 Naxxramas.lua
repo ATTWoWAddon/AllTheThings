@@ -1652,9 +1652,11 @@ inst(754, {	-- Naxxramas
 								q(76395, {	-- Corruptor's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206375, 1 } },	-- 1x Corruptor's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/1 Corruptor's Scourgestone
+											cost = {{ "i", 206375, 1 }},	-- Corruptor's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),
@@ -1662,13 +1664,21 @@ inst(754, {	-- Naxxramas
 									sourceQuests = { 76307 },	-- Makeshift Grappling Hook
 									provider = { "n", 206572 },	-- Zackett Skullsmash
 									cost = {
-										{ "i", 206374, 20 },	-- 20x Invader's Scourgestone
-										{ "i", 206375, 5 },	-- 5x Corruptor's Scourgestone
-										{ "i", 20520, 3 },	-- 3x Dark Rune
-										{ "i", 33042, 1 },	-- 1x Black Coffee
 										{ "i", 13180, 2 },	-- 2x Stratholme Holy Water
 									},
 									groups = {
+										objective(1, {	-- 0/20 Invader's Scourgestone
+											cost = {{ "i", 206374, 20 }},	-- 20x Invader's Scourgestone
+										}),
+										objective(2, {	-- 0/5 Corruptor's Scourgestone
+											cost = {{ "i", 206375, 5 }},	-- 5x Corruptor's Scourgestone
+										}),
+										objective(3, {	-- 0/3 Dark Rune
+											cost = {{ "i", 20520, 3 }},	-- 3x Dark Rune
+										}),
+										objective(4, {	-- 0/1 Black Coffee
+											cost = {{ "i", 33042, 1 }},	-- Black Coffee
+										}),
 										i(206615),	-- Desecrated Cloth Bracers
 										i(206623),	-- Desecrated Leather Bracers
 										i(206631),	-- Desecrated Mail Bracers
@@ -1678,27 +1688,33 @@ inst(754, {	-- Naxxramas
 								q(76396, {	-- Invader's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206374, 10 } },	-- 10x Invader's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/10 Invader's Scourgestone
+											cost = {{ "i", 206374, 10 }},	-- 10x Invader's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),
 								q(77244, {	-- Many Corruptor's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206375, 5 } },	-- 5x Corruptor's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/5 Corruptor's Scourgestone
+											cost = {{ "i", 206375, 5 }},	-- 5x Corruptor's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),
 								q(77245, {	-- Many Invader's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206374, 50 } },	-- 50x Invader's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/50 Invader's Scourgestone
+											cost = {{ "i", 206374, 50 }},	-- 50x Invader's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),

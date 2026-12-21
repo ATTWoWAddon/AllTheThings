@@ -32,6 +32,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				q(28854, {	-- Closing A Dark Chapter
 					qg = 50387,	-- Baleflame
 					groups = {
+						objective(1, {	-- 0/1 Erudax slain
+							provider = { "n", 40484 },	-- Erudax <The Duke of Below>
+						}),
 						i(66933),	-- Breastplate of the Witness
 						i(66935),	-- Eradicator's Bracers
 						i(66934),	-- Gloves of Baleflame
@@ -40,6 +43,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				q(28853, {	-- Kill the Courier
 					qg = 50385,	-- Farseer Tooranu
 					groups = {
+						objective(1, {	-- 0/1 Missive to Cho'gall
+							provider = { "i", 66927 },	-- Missive to Cho'gall
+							cr = 40319,	-- Drahga Shadowburner <Twilight's Hammer Courier>
+						}),
 						i(66936),	-- Helm of Secret Knowledge
 						i(66937),	-- Sandals of the Courier
 						i(66938),	-- Tooranu's Spaulders
@@ -53,6 +60,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					provider = { "o", 207411 },	-- Dwarven Bone Pile
 					requireSkill = ARCHAEOLOGY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Dwarf Rune Stone
+							provider = { "i", 52843 },	-- Dwarf Rune Stone
+						}),
+					},
 				}),
 			}),
 			n(ZONE_DROPS, {

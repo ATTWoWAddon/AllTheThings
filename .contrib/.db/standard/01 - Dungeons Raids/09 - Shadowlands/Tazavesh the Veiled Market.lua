@@ -154,6 +154,15 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						CREATED_9_1_0,
 					},
 					_drop = { "g" },
+					qi = 185953,	-- Fraudulent Credentials (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Zo'phex defeated
+							provider = { "n", 175616 },	-- Zo'phex
+						}),
+						objective(3, {	-- 0/1 P.O.S.T. Master defeated
+							provider = { "n", 175646 },	-- P.O.S.T. Master
+						}),
+					},
 				}),
 			}),
 			n(VENDORS, {

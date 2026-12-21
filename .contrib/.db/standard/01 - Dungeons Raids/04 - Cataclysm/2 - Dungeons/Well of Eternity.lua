@@ -45,6 +45,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				q(30099, {	-- In Unending Numbers
 					sourceQuest = 30098,	-- The Well of Eternity
 					qg = 55624,	-- Nozdormu
+					groups = {
+						objective(4, {	-- 0/1 Peroth'arn slain
+							provider = { "n", 55085 },	-- Peroth'arn
+						}),
+					},
 				}),
 				q(30102, {	-- The Hour of Twilight
 					sourceQuest = 30101,	-- The Path of the Dragon Soul
@@ -55,6 +60,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 30100,	-- The Vainglorious
 					qg = 55624,	-- Nozdormu
 					groups = {
+						objective(1, {	-- 0/1 Mannoroth slain
+							provider = { "n", 54969 },	-- Mannoroth <The Destructor>
+						}),
 						i(72876),	-- Ironfeather Longbow
 						i(72877),	-- Chain of the Demon Hunter
 						i(72878),	-- Demonic Skull
@@ -64,6 +72,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				q(30100, {	-- The Vainglorious
 					sourceQuest = 30099,	-- In Unending Numbers
 					qg = 55624,	-- Nozdormu
+					groups = {
+						objective(1, {	-- 0/1 Queen Azshara defeated
+							provider = { "n", 54853 },	-- Queen Azshara
+						}),
+					},
 				}),
 			}),
 			n(ZONE_DROPS, {

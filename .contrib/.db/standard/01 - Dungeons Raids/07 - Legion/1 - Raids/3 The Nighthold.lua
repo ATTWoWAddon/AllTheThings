@@ -339,6 +339,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					sourceQuests = { 44719 },	-- Breaching the Sanctum
 					provider = { "n", 115367 },	-- Archmage Khadgar
 					coord = { 44.1, 60.1, SURAMAR },
+					groups = {
+						objective(1, {	-- 0/1 Defeat Gul'dan
+							provider = { "n", 104154 },	-- Gul'dan <Lord of the Shadow Council>
+						}),
+					},
 				}),
 				q(45420, {	-- The Nighthold: The Eye of Aman'Thul
 					sourceQuests = { 45417 },	-- The Nighthold: Lord of the Shadow Council

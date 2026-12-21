@@ -47,14 +47,22 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					qg = 17856,	-- Gzhun'tt
 					coord = { 19.4, 50.0, ZANGARMARSH },
 					timeline = { REMOVED_4_3_0 },
-					cost = { { "i", 24246, 5 } },	-- 5x Sanguine Hibiscus
 					lvl = lvlsquish(63, 63, 10),
+					groups = {
+						objective(1, {	-- 0/5 Sanguine Hibiscus
+							cost = {{ "i", 24246, 5 }},	-- 5x Sanguine Hibiscus
+						}),
+					},
 				}),
 				q(29691, {	-- Bring Me A Shrubbery!
 					qg = 54674,	-- T'shu
 					timeline = { ADDED_4_3_0 },
-					cost = { { "i", 24246, 5 } },	-- 5x Sanguine Hibiscus
 					lvl = lvlsquish(61, 61, 10),
+					groups = {
+						objective(1, {	-- 0/5 Sanguine Hibiscus
+							cost = {{ "i", 24246, 5 }},	-- 5x Sanguine Hibiscus
+						}),
+					},
 				}),
 				q(9714, {	-- Bring Me Another Shrubbery!
 					sourceQuest = 9715,	-- Bring Me A Shrubbery!
@@ -62,18 +70,26 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					coord = { 19.4, 50.0, ZANGARMARSH },
 					maxReputation = { FACTION_SPOREGGAR, EXALTED },
 					timeline = { REMOVED_4_3_0 },
-					cost = { { "i", 24246, 5 } },	-- 5x Sanguine Hibiscus
 					repeatable = true,
 					lvl = lvlsquish(63, 63, 10),
+					groups = {
+						objective(1, {	-- 0/5 Sanguine Hibiscus
+							cost = {{ "i", 24246, 5 }},	-- 5x Sanguine Hibiscus
+						}),
+					},
 				}),
 				q(29692, {	-- Bring Me Another Shrubbery!
 					sourceQuest = 29691,	-- Bring Me A Shrubbery!
 					qg = 54674,	-- T'shu
 					maxReputation = { FACTION_SPOREGGAR, EXALTED },
 					timeline = { ADDED_4_3_0 },
-					cost = { { "i", 24246, 5 } },	-- 5x Sanguine Hibiscus
 					repeatable = true,
 					lvl = lvlsquish(61, 61, 10),
+					groups = {
+						objective(1, {	-- 0/5 Sanguine Hibiscus
+							cost = {{ "i", 24246, 5 }},	-- 5x Sanguine Hibiscus
+						}),
+					},
 				}),
 				q(29571, {	-- Defending the Wilds
 					qg = 18074,	-- Elementalist Morgh <The Earthen Ring>

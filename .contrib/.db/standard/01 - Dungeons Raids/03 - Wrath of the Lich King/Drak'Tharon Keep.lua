@@ -125,11 +125,13 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					altQuests = { 30120 },	-- Cleansing Drak'Tharon
 					-- #endif
 					qg = 26787,	-- Image of Drakuru
-					qi = 35797,	-- Drakuru's Elixir
 					coord = { 71.7, 26.1, GRIZZLY_HILLS },
 					cost = { { "i", 38303, 5 } },	-- Enduring Mojo
 					lvl = lvlsquish(73, 73, 15),
 					groups = {
+						objective(1, {	-- 0/1 Drakuru's Elixir
+							provider = { "i", 35797 },	-- Drakuru's Elixir
+						}),
 						i(40755),	-- Enticing Sabatons
 						i(40757),	-- Shackles of Dark Whispers
 						i(40756),	-- Shoulders of the Seducer

@@ -230,9 +230,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 6826,	-- Talvash del Kissel
 					coord = { 36.4, 3.6, IRONFORGE },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 2842, 5 } },	-- Silver Bar (x5)
 					races = ALLIANCE_ONLY,
 					lvl = 37,
+					groups = {
+						objective(1, {	-- 0/5 Silver Bar
+							cost = {{ "i", 2842, 5 }},	-- 5x Silver Bar (x5)
+						}),
+					},
 				}),
 				q(2283, {	-- Necklace Recovery
 					qg = 6986,	-- Dran Droffers <Droffers and Son Salvage>
@@ -380,15 +384,19 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 6826,	-- Talvash del Kissel
 					coord = { 36.4, 3.6, IRONFORGE },
 					timeline = { REMOVED_4_0_3 },
-					cost = {
-						{ "i", 3827, 1 },	-- Mana Potion
-						{ "i", 3857, 1 },	-- Coal
-						{ "i", 1708, 1 },	-- Sweet Nectar
-					},
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = 37,
 					groups = {
+						objective(1, {	-- 0/1 Mana Potion
+							cost = {{ "i", 3827, 1 }},	-- Mana Potion
+						}),
+						objective(2, {	-- 0/1 Coal
+							cost = {{ "i", 3857, 1 }},	-- Coal
+						}),
+						objective(3, {	-- 0/1 Sweet Nectar
+							cost = {{ "i", 1708, 1 }},	-- Sweet Nectar
+						}),
 						i(7667),	-- Talvash's Phial of Scrying
 					},
 				}),
@@ -568,9 +576,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 5387,	-- High Explorer Magellas <Explorers' League>
 					coord = { 69.9, 18.6, IRONFORGE },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 8070, 1 } },	-- Reward Voucher
 					races = ALLIANCE_ONLY,
 					lvl = 40,
+					qi = 8070,	-- Reward Voucher (PQI!)
 					groups = {
 						i(9587),	-- Thawpelt Sack
 					},
@@ -580,9 +588,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 3978,	-- Sage Truthseeker
 					coord = { 34.6, 47.2, THUNDER_BLUFF },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 8070, 1 } },	-- Reward Voucher
 					races = HORDE_ONLY,
 					lvl = 40,
+					qi = 8070,	-- Reward Voucher (PQI!)
 					groups = {
 						i(9587),	-- Thawpelt Sack
 					},

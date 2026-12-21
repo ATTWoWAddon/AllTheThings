@@ -270,7 +270,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				header(HEADERS.Object, 142487, {	-- The Sparklematic 5200
 					q(2951, {	-- The Sparklematic 5200!
 						provider = { "o", 142487 },	-- The Sparklematic 5200
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
+						},
 					}),
 					q(4601, {	-- The Sparklematic 5200!
 						providers = {
@@ -280,7 +284,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							{ "o", 15084 },	-- The Sparklematic 5200
 							-- #endif
 						},
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
+						},
 					}),
 					q(4602, {	-- The Sparklematic 5200!
 						providers = {
@@ -290,7 +298,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							{ "o", 15085 },	-- The Sparklematic 5200
 							-- #endif
 						},
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
+						},
 					}),
 					q(2952, {	-- The Sparklematic 5200!
 						sourceQuest = 2951,	-- The Sparklematic 5200!
@@ -331,9 +343,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					q(2953, {	-- More Sparklematic Action
 						sourceQuest = 2952,	-- The Sparklematic 5200!
 						provider = { "o", 142487 },	-- The Sparklematic 5200
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
 							i(9363),	-- Sparklematic-Wrapped Box
 						},
 					}),
@@ -346,9 +360,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							{ "o", 15084 },	-- The Sparklematic 5200
 							-- #endif
 						},
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
 							i(9363),	-- Sparklematic-Wrapped Box
 						},
 					}),
@@ -361,9 +377,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							{ "o", 15085 },	-- The Sparklematic 5200
 							-- #endif
 						},
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
 							i(9363),	-- Sparklematic-Wrapped Box
 						},
 					}),
@@ -463,13 +481,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 36.2, 3.8, IRONFORGE },
 					cost = {
 						{ "i", 9362, 1 },	-- Brilliant Gold Ring
-						{ "i", 2842, 1 },	-- Silver Bar
-						{ "i", 1206, 1 },	-- Moss Agate
 						{ "g", 3000 },	-- 30s
 					},
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(28, 28, 10),
+					qi = 9362,	-- Brilliant Gold Ring (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Silver Bar
+							cost = {{ "i", 2842, 1 }},	-- Silver Bar
+						}),
+						objective(2, {	-- 0/1 Moss Agate
+							cost = {{ "i", 1206, 1 }},	-- Moss Agate
+						}),
 						i(9538),	-- Talvash's Gold Ring
 					},
 				}),
@@ -543,13 +566,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 					cost = {
 						{ "i", 9362, 1 },	-- Brilliant Gold Ring
-						{ "i", 2842, 1 },	-- Silver Bar
-						{ "i", 1206, 1 },	-- Moss Agate
 						{ "g", 3000 },	-- 30s
 					},
 					races = HORDE_ONLY,
 					lvl = 28,
+					qi = 9362,	-- Brilliant Gold Ring (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Silver Bar
+							cost = {{ "i", 2842, 1 }},	-- Silver Bar
+						}),
+						objective(2, {	-- 0/1 Moss Agate
+							cost = {{ "i", 1206, 1 }},	-- Moss Agate
+						}),
 						i(9588),	-- Nogg's Gold Ring
 					},
 				}),
@@ -559,6 +587,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					maps = { IRONFORGE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(28, 28, 10),
+					qi = 9362,	-- Brilliant Gold Ring (PQI!)
 					groups = {
 						i(9362),	-- Brilliant Gold Ring
 					},
@@ -569,6 +598,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					maps = { ORGRIMMAR },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(28, 28, 10),
+					qi = 9362,	-- Brilliant Gold Ring (PQI!)
 					groups = {
 						i(9362),	-- Brilliant Gold Ring
 					},
