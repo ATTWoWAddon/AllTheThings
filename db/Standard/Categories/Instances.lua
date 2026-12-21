@@ -382,10 +382,10 @@ q(8966,{c={1,8},cost={{"i",22115,1}},crs={16080},maps={33,250,251,252,253,254,25
 q(8967,{c={9,11},cost={{"i",22115,1}},crs={16097},maps={33,234,239},qgs={16033},qis={21984,22050},sourceQuests={8963},u=2}),
 q(8968,{c={3,4},cost={{"i",22115,1}},crs={16101,16102},maps={33,317},qgs={16033},qis={21984,22051},sourceQuests={8964},u=2}),
 q(8969,{c={2,5,7},cost={{"i",22115,1}},crs={16118},maps={33,476},qgs={16033},qis={21984,22052},sourceQuests={8965},u=2}),
-q(8990,{c={1,4},cost={{"i",22115,1},{"i",21984,1},{"i",22046,1},{"i",22047,1}},crs={16097},maps={33,234,239},qgs={16033},qis={22048,22050},sourceQuests={8985},u=2}),
-q(8989,{c={2,7,11},cost={{"i",22115,1},{"i",21984,1},{"i",22046,1},{"i",22047,1}},crs={16080},maps={33,250,251,252,253,254,255},qgs={16033},qis={22048,22049},sourceQuests={8986},u=2}),
-q(8991,{c={5,8},cost={{"i",22115,1},{"i",21984,1},{"i",22046,1},{"i",22047,1}},crs={16101,16102},maps={33,317},qgs={16033},qis={22048,22051},sourceQuests={8987},u=2}),
-q(8992,{c={3,9},cost={{"i",22115,1},{"i",21984,1},{"i",22046,1},{"i",22047,1}},crs={16118},maps={33,476},qgs={16033},qis={22048,22052},sourceQuests={8988},u=2}),
+q(8990,{c={1,4},cost={{"i",22115,1}},crs={16097},maps={33,234,239},qgs={16033},qis={21984,22046,22047,22048,22050},sourceQuests={8985},u=2}),
+q(8989,{c={2,7,11},cost={{"i",22115,1}},crs={16080},maps={33,250,251,252,253,254,255},qgs={16033},qis={21984,22046,22047,22048,22049},sourceQuests={8986},u=2}),
+q(8991,{c={5,8},cost={{"i",22115,1}},crs={16101,16102},maps={33,317},qgs={16033},qis={21984,22046,22047,22048,22051},sourceQuests={8987},u=2}),
+q(8992,{c={3,9},cost={{"i",22115,1}},crs={16118},maps={33,476},qgs={16033},qis={21984,22046,22047,22048,22052},sourceQuests={8988},u=2}),
 q(8961,{c={1,2,3,4,5,7,8,9,11},cost={{"i",22115,1}},maps={18,22,23,33,81,242,250,251,252,253,254,255},qgs={16033},qis={21987,21988,21989,22014},sourceQuests={8960,9032},u=2})}})}}),
 h(-61,{awp=10300,isRaid=1,g={
 n(6109,{coords={
@@ -510,7 +510,7 @@ q(6824,{coords={
 [76]={{79.2,73.6}}},qgs={13278},qis={17329,17330,17331,17332},rwp=30008,sourceQuests={6823},u=2,g={
 ach(2496,{u=2})}}),
 q(6804,{coords={
-[76]={{79.2,73.6}}},cost={{"i",17310,1}},crs={8519,8520,8521,8522},maps={23},qgs={13278},qis={17309},rwp=30008,u=2}),
+[76]={{79.2,73.6}}},crs={8519,8520,8521,8522},maps={23},qgs={13278},qis={17309,17310},rwp=30008,u=2}),
 q(6805,{coords={
 [76]={{79.2,73.6}}},crs={11744,11746},maps={81},qgs={13278},rwp=40003,u=2}),
 q(7632,{c={3},coords={
@@ -813,7 +813,7 @@ ach(11296,{awp=70003,c={3},rwp=70003,u=2}),
 s(7448,18713,{b=1,c={3},f=32,lvl=25,u=2})}}),
 s(7449,18715,{b=1,c={3},description="Go back to Felwood after having completed all the quests and a chat icon will become available, allowing you to interact with one of the ancients. Speak to him and he will give you the staff.",f=28,lvl=25,sourceQuests={7634,7635,7636},spellID=14097,u=2})}}),
 q(7508,{awp=10100,c={1,2},crs={14368},maps={234},qss={18513},rwp=30300,sourceQuests={7507},u=2}),
-q(7509,{awp=10100,c={1,2},cost={{"i",18488,1}},crs={10184},maps={234},qgs={14368},qis={18492},rwp=30300,sourceQuests={7508},u=2,g={
+q(7509,{awp=10100,c={1,2},crs={10184},maps={234},qgs={14368},qis={18488,18492},rwp=30300,sourceQuests={7508},u=2,g={
 i(18488,{cost={{"i",18489,1}},description="Once the boss uses her Breath attack on your Unfired Ancient Blade, loot this item from the ground and then impale the corpse of Onyxia once you defeat her.",providers={{"o",179562}},spellID=22906,u=2}),
 i(18489,{b=1,description="Place this in front of Onyxia's Breath attack during 'The Forging of Quel'Serrar' quest.\n\nYou may want to delay placing this item on the ground until the breath goes on cooldown during Phase 3.\n\nAs a note you can heat the blade in Phase 1 or 3. The Heated Ancient Blade has a deterioration time of 20 minutes. This is NOT a cooldown. Once the time runs out it will not change back into the Unfired Ancient Blade. It will instead disappear from your inventory and you will have to get a replacement for it by returning to DM, abandoning the quest, and reaccepting.",u=2}),
 s(7284,18348,{b=1,c={1,2},f=25,lvl=25,spellID=265255,u=2})}}),
@@ -1395,7 +1395,7 @@ q(8240,{coords={
 [224]={{14.5,15.8}}},cost={{"i",19709,1},{"i",19714,1},{"i",19707,1},{"i",19712,1},{"i",19710,1},{"i",19711,1},{"i",19715,1},{"i",19713,1},{"i",19708,1}},description="Costs 1 bijou of any color per turn in. There are 9 colors and 8 (+1 for Shaman/Paladin) classes in the game, as such, some guilds assign specific classes specific color bijous and treat one as a wild card.",qgs={15070},repeatable=1,u=2,g={
 i(19858,{b=1,factionID=270,repeatable=1,spellID=24226,u=2})}}),
 q(8201,{coords={
-[224]={{15.3,15.5}}},cost={{"i",19881,5},{"i",19883,1}},qgs={14910},qis={19880,19883},u=2,g={
+[224]={{15.3,15.5}}},qgs={14910},qis={19880,19881,19883},u=2,g={
 s(8044,20216,{b=1,f=5,loc=45,u=2}),
 s(8043,20215,{b=1,f=6,loc=45,u=2}),
 s(8041,20213,{b=1,f=7,loc=45,u=2}),
@@ -2835,7 +2835,7 @@ q(1275,{coords={
 s(2678,7003,{b=1,f=6,loc=43,u=2}),
 s(2679,7004,{b=1,f=3,u=2})}}),
 q(26884,{awp=40003,coords={
-[62]={{38.3,43}}},qgs={33258},qis={5952},r=2,rwp=60002,u=2,g={
+[62]={{38.3,43}}},crs={4788,4789,4802,4803,74476},qgs={33258},qis={5952},r=2,rwp=60002,u=2,g={
 i(56682,{b=1,f=52,u=2}),
 s(27894,56679,{b=1,f=20,u=2}),
 s(27896,56681,{b=1,f=27,u=2}),
@@ -2947,7 +2947,7 @@ q(4022,{altQuests={4023},coords={
 q(4023,{altQuests={4022},coords={
 [36]={{95.09,31.56}}},crs={9461},qgs={9459},qis={10575},rwp=40003,u=2}),
 q(4024,{coords={
-[36]={{95.09,31.56}}},cost={{"i",11231,1}},crs={9016},qgs={9459},qis={11230},rwp=40003,sourceQuests={4022,4023},u=2,g={
+[36]={{95.09,31.56}}},crs={9016},qgs={9459},qis={11230,11231},rwp=40003,sourceQuests={4022,4023},u=2,g={
 s(4345,12066,{b=1,f=3,u=2}),
 s(4346,12082,{b=1,f=5,loc=41,u=2}),
 s(4347,12083,{b=1,f=4,loc=45,u=2})}}),
@@ -2977,7 +2977,7 @@ q(6644,{cost={{"i",17011,1}},lvl=30,maxReputation={59,42000},qgs={12944},repeata
 q(4122,{coords={
 [15]={{5.9,47.6}}},qgs={9080},qis={11286},r=1,rwp=40003,sourceQuests={4082},u=2}),
 q(4126,{coords={
-[27]={{46.8,52.4}}},qgs={1267},qis={11312},r=2,rwp=40003,sourceQuests={4128},u=2,g={
+[27]={{46.8,52.4}}},crs={9537,9541},qgs={1267},qis={11312},r=2,rwp=40003,sourceQuests={4128},u=2,g={
 s(4334,12000,{b=1,f=22,u=2}),
 s(4333,11964,{b=1,f=23,u=2}),
 i(12003,{f=55,spellID=11629,u=2})}}),
@@ -2999,7 +2999,7 @@ q(4081,{coords={
 q(4082,{coords={
 [15]={{3.9,47.4}}},crs={8893,8894,8895},providers={{"o",164868}},r=1,rwp=40003,sourceQuests={4081},u=2}),
 q(4134,{coords={
-[15]={{2.9,47.8}}},qgs={9078},qis={11312},r=1,rwp=40003,sourceQuests={4133},u=2,g={
+[15]={{2.9,47.8}}},crs={9537,9541},qgs={9078},qis={11312},r=1,rwp=40003,sourceQuests={4133},u=2,g={
 s(4334,12000,{b=1,f=22,u=2}),
 s(4333,11964,{b=1,f=23,u=2})}}),
 q(4241,{coords={
@@ -3110,11 +3110,12 @@ q(4286,{coords={
 [36]={{84.6,68.7}}},qgs={9177},qis={11468},r=2,rwp=40003,u=2,g={
 i(11883,{b=1,u=2})}}),
 q(4123,{coords={
-[36]={{65.2,23.9}}},qgs={9536},qis={11309},rwp=40003,u=2}),
+[36]={{65.2,23.9}}},qgs={9536},qis={11309},rwp=40003,u=2,g={
+o(165554)}}),
 q(7201,{coords={
 [15]={{2.9,47.76}}},qgs={9078},qis={11129},r=1,rwp=40003,sourceQuests={3906},u=2,g={
 i(12038,{b=1,f=52,u=2})}}),
-q(4201,{cost={{"i",11412,1}},crs={6146,6147,6148},maps={76,78},qgs={9500},qis={8846,11405,11413},rwp=40003,u=2,g={
+q(4201,{crs={6146,6147,6148},maps={76,78},qgs={9500},qis={8846,11405,11412,11413},rwp=40003,u=2,g={
 s(4331,11962,{b=1,f=4,loc=43,u=2}),
 s(4289,11866,{b=1,f=5,loc=45,u=2})}}),
 q(4004,{maps={85},qgs={8929},r=1,rwp=40003,sourceQuests={4003},u=2,g={
@@ -3134,7 +3135,7 @@ q(4061,{coords={
 q(4062,{coords={
 [15]={{3.02,47.81}}},qgs={9079},qis={11267},r=1,rwp=40003,sourceQuests={4061},u=2}),
 q(4063,{coords={
-[15]={{25.95,44.87}}},qgs={2921},qis={11268,11269},r=1,rwp=40003,sourceQuests={4062},u=2,g={
+[15]={{25.95,44.87}}},crs={8905,8906,8907,8908},qgs={2921},qis={11268,11269},r=1,rwp=40003,sourceQuests={4062},u=2,g={
 s(4354,12110,{b=1,f=3,u=2}),
 s(4353,12109,{b=1,f=4,loc=41,u=2}),
 s(4355,12111,{b=1,f=7,loc=44,u=2}),
@@ -3441,8 +3442,6 @@ i(11938),
 i(11966),
 i(11937),
 i(11944)}}),
-o(165554,{description="This spawns after defeating Watchman Doomgrip.",g={
-i(11309)}}),
 o(161495,{description="This spawns after defeating Watchman Doomgrip.",g={
 s(8758,22256,{b=1,f=4,loc=44,lvl=22}),
 s(8736,22205,{b=1,f=7,loc=43,lvl=22}),
@@ -3775,10 +3774,10 @@ q(5527,{coords={
 o(179565,{coords={
 [81]={{63.2,55.4}}}})}}),
 q(5526,{coords={
-[80]={{51.7,45.1}}},cost={{"i",18501,1},{"i",18539,1}},qgs={11801},qis={18540},rwp=40003,sourceQuests={5527},u=2,g={
+[80]={{51.7,45.1}}},qgs={11801},qis={18501,18539,18540},rwp=40003,sourceQuests={5527},u=2,g={
 s(7402,18535,{b=1,f=8,u=2}),
 s(7403,18536,{b=1,f=1,u=2})}}),
-q(7499,{c={1},maps={236,237,238},providers={{"n",14383}},qss={18357},rwp=40003,u=2,g={
+q(7499,{c={1},maps={236,237,238},qgs={14383},qss={18357},rwp=40003,u=2,g={
 i(18466,{b=1,c={1},f=53,u=2})}}),
 q(7631,{c={9},coords={
 [36]={{12.6,31.6}}},maps={236,237,238},qgs={14436},qis={18818},rwp=40003,sourceQuests={7629},u=2,g={
@@ -3802,13 +3801,13 @@ q(7494,{coords={
 [89]={{39,63.6}}},isBreadcrumb=1,maps={69},nextQuests={7488},qgs={2198,10877,10878},r=2,rwp=40003,u=2}),
 q(5525,{maps={235},qgs={14338},rwp=40003,u=2}),
 q(7429,{maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,rwp=40003,sourceQuests={5525},u=2}),
-q(7505,{c={7},maps={236,237,238},providers={{"n",14381}},qss={18363},rwp=40003,u=2,g={
+q(7505,{c={7},maps={236,237,238},qgs={14381},qss={18363},rwp=40003,u=2,g={
 i(18471,{b=1,c={7},f=53,u=2})}}),
-q(7498,{c={4},maps={236,237,238},providers={{"n",14383}},qss={18356},rwp=40003,u=2,g={
+q(7498,{c={4},maps={236,237,238},qgs={14383},qss={18356},rwp=40003,u=2,g={
 i(18465,{b=1,c={4},f=53,u=2})}}),
-q(7502,{c={9},maps={236,237,238},providers={{"n",14382}},qss={18360},rwp=40003,u=2,g={
+q(7502,{c={9},maps={236,237,238},qgs={14382},qss={18360},rwp=40003,u=2,g={
 i(18467,{b=1,c={9},f=53,u=2})}}),
-q(7504,{c={5},maps={236,237,238},providers={{"n",14381}},qss={18362},rwp=40003,u=2,g={
+q(7504,{c={5},maps={236,237,238},qgs={14381},qss={18362},rwp=40003,u=2,g={
 i(18469,{b=1,c={5},f=53,u=2})}}),
 q(27125,{awp=40003,crs={11501},lvl=15,maps={235},qgs={45040},r=2,sourceQuests={27133},g={
 s(33342,65976,{b=1,f=7,loc=41}),
@@ -3834,20 +3833,20 @@ i(18331,{b=1,spellID=22846,u=2})}}),
 q(7483,{cost={{"i",12938,2},{"i",14344,2},{"i",18335,1},{"i",18332,1}},maps={236,237,238},maxReputation={809,42000},qgs={14368},repeatable=1,rwp=40003,sourceQuests={7481,7482},u=2,g={
 i(18329,{b=1,spellID=22840,u=2})}}),
 q(7441,{coords={
-[69]={{76.7,37.2}}},maps={239},qgs={14355},qis={18261},rwp=40003,u=2,g={
+[69]={{76.7,37.2}}},crs={14354},maps={239},qgs={14355},qis={18261},rwp=40003,u=2,g={
 s(7321,18410,{b=1,f=26,spellID=265266,u=2}),
 s(7322,18411,{b=1,f=5,loc=47,u=2})}}),
-q(27107,{awp=40003,lvl=15,maps={239},qgs={44971},qis={18261}}),
+q(27107,{awp=40003,crs={14354},lvl=15,maps={239},qgs={44971},qis={18261}}),
 q(27129,{awp=40003,coords={
 [69]={{50.7,17.2}}},isBreadcrumb=1,lvl=15,qgs={40032},r=2}),
 q(27130,{awp=40003,coords={
 [69]={{74.9,42.4}}},isBreadcrumb=1,lvl=15,qgs={7875},r=1}),
-q(27103,{awp=40003,cost={{"i",18501,1},{"i",18539,1}},lvl=15,maps={239},qgs={44969},qis={18540}}),
-q(7500,{c={8},maps={236,237,238},providers={{"n",14383}},qss={18358},rwp=40003,u=2,g={
+q(27103,{awp=40003,lvl=15,maps={239},qgs={44969},qis={18501,18539,18540}}),
+q(7500,{c={8},maps={236,237,238},qgs={14383},qss={18358},rwp=40003,u=2,g={
 i(18468,{b=1,c={8},f=53,u=2})}}),
 q(27112,{awp=40003,crs={11487,11488},lvl=15,maps={236,237,238},qgs={44991}}),
 q(27109,{awp=40003,crs={11489},lvl=15,maps={236,237,238},qgs={44999}}),
-q(7506,{c={11},maps={236,237,238},providers={{"n",14381}},qss={18364},rwp=40003,u=2,g={
+q(7506,{c={11},maps={236,237,238},qgs={14381},qss={18364},rwp=40003,u=2,g={
 i(18470,{b=1,c={11},f=53,u=2})}}),
 q(5518,{cost={{"i",18240,1},{"i",14341,2},{"i",8170,8},{"i",14048,4}},maps={235},qgs={14338},rwp=40003,u=2,g={
 r(22813,{learnedAt=285,requireSkill=197,skillID=2540,u=2}),
@@ -3863,13 +3862,13 @@ q(5528,{description="With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r
 q(27114,{awp=40003,description="With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",lvl=15,maps={235},qgs={14322},sym={{"select","itemID",18269,18284}},g={
 i(18269,{b=1,f=55,spellID=22789}),
 i(18284,{b=1,f=55,spellID=22790})}}),
-q(7503,{c={3},maps={236,237,238},providers={{"n",14382}},qss={18361},rwp=40003,u=2,g={
+q(7503,{c={3},maps={236,237,238},qgs={14382},qss={18361},rwp=40003,u=2,g={
 i(18473,{b=1,c={3},f=53,u=2})}}),
 q(27131,{awp=40003,coords={
 [69]={{50.7,17.2}}},isBreadcrumb=1,lvl=15,qgs={40032},r=2}),
 q(27132,{awp=40003,coords={
 [69]={{74.9,42.4}}},isBreadcrumb=1,lvl=15,qgs={7875},r=1}),
-q(7501,{c={2},maps={236,237,238},providers={{"n",14382}},qss={18359},rwp=40003,u=2,g={
+q(7501,{c={2},maps={236,237,238},qgs={14382},qss={18359},rwp=40003,u=2,g={
 i(18472,{b=1,c={2},f=53,u=2})}}),
 q(7461,{crs={11486,11496},maps={236,237,238},qgs={14358},rwp=40003,u=2}),
 q(27110,{awp=40003,crs={11486,11496},lvl=15,maps={236,237,238},qgs={14358}}),
@@ -3923,7 +3922,6 @@ i(18603,{c={9},rwp=40003,u=2}),
 s(7251,18298,{crs={11451,11452,11454,11455,11456,11457},f=5,loc=46,lvl=17})}),
 n(14354,{description="Talk to him and then chase him. Eventually he will go up a ramp and become killable.",g={
 i(18249,{b=1,description="This key no longer has any practical use, and disappears from the inventory like a conjured item."}),
-i(18261),
 cq(76746,{awp=100105,b=1,c={9},itemID=207297,lvl=11,spellID=416368}),
 r(22761,{b=1,itemID=18267,requireSkill=185,skillID=2548}),
 i(18255,{f=55,lvl=20,spellID=1129})}}),
@@ -3951,7 +3949,7 @@ s(7263,18313,{b=1,f=6,loc=40,lvl=15}),
 s(7256,18306,{b=1,f=4,loc=44,lvl=15}),
 i(18315,{b=1,f=52,lvl=15})}}),
 n(11491,{description="Talk to him for him to break down the door."}),
-n(16097,{attunement={{"i",22057}},description="This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",qis={21984,22046},rwp=40003,sourceQuests={8996},u=6,u_sqs=1,g={
+n(16097,{attunement={{"i",22057}},crs={16080,16097,16101,16118},description="This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",qis={21984,22046},rwp=40003,sourceQuests={8996},u=6,u_sqs=1,g={
 s(8784,22315,{b=1,f=23,lvl=23,u=6}),
 s(8783,22314,{b=1,f=29,lvl=23,u=6}),
 s(8778,22304,{b=1,c={5,8,9},f=4,loc=44,lvl=23,u=6}),
@@ -4128,7 +4126,6 @@ n(16032,{description="Found in the Dire Maul Library.",g={
 h(-55,{awp=11101,description="Available if a specific Quest (9015) has been completed.",rwp=40003,sourceQuests={9015},u=2,u_sqs=1,g={
 i(21986,{b=1,spellID=27517,u=2})}})}}),
 e(410,{npcID=11486,g={
-i(18336,{description="In the corner of the room that the Prince is in, next to the bookshelves, there is a small chest on the ground that contains the gauntlet. You must kill the Prince in order for the chest to be interactable.",providers={{"o",179545}}}),
 s(7313,18392,{b=1,f=20,lvl=17}),
 s(7316,18396,{b=1,f=25,lvl=17}),
 s(7298,18376,{b=1,f=23,lvl=17}),
@@ -4197,7 +4194,7 @@ o(142344)}}),
 q(26944,{altQuests={26943},awp=40003,coords={
 [50]={{53.3,66.2}}},isBreadcrumb=1,lvl=10,nextQuests={26939},qgs={44018},r=2}),
 q(2926,{coords={
-[27]={{45.8,49.2}}},cost={{"i",9283,1}},crs={6329},qgs={1268},qis={9284},r=2,rwp=40003,sourceQuests={2927},u=2}),
+[27]={{45.8,49.2}}},crs={6329},qgs={1268},qis={9283,9284},r=2,rwp=40003,sourceQuests={2927},u=2}),
 q(2948,{coords={
 [87]={{36.2,3.8}}},cost={{"i",1206,1},{"i",2842,1},{"i",9362,1},{"g",3000}},lvl=10,qgs={6826},r=2,sourceQuests={2947},g={
 i(9538,{b=1,f=52})}}),
@@ -4257,7 +4254,7 @@ s(33285,65913,{b=1,f=4,loc=41}),
 s(75905,131624,{awp=70003,b=1,f=6,loc=42}),
 s(75906,131625,{awp=70003,b=1,f=6,loc=46})}}),
 q(2962,{coords={
-[27]={{45.8,49.2}}},cost={{"i",9364,1}},crs={6219},qgs={1268},qis={9365},r=2,rwp=40003,sourceQuests={2926},u=2}),
+[27]={{45.8,49.2}}},crs={6219},qgs={1268},qis={9364,9365},r=2,rwp=40003,sourceQuests={2926},u=2}),
 q(2923,{coords={
 [84]={{51.6,48.6}}},isBreadcrumb=1,maps={87},nextQuests={2922},qgs={7917},r=2,rwp=40003,u=2})}),
 h(-47,{
@@ -4385,7 +4382,7 @@ q(6502,{coords={
 [83]={{54.55,51.2}}},qgs={10929},qis={16663},r=2,rwp=30002,sourceQuests={6501},u=2,g={
 i(16309,{b=1,f=51,lvl=21,u=2})}}),
 q(4735,{coords={
-[36]={{65.2,23.8}}},cost={{"i",12287,1},{"i",12144,1}},qgs={10267},qis={12241},rwp=40003,sourceQuests={4734},u=2,g={
+[36]={{65.2,23.8}}},qgs={10267},qis={12144,12241,12287},rwp=40003,sourceQuests={4734},u=2,g={
 o(175124)}}),
 q(4734,{coords={
 [36]={{65.2,23.8}}},qgs={10267},qis={12286},rwp=40003,sourceQuests={4907},u=2,g={
@@ -4425,7 +4422,7 @@ s(33327,65958,{b=1,f=20,u=2})}}),
 q(5103,{description="At the bottom floor of Lower Blackrock Spire near the lava.",providers={{"o",176090}},requireSkill=164,rwp=40003,u=2,g={
 i(12812,{b=1,providers={{"o",176089}},requireSkill=164,u=2})}}),
 q(4729,{coords={
-[36]={{65.8,22}}},cost={{"i",12262,1}},crs={10221},qgs={10260},qis={12263},rwp=40003,u=2,g={
+[36]={{65.8,22}}},crs={10221},qgs={10260},qis={12262,12263},rwp=40003,u=2,g={
 p(89,{b=1,itemID=12264,npcID=10259,spellID=15999,u=2})}}),
 q(5067,{coords={
 [83]={{61,38.8}}},cost={{"i",12736,5},{"i",12360,5},{"i",12735,5},{"i",12731,1},{"g",500000}},maps={317,476},qgs={10637},repeatable=1,rwp=40003,sourceQuests={5047},u=2,g={
@@ -4450,7 +4447,7 @@ q(4866,{coords={
 [36]={{65,23.6}}},crs={10596},qgs={9563},rwp=40003,u=2,g={
 i(15873,{b=1,f=53,spellID=20587,u=2})}}),
 q(6569,{coords={
-[22]={{50.8,77.8}}},qgs={11872},qis={16786},r=1,rwp=40003,sourceQuests={6568},u=2}),
+[22]={{50.8,77.8}}},crs={9568,12739,49405},qgs={11872},qis={16786},r=1,rwp=40003,sourceQuests={6568},u=2}),
 q(4981,{coords={
 [15]={{5.8,47.6}}},qgs={9080},r=1,rwp=40003,u=2}),
 q(5047,{crs={10430},maps={83},qgs={10776},qis={12710},rwp=40003,u=2}),
@@ -4460,7 +4457,7 @@ s(6477,15824,{b=1,f=4,loc=42,u=2}),
 s(6479,15827,{b=1,f=6,loc=42,u=2}),
 s(6478,15825,{b=1,f=5,loc=42,u=2})}}),
 q(4742,{cost={{"i",12219,1},{"i",12337,1},{"i",12335,1},{"i",12336,1}},qgs={10299},rwp=40003,u=2}),
-q(4743,{cost={{"i",12300,1},{"i",12323,1}},crs={10321},maps={70},qgs={10299},qis={12324},rwp=40003,sourceQuests={4742},u=2,g={
+q(4743,{crs={10321},maps={70},qgs={10299},qis={12300,12323,12324},rwp=40003,sourceQuests={4742},u=2,g={
 i(12339,{b=1,u=2,g={
 i(12323,{b=1,description="Use this once the dragon reaches 10-20% health.",spellID=16057,u=2}),
 i(12300,{b=1,description="Use this once the dragon reaches 10% health. Instruct your party NOT to kill Emberstrife.",spellID=16053,u=2})}}),
@@ -4474,10 +4471,11 @@ s(6486,15861,{b=1,f=5,loc=47,u=2}),
 o(175385,{u=2,g={
 i(12358,{u=2})}})}}),
 q(5127,{coords={
-[83]={{63.8,73.8}}},cost={{"i",12848,1}},crs={10899},learnedAt=275,qgs={10918},qis={12806,12847},requireSkill=164,rwp=40003,sourceQuests={5126},u=2,g={
+[83]={{63.8,73.8}}},crs={10899},learnedAt=275,qgs={10918},qis={12806,12847,12848},requireSkill=164,rwp=40003,sourceQuests={5126},u=2,g={
 r(16667,{itemID=12696,requireSkill=164,skillID=2477,u=2}),
 i(9224,{f=55,lvl=17,requireSkill=164,spellID=11406,u=2}),
-i(12849,{b=1,requireSkill=164,u=2})}}),
+i(12849,{b=1,requireSkill=164,u=2}),
+o(175970)}}),
 q(27444,{awp=40003,crs={10429},qgs={10299},rwp=60002,sourceQuests={27469,27470,27471},u=2}),
 q(4788,{coords={
 [71]={{66.8,24}}},qgs={10460},qis={12740,12741},rwp=40003,sourceQuests={5065},u=2,g={
@@ -4500,11 +4498,11 @@ s(6478,15825,{b=1,f=5,loc=42,u=2})}}),
 q(6585,{coords={
 [70]={{56.8,87.4}}},crs={12899},maps={56},qgs={10321},qis={16872},r=1,rwp=40003,sourceQuests={6582,6583,6584},u=2}),
 q(6584,{coords={
-[70]={{56.8,87.4}}},maps={71},qgs={10321},qis={16871},r=1,rwp=40003,sourceQuests={6570},u=2}),
+[70]={{56.8,87.4}}},crs={8197},maps={71},qgs={10321},qis={16871},r=1,rwp=40003,sourceQuests={6570},u=2}),
 q(6582,{coords={
-[70]={{56.8,87.4}}},maps={83},qgs={10321},qis={16869},r=1,rwp=40003,sourceQuests={6570},u=2}),
+[70]={{56.8,87.4}}},crs={10664},maps={83},qgs={10321},qis={16869},r=1,rwp=40003,sourceQuests={6570},u=2}),
 q(6583,{coords={
-[70]={{56.8,87.4}}},maps={51},qgs={10321},qis={16870},r=1,rwp=40003,sourceQuests={6570},u=2}),
+[70]={{56.8,87.4}}},crs={12900},maps={51},qgs={10321},qis={16870},r=1,rwp=40003,sourceQuests={6570},u=2}),
 q(6568,{coords={
 [66]={{25.6,70}}},maps={22},qgs={10182},qis={16785},r=1,rwp=40003,sourceQuests={6567},u=2}),
 q(4809,{coords={
@@ -4623,7 +4621,7 @@ i(13177,{b=1,f=51,lvl=23}),
 s(4784,13179,{b=1,f=6,loc=43,lvl=23}),
 s(6807,16676,{f=6,loc=44,lvl=23,rwp=40003,u=2}),
 s(8748,22231,{b=1,f=4,loc=47,lvl=23})}}),
-n(16080,{attunement={{"i",22057}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",qis={21984,22046},rwp=40003,sourceQuests={8996},u=6,u_sqs=1,g={
+n(16080,{attunement={{"i",22057}},crs={16080,16097,16101,16118},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",qis={21984,22046},rwp=40003,sourceQuests={8996},u=6,u_sqs=1,g={
 s(8788,22322,{b=1,f=23,lvl=23,u=6}),
 s(8787,22319,{b=1,f=1,lvl=23,u=6}),
 s(8789,22325,{b=1,f=5,loc=45,lvl=23,u=6}),
@@ -5149,8 +5147,8 @@ o(68865,{coords={
 q(26908,{awp=40003,coords={
 [199]={{45.1,85.4}}},lvl=10,qgs={37812}}),
 q(1109,{coords={
-[90]={{49,69.8}}},qgs={2055},qis={5801},r=1,rwp=40003,u=2}),
-q(26901,{awp=40003,lvl=10,qgs={44402},qis={5801}}),
+[90]={{49,69.8}}},crs={75247,75466,75467},qgs={2055},qis={5801},r=1,rwp=40003,u=2}),
+q(26901,{awp=40003,crs={75247,75466,75467},lvl=10,qgs={44402},qis={5801}}),
 q(1100,{qis={5790},qss={5791},r=2,rwp=40003,u=2}),
 q(1142,{coords={
 [89]={{69.4,67.6}}},qgs={4510},qis={5825},r=2,rwp=40003,u=2,g={
@@ -5738,9 +5736,9 @@ q(27146,{awp=40003,crs={11261},qgs={45107},rwp=50004,u=2,g={
 o(176544,{u=2}),
 o(176545,{u=2})}}),
 q(5801,{coords={
-[71]={{51.5,28.8}}},cost={{"i",12359,2},{"i",14644,1}},maps={78},qgs={5411},qis={14645},r=2,rwp=40003,sourceQuests={5538},u=2}),
+[71]={{51.5,28.8}}},cost={{"i",12359,2}},maps={78},qgs={5411},qis={14644,14645},r=2,rwp=40003,sourceQuests={5538},u=2}),
 q(5802,{coords={
-[71]={{51.5,28.8}}},cost={{"i",12359,2},{"i",14644,1}},maps={78},qgs={5411},qis={14645},r=1,rwp=40003,sourceQuests={5514},u=2}),
+[71]={{51.5,28.8}}},cost={{"i",12359,2}},maps={78},qgs={5411},qis={14644,14645},r=1,rwp=40003,sourceQuests={5514},u=2}),
 q(5582,{maxReputation={529,42000},qss={13920},repeatable=1,rwp=40003,sourceQuests={5529},u=2}),
 q(5384,{coords={
 [22]={{70.2,73.7}}},crs={10506},qgs={11216},rwp=40003,sourceQuests={5515},u=2,g={
@@ -5751,7 +5749,7 @@ q(27147,{awp=40003,crs={10506},qgs={45107},rwp=50004,u=2}),
 q(5515,{coords={
 [22]={{70.2,73.7}}},qgs={11216},qis={13725},rwp=40003,sourceQuests={5382},u=2}),
 q(7647,{c={2},coords={
-[84]={{48.6,50}}},cost={{"i",18749,1}},crs={14516,14568},qgs={928},qis={18792,18799,18804},r=2,rwp=40003,sourceQuests={7646},u=2,g={
+[84]={{48.6,50}}},crs={14516,14568},qgs={928},qis={18749,18792,18799,18804},r=2,rwp=40003,sourceQuests={7646},u=2,g={
 mnt(23214,{c={2},r=2,u=2}),
 crit(8906,{achID=2358,awp=30100,id=2,u=2})}}),
 q(5522,{coords={
@@ -6517,7 +6515,7 @@ h(-45,{
 q(27422,{awp=40003,coords={
 [23]={{51.6,21.4}}},lvl=15,qgs={45482}}),
 q(5263,{coords={
-[23]={{81.4,59.8}}},qgs={11039},qis={13251},rwp=40003,sourceQuests={5262},u=2}),
+[23]={{81.4,59.8}}},crs={45412},qgs={11039},qis={13251},rwp=40003,sourceQuests={5262},u=2}),
 q(28755,{awp=40003,coords={
 [23]={{76.2,50.9}}},lvl=15,maps={317},maxReputation={529,42000},qgs={49856},qis={65615},repeatable=1,sourceQuests={27464},g={
 o(207389)}}),
@@ -6716,7 +6714,7 @@ s(7453,18720,{b=1,f=4,loc=41,lvl=18}),
 s(4847,13358,{b=1,f=5,loc=41,lvl=18}),
 s(4852,13369,{b=1,f=4,loc=47,lvl=18}),
 s(6856,16725,{b=1,f=7,loc=47,lvl=23,rwp=40003,u=2})}}),
-n(16102,{attunement={{"i",22057}},awp=11101,crs={16101},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Balnazzar's room.",providers={{"o",181083}},qis={21984,22046},rwp=40003,sourceQuests={8996},u=6,u_sqs=1,g={
+n(16102,{attunement={{"i",22057}},awp=11101,crs={16080,16097,16101,16118},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Balnazzar's room.",providers={{"o",181083}},qis={21984,22046},rwp=40003,sourceQuests={8996},u=6,u_sqs=1,g={
 s(8791,22329,{b=1,f=1,lvl=24,u=6}),
 i(22327,{b=1,f=51,lvl=24,u=6}),
 s(8775,22301,{b=1,c={5,8,9},f=4,loc=42,lvl=24,u=6}),
@@ -6956,13 +6954,13 @@ q(8236,{c={4},coords={
 s(7888,19982,{b=1,c={4},f=3,u=2}),
 s(7890,19984,{b=1,c={4},f=5,loc=40,u=2}),
 s(8049,20255,{b=1,c={4},f=5,loc=47,spellID=17746,u=2})}}),
-q(27633,{awp=40003,cost={{"i",10465,1}},crs={8440,8443},lvl=20,qgs={46077}}),
+q(27633,{awp=40003,crs={8440,8443},lvl=20,qgs={46077},qis={10465}}),
 q(3373,{description="Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",providers={{"o",148512}},qss={10454},rwp=40003,u=2,g={
 i(10455,{b=1,f=53,spellID=12766,u=2})}}),
 q(3374,{coords={
-[51]={{13.7,71.7}}},cost={{"i",10455,1}},description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",providers={{"i",10589}},qgs={5353},rwp=40003,sourceQuests={3373},u=2}),
+[51]={{13.7,71.7}}},cost={{"i",10455,1}},description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",qgs={5353},qss={10589},rwp=40003,sourceQuests={3373},u=2}),
 q(3528,{coords={
-[71]={{66.8,22.4}}},cost={{"i",10663,1},{"i",10465,1}},crs={8443},qgs={8579},qis={10662},rwp=40003,sourceQuests={4787},u=2,g={
+[71]={{66.8,22.4}}},crs={8443},qgs={8579},qis={10465,10662,10663},rwp=40003,sourceQuests={4787},u=2,g={
 s(4064,10749,{b=1,f=7,loc=40,u=2}),
 s(4065,10750,{b=1,f=20,u=2}),
 s(4066,10751,{b=1,f=4,loc=40,u=2})}}),
@@ -6972,7 +6970,7 @@ i(19991,{b=1,f=53,spellID=24352,u=2}),
 i(19992,{b=1,f=53,spellID=50708,u=2}),
 s(7932,20083,{b=1,f=29,u=2})}}),
 q(1445,{coords={
-[51]={{47.9,55}}},qgs={1443},qis={6181},r=1,rwp=40003,sourceQuests={1424},u=2,g={
+[51]={{47.9,55}}},crs={5243,5261,5263,5269,5270,5271,5273,5710,5711,8317},qgs={1443},qis={6181},r=1,rwp=40003,sourceQuests={1424},u=2,g={
 i(1490,{b=1,f=53,spellID=4070,u=2})}}),
 q(8422,{c={9},coords={
 [77]={{41.6,45}}},qgs={14470},qis={20606,20607,20608},rwp=40003,sourceQuests={8421},u=2,g={
@@ -7094,14 +7092,18 @@ q(27676,{awp=40003,crs={7291},lvl=15,qgs={46233},r=2}),
 q(27681,{awp=40003,crs={7291},lvl=15,qgs={46235},r=1}),
 q(2340,{coords={
 [15]={{2.6,46}}},qgs={6868},qis={7887},r=1,rwp=40003,sourceQuests={2339},u=2}),
-q(2201,{qgs={6912},qis={7668,7669,7670,7671},r=2,rwp=40003,sourceQuests={2200},u=2}),
+q(2201,{qgs={6912},qis={7668,7669,7670,7671},r=2,rwp=40003,sourceQuests={2200},u=2,g={
+o(113757,{u=2}),
+o(125477,{u=2})}}),
 q(2339,{coords={
-[15]={{2.6,46}}},qgs={6868},qis={7668,7669,7670,7671,7672},r=1,rwp=40003,sourceQuests={2338},u=2}),
+[15]={{2.6,46}}},qgs={6868},qis={7668,7669,7670,7671,7672},r=1,rwp=40003,sourceQuests={2338},u=2,g={
+o(113757,{u=2}),
+o(125477,{u=2})}}),
 q(27673,{awp=40003,lvl=15,qgs={46247},qis={62053,62055},r=2}),
 q(2199,{coords={
 [87]={{36.4,3.6}}},cost={{"i",2842,5}},qgs={6826},r=2,rwp=40003,sourceQuests={2198},u=2}),
 q(2283,{coords={
-[85]={{59.4,36.8}}},qgs={6986},qis={7666},r=1,rwp=40003,u=2}),
+[85]={{59.4,36.8}}},crs={4844,4845,4846,4851,4852,4856},qgs={6986},qis={7666},r=1,rwp=40003,u=2}),
 q(2284,{coords={
 [85]={{59.4,36.8}}},qgs={6986},r=1,rwp=40003,sourceQuests={2283},u=2}),
 q(2341,{coords={
@@ -7155,7 +7157,8 @@ q(2398,{coords={
 [87]={{74.6,11.7}}},isBreadcrumb=1,nextQuests={2240},qgs={1356},r=2,rwp=40003,u=2}),
 q(1139,{coords={
 [87]={{77.3,9.7}}},qgs={2918},qis={5824},r=2,rwp=40003,sourceQuests={762},u=2,g={
-i(6723,{b=1,f=51,u=2})}}),
+i(6723,{b=1,f=51,u=2}),
+o(142088)}}),
 q(2278,{description="Right click on The Discs of Norgannon after defeating Archaedas to start this quest.",lvl=15,providers={{"o",131474}}}),
 q(2279,{qss={6064},r=2,rwp=40003,u=2}),
 q(2280,{lvl=15,qss={6064},g={
@@ -7216,13 +7219,7 @@ h(-56,{
 o(141979,{description="Found in the Hall of the Crafters after you defeat Archaedas. Contains 2-3 items.",modelScale=3,sym={{"select","itemID",8029}}}),
 o(123329,{
 i(7740,{description="Use this item along with the Shaft of Tsol to create the Staff of Prehistoria required to open the door to Ironaya.\n\nYou should ask whoever loots the Shaft of Tsol from Revelosh to trade it to you.",rwp=40100,spellID=9594,u=2})}),
-o(125477,{description="In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",g={
-i(7671)}}),
-o(113757,{description="WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",g={
-i(7669)}}),
 i(7733,{cost={{"i",7741,1},{"i",7740,1}},description="Use this on the Keystone in the digsite that has the miniature city to open the door to Ironaya.\n\nThis is a reference to the Raiders of the Lost Ark.",rwp=40100,spellID=9577,u=2}),
-o(142088,{description="Located in the same room as Galgann Firehammer.",g={
-i(5824)}}),
 o(131474,{description="Talk to the Lore Keeper until he has finished talking and then pick up the quest from The Discs of Norgannon again.",modelScale=3,g={
 i(6064)}})}),
 e(468,{crs={6906,6907,6908},r=1,g={
@@ -7327,7 +7324,7 @@ o(13891)}}),
 q(1491,{coords={
 [10]={{62.4,37.6}}},crs={3638,3640,5763},qgs={3446},qis={6464},rwp=40003,sourceQuests={865},u=2}),
 q(6981,{coords={
-[10]={{63,37.2}}},providers={{"i",10441}},qgs={3442},rwp=40003,u=2})}),
+[10]={{63,37.2}}},qgs={3442},qss={10441},rwp=40003,u=2})}),
 h(-58,{
 n(5783,{coords={
 [10]={{45.9,35.7}}},rwp=40003,u=2,g={
@@ -10246,13 +10243,14 @@ i(23572)}})})}}),
 inst(259,{coords={
 [100]={{47.66,51.98}}},lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",mapID=246,savedInstanceID=540,g={
 h(-45,{
-q(29655,{awp=40300,lvl=20,qgs={54931},qis={72597},r=1}),
+q(29655,{awp=40300,crs={16809},lvl=20,qgs={54931},qis={72597},r=1}),
 q(29689,{awp=40300,coords={
 [100]={{56.6,66.6}}},lvl=20,qgs={16819},r=2}),
 q(29688,{awp=40300,coords={
 [100]={{55,36.3}}},lvl=20,qgs={16575},r=1}),
 q(10763,{coords={
-[100]={{51.1,60.3}}},lvl=20,qgs={21209},qis={22445,22574,23445},r=2,rwp=40003,sourceQuests={10762},u=2}),
+[100]={{51.1,60.3}}},lvl=20,qgs={21209},qis={22445,22574,23445},r=2,rwp=40003,sourceQuests={10762},u=2,g={
+o(181802)}}),
 q(10754,{crs={22037},lvl=20,maps={104},qss={31239},r=2,rwp=40003,u=2}),
 q(10755,{crs={22037},lvl=20,maps={104},qss={31241},r=1,rwp=40003,u=2}),
 q(29650,{awp=40300,lvl=20,qgs={54931},qis={23726},r=1,g={
@@ -10282,19 +10280,20 @@ s(10584,25789,{b=1,f=6,loc=45}),
 s(10587,25792,{b=1,f=4,loc=47})}}),
 q(9524,{description="This quest can only be completed on Heroic Difficulty.",qgs={17288},r=2,rwp=40300,u=2}),
 q(9525,{description="This quest can only be completed on Heroic Difficulty.",qgs={17294},r=1,rwp=40300,u=2}),
-q(29656,{awp=40300,lvl=20,qgs={54933},qis={72597},r=2}),
+q(29656,{awp=40300,crs={16809},lvl=20,qgs={54933},qis={72597},r=2}),
 q(29652,{awp=40300,crs={16700,17465,17671},lvl=20,qgs={54934},r=2}),
 q(9493,{coords={
 [100]={{56.8,62.7}}},crs={16700,17465,17671},qgs={16830},r=2,rwp=40300,u=2}),
 q(9496,{coords={
 [100]={{55,36.3}}},crs={16700,17465,17671},qgs={16575},r=1,rwp=40300,u=2}),
 q(10757,{coords={
-[100]={{53.1,38.2}}},lvl=20,qgs={16583},qis={22445,22574,23445},r=1,rwp=40003,sourceQuests={10756},u=2}),
+[100]={{53.1,38.2}}},lvl=20,qgs={16583},qis={22445,22574,23445},r=1,rwp=40003,sourceQuests={10756},u=2,g={
+o(181802)}}),
 q(10670,{coords={
-[108]={{77.4,38.6}}},lvl=25,qgs={21465},qis={30829},sourceQuests={10665,10666}}),
+[108]={{77.4,38.6}}},crs={16809},lvl=25,qgs={21465},qis={30829},sourceQuests={10665,10666}}),
 q(9495,{coords={
 [100]={{55,36}}},qgs={3230},r=1,rwp=40300,u=2}),
-q(29653,{awp=40300,lvl=20,qgs={54931},qis={23723},r=1,g={
+q(29653,{awp=40300,crs={16808},lvl=20,qgs={54931},qis={23723},r=1,g={
 s(10597,25808,{b=1,f=27}),
 i(25809,{b=1,f=51}),
 s(10598,25810,{b=1,f=3}),
@@ -10303,7 +10302,7 @@ q(10884,{coords={
 [111]={{54,44.8}}},lvl=30,qgs={18481},qis={31716},sourceQuests={10883}}),
 q(9492,{coords={
 [100]={{56.6,66.7}}},qgs={16819},r=2,rwp=40300,u=2}),
-q(29654,{awp=40300,lvl=20,qgs={54933},qis={23723},r=2,g={
+q(29654,{awp=40300,crs={16808},lvl=20,qgs={54933},qis={23723},r=2,g={
 s(10596,25806,{b=1,f=27}),
 i(25803,{b=1,f=51}),
 s(10595,25805,{b=1,f=3}),
@@ -10470,7 +10469,7 @@ inst(261,{coords={
 [102]={{50.35,33.39}}},lore="The Steamvault serves as the mechanical heart of the Naga's draining operations in Zangarmarsh. The mechanisms on display within the massive cavern supply the power for the actual act of removing the marsh's water.",maps={263,264},savedInstanceID=545,g={
 h(-45,{
 q(29613,{awp=40300,crs={17798},lvl=20,qgs={54848}}),
-q(29614,{awp=40300,crs={21338,21694},lvl=20,qgs={54849},qis={72574}}),
+q(29614,{awp=40300,crs={17796,21338,21694},lvl=20,qgs={54849},qis={72574}}),
 q(9764,{maps={102},qss={24367},rwp=40300,u=2}),
 q(29616,{awp=40300,coords={
 [102]={{78.4,62}}},lvl=20,qgs={17841}}),
@@ -10481,7 +10480,7 @@ s(12305,28182,{b=1,f=5,loc=40,u=2}),
 s(12306,28183,{b=1,f=4,loc=40,u=2}),
 s(12303,28180,{b=1,f=7,loc=40,u=2})}}),
 q(10667,{coords={
-[108]={{77.4,38.6}}},lvl=25,qgs={21465},qis={30828},sourceQuests={10665,10666}}),
+[108]={{77.4,38.6}}},crs={17797},lvl=25,qgs={21465},qis={30828},sourceQuests={10665,10666}}),
 q(29615,{awp=40300,crs={17797},lvl=20,qgs={54851}})}),
 d(102,{difficulties={1,2},g={
 h(-63,{
@@ -12765,7 +12764,7 @@ inst(759,{awp=30100,coords={
 ah(46017,{c={2,5,7,10,11,13},description="Collect 30 x |cFFFF8000Fragment of Val'anyr|r from the bosses of Ulduar. Hard modes have higher drop chances.",isRaid=1,type="i",g={
 ach(3142,{c={2,5,7,10,11,13},providers={{"i",46017}},sourceQuests={13629}}),
 q(13622,{c={2,5,7,10,11,13},cost={{"i",45038,30}},lvl=30,qss={45039}}),
-q(13629,{cost={{"i",45896,1}},crs={33288},lvl=30,providers={{"o",194555}},qis={45897},sourceQuests={13622},g={
+q(13629,{crs={33288},lvl=30,providers={{"o",194555}},qis={45896,45897},sourceQuests={13622},g={
 s(22178,46017,{b=1,c={2,5,7,10,11,13},f=23,spellID=64415})}})}}),
 h(-12,{
 ach(12401,{awp=70305,g={
@@ -12962,7 +12961,7 @@ h(-45,{
 q(13614,{lvl=30,qgs={33957},qis={45791},rwp=70305,sourceQuests={13606,13609,13610,13611},u=2,g={
 i(45796,{modID=3,rwp=40200,u=2}),
 i(45875,{b=1,modID=3,sym={{"select","itemID",45087}},u=2})}}),
-q(13631,{lvl=30,maps={125},providers={{"n",16128}},qss={46052},g={
+q(13631,{lvl=30,maps={125},qgs={16128},qss={46052},g={
 s(22429,46320,{b=1,f=3,lvl=30,modID=3}),
 s(22430,46321,{b=1,f=3,lvl=30,modID=3}),
 i(46322,{b=1,f=52,lvl=30,modID=3}),
@@ -12976,7 +12975,7 @@ q(13610,{crs={32865},lvl=30,qgs={33957},qis={45784},rwp=70305,sourceQuests={1360
 q(13818,{lvl=30,qgs={33957},qis={45855},sourceQuests={13821,13822,13823,13824},g={
 i(45798,{b=1,f=55,modID=3,spellID=3366}),
 i(45878,{b=1,modID=3,sym={{"select","instanceID",759},{"find","difficultyID",14},{"find","headerID",-19},{"pop"},{"exclude","itemID",46027,46348,45038}}})}}),
-q(13819,{lvl=30,maps={125},providers={{"n",16128}},qss={46053},g={
+q(13819,{lvl=30,maps={125},qgs={16128},qss={46053},g={
 s(22008,45588,{b=1,f=3,lvl=30,modID=3}),
 s(22020,45618,{b=1,f=3,lvl=30,modID=3}),
 i(45608,{b=1,f=52,lvl=30,modID=3}),
@@ -16690,7 +16689,7 @@ crit(4060,{achID=1289,id=6})})}),
 h(-45,{
 q(13190,{coords={
 [115]={{26.2,50.6}}},crs={31104},isDaily=1,qgs={26653},qis={43494}}),
-q(13204,{qis={43511},qss={43512},rwp=40300,u=2}),
+q(13204,{crs={30329},qis={43511},qss={43512},rwp=40300,u=2}),
 q(29825,{awp=40300,crs={29309},lvl=15,qgs={55658}}),
 q(29826,{awp=40300,crs={29308,30284,30285},lvl=15,qgs={55658},sourceQuests={29825}}),
 q(13187,{crs={29311,30414},lvl=15,qgs={55658},sourceQuests={29826},g={
@@ -16892,7 +16891,7 @@ s(19637,40757,{b=1,f=5,loc=43}),
 s(19636,40756,{b=1,f=6,loc=41}),
 s(19638,40758,{b=1,f=4,loc=40}),
 crit(5804,{achID=1596,id=1})}}),
-q(13129,{cost={{"i",43214,1}},crs={26631},lvl=15,qgs={26664,55677},qis={43215},g={
+q(13129,{crs={26631},lvl=15,qgs={26664,55677},qis={43214,43215},g={
 s(21464,44368,{b=1,f=6,loc=43}),
 s(21465,44369,{b=1,f=7,loc=43}),
 s(21462,44366,{b=1,f=4,loc=43}),
@@ -31538,7 +31537,7 @@ crit(27742,{achID=10015,id=6,r=2}),
 crit(27742,{achID=10016,id=6,r=1})}})}})}}),
 d(14,{
 h(-45,{
-q(37029,{altQuests={37030,37031},description="The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r",lvl=40,qgs={87225},qis={118382,118383,118384}}),
+q(37029,{altQuests={37030,37031},crs={76806,76809,77231,77477,77557,77692},description="The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r",lvl=40,qgs={87225},qis={118382,118383,118384}}),
 q(37553,{c={2,5,9},lvl=40,qss={120277},r=2,repeatable=1,g={
 i(120215,{b=2,c={2,5,9},lvl=40,spellID=178216,sym={{"select","itemID",115568,115586,115563},{"where","modID",3}}}),
 i(120216,{b=2,c={2,5,9},lvl=40,spellID=178220,sym={{"select","itemID",115565,115589,115561},{"where","modID",3}}}),
@@ -31820,7 +31819,7 @@ i(119316,{b=2,c={4,6,8,11},lvl=40,r=1}),
 crit(27634,{achID=9838,awp=60100})}})}),
 d(15,{
 h(-45,{
-q(37030,{altQuests={37031},description="The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=40,qgs={87225},qis={118385,118386,118387}}),
+q(37030,{altQuests={37031},crs={76806,76809,77231,77477,77557,77692},description="The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=40,qgs={87225},qis={118385,118386,118387}}),
 q(37557,{c={2,5,9},lvl=40,qss={120280},r=2,repeatable=1,g={
 i(120230,{b=2,c={2,5,9},lvl=40,spellID=178224,sym={{"select","itemID",115568,115586,115563},{"where","modID",5}}}),
 i(120231,{b=2,c={2,5,9},lvl=40,spellID=178223,sym={{"select","itemID",115565,115589,115561},{"where","modID",5}}}),
@@ -32093,7 +32092,7 @@ i(120282,{b=2,c={4,6,8,11},lvl=40,r=2}),
 i(120208,{b=2,c={4,6,8,11},lvl=40,r=1})}})}),
 d(16,{
 h(-45,{
-q(37031,{description="The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Mythic difficulty each week.",lvl=40,qgs={87225},qis={118388,118389,118390}}),
+q(37031,{crs={76806,76809,77231,77477,77557,77692},description="The questgiver is hidden behind a load of boxes and crates to the right of the Iron Maidens.\n\nFinishing this quest will grant you immediate access to Blackhand on Mythic difficulty each week.",lvl=40,qgs={87225},qis={118388,118389,118390}}),
 q(37560,{c={2,5,9},lvl=40,qss={120283},r=2,repeatable=1,g={
 i(120245,{b=2,c={2,5,9},lvl=40,spellID=178226,sym={{"select","itemID",115568,115586,115563},{"where","modID",6}}}),
 i(120246,{b=2,c={2,5,9},lvl=40,spellID=178230,sym={{"select","itemID",115565,115589,115561},{"where","modID",6}}}),
@@ -35524,7 +35523,8 @@ s(82042,140996,{b=1,f=5,loc=44,lvl=45,modID=3}),
 i(141696,{b=1,f=51,lvl=45,modID=3}),
 s(82939,141695,{f=7,loc=44,lvl=45,modID=3})}),
 h(-45,{
-q(44283,{altQuests={44284,44285},description="Finishing this quest will grant you immediate access to Cenarius on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={106482},qis={141303}})}),
+q(44283,{altQuests={44284,44285},description="Finishing this quest will grant you immediate access to Cenarius on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={106482},qis={141303},g={
+o(254168)}})}),
 e(1703,{npcID=102672,g={
 s(80492,139191,{b=1,f=4,loc=41,lvl=45,modID=3}),
 s(80513,139212,{b=1,f=6,loc=45,lvl=45,modID=3}),
@@ -35650,7 +35650,8 @@ s(82043,140996,{b=1,f=5,loc=44,lvl=45,modID=5}),
 i(141696,{b=1,f=51,lvl=45,modID=5}),
 s(82940,141695,{f=7,loc=44,lvl=45,modID=5})}),
 h(-45,{
-q(44284,{altQuests={44285},description="Finishing this quest will grant you immediate access to Cenarius on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={106482},qis={141304}})}),
+q(44284,{altQuests={44285},description="Finishing this quest will grant you immediate access to Cenarius on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={106482},qis={141304},g={
+o(254168)}})}),
 e(1703,{npcID=102672,g={
 s(81128,139191,{b=1,f=4,loc=41,lvl=45,modID=5}),
 s(81240,139212,{b=1,f=6,loc=45,lvl=45,modID=5}),
@@ -35774,7 +35775,8 @@ s(82044,140996,{b=1,f=5,loc=44,lvl=45,modID=6}),
 i(141696,{b=1,f=51,lvl=45,modID=6}),
 s(82941,141695,{f=7,loc=44,lvl=45,modID=6})}),
 h(-45,{
-q(44285,{description="Finishing this quest will grant you immediate access to Cenarius on Mythic difficulty each week.\n",lvl=45,qgs={106482},qis={141305}})}),
+q(44285,{description="Finishing this quest will grant you immediate access to Cenarius on Mythic difficulty each week.\n",lvl=45,qgs={106482},qis={141305},g={
+o(254168)}})}),
 e(1703,{npcID=102672,g={
 ach(10821),
 s(81129,139191,{b=1,f=4,loc=41,lvl=45,modID=6}),
@@ -36448,14 +36450,14 @@ crit(36380,{achID=11761,id=1})}}),
 ach(42030,{awp=110107}),
 gach(10868)}),
 h(-62,{
-q(44934,{isWorldQuest=1}),
-q(44932,{isWorldQuest=1}),
-q(44937,{isWorldQuest=1}),
-q(44935,{isWorldQuest=1}),
-q(44938,{isWorldQuest=1}),
-q(44939,{isWorldQuest=1}),
-q(44936,{isWorldQuest=1}),
-q(44933,{isWorldQuest=1})}),
+q(44934,{crs={116008},isWorldQuest=1}),
+q(44932,{crs={115914},isWorldQuest=1}),
+q(44937,{crs={116395},isWorldQuest=1}),
+q(44935,{crs={112712},isWorldQuest=1}),
+q(44938,{crs={117240},isWorldQuest=1}),
+q(44939,{crs={115853},isWorldQuest=1}),
+q(44936,{crs={116004},isWorldQuest=1}),
+q(44933,{crs={115847},isWorldQuest=1})}),
 h(-45,{
 q(45417,{coords={
 [680]={{44.1,60.1}}},description="Click on the Eye of Aman'thul after Gul'dan dies to complete the quest.",lvl=45,qgs={115367},sourceQuests={44719},g={
@@ -36781,7 +36783,7 @@ s(84560,144404,{f=4,loc=45,lvl=45,modID=3}),
 s(84568,144406,{f=6,loc=45,lvl=45,modID=3}),
 s(84564,144405,{f=5,loc=45,lvl=45,modID=3})}),
 h(-45,{
-q(45381,{altQuests={45382,45383},description="Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={110791},qis={143656},g={
+q(45381,{altQuests={45382,45383},crs={106643},description="Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={110791},qis={143656},g={
 i(141324,{b=1,f=51,lvl=45})}})}),
 e(1706,{npcID=102263,g={
 i(140789,{b=1,f=53,lvl=45,modID=3,spellID=225033}),
@@ -37017,7 +37019,7 @@ s(84561,144404,{f=4,loc=45,lvl=45,modID=5}),
 s(84569,144406,{f=6,loc=45,lvl=45,modID=5}),
 s(84565,144405,{f=5,loc=45,lvl=45,modID=5})}),
 h(-45,{
-q(45382,{altQuests={45383},description="Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={110791},qis={143657},g={
+q(45382,{altQuests={45383},crs={106643},description="Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={110791},qis={143657},g={
 i(141325,{b=1,f=51,lvl=45})}})}),
 e(1706,{npcID=102263,g={
 i(140789,{b=1,f=53,lvl=45,modID=5,spellID=225033}),
@@ -37250,7 +37252,7 @@ s(84562,144404,{f=4,loc=45,lvl=45,modID=6}),
 s(84570,144406,{f=6,loc=45,lvl=45,modID=6}),
 s(84566,144405,{f=5,loc=45,lvl=45,modID=6})}),
 h(-45,{
-q(45383,{description="Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Mythic difficulty each week.\n",lvl=45,qgs={110791},qis={143658},g={
+q(45383,{crs={106643},description="Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Mythic difficulty each week.\n",lvl=45,qgs={110791},qis={143658},g={
 i(141326,{b=1,f=51,lvl=45})}})}),
 e(1706,{npcID=102263,g={
 ach(10840),
@@ -37506,13 +37508,13 @@ crit(36421,{achID=11761,id=42})}),
 ach(42031,{awp=110107}),
 gach(11782)}),
 h(-62,{
-q(46503,{isWorldQuest=1}),
-q(46508,{isWorldQuest=1}),
-q(46504,{isWorldQuest=1}),
-q(46502,{isWorldQuest=1}),
-q(46500,{isWorldQuest=1}),
-q(46506,{isWorldQuest=1}),
-q(46505,{isWorldQuest=1}),
+q(46503,{crs={120020},isWorldQuest=1}),
+q(46508,{crs={120003},isWorldQuest=1}),
+q(46504,{crs={120021},isWorldQuest=1}),
+q(46502,{crs={120012,121236},isWorldQuest=1}),
+q(46500,{crs={120022},isWorldQuest=1}),
+q(46506,{crs={120019},isWorldQuest=1}),
+q(46505,{crs={120009},isWorldQuest=1}),
 q(46507,{isWorldQuest=1})}),
 h(-55,{awp=100205,g={
 n(118930,{
@@ -37803,7 +37805,7 @@ ach(11770,{crs={121193},g={
 crit(36544,{achID=11763,id=8})}})}})}}),
 d(14,{
 h(-45,{
-q(47725,{altQuests={47726,47727},description="Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={119723},qis={151248}})}),
+q(47725,{altQuests={47726,47727},crs={118289},description="Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={119723},qis={151248}})}),
 h(-63,{
 s(86596,147422,{f=4,loc=47,lvl=45,modID=3}),
 s(86616,147425,{f=5,loc=45,lvl=45,modID=3}),
@@ -38027,7 +38029,7 @@ e(1898,{npcID=117269,g={
 ach(11874,{rwp=70300,u=2})}})}}),
 d(15,{
 h(-45,{
-q(47726,{altQuests={47727},description="Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={119723},qis={151249}})}),
+q(47726,{altQuests={47727},crs={118289},description="Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={119723},qis={151249}})}),
 h(-63,{
 s(86597,147422,{f=4,loc=47,lvl=45,modID=5}),
 s(86617,147425,{f=5,loc=45,lvl=45,modID=5}),
@@ -38248,7 +38250,7 @@ s(86713,147048,{b=1,f=6,loc=44,lvl=45,modID=5}),
 s(86529,147347,{b=1,f=5,loc=45,lvl=45,modID=5})}})}),
 d(16,{
 h(-45,{
-q(47727,{description="Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Mythic difficulty each week.\n",lvl=45,qgs={119723},qis={151250}})}),
+q(47727,{crs={118289},description="Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Mythic difficulty each week.\n",lvl=45,qgs={119723},qis={151250}})}),
 h(-63,{
 s(86598,147422,{f=4,loc=47,lvl=45,modID=6}),
 s(86618,147425,{f=5,loc=45,lvl=45,modID=6}),
@@ -38861,8 +38863,8 @@ s(89987,152087,{f=5,loc=43,lvl=45,modID=3}),
 s(89995,152089,{f=6,loc=43,lvl=45,modID=3}),
 s(90003,152091,{f=7,loc=43,lvl=45,modID=3})}),
 h(-45,{
-q(49032,{altQuests={49075,49076},description="Finishing this quest will grant you immediate access to Imonar the Soulhunter on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={125512},qis={152902}}),
-q(49133,{altQuests={49134,49135},description="Finishing this quest will grant you immediate access to Aggramar on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={125682},qis={152908},sourceQuests={49032}})}),
+q(49032,{altQuests={49075,49076},crs={124158},description="Finishing this quest will grant you immediate access to Imonar the Soulhunter on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={125512},qis={152902}}),
+q(49133,{altQuests={49134,49135},crs={121975},description="Finishing this quest will grant you immediate access to Aggramar on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",lvl=45,qgs={125682},qis={152908},sourceQuests={49032}})}),
 e(1992,{npcID=122450,g={
 s(89882,152002,{b=1,f=6,loc=46,lvl=45,modID=3}),
 s(89822,151987,{b=1,f=5,loc=46,lvl=45,modID=3}),
@@ -39124,8 +39126,8 @@ s(89988,152087,{f=5,loc=43,lvl=45,modID=5}),
 s(89996,152089,{f=6,loc=43,lvl=45,modID=5}),
 s(90004,152091,{f=7,loc=43,lvl=45,modID=5})}),
 h(-45,{
-q(49075,{altQuests={49076},description="Finishing this quest will grant you immediate access to Imonar the Soulhunter on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={125512},qis={152906}}),
-q(49134,{altQuests={49135},description="Finishing this quest will grant you immediate access to Aggramar on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={125682},qis={152909},sourceQuests={49075}})}),
+q(49075,{altQuests={49076},crs={124158},description="Finishing this quest will grant you immediate access to Imonar the Soulhunter on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={125512},qis={152906}}),
+q(49134,{altQuests={49135},crs={121975},description="Finishing this quest will grant you immediate access to Aggramar on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",lvl=45,qgs={125682},qis={152909},sourceQuests={49075}})}),
 e(1992,{npcID=122450,g={
 s(89883,152002,{b=1,f=6,loc=46,lvl=45,modID=5}),
 s(89823,151987,{b=1,f=5,loc=46,lvl=45,modID=5}),
@@ -39383,8 +39385,8 @@ s(89989,152087,{f=5,loc=43,lvl=45,modID=6}),
 s(89997,152089,{f=6,loc=43,lvl=45,modID=6}),
 s(90005,152091,{f=7,loc=43,lvl=45,modID=6})}),
 h(-45,{
-q(49076,{description="Finishing this quest will grant you immediate access to Imonar the Soulhunter on Mythic difficulty each week.\n",lvl=45,qgs={125512},qis={152907}}),
-q(49135,{description="Finishing this quest will grant you immediate access to Aggramar on Mythic difficulty each week.\n",lvl=45,qgs={125682},qis={152910},sourceQuests={49076}})}),
+q(49076,{crs={124158},description="Finishing this quest will grant you immediate access to Imonar the Soulhunter on Mythic difficulty each week.\n",lvl=45,qgs={125512},qis={152907}}),
+q(49135,{crs={121975},description="Finishing this quest will grant you immediate access to Aggramar on Mythic difficulty each week.\n",lvl=45,qgs={125682},qis={152910},sourceQuests={49076}})}),
 e(1992,{npcID=122450,g={
 ach(11992),
 s(89884,152002,{b=1,f=6,loc=46,lvl=45,modID=6}),
@@ -40160,15 +40162,15 @@ crit(31361,{achID=10709,id=5})}}),
 o(252391,{description="Found in Lord Ravencrest's Chamber on the desk, at the end of the instance.",g={
 crit(31362,{achID=10709,id=6})}})}),
 h(-62,{
-q(43711,{isWorldQuest=1,g={
+q(43711,{crs={98637,99611},isWorldQuest=1,g={
 crit(34384,{achID=11189,id=807})}}),
-q(43712,{isWorldQuest=1,g={
+q(43712,{crs={99611,111068},isWorldQuest=1,g={
 crit(34385,{achID=11189,id=808})}}),
-q(43642,{isWorldQuest=1,g={
+q(43642,{crs={99611},isWorldQuest=1,g={
 crit(34383,{achID=11189,id=806})}}),
-q(43762,{isWorldQuest=1,g={
+q(43762,{crs={99611,111361},isWorldQuest=1,g={
 crit(34387,{achID=11189,id=810})}}),
-q(43714,{isWorldQuest=1,g={
+q(43714,{crs={99611,111290},isWorldQuest=1,g={
 crit(34386,{achID=11189,id=809})}})}),
 d(101,{difficulties={1,2,23},g={
 e(1518,{npcID=98542,g={
@@ -40364,11 +40366,11 @@ d(24,{sym={{"sub","tw_instance",740}}})}}),
 inst(900,{awp=70200,coords={
 [646]={{64.7,16.6}}},maps={845,846,847,848,849},savedInstanceID=1677,g={
 h(-62,{
-q(46867,{isWorldQuest=1,sourceQuests={46773}}),
-q(46868,{isWorldQuest=1,sourceQuests={46773}}),
-q(46844,{isWorldQuest=1,sourceQuests={46773}}),
-q(46865,{isWorldQuest=1,sourceQuests={46773}}),
-q(46869,{isWorldQuest=1,sourceQuests={46773}})}),
+q(46867,{crs={116944,120713},isWorldQuest=1,sourceQuests={46773}}),
+q(46868,{crs={116944,120716},isWorldQuest=1,sourceQuests={46773}}),
+q(46844,{crs={116944,120712},isWorldQuest=1,sourceQuests={46773}}),
+q(46865,{crs={116944,120715},isWorldQuest=1,sourceQuests={46773}}),
+q(46869,{crs={116944,120717},isWorldQuest=1,sourceQuests={46773}})}),
 h(-63,{crs={118704,118705,118723,120713,120715,120716,120717},g={
 s(86448,147514,{bonusID=1812,f=7,loc=46,lvl=40}),
 s(86450,147515,{bonusID=1812,f=6,loc=46,lvl=40}),
@@ -40487,15 +40489,17 @@ i(144463,{b=1,f=54,lvl=40,modID=23})}})})}}),
 inst(800,{coords={
 [680]={{51,65.6}}},maps={761,762,763},savedInstanceID=1571,g={
 h(-62,{
-q(42769,{isWorldQuest=1,g={
+q(42769,{crs={108740},isWorldQuest=1,g={
 crit(34261,{achID=11189,id=669})}}),
-q(42781,{isWorldQuest=1,g={
-crit(34263,{achID=11189,id=671})}}),
-q(42784,{isWorldQuest=1,g={
+q(42781,{isWorldQuest=1,qis={138432},g={
+crit(34263,{achID=11189,id=671}),
+o(251316)}}),
+q(42784,{crs={108796},isWorldQuest=1,g={
 crit(34262,{achID=11189,id=670})}}),
-q(42783,{isWorldQuest=1,g={
-crit(34264,{achID=11189,id=672})}}),
-q(42764,{isWorldQuest=1,g={
+q(42783,{isWorldQuest=1,qis={138435},g={
+crit(34264,{achID=11189,id=672}),
+o(251323)}}),
+q(42764,{crs={108701},isWorldQuest=1,g={
 crit(34260,{achID=11189,id=668})}})}),
 d(104,{difficulties={2,23},g={
 e(1718,{npcID=104215}),
@@ -40612,15 +40616,15 @@ d(24,{sym={{"sub","tw_instance",800}}})}}),
 inst(762,{coords={
 [641]={{59,31.3}}},mapID=733,savedInstanceID=1466,g={
 h(-62,{
-q(42745,{isWorldQuest=1,g={
+q(42745,{crs={99192},isWorldQuest=1,g={
 crit(34031,{achID=11189,id=410})}}),
-q(42743,{isWorldQuest=1,g={
+q(42743,{crs={99192,99362},isWorldQuest=1,g={
 crit(34029,{achID=11189,id=408})}}),
-q(42714,{isWorldQuest=1,g={
+q(42714,{crs={99192,101641},isWorldQuest=1,g={
 crit(34027,{achID=11189,id=406})}}),
-q(42744,{isWorldQuest=1,g={
+q(42744,{crs={99192,108460},isWorldQuest=1,g={
 crit(34030,{achID=11189,id=409})}}),
-q(42742,{isWorldQuest=1,g={
+q(42742,{crs={99192,101660},isWorldQuest=1,g={
 crit(34028,{achID=11189,id=407})}})}),
 d(101,{difficulties={1,2,23},g={
 e(1654,{npcID=96512,g={
@@ -40832,17 +40836,16 @@ crit(31589,{achID=10461,id=1}),
 crit(31589,{achID=10877,id=2}),
 crit(106026,{achID=42593,awp=110205,e=447,id=2,rwp=110207,u=2})}})}),
 h(-62,{
-q(42723,{isWorldQuest=1,g={
+q(42723,{crs={96028,101467},isWorldQuest=1,g={
 crit(34019,{achID=11189,id=398})}}),
-q(42755,{isWorldQuest=1,g={
-o(251287,{
-i(138398)}),
-crit(34021,{achID=11189,id=400})}}),
-q(42746,{isWorldQuest=1,g={
+q(42755,{crs={96028},isWorldQuest=1,qis={138398},g={
+crit(34021,{achID=11189,id=400}),
+o(251287)}}),
+q(42746,{crs={96028,108543},isWorldQuest=1,g={
 crit(34020,{achID=11189,id=399})}}),
-q(42713,{isWorldQuest=1,g={
+q(42713,{crs={91788,96028},isWorldQuest=1,g={
 crit(34018,{achID=11189,id=397})}}),
-q(42712,{isWorldQuest=1,g={
+q(42712,{crs={96028,101411},isWorldQuest=1,g={
 crit(34017,{achID=11189,id=396})}})}),
 d(101,{difficulties={1,2,23},g={
 e(1480,{npcID=91784,g={
@@ -41069,18 +41072,18 @@ crit(31588,{achID=10461,id=1}),
 crit(31588,{achID=10877,id=1}),
 crit(106025,{achID=42593,awp=110205,e=447,id=1,rwp=110207,u=2})}})}),
 h(-62,{
-q(42242,{isWorldQuest=1,g={
-o(249734,{
-i(136968)}),
-crit(33798,{achID=11189,id=163})}}),
-q(42241,{isWorldQuest=1,g={
+q(42242,{crs={95676},isWorldQuest=1,qis={136968},g={
+crit(33798,{achID=11189,id=163}),
+o(249734)}}),
+q(42241,{crs={95676,106320},isWorldQuest=1,g={
 crit(33797,{achID=11189,id=162})}}),
-q(42243,{isWorldQuest=1,g={
-i(137110),
-crit(33799,{achID=11189,id=164})}}),
-q(42240,{isWorldQuest=1,g={
+q(42243,{crs={95676},isWorldQuest=1,qis={137110},g={
+crit(33799,{achID=11189,id=164}),
+o(249777),
+o(249778)}}),
+q(42240,{crs={95676,96647},isWorldQuest=1,g={
 crit(33796,{achID=11189,id=161})}}),
-q(42239,{isWorldQuest=1,g={
+q(42239,{crs={95676,99802},isWorldQuest=1,g={
 crit(33795,{achID=11189,id=160})}})}),
 d(101,{difficulties={1,2,23},g={
 h(-63,{
@@ -41324,11 +41327,11 @@ i(136784)}})})}}),
 inst(727,{coords={
 [634]={{52.5,45.3}}},maps={706,707,708},savedInstanceID=1492,g={
 h(-62,{
-q(42780,{isWorldQuest=1,g={
+q(42780,{crs={96759,103045},isWorldQuest=1,g={
 crit(33801,{achID=11189,id=166})}}),
-q(42757,{isWorldQuest=1,g={
+q(42757,{crs={96759,108494},isWorldQuest=1,g={
 crit(33800,{achID=11189,id=165})}}),
-q(42788,{isWorldQuest=1,g={
+q(42788,{crs={96759,103605},isWorldQuest=1,g={
 crit(33802,{achID=11189,id=167})}})}),
 d(101,{difficulties={1,2,23},g={
 e(1502,{npcID=96756,g={
@@ -41478,15 +41481,16 @@ h(-58,{
 n(111746,{
 i(140212,{spellID=222898})})}),
 h(-62,{
-q(41866,{isWorldQuest=1,g={
+q(41866,{crs={91007,103199},isWorldQuest=1,g={
 crit(34022,{achID=11189,id=401})}}),
-q(41864,{isWorldQuest=1,g={
+q(41864,{crs={91007,103247},isWorldQuest=1,g={
 crit(34024,{achID=11189,id=403})}}),
-q(41865,{isWorldQuest=1,g={
+q(41865,{crs={91007,103271},isWorldQuest=1,g={
 crit(34023,{achID=11189,id=402})}}),
-q(41211,{isWorldQuest=1,g={
-crit(34026,{achID=11189,id=405})}}),
-q(41857,{isWorldQuest=1,g={
+q(41211,{crs={91007},isWorldQuest=1,g={
+crit(34026,{achID=11189,id=405}),
+o(247348)}}),
+q(41857,{crs={91007,103597},isWorldQuest=1,g={
 crit(34025,{achID=11189,id=404})}})}),
 d(101,{difficulties={1,2,23},g={
 e(1662,{npcID=91003,g={
@@ -41683,43 +41687,49 @@ inst(860,{awp=70100,coords={
 [42]={{46.7,70.1}}},maps={809,810,811,812,813,814,815,816,817,818,819,820,821,822},savedInstanceID=1651,g={
 h(-45,{
 q(44684,{coords={
-[42]={{46.9,75.3}}},lvl=45,qgs={114631},g={
-i(141878,{spellID=228271}),
+[42]={{46.9,75.3}}},crs={114645},lvl=45,qgs={114631},qis={141878},g={
 i(142449,{b=1,f=55})}}),
 q(44764,{coords={
 [42]={{46.9,75.3}}},lvl=45,qgs={114631},sourceQuests={44686}}),
 q(44557,{coords={
-[42]={{47,75.2}}},lvl=45,qgs={114310}}),
+[42]={{47,75.2}}},crs={114256,114313,114314,115004,115006,115009,115164,115415},lvl=45,qgs={114310}}),
 q(44734,{coords={
-[42]={{47,75.2}}},lvl=45,qgs={114310},sourceQuests={44733},g={
+[42]={{47,75.2}}},crs={115013,115101,115103,115105,115113},lvl=45,qgs={114310},sourceQuests={44733},g={
 i(142460,{b=1,f=52,lvl=45})}}),
 q(44683,{coords={
 [42]={{47,75.2}}},lvl=45,qgs={114310},g={
 i(142450,{b=1,f=55})}}),
-q(45296,{description="You must complete the full quest chain before the quest item will drop from the boss.",lvl=45,qss={143556},sourceQuests={45295},g={
+q(45296,{description="You must complete the full quest chain before the quest item will drop from the boss.",lvl=45,qis={142468},qss={143556},sourceQuests={45295},g={
 i(142469,{b=1,f=52,lvl=45,spellID=231054})}}),
 q(44685,{coords={
-[42]={{47,75.2}}},lvl=45,qgs={114310},qis={142213},sourceQuests={44557,44683,44684},g={
+[42]={{47,75.2}}},crs={114778,114779,114780},lvl=45,qgs={114310},qis={142213},sourceQuests={44557,44683,44684},g={
 i(142451,{b=1,f=55})}}),
 q(44556,{coords={
-[627]={{28.8,48.6}}},qgs={90417},rwp=70300,u=2}),
+[627]={{28.8,48.6}}},crs={115871},qgs={90417},rwp=70300,u=2}),
 q(45291,{coords={
-[42]={{47.3,75}}},lvl=45,qgs={18255},sourceQuests={44734,44735}}),
+[42]={{47.3,75}}},crs={114252,115831,116551,116876},lvl=45,qgs={18255},sourceQuests={44734,44735}}),
 q(45295,{coords={
-[42]={{47.3,75}}},lvl=45,qgs={18255},sourceQuests={45294}}),
+[42]={{47.3,75}}},crs={115019,115020},lvl=45,qgs={18255},sourceQuests={45294}}),
 q(45294,{coords={
-[42]={{47.3,75}}},lvl=45,qgs={18255},sourceQuests={45293},g={
-i(142468,{b=1,f=52,lvl=45})}}),
+[42]={{47.3,75}}},crs={114251,114261,114328,114541,114542,116550},lvl=45,qgs={18255},qis={142461,143551,143552,143555},sourceQuests={45293},g={
+i(142468,{b=1,f=52,lvl=45}),
+o(266754)}}),
 q(44735,{coords={
 [42]={{47.3,75}}},lvl=45,qgs={114310},sourceQuests={44733},g={
 i(142454,{b=1,f=55})}}),
-q(44803,{c={1,2,3,4,5,6,7,8,9,10,11,12},lvl=45,qis={142248,142249,142275},qss={142246}}),
-q(45293,{lvl=45,qgs={18255},sourceQuests={45292}}),
+q(44803,{c={1,2,3,4,5,6,7,8,9,10,11,12},crs={114312,114350},lvl=45,qis={133564,142246,142248,142249,142275},qss={142246}}),
+q(45293,{crs={116578},lvl=45,qgs={18255},qis={143550},sourceQuests={45292},g={
+o(266746)}}),
 q(45292,{coords={
-[42]={{47.3,75}}},lvl=45,qgs={18255},sourceQuests={45291},g={
-i(142461,{b=1,f=52,lvl=45})}}),
+[42]={{47.3,75}}},crs={114247},lvl=45,qgs={18255},qis={142460,143549},sourceQuests={45291},g={
+i(142461,{b=1,f=52,lvl=45}),
+o(266743)}}),
 q(44733,{coords={
-[42]={{46.9,75.2}}},lvl=45,qgs={114310},qis={142208},sourceQuests={44764}}),
+[42]={{46.9,75.2}}},crs={115319},lvl=45,qgs={114310},qis={142208},sourceQuests={44764},g={
+n(115172,{coords={
+[42]={{40.8,64.8}}}}),
+n(115179,{coords={
+[42]={{41.6,63.2}}}})}}),
 q(44686,{coords={
 [42]={{46.9,75.3}}},lvl=45,qgs={114631},sourceQuests={44557,44683,44684}})}),
 h(-19,{crs={113971,114247,114252,114261,114262,114284,114312,114328,114329,114330,114350,114522,114790},g={
@@ -41997,7 +42007,7 @@ h(-56,{
 o(277384,{repeatable=1,g={
 s(90989,152854,{b=1,f=1,lvl=40})}})}),
 h(-45,{
-q(48230,{crs={121670,121672,122056,122316,122403,122404,122413,122421,122423,124171,126152,127791,127796,127797},description="You must complete |cffffff00Seat of the Triumvirate: The Crest of Knowledge|r before this item will drop.",lvl=45,maps={882},qss={152204},sourceQuests={47654}}),
+q(48230,{crs={121670,121672,122056,122316,122401,122403,122404,122413,122421,122423,124171,126152,127791,127796,127797},description="You must complete |cffffff00Seat of the Triumvirate: The Crest of Knowledge|r before this item will drop.",lvl=45,maps={882},qis={152204},qss={152204},sourceQuests={47654}}),
 q(48864,{coords={
 [831]={{51.7,74.4}},
 [882]={{62.6,39.4}},
@@ -42011,9 +42021,7 @@ i(152937,{b=1,f=55})}}),
 q(48803,{coords={
 [830]={{56.9,68.6}}},lvl=45,qgs={125246},sourceQuests={48261,48271}}),
 q(48231,{coords={
-[830]={{56.9,68.6}}},lvl=45,qgs={125246},qis={152203},sourceQuests={48803},g={
-o(272918,{
-i(152202)}),
+[830]={{56.9,68.6}}},crs={124729},lvl=45,qgs={125246},qis={152202,152203},sourceQuests={48803},g={
 en(152242,{b=1,c={4,10,11,12},lvl=45,questID=48568,spellID=251449,sym={{"select","sourceID",89386,89385,89354,89353,89342,89341,89348,89347,89344,89343,89350,89349,89346,89345,89352,89351}},tmogSetID=1470,g={
 s(89340,151306,{b=1,f=3,lvl={40}})}}),
 en(152241,{b=1,c={5,8,9,13},lvl=45,questID=48569,spellID=251451,sym={{"select","sourceID",89388,89387,89327,89326,89335,89334,89333,89332,89337,89336,89331,89330,89339,89338,89329,89328}},tmogSetID=1471,g={
@@ -42022,13 +42030,14 @@ en(152243,{b=1,c={3,7,13},lvl=45,questID=48567,spellID=251453,sym={{"select","so
 s(89485,151634,{b=1,f=3,lvl={40}})}}),
 en(152244,{b=1,c={1,2,6,13},lvl=45,questID=48566,spellID=251454,sym={{"select","sourceID",89382,89381,89378,89377,89374,89373,89370,89369,89392,89391,89376,89375,89372,89371,89380,89379}},tmogSetID=1468,g={
 s(89325,151298,{b=1,f=3,lvl={40}})}}),
-i(152939,{b=1,f=55})}})}),
+i(152939,{b=1,f=55}),
+o(272918)}})}),
 h(-62,{
-q(48959,{isWorldQuest=1}),
-q(48953,{isWorldQuest=1}),
-q(48985,{isWorldQuest=1}),
-q(48957,{isWorldQuest=1}),
-q(48951,{isWorldQuest=1})}),
+q(48959,{crs={124729,127767},isWorldQuest=1}),
+q(48953,{crs={122457,124729},isWorldQuest=1}),
+q(48985,{crs={124729,127906},isWorldQuest=1}),
+q(48957,{crs={124729,127911},isWorldQuest=1}),
+q(48951,{crs={122456,124729},isWorldQuest=1})}),
 h(-63,{
 i(152204,{b=1,crs={121670,121672,122056,122316,122403,122404,122413,122421,122423,124171,126152,127791,127796,127797},lvl=45,maps={882}})}),
 d(104,{difficulties={2,23},g={
@@ -42165,15 +42174,15 @@ i(151296,{b=1,f=54,lvl=40,modID=23}),
 i(151292,{b=1,f=54,lvl=40,modID=23})}})})}}),
 inst(726,{mapID=749,savedInstanceID=1516,g={
 h(-62,{
-q(43639,{isWorldQuest=1,g={
+q(43639,{crs={111060},isWorldQuest=1,g={
 crit(34258,{achID=11189,id=666})}}),
-q(43637,{isWorldQuest=1,g={
+q(43637,{crs={111021},isWorldQuest=1,g={
 crit(34255,{achID=11189,id=663})}}),
-q(43640,{isWorldQuest=1,g={
+q(43640,{crs={98779},isWorldQuest=1,qis={139618},g={
 crit(34259,{achID=11189,id=667})}}),
-q(43638,{isWorldQuest=1,g={
+q(43638,{crs={111052},isWorldQuest=1,g={
 crit(34256,{achID=11189,id=664})}}),
-q(43641,{isWorldQuest=1,g={
+q(43641,{crs={111057},isWorldQuest=1,g={
 r(225545,{b=1,crs={111057},description="The rare that drops this glyph is only available during the WQ The Arcway: Wandering Plague.",itemID=141053,lvl=10,requireSkill=773,skillID=2508}),
 crit(34257,{achID=11189,id=665})}})}),
 d(104,{difficulties={2,23},g={
@@ -42325,11 +42334,11 @@ h(-45,{
 q(44486,{lvl=45,providers={{"o",258979}},qis={141360},g={
 crit(33146,{achID=11240,id=2})}})}),
 h(-62,{
-q(42924,{isWorldQuest=1,g={
+q(42924,{crs={95888},isWorldQuest=1,g={
 crit(34378,{achID=11189,id=801})}}),
-q(42926,{isWorldQuest=1,g={
+q(42926,{crs={95888},isWorldQuest=1,g={
 crit(34380,{achID=11189,id=803})}}),
-q(42922,{isWorldQuest=1,g={
+q(42922,{crs={95888},isWorldQuest=1,g={
 crit(34381,{achID=11189,id=804})}})}),
 d(101,{difficulties={1,2,23},g={
 e(1468,{npcID=95886,g={
@@ -44854,7 +44863,7 @@ crit(47194,{achID=14146,id=12})}),
 i(175062,{b=1,spellID=307026})}})}}),
 d(14,{
 h(-45,{
-q(58373,{lc={1,"questID",58374,"questID",58375},lvl=50,qgs={160177},qis={174063,174910,174913}})}),
+q(58373,{crs={156866,157354,158328},lc={1,"questID",58374,"questID",58375},lvl=50,qgs={160177},qis={174063,174910,174913}})}),
 h(-63,{
 s(108801,175005,{f=6,loc=45,lvl=50,modID=3}),
 s(108809,175007,{f=5,loc=47,lvl=50,modID=3}),
@@ -44985,7 +44994,7 @@ ach(14068,{rwp=90001,u=2}),
 i(174863,{b=1,rwp=90001,u=2})}})}}),
 d(15,{
 h(-45,{
-q(58374,{lc={1,"questID",58375},lvl=50,qgs={160177},qis={174064,174909,174911}})}),
+q(58374,{crs={156866,157354,158328},lc={1,"questID",58375},lvl=50,qgs={160177},qis={174064,174909,174911}})}),
 h(-63,{
 s(108802,175005,{f=6,loc=45,lvl=50,modID=5}),
 s(108811,175007,{f=5,loc=47,lvl=50,modID=5}),
@@ -45112,7 +45121,7 @@ i(174533,{b=1,f=52,lvl=50,modID=5}),
 s(108062,174118,{b=1,f=4,loc=40,lvl=50,modID=5})}})}),
 d(16,{
 h(-45,{
-q(58375,{lvl=50,qgs={160177},qis={174065,174908,174912}})}),
+q(58375,{crs={156866,157354,158328},lvl=50,qgs={160177},qis={174065,174908,174912}})}),
 h(-63,{
 s(108803,175005,{f=6,loc=45,lvl=50,modID=6}),
 s(108812,175007,{f=5,loc=47,lvl=50,modID=6}),
@@ -45382,9 +45391,9 @@ inst(968,{coords={
 h(-27,{
 cs(269352,{b=1,c={7},crs={122963},itemID=159841,lvl=41})}),
 h(-62,{
-q(49888,{isWorldQuest=1}),
-q(49809,{isWorldQuest=1}),
-q(49800,{isWorldQuest=1})}),
+q(49888,{crs={122968,131123},isWorldQuest=1}),
+q(49809,{crs={122968,130912},isWorldQuest=1}),
+q(49800,{crs={122968,130903},isWorldQuest=1})}),
 h(-68,{awp=100200,rwp=100206,u=2,g={
 s(194117,211402,{b=1,f=6,loc=40,lvl=58,u=2}),
 s(194120,211405,{b=1,f=4,loc=42,lvl=58,u=2}),
@@ -45534,9 +45543,9 @@ d(24,{sym={{"sub","tw_instance",968}}})}}),
 inst(1001,{coords={
 [895]={{84.6,78.7}}},maps={936},savedInstanceID=1754,g={
 h(-62,{
-q(52454,{isWorldQuest=1}),
-q(52456,{isWorldQuest=1}),
-q(52458,{isWorldQuest=1})}),
+q(52454,{crs={126983,135050},isWorldQuest=1}),
+q(52456,{crs={126983,135353},isWorldQuest=1}),
+q(52458,{crs={126983,136107},isWorldQuest=1})}),
 d(101,{difficulties={1,2,23},g={
 e(2095,{npcID=126983,g={
 de(2238,{awp=110207,itemID=246421,spellID=1242105})}})}}),
@@ -45673,9 +45682,9 @@ d(24,{sym={{"sub","tw_instance",1001}}})}}),
 inst(1041,{coords={
 [862]={{37.6,39.4}}},InRetailSeason={104,23},maps={1004},savedInstanceID=1762,g={
 h(-62,{
-q(51502,{isWorldQuest=1}),
-q(51501,{isWorldQuest=1}),
-q(51500,{isWorldQuest=1})}),
+q(51502,{crs={136160,141890,141896,141929},isWorldQuest=1}),
+q(51501,{crs={136160,141806},isWorldQuest=1}),
+q(51500,{crs={136160,140123},isWorldQuest=1})}),
 d(104,{difficulties={2,23},g={
 e(2165,{npcID=135322,g={
 s(95475,159137,{b=1,f=20}),
@@ -46012,11 +46021,10 @@ s(104854,168988,{b=1,f=4,loc=46,modID=23})}})})})}}),
 inst(1036,{coords={
 [942]={{78.8,26.5}}},maps={1039,1040},savedInstanceID=1864,g={
 h(-62,{
-q(51453,{isWorldQuest=1,g={
-o(289656,{
-i(160253)})}}),
-q(51455,{isWorldQuest=1}),
-q(51456,{isWorldQuest=1})}),
+q(51453,{crs={134069},isWorldQuest=1,qis={160253},g={
+o(289656)}}),
+q(51455,{crs={134069,137801},isWorldQuest=1}),
+q(51456,{crs={134069,137805},isWorldQuest=1})}),
 d(101,{difficulties={1,2,23},g={
 e(2156,{npcID=134069,g={
 de(1880,{awp=110207,itemID=245681,spellID=1239680})}})}}),
@@ -46157,10 +46165,11 @@ h(-45,{
 q(53128,{lvl=50,providers={{"o",296479}},qis={163336},r=2}),
 q(53127,{lvl=50,providers={{"o",296479}},qis={163336},r=1})}),
 h(-62,{
-q(52761,{isWorldQuest=1,r=2}),
-q(52771,{isWorldQuest=1,r=2}),
-q(52778,{isWorldQuest=1,r=2}),
-q(52775,{isWorldQuest=1,r=1})}),
+q(52761,{crs={128652,141589},isWorldQuest=1,r=2}),
+q(52771,{crs={128652},isWorldQuest=1,r=2}),
+q(52778,{crs={118571,118575,118578,118582,118586,118590,118594,118598,118602,141625,141633,141637},isWorldQuest=1,r=2}),
+q(52775,{crs={128652},isWorldQuest=1,r=1,g={
+o(293727)}})}),
 d(104,{difficulties={2,23,8},g={
 e(2132,{npcID=128650,g={
 s(96014,159972,{b=1,f=29}),
@@ -46230,7 +46239,7 @@ inst(1030,{coords={
 h(-62,{
 q(51378,{isWorldQuest=1}),
 q(51377,{isWorldQuest=1}),
-q(51379,{isWorldQuest=1})}),
+q(51379,{crs={134599},isWorldQuest=1,qis={163681}})}),
 d(101,{difficulties={1,2,23},g={
 e(2142,{crs={133379,133944},g={
 s(95418,159636,{b=1,f=28}),
@@ -46403,9 +46412,9 @@ h(-58,{
 n(140319,{description="In the building directly at the end of the first road after entering the dungeon.",g={
 i(161131,{b=1,cost=300000000,lvl=45})}})}),
 h(-62,{
-q(52295,{isWorldQuest=1}),
-q(52302,{isWorldQuest=1}),
-q(52298,{isWorldQuest=1})}),
+q(52295,{crs={132713,140615},isWorldQuest=1}),
+q(52302,{crs={132713,140912},isWorldQuest=1}),
+q(52298,{crs={132713,140902},isWorldQuest=1})}),
 h(-63,{
 i(168144,{b=1,crs={133430,133432,140902}})}),
 d(101,{difficulties={1,2,23},g={
@@ -46576,8 +46585,8 @@ s(187867,206199,{b=1,f=4,loc=42,lvl=58,u=2}),
 s(187862,206197,{b=1,f=7,loc=42,lvl=58,u=2}),
 s(187866,206198,{b=1,f=5,loc=42,lvl=58,u=2})}}),
 h(-62,{
-q(52237,{isWorldQuest=1}),
-q(52238,{isWorldQuest=1})}),
+q(52237,{crs={133007,140593},isWorldQuest=1}),
+q(52238,{crs={133007,140753},isWorldQuest=1})}),
 d(101,{difficulties={1,2,23},g={
 h(-63,{
 i(168142,{b=1,description="Drops from Trolls before the first Boss.\n2-3 Runs is enough for 50 Miasma.",sourceQuests={49882}})})}}),
@@ -46716,9 +46725,11 @@ i(159625,{b=1,f=53,modID=23,spellID=268828})}})}})}}),
 inst(1002,{coords={
 [1169]={{38.8,70.1}}},maps={974,975,976,977,978,979,980},savedInstanceID=1771,g={
 h(-62,{
-q(51287,{isWorldQuest=1,qis={159831}}),
-q(51297,{isWorldQuest=1}),
-q(51296,{isWorldQuest=1,qis={159834}})}),
+q(51287,{crs={127503},isWorldQuest=1,qis={159831},g={
+o(288424)}}),
+q(51297,{crs={127503,137098},isWorldQuest=1}),
+q(51296,{crs={127503},isWorldQuest=1,qis={159834},g={
+o(288434)}})}),
 d(1,{
 e(2097,{npcID=127479,g={
 s(95443,159656,{b=1,f=29,modID=1}),
@@ -46858,9 +46869,9 @@ h(-45,{
 q(50990,{description="This quest pops up when killing mobs in the kitchen. It is unknown for certain if the World Quest \"Witchy Kitchen\" is required.",lvl=10,g={
 p(2192,{b=1,itemID=160940,npcID=139372,spellID=273869})}})}),
 h(-62,{
-q(51213,{isWorldQuest=1}),
-q(51216,{isWorldQuest=1}),
-q(51212,{isWorldQuest=1})}),
+q(51213,{crs={131864,134112},isWorldQuest=1}),
+q(51216,{crs={131864,136945},isWorldQuest=1}),
+q(51212,{crs={131601,131607,131611,131864},isWorldQuest=1})}),
 d(1,{
 e(2125,{crs={131823,131824,131825},g={
 s(94879,159133,{b=1,f=20,modID=1}),
@@ -47617,7 +47628,7 @@ ach(14610,{
 crit(49673,{achID=14355,id=10})})}})}}),
 d(14,{
 h(-45,{
-q(62054,{lvl=60,qgs={172653},qis={182601}})}),
+q(62054,{crs={164407},lvl=60,qgs={172653},qis={182601}})}),
 h(-63,{
 s(114530,183017,{f=4,loc=43,lvl=60,modID=3}),
 i(183035,{f=52,lvl=60,modID=3}),
@@ -47760,7 +47771,7 @@ i(182169,{b=1,lvl=50}),
 crit(53533,{achID=15664,awp=90205,rwp=100002,u=2})}})}}),
 d(15,{
 h(-45,{
-q(62055,{lvl=60,qgs={172653},qis={182602}})}),
+q(62055,{crs={164407},lvl=60,qgs={172653},qis={182602}})}),
 h(-63,{
 s(115118,183017,{f=4,loc=43,lvl=60,modID=5}),
 i(183035,{f=52,lvl=60,modID=5}),
@@ -47890,7 +47901,7 @@ s(115120,183020,{b=1,f=4,loc=41,lvl=60,modID=5}),
 crit(48979,{achID=14717})}})}),
 d(16,{
 h(-45,{
-q(62056,{lvl=60,qgs={172653},qis={182603}})}),
+q(62056,{crs={164407},lvl=60,qgs={172653},qis={182603}})}),
 h(-63,{
 s(115137,183017,{f=4,loc=43,lvl=60,modID=6}),
 i(183035,{f=52,lvl=60,modID=6}),
@@ -48413,7 +48424,7 @@ crit(52373,{achID=15130,id=10})}),
 s(145985,186414,{b=1,c={3},f=32,lvl=60,spellID=353511})}})}}),
 d(14,{
 h(-45,{
-q(64597,{lvl=60,qgs={178592},qis={187529}})}),
+q(64597,{crs={175559},lvl=60,qgs={178592},qis={187529}})}),
 h(-63,{
 s(145928,186371,{f=7,loc=43,lvl=60,modID=3}),
 s(145892,186362,{f=5,loc=43,lvl=60,modID=3}),
@@ -48582,7 +48593,7 @@ i(182177,{b=1,lvl=50}),
 crit(53567,{achID=15668,awp=90205,rwp=100002,u=2})}})}}),
 d(15,{
 h(-45,{
-q(64598,{lvl=60,qgs={178592},qis={187530}})}),
+q(64598,{crs={175559},lvl=60,qgs={178592},qis={187530}})}),
 h(-63,{
 s(145930,186371,{f=7,loc=43,lvl=60,modID=5}),
 s(145894,186362,{f=5,loc=43,lvl=60,modID=5}),
@@ -48739,7 +48750,7 @@ s(145782,186334,{b=1,f=5,loc=42,lvl=60,modID=5}),
 crit(52353,{achID=15127})}})}),
 d(16,{
 h(-45,{
-q(64599,{lvl=60,qgs={178592},qis={187531}})}),
+q(64599,{crs={175559},lvl=60,qgs={178592},qis={187531}})}),
 h(-63,{
 s(145931,186371,{f=7,loc=43,lvl=60,modID=6}),
 s(145895,186362,{f=5,loc=43,lvl=60,modID=6}),
@@ -49479,7 +49490,8 @@ ach(15494,{
 crit(53256,{achID=15491,id=10})})}})}}),
 d(14,{
 h(-45,{
-q(65764,{lvl=60,qgs={184601},qis={190967}})}),
+q(65764,{lvl=60,qgs={184601},qis={190967},g={
+o(375901)}})}),
 h(-63,{
 s(168905,190629,{f=6,loc=47,lvl=60,modID=3}),
 s(168909,190630,{f=4,loc=41,lvl=60,modID=3}),
@@ -49786,7 +49798,8 @@ i(189982,{b=1,lvl=50}),
 crit(53600,{achID=15682,awp=90205,rwp=100002,u=2})}})}}),
 d(15,{
 h(-45,{
-q(65763,{lvl=60,qgs={184601},qis={190966}})}),
+q(65763,{lvl=60,qgs={184601},qis={190966},g={
+o(375901)}})}),
 h(-63,{
 s(168907,190629,{f=6,loc=47,lvl=60,modID=5}),
 s(168911,190630,{f=4,loc=41,lvl=60,modID=5}),
@@ -50073,7 +50086,8 @@ s(166403,188939,{b=1,c={1},f=7,loc=47,lvl=60,modID=5}),
 s(166419,188943,{b=1,c={1},f=7,loc=43,lvl=60,modID=5})}})}})}),
 d(16,{
 h(-45,{
-q(65762,{lvl=60,qgs={184601,188683},qis={190959}})}),
+q(65762,{lvl=60,qgs={184601,188683},qis={190959},g={
+o(375901)}})}),
 h(-63,{
 s(168908,190629,{f=6,loc=47,lvl=60,modID=6}),
 s(168912,190630,{f=4,loc=41,lvl=60,modID=6}),
@@ -50661,7 +50675,7 @@ inst(1184,{coords={
 [1565]={{35.6,54.2}}},maps={1669},savedInstanceID=2290,g={
 h(-45,{
 q(62371,{coords={
-[1565]={{48.3,50.5}}},lvl=50,qgs={168032},sourceQuests={60905},g={
+[1565]={{48.3,50.5}}},crs={164517},lvl=50,qgs={168032},sourceQuests={60905},g={
 s(115676,184518,{b=1,f=5,loc=47,lvl=48}),
 s(115675,184517,{b=1,f=6,loc=47,lvl=48}),
 s(115674,184516,{b=1,f=4,loc=47,lvl=48}),
@@ -50745,11 +50759,12 @@ inst(1183,{coords={
 [1536]={{59.3,64.8}}},maps={1674,1697},savedInstanceID=2289,g={
 h(-45,{
 q(59520,{coords={
-[1536]={{59.4,72.9}}},lvl=10,qgs={165052},qis={176057,183724},sourceQuests={59223},g={
+[1536]={{59.4,72.9}}},crs={164267},lvl=10,qgs={165052},qis={176057,183724},sourceQuests={59223},g={
 s(109176,175533,{b=1,f=4,loc=41,lvl=48}),
 s(109175,175532,{b=1,f=7,loc=41,lvl=48}),
 s(109174,175531,{b=1,f=5,loc=41,lvl=48}),
-s(109177,175534,{b=1,f=6,loc=41,lvl=48})}})}),
+s(109177,175534,{b=1,f=6,loc=41,lvl=48}),
+o(354987)}})}),
 d(101,{difficulties={1,2,23},g={
 e(2419,{npcID=164255,g={
 cd(65,{b=1,c={6},itemID=181786,spellID=341427}),
@@ -51032,21 +51047,21 @@ q(63976,{awp=90100,coords={
 q(63977,{awp=90100,coords={
 [1672]={{57.1,31.1}}},lvl=60,qgs={178908},sourceQuests={63976}}),
 q(63979,{awp=90100,coords={
-[1672]={{57.1,31.1}}},lvl=60,qgs={178908},qis={186182},sourceQuests={63976}}),
+[1672]={{57.1,31.1}}},crs={178997},lvl=60,qgs={178908},qis={186182},sourceQuests={63976}}),
 q(63980,{awp=90100,coords={
 [1672]={{57.1,31.1}}},lvl=60,qgs={178908},sourceQuests={63977,63979}}),
 q(63982,{awp=90100,coords={
 [1525]={{51.4,82.7}}},lvl=60,qgs={160090},sourceQuests={63980}}),
 q(63983,{awp=90100,coords={
-[1533]={{32.5,32.4}}},lvl=60,qgs={158890},sourceQuests={63982}}),
+[1533]={{32.5,32.4}}},crs={178942},lvl=60,qgs={158890},sourceQuests={63982}}),
 q(63984,{awp=90100,coords={
 [1533]={{32.5,32.4}}},lvl=60,qgs={158890},sourceQuests={63983},g={
 i(186696)}}),
 q(63985,{awp=90100,coords={
 [1670]={{29.6,66.1}}},lvl=60,qgs={178792},sourceQuests={63984}}),
 q(63986,{awp=90100,coords={
-[2016]={{86.7,48.3}}},lvl=60,qgs={178908},sourceQuests={63985}}),
-q(64607,{awp=90100,cost={{"i",185954,1}},description="Requires |cFFFFFFFFPassably-Forged Credentials|r to be equipped to be able to accept the quest.",lvl=60,qgs={180750},sourceQuests={63985},g={
+[2016]={{86.7,48.3}}},crs={177269},lvl=60,qgs={178908},sourceQuests={63985}}),
+q(64607,{awp=90100,cost={{"i",185954,1}},crs={180322},description="Requires |cFFFFFFFFPassably-Forged Credentials|r to be equipped to be able to accept the quest.",lvl=60,qgs={180750},sourceQuests={63985},g={
 i(187552,{b=1,f=51,lvl=60,spellID=352115})}}),
 q(64571,{lvl=60,u=1})}),
 h(-58,{description="All the vendors with the name Vendor in them can be found just inside the entrance to the dungeon.",g={
@@ -51332,7 +51347,7 @@ inst(1187,{coords={
 [1536]={{53.1,53}}},maps={1683,1684,1685,1686,1687},savedInstanceID=2293,g={
 h(-45,{
 q(58095,{coords={
-[1536]={{54,50.8}}},lvl=60,qgs={159689}})}),
+[1536]={{54,50.8}}},crs={162309,162317,162329,165946},lvl=60,qgs={159689}})}),
 d(101,{difficulties={1,2,23},g={
 e(2397,{crs={164451,164461,164463},g={
 rfl(117,{b=1,c={4},itemID=183332,spellID=342040}),
@@ -51864,7 +51879,7 @@ crit(55704,{achID=16355,id=8})}),
 crit(64936,{achID=19564,awp=100206,rwp=110002,u=2})}})}}),
 d(14,{
 h(-45,{
-q(71018,{lvl=70,qgs={193460},g={
+q(71018,{crs={190245},lvl=70,qgs={193460},qis={200225},g={
 i(200225)}})}),
 h(-63,{
 s(184058,202004,{f=5,loc=42,lvl=70,modID=3}),
@@ -52142,7 +52157,7 @@ d(15,{
 h(-19,{crs={181378,184972,187767,187768,187771,187772,187967,189492,189813,190245,190496,193909},g={
 i(200686,{b=1,spellID=391682})}}),
 h(-45,{
-q(71019,{lvl=70,qgs={193460},g={
+q(71019,{crs={190245},lvl=70,qgs={193460},qis={200226},g={
 i(200226)}})}),
 h(-63,{
 s(184059,202004,{f=5,loc=42,lvl=70,modID=5}),
@@ -52390,7 +52405,7 @@ d(16,{
 h(-19,{crs={181378,184972,187767,187768,187771,187772,187967,189492,189813,190245,190496,193909},g={
 i(190455,{b=1,spellID=391609})}}),
 h(-45,{
-q(71020,{lvl=70,qgs={193460},g={
+q(71020,{crs={190245},lvl=70,qgs={193460},qis={200227},g={
 i(200227)}})}),
 h(-63,{
 s(184060,202004,{f=5,loc=42,lvl=70,modID=6}),
@@ -52686,9 +52701,11 @@ i(205257,{b=1,description="May drop from open world content. World Bosses drop 1
 h(-45,{c={13},races={52,70},g={
 q(74912,{c={13},lvl=10,qss={204255},races={52,70}}),
 q(74913,{c={13},coords={
-[2112]={{60.8,39.2}}},lvl=10,qgs={187669},races={52,70},sourceQuests={74912}}),
+[2112]={{60.8,39.2}}},lvl=10,qgs={187669},races={52,70},sourceQuests={74912},g={
+n(202729,{coords={
+[2133]={{63.4,74.4}}}})}}),
 q(74923,{c={13},coords={
-[2112]={{60.8,39.2}}},cost={{"i",204832,1},{"i",204856,1},{"i",204854,1}},lvl=10,qgs={187669},races={52,70},sourceQuests={74913},g={
+[2112]={{60.8,39.2}}},cost={{"i",204856,1},{"i",204854,1},{"i",204832,1}},lvl=10,qgs={187669},qis={204274},races={52,70},sourceQuests={74913},g={
 i(204274,{b=1,c={13},lvl=70,races={52,70},spellID=409218,g={
 i(206163,{b=1,c={13},races={52,70}})}})}}),
 q(76158,{c={13},lvl=70,qis={206164,206165,206166},qss={206163},races={52,70},rwp=100207,sourceQuests={74913},u=2,g={
@@ -53086,7 +53103,7 @@ crit(59812,{achID=18251,id=9})}),
 crit(64965,{achID=19567,awp=100206,rwp=110002,u=2})}})}}),
 d(14,{
 h(-45,{
-q(76083,{lvl=70,qgs={201574},g={
+q(76083,{crs={201668},lvl=70,qgs={201574},qis={205994},g={
 i(205994)}})}),
 h(-63,{
 i(204076,{b=1,modID=3,rwp=100200,spellID=403313,u=2}),
@@ -53379,7 +53396,7 @@ crit(59581,{achID=18161}),
 crit(64974,{achID=19568,awp=100206,rwp=110002,u=2})}})}}),
 d(15,{
 h(-45,{
-q(76085,{lvl=70,qgs={201574},g={
+q(76085,{crs={201668},lvl=70,qgs={201574},qis={205996},g={
 i(205996)}})}),
 h(-63,{
 i(204077,{b=1,modID=5,rwp=100200,spellID=403315,u=2}),
@@ -53643,7 +53660,7 @@ s(186325,202438,{b=1,c={1},f=3,lvl=70,modID=5}),
 s(186286,202439,{b=1,c={1},f=7,loc=43,lvl=70,modID=5})}})}})}),
 d(16,{
 h(-45,{
-q(76086,{lvl=70,qgs={201574},g={
+q(76086,{crs={201668},lvl=70,qgs={201574},qis={205997},g={
 i(205997)}})}),
 h(-63,{
 i(204078,{b=1,modID=6,rwp=100200,spellID=403318,u=2}),
@@ -53956,9 +53973,9 @@ q(77191,{c={1,2,6},coords={
 q(77833,{c={1,2,6},coords={
 [2025]={{61.6,31.2}}},lvl=70,qgs={209601},sourceQuests={77191}}),
 q(77835,{c={1,2,6},coords={
-[2025]={{61.6,31.2}}},lvl=70,qgs={209601},sourceQuests={77191}}),
+[2025]={{61.6,31.2}}},lvl=70,qgs={209601},qis={208781},sourceQuests={77191}}),
 q(77791,{c={1,2,6},coords={
-[2025]={{61.6,31.2}}},lvl=70,qgs={209601},sourceQuests={77191}}),
+[2025]={{61.6,31.2}}},lvl=70,qgs={209601},qis={208781},sourceQuests={77191}}),
 q(78155,{c={1,2,6},coords={
 [2023]={{62.4,18.6}}},lvl=70,qgs={194837},qis={208581,210001,210002},sourceQuests={77833},g={
 i(210001,{b=1})}}),
@@ -53968,20 +53985,20 @@ i(209352,{b=1})}}),
 q(77886,{c={1,2,6},coords={
 [2023]={{82.4,50.6}}},lvl=70,qgs={194842},qis={208593,210009,210199},sourceQuests={77791},g={
 i(210009,{b=1})}}),
-q(77838,{description="Appears that ANY class can be given this quest by another player with the Tattered Dreamleaf.",lvl=70,providers={{"i",210199}},qis={208576,208587,208588,208846},qss={211927},sourceQuests={77791,77833,77835},sqreq=1,g={
+q(77838,{description="Appears that ANY class can be given this quest by another player with the Tattered Dreamleaf.",lvl=70,providers={{"i",210199}},qis={208576,208587,208588,208781,208846},qss={211927},sourceQuests={77791,77833,77835},sqreq=1,g={
 i(208846,{b=1,lvl=70,spellID=425023})}}),
 q(78156,{c={1,2,6},coords={
-[2023]={{62.4,18.6}}},lvl=70,qgs={194837},sourceQuests={78155},g={
+[2023]={{62.4,18.6}}},lvl=70,qgs={194837},qis={210003,210011},sourceQuests={78155},g={
 i(210003,{b=1,c={1,2,6},cost={{"i",200113,200},{"i",210001,1},{"i",190324,50},{"i",190321,150},{"i",190316,100}}}),
 i(210011,{b=1,c={1,2,6},spellID=422328,g={
 r(422338,{c={1,2,6},learnedAt=100,requireSkill=333,skillID=2825,u=5})}})}}),
 q(78153,{c={1,2,6},coords={
-[2024]={{40.2,64.4}}},lvl=70,qgs={194840},sourceQuests={78003},g={
+[2024]={{40.2,64.4}}},lvl=70,qgs={194840},qis={209349,209998},sourceQuests={78003},g={
 i(209998,{b=1,c={1,2,6},cost={{"i",204464,10},{"i",194862,50},{"i",209352,1},{"i",194754,250}}}),
 i(209349,{b=1,c={1,2,6},spellID=422327,g={
 r(422337,{c={1,2,6},learnedAt=100,requireSkill=773,skillID=2828,u=5})}})}}),
 q(78159,{c={1,2,6},coords={
-[2023]={{82.4,50.6}}},lvl=70,qgs={194842},sourceQuests={77886},g={
+[2023]={{82.4,50.6}}},lvl=70,qgs={194842},qis={209351,210010},sourceQuests={77886},g={
 i(209351,{b=1,c={1,2,6},cost={{"i",204460,400},{"i",210009,1},{"i",205413,3},{"i",193229,50},{"i",208212,5}}}),
 i(210010,{b=1,c={1,2,6},spellID=422326,g={
 r(422330,{c={1,2,6},learnedAt=100,requireSkill=165,skillID=2830,u=5})}})}}),
@@ -53994,7 +54011,7 @@ q(78154,{c={1,2,6},coords={
 i(211397,{b=1,c={1,2,6},spellID=429136,g={
 i(208592,{b=1,c={1,2,6}})}})}}),
 q(78655,{c={1,2,6},coords={
-[2023]={{82.4,50.6}}},cost={{"i",204460,100},{"i",208212,1},{"i",190329,5}},isDaily=1,lvl=70,qgs={194842},qis={210918},sourceQuests={78159},g={
+[2023]={{82.4,50.6}}},cost={{"i",208212,1},{"i",190329,5},{"i",204460,100}},isDaily=1,lvl=70,qgs={194842},qis={210918},sourceQuests={78159},g={
 i(210918,{b=1,spellID=427434})}}),
 q(78160,{c={1,2,6},coords={
 [2023]={{82.4,50.6}}},lvl=70,qgs={194842},qis={210012,210207},sourceQuests={78159},g={
@@ -54003,7 +54020,7 @@ i(208577,{c={1,2,6}})}})}}),
 q(77192,{c={1,2,6},coords={
 [2025]={{61.6,31.2}}},lvl=10,qgs={206107},sourceQuests={77191}}),
 q(77193,{c={1,2,6},coords={
-[2022]={{24.6,60.6}}},lvl=10,qgs={208421},sourceQuests={77192},g={
+[2022]={{24.6,60.6}}},lvl=10,qgs={208421},qis={207729},sourceQuests={77192},g={
 s(188000,206448,{b=1,c={1,2,6},f=22,lvl=70,spellID=417131}),
 ach(19450,{c={1,2,6}})}})})}}),
 h(-12,{
@@ -54040,12 +54057,12 @@ h(-19,{crs={200926,200927,204931,206172,206689,208363,208365,208367,208445,20847
 i(210780,{b=1,spellID=427075})}}),
 h(-45,{
 q(78355,{lvl=10,qss={210430}}),
-q(78421,{lvl=10,qgs={210039},qis={210470,210472,210473,210474,210475},sourceQuests={78355}}),
-q(78429,{lvl=10,qgs={210039},sourceQuests={78421},g={
+q(78421,{crs={200926,200927,204931,206172,208367,208445,208478,209090,209333,213859},lvl=10,qgs={210039},qis={210470,210472,210473,210474,210475},sourceQuests={78355}}),
+q(78429,{lvl=10,qgs={210039},qis={210498},sourceQuests={78421},g={
 i(210498,{b=1,spellID=425996,g={
 i(210494,{b=1,lvl=70,spellID=426327})}}),
 i(210494,{b=1,lvl=70,spellID=426327})}}),
-q(78473,{description="This quest allows a player to recover their Incandescent Essence if it was deleted.",lvl=10,qgs={210039},repeatable=1,sourceQuests={78429},g={
+q(78473,{description="This quest allows a player to recover their Incandescent Essence if it was deleted.",lvl=10,qgs={210039},qis={210498},repeatable=1,sourceQuests={78429},g={
 i(210494,{b=1,lvl=70,spellID=426327})}})}),
 e(2564,{npcID=209333,g={
 r(420740,{itemID=210170,requireSkill=755,skillID=2829}),
@@ -54439,7 +54456,7 @@ d(14,{
 h(-19,{crs={200926,200927,204931,206172,206689,208363,208365,208367,208445,208478,208956,209090,209333,210601},g={
 cu(2707,{rwp=100206,u=2})}}),
 h(-45,{
-q(78600,{lvl=70,qgs={210016},qis={210791}})}),
+q(78600,{crs={200927},lvl=70,qgs={210016},qis={210791}})}),
 h(-63,{
 i(208442,{f=52,lvl=70,modID=3}),
 s(189737,208427,{f=7,loc=47,lvl=70,modID=3}),
@@ -54756,7 +54773,7 @@ d(15,{
 h(-19,{crs={200926,200927,204931,206172,206689,208363,208365,208367,208445,208478,208956,209090,209333,210601},g={
 cu(2708,{rwp=100206,u=2})}}),
 h(-45,{
-q(78601,{lvl=70,qgs={210016},qis={210792}})}),
+q(78601,{crs={200927},lvl=70,qgs={210016},qis={210792}})}),
 h(-63,{
 i(208442,{f=52,lvl=70,modID=5}),
 s(193306,208427,{f=7,loc=47,lvl=70,modID=5}),
@@ -55040,7 +55057,7 @@ d(16,{
 h(-19,{crs={200926,200927,204931,206172,206689,208363,208365,208367,208445,208478,208956,209090,209333,210601},g={
 cu(2709,{rwp=100206,u=2})}}),
 h(-45,{
-q(78602,{lvl=70,qgs={210016},qis={210793}})}),
+q(78602,{crs={200927},lvl=70,qgs={210016},qis={210793}})}),
 h(-63,{
 i(208442,{f=52,lvl=70,modID=6}),
 s(193307,208427,{f=7,loc=47,lvl=70,modID=6}),
@@ -55931,7 +55948,7 @@ ach(16762,{providers={{"s",397054}},g={
 toy(200631,{b=1})}})}),
 h(-45,{
 q(66211,{coords={
-[2024]={{13.2,49.6}}},lvl=30,qgs={186480},sourceQuests={65849},g={
+[2024]={{13.2,49.6}}},crs={186121},lvl=30,qgs={186480},sourceQuests={65849},g={
 s(180792,193661,{b=1,f=5,loc=44,lvl=58}),
 i(193671,{b=1,f=52,lvl=58}),
 i(193666,{b=1,f=51,lvl=58})}})}),
@@ -55994,12 +56011,36 @@ h(-45,{
 q(76140,{coords={
 [2112]={{60.8,38.9}}},lvl=70,qgs={187669},rwp=110000,u=2}),
 q(76141,{coords={
-[2025]={{52.3,39.5}}},lvl=10,qgs={205706},sourceQuests={76140}}),
+[2025]={{52.3,39.5}}},lvl=10,qgs={205706},sourceQuests={76140},g={
+o(402971,{coords={
+[2025]={{57.9,86}}}}),
+o(403853,{coords={
+[2025]={{56.4,83.2}}}}),
+o(403854,{coords={
+[2025]={{59.4,78.9}}}})}}),
 q(76142,{coords={
 [2025]={{52.3,39.5}}},lvl=10,qgs={205706},qis={206269,206586},sourceQuests={76140}}),
 q(76431),
 q(76143,{coords={
-[2025]={{61.4,79.7}}},lvl=10,qgs={205707},qis={206369},sourceQuests={76141,76142}}),
+[2025]={{61.4,79.7}}},lvl=10,qgs={205707},qis={206369},sourceQuests={76141,76142},g={
+n(205716,{coords={
+[2025]={{56,83.6},{56.4,79.6},{57.4,78},{57.4,84}}}}),
+n(206049,{coords={
+[2025]={{56,83.6},{56.4,79.6},{57.4,78},{57.4,84}}}}),
+n(206050,{coords={
+[2025]={{56,83.6},{56.4,79.6},{57.4,78},{57.4,84}}}}),
+n(206051,{coords={
+[2025]={{56,83.6},{56.4,79.6},{57.4,78},{57.4,84}}}}),
+n(206052,{coords={
+[2025]={{59.8,79.4}}}}),
+n(206053,{coords={
+[2025]={{58.2,86}}}}),
+n(206054,{coords={
+[2025]={{56.6,81.6}}}}),
+n(206055,{coords={
+[2025]={{59.4,78}}}}),
+n(206056,{coords={
+[2025]={{59.2,81.6}}}})}}),
 q(76144,{coords={
 [2025]={{61.4,79.7}}},lvl=10,qgs={205707},sourceQuests={76143}}),
 q(76145,{coords={
@@ -56008,7 +56049,7 @@ q(76146,{coords={
 [2025]={{62.2,83.2}}},lvl=10,qgs={205710},sourceQuests={76145},g={
 i(208417),
 toy(208415,{b=1})}}),
-q(76147,{lvl=10,qss={206145},g={
+q(76147,{crs={199000},lvl=10,qis={206145},qss={206145},g={
 i(208390,{b=1})}})}),
 d(104,{difficulties={2,23},g={
 h(-19,{
@@ -56662,15 +56703,12 @@ inst(1199,{coords={
 [2022]={{25.5,56.9}}},maps={2080,2081},savedInstanceID=2519,g={
 h(-45,{
 q(72135,{coords={
-[2022]={{25.1,56.2}}},lvl=10,qgs={193456,205781},g={
+[2022]={{25.1,56.2}}},crs={189227,189235,189266,189340,189901,189905,192786,192787,192788,193293},lvl=10,qgs={193456,205781},qis={201263,201264,201266},g={
 s(180880,193776,{b=1,f=5,loc=42,lvl=58}),
 s(180881,193777,{b=1,f=6,loc=40,lvl=58}),
 s(180891,193787,{b=1,f=3,lvl=58}),
 s(180890,193788,{b=1,f=4,loc=41,lvl=58}),
-s(180892,193789,{b=1,f=7,loc=46,lvl=58}),
-i(201263),
-i(201264),
-i(201266)}})}),
+s(180892,193789,{b=1,f=7,loc=46,lvl=58})}})}),
 h(-56,{
 o(384317,{
 r(382324,{itemID=199229,requireSkill=202,skillID=2827})})}),
@@ -56731,7 +56769,7 @@ inst(1202,{coords={
 [2022]={{60.1,75.7}}},InRetailSeason={104,23},maps={2094,2095},savedInstanceID=2521,g={
 h(-45,{
 q(66119,{coords={
-[2022]={{60,76}}},lvl=10,qgs={187145},sourceQuests={66118}})}),
+[2022]={{60,76}}},crs={190484,190485},lvl=10,qgs={187145},sourceQuests={66118}})}),
 d(101,{difficulties={1,2,23},g={
 e(2488,{npcID=188252,g={
 s(180866,193761,{b=1,f=28,lvl=58}),
@@ -56855,22 +56893,26 @@ fp(2849,{crs={199619}}),
 fp(2848,{crs={199616}})}),
 h(-45,{
 q(66690,{coords={
-[2023]={{41.6,56.7}}},lvl=20,qgs={190164},sourceQuests={66834,70374},g={
-i(193483),
+[2023]={{41.6,56.7}}},crs={186151},lvl=20,qgs={190164},qis={193483},sourceQuests={66834,70374},g={
 i(200251,{b=1,f=51,lvl=58}),
-crit(55235,{achID=16405,id=5})}}),
+crit(55235,{achID=16405,id=5}),
+o(381966)}}),
 q(66658,{coords={
-[2023]={{31.4,71}}},lvl=20,qgs={193985},sourceQuests={66657},g={
-i(200100),
-i(200115),
+[2023]={{31.4,71}}},lvl=20,qgs={193985},qis={200100,200115},sourceQuests={66657},g={
 s(181330,197891,{b=1,f=5,loc=40,lvl=58}),
 s(181328,197889,{b=1,f=4,loc=40,lvl=58}),
 s(181336,197897,{b=1,f=6,loc=40,lvl=58}),
 s(181338,197899,{b=1,f=7,loc=40,lvl=58}),
 mm(197359,{b=1,questID=69560}),
-crit(55236,{achID=16405,id=6})}}),
+crit(55236,{achID=16405,id=6}),
+o(377537,{coords={
+[2023]={{39.7,59}}}}),
+o(377538,{coords={
+[2023]={{40,58.4}}}}),
+o(381966),
+o(385357)}}),
 q(66339,{coords={
-[2023]={{22.3,51}}},lvl=20,qgs={188601},sourceQuests={66783},g={
+[2023]={{22.3,51}}},crs={186151},lvl=20,qgs={188601},sourceQuests={66783},g={
 i(197666,{b=1,f=52,lvl=58}),
 i(197665,{b=1,f=52,lvl=58})}})}),
 d(101,{difficulties={1,2,23},g={
@@ -61222,7 +61264,7 @@ inst(1272,{coords={
 h(-45,{
 q(83099,{coords={
 [2248]={{75.6,43.5}},
-[2335]={{50,50}}},lvl=80,qgs={216088,226409}})}),
+[2335]={{50,50}}},crs={214661},lvl=80,qgs={216088,226409}})}),
 d(101,{difficulties={1,2,23},g={
 e(2586,{npcID=210271,g={
 s(218994,221053,{b=1,f=5,loc=43,lvl=68}),
@@ -61327,11 +61369,11 @@ inst(1210,{coords={
 [2214]={{55.4,21.6}}},maps={2303},savedInstanceID=2651,g={
 h(-45,{
 q(83154,{coords={
-[2214]={{42.3,30.3}}},lvl=80,qgs={225555},g={
-i(224775),
-i(224778),
-i(224774),
-i(224773)}})}),
+[2214]={{42.3,30.3}}},lvl=80,qgs={225555},qis={224773,224774,224775,224778},g={
+o(452634),
+o(452635),
+o(452637),
+o(452642)}})}),
 d(101,{difficulties={1,2,23},g={
 e(2569,{npcID=210153,g={
 s(219045,221097,{b=1,f=1,lvl=68}),
@@ -61602,7 +61644,8 @@ inst(1269,{coords={
 [2214]={{42.6,8.5}}},maps={2341},savedInstanceID=2652,g={
 h(-45,{
 q(83108,{coords={
-[2214]={{43.1,31.6}}},lvl=73,qgs={225533},sourceQuests={79354}})}),
+[2214]={{43.1,31.6}}},lvl=73,qgs={225533},sourceQuests={79354},g={
+o(452513)}})}),
 d(101,{difficulties={1,2,23},g={
 e(2572,{npcID=210108,g={
 s(219017,221074,{b=1,f=31,lvl=68}),
@@ -62573,8 +62616,7 @@ d(14,{
 h(-19,{crs={240432,240434,240435,244761,250587,250588,250589,250892,254109},g={
 cu(3343,{rwp=120100,u=2})}}),
 h(-45,{
-q(94475,{lvl=90,qgs={241076},g={
-i(265014)}})}),
+q(94475,{crs={240431},lvl=90,qgs={241076},qis={265014}})}),
 h(-63,{
 s(302130,260376,{b=1,f=7,loc=42,lvl=90,modID=3}),
 s(302134,260377,{b=1,f=7,loc=47,lvl=90,modID=3}),
@@ -62753,8 +62795,7 @@ d(15,{
 h(-19,{crs={240432,240434,240435,244761,250587,250588,250589,250892,254109},g={
 cu(3345,{rwp=120100,u=2})}}),
 h(-45,{
-q(94476,{lvl=90,qgs={241076},g={
-i(265015)}})}),
+q(94476,{crs={240431},lvl=90,qgs={241076},qis={265015}})}),
 h(-63,{
 s(302132,260376,{b=1,f=7,loc=42,lvl=90,modID=5}),
 s(302136,260377,{b=1,f=7,loc=47,lvl=90,modID=5}),
@@ -62918,8 +62959,7 @@ d(16,{
 h(-19,{crs={240432,240434,240435,244761,250587,250588,250589,250892,254109},g={
 cu(3347,{rwp=120100,u=2})}}),
 h(-45,{
-q(94477,{lvl=90,qgs={241076},g={
-i(265016)}})}),
+q(94477,{crs={240431},lvl=90,qgs={241076},qis={265016}})}),
 h(-63,{
 s(302133,260376,{b=1,f=7,loc=42,lvl=90,modID=6}),
 s(302137,260377,{b=1,f=7,loc=47,lvl=90,modID=6}),
@@ -63811,7 +63851,7 @@ d(14,{
 h(-19,{crs={257347,257361,257368,258557,258558,259181,259447,259854,259927,261835,261843,261848,268956},g={
 cu(3444,{rwp=120200})}}),
 h(-45,{
-q(98226,{qgs={262667},qis={280007}})}),
+q(98226,{crs={259854},qgs={262667},qis={280007}})}),
 h(-63,{
 i(271638,{f=51,modID=3,up=5}),
 s(306626,271441,{f=6,loc=40,modID=3,up=5}),
@@ -64017,7 +64057,7 @@ d(15,{
 h(-19,{crs={257347,257361,257368,258557,258558,259181,259447,259854,259927,261835,261843,261848,268956},g={
 cu(3445,{rwp=120200})}}),
 h(-45,{
-q(98228,{qgs={262667},qis={280089}})}),
+q(98228,{crs={259854},qgs={262667},qis={280089}})}),
 h(-63,{
 i(271638,{f=51,modID=5,up=6}),
 s(306628,271441,{f=6,loc=40,modID=5,up=6}),
@@ -64204,7 +64244,7 @@ d(16,{
 h(-19,{crs={257347,257361,257368,258557,258558,259181,259447,259854,259927,261835,261843,261848,268956},g={
 cu(3446,{rwp=120200})}}),
 h(-45,{
-q(98229,{qgs={262667},qis={280090}})}),
+q(98229,{crs={259854},qgs={262667},qis={280090}})}),
 h(-63,{
 i(271638,{f=51,modID=6}),
 s(306629,271441,{f=6,loc=40,modID=6}),
@@ -64771,7 +64811,7 @@ inst(1315,{coords={
 [2437]={{44,39.6}}},maps={2501},g={
 h(-45,{
 q(93575,{coords={
-[2437]={{44.1,34.5}}},lvl=83,qgs={244521},sourceQuests={92084}})}),
+[2437]={{44.1,34.5}}},crs={248595,248605},lvl=83,qgs={244521},sourceQuests={92084}})}),
 d(101,{difficulties={1,2,23},g={
 e(2810,{crs={247570,247572},g={
 s(298172,251174,{b=1,f=32,lvl=78}),
@@ -65032,7 +65072,7 @@ inst(1299,{coords={
 [2395]={{35.5,78.8}}},maps={2492,2493,2494,2496,2497,2498,2499},g={
 h(-45,{
 q(93850,{coords={
-[2395]={{35.5,79.1}}},lvl=80,qgs={256875},sourceQuests={86745}})}),
+[2395]={{35.5,79.1}}},crs={231636},lvl=80,qgs={256875},sourceQuests={86745}})}),
 d(101,{difficulties={1,2,23},g={
 e(2655,{npcID=231606,g={
 s(298085,251079,{b=1,f=6,loc=43,lvl=78}),

@@ -27,10 +27,11 @@ s(143212,32868,{b=1,f=6,loc=41,q=2})}}),
 q(11020,{coords={
 [1948]={{65.9,86.4}}},isDaily=1,maxReputation={1015,42000},qgs={23141},sourceQuests={11019},g={
 qo(1,{coords={
-[1948]={{72.8,81.8}}},cost={{"i",32502,12}},crs={22252},providers={{"i",32503}}}),
+[1948]={{72.8,81.8}}},crs={22252},providers={{"i",32502},{"i",32503}}}),
 i(32502,{crs={21305,21408,21462,21864,21878,21879,21901,23020},q=1})}}),
 q(11050,{coords={
-[1948]={{65.9,86.4}}},cost={{"i",32506,1}},maxReputation={1015,42000},qgs={23141},repeatable=1,sourceQuests={11049}}),
+[1948]={{65.9,86.4}}},maxReputation={1015,42000},qgs={23141},repeatable=1,sourceQuests={11049},g={
+qo(1,{cost={{"i",32506,1}}})}}),
 q(11012,{coords={
 [1948]={{59.3,58.7}}},qgs={22113},sourceQuests={10870}}),
 q(11107,{coords={
@@ -73,7 +74,7 @@ q(11092,{coords={
 [1948]={{66,86.4}}},minReputation={1015,21000},qgs={23140},sourceQuests={11084},g={
 i(32864,{b=1,f=53,minReputation={1015,21000},q=3})}}),
 q(11013,{coords={
-[1948]={{59.3,58.7}}},qgs={22113},sourceQuests={11012}}),
+[1948]={{59.3,58.7}}},qgs={22113},qis={32469},sourceQuests={11012}}),
 q(11109,{coords={
 [1955]={{67.8,17.2}}},minReputation={1015,42000},qgs={23462},sourceQuests={11107},g={
 mnt(41515,{b=1,itemID=32859,lvl=70,q=4})}}),
@@ -86,9 +87,12 @@ q(11108,{coords={
 q(11110,{coords={
 [1955]={{67.8,18}}},minReputation={1015,42000},qgs={23464},sourceQuests={11107},g={
 mnt(41516,{b=1,itemID=32860,lvl=70,q=4})}}),
-q(11018,{cost={{"i",32464,40}},isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=186,sourceQuests={11014}}),
-q(11017,{cost={{"i",32468,40}},isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=182,sourceQuests={11014}}),
-q(11016,{cost={{"i",32470,35}},isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=393,sourceQuests={11014}}),
+q(11018,{isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=186,sourceQuests={11014},g={
+qo(1,{cost={{"i",32464,40}},requireSkill=186})}}),
+q(11017,{isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=182,sourceQuests={11014},g={
+qo(1,{cost={{"i",32468,40}},requireSkill=182})}}),
+q(11016,{isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=393,sourceQuests={11014},g={
+qo(1,{cost={{"i",32470,35}},requireSkill=393})}}),
 q(11015,{isDaily=1,maxReputation={1015,42000},qgs={23140},sourceQuests={11014},g={
 qo(1,{cost={{"i",32427,30}}})}}),
 q(11111,{coords={
@@ -126,9 +130,9 @@ q(11055,{coords={
 [1948]={{66.8,86}}},isDaily=1,maxReputation={1015,42000},qgs={23291},sourceQuests={11054},g={
 qo(1,{providers={{"n",23311}}})}}),
 q(11101,{coords={
-[1948]={{62.4,29.4}}},isDaily=1,maxReputation={1015,42000},minReputation={932,0},qgs={23452},sourceQuests={11100}}),
+[1948]={{62.4,29.4}}},isDaily=1,maxReputation={1015,42000},minReputation={932,0},qgs={23452},qis={32853},sourceQuests={11100}}),
 q(11097,{coords={
-[1948]={{56.6,58.6}}},isDaily=1,maxReputation={1015,42000},minReputation={934,0},qgs={23434},sourceQuests={11095}}),
+[1948]={{56.6,58.6}}},isDaily=1,maxReputation={1015,42000},minReputation={934,0},qgs={23434},qis={32843},sourceQuests={11095}}),
 q(11081,{description="The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",minReputation={1015,3000},qss={32726}}),
 q(11049,{coords={
 [1948]={{65.9,86.4}}},qgs={23141},sourceQuests={11019},g={

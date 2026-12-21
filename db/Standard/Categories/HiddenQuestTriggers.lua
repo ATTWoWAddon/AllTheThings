@@ -4423,7 +4423,7 @@ hqt(62983,{customCollect={"SL_COV_NEC"}}),
 hqt(57622,{customCollect={"SL_COV_NEC"}}),
 hqt(62752,{customCollect={"SL_COV_NEC"}}),
 hqt(57615,{customCollect={"SL_COV_NEC"},repeatable=1}),
-hqt(58434,{customCollect={"SL_COV_NEC"},qis={178554}}),
+hqt(58434,{customCollect={"SL_COV_NEC"}}),
 hqt(60783,{customCollect={"SL_COV_NEC"}}),
 hqt(61516,{customCollect={"SL_COV_NEC"}}),
 hqt(63453,{customCollect={"SL_COV_NEC"}}),
@@ -5284,7 +5284,7 @@ hqt(77217,{repeatable=1}),
 hqt(77218,{repeatable=1}),
 hqt(77210,{repeatable=1})}}),
 h(-45,{awp=100200,g={
-hqt(77413,{qis={208181},repeatable=1}),
+hqt(77413,{repeatable=1}),
 hqt(77572),
 hqt(77887),
 hqt(78904),
@@ -7787,7 +7787,7 @@ h(-557,{awp=120100,e=7,g={
 hqt(94053,{e=7}),
 hqt(94054,{e=7,isDaily=1})}}),
 h(-574,{awp=120107,e=14,g={
-hqt(99782,{e=14})}}),
+hqt(99782,{an="i:287092",e=14})}}),
 h(-579,{awp=120000,e=9,g={
 h(-45,{e=9,g={
 hqt(95067,{e=9,isDaily=1})}})}}),

@@ -3110,7 +3110,7 @@ h(-45,{awp=20005,phase=17,requireSkill=197,rwp=40003,u=2,g={
 q(10831,{altQuests={10832,10833},coords={
 [111]={{66.5,69.3}}},description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={102},qgs={22208},requireSkill=197,u=2,g={
 qo(1,{coords={
-[102]={{80,65}}},cost={{"i",31525,1},{"i",31524,1}},providers={{"i",31530}},requireSkill=197,u=2}),
+[102]={{80,65}}},providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197,u=2}),
 r(26798,{requireSkill=197,u=2}),
 i(31522,{q=1,requireSkill=197,u=2,g={
 i(31524,{q=1,requireSkill=197,u=2}),
@@ -3122,7 +3122,7 @@ qo(1,{coords={
 r(26801,{requireSkill=197,u=2})}}),
 q(10832,{altQuests={10831,10833},coords={
 [111]={{66.6,68.4}}},description="Upon finishing this quest, you will become a Spellfire Tailor.",lvl=60,maps={109},qgs={22213},requireSkill=197,u=2,g={
-qo(1,{cost={{"i",31742,1}},crs={22408},providers={{"i",31741}},requireSkill=197,u=2}),
+qo(1,{crs={22408},providers={{"i",31741},{"i",31742}},requireSkill=197,u=2}),
 r(26797,{requireSkill=197,u=2})}})}})}}),
 x(3,{awp=30003,requireSkill=197}),
 x(4,{awp=40003,requireSkill=197})})}})

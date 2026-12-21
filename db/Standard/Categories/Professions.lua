@@ -7362,7 +7362,7 @@ crit(61633,{achID=18894,id=3,providers={{"i",25731}}}),
 crit(61634,{achID=18894,id=4,providers={{"i",25730}}})}})}})}}),
 x(6,{awp=60003,requireSkill=165,g={
 h(-45,{awp=60002,requireSkill=165,g={
-q(36176,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},providers={{"n",75043}},qss={114877},r=2,requireSkill=165}),
+q(36176,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qgs={75043},qss={114877},r=2,requireSkill=165}),
 q(36505,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qss={116173},r=1,requireSkill=165})}})}}),
 x(7,{awp=70003,requireSkill=165,g={
 h(-45,{requireSkill=165,g={
@@ -9265,7 +9265,7 @@ h(-12,{awp=100007,requireSkill=197,g={
 ach(17499,{requireSkill=197,rwp=100007,sourceQuests={10831,10832,10833},sqreq=1,u=2})}}),
 h(-45,{awp=20005,requireSkill=197,rwp=40003,u=2,g={
 q(10831,{altQuests={10832,10833},coords={
-[111]={{66.5,69.3}}},cost={{"i",31525,1},{"i",31524,1}},description="Upon finishing this quest, you will become a Mooncloth Tailor.",maps={102},qgs={22208},qis={31530},requireSkill=197,u=2,g={
+[111]={{66.5,69.3}}},description="Upon finishing this quest, you will become a Mooncloth Tailor.",maps={102},qgs={22208},qis={31524,31525,31530},requireSkill=197,u=2,g={
 r(26798,{requireSkill=197,u=2}),
 i(31522,{requireSkill=197,u=2,g={
 i(31524,{requireSkill=197,spellID=38614,u=2}),
@@ -9274,7 +9274,7 @@ q(10833,{altQuests={10831,10832},coords={
 [111]={{66.6,68.2}}},description="Upon finishing this quest, you will become a Shadoweave Tailor.",maps={104},qgs={22212},qis={31736},requireSkill=197,u=2,g={
 r(26801,{requireSkill=197,u=2})}}),
 q(10832,{altQuests={10831,10833},coords={
-[111]={{66.6,68.4}}},cost={{"i",31742,1}},crs={22408},description="Upon finishing this quest, you will become a Spellfire Tailor.",maps={109},qgs={22213},qis={31741},requireSkill=197,u=2,g={
+[111]={{66.6,68.4}}},crs={22408},description="Upon finishing this quest, you will become a Spellfire Tailor.",maps={109},qgs={22213},qis={31741,31742},requireSkill=197,u=2,g={
 r(26797,{requireSkill=197,u=2})}})}})}}),
 x(3,{awp=30003,requireSkill=197,g={
 ach(137,{providers={{"i",34722}},requireSkill=197}),

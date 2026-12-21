@@ -408,17 +408,17 @@ qo(1,{providers={{"i",22052},{"n",16118}},u=2}),
 qo(2,{providers={{"i",21984}},u=2})}}),
 q(8990,{c={1,4},cost={{"i",22115,1}},lvl=58,maps={33,234,239},qgs={16033},sourceQuests={8985},u=2,g={
 qo(1,{providers={{"i",22050},{"n",16097}},u=2}),
-qo(2,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}},u=2})}}),
+qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}},u=2})}}),
 q(8989,{c={2,7,11},cost={{"i",22115,1}},lvl=58,maps={33,250,251,252,253,254,255},qgs={16033},sourceQuests={8986},u=2,g={
 qo(1,{providers={{"i",22049},{"n",16080}},u=2}),
-qo(2,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}},u=2})}}),
+qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}},u=2})}}),
 q(8991,{c={5,8},cost={{"i",22115,1}},lvl=58,maps={33,317},qgs={16033},sourceQuests={8987},u=2,g={
 qo(1,{providers={{"i",22051},{"n",16101}},u=2}),
 qo(2,{providers={{"i",22051},{"n",16102}},u=2}),
-qo(3,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}},u=2})}}),
+qo(3,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}},u=2})}}),
 q(8992,{c={3,9},cost={{"i",22115,1}},lvl=58,maps={33,476},qgs={16033},sourceQuests={8988},u=2,g={
 qo(1,{providers={{"i",22052},{"n",16118}},u=2}),
-qo(2,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},providers={{"i",22048}},u=2})}}),
+qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}},u=2})}}),
 q(8961,{c={1,2,3,4,5,7,8,9,11},cost={{"i",22115,1}},lvl=58,maps={33,242,250,251,252,253,254,255,1420,1422,1423,1451},qgs={16033},sourceQuests={8960,9032},u=2,g={
 qo(1,{providers={{"i",21987}},u=2}),
 qo(2,{providers={{"i",21988}},u=2}),
@@ -555,7 +555,7 @@ qo(4,{providers={{"i",17330}},u=2}),
 ach(2496,{u=2})}}),
 q(6804,{coords={
 [1447]={{79.2,73.6}}},lvl=55,maps={1423},qgs={13278},rwp=30008,u=2,g={
-qo(1,{cost={{"i",17310,1}},crs={8519,8520,8521,8522},providers={{"i",17309}},u=2})}}),
+qo(1,{crs={8519,8520,8521,8522},providers={{"i",17309},{"i",17310}},u=2})}}),
 q(6805,{coords={
 [1447]={{79.2,73.6}}},lvl=55,maps={1451},qgs={13278},rwp=40003,u=2,g={
 qo(1,{providers={{"n",11744}},u=2}),
@@ -866,7 +866,7 @@ s(129617,18713,{b=1,c={3},f=32,lvl=60,q=4,u=2})}}),
 s(129619,18715,{b=1,c={3},description="Go back to Felwood after having completed all the quests and a chat icon will become available, allowing you to interact with one of the ancients. Speak to him and he will give you the staff.",f=28,lvl=60,q=4,sourceQuests={7634,7635,7636},u=2})}}),
 q(7508,{awp=10100,c={1,2},crs={14368},lvl=60,maps={234},qss={18513},rwp=30300,sourceQuests={7507},u=2}),
 q(7509,{awp=10100,c={1,2},lvl=60,maps={234},qgs={14368},rwp=30300,sourceQuests={7508},u=2,g={
-qo(1,{cost={{"i",18488,1}},crs={10184},description="Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",providers={{"i",18492}},u=2}),
+qo(1,{crs={10184},description="Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",providers={{"i",18488},{"i",18492}},u=2}),
 i(18488,{cost={{"i",18489,1}},description="Once the boss uses her Breath attack on your Unfired Ancient Blade, loot this item from the ground and then impale the corpse of Onyxia once you defeat her.",providers={{"o",179562}},q=1,u=2}),
 i(18489,{b=1,description="Place this in front of Onyxia's Breath attack during 'The Forging of Quel'Serrar' quest.\n\nYou may want to delay placing this item on the ground until the breath goes on cooldown during Phase 3.\n\nAs a note you can heat the blade in Phase 1 or 3. The Heated Ancient Blade has a deterioration time of 20 minutes. This is NOT a cooldown. Once the time runs out it will not change back into the Unfired Ancient Blade. It will instead disappear from your inventory and you will have to get a replacement for it by returning to DM, abandoning the quest, and reaccepting.",q=4,u=2}),
 s(201131,18348,{b=1,c={1,2},f=25,lvl=60,q=4,u=2})}}),
@@ -1437,7 +1437,7 @@ q(8240,{coords={
 i(19858,{b=1,factionID=270,q=2,repeatable=1,u=2})}}),
 q(8201,{coords={
 [1434]={{15.3,15.5}}},lvl=58,qgs={14910},qis={19883},u=2,g={
-qo(1,{cost={{"i",19881,5},{"i",19883,1}},providers={{"i",19880}},u=2}),
+qo(1,{providers={{"i",19880},{"i",19881},{"i",19883}},u=2}),
 s(130815,20216,{b=1,f=5,loc=45,q=3,u=2}),
 s(130814,20215,{b=1,f=6,loc=45,q=3,u=2}),
 s(130812,20213,{b=1,f=7,loc=45,q=3,u=2}),
@@ -2914,7 +2914,7 @@ s(121694,7003,{b=1,f=6,loc=43,q=2,u=2}),
 s(121695,7004,{b=1,f=3,q=2,u=2})}}),
 q(26884,{awp=40003,coords={
 [1439]={{38.3,43}}},lvl=20,qgs={33258},r=2,rwp=60002,g={
-qo(1,{providers={{"i",5952}}}),
+qo(1,{crs={4788,4789,4802,4803,74476},providers={{"i",5952}}}),
 i(56682,{b=1,f=52,q=3}),
 s(204733,56679,{b=1,f=20,q=3}),
 s(204735,56681,{b=1,f=27,q=3}),
@@ -2993,7 +2993,7 @@ qo(1,{coords={
 [1428]={{93.2,32.6}}},crs={9461},providers={{"i",10575}},u=2})}}),
 q(4024,{coords={
 [1428]={{95.09,31.56}}},qgs={9459},rwp=40003,sourceQuests={4022,4023},u=2,g={
-qo(1,{cost={{"i",11231,1}},crs={9016},providers={{"i",11230}},u=2}),
+qo(1,{crs={9016},providers={{"i",11230},{"i",11231}},u=2}),
 s(124689,12066,{b=1,f=3,q=3,u=2}),
 s(124690,12082,{b=1,f=5,loc=41,q=2,u=2}),
 s(124691,12083,{b=1,f=4,loc=45,q=2,u=2})}}),
@@ -3032,7 +3032,7 @@ q(4122,{coords={
 [1418]={{5.9,47.6}}},lvl=52,qgs={9080},qis={11286},r=1,rwp=40003,sourceQuests={4082},u=2}),
 q(4126,{coords={
 [1426]={{46.8,52.4}}},lvl=50,qgs={1267},r=2,rwp=40003,sourceQuests={4128},u=2,g={
-qo(1,{providers={{"i",11312}},u=2}),
+qo(1,{crs={9537,9541},providers={{"i",11312}},u=2}),
 s(124623,12000,{b=1,f=22,q=3,u=2}),
 s(124587,11964,{b=1,f=23,q=3,u=2}),
 i(12003,{f=55,q=1,u=2})}}),
@@ -3062,7 +3062,7 @@ qo(2,{providers={{"n",8893}},u=2}),
 qo(3,{providers={{"n",8895}},u=2})}}),
 q(4134,{coords={
 [1418]={{2.9,47.8}}},lvl=50,qgs={9078},r=1,rwp=40003,sourceQuests={4133},u=2,g={
-qo(1,{providers={{"i",11312}},u=2}),
+qo(1,{crs={9537,9541},providers={{"i",11312}},u=2}),
 s(124623,12000,{b=1,f=22,q=3,u=2}),
 s(124587,11964,{b=1,f=23,q=3,u=2})}}),
 q(4241,{coords={
@@ -3180,7 +3180,7 @@ qo(1,{providers={{"i",11468}},u=2}),
 i(11883,{b=1,q=1,u=2})}}),
 q(4123,{coords={
 [1428]={{65.2,23.9}}},lvl=50,qgs={9536},rwp=40003,u=2,g={
-qo(1,{providers={{"i",11309}},u=2})}}),
+qo(1,{description="This spawns after defeating Watchman Doomgrip.",providers={{"i",11309},{"o",165554}},u=2})}}),
 q(7201,{coords={
 [1418]={{2.9,47.76}}},lvl=50,qgs={9078},r=1,rwp=40003,sourceQuests={3906},u=2,g={
 qo(1,{providers={{"i",11129}},u=2}),
@@ -3190,7 +3190,7 @@ qo(1,{providers={{"i",8846}},u=2}),
 qo(2,{coords={
 [1447]={{68,17}}},crs={6146,6147,6148},providers={{"i",11405}},u=2}),
 qo(3,{coords={
-[1449]={{31,49}}},cost={{"i",11412,1}},providers={{"i",11413}},u=2}),
+[1449]={{31,49}}},providers={{"i",11412},{"i",11413}},u=2}),
 s(124585,11962,{b=1,f=4,loc=43,q=3,u=2}),
 s(124512,11866,{b=1,f=5,loc=45,q=3,u=2})}}),
 q(4004,{lvl=48,maps={1454},qgs={8929},r=1,rwp=40003,sourceQuests={4003},u=2,g={
@@ -3213,7 +3213,7 @@ q(4062,{coords={
 q(4063,{coords={
 [1418]={{25.95,44.87}}},lvl=52,qgs={2921},r=1,rwp=40003,sourceQuests={4062},u=2,g={
 qo(1,{providers={{"i",11268}},u=2}),
-qo(2,{providers={{"i",11269}},u=2}),
+qo(2,{crs={8905,8906,8907,8908},providers={{"i",11269}},u=2}),
 s(124700,12110,{b=1,f=3,q=3,u=2}),
 s(124699,12109,{b=1,f=4,loc=41,q=3,u=2}),
 s(124701,12111,{b=1,f=7,loc=44,q=3,u=2}),
@@ -3516,8 +3516,6 @@ i(11938,{q=1}),
 i(11966,{q=1}),
 i(11937,{q=1}),
 i(11944)}}),
-o(165554,{description="This spawns after defeating Watchman Doomgrip.",g={
-i(11309,{q=1})}}),
 o(161495,{description="This spawns after defeating Watchman Doomgrip.",g={
 s(132655,22256,{b=1,f=4,loc=44,lvl=51,phase=15,q=3}),
 s(132604,22205,{b=1,f=7,loc=43,lvl=51,phase=15,q=3}),
@@ -3671,7 +3669,7 @@ qo(1,{providers={{"i",16663}},u=2}),
 i(16309,{b=1,f=51,lvl=50,q=3,u=2})}}),
 q(4735,{coords={
 [1428]={{65.2,23.8}}},lvl=57,qgs={10267},rwp=40003,sourceQuests={4734},u=2,g={
-qo(1,{cost={{"i",12287,1},{"i",12144,1}},providers={{"i",12241},{"o",175124}},u=2})}}),
+qo(1,{providers={{"i",12144},{"i",12241},{"i",12287},{"o",175124}},u=2})}}),
 q(4734,{coords={
 [1428]={{65.2,23.8}}},lvl=57,qgs={10267},rwp=40003,sourceQuests={4907},u=2,g={
 qo(1,{providers={{"i",12286},{"o",175124}},u=2}),
@@ -3716,7 +3714,7 @@ q(5103,{description="At the bottom floor of Lower Blackrock Spire near the lava.
 i(12812,{b=1,providers={{"o",176089}},q=3,requireSkill=164,u=2})}}),
 q(4729,{coords={
 [1428]={{65.8,22}}},lvl=55,qgs={10260},rwp=40003,u=2,g={
-qo(1,{cost={{"i",12262,1}},crs={10221},description="Can be pulled outside of the room without engaging the boss.",providers={{"i",12263}},u=2}),
+qo(1,{crs={10221},description="Can be pulled outside of the room without engaging the boss.",providers={{"i",12262},{"i",12263}},u=2}),
 p(89,{b=1,itemID=12264,npcID=10259,petTypeID=8,q=3,spellID=15999,u=2})}}),
 q(5067,{coords={
 [1452]={{61,38.8}}},cost={{"i",12736,5},{"i",12360,5},{"i",12735,5},{"i",12731,1},{"g",500000}},lvl=57,maps={317,476},qgs={10637},repeatable=1,rwp=40003,sourceQuests={5047},u=2,g={
@@ -3746,7 +3744,7 @@ qo(1,{providers={{"n",10596}},u=2}),
 i(15873,{b=1,f=53,q=3,u=2})}}),
 q(6569,{coords={
 [1422]={{50.8,77.8}}},lvl=55,qgs={11872},r=1,rwp=40003,sourceQuests={6568},u=2,g={
-qo(1,{providers={{"i",16786}},u=2})}}),
+qo(1,{crs={9568,12739,49405},providers={{"i",16786}},u=2})}}),
 q(4981,{coords={
 [1418]={{5.8,47.6}}},lvl=55,qgs={9080},r=1,rwp=40003,u=2}),
 q(5047,{crs={10430},lvl=57,maps={1452},qgs={10776},qis={12710},rwp=40003,u=2}),
@@ -3758,7 +3756,7 @@ s(127732,15827,{b=1,f=6,loc=42,q=2,u=2}),
 s(127730,15825,{b=1,f=5,loc=42,q=2,u=2})}}),
 q(4742,{cost={{"i",12219,1},{"i",12337,1},{"i",12335,1},{"i",12336,1}},lvl=57,qgs={10299},rwp=40003,u=2}),
 q(4743,{lvl=57,maps={1445},qgs={10299},rwp=40003,sourceQuests={4742},u=2,g={
-qo(1,{cost={{"i",12300,1},{"i",12323,1}},crs={10321},providers={{"i",12324}},u=2}),
+qo(1,{crs={10321},providers={{"i",12300},{"i",12323},{"i",12324}},u=2}),
 i(12339,{b=1,q=1,u=2,g={
 i(12323,{b=1,description="Use this once the dragon reaches 10-20% health.",q=1,u=2}),
 i(12300,{b=1,description="Use this once the dragon reaches 10% health. Instruct your party NOT to kill Emberstrife.",q=1,u=2})}}),
@@ -3774,8 +3772,8 @@ o(175385,{u=2,g={
 i(12358,{q=1,u=2})}})}}),
 q(5127,{coords={
 [1452]={{63.8,73.8}}},learnedAt=275,lvl=55,qgs={10918},requireSkill=164,rwp=40003,sourceQuests={5126},u=2,g={
-qo(1,{cost={{"i",12848,1}},crs={10899},providers={{"i",12847}},requireSkill=164,u=2}),
-qo(2,{providers={{"i",12806}},requireSkill=164,u=2}),
+qo(1,{crs={10899},providers={{"i",12847},{"i",12848}},requireSkill=164,u=2}),
+qo(2,{providers={{"i",12806},{"o",175970}},requireSkill=164,u=2}),
 r(16667,{b=1,itemID=12696,learnedAt=285,q=3,requireSkill=164,u=2}),
 i(9224,{f=55,lvl=40,q=1,requireSkill=164,u=2}),
 i(12849,{b=1,q=2,requireSkill=164,u=2})}}),
@@ -3807,15 +3805,15 @@ qo(1,{coords={
 q(6584,{coords={
 [1445]={{56.8,87.4}}},lvl=55,maps={1446},qgs={10321},r=1,rwp=40003,sourceQuests={6570},u=2,g={
 qo(1,{coords={
-[1446]={{64.4,50.6}}},providers={{"i",16871}},qgs={8197},u=2})}}),
+[1446]={{64.4,50.6}}},crs={8197},providers={{"i",16871}},u=2})}}),
 q(6582,{coords={
 [1445]={{56.8,87.4}}},lvl=55,maps={1452},qgs={10321},r=1,rwp=40003,sourceQuests={6570},u=2,g={
 qo(1,{coords={
-[1452]={{53.6,55.8}}},providers={{"i",16869}},qgs={10664},u=2})}}),
+[1452]={{53.6,55.8}}},crs={10664},providers={{"i",16869}},u=2})}}),
 q(6583,{coords={
 [1445]={{56.8,87.4}}},lvl=55,maps={1435},qgs={10321},r=1,rwp=40003,sourceQuests={6570},u=2,g={
 qo(1,{coords={
-[1435]={{80.2,57.2}}},providers={{"i",16870}},qgs={12900},u=2})}}),
+[1435]={{80.2,57.2}}},crs={12900},providers={{"i",16870}},u=2})}}),
 q(6568,{coords={
 [1443]={{25.6,70}}},lvl=55,maps={1422},qgs={10182},qis={16785},r=1,rwp=40003,sourceQuests={6567},u=2}),
 q(4809,{coords={
@@ -3944,8 +3942,8 @@ s(132630,22231,{b=1,f=4,loc=47,lvl=55,q=3}),
 i(28972,{awp=20001,b=1,f=36,lvl=55,q=3,rwp=50004}),
 i(13173,{awp=11101,b=1,lvl=55,q=3,rwp=20001,u=2})}}),
 n(16080,{attunement={{"i",22057}},cost={{"i",22049,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",phase=15,rwp=40003,sourceQuests={8996},u=2,u_sqs=1,g={
-qo(2,{providers={{"i",21984}},questID=8966,u=2}),
-qo(2,{providers={{"i",22046}},questID=8989,u=2}),
+qo(2,{crs={16080,16118},providers={{"i",21984}},questID=8966,u=2}),
+qo(2,{crs={16080,16097,16101,16118},providers={{"i",22046}},questID=8989,u=2}),
 s(132721,22322,{b=1,f=23,lvl=55,q=3,u=2}),
 s(132718,22319,{b=1,f=1,lvl=55,q=3,u=2}),
 s(132724,22325,{b=1,f=5,loc=45,lvl=55,q=3,u=2}),
@@ -4138,10 +4136,10 @@ qo(1,{coords={
 [1451]={{63.2,55.4}}},providers={{"i",22201},{"o",179565}},u=2})}}),
 q(5526,{coords={
 [1450]={{51.7,45.1}}},lvl=56,qgs={11801},rwp=40003,sourceQuests={5527},u=2,g={
-qo(1,{cost={{"i",18501,1},{"i",18539,1}},providers={{"i",18540}},u=2}),
+qo(1,{providers={{"i",18501},{"i",18539},{"i",18540}},u=2}),
 s(129480,18535,{b=1,f=8,q=3,u=2}),
 s(129481,18536,{b=1,f=1,q=3,u=2})}}),
-q(7499,{c={1},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={18357},rwp=40003,u=2,g={
+q(7499,{c={1},lvl=54,maps={236,237,238},qgs={14383},qss={18357},rwp=40003,u=2,g={
 i(18466,{b=1,c={1},f=53,q=3,u=2})}}),
 q(7631,{c={9},coords={
 [1428]={{12.6,31.6}}},lvl=60,maps={236,237,238},qgs={14436},qis={18818},rwp=40003,sourceQuests={7629},u=2,g={
@@ -4165,13 +4163,13 @@ q(7494,{coords={
 [1457]={{39,63.6}}},isBreadcrumb=1,lvl=54,maps={1444},nextQuests={7488},qgs={2198,10877,10878},r=2,rwp=40003,u=2}),
 q(5525,{lvl=54,maps={235},qgs={14338},rwp=40003,u=2}),
 q(7429,{lvl=54,maps={235},maxReputation={169,42000},qgs={14338},repeatable=1,rwp=40003,sourceQuests={5525},u=2}),
-q(7505,{c={7},lvl=54,maps={236,237,238},providers={{"n",14381}},qss={18363},rwp=40003,u=2,g={
+q(7505,{c={7},lvl=54,maps={236,237,238},qgs={14381},qss={18363},rwp=40003,u=2,g={
 i(18471,{b=1,c={7},f=53,q=3,u=2})}}),
-q(7498,{c={4},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={18356},rwp=40003,u=2,g={
+q(7498,{c={4},lvl=54,maps={236,237,238},qgs={14383},qss={18356},rwp=40003,u=2,g={
 i(18465,{b=1,c={4},f=53,q=3,u=2})}}),
-q(7502,{c={9},lvl=54,maps={236,237,238},providers={{"n",14382}},qss={18360},rwp=40003,u=2,g={
+q(7502,{c={9},lvl=54,maps={236,237,238},qgs={14382},qss={18360},rwp=40003,u=2,g={
 i(18467,{b=1,c={9},f=53,q=3,u=2})}}),
-q(7504,{c={5},lvl=54,maps={236,237,238},providers={{"n",14381}},qss={18362},rwp=40003,u=2,g={
+q(7504,{c={5},lvl=54,maps={236,237,238},qgs={14381},qss={18362},rwp=40003,u=2,g={
 i(18469,{b=1,c={5},f=53,q=3,u=2})}}),
 q(27125,{awp=40003,lvl=42,maps={235},qgs={45040},r=2,sourceQuests={27133},g={
 qo(1,{providers={{"n",11501}}}),
@@ -4203,25 +4201,25 @@ q(7483,{cost={{"i",12938,2},{"i",14344,2},{"i",18335,1},{"i",18332,1}},lvl=57,ma
 i(18329,{b=1,lvl=50,q=2,u=2})}}),
 q(7441,{coords={
 [1444]={{76.7,37.2}}},lvl=54,maps={239},qgs={14355},rwp=40003,u=2,g={
-qo(1,{providers={{"i",18261}},u=2}),
+qo(1,{crs={14354},providers={{"i",18261}},u=2}),
 s(129358,18410,{b=1,f=26,q=2,u=2}),
 s(129359,18411,{b=1,f=5,loc=47,q=2,u=2})}}),
 q(27107,{awp=40003,lvl=36,maps={239},qgs={44971},g={
-qo(1,{providers={{"i",18261}}})}}),
+qo(1,{crs={14354},providers={{"i",18261}}})}}),
 q(27129,{awp=40003,coords={
 [1444]={{50.7,17.2}}},isBreadcrumb=1,qgs={40032},r=2}),
 q(27130,{awp=40003,coords={
 [1444]={{74.9,42.4}}},isBreadcrumb=1,qgs={7875},r=1}),
 q(27103,{awp=40003,lvl=36,maps={239},qgs={44969},g={
-qo(1,{cost={{"i",18501,1},{"i",18539,1}},providers={{"i",18540}}})}}),
-q(7500,{c={8},lvl=54,maps={236,237,238},providers={{"n",14383}},qss={18358},rwp=40003,u=2,g={
+qo(1,{providers={{"i",18501},{"i",18539},{"i",18540}}})}}),
+q(7500,{c={8},lvl=54,maps={236,237,238},qgs={14383},qss={18358},rwp=40003,u=2,g={
 i(18468,{b=1,c={8},f=53,q=3,u=2})}}),
 q(27112,{awp=40003,lvl=39,maps={236,237,238},qgs={44991},g={
 qo(1,{providers={{"n",11487}}}),
 qo(2,{providers={{"n",11488}}})}}),
 q(27109,{awp=40003,lvl=39,maps={236,237,238},qgs={44999},g={
 qo(1,{providers={{"n",11489}}})}}),
-q(7506,{c={11},lvl=54,maps={236,237,238},providers={{"n",14381}},qss={18364},rwp=40003,u=2,g={
+q(7506,{c={11},lvl=54,maps={236,237,238},qgs={14381},qss={18364},rwp=40003,u=2,g={
 i(18470,{b=1,c={11},f=53,q=3,u=2})}}),
 q(5518,{cost={{"i",18240,1},{"i",14341,2},{"i",8170,8},{"i",14048,4}},lvl=56,maps={235},qgs={14338},rwp=40003,u=2,g={
 r(22813,{learnedAt=285,requireSkill=197,u=2}),
@@ -4235,13 +4233,13 @@ q(27120,{awp=40003,cost={{"i",18240,1}},lvl=42,maps={235},qgs={14338},repeatable
 i(18258,{lvl=42,q=2})}}),
 q(5528,{description="With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",lvl=56,maps={235},qgs={14322},rwp=40003,sym={{"select","itemID",18269,18284}},u=2}),
 q(27114,{awp=40003,description="With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",lvl=42,maps={235},qgs={14322},sym={{"select","itemID",18269,18284}}}),
-q(7503,{c={3},lvl=54,maps={236,237,238},providers={{"n",14382}},qss={18361},rwp=40003,u=2,g={
+q(7503,{c={3},lvl=54,maps={236,237,238},qgs={14382},qss={18361},rwp=40003,u=2,g={
 i(18473,{b=1,c={3},f=53,q=3,u=2})}}),
 q(27131,{awp=40003,coords={
 [1444]={{50.7,17.2}}},isBreadcrumb=1,qgs={40032},r=2}),
 q(27132,{awp=40003,coords={
 [1444]={{74.9,42.4}}},isBreadcrumb=1,qgs={7875},r=1}),
-q(7501,{c={2},lvl=54,maps={236,237,238},providers={{"n",14382}},qss={18359},rwp=40003,u=2,g={
+q(7501,{c={2},lvl=54,maps={236,237,238},qgs={14382},qss={18359},rwp=40003,u=2,g={
 i(18472,{b=1,c={2},f=53,q=3,u=2})}}),
 q(7461,{lvl=56,maps={236,237,238},qgs={14358},rwp=40003,u=2,g={
 qo(1,{providers={{"n",11496}},u=2}),
@@ -4299,7 +4297,6 @@ i(18603,{c={9},q=1,rwp=40003,u=2}),
 s(129246,18298,{crs={11451,11452,11454,11455,11456,11457},f=5,loc=46,lvl=40,q=3})}),
 n(14354,{description="Talk to him and then chase him. Eventually he will go up a ramp and become killable.",g={
 i(18249,{b=1,description="This key no longer has any practical use.",q=1}),
-i(18261,{q=1}),
 r(22761,{b=1,itemID=18267,learnedAt=275,q=2,requireSkill=185}),
 i(18255,{f=55,lvl=45,q=1})}}),
 n(14349,{
@@ -4326,8 +4323,8 @@ s(129261,18313,{b=1,f=6,loc=40,lvl=36,q=3}),
 s(129254,18306,{b=1,f=4,loc=44,lvl=36,q=3})}}),
 n(11491,{description="Talk to him for him to break down the door."}),
 n(16097,{attunement={{"i",22057}},cost={{"i",22050,1}},description="This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",phase=15,rwp=40003,sourceQuests={8996},u=2,u_sqs=1,g={
-qo(2,{providers={{"i",21984}},questID=8967,u=2}),
-qo(2,{providers={{"i",22046}},questID=8990,u=2}),
+qo(2,{crs={16080,16118},providers={{"i",21984}},questID=8967,u=2}),
+qo(2,{crs={16080,16097,16101,16118},providers={{"i",22046}},questID=8990,u=2}),
 s(132714,22315,{b=1,f=23,lvl=56,q=3,u=2}),
 s(132713,22314,{b=1,f=29,lvl=56,q=3,u=2}),
 s(132703,22304,{b=1,c={5,8,9},f=4,loc=44,lvl=56,q=3,u=2}),
@@ -4495,7 +4492,6 @@ n(16032,{description="Found in the Dire Maul Library.",g={
 h(-55,{awp=11101,description="Available if a specific Quest (9015) has been completed.",rwp=40003,sourceQuests={9015},u=2,u_sqs=1,g={
 i(21986,{b=1,q=1,u=2})}})}}),
 e(410,{npcID=11486,g={
-i(18336,{description="In the corner of the room that the Prince is in, next to the bookshelves, there is a small chest on the ground that contains the gauntlet. You must kill the Prince in order for the chest to be interactable.",providers={{"o",179545}},q=1}),
 s(129340,18392,{b=1,f=20,lvl=40,q=3}),
 s(129344,18396,{b=1,f=25,lvl=40,q=3}),
 s(129324,18376,{b=1,f=23,lvl=40,q=3}),
@@ -4561,7 +4557,7 @@ q(26944,{altQuests={26943},awp=40003,coords={
 [1434]={{53.3,66.2}}},isBreadcrumb=1,lvl=26,nextQuests={26939},qgs={44018},r=2}),
 q(2926,{coords={
 [1426]={{45.8,49.2}}},lvl=20,qgs={1268},r=2,rwp=40003,sourceQuests={2927},u=2,g={
-qo(1,{cost={{"i",9283,1}},crs={6329},providers={{"i",9284}},u=2})}}),
+qo(1,{crs={6329},providers={{"i",9283},{"i",9284}},u=2})}}),
 q(2948,{coords={
 [1455]={{36.2,3.8}}},cost={{"i",1206,1},{"i",2842,1},{"i",9362,1},{"g",3000}},lvl=28,qgs={6826},r=2,sourceQuests={2947},g={
 i(9538,{b=1,f=52,q=3})}}),
@@ -4617,7 +4613,7 @@ s(210149,65939,{b=1,f=5,loc=46,q=3}),
 s(210125,65913,{b=1,f=4,loc=41,q=3})}}),
 q(2962,{coords={
 [1426]={{45.8,49.2}}},lvl=20,qgs={1268},r=2,rwp=40003,sourceQuests={2926},u=2,g={
-qo(1,{cost={{"i",9364,1}},crs={6219},providers={{"i",9365}},u=2})}}),
+qo(1,{crs={6219},providers={{"i",9364},{"i",9365}},u=2})}}),
 q(2923,{coords={
 [1453]={{51.6,48.6}}},isBreadcrumb=1,lvl=20,maps={1455},nextQuests={2922},qgs={7917},r=2,rwp=40003,u=2})}),
 h(-47,{
@@ -5014,9 +5010,9 @@ q(26908,{awp=40003,coords={
 [199]={{45.1,85.4}}},lvl=30,qgs={37812}}),
 q(1109,{coords={
 [1458]={{49,69.8}}},lvl=30,qgs={2055},r=1,rwp=40003,u=2,g={
-qo(1,{providers={{"i",5801}},u=2})}}),
+qo(1,{crs={75247,75466,75467},providers={{"i",5801}},u=2})}}),
 q(26901,{awp=40003,qgs={44402},g={
-qo(1,{providers={{"i",5801}}})}}),
+qo(1,{crs={75247,75466,75467},providers={{"i",5801}}})}}),
 q(1100,{lvl=29,qis={5790},qss={5791},r=2,rwp=40003,u=2}),
 q(1142,{coords={
 [1457]={{69.4,67.6}}},lvl=25,qgs={4510},r=2,rwp=40003,u=2,g={
@@ -5389,11 +5385,11 @@ qo(3,{providers={{"o",176545}}})}}),
 q(5801,{coords={
 [1446]={{51.5,28.8}}},lvl=55,maps={1449},qgs={5411},r=2,rwp=40003,sourceQuests={5538},u=2,g={
 qo(1,{coords={
-[1449]={{49.6,47.6}}},cost={{"i",12359,2},{"i",14644,1}},providers={{"i",14645}},u=2})}}),
+[1449]={{49.6,47.6}}},cost={{"i",12359,2}},providers={{"i",14644},{"i",14645}},u=2})}}),
 q(5802,{coords={
 [1446]={{51.5,28.8}}},lvl=55,maps={1449},qgs={5411},r=1,rwp=40003,sourceQuests={5514},u=2,g={
 qo(1,{coords={
-[1449]={{49.6,47.6}}},cost={{"i",12359,2},{"i",14644,1}},providers={{"i",14645}},u=2})}}),
+[1449]={{49.6,47.6}}},cost={{"i",12359,2}},providers={{"i",14644},{"i",14645}},u=2})}}),
 q(5582,{lvl=55,maxReputation={529,42000},qss={13920},repeatable=1,rwp=40003,sourceQuests={5529},u=2}),
 q(5384,{coords={
 [1422]={{70.2,73.7}}},lvl=55,qgs={11216},rwp=40003,sourceQuests={5515},u=2,g={
@@ -5408,7 +5404,7 @@ q(5515,{coords={
 qo(1,{providers={{"i",13725}},u=2})}}),
 q(7647,{c={2},coords={
 [1453]={{48.6,50}}},lvl=60,qgs={928},qis={18804},r=2,rwp=40003,sourceQuests={7646},u=2,g={
-qo(1,{cost={{"i",18749,1}},crs={14516,14568},providers={{"i",18799}},u=2}),
+qo(1,{crs={14516,14568},providers={{"i",18749},{"i",18799}},u=2}),
 qo(2,{providers={{"i",18792}},u=2}),
 mnt(23214,{c={2},lvl=60,r=2,u=2}),
 crit(8906,{achID=2358,awp=30100,id=1,u=2})}}),
@@ -6078,7 +6074,7 @@ q(27422,{awp=40003,coords={
 [1423]={{51.6,21.4}}},lvl=44,qgs={45482}}),
 q(5263,{coords={
 [1423]={{81.4,59.8}}},lvl=55,qgs={11039},rwp=40003,sourceQuests={5262},u=2,g={
-qo(1,{providers={{"i",13251}},u=2})}}),
+qo(1,{crs={45412},providers={{"i",13251}},u=2})}}),
 q(28755,{awp=40003,coords={
 [1423]={{76.2,50.9}}},maps={317},maxReputation={529,42000},qgs={49856},repeatable=1,sourceQuests={27464},g={
 qo(1,{providers={{"i",65615},{"o",207389}}})}}),
@@ -6286,8 +6282,8 @@ s(125637,13358,{b=1,f=5,loc=41,lvl=42,q=3}),
 s(125648,13369,{b=1,f=4,loc=47,lvl=42,q=3}),
 s(128434,16725,{b=1,f=7,loc=47,lvl=54,q=3,rwp=40003,u=2})}}),
 n(16102,{attunement={{"i",22057}},awp=11101,cost={{"i",22051,1}},crs={16101},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",phase=15,providers={{"o",181083}},rwp=40003,u=2,g={
-qo(2,{providers={{"i",21984}},questID=8968,u=2}),
-qo(2,{providers={{"i",22046}},questID=8991,u=2}),
+qo(2,{crs={16080,16118},providers={{"i",21984}},questID=8968,u=2}),
+qo(2,{crs={16080,16097,16101,16118},providers={{"i",22046}},questID=8991,u=2}),
 s(132728,22329,{b=1,f=1,lvl=58,q=3,u=2}),
 i(22327,{b=1,f=51,lvl=58,q=3,u=2}),
 s(201213,22301,{b=1,c={5,8,9},f=4,loc=42,lvl=58,q=3,u=2}),
@@ -6735,14 +6731,14 @@ s(130596,19982,{b=1,f=3,q=3,u=2}),
 s(130598,19984,{b=1,f=5,loc=40,q=3,u=2}),
 s(130841,20255,{b=1,f=5,loc=47,q=3,u=2})}}),
 q(27633,{awp=40003,lvl=50,qgs={46077},g={
-qo(1,{cost={{"i",10465,1}},providers={{"n",8440},{"n",8443}}})}}),
+qo(1,{providers={{"i",10465},{"n",8440},{"n",8443}}})}}),
 q(3373,{description="Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",lvl=48,providers={{"o",148512}},qss={10454},rwp=40003,u=2,g={
 i(10455,{b=1,f=53,q=3,u=2})}}),
 q(3374,{coords={
-[1435]={{13.7,71.7}}},cost={{"i",10455,1}},description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",lvl=48,providers={{"i",10589}},qgs={5353},rwp=40003,sourceQuests={3373},u=2}),
+[1435]={{13.7,71.7}}},cost={{"i",10455,1}},description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",lvl=48,qgs={5353},qss={10589},rwp=40003,sourceQuests={3373},u=2}),
 q(3528,{coords={
 [1446]={{66.8,22.4}}},lvl=40,qgs={8579},rwp=40003,sourceQuests={4787},u=2,g={
-qo(1,{cost={{"i",10663,1},{"i",10465,1}},crs={8443},providers={{"i",10662}},u=2}),
+qo(1,{crs={8443},providers={{"i",10465},{"i",10662},{"i",10663}},u=2}),
 s(123948,10749,{b=1,f=7,loc=40,q=3,u=2}),
 s(123949,10750,{b=1,f=20,q=3,u=2}),
 s(123950,10751,{b=1,f=4,loc=40,q=3,u=2})}}),
@@ -6754,7 +6750,7 @@ i(19992,{b=1,f=53,q=3,u=2}),
 s(130697,20083,{b=1,f=29,q=3,u=2})}}),
 q(1445,{coords={
 [1435]={{47.9,55}}},lvl=38,qgs={1443},r=1,rwp=40003,sourceQuests={1424},u=2,g={
-qo(1,{providers={{"i",6181}},u=2}),
+qo(1,{crs={5243,5261,5263,5269,5270,5271,5273,5710,5711,8317},providers={{"i",6181}},u=2}),
 i(1490,{b=1,f=53,q=2,u=2})}}),
 q(8422,{c={9},coords={
 [1448]={{41.6,45}}},lvl=50,phase=14,qgs={14470},rwp=40003,sourceQuests={8421},u=2,g={
@@ -6887,14 +6883,14 @@ qo(1,{providers={{"n",7291}}})}}),
 q(2340,{coords={
 [1418]={{2.6,46}}},lvl=37,qgs={6868},qis={7887},r=1,rwp=40003,sourceQuests={2339},u=2}),
 q(2201,{lvl=37,qgs={6912},qis={7668},r=2,rwp=40003,sourceQuests={2200},u=2,g={
-qo(1,{providers={{"i",7669}},u=2}),
+qo(1,{description="WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",providers={{"i",7669},{"o",113757}},u=2}),
 qo(2,{providers={{"i",7670}},u=2}),
-qo(3,{providers={{"i",7671}},u=2})}}),
+qo(3,{description="In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",providers={{"i",7671},{"o",125477}},u=2})}}),
 q(2339,{coords={
 [1418]={{2.6,46}}},lvl=37,qgs={6868},qis={7668},r=1,rwp=40003,sourceQuests={2338},u=2,g={
-qo(1,{providers={{"i",7669}},u=2}),
+qo(1,{description="WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",providers={{"i",7669},{"o",113757}},u=2}),
 qo(2,{providers={{"i",7670}},u=2}),
-qo(3,{providers={{"i",7671}},u=2}),
+qo(3,{description="In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",providers={{"i",7671},{"o",125477}},u=2}),
 qo(4,{providers={{"i",7672}},u=2})}}),
 q(27673,{awp=40003,lvl=35,qgs={46247},r=2,g={
 qo(1,{providers={{"i",62053}}}),
@@ -6903,7 +6899,7 @@ q(2199,{coords={
 [1455]={{36.4,3.6}}},cost={{"i",2842,5}},lvl=37,qgs={6826},r=2,rwp=40003,sourceQuests={2198},u=2}),
 q(2283,{coords={
 [1454]={{59.4,36.8}}},lvl=37,qgs={6986},r=1,rwp=40003,u=2,g={
-qo(1,{providers={{"i",7666}},u=2})}}),
+qo(1,{crs={4844,4845,4846,4851,4852,4856},providers={{"i",7666}},u=2})}}),
 q(2284,{coords={
 [1454]={{59.4,36.8}}},lvl=37,qgs={6986},r=1,rwp=40003,sourceQuests={2283},u=2}),
 q(2341,{coords={
@@ -6963,7 +6959,7 @@ q(2398,{coords={
 [1455]={{74.6,11.7}}},isBreadcrumb=1,lvl=35,nextQuests={2240},qgs={1356},r=2,rwp=40003,u=2}),
 q(1139,{coords={
 [1455]={{77.3,9.7}}},lvl=35,qgs={2918},r=2,rwp=40003,sourceQuests={762},u=2,g={
-qo(1,{providers={{"i",5824}},u=2}),
+qo(1,{description="Located in the same room as Galgann Firehammer.",providers={{"i",5824},{"o",142088}},u=2}),
 i(6723,{b=1,f=51,q=3,u=2})}}),
 q(2278,{description="Right click on The Discs of Norgannon after defeating Archaedas to start this quest.",lvl=40,providers={{"o",131474}}}),
 q(2279,{lvl=40,qss={6064},r=2,rwp=40003,u=2}),
@@ -7026,13 +7022,7 @@ h(-56,{
 o(141979,{description="Found in the Hall of the Crafters after you defeat Archaedas. Contains 2-3 items.",modelScale=3,sym={{"select","itemID",8029}}}),
 o(123329,{
 i(7740,{description="Use this item along with the Shaft of Tsol to create the Staff of Prehistoria required to open the door to Ironaya.\n\nYou should ask whoever loots the Shaft of Tsol from Revelosh to trade it to you.",q=3,rwp=40100,u=2})}),
-o(125477,{description="In the room with the Lost Dwarves next to the sealed door opposite to the dwarves on top of the stairs. You will need to kill some stealthed Troggs to get there.",g={
-i(7671,{q=1})}}),
-o(113757,{description="WARNING: Defeat the Galgann Firehammer first as looting this chest will spawn two dwarven Ambushers.\n\nNOTE: This trigger only occurs once per instance lockout.",g={
-i(7669,{q=1})}}),
 i(7733,{cost={{"i",7741,1},{"i",7740,1}},description="Use this on the Keystone in the digsite that has the miniature city to open the door to Ironaya.\n\nThis is a reference to the Raiders of the Lost Ark.",q=1,rwp=40100,u=2}),
-o(142088,{description="Located in the same room as Galgann Firehammer.",g={
-i(5824,{q=1})}}),
 o(131474,{description="Talk to the Lore Keeper until he has finished talking and then pick up the quest from The Discs of Norgannon again.",modelScale=3,g={
 i(6064,{q=1})}})}),
 n(6906,{description="This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",r=1,g={
@@ -7145,7 +7135,7 @@ q(1491,{coords={
 [1413]={{62.4,37.6}}},lvl=13,qgs={3446},rwp=40003,sourceQuests={865},u=2,g={
 qo(1,{crs={3638,3640,5763},providers={{"i",6464}},u=2})}}),
 q(6981,{coords={
-[1413]={{63,37.2}}},providers={{"i",10441}},qgs={3442},rwp=40003,u=2})}),
+[1413]={{63,37.2}}},qgs={3442},qss={10441},rwp=40003,u=2})}),
 h(-58,{
 n(5783,{coords={
 [1413]={{45.9,35.7}}},rwp=40003,u=2,g={
@@ -10127,14 +10117,14 @@ inst(259,{coords={
 [1944]={{47.66,51.98}}},lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",lvl=65,mapID=246,savedInstanceID=540,zoneTextAreaID=3714,g={
 h(-45,{
 q(29655,{awp=40300,lvl=66,qgs={54931},r=1,g={
-qo(1,{providers={{"i",72597}}})}}),
+qo(1,{crs={16809},providers={{"i",72597}}})}}),
 q(29689,{awp=40300,coords={
 [1944]={{56.6,66.6}}},lvl=66,qgs={16819},r=2}),
 q(29688,{awp=40300,coords={
 [1944]={{55,36.3}}},lvl=66,qgs={16575},r=1}),
 q(10763,{coords={
 [1944]={{51.1,60.3}}},lvl=68,qgs={21209},r=2,rwp=40003,sourceQuests={10762},u=2,g={
-qo(1,{providers={{"i",23445}},u=2}),
+qo(1,{providers={{"i",23445},{"o",181802}},u=2}),
 qo(2,{providers={{"i",22445}},u=2}),
 qo(3,{providers={{"i",22574}},u=2})}}),
 q(10754,{crs={22037},lvl=68,maps={1948},qss={31239},r=2,rwp=40003,u=2}),
@@ -10176,7 +10166,7 @@ s(136139,25792,{b=1,f=4,loc=47,q=3})}}),
 q(9524,{description="This quest can only be completed on Heroic Difficulty.",lvl=70,phase=20,qgs={17288},r=2,rwp=40300,u=2}),
 q(9525,{description="This quest can only be completed on Heroic Difficulty.",lvl=70,phase=20,qgs={17294},r=1,rwp=40300,u=2}),
 q(29656,{awp=40300,lvl=66,qgs={54933},r=2,g={
-qo(1,{providers={{"i",72597}}})}}),
+qo(1,{crs={16809},providers={{"i",72597}}})}}),
 q(29652,{awp=40300,lvl=66,qgs={54934},r=2,g={
 qo(1,{providers={{"n",16700}}}),
 qo(2,{providers={{"n",17465}}}),
@@ -10193,16 +10183,16 @@ qo(2,{providers={{"n",17465}},u=2}),
 qo(3,{providers={{"n",17671}},u=2})}}),
 q(10757,{coords={
 [1944]={{53.1,38.2}}},lvl=68,qgs={16583},r=1,rwp=40003,sourceQuests={10756},u=2,g={
-qo(1,{providers={{"i",23445}},u=2}),
+qo(1,{providers={{"i",23445},{"o",181802}},u=2}),
 qo(2,{providers={{"i",22445}},u=2}),
 qo(3,{providers={{"i",22574}},u=2})}}),
 q(10670,{coords={
 [1952]={{77.4,38.6}}},lvl=67,qgs={21465},sourceQuests={10665,10666},g={
-qo(1,{providers={{"i",30829}}})}}),
+qo(1,{crs={16809},providers={{"i",30829}}})}}),
 q(9495,{coords={
 [1944]={{55,36}}},lvl=67,qgs={3230},r=1,rwp=40300,u=2}),
 q(29653,{awp=40300,lvl=66,qgs={54931},r=1,g={
-qo(1,{providers={{"i",23723}}}),
+qo(1,{crs={16808},providers={{"i",23723}}}),
 s(136155,25808,{b=1,f=27,q=3}),
 i(25809,{b=1,f=51,q=3}),
 s(136157,25810,{b=1,f=3,q=3}),
@@ -10213,7 +10203,7 @@ qo(1,{providers={{"i",31716}}})}}),
 q(9492,{coords={
 [1944]={{56.6,66.7}}},lvl=67,qgs={16819},r=2,rwp=40300,u=2}),
 q(29654,{awp=40300,lvl=66,qgs={54933},r=2,g={
-qo(1,{providers={{"i",23723}}}),
+qo(1,{crs={16808},providers={{"i",23723}}}),
 s(136153,25806,{b=1,f=27,q=3}),
 i(25803,{b=1,f=51,q=3}),
 s(136152,25805,{b=1,f=3,q=3}),
@@ -10401,7 +10391,7 @@ qo(1,{providers={{"n",17798}}})}}),
 q(29614,{awp=40300,lvl=67,qgs={54849},g={
 qo(1,{providers={{"n",21694}}}),
 qo(2,{providers={{"n",21338}}}),
-qo(3,{providers={{"i",72574}}})}}),
+qo(3,{crs={17796},providers={{"i",72574}}})}}),
 q(9764,{lvl=67,maps={1946},qss={24367},rwp=40300,u=2}),
 q(29616,{awp=40300,coords={
 [1946]={{78.4,62}}},lvl=67,qgs={17841}}),
@@ -10414,7 +10404,7 @@ s(138529,28183,{b=1,f=4,loc=40,q=3,u=2}),
 s(138526,28180,{b=1,f=7,loc=40,q=3,u=2})}}),
 q(10667,{coords={
 [1952]={{77.4,38.6}}},lvl=67,qgs={21465},sourceQuests={10665,10666},g={
-qo(1,{providers={{"i",30828}}})}}),
+qo(1,{crs={17797},providers={{"i",30828}}})}}),
 q(29615,{awp=40300,lvl=67,qgs={54851},g={
 qo(1,{providers={{"n",17797}}})}})}),
 d(102,{difficulties={1,2},g={
@@ -12263,7 +12253,7 @@ ah(46017,{c={2,5,7,11},description="Collect 30 x |cFFFF8000Fragment of Val'anyr|
 ach(3142,{c={2,5,7,11},providers={{"i",46017}},sourceQuests={13629}}),
 q(13622,{cost={{"i",45038,30}},qss={45039}}),
 q(13629,{providers={{"o",194555}},sourceQuests={13622},g={
-qo(1,{cost={{"i",45896,1}},crs={33288},providers={{"i",45897}}}),
+qo(1,{crs={33288},providers={{"i",45896},{"i",45897}}}),
 s(176043,46017,{b=1,f=23,lvl=80,q=5})}})}}),
 d(3,{lvl=80,rwp=70305,g={
 h(-12,{
@@ -12282,7 +12272,7 @@ h(-45,{
 q(13614,{qgs={33957},qis={45791},sourceQuests={13606,13609,13610,13611},g={
 i(45796,{rwp=40200,u=2}),
 i(45875,{b=1,q=4,sym={{"select","itemID",45087}}})}}),
-q(13631,{maps={125},providers={{"n",16128}},qss={46052},g={
+q(13631,{maps={125},qgs={16128},qss={46052},g={
 s(176295,46320,{b=1,f=3,lvl=80,q=4}),
 s(176296,46321,{b=1,f=3,lvl=80,q=4}),
 i(46322,{b=1,f=52,lvl=80,q=4}),
@@ -12634,13 +12624,13 @@ h(-220,{c={2,5,7,11},description="Collect 30 x |cFFFF8000Fragment of Val'anyr|r 
 ach(3142,{c={2,5,7,11},providers={{"i",46017}}}),
 q(13622,{cost={{"i",45038,30}},qss={45039}}),
 q(13629,{providers={{"o",194555}},sourceQuests={13622},g={
-qo(1,{cost={{"i",45896,1}},crs={33288},providers={{"i",45897}}}),
+qo(1,{crs={33288},providers={{"i",45896},{"i",45897}}}),
 s(176043,46017,{b=1,f=23,lvl=80,q=5})}})}}),
 h(-45,{
 q(13818,{qgs={33957},qis={45855},sourceQuests={13821,13822,13823,13824},g={
 i(45798,{b=1,f=55,q=1}),
 i(45878,{b=1,q=4,sym={{"selectparent",3},{"pop"},{"where","headerID",-19},{"pop"},{"exclude","itemID",46027,46348,45038}}})}}),
-q(13819,{maps={125},providers={{"n",16128}},qss={46053},g={
+q(13819,{maps={125},qgs={16128},qss={46053},g={
 s(175843,45588,{b=1,f=3,lvl=80,q=4}),
 s(175855,45618,{b=1,f=3,lvl=80,q=4}),
 i(45608,{b=1,f=52,lvl=80,q=4}),
@@ -16014,7 +16004,7 @@ q(13190,{coords={
 [115]={{26.2,50.6}}},isDaily=1,lvl=80,qgs={26653},g={
 qo(1,{crs={31104},providers={{"i",43494}}})}}),
 q(13204,{lvl=73,qss={43512},rwp=40300,u=2,g={
-qo(1,{providers={{"i",43511}},u=2})}}),
+qo(1,{crs={30329},providers={{"i",43511}},u=2})}}),
 q(29825,{awp=40300,lvl=71,qgs={55658},g={
 qo(1,{providers={{"n",29309}}})}}),
 q(29826,{awp=40300,lvl=71,qgs={55658},sourceQuests={29825},g={
@@ -16338,7 +16328,7 @@ s(173265,40757,{b=1,f=5,loc=43,q=3}),
 s(173264,40756,{b=1,f=6,loc=41,q=3}),
 s(173266,40758,{b=1,f=4,loc=40,q=3})}}),
 q(13129,{lvl=72,qgs={26664,55677},g={
-qo(1,{cost={{"i",43214,1}},crs={26631},providers={{"i",43215}}}),
+qo(1,{crs={26631},providers={{"i",43214},{"i",43215}}}),
 s(175282,44368,{b=1,f=6,loc=43,q=3}),
 s(175283,44369,{b=1,f=7,loc=43,q=3}),
 s(175280,44366,{b=1,f=4,loc=43,q=3}),

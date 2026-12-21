@@ -113,13 +113,13 @@ q(25425,{coords={
 [84]={{75.9,44.2}}},OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,qgs={39508},r=2,sourceQuests={25418},u=2}),
 q(25055,{coords={
 [87]={{30.3,60.6}}},OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,qgs={45712},r=2,sourceQuests={27473},u=2,g={
-qo(1,{cost={{"i",52189,1},{"i",52272,1}},OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,providers={{"n",39021}},u=2}),
+qo(1,{OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,providers={{"i",52189},{"i",52272},{"n",39021}},u=2}),
 i(52274,{b=1,OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,q=1,u=2,g={
 i(52272,{OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,q=1,u=2}),
 i(52189,{OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,q=1,u=2})}})}}),
 q(25092,{coords={
 [85]={{52.2,73.2}}},OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,qgs={39283},r=1,u=2,g={
-qo(1,{cost={{"i",52202,1},{"i",52345,1}},OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,providers={{"n",39047}},u=2}),
+qo(1,{OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,providers={{"i",52202},{"i",52345},{"n",39047}},u=2}),
 i(52344,{b=1,OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,q=1,u=2,g={
 i(52345,{OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,q=1,u=2}),
 i(52202,{OnUpdate=_.OnUpdateDB.RemovedWithPhase40_40003,q=1,u=2})}})}}),
@@ -1083,7 +1083,7 @@ q(8519,{coords={
 q(8303,{coords={
 [81]={{49.5,36.4}}},lvl=60,minReputation={910,0},qgs={15180},qis={20415},sourceQuests={8301},u=2}),
 q(8575,{coords={
-[76]={{57,85.6}}},lvl=60,providers={{"i",20949}},qgs={15481},sourceQuests={8555},u=2}),
+[76]={{57,85.6}}},lvl=60,qgs={15481},qss={20949},sourceQuests={8555},u=2}),
 q(8743,{coords={
 [81]={{25.7,90.9}}},lvl=60,phase=1502,providers={{"o",180717}},qis={21175},sourceQuests={8742},u=2,g={
 ach(416,{sourceQuests={8743},u=2}),
@@ -1124,7 +1124,7 @@ q(8587,{coords={
 [71]={{52.6,28.1}}},lvl=60,qgs={8125},qis={21028},sourceQuests={8586},u=2}),
 q(8578,{coords={
 [21]={{46.2,86.7}}},lvl=60,maps={232},minReputation={910,0},providers={{"o",180642}},sourceQuests={8577},u=2,g={
-qo(1,{providers={{"i",20951}},u=2})}}),
+qo(1,{crs={11658},providers={{"i",20951}},u=2})}}),
 q(8577,{coords={
 [71]={{65.2,18.6}}},lvl=60,maps={21},qgs={11811},sourceQuests={8576},u=2}),
 q(8741,{coords={
@@ -1170,7 +1170,7 @@ i(20403,{b=1,q=2,u=2})}}),
 q(8729,{coords={
 [71]={{65.2,18.6}}},lvl=60,maps={76},qgs={11811},sourceQuests={8728},u=2,g={
 qo(1,{coords={
-[76]={{65,55}}},cost={{"i",21136,1}},crs={15571},description="This summons a 40 man raid boss.",providers={{"i",21137},{"o",180669}},u=2}),
+[76]={{65,55}}},crs={15571},description="This summons a 40 man raid boss.",providers={{"i",21136},{"i",21137},{"o",180669}},u=2}),
 i(21526,{b=1,f=52,lvl=60,q=4,u=2}),
 s(131964,21527,{b=1,f=4,loc=42,lvl=60,q=4,u=2})}}),
 q(8576,{coords={
