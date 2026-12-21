@@ -1948,7 +1948,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { WARRIOR },
 				isBreadcrumb = true,
 				lvl = 20,

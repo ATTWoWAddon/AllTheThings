@@ -25164,7 +25164,7 @@ q(3630,{altQuests={3526,3629,3632,3633,3634,3635,3637,4181,29475,29477},coords={
 q(3629,{altQuests={3526,3630,3632,3633,3634,3635,3637,4181,29475,29477},coords={
 [84]={{55,8.6}}},learnedAt=200,lvl=30,qgs={5518},qis={10789},r=2,requireSkill=202,rwp=40003,u=2}),
 q(1700,{c={1},coords={
-[84]={{64.6,37.2}}},isBreadcrumb=1,lvl=20,nextQuests={1705},qgs={5413},qis={6926},r=2,rwp=40003,sourceQuests={1701},u=2}),
+[84]={{64.6,37.2}}},isBreadcrumb=1,lvl=20,nextQuests={1705},qgs={5413},qis={6926},races={1},rwp=40003,sourceQuests={1701},u=2}),
 q(1706,{c={1},coords={
 [84]={{59.7,33.8}}},lvl=20,qgs={1416},r=2,rwp=40003,sourceQuests={1705},u=2,g={
 s(121663,6971,{b=1,c={1},f=6,loc=40,q=2,u=2})}}),
@@ -61428,7 +61428,7 @@ q(11990,{coords={
 qo(1,{providers={{"i",37085},{"o",188600}}}),
 qo(2,{providers={{"i",35795},{"o",188351}}})}}),
 q(12068,{coords={
-[116]={{44.9,28.3}}},qgs={26701},sourceQuests={12802},g={
+[116]={{44.9,28.3}}},cost={{"i",36758,5}},qgs={26701},sourceQuests={12802},g={
 qo(1,{providers={{"i",36757},{"o",188461}}}),
 s(172187,39022,{b=1,f=5,loc=40,q=2}),
 s(172215,39051,{b=1,f=6,loc=47,q=2}),
@@ -61579,7 +61579,7 @@ i(36743,{description="Only used for a given quest, can otherwise be vendored.",q
 i(35799,{description="Only used for a given quest, can otherwise be vendored.",q=1}),
 r(54979,{b=1,coords={
 [116]={{68.4,16}}},crs={26270},itemID=41123,learnedAt=375,q=2,requireSkill=164}),
-i(36758,{description="Only used for a given quest, can otherwise be vendored.",q=1}),
+i(36758,{crs={26795,26797},q=1}),
 r(64051,{b=1,crs={26679,26708,27546,27676},itemID=46108,learnedAt=350,q=2,requireSkill=773}),
 i(35836,{description="Only used for a given quest, can otherwise be vendored.",q=1})}),
 h(-43,{awp=50004,pb=1,g={
@@ -63977,7 +63977,8 @@ q(12732,{altQuests={12734,12741,12758},coords={
 qo(1,{providers={{"i",39575}}}),
 qo(2,{coords={
 [119]={{59.6,23.6}}},crs={29044},providers={{"i",39573}}}),
-qo(3,{providers={{"i",39576}}}),
+qo(3,{coords={
+[119]={{33.8,52.3}}},providers={{"i",39576}}}),
 crit(2058,{achID=961,id=6})}}),
 q(12759,{coords={
 [119]={{55.5,68.6}}},isDaily=1,maxReputation={1104,42000},minReputation={1104,3000},qgs={29146},sourceQuests={12692},g={

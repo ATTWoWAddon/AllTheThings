@@ -2164,9 +2164,27 @@ maproot(KALIMDOR, SILITHUS, {
 					},
 				}),
 			}),
+			n(17070, {	-- Apothecary Quinard
+				coord = { 50.8, 69.6, SILITHUS },
+				races = HORDE_ONLY,
+				groups = {
+					applyclassicphase(SOD_PHASE_SIX, i(232434, {timeline = { ADDED_1_15_5 }})),	-- Manual: Dense Runecloth Bandage (RECIPE!)
+					applyclassicphase(SOD_PHASE_SIX, i(232437, {timeline = { ADDED_1_15_5 }})),	-- Recipe: Darkclaw Bisque (RECIPE!)
+					applyclassicphase(SOD_PHASE_SIX, i(232443, {timeline = { ADDED_1_15_5 }})),	-- Recipe: Smoked Redgill (RECIPE!)
+				},
+			}),
 			n(15174, {	-- Calandrath <Innkeeper>
 				coords = {
 					{ 51.8, 39.0, SILITHUS },
+				},
+			}),
+			n(17068, {	-- Chief Expeditionary Requisitioner Enkles
+				coord = { 33.2, 51.0, SILITHUS },
+				races = ALLIANCE_ONLY,
+				groups = {
+					applyclassicphase(SOD_PHASE_SIX, i(232434, {timeline = { ADDED_1_15_5 }})),	-- Manual: Dense Runecloth Bandage (RECIPE!)
+					applyclassicphase(SOD_PHASE_SIX, i(232437, {timeline = { ADDED_1_15_5 }})),	-- Recipe: Darkclaw Bisque (RECIPE!)
+					applyclassicphase(SOD_PHASE_SIX, i(232443, {timeline = { ADDED_1_15_5 }})),	-- Recipe: Smoked Redgill (RECIPE!)
 				},
 			}),
 			n(15419, {	-- Kania <Enchanting Supplies>

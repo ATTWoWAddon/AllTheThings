@@ -1139,6 +1139,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				sourceQuests = { 49768 },	-- Nesingwary's Trek
 				provider = { "n", 123005 },	-- Hemet Nesingwary
 				coord = { 67.5, 17.7, ZULDAZAR },
+				isBreadcrumb = true,
 				groups = {
 					objective(1, {	-- 0/1 Wildtusk slain
 						provider = { "n", 123653 },	-- Wildtusk

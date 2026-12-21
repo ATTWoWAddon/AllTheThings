@@ -3273,6 +3273,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					{ 29.2, 33.1, LUNARFALL },	-- lvl 2/3 garrison
 				},
 				races = ALLIANCE_ONLY,
+				lockCriteria = { 1, "questID", 36160 },	-- Garrison Campaign: Every Rose Has Its Thorn (Baros Alexston leaves)
 				DisablePartySync = true,
 			}),
 			q(37669, {	-- Building For Professions
@@ -4371,6 +4372,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				qg = 88223,	-- Sergeant Crowler
 				coord = { 29.5, 16.4, LUNARFALL },	-- level 2 garrison
 				races = ALLIANCE_ONLY,
+				lockCriteria = { 1, "lvl", lvlsquish(100, 100, 40) },	-- replaced by the max level Shadowmoon Invasion! (36412)
 				DisablePartySync = true,
 				-- not a real invasion!  this is the trial one.
 				groups = {

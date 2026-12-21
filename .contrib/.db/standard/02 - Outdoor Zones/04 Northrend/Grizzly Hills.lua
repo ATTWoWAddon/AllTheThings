@@ -2094,6 +2094,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12802,	-- My Heart is in Your Hands
 					qg = 26701,	-- Image of Drakuru
 					coord = { 44.9, 28.3, GRIZZLY_HILLS },
+					cost = {{ "i", 36758, 5 }},	-- 5x Sacred Mojo
 					groups = {
 						objective(1, {	-- 0/1 Drakkari Tablets
 							providers = {
@@ -2535,7 +2536,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					cr = 26270,	-- Iron Rune-Shaper
 				}),
 				i(36758, {	-- Sacred Mojo
-					description = "Only used for a given quest, can otherwise be vendored.",
+					crs = {
+						26795,	-- Drakkari Oracle
+						26797,	-- Drakkari Protector
+					},
 				}),
 				i(46108, {	-- Technique: Rituals of the New Moon
 					crs = {

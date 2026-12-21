@@ -842,7 +842,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 58.0, 16.8, STORMWIND_CITY },
 				},
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { WARRIOR },
 				isBreadcrumb = true,
 				lvl = 20,

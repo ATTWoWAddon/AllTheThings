@@ -4988,6 +4988,12 @@ ExportDB.SeasonOfDiscoveryReagentsDB = {
 	[13513] = {	-- Flask of Chromatic Resistance
 		[1213552] = { 233962, 1 },	-- Flask of Madness
 	},
+	[13758] = {	-- Raw Redgill
+		[470370] = { 232438, 1 },	-- Smoked Redgill
+	},
+	[13888] = {	-- Darkclaw Lobster
+		[470359] = { 232436, 1 },	-- Darkclaw Bisque
+	},
 	[13926] = {	-- Golden Pearl
 		[461708] = { 227861, 2 },	-- Incandescent Mooncloth Robe
 	},
@@ -5082,6 +5088,9 @@ ExportDB.SeasonOfDiscoveryReagentsDB = {
 		[463972] = { 228994, 2 },	-- Bottomless Bag
 		[471400] = { 232611, 2 },	-- Magnificent Trollshine
 		[1213600] = { 233993, 4 },	-- Enchanted Stopwatch
+	},
+	[14530] = {	-- Heavy Runecloth Bandage
+		[470349] = { 232433, 2 },	-- Dense Runecloth Bandage
 	},
 	[15407] = {	-- Cured Rugged Hide
 		[446192] = { 220745, 2 },	-- Membrane of Dark Neurosis
@@ -5393,6 +5402,9 @@ ExportDB.SeasonOfDiscoveryReagentsDB = {
 		[446238] = { 221027, 10 },	-- Void-Powered Protector's Vambraces
 		[448085] = { 222952, 10 },	-- Flask of Restless Dreams
 		[451706] = { 220741, 10 },	-- Screaming Chain Pauldrons
+	},
+	[227813] = {	-- Drinkable Stratholme Holy Water
+		[470359] = { 232436, 1 },	-- Darkclaw Bisque
 	},
 	[234003] = {	-- Obsidian-Infused Thorium Bar
 		[1213481] = { 233795, 3 },	-- Razorspike Headcage

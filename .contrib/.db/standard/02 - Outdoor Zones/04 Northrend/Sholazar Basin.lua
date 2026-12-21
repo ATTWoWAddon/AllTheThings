@@ -406,6 +406,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						objective(3, {	-- 0/1 Suntouched Water
 							provider = { "i", 39576 },	-- Suntouched Water
+							coord = { 33.8, 52.3, SHOLAZAR_BASIN },
 						}),
 					},
 				}),

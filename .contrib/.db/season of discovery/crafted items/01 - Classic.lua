@@ -532,6 +532,7 @@ root(ROOTS.Craftables, {
 		i(3664),	-- Crocolisk Gumbo
 		i(3662),	-- Crocolisk Steak
 		i(3665),	-- Curiously Tasty Omelet
+		applyclassicphase(SOD_PHASE_SIX, i(232436, {timeline = { ADDED_1_15_5 }})),	-- Darkclaw Bisque
 		i(5478),	-- Dig Rat Stew
 		applyclassicphase(PHASE_FIVE, i(21023)),	-- Dirge's Kickin' Chimaerok Chops
 		i(12217),	-- Dragonbreath Chili
@@ -580,6 +581,7 @@ root(ROOTS.Craftables, {
 		i(787),	-- Slitherskin Mackerel
 		i(6890),	-- Smoked Bear Meat
 		applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20452)),	-- Smoked Desert Dumplings
+		applyclassicphase(SOD_PHASE_SIX, i(232438, {timeline = { ADDED_1_15_5 }})),	-- Smoked Redgill
 		i(21072),	-- Smoked Sagefish
 		i(3729),	-- Soothing Turtle Bisque
 		i(12216),	-- Spiced Chili Crab
@@ -1014,6 +1016,7 @@ root(ROOTS.Craftables, {
 	}),
 	prof(FIRST_AID, {
 		i(6452),	-- Anti-Venom
+		applyclassicphase(SOD_PHASE_SIX, i(232433, {timeline = { ADDED_1_15_5 }})),	-- Dense Runecloth Bandage
 		i(2581),	-- Heavy Linen Bandage
 		i(8545),	-- Heavy Mageweave Bandage
 		i(14530),	-- Heavy Runecloth Bandage

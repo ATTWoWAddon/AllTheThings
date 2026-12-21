@@ -7,6 +7,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 		q(89388, {	-- Voidstorm
 			provider = { "n", 240523 },	-- Scouting Map
 			coord = { 45.5, 70.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+			isBreadcrumb = true,
 		}),
 		header(HEADERS.Achievement, 41806, {	-- Voidstorm
 			header(HEADERS.AchCriteria, 41806.01, {	-- Into the Abyss
@@ -60,7 +61,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					},
 				}),
 				q(86543, {	-- Magisters' Terrace: Homecoming
-					sourceQuests = { 92061 },	-- Rising Storm
+					sourceQuests = {
+						92061,	-- Rising Storm
+						89388,	-- Voidstorm
+					},
+					sourceQuestNumRequired = 1,
 					provider = { "n", 235386 },	-- Magister Umbric
 					coord = { 45.3, 70.2, MAP.MIDNIGHT.SILVERMOON_CITY },
 					groups = {

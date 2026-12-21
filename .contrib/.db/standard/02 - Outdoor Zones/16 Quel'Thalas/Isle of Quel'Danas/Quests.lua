@@ -391,6 +391,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 			--lockCriteria = { 1, "questID", TODO },	-- TODO
 			provider = { "n", 240523 },	-- Scouting Map
 			coord = { 45.5, 70.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+			isBreadcrumb = true,
 		}),
 		-- due to hqt after this quest, I currently treat this as end of all intro part for Midnight
 		n(BONUS_OBJECTIVES, {

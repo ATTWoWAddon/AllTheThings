@@ -6077,8 +6077,18 @@ r(28472,{b=1,itemID=22771,learnedAt=300,minReputation={609,21000},phase=1610,q=1
 r(24851,{b=1,itemID=20511,learnedAt=300,minReputation={609,21000},phase=1609,q=1,requireSkill=165}),
 r(24848,{b=1,itemID=20508,learnedAt=300,minReputation={609,21000},phase=1609,q=1,requireSkill=165}),
 r(24703,{b=1,itemID=20382,learnedAt=300,minReputation={609,42000},phase=1609,q=1,requireSkill=10656})}}),
+n(17070,{coords={
+[1451]={{50.8,69.6}}},r=1,g={
+r(470349,{awp=11505,itemID=232434,learnedAt=315,phase=1610,q=1,requireSkill=129}),
+r(470359,{awp=11505,itemID=232437,learnedAt=325,phase=1610,q=1,requireSkill=185}),
+r(470370,{awp=11505,itemID=232443,learnedAt=325,phase=1610,q=1,requireSkill=185})}}),
 n(15174,{coords={
 [1451]={{51.8,39}}}}),
+n(17068,{coords={
+[1451]={{33.2,51}}},r=2,g={
+r(470349,{awp=11505,itemID=232434,learnedAt=315,phase=1610,q=1,requireSkill=129}),
+r(470359,{awp=11505,itemID=232437,learnedAt=325,phase=1610,q=1,requireSkill=185}),
+r(470370,{awp=11505,itemID=232443,learnedAt=325,phase=1610,q=1,requireSkill=185})}}),
 n(15419,{coords={
 [1451]={{52,39.7}}},sym={{"select","itemID",20753,20752,20758,22307,6342}},g={
 r(25081,{b=1,itemID=20732,learnedAt=300,minReputation={609,3000},phase=1610,q=1,requireSkill=333}),
@@ -10369,7 +10379,7 @@ q(3630,{altQuests={3526,3629,3632,3633,3634,3635,3637,4181},coords={
 q(3629,{altQuests={3526,3630,3632,3633,3634,3635,3637,4181},coords={
 [1453]={{55,8.6}}},learnedAt=200,lvl=30,qgs={5518},qis={10789},r=2,requireSkill=202}),
 q(1700,{c={1},coords={
-[1453]={{58,16.8}}},isBreadcrumb=1,lvl=20,nextQuests={1705},qgs={5413},qis={6926},r=2,sourceQuests={1701}}),
+[1453]={{58,16.8}}},isBreadcrumb=1,lvl=20,nextQuests={1705},qgs={5413},qis={6926},races={1},sourceQuests={1701}}),
 q(1706,{c={1},coords={
 [1453]={{51.6,12.2}}},lvl=20,qgs={1416},r=2,sourceQuests={1705},g={
 s(158730,6971,{b=1,c={1},f=6,loc=40,q=2})}}),
