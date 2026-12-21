@@ -2417,10 +2417,14 @@ app.AddEventHandler("OnBeforeRecalculate", function()
 		app.HandleEvent("OnSettingsNeedsRefresh")
 	end
 end)
+-- A change of settings applies its filters right away (UpdateMode), whether or not it refreshes. Only with
+-- Skip:AutoRefresh does one wait for a refresh: until then, NeedsRefresh shows the 'after refresh' mode text. Once a
+-- refresh has been done, that text goes: refresh the settings for it. Nothing else needs to be done again (another
+-- UpdateMode here would apply every filter and refresh the settings once more after every refresh)
 app.AddEventHandler("OnRefreshComplete", function()
+	if not settings.NeedsRefresh then return end
 	settings.NeedsRefresh = nil
-	-- Need to update the Settings window as well if User does not have auto-refresh for Settings
-	settings:UpdateMode()
+	settings:Refresh()
 end)
 local LastSettingsChangeUpdate
 app.AddEventHandler("OnRecalculateDone", function()
