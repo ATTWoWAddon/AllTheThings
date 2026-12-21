@@ -427,14 +427,26 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					objective(1, {	-- Relic of the Fang
-						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
+					objective(1, {	-- 0/1 Relic of the Fang
+						providers = {
+							{ "i", 280502 },	-- Relic of the Fang (QI!)
+							{ "o", 672821 },	-- Relic of the Fang
+						},
+						coord = { 72.4, 66.0, MAP.MOONGLADE },
 					}),
-					objective(2, {	-- Relic of the Claw
-						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
+					objective(2, {	-- 0/1 Relic of the Claw
+						providers = {
+							{ "i", 280679 },	-- Relic of the Claw (QI!)
+							{ "o", 673093 },	-- Relic of the Claw
+						},
+						coord = { 75.3, 67.3, MAP.MOONGLADE },
 					}),
-					objective(3, {	-- Relic of the Silent Shadow
-						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+					objective(3, {	-- 0/1 Relic of the Silent Shadow
+						providers = {
+							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+							{ "o", 673094 },	-- Relic of the Silent Shadow
+						},
+						coord = { 74.4, 65.4, MAP.MOONGLADE },
 					}),
 				},
 			}),
@@ -464,14 +476,26 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					objective(1, {	-- Relic of the Fang
-						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
+					objective(1, {	-- 0/1 Relic of the Fang
+						providers = {
+							{ "i", 280502 },	-- Relic of the Fang (QI!)
+							{ "o", 672821 },	-- Relic of the Fang
+						},
+						coord = { 72.4, 66.0, MAP.MOONGLADE },
 					}),
-					objective(2, {	-- Relic of the Claw
-						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
+					objective(2, {	-- 0/1 Relic of the Claw
+						providers = {
+							{ "i", 280679 },	-- Relic of the Claw (QI!)
+							{ "o", 673093 },	-- Relic of the Claw
+						},
+						coord = { 75.3, 67.3, MAP.MOONGLADE },
 					}),
-					objective(3, {	-- Relic of the Silent Shadow
-						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+					objective(3, {	-- 0/1 Relic of the Silent Shadow
+						providers = {
+							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+							{ "o", 673094 },	-- Relic of the Silent Shadow
+						},
+						coord = { 74.4, 65.4, MAP.MOONGLADE },
 					}),
 				},
 			}),
@@ -491,14 +515,26 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					objective(1, {	-- Relic of the Fang
-						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
+					objective(1, {	-- 0/1 Relic of the Fang
+						providers = {
+							{ "i", 280502 },	-- Relic of the Fang (QI!)
+							{ "o", 672821 },	-- Relic of the Fang
+						},
+						coord = { 72.4, 66.0, MAP.MOONGLADE },
 					}),
-					objective(2, {	-- Relic of the Claw
-						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
+					objective(2, {	-- 0/1 Relic of the Claw
+						providers = {
+							{ "i", 280679 },	-- Relic of the Claw (QI!)
+							{ "o", 673093 },	-- Relic of the Claw
+						},
+						coord = { 75.3, 67.3, MAP.MOONGLADE },
 					}),
-					objective(3, {	-- Relic of the Silent Shadow
-						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+					objective(3, {	-- 0/1 Relic of the Silent Shadow
+						providers = {
+							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+							{ "o", 673094 },	-- Relic of the Silent Shadow
+						},
+						coord = { 74.4, 65.4, MAP.MOONGLADE },
 					}),
 				},
 			}),

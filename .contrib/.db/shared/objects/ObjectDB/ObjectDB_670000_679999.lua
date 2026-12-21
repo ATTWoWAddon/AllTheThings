@@ -507,6 +507,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "雷霆妖術面具",
 		},
 	},
+[672821] = {
+		readable = "Relic of the Fang",
+		model = 201095,
+		text = {
+			en = "Relic of the Fang",
+		},
+	},
 [673085] = {
 		readable = "Tarantula Egg",
 		model = 200974,
@@ -522,6 +529,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Яйцо тарантула",
 			cn = "狼蛛卵",
 			tw = "狼蛛卵",
+		},
+	},
+[673093] = {
+		readable = "Relic of the Claw",
+		model = 201095,
+		text = {
+			en = "Relic of the Claw",
+		},
+	},
+[673094] = {
+		readable = "Relic of the Silent Shadow",
+		model = 201095,
+		text = {
+			en = "Relic of the Silent Shadow",
 		},
 	},
 [673101] = {
