@@ -657,6 +657,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			q(98397, {	-- To Darnassus
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
+				maps = { MAP.DARNASSUS },
 				races = { NIGHTELF, SKYBORNE_ALLIANCE },
 				classes = { DRUID },
 				lvl = 20,
@@ -665,6 +666,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			q(98362, {	-- To Thunder Bluff
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
+				maps = { MAP.THUNDER_BLUFF },
 				races = { TAUREN, SKYBORNE_HORDE },
 				classes = { DRUID },
 				lvl = 20,
