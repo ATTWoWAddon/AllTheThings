@@ -92,6 +92,11 @@ for i=2,MaxLayer do
 end
 local ContainsTypesIndicators
 app.AddEventHandler("OnStartup", function() ContainsTypesIndicators = app.Modules.Fill.Settings.Icons end)
+-- Quest Objectives which the 'Objectives' Information Type already showed in this tooltip (on the quest's own
+-- objective lines), keyed by the Objective group. The Contains list skips them (their children still show), and
+-- the table is cleared once the Contains list is built so nothing carries over to the next tooltip.
+local MergedObjectives = setmetatable({}, { __mode = "k" })
+app.TooltipMergedObjectives = MergedObjectives
 local function BuildContainsInfo(root, entries, indent, layer)
 	local subgroups = root and root.g
 	if not subgroups or #subgroups == 0 then return end
@@ -100,7 +105,8 @@ local function BuildContainsInfo(root, entries, indent, layer)
 		-- If there's progress to display for a non-sourceIgnored group, then let's summarize a bit better.
 		if group.visible and not group.sourceIgnored and not group.skipContains then
 			-- Special case to ignore 'container' layers where the container is a Header which matches the ItemID of the parent
-			if group.headerID and group.headerID == root.itemID then
+			-- (and Objectives already shown on the quest's objective lines)
+			if (group.headerID and group.headerID == root.itemID) or MergedObjectives[group] then
 				BuildContainsInfo(group, entries, indent, layer)
 			else
 				-- Count it, but don't actually add it to entries if it meets the limit
@@ -202,6 +208,7 @@ local function AddContainsData(group, tooltipInfo)
 	ContainsLimit = app.Settings:GetTooltipSetting("ContainsCount") or 25;
 	ContainsExceeded = 0;
 	BuildContainsInfo(group, entries, 1, 1)
+	wipe(MergedObjectives)
 	-- app.Debugging = nil;
 	-- app.PrintDebug(entries and #entries,"contains entries")
 	if #entries > 0 then

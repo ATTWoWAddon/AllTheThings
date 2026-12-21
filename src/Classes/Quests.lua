@@ -2288,10 +2288,13 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 });
 app.AddEventHandler("OnLoad", function()
 	app.Settings.CreateInformationType("Objectives", {
-		priority = 2.9,
+		-- (just before SummarizeThings at 2.9, which leaves out the Objectives shown here)
+		priority = 2.89,
 		text = L.OBJECTIVES,
 		Process = function(t, reference, tooltipInfo)
 			if reference.questID and not reference.objectiveID then
+				local merged = app.TooltipMergedObjectives
+				if merged then wipe(merged) end
 				local objectified = false;
 				local _, objective = GetQuestLogText(reference.questID);
 				if objective then
@@ -2318,6 +2321,21 @@ app.AddEventHandler("OnLoad", function()
 								r = 1, g = 1, b = 1,
 							}
 						end
+						-- ATT's own Objective groups under this quest, by objectiveID: a quest objective line with a
+						-- matching Objective takes that Objective's look (icon and progress), keeps
+						-- its own text and color, and the Objective is then left out of the Contains list
+						local merged = app.TooltipMergedObjectives
+						local attObjectives
+						local g = reference.g
+						if g and merged then
+							for _,o in ipairs(g) do
+								-- (hidden ones too: a finished Objective is hidden, but the game still shows its line)
+							if o.objectiveID and not o.sourceIgnored and not o.skipContains then
+									attObjectives = attObjectives or {}
+									attObjectives[o.objectiveID] = o
+								end
+							end
+						end
 						for i,objective in ipairs(objectives) do
 							local text = objective.text;
 							if text then
@@ -2336,12 +2354,32 @@ app.AddEventHandler("OnLoad", function()
 								reference.working = true;
 							end
 
-							tooltipInfo[#tooltipInfo+1] = {
-								left = "  " .. text,
-								right = app.GetCompletionIcon(objective.finished or questComplete),
-								r = 1, g = 1, b = 1,
-								wrap = true,
-							}
+							local attObjective = attObjectives and attObjectives[i]
+							if attObjective then
+								merged[attObjective] = true
+								-- (no row indicator: the completion already shows on the right)
+								local prefix = ""
+								local icon = attObjective.icon
+								if icon then prefix = "|T" .. icon .. ":0|t " end
+								tooltipInfo[#tooltipInfo+1] = {
+									left = "  " .. prefix .. text,
+									right = app.GetProgressTextForRow(attObjective, true),
+									r = 1, g = 1, b = 1,
+									wrap = true,
+								}
+							else
+								-- (lines without an ATT Objective still get the icon an Objective falls back to,
+								-- so they line up with the merged lines of the same quest)
+								if attObjectives then
+									text = "|T" .. (reference.icon or 311226) .. ":0|t " .. text
+								end
+								tooltipInfo[#tooltipInfo+1] = {
+									left = "  " .. text,
+									right = app.GetCompletionIcon(objective.finished or questComplete),
+									r = 1, g = 1, b = 1,
+									wrap = true,
+								}
+							end
 						end
 					end
 				end
