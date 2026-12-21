@@ -1,6 +1,7 @@
 -- Memory Lib
 -- Estimates where ATT's memory sits, by walking every table which can be reached from the addon.
 --   /att memory			walks and shows the report in a copyable box (add a number for more rows)
+--   /att memory reads		reloads the UI and records which search cache lists get asked for, for the report
 -- The same from code: AllTheThings.Memory.Report(rows)
 -- What it can see: tables reachable from the addon table and its saved variables (fields, keys and metatables).
 -- What it can not see: tables only held by a file's local variables or by a function, the functions' own code,
@@ -32,6 +33,25 @@ local ExtraRoots = {}
 Memory.AddRoot = function(name, t)
 	ExtraRoots[#ExtraRoots + 1] = { name = name, t = t }
 end
+-- Which lists of the search caches were asked for by id, and how often the whole table of a field was asked for.
+-- Recorded from the next load on (once), to see how much storing a lone Thing without a list of its own would save
+local ReadLists, ReadContainers
+Memory.TrackReadsOnNextLoad = function()
+	AllTheThingsSavedVariables.MemoryReadsOnNextLoad = true
+end
+local loader = CreateFrame("Frame")
+loader:RegisterEvent("ADDON_LOADED")
+loader:SetScript("OnEvent", function(self, _, addonName)
+	if addonName ~= appName then return end
+	self:UnregisterEvent("ADDON_LOADED")
+	local saved = AllTheThingsSavedVariables
+	if saved and saved.MemoryReadsOnNextLoad then
+		saved.MemoryReadsOnNextLoad = nil
+		ReadLists, ReadContainers = setmetatable({}, { __mode = "k" }), {}
+		app.SetCacheReadTracking(ReadLists, ReadContainers)
+		app.print("Memory: recording which search cache lists are asked for. '/att memory' shows them.")
+	end
+end)
 
 local function Add(bucket, name, bytes)
 	local row = bucket[name]
@@ -305,11 +325,28 @@ local function Walk(rows)
 			local allIDs, allEmpty, allOne, allBytes = 0, 0, 0, 0
 			-- (a list or a field's table can be used under more than one name: its memory is only counted the first time)
 			local seenTables, sharedLists = {}, 0
+			-- with '/att memory reads': the lists with one Thing which nothing asked for by id, and of those the ones in
+			-- a field whose whole table was never asked for either
+			local unreadOne, untouchedOne = 0, 0
+			-- (a table used under two field names was asked for as often as both of them together)
+			local askedFor = {}
+			if ReadContainers then
+				for _,cache in next,extra.t do
+					if type(cache) == "table" then
+						for field,container in next,cache do
+							if type(container) == "table" then
+								askedFor[container] = (askedFor[container] or 0) + (ReadContainers[field] or 0)
+							end
+						end
+					end
+				end
+			end
 			for cacheName,cache in next,extra.t do
 				if type(cache) == "table" then
 					for field,container in next,cache do
 						if type(container) == "table" then
-							local ids, empty, one, slots, own = 0, 0, 0, 0, 0
+							local ids, empty, one, slots, own, unread = 0, 0, 0, 0, 0, 0
+							local asked = askedFor[container] or 0
 							local sameTable = seenTables[container]
 							seenTables[container] = true
 							for _,things in next,container do
@@ -321,6 +358,7 @@ local function Walk(rows)
 										seenTables[things] = true
 										own = own + 1
 										slots = slots + count
+										if count == 1 and ReadLists and not ReadLists[things] then unread = unread + 1 end
 									elseif not sameTable then
 										sharedLists = sharedLists + 1
 									end
@@ -330,6 +368,11 @@ local function Walk(rows)
 								local bytes = sameTable and 0 or (TABLE_BYTES + HashCapacity(ids) * NODE_BYTES + own * TABLE_BYTES + slots * SLOT_BYTES)
 								list[#list + 1] = { bytes = bytes, text = ("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | %s.%s%s"):format(
 									bytes / MB, ids, empty, one, tostring(cacheName), tostring(field), sameTable and " (the same table as another field)" or "") }
+								if ReadLists then
+									list[#list].text = list[#list].text .. (" | %d not asked for by id, table asked for %d times"):format(unread, asked)
+									unreadOne = unreadOne + unread
+									if asked == 0 then untouchedOne = untouchedOne + unread end
+								end
 								allIDs, allEmpty, allOne, allBytes = allIDs + ids, allEmpty + empty, allOne + one, allBytes + bytes
 							end
 						end
@@ -341,6 +384,12 @@ local function Walk(rows)
 			Line("Search caches by cache and field (estimate | ids | lists with nothing in them | lists with one Thing):")
 			Line("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | all of them", allBytes / MB, allIDs, allEmpty, allOne)
 			Line("Lists which two fields share (counted once): %d", sharedLists)
+			if ReadLists then
+				Line("Lists with one Thing which nothing asked for by id since the load: %d (%.2f MB)", unreadOne, unreadOne * (TABLE_BYTES + SLOT_BYTES) / MB)
+				Line("  of those, in a field whose whole table was never asked for: %d (%.2f MB)", untouchedOne, untouchedOne * (TABLE_BYTES + SLOT_BYTES) / MB)
+			else
+				Line("('/att memory reads' reloads and records which lists get asked for)")
+			end
 			for j=1,math.min(rows, #list) do Line(list[j].text) end
 			if #list > rows then Line("(%d more rows)", #list - rows) end
 		end

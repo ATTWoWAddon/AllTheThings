@@ -40,23 +40,35 @@ local ipairs, print, type, math_floor
 	= ipairs, print, type, math.floor
 local ArrayAppend = app.ArrayAppend
 
+-- Only assigned while '/att memory reads' is recording (see lib/Memory.lua): the lists which were asked for by id,
+-- and how often the whole table of a field was asked for
+local ReadLists, ReadContainers
+app.SetCacheReadTracking = function(lists, containers)
+	ReadLists, ReadContainers = lists, containers
+end
+
 -- All Cache Searching
 app.SearchForFieldInAllCaches = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field from all established data caches.
 	local groups = {};
+	local list
 	for _,cache in next,AllCaches do
-		ArrayAppend(groups, cache[field][id]);
+		list = cache[field][id]
+		if ReadLists then ReadLists[list] = true end
+		ArrayAppend(groups, list);
 	end
 	return groups;
 end;
 app.SearchForManyInAllCaches = function(field, ids)
 	-- Returns: A table containing all groups which contain the provided each of the provided ids for a given field from all established data caches.
 	local groups = {};
-	local fieldCache;
+	local fieldCache, list;
 	for _,cache in next,AllCaches do
 		fieldCache = cache[field];
 		for i=1,#ids do
-			ArrayAppend(groups, fieldCache[ids[i]]);
+			list = fieldCache[ids[i]]
+			if ReadLists then ReadLists[list] = true end
+			ArrayAppend(groups, list);
 		end
 	end
 	return groups;
@@ -69,22 +81,30 @@ end
 -- Cache-Based Searching
 app.GetField = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
-	return currentCache[field][id];
+	local list = currentCache[field][id];
+	if ReadLists then ReadLists[list] = true end
+	return list;
 end
 app.GetFieldContainer = function(field)
 	-- Returns: A table containing all groups which contain a given field.
+	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
 	return currentCache[field];
 end
 local function GetRawField(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
 	-- NOTE: Can be nil for simplicity in use
 	local container = rawget(currentCache, field)
-	if container then return rawget(container, id) end
+	if container then
+		local list = rawget(container, id)
+		if ReadLists and list then ReadLists[list] = true end
+		return list
+	end
 end
 app.GetRawField = GetRawField;
 app.GetRawFieldContainer = function(field)
 	-- Returns: The actual table containing all groups which contain a given field
 	-- NOTE: Can be nil for simplicity in use
+	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
 	return rawget(currentCache, field);
 end
 
@@ -104,6 +124,7 @@ local function BuildFieldContainerRecursively(group, field, cache)
 end
 app.SearchForFieldContainer = function(field)
 	-- Returns: A table containing all groups which contain a given field.
+	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
 	local cache = rawget(currentCache, field);
 	if not cache then
 		-- Build the cache now, this will create and store it in the current cache
@@ -114,7 +135,9 @@ app.SearchForFieldContainer = function(field)
 end
 app.SearchForField = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
-	return currentCache[field][id];
+	local list = currentCache[field][id];
+	if ReadLists then ReadLists[list] = true end
+	return list;
 end
 
 -- Recursive Searching

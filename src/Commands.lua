@@ -300,13 +300,19 @@ end, {
 -- Allows a user to use /att memory [rows]
 -- to see an estimate of where ATT's memory sits (see lib/Memory.lua)
 app.ChatCommands.Add("memory", function(args)
+	if args[1] and args[1]:lower() == "reads" then
+		app.Memory.TrackReadsOnNextLoad()
+		ReloadUI()
+		return true
+	end
 	app.Memory.Report(tonumber(args[1]))
 	return true
 end, {
 	Category = "Debugging",
-	"Usage : /att memory [rows]",
+	"Usage : /att memory [rows|reads]",
 	"Estimates where ATT's memory sits and shows it in a box to copy from. The game may stutter for a few seconds.",
 	"Add a number for more rows in each section.",
+	"reads: reloads the UI and records which search cache lists get asked for, which the next report then shows.",
 })
 -- Add a Command that lets players toggle how ATT loads to potentially facilitate script timeout restrictions
 app.ChatCommands.Add("use-progressive-loading", function(args)
