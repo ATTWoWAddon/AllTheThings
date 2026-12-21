@@ -102,7 +102,8 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				classes = { DRUID },
 				lvl = 10,
 			}),
-			q(98731, {	-- Blessings of the Great Cat Spirit
+			q(98731, {	-- Blessings of the Great Cat Spirit [A]
+				sourceQuest = 98396,	-- The Great Cat Spirit (3/3) [A]
 				qg = 11957,	-- Great Cat Spirit
 				coord = { 54.5, 74.8, MAP.MOONGLADE },
 				races = { NIGHTELF },
@@ -110,9 +111,10 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
-			q(98739, {	-- Blessings of the Great Cat Spirit
+			q(98739, {	-- Blessings of the Great Cat Spirit [H]
+				sourceQuest = 98342,	-- The Great Cat Spirit (3/3) [H]
 				qg = 11957,	-- Great Cat Spirit
-				coord = { 58.39, 73.52, MAP.MOONGLADE },
+				coord = { 54.5, 75.0, MAP.MOONGLADE },
 				races = { TAUREN },
 				classes = { DRUID },
 				lvl = 20,
@@ -399,34 +401,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				races = HORDE_ONLY,
 				lvl = 54,
 			}),
-			q(98340, {	-- The Great Cat Spirit
-				qg = 3033,	-- Turak Runetotem <Druid Trainer>
-				coord = { 76.4, 27.6, MAP.THUNDER_BLUFF },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = { TAUREN },
-				classes = { DRUID },
-				lvl = 20,
-			}),
-			q(98342, {	-- The Great Cat Spirit
-				qg = 11957,	-- Great Cat Spirit
-				coord = { 58.39, 73.52, MAP.MOONGLADE },
-				races = { TAUREN },
-				classes = { DRUID },
-				lvl = 20,
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				groups = {
-					objective(1, {	-- Relic of the Fang
-						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
-					}),
-					objective(2, {	-- Relic of the Claw
-						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
-					}),
-					objective(3, {	-- Relic of the Silent Shadow
-						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
-					}),
-				},
-			}),
-			q(98393, {	-- The Great Cat Spirit
+			q(98393, {	-- The Great Cat Spirit (1/3) [A]
 				qg = 4217,	-- Mathrengyl Bearwalker
 				coord = { 35.2, 8.0, MAP.DARNASSUS },
 				races = { NIGHTELF, SKYBORNE_ALLIANCE },
@@ -434,7 +409,8 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
-			q(98394, {	-- The Great Cat Spirit
+			q(98394, {	-- The Great Cat Spirit (2/3) [A]
+				sourceQuest = 98393,	-- The Great Cat Spirit (1/3) [A]
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
 				races = { NIGHTELF },
@@ -442,10 +418,10 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
-			q(98396, {	-- The Great Cat Spirit
-				sourceQuests = { 98394 },	-- The Great Cat Spirit
+			q(98396, {	-- The Great Cat Spirit (3/3) [A]
+				sourceQuest = 98394,	-- The Great Cat Spirit (2/3) [A]
 				qg = 11957,	-- Great Cat Spirit
-				coord = { 58.39, 73.52, MAP.MOONGLADE },
+				coord = { 54.5, 75.0, MAP.MOONGLADE },
 				races = { NIGHTELF },
 				classes = { DRUID },
 				lvl = 20,
@@ -462,7 +438,16 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 					}),
 				},
 			}),
-			q(98405, {	-- The Great Cat Spirit
+			q(98340, {	-- The Great Cat Spirit (1/3) [H]
+				qg = 3033,	-- Turak Runetotem <Druid Trainer>
+				coord = { 76.4, 27.6, MAP.THUNDER_BLUFF },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = { TAUREN, SKYBORNE_HORDE },
+				classes = { DRUID },
+				lvl = 20,
+			}),
+			q(98405, {	-- The Great Cat Spirit (2/3) [H]
+				sourceQuest = 98340,	-- The Great Cat Spirit (1/3) [H]
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
 				races = { TAUREN },
@@ -470,8 +455,28 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			q(98342, {	-- The Great Cat Spirit (3/3) [H]
+				sourceQuest = 98405,	-- The Great Cat Spirit (2/3) [H]
+				qg = 11957,	-- Great Cat Spirit
+				coord = { 54.5, 75.0, MAP.MOONGLADE },
+				races = { TAUREN },
+				classes = { DRUID },
+				lvl = 20,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					objective(1, {	-- Relic of the Fang
+						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
+					}),
+					objective(2, {	-- Relic of the Claw
+						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
+					}),
+					objective(3, {	-- Relic of the Silent Shadow
+						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+					}),
+				},
+			}),
 			q(98341, {	-- The Great Windborne Cat Spirit
-				sourceQuest = 98340,	-- The Great Cat Spirit
+				sourceQuest = 98340,	-- The Great Cat Spirit (1/3) [H]
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.2, 30.4, MAP.MOONGLADE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
