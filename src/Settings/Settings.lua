@@ -707,6 +707,9 @@ settings.DeleteProfile = function(self, key)
 		if key == AllTheThingsProfiles.Assignments[app.GUID] then
 			AllTheThingsProfiles.Assignments[app.GUID] = nil
 			settings.ApplyProfile()
+			-- (a profile switch changes every setting at once: the UpdateMode which follows the deletion always
+			-- recalculates, whatever the Skip:AutoRefresh of the Default profile)
+			settings:ForceRefreshFromToggle()
 		end
 		-- deleting a profile used by other characters, they too will reset to default
 		for char,profKey in pairs(AllTheThingsProfiles.Assignments) do
@@ -868,7 +871,8 @@ settings.UpdateAutomaticProfile = function(self)
 		settings:Set("Profile:ShowProfileLoadedMessage", true)
 		settings:SetProfile(target)
 		settings:ApplyProfile()
-		settings:UpdateMode(1)
+		-- (a profile switch changes every setting at once, so it always recalculates, whatever the Skip:AutoRefresh of the new profile)
+		settings:UpdateMode("FORCE")
 		settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)
 	end
 end
@@ -2090,7 +2094,8 @@ local function ActivateProfileInDirection(self, direction)
 			settings:Set("Profile:ShowProfileLoadedMessage", true)
 			settings:SetProfile(nextKey)
 			settings:ApplyProfile()
-			settings:UpdateMode(1)
+			-- (a profile switch changes every setting at once, so it always recalculates, whatever the Skip:AutoRefresh of the new profile)
+			settings:UpdateMode("FORCE")
 			settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)
 		else
 			app.print(L.SWITCH_NO_NEXT_PROFILE)
