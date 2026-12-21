@@ -22,6 +22,14 @@ local SavedVariableNames = {
 	"AllTheThingsAD", "AllTheThingsProfiles", "AllTheThingsAuctionData", "AllTheThingsAuctionMarketData",
 	"AllTheThingsDebugData", "AllTheThingsHarvestItems", "AllTheThingsSettingsPerCharacter",
 }
+-- Fields which are worked out while playing: a Thing having the same in one as its parent is a coincidence, not
+-- something it was given by its parent
+local NotInherited = {
+	parent = true, sourceParent = true, total = true, progress = true, costTotal = true, upgradeTotal = true,
+	visible = true, forceShow = true, expanded = true, indent = true, back = true, nmc = true, nmr = true,
+	TLUG = true, _SettingsRefresh = true, _cached = true, window = true, filledType = true, filledCost = true,
+	collectibleAsCost = true, isCost = true, isOwnedCost = true, isUpgrade = true, AccessibilityScore = true,
+}
 -- Fields which only a Thing of the database has: only such a table is asked for its type,
 -- since asking any other table with a metatable could create fields in it
 local ThingFields = { "parent", "hash", "g", "total", "progress" }
@@ -234,6 +242,7 @@ local function Walk(rows)
 	end
 	local sinceYield, extrasQueued = 0, false
 	local copyCount, copyBytes = 0, 0
+	local sameFields, bySameField, sameThings, sameAllBytes, sameAllShrink = {}, {}, 0, 0, 0
 	-- (how many keys a table has in each range of ids: 1, 2, 3-4, 5-8, ... up to 2^ID_KEY_BUCKETS)
 	local ID_KEY_BUCKETS = 53
 	local idKeyCounts, emptySlots, idTables, listRoom = {}, 0, 0, 0
@@ -265,6 +274,9 @@ local function Walk(rows)
 			end
 		end
 
+		local parentThing = isThing and rawget(t, "parent")
+		if type(parentThing) ~= "table" then parentThing = nil end
+		local sameCount = 0
 		local arraySize, hashSize = #t, 0
 		-- (the whole-number keys from 1 up to the border '#t', and the ones past it)
 		local inSequence, pastSequence = 0, 0
@@ -285,6 +297,11 @@ local function Walk(rows)
 					end
 					row.count = row.count + 1
 					row.bytes = row.bytes + NODE_BYTES
+					-- (a field which holds what the same field of the parent holds: it could be read from there)
+					if parentThing and not NotInherited[k] and rawget(parentThing, k) == v then
+						sameCount = sameCount + 1
+						sameFields[sameCount] = k
+					end
 				end
 			end
 			Note(v, valueType)
@@ -338,6 +355,35 @@ local function Walk(rows)
 		nodeCount = nodeCount + capacity
 		Add(byRoot, root, bytes)
 		if isThing then
+			-- (per root: its Things, and the ones of them which were copied from elsewhere for a list)
+			local rootRow = byRoot[root]
+			rootRow.things = (rootRow.things or 0) + 1
+			rootRow.thingBytes = (rootRow.thingBytes or 0) + bytes
+			if rawget(t, "sourceParent") ~= nil then
+				rootRow.copies = (rootRow.copies or 0) + 1
+				rootRow.copyBytes = (rootRow.copyBytes or 0) + bytes
+			end
+			if sameCount > 0 then
+				local less = (capacity - HashCapacity(hashSize - 1)) * NODE_BYTES
+				for i=1,sameCount do
+					local row = bySameField[sameFields[i]]
+					if not row then
+						row = { name = sameFields[i], bytes = 0, count = 0, shrink = 0 }
+						bySameField[sameFields[i]] = row
+					end
+					row.count = row.count + 1
+					if less > 0 then
+						row.bytes = row.bytes + less
+						row.shrink = row.shrink + 1
+					end
+				end
+				sameThings = sameThings + 1
+				local all = (capacity - HashCapacity(hashSize - sameCount)) * NODE_BYTES
+				if all > 0 then
+					sameAllBytes = sameAllBytes + all
+					sameAllShrink = sameAllShrink + 1
+				end
+			end
 			local name = GetThingType(t)
 			Add(byClass, name, bytes)
 			local row = byClass[name]
@@ -423,11 +469,41 @@ local function Walk(rows)
 		Line("Not reached (file locals, function code, tables only functions hold): %.2f MB", addonKB / 1024 - reached / MB)
 	end
 	Section("Tables by root (the nearest one):", byRoot, "tables")
+	-- The Things of each root, and how many of them are copies made for its list (they have a 'sourceParent')
+	do
+		local list = {}
+		for _,row in pairs(byRoot) do
+			if row.things then list[#list + 1] = row end
+		end
+		table_sort(list, function(a, b) return a.thingBytes > b.thingBytes end)
+		Line("")
+		Line("Things by root (their own fields | Things | of which copies made for a list, with a 'sourceParent'):")
+		for i=1,math.min(rows, #list) do
+			local row = list[i]
+			Line("%8.2f MB | %8d Things | %8d copies, %8.2f MB | %s", row.thingBytes / MB, row.things, row.copies or 0, (row.copyBytes or 0) / MB, row.name)
+		end
+		if #list > rows then Line("(%d more rows)", #list - rows) end
+	end
 	for _,row in pairs(byClass) do
 		row.name = ("%s | %.1f fields | slots 4: %d, 8: %d, 16: %d, 32+: %d"):format(row.name, row.fields / row.count,
 			row[4] or 0, row[8] or 0, row[16] or 0, row[32] or 0)
 	end
 	Section("Things by type (only the Thing's own fields | average fields | how many have 4, 8, 16 or more hash slots):", byClass, "Things")
+	Line("")
+	-- Fields which hold what the same field of the Thing's parent holds
+	do
+		local list = {}
+		for _,row in pairs(bySameField) do list[#list + 1] = row end
+		table_sort(list, function(a, b) return a.bytes > b.bytes end)
+		Line("")
+		Line("Fields equal to the parent's, without the ones worked out while playing (memory saved if that field alone was read from the parent | Things with it equal | of which get a smaller hash part):")
+		Line("%8.2f MB | %8d Things | %8d smaller | every such field together", sameAllBytes / MB, sameThings, sameAllShrink)
+		for i=1,math.min(rows, #list) do
+			local row = list[i]
+			Line("%8.2f MB | %8d Things | %8d smaller | %s", row.bytes / MB, row.count, row.shrink, row.name)
+		end
+		if #list > rows then Line("(%d more rows)", #list - rows) end
+	end
 	Line("")
 	Line("What if (memory saved | Things which get a smaller hash part):")
 	for i=1,#whatIf do
