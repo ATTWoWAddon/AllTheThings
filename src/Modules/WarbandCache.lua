@@ -195,7 +195,7 @@ end
 
 -- Scan once per session, after the first full refresh
 local ScannedThisSession;
-app.AddEventHandler("OnRefreshCollectionsDone", function()
+app.AddEventHandler("OnRefreshComplete", function()
 	if ScannedThisSession or not app.Settings:GetTooltipSetting(SCAN_SETTING) then return end
 	ScannedThisSession = true;
 	api.Scan();

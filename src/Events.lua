@@ -238,6 +238,12 @@ local EventSequence = {
 	OnRefreshSettings = {
 		"OnSettingsRefreshed"
 	},
+	-- Refresh and Recalculate:
+	-- * OnRefreshCollections: reads what the game knows (collections, completed quests, ...), for a full refresh only
+	-- * OnBeforeRecalculate, OnRecalculate, OnRecalculateDone: work out what shows as collected from that and the
+	--   settings. A change of settings starts here, at OnRecalculate (see settings.UpdateMode)
+	-- * OnRefreshComplete: the last one, once all of it is up to date (windows, tooltips, caches, ...). It follows a
+	--   change of settings as well as a full refresh
 	OnRefreshCollections = {
 		"OnBeforeRecalculate",
 	},
@@ -249,9 +255,6 @@ local EventSequence = {
 	},
 	OnRecalculateDone = {
 		"OnRefreshComplete",
-	},
-	OnRefreshComplete = {
-		"OnRefreshCollectionsDone",
 	},
 	OnSavesUpdated = {
 		"OnRedrawWindows"

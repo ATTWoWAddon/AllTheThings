@@ -2415,7 +2415,7 @@ app.AddEventHandler("OnBeforeRecalculate", function()
 		app.HandleEvent("OnSettingsNeedsRefresh")
 	end
 end)
-app.AddEventHandler("OnRefreshCollectionsDone", function()
+app.AddEventHandler("OnRefreshComplete", function()
 	settings.NeedsRefresh = nil
 	-- Need to update the Settings window as well if User does not have auto-refresh for Settings
 	settings:UpdateMode()

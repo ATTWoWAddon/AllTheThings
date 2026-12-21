@@ -349,7 +349,8 @@ local function SyncPetIDSpeciesIDHelper()
 	end
 	-- app.PrintDebug("RCBP.SyncPetIDs.Done",i-1)
 end
-app.AddEventHandlerOnce("OnRefreshCollectionsDone", SyncPetIDSpeciesIDHelper)
+-- (the game's pet list, read once with the first refresh of the collections)
+app.AddEventHandlerOnce("OnRefreshCollections", SyncPetIDSpeciesIDHelper)
 end
 -- at some point speciesID began to be included in the Event payload, huzzah!
 app.AddEventRegistration("NEW_PET_ADDED", function(petID, speciesID)

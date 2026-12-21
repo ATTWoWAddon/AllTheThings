@@ -506,7 +506,7 @@ app.AddEventHandler("OnReady", function()
 			app.AddEventHandler("OnThingCollected", QueueRemoveCompletedWaypoints);
 			app.AddEventHandler("OnUpdateWindows", QueueRemoveCompletedWaypoints);
 			app.AddEventHandler("OnSavesUpdated", QueueRemoveCompletedWaypoints);
-			app.AddEventHandler("OnRefreshCollectionsDone", QueueRemoveCompletedWaypoints);
+			app.AddEventHandler("OnRefreshComplete", QueueRemoveCompletedWaypoints);
 		end
 	end
 end);

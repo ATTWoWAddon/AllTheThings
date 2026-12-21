@@ -59,13 +59,12 @@ local ATTAccountWideData, AccountSources, CharacterData
 local AccountUniqueSources = {}
 -- While the Unique pass (CollectUniqueAppearances below) goes through every SourceID over many frames, it collects into
 -- a table of its own, 'UniqueStaging', which takes the place of what AccountUniqueSources has once it is done: until
--- then everything still shows as collected as it was. 'UniqueCollecting': what is added comes from the pass itself.
--- What is collected meanwhile goes into both.
-local UniqueStaging, UniqueCollecting
+-- then everything still shows as collected as it was. What is collected meanwhile goes into the staging table as well.
+local UniqueStaging
 local function AccountUniqueSources_ADD(sourceID)
 	if UniqueStaging then
 		UniqueStaging[sourceID] = (UniqueStaging[sourceID] or 0) + 1
-		if UniqueCollecting then return end
+		return
 	end
 	AccountUniqueSources[sourceID] = (AccountUniqueSources[sourceID] or 0) + 1
 	-- app.PrintDebug("+UniqueSource",sourceID,AccountUniqueSources[sourceID])
@@ -798,28 +797,29 @@ end
 -- see app.CreateSlicedHandler. Neither empties what it fills before it starts: what is collected shows as it was
 -- until the pass has been through all of them (AccountSources is saved, so a pass which is cut short, by a logout or
 -- an error, would otherwise leave the account's Appearances uncollected until the next full refresh)
-local CurrentCharacterOnly
--- When the passes are needed: the SourceID pass at login, on a refresh of the collections, and once Appearances are
--- tracked after not being so; the Unique pass after it, and whenever Completionist or Main Only changes. A change of any
--- other setting needs neither (what is learned meanwhile updates both tables as it happens)
-local SourcesScanned, SourcesDirty, UniqueModeDone, UniqueModePass
+-- When the passes run: the SourceID pass on every refresh of the collections (OnRefreshCollections), whatever the
+-- settings, since AccountSources is account-wide saved data. The Unique pass on OnRecalculate, which follows every
+-- refresh and every change of settings, but only when the mode it was last done for (UniqueModePass) is not the current
+-- one: Completionist, Main Only or a profile switch change it, and the SourceID pass clears it. A change of any other
+-- setting needs neither (what is learned meanwhile updates both tables as it happens)
+local UniqueModePass
+-- The mode the Unique pass is done for: "None" while Appearances are not tracked, "Completionist" (nothing is
+-- unique-collected), "MainOnly" or "Unique"
 local function GetUniqueMode()
+	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return "None" end
 	return app.Settings:Get("Completionist") and "Completionist" or (app.Settings:Get("MainOnly") and "MainOnly" or "Unique")
 end
 -- For Unique Mode: grants collection of Appearances which match the Visual of explicitly known SourceIDs if other
 -- criteria (Race/Faction/Class) match as well using ATT info
-local CollectUniqueAppearances = app.CreateSlicedHandler(function()
+local CollectUniqueAppearances
+CollectUniqueAppearances = app.CreateSlicedHandler(function()
 	UniqueModePass = GetUniqueMode()
-	if UniqueModePass == "Completionist" then
+	if UniqueModePass == "Completionist" or UniqueModePass == "None" then
 		-- (nothing is unique-collected then)
-		UniqueStaging = nil;
-		wipe(AccountUniqueSources);
-		UniqueModeDone = UniqueModePass
 		return;
 	end
-	-- app.PrintDebug("Unique Refresh",app.MaxSourceID)
+	-- app.PrintDebug("Unique Refresh",app.MaxSourceID,UniqueModePass)
 	UniqueStaging = {};
-	CurrentCharacterOnly = app.Settings:Get("MainOnly");
 	-- Simply determine the max known SourceID from ATT cached sources
 	if not app.MaxSourceID then DetermineMaxATTSourceID() end
 	CurrentCharacterFilterIDSet = app.Presets[app.Class]
@@ -828,12 +828,15 @@ end, function(sourceID)
 	-- for each known source
 	if AccountSources[sourceID] == 1 then
 		-- collect shared visual sources
-		UniqueCollecting = true;
-		MarkUniqueCollectedSourcesBySource(sourceID, CurrentCharacterOnly)
-		UniqueCollecting = nil;
+		MarkUniqueCollectedSourcesBySource(sourceID, UniqueModePass == "MainOnly")
 	end
 end, function()
-	UniqueCollecting = true;
+	-- (the mode changed during the pass: what it found is for the old mode, so it starts over in the same Runner step)
+	if UniqueModePass ~= GetUniqueMode() then
+		UniqueStaging = nil;
+		CollectUniqueAppearances()
+		return
+	end
 	local brokenUniqueSources = ATTAccountWideData.BrokenUniqueSources;
 	if brokenUniqueSources then
 		local ItemSourceFilter = app.ItemSourceFilter;
@@ -850,7 +853,6 @@ end, function()
 			end
 		end
 	end
-	UniqueCollecting = nil;
 	-- (what the pass found takes the place of what was there, in the same table)
 	local found = UniqueStaging;
 	UniqueStaging = nil;
@@ -860,24 +862,20 @@ end, function()
 			AccountUniqueSources[sourceID] = count;
 		end
 	end
-	UniqueModeDone = UniqueModePass
-	-- app.PrintDebug("Unique Refresh done")
+	-- app.PrintDebug("Unique Refresh done",UniqueModePass)
 end);
 -- Every SourceID which is known explicitly
 -- (C_TransmogCollection.PlayerKnowsSource is slower and provides less known sources...)
 -- Each step checks a block of SOURCES_PER_STEP SourceIDs: one check is far too cheap to be a step of its own
-local SOURCES_PER_STEP, ScanMaxSourceID = 1000
+local SOURCES_PER_STEP = 5000
 local RefreshAppearanceSources = app.CreateSlicedHandler(function()
-	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return; end
 	-- app.PrintDebug("RefreshAppearanceSources")
 	-- Simply determine the max known SourceID from ATT cached sources
 	if not app.MaxSourceID then DetermineMaxATTSourceID() end
-	ScanMaxSourceID = app.MaxSourceID
-	if not ScanMaxSourceID then return; end
-	return math.ceil(ScanMaxSourceID / SOURCES_PER_STEP);
+	return math.ceil(app.MaxSourceID / SOURCES_PER_STEP);
 end, function(block)
 	local last = block * SOURCES_PER_STEP
-	if last > ScanMaxSourceID then last = ScanMaxSourceID end
+	if last > app.MaxSourceID then last = app.MaxSourceID end
 	-- (each one is set to what it is now, collected or not: nothing is emptied beforehand)
 	for sourceID=(block - 1) * SOURCES_PER_STEP + 1,last do
 		if C_TransmogCollection_PlayerHasTransmogItemModifiedAppearance(sourceID) then
@@ -887,27 +885,23 @@ end, function(block)
 		end
 	end
 end, function()
-	-- app.PrintDebugPrior("Completionist Refresh done")
-	SourcesScanned, SourcesDirty = true, nil
-	-- (the Unique pass follows, as a step of its own)
-	UniqueModeDone = nil
-	app.HandleEvent("OnSourcesCollected")
+	-- app.PrintDebugPrior("RefreshAppearanceSources done")
+	-- (what is learned may have changed: the Unique pass is redone on the OnRecalculate which follows the refresh)
+	UniqueModePass = nil
 end, nil, 1);
--- Runs whichever of the two passes is needed (see SourcesScanned above)
-local function RecalculateAppearances()
-	if not (app.MODE_DEBUG or app.Settings:Get("Thing:Transmog")) then return end
-	if SourcesDirty or not SourcesScanned then
-		RefreshAppearanceSources()
-	elseif UniqueModeDone ~= GetUniqueMode() then
-		CollectUniqueAppearances()
-	end
-end
 -- Data.Sources only holds what the game says is learned (1 or nil), and Unique-collected Sources have a table of their
 -- own (AccountUniqueSources) which the Transmog class reads in Unique mode. So a change of settings only redoes the
 -- Unique pass, and only when the mode changed.
-app.AddEventHandler("OnRefreshCollections", function() SourcesDirty = true end)
-app.AddEventHandler("OnRecalculate", RecalculateAppearances)
-app.AddEventHandler("OnSourcesCollected", CollectUniqueAppearances)
+app.AddEventHandler("OnRefreshCollections", RefreshAppearanceSources)
+app.AddEventHandler("Transmog.CalculateUnique", CollectUniqueAppearances)
+-- since this event uses a Sliced Handler it MUST use a Runner or the first step is truncated
+app.DesignateRunnerEvent("Transmog.CalculateUnique")
+-- (a pass which is running already when the mode changes ignores this, and starts over by itself once it is done)
+app.AddEventHandler("OnRecalculate", function()
+	if UniqueModePass ~= GetUniqueMode() then
+		app.HandleEvent("Transmog.CalculateUnique")
+	end
+end)
 
 -- Adds necessary SourceID information for Item data into the Harvest variable
 app.SaveHarvestSource = function(data)

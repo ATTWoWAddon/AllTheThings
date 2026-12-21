@@ -540,7 +540,7 @@ app.AddEventHandler("OnReady", function()
 end);
 app.AddEventHandler("OnCurrentMapIDChanged", OnMapChanged);
 -- Rares that become complete move behind the ones still to do
-app.AddEventHandler("OnRefreshCollectionsDone", UpdateMacro);
+app.AddEventHandler("OnRefreshComplete", UpdateMacro);
 
 app.UpdateRareMacro = function()
 	LastMapID = nil;
