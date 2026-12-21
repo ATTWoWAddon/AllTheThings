@@ -1241,12 +1241,12 @@ end));
 local GetNumSavedInstances, GetServerTime, GetSavedInstanceInfo, GetSavedInstanceEncounterInfo, RequestRaidInfo
 	= GetNumSavedInstances, GetServerTime, GetSavedInstanceInfo, GetSavedInstanceEncounterInfo, RequestRaidInfo;
 local AfterCombatCallback = app.CallbackHandlers.AfterCombatCallback;
-local function RefreshSavesCallback()
+-- Reads the saved instances (lockouts) of this character into ATTCharacterData, and drops the expired ones of every
+-- character. Returns nothing when the game can't answer yet (still logging in, or no save info yet): the caller then
+-- tries again later. It does not say it is done (OnSavesUpdated): the caller decides whether that is needed
+local function ReadSaves()
 	-- While the player is still logging in, wait.
-	if not app.GUID then
-		AfterCombatCallback(RefreshSavesCallback);
-		return;
-	end
+	if not app.GUID then return end
 
 	-- Cache the lockouts across your account.
 	local serverTime = GetServerTime();
@@ -1277,8 +1277,7 @@ local function RefreshSavesCallback()
 	local saves = GetNumSavedInstances();
 	if not saves then
 		-- While the player is still waiting for information, wait.
-		AfterCombatCallback(RefreshSavesCallback);
-		return;
+		return
 	end
 
 	-- Update Saved Instances
@@ -1362,6 +1361,15 @@ local function RefreshSavesCallback()
 		end
 	end
 
+	return true
+end
+-- After a game event (UPDATE_INSTANCE_INFO, e.g. after a boss kill), or a read which had to wait: read the saves, then
+-- tell whatever shows them (OnSavesUpdated, which redraws the windows)
+local function RefreshSavesCallback()
+	if not ReadSaves() then
+		AfterCombatCallback(RefreshSavesCallback);
+		return;
+	end
 	-- Mark that we're done now.
 	app.HandleEvent("OnSavesUpdated");
 end
@@ -1376,8 +1384,15 @@ local function Event_UPDATE_INSTANCE_INFO()
 	AfterCombatCallback(RefreshSavesCallback);
 end
 app.AddEventRegistration("UPDATE_INSTANCE_INFO", Event_UPDATE_INSTANCE_INFO, true)
--- (the saved instances are read from the game on every refresh of the collections: they do not change with the settings)
-app.AddEventHandler("OnRefreshCollections", Event_UPDATE_INSTANCE_INFO);
+-- The saved instances are read from the game on every refresh of the collections (they do not change with the
+-- settings), right away so that the OnRefreshComplete which follows shows them: no OnSavesUpdated is needed then.
+-- When they can't be read yet (in combat, or the game isn't ready), they are read later and say so like a game event
+app.AddEventHandler("OnRefreshCollections", function()
+	app:UnregisterEvent("UPDATE_INSTANCE_INFO");
+	if InCombatLockdown() or not ReadSaves() then
+		AfterCombatCallback(RefreshSavesCallback);
+	end
+end);
 app.AddEventRegistration("BOSS_KILL", function(id, name, ...)
 	-- This is so that when you kill a boss, you can trigger
 	-- an automatic update of your saved instance cache.
