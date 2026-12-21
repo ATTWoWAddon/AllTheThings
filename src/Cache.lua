@@ -694,6 +694,23 @@ local function CacheByModItemID(group, modItemID)
 		rawset(mods, modItemID, { itemList[1], group })
 	end
 end
+-- An Item with a modID or bonusID is listed under its modItemID in both caches, and nothing else is: one list for both
+local function CacheByVariantModItemID(group, modItemID)
+	local mods = currentCache.modItemID
+	local list = rawget(mods, modItemID)
+	local itemList = currentCache.itemID[modItemID]
+	if not list and #itemList == 0 then
+		rawset(mods, modItemID, itemList)
+		itemList[1] = group
+	elseif list == itemList then
+		list[#list + 1] = group
+	else
+		-- (the lists already differ: each gets it)
+		list = mods[modItemID]
+		list[#list + 1] = group
+		itemList[#itemList + 1] = group
+	end
+end
 local function cacheItemID(group, value)
 	CacheByItemID(group, value);
 	cacheGroupForModItemID[#cacheGroupForModItemID + 1] = group
@@ -752,8 +769,7 @@ CacheFields = function(group, skipMapCaching, cacheName)
 			modItemID = group.modItemID
 			if modItemID then
 				if modItemID ~= group.itemID then
-					CacheField(group, "modItemID", modItemID)
-					CacheField(group, "itemID", modItemID)
+					CacheByVariantModItemID(group, modItemID)
 				else
 					CacheByModItemID(group, modItemID)
 				end

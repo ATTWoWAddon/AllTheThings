@@ -303,23 +303,33 @@ local function Walk(rows)
 		if extra.name == "search caches" then
 			local list = {}
 			local allIDs, allEmpty, allOne, allBytes = 0, 0, 0, 0
+			-- (a list or a field's table can be used under more than one name: its memory is only counted the first time)
+			local seenTables, sharedLists = {}, 0
 			for cacheName,cache in next,extra.t do
 				if type(cache) == "table" then
 					for field,container in next,cache do
 						if type(container) == "table" then
-							local ids, empty, one, slots = 0, 0, 0, 0
+							local ids, empty, one, slots, own = 0, 0, 0, 0, 0
+							local sameTable = seenTables[container]
+							seenTables[container] = true
 							for _,things in next,container do
 								if type(things) == "table" then
 									ids = ids + 1
 									local count = #things
-									slots = slots + count
 									if count == 0 then empty = empty + 1 elseif count == 1 then one = one + 1 end
+									if not seenTables[things] then
+										seenTables[things] = true
+										own = own + 1
+										slots = slots + count
+									elseif not sameTable then
+										sharedLists = sharedLists + 1
+									end
 								end
 							end
 							if ids > 0 then
-								local bytes = TABLE_BYTES + HashCapacity(ids) * NODE_BYTES + ids * TABLE_BYTES + slots * SLOT_BYTES
-								list[#list + 1] = { bytes = bytes, text = ("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | %s.%s"):format(
-									bytes / MB, ids, empty, one, tostring(cacheName), tostring(field)) }
+								local bytes = sameTable and 0 or (TABLE_BYTES + HashCapacity(ids) * NODE_BYTES + own * TABLE_BYTES + slots * SLOT_BYTES)
+								list[#list + 1] = { bytes = bytes, text = ("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | %s.%s%s"):format(
+									bytes / MB, ids, empty, one, tostring(cacheName), tostring(field), sameTable and " (the same table as another field)" or "") }
 								allIDs, allEmpty, allOne, allBytes = allIDs + ids, allEmpty + empty, allOne + one, allBytes + bytes
 							end
 						end
@@ -330,6 +340,7 @@ local function Walk(rows)
 			Line("")
 			Line("Search caches by cache and field (estimate | ids | lists with nothing in them | lists with one Thing):")
 			Line("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | all of them", allBytes / MB, allIDs, allEmpty, allOne)
+			Line("Lists which two fields share (counted once): %d", sharedLists)
 			for j=1,math.min(rows, #list) do Line(list[j].text) end
 			if #list > rows then Line("(%d more rows)", #list - rows) end
 		end
