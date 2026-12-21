@@ -22,7 +22,7 @@ local Groups = {
 		-- Heirlooms aren't in the game until late Wrath Classic.
 		C_Heirloom and GameBuildVersion >= 30000 and { "HEIRLOOMS", "Heirlooms", icon = "Expansion_WOTLK", iconBuild = 30000, extras = {
 			-- Heirloom Upgrades added with WOD
-			GameBuildVersion >= 60000 and { "HEIRLOOMS_UPGRADES", "HeirloomUpgrades", icon = "Expansion_WOD", iconBuild = 60000, parent = "Heirlooms" },
+			GameBuildVersion >= 60000 and { "HEIRLOOMS_UPGRADES", "HeirloomUpgrades", icon = "Expansion_WOD", iconBuild = 60000 },
 		} } or false,
 		-- Illusions were added with the Transmog API during Legion
 		C_TransmogCollection and GameBuildVersion >= 70000 and { "ILLUSIONS", "Illusions", icon = "Expansion_LEGION", iconBuild = 70000 } or false,
@@ -46,7 +46,7 @@ local Groups = {
 		{ "QUESTS", "Quests", extras = {
 			{ "QUESTS_LOCKED", "QuestsLocked" },
 			{ "QUESTS_HIDDEN_TRACKER", "QuestsHidden" },
-			app.SupportsObjectives and { "OBJECTIVES", "QuestObjectives", parent = "Quests" },
+			app.SupportsObjectives and { "OBJECTIVES", "QuestObjectives" },
 		} },
 		{ "RECIPES", "Recipes", extras = {
 			GameBuildVersion >= 100000 and { "FIRST_CRAFTS", "FirstCrafts", icon = "Expansion_DF", iconBuild = 100000 },
@@ -94,7 +94,9 @@ local function CreateTrackingCheckbox(thing)
 		tooltip = tooltip .. "\n\n" .. L.ACC_WIDE_DEFAULT;
 	end
 	local trackingOption = "Thing:"..key
-	local parentTrackingOption = thing.parent and "Thing:"..thing.parent
+	-- Things which belong to another Thing can only be changed while that one is tracked
+	local parent = settings.ThingParents[key]
+	local parentTrackingOption = parent and "Thing:"..parent
 	local cb = content:CreateCheckBox(name,
 		function(self)
 			self:SetChecked(settings:Get(trackingOption))

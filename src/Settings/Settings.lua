@@ -80,6 +80,18 @@ settings.ForceAccountWide = {
 	Transmog = true,
 }
 
+-- Things which are only tracked while the Thing they belong to is tracked too (their checkbox is disabled without it).
+-- They keep their own setting, so that tracking the parent again brings them back as they were.
+settings.ThingParents = {
+	HeirloomUpgrades = "Heirlooms",
+	QuestObjectives = "Quests",
+}
+-- Whether the Thing is enabled in the settings, along with the Thing it belongs to (if any)
+local function IsThingEnabled(thing)
+	local parent = settings.ThingParents[thing];
+	return settings:Get("Thing:"..thing) and (not parent or settings:Get("Thing:"..parent));
+end
+
 -- INSANE MODE
 settings.RequiredForInsaneMode = {
 	Achievements = true,
@@ -1240,12 +1252,9 @@ local function GetTrackingInfo(self)
 			totalThingCount = totalThingCount + 1
 			thingActive = settings:Get(key);
 			if thingActive then
-				-- Heirloom Upgrades only count when Heirlooms are enabled
-				-- This prevents the heirloom upgrades and quests locked from being displayed as a mode.
-				-- Only 'Things' in General settings count towards the mode string
-				if (key ~= "Thing:HeirloomUpgrades" or settings:Get("Thing:Heirlooms"))
-					and keyPrefix == "Thing"
-				then
+				-- Only 'Things' in General settings count towards the mode string, and those which belong to
+				-- another Thing (Heirloom Upgrades, Quest Objectives) only while that one is enabled
+				if keyPrefix == "Thing" and IsThingEnabled(thingName) then
 					thingCount = thingCount + 1
 					things[#things + 1] = thingName
 				end
@@ -1422,9 +1431,8 @@ settings.GetShortModeString = function(self)
 				totalThingCount = totalThingCount + 1
 				thingActive = settings:Get(key);
 				if thingActive then
-					-- Heirloom Upgrades only count when Heirlooms are enabled
-					-- This prevents the heirloom upgrades and quests locked from being displayed as a mode.
-					if key ~= "Thing:HeirloomUpgrades" or settings:Get("Thing:Heirlooms") then
+					-- Things which belong to another Thing (Heirloom Upgrades, Quest Objectives) only count while that one is enabled
+					if keyPrefix ~= "Thing" or IsThingEnabled(thingName) then
 						thingCount = thingCount + 1
 						things[#things + 1] = thingName
 					end
@@ -2208,12 +2216,12 @@ settings.SetThingTracking = function(self, force)
 	elseif force == "Account" then
 		for _,thing in ipairs(Things) do
 			self.AccountWide[thing] = true
-			self.Collectibles[thing] = self:Get("Thing:"..thing)
+			self.Collectibles[thing] = IsThingEnabled(thing)
 		end
 	else
 		for _,thing in ipairs(Things) do
 			self.AccountWide[thing] = self:Get("AccountWide:"..thing)
-			self.Collectibles[thing] = self:Get("Thing:"..thing)
+			self.Collectibles[thing] = IsThingEnabled(thing)
 		end
 	end
 end
