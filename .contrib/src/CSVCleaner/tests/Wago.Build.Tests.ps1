@@ -1,12 +1,29 @@
 ﻿#Requires -Version 5.1
+
 <#
 .SYNOPSIS
-Tests Parser selection, XML documentation and cleanup in a private .NET 10 build directory.
+Checks that CSVCleaner ships the selected Parser and matching CSV documentation.
+.DESCRIPTION
+Builds and publishes CSVCleaner in a temporary directory with the .NET 10 SDK.
+Both outputs must replace a newer, stale Parser.exe and match the expected
+CsvHelper and Microsoft.Bcl.AsyncInterfaces XML. A subsequent clean must
+preserve Parser.exe when it is supplied as an input.
+.PARAMETER ParserPath
+Path to the Parser.exe that both the build and publish outputs must contain.
+.PARAMETER UseParserXml
+Compare XML against the files beside ParserPath. Use this on a Dependabot
+NuGet PR while .tools still contains the previous package documentation.
+By default both outputs must match the XML already checked into .tools.
+.EXAMPLE
+.\Wago.Build.Tests.ps1 -ParserPath ..\..\..\.tools\Parser.exe
+.EXAMPLE
+.\Wago.Build.Tests.ps1 -ParserPath "$env:RUNNER_TEMP\parser\MiniJson\Parser.exe" -UseParserXml
 #>
 [CmdletBinding()]
 param(
 	[Parameter(Mandatory = $true)]
-	[string] $ParserPath
+	[string] $ParserPath,
+	[switch] $UseParserXml
 )
 
 Set-StrictMode -Version Latest
@@ -44,13 +61,14 @@ try {
 	}
 
 	# Publish can copy package XML again after the build has normalized it.
-	# Both output directories must match the documentation shipped in .tools.
-	$tools = Join-Path $projectDir '..\..\.tools'
+	# A pending package update ships the Parser build's XML. Other builds must
+	# still match the documentation already committed to .tools.
+	$xmlDirectory = if ($UseParserXml) { $parser.DirectoryName } else { Join-Path $projectDir '..\..\.tools' }
 	foreach ($file in @('CsvHelper.xml', 'Microsoft.Bcl.AsyncInterfaces.xml')) {
-		$tracked = (Get-FileHash -LiteralPath (Join-Path $tools $file)).Hash
+		$expectedXml = (Get-FileHash -LiteralPath (Join-Path $xmlDirectory $file)).Hash
 		foreach ($directory in @($build, $publish)) {
-			if ((Get-FileHash -LiteralPath (Join-Path $directory $file)).Hash -ne $tracked) {
-				throw "$file in $directory differs from the deployed documentation."
+			if ((Get-FileHash -LiteralPath (Join-Path $directory $file)).Hash -ne $expectedXml) {
+				throw "$file in $directory differs from the documentation in $xmlDirectory."
 			}
 		}
 	}

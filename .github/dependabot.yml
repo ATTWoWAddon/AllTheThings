@@ -12,3 +12,20 @@ updates:
       interval: "daily"
     cooldown:
       default-days: 7
+  # Group minor and patch updates so reviewers get one set of rebuilt tools.
+  # ToolPackages.csproj lists the dependencies, including optional JSON backends.
+  # Dependabot changes the versions in Directory.Packages.props. Once the
+  # builds pass, UpdateNuGetBinaries.yml adds changed files to the same PR.
+  - package-ecosystem: "nuget"
+    directory: "/.contrib"
+    schedule:
+      interval: "daily"
+    labels:
+      - "type:maintenance"
+    groups:
+      tools:
+        patterns: ["*"]
+    # Keep the tools on their current major versions, including .NET 10 LTS.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]

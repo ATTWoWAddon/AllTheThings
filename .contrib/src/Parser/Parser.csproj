@@ -26,8 +26,8 @@
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.Net.Http" />
-    <PackageReference Include="KeraLua" Version="[1.4.11]" />
-    <PackageReference Include="NLua" Version="[1.7.9]" />
+    <PackageReference Include="KeraLua" />
+    <PackageReference Include="NLua" />
   </ItemGroup>
   <Target Name="ValidateParserPlatform" BeforeTargets="PrepareForBuild">
     <Error Condition="'$(Platform)' != 'x64'" Text="Parser supports only the x64 platform in this revision." />
