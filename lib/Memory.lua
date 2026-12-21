@@ -6,7 +6,8 @@
 -- What it can see: tables reachable from the addon table and its saved variables (fields, keys and metatables).
 -- What it can not see: tables only held by a file's local variables or by a function, the functions' own code,
 -- and garbage which was not collected yet. Those are the 'not reached' remainder of the report.
--- Sizes are estimates for WoW's Lua: 72 bytes per table, 24 per array slot and 56 per hash slot (hash parts
+-- Sizes: a table, an array slot and a hash slot are measured in this client at the start of each report (by making
+-- tables of known shapes and reading how much the heap grew); 72, 24 and 56 bytes if that fails (hash parts
 -- grow in powers of two). A table is counted once, for whichever root reaches it in the fewest steps.
 local appName, app = ...;
 
@@ -33,6 +34,13 @@ local ExtraRoots = {}
 -- ('label': the root it is listed under, when that is another one's name)
 Memory.AddRoot = function(name, t, label)
 	ExtraRoots[#ExtraRoots + 1] = { name = name, t = t, label = label or name }
+end
+-- The data caches of the Classes ('app.CreateCache': a table of fields for each id, e.g. the name, link and icon of
+-- an Item). Only the Class which made one holds it, so each is given to the report as a root, and listed by itself
+local ClassCaches = {}
+Memory.AddClassCache = function(name, cache)
+	ClassCaches[#ClassCaches + 1] = { name = name, t = cache }
+	Memory.AddRoot("class cache: " .. name, cache, "class caches")
 end
 -- Which lists of the search caches were asked for by id, and how often the whole table of a field was asked for.
 -- Recorded from the next load on (once), to see how much storing a lone Thing without a list of its own would save
@@ -80,7 +88,62 @@ local function GetThingType(t)
 	return ok and type(name) == "string" and name or "Thing (no type)"
 end
 
+-- Measures what a table, an array slot, a hash slot and a string cost in this client: makes 'COUNT' of each shape
+-- and reads how much the heap grew. Returns the line for the report
+local CALIBRATION_COUNT = 20000
+local function Calibrate()
+	local COUNT = CALIBRATION_COUNT
+	local keep = {}
+	for i=1,COUNT do keep[i] = false end
+	-- (the most of three: the collector may free something of another addon meanwhile, which only makes it less)
+	local function Measure(make)
+		local most = 0
+		for attempt=1,3 do
+			for i=1,COUNT do keep[i] = false end
+			collectgarbage("collect")
+			local before = collectgarbage("count")
+			for i=1,COUNT do keep[i] = make(i) end
+			local grown = (collectgarbage("count") - before) * 1024 / COUNT
+			if grown > most then most = grown end
+		end
+		return most
+	end
+	local empty = Measure(function() return {} end)
+	local array1 = Measure(function() return { true } end)
+	local array4 = Measure(function() return { true, true, true, true } end)
+	local hash1 = Measure(function() return { a = true } end)
+	local hash2 = Measure(function() return { a = true, b = true } end)
+	local hash4 = Measure(function() return { a = true, b = true, c = true, d = true } end)
+	local hash8 = Measure(function() return { a = true, b = true, c = true, d = true, e = true, f = true, g = true, h = true } end)
+	local format = string.format
+	local text = Measure(function(i) return format("%032d", i) end)
+	for i=1,COUNT do keep[i] = nil end
+	keep = nil
+	collectgarbage("collect")
+
+	local slot = (array4 - array1) / 3
+	local node = (hash8 - hash4) / 4
+	local function Whole(value) return math_floor(value + 0.5) end
+	local function IsWhole(value) return value > 0 and math.abs(value - Whole(value)) < 0.05 end
+	-- (only used when every reading is a whole number of bytes and they agree with each other)
+	local agrees = IsWhole(empty) and IsWhole(slot) and IsWhole(node)
+		and math.abs((array1 - empty) - slot) < 0.05
+		and math.abs((hash2 - hash1) - node) < 0.05 and math.abs((hash4 - hash2) / 2 - node) < 0.05
+		and math.abs((hash1 - empty) - node) < 0.05
+	local readings = ("empty %.1f, array of 1: %.1f, of 4: %.1f, hash of 1: %.1f, of 2: %.1f, of 4: %.1f, of 8: %.1f, string of 32: %.1f")
+		:format(empty, array1, array4, hash1, hash2, hash4, hash8, text)
+	if agrees then
+		TABLE_BYTES, SLOT_BYTES, NODE_BYTES = Whole(empty), Whole(slot), Whole(node)
+		if text > 32 and text < 200 then STRING_BYTES = Whole(text) - 32 end
+		return ("Sizes measured in this client: table %d, array slot %d, hash slot %d, string %d + its length (bytes per table of each shape: %s)")
+			:format(TABLE_BYTES, SLOT_BYTES, NODE_BYTES, STRING_BYTES, readings)
+	end
+	TABLE_BYTES, SLOT_BYTES, NODE_BYTES, STRING_BYTES = 72, 24, 56, 32
+	return ("Sizes could not be measured (the readings disagree), so 72 / 24 / 56 are assumed. Bytes per table of each shape: %s")
+		:format(readings)
+end
 local function Walk(rows)
+	local calibration = Calibrate()
 	collectgarbage("collect")
 	local heapKB = collectgarbage("count")
 	local addonKB
@@ -171,6 +234,9 @@ local function Walk(rows)
 	end
 	local sinceYield, extrasQueued = 0, false
 	local copyCount, copyBytes = 0, 0
+	-- (how many keys a table has in each range of ids: 1, 2, 3-4, 5-8, ... up to 2^ID_KEY_BUCKETS)
+	local ID_KEY_BUCKETS = 53
+	local idKeyCounts, emptySlots, idTables, listRoom = {}, 0, 0, 0
 	local sourceCount, sourceBound, sourceUnbound = 0, 0, 0
 	while true do
 	if head > tail then
@@ -200,12 +266,16 @@ local function Walk(rows)
 		end
 
 		local arraySize, hashSize = #t, 0
+		-- (the whole-number keys from 1 up to the border '#t', and the ones past it)
+		local inSequence, pastSequence = 0, 0
 		for k,v in next,t do
 			local keyType, valueType = type(k), type(v)
 			if keyType == "number" and k >= 1 and k <= arraySize and k == math_floor(k) then
 				-- array part
+				inSequence = inSequence + 1
 			else
 				hashSize = hashSize + 1
+				if keyType == "number" and k > arraySize and k == math_floor(k) then pastSequence = pastSequence + 1 end
 				Note(k, keyType)
 				if isThing and keyType == "string" then
 					local row = byField[k]
@@ -224,6 +294,41 @@ local function Walk(rows)
 				end
 			end
 			if keyType == "table" then Enqueue(k, root, key) end
+		end
+		if pastSequence > 0 then
+			-- Keys which are ids, with gaps: Lua keeps the part of them in the array which fills more than half of it
+			-- (a power of two long), and the rest in the hash part. Worked out the way Lua does when a table grows
+			for i=0,ID_KEY_BUCKETS do idKeyCounts[i] = 0 end
+			local total = 0
+			for k in next,t do
+				if type(k) == "number" and k >= 1 and k == math_floor(k) then
+					local bucket, power = 0, 1
+					while power < k and bucket < ID_KEY_BUCKETS do
+						power = power * 2
+						bucket = bucket + 1
+					end
+					idKeyCounts[bucket] = idKeyCounts[bucket] + 1
+					total = total + 1
+				end
+			end
+			local size, inArray, seen, power = 0, 0, 0, 1
+			for bucket=0,ID_KEY_BUCKETS do
+				if power / 2 >= total then break end
+				seen = seen + idKeyCounts[bucket]
+				if idKeyCounts[bucket] > 0 and seen > power / 2 then
+					size, inArray = power, seen
+				end
+				power = power * 2
+			end
+			hashSize = hashSize - pastSequence + (total - inArray)
+			arraySize = size
+			emptySlots = emptySlots + (size - inArray)
+			idTables = idTables + 1
+		elseif arraySize > 0 then
+			-- (a list which was added to one by one has room for a power of two: how much that could be at most)
+			local room = 1
+			while room < arraySize do room = room * 2 end
+			listRoom = listRoom + (room - arraySize)
 		end
 		local capacity = HashCapacity(hashSize)
 		local bytes = TABLE_BYTES + arraySize * SLOT_BYTES + capacity * NODE_BYTES
@@ -303,6 +408,7 @@ local function Walk(rows)
 	local functionBytes = functionCount * FUNCTION_BYTES
 	local reached = tableBytes + stringBytes + functionBytes
 	Line("Memory: ATT %s | WoW %s (%s)", tostring(app.Version), tostring(version), tostring(build))
+	Line(calibration)
 	Line("Lua heap, all addons, after a collection: %.2f MB", heapKB / 1024)
 	if addonKB then Line("ATT according to the game: %.2f MB", addonKB / 1024) end
 	Line("Reached by the walk (estimate): %.2f MB", reached / MB)
@@ -310,6 +416,8 @@ local function Walk(rows)
 	Line("  strings: %.2f MB (%d different ones, also counted when the game or another addon shares them)", stringBytes / MB, stringCount)
 	Line("  functions: %.2f MB (%d, without their code and local variables)", functionBytes / MB, functionCount)
 	Line("  userdata values seen: %d", userdataCount)
+	Line("  tables with ids as keys: %d, with %d array slots which hold nothing (%.2f MB, counted above)", idTables, emptySlots, emptySlots * SLOT_BYTES / MB)
+	Line("  not counted: room at the end of lists which were added to one by one, at most %.2f MB", listRoom * SLOT_BYTES / MB)
 	Line("Things which are copies of another Thing (have '__o'): %d, %.2f MB for their own fields", copyCount, copyBytes / MB)
 	if addonKB then
 		Line("Not reached (file locals, function code, tables only functions hold): %.2f MB", addonKB / 1024 - reached / MB)
@@ -330,6 +438,44 @@ local function Walk(rows)
 		sourceCount, sourceBound, sourceUnbound, (whatIf[2].bytes - whatIf[3].bytes) / MB)
 	Section("Fields on Things (56 bytes each, before rounding up to a power of two):", byField, "Things")
 	Section("Other tables by the field which holds them:", byKey, "tables")
+
+	-- The data caches of the Classes: for each, how many ids it holds, the memory of their tables of fields alone
+	-- (not of what the fields hold), and its most common fields
+	if #ClassCaches > 0 then
+		local list = {}
+		local allIDs, allBytes = 0, 0
+		for i=1,#ClassCaches do
+			local entry = ClassCaches[i]
+			local ids, bytes, fieldCounts = 0, 0, {}
+			for id,fields in next,entry.t do
+				if type(fields) == "table" and type(id) ~= "string" then
+					ids = ids + 1
+					local count = 0
+					for field in next,fields do
+						count = count + 1
+						fieldCounts[field] = (fieldCounts[field] or 0) + 1
+					end
+					bytes = bytes + TABLE_BYTES + HashCapacity(count) * NODE_BYTES
+				end
+			end
+			if ids > 0 then
+				bytes = bytes + HashCapacity(ids) * NODE_BYTES
+				local names = {}
+				for field in next,fieldCounts do names[#names + 1] = field end
+				table_sort(names, function(a, b) return fieldCounts[a] > fieldCounts[b] end)
+				local text = {}
+				for j=1,math.min(6, #names) do text[j] = ("%s %d"):format(tostring(names[j]), fieldCounts[names[j]]) end
+				list[#list + 1] = { bytes = bytes, text = ("%8.2f MB | %7d ids | %s | %s"):format(bytes / MB, ids, entry.name, table.concat(text, ", ")) }
+				allIDs, allBytes = allIDs + ids, allBytes + bytes
+			end
+		end
+		table_sort(list, function(a, b) return a.bytes > b.bytes end)
+		Line("")
+		Line("Class data caches (their tables of fields alone | ids | cache | most common fields and how many ids have them):")
+		Line("%8.2f MB | %7d ids | all of them", allBytes / MB, allIDs)
+		for j=1,math.min(rows, #list) do Line(list[j].text) end
+		if #list > rows then Line("(%d more rows)", #list - rows) end
+	end
 
 	-- The search caches: each is 'cache[field][id] = { Things }'. Asking for an id which has nothing leaves an empty list behind
 	for i=1,#ExtraRoots do

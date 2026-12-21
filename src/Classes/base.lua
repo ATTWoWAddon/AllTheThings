@@ -1190,6 +1190,7 @@ app.CreateCache = function(idField, className)
 		if _t then _t[field] = value; end
 	end
 	cache.DefaultFunctions = DefaultFunctions
+	app.Memory.AddClassCache(className or idField, cache)
 	if app.__perf then
 		return app.__perf.CaptureTable(cache, "ClassCache:"..(className or idField))
 	end
