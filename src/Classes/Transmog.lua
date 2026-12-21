@@ -786,7 +786,7 @@ end
 local function DetermineMaxATTSourceID()
 	-- app.PrintDebug("Initial Session Refresh")
 	local maxSourceID = 0;
-	for id,_ in pairs(app.GetFieldContainer("sourceID")) do
+	for id in app.CachedFieldIDs("sourceID") do
 		-- track the max sourceID so we can evaluate sources not in ATT as well
 		if id > maxSourceID then maxSourceID = id; end
 	end

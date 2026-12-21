@@ -318,7 +318,7 @@ app:CreateWindow("Tradeskills", {
 			local Runner = self:GetRunner()
 			Runner.SetPerFrame(100);
 			local Run = Runner.Run;
-			for spellID,data in pairs(app.GetFieldContainer("spellID")) do
+			for spellID in app.CachedFieldIDs("spellID") do
 				Run(CacheRecipeSchematic, spellID);
 			end
 			Runner.OnEnd(function()

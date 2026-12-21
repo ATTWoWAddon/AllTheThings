@@ -30,8 +30,9 @@ app.Memory = Memory
 -- Tables which only a file's local variables hold can be given to the report as a root of their own.
 -- They are walked after everything else, so they only count what nothing else reaches
 local ExtraRoots = {}
-Memory.AddRoot = function(name, t)
-	ExtraRoots[#ExtraRoots + 1] = { name = name, t = t }
+-- ('label': the root it is listed under, when that is another one's name)
+Memory.AddRoot = function(name, t, label)
+	ExtraRoots[#ExtraRoots + 1] = { name = name, t = t, label = label or name }
 end
 -- Which lists of the search caches were asked for by id, and how often the whole table of a field was asked for.
 -- Recorded from the next load on (once), to see how much storing a lone Thing without a list of its own would save
@@ -177,7 +178,7 @@ local function Walk(rows)
 		extrasQueued = true
 		for i=1,#ExtraRoots do
 			local extra = ExtraRoots[i]
-			Enqueue(extra.t, "local: " .. extra.name, extra.name)
+			Enqueue(extra.t, "local: " .. extra.label, extra.name)
 		end
 	end
 	while head <= tail do
@@ -341,6 +342,7 @@ local function Walk(rows)
 			-- with '/att memory reads': the lists with one Thing which nothing asked for by id, and of those the ones in
 			-- a field whose whole table was never asked for either
 			local unreadOne, untouchedOne = 0, 0
+			local allLone = 0
 			-- (a table used under two field names was asked for as often as both of them together)
 			local askedFor = {}
 			if ReadContainers then
@@ -380,10 +382,21 @@ local function Walk(rows)
 									end
 								end
 							end
+							-- (the Things which are alone under their id are kept without a list, in a table beside this one)
+							local loneCount = 0
+							local lone = not sameTable and app.GetCacheLoneThings and app.GetCacheLoneThings(container)
+							if lone then
+								for _ in next,lone do loneCount = loneCount + 1 end
+							end
+							local listIDs = ids
+							ids, one = ids + loneCount, one + loneCount
+							allLone = allLone + loneCount
 							if ids > 0 then
-								local bytes = sameTable and 0 or (TABLE_BYTES + HashCapacity(ids) * NODE_BYTES + own * TABLE_BYTES + slots * SLOT_BYTES)
+								local bytes = sameTable and 0 or (TABLE_BYTES + HashCapacity(listIDs) * NODE_BYTES + own * TABLE_BYTES + slots * SLOT_BYTES
+									+ (lone and (TABLE_BYTES + HashCapacity(loneCount) * NODE_BYTES) or 0))
 								list[#list + 1] = { bytes = bytes, text = ("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | %s.%s%s"):format(
 									bytes / MB, ids, empty, one, tostring(cacheName), tostring(field), sameTable and " (the same table as another field)" or "") }
+								if lone then list[#list].text = list[#list].text .. (" | %d without a list"):format(loneCount) end
 								if ReadLists then
 									list[#list].text = list[#list].text .. (" | of %d such lists counted here (not shared with a field above), %d not asked for by id; table asked for %d times"):format(ownOne, unread, asked)
 									unreadOne = unreadOne + unread
@@ -400,6 +413,7 @@ local function Walk(rows)
 			Line("Search caches by cache and field (estimate | ids | lists with nothing in them | lists with one Thing):")
 			Line("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | all of them", allBytes / MB, allIDs, allEmpty, allOne)
 			Line("Lists which two fields share (counted once): %d", sharedLists)
+			Line("Things alone under their id and kept without a list: %d (%.2f MB less than with one)", allLone, allLone * (TABLE_BYTES + SLOT_BYTES) / MB)
 			if ReadLists then
 				Line("Lists with one Thing which nothing asked for by id since the load: %d (%.2f MB)", unreadOne, unreadOne * (TABLE_BYTES + SLOT_BYTES) / MB)
 				Line("  of those, in a field whose whole table was never asked for: %d (%.2f MB)", untouchedOne, untouchedOne * (TABLE_BYTES + SLOT_BYTES) / MB)

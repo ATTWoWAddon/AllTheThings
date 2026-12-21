@@ -88,12 +88,11 @@ end
 
 local Scanning, PrintResult;
 local function Scan()
-	local container = app.GetRawFieldContainer("questID");
-	if not container or not CharacterData then Scanning = nil; return end
+	if not app.HasCachedField("questID") or not CharacterData then Scanning = nil; return end
 
 	-- copy the IDs first: the container can gain keys while this yields
 	local questIDs, count = {}, 0;
-	for questID in pairs(container) do
+	for questID in app.CachedFieldIDs("questID") do
 		count = count + 1;
 		questIDs[count] = questID;
 	end

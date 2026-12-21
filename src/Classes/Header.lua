@@ -12,7 +12,7 @@ local GetCategoryInfo,GetAchievementInfo,GetAchievementCriteriaInfo,GetLFGDungeo
 local IsRetrieving = app.Modules.RetrievingData.IsRetrieving
 
 -- App
-local GetRawFieldContainer = app.GetRawFieldContainer
+local HasCachedField = app.HasCachedField
 local SearchForObject = app.SearchForObject
 local CreateClassInstance = app.CreateClassInstance
 
@@ -86,7 +86,7 @@ local function GetAutomaticHeaderData(id, type)
 		return altFunc(id);
 	end
 	local typeID = HeaderTypeAbbreviations[type] or type;
-	local obj = (GetRawFieldContainer(typeID) and SearchForObject(typeID, id, "key")) or CreateClassInstance(typeID,id)
+	local obj = (HasCachedField(typeID) and SearchForObject(typeID, id, "key")) or CreateClassInstance(typeID,id)
 	if obj then
 		-- app.PrintDebug("GetAutomaticHeaderData",id,typeID,obj.text,obj.key,obj.keyval,obj.name,obj.link)
 		-- app.PrintDebug("Automatic Header",obj.name or obj.link)

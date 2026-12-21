@@ -26,7 +26,7 @@ local CollectionCache
 local CollectionCacheFunctions = {
 	MaxAchievementID = function()
 		local maxid, achID = 0, 0;
-		for id,_ in pairs(app.GetRawFieldContainer("achievementID")) do
+		for id in app.CachedFieldIDs("achievementID") do
 			achID = tonumber(id) or id
 			if achID > maxid then maxid = achID; end
 		end

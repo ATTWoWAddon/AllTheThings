@@ -1,13 +1,74 @@
 local _, app = ...;
 
 -- Global locals
-local next, rawget
-	= next, rawget
+local next, rawget, rawset, setmetatable
+	= next, rawget, rawset, setmetatable
 
 -- CRIEVE NOTE: This might look weird, but keeping this out of the scope made it run really quite fast.
 local CacheFields;
 -- Finishes a pausable CacheFields which is currently paused (see app.CacheFieldsPausable)
 local FinishPausedCacheFields;
+
+-- A cache is 'cache[field][id] = { Things }'. Most ids have one Thing, and most of those lists are never asked for,
+-- so a Thing which is alone under its id is kept without a list: in a table of its own beside the field's table
+-- ('LoneThings'), from where it becomes a list in the field's table the first time something asks for that id.
+-- Whoever indexes a field's table by id gets a list as always. Whoever goes through the whole table of a field
+-- (pairs/next) would miss the lone Things, so the functions which hand out a whole table give every lone Thing of
+-- that field its list first, and from then on that field keeps lists only ('ListsOnly').
+local LoneThings, ListsOnly = setmetatable({}, { __mode = "k" }), setmetatable({}, { __mode = "k" })
+local FieldTableMeta = {
+	__index = function(t, id)
+		local lone = LoneThings[t]
+		local thing = lone[id]
+		local list
+		if thing ~= nil then
+			lone[id] = nil
+			list = { thing }
+		else
+			list = {}
+		end
+		rawset(t, id, list)
+		return list
+	end
+}
+local CacheMeta = {
+	__index = function(t, field)
+		local fieldTable = setmetatable({}, FieldTableMeta)
+		LoneThings[fieldTable] = {}
+		rawset(t, field, fieldTable)
+		return fieldTable
+	end
+}
+-- Gives every lone Thing of a field's table its list, and has that table keep lists only from then on
+local function UseListsOnly(fieldTable)
+	if ListsOnly[fieldTable] then return end
+	ListsOnly[fieldTable] = true
+	local lone = LoneThings[fieldTable]
+	if lone then
+		for id,thing in next,lone do
+			lone[id] = nil
+			rawset(fieldTable, id, { thing })
+		end
+	end
+end
+-- Adds a group to the list of an id in a field's table
+local function AddToFieldTable(fieldTable, id, group)
+	local list = rawget(fieldTable, id)
+	if list then
+		list[#list + 1] = group
+		return
+	end
+	local lone = LoneThings[fieldTable]
+	local thing = lone[id]
+	if thing ~= nil then
+		lone[id] = nil
+		rawset(fieldTable, id, { thing, group })
+	elseif ListsOnly[fieldTable] then
+		rawset(fieldTable, id, { group })
+	else
+		lone[id] = group
+	end
+end
 
 -- Cache a given group into the current cache for the provided field and value
 local currentCache;
@@ -16,8 +77,7 @@ local AllCaches = setmetatable({}, {
 		local cache = { name = name, skipMapCaching = false };
 		t[name] = cache;
 		cache.CacheField = function(group, field, value)
-			local c = cache[field][value]
-			c[#c + 1] = group
+			AddToFieldTable(cache[field], value, group)
 		end
 		cache.CacheFields = function(groups, skipMapCaching)
 			-- a paused caching belongs to the cache which was current when it paused
@@ -27,12 +87,17 @@ local AllCaches = setmetatable({}, {
 			CacheFields(groups, skipMapCaching or cache.skipMapCaching);
 			currentCache = oldCache;
 		end
-		setmetatable(cache, app.MetaTable.AutoTableOfTables);
+		setmetatable(cache, CacheMeta);
 		cache.npcID = cache.creatureID;	-- identical cache as creatureID (probably deprecate creatureID use eventually)
 		return cache;
 	end,
 });
 app.Memory.AddRoot("search caches", AllCaches)
+app.Memory.AddRoot("search caches: lone Things", LoneThings, "search caches")
+-- The lone Things of a field's table, by id (for the memory report)
+app.GetCacheLoneThings = function(fieldTable)
+	return LoneThings[fieldTable]
+end
 currentCache = AllCaches.default;
 
 do	-- Cache & Search Functions
@@ -87,8 +152,11 @@ app.GetField = function(field, id)
 end
 app.GetFieldContainer = function(field)
 	-- Returns: A table containing all groups which contain a given field.
+	-- (to go through all of it: every id has a list from here on. See HasCachedField and CachedFieldIDs otherwise)
 	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
-	return currentCache[field];
+	local container = currentCache[field];
+	UseListsOnly(container)
+	return container;
 end
 local function GetRawField(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
@@ -96,6 +164,8 @@ local function GetRawField(field, id)
 	local container = rawget(currentCache, field)
 	if container then
 		local list = rawget(container, id)
+		-- (a lone Thing gets its list by being asked for)
+		if list == nil and LoneThings[container][id] ~= nil then list = container[id] end
 		if ReadLists and list then ReadLists[list] = true end
 		return list
 	end
@@ -104,8 +174,49 @@ app.GetRawField = GetRawField;
 app.GetRawFieldContainer = function(field)
 	-- Returns: The actual table containing all groups which contain a given field
 	-- NOTE: Can be nil for simplicity in use
+	-- (to go through all of it: every id has a list from here on. See HasCachedField and CachedFieldIDs otherwise)
 	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
-	return rawget(currentCache, field);
+	local container = rawget(currentCache, field);
+	if container then UseListsOnly(container) end
+	return container;
+end
+-- What is cached under an id of the field, without making a list for a Thing which is alone there:
+-- returns the list (or nil), or nil and the lone Thing
+app.GetRawFieldThings = function(field, id)
+	local container = rawget(currentCache, field)
+	if container then
+		local list = rawget(container, id)
+		if list then return list end
+		return nil, LoneThings[container][id]
+	end
+end
+-- Whether anything was ever cached or asked for under the field (what 'GetRawFieldContainer(field) ~= nil' tells,
+-- without asking for the whole table)
+app.HasCachedField = function(field)
+	return rawget(currentCache, field) ~= nil
+end
+-- Whether any id is cached under the field
+app.HasCachedFieldIDs = function(field)
+	local container = rawget(currentCache, field)
+	return container ~= nil and (next(container) ~= nil or next(LoneThings[container]) ~= nil)
+end
+-- Goes through the ids cached under the field, without their Things: 'for id in app.CachedFieldIDs(field) do'
+-- (nothing may be cached under the field meanwhile)
+app.CachedFieldIDs = function(field)
+	local container = rawget(currentCache, field)
+	if not container then return next, app.EmptyTable end
+	local lone = LoneThings[container]
+	-- (the lone ones first: asking for one of them by id meanwhile moves it into the other table)
+	local inLone, id = true, nil
+	return function()
+		if inLone then
+			id = next(lone, id)
+			if id ~= nil then return id end
+			inLone = false
+		end
+		id = next(container, id)
+		return id
+	end
 end
 
 -- NOTE: Planning on repurposing these to build the results if they're missing.
@@ -131,6 +242,7 @@ app.SearchForFieldContainer = function(field)
 		cache = currentCache[field];
 		BuildFieldContainerRecursively(app:GetDatabaseRoot(), field, cache);
 	end
+	UseListsOnly(cache)
 	return cache;
 end
 app.SearchForField = function(field, id)
@@ -368,8 +480,7 @@ do	-- Field Caching & Converters
 local function CacheField(group, field, value)
 	-- comment this in for testing if some caching issue happens
 	-- if not (field and value) then print("Attempting to cache invalid data", field, value, group.text); end
-	local c = currentCache[field][value]
-	c[#c + 1] = group
+	AddToFieldTable(currentCache[field], value, group)
 end
 local fieldConverters, runners = {}, {};
 local mapKeyUncachers;
@@ -681,61 +792,8 @@ end
 end
 do	-- ItemID Key Cache & CacheFields Scope
 local cacheGroupForModItemID = {}
--- Most Items have a modItemID which is their itemID, and are the only Thing with it: their list in the 'itemID' cache
--- is then also their list in the 'modItemID' cache (one table for both, set up after the Items were cached, below).
--- A shared list only ever holds that one Item: anything else which is added under the itemID gives the 'modItemID'
--- cache its own list first, since that one only lists the Items with exactly that modItemID.
-local function CacheByItemID(group, value)
-	local list = currentCache.itemID[value]
-	if #list > 0 then
-		local mods = rawget(currentCache, "modItemID")
-		if mods and rawget(mods, value) == list then
-			local own = {}
-			for i=1,#list do own[i] = list[i] end
-			rawset(mods, value, own)
-		end
-	end
-	list[#list + 1] = group
-end
-local function CacheByModItemID(group, modItemID)
-	local mods = currentCache.modItemID
-	local list = rawget(mods, modItemID)
-	local items = rawget(currentCache, "itemID")
-	local itemList = items and rawget(items, modItemID)
-	if not list then
-		if itemList and #itemList == 1 and itemList[1] == group then
-			-- the only Thing with this itemID: both caches use the one list
-			rawset(mods, modItemID, itemList)
-		else
-			mods[modItemID][1] = group
-		end
-	elseif list ~= itemList then
-		list[#list + 1] = group
-	else
-		-- a shared list which this Item is to be added to (cached by more than one of its fields, or it isn't listed
-		-- under the itemID): the caches differ from here on
-		rawset(mods, modItemID, { itemList[1], group })
-	end
-end
--- An Item with a modID or bonusID is listed under its modItemID in both caches, and nothing else is: one list for both
-local function CacheByVariantModItemID(group, modItemID)
-	local mods = currentCache.modItemID
-	local list = rawget(mods, modItemID)
-	local itemList = currentCache.itemID[modItemID]
-	if not list and #itemList == 0 then
-		rawset(mods, modItemID, itemList)
-		itemList[1] = group
-	elseif list == itemList then
-		list[#list + 1] = group
-	else
-		-- (the lists already differ: each gets it)
-		list = mods[modItemID]
-		list[#list + 1] = group
-		itemList[#itemList + 1] = group
-	end
-end
 local function cacheItemID(group, value)
-	CacheByItemID(group, value);
+	CacheField(group, "itemID", value);
 	cacheGroupForModItemID[#cacheGroupForModItemID + 1] = group
 end
 fieldConverters.itemID = cacheItemID;
@@ -748,7 +806,7 @@ end
 fieldConverters.heirloomID = cacheItemID;
 fieldConverters.toyID = function(group, value)
 	CacheField(group, "toyID", value);
-	CacheByItemID(group, value);
+	CacheField(group, "itemID", value);
 end
 fieldConverters.sourceID = function(group, value)
 	CacheField(group, "sourceID", value);
@@ -791,10 +849,9 @@ CacheFields = function(group, skipMapCaching, cacheName)
 			group = cacheGroupForModItemID[i]
 			modItemID = group.modItemID
 			if modItemID then
+				CacheField(group, "modItemID", modItemID)
 				if modItemID ~= group.itemID then
-					CacheByVariantModItemID(group, modItemID)
-				else
-					CacheByModItemID(group, modItemID)
+					CacheField(group, "itemID", modItemID)
 				end
 			end
 		end

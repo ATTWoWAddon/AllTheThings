@@ -211,12 +211,23 @@ do
 	app.AddEventHandler("OnRefreshCollections", app.CreateSlicedHandler(function()
 		saved, none = {}, {}
 		IsAccountCached = app.IsAccountCached
-		return app.GetRawFieldContainer(KEY)
-	end, function(id, g)
+		-- (by the ids alone: asking for the whole table of the field would give every spell a list of its own)
+		local ids, count = {}, 0
+		for id in app.CachedFieldIDs(KEY) do
+			count = count + 1
+			ids[count] = id
+		end
+		return ids, true
+	end, function(_, id)
 		if UsesSpellRanks then
 			-- Cache Spell Names
-			for i=1,#g do
-				CacheRankForSpell(id, g[i].rank)
+			local g, lone = app.GetRawFieldThings(KEY, id)
+			if g then
+				for i=1,#g do
+					CacheRankForSpell(id, g[i].rank)
+				end
+			elseif lone then
+				CacheRankForSpell(id, lone.rank)
 			end
 		end
 
