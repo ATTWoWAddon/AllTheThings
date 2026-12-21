@@ -446,18 +446,26 @@ local AttachTypicalSearchResults = function() end;
 	local modifiers = {"SocialProgress"}
 	if fixture.app.SpawnGUIDsObfuscated then
 		-- Forever and retail 12.1.7+ keep the NPC spawn settings as Debug-only types (to check in game whether
-		-- Blizzard reverts the obfuscation); older profiles can retain overrides for them.
+		-- Blizzard reverts the obfuscation). They use their own "Debug" setting keys, so a toggle saved under the
+		-- old keys can't turn them back on while their checkbox is hidden.
 		local types = fixture:Types()
 		for _,key in ipairs(npcModifiers) do
-			check(types[key] ~= nil, "Obfuscated GUIDs keep the " .. key .. " information type")
-			equal(types[key].text, "DEBUG: " .. fixture.app.L[key:upper()], "Obfuscated GUIDs label " .. key .. " as debug")
+			check(types["Debug" .. key] ~= nil, "Obfuscated GUIDs keep the " .. key .. " information type")
+			check(types[key] == nil, "Obfuscated GUIDs move " .. key .. " to its Debug key")
+			equal(types["Debug" .. key].text, "DEBUG: " .. fixture.app.L[key:upper()], "Obfuscated GUIDs label " .. key .. " as debug")
+			settings:SetTooltipSetting(key, true)
+		end
+		wipe(captured)
+		process(tooltip, npcGUID)
+		for _,key in ipairs(npcModifiers) do
+			equal(captured[fixture.app.L[key:upper()]], nil, "A saved " .. key .. " toggle doesn't enable the Debug type")
 		end
 		if fixture.debug then
-			for _,key in ipairs(npcModifiers) do modifiers[#modifiers + 1] = key end
+			for _,key in ipairs(npcModifiers) do modifiers[#modifiers + 1] = "Debug" .. key end
 		else
 			for _,key in ipairs(npcModifiers) do
-				equal(controls[key], nil, "Obfuscated GUIDs hide the " .. key .. " checkbox")
-				settings:SetTooltipSetting(key, true)
+				equal(controls["Debug" .. key], nil, "Obfuscated GUIDs hide the " .. key .. " checkbox")
+				settings:SetTooltipSetting("Debug" .. key, true)
 			end
 			process(tooltip, npcGUID)
 			for _,key in ipairs(npcModifiers) do
@@ -473,10 +481,11 @@ local AttachTypicalSearchResults = function() end;
 			controls[key]:Click(value)
 			wipe(captured)
 			process(tooltip, key == "SocialProgress" and "Player-fixture" or npcGUID)
-			local label = key == "SocialProgress" and "Fixture Player" or fixture.app.L[key:upper()]
+			local baseKey = key:gsub("^Debug", "")
+			local label = key == "SocialProgress" and "Fixture Player" or fixture.app.L[baseKey:upper()]
 			equal(captured[label] ~= nil, value, "Actual unit-tooltip consumer: " .. key
 				.. " (build " .. fixture.app.GameBuildVersion .. ")")
-			if key == "Layer" and value then
+			if baseKey == "Layer" and value then
 				equal(captured[label], "55", "A local or unknown player server adds no layer prefix")
 				process(tooltip, "Creature-0-999-4-55-66-000001")
 				equal(captured[label], fixture.app.IsForever and "55" or "999-55", "Only comparable servers identify a remote layer")

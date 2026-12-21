@@ -1758,8 +1758,11 @@ do
 	-- Forever and retail 12.1.7+ obfuscate the spawn time and layer in NPC GUIDs, so there these are Debug-only
 	-- (shown while debugging, to check in game whether Blizzard ever reverts it).
 	local obfuscated = app.SpawnGUIDsObfuscated;
+	-- Debug-only versions use their own setting keys (DebugAlive etc.), so a toggle saved before they moved
+	-- doesn't turn them back on with no checkbox to turn them off. Tooltip.lua reads the same keys.
+	local keyPrefix = obfuscated and "Debug" or "";
 	local function SpawnInfoType(key, text, priority)
-		return CreateInformationType(key, {
+		return CreateInformationType(keyPrefix .. key, {
 			text = obfuscated and ("DEBUG: " .. text) or text,
 			priority = priority,
 			IsStandaloneProperty = false,

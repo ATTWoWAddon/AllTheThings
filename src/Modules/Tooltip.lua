@@ -1318,10 +1318,12 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 		-- Forever and retail 12.1.7+ obfuscate the spawn timestamp and the layer in NPC GUIDs, so Alive/Spawned/Layer give nonsense there
 		-- (still shown while debugging, to check whether Blizzard ever reverts it)
 		if not app.SpawnGUIDsObfuscated or app.Debugging then
+			-- the Debug-only versions use their own setting keys (see Interface - Information.lua)
+			local spawnKeyPrefix = app.SpawnGUIDsObfuscated and "Debug" or "";
 			local spawnBits = spawn_uid and tonumber(spawn_uid:sub(5), 16);
 			if spawnBits then
-				local showAliveTime = app.Settings:GetTooltipSetting("Alive");
-				local showSpawnTime = app.Settings:GetTooltipSetting("Spawned");
+				local showAliveTime = app.Settings:GetTooltipSetting(spawnKeyPrefix .. "Alive");
+				local showSpawnTime = app.Settings:GetTooltipSetting(spawnKeyPrefix .. "Spawned");
 				if showAliveTime or showSpawnTime then
 					local serverTime = GetServerTime();
 					local spawnTime = (serverTime - (serverTime % 2^23)) + bit.band(spawnBits, 0x7fffff);
@@ -1330,7 +1332,7 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 					if showSpawnTime then self:AddDoubleLine(L.SPAWNED, app.Modules.Color.Colorize(date(app.Settings:GetTooltipSetting("DateFormat"), spawnTime), app.Colors.White)); end
 				end
 			end
-			if server_id and zone_uid and app.Settings:GetTooltipSetting("Layer") then
+			if server_id and zone_uid and app.Settings:GetTooltipSetting(spawnKeyPrefix .. "Layer") then
 				self:AddDoubleLine(L.LAYER, app.Modules.Color.Colorize((ServerUID and ServerUID ~= server_id and (server_id .. "-") or "") .. zone_uid, app.Colors.White));
 			end
 		end
