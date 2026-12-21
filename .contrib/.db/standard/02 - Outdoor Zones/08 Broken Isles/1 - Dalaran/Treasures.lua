@@ -27,6 +27,14 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				i(147420),	-- Pebble
 			},
 		}),
+		o(247797, {	-- Lost Mail
+			coord = { 38.6, 48.6, LEGION_DALARAN },
+			maps = { LEGION_THE_UNDERBELLY, AEGWYNNS_GALLERY },
+			timeline = { ADDED_7_2_5 },
+			groups = {
+				i(134859),	-- Lost Mail (QS!)
+			},
+		}),
 		o(244965, {	-- Sheddle's Chest
 			description = "Item spawns shortly after midnight on Saturday and stays up for 2 hours (during the Saturday to Sunday transition). To find this chest you go to the upper level of the |cFFFFD700Photonic Playground|r, which is connected to the toy shop (you will know it's the right area if you see |cFFFFD700Shandy Glossgleam|r there with his pool). You will either want to fly past |cFFFFD700Shandy Glossgleam|r or go up the stairs to reach the area. Once you walk in you will see the chest in between a white chair and a brown chair.",
 			coord = { 45.1, 46.9, LEGION_DALARAN },
