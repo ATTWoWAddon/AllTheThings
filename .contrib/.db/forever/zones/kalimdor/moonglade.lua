@@ -483,6 +483,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						providers = {
 							{ "i", 280502 },	-- Relic of the Fang (QI!)
 							{ "o", 672821 },	-- Relic of the Fang
+							{ "o", 673394 },	-- Great Cat Spirit Statue
 						},
 						coord = { 72.4, 66.0, MAP.MOONGLADE },
 					}),
@@ -490,6 +491,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						providers = {
 							{ "i", 280679 },	-- Relic of the Claw (QI!)
 							{ "o", 673093 },	-- Relic of the Claw
+							{ "o", 673394 },	-- Great Cat Spirit Statue
 						},
 						coord = { 75.3, 67.3, MAP.MOONGLADE },
 					}),
@@ -497,6 +499,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						providers = {
 							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
 							{ "o", 673094 },	-- Relic of the Silent Shadow
+							{ "o", 673394 },	-- Great Cat Spirit Statue
 						},
 						coord = { 74.4, 65.4, MAP.MOONGLADE },
 					}),
@@ -522,6 +525,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						providers = {
 							{ "i", 280502 },	-- Relic of the Fang (QI!)
 							{ "o", 672821 },	-- Relic of the Fang
+							{ "o", 673394 },	-- Great Cat Spirit Statue
 						},
 						coord = { 72.4, 66.0, MAP.MOONGLADE },
 					}),
@@ -529,6 +533,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						providers = {
 							{ "i", 280679 },	-- Relic of the Claw (QI!)
 							{ "o", 673093 },	-- Relic of the Claw
+							{ "o", 673394 },	-- Great Cat Spirit Statue
 						},
 						coord = { 75.3, 67.3, MAP.MOONGLADE },
 					}),
@@ -536,6 +541,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 						providers = {
 							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
 							{ "o", 673094 },	-- Relic of the Silent Shadow
+							{ "o", 673394 },	-- Great Cat Spirit Statue
 						},
 						coord = { 74.4, 65.4, MAP.MOONGLADE },
 					}),
