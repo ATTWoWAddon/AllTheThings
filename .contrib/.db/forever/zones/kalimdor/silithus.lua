@@ -1836,6 +1836,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 27.9, 30.6, MAP.SILITHUS },
 					{ 24.4, 36.0, MAP.SILITHUS },
 				},
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					i(20513, {	-- Abyssal Crest
 						crs = {
@@ -1893,6 +1894,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 37.6, 44.8, MAP.SILITHUS },
 					{ 24.7, 32.7, MAP.SILITHUS },
 				},
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					i(20514, {	-- Abyssal Signet
 						crs = {
@@ -1952,6 +1954,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 39.6, 45.1, MAP.SILITHUS },
 					{ 25.6, 34.0, MAP.SILITHUS },
 				},
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					i(20515, {	-- Abyssal Scepter
 						crs = {

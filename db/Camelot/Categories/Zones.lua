@@ -7160,7 +7160,7 @@ s(164385,20646,{b=1,f=32}),
 s(164386,20647,{b=1,f=20})}})}),
 h(-46,{
 o(180456,{coords={
-[1451]={{18.2,81.1},{20.5,86.2},{24.4,36},{27.9,30.6},{38.3,46.5},{39,42.4}}},cost={{"i",20407,1},{"i",20406,1},{"i",20408,1}},description="Summons one of 4 Abyssal Templars. The ritual requires a Twilight Trappings set. To guarantee that a specific Templar is summoned, a Crest of Beckoning can be used.",g={
+[1451]={{18.2,81.1},{20.5,86.2},{24.4,36},{27.9,30.6},{38.3,46.5},{39,42.4}}},cost={{"i",20407,1},{"i",20406,1},{"i",20408,1}},description="Summons one of 4 Abyssal Templars. The ritual requires a Twilight Trappings set. To guarantee that a specific Templar is summoned, a Crest of Beckoning can be used.",u=1,g={
 i(20513,{crs={15209,15211,15212,15307}}),
 n(15211,{
 s(164391,20654,{f=28}),
@@ -7179,7 +7179,7 @@ s(164397,20660,{f=29}),
 s(164395,20658,{f=5,loc=47}),
 s(164396,20659,{f=6,loc=44})})}}),
 o(180461,{coords={
-[1451]={{17.2,84.8},{24.7,32.7},{37.6,44.8}}},cost={{"i",20407,1},{"i",20406,1},{"i",20408,1},{"i",20422,1}},description="Summons one of 4 Abyssal Dukes. The ritual requires a Twilight Trappings set and a medallion of station. To guarantee that a specific Duke is summoned, a Signet of Beckoning can be used.",g={
+[1451]={{17.2,84.8},{24.7,32.7},{37.6,44.8}}},cost={{"i",20407,1},{"i",20406,1},{"i",20408,1},{"i",20422,1}},description="Summons one of 4 Abyssal Dukes. The ritual requires a Twilight Trappings set and a medallion of station. To guarantee that a specific Duke is summoned, a Signet of Beckoning can be used.",u=1,g={
 i(20514,{crs={15206,15207,15208,15220}}),
 n(15206,{
 i(21989),
@@ -7199,7 +7199,7 @@ s(164412,20675,{f=21}),
 s(164411,20674,{f=4,loc=46}),
 s(164410,20673,{f=7,loc=45})})}}),
 o(180466,{coords={
-[1451]={{18.6,83.5},{25.6,34},{39.6,45.1}}},cost={{"i",20407,1},{"i",20406,1},{"i",20408,1},{"i",20422,1},{"i",20451,1}},description="Summons one of 4 Abyssal High Council bosses. The ritual requires a Twilight Trappings set, a medallion of station, and a ring of lordship. To guarantee that a specific High Council is summoned, a Scepter of Beckoning can be used.",g={
+[1451]={{18.6,83.5},{25.6,34},{39.6,45.1}}},cost={{"i",20407,1},{"i",20406,1},{"i",20408,1},{"i",20422,1},{"i",20451,1}},description="Summons one of 4 Abyssal High Council bosses. The ritual requires a Twilight Trappings set, a medallion of station, and a ring of lordship. To guarantee that a specific High Council is summoned, a Scepter of Beckoning can be used.",u=1,g={
 i(20515,{crs={15203,15204,15205,15305}}),
 n(15205,{
 s(164419,20688,{f=8}),
