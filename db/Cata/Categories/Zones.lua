@@ -41587,12 +41587,10 @@ q(5142,{altQuests={5601},coords={
 [1422]={{49.2,78.4}}},lvl=50,maps={1423},qgs={10927},rwp=40003,u=2}),
 q(5059,{coords={
 [1422]={{48.2,49.6}}},lvl=52,providers={{"o",175925}},qss={12738},repeatable=1,rwp=40003,u=2,g={
-qo(1,{providers={{"i",12738}},u=2}),
 i(12739,{b=1,coords={
 [1422]={{48.2,49.6}}},crs={10836},q=1,u=2})}}),
 q(5060,{coords={
 [1422]={{47.4,49.7}}},lvl=52,providers={{"o",175924}},qss={12739},rwp=40003,u=2,g={
-qo(1,{providers={{"i",12739}},u=2}),
 s(125723,13474,{b=1,f=31,q=2,u=2}),
 i(13475,{b=1,f=52,q=2,u=2})}}),
 q(26936,{awp=40003,coords={
@@ -55344,7 +55342,10 @@ r(60707,{awp=30100,b=1,cost={{"i",34052,10}},itemID=44486,learnedAt=435,q=3,requ
 n(29497,{coords={
 [125]={{55.8,62.8}}},g={
 s(175355,44636,{f=23,lvl=70,q=1}),
-s(175364,44645,{f=24,lvl=70,q=1})}})})}}),
+s(175364,44645,{f=24,lvl=70,q=1})}}),
+n(29261,{coords={
+[125]={{44.8,57.8}}},g={
+i(44435,{b=1,f=55,q=2})}})})}}),
 m(114,{icon=236722,lore="Borean Tundra is one of the two initial zones players are expected to quest in when first reaching Northrend. It is located in western Northrend with the frigid island of Coldarra off the coast. Borean Tundra is mostly ice, punctuated by grasslands. It is occupied by many factions: the Alliance (based in Valiance Keep), the Horde (based in Warsong Hold), D.E.H.T.A protesting the slaughter of animals, the peaceful Tuskarr driven away from their coastal lands, nerubians and Prince Valanar to the North, the Kirin Tor assisting the dragonflights in Coldarra, and the mysterious taunka, an ancient branch of the Tauren.",g={
 h(-12,{
 ach(1264,{

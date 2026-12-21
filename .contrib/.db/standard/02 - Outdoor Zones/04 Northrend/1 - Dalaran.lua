@@ -4245,6 +4245,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				-- #endif
+				n(29261, {	-- Windle Sparkshine
+					coord = { 44.8, 57.8, NORTHREND_DALARAN },
+					groups = {
+						i(44435),	-- Windle's Lighter
+					},
+				}),
 			}),
 			-- #if NOT ANYCLASSIC
 			-- CRIEVE NOTE: I'm going to solve this a different way eventually.
