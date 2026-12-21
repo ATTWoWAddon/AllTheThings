@@ -36,6 +36,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -216,6 +229,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -344,6 +370,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -471,6 +510,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/15 Winterspring Blood Sample
 					provider = { "i", 21928 },	-- Winterspring Blood Sample
+					crs = {
+						  7445,	-- Elder Shardtooth
+						  7431,	-- Frostsaber
+						  7430,	-- Frostsaber Cub
+						  7433,	-- Frostsaber Huntress
+						  7434,	-- Frostsaber Pride Watcher
+						  7432,	-- Frostsaber Stalker
+						269276,	-- Kamuro
+						269275,	-- Kuroma
+						  7446,	-- Rabid Shardtooth
+						  7444,	-- Shardtooth Bear
+						  7443,	-- Shardtooth Mauler
+					},
 				}),
 				objective(2, {	-- 0/1 Lightforge Bracers
 					cost = {{ "i", 16722, 1 }},	-- Lightforge Bracers
@@ -484,12 +536,20 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 230317,	-- Mokvar
 			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			races = HORDE_ONLY,
 			cost = { { "g", 200000 } },	-- 20g
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/15 Silithus Venom Sample
 					provider = { "i", 22381 },	-- Silithus Venom Sample
+					crs = {
+						11739,	-- Rock Stalker
+						11738,	-- Sand Skitterer
+						11737,	-- Stonelash Flayer
+						11736,	-- Stonelash Pincer
+						11735,	-- Stonelash Scorpid
+					},
 				}),
 				objective(2, {	-- 0/1 Lightforge Bracers
 					provider = { "i", 16722 },	-- Lightforge Bracers
@@ -730,6 +790,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -877,6 +950,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -1004,6 +1090,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/15 Winterspring Blood Sample
 					provider = { "i", 21928 },	-- Winterspring Blood Sample
+					crs = {
+						  7445,	-- Elder Shardtooth
+						  7431,	-- Frostsaber
+						  7430,	-- Frostsaber Cub
+						  7433,	-- Frostsaber Huntress
+						  7434,	-- Frostsaber Pride Watcher
+						  7432,	-- Frostsaber Stalker
+						269276,	-- Kamuro
+						269275,	-- Kuroma
+						  7446,	-- Rabid Shardtooth
+						  7444,	-- Shardtooth Bear
+						  7443,	-- Shardtooth Mauler
+					},
 				}),
 				objective(2, {	-- 0/1 Bindings of Elements
 					provider = { "i", 16671 },	-- Bindings of Elements
@@ -1276,6 +1375,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -1400,6 +1512,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
