@@ -3061,6 +3061,9 @@ local function BuildWindow(suffix)
 		window:Update(...)
 	end, true)
 	window:AddEventHandler("OnRefreshWindows", function(...)
+		-- (until the first refresh of the collections is done there is nothing worth redrawing: its OnRefreshComplete
+		-- updates every window anyway)
+		if app.__FirstRefresh then return end
 		window:Refresh(...)
 	end, true)
 	window:AddEventHandler("OnRedrawWindows", function()
