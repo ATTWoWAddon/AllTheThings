@@ -1865,9 +1865,10 @@ app.AddEventHandler("OnSettingsNeedsRefresh", function()
 	-- since the quest costCollectibles depends on Filtering, it needs to be reset when Settings are changed which can change filtering
 	wipe(QuestWithReputationCostCollectibles)
 end)
--- (part of the Recalculate: it follows a refresh of the collections and every change of settings, which can change
--- the filtering it depends on)
-app.AddEventHandler("OnRecalculateDone", function()
+-- (at the end of a refresh of the collections and of every change of settings, which can change the filtering it
+-- depends on. Not OnRecalculateDone: a later handler of it starts a full cost update (OnRecalculate_NewSettings ->
+-- UpdateCosts) which resets the Costs runner and would drop the checks queued here)
+app.AddEventHandler("OnRefreshComplete", function()
 	-- after refreshing full collection, make sure to do a Cost Update pass on any QuestWithReputation objects
 	-- which have checked their CostCollectibles
 	-- otherwise these only get updated based on chained Item costs onto the Quest
