@@ -1185,8 +1185,8 @@ namespace ATT.DB
 			public static void LoadFromCSV(string content, string locale)
 			{
 				using (var input = new StringReader(content))
+				using (var records = new CsvInput(input, wago: true))
 				{
-					var records = new CsvRecordReader(input, wago: true);
 					// Bind once per file. Like CSVCleaner, use the first exact header
 					// match and ignore columns absent from this version of the table.
 					var columns = new List<(int Index, PropertyInfo Property)>();
@@ -1201,7 +1201,7 @@ namespace ATT.DB
 						T obj = (T)Activator.CreateInstance(ParseType);
 						foreach (var (index, property) in columns)
 						{
-							var value = records.Fields[index];
+							var value = records[index];
 							try
 							{
 								property.SetValue(obj, Convert.ChangeType(value, property.PropertyType, System.Globalization.CultureInfo.InvariantCulture));
