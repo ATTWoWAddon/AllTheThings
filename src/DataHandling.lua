@@ -74,7 +74,7 @@ local function Visibility_Total_Thing(group)
 	end
 end
 local function Visibility_Cost(group)
-	if group.costTotal > 0 then
+	if (group.costTotal or 0) > 0 then
 		-- app.PrintDebug("SGV.cost",group.hash,visible,group.costTotal)
 		return true
 	end
@@ -231,6 +231,15 @@ BaseSetThingVisibility = function(parent, group)
 		end
 	end
 end
+-- Whether a missing 'progress' and 'total' read as 0 for Things with this metatable, which is so unless their Class
+-- has its own functions for them. For those Things a 0 is not kept on the Thing: nearly every Thing has one or both
+-- at 0, and a field on each of them costs memory
+local ReadsZeroWhenMissing = setmetatable({}, { __mode = "k", __index = function(t, meta)
+	local class, zero = meta.__class, app.BaseClass.__class.total
+	local result = class and class.progress == zero and class.total == zero or false
+	t[meta] = result
+	return result
+end })
 local function UpdateGroup(group, parent)
 	group.visible = nil
 
@@ -273,10 +282,18 @@ local function UpdateGroup(group, parent)
 
 		-- Set the total/progress on the group
 		-- if debug then print("UG.prog",progress,total,group.collectible) end
-		group.progress = progress
-		group.total = total
-		group.costTotal = isCost and 1 or 0
-		group.upgradeTotal = group.isUpgrade and 1 or 0
+		local meta = getmetatable(group)
+		if meta and ReadsZeroWhenMissing[meta] then
+			group.progress = progress > 0 and progress or nil
+			group.total = total > 0 and total or nil
+		else
+			group.progress = progress
+			group.total = total
+		end
+		-- (the cost and upgrade counters are only kept on the group while above 0: a missing one reads as 0,
+		-- and most groups have neither, so a field on each of them costs memory)
+		group.costTotal = isCost and 1 or nil
+		group.upgradeTotal = group.isUpgrade and 1 or nil
 
 		-- Check if this is a group
 		local g = group.g
@@ -319,11 +336,13 @@ local function UpdateGroup(group, parent)
 		if parent and not group.sourceIgnored then
 			-- (a group can show its own progress without adding it to its parent's, e.g. a popout's Quest Chain)
 			if not group.skipParentTotal then
-				parent.total = parent.total + group.total
-				parent.progress = parent.progress + group.progress
+				local groupTotal, groupProgress = group.total, group.progress
+				if groupTotal > 0 then parent.total = parent.total + groupTotal end
+				if groupProgress > 0 then parent.progress = parent.progress + groupProgress end
 			end
-			parent.costTotal = parent.costTotal + group.costTotal
-			parent.upgradeTotal = parent.upgradeTotal + group.upgradeTotal
+			local cost, upgrade = group.costTotal or 0, group.upgradeTotal or 0
+			if cost > 0 then parent.costTotal = (parent.costTotal or 0) + cost end
+			if upgrade > 0 then parent.upgradeTotal = (parent.upgradeTotal or 0) + upgrade end
 		-- else
 			-- print("Ignoring progress/total",group.progress,"/",group.total,"for group",group.text)
 		end
@@ -492,8 +511,14 @@ local function AdjustParentProgress(group, progChange, totalChange, costChange, 
 	end
 	parent.total = parent.total + totalChange
 	parent.progress = parent.progress + progChange
-	parent.costTotal = parent.costTotal + costChange
-	parent.upgradeTotal = parent.upgradeTotal + upgradeChange
+	if costChange ~= 0 then
+		local cost = (parent.costTotal or 0) + costChange
+		parent.costTotal = cost ~= 0 and cost or nil
+	end
+	if upgradeChange ~= 0 then
+		local upgrade = (parent.upgradeTotal or 0) + upgradeChange
+		parent.upgradeTotal = upgrade ~= 0 and upgrade or nil
+	end
 	-- Assign cost cache
 	-- app.PrintDebug("END:",parent.progress,parent.total)
 	-- verify visibility of the group, always a 'group' since it is already a parent of another group, as long as it's not the root window data
@@ -594,10 +619,10 @@ local function DirectGroupUpdate(group)
 		return
 	end
 	local prevTotal, prevProg, prevCost, prevUpgrade
-		= group.total, group.progress, group.costTotal, group.upgradeTotal
+		= group.total, group.progress, group.costTotal or 0, group.upgradeTotal or 0
 	TopLevelUpdateGroup(group)
 	local progChange, totalChange, costChange, upgradeChange
-		= group.progress - prevProg, group.total - prevTotal, group.costTotal - prevCost, group.upgradeTotal - prevUpgrade
+		= group.progress - prevProg, group.total - prevTotal, (group.costTotal or 0) - prevCost, (group.upgradeTotal or 0) - prevUpgrade
 	-- Something to change for a visible group prior to the DGU or changed in visibility
 	if progChange ~= 0 or totalChange ~= 0 or costChange ~= 0 or upgradeChange ~= 0 then
 		local isHidden = not group.visible

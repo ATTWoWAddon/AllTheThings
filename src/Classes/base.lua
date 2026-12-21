@@ -212,7 +212,8 @@ local DefaultFields = {
 		local c = t.c;
 		local nmc = c and not containsValue(c, app.ClassIndex) or false;
 		-- app.PrintDebug("base.nmc",t.__type,nmc)
-		t.nmc = nmc;
+		-- (only a true result is kept on the Thing: most Things are for every Class, and a field on each of them costs memory)
+		if nmc then t.nmc = true end
 		return nmc;
 	end,
 	nmr = function(t)
@@ -220,7 +221,8 @@ local DefaultFields = {
 		local r = t.r;
 		local nmr = (r and r ~= app.FactionID) or (races and not containsValue(races, app.RaceIndex)) or false;
 		-- app.PrintDebug("base.nmr",t.__type,nmr)
-		t.nmr = nmr;
+		-- (only a true result is kept on the Thing, like 'nmc')
+		if nmr then t.nmr = true end
 		return nmr;
 	end,
 	AccessibilityScore = function(t)

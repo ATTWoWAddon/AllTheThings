@@ -32,6 +32,7 @@ local AllCaches = setmetatable({}, {
 		return cache;
 	end,
 });
+app.Memory.AddRoot("search caches", AllCaches)
 currentCache = AllCaches.default;
 
 do	-- Cache & Search Functions

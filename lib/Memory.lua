@@ -1,0 +1,310 @@
+-- Memory Lib
+-- Estimates where ATT's memory sits, by walking every table which can be reached from the addon.
+--   /att memory			walks and shows the report in a copyable box (add a number for more rows)
+-- The same from code: AllTheThings.Memory.Report(rows)
+-- What it can see: tables reachable from the addon table and its saved variables (fields, keys and metatables).
+-- What it can not see: tables only held by a file's local variables or by a function, the functions' own code,
+-- and garbage which was not collected yet. Those are the 'not reached' remainder of the report.
+-- Sizes are estimates for WoW's Lua: 72 bytes per table, 24 per array slot and 56 per hash slot (hash parts
+-- grow in powers of two). A table is counted once, for whichever root reaches it in the fewest steps.
+local appName, app = ...;
+
+local pairs, next, type, getmetatable, rawget, tostring, pcall, math_floor, table_sort, collectgarbage, coroutine
+	= pairs, next, type, getmetatable, rawget, tostring, pcall, math.floor, table.sort, collectgarbage, coroutine
+
+local TABLE_BYTES, SLOT_BYTES, NODE_BYTES, STRING_BYTES, FUNCTION_BYTES = 72, 24, 56, 32, 48
+-- How many tables are walked before waiting for the next frame
+local TABLES_PER_FRAME = 40000
+local SavedVariableNames = {
+	"ATTCharacterData", "ATTAccountWideData", "AllTheThingsSavedVariables", "AllTheThingsSettings",
+	"AllTheThingsAD", "AllTheThingsProfiles", "AllTheThingsAuctionData", "AllTheThingsAuctionMarketData",
+	"AllTheThingsDebugData", "AllTheThingsHarvestItems", "AllTheThingsSettingsPerCharacter",
+}
+-- Fields which only a Thing of the database has: only such a table is asked for its type,
+-- since asking any other table with a metatable could create fields in it
+local ThingFields = { "parent", "hash", "g", "total", "progress" }
+
+local Memory = {}
+app.Memory = Memory
+-- Tables which only a file's local variables hold can be given to the report as a root of their own.
+-- They are walked after everything else, so they only count what nothing else reaches
+local ExtraRoots = {}
+Memory.AddRoot = function(name, t)
+	ExtraRoots[#ExtraRoots + 1] = { name = name, t = t }
+end
+
+local function Add(bucket, name, bytes)
+	local row = bucket[name]
+	if not row then
+		row = { name = name, bytes = 0, count = 0 }
+		bucket[name] = row
+	end
+	row.bytes = row.bytes + bytes
+	row.count = row.count + 1
+end
+local function SortedRows(bucket)
+	local list = {}
+	for _,row in pairs(bucket) do list[#list + 1] = row end
+	table_sort(list, function(a, b) return a.bytes > b.bytes end)
+	return list
+end
+local function HashCapacity(count)
+	if count == 0 then return 0 end
+	local capacity = 1
+	while capacity < count do capacity = capacity * 2 end
+	return capacity
+end
+local function GetThingType(t)
+	local ok, name = pcall(function() return t.__type end)
+	return ok and type(name) == "string" and name or "Thing (no type)"
+end
+
+local function Walk(rows)
+	collectgarbage("collect")
+	local heapKB = collectgarbage("count")
+	local addonKB
+	if UpdateAddOnMemoryUsage and GetAddOnMemoryUsage then
+		UpdateAddOnMemoryUsage()
+		addonKB = GetAddOnMemoryUsage(appName)
+	end
+
+	local visited, seenStrings, seenFunctions = {}, {}, {}
+	local queue, queueRoot, queueKey, queueFromFrame, head, tail = {}, {}, {}, {}, 1, 0
+	local byRoot, byKey, byClass, byField = {}, {}, {}, {}
+	local tableCount, tableBytes, slotCount, nodeCount = 0, 0, 0, 0
+	local stringCount, stringBytes, functionCount, userdataCount = 0, 0, 0, 0
+
+	local function Enqueue(t, root, key, fromFrame)
+		if visited[t] then return end
+		visited[t] = true
+		tail = tail + 1
+		queue[tail], queueRoot[tail], queueKey[tail], queueFromFrame[tail] = t, root, key, fromFrame
+	end
+	local function Note(value, valueType)
+		if valueType == "string" then
+			if not seenStrings[value] then
+				seenStrings[value] = true
+				stringCount = stringCount + 1
+				stringBytes = stringBytes + STRING_BYTES + #value
+			end
+		elseif valueType == "function" then
+			if not seenFunctions[value] then
+				seenFunctions[value] = true
+				functionCount = functionCount + 1
+			end
+		elseif valueType == "userdata" then
+			userdataCount = userdataCount + 1
+		end
+	end
+
+	-- Roots: the saved variables, then each field of the addon table
+	visited[_G] = true
+	visited[visited], visited[seenStrings], visited[seenFunctions] = true, true, true
+	visited[queue], visited[queueRoot], visited[queueKey], visited[queueFromFrame] = true, true, true, true
+	for _,name in pairs(SavedVariableNames) do
+		local value = _G[name]
+		if type(value) == "table" then Enqueue(value, "saved: " .. name, name) end
+	end
+	visited[app] = true
+	local appFields, appHash = 0, 0
+	for key,value in next,app do
+		appFields = appFields + 1
+		local keyType, valueType = type(key), type(value)
+		Note(key, keyType)
+		Note(value, valueType)
+		if valueType == "table" then
+			local name = tostring(key)
+			if name == "Windows" then
+				-- each window is a root of its own, to see which list holds what
+				visited[value] = true
+				for windowName,window in next,value do
+					if type(window) == "table" then
+						Enqueue(window, "window: " .. tostring(windowName), name)
+					end
+				end
+			else
+				Enqueue(value, "app." .. name, name)
+			end
+		end
+	end
+	appHash = TABLE_BYTES + HashCapacity(appFields) * NODE_BYTES
+	tableCount, tableBytes = 1, appHash
+	Add(byRoot, "app (its own fields)", appHash)
+
+	-- What if: the memory which not writing a field would save, counting only the Things whose hash part gets smaller
+	local whatIf = {
+		{ name = "sourceParent read from the original of a copy (its '__o')", bytes = 0, count = 0 },
+		{ name = "b not written when 1", bytes = 0, count = 0 },
+		{ name = "both together", bytes = 0, count = 0 },
+		{ name = "one field less on every Thing (any field)", bytes = 0, count = 0 },
+		{ name = "two fields less on every Thing (any fields)", bytes = 0, count = 0 },
+	}
+	local function WhatIf(index, capacity, hashSize, removed)
+		if removed == 0 then return end
+		local saved = (capacity - HashCapacity(hashSize - removed)) * NODE_BYTES
+		if saved > 0 then
+			local row = whatIf[index]
+			row.bytes = row.bytes + saved
+			row.count = row.count + 1
+		end
+	end
+	local sinceYield, extrasQueued = 0, false
+	local copyCount, copyBytes = 0, 0
+	while true do
+	if head > tail then
+		if extrasQueued then break end
+		extrasQueued = true
+		for i=1,#ExtraRoots do
+			local extra = ExtraRoots[i]
+			Enqueue(extra.t, "local: " .. extra.name, extra.name)
+		end
+	end
+	while head <= tail do
+		local t, root, key, fromFrame = queue[head], queueRoot[head], queueKey[head], queueFromFrame[head]
+		queue[head], queueRoot[head], queueKey[head], queueFromFrame[head] = nil, nil, nil, nil
+		head = head + 1
+
+		-- A frame's table: its fields are walked, but not the other frames it points to (they lead to the whole UI)
+		local isFrame = type(rawget(t, 0)) == "userdata"
+		local mt = getmetatable(t)
+		local isThing
+		if type(mt) == "table" then
+			Enqueue(mt, root, "(metatable)")
+			if not isFrame then
+				for i=1,#ThingFields do
+					if rawget(t, ThingFields[i]) ~= nil then isThing = true break end
+				end
+			end
+		end
+
+		local arraySize, hashSize = #t, 0
+		for k,v in next,t do
+			local keyType, valueType = type(k), type(v)
+			if keyType == "number" and k >= 1 and k <= arraySize and k == math_floor(k) then
+				-- array part
+			else
+				hashSize = hashSize + 1
+				Note(k, keyType)
+				if isThing and keyType == "string" then
+					local row = byField[k]
+					if not row then
+						row = { name = k, bytes = 0, count = 0 }
+						byField[k] = row
+					end
+					row.count = row.count + 1
+					row.bytes = row.bytes + NODE_BYTES
+				end
+			end
+			Note(v, valueType)
+			if valueType == "table" then
+				if not (isFrame and type(rawget(v, 0)) == "userdata") then
+					Enqueue(v, root, keyType == "string" and k or key)
+				end
+			end
+			if keyType == "table" then Enqueue(k, root, key) end
+		end
+		local capacity = HashCapacity(hashSize)
+		local bytes = TABLE_BYTES + arraySize * SLOT_BYTES + capacity * NODE_BYTES
+		tableCount = tableCount + 1
+		tableBytes = tableBytes + bytes
+		slotCount = slotCount + arraySize
+		nodeCount = nodeCount + capacity
+		Add(byRoot, root, bytes)
+		if isThing then
+			local name = GetThingType(t)
+			Add(byClass, name, bytes)
+			local row = byClass[name]
+			row.fields = (row.fields or 0) + hashSize
+			local size = capacity <= 4 and 4 or capacity <= 8 and 8 or capacity <= 16 and 16 or 32
+			row[size] = (row[size] or 0) + 1
+			local original = rawget(t, "__o")
+			local counters = 0
+			if original ~= nil then
+				copyCount = copyCount + 1
+				copyBytes = copyBytes + bytes
+				if type(original) == "table" and rawget(t, "sourceParent") == rawget(original, "parent") then counters = 1 end
+			end
+			local hidden = rawget(t, "b") == 1 and 1 or 0
+			WhatIf(1, capacity, hashSize, counters)
+			WhatIf(2, capacity, hashSize, hidden)
+			WhatIf(3, capacity, hashSize, counters + hidden)
+			WhatIf(4, capacity, hashSize, hashSize > 1 and 1 or 0)
+			WhatIf(5, capacity, hashSize, hashSize > 2 and 2 or 0)
+		elseif isFrame then
+			Add(byKey, "(frames)", bytes)
+		else
+			Add(byKey, tostring(key), bytes)
+		end
+
+		sinceYield = sinceYield + 1
+		if sinceYield >= TABLES_PER_FRAME then
+			sinceYield = 0
+			coroutine.yield()
+		end
+	end
+	end
+
+	-- Build the report
+	local MB = 1048576
+	local lines = {}
+	local function Line(text, ...)
+		lines[#lines + 1] = select("#", ...) > 0 and text:format(...) or text
+	end
+	local function Section(title, bucket, countLabel)
+		Line("")
+		Line(title)
+		local list = SortedRows(bucket)
+		for i=1,math.min(rows, #list) do
+			local row = list[i]
+			Line("%8.2f MB | %8d %s | %s", row.bytes / MB, row.count, countLabel, row.name)
+		end
+		if #list > rows then
+			local bytes, count = 0, 0
+			for i=rows + 1,#list do
+				bytes = bytes + list[i].bytes
+				count = count + list[i].count
+			end
+			Line("%8.2f MB | %8d %s | (%d more rows)", bytes / MB, count, countLabel, #list - rows)
+		end
+	end
+	local version, build = GetBuildInfo()
+	local functionBytes = functionCount * FUNCTION_BYTES
+	local reached = tableBytes + stringBytes + functionBytes
+	Line("Memory: ATT %s | WoW %s (%s)", tostring(app.Version), tostring(version), tostring(build))
+	Line("Lua heap, all addons, after a collection: %.2f MB", heapKB / 1024)
+	if addonKB then Line("ATT according to the game: %.2f MB", addonKB / 1024) end
+	Line("Reached by the walk (estimate): %.2f MB", reached / MB)
+	Line("  tables: %.2f MB (%d tables, %d array slots, %d hash slots)", tableBytes / MB, tableCount, slotCount, nodeCount)
+	Line("  strings: %.2f MB (%d different ones, also counted when the game or another addon shares them)", stringBytes / MB, stringCount)
+	Line("  functions: %.2f MB (%d, without their code and local variables)", functionBytes / MB, functionCount)
+	Line("  userdata values seen: %d", userdataCount)
+	Line("Things which are copies of another Thing (have '__o'): %d, %.2f MB for their own fields", copyCount, copyBytes / MB)
+	if addonKB then
+		Line("Not reached (file locals, function code, tables only functions hold): %.2f MB", addonKB / 1024 - reached / MB)
+	end
+	Section("Tables by root (the nearest one):", byRoot, "tables")
+	for _,row in pairs(byClass) do
+		row.name = ("%s | %.1f fields | slots 4: %d, 8: %d, 16: %d, 32+: %d"):format(row.name, row.fields / row.count,
+			row[4] or 0, row[8] or 0, row[16] or 0, row[32] or 0)
+	end
+	Section("Things by type (only the Thing's own fields | average fields | how many have 4, 8, 16 or more hash slots):", byClass, "Things")
+	Line("")
+	Line("What if (memory saved | Things which get a smaller hash part):")
+	for i=1,#whatIf do
+		local row = whatIf[i]
+		Line("%8.2f MB | %8d Things | %s", row.bytes / MB, row.count, row.name)
+	end
+	Section("Fields on Things (56 bytes each, before rounding up to a power of two):", byField, "Things")
+	Section("Other tables by the field which holds them:", byKey, "tables")
+
+	visited, seenStrings, seenFunctions, queue, queueRoot, queueKey, queueFromFrame = nil, nil, nil, nil, nil, nil, nil
+	collectgarbage("collect")
+	app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"))
+end
+
+-- Walks every table reachable from the addon and shows the report ('rows' per section, 25 by default)
+Memory.Report = function(rows)
+	rows = rows and rows > 0 and rows or 25
+	app.print("Building the memory report: the game may stutter for a few seconds.")
+	app.StartCoroutine("MemoryReport", function() Walk(rows) end)
+end

@@ -161,7 +161,7 @@ local function GetCollectibleIcon(data, iconOnly)
 end
 local function GetCostIconForRow(data, iconOnly)
 	-- cost only if itself is a cost
-	if data.isCost or data.isOwnedCost or (data.progress == data.total and data.costTotal > 0) then
+	if data.isCost or data.isOwnedCost or (data.progress == data.total and (data.costTotal or 0) > 0) then
 		return L[iconOnly and "COST_ICON" or "COST_TEXT"];
 	end
 end
@@ -206,7 +206,7 @@ local function GetReagentIcon(data, iconOnly)
 end
 local function GetUpgradeIconForRow(data, iconOnly)
 	-- upgrade only for filled groups, or if itself is an upgrade
-	if data.isUpgrade or (data.progress == data.total and data.upgradeTotal > 0) then
+	if data.isUpgrade or (data.progress == data.total and (data.upgradeTotal or 0) > 0) then
 		return L[iconOnly and "UPGRADE_ICON" or "UPGRADE_TEXT"];
 	end
 end

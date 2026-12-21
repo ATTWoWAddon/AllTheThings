@@ -422,8 +422,10 @@ local itemFields = {
 		end
 	end,
 	modItemID = function(t)
-		local modItemID = GetGroupItemIDWithModID(t) or t.itemID;
-		t.modItemID = modItemID;
+		local itemID = t.itemID
+		local modItemID = GetGroupItemIDWithModID(t) or itemID;
+		-- (only kept on the Thing when it differs from the itemID: most Items have no modID, and a field on each of them costs memory)
+		if modItemID ~= itemID then t.modItemID = modItemID end
 		return modItemID;
 	end,
 	indicatorIcon = app.GetQuestIndicator,

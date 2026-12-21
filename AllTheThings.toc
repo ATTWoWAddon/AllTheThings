@@ -44,6 +44,7 @@ src\DB Features.lua
 # Libs (no dependencies, only app assignment)
 lib\Debugging.lua
 lib\Timing.lua
+lib\Memory.lua
 lib\Print.lua
 lib\EventRegistration.lua
 lib\Runner.lua
