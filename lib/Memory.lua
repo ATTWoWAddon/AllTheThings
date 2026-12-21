@@ -358,7 +358,7 @@ local function Walk(rows)
 				if type(cache) == "table" then
 					for field,container in next,cache do
 						if type(container) == "table" then
-							local ids, empty, one, slots, own, unread = 0, 0, 0, 0, 0, 0
+							local ids, empty, one, slots, own, unread, ownOne = 0, 0, 0, 0, 0, 0, 0
 							local asked = askedFor[container] or 0
 							local sameTable = seenTables[container]
 							seenTables[container] = true
@@ -371,7 +371,10 @@ local function Walk(rows)
 										seenTables[things] = true
 										own = own + 1
 										slots = slots + count
-										if count == 1 and ReadLists and not ReadLists[things] then unread = unread + 1 end
+										if count == 1 then
+											ownOne = ownOne + 1
+											if ReadLists and not ReadLists[things] then unread = unread + 1 end
+										end
 									elseif not sameTable then
 										sharedLists = sharedLists + 1
 									end
@@ -382,7 +385,7 @@ local function Walk(rows)
 								list[#list + 1] = { bytes = bytes, text = ("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | %s.%s%s"):format(
 									bytes / MB, ids, empty, one, tostring(cacheName), tostring(field), sameTable and " (the same table as another field)" or "") }
 								if ReadLists then
-									list[#list].text = list[#list].text .. (" | %d not asked for by id, table asked for %d times"):format(unread, asked)
+									list[#list].text = list[#list].text .. (" | of %d such lists counted here (not shared with a field above), %d not asked for by id; table asked for %d times"):format(ownOne, unread, asked)
 									unreadOne = unreadOne + unread
 									if asked == 0 then untouchedOne = untouchedOne + unread end
 								end
