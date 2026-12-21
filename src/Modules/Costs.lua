@@ -1324,16 +1324,34 @@ app.AddEventHandler("OnLoad", function()
 			local groupHash = group.hash;
 			-- if FillData.Debug then app.PrintDebug("DeterminePurchaseGroups",app:SearchLink(group),"-collectibles",collectibles and #collectibles) end
 			local groups = {};
-			local clone, o, quest
+			local clone, o, quest, relevant
 			local pause = FillData.Pause
-			-- A cost of a Quest's Objective is listed as its Quest (once): the Objective alone only says how many
-			-- of this are needed, not what for
-			local listedQuests
+			-- A cost of a Quest's Objective is listed as its Quest (once), with only the Objectives which need this:
+			-- the Objective alone only says how many of this are needed, not what for
+			local questObjectives
 			for i=1,#collectibles do
 				o = collectibles[i]
 				if rawget(o, "objectiveID") then
 					quest = rawget(o, "parent")
 					if quest and rawget(quest, "questID") then
+						if not questObjectives then questObjectives = {} end
+						relevant = questObjectives[quest]
+						if not relevant then
+							relevant = {}
+							questObjectives[quest] = relevant
+						end
+						relevant[rawget(o, "objectiveID")] = true
+					end
+				end
+			end
+			local listedQuests
+			for i=1,#collectibles do
+				o = collectibles[i]
+				relevant = nil
+				if questObjectives and rawget(o, "objectiveID") then
+					quest = rawget(o, "parent")
+					relevant = quest and questObjectives[quest]
+					if relevant then
 						if listedQuests then
 							if listedQuests[quest] then quest = nil else listedQuests[quest] = true end
 						else
@@ -1347,6 +1365,17 @@ app.AddEventHandler("OnLoad", function()
 					-- if FillData.Debug then app.PrintDebug("Purchase @",app:SearchLink(o)) end
 					clone = CreateObject(o);
 					clone.filledType = "COST"
+					if relevant then
+						-- (the other Objectives of the Quest have nothing to do with this cost)
+						local g = clone.g
+						if g then
+							local objectiveID
+							for index=#g,1,-1 do
+								objectiveID = rawget(g[index], "objectiveID")
+								if objectiveID and not relevant[objectiveID] then table.remove(g, index) end
+							end
+						end
+					end
 					groups[#groups + 1] = clone
 					if pause then pause("clone") end
 				end
