@@ -4297,17 +4297,7 @@ local function CollectSourcesForField(key, groupBy)
 	local sourcesByID = {};
 	local container = app.GetRawFieldContainer(key);
 	if not container then return sourcesByID; end
-	-- whether each group is in the database, by the groups which were looked at (they share most of their parents)
-	local root = app:GetDatabaseRoot();
-	local inDatabase = { [root] = true };
-	local function IsInDatabase(group)
-		local known = inDatabase[group];
-		if known ~= nil then return known; end
-		local parent = rawget(group, "parent");
-		known = parent and IsInDatabase(parent) or false;
-		inDatabase[group] = known;
-		return known;
-	end
+	local IsInDatabase = app.IsInDatabase;
 	local source, id, list, things
 	for cacheID,sources in pairs(container) do
 		-- The Things themselves, where there are any among what is cached for the ID

@@ -131,7 +131,16 @@ function app:CreateDynamicProfessionCategory(name, commands, professionID, speci
 							local sincePause = 0;
 							for index=1,spellCount do
 								local spellID = spellIDs[index];
+								-- (only the sources in the main list: the cache holds those of Unsorted and the other
+								-- hidden lists as well, which shouldn't be the source a recipe is listed by)
 								local sources = container[spellID];
+								if sources then
+									local inDatabase = {};
+									for i=1,#sources do
+										if app.IsInDatabase(sources[i]) then inDatabase[#inDatabase + 1] = sources[i]; end
+									end
+									sources = inDatabase;
+								end
 								sincePause = sincePause + 1;
 								if sincePause >= 16 then
 									sincePause = 0;

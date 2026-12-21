@@ -254,6 +254,35 @@ app.SearchForFieldContainer = function(field)
 	UseListsOnly(cache)
 	return cache;
 end
+-- Whether the group is a part of the main list (app:GetDatabaseRoot()): not only of a hidden list such as Unsorted,
+-- Never Implemented or the Hidden Quest Triggers, and not a copy made for another window.
+-- The field caches above hold the groups of every one of those lists, so windows which build their content from a
+-- cache (and show as Dynamic Categories in the main list) use this to list only the real Things.
+-- The answer is kept for every group it walks through (they share most of their parents, and groups don't move
+-- once loaded); all of it is dropped when the database root is another one than before.
+local InDatabase, InDatabaseRoot = setmetatable({}, { __mode = "k" }), nil
+app.IsInDatabase = function(group)
+	local root = app:GetDatabaseRoot()
+	if root ~= InDatabaseRoot then
+		InDatabase = setmetatable({}, { __mode = "k" })
+		InDatabaseRoot = root
+		if root then InDatabase[root] = true end
+	end
+	-- walk up until a group with a known answer, or the top of its list
+	local path, count, known = {}, 0, nil
+	while group do
+		known = InDatabase[group]
+		if known ~= nil then break end
+		count = count + 1
+		-- (nothing is that deep: a loop in the parents)
+		if count > 64 then return false end
+		path[count] = group
+		group = rawget(group, "parent")
+	end
+	known = known or false
+	for i=1,count do InDatabase[path[i]] = known end
+	return known
+end
 app.SearchForField = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
 	local list = currentCache[field][id];

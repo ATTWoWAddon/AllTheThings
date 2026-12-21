@@ -23,17 +23,6 @@ local HIDE_HELP = rawget(L, "ALL_INSTANCES_HIDE_HELP") or "Ctrl + Alt + Right Cl
 local SHOW_HELP = rawget(L, "ALL_INSTANCES_SHOW_HELP") or "Ctrl + Alt + Right Click here to show every expansion again";
 local HIDDEN_LABEL = rawget(L, "ALL_INSTANCES_HIDDEN") or "Hidden expansions:";
 
--- Whether the group is a part of the database itself (and not of the Unsorted lists, or a copy in another window)
-local function IsInDatabase(group, root)
-	local depth = 0;
-	while group do
-		if group == root then return true; end
-		group = rawget(group, "parent");
-		-- (nothing is that deep: a loop)
-		depth = depth + 1;
-		if depth > 64 then return; end
-	end
-end
 -- The expansion the instance is listed under in the database, if any
 local function ExpansionOf(group)
 	local depth, expansionID = 0, nil;
@@ -216,13 +205,15 @@ app:CreateWindow("Instances", {
 				local container = app.GetRawFieldContainer("instanceID");
 				if not container then return; end
 				-- (a list of its own: the container may be given more while this is paused)
-				local root = app:GetDatabaseRoot();
+				-- (only the instances in the main list: the cache holds those of Unsorted and the other hidden lists,
+				-- and copies in other windows, as well)
+				local IsInDatabase = app.IsInDatabase;
 				local sources, count = {}, 0;
 				local source;
 				for _,instances in pairs(container) do
 					for i=1,#instances do
 						source = instances[i];
-						if IsInDatabase(source, root) then
+						if IsInDatabase(source) then
 							count = count + 1;
 							sources[count] = source;
 						end

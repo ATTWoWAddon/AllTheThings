@@ -181,17 +181,25 @@ local function BuildAchievements(data, flat)
 				sincePause = 0;
 				if PauseIfDue() then return; end
 			end
-			local mostAccessibleSource;
+			-- (only the sources in the main list: the cache holds those of Unsorted and the other hidden lists as well.
+			-- An achievement which is only in those is skipped like a statistic: not listed, nor as one without a source)
+			local mostAccessibleSource, hidden;
 			for j,o in ipairs(matches) do
 				if o.key == "achievementID" or o.key == "guildAchievementID" then
-					if GetRelativeValue(o, "_hqt") or GetRelativeValue(o, "u") == 1 or o.isStatistic then
-						data.achievements[i] = true;
+					if not app.IsInDatabase(o) then
+						hidden = true;
 					else
-						mostAccessibleSource = o;
+						if GetRelativeValue(o, "_hqt") or GetRelativeValue(o, "u") == 1 or o.isStatistic then
+							data.achievements[i] = true;
+						else
+							mostAccessibleSource = o;
+						end
+						hidden = nil;
+						break;
 					end
-					break;
 				end
 			end
+			if hidden then data.achievements[i] = true; end
 			if mostAccessibleSource then
 				local achievement = (mostAccessibleSource.isGuild and app.CreateGuildAchievement or app.CreateAchievement)(tonumber(i));
 				for key,value in pairs(mostAccessibleSource) do
