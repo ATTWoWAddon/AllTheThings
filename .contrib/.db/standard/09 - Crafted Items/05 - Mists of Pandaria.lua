@@ -1,12 +1,6 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
-local function ClassicCost(cost)
-	-- This data is provided by ReagentsDB in Retail
-	-- #IF ANYCLASSIC
-	return cost
-	-- #ENDIF
-end
 root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE, timelineSelf({ timeline = { ADDED_5_0_4 } }, {
 	i(180055, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past I
 	i(180057, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past II
@@ -238,7 +232,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			applyclassicphase(MOP_PHASE_SIEGE_OF_ORGRIMMAR,
 			header(HEADERS.Spell, 143255, {	-- Balanced Trillium Ingot
 				timeline = { ADDED_5_4_0 },
-				cost = ClassicCost({{ "i", 72095, 1 }}),	-- 1x Trillium Bar
+				-- #if ANYCLASSIC
+				cost = {{ "i", 72095, 1 }},	-- 1x Trillium Bar
+				-- #endif
 				groups = sharedData({
 					provider = { "s", 143255 },	-- Balanced Trillium Ingot
 				},{
@@ -288,7 +284,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING,
 			header(HEADERS.Spell, 138646, {	-- Lightning Steel Ingot
 				timeline = { ADDED_5_2_0 },
-				cost = ClassicCost({{ "i", 72096, 10 }}),	-- 10x Ghost Iron Bar
+				-- #if ANYCLASSIC
+				cost = {{ "i", 72096, 10 }},	-- 10x Ghost Iron Bar
+				-- #endif
 				groups = sharedData({
 					provider = { "s", 138646 },	-- Lightning Steel Ingot
 				},{
@@ -994,24 +992,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 		}),
 		filter(HELD_IN_OFF_HAND, {
 			i(79333),	-- Inscribed Fan
-			i(79334, {	-- Inscribed Jade Fan
-				cost = ClassicCost({ { "i", 79333, 1 }, }),	-- Inscribed Fan
-			}),
-			i(79335, {	-- Inscribed Red Fan
-				cost = ClassicCost({ { "i", 79333, 1 }, }),	-- Inscribed Fan
-			}),
+			i(79334),	-- Inscribed Jade Fan
+			i(79335),	-- Inscribed Red Fan
 		}),
 		filter(STAVES, {
 			i(79342),	-- Ghost Iron Staff
-			i(79340, {	-- Inscribed Crane Staff
-				cost = ClassicCost({ { "i", 79339, 1 }, }),	-- Rain Poppy Staff
-			}),
-			i(79341, {	-- Inscribed Serpent Staff
-				cost = ClassicCost({ { "i", 79339, 1 }, }),	-- Rain Poppy Staff
-			}),
-			i(79343, {	-- Inscribed Tiger Staff
-				cost = ClassicCost({ { "i", 79342, 1 }, }),	-- Ghost Iron Staff
-			}),
+			i(79340),	-- Inscribed Crane Staff
+			i(79341),	-- Inscribed Serpent Staff
+			i(79343),	-- Inscribed Tiger Staff
 			i(79339),	-- Rain Poppy Staff
 		}),
 	}),
@@ -1420,7 +1408,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			applyclassicphase(MOP_PHASE_SIEGE_OF_ORGRIMMAR,
 			header(HEADERS.Spell, 142976, {	-- Hardened Magnificent Hide
 				timeline = { ADDED_5_4_0 },
-				cost = ClassicCost({{ "i", 72163, 2 }}),	-- 2x Magnificent Hide
+				-- #if ANYCLASSIC
+				cost = {{ "i", 72163, 2 }},	-- 2x Magnificent Hide
+				-- #endif
 				groups = sharedData({
 					provider = { "s", 142976 },	-- Hardened Magnificent Hide
 				},{
@@ -1511,7 +1501,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING,
 			header(HEADERS.Spell, 140040, {	-- Magnificence of Leather
 				timeline = { ADDED_5_2_0 },
-				cost = ClassicCost({{ "i", 72120, 20 }}),	-- 20x Mist-Touched Leather
+				-- #if ANYCLASSIC
+				cost = {{ "i", 72120, 20 }},	-- 20x Mist-Touched Leather
+				-- #endif
 				groups = sharedData({
 					provider = { "s", 140040 },	-- Magnificence of Leather
 				},{
@@ -1567,7 +1559,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING,
 			header(HEADERS.Spell, 140041, {	-- Magnificence of Scales
 				timeline = { ADDED_5_2_0 },
-				cost = ClassicCost({{ "i", 79101, 20 }}),	-- 20x Prismatic Scale
+				-- #if ANYCLASSIC
+				cost = {{ "i", 79101, 20 }},	-- 20x Prismatic Scale
+				-- #endif
 				groups = sharedData({
 					provider = { "s", 140041 },	-- Magnificence of Scales
 				},{
@@ -1916,7 +1910,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			applyclassicphase(MOP_PHASE_SIEGE_OF_ORGRIMMAR,
 			header(HEADERS.Spell, 143011, {	-- Celestial Cloth
 				timeline = { ADDED_5_4_0 },
-				cost = ClassicCost({{ "i", 82441, 10 }}),	-- 10x Bolt of Windwool Cloth
+				-- #if ANYCLASSIC
+				cost = {{ "i", 82441, 10 }},	-- 10x Bolt of Windwool Cloth
+				-- #endif
 				groups = sharedData({
 					provider = { "s", 143011 },	-- Celestial Cloth
 				},{
@@ -1965,7 +1961,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING,
 			header(HEADERS.Spell, 125557, {	-- Imperial Silk
 				timeline = { ADDED_5_2_0 },
-				cost = ClassicCost({{ "i", 82441, 8 }}),	-- 8x Bolt of Windwool Cloth
+				-- #if ANYCLASSIC
+				cost = {{ "i", 82441, 8 }},	-- 8x Bolt of Windwool Cloth
+				-- #endif
 				groups = sharedData({
 					provider = { "s", 125557 },	-- Imperial Silk
 				},{

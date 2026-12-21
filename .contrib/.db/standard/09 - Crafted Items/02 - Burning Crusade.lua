@@ -1,12 +1,6 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
-local function ClassicCost(cost)
-	-- This data is provided by ReagentsDB in Retail
-	-- #IF ANYCLASSIC
-	return cost
-	-- #ENDIF
-end
 root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	i(180055, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past I
 	i(180057, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past II
@@ -1803,34 +1797,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(35229, {timeline = {ADDED_2_4_0}}),	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 			}),
 			header(HEADERS.Spell, 2656, {	-- Smelting
-				i(23446, {	-- Adamantite Bar
-					cost = ClassicCost({ { "i", 23425, 2 } }),	-- Adamantite Ore
-				}),
-				i(23447, {	-- Eternium Bar
-					cost = ClassicCost({ { "i", 23427, 2 } }),	-- Eternium Ore
-				}),
-				i(23445, {	-- Fel Iron Bar
-					cost = ClassicCost({ { "i", 23424, 2 } }),	-- Fel Iron Ore
-				}),
-				i(23448, {	-- Felsteel Bar
-					cost = ClassicCost({
-						{ "i", 23445, 3 },	-- Fel Iron Bar
-						{ "i", 23447, 2 },	-- Eternium Bar
-					}),
-				}),
-				i(23573, {	-- Hardened Adamantite Bar
-					cost = ClassicCost({ { "i", 23446, 10 } }),	-- Adamantite Bar
-				}),
+				i(23446),	-- Adamantite Bar
+				i(23447),	-- Eternium Bar
+				i(23445),	-- Fel Iron Bar
+				i(23448),	-- Felsteel Bar
+				i(23573),	-- Hardened Adamantite Bar
 				applyclassicphase(TBC_PHASE_FIVE, i(35128, {	-- Hardened Khorium Bar
 					timeline = {ADDED_2_4_0},
-					cost = ClassicCost({
-						{ "i", 23449, 3 },	-- Khorium Bar
-						{ "i", 23573, 1 },	-- Hardened Adamantite Bar
-					}),
 				})),
-				i(23449, {	-- Khorium Bar
-					cost = ClassicCost({ { "i", 23426, 2 } }),	-- Khorium Ore
-				}),
+				i(23449),	-- Khorium Bar
 			}),
 		},
 	}),

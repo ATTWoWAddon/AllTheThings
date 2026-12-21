@@ -1,5 +1,5 @@
 -- WARNING: THIS DOCUMENT IS DYNAMICALLY GENERATED. DO NOT MANUALLY UPDATE!
--- (see .contrib/Harvesters/Database Harvester/ForeverReagents.py)
+-- (see .contrib/Harvesters/Database Harvester/ReagentsDB.py)
 -- [reagentItemID] = { [recipeID] = { craftedItemID, reagentCount } }
 ExportDB._Compressed.ReagentsDB = true
 ExportDB.ReagentsDB = {

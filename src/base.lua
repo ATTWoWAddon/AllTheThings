@@ -11,6 +11,22 @@ local appName, app = ...;
 if not app.ReagentsDB then
 	app.ReagentsDB = {};
 end
+-- Season of Discovery is played on the Classic Era client and uses its ReferenceDB: add the recipes which only exist there
+if app.SeasonOfDiscoveryReagentsDB then
+	if C_Seasons and C_Seasons.GetActiveSeason() == 2 then
+		for reagent,recipes in pairs(app.SeasonOfDiscoveryReagentsDB) do
+			local known = app.ReagentsDB[reagent];
+			if known then
+				for recipeID,info in pairs(recipes) do
+					known[recipeID] = info;
+				end
+			else
+				app.ReagentsDB[reagent] = recipes;
+			end
+		end
+	end
+	app.SeasonOfDiscoveryReagentsDB = nil;
+end
 if not app.ForceFillDB then
 	app.ForceFillDB = {};
 end

@@ -1,12 +1,6 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
-local function ClassicCost(cost)
-	-- This data is provided by ReagentsDB in Retail
-	-- #IF ANYCLASSIC
-	return cost
-	-- #ENDIF
-end
 root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, timelineSelf({ timeline = { ADDED_3_0_3 } }, {
 	i(180055, {timeline = { ADDED_9_0_1 }}),	-- Relic of the Past I
 	i(180057, {timeline = { ADDED_9_0_1 }}),	-- Relic of the Past II
@@ -1137,7 +1131,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 		header(HEADERS.Spell, 31252, {	-- Prospecting
 			groups = appendAllGroups(
 				{applyclassicphase(WRATH_PHASE_THREE, i(46849, {	-- Titanium Powder
-					cost = ClassicCost({{ "i", 36910, 5 }}),	-- Titanium Ore
+					-- #if ANYCLASSIC
+					cost = {{ "i", 36910, 5 }},	-- Titanium Ore
+					-- #endif
 					timeline = { ADDED_3_2_0 },
 				}))},
 				sharedData({	-- Uncommon quality (green) gems:
@@ -2154,22 +2150,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			--]]
 		}),
 		header(HEADERS.Spell, 2656, {	-- Smelting
-			i(36916, {	-- Cobalt Bar
-				cost = ClassicCost({ { "i", 36909, 1 } }),	-- Cobalt Ore
-			}),
-			i(36913, {	-- Saronite Bar
-				cost = ClassicCost({ { "i", 36912, 2 } }),	-- Saronite Ore
-			}),
-			i(41163, {	-- Titanium Bar
-				cost = ClassicCost({ { "i", 36910, 2 } }),	-- Titanium Ore
-			}),
+			i(36916),	-- Cobalt Bar
+			i(36913),	-- Saronite Bar
+			i(41163),	-- Titanium Bar
 			i(37663, {	-- Titansteel Bar
-				cost = ClassicCost({
-					{ "i", 41163, 3 },	-- Titanium Bar
-					{ "i", 35624, 1 },	-- Eternal Earth
-					{ "i", 36860, 1 },	-- Eternal Fire
-					{ "i", 35627, 1 },	-- Eternal Shadow
-				}),
 				OnTooltip = FUNCTION_TEMPLATES.GenerateOnTooltipSpellOnCooldown(55208)
 			}),
 		}),
