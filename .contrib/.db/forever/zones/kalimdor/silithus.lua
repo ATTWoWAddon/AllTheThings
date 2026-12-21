@@ -2093,7 +2093,9 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					{ 19.8, 83.8, MAP.SILITHUS },
 				},
 				groups = {
-					i(20451),	-- Twilight Cultist Ring of Lordship
+					i(20451, {	-- Twilight Cultist Ring of Lordship
+						timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
+					}),
 				},
 			}),
 			n(14474, {	-- Zora
@@ -2557,6 +2559,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					15213,	-- Twilight Overlord
 					11882,	-- Twilight Stonecaller
 				},
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 			i(20406, {	-- Twilight Cultist Mantle
 				crs = {
@@ -2570,6 +2573,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					15213,	-- Twilight Overlord
 					11882,	-- Twilight Stonecaller
 				},
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 			i(20407, {	-- Twilight Cultist Robe
 				crs = {
@@ -2583,6 +2587,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					15213,	-- Twilight Overlord
 					11882,	-- Twilight Stonecaller
 				},
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 		}),
 	},
