@@ -1654,6 +1654,12 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 48.6, 73.8, LEGION_DALARAN },
 			sym = { { "sub", "common_vendor", 28994 } },	-- Wanda Chanter (Dalaran Northrend)
 		}),
+		n(97213, {	-- Windle Sparkshine
+			coord = { 44.5, 58.3, LEGION_DALARAN },
+			groups = {
+				i(44435),	-- Windle's Lighter
+			},
+		}),
 		n(107109, {	-- Xur'ios <Vaultkeeper of the Void>
 			coord = { 48.8, 13.5, LEGION_DALARAN },
 			groups = {
