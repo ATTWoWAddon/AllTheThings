@@ -238,6 +238,12 @@ local EventSequence = {
 	OnRefreshSettings = {
 		"OnSettingsRefreshed"
 	},
+	-- Refresh and Recalculate:
+	-- * OnRefreshCollections: reads what the game knows (collections, completed quests, ...), for a full refresh only
+	-- * OnBeforeRecalculate, OnRecalculate, OnRecalculateDone: work out what shows as collected from that and the
+	--   settings. A change of settings starts here, at OnRecalculate (see settings.UpdateMode)
+	-- * OnRefreshComplete: the last one, once all of it is up to date (windows, tooltips, caches, ...). It follows a
+	--   change of settings as well as a full refresh
 	OnRefreshCollections = {
 		"OnBeforeRecalculate",
 	},
@@ -250,9 +256,6 @@ local EventSequence = {
 	OnRecalculateDone = {
 		"OnRefreshComplete",
 	},
-	OnRefreshComplete = {
-		"OnRefreshCollectionsDone",
-	},
 	OnSavesUpdated = {
 		"OnRedrawWindows"
 	},
@@ -263,6 +266,23 @@ local EventSequence = {
 		"OnRefreshWindows"
 	},
 }
+-- Superseded Events
+-- An Event which is pointless while another Event that leads to the same work, or more, is still to come. Such an
+-- Event is dropped then: it is neither queued nor handled. E.g. a change of settings which recalculates refreshes the
+-- settings (OnSettingsRefreshed -> OnRefreshWindows) while the recalculate is still running, which ends in an
+-- OnUpdateWindows of every window anyway.
+-- Only the Events which directly cover an Event are listed here: every Event whose EventSequence chain leads to one of
+-- them covers it as well, and is added by BuildSupersedingEvents, so that this can't get out of step with EventSequence.
+-- (OnRefreshComplete -> OnUpdateWindows is a handler and not a sequence link, so both are listed)
+local SupersededBy = {
+	OnRefreshWindows = { "OnRefreshComplete", "OnUpdateWindows" },
+	-- (not OnRefreshComplete: the OnUpdateWindows which covers the others is triggered by a handler of it, while it is
+	-- still queued. OnRecalculateDone is done by then)
+	OnUpdateWindows = { "OnRecalculateDone" },
+}
+-- [eventName] = { [supersedingEventName] = true, ... }: SupersededBy plus what leads to it. Built when first needed
+-- (other files add sequence links while loading, see LinkEventSequence, which clears it)
+local SupersedingEvents
 -- Allows adding an EventSequence entry, preventing any duplication
 app.LinkEventSequence = function(event, followupEvent)
 	if not (event and followupEvent) then
@@ -284,6 +304,8 @@ app.LinkEventSequence = function(event, followupEvent)
 	end
 
 	triggerEventSequence[#triggerEventSequence + 1] = followupEvent
+	-- (the derived superseding events may change with the new link: build them again when next needed)
+	SupersedingEvents = nil
 end
 
 local Runner = app.CreateRunner("events")
@@ -349,6 +371,13 @@ local function DebugCallbackEvent(eventName)
 	if IgnoredDebugEvents[eventName] then return end
 	app.PrintDebug(app.Modules.Color.Colorize(eventName,app.Colors.Insane))
 end
+local function DebugSupersededEvent(eventName)
+	if IgnoredDebugEvents[eventName] then return end
+	app.PrintDebug(app.Modules.Color.Colorize(eventName,app.Colors.TooltipWarning),"superseded")
+end
+local function DebugEventSlice(slice)
+	app.PrintDebugPrior(app.Modules.Color.Colorize(slice,app.Colors.Unavailable))
+end
 
 -- Event Handling Logic
 
@@ -370,6 +399,47 @@ local function OnEndSequenceEvents()
 end
 -- Whenever the Event Runner is Reset, make sure to queue up any Sequence Events that need to be processed
 Runner.DefaultOnReset(OnEndSequenceEvents)
+-- Once an Event has been called or Queued (on a Runner), we will block it until it completes
+local QueuedEvents = {}
+-- Events which are waiting for their Callback (CallbackEvent) to be handled next frame: in that frame they are neither
+-- Queued nor in the SequenceEventsStack, but still to come
+local PendingCallbackEvents = {}
+-- Walks the EventSequence once: an Event whose chain of following Events reaches an Event which supersedes another,
+-- supersedes that one as well
+local function BuildSupersedingEvents()
+	SupersedingEvents = {}
+	-- whether the sequence chain from 'event' reaches any of 'targets' ('seen' guards against loops in the sequence)
+	local function Reaches(event, targets, seen)
+		if seen[event] then return end
+		seen[event] = true
+		local followups = EventSequence[event]
+		if not followups then return end
+		for i=1,#followups do
+			if targets[followups[i]] or Reaches(followups[i], targets, seen) then return true end
+		end
+	end
+	for eventName,direct in pairs(SupersededBy) do
+		local by = {}
+		for i=1,#direct do by[direct[i]] = true end
+		for event in pairs(EventSequence) do
+			if not by[event] and event ~= eventName and Reaches(event, by, {}) then by[event] = true end
+		end
+		SupersedingEvents[eventName] = by
+		-- app.PrintDebug("SupersedingEvents",eventName) for e in pairs(by) do app.PrintDebug(" -",e) end
+	end
+end
+-- Whether the Event is pointless right now, since an Event which supersedes it is still to come
+local function IsSuperseded(eventName)
+	if not SupersededBy[eventName] then return end
+	if not SupersedingEvents then BuildSupersedingEvents() end
+	local by = SupersedingEvents[eventName]
+	for event in pairs(by) do
+		if QueuedEvents[event] or PendingCallbackEvents[event] then return true end
+	end
+	for i=1,#SequenceEventsStack do
+		if by[SequenceEventsStack[i]] then return true end
+	end
+end
 local function QueueSequenceEvents(eventName, useRunner)
 	local sequenceEvents = EventSequence[eventName]
 	if sequenceEvents then
@@ -377,8 +447,13 @@ local function QueueSequenceEvents(eventName, useRunner)
 		if useRunner then
 			-- add sequence events to the SequenceEventsStack if there's a Runner running
 			for i=#sequenceEvents,1,-1 do
-				-- DebugQueuedSequenceEvent(sequenceEvents[i],i)
-				SequenceEventsStack[#SequenceEventsStack + 1] = sequenceEvents[i]
+				-- (one which is superseded by then isn't added: it would only run after what supersedes it)
+				if IsSuperseded(sequenceEvents[i]) then
+					-- DebugSupersededEvent(sequenceEvents[i])
+				else
+					-- DebugQueuedSequenceEvent(sequenceEvents[i],i)
+					SequenceEventsStack[#SequenceEventsStack + 1] = sequenceEvents[i]
+				end
 			end
 		else
 			-- run the sequence events on the next frame when not in a Runner
@@ -386,7 +461,11 @@ local function QueueSequenceEvents(eventName, useRunner)
 			-- were registered. This might just be a nuance of how C_Timer.After() handles the set of functions registered
 			-- for the same delay...
 			for i=1,#sequenceEvents do
-				CallbackEvent(sequenceEvents[i])
+				if IsSuperseded(sequenceEvents[i]) then
+					-- DebugSupersededEvent(sequenceEvents[i])
+				else
+					CallbackEvent(sequenceEvents[i])
+				end
 			end
 		end
 	end
@@ -418,8 +497,6 @@ local function CheckAwaitedEvents(eventName)
 		AwaitedEvents = nil
 	end
 end
--- Once an Event has been called or Queued (on a Runner), we will block it until it completes
-local QueuedEvents = {}
 local function RunnerEventCompleted(eventName)
 	QueuedEvents[eventName] = nil
 	-- DebugRunnerEventDone(eventName)
@@ -434,6 +511,10 @@ local function HandleEvent(eventName, ...)
 	-- to the refresh event. would rather spread that out over multiple frames so it remains unnoticeable
 	-- additionally, since some events can process on a Runner, then following Events need to also be pushed onto
 	-- the Event Runner so that they execute in the expected sequence
+	if IsSuperseded(eventName) then
+		-- DebugSupersededEvent(eventName)
+		return
+	end
 	local handlers = EventHandlers[eventName]
 	local handlerCount = #handlers
 	local useRunner = not ImmediateEvents[eventName] and (#SequenceEventsStack > 0 or RunnerEvents[eventName] or IsRunning())
@@ -581,6 +662,7 @@ end
 -- Provides a unique function per EventName which can be used in a Callback without interfering with other Callback Events
 local CallbackEventFunctions = setmetatable({}, { __index = function(t, eventName)
 	local callback = function(eventName)
+		PendingCallbackEvents[eventName] = nil
 		HandleEvent(eventName)
 	end
 	t[eventName] = callback
@@ -590,6 +672,7 @@ end})
 -- Also enforces that a single handle of that Event is performed that frame, thus for clarity, parameters are NOT supported
 CallbackEvent = function(eventName)
 	-- DebugCallbackEvent(eventName)
+	PendingCallbackEvents[eventName] = true
 	Callback(CallbackEventFunctions[eventName], eventName)
 end
 app.CallbackEvent = CallbackEvent

@@ -38,4 +38,6 @@ end
 
 -- when this event fires, the difficultyID can still be detected as 0
 app.AddEventHandler("OnSavesUpdated", CallbackDifficultyIconUpdate)
+-- (a refresh of the collections reads the saves without OnSavesUpdated, e.g. at login)
+app.AddEventHandler("OnRefreshComplete", CallbackDifficultyIconUpdate)
 app.AddEventRegistration("RAID_INSTANCE_WELCOME", CallbackDifficultyIconUpdate)

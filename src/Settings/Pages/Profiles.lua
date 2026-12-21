@@ -32,7 +32,8 @@ local function UseProfile(profile)
 	SelectedProfile = nil
 	settings:SetProfile(profile)
 	settings:ApplyProfile()
-	settings:UpdateMode(1)
+	-- (a profile switch changes every setting at once, so it always recalculates, whatever the Skip:AutoRefresh of the new profile)
+	settings:UpdateMode("FORCE")
 	RefreshProfiles()
 end
 
@@ -185,7 +186,8 @@ local Actions = {
 		app:ShowPopupDialog(L.PROFILE_COPY_CONFIRM:format(GetProfileName(profile), settings:GetProfile(true)), function()
 			settings:CopyProfile(nil, profile)
 			settings:ApplyProfile()
-			settings:UpdateMode(1)
+			-- (copying a profile changes every setting at once, so it always recalculates, whatever its Skip:AutoRefresh)
+			settings:UpdateMode("FORCE")
 			RefreshProfiles()
 		end)
 	end),

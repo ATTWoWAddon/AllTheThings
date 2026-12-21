@@ -707,6 +707,9 @@ settings.DeleteProfile = function(self, key)
 		if key == AllTheThingsProfiles.Assignments[app.GUID] then
 			AllTheThingsProfiles.Assignments[app.GUID] = nil
 			settings.ApplyProfile()
+			-- (a profile switch changes every setting at once: the UpdateMode which follows the deletion always
+			-- recalculates, whatever the Skip:AutoRefresh of the Default profile)
+			settings:ForceRefreshFromToggle()
 		end
 		-- deleting a profile used by other characters, they too will reset to default
 		for char,profKey in pairs(AllTheThingsProfiles.Assignments) do
@@ -868,7 +871,8 @@ settings.UpdateAutomaticProfile = function(self)
 		settings:Set("Profile:ShowProfileLoadedMessage", true)
 		settings:SetProfile(target)
 		settings:ApplyProfile()
-		settings:UpdateMode(1)
+		-- (a profile switch changes every setting at once, so it always recalculates, whatever the Skip:AutoRefresh of the new profile)
+		settings:UpdateMode("FORCE")
 		settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)
 	end
 end
@@ -1984,9 +1988,11 @@ settings.Helpers = {
 			self:SetScript("OnValueChanged", function(self, newValue)
 				if self.oldValue ~= newValue then
 					local shortVal = self.__FORMAT:format(newValue)
-					if self.oldValue then
-						-- only trigger the settings update if a value had already been set
-						settings:SetTooltipSetting(self.__KEY, tonumber(shortVal))
+					local value = tonumber(shortVal)
+					-- only trigger the settings update if a value had already been set, and it differs from the setting:
+					-- OnRefresh sets the slider to the stored value, which must not count as a change of the setting
+					if self.oldValue and value ~= settings:GetTooltipSetting(self.__KEY) then
+						settings:SetTooltipSetting(self.__KEY, value)
 					end
 					self.oldValue = newValue
 					self.Label:SetText(shortVal)
@@ -2088,7 +2094,8 @@ local function ActivateProfileInDirection(self, direction)
 			settings:Set("Profile:ShowProfileLoadedMessage", true)
 			settings:SetProfile(nextKey)
 			settings:ApplyProfile()
-			settings:UpdateMode(1)
+			-- (a profile switch changes every setting at once, so it always recalculates, whatever the Skip:AutoRefresh of the new profile)
+			settings:UpdateMode("FORCE")
 			settings:Set("Profile:ShowProfileLoadedMessage", announceProfile)
 		else
 			app.print(L.SWITCH_NO_NEXT_PROFILE)
@@ -2415,10 +2422,14 @@ app.AddEventHandler("OnBeforeRecalculate", function()
 		app.HandleEvent("OnSettingsNeedsRefresh")
 	end
 end)
-app.AddEventHandler("OnRefreshCollectionsDone", function()
+-- A change of settings applies its filters right away (UpdateMode), whether or not it refreshes. Only with
+-- Skip:AutoRefresh does one wait for a refresh: until then, NeedsRefresh shows the 'after refresh' mode text. Once a
+-- refresh has been done, that text goes: refresh the settings for it. Nothing else needs to be done again (another
+-- UpdateMode here would apply every filter and refresh the settings once more after every refresh)
+app.AddEventHandler("OnRefreshComplete", function()
+	if not settings.NeedsRefresh then return end
 	settings.NeedsRefresh = nil
-	-- Need to update the Settings window as well if User does not have auto-refresh for Settings
-	settings:UpdateMode()
+	settings:Refresh()
 end)
 local LastSettingsChangeUpdate
 app.AddEventHandler("OnRecalculateDone", function()

@@ -1320,7 +1320,8 @@ end
 
 -- We don't want any reporting/updating of completed quests when ATT starts... simply capture all completed quests
 app.AddEventHandler("OnStartup", QueryCompletedQuests);
-app.AddEventHandler("OnRecalculate", QueryCompletedQuests);
+-- (afterwards on every refresh of the collections: what the game says is completed does not change with the settings)
+app.AddEventHandler("OnRefreshCollections", QueryCompletedQuests);
 app.AddEventHandler("OnStartup", function()
 	-- clean any completed quests from PriorQuests. This should only represent unflagged quests which at one point were completed
 	local priorQuests = app.CurrentCharacter.PriorQuests
@@ -1864,7 +1865,10 @@ app.AddEventHandler("OnSettingsNeedsRefresh", function()
 	-- since the quest costCollectibles depends on Filtering, it needs to be reset when Settings are changed which can change filtering
 	wipe(QuestWithReputationCostCollectibles)
 end)
-app.AddEventHandler("OnRefreshCollectionsDone", function()
+-- (at the end of a refresh of the collections and of every change of settings, which can change the filtering it
+-- depends on. Not OnRecalculateDone: a later handler of it starts a full cost update (OnRecalculate_NewSettings ->
+-- UpdateCosts) which resets the Costs runner and would drop the checks queued here)
+app.AddEventHandler("OnRefreshComplete", function()
 	-- after refreshing full collection, make sure to do a Cost Update pass on any QuestWithReputation objects
 	-- which have checked their CostCollectibles
 	-- otherwise these only get updated based on chained Item costs onto the Quest

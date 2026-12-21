@@ -441,12 +441,15 @@ local print = app.EmptyFunction;
 app.__FirstRefresh = true;
 local IsRefreshing
 
--- [Event]Done is called automatically when processed by a Runner and it completes the set of functions
-app.AddEventHandler("OnRefreshCollectionsDone", function()
+-- OnRefreshComplete ends every Recalculate, a change of settings included: only one which follows a refresh of the
+-- collections (app.RefreshCollections) reports it
+app.AddEventHandler("OnRefreshComplete", function()
+	if not IsRefreshing then return end
 	-- Report success once refresh is done
 	print(app.L.DONE_REFRESHING);
 	if app.__FirstRefresh then
 		app.__FirstRefresh = nil;
+		-- app.PrintDebug("First Refresh Complete")
 		print = app.print;
 	end
 	IsRefreshing = nil

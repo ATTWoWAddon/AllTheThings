@@ -471,7 +471,7 @@ local function InitialVignetteScan()
 	CacheVignetteSettings()
 	DelayedCallback(Event_VIGNETTES_UPDATED, 0.1)
 end
-app.AddEventHandlerOnce("OnRefreshCollectionsDone", InitialVignetteScan)
+app.AddEventHandlerOnce("OnRefreshComplete", InitialVignetteScan)
 app.AddEventHandler("Settings.OnSet", function(containerKey, key, value)
 	if containerKey ~= "Tooltips" then return end
 
