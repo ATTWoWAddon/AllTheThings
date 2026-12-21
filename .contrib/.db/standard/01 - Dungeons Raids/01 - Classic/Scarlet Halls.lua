@@ -56,6 +56,24 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					q(31490, {	-- Rank and File
 						qg = 64738,	-- Hooded Crusader
+						groups = {
+							objective(1, {	-- 0/50 Scarlet Crusaders slain
+								providers = {
+									{ "n", 58632 },	-- Armsmaster Harlan <The Ravager>
+									{ "n", 58685 },	-- Scarlet Evangelist
+									{ "n", 59150 },	-- Flameweaver Koegler
+									{ "n", 59241 },	-- Scarlet Treasurer
+									{ "n", 59373 },	-- Scarlet Pupil
+									{ "n", 58676 },	-- Scarlet Defender
+									{ "n", 58756 },	-- Scarlet Evoker
+									{ "n", 59175 },	-- Master Archer
+									{ "n", 59293 },	-- Scarlet Cannoneer
+									{ "n", 58683 },	-- Scarlet Myrmidon
+									{ "n", 58898 },	-- Vigilant Watchman
+									{ "n", 59191 },	-- Commander Lindon
+								},
+							}),
+						},
 					}),
 				}),
 				n(ZONE_DROPS, {
@@ -115,6 +133,24 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					q(31495, {	-- Rank and File
 						qg = 64764,	-- Hooded Crusader
+						groups = {
+							objective(1, {	-- 0/50 Scarlet Crusaders slain
+								providers = {
+									{ "n", 58632 },	-- Armsmaster Harlan <The Ravager>
+									{ "n", 58685 },	-- Scarlet Evangelist
+									{ "n", 59150 },	-- Flameweaver Koegler
+									{ "n", 59241 },	-- Scarlet Treasurer
+									{ "n", 59373 },	-- Scarlet Pupil
+									{ "n", 58676 },	-- Scarlet Defender
+									{ "n", 58756 },	-- Scarlet Evoker
+									{ "n", 59175 },	-- Master Archer
+									{ "n", 59293 },	-- Scarlet Cannoneer
+									{ "n", 58683 },	-- Scarlet Myrmidon
+									{ "n", 58898 },	-- Vigilant Watchman
+									{ "n", 59191 },	-- Commander Lindon
+								},
+							}),
+						},
 					}),
 				}),
 				BossOnly(BRAUN, {

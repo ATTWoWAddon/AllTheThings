@@ -30,6 +30,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28845,	-- The Vortex Pinnacle
 					qg = 49943,	-- Itesh
 					groups = {
+						objective(1, {	-- 0/1 Grand Vizier Ertan's Heart
+							provider = { "i", 65660 },	-- Grand Vizier Ertan's Heart
+							cr = 43878,	-- Grand Vizier Ertan
+						}),
 						i(66898),	-- Cloak of Itesh
 						i(66899),	-- Leggings of the Vortex Pinnacle
 						i(66900),	-- Band of the Dead End
@@ -52,6 +56,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28845,	-- The Vortex Pinnacle
 					qg = 49943,	-- Itesh
 					groups = {
+						objective(1, {	-- 0/1 Asaad slain
+							provider = { "n", 43875 },	-- Asaad <Caliph of Zephyrs>
+						}),
 						i(66901),	-- Greaves of Orsis
 						i(66903),	-- Caliph's Band
 						i(66902),	-- Token of Gratitude
@@ -61,6 +68,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					provider = { "o", 207408 },	-- Magical Brazier
 					requireSkill = ARCHAEOLOGY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Tol'vir Hieroglyphic
+							provider = { "i", 64397 },	-- Tol'vir Hieroglyphic
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.NORMAL, { timeline = { REMOVED_7_3_5 } }).AddGroups({

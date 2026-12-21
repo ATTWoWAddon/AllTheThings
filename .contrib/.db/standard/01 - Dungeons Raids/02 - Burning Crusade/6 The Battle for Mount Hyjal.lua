@@ -344,11 +344,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 							qg = 19935,	-- Soridormi
 							maps = { CAVERNS_OF_TIME },
 							cost = {
-								{ "i", 29301, 1 },	-- Band of the Eternal Champion
 								{ "g", 750000 },	-- 75g
 							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Band of the Eternal Champion
+									cost = {{ "i", 29301, 1 }},	-- Band of the Eternal Champion
+								}),
 								i(29297),	-- Band of the Eternal Defender
 								i(29309),	-- Band of the Eternal Restorer
 								i(29305),	-- Band of the Eternal Sage
@@ -384,11 +386,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 							qg = 19935,	-- Soridormi
 							maps = { CAVERNS_OF_TIME },
 							cost = {
-								{ "i", 29297, 1 },	-- Band of the Eternal Defender
 								{ "g", 750000 },	-- 75g
 							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Band of the Eternal Defender
+									cost = {{ "i", 29297, 1 }},	-- Band of the Eternal Defender
+								}),
 								i(29301),	-- Band of the Eternal Champion
 								i(29309),	-- Band of the Eternal Restorer
 								i(29305),	-- Band of the Eternal Sage
@@ -424,11 +428,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 							qg = 19935,	-- Soridormi
 							maps = { CAVERNS_OF_TIME },
 							cost = {
-								{ "i", 29309, 1 },	-- Band of the Eternal Restorer
 								{ "g", 750000 },	-- 75g
 							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Band of the Eternal Restorer
+									cost = {{ "i", 29309, 1 }},	-- Band of the Eternal Restorer
+								}),
 								i(29301),	-- Band of the Eternal Champion
 								i(29297),	-- Band of the Eternal Defender
 								i(29305),	-- Band of the Eternal Sage
@@ -464,11 +470,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 							qg = 19935,	-- Soridormi
 							maps = { CAVERNS_OF_TIME },
 							cost = {
-								{ "i", 29305, 1 },	-- Band of the Eternal Sage
 								{ "g", 750000 },	-- 75g
 							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Band of the Eternal Sage
+									cost = {{ "i", 29305, 1 }},	-- Band of the Eternal Sage
+								}),
 								i(29301),	-- Band of the Eternal Champion
 								i(29297),	-- Band of the Eternal Defender
 								i(29309),	-- Band of the Eternal Restorer

@@ -101,6 +101,17 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { REMOVED_4_0_1 },
 					races = ALLIANCE_ONLY,
 					lvl = 22,
+					groups = {
+						objective(1, {	-- 0/10 Prisoner slain
+							provider = { "n", 1706 },	-- Prisoner
+						}),
+						objective(2, {	-- 0/8 Convict slain
+							provider = { "n", 1711 },	-- Convict
+						}),
+						objective(3, {	-- 0/8 Insurgent slain
+							provider = { "n", 1715 },	-- Insurgent
+						}),
+					},
 				}),
 				q(388, {	-- The Color of Blood
 					qg = 1721,	-- Nikova Raskol

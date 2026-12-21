@@ -32,6 +32,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28815,	-- Twilight Documents
 					qg = 50048,	-- Earthwarden Yrsa
 					groups = {
+						objective(1, {	-- 0/1 High Priestess Azil slain
+							provider = { "n", 42333 },	-- High Priestess Azil
+						}),
 						i(66892),	-- Band of the One Hundred and One
 						i(66893),	-- High Priestess' Signet
 						i(66891),	-- Pauldrons of Unholy Rituals
@@ -39,6 +42,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				}),
 				q(28815, {	-- Twilight Documents
 					qg = 50048,	-- Earthwarden Yrsa
+					groups = {
+						objective(1, {	-- 0/1 Twilight Documents
+							provider = { "i", 65734 },	-- Twilight Documents
+						}),
+					},
 				}),
 				q(28824, {	-- Wayward Child
 					sourceQuest = 26871,	-- A Rock Amongst Many
@@ -46,6 +54,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					coord = { 56.3, 12.2, DEEPHOLM },
 					lvl = 82,
 					groups = {
+						objective(1, {	-- 0/1 Ozruk slain
+							provider = { "n", 42188 },	-- Ozruk
+						}),
 						i(66897),	-- Crystal Shimmer Cloak
 						i(66894),	-- Leggings of the Lost Child
 						i(66896),	-- Stonecore Belt
@@ -55,6 +66,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					provider = { "o", 207407 },	-- Broken Pillar
 					requireSkill = ARCHAEOLOGY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Dwarf Rune Stone
+							provider = { "i", 52843 },	-- Dwarf Rune Stone
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.NORMAL, { timeline = { REMOVED_7_3_5 } }).AddGroups({

@@ -489,10 +489,12 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 							sourceQuest = 10725,	-- Eminence Among the Violet Eye [Mage]
 							qg = 18253,	-- Archmage Leryda
 							coord = { 47.2, 75.0, DEADWIND_PASS },
-							cost = { { "i", 29287, 1 } },	-- Violet Signet of the Archmage
 							repeatable = true,
 							lvl = 70,
 							groups = {
+								objective(1, {	-- 0/1 Violet Signet of the Archmage
+									cost = {{ "i", 29287, 1 }},	-- Violet Signet of the Archmage
+								}),
 								-- i(29287),	-- Violet Signet of the Archmage
 								i(29279),	-- Violet Signet of the Great Protector
 								i(29290),	-- Violet Signet of the Grand Restorer
@@ -503,10 +505,12 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 							sourceQuest = 10727,	-- Eminence Among the Violet Eye [Assassin]
 							qg = 18253,	-- Archmage Leryda
 							coord = { 47.2, 75.0, DEADWIND_PASS },
-							cost = { { "i", 29283, 1 } },	-- Violet Signet of the Master Assassin
 							repeatable = true,
 							lvl = 70,
 							groups = {
+								objective(1, {	-- 0/1 Violet Signet of the Master Assassin
+									cost = {{ "i", 29283, 1 }},	-- Violet Signet of the Master Assassin
+								}),
 								i(29287),	-- Violet Signet of the Archmage
 								i(29279),	-- Violet Signet of the Great Protector
 								i(29290),	-- Violet Signet of the Grand Restorer
@@ -588,10 +592,12 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 							sourceQuest = 10728,	-- Eminence Among the Violet Eye [Protector]
 							qg = 18253,	-- Archmage Leryda
 							coord = { 47.2, 75.0, DEADWIND_PASS },
-							cost = { { "i", 29279, 1 } },	-- Violet Signet of the Great Protector
 							repeatable = true,
 							lvl = 70,
 							groups = {
+								objective(1, {	-- 0/1 Violet Signet of the Great Protector
+									cost = {{ "i", 29279, 1 }},	-- Violet Signet of the Great Protector
+								}),
 								i(29287),	-- Violet Signet of the Archmage
 								-- i(29279),	-- Violet Signet of the Great Protector
 								i(29290),	-- Violet Signet of the Grand Restorer
@@ -602,10 +608,12 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 							sourceQuest = 10726,	-- Eminence Among the Violet Eye [Restorer]
 							qg = 18253,	-- Archmage Leryda
 							coord = { 47.2, 75.0, DEADWIND_PASS },
-							cost = { { "i", 29290, 1 } },	-- Violet Signet of the Grand Restorer
 							repeatable = true,
 							lvl = 70,
 							groups = {
+								objective(1, {	-- 0/1 Violet Signet of the Grand Restorer
+									cost = {{ "i", 29290, 1 }},	-- Violet Signet of the Grand Restorer
+								}),
 								i(29287),	-- Violet Signet of the Archmage
 								i(29279),	-- Violet Signet of the Great Protector
 								-- i(29290),	-- Violet Signet of the Grand Restorer

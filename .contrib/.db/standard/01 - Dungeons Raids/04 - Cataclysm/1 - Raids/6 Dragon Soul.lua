@@ -32,8 +32,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						sourceQuest = 29801,	-- Proving Your Worth
 						qg = 55476,	-- Lord Afrasastrasz
 						coord = { 50.2, 59.6, 409 },	-- Dragon Soul
-						cost = { { "i", 74752, 1 } },	-- Solved Cipher
+						qi = 74256,	-- Cryptomancer's Decoder Ring (PQI!)
 						groups = {
+							objective(3, {	-- 0/1 Solved Cipher
+								cost = {{ "i", 74752, 1 }},	-- Solved Cipher
+							}),
+							objective(4, {	-- 0/1 Singed Cipher
+								provider = { "i", 74750 },	-- Singed Cipher
+							}),
 							i(74749, {	-- Charging Decoder Ring
 								description = "Just log out for 12 hours. Read a book or something!",
 								qgs = {
@@ -62,7 +68,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						sourceQuest = 30092,	-- Our Man in Gilneas
 						qg = 57770,	-- Zazzo Twinklefingers
 						coord = { 70.0, 40.8, RUINS_OF_GILNEAS },
-						cr = 57802,	-- Lord Hiram Creed <Warlord of the Blackhowl>
+						groups = {
+							objective(1, {	-- 0/1 Lord Hiram Creed slain
+								provider = { "n", 57802 },	-- Lord Hiram Creed <Warlord of the Blackhowl>
+								coord = { 64.4, 56.0, RUINS_OF_GILNEAS },
+							}),
+						},
 					}),
 					q(30109, {	-- Blood of the Betrayer
 						sourceQuest = 30108,	-- Our Man in Karazhan
@@ -97,6 +108,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						qg = 57777,	-- Wrathion <The Black Prince>
 						coord = { 71.4, 45.6, HILLSBRAD_FOOTHILLS },
 						groups = {
+							objective(1, {	-- 0/1 Fragment of Deathwing's Jaw
+								provider = { "i", 78352 },	-- Fragment of Deathwing's Jaw
+							}),
+							objective(2, {	-- 0/1 The Sleeper
+								provider = { "i", 77947 },	-- The Sleeper
+							}),
+							objective(3, {	-- 0/1 The Dreamer
+								provider = { "i", 77948 },	-- The Dreamer
+							}),
 							ach(6181),	-- Fangs of the Father
 							i(77949),	-- Golad, Twilight of Aspects
 							i(77950),	-- Tiriosh, Nightmare of Ages
@@ -105,13 +125,22 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					q(29801, {	-- Proving Your Worth
 						qg = 55476,	-- Lord Afrasastrasz
 						coord = { 50.2, 59.6, 409 },	-- Dragon Soul
+						groups = {
+							objective(1, {	-- 0/1 Cryptomancer's Decoder Ring
+								provider = { "i", 74246 },	-- Cryptomancer's Decoder Ring
+							}),
+						},
 					}),
 					q(30116, {	-- Sharpening Your Fangs
 						description = "This quest requires you to turn in 60 unopened Elementium Gem Clusters.",
 						sourceQuest = 30113,	-- Victory in the Depths
 						qg = 57777,	-- Wrathion <The Black Prince>
 						coord = { 71.4, 45.6, HILLSBRAD_FOOTHILLS },
-						cost = { { "i", 77952, 60 } },	-- Elementium Gem Cluster
+						groups = {
+							objective(1, {	-- 0/60 Elementium Gem Cluster
+								cost = {{ "i", 77952, 60 }},	-- 60x Elementium Gem Cluster
+							}),
+						},
 					}),
 					q(30106, {	-- The Deed is Done
 						sourceQuest = 30093,	-- Assassinate Creed
@@ -131,12 +160,25 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						sourceQuest = 29802,	-- A Hidden Message
 						qg = 55488,	-- Corastrasza
 						coord = { 29.0, 25.0, TWILIGHT_HIGHLANDS },
+						groups = {
+							objective(1, {	-- 0/1 Speak with Mostrasz
+								provider = { "n", 56314 },	-- Mostrasz
+								coord = { 29.4, 26.0, TWILIGHT_HIGHLANDS },
+							}),
+						},
 					}),
 					q(30113, {	-- Victory in the Depths
 						sourceQuest = 30109,	-- Blood of the Betrayer
 						qg = 57770,	-- Zazzo Twinklefingers
 						coord = { 52.6, 77.6, DEADWIND_PASS },
+						qi = 78339,	-- Vial of Preserved Dragonsblood (PQI!)
 						groups = {
+							objective(1, {	-- 0/1 Fear
+								provider = { "i", 77945 },	-- Fear
+							}),
+							objective(2, {	-- 0/1 Vengeance
+								provider = { "i", 77946 },	-- Vengeance
+							}),
 							i(77947),	-- The Sleeper
 							i(77948),	-- The Dreamer
 						},

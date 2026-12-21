@@ -230,6 +230,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					timeline = { REMOVED_4_3_0 },
 					races = ALLIANCE_ONLY,
 					lvl = 70,
+					groups = {
+						objective(1, {	-- 0/1 Captain Alina Rescued
+							provider = { "n", 17290 },	-- Captain Alina
+						}),
+					},
 				})),
 				applyclassicphase(TBC_PHASE_FOUR, q(9525, {	-- Imprisoned in the Citadel [Horde]
 					description = "This quest can only be completed on Heroic Difficulty.",
@@ -237,6 +242,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					timeline = { REMOVED_4_3_0 },
 					races = HORDE_ONLY,
 					lvl = 70,
+					groups = {
+						objective(1, {	-- 0/1 Captain Boneshatter Rescued
+							provider = { "n", 17296 },	-- Captain Boneshatter
+						}),
+					},
 				})),
 				q(29656, {	-- O'mrogg's Warcloth
 					qg = 54933,	-- Advance Scout Chadwick

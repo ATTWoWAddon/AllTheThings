@@ -131,10 +131,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 47.0, 24.48, FELWOOD },
 					timeline = REMOVED_WITH_CATA,
 					maps = { WINTERSPRING },
-					cost = { { "i", 18704, 1 } },	-- Mature Blue Dragon Sinew
 					classes = { HUNTER },
 					lvl = lvlsquish(60, 60, 30),
-					groups = { i(18714) },	-- Ancient Sinew Wrapped Lamina
+					groups = {
+						objective(1, {	-- 0/1 Mature Blue Dragon Sinew
+							cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
+						}),
+						i(18714),	-- Ancient Sinew Wrapped Lamina
+					},
 				}),
 				q(7496, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Celebrating Good Times
 					sourceQuest = 7495,	-- Victory for the Alliance

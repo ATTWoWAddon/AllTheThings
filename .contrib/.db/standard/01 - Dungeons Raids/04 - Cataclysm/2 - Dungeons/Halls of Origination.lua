@@ -48,6 +48,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28746,	-- Penetrating Their Defenses
 					qg = 39908,	-- Brann Bronzebeard
 					groups = {
+						objective(1, {	-- 0/1 Isiset Slain
+							provider = { "n", 39587 },	-- Isiset <Construct of Magic>
+						}),
+						objective(2, {	-- 0/1 Ammunae Slain
+							provider = { "n", 39731 },	-- Ammunae <Construct of Life>
+						}),
+						objective(3, {	-- 0/1 Rajh Slain
+							provider = { "n", 39378 },	-- Rajh <Construct of the Sun>
+						}),
+						objective(4, {	-- 0/1 Setesh Slain
+							provider = { "n", 39732 },	-- Setesh <Construct of Destruction>
+						}),
 						i(66917),	-- True Archaeologist's Bracers
 						i(66921),	-- Helm of Reorigination
 						i(66915),	-- Treasure Hunter's Gloves
@@ -57,6 +69,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					provider = { "o", 207410 },	-- Large Stone Obelisk
 					requireSkill = ARCHAEOLOGY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Tol'vir Hieroglyphic
+							provider = { "i", 64397 },	-- Tol'vir Hieroglyphic
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.NORMAL, { timeline = { REMOVED_7_3_5 } }).AddGroups({

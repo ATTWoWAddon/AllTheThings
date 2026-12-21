@@ -68,70 +68,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8667, {	-- Genesis Helm
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20930, 1 },	-- Vek'lor's Diadem
-							{ "i", 20879, 2 },	-- Idol of Life
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'lor's Diadem
+								cost = {{ "i", 20930, 1 }},	-- Vek'lor's Diadem
+							}),
+							objective(2, {	-- 0/2 Idol of Life
+								cost = {{ "i", 20879, 2 }},	-- 2x Idol of Life
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21353),	-- Genesis Helm
 						},
 					}),
 					q(8669, {	-- Genesis Shoulderpads
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20881, 2 },	-- Idol of Strife
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of Strife
+								cost = {{ "i", 20881, 2 }},	-- 2x Idol of Strife
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21354),	-- Genesis Shoulderpads
 						},
 					}),
 					q(8666, {	-- Genesis Vest
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20933, 1 },	-- Husk of the Old God
-							{ "i", 20878, 2 },	-- Idol of Rebirth
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Husk of the Old God
+								cost = {{ "i", 20933, 1 }},	-- Husk of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of Rebirth
+								cost = {{ "i", 20878, 2 }},	-- 2x Idol of Rebirth
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21357),	-- Genesis Vest
 						},
 					}),
 					q(8668, {	-- Genesis Trousers
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20931, 1 },	-- Skin of the Great Sandworm
-							{ "i", 20882, 2 },	-- Idol of War
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Skin of the Great Sandworm
+								cost = {{ "i", 20931, 1 }},	-- Skin of the Great Sandworm
+							}),
+							objective(2, {	-- 0/2 Idol of War
+								cost = {{ "i", 20882, 2 }},	-- 2x Idol of War
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21356),	-- Genesis Trousers
 						},
 					}),
 					q(8665, {	-- Genesis Boots
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20878, 2 },	-- Idol of Rebirth
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20860, 5 },	-- Silver Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of Rebirth
+								cost = {{ "i", 20878, 2 }},	-- 2x Idol of Rebirth
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
 							i(21355),	-- Genesis Boots
 						},
 					}),
@@ -140,70 +170,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8657, {	-- Striker's Diadem
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20930, 1 },	-- Vek'lor's Diadem
-							{ "i", 20881, 2 },	-- Idol of Strife
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'lor's Diadem
+								cost = {{ "i", 20930, 1 }},	-- Vek'lor's Diadem
+							}),
+							objective(2, {	-- 0/2 Idol of Strife
+								cost = {{ "i", 20881, 2 }},	-- 2x Idol of Strife
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21366),	-- Striker's Diadem
 						},
 					}),
 					q(8659, {	-- Striker's Pauldrons
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20882, 2 },	-- Idol of War
-							{ "i", 20862, 5 },	-- Crystal Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of War
+								cost = {{ "i", 20882, 2 }},	-- 2x Idol of War
+							}),
+							objective(3, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21367),	-- Striker's Pauldrons
 						},
 					}),
 					q(8656, {	-- Striker's Hauberk
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20929, 1 },	-- Carapace of the Old God
-							{ "i", 20879, 2 },	-- Idol of Life
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Carapace of the Old God
+								cost = {{ "i", 20929, 1 }},	-- Carapace of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of Life
+								cost = {{ "i", 20879, 2 }},	-- 2x Idol of Life
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21370),	-- Striker's Hauberk
 						},
 					}),
 					q(8658, {	-- Striker's Leggings
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20931, 1 },	-- Skin of the Great Sandworm
-							{ "i", 20874, 2 },	-- Idol of the Sun
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Skin of the Great Sandworm
+								cost = {{ "i", 20931, 1 }},	-- Skin of the Great Sandworm
+							}),
+							objective(2, {	-- 0/2 Idol of the Sun
+								cost = {{ "i", 20874, 2 }},	-- 2x Idol of the Sun
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21368),	-- Striker's Leggings
 						},
 					}),
 					q(8626, {	-- Striker's Footguards
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20879, 2 },	-- Idol of Life
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of Life
+								cost = {{ "i", 20879, 2 }},	-- 2x Idol of Life
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21365),	-- Striker's Footguards
 						},
 					}),
@@ -212,70 +272,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8632, {	-- Enigma Circlet
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20926, 1 },	-- Vek'nilash's Circlet
-							{ "i", 20875, 2 },	-- Idol of Night
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'nilash's Circlet
+								cost = {{ "i", 20926, 1 }},	-- Vek'nilash's Circlet
+							}),
+							objective(2, {	-- 0/2 Idol of Night
+								cost = {{ "i", 20875, 2 }},	-- 2x Idol of Night
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21347),	-- Enigma Circlet
 						},
 					}),
 					q(8625, {	-- Enigma Shoulderpads
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20876, 2 },	-- Idol of Death
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20861, 5 },	-- Bronze Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of Death
+								cost = {{ "i", 20876, 2 }},	-- 2x Idol of Death
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
 							i(21345),	-- Enigma Shoulderpads
 						},
 					}),
 					q(8633, {	-- Enigma Robes
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20933, 1 },	-- Husk of the Old God
-							{ "i", 20874, 2 },	-- Idol of the Sun
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Husk of the Old God
+								cost = {{ "i", 20933, 1 }},	-- Husk of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of the Sun
+								cost = {{ "i", 20874, 2 }},	-- 2x Idol of the Sun
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21343),	-- Enigma Robes
 						},
 					}),
 					q(8631, {	-- Enigma Leggings
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20927, 1 },	-- Ouro's Intact Hide
-							{ "i", 20877, 2 },	-- Idol of the Sage
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Ouro's Intact Hide
+								cost = {{ "i", 20927, 1 }},	-- Ouro's Intact Hide
+							}),
+							objective(2, {	-- 0/2 Idol of the Sage
+								cost = {{ "i", 20877, 2 }},	-- 2x Idol of the Sage
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21346),	-- Enigma Leggings
 						},
 					}),
 					q(8634, {	-- Enigma Boots
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20874, 2 },	-- Idol of the Sun
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of the Sun
+								cost = {{ "i", 20874, 2 }},	-- 2x Idol of the Sun
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21344),	-- Enigma Boots
 						},
 					}),
@@ -284,70 +374,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8628, {	-- Avenger's Crown
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20930, 1 },	-- Vek'lor's Diadem
-							{ "i", 20878, 2 },	-- Idol of Rebirth
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'lor's Diadem
+								cost = {{ "i", 20930, 1 }},	-- Vek'lor's Diadem
+							}),
+							objective(2, {	-- 0/2 Idol of Rebirth
+								cost = {{ "i", 20878, 2 }},	-- 2x Idol of Rebirth
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21387),	-- Avenger's Crown
 						},
 					}),
 					q(8630, {	-- Avenger's Pauldrons
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20879, 2 },	-- Idol of Life
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of Life
+								cost = {{ "i", 20879, 2 }},	-- 2x Idol of Life
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21391),	-- Avenger's Pauldrons
 						},
 					}),
 					q(8627, {	-- Avenger's Breastplate
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20929, 1 },	-- Carapace of the Old God
-							{ "i", 20877, 2 },	-- Idol of the Sage
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Carapace of the Old God
+								cost = {{ "i", 20929, 1 }},	-- Carapace of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of the Sage
+								cost = {{ "i", 20877, 2 }},	-- 2x Idol of the Sage
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21389),	-- Avenger's Breastplate
 						},
 					}),
 					q(8629, {	-- Avenger's Legguards
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20931, 1 },	-- Skin of the Great Sandworm
-							{ "i", 20881, 2 },	-- Idol of Strife
-							{ "i", 20865, 5 },	-- Ivory Scarab
-							{ "i", 20861, 5 },	-- Bronze Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Skin of the Great Sandworm
+								cost = {{ "i", 20931, 1 }},	-- Skin of the Great Sandworm
+							}),
+							objective(2, {	-- 0/2 Idol of Strife
+								cost = {{ "i", 20881, 2 }},	-- 2x Idol of Strife
+							}),
+							objective(3, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							objective(4, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
 							i(21390),	-- Avenger's Legguards
 						},
 					}),
 					q(8655, {	-- Avenger's Greaves
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20877, 2 },	-- Idol of the Sage
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of the Sage
+								cost = {{ "i", 20877, 2 }},	-- 2x Idol of the Sage
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21388),	-- Avenger's Greaves
 						},
 					}),
@@ -356,70 +476,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8592, {	-- Tiara of the Oracle
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20926, 1 },	-- Vek'nilash's Circlet
-							{ "i", 20877, 2 },	-- Idol of the Sage
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'nilash's Circlet
+								cost = {{ "i", 20926, 1 }},	-- Vek'nilash's Circlet
+							}),
+							objective(2, {	-- 0/2 Idol of the Sage
+								cost = {{ "i", 20877, 2 }},	-- 2x Idol of the Sage
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21348),	-- Tiara of the Oracle
 						},
 					}),
 					q(8594, {	-- Mantle of the Oracle
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20878, 2 },	-- Idol of Rebirth
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of Rebirth
+								cost = {{ "i", 20878, 2 }},	-- 2x Idol of Rebirth
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21350),	-- Mantle of the Oracle
 						},
 					}),
 					q(8603, {	-- Vestments of the Oracle
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20933, 1 },	-- Husk of the Old God
-							{ "i", 20876, 2 },	-- Idol of Death
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Husk of the Old God
+								cost = {{ "i", 20933, 1 }},	-- Husk of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of Death
+								cost = {{ "i", 20876, 2 }},	-- 2x Idol of Death
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21351),	-- Vestments of the Oracle
 						},
 					}),
 					q(8593, {	-- Trousers of the Oracle
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20927, 1 },	-- Ouro's Intact Hide
-							{ "i", 20879, 2 },	-- Idol of Life
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Ouro's Intact Hide
+								cost = {{ "i", 20927, 1 }},	-- Ouro's Intact Hide
+							}),
+							objective(2, {	-- 0/2 Idol of Life
+								cost = {{ "i", 20879, 2 }},	-- 2x Idol of Life
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21352),	-- Trousers of the Oracle
 						},
 					}),
 					q(8596, {	-- Footwraps of the Oracle
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20876, 2 },	-- Idol of Death
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20859, 5 },	-- Gold Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of Death
+								cost = {{ "i", 20876, 2 }},	-- 2x Idol of Death
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
 							i(21349),	-- Footwraps of the Oracle
 						},
 					}),
@@ -428,70 +578,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8639, {	-- Deathdealer's Helm
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20930, 1 },	-- Vek'lor's Diadem
-							{ "i", 20882, 2 },	-- Idol of War
-							{ "i", 20863, 5 },	-- Clay Scarab
-							{ "i", 20859, 5 },	-- Gold Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'lor's Diadem
+								cost = {{ "i", 20930, 1 }},	-- Vek'lor's Diadem
+							}),
+							objective(2, {	-- 0/2 Idol of War
+								cost = {{ "i", 20882, 2 }},	-- 2x Idol of War
+							}),
+							objective(3, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							objective(4, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
 							i(21360),	-- Deathdealer's Helm
 						},
 					}),
 					q(8641, {	-- Deathdealer's Spaulders
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20874, 2 },	-- Idol of the Sun
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of the Sun
+								cost = {{ "i", 20874, 2 }},	-- 2x Idol of the Sun
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21361),	-- Deathdealer's Spaulders
 						},
 					}),
 					q(8638, {	-- Deathdealer's Vest
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20929, 1 },	-- Carapace of the Old God
-							{ "i", 20881, 2 },	-- Idol of Strife
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Carapace of the Old God
+								cost = {{ "i", 20929, 1 }},	-- Carapace of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of Strife
+								cost = {{ "i", 20881, 2 }},	-- 2x Idol of Strife
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21364),	-- Deathdealer's Vest
 						},
 					}),
 					q(8640, {	-- Deathdealer's Leggings
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20927, 1 },	-- Ouro's Intact Hide
-							{ "i", 20875, 2 },	-- Idol of Night
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Ouro's Intact Hide
+								cost = {{ "i", 20927, 1 }},	-- Ouro's Intact Hide
+							}),
+							objective(2, {	-- 0/2 Idol of Night
+								cost = {{ "i", 20875, 2 }},	-- 2x Idol of Night
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21362),	-- Deathdealer's Leggings
 						},
 					}),
 					q(8637, {	-- Deathdealer's Boots
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20881, 2 },	-- Idol of Strife
-							{ "i", 20862, 5 },	-- Crystal Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of Strife
+								cost = {{ "i", 20881, 2 }},	-- 2x Idol of Strife
+							}),
+							objective(3, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21359),	-- Deathdealer's Boots
 						},
 					}),
@@ -500,70 +680,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8623, {	-- Stormcaller's Diadem
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20930, 1 },	-- Vek'lor's Diadem
-							{ "i", 20878, 2 },	-- Idol of Rebirth
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'lor's Diadem
+								cost = {{ "i", 20930, 1 }},	-- Vek'lor's Diadem
+							}),
+							objective(2, {	-- 0/2 Idol of Rebirth
+								cost = {{ "i", 20878, 2 }},	-- 2x Idol of Rebirth
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21372),	-- Stormcaller's Diadem
 						},
 					}),
 					q(8602, {	-- Stormcaller's Pauldrons
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20879, 2 },	-- Idol of Life
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of Life
+								cost = {{ "i", 20879, 2 }},	-- 2x Idol of Life
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21376),	-- Stormcaller's Pauldrons
 						},
 					}),
 					q(8622, {	-- Stormcaller's Hauberk
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20929, 1 },	-- Carapace of the Old God
-							{ "i", 20877, 2 },	-- Idol of the Sage
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Carapace of the Old God
+								cost = {{ "i", 20929, 1 }},	-- Carapace of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of the Sage
+								cost = {{ "i", 20877, 2 }},	-- 2x Idol of the Sage
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21374),	-- Stormcaller's Hauberk
 						},
 					}),
 					q(8624, {	-- Stormcaller's Leggings
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20931, 1 },	-- Skin of the Great Sandworm
-							{ "i", 20881, 2 },	-- Idol of Strife
-							{ "i", 20865, 5 },	-- Ivory Scarab
-							{ "i", 20861, 5 },	-- Bronze Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Skin of the Great Sandworm
+								cost = {{ "i", 20931, 1 }},	-- Skin of the Great Sandworm
+							}),
+							objective(2, {	-- 0/2 Idol of Strife
+								cost = {{ "i", 20881, 2 }},	-- 2x Idol of Strife
+							}),
+							objective(3, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							objective(4, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
 							i(21375),	-- Stormcaller's Leggings
 						},
 					}),
 					q(8621, {	-- Stormcaller's Footguards
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20877, 2 },	-- Idol of the Sage
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of the Sage
+								cost = {{ "i", 20877, 2 }},	-- 2x Idol of the Sage
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21373),	-- Stormcaller's Footguards
 						},
 					}),
@@ -572,70 +782,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8662, {	-- Doomcaller's Circlet
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20926, 1 },	-- Vek'nilash's Circlet
-							{ "i", 20876, 2 },	-- Idol of Death
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'nilash's Circlet
+								cost = {{ "i", 20926, 1 }},	-- Vek'nilash's Circlet
+							}),
+							objective(2, {	-- 0/2 Idol of Death
+								cost = {{ "i", 20876, 2 }},	-- 2x Idol of Death
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21337),	-- Doomcaller's Circlet
 						},
 					}),
 					q(8664, {	-- Doomcaller's Mantle
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20877, 2 },	-- Idol of the Sage
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of the Sage
+								cost = {{ "i", 20877, 2 }},	-- 2x Idol of the Sage
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21335),	-- Doomcaller's Mantle
 						},
 					}),
 					q(8661, {	-- Doomcaller's Robes
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20933, 1 },	-- Husk of the Old God
-							{ "i", 20875, 2 },	-- Idol of Night
-							{ "i", 20862, 5 },	-- Crystal Scarab
-							{ "i", 20858, 5 },	-- Stone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Husk of the Old God
+								cost = {{ "i", 20933, 1 }},	-- Husk of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of Night
+								cost = {{ "i", 20875, 2 }},	-- 2x Idol of Night
+							}),
+							objective(3, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							objective(4, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
 							i(21334),	-- Doomcaller's Robes
 						},
 					}),
 					q(8663, {	-- Doomcaller's Trousers
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20931, 1 },	-- Skin of the Great Sandworm
-							{ "i", 20878, 2 },	-- Idol of Rebirth
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Skin of the Great Sandworm
+								cost = {{ "i", 20931, 1 }},	-- Skin of the Great Sandworm
+							}),
+							objective(2, {	-- 0/2 Idol of Rebirth
+								cost = {{ "i", 20878, 2 }},	-- 2x Idol of Rebirth
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21336),	-- Doomcaller's Trousers
 						},
 					}),
 					q(8660, {	-- Doomcaller's Footwraps
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20932, 1 },	-- Qiraji Bindings of Dominance
-							{ "i", 20875, 2 },	-- Idol of Night
-							{ "i", 20863, 5 },	-- Clay Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Dominance
+								cost = {{ "i", 20932, 1 }},	-- Qiraji Bindings of Dominance
+							}),
+							objective(2, {	-- 0/2 Idol of Night
+								cost = {{ "i", 20875, 2 }},	-- 2x Idol of Night
+							}),
+							objective(3, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21338),	-- Doomcaller's Footwraps
 						},
 					}),
@@ -644,70 +884,100 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					q(8561, {	-- Conqueror's Crown
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20926, 1 },	-- Vek'nilash's Circlet
-							{ "i", 20874, 2 },	-- Idol of the Sun
-							{ "i", 20862, 5 },	-- Crystal Scarab
-							{ "i", 20858, 5 },	-- Stone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Vek'nilash's Circlet
+								cost = {{ "i", 20926, 1 }},	-- Vek'nilash's Circlet
+							}),
+							objective(2, {	-- 0/2 Idol of the Sun
+								cost = {{ "i", 20874, 2 }},	-- 2x Idol of the Sun
+							}),
+							objective(3, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							objective(4, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
 							i(21329),	-- Conqueror's Crown
 						},
 					}),
 					q(8544, {	-- Conqueror's Spaulders
 						qg = 15502,	-- Andorgos
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20875, 2 },	-- Idol of Night
-							{ "i", 20863, 5 },	-- Clay Scarab
-							{ "i", 20858, 5 },	-- Stone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of Night
+								cost = {{ "i", 20875, 2 }},	-- 2x Idol of Night
+							}),
+							objective(3, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							objective(4, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
 							i(21330),	-- Conqueror's Spaulders
 						},
 					}),
 					q(8562, {	-- Conqueror's Breastplate
 						qg = 15504,	-- Vethsera
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, HONORED },
-						cost = {
-							{ "i", 20929, 1 },	-- Carapace of the Old God
-							{ "i", 20882, 2 },	-- Idol of War
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Carapace of the Old God
+								cost = {{ "i", 20929, 1 }},	-- Carapace of the Old God
+							}),
+							objective(2, {	-- 0/2 Idol of War
+								cost = {{ "i", 20882, 2 }},	-- 2x Idol of War
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21331),	-- Conqueror's Breastplate
 						},
 					}),
 					q(8560, {	-- Conqueror's Legguards
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, FRIENDLY },
-						cost = {
-							{ "i", 20927, 1 },	-- Ouro's Intact Hide
-							{ "i", 20876, 2 },	-- Idol of Death
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Ouro's Intact Hide
+								cost = {{ "i", 20927, 1 }},	-- Ouro's Intact Hide
+							}),
+							objective(2, {	-- 0/2 Idol of Death
+								cost = {{ "i", 20876, 2 }},	-- 2x Idol of Death
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21332),	-- Conqueror's Legguards
 						},
 					}),
 					q(8559, {	-- Conqueror's Greaves
 						qg = 15503,	-- Kandrostrasz
 						minReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-						cost = {
-							{ "i", 20928, 1 },	-- Qiraji Bindings of Command
-							{ "i", 20882, 2 },	-- Idol of War
-							{ "i", 20865, 5 },	-- Ivory Scarab
-							{ "i", 20859, 5 },	-- Gold Scarab
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Bindings of Command
+								cost = {{ "i", 20928, 1 }},	-- Qiraji Bindings of Command
+							}),
+							objective(2, {	-- 0/2 Idol of War
+								cost = {{ "i", 20882, 2 }},	-- 2x Idol of War
+							}),
+							objective(3, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							objective(4, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
 							i(21333),	-- Conqueror's Greaves
 						},
 					}),
@@ -717,12 +987,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				}),
 				q(8789, {	-- Imperial Qiraji Armaments
 					qg = 15380,	-- Arygos
-					cost = {
-						{ "i", 21232, 1 },	-- Imperial Qiraji Armaments
-						{ "i", 18562, 3 },	-- Elementium Ore
-					},
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Imperial Qiraji Armaments
+							cost = {{ "i", 21232, 1 }},	-- Imperial Qiraji Armaments
+						}),
+						objective(2, {	-- 0/3 Elementium Ingot
+							cost = {{ "i", 18562, 3 }},	-- 3x Elementium Ore
+						}),
 						i(21242),	-- Blessed Qiraji War Axe
 						i(21269),	-- Blessed Qiraji Bulwark
 						i(21272),	-- Blessed Qiraji Musket
@@ -731,12 +1003,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				}),
 				q(8790, {	-- Imperial Qiraji Regalia
 					qg = 15378,	-- Merithra of the Dream
-					cost = {
-						{ "i", 21237, 1 },	-- Imperial Qiraji Regalia
-						{ "i", 18562, 3 },	-- Elementium Ore
-					},
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Imperial Qiraji Regalia
+							cost = {{ "i", 21237, 1 }},	-- Imperial Qiraji Regalia
+						}),
+						objective(2, {	-- 0/3 Elementium Ingot
+							cost = {{ "i", 18562, 3 }},	-- 3x Elementium Ore
+						}),
 						i(21273),	-- Blessed Qiraji Acolyte Staff
 						i(21275),	-- Blessed Qiraji Augur Staff
 						i(21268),	-- Blessed Qiraji War Hammer
@@ -744,14 +1018,22 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				}),
 				q(8579, {	-- Mortal Champions
 					qg = 15503,	-- Kandrostrasz
-					cost = { { "i", 21229, 1 } },	-- Qiraji Lord's Insignia
+					groups = {
+						objective(1, {	-- 0/1 Qiraji Lord's Insignia
+							cost = {{ "i", 21229, 1 }},	-- Qiraji Lord's Insignia
+						}),
+					},
 				}),
 				q(8595, {	-- Mortal Champions
 					sourceQuest = 8579,	-- Mortal Champions
 					qg = 15503,	-- Kandrostrasz
 					maxReputation = { FACTION_BROOD_OF_NOZDORMU, EXALTED },
-					cost = { { "i", 21229, 1 } },	-- Qiraji Lord's Insignia
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Qiraji Lord's Insignia
+							cost = {{ "i", 21229, 1 }},	-- Qiraji Lord's Insignia
+						}),
+					},
 				}),
 				q(8784, {	-- Secrets of the Qiraji
 					qg = 15503,	-- Kandrostrasz

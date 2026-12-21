@@ -364,6 +364,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						ADDED_4_3_0,
 						-- #endif
 					},
+					groups = {
+						objective(1, {	-- 0/1 The Black Knight slain
+							provider = { "n", 35557 },	-- The Black Knight
+						}),
+					},
 				}),
 			}),
 			-- #endif

@@ -69,14 +69,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20884, 1 },	-- Qiraji Magisterial Ring
-							{ "i", 20873, 2 },	-- Alabaster Idol
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						classes = { DRUID },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Magisterial Ring
+								cost = {{ "i", 20884, 1 }},	-- Qiraji Magisterial Ring
+							}),
+							objective(2, {	-- 0/2 Alabaster Idol
+								cost = {{ "i", 20873, 2 }},	-- 2x Alabaster Idol
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21408),	-- Band of Unending Life
 						},
 					}),
@@ -84,27 +90,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20889, 1 },	-- Qiraji Regal Drape
-							{ "i", 20872, 2 },	-- Vermillion Idol
-							{ "i", 20864, 5 },	-- Bone Scarab
-							{ "i", 20860, 5 },	-- Silver Scarab
-						},
 						classes = { DRUID },
-						groups = { i(21409) },	-- Cloak of Unending Life
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Regal Drape
+								cost = {{ "i", 20889, 1 }},	-- Qiraji Regal Drape
+							}),
+							objective(2, {	-- 0/2 Vermillion Idol
+								cost = {{ "i", 20872, 2 }},	-- 2x Vermillion Idol
+							}),
+							objective(3, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
+							objective(4, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							i(21409),	-- Cloak of Unending Life
+						},
 					}),
 					q(8708, {	-- Mace of Unending Life
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20890, 1 },	-- Qiraji Ornate Hilt
-							{ "i", 20870, 2 },	-- Jasper Idol
-							{ "i", 20862, 5 },	-- Crystal Scarab
-							{ "i", 20858, 5 },	-- Stone Scarab
-						},
 						classes = { DRUID },
-						groups = { i(21407) },	-- Mace of Unending Life
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Ornate Hilt
+								cost = {{ "i", 20890, 1 }},	-- Qiraji Ornate Hilt
+							}),
+							objective(2, {	-- 0/2 Jasper Idol
+								cost = {{ "i", 20870, 2 }},	-- 2x Jasper Idol
+							}),
+							objective(3, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							objective(4, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							i(21407),	-- Mace of Unending Life
+						},
 					}),
 				})),
 				cl(HUNTER, bubbleDown({ classes = { HUNTER } }, {
@@ -112,14 +134,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20888, 1 },	-- Qiraji Ceremonial Ring
-							{ "i", 20869, 2 },	-- Amber Idol
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						classes = { HUNTER },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Ceremonial Ring
+								cost = {{ "i", 20888, 1 }},	-- Qiraji Ceremonial Ring
+							}),
+							objective(2, {	-- 0/2 Amber Idol
+								cost = {{ "i", 20869, 2 }},	-- 2x Amber Idol
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21402),	-- Signet of the Unseen Path
 						},
 					}),
@@ -127,27 +155,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20889, 1 },	-- Qiraji Regal Drape
-							{ "i", 20868, 2 },	-- Lambent Idol
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						classes = { HUNTER },
-						groups = { i(21403) },	-- Cloak of the Unseen Path
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Regal Drape
+								cost = {{ "i", 20889, 1 }},	-- Qiraji Regal Drape
+							}),
+							objective(2, {	-- 0/2 Lambent Idol
+								cost = {{ "i", 20868, 2 }},	-- 2x Lambent Idol
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							i(21403),	-- Cloak of the Unseen Path
+						},
 					}),
 					q(8712, {	-- Scythe of the Unseen Path
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20886, 1 },	-- Qiraji Spiked Hilt
-							{ "i", 20866, 2 },	-- Azure Idol
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						classes = { HUNTER },
-						groups = { i(21401) },	-- Scythe of the Unseen Path
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Spiked Hilt
+								cost = {{ "i", 20886, 1 }},	-- Qiraji Spiked Hilt
+							}),
+							objective(2, {	-- 0/2 Azure Idol
+								cost = {{ "i", 20866, 2 }},	-- 2x Azure Idol
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
+							i(21401),	-- Scythe of the Unseen Path
+						},
 					}),
 				})),
 				cl(MAGE, bubbleDown({ classes = { MAGE } }, {
@@ -155,14 +199,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20884, 1 },	-- Qiraji Magisterial Ring
-							{ "i", 20866, 2 },	-- Azure Idol
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						classes = { MAGE },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Magisterial Ring
+								cost = {{ "i", 20884, 1 }},	-- Qiraji Magisterial Ring
+							}),
+							objective(2, {	-- 0/2 Azure Idol
+								cost = {{ "i", 20866, 2 }},	-- 2x Azure Idol
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
 							i(21414),	-- Band of Vaulted Secrets
 						},
 					}),
@@ -170,27 +220,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20885, 1 },	-- Qiraji Martial Drape
-							{ "i", 20873, 2 },	-- Alabaster Idol
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						classes = { MAGE },
-						groups = { i(21415) },	-- Drape of Vaulted Secrets
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Martial Drape
+								cost = {{ "i", 20885, 1 }},	-- Qiraji Martial Drape
+							}),
+							objective(2, {	-- 0/2 Alabaster Idol
+								cost = {{ "i", 20873, 2 }},	-- 2x Alabaster Idol
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							i(21415),	-- Drape of Vaulted Secrets
+						},
 					}),
 					q(8707, {	-- Blade of Vaulted Secrets
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20890, 1 },	-- Qiraji Ornate Hilt
-							{ "i", 20871, 2 },	-- Obsidian Idol
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						classes = { MAGE },
-						groups = { i(21413) },	-- Blade of Vaulted Secrets
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Ornate Hilt
+								cost = {{ "i", 20890, 1 }},	-- Qiraji Ornate Hilt
+							}),
+							objective(2, {	-- 0/2 Obsidian Idol
+								cost = {{ "i", 20871, 2 }},	-- 2x Obsidian Idol
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
+							i(21413),	-- Blade of Vaulted Secrets
+						},
 					}),
 				})),
 				cl(PALADIN, bubbleDown({ classes = { PALADIN } }, {
@@ -198,14 +264,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20884, 1 },	-- Qiraji Magisterial Ring
-							{ "i", 20872, 2 },	-- Vermillion Idol
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						classes = { PALADIN },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Magisterial Ring
+								cost = {{ "i", 20884, 1 }},	-- Qiraji Magisterial Ring
+							}),
+							objective(2, {	-- 0/2 Vermillion Idol
+								cost = {{ "i", 20872, 2 }},	-- 2x Vermillion Idol
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21396),	-- Ring of Eternal Justice
 						},
 					}),
@@ -213,27 +285,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20889, 1 },	-- Qiraji Regal Drape
-							{ "i", 20871, 2 },	-- Obsidian Idol
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						classes = { PALADIN },
-						groups = { i(21397) },	-- Cape of Eternal Justice
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Regal Drape
+								cost = {{ "i", 20889, 1 }},	-- Qiraji Regal Drape
+							}),
+							objective(2, {	-- 0/2 Obsidian Idol
+								cost = {{ "i", 20871, 2 }},	-- 2x Obsidian Idol
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							i(21397),	-- Cape of Eternal Justice
+						},
 					}),
 					q(8711, {	-- Blade of Eternal Justice
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20886, 1 },	-- Qiraji Spiked Hilt
-							{ "i", 20869, 2 },	-- Amber Idol
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						classes = { PALADIN },
-						groups = { i(21395) },	-- Blade of Eternal Justice
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Spiked Hilt
+								cost = {{ "i", 20886, 1 }},	-- Qiraji Spiked Hilt
+							}),
+							objective(2, {	-- 0/2 Amber Idol
+								cost = {{ "i", 20869, 2 }},	-- 2x Amber Idol
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							i(21395),	-- Blade of Eternal Justice
+						},
 					}),
 				})),
 				cl(PRIEST, bubbleDown({ classes = { PRIEST } }, {
@@ -241,14 +329,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20888, 1 },	-- Qiraji Ceremonial Ring
-							{ "i", 20871, 2 },	-- Obsidian Idol
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						classes = { PRIEST },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Ceremonial Ring
+								cost = {{ "i", 20888, 1 }},	-- Qiraji Ceremonial Ring
+							}),
+							objective(2, {	-- 0/2 Obsidian Idol
+								cost = {{ "i", 20871, 2 }},	-- 2x Obsidian Idol
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21411),	-- Ring of Infinite Wisdom
 						},
 					}),
@@ -256,27 +350,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20885, 1 },	-- Qiraji Martial Drape
-							{ "i", 20870, 2 },	-- Jasper Idol
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						classes = { PRIEST },
-						groups = { i(21412) },	-- Shroud of Infinite Wisdom
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Martial Drape
+								cost = {{ "i", 20885, 1 }},	-- Qiraji Martial Drape
+							}),
+							objective(2, {	-- 0/2 Jasper Idol
+								cost = {{ "i", 20870, 2 }},	-- 2x Jasper Idol
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							i(21412),	-- Shroud of Infinite Wisdom
+						},
 					}),
 					q(8705, {	-- Gavel of Infinite Wisdom
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20890, 1 },	-- Qiraji Ornate Hilt
-							{ "i", 20868, 2 },	-- Lambent Idol
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						classes = { PRIEST },
-						groups = { i(21410) },	-- Gavel of Infinite Wisdom
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Ornate Hilt
+								cost = {{ "i", 20890, 1 }},	-- Qiraji Ornate Hilt
+							}),
+							objective(2, {	-- 0/2 Lambent Idol
+								cost = {{ "i", 20868, 2 }},	-- 2x Lambent Idol
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							i(21410),	-- Gavel of Infinite Wisdom
+						},
 					}),
 				})),
 				cl(ROGUE, bubbleDown({ classes = { ROGUE } }, {
@@ -284,14 +394,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20888, 1 },	-- Qiraji Ceremonial Ring
-							{ "i", 20867, 2 },	-- Onyx Idol
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						classes = { ROGUE },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Ceremonial Ring
+								cost = {{ "i", 20888, 1 }},	-- Qiraji Ceremonial Ring
+							}),
+							objective(2, {	-- 0/2 Onyx Idol
+								cost = {{ "i", 20867, 2 }},	-- 2x Onyx Idol
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21405),	-- Band of Veiled Shadows
 						},
 					}),
@@ -299,27 +415,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20885, 1 },	-- Qiraji Martial Drape
-							{ "i", 20866, 2 },	-- Azure Idol
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						classes = { ROGUE },
-						groups = { i(21406) },	-- Cloak of Veiled Shadows
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Martial Drape
+								cost = {{ "i", 20885, 1 }},	-- Qiraji Martial Drape
+							}),
+							objective(2, {	-- 0/2 Azure Idol
+								cost = {{ "i", 20866, 2 }},	-- 2x Azure Idol
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							i(21406),	-- Cloak of Veiled Shadows
+						},
 					}),
 					q(8709, {	-- Dagger of Veiled Shadows
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20886, 1 },	-- Qiraji Spiked Hilt
-							{ "i", 20872, 2 },	-- Vermillion Idol
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						classes = { ROGUE },
-						groups = { i(21404) },	-- Dagger of Veiled Shadows
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Spiked Hilt
+								cost = {{ "i", 20886, 1 }},	-- Qiraji Spiked Hilt
+							}),
+							objective(2, {	-- 0/2 Vermillion Idol
+								cost = {{ "i", 20872, 2 }},	-- 2x Vermillion Idol
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							i(21404),	-- Dagger of Veiled Shadows
+						},
 					}),
 				})),
 				cl(SHAMAN, bubbleDown({ classes = { SHAMAN } }, {
@@ -327,14 +459,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20884, 1 },	-- Qiraji Magisterial Ring
-							{ "i", 20872, 2 },	-- Vermillion Idol
-							{ "i", 20860, 5 },	-- Silver Scarab
-							{ "i", 20864, 5 },	-- Bone Scarab
-						},
 						classes = { SHAMAN },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Magisterial Ring
+								cost = {{ "i", 20884, 1 }},	-- Qiraji Magisterial Ring
+							}),
+							objective(2, {	-- 0/2 Vermillion Idol
+								cost = {{ "i", 20872, 2 }},	-- 2x Vermillion Idol
+							}),
+							objective(3, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							objective(4, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
 							i(21399),	-- Ring of the Gathering Storm
 						},
 					}),
@@ -342,27 +480,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20889, 1 },	-- Qiraji Regal Drape
-							{ "i", 20871, 2 },	-- Obsidian Idol
-							{ "i", 20863, 5 },	-- Clay Scarab
-							{ "i", 20859, 5 },	-- Gold Scarab
-						},
 						classes = { SHAMAN },
-						groups = { i(21400) },	-- Cloak of the Gathering Storm
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Regal Drape
+								cost = {{ "i", 20889, 1 }},	-- Qiraji Regal Drape
+							}),
+							objective(2, {	-- 0/2 Obsidian Idol
+								cost = {{ "i", 20871, 2 }},	-- 2x Obsidian Idol
+							}),
+							objective(3, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							objective(4, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							i(21400),	-- Cloak of the Gathering Storm
+						},
 					}),
 					q(8706, {	-- Hammer of the Gathering Storm
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20886, 1 },	-- Qiraji Spiked Hilt
-							{ "i", 20869, 2 },	-- Amber Idol
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						classes = { SHAMAN },
-						groups = { i(21398) },	-- Hammer of the Gathering Storm
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Spiked Hilt
+								cost = {{ "i", 20886, 1 }},	-- Qiraji Spiked Hilt
+							}),
+							objective(2, {	-- 0/2 Amber Idol
+								cost = {{ "i", 20869, 2 }},	-- 2x Amber Idol
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							i(21398),	-- Hammer of the Gathering Storm
+						},
 					}),
 				})),
 				cl(WARLOCK, bubbleDown({ classes = { WARLOCK } }, {
@@ -370,14 +524,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20888, 1 },	-- Qiraji Ceremonial Ring
-							{ "i", 20870, 2 },	-- Jasper Idol
-							{ "i", 20858, 5 },	-- Stone Scarab
-							{ "i", 20862, 5 },	-- Crystal Scarab
-						},
 						classes = { WARLOCK },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Ceremonial Ring
+								cost = {{ "i", 20888, 1 }},	-- Qiraji Ceremonial Ring
+							}),
+							objective(2, {	-- 0/2 Jasper Idol
+								cost = {{ "i", 20870, 2 }},	-- 2x Jasper Idol
+							}),
+							objective(3, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							objective(4, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
 							i(21417),	-- Ring of Unspoken Names
 						},
 					}),
@@ -385,27 +545,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20889, 1 },	-- Qiraji Regal Drape
-							{ "i", 20869, 2 },	-- Amber Idol
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						classes = { WARLOCK },
-						groups = { i(21418) },	-- Shroud of Unspoken Names
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Regal Drape
+								cost = {{ "i", 20889, 1 }},	-- Qiraji Regal Drape
+							}),
+							objective(2, {	-- 0/2 Amber Idol
+								cost = {{ "i", 20869, 2 }},	-- 2x Amber Idol
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
+							i(21418),	-- Shroud of Unspoken Names
+						},
 					}),
 					q(8710, {	-- Kris of Unspoken Names
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20890, 1 },	-- Qiraji Ornate Hilt
-							{ "i", 20867, 2 },	-- Onyx Idol
-							{ "i", 20859, 5 },	-- Gold Scarab
-							{ "i", 20863, 5 },	-- Clay Scarab
-						},
 						classes = { WARLOCK },
-						groups = { i(21416) },	-- Kris of Unspoken Names
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Ornate Hilt
+								cost = {{ "i", 20890, 1 }},	-- Qiraji Ornate Hilt
+							}),
+							objective(2, {	-- 0/2 Onyx Idol
+								cost = {{ "i", 20867, 2 }},	-- 2x Onyx Idol
+							}),
+							objective(3, {	-- 0/5 Gold Scarab
+								cost = {{ "i", 20859, 5 }},	-- 5x Gold Scarab
+							}),
+							objective(4, {	-- 0/5 Clay Scarab
+								cost = {{ "i", 20863, 5 }},	-- 5x Clay Scarab
+							}),
+							i(21416),	-- Kris of Unspoken Names
+						},
 					}),
 				})),
 				cl(WARRIOR, bubbleDown({ classes = { WARRIOR } }, {
@@ -413,14 +589,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15498,	-- Windcaller Yessendra
 						coord = WINDCALLER_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, HONORED },
-						cost = {
-							{ "i", 20884, 1 },	-- Qiraji Magisterial Ring
-							{ "i", 20868, 2 },	-- Lambent Idol
-							{ "i", 20861, 5 },	-- Bronze Scarab
-							{ "i", 20865, 5 },	-- Ivory Scarab
-						},
 						classes = { WARRIOR },
 						groups = {
+							objective(1, {	-- 0/1 Qiraji Magisterial Ring
+								cost = {{ "i", 20884, 1 }},	-- Qiraji Magisterial Ring
+							}),
+							objective(2, {	-- 0/2 Lambent Idol
+								cost = {{ "i", 20868, 2 }},	-- 2x Lambent Idol
+							}),
+							objective(3, {	-- 0/5 Bronze Scarab
+								cost = {{ "i", 20861, 5 }},	-- 5x Bronze Scarab
+							}),
+							objective(4, {	-- 0/5 Ivory Scarab
+								cost = {{ "i", 20865, 5 }},	-- 5x Ivory Scarab
+							}),
 							i(21393),	-- Signet of Unyielding Strength
 						},
 					}),
@@ -428,27 +610,43 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						qg = 15500,	-- Keyl Swiftclaw
 						coord = KEYL_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, REVERED },
-						cost = {
-							{ "i", 20885, 1 },	-- Qiraji Martial Drape
-							{ "i", 20867, 2 },	-- Onyx Idol
-							{ "i", 20864, 5 },	-- Bone Scarab
-							{ "i", 20860, 5 },	-- Silver Scarab
-						},
 						classes = { WARRIOR },
-						groups = { i(21394) },	-- Drape of Unyielding Strength
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Martial Drape
+								cost = {{ "i", 20885, 1 }},	-- Qiraji Martial Drape
+							}),
+							objective(2, {	-- 0/2 Onyx Idol
+								cost = {{ "i", 20867, 2 }},	-- 2x Onyx Idol
+							}),
+							objective(3, {	-- 0/5 Bone Scarab
+								cost = {{ "i", 20864, 5 }},	-- 5x Bone Scarab
+							}),
+							objective(4, {	-- 0/5 Silver Scarab
+								cost = {{ "i", 20860, 5 }},	-- 5x Silver Scarab
+							}),
+							i(21394),	-- Drape of Unyielding Strength
+						},
 					}),
 					q(8558, {	-- Sickle of Unyielding Strength
 						qg = 15499,	-- Warden Haro
 						coord = WARDEN_LOCATION,
 						minReputation = { FACTION_CENARION_CIRCLE, EXALTED },
-						cost = {
-							{ "i", 20886, 1 },	-- Qiraji Spiked Hilt
-							{ "i", 20873, 2 },	-- Alabaster Idol
-							{ "i", 20862, 5 },	-- Crystal Scarab
-							{ "i", 20858, 5 },	-- Stone Scarab
-						},
 						classes = { WARRIOR },
-						groups = { i(21392) },	-- Sickle of Unyielding Strength
+						groups = {
+							objective(1, {	-- 0/1 Qiraji Spiked Hilt
+								cost = {{ "i", 20886, 1 }},	-- Qiraji Spiked Hilt
+							}),
+							objective(2, {	-- 0/2 Alabaster Idol
+								cost = {{ "i", 20873, 2 }},	-- 2x Alabaster Idol
+							}),
+							objective(3, {	-- 0/5 Crystal Scarab
+								cost = {{ "i", 20862, 5 }},	-- 5x Crystal Scarab
+							}),
+							objective(4, {	-- 0/5 Stone Scarab
+								cost = {{ "i", 20858, 5 }},	-- 5x Stone Scarab
+							}),
+							i(21392),	-- Sickle of Unyielding Strength
+						},
 					}),
 				})),
 				q(8791, {	-- The Fall of Ossirian

@@ -38,6 +38,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				q(30097, {	-- Archival Purposes
 					qg = 57864,	-- Alurmi
 					groups = {
+						objective(1, {	-- 0/2 Echo archived
+							provider = { "i", 77955 },	-- Alurmi's Vessel
+						}),
+						objective(2, {	-- 0/1 Whisper of Sylvanas
+							provider = { "i", 77939 },	-- Whisper of Sylvanas
+						}),
+						objective(3, {	-- 0/1 Whisper of Jaina
+							provider = { "i", 77940 },	-- Whisper of Jaina
+						}),
+						objective(4, {	-- 0/1 Whisper of Baine
+							provider = { "i", 77941 },	-- Whisper of Baine
+						}),
+						objective(5, {	-- 0/1 Whisper of Tyrande
+							provider = { "i", 77942 },	-- Whisper of Tyrande
+						}),
 						i(72871),	-- Crescent Wand
 						i(72852),	-- Archivist's Gloves
 						i(72872),	-- Time Strand Gauntlets
@@ -53,6 +68,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						54476,	-- Nozdormu
 					},
 					groups = {
+						objective(1, {	-- 0/1 Murozond slain
+							provider = { "n", 54432 },	-- Murozond <The Lord of the Infinite>
+						}),
 						i(72873),	-- Bronze Blaster
 						i(76152),	-- Cowl of Destiny
 						i(72875),	-- Time Twister's Gauntlets

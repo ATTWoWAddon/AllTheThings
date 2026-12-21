@@ -291,6 +291,23 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								},
 								repeatable = true,
 								groups = {
+									objective(1, {	-- 0/1 Gurubashi Coin
+										provider = { "i", 19701 },	-- Gurubashi Coin
+									}),
+									objective(2, {	-- 0/1 Vilebranch Coin
+										provider = { "i", 19702 },	-- Vilebranch Coin
+									}),
+									objective(3, {	-- 0/1 Witherbark Coin
+										provider = { "i", 19703 },	-- Witherbark Coin
+										crs = {
+											52089,	-- Gurubashi Worker
+											52323,	-- Chosen of Hethiss
+											52434,	-- Gurubashi Villager
+											52435,	-- Gurubashi Villager
+											52436,	-- Gurubashi Refugee
+											52437,	-- Gurubashi Refugee
+										},
+									}),
 									i(ZANDALAR_BARGAINING_TOKEN),
 								},
 							}),
@@ -308,6 +325,23 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								},
 								repeatable = true,
 								groups = {
+									objective(1, {	-- 0/1 Sandfury Coin
+										provider = { "i", 19704 },	-- Sandfury Coin
+									}),
+									objective(2, {	-- 0/1 Skullsplitter Coin
+										provider = { "i", 19705 },	-- Skullsplitter Coin
+									}),
+									objective(3, {	-- 0/1 Bloodscalp Coin
+										provider = { "i", 19706 },	-- Bloodscalp Coin
+										crs = {
+											52089,	-- Gurubashi Worker
+											52323,	-- Chosen of Hethiss
+											52434,	-- Gurubashi Villager
+											52435,	-- Gurubashi Villager
+											52436,	-- Gurubashi Refugee
+											52437,	-- Gurubashi Refugee
+										},
+									}),
 									i(ZANDALAR_BARGAINING_TOKEN),
 								},
 							}),
@@ -320,6 +354,23 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								},
 								repeatable = true,
 								groups = {
+									objective(1, {	-- 0/1 Zulian Coin
+										provider = { "i", 19698 },	-- Zulian Coin
+									}),
+									objective(2, {	-- 0/1 Razzashi Coin
+										provider = { "i", 19699 },	-- Razzashi Coin
+									}),
+									objective(3, {	-- 0/1 Hakkari Coin
+										provider = { "i", 19700 },	-- Hakkari Coin
+										crs = {
+											52089,	-- Gurubashi Worker
+											52323,	-- Chosen of Hethiss
+											52434,	-- Gurubashi Villager
+											52435,	-- Gurubashi Villager
+											52436,	-- Gurubashi Refugee
+											52437,	-- Gurubashi Refugee
+										},
+									}),
 									i(ZANDALAR_BARGAINING_TOKEN),
 								},
 							}),
@@ -694,30 +745,93 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					q(29154, {	-- Booty Bay's Interests
 						qg = 53151,	-- Overseer Blingbang
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Zul'Gurub Stone
+								provider = { "i", 69774 },	-- Zul'Gurub Stone
+								cr = 52148,	-- Jin'do the Godbreaker
+							}),
+						},
 					}),
 					q(29252, {	-- Booty Bay's Interests
 						qg = 53151,	-- Overseer Blingbang
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Zul'Gurub Stone
+								provider = { "i", 69774 },	-- Zul'Gurub Stone
+								cr = 52148,	-- Jin'do the Godbreaker
+							}),
+						},
 					}),
 					q(29241, {	-- Break the Godbreaker
 						qg = 53024,	-- Bloodslayer Zala
+						groups = {
+							objective(1, {	-- 0/1 Jin'do the Godbreaker slain
+								provider = { "n", 52148 },	-- Jin'do the Godbreaker
+							}),
+						},
 					}),
 					q(29175, {	-- Break Their Spirits
 						qg = 53023,	-- Bloodslayer T'ara
+						groups = {
+							objective(1, {	-- 0/1 Gub slain
+								provider = { "n", 52440 },	-- Gub <Destroyer of Fish>
+							}),
+							objective(2, {	-- 0/1 Gurubashi Master Chef slain
+								provider = { "n", 52392 },	-- Gurubashi Master Chef
+							}),
+						},
 					}),
 					q(29242, {	-- Putting a Price on Priceless
 						qg = 53043,	-- Briney Boltcutter
+						groups = {
+							objective(1, {	-- 0/1 Mysterious Gurubashi Bijou
+								provider = { "i", 69647 },	-- Mysterious Gurubashi Bijou
+								crs = {
+									52258,	-- Gri'lek
+									52269,	-- Renataki
+									52271,	-- Hazza'rah
+									52286,	-- Wushoolay
+								},
+							}),
+						},
 					}),
 					q(29173, {	-- Secondary Targets
 						qg = 53023,	-- Bloodslayer T'ara
+						groups = {
+							objective(1, {	-- 0/1 Mor'Lek the Dismantler slain
+								provider = { "n", 52405 },	-- Mor'Lek the Dismantler
+							}),
+							objective(2, {	-- 0/1 Kaulema the Mover slain
+								provider = { "n", 52422 },	-- Kaulema the Mover
+							}),
+							objective(3, {	-- 0/1 Mortaxx slain
+								provider = { "n", 52438 },	-- Mortaxx <The Tolling Bell>
+							}),
+						},
 					}),
 					q(29172, {	-- The Beasts Within
 						qg = 53023,	-- Bloodslayer T'ara
+						groups = {
+							objective(1, {	-- 0/1 Lost Offspring of Gahz'ranka slain
+								provider = { "n", 52418 },	-- Lost Offspring of Gahz'ranka
+							}),
+							objective(2, {	-- 0/1 Florawing Hive Queen slain
+								provider = { "n", 52442 },	-- Florawing Hive Queen
+							}),
+							objective(3, {	-- 0/1 Tor-Tun slain
+								provider = { "n", 52414 },	-- Tor-Tun <The Slumberer>
+							}),
+						},
 					}),
 					q(29262, {	-- Zul'Gurub Voodoo
 						description = "You need 425 Archaeology and a Troll Tablet to activate the \"Call of the Raptor\" buff which summons raptor hatchlings to attack your enemies.",
 						provider = { "o", 208550 },	-- Voodoo Pile
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Troll Tablet
+								provider = { "i", 63128 },	-- Troll Tablet
+							}),
+						},
 					}),
 				}),
 				n(ZONE_DROPS, {

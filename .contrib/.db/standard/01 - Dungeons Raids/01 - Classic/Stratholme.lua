@@ -181,9 +181,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
 					coord = { 81.6, 57.8, EASTERN_PLAGUELANDS },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 13180, 5 } },	-- Stratholme Holy Water
 					lvl = 55,
 					groups = {
+						objective(1, {	-- 0/5 Stratholme Holy Water
+							cost = {{ "i", 13180, 5 }},	-- 5x Stratholme Holy Water
+						}),
 						i(13216),	-- Crown of the Penitent
 						i(13217),	-- Band of the Penitent
 						-- #if BEFORE 4.0.3
@@ -460,8 +462,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				q(5122, {	-- The Medallion of Faith
 					qg = 10917,	-- Aurius
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 12845, 1 } },	-- Medallion of Faith
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Medallion of Faith
+							cost = {{ "i", 12845, 1 }},	-- Medallion of Faith
+						}),
+					},
 				}),
 				q(5281, {	-- The Restless Souls (1/2)
 					qg = 11038,	-- Caretaker Alen <The Argent Dawn>
