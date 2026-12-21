@@ -1060,6 +1060,9 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 						},
 						coord = { 44.7, 91.5, MAP.SILITHUS },
 					}),
+					i(287076, {	-- Noggle's Razorblade
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			q(9416, {	-- Report to General Kirika
