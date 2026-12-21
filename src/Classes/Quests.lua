@@ -2938,6 +2938,124 @@ local function BackTraceForSelf(parents, questID, checkQuestID)
 		return true;
 	end
 end
+-- QUEST CHAIN STARTERS --
+-- The Items which start a quest, as an array: its 'qss' and any Item in its providers. Returns nil when it has none, or
+-- isn't a quest.
+local function GetStarterItemIDs(quest)
+	if quest.key ~= "questID" then return end
+	local itemIDs
+	local qss = quest.qss
+	if qss then
+		for i=1,#qss do
+			itemIDs = itemIDs or {}
+			itemIDs[#itemIDs + 1] = qss[i]
+		end
+	end
+	local providers = quest.providers
+	if providers then
+		for _,p in ipairs(providers) do
+			if p[1] == "i" and not (itemIDs and app.contains(itemIDs, p[2])) then
+				itemIDs = itemIDs or {}
+				itemIDs[#itemIDs + 1] = p[2]
+			end
+		end
+	end
+	return itemIDs
+end
+-- The quests which have to be done to obtain the given Source of an Item, as an array: the quest which rewards it,
+-- otherwise the 'sourceQuests' closest to it. Returns nil when that Source doesn't need any quest.
+local function GetQuestsForItemSource(source)
+	while source do
+		if source.key == "questID" then return { source.questID } end
+		local sqs = source.sourceQuests
+		if sqs and #sqs > 0 then return sqs end
+		source = source.parent
+	end
+end
+-- Adds the quests which have to be done to obtain an Item that starts 'questID' into the array 'sourceQuests'.
+-- Nothing is added when the Item can be obtained without them: it has a Source which doesn't need a quest, or it can be
+-- traded (i.e. bought from another player).
+local function AddStarterSourceQuests(sourceQuests, questID, itemID)
+	local sources = Search("itemID", itemID, "field", true)
+	if not sources then return end
+	local required = {}
+	for i=1,#sources do
+		local source = sources[i]
+		local b = source.b
+		if not b or b == 0 or b == 2 then return end
+		local quests = GetQuestsForItemSource(source)
+		if not quests then return end
+		for j=1,#quests do required[#required + 1] = quests[j] end
+	end
+	for i=1,#required do
+		local sq = required[i]
+		-- (an Item listed under the quest which it starts says nothing about where it comes from)
+		if sq ~= questID and not app.contains(sourceQuests, sq) then
+			sourceQuests[#sourceQuests + 1] = sq
+		end
+	end
+end
+-- Everything which comes before a quest in its chain, as a new array: its 'sourceQuests' and the quests which have to
+-- be done to obtain the Item that starts it. Returns nil when there is nothing before it.
+local function GetChainSourceQuests(quest)
+	local sourceQuests = quest.sourceQuests and app.CloneArray(quest.sourceQuests) or {}
+	local itemIDs = GetStarterItemIDs(quest)
+	if itemIDs then
+		for i=1,#itemIDs do
+			AddStarterSourceQuests(sourceQuests, quest.questID, itemIDs[i])
+		end
+	end
+	if #sourceQuests > 0 then return sourceQuests end
+end
+-- Shows the Items which start a quest directly under the quest, so that their tooltip and Source are at hand
+local function NestStarterItems(questRef)
+	local itemIDs = GetStarterItemIDs(questRef)
+	if not itemIDs then return end
+	for i=1,#itemIDs do
+		local item = Search("itemID", itemIDs[i], "field")
+		item = item and app.CloneClassInstance(item, true) or app.CreateItem(itemIDs[i])
+		-- Make sure to always show the Quest starting item
+		item.OnSetVisibility = app.ReturnTrue;
+		app.NestObject(questRef, item, nil, 1);
+	end
+end
+-- Calls 'add' with each quest that is started by an Item within 'group', without looking into other quests in there
+local function ForEachQuestStartedWithin(group, add)
+	local itemID = group.itemID
+	if itemID then
+		local results = SearchForField("qItemID", itemID)
+		for i=1,#results do
+			local o = results[i]
+			-- (the objectives which an Item provides are in there as well)
+			if o.key == "questID" then add(o) end
+		end
+	end
+	local g = group.g
+	if g then
+		for i=1,#g do
+			if g[i].key ~= "questID" then ForEachQuestStartedWithin(g[i], add) end
+		end
+	end
+end
+-- Calls 'add' with each quest that 'questID' directly leads to: those which list it in their 'sourceQuests', and those
+-- started by an Item which can only be obtained by doing it
+local function ForEachFollowupQuest(questID, add)
+	local function addStarted(o)
+		local sqs = GetChainSourceQuests(o)
+		if sqs and app.contains(sqs, questID) then add(o) end
+	end
+	local results = SearchForField("sourceQuestID", questID)
+	for i=1,#results do
+		local o = results[i]
+		if o.key == "questID" then add(o) else ForEachQuestStartedWithin(o, addStarted) end
+	end
+	results = SearchForField("questID", questID)
+	for i=1,#results do
+		local o = results[i]
+		if o.key == "questID" and o.questID == questID then ForEachQuestStartedWithin(o, addStarted) end
+	end
+end
+-- END QUEST CHAIN STARTERS --
 -- Whether the quests mapped by MapSourceQuestsRecursive keep their content (rewards and such): the Flat layout lists
 -- each quest on its own, while the other layouts nest the quests inside of each other instead
 local MapSourceQuestsWithContent
@@ -2982,34 +3100,9 @@ local function MapSourceQuestsRecursive(parentQuestID, questID, currentDepth, de
 		-- Save this questRef (depth doesn't change the ref so only clone it once)
 		questRef = WrapNestedQuest(app.CloneClassInstance(questRef, not MapSourceQuestsWithContent))
 
-		-- If the quest is provided by an Item, then show that Item directly under the quest so it can easily show tooltip/Source information if desired
-		if questRef.providers then
-			local id;
-			for _,p in ipairs(questRef.providers) do
-				if p[1] == "i" then
-					id = p[2];
-					-- print("Quest Item Provider",p[1], id);
-					local pRef = Search("itemID", id, "field")
-					if pRef then
-						pRef = app.CloneClassInstance(pRef, true)
-						-- Make sure to always show the Quest starting item
-						pRef.OnSetVisibility = app.ReturnTrue;
-						app.NestObject(questRef, pRef, true, 1);
-					else
-						pRef = app.CreateItem(id);
-						-- Make sure to always show the Quest starting item
-						pRef.OnSetVisibility = app.ReturnTrue;
-						app.NestObject(questRef, pRef, nil, 1);
-					end
-					-- Quest started by this Item should be represented using any sourceQuests on the Item
-					if pRef.sourceQuests then
-						if not questRef.sourceQuests then questRef.sourceQuests = {}; end
-						-- app.PrintDebug("Add Provider SQs to Quest")
-						app.ArrayAppend(questRef.sourceQuests, pRef.sourceQuests);
-					end
-				end
-			end
-		end
+		-- The quests needed to obtain the Item which starts it are part of the chain
+		questRef.sourceQuests = GetChainSourceQuests(questRef)
+		NestStarterItems(questRef)
 
 		questRef.SortType = "Total"
 		refs[questID] = questRef;
@@ -3055,8 +3148,10 @@ local function NestSourceQuests(questChainRoot, group)
 	end
 	local g = { root };
 
-	local sourceQuests, sourceQuest, subSourceQuests, prereqs = root.sourceQuests, nil, nil, nil;
+	local sourceQuests, sourceQuest, subSourceQuests, prereqs = questChainRoot.sourceQuests, nil, nil, nil;
 	local addedQuests = {};
+	-- (the Item which starts a quest can come from later in its own chain)
+	if root.questID then addedQuests[root.questID] = true end
 	while sourceQuests and #sourceQuests > 0 do
 		subSourceQuests = {}; prereqs = {};
 		for i,sourceQuestID in ipairs(sourceQuests) do
@@ -3086,10 +3181,12 @@ local function NestSourceQuests(questChainRoot, group)
 						and app.RecursiveGroupRequirementsFilter(found) then
 						sourceQuest = WrapNestedQuest(app.__CreateObject(found));
 						sourceQuest.visible = true;
-						if found.sourceQuests and #found.sourceQuests > 0 and
+						NestStarterItems(sourceQuest)
+						local foundSourceQuests = GetChainSourceQuests(found)
+						if foundSourceQuests and
 							(not found.saved or app.CollectedItemVisibilityFilter(sourceQuest)) then
 							-- Mark the sub source quest IDs as marked (as the same sub quest might point to 1 source quest ID)
-							for j, subsourceQuests in ipairs(found.sourceQuests) do
+							for j, subsourceQuests in ipairs(foundSourceQuests) do
 								subSourceQuests[subsourceQuests] = true;
 							end
 						end
@@ -3210,7 +3307,7 @@ local function NestSourceQuestsNested(questChainRoot, questID)
 	-- Find the quest being added
 	local questRef = questID > 0 and Search("questID",questID) or app.EmptyTable;
 	-- Traverse recursive quests via 'sourceQuests'
-	local sqs = questRef.sourceQuests or questChainRoot.sourceQuests;
+	local sqs = GetChainSourceQuests(questRef) or questChainRoot.sourceQuests;
 	if not sqs then return; end
 
 	_reportedBadQuestSequence = nil;
@@ -3253,7 +3350,7 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 
 	-- The quests it requires, each at the longest distance it has from the quest
 	local questRef = questID > 0 and (Search("questID",questID,"key") or Search("questID",questID)) or app.EmptyTable;
-	local sqs = questRef.sourceQuests or questChainRoot.sourceQuests;
+	local sqs = GetChainSourceQuests(questRef) or questChainRoot.sourceQuests;
 	if sqs then
 		_reportedBadQuestSequence = nil;
 		MapSourceQuestsWithContent = true
@@ -3279,7 +3376,7 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 		app.NestObject(questChainRoot, ref)
 	end
 
-	-- The quests it leads to: those which list it in their 'sourceQuests', and then the ones which those lead to
+	-- The quests it leads to, and then the ones which those lead to
 	if questID < 1 then return end
 	local followups = {}
 	local listed = {[questID] = true}
@@ -3289,23 +3386,21 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 		depth = depth - 1
 		local nextLevel = {}
 		for i=1,#level do
-			local results = SearchForField("sourceQuestID", level[i])
-			if results then
-				for _,o in ipairs(results) do
-					local nextID = o.questID
-					if nextID and o.key == "questID" and not listed[nextID] and not refs[nextID] and count < MAX_FOLLOWUP_QUESTS then
-						listed[nextID] = true
-						nextLevel[#nextLevel + 1] = nextID
-						if not onlyInFilters or app.CurrentCharacterFilters(o) then
-							count = count + 1
-							local ref = WrapNestedQuest(app.CloneClassInstance(o))
-							ref.SortType = "Total"
-							ref.__chainDepth = depth
-							followups[#followups + 1] = ref
-						end
-					end
+			ForEachFollowupQuest(level[i], function(o)
+				local nextID = o.questID
+				if not nextID or listed[nextID] or refs[nextID] or count >= MAX_FOLLOWUP_QUESTS then return end
+				listed[nextID] = true
+				nextLevel[#nextLevel + 1] = nextID
+				if not onlyInFilters or app.CurrentCharacterFilters(o) then
+					count = count + 1
+					local ref = WrapNestedQuest(app.CloneClassInstance(o))
+					ref.sourceQuests = GetChainSourceQuests(ref)
+					NestStarterItems(ref)
+					ref.SortType = "Total"
+					ref.__chainDepth = depth
+					followups[#followups + 1] = ref
 				end
-			end
+			end)
 		end
 		level = nextLevel
 	end
@@ -3385,6 +3480,8 @@ local function BuildSourceQuestChain(group)
 		end
 	end
 
+	-- (the quests which the Item that starts it comes from are only for the chain, and don't become requirements of the group)
+	local sourceQuests = GetChainSourceQuests(group)
 	local layout = app.Settings:GetTooltipSetting("QuestChain:Layout")
 	-- Show the whole Quest Chain in the order it is played
 	if layout == "flat" then
@@ -3396,7 +3493,7 @@ local function BuildSourceQuestChain(group)
 			skipFull = true,
 			skipContains = true,
 			SortPriority = 1.0,	-- follow any raw content in group
-			sourceQuests = group.sourceQuests,
+			sourceQuests = sourceQuests,
 			isQuestChainHeader = true,
 			-- (shows the progress of the chain without adding it to the popout's)
 			skipParentTotal = true,
@@ -3410,7 +3507,7 @@ local function BuildSourceQuestChain(group)
 	end
 
 	-- Show Quest Prereqs
-	if group.sourceQuests then
+	if sourceQuests then
 		local useNested = layout == "nested";
 		local questChainHeader = app.CreateRawText(useNested and L.NESTED_QUEST_REQUIREMENTS or L.QUEST_CHAIN_REQ, {
 			description = L.QUEST_CHAIN_REQ_DESC,
@@ -3423,7 +3520,7 @@ local function BuildSourceQuestChain(group)
 			SortPriority = 1.0,	-- follow any raw content in group
 			SortType = "Total",
 			-- copy any sourceQuests into the header in case the root is not actually a quest
-			sourceQuests = group.sourceQuests,
+			sourceQuests = sourceQuests,
 			isQuestChainHeader = true,
 			-- (shows the progress of the chain without adding it to the popout's)
 			skipParentTotal = true,
