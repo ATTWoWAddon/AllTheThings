@@ -1324,11 +1324,26 @@ app.AddEventHandler("OnLoad", function()
 			local groupHash = group.hash;
 			-- if FillData.Debug then app.PrintDebug("DeterminePurchaseGroups",app:SearchLink(group),"-collectibles",collectibles and #collectibles) end
 			local groups = {};
-			local clone, o
+			local clone, o, quest
 			local pause = FillData.Pause
+			-- A cost of a Quest's Objective is listed as its Quest (once): the Objective alone only says how many
+			-- of this are needed, not what for
+			local listedQuests
 			for i=1,#collectibles do
 				o = collectibles[i]
-				if o.hash ~= groupHash then
+				if rawget(o, "objectiveID") then
+					quest = rawget(o, "parent")
+					if quest and rawget(quest, "questID") then
+						if listedQuests then
+							if listedQuests[quest] then quest = nil else listedQuests[quest] = true end
+						else
+							listedQuests = { [quest] = true }
+						end
+						-- (nil: this Quest is listed already)
+						o = quest
+					end
+				end
+				if o and o.hash ~= groupHash then
 					-- if FillData.Debug then app.PrintDebug("Purchase @",app:SearchLink(o)) end
 					clone = CreateObject(o);
 					clone.filledType = "COST"
