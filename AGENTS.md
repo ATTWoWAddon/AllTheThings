@@ -4,6 +4,12 @@ Status: Draft; these guidelines are already in effect and must be followed while
 
 These guidelines apply to contributions to AllTheThings (ATT), including code, data, documentation, pull requests, and issues. AI-specific requirements apply whenever AI assistance is used.
 
+## Comments for Maintainers
+
+- When writing or changing code, scripts, tests, workflows, or configuration, add or update comments as part of the change. Even for straightforward implementations, a maintainer should be able to understand the purpose and expected behavior from the comments alone.
+- Give readers a short overview at the file or module level. Document functions, jobs, and major sections where readers encounter them. As applicable, explain when they run, what they take as input, what they produce or change, and when they skip work or fail.
+- Include usage or maintenance guidance where helpful. For tests, describe the scenario and expected result. Follow the project's documentation style and keep comments concise and current. Avoid narrating individual lines.
+
 ## Lua Testing
 
 - Use Lua 5.1 exclusively when adding or running Lua tests. Do not use other Lua versions, because WoW's embedded interpreter uses Lua 5.1.
