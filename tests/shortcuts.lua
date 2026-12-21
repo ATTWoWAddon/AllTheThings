@@ -17,7 +17,7 @@ end
 local source = read("src/UI/Windows/Prime.lua")
 local first = assert(source:find("-- Shortcuts\n", 1, true))
 local last = assert(source:find("-- Implementation\n", 1, true))
-local chunk = source:sub(first, last - 1) .. "\nreturn { Add = AddShortcutsHeader, Build = BuildShortcuts }\n"
+local chunk = source:sub(first, last - 1) .. "\nreturn { Add = AddShortcutsHeader, Build = BuildShortcuts, Save = SaveShortcutsExpanded }\n"
 
 -- WoW's string.split (only what Prime.lua uses)
 string.split = function(sep, text)
@@ -94,6 +94,7 @@ local function fixture()
 			return found
 		end,
 		DirectGroupUpdate = function() end,
+		GetExpandedState = function(o) return o.expanded or nil end,
 		GetWindow = function() end,
 		CallbackHandlers = { Callback = function() end },
 	}
@@ -170,5 +171,31 @@ local rebuilt = g.root.g[1]
 check(#rebuilt.g == 2, "the shortcuts which can be found are listed")
 check(rebuilt.g[1].mapID == 83 and rebuilt.g[2].questID == 97266, "in the order they were added, found by path or ID")
 check(#saved.Shortcuts == 3, "the one which can't be found is kept")
+
+-- The header starts expanded, and is as expanded after a reload as it was before it
+check(rebuilt.expanded == true, "the header starts expanded")
+g.api.Save()
+check(saved.Shortcuts.collapsed == nil, "nothing is saved for an expanded header")
+rebuilt.expanded = false
+g.api.Save()
+check(saved.Shortcuts.collapsed == true, "a collapsed header is saved")
+check(#saved.Shortcuts == 3, "which leaves the saved shortcuts as they are")
+local h = fixture()
+h.api.Save()
+h.events.OnSavedVariablesAvailable({}, saved)
+h.api.Save()
+check(saved.Shortcuts.collapsed == true, "saving before the list is loaded keeps the saved state")
+h.api.Add(h.root)
+check(h.root.g[1].expanded == false, "the header is still collapsed after a reload")
+check(#h.root.g[1].g == 2, "with its shortcuts in it")
+h.root.g[1].expanded = 1
+h.api.Save()
+check(saved.Shortcuts.collapsed == nil, "expanding it again is saved as well")
+-- (the list may be there before the saved variables are)
+saved.Shortcuts.collapsed = true
+local late = fixture()
+late.api.Add(late.root)
+late.events.OnSavedVariablesAvailable({}, saved)
+check(late.root.g[1].expanded == false, "the saved state is used when it arrives after the list")
 
 print(("shortcuts: %d assertions passed"):format(total))

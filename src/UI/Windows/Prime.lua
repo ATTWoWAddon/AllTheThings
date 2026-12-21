@@ -139,6 +139,17 @@ local function BuildShortcuts()
 	end
 	ShortcutsHeader.g = g
 end
+-- The header is as expanded as it was when the player last logged out (it starts expanded). Only a collapsed one is saved.
+local function LoadShortcutsExpanded()
+	if ShortcutsHeader and SavedShortcuts then
+		ShortcutsHeader.expanded = not SavedShortcuts.collapsed
+	end
+end
+local function SaveShortcutsExpanded()
+	if ShortcutsHeader and SavedShortcuts then
+		SavedShortcuts.collapsed = not app.GetExpandedState(ShortcutsHeader) or nil
+	end
+end
 -- Only shown while there is something in it, and never counted towards the totals of the list
 local function OnUpdateForShortcuts(o)
 	local g = o.g
@@ -181,6 +192,7 @@ local function AddShortcutsHeader(rootData)
 		g = {},
 	})
 	tinsert(rootData.g, 1, ShortcutsHeader)
+	LoadShortcutsExpanded()
 	BuildShortcuts()
 end
 -- The group a row is a copy of, or the row itself when it is the one in the database
@@ -252,6 +264,7 @@ end
 app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
 	if not accountWideData.Shortcuts then accountWideData.Shortcuts = {} end
 	SavedShortcuts = accountWideData.Shortcuts
+	LoadShortcutsExpanded()
 	BuildShortcuts()
 end)
 
@@ -282,6 +295,7 @@ app:CreateWindow("Prime", {
 	end,
 	OnSave = function(self, settings)
 		settings.Categories = SavedCategories
+		SaveShortcutsExpanded()
 	end,
 	OnInit = function(self)
 		app.ToggleMainList = function()
