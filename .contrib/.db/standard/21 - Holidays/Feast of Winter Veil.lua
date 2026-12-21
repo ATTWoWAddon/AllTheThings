@@ -2749,6 +2749,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					provider = { "o", 706627 },	-- A Musical Gift
 					coords = {
 						{ 53.7, 33.2, FOUNDERS_POINT },
+						{ 51.5, 39.4, FOUNDERS_POINT },
 						{ 52.1, 55.1, RAZORWIND_SHORES },
 					},
 					isDaily = true,
