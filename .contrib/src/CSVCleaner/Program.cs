@@ -37,8 +37,8 @@ try
 	// Accept an optional UTF-8 BOM and reject invalid UTF-8, including after a BOM.
 	using (StreamReader reader = new(filepath, new UTF8Encoding(true, true), detectEncodingFromByteOrderMarks: false))
 	{
-		var records = new CsvRecordReader(reader, wago);
-		string header = records.Text;
+		using var records = new CsvInput(reader, wago);
+		string header = Encoding.UTF8.GetString(records.RawRecord);
 		var schema = wago ? new WagoSchema(filepath, records.Headers) : null;
 
 		// Validate all Wago rows before a regex can hide a malformed record.
@@ -81,7 +81,7 @@ finally
 	if (File.Exists(temporaryPath)) File.Delete(temporaryPath);
 }
 
-static IEnumerable<(string Text, long Id)> ReadDataRecords(CsvRecordReader records, WagoSchema schema, bool sortById)
+static IEnumerable<(string Text, long Id)> ReadDataRecords(CsvInput records, WagoSchema schema, bool sortById)
 {
 	while (records.Read())
 	{
@@ -90,13 +90,13 @@ static IEnumerable<(string Text, long Id)> ReadDataRecords(CsvRecordReader recor
 		{
 			id = schema.ValidateRow(records);
 		}
-		else if (sortById && (records.IdIndex >= records.Fields.Count
-			|| !long.TryParse(records.Fields[records.IdIndex].Trim(), out id)))
+		else if (sortById && (records.IdIndex >= records.FieldCount
+			|| !long.TryParse(records[records.IdIndex].Trim(), out id)))
 		{
 			// Non-Wago reports keep missing or invalid IDs at the end of the stable sort.
 			id = long.MaxValue;
 		}
-		yield return (records.Text, id);
+		yield return (Encoding.UTF8.GetString(records.RawRecord), id);
 	}
 }
 

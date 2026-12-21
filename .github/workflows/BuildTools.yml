@@ -11,7 +11,7 @@ on:
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
       - '.contrib/Directory.Build.targets'
-      - '.contrib/src/Shared/ToolJson.props'
+      - '.contrib/src/Shared/*.props'
       - '**/*.cs'
       - '**/*.csproj'
       - '.github/scripts/Check-MiniJsonNotice.ps1'
@@ -22,7 +22,7 @@ on:
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
       - '.contrib/Directory.Build.targets'
-      - '.contrib/src/Shared/ToolJson.props'
+      - '.contrib/src/Shared/*.props'
       - '**/*.cs'
       - '**/*.csproj'
       - '.github/scripts/Check-MiniJsonNotice.ps1'
@@ -158,14 +158,19 @@ jobs:
       - name: Run Wago CSV tests
         if: matrix.backend == 'MiniJson'
         run: |
-          $parserPath = Join-Path $env:RUNNER_TEMP "parser/$env:ATT_JSON_BACKEND/Parser.exe"
+          $parserDirectory = Join-Path $env:RUNNER_TEMP "parser/$env:ATT_JSON_BACKEND"
           $publishPath = Join-Path $env:RUNNER_TEMP 'wago/publish'
-          $publishedParser = Join-Path $publishPath 'Parser.exe'
-          if ((Get-FileHash -LiteralPath $publishedParser).Hash -ne (Get-FileHash -LiteralPath $parserPath).Hash) {
-            throw 'CSVCleaner did not publish the Parser.exe built in this job.'
+          # Either build can run last in .tools. Both must provide identical shared DLLs.
+          foreach ($file in 'Parser.exe', 'CsvHelper.dll', 'Microsoft.Bcl.AsyncInterfaces.dll') {
+            $built = Get-FileHash -LiteralPath (Join-Path $parserDirectory $file)
+            $published = Get-FileHash -LiteralPath (Join-Path $publishPath $file)
+            if ($built.Hash -ne $published.Hash) {
+              throw "CSVCleaner and Parser produced different copies of $file."
+            }
           }
           $cleanerPath = Join-Path $publishPath 'CSVCleaner.dll'
-          & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .contrib/src/CSVCleaner/tests/Wago.Tests.ps1 -CleanerPath $cleanerPath
+          & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .contrib/src/CSVCleaner/tests/Wago.Tests.ps1 `
+            -CleanerPath $cleanerPath -ParserDirectory $parserDirectory
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
   build-csharp-tools:

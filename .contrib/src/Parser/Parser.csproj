@@ -4,6 +4,8 @@
     <Platform>x64</Platform>
     <PlatformTarget>x64</PlatformTarget>
     <TargetFramework>net481</TargetFramework>
+    <!-- CsvHelper's reader options have init-only setters, introduced in C# 9. -->
+    <LangVersion>9.0</LangVersion>
     <OutputType>Exe</OutputType>
     <StartupObject>ATT.Program</StartupObject>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
@@ -21,7 +23,6 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Remove="tests\**\*.cs" />
-    <Compile Include="..\Shared\CsvRecordReader.cs" Link="Shared\CsvRecordReader.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.Net.Http" />
@@ -31,5 +32,6 @@
   <Target Name="ValidateParserPlatform" BeforeTargets="PrepareForBuild">
     <Error Condition="'$(Platform)' != 'x64'" Text="Parser supports only the x64 platform in this revision." />
   </Target>
+  <Import Project="..\Shared\ToolCsv.props" />
   <Import Project="..\Shared\ToolJson.props" />
 </Project>

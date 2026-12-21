@@ -1,45 +1,95 @@
 ﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
-Tests Wago CSV validation and cleanup using temporary files and the local .NET runtime.
+Tests CSV reports, Wago validation and cleanup using temporary files.
 .NOTES
 Use a 64-bit shell and keep the matching Parser.exe beside CSVCleaner.dll.
+For a separate publish directory, supply the original Parser build directory
+so Windows PowerShell can also load the .NET Framework dependencies.
 The multiline cases load the formatted files through WagoData in Parser.exe.
 .EXAMPLE
 .\Wago.Tests.ps1 -CleanerPath ..\..\..\.tools\CSVCleaner.dll
 .EXAMPLE
 dotnet publish ..\CSVCleaner.csproj -c Release
-.\Wago.Tests.ps1 -CleanerPath ..\..\..\.tools\publish\CSVCleaner.dll
+.\Wago.Tests.ps1 -CleanerPath ..\..\..\.tools\publish\CSVCleaner.dll -ParserDirectory ..\..\..\.tools
 #>
 [CmdletBinding()]
 param(
-	[string] $CleanerPath = (Join-Path $PSScriptRoot '..\..\..\.tools\CSVCleaner.dll')
+	[string] $CleanerPath = (Join-Path $PSScriptRoot '..\..\..\.tools\CSVCleaner.dll'),
+	[string] $ParserDirectory
 )
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $cleaner = (Resolve-Path -LiteralPath $CleanerPath).ProviderPath
-$parserPath = Join-Path (Split-Path -Parent $cleaner) 'Parser.exe'
+$cleanerDirectory = Split-Path -Parent $cleaner
+$parserPath = Join-Path $cleanerDirectory 'Parser.exe'
+if (!$ParserDirectory) { $ParserDirectory = $cleanerDirectory }
+$ParserDirectory = (Resolve-Path -LiteralPath $ParserDirectory).ProviderPath
 if (-not (Test-Path -LiteralPath $parserPath -PathType Leaf)) {
 	throw "Missing Parser.exe beside $cleaner. Wago validation requires the Parser metadata."
 }
 $dotnet = (Get-Command dotnet -CommandType Application | Select-Object -First 1).Source
 
 function Assert-CleanerExit {
-	param([int] $Expected, [string[]] $Arguments)
+	param([int] $Expected, [string[]] $Arguments, [switch] $Report)
+
+	if (!$Report) { $Arguments = @('--wago') + $Arguments }
 
 	# Windows PowerShell can turn redirected stderr into errors. Capture the
 	# diagnostic and check the exit code even when a rejection is expected.
 	$ErrorActionPreference = 'Continue'
-	$output = & $dotnet $cleaner --wago @Arguments 2>&1
+	$output = & $dotnet $cleaner @Arguments 2>&1
 	if ($LASTEXITCODE -ne $Expected) {
 		throw "Expected exit $Expected for $Arguments, got $LASTEXITCODE. $output"
 	}
 }
 
 $directory = Join-Path ([IO.Path]::GetTempPath()) ('ATT-Wago-' + [Guid]::NewGuid().ToString('N'))
+# Parser is loaded from bytes, so the host cannot probe its build directory or
+# use Parser.exe.config's version redirects. Share one copy of each dependency
+# across the test without locking the developer's files after the test finishes.
+$csvLibraries = @{}
+$resolveCsv = [ResolveEventHandler] {
+	param($sender, $eventArgs)
+	$name = [Reflection.AssemblyName]::new($eventArgs.Name).Name
+	if ($name -notin @(
+		'CsvHelper', 'Microsoft.Bcl.AsyncInterfaces', 'System.Buffers', 'System.Memory',
+		'System.Numerics.Vectors', 'System.Runtime.CompilerServices.Unsafe', 'System.Threading.Tasks.Extensions'
+	)) { return $null }
+	if (!$csvLibraries.ContainsKey($name)) {
+		$library = Join-Path $ParserDirectory "$name.dll"
+		if (![IO.File]::Exists($library)) { return $null }
+		$csvLibraries[$name] = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($library))
+	}
+	return $csvLibraries[$name]
+}
 [void] [IO.Directory]::CreateDirectory($directory)
+[AppDomain]::CurrentDomain.add_AssemblyResolve($resolveCsv)
 try {
+	# Reports accept padding outside quotes. Filtering and output must still
+	# use the original text, including the space or tab before the comma.
+	$report = Join-Path $directory 'Report.csv'
+	$reportFilter = Join-Path $directory 'Report.regex'
+	$two = '"two" ,2'
+	$one = '"one"' + "`t,1"
+	$unsorted = "Name,ID`n$two`n$one`n"
+	[IO.File]::WriteAllText($report, $unsorted)
+	Assert-CleanerExit 0 @('--check-only', $report) -Report
+	if ([IO.File]::ReadAllText($report) -cne $unsorted) { throw 'Checking changed a report.' }
+	Assert-CleanerExit 0 @('--format-only', $report) -Report
+	if ([IO.File]::ReadAllText($report) -cne $unsorted.Replace("`n", "`r`n")) { throw 'Formatting changed report fields.' }
+	Assert-CleanerExit 0 @($report) -Report
+	if ([IO.File]::ReadAllText($report) -cne "Name,ID`r`n$one`r`n$two`r`n") { throw 'Incorrect report order or padding.' }
+	[IO.File]::WriteAllText($reportFilter, '^"two" ,2$')
+	Assert-CleanerExit 0 @($report, $reportFilter) -Report
+	if ([IO.File]::ReadAllText($report) -cne "Name,ID`r`n$two`r`n") { throw 'Report filter missed the original padding.' }
+
+	foreach ($badRow in @('"two"x,2', '"unclosed,2')) {
+		[IO.File]::WriteAllText($report, "Name,ID`r`n$badRow`r`n")
+		Assert-CleanerExit 1 @('--check-only', $report) -Report
+	}
+
 	$current = Join-Path $directory 'Item.2.0.0.2.csv'
 	$older = Join-Path $directory 'Item.1.0.0.1.csv'
 	$filter = Join-Path $directory 'Item.regex'
@@ -174,8 +224,9 @@ try {
 		-not [IO.File]::Exists($current) -or -not [IO.File]::Exists($localized)) {
 		throw 'Locale cleanup did not preserve the correct builds.'
 	}
-	Write-Host 'Wago CSV validation and cleanup tests passed.'
+	Write-Host 'CSV report and Wago tests passed.'
 }
 finally {
+	[AppDomain]::CurrentDomain.remove_AssemblyResolve($resolveCsv)
 	Remove-Item -LiteralPath $directory -Recurse -Force
 }

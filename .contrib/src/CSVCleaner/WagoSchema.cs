@@ -5,13 +5,13 @@ using System.Reflection.PortableExecutable;
 
 /// <summary>Checks Wago CSV values against the table properties in the deployed Parser.exe.</summary>
 /// <remarks>
-/// Build one schema per file from <see cref="CsvRecordReader.Headers"/>. The reader checks
+/// Build one schema per file from <see cref="CsvInput.Headers"/>. The reader checks
 /// record structure. CSVCleaner calls <see cref="ValidateRow"/> before filtering so a
 /// discarded row cannot hide a conversion error and allow a bad download to replace the cache.
 /// </remarks>
 /// <example>
 /// For <c>QuestLine.deDE.12.1.7.71586.csv</c> with header <c>Name_lang,ID,QuestID</c>,
-/// <see cref="ValidateRow"/> returns <c>6</c> for the <see cref="CsvRecordReader"/> example.
+/// <see cref="ValidateRow"/> returns <c>6</c> for the <see cref="CsvInput"/> example.
 /// It also accepts <c>,6,42</c> because the name may be empty. The row <c>,6,</c> fails
 /// because Parser expects an <c>Int64</c> for <c>QuestID</c>.
 /// </example>
@@ -47,7 +47,7 @@ internal sealed class WagoSchema
 		var types = metadata.TypeDefinitions.Select(metadata.GetTypeDefinition);
 		// An older Parser can expose the same table properties but split a quoted
 		// record at a line break. Do not replace or prune caches in a mixed install.
-		var reader = typeof(CsvRecordReader);
+		var reader = typeof(CsvInput);
 		if (!types.Any(type => metadata.StringComparer.Equals(type.Name, reader.Name)
 			&& metadata.StringComparer.Equals(type.Namespace, reader.Namespace)))
 		{
@@ -87,7 +87,7 @@ internal sealed class WagoSchema
 	/// <summary>Checks the current ID and mapped numeric fields without advancing the reader.</summary>
 	/// <param name="record">
 	/// A Wago reader with the same column order used to build this schema, positioned on a
-	/// data record by a successful <see cref="CsvRecordReader.Read"/>.
+	/// data record by a successful <see cref="CsvInput.Read"/>.
 	/// </param>
 	/// <returns>The signed 64-bit ID that CSVCleaner can use to sort the row.</returns>
 	/// <remarks>
@@ -98,12 +98,11 @@ internal sealed class WagoSchema
 	/// The ID or a mapped number cannot be parsed, a floating-point value is non-finite,
 	/// or a mapped property has an unsupported type.
 	/// </exception>
-	public long ValidateRow(CsvRecordReader record)
+	public long ValidateRow(CsvInput record)
 	{
-		var fields = record.Fields;
-		int recordNumber = record.RecordNumber;
+		long recordNumber = record.RecordNumber;
 		var culture = CultureInfo.InvariantCulture;
-		if (!long.TryParse(fields[record.IdIndex], NumberStyles.Integer, culture, out long id))
+		if (!long.TryParse(record[record.IdIndex], NumberStyles.Integer, culture, out long id))
 		{
 			throw new InvalidDataException($"Wago record {recordNumber} has an invalid Int64 ID.");
 		}
@@ -113,7 +112,7 @@ internal sealed class WagoSchema
 		const NumberStyles floatingPoint = NumberStyles.Float | NumberStyles.AllowThousands;
 		foreach (var column in numericColumns)
 		{
-			string value = fields[column.Index];
+			string value = record[column.Index];
 			bool valid = column.Type switch
 			{
 				SignatureTypeCode.Int64 => long.TryParse(value, NumberStyles.Integer, culture, out _),

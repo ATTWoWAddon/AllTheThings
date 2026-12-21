@@ -1,0 +1,21 @@
+<Project>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)CsvInput.cs" Link="Shared\CsvInput.cs" />
+    <!--
+      Parser and CSVCleaner share .tools. Use the same assemblies for both targets so
+      building one tool never replaces the other's copy with an incompatible DLL.
+    -->
+    <PackageReference Include="CsvHelper" Version="[34.1.0]" GeneratePathProperty="true" ExcludeAssets="compile;runtime;analyzers" />
+    <Reference Include="CsvHelper" HintPath="$(PkgCsvHelper)/lib/netstandard2.0/CsvHelper.dll" Private="true" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="[10.0.16]" GeneratePathProperty="true" ExcludeAssets="compile;runtime" />
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces" HintPath="$(PkgMicrosoft_Bcl_AsyncInterfaces)/lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.dll" Private="true" />
+  </ItemGroup>
+  <!--
+    Excluding the framework-specific assets also excludes their transitive libraries.
+    Only the .NET Framework Parser needs these two packages at runtime.
+  -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net481'">
+    <PackageReference Include="System.Memory" Version="[4.6.3]" />
+    <PackageReference Include="System.Threading.Tasks.Extensions" Version="[4.6.3]" />
+  </ItemGroup>
+</Project>

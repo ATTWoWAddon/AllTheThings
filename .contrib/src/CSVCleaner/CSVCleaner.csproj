@@ -20,9 +20,7 @@
     <PlatformTarget>x64</PlatformTarget>
     <VerifyReferenceAotCompatibility>true</VerifyReferenceAotCompatibility>
   </PropertyGroup>
-  <ItemGroup>
-    <Compile Include="..\Shared\CsvRecordReader.cs" Link="Shared\CsvRecordReader.cs" />
-  </ItemGroup>
+  <Import Project="..\Shared\ToolCsv.props" />
   <Target Name="ValidateCSVCleanerPlatform" BeforeTargets="PrepareForBuild">
     <Error Condition="'$(Platform)' != 'x64'" Text="CSVCleaner supports only the x64 platform in this revision." />
   </Target>

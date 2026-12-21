@@ -1,7 +1,7 @@
 ﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
-Tests Parser selection and cleanup with the .NET 10 SDK in a private build directory.
+Tests Parser selection, XML documentation and cleanup in a private .NET 10 build directory.
 #>
 [CmdletBinding()]
 param(
@@ -43,6 +43,18 @@ try {
 		}
 	}
 
+	# Publish can copy package XML again after the build has normalized it.
+	# Both output directories must match the documentation shipped in .tools.
+	$tools = Join-Path $projectDir '..\..\.tools'
+	foreach ($file in @('CsvHelper.xml', 'Microsoft.Bcl.AsyncInterfaces.xml')) {
+		$tracked = (Get-FileHash -LiteralPath (Join-Path $tools $file)).Hash
+		foreach ($directory in @($build, $publish)) {
+			if ((Get-FileHash -LiteralPath (Join-Path $directory $file)).Hash -ne $tracked) {
+				throw "$file in $directory differs from the deployed documentation."
+			}
+		}
+	}
+
 	# The previous output is now an input. Neither incremental cleanup nor
 	# an explicit clean may remove it.
 	$source = "-p:WagoParserPath=$relative/build/Parser.exe"
@@ -54,7 +66,7 @@ try {
 	if ((Get-FileHash -LiteralPath (Join-Path $build 'Parser.exe')).Hash -ne $expected) {
 		throw 'Cleanup changed the supplied Parser.exe.'
 	}
-	Write-Host 'Wago Parser copy and cleanup tests passed.'
+	Write-Host 'Wago Parser copy, XML documentation and cleanup tests passed.'
 }
 finally {
 	if (Test-Path -LiteralPath $workDir) { Remove-Item -LiteralPath $workDir -Recurse -Force }
