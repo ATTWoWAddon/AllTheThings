@@ -276,6 +276,9 @@ local EventSequence = {
 -- (OnRefreshComplete -> OnUpdateWindows is a handler and not a sequence link, so both are listed)
 local SupersededBy = {
 	OnRefreshWindows = { "OnRefreshComplete", "OnUpdateWindows" },
+	-- (not OnRefreshComplete: the OnUpdateWindows which covers the others is triggered by a handler of it, while it is
+	-- still queued. OnRecalculateDone is done by then)
+	OnUpdateWindows = { "OnRecalculateDone" },
 }
 -- [eventName] = { [supersedingEventName] = true, ... }: SupersededBy plus what leads to it. Built when first needed
 -- (other files add sequence links while loading, see LinkEventSequence, which clears it)
