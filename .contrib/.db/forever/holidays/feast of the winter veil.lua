@@ -264,11 +264,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					i(21213),	-- Preserved Holly
 				},
 			}),
-			q(8746, {	-- Metzen the Reindeer (Horde)
+			q(8746, {	-- Metzen the Reindeer (Orgrimmar; Alliance characters can do it too)
 				qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
 				coord = { 53.2, 66.6, MAP.ORGRIMMAR },
 				maps = { MAP.SEARING_GORGE, MAP.TANARIS },
-				races = HORDE_ONLY,
 				isYearly = true,
 				lvl = 40,
 				groups = {
