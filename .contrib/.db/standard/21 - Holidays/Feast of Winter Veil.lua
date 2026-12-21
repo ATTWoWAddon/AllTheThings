@@ -2878,7 +2878,7 @@ root(ROOTS.HiddenQuestTriggers, {
 		applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_VEIL_HEADER, {
 			timeline = { ADDED_12_1_7 },
 			groups = {
-				q(99782),	-- Candy Cane Contraption Obtained
+				q(99782, name(HEADERS.Item, 287092)),	-- Candy Cane Contraption Obtained
 			},
 		})),
 	}),
