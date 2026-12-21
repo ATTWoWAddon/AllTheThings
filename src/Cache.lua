@@ -658,8 +658,44 @@ end
 end
 do	-- ItemID Key Cache & CacheFields Scope
 local cacheGroupForModItemID = {}
+-- Most Items have a modItemID which is their itemID, and are the only Thing with it: their list in the 'itemID' cache
+-- is then also their list in the 'modItemID' cache (one table for both, set up after the Items were cached, below).
+-- A shared list only ever holds that one Item: anything else which is added under the itemID gives the 'modItemID'
+-- cache its own list first, since that one only lists the Items with exactly that modItemID.
+local function CacheByItemID(group, value)
+	local list = currentCache.itemID[value]
+	if #list > 0 then
+		local mods = rawget(currentCache, "modItemID")
+		if mods and rawget(mods, value) == list then
+			local own = {}
+			for i=1,#list do own[i] = list[i] end
+			rawset(mods, value, own)
+		end
+	end
+	list[#list + 1] = group
+end
+local function CacheByModItemID(group, modItemID)
+	local mods = currentCache.modItemID
+	local list = rawget(mods, modItemID)
+	local items = rawget(currentCache, "itemID")
+	local itemList = items and rawget(items, modItemID)
+	if not list then
+		if itemList and #itemList == 1 and itemList[1] == group then
+			-- the only Thing with this itemID: both caches use the one list
+			rawset(mods, modItemID, itemList)
+		else
+			mods[modItemID][1] = group
+		end
+	elseif list ~= itemList then
+		list[#list + 1] = group
+	else
+		-- a shared list which this Item is to be added to (cached by more than one of its fields, or it isn't listed
+		-- under the itemID): the caches differ from here on
+		rawset(mods, modItemID, { itemList[1], group })
+	end
+end
 local function cacheItemID(group, value)
-	CacheField(group, "itemID", value);
+	CacheByItemID(group, value);
 	cacheGroupForModItemID[#cacheGroupForModItemID + 1] = group
 end
 fieldConverters.itemID = cacheItemID;
@@ -672,7 +708,7 @@ end
 fieldConverters.heirloomID = cacheItemID;
 fieldConverters.toyID = function(group, value)
 	CacheField(group, "toyID", value);
-	CacheField(group, "itemID", value);
+	CacheByItemID(group, value);
 end
 fieldConverters.sourceID = function(group, value)
 	CacheField(group, "sourceID", value);
@@ -715,9 +751,11 @@ CacheFields = function(group, skipMapCaching, cacheName)
 			group = cacheGroupForModItemID[i]
 			modItemID = group.modItemID
 			if modItemID then
-				CacheField(group, "modItemID", modItemID)
 				if modItemID ~= group.itemID then
+					CacheField(group, "modItemID", modItemID)
 					CacheField(group, "itemID", modItemID)
+				else
+					CacheByModItemID(group, modItemID)
 				end
 			end
 		end
