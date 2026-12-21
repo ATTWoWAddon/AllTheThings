@@ -60,11 +60,14 @@ local AccountUniqueSources = {}
 -- While the Unique pass (CollectUniqueAppearances below) goes through every SourceID over many frames, it collects into
 -- a table of its own, 'UniqueStaging', which takes the place of what AccountUniqueSources has once it is done: until
 -- then everything still shows as collected as it was. What is collected meanwhile goes into the staging table as well.
+-- 'live': the SourceID was just learned (not found by the pass), so it also counts right away, e.g. for the report of
+-- the shared appearances it unlocks
 local UniqueStaging
-local function AccountUniqueSources_ADD(sourceID)
+local function AccountUniqueSources_ADD(sourceID, live)
 	if UniqueStaging then
 		UniqueStaging[sourceID] = (UniqueStaging[sourceID] or 0) + 1
-		return
+		-- (only what is learned meanwhile shows right away; what the pass finds waits for its end)
+		if not live then return end
 	end
 	AccountUniqueSources[sourceID] = (AccountUniqueSources[sourceID] or 0) + 1
 	-- app.PrintDebug("+UniqueSource",sourceID,AccountUniqueSources[sourceID])
@@ -416,7 +419,7 @@ local function GetUniqueUnlockedSourceIDs(sourceID, visualID, filter)
 					AccountUniqueSources[otherSourceID] = nil
 				elseif filter(otherSourceInfo, allSources) then
 					-- app.PrintDebug("CheckUniqueUnlock from filter")
-					AccountUniqueSources_ADD(otherSourceID)
+					AccountUniqueSources_ADD(otherSourceID, true)
 					-- if this otherSourceID was collected only from this new sourceID, then track it
 					if AccountUniqueSources[otherSourceID] == 1 then
 						unlockedSourceIDs[#unlockedSourceIDs + 1] = otherSourceID
