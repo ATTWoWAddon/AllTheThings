@@ -7,7 +7,7 @@ and tool behavior have been validated.
 
 ## Current State
 
-All 10 C# projects use SDK-style project files. They expose only `x64` as a
+All 10 C# tools use SDK-style project files. They expose only `x64` as a
 project platform. Projects remain split across source directories and target
 frameworks: five projects are under `.contrib/src/` and five under
 `.contrib/.source/`; three target `net10.0` and seven target `net481`.
@@ -42,8 +42,10 @@ script for Lua normalization.
 Several project outputs still target that directory or the Harvester
 directories.
 
-There is no unified `ATT.Tools.sln`, shared `Directory.Build.props` or
-`Directory.Packages.props`, or `.contrib/artifacts/` directory on `master`.
+The tools share NuGet versions in `.contrib/Directory.Packages.props`.
+See [NuGet and binary updates](README.md#review-nuget-and-binary-updates)
+for the Dependabot review process. There is no unified `ATT.Tools.sln`,
+shared `Directory.Build.props`, or `.contrib/artifacts/` directory on `master`.
 No checked-in `master` workflow validates ARM64, Linux, or macOS tool runs.
 
 ## Framework Policy
@@ -83,8 +85,8 @@ publish package.
 
 ## Remaining Work
 
-1. **Build from source on Windows x64.** Add CI builds for the existing
-   project locations. Validate the resulting tools, especially Parser,
+1. **Extend Windows x64 validation.** Compare the tools built by
+   `BuildTools.yml`, especially Parser,
    against the behavior expected by workflows that use committed binaries.
 2. **Consolidate maintained source.** Move the five projects still under
    `.contrib/.source/` into `.contrib/src/`, and move the maintained Python
@@ -92,8 +94,7 @@ publish package.
    solution paths, and script consumers as each move is made.
 3. **Unify build configuration.** Add a solution under `.contrib/src/` and
    share common build settings where they apply. Keep target frameworks
-   explicit per project while `net481` and `net10.0` coexist. Centralize
-   NuGet versions only where this reduces duplicated maintenance.
+   explicit per project while `net481` and `net10.0` coexist.
 4. **Modernize remaining tools.** Migrate eligible `net481` command-line
    projects to `net10.0` with Windows output and behavior checks. Keep
    the Windows-specific exceptions below separate until redesigned.
@@ -110,6 +111,8 @@ A proposed shared layout is:
 
 ```text
 .contrib/
+├── Directory.Packages.props
+├── ToolPackages.csproj
 ├── src/
 │   ├── ATT.Tools.sln
 │   ├── Directory.Build.props
@@ -121,8 +124,7 @@ A proposed shared layout is:
     └── publish/<rid>/<tool>/
 ```
 
-`Directory.Packages.props` may be added when centrally managed package
-versions are useful. Platform-specific libraries belong with their target
+Platform-specific libraries belong with their target
 RID, for example under `runtimes/<rid>/` or in the published package.
 The exact archive format can vary, but every package must identify its
 operating system and architecture.

@@ -1,9 +1,21 @@
+# Build and test the Windows x64 contributor tools with read-only access.
+# Matching pushes, ordinary PRs and manual runs only report results.
+#
+# For a Dependabot NuGet PR, build the exact PR commit and upload each JSON
+# variant. UpdateNuGetBinaries.yml waits for the whole workflow to pass before
+# it can commit the default builds to that PR. Review and merge stay manual.
+#
+# If artifacts expire or a rerun is missing an upload, rerun all jobs together.
+# All selected artifacts must come from the same attempt.
+
 name: Build Tools
 
 on:
   push:
     branches:
       - '**'
+      # The pull_request run already tests these branches and provides the artifacts.
+      - '!dependabot/nuget/**'
     tags-ignore:
       - '**'
     paths:
@@ -11,6 +23,11 @@ on:
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
       - '.contrib/Directory.Build.targets'
+      - '.contrib/Directory.Packages.props'
+      - '.contrib/.source/*/[Aa]pp.config'
+      - '.github/dependabot.yml'
+      - '.github/scripts/*nuget_binaries.py'
+      - '.github/workflows/UpdateNuGetBinaries.yml'
       - '.contrib/src/Shared/*.props'
       - '**/*.cs'
       - '**/*.csproj'
@@ -22,6 +39,11 @@ on:
       - '.contrib/src/MiniJSON/**'
       - '.contrib/src/Parser/**'
       - '.contrib/Directory.Build.targets'
+      - '.contrib/Directory.Packages.props'
+      - '.contrib/.source/*/[Aa]pp.config'
+      - '.github/dependabot.yml'
+      - '.github/scripts/*nuget_binaries.py'
+      - '.github/workflows/UpdateNuGetBinaries.yml'
       - '.contrib/src/Shared/*.props'
       - '**/*.cs'
       - '**/*.csproj'
@@ -32,7 +54,34 @@ on:
 permissions:
   contents: read
 
+env:
+  # Build the exact Dependabot head whose binaries can be committed later.
+  # Ordinary PRs continue to exercise GitHub's proposed merge.
+  NUGET_PR: >-
+    ${{ github.event_name == 'pull_request' && github.actor == 'dependabot[bot]' &&
+        github.event.pull_request.user.login == 'dependabot[bot]' &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        github.base_ref == 'master' && startsWith(github.head_ref, 'dependabot/nuget/') }}
+
 jobs:
+  # Check the package list and deployment paths against the repository.
+  # The Python tests simulate GitHub reads and writes without a token.
+  nuget-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github/scripts
+            .contrib/src
+            .contrib/.source
+      - name: Test NuGet update safeguards
+        run: python3 -m unittest discover -s .github/scripts -p test_nuget_binaries.py -v -b
+
+  # Test Parser with all three JSON backends. The MiniJson build also runs
+  # the Wago tests and supplies Parser.exe and the shared CSV and Lua files.
   build:
     name: ${{ matrix.backend == 'SystemTextJson' && 'build' || format('build ({0})', matrix.backend) }}
     runs-on: windows-latest
@@ -50,6 +99,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ env.NUGET_PR == 'true' && github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
 
       - name: Set up stable .NET 10 SDK
@@ -84,8 +134,16 @@ jobs:
               throw "Expected a stable .NET SDK 10.x; got '$dotnetVersion'."
             }
             Write-Host "Using .NET SDK $dotnetVersion"
+            # Restore the full Dependabot package list once. It includes both
+            # optional JSON packages regardless of the selected Parser backend.
+            if ($env:ATT_JSON_BACKEND -eq 'MiniJson') {
+              dotnet restore .contrib/ToolPackages.csproj --nologo
+              if ($LASTEXITCODE -ne 0) { throw 'Restoring the NuGet package inventory failed.' }
+            }
             $outputPath = Join-Path $env:RUNNER_TEMP "parser/$env:ATT_JSON_BACKEND"
-            dotnet build .contrib/src/Parser/Parser.csproj --configuration Release -p:Platform=x64 "-p:AttJsonBackend=$env:ATT_JSON_BACKEND" --output $outputPath --nologo
+            # The deployment map takes the shared CSV and Lua documentation from Parser.
+            dotnet build .contrib/src/Parser/Parser.csproj --configuration Release -p:Platform=x64 "-p:AttJsonBackend=$env:ATT_JSON_BACKEND" `
+              -p:CopyDocumentationFilesFromPackages=true --output $outputPath --nologo
             $buildExitCode = $LASTEXITCODE
             if ($buildExitCode -eq 0 -and $env:ATT_JSON_BACKEND -eq 'MiniJson') {
               # Publish while the .NET 10 SDK is pinned. Keep both output directories
@@ -97,7 +155,9 @@ jobs:
                 "-p:WagoParserPath=$parserPath" "-p:OutputPath=$cleanerBuild" --output $cleanerPublish --nologo
               $buildExitCode = $LASTEXITCODE
               if ($buildExitCode -eq 0) {
-                & .contrib/src/CSVCleaner/tests/Wago.Build.Tests.ps1 -ParserPath $parserPath
+                # A NuGet PR can change the XML before the writer updates .tools.
+                & .contrib/src/CSVCleaner/tests/Wago.Build.Tests.ps1 -ParserPath $parserPath `
+                  -UseParserXml:($env:NUGET_PR -eq 'true')
               }
             }
           }
@@ -173,6 +233,18 @@ jobs:
             -CleanerPath $cleanerPath -ParserDirectory $parserDirectory
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
+      - name: Upload tested Parser and dependencies
+        if: env.NUGET_PR == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: nuget-parser-${{ matrix.backend }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/parser/${{ matrix.backend }}
+          if-no-files-found: error
+          retention-days: 7
+
+  # Build the other tools in separate directories. The NuGet workflow takes
+  # Database and the harvesters from MiniJson and the remaining tools from
+  # SystemTextJson. The NewtonsoftJson builds are available for inspection.
   build-csharp-tools:
     name: ${{ matrix.backend == 'SystemTextJson' && 'Build remaining C# tools' || format('Build remaining C# tools ({0})', matrix.backend) }}
     runs-on: windows-latest
@@ -196,6 +268,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
+          ref: ${{ env.NUGET_PR == 'true' && github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
 
       - name: Set up stable .NET 10 SDK
@@ -261,6 +334,14 @@ jobs:
                 throw "Could not read the Visual Studio MSBuild version: '$msbuildVersion'."
               }
             }
+            # /_/AllTheThings is an arbitrary path embedded in compiler output.
+            # No directory is created. Without these settings, the runner path
+            # or commit ID alone could make identical builds look different.
+            $stableBuild = @(
+              "-p:PathMap=$workspaceRoot=/_/AllTheThings",
+              '-p:EnableSourceControlManagerQueries=false',
+              '-p:IncludeSourceRevisionInInformationalVersion=false'
+            )
             foreach ($project in $projects) {
               $name = [System.IO.Path]::GetFileNameWithoutExtension($project)
               $safeName = [regex]::Replace($name, '[^A-Za-z0-9_-]', '_')
@@ -286,11 +367,12 @@ jobs:
                 }
                 Write-Host "ATT Sync Tool uses Visual Studio MSBuild $msbuildVersion and .NET SDK $resolvedSdkVersion"
                 $msbuildOutputPath = $outputPath.Replace('\', '/') + '/'
-                & $msbuild.Source $projectPath /restore /t:Build /p:Configuration=Release /p:Platform=x64 "/p:OutputPath=$msbuildOutputPath" /nologo /verbosity:minimal
+                & $msbuild.Source $projectPath /restore /t:Build /p:Configuration=Release /p:Platform=x64 "/p:OutputPath=$msbuildOutputPath" @stableBuild /nologo /verbosity:minimal
                 $results[$project] = $LASTEXITCODE
               }
               else {
-                & dotnet build $projectPath --configuration Release -p:Platform=x64 "-p:AttJsonBackend=$env:ATT_JSON_BACKEND" --output $outputPath --nologo
+                & dotnet build $projectPath --configuration Release -p:Platform=x64 "-p:AttJsonBackend=$env:ATT_JSON_BACKEND" `
+                  @stableBuild --output $outputPath --nologo
                 $results[$project] = $LASTEXITCODE
               }
             }
@@ -370,3 +452,14 @@ jobs:
           if ($failedTools.Count) {
             throw "MiniJSON notice checks failed for $($failedTools -join ', ')."
           }
+
+      # Keep both upload names and the project subdirectories in sync with
+      # release_files() and collect_changes() in .github/scripts/nuget_binaries.py.
+      - name: Upload tool builds for this JSON backend
+        if: env.NUGET_PR == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: nuget-tools-${{ matrix.backend }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/csharp-projects/${{ matrix.backend }}
+          if-no-files-found: error
+          retention-days: 7

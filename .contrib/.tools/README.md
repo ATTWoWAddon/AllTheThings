@@ -1,5 +1,53 @@
 # Contributor Tools
 
+## Review NuGet and binary updates
+
+[Dependabot](../../.github/dependabot.yml) checks for minor and patch updates
+daily and groups them in one PR. Major upgrades require a separate review.
+[Directory.Packages.props](../Directory.Packages.props) pins the versions.
+Keep [ToolPackages.csproj](../ToolPackages.csproj) in sync when adding or
+removing packages. This restore-only project lets Dependabot see both optional
+JSON backends in one dependency graph.
+
+1. [Build Tools](../../.github/workflows/BuildTools.yml) builds and tests the
+   PR head on Windows x64 with read-only repository access. Its artifacts
+   include the alternative JSON builds for inspection.
+2. [Update NuGet binaries](../../.github/workflows/UpdateNuGetBinaries.yml)
+   uses the default branch's [deployment map](../../.github/scripts/nuget_binaries.py)
+   and needs `contents: write` on the Dependabot branch. It commits changed
+   default outputs to the same PR only after the build succeeds. It skips
+   manually edited PRs and never merges.
+3. Check the workflow results and deployed files before merging manually.
+   If GitHub requests approval for [checks on the generated commit](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow),
+   select **Approve workflows to run**. If artifacts expired or only part of
+   the matrix ran, rerun all Build Tools jobs. If tool sources, shared build
+   settings, or deployed files changed on `master`, request a Dependabot
+   rebase. The generated commit includes
+   [`[dependabot skip]`](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security/manage-dependabot-prs)
+   so Dependabot can replace it and trigger a fresh build.
+
+The writer compares each default output with the file already in Git, so
+an SDK change can also refresh a launcher. The writer rechecks the PR and
+its base even if an optional JSON update produces no binary changes.
+
+The default .NET Framework tools use MiniJSON and the .NET 10 tools use
+the installed runtime for JSON. Optional JSON assemblies stay in the build
+artifacts. The writer checks runtime dependencies by deployment directory.
+For example, a copy of `NLua.dll` in `.tools` covers Parser and Database.
+A harvester that starts using it needs its own entry in the deployment map.
+
+Parser and CSVCleaner share the `netstandard2.0` assemblies for CsvHelper and
+Microsoft.Bcl.AsyncInterfaces. The writer takes both DLLs, their XML files,
+and the .NET Framework dependencies from the MiniJSON Parser build. On a
+Dependabot NuGet PR, the CSVCleaner build and publish checks compare the XML
+with that Parser build. Other builds compare it with the files in `.tools`.
+
+Run the offline checks from the root of a Git checkout with Python 3.10 or newer.
+
+```sh
+python3 -m unittest discover -s .github/scripts -p test_nuget_binaries.py -v -b
+```
+
 ## Normalize Lua localization tables
 
 [`Lua/normalize.js`](Lua/normalize.js) normalizes localization tables in a Lua data file. It is intended for contributors who edit `text`, `description`, or `lore` tables in the parser data.
