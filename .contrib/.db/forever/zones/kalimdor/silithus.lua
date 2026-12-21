@@ -109,6 +109,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, MAP.SILITHUS },
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Abyssal Crest
 						cost = {{ "i", 20513, 1 }},	-- Abyssal Crest
@@ -128,6 +129,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 48.6, 37.8, MAP.SILITHUS },
 				repeatable = true,
 				lvl = 60,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/3 Abyssal Crest
 						cost = {{ "i", 20513, 3 }},	-- 3x Abyssal Crest
@@ -148,6 +150,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/3 Abyssal Scepter
 						cost = {{ "i", 20515, 3 }},	-- 3x Abyssal Scepter
@@ -168,6 +171,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/3 Abyssal Signet
 						cost = {{ "i", 20514, 3 }},	-- 3x Abyssal Signet
@@ -357,6 +361,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				isBreadcrumb = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 			q(8737, {	-- Azure Templar
 				qs = 21245,	-- Tactical Task Briefing I (QS!)
@@ -446,6 +451,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				isBreadcrumb = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 			q(8351, {	-- Bor Wishes to Speak
 				sourceQuest = 8341,	-- Lords of the Council
@@ -453,6 +459,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 			q(8308, {	-- Brann Bronzebeard's Lost Letter
 				qss = {
@@ -670,6 +677,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Large Brilliant Shard
 						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
@@ -840,6 +848,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
 				isBreadcrumb = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 			q(8541, {	-- Grinding Stones for the Guard (A)
 				qs = 20940,	-- Logistics Task Briefing III (A) (QS!)
@@ -986,6 +995,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/5 Large Brilliant Shard
 						cost = {{ "i", 14344, 5 }},	-- 5x Large Brilliant Shard
@@ -1002,6 +1012,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Large Brilliant Shard
 						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
@@ -1071,6 +1082,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 48.6, 37.8, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Abyssal Scepter
 						cost = {{ "i", 20515, 1 }},	-- Abyssal Scepter
@@ -1202,6 +1214,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 48.6, 37.8, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/1 Abyssal Signet
 						cost = {{ "i", 20514, 1 }},	-- Abyssal Signet
@@ -1663,6 +1676,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, REVERED },
 				repeatable = true,
 				lvl = 54,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 				groups = {
 					objective(1, {	-- 0/3 Abyssal Signet
 						cost = {{ "i", 20514, 3 }},	-- 3x Abyssal Signet
