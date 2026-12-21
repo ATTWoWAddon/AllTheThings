@@ -1507,7 +1507,7 @@ localize(L.HEADER_NAMES, {
 	[-87] = "Coffre final",
 	[-103] = "Pré-Lancement de l’Extension",
 	[-224] = "Forgé par le tonnerre",
-	[-228] = "De guerre",
+	[-228] = "Forgé par la guerre",
 	[-247] = select(2,GetAchievementInfo(2091))..": Saison 1",
 	[-248] = select(2,GetAchievementInfo(418))..": Saison 2",
 	[-249] = select(2,GetAchievementInfo(419))..": Saison 3",

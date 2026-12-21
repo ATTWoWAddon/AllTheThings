@@ -3596,6 +3596,7 @@ localize(ObjectNames, {
 	[205076] = "Entzauberte Tikimaske",
 	[205089] = "Dolchdistelsamen",
 	[205092] = "Entstehendes Elementium",
+	[205097] = "Kasten des Sklavenmeisters",
 	[205098] = "Kugelfessel",
 	[205099] = "Wildes Verdammniskraut",
 	[205134] = "Logbuch des Schmiedemeisters",

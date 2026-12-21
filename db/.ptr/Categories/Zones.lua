@@ -24403,7 +24403,7 @@ s(68863,121761,{b=1,f=7,loc=43,r=2}),
 crit(31393,{achID=10790,id=1}),
 crit(106572,{achID=42596,awp=110205,e=447,id=1,rwp=110207,u=2})}}),
 q(1700,{c={1},coords={
-[84]={{64.6,37.2}}},isBreadcrumb=1,nextQuests={1705},qgs={5413},qis={6926},r=2,rwp=40003,sourceQuests={1701},u=2}),
+[84]={{64.6,37.2}}},isBreadcrumb=1,nextQuests={1705},qgs={5413},qis={6926},races={1},rwp=40003,sourceQuests={1701},u=2}),
 q(1706,{c={1},coords={
 [84]={{59.7,33.8}}},qgs={1416},r=2,rwp=40003,sourceQuests={1705},u=2,g={
 s(2659,6971,{b=1,f=7,loc=40,u=2})}}),
@@ -43132,11 +43132,11 @@ q(27087,{awp=40003,coords={
 q(5142,{altQuests={5601},coords={
 [22]={{49.2,78.4}}},maps={23},qgs={10927},rwp=40003,u=2}),
 q(5059,{coords={
-[22]={{48.2,49.6}}},providers={{"o",175925}},qis={12738},qss={12738},repeatable=1,rwp=40003,u=2,g={
+[22]={{48.2,49.6}}},providers={{"o",175925}},qss={12738},repeatable=1,rwp=40003,u=2,g={
 i(12739,{b=1,coords={
 [22]={{48.2,49.6}}},crs={10836},u=2})}}),
 q(5060,{coords={
-[22]={{47.4,49.7}}},providers={{"o",175924}},qis={12739},qss={12739},rwp=40003,u=2,g={
+[22]={{47.4,49.7}}},providers={{"o",175924}},qss={12739},rwp=40003,u=2,g={
 s(4888,13474,{b=1,f=31,u=2}),
 i(13475,{b=1,f=52,u=2})}}),
 q(26936,{awp=40003,coords={
@@ -56808,7 +56808,10 @@ s(22900,47658,{b=1,f=27,lvl=30}),
 s(19221,40019,{f=27,lvl=27}),
 s(19223,40021,{f=27,lvl=27}),
 s(19222,40020,{f=27,lvl=27}),
-s(19220,40018,{f=27,lvl=27})}})}),
+s(19220,40018,{f=27,lvl=27})}}),
+n(29261,{coords={
+[125]={{44.8,57.8}}},g={
+i(44435,{b=1,f=55,spellID=60535})}})}),
 o(208317,{awp=40001,coords={
 [125]={{48.7,39.6},{59.2,27.4}}},r=1,skipFill=1,sym={{"select","questID",49851,29390,29388,36499,29612,29611,43926,28790,29157,49817,49852,28572,28493,28496,28580,28711,39198,28671,28667,27722,28548,39203,49543,28554,28577,28542,28510,49545,39206,28560,49546,28571,49533,49537,49538,49540,49541,27721,49549,39196,39201,28494,28688,28705,28581,49532,49535,28527,28568,28549,49548,49536,28532,28677,49547,28509,39182,28704,28574,28504,49542,28717,28557,28526,49539,27718,28575,28545,39180,49534}}})}}),
 m(114,{icon=236722,lore="Borean Tundra is one of the two initial zones players are expected to quest in when first reaching Northrend. It is located in western Northrend with the frigid island of Coldarra off the coast. Borean Tundra is mostly ice, punctuated by grasslands. It is occupied by many factions: the Alliance (based in Valiance Keep), the Horde (based in Warsong Hold), D.E.H.T.A protesting the slaughter of animals, the peaceful Tuskarr driven away from their coastal lands, nerubians and Prince Valanar to the North, the Kirin Tor assisting the dragonflights in Coldarra, and the mysterious taunka, an ancient branch of the Tauren.",petBattleLvl=20,lvl=10,g={
@@ -59945,7 +59948,7 @@ q(11990,{coords={
 o(188351),
 o(188600)}}),
 q(12068,{coords={
-[116]={{44.9,28.3}}},lvl=15,qgs={26701},qis={36757},sourceQuests={12802},g={
+[116]={{44.9,28.3}}},cost={{"i",36758,5}},lvl=15,qgs={26701},qis={36757},sourceQuests={12802},g={
 s(18571,39022,{b=1,f=5,loc=40}),
 s(18599,39051,{b=1,f=6,loc=47}),
 s(18635,39089,{b=1,f=7,loc=46}),
@@ -60099,7 +60102,7 @@ i(36743,{description="Only used for a given quest, can otherwise be vendored."})
 i(35799,{description="Only used for a given quest, can otherwise be vendored."}),
 r(54979,{b=1,coords={
 [116]={{68.4,16}}},crs={26270},itemID=41123,requireSkill=164,skillID=2475}),
-i(36758,{description="Only used for a given quest, can otherwise be vendored."}),
+i(36758,{crs={26795,26797}}),
 r(64051,{b=1,crs={26679,26708,27546,27676},itemID=46108,requireSkill=773,skillID=2512}),
 i(35836,{description="Only used for a given quest, can otherwise be vendored."})}),
 h(-43,{awp=50004,pb=1,g={
@@ -90368,31 +90371,7 @@ s(81297,139904,{b=1,f=4,loc=44}),
 s(81351,139958,{b=1,f=5,loc=41}),
 s(81321,139928,{b=1,f=4,loc=41}),
 s(81386,139996,{b=1,f=7,loc=44})}}),
-q(45177,{lvl=45,maps={764,765,766,767,768,769,770,771,772},qgs={113857},sourceQuests={45176}})}}),
-ah(135479,{awp=70205,type="i",g={
-o(247797,{maps={627,628,629},g={
-i(134859,{b=1})}}),
-q(41368,{description="To get this quest, you must find a small envelope near a mailbox in Broken Isles Dalaran. It can spawn in multiple places and has a long respawn timer. If you don't want to wait, you can try to find Lost Mail for sale on the Auction House.",lvl=80,providers={{"o",247797}},qis={134859},qss={134859}}),
-q(41411,{description="If you don't want to camp out to start the questline, you can try to find Lost Mail for sale on the Auction House. (Players who complete the questline will get a piece of mail that can be traded or sold.)",lvl=10,qis={135479},qss={135479}}),
-q(46278,{coords={
-[627]={{33,31.7}}},description="After turning in the Lost Mail to Madam Goya in the Underbelly, you'll receive a letter from the Postmaster instructing you to report for duty!  Use the Mail Tube at the coordinates provided to head down to the mail room.",lvl=10,qgs={103976},sourceQuests={41368,41411}}),
-q(41397,{coords={
-[627]={{38.6,40.8}}},lvl=10,qgs={103976},sourceQuests={46278}}),
-q(41367,{coords={
-[627]={{38.6,40.8}}},crs={132999},lvl=10,maps={701},qgs={103976},qis={134857},sourceQuests={41397}}),
-q(41394,{coords={
-[69]={{68.6,73.1}}},lvl=10,qgs={52562},qis={135463,135464},sourceQuests={41367}}),
-q(41395,{coords={
-[69]={{68.6,73.1}}},lvl=10,qgs={52562},sourceQuests={41394}}),
-q(50247,{awp=70305,description="After you finish performing menial tasks for Johnny Awesome, you'll receive another letter from the Postmaster requesting your presence in the mail room.",lvl=10,qgs={103976},sourceQuests={41395},g={
-ach(12416)}}),
-ach(12431,{awp=70305,description="Once you've done the last quest, you can speak to the Postmaster again to offer more assistance sorting letters.",providers={{"s",261703}},sourceQuests={50247},g={
-p(2158,{b=1,itemID=156721,npcID=132366,spellID=260887}),
-i(156836,{b=1,g={
-toy(156833,{b=1}),
-i(135479)}})}}),
-ach(12439,{awp=70305,description="Once you've done the last quest, you can speak to the Postmaster again to offer more assistance sorting letters.",providers={{"s",261855}},sourceQuests={50247},g={
-title(372)}})}})}),
+q(45177,{lvl=45,maps={764,765,766,767,768,769,770,771,772},qgs={113857},sourceQuests={45176}})}})}),
 h(-62,{
 i(116415,{b=2,rwp=100205,u=2}),
 cu(1220),
@@ -90886,6 +90865,51 @@ r(1260774,{learnedAt=85,requireSkill=197,skillID=2534}),
 r(1313524,{awp=120105,learnedAt=90,requireSkill=197,skillID=2534}),
 r(1260769,{learnedAt=80,requireSkill=197,skillID=2534})}})}})})}),
 h(-45,{
+ah(64237,{awp=90105,displayID=100676,modelScale=1.5,type="q",g={
+q(64167,{coords={
+[627]={{58.5,39.2}}},qgs={96479},g={
+i(187128,{spellID=356054})}}),
+q(64196,{coords={
+[627]={{58.5,39.2}}},qgs={96479},sourceQuests={64167},g={
+i(186695,{spellID=354656})}}),
+q(64203,{coords={
+[790]={{73.2,75}}},qgs={179566},sourceQuests={64196},g={
+o(369137,{
+i(186730),
+i(187004),
+i(187002),
+i(186733),
+i(187003),
+i(187001),
+i(187005)})}}),
+q(64215,{coords={
+[790]={{73.2,75}}},qgs={179566},sourceQuests={64203},g={
+i(186772,{spellID=354851})}}),
+q(64237,{coords={
+[790]={{73.2,75}}},qgs={179566},sourceQuests={64215},g={
+p(3107,{b=1,itemID=186553,npcID=179140,spellID=353460})}})}}),
+ah(135479,{awp=70205,type="i",g={
+q(41368,{description="To get this quest, you must find a small envelope near a mailbox in Broken Isles Dalaran. It can spawn in multiple places and has a long respawn timer. If you don't want to wait, you can try to find Lost Mail for sale on the Auction House.",lvl=80,qss={134859}}),
+q(41411,{description="If you don't want to camp out to start the questline, you can try to find Lost Mail for sale on the Auction House. (Players who complete the questline will get a piece of mail that can be traded or sold.)",lvl=10,qss={135479}}),
+q(46278,{coords={
+[627]={{33,31.7}}},description="After turning in the Lost Mail to Madam Goya in the Underbelly, you'll receive a letter from the Postmaster instructing you to report for duty!  Use the Mail Tube at the coordinates provided to head down to the mail room.",lvl=10,qgs={103976},sourceQuests={41368,41411}}),
+q(41397,{coords={
+[627]={{38.6,40.8}}},lvl=10,qgs={103976},sourceQuests={46278}}),
+q(41367,{coords={
+[627]={{38.6,40.8}}},crs={132999},lvl=10,maps={701},qgs={103976},qis={134857},sourceQuests={41397}}),
+q(41394,{coords={
+[69]={{68.6,73.1}}},lvl=10,qgs={52562},qis={135463,135464},sourceQuests={41367}}),
+q(41395,{coords={
+[69]={{68.6,73.1}}},lvl=10,qgs={52562},sourceQuests={41394}}),
+q(50247,{awp=70305,description="After you finish performing menial tasks for Johnny Awesome, you'll receive another letter from the Postmaster requesting your presence in the mail room.",lvl=10,qgs={103976},sourceQuests={41395},g={
+ach(12416)}}),
+ach(12431,{awp=70305,description="Once you've done the last quest, you can speak to the Postmaster again to offer more assistance sorting letters.",providers={{"s",261703}},sourceQuests={50247},g={
+p(2158,{b=1,itemID=156721,npcID=132366,spellID=260887}),
+i(156836,{b=1,g={
+toy(156833,{b=1}),
+i(135479)}})}}),
+ach(12439,{awp=70305,description="Once you've done the last quest, you can speak to the Postmaster again to offer more assistance sorting letters.",providers={{"s",261855}},sourceQuests={50247},g={
+title(372)}})}}),
 q(44720,{coords={
 [627]={{73.8,41.6}},
 [646]={{44.6,64.1}}},lvl=45,qgs={114946,119531}}),
@@ -91156,7 +91180,7 @@ q(47047,{c={3},coords={
 [627]={{23,40.6},{29,49.6}}},lvl=45,qgs={105081,115467},sourceQuests={44821,47032}}),
 q(45916,{c={1,4,6,7,8,11},coords={
 [629]={{52.7,59.2}}},lvl=45,qgs={116714},sourceQuests={46327}}),
-q(49474,{awp=70305,isBreadcrumb=1,lvl=45,nextQuests={49472},qis={154880},qss={154880},rwp=80001,u=2}),
+q(49474,{awp=70305,isBreadcrumb=1,lvl=45,nextQuests={49472},qss={154880},rwp=80001,u=2}),
 q(42970,{coords={
 [41]={{30.7,49}},
 [42]={{41.2,74.8}}},lvl=10,qgs={113655},sourceQuests={40717,40718}}),
@@ -91233,30 +91257,7 @@ q(47019,{c={10},coords={
 [627]={{28.5,48.9}}},lvl=45,qgs={90418,115465},sourceQuests={44821,47031}}),
 q(45908,{awp=70200,coords={
 [627]={{23,40.6}}},lvl=45,qgs={105081},rwp=80001,sourceQuests={45570},u=2,g={
-crit(35641,{achID=11611,id=5,u=2})}}),
-ah(64237,{awp=90105,displayID=100676,modelScale=1.5,type="q",g={
-q(64167,{coords={
-[627]={{58.5,39.2}}},qgs={96479},g={
-i(187128,{spellID=356054})}}),
-q(64196,{coords={
-[627]={{58.5,39.2}}},qgs={96479},sourceQuests={64167},g={
-i(186695,{spellID=354656})}}),
-q(64203,{coords={
-[790]={{73.2,75}}},qgs={179566},sourceQuests={64196},g={
-o(369137,{
-i(186730),
-i(187004),
-i(187002),
-i(186733),
-i(187003),
-i(187001),
-i(187005)})}}),
-q(64215,{coords={
-[790]={{73.2,75}}},qgs={179566},sourceQuests={64203},g={
-i(186772,{spellID=354851})}}),
-q(64237,{coords={
-[790]={{73.2,75}}},qgs={179566},sourceQuests={64215},g={
-p(3107,{b=1,itemID=186553,npcID=179140,spellID=353460})}})}})}),
+crit(35641,{achID=11611,id=5,u=2})}})}),
 h(-55,{sharedDescription="Can be made hostile by Demon Hunters using 'Spectral Sight' or Paladins wielding 'Truthguard' allowing anyone to get credit.",g={
 hqt(42763,{an="n:108628",coords={
 [627]={{50.6,59.4},{55.4,54.2},{60.8,44.6}}},crs={108628}}),
@@ -91379,6 +91380,9 @@ o(248854,{c={4},coords={
 o(269037,{coords={
 [627]={{37.9,29},{41.1,54.3},{42.9,43.2},{44,17.4},{46.5,53.5},{47.6,28.9},{49,70.3},{52,61.8},{54.2,40.5},{54.9,52.5}}},description="Used to move Dog from your Garrison into Dalaran.",g={
 i(147420,{spellID=243631})}}),
+o(247797,{awp=70205,coords={
+[627]={{38.6,48.6}}},maps={628,629},g={
+i(134859,{b=1})}}),
 o(244965,{coords={
 [627]={{45.1,46.9}}},description="Item spawns shortly after midnight on Saturday and stays up for 2 hours (during the Saturday to Sunday transition). To find this chest you go to the upper level of the |cFFFFD700Photonic Playground|r, which is connected to the toy shop (you will know it's the right area if you see |cFFFFD700Shandy Glossgleam|r there with his pool). You will either want to fly past |cFFFFD700Shandy Glossgleam|r or go up the stairs to reach the area. Once you walk in you will see the chest in between a white chair and a brown chair.",icon=1001980,g={
 toy(129055,{b=1})}}),
@@ -92031,6 +92035,9 @@ n(120687,{coords={
 [627]={{59.6,25.2}}},r=1}),
 n(97012,{coords={
 [627]={{48.6,73.8}}},sym={{"sub","common_vendor",28994}}}),
+n(97213,{coords={
+[627]={{44.5,58.3}}},g={
+i(44435,{b=1,f=55,spellID=60535})}}),
 n(107109,{coords={
 [627]={{48.8,13.5}}},g={
 mnt(227956,{cost={{"c",1275,150}},itemID=141713,lvl=10}),
@@ -103973,7 +103980,7 @@ fp(1992,{coords={
 fp(1993,{coords={
 [885]={{70.6,25.4}}},crs={125409}})}),
 h(-45,{
-q(49007,{crs={127943},description="Collect |cFFFFFFFFSmashed Portal Generator|r, |cFFFFFFFFConductive Sheath|r, |cFFFFFFFFArc Circuit|r and |cFFFFFFFFPower Cell|r from the elite Demons on the Terminus docks and ship, and combine them to create |cFFFFFFFFVishax's Portal Generator|r.\n\nOnce you create the item you will get a follow-up Quest to power up the portal to the rare.",lvl=45,qis={152965},qss={152965}}),
+q(49007,{crs={127943},description="Collect |cFFFFFFFFSmashed Portal Generator|r, |cFFFFFFFFConductive Sheath|r, |cFFFFFFFFArc Circuit|r and |cFFFFFFFFPower Cell|r from the elite Demons on the Terminus docks and ship, and combine them to create |cFFFFFFFFVishax's Portal Generator|r.\n\nOnce you create the item you will get a follow-up Quest to power up the portal to the rare.",lvl=45,qss={152965}}),
 q(48605,{coords={
 [831]={{39.1,19.8}},
 [883]={{47.4,19.7}},
@@ -121473,7 +121480,7 @@ q(55248,{coords={
 q(47418,{coords={
 [862]={{66.8,42.6}}},lvl=10,qgs={122129},qis={147897},r=1,sourceQuests={51990,51998}}),
 q(50466,{coords={
-[862]={{67.5,17.7}}},lvl=10,qgs={123005},sourceQuests={49768},g={
+[862]={{67.5,17.7}}},isBreadcrumb=1,lvl=10,nextQuests={47586},qgs={123005},sourceQuests={49768},g={
 s(94459,158447,{b=1,f=5,loc=43,r=1}),
 s(94435,158423,{b=1,f=5,loc=44,r=1}),
 s(94457,158445,{b=1,f=7,loc=43,r=1}),
@@ -140286,13 +140293,13 @@ q(71026,{coords={
 [2112]={{43.4,42.5}}},isWeekly=1,lvl=70,pvp=1,qgs={196191},r=2}),
 q(71025,{coords={
 [2112]={{43.4,42.5}}},isWeekly=1,lvl=70,pvp=1,qgs={196191},r=1}),
-q(75622,{awp=100100,lvl=10,pvp=1,qis={205187},qss={205187},rwp=100200,u=2,g={
+q(75622,{awp=100100,lvl=10,pvp=1,qss={205187},rwp=100200,u=2,g={
 i(204186,{b=1,pvp=1,u=2}),
 i(204187,{b=1,pvp=1,u=2})}}),
-q(77681,{awp=100200,lvl=10,pvp=1,qis={208571},qss={208571},rwp=100206,u=2,g={
+q(77681,{awp=100200,lvl=10,pvp=1,qss={208571},rwp=100206,u=2,g={
 i(212537,{b=1,pvp=1,u=2}),
 i(212538,{b=1,pvp=1,u=2})}}),
-q(79074,{awp=100206,lvl=10,pvp=1,qis={211690},qss={211690},rwp=110002,u=2,g={
+q(79074,{awp=100206,lvl=10,pvp=1,qss={211690},rwp=110002,u=2,g={
 i(211685,{b=1,pvp=1,u=2}),
 i(211686,{b=1,pvp=1,u=2})}}),
 q(72169,{coords={
@@ -152981,7 +152988,7 @@ i(198979,{b=1}),
 o(379148,{coords={
 [2022]={{61.9,72.3}}}})}}),
 q(70268,{coords={
-[2022]={{23,60}}},description="To obtain this quest, you must enter the vault located at 27, 61. Once inside, head down the stairs and take a left, and then another left into the room. This room will have a bookshelf on it with the item to start this quest.",lvl=10,qis={198661},qss={198661},sourceQuests={70134},g={
+[2022]={{23,60}}},description="To obtain this quest, you must enter the vault located at 27, 61. Once inside, head down the stairs and take a left, and then another left into the room. This room will have a bookshelf on it with the item to start this quest.",lvl=10,qss={198661},sourceQuests={70134},g={
 crit(55245,{achID=16406,id=4})}})}}),
 ah(16409,{type="a",g={
 q(66196,{coords={
@@ -157635,11 +157642,11 @@ r(454397,{learnedAt=35,requireSkill=197,skillID=2883}),
 r(446929,{learnedAt=15,requireSkill=197,skillID=2883})})}})})}),
 h(-303,{pvp=1,g={
 h(-45,{pvp=1,g={
-q(83489,{lvl=80,pvp=1,qis={225772},qss={225772},rwp=110100,u=2,g={
+q(83489,{lvl=80,pvp=1,qss={225772},rwp=110100,u=2,g={
 i(210233,{b=1,pvp=1,u=2})}}),
-q(84925,{awp=110100,lvl=80,pvp=1,qis={229401},qss={229401},rwp=110200,u=2,g={
+q(84925,{awp=110100,lvl=80,pvp=1,qss={229401},rwp=110200,u=2,g={
 i(229390,{b=1,pvp=1,u=2})}}),
-q(85229,{awp=110200,lvl=80,pvp=1,qis={230284},qss={230284},rwp=120001,u=2,g={
+q(85229,{awp=110200,lvl=80,pvp=1,qss={230284},rwp=120001,u=2,g={
 i(230287,{b=1,pvp=1,u=2})}}),
 q(83711,{coords={
 [2339]={{55,76.1}}},lvl=80,pvp=1,qgs={219222},rwp=110002,u=2}),
@@ -166654,7 +166661,7 @@ i(239495),
 i(239501),
 i(239500),
 i(239484)}}),
-q(90127,{crs={241956},isWeekly=1,lvl=80,qis={239314},qss={239314},g={
+q(90127,{crs={241956},isWeekly=1,lvl=80,qss={239314},g={
 crit(104424,{achID=41978,id=1}),
 crit(104424,{achID=41979,id=1}),
 crit(104424,{achID=41980,id=1})}})}}),
@@ -166677,7 +166684,7 @@ o(517000),
 o(517405),
 o(517407),
 o(517410)}}),
-q(90126,{crs={238540},isWeekly=1,lvl=80,qis={236967},qss={236967},g={
+q(90126,{crs={238540},isWeekly=1,lvl=80,qss={236967},g={
 crit(104425,{achID=41978,id=2}),
 crit(104425,{achID=41979,id=2}),
 crit(104425,{achID=41980,id=2})}})}}),
@@ -166703,7 +166710,7 @@ q(87358,{coords={
 [2371]={{53.9,26.9}}},description="This quest is available during 'Warrant: Hollowbane'.",isDaily=1,lvl=80,qgs={238181},repeatable=1,g={
 i(236679,{spellID=1220638}),
 i(236688)}}),
-q(90123,{crs={238536},isWeekly=1,lvl=80,qis={236957},qss={236957},g={
+q(90123,{crs={238536},isWeekly=1,lvl=80,qss={236957},g={
 crit(104428,{achID=41978,id=5}),
 crit(104428,{achID=41979,id=5}),
 crit(104428,{achID=41980,id=5})}})}}),
@@ -166728,7 +166735,7 @@ n(238050,{coords={
 [2371]={{52,48}}}}),
 n(241863,{coords={
 [2371]={{52,48}}}})}}),
-q(90125,{crs={241920},isWeekly=1,lvl=80,qis={239276},qss={239276},g={
+q(90125,{crs={241920},isWeekly=1,lvl=80,qss={239276},g={
 crit(104426,{achID=41978,id=3}),
 crit(104426,{achID=41979,id=3}),
 crit(104426,{achID=41980,id=3})}})}}),
@@ -166748,7 +166755,7 @@ i(235913)}}),
 q(87298,{coords={
 [2371]={{49.4,54.3}}},crs={238028,238085},description="This quest is available during 'Warrant: Shatterpulse'.",isDaily=1,lvl=80,qgs={238069},qis={235918},repeatable=1,g={
 i(235982)}}),
-q(90124,{crs={238135},isWeekly=1,lvl=80,qis={236353},qss={236353},g={
+q(90124,{crs={238135},isWeekly=1,lvl=80,qss={236353},g={
 crit(104427,{achID=41978,id=4}),
 crit(104427,{achID=41979,id=4}),
 crit(104427,{achID=41980,id=4})}})}}),
@@ -166769,7 +166776,7 @@ i(236762)}}),
 q(87380,{coords={
 [2472]={{52.4,57.8}}},crs={238478,238479},description="This quest is available during 'Warrant: Xy'vox the Twisted'.",isDaily=1,lvl=80,qgs={238474},qis={236859},repeatable=1,g={
 i(236858)}}),
-q(90122,{crs={238384},isWeekly=1,lvl=80,qis={236753},qss={236753},g={
+q(90122,{crs={238384},isWeekly=1,lvl=80,qss={236753},g={
 crit(104429,{achID=41978,id=6}),
 crit(104429,{achID=41979,id=6}),
 crit(104429,{achID=41980,id=6})}})}})}}),
@@ -169477,7 +169484,7 @@ q(82946,{coords={
 [2214]={{43.5,35.3}}},isDaily=1,lvl=80,qgs={216164},sourceQuests={79573,80082},sqreq=1,g={
 i(227792,{b=1,f=55})}}),
 q(79343,{coords={
-[2214]={{43.5,35.3}}},description="Strange Lump of Wax is a somewhat rare drop from the continent of Khaz Algar",lvl=73,qis={228228},qss={228228},sourceQuests={79573,80082},sqreq=1}),
+[2214]={{43.5,35.3}}},description="Strange Lump of Wax is a somewhat rare drop from the continent of Khaz Algar",lvl=73,qss={228228},sourceQuests={79573,80082},sqreq=1}),
 q(79683,{coords={
 [2214]={{42.9,33.3}}},lvl=73,qgs={213152,222803},sourceQuests={79573,80082},sqreq=1,g={
 p(4570,{b=1,itemID=223625,npcID=223351,spellID=449511})}}),
@@ -174493,7 +174500,7 @@ i(251691),
 i(251665)}})})}),
 h(-303,{pvp=1,g={
 h(-45,{pvp=1,g={
-q(93171,{lvl=90,pvp=1,qis={257194},qss={257194},rwp=120100,u=2,g={
+q(93171,{lvl=90,pvp=1,qss={257194},rwp=120100,u=2,g={
 i(256608,{b=1,u=2})}}),
 q(96801,{awp=120100,pvp=1,qis={257194},qss={275634},rwp=120200,u=2}),
 q(93899,{lvl=90,pvp=1}),
@@ -179051,7 +179058,7 @@ de(15062,{itemID=263231,spellID=1270132}),
 i(250352,{b=1,f=113,lvl=10}),
 crit(112483,{achID=62273,id=1})}}),
 q(94957,{coords={
-[2393]={{45.5,70.4}}},lvl=90,qgs={240523}}),
+[2393]={{45.5,70.4}}},isBreadcrumb=1,lvl=90,qgs={240523}}),
 h(-14,{
 q(89441,{coords={
 [2432]={{39.8,57.4}}},description="Becomes available after accepting 'The Hour of Need' (86805).",lc={1,"questID",86852},sourceQuests={86770,86780,89271},g={
@@ -179223,7 +179230,7 @@ q(97669,{coords={
 [2509]={{41.7,53.6},{42.7,12.5},{47.5,38.5},{52.5,53.9},{53.5,18.5}}},providers={{"o",671498}},qis={278536,280004},qss={278536},g={
 sp(1305107)}}),
 q(97661,{coords={
-[2638]={{36.26,23.7}}},crs={263253},qis={278517,280005},qss={278517},g={
+[2638]={{36.26,23.7}}},crs={263253},qis={280005},qss={278517},g={
 sp(1305071)}}),
 q(97668,{coords={
 [2613]={{68.6,15.66}}},providers={{"o",649651}},qis={278534,280003},qss={278534},g={
@@ -181933,7 +181940,7 @@ fp(3119,{coords={
 crit(111134,{achID=61859,id=18})}})}),
 h(-45,{
 q(89388,{coords={
-[2393]={{45.5,70.4}}},lvl=80,qgs={240523}}),
+[2393]={{45.5,70.4}}},isBreadcrumb=1,lvl=80,nextQuests={86543},qgs={240523}}),
 ah(41806,{type="a",g={
 ah(41806.01,{type="crit",g={
 q(91084,{coords={
@@ -181957,7 +181964,7 @@ q(92061,{coords={
 n(250580,{coords={
 [2393]={{38.6,47}}}})}}),
 q(86543,{coords={
-[2393]={{45.3,70.2}}},lvl=88,qgs={235386},sourceQuests={92061},g={
+[2393]={{45.3,70.2}}},lvl=88,qgs={235386},sourceQuests={89388,92061},sqreq=1,g={
 n(235395,{coords={
 [2424]={{62,14.6}}}})}}),
 q(86549,{coords={
@@ -183387,7 +183394,7 @@ cu(3373)}),
 h(-45,{
 q(96388,{coords={
 [2437]={{68.2,20.2}}},qgs={240195}}),
-q(94840,{lvl=83,qis={265749},qss={265749}}),
+q(94840,{lvl=83,qss={265749}}),
 h(-14,{
 q(92447,{coords={
 [2437]={{68.2,19.9}}},repeatable=1})})}),
@@ -184527,8 +184534,8 @@ n(265019,{coords={
 [2437]={{54.4,22}}}})}})}}),
 q(93792,{coords={
 [2437]={{43.1,69.2}}},lvl=83,qgs={256510},sourceQuests={91062}}),
-q(94839,{lvl=83,qis={263938},qss={263938}}),
-q(94910,{lvl=83,qis={266440},qss={266440}})}),
+q(94839,{lvl=83,qss={263938}}),
+q(94910,{lvl=83,qss={266440}})}),
 h(-46,{
 h(-19,{crs={242023,242024,242025,242026,242027,242028,242031,242032,242033,242034,242035,245691,245692,245975,247976},g={
 mnt(1261316,{b=1,itemID=257152,lvl=10}),

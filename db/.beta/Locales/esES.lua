@@ -3833,6 +3833,7 @@ localize(ObjectNames, {
 	[205076] = "Máscara tiki desencantada",
 	[205089] = "Semilla de cardopuñal",
 	[205092] = "Elementium naciente",
+	[205097] = "Arca de maestro de esclavos",
 	[205098] = "Bola y cadena",
 	[205099] = "Apocalípsea feroz",
 	[205134] = "Cuaderno del maestro de forja",

@@ -3169,6 +3169,7 @@ localize(ObjectNames, {
 	[205076] = "Maschera Tiki Disincantata",
 	[205089] = "Cardo Perforante",
 	[205092] = "Elementio Nascente",
+	[205097] = "Forziere dello Schiavista",
 	[205098] = "Palla con Catena",
 	[205099] = "Rovinerba Feroce",
 	[205134] = "Diario del Mastro Forgiatore",

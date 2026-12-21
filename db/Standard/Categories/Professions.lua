@@ -1,7 +1,7 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,ah,artifact,cat,cl,cq,crit,cu,de,en,faction,flt,h,heir,i,mnt,n,o,p,pn,prof,q,r,s,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateArtifact,_.CreateCategory,_.CreateCharacterClass,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateCurrencyClass,_.CreateDecor,_.CreateEnsemble,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfessionNode,_.CreateProfession,_.CreateQuest,_.CreateRecipe,_.CreateItemSource,_.CreateTitle,_.CreateToy,_.CreateExpansion;
+local ach,ah,artifact,cat,cl,cq,crit,cu,de,en,faction,flt,h,heir,i,mnt,n,o,p,pn,prof,q,qo,r,s,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateArtifact,_.CreateCategory,_.CreateCharacterClass,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateCurrencyClass,_.CreateDecor,_.CreateEnsemble,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfessionNode,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.Professions=
 h(-44,{SortPriority=25,g={
 prof(794,{awp=40003,g={
@@ -1552,7 +1552,8 @@ r(28677,{collectible=false,requireSkill=171,u=2})}}),
 q(10905,{altQuests={10906,10907},awp=20005,coords={
 [100]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
 q(10897,{altQuests={10899,10902},awp=20005,coords={
-[102]={{44.1,36.6}}},cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},crs={17975},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,maps={266},qgs={17909},qis={31744},requireSkill=171,rwp=40300,sourceQuests={10905},u=2,g={
+[102]={{44.1,36.6}}},cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,maps={266},qgs={17909},requireSkill=171,rwp=40300,sourceQuests={10905},u=2,g={
+qo(1,{crs={17975},providers={{"i",31744}},requireSkill=171,u=2}),
 r(28675,{collectible=false,requireSkill=171,u=2})}}),
 q(10907,{altQuests={10905,10906},awp=20005,coords={
 [100]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
@@ -3001,15 +3002,20 @@ i(74661)}}),
 q(31337,{isDaily=1,lvl=10,minReputation={1357,6},qgs={64337},requireSkill=185,g={
 cu(402,{requireSkill=185}),
 i(90735,{b=1,requireSkill=185})}}),
-q(31332,{isDaily=1,lvl=10,maxReputation={1357,2},minReputation={1357,1},qgs={64337},qis={74660},requireSkill=185,g={
+q(31332,{isDaily=1,lvl=10,maxReputation={1357,2},minReputation={1357,1},qgs={64337},requireSkill=185,g={
+qo(1,{providers={{"i",74660}},requireSkill=185}),
 i(86057,{f=55,lvl=30,requireSkill=185,spellID=104235})}}),
-q(31333,{isDaily=1,lvl=10,maxReputation={1357,3},minReputation={1357,2},qgs={64337},qis={74854},requireSkill=185,g={
+q(31333,{isDaily=1,lvl=10,maxReputation={1357,3},minReputation={1357,2},qgs={64337},requireSkill=185,g={
+qo(1,{providers={{"i",74854}},requireSkill=185}),
 i(86026,{f=55,lvl=31,requireSkill=185,spellID=1290928})}}),
-q(31334,{isDaily=1,lvl=10,maxReputation={1357,4},minReputation={1357,3},qgs={64337},qis={74866},requireSkill=185,g={
+q(31334,{isDaily=1,lvl=10,maxReputation={1357,4},minReputation={1357,3},qgs={64337},requireSkill=185,g={
+qo(1,{providers={{"i",74866}},requireSkill=185}),
 i(81402,{f=55,lvl=10,requireSkill=185,spellID=124241})}}),
-q(31335,{isDaily=1,lvl=10,maxReputation={1357,5},minReputation={1357,4},qgs={64337},qis={85583},requireSkill=185,g={
+q(31335,{isDaily=1,lvl=10,maxReputation={1357,5},minReputation={1357,4},qgs={64337},requireSkill=185,g={
+qo(1,{providers={{"i",85583}},requireSkill=185}),
 i(81404,{f=55,lvl=30,requireSkill=185,spellID=124243})}}),
-q(31336,{isDaily=1,lvl=10,maxReputation={1357,6},minReputation={1357,5},qgs={64337},qis={74851},requireSkill=185,g={
+q(31336,{isDaily=1,lvl=10,maxReputation={1357,6},minReputation={1357,5},qgs={64337},requireSkill=185,g={
+qo(1,{providers={{"i",74851}},requireSkill=185}),
 i(81400,{f=55,lvl=30,requireSkill=185,spellID=124239})}})}})}}),
 h(-45,{requireSkill=185,g={
 q(31281,{coords={
@@ -9265,16 +9271,21 @@ h(-12,{awp=100007,requireSkill=197,g={
 ach(17499,{requireSkill=197,rwp=100007,sourceQuests={10831,10832,10833},sqreq=1,u=2})}}),
 h(-45,{awp=20005,requireSkill=197,rwp=40003,u=2,g={
 q(10831,{altQuests={10832,10833},coords={
-[111]={{66.5,69.3}}},description="Upon finishing this quest, you will become a Mooncloth Tailor.",maps={102},qgs={22208},qis={31524,31525,31530},requireSkill=197,u=2,g={
+[111]={{66.5,69.3}}},description="Upon finishing this quest, you will become a Mooncloth Tailor.",maps={102},qgs={22208},requireSkill=197,u=2,g={
+qo(1,{coords={
+[102]={{80,65}}},providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197,u=2}),
 r(26798,{requireSkill=197,u=2}),
 i(31522,{requireSkill=197,u=2,g={
 i(31524,{requireSkill=197,spellID=38614,u=2}),
 i(31525,{requireSkill=197,u=2})}})}}),
 q(10833,{altQuests={10831,10832},coords={
-[111]={{66.6,68.2}}},description="Upon finishing this quest, you will become a Shadoweave Tailor.",maps={104},qgs={22212},qis={31736},requireSkill=197,u=2,g={
+[111]={{66.6,68.2}}},description="Upon finishing this quest, you will become a Shadoweave Tailor.",maps={104},qgs={22212},requireSkill=197,u=2,g={
+qo(1,{coords={
+[104]={{58,71}}},providers={{"i",31736}},requireSkill=197,u=2}),
 r(26801,{requireSkill=197,u=2})}}),
 q(10832,{altQuests={10831,10833},coords={
-[111]={{66.6,68.4}}},crs={22408},description="Upon finishing this quest, you will become a Spellfire Tailor.",maps={109},qgs={22213},qis={31741,31742},requireSkill=197,u=2,g={
+[111]={{66.6,68.4}}},description="Upon finishing this quest, you will become a Spellfire Tailor.",maps={109},qgs={22213},requireSkill=197,u=2,g={
+qo(1,{crs={22408},providers={{"i",31741},{"i",31742}},requireSkill=197,u=2}),
 r(26797,{requireSkill=197,u=2})}})}})}}),
 x(3,{awp=30003,requireSkill=197,g={
 ach(137,{providers={{"i",34722}},requireSkill=197}),

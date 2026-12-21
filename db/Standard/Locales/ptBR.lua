@@ -3514,6 +3514,7 @@ localize(ObjectNames, {
 	[205076] = "Carranca Desencantada",
 	[205089] = "Semente de Espetocardo",
 	[205092] = "Nascente de Elemêntio",
+	[205097] = "Cofre do Feitor de Escravos",
 	[205098] = "Bola e Corrente",
 	[205099] = "Ruinerva Feroz",
 	[205134] = "Diário do Mestre Forjador",

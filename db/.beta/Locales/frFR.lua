@@ -3645,6 +3645,7 @@ localize(ObjectNames, {
 	[205076] = "Masque tiki désenchanté",
 	[205089] = "Graine de pique-chardon",
 	[205092] = "Elémentium naissant",
+	[205097] = "Coffre du maître d'esclaves",
 	[205098] = "Boulets et chaînes",
 	[205099] = "Sinistrine féroce",
 	[205134] = "Journal du maître-forge",
