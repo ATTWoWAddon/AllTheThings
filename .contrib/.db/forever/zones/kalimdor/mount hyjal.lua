@@ -130,6 +130,51 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 				},
 			}),
+			q(99027, {	-- A Kingly Tribute (Harbinger)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Leggings of the Harbinger
+						provider = { "i", 279039 },	-- Corrupted Leggings of the Harbinger
+					}),
+					objective(2, {	-- 0/1 Crown Jewels of Eldre'Thalas
+						-- TODO: Crown Jewels of Eldre'Thalas's source in the Dire Maul Tribute run
+						provider = { "i", 285953 },	-- Crown Jewels of Eldre'Thalas
+					}),
+				},
+			}),
+			q(99030, {	-- A Kingly Tribute (Sentinel)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Leggings of the Sentinel
+						provider = { "i", 279038 },	-- Corrupted Leggings of the Sentinel
+					}),
+					objective(2, {	-- 0/1 Crown Jewels of Eldre'Thalas
+						-- TODO: Crown Jewels of Eldre'Thalas's source in the Dire Maul Tribute run
+						provider = { "i", 285953 },	-- Crown Jewels of Eldre'Thalas
+					}),
+				},
+			}),
+			q(99033, {	-- A Kingly Tribute (Warden)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Leggings of the Warden
+						provider = { "i", 279037 },	-- Corrupted Leggings of the Warden
+					}),
+					objective(2, {	-- 0/1 Crown Jewels of Eldre'Thalas
+						-- TODO: Crown Jewels of Eldre'Thalas's source in the Dire Maul Tribute run
+						provider = { "i", 285953 },	-- Crown Jewels of Eldre'Thalas
+					}),
+				},
+			}),
 			q(95380, {	-- A Prolific Source
 				sourceQuest = 95317,	-- Notation, Notation, Notation
 				qg = 257753,	-- Curious Crow
@@ -558,6 +603,48 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						coord = { 53.5, 33.4, MAP.MOUNT_HYJAL },
 					}),
 					i(276337),	-- Thaelemaches' Talisman
+				},
+			}),
+			q(99015, {	-- Blood Pact (Harbinger)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Gloves of the Harbinger
+						provider = { "i", 279036 },	-- Corrupted Gloves of the Harbinger
+					}),
+					objective(2, {	-- 0/1 Blood of Immol'thar
+						provider = { "i", 285949 },	-- Blood of Immol'thar
+					}),
+				},
+			}),
+			q(99010, {	-- Blood Pact (Sentinel)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Gloves of the Sentinel
+						provider = { "i", 279035 },	-- Corrupted Gloves of the Sentinel
+					}),
+					objective(2, {	-- 0/1 Blood of Immol'thar
+						provider = { "i", 285949 },	-- Blood of Immol'thar
+					}),
+				},
+			}),
+			q(99008, {	-- Blood Pact (Warden)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Gloves of the Warden
+						provider = { "i", 279034 },	-- Corrupted Gloves of the Warden
+					}),
+					objective(2, {	-- 0/1 Blood of Immol'thar
+						provider = { "i", 285949 },	-- Blood of Immol'thar
+					}),
 				},
 			}),
 			q(96957, {	-- Bone Sweet Bone
@@ -1110,35 +1197,54 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 48.2, 85.8, MAP.MOUNT_HYJAL },
 				lvl = 54,
 			}),
-			q(99025, {	-- Heart of Flesh, Heart of Stone (Sentinel)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+			q(99019, {	-- Heart of Flesh, Heart of Stone (Harbinger)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
+					objective(1, {	-- 0/1 Corrupted Chestguard of the Harbinger
+						provider = { "i", 279026 },	-- Corrupted Chestguard of the Harbinger
+					}),
+					objective(2, {	-- 0/1 Direhorn Matriarch's Heart
 						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
 					}),
-					objective(2, {	-- 0/1 Stone Heart of the Watcher
+					objective(3, {	-- 0/1 Stone Heart of the Watcher
 						provider = { "i", 285952 },	-- Stone Heart of the Watcher
 					}),
-					objective(3, {	-- 0/1 Corrupted Chestguard of the Sentinel
+				},
+			}),
+			q(99025, {	-- Heart of Flesh, Heart of Stone (Sentinel)
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
+				lvl = 60,
+				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Corrupted Chestguard of the Sentinel
 						provider = { "i", 279025 },	-- Corrupted Chestguard of the Sentinel
+					}),
+					objective(2, {	-- 0/1 Direhorn Matriarch's Heart
+						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
+					}),
+					objective(3, {	-- 0/1 Stone Heart of the Watcher
+						provider = { "i", 285952 },	-- Stone Heart of the Watcher
 					}),
 				},
 			}),
 			q(99020, {	-- Heart of Flesh, Heart of Stone (Warden)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Direhorn Matriarch's Heart
+					objective(1, {	-- 0/1 Corrupted Chestguard of the Warden
+						provider = { "i", 279024 },	-- Corrupted Chestguard of the Warden
+					}),
+					objective(2, {	-- 0/1 Direhorn Matriarch's Heart
 						provider = { "i", 285951 },	-- Direhorn Matriarch's Heart
 					}),
-					objective(2, {	-- 0/1 Stone Heart of the Watcher
+					objective(3, {	-- 0/1 Stone Heart of the Watcher
 						provider = { "i", 285952 },	-- Stone Heart of the Watcher
-					}),
-					objective(3, {	-- 0/1 Corrupted Chestguard of the Warden
-						provider = { "i", 279024 },	-- Corrupted Chestguard of the Warden
 					}),
 				},
 			}),
@@ -2058,35 +2164,49 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(98969, {	-- The Eyes of the Spire (Harbinger)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Eye of Blackhand
-						provider = { "i", 285808 },	-- Eye of Blackhand
-					}),
-					objective(2, {	-- 0/1 Eye of Drakkisath
-						provider = { "i", 285868 },	-- Eye of Drakkisath
-					}),
-					objective(3, {	-- 0/1 Corrupted Helm of the Harbinger
+					objective(1, {	-- 0/1 Corrupted Helm of the Harbinger
 						provider = { "i", 279033 },	-- Corrupted Helm of the Harbinger
 					}),
+					objective(2, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(3, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					i(280887),	-- Demonheart Skullcap
+					i(280910),	-- Greathelm of Glory
+					i(280904),	-- Helm of Glory
+					i(280957),	-- Spiritcaller Crown
+					i(280963),	-- Spiritcaller Headdress
+					i(280951),	-- Spiritcaller Helmet
 				},
 			}),
 			q(98974, {	-- The Eyes of the Spire (Sentinel)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Eye of Blackhand
-						provider = { "i", 285808 },	-- Eye of Blackhand
-					}),
-					objective(2, {	-- 0/1 Eye of Drakkisath
-						provider = { "i", 285868 },	-- Eye of Drakkisath
-					}),
-					objective(3, {	-- 0/1 Corrupted Helm of the Sentinel
+					objective(1, {	-- 0/1 Corrupted Helm of the Sentinel
 						provider = { "i", 279032 },	-- Corrupted Helm of the Sentinel
 					}),
+					objective(2, {	-- 0/1 Eye of Blackhand
+						provider = { "i", 285808 },	-- Eye of Blackhand
+					}),
+					objective(3, {	-- 0/1 Eye of Drakkisath
+						provider = { "i", 285868 },	-- Eye of Drakkisath
+					}),
+					i(280924),	-- Crown of Conviction
+					i(280877),	-- Grimstitch Mask
+					i(280918),	-- Halo of Conviction
+					i(280930),	-- Justice Crown
+					i(280937),	-- Justice Greathelm
+					i(280936),	-- Justice Headpiece
 				},
 			}),
 			q(98970, {	-- The Eyes of the Spire (Warden)
@@ -2138,51 +2258,55 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(99036, {	-- The Path of Frost (Harbinger)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Everfrost Sample
-						provider = { "i", 285960 },	-- Everfrost Sample
-					}),
-					objective(2, {	-- 0/1 Gandling's Signet Ring
-						provider = { "i", 285962 },	-- Gandling's Signet Ring
-					}),
-					objective(3, {	-- 0/1 Corrupted Boots of the Harbinger
+					objective(1, {	-- 0/1 Corrupted Boots of the Harbinger
 						provider = { "i", 279042 },	-- Corrupted Boots of the Harbinger
 					}),
+					objective(2, {	-- 0/1 Everfrost Sample
+						provider = { "i", 285960 },	-- Everfrost Sample
+					}),
+					objective(3, {	-- 0/1 Gandling's Signet Ring
+						provider = { "i", 285962 },	-- Gandling's Signet Ring
+					}),
+					i(280906),	-- Sabatons of Glory
 				},
 			}),
 			q(99039, {	-- The Path of Frost (Sentinel)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Everfrost Sample
+					objective(1, {	-- 0/1 Corrupted Boots of the Sentinel
+						provider = { "i", 279041 },	-- Corrupted Boots of the Sentinel
+					}),
+					objective(2, {	-- 0/1 Everfrost Sample
 						provider = { "i", 285960 },	-- Everfrost Sample
 					}),
-					objective(2, {	-- 0/1 Gandling's Signet Ring
+					objective(3, {	-- 0/1 Gandling's Signet Ring
 						provider = { "i", 285962 },	-- Gandling's Signet Ring
-					}),
-					objective(3, {	-- 0/1 Corrupted Boots of the Sentinel
-						provider = { "i", 279041 },	-- Corrupted Boots of the Sentinel
 					}),
 					i(280914),	-- Boots of Conviction
 				},
 			}),
 			q(99042, {	-- The Path of Frost (Warden)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Everfrost Sample
+					objective(1, {	-- 0/1 Corrupted Boots of the Warden
+						provider = { "i", 279040 },	-- Corrupted Boots of the Warden
+					}),
+					objective(2, {	-- 0/1 Everfrost Sample
 						provider = { "i", 285960 },	-- Everfrost Sample
 					}),
-					objective(2, {	-- 0/1 Gandling's Signet Ring
+					objective(3, {	-- 0/1 Gandling's Signet Ring
 						provider = { "i", 285962 },	-- Gandling's Signet Ring
-					}),
-					objective(3, {	-- 0/1 Corrupted Boots of the Warden
-						provider = { "i", 279040 },	-- Corrupted Boots of the Warden
 					}),
 				},
 			}),
@@ -2197,53 +2321,68 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				lvl = 54,
 			}),
 			q(98981, {	-- The Weight of the World (Harbinger)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Mantle of the Grand Crusader
-						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
-					}),
-					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
-						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
-					}),
-					objective(3, {	-- 0/1 Corrupted Pauldrons of the Harbinger
+					objective(1, {	-- 0/1 Corrupted Pauldrons of the Harbinger
 						provider = { "i", 279030 },	-- Corrupted Pauldrons of the Harbinger
 					}),
+					objective(2, {	-- 0/1 Mantle of the Grand Crusader
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(3, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					i(280882),	-- Demonheart Spaulders
+					i(280909),	-- Pauldrons of Glory
+					i(280903),	-- Shoulders of Glory
 				},
 			}),
 			q(98979, {	-- The Weight of the World (Sentinel)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Mantle of the Grand Crusader
-						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
-						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
-					}),
-					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
-						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
-					}),
-					objective(3, {	-- 0/1 Corrupted Pauldrons of the Sentinel
+					objective(1, {	-- 0/1 Corrupted Pauldrons of the Sentinel
 						provider = { "i", 279029 },	-- Corrupted Pauldrons of the Sentinel
 					}),
+					objective(2, {	-- 0/1 Mantle of the Grand Crusader
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(3, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					i(280935),	-- Justice Epaulets
+					i(280942),	-- Justice Pauldrons
+					i(280929),	-- Justice Spaulders
+					i(280923),	-- Mantle of Conviction
+					i(280917),	-- Pauldrons of Conviction
 				},
 			}),
 			q(99004, {	-- The Weight of the World (Warden)
-				-- TODO: giver; Wowhead lists Loren Ravenlock (268044) @ 68.5, 47.6 as where these token quests end
+				qg = 268044,	-- Loren Ravenlock
+				coord = { 68.6, 47.6, MAP.MOUNT_HYJAL },
 				lvl = 60,
 				repeatable = true,
 				groups = {
-					objective(1, {	-- 0/1 Mantle of the Grand Crusader
-						-- TODO: Mantle of the Grand Crusader's drop source in Stratholme
-						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
-					}),
-					objective(2, {	-- 0/1 Shattered Pauldron of Rivendare
-						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
-					}),
-					objective(3, {	-- 0/1 Corrupted Pauldrons of the Warden
+					objective(1, {	-- 0/1 Corrupted Pauldrons of the Warden
 						provider = { "i", 279028 },	-- Corrupted Pauldrons of the Warden
 					}),
+					objective(2, {	-- 0/1 Mantle of the Grand Crusader
+						provider = { "i", 285872 },	-- Mantle of the Grand Crusader
+					}),
+					objective(3, {	-- 0/1 Shattered Pauldron of Rivendare
+						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
+					}),
+					i(280993),	-- Grovekeeper Mantle
+					i(280976),	-- Grovekeeper Pauldrons
+					i(280999),	-- Grovekeeper Shoulderpads
+					i(280987),	-- Grovekeeper Spaulders
+					i(280454),	-- Manaflare Mantle
+					i(280897),	-- Wildstalker's Spaulders
 				},
 			}),
 			q(91881, {	-- The Western Post [A]

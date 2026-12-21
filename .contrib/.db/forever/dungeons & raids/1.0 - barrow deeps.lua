@@ -103,6 +103,11 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278941),	-- Songwood Grasps
 			i(278945),	-- The Uncertain Circle
 		}),
+		n(259905, {	-- Ravus
+			i(279036),	-- Corrupted Gloves of the Harbinger
+			i(279035),	-- Corrupted Gloves of the Sentinel
+			i(279034),	-- Corrupted Gloves of the Warden
+		}),
 		n(259906, {	-- Darlissa
 			i(278964),	-- Darlissa's Embrace
 			i(278670),	-- Edge of Obsession

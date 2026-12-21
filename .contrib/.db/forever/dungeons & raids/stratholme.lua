@@ -632,6 +632,9 @@ instanceroot(236, {	-- Stratholme
 						i(13358),	-- Wyrmtongue Shoulders
 						i(13369),	-- Fire Striders
 						i(16725),	-- Lightforge Boots
+						i(285872, {	-- Mantle of the Grand Crusader
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
 					},
 				}),
 				n(16102, {	-- Sothos

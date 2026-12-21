@@ -754,8 +754,7 @@ qo(3,{coords={
 qo(4,{providers={{"i",22014}}})}})})}),
 inst(78790,{awp=16001,icon=409547,isRaid=1,lvl=60,zoneTextAreaIDs={16871,17180},g={
 h(-12,{
-ach(62035,{
-crit(116068,{achID=62035,id=7,providers={{"n",259905}}})})}),
+ach(62035)}),
 h(-31,{
 faction(2819,{icon=1394958})}),
 n(259904,{
@@ -835,6 +834,11 @@ s(310674,278671,{f=28}),
 s(310668,278665,{f=21}),
 s(310784,278941,{f=5,loc=44}),
 i(278945,{f=52})}),
+n(259905,{
+i(279036,{b=1,c={1,7,9},lvl=60}),
+i(279035,{b=1,c={2,4,5},lvl=60}),
+i(279034,{b=1,c={3,8,11},lvl=60}),
+crit(116068,{achID=62035,id=7})}),
 n(259906,{
 s(310803,278964,{f=4,loc=42}),
 s(310673,278670,{f=20}),
@@ -4592,7 +4596,8 @@ i(12103,{f=51}),
 s(163653,18720,{f=4,loc=41}),
 s(160948,13358,{f=5,loc=41}),
 s(160953,13369,{f=4,loc=47}),
-s(163040,16725,{b=1,f=7,loc=47,lvl=54})}}),
+s(163040,16725,{b=1,f=7,loc=47,lvl=54}),
+i(285872,{awp=16001})}}),
 n(16102,{attunement={{"i",22057}},cost={{"i",22051,1}},crs={16101},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",providers={{"o",181083}},g={
 qo(1,{providers={{"i",21984}},questID=8968}),
 qo(2,{providers={{"i",22046}},questID=8991}),

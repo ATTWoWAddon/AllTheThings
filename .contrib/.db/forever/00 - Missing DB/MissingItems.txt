@@ -6987,7 +6987,6 @@ i(284586),	-- Coin Pouch
 i(284597),	-- Monster - Mace, Thaurissan Hammer
 i(285242),	-- Monster - 2H Mace, Barrow Deeps - Red
 i(285326),	-- Leafre's Ring of Armor Piercing
-i(285872),	-- Mantle of the Grand Crusader
 i(285953),	-- Crown Jewels of Eldre'Thalas
 i(285963),	-- Mote of Corruption
 i(286076),	-- Schematic: Small Purple Rocket
