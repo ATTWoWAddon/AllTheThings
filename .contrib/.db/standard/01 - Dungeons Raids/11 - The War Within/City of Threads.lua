@@ -14,6 +14,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 				q(83164, {	-- City of Threads: Splice the Splicer
 					provider = { "n", 224733 },	-- Tulumun
 					coord = { 56.2, 42.3, AZJ_KAHET },
+					groups = {
+						objective(1, {	-- 0/1 Izo, the Grand Splicer defeated
+							provider = { "n", 216658 },	-- Izo, the Grand Splicer
+						}),
+					},
 				}),
 			}),
 			n(VENDORS, {

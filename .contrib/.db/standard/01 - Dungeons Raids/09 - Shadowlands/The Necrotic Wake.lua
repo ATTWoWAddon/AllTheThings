@@ -30,6 +30,12 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					provider = { "n", 167584 },	-- Disciple Artemede
 					coord = { 40.9, 55.3, BASTION },
 					groups = {
+						objective(1, {	-- 0/1 Amarth the Harvester slain
+							provider = { "n", 163157 },	-- Amarth, The Harvester
+						}),
+						objective(2, {	-- 0/1 Nalthor the Rimebinder slain
+							provider = { "n", 162693 },	-- Nalthor the Rimebinder
+						}),
 						i(184714),	-- Refulgent Chestguard
 						i(184713),	-- Refulgent Cuirass
 						i(184712),	-- Refulgent Raiment

@@ -16,6 +16,11 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					-- sourceQuests = {  },	--
 					provider = { "n", 191369 },	-- Watcher Koranos
 					coord = { 54.4, 40.9, VALDRAKKEN },
+					groups = {
+						objective(1, {	-- 0/1 Primal Tsunami defeated
+							provider = { "n", 189729 },	-- Primal Tsunami
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

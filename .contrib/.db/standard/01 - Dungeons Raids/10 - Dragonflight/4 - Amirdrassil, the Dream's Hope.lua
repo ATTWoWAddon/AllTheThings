@@ -619,8 +619,26 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						sourceQuests = { 78153 },	-- Handling It: Prototype Rune
 						provider = { "n", 194840 },	-- Lydiara Whisperfeather
 						coord = { 40.2, 64.4, THE_AZURE_SPAN },
-						qi = 209999,	-- Lydiara's Rune of Shadowbinding (QI!)
 						groups = {
+							objective(1, {	-- 0/1 Defeat Gnarlroot while Shadowbound
+								providers = {
+									{ "n", 209333 },	-- Gnarlroot <Ancient of War>
+									{ "i", 209999 },	-- Lydiara's Rune of Shadowbinding
+								},
+							}),
+							objective(2, {	-- 0/1 Defeat Igira the Cruel while Shadowbound
+								providers = {
+									{ "n", 200926 },	-- Igira the Cruel <Zaqali Elder>
+									{ "n", 206689 },	-- Igira the Cruel <Zaqali Elder>
+									{ "i", 209999 },	-- Lydiara's Rune of Shadowbinding
+								},
+							}),
+							objective(3, {	-- 0/1 Defeat Volcoross while Shadowbound
+								providers = {
+									{ "n", 208478 },	-- Volcoross
+									{ "i", 209999 },	-- Lydiara's Rune of Shadowbinding
+								},
+							}),
 							i(211397, {	-- Attuned Rune of Shadowbinding (QI!)
 								i(208592),	-- Rune of Shadowbinding (QI!)
 							}),

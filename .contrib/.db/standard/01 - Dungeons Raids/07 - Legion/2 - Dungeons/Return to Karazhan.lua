@@ -201,6 +201,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					qg = 114310,	-- Archmage Khadgar
 					coord = { 47.3, 75.0, DEADWIND_PASS },
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Viz'aduum the Watcher defeated
+							provider = { "n", 114790 },	-- Viz'aduum the Watcher
+						}),
+					},
 				}),
 				q(44803, {	-- Return to Karazhan: Master of the House
 					qs = 142246,	-- Broken Pocket Watch (QS!)

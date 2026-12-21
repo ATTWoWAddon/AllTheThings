@@ -841,6 +841,9 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					qg = 205710,	-- Chromie
 					coord = { 62.2, 83.2, THALDRASZUS },
 					groups = {
+						objective(1, {	-- 0/1 Slay Chrono-Lord Deios
+							provider = { "n", 199000 },	-- Chrono-Lord Deios
+						}),
 						-- Received if you already have the Toy
 						i(208417),	-- Chromie's Certificate of Temporal Tidiness
 						i(208415),	-- Stasis Sand (TOY!)

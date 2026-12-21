@@ -110,6 +110,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(44868, {	-- Trial of Valor: Odyn's Judgment
 					sourceQuest = 44729,	-- Trial of Valor: Odyn's Favor
 					qg = 114263,	-- Odyn
+					groups = {
+						objective(1, {	-- 0/1 Defeat Helya in the Trial of Valor Raid
+							provider = { "n", 114537 },	-- Helya
+						}),
+					},
 				}),
 				q(45088, {	-- Trial of Valor: The Lost Army
 					qg = 114263,	-- Odyn
