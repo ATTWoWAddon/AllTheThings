@@ -297,6 +297,44 @@ local function Walk(rows)
 	Section("Fields on Things (56 bytes each, before rounding up to a power of two):", byField, "Things")
 	Section("Other tables by the field which holds them:", byKey, "tables")
 
+	-- The search caches: each is 'cache[field][id] = { Things }'. Asking for an id which has nothing leaves an empty list behind
+	for i=1,#ExtraRoots do
+		local extra = ExtraRoots[i]
+		if extra.name == "search caches" then
+			local list = {}
+			local allIDs, allEmpty, allOne, allBytes = 0, 0, 0, 0
+			for cacheName,cache in next,extra.t do
+				if type(cache) == "table" then
+					for field,container in next,cache do
+						if type(container) == "table" then
+							local ids, empty, one, slots = 0, 0, 0, 0
+							for _,things in next,container do
+								if type(things) == "table" then
+									ids = ids + 1
+									local count = #things
+									slots = slots + count
+									if count == 0 then empty = empty + 1 elseif count == 1 then one = one + 1 end
+								end
+							end
+							if ids > 0 then
+								local bytes = TABLE_BYTES + HashCapacity(ids) * NODE_BYTES + ids * TABLE_BYTES + slots * SLOT_BYTES
+								list[#list + 1] = { bytes = bytes, text = ("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | %s.%s"):format(
+									bytes / MB, ids, empty, one, tostring(cacheName), tostring(field)) }
+								allIDs, allEmpty, allOne, allBytes = allIDs + ids, allEmpty + empty, allOne + one, allBytes + bytes
+							end
+						end
+					end
+				end
+			end
+			table_sort(list, function(a, b) return a.bytes > b.bytes end)
+			Line("")
+			Line("Search caches by cache and field (estimate | ids | lists with nothing in them | lists with one Thing):")
+			Line("%8.2f MB | %7d ids | %7d empty | %7d with one Thing | all of them", allBytes / MB, allIDs, allEmpty, allOne)
+			for j=1,math.min(rows, #list) do Line(list[j].text) end
+			if #list > rows then Line("(%d more rows)", #list - rows) end
+		end
+	end
+
 	visited, seenStrings, seenFunctions, queue, queueRoot, queueKey, queueFromFrame = nil, nil, nil, nil, nil, nil, nil
 	collectgarbage("collect")
 	app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"))
