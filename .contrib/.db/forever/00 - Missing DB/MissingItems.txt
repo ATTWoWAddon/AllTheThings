@@ -6882,7 +6882,6 @@ i(279321),	-- Schematic: SAF-T Ultra Precision Scope
 i(279322),	-- Schematic: Hyper Deluxe Sniper Rifle Mk XVII
 i(279392),	-- Glimmer
 i(279393),	-- Frostfall
-i(279415),	-- Ash of Asharell
 i(279464),	-- Monster Shoulder (DNT)
 i(279465),	-- Monster Chest (DNT)
 i(279466),	-- Monster Waist (DNT)

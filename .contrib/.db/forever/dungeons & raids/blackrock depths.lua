@@ -1055,7 +1055,7 @@ instanceroot(228, {	-- Blackrock Depths
 			e(374, {	-- Lord Incendius
 				creatureID = 9017,
 				groups = {
-					--i(21987),	-- Incendicite of Incendius \\Commented out until confirmed
+					i(21987),	-- Incendicite of Incendius
 					i(11126),	-- Tablet of Kurniya
 					i(11764),	-- Cinderhide Armsplints
 					i(11767),	-- Emberplate Armguards

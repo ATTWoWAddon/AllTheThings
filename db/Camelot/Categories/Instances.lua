@@ -649,7 +649,7 @@ q(9032,{coords={
 q(8964,{c={3,4},cost={{"i",22115,1}},lvl=58,maps={33,1423},qgs={16033},sourceQuests={8961},g={
 qo(1,{crs={9448},providers={{"i",22228}}})}}),
 q(8965,{c={2,5,7},cost={{"i",22115,1}},lvl=58,maps={33,1424},qgs={16033},sourceQuests={8961},g={
-qo(1,{providers={{"i",22229}}})}}),
+qo(1,{crs={7068,7069,7070,7071,7072,7075},providers={{"i",22229}}})}}),
 q(8963,{c={9,11},cost={{"i",22115,1}},lvl=58,maps={33,1452},qgs={16033},sourceQuests={8961},g={
 qo(1,{crs={7428,7429},providers={{"i",22227}}})}}),
 q(8962,{c={1,8},cost={{"i",22115,1}},lvl=58,maps={33,1451},qgs={16033},sourceQuests={8961},g={
@@ -658,7 +658,7 @@ q(8945,{coords={
 [1423]={{26.11,11.3}}},lvl=58,maps={317},qgs={16016},sourceQuests={8929,8930},g={
 i(22137,{b=1})}}),
 q(8949,{lvl=58,maps={234,235,236,237,238,250},qgs={16032},sourceQuests={8948},g={
-qo(1,{providers={{"i",21982}}}),
+qo(1,{crs={9196,9197,9198,9199,9200,9201,9216,9217,9218,9219,10584,10601,10602,11440,11441,11442,11443,11444,11445,11448,11450,11501,14351},providers={{"i",21982}}}),
 i(22150,{b=1,f=51}),
 i(22149,{b=1,f=51})}}),
 q(8994,{lvl=58,maps={33,250},qgs={16033},qis={22048},sourceQuests={8989,8990,8991,8992},g={
@@ -682,7 +682,7 @@ qo(1,{crs={11730,11731,11732,11733,11734},providers={{"i",22226}}}),
 i(22192,{b=1,f=55,spellID=27653}),
 i(22193,{b=1,f=55,spellID=27652})}}),
 q(8988,{c={3,9},cost={{"i",22115,1}},lvl=58,maps={33,1424},qgs={16033},sourceQuests={8970},g={
-qo(1,{crs={7071,7072,7075},providers={{"i",22229}}}),
+qo(1,{crs={7068,7069,7070,7071,7072,7075},providers={{"i",22229}}}),
 i(22192,{b=1,f=55,spellID=27653}),
 i(22193,{b=1,f=55,spellID=27652})}}),
 q(8987,{c={5,8},cost={{"i",22115,1}},lvl=58,maps={33,1423},qgs={16033},sourceQuests={8970},g={
@@ -706,7 +706,7 @@ q(8978,{coords={
 i(22115,{b=1,spellID=27616})}}),
 q(9015,{lvl=58,maps={234,235,236,237,238,242},qgs={16032},sourceQuests={8950},g={
 qo(1,{providers={{"i",21986}}}),
-qo(2,{providers={{"i",22047}}}),
+qo(2,{crs={16059},providers={{"i",22047}}}),
 i(21986,{b=1,description="Long after Classic is over, you can use this item to summon Unobtainable bosses and earn quite a bit of gold doing so for Transmog and other purposes. Save this item forever.",spellID=27517})}}),
 q(8921,{coords={
 [1446]={{52.4,27.2}}},cost=400000,lvl=58,maps={1428},qgs={16014},sourceQuests={8922,8923},g={
@@ -717,7 +717,7 @@ qo(4,{crs={10078},providers={{"i",22338},{"o",181098}}}),
 i(22320,{b=1}),
 i(21946,{b=1,spellID=27433})}}),
 q(8950,{lvl=58,maps={234,235,236,237,238},qgs={16032},sourceQuests={8949},g={
-qo(1,{providers={{"i",22224}}}),
+qo(1,{crs={11469,11470,11471,11472,11473,11474,11475,14690},providers={{"i",22224}}}),
 qo(2,{cost={{"i",20520,4}}}),
 qo(3,{cost={{"i",14344,8}}})}}),
 q(8968,{c={3,4},cost={{"i",22115,1}},lvl=58,maps={33,317},qgs={16033},sourceQuests={8964},g={
@@ -746,10 +746,11 @@ qo(3,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
 q(8990,{c={1,4},cost={{"i",22115,1}},lvl=58,maps={33,234,239},qgs={16033},sourceQuests={8985},g={
 qo(1,{providers={{"i",22050},{"n",16097}}}),
 qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
-q(8961,{cost={{"i",22115,1}},lvl=58,maps={33,242,250,1420,1422,1423,1451},qgs={16033},sourceQuests={8960,9032},g={
-qo(1,{providers={{"i",21987}}}),
-qo(2,{providers={{"i",21988}}}),
-qo(3,{providers={{"i",21989}}}),
+q(8961,{cost={{"i",22115,1}},lvl=58,maps={33,242,250,1420,1422,1423,1428},qgs={16033},sourceQuests={8960,9032},g={
+qo(1,{crs={9017},providers={{"i",21987}}}),
+qo(2,{crs={9816},providers={{"i",21988}}}),
+qo(3,{coords={
+[1428]={{72.6,68.8}}},crs={270451},providers={{"i",279415}}}),
 qo(4,{providers={{"i",22014}}})}})})}),
 inst(78790,{awp=16001,icon=409547,isRaid=1,lvl=60,zoneTextAreaIDs={16871,17180},g={
 h(-12,{
@@ -1802,6 +1803,7 @@ s(160339,11802,{f=7,loc=46}),
 s(160341,11805,{f=23}),
 s(160342,11807,{f=4,loc=45})}}),
 e(374,{npcID=9017,g={
+i(21987),
 i(11126),
 s(160328,11764,{f=5,loc=43}),
 s(160331,11767,{f=7,loc=43}),
@@ -2212,7 +2214,7 @@ r(18457,{crs={9264},itemID=14513,learnedAt=295,requireSkill=197,skillID=2948}),
 r(19076,{crs={9259},itemID=15749,learnedAt=260,requireSkill=10658,skillID=2945}),
 r(19101,{crs={9260},itemID=15775,learnedAt=280,requireSkill=10658,skillID=2945}),
 r(17574,{crs={9262,9264},itemID=13494,learnedAt=290,requireSkill=171,skillID=2937}),
-i(21982,{crs={9196,9197,9198,9199,9200,9201,9216,9217,9218,10584}}),
+i(21982,{crs={9196,9197,9198,9199,9200,9201,9216,9217,9218,9219,10584,10601,10602}}),
 i(12219)}),
 n(9257,{description="DO NOT KILL this mob if you are trying to get the Burning Felguard to spawn.",g={
 i(9214,{b=1,c={9},f=200,lvl=50}),
@@ -2701,7 +2703,7 @@ i(18640,{f=55,spellID=23065}),
 i(18333,{f=200,lvl=50}),
 i(18334,{f=200,lvl=50}),
 i(18332,{f=200,lvl=50}),
-i(21982,{crs={11440,11441,11442,11443,11444,11445,11448,11450,14351}}),
+i(21982,{crs={11440,11441,11442,11443,11444,11445,11448,11450,11501,14351}}),
 r(1252349,{awp=16001,b=1,crs={11441},itemID=251452,learnedAt=300,requireSkill=164,skillID=2938})}}),
 h(-19,{description="The following items can drop from any boss in Dire Maul and also from Dusty Tomes on the ground.",maps={235,236,237,238,239},providers={{"o",179547}},g={
 i(18357,{c={1},lvl=54}),
@@ -2883,7 +2885,7 @@ r(22902,{itemID=18487,learnedAt=275,requireSkill=197,skillID=2948})}})}),
 h(-63,{
 s(163477,18339,{crs={11471,11472,11473,11475},f=3}),
 i(18340,{crs={11471,11472,11473,11475},f=51,spellID=1302362}),
-i(22224,{crs={11469,11470,11471,11472,11473,11475}}),
+i(22224,{crs={11469,11470,11471,11472,11473,11474,11475,14690}}),
 s(163475,18337,{crs={11480,11483,11484,14399},f=4,loc=43}),
 r(1255013,{awp=16001,crs={11469},itemID=252894,learnedAt=300,requireSkill=165,skillID=2945}),
 i(18343,{crs={11458,11459,14303},f=52}),

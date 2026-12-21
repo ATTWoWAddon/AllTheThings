@@ -1001,16 +1001,19 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 				i(21982, {	-- Ogre Warbeads
 					crs = {
-						9196,	-- Highlord Omokk
+						 9196,	-- Highlord Omokk
+						 9218,	-- Spirestone Battle Lord
+						 9197,	-- Spirestone Battle Mage
+						 9219,	-- Spirestone Butcher
+						 9199,	-- Spirestone Enforcer
+						 9217,	-- Spirestone Lord Magus
+						 9198,	-- Spirestone Mystic
+						 9201,	-- Spirestone Ogre Magus
+						 9200,	-- Spirestone Reaver
+						 9216,	-- Spirestone Warlord
 						10584,	-- Urok Doomhowl
-						9218,	-- Spirestone Battle Lord
-						9197,	-- Spirestone Battle Mage
-						9199,	-- Spirestone Enforcer
-						9217,	-- Spirestone Lord Magus
-						9198,	-- Spirestone Mystic
-						9201,	-- Spirestone Ogre Magus
-						9200,	-- Spirestone Reaver
-						9216,	-- Spirestone Warlord
+						10601,	-- Urok Enforcer
+						10602,	-- Urok Ogre Magus
 					},
 				}),
 				i(12219),	-- Unadorned Seal of Ascension

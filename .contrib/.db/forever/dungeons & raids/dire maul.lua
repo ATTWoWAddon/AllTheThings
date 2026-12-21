@@ -740,6 +740,7 @@ instanceroot(230, {	-- Dire Maul
 						11443,	-- Gordok Ogre-Mage
 						11450,	-- Gordok Reaver
 						11448,	-- Gordok Warlock
+						11501,	-- King Gordok
 					},
 				}),
 				i(251452, {	-- Plans: Martyr's Legplates (RECIPE!)
@@ -1156,6 +1157,8 @@ instanceroot(230, {	-- Dire Maul
 							11470,	-- Eldreth Sorcerer
 							11473,	-- Eldreth Spectre
 							11472,	-- Eldreth Spirit
+							11474,	-- Eldreth Wraith
+							14690,	-- Revanchion
 						},
 					}),
 					i(18337, {	-- Orphic Bracers

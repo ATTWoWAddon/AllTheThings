@@ -1840,6 +1840,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/1 Soul Ashes of the Banished
 					provider = { "i", 22229 },	-- Soul Ashes of the Banished
+					crs = {
+						7068,	-- Condemned Acolyte
+						7070,	-- Condemned Cleric
+						7069,	-- Condemned Monk
+						7072,	-- Cursed Justicar
+						7071,	-- Cursed Paladin
+						7075,	-- Writhing Mage
+					},
 				}),
 			},
 		}),
@@ -1906,6 +1914,31 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/25 Ogre Warbeads
 					provider = { "i", 21982 },	-- Ogre Warbeads
+					crs = {
+						11441,	-- Gordok Brute
+						14351,	-- Gordok Bushwacker
+						11445,	-- Gordok Captain
+						11440,	-- Gordok Enforcer
+						11444,	-- Gordok Mage-Lord
+						11442,	-- Gordok Mauler
+						11443,	-- Gordok Ogre-Mage
+						11450,	-- Gordok Reaver
+						11448,	-- Gordok Warlock
+						 9196,	-- Highlord Omokk
+						11501,	-- King Gordok
+						 9218,	-- Spirestone Battle Lord
+						 9197,	-- Spirestone Battle Mage
+						 9219,	-- Spirestone Butcher
+						 9199,	-- Spirestone Enforcer
+						 9217,	-- Spirestone Lord Magus
+						 9198,	-- Spirestone Mystic
+						 9201,	-- Spirestone Ogre Magus
+						 9200,	-- Spirestone Reaver
+						 9216,	-- Spirestone Warlord
+						10584,	-- Urok Doomhowl
+						10601,	-- Urok Enforcer
+						10602,	-- Urok Ogre Magus
+					},
 				}),
 				i(22150),	-- Beads of Ogre Might
 				i(22149),	-- Beads of Ogre Mojo
@@ -2091,8 +2124,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				objective(1, {	-- 0/1 Soul Ashes of the Banished
 					provider = { "i", 22229 },	-- Soul Ashes of the Banished
 					crs = {
-						7071,	-- Cursed Paladin
+						7068,	-- Condemned Acolyte
+						7070,	-- Condemned Cleric
+						7069,	-- Condemned Monk
 						7072,	-- Cursed Justicar
+						7071,	-- Cursed Paladin
 						7075,	-- Writhing Mage
 					},
 				}),
@@ -2191,6 +2227,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				objective(2, {	-- Top Piece of Lord Valthalak's Amulet
 					provider = { "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
+					cr = 16059,	-- Theldren
 				}),
 				{
 					itemID = 21986,	-- Banner of Provocation
@@ -2245,6 +2282,16 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/1 Jeering Spectre's Essence
 					provider = { "i", 22224 },	-- Jeering Spectre's Essence
+					crs = {
+						11471,	-- Eldreth Apparition
+						11475,	-- Eldreth Phantasm
+						11469,	-- Eldreth Seether
+						11470,	-- Eldreth Sorcerer
+						11473,	-- Eldreth Spectre
+						11472,	-- Eldreth Spirit
+						11474,	-- Eldreth Wraith
+						14690,	-- Revanchion
+					},
 				}),
 				objective(2, {	-- 0/4 Dark Rune
 					cost = {{ "i", 20520, 4 }},	-- 4x Dark Rune
@@ -2462,8 +2509,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_DEPTHS,
 				MAP.BLACKROCK_SPIRE,
+				MAP.BURNING_STEPPES,
 				MAP.EASTERN_PLAGUELANDS,
-				MAP.SILITHUS,
 				MAP.WESTERN_PLAGUELANDS,
 				MAP.TIRISFAL_GLADES,
 			},
@@ -2472,12 +2519,16 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/1 Incendicite of Incendius
 					provider = { "i", 21987 },	-- Incendicite of Incendius
+					cr = 9017,	-- Lord Incendius
 				}),
 				objective(2, {	-- 0/1 Ember of Emberseer
 					provider = { "i", 21988 },	-- Ember of Emberseer
+					cr = 9816,	-- Pyroguard Emberseer
 				}),
-				objective(3, {	-- 0/1 Cinder of Cynders
-					provider = { "i", 21989 },	-- Cinder of Cynders
+				objective(3, {	-- 0/1 Ash of Asharell
+					provider = { "i", 279415 },	-- Ash of Asharell
+					coord = { 72.6, 68.8, MAP.BURNING_STEPPES },
+					cr = 270451,	-- Executor Asharell
 				}),
 				objective(4, {	-- 0/1 Hallowed Brazier
 					provider = { "i", 22014 },	-- Hallowed Brazier
