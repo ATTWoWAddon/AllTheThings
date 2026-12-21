@@ -3,6 +3,7 @@
 -- They are kept in a pseudo-character entry in ATTCharacterData, so they can be compared with what ATT's own
 -- characters have completed (and exported, e.g. for Data for Azeroth), without counting toward progress
 -- unless the player turns that on.
+-- Repeatable quests (daily, weekly, world quests, ...) are skipped: they unflag for every character anyway.
 local _, app = ...;
 local L = app.L;
 
@@ -86,6 +87,14 @@ local function GetCharacterQuests()
 	return known;
 end
 
+-- Whether ATT knows this quest as one that can be done again (from any of its sources)
+local function IsRepeatable(questID)
+	local sources = app.SearchForField("questID", questID);
+	for i=1,#sources do
+		if sources[i].repeatable then return true; end
+	end
+end
+
 local Scanning, PrintResult;
 local function Scan()
 	if not app.HasCachedField("questID") or not CharacterData then Scanning = nil; return end
@@ -104,7 +113,10 @@ local function Scan()
 	for i=1,count do
 		local questID = questIDs[i];
 		-- Warband quests in AccountWideQuestsDB are already tracked as Account-Wide
-		if not known[questID] and not accountWide[questID] and IsQuestFlaggedCompletedOnAccount(questID) then
+		-- Repeatable quests are checked last, only for the few quests that would be listed
+		if not known[questID] and not accountWide[questID] and IsQuestFlaggedCompletedOnAccount(questID)
+			and not IsRepeatable(questID)
+		then
 			found[questID] = 1;
 			total = total + 1;
 		end
@@ -169,7 +181,7 @@ function api.ShowList()
 	local group = {
 		text = entry.text,
 		icon = app.asset("Interface_Quest_header"),
-		description = Text("WARBAND_CACHE_LIST_DESC", "Quests the game reports as completed on your Warband, but that none of the characters ATT knows about has completed. Some were done on deleted characters, some may be missing from ATT's Account-Wide quest list, and some may never have been completed at all."),
+		description = Text("WARBAND_CACHE_LIST_DESC", "Permanent (not repeatable) quests the game reports as completed on your Warband, but that none of the characters ATT knows about has completed. Some were done on deleted characters, some may be missing from ATT's Account-Wide quest list, and some may never have been completed at all."),
 		visible = true,
 		-- already sorted by questID: sorting thousands of quests by name lags the game
 		skipPopoutSort = true,
@@ -203,7 +215,7 @@ app.ChatCommands.Add("warband", function(args)
 end, {
 	Category = "Usability",
 	"Usage : /att warband [list|clear]",
-	"Scans which quests are completed on your Warband but not on any character ATT knows about.",
+	"Scans which permanent quests are completed on your Warband but not on any character ATT knows about.",
 	"list : shows the cached quests",
 	"clear : removes the Warband Cache",
 });
