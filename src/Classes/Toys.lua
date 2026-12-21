@@ -59,7 +59,7 @@ app.AddEventRegistration("TOYS_UPDATED", function(itemID, new)
 end)
 app.AddEventHandler("OnRefreshCollections", function()
 	local account, notAccount, char, none = {}, {}, {}, {}
-	for id,_ in pairs(app.GetFieldContainer("toyID")) do
+	for id in app.CachedFieldIDs("toyID") do
 		-- The account cache only ever comes from PlayerHasToy, so clear it whenever the game says the toy isn't owned.
 		-- This also covers toys taken away from collections, which the Toy Box may stop returning info for
 		-- (e.g. the Pouch of Violet Dust after the Forever Launch Celebration), so they'd never reach 'none' below.

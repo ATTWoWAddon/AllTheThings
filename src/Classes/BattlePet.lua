@@ -307,7 +307,7 @@ app.AddEventHandler("OnRefreshCollections", function()
 	local num
 
 	-- app.PrintDebug("RCBP.Cache")
-	for speciesID in pairs(app.GetRawFieldContainer("speciesID")) do
+	for speciesID in app.CachedFieldIDs("speciesID") do
 		-- app.PrintDebug("RCBP",speciesID,CollectedSpeciesHelper[speciesID])
 		num = CollectedSpeciesHelper[speciesID]
 		if num > 0 then

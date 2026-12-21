@@ -180,6 +180,15 @@ app.GetRawFieldContainer = function(field)
 	if container then UseListsOnly(container) end
 	return container;
 end
+-- The ids cached under the field, as a list of their own
+app.GetCachedFieldIDList = function(field)
+	local ids, count = {}, 0
+	for id in app.CachedFieldIDs(field) do
+		count = count + 1
+		ids[count] = id
+	end
+	return ids
+end
 -- What is cached under an id of the field, without making a list for a Thing which is alone there:
 -- returns the list (or nil), or nil and the lone Thing
 app.GetRawFieldThings = function(field, id)

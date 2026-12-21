@@ -18,6 +18,7 @@ local GetCurrencyInfo = app.WOWAPI.GetCurrencyInfo;
 ---@type function,function,function,function,function
 local GetRawField, GetRelativeByFunc, GetRelativeRawWithField, SearchForObject, IsComplete
 	= app.GetRawField, app.GetRelativeByFunc, app.GetRelativeRawWithField, app.SearchForObject, app.IsComplete
+local GetRawFieldThings = app.GetRawFieldThings
 ---@type function
 local GetItemCount = app.WOWAPI.GetItemCount
 ---@type function,function,function,
@@ -455,7 +456,9 @@ local function UpdateCostsByItemID(itemID, refresh, chainUpdate, refs)
 		-- PrintDebug(itemID, #costs,"item cost groups @",app:SearchLink(costs[1]))
 		-- local isCost, isProv
 		local itemUnbound = Filters_ItemUnbound(costs[1])
-		refs = refs or GetRawField("itemIDAsCost", itemID)
+		-- (a Thing which is the only one with this cost has no list in the cache)
+		local lone
+		if not refs then refs, lone = GetRawFieldThings("itemIDAsCost", itemID) end
 		if refs then
 			-- if #refs > 100 then PrintDebug(itemID, #refs,"item ref groups for",app:SearchLink(costs[1])) end
 			-- PrintDebug(itemID, #refs,"item cost ref groups @",app:SearchLink(costs[1]))
@@ -463,6 +466,8 @@ local function UpdateCostsByItemID(itemID, refresh, chainUpdate, refs)
 			for i=1,#refs do
 				UpdateRunner.Run(DoCollectibleCheckForItemRef, refs[i], itemID, itemUnbound)
 			end
+		elseif lone then
+			UpdateRunner.Run(DoCollectibleCheckForItemRef, lone, itemID, itemUnbound)
 		end
 		UpdateRunner.Run(FinishCostAssignmentsForItem, itemID, costs, refresh, chainUpdate)
 	-- else PrintDebug("Item as Cost is not Sourced!",itemID)
@@ -473,13 +478,16 @@ local function UpdateCostsByCurrencyID(currencyID, refresh, chainUpdate, refs)
 	if costs and #costs > 0 then
 		-- PrintDebug(currencyID, #costs,"curr cost groups @",app:SearchLink(costs[1]))
 		-- local isCost
-		refs = refs or GetRawField("currencyIDAsCost", currencyID)
+		local lone
+		if not refs then refs, lone = GetRawFieldThings("currencyIDAsCost", currencyID) end
 		if refs then
 			-- if #refs > 100 then PrintDebug(currencyID, #refs,"curr ref groups for",app:SearchLink(costs[1])) end
 			-- local ref
 			for i=1,#refs do
 				UpdateRunner.Run(DoCollectibleCheckForCurrRef, refs[i], currencyID)
 			end
+		elseif lone then
+			UpdateRunner.Run(DoCollectibleCheckForCurrRef, lone, currencyID)
 		end
 		UpdateRunner.Run(FinishCostAssignmentsForCurr, currencyID, costs, refresh, chainUpdate)
 	-- else PrintDebug(key,"as Cost is not Sourced!",id)
@@ -489,11 +497,14 @@ local function UpdateCostsBySpellID(spellID, refresh, chainUpdate, refs)
 	local costs = SearchForObject("spellID", spellID, "field", true);
 	if costs and #costs > 0 then
 		local itemUnbound = Filters_ItemUnbound(costs[1])
-		refs = refs or GetRawField("spellIDAsCost", spellID)
+		local lone
+		if not refs then refs, lone = GetRawFieldThings("spellIDAsCost", spellID) end
 		if refs then
 			for i=1,#refs do
 				UpdateRunner.Run(DoCollectibleCheckForSpellRef, refs[i], spellID, itemUnbound)
 			end
+		elseif lone then
+			UpdateRunner.Run(DoCollectibleCheckForSpellRef, lone, spellID, itemUnbound)
 		end
 		UpdateRunner.Run(FinishCostAssignmentsForSpell, spellID, costs, refresh, chainUpdate)
 	end
@@ -535,27 +546,30 @@ local function UpdateCosts()
 	-- TODO: Quests can be costs but they're never updated properly since they aren't cached as 'costable-quests' somewhere
 	-- like other objects are below
 
+	-- (by the ids alone: asking for the whole table of a field would give every id of it a list of its own.
+	-- Each update looks up what refers to its id by itself)
 	-- Get all itemIDAsCost entries
-	for itemID,refs in pairs(app.GetFieldContainer("itemIDAsCost")) do
-		UpdateRunner.Run(UpdateCostsByItemID, itemID, refresh, false, refs)
+	for itemID in app.CachedFieldIDs("itemIDAsCost") do
+		UpdateRunner.Run(UpdateCostsByItemID, itemID, refresh, false)
 	end
 
 	-- Get all itemIDAsAttunement entries which are not also costs
-	local itemCosts = app.GetFieldContainer("itemIDAsCost")
-	for itemID,_ in pairs(app.GetFieldContainer("itemIDAsAttunement")) do
-		if not rawget(itemCosts, itemID) then
+	local list, lone
+	for itemID in app.CachedFieldIDs("itemIDAsAttunement") do
+		list, lone = GetRawFieldThings("itemIDAsCost", itemID)
+		if not list and lone == nil then
 			UpdateRunner.Run(UpdateCostsByItemID, itemID, refresh, false)
 		end
 	end
 
 	-- Get all currencyIDAsCost entries
-	for currencyID,refs in pairs(app.GetFieldContainer("currencyIDAsCost")) do
-		UpdateRunner.Run(UpdateCostsByCurrencyID, currencyID, refresh, false, refs)
+	for currencyID in app.CachedFieldIDs("currencyIDAsCost") do
+		UpdateRunner.Run(UpdateCostsByCurrencyID, currencyID, refresh, false)
 	end
 
 	-- Get all spellIDAsCost entries
-	for spellID,refs in pairs(app.GetFieldContainer("spellIDAsCost")) do
-		UpdateRunner.Run(UpdateCostsBySpellID, spellID, refresh, false, refs)
+	for spellID in app.CachedFieldIDs("spellIDAsCost") do
+		UpdateRunner.Run(UpdateCostsBySpellID, spellID, refresh, false)
 	end
 end
 

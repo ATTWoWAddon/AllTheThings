@@ -86,11 +86,13 @@ do
 	app.AddGenericFieldConverter(KEY);
 	app.AddEventHandler("OnRefreshCollections", function()
 		local saved, none = {}, {}
-		local o
-		for id,cache in pairs(app.GetRawFieldContainer(KEY)) do
-			o = cache[1]
+		local o, cache
+		-- (by the ids: asking for the whole table of the field would give every one a list of its own)
+		for _,id in ipairs(app.GetCachedFieldIDList(KEY)) do
+			cache, o = app.GetRawFieldThings(KEY, id)
+			if cache then o = cache[1] end
 			-- If saved, then the FC is cached
-			if o.saved then
+			if o and o.saved then
 				saved[id] = true
 			else
 				none[id] = true

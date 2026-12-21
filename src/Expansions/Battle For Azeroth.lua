@@ -61,7 +61,7 @@ if app.GameBuildVersion >= 80200 and C_AzeriteEssence then
 		local state
 		local ranks = {[1]={},[2]={},[3]={},[4]={}}
 		wipe(AzeriteEssenceInfoCache)
-		for id,_ in pairs(app.GetRawFieldContainer(KEY)) do
+		for id in app.CachedFieldIDs(KEY) do
 			state = AzeriteEssenceInfoCache[id]
 			if state.unlocked then
 				ranks[state.rank][id] = true
