@@ -4004,9 +4004,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							provider = { "n", 241956 },	-- Arcana-Monger So'zer
 							coord = { 34.8, 36.4, KARESH_TAZAVESH },
 						}),
-						objective(2, {	-- 0/1 Arcane Lure
-							provider = { "i", 239314 },	-- Arcane Lure
-						}),
 					},
 				}),
 			}),
@@ -4090,9 +4087,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 						objective(1, {	-- 0/1 Eliminate Grubber
 							provider = { "n", 238540 },	-- Grubber
 							coord = { 70.6, 57.0, KARESH_TAZAVESH },
-						}),
-						objective(2, {	-- 0/1 Grubber Lure
-							provider = { "i", 236967 },	-- Grubber Lure
 						}),
 					},
 				}),
@@ -4201,9 +4195,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							provider = { "n", 238536 },	-- Hollowbane
 							coord = { 48.4, 16.8, KARESH },
 						}),
-						objective(2, {	-- 0/1 Hollowbane Portal Key
-							provider = { "i", 236957 },	-- Hollowbane Portal Key
-						}),
 					},
 				}),
 			}),
@@ -4289,9 +4280,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							provider = { "n", 241920 },	-- Purple Peat
 							coord = { 42.6, 57.4, KARESH },
 						}),
-						objective(2, {	-- 0/1 Purple Peat Cell Key
-							provider = { "i", 239276 },	-- Purple Peat Cell Key
-						}),
 					},
 				}),
 			}),
@@ -4364,9 +4352,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 						objective(1, {	-- 0/1 Eliminate Shatterpulse
 							provider = { "n", 238135 },	-- Shatterpulse
 							coord = { 49.0, 28.4, KARESH },
-						}),
-						objective(2, {	-- 0/1 Shatterpulse Cell Key
-							provider = { "i", 236353 },	-- Shatterpulse Cell Key
 						}),
 					},
 				}),
@@ -4445,9 +4430,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 						objective(1, {	-- 0/1 Eliminate Xy'vox the Twisted
 							provider = { "n", 238384 },	-- Xy'vox the Twisted
 							coord = { 31.8, 58.0, KARESH_TAZAVESH },
-						}),
-						objective(2, {	-- 0/1 Xy'vox Refuge Dampener
-							provider = { "i", 236753 },	-- Xy'vox Refuge Dampener
 						}),
 					},
 				}),

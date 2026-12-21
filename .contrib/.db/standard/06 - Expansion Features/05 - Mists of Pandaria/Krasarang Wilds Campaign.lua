@@ -306,9 +306,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 								coord = { 51.6, 89.0, KRASARANG_WILDS },
 								cr = 60358,	-- Unga Villager
 							}),
-							objective(2, {	-- 0/1 Sturdy Crab Crate
-								provider = { "i", 91856 },	-- Sturdy Crab Crate
-							}),
 						},
 					}),
 					q(32164, {	-- Beastmaster's Hunt: The Crane
@@ -326,9 +323,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 								coord = { 65.6, 47.4, KRASARANG_WILDS },
 								cr = 59763,	-- Great Crane
 							}),
-							objective(3, {	-- 0/1 Sturdy Crane Snare
-								provider = { "i", 91854 },	-- Sturdy Crane Snare
-							}),
 						},
 					}),
 					q(32165, {	-- Beastmaster's Hunt: The Tiger
@@ -343,9 +337,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 									66587,	-- Pengsong
 									66595,	-- Wasteland Calf
 								},
-							}),
-							objective(2, {	-- 0/1 Sturdy Tiger Trap
-								provider = { "i", 91855 },	-- Sturdy Tiger Trap
 							}),
 						},
 					}),
@@ -1237,9 +1228,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 								coord = { 51.6, 89.0, KRASARANG_WILDS },
 								cr = 60358,	-- Unga Villager
 							}),
-							objective(2, {	-- 0/1 Sturdy Crab Crate
-								provider = { "i", 91822 },	-- Sturdy Crab Crate
-							}),
 						},
 					}),
 					q(32161, {	-- Beastmaster's Hunt: The Crane
@@ -1257,9 +1245,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 								coord = { 65.6, 47.4, KRASARANG_WILDS },
 								cr = 59763,	-- Great Crane
 							}),
-							objective(3, {	-- 0/1 Sturdy Crane Snare
-								provider = { "i", 91819 },	-- Sturdy Crane Snare
-							}),
 						},
 					}),
 					q(32162, {	-- Beastmaster's Hunt: The Tiger
@@ -1274,9 +1259,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 									66587,	-- Pengsong
 									66595,	-- Wasteland Calf
 								},
-							}),
-							objective(2, {	-- 0/1 Sturdy Tiger Trap
-								provider = { "i", 91821 },	-- Sturdy Tiger Trap
 							}),
 						},
 					}),

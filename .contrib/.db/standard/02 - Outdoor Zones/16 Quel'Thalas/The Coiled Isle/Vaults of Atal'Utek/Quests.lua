@@ -49,9 +49,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 						coord = { 36.2, 50.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 						cr = 263253,	-- Spirit of Jin'tal
 					}),
-					objective(2, {	-- 0/1 Lost Med'jai Amulet
-						provider = { "i", 278517 },	-- Lost Med'jai Amulet
-					}),
 					spell(1305071),	-- Spiritual Protection
 				},
 			}),

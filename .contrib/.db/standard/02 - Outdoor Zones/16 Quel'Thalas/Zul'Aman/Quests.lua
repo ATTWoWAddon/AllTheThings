@@ -2572,19 +2572,9 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 		--
 		q(94839, {	-- Blessings of Peril
 			qs = 263938,	-- Idol of Peril (QS!)
-			groups = {
-				objective(1, {	-- 0/1 Idol of Peril
-					provider = { "i", 263938 },	-- Idol of Peril
-				}),
-			},
 		}),
 		q(94910, {	-- Blessings of Growth
 			qs = 266440,	-- Idol of Growth (QS!)
-			groups = {
-				objective(1, {	-- 0/1 Idol of Growth
-					provider = { "i", 266440 },	-- Idol of Growth
-				}),
-			},
 		}),
 	}),
 });

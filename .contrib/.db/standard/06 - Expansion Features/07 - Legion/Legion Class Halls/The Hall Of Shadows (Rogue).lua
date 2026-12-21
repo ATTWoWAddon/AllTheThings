@@ -1417,11 +1417,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								qs = 140774,	-- Vault Ticket (QS!)
 								coord = { 30.5, 70.4, THE_HALL_OF_SHADOWS },
 								isWeekly = true,
-								groups = {
-									objective(2, {	-- 0/1 Vault Ticket
-										provider = { "i", 140774 },	-- Vault Ticket
-									}),
-								},
 							}),
 							n(REWARDS, {
 								description = "These are common rewards",

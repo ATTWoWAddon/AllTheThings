@@ -1308,11 +1308,6 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			qs = 154880,	-- Cursed Shard (QS!)
 			timeline = { ADDED_7_3_5, REMOVED_8_0_1 },
 			isBreadcrumb = true,
-			groups = {
-				objective(1, {	-- 0/1 Cursed Shard
-					provider = { "i", 154880 },	-- Cursed Shard
-				}),
-			},
 		}),
 		q(42970, {	-- The Diamond King
 			sourceQuests = { 40717, 40718 },	-- Calling of the Council [A/H]

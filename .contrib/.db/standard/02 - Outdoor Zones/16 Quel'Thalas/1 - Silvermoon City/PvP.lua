@@ -8,11 +8,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			q(93171, {	-- Calling All Combatants!
 				qs = 257194,	-- Artisan's Consortium Flyer (QS!)
 				timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
-				groups = {
-					objective(1, {	-- 0/1 Artisan's Consortium Flyer
-						provider = { "i", 257194 },	-- Artisan's Consortium Flyer
-					}),
-				},
 			}),
 			q(96801, {	-- Calling All Combatants!
 				qs = 275634,	-- Artisan's Consortium Flyer  (QS!)

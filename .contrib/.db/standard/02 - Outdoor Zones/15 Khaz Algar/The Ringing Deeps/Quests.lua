@@ -1437,11 +1437,6 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				sourceQuestNumRequired = 1,
 				qs = 228228,	-- Strange Lump of Wax (QS!)
 				coord = { 47.7, 35.3, THE_RINGING_DEEPS },
-				groups = {
-					objective(3, {	-- 0/1 Strange Lump of Wax
-						provider = { "i", 228228 },	-- Strange Lump of Wax
-					}),
-				},
 			}),
 			q(79683, {	-- Home is Where the Candle Is
 				sourceQuests = {

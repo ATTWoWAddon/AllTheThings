@@ -9,9 +9,6 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				qs = 225772,	-- Artisan's Consortium Advertisement (QS!)
 				timeline = { ADDED_11_0_2, REMOVED_11_1_0_SEASONSTART },
 				groups = {
-					objective(1, {	-- 0/1 Artisan's Consortium Advertisement
-						provider = { "i", 225772 },	-- Artisan's Consortium Advertisement
-					}),
 					i(210233),	-- Forged Gladiator's Heraldry
 				},
 			}),
@@ -19,9 +16,6 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				qs = 229401,	-- Artisan's Consortium Pamphlet (QS!)
 				timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0_SEASONSTART },
 				groups = {
-					objective(1, {	-- 0/1 Artisan's Consortium Pamphlet
-						provider = { "i", 229401 },	-- Artisan's Consortium Pamphlet
-					}),
 					i(229390),	-- Prized Gladiator's Heraldry
 				},
 			}),
@@ -29,9 +23,6 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				qs = 230284,	-- Artisan's Consortium Pamphlet (QS!)
 				timeline = { ADDED_11_2_0_SEASONSTART, REMOVED_12_0_1_LAUNCH },
 				groups = {
-					objective(1, {	-- 0/1 Artisan's Consortium Pamphlet
-						provider = { "i", 230284 },	-- Artisan's Consortium Pamphlet
-					}),
 					i(230287),	-- Astral Gladiator's Heraldry x9
 				},
 			}),

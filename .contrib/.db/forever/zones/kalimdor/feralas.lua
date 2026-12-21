@@ -321,11 +321,6 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				-- TODO: source the Diseased Nature Staff: Combine Diseased Nature Staff (447556) uses a Broken Woodpaw Staff and a Grimtotem Necklace; their drop sources are unknown.
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 40,
-				groups = {
-					objective(1, {	-- 0/1 Diseased Nature Staff
-						provider = { "i", 221976 },	-- Diseased Nature Staff
-					}),
-				},
 			}),
 			q(2979, {	-- Dark Ceremony
 				sourceQuest = 2978,	-- The Gordunni Scroll
@@ -823,8 +818,6 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				coord = { 30.3, 46.2, MAP.FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
-				groups = {
-				},
 			}),
 			q(7731, {	-- Stinglasher
 				sourceQuest = 2903,	-- The Battle Plans

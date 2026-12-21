@@ -1848,11 +1848,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					sourceQuests = { 70134 },	-- Memories
 					qs = 198661,	-- Partially Destroyed Diary (QS!)
 					coord = { 23.0, 60.0, THE_WAKING_SHORES },
-					groups = {
-						objective(1, {	-- 0/1 Partially Destroyed Diary
-							provider = { "i", 198661 },	-- Partially Destroyed Diary
-						}),
-					},
 				}),
 			}),
 			header(HEADERS.Achievement, 16409, {	-- Let's Get Quacking

@@ -1198,11 +1198,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						qs = 143900,	-- Letter from Maximillian (QS!)
 						classes = { PALADIN },
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
-						groups = {
-							objective(3, {	-- 0/1 Letter from Maximillian
-								provider = { "i", 143900 },	-- Letter from Maximillian
-							}),
-						},
 					}),
 					q(45770, {	-- Stirring in the Shadows
 						sourceQuests = { 46074 },	-- Leather to Legendary

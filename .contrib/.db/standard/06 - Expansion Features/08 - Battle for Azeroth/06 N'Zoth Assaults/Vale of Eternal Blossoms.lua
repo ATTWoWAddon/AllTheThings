@@ -1058,11 +1058,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								160867,	-- Kzit'kovok
 								160922,	-- Needler Zhesalla
 							},
-							groups = {
-								objective(1, {	-- 0/1 Ooze-covered Amber
-									provider = { "i", 169888 },	-- Ooze-covered Amber
-								}),
-							},
 						}),
 						q(56578, {	-- Rotten at the Roots
 							sourceQuests = {

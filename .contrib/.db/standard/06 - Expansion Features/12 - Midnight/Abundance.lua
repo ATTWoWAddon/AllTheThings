@@ -144,11 +144,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				}),
 				q(94834, {	-- Blessings of Abundance
 					qs = 265746,	-- Idol of Abundance (QS!)
-					groups = {
-						objective(1, {	-- 0/1 Idol of Abundance
-							provider = { "i", 265746 },	-- Idol of Abundance
-						}),
-					},
 				}),
 				n(BONUS_OBJECTIVES, {
 					q(91430, {	-- Runaway Limbs!

@@ -29,9 +29,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					qs = 205187,	-- Artisan's Consortium Flier (QS!)
 					timeline = { ADDED_10_1_0, REMOVED_10_2_0 },
 					groups = {
-						objective(1, {	-- 0/1 Artisan's Consortium Flier
-							provider = { "i", 205187 },	-- Artisan's Consortium Flier
-						}),
 						i(204186),	-- Greater Obsidian Trophy of Conquest
 						i(204187),	-- Obsidian Trophy of Conquest
 					},
@@ -40,9 +37,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					qs = 208571,	-- Artisan's Consortium Leaflet (QS!)
 					timeline = { ADDED_10_2_0, REMOVED_10_2_6_SEASON_FOUR },
 					groups = {
-						objective(1, {	-- 0/1 Artisan's Consortium Leaflet
-							provider = { "i", 208571 },	-- Artisan's Consortium Leaflet
-						}),
 						i(212537),	-- Verdant Trophy of Conquest
 						i(212538),	-- Greater Verdant Trophy of Conquest
 					},
@@ -51,9 +45,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					qs = 211690,	-- Artisan's Consortium Brochure (QS!)
 					timeline = { ADDED_10_2_6_SEASON_FOUR, REMOVED_TWW_LAUNCH },
 					groups = {
-						objective(1, {	-- 0/1 Artisan's Consortium Brochure
-							provider = { "i", 211690 },	-- Artisan's Consortium Brochure
-						}),
 						i(211685),	-- Draconic Trophy of Conquest
 						i(211686),	-- Greater Draconic Trophy of Conquest
 					},

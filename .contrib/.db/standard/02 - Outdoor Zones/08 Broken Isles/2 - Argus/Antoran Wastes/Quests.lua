@@ -11,9 +11,6 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 				objective(1, {	-- 0/1 Use Vishax's Portal
 					provider = { "n", 127943 },	-- Vishax's Portal
 				}),
-				objective(2, {	-- 0/1 Vishax's Portal Generator
-					provider = { "i", 152965 },	-- Vishax's Portal Generator
-				}),
 			},
 		}),
 		q(48605, {	-- Commander's Downfall
