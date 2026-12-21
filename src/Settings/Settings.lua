@@ -1984,9 +1984,11 @@ settings.Helpers = {
 			self:SetScript("OnValueChanged", function(self, newValue)
 				if self.oldValue ~= newValue then
 					local shortVal = self.__FORMAT:format(newValue)
-					if self.oldValue then
-						-- only trigger the settings update if a value had already been set
-						settings:SetTooltipSetting(self.__KEY, tonumber(shortVal))
+					local value = tonumber(shortVal)
+					-- only trigger the settings update if a value had already been set, and it differs from the setting:
+					-- OnRefresh sets the slider to the stored value, which must not count as a change of the setting
+					if self.oldValue and value ~= settings:GetTooltipSetting(self.__KEY) then
+						settings:SetTooltipSetting(self.__KEY, value)
 					end
 					self.oldValue = newValue
 					self.Label:SetText(shortVal)
