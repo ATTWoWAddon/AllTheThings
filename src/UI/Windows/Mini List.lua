@@ -452,6 +452,8 @@ end
 -- CRIEVE NOTE: I want to do some fancy Settings Menu Style thing to make it configurable,
 -- maybe have a couple more styles or have them be extensible via an addon extension
 local CachedMapData = setmetatable({}, RetailMapDataStyleMetatable);
+-- (for '/att memory': every map which was shown keeps the list built for it here, and only this file holds them)
+app.Memory.AddRoot("Mini Lists kept per map", CachedMapData)
 app.GetCachedDataForMapID = function(mapID)
 	return CachedMapData[mapID];
 end
