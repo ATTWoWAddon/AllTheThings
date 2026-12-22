@@ -26,7 +26,16 @@ function CreateFrame(kind, name, parent, template)
 		SetSize = function(self, w, h) self.size = { w, h } end,
 		SetFrameStrata = function(self, v) self.strata = v end,
 		SetAttribute = function(self, k, v) self.attributes[k] = v end,
+		GetAttribute = function(self, k) return self.attributes[k] end,
 		SetScript = function(self, k, v) self.scripts[k] = v end,
+		-- A secure snippet: it may change attributes in combat, and only sees 'self', 'button' and 'down'
+		WrapScript = function(self, header, script, body)
+			assert(header == self and script == "OnClick" and template:find("SecureHandlerBaseTemplate", 1, true))
+			local handle = { GetAttribute = function(_, k) return self.attributes[k] end, SetAttribute = function(_, k, v) self.attributes[k] = v end }
+			local snippet = assert(loadstring("local self, button, down = ... " .. body))
+			setfenv(snippet, {})
+			self.snippet = function(button, down) return snippet(handle, button, down) end
+		end,
 		RegisterEvent = function(self, e) self.events[e] = true end,
 		GetEffectiveScale = function() return 0.5 end,
 		SetMouseMotionEnabled = function(self, v) self.motion = v end,
@@ -187,11 +196,14 @@ local key = frames[2]
 local function Press()
 	-- like the game: the script runs before the item on the button is used
 	key.scripts.PreClick(key, "LeftButton", true)
+	assert(key.snippet("LeftButton", true) ~= false)
+	key.scripts.PreClick(key, "LeftButton", false)
+	assert(key.snippet("LeftButton", false) ~= false, "the click isn't blocked")
 	return key.attributes.item
 end
 local function GUID(id, kind) return (kind or "Creature") .. "-0-1-2-3-" .. id .. "-0000ABCDEF" end
 local bindings = read("/Bindings.xml")
-check(key.template == "SecureActionButtonTemplate" and key.attributes.type == "item" and key.attributes.useOnKeyDown == false and not key.shown,
+check(key.template:find("SecureActionButtonTemplate", 1, true) and key.attributes.type == "item" and key.attributes.useOnKeyDown == false and not key.shown,
 	"a hidden secure button, for a key with or without modifiers")
 check(bindings:find('name="CLICK AllTheThingsTargetQuestItemButton:LeftButton"', 1, true), "Bindings.xml presses it")
 check(_G["BINDING_NAME_CLICK AllTheThingsTargetQuestItemButton:LeftButton"] == "Use Quest Item on Target", "it has a name")
@@ -201,11 +213,13 @@ target = GUID(2927)
 check(Press() == "item:9618", "the item of the only Objective of the NPC")
 target = GUID(5)
 check(Press() == nil, "nothing for an NPC without an Objective, the last item is taken off")
-npcs[6] = { { __type = "NPC", npcID = 6 }, Objective({ providers = { { "n", 6 } } }), vessel, Objective({ providers = { { "i", 100 } } }) }
+npcs[6] = { { __type = "NPC", npcID = 6 }, Objective({ providers = { { "n", 6 } } }), vessel, Objective({ providers = { { "i", 100 } } }), vessel }
 target = GUID(6, "Vehicle")
-check(Press() == "item:9618", "the first Objective with an item to use")
+check(Press() == "item:9618" and Press() == "item:100" and Press() == "item:9618", "each press uses the next item, each item once")
+target = GUID(6)
+check(Press() == "item:100", "the next NPC with the same items goes on where the last one stopped")
 vessel.saved = 1
-check(Press() == "item:100", "the next one when that is finished")
+check(Press() == "item:100" and Press() == "item:100", "only the other one when an Objective is finished")
 vessel.saved = nil
 target = GUID(2927, "Player")
 check(Press() == nil, "nothing for a player")
@@ -223,6 +237,14 @@ check(Press() == "item:9618" and key.calls == calls, "it isn't touched in combat
 lockdown = false
 Event("PLAYER_REGEN_ENABLED")
 check(Press() == "item:100", "it's right again after combat")
+npcs[7] = { vessel, Objective({ providers = { { "i", 100 } } }) }
+target = GUID(7)
+Event("PLAYER_REGEN_DISABLED")
+lockdown = true
+calls = key.calls
+check(Press() == "item:9618" and Press() == "item:100" and Press() == "item:9618" and key.calls == calls, "the items take turns in combat too")
+lockdown = false
+Event("PLAYER_REGEN_ENABLED")
 
 -- The tooltip of the target
 local line
@@ -234,7 +256,9 @@ local function Tooltip(guid)
 end
 check(Tooltip(target) == nil, "no line without a key")
 binding = "F"
-check(Tooltip(target) == "Press F to use [Item 100]", "the key and its item")
+check(Tooltip(target) == "Press F to use [Item 100] / [Item 9618]", "the key and its items, the next one first")
+target = GUID(6)
+check(Tooltip(target) == "Press F to use [Item 100]", "the key and its only item")
 check(Tooltip(GUID(2927)) == nil, "not for another unit than the target")
 lockdown = true
 check(Tooltip(target) == nil, "not in combat")

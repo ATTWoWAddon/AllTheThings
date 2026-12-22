@@ -11,7 +11,9 @@
 -- The game doesn't allow to show, move or change it in combat, so it's hidden when combat starts and rows work as usual.
 --
 -- The keybinding "Use Quest Item on Target" (Bindings.xml) presses a second secure button, which uses the item of an
--- unfinished Objective of the targeted NPC. In combat it keeps the item for the target which combat started with.
+-- unfinished Objective of the targeted NPC. When the NPC has several (e.g. a Cliff Giant: one item is used on it alive,
+-- another once it's dead), each key press uses the next one. In combat it keeps the items for the target which combat
+-- started with.
 local _, app = ...;
 
 -- Global locals
@@ -159,52 +161,83 @@ local TARGET_BUTTON = "AllTheThingsTargetQuestItemButton";
 local TARGET_BINDING = "CLICK " .. TARGET_BUTTON .. ":LeftButton";
 _G["BINDING_NAME_" .. TARGET_BINDING] = rawget(app.L, "KEYBIND_TARGET_QUEST_ITEM") or "Use Quest Item on Target";
 
--- Returns the itemID to use on the unit, or nil without any: the one of the first unfinished Objective which lists the
--- NPC (as a provider or a creature) and has an item to use. The game can keep secret which NPC a unit is.
-local function GetQuestItemForUnit(unit)
+-- Returns the itemIDs to use on the unit, each one once: those of all unfinished Objectives which list the NPC (as a
+-- provider or a creature) and have an item to use. The game can keep secret which NPC a unit is, then there are none.
+local function GetQuestItemsForUnit(unit)
+	local itemIDs = {};
 	local guid = UnitGUID(unit);
-	if not guid or issecretvalue(guid) then return; end
+	if not guid or issecretvalue(guid) then return itemIDs; end
 	local unitType, _, _, _, _, npcID = ("-"):split(guid);
 	npcID = (unitType == "Creature" or unitType == "Vehicle") and tonumber(npcID);
-	if not npcID then return; end
+	if not npcID then return itemIDs; end
 	local things, lone = app.GetRawFieldThings("creatureID", npcID);
-	if lone then return GetUsableQuestItem(lone); end
-	if things then
+	if lone then
+		itemIDs[1] = GetUsableQuestItem(lone);
+	elseif things then
+		local added = {};
 		for _,thing in ipairs(things) do
 			local itemID = GetUsableQuestItem(thing);
-			if itemID then return itemID; end
+			if itemID and not added[itemID] then
+				added[itemID] = true;
+				itemIDs[#itemIDs + 1] = itemID;
+			end
 		end
 	end
+	return itemIDs;
 end
 
-local TargetButton = CreateFrame("Button", TARGET_BUTTON, UIParent, "SecureActionButtonTemplate");
+local TargetButton = CreateFrame("Button", TARGET_BUTTON, UIParent, "SecureActionButtonTemplate, SecureHandlerBaseTemplate");
 TargetButton:Hide();
 -- Used once per key press, when the key is released (see CreateButton)
 TargetButton:RegisterForClicks("AnyUp", "AnyDown");
 TargetButton:SetAttribute("useOnKeyDown", false);
 -- Without a number these also count for a key with Shift, Ctrl or Alt
 TargetButton:SetAttribute("type", "item");
--- Puts the item for the target on the button. Without one the key does nothing.
+-- Moves on to the next item right before one is used. This is a secure snippet, so it also works in combat.
+TargetButton:WrapScript(TargetButton, "OnClick", [[
+	if down then return end
+	local count = self:GetAttribute("questitemcount") or 0
+	if count > 1 then
+		local index = (self:GetAttribute("questitemindex") or 0) % count + 1
+		self:SetAttribute("questitemindex", index)
+		self:SetAttribute("item", self:GetAttribute("questitem" .. index))
+	end
+]]);
+-- Puts the items for the target on the button. Without any the key does nothing.
 app.UpdateTargetQuestItem = function()
 	if InCombatLockdown() then return; end
-	local itemID = GetQuestItemForUnit("target");
-	if TargetButton.itemID ~= itemID then
-		TargetButton.itemID = itemID;
-		TargetButton:SetAttribute("item", itemID and ("item:" .. itemID) or nil);
+	local itemIDs = GetQuestItemsForUnit("target");
+	-- The same items again keep their turn, e.g. for the next NPC of the same kind
+	local key = table.concat(itemIDs, ",");
+	if TargetButton.key == key then return; end
+	TargetButton.key = key;
+	for i,itemID in ipairs(itemIDs) do
+		TargetButton:SetAttribute("questitem" .. i, "item:" .. itemID);
 	end
+	TargetButton:SetAttribute("questitemcount", #itemIDs);
+	TargetButton:SetAttribute("questitemindex", 0);
+	TargetButton:SetAttribute("item", itemIDs[1] and ("item:" .. itemIDs[1]) or nil);
 end
 -- Runs before the item is used. Outside of combat that's all it takes, so nothing is done each time the target changes.
 TargetButton:SetScript("PreClick", app.UpdateTargetQuestItem);
 
--- Adds which item the key uses to the tooltip of the target. Not in combat, where the button can hold another item.
+-- Adds which items the key uses to the tooltip of the target, the next one first. Not in combat, where the button can
+-- hold the items of another target.
 app.AddTargetQuestItemToTooltip = function(tooltip, guid)
 	if InCombatLockdown() then return; end
 	local key = GetBindingKey(TARGET_BINDING);
 	if not key then return; end
 	local targetGUID = UnitGUID("target");
 	if not targetGUID or issecretvalue(targetGUID) or targetGUID ~= guid then return; end
-	local itemID = GetQuestItemForUnit("target");
-	if not itemID then return; end
-	tooltip:AddLine((rawget(app.L, "TARGET_QUEST_ITEM_TOOLTIP") or "Press %s to use %s"):format(
-		GetBindingText(key), select(2, app.WOWAPI.GetItemInfo(itemID)) or ("item:" .. itemID)));
+	app.UpdateTargetQuestItem();
+	local itemIDs = GetQuestItemsForUnit("target");
+	local count = #itemIDs;
+	if count == 0 then return; end
+	local used = TargetButton:GetAttribute("questitemindex") or 0;
+	local links = {};
+	for i=1,count do
+		local itemID = itemIDs[(used + i - 1) % count + 1];
+		links[i] = select(2, app.WOWAPI.GetItemInfo(itemID)) or ("item:" .. itemID);
+	end
+	tooltip:AddLine((rawget(app.L, "TARGET_QUEST_ITEM_TOOLTIP") or "Press %s to use %s"):format(GetBindingText(key), table.concat(links, " / ")));
 end
