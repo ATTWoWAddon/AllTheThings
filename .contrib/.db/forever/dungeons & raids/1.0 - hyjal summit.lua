@@ -326,6 +326,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278481),	-- Final Bloom Spaulders
 				i(278495),	-- King's Covenant
 				i(279482),	-- Mantle of Malignant Ascension
+				i(280603),	-- Mossmane Groverunner (MOUNT!)
 				i(280210),	-- Ritualforged Breastplate
 				i(278477, {	-- Sorlandris, Branch of a Thousand Shapes
 					timeline = { TIMELINE.CREATED_1_60_1 },

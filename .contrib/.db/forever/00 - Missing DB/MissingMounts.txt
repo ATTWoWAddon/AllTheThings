@@ -67,7 +67,6 @@ mount(1309350),	-- White Devilsaur Mount
 mount(1309377),	-- Black Druid Moose Mount
 mount(1309379),	-- White Druid Moose Mount
 mount(1309380),	-- Green Druid Moose Mount
-mount(1309381),	-- Gray Druid Moose Mount
 1.60.1.70450
 mount(1321200),	-- Verdant Sea Turtle
 mount(1321221),	-- Crimson Rooster
@@ -115,7 +114,6 @@ mount(1309350),	-- White Devilsaur Mount
 mount(1309377),	-- Black Druid Moose Mount
 mount(1309379),	-- White Druid Moose Mount
 mount(1309380),	-- Green Druid Moose Mount
-mount(1309381),	-- Gray Druid Moose Mount
 1.60.1.70450
 mount(1321200),	-- Verdant Sea Turtle
 mount(1321221),	-- Crimson Rooster
