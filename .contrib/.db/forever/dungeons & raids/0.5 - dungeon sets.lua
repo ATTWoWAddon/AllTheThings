@@ -2563,6 +2563,30 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(8912, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
+	q(8913, {	-- An Earnest Proposition [H] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8914, {	-- An Earnest Proposition [H] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8915, {	-- An Earnest Proposition [H] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8916, {	-- An Earnest Proposition [H] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8917, {	-- An Earnest Proposition [H] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8918, {	-- An Earnest Proposition [H] (classic, Shaman), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8919, {	-- An Earnest Proposition [H] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8920, {	-- An Earnest Proposition [H] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(8926, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
@@ -2609,6 +2633,102 @@ root(ROOTS.HiddenQuestTriggers, {
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 	q(8944, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8951, {	-- Anthion's Parting Words [A] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8952, {	-- Anthion's Parting Words [A] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8953, {	-- Anthion's Parting Words [A] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8954, {	-- Anthion's Parting Words [A] (classic, Paladin), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8955, {	-- Anthion's Parting Words [A] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8956, {	-- Anthion's Parting Words [A] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8958, {	-- Anthion's Parting Words [A] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8959, {	-- Anthion's Parting Words [A] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9016, {	-- Anthion's Parting Words [H] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9017, {	-- Anthion's Parting Words [H] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9018, {	-- Anthion's Parting Words [H] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9019, {	-- Anthion's Parting Words [H] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9020, {	-- Anthion's Parting Words [H] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8957, {	-- Anthion's Parting Words [H] (classic, Shaman), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9021, {	-- Anthion's Parting Words [H] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9022, {	-- Anthion's Parting Words [H] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8999, {	-- Saving the Best for Last [A] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9000, {	-- Saving the Best for Last [A] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9001, {	-- Saving the Best for Last [A] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9002, {	-- Saving the Best for Last [A] (classic, Paladin), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9003, {	-- Saving the Best for Last [A] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9004, {	-- Saving the Best for Last [A] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9005, {	-- Saving the Best for Last [A] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9006, {	-- Saving the Best for Last [A] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9007, {	-- Saving the Best for Last [H] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9008, {	-- Saving the Best for Last [H] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9014, {	-- Saving the Best for Last [H] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9009, {	-- Saving the Best for Last [H] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9010, {	-- Saving the Best for Last [H] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9011, {	-- Saving the Best for Last [H] (classic, Shaman), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9012, {	-- Saving the Best for Last [H] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9013, {	-- Saving the Best for Last [H] (classic, Warrior), likely completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 });
