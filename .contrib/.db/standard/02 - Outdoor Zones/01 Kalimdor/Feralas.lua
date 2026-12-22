@@ -1747,7 +1747,11 @@ maproot(KALIMDOR, FERALAS, {
 							{ "i", 9594 },	-- Wildkin Muisek
 							{ "i", 9618 },	-- Wildkin Muisek Vessel
 						},
-						cr = 2927,	-- Vicious Owlbeast
+						crs = {
+							2928,	-- Primitive Owlbeast
+							2929,	-- Savage Owlbeast
+							2927,	-- Vicious Owlbeast
+						},
 					}),
 				},
 			}),

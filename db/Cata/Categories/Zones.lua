@@ -9559,7 +9559,7 @@ q(25208,{awp=40003,coords=14440570005540,qg=40052,r=2,sourceQuest=25403}),
 q(25336,{awp=40003,coords=14440522004800,qg=39894,qi=9618,r=1,g={
 qo(1,{providers={{"i",9594}}})}}),
 q(3123,{coords=14440744004340,lvl=40,maps={1425},qg=8115,r=1,rwp=40003,sourceQuest=3122,u=2,g={
-qo(1,{cr=2927,providers={{"i",9594},{"i",9618}},u=2})}}),
+qo(1,{crs={2927,2928,2929},providers={{"i",9594},{"i",9618}},u=2})}}),
 q(4281,{coords=14440733005630,lvl=40,qs=11463,r=2,rwp=40003,sourceQuest=4135,u=2}),
 q(25304,{awp=40003,coords=14440460004910,isBreadcrumb=1,qg=3936,r=2}),
 q(25366,{awp=40003,coords=14440716005590,providers={{"o",142195}},qi=9266,r=1,sourceQuest=25365,g={
