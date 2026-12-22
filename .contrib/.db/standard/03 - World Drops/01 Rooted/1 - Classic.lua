@@ -6209,6 +6209,31 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				2931,	-- Zaricotl
 			},
 		}),
+		-- #else
+		i(5117, {	-- Vibrant Plume
+			maps = {
+				BADLANDS,
+				DEADWIND_PASS,
+				FELWOOD,
+				TANARIS,
+				THE_HINTERLANDS,
+				THOUSAND_NEEDLES,
+			},
+			crs = {
+				48138,	-- Brilliant Clayscraper
+				8207,	-- Emberwing
+				5429,	-- Fire Roc
+				7097,	-- Ironbeak Owl
+				7808,	-- Marauding Owlbeast
+				48137,	-- Monstrous Macaw
+				2830,	-- Parched Buzzard
+				2659,	-- Razorbeak Skylord
+				8210,	-- Razortalon
+				48155,	-- Saltspray Gull
+				7376,	-- Sky Shadow
+				2829,	-- Starving Buzzard
+			},
+		}),
 		-- #endif
 		i(9260, {	-- Volatile Rum
 			coords = {
