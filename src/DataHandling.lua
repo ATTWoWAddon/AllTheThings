@@ -672,12 +672,18 @@ app.AdjustParentProgress = AdjustParentProgress
 --   * the totals and visibility inside the group are incomplete
 --   * a DirectGroupUpdate inside the group's window is kept in 'update.deferred' for the caller to run afterwards
 local SliceStarted, SliceBudget, SliceCalls, CancellingUpdate = 0, 0, 0, nil
+-- The pausable Update which is running right now: counts the groups it has reached (in steps of 50)
+local SliceUpdate
+-- How many groups the last complete pausable Update of a top-level group reached, which is what the progress of
+-- its next one is measured against
+local LastGroupCounts = setmetatable({}, { __mode = "k" })
 local function CheckPause()
 	if CancellingUpdate then return true end
 	-- only look at the clock every so often
 	SliceCalls = SliceCalls + 1
 	if SliceCalls >= 50 then
 		SliceCalls = 0
+		SliceUpdate.count = SliceUpdate.count + 50
 		if debugprofilestop() - SliceStarted >= SliceBudget then
 			c_yield()
 			return CancellingUpdate
@@ -784,10 +790,18 @@ app.StartPausableUpdate = function(group)
 		window = window,
 		group = group,
 		co = c_create(function() TopLevelUpdateGroup(group) end),
+		count = 0,
 	}
 	PausedUpdates[window] = update
 	PausedUpdateCount = PausedUpdateCount + 1
 	return update
+end
+-- Returns about how far along a pausable Update is, as a whole number from 0 to 99, or nil when that isn't known
+-- (no earlier Update of the same group to measure it against). Changed filters or content can make it jump.
+app.GetPausableUpdatePercent = function(update)
+	local last = LastGroupCounts[update.group]
+	if not last then return end
+	return math.min(99, math.floor(100 * update.count / last))
 end
 -- Runs a pausable Update for 'budgetMs' milliseconds, or to its end without a budget.
 -- Returns true once the Update is complete
@@ -797,10 +811,15 @@ app.ContinuePausableUpdate = function(update, budgetMs)
 	if c_running() == update.co then return end
 	local check
 	if budgetMs then
-		SliceStarted, SliceBudget, SliceCalls = debugprofilestop(), budgetMs, 0
+		-- (SliceCalls carries over from the last slice, so that no groups are missing from the count)
+		SliceStarted, SliceBudget, SliceUpdate = debugprofilestop(), budgetMs, update
 		check = CheckPause
+	else
+		-- (the rest is done without counting)
+		update.uncounted = true
 	end
 	if ResumeUpdate(update, check) then
+		if not update.uncounted and update.count > 0 then LastGroupCounts[update.group] = update.count end
 		ReleaseUpdate(update)
 		return true
 	end

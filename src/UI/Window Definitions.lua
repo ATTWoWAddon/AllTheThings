@@ -2175,6 +2175,41 @@ local function BuildEarlyRows(self, rowData, data)
 	end
 end
 local PausedUpdateRunner
+-- While the Update of a window is spread over many frames, the totals of its root group are incomplete. Until it is
+-- done, that group has a 'summaryText' of its own instead, which says how far along the Update is once that is known
+-- (see GetPausableUpdatePercent in DataHandling).
+-- Called for each step of the Update. The row is only drawn anew when the text changes.
+local function ShowPausedUpdateProgress(self, update)
+	-- (replaced by another one during its own step: nothing would give the group its text back)
+	if self.__pausedUpdate ~= update then return end
+	local percent = app.GetPausableUpdatePercent(update)
+	-- (the game's own localized "Processing...")
+	local text = "|TInterface\\Icons\\INV_Misc_PocketWatch_01:0|t " .. (BLIZZARD_STORE_PROCESSING or "...")
+	if percent then text = text .. " " .. percent .. "%" end
+	local group = update.group
+	local current = rawget(group, "summaryText")
+	if current == text then return end
+	-- (a text the group had by itself, or was given by its OnUpdate meanwhile, is kept for afterwards)
+	if current ~= update.progressText then update.priorSummaryText = current end
+	update.progressText = text
+	group.summaryText = text
+	if self:IsShown() then
+		local row = self.Container.rows[1]
+		if row.ref == group then SetRowData(self, row, group) end
+	end
+end
+-- Forgets the Update of the window which is spread over many frames, if any, and gives its root group back the
+-- 'summaryText' it had (usually none of its own, so that the one of its Class shows again).
+-- Has to be used wherever such an Update ends, is cancelled or is replaced by another
+local function ClearPausedUpdate(self)
+	local update = self.__pausedUpdate
+	if not update then return end
+	self.__pausedUpdate = nil
+	local text = update.progressText
+	if text and rawget(update.group, "summaryText") == text then
+		update.group.summaryText = update.priorSummaryText
+	end
+end
 local function ReplayDeferredUpdates(deferred, from)
 	local DirectGroupUpdate = app.DirectGroupUpdate
 	for i=from,math.min(#deferred, from + 9) do
@@ -2182,7 +2217,7 @@ local function ReplayDeferredUpdates(deferred, from)
 	end
 end
 local function CompletePausedUpdate(self, update)
-	self.__pausedUpdate = nil
+	ClearPausedUpdate(self)
 	EndEarlyRows(self)
 	-- the remaining part of the Update (rows, events, OnUpdate of the window) happens as usual
 	self.__pausedUpdateDone = true
@@ -2213,13 +2248,16 @@ local function AwaitWindowUpdate(window)
 	AwaitedWindow, AwaitedUntil = window, GetTimePreciseSec() + AWAITED_SECONDS
 	if window.UpdateInBackground then window:UpdateInBackground() end
 end
+-- The last window other than the Main list which started such an Update while it was shown. The Main list takes far
+-- longer than any of them, so it lets that one go first instead of keeping it waiting (the Mini List, usually)
+local ShownWindow
 local function ContinuePausedUpdate(self, update)
 	-- replaced or finished in the meantime
 	if self.__pausedUpdate ~= update then return end
 	-- the window got other data in the meantime (a Mini List in another zone): that one has yet to be Updated
 	if update.group ~= self.data then
 		app.CancelPausableUpdate(update)
-		self.__pausedUpdate = nil
+		ClearPausedUpdate(self)
 		EndEarlyRows(self)
 		return
 	end
@@ -2229,6 +2267,14 @@ local function ContinuePausedUpdate(self, update)
 		local awaitedUpdate = awaited.__pausedUpdate
 		if awaitedUpdate and IsWindowAwaited(awaited) then
 			ContinuePausedUpdate(awaited, awaitedUpdate)
+			PausedUpdateRunner.RepeatNextFrame()
+			return
+		end
+	end
+	if self.IsTopLevel and ShownWindow and not IsWindowAwaited(self) then
+		local shownUpdate = ShownWindow.__pausedUpdate
+		if shownUpdate and ShownWindow:IsShown() then
+			ContinuePausedUpdate(ShownWindow, shownUpdate)
 			PausedUpdateRunner.RepeatNextFrame()
 			return
 		end
@@ -2246,31 +2292,45 @@ local function ContinuePausedUpdate(self, update)
 	end
 	-- (the rows are built in a frame of their own: together with the last part of the Update that frame would be too long)
 	if update.walked then
+		-- app.PrintDebug("PU:Complete",self.Suffix,"after",GetTimePreciseSec() - update.dbgStart)
 		CompletePausedUpdate(self, update)
 		return
 	end
 	local Timing = app.Timing
 	local started = Timing and Timing.Enabled and Timing.Begin()
+	-- if not update.dbgSteps then
+	-- 	update.dbgSteps = 0
+	-- 	app.PrintDebug("PU:FirstStep",self.Suffix,"waited",GetTimePreciseSec() - update.dbgStart)
+	-- end
+	-- update.dbgSteps = update.dbgSteps + 1
 	self:ToggleExtraFilters(true)
 	local done = app.ContinuePausableUpdate(update, budget)
 	self:ToggleExtraFilters()
 	-- (which window a long step belongs to: one which builds what it lists in one go shows up here)
 	if started then Timing.End("window sliced update: " .. tostring(self.Suffix), started) end
 	if done then
+		-- app.PrintDebug("PU:Walked",self.Suffix,"steps",update.dbgSteps,"groups",update.count,"after",GetTimePreciseSec() - update.dbgStart)
 		update.walked = true
 	elseif self.__earlyRows and self:IsShown() then
 		-- the Update is done with another of the groups which are shown as early rows: show that group itself now
 		local g = update.group.g
 		if g and GetLastStartedEarlyRow(g) ~= self.__earlyRowsLast then self:Update() end
 	end
+	ShowPausedUpdateProgress(self, update)
 	PausedUpdateRunner.RepeatNextFrame()
 end
 local function StartPausedUpdate(self)
 	if not PausedUpdateRunner then PausedUpdateRunner = app.CreateRunner("window-update") end
 	-- (this also cancels a previous one for the window)
 	local update = app.StartPausableUpdate(self.data)
+	-- (for debugging how long these Updates wait and take: enable all of the 'dbg' and 'PU:' lines together)
+	-- update.dbgStart = GetTimePreciseSec()
+	-- app.PrintDebug("PU:Start",self.Suffix,self.__pausedUpdate and "RESTARTED" or "NEW")
+	ClearPausedUpdate(self)
 	self.__pausedUpdate = update
+	if not self.IsTopLevel and self:IsShown() then ShownWindow = self end
 	self.HasPendingUpdate = true
+	ShowPausedUpdateProgress(self, update)
 	-- Early rows, where the window has them and no rows of an earlier Update to keep showing meanwhile
 	local rowData = self.rowData
 	if self.GetEarlyRow and (self.__earlyRows or not rowData or #rowData <= 1) then
@@ -2603,7 +2663,7 @@ local FieldDefaults = {
 				elseif self.__pausedUpdate then
 					-- being updated in one go instead
 					app.CancelPausableUpdate(self.__pausedUpdate)
-					self.__pausedUpdate = nil
+					ClearPausedUpdate(self)
 					EndEarlyRows(self)
 				end
 			end
