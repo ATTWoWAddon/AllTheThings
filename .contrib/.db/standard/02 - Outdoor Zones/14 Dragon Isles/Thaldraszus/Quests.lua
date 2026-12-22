@@ -986,7 +986,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						65267,	-- Smash'Em to Feathereens
 					},
 					provider = { "n", 183912 },	-- Harleen Chirpsnide
-					coord = { 50.0, 69.8, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.5, 70.7, THALDRASZUS },
+						{ 43.5, 72.1, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					groups = {
 						objective(1, {	-- 0/1 Hawthia Roc Muncher slain
 							provider = { "n", 184592 },	-- Hawthia Roc-Muncher
@@ -1000,7 +1005,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						65267,	-- Smash'Em to Feathereens
 					},
 					provider = { "n", 183912 },	-- Harleen Chirpsnide
-					coord = { 50.0, 69.8, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.5, 70.7, THALDRASZUS },
+						{ 43.5, 72.1, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					groups = {
 						i(190188),	-- The Chirpsnide Auto-Excre-Collector
 					},
@@ -1066,7 +1076,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						65475,	-- Rolling in the Screech
 					},
 					provider = { "n", 183912 },	-- Harleen Chirpsnide
-					coord = { 50.0, 69.8, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.5, 70.7, THALDRASZUS },
+						{ 43.5, 72.1, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					groups = {
 						objective(1, {	-- 0/20 Screechflight Talon
 							provider = { "i", 189981 },	-- Screechflight Talon
@@ -1112,7 +1127,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						65475,	-- Rolling in the Screech
 					},
 					provider = { "n", 183912 },	-- Harleen Chirpsnide
-					coord = { 50.0, 69.8, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.5, 70.7, THALDRASZUS },
+						{ 43.5, 72.1, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					groups = {
 						objective(1, {	-- 0/20 Bluefeather Egg
 							providers = {
@@ -1140,7 +1160,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						65287,	-- Separating the Yolk
 					},
 					provider = { "n", 183912 },	-- Harleen Chirpsnide
-					coord = { 43.5, 70.7, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.5, 70.7, THALDRASZUS },
+						{ 43.5, 72.1, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					groups = {
 						i(191681),	-- Im-PECK-able Screechflight Disguise
 					},
@@ -1148,7 +1173,12 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				q(66299, {	-- The Awaited Egg-splosion
 					sourceQuests = { 65778 },	-- Screechflight Potluck
 					provider = { "n", 183912 },	-- Harleen Chirpsnide
-					coord = { 43.5, 72.1, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.5, 70.7, THALDRASZUS },
+						{ 43.5, 72.1, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					qi = 191763,	-- Im-PECK-able Screechflight Disguise v2 (PQI!)
 					groups = {
 						objective(6, {	-- 0/1 Slay the Matriarch
