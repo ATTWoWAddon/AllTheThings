@@ -505,8 +505,10 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 30,
 			}),
 			q(14309, {	-- Calming the Kodo
+				description = "If there aren't any more kodos spawning, you may have luck killing the spawns around Shok'thokar (65, 68), (64, 77) and Shadowbreak Ravine (78, 76).",
 				sourceQuest = 14304,	-- Blood Theory
 				qg = 36048,	-- Thressa Amberglen
+				qi = 49144,	-- Soothing Broth (QI!)
 				coord = { 58.8, 46.4, DESOLACE },
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -519,6 +521,8 @@ maproot(KALIMDOR, DESOLACE, {
 					i(131344, {	-- Kodo Lead Chain
 						timeline = { ADDED_7_0_3 },
 					}),
+					--
+					n(36094),	-- Enraged Kodo
 				},
 			}),
 			q(5386, {	-- Catch of the Day
@@ -776,7 +780,9 @@ maproot(KALIMDOR, DESOLACE, {
 					}),
 					i(55911),	-- Stubborn Legguards
 					--
-					i(49166),	-- Spear of the Kolkar Khan (QI!)
+					i(49166, {	-- Spear of the Kolkar Khan (QI!)
+						description = "To progress this quest, you must talk to & ride Khan Leh'Prah.",
+					}),
 				},
 			}),
 			q(14339, {	-- Delivery Device
