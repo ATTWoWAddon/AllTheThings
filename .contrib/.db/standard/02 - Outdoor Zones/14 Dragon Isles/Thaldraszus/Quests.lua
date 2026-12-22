@@ -1021,7 +1021,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						65267,	-- Smash'Em to Feathereens
 					},
 					provider = { "n", 184591 },	-- Segallia
-					coord = { 50.0, 69.8, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.4, 72.0, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					groups = {
 						objective(1, {	-- 0/1 Feather-Plucker 3300 Gears
 							providers = {
@@ -1111,7 +1115,11 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						65475,	-- Rolling in the Screech
 					},
 					provider = { "n", 184591 },	-- Segallia
-					coord = { 50.0, 69.8, THALDRASZUS },
+					coords = {	-- she moves as you do her quests, in any order
+						{ 43.0, 71.4, THALDRASZUS },
+						{ 43.4, 72.0, THALDRASZUS },
+						{ 50.0, 69.8, THALDRASZUS },
+					},
 					qi = 189454,	-- Feather-Plucker 3300 (PQI!)
 					groups = {
 						objective(1, {	-- 0/6 Hatchling Feather
