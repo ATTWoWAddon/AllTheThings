@@ -709,6 +709,7 @@ L.KEYBIND_OPEN_TOOLTIP = "開啟遊戲選項中的「按鍵綁定」。ATT 的�
 L.KEYBIND_PREVIOUS_PROFILE = "啟用上一個設定檔"
 L.KEYBIND_REFRESH_COLLECTIONS = "重新整理收藏"
 L.KEYBIND_TARGET_MINI_LIST = "開啟目標的小列表"
+L.KEYBIND_TARGET_QUEST_ITEM = "對目標使用任務物品"
 L.KEYBIND_TOOLTIPS = "指標提示資訊"
 L.KEYBIND_UNAVAILABLE = "不適用"
 L.KEYBIND_WINDOW_EMPTY = "尚未為「視窗 %d」選擇視窗。請到 ATT 設定的「按鍵綁定」頁面選擇。"
