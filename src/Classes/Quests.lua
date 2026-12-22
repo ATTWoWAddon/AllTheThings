@@ -2330,16 +2330,21 @@ app.AddEventHandler("OnLoad", function()
 						-- its own text and color, and the Objective is then left out of the Contains list
 						local merged = app.TooltipMergedObjectives
 						local attObjectives
-						local g = reference.g
-						if g and merged then
+						-- (a popout moves the Objectives into their own header, so look one header deep too)
+						local function FindObjectives(g)
 							for _,o in ipairs(g) do
 								-- (hidden ones too: a finished Objective is hidden, but the game still shows its line)
-							if o.objectiveID and not o.sourceIgnored and not o.skipContains then
-									attObjectives = attObjectives or {}
-									attObjectives[o.objectiveID] = o
+								if o.objectiveID then
+									if not o.sourceIgnored and not o.skipContains then
+										attObjectives = attObjectives or {}
+										attObjectives[o.objectiveID] = o
+									end
+								elseif o.g and o.__type == "RawText" then
+									FindObjectives(o.g)
 								end
 							end
 						end
+						if reference.g and merged then FindObjectives(reference.g) end
 						for i,objective in ipairs(objectives) do
 							local text = objective.text;
 							if text then
