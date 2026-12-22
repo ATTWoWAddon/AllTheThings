@@ -1398,7 +1398,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							i(105004),	-- Smoldering Drakescale Bracers LFR
 							i(104985),	-- Swift Serpent Signet LFR
 							i(104990),	-- Thranok's Shattering Helm LFR
-							i(104737),	-- Unrepentant Heels LFR
+							i(104986),	-- Unrepentant Heels LFR (reused for Celestial dungeons in Mists Classic)
 							i(105005),	-- Windfire Legplates LFR
 						})),
 						cr(71466, e(864, {	-- Iron Juggernaut
@@ -2211,7 +2211,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(104755),	-- Smoldering Drakescale Bracers Normal
 						i(104736),	-- Swift Serpent Signet Normal
 						i(104741),	-- Thranok's Shattering Helm Normal
-						i(103778),	-- Unrepentant Heels Normal
+						i(104737),	-- Unrepentant Heels Normal
 						i(104756),	-- Windfire Legplates Normal
 					})),
 					cr(71466, e(864, {	-- Iron Juggernaut
@@ -3063,7 +3063,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(103865),	-- Smoldering Drakescale Bracers Heroic
 						i(103842),	-- Swift Serpent Signet Heroic
 						i(103892),	-- Thranok's Shattering Helm Heroic
-						i(105235),	-- Unrepentant Heels Heroic
+						i(103778),	-- Unrepentant Heels Heroic
 						i(103907),	-- Windfire Legplates Heroic
 						n(WARFORGED, {
 							i(105240),	-- Arcsmasher Bracers Heroic WF
@@ -3086,7 +3086,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							i(105253),	-- Smoldering Drakescale Bracers Heroic WF
 							i(105234),	-- Swift Serpent Signet Heroic WF
 							i(105239),	-- Thranok's Shattering Helm Heroic WF
-							i(104488),	-- Unrepentant Heels Heroic WF
+							i(105235),	-- Unrepentant Heels Heroic WF
 							i(105254),	-- Windfire Legplates Heroic WF
 						}),
 					})),
@@ -4073,7 +4073,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(104506),	-- Smoldering Drakescale Bracers Mythic
 						i(104487),	-- Swift Serpent Signet Mythic
 						i(104492),	-- Thranok's Shattering Helm Mythic
-						i(105484),	-- Unrepentant Heels Mythic
+						i(104488),	-- Unrepentant Heels Mythic
 						i(104507),	-- Windfire Legplates Mythic
 						n(WARFORGED, {
 							i(105489),	-- Arcsmasher Bracers Mythic WF
@@ -4096,7 +4096,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							i(105502),	-- Smoldering Drakescale Bracers Mythic WF
 							i(105483),	-- Swift Serpent Signet Mythic WF
 							i(105488),	-- Thranok's Shattering Helm Mythic WF
-							i(105488),	-- Unrepentant Heels Mythic WF
+							i(105484),	-- Unrepentant Heels Mythic WF
 							i(105503),	-- Windfire Legplates Mythic WF
 						}),
 					})),
