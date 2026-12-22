@@ -16,7 +16,7 @@ local GREAT_ODYN_AND_THE_FIRELORD = createHeader({
 		pt = "O Grande Odyn e o Senhor do Fogo",
 		ru = "Великий Один и Повелитель Огня",
 		cn = "伟大的奥丁与炎魔之王",
-		tw = "Great Odyn and the Firelord",	-- TODO: verify it.
+		tw = "偉大的歐丁及炎魔",
 	},
 });
 local THE_WANDERER_AND_THE_SERPENT = createHeader({
@@ -33,7 +33,7 @@ local THE_WANDERER_AND_THE_SERPENT = createHeader({
 		pt = "O Andarilho e a Serpente",
 		ru = "Странник и змей",
 		cn = "流浪者与蛇",
-		tw = "The Wanderer and the Serpent",	-- TODO: verify it.
+		tw = "漫遊者與毒蛇",
 	},
 });
 local HALLS_OF_GOLD_AND_GLORY = createHeader({
@@ -50,7 +50,7 @@ local HALLS_OF_GOLD_AND_GLORY = createHeader({
 		pt = "Os Salões de Ouro e Glória",
 		ru = "Чертоги золота и славы",
 		cn = "黄金与荣耀的殿堂",
-		tw = "Halls of Gold and Glory",	-- TODO: verify it.
+		tw = "黃金與榮耀之殿",
 	},
 });
 local THE_KEEPERS_EYE = createHeader({
@@ -67,7 +67,7 @@ local THE_KEEPERS_EYE = createHeader({
 		pt = "O Olho do Guardião",
 		ru = "Глаз Хранителя",
 		cn = "守护者之眼",
-		tw = "The Keeper's Eye",	-- TODO: verify it.
+		tw = "守衛者之眼",
 	},
 });
 local FIRST_OF_THE_VALKYR = createHeader({
@@ -84,7 +84,7 @@ local FIRST_OF_THE_VALKYR = createHeader({
 		pt = "A Primeira das Val'kyren",
 		ru = "Первая из валь'кир",
 		cn = "首位瓦格里",
-		tw = "First of the Val'kyr",	-- TODO: verify it.
+		tw = "第一位華爾琪",
 	},
 });
 local THE_SEALING_OF_THE_HALLS_OF_VALOR = createHeader({
@@ -101,7 +101,7 @@ local THE_SEALING_OF_THE_HALLS_OF_VALOR = createHeader({
 		pt = "O Selamento dos Salões da Bravura",
 		ru = "Печать на Чертогах Доблести",
 		cn = "封印英灵殿",
-		tw = "The Sealing of the Halls of Valor",	-- TODO: verify it.
+		tw = "封印英靈殿",
 	},
 });
 local HIS_NAME_IS_DRAGONBLOOD = createHeader({

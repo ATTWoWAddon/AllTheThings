@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ativar todas",	-- TODO: verify it.
 		ru = "Активировать все",	-- TODO: verify it.
 		cn = "全部激活",	-- TODO: verify it.
-		tw = "全部啟用",	-- TODO: verify it.
+		tw = "全部啟用",
 	},
 })

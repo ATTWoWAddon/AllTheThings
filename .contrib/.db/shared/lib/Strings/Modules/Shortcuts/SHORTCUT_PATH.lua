@@ -4,5 +4,6 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Path",
+		tw = "路徑",
 	},
 })

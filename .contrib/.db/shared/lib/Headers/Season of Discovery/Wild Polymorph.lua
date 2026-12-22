@@ -12,7 +12,7 @@ WILD_POLYMORPH = createHeader({	-- Wild Polymorph
 		pt = "Polimorfo Selvagem",
 		ru = "Дикий полиморф",
 		cn = "野生多晶型物",
-		tw = "Wild Polymorph",	-- TODO: verify it.
+		tw = "狂野變形",
 	},
 	description = {
 		en = "Cast Polymorph on critters afflicted by Wild Polymorph to turn them back into apprentices. Each one will give you a note. Collect 6 notes to learn the rune.",

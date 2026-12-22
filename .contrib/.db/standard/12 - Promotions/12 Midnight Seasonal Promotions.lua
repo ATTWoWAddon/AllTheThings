@@ -76,7 +76,7 @@ local FANTA = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "芬达",
-		tw = "Fanta",
+		tw = "芬達",
 	},
 	description = {
 		en = "Go to https://www.coca-cola.com/us/en/offerings/fanta/wanta-fanta/come-get-it, play a short game and get 1 reward per week. Sweepstakes starts on April 1, 2026 and ends at 11:59 pm ET on July 30, 2026 or once all rewards have been claimed, whichever occurs first. 2392 of each reward available per week. Resets at 12:00 am ET weekly. No purchase necessary.",
@@ -97,6 +97,7 @@ local DUNGEONS_AND_DRAGONS = createHeader({
 	icon = 134153,
 	text = {
 		en = "Dungeons & Dragons",
+		tw = "龍與地下城（D&D）",
 	},
 	description = {
 		en = "Special ingame items available alongside purchase of the D&D: World of Warcraft Ultimate or Collector Edition bundles.",
