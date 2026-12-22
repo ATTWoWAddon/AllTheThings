@@ -1130,9 +1130,11 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 						},
 					}),
 					-- #if OBJECTIVES
-					i(60739, {	-- Twilight Slaver's Key
-						provider = { "o", 205097 },	-- Slavemaster's Coffer
+					o(205097, {	-- Slavemaster's Coffer
 						coord = { 62.8, 59.5, DEEPHOLM },
+						groups = {
+							i(60739),	-- Twilight Slaver's Key
+						},
 					}),
 					-- #endif
 					i(61488),	-- Bondbreaker Gauntlets
