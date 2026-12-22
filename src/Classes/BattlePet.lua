@@ -65,8 +65,12 @@ local CollectedSpeciesHelper = setmetatable({}, {
 	end
 });
 -- Species whose copy limit reported by the game is wrong: [speciesID] = the real limit
+-- These are learned once per account and can't be caged, but the game reports a limit of 3.
+-- Remove a species once Blizzard corrects its limit.
 local MaxCopyExceptions = {
-	-- none known yet
+	[4684] = 1,	-- Timbered Sky Snakelet (In-Game Shop)
+	[4811] = 1,	-- Hopeflutter (Midnight Collector's Edition)
+	[4812] = 1,	-- Doomfeathers (Midnight Collector's Edition)
 }
 -- Optional (Track:BattlePetMaxCopies): a species is only 'saved' once the most copies the game allows are owned.
 -- It still counts as one collected Thing as soon as one copy is owned.
@@ -103,6 +107,19 @@ local CanBattleHelper = setmetatable({}, {
 local PetIDSpeciesIDHelper
 -- [speciesID] = how many owned copies are level 25 and Rare (filled by ScanMaxedCopies)
 local MaxedSpeciesHelper, MaxedSpeciesScanned = {}, nil
+-- [speciesID] = how many owned copies the game told level and quality of (filled by ScanMaxedCopies)
+local ReadableSpeciesHelper = {}
+-- [speciesID] = the level 25 Rare count from the last time every owned copy could be read, on any character.
+-- The game doesn't tell the level of pets which are locked to the other faction (e.g. Horde Fanatic for the Alliance),
+-- so their count comes from here. Kept account-wide, see OnSavedVariablesAvailable.
+local KnownMaxedCounts = {}
+-- Whether the pet is locked to the other faction
+local function IsPetOfOtherFaction(petID)
+	local GetPetSummonInfo, PetJournalError = C_PetJournal.GetPetSummonInfo, Enum and Enum.PetJournalError
+	if not GetPetSummonInfo or not PetJournalError then return false end
+	local _, reason = GetPetSummonInfo(petID)
+	return reason ~= nil and reason == PetJournalError.InvalidFaction
+end
 -- Counts the level 25 Rare copies of every species; returns whether any count changed since the last scan.
 -- The journal list only shows pets which pass its filters, so it only adds pet IDs; levels and quality are read by pet ID.
 local function ScanMaxedCopies()
@@ -113,22 +130,31 @@ local function ScanMaxedCopies()
 			PetIDSpeciesIDHelper[petID] = speciesID
 		end
 	end
-	local maxed, released = {}, nil
+	local maxed, readable, released = {}, {}, nil
 	for petID in pairs(PetIDSpeciesIDHelper) do
 		local speciesID, _, level, _, _, _, _, _, _, _, _, _, _, _, canBattle = C_PetJournal_GetPetInfoByPetID(petID)
 		if not speciesID then
 			-- released or caged since it was seen
 			released = released or {}
 			released[#released + 1] = petID
-		elseif canBattle and level and level >= MAX_PET_LEVEL then
+		elseif canBattle and level and level > 0 then
 			local rarity = select(5, C_PetJournal_GetPetStats(petID))
-			if rarity and rarity >= RARE_QUALITY then
+			if level >= MAX_PET_LEVEL and rarity and rarity >= RARE_QUALITY then
 				maxed[speciesID] = (maxed[speciesID] or 0) + 1
+				readable[speciesID] = (readable[speciesID] or 0) + 1
+			elseif rarity and not IsPetOfOtherFaction(petID) then
+				readable[speciesID] = (readable[speciesID] or 0) + 1
 			end
 		end
 	end
 	if released then
 		for _,petID in ipairs(released) do PetIDSpeciesIDHelper[petID] = nil end
+	end
+	-- Remember the count of every species whose copies could all be read, for characters who can't read them
+	for speciesID,count in pairs(readable) do
+		if count >= CollectedSpeciesHelper[speciesID] then
+			KnownMaxedCounts[speciesID] = maxed[speciesID] or 0
+		end
 	end
 	local changed = not MaxedSpeciesScanned
 	if not changed then
@@ -141,25 +167,36 @@ local function ScanMaxedCopies()
 			end
 		end
 	end
-	MaxedSpeciesHelper, MaxedSpeciesScanned = maxed, true
+	MaxedSpeciesHelper, ReadableSpeciesHelper, MaxedSpeciesScanned = maxed, readable, true
 	return changed
 end
+-- Returns the level 25 Rare count, or nil when copies can't be read here and no character has read them yet
 local function GetMaxedCount(speciesID)
 	if not MaxedSpeciesScanned then ScanMaxedCopies() end
-	return MaxedSpeciesHelper[speciesID] or 0
+	local count = MaxedSpeciesHelper[speciesID] or 0
+	local owned = CollectedSpeciesHelper[speciesID]
+	if (ReadableSpeciesHelper[speciesID] or 0) >= owned then return count end
+	local known = KnownMaxedCounts[speciesID]
+	-- (copies can be gone since they were read)
+	if known then return math.max(count, math.min(known, owned)) end
+	if count > 0 then return count end
 end
--- Returns the level 25 Rare count and how many are needed, when level and quality are tracked for this species
+-- Returns the level 25 Rare count and how many are needed, when level and quality are tracked for this species.
+-- Nothing is returned when the count isn't known, then only the copies count.
 local function GetProgressionProgress(speciesID)
 	if not speciesID or not IsTrackingMaxProgression() or not CanBattleHelper[speciesID] then return end
+	local maxed = GetMaxedCount(speciesID)
+	if not maxed then return end
 	local _, limit = GetOwnedAndLimit(speciesID)
-	return GetMaxedCount(speciesID), IsTrackingMaxCopies() and limit or 1
+	return maxed, IsTrackingMaxCopies() and limit or 1
 end
 -- Returns the owned count and limit only when max copies are tracked and the species allows more than one copy,
--- or more copies are owned than the limit allows (a lowered limit or an old character can leave e.g. 3/1)
+-- or more copies are owned than the limit allows (a lowered limit or an old character can leave e.g. 3/1),
+-- or none is owned yet (0/1 or 0/3 tells how many to get). A species the game doesn't know the limit of has none.
 local function GetCopyProgress(speciesID)
 	if not speciesID or not IsTrackingMaxCopies() then return end
 	local owned, limit = GetOwnedAndLimit(speciesID)
-	if limit > 1 or owned > limit then
+	if limit > 1 or owned > limit or (owned < 1 and (MaxCopyExceptions[speciesID] or SpeciesLimitHelper[speciesID])) then
 		return owned, limit
 	end
 end
@@ -245,12 +282,12 @@ app.CreateSpecies = app.CreateClass(CLASSNAME, KEY, {
 		local text = t.link or cache.GetCachedField(t, "text", CacheInfo);
 		if not text then return text end
 		local id = t[KEY]
-		if CollectedSpeciesHelper[id] < 1 then return text end
-		-- Show the owned count (e.g. 2/3) and the level 25 Rare count (e.g. 1/3 25 Rare) once a copy is owned
+		-- Show the owned count (e.g. 2/3), and once a copy is owned the level 25 Rare count (e.g. 1/3 25 Rare)
 		local parts
 		local owned, limit = GetCopyProgress(id)
 		if owned then parts = GetCopyProgressText(owned, limit) end
-		local maxed, needed = GetProgressionProgress(id)
+		local maxed, needed
+		if CollectedSpeciesHelper[id] > 0 then maxed, needed = GetProgressionProgress(id) end
 		if maxed then
 			local progression = GetProgressionText(maxed, needed)
 			parts = parts and (parts .. ", " .. progression) or progression
@@ -332,6 +369,8 @@ end)
 app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
 	if not currentCharacter[CACHE] then currentCharacter[CACHE] = {} end
 	if not accountWideData[CACHE] then accountWideData[CACHE] = {} end
+	if not accountWideData.BattlePetMaxedCounts then accountWideData.BattlePetMaxedCounts = {} end
+	KnownMaxedCounts = accountWideData.BattlePetMaxedCounts
 end)
 do
 local function SyncPetIDSpeciesIDHelper()

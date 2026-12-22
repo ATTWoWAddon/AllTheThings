@@ -1,5 +1,6 @@
 -- Run from the repository root: lua5.1 tests/battle-pet-progression.lua
--- Exercises the Max Copies and Max Level & Rare battle pet rules without the game UI.
+-- Exercises the Max Copies and Max Level & Rare battle pet rules without the game UI, including pets of the other
+-- faction (the game doesn't tell their level), corrected copy limits and the count of species which aren't owned.
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = arg[1] or "."
 local total = 0
@@ -19,14 +20,18 @@ local last = assert(source:find("PetIDSpeciesIDHelper = setmetatable", 1, true))
 local helpers = source:sub(first, last - 1) .. [[
 PetIDSpeciesIDHelper = KnownPets
 return { IsSpeciesSaved = IsSpeciesSaved, GetProgressionProgress = GetProgressionProgress, ScanMaxedCopies = ScanMaxedCopies,
-	OnSetVisibility = OnSetVisibilityForMissingCopies }
+	OnSetVisibility = OnSetVisibilityForMissingCopies, GetCopyProgress = GetCopyProgress,
+	ForgetOwned = function(id) CollectedSpeciesHelper[id] = nil end,	-- like PET_JOURNAL_PET_DELETED
+	SetKnown = function(known) KnownMaxedCounts = known end }
 ]]
 
--- journal: { [petID] = { species, level, rarity } }; species: { [speciesID] = { owned, limit, canBattle } }
+-- journal: { [petID] = { species, level, rarity, otherFaction } }; species: { [speciesID] = { owned, limit, canBattle } }
 local function fixture(settings, species, journal, listed)
 	local env = setmetatable({
 		KEY = "speciesID",
 		KnownPets = {},
+		Enum = { PetJournalError = { None = 0, InvalidFaction = 3 } },
+		C_PetJournal = { GetPetSummonInfo = function(petID) local p = journal[petID]; return not p[4], p[4] and 3 or 0 end },
 		app = { Settings = { Get = function(_, key) return settings[key] end } },
 		C_PetJournal_GetNumCollectedInfo = function(id) local s = species[id]; if s then return s[1], s[2] end return 0, 3 end,
 		C_PetJournal_GetPetInfoBySpeciesID = function(id) local s = species[id]; return "Name", 1, 1, nil, nil, "", nil, s and s[3] end,
@@ -84,5 +89,46 @@ journal.f[3] = 4
 check(h.ScanMaxedCopies() == true and (h.GetProgressionProgress(3)) == 3, "a Battle-Stone upgrade is picked up by pet ID")
 check(h.IsSpeciesSaved(3), "all three copies level 25 Rare saves the species")
 journal.e = nil
+species[3][1] = 2
+h.ForgetOwned(3)
 check(h.ScanMaxedCopies() == true and (h.GetProgressionProgress(3)) == 2 and env.KnownPets.e == nil, "released pets are forgotten")
+
+-- Pets of the other faction: either the game leaves their level and quality out, or it tells wrong ones
+local known = {}
+local fanatics = { [10] = { 1, 1, true }, [11] = { 2, 3, true } }
+local mine = { g = { 10, 25, 4 }, i = { 11, 25, 4 }, j = { 11, 25, 4 } }
+local list = { "g", "i", "j" }
+h = fixture({ [PROGRESSION] = true, [COPIES] = true }, fanatics, mine, list)
+h.SetKnown(known)
+check(h.IsSpeciesSaved(10) and known[10] == 1 and known[11] == 2, "counts are remembered by a character who can read them")
+for _,hidden in ipairs({ { nil, nil }, { 0, nil }, { 1, 2 } }) do
+	local theirs = { g = { 10, hidden[1], hidden[2], true }, i = { 11, hidden[1], hidden[2], true }, j = { 11, hidden[1], hidden[2], true } }
+	h = fixture({ [PROGRESSION] = true }, fanatics, theirs, list)
+	h.SetKnown({})
+	check(h.GetProgressionProgress(10) == nil and h.IsSpeciesSaved(10), "never read: no wrong 0/1, only the copies count")
+	h = fixture({ [PROGRESSION] = true, [COPIES] = true }, fanatics, theirs, list)
+	h.SetKnown(known)
+	maxed, needed = h.GetProgressionProgress(10)
+	check(maxed == 1 and needed == 1 and h.IsSpeciesSaved(10), "the other faction uses the remembered count")
+	maxed, needed = h.GetProgressionProgress(11)
+	check(maxed == 2 and needed == 3 and not h.IsSpeciesSaved(11), "remembered counts still need every copy")
+	check(known[10] == 1 and known[11] == 2, "and don't overwrite it")
+end
+fanatics[11][1] = 1
+h = fixture({ [PROGRESSION] = true }, fanatics, { i = { 11, nil, nil, true } }, { "i" })
+h.SetKnown(known)
+check((h.GetProgressionProgress(11)) == 1, "no more than the owned copies")
+h = fixture({ [PROGRESSION] = true }, fanatics, { i = { 11, 3, 4 } }, { "i" })
+h.SetKnown(known)
+check((h.GetProgressionProgress(11)) == 0 and known[11] == 0 and not h.IsSpeciesSaved(11), "a low level pet which can be read still counts as such")
+
+-- Copy limits
+local limits = { [4684] = { 1, 3, true }, [20] = { 0, 3, true }, [21] = { 0, 1, true }, [22] = { 1, 1, true }, [23] = { 0, nil, true }, [4811] = { 0, 3, true } }
+h = fixture({ [COPIES] = true }, limits, {}, {})
+local function Copies(id) local o, l = h.GetCopyProgress(id); return o and (o .. "/" .. l) end
+check(h.IsSpeciesSaved(4684) and Copies(4684) == nil, "a species with a corrected limit is done with one copy")
+check(Copies(20) == "0/3" and Copies(21) == "0/1" and Copies(4811) == "0/1", "species which aren't owned show how many there are to get")
+check(Copies(22) == nil and Copies(23) == nil, "nothing for 1/1, or without a known limit")
+h = fixture({}, limits, {}, {})
+check(Copies(20) == nil, "nothing with Max Copies off")
 print("Battle pet progression tests passed: " .. total .. " checks")
