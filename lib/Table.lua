@@ -7,10 +7,111 @@ local _, app = ...;
 -- Encapsulates the functionality concerning consistent and complex operations on Lua Tables
 
 -- Global locals
-local pairs, select, table_concat,next
-	= pairs, select, table.concat,next
+local pairs, select, table_concat,next,type,math_floor
+	= pairs, select, table.concat,next,type,math.floor
 
 -- App locals
+
+-- Coordinates
+-- 'coords' holds every point of a Thing, whatever map it is on. The Parser writes a point as one number,
+-- 'mapID * 1e10 + x * 1e7 + y * 100' (x and y with 2 decimals, 5 digits each): { 51.84, 48.53 } on map 2393 is
+-- 2393 05184 04853. A single point is the number itself, more are a list of them, sorted by map.
+-- Points made while playing, and those a number can't hold (negative or more precise), are { x, y, mapID } in a list.
+-- Always read them with the functions below.
+local function NextCoord(coords, i)
+	i = i + 1;
+	local point;
+	if type(coords) ~= "number" then
+		point = coords[i];
+		if not point then return; end
+	elseif i == 1 then
+		point = coords;
+	else
+		return;
+	end
+	if type(point) == "number" then
+		local xy = point % 1e10;
+		local y = xy % 1e5;
+		return i, (xy - y) / 1e7, y / 100, (point - xy) / 1e10;
+	end
+	return i, point[1], point[2], point[3];
+end
+local function MapOfPoint(point)
+	return type(point) == "number" and math_floor(point / 1e10) or point[3];
+end
+local function NextCoordMap(coords, i)
+	if type(coords) == "number" then
+		if i == 0 then return 1, math_floor(coords / 1e10); end
+		return;
+	end
+	local mapID, listed;
+	for index=i+1,#coords do
+		mapID = MapOfPoint(coords[index]);
+		listed = nil;
+		-- the points of a map are usually next to each other, so look backwards
+		for j=index-1,1,-1 do
+			if MapOfPoint(coords[j]) == mapID then
+				listed = true;
+				break;
+			end
+		end
+		if not listed then return index, mapID; end
+	end
+end
+-- Iterates every point, without making any tables:
+--	for _,x,y,mapID in app.EachCoord(group.coords) do
+app.EachCoord = function(coords)
+	return NextCoord, coords, 0;
+end
+-- Iterates the maps which have a point, each of them once:
+--	for _,mapID in app.EachCoordMap(group.coords) do
+app.EachCoordMap = function(coords)
+	return NextCoordMap, coords, 0;
+end
+-- Whether any of the points is on the map
+app.HasCoordOnMap = function(coords, mapID)
+	if not mapID then return; end
+	if type(coords) == "number" then
+		return math_floor(coords / 1e10) == mapID;
+	end
+	for i=1,#coords do
+		if MapOfPoint(coords[i]) == mapID then return true; end
+	end
+end
+-- Adds the points to a list, as they are stored. The points themselves are not copied.
+app.AppendCoords = function(list, coords)
+	if type(coords) == "number" then
+		list[#list + 1] = coords;
+	else
+		for i=1,#coords do
+			list[#list + 1] = coords[i];
+		end
+	end
+	return list;
+end
+-- Converts points by map, { [mapID] = { { x, y }, ... } } (what the source files and the exploration harvest use),
+-- to the format of 'coords', and back
+app.CoordsFromMaps = function(byMap)
+	local coords = {};
+	for mapID,points in pairs(byMap) do
+		for i=1,#points do
+			coords[#coords + 1] = { points[i][1], points[i][2], mapID };
+		end
+	end
+	return coords;
+end
+app.CoordsByMap = function(coords)
+	local byMap = {};
+	for _,x,y,mapID in NextCoord,coords,0 do
+		local points = byMap[mapID];
+		if not points then
+			points = {};
+			byMap[mapID] = points;
+		end
+		points[#points + 1] = { x, y };
+	end
+	return byMap;
+end
 
 -- Module locals
 app.contains = function(arr, value)

@@ -14,21 +14,15 @@ ach(733,{phase=17})}})}}),
 prof(171,{awp=10100,g={
 x(1,{requireSkill=171}),
 x(2,{awp=20003,requireSkill=171,g={
-q(10906,{altQuests={10905,10907},awp=20005,coords={
-[1944]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10902,{altQuests={10897,10899},awp=20005,coords={
-[1955]={{45.8,20.4}}},cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qgs={19052},requireSkill=171,rwp=40300,sourceQuests={10906},g={
+q(10906,{altQuests={10905,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300}),
+q(10902,{altQuests={10897,10899},awp=20005,coords=19550458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qgs={19052},requireSkill=171,rwp=40300,sourceQuests={10906},g={
 r(28677,{requireSkill=28677})}}),
-q(10905,{altQuests={10906,10907},awp=20005,coords={
-[1944]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10897,{altQuests={10899,10902},awp=20005,coords={
-[1946]={{44.1,36.6}}},cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qgs={17909},requireSkill=171,rwp=40300,sourceQuests={10905},g={
+q(10905,{altQuests={10906,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300}),
+q(10897,{altQuests={10899,10902},awp=20005,coords=19460441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qgs={17909},requireSkill=171,rwp=40300,sourceQuests={10905},g={
 qo(1,{crs={17975},providers={{"i",31744}},requireSkill=171}),
 r(28675,{requireSkill=28675})}}),
-q(10907,{altQuests={10905,10906},awp=20005,coords={
-[1944]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10899,{altQuests={10897,10902},awp=20005,coords={
-[1953]={{44.1,36.6}}},cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qgs={22427},requireSkill=171,rwp=40300,sourceQuests={10907},g={
+q(10907,{altQuests={10905,10906},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300}),
+q(10899,{altQuests={10897,10902},awp=20005,coords=19530441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qgs={22427},requireSkill=171,rwp=40300,sourceQuests={10907},g={
 r(28672,{requireSkill=28672})}})}})}}),
 prof(261,{c={3},description="Lets the Hunter train their pet with various abilities that they have learned.\n\nGets replaced by the Pet Talent Trees in Wrath.",lvl=10,rwp=30002,g={
 r(24493,{lvl=20,rank=1}),
@@ -217,14 +211,10 @@ r(36128,{learnedAt=260,phase=17,requireSkill=9787}),
 r(36126,{learnedAt=260,phase=17,requireSkill=9787})}})}}),
 x(1,{awp=10100,requireSkill=164,g={
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords={
-[1455]={{50.2,42.6}}},cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={5164},r=2,requireSkill=164,rwp=40003}),
-q(5301,{altQuests={5283,5284,5302},coords={
-[1454]={{79.8,23.8}}},cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={11177},r=1,requireSkill=164,rwp=40003}),
-q(5284,{altQuests={5283,5301,5302},coords={
-[1455]={{49.8,45}}},cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11146},r=2,requireSkill=164,rwp=40003}),
-q(5302,{altQuests={5283,5284,5301},coords={
-[1454]={{79.6,23.6}}},cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11178},r=1,requireSkill=164,rwp=40003})}})}})}),
+q(5283,{altQuests={5284,5301,5302},coords=14550502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={5164},r=2,requireSkill=164,rwp=40003}),
+q(5301,{altQuests={5283,5284,5302},coords=14540798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={11177},r=1,requireSkill=164,rwp=40003}),
+q(5284,{altQuests={5283,5301,5302},coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11146},r=2,requireSkill=164,rwp=40003}),
+q(5302,{altQuests={5283,5284,5301},coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11178},r=1,requireSkill=164,rwp=40003})}})}})}),
 prof(185,{awp=10100,g={
 x(1,{requireSkill=185,g={
 ach(123,{requireSkill=185}),
@@ -265,12 +255,9 @@ o(180752,{requireSkill=356,sym={{"gather","itemID",6359}}}),
 o(180902,{requireSkill=356,sym={{"gather","itemID",6359}}}),
 o(180684,{maps={1416,1434},requireSkill=356,sym={{"gather","itemID",21153,21150,21151}}}),
 o(180682,{maps={1413,1417,1419,1421,1424,1425,1435,1436,1437,1439,1440,1443,1444,1445,1446,1447},requireSkill=356,sym={{"gather","itemID",6358,21150,21151}}}),
-o(180656,{coords={
-[1442]={{50,40}}},requireSkill=356,rwp=50100,sym={{"gather","itemID",21071,21151}}}),
-o(180663,{coords={
-[1442]={{50,40}}},requireSkill=356,rwp=50100,sym={{"gather","itemID",21071,21151}}}),
-o(180658,{coords={
-[1413]={{45,22},{46,38},{56,43}}},requireSkill=356,sym={{"gather","itemID",6522,21151,20708}}}),
+o(180656,{coords=14420500004000,requireSkill=356,rwp=50100,sym={{"gather","itemID",21071,21151}}}),
+o(180663,{coords=14420500004000,requireSkill=356,rwp=50100,sym={{"gather","itemID",21071,21151}}}),
+o(180658,{coords={14130450002200,14130460003800,14130560004300},requireSkill=356,sym={{"gather","itemID",6522,21151,20708}}}),
 o(180712,{maps={1425,1434,1444,1446,1447},requireSkill=356,sym={{"gather","itemID",13422,21228,21151}}}),
 o(180901,{maps={1434},requireSkill=356,sym={{"gather","itemID",21150,21151}}}),
 o(180655,{maps={1413,1421,1431,1433,1436,1439},requireSkill=356,sym={{"gather","itemID",21151,20709,20708}}}),
@@ -282,8 +269,7 @@ ach(129,{requireSkill=356}),
 h(-647,{requireSkill=356,g={
 o(182959,{maps={1951},requireSkill=356,sym={{"gather","itemID",27437,27513,27516,27442,27515,27511,22578}}}),
 o(182954,{maps={1946,1952},requireSkill=356,sym={{"gather","itemID",27513,27516,27438,27442,27515,27511,22578,27425}}}),
-o(182957,{coords={
-[1952]={{46.6,40.7},{59.6,59.85},{66,78.3}}},requireSkill=356,sym={{"gather","itemID",53064,27513,27516,27439,27438,27442,27515,27511,22578,27388}}}),
+o(182957,{coords={19520466004070,19520596005985,19520660007830},requireSkill=356,sym={{"gather","itemID",53064,27513,27516,27439,27438,27442,27515,27511,22578,27388}}}),
 o(182958,{maps={1951},requireSkill=356,sym={{"gather","itemID",27435,27513,27516,27442,27515,27511,22578}}}),
 o(182951,{maps={1951},requireSkill=356,sym={{"gather","itemID",22578,27513,27516,27442,27515,27511}}}),
 o(182956,{maps={1952},requireSkill=356,sym={{"gather","itemID",27438,27513,27516,27442,27515,27511,22578}}}),
@@ -307,19 +293,12 @@ o(1619,{learnedAt=15,maps={1411,1412,1420,1421,1426,1429,1432,1433,1436,1438,143
 o(3726,{learnedAt=15,maps={1413},requireSkill=182,sym={{"gather","itemID",2449,5056}}}),
 o(2042,{learnedAt=160,maps={1417,1418,1424,1425,1434,1435,1445},requireSkill=182,sym={{"gather","itemID",3818}}}),
 o(2866,{learnedAt=205,maps={1418,1419,1427,1446},requireSkill=182,sym={{"gather","itemID",4625}}}),
-o(142144,{coords={
-[1425]={{55.8,68.1},{57,81},{58,41.2}},
-[1946]={{17.25,9.2},{74.4,92.2}}},learnedAt=245,maps={1443},requireSkill=182,sym={{"gather","itemID",8845}}}),
+o(142144,{coords={14250558006810,14250570008100,14250580004120,19460172500920,19460744009220},learnedAt=245,maps={1443},requireSkill=182,sym={{"gather","itemID",8845}}}),
 o(176583,{learnedAt=260,maps={1423,1425,1428,1444,1447,1449,1451},requireSkill=182,sym={{"gather","itemID",13464}}}),
 o(176638,{learnedAt=260,maps={1448},requireSkill=182,rwp=40003,sym={{"gather","itemID",13464,11514}}}),
 o(2046,{learnedAt=170,maps={1417,1418,1424,1425,1434,1435,1444,1445,1447},requireSkill=182,sym={{"gather","itemID",3821}}}),
-o(1628,{coords={
-[1431]={{20,40},{80,71}},
-[1443]={{50,58}}},learnedAt=120,maps={1437},requireSkill=182,sym={{"gather","itemID",3369}}}),
-o(142145,{coords={
-[1419]={{53.5,46.5}},
-[1440]={{84.1,71.65}},
-[1443]={{50,80}}},learnedAt=250,requireSkill=182,sym={{"gather","itemID",8846}}}),
+o(1628,{coords={14310200004000,14310800007100,14430500005800},learnedAt=120,maps={1437},requireSkill=182,sym={{"gather","itemID",3369}}}),
+o(142145,{coords={14190535004650,14400841007165,14430500008000},learnedAt=250,requireSkill=182,sym={{"gather","itemID",8846}}}),
 o(176637,{learnedAt=250,maps={1448},requireSkill=182,rwp=40003,sym={{"gather","itemID",8846,11514}}}),
 o(176588,{learnedAt=290,maps={1452},requireSkill=182,sym={{"gather","itemID",13467}}}),
 o(2043,{learnedAt=185,maps={1417,1418,1424,1425,1434,1435,1444,1445,1447},requireSkill=182,sym={{"gather","itemID",3358}}}),
@@ -352,15 +331,10 @@ o(181276,{learnedAt=335,maps={1946},requireSkill=182,sym={{"gather","itemID",227
 o(181281,{learnedAt=375,maps={1948,1949,1951,1952,1953,1957},requireSkill=182,sym={{"gather","itemID",22793,22575,22794,35229}}}),
 o(181279,{learnedAt=350,maps={1953},requireSkill=182,sym={{"gather","itemID",22791,22576,22794}}}),
 o(185881,{maps={1948},requireSkill=182,sym={{"gather","itemID",32468,22576,22794,32506}}}),
-o(181280,{coords={
-[1944]={{62.7,19.5}},
-[1949]={{29.2,81.3},{34.8,40.4},{63.9,68.3}}},description="Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",learnedAt=365,maps={1948},requireSkill=182,sym={{"gather","itemID",22792,22794,35229,22797}}}),
+o(181280,{coords={19440627001950,19490292008130,19490348004040,19490639006830},description="Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",learnedAt=365,maps={1948},requireSkill=182,sym={{"gather","itemID",22792,22794,35229,22797}}}),
 o(181275,{learnedAt=325,requireSkill=182,sym={{"gather","itemID",22787,22575,22794,35229}}}),
 o(183043,{maps={1946},requireSkill=182,rwp=40003,sym={{"gather","itemID",22787,24401,22575,22794,35229}}}),
-o(181277,{coords={
-[1944]={{62.7,19.5}},
-[1948]={{36.5,32.5},{43.4,55.8}},
-[1949]={{29.2,81.3}}},description="Found near the base of trees.",learnedAt=325,maps={1952},requireSkill=182,sym={{"gather","itemID",22789,22575,22794,35229}}})}})}})}}),
+o(181277,{coords={19440627001950,19480365003250,19480434005580,19490292008130},description="Found near the base of trees.",learnedAt=325,maps={1952},requireSkill=182,sym={{"gather","itemID",22789,22575,22794,35229}}})}})}})}}),
 prof(755,{awp=10100,phase=17,g={
 x(1,{requireSkill=755,g={
 flt(52,{requireSkill=755,g={
@@ -677,18 +651,12 @@ r(35587,{learnedAt=375,phase=17,requireSkill=165})}}),
 cat(936,{requireSkill=165,g={
 r(36075,{learnedAt=260,phase=17,requireSkill=10660})}})}}),
 h(-45,{lvl=40,requireSkill=165,rwp=40003,g={
-q(5141,{altQuests={5143,5144},coords={
-[1447]={{37.4,65.4}}},cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7866},r=2,requireSkill=165}),
-q(5145,{altQuests={5146,5148},coords={
-[1418]={{62.6,57.4}}},cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7867},r=1,requireSkill=165}),
-q(5144,{altQuests={5141,5143},coords={
-[1427]={{63.6,76}}},cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7868},r=2,requireSkill=165}),
-q(5146,{altQuests={5145,5148},coords={
-[1417]={{28.2,45}}},cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7869},r=1,requireSkill=165}),
-q(5143,{altQuests={5141,5144},coords={
-[1444]={{89.4,46.5}}},cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7870},r=2,requireSkill=165,sourceQuests={2853}}),
-q(5148,{altQuests={5145,5146},coords={
-[1434]={{36.6,34.2}}},cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7871},r=1,requireSkill=165,sourceQuests={2860}})}})}}),
+q(5141,{altQuests={5143,5144},coords=14470374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7866},r=2,requireSkill=165}),
+q(5145,{altQuests={5146,5148},coords=14180626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7867},r=1,requireSkill=165}),
+q(5144,{altQuests={5141,5143},coords=14270636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7868},r=2,requireSkill=165}),
+q(5146,{altQuests={5145,5148},coords=14170282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7869},r=1,requireSkill=165}),
+q(5143,{altQuests={5141,5144},coords=14440894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7870},r=2,requireSkill=165,sourceQuests={2853}}),
+q(5148,{altQuests={5145,5146},coords=14340366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7871},r=1,requireSkill=165,sourceQuests={2860}})}})}}),
 x(2,{awp=20003,requireSkill=165})}}),
 prof(633,{awp=10100,c={4},description="Lockpicking needs to be leveled up by practicing on lockboxes found in the world and junkboxes looted by using your pickpocket ability on appropriately leveled mobs.",DontEnforceSkillRequirements=1,OnTooltip=_.OnTooltipDB.ForLockpicking,OnUpdate=_.OnUpdateDB.ForLockpicking,g={
 r(1804,{c={4},providers={{"i",5060}}}),
@@ -697,59 +665,39 @@ prof(186,{awp=10100,g={
 x(1,{requireSkill=186,g={
 h(-647,{requireSkill=186,g={
 o(1731,{maps={1411,1412,1413,1420,1421,1424,1426,1429,1431,1432,1433,1436,1437,1439,1440,1441,1442},requireSkill=186,sym={{"gather","itemID",2770,2835,774,1210,818}}}),
-o(2055,{coords={
-[1433]={{20.7,27}}},requireSkill=186,sym={{"gather","itemID",2770,2835,2798,1210,774,818}}}),
-o(103713,{coords={
-[1413]={{47.9,87.2}}},r=1,requireSkill=186,sym={{"gather","itemID",2770,2835,774,818,1210}}}),
+o(2055,{coords=14330207002700,requireSkill=186,sym={{"gather","itemID",2770,2835,2798,1210,774,818}}}),
+o(103713,{coords=14130479008720,r=1,requireSkill=186,sym={{"gather","itemID",2770,2835,774,818,1210}}}),
 o(3763,{maps={1413},requireSkill=186,sym={{"gather","itemID",2770,2835,5075,774,818,1210}}}),
-o(181248,{awp=20001,coords={
-[1942]={{30,50}}},requireSkill=186,sym={{"gather","itemID",2770,2835,22634,1210}}}),
+o(181248,{awp=20001,coords=19420300005000,requireSkill=186,sym={{"gather","itemID",2770,2835,22634,1210}}}),
 o(165658,{learnedAt=230,maps={1427,1428},requireSkill=186,sym={{"gather","itemID",11370,9262,11382}}}),
 o(1734,{description="Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",learnedAt=155,maps={1417,1418,1419,1422,1424,1425,1427,1428,1431,1434,1435,1437,1440,1441,1442,1443,1444,1445,1446,1447,1449,1451,1452},requireSkill=186,sym={{"gather","itemID",2776,1705,1529,3864}}}),
-o(150080,{coords={
-[1419]={{50.4,10.3}}},learnedAt=155,r=1,requireSkill=186,sym={{"gather","itemID",2776}}}),
+o(150080,{coords=14190504001030,learnedAt=155,r=1,requireSkill=186,sym={{"gather","itemID",2776}}}),
 o(181109,{learnedAt=155,maps={1448},requireSkill=186,sym={{"gather","itemID",2776,11513,7910,7909,3864}}}),
-o(73941,{coords={
-[1441]={{66.1,86.2}},
-[1444]={{73.5,63.5},{76.8,61.5}}},learnedAt=155,requireSkill=186,sym={{"gather","itemID",2776}}}),
+o(73941,{coords={14410661008620,14440735006350,14440768006150},learnedAt=155,requireSkill=186,sym={{"gather","itemID",2776}}}),
 o(1735,{learnedAt=125,maps={1417,1418,1424,1425,1431,1434,1435,1437,1440,1441,1442,1443,1444,1445,1446},requireSkill=186,sym={{"gather","itemID",2772,2838,1529,3864,1705}}}),
 o(2040,{learnedAt=175,maps={1417,1418,1419,1422,1423,1424,1425,1427,1428,1434,1435,1441,1442,1443,1444,1445,1446,1447,1449,1451,1452},requireSkill=186,sym={{"gather","itemID",3858,7912,3864,7910,9262,7909}}}),
-o(150079,{coords={
-[1419]={{50.4,10.3}}},learnedAt=175,r=1,requireSkill=186,sym={{"gather","itemID",3858,7912,3864,9262,7909}}}),
+o(150079,{coords=14190504001030,learnedAt=175,r=1,requireSkill=186,sym={{"gather","itemID",3858,7912,3864,9262,7909}}}),
 o(176645,{learnedAt=175,maps={1448},requireSkill=186,sym={{"gather","itemID",3858,7912,11513,9262,7909,3864,7910}}}),
-o(123310,{coords={
-[1441]={{66.1,86.2}},
-[1444]={{73.5,63.5},{76.8,61.5}}},learnedAt=175,requireSkill=186,sym={{"gather","itemID",3858,7912,3864,7909,9262}}}),
+o(123310,{coords={14410661008620,14440735006350,14440768006150},learnedAt=175,requireSkill=186,sym={{"gather","itemID",3858,7912,3864,7909,9262}}}),
 o(181069,{learnedAt=305,maps={1451},requireSkill=186,sym={{"gather","itemID",22202,22203,7076,12800}}}),
 o(181068,{learnedAt=305,maps={1451},requireSkill=186,sym={{"gather","itemID",22202,22203,7076,12800,12364}}}),
-o(73940,{coords={
-[1441]={{66.1,86.2}}},learnedAt=75,requireSkill=186,sym={{"gather","itemID",2775}}}),
+o(73940,{coords=14410661008620,learnedAt=75,requireSkill=186,sym={{"gather","itemID",2775}}}),
 o(1733,{learnedAt=75,maps={1413,1417,1418,1421,1424,1431,1432,1433,1434,1435,1436,1437,1439,1440,1441,1442,1443,1445,1446},requireSkill=186,sym={{"gather","itemID",2775,1206,1705,1210}}}),
-o(105569,{coords={
-[1413]={{47.9,87.2}},
-[1424]={{27.5,57.5}}},learnedAt=75,r=1,requireSkill=186,sym={{"gather","itemID",2775,1206}}}),
+o(105569,{coords={14130479008720,14240275005750},learnedAt=75,r=1,requireSkill=186,sym={{"gather","itemID",2775,1206}}}),
 o(177388,{learnedAt=275,maps={1451},requireSkill=186,sym={{"gather","itemID",10620,12365,7910,12361,12363,12800,12364,12799}}}),
-o(123848,{coords={
-[1449]={{50,81.2}}},learnedAt=245,maps={1444},requireSkill=186,sym={{"gather","itemID",10620,12365,12361,9262,12364,12800,12799,12363,7910}}}),
+o(123848,{coords=14490500008120,learnedAt=245,maps={1444},requireSkill=186,sym={{"gather","itemID",10620,12365,12361,9262,12364,12800,12799,12363,7910}}}),
 o(175404,{learnedAt=275,maps={1422,1423,1428,1447,1449,1452},requireSkill=186,sym={{"gather","itemID",10620,12365,12363,7910,12361,12799,12800,12364}}}),
 o(324,{learnedAt=245,maps={1419,1422,1423,1425,1427,1428,1444,1446,1449,1451,1452},requireSkill=186,sym={{"gather","itemID",10620,12365,9262,7910,12361,12800,12799,12364}}}),
 o(150082,{learnedAt=245,maps={1419},r=1,requireSkill=186,sym={{"gather","itemID",10620,12365,9262,12364,12799,12361,12800,7910}}}),
 o(176643,{learnedAt=245,maps={1448},requireSkill=186,sym={{"gather","itemID",10620,12365,11513,9262,12364,12800,7910,12361,12799}}}),
 o(1732,{learnedAt=65,maps={1413,1417,1421,1424,1431,1432,1433,1434,1436,1437,1439,1440,1441,1442,1443,1445},requireSkill=186,sym={{"gather","itemID",2771,2836,1206,1705,1210}}}),
-o(103711,{coords={
-[1413]={{47.9,87.2}},
-[1424]={{27.5,57.5}}},learnedAt=65,r=1,requireSkill=186,sym={{"gather","itemID",2771,2836,1705,1206,1210}}}),
-o(2054,{coords={
-[1433]={{20.7,27}}},learnedAt=65,requireSkill=186,sym={{"gather","itemID",2771,2836,2798,1206,1705,1210}}}),
+o(103711,{coords={14130479008720,14240275005750},learnedAt=65,r=1,requireSkill=186,sym={{"gather","itemID",2771,2836,1705,1206,1210}}}),
+o(2054,{coords=14330207002700,learnedAt=65,requireSkill=186,sym={{"gather","itemID",2771,2836,2798,1206,1705,1210}}}),
 o(3764,{learnedAt=65,maps={1413},requireSkill=186,sym={{"gather","itemID",2771,2836,5075,1705,1206,1210}}}),
-o(181249,{awp=20001,coords={
-[1942]={{30,50}}},learnedAt=65,requireSkill=186,sym={{"gather","itemID",2771,2836,22634}}}),
-o(123309,{coords={
-[1444]={{73.5,63.5},{76.8,61.5}},
-[1449]={{50,81.2}}},learnedAt=230,maps={1451},requireSkill=186,sym={{"gather","itemID",7911,7910,3864,7909}}}),
+o(181249,{awp=20001,coords=19420300005000,learnedAt=65,requireSkill=186,sym={{"gather","itemID",2771,2836,22634}}}),
+o(123309,{coords={14440735006350,14440768006150,14490500008120},learnedAt=230,maps={1451},requireSkill=186,sym={{"gather","itemID",7911,7910,3864,7909}}}),
 o(2047,{learnedAt=230,maps={1417,1418,1419,1422,1423,1424,1425,1427,1428,1434,1435,1443,1444,1445,1446,1447,1449,1451,1452},requireSkill=186,sym={{"gather","itemID",7911,7909,7910,3864}}}),
-o(150081,{coords={
-[1419]={{50.4,10.3}}},learnedAt=230,r=1,requireSkill=186,sym={{"gather","itemID",7911}}}),
+o(150081,{coords=14190504001030,learnedAt=230,r=1,requireSkill=186,sym={{"gather","itemID",7911}}}),
 o(181108,{learnedAt=230,maps={1448},requireSkill=186,sym={{"gather","itemID",7911,11513,7909,3864,7910}}})}})}}),
 x(2,{awp=20003,requireSkill=186,g={
 h(-647,{requireSkill=186,g={
@@ -788,29 +736,19 @@ r(13230,{lvl=56}),
 r(27283,{awp=20003,lvl=64,phase=17})})}}),
 prof(393),
 prof(197,{
-h(-823,{coords={
-[1440]={{60,72}},
-[1453]={{21,53}},
-[1457]={{38.7,85.2}},
-[1942]={{13.13,26.23}},
-[1952]={{45.02,23.54}}},requireSkill=197,sym={{"select","itemID",14342}}}),
+h(-823,{coords={14400600007200,14530210005300,14570387008520,19420131302623,19520450202354},requireSkill=197,sym={{"select","itemID",14342}}}),
 x(2,{awp=20003,requireSkill=197,g={
 h(-45,{awp=20005,phase=17,requireSkill=197,rwp=40003,g={
-q(10831,{altQuests={10832,10833},coords={
-[1955]={{66.5,69.3}}},description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={1946},qgs={22208},requireSkill=197,g={
-qo(1,{coords={
-[1946]={{80,65}}},providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197}),
+q(10831,{altQuests={10832,10833},coords=19550665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={1946},qgs={22208},requireSkill=197,g={
+qo(1,{coords=19460800006500,providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197}),
 r(26798,{requireSkill=197}),
 i(31522,{q=1,requireSkill=197,g={
 i(31524,{q=1,requireSkill=197}),
 i(31525,{q=1,requireSkill=197})}})}}),
-q(10833,{altQuests={10831,10832},coords={
-[1955]={{66.6,68.2}}},description="Upon finishing this quest, you will become a Shadoweave Tailor.",lvl=60,maps={1948},qgs={22212},requireSkill=197,g={
-qo(1,{coords={
-[1948]={{58,71}}},providers={{"i",31736}},requireSkill=197}),
+q(10833,{altQuests={10831,10832},coords=19550666006820,description="Upon finishing this quest, you will become a Shadoweave Tailor.",lvl=60,maps={1948},qgs={22212},requireSkill=197,g={
+qo(1,{coords=19480580007100,providers={{"i",31736}},requireSkill=197}),
 r(26801,{requireSkill=197})}}),
-q(10832,{altQuests={10831,10833},coords={
-[1955]={{66.6,68.4}}},description="Upon finishing this quest, you will become a Spellfire Tailor.",lvl=60,maps={1953},qgs={22213},requireSkill=197,g={
+q(10832,{altQuests={10831,10833},coords=19550666006840,description="Upon finishing this quest, you will become a Spellfire Tailor.",lvl=60,maps={1953},qgs={22213},requireSkill=197,g={
 qo(1,{crs={22408},providers={{"i",31741},{"i",31742}},requireSkill=197}),
 r(26797,{requireSkill=197})}})}})}})})}})
 end)

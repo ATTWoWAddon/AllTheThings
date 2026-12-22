@@ -84,50 +84,36 @@ ach(10607,{requireSkill=794})}}),
 h(-45,{requireSkill=794,g={
 h(-492,{requireSkill=794,g={
 ah(131743,{requireSkill=794,type="i",g={
-q(41164,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41165,{coords={
-[680]={{27,70}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41164}}),
-q(41166,{coords={
-[680]={{27,70}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41165},g={
+q(41164,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41165,{coords=6800270007000,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41164}}),
+q(41166,{coords=6800270007000,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41165},g={
 i(136398,{requireSkill=794}),
 i(136397,{requireSkill=794}),
 i(131743,{b=1,requireSkill=794}),
 crit(29975,{achID=10603,id=10})}})}}),
 ah(131724,{requireSkill=794,type="i",g={
-q(40857,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41157,{coords={
-[634]={{52.2,52.6}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={40857},g={
+q(40857,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41157,{coords=6340522005260,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={40857},g={
 i(136362,{b=1,requireSkill=794,g={
 toy(131724,{b=1,requireSkill=794})}}),
 i(146328,{b=1,f=55,requireSkill=794,spellID=203101}),
 crit(29966,{achID=10603,id=1})}})}}),
 ah(131735,{requireSkill=794,type="i",g={
-q(41158,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41159,{coords={
-[634]={{52.2,52.6}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41158}}),
-q(41802,{coords={
-[634]={{52.2,52.6}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41159},g={
+q(41158,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41159,{coords=6340522005260,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41158}}),
+q(41802,{coords=6340522005260,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41159},g={
 i(131735,{b=1,f=53,lvl=45,requireSkill=794,spellID=196777}),
 crit(29970,{achID=10603,id=5})}})}}),
 ah(131732,{requireSkill=794,type="i",g={
-q(41167,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41168,{coords={
-[641]={{61.8,87.9}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41167}}),
-q(41169,{coords={
-[641]={{61.8,87.9}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41168},g={
+q(41167,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41168,{coords=6410618008790,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41167}}),
+q(41169,{coords=6410618008790,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41168},g={
 i(131732,{b=1,f=55,requireSkill=794}),
 crit(29977,{achID=10603,id=12})}})}}),
 ah(136922,{requireSkill=794,type="i",g={
-q(41161,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41162,{coords={
-[630]={{39,38.6}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41161}}),
-q(41163,{coords={
-[630]={{39,38.6}}},isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41162},g={
+q(41161,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41162,{coords=6300390003860,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41161}}),
+q(41163,{coords=6300390003860,isWeekly=1,lvl=45,qgs={103484},requireSkill=794,sourceQuests={41162},g={
 p(1887,{b=1,itemID=136922,npcID=106232,requireSkill=794,spellID=210697}),
 crit(29972,{achID=10603,id=7})}})}}),
 q(41170,{lvl=45,requireSkill=794,sourceQuests={41867,41868,41869,41870,41871},g={
@@ -157,21 +143,15 @@ i(130905),
 crit(29982,{achID=10604,id=4})}})}}),
 h(-495,{requireSkill=794,g={
 ah(131740,{requireSkill=794,type="i",g={
-q(41174,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41175,{coords={
-[680]={{38.2,90}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41174}}),
-q(41176,{coords={
-[680]={{38.2,90}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41175},g={
+q(41174,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41175,{coords=6800382009000,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41174}}),
+q(41176,{coords=6800382009000,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41175},g={
 i(131740,{b=1,requireSkill=794}),
 crit(29969,{achID=10603,id=4})}})}}),
 ah(134076,{requireSkill=794,type="i",g={
-q(41180,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41181,{coords={
-[680]={{38.2,90}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41180}}),
-q(41182,{coords={
-[680]={{38.2,90}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41181},g={
+q(41180,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41181,{coords=6800382009000,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41180}}),
+q(41182,{coords=6800382009000,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41181},g={
 i(134076,{f=54,lvl=45,requireSkill=794}),
 i(134079,{f=54,lvl=45,requireSkill=794}),
 i(134081,{f=54,lvl=45,requireSkill=794}),
@@ -180,33 +160,24 @@ i(134077,{f=54,lvl=45,requireSkill=794}),
 i(134078,{f=54,lvl=45,requireSkill=794}),
 crit(29973,{achID=10603,id=8})}})}}),
 ah(131745,{requireSkill=794,type="i",g={
-q(41177,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41178,{coords={
-[641]={{38.8,81.6}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41177}}),
-q(41179,{coords={
-[641]={{38.8,81.6}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41178},g={
+q(41177,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41178,{coords=6410388008160,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41177}}),
+q(41179,{coords=6410388008160,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41178},g={
 i(136383,{b=1,requireSkill=794,g={
 i(131745,{b=1,isWeekly=1,questID=41805,requireSkill=794,spellID=207745})}}),
 crit(29971,{achID=10603,id=6})}})}}),
 ah(131744,{requireSkill=794,type="i",g={
-q(41183,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41184,{coords={
-[630]={{38.2,90}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41183},g={
+q(41183,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41184,{coords=6300382009000,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41183},g={
 i(134117,{requireSkill=794})}}),
-q(41185,{coords={
-[630]={{38.2,90}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41184},g={
+q(41185,{coords=6300382009000,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41184},g={
 i(131744,{b=1,requireSkill=794,spellID=201712,g={
 title(348,{requireSkill=794})}}),
 crit(29976,{achID=10603,id=11})}})}}),
 ah(131717,{requireSkill=794,type="i",g={
-q(41171,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41172,{coords={
-[630]={{47.4,42.6}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41171}}),
-q(41173,{coords={
-[630]={{47.4,42.6}}},isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41172},g={
+q(41171,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41172,{coords=6300474004260,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41171}}),
+q(41173,{coords=6300474004260,isWeekly=1,lvl=45,qgs={103482},requireSkill=794,sourceQuests={41172},g={
 i(134108,{requireSkill=794}),
 toy(131717,{b=1,requireSkill=794}),
 crit(29967,{achID=10603,id=2})}})}}),
@@ -232,31 +203,23 @@ i(130903),
 crit(29984,{achID=10604,id=6})}})}}),
 h(-496,{requireSkill=794,g={
 ah(131736,{requireSkill=794,type="i",g={
-q(41189,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41190,{coords={
-[650]={{45.8,44.6}}},isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41189}}),
-q(41191,{coords={
-[650]={{45.8,44.6}}},isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41190},g={
+q(41189,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41190,{coords=6500458004460,isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41189}}),
+q(41191,{coords=6500458004460,isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41190},g={
 i(134094,{requireSkill=794}),
 i(131736,{b=1,f=51,lvl=45,requireSkill=794}),
 crit(29974,{achID=10603,id=9})}})}}),
 ah(131733,{requireSkill=794,type="i",g={
-q(41186,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41187,{coords={
-[650]={{45.8,44.6}}},isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41186},g={
+q(41186,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41187,{coords=6500458004460,isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41186},g={
 i(136372,{requireSkill=794,spellID=205381})}}),
-q(41188,{coords={
-[650]={{45.8,44.6}}},isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41187},g={
+q(41188,{coords=6500458004460,isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41187},g={
 i(134093,{requireSkill=794}),
 heir(131733,{f=29,requireSkill=794,sourceID=77338}),
 crit(29968,{achID=10603,id=3})}})}}),
 ah(131734,{requireSkill=794,type="i",g={
-q(41192,{coords={
-[627]={{40.4,24}}},isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
-q(41193,{coords={
-[750]={{45.8,44.6}}},isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41192},g={
+q(41192,{coords=6270404002400,isWeekly=1,lvl=45,qgs={93538},requireSkill=794}),
+q(41193,{coords=7500458004460,isWeekly=1,lvl=45,qgs={103485},requireSkill=794,sourceQuests={41192},g={
 mnt(196681,{b=1,itemID=131734,lvl=10,requireSkill=794}),
 i(134095,{requireSkill=794}),
 crit(29978,{achID=10603,id=13})}})}}),
@@ -280,9 +243,7 @@ q(40354,{lvl=10,qss={130926},requireSkill=794,g={
 i(87399,{b=1,requireSkill=794}),
 i(130904),
 crit(29989,{achID=10604,id=11})}})}})}}),
-h(-58,{awp=80100,coords={
-[1161]={{68.4,8.6}},
-[1165]={{43,44}}},crs={122701,136106},requireSkill=794,g={
+h(-58,{awp=80100,coords={11610684000860,11650430004400},crs={122701,136106},requireSkill=794,g={
 i(164625,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
 cu(1174,{requireSkill=794})}}),
 i(164626,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
@@ -357,13 +318,7 @@ crit(15054,{achID=5191,id=3,providers={{"i",63407}}}),
 crit(15055,{achID=5191,id=4,providers={{"i",64356}}}),
 crit(15057,{achID=5191,id=6,providers={{"i",64381}}}),
 crit(15099,{achID=5191,id=7,providers={{"i",64648}}})}})}}),
-h(-58,{awp=50004,coords={
-[390]={{83.6,31}},
-[622]={{49,33.8}},
-[624]={{74.6,31.8}},
-[627]={{40.8,26.4}},
-[1161]={{68.4,8.6}},
-[1165]={{43,44}}},crs={64922,87365,88253,93538,122701,136106},requireSkill=794,g={
+h(-58,{awp=50004,coords={3900836003100,6220490003380,6240746003180,6270408002640,11610684000860,11650430004400},crs={64922,87365,88253,93538,122701,136106},requireSkill=794,g={
 i(87534,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
 cu(398,{requireSkill=794})}}),
 i(87533,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
@@ -590,12 +545,7 @@ q(31798,{lvl=10,qss={89179},requireSkill=794,g={
 i(87399,{b=1,requireSkill=794}),
 i(79868),
 crit(21976,{achID=7612,id=14})}})}})}}),
-h(-58,{awp=60003,coords={
-[622]={{49,33.8}},
-[624]={{74.6,31.8}},
-[627]={{40.8,26.4}},
-[1161]={{68.4,8.6}},
-[1165]={{43,44}}},crs={87365,88253,93538,122701,136106},requireSkill=794,g={
+h(-58,{awp=60003,coords={6220490003380,6240746003180,6270408002640,11610684000860,11650430004400},crs={87365,88253,93538,122701,136106},requireSkill=794,g={
 i(117388,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
 cu(754,{requireSkill=794})}}),
 i(117387,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
@@ -852,10 +802,7 @@ i(87399,{b=1,requireSkill=794}),
 i(109584),
 crit(25653,{achID=9411,id=1,requireSkill=794}),
 crit(25653,{achID=9419,id=30,requireSkill=794})}})}})}}),
-h(-58,{awp=70100,coords={
-[627]={{40.8,26.4}},
-[1161]={{68.4,8.6}},
-[1165]={{43,44}}},crs={93538,122701,136106},requireSkill=794,g={
+h(-58,{awp=70100,coords={6270408002640,11610684000860,11650430004400},crs={93538,122701,136106},requireSkill=794,g={
 i(142113,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
 cu(829,{requireSkill=794})}}),
 i(142114,{b=1,cost={{"i",87399,1}},requireSkill=794,g={
@@ -1519,160 +1466,94 @@ x(1,{requireSkill=171,g={
 h(-12,{awp=100107,requireSkill=171,g={
 ach(18723,{requireSkill=171,sourceQuests={29067,29481,29482},sqreq=1})}}),
 h(-45,{awp=40300,requireSkill=171,sharedDescription="Requires 300 Classic Alchemy.",g={
-q(29481,{coords={
-[84]={{55.6,85.8}},
-[85]={{55.6,45.8}},
-[87]={{66.6,55}},
-[88]={{46.8,33.6}},
-[89]={{54,38.6}},
-[90]={{47.6,72.8}}},qgs={3009,3347,4160,4611,5177,5499},repeatable=1,requireSkill=171,g={
+q(29481,{coords={840556008580,850556004580,870666005500,880468003360,890540003860,900476007280},qgs={3009,3347,4160,4611,5177,5499},repeatable=1,requireSkill=171,g={
 r(28677,{collectible=false,requireSkill=171})}}),
-q(29067,{coords={
-[84]={{55.6,85.8}},
-[85]={{55.6,45.8}},
-[87]={{66.6,55}},
-[88]={{46.8,33.6}},
-[89]={{54,38.6}},
-[90]={{47.6,72.8}}},qgs={3009,3347,4160,4611,5177,5499},repeatable=1,requireSkill=171,g={
+q(29067,{coords={840556008580,850556004580,870666005500,880468003360,890540003860,900476007280},qgs={3009,3347,4160,4611,5177,5499},repeatable=1,requireSkill=171,g={
 r(28675,{collectible=false,requireSkill=171})}}),
-q(29482,{coords={
-[84]={{55.6,85.8}},
-[85]={{55.6,45.8}},
-[87]={{66.6,55}},
-[88]={{46.8,33.6}},
-[89]={{54,38.6}},
-[90]={{47.6,72.8}}},qgs={3009,3347,4160,4611,5177,5499},repeatable=1,requireSkill=171,g={
+q(29482,{coords={840556008580,850556004580,870666005500,880468003360,890540003860,900476007280},qgs={3009,3347,4160,4611,5177,5499},repeatable=1,requireSkill=171,g={
 r(28672,{collectible=false,requireSkill=171})}})}})}}),
 x(2,{awp=20003,requireSkill=171,g={
-q(10906,{altQuests={10905,10907},awp=20005,coords={
-[100]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10902,{altQuests={10897,10899},awp=20005,coords={
-[111]={{45.8,20.4}}},cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,maps={273},qgs={19052},requireSkill=171,rwp=40300,sourceQuests={10906},u=2,g={
+q(10906,{altQuests={10905,10907},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
+q(10902,{altQuests={10897,10899},awp=20005,coords=1110458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,maps={273},qgs={19052},requireSkill=171,rwp=40300,sourceQuests={10906},u=2,g={
 r(28677,{collectible=false,requireSkill=171,u=2})}}),
-q(10905,{altQuests={10906,10907},awp=20005,coords={
-[100]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10897,{altQuests={10899,10902},awp=20005,coords={
-[102]={{44.1,36.6}}},cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,maps={266},qgs={17909},requireSkill=171,rwp=40300,sourceQuests={10905},u=2,g={
+q(10905,{altQuests={10906,10907},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
+q(10897,{altQuests={10899,10902},awp=20005,coords=1020441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,maps={266},qgs={17909},requireSkill=171,rwp=40300,sourceQuests={10905},u=2,g={
 qo(1,{crs={17975},providers={{"i",31744}},requireSkill=171,u=2}),
 r(28675,{collectible=false,requireSkill=171,u=2})}}),
-q(10907,{altQuests={10905,10906},awp=20005,coords={
-[100]={{52.2,36.4},{53.8,65.8}}},isBreadcrumb=1,learnedAt=325,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10899,{altQuests={10897,10902},awp=20005,coords={
-[109]={{44.1,36.6}}},cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,qgs={22427},requireSkill=171,rwp=40300,sourceQuests={10907},u=2,g={
+q(10907,{altQuests={10905,10906},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
+q(10899,{altQuests={10897,10902},awp=20005,coords=1090441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,qgs={22427},requireSkill=171,rwp=40300,sourceQuests={10907},u=2,g={
 r(28672,{collectible=false,requireSkill=171,u=2})}})}}),
 x(3,{awp=30003,requireSkill=171,g={
-q(14151,{awp=30200,coords={
-[125]={{42.4,32}}},lvl=10,qgs={28703},repeatable=1,requireSkill=171,g={
+q(14151,{awp=30200,coords=1250424003200,lvl=10,qgs={28703},repeatable=1,requireSkill=171,g={
 r(66659,{learnedAt=65,requireSkill=171,skillID=2483})}})}}),
 x(5,{awp=50004,requireSkill=171,g={
 q(30597,{cost={{"i",72238,3}},lvl=30,maps={424},qss={80240},requireSkill=171,rwp=50200,u=2,g={
 i(80240,{b=1,lvl=30,requireSkill=171,u=2}),
 i(75274,{b=1,f=53,lvl=32,requireSkill=171,spellID=105574,u=2})}})}}),
 x(7,{awp=70003,requireSkill=171,g={
-q(39325,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,g={
+q(39325,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,g={
 r(195095,{collectible=false,requireSkill=171,rwp=80001,u=2}),
 r(264250,{awp=80001,requireSkill=171})}}),
-q(39326,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39325},g={
+q(39326,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39325},g={
 i(128356,{requireSkill=171}),
 i(128357,{requireSkill=171}),
 i(128355,{requireSkill=171})}}),
-q(39566,{coords={
-[627]={{41.6,32.8}}},isBreadcrumb=1,lvl=10,nextQuests={39390},qgs={92458},requireSkill=171,sourceQuests={39326}}),
-q(39390,{coords={
-[630]={{44.9,52.1}}},lvl=10,providers={{"o",243392}},requireSkill=171,sourceQuests={39566}}),
-q(39327,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39390}}),
-q(39328,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39327}}),
-q(39329,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39328}}),
-q(39330,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39329}}),
-q(39331,{coords={
-[627]={{41.6,32.8}}},lvl=10,maps={713},qgs={92458},requireSkill=171,sourceQuests={39330},g={
+q(39566,{coords=6270416003280,isBreadcrumb=1,lvl=10,nextQuests={39390},qgs={92458},requireSkill=171,sourceQuests={39326}}),
+q(39390,{coords=6300449005210,lvl=10,providers={{"o",243392}},requireSkill=171,sourceQuests={39566}}),
+q(39327,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39390}}),
+q(39328,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39327}}),
+q(39329,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39328}}),
+q(39330,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39329}}),
+q(39331,{coords=6270416003280,lvl=10,maps={713},qgs={92458},requireSkill=171,sourceQuests={39330},g={
 i(127873,{lvl=39,requireSkill=171})}}),
-q(39332,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39331}}),
-q(39430,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39332},g={
+q(39332,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39331}}),
+q(39430,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39332},g={
 i(136675,{requireSkill=171,spellID=209418}),
 i(128515,{requireSkill=171}),
 i(136674,{requireSkill=171,spellID=103583}),
 i(136673,{requireSkill=171})}}),
-q(39334,{coords={
-[641]={{70.4,46.6}},
-[650]={{55.2,84.2}}},lvl=10,qgs={92242,93974},requireSkill=171,sourceQuests={39430}}),
-q(39335,{coords={
-[627]={{41.6,32.8}}},lvl=10,maps={731},qgs={92458},requireSkill=171,sourceQuests={39430}}),
-q(39336,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39335}}),
-q(39337,{coords={
-[627]={{41.6,32.8}}},lvl=10,qgs={92458},requireSkill=171,sourceQuests={39336}}),
-q(39431,{coords={
-[641]={{54.2,54.7}}},lvl=10,providers={{"o",249211}},requireSkill=171,sourceQuests={39337}}),
-q(44112,{coords={
-[641]={{70.5,46.4}}},lvl=10,qgs={93974},requireSkill=171,sourceQuests={39431}}),
-q(39338,{coords={
-[641]={{70.5,46.4}}},lvl=10,qgs={93974},requireSkill=171,sourceQuests={44112}}),
-q(39339,{coords={
-[627]={{41.6,32.8}}},lvl=45,qgs={92458},requireSkill=171,sourceQuests={39338}}),
-q(39340,{coords={
-[627]={{41.6,32.8}}},cost={{"i",128304,100},{"i",124106,2},{"i",124116,1},{"i",124124,1}},lvl=45,qgs={92458},requireSkill=171,sourceQuests={39338}}),
-q(39341,{coords={
-[627]={{41.6,32.8}}},cost={{"i",127840,1}},description="Need to bring a Skaggldrynk and drink in front of the boss door, located west section after Inquisitor Tormentorum.",lvl=45,maps={710,711,712},qgs={92458},requireSkill=171,sourceQuests={39339,39340}}),
-q(39343,{coords={
-[678]={{40,50}}},lvl=45,maps={710,711,712},qss={127877},requireSkill=171,sourceQuests={39339,39340}}),
-q(39344,{coords={
-[627]={{41.6,32.8}}},lvl=45,qgs={92458},requireSkill=171,sourceQuests={39343}}),
-q(39342,{coords={
-[628]={{70.8,19.8}}},cost={{"i",128764,5},{"i",128833,5},{"i",124124,1}},lvl=45,qgs={101492},requireSkill=171,sourceQuests={39344}}),
-q(39333,{coords={
-[628]={{70.8,19.8}}},lvl=10,qgs={101492},requireSkill=171,sourceQuests={39342}}),
-q(39645,{coords={
-[627]={{41.6,32.8}}},lvl=45,qgs={92458},r=2,requireSkill=171,sourceQuests={39333}}),
-q(39345,{coords={
-[627]={{41.6,32.8}}},lvl=45,qgs={92458},r=1,requireSkill=171,sourceQuests={39333}}),
-q(39346,{coords={
-[627]={{41.6,32.8}}},cost={{"i",127845,10},{"i",127844,10},{"i",127843,10},{"i",127846,10}},lvl=45,qgs={92458},requireSkill=171,sourceQuests={39345,39645}}),
-q(39347,{coords={
-[627]={{41.6,32.8}}},lvl=45,qgs={92458},requireSkill=171,sourceQuests={39346}}),
-q(39349,{coords={
-[627]={{45,29.6}}},cost={{"i",127849,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={751,752,753,754,755,756},qgs={92183},requireSkill=171,sourceQuests={39347}}),
-q(39348,{coords={
-[627]={{45,29.6}}},cost={{"i",127850,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={703,704,705},qgs={92183},requireSkill=171,sourceQuests={39347}}),
-q(39350,{coords={
-[627]={{45,29.6}}},cost={{"i",127847,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={706,707,708},qgs={92183},requireSkill=171,sourceQuests={39347},g={
+q(39334,{coords={6410704004660,6500552008420},lvl=10,qgs={92242,93974},requireSkill=171,sourceQuests={39430}}),
+q(39335,{coords=6270416003280,lvl=10,maps={731},qgs={92458},requireSkill=171,sourceQuests={39430}}),
+q(39336,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39335}}),
+q(39337,{coords=6270416003280,lvl=10,qgs={92458},requireSkill=171,sourceQuests={39336}}),
+q(39431,{coords=6410542005470,lvl=10,providers={{"o",249211}},requireSkill=171,sourceQuests={39337}}),
+q(44112,{coords=6410705004640,lvl=10,qgs={93974},requireSkill=171,sourceQuests={39431}}),
+q(39338,{coords=6410705004640,lvl=10,qgs={93974},requireSkill=171,sourceQuests={44112}}),
+q(39339,{coords=6270416003280,lvl=45,qgs={92458},requireSkill=171,sourceQuests={39338}}),
+q(39340,{coords=6270416003280,cost={{"i",128304,100},{"i",124106,2},{"i",124116,1},{"i",124124,1}},lvl=45,qgs={92458},requireSkill=171,sourceQuests={39338}}),
+q(39341,{coords=6270416003280,cost={{"i",127840,1}},description="Need to bring a Skaggldrynk and drink in front of the boss door, located west section after Inquisitor Tormentorum.",lvl=45,maps={710,711,712},qgs={92458},requireSkill=171,sourceQuests={39339,39340}}),
+q(39343,{coords=6780400005000,lvl=45,maps={710,711,712},qss={127877},requireSkill=171,sourceQuests={39339,39340}}),
+q(39344,{coords=6270416003280,lvl=45,qgs={92458},requireSkill=171,sourceQuests={39343}}),
+q(39342,{coords=6280708001980,cost={{"i",128764,5},{"i",128833,5},{"i",124124,1}},lvl=45,qgs={101492},requireSkill=171,sourceQuests={39344}}),
+q(39333,{coords=6280708001980,lvl=10,qgs={101492},requireSkill=171,sourceQuests={39342}}),
+q(39645,{coords=6270416003280,lvl=45,qgs={92458},r=2,requireSkill=171,sourceQuests={39333}}),
+q(39345,{coords=6270416003280,lvl=45,qgs={92458},r=1,requireSkill=171,sourceQuests={39333}}),
+q(39346,{coords=6270416003280,cost={{"i",127845,10},{"i",127844,10},{"i",127843,10},{"i",127846,10}},lvl=45,qgs={92458},requireSkill=171,sourceQuests={39345,39645}}),
+q(39347,{coords=6270416003280,lvl=45,qgs={92458},requireSkill=171,sourceQuests={39346}}),
+q(39349,{coords=6270450002960,cost={{"i",127849,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={751,752,753,754,755,756},qgs={92183},requireSkill=171,sourceQuests={39347}}),
+q(39348,{coords=6270450002960,cost={{"i",127850,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={703,704,705},qgs={92183},requireSkill=171,sourceQuests={39347}}),
+q(39350,{coords=6270450002960,cost={{"i",127847,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={706,707,708},qgs={92183},requireSkill=171,sourceQuests={39347},g={
 o(249462,{requireSkill=171,g={
 i(136819,{requireSkill=171})}})}}),
-q(39351,{coords={
-[627]={{45,29.6}}},lvl=45,maps={777,778,779,780,781,782,783,784,785,786,787,788,789},qgs={92183},requireSkill=171,sourceQuests={39348,39349,39350},g={
+q(39351,{coords=6270450002960,lvl=45,maps={777,778,779,780,781,782,783,784,785,786,787,788,789},qgs={92183},requireSkill=171,sourceQuests={39348,39349,39350},g={
 i(136820,{requireSkill=171})}}),
-q(42081,{coords={
-[627]={{45,29.6}}},lvl=45,qgs={92183},requireSkill=171,sourceQuests={39351}}),
-q(48016,{awp=70300,coords={
-[830]={{56.2,66.8}}},cost={{"i",127842,1},{"i",151568,5},{"i",151565,75}},lvl=45,qgs={125346},requireSkill=171,g={
+q(42081,{coords=6270450002960,lvl=45,qgs={92183},requireSkill=171,sourceQuests={39351}}),
+q(48016,{awp=70300,coords=8300562006680,cost={{"i",127842,1},{"i",151568,5},{"i",151565,75}},lvl=45,qgs={125346},requireSkill=171,g={
 i(164380,{requireSkill=171,spellID=281423}),
 i(164379,{requireSkill=171}),
 r(247694,{b=1,itemID=151706,lvl=10,requireSkill=171,skillID=2479})}}),
-q(48002,{awp=70300,coords={
-[830]={{56.2,66.8}}},lvl=45,qgs={125346},requireSkill=171,sourceQuests={46816},g={
+q(48002,{awp=70300,coords=8300562006680,lvl=45,qgs={125346},requireSkill=171,sourceQuests={46816},g={
 r(247619,{b=1,itemID=151657,lvl=10,requireSkill=171,skillID=2479}),
 i(151845,{requireSkill=171})}}),
-q(48013,{awp=70300,coords={
-[830]={{56.2,66.8}}},lvl=45,qgs={125346},requireSkill=171,sourceQuests={46816},g={
+q(48013,{awp=70300,coords=8300562006680,lvl=45,qgs={125346},requireSkill=171,sourceQuests={46816},g={
 r(247688,{b=1,itemID=151703,lvl=10,requireSkill=171,skillID=2479})}})}}),
 x(8,{awp=80001,requireSkill=171,g={
 h(-12,{awp=100107,requireSkill=171,g={
 ach(18770,{providers={{"i",156631}},requireSkill=171})}}),
 h(-45,{awp=80100,requireSkill=171,g={
-q(54463,{coords={
-[1161]={{74.2,6.6}}},lvl=10,qgs={132228},r=2,requireSkill=171,rwp=90001,u=2}),
-q(54464,{coords={
-[1165]={{42.2,38}}},lvl=10,qgs={122703},r=1,requireSkill=171,rwp=90001,u=2}),
-q(50121,{awp=80105,coords={
-[1161]={{74.2,6.5}}},description="This quest chain requires 150 in Kul Tiran Alchemy.",lvl=50,qgs={132228},r=2,requireSkill=171,g={
+q(54463,{coords=11610742000660,lvl=10,qgs={132228},r=2,requireSkill=171,rwp=90001,u=2}),
+q(54464,{coords=11650422003800,lvl=10,qgs={122703},r=1,requireSkill=171,rwp=90001,u=2}),
+q(50121,{awp=80105,coords=11610742000650,description="This quest chain requires 150 in Kul Tiran Alchemy.",lvl=50,qgs={132228},r=2,requireSkill=171,g={
 r(288182,{requireSkill=171,u=5}),
 r(288176,{requireSkill=171,u=5}),
 i(166371,{requireSkill=171,spellID=177825}),
@@ -1681,8 +1562,7 @@ i(156654,{requireSkill=171}),
 i(166372,{requireSkill=171,spellID=177825}),
 i(166373,{requireSkill=171,spellID=177825}),
 i(166374,{requireSkill=171,spellID=177825})}}),
-q(50112,{awp=80105,coords={
-[1165]={{42.2,38}}},description="This quest chain requires 150 in Zandalari Alchemy.",lvl=50,qgs={122703},r=1,requireSkill=171,g={
+q(50112,{awp=80105,coords=11650422003800,description="This quest chain requires 150 in Zandalari Alchemy.",lvl=50,qgs={122703},r=1,requireSkill=171,g={
 r(288182,{requireSkill=171,u=5}),
 r(288176,{requireSkill=171,u=5}),
 i(166371,{requireSkill=171,spellID=177825}),
@@ -1691,43 +1571,29 @@ i(156654,{requireSkill=171}),
 i(166372,{requireSkill=171,spellID=177825}),
 i(166373,{requireSkill=171,spellID=177825}),
 i(166374,{requireSkill=171,spellID=177825})}}),
-q(50122,{awp=80105,coords={
-[1161]={{74.2,6.5}}},lvl=10,qgs={132228},r=2,requireSkill=171,sourceQuests={50121},g={
+q(50122,{awp=80105,coords=11610742000650,lvl=10,qgs={132228},r=2,requireSkill=171,sourceQuests={50121},g={
 i(156657,{requireSkill=171})}}),
-q(50113,{awp=80105,coords={
-[1165]={{42.2,38}}},lvl=10,qgs={122703},r=1,requireSkill=171,sourceQuests={50112},g={
+q(50113,{awp=80105,coords=11650422003800,lvl=10,qgs={122703},r=1,requireSkill=171,sourceQuests={50112},g={
 i(156806,{requireSkill=171})}}),
-q(50124,{awp=80105,coords={
-[1161]={{74.2,6.5}}},lvl=10,qgs={132228},r=2,requireSkill=171,sourceQuests={50121}}),
-q(50115,{awp=80105,coords={
-[1165]={{42.2,38}}},lvl=10,qgs={122703},r=1,requireSkill=171,sourceQuests={50112}}),
-q(50125,{awp=80105,coords={
-[1161]={{74.2,6.5}}},lvl=10,qgs={132228},r=2,requireSkill=171,sourceQuests={50122,50124}}),
-q(50116,{awp=80105,coords={
-[1165]={{42.2,38}}},lvl=10,qgs={122703},r=1,requireSkill=171,sourceQuests={50113,50115}}),
-q(50126,{awp=80105,coords={
-[896]={{30.6,49.6}}},lvl=10,qgs={132347},r=2,requireSkill=171,sourceQuests={50125},g={
+q(50124,{awp=80105,coords=11610742000650,lvl=10,qgs={132228},r=2,requireSkill=171,sourceQuests={50121}}),
+q(50115,{awp=80105,coords=11650422003800,lvl=10,qgs={122703},r=1,requireSkill=171,sourceQuests={50112}}),
+q(50125,{awp=80105,coords=11610742000650,lvl=10,qgs={132228},r=2,requireSkill=171,sourceQuests={50122,50124}}),
+q(50116,{awp=80105,coords=11650422003800,lvl=10,qgs={122703},r=1,requireSkill=171,sourceQuests={50113,50115}}),
+q(50126,{awp=80105,coords=8960306004960,lvl=10,qgs={132347},r=2,requireSkill=171,sourceQuests={50125},g={
 i(156658,{requireSkill=171})}}),
-q(50117,{awp=80105,coords={
-[863]={{65.2,36.9}}},lvl=10,qgs={132680},r=1,requireSkill=171,sourceQuests={50116},g={
+q(50117,{awp=80105,coords=8630652003690,lvl=10,qgs={132680},r=1,requireSkill=171,sourceQuests={50116},g={
 i(156658,{requireSkill=171})}}),
-q(50127,{awp=80105,coords={
-[896]={{30.6,49.6}}},lvl=10,qgs={132347},r=2,requireSkill=171,sourceQuests={50125},g={
+q(50127,{awp=80105,coords=8960306004960,lvl=10,qgs={132347},r=2,requireSkill=171,sourceQuests={50125},g={
 i(156665,{requireSkill=171,spellID=261416}),
 i(156687,{requireSkill=171})}}),
-q(50118,{awp=80105,coords={
-[863]={{65.2,36.9}}},lvl=10,qgs={132680},r=1,requireSkill=171,sourceQuests={50116},g={
+q(50118,{awp=80105,coords=8630652003690,lvl=10,qgs={132680},r=1,requireSkill=171,sourceQuests={50116},g={
 i(156831,{requireSkill=171,spellID=261594}),
 i(156664,{requireSkill=171})}}),
-q(50128,{awp=80105,coords={
-[896]={{30.6,49.6}}},lvl=10,qgs={132347},r=2,requireSkill=171,sourceQuests={50126,50127}}),
-q(50119,{awp=80105,coords={
-[863]={{65.2,36.9}}},lvl=10,qgs={132680},r=1,requireSkill=171,sourceQuests={50117,50118}}),
-q(50129,{awp=80105,coords={
-[896]={{62.9,28.9}}},lvl=10,providers={{"o",280755}},r=2,requireSkill=171,sourceQuests={50128},g={
+q(50128,{awp=80105,coords=8960306004960,lvl=10,qgs={132347},r=2,requireSkill=171,sourceQuests={50126,50127}}),
+q(50119,{awp=80105,coords=8630652003690,lvl=10,qgs={132680},r=1,requireSkill=171,sourceQuests={50117,50118}}),
+q(50129,{awp=80105,coords=8960629002890,lvl=10,providers={{"o",280755}},r=2,requireSkill=171,sourceQuests={50128},g={
 r(260403,{learnedAt=150,requireSkill=171,skillID=2478})}}),
-q(50120,{awp=80105,coords={
-[863]={{62.9,28.9}}},lvl=10,providers={{"o",280957}},r=1,requireSkill=171,sourceQuests={50119},g={
+q(50120,{awp=80105,coords=8630629002890,lvl=10,providers={{"o",280957}},r=1,requireSkill=171,sourceQuests={50119},g={
 r(260403,{learnedAt=150,requireSkill=171,skillID=2478})}})}})}}),
 x(10,{awp=100002,requireSkill=171,g={
 h(-12,{awp=100107,requireSkill=171,g={
@@ -1762,58 +1628,41 @@ pn(19487,{cost={{"c",2024,1}},requireSkill=171}),
 pn(19535,{cost={{"c",2024,1}},requireSkill=171}),
 pn(19538,{cost={{"c",2024,1}},requireSkill=171})}}),
 h(-45,{requireSkill=171,g={
-q(70355,{coords={
-[2022]={{60.3,72.2}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",lc={1,"spellID",366261,"questID",72245},lvl=10,qgs={191893},requireSkill=171}),
-q(72245,{coords={
-[2022]={{76.2,35.8}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",lc={1,"spellID",366261,"questID",70355},lvl=10,qgs={198392},requireSkill=171}),
-q(67080,{coords={
-[2022]={{60.3,72.2}}},cost={{"i",191570,2}},lvl=10,qgs={191893},requireSkill=171}),
-q(70247,{coords={
-[2022]={{60.9,75.8}}},qgs={194829},requireSkill=171}),
-q(70183,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=171,sourceQuests={69979},g={
+q(70355,{coords=20220603007220,description="This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",lc={1,"spellID",366261,"questID",72245},lvl=10,qgs={191893},requireSkill=171}),
+q(72245,{coords=20220762003580,description="This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",lc={1,"spellID",366261,"questID",70355},lvl=10,qgs={198392},requireSkill=171}),
+q(67080,{coords=20220603007220,cost={{"i",191570,2}},lvl=10,qgs={191893},requireSkill=171}),
+q(70247,{coords=20220609007580,qgs={194829},requireSkill=171}),
+q(70183,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=171,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(72427,{coords={
-[2112]={{36.6,63.6}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=171,g={
+q(72427,{coords=21120366006360,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=171,g={
 i(201828,{requireSkill=171}),
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(66937,{coords={
-[2112]={{36.6,62.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=171,g={
+q(66937,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=171,g={
 i(194103,{requireSkill=171}),
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(66940,{coords={
-[2112]={{36.6,63.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=171,g={
+q(66940,{coords=21120366006360,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=171,g={
 i(194427,{requireSkill=171}),
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(66938,{coords={
-[2112]={{36.6,63.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=171,g={
+q(66938,{coords=21120366006360,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=171,g={
 i(194424,{requireSkill=171}),
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(70532,{coords={
-[2112]={{36.4,71.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
+q(70532,{coords=21120364007140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(70533,{coords={
-[2112]={{36.4,71.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
+q(70533,{coords=21120364007140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(70530,{coords={
-[2112]={{36.4,71.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
+q(70530,{coords=21120364007140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(70531,{coords={
-[2112]={{36.4,71.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
+q(70531,{coords=21120364007140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185545},requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(75363,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=171,g={
+q(75363,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421}),
 i(204796,{requireSkill=171})}}),
-q(75371,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=171,g={
+q(75371,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=171,g={
 i(204801,{requireSkill=171}),
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(77933,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=171,g={
+q(77933,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421})}}),
-q(77932,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=171,g={
+q(77932,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421}),
 i(208938,{requireSkill=171})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=171,g={
@@ -1825,45 +1674,32 @@ r(370668,{cost={{"c",2024,1}},learnedAt=65,requireSkill=171,skillID=2823}),
 r(370715,{cost={{"c",2024,1}},learnedAt=20,requireSkill=171,skillID=2823}),
 r(370714,{cost={{"c",2024,1}},learnedAt=20,requireSkill=171,skillID=2823})}}),
 h(-56,{requireSkill=171,g={
-o(380611,{coords={
-[2023]={{79.2,83.8}}},description="Inside cave.",questID=70305,requireSkill=171,g={
+o(380611,{coords=20230792008380,description="Inside cave.",questID=70305,requireSkill=171,g={
 i(198710,{b=1,requireSkill=171,spellID=384364})}}),
-o(380605,{coords={
-[2025]={{59.5,38.4}}},description="Hidden in some bushes, hard to see.",questID=70301,requireSkill=171,g={
+o(380605,{coords=20250595003840,description="Hidden in some bushes, hard to see.",questID=70301,requireSkill=171,g={
 i(198697,{b=1,requireSkill=171,spellID=384364})}}),
-o(380457,{coords={
-[2024]={{16.4,38.5}}},questID=70208,requireSkill=171,g={
+o(380457,{coords=20240164003850,questID=70208,requireSkill=171,g={
 i(198599,{b=1,requireSkill=171,spellID=384364})}}),
-o(380559,{coords={
-[2022]={{55,81}}},questID=70274,requireSkill=171,g={
+o(380559,{coords=20220550008100,questID=70274,requireSkill=171,g={
 i(198663,{b=1,requireSkill=171,spellID=384364})}}),
-o(410426,{awp=100200,coords={
-[2200]={{54,32.6}}},questID=78264,requireSkill=171,g={
+o(410426,{awp=100200,coords=22000540003260,questID=78264,requireSkill=171,g={
 i(210184,{b=1,requireSkill=171,spellID=393123})}}),
-o(380586,{coords={
-[2025]={{55.2,30.5}}},description="Grab and drop a Discarded Toy in each of these, then you can collect the treasure.",questID=70278,requireSkill=171,g={
+o(380586,{coords=20250552003050,description="Grab and drop a Discarded Toy in each of these, then you can collect the treasure.",questID=70278,requireSkill=171,g={
 i(201003,{b=1,requireSkill=171,rwp=100005,spellID=384364,u=2}),
 i(203471,{awp=100005,b=1,requireSkill=171,spellID=384364})}}),
-o(401236,{awp=100100,coords={
-[2133]={{52.6,18.3}}},questID=75646,requireSkill=171,g={
+o(401236,{awp=100100,coords=21330526001830,questID=75646,requireSkill=171,g={
 i(205211,{b=1,requireSkill=171,spellID=393123})}}),
-o(401238,{awp=100100,coords={
-[2133]={{62.1,41.1}}},questID=75649,requireSkill=171,g={
+o(401238,{awp=100100,coords=21330621004110,questID=75649,requireSkill=171,g={
 i(205212,{b=1,requireSkill=171,spellID=393123})}}),
-o(410442,{awp=100200,coords={
-[2200]={{36.2,46.6}}},questID=78275,requireSkill=171,g={
+o(410442,{awp=100200,coords=22000362004660,questID=78275,requireSkill=171,g={
 i(210190,{b=1,requireSkill=171,spellID=393123})}}),
-o(380616,{coords={
-[2024]={{67,13.2}}},questID=70309,requireSkill=171,g={
+o(380616,{coords=20240670001320,questID=70309,requireSkill=171,g={
 i(198712,{b=1,requireSkill=171,spellID=384364})}}),
-o(401240,{awp=100100,coords={
-[2133]={{40.4,59.2}}},questID=75651,requireSkill=171,g={
+o(401240,{awp=100100,coords=21330404005920,questID=75651,requireSkill=171,g={
 i(205213,{b=1,requireSkill=171,spellID=393123})}}),
-o(410434,{awp=100200,coords={
-[2254]={{51.6,48.5}}},description="In cavern.",questID=78269,requireSkill=171,g={
+o(410434,{awp=100200,coords=22540516004850,description="In cavern.",questID=78269,requireSkill=171,g={
 i(210185,{b=1,requireSkill=171,spellID=393123})}}),
-o(380590,{coords={
-[2022]={{25.1,73.3}}},questID=70289,requireSkill=171,g={
+o(380590,{coords=20220251007330,questID=70289,requireSkill=171,g={
 i(198685,{b=1,requireSkill=171,spellID=384364})}})}}),
 h(-246,{requireSkill=171,g={
 i(198608,{b=1,isWeekly=1,requireSkill=171,spellID=384421,g={
@@ -1874,11 +1710,9 @@ q(66373,{isWeekly=1,qss={193891},requireSkill=171,g={
 cu(2024,{requireSkill=171})}}),
 q(66374,{isWeekly=1,qss={193897},requireSkill=171,g={
 cu(2024,{requireSkill=171})}}),
-q(70504,{coords={
-[2024]={{18.6,38.4}}},crs={186361},description="Drops from any Decayed Mob.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198963},requireSkill=171,g={
+q(70504,{coords=20240186003840,crs={186361},description="Drops from any Decayed Mob.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198963},requireSkill=171,g={
 cu(2024,{requireSkill=171})}}),
-q(70511,{coords={
-[2023]={{80.2,75.6}}},crs={191712},description="Drops from any Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198964},requireSkill=171,g={
+q(70511,{coords=20230802007560,crs={191712},description="Drops from any Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198964},requireSkill=171,g={
 cu(2024,{requireSkill=171})}})}})}}),
 x(11,{awp=110002,requireSkill=171,g={
 h(-12,{requireSkill=171,g={
@@ -1919,8 +1753,7 @@ pn(99059,{cost={{"c",2785,1}},requireSkill=171}),
 pn(99058,{cost={{"c",2785,1}},requireSkill=171}),
 pn(100207,{cost={{"c",2785,1}},requireSkill=171})}}),
 h(-45,{requireSkill=171,g={
-q(84133,{coords={
-[2339]={{59.2,55.2}}},isWeekly=1,lvl=68,qgs={228177},requireSkill=171,sourceQuests={84288},g={
+q(84133,{coords=23390592005520,isWeekly=1,lvl=68,qgs={228177},requireSkill=171,sourceQuests={84288},g={
 i(228773,{b=1,isWeekly=1,requireSkill=171,spellID=463199})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=171,g={
 r(432962,{cost={{"c",2785,1}},learnedAt=100,requireSkill=171,skillID=2871}),
@@ -1934,29 +1767,21 @@ r(449574,{cost={{"c",2785,1}},learnedAt=80,requireSkill=171,skillID=2871}),
 r(430315,{cost={{"c",2785,1}},learnedAt=50,requireSkill=171,skillID=2871}),
 r(449575,{cost={{"c",2785,1}},learnedAt=80,requireSkill=171,skillID=2871})}}),
 h(-56,{requireSkill=171,g={
-o(456021,{coords={
-[2215]={{42.7,55.1}}},questID=83844,requireSkill=171,g={
+o(456021,{coords=22150427005510,questID=83844,requireSkill=171,g={
 i(226269,{b=1,requireSkill=171,spellID=458681})}}),
-o(456018,{coords={
-[2255]={{42.9,57.3}}},questID=83847,requireSkill=171,g={
+o(456018,{coords=22550429005730,questID=83847,requireSkill=171,g={
 i(226272,{b=1,requireSkill=171,spellID=458681})}}),
-o(456025,{coords={
-[2339]={{32.5,60.3}}},questID=83840,requireSkill=171,g={
+o(456025,{coords=23390325006030,questID=83840,requireSkill=171,g={
 i(226265,{b=1,requireSkill=171,spellID=458681})}}),
-o(456022,{coords={
-[2214]={{60.7,61.8}}},questID=83843,requireSkill=171,g={
+o(456022,{coords=22140607006180,questID=83843,requireSkill=171,g={
 i(226268,{b=1,requireSkill=171,spellID=458681})}}),
-o(456024,{coords={
-[2248]={{57.7,61.8}}},questID=83841,requireSkill=171,g={
+o(456024,{coords=22480577006180,questID=83841,requireSkill=171,g={
 i(226266,{b=1,requireSkill=171,spellID=458681})}}),
-o(456019,{coords={
-[2213]={{45.4,13.2}}},questID=83846,requireSkill=171,g={
+o(456019,{coords=22130454001320,questID=83846,requireSkill=171,g={
 i(226271,{b=1,requireSkill=171,spellID=458681})}}),
-o(456023,{coords={
-[2214]={{38,24.1}}},questID=83842,requireSkill=171,g={
+o(456023,{coords=22140380002410,questID=83842,requireSkill=171,g={
 i(226267,{b=1,requireSkill=171,spellID=458681})}}),
-o(456020,{coords={
-[2215]={{41.7,55.8}}},questID=83845,requireSkill=171,g={
+o(456020,{coords=22150417005580,questID=83845,requireSkill=171,g={
 i(226270,{b=1,requireSkill=171,spellID=458681})}})}}),
 h(-246,{requireSkill=171,g={
 i(228773,{b=1,isWeekly=1,requireSkill=171,spellID=463199,g={
@@ -2000,8 +1825,7 @@ pn(107213,{cost={{"c",3150,1}},requireSkill=171}),
 pn(107255,{cost={{"c",3150,1}},requireSkill=171}),
 pn(107257,{cost={{"c",3150,1}},requireSkill=171})}}),
 h(-45,{requireSkill=171,g={
-q(93690,{coords={
-[2393]={{45,55.2},{47,52}}},isWeekly=1,lvl=78,qgs={243283,243357},requireSkill=171,sourceQuests={93724},g={
+q(93690,{coords={23930450005520,23930470005200},isWeekly=1,lvl=78,qgs={243283,243357},requireSkill=171,sourceQuests={93724},g={
 i(263454,{b=1,isWeekly=1,requireSkill=171,spellID=1270530})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=171,g={
 r(1230891,{cost={{"c",3150,1}},learnedAt=80,requireSkill=171,skillID=2906}),
@@ -2014,29 +1838,21 @@ r(1230867,{cost={{"c",3150,1}},learnedAt=25,requireSkill=171,skillID=2906}),
 r(1230857,{cost={{"c",3150,1}},learnedAt=100,requireSkill=171,skillID=2906}),
 r(1230856,{cost={{"c",3150,1}},learnedAt=90,requireSkill=171,skillID=2906})}}),
 h(-56,{requireSkill=171,g={
-o(525962,{coords={
-[2405]={{32.8,43.3}}},questID=89118,requireSkill=171,g={
+o(525962,{coords=24050328004330,questID=89118,requireSkill=171,g={
 i(238539,{b=1,requireSkill=171,spellID=1225669})}}),
-o(525965,{coords={
-[2393]={{49.1,75.8}}},questID=89115,requireSkill=171,g={
+o(525965,{coords=23930491007580,questID=89115,requireSkill=171,g={
 i(238536,{b=1,requireSkill=171,spellID=1225669})}}),
-o(525964,{coords={
-[2536]={{49.1,23.1}}},questID=89116,requireSkill=171,g={
+o(525964,{coords=25360491002310,questID=89116,requireSkill=171,g={
 i(238537,{b=1,requireSkill=171,spellID=1225669})}}),
-o(525963,{coords={
-[2393]={{47.8,51.8}}},questID=89117,requireSkill=171,g={
+o(525963,{coords=23930478005180,questID=89117,requireSkill=171,g={
 i(238538,{b=1,requireSkill=171,spellID=1225669})}}),
-o(525969,{coords={
-[2393]={{45.1,44.9}}},questID=89111,requireSkill=171,g={
+o(525969,{coords=23930451004490,questID=89111,requireSkill=171,g={
 i(238532,{b=1,requireSkill=171,spellID=1225669})}}),
-o(525967,{coords={
-[2413]={{34.8,24.7}}},questID=89113,requireSkill=171,g={
+o(525967,{coords=24130348002470,questID=89113,requireSkill=171,g={
 i(238534,{b=1,requireSkill=171,spellID=1225669})}}),
-o(525968,{coords={
-[2444]={{41.9,40.6}}},questID=89112,requireSkill=171,g={
+o(525968,{coords=24440419004060,questID=89112,requireSkill=171,g={
 i(238533,{b=1,requireSkill=171,spellID=1225669})}}),
-o(525966,{coords={
-[2437]={{40.4,51.1}}},questID=89114,requireSkill=171,g={
+o(525966,{coords=24370404005110,questID=89114,requireSkill=171,g={
 i(238535,{b=1,requireSkill=171,spellID=1225669})}})}}),
 h(-246,{requireSkill=171,g={
 i(263454,{b=1,isWeekly=1,requireSkill=171,spellID=1270530,g={
@@ -2072,14 +1888,10 @@ ach(17497,{requireSkill=164,rwp=100007,sourceQuests={5283,5301},sqreq=1,u=2}),
 ach(17496,{requireSkill=164,rwp=100007,sourceQuests={5284,5302},sqreq=1,u=2}),
 ach(18853,{awp=100107,providers={{"i",207011}},requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords={
-[87]={{50.2,42.6}}},cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qgs={5164},r=2,requireSkill=164,rwp=40003,u=2}),
-q(5301,{altQuests={5283,5284,5302},coords={
-[85]={{79.8,23.8}}},cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qgs={11177},r=1,requireSkill=164,rwp=40003,u=2}),
-q(5284,{altQuests={5283,5301,5302},coords={
-[87]={{49.8,45}}},cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qgs={11146},r=2,requireSkill=164,rwp=40003,u=2}),
-q(5302,{altQuests={5283,5284,5301},coords={
-[85]={{79.6,23.6}}},cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qgs={11178},r=1,requireSkill=164,rwp=40003,u=2})}})}}),
+q(5283,{altQuests={5284,5301,5302},coords=870502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qgs={5164},r=2,requireSkill=164,rwp=40003,u=2}),
+q(5301,{altQuests={5283,5284,5302},coords=850798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qgs={11177},r=1,requireSkill=164,rwp=40003,u=2}),
+q(5284,{altQuests={5283,5301,5302},coords=870498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qgs={11146},r=2,requireSkill=164,rwp=40003,u=2}),
+q(5302,{altQuests={5283,5284,5301},coords=850796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qgs={11178},r=1,requireSkill=164,rwp=40003,u=2})}})}}),
 x(5,{awp=50004,requireSkill=164,g={
 h(-12,{awp=100107,requireSkill=164,g={
 ach(18852,{requireSkill=164,g={
@@ -2090,8 +1902,7 @@ crit(61559,{achID=18852,id=4,providers={{"s",138887}}}),
 crit(61560,{achID=18852,id=5,providers={{"s",138892}}}),
 crit(61561,{achID=18852,id=6,providers={{"s",138893}}})}})}})}}),
 x(7,{awp=70003,requireSkill=164,g={
-q(38499,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183},requireSkill=164,g={
+q(38499,{coords=6270446002860,lvl=10,qgs={92183},requireSkill=164,g={
 r(195097,{collectible=false,requireSkill=164,rwp=80001,u=2}),
 r(264446,{awp=80001,requireSkill=164}),
 r(330169,{awp=90001,requireSkill=164,skillID=2454}),
@@ -2099,30 +1910,22 @@ r(330170,{awp=90001,requireSkill=164,skillID=2454}),
 r(330171,{awp=90001,requireSkill=164,skillID=2454}),
 r(330172,{awp=90001,requireSkill=164,skillID=2454}),
 r(330173,{awp=90001,requireSkill=164,skillID=2454})}}),
-q(39681,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183},requireSkill=164,sourceQuests={38499},g={
+q(39681,{coords=6270446002860,lvl=10,qgs={92183},requireSkill=164,sourceQuests={38499},g={
 r(182928,{learnedAt=20,requireSkill=164,skillID=2454}),
 r(182929,{learnedAt=20,requireSkill=164,skillID=2454})}}),
-q(38502,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={97261},requireSkill=164,sourceQuests={39681},g={
+q(38502,{coords=6270446002860,lvl=10,qgs={97261},requireSkill=164,sourceQuests={39681},g={
 i(123977,{requireSkill=164})}}),
-q(38501,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={97261},requireSkill=164,sourceQuests={39681},g={
+q(38501,{coords=6270446002860,lvl=10,qgs={97261},requireSkill=164,sourceQuests={39681},g={
 r(182935,{learnedAt=20,requireSkill=164,skillID=2454}),
 r(182930,{learnedAt=20,requireSkill=164,skillID=2454})}}),
-q(38505,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183,97261},requireSkill=164,sourceQuests={38501,38502},g={
+q(38505,{coords=6270446002860,lvl=10,qgs={92183,97261},requireSkill=164,sourceQuests={38501,38502},g={
 i(123977,{requireSkill=164})}}),
-q(38506,{coords={
-[627]={{38.3,26.2}}},lvl=10,qgs={92194},requireSkill=164,sourceQuests={38505},g={
+q(38506,{coords=6270383002620,lvl=10,qgs={92194},requireSkill=164,sourceQuests={38505},g={
 i(123978,{requireSkill=164})}}),
-q(38507,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=164,sourceQuests={38506}}),
-q(38515,{coords={
-[627]={{44.6,28.6}}},cost={{"i",124103,10}},lvl=10,qgs={92183,97261},requireSkill=164,sourceQuests={38507},g={
+q(38507,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=164,sourceQuests={38506}}),
+q(38515,{coords=6270446002860,cost={{"i",124103,10}},lvl=10,qgs={92183,97261},requireSkill=164,sourceQuests={38507},g={
 i(124436)}}),
-q(38500,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={97261},requireSkill=164,sourceQuests={38515},g={
+q(38500,{coords=6270446002860,lvl=10,qgs={97261},requireSkill=164,sourceQuests={38515},g={
 r(182934,{learnedAt=20,requireSkill=164,skillID=2454}),
 r(182933,{learnedAt=20,requireSkill=164,skillID=2454}),
 r(182931,{learnedAt=20,requireSkill=164,skillID=2454}),
@@ -2139,22 +1942,15 @@ i(124009,{requireSkill=164}),
 i(124010,{requireSkill=164}),
 i(124008,{requireSkill=164}),
 i(124005,{requireSkill=164})}}),
-q(38563,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183,97261},requireSkill=164,sourceQuests={38500}}),
-q(38513,{coords={
-[627]={{44.6,28.6}}},isBreadcrumb=1,lvl=10,nextQuests={38514},qgs={92183},requireSkill=164,sourceQuests={38563}}),
-q(38514,{coords={
-[650]={{55.2,84.2}}},cost={{"i",123893,1}},lvl=10,qgs={92242},requireSkill=164,sourceQuests={38513}}),
-q(39699,{coords={
-[650]={{55.2,84.2}}},lvl=10,qgs={92242},requireSkill=164,sourceQuests={38514},g={
-o(241633,{coords={
-[650]={{55.1,84.6}}},requireSkill=164,g={
+q(38563,{coords=6270446002860,lvl=10,qgs={92183,97261},requireSkill=164,sourceQuests={38500}}),
+q(38513,{coords=6270446002860,isBreadcrumb=1,lvl=10,nextQuests={38514},qgs={92183},requireSkill=164,sourceQuests={38563}}),
+q(38514,{coords=6500552008420,cost={{"i",123893,1}},lvl=10,qgs={92242},requireSkill=164,sourceQuests={38513}}),
+q(39699,{coords=6500552008420,lvl=10,qgs={92242},requireSkill=164,sourceQuests={38514},g={
+o(241633,{coords=6500551008460,requireSkill=164,g={
 i(124402,{requireSkill=164,spellID=103583})}}),
-o(241634,{coords={
-[650]={{55.1,84.5}}},requireSkill=164,g={
+o(241634,{coords=6500551008450,requireSkill=164,g={
 i(124403,{requireSkill=164,spellID=103583})}}),
-o(241635,{coords={
-[650]={{55.1,84.4}}},requireSkill=164,g={
+o(241635,{coords=6500551008440,requireSkill=164,g={
 i(124404,{requireSkill=164,spellID=103583})}}),
 i(124411,{requireSkill=164,spellID=103583}),
 i(124408,{requireSkill=164,spellID=103583}),
@@ -2169,13 +1965,10 @@ r(184217,{requireSkill=164,u=5}),
 r(184219,{requireSkill=164,u=5}),
 r(184218,{requireSkill=164,u=5}),
 r(182967,{b=1,itemID=123933,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38519,{coords={
-[650]={{55.2,84.2}}},lvl=10,qgs={92245},requireSkill=164,sourceQuests={39699},g={
+q(38519,{coords=6500552008420,lvl=10,qgs={92245},requireSkill=164,sourceQuests={39699},g={
 r(182967,{learnedAt=40,requireSkill=164,skillID=2454})}}),
-q(38518,{coords={
-[650]={{55.2,84.2}}},isBreadcrumb=1,lvl=10,nextQuests={38522},qgs={92242},requireSkill=164,sourceQuests={38519}}),
-q(38522,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183},requireSkill=164,sourceQuests={38518},g={
+q(38518,{coords=6500552008420,isBreadcrumb=1,lvl=10,nextQuests={38522},qgs={92242},requireSkill=164,sourceQuests={38519}}),
+q(38522,{coords=6270446002860,lvl=10,qgs={92183},requireSkill=164,sourceQuests={38518},g={
 r(184309,{requireSkill=164,u=5}),
 r(184313,{requireSkill=164,u=5}),
 r(184315,{requireSkill=164,u=5}),
@@ -2183,34 +1976,24 @@ r(184314,{requireSkill=164,u=5}),
 r(184310,{requireSkill=164,u=5}),
 r(184308,{requireSkill=164,u=5}),
 r(184312,{requireSkill=164,u=5})}}),
-q(38523,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183},requireSkill=164,sourceQuests={38522},g={
+q(38523,{coords=6270446002860,lvl=10,qgs={92183},requireSkill=164,sourceQuests={38522},g={
 r(182999,{learnedAt=20,requireSkill=164,skillID=2454})}}),
-q(39702,{coords={
-[627]={{44.6,28.6}}},isBreadcrumb=1,lvl=10,nextQuests={39680,39726},qgs={92183},requireSkill=164,sourceQuests={38523}}),
-q(39680,{coords={
-[641]={{40,54.8}}},lvl=10,qgs={96763},requireSkill=164,sourceQuests={39702},g={
+q(39702,{coords=6270446002860,isBreadcrumb=1,lvl=10,nextQuests={39680,39726},qgs={92183},requireSkill=164,sourceQuests={38523}}),
+q(39680,{coords=6410400005480,lvl=10,qgs={96763},requireSkill=164,sourceQuests={39702},g={
 r(182963,{b=1,itemID=123929,lvl=10,requireSkill=164,skillID=2454})}}),
-q(39726,{coords={
-[641]={{40,54.8}}},lvl=10,qgs={96763},requireSkill=164,sourceQuests={39702}}),
-q(39729,{coords={
-[641]={{40,54.8}}},isBreadcrumb=1,lvl=10,nextQuests={38564},qgs={96763},requireSkill=164,sourceQuests={39680,39726}}),
-q(38564,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183},requireSkill=164,sourceQuests={39729}}),
-q(44449,{coords={
-[627]={{44.6,28.6}}},lvl=10,qgs={92183},requireSkill=164,sourceQuests={38564},g={
+q(39726,{coords=6410400005480,lvl=10,qgs={96763},requireSkill=164,sourceQuests={39702}}),
+q(39729,{coords=6410400005480,isBreadcrumb=1,lvl=10,nextQuests={38564},qgs={96763},requireSkill=164,sourceQuests={39680,39726}}),
+q(38564,{coords=6270446002860,lvl=10,qgs={92183},requireSkill=164,sourceQuests={39729}}),
+q(44449,{coords=6270446002860,lvl=10,qgs={92183},requireSkill=164,sourceQuests={38564},g={
 r(182969,{learnedAt=40,requireSkill=164,skillID=2454}),
 r(184184,{requireSkill=164,u=5}),
 r(184185,{requireSkill=164,u=5}),
 r(184182,{requireSkill=164,u=5}),
 r(184183,{requireSkill=164,u=5}),
 r(184181,{requireSkill=164,u=5})}}),
-q(38524,{coords={
-[627]={{44.6,28.6}}},isBreadcrumb=1,lvl=45,nextQuests={38525},qgs={92183},requireSkill=164,sourceQuests={44449}}),
-q(38525,{coords={
-[680]={{30,53.4}}},lvl=45,qgs={92264},requireSkill=164,sourceQuests={38524}}),
-q(38526,{coords={
-[680]={{30,53.4}}},lvl=45,qgs={92264},requireSkill=164,sourceQuests={38525},g={
+q(38524,{coords=6270446002860,isBreadcrumb=1,lvl=45,nextQuests={38525},qgs={92183},requireSkill=164,sourceQuests={44449}}),
+q(38525,{coords=6800300005340,lvl=45,qgs={92264},requireSkill=164,sourceQuests={38524}}),
+q(38526,{coords=6800300005340,lvl=45,qgs={92264},requireSkill=164,sourceQuests={38525},g={
 r(182968,{learnedAt=40,requireSkill=164,skillID=2454}),
 r(184344,{requireSkill=164,u=5}),
 r(184339,{requireSkill=164,u=5}),
@@ -2218,10 +2001,8 @@ r(184338,{requireSkill=164,u=5}),
 r(184337,{requireSkill=164,u=5}),
 r(184340,{requireSkill=164,u=5}),
 r(184336,{requireSkill=164,u=5})}}),
-q(38527,{coords={
-[680]={{30,53.4}}},cost={{"i",123919,60},{"i",123918,60}},lvl=45,qgs={92264},requireSkill=164,sourceQuests={38526}}),
-q(38528,{coords={
-[680]={{30,53.4}}},lvl=45,qgs={92264},requireSkill=164,sourceQuests={38527},g={
+q(38527,{coords=6800300005340,cost={{"i",123919,60},{"i",123918,60}},lvl=45,qgs={92264},requireSkill=164,sourceQuests={38526}}),
+q(38528,{coords=6800300005340,lvl=45,qgs={92264},requireSkill=164,sourceQuests={38527},g={
 r(182962,{learnedAt=40,requireSkill=164,skillID=2454}),
 r(184405,{requireSkill=164,u=5}),
 r(184407,{requireSkill=164,u=5}),
@@ -2233,73 +2014,52 @@ i(124450,{requireSkill=164}),
 i(124451,{requireSkill=164}),
 i(124449,{requireSkill=164}),
 i(124455,{requireSkill=164})}}),
-q(38530,{coords={
-[680]={{30,53.4}}},isBreadcrumb=1,lvl=45,nextQuests={38531,38532},qgs={92264},requireSkill=164,sourceQuests={38528}}),
-q(38531,{coords={
-[650]={{55.2,84.2}}},cost={{"i",123898,1},{"i",123897,1},{"i",123896,1},{"i",123894,1},{"i",123895,1},{"i",123893,1},{"i",123891,1},{"i",123892,1}},lvl=45,qgs={92242},requireSkill=164,sourceQuests={38530},g={
+q(38530,{coords=6800300005340,isBreadcrumb=1,lvl=45,nextQuests={38531,38532},qgs={92264},requireSkill=164,sourceQuests={38528}}),
+q(38531,{coords=6500552008420,cost={{"i",123898,1},{"i",123897,1},{"i",123896,1},{"i",123894,1},{"i",123895,1},{"i",123893,1},{"i",123891,1},{"i",123892,1}},lvl=45,qgs={92242},requireSkill=164,sourceQuests={38530},g={
 r(182966,{learnedAt=40,requireSkill=164,skillID=2454}),
 r(182964,{learnedAt=40,requireSkill=164,skillID=2454})}}),
-q(38532,{coords={
-[650]={{55.2,84.2}}},description="Remember to loot Heyla to obtain Terrorspike.",lvl=45,maps={706,707,708},qgs={92242},requireSkill=164,sourceQuests={38530},g={
+q(38532,{coords=6500552008420,description="Remember to loot Heyla to obtain Terrorspike.",lvl=45,maps={706,707,708},qgs={92242},requireSkill=164,sourceQuests={38530},g={
 i(124025,{crs={96759},requireSkill=164}),
 s(78519,136350,{f=57,requireSkill=164,spellID=395392})}}),
-q(38559,{coords={
-[650]={{55.2,84.2}}},lvl=45,qgs={92242},requireSkill=164,sourceQuests={38531,38532}}),
-q(38833,{coords={
-[650]={{54.6,84}}},lvl=45,qgs={92243},requireSkill=164,sourceQuests={38559},g={
+q(38559,{coords=6500552008420,lvl=45,qgs={92242},requireSkill=164,sourceQuests={38531,38532}}),
+q(38833,{coords=6500546008400,lvl=45,qgs={92243},requireSkill=164,sourceQuests={38559},g={
 r(184442,{learnedAt=60,requireSkill=164,skillID=2454})}}),
-q(38533,{coords={
-[650]={{54.6,84}}},lvl=45,qgs={92243},requireSkill=164,sourceQuests={38833},g={
+q(38533,{coords=6500546008400,lvl=45,qgs={92243},requireSkill=164,sourceQuests={38833},g={
 r(182944,{learnedAt=60,requireSkill=164,skillID=2454})}}),
-q(38534,{coords={
-[650]={{54.6,84}}},cost={{"i",123917,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38534,{coords=6500546008400,cost={{"i",123917,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182974,{b=1,itemID=123940,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38538,{coords={
-[650]={{54.6,84}}},cost={{"i",123911,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38538,{coords=6500546008400,cost={{"i",123911,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182980,{b=1,itemID=123946,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38542,{coords={
-[650]={{54.6,84}}},cost={{"i",123910,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38542,{coords=6500546008400,cost={{"i",123910,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182981,{b=1,itemID=123947,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38539,{coords={
-[650]={{54.6,84}}},cost={{"i",123912,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38539,{coords=6500546008400,cost={{"i",123912,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182979,{b=1,itemID=123945,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38541,{coords={
-[650]={{54.6,84}}},cost={{"i",123914,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38541,{coords=6500546008400,cost={{"i",123914,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182977,{b=1,itemID=123943,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38540,{coords={
-[650]={{54.6,84}}},cost={{"i",123913,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38540,{coords=6500546008400,cost={{"i",123913,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182978,{b=1,itemID=123944,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38537,{coords={
-[650]={{54.6,84}}},cost={{"i",123915,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38537,{coords=6500546008400,cost={{"i",123915,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182976,{b=1,itemID=123942,lvl=10,requireSkill=164,skillID=2454})}}),
-q(38536,{coords={
-[650]={{54.6,84}}},cost={{"i",123916,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
+q(38536,{coords=6500546008400,cost={{"i",123916,1}},description="Create one Rank 1 of this item.",lvl=45,qgs={92243},requireSkill=164,sourceQuests={38533},g={
 r(182975,{b=1,itemID=123941,lvl=10,requireSkill=164,skillID=2454})}}),
-q(46696,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46804},g={
+q(46696,{awp=70200,coords=6460412005940,lvl=45,qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46804},g={
 i(147197,{requireSkill=164})}}),
-q(46700,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
+q(46700,{awp=70200,coords=6460412005940,lvl=45,qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
 i(146709,{requireSkill=164}),
 i(146708,{requireSkill=164,spellID=239194})}}),
-q(46698,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={731},qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
+q(46698,{awp=70200,coords=6460412005940,lvl=45,maps={731},qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
 i(146704,{requireSkill=164,spellID=239192})}}),
-q(46697,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={703,704,705},qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
+q(46697,{awp=70200,coords=6460412005940,lvl=45,maps={703,704,705},qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
 i(146703,{requireSkill=164}),
 i(146702,{requireSkill=164,spellID=239191})}}),
-q(46699,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={806,807,808},qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
+q(46699,{awp=70200,coords=6460412005940,lvl=45,maps={806,807,808},qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46696},g={
 i(146707,{requireSkill=164}),
 i(146706,{requireSkill=164,spellID=239193})}}),
-q(46701,{awp=70200,coords={
-[646]={{41.1,59.3}}},lvl=45,qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46697,46698,46699,46700},g={
+q(46701,{awp=70200,coords=6460411005930,lvl=45,qgs={120221},repeatable=1,requireSkill=164,sourceQuests={46697,46698,46699,46700},g={
 i(147443,{requireSkill=164,spellID=103583}),
 i(147207,{requireSkill=164,spellID=240353}),
 i(146714,{b=1,requireSkill=164})}}),
-q(48055,{awp=70300,coords={
-[832]={{40.6,65.6}}},cost={{"i",151568,2},{"i",151564,42}},lvl=45,qgs={125341},requireSkill=164,sourceQuests={47743},g={
+q(48055,{awp=70300,coords=8320406006560,cost={{"i",151568,2},{"i",151564,42}},lvl=45,qgs={125341},requireSkill=164,sourceQuests={47743},g={
 r(247710,{learnedAt=90,requireSkill=164,skillID=2454}),
 r(248869,{requireSkill=164,u=5}),
 r(248870,{requireSkill=164,u=5}),
@@ -2309,53 +2069,37 @@ i(151872,{requireSkill=164}),
 i(151925,{b=1,requireSkill=164}),
 i(151924,{b=1,requireSkill=164}),
 i(151923,{b=1,requireSkill=164})}}),
-q(48053,{awp=70300,coords={
-[627]={{44.6,28.6}}},lvl=45,qgs={92183},r=2,requireSkill=164,sourceQuests={38499},g={
+q(48053,{awp=70300,coords=6270446002860,lvl=45,qgs={92183},r=2,requireSkill=164,sourceQuests={38499},g={
 r(247700,{learnedAt=20,requireSkill=164,skillID=2454}),
 i(151871,{requireSkill=164})}}),
-q(48054,{awp=70300,coords={
-[627]={{45,29.6}}},lvl=45,qgs={106655},r=1,requireSkill=164,sourceQuests={38499},g={
+q(48054,{awp=70300,coords=6270450002960,lvl=45,qgs={106655},r=1,requireSkill=164,sourceQuests={38499},g={
 r(247700,{learnedAt=20,requireSkill=164,skillID=2454}),
 i(151871,{requireSkill=164})}})}}),
 x(8,{awp=80001,requireSkill=164,g={
 h(-12,{awp=100107,requireSkill=164,g={
 ach(18771,{providers={{"i",152839}},requireSkill=164})}}),
 h(-45,{awp=80100,requireSkill=164,g={
-q(54465,{coords={
-[1161]={{73.6,8.6}}},lvl=10,qgs={133536},r=2,requireSkill=164,rwp=90001,u=2}),
-q(54466,{coords={
-[1165]={{43.6,38.3}}},lvl=10,qgs={127112},r=1,requireSkill=164,rwp=90001,u=2}),
-q(50123,{awp=80105,coords={
-[1161]={{73.6,8.6}}},description="Requires 150 Kul Tiran Blacksmithing.",lvl=50,qgs={133536},r=2,requireSkill=164,g={
+q(54465,{coords=11610736000860,lvl=10,qgs={133536},r=2,requireSkill=164,rwp=90001,u=2}),
+q(54466,{coords=11650436003830,lvl=10,qgs={127112},r=1,requireSkill=164,rwp=90001,u=2}),
+q(50123,{awp=80105,coords=11610736000860,description="Requires 150 Kul Tiran Blacksmithing.",lvl=50,qgs={133536},r=2,requireSkill=164,g={
 i(156875,{requireSkill=164})}}),
-q(50276,{awp=80105,coords={
-[1165]={{43.6,38.3}}},description="Requires 150 Zandalari Blacksmithing.",lvl=50,qgs={127112},r=1,requireSkill=164,g={
+q(50276,{awp=80105,coords=11650436003830,description="Requires 150 Zandalari Blacksmithing.",lvl=50,qgs={127112},r=1,requireSkill=164,g={
 i(156875,{requireSkill=164})}}),
-q(50114,{awp=80105,coords={
-[1161]={{73.6,8.6}}},lvl=10,qgs={133536},r=2,requireSkill=164,sourceQuests={50123}}),
-q(50277,{awp=80105,coords={
-[1165]={{43.6,38.3}}},lvl=10,qgs={127112},r=1,requireSkill=164,sourceQuests={50276}}),
-q(50270,{awp=80105,coords={
-[1161]={{73.6,8.6}}},lvl=10,qgs={133536},r=2,requireSkill=164,sourceQuests={50114}}),
-q(50278,{awp=80105,coords={
-[1165]={{43.6,38.3}}},lvl=10,qgs={127112},r=1,requireSkill=164,sourceQuests={50277}}),
-q(50271,{awp=80105,coords={
-[207]={{53.9,50}}},lvl=10,qgs={133489},requireSkill=164,sourceQuests={50270,50278},sqreq=1,g={
+q(50114,{awp=80105,coords=11610736000860,lvl=10,qgs={133536},r=2,requireSkill=164,sourceQuests={50123}}),
+q(50277,{awp=80105,coords=11650436003830,lvl=10,qgs={127112},r=1,requireSkill=164,sourceQuests={50276}}),
+q(50270,{awp=80105,coords=11610736000860,lvl=10,qgs={133536},r=2,requireSkill=164,sourceQuests={50114}}),
+q(50278,{awp=80105,coords=11650436003830,lvl=10,qgs={127112},r=1,requireSkill=164,sourceQuests={50277}}),
+q(50271,{awp=80105,coords=2070539005000,lvl=10,qgs={133489},requireSkill=164,sourceQuests={50270,50278},sqreq=1,g={
 i(156887,{requireSkill=164})}}),
-q(50272,{awp=80105,coords={
-[207]={{53.9,50}}},lvl=10,qgs={133489},requireSkill=164,sourceQuests={50270,50278},sqreq=1,g={
+q(50272,{awp=80105,coords=2070539005000,lvl=10,qgs={133489},requireSkill=164,sourceQuests={50270,50278},sqreq=1,g={
 i(157556,{requireSkill=164,spellID=262420}),
 i(156886,{requireSkill=164})}}),
-q(50274,{awp=80105,coords={
-[207]={{53.9,50}}},lvl=10,qgs={133489},requireSkill=164,sourceQuests={50271,50272}}),
-q(50288,{awp=80105,coords={
-[207]={{27.5,50.8}}},lvl=10,qgs={133796},requireSkill=164,sourceQuests={50274},g={
+q(50274,{awp=80105,coords=2070539005000,lvl=10,qgs={133489},requireSkill=164,sourceQuests={50271,50272}}),
+q(50288,{awp=80105,coords=2070275005080,lvl=10,qgs={133796},requireSkill=164,sourceQuests={50274},g={
 i(167021,{requireSkill=164})}}),
-q(50275,{awp=80105,coords={
-[207]={{27.5,50.8}}},lvl=10,qgs={133796},r=2,requireSkill=164,sourceQuests={50288},g={
+q(50275,{awp=80105,coords=2070275005080,lvl=10,qgs={133796},r=2,requireSkill=164,sourceQuests={50288},g={
 r(253145,{learnedAt=150,requireSkill=164,skillID=2437})}}),
-q(50279,{awp=80105,coords={
-[207]={{27.5,50.8}}},lvl=10,qgs={133796},r=1,requireSkill=164,sourceQuests={50288},g={
+q(50279,{awp=80105,coords=2070275005080,lvl=10,qgs={133796},r=1,requireSkill=164,sourceQuests={50288},g={
 r(253145,{learnedAt=150,requireSkill=164,skillID=2437})}})}})}}),
 x(10,{awp=100002,requireSkill=164,g={
 h(-746,{requireSkill=164,g={
@@ -2387,61 +2131,43 @@ pn(23764,{cost={{"c",2023,1}},requireSkill=164}),
 pn(23901,{cost={{"c",2023,1}},requireSkill=164}),
 pn(23727,{cost={{"c",2023,1}},requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
-q(70358,{coords={
-[2022]={{76.4,34.4}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Blacksmithing.",lc={1,"spellID",365677,"questID",70357},lvl=10,qgs={192563},requireSkill=164}),
-q(70357,{coords={
-[2022]={{25.8,54.4}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Blacksmithing.",lc={1,"spellID",365677,"questID",70358},lvl=10,qgs={192164},requireSkill=164}),
-q(70025,{coords={
-[2022]={{25.8,54.4}}},cost={{"i",191241,1}},lvl=10,qgs={192164},requireSkill=164}),
-q(70250,{coords={
-[2022]={{43.2,66.6}}},qgs={194836},requireSkill=164}),
-q(70184,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=164,sourceQuests={69979},g={
+q(70358,{coords=20220764003440,description="This quest can only be picked up PRIOR to learning Dragon Isles Blacksmithing.",lc={1,"spellID",365677,"questID",70357},lvl=10,qgs={192563},requireSkill=164}),
+q(70357,{coords=20220258005440,description="This quest can only be picked up PRIOR to learning Dragon Isles Blacksmithing.",lc={1,"spellID",365677,"questID",70358},lvl=10,qgs={192164},requireSkill=164}),
+q(70025,{coords=20220258005440,cost={{"i",191241,1}},lvl=10,qgs={192164},requireSkill=164}),
+q(70250,{coords=20220432006660,qgs={194836},requireSkill=164}),
+q(70184,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=164,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(70589,{coords={
-[2112]={{35.6,58.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=164,g={
+q(70589,{coords=21120356005880,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(66897,{coords={
-[2112]={{36.6,63.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
+q(66897,{coords=21120366006360,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
 i(193864,{requireSkill=164}),
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(72398,{coords={
-[2112]={{36.6,63.6}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
+q(72398,{coords=21120366006360,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
 i(201819,{requireSkill=164}),
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(66941,{coords={
-[2112]={{36.6,63.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
+q(66941,{coords=21120366006360,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
 i(194435,{requireSkill=164}),
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(66517,{coords={
-[2112]={{36.8,63.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
+q(66517,{coords=21120368006360,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=164,g={
 i(192126,{requireSkill=164}),
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(70234,{coords={
-[2112]={{37,47}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
+q(70234,{coords=21120370004700,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(70233,{coords={
-[2112]={{37,47}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
+q(70233,{coords=21120370004700,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(70235,{coords={
-[2112]={{37,47}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
+q(70235,{coords=21120370004700,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(70211,{coords={
-[2112]={{37,47}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
+q(70211,{coords=21120370004700,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185546},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(75148,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=164,g={
+q(75148,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418}),
 i(204434,{requireSkill=164})}}),
-q(75569,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=164,g={
+q(75569,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=164,g={
 i(205117,{requireSkill=164}),
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(77935,{awp=100200,coords={
-[2112]={{36.8,63.1}}},cost={{"i",190484,3}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=164,g={
+q(77935,{awp=100200,coords=21120368006310,cost={{"i",190484,3}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(77936,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=164,g={
+q(77936,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418}),
 i(209049,{requireSkill=164})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=164,g={
@@ -2466,50 +2192,35 @@ r(365731,{cost={{"c",2023,1}},learnedAt=100,requireSkill=164,skillID=2822}),
 r(367601,{cost={{"c",2023,1}},learnedAt=100,requireSkill=164,skillID=2822}),
 r(365729,{cost={{"c",2023,1}},learnedAt=100,requireSkill=164,skillID=2822})}}),
 h(-56,{requireSkill=164,g={
-o(411179,{awp=100200,coords={
-[2200]={{49.8,63}}},questID=78417,requireSkill=164,g={
+o(411179,{awp=100200,coords=22000498006300,questID=78417,requireSkill=164,g={
 i(210464,{b=1,requireSkill=164,spellID=393125})}}),
-o(376657,{coords={
-[2022]={{22.3,87.7}}},crs={188648},description="Kill NPCs and loot the sword. If you receive no loot, check your mail!",questID=70246,requireSkill=164,g={
+o(376657,{coords=20220223008770,crs={188648},description="Kill NPCs and loot the sword. If you receive no loot, check your mail!",questID=70246,requireSkill=164,g={
 i(201007,{b=1,requireSkill=164,spellID=384891})}}),
-o(380620,{coords={
-[2023]={{81.1,37.9}}},questID=70313,requireSkill=164,g={
+o(380620,{coords=20230811003790,questID=70313,requireSkill=164,g={
 i(201004,{b=1,requireSkill=164,spellID=384891})}}),
-o(402632,{awp=100100,coords={
-[2133]={{48.3,22}}},questID=76079,requireSkill=164,g={
+o(402632,{awp=100100,coords=21330483002200,questID=76079,requireSkill=164,g={
 i(205987,{b=1,requireSkill=164,spellID=384891})}}),
-o(380619,{coords={
-[2022]={{65.6,25.7}}},questID=70312,requireSkill=164,g={
+o(380619,{coords=20220656002570,questID=70312,requireSkill=164,g={
 i(201005,{b=1,requireSkill=164,spellID=384891})}}),
-o(380618,{coords={
-[2025]={{52.2,80.5}}},questID=70311,requireSkill=164,g={
+o(380618,{coords=20250522008050,questID=70311,requireSkill=164,g={
 i(201006,{b=1,requireSkill=164,spellID=384891})}}),
-o(411180,{awp=100200,coords={
-[2200]={{36.34,46.79}}},questID=78418,requireSkill=164,g={
+o(411180,{awp=100200,coords=22000363404679,questID=78418,requireSkill=164,g={
 i(210465,{b=1,requireSkill=164,spellID=393125})}}),
-o(380709,{coords={
-[2023]={{50.9,66.5}}},questID=70353,requireSkill=164,g={
+o(380709,{coords=20230509006650,questID=70353,requireSkill=164,g={
 i(201009,{b=1,requireSkill=164,spellID=384891})}}),
-o(411181,{awp=100200,coords={
-[2200]={{37.27,22.94}}},questID=78419,requireSkill=164,g={
+o(411181,{awp=100200,coords=22000372702294,questID=78419,requireSkill=164,g={
 i(210466,{b=1,requireSkill=164,spellID=393125})}}),
-o(380516,{coords={
-[2022]={{56.4,19.5}}},description="Craft a Primal Molten Alloy or a Frostfire Alloy next to the Dim Forge. A sparkle will appear in the deposit box, which you can click to grab the treasure.",questID=70230,requireSkill=164,sourceQuests={70232},g={
+o(380516,{coords=20220564001950,description="Craft a Primal Molten Alloy or a Frostfire Alloy next to the Dim Forge. A sparkle will appear in the deposit box, which you can click to grab the treasure.",questID=70230,requireSkill=164,sourceQuests={70232},g={
 i(198791,{b=1,f=55,requireSkill=164,spellID=384891})}}),
-o(380598,{coords={
-[2022]={{35.6,64.5}}},questID=70296,requireSkill=164,g={
+o(380598,{coords=20220356006450,questID=70296,requireSkill=164,g={
 i(201008,{b=1,requireSkill=164,spellID=384891})}}),
-o(380617,{coords={
-[2022]={{34.5,67.1}}},questID=70310,requireSkill=164,g={
+o(380617,{coords=20220345006710,questID=70310,requireSkill=164,g={
 i(201010,{b=1,requireSkill=164,spellID=384891})}}),
-o(380623,{coords={
-[2024]={{53.1,66.1}}},description="If you do not have Mining to clear the Rock Wall, try dying. Ghosts can walk through it.",questID=70314,requireSkill=164,g={
+o(380623,{coords=20240531006610,description="If you do not have Mining to clear the Rock Wall, try dying. Ghosts can walk through it.",questID=70314,requireSkill=164,g={
 i(201011,{b=1,requireSkill=164,spellID=384891})}}),
-o(402627,{awp=100100,coords={
-[2133]={{57.2,54.6}}},questID=76078,requireSkill=164,g={
+o(402627,{awp=100100,coords=21330572005460,questID=76078,requireSkill=164,g={
 i(205986,{b=1,requireSkill=164,spellID=384891})}}),
-o(402634,{awp=100100,coords={
-[2133]={{27.5,42.9}}},questID=76080,requireSkill=164,g={
+o(402634,{awp=100100,coords=21330275004290,questID=76080,requireSkill=164,g={
 i(205988,{b=1,requireSkill=164,spellID=384891})}})}}),
 h(-246,{requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418,g={
@@ -2520,12 +2231,9 @@ q(66381,{isWeekly=1,qss={192131},requireSkill=164,g={
 cu(2023,{requireSkill=164})}}),
 q(66382,{isWeekly=1,qss={192132},requireSkill=164,g={
 cu(2023,{requireSkill=164})}}),
-q(70513,{coords={
-[2025]={{39,48.8}}},crs={196168,196171},description="Drops from any Fire Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198966},requireSkill=164,g={
+q(70513,{coords=20250390004880,crs={196168,196171},description="Drops from any Fire Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198966},requireSkill=164,g={
 cu(2023,{requireSkill=164})}}),
-q(70512,{coords={
-[2022]={{47.8,35.6},{50.6,33.2},{53.6,31}},
-[2025]={{48.8,60.6},{50.6,57.6}}},crs={194212,194517},description="Drops from any Earth Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198965},requireSkill=164,g={
+q(70512,{coords={20220478003560,20220506003320,20220536003100,20250488006060,20250506005760},crs={194212,194517},description="Drops from any Earth Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198965},requireSkill=164,g={
 cu(2023,{requireSkill=164})}})}})}}),
 x(11,{awp=110002,requireSkill=164,g={
 h(-746,{requireSkill=164,g={
@@ -2564,8 +2272,7 @@ pn(99228,{cost={{"c",2786,1}},requireSkill=164}),
 pn(99584,{cost={{"c",2786,1}},requireSkill=164}),
 pn(99453,{cost={{"c",2786,1}},requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
-q(84127,{coords={
-[2339]={{59.2,55.2}}},isWeekly=1,lvl=68,qgs={228177},requireSkill=164,sourceQuests={84274},g={
+q(84127,{coords=23390592005520,isWeekly=1,lvl=68,qgs={228177},requireSkill=164,sourceQuests={84274},g={
 i(228774,{b=1,requireSkill=164,spellID=463200})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=164,g={
 r(450281,{cost={{"c",2786,1}},learnedAt=90,requireSkill=164,skillID=2872}),
@@ -2594,29 +2301,21 @@ r(450286,{cost={{"c",2786,1}},learnedAt=60,requireSkill=164,skillID=2872}),
 r(450285,{cost={{"c",2786,1}},learnedAt=5,requireSkill=164,skillID=2872}),
 r(450289,{cost={{"c",2786,1}},learnedAt=50,requireSkill=164,skillID=2872})}}),
 h(-56,{requireSkill=164,g={
-o(456017,{coords={
-[2248]={{59.8,61.9}}},questID=83848,requireSkill=164,g={
+o(456017,{coords=22480598006190,questID=83848,requireSkill=164,g={
 i(226276,{b=1,requireSkill=164,spellID=458690})}}),
-o(456016,{coords={
-[2339]={{47.7,26.5}}},questID=83849,requireSkill=164,g={
+o(456016,{coords=23390477002650,questID=83849,requireSkill=164,g={
 i(226277,{b=1,requireSkill=164,spellID=458690})}}),
-o(456014,{coords={
-[2214]={{56.4,53.8}}},questID=83851,requireSkill=164,g={
+o(456014,{coords=22140564005380,questID=83851,requireSkill=164,g={
 i(226279,{b=1,requireSkill=164,spellID=458690})}}),
-o(456013,{coords={
-[2215]={{47.6,61}}},questID=83852,requireSkill=164,g={
+o(456013,{coords=22150476006100,questID=83852,requireSkill=164,g={
 i(226280,{b=1,requireSkill=164,spellID=458690})}}),
-o(456011,{coords={
-[2213]={{46.6,22.7}}},questID=83854,requireSkill=164,g={
+o(456011,{coords=22130466002270,questID=83854,requireSkill=164,g={
 i(226282,{b=1,requireSkill=164,spellID=458690})}}),
-o(456012,{coords={
-[2215]={{44.1,55.6}}},questID=83853,requireSkill=164,g={
+o(456012,{coords=22150441005560,questID=83853,requireSkill=164,g={
 i(226281,{b=1,requireSkill=164,spellID=458690})}}),
-o(456015,{coords={
-[2214]={{43.5,33.2}}},questID=83850,requireSkill=164,g={
+o(456015,{coords=22140435003320,questID=83850,requireSkill=164,g={
 i(226278,{b=1,requireSkill=164,spellID=458690})}}),
-o(456010,{coords={
-[2255]={{53,51.3}}},questID=83855,requireSkill=164,g={
+o(456010,{coords=22550530005130,questID=83855,requireSkill=164,g={
 i(226283,{b=1,requireSkill=164,spellID=458690})}})}}),
 h(-246,{requireSkill=164,g={
 q(83726,{description="Requires a crafting order from Inscription.",isWeekly=1,qss={222554},requireSkill=164,g={
@@ -2666,8 +2365,7 @@ pn(104565,{cost={{"c",3151,1}},requireSkill=164}),
 pn(104633,{cost={{"c",3151,1}},requireSkill=164}),
 pn(104626,{cost={{"c",3151,1}},requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
-q(93691,{coords={
-[2393]={{43.7,51.8},{45.1,55.2}}},isWeekly=1,lvl=78,qgs={241450,243283},requireSkill=164,sourceQuests={93726},g={
+q(93691,{coords={23930437005180,23930451005520},isWeekly=1,lvl=78,qgs={241450,243283},requireSkill=164,sourceQuests={93726},g={
 i(263455,{b=1,isWeekly=1,requireSkill=164,spellID=1270531})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=164,g={
 r(1229646,{cost={{"c",3151,1}},learnedAt=100,requireSkill=164,skillID=2907}),
@@ -2694,29 +2392,21 @@ r(1229602,{cost={{"c",3151,1}},learnedAt=90,requireSkill=164,skillID=2907}),
 r(1229600,{cost={{"c",3151,1}},learnedAt=90,requireSkill=164,skillID=2907}),
 r(1230765,{cost={{"c",3151,1}},learnedAt=50,requireSkill=164,skillID=2907})}}),
 h(-56,{requireSkill=164,g={
-o(525959,{coords={
-[2536]={{33.2,65.9}}},questID=89179,requireSkill=164,g={
+o(525959,{coords=25360332006590,questID=89179,requireSkill=164,g={
 i(238542,{b=1,requireSkill=164,spellID=1225668})}}),
-o(525961,{coords={
-[2393]={{26.9,60.3}}},questID=89177,requireSkill=164,g={
+o(525961,{coords=23930269006030,questID=89177,requireSkill=164,g={
 i(238540,{b=1,requireSkill=164,spellID=1225668})}}),
-o(525958,{coords={
-[2395]={{56.8,40.8}}},questID=89180,requireSkill=164,g={
+o(525958,{coords=23950568004080,questID=89180,requireSkill=164,g={
 i(238543,{b=1,requireSkill=164,spellID=1225668})}}),
-o(525956,{coords={
-[2413]={{66.3,50.9}}},questID=89182,requireSkill=164,g={
+o(525956,{coords=24130663005090,questID=89182,requireSkill=164,g={
 i(238545,{b=1,requireSkill=164,spellID=1225668})}}),
-o(525954,{coords={
-[2393]={{48.5,74.7}}},questID=89184,requireSkill=164,g={
+o(525954,{coords=23930485007470,questID=89184,requireSkill=164,g={
 i(238547,{b=1,requireSkill=164,spellID=1225668})}}),
-o(525960,{coords={
-[2395]={{48.3,75.8}}},questID=89178,requireSkill=164,g={
+o(525960,{coords=23950483007580,questID=89178,requireSkill=164,g={
 i(238541,{b=1,requireSkill=164,spellID=1225668})}}),
-o(525955,{coords={
-[2393]={{49.2,61.3}}},questID=89183,requireSkill=164,g={
+o(525955,{coords=23930492006130,questID=89183,requireSkill=164,g={
 i(238546,{b=1,requireSkill=164,spellID=1225668})}}),
-o(525957,{coords={
-[2444]={{30.6,69}}},questID=89181,requireSkill=164,g={
+o(525957,{coords=24440306006900,questID=89181,requireSkill=164,g={
 i(238544,{b=1,requireSkill=164,spellID=1225668})}})}}),
 h(-246,{requireSkill=164,g={
 i(263455,{b=1,isWeekly=1,requireSkill=164,spellID=1270531,g={
@@ -3018,67 +2708,44 @@ q(31336,{isDaily=1,lvl=10,maxReputation={1357,6},minReputation={1357,5},qgs={643
 qo(1,{providers={{"i",74851}},requireSkill=185}),
 i(81400,{f=55,lvl=30,requireSkill=185,spellID=124239})}})}})}}),
 h(-45,{requireSkill=185,g={
-q(31281,{coords={
-[376]={{53.6,51.2}}},cost={{"i",86057,5}},lvl=10,qgs={64231},requireSkill=185}),
-q(31302,{coords={
-[376]={{53.6,51.2}}},cost={{"i",86069,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31281}}),
-q(31479,{coords={
-[376]={{53.6,51.2}}},cost={{"i",74845,1}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31281,{coords=3760536005120,cost={{"i",86057,5}},lvl=10,qgs={64231},requireSkill=185}),
+q(31302,{coords=3760536005120,cost={{"i",86069,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31281}}),
+q(31479,{coords=3760536005120,cost={{"i",74845,1}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
 r(125589,{learnedAt=5,requireSkill=185}),
 i(74845)}}),
-q(31480,{coords={
-[376]={{53.2,52.2}}},cost={{"i",75026,1}},lvl=10,qgs={58717},requireSkill=185,sourceQuests={31479}}),
-q(31311,{coords={
-[376]={{53.6,51.2}}},cost={{"i",74833,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31480,{coords=3760532005220,cost={{"i",75026,1}},lvl=10,qgs={58717},requireSkill=185,sourceQuests={31479}}),
+q(31311,{coords=3760536005120,cost={{"i",74833,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
 r(124694,{learnedAt=5,requireSkill=185}),
 i(74833)}}),
-q(31467,{coords={
-[376]={{53,51.3}}},cost={{"i",74642,5}},lvl=10,qgs={58712},requireSkill=185,sourceQuests={31311}}),
-q(31478,{coords={
-[376]={{53.6,51.2}}},cost={{"i",74839,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31467,{coords=3760530005130,cost={{"i",74642,5}},lvl=10,qgs={58712},requireSkill=185,sourceQuests={31311}}),
+q(31478,{coords=3760536005120,cost={{"i",74839,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
 r(125588,{learnedAt=5,requireSkill=185}),
 i(74839)}}),
-q(31477,{coords={
-[376]={{53.4,51.6}}},cost={{"i",74654,5}},lvl=10,qgs={58716},requireSkill=185,sourceQuests={31478}}),
-q(31472,{coords={
-[376]={{53.6,51.2}}},cost={{"i",74856,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31477,{coords=3760534005160,cost={{"i",74654,5}},lvl=10,qgs={58716},requireSkill=185,sourceQuests={31478}}),
+q(31472,{coords=3760536005120,cost={{"i",74856,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
 r(125586,{learnedAt=5,requireSkill=185}),
 i(74856)}}),
-q(31474,{coords={
-[376]={{52.5,51.6}}},cost={{"i",74644,5}},lvl=10,qgs={58714},requireSkill=185,sourceQuests={31472}}),
-q(31475,{coords={
-[376]={{53.6,51.2}}},cost={{"i",74857,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31474,{coords=3760525005160,cost={{"i",74644,5}},lvl=10,qgs={58714},requireSkill=185,sourceQuests={31472}}),
+q(31475,{coords=3760536005120,cost={{"i",74857,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
 r(125587,{learnedAt=5,requireSkill=185}),
 i(74857)}}),
-q(31476,{coords={
-[376]={{52.5,51.7}}},cost={{"i",74651,5}},lvl=10,qgs={58715},requireSkill=185,sourceQuests={31475}}),
-q(31470,{coords={
-[376]={{53.6,51.2}}},cost={{"i",74841,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31476,{coords=3760525005170,cost={{"i",74651,5}},lvl=10,qgs={58715},requireSkill=185,sourceQuests={31475}}),
+q(31470,{coords=3760536005120,cost={{"i",74841,5}},lvl=10,qgs={64231},requireSkill=185,sourceQuests={31302},g={
 r(125584,{learnedAt=5,requireSkill=185}),
 i(74841)}}),
-q(31471,{coords={
-[376]={{52.7,52}}},cost={{"i",74643,5}},lvl=10,qgs={58713},requireSkill=185,sourceQuests={31470}}),
-q(31536,{coords={
-[376]={{53.5,51.2}}},cost={{"i",87658,1}},lvl=10,qgs={64395},requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
+q(31471,{coords=3760527005200,cost={{"i",74643,5}},lvl=10,qgs={58713},requireSkill=185,sourceQuests={31470}}),
+q(31536,{coords=3760535005120,cost={{"i",87658,1}},lvl=10,qgs={64395},requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
 ah(145062,{awp=50400,requireSkill=185,type="s",g={
-q(33018,{coords={
-[554]={{52.1,46.5}}},lvl=35,providers={{"o",221376}},requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
-q(33020,{coords={
-[554]={{41.2,73.4}}},lvl=35,maps={429,430},qgs={72426},requireSkill=185,sourceQuests={33018}}),
-q(33107,{coords={
-[429]={{68.8,58.4}}},lvl=35,maps={430},modelScale=2,providers={{"o",221413}},requireSkill=185,sourceQuests={33020}}),
-q(33021,{coords={
-[376]={{53.6,51.2}}},lvl=35,qgs={64231},requireSkill=185,sourceQuests={33107}}),
-q(33022,{coords={
-[376]={{53.6,51.2}}},lvl=35,qgs={64231},requireSkill=185,sourceQuests={33021},g={
+q(33018,{coords=5540521004650,lvl=35,providers={{"o",221376}},requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
+q(33020,{coords=5540412007340,lvl=35,maps={429,430},qgs={72426},requireSkill=185,sourceQuests={33018}}),
+q(33107,{coords=4290688005840,lvl=35,maps={430},modelScale=2,providers={{"o",221413}},requireSkill=185,sourceQuests={33020}}),
+q(33021,{coords=3760536005120,lvl=35,qgs={64231},requireSkill=185,sourceQuests={33107}}),
+q(33022,{coords=3760536005120,lvl=35,qgs={64231},requireSkill=185,sourceQuests={33021},g={
 r(145038,{learnedAt=75,requireSkill=185,skillID=2544})}}),
-q(33024,{coords={
-[376]={{53.6,51.2}}},cost={{"i",101661,1}},lvl=35,maps={439,440,441,442},qgs={64231},requireSkill=185,sourceQuests={33022},g={
+q(33024,{coords=3760536005120,cost={{"i",101661,1}},lvl=35,maps={439,440,441,442},qgs={64231},requireSkill=185,sourceQuests={33022},g={
 r(145061,{learnedAt=75,requireSkill=185,skillID=2544})}}),
-q(33026,{coords={
-[376]={{53.6,51.2}}},cost={{"i",101661,1}},lvl=35,qgs={64231},requireSkill=185,sourceQuests={33024}}),
-q(33027,{coords={
-[376]={{53.6,51.2}}},lvl=35,qgs={64231},requireSkill=185,sourceQuests={33026},g={
+q(33026,{coords=3760536005120,cost={{"i",101661,1}},lvl=35,qgs={64231},requireSkill=185,sourceQuests={33024}}),
+q(33027,{coords=3760536005120,lvl=35,qgs={64231},requireSkill=185,sourceQuests={33026},g={
 r(145062,{learnedAt=75,requireSkill=185,skillID=2544})}})}})}})}}),
 x(6,{awp=60003,requireSkill=185,g={
 ach(9500,{requireSkill=185}),
@@ -3130,8 +2797,7 @@ x(7,{awp=70003,requireSkill=185,g={
 h(-12,{requireSkill=185,g={
 ach(10589,{requireSkill=185}),
 ach(10593,{cost={{"i",133681,6}},providers={{"s",210760}},requireSkill=185}),
-ach(10592,{coords={
-[627]={{40.2,65.8},{69.8,38.6}}},providers={{"n",101846}},requireSkill=185}),
+ach(10592,{coords={6270402006580,6270698003860},providers={{"n",101846}},requireSkill=185}),
 ach(10762,{requireSkill=185,g={
 crit(31253,{achID=10762,id=1,providers={{"i",133810}}}),
 crit(31254,{achID=10762,id=2,providers={{"i",133812}}}),
@@ -3155,8 +2821,7 @@ crit(31271,{achID=10762,id=19,providers={{"i",133829}}}),
 crit(31272,{achID=10762,id=20,providers={{"i",133830}}}),
 crit(31273,{achID=10762,id=21,providers={{"i",133871}}})}})}}),
 h(-45,{requireSkill=185,g={
-q(40990,{coords={
-[627]={{69.8,38.8}}},lvl=10,qgs={101846},requireSkill=185,sourceQuests={40988,40989}}),
+q(40990,{coords=6270698003880,lvl=10,qgs={101846},requireSkill=185,sourceQuests={40988,40989}}),
 q(40991,{lvl=10,qgs={101846},requireSkill=185,sourceQuests={40990},g={
 ach(10591,{requireSkill=185})}}),
 q(44581,{lvl=10,qgs={101846},requireSkill=185,g={
@@ -3245,10 +2910,8 @@ crit(40804,{achID=12746,id=12,providers={{"s",259427}},r=1}),
 crit(40805,{achID=12746,id=12,providers={{"s",259428}},r=1}),
 crit(40806,{achID=12746,id=12,providers={{"i",162291}},r=1})}})}}),
 h(-45,{awp=80100,requireSkill=185,g={
-q(54469,{coords={
-[1161]={{71.2,10.8}}},lvl=10,qgs={136052},r=2,requireSkill=185,rwp=90001,u=2}),
-q(54470,{coords={
-[1164]={{28.5,50}}},lvl=10,qgs={141549},r=1,requireSkill=185,rwp=90001,u=2})}})}}),
+q(54469,{coords=11610712001080,lvl=10,qgs={136052},r=2,requireSkill=185,rwp=90001,u=2}),
+q(54470,{coords=11640285005000,lvl=10,qgs={141549},r=1,requireSkill=185,rwp=90001,u=2})}})}}),
 x(9,{awp=90002,requireSkill=185,g={
 ach(14332,{requireSkill=185})}}),
 x(10,{awp=100002,requireSkill=185,g={
@@ -3259,10 +2922,8 @@ p(3493,{b=1,description="Roland will also teach your alts the recipes for Deviou
 r(407100,{learnedAt=50,requireSkill=185,skillID=2824}),
 r(403018,{learnedAt=80,requireSkill=185,skillID=2824})}})}})}}),
 h(-45,{requireSkill=185,g={
-q(72251,{coords={
-[2022]={{47.1,82.7}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",lc={1,"spellID",366256},lvl=10,qgs={193121},requireSkill=185}),
-q(72250,{coords={
-[2022]={{76.4,35.7}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",lc={1,"spellID",366256},lvl=10,qgs={198094},requireSkill=185})}})}}),
+q(72251,{coords=20220471008270,description="This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",lc={1,"spellID",366256},lvl=10,qgs={193121},requireSkill=185}),
+q(72250,{coords=20220764003570,description="This quest can only be picked up PRIOR to learning Dragon Isles Cooking.",lc={1,"spellID",366256},lvl=10,qgs={198094},requireSkill=185})}})}}),
 x(11,{awp=110002,requireSkill=185,g={
 h(-12,{requireSkill=185,g={
 ach(19414,{requireSkill=185})}})}}),
@@ -3303,130 +2964,87 @@ x(6,{requireSkill=333,g={
 q(36308,{altQuests={36255},description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qss={115281},r=2,requireSkill=333}),
 q(36255,{altQuests={36308},description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qss={115008},r=1,requireSkill=333})}}),
 x(7,{awp=70003,requireSkill=333,g={
-q(39874,{coords={
-[627]={{38.6,40.8}}},lvl=10,qgs={93531},requireSkill=333,g={
+q(39874,{coords=6270386004080,lvl=10,qgs={93531},requireSkill=333,g={
 r(195096,{collectible=false,requireSkill=333,rwp=80001,u=2}),
 r(302694,{awp=80001,collectible=false,requireSkill=333,skillID=2487}),
 r(264471,{awp=80001,requireSkill=333}),
 r(190869,{learnedAt=20,requireSkill=333,skillID=2487})}}),
-q(39875,{coords={
-[627]={{38.6,41.6}}},cost={{"i",128540,2}},lvl=10,qgs={93530},requireSkill=333,sourceQuests={39874}}),
-q(39876,{coords={
-[627]={{38.6,41.6}}},lvl=10,qgs={93530},requireSkill=333,sourceQuests={39875}}),
-q(39877,{coords={
-[630]={{43.2,43.6}}},lvl=10,qgs={90317},requireSkill=333,sourceQuests={39875}}),
-q(40048,{coords={
-[630]={{43.2,43.6}}},lvl=10,qgs={90317},requireSkill=333,sourceQuests={39876}}),
-q(39905,{coords={
-[630]={{43.2,43.6}}},lvl=10,qgs={90317},requireSkill=333,sourceQuests={39877,40048},g={
+q(39875,{coords=6270386004160,cost={{"i",128540,2}},lvl=10,qgs={93530},requireSkill=333,sourceQuests={39874}}),
+q(39876,{coords=6270386004160,lvl=10,qgs={93530},requireSkill=333,sourceQuests={39875}}),
+q(39877,{coords=6300432004360,lvl=10,qgs={90317},requireSkill=333,sourceQuests={39875}}),
+q(40048,{coords=6300432004360,lvl=10,qgs={90317},requireSkill=333,sourceQuests={39876}}),
+q(39905,{coords=6300432004360,lvl=10,qgs={90317},requireSkill=333,sourceQuests={39877,40048},g={
 r(190866,{learnedAt=20,requireSkill=333,skillID=2487}),
 r(190867,{learnedAt=20,requireSkill=333,skillID=2487}),
 r(190868,{learnedAt=20,requireSkill=333,skillID=2487})}}),
-q(39878,{coords={
-[627]={{38.6,40.8}}},lvl=10,qgs={93531},requireSkill=333,sourceQuests={39905}}),
-q(39879,{coords={
-[650]={{46.6,60.4}}},lvl=10,qgs={98017},requireSkill=333,sourceQuests={39878}}),
-q(39880,{coords={
-[650]={{46.6,60.4}}},lvl=10,qgs={98017},requireSkill=333,sourceQuests={39878},g={
+q(39878,{coords=6270386004080,lvl=10,qgs={93531},requireSkill=333,sourceQuests={39905}}),
+q(39879,{coords=6500466006040,lvl=10,qgs={98017},requireSkill=333,sourceQuests={39878}}),
+q(39880,{coords=6500466006040,lvl=10,qgs={98017},requireSkill=333,sourceQuests={39878},g={
 i(137195,{b=1,requireSkill=333,spellID=103583})}}),
-q(39883,{coords={
-[650]={{46.6,60.4}}},lvl=10,qgs={98017},requireSkill=333,sourceQuests={39879,39880},g={
+q(39883,{coords=6500466006040,lvl=10,qgs={98017},requireSkill=333,sourceQuests={39879,39880},g={
 r(190875,{learnedAt=20,requireSkill=333,skillID=2487}),
 r(190876,{learnedAt=20,requireSkill=333,skillID=2487}),
 r(190874,{learnedAt=20,requireSkill=333,skillID=2487})}}),
-q(39881,{coords={
-[627]={{38.6,40.8}}},lvl=10,qgs={93531},requireSkill=333,sourceQuests={39883}}),
-q(39884,{coords={
-[641]={{54.4,57.6}}},lvl=10,qgs={98156},requireSkill=333,sourceQuests={39881}}),
-q(39889,{coords={
-[641]={{54.4,57.6}}},lvl=10,qgs={98156},requireSkill=333,sourceQuests={39881}}),
-q(39882,{coords={
-[641]={{54.4,57.6}}},lvl=10,maps={733},qgs={98156},requireSkill=333,sourceQuests={39884,39889},g={
+q(39881,{coords=6270386004080,lvl=10,qgs={93531},requireSkill=333,sourceQuests={39883}}),
+q(39884,{coords=6410544005760,lvl=10,qgs={98156},requireSkill=333,sourceQuests={39881}}),
+q(39889,{coords=6410544005760,lvl=10,qgs={98156},requireSkill=333,sourceQuests={39881}}),
+q(39882,{coords=6410544005760,lvl=10,maps={733},qgs={98156},requireSkill=333,sourceQuests={39884,39889},g={
 r(190954,{learnedAt=20,requireSkill=333,skillID=2487})}}),
-q(39903,{coords={
-[627]={{38.6,40.8}}},lvl=10,qgs={93531},requireSkill=333,sourceQuests={39883}}),
-q(40265,{coords={
-[634]={{39.4,42.6}}},lvl=10,qgs={98367},requireSkill=333,sourceQuests={39903}}),
-q(39904,{coords={
-[634]={{39.4,42.6}}},lvl=10,maps={703,704,705},qgs={98367},requireSkill=333,sourceQuests={40265},g={
+q(39903,{coords=6270386004080,lvl=10,qgs={93531},requireSkill=333,sourceQuests={39883}}),
+q(40265,{coords=6340394004260,lvl=10,qgs={98367},requireSkill=333,sourceQuests={39903}}),
+q(39904,{coords=6340394004260,lvl=10,maps={703,704,705},qgs={98367},requireSkill=333,sourceQuests={40265},g={
 r(191076,{learnedAt=20,requireSkill=333,skillID=2487})}}),
-q(39891,{coords={
-[627]={{38.6,40.8}}},lvl=10,qgs={93531},requireSkill=333,sourceQuests={39904}}),
-q(40169,{coords={
-[630]={{46.8,40.8}}},lvl=10,qgs={107139},requireSkill=333,sourceQuests={39891}}),
-q(39916,{coords={
-[630]={{63.8,30.2}}},lvl=10,qgs={98675},requireSkill=333,sourceQuests={40169},g={
+q(39891,{coords=6270386004080,lvl=10,qgs={93531},requireSkill=333,sourceQuests={39904}}),
+q(40169,{coords=6300468004080,lvl=10,qgs={107139},requireSkill=333,sourceQuests={39891}}),
+q(39916,{coords=6300638003020,lvl=10,qgs={98675},requireSkill=333,sourceQuests={40169},g={
 i(129751,{requireSkill=333}),
 i(137286,{b=1,requireSkill=333,spellID=103583})}}),
-q(40130,{coords={
-[630]={{63.8,30.2}}},lvl=10,qgs={98675},requireSkill=333,sourceQuests={39916}}),
-q(39918,{coords={
-[630]={{36.4,34}}},lvl=10,qgs={98698},requireSkill=333,sourceQuests={40130},g={
+q(40130,{coords=6300638003020,lvl=10,qgs={98675},requireSkill=333,sourceQuests={39916}}),
+q(39918,{coords=6300364003400,lvl=10,qgs={98698},requireSkill=333,sourceQuests={40130},g={
 r(228408,{learnedAt=40,requireSkill=333,skillID=2487}),
 r(190894,{learnedAt=40,requireSkill=333,skillID=2487})}}),
-q(39910,{coords={
-[630]={{46.8,40.8}}},lvl=10,qgs={98381},requireSkill=333,sourceQuests={39891},g={
+q(39910,{coords=6300468004080,lvl=10,qgs={98381},requireSkill=333,sourceQuests={39891},g={
 r(190892,{learnedAt=40,requireSkill=333,skillID=2487}),
 r(228402,{learnedAt=40,requireSkill=333,skillID=2487})}}),
-q(39906,{coords={
-[630]={{46.8,40.8}}},cost={{"i",128539,1},{"i",128537,1},{"i",128545,1}},lvl=10,qgs={98159},requireSkill=333,sourceQuests={39891}}),
-q(39914,{coords={
-[630]={{46.8,40.8}}},lvl=10,qgs={98159},requireSkill=333,sourceQuests={39906},g={
+q(39906,{coords=6300468004080,cost={{"i",128539,1},{"i",128537,1},{"i",128545,1}},lvl=10,qgs={98159},requireSkill=333,sourceQuests={39891}}),
+q(39914,{coords=6300468004080,lvl=10,qgs={98159},requireSkill=333,sourceQuests={39906},g={
 r(190893,{learnedAt=40,requireSkill=333,skillID=2487}),
 r(228405,{learnedAt=40,requireSkill=333,skillID=2487})}}),
-q(39907,{coords={
-[630]={{46.8,40.8}}},lvl=10,qgs={107139},requireSkill=333,sourceQuests={39910,39914,39918}}),
-q(39920,{coords={
-[627]={{38.6,40.8}}},lvl=45,qgs={93531},requireSkill=333,sourceQuests={39907}}),
-q(39921,{coords={
-[630]={{47.2,26.4}}},lvl=45,maps={324,477,478,479,731},qgs={99420},requireSkill=333,sourceQuests={39920},g={
+q(39907,{coords=6300468004080,lvl=10,qgs={107139},requireSkill=333,sourceQuests={39910,39914,39918}}),
+q(39920,{coords=6270386004080,lvl=45,qgs={93531},requireSkill=333,sourceQuests={39907}}),
+q(39921,{coords=6300472002640,lvl=45,maps={324,477,478,479,731},qgs={99420},requireSkill=333,sourceQuests={39920},g={
 i(136617,{requireSkill=333}),
 i(136616,{requireSkill=333}),
 i(136615,{requireSkill=333})}}),
-q(39923,{coords={
-[630]={{47.2,26.4}}},lvl=45,qgs={99420},requireSkill=333,sourceQuests={39921},g={
+q(39923,{coords=6300472002640,lvl=45,qgs={99420},requireSkill=333,sourceQuests={39921},g={
 r(190870,{learnedAt=60,requireSkill=333,skillID=2487}),
 r(190871,{learnedAt=60,requireSkill=333,skillID=2487}),
 r(190872,{learnedAt=60,requireSkill=333,skillID=2487}),
 r(190873,{learnedAt=60,requireSkill=333,skillID=2487})}}),
-q(42971,{coords={
-[207]={{56.4,12.2}}},lvl=30,qgs={42465},requireSkill=333,g={
+q(42971,{coords=2070564001220,lvl=30,qgs={42465},requireSkill=333,g={
 r(217649,{learnedAt=70,requireSkill=333,skillID=2491})}})}}),
 x(8,{awp=80001,requireSkill=333,g={
 h(-12,{awp=100107,requireSkill=333,g={
 ach(18775,{providers={{"s",287494}},requireSkill=333})}}),
 h(-45,{awp=80100,requireSkill=333,g={
-q(54473,{coords={
-[1161]={{74.1,11.4}}},lvl=10,qgs={136041},r=2,requireSkill=333,rwp=90001,u=2}),
-q(54474,{coords={
-[1165]={{47,35.8}}},lvl=10,qgs={122702},r=1,requireSkill=333,rwp=90001,u=2}),
-q(54005,{awp=80105,coords={
-[1161]={{74.2,11.3}}},description="This quest chain requires 150 in Kul Tiran Enchanting.",lvl=50,qgs={136041},r=2,requireSkill=333}),
-q(54161,{awp=80105,coords={
-[1165]={{47.1,35.7}}},description="This quest chain requires 150 in Zandalari Enchanting.",lvl=50,qgs={122702},r=1,requireSkill=333}),
-q(53993,{awp=80105,coords={
-[1161]={{74.2,11.4}}},lvl=10,qgs={147014},r=2,requireSkill=333,sourceQuests={54005}}),
-q(55635,{awp=80105,coords={
-[1165]={{47.1,35.3}}},lvl=10,qgs={147014},r=1,requireSkill=333,sourceQuests={54161}}),
-q(53996,{awp=80105,coords={
-[896]={{53.4,40.1}}},lvl=10,qgs={146053},requireSkill=333,sourceQuests={53993,55635},sqreq=1,g={
+q(54473,{coords=11610741001140,lvl=10,qgs={136041},r=2,requireSkill=333,rwp=90001,u=2}),
+q(54474,{coords=11650470003580,lvl=10,qgs={122702},r=1,requireSkill=333,rwp=90001,u=2}),
+q(54005,{awp=80105,coords=11610742001130,description="This quest chain requires 150 in Kul Tiran Enchanting.",lvl=50,qgs={136041},r=2,requireSkill=333}),
+q(54161,{awp=80105,coords=11650471003570,description="This quest chain requires 150 in Zandalari Enchanting.",lvl=50,qgs={122702},r=1,requireSkill=333}),
+q(53993,{awp=80105,coords=11610742001140,lvl=10,qgs={147014},r=2,requireSkill=333,sourceQuests={54005}}),
+q(55635,{awp=80105,coords=11650471003530,lvl=10,qgs={147014},r=1,requireSkill=333,sourceQuests={54161}}),
+q(53996,{awp=80105,coords=8960534004010,lvl=10,qgs={146053},requireSkill=333,sourceQuests={53993,55635},sqreq=1,g={
 i(164979,{requireSkill=333,spellID=284729})}}),
-q(53997,{awp=80105,coords={
-[896]={{53.4,40.1}}},lvl=10,qgs={146053},requireSkill=333,sourceQuests={53996}}),
-q(53998,{awp=80105,coords={
-[896]={{55.3,46.1}}},lvl=10,qgs={146091},requireSkill=333,sourceQuests={53997}}),
-q(53999,{awp=80105,coords={
-[896]={{55.3,46.1}}},lvl=10,qgs={146091},requireSkill=333,sourceQuests={53998},g={
+q(53997,{awp=80105,coords=8960534004010,lvl=10,qgs={146053},requireSkill=333,sourceQuests={53996}}),
+q(53998,{awp=80105,coords=8960553004610,lvl=10,qgs={146091},requireSkill=333,sourceQuests={53997}}),
+q(53999,{awp=80105,coords=8960553004610,lvl=10,qgs={146091},requireSkill=333,sourceQuests={53998},g={
 i(164985,{requireSkill=333})}}),
-q(54000,{awp=80105,coords={
-[896]={{63,59.4}}},lvl=10,qgs={146093},requireSkill=333,sourceQuests={53999},g={
+q(54000,{awp=80105,coords=8960630005940,lvl=10,qgs={146093},requireSkill=333,sourceQuests={53999},g={
 r(284415,{requireSkill=333,u=5}),
 i(165023,{requireSkill=333,spellID=284447}),
 i(165022,{requireSkill=333})}}),
-q(54001,{awp=80105,coords={
-[896]={{58.9,62.9}}},lvl=10,qgs={146094},requireSkill=333,sourceQuests={54000}}),
-q(54002,{awp=80105,coords={
-[896]={{57.8,80.8}}},lvl=10,qgs={152255},requireSkill=333,sourceQuests={54001},g={
+q(54001,{awp=80105,coords=8960589006290,lvl=10,qgs={146094},requireSkill=333,sourceQuests={54000}}),
+q(54002,{awp=80105,coords=8960578008080,lvl=10,qgs={152255},requireSkill=333,sourceQuests={54001},g={
 r(287494,{learnedAt=150,requireSkill=333,skillID=2486})}})}})}}),
 x(10,{awp=100002,requireSkill=333,g={
 h(-12,{awp=100107,requireSkill=333,g={
@@ -3458,59 +3076,40 @@ pn(68445,{cost={{"c",2030,1}},requireSkill=333}),
 pn(64139,{cost={{"c",2030,1}},requireSkill=333}),
 pn(64137,{cost={{"c",2030,1}},requireSkill=333})}}),
 h(-45,{requireSkill=333,g={
-q(70360,{coords={
-[2022]={{75.8,33.2}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Enchanting.",lc={1,"spellID",366255},lvl=10,qgs={192055},requireSkill=333}),
-q(70029,{coords={
-[2022]={{75.8,33.2}},
-[2023]={{41.4,61},{56.8,75.6}}},cost={{"i",201601,2}},lvl=10,qgs={192055,192116,198903},requireSkill=333}),
-q(70251,{coords={
-[2023]={{62.4,18.6}}},qgs={194837},requireSkill=333}),
-q(70186,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=333,sourceQuests={69979},g={
+q(70360,{coords=20220758003320,description="This quest can only be picked up PRIOR to learning Dragon Isles Enchanting.",lc={1,"spellID",366255},lvl=10,qgs={192055},requireSkill=333}),
+q(70029,{coords={20220758003320,20230414006100,20230568007560},cost={{"i",201601,2}},lvl=10,qgs={192055,192116,198903},requireSkill=333}),
+q(70251,{coords=20230624001860,qgs={194837},requireSkill=333}),
+q(70186,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=333,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(66935,{coords={
-[2112]={{36.8,62.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=333,g={
+q(66935,{coords=21120368006280,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=333,g={
 i(194053,{requireSkill=333}),
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(66900,{coords={
-[2112]={{36.8,62.4}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=333,g={
+q(66900,{coords=21120368006240,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=333,g={
 i(193867,{requireSkill=333}),
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(66884,{coords={
-[2112]={{36.8,62.4}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=333,g={
+q(66884,{coords=21120368006240,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=333,g={
 i(193624,{requireSkill=333}),
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(72423,{coords={
-[2112]={{36.8,62.4}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=333,g={
+q(72423,{coords=21120368006240,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=333,g={
 i(201826,{requireSkill=333}),
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(72175,{coords={
-[2112]={{30.8,61.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744},requireSkill=333,g={
+q(72175,{coords=21120308006140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744},requireSkill=333,g={
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(72173,{coords={
-[2112]={{30.8,61.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744},requireSkill=333,g={
+q(72173,{coords=21120308006140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744},requireSkill=333,g={
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(72172,{coords={
-[2112]={{30.8,61.4}},
-[2239]={{48.6,54.2}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744,216267},requireSkill=333,g={
+q(72172,{coords={21120308006140,22390486005420},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744,216267},requireSkill=333,g={
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(72155,{coords={
-[2112]={{30.8,61.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744},requireSkill=333,g={
+q(72155,{coords=21120308006140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193744},requireSkill=333,g={
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(75150,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=333,g={
+q(75150,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=333,g={
 i(204433,{requireSkill=333}),
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(75865,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=333,g={
+q(75865,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=333,g={
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(77910,{awp=100200,coords={
-[2112]={{36.8,63.1}},
-[2133]={{56,56.8}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203172,210162},requireSkill=333,g={
+q(77910,{awp=100200,coords={21120368006310,21330560005680},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203172,210162},requireSkill=333,g={
 i(208947,{requireSkill=333,spellID=421843}),
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}}),
-q(77937,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=333,g={
+q(77937,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=333,g={
 i(209018,{requireSkill=333}),
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=333,g={
@@ -3536,47 +3135,33 @@ r(391179,{cost={{"c",2030,1}},learnedAt=100,requireSkill=333,skillID=2825}),
 r(389558,{cost={{"c",2030,1}},learnedAt=85,requireSkill=333,skillID=2825}),
 r(389410,{cost={{"c",2030,1}},learnedAt=40,requireSkill=333,skillID=2825})}}),
 h(-56,{requireSkill=333,g={
-o(380558,{coords={
-[2022]={{59.9,57}}},description="Interact with the Disenchanted Broom, then follow it to the location of the treasure.",questID=70272,requireSkill=333,g={
+o(380558,{coords=20220599005700,description="Interact with the Disenchanted Broom, then follow it to the location of the treasure.",questID=70272,requireSkill=333,g={
 i(201012,{b=1,requireSkill=333,spellID=384370})}}),
-o(380600,{coords={
-[2024]={{21.6,45.5}}},questID=70298,requireSkill=333,g={
+o(380600,{coords=20240216004550,questID=70298,requireSkill=333,g={
 i(198694,{b=1,requireSkill=333})}}),
-o(410582,{awp=100200,coords={
-[2200]={{66.3,74.2}}},questID=78310,requireSkill=333,g={
+o(410582,{awp=100200,coords=22000663007420,questID=78310,requireSkill=333,g={
 i(210234,{b=1,requireSkill=333})}}),
-o(410575,{awp=100200,coords={
-[2200]={{46.1,20.5}}},questID=78309,requireSkill=333,g={
+o(410575,{awp=100200,coords=22000461002050,questID=78309,requireSkill=333,g={
 i(210231,{b=1,requireSkill=333})}}),
-o(380589,{coords={
-[2024]={{45.1,61.2}}},crs={194882},questID=70290,requireSkill=333,g={
+o(380589,{coords=20240451006120,crs={194882},questID=70290,requireSkill=333,g={
 i(201013,{b=1,requireSkill=333,spellID=384370})}}),
-o(380643,{coords={
-[2022]={{57.5,83.6}}},questID=70320,requireSkill=333,g={
+o(380643,{coords=20220575008360,questID=70320,requireSkill=333,g={
 i(198798,{b=1,requireSkill=333})}}),
-o(380647,{coords={
-[2024]={{38.5,59.2}}},questID=70336,requireSkill=333,g={
+o(380647,{coords=20240385005920,questID=70336,requireSkill=333,g={
 i(198799,{b=1,requireSkill=333})}}),
-o(380652,{coords={
-[2025]={{59.9,70.4}}},questID=70342,requireSkill=333,g={
+o(380652,{coords=20250599007040,questID=70342,requireSkill=333,g={
 i(198800,{b=1,requireSkill=333})}}),
-o(398793,{awp=100100,coords={
-[2133]={{48,17}}},questID=75508,requireSkill=333,g={
+o(398793,{awp=100100,coords=21330480001700,questID=75508,requireSkill=333,g={
 i(204990,{b=1,requireSkill=333})}}),
-o(380580,{coords={
-[2022]={{68,26.8}}},questID=70283,requireSkill=333,g={
+o(380580,{coords=20220680002680,questID=70283,requireSkill=333,g={
 i(198675,{b=1,requireSkill=333})}}),
-o(410574,{awp=100200,coords={
-[2200]={{38.3,30.1}}},questID=78308,requireSkill=333,g={
+o(410574,{awp=100200,coords=22000383003010,questID=78308,requireSkill=333,g={
 i(210228,{b=1,requireSkill=333})}}),
-o(398796,{awp=100100,coords={
-[2133]={{36.7,69.3}}},questID=75510,requireSkill=333,g={
+o(398796,{awp=100100,coords=21330367006930,questID=75510,requireSkill=333,g={
 i(205001,{b=1,requireSkill=333})}}),
-o(398794,{awp=100100,coords={
-[2133]={{62.4,53.8}}},questID=75509,requireSkill=333,g={
+o(398794,{awp=100100,coords=21330624005380,questID=75509,requireSkill=333,g={
 i(204999,{b=1,requireSkill=333})}}),
-o(380592,{coords={
-[2023]={{61.4,67.6}}},questID=70291,requireSkill=333,g={
+o(380592,{coords=20230614006760,questID=70291,requireSkill=333,g={
 i(198689,{b=1,requireSkill=333})}})}}),
 h(-246,{requireSkill=333,g={
 i(198610,{b=1,isWeekly=1,requireSkill=333,spellID=384423,g={
@@ -3587,11 +3172,9 @@ q(66377,{isWeekly=1,qss={193900},requireSkill=333,g={
 cu(2030,{requireSkill=333})}}),
 q(66378,{isWeekly=1,qss={193901},requireSkill=333,g={
 cu(2030,{requireSkill=333})}}),
-q(70515,{coords={
-[2025]={{53.4,56.2}}},crs={194656},description="Drops from any mob with Primalist in the name.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198968},requireSkill=333,g={
+q(70515,{coords=20250534005620,crs={194656},description="Drops from any mob with Primalist in the name.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198968},requireSkill=333,g={
 cu(2030,{requireSkill=333})}}),
-q(70514,{coords={
-[2024]={{40.6,60.8}}},crs={181536},description="Drops from any Arcane Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198967},requireSkill=333,g={
+q(70514,{coords=20240406006080,crs={181536},description="Drops from any Arcane Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198967},requireSkill=333,g={
 cu(2030,{requireSkill=333})}})}})}}),
 x(11,{awp=110002,requireSkill=333,g={
 h(-746,{requireSkill=333,g={
@@ -3623,14 +3206,11 @@ pn(99998,{cost={{"c",2787,1}},requireSkill=333}),
 pn(99889,{cost={{"c",2787,1}},requireSkill=333}),
 pn(100006,{cost={{"c",2787,1}},requireSkill=333})}}),
 h(-45,{requireSkill=333,g={
-q(84086,{coords={
-[2339]={{52.7,71.1}}},isWeekly=1,lvl=68,qgs={219085},requireSkill=333,g={
+q(84086,{coords=23390527007110,isWeekly=1,lvl=68,qgs={219085},requireSkill=333,g={
 i(227667,{b=1,isWeekly=1,requireSkill=333,spellID=460258})}}),
-q(84084,{coords={
-[2339]={{52.7,71.1}}},isWeekly=1,lvl=68,qgs={219085},requireSkill=333,g={
+q(84084,{coords=23390527007110,isWeekly=1,lvl=68,qgs={219085},requireSkill=333,g={
 i(227667,{b=1,isWeekly=1,requireSkill=333,spellID=460258})}}),
-q(84085,{coords={
-[2339]={{52.7,71.1}}},isWeekly=1,lvl=68,qgs={219085},requireSkill=333,g={
+q(84085,{coords=23390527007110,isWeekly=1,lvl=68,qgs={219085},requireSkill=333,g={
 i(227667,{b=1,isWeekly=1,requireSkill=333,spellID=460258})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=333,g={
 r(445378,{cost={{"c",2787,1}},learnedAt=70,requireSkill=333,skillID=2874}),
@@ -3668,29 +3248,21 @@ r(445372,{cost={{"c",2787,1}},learnedAt=90,requireSkill=333,skillID=2874}),
 r(445355,{cost={{"c",2787,1}},learnedAt=100,requireSkill=333,skillID=2874}),
 r(445466,{cost={{"c",2787,1}},requireSkill=333,skillID=2874})}}),
 h(-56,{requireSkill=333,g={
-o(456006,{coords={
-[2214]={{63,65.9}}},questID=83861,requireSkill=333,g={
+o(456006,{coords=22140630006590,questID=83861,requireSkill=333,g={
 i(226287,{b=1,requireSkill=333,spellID=458719})}}),
-o(456003,{coords={
-[2213]={{61.7,22}}},questID=83864,requireSkill=333,g={
+o(456003,{coords=22130617002200,questID=83864,requireSkill=333,g={
 i(226290,{b=1,requireSkill=333,spellID=458719})}}),
-o(456004,{coords={
-[2215]={{48.6,64.5}}},questID=83863,requireSkill=333,g={
+o(456004,{coords=22150486006450,questID=83863,requireSkill=333,g={
 i(226289,{b=1,requireSkill=333,spellID=458719})}}),
-o(456005,{coords={
-[2215]={{40.1,70.5}}},questID=83862,requireSkill=333,g={
+o(456005,{coords=22150401007050,questID=83862,requireSkill=333,g={
 i(226288,{b=1,requireSkill=333,spellID=458719})}}),
-o(456009,{coords={
-[2248]={{57.6,61.5}}},questID=83856,requireSkill=333,g={
+o(456009,{coords=22480576006150,questID=83856,requireSkill=333,g={
 i(226284,{b=1,requireSkill=333,spellID=458719})}}),
-o(456008,{coords={
-[2339]={{58,56.9}}},questID=83859,requireSkill=333,g={
+o(456008,{coords=23390580005690,questID=83859,requireSkill=333,g={
 i(226285,{b=1,requireSkill=333,spellID=458719})}}),
-o(456007,{coords={
-[2214]={{40.4,22.1}}},questID=83860,requireSkill=333,g={
+o(456007,{coords=22140404002210,questID=83860,requireSkill=333,g={
 i(226286,{b=1,requireSkill=333,spellID=458719})}}),
-o(456002,{coords={
-[2255]={{57.3,44}}},questID=83865,requireSkill=333,g={
+o(456002,{coords=22550573004400,questID=83865,requireSkill=333,g={
 i(226291,{b=1,requireSkill=333,spellID=458719})}})}}),
 h(-246,{requireSkill=333,g={
 i(227667,{b=1,isWeekly=1,requireSkill=333,spellID=460258,g={
@@ -3751,14 +3323,11 @@ pn(107758,{cost={{"c",3152,1}},requireSkill=333}),
 pn(107685,{cost={{"c",3152,1}},requireSkill=333}),
 pn(107763,{cost={{"c",3152,1}},requireSkill=333})}}),
 h(-45,{requireSkill=333,g={
-q(93699,{coords={
-[2393]={{48,53.9}}},isWeekly=1,lvl=78,qgs={243349},requireSkill=333,g={
+q(93699,{coords=23930480005390,isWeekly=1,lvl=78,qgs={243349},requireSkill=333,g={
 i(263464,{b=1,isWeekly=1,requireSkill=333,spellID=1270532})}}),
-q(93697,{coords={
-[2393]={{48,53.9}}},isWeekly=1,lvl=78,qgs={243349},requireSkill=333,g={
+q(93697,{coords=23930480005390,isWeekly=1,lvl=78,qgs={243349},requireSkill=333,g={
 i(263464,{b=1,isWeekly=1,requireSkill=333,spellID=1270532})}}),
-q(93698,{coords={
-[2393]={{48,53.9}}},isWeekly=1,lvl=78,qgs={243349},requireSkill=333,g={
+q(93698,{coords=23930480005390,isWeekly=1,lvl=78,qgs={243349},requireSkill=333,g={
 i(263464,{b=1,isWeekly=1,requireSkill=333,spellID=1270532})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=333,g={
 r(1236057,{cost={{"c",3152,1}},learnedAt=75,requireSkill=333,skillID=2909}),
@@ -3775,29 +3344,21 @@ r(1236492,{cost={{"c",3152,1}},learnedAt=70,requireSkill=333,skillID=2909}),
 r(1236487,{cost={{"c",3152,1}},learnedAt=90,requireSkill=333,skillID=2909}),
 r(1235731,{cost={{"c",3152,1}},requireSkill=333,skillID=2909})}}),
 h(-56,{requireSkill=333,g={
-o(525953,{coords={
-[2536]={{48.4,22.9}}},questID=89100,requireSkill=333,g={
+o(525953,{coords=25360484002290,questID=89100,requireSkill=333,g={
 i(238548,{b=1,requireSkill=333,spellID=1225667})}}),
-o(525952,{coords={
-[2395]={{40.2,61.2}}},questID=89101,requireSkill=333,g={
+o(525952,{coords=23950402006120,questID=89101,requireSkill=333,g={
 i(238549,{b=1,requireSkill=333,spellID=1225667})}}),
-o(525949,{coords={
-[2413]={{37.7,65.3}}},questID=89104,requireSkill=333,g={
+o(525949,{coords=24130377006530,questID=89104,requireSkill=333,g={
 i(238552,{b=1,requireSkill=333,spellID=1225667})}}),
-o(525950,{coords={
-[2395]={{60.8,53}}},questID=89103,requireSkill=333,g={
+o(525950,{coords=23950608005300,questID=89103,requireSkill=333,g={
 i(238551,{b=1,requireSkill=333,spellID=1225667})}}),
-o(525947,{coords={
-[2437]={{40.4,51.1}}},questID=89106,requireSkill=333,g={
+o(525947,{coords=24370404005110,questID=89106,requireSkill=333,g={
 i(238554,{b=1,requireSkill=333,spellID=1225667})}}),
-o(525948,{coords={
-[2413]={{65.8,50.2}}},questID=89105,requireSkill=333,g={
+o(525948,{coords=24130658005020,questID=89105,requireSkill=333,g={
 i(238553,{b=1,requireSkill=333,spellID=1225667})}}),
-o(525951,{coords={
-[2405]={{35.5,58.8}}},questID=89102,requireSkill=333,g={
+o(525951,{coords=24050355005880,questID=89102,requireSkill=333,g={
 i(238550,{b=1,requireSkill=333,spellID=1225667})}}),
-o(525946,{coords={
-[2395]={{63.5,32.6}}},questID=89107,requireSkill=333,g={
+o(525946,{coords=23950635003260,questID=89107,requireSkill=333,g={
 i(238555,{b=1,requireSkill=333,spellID=1225667})}})}}),
 h(-246,{requireSkill=333,g={
 i(263464,{b=1,isWeekly=1,requireSkill=333,spellID=1270532,g={
@@ -3893,16 +3454,8 @@ x(1,{requireSkill=202,g={
 h(-12,{awp=100107,requireSkill=202,g={
 ach(18730,{requireSkill=202,sourceQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475,29477},sqreq=1})}}),
 h(-45,{awp=40300,requireSkill=202,g={
-q(29477,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475},coords={
-[84]={{62.8,32}},
-[85]={{56.8,56.4}},
-[87]={{68.8,45.2}},
-[88]={{36.8,59.6}}},cost={{"i",4407,1},{"i",4392,2},{"i",10559,6}},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202}),
-q(29475,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29477},coords={
-[84]={{62.8,32}},
-[85]={{56.8,56.4}},
-[87]={{68.8,45.2}},
-[88]={{36.8,59.6}}},cost={{"i",4384,5},{"i",10507,20},{"i",4394,20}},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202})}}),
+q(29477,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475},coords={840628003200,850568005640,870688004520,880368005960},cost={{"i",4407,1},{"i",4392,2},{"i",10559,6}},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202}),
+q(29475,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29477},coords={840628003200,850568005640,870688004520,880368005960},cost={{"i",4384,5},{"i",10507,20},{"i",4394,20}},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202})}}),
 h(-47,{requireSkill=202,g={
 i(11423,{b=1,description="If you destroy your Gnome Engineer Membership Card, you can renew your membership for 2 Gold and will receive this gift in the mail in about a day.",providers={{"i",10790}},requireSkill=202,rwp=40003,u=2,g={
 r(12607,{itemID=10603,requireSkill=202,skillID=2506,u=2}),
@@ -3980,161 +3533,114 @@ crit(61813,{achID=18906,id=10,providers={{"i",144336}}}),
 crit(61814,{achID=18906,id=11,providers={{"i",144337}}}),
 crit(61815,{achID=18906,id=12,providers={{"i",144338}}})}}),
 h(-45,{requireSkill=202,g={
-q(40545,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93539},requireSkill=202,g={
+q(40545,{coords=6270386002500,lvl=10,qgs={93539},requireSkill=202,g={
 r(195112,{collectible=false,requireSkill=202,rwp=80001,u=2}),
 r(264490,{awp=80001,requireSkill=202})}}),
-q(40854,{coords={
-[628]={{66.4,53.4}}},lvl=10,qgs={102193},requireSkill=202,sourceQuests={40545}}),
-q(40855,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93520},requireSkill=202,sourceQuests={40854}}),
-q(40856,{coords={
-[630]={{65.2,24.8}}},lvl=10,qgs={102195},requireSkill=202,sourceQuests={40855}}),
-q(40859,{coords={
-[630]={{65.2,24.8}}},lvl=10,qgs={102195},requireSkill=202,sourceQuests={40855},g={
+q(40854,{coords=6280664005340,lvl=10,qgs={102193},requireSkill=202,sourceQuests={40545}}),
+q(40855,{coords=6270386002500,lvl=10,qgs={93520},requireSkill=202,sourceQuests={40854}}),
+q(40856,{coords=6300652002480,lvl=10,qgs={102195},requireSkill=202,sourceQuests={40855}}),
+q(40859,{coords=6300652002480,lvl=10,qgs={102195},requireSkill=202,sourceQuests={40855},g={
 r(198939,{learnedAt=20,requireSkill=202,skillID=2500}),
 r(198966,{learnedAt=20,requireSkill=202,skillID=2500}),
 r(198967,{learnedAt=20,requireSkill=202,skillID=2500}),
 r(198965,{learnedAt=20,requireSkill=202,skillID=2500})}}),
-q(40858,{coords={
-[630]={{65.2,24.8}}},lvl=10,qgs={102195},requireSkill=202,sourceQuests={40856,40859},g={
+q(40858,{coords=6300652002480,lvl=10,qgs={102195},requireSkill=202,sourceQuests={40856,40859},g={
 r(198976,{learnedAt=40,requireSkill=202,skillID=2500})}}),
-q(40863,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93520},requireSkill=202,sourceQuests={40858},g={
+q(40863,{coords=6270386002500,lvl=10,qgs={93520},requireSkill=202,sourceQuests={40858},g={
 r(198982,{learnedAt=20,requireSkill=202,skillID=2500}),
 i(132523,{b=1,f=55,requireSkill=202,spellID=200061})}}),
-q(40864,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93520},requireSkill=202,sourceQuests={40863},g={
+q(40864,{coords=6270386002500,lvl=10,qgs={93520},requireSkill=202,sourceQuests={40863},g={
 r(198984,{learnedAt=20,requireSkill=202,skillID=2500}),
 r(198988,{learnedAt=20,requireSkill=202,skillID=2500})}}),
-q(40860,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93539},requireSkill=202,sourceQuests={40858}}),
-q(40862,{coords={
-[641]={{59.8,62.2}}},lvl=10,qgs={102197},requireSkill=202,sourceQuests={40860},g={
+q(40860,{coords=6270386002500,lvl=10,qgs={93539},requireSkill=202,sourceQuests={40858}}),
+q(40862,{coords=6410598006220,lvl=10,qgs={102197},requireSkill=202,sourceQuests={40860},g={
 r(198973,{learnedAt=40,requireSkill=202,skillID=2500})}}),
-q(40861,{coords={
-[641]={{59.8,62.2}}},lvl=10,qgs={102197},requireSkill=202,sourceQuests={40860},g={
+q(40861,{coords=6410598006220,lvl=10,qgs={102197},requireSkill=202,sourceQuests={40860},g={
 r(198972,{learnedAt=40,requireSkill=202,skillID=2500})}}),
-q(40870,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93520},requireSkill=202,sourceQuests={40861,40862},g={
+q(40870,{coords=6270386002500,lvl=10,qgs={93520},requireSkill=202,sourceQuests={40861,40862},g={
 r(198987,{learnedAt=20,requireSkill=202,skillID=2500})}}),
-q(40869,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93539},requireSkill=202,sourceQuests={40861,40862},g={
+q(40869,{coords=6270386002500,lvl=10,qgs={93539},requireSkill=202,sourceQuests={40861,40862},g={
 r(198974,{learnedAt=40,requireSkill=202,skillID=2500})}}),
-q(40865,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93539},requireSkill=202,sourceQuests={40861,40862}}),
-q(40867,{coords={
-[634]={{78.2,57.2}}},lvl=10,qgs={102198},requireSkill=202,sourceQuests={40865}}),
-q(40866,{coords={
-[634]={{78.2,57.2}}},lvl=10,qgs={102198},requireSkill=202,sourceQuests={40865},g={
+q(40865,{coords=6270386002500,lvl=10,qgs={93539},requireSkill=202,sourceQuests={40861,40862}}),
+q(40867,{coords=6340782005720,lvl=10,qgs={102198},requireSkill=202,sourceQuests={40865}}),
+q(40866,{coords=6340782005720,lvl=10,qgs={102198},requireSkill=202,sourceQuests={40865},g={
 r(200466,{learnedAt=20,requireSkill=202,skillID=2500})}}),
-q(40868,{coords={
-[634]={{78.2,57.2}}},lvl=10,qgs={102198},requireSkill=202,sourceQuests={40866,40867}}),
-q(40871,{coords={
-[627]={{38.6,25}}},lvl=10,qgs={93539},requireSkill=202,sourceQuests={40868}}),
-q(40872,{coords={
-[630]={{43,62.8}}},lvl=10,qgs={102196},requireSkill=202,sourceQuests={40871},g={
+q(40868,{coords=6340782005720,lvl=10,qgs={102198},requireSkill=202,sourceQuests={40866,40867}}),
+q(40871,{coords=6270386002500,lvl=10,qgs={93539},requireSkill=202,sourceQuests={40868}}),
+q(40872,{coords=6300430006280,lvl=10,qgs={102196},requireSkill=202,sourceQuests={40871},g={
 r(198978,{learnedAt=20,requireSkill=202,skillID=2500}),
 i(133941,{requireSkill=202,spellID=202851})}}),
-q(40873,{coords={
-[630]={{43,62.8}}},lvl=10,qgs={102196},requireSkill=202,sourceQuests={40872},g={
+q(40873,{coords=6300430006280,lvl=10,qgs={102196},requireSkill=202,sourceQuests={40872},g={
 r(198975,{learnedAt=40,requireSkill=202,skillID=2500}),
 i(133798,{requireSkill=202})}}),
-q(40874,{coords={
-[630]={{43,62.8}}},lvl=10,qgs={102196},requireSkill=202,sourceQuests={40872}}),
-q(40875,{coords={
-[630]={{43,62.8}}},lvl=10,qgs={102196},requireSkill=202,sourceQuests={40872},g={
+q(40874,{coords=6300430006280,lvl=10,qgs={102196},requireSkill=202,sourceQuests={40872}}),
+q(40875,{coords=6300430006280,lvl=10,qgs={102196},requireSkill=202,sourceQuests={40872},g={
 r(198977,{learnedAt=40,requireSkill=202,skillID=2500})}}),
-q(40876,{coords={
-[630]={{43,62.8}}},lvl=10,qgs={102196},requireSkill=202,sourceQuests={40873,40874,40875},g={
+q(40876,{coords=6300430006280,lvl=10,qgs={102196},requireSkill=202,sourceQuests={40873,40874,40875},g={
 r(198991,{learnedAt=40,requireSkill=202,skillID=2500}),
 r(198993,{learnedAt=40,requireSkill=202,skillID=2500}),
 r(198994,{learnedAt=40,requireSkill=202,skillID=2500}),
 r(198992,{learnedAt=40,requireSkill=202,skillID=2500})}}),
-q(40877,{coords={
-[627]={{38.6,25}}},lvl=10,maps={703,704,705},qgs={93539},requireSkill=202,sourceQuests={40876},g={
+q(40877,{coords=6270386002500,lvl=10,maps={703,704,705},qgs={93539},requireSkill=202,sourceQuests={40876},g={
 r(198981,{learnedAt=90,requireSkill=202,skillID=2500})}}),
-q(40878,{coords={
-[627]={{38.6,25}}},cost={{"i",132515,2}},lvl=10,maps={732},qgs={93520},requireSkill=202,sourceQuests={40876},g={
+q(40878,{coords=6270386002500,cost={{"i",132515,2}},lvl=10,maps={732},qgs={93520},requireSkill=202,sourceQuests={40876},g={
 r(198985,{learnedAt=20,requireSkill=202,skillID=2500})}}),
-q(40882,{coords={
-[627]={{38.6,25}}},lvl=45,maps={761,762,763},qgs={93539},requireSkill=202,sourceQuests={40877},g={
+q(40882,{coords=6270386002500,lvl=45,maps={761,762,763},qgs={93539},requireSkill=202,sourceQuests={40877},g={
 r(198970,{b=1,itemID=133673,lvl=10,requireSkill=202,skillID=2500,sourceQuests={40882}}),
 r(198971,{b=1,itemID=133674,lvl=10,requireSkill=202,skillID=2500,sourceQuests={40882}}),
 r(198969,{b=1,itemID=133672,lvl=10,requireSkill=202,skillID=2500,sourceQuests={40882}}),
 r(198968,{b=1,itemID=133671,lvl=10,requireSkill=202,skillID=2500,sourceQuests={40882}})}}),
-q(40880,{coords={
-[627]={{38.6,25}}},lvl=45,qgs={93520},requireSkill=202,sourceQuests={40877,40878},g={
+q(40880,{coords=6270386002500,lvl=45,qgs={93520},requireSkill=202,sourceQuests={40877,40878},g={
 r(198980,{learnedAt=80,requireSkill=202,skillID=2500})}}),
-q(40881,{coords={
-[71]={{69.5,68.4}}},lvl=45,providers={{"o",246438}},requireSkill=202,sourceQuests={40880},g={
+q(40881,{coords=710695006840,lvl=45,providers={{"o",246438}},requireSkill=202,sourceQuests={40880},g={
 r(198989,{b=1,itemID=141849,lvl=10,requireSkill=202,skillID=2500,sourceQuests={40881}})}}),
-q(40879,{coords={
-[627]={{38.6,25}}},lvl=45,qgs={93520},requireSkill=202,sourceQuests={40881},g={
+q(40879,{coords=6270386002500,lvl=45,qgs={93520},requireSkill=202,sourceQuests={40881},g={
 r(198990,{learnedAt=20,requireSkill=202,skillID=2500})}}),
-q(46119,{awp=70105,coords={
-[627]={{38.6,25}}},lvl=45,qgs={93539},requireSkill=202,sourceQuests={40882},g={
+q(46119,{awp=70105,coords=6270386002500,lvl=45,qgs={93539},requireSkill=202,sourceQuests={40882},g={
 i(144328,{b=1,f=55,requireSkill=202,spellID=235731})}}),
-q(46128,{awp=70105,coords={
-[627]={{38.6,25}}},lvl=45,qgs={93539},requireSkill=202,sourceQuests={40864},g={
+q(46128,{awp=70105,coords=6270386002500,lvl=45,qgs={93539},requireSkill=202,sourceQuests={40864},g={
 r(235775,{learnedAt=60,requireSkill=202,skillID=2500})}}),
 q(48069,{awp=70300,lvl=45,maps={884},qgs={125525},requireSkill=202,sourceQuests={46941}}),
-q(48056,{awp=70300,coords={
-[627]={{38.6,25}}},lvl=45,qgs={93539},requireSkill=202,sourceQuests={48069},g={
+q(48056,{awp=70300,coords=6270386002500,lvl=45,qgs={93539},requireSkill=202,sourceQuests={48069},g={
 r(247717,{learnedAt=20,requireSkill=202,skillID=2500}),
 i(151927,{requireSkill=202,spellID=248872})}}),
-q(48065,{awp=70300,coords={
-[627]={{38.8,25.6}}},lvl=45,qgs={93520},requireSkill=202,sourceQuests={48069},g={
+q(48065,{awp=70300,coords=6270388002560,lvl=45,qgs={93520},requireSkill=202,sourceQuests={48069},g={
 r(247744,{learnedAt=75,requireSkill=202,skillID=2500}),
 i(151926,{requireSkill=202,spellID=250734})}})}})}}),
 x(8,{awp=80001,requireSkill=202,g={
 h(-12,{awp=100107,requireSkill=202,g={
 ach(18776,{providers={{"i",164740}},requireSkill=202})}}),
 h(-45,{awp=80100,requireSkill=202,g={
-q(54475,{coords={
-[1161]={{77.4,14.2}}},lvl=10,qgs={136059},r=2,requireSkill=202,rwp=90001,u=2}),
-q(54476,{coords={
-[1165]={{45.1,40.6}}},lvl=10,qgs={131840},r=1,requireSkill=202,rwp=90001,u=2}),
-q(55028,{awp=80105,coords={
-[1161]={{77.4,14.2}}},description="Requires 150 Kul Tiran Engineering.",lvl=50,qgs={136059},r=2,requireSkill=202,g={
+q(54475,{coords=11610774001420,lvl=10,qgs={136059},r=2,requireSkill=202,rwp=90001,u=2}),
+q(54476,{coords=11650451004060,lvl=10,qgs={131840},r=1,requireSkill=202,rwp=90001,u=2}),
+q(55028,{awp=80105,coords=11610774001420,description="Requires 150 Kul Tiran Engineering.",lvl=50,qgs={136059},r=2,requireSkill=202,g={
 i(167041,{b=4,requireSkill=202,spellID=291485}),
 i(167037,{b=4,requireSkill=202})}}),
-q(55031,{awp=80105,coords={
-[1165]={{45.1,40.6}}},description="Requires 150 Zandalari Engineering.",lvl=50,qgs={131840},r=1,requireSkill=202,g={
+q(55031,{awp=80105,coords=11650451004060,description="Requires 150 Zandalari Engineering.",lvl=50,qgs={131840},r=1,requireSkill=202,g={
 i(167041,{b=4,requireSkill=202,spellID=291485}),
 i(167037,{b=4,requireSkill=202})}}),
-q(53947,{awp=80105,coords={
-[1161]={{77.4,14.2}}},lvl=50,qgs={136059},r=2,requireSkill=202,sourceQuests={55028}}),
-q(53783,{awp=80105,coords={
-[1165]={{45.1,40.6}}},lvl=50,qgs={131840},r=1,requireSkill=202,sourceQuests={55031}}),
-q(53802,{awp=80105,coords={
-[864]={{26.3,47.3}}},lvl=50,qgs={145131},requireSkill=202,sourceQuests={53783,53947},g={
+q(53947,{awp=80105,coords=11610774001420,lvl=50,qgs={136059},r=2,requireSkill=202,sourceQuests={55028}}),
+q(53783,{awp=80105,coords=11650451004060,lvl=50,qgs={131840},r=1,requireSkill=202,sourceQuests={55031}}),
+q(53802,{awp=80105,coords=8640263004730,lvl=50,qgs={145131},requireSkill=202,sourceQuests={53783,53947},g={
 i(164770,{b=4,requireSkill=202})}}),
-q(53806,{awp=80105,coords={
-[864]={{26.3,47.3}}},lvl=50,qgs={145131},requireSkill=202,sourceQuests={53783,53947}}),
-q(54930,{awp=80105,coords={
-[864]={{26.3,47.3}}},lvl=50,qgs={145131},requireSkill=202,sourceQuests={53783,53947}}),
-q(53848,{awp=80105,coords={
-[864]={{26.3,47.3}}},lvl=50,qgs={145131},requireSkill=202,sourceQuests={53802,53806,54930},g={
+q(53806,{awp=80105,coords=8640263004730,lvl=50,qgs={145131},requireSkill=202,sourceQuests={53783,53947}}),
+q(54930,{awp=80105,coords=8640263004730,lvl=50,qgs={145131},requireSkill=202,sourceQuests={53783,53947}}),
+q(53848,{awp=80105,coords=8640263004730,lvl=50,qgs={145131},requireSkill=202,sourceQuests={53802,53806,54930},g={
 i(166881,{b=4,requireSkill=202,spellID=291242})}}),
-q(53948,{awp=80105,coords={
-[864]={{26.3,47.3}}},lvl=50,providers={{"o",307748}},r=2,requireSkill=202,sourceQuests={53848},g={
+q(53948,{awp=80105,coords=8640263004730,lvl=50,providers={{"o",307748}},r=2,requireSkill=202,sourceQuests={53848},g={
 i(164919,{b=4,requireSkill=202}),
 i(166886,{b=4,requireSkill=202}),
 i(164773,{b=4,requireSkill=202})}}),
-q(53833,{awp=80105,coords={
-[864]={{26.3,47.3}}},lvl=50,providers={{"o",307748}},r=1,requireSkill=202,sourceQuests={53848},g={
+q(53833,{awp=80105,coords=8640263004730,lvl=50,providers={{"o",307748}},r=1,requireSkill=202,sourceQuests={53848},g={
 i(164919,{b=4,requireSkill=202}),
 i(166886,{b=4,requireSkill=202}),
 i(164773,{b=4,requireSkill=202})}}),
-q(53949,{awp=80105,coords={
-[1161]={{77.4,14.2}}},lvl=50,qgs={136059},r=2,requireSkill=202,sourceQuests={53948},g={
+q(53949,{awp=80105,coords=11610774001420,lvl=50,qgs={136059},r=2,requireSkill=202,sourceQuests={53948},g={
 r(282975,{learnedAt=150,requireSkill=202,skillID=2499}),
 r(283399,{learnedAt=150,requireSkill=202,skillID=2499}),
 r(283403,{learnedAt=150,requireSkill=202,skillID=2499}),
 r(283401,{learnedAt=150,requireSkill=202,skillID=2499})}}),
-q(53937,{awp=80105,coords={
-[1165]={{45.1,40.6}}},lvl=50,qgs={131840},r=1,requireSkill=202,sourceQuests={53833},g={
+q(53937,{awp=80105,coords=11650451004060,lvl=50,qgs={131840},r=1,requireSkill=202,sourceQuests={53833},g={
 r(282975,{learnedAt=150,requireSkill=202,skillID=2499}),
 r(283399,{learnedAt=150,requireSkill=202,skillID=2499}),
 r(283403,{learnedAt=150,requireSkill=202,skillID=2499}),
@@ -4176,88 +3682,55 @@ pn(50892,{cost={{"c",2027,1}},requireSkill=202}),
 pn(50926,{cost={{"c",2027,1}},requireSkill=202})}}),
 h(-45,{requireSkill=202,g={
 toy(198156,{description="You can collect additional portal options.\nRANDOM LOCATION = Carelessly leap into the portal...\nTHE WAKING SHORES = Pray return to the Waking Shores.\nOHN’AHRAN PLAINS = Clomp your hooves, imaginary or otherwise...\nTHE AZURE SPAN = Ensure your arrival at the Azure Span...\nTHALDRASZUS = Audibly spell out 'Thaldraszus'...\nTHE FORBIDDEN REACH = Disregard the word 'Forbidden' and venture...\nZARALEK CAVERN = Flip the portal horizontally...\nEMERALD DREAM = Close your eyes and snore loudly.",requireSkill=202,g={
-o(381964,{coords={
-[2022]={{74.6,25.5}}},questID=70573,requireSkill=202}),
-o(381983,{coords={
-[2022]={{62.2,78.9}}},questID=70574,requireSkill=202}),
-o(381985,{coords={
-[2022]={{23.4,43.8}}},questID=70575,requireSkill=202}),
-o(381987,{coords={
-[2023]={{28,35.7}}},questID=70576,requireSkill=202}),
-o(381989,{coords={
-[2023]={{56.9,28.9}}},questID=70577,requireSkill=202}),
-o(381991,{coords={
-[2023]={{67.7,84.9}}},questID=70578,requireSkill=202}),
-o(381993,{coords={
-[2024]={{27.6,26.4}}},questID=70579,requireSkill=202}),
-o(381995,{coords={
-[2024]={{45.8,65.2}}},questID=70580,requireSkill=202}),
-o(381997,{coords={
-[2024]={{71,47.9}}},questID=70581,requireSkill=202}),
-o(381999,{coords={
-[2025]={{50.7,55.7}}},questID=70583,requireSkill=202}),
-o(382001,{coords={
-[2025]={{70.3,44.3}}},questID=70584,requireSkill=202}),
-o(382003,{coords={
-[2025]={{63.7,77.1}}},questID=70585,requireSkill=202}),
-o(385917,{coords={
-[2151]={{31.8,26.2}}},questID=73143,requireSkill=202}),
-o(385919,{coords={
-[2151]={{78,51}}},questID=73144,requireSkill=202}),
-o(385921,{coords={
-[2151]={{39.9,81.3}}},questID=73145,requireSkill=202})}}),
-q(72242,{coords={
-[2022]={{75.9,33.2}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",lc={1,"spellID",366254,"questID",70359},lvl=10,qgs={190535},requireSkill=202}),
-q(70359,{coords={
-[2022]={{43,66.5}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",lc={1,"spellID",366254,"questID",72242},lvl=10,qgs={192165},requireSkill=202}),
-q(70030,{coords={
-[2022]={{43,66.5}}},cost={{"i",198328,1}},lvl=10,qgs={192165},requireSkill=202}),
-q(70252,{coords={
-[2024]={{17.7,21.6}}},qgs={194838},requireSkill=202}),
-q(70187,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=202,sourceQuests={69979},g={
+o(381964,{coords=20220746002550,questID=70573,requireSkill=202}),
+o(381983,{coords=20220622007890,questID=70574,requireSkill=202}),
+o(381985,{coords=20220234004380,questID=70575,requireSkill=202}),
+o(381987,{coords=20230280003570,questID=70576,requireSkill=202}),
+o(381989,{coords=20230569002890,questID=70577,requireSkill=202}),
+o(381991,{coords=20230677008490,questID=70578,requireSkill=202}),
+o(381993,{coords=20240276002640,questID=70579,requireSkill=202}),
+o(381995,{coords=20240458006520,questID=70580,requireSkill=202}),
+o(381997,{coords=20240710004790,questID=70581,requireSkill=202}),
+o(381999,{coords=20250507005570,questID=70583,requireSkill=202}),
+o(382001,{coords=20250703004430,questID=70584,requireSkill=202}),
+o(382003,{coords=20250637007710,questID=70585,requireSkill=202}),
+o(385917,{coords=21510318002620,questID=73143,requireSkill=202}),
+o(385919,{coords=21510780005100,questID=73144,requireSkill=202}),
+o(385921,{coords=21510399008130,questID=73145,requireSkill=202})}}),
+q(72242,{coords=20220759003320,description="This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",lc={1,"spellID",366254,"questID",70359},lvl=10,qgs={190535},requireSkill=202}),
+q(70359,{coords=20220430006650,description="This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",lc={1,"spellID",366254,"questID",72242},lvl=10,qgs={192165},requireSkill=202}),
+q(70030,{coords=20220430006650,cost={{"i",198328,1}},lvl=10,qgs={192165},requireSkill=202}),
+q(70252,{coords=20240177002160,qgs={194838},requireSkill=202}),
+q(70187,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=202,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(66942,{coords={
-[2112]={{36.8,62.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=202,g={
+q(66942,{coords=21120368006280,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=202,g={
 i(194437,{requireSkill=202}),
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(70591,{coords={
-[2112]={{35.6,58.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=202,g={
+q(70591,{coords=21120356005880,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(66891,{coords={
-[2112]={{36.8,62.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=202,g={
+q(66891,{coords=21120368006280,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(72396,{coords={
-[2112]={{36.6,62.6}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=202,g={
+q(72396,{coords=21120366006260,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=202,g={
 i(201816,{requireSkill=202}),
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(66890,{coords={
-[2112]={{36.6,62.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=202,g={
+q(66890,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=202,g={
 i(193836,{requireSkill=202}),
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(70540,{coords={
-[2112]={{42.2,48.8}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
+q(70540,{coords=21120422004880,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(70539,{coords={
-[2112]={{42.2,48.8}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
+q(70539,{coords=21120422004880,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(70545,{coords={
-[2112]={{42.2,48.8}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
+q(70545,{coords=21120422004880,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(70557,{coords={
-[2112]={{42.2,48.8}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
+q(70557,{coords=21120422004880,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185548},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(75575,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=202,g={
+q(75575,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(75608,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=202,g={
+q(75608,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(77938,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=202,g={
+q(77938,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=202,g={
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}}),
-q(77891,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=202,g={
+q(77891,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=202,g={
 i(209017,{requireSkill=202,spellID=422059}),
 i(198611,{b=1,isWeekly=1,requireSkill=202,spellID=384424})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=202,g={
@@ -4282,50 +3755,37 @@ r(393796,{cost={{"c",2027,1}},learnedAt=65,requireSkill=202,skillID=2827}),
 r(382367,{cost={{"c",2027,1}},learnedAt=50,requireSkill=202,skillID=2827}),
 r(387246,{cost={{"c",2027,1}},learnedAt=65,requireSkill=202,skillID=2827})}}),
 h(-56,{requireSkill=202,g={
-o(398133,{awp=100100,coords={
-[2133]={{57.7,73.9}}},questID=75430,requireSkill=202,g={
+o(398133,{awp=100100,coords=21330577007390,questID=75430,requireSkill=202,g={
 i(204850,{b=1,requireSkill=202,spellID=393129}),
 i(204851,{b=1,requireSkill=202})}}),
-o(380571,{coords={
-[2022]={{56,44.9}}},description="Interact with the Note next to the rocket, then gather the items in the surrounding area. You may need to leave and return to the area after gathering all objects for the treasure to be clickable after that.",questID=70270,requireSkill=202,g={
+o(380571,{coords=20220560004490,description="Interact with the Note next to the rocket, then gather the items in the surrounding area. You may need to leave and return to the area after gathering all objects for the treasure to be clickable after that.",questID=70270,requireSkill=202,g={
 i(201014,{b=1,requireSkill=202,spellID=384371}),
 i(198816,{b=1,requireSkill=202}),
 i(198815,{b=1,requireSkill=202}),
 i(198814,{b=1,requireSkill=202}),
 i(198817,{b=1,requireSkill=202})}}),
-o(392587,{awp=100100,coords={
-[2133]={{37.8,58.8}}},questID=75186,requireSkill=202,g={
+o(392587,{awp=100100,coords=21330378005880,questID=75186,requireSkill=202,g={
 i(204475,{b=1,requireSkill=202,spellID=393129}),
 cq(76017,{b=1,itemID=205954,requireSkill=202,spellID=411137})}}),
-o(392582,{awp=100100,coords={
-[2133]={{50.5,47.9}}},questID=75184,requireSkill=202,g={
+o(392582,{awp=100100,coords=21330505004790,questID=75184,requireSkill=202,g={
 i(204471,{b=1,requireSkill=202,spellID=393129})}}),
-o(380560,{coords={
-[2022]={{49.1,77.5}}},description="Click on the three exposed items to make the treasure appear.",questID=70275,requireSkill=202,g={
+o(380560,{coords=20220491007750,description="Click on the three exposed items to make the treasure appear.",questID=70275,requireSkill=202,g={
 i(198789,{b=1,requireSkill=202,spellID=384371})}}),
-o(398135,{awp=100100,coords={
-[2133]={{49.4,79}}},questID=75431,requireSkill=202,g={
+o(398135,{awp=100100,coords=21330494007900,questID=75431,requireSkill=202,g={
 i(204853,{b=1,requireSkill=202,spellID=393129})}}),
-o(410456,{awp=100200,coords={
-[2200]={{39.5,52.2}}},questID=78278,requireSkill=202,g={
+o(410456,{awp=100200,coords=22000395005220,questID=78278,requireSkill=202,g={
 i(210193,{b=1,requireSkill=202,spellID=393129})}}),
-o(392581,{awp=100100,coords={
-[2133]={{48.2,27.9}}},questID=75183,requireSkill=202,g={
+o(392581,{awp=100100,coords=21330482002790,questID=75183,requireSkill=202,g={
 i(204470,{b=1,requireSkill=202,spellID=393129})}}),
-o(392593,{awp=100100,coords={
-[2133]={{49.9,59.3}}},questID=75188,requireSkill=202,g={
+o(392593,{awp=100100,coords=21330499005930,questID=75188,requireSkill=202,g={
 i(204480,{b=1,requireSkill=202,spellID=393129})}}),
-o(410458,{awp=100200,coords={
-[2254]={{49,70.9}}},description="In cavern.",questID=78279,requireSkill=202,g={
+o(410458,{awp=100200,coords=22540490007090,description="In cavern.",questID=78279,requireSkill=202,g={
 i(210194,{b=1,requireSkill=202,spellID=393129})}}),
-o(392580,{awp=100100,coords={
-[2133]={{48.5,48.6}}},questID=75180,requireSkill=202,g={
+o(392580,{awp=100100,coords=21330485004860,questID=75180,requireSkill=202,g={
 i(204469,{b=1,requireSkill=202,spellID=393129})}}),
-o(398138,{awp=100100,coords={
-[2133]={{48.1,16.6}}},questID=75433,requireSkill=202,g={
+o(398138,{awp=100100,coords=21330481001660,questID=75433,requireSkill=202,g={
 i(204855,{b=1,requireSkill=202,spellID=393129})}}),
-o(410469,{awp=100200,coords={
-[2200]={{62.6,36.2}}},questID=78281,requireSkill=202,g={
+o(410469,{awp=100200,coords=22000626003620,questID=78281,requireSkill=202,g={
 i(210197,{b=1,requireSkill=202,spellID=393129,g={
 i(210198,{b=1,requireSkill=202,spellID=393129})}})}})}}),
 h(-246,{requireSkill=202,g={
@@ -4337,11 +3797,9 @@ q(66379,{isWeekly=1,qss={193902},requireSkill=202,g={
 cu(2027,{requireSkill=202})}}),
 q(66380,{isWeekly=1,qss={193903},requireSkill=202,g={
 cu(2027,{requireSkill=202})}}),
-q(70517,{coords={
-[2025]={{49.4,62.6}}},crs={196632},description="Drops from any Dragon-kin/Proto Drakes/Dragonlike beasts.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198970},requireSkill=202,g={
+q(70517,{coords=20250494006260,crs={196632},description="Drops from any Dragon-kin/Proto Drakes/Dragonlike beasts.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198970},requireSkill=202,g={
 cu(2027,{requireSkill=202})}}),
-q(70516,{coords={
-[2025]={{57.2,60.4}}},crs={193244},description="Drops from any Tyrhold-esque mob.\nCoordinates link to Tyrhold where almost any mob can drop it.",isWeekly=1,qss={198969},requireSkill=202,g={
+q(70516,{coords=20250572006040,crs={193244},description="Drops from any Tyrhold-esque mob.\nCoordinates link to Tyrhold where almost any mob can drop it.",isWeekly=1,qss={198969},requireSkill=202,g={
 cu(2027,{requireSkill=202})}})}})}}),
 x(11,{awp=110002,requireSkill=202,g={
 h(-746,{requireSkill=202,g={
@@ -4364,8 +3822,7 @@ pn(100836,{cost={{"c",2788,1}},requireSkill=202}),
 pn(100839,{cost={{"c",2788,1}},requireSkill=202}),
 pn(100789,{cost={{"c",2788,1}},requireSkill=202})}}),
 h(-45,{requireSkill=202,g={
-q(84128,{coords={
-[2339]={{59.2,55.2}}},isWeekly=1,lvl=68,qgs={228177},requireSkill=202,sourceQuests={84285},g={
+q(84128,{coords=23390592005520,isWeekly=1,lvl=68,qgs={228177},requireSkill=202,sourceQuests={84285},g={
 i(228775,{b=1,isWeekly=1,requireSkill=202,spellID=463201})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=202,g={
 r(447356,{cost={{"c",2788,1}},learnedAt=60,requireSkill=202,skillID=2875}),
@@ -4376,29 +3833,21 @@ r(447354,{cost={{"c",2788,1}},learnedAt=60,requireSkill=202,skillID=2875}),
 r(447352,{cost={{"c",2788,1}},learnedAt=90,requireSkill=202,skillID=2875}),
 r(447353,{cost={{"c",2788,1}},learnedAt=60,requireSkill=202,skillID=2875})}}),
 h(-56,{requireSkill=202,g={
-o(455996,{coords={
-[2215]={{41.5,48.9}}},questID=83871,requireSkill=202,g={
+o(455996,{coords=22150415004890,questID=83871,requireSkill=202,g={
 i(226297,{b=1,requireSkill=202,spellID=458722})}}),
-o(456000,{coords={
-[2339]={{64.7,52.7}}},questID=83867,requireSkill=202,g={
+o(456000,{coords=23390647005270,questID=83867,requireSkill=202,g={
 i(226293,{b=1,requireSkill=202,spellID=458722})}}),
-o(455998,{coords={
-[2214]={{60.3,58.8}}},questID=83869,requireSkill=202,g={
+o(455998,{coords=22140603005880,questID=83869,requireSkill=202,g={
 i(226295,{b=1,requireSkill=202,spellID=458722})}}),
-o(455994,{coords={
-[2213]={{63.1,11.1}}},questID=83873,requireSkill=202,g={
+o(455994,{coords=22130631001110,questID=83873,requireSkill=202,g={
 i(226299,{b=1,requireSkill=202,spellID=458722})}}),
-o(455997,{coords={
-[2215]={{46.3,61.3}}},questID=83870,requireSkill=202,g={
+o(455997,{coords=22150463006130,questID=83870,requireSkill=202,g={
 i(226296,{b=1,requireSkill=202,spellID=458722})}}),
-o(455999,{coords={
-[2214]={{38.4,27.3}}},questID=83868,requireSkill=202,g={
+o(455999,{coords=22140384002730,questID=83868,requireSkill=202,g={
 i(226294,{b=1,requireSkill=202,spellID=458722})}}),
-o(455995,{coords={
-[2255]={{56.8,38.6}}},questID=83872,requireSkill=202,g={
+o(455995,{coords=22550568003860,questID=83872,requireSkill=202,g={
 i(226298,{b=1,requireSkill=202,spellID=458722})}}),
-o(456001,{coords={
-[2248]={{61.3,69.6}}},questID=83866,requireSkill=202,g={
+o(456001,{coords=22480613006960,questID=83866,requireSkill=202,g={
 i(226292,{b=1,requireSkill=202,spellID=458722})}})}}),
 h(-246,{requireSkill=202,g={
 i(228775,{b=1,isWeekly=1,requireSkill=202,spellID=463201,g={
@@ -4442,8 +3891,7 @@ pn(106755,{cost={{"c",3153,1}},requireSkill=202}),
 pn(106752,{cost={{"c",3153,1}},requireSkill=202}),
 pn(106712,{cost={{"c",3153,1}},requireSkill=202})}}),
 h(-45,{requireSkill=202,g={
-q(93692,{coords={
-[2393]={{43.5,54.1},{45.1,55.1}}},isWeekly=1,lvl=78,qgs={241452,243283},requireSkill=202,sourceQuests={93727},g={
+q(93692,{coords={23930435005410,23930451005510},isWeekly=1,lvl=78,qgs={241452,243283},requireSkill=202,sourceQuests={93727},g={
 i(263456,{b=1,isWeekly=1,requireSkill=202,spellID=1270533})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=202,g={
 r(1229875,{cost={{"c",3153,1}},learnedAt=90,requireSkill=202,skillID=2910}),
@@ -4469,29 +3917,21 @@ r(1229894,{cost={{"c",3153,1}},learnedAt=80,requireSkill=202,skillID=2910}),
 r(1229907,{cost={{"c",3153,1}},learnedAt=80,requireSkill=202,skillID=2910}),
 r(1229903,{cost={{"c",3153,1}},learnedAt=80,requireSkill=202,skillID=2910})}}),
 h(-56,{requireSkill=202,g={
-o(525941,{coords={
-[2444]={{54,51}}},questID=89137,requireSkill=202,g={
+o(525941,{coords=24440540005100,questID=89137,requireSkill=202,g={
 i(238560,{b=1,requireSkill=202,spellID=1225666})}}),
-o(525942,{coords={
-[2413]={{68,49.8}}},questID=89136,requireSkill=202,g={
+o(525942,{coords=24130680004980,questID=89136,requireSkill=202,g={
 i(238559,{b=1,requireSkill=202,spellID=1225666})}}),
-o(525938,{coords={
-[2437]={{34.2,87.8}}},questID=89140,requireSkill=202,g={
+o(525938,{coords=24370342008780,questID=89140,requireSkill=202,g={
 i(238563,{b=1,requireSkill=202,spellID=1225666})}}),
-o(525943,{coords={
-[2395]={{39.6,45.8}}},questID=89135,requireSkill=202,g={
+o(525943,{coords=23950396004580,questID=89135,requireSkill=202,g={
 i(238558,{b=1,requireSkill=202,spellID=1225666})}}),
-o(525944,{coords={
-[2444]={{28.9,39.1}}},questID=89134,requireSkill=202,g={
+o(525944,{coords=24440289003910,questID=89134,requireSkill=202,g={
 i(238557,{b=1,requireSkill=202,spellID=1225666})}}),
-o(525940,{coords={
-[2536]={{65.3,35}}},questID=89138,requireSkill=202,g={
+o(525940,{coords=25360653003500,questID=89138,requireSkill=202,g={
 i(238561,{b=1,requireSkill=202,spellID=1225666})}}),
-o(525945,{coords={
-[2393]={{51.2,74.6}}},questID=89133,requireSkill=202,g={
+o(525945,{coords=23930512007460,questID=89133,requireSkill=202,g={
 i(238556,{b=1,requireSkill=202,spellID=1225666})}}),
-o(525939,{coords={
-[2393]={{51.3,57}}},questID=89139,requireSkill=202,g={
+o(525939,{coords=23930513005700,questID=89139,requireSkill=202,g={
 i(238562,{b=1,requireSkill=202,spellID=1225666})}})}}),
 h(-246,{requireSkill=202,g={
 i(263456,{b=1,isWeekly=1,requireSkill=202,spellID=1270533,g={
@@ -4660,8 +4100,7 @@ o(180682,{maps={10,14,17,21,25,26,51,52,56,62,63,64,66,69,70,71,76,199},requireS
 o(180656,{requireSkill=356,rwp=50100,sym={{"gather","itemID",21071,21151}},u=2}),
 o(180663,{requireSkill=356,rwp=50100,sym={{"gather","itemID",21071,21151}},u=2}),
 o(216764,{awp=50100,maps={21,25,47,48,49,56,63},requireSkill=356,sym={{"gather","itemID",21071,21151,3820,21113}}}),
-o(180658,{coords={
-[10]={{37.3,45.9},{39.9,74.9},{56,80.6}}},requireSkill=356,sym={{"gather","itemID",6522,21151,3820,20708}}}),
+o(180658,{coords={100373004590,100399007490,100560008060},requireSkill=356,sym={{"gather","itemID",6522,21151,3820,20708}}}),
 o(180712,{maps={17,51,71},requireSkill=356,sym={{"gather","itemID",13422,21228,21151,3820}}}),
 o(180901,{maps={50,210},requireSkill=356,sym={{"gather","itemID",21150,21151,3820}},g={
 crit(3873,{achID=1257,awp=30002,id=3,maps={50,210},providers={{"o",180901}},requireSkill=356})}}),
@@ -4681,8 +4120,7 @@ o(182959,{maps={107},requireSkill=356,sym={{"gather","itemID",27437,27513,27516,
 crit(3624,{achID=1225,awp=30002,id=3})}}),
 o(182954,{maps={102,108},requireSkill=356,sym={{"gather","itemID",27513,27516,27438,27442,27515,27511,22578,27425}},g={
 crit(3623,{achID=1225,awp=30002,id=2})}}),
-o(182957,{coords={
-[108]={{46.6,40.7},{59.6,59.85},{66,78.3}}},requireSkill=356,sym={{"gather","itemID",53064,27513,27516,27439,27438,27442,27515,27511,22578,27388}},g={
+o(182957,{coords={1080466004070,1080596005985,1080660007830},requireSkill=356,sym={{"gather","itemID",53064,27513,27516,27439,27438,27442,27515,27511,22578,27388}},g={
 crit(3627,{achID=1225,awp=30002,id=6})}}),
 o(182958,{maps={107},requireSkill=356,sym={{"gather","itemID",27435,27513,27516,27442,27515,27511,22578}},g={
 crit(3625,{achID=1225,awp=30002,id=4})}}),
@@ -4701,13 +4139,9 @@ crit(5690,{achID=1516,id=12})}}),
 h(-647,{requireSkill=356,g={
 o(192051,{description="Can be found on the seaside.",maps={114},requireSkill=356,sym={{"gather","itemID",41805,37705,44505,40199,44475}},g={
 crit(5278,{achID=1517,id=2})}}),
-o(192053,{coords={
-[114]={{31.1,67.6},{33.5,66.6}},
-[115]={{50.1,69.7}},
-[117]={{82.9,90.3}}},description="Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41800,37705,44505,40199,44475}},g={
+o(192053,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41800,37705,44505,40199,44475}},g={
 crit(5279,{achID=1517,id=3})}}),
-o(192048,{coords={
-[115]={{40.1,67.7},{89.9,38.5},{91,28.6},{92,69},{92.8,58.2},{92.9,48.2}}},requireSkill=356,sym={{"gather","itemID",41807,37705,44505,40199,44475}},g={
+o(192048,{coords={1150401006770,1150899003850,1150910002860,1150920006900,1150928005820,1150929004820},requireSkill=356,sym={{"gather","itemID",41807,37705,44505,40199,44475}},g={
 crit(5280,{achID=1517,id=4})}}),
 o(192049,{description="Can be found in inland waters.",maps={117},requireSkill=356,sym={{"gather","itemID",41810,37705,44703,44505,40199,44475}},g={
 crit(5281,{achID=1517,id=5})}}),
@@ -4717,13 +4151,9 @@ o(192059,{maps={127},requireSkill=356,sym={{"gather","itemID",41814,37705,44505,
 crit(5283,{achID=1517,id=7})}}),
 o(192052,{description="Schools can be found on the seaside.",maps={114,115,116,117},requireSkill=356,sym={{"gather","itemID",41802,37705,44505,40199,44475}},g={
 crit(5284,{achID=1517,id=8})}}),
-o(192054,{coords={
-[114]={{31.1,67.6},{33.5,66.6}},
-[115]={{50.1,69.7}},
-[117]={{82.9,90.3}}},description="Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41801,37705,44505,40199,44475}},g={
+o(192054,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41801,37705,44505,40199,44475}},g={
 crit(5285,{achID=1517,id=9})}}),
-o(192046,{coords={
-[114]={{51.6,45}}},requireSkill=356,sym={{"gather","itemID",41806,37705,44505,40199,44475}},g={
+o(192046,{coords=1140516004500,requireSkill=356,sym={{"gather","itemID",41806,37705,44505,40199,44475}},g={
 crit(5286,{achID=1517,id=10})}}),
 o(192057,{maps={119},requireSkill=356,sym={{"gather","itemID",41813,37705,44505,45902,40199,44475}},g={
 crit(5287,{achID=1517,id=11})}}),
@@ -4740,17 +4170,13 @@ s(22167,45992,{b=1,f=57,requireSkill=356,spellID=59731}),
 i(67410,{requireSkill=356}),
 i(67388,{f=51,requireSkill=356})}}),
 h(-647,{requireSkill=356,g={
-o(202778,{coords={
-[207]={{27.2,34.8},{68.3,69.9},{69.4,68.1},{71.8,63.1},{76.8,41.9}}},description="Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",requireSkill=356,sym={{"gather","itemID",53065,22739,52326}}}),
+o(202778,{coords={2070272003480,2070683006990,2070694006810,2070718006310,2070768004190},description="Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",requireSkill=356,sym={{"gather","itemID",53065,22739,52326}}}),
 o(202779,{description="Can be found in inland waterways.",maps={249},requireSkill=356,sym={{"gather","itemID",53066,22739,52326}}}),
 o(208311,{awp=40300,description="Can be found on the seaside.",maps={241},requireSkill=356,sym={{"gather","itemID",53072,52985,22739,52326}}}),
 o(202780,{description="Can be found on the seaside.",maps={245,249},requireSkill=356,sym={{"gather","itemID",53070,52985,22739,52326}}}),
 o(202777,{description="Can be found in inland waterways.",maps={241},requireSkill=356,sym={{"gather","itemID",53064,22739,52326}}}),
-o(202776,{coords={
-[198]={{29.1,33},{41.2,29.8},{52.6,17.3},{60.8,25.9},{69.6,68.9}}},requireSkill=356,sym={{"gather","itemID",53063,22739,52326}}}),
-o(207734,{coords={
-[198]={{52.4,77}},
-[241]={{41,79.1}}},requireSkill=356,sym={{"gather","itemID",52325}}}),
+o(202776,{coords={1980291003300,1980412002980,1980526001730,1980608002590,1980696006890},requireSkill=356,sym={{"gather","itemID",53063,22739,52326}}}),
+o(207734,{coords={1980524007700,2410410007910},requireSkill=356,sym={{"gather","itemID",52325}}}),
 o(207724,{maps={245},requireSkill=356,sym={{"gather","itemID",52985,67597,22739,52326}}})}})}}),
 x(5,{awp=50004,requireSkill=356,g={
 h(-12,{requireSkill=356,g={
@@ -4942,8 +4368,7 @@ i(133731,{b=1,lvl=39,requireSkill=356,spellID=201826}),
 i(139658,{b=1,lvl=39,requireSkill=356,spellID=221474})}})}})}}),
 h(-45,{requireSkill=356,g={
 q(40960,{lvl=10,qss={133887},requireSkill=356}),
-q(40961,{coords={
-[627]={{28.8,48.6}}},lvl=10,qgs={90417},requireSkill=356,sourceQuests={40960}}),
+q(40961,{coords=6270288004860,lvl=10,qgs={90417},requireSkill=356,sourceQuests={40960}}),
 q(41010,{description="If you can't find Nat Pagle to give you this quest, going into the bank just south of the fountain seems to force him to spawn right on you.",lvl=10,maps={627},qgs={102639},requireSkill=356,sourceQuests={40961},g={
 artifact(841,{requireSkill=356})}})}})}}),
 x(8,{awp=80001,requireSkill=356,g={
@@ -4963,8 +4388,7 @@ crit(44806,{achID=13502,description="Can be caught anywhere at any time.",id=4,i
 crit(44807,{achID=13502,description="Found in Krokuun and the Antoran Wastes on Argus.",id=5,itemID=167711,requireSkill=356}),
 crit(44821,{achID=13502,description="Can be caught anywhere, but only while you're dead.",id=6,itemID=167727,requireSkill=356}),
 crit(44808,{achID=13502,description="Can be caught anywhere at any time.",id=7,itemID=167729,requireSkill=356}),
-crit(44809,{achID=13502,coords={
-[942]={{46,50}}},description="Found at around |cffffffff46, 50|r, at the Drowned Lands in Stormsong Valley.",id=8,itemID=167709,requireSkill=356}),
+crit(44809,{achID=13502,coords=9420460005000,description="Found at around |cffffffff46, 50|r, at the Drowned Lands in Stormsong Valley.",id=8,itemID=167709,requireSkill=356}),
 crit(44810,{achID=13502,description="Can be caught anywhere at night, from 9:30pm to 8am.",id=9,itemID=167715,requireSkill=356}),
 crit(44811,{achID=13502,description="Can be caught anywhere during the day, from 8am to 9:30pm.",id=10,itemID=167719,requireSkill=356}),
 crit(44812,{achID=13502,description="Can be caught anywhere at any time.",id=11,itemID=167730,requireSkill=356}),
@@ -4977,15 +4401,13 @@ crit(44818,{achID=13502,description="Found in Nazjatar.",id=17,itemID=167728,req
 crit(44819,{achID=13502,description="Can be caught anywhere, but only while you're dead.",id=18,itemID=167726,requireSkill=356}),
 crit(44820,{achID=13502,description="Found in Zul'Nazman, Nazmir (the area surrounding Uldir).",id=19,itemID=167712,requireSkill=356}),
 crit(44822,{achID=13502,description="Found on the Isle of Thunder.",id=20,itemID=167723,requireSkill=356}),
-crit(44828,{achID=13502,coords={
-[896]={{19.6,42.8}}},description="Found in Anyport, Drustvar, inside the Tortollan inn named 'The Drunk Tank.'",id=21,itemID=167724,requireSkill=356}),
+crit(44828,{achID=13502,coords=8960196004280,description="Found in Anyport, Drustvar, inside the Tortollan inn named 'The Drunk Tank.'",id=21,itemID=167724,requireSkill=356}),
 crit(44823,{achID=13502,description="Can be caught anywhere at any time.",id=22,itemID=167714,requireSkill=356}),
 crit(44824,{achID=13502,description="Can be caught anywhere at any time.",id=23,itemID=167716,requireSkill=356}),
 crit(44825,{achID=13502,description="Can be caught anywhere, but only while you're dead.",id=24,itemID=167725,requireSkill=356}),
 crit(44826,{achID=13502,description="Can be caught anywhere, but only while you're dead.",id=25,itemID=167713,requireSkill=356}),
 crit(44827,{achID=13502,description="Can be caught anywhere at any time.",id=26,itemID=167720,requireSkill=356}),
-crit(45754,{achID=13502,coords={
-[1462]={{63,42}}},description="Can be caught anywhere, but requires the |cffffffff[Painted Green]|r buff from Mechagon. Head over to the painting station at |cffffffff63, 42|r and get the buff.",id=27,itemID=169884,requireSkill=356}),
+crit(45754,{achID=13502,coords=14620630004200,description="Can be caught anywhere, but requires the |cffffffff[Painted Green]|r buff from Mechagon. Head over to the painting station at |cffffffff63, 42|r and get the buff.",id=27,itemID=169884,requireSkill=356}),
 crit(45755,{achID=13502,description="Can be caught in Alternate Mechagon. Wait for Chromie to give you the quest 'The Other Place', or craft a Personal Time Displacer from Mechagon Tinkering.",id=28,itemID=169870,requireSkill=356}),
 crit(45952,{achID=13502,description="Found at Neverest Pinnacle atop Kun-Lai Summit.",id=29,itemID=169897,requireSkill=356}),
 crit(45953,{achID=13502,description="Found in Mount Hyjal, in the lake under Nordrassil.",id=30,itemID=169898,requireSkill=356})}})}}),
@@ -5000,10 +4422,8 @@ ach(16632,{requireSkill=356}),
 ach(17207,{awp=100005,providers={{"i",136377}},requireSkill=356,g={
 toy(202207,{b=1,requireSkill=356})}})}}),
 h(-45,{requireSkill=356,g={
-q(72252,{coords={
-[2022]={{81.3,31.3}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not have any items in your profession equipment slot.",lc={1,"spellID",366253},lvl=10,qgs={191150},r=2,requireSkill=356,sourceQuests={67700}}),
-q(72253,{coords={
-[2022]={{81,29}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not have any items in your profession equipment slot.",lc={1,"spellID",366253},lvl=10,qgs={190524},r=1,requireSkill=356,sourceQuests={65444}}),
+q(72252,{coords=20220813003130,description="This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not have any items in your profession equipment slot.",lc={1,"spellID",366253},lvl=10,qgs={191150},r=2,requireSkill=356,sourceQuests={67700}}),
+q(72253,{coords=20220810002900,description="This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not have any items in your profession equipment slot.",lc={1,"spellID",366253},lvl=10,qgs={190524},r=1,requireSkill=356,sourceQuests={65444}}),
 q(72729,{lvl=10,qss={202105},requireSkill=356})}})}}),
 x(11,{awp=110002,requireSkill=356,g={
 h(-12,{requireSkill=356,g={
@@ -5061,33 +4481,23 @@ h(-647,{requireSkill=182,g={
 o(142141,{maps={22,23,77,300},requireSkill=182,rwp=40003,sym={{"gather","itemID",8836}},u=2}),
 o(176642,{maps={77},requireSkill=182,rwp=40003,sym={{"gather","itemID",8836,11514}},u=2}),
 o(176589,{description="Black Lotus is a rare spawn, and can spawn in place of other herbs.",maps={17,23,81,83},requireSkill=182,sym={{"gather","itemID",13468}}}),
-o(253069,{awp=70003,coords={
-[23]={{74.8,54.5}}},description="Blacker Lotus is a special node at the given coords which can take days to respawn. This location also has a group of un-gatherable Black Lotuses.",requireSkill=182,sym={{"gather","itemID",13468}}}),
-o(142143,{coords={
-[69]={{46.65,18.9},{48.05,13.3},{49.2,5.9},{49.35,23.2},{52.8,13.9},{53.5,7.5},{62.9,51.5},{64.9,58.1},{72.1,52.85},{75.3,46.2}}},maps={22,26,51,78,102},requireSkill=182,sym={{"gather","itemID",8839,108336,24401}}}),
+o(253069,{awp=70003,coords=230748005450,description="Blacker Lotus is a special node at the given coords which can take days to respawn. This location also has a group of un-gatherable Black Lotuses.",requireSkill=182,sym={{"gather","itemID",13468}}}),
+o(142143,{coords={690466501890,690480501330,690492000590,690493502320,690528001390,690535000750,690629005150,690649005810,690721005285,690753004620},maps={22,26,51,78,102},requireSkill=182,sym={{"gather","itemID",8839,108336,24401}}}),
 o(1621,{maps={10,21,25,47,48,49,52,56,62,63,65,76,95,106},requireSkill=182,sym={{"gather","itemID",2450,2452,5056}}}),
 o(1622,{maps={10,14,21,25,26,47,48,49,50,52,56,63,64,65,95,106,279},requireSkill=182,sym={{"gather","itemID",2453}}}),
-o(2044,{coords={
-[15]={{33.5,52.7}}},requireSkill=182,sym={{"gather","itemID",3819,108329}}}),
+o(2044,{coords=150335005270,requireSkill=182,sym={{"gather","itemID",3819,108329}}}),
 o(176584,{maps={17,22,23,36,76,77,78,81,100,102,234},requireSkill=182,sym={{"gather","itemID",13463,108339}}}),
 o(176639,{maps={77},requireSkill=182,rwp=40003,sym={{"gather","itemID",13463,11514}},u=2}),
 o(1619,{maps={1,7,10,18,21,27,37,48,49,52,57,76,94,95,97,106,174,179},requireSkill=182,sym={{"gather","itemID",2449}}}),
 o(2042,{maps={14,15,22,26,51,57,69,70,224,435},requireSkill=182,sym={{"gather","itemID",3818,108328}}}),
 o(2866,{maps={15,17,32,36,71},requireSkill=182,sym={{"gather","itemID",4625,108332}}}),
-o(206085,{awp=40003,coords={
-[25]={{47,26}}},description="Found all over Alterac Mountains",requireSkill=182,sym={{"gather","itemID",2450,2453,785}}}),
-o(142144,{coords={
-[78]={{64.3,16.3}},
-[102]={{17.25,9.2},{74.4,92.2}}},maps={26,66},requireSkill=182,sym={{"gather","itemID",8845,108337}}}),
+o(206085,{awp=40003,coords=250470002600,description="Found all over Alterac Mountains",requireSkill=182,sym={{"gather","itemID",2450,2453,785}}}),
+o(142144,{coords={780643001630,1020172500920,1020744009220},maps={26,66},requireSkill=182,sym={{"gather","itemID",8845,108337}}}),
 o(176583,{maps={15,17,26,51,62,76,77,78,81,100,102,109},requireSkill=182,sym={{"gather","itemID",13464,108340}}}),
 o(176638,{maps={77},requireSkill=182,rwp=40003,sym={{"gather","itemID",13464,11514}},u=2}),
 o(2046,{maps={14,15,25,26,51,66,69,70,199,224,435},requireSkill=182,sym={{"gather","itemID",3821,108331}}}),
-o(1628,{coords={
-[47]={{20,40}}},maps={14,56,435},requireSkill=182,sym={{"gather","itemID",3369,108327}}}),
-o(142145,{coords={
-[17]={{53.5,46.5}},
-[63]={{84.1,71.65}},
-[66]={{50,80}}},maps={77,234},requireSkill=182,sym={{"gather","itemID",8846,108338}}}),
+o(1628,{coords=470200004000,maps={14,56,435},requireSkill=182,sym={{"gather","itemID",3369,108327}}}),
+o(142145,{coords={170535004650,630841007165,660500008000},maps={77,234},requireSkill=182,sym={{"gather","itemID",8846,108338}}}),
 o(176637,{maps={77},requireSkill=182,rwp=40003,sym={{"gather","itemID",8846,11514}},u=2}),
 o(176588,{maps={83},requireSkill=182,sym={{"gather","itemID",13467,108343}}}),
 o(2043,{maps={14,22,23,26,51,66,69,70,199,224},requireSkill=182,sym={{"gather","itemID",3358,108326}}}),
@@ -5097,8 +4507,7 @@ o(1620,{maps={10,21,25,47,48,49,52,56,57,62,63,65,76,95,106},requireSkill=182,sy
 o(176586,{maps={17,23,76,77,78,81,83,100},requireSkill=182,sym={{"gather","itemID",13465,108341}}}),
 o(176640,{maps={77},requireSkill=182,rwp=40003,sym={{"gather","itemID",13465,11514}},u=2}),
 o(1618,{maps={1,7,18,21,27,37,48,52,57,76,94,95,97,106,174,179},requireSkill=182,sym={{"gather","itemID",2447}}}),
-o(142140,{coords={
-[77]={{38.6,67.5},{39.45,45.1},{42.2,36.1},{49.35,30.85},{56.95,85.55}}},requireSkill=182,sym={{"gather","itemID",8831,8153,108333}}}),
+o(142140,{coords={770386006750,770394504510,770422003610,770493503085,770569508555},requireSkill=182,sym={{"gather","itemID",8831,8153,108333}}}),
 o(1617,{maps={1,7,18,21,27,37,48,52,57,62,94,95,97,106,174,179},requireSkill=182,sym={{"gather","itemID",765}}}),
 o(176587,{maps={51},requireSkill=182,sym={{"gather","itemID",13466,108342}}}),
 o(176641,{maps={77},requireSkill=182,rwp=40003,sym={{"gather","itemID",13466,11514}},u=2}),
@@ -5118,44 +4527,31 @@ o(181276,{maps={102},requireSkill=182,sym={{"gather","itemID",22788,22794}}}),
 o(181281,{maps={104,105,107,108,109,122},requireSkill=182,sym={{"gather","itemID",22793,22575,22794,35229}}}),
 o(181279,{maps={109},requireSkill=182,sym={{"gather","itemID",22791,22576,22794,35229,108349}}}),
 o(185881,{maps={104},requireSkill=182,sym={{"gather","itemID",32468,22576,22794,32506}}}),
-o(181280,{coords={
-[100]={{62.7,19.5}},
-[105]={{29.2,81.3},{34.8,40.4},{63.9,68.3}}},description="Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",maps={104},requireSkill=182,sym={{"gather","itemID",22792,22794,35229,108350}}}),
+o(181280,{coords={1000627001950,1050292008130,1050348004040,1050639006830},description="Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",maps={104},requireSkill=182,sym={{"gather","itemID",22792,22794,35229,108350}}}),
 o(181275,{maps={102},requireSkill=182,sym={{"gather","itemID",22787,22575,22794,24401,108346}}}),
 o(183043,{maps={102},requireSkill=182,rwp=40003,sym={{"gather","itemID",22787,24401,22575,22794,35229}},u=2}),
-o(181277,{coords={
-[100]={{62.7,19.5}},
-[104]={{36.5,32.5},{43.4,55.8}},
-[105]={{29.2,81.3}}},description="Found near the base of trees.",maps={108},requireSkill=182,sym={{"gather","itemID",22789,22575,22794,35229,108347}}})}})}}),
+o(181277,{coords={1000627001950,1040365003250,1040434005580,1050292008130},description="Found near the base of trees.",maps={108},requireSkill=182,sym={{"gather","itemID",22789,22575,22794,35229,108347}}})}})}}),
 x(3,{awp=30003,requireSkill=182,g={
 h(-647,{requireSkill=182,g={
 o(191019,{maps={119,147,153},requireSkill=182,sym={{"gather","itemID",36903,37704,36908,108353}}}),
-o(191303,{coords={
-[114]={{70.6,33.7}}},requireSkill=182,sym={{"gather","itemID",39970,37704,36908,108359}}}),
+o(191303,{coords=1140706003370,requireSkill=182,sym={{"gather","itemID",39970,37704,36908,108359}}}),
 o(190176,{maps={123},requireSkill=182,sym={{"gather","itemID",36908,37921,37704}}}),
 o(190173,{maps={25,115,121,123,129},requireSkill=182,sym={{"gather","itemID",36901,36907,36904,2453,2450,785}}}),
 o(190174,{requireSkill=182,sym={{"gather","itemID",36901,36904,36907}}}),
 o(190175,{maps={121,123},requireSkill=182,sym={{"gather","itemID",36901,36907,36904}}}),
-o(189973,{coords={
-[115]={{48.8,48.4},{63.5,72.5}}},description="Found on grassy terrain.",maps={114,116,117,119,132,147,157},requireSkill=182,sym={{"gather","itemID",36901,37921,37704,36908,108352}}}),
+o(189973,{coords={1150488004840,1150635007250},description="Found on grassy terrain.",maps={114,116,117,119,132,147,157},requireSkill=182,sym={{"gather","itemID",36901,37921,37704,36908,108352}}}),
 o(190172,{maps={118,120,123},requireSkill=182,sym={{"gather","itemID",36906,37704,36908,108356}}}),
 o(190171,{maps={118,120,123,147},requireSkill=182,sym={{"gather","itemID",36905,37704,36908,108355}}}),
-o(190170,{coords={
-[121]={{33.2,66.7}}},description="Found around the lower tiers of Zul'Drak.",maps={132,147,153,160},requireSkill=182,sym={{"gather","itemID",36907,37921,37704,36908,108357}}}),
-o(190169,{coords={
-[114]={{51.6,45}}},description="Found around inland waters and waterways.",maps={116,117,119,132,157},requireSkill=182,sym={{"gather","itemID",36904,37921,37704,36908,108354}}})}})}}),
+o(190170,{coords=1210332006670,description="Found around the lower tiers of Zul'Drak.",maps={132,147,153,160},requireSkill=182,sym={{"gather","itemID",36907,37921,37704,36908,108357}}}),
+o(190169,{coords=1140516004500,description="Found around inland waters and waterways.",maps={116,117,119,132,157},requireSkill=182,sym={{"gather","itemID",36904,37921,37704,36908,108354}}})}})}}),
 x(4,{awp=40003,requireSkill=182,g={
 h(-647,{requireSkill=182,g={
 o(202749,{description="Can be found near and in waters.",maps={198,245},requireSkill=182,sym={{"gather","itemID",52985,52329,63122}}}),
 o(202747,{description="Mount Hyjal is the better place to look for these.",maps={27,198,207,241,244,245,249},requireSkill=182,sym={{"gather","itemID",52983,52329,63122}}}),
 o(202750,{maps={207},requireSkill=182,sym={{"gather","itemID",52986,52329,63122}}}),
-o(202748,{coords={
-[204]={{22.7,65.4},{41,36.2}},
-[205]={{38.3,64.1},{50.4,35.4}}},description="Can be found near the base of vegetation and structures.",maps={198},requireSkill=182,sym={{"gather","itemID",52984,52329,63122}}}),
+o(202748,{coords={2040227006540,2040410003620,2050383006410,2050504003540},description="Can be found near the base of vegetation and structures.",maps={198},requireSkill=182,sym={{"gather","itemID",52984,52329,63122}}}),
 o(202751,{maps={241},requireSkill=182,sym={{"gather","itemID",52987,52329,63122}}}),
-o(202752,{coords={
-[244]={{39.8,49.2}},
-[249]={{49.7,32.2},{56.2,22.6},{56.6,48.9},{62,77.9}}},maps={27},requireSkill=182,sym={{"gather","itemID",52988,52329,63122}}})}})}}),
+o(202752,{coords={2440398004920,2490497003220,2490562002260,2490566004890,2490620007790},maps={27},requireSkill=182,sym={{"gather","itemID",52988,52329,63122}}})}})}}),
 x(5,{awp=50004,requireSkill=182,g={
 h(-647,{requireSkill=182,g={
 o(209355,{maps={371,388,422,435,554},requireSkill=182,sym={{"gather","itemID",79011,97623,72238}}}),
@@ -5225,14 +4621,12 @@ o(241641,{maps={630,634,641,650,680},requireSkill=182,sym={{"gather","itemID",12
 o(244778,{maps={630,634,641,646,650,680},requireSkill=182,sym={{"gather","itemID",124105,129158,129121,129288,129140}}})}}),
 ah(193294,{maps={630},providers={{"o",244774}},requireSkill=182,type="s",g={
 q(40013,{lvl=10,qss={129117},requireSkill=182}),
-q(40014,{coords={
-[627]={{42.9,33.8}}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40013},g={
+q(40014,{coords=6270429003380,lvl=10,qgs={92464},requireSkill=182,sourceQuests={40013},g={
 r(193292,{requireSkill=182,skillID=2550}),
 i(129128,{requireSkill=182}),
 i(129131,{requireSkill=182})}}),
 q(40015,{lvl=10,qss={129135},requireSkill=182,sourceQuests={40014}}),
-q(40016,{coords={
-[627]={{42.9,33.8}}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40015},g={
+q(40016,{coords=6270429003380,lvl=10,qgs={92464},requireSkill=182,sourceQuests={40015},g={
 r(193293,{requireSkill=182,skillID=2550}),
 i(129153,{requireSkill=182})}}),
 q(40017,{description="Farm around 1000-4000 Aethrils to make this quest spawn.",lvl=10,requireSkill=182,sourceQuests={40016},g={
@@ -5248,8 +4642,7 @@ r(247814,{requireSkill=182,skillID=2550}),
 crit(61507,{achID=18837,awp=100107,id=2,providers={{"s",247814}},requireSkill=182})}})}}),
 ah(193297,{maps={641},providers={{"o",244775},{"o",244776}},requireSkill=182,type="s",g={
 q(40018,{lvl=10,qss={129118},requireSkill=182}),
-q(40019,{coords={
-[627]={{42.9,33.8}}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40018},g={
+q(40019,{coords=6270429003380,lvl=10,qgs={92464},requireSkill=182,sourceQuests={40018},g={
 r(193295,{requireSkill=182,skillID=2550}),
 i(129151,{requireSkill=182}),
 i(129150,{requireSkill=182})}}),
@@ -5257,21 +4650,18 @@ q(40020,{lvl=10,qss={129136},requireSkill=182,sourceQuests={40019}}),
 q(40021,{lvl=10,qgs={98135},requireSkill=182,sourceQuests={40020},g={
 r(193296,{requireSkill=182,skillID=2550})}}),
 q(40022,{lvl=10,qss={129141},requireSkill=182,sourceQuests={40021}}),
-q(40023,{coords={
-[641]={{54,73.9}}},description="Farm around 1000-4000 Dreamleaves to make this quest spawn.",lvl=10,qgs={98135},requireSkill=182,sourceQuests={40022},g={
+q(40023,{coords=6410540007390,description="Farm around 1000-4000 Dreamleaves to make this quest spawn.",lvl=10,qgs={98135},requireSkill=182,sourceQuests={40022},g={
 r(193297,{requireSkill=182,skillID=2550}),
 crit(61502,{achID=18837,awp=100107,id=3,providers={{"s",193297}},requireSkill=182})}})}}),
 ah(193309,{maps={630,634,641,650,680},providers={{"o",244786},{"o",247999},{"o",248000},{"o",248001},{"o",248002},{"o",248003},{"o",248004},{"o",248005},{"o",248006},{"o",248007},{"o",248008},{"o",248009},{"o",248010},{"o",248011},{"o",248012},{"o",252404}},requireSkill=182,type="s",g={
 q(40040,{lvl=10,qss={129122},requireSkill=182,g={
 r(193307,{requireSkill=182,skillID=2550})}}),
-q(40041,{coords={
-[627]={{42.9,33.8}}},description="Available after obtaining All other herbs at Rank 1.",lvl=10,qgs={92464},requireSkill=182,sourceQuests={40014,40019,40024,40029,40035,40040},g={
+q(40041,{coords=6270429003380,description="Available after obtaining All other herbs at Rank 1.",lvl=10,qgs={92464},requireSkill=182,sourceQuests={40014,40019,40024,40029,40035,40040},g={
 r(193308,{requireSkill=182,skillID=2550}),
 i(129213,{requireSkill=182}),
 i(129214,{requireSkill=182}),
 i(129212,{requireSkill=182})}}),
-q(40042,{coords={
-[627]={{42.9,33.8}}},description="Available after obtaining All other herbs at Rank 2.",lvl=10,maps={777,778,779,780,781,782,783,784,785,786,787,788,789},qgs={92464},requireSkill=182,sourceQuests={40016,40021,40026,40031,40037,40041},g={
+q(40042,{coords=6270429003380,description="Available after obtaining All other herbs at Rank 2.",lvl=10,maps={777,778,779,780,781,782,783,784,785,786,787,788,789},qgs={92464},requireSkill=182,sourceQuests={40016,40021,40026,40031,40037,40041},g={
 r(193309,{requireSkill=182,skillID=2550}),
 i(136413,{requireSkill=182}),
 crit(61506,{achID=18837,awp=100107,id=4,providers={{"s",193309}},requireSkill=182})}})}}),
@@ -5279,23 +4669,20 @@ ah(193303,{maps={634},providers={{"o",244777}},requireSkill=182,type="s",g={
 q(40029,{cost={{"i",124104,20}},lvl=10,qss={129120},requireSkill=182,g={
 r(193301,{requireSkill=182,skillID=2550})}}),
 q(40030,{lvl=10,qss={129138},requireSkill=182,sourceQuests={40029}}),
-q(40031,{coords={
-[627]={{42.9,33.8}}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40030},g={
+q(40031,{coords=6270429003380,lvl=10,qgs={92464},requireSkill=182,sourceQuests={40030},g={
 r(193302,{requireSkill=182,skillID=2550}),
 i(129202,{requireSkill=182}),
 i(129200,{requireSkill=182}),
 i(129201,{requireSkill=182})}}),
 q(40032,{description="Farm around 1000-4000 Fjarnskaggls to make this quest spawn.",lvl=10,qss={129142},requireSkill=182,sourceQuests={40031}}),
-q(40033,{coords={
-[627]={{42.9,33.8}}},cost={{"i",124104,20}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40032},g={
+q(40033,{coords=6270429003380,cost={{"i",124104,20}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40032},g={
 r(193303,{requireSkill=182,skillID=2550}),
 crit(61504,{achID=18837,awp=100107,id=5,providers={{"s",193303}},requireSkill=182})}})}}),
 ah(193300,{maps={650},providers={{"o",241641}},requireSkill=182,type="s",g={
 q(40024,{cost={{"i",124103,20}},lvl=10,qss={129119},requireSkill=182,g={
 r(193298,{requireSkill=182,skillID=2550})}}),
 q(40025,{lvl=10,qss={129137},requireSkill=182,sourceQuests={40024}}),
-q(40026,{coords={
-[627]={{42.9,33.8}}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40025},g={
+q(40026,{coords=6270429003380,lvl=10,qgs={92464},requireSkill=182,sourceQuests={40025},g={
 r(193299,{requireSkill=182,skillID=2550}),
 i(129220,{requireSkill=182})}}),
 q(40028,{description="Farm around 1000-4000 Foxflowers to make this quest spawn.",lvl=10,qss={129278},requireSkill=182,sourceQuests={40026},g={
@@ -5303,17 +4690,14 @@ r(193300,{requireSkill=182,skillID=2550}),
 crit(61503,{achID=18837,awp=100107,id=6,providers={{"s",193300}},requireSkill=182})}})}}),
 ah(193306,{maps={680},providers={{"o",244778}},requireSkill=182,type="s",g={
 q(40034,{lvl=10,qss={129121},requireSkill=182}),
-q(40035,{coords={
-[627]={{42.9,33.8}}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40034},g={
+q(40035,{coords=6270429003380,lvl=10,qgs={92464},requireSkill=182,sourceQuests={40034},g={
 r(193304,{requireSkill=182,skillID=2550})}}),
 q(40036,{lvl=10,qss={129140},requireSkill=182,sourceQuests={40035}}),
-q(40037,{coords={
-[627]={{42.9,33.8}}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40036},g={
+q(40037,{coords=6270429003380,lvl=10,qgs={92464},requireSkill=182,sourceQuests={40036},g={
 r(193305,{requireSkill=182,skillID=2550}),
 i(129155,{requireSkill=182})}}),
 q(40038,{description="Farm around 1000-4000 Starlight Roses to make this quest spawn.",lvl=10,qss={129143},requireSkill=182,sourceQuests={40037}}),
-q(40039,{coords={
-[627]={{42.9,33.8}}},cost={{"i",129158,20}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40038},g={
+q(40039,{coords=6270429003380,cost={{"i",129158,20}},lvl=10,qgs={92464},requireSkill=182,sourceQuests={40038},g={
 r(193306,{requireSkill=182,skillID=2550}),
 i(129209,{requireSkill=182}),
 crit(61505,{achID=18837,awp=100107,id=7,providers={{"s",193306}},requireSkill=182})}})}})}}),
@@ -5343,113 +4727,86 @@ o(281868,{maps={862,863,864,1165},requireSkill=182,sym={{"gather","itemID",15250
 o(276238,{maps={895,896,942},requireSkill=182,sym={{"gather","itemID",152508,160064}}}),
 o(326598,{awp=80200,maps={1355},requireSkill=182,sym={{"gather","itemID",168487}}})}}),
 ah(252413,{maps={864},providers={{"o",276237}},requireSkill=182,type="s",g={
-q(51398,{coords={
-[1161]={{70.45,5.13}}},description="Requires 50 Kul Tiran Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51399},qgs={136096},r=2,requireSkill=182}),
-q(51432,{coords={
-[1165]={{42.2,35.6}}},description="Requires 50 Zandalari Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51399},qgs={122704},r=1,requireSkill=182}),
-q(51399,{coords={
-[864]={{62.21,25.81}}},lvl=10,qgs={137572},requireSkill=182,sourceQuests={51398,51432},sqreq=1,g={
+q(51398,{coords=11610704500513,description="Requires 50 Kul Tiran Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51399},qgs={136096},r=2,requireSkill=182}),
+q(51432,{coords=11650422003560,description="Requires 50 Zandalari Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51399},qgs={122704},r=1,requireSkill=182}),
+q(51399,{coords=8640622102581,lvl=10,qgs={137572},requireSkill=182,sourceQuests={51398,51432},sqreq=1,g={
 i(160108,{requireSkill=182})}}),
-q(51408,{coords={
-[864]={{62.21,25.81}}},lvl=10,qgs={137572},requireSkill=182,sourceQuests={51399},g={
+q(51408,{coords=8640622102581,lvl=10,qgs={137572},requireSkill=182,sourceQuests={51399},g={
 r(252412,{requireSkill=182,skillID=2549}),
 i(160187,{requireSkill=182,spellID=270585})}}),
 q(51404,{description="This can drop from |cFFFFD700Akunda's Bite|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",lvl=10,qss={160117},requireSkill=182,sourceQuests={51408},g={
 r(252413,{requireSkill=182,skillID=2549}),
 crit(61510,{achID=18838,awp=100107,id=1,providers={{"s",252413}},requireSkill=182})}})}}),
 ah(252426,{maps={862,863,864,895,896,942,1462},providers={{"o",276242},{"o",294125}},requireSkill=182,type="s",g={
-q(51016,{coords={
-[1161]={{70.45,5.13}}},description="Requires 100 Kul Tiran Herbalism.",lvl=10,maps={1015,1016,1017,1018,1029},qgs={136096},r=2,requireSkill=182,g={
+q(51016,{coords=11610704500513,description="Requires 100 Kul Tiran Herbalism.",lvl=10,maps={1015,1016,1017,1018,1029},qgs={136096},r=2,requireSkill=182,g={
 r(252425,{requireSkill=182,skillID=2549}),
 i(159960,{requireSkill=182})}}),
-q(51482,{coords={
-[1165]={{42.2,35.6}}},description="Requires 100 Zandalari Herbalism.",lvl=10,maps={1015,1016,1017,1018,1029},qgs={122704},r=1,requireSkill=182,g={
+q(51482,{coords=11650422003560,description="Requires 100 Zandalari Herbalism.",lvl=10,maps={1015,1016,1017,1018,1029},qgs={122704},r=1,requireSkill=182,g={
 r(252425,{requireSkill=182,skillID=2549}),
 i(159960,{requireSkill=182})}}),
 q(51360,{description="This can drop from |cFFFFD700Anchor Weed|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran Herbalism.",lvl=10,qss={160035},r=2,requireSkill=182,sourceQuests={51016}}),
 q(51480,{description="This can drop from |cFFFFD700Anchor Weed|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",lvl=10,qss={160035},r=1,requireSkill=182,sourceQuests={51482},g={
 i(160550,{b=1,requireSkill=182})}}),
-q(51361,{coords={
-[1161]={{70.45,5.13}}},description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={51360},g={
+q(51361,{coords=11610704500513,description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={51360},g={
 r(252426,{requireSkill=182,skillID=2549}),
 i(160036,{requireSkill=182})}}),
-q(51481,{coords={
-[1165]={{42.2,35.6}}},description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51480},g={
+q(51481,{coords=11650422003560,description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51480},g={
 r(252426,{requireSkill=182,skillID=2549}),
 i(160036,{requireSkill=182})}})}}),
 ah(252407,{maps={862,863,864,895,896,942,1462},providers={{"o",276234},{"o",281870}},requireSkill=182,type="s",g={
-q(48753,{coords={
-[1161]={{70.45,5.13}}},description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,g={
+q(48753,{coords=11610704500513,description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,g={
 r(252406,{requireSkill=182,skillID=2549})}}),
-q(51230,{coords={
-[1165]={{42.2,35.6}}},description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,g={
+q(51230,{coords=11650422003560,description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,g={
 r(252406,{requireSkill=182,skillID=2549})}}),
-q(48754,{coords={
-[1161]={{70.45,5.13}}},description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={48753},g={
+q(48754,{coords=11610704500513,description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={48753},g={
 r(252407,{requireSkill=182,skillID=2549})}}),
-q(51243,{coords={
-[1165]={{42.2,35.6}}},description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51230},g={
+q(51243,{coords=11650422003560,description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51230},g={
 r(252407,{requireSkill=182,skillID=2549})}})}}),
 ah(252423,{maps={862,863,864,895,896,942,1462},providers={{"o",276240},{"o",281872}},requireSkill=182,type="s",g={
-q(51365,{coords={
-[1161]={{70.45,5.13}}},description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,g={
+q(51365,{coords=11610704500513,description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,g={
 r(252422,{requireSkill=182,skillID=2549})}}),
-q(51498,{coords={
-[1165]={{42.2,35.6}}},description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,g={
+q(51498,{coords=11650422003560,description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,g={
 r(252422,{requireSkill=182,skillID=2549})}}),
-q(48769,{coords={
-[1161]={{70.45,5.13}}},description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={51365},g={
+q(48769,{coords=11610704500513,description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={51365},g={
 r(252423,{requireSkill=182,skillID=2549}),
 i(160057,{requireSkill=182})}}),
-q(51503,{coords={
-[1165]={{42.2,35.6}}},description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51498},g={
+q(51503,{coords=11650422003560,description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51498},g={
 r(252423,{requireSkill=182,skillID=2549}),
 i(160314,{requireSkill=182})}})}}),
 ah(252420,{maps={862,863,864,895,896,942,1462},providers={{"o",276239},{"o",281869}},requireSkill=182,type="s",g={
 q(51312,{description="This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Kul Tiran Herbalism.",lvl=10,qss={159877},r=2,requireSkill=182}),
 q(51447,{description="This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Zandalari Herbalism.",lvl=10,qss={160250},r=1,requireSkill=182}),
-q(51313,{coords={
-[1161]={{70.45,5.13}}},description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={51312},g={
+q(51313,{coords=11610704500513,description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={51312},g={
 r(252419,{requireSkill=182,skillID=2549}),
 i(159881,{requireSkill=182,spellID=269485})}}),
-q(51448,{coords={
-[1165]={{42.2,35.6}}},description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51447},g={
+q(51448,{coords=11650422003560,description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51447},g={
 r(252419,{requireSkill=182,skillID=2549}),
 i(160252,{requireSkill=182,spellID=271013})}}),
 q(48758,{description="This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",lvl=10,qss={159956},r=2,requireSkill=182,sourceQuests={51313}}),
 q(51451,{description="This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",lvl=10,qss={160301},r=1,requireSkill=182,sourceQuests={51448}}),
-q(48755,{coords={
-[1161]={{70.45,5.13}}},description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={48758},g={
+q(48755,{coords=11610704500513,description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={48758},g={
 r(252420,{requireSkill=182,skillID=2549}),
 i(159957,{requireSkill=182})}}),
-q(51452,{coords={
-[1165]={{42.2,35.6}}},description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={48758},g={
+q(51452,{coords=11650422003560,description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={48758},g={
 r(252420,{requireSkill=182,skillID=2549}),
 i(159957,{requireSkill=182})}})}}),
 ah(252410,{maps={862,863,864,895,896,942},providers={{"o",276236},{"o",281079},{"o",281867},{"o",281868}},requireSkill=182,type="s",g={
-q(48756,{coords={
-[1161]={{70.45,5.13}}},description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,g={
+q(48756,{coords=11610704500513,description="Requires 50 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,g={
 r(252409,{requireSkill=182,skillID=2549}),
 i(159830,{requireSkill=182})}}),
-q(51464,{coords={
-[1165]={{42.2,35.6}}},description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,g={
+q(51464,{coords=11650422003560,description="Requires 50 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,g={
 r(252409,{requireSkill=182,skillID=2549}),
 i(159830,{requireSkill=182})}}),
-q(48757,{coords={
-[1161]={{70.45,5.13}}},description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={48756},g={
+q(48757,{coords=11610704500513,description="Requires 150 Kul Tiran Herbalism.",lvl=10,qgs={136096},r=2,requireSkill=182,sourceQuests={48756},g={
 r(252410,{requireSkill=182,skillID=2549}),
 i(159833,{requireSkill=182,spellID=269229})}}),
-q(51478,{coords={
-[1165]={{42.2,35.6}}},description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51464},g={
+q(51478,{coords=11650422003560,description="Requires 150 Zandalari Herbalism.",lvl=10,qgs={122704},r=1,requireSkill=182,sourceQuests={51464},g={
 r(252410,{requireSkill=182,skillID=2549}),
 i(160299,{requireSkill=182,spellID=271196})}})}}),
 ah(252417,{maps={896},providers={{"o",276238}},requireSkill=182,type="s",g={
-q(48762,{coords={
-[1161]={{70.45,5.13}}},description="Requires 50 Kul Tiran Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51376},qgs={136096},r=2,requireSkill=182}),
-q(51446,{coords={
-[1165]={{42.2,35.6}}},description="Requires 50 Zandalari Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51376},qgs={122704},r=1,requireSkill=182}),
-q(51376,{coords={
-[896]={{20.61,45.61}}},cost={{"i",152546,7}},lvl=10,qgs={136141},requireSkill=182,sourceQuests={48762,51446},sqreq=1,g={
+q(48762,{coords=11610704500513,description="Requires 50 Kul Tiran Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51376},qgs={136096},r=2,requireSkill=182}),
+q(51446,{coords=11650422003560,description="Requires 50 Zandalari Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51376},qgs={122704},r=1,requireSkill=182}),
+q(51376,{coords=8960206104561,cost={{"i",152546,7}},lvl=10,qgs={136141},requireSkill=182,sourceQuests={48762,51446},sqreq=1,g={
 r(252416,{requireSkill=182,skillID=2549})}}),
 q(48763,{description="This can drop from |cFFFFD700Winter's Kiss|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",lvl=10,qss={160064},requireSkill=182,sourceQuests={51376},g={
 r(252417,{requireSkill=182,skillID=2549}),
@@ -5582,28 +4939,19 @@ pn(59621,{cost={{"c",2034,1}},requireSkill=182}),
 pn(59618,{cost={{"c",2034,1}},requireSkill=182}),
 pn(59620,{cost={{"c",2034,1}},requireSkill=182})}}),
 h(-45,{requireSkill=182,g={
-q(70364,{coords={
-[2022]={{57.4,65.8}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",lc={1,"spellID",366242,"questID",72243},lvl=10,qgs={192010},requireSkill=182}),
-q(72243,{coords={
-[2022]={{76.8,34}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",lc={1,"spellID",366242,"questID",70364},lvl=10,qgs={192549},requireSkill=182}),
-q(70026,{coords={
-[2022]={{76.8,34}}},cost={{"i",197755,5}},lvl=10,qgs={192549},requireSkill=182}),
-q(70253,{coords={
-[2023]={{58.4,50}}},qgs={194839},requireSkill=182}),
-q(70190,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=182,sourceQuests={69979},g={
+q(70364,{coords=20220574006580,description="This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",lc={1,"spellID",366242,"questID",72243},lvl=10,qgs={192010},requireSkill=182}),
+q(72243,{coords=20220768003400,description="This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",lc={1,"spellID",366242,"questID",70364},lvl=10,qgs={192549},requireSkill=182}),
+q(70026,{coords=20220768003400,cost={{"i",197755,5}},lvl=10,qgs={192549},requireSkill=182}),
+q(70253,{coords=20230584005000,qgs={194839},requireSkill=182}),
+q(70190,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=182,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(70614,{coords={
-[2112]={{38.2,68.6}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(70614,{coords=21120382006860,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(199115,{b=1,isWeekly=1,requireSkill=182,spellID=386533})}}),
-q(70613,{coords={
-[2112]={{38.2,68.6}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(70613,{coords=21120382006860,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(199115,{b=1,isWeekly=1,requireSkill=182,spellID=386533})}}),
-q(70616,{coords={
-[2112]={{38.2,68.6}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(70616,{coords=21120382006860,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(199115,{b=1,isWeekly=1,requireSkill=182,spellID=386533})}}),
-q(70615,{coords={
-[2112]={{38.2,68.6}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(70615,{coords=21120382006860,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185549},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(199115,{b=1,isWeekly=1,requireSkill=182,spellID=386533})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=182,g={
 r(391088,{cost={{"c",2034,1}},requireSkill=182,skillID=2832}),
@@ -5726,20 +5074,15 @@ pn(96298,{cost={{"c",2789,1}},requireSkill=182}),
 pn(96353,{cost={{"c",2789,1}},requireSkill=182}),
 pn(96295,{cost={{"c",2789,1}},requireSkill=182})}}),
 h(-45,{requireSkill=182,g={
-q(82970,{coords={
-[2339]={{44.8,69.3}}},isWeekly=1,lvl=68,qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(82970,{coords=23390448006930,isWeekly=1,lvl=68,qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(224817,{b=1,isWeekly=1,requireSkill=182,spellID=454355})}}),
-q(82962,{coords={
-[2339]={{44.8,69.3}}},isWeekly=1,lvl=68,qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(82962,{coords=23390448006930,isWeekly=1,lvl=68,qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(224817,{b=1,isWeekly=1,requireSkill=182,spellID=454355})}}),
-q(82965,{coords={
-[2339]={{44.8,69.3},{44.8,69.4}}},isWeekly=1,lvl=68,maxReputation={2544,5},qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(82965,{coords={23390448006930,23390448006940},isWeekly=1,lvl=68,maxReputation={2544,5},qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(224817,{b=1,isWeekly=1,requireSkill=182,spellID=454355})}}),
-q(82916,{coords={
-[2339]={{44.8,69.3}}},isWeekly=1,lvl=68,qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
+q(82916,{coords=23390448006930,isWeekly=1,lvl=68,qgs={219101},requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(224817,{b=1,isWeekly=1,requireSkill=182,spellID=454355})}}),
-q(82958,{coords={
-[2339]={{44.8,69.4}}},isWeekly=1,lvl=68,maxReputation={2544,5},qgs={219101},requireSkill=182,g={
+q(82958,{coords=23390448006940,isWeekly=1,lvl=68,maxReputation={2544,5},qgs={219101},requireSkill=182,g={
 i(224817,{b=1,isWeekly=1,requireSkill=182,spellID=454355})}}),
 q(91451,{awp=110200,description="Obtained the first time you harvest Phantom Bloom.",lvl=80,providers={{"o",527488},{"o",527489}},requireSkill=182,g={
 i(246582,{b=1,requireSkill=182})}})}}),
@@ -5750,29 +5093,21 @@ r(442988,{cost={{"c",2789,1}},requireSkill=182,skillID=2877}),
 r(438811,{cost={{"c",2789,1}},requireSkill=182,skillID=2877}),
 r(438812,{cost={{"c",2789,1}},requireSkill=182,skillID=2877})}}),
 h(-56,{requireSkill=182,g={
-o(455993,{coords={
-[2248]={{57.5,61.5}}},questID=83874,requireSkill=182,g={
+o(455993,{coords=22480575006150,questID=83874,requireSkill=182,g={
 i(226300,{b=1,requireSkill=182,spellID=458726})}}),
-o(455989,{coords={
-[2215]={{47.7,63.3}}},questID=83878,requireSkill=182,g={
+o(455989,{coords=22150477006330,questID=83878,requireSkill=182,g={
 i(226304,{b=1,requireSkill=182,spellID=458726})}}),
-o(455988,{coords={
-[2215]={{36,55}}},questID=83879,requireSkill=182,g={
+o(455988,{coords=22150360005500,questID=83879,requireSkill=182,g={
 i(226305,{b=1,requireSkill=182,spellID=458726})}}),
-o(455992,{coords={
-[2339]={{59.2,23.5}}},questID=83875,requireSkill=182,g={
+o(455992,{coords=23390592002350,questID=83875,requireSkill=182,g={
 i(226301,{b=1,requireSkill=182,spellID=458726})}}),
-o(455991,{coords={
-[2214]={{44,35}}},questID=83876,requireSkill=182,g={
+o(455991,{coords=22140440003500,questID=83876,requireSkill=182,g={
 i(226302,{b=1,requireSkill=182,spellID=458726})}}),
-o(455990,{coords={
-[2214]={{48.6,65.8}}},questID=83877,requireSkill=182,g={
+o(455990,{coords=22140486006580,questID=83877,requireSkill=182,g={
 i(226303,{b=1,requireSkill=182,spellID=458726})}}),
-o(455986,{coords={
-[2213]={{46.8,16.1}}},questID=83881,requireSkill=182,g={
+o(455986,{coords=22130468001610,questID=83881,requireSkill=182,g={
 i(226307,{b=1,requireSkill=182,spellID=458726})}}),
-o(455987,{coords={
-[2213]={{54.6,20.9}}},questID=83880,requireSkill=182,g={
+o(455987,{coords=22130546002090,questID=83880,requireSkill=182,g={
 i(226306,{b=1,requireSkill=182,spellID=458726})}})}}),
 h(-246,{requireSkill=182,g={
 i(224817,{b=1,isWeekly=1,requireSkill=182,spellID=454355,g={
@@ -5862,20 +5197,15 @@ pn(104479,{cost={{"c",3154,1}},requireSkill=182}),
 pn(104703,{cost={{"c",3154,1}},requireSkill=182}),
 pn(104705,{cost={{"c",3154,1}},requireSkill=182})}}),
 h(-45,{requireSkill=182,sharedDescription="Requires 25 Skill.",g={
-q(93701,{coords={
-[2393]={{48.3,51.4}}},isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
+q(93701,{coords=23930483005140,isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
 i(263462,{b=1,requireSkill=182,spellID=1270534})}}),
-q(93700,{coords={
-[2393]={{48.3,51.4}}},isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
+q(93700,{coords=23930483005140,isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
 i(263462,{b=1,requireSkill=182,spellID=1270534})}}),
-q(93702,{coords={
-[2393]={{48.3,51.4}}},isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
+q(93702,{coords=23930483005140,isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
 i(263462,{b=1,requireSkill=182,spellID=1270534})}}),
-q(93703,{coords={
-[2393]={{48.3,51.4}}},isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
+q(93703,{coords=23930483005140,isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
 i(263462,{b=1,requireSkill=182,spellID=1270534})}}),
-q(93704,{coords={
-[2393]={{48.3,51.4}}},isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
+q(93704,{coords=23930483005140,isWeekly=1,lvl=78,qgs={243355},requireSkill=182,g={
 i(263462,{b=1,requireSkill=182,spellID=1270534})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=182,g={
 r(1221181,{cost={{"c",3154,1}},requireSkill=182,skillID=2912}),
@@ -5884,29 +5214,21 @@ r(1221180,{cost={{"c",3154,1}},requireSkill=182,skillID=2912}),
 r(1221179,{cost={{"c",3154,1}},requireSkill=182,skillID=2912}),
 r(1223014,{cost={{"c",3154,1}},requireSkill=182})}}),
 h(-56,{requireSkill=182,g={
-o(525974,{coords={
-[2395]={{64.2,30.5}}},questID=89158,requireSkill=182,g={
+o(525974,{coords=23950642003050,questID=89158,requireSkill=182,g={
 i(238472,{b=1,requireSkill=182,spellID=1225358})}}),
-o(525970,{coords={
-[2413]={{38.3,67}}},questID=89162,requireSkill=182,g={
+o(525970,{coords=24130383006700,questID=89162,requireSkill=182,g={
 i(238468,{b=1,requireSkill=182,spellID=1225358})}}),
-o(525975,{coords={
-[2413]={{76.1,51.1}}},questID=89157,requireSkill=182,g={
+o(525975,{coords=24130761005110,questID=89157,requireSkill=182,g={
 i(238473,{b=1,requireSkill=182,spellID=1225358})}}),
-o(525973,{coords={
-[2413]={{36.7,25.1}}},questID=89159,requireSkill=182,g={
+o(525973,{coords=24130367002510,questID=89159,requireSkill=182,g={
 i(238471,{b=1,requireSkill=182,spellID=1225358})}}),
-o(525976,{coords={
-[2405]={{34.7,57}}},questID=89156,requireSkill=182,g={
+o(525976,{coords=24050347005700,questID=89156,requireSkill=182,g={
 i(238474,{b=1,requireSkill=182,spellID=1225358})}}),
-o(525977,{coords={
-[2413]={{51.1,55.7}}},questID=89155,requireSkill=182,g={
+o(525977,{coords=24130511005570,questID=89155,requireSkill=182,g={
 i(238475,{b=1,requireSkill=182,spellID=1225358})}}),
-o(525972,{coords={
-[2393]={{49,75.9}}},questID=89160,requireSkill=182,g={
+o(525972,{coords=23930490007590,questID=89160,requireSkill=182,g={
 i(238470,{b=1,requireSkill=182,spellID=1225358})}}),
-o(525971,{coords={
-[2437]={{41.9,46}}},questID=89161,requireSkill=182,g={
+o(525971,{coords=24370419004600,questID=89161,requireSkill=182,g={
 i(238469,{b=1,requireSkill=182,spellID=1225358})}})}}),
 h(-246,{requireSkill=182,g={
 q(95130,{description="Requires a crafting order from Inscription.",isWeekly=1,qss={245761},requireSkill=182,g={
@@ -6155,101 +5477,64 @@ cat(420,{requireSkill=773,g={
 r(178550,{requireSkill=773,skillID=2509,u=5})}})}})}}),
 x(7,{awp=70003,requireSkill=773,g={
 h(-45,{requireSkill=773,g={
-q(39847,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,g={
+q(39847,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,g={
 i(129047,{requireSkill=773,spellID=192924,g={
 i(129043,{requireSkill=773})}}),
 r(195115,{collectible=false,requireSkill=773,rwp=80001,u=2}),
 r(264506,{awp=80001,requireSkill=773})}}),
-q(39931,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={39847}}),
-q(39932,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={39931}}),
-q(39933,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={39932},g={
-o(244679,{coords={
-[627]={{46.3,39.7},{47,38.7},{47.3,41.1},{47.4,40.3},{47.5,40.8},{47.6,40.3},{48.1,41.8},{48.4,39.4},{48.6,39.4},{48.6,40.8},{48.7,38.4},{48.7,41.5},{48.9,39.9},{49.8,39.5},{49.9,39.1}}},requireSkill=773,g={
+q(39931,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={39847}}),
+q(39932,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={39931}}),
+q(39933,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={39932},g={
+o(244679,{coords={6270463003970,6270470003870,6270473004110,6270474004030,6270475004080,6270476004030,6270481004180,6270484003940,6270486003940,6270486004080,6270487003840,6270487004150,6270489003990,6270498003950,6270499003910},requireSkill=773,g={
 i(129092,{requireSkill=773})}}),
 r(192854,{learnedAt=60,requireSkill=773,skillID=2508})}}),
-q(40056,{c={12},coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933}}),
-q(39934,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933}}),
-q(40057,{c={12},coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={89398},requireSkill=773,sourceQuests={40056},g={
+q(40056,{c={12},coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933}}),
+q(39934,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933}}),
+q(40057,{c={12},coords=6300432004320,lvl=10,qgs={89398},requireSkill=773,sourceQuests={40056},g={
 r(192849,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(39935,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={89398},requireSkill=773,sourceQuests={39934},g={
+q(39935,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300432004320,lvl=10,qgs={89398},requireSkill=773,sourceQuests={39934},g={
 r(192849,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(40058,{c={12},coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={89398},requireSkill=773,sourceQuests={40057}}),
-q(39936,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={89398},requireSkill=773,sourceQuests={39935}}),
-q(40059,{c={12},coords={
-[630]={{54,15.4}}},lvl=10,qgs={97736},requireSkill=773,sourceQuests={40058},g={
+q(40058,{c={12},coords=6300432004320,lvl=10,qgs={89398},requireSkill=773,sourceQuests={40057}}),
+q(39936,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300432004320,lvl=10,qgs={89398},requireSkill=773,sourceQuests={39935}}),
+q(40059,{c={12},coords=6300540001540,lvl=10,qgs={97736},requireSkill=773,sourceQuests={40058},g={
 i(129105,{requireSkill=773,spellID=210267})}}),
-q(39937,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords={
-[630]={{54,15.4}}},lvl=10,qgs={97736},requireSkill=773,sourceQuests={39936},g={
+q(39937,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300540001540,lvl=10,qgs={97736},requireSkill=773,sourceQuests={39936},g={
 i(129105,{requireSkill=773,spellID=210267})}}),
-q(40060,{c={12},coords={
-[630]={{54,15.4}}},lvl=10,qgs={97736},requireSkill=773,sourceQuests={40059},g={
+q(40060,{c={12},coords=6300540001540,lvl=10,qgs={97736},requireSkill=773,sourceQuests={40059},g={
 r(192851,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(39938,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords={
-[630]={{54,15.4}}},lvl=10,qgs={97736},requireSkill=773,sourceQuests={39937},g={
+q(39938,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300540001540,lvl=10,qgs={97736},requireSkill=773,sourceQuests={39937},g={
 r(192851,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(40061,{c={12},coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={89398},requireSkill=773,sourceQuests={40057}}),
-q(39939,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={89398},requireSkill=773,sourceQuests={39935}}),
-q(39940,{coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={97734},requireSkill=773,sourceQuests={39939,40061},g={
+q(40061,{c={12},coords=6300432004320,lvl=10,qgs={89398},requireSkill=773,sourceQuests={40057}}),
+q(39939,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300432004320,lvl=10,qgs={89398},requireSkill=773,sourceQuests={39935}}),
+q(39940,{coords=6300432004320,lvl=10,qgs={97734},requireSkill=773,sourceQuests={39939,40061},g={
 r(192850,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(40063,{c={12},coords={
-[630]={{65,25.8}}},lvl=10,qgs={97734},requireSkill=773,sourceQuests={40061},g={
+q(40063,{c={12},coords=6300650002580,lvl=10,qgs={97734},requireSkill=773,sourceQuests={40061},g={
 i(129032)}}),
-q(39941,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords={
-[630]={{43.2,43.2}}},lvl=10,qgs={97734},requireSkill=773,sourceQuests={39939},g={
+q(39941,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300432004320,lvl=10,qgs={97734},requireSkill=773,sourceQuests={39939},g={
 i(129032)}}),
-q(39943,{coords={
-[630]={{43.2,43.2},{54,15.4}}},lvl=10,qgs={97734,98026},requireSkill=773,sourceQuests={39938,39940,39941,40060,40063},g={
+q(39943,{coords={6300432004320,6300540001540},lvl=10,qgs={97734,98026},requireSkill=773,sourceQuests={39938,39940,39941,40060,40063},g={
 r(192852,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(39944,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933}}),
-q(39945,{coords={
-[634]={{69.2,40.6}}},lvl=10,qgs={97748},qis={129164},requireSkill=773,sourceQuests={39944}}),
-q(39946,{coords={
-[634]={{69.2,40.6}}},lvl=10,qgs={97748},requireSkill=773,sourceQuests={39944}}),
-q(39947,{coords={
-[634]={{69.2,40.6}}},lvl=10,qgs={97748},requireSkill=773,sourceQuests={39945,39946}}),
-q(40052,{coords={
-[634]={{69.2,40.6}}},lvl=10,qgs={97748},requireSkill=773,sourceQuests={39947},g={
+q(39944,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933}}),
+q(39945,{coords=6340692004060,lvl=10,qgs={97748},qis={129164},requireSkill=773,sourceQuests={39944}}),
+q(39946,{coords=6340692004060,lvl=10,qgs={97748},requireSkill=773,sourceQuests={39944}}),
+q(39947,{coords=6340692004060,lvl=10,qgs={97748},requireSkill=773,sourceQuests={39945,39946}}),
+q(40052,{coords=6340692004060,lvl=10,qgs={97748},requireSkill=773,sourceQuests={39947},g={
 r(192802,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(39948,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={40052}}),
-q(39949,{coords={
-[628]={{68.6,59.6}}},lvl=10,qgs={97359},requireSkill=773,sourceQuests={39948}}),
-q(39950,{coords={
-[628]={{68.6,59.6}}},lvl=10,qgs={97359},requireSkill=773,sourceQuests={39949},g={
+q(39948,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={40052}}),
+q(39949,{coords=6280686005960,lvl=10,qgs={97359},requireSkill=773,sourceQuests={39948}}),
+q(39950,{coords=6280686005960,lvl=10,qgs={97359},requireSkill=773,sourceQuests={39949},g={
 r(192855,{learnedAt=80,requireSkill=773,skillID=2508})}}),
-q(39954,{coords={
-[627]={{41.6,37.2}}},lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933},g={
+q(39954,{coords=6270416003720,lvl=10,qgs={92195},requireSkill=773,sourceQuests={39933},g={
 r(210116,{requireSkill=773,skillID=2508})}}),
-q(39961,{coords={
-[627]={{41.6,37.2}}},lvl=10,providers={{"o",244651}},requireSkill=773,sourceQuests={39933}}),
-q(39955,{coords={
-[627]={{41.6,37.2}}},isBreadcrumb=1,lvl=10,nextQuests={39956},qgs={92195},r=2,requireSkill=773,sourceQuests={39961}}),
-q(39959,{coords={
-[627]={{41.6,37.2}}},isBreadcrumb=1,lvl=10,nextQuests={39960},qgs={92195},r=1,requireSkill=773,sourceQuests={39961}}),
-q(39956,{coords={
-[87]={{77.2,10.4}}},lvl=10,qgs={97762},r=2,requireSkill=773,sourceQuests={39955},g={
+q(39961,{coords=6270416003720,lvl=10,providers={{"o",244651}},requireSkill=773,sourceQuests={39933}}),
+q(39955,{coords=6270416003720,isBreadcrumb=1,lvl=10,nextQuests={39956},qgs={92195},r=2,requireSkill=773,sourceQuests={39961}}),
+q(39959,{coords=6270416003720,isBreadcrumb=1,lvl=10,nextQuests={39960},qgs={92195},r=1,requireSkill=773,sourceQuests={39961}}),
+q(39956,{coords=870772001040,lvl=10,qgs={97762},r=2,requireSkill=773,sourceQuests={39955},g={
 r(192804,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(39960,{coords={
-[90]={{77.8,38.8}}},lvl=10,qgs={97766},r=1,requireSkill=773,sourceQuests={39959},g={
+q(39960,{coords=900778003880,lvl=10,qgs={97766},r=1,requireSkill=773,sourceQuests={39959},g={
 r(192804,{learnedAt=20,requireSkill=773,skillID=2508})}}),
-q(39953,{coords={
-[627]={{41.6,37.2}}},lvl=10,maps={703,704,705},qgs={92195},requireSkill=773,sourceQuests={39943,39950,40052}}),
-q(39957,{coords={
-[627]={{41.6,37.2}}},cost={{"i",124124,1}},lvl=45,qgs={92195},requireSkill=773,sourceQuests={39953},g={
+q(39953,{coords=6270416003720,lvl=10,maps={703,704,705},qgs={92195},requireSkill=773,sourceQuests={39943,39950,40052}}),
+q(39957,{coords=6270416003720,cost={{"i",124124,1}},lvl=45,qgs={92195},requireSkill=773,sourceQuests={39953},g={
 i(129204,{requireSkill=773,spellID=211808}),
 r(191659,{learnedAt=40,requireSkill=773,skillID=2508})}}),
 q(39942,{description="There is a chance of getting this quest when milling Aethril.",lvl=10,qss={136909},requireSkill=773,g={
@@ -6270,40 +5555,25 @@ x(8,{awp=80001,requireSkill=773,g={
 h(-12,{awp=100107,requireSkill=773,g={
 ach(18772,{providers={{"i",153670}},requireSkill=773})}}),
 h(-45,{awp=80100,requireSkill=773,g={
-q(54477,{coords={
-[1161]={{73.4,6.3}}},lvl=10,qgs={130399},r=2,requireSkill=773,rwp=90001,u=2}),
-q(54478,{coords={
-[1165]={{42.3,39.7}}},lvl=10,qgs={130901},r=1,requireSkill=773,rwp=90001,u=2}),
-q(40537,{awp=80105,coords={
-[1161]={{73.4,6.3}}},description="This quest chain requires 150 skill in Kul Tiran Inscription.",lvl=50,qgs={130399},r=2,requireSkill=773}),
-q(49943,{awp=80105,coords={
-[1165]={{42.3,39.7}}},description="This quest chain requires 150 skill in Zandalari Inscription.",lvl=50,qgs={130901},r=1,requireSkill=773}),
-q(49694,{awp=80105,coords={
-[1161]={{73.4,6.3}}},lvl=10,qgs={130399},r=2,requireSkill=773,sourceQuests={40537}}),
-q(49944,{awp=80105,coords={
-[1165]={{42.3,39.7}}},lvl=10,qgs={130901},r=1,requireSkill=773,sourceQuests={49943}}),
-q(49873,{awp=80105,coords={
-[896]={{20.6,44}}},lvl=10,providers={{"o",279647}},qis={156549,168046},requireSkill=773,sourceQuests={49694,49944},g={
+q(54477,{coords=11610734000630,lvl=10,qgs={130399},r=2,requireSkill=773,rwp=90001,u=2}),
+q(54478,{coords=11650423003970,lvl=10,qgs={130901},r=1,requireSkill=773,rwp=90001,u=2}),
+q(40537,{awp=80105,coords=11610734000630,description="This quest chain requires 150 skill in Kul Tiran Inscription.",lvl=50,qgs={130399},r=2,requireSkill=773}),
+q(49943,{awp=80105,coords=11650423003970,description="This quest chain requires 150 skill in Zandalari Inscription.",lvl=50,qgs={130901},r=1,requireSkill=773}),
+q(49694,{awp=80105,coords=11610734000630,lvl=10,qgs={130399},r=2,requireSkill=773,sourceQuests={40537}}),
+q(49944,{awp=80105,coords=11650423003970,lvl=10,qgs={130901},r=1,requireSkill=773,sourceQuests={49943}}),
+q(49873,{awp=80105,coords=8960206004400,lvl=10,providers={{"o",279647}},qis={156549,168046},requireSkill=773,sourceQuests={49694,49944},g={
 r(259665,{learnedAt=150,requireSkill=773,skillID=2507})}}),
-q(49874,{awp=80105,coords={
-[896]={{20.7,44}}},lvl=10,maps={1407},qgs={131657},qis={156509},requireSkill=773,sourceQuests={49873},g={
+q(49874,{awp=80105,coords=8960207004400,lvl=10,maps={1407},qgs={131657},qis={156509},requireSkill=773,sourceQuests={49873},g={
 r(292012,{learnedAt=150,requireSkill=773,skillID=2507})}}),
-q(49876,{awp=80105,coords={
-[896]={{20.6,44}}},lvl=10,qgs={131386},r=2,requireSkill=773,sourceQuests={49874}}),
-q(49946,{awp=80105,coords={
-[896]={{20.6,44}}},lvl=10,qgs={131386},r=1,requireSkill=773,sourceQuests={49874}}),
-q(49877,{awp=80105,coords={
-[864]={{27.6,52.3}}},lvl=10,maps={1038,1043},qgs={150318},qis={156512},requireSkill=773,sourceQuests={49876,49946}}),
-q(49879,{awp=80105,coords={
-[864]={{27.6,52.3}}},lvl=10,providers={{"o",279645}},requireSkill=773,sourceQuests={49877},g={
+q(49876,{awp=80105,coords=8960206004400,lvl=10,qgs={131386},r=2,requireSkill=773,sourceQuests={49874}}),
+q(49946,{awp=80105,coords=8960206004400,lvl=10,qgs={131386},r=1,requireSkill=773,sourceQuests={49874}}),
+q(49877,{awp=80105,coords=8640276005230,lvl=10,maps={1038,1043},qgs={150318},qis={156512},requireSkill=773,sourceQuests={49876,49946}}),
+q(49879,{awp=80105,coords=8640276005230,lvl=10,providers={{"o",279645}},requireSkill=773,sourceQuests={49877},g={
 r(292322,{learnedAt=150,requireSkill=773,skillID=2507})}}),
-q(49878,{awp=80105,coords={
-[864]={{27.6,52.2}}},lvl=10,providers={{"o",279646}},qis={156598,156600,156601},requireSkill=773,sourceQuests={49877},g={
+q(49878,{awp=80105,coords=8640276005220,lvl=10,providers={{"o",279646}},qis={156598,156600,156601},requireSkill=773,sourceQuests={49877},g={
 r(292320,{learnedAt=150,requireSkill=773,skillID=2507})}}),
-q(49881,{awp=80105,coords={
-[864]={{27.6,52.3}}},lvl=10,qgs={150318},requireSkill=773,sourceQuests={49878,49879}}),
-q(49882,{awp=80105,coords={
-[862]={{32.6,86}}},lvl=10,qgs={131397},requireSkill=773,sourceQuests={49881},g={
+q(49881,{awp=80105,coords=8640276005230,lvl=10,qgs={150318},requireSkill=773,sourceQuests={49878,49879}}),
+q(49882,{awp=80105,coords=8620326008600,lvl=10,qgs={131397},requireSkill=773,sourceQuests={49881},g={
 r(256301,{learnedAt=150,requireSkill=773,skillID=2507})}})}}),
 h(-55,{awp=80205,requireSkill=773,g={
 r(309443,{description="A Mage scribe with 175 skill (BfA) has a chance to create this recipe when conjuring their refreshment table. Other classes must get it from a Mage or the auction house.",itemID=172450,requireSkill=773,skillID=2507})}})}}),
@@ -6338,60 +5608,41 @@ pn(34832,{cost={{"c",2028,1}},requireSkill=773}),
 pn(34887,{cost={{"c",2028,1}},requireSkill=773}),
 pn(34892,{cost={{"c",2028,1}},requireSkill=773})}}),
 h(-45,{requireSkill=773,g={
-q(70361,{coords={
-[2022]={{57.1,58.2}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",lc={1,"spellID",366251,"questID",72244},lvl=10,qgs={198125},requireSkill=773}),
-q(72244,{coords={
-[2022]={{76.1,35.5}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",lc={1,"spellID",366251,"questID",70361},lvl=10,qgs={198380},requireSkill=773}),
-q(70031,{coords={
-[2022]={{57.1,58.2}}},cost={{"i",191233,1}},lvl=10,qgs={198125},requireSkill=773}),
-q(70254,{coords={
-[2024]={{40.2,64.4}}},qgs={194840},requireSkill=773}),
-q(70188,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=773,sourceQuests={69979},g={
+q(70361,{coords=20220571005820,description="This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",lc={1,"spellID",366251,"questID",72244},lvl=10,qgs={198125},requireSkill=773}),
+q(72244,{coords=20220761003550,description="This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",lc={1,"spellID",366251,"questID",70361},lvl=10,qgs={198380},requireSkill=773}),
+q(70031,{coords=20220571005820,cost={{"i",191233,1}},lvl=10,qgs={198125},requireSkill=773}),
+q(70254,{coords=20240402006440,qgs={194840},requireSkill=773}),
+q(70188,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=773,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(66945,{coords={
-[2112]={{36.6,62.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},qis={194451},requireSkill=773,g={
+q(66945,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},qis={194451},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(66944,{coords={
-[2112]={{36.8,62.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},qis={194321},requireSkill=773,g={
+q(66944,{coords=21120368006280,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},qis={194321},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(72438,{coords={
-[2112]={{36.6,62.6}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},qis={201835},requireSkill=773,g={
+q(72438,{coords=21120366006260,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},qis={201835},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(66943,{coords={
-[2112]={{36.6,62.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},qis={194332},requireSkill=773,g={
+q(66943,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},qis={194332},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(70561,{coords={
-[2112]={{39.4,73.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
+q(70561,{coords=21120394007360,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(70558,{coords={
-[2112]={{39.4,73.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
+q(70558,{coords=21120394007360,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(70592,{coords={
-[2112]={{35.6,58.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=773,g={
+q(70592,{coords=21120356005880,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(70560,{coords={
-[2112]={{39.4,73.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
+q(70560,{coords=21120394007360,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(70559,{coords={
-[2112]={{39.4,73.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
+q(70559,{coords=21120394007360,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185540},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(75149,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=773,g={
-o(390556,{coords={
-[2133]={{38.6,50.7},{39.3,53.9},{40.1,51.2},{40.8,50.3},{41,48.7},{41.2,47.7},{41.7,45.2},{41.7,50.9},{42.1,46.6}}},requireSkill=773,g={
+q(75149,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=773,g={
+o(390556,{coords={21330386005070,21330393005390,21330401005120,21330408005030,21330410004870,21330412004770,21330417004520,21330417005090,21330421004660},requireSkill=773,g={
 i(204435,{requireSkill=773})}}),
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(75573,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=773,g={
+q(75573,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=773,g={
 o(398829,{requireSkill=773,g={
 i(205124,{requireSkill=773})}}),
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(77889,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},qis={208886},requireSkill=773,g={
+q(77889,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},qis={208886},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
-q(77914,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},qis={208946},requireSkill=773,g={
+q(77914,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},qis={208946},requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=773,g={
 r(383533,{cost={{"c",2028,1}},learnedAt=50,requireSkill=773,skillID=2828}),
@@ -6415,48 +5666,34 @@ r(383542,{cost={{"c",2028,1}},learnedAt=100,requireSkill=773,skillID=2828}),
 r(383534,{cost={{"c",2028,1}},learnedAt=50,requireSkill=773,skillID=2828}),
 r(383548,{cost={{"c",2028,1}},learnedAt=90,requireSkill=773,skillID=2828})}}),
 h(-56,{requireSkill=773,g={
-o(402892,{awp=100100,coords={
-[2133]={{54.6,20.2}}},questID=76121,requireSkill=773,g={
+o(402892,{awp=100100,coords=21330546002020,questID=76121,requireSkill=773,g={
 i(206035,{b=1,requireSkill=773,spellID=393133})}}),
-o(380570,{coords={
-[2025]={{47.1,40.1}}},description="Interact with the glyph, cross the bridge and kill the neutral NPC at the end, then return to collect the treasure.",questID=70248,requireSkill=773,g={
+o(380570,{coords=20250471004010,description="Interact with the glyph, cross the bridge and kill the neutral NPC at the end, then return to collect the treasure.",questID=70248,requireSkill=773,g={
 i(198672,{b=1,requireSkill=773,spellID=107829}),
 i(198659,{b=1,requireSkill=773,spellID=384372})}}),
-o(380601,{coords={
-[2024]={{46.2,24}}},questID=70297,requireSkill=773,g={
+o(380601,{coords=20240462002400,questID=70297,requireSkill=773,g={
 i(198693,{b=1,requireSkill=773,spellID=384855})}}),
-o(380567,{coords={
-[2025]={{56.1,40.9}}},description="Speak to Siennagosa and offer to help putting her deck back together, then gather the cards in the proper order (Ace through Eight) to collect the treasure.",questID=70287,requireSkill=773,g={
+o(380567,{coords=20250561004090,description="Speak to Siennagosa and offer to help putting her deck back together, then gather the cards in the proper order (Ace through Eight) to collect the treasure.",questID=70287,requireSkill=773,g={
 i(201015,{b=1,requireSkill=773,spellID=384372})}}),
-o(380550,{coords={
-[2025]={{56.3,41.2}}},questID=70264,requireSkill=773,g={
+o(380550,{coords=20250563004120,questID=70264,requireSkill=773,g={
 i(198659,{b=1,requireSkill=773,spellID=384372})}}),
-o(380595,{coords={
-[2024]={{43.7,30.9}}},questID=70293,requireSkill=773,g={
+o(380595,{coords=20240437003090,questID=70293,requireSkill=773,g={
 i(198686,{b=1,requireSkill=773,spellID=384372})}}),
-o(411169,{awp=100200,coords={
-[2200]={{63.4,71.5}}},questID=78412,requireSkill=773,g={
+o(411169,{awp=100200,coords=22000634007150,questID=78412,requireSkill=773,g={
 i(210459,{b=1,requireSkill=773,spellID=393133})}}),
-o(402890,{awp=100100,coords={
-[2133]={{53,74.3}}},questID=76120,requireSkill=773,g={
+o(402890,{awp=100100,coords=21330530007430,questID=76120,requireSkill=773,g={
 i(206034,{b=1,requireSkill=773,spellID=393133})}}),
-o(380578,{coords={
-[2112]={{13.2,63.7}}},description="Collect the Pulsing Earth Rune first! Otherwise this treasure might erroneously contain the rune, and you will not be able to collect the proper treasure.",questID=70281,requireSkill=773,g={
+o(380578,{coords=21120132006370,description="Collect the Pulsing Earth Rune first! Otherwise this treasure might erroneously contain the rune, and you will not be able to collect the proper treasure.",questID=70281,requireSkill=773,g={
 i(198669,{b=1,requireSkill=773,spellID=384372})}}),
-o(402888,{awp=100100,coords={
-[2133]={{36.7,46.3}}},questID=76117,requireSkill=773,g={
+o(402888,{awp=100100,coords=21330367004630,questID=76117,requireSkill=773,g={
 i(206031,{b=1,requireSkill=773,spellID=393133})}}),
-o(411170,{awp=100200,coords={
-[2200]={{36,46.6}}},questID=78413,requireSkill=773,g={
+o(411170,{awp=100200,coords=22000360004660,questID=78413,requireSkill=773,g={
 i(210460,{b=1,requireSkill=773,spellID=393133})}}),
-o(380610,{coords={
-[2022]={{67.9,58}}},questID=70306,requireSkill=773,g={
+o(380610,{coords=20220679005800,questID=70306,requireSkill=773,g={
 i(198704,{b=1,requireSkill=773,spellID=384372})}}),
-o(380612,{coords={
-[2023]={{85.7,25.2}}},questID=70307,requireSkill=773,g={
+o(380612,{coords=20230857002520,questID=70307,requireSkill=773,g={
 i(198703,{b=1,requireSkill=773,spellID=384372})}}),
-o(411168,{awp=100200,coords={
-[2200]={{55.6,27.5}}},questID=78411,requireSkill=773,g={
+o(411168,{awp=100200,coords=22000556002750,questID=78411,requireSkill=773,g={
 i(210458,{b=1,requireSkill=773,spellID=393133})}})}}),
 h(-246,{requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426,g={
@@ -6467,11 +5704,9 @@ q(66375,{isWeekly=1,qss={193904},requireSkill=773,g={
 cu(2028,{requireSkill=773})}}),
 q(66376,{isWeekly=1,qss={193905},requireSkill=773,g={
 cu(2028,{requireSkill=773})}}),
-q(70518,{coords={
-[2022]={{34.8,68.6},{39.6,51.4}}},crs={186109,186110},description="Drops from any Qalashi Djaradin.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198971},requireSkill=773,g={
+q(70518,{coords={20220348006860,20220396005140},crs={186109,186110},description="Drops from any Qalashi Djaradin.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198971},requireSkill=773,g={
 cu(2028,{requireSkill=773})}}),
-q(70519,{coords={
-[2025]={{44,81.8}}},crs={193969,193973},description="Drops from any Dragon-kin/Proto Drake.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198972},requireSkill=773,g={
+q(70519,{coords=20250440008180,crs={193969,193973},description="Drops from any Dragon-kin/Proto Drake.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198972},requireSkill=773,g={
 cu(2028,{requireSkill=773})}})}})}}),
 x(11,{awp=110002,requireSkill=773,g={
 h(-746,{requireSkill=773,g={
@@ -6502,8 +5737,7 @@ pn(101561,{cost={{"c",2790,1}},requireSkill=773}),
 pn(101560,{cost={{"c",2790,1}},requireSkill=773}),
 pn(101872,{cost={{"c",2790,1}},requireSkill=773})}}),
 h(-45,{requireSkill=773,g={
-q(84129,{coords={
-[2339]={{59.2,55.2}}},isWeekly=1,lvl=68,qgs={228177},requireSkill=773,sourceQuests={84287},g={
+q(84129,{coords=23390592005520,isWeekly=1,lvl=68,qgs={228177},requireSkill=773,sourceQuests={84287},g={
 i(228776,{b=1,isWeekly=1,requireSkill=773,spellID=463202})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=773,g={
 r(447868,{cost={{"c",2790,1}},learnedAt=80,requireSkill=773,skillID=2878}),
@@ -6520,29 +5754,21 @@ r(444227,{cost={{"c",2790,1}},learnedAt=30,requireSkill=773,skillID=2878}),
 r(444226,{cost={{"c",2790,1}},learnedAt=30,requireSkill=773,skillID=2878}),
 r(444225,{cost={{"c",2790,1}},learnedAt=30,requireSkill=773,skillID=2878})}}),
 h(-56,{requireSkill=773,g={
-o(455982,{coords={
-[2214]={{58.2,58}}},questID=83885,requireSkill=773,g={
+o(455982,{coords=22140582005800,questID=83885,requireSkill=773,g={
 i(226311,{b=1,requireSkill=773,spellID=458728})}}),
-o(455980,{coords={
-[2215]={{42.8,49}}},questID=83887,requireSkill=773,g={
+o(455980,{coords=22150428004900,questID=83887,requireSkill=773,g={
 i(226313,{b=1,requireSkill=773,spellID=458728})}}),
-o(455985,{coords={
-[2339]={{57.1,46.98}}},questID=83882,requireSkill=773,g={
+o(455985,{coords=23390571004698,questID=83882,requireSkill=773,g={
 i(226308,{b=1,requireSkill=773,spellID=458728})}}),
-o(455984,{coords={
-[2248]={{55.9,60}}},questID=83883,requireSkill=773,g={
+o(455984,{coords=22480559006000,questID=83883,requireSkill=773,g={
 i(226309,{b=1,requireSkill=773,spellID=458728})}}),
-o(455981,{coords={
-[2215]={{43.2,58.9}}},questID=83886,requireSkill=773,g={
+o(455981,{coords=22150432005890,questID=83886,requireSkill=773,g={
 i(226312,{b=1,requireSkill=773,spellID=458728})}}),
-o(455979,{coords={
-[2255]={{55.8,43.9}}},questID=83888,requireSkill=773,g={
+o(455979,{coords=22550558004390,questID=83888,requireSkill=773,g={
 i(226314,{b=1,requireSkill=773,spellID=458728})}}),
-o(455983,{coords={
-[2214]={{44.3,34.3}}},questID=83884,requireSkill=773,g={
+o(455983,{coords=22140443003430,questID=83884,requireSkill=773,g={
 i(226310,{b=1,requireSkill=773,spellID=458728})}}),
-o(455978,{coords={
-[2213]={{50.1,30.8}}},questID=83889,requireSkill=773,g={
+o(455978,{coords=22130501003080,questID=83889,requireSkill=773,g={
 i(226315,{b=1,requireSkill=773,spellID=458728})}})}}),
 h(-246,{requireSkill=773,g={
 i(228776,{b=1,isWeekly=1,requireSkill=773,spellID=463202,g={
@@ -6599,8 +5825,7 @@ pn(106186,{cost={{"c",3155,1}},requireSkill=773}),
 pn(106190,{cost={{"c",3155,1}},requireSkill=773}),
 pn(106357,{cost={{"c",3155,1}},requireSkill=773})}}),
 h(-45,{requireSkill=773,g={
-q(93693,{coords={
-[2393]={{45,55.2},{46.9,51.7}}},isWeekly=1,lvl=78,qgs={243283,243553},requireSkill=773,sourceQuests={93728},g={
+q(93693,{coords={23930450005520,23930469005170},isWeekly=1,lvl=78,qgs={243283,243553},requireSkill=773,sourceQuests={93728},g={
 i(263457,{b=1,isWeekly=1,requireSkill=773,spellID=1270535})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=773,g={
 r(1230060,{cost={{"c",3155,1}},learnedAt=100,requireSkill=773,skillID=2913}),
@@ -6628,29 +5853,21 @@ r(1230082,{cost={{"c",3155,1}},learnedAt=30,requireSkill=773,skillID=2913}),
 r(1230080,{cost={{"c",3155,1}},learnedAt=30,requireSkill=773,skillID=2913}),
 r(1230078,{cost={{"c",3155,1}},learnedAt=30,requireSkill=773,skillID=2913})}}),
 h(-56,{requireSkill=773,g={
-o(525932,{coords={
-[2395]={{39.3,45.4}}},questID=89072,requireSkill=773,g={
+o(525932,{coords=23950393004540,questID=89072,requireSkill=773,g={
 i(238577,{b=1,requireSkill=773,spellID=1225662})}}),
-o(525934,{coords={
-[2413]={{52.4,52.6}}},questID=89070,requireSkill=773,g={
+o(525934,{coords=24130524005260,questID=89070,requireSkill=773,g={
 i(238575,{b=1,requireSkill=773,spellID=1225662})}}),
-o(525936,{coords={
-[2437]={{40.5,49.4}}},questID=89068,requireSkill=773,g={
+o(525936,{coords=24370405004940,questID=89068,requireSkill=773,g={
 i(238573,{b=1,requireSkill=773,spellID=1225662})}}),
-o(525933,{coords={
-[2413]={{52.7,50}}},questID=89071,requireSkill=773,g={
+o(525933,{coords=24130527005000,questID=89071,requireSkill=773,g={
 i(238576,{b=1,requireSkill=773,spellID=1225662})}}),
-o(525931,{coords={
-[2393]={{47.7,50.4}}},questID=89073,requireSkill=773,g={
+o(525931,{coords=23930477005040,questID=89073,requireSkill=773,g={
 i(238578,{b=1,requireSkill=773,spellID=1225662})}}),
-o(525930,{coords={
-[2395]={{40.3,61.2}}},questID=89074,requireSkill=773,g={
+o(525930,{coords=23950403006120,questID=89074,requireSkill=773,g={
 i(238579,{b=1,requireSkill=773,spellID=1225662})}}),
-o(525935,{coords={
-[2395]={{48.3,75.6}}},questID=89069,requireSkill=773,g={
+o(525935,{coords=23950483007560,questID=89069,requireSkill=773,g={
 i(238574,{b=1,requireSkill=773,spellID=1225662})}}),
-o(525937,{coords={
-[2444]={{60.7,84.3}}},questID=89067,requireSkill=773,g={
+o(525937,{coords=24440607008430,questID=89067,requireSkill=773,g={
 i(238572,{b=1,requireSkill=773,spellID=1225662})}})}}),
 h(-246,{requireSkill=773,g={
 i(263457,{b=1,isWeekly=1,requireSkill=773,spellID=1270535,g={
@@ -6713,98 +5930,72 @@ q(28775,{lvl=10,qss={65896},requireSkill=755,g={
 i(52353,{b=1,f=53,lvl=30,requireSkill=755,spellID=73551}),
 crit(61854,{achID=18909,awp=100107,id=28})}})}})}}),
 x(7,{awp=70003,requireSkill=755,g={
-q(40523,{coords={
-[627]={{40.3,34.7}}},lvl=10,qgs={93526},requireSkill=755,g={
+q(40523,{coords=6270403003470,lvl=10,qgs={93526},requireSkill=755,g={
 r(195116,{collectible=false,requireSkill=755,rwp=80001,u=2}),
 r(264546,{awp=80001,requireSkill=755}),
 r(382975,{awp=80001,requireSkill=755,skillID=2518})}}),
-q(40529,{coords={
-[627]={{40.2,34.6}}},cost={{"i",129100,5}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40523},g={
+q(40529,{coords=6270402003460,cost={{"i",129100,5}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40523},g={
 r(195850,{learnedAt=20,requireSkill=755,skillID=2518})}}),
-q(40530,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40529}}),
-q(40531,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40530},g={
+q(40530,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40529}}),
+q(40531,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40530},g={
 i(132259,{requireSkill=755})}}),
-q(40532,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40531},g={
+q(40532,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40531},g={
 r(195848,{learnedAt=20,requireSkill=755,skillID=2518}),
 i(132265,{requireSkill=755})}}),
-q(40534,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40531},g={
+q(40534,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40531},g={
 r(195851,{learnedAt=20,requireSkill=755,skillID=2518}),
 i(132267,{requireSkill=755})}}),
-q(40533,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40531},g={
+q(40533,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40531},g={
 r(195849,{learnedAt=20,requireSkill=755,skillID=2518}),
 i(132266,{requireSkill=755})}}),
-q(40524,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93527},requireSkill=755,sourceQuests={40523}}),
-q(40525,{coords={
-[630]={{46.6,41.4}}},lvl=10,qgs={100538},requireSkill=755,sourceQuests={40524},g={
+q(40524,{coords=6270402003460,lvl=10,qgs={93527},requireSkill=755,sourceQuests={40523}}),
+q(40525,{coords=6300466004140,lvl=10,qgs={100538},requireSkill=755,sourceQuests={40524},g={
 i(132368,{requireSkill=755}),
 i(132875,{requireSkill=755}),
 i(132876,{requireSkill=755})}}),
-q(42214,{coords={
-[630]={{46.6,41.4}}},lvl=10,qgs={100538},requireSkill=755,sourceQuests={40524},g={
+q(42214,{coords=6300466004140,lvl=10,qgs={100538},requireSkill=755,sourceQuests={40524},g={
 i(132370,{requireSkill=755})}}),
-q(40528,{coords={
-[630]={{46.6,41.4}}},lvl=10,qgs={100538},requireSkill=755,sourceQuests={40525,42214},g={
+q(40528,{coords=6300466004140,lvl=10,qgs={100538},requireSkill=755,sourceQuests={40525,42214},g={
 i(137215,{requireSkill=755}),
 r(195858,{learnedAt=20,requireSkill=755,skillID=2518})}}),
-q(40526,{coords={
-[630]={{46.6,41.4}}},lvl=10,qgs={100538},requireSkill=755,sourceQuests={40525,42214},g={
+q(40526,{coords=6300466004140,lvl=10,qgs={100538},requireSkill=755,sourceQuests={40525,42214},g={
 i(137212,{requireSkill=755}),
 r(195857,{learnedAt=20,requireSkill=755,skillID=2518})}}),
-q(40527,{coords={
-[630]={{46.6,41.4}}},lvl=10,qgs={100538},requireSkill=755,sourceQuests={40525,42214},g={
+q(40527,{coords=6300466004140,lvl=10,qgs={100538},requireSkill=755,sourceQuests={40525,42214},g={
 i(137214,{requireSkill=755}),
 r(195856,{learnedAt=20,requireSkill=755,skillID=2518})}}),
-q(40535,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40526,40527,40528,40532,40533,40534},g={
+q(40535,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40526,40527,40528,40532,40533,40534},g={
 i(132446,{requireSkill=755})}}),
-q(40536,{coords={
-[641]={{45.3,73.3}}},lvl=10,qgs={100776},requireSkill=755,sourceQuests={40535},g={
+q(40536,{coords=6410453007330,lvl=10,qgs={100776},requireSkill=755,sourceQuests={40535},g={
 r(195861,{b=1,itemID=132469,requireSkill=755,skillID=2518}),
 r(195859,{b=1,itemID=132468,requireSkill=755,skillID=2518}),
 r(195860,{b=1,itemID=132467,requireSkill=755,skillID=2518})}}),
-q(40538,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40536},g={
+q(40538,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40536},g={
 r(195854,{learnedAt=40,requireSkill=755,skillID=2518})}}),
-q(40539,{coords={
-[627]={{38.3,36.2}}},lvl=10,qgs={100939},requireSkill=755,sourceQuests={40536},g={
+q(40539,{coords=6270383003620,lvl=10,qgs={100939},requireSkill=755,sourceQuests={40536},g={
 r(195881,{learnedAt=20,requireSkill=755,skillID=2518}),
 i(137624,{requireSkill=755,spellID=213485}),
 i(137625,{requireSkill=755}),
 i(132882,{requireSkill=755})}}),
-q(40540,{coords={
-[627]={{40.2,34.6}}},lvl=10,qgs={93526},requireSkill=755,sourceQuests={40538}}),
-q(40541,{coords={
-[634]={{42.2,35}}},lvl=10,qgs={100499},requireSkill=755,sourceQuests={40540},g={
+q(40540,{coords=6270402003460,lvl=10,qgs={93526},requireSkill=755,sourceQuests={40538}}),
+q(40541,{coords=6340422003500,lvl=10,qgs={100499},requireSkill=755,sourceQuests={40540},g={
 i(132760,{b=4,requireSkill=755,spellID=199404})}}),
-q(40546,{coords={
-[634]={{42.2,35}}},lvl=10,qgs={100499},requireSkill=755,sourceQuests={40541},g={
+q(40546,{coords=6340422003500,lvl=10,qgs={100499},requireSkill=755,sourceQuests={40541},g={
 r(195883,{learnedAt=20,requireSkill=755,skillID=2518}),
 i(132820,{requireSkill=755})}}),
-q(40542,{coords={
-[634]={{42.2,35}}},lvl=10,qgs={100499},requireSkill=755,sourceQuests={40546},g={
+q(40542,{coords=6340422003500,lvl=10,qgs={100499},requireSkill=755,sourceQuests={40546},g={
 r(195852,{learnedAt=40,requireSkill=755,skillID=2518}),
 i(132767,{requireSkill=755})}}),
-q(40543,{coords={
-[634]={{42.2,35}}},lvl=10,qgs={100499},requireSkill=755,sourceQuests={40546},g={
+q(40543,{coords=6340422003500,lvl=10,qgs={100499},requireSkill=755,sourceQuests={40546},g={
 r(195853,{learnedAt=40,requireSkill=755,skillID=2518}),
 i(132768,{requireSkill=755})}}),
-q(40544,{coords={
-[634]={{42.2,35}}},lvl=10,qgs={100499},requireSkill=755,sourceQuests={40546},g={
+q(40544,{coords=6340422003500,lvl=10,qgs={100499},requireSkill=755,sourceQuests={40546},g={
 r(195855,{learnedAt=40,requireSkill=755,skillID=2518}),
 i(132769,{requireSkill=755})}}),
-q(40556,{coords={
-[627]={{40,35.3}}},isBreadcrumb=1,lvl=10,nextQuests={40547},providers={{"o",246250}},requireSkill=755,sourceQuests={40542,40543,40544}}),
-q(40547,{coords={
-[630]={{56.4,59.6}}},lvl=10,qgs={100521},requireSkill=755,sourceQuests={40556},g={
+q(40556,{coords=6270400003530,isBreadcrumb=1,lvl=10,nextQuests={40547},providers={{"o",246250}},requireSkill=755,sourceQuests={40542,40543,40544}}),
+q(40547,{coords=6300564005960,lvl=10,qgs={100521},requireSkill=755,sourceQuests={40556},g={
 i(132823,{requireSkill=755})}}),
-q(40558,{coords={
-[627]={{40,35.3}}},lvl=45,providers={{"o",246154}},requireSkill=755,sourceQuests={40547},g={
+q(40558,{coords=6270400003530,lvl=45,providers={{"o",246154}},requireSkill=755,sourceQuests={40547},g={
 r(195882,{learnedAt=100,requireSkill=755,skillID=2518}),
 i(132839,{requireSkill=755}),
 i(132841,{requireSkill=755}),
@@ -6814,20 +6005,16 @@ i(132842,{requireSkill=755}),
 i(132838,{requireSkill=755}),
 i(132976,{requireSkill=755,spellID=200454}),
 i(132925,{requireSkill=755})}}),
-q(40559,{coords={
-[627]={{39.8,35}}},lvl=45,maps={751,752,753,754,755,756},qgs={93527},requireSkill=755,sourceQuests={40558},g={
+q(40559,{coords=6270398003500,lvl=45,maps={751,752,753,754,755,756},qgs={93527},requireSkill=755,sourceQuests={40558},g={
 r(195864,{learnedAt=40,requireSkill=755,skillID=2518}),
 i(132859,{requireSkill=755})}}),
-q(40561,{coords={
-[627]={{39.8,35}}},lvl=45,maps={703,704,705},qgs={93527},requireSkill=755,sourceQuests={40558},g={
+q(40561,{coords=6270398003500,lvl=45,maps={703,704,705},qgs={93527},requireSkill=755,sourceQuests={40558},g={
 r(195863,{learnedAt=40,requireSkill=755,skillID=2518}),
 i(132866,{requireSkill=755})}}),
-q(40560,{coords={
-[627]={{39.8,35}}},lvl=45,maps={706,707,708},qgs={93527},requireSkill=755,sourceQuests={40558},g={
+q(40560,{coords=6270398003500,lvl=45,maps={706,707,708},qgs={93527},requireSkill=755,sourceQuests={40558},g={
 r(195862,{learnedAt=40,requireSkill=755,skillID=2518}),
 i(132862,{requireSkill=755})}}),
-q(40562,{coords={
-[627]={{39.8,35}}},lvl=45,qgs={93543},requireSkill=755,sourceQuests={40559,40560,40561},g={
+q(40562,{coords=6270398003500,lvl=45,qgs={93543},requireSkill=755,sourceQuests={40559,40560,40561},g={
 r(195873,{learnedAt=60,requireSkill=755,skillID=2518}),
 r(195866,{learnedAt=60,requireSkill=755,skillID=2518}),
 r(195876,{learnedAt=60,requireSkill=755,skillID=2518}),
@@ -6843,15 +6030,13 @@ r(195870,{learnedAt=60,requireSkill=755,skillID=2518}),
 i(139886,{requireSkill=755}),
 i(139887,{requireSkill=755}),
 i(132867,{requireSkill=755})}}),
-q(48075,{awp=70300,coords={
-[831]={{44.5,73.4}}},lvl=45,qgs={125343},requireSkill=755,sourceQuests={46941},g={
+q(48075,{awp=70300,coords=8310445007340,lvl=45,qgs={125343},requireSkill=755,sourceQuests={46941},g={
 r(247771,{learnedAt=80,requireSkill=755,skillID=2518}),
 r(247772,{learnedAt=80,requireSkill=755,skillID=2518}),
 r(247773,{learnedAt=80,requireSkill=755,skillID=2518}),
 r(247774,{learnedAt=80,requireSkill=755,skillID=2518}),
 i(151876,{requireSkill=755})}}),
-q(48076,{awp=70300,coords={
-[831]={{44.5,73.6}}},lvl=45,qgs={125343},requireSkill=755,sourceQuests={48075},g={
+q(48076,{awp=70300,coords=8310445007360,lvl=45,qgs={125343},requireSkill=755,sourceQuests={48075},g={
 r(247751,{b=1,itemID=151724,lvl=10,requireSkill=755,skillID=2518}),
 r(247756,{b=1,itemID=151727,lvl=10,requireSkill=755,skillID=2518}),
 r(247762,{b=1,itemID=151730,lvl=10,requireSkill=755,skillID=2518}),
@@ -6868,76 +6053,50 @@ x(8,{awp=80001,requireSkill=755,g={
 h(-12,{awp=100107,requireSkill=755,g={
 ach(18773,{providers={{"i",153716}},requireSkill=755})}}),
 h(-45,{awp=80100,requireSkill=755,g={
-q(54479,{coords={
-[1161]={{75.2,9.9}}},lvl=10,qgs={130368},r=2,requireSkill=755,rwp=90001,u=2}),
-q(54480,{coords={
-[1165]={{47.1,37.9}}},lvl=10,qgs={122695},r=1,requireSkill=755,rwp=90001,u=2}),
-q(49570,{awp=80105,coords={
-[1161]={{75,10.2}}},description="This quest chain requires 150 in Kul Tiran Jewelcrafting.",lvl=50,providers={{"o",278570}},r=2,requireSkill=755}),
-q(49585,{awp=80105,coords={
-[1165]={{46.9,38}}},description="This quest chain requires 150 in Zandalari Jewelcrafting.",lvl=50,providers={{"o",278570}},r=1,requireSkill=755}),
-q(49571,{awp=80105,coords={
-[1161]={{73.4,6.3}}},lvl=50,qgs={130399},r=2,requireSkill=755,sourceQuests={49570},g={
+q(54479,{coords=11610752000990,lvl=10,qgs={130368},r=2,requireSkill=755,rwp=90001,u=2}),
+q(54480,{coords=11650471003790,lvl=10,qgs={122695},r=1,requireSkill=755,rwp=90001,u=2}),
+q(49570,{awp=80105,coords=11610750001020,description="This quest chain requires 150 in Kul Tiran Jewelcrafting.",lvl=50,providers={{"o",278570}},r=2,requireSkill=755}),
+q(49585,{awp=80105,coords=11650469003800,description="This quest chain requires 150 in Zandalari Jewelcrafting.",lvl=50,providers={{"o",278570}},r=1,requireSkill=755}),
+q(49571,{awp=80105,coords=11610734000630,lvl=50,qgs={130399},r=2,requireSkill=755,sourceQuests={49570},g={
 i(155678,{requireSkill=755}),
 i(155587,{requireSkill=755}),
 i(155588,{requireSkill=755}),
 i(155589,{requireSkill=755})}}),
-q(49586,{awp=80105,coords={
-[1165]={{42.3,39.7}}},lvl=50,qgs={130901},r=1,requireSkill=755,sourceQuests={49585},g={
+q(49586,{awp=80105,coords=11650423003970,lvl=50,qgs={130901},r=1,requireSkill=755,sourceQuests={49585},g={
 i(155678,{requireSkill=755}),
 i(155587,{requireSkill=755}),
 i(155588,{requireSkill=755}),
 i(155589,{requireSkill=755})}}),
-q(49574,{awp=80105,coords={
-[1161]={{75.2,9.9}}},lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={49571}}),
-q(49589,{awp=80105,coords={
-[1165]={{47.1,37.9}}},lvl=50,qgs={122695},r=1,requireSkill=755,sourceQuests={49586}}),
-q(49577,{awp=80105,coords={
-[942]={{60.7,58.5}}},lvl=50,modelScale=2,qgs={150898},r=2,requireSkill=755,sourceQuests={49574},g={
+q(49574,{awp=80105,coords=11610752000990,lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={49571}}),
+q(49589,{awp=80105,coords=11650471003790,lvl=50,qgs={122695},r=1,requireSkill=755,sourceQuests={49586}}),
+q(49577,{awp=80105,coords=9420607005850,lvl=50,modelScale=2,qgs={150898},r=2,requireSkill=755,sourceQuests={49574},g={
 i(155590,{requireSkill=755})}}),
-q(49583,{awp=80105,coords={
-[863]={{61.4,37.2}}},lvl=50,modelScale=2,qgs={150897},r=1,requireSkill=755,sourceQuests={49589}}),
-q(55585,{awp=80105,coords={
-[942]={{60.7,58.5}}},lvl=50,modelScale=2,qgs={152489},r=2,requireSkill=755,sourceQuests={49577}}),
-q(55592,{awp=80105,coords={
-[863]={{61.4,37.2}}},lvl=50,modelScale=2,qgs={152490},r=1,requireSkill=755,sourceQuests={49583}}),
-q(49572,{awp=80105,coords={
-[1161]={{75.2,9.9}}},lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={55585}}),
-q(49587,{awp=80105,coords={
-[1165]={{47.1,37.9}}},lvl=50,qgs={122695},r=1,requireSkill=755,sourceQuests={55592}}),
-q(49575,{awp=80105,coords={
-[895]={{46.4,23.5}}},lvl=50,maps={974,975,976,977,978,979,980},modelScale=2,qgs={150893},r=2,requireSkill=755,sourceQuests={49572},g={
+q(49583,{awp=80105,coords=8630614003720,lvl=50,modelScale=2,qgs={150897},r=1,requireSkill=755,sourceQuests={49589}}),
+q(55585,{awp=80105,coords=9420607005850,lvl=50,modelScale=2,qgs={152489},r=2,requireSkill=755,sourceQuests={49577}}),
+q(55592,{awp=80105,coords=8630614003720,lvl=50,modelScale=2,qgs={152490},r=1,requireSkill=755,sourceQuests={49583}}),
+q(49572,{awp=80105,coords=11610752000990,lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={55585}}),
+q(49587,{awp=80105,coords=11650471003790,lvl=50,qgs={122695},r=1,requireSkill=755,sourceQuests={55592}}),
+q(49575,{awp=80105,coords=8950464002350,lvl=50,maps={974,975,976,977,978,979,980},modelScale=2,qgs={150893},r=2,requireSkill=755,sourceQuests={49572},g={
 i(155648,{requireSkill=755})}}),
-q(49582,{awp=80105,coords={
-[862]={{43.2,64.3}}},lvl=50,maps={934,935},modelScale=2,qgs={150894},r=1,requireSkill=755,sourceQuests={49587},g={
+q(49582,{awp=80105,coords=8620432006430,lvl=50,maps={934,935},modelScale=2,qgs={150894},r=1,requireSkill=755,sourceQuests={49587},g={
 i(155666,{requireSkill=755})}}),
-q(55590,{awp=80105,coords={
-[895]={{46.4,23.5}}},lvl=50,modelScale=2,qgs={152495},r=2,requireSkill=755,sourceQuests={49575}}),
-q(55596,{awp=80105,coords={
-[862]={{43.2,64.3}}},lvl=50,modelScale=2,qgs={152496},r=1,requireSkill=755,sourceQuests={49582}}),
-q(49573,{awp=80105,coords={
-[1161]={{75.2,9.9}}},lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={55585}}),
-q(49588,{awp=80105,coords={
-[1165]={{47.1,37.9}}},lvl=50,qgs={122695},r=1,requireSkill=755,sourceQuests={55592}}),
-q(49576,{awp=80105,coords={
-[896]={{34.1,35.5}}},lvl=50,modelScale=2,qgs={150896},r=2,requireSkill=755,sourceQuests={49573},g={
+q(55590,{awp=80105,coords=8950464002350,lvl=50,modelScale=2,qgs={152495},r=2,requireSkill=755,sourceQuests={49575}}),
+q(55596,{awp=80105,coords=8620432006430,lvl=50,modelScale=2,qgs={152496},r=1,requireSkill=755,sourceQuests={49582}}),
+q(49573,{awp=80105,coords=11610752000990,lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={55585}}),
+q(49588,{awp=80105,coords=11650471003790,lvl=50,qgs={122695},r=1,requireSkill=755,sourceQuests={55592}}),
+q(49576,{awp=80105,coords=8960341003550,lvl=50,modelScale=2,qgs={150896},r=2,requireSkill=755,sourceQuests={49573},g={
 i(155661,{requireSkill=755}),
 i(155830,{b=1,requireSkill=755,spellID=395772})}}),
-q(49581,{awp=80105,coords={
-[864]={{44.2,38}}},lvl=50,modelScale=2,qgs={150895},r=1,requireSkill=755,sourceQuests={49588},g={
+q(49581,{awp=80105,coords=8640442003800,lvl=50,modelScale=2,qgs={150895},r=1,requireSkill=755,sourceQuests={49588},g={
 i(155664,{requireSkill=755}),
 i(155665,{requireSkill=755,spellID=258630})}}),
-q(55586,{awp=80105,coords={
-[896]={{34.1,35.5}}},lvl=50,modelScale=2,qgs={152497},r=2,requireSkill=755,sourceQuests={49576}}),
-q(55594,{awp=80105,coords={
-[864]={{44.2,38}}},lvl=50,modelScale=2,qgs={152493},r=1,requireSkill=755,sourceQuests={49581}}),
-q(49584,{awp=80105,coords={
-[1161]={{75.2,9.9}}},lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={55586,55590},g={
+q(55586,{awp=80105,coords=8960341003550,lvl=50,modelScale=2,qgs={152497},r=2,requireSkill=755,sourceQuests={49576}}),
+q(55594,{awp=80105,coords=8640442003800,lvl=50,modelScale=2,qgs={152493},r=1,requireSkill=755,sourceQuests={49581}}),
+q(49584,{awp=80105,coords=11610752000990,lvl=50,qgs={130368},r=2,requireSkill=755,sourceQuests={55586,55590},g={
 r(256703,{learnedAt=150,requireSkill=755,skillID=2517}),
 i(155668,{requireSkill=755}),
 i(155669,{requireSkill=755})}}),
-q(49599,{awp=80105,coords={
-[1165]={{47.1,37.9}}},lvl=10,qgs={122695},r=1,requireSkill=755,sourceQuests={55594,55596},g={
+q(49599,{awp=80105,coords=11650471003790,lvl=10,qgs={122695},r=1,requireSkill=755,sourceQuests={55594,55596},g={
 r(256703,{learnedAt=150,requireSkill=755,skillID=2517}),
 i(155668,{requireSkill=755}),
 i(155669,{requireSkill=755})}})}})}}),
@@ -6965,63 +6124,44 @@ pn(28722,{cost={{"c",2029,1}},requireSkill=755})}}),
 h(-12,{awp=100107,requireSkill=755,g={
 ach(18941,{requireSkill=755})}}),
 h(-45,{requireSkill=755,g={
-q(70365,{coords={
-[2022]={{25.4,54.2}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",lc={1,"spellID",366250,"questID",72247},lvl=10,qgs={192121},requireSkill=755}),
-q(72247,{coords={
-[2022]={{76.2,33.6}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",lc={1,"spellID",366250,"questID",70365},lvl=10,qgs={198398},requireSkill=755}),
-q(70032,{coords={
-[2022]={{25.4,54.2}},
-[2023]={{65.3,25.3}}},cost={{"i",193037,1}},lvl=10,qgs={190103,192121},requireSkill=755}),
-q(70255,{coords={
-[2024]={{46.2,40.8}}},qgs={194841},requireSkill=755}),
-q(70189,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=755,sourceQuests={69979},g={
+q(70365,{coords=20220254005420,description="This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",lc={1,"spellID",366250,"questID",72247},lvl=10,qgs={192121},requireSkill=755}),
+q(72247,{coords=20220762003360,description="This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",lc={1,"spellID",366250,"questID",70365},lvl=10,qgs={198398},requireSkill=755}),
+q(70032,{coords={20220254005420,20230653002530},cost={{"i",193037,1}},lvl=10,qgs={190103,192121},requireSkill=755}),
+q(70255,{coords=20240462004080,qgs={194841},requireSkill=755}),
+q(70189,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=755,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(66950,{coords={
-[2112]={{36.8,62.4}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=755,g={
+q(66950,{coords=21120368006240,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=755,g={
 i(194449,{requireSkill=755}),
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(72428,{coords={
-[2112]={{36.8,62.8}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=755,g={
+q(72428,{coords=21120368006280,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=755,g={
 i(201829,{requireSkill=755}),
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(70593,{coords={
-[2112]={{35.6,58.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=755,g={
+q(70593,{coords=21120356005880,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=755,g={
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(66516,{coords={
-[2112]={{36.8,62.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=755,g={
+q(66516,{coords=21120368006280,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=755,g={
 i(192125,{requireSkill=755}),
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(66949,{coords={
-[2112]={{36.8,62.4}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=755,g={
+q(66949,{coords=21120368006240,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=755,g={
 i(194443,{requireSkill=755}),
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(70565,{coords={
-[2112]={{40.6,61.2}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
+q(70565,{coords=21120406006120,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(70564,{coords={
-[2112]={{40.6,61.2}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
+q(70564,{coords=21120406006120,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(70563,{coords={
-[2112]={{40.6,61.2}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
+q(70563,{coords=21120406006120,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(70562,{coords={
-[2112]={{40.6,61.2}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
+q(70562,{coords=21120406006120,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={190094},requireSkill=755,g={
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(75362,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=755,g={
+q(75362,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=755,g={
 i(204794,{requireSkill=755}),
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(75602,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=755,g={
+q(75602,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=755,g={
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(77892,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=755,g={
+q(77892,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=755,g={
 o(408070,{requireSkill=755,g={
 i(208927,{requireSkill=755})}}),
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}}),
-q(77912,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=755,g={
+q(77912,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=755,g={
 i(208928,{requireSkill=755}),
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=755,g={
@@ -7055,51 +6195,36 @@ r(394621,{cost={{"c",2029,1}},learnedAt=100,requireSkill=755,skillID=2829}),
 r(374448,{cost={{"c",2029,1}},learnedAt=70,requireSkill=755,skillID=2829}),
 r(374458,{cost={{"c",2029,1}},learnedAt=70,requireSkill=755,skillID=2829})}}),
 h(-56,{requireSkill=755,g={
-o(401299,{awp=100100,coords={
-[2133]={{54.4,32.5}}},questID=75654,requireSkill=755,g={
+o(401299,{awp=100100,coords=21330544003250,questID=75654,requireSkill=755,g={
 i(205219,{b=1,requireSkill=755,spellID=393135})}}),
-o(380591,{coords={
-[2022]={{50.4,45.1}}},questID=70292,requireSkill=755,g={
+o(380591,{coords=20220504004510,questID=70292,requireSkill=755,g={
 i(198687,{b=1,requireSkill=755,spellID=384373})}}),
-o(410484,{awp=100200,coords={
-[2200]={{58.9,53.8}}},questID=78285,requireSkill=755,g={
+o(410484,{awp=100200,coords=22000589005380,questID=78285,requireSkill=755,g={
 i(210202,{b=1,requireSkill=755,spellID=393135})}}),
-o(380569,{coords={
-[2024]={{45.01,61.3}}},questID=70277,requireSkill=755,g={
+o(380569,{coords=20240450106130,questID=70277,requireSkill=755,g={
 i(198664,{b=1,requireSkill=755,spellID=384373})}}),
-o(380585,{coords={
-[2025]={{59.8,65.2}}},questID=70285,requireSkill=755,g={
+o(380585,{coords=20250598006520,questID=70285,requireSkill=755,g={
 i(198682,{b=1,requireSkill=755,spellID=384373})}}),
-o(380548,{coords={
-[2023]={{61.8,13}}},questID=70263,requireSkill=755,g={
+o(380548,{coords=20230618001300,questID=70263,requireSkill=755,g={
 i(198657,{b=1,requireSkill=755}),
 i(198660,{b=1,requireSkill=755,spellID=384373})}}),
-o(401292,{awp=100100,coords={
-[2133]={{34.5,45.5}}},questID=75653,requireSkill=755,g={
+o(401292,{awp=100100,coords=21330345004550,questID=75653,requireSkill=755,g={
 i(205216,{b=1,requireSkill=755,spellID=393135})}}),
-o(380556,{coords={
-[2024]={{44.6,61.2}}},description="Click the key next to the chest, then click the three crystals in the same lake. Return to the chest to collect the treasure.",questID=70271,requireSkill=755,g={
+o(380556,{coords=20240446006120,description="Click the key next to the chest, then click the three crystals in the same lake. Return to the chest to collect the treasure.",questID=70271,requireSkill=755,g={
 i(201016,{b=1,requireSkill=755,spellID=384373})}}),
-o(380822,{coords={
-[2022]={{33.9,63.7}}},description="Click the three crystals on the nearby small islands (quickly), then return to collect the treasure.",questID=70273,requireSkill=755,g={
+o(380822,{coords=20220339006370,description="Click the three crystals on the nearby small islands (quickly), then return to collect the treasure.",questID=70273,requireSkill=755,g={
 i(201017,{b=1,requireSkill=755,spellID=384373})}}),
-o(384318,{coords={
-[2025]={{58.5,36.7}}},questID=72356,requireSkill=755,g={
+o(384318,{coords=20250585003670,questID=72356,requireSkill=755,g={
 r(374525,{b=1,itemID=194654,requireSkill=755,skillID=2829})}}),
-o(380577,{coords={
-[2023]={{25.2,34.8}}},questID=70282,requireSkill=755,g={
+o(380577,{coords=20230252003480,questID=70282,requireSkill=755,g={
 i(198670,{b=1,requireSkill=755,spellID=384373})}}),
-o(380545,{coords={
-[2025]={{56.9,43.6}}},questID=70261,requireSkill=755,g={
+o(380545,{coords=20250569004360,questID=70261,requireSkill=755,g={
 i(198656,{b=1,requireSkill=755,spellID=384373})}}),
-o(410475,{awp=100200,coords={
-[2200]={{33.2,46.5}}},questID=78282,requireSkill=755,g={
+o(410475,{awp=100200,coords=22000332004650,questID=78282,requireSkill=755,g={
 i(210200,{b=1,requireSkill=755,spellID=393135})}}),
-o(401241,{awp=100100,coords={
-[2133]={{40.4,80.7}}},questID=75652,requireSkill=755,g={
+o(401241,{awp=100100,coords=21330404008070,questID=75652,requireSkill=755,g={
 i(205214,{b=1,requireSkill=755,spellID=393135})}}),
-o(410479,{awp=100200,coords={
-[2200]={{43.4,33.3}}},questID=78283,requireSkill=755,g={
+o(410479,{awp=100200,coords=22000434003330,questID=78283,requireSkill=755,g={
 i(210201,{b=1,requireSkill=755,spellID=393135})}})}}),
 h(-246,{requireSkill=755,g={
 i(198612,{b=1,isWeekly=1,requireSkill=755,spellID=384427,g={
@@ -7110,12 +6235,9 @@ q(66388,{isWeekly=1,qss={193909},requireSkill=755,g={
 cu(2029,{requireSkill=755})}}),
 q(66389,{isWeekly=1,qss={193907},requireSkill=755,g={
 cu(2029,{requireSkill=755})}}),
-q(70521,{coords={
-[2025]={{45.8,58.2},{46.8,59.6}}},crs={195060,195062,195063,195215},description="Drops from any Well Dressed Humanoids & Dragonkins.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198974},requireSkill=755,g={
+q(70521,{coords={20250458005820,20250468005960},crs={195060,195062,195063,195215},description="Drops from any Well Dressed Humanoids & Dragonkins.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198974},requireSkill=755,g={
 cu(2029,{requireSkill=755})}}),
-q(70520,{coords={
-[2022]={{47.8,35.6},{50.6,33.2},{53.6,31}},
-[2025]={{48.8,60.6},{50.6,57.6}}},crs={194212,194517},description="Drops from any Earth Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198973},requireSkill=755,g={
+q(70520,{coords={20220478003560,20220506003320,20220536003100,20250488006060,20250506005760},crs={194212,194517},description="Drops from any Earth Elemental.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198973},requireSkill=755,g={
 cu(2029,{requireSkill=755})}})}})}}),
 x(11,{awp=110002,requireSkill=755,g={
 h(-746,{requireSkill=755,g={
@@ -7149,8 +6271,7 @@ pn(98610,{cost={{"c",2791,1}},requireSkill=755}),
 pn(98606,{cost={{"c",2791,1}},requireSkill=755}),
 pn(98602,{cost={{"c",2791,1}},requireSkill=755})}}),
 h(-45,{requireSkill=755,g={
-q(84130,{coords={
-[2339]={{59.2,55.2}}},isWeekly=1,lvl=68,qgs={228177},requireSkill=755,sourceQuests={84279},g={
+q(84130,{coords=23390592005520,isWeekly=1,lvl=68,qgs={228177},requireSkill=755,sourceQuests={84279},g={
 i(228777,{b=1,isWeekly=1,requireSkill=755,spellID=463203})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=755,g={
 r(435338,{cost={{"c",2791,1}},learnedAt=90,requireSkill=755,skillID=2879}),
@@ -7174,29 +6295,21 @@ r(434544,{cost={{"c",2791,1}},learnedAt=70,requireSkill=755,skillID=2879}),
 r(434548,{cost={{"c",2791,1}},learnedAt=70,requireSkill=755,skillID=2879}),
 r(434552,{cost={{"c",2791,1}},learnedAt=70,requireSkill=755,skillID=2879})}}),
 h(-56,{requireSkill=755,g={
-o(455973,{coords={
-[2215]={{47.3,60.6}}},questID=83894,requireSkill=755,g={
+o(455973,{coords=22150473006060,questID=83894,requireSkill=755,g={
 i(226320,{b=1,requireSkill=755,spellID=458729})}}),
-o(455975,{coords={
-[2214]={{44.3,35.2}}},questID=83892,requireSkill=755,g={
+o(455975,{coords=22140443003520,questID=83892,requireSkill=755,g={
 i(226318,{b=1,requireSkill=755,spellID=458729})}}),
-o(455976,{coords={
-[2339]={{34.9,52.3}}},questID=83891,requireSkill=755,g={
+o(455976,{coords=23390349005230,questID=83891,requireSkill=755,g={
 i(226317,{b=1,requireSkill=755,spellID=458729})}}),
-o(455977,{coords={
-[2248]={{63.5,66.8}}},questID=83890,requireSkill=755,g={
+o(455977,{coords=22480635006680,questID=83890,requireSkill=755,g={
 i(226316,{b=1,requireSkill=755,spellID=458729})}}),
-o(455974,{coords={
-[2214]={{52.8,54.6}}},questID=83893,requireSkill=755,g={
+o(455974,{coords=22140528005460,questID=83893,requireSkill=755,g={
 i(226319,{b=1,requireSkill=755,spellID=458729})}}),
-o(455972,{coords={
-[2215]={{44.7,50.9}}},questID=83895,requireSkill=755,g={
+o(455972,{coords=22150447005090,questID=83895,requireSkill=755,g={
 i(226321,{b=1,requireSkill=755,spellID=458729})}}),
-o(455970,{coords={
-[2255]={{56.1,58.6}}},questID=83897,requireSkill=755,g={
+o(455970,{coords=22550561005860,questID=83897,requireSkill=755,g={
 i(226323,{b=1,requireSkill=755,spellID=458729})}}),
-o(455971,{coords={
-[2213]={{47.7,19.4}}},questID=83896,requireSkill=755,g={
+o(455971,{coords=22130477001940,questID=83896,requireSkill=755,g={
 i(226322,{b=1,requireSkill=755,spellID=458729})}})}}),
 h(-246,{requireSkill=755,g={
 i(228777,{b=1,isWeekly=1,requireSkill=755,spellID=463203,g={
@@ -7253,8 +6366,7 @@ pn(106888,{cost={{"c",3156,1}},requireSkill=755}),
 pn(106884,{cost={{"c",3156,1}},requireSkill=755}),
 pn(106897,{cost={{"c",3156,1}},requireSkill=755})}}),
 h(-45,{requireSkill=755,g={
-q(93694,{coords={
-[2393]={{45,55.2},{48.2,55.1}}},isWeekly=1,lvl=78,qgs={243283,243345},requireSkill=755,sourceQuests={93729},g={
+q(93694,{coords={23930450005520,23930482005510},isWeekly=1,lvl=78,qgs={243283,243345},requireSkill=755,sourceQuests={93729},g={
 i(263458,{b=1,isWeekly=1,requireSkill=755,spellID=1270536})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=755,g={
 r(1230482,{cost={{"c",3156,1}},learnedAt=60,requireSkill=755,skillID=2914}),
@@ -7276,29 +6388,21 @@ r(1230485,{cost={{"c",3156,1}},learnedAt=100,requireSkill=755,skillID=2914}),
 r(1230484,{cost={{"c",3156,1}},learnedAt=60,requireSkill=755,skillID=2914}),
 r(1230483,{cost={{"c",3156,1}},learnedAt=60,requireSkill=755,skillID=2914})}}),
 h(-56,{requireSkill=755,g={
-o(525927,{coords={
-[2393]={{28.6,46.5}}},questID=89124,requireSkill=755,g={
+o(525927,{coords=23930286004650,questID=89124,requireSkill=755,g={
 i(238582,{b=1,requireSkill=755,spellID=1225660})}}),
-o(525923,{coords={
-[2444]={{54.2,51.2}}},questID=89128,requireSkill=755,g={
+o(525923,{coords=24440542005120,questID=89128,requireSkill=755,g={
 i(238586,{b=1,requireSkill=755,spellID=1225660})}}),
-o(525926,{coords={
-[2395]={{56.6,40.9}}},questID=89125,requireSkill=755,g={
+o(525926,{coords=23950566004090,questID=89125,requireSkill=755,g={
 i(238583,{b=1,requireSkill=755,spellID=1225660})}}),
-o(525925,{coords={
-[2444]={{62.7,53.4}}},questID=89126,requireSkill=755,g={
+o(525925,{coords=24440627005340,questID=89126,requireSkill=755,g={
 i(238584,{b=1,requireSkill=755,spellID=1225660})}}),
-o(525922,{coords={
-[2395]={{39.6,38.9}}},questID=89129,requireSkill=755,g={
+o(525922,{coords=23950396003890,questID=89129,requireSkill=755,g={
 i(238587,{b=1,requireSkill=755,spellID=1225660})}}),
-o(525929,{coords={
-[2393]={{50.6,56.6}}},questID=89122,requireSkill=755,g={
+o(525929,{coords=23930506005660,questID=89122,requireSkill=755,g={
 i(238580,{b=1,requireSkill=755,spellID=1225660})}}),
-o(525928,{coords={
-[2444]={{30.5,69.1}}},questID=89123,requireSkill=755,g={
+o(525928,{coords=24440305006910,questID=89123,requireSkill=755,g={
 i(238581,{b=1,requireSkill=755,spellID=1225660})}}),
-o(525924,{coords={
-[2393]={{55.4,48}}},questID=89127,requireSkill=755,g={
+o(525924,{coords=23930554004800,questID=89127,requireSkill=755,g={
 i(238585,{b=1,requireSkill=755,spellID=1225660})}})}}),
 h(-246,{requireSkill=755,g={
 i(263458,{b=1,isWeekly=1,requireSkill=755,spellID=1270536,g={
@@ -7347,18 +6451,12 @@ ach(18899,{awp=100107,requireSkill=165,g={
 crit(61658,{achID=18899,id=1,providers={{"i",18258}},requireSkill=165}),
 crit(61659,{achID=18899,id=2,providers={{"i",18258}},requireSkill=165})}})}}),
 h(-45,{requireSkill=165,rwp=40003,u=2,g={
-q(5141,{altQuests={5143,5144},coords={
-[76]={{37.4,65.4}}},cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,qgs={7866},r=2,requireSkill=165,u=2}),
-q(5145,{altQuests={5146,5148},coords={
-[15]={{62.6,57.4}}},cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,qgs={7867},r=1,requireSkill=165,u=2}),
-q(5144,{altQuests={5141,5143},coords={
-[32]={{63.6,76}}},cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,qgs={7868},r=2,requireSkill=165,u=2}),
-q(5146,{altQuests={5145,5148},coords={
-[14]={{28.2,45}}},cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,qgs={7869},r=1,requireSkill=165,u=2}),
-q(5143,{altQuests={5141,5144},coords={
-[69]={{89.4,46.5}}},cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,qgs={7870},r=2,requireSkill=165,sourceQuests={2853},u=2}),
-q(5148,{altQuests={5145,5146},coords={
-[224]={{36.6,34.2}}},cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,qgs={7871},r=1,requireSkill=165,sourceQuests={2860},u=2})}})}}),
+q(5141,{altQuests={5143,5144},coords=760374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,qgs={7866},r=2,requireSkill=165,u=2}),
+q(5145,{altQuests={5146,5148},coords=150626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,qgs={7867},r=1,requireSkill=165,u=2}),
+q(5144,{altQuests={5141,5143},coords=320636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,qgs={7868},r=2,requireSkill=165,u=2}),
+q(5146,{altQuests={5145,5148},coords=140282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,qgs={7869},r=1,requireSkill=165,u=2}),
+q(5143,{altQuests={5141,5144},coords=690894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,qgs={7870},r=2,requireSkill=165,sourceQuests={2853},u=2}),
+q(5148,{altQuests={5145,5146},coords=2240366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,qgs={7871},r=1,requireSkill=165,sourceQuests={2860},u=2})}})}}),
 x(2,{awp=20003,requireSkill=165,g={
 h(-12,{awp=100107,requireSkill=165,g={
 ach(18894,{requireSkill=165,g={
@@ -7372,8 +6470,7 @@ q(36176,{description="This item can drop from any Draenor mob.",lvl=10,maps={525
 q(36505,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qss={116173},r=1,requireSkill=165})}})}}),
 x(7,{awp=70003,requireSkill=165,g={
 h(-45,{requireSkill=165,g={
-q(39958,{coords={
-[627]={{35.4,29.6}}},cost={{"i",124115,5},{"i",124113,20}},lvl=10,qgs={93523},requireSkill=165,g={
+q(39958,{coords=6270354002960,cost={{"i",124115,5},{"i",124113,20}},lvl=10,qgs={93523},requireSkill=165,g={
 r(195119,{collectible=false,requireSkill=165,rwp=80001,u=2}),
 r(264590,{awp=80001,requireSkill=165}),
 r(330211,{awp=90001,requireSkill=165,skillID=2526}),
@@ -7381,8 +6478,7 @@ r(330212,{awp=90001,requireSkill=165,skillID=2526}),
 r(330213,{awp=90001,requireSkill=165,skillID=2526}),
 r(330214,{awp=90001,requireSkill=165,skillID=2526}),
 r(330215,{awp=90001,requireSkill=165,skillID=2526})}}),
-q(40183,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={39958},g={
+q(40183,{coords=6270354002960,lvl=10,qgs={93523},requireSkill=165,sourceQuests={39958},g={
 r(194739,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(194699,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(196428,{requireSkill=165,u=5}),
@@ -7397,12 +6493,9 @@ i(130869,{requireSkill=165}),
 i(130872,{requireSkill=165}),
 i(130875,{requireSkill=165}),
 i(130870,{requireSkill=165})}}),
-q(40196,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40183}}),
-q(40197,{coords={
-[627]={{35.4,29.6}}},cost={{"i",124113,100}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40196}}),
-q(41889,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40197},g={
+q(40196,{coords=6270354002960,lvl=10,qgs={93523},requireSkill=165,sourceQuests={40183}}),
+q(40197,{coords=6270354002960,cost={{"i",124113,100}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40196}}),
+q(41889,{coords=6270354002960,lvl=10,qgs={93523},requireSkill=165,sourceQuests={40197},g={
 r(196648,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(196469,{requireSkill=165,u=5}),
 r(196467,{requireSkill=165,u=5}),
@@ -7416,12 +6509,9 @@ i(130894,{requireSkill=165}),
 i(130895,{requireSkill=165}),
 i(130875,{requireSkill=165}),
 i(136539,{requireSkill=165})}}),
-q(40200,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},r=2,requireSkill=165,sourceQuests={41889}}),
-q(40241,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},r=1,requireSkill=165,sourceQuests={41889}}),
-q(40201,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40200,40241},g={
+q(40200,{coords=6270354002960,lvl=10,qgs={93523},r=2,requireSkill=165,sourceQuests={41889}}),
+q(40241,{coords=6270354002960,lvl=10,qgs={93523},r=1,requireSkill=165,sourceQuests={41889}}),
+q(40201,{coords=6270354002960,lvl=10,qgs={93523},requireSkill=165,sourceQuests={40200,40241},g={
 r(194776,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(196375,{requireSkill=165,u=5}),
 r(196442,{requireSkill=165,u=5}),
@@ -7433,30 +6523,23 @@ i(130090,{requireSkill=165}),
 i(130872,{requireSkill=165}),
 i(130875,{requireSkill=165}),
 i(130870,{requireSkill=165})}}),
-q(40180,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40183}}),
-q(40177,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40183}}),
-q(40179,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93522},requireSkill=165,sourceQuests={40177},g={
+q(40180,{coords=6270354002960,lvl=10,qgs={93523},requireSkill=165,sourceQuests={40183}}),
+q(40177,{coords=6270354002960,lvl=10,qgs={93523},requireSkill=165,sourceQuests={40183}}),
+q(40179,{coords=6270354002960,lvl=10,qgs={93522},requireSkill=165,sourceQuests={40177},g={
 r(194696,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(194698,{learnedAt=20,requireSkill=165,skillID=2526}),
 i(129972,{requireSkill=165})}}),
-q(40178,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93522},requireSkill=165,sourceQuests={40177},g={
+q(40178,{coords=6270354002960,lvl=10,qgs={93522},requireSkill=165,sourceQuests={40177},g={
 r(194702,{learnedAt=20,requireSkill=165,skillID=2526}),
 i(129971,{requireSkill=165})}}),
-q(40181,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={98931},requireSkill=165,sourceQuests={40180},g={
+q(40181,{coords=6270354002960,lvl=10,qgs={98931},requireSkill=165,sourceQuests={40180},g={
 r(194736,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(194738,{learnedAt=20,requireSkill=165,skillID=2526}),
 i(129973,{requireSkill=165})}}),
-q(40182,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={98931},requireSkill=165,sourceQuests={40180},g={
+q(40182,{coords=6270354002960,lvl=10,qgs={98931},requireSkill=165,sourceQuests={40180},g={
 r(194742,{learnedAt=20,requireSkill=165,skillID=2526}),
 i(129974,{requireSkill=165})}}),
-q(40176,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93523},requireSkill=165,sourceQuests={40179,40181,40182},g={
+q(40176,{coords=6270354002960,lvl=10,qgs={93523},requireSkill=165,sourceQuests={40179,40181,40182},g={
 r(194741,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(194701,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(196375,{requireSkill=165,u=5}),
@@ -7469,105 +6552,74 @@ i(130873,{requireSkill=165}),
 i(130872,{requireSkill=165}),
 i(129964,{requireSkill=165}),
 i(130870,{requireSkill=165})}}),
-q(40187,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={98931},requireSkill=165,sourceQuests={40176}}),
-q(40184,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93522},requireSkill=165,sourceQuests={40176}}),
-q(40186,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40184},g={
+q(40187,{coords=6270354002960,lvl=10,qgs={98931},requireSkill=165,sourceQuests={40176}}),
+q(40184,{coords=6270354002960,lvl=10,qgs={93522},requireSkill=165,sourceQuests={40176}}),
+q(40186,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40184},g={
 r(194695,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(194700,{learnedAt=20,requireSkill=165,skillID=2526})}}),
-q(40185,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40184},g={
-o(245199,{coords={
-[650]={{36.6,56.8},{43.4,23.1},{44.3,18.4},{44.3,21.6},{44.4,22.6},{44.4,23.7},{44.5,22.7},{44.7,21.7},{45,23.6},{45.5,20.3},{45.6,22.7},{45.7,21.8}}},requireSkill=165,g={
+q(40185,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40184},g={
+o(245199,{coords={6500366005680,6500434002310,6500443001840,6500443002160,6500444002260,6500444002370,6500445002270,6500447002170,6500450002360,6500455002030,6500456002270,6500457002180},requireSkill=165,g={
 i(129976,{requireSkill=165})}}),
 r(194697,{learnedAt=20,requireSkill=165,skillID=2526})}}),
-q(40190,{coords={
-[627]={{35.4,29.6}}},isBreadcrumb=1,lvl=10,nextQuests={40191},qgs={93522},requireSkill=165,sourceQuests={40185,40186}}),
-q(40191,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40190},g={
+q(40190,{coords=6270354002960,isBreadcrumb=1,lvl=10,nextQuests={40191},qgs={93522},requireSkill=165,sourceQuests={40185,40186}}),
+q(40191,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40190},g={
 r(194710,{learnedAt=40,requireSkill=165,skillID=2526})}}),
-q(40192,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40191},g={
+q(40192,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40191},g={
 r(194704,{learnedAt=40,requireSkill=165,skillID=2526}),
 r(194703,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(130070,{requireSkill=165})}}),
-q(40188,{coords={
-[630]={{47.4,44.2}}},lvl=10,qgs={98964},requireSkill=165,sourceQuests={40187},g={
+q(40188,{coords=6300474004420,lvl=10,qgs={98964},requireSkill=165,sourceQuests={40187},g={
 r(194735,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(194740,{learnedAt=20,requireSkill=165,skillID=2526})}}),
-q(40189,{coords={
-[630]={{47.4,44.2}}},lvl=10,qgs={98964},requireSkill=165,sourceQuests={40187},g={
+q(40189,{coords=6300474004420,lvl=10,qgs={98964},requireSkill=165,sourceQuests={40187},g={
 r(194737,{learnedAt=20,requireSkill=165,skillID=2526}),
 i(129980,{requireSkill=165})}}),
-q(40193,{coords={
-[627]={{34.6,28.6}}},isBreadcrumb=1,lvl=10,nextQuests={40194},qgs={98931},requireSkill=165,sourceQuests={40189}}),
-q(40194,{coords={
-[630]={{47.4,44.2}}},lvl=10,qgs={98964},requireSkill=165,sourceQuests={40193},g={
+q(40193,{coords=6270346002860,isBreadcrumb=1,lvl=10,nextQuests={40194},qgs={98931},requireSkill=165,sourceQuests={40189}}),
+q(40194,{coords=6300474004420,lvl=10,qgs={98964},requireSkill=165,sourceQuests={40193},g={
 o(245221,{requireSkill=165,g={
 i(130072,{requireSkill=165})}}),
 r(194743,{learnedAt=40,requireSkill=165,skillID=2526}),
 r(194744,{learnedAt=40,requireSkill=165,skillID=2526})}}),
-q(40195,{coords={
-[630]={{47.4,44.2}}},lvl=10,qgs={98964},requireSkill=165,sourceQuests={40194},g={
+q(40195,{coords=6300474004420,lvl=10,qgs={98964},requireSkill=165,sourceQuests={40194},g={
 i(130263,{b=4,requireSkill=165})}}),
-q(40327,{coords={
-[630]={{51.6,58}},
-[632]={{82.3,84.7}}},lvl=10,qgs={99689},requireSkill=165,sourceQuests={40195},g={
+q(40327,{coords={6300516005800,6320823008470},lvl=10,qgs={99689},requireSkill=165,sourceQuests={40195},g={
 r(194750,{learnedAt=40,requireSkill=165,skillID=2526})}}),
-q(40198,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93522},requireSkill=165,sourceQuests={40192,40327},g={
+q(40198,{coords=6270354002960,lvl=10,qgs={93522},requireSkill=165,sourceQuests={40192,40327},g={
 r(194709,{learnedAt=40,requireSkill=165,skillID=2526}),
 r(194705,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(130077,{requireSkill=165}),
 i(130078,{requireSkill=165,spellID=195093})}}),
-q(40199,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={98931},requireSkill=165,sourceQuests={40198},g={
+q(40199,{coords=6270354002960,lvl=10,qgs={98931},requireSkill=165,sourceQuests={40198},g={
 r(194745,{learnedAt=40,requireSkill=165,skillID=2526}),
 r(194749,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(132172,{b=1,f=55,requireSkill=165,spellID=197257}),
 i(130081,{requireSkill=165})}}),
-q(40202,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={93522},requireSkill=165,sourceQuests={40199}}),
-q(40204,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40202},g={
+q(40202,{coords=6270354002960,lvl=10,qgs={93522},requireSkill=165,sourceQuests={40199}}),
+q(40204,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40202},g={
 r(194708,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(130100,{requireSkill=165})}}),
-q(40205,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40202},g={
+q(40205,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40202},g={
 r(194706,{learnedAt=40,requireSkill=165,skillID=2526})}}),
-q(40203,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40202},g={
+q(40203,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40202},g={
 r(194707,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(130098,{requireSkill=165})}}),
-q(40415,{coords={
-[750]={{36.8,78.2}}},lvl=10,qgs={98948},requireSkill=165,sourceQuests={40203,40204,40205}}),
-q(40206,{coords={
-[627]={{35.4,29.6}}},lvl=10,qgs={98931},requireSkill=165,sourceQuests={40199}}),
-q(40208,{coords={
-[630]={{47.4,44.2}}},lvl=10,maps={713},qgs={98964},requireSkill=165,sourceQuests={40206},g={
+q(40415,{coords=7500368007820,lvl=10,qgs={98948},requireSkill=165,sourceQuests={40203,40204,40205}}),
+q(40206,{coords=6270354002960,lvl=10,qgs={98931},requireSkill=165,sourceQuests={40199}}),
+q(40208,{coords=6300474004420,lvl=10,maps={713},qgs={98964},requireSkill=165,sourceQuests={40206},g={
 r(194747,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(130106,{requireSkill=165})}}),
-q(40207,{coords={
-[630]={{47.4,44.2}}},lvl=10,qgs={98964},requireSkill=165,sourceQuests={40206},g={
+q(40207,{coords=6300474004420,lvl=10,qgs={98964},requireSkill=165,sourceQuests={40206},g={
 r(194748,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(130104,{requireSkill=165})}}),
-q(40209,{coords={
-[630]={{47.4,44.2}}},lvl=10,qgs={98964},requireSkill=165,sourceQuests={40206},g={
+q(40209,{coords=6300474004420,lvl=10,qgs={98964},requireSkill=165,sourceQuests={40206},g={
 r(194746,{learnedAt=40,requireSkill=165,skillID=2526}),
 i(130110,{requireSkill=165})}}),
-q(40210,{coords={
-[630]={{47.4,44.2}}},lvl=10,qgs={98964},requireSkill=165,sourceQuests={40207,40208,40209}}),
-q(40211,{coords={
-[627]={{35.4,29.6}}},lvl=45,qgs={93523},requireSkill=165,sourceQuests={40210,40415,42079}}),
-q(40212,{coords={
-[680]={{26.6,71.6}}},lvl=45,qgs={98969},requireSkill=165,sourceQuests={40211}}),
-q(40213,{coords={
-[680]={{26.6,71.6}}},lvl=45,qgs={98969},requireSkill=165,sourceQuests={40212},g={
+q(40210,{coords=6300474004420,lvl=10,qgs={98964},requireSkill=165,sourceQuests={40207,40208,40209}}),
+q(40211,{coords=6270354002960,lvl=45,qgs={93523},requireSkill=165,sourceQuests={40210,40415,42079}}),
+q(40212,{coords=6800266007160,lvl=45,qgs={98969},requireSkill=165,sourceQuests={40211}}),
+q(40213,{coords=6800266007160,lvl=45,qgs={98969},requireSkill=165,sourceQuests={40212},g={
 i(130129,{requireSkill=165})}}),
-q(40214,{coords={
-[680]={{26.6,71.6}}},cost={{"i",124438,5}},lvl=45,qgs={98969},requireSkill=165,sourceQuests={40213},g={
+q(40214,{coords=6800266007160,cost={{"i",124438,5}},lvl=45,qgs={98969},requireSkill=165,sourceQuests={40213},g={
 r(194787,{learnedAt=60,requireSkill=165,skillID=2526}),
 r(194796,{learnedAt=60,requireSkill=165,skillID=2526}),
 r(196457,{requireSkill=165,u=5}),
@@ -7577,60 +6629,46 @@ i(130937,{requireSkill=165}),
 i(130880,{requireSkill=165}),
 i(130130,{b=1,requireSkill=165}),
 i(130879,{requireSkill=165})}}),
-q(40215,{coords={
-[627]={{35.4,29.6}}},lvl=45,qgs={93523},requireSkill=165,sourceQuests={40214},g={
+q(40215,{coords=6270354002960,lvl=45,qgs={93523},requireSkill=165,sourceQuests={40214},g={
 r(194780,{learnedAt=100,requireSkill=165,skillID=2526}),
 r(194780,{b=1,itemID=141850,lvl=10,requireSkill=165,skillID=2526})}}),
-q(46684,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46804}}),
-q(46688,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
+q(46684,{awp=70200,coords=6460412005940,lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46804}}),
+q(46688,{awp=70200,coords=6460412005940,lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
 i(146693,{requireSkill=165}),
 i(146692,{requireSkill=165,spellID=239186})}}),
-q(46687,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={777,778,779,780,781,782,783,784,785,786,787,788,789},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
+q(46687,{awp=70200,coords=6460412005940,lvl=45,maps={777,778,779,780,781,782,783,784,785,786,787,788,789},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
 i(146691,{requireSkill=165}),
 i(146690,{requireSkill=165,spellID=239197})}}),
-q(46686,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={713},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
+q(46686,{awp=70200,coords=6460412005940,lvl=45,maps={713},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
 i(146689,{requireSkill=165}),
 i(146688,{requireSkill=165,spellID=239196})}}),
-q(46685,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={733},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
+q(46685,{awp=70200,coords=6460412005940,lvl=45,maps={733},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46684},g={
 i(146686,{requireSkill=165,spellID=239185}),
 i(146687,{requireSkill=165})}}),
-q(46689,{awp=70200,coords={
-[646]={{41.1,59.3}}},lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46685,46686,46687,46688},g={
+q(46689,{awp=70200,coords=6460411005930,lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46685,46686,46687,46688},g={
 i(147438,{requireSkill=165,spellID=103583}),
 i(146977,{requireSkill=165,spellID=240220}),
 i(146712,{b=1,requireSkill=165})}}),
-q(46690,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46804},g={
+q(46690,{awp=70200,coords=6460412005940,lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46804},g={
 i(147116,{requireSkill=165,spellID=240284}),
 i(147075,{requireSkill=165,spellID=240257})}}),
-q(46694,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
+q(46694,{awp=70200,coords=6460412005940,lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
 i(146701,{requireSkill=165}),
 i(146700,{requireSkill=165,spellID=239190})}}),
-q(46692,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={845,846,847,848,849},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
+q(46692,{awp=70200,coords=6460412005940,lvl=45,maps={845,846,847,848,849},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
 i(146697,{requireSkill=165}),
 i(146696,{requireSkill=165,spellID=239188})}}),
-q(46693,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={809,810,811,812,813,814,815,816,817,818,819,820,821,822},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
+q(46693,{awp=70200,coords=6460412005940,lvl=45,maps={809,810,811,812,813,814,815,816,817,818,819,820,821,822},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
 i(146699,{requireSkill=165}),
 i(146698,{requireSkill=165,spellID=239189})}}),
-q(46691,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,maps={710,711,712},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
+q(46691,{awp=70200,coords=6460412005940,lvl=45,maps={710,711,712},qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46690},g={
 i(146694,{requireSkill=165,spellID=239187}),
 i(146695,{requireSkill=165})}}),
-q(46695,{awp=70200,coords={
-[646]={{41.1,59.3}}},lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46691,46692,46693,46694},g={
+q(46695,{awp=70200,coords=6460411005930,lvl=45,qgs={120221},repeatable=1,requireSkill=165,sourceQuests={46691,46692,46693,46694},g={
 i(147439,{requireSkill=165,spellID=103583}),
 i(147209,{requireSkill=165,spellID=240386}),
 i(146713,{b=1,requireSkill=165})}}),
-q(48078,{awp=70300,coords={
-[831]={{39.6,73.6}}},cost={{"i",151567,12},{"i",151566,12}},lvl=45,qgs={125349},requireSkill=165,sourceQuests={47743},g={
+q(48078,{awp=70300,coords=8310396007360,cost={{"i",151567,12},{"i",151566,12}},lvl=45,qgs={125349},requireSkill=165,sourceQuests={47743},g={
 i(151880,{requireSkill=165,spellID=248914}),
 r(247800,{b=1,itemID=151740,lvl=10,requireSkill=165,skillID=2526}),
 r(247803,{b=1,itemID=151743,lvl=10,requireSkill=165,skillID=2526}),
@@ -7639,67 +6677,46 @@ x(8,{awp=80001,requireSkill=165,g={
 h(-12,{awp=100107,requireSkill=165,g={
 ach(18777,{providers={{"i",164978}},requireSkill=165})}}),
 h(-45,{awp=80100,requireSkill=165,g={
-q(54481,{coords={
-[1161]={{75.5,12.6}}},lvl=10,qgs={136063},r=2,requireSkill=165,rwp=90001,u=2}),
-q(54482,{coords={
-[1165]={{44.1,34.6}}},lvl=10,qgs={122698},r=1,requireSkill=165,rwp=90001,u=2}),
-q(55227,{awp=80105,coords={
-[1161]={{75.5,12.6}}},description="Requires 150 Kul Tiran Leatherworking.",lvl=50,qgs={136063},r=2,requireSkill=165}),
-q(53995,{awp=80105,coords={
-[1165]={{44.1,34.6}}},description="Requires 150 Zandalari Leatherworking.",lvl=50,qgs={122698},r=1,requireSkill=165}),
-q(55228,{awp=80105,coords={
-[1161]={{69.6,29.8}}},cost={{"i",154167,3}},lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55227}}),
-q(55216,{awp=80105,coords={
-[1165]={{53.4,92.5}}},cost={{"i",154167,3}},lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={53995}}),
-q(55229,{awp=80105,coords={
-[1161]={{69.6,29.8}}},lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55228}}),
-q(55217,{awp=80105,coords={
-[1165]={{53.4,92.5}}},lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55216}}),
-q(55230,{awp=80105,coords={
-[84]={{42.6,60.6}}},lvl=10,qgs={151287},r=2,requireSkill=165,sourceQuests={55229},g={
+q(54481,{coords=11610755001260,lvl=10,qgs={136063},r=2,requireSkill=165,rwp=90001,u=2}),
+q(54482,{coords=11650441003460,lvl=10,qgs={122698},r=1,requireSkill=165,rwp=90001,u=2}),
+q(55227,{awp=80105,coords=11610755001260,description="Requires 150 Kul Tiran Leatherworking.",lvl=50,qgs={136063},r=2,requireSkill=165}),
+q(53995,{awp=80105,coords=11650441003460,description="Requires 150 Zandalari Leatherworking.",lvl=50,qgs={122698},r=1,requireSkill=165}),
+q(55228,{awp=80105,coords=11610696002980,cost={{"i",154167,3}},lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55227}}),
+q(55216,{awp=80105,coords=11650534009250,cost={{"i",154167,3}},lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={53995}}),
+q(55229,{awp=80105,coords=11610696002980,lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55228}}),
+q(55217,{awp=80105,coords=11650534009250,lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55216}}),
+q(55230,{awp=80105,coords=840426006060,lvl=10,qgs={151287},r=2,requireSkill=165,sourceQuests={55229},g={
 i(167550,{requireSkill=165}),
 i(167541,{requireSkill=165})}}),
-q(55218,{awp=80105,coords={
-[88]={{69.7,26.7}}},lvl=10,qgs={3037},r=1,requireSkill=165,sourceQuests={55217},g={
+q(55218,{awp=80105,coords=880697002670,lvl=10,qgs={3037},r=1,requireSkill=165,sourceQuests={55217},g={
 i(167541,{requireSkill=165}),
 i(167673,{requireSkill=165})}}),
-q(55231,{awp=80105,coords={
-[1161]={{69.6,29.8}}},lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55228}}),
-q(55219,{awp=80105,coords={
-[1165]={{53.4,92.5}}},lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55216}}),
-q(55232,{awp=80105,coords={
-[641]={{53.6,54.4}}},lvl=10,qgs={151285},r=2,requireSkill=165,sourceQuests={55231},g={
+q(55231,{awp=80105,coords=11610696002980,lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55228}}),
+q(55219,{awp=80105,coords=11650534009250,lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55216}}),
+q(55232,{awp=80105,coords=6410536005440,lvl=10,qgs={151285},r=2,requireSkill=165,sourceQuests={55231},g={
 i(167542,{requireSkill=165})}}),
-q(55220,{awp=80105,coords={
-[750]={{54.9,77.9}}},lvl=10,qgs={108017},r=1,requireSkill=165,sourceQuests={55219},g={
+q(55220,{awp=80105,coords=7500549007790,lvl=10,qgs={108017},r=1,requireSkill=165,sourceQuests={55219},g={
 i(167543,{requireSkill=165})}}),
-q(55233,{awp=80105,coords={
-[1161]={{69.6,29.8}}},lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55228},g={
-o(325392,{coords={
-[895]={{56.9,32.7},{58.1,32.6}}},requireSkill=165,g={
+q(55233,{awp=80105,coords=11610696002980,lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55228},g={
+o(325392,{coords={8950569003270,8950581003260},requireSkill=165,g={
 i(165231,{requireSkill=165})}})}}),
-q(55221,{awp=80105,coords={
-[1165]={{53.4,92.5}}},lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55216},g={
+q(55221,{awp=80105,coords=11650534009250,lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55216},g={
 i(165231,{requireSkill=165})}}),
-q(55234,{awp=80105,coords={
-[1161]={{69.6,29.8}}},lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55230,55232,55233},g={
+q(55234,{awp=80105,coords=11610696002980,lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55230,55232,55233},g={
 i(167560,{requireSkill=165,spellID=294870}),
 i(167558,{requireSkill=165,spellID=294870}),
 r(293135,{requireSkill=165,u=5}),
 i(167561,{requireSkill=165}),
 i(167559,{requireSkill=165,spellID=294870})}}),
-q(55222,{awp=80105,coords={
-[1165]={{53.4,92.5}}},lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55218,55220,55221},g={
+q(55222,{awp=80105,coords=11650534009250,lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55218,55220,55221},g={
 i(167560,{requireSkill=165,spellID=294870}),
 i(167558,{requireSkill=165,spellID=294870}),
 r(293135,{requireSkill=165,u=5}),
 i(167561,{requireSkill=165}),
 i(167559,{requireSkill=165,spellID=294870})}}),
-q(55235,{awp=80105,coords={
-[1161]={{69.6,29.8}}},lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55234},g={
+q(55235,{awp=80105,coords=11610696002980,lvl=10,qgs={151173},r=2,requireSkill=165,sourceQuests={55234},g={
 r(293076,{learnedAt=150,requireSkill=165,skillID=2525})}}),
-q(55223,{awp=80105,coords={
-[1165]={{53.4,92.5}}},lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55222},g={
+q(55223,{awp=80105,coords=11650534009250,lvl=10,qgs={151162},r=1,requireSkill=165,sourceQuests={55222},g={
 r(293076,{learnedAt=150,requireSkill=165,skillID=2525})}})}})}}),
 x(10,{awp=100002,requireSkill=165,g={
 h(-746,{requireSkill=165,g={
@@ -7735,61 +6752,42 @@ pn(28429,{cost={{"c",2025,1}},requireSkill=165}),
 pn(28542,{cost={{"c",2025,1}},requireSkill=165}),
 pn(28541,{cost={{"c",2025,1}},requireSkill=165})}}),
 h(-45,{requireSkill=165,g={
-q(70362,{coords={
-[2022]={{76.6,34.7}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Leatherworking.",lc={1,"spellID",366249},lvl=10,qgs={192048},requireSkill=165}),
-q(70033,{coords={
-[2022]={{57.9,68.1}},
-[2023]={{39.4,55.4},{80.8,59.4}},
-[2112]={{29,61}}},cost={{"i",193386,1}},lvl=10,qgs={192027,192048,195785,196628},requireSkill=165}),
-q(70256,{coords={
-[2023]={{82.4,50.6}}},qgs={194842},requireSkill=165}),
-q(70191,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=165,sourceQuests={69979},g={
+q(70362,{coords=20220766003470,description="This quest can only be picked up PRIOR to learning Dragon Isles Leatherworking.",lc={1,"spellID",366249},lvl=10,qgs={192048},requireSkill=165}),
+q(70033,{coords={20220579006810,20230394005540,20230808005940,21120290006100},cost={{"i",193386,1}},lvl=10,qgs={192027,192048,195785,196628},requireSkill=165}),
+q(70256,{coords=20230824005060,qgs={194842},requireSkill=165}),
+q(70191,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=165,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(66363,{coords={
-[2112]={{36.8,63.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=165,g={
+q(66363,{coords=21120368006360,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191002},requireSkill=165,g={
 i(191780,{requireSkill=165}),
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(70594,{coords={
-[2112]={{35.6,58.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=165,g={
+q(70594,{coords=21120356005880,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(66951,{coords={
-[2112]={{36.8,62.4}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=165,g={
+q(66951,{coords=21120368006240,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=165,g={
 i(194448,{requireSkill=165}),
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(72407,{coords={
-[2112]={{36.8,62.4}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=165,g={
+q(72407,{coords=21120368006240,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=165,g={
 i(201822,{requireSkill=165}),
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(66364,{coords={
-[2112]={{36.8,62.4}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=165,g={
+q(66364,{coords=21120368006240,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191004},requireSkill=165,g={
 i(191782,{requireSkill=165}),
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(70571,{coords={
-[2112]={{28.6,61.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
+q(70571,{coords=21120286006140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(70569,{coords={
-[2112]={{28.6,61.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
+q(70569,{coords=21120286006140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(70568,{coords={
-[2112]={{28.6,61.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
+q(70568,{coords=21120286006140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(70567,{coords={
-[2112]={{28.6,61.4}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
+q(70567,{coords=21120286006140,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={185551},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(75354,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=165,g={
+q(75354,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=165,g={
 i(204792,{requireSkill=165}),
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(75368,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=165,g={
+q(75368,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428}),
 i(204800,{requireSkill=165})}}),
-q(77945,{awp=100200,coords={
-[2112]={{36.8,63.1}}},cost={{"i",193386,3}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=165,g={
+q(77945,{awp=100200,coords=21120368006310,cost={{"i",193386,3}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
-q(77946,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=165,g={
+q(77946,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428}),
 o(408134,{requireSkill=165,g={
 i(208950,{requireSkill=165})}})}})}}),
@@ -7817,44 +6815,31 @@ r(375113,{cost={{"c",2025,1}},learnedAt=100,requireSkill=165,skillID=2830}),
 r(375160,{cost={{"c",2025,1}},learnedAt=70,requireSkill=165,skillID=2830}),
 r(375199,{cost={{"c",2025,1}},learnedAt=100,requireSkill=165,skillID=2830})}}),
 h(-56,{requireSkill=165,g={
-o(380593,{coords={
-[2025]={{56.8,30.5}}},questID=70294,requireSkill=165,g={
+o(380593,{coords=20250568003050,questID=70294,requireSkill=165,g={
 i(198690,{b=1,requireSkill=165,spellID=384375})}}),
-o(380587,{coords={
-[2024]={{57.5,41.3}}},questID=70286,requireSkill=165,g={
+o(380587,{coords=20240575004130,questID=70286,requireSkill=165,g={
 i(198683,{b=1,requireSkill=165,spellID=384375})}}),
-o(380547,{coords={
-[2024]={{16.77,38.83}}},questID=70266,requireSkill=165,g={
+o(380547,{coords=20240167703883,questID=70266,requireSkill=165,g={
 i(198658,{b=1,requireSkill=165,spellID=384375})}}),
-o(410550,{awp=100200,coords={
-[2200]={{34,29.7}}},questID=78305,requireSkill=165,g={
+o(410550,{awp=100200,coords=22000340002970,questID=78305,requireSkill=165,g={
 i(210215,{b=1,requireSkill=165,spellID=384375})}}),
-o(398783,{awp=100100,coords={
-[2133]={{41.2,48.7}}},questID=75495,requireSkill=165,g={
+o(398783,{awp=100100,coords=21330412004870,questID=75495,requireSkill=165,g={
 i(204986,{b=1,requireSkill=165,spellID=384375})}}),
-o(398785,{awp=100100,coords={
-[2133]={{45.2,21}}},questID=75496,requireSkill=165,g={
+o(398785,{awp=100100,coords=21330452002100,questID=75496,requireSkill=165,g={
 i(204987,{b=1,requireSkill=165,spellID=384375})}}),
-o(410534,{awp=100200,coords={
-[2200]={{37.4,71}}},questID=78299,requireSkill=165,g={
+o(410534,{awp=100200,coords=22000374007100,questID=78299,requireSkill=165,g={
 i(210211,{b=1,requireSkill=165,spellID=384375})}}),
-o(380615,{coords={
-[2022]={{39.4,86.3}}},questID=70308,requireSkill=165,g={
+o(380615,{coords=20220394008630,questID=70308,requireSkill=165,g={
 i(198711,{b=1,requireSkill=165,spellID=384375})}}),
-o(380579,{coords={
-[2022]={{64.3,25.4}}},questID=70280,requireSkill=165,g={
+o(380579,{coords=20220643002540,questID=70280,requireSkill=165,g={
 i(198667,{b=1,requireSkill=165,spellID=384375})}}),
-o(398791,{awp=100100,coords={
-[2133]={{49.5,54.8}}},questID=75502,requireSkill=165,g={
+o(398791,{awp=100100,coords=21330495005480,questID=75502,requireSkill=165,g={
 i(204988,{b=1,requireSkill=165,spellID=384375})}}),
-o(410529,{awp=100200,coords={
-[2200]={{41.7,66.4}}},questID=78298,requireSkill=165,g={
+o(410529,{awp=100200,coords=22000417006640,questID=78298,requireSkill=165,g={
 i(210208,{b=1,requireSkill=165,spellID=384375})}}),
-o(380554,{coords={
-[2024]={{12.5,49.4}}},description="Fix the drum by interacting with it, wait for the little Tuskarr to finish dancing, then you can loot the treasure.",questID=70269,requireSkill=165,g={
+o(380554,{coords=20240125004940,description="Fix the drum by interacting with it, wait for the little Tuskarr to finish dancing, then you can loot the treasure.",questID=70269,requireSkill=165,g={
 i(201018,{b=1,requireSkill=165,spellID=384375})}}),
-o(380602,{coords={
-[2023]={{86.4,53.7}}},questID=70300,requireSkill=165,g={
+o(380602,{coords=20230864005370,questID=70300,requireSkill=165,g={
 i(198696,{b=1,requireSkill=165,spellID=384375})}})}}),
 h(-246,{requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428,g={
@@ -7865,11 +6850,9 @@ q(66384,{isWeekly=1,qss={193910},requireSkill=165,g={
 cu(2025,{requireSkill=165})}}),
 q(66385,{isWeekly=1,qss={193913},requireSkill=165,g={
 cu(2025,{requireSkill=165})}}),
-q(70522,{coords={
-[2022]={{79.4,32.5},{80.6,33.8}}},crs={184869,190056,193806,195241,196420},description="Drops from any Proto Drake.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198975},requireSkill=165,g={
+q(70522,{coords={20220794003250,20220806003380},crs={184869,190056,193806,195241,196420},description="Drops from any Proto Drake.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198975},requireSkill=165,g={
 cu(2025,{requireSkill=165})}}),
-q(70523,{coords={
-[2025]={{31.3,76.5},{32.4,73.5},{35.4,72.8},{36.6,72.8}}},crs={188277,191203,191317},description="Drops from any Sylvern or Vorquin.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198976},requireSkill=165,g={
+q(70523,{coords={20250313007650,20250324007350,20250354007280,20250366007280},crs={188277,191203,191317},description="Drops from any Sylvern or Vorquin.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198976},requireSkill=165,g={
 cu(2025,{requireSkill=165})}})}})}}),
 x(11,{awp=110002,requireSkill=165,g={
 h(-746,{requireSkill=165,g={
@@ -7906,8 +6889,7 @@ pn(97779,{cost={{"c",2792,1}},requireSkill=165}),
 pn(97703,{cost={{"c",2792,1}},requireSkill=165}),
 pn(97639,{cost={{"c",2792,1}},requireSkill=165})}}),
 h(-45,{requireSkill=165,g={
-q(84131,{coords={
-[2339]={{59.2,55.2}}},isWeekly=1,lvl=68,qgs={228177},requireSkill=165,sourceQuests={84280},g={
+q(84131,{coords=23390592005520,isWeekly=1,lvl=68,qgs={228177},requireSkill=165,sourceQuests={84280},g={
 i(228778,{b=1,isWeekly=1,requireSkill=165,spellID=463204})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=165,g={
 r(441460,{cost={{"c",2792,1}},learnedAt=80,requireSkill=165,skillID=2880}),
@@ -7931,29 +6913,21 @@ r(443961,{cost={{"c",2792,1}},learnedAt=100,requireSkill=165,skillID=2880}),
 r(443951,{cost={{"c",2792,1}},learnedAt=100,requireSkill=165,skillID=2880}),
 r(441461,{cost={{"c",2792,1}},learnedAt=80,requireSkill=165,skillID=2880})}}),
 h(-56,{requireSkill=165,g={
-o(455965,{coords={
-[2215]={{47.5,65.1}}},questID=83902,requireSkill=165,g={
+o(455965,{coords=22150475006510,questID=83902,requireSkill=165,g={
 i(226328,{b=1,requireSkill=165,spellID=458731})}}),
-o(455964,{coords={
-[2215]={{41.5,57.8}}},questID=83903,requireSkill=165,g={
+o(455964,{coords=22150415005780,questID=83903,requireSkill=165,g={
 i(226329,{b=1,requireSkill=165,spellID=458731})}}),
-o(455962,{coords={
-[2255]={{59.9,54}}},questID=83905,requireSkill=165,g={
+o(455962,{coords=22550599005400,questID=83905,requireSkill=165,g={
 i(226331,{b=1,requireSkill=165,spellID=458731})}}),
-o(455968,{coords={
-[2248]={{58.6,30.7}}},questID=83899,requireSkill=165,g={
+o(455968,{coords=22480586003070,questID=83899,requireSkill=165,g={
 i(226325,{b=1,requireSkill=165,spellID=458731})}}),
-o(455966,{coords={
-[2214]={{60.1,65.2}}},questID=83901,requireSkill=165,g={
+o(455966,{coords=22140601006520,questID=83901,requireSkill=165,g={
 i(226327,{b=1,requireSkill=165,spellID=458731})}}),
-o(455969,{coords={
-[2339]={{68.2,23.3}}},questID=83898,requireSkill=165,g={
+o(455969,{coords=23390682002330,questID=83898,requireSkill=165,g={
 i(226324,{b=1,requireSkill=165,spellID=458731})}}),
-o(455963,{coords={
-[2213]={{55,27}}},questID=83904,requireSkill=165,g={
+o(455963,{coords=22130550002700,questID=83904,requireSkill=165,g={
 i(226330,{b=1,requireSkill=165,spellID=458731})}}),
-o(455967,{coords={
-[2214]={{42.9,34.9}}},questID=83900,requireSkill=165,g={
+o(455967,{coords=22140429003490,questID=83900,requireSkill=165,g={
 i(226326,{b=1,requireSkill=165,spellID=458731})}})}}),
 h(-246,{requireSkill=165,g={
 i(228778,{b=1,isWeekly=1,requireSkill=165,spellID=463204,g={
@@ -8007,8 +6981,7 @@ pn(107990,{cost={{"c",3157,1}},requireSkill=165}),
 pn(107920,{cost={{"c",3157,1}},requireSkill=165}),
 pn(107884,{cost={{"c",3157,1}},requireSkill=165})}}),
 h(-45,{requireSkill=165,g={
-q(93695,{coords={
-[2393]={{43.1,55.8},{45,55.2}}},isWeekly=1,lvl=78,qgs={243283,243500},requireSkill=165,sourceQuests={93731},g={
+q(93695,{coords={23930431005580,23930450005520},isWeekly=1,lvl=78,qgs={243283,243500},requireSkill=165,sourceQuests={93731},g={
 i(263459,{b=1,isWeekly=1,requireSkill=165,spellID=1270537})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=165,g={
 r(1237545,{cost={{"c",3157,1}},learnedAt=80,requireSkill=165,skillID=2915}),
@@ -8030,29 +7003,21 @@ r(1237512,{cost={{"c",3157,1}},learnedAt=100,requireSkill=165,skillID=2915}),
 r(1237508,{cost={{"c",3157,1}},learnedAt=100,requireSkill=165,skillID=2915}),
 r(1237513,{cost={{"c",3157,1}},learnedAt=100,requireSkill=165,skillID=2915})}}),
 h(-56,{requireSkill=165,g={
-o(525921,{coords={
-[2437]={{33.1,78.9}}},questID=89089,requireSkill=165,g={
+o(525921,{coords=24370331007890,questID=89089,requireSkill=165,g={
 i(238588,{b=1,requireSkill=165,spellID=1225658})}}),
-o(525914,{coords={
-[2393]={{44.8,56.2}}},questID=89096,requireSkill=165,g={
+o(525914,{coords=23930448005620,questID=89096,requireSkill=165,g={
 i(238595,{b=1,requireSkill=165,spellID=1225658})}}),
-o(525918,{coords={
-[2536]={{45.4,45.5}}},questID=89092,requireSkill=165,g={
+o(525918,{coords=25360454004550,questID=89092,requireSkill=165,g={
 i(238591,{b=1,requireSkill=165,spellID=1225658})}}),
-o(525920,{coords={
-[2405]={{34.7,57}}},questID=89090,requireSkill=165,g={
+o(525920,{coords=24050347005700,questID=89090,requireSkill=165,g={
 i(238589,{b=1,requireSkill=165,spellID=1225658})}}),
-o(525915,{coords={
-[2413]={{36.1,25.2}}},questID=89095,requireSkill=165,g={
+o(525915,{coords=24130361002520,questID=89095,requireSkill=165,g={
 i(238594,{b=1,requireSkill=165,spellID=1225658})}}),
-o(525916,{coords={
-[2413]={{51.7,51.3}}},questID=89094,requireSkill=165,g={
+o(525916,{coords=24130517005130,questID=89094,requireSkill=165,g={
 i(238593,{b=1,requireSkill=165,spellID=1225658})}}),
-o(525917,{coords={
-[2444]={{53.7,51.7}}},questID=89093,requireSkill=165,g={
+o(525917,{coords=24440537005170,questID=89093,requireSkill=165,g={
 i(238592,{b=1,requireSkill=165,spellID=1225658})}}),
-o(525919,{coords={
-[2437]={{30.8,84}}},questID=89091,requireSkill=165,g={
+o(525919,{coords=24370308008400,questID=89091,requireSkill=165,g={
 i(238590,{b=1,requireSkill=165,spellID=1225658})}})}}),
 h(-246,{requireSkill=165,g={
 i(263459,{b=1,isWeekly=1,requireSkill=165,spellID=1270537,g={
@@ -8081,34 +7046,24 @@ h(-12,{awp=100107,requireSkill=186,g={
 ach(18841,{providers={{"s",22967}},requireSkill=186})}}),
 h(-647,{requireSkill=186,g={
 o(1731,{maps={1,7,10,18,21,27,37,47,48,49,52,62,65,76,94,95,97,106,174,179},requireSkill=186,sym={{"gather","itemID",2770,2835,774,1210,818}}}),
-o(181248,{awp=20001,coords={
-[95]={{30,50}}},requireSkill=186,sym={{"gather","itemID",2770,2835,22634,1210,774,818}}}),
+o(181248,{awp=20001,coords=950300005000,requireSkill=186,sym={{"gather","itemID",2770,2835,22634,1210,774,818}}}),
 o(165658,{maps={232},requireSkill=186,sym={{"gather","itemID",11370,9262,11382}}}),
-o(1734,{coords={
-[64]={{44.1,37.2}}},description="Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",maps={14,15,22,23,26,32,36,50,66,69,71,77,199,224},requireSkill=186,sym={{"gather","itemID",2776,1705,1529,3864,108296}}}),
-o(73941,{coords={
-[64]={{66.1,86.2}},
-[69]={{73.5,63.5},{76.8,61.5}}},requireSkill=186}),
+o(1734,{coords=640441003720,description="Gold Vein is a rare spawn in place of Iron Deposits and Mithril Deposits.",maps={14,15,22,23,26,32,36,50,66,69,71,77,199,224},requireSkill=186,sym={{"gather","itemID",2776,1705,1529,3864,108296}}}),
+o(73941,{coords={640661008620,690735006350,690768006150},requireSkill=186}),
 o(1735,{maps={14,15,22,23,26,47,50,56,64,66,69,70,71,199,224},requireSkill=186,sym={{"gather","itemID",2772,2838,1529,3864,1705,108297,7909}}}),
 o(2040,{maps={14,15,23,26,32,36,64,70,71,77},requireSkill=186,sym={{"gather","itemID",3858,7912,3864,7910,9262,7909,108300}}}),
-o(123310,{coords={
-[64]={{66.1,86.2}},
-[69]={{73.5,63.5},{76.8,61.5}}},requireSkill=186,sym={{"gather","itemID",3858,7912}}}),
+o(123310,{coords={640661008620,690735006350,690768006150},requireSkill=186,sym={{"gather","itemID",3858,7912}}}),
 o(181069,{requireSkill=186,sym={{"gather","itemID",22202,22203,7076,12800,12364,12363}}}),
 o(181068,{requireSkill=186,sym={{"gather","itemID",22202,22203,7076,12800}}}),
-o(73940,{coords={
-[64]={{66.1,86.2}}},requireSkill=186}),
+o(73940,{coords=640661008620,requireSkill=186}),
 o(1733,{maps={14,21,25,26,47,48,49,50,56,64,65,66,69,70,106,199,224},requireSkill=186,sym={{"gather","itemID",2775,1206,1705,1210,108294}}}),
 o(177388,{maps={81},requireSkill=186,sym={{"gather","itemID",10620,12365,7910,12361,12363,12800,12364}}}),
-o(123848,{coords={
-[78]={{50,81.2}}},maps={69},requireSkill=186,sym={{"gather","itemID",10620,12365,12361,9262,12364,12800,12799,12363,7910,108298}}}),
+o(123848,{coords=780500008120,maps={69},requireSkill=186,sym={{"gather","itemID",10620,12365,12361,9262,12364,12800,12799,12363,7910,108298}}}),
 o(175404,{maps={17,23,27,51,78,81,83},requireSkill=186,sym={{"gather","itemID",10620,12365,12363,7910,12361,12799,12800,12364,9262}}}),
 o(324,{maps={17,22,23,26,27,36,51,71,77,78,81,83},requireSkill=186,sym={{"gather","itemID",10620,12365,9262,7910,12361,12800,12799,12364,12363,108298}}}),
 o(1732,{maps={14,21,25,26,27,47,48,49,50,52,56,62,63,64,65,95,106},requireSkill=186,sym={{"gather","itemID",2771,2836,1206,1705,1210,1529}}}),
-o(181249,{awp=20001,coords={
-[95]={{30,50}}},requireSkill=186,sym={{"gather","itemID",2771,2836,22634,1206,1705,1210}}}),
-o(123309,{coords={
-[78]={{50,81.2}}},maps={81},requireSkill=186,sym={{"gather","itemID",7911,7910,3864,7909}}}),
+o(181249,{awp=20001,coords=950300005000,requireSkill=186,sym={{"gather","itemID",2771,2836,22634,1206,1705,1210}}}),
+o(123309,{coords=780500008120,maps={81},requireSkill=186,sym={{"gather","itemID",7911,7910,3864,7909}}}),
 o(2047,{maps={15,17,23,32,36,51,64,71,77,78,81,83},requireSkill=186,sym={{"gather","itemID",7911,7909,7910,3864,108299}}})}})}}),
 x(2,{awp=20003,requireSkill=186,g={
 h(-647,{requireSkill=186,g={
@@ -8222,60 +7177,50 @@ q(38795,{lvl=10,qss={124496},requireSkill=186,g={
 r(184492,{requireSkill=186})}}),
 q(38800,{lvl=10,qss={124499},requireSkill=186,sourceQuests={38795,38799},g={
 r(184493,{requireSkill=186})}}),
-q(38803,{coords={
-[680]={{31.8,65.8}}},lvl=10,qgs={93893},requireSkill=186,sourceQuests={38800},g={
+q(38803,{coords=6800318006580,lvl=10,qgs={93893},requireSkill=186,sourceQuests={38800},g={
 r(184494,{requireSkill=186})}})}}),
 ah(184498,{maps={630,634,641,646,650,680},providers={{"o",255344}},requireSkill=186,type="s",g={
 q(38796,{lvl=10,qss={124497},requireSkill=186,g={
 r(184496,{requireSkill=186})}}),
 q(38801,{lvl=10,qss={124500},requireSkill=186,sourceQuests={38796,38799},g={
 r(184497,{requireSkill=186})}}),
-q(38804,{coords={
-[680]={{28,26.4}}},lvl=10,qgs={93776},requireSkill=186,sourceQuests={38801},g={
+q(38804,{coords=6800280002640,lvl=10,qgs={93776},requireSkill=186,sourceQuests={38801},g={
 r(184498,{requireSkill=186})}})}}),
 ah(191970,{crs={93237},maps={630,634,641,646,650,680},requireSkill=186,symselector=2,type="s",g={
 q(38806,{lvl=45,qss={124502},requireSkill=186,g={
 r(184504,{requireSkill=186})}}),
-q(38807,{coords={
-[627]={{46.2,26.4}}},description="Need Rank 2 in all other mining ranks.",lvl=45,qgs={93189},requireSkill=186,sourceQuests={38789,38790,38791,38800,38801,38802,38806},g={
+q(38807,{coords=6270462002640,description="Need Rank 2 in all other mining ranks.",lvl=45,qgs={93189},requireSkill=186,sourceQuests={38789,38790,38791,38800,38801,38802,38806},g={
 r(184505,{requireSkill=186}),
 i(128392,{requireSkill=186}),
 i(128396,{requireSkill=186}),
 i(128405,{requireSkill=186})}}),
-q(39790,{coords={
-[627]={{46.2,26.4}}},lvl=45,qgs={93189},requireSkill=186,sourceQuests={38807},g={
+q(39790,{coords=6270462002640,lvl=45,qgs={93189},requireSkill=186,sourceQuests={38807},g={
 i(128852,{b=1,requireSkill=186})}}),
-q(39763,{coords={
-[628]={{47.2,56}}},lvl=45,qgs={97360},requireSkill=186,sourceQuests={39790},g={
+q(39763,{coords=6280472005600,lvl=45,qgs={97360},requireSkill=186,sourceQuests={39790},g={
 i(128813,{requireSkill=186})}}),
-q(39817,{coords={
-[628]={{47.2,56}}},lvl=45,qgs={97360},requireSkill=186,sourceQuests={39763}}),
-q(39830,{coords={
-[627]={{46.2,26.4}}},lvl=45,maps={661,662,663,664,665,666,667,668,669,670},qgs={93189},requireSkill=186,sourceQuests={39817},g={
+q(39817,{coords=6280472005600,lvl=45,qgs={97360},requireSkill=186,sourceQuests={39763}}),
+q(39830,{coords=6270462002640,lvl=45,maps={661,662,663,664,665,666,667,668,669,670},qgs={93189},requireSkill=186,sourceQuests={39817},g={
 r(191970,{requireSkill=186})}})}}),
 ah(184457,{maps={630,634,641,646,650,680},providers={{"o",241726},{"o",245324}},requireSkill=186,type="s",g={
 q(38777,{lvl=10,qss={124489},requireSkill=186,g={
 r(184454,{requireSkill=186})}}),
 q(38789,{lvl=10,qss={124492},requireSkill=186,sourceQuests={38777,38787},g={
 r(184456,{requireSkill=186})}}),
-q(38792,{coords={
-[680]={{37.8,48.6}}},lvl=10,qgs={93735},requireSkill=186,sourceQuests={38789},g={
+q(38792,{coords=6800378004860,lvl=10,qgs={93735},requireSkill=186,sourceQuests={38789},g={
 r(184457,{requireSkill=186})}})}}),
 ah(184486,{maps={630,634,641,646,650,680},providers={{"o",253280}},requireSkill=186,type="s",g={
 q(38784,{lvl=10,qss={124490},requireSkill=186,g={
 r(184484,{requireSkill=186})}}),
 q(38790,{lvl=10,qss={124493},requireSkill=186,sourceQuests={38784,38787},g={
 r(184485,{requireSkill=186})}}),
-q(38793,{coords={
-[680]={{37.8,48.6}}},lvl=10,qgs={93735},requireSkill=186,sourceQuests={38790},g={
+q(38793,{coords=6800378004860,lvl=10,qgs={93735},requireSkill=186,sourceQuests={38790},g={
 r(184486,{requireSkill=186})}})}}),
 ah(184502,{crs={93619},maps={630,634,641,646,650,680},requireSkill=186,type="s",g={
 q(38797,{lvl=10,qss={124498},requireSkill=186,g={
 r(184500,{requireSkill=186})}}),
 q(38802,{lvl=10,qss={124501},requireSkill=186,sourceQuests={38797,38799},g={
 r(184501,{requireSkill=186})}}),
-q(38805,{coords={
-[680]={{28.2,57}}},lvl=10,qgs={93777},requireSkill=186,sourceQuests={38802},g={
+q(38805,{coords=6800282005700,lvl=10,qgs={93777},requireSkill=186,sourceQuests={38802},g={
 r(184502,{requireSkill=186})}})}}),
 ah(184490,{crs={103514,104877},description="Best spot is in Valsharah during the 'Leystone Basilisks' World Quest.",maps={630,634,641,646,650,680},requireSkill=186,type="s",g={
 q(38785,{lvl=10,qss={124491},requireSkill=186,g={
@@ -8285,22 +7230,16 @@ r(184489,{requireSkill=186})}}),
 q(38794,{lvl=10,qgs={93735},requireSkill=186,sourceQuests={38791},g={
 r(184490,{requireSkill=186})}})}}),
 h(-45,{requireSkill=186,g={
-q(38901,{coords={
-[627]={{46.2,26.4}}},description="You must complete all of the Rank 1 Felslate mining techniques before this quest will become available.\n\nWARNING: Completion of the chain is required for Rank 2 Quest Items to drop.",lvl=10,qgs={93189},requireSkill=186,sourceQuests={38795,38796,38797}}),
-q(38798,{coords={
-[680]={{30,53.4}}},lvl=10,qgs={92264},requireSkill=186,sourceQuests={38901}}),
-q(38799,{coords={
-[680]={{30,53.4}}},lvl=10,maps={733},qgs={92264},requireSkill=186,sourceQuests={38798},g={
+q(38901,{coords=6270462002640,description="You must complete all of the Rank 1 Felslate mining techniques before this quest will become available.\n\nWARNING: Completion of the chain is required for Rank 2 Quest Items to drop.",lvl=10,qgs={93189},requireSkill=186,sourceQuests={38795,38796,38797}}),
+q(38798,{coords=6800300005340,lvl=10,qgs={92264},requireSkill=186,sourceQuests={38901}}),
+q(38799,{coords=6800300005340,lvl=10,maps={733},qgs={92264},requireSkill=186,sourceQuests={38798},g={
 i(126947,{b=1,requireSkill=186}),
 i(126940,{requireSkill=186})}}),
-q(38888,{coords={
-[627]={{46.2,26.4}}},description="You must complete all of the Rank 1 Leystone mining techniques before this quest will become available.\n\nWARNING: Completion of the chain is required for Rank 2 Quest Items to drop.",lvl=10,qgs={93189},requireSkill=186,sourceQuests={38777,38784,38785}}),
-q(38786,{coords={
-[650]={{55,84}}},lvl=10,qgs={93691},requireSkill=186,sourceQuests={38888},g={
+q(38888,{coords=6270462002640,description="You must complete all of the Rank 1 Leystone mining techniques before this quest will become available.\n\nWARNING: Completion of the chain is required for Rank 2 Quest Items to drop.",lvl=10,qgs={93189},requireSkill=186,sourceQuests={38777,38784,38785}}),
+q(38786,{coords=6500550008400,lvl=10,qgs={93691},requireSkill=186,sourceQuests={38888},g={
 i(128769,{requireSkill=186}),
 i(128767,{requireSkill=186,spellID=191910})}}),
-q(38787,{coords={
-[650]={{55,84}}},lvl=10,qgs={93691},requireSkill=186,sourceQuests={38786}})}})}}),
+q(38787,{coords=6500550008400,lvl=10,qgs={93691},requireSkill=186,sourceQuests={38786}})}})}}),
 x(8,{awp=80001,requireSkill=186,g={
 h(-12,{awp=100107,requireSkill=186,g={
 ach(18840,{requireSkill=186,g={
@@ -8324,35 +7263,27 @@ o(276622,{maps={862,863,864,895,896,942,1161,1165,1462},requireSkill=186,sym={{"
 o(276617,{maps={862,863,864,895,896,942,1161,1165,1462},requireSkill=186,sym={{"gather","itemID",152579}}}),
 o(276620,{maps={862,863,864,895,896,942,1462},requireSkill=186,sym={{"gather","itemID",152579}}})}}),
 ah(253335,{maps={862,863,864,895,896,942,1462},providers={{"o",276616},{"o",276621}},requireSkill=186,type="s",g={
-q(48752,{coords={
-[1161]={{75.01,7.61}}},description="Requires 50 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,g={
+q(48752,{coords=11610750100761,description="Requires 50 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,g={
 r(253334,{requireSkill=186}),
-o(291242,{coords={
-[895]={{78.2,49},{79,48.2},{79.2,47.3},{79.4,49.7},{79.7,47.4},{79.7,50.5},{79.8,46},{79.8,47.5},{80,49.6},{80.1,48.8},{80.5,49.6},{80.6,46.7},{80.8,49}}},requireSkill=186,g={
+o(291242,{coords={8950782004900,8950790004820,8950792004730,8950794004970,8950797004740,8950797005050,8950798004600,8950798004750,8950800004960,8950801004880,8950805004960,8950806004670,8950808004900},requireSkill=186,g={
 i(160902,{requireSkill=186})}})}}),
-q(51962,{coords={
-[1165]={{44,39}}},description="Requires 50 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,g={
+q(51962,{coords=11650440003900,description="Requires 50 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,g={
 r(253334,{requireSkill=186}),
 i(160941,{requireSkill=186})}}),
-q(48761,{coords={
-[1161]={{75.01,7.61}}},description="Requires 130 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,sourceQuests={48752},g={
+q(48761,{coords=11610750100761,description="Requires 130 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,sourceQuests={48752},g={
 r(253335,{requireSkill=186})}}),
-q(51964,{coords={
-[1165]={{44,39}}},description="Requires 130 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,sourceQuests={51962},g={
+q(51964,{coords=11650440003900,description="Requires 130 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,sourceQuests={51962},g={
 r(253335,{requireSkill=186})}})}}),
 ah(253344,{maps={862,863,864,895,896,942,1462},providers={{"o",276619}},requireSkill=186,type="s",g={
-q(48764,{coords={
-[1161]={{75.01,7.61}}},description="Requires 50 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,g={
+q(48764,{coords=11610750100761,description="Requires 50 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,g={
 r(253343,{requireSkill=186}),
 i(160904,{requireSkill=186})}}),
-q(51965,{coords={
-[1165]={{44,39}}},description="Requires 50 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,g={
+q(51965,{coords=11650440003900,description="Requires 50 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,g={
 r(253343,{requireSkill=186}),
 i(160943,{requireSkill=186})}}),
 q(48767,{description="This can drop from |cFFFFD700Monelite Seam|r at any mining level. You can only turn it in at Level 150 Kul Tiran Mining.",lvl=10,qss={160905},r=2,requireSkill=186,sourceQuests={48764},g={
 r(253344,{requireSkill=186})}}),
-q(51971,{coords={
-[1165]={{44,39}}},description="This can drop from |cFFFFD700Monelite Seam|r at any mining level. You can only turn it in at Level 150 Zandalari Mining.",lvl=10,qss={160944},r=1,requireSkill=186,sourceQuests={51965},g={
+q(51971,{coords=11650440003900,description="This can drop from |cFFFFD700Monelite Seam|r at any mining level. You can only turn it in at Level 150 Zandalari Mining.",lvl=10,qss={160944},r=1,requireSkill=186,sourceQuests={51965},g={
 r(253344,{requireSkill=186})}})}}),
 ah(296147,{awp=80200,maps={1355},providers={{"o",325873},{"o",325875}},requireSkill=186,type="s",g={
 q(56103,{lvl=50,qss={168939},r=2,requireSkill=186,g={
@@ -8372,55 +7303,43 @@ r(253340,{requireSkill=186})}}),
 q(52049,{description="This can drop from |cFFFFD700Platinum Deposits|r and |cFFFFD700Rich Platinum Deposits|r at any mining level. You can only turn it in at Level 150 Kul Tiran Mining.",lvl=10,qss={161085},r=2,requireSkill=186,sourceQuests={52044},g={
 i(161085,{b=1,requireSkill=186})}}),
 q(52053,{description="This can drop from |cFFFFD700Platinum Deposits|r and |cFFFFD700Rich Platinum Deposits|r at any mining level. You can only turn it in at Level 150 Zandalari Mining.",lvl=10,qss={161088},r=1,requireSkill=186,sourceQuests={52046}}),
-q(52050,{coords={
-[896]={{19.76,44.54}}},lvl=10,qgs={139746},r=2,requireSkill=186,sourceQuests={52049},g={
+q(52050,{coords=8960197604454,lvl=10,qgs={139746},r=2,requireSkill=186,sourceQuests={52049},g={
 r(253341,{requireSkill=186}),
 i(161082,{requireSkill=186})}}),
-q(52055,{coords={
-[864]={{27.6,69.8}}},lvl=10,qgs={139792},r=1,requireSkill=186,sourceQuests={52053},g={
+q(52055,{coords=8640276006980,lvl=10,qgs={139792},r=1,requireSkill=186,sourceQuests={52053},g={
 r(253341,{requireSkill=186}),
 i(161082,{requireSkill=186})}})}}),
 ah(253338,{maps={862,863,864,895,896,942,1462},providers={{"o",276617},{"o",276622}},requireSkill=186,type="s",g={
-q(51568,{coords={
-[1161]={{41.8,30},{73.4,8.4},{75,7.6}}},description="Requires 50 Kul'Tiran Mining\n73.4, 8.4 in Boralus is location of the Forge\n41.8, 30.0 in Tiragarde Sound is the location to get the Blessing",lvl=10,qgs={136091},r=2,requireSkill=186,g={
+q(51568,{coords={11610418003000,11610734000840,11610750000760},description="Requires 50 Kul'Tiran Mining\n73.4, 8.4 in Boralus is location of the Forge\n41.8, 30.0 in Tiragarde Sound is the location to get the Blessing",lvl=10,qgs={136091},r=2,requireSkill=186,g={
 r(253337,{requireSkill=186}),
 i(160974,{requireSkill=186}),
 i(161133,{requireSkill=186,spellID=141567}),
 i(160440,{requireSkill=186,spellID=271802})}}),
-q(52014,{coords={
-[1165]={{44,38.3},{44,39},{52.8,95.6}}},description="Requires 50 Zandalari Mining\n44.0, 38.3 in Daza'alor is location of the Forge\n52.8, 95.6 in Daza'alor harbor is the location to get the Blessing",lvl=10,qgs={122694},r=1,requireSkill=186,g={
+q(52014,{coords={11650440003830,11650440003900,11650528009560},description="Requires 50 Zandalari Mining\n44.0, 38.3 in Daza'alor is location of the Forge\n52.8, 95.6 in Daza'alor harbor is the location to get the Blessing",lvl=10,qgs={122694},r=1,requireSkill=186,g={
 r(253337,{requireSkill=186}),
 i(160974,{requireSkill=186}),
 i(161133,{requireSkill=186,spellID=141567}),
 i(160440,{requireSkill=186,spellID=271802})}}),
-q(48768,{coords={
-[1161]={{75.01,7.61}}},description="Requires 135 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,sourceQuests={51568},g={
+q(48768,{coords=11610750100761,description="Requires 135 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,sourceQuests={51568},g={
 r(253338,{requireSkill=186}),
 i(160453,{requireSkill=186})}}),
-q(52015,{coords={
-[1165]={{44,39}}},description="Requires 135 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,sourceQuests={52014},g={
+q(52015,{coords=11650440003900,description="Requires 135 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,sourceQuests={52014},g={
 r(253338,{requireSkill=186}),
 i(160453,{requireSkill=186})}})}}),
 ah(253347,{maps={862,863,864,895,896,942,1462},providers={{"o",276620}},requireSkill=186,type="s",g={
-q(48770,{coords={
-[1161]={{75,7.61},{75.2,14.3},{75.5,23.2}}},description="Requires 125 Kul'Tiran Mining\n75.25, 14.33 in Boralus is Harold Atkey Location\n75.51, 23.21 in Boralus is Franklin the Drunk Location\nWhen you visit Harold you want to buy \"Brennadam Apple Brand\".",lvl=10,qgs={136091},r=2,requireSkill=186,g={
+q(48770,{coords={11610750000761,11610752001430,11610755002320},description="Requires 125 Kul'Tiran Mining\n75.25, 14.33 in Boralus is Harold Atkey Location\n75.51, 23.21 in Boralus is Franklin the Drunk Location\nWhen you visit Harold you want to buy \"Brennadam Apple Brand\".",lvl=10,qgs={136091},r=2,requireSkill=186,g={
 r(253346,{requireSkill=186})}}),
-q(52016,{coords={
-[1165]={{44,39}}},description="Requires 125 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,g={
+q(52016,{coords=11650440003900,description="Requires 125 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,g={
 r(253346,{requireSkill=186})}}),
-q(51380,{coords={
-[1161]={{75.01,7.61}}},description="Requires 150 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,sourceQuests={48770}}),
-q(52017,{coords={
-[1165]={{44,39}}},description="Requires 150 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,sourceQuests={52016}}),
-q(51889,{coords={
-[1161]={{69.3,13},{70.4,9.67},{72.5,11.6},{74,12.7},{75.6,23.5}}},description="Requires 150 Kul'Tiran Mining.",lvl=10,qgs={139375},r=2,requireSkill=186,sourceQuests={51380},g={
+q(51380,{coords=11610750100761,description="Requires 150 Kul'Tiran Mining.",lvl=10,qgs={136091},r=2,requireSkill=186,sourceQuests={48770}}),
+q(52017,{coords=11650440003900,description="Requires 150 Zandalari Mining",lvl=10,qgs={122694},r=1,requireSkill=186,sourceQuests={52016}}),
+q(51889,{coords={11610693001300,11610704000967,11610725001160,11610740001270,11610756002350},description="Requires 150 Kul'Tiran Mining.",lvl=10,qgs={139375},r=2,requireSkill=186,sourceQuests={51380},g={
 r(253347,{requireSkill=186}),
 i(160998,{requireSkill=186}),
 i(160995,{requireSkill=186}),
 i(160996,{requireSkill=186}),
 i(160997,{requireSkill=186})}}),
-q(52043,{coords={
-[1165]={{52.7,84.3}}},description="Requires 150 Zandalari Mining",lvl=10,qgs={139634},r=1,requireSkill=186,sourceQuests={52017},g={
+q(52043,{coords=11650527008430,description="Requires 150 Zandalari Mining",lvl=10,qgs={139634},r=1,requireSkill=186,sourceQuests={52017},g={
 r(253347,{requireSkill=186}),
 i(160998,{requireSkill=186}),
 i(160995,{requireSkill=186}),
@@ -8502,24 +7421,17 @@ pn(57260,{cost={{"c",2035,1}},requireSkill=186}),
 pn(57262,{cost={{"c",2035,1}},requireSkill=186}),
 pn(57342,{cost={{"c",2035,1}},requireSkill=186})}}),
 h(-45,{requireSkill=186,g={
-q(70028,{coords={
-[2022]={{76.3,34.6}}},cost={{"i",197754,5}},lvl=10,qgs={187261},requireSkill=186}),
-q(70258,{coords={
-[2025]={{61.4,76.9}}},qgs={194843},requireSkill=186}),
-q(70192,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=186,sourceQuests={69979},g={
+q(70028,{coords=20220763003460,cost={{"i",197754,5}},lvl=10,qgs={187261},requireSkill=186}),
+q(70258,{coords=20250614007690,qgs={194843},requireSkill=186}),
+q(70192,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=186,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(72156,{coords={
-[2112]={{39,51.2}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(72156,{coords=21120390005120,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(199122,{b=1,isWeekly=1,requireSkill=186,spellID=386534})}}),
-q(70617,{coords={
-[2112]={{39,51.2}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(70617,{coords=21120390005120,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(199122,{b=1,isWeekly=1,requireSkill=186,spellID=386534})}}),
-q(70618,{coords={
-[2112]={{39,51.2}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(70618,{coords=21120390005120,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(199122,{b=1,isWeekly=1,requireSkill=186,spellID=386534})}}),
-q(72157,{coords={
-[2112]={{39,51.2}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(72157,{coords=21120390005120,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={185553},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(199122,{b=1,isWeekly=1,requireSkill=186,spellID=386534})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=186,g={
 r(388213,{awp=100005,cost={{"c",2035,1}},requireSkill=186}),
@@ -8592,20 +7504,15 @@ pn(100109,{cost={{"c",2793,1}},requireSkill=186}),
 pn(100158,{cost={{"c",2793,1}},requireSkill=186}),
 pn(100160,{cost={{"c",2793,1}},requireSkill=186})}}),
 h(-45,{requireSkill=186,g={
-q(83103,{coords={
-[2339]={{52.6,52.6}}},isWeekly=1,lvl=68,maxReputation={2544,5},qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(83103,{coords=23390526005260,isWeekly=1,lvl=68,maxReputation={2544,5},qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(224818,{b=1,requireSkill=186,spellID=454358})}}),
-q(83102,{coords={
-[2339]={{52.6,52.6}}},isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(83102,{coords=23390526005260,isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(224818,{b=1,requireSkill=186,spellID=454358})}}),
-q(83104,{coords={
-[2339]={{52.6,52.6}}},isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(83104,{coords=23390526005260,isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(224818,{b=1,requireSkill=186,spellID=454358})}}),
-q(83106,{coords={
-[2339]={{52.6,52.6}}},isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(83106,{coords=23390526005260,isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(224818,{b=1,requireSkill=186,spellID=454358})}}),
-q(83105,{coords={
-[2339]={{52.6,52.6}}},isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
+q(83105,{coords=23390526005260,isWeekly=1,lvl=68,qgs={219097},requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(224818,{b=1,requireSkill=186,spellID=454358})}}),
 q(91420,{awp=110200,description="Obtained the first time you harvest Desolate Deposit.",lvl=80,providers={{"o",523491},{"o",523512}},qss={246504},requireSkill=186})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=186,g={
@@ -8616,29 +7523,21 @@ r(442329,{cost={{"c",2793,1}},requireSkill=186,skillID=2881}),
 r(442332,{cost={{"c",2793,1}},requireSkill=186,skillID=2881}),
 r(442333,{cost={{"c",2793,1}},requireSkill=186,skillID=2881})}}),
 h(-56,{requireSkill=186,g={
-o(455957,{coords={
-[2215]={{46.1,64.4}}},questID=83910,requireSkill=186,g={
+o(455957,{coords=22150461006440,questID=83910,requireSkill=186,g={
 i(226336,{b=1,requireSkill=186,spellID=458733})}}),
-o(455956,{coords={
-[2215]={{43.1,56.8}}},questID=83911,requireSkill=186,g={
+o(455956,{coords=22150431005680,questID=83911,requireSkill=186,g={
 i(226337,{b=1,requireSkill=186,spellID=458733})}}),
-o(455960,{coords={
-[2339]={{36.6,79.3}}},questID=83907,requireSkill=186,g={
+o(455960,{coords=23390366007930,questID=83907,requireSkill=186,g={
 i(226333,{b=1,requireSkill=186,spellID=458733})}}),
-o(455959,{coords={
-[2214]={{45.2,27.5}}},questID=83908,requireSkill=186,g={
+o(455959,{coords=22140452002750,questID=83908,requireSkill=186,g={
 i(226334,{b=1,requireSkill=186,spellID=458733})}}),
-o(455961,{coords={
-[2248]={{58.2,62}}},questID=83906,requireSkill=186,g={
+o(455961,{coords=22480582006200,questID=83906,requireSkill=186,g={
 i(226332,{b=1,requireSkill=186,spellID=458733})}}),
-o(455955,{coords={
-[2213]={{46.8,21.7}}},questID=83912,requireSkill=186,g={
+o(455955,{coords=22130468002170,questID=83912,requireSkill=186,g={
 i(226338,{b=1,requireSkill=186,spellID=458733})}}),
-o(455954,{coords={
-[2216]={{48,40.6}}},questID=83913,requireSkill=186,g={
+o(455954,{coords=22160480004060,questID=83913,requireSkill=186,g={
 i(226339,{b=1,requireSkill=186,spellID=458733})}}),
-o(455958,{coords={
-[2214]={{62,66.2}}},questID=83909,requireSkill=186,g={
+o(455958,{coords=22140620006620,questID=83909,requireSkill=186,g={
 i(226335,{b=1,requireSkill=186,spellID=458733})}})}}),
 h(-246,{requireSkill=186,g={
 q(83733,{description="Requires a crafting order from Inscription.",isWeekly=1,qss={222553},requireSkill=186,g={
@@ -8703,47 +7602,34 @@ pn(105566,{cost={{"c",3158,1}},requireSkill=186}),
 pn(105522,{cost={{"c",3158,1}},requireSkill=186}),
 pn(105524,{cost={{"c",3158,1}},requireSkill=186})}}),
 h(-45,{requireSkill=186,sharedDescription="Requires 25 Skill.",g={
-q(93706,{coords={
-[2393]={{42.6,52.9}}},isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
+q(93706,{coords=23930426005290,isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
 i(263463,{b=1,requireSkill=186,spellID=1270538})}}),
-q(93708,{coords={
-[2393]={{42.6,52.9}}},isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
+q(93708,{coords=23930426005290,isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
 i(263463,{b=1,requireSkill=186,spellID=1270538})}}),
-q(93705,{coords={
-[2393]={{42.6,52.9}}},isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
+q(93705,{coords=23930426005290,isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
 i(263463,{b=1,requireSkill=186,spellID=1270538})}}),
-q(93707,{coords={
-[2393]={{42.6,52.9}}},isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
+q(93707,{coords=23930426005290,isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
 i(263463,{b=1,requireSkill=186,spellID=1270538})}}),
-q(93709,{coords={
-[2393]={{42.6,52.9}}},isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
+q(93709,{coords=23930426005290,isWeekly=1,lvl=78,qgs={241455},requireSkill=186,g={
 i(263463,{b=1,requireSkill=186,spellID=1270538})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=186,g={
 r(1225392,{cost={{"c",3158,1}},requireSkill=186})}}),
 h(-56,{requireSkill=186,g={
-o(525908,{coords={
-[2536]={{33.6,65.4}}},questID=89149,requireSkill=186,g={
+o(525908,{coords=25360336006540,questID=89149,requireSkill=186,g={
 i(238601,{b=1,requireSkill=186,spellID=1225656})}}),
-o(525909,{coords={
-[2444]={{28.8,38.5}}},questID=89148,requireSkill=186,g={
+o(525909,{coords=24440288003850,questID=89148,requireSkill=186,g={
 i(238600,{b=1,requireSkill=186,spellID=1225656})}}),
-o(525911,{coords={
-[2444]={{54.2,51.6}}},questID=89146,requireSkill=186,g={
+o(525911,{coords=24440542005160,questID=89146,requireSkill=186,g={
 i(238598,{b=1,requireSkill=186,spellID=1225656})}}),
-o(525913,{coords={
-[2444]={{30.5,69.1}}},questID=89144,requireSkill=186,g={
+o(525913,{coords=24440305006910,questID=89144,requireSkill=186,g={
 i(238596,{b=1,requireSkill=186,spellID=1225656})}}),
-o(525910,{coords={
-[2395]={{38,45.4}}},questID=89147,requireSkill=186,g={
+o(525910,{coords=23950380004540,questID=89147,requireSkill=186,g={
 i(238599,{b=1,requireSkill=186,spellID=1225656})}}),
-o(525906,{coords={
-[2413]={{38.8,65.9}}},questID=89151,requireSkill=186,g={
+o(525906,{coords=24130388006590,questID=89151,requireSkill=186,g={
 i(238603,{b=1,requireSkill=186,spellID=1225656})}}),
-o(525912,{coords={
-[2437]={{42,46.5}}},questID=89145,requireSkill=186,g={
+o(525912,{coords=24370420004650,questID=89145,requireSkill=186,g={
 i(238597,{b=1,requireSkill=186,spellID=1225656})}}),
-o(525907,{coords={
-[2444]={{34.2,76}}},questID=89150,requireSkill=186,g={
+o(525907,{coords=24440342007600,questID=89150,requireSkill=186,g={
 i(238602,{b=1,requireSkill=186,spellID=1225656})}})}}),
 h(-246,{requireSkill=186,g={
 q(95135,{description="Requires a crafting order from Inscription.",isWeekly=1,qss={245762},requireSkill=186,g={
@@ -8780,8 +7666,7 @@ r(247844,{requireSkill=393}),
 crit(61486,{achID=18834,awp=100107,id=2,providers={{"i",151868}},requireSkill=393})}})}}),
 ah(194161,{requireSkill=393,type="s",g={
 q(40131,{lvl=10,maps={630,634,641,650,680},qss={129860},requireSkill=393}),
-q(40132,{coords={
-[627]={{35.9,28.6}}},lvl=10,qgs={93541},requireSkill=393,sourceQuests={40131},g={
+q(40132,{coords=6270359002860,lvl=10,qgs={93541},requireSkill=393,sourceQuests={40131},g={
 r(194161,{requireSkill=393})}})}}),
 ah(194162,{requireSkill=393,type="s",g={
 q(40133,{lvl=10,maps={630,634,641,650,680},qss={129864},requireSkill=393,sourceQuests={40132}}),
@@ -8802,26 +7687,19 @@ r(194163,{requireSkill=393}),
 crit(61489,{achID=18834,awp=100107,id=5,providers={{"s",194163}},requireSkill=393})}})}}),
 ah(194164,{requireSkill=393,type="s",g={
 q(40141,{lvl=10,maps={630,634,641,650,680},qss={129862},requireSkill=393}),
-q(40142,{coords={
-[627]={{35.8,28.6}}},lvl=10,qgs={93541},requireSkill=393,sourceQuests={40141},g={
+q(40142,{coords=6270358002860,lvl=10,qgs={93541},requireSkill=393,sourceQuests={40141},g={
 r(194164,{requireSkill=393})}})}}),
 ah(194165,{requireSkill=393,type="s",g={
 q(40143,{lvl=10,maps={630,634,641,650,680},qss={129865},requireSkill=393,sourceQuests={40142}}),
-q(40144,{coords={
-[627]={{35.9,28.5}}},lvl=10,qgs={93541},requireSkill=393,sourceQuests={40143}}),
-q(40145,{coords={
-[630]={{47,45.2}}},lvl=10,qgs={98791},requireSkill=393,sourceQuests={40144},g={
+q(40144,{coords=6270359002850,lvl=10,qgs={93541},requireSkill=393,sourceQuests={40143}}),
+q(40145,{coords=6300470004520,lvl=10,qgs={98791},requireSkill=393,sourceQuests={40144},g={
 r(194165,{requireSkill=393})}})}}),
 ah(194166,{requireSkill=393,type="s",g={
-q(40146,{coords={
-[627]={{35.9,28.5}}},lvl=10,qgs={93541},requireSkill=393,sourceQuests={40143}}),
-q(40147,{coords={
-[634]={{45.7,25.6}}},lvl=10,qgs={98721},requireSkill=393,sourceQuests={40146},g={
+q(40146,{coords=6270359002850,lvl=10,qgs={93541},requireSkill=393,sourceQuests={40143}}),
+q(40147,{coords=6340457002560,lvl=10,qgs={98721},requireSkill=393,sourceQuests={40146},g={
 i(129910,{requireSkill=393})}}),
-q(40148,{coords={
-[634]={{45.7,25.6}}},lvl=10,qgs={98721},requireSkill=393,sourceQuests={40146}}),
-q(40149,{coords={
-[634]={{45.7,25.6}}},lvl=10,qgs={98721},requireSkill=393,sourceQuests={40147,40148},sym={{"select","itemID",130102}},g={
+q(40148,{coords=6340457002560,lvl=10,qgs={98721},requireSkill=393,sourceQuests={40146}}),
+q(40149,{coords=6340457002560,lvl=10,qgs={98721},requireSkill=393,sourceQuests={40147,40148},sym={{"select","itemID",130102}},g={
 toy(130102,{b=1,requireSkill=393})}}),
 q(40151,{lvl=10,maps={630,634,641,650,680},qss={129867},requireSkill=393,sourceQuests={40145}}),
 q(40152,{lvl=10,maps={627},qgs={93541},requireSkill=393,sourceQuests={40151}}),
@@ -8849,22 +7727,18 @@ ach(18835,{requireSkill=393,g={
 crit(61493,{achID=18835,id=1,providers={{"s",302016}},requireSkill=393,sourceQuests={56565,56566},sqreq=1}),
 crit(61494,{achID=18835,id=2,providers={{"s",302011}},requireSkill=393,sourceQuests={56562,56563},sqreq=1})}})}}),
 ah(257153,{requireSkill=393,type="s",g={
-q(52227,{coords={
-[1161]={{75.8,13.1}}},description="Requires 50 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
+q(52227,{coords=11610758001310,description="Requires 50 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
 r(257153,{requireSkill=393}),
 i(161427,{requireSkill=393})}}),
-q(52216,{coords={
-[1165]={{43.8,34.7}}},description="Requires 50 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,g={
+q(52216,{coords=11650438003470,description="Requires 50 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,g={
 r(257153,{requireSkill=393}),
 i(161434,{requireSkill=393})}})}}),
 ah(257154,{requireSkill=393,type="s",g={
-q(52228,{coords={
-[1161]={{75.8,13.1}}},description="Requires 150 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
+q(52228,{coords=11610758001310,description="Requires 150 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
 r(257154,{requireSkill=393}),
 i(161429,{requireSkill=393}),
 crit(61495,{achID=18835,awp=100107,id=3,providers={{"s",257154}},requireSkill=393})}}),
-q(52217,{coords={
-[1165]={{43.8,34.7}}},description="Requires 150 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,sourceQuests={52216},g={
+q(52217,{coords=11650438003470,description="Requires 150 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,sourceQuests={52216},g={
 r(257154,{requireSkill=393}),
 i(161435,{requireSkill=393})}})}}),
 ah(302016,{awp=80200,requireSkill=393,type="s",g={
@@ -8878,12 +7752,10 @@ r(302011,{requireSkill=393,skillID=2557})}}),
 q(56563,{lvl=50,qss={169772},r=1,requireSkill=393,g={
 r(302011,{requireSkill=393,skillID=2557})}})}}),
 ah(257147,{requireSkill=393,type="s",g={
-q(52223,{coords={
-[1161]={{75.8,13.1}}},description="Requires 50 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
+q(52223,{coords=11610758001310,description="Requires 50 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
 r(257147,{requireSkill=393}),
 i(161423,{requireSkill=393})}}),
-q(51575,{coords={
-[1165]={{43.8,34.7}}},description="Requires 50 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,g={
+q(51575,{coords=11650438003470,description="Requires 50 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,g={
 r(257147,{requireSkill=393}),
 i(161430,{requireSkill=393})}})}}),
 ah(257148,{requireSkill=393,type="s",g={
@@ -8893,22 +7765,18 @@ q(52224,{description="Requires 150 Kul Tiran Skinning to get the item.",lvl=10,q
 r(257148,{requireSkill=393}),
 crit(61496,{achID=18835,awp=100107,id=4,providers={{"s",257148}},requireSkill=393})}})}}),
 ah(257150,{requireSkill=393,type="s",g={
-q(52225,{coords={
-[1161]={{75.8,13.1}}},description="Requires 50 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
+q(52225,{coords=11610758001310,description="Requires 50 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
 r(257150,{requireSkill=393}),
 i(161425,{requireSkill=393})}}),
-q(52214,{coords={
-[1165]={{43.8,34.7}}},description="Requires 50 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,g={
+q(52214,{coords=11650438003470,description="Requires 50 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,g={
 r(257150,{requireSkill=393}),
 i(161432,{requireSkill=393})}})}}),
 ah(257151,{requireSkill=393,type="s",g={
-q(52226,{coords={
-[1161]={{75.8,13.1}}},description="Requires 150 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
+q(52226,{coords=11610758001310,description="Requires 150 Kul Tiran Skinning.",lvl=10,qgs={136061},r=2,requireSkill=393,g={
 r(257151,{requireSkill=393}),
 i(161426,{requireSkill=393}),
 crit(61497,{achID=18835,awp=100107,id=5,providers={{"s",257151}},requireSkill=393})}}),
-q(52215,{coords={
-[1165]={{43.8,34.7}}},description="Requires 150 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,sourceQuests={52214},g={
+q(52215,{coords=11650438003470,description="Requires 150 Zandalari Skinning",lvl=10,qgs={122699},r=1,requireSkill=393,sourceQuests={52214},g={
 r(257151,{requireSkill=393}),
 i(161433,{requireSkill=393})}})}})}}),
 x(10,{awp=100002,requireSkill=393,g={
@@ -8952,30 +7820,18 @@ crit(61472,{achID=18831,cost={{"i",193906,1}},id=36,providers={{"n",204841}},req
 crit(61444,{achID=18831,id=9,providers={{"n",193881}}})}}),
 ach(18832,{requireSkill=393,sym={{"partial_achievement",18833}}}),
 ach(18833,{requireSkill=393,g={
-crit(61473,{achID=18833,coords={
-[2024]={{23.2,33.8}}},cost={{"i",193906,1}},id=1,providers={{"n",194489}},requireSkill=393}),
-crit(61474,{achID=18833,coords={
-[2024]={{64.7,30.7}}},cost={{"i",193906,1}},id=2,providers={{"n",194491}},requireSkill=393}),
-crit(61475,{achID=18833,coords={
-[2023]={{55,55.2}}},cost={{"i",193906,1}},id=3,providers={{"n",195465}},requireSkill=393}),
-crit(61476,{achID=18833,coords={
-[2025]={{48.2,50.7}}},cost={{"i",193906,1}},id=4,providers={{"n",195472}},requireSkill=393}),
-crit(61477,{achID=18833,coords={
-[2022]={{54.7,58.8}}},cost={{"i",193906,1}},id=5,providers={{"n",195492}},requireSkill=393}),
-crit(61478,{achID=18833,coords={
-[2022]={{44.8,78.2}}},cost={{"i",193906,1}},id=6,providers={{"n",195509}},requireSkill=393}),
-crit(61479,{achID=18833,coords={
-[2025]={{56.2,70.6}}},cost={{"i",193906,1}},id=7,providers={{"n",195518}},requireSkill=393}),
-crit(61480,{achID=18833,coords={
-[2023]={{24.7,58.7}}},cost={{"i",193906,1}},id=8,providers={{"n",195541}},requireSkill=393}),
-crit(61481,{achID=18833,coords={
-[2151]={{40.8,60.7}}},cost={{"i",193906,1}},id=9,providers={{"n",202436}},requireSkill=393}),
-crit(61482,{achID=18833,coords={
-[2151]={{44.7,40}}},cost={{"i",193906,1}},id=10,providers={{"n",202441}},requireSkill=393}),
-crit(61483,{achID=18833,coords={
-[2133]={{59.6,39.5}}},cost={{"i",193906,1}},id=11,providers={{"n",204821}},requireSkill=393}),
-crit(61484,{achID=18833,coords={
-[2133]={{43.8,48}}},cost={{"i",193906,1}},id=12,providers={{"n",204831}},requireSkill=393})}})}}),
+crit(61473,{achID=18833,coords=20240232003380,cost={{"i",193906,1}},id=1,providers={{"n",194489}},requireSkill=393}),
+crit(61474,{achID=18833,coords=20240647003070,cost={{"i",193906,1}},id=2,providers={{"n",194491}},requireSkill=393}),
+crit(61475,{achID=18833,coords=20230550005520,cost={{"i",193906,1}},id=3,providers={{"n",195465}},requireSkill=393}),
+crit(61476,{achID=18833,coords=20250482005070,cost={{"i",193906,1}},id=4,providers={{"n",195472}},requireSkill=393}),
+crit(61477,{achID=18833,coords=20220547005880,cost={{"i",193906,1}},id=5,providers={{"n",195492}},requireSkill=393}),
+crit(61478,{achID=18833,coords=20220448007820,cost={{"i",193906,1}},id=6,providers={{"n",195509}},requireSkill=393}),
+crit(61479,{achID=18833,coords=20250562007060,cost={{"i",193906,1}},id=7,providers={{"n",195518}},requireSkill=393}),
+crit(61480,{achID=18833,coords=20230247005870,cost={{"i",193906,1}},id=8,providers={{"n",195541}},requireSkill=393}),
+crit(61481,{achID=18833,coords=21510408006070,cost={{"i",193906,1}},id=9,providers={{"n",202436}},requireSkill=393}),
+crit(61482,{achID=18833,coords=21510447004000,cost={{"i",193906,1}},id=10,providers={{"n",202441}},requireSkill=393}),
+crit(61483,{achID=18833,coords=21330596003950,cost={{"i",193906,1}},id=11,providers={{"n",204821}},requireSkill=393}),
+crit(61484,{achID=18833,coords=21330438004800,cost={{"i",193906,1}},id=12,providers={{"n",204831}},requireSkill=393})}})}}),
 h(-746,{requireSkill=393,g={
 pn(34759,{cost={{"c",2033,1}},requireSkill=393}),
 pn(34757,{cost={{"c",2033,1}},requireSkill=393}),
@@ -8988,26 +7844,18 @@ pn(34687,{cost={{"c",2033,1}},requireSkill=393}),
 pn(34689,{cost={{"c",2033,1}},requireSkill=393}),
 pn(34726,{cost={{"c",2033,1}},requireSkill=393})}}),
 h(-45,{requireSkill=393,g={
-q(70363,{coords={
-[2022]={{76.7,34.8}}},description="Do NOT skin any Dragon Isles creatures. This quest can only be picked up PRIOR to learning Dragon Isles Skinning.",lc={1,"spellID",366263},lvl=10,qgs={192558},requireSkill=393}),
-q(70034,{coords={
-[2022]={{76.6,34.8}}},cost={{"i",193252,3}},lvl=10,qgs={192558},requireSkill=393}),
-q(70259,{coords={
-[2022]={{73.3,69.7}}},qgs={194844},requireSkill=393}),
-q(70193,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=393,sourceQuests={69979},g={
+q(70363,{coords=20220767003480,description="Do NOT skin any Dragon Isles creatures. This quest can only be picked up PRIOR to learning Dragon Isles Skinning.",lc={1,"spellID",366263},lvl=10,qgs={192558},requireSkill=393}),
+q(70034,{coords=20220766003480,cost={{"i",193252,3}},lvl=10,qgs={192558},requireSkill=393}),
+q(70259,{coords=20220733006970,qgs={194844},requireSkill=393}),
+q(70193,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=393,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(72158,{coords={
-[2112]={{28.8,60.4}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
+q(72158,{coords=21120288006040,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
 i(199128,{b=1,isWeekly=1,requireSkill=393,spellID=386535})}}),
-q(70619,{coords={
-[2112]={{28.8,60.4}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
+q(70619,{coords=21120288006040,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
 i(199128,{b=1,isWeekly=1,requireSkill=393,spellID=386535})}}),
-q(72159,{coords={
-[2112]={{28.8,60.4}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
+q(72159,{coords=21120288006040,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
 i(199128,{b=1,isWeekly=1,requireSkill=393,spellID=386535})}}),
-q(70620,{coords={
-[2112]={{28.8,60.4}}},isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
+q(70620,{coords=21120288006040,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={193846},requireSkill=393,sharedDescription="Requires 25 Skill.",g={
 i(199128,{b=1,isWeekly=1,requireSkill=393,spellID=386535})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=393,g={
 r(383090,{cost={{"c",2033,1}},requireSkill=393,skillID=2834}),
@@ -9058,20 +7906,15 @@ pn(96830,{cost={{"c",2794,1}},requireSkill=393}),
 pn(96799,{cost={{"c",2794,1}},requireSkill=393}),
 pn(96767,{cost={{"c",2794,1}},requireSkill=393})}}),
 h(-45,{requireSkill=393,g={
-q(83097,{coords={
-[2339]={{54.5,57.6}}},isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
+q(83097,{coords=23390545005760,isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
 i(224807,{b=1,requireSkill=393,spellID=454023})}}),
-q(83100,{coords={
-[2339]={{54.5,57.6}}},isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
+q(83100,{coords=23390545005760,isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
 i(224807,{b=1,requireSkill=393,spellID=454023})}}),
-q(82993,{coords={
-[2339]={{54.5,57.6}}},isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
+q(82993,{coords=23390545005760,isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
 i(224807,{b=1,requireSkill=393,spellID=454023})}}),
-q(83098,{coords={
-[2339]={{54.5,57.6}}},isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
+q(83098,{coords=23390545005760,isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
 i(224807,{b=1,requireSkill=393,spellID=454023})}}),
-q(82992,{coords={
-[2339]={{54.5,57.6}}},isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
+q(82992,{coords=23390545005760,isWeekly=1,lvl=68,qgs={219083},requireSkill=393,g={
 i(224807,{b=1,requireSkill=393,spellID=454023})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=393,g={
 r(442647,{cost={{"c",2794,1}},requireSkill=393,skillID=2882}),
@@ -9094,29 +7937,21 @@ r(440977,{cost={{"c",2794,1}},requireSkill=393}),
 r(442644,{cost={{"c",2794,1}},requireSkill=393,skillID=2882}),
 r(442655,{cost={{"c",2794,1}},requireSkill=393,skillID=2882})}}),
 h(-56,{requireSkill=393,g={
-o(455948,{coords={
-[2215]={{42.2,53.9}}},questID=83919,requireSkill=393,g={
+o(455948,{coords=22150422005390,questID=83919,requireSkill=393,g={
 i(226345,{b=1,requireSkill=393,spellID=458734})}}),
-o(455949,{coords={
-[2215]={{49.3,62.1}}},questID=83918,requireSkill=393,g={
+o(455949,{coords=22150493006210,questID=83918,requireSkill=393,g={
 i(226344,{b=1,requireSkill=393,spellID=458734})}}),
-o(455951,{coords={
-[2214]={{43.1,28.3}}},questID=83916,requireSkill=393,g={
+o(455951,{coords=22140431002830,questID=83916,requireSkill=393,g={
 i(226342,{b=1,requireSkill=393,spellID=458734})}}),
-o(455946,{coords={
-[2255]={{56.5,55.2}}},questID=83921,requireSkill=393,g={
+o(455946,{coords=22550565005520,questID=83921,requireSkill=393,g={
 i(226347,{b=1,requireSkill=393,spellID=458734})}}),
-o(455953,{coords={
-[2339]={{28.7,51.7}}},questID=83914,requireSkill=393,g={
+o(455953,{coords=23390287005170,questID=83914,requireSkill=393,g={
 i(226340,{b=1,requireSkill=393,spellID=458734})}}),
-o(455952,{coords={
-[2248]={{60,28}}},questID=83915,requireSkill=393,g={
+o(455952,{coords=22480600002800,questID=83915,requireSkill=393,g={
 i(226341,{b=1,requireSkill=393,spellID=458734})}}),
-o(455950,{coords={
-[2214]={{61.5,61.9}}},questID=83917,requireSkill=393,g={
+o(455950,{coords=22140615006190,questID=83917,requireSkill=393,g={
 i(226343,{b=1,requireSkill=393,spellID=458734})}}),
-o(455947,{coords={
-[2213]={{45.5,49.4}}},questID=83920,requireSkill=393,g={
+o(455947,{coords=22130455004940,questID=83920,requireSkill=393,g={
 i(226346,{b=1,requireSkill=393,spellID=458734})}})}}),
 h(-246,{requireSkill=393,g={
 q(83734,{description="Requires a crafting order from Inscription.",isWeekly=1,qss={222649},requireSkill=393,g={
@@ -9154,20 +7989,15 @@ pn(106119,{cost={{"c",3159,1}},requireSkill=393}),
 pn(106089,{cost={{"c",3159,1}},requireSkill=393}),
 pn(106057,{cost={{"c",3159,1}},requireSkill=393})}}),
 h(-45,{requireSkill=393,g={
-q(93713,{coords={
-[2393]={{43.2,55.6}}},isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
+q(93713,{coords=23930432005560,isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
 i(263461,{b=1,requireSkill=393,spellID=1270539})}}),
-q(93714,{coords={
-[2393]={{43.2,55.6}}},isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
+q(93714,{coords=23930432005560,isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
 i(263461,{b=1,requireSkill=393,spellID=1270539})}}),
-q(93712,{coords={
-[2393]={{43.2,55.6}}},isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
+q(93712,{coords=23930432005560,isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
 i(263461,{b=1,requireSkill=393,spellID=1270539})}}),
-q(93710,{coords={
-[2393]={{43.2,55.6}}},isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
+q(93710,{coords=23930432005560,isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
 i(263461,{b=1,requireSkill=393,spellID=1270539})}}),
-q(93711,{coords={
-[2393]={{43.2,55.6}}},isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
+q(93711,{coords=23930432005560,isWeekly=1,lvl=78,qgs={243527},requireSkill=393,g={
 i(263461,{b=1,requireSkill=393,spellID=1270539})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=393,g={
 r(1226037,{cost={{"c",3159,1}},requireSkill=393,skillID=2917}),
@@ -9182,29 +8012,21 @@ r(1223388,{cost={{"c",3159,1}},requireSkill=393}),
 r(1225942,{cost={{"c",3159,1}},requireSkill=393,skillID=2917}),
 r(1225941,{cost={{"c",3159,1}},requireSkill=393,skillID=2917})}}),
 h(-56,{requireSkill=393,g={
-o(525891,{coords={
-[2437]={{33.1,79.1}}},questID=89172,requireSkill=393,g={
+o(525891,{coords=24370331007910,questID=89172,requireSkill=393,g={
 i(238634,{b=1,requireSkill=393,spellID=1225646})}}),
-o(525893,{coords={
-[2437]={{40.4,36}}},questID=89170,requireSkill=393,g={
+o(525893,{coords=24370404003600,questID=89170,requireSkill=393,g={
 i(238632,{b=1,requireSkill=393,spellID=1225646})}}),
-o(525896,{coords={
-[2536]={{44.9,45.2}}},questID=89167,requireSkill=393,g={
+o(525896,{coords=25360449004520,questID=89167,requireSkill=393,g={
 i(238629,{b=1,requireSkill=393,spellID=1225646})}}),
-o(525897,{coords={
-[2413]={{76,51.1}}},questID=89166,requireSkill=393,g={
+o(525897,{coords=24130760005110,questID=89166,requireSkill=393,g={
 i(238628,{b=1,requireSkill=393,spellID=1225646})}}),
-o(525895,{coords={
-[2413]={{69.5,49.2}}},questID=89168,requireSkill=393,g={
+o(525895,{coords=24130695004920,questID=89168,requireSkill=393,g={
 i(238630,{b=1,requireSkill=393,spellID=1225646})}}),
-o(525892,{coords={
-[2393]={{43.2,55.7}}},questID=89171,requireSkill=393,g={
+o(525892,{coords=23930432005570,questID=89171,requireSkill=393,g={
 i(238633,{b=1,requireSkill=393,spellID=1225646})}}),
-o(525890,{coords={
-[2395]={{48.4,76.3}}},questID=89173,requireSkill=393,g={
+o(525890,{coords=23950484007630,questID=89173,requireSkill=393,g={
 i(238635,{b=1,requireSkill=393,spellID=1225655})}}),
-o(525894,{coords={
-[2444]={{45.5,42.4}}},questID=89169,requireSkill=393,g={
+o(525894,{coords=24440455004240,questID=89169,requireSkill=393,g={
 i(238631,{b=1,requireSkill=393,spellID=1225646})}})}}),
 h(-246,{requireSkill=393,g={
 q(95136,{description="Requires a crafting order from Inscription.",isWeekly=1,qss={245828},requireSkill=393,g={
@@ -9259,32 +8081,21 @@ crit(61742,{achID=18903,id=28,providers={{"i",42178}}}),
 crit(61743,{achID=18903,id=29,providers={{"s",56000}}}),
 crit(61734,{achID=18903,id=30,providers={{"i",10321}}}),
 crit(61744,{achID=18903,id=31,providers={{"i",10323}}})}})}}),
-h(-823,{coords={
-[47]={{49.06,33.58}},
-[56]={{57.11,37.52}},
-[76]={{10.77,74.71}},
-[89]={{43.1,80.27},{48.05,18.54}},
-[95]={{13.13,26.23}},
-[108]={{45.02,23.54}}},requireSkill=197,sym={{"select","itemID",14342}}}),
+h(-823,{coords={470490603358,560571103752,760107707471,890431008027,890480501854,950131302623,1080450202354},requireSkill=197,sym={{"select","itemID",14342}}}),
 x(2,{awp=20003,requireSkill=197,g={
 h(-12,{awp=100007,requireSkill=197,g={
 ach(17499,{requireSkill=197,rwp=100007,sourceQuests={10831,10832,10833},sqreq=1,u=2})}}),
 h(-45,{awp=20005,requireSkill=197,rwp=40003,u=2,g={
-q(10831,{altQuests={10832,10833},coords={
-[111]={{66.5,69.3}}},description="Upon finishing this quest, you will become a Mooncloth Tailor.",maps={102},qgs={22208},requireSkill=197,u=2,g={
-qo(1,{coords={
-[102]={{80,65}}},providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197,u=2}),
+q(10831,{altQuests={10832,10833},coords=1110665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",maps={102},qgs={22208},requireSkill=197,u=2,g={
+qo(1,{coords=1020800006500,providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197,u=2}),
 r(26798,{requireSkill=197,u=2}),
 i(31522,{requireSkill=197,u=2,g={
 i(31524,{requireSkill=197,spellID=38614,u=2}),
 i(31525,{requireSkill=197,u=2})}})}}),
-q(10833,{altQuests={10831,10832},coords={
-[111]={{66.6,68.2}}},description="Upon finishing this quest, you will become a Shadoweave Tailor.",maps={104},qgs={22212},requireSkill=197,u=2,g={
-qo(1,{coords={
-[104]={{58,71}}},providers={{"i",31736}},requireSkill=197,u=2}),
+q(10833,{altQuests={10831,10832},coords=1110666006820,description="Upon finishing this quest, you will become a Shadoweave Tailor.",maps={104},qgs={22212},requireSkill=197,u=2,g={
+qo(1,{coords=1040580007100,providers={{"i",31736}},requireSkill=197,u=2}),
 r(26801,{requireSkill=197,u=2})}}),
-q(10832,{altQuests={10831,10833},coords={
-[111]={{66.6,68.4}}},description="Upon finishing this quest, you will become a Spellfire Tailor.",maps={109},qgs={22213},requireSkill=197,u=2,g={
+q(10832,{altQuests={10831,10833},coords=1110666006840,description="Upon finishing this quest, you will become a Spellfire Tailor.",maps={109},qgs={22213},requireSkill=197,u=2,g={
 qo(1,{crs={22408},providers={{"i",31741},{"i",31742}},requireSkill=197,u=2}),
 r(26797,{requireSkill=197,u=2})}})}})}}),
 x(3,{awp=30003,requireSkill=197,g={
@@ -9304,8 +8115,7 @@ h(-45,{awp=60002,requireSkill=197,g={
 q(36236,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qss={114972},r=2,requireSkill=197}),
 q(36301,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qss={114973},r=1,requireSkill=197})}})}}),
 x(7,{awp=70003,requireSkill=197,g={
-q(38944,{coords={
-[627]={{35.2,34.2}}},cost={{"i",124437,10}},lvl=10,qgs={93542},requireSkill=197,g={
+q(38944,{coords=6270352003420,cost={{"i",124437,10}},lvl=10,qgs={93542},requireSkill=197,g={
 r(195126,{collectible=false,requireSkill=197,rwp=80001,u=2}),
 r(264628,{awp=80001,requireSkill=197}),
 r(330252,{awp=90001,requireSkill=197,skillID=2534}),
@@ -9313,34 +8123,25 @@ r(330253,{awp=90001,requireSkill=197,skillID=2534}),
 r(330254,{awp=90001,requireSkill=197,skillID=2534}),
 r(330255,{awp=90001,requireSkill=197,skillID=2534}),
 r(330256,{awp=90001,requireSkill=197,skillID=2534})}}),
-q(38945,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93542},requireSkill=197,sourceQuests={38944},g={
+q(38945,{coords=6270352003420,lvl=10,qgs={93542},requireSkill=197,sourceQuests={38944},g={
 r(185920,{learnedAt=20,requireSkill=197,skillID=2534}),
 r(185919,{learnedAt=20,requireSkill=197,skillID=2534}),
 i(127294,{requireSkill=197,spellID=103583}),
 r(186738,{requireSkill=197,u=5}),
-o(242636,{coords={
-[627]={{35.5,34.5}}},requireSkill=197,g={
+o(242636,{coords=6270355003450,requireSkill=197,g={
 i(127289,{requireSkill=197})}}),
-o(242638,{coords={
-[627]={{35.5,34.5}}},requireSkill=197,g={
+o(242638,{coords=6270355003450,requireSkill=197,g={
 i(127291,{requireSkill=197})}}),
-o(242633,{coords={
-[627]={{35.5,34}}},requireSkill=197,g={
+o(242633,{coords=6270355003400,requireSkill=197,g={
 i(127286,{requireSkill=197})}}),
-o(242634,{coords={
-[627]={{35.5,34.5}}},requireSkill=197,g={
+o(242634,{coords=6270355003450,requireSkill=197,g={
 i(127287,{requireSkill=197})}})}}),
-q(38946,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93542},requireSkill=197,sourceQuests={38945}}),
-q(38947,{coords={
-[630]={{60,34.6}}},cost={{"i",127037,3}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38946}}),
-q(38948,{coords={
-[630]={{60,34.6}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38946},g={
+q(38946,{coords=6270352003420,lvl=10,qgs={93542},requireSkill=197,sourceQuests={38945}}),
+q(38947,{coords=6300600003460,cost={{"i",127037,3}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38946}}),
+q(38948,{coords=6300600003460,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38946},g={
 i(127039,{requireSkill=197}),
 i(127038,{requireSkill=197})}}),
-q(38949,{coords={
-[630]={{60,34.6}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38947,38948},g={
+q(38949,{coords=6300600003460,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38947,38948},g={
 r(185918,{learnedAt=20,requireSkill=197,skillID=2534}),
 r(185925,{learnedAt=20,requireSkill=197,skillID=2534}),
 r(186763,{requireSkill=197,u=5}),
@@ -9348,16 +8149,12 @@ r(186764,{requireSkill=197,u=5}),
 i(127343,{requireSkill=197}),
 i(127345,{requireSkill=197,spellID=103583}),
 i(127344,{requireSkill=197,spellID=103583})}}),
-q(38950,{coords={
-[630]={{60,34.6}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38949}}),
-q(38951,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38950},g={
+q(38950,{coords=6300600003460,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38949}}),
+q(38951,{coords=6270352003420,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38950},g={
 i(127042,{requireSkill=197})}}),
-q(38952,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93542},requireSkill=197,sourceQuests={38951},g={
+q(38952,{coords=6270352003420,lvl=10,qgs={93542},requireSkill=197,sourceQuests={38951},g={
 i(127043,{requireSkill=197})}}),
-q(38953,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38952},g={
+q(38953,{coords=6270352003420,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38952},g={
 r(185935,{learnedAt=40,requireSkill=197,skillID=2534}),
 r(186799,{requireSkill=197,u=5}),
 r(186801,{requireSkill=197,u=5}),
@@ -9366,33 +8163,25 @@ i(127360,{requireSkill=197,spellID=103583}),
 i(127290,{requireSkill=197}),
 i(127292,{requireSkill=197}),
 i(127382,{requireSkill=197})}}),
-q(38954,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93542},requireSkill=197,sourceQuests={38953}}),
-q(38955,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38954},g={
+q(38954,{coords=6270352003420,lvl=10,qgs={93542},requireSkill=197,sourceQuests={38953}}),
+q(38955,{coords=6270352003420,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38954},g={
 r(186388,{learnedAt=20,requireSkill=197,skillID=2534}),
 r(186803,{requireSkill=197,u=5}),
 i(127290,{requireSkill=197})}}),
-q(38956,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93542},requireSkill=197,sourceQuests={38955}}),
-q(38957,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38956},g={
+q(38956,{coords=6270352003420,lvl=10,qgs={93542},requireSkill=197,sourceQuests={38955}}),
+q(38957,{coords=6270352003420,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38956},g={
 r(185921,{learnedAt=20,requireSkill=197,skillID=2534}),
 i(127044,{requireSkill=197})}}),
-q(38958,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93525},requireSkill=197,sourceQuests={38956},g={
+q(38958,{coords=6270352003420,lvl=10,qgs={93525},requireSkill=197,sourceQuests={38956},g={
 r(185924,{learnedAt=20,requireSkill=197,skillID=2534}),
 i(127046,{requireSkill=197})}}),
-q(38959,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38958},g={
+q(38959,{coords=6270352003420,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38958},g={
 i(135526,{requireSkill=197}),
 i(135525,{requireSkill=197}),
 i(135527,{requireSkill=197})}}),
-q(38960,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38958},g={
+q(38960,{coords=6270352003420,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38958},g={
 i(127047,{requireSkill=197})}}),
-q(38963,{coords={
-[627]={{35.2,34.2}}},lvl=10,qgs={93967},requireSkill=197,sourceQuests={38959,38960},g={
+q(38963,{coords=6270352003420,lvl=10,qgs={93967},requireSkill=197,sourceQuests={38959,38960},g={
 r(185922,{learnedAt=20,requireSkill=197,skillID=2534}),
 r(187060,{requireSkill=197,u=5}),
 r(187058,{requireSkill=197,u=5}),
@@ -9402,23 +8191,16 @@ i(127367,{requireSkill=197,spellID=103583}),
 i(127363,{requireSkill=197,spellID=103583}),
 i(127364,{requireSkill=197,spellID=103583}),
 i(127290,{requireSkill=197})}}),
-q(38961,{coords={
-[627]={{35.2,34.2}}},lvl=10,maps={713},qgs={93967},requireSkill=197,sourceQuests={38963},g={
+q(38961,{coords=6270352003420,lvl=10,maps={713},qgs={93967},requireSkill=197,sourceQuests={38963},g={
 r(185923,{learnedAt=20,requireSkill=197,skillID=2534}),
 i(127048,{requireSkill=197})}}),
-q(38964,{coords={
-[627]={{35.2,34.2}}},lvl=45,qgs={93542},requireSkill=197,sourceQuests={38961}}),
-q(39602,{coords={
-[627]={{35.2,34.2}}},lvl=45,qgs={93542},requireSkill=197,sourceQuests={38964}}),
-q(39605,{coords={
-[627]={{56.2,68.4}}},lvl=45,providers={{"o",243899}},requireSkill=197,sourceQuests={38964,39602}}),
-q(39667,{coords={
-[627]={{56.2,68.4}}},lvl=45,providers={{"o",243899}},requireSkill=197,sourceQuests={39605}}),
-q(38965,{coords={
-[627]={{65.2,67.4}}},lvl=45,maps={732},qgs={96444},requireSkill=197,sourceQuests={39667},g={
+q(38964,{coords=6270352003420,lvl=45,qgs={93542},requireSkill=197,sourceQuests={38961}}),
+q(39602,{coords=6270352003420,lvl=45,qgs={93542},requireSkill=197,sourceQuests={38964}}),
+q(39605,{coords=6270562006840,lvl=45,providers={{"o",243899}},requireSkill=197,sourceQuests={38964,39602}}),
+q(39667,{coords=6270562006840,lvl=45,providers={{"o",243899}},requireSkill=197,sourceQuests={39605}}),
+q(38965,{coords=6270652006740,lvl=45,maps={732},qgs={96444},requireSkill=197,sourceQuests={39667},g={
 i(135556,{requireSkill=197})}}),
-q(38966,{coords={
-[627]={{35.2,34.2}}},lvl=45,qgs={93542},requireSkill=197,sourceQuests={38965},g={
+q(38966,{coords=6270352003420,lvl=45,qgs={93542},requireSkill=197,sourceQuests={38965},g={
 r(185937,{learnedAt=40,requireSkill=197,skillID=2534}),
 r(185938,{learnedAt=40,requireSkill=197,skillID=2534}),
 r(185939,{learnedAt=40,requireSkill=197,skillID=2534}),
@@ -9431,114 +8213,76 @@ i(127373,{requireSkill=197,spellID=103583}),
 i(127372,{requireSkill=197,spellID=103583}),
 i(127370,{requireSkill=197,spellID=103583}),
 i(127382,{requireSkill=197})}}),
-q(38962,{coords={
-[627]={{35.2,34.2}}},lvl=45,qgs={93542},requireSkill=197,sourceQuests={38966}}),
-q(38967,{coords={
-[627]={{35.2,34.2}}},lvl=45,qgs={93542},requireSkill=197,sourceQuests={38962}}),
-q(38968,{coords={
-[680]={{40.4,69.4}}},lvl=45,qgs={93969},requireSkill=197,sourceQuests={38967}}),
-q(38969,{coords={
-[680]={{40.4,69.4}}},cost={{"i",126988,1},{"i",126987,1},{"i",126991,1},{"i",126990,1},{"i",126989,1},{"i",126992,1},{"i",126993,1},{"i",126994,1}},lvl=45,qgs={93971},requireSkill=197,sourceQuests={38962},g={
+q(38962,{coords=6270352003420,lvl=45,qgs={93542},requireSkill=197,sourceQuests={38966}}),
+q(38967,{coords=6270352003420,lvl=45,qgs={93542},requireSkill=197,sourceQuests={38962}}),
+q(38968,{coords=6800404006940,lvl=45,qgs={93969},requireSkill=197,sourceQuests={38967}}),
+q(38969,{coords=6800404006940,cost={{"i",126988,1},{"i",126987,1},{"i",126991,1},{"i",126990,1},{"i",126989,1},{"i",126992,1},{"i",126993,1},{"i",126994,1}},lvl=45,qgs={93971},requireSkill=197,sourceQuests={38962},g={
 i(127266,{requireSkill=197,spellID=186514}),
 i(127265,{requireSkill=197,spellID=103583})}}),
-q(38970,{coords={
-[680]={{40.4,69.4}}},lvl=45,qgs={93969},requireSkill=197,sourceQuests={38969},g={
+q(38970,{coords=6800404006940,lvl=45,qgs={93969},requireSkill=197,sourceQuests={38969},g={
 r(185962,{learnedAt=60,requireSkill=197,skillID=2534}),
 r(185926,{learnedAt=60,requireSkill=197,skillID=2534})}}),
-q(38971,{coords={
-[680]={{26.6,71.4}}},lvl=45,qgs={93978},requireSkill=197,sourceQuests={38970},g={
+q(38971,{coords=6800266007140,lvl=45,qgs={93978},requireSkill=197,sourceQuests={38970},g={
 r(185931,{learnedAt=60,requireSkill=197,skillID=2534}),
 i(127281,{requireSkill=197})}}),
-q(38974,{coords={
-[634]={{65.6,56.2}}},lvl=45,maps={703,704,705},qgs={93977},requireSkill=197,sourceQuests={38971},g={
+q(38974,{coords=6340656005620,lvl=45,maps={703,704,705},qgs={93977},requireSkill=197,sourceQuests={38971},g={
 r(185929,{learnedAt=60,requireSkill=197,skillID=2534}),
 i(135575,{requireSkill=197})}}),
-q(38975,{coords={
-[680]={{40.2,69.6}}},cost={{"i",6787,1},{"i",54486,1},{"i",10053,1},{"i",41515,1},{"i",6238,1}},lvl=45,qgs={93976},requireSkill=197,sourceQuests={38970},g={
+q(38975,{coords=6800402006960,cost={{"i",6787,1},{"i",54486,1},{"i",10053,1},{"i",41515,1},{"i",6238,1}},lvl=45,qgs={93976},requireSkill=197,sourceQuests={38970},g={
 r(185933,{learnedAt=60,requireSkill=197,skillID=2534})}}),
-q(44741,{awp=70100,coords={
-[680]={{40.4,69.4}}},lvl=45,qgs={93969},requireSkill=197,g={
+q(44741,{awp=70100,coords=6800404006940,lvl=45,qgs={93969},requireSkill=197,g={
 r(229041,{b=1,itemID=142076,lvl=10,requireSkill=197,skillID=2534})}}),
-q(46678,{awp=70200,coords={
-[646]={{41.2,59.4}}},lvl=45,qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46804},g={
+q(46678,{awp=70200,coords=6460412005940,lvl=45,qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46804},g={
 i(147281,{requireSkill=197})}}),
-q(46682,{coords={
-[646]={{41.1,59.3}}},lvl=45,qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
+q(46682,{coords=6460411005930,lvl=45,qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
 i(146685,{requireSkill=197}),
 i(146684,{requireSkill=197,spellID=239184})}}),
-q(46680,{awp=70200,coords={
-[646]={{41.1,59.3}}},lvl=45,maps={761,762,763},qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
+q(46680,{awp=70200,coords=6460411005930,lvl=45,maps={761,762,763},qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
 i(146680,{requireSkill=197,spellID=239195}),
 i(146681,{requireSkill=197})}}),
-q(46679,{awp=70200,coords={
-[646]={{41.1,59.3}}},lvl=45,maps={749},qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
+q(46679,{awp=70200,coords=6460411005930,lvl=45,maps={749},qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
 i(146679,{requireSkill=197}),
 i(146678,{requireSkill=197,spellID=239181})}}),
-q(46681,{awp=70200,coords={
-[646]={{41.1,59.3}}},lvl=45,maps={764,765,766,767,768,769,770,771,772},qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
+q(46681,{awp=70200,coords=6460411005930,lvl=45,maps={764,765,766,767,768,769,770,771,772},qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46678},g={
 i(146683,{requireSkill=197}),
 i(146682,{requireSkill=197,spellID=239183})}}),
-q(46683,{awp=70200,coords={
-[646]={{41.1,59.3}}},lvl=45,qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46679,46680,46681,46682},g={
+q(46683,{awp=70200,coords=6460411005930,lvl=45,qgs={120221},repeatable=1,requireSkill=197,sourceQuests={46679,46680,46681,46682},g={
 i(146952,{requireSkill=197,spellID=240094}),
 i(147437,{requireSkill=197,spellID=103583}),
 i(146710,{b=1,requireSkill=197}),
 i(146711,{b=1,requireSkill=197})}}),
-q(48074,{awp=70300,coords={
-[884]={{42.8,61.8}}},lvl=45,requireSkill=197,sourceQuests={46941},g={
+q(48074,{awp=70300,coords=8840428006180,lvl=45,requireSkill=197,sourceQuests={46941},g={
 r(247807,{learnedAt=90,requireSkill=197,skillID=2534}),
-o(272745,{coords={
-[882]={{53.8,23.2}}},requireSkill=197,g={
+o(272745,{coords=8820538002320,requireSkill=197,g={
 i(151874,{requireSkill=197})}})}})}}),
 x(8,{awp=80001,requireSkill=197,g={
 h(-12,{awp=100107,requireSkill=197,g={
 ach(18774,{providers={{"s",292946}},requireSkill=197}),
 ach(18896,{providers={{"i",154705},{"i",154706},{"i",154707}},requireSkill=197})}}),
 h(-45,{awp=80100,requireSkill=197,g={
-q(54483,{coords={
-[1161]={{76.8,11.2}}},lvl=10,qgs={136071},r=2,requireSkill=197,rwp=90001,u=2}),
-q(54484,{coords={
-[1165]={{44.5,33.9}}},lvl=10,qgs={122700},r=1,requireSkill=197,rwp=90001,u=2}),
-q(53805,{awp=80105,coords={
-[1161]={{76.6,11.8}}},lvl=50,qgs={145022},r=2,requireSkill=197}),
-q(53938,{awp=80105,coords={
-[1165]={{43.5,34.8}}},lvl=50,qgs={145022},r=1,requireSkill=197}),
-q(53807,{awp=80105,coords={
-[1161]={{76.6,11.8}}},lvl=50,qgs={145022},r=2,requireSkill=197,sourceQuests={53805},g={
+q(54483,{coords=11610768001120,lvl=10,qgs={136071},r=2,requireSkill=197,rwp=90001,u=2}),
+q(54484,{coords=11650445003390,lvl=10,qgs={122700},r=1,requireSkill=197,rwp=90001,u=2}),
+q(53805,{awp=80105,coords=11610766001180,lvl=50,qgs={145022},r=2,requireSkill=197}),
+q(53938,{awp=80105,coords=11650435003480,lvl=50,qgs={145022},r=1,requireSkill=197}),
+q(53807,{awp=80105,coords=11610766001180,lvl=50,qgs={145022},r=2,requireSkill=197,sourceQuests={53805},g={
 i(167231,{requireSkill=197,spellID=292767})}}),
-q(53940,{awp=80105,coords={
-[1165]={{43.5,34.8}}},lvl=50,qgs={145022},r=1,requireSkill=197,sourceQuests={53938},g={
+q(53940,{awp=80105,coords=11650435003480,lvl=50,qgs={145022},r=1,requireSkill=197,sourceQuests={53938},g={
 i(167231,{requireSkill=197,spellID=292767})}}),
 q(55177,{awp=80105,lvl=50,qgs={145022},r=2,requireSkill=197,sourceQuests={53807}}),
 q(55188,{awp=80105,lvl=50,qgs={145022,151137},r=1,requireSkill=197,sourceQuests={53940}}),
-q(53810,{awp=80105,coords={
-[75]={{62,53.9}}},lvl=50,qgs={151134},requireSkill=197,sourceQuests={55177,55188}}),
-q(53813,{awp=80105,coords={
-[75]={{62.1,54.1}}},lvl=50,qgs={151134},requireSkill=197,sourceQuests={55177,55188}}),
-q(53858,{awp=80105,coords={
-[75]={{39.1,63.3}}},lvl=50,qgs={151134},requireSkill=197,sourceQuests={53810,53813}}),
-q(53866,{awp=80105,coords={
-[680]={{63.8,68.8}}},lvl=50,qgs={151134},requireSkill=197,sourceQuests={53858}}),
-q(55214,{awp=80105,coords={
-[680]={{64.2,69.5}}},lvl=50,qgs={151134},requireSkill=197,sourceQuests={53866},g={
+q(53810,{awp=80105,coords=750620005390,lvl=50,qgs={151134},requireSkill=197,sourceQuests={55177,55188}}),
+q(53813,{awp=80105,coords=750621005410,lvl=50,qgs={151134},requireSkill=197,sourceQuests={55177,55188}}),
+q(53858,{awp=80105,coords=750391006330,lvl=50,qgs={151134},requireSkill=197,sourceQuests={53810,53813}}),
+q(53866,{awp=80105,coords=6800638006880,lvl=50,qgs={151134},requireSkill=197,sourceQuests={53858}}),
+q(55214,{awp=80105,coords=6800642006950,lvl=50,qgs={151134},requireSkill=197,sourceQuests={53866},g={
 i(167231,{requireSkill=197,spellID=292767})}}),
-q(53868,{awp=80105,coords={
-[942]={{7.2,24.5}}},lvl=50,qgs={151134},requireSkill=197,sourceQuests={55214}}),
-q(53869,{awp=80105,coords={
-[115]={{71.6,39.8}}},lvl=50,qgs={151134},requireSkill=197,sourceQuests={53868}}),
-q(53881,{awp=80105,coords={
-[115]={{71.6,39.8}}},lvl=50,qgs={151134},r=2,requireSkill=197,sourceQuests={53869},g={
+q(53868,{awp=80105,coords=9420072002450,lvl=50,qgs={151134},requireSkill=197,sourceQuests={55214}}),
+q(53869,{awp=80105,coords=1150716003980,lvl=50,qgs={151134},requireSkill=197,sourceQuests={53868}}),
+q(53881,{awp=80105,coords=1150716003980,lvl=50,qgs={151134},r=2,requireSkill=197,sourceQuests={53869},g={
 r(292946,{learnedAt=150,requireSkill=197,skillID=2533})}}),
-q(53962,{awp=80105,coords={
-[115]={{71.6,39.8}}},lvl=50,qgs={151134},r=1,requireSkill=197,sourceQuests={53869},g={
+q(53962,{awp=80105,coords=1150716003980,lvl=50,qgs={151134},r=1,requireSkill=197,sourceQuests={53869},g={
 r(292946,{learnedAt=150,requireSkill=197,skillID=2533})}})}}),
-ah(164733,{awp=80105,coords={
-[862]={{45,39},{54,61},{59,75},{71,35},{73,67}},
-[863]={{26,78},{29,56},{38,58},{38,89},{43,29},{53,56},{55,21}},
-[864]={{37,87},{41,64},{49,84},{50,64},{54,41}},
-[895]={{40,24},{85,77}},
-[896]={{23,43},{33,23},{36,72},{46,38},{63,35}},
-[1355]={{26.8,36.6},{29.4,45.2},{36.6,27.8},{37.4,68},{37.8,19.6},{42,47},{43.8,86.4},{43.8,86.6},{44.4,16.4},{47.4,75.8},{50.4,31.2},{59.2,15},{62.4,57.2},{64.6,46.8},{69.8,24.4},{77.4,25.4},{77.6,25.4},{79,51.8}}},description="This Trader has a ~20% chance to spawn from closing a Time Rift via the Synchronous Thread (Battle for Azeroth Tailor Only item).\nBest Zone to farm Time Rifts is Nazjatar.",providers={{"i",164733},{"n",151903}},requireSkill=197,type="i",g={
+ah(164733,{awp=80105,coords={8620450003900,8620540006100,8620590007500,8620710003500,8620730006700,8630260007800,8630290005600,8630380005800,8630380008900,8630430002900,8630530005600,8630550002100,8640370008700,8640410006400,8640490008400,8640500006400,8640540004100,8950400002400,8950850007700,8960230004300,8960330002300,8960360007200,8960460003800,8960630003500,13550268003660,13550294004520,13550366002780,13550374006800,13550378001960,13550420004700,13550438008640,13550438008660,13550444001640,13550474007580,13550504003120,13550592001500,13550624005720,13550646004680,13550698002440,13550774002540,13550776002540,13550790005180},description="This Trader has a ~20% chance to spawn from closing a Time Rift via the Synchronous Thread (Battle for Azeroth Tailor Only item).\nBest Zone to farm Time Rifts is Nazjatar.",providers={{"i",164733},{"n",151903}},requireSkill=197,type="i",g={
 r(8786,{b=1,cost={{"i",158378,50}},itemID=167889,requireSkill=197,skillID=2540}),
 r(22866,{b=1,cost={{"i",158378,150}},itemID=167881,requireSkill=197,skillID=2540}),
 r(18412,{b=1,cost={{"i",158378,75}},itemID=167887,requireSkill=197,skillID=2540}),
@@ -9582,62 +8326,44 @@ pn(40038,{cost={{"c",2026,1}},requireSkill=197}),
 pn(40070,{cost={{"c",2026,1}},requireSkill=197}),
 pn(40036,{cost={{"c",2026,1}},requireSkill=197})}}),
 h(-45,{requireSkill=197,g={
-q(72249,{coords={
-[2022]={{75.8,33.2}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",lc={1,"spellID",366258,"questID",70366},lvl=10,qgs={192565},requireSkill=197}),
-q(70366,{coords={
-[2022]={{61.3,70.1}}},description="This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",lc={1,"spellID",366258,"questID",72249},lvl=10,qgs={191894},requireSkill=197}),
-q(70027,{coords={
-[2022]={{61.4,70}}},cost={{"i",193497,2}},lvl=10,qgs={191894},requireSkill=197}),
-q(70260,{coords={
-[2112]={{27.9,45.6}}},description="Above the Rostrum of Transformation, on a ledge.",qgs={194845},requireSkill=197}),
-q(70194,{coords={
-[2023]={{51.8,33}}},cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=197,sourceQuests={69979},g={
+q(72249,{coords=20220758003320,description="This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",lc={1,"spellID",366258,"questID",70366},lvl=10,qgs={192565},requireSkill=197}),
+q(70366,{coords=20220613007010,description="This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",lc={1,"spellID",366258,"questID",72249},lvl=10,qgs={191894},requireSkill=197}),
+q(70027,{coords=20220614007000,cost={{"i",193497,2}},lvl=10,qgs={191894},requireSkill=197}),
+q(70260,{coords=21120279004560,description="Above the Rostrum of Transformation, on a ledge.",qgs={194845},requireSkill=197}),
+q(70194,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qgs={193110},repeatable=1,requireSkill=197,sourceQuests={69979},g={
 i(190456,{b=1})}}),
-q(66953,{coords={
-[2112]={{36.6,62.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=197,g={
+q(66953,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=197,g={
 i(194450,{requireSkill=197}),
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(66899,{coords={
-[2112]={{36.6,62.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=197,g={
+q(66899,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=197,g={
 i(193865,{requireSkill=197}),
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(72410,{coords={
-[2112]={{36.8,62.8}}},isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=197,g={
+q(72410,{coords=21120368006280,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191001},requireSkill=197,g={
 i(201825,{requireSkill=197}),
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(70595,{coords={
-[2112]={{35.6,58.8}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=197,g={
+q(70595,{coords=21120356005880,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={194026},requireSkill=197,g={
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(66952,{coords={
-[2112]={{36.6,62.6}}},isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=197,g={
+q(66952,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qgs={191000},requireSkill=197,g={
 i(194328,{requireSkill=197}),
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(70587,{coords={
-[2112]={{31.8,67.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
+q(70587,{coords=21120318006760,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(70586,{coords={
-[2112]={{31.8,67.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
+q(70586,{coords=21120318006760,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(70572,{coords={
-[2112]={{31.8,67.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
+q(70572,{coords=21120318006760,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(70582,{coords={
-[2112]={{31.8,67.6}}},isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
+q(70582,{coords=21120318006760,isDaily=1,isWeekly=1,learnedAt=45,lvl=10,maxReputation={2544,5},qgs={193649},requireSkill=197,g={
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(75407,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=197,g={
+q(75407,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=197,g={
 o(398017,{requireSkill=197,g={
 i(204817,{requireSkill=197})}}),
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(75600,{awp=100100,coords={
-[2112]={{36.5,62.5}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=197,g={
+q(75600,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={203516},requireSkill=197,g={
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(77949,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=197,g={
+q(77949,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=197,g={
 i(209021,{requireSkill=197}),
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}}),
-q(77947,{awp=100200,coords={
-[2112]={{36.8,63.1}}},isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=197,g={
+q(77947,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qgs={210162},requireSkill=197,g={
 i(208956,{requireSkill=197}),
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=197,g={
@@ -9659,50 +8385,35 @@ r(376516,{cost={{"c",2026,1}},learnedAt=100,requireSkill=197,skillID=2831}),
 r(376517,{cost={{"c",2026,1}},learnedAt=100,requireSkill=197,skillID=2831}),
 r(376518,{cost={{"c",2026,1}},learnedAt=100,requireSkill=197,skillID=2831})}}),
 h(-56,{requireSkill=197,g={
-o(402868,{awp=100100,coords={
-[2133]={{47.2,48.6}}},questID=76102,requireSkill=197,g={
+o(402868,{awp=100100,coords=21330472004860,questID=76102,requireSkill=197,g={
 i(206019,{b=1,requireSkill=197,spellID=393144})}}),
-o(380763,{coords={
-[2025]={{58.6,45.8}}},description="Interact with the loom and complete the minigame to be awarded this treasure.",questID=70372,requireSkill=197,g={
+o(380763,{coords=20250586004580,description="Interact with the loom and complete the minigame to be awarded this treasure.",questID=70372,requireSkill=197,g={
 i(201019,{b=1,requireSkill=197,spellID=392923})}}),
-o(380597,{coords={
-[2023]={{35.3,40.1}}},questID=70295,requireSkill=197,g={
+o(380597,{coords=20230353004010,questID=70295,requireSkill=197,g={
 i(198692,{b=1,requireSkill=197,spellID=384369})}}),
-o(380583,{coords={
-[2024]={{16.2,38.8}}},questID=70284,requireSkill=197,g={
+o(380583,{coords=20240162003880,questID=70284,requireSkill=197,g={
 i(198680,{b=1,requireSkill=197,spellID=384369})}}),
-o(411171,{awp=100200,coords={
-[2200]={{53.2,27.9}}},questID=78414,requireSkill=197,g={
+o(411171,{awp=100200,coords=22000532002790,questID=78414,requireSkill=197,g={
 i(210461,{b=1,requireSkill=197,spellID=393144})}}),
-o(402887,{awp=100100,coords={
-[2133]={{44.5,15.7}}},questID=76116,requireSkill=197,g={
+o(402887,{awp=100100,coords=21330445001570,questID=76116,requireSkill=197,g={
 i(206030,{b=1,requireSkill=197,spellID=393144})}}),
-o(380549,{coords={
-[2024]={{40.7,54.9}}},questID=70267,requireSkill=197,g={
+o(380549,{coords=20240407005490,questID=70267,requireSkill=197,g={
 i(198662,{b=1,requireSkill=197,spellID=384369})}}),
-o(380607,{coords={
-[2022]={{24.9,69.7}}},questID=70304,requireSkill=197,g={
+o(380607,{coords=20220249006970,questID=70304,requireSkill=197,g={
 i(198702,{b=1,requireSkill=197,spellID=384369})}}),
-o(380588,{coords={
-[2025]={{60.5,79.7}}},questID=70288,requireSkill=197,g={
+o(380588,{coords=20250605007970,questID=70288,requireSkill=197,g={
 i(198684,{b=1,requireSkill=197,spellID=384369})}}),
-o(380604,{coords={
-[2022]={{74.7,37.9}}},questID=70302,requireSkill=197,g={
+o(380604,{coords=20220747003790,questID=70302,requireSkill=197,g={
 i(198699,{b=1,requireSkill=197,spellID=384369})}}),
-o(411176,{awp=100200,coords={
-[2200]={{49.8,61.4}}},questID=78415,requireSkill=197,g={
+o(411176,{awp=100200,coords=22000498006140,questID=78415,requireSkill=197,g={
 i(210462,{b=1,requireSkill=197,spellID=393144})}}),
-o(380599,{coords={
-[2023]={{65.2,52.2},{65.7,53.9},{65.9,52.7},{66.5,53.4}}},requireSkill=197,g={
+o(380599,{coords={20230652005220,20230657005390,20230659005270,20230665005340},requireSkill=197,g={
 i(198688,{b=1,lvl=58,requireSkill=197,spellID=384825})}}),
-o(380608,{coords={
-[2023]={{66.1,52.9}}},cost={{"i",198688,5}},crs={194873},description="Interact with the Catnip Frond, gather 5 Catnip Leaves and throw them at the Playful Prowler. Then the treasure will appear.",questID=70303,requireSkill=197,g={
+o(380608,{coords=20230661005290,cost={{"i",198688,5}},crs={194873},description="Interact with the Catnip Frond, gather 5 Catnip Leaves and throw them at the Playful Prowler. Then the treasure will appear.",questID=70303,requireSkill=197,g={
 i(201020,{b=1,requireSkill=197,spellID=384369})}}),
-o(411177,{awp=100200,coords={
-[2200]={{40.7,86.1}}},questID=78416,requireSkill=197,g={
+o(411177,{awp=100200,coords=22000407008610,questID=78416,requireSkill=197,g={
 i(210463,{b=1,requireSkill=197,spellID=393144})}}),
-o(402878,{awp=100100,coords={
-[2133]={{59.1,73.1}}},questID=76110,requireSkill=197,g={
+o(402878,{awp=100100,coords=21330591007310,questID=76110,requireSkill=197,g={
 i(206025,{b=1,requireSkill=197,spellID=393144})}})}}),
 h(-246,{requireSkill=197,g={
 i(198609,{b=1,isWeekly=1,requireSkill=197,spellID=384422,g={
@@ -9713,11 +8424,9 @@ q(66386,{isWeekly=1,qss={193898},requireSkill=197,g={
 cu(2026,{requireSkill=197})}}),
 q(66387,{isWeekly=1,qss={193899},requireSkill=197,g={
 cu(2026,{requireSkill=197})}}),
-q(70525,{coords={
-[2025]={{56.6,29.2},{57,30.6}}},crs={192500,192506},description="Drops from any beastlike Humanoid.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198978},requireSkill=197,g={
+q(70525,{coords={20250566002920,20250570003060},crs={192500,192506},description="Drops from any beastlike Humanoid.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198978},requireSkill=197,g={
 cu(2026,{requireSkill=197})}}),
-q(70524,{coords={
-[2023]={{85,55.8},{87,51.4}}},crs={193840},description="Drops from any Ohn'ahran Humanoid.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198977},requireSkill=197,g={
+q(70524,{coords={20230850005580,20230870005140},crs={193840},description="Drops from any Ohn'ahran Humanoid.\nCoordinates link to the spot(s) we found best.",isWeekly=1,qss={198977},requireSkill=197,g={
 cu(2026,{requireSkill=197})}})}})}}),
 x(11,{awp=110002,requireSkill=197,g={
 h(-746,{requireSkill=197,g={
@@ -9748,8 +8457,7 @@ pn(101800,{cost={{"c",2795,1}},requireSkill=197}),
 pn(100904,{cost={{"c",2795,1}},requireSkill=197}),
 pn(101795,{cost={{"c",2795,1}},requireSkill=197})}}),
 h(-45,{requireSkill=197,g={
-q(84132,{coords={
-[2339]={{59.2,55.2}}},isWeekly=1,lvl=68,qgs={228177},requireSkill=197,sourceQuests={84281},g={
+q(84132,{coords=23390592005520,isWeekly=1,lvl=68,qgs={228177},requireSkill=197,sourceQuests={84281},g={
 i(228779,{b=1,isWeekly=1,requireSkill=197,spellID=463205})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=197,g={
 r(446940,{cost={{"c",2795,1}},learnedAt=100,requireSkill=197,skillID=2883}),
@@ -9778,29 +8486,21 @@ r(446934,{cost={{"c",2795,1}},learnedAt=100,requireSkill=197,skillID=2883}),
 r(446997,{cost={{"c",2795,1}},learnedAt=55,requireSkill=197,skillID=2883}),
 r(446999,{cost={{"c",2795,1}},learnedAt=50,requireSkill=197,skillID=2883})}}),
 h(-56,{requireSkill=197,g={
-o(455941,{coords={
-[2215]={{49.2,62.3}}},questID=83926,requireSkill=197,g={
+o(455941,{coords=22150492006230,questID=83926,requireSkill=197,g={
 i(226352,{b=1,requireSkill=197,spellID=458738})}}),
-o(455945,{coords={
-[2339]={{61.4,18.6}}},questID=83922,requireSkill=197,g={
+o(455945,{coords=23390614001860,questID=83922,requireSkill=197,g={
 i(226348,{b=1,requireSkill=197,spellID=458738})}}),
-o(455944,{coords={
-[2248]={{56.2,61}}},questID=83923,requireSkill=197,g={
+o(455944,{coords=22480562006100,questID=83923,requireSkill=197,g={
 i(226349,{b=1,requireSkill=197,spellID=458738})}}),
-o(455942,{coords={
-[2214]={{60,60.2}}},questID=83925,requireSkill=197,g={
+o(455942,{coords=22140600006020,questID=83925,requireSkill=197,g={
 i(226351,{b=1,requireSkill=197,spellID=458738})}}),
-o(455938,{coords={
-[2213]={{50.2,16.7}}},questID=83929,requireSkill=197,g={
+o(455938,{coords=22130502001670,questID=83929,requireSkill=197,g={
 i(226355,{b=1,requireSkill=197,spellID=458738})}}),
-o(455939,{coords={
-[2255]={{53.2,53.1}}},questID=83928,requireSkill=197,g={
+o(455939,{coords=22550532005310,questID=83928,requireSkill=197,g={
 i(226354,{b=1,requireSkill=197,spellID=458738})}}),
-o(455940,{coords={
-[2215]={{40.1,68.1}}},questID=83927,requireSkill=197,g={
+o(455940,{coords=22150401006810,questID=83927,requireSkill=197,g={
 i(226353,{b=1,requireSkill=197,spellID=458738})}}),
-o(455943,{coords={
-[2214]={{44.6,32.8}}},questID=83924,requireSkill=197,g={
+o(455943,{coords=22140446003280,questID=83924,requireSkill=197,g={
 i(226350,{b=1,requireSkill=197,spellID=458738})}})}}),
 h(-246,{requireSkill=197,g={
 i(228779,{b=1,isWeekly=1,requireSkill=197,spellID=463205,g={
@@ -9848,8 +8548,7 @@ pn(104327,{cost={{"c",3160,1}},requireSkill=197}),
 pn(104386,{cost={{"c",3160,1}},requireSkill=197}),
 pn(104205,{cost={{"c",3160,1}},requireSkill=197})}}),
 h(-45,{requireSkill=197,g={
-q(93696,{coords={
-[2393]={{45.1,55},{48.2,54}}},isWeekly=1,lvl=78,qgs={243283,243352},requireSkill=197,sourceQuests={93730},g={
+q(93696,{coords={23930451005500,23930482005400},isWeekly=1,lvl=78,qgs={243283,243352},requireSkill=197,sourceQuests={93730},g={
 i(263460,{b=1,isWeekly=1,requireSkill=197,spellID=1270540})}})}}),
 flt(200,{description="These are learned by specialization.",requireSkill=197,g={
 r(1228950,{cost={{"c",3160,1}},learnedAt=100,requireSkill=197,skillID=2918}),
@@ -9870,29 +8569,21 @@ r(1228982,{cost={{"c",3160,1}},learnedAt=100,requireSkill=197,skillID=2918}),
 r(1228060,{cost={{"c",3160,1}},learnedAt=80,requireSkill=197,skillID=2918}),
 r(1228983,{cost={{"c",3160,1}},learnedAt=100,requireSkill=197,skillID=2918})}}),
 h(-56,{requireSkill=197,g={
-o(525905,{coords={
-[2413]={{70.5,50.9}}},questID=89078,requireSkill=197,g={
+o(525905,{coords=24130705005090,questID=89078,requireSkill=197,g={
 i(238612,{b=1,requireSkill=197,spellID=1225652})}}),
-o(525904,{coords={
-[2393]={{35.9,61.3}}},questID=89079,requireSkill=197,g={
+o(525904,{coords=23930359006130,questID=89079,requireSkill=197,g={
 i(238613,{b=1,requireSkill=197,spellID=1225652})}}),
-o(525898,{coords={
-[2437]={{40.5,49.4}}},questID=89085,requireSkill=197,g={
+o(525898,{coords=24370405004940,questID=89085,requireSkill=197,g={
 i(238619,{b=1,requireSkill=197,spellID=1225652})}}),
-o(525901,{coords={
-[2444]={{62,83.6}}},questID=89082,requireSkill=197,g={
+o(525901,{coords=24440620008360,questID=89082,requireSkill=197,g={
 i(238616,{b=1,requireSkill=197,spellID=1225652})}}),
-o(525899,{coords={
-[2393]={{31.8,68.2}}},questID=89084,requireSkill=197,g={
+o(525899,{coords=23930318006820,questID=89084,requireSkill=197,g={
 i(238618,{b=1,requireSkill=197,spellID=1225652})}}),
-o(525900,{coords={
-[2444]={{61.6,85}}},questID=89083,requireSkill=197,g={
+o(525900,{coords=24440616008500,questID=89083,requireSkill=197,g={
 i(238617,{b=1,requireSkill=197,spellID=1225652})}}),
-o(525903,{coords={
-[2395]={{46.3,34.8}}},questID=89080,requireSkill=197,g={
+o(525903,{coords=23950463003480,questID=89080,requireSkill=197,g={
 i(238614,{b=1,requireSkill=197,spellID=1225652})}}),
-o(525902,{coords={
-[2413]={{69.8,51}}},questID=89081,requireSkill=197,g={
+o(525902,{coords=24130698005100,questID=89081,requireSkill=197,g={
 i(238615,{b=1,requireSkill=197,spellID=1225652})}})}}),
 h(-246,{requireSkill=197,g={
 i(263460,{b=1,isWeekly=1,requireSkill=197,spellID=1270540,g={

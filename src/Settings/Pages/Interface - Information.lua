@@ -814,22 +814,20 @@ local function AppendCoordinates(tooltipInfo, label, maxcoords, sources, icon, i
 	local currentMapID = app.CurrentMapID;
 	local showMapID = app.Settings:GetTooltipSetting("mapID");
 	for _,coords in ipairs(sources) do
-		for mapID,coordsForMap in pairs(coords) do
-			for _,coord in ipairs(coordsForMap) do
-				local str = GetCoordString(coord[1], coord[2]);
-				local hash = mapID .. ":" .. str;
-				if not found[hash] then
-					found[hash] = true;
-					-- an exploration area doesn't need its own name repeated
-					local area = not isExploration and app.GetNearestExplorationName(mapID, coord[1], coord[2]);
-					if area then str = str .. " (" .. area .. ")"; end
-					if mapID == currentMapID then
-						here[#here+1] = str;
-					else
-						local mapName = app.GetMapName(mapID);
-						if showMapID then mapName = mapName .. " (" .. mapID .. ")"; end
-						elsewhere[#elsewhere+1] = mapName .. ": " .. str;
-					end
+		for _,x,y,mapID in app.EachCoord(coords) do
+			local str = GetCoordString(x, y);
+			local hash = mapID .. ":" .. str;
+			if not found[hash] then
+				found[hash] = true;
+				-- an exploration area doesn't need its own name repeated
+				local area = not isExploration and app.GetNearestExplorationName(mapID, x, y);
+				if area then str = str .. " (" .. area .. ")"; end
+				if mapID == currentMapID then
+					here[#here+1] = str;
+				else
+					local mapName = app.GetMapName(mapID);
+					if showMapID then mapName = mapName .. " (" .. mapID .. ")"; end
+					elsewhere[#elsewhere+1] = mapName .. ": " .. str;
 				end
 			end
 		end
@@ -1122,7 +1120,7 @@ local InformationTypes = {
 			if not maps or #maps == 0 then
 				if reference.coords then
 					maps = {}
-					for mapID,_ in pairs(reference.coords) do
+					for _,mapID in app.EachCoordMap(reference.coords) do
 						maps[#maps + 1] = mapID;
 					end
 				end

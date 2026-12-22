@@ -441,16 +441,13 @@ app.GetNearestExplorationName = function(mapID, x, y)
 	if not ExplorationPositionsByMapID then
 		ExplorationPositionsByMapID = {}
 		for areaID,coords in pairs(ExplorationAreaPositionDB) do
-			for areaMapID,coordsForMap in pairs(coords) do
+			for _,coordX,coordY,areaMapID in app.EachCoord(coords) do
 				local positions = ExplorationPositionsByMapID[areaMapID]
 				if not positions then
 					positions = {}
 					ExplorationPositionsByMapID[areaMapID] = positions
 				end
-				for i=1,#coordsForMap do
-					local coord = coordsForMap[i]
-					positions[#positions + 1] = { areaID, coord[1], coord[2] }
-				end
+				positions[#positions + 1] = { areaID, coordX, coordY }
 			end
 		end
 	end
@@ -488,11 +485,11 @@ end
 local function CheckHitsForExploration(exploration, saved)
 	if exploration and exploration.coords and not saved[exploration.explorationID] then
 		-- convert the coords into a grid for our common method
-		for mapID,coordsForMap in pairs(exploration.coords) do
+		for mapID,points in pairs(app.CoordsByMap(exploration.coords)) do
 			-- Find all points on the grid that have explored an area and make note of them.
 			local grid = {}
-			for _,coord in ipairs(coordsForMap) do
-				grid[#grid + 1] = CreateVector2D(coord[1] / 100, coord[2] / 100)
+			for _,point in ipairs(points) do
+				grid[#grid + 1] = CreateVector2D(point[1] / 100, point[2] / 100)
 			end
 			pcall(CheckHitsForMap, grid, mapID, saved);
 		end
@@ -965,7 +962,7 @@ local function IncorporateHitsIntoDBs(hits, mapID, reportedAreasByID)
 			end
 		end
 		if any then
-			ExplorationAreaPositionDB[areaID] = GetBestCoords(coords)
+			ExplorationAreaPositionDB[areaID] = app.CoordsFromMaps(GetBestCoords(coords))
 			count = count + 1
 		else
 			app.print("No coords found!",areaID)
@@ -973,10 +970,16 @@ local function IncorporateHitsIntoDBs(hits, mapID, reportedAreasByID)
 	end
 	app.print("Captured",count,"Areas")
 end
+-- Saves the positions in the format of the source files, { [areaID] = { [mapID] = { { x, y }, ... } } }
+local function SaveHarvestedPositions()
+	local byArea = {}
+	for areaID,coords in pairs(ExplorationAreaPositionDB) do
+		byArea[areaID] = app.CoordsByMap(coords)
+	end
+	app.LocalizeGlobal("AllTheThingsHarvestItems", true).ExplorationAreaPositionDB = byArea
+end
 local function HarvestExploration()
 	-- setup our DB captures
-	local harvest = app.LocalizeGlobal("AllTheThingsHarvestItems", true)
-	harvest.ExplorationAreaPositionDB = ExplorationAreaPositionDB
 	-- ExplorationDB is only used internally while harvesting to populate Exploration headers
 	ExplorationDB =  setmetatable({}, app.MetaTable.AutoTable);
 
@@ -1072,20 +1075,14 @@ local function HarvestExploration()
 	-- Clean up areaID's with no coords
 	local emptyAreaIDs = {}
 	for areaID,coords in pairs(ExplorationAreaPositionDB) do
-		local any = false;
-		for mapID,coordsForMap in pairs(coords) do
-			if #coordsForMap > 0 then
-				any = true;
-				break;
-			end
-		end
-		if not any then
+		if type(coords) == "table" and #coords == 0 then
 			emptyAreaIDs[areaID] = true
 		end
 	end
 	for areaID,_ in pairs(emptyAreaIDs) do
 		ExplorationAreaPositionDB[areaID] = nil
 	end
+	SaveHarvestedPositions()
 	CacheAndUpdateExploration(saved)
 	app.print("Exploration Harvest complete. You can now Ctrl+Right Click on an Exploration header to copy its content.");
 	PrintReportedAreaSummary()
@@ -1110,8 +1107,6 @@ app.ChatCommands.Add("harvest-map", function(args)
 	local granularity = tonumber(args[2] or 200)
 	local simplify = args[3]
 	-- setup our DB captures
-	local harvest = app.LocalizeGlobal("AllTheThingsHarvestItems", true)
-	harvest.ExplorationAreaPositionDB = ExplorationAreaPositionDB
 	-- ExplorationDB is only used internally while harvesting to populate Exploration headers
 	ExplorationDB =  setmetatable({}, app.MetaTable.AutoTable);
 	FilterInGame = app.Modules.Filter.Filters.InGame
@@ -1127,10 +1122,11 @@ app.ChatCommands.Add("harvest-map", function(args)
 	local ok, any, hits = pcall(GenerateHitsForMap, grid, mapID)
 	if not ok then app.print("Failed to find any valid areaIDs on map",mapID) return end
 	IncorporateHitsIntoDBs(hits, mapID, ReportedAreas)
+	SaveHarvestedPositions()
 	local i = 6033345
 	local tempGroup = {visible=true,text=app.GetMapName(mapID)}
 	for areaID,coords in pairs(hits) do
-		app.NestObject(tempGroup, app.CreateExploration(areaID, {coords=(simplify and GetBestCoords(coords) or coords),icon=i}))
+		app.NestObject(tempGroup, app.CreateExploration(areaID, {coords=app.CoordsFromMaps(simplify and GetBestCoords(coords) or coords),icon=i}))
 		i = i + 1
 		if i > 6033354 then i = 6033345 end
 	end

@@ -1936,8 +1936,7 @@ i(8171,{description="Is a rare drop in place of Rugged Leather.",maps_disp={17}}
 i(8169,{description="Is a rare drop in place of Thick Leather.",maps_disp={15,64,77,78,83}}),
 i(15423,{crs={7447,7448,7449,8763,8764,10807},maps_disp={76,83},rwp=30100,u=2}),
 i(17012,{crs={11673,11982,53134},maps_disp={232,367}}),
-i(15419,{coords={
-[83]={{55.1,37.8},{58.1,89.4}}},crs={7443,7446,42336}}),
+i(15419,{coords={830551003780,830581008940},crs={7443,7446,42336}}),
 i(7428,{crs={684,768,1713},maps_disp={51,224},rwp=30100,u=2}),
 i(8368,{maps_disp={36},rwp=30100,u=2}),
 i(15416,{maps_disp={287}}),
@@ -2762,18 +2761,13 @@ i(22791),
 i(108349,{awp=60002,spellID=153871,g={
 i(22791)}}),
 i(22797,{lvl=25,rwp=30300,spellID=28726,u=2}),
-i(22792,{coords={
-[100]={{62.7,19.5}},
-[105]={{29.2,81.3},{34.8,40.4},{63.9,68.3}}},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates."}),
+i(22792,{coords={1000627001950,1050292008130,1050348004040,1050639006830},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates."}),
 i(108350,{awp=60002,spellID=153872,g={
 i(22792)}}),
 i(22787),
 i(108346,{awp=60002,spellID=153874,g={
 i(22787)}}),
-i(22789,{coords={
-[100]={{62.7,19.5}},
-[104]={{36.5,32.5},{43.4,55.8}},
-[105]={{29.2,81.3}}},description="Found near the base of trees."}),
+i(22789,{coords={1000627001950,1040365003250,1040434005580,1050292008130},description="Found near the base of trees."}),
 i(108347,{awp=60002,spellID=153881,g={
 i(22789)}}),
 i(24401)}})}}),
@@ -3231,40 +3225,17 @@ i(22054,{c={4},f=55,lvl=27,u=2}),
 i(21927,{c={4},f=55,lvl=27,u=2}),
 i(22055,{c={4},f=55,lvl=26,u=2})}}),
 prof(393,{awp=20005,description="The following items can be gathered by skinning creatures on Outland. Note that Knothide Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",g={
-i(29539,{coords={
-[104]={{45.5,13},{45.8,28.6},{53.05,25.55},{65.25,22.5},{66.1,30},{71.8,30}},
-[107]={{11.4,39.3},{19.4,34.6}}},crs={19784,23020,23026}}),
-i(25699,{coords={
-[100]={{8.7,50.8},{22.9,67.2},{38.5,88.3}},
-[102]={{8.3,52.7},{14.9,28.9},{24.7,19.1},{34.7,18},{78.1,30},{88.1,33.6}},
-[104]={{63,7.8},{73,85.4}},
-[105]={{29.5,67},{32.1,55},{40.2,18.4},{61,11},{64.5,33},{67.5,11.7},{72.4,20.2}},
-[108]={{39.3,9.7},{44.6,34.3},{62.4,49},{68.7,30.5}},
-[109]={{68.5,44.4}}},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180,23169,23264,23326},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning most mobs can also give Fel Scales"}),
-i(25707,{coords={
-[100]={{20.3,55.8},{49.5,31.3},{49.5,71.5},{63.1,70.7},{72.1,57},{72.8,42.4}},
-[105]={{34.8,40.4},{61,11},{67.5,11.7}},
-[108]={{20.6,73.5},{60.3,38.7},{65.9,85}},
-[109]={{40.8,72.5},{56.4,60},{66.3,61.8}}},crs={16176,16177,16178,16863,16880,16950,18464,18465,18884,19852,20557,22255,23219}}),
-i(25700,{coords={
-[100]={{8.7,50.8},{22.9,67.2},{38.5,88.3}},
-[102]={{8.3,52.7},{14.9,28.9},{24.7,19.1},{34.7,18},{78.1,30},{88.1,33.6}},
-[105]={{29.5,67},{32.1,55},{40.2,18.4},{61,11},{64.5,33},{67.5,11.7},{72.4,20.2}},
-[108]={{39.3,9.7},{44.6,34.3},{62.4,49},{68.7,30.5}},
-[109]={{68.5,44.4}}},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather."}),
+i(29539,{coords={1040455001300,1040458002860,1040530502555,1040652502250,1040661003000,1040718003000,1070114003930,1070194003460},crs={19784,23020,23026}}),
+i(25699,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1040630000780,1040730008540,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180,23169,23264,23326},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning most mobs can also give Fel Scales"}),
+i(25707,{coords={1000203005580,1000495003130,1000495007150,1000631007070,1000721005700,1000728004240,1050348004040,1050610001100,1050675001170,1080206007350,1080603003870,1080659008500,1090408007250,1090564006000,1090663006180},crs={16176,16177,16178,16863,16880,16950,18464,18465,18884,19852,20557,22255,23219}}),
+i(25700,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather."}),
 i(21887,{description="Can be skinned from any skinnable TBC mobs."}),
 i(25649,{requireSkill=393,spellID=163205,g={
 i(21887)}}),
-i(29548,{coords={
-[104]={{68.35,61}},
-[105]={{62.3,77}},
-[109]={{72.5,38.4}}},crs={18877,20332,21004,21722},description="Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction."}),
+i(29548,{coords={1040683506100,1050623007700,1090725003840},crs={18877,20332,21004,21722},description="Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction."}),
 i(35229),
 i(25708,{crs={17132,17133,18205,19183},description="Clefthoofs can be found all over Nagrand.",maps_disp={107}}),
-i(29547,{coords={
-[104]={{47,64.5}},
-[105]={{66,52.6},{68.5,70.55},{71.5,30.1}},
-[109]={{56.4,60},{66.3,61.8}}},crs={20502,20673,20749,21123}})}}),
+i(29547,{coords={1040470006450,1050660005260,1050685007055,1050715003010,1090564006000,1090663006180},crs={20502,20673,20749,21123}})}}),
 prof(197,{awp=20005,g={
 h(-88,{
 s(8645,21867,{f=4,loc=47,lvl=27}),
@@ -3356,15 +3327,8 @@ flt(56,{
 i(21842),
 i(21840),
 i(21844),
-i(21845,{coords={
-[47]={{49.06,33.58}},
-[56]={{57.11,37.52}},
-[76]={{10.77,74.71}},
-[89]={{43.1,80.27},{48.05,18.54}},
-[95]={{13.13,26.23}},
-[108]={{45.02,23.54}}},description="Coordinates are for select Moonwells around the world."}),
-i(24272,{coords={
-[104]={{58.3,70.9}}}}),
+i(21845,{coords={470490603358,560571103752,760107707471,890431008027,890480501854,950131302623,1080450202354},description="Coordinates are for select Moonwells around the world."}),
+i(24272,{coords=1040583007090}),
 i(24271,{maps_disp={109}})})}})}}),
 x(3,{awp=30003,g={
 i(180055,{awp=90001}),
@@ -3845,12 +3809,8 @@ i(41167,{f=55,lvl=27,spellID=55135}),
 i(41146,{f=55,lvl=27,spellID=55076})}),
 i(23821,{f=55,requireSkill=202,spellID=30427,g={
 n(24879,{description="Too few and far between to be reliably farmed on it's own.",maps={115,118,120},requireSkill=202}),
-n(32522,{coords={
-[115]={{38.4,32.3}},
-[119]={{45.65,24.6}},
-[123]={{84,71.5}}},description="Too few and far between to be reliably farmed on it's own.",requireSkill=202}),
-n(32544,{coords={
-[114]={{66,27}}},description="Too few and far between to be reliably farmed on it's own.",maps={119},requireSkill=202})}})}),
+n(32522,{coords={1150384003230,1190456502460,1230840007150},description="Too few and far between to be reliably farmed on it's own.",requireSkill=202}),
+n(32544,{coords=1140660002700,description="Too few and far between to be reliably farmed on it's own.",maps={119},requireSkill=202})}})}),
 prof(356,{
 i(41812,{maps_disp={119}}),
 i(45905,{description="Kill an animal and then swim in a body of water to create a pool to fish from."}),
@@ -3895,13 +3855,11 @@ i(36903)}}),
 i(37921,{description="Is obtained from gathering other herbs."}),
 i(108358,{awp=60002,spellID=153846,g={
 i(37921)}}),
-i(39970,{coords={
-[114]={{70.6,33.7}}}}),
+i(39970,{coords=1140706003370}),
 i(108359,{awp=60002,spellID=153853,g={
 i(39970)}}),
 i(36908,{description="Can uncommonly be looted when gathering WotLK herbs."}),
-i(36901,{coords={
-[115]={{48.8,48.4},{63.5,72.5}}},description="Found on grassy terrain."}),
+i(36901,{coords={1150488004840,1150635007250},description="Found on grassy terrain."}),
 i(108352,{awp=60002,spellID=153856,g={
 i(36901)}}),
 i(36906),
@@ -3910,12 +3868,10 @@ i(36906)}}),
 i(36905),
 i(108355,{awp=60002,spellID=153866,g={
 i(36905)}}),
-i(36907,{coords={
-[121]={{33.2,66.7}}},description="Found around the lower tiers of Zul'Drak."}),
+i(36907,{coords=1210332006670,description="Found around the lower tiers of Zul'Drak."}),
 i(108357,{awp=60002,spellID=153880,g={
 i(36907)}}),
-i(36904,{coords={
-[114]={{51.6,45}}},description="Found around inland waters and waterways."}),
+i(36904,{coords=1140516004500,description="Found around inland waters and waterways."}),
 i(108354,{awp=60002,spellID=153882,g={
 i(36904)}})}})}),
 prof(773,{
@@ -4587,19 +4543,9 @@ i(44128,{description="Arctic Fur is a rare skinned drop from any skinnable creat
 i(33568,{description="Can be skinned from any skinnable WotLK mobs."}),
 i(33567,{requireSkill=393,spellID=59926,g={
 i(33568)}}),
-i(38557,{coords={
-[114]={{23.9,29.9}},
-[115]={{19.4,61.1}},
-[119]={{46.5,26.7}},
-[127]={{28.5,62.6}}},crs={25713,28378,31402,31403,32572},maps_disp={155,200}}),
-i(38561,{coords={
-[114]={{82.2,31.3}},
-[115]={{51.3,23.9},{57.3,12.3}},
-[120]={{27.6,46.7},{47.1,54.9},{55.9,64.2}}},crs={25454,26293,26358,26359,26467,29390,30148,30291,30422}}),
-i(38558,{coords={
-[114]={{41.1,58.2},{54.9,70.4},{67.4,32}},
-[115]={{17.1,49.5},{26.2,49.5}},
-[118]={{53.4,76},{79.1,67.2}}},crs={24562,24563,24566,25294,25582,25619,25622,26402,26413,26445,26605,26606,30204,30205,30333,30541,30543,31037,31039,31747,31780},maps_disp={132,157}})}}),
+i(38557,{coords={1140239002990,1150194006110,1190465002670,1270285006260},crs={25713,28378,31402,31403,32572},maps_disp={155,200}}),
+i(38561,{coords={1140822003130,1150513002390,1150573001230,1200276004670,1200471005490,1200559006420},crs={25454,26293,26358,26359,26467,29390,30148,30291,30422}}),
+i(38558,{coords={1140411005820,1140549007040,1140674003200,1150171004950,1150262004950,1180534007600,1180791006720},crs={24562,24563,24566,25294,25582,25619,25622,26402,26413,26445,26605,26606,30204,30205,30333,30541,30543,31037,31039,31747,31780},maps_disp={132,157}})}}),
 prof(197,{
 h(-88,{
 s(20374,42096,{f=4,loc=47,lvl=30}),
@@ -5113,17 +5059,13 @@ i(52986),
 i(108363,{awp=60002,spellID=153861,g={
 i(52986)}}),
 i(63122,{f=55,requireSkill=182,spellID=88728}),
-i(52984,{coords={
-[204]={{22.7,65.4},{41,36.2}},
-[205]={{38.3,64.1},{50.4,35.4}}},description="Can be found near the base of vegetation and structures."}),
+i(52984,{coords={2040227006540,2040410003620,2050383006410,2050504003540},description="Can be found near the base of vegetation and structures."}),
 i(108361,{awp=60002,spellID=153876,g={
 i(52984)}}),
 i(52987,{providers={{"i",69817}}}),
 i(108364,{awp=60002,spellID=153883,g={
 i(52987)}}),
-i(52988,{coords={
-[244]={{39.8,49.2}},
-[249]={{49.7,32.2},{56.2,22.6},{56.6,48.9},{62,77.9}}}}),
+i(52988,{coords={2440398004920,2490497003220,2490562002260,2490566004890,2490620007790}}),
 i(108365,{awp=60002,spellID=153884,g={
 i(52988)}})}})}),
 prof(773,{
@@ -13740,8 +13682,7 @@ crit(61367,{achID=18818,awp=100107,id=6,maps={2022,2023,2024,2025,2133},provider
 r(421247,{awp=100200,learnedAt=100,questID=77828,requireSkill=186,skillID=2833}),
 r(421244,{awp=100200,learnedAt=60,questID=77827,requireSkill=186,skillID=2833}),
 r(405121,{awp=100100,learnedAt=100,questID=75140,requireSkill=186,skillID=2833,g={
-crit(61378,{achID=18819,awp=100107,coords={
-[2133]={{29.7,41.4},{29.9,42.2},{30.6,50.4},{30.8,41.3},{31.2,44.5},{31.9,42.3},{32.5,43.1},{32.7,44},{33.1,45.1},{33.6,41.8},{33.7,44.4},{34.3,54},{34.7,49},{35.3,43.4},{35.3,51.8},{36,42.2},{49.5,40.4}}},id=9,providers={{"o",390138}},requireSkill=186})}}),
+crit(61378,{achID=18819,awp=100107,coords={21330297004140,21330299004220,21330306005040,21330308004130,21330312004450,21330319004230,21330325004310,21330327004400,21330331004510,21330336004180,21330337004440,21330343005400,21330347004900,21330353004340,21330353005180,21330360004220,21330495004040},id=9,providers={{"o",390138}},requireSkill=186})}}),
 r(405120,{awp=100100,learnedAt=60,questID=75139,requireSkill=186,skillID=2833,g={
 crit(61369,{achID=18818,awp=100107,id=8,maps={2133},providers={{"o",390137}},requireSkill=186})}}),
 r(384690,{learnedAt=100,questID=71954,requireSkill=186,skillID=2833,g={

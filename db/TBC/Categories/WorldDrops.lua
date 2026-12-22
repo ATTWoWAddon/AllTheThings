@@ -3435,13 +3435,9 @@ i(12039,{f=51,lvl=28,q=2}),
 i(12024,{f=51,lvl=45,q=2}),
 i(12027,{f=51,lvl=58,q=2})}),
 flt(56,{
-i(35562,{awp=20400,coords={
-[1448]={{39,45.2},{43.5,63},{46.1,83},{54.1,86.7}}},crs={8956,8958},description="Drops from bears in the level bracket 45-60 like Angerclaw bears in Felwood.",q=1}),
-i(3173,{coords={
-[1432]={{29.2,53},{35.4,38.5},{73.7,44.8}},
-[1439]={{48.6,31.8}}},crs={1186,1188,1189,1225,2163,2164,2165},description="Drops from bears in the level bracket 10-20 like Black Bears in Loch Modan.",q=1}),
-i(3730,{coords={
-[1440]={{39.5,63.6},{67.5,62.2}}},crs={3809,3810},description="Drops from bears in the level bracket 20-30 like bears in Ashenvale.",q=1}),
+i(35562,{awp=20400,coords={14480390004520,14480435006300,14480461008300,14480541008670},crs={8956,8958},description="Drops from bears in the level bracket 45-60 like Angerclaw bears in Felwood.",q=1}),
+i(3173,{coords={14320292005300,14320354003850,14320737004480,14390486003180},crs={1186,1188,1189,1225,2163,2164,2165},description="Drops from bears in the level bracket 10-20 like Black Bears in Loch Modan.",q=1}),
+i(3730,{coords={14400395006360,14400675006220},crs={3809,3810},description="Drops from bears in the level bracket 20-30 like bears in Ashenvale.",q=1}),
 i(7973,{description="Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 40-60.",maps={1425,1434,1435,1444,1445,1446,1447},q=1,g={
 i(7971,{q=2}),
 i(13926,{q=2}),
@@ -3450,200 +3446,95 @@ i(5498,{q=2}),
 i(7974,{q=1})}}),
 i(11754,{maps={242},q=2}),
 i(17962,{q=2}),
-i(2677,{coords={
-[1436]={{55,27.3}}},crs={157,454},description="Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",q=1}),
-i(7081,{coords={
-[1446]={{32,72},{44.9,44.8},{46,72}},
-[1451]={{20,25},{29,25},{32,16}}},crs={8667,9397,11744,11745,14455},q=1}),
-i(3404,{coords={
-[1446]={{36.5,61.2},{47.1,42}}},crs={5428,5429,5430},description="Drops from carrion birds in the level bracket 30-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",q=1}),
-i(769,{coords={
-[1411]={{53.6,59.6}},
-[1426]={{46.6,59.8}},
-[1429]={{41.6,88}},
-[1432]={{37,34.4}},
-[1433]={{32.2,71}},
-[1436]={{54.2,42.6},{55,27.3}}},crs={113,119,157,330,390,454,524,547,1125,1126,1127,1190,1191,1192,1689,3099,3100,3225},description="Drops from boars in the level bracket 5-20 like Goretusks in Westfall.",q=1}),
-i(7075,{coords={
-[1428]={{37,60},{62.3,46.8},{65,27}},
-[1446]={{48,48},{49,25}},
-[1448]={{42,40}},
-[1451]={{31.4,14}}},crs={5465,7031,7032,7135,7136,9396,11746,11747},maps={232},q=1}),
+i(2677,{coords=14360550002730,crs={157,454},description="Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",q=1}),
+i(7081,{coords={14460320007200,14460449004480,14460460007200,14510200002500,14510290002500,14510320001600},crs={8667,9397,11744,11745,14455},q=1}),
+i(3404,{coords={14460365006120,14460471004200},crs={5428,5429,5430},description="Drops from carrion birds in the level bracket 30-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",q=1}),
+i(769,{coords={14110536005960,14260466005980,14290416008800,14320370003440,14330322007100,14360542004260,14360550002730},crs={113,119,157,330,390,454,524,547,1125,1126,1127,1190,1191,1192,1689,3099,3100,3225},description="Drops from boars in the level bracket 5-20 like Goretusks in Westfall.",q=1}),
+i(7075,{coords={14280370006000,14280623004680,14280650002700,14460480004800,14460490002500,14480420004000,14510314001400},crs={5465,7031,7032,7135,7136,9396,11746,11747},maps={232},q=1}),
 i(2675,{description="Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",maps={1436,1439,1440},q=1}),
 i(2674,{description="Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",maps={1436,1439,1440},q=1}),
 i(1081,{crs={217,442,505,539,569,930,949,1111,1184,1185,1195,2348,2349,2350,2563,2565,3819,3820,3821,4005,4006,4007,4040,4263,4264},maps={1416,1417,1424,1431,1432,1433,1437,1440,1442},q=1,rwp=40003}),
-i(2924,{coords={
-[1432]={{54.3,57.8}}},crs={1693},description="Drops from crocolisks in the level bracket 10-20 like crocolisks in Loch Modan.",q=1}),
-i(22644,{awp=20001,coords={
-[1431]={{64,20.1},{77,60},{86,54}}},crs={217,930},description="Drops from spiders in the level bracket 10-35 like spiders in Duskwood.",q=1}),
-i(7069,{coords={
-[1417]={{52,50}},
-[1443]={{30,78},{44,52},{50,32},{53,86},{61,50},{62,73}},
-[1446]={{32,72},{44.9,44.8},{46,72}},
-[1451]={{20,25},{29,25},{32,16}}},crs={2762,8667,9397,11576,11577,11578,11744,11745,14455},q=1}),
-i(7067,{coords={
-[1417]={{36,57}},
-[1418]={{9,80},{18,41},{42,78},{54,82}},
-[1428]={{37,60},{62.3,46.8},{65,27}},
-[1446]={{48,48},{49,25}},
-[1448]={{42,40}},
-[1451]={{31.4,14}}},crs={92,2592,2735,2736,2791,5465,7031,7032,7135,7136,9396,11746,11747},maps={232},q=1}),
-i(7068,{coords={
-[1417]={{25,30}},
-[1442]={{34,64}},
-[1448]={{42,40}},
-[1449]={{51.7,50.7}}},crs={2760,4036,4037,4038,5850,5852,6520,6521,9878,9879},maps={232,242,1427},q=1}),
-i(7070,{coords={
-[1417]={{66,29}},
-[1423]={{51,50},{62,81},{71,34}},
-[1440]={{49.1,70.2}},
-[1444]={{38.5,35.4},{46.9,55.9}},
-[1448]={{56,17}},
-[1452]={{54,40}}},crs={2761,3917,5461,5462,7132,8519,8520,8521,8522,14458},q=1}),
-i(7082,{coords={
-[1451]={{20,25},{29,25},{32,16}}},crs={11744,11745,14455,17158,17159,17160,22310},description="If there is competition about spawns in Silithus, Nagrand is the second best option where air elementals can be found almost everywhere.",maps={1951},q=2}),
-i(7076,{coords={
-[1428]={{37,60},{62.3,46.8},{65,27}},
-[1448]={{42,40}},
-[1451]={{31.4,14}}},crs={7031,7032,7135,7136,11746,11747},maps={232},providers={{"o",181068},{"o",181069}},q=2}),
-i(7078,{coords={
-[1448]={{42,40}},
-[1449]={{51.7,50.7}}},crs={6520,6521,9878,9879},maps={232,242},q=2}),
+i(2924,{coords=14320543005780,crs={1693},description="Drops from crocolisks in the level bracket 10-20 like crocolisks in Loch Modan.",q=1}),
+i(22644,{awp=20001,coords={14310640002010,14310770006000,14310860005400},crs={217,930},description="Drops from spiders in the level bracket 10-35 like spiders in Duskwood.",q=1}),
+i(7069,{coords={14170520005000,14430300007800,14430440005200,14430500003200,14430530008600,14430610005000,14430620007300,14460320007200,14460449004480,14460460007200,14510200002500,14510290002500,14510320001600},crs={2762,8667,9397,11576,11577,11578,11744,11745,14455},q=1}),
+i(7067,{coords={14170360005700,14180090008000,14180180004100,14180420007800,14180540008200,14280370006000,14280623004680,14280650002700,14460480004800,14460490002500,14480420004000,14510314001400},crs={92,2592,2735,2736,2791,5465,7031,7032,7135,7136,9396,11746,11747},maps={232},q=1}),
+i(7068,{coords={14170250003000,14420340006400,14480420004000,14490517005070},crs={2760,4036,4037,4038,5850,5852,6520,6521,9878,9879},maps={232,242,1427},q=1}),
+i(7070,{coords={14170660002900,14230510005000,14230620008100,14230710003400,14400491007020,14440385003540,14440469005590,14480560001700,14520540004000},crs={2761,3917,5461,5462,7132,8519,8520,8521,8522,14458},q=1}),
+i(7082,{coords={14510200002500,14510290002500,14510320001600},crs={11744,11745,14455,17158,17159,17160,22310},description="If there is competition about spawns in Silithus, Nagrand is the second best option where air elementals can be found almost everywhere.",maps={1951},q=2}),
+i(7076,{coords={14280370006000,14280623004680,14280650002700,14480420004000,14510314001400},crs={7031,7032,7135,7136,11746,11747},maps={232},providers={{"o",181068},{"o",181069}},q=2}),
+i(7078,{coords={14480420004000,14490517005070},crs={6520,6521,9878,9879},maps={232,242},q=2}),
 i(12808,{description="Drops from Undead creatures in the given instances.",maps={162,234,317,476},q=2}),
-i(7080,{coords={
-[1423]={{51,50},{62,81},{71,34}},
-[1448]={{56,17}},
-[1452]={{54,40}}},crs={7132,8519,8520,8521,8522,14458},q=2}),
+i(7080,{coords={14230510005000,14230620008100,14230710003400,14480560001700,14520540004000},crs={7132,8519,8520,8521,8522,14458},q=2}),
 i(14256,{description="Felcloth drops uncommonly from given satyrs and creatures of the Burning Legion within the given zones.",maps={239,1448},q=1}),
 i(814,{crs={36,114,115,480,573,1030,1031,1032,1033,1731,3286,3992,3993,4073,4074,5836,9336,11684,14433},maps={291,1413,1436,1437,1440,1442},q=1}),
 i(7191,{q=1}),
-i(12207,{coords={
-[1446]={{36.5,61.2},{47.1,42}}},crs={5428,5429,5430},description="Drops from birds and owlbeasts in the level bracket 40-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",q=1}),
-i(7079,{coords={
-[1423]={{51,50},{62,81},{71,34}},
-[1444]={{38.5,35.4},{46.9,55.9}},
-[1448]={{56,17}},
-[1452]={{54,40}}},crs={5461,5462,7132,8519,8520,8521,8522,14458},q=1}),
-i(2251,{coords={
-[1431]={{64,20.1},{77,60},{86,54}}},crs={217,930},description="Drops from spiders in the level bracket 15-40 like spiders in Duskwood.",q=1}),
-i(723,{coords={
-[1433]={{32.2,71}},
-[1436]={{55,27.3}}},crs={157,345,454,547},description="Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",q=1}),
+i(12207,{coords={14460365006120,14460471004200},crs={5428,5429,5430},description="Drops from birds and owlbeasts in the level bracket 40-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",q=1}),
+i(7079,{coords={14230510005000,14230620008100,14230710003400,14440385003540,14440469005590,14480560001700,14520540004000},crs={5461,5462,7132,8519,8520,8521,8522,14458},q=1}),
+i(2251,{coords={14310640002010,14310770006000,14310860005400},crs={217,930},description="Drops from spiders in the level bracket 15-40 like spiders in Duskwood.",q=1}),
+i(723,{coords={14330322007100,14360550002730},crs={157,345,454,547},description="Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",q=1}),
 i(17963,{crs={11583,14888,14889},q=2}),
-i(7077,{coords={
-[1448]={{42,40}},
-[1449]={{51.7,50.7}}},crs={5850,5852,6520,6521,9878,9879},maps={232,242,1427},q=1}),
-i(10286,{coords={
-[1422]={{64,36}},
-[1448]={{56,17}},
-[1449]={{55.3,21.6},{69.5,36.7}}},crs={1812,1813,6509,6510,6511,6512,6517,6518,6519,6527,7100,7101,7138,7139,7149},maps={234,280,1435},q=1}),
-i(12204,{coords={
-[1443]={{52,59}}},crs={4700,4701,4702},description="Drops from kodos in Desolace.",q=1}),
+i(7077,{coords={14480420004000,14490517005070},crs={5850,5852,6520,6521,9878,9879},maps={232,242,1427},q=1}),
+i(10286,{coords={14220640003600,14480560001700,14490553002160,14490695003670},crs={1812,1813,6509,6510,6511,6512,6517,6518,6519,6527,7100,7101,7138,7139,7149},maps={234,280,1435},q=1}),
+i(12204,{coords=14430520005900,crs={4700,4701,4702},description="Drops from kodos in Desolace.",q=1}),
 i(19441,{description="Can drop from scorpids and spiders in the level bracket 50-60, and are most abundant in Burning Steppes and Silithus. Spiders and scorpids often share a spawn with other beasts, so kill the hound or whatever if you cannot find scorpids and spiders.",maps={1428,1451},q=1}),
-i(7972,{coords={
-[1430]={{46,70}},
-[1447]={{16,70},{37,54}},
-[1452]={{53,42}}},crs={6116,6117,7370,7523,7524,7864,12377,12378,12379,12380},description="Drops from Undead creatures in the given zones.",maps={236,317,476,1422,1423},q=1}),
+i(7972,{coords={14300460007000,14470160007000,14470370005400,14520530004200},crs={6116,6117,7370,7523,7524,7864,12377,12378,12379,12380},description="Drops from Undead creatures in the given zones.",maps={236,317,476,1422,1423},q=1}),
 i(14227,{crs={1821,1822,1824,5857,5858},description="Drops from spiders in the level bracket 45-60.",maps={1422,1427},q=1}),
-i(8168,{coords={
-[1419]={{55,35},{55,44},{58,20},{60,27},{60,38}}},crs={5982,8299},q=1,rwp=40003}),
+i(8168,{coords={14190550003500,14190550004400,14190580002000,14190600002700,14190600003800},crs={5982,8299},q=1,rwp=40003}),
 i(5467,{crs={2972,2973,2974,3234,3235,3236,3237,3474},description="Drops from kodos in Mulgore and southern Barrens.",maps={1412,1413},q=1}),
 i(5637,{description="Drops from some Beast and Demon creatures like hounds, feline, spiders, raptors and bats ranging from level 25 to 40.",maps={300,301,1418,1424,1431,1432,1434,1435,1437,1440,1441,1442,1443,1445,1942,1950},q=1}),
 i(1288,{description="Can drop from spiders in the level bracket 20-35, and are most abundant in Ashenvale and Duskwood. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",maps={1431,1440},q=1}),
-i(1015,{coords={
-[1431]={{64,20.1}}},crs={213,565},description="Drops from wolves in the level bracket 15-30 like Dire wolves in Duskwood.",q=1}),
-i(17056,{coords={
-[1439]={{44,48}}},crs={10157,10158,10159,10160},q=1}),
+i(1015,{coords=14310640002010,crs={213,565},description="Drops from wolves in the level bracket 15-30 like Dire wolves in Duskwood.",q=1}),
+i(17056,{coords=14390440004800,crs={10157,10158,10159,10160},q=1}),
 i(2589,{maps={213,1411,1412,1420,1421,1426,1429,1432,1436},q=1}),
-i(3731,{coords={
-[1424]={{41.5,37.5},{50,31.3}}},crs={2384,2385},description="Drops from lions in the level bracket 15-35 like lions in Hillsbrad Foothills and Alterac Mountains.",q=1}),
-i(12803,{coords={
-[1422]={{64,36}},
-[1448]={{56,17}},
-[1449]={{55.3,21.6}}},crs={1812,1813,6517,6518,6519,6527,7100,7101,7138,7139,7149},maps={234},q=2}),
-i(4589,{coords={
-[1424]={{84,34}},
-[1444]={{56,62.8}},
-[1447]={{20,57}}},crs={2347,2473,2474,2651,2657,2658,2659,5300,6375},description="Alliance players can disregard The Hinterlands due to most mob sources being friendly.",maps={1425},q=1,rwp=40003}),
-i(5116,{coords={
-[1441]={{79,77}},
-[1442]={{32.4,66}}},maps={1417,1418,1443},q=1,rwp=40003}),
+i(3731,{coords={14240415003750,14240500003130},crs={2384,2385},description="Drops from lions in the level bracket 15-35 like lions in Hillsbrad Foothills and Alterac Mountains.",q=1}),
+i(12803,{coords={14220640003600,14480560001700,14490553002160},crs={1812,1813,6517,6518,6519,6527,7100,7101,7138,7139,7149},maps={234},q=2}),
+i(4589,{coords={14240840003400,14440560006280,14470200005700},crs={2347,2473,2474,2651,2657,2658,2659,5300,6375},description="Alliance players can disregard The Hinterlands due to most mob sources being friendly.",maps={1425},q=1,rwp=40003}),
+i(5116,{coords={14410790007700,14420324006600},maps={1417,1418,1443},q=1,rwp=40003}),
 i(27668,{awp=20001,crs={15651,15652,16347,16348,16349},description="Only drops from lynxes in Eversong Forest (except Sunstrider Isle) and Ghostlands.",maps={1941,1942},q=1}),
 i(4338,{maps={219,235,1418,1427,1428,1446,1448},q=1}),
 i(12223,{crs={1553,1554,16353,16354,16355},description="Only drops from bats in Ghostlands and Tirisfal Glades.",maps={1420,1942},q=1}),
-i(1468,{coords={
-[1437]={{15.1,39.3}}},crs={1024,1025,1026,1027,1028,1029,1418},description="Drops from murlocs in the level bracket 15-30 like Bluegill murlocs in Wetlands.",q=1}),
-i(12037,{coords={
-[1434]={{35,8},{40,22}}},crs={1150,1151,1152,2635},description="Drops from a diverse selection of creatures ranging from hyenas to scorpids in the level bracket 30-60 like Crocolisks in Stranglethorn.",q=1}),
+i(1468,{coords=14370151003930,crs={1024,1025,1026,1027,1028,1029,1418},description="Drops from murlocs in the level bracket 15-30 like Bluegill murlocs in Wetlands.",q=1}),
+i(12037,{coords={14340350000800,14340400002200},crs={1150,1151,1152,2635},description="Drops from a diverse selection of creatures ranging from hyenas to scorpids in the level bracket 30-60 like Crocolisks in Stranglethorn.",q=1}),
 i(7072,{description="Drops from nagas ranging from level 28 to 40, though the droprate is low.",maps={1417,1424,1443},q=1}),
-i(12804,{coords={
-[1423]={{72,15}}},description="Can drop from trolls.",maps={250,337},q=1}),
+i(12804,{coords=14230720001500,description="Can drop from trolls.",maps={250,337},q=1}),
 i(18335,{description="Can drop from ANY content intended for level-capped vanilla players, whether it be Dire Maul, Stratholme, Scholomance, or the raids. This is a rare item, farming it requires luck.",q=3}),
-i(3685,{coords={
-[1434]={{32,23},{32,40}}},crs={686,687},description="Drops from raptors in the level bracket 20-40 like raptors in Stranglethorn Vale.",q=1}),
-i(12184,{coords={
-[1434]={{32,23},{32,40}}},crs={686,687},description="Drops from raptors in the level bracket 30-60 like raptors in Stranglethorn Vale.",q=1}),
+i(3685,{coords={14340320002300,14340320004000},crs={686,687},description="Drops from raptors in the level bracket 20-40 like raptors in Stranglethorn Vale.",q=1}),
+i(12184,{coords={14340320002300,14340320004000},crs={686,687},description="Drops from raptors in the level bracket 30-60 like raptors in Stranglethorn Vale.",q=1}),
 i(4461,{description="Drops from raptors ranging from level 30 to 40.",maps={1417,1434,1445},q=1}),
-i(12203,{coords={
-[1448]={{45.2,69},{54.1,86.7}}},crs={8959,8960},description="Drops from wolves in the level bracket 30-60 like Felpaw wolves in Felwood.",q=1}),
+i(12203,{coords={14480452006900,14480541008670},crs={8959,8960},description="Drops from wolves in the level bracket 30-60 like Felpaw wolves in Felwood.",q=1}),
 i(14047,{maps={242,250,317,1419,1435,1451,1452},q=1}),
 i(10285,{crs={1821,1822,1824,5856,5857},description="Drops from spiders in the level bracket 45-60.",q=1}),
 i(5635,{description="Drops from some Beast and Demon creatures like hounds, felines, spiders, raptors and bats ranging from level 10 to 30.",maps={279,301,310,1413,1421,1424,1431,1432,1433,1436,1437,1439,1440,1441,1442,1942,1950},q=1}),
 i(4306,{maps={230,235,280,301,1417,1425,1443,1444},q=1}),
-i(5784,{coords={
-[1437]={{15.1,39.3}}},crs={1024,1025,1026,1027,1028,1029,1418},description="Drops from murlocs in the level bracket 15-25 like Bluegill murlocs in Wetlands.",q=1}),
+i(5784,{coords=14370151003930,crs={1024,1025,1026,1027,1028,1029,1418},description="Drops from murlocs in the level bracket 15-25 like Bluegill murlocs in Wetlands.",q=1}),
 i(5523,{description="Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 10-20.",maps={1413,1421,1432,1433,1436,1439,1440,1942,1943,1950},q=1,g={
 i(5503,{q=1}),
 i(5498,{q=2})}}),
-i(6889,{coords={
-[1412]={{40.6,59}},
-[1432]={{76.6,68.2}},
-[1433]={{52,38.8}},
-[1436]={{61.2,59.8}},
-[1438]={{54.6,60.6}},
-[1439]={{44,48}},
-[1941]={{46,52.6}},
-[1943]={{17.6,78.2}}},crs={154,199,428,1109,1194,1995,1996,1997,2969,2970,2971,10157,10158,10159,10160,15649,15650,17186,17187,17188,17189,17372,17373,17374,17448},description="Drops from birds, owlkin and striders in entry- and lower level vanilla zones",q=1}),
-i(4402,{coords={
-[1418]={{81,48}},
-[1435]={{15,61}},
-[1437]={{62,42}},
-[1442]={{36,12}},
-[1444]={{46,24}},
-[1445]={{45,68}}},description="Drops from small dragonkin like darters and whelps.",q=1}),
-i(5465,{coords={
-[1421]={{35.7,13.7}}},crs={1780,1781,1998,1999,2000,2001,7319,12433},description="Drops from spiders in the level bracket 5-20 like spiders in Silverpine Forest and Teldrassil.",maps={1438},q=1}),
+i(6889,{coords={14120406005900,14320766006820,14330520003880,14360612005980,14380546006060,14390440004800,19410460005260,19430176007820},crs={154,199,428,1109,1194,1995,1996,1997,2969,2970,2971,10157,10158,10159,10160,15649,15650,17186,17187,17188,17189,17372,17373,17374,17448},description="Drops from birds, owlkin and striders in entry- and lower level vanilla zones",q=1}),
+i(4402,{coords={14180810004800,14350150006100,14370620004200,14420360001200,14440460002400,14450450006800},description="Drops from small dragonkin like darters and whelps.",q=1}),
+i(5465,{coords=14210357001370,crs={1780,1781,1998,1999,2000,2001,7319,12433},description="Drops from spiders in the level bracket 5-20 like spiders in Silverpine Forest and Teldrassil.",maps={1438},q=1}),
 i(1475,{description="Can drop from spiders in the level bracket 5-20, and are most abundant in Loch Modan and Stonetalon Mountains. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",maps={1432,1442},q=1}),
-i(5468,{coords={
-[1439]={{33,70},{40,20}}},crs={2173,2174,6033},maps={1421},q=1}),
+i(5468,{coords={14390330007000,14390400002000},crs={2173,2174,6033},maps={1421},q=1}),
 i(3174,{crs={217,442,505,539,569,930,949,1111,1184,1185,1195,1780,1781,3819,3820,3821,4005,4006,4007,4040,4263,4264},maps={1421,1431,1432,1433,1437,1440,1442},q=1}),
 i(3182,{crs={3819,3820,3821},description="Drops from spiders in the level bracket 16-36, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",maps={1440},q=1}),
-i(5471,{coords={
-[1440]={{19.7,29.9},{39.5,63.6},{69.9,62.7}}},crs={3816,3817,3818},q=1}),
+i(5471,{coords={14400197002990,14400395006360,14400699006270},crs={3816,3817,3818},q=1}),
 i(5469,{crs={2172,2321,2322,2323,3244,3245,3246},description="Drops from striders in the level bracket 10-20 like Foreststriders throughout Darkshore.",maps={1439},q=1}),
 i(2672,{crs={118,525,1922,2958,2959,2960,3056},description="Drops from wolves in the level bracket 5-17 like wolves in Elwynn Forest and Mulgore.",maps={1412,1429},q=1}),
-i(12206,{coords={
-[1435]={{81.9,11.5},{88.6,22.9}}},crs={922,1088},description="Drops from crawlers in the level bracket 40-45 like Crawlers in Swamp of Sorrows.",q=1}),
-i(3667,{coords={
-[1434]={{35,8},{40,22}}},crs={1150,1151,1152,2635},description="Drops from crocolisks in the level bracket 20-40 like Crocolisks in Stranglethorn.",q=1}),
-i(12208,{coords={
-[1448]={{45.2,69},{54.1,86.7}}},crs={8959,8960},description="Drops from wolves in the level bracket 40-60 like Felpaw wolves in Felwood.",q=1}),
+i(12206,{coords={14350819001150,14350886002290},crs={922,1088},description="Drops from crawlers in the level bracket 40-45 like Crawlers in Swamp of Sorrows.",q=1}),
+i(3667,{coords={14340350000800,14340400002200},crs={1150,1151,1152,2635},description="Drops from crocolisks in the level bracket 20-40 like Crocolisks in Stranglethorn.",q=1}),
+i(12208,{coords={14480452006900,14480541008670},crs={8959,8960},description="Drops from wolves in the level bracket 40-60 like Felpaw wolves in Felwood.",q=1}),
 i(5785,{crs={871,875,879,4360,4362,4363,4458,4459,4461},maps={1424,1434,1445},q=1}),
 i(4337,{crs={1821,1822,1824,4376,4377,4378,4379,4411,4412,4414,4415,4431,5856,5857,5858},maps={1422,1427,1445},q=1}),
 i(5524,{description="Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 20-30.",maps={221,1424,1437},q=1,g={
 i(5500,{q=2}),
 i(5498,{q=2}),
 i(5504,{q=1})}}),
-i(5470,{coords={
-[1413]={{47,48}}},crs={3240},description="Drops from lizards in the level bracket 15-30 like Stormsnouts in The Barrens.",q=1}),
-i(12202,{coords={
-[1434]={{33,18},{46,12}}},crs={682,1085},description="Drops from tigers in the level bracket 30-60 like tigers in Stranglethorn Vale.",q=1}),
-i(3712,{coords={
-[1445]={{61.5,8.3},{62.5,33.8}}},crs={4397},description="Drops from turtles in the level bracket 30-60 like Mudrock turtles in Dustwallow Marsh.",q=1}),
-i(9260,{coords={
-[1446]={{54,93},{74,47}}},crs={7855,7856,7857,7858,7899,7901,7902,15685},f=55,q=1}),
-i(12205,{coords={
-[1445]={{34.1,22.5},{55.2,54.8}}},crs={4376,4377,4378,4379,4415},description="Drops from spiders in the level bracket 35-60 like spiders in Dustwallow Marsh.",q=1}),
+i(5470,{coords=14130470004800,crs={3240},description="Drops from lizards in the level bracket 15-30 like Stormsnouts in The Barrens.",q=1}),
+i(12202,{coords={14340330001800,14340460001200},crs={682,1085},description="Drops from tigers in the level bracket 30-60 like tigers in Stranglethorn Vale.",q=1}),
+i(3712,{coords={14450615000830,14450625003380},crs={4397},description="Drops from turtles in the level bracket 30-60 like Mudrock turtles in Dustwallow Marsh.",q=1}),
+i(5117,{crs={1809,2927,2928,2929,2931,4100,4101,4104,4490,5300,5304,5305,5306,5347,5362,5363,5364,5366,5428,5429,5430,5930,5982,6375,6377,6378,6379,6380,6648,7097,7098,7099,7376,7455,7456,7808,8075,8207,8210,8299,12579,14283,14343},maps={1418,1419,1420,1422,1425,1430,1441,1442,1444,1446,1447,1448,1452},q=1}),
+i(9260,{coords={14460540009300,14460740004700},crs={7855,7856,7857,7858,7899,7901,7902,15685},f=55,q=1}),
+i(12205,{coords={14450341002250,14450552005480},crs={4376,4377,4378,4379,4415},description="Drops from spiders in the level bracket 35-60 like spiders in Dustwallow Marsh.",q=1}),
 i(8153,{description="Drops from trolls ranging from level 40 to 50.",maps={1425,1434},q=1}),
 i(2592,{maps={221,225,1431,1437,1440},q=1}),
 i(17965,{crs={6109,11583,14890},q=2})})}}),
@@ -4606,29 +4497,12 @@ i(25046,{f=52,lvl=59,q=2}),
 i(25047,{f=52,lvl=60,q=2}),
 i(31326,{f=52,lvl=70,q=4})}),
 flt(50,{
-i(29739,{coords={
-[1948]={{47.2,65.7}},
-[1953]={{25.3,70.4},{50.5,83.1},{55.9,79.2}},
-[1957]={{42.7,37.4}}},maps={266,267},q=2}),
-i(29740,{coords={
-[1948]={{40.2,38.2}},
-[1949]={{63.4,65.7},{73.7,40.9}},
-[1951]={{10.7,40.5}},
-[1953]={{40.8,72.5},{41.3,21}}},maps={260,269},q=2}),
-i(29426,{coords={
-[1952]={{71.2,37.4}}},q=1}),
-i(29425,{coords={
-[1951]={{70.8,79.9}},
-[1952]={{31.4,52.7},{40.2,58.6}}},q=1}),
-i(30809,{coords={
-[1948]={{40.2,38.2}},
-[1949]={{63.4,65.7},{73.7,40.9}},
-[1951]={{10.7,40.5}},
-[1953]={{40.8,72.5},{41.3,21}}},maps={260,269},q=1}),
-i(30810,{coords={
-[1948]={{47.2,65.7}},
-[1953]={{25.3,70.4},{50.5,83.1},{55.9,79.2}},
-[1957]={{42.7,37.4}}},maps={266,267},q=1})}),
+i(29739,{coords={19480472006570,19530253007040,19530505008310,19530559007920,19570427003740},maps={266,267},q=2}),
+i(29740,{coords={19480402003820,19490634006570,19490737004090,19510107004050,19530408007250,19530413002100},maps={260,269},q=2}),
+i(29426,{coords=19520712003740,q=1}),
+i(29425,{coords={19510708007990,19520314005270,19520402005860},q=1}),
+i(30809,{coords={19480402003820,19490634006570,19490737004090,19510107004050,19530408007250,19530413002100},maps={260,269},q=1}),
+i(30810,{coords={19480472006570,19530253007040,19530505008310,19530559007920,19570427003740},maps={266,267},q=1})}),
 cat(106,{phase=19,g={
 i(31882,{q=3}),
 i(31901,{q=3}),
@@ -4663,89 +4537,37 @@ i(31909,{q=3}),
 i(31918,{q=3}),
 i(31900,{q=3})}}),
 flt(56,{
-i(27671,{coords={
-[1944]={{20.6,52.5},{25,45.5},{29.4,54.8},{31.5,35.7},{61.6,67.7}},
-[1952]={{34,54.8},{42.8,52.2},{45.7,62.5}}},crs={16972,16973,18470},q=1}),
-i(27677,{coords={
-[1946]={{8.3,52.7},{14.9,28.9},{24.7,19.1},{34.7,18},{78.1,30},{88.1,33.6}},
-[1949]={{40.2,18.4},{64.5,33},{72.4,20.2}},
-[1952]={{39.3,9.7},{44.6,34.3},{62.4,49},{68.7,30.5}}},crs={18461,18463,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854},q=1}),
+i(27671,{coords={19440206005250,19440250004550,19440294005480,19440315003570,19440616006770,19520340005480,19520428005220,19520457006250},crs={16972,16973,18470},q=1}),
+i(27677,{coords={19460083005270,19460149002890,19460247001910,19460347001800,19460781003000,19460881003360,19490402001840,19490645003300,19490724002020,19520393000970,19520446003430,19520624004900,19520687003050},crs={18461,18463,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854},q=1}),
 i(27678,{crs={17132,17133,18205,19183},description="Clefthoofs can be found all over Nagrand.",maps={1951},q=1}),
 i(32428,{awp=20100,description="Can drop from most creatures within the given raids.",maps={329,339},q=3}),
-i(24476,{coords={
-[1948]={{46.2,29.1},{53.1,25.5}}},description="Drops commonly from humanoid- and beast water creatures like naga, dredgers and trashers.",maps={1946},q=1,g={
+i(24476,{coords={19480462002910,19480531002550},description="Drops commonly from humanoid- and beast water creatures like naga, dredgers and trashers.",maps={1946},q=1,g={
 i(24477,{q=1}),
 i(24478,{q=2}),
 i(24479,{awp=20100,q=2})}}),
-i(22572,{coords={
-[1948]={{57.2,73.2},{61.6,65.9},{65.25,22.5},{66.1,30},{71.8,30}},
-[1951]={{70.4,21.2}}},crs={17158,17159,17160,21060,22310,24222},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=1}),
-i(22573,{coords={
-[1948]={{46.5,46}},
-[1951]={{31.5,80.4},{54.4,20.2},{62,80},{65.5,23.7},{67.1,38}}},crs={17156,17157,18062,21060,22313},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181556},{"o",181557},{"o",181569}},q=1}),
-i(22574,{coords={
-[1944]={{62.7,19.5}},
-[1948]={{46.5,46}},
-[1949]={{29.2,81.3},{72.4,20.2}},
-[1951]={{67.3,21.2}}},crs={20514,21061,22298,22311,22323},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181557}},q=1}),
+i(22572,{coords={19480572007320,19480616006590,19480652502250,19480661003000,19480718003000,19510704002120},crs={17158,17159,17160,21060,22310,24222},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=1}),
+i(22573,{coords={19480465004600,19510315008040,19510544002020,19510620008000,19510655002370,19510671003800},crs={17156,17157,18062,21060,22313},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181556},{"o",181557},{"o",181569}},q=1}),
+i(22574,{coords={19440627001950,19480465004600,19490292008130,19490724002020,19510673002120},crs={20514,21061,22298,22311,22323},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181557}},q=1}),
 i(22575,{crs={17723,17725,17734,17770,17871},description="The given maps and sources applies for how to obtain this element's motes.",maps={262},providers={{"o",181270},{"o",181271},{"o",181275},{"o",181277},{"o",181278},{"o",181280},{"o",181281}},q=1}),
-i(22576,{coords={
-[1948]={{69,67.3},{70,85}},
-[1949]={{29.5,67},{32.1,55},{51.5,16.1},{61,11},{67.5,11.7}},
-[1953]={{22.1,78.2},{25.5,62.2},{30,51.5},{33.4,29.4},{35.2,78.2},{56,88}}},crs={17408,18865,18866,18867,18879,18880,20516,22181,22244,24972},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181279}},q=1}),
-i(22577,{coords={
-[1944]={{44.8,83.2},{78,71.6}},
-[1951]={{36,71}},
-[1953]={{62.3,40.4}}},crs={16974,16975,17014,17407,17981,18869,18870,19527},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=1}),
-i(22578,{coords={
-[1946]={{57.9,63.7},{58.2,54.1}},
-[1948]={{48.6,25.7}},
-[1951]={{33.9,50},{40.5,44.9},{58.6,29.2},{62.1,16.1}},
-[1952]={{39.3,9.7},{65.4,75}}},crs={17153,17154,17155,17378,18750,20196,20290,21059,21728,22309},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",182951}},q=1}),
+i(22576,{coords={19480690006730,19480700008500,19490295006700,19490321005500,19490515001610,19490610001100,19490675001170,19530221007820,19530255006220,19530300005150,19530334002940,19530352007820,19530560008800},crs={17408,18865,18866,18867,18879,18880,20516,22181,22244,24972},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181279}},q=1}),
+i(22577,{coords={19440448008320,19440780007160,19510360007100,19530623004040},crs={16974,16975,17014,17407,17981,18869,18870,19527},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=1}),
+i(22578,{coords={19460579006370,19460582005410,19480486002570,19510339005000,19510405004490,19510586002920,19510621001610,19520393000970,19520654007500},crs={17153,17154,17155,17378,18750,20196,20290,21059,21728,22309},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",182951}},q=1}),
 i(30183,{b=1,description="Can drop from most creatures within the given raids.",maps={332,334},q=4}),
 i(21877,{description="Netherweave Cloth is a very common drop from TBC humanoid and undead creatures.",q=1}),
-i(21881,{coords={
-[1952]={{44.6,34.3},{52.3,78.5},{54.8,59.8}}},crs={18466,18467},description="Netherweb Spider Silk is a common drop from TBC spiders, most viably farmed in Terokkar Forest.",q=1}),
-i(22451,{coords={
-[1948]={{57.2,73.2},{61.6,65.9},{65.25,22.5},{66.1,30},{71.8,30}},
-[1951]={{70.4,21.2}}},crs={17158,17159,17160,21060,22310,24222},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=2}),
-i(22452,{coords={
-[1948]={{46.5,46}},
-[1951]={{31.5,80.4},{54.4,20.2},{62,80},{65.5,23.7},{67.1,38}}},crs={17156,17157,18062,21060,22313},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181556},{"o",181557},{"o",181569}},q=2}),
-i(21884,{coords={
-[1944]={{62.7,19.5}},
-[1948]={{46.5,46}},
-[1949]={{29.2,81.3},{72.4,20.2}},
-[1951]={{67.3,21.2}}},crs={20514,21061,22298,22311,22323},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181557}},q=2}),
+i(21881,{coords={19520446003430,19520523007850,19520548005980},crs={18466,18467},description="Netherweb Spider Silk is a common drop from TBC spiders, most viably farmed in Terokkar Forest.",q=1}),
+i(22451,{coords={19480572007320,19480616006590,19480652502250,19480661003000,19480718003000,19510704002120},crs={17158,17159,17160,21060,22310,24222},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=2}),
+i(22452,{coords={19480465004600,19510315008040,19510544002020,19510620008000,19510655002370,19510671003800},crs={17156,17157,18062,21060,22313},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181556},{"o",181557},{"o",181569}},q=2}),
+i(21884,{coords={19440627001950,19480465004600,19490292008130,19490724002020,19510673002120},crs={20514,21061,22298,22311,22323},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181555},{"o",181557}},q=2}),
 i(21886,{crs={17723,17725,17734,17770,17871},description="The given maps and sources applies for how to obtain this element's motes.",maps={262},providers={{"o",181270},{"o",181271},{"o",181275},{"o",181277},{"o",181278},{"o",181280},{"o",181281}},q=2}),
-i(22457,{coords={
-[1948]={{69,67.3},{70,85}},
-[1949]={{29.5,67},{32.1,55},{51.5,16.1},{61,11},{67.5,11.7}},
-[1953]={{22.1,78.2},{25.5,62.2},{30,51.5},{33.4,29.4},{35.2,78.2},{56,88}}},crs={17408,18865,18866,18867,18879,18880,20516,22181,22244,24972},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181279}},q=2}),
+i(22457,{coords={19480690006730,19480700008500,19490295006700,19490321005500,19490515001610,19490610001100,19490675001170,19530221007820,19530255006220,19530300005150,19530334002940,19530352007820,19530560008800},crs={17408,18865,18866,18867,18879,18880,20516,22181,22244,24972},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",181279}},q=2}),
 i(23572,{b=1,description="Guaranteed drop from the last boss in any Heroic TBC dungeon.",q=3}),
-i(22456,{coords={
-[1944]={{44.8,83.2},{78,71.6}},
-[1951]={{36,71}},
-[1953]={{62.3,40.4}}},crs={16974,16975,17014,17407,17981,18869,18870,19527},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=2}),
-i(21885,{coords={
-[1946]={{57.9,63.7},{58.2,54.1}},
-[1948]={{48.6,25.7}},
-[1951]={{33.9,50},{40.5,44.9},{58.6,29.2},{62.1,16.1}},
-[1952]={{39.3,9.7},{65.4,75}}},crs={17153,17154,17155,17378,18750,20196,20290,21059,21728,22309},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",182951}},q=2}),
-i(31670,{coords={
-[1949]={{44.9,54.8},{66,22.6},{66.6,57},{71.5,30.1}},
-[1953]={{45.2,11.3}}},crs={20634,20728,20729,21124,22051,22052},q=1}),
-i(27674,{coords={
-[1944]={{8.7,50.8},{22.9,67.2},{38.5,88.3}},
-[1949]={{58.9,69.3}}},crs={16932,16933,16934,19189,19349,22123},q=1}),
-i(31671,{coords={
-[1949]={{66,52.6},{68.5,70.55},{71.5,30.1}},
-[1953]={{56.4,60},{66.3,61.8}}},crs={20673,20749,21123},q=1}),
-i(27682,{coords={
-[1953]={{41.8,35.8}}},crs={17130,17131,18964,20610,20777},description="Talbuks can be found all over Nagrand.",maps={1951},q=1}),
-i(27681,{coords={
-[1952]={{20.6,73.5},{60.3,38.7},{65.9,85}},
-[1953]={{56.4,60},{66.3,61.8}}},crs={18464,18465,18884,23219},q=1})}),
+i(22456,{coords={19440448008320,19440780007160,19510360007100,19530623004040},crs={16974,16975,17014,17407,17981,18869,18870,19527},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",q=2}),
+i(21885,{coords={19460579006370,19460582005410,19480486002570,19510339005000,19510405004490,19510586002920,19510621001610,19520393000970,19520654007500},crs={17153,17154,17155,17378,18750,20196,20290,21059,21728,22309},description="The given maps, coordinates and sources applies for how to obtain this element's motes.",providers={{"o",182951}},q=2}),
+i(31670,{coords={19490449005480,19490660002260,19490666005700,19490715003010,19530452001130},crs={20634,20728,20729,21124,22051,22052},q=1}),
+i(27674,{coords={19440087005080,19440229006720,19440385008830,19490589006930},crs={16932,16933,16934,19189,19349,22123},q=1}),
+i(31671,{coords={19490660005260,19490685007055,19490715003010,19530564006000,19530663006180},crs={20673,20749,21123},q=1}),
+i(27682,{coords=19530418003580,crs={17130,17131,18964,20610,20777},description="Talbuks can be found all over Nagrand.",maps={1951},q=1}),
+i(27681,{coords={19520206007350,19520603003870,19520659008500,19530564006000,19530663006180},crs={18464,18465,18884,23219},q=1})}),
 flt(200,{
 cl(11,{
 r(26991,{c={11},itemID=22146,lvl=70,maps={246,256,258,260,261,262,263,265,266,267,269,272,273,274,329,330,331,332,333,334,335,339,347,348,350},q=3,rank=3})}),

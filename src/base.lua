@@ -201,7 +201,7 @@ local function GetBestMapForGroup(group, currentMapID)
 			return mapID;
 		end
 
-		if group.coords and group.coords[currentMapID] then return currentMapID; end
+		if group.coords and app.HasCoordOnMap(group.coords, currentMapID) then return currentMapID; end
 		local maps = group.maps;
 		if maps then
 			local mapCount = #maps

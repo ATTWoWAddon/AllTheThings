@@ -3734,6 +3734,20 @@ namespace ATT
 								}
 							}
 							break;
+						case "ExplorationAreaPositionDB":
+							{
+								// the addon reads these like the 'coords' of any other Thing, so they use the same format
+								if (exportDB.Value is Dictionary<long, object> areas)
+								{
+									var packed = areas.ToDictionary(area => area.Key, area => Coords.PackExplorationArea(area.Value));
+									referenceDB.Append(ExportPureLua(packed).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
+								}
+								else
+								{
+									LogError($"Invalid Format for {exportDB.Key}: {exportDB.Value?.GetType()}");
+								}
+							}
+							break;
 						default:
 							{
 								if (exportDB.Key.StartsWith("_"))

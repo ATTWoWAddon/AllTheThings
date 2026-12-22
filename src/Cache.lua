@@ -4,6 +4,9 @@ local _, app = ...;
 local next, rawget, rawset, setmetatable
 	= next, rawget, rawset, setmetatable
 
+-- App locals (used by several of the blocks below)
+local EachCoordMap = app.EachCoordMap
+
 -- CRIEVE NOTE: This might look weird, but keeping this out of the scope made it run really quite fast.
 local CacheFields;
 -- Finishes a pausable CacheFields which is currently paused (see app.CacheFieldsPausable)
@@ -575,26 +578,30 @@ end
 
 -- MapID Caching
 local currentMapGroup = {}
+-- Returns true only if the group became the caching group of the map, which its uncacher has to undo.
+-- (a group without sub-groups never does, so most Things with coords or maps have nothing to undo)
 local function cacheMapID(group, mapID)
 	-- already are within a caching group for this mapID or not allowing map caching, don't cache
 	if currentMapGroup[mapID] or not allowMapCaching then return end
 	-- this group should not be map-cached into its coord map
 	-- if the group has no sub-groups, then we allow caching for this new mapID, but don't capture it as a mapgroup
-	if rawget(group, "g") then
+	local captured = rawget(group, "g") and true
+	if captured then
 		-- otherwise capture this group as the containing cache group of this mapID
 		-- app.PrintDebug(">>>map:",mapID,group.key,group[group.key])
 		currentMapGroup[mapID] = group
 	end
 
 	CacheField(group, "mapID", mapID);
-	return true
+	return captured
 end
 fieldConverters.mapID = cacheMapID;
 fieldConverters.maps = function(group, value)
+	local captured
 	for i=1,#value do
-		cacheMapID(group, value[i]);
+		captured = cacheMapID(group, value[i]) or captured
 	end
-	return true;
+	return captured
 end
 fieldConverters.flightpathID = function(group, value)
 	CacheField(group, "flightpathID", value);
@@ -604,10 +611,11 @@ fieldConverters.flightpathID = function(group, value)
 end
 fieldConverters.coords = function(group, coords)
 	if not IsKeyIgnoredForCoord[group.key](group) then
-		for mapID,_ in next,coords do
-			cacheMapID(group, mapID);
+		local captured
+		for _,mapID in EachCoordMap(coords) do
+			captured = cacheMapID(group, mapID) or captured
 		end
-		return true;
+		return captured
 	end
 end
 fieldConverters.explorationID = function(group, value)
@@ -630,7 +638,7 @@ mapKeyUncachers = {
 		end
 	end,
 	["coords"] = function(group, coords)
-		for mapID,_ in next,coords do
+		for _,mapID in EachCoordMap(coords) do
 			uncacheMap(group, mapID);
 		end
 	end,
@@ -706,7 +714,7 @@ local function zoneTextAreasRunner(group, value)
 	local mapIDs, info = {}, nil;
 	local coords = group.coords
 	if coords then
-		for parentMapID,_ in next,coords do
+		for _,parentMapID in EachCoordMap(coords) do
 			if not mapIDs[parentMapID] then
 				mapIDs[parentMapID] = 1;
 				info = C_Map_GetMapInfo(parentMapID);
@@ -762,7 +770,7 @@ local function zoneTextNamesRunner(group, value)
 
 	-- Remap the original mapID to the new mapID when it encounters any of these artIDs.
 	if group.coords then
-		for originalMapID,_ in next,group.coords do
+		for _,originalMapID in EachCoordMap(group.coords) do
 			local names = MapRemapping[originalMapID].names;
 			for i=1,#value do
 				names[value[i]] = mapID;

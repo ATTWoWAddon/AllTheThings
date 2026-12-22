@@ -1155,20 +1155,16 @@ i(8171,{description="Is a rare drop in place of Rugged Leather.",maps_disp={1419
 i(8169,{description="Is a rare drop in place of Thick Leather.",maps_disp={1418,1441,1448,1449,1452},q=1}),
 i(15423,{crs={7447,7448,7449,8763,8764,10807},maps_disp={1447,1452},q=1,rwp=30100}),
 i(17012,{crs={11673,11982},maps_disp={232},q=1}),
-i(15419,{coords={
-[1452]={{55.1,37.8},{58.1,89.4}}},crs={1815,1816,7443,7444,7445,7446,8957},q=1}),
+i(15419,{coords={14520551003780,14520581008940},crs={1815,1816,7443,7444,7445,7446,8957},q=1}),
 i(7428,{crs={684,768,1713},maps_disp={1434,1435},q=1,rwp=30100}),
 i(8368,{maps_disp={1428},q=1,rwp=30100}),
 i(15416,{maps_disp={250,287,1428},q=1}),
 i(7286,{q=1}),
-i(15415,{coords={
-[1447]={{38,75}},
-[1452]={{57.2,65.9}}},description="Can be skinned from elite creatures of the Blue Dragonflight, though is a pain to farm in regards to drop rate.",q=1}),
+i(15415,{coords={14470380007500,14520572006590},description="Can be skinned from elite creatures of the Blue Dragonflight, though is a pain to farm in regards to drop rate.",q=1}),
 i(12607,{q=3}),
 i(15412,{maps_disp={220},q=1}),
 i(15408,{description="Can be skinned from scorpids in the level bracket 50-60.",maps_disp={1428,1451},q=1}),
-i(15414,{coords={
-[1437]={{80,48}}},description="Can be skinned from elite creatures of the Red Dragonflight around the world.",q=1}),
+i(15414,{coords=14370800004800,description="Can be skinned from elite creatures of the Red Dragonflight around the world.",q=1}),
 i(8154,{maps_disp={1446},q=1}),
 i(8167,{maps_disp={1445},q=1}),
 i(8165,{maps_disp={220},q=1})})}}),

@@ -4,7 +4,7 @@ do
 local app = select(2, ...);
 
 -- App locals
-local ArrayAppend = app.ArrayAppend;
+local ArrayAppend, AppendCoords = app.ArrayAppend, app.AppendCoords;
 
 -- Global locals
 local setmetatable,rawget
@@ -131,14 +131,7 @@ app.CreateObject = app.CreateClass("Object", "objectID", {
 			if o.objectID and not o.saved then
 				local coords = o.coords;
 				if coords then
-					for mapID,coordsForMap in pairs(coords) do
-						local unsavedByMap = unsaved[mapID];
-						if not unsavedByMap then
-							unsavedByMap = {};
-							unsaved[mapID] = unsavedByMap;
-						end
-						ArrayAppend(unsavedByMap, coordsForMap)
-					end
+					AppendCoords(unsaved, coords)
 				end
 			end
 		end

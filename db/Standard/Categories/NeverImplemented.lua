@@ -25322,14 +25322,10 @@ q(54954,{lvl=50}),
 q(55351,{lvl=50}),
 q(56129,{lvl=50}),
 q(56206,{lvl=50}),
-q(56164,{coords={
-[1355]={{37.7,55.3}}},lvl=50,qgs={151763},r=2,sourceQuests={56156}}),
-q(56176,{coords={
-[1355]={{50.5,66.2}}},lvl=50,qgs={154208},r=1,sourceQuests={55500}}),
-q(56166,{coords={
-[1355]={{37.7,55.3}}},lvl=50,qgs={151763},r=2,sourceQuests={56164}}),
-q(56179,{coords={
-[1355]={{50.5,66.2}}},lvl=50,qgs={154208},r=1,sourceQuests={56176}}),
+q(56164,{coords=13550377005530,lvl=50,qgs={151763},r=2,sourceQuests={56156}}),
+q(56176,{coords=13550505006620,lvl=50,qgs={154208},r=1,sourceQuests={55500}}),
+q(56166,{coords=13550377005530,lvl=50,qgs={151763},r=2,sourceQuests={56164}}),
+q(56179,{coords=13550505006620,lvl=50,qgs={154208},r=1,sourceQuests={56176}}),
 q(54085,{lvl=10}),
 q(54941,{description="Area: |cFFf09f26Nazjatar|r",lvl=50}),
 q(55111,{description="Area: |cFFf09f26Nazjatar|r",lvl=50,g={

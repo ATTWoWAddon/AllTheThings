@@ -20,6 +20,7 @@ timeFormatter:Init(1, SecondsFormatter.Abbreviation.Truncate);
 -- App locals
 local GetRelativeValue, SearchForField, SearchForObject = app.GetRelativeValue, app.SearchForField, app.SearchForObject
 local distance = app.distance
+local EachCoord = app.EachCoord
 local Callback = app.CallbackHandlers.Callback
 local function CleanColor(text)
 	return text:gsub("|c%x%x%x%x%x%x%x%x",""):gsub("|r","")
@@ -73,9 +74,9 @@ if app.IsRetail then
 				-- app.PrintDebug("Checking results",#searchResults,objectID)
 				for j,searchResult in ipairs(searchResults) do
 					if InGame(searchResult) then
-						if searchResult.coords and searchResult.coords[mapID] then
-							for _,coord in ipairs(searchResult.coords[mapID]) do
-								dist = distance(px, py, coord[1], coord[2]);
+						if searchResult.coords then
+							for _,x,y,coordMapID in EachCoord(searchResult.coords) do
+								dist = coordMapID == mapID and distance(px, py, x, y);
 								if dist and dist < closestDistance then
 									closestDistance = dist;
 									closestObjectID = objectID;
@@ -135,9 +136,9 @@ else
 				searchResults = SearchForField("objectID", objectID);
 				if searchResults and #searchResults > 0 then
 					for j,searchResult in ipairs(searchResults) do
-						if searchResult.coords and searchResult.coords[mapID] then
-							for _,coord in ipairs(searchResult.coords[mapID]) do
-								dist = distance(px, py, coord[1], coord[2]);
+						if searchResult.coords then
+							for _,x,y,coordMapID in EachCoord(searchResult.coords) do
+								dist = coordMapID == mapID and distance(px, py, x, y);
 								if dist and dist < closestDistance then
 									closestDistance = dist;
 									closestInstance = searchResult;
@@ -194,7 +195,7 @@ else
 						-- An objective's object is placed by its quest's coords (the Parser drops maps those coords cover)
 						local relativeCoords = GetRelativeValue(searchResult, "coords");
 						if relativeCoords then
-							if relativeCoords[mapID] then return objectID; end
+							if app.HasCoordOnMap(relativeCoords, mapID) then return objectID; end
 							located = true;
 						end
 						local relativeMapID = GetRelativeValue(searchResult, "mapID");

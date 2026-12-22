@@ -12,6 +12,7 @@ local ipairs, pairs, rawget, tinsert, tonumber
 -- ATT locals
 local contains = app.contains;
 local CloneArray = app.CloneArray;
+local EachCoord = app.EachCoord;
 local GetRelativeValue = app.GetRelativeValue;
 
 -- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
@@ -87,26 +88,19 @@ local function AddSourceQuest(battlepet, questID)
 		tinsert(sourceQuests, questID);
 	end
 end
--- Adds the points of a source's coords ({ [mapID] = { { x, y }, ... } }) to those of a battle pet.
+-- Adds the points of a source's coords (see app.EachCoord) to those of a battle pet.
 -- Sources often share the same NPC, so a point which is already listed is skipped.
--- The lists are always new tables, so the coords of the source itself never change.
+-- The list is always a new table, so the coords of the source itself never change.
 local function MergeCoords(merged, coords)
-	for mapID,coordsForMap in pairs(coords) do
-		local points = merged[mapID];
-		if not points then
-			points = {};
-			merged[mapID] = points;
-		end
-		for _,coord in ipairs(coordsForMap) do
-			local found;
-			for _,point in ipairs(points) do
-				if point[1] == coord[1] and point[2] == coord[2] then
-					found = true;
-					break;
-				end
+	for _,x,y,mapID in EachCoord(coords) do
+		local found;
+		for _,mergedX,mergedY,mergedMapID in EachCoord(merged) do
+			if mergedX == x and mergedY == y and mergedMapID == mapID then
+				found = true;
+				break;
 			end
-			if not found then tinsert(points, coord); end
 		end
+		if not found then tinsert(merged, { x, y, mapID }); end
 	end
 end
 -- ('flat': every species right under the data, instead of under its pet family)

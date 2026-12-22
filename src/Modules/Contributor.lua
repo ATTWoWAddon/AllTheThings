@@ -459,7 +459,7 @@ local function Check_coords(objRef, maxCoordDistance)
 	-- app.RealMapID only refreshes after zone events, so right after a map change it can still hold the previous map
 	-- check the live map as well, in addition to the real map
 	local liveMapID = C_Map.GetBestMapForUnit("player")
-	if not coords[mapID] and liveMapID and liveMapID ~= mapID and coords[liveMapID] then
+	if not app.HasCoordOnMap(coords, mapID) and liveMapID ~= mapID and app.HasCoordOnMap(coords, liveMapID) then
 		local pos = C_Map.GetPlayerMapPosition(liveMapID, "player")
 		if pos then
 			px, py = pos:GetXY()
@@ -470,10 +470,10 @@ local function Check_coords(objRef, maxCoordDistance)
 	local dist, sameMap
 	local closest = 9999
 	maxCoordDistance = maxCoordDistance or MapPrecisionOverrides[mapID] or 1
-	if coords[mapID] then
-		sameMap = mapID
-		for i,coord in ipairs(coords[mapID]) do
-			dist = app.distance(px, py, coord[1], coord[2])
+	for _,x,y,coordMapID in app.EachCoord(coords) do
+		if coordMapID == mapID then
+			sameMap = mapID
+			dist = app.distance(px, py, x, y)
 			-- app.PrintDebug("coords @",dist)
 			if dist < closest then closest = dist end
 		end

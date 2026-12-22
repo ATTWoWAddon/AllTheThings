@@ -169,13 +169,10 @@ end
 local function TryAddGroupWaypoints(group)
 	local coords = group.coords;
 	if coords then
-		for mapID,coordsForMap in pairs(coords) do
-			local cache = __TomTomWaypointCache[mapID];
-			for _,coord in ipairs(coordsForMap) do
-				cache[math_floor(coord[1] * 10)][math_floor(coord[2] * 10)][group.key .. ":" .. group.keyval] = group;
-				__TomTomWaypointCount = __TomTomWaypointCount + 1;
-				-- app.PrintDebug("WP:Cache",__TomTomWaypointCount,math_floor(coord[1] * 10),math_floor(coord[2] * 10),mapID,app:SearchLink(group))
-			end
+		for _,x,y,mapID in app.EachCoord(coords) do
+			__TomTomWaypointCache[mapID][math_floor(x * 10)][math_floor(y * 10)][group.key .. ":" .. group.keyval] = group;
+			__TomTomWaypointCount = __TomTomWaypointCount + 1;
+			-- app.PrintDebug("WP:Cache",__TomTomWaypointCount,math_floor(x * 10),math_floor(y * 10),mapID,app:SearchLink(group))
 		end
 	end
 end
