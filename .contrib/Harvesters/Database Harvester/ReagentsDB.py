@@ -9,6 +9,10 @@ this (and parse) again whenever recipes were sourced or a new build is out.
 ReagentsDB[reagentItemID][recipeID] = { craftedItemID, reagentCount }
 Recipes which don't craft an item (enchants) aren't written: nothing in the addon uses them.
 
+Some recipes are cast by using one of their reagents ("Combine 10 fragments"). Such an item can lose a charge for it, on top
+of the reagents of the recipe: the data tables (and the in-game recipe) then say 9 where 10 are needed. ItemEffect tells
+which items do, and they are counted, so the file has the amount which players need.
+
 Season of Discovery is played on the Classic Era client, which loads the ReferenceDB of Era. The recipes which are only
 sourced in Season of Discovery are in the file of Era as SeasonOfDiscoveryReagentsDB, see src/base.lua.
 
@@ -88,12 +92,36 @@ def sourced_recipes(compiled):
     return recipes
 
 
+def consumed_by_use(folder, build):
+    """The (itemID, spellID) of every item which uses itself up by casting the spell: it's used (TriggerType 0) and has
+    one charge, after which it's gone (Charges -1)."""
+    def rows(name):
+        path = os.path.join(ROOT, folder, f"{name}.{build}.csv")
+        if os.path.exists(path):
+            with open(path, encoding="utf-8-sig", newline="") as file:
+                yield from csv.DictReader(file)
+
+    effects, consumed = {}, set()
+    for row in rows("ItemEffect"):
+        if row["TriggerType"] == "0" and row["Charges"] == "-1":
+            effects[row["ID"]] = int(row["SpellID"])
+            # The clients up to Mists have the item in the same table, the others in ItemXItemEffect
+            if "ParentItemID" in row:
+                consumed.add((int(row["ParentItemID"]), int(row["SpellID"])))
+    for row in rows("ItemXItemEffect"):
+        if row["ItemEffectID"] in effects:
+            consumed.add((int(row["ItemID"]), effects[row["ItemEffectID"]]))
+    if not consumed:
+        raise SystemExit(f"No ItemEffect data for {build} in {folder}")
+    return consumed
+
+
 def item_names(path):
     pattern = r'^\[(\d+)\]=\{.*?(?:\["name"\]|\bname)="((?:[^"\\]|\\.)*)"'
     return {int(item): name.replace('\\"', '"') for item, name in re.findall(pattern, read(path), re.M)}
 
 
-def build_reagents(sourced, spell_reagents, crafted):
+def build_reagents(sourced, spell_reagents, crafted, consumed):
     reagents = {}
     for row in spell_reagents:
         recipe = int(row["SpellID"])
@@ -104,6 +132,10 @@ def build_reagents(sourced, spell_reagents, crafted):
             if item > 0 and count > 0:
                 entry = reagents.setdefault(item, {})
                 entry[recipe] = (crafted[recipe], count + entry.get(recipe, (0, 0))[1])
+    for item, recipe in consumed:
+        if recipe in reagents.get(item, {}):
+            output, count = reagents[item][recipe]
+            reagents[item][recipe] = (output, count + 1)
     return reagents
 
 
@@ -184,7 +216,8 @@ def build_flavour(flavour):
             if int(row["Effect"]) in CRAFT_EFFECTS and int(row["EffectItemType"]):
                 crafted.setdefault(int(row["SpellID"]), int(row["EffectItemType"]))
     spell_reagents = list(table("SpellReagents", build))
-    reagents = build_reagents(sourced, spell_reagents, crafted)
+    consumed = consumed_by_use(wago, build)
+    reagents = build_reagents(sourced, spell_reagents, crafted, consumed)
     if flavour == "Retail":
         add_slot_reagents(reagents, sourced, crafted, build, slot_items)
     lines = [f"-- #if {preprocessor}"] if preprocessor else []
@@ -196,7 +229,7 @@ def build_flavour(flavour):
     write_db(lines, "ReagentsDB", reagents, names)
     print(f"{flavour} {build}: {summary(reagents)}")
     if flavour == "Era":
-        season = build_reagents(sourced_recipes("VanillaSOD") - sourced, spell_reagents, crafted)
+        season = build_reagents(sourced_recipes("VanillaSOD") - sourced, spell_reagents, crafted, consumed)
         lines.append("-- The recipes which are only sourced in Season of Discovery")
         write_db(lines, "SeasonOfDiscoveryReagentsDB", season, names)
         print(f"Season of Discovery {build}: {summary(season)} more")
