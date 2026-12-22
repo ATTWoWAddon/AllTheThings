@@ -6,8 +6,8 @@ local _, app = ...;
 local L = app.L;
 
 -- Global locals
-local ipairs, pairs, rawget, tinsert, tonumber, unpack
-	= ipairs, pairs, rawget, tinsert, tonumber, unpack;
+local ipairs, pairs, rawget, tinsert, tonumber
+	= ipairs, pairs, rawget, tinsert, tonumber;
 
 -- ATT locals
 local contains = app.contains;
@@ -87,6 +87,28 @@ local function AddSourceQuest(battlepet, questID)
 		tinsert(sourceQuests, questID);
 	end
 end
+-- Adds the points of a source's coords ({ [mapID] = { { x, y }, ... } }) to those of a battle pet.
+-- Sources often share the same NPC, so a point which is already listed is skipped.
+-- The lists are always new tables, so the coords of the source itself never change.
+local function MergeCoords(merged, coords)
+	for mapID,coordsForMap in pairs(coords) do
+		local points = merged[mapID];
+		if not points then
+			points = {};
+			merged[mapID] = points;
+		end
+		for _,coord in ipairs(coordsForMap) do
+			local found;
+			for _,point in ipairs(points) do
+				if point[1] == coord[1] and point[2] == coord[2] then
+					found = true;
+					break;
+				end
+			end
+			if not found then tinsert(points, coord); end
+		end
+	end
+end
 -- ('flat': every species right under the data, instead of under its pet family)
 local function BuildBattlePets(data, flat)
 	local g = data.g;
@@ -116,13 +138,8 @@ local function BuildBattlePets(data, flat)
 				MergeClone(sources, o);
 				local coords = GetRelativeValue(o, "coords");
 				if coords then
-					if not battlepet.coords then
-						battlepet.coords = { unpack(coords) };
-					elseif battlepet.coords ~= coords then
-						for _,coord in ipairs(coords) do
-							tinsert(battlepet.coords, coord);
-						end
-					end
+					if not battlepet.coords then battlepet.coords = {}; end
+					MergeCoords(battlepet.coords, coords);
 				end
 				if o.parent and not o.sourceQuests then
 					local questID = GetRelativeValue(o, "questID");
@@ -144,7 +161,10 @@ local function BuildBattlePets(data, flat)
 			end
 			if sources[1] then
 				for key,value in pairs(sources[1]) do
-					battlepet[key] = value;
+					-- the coords of every source are already merged
+					if key ~= "coords" then
+						battlepet[key] = value;
+					end
 				end
 			end
 			battlepet.progress = nil;
