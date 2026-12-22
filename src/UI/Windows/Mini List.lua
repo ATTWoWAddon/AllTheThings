@@ -121,6 +121,18 @@ local DataCloner = (app.IsRetail or app.IsForever) and app.__CreateObject or app
 -- a coroutine which is continued each frame (see StartBuild). 'AsyncPause' is only set while that coroutine is
 -- running: it yields once its time for the frame is up. (true: now, whatever the time: a long step follows)
 local AsyncPause
+-- Returns whether map 'id' has an instance or map group which isn't one of 'results', the groups found for another map
+-- e.g. the old raid Zul'Gurub is on maps 233 and 337, but the dungeon which replaced it only on 337
+local function HasOtherRootGroups(id, results)
+	local others = app.SearchForField("mapID", id)
+	local other
+	for i=1,#others do
+		other = others[i]
+		if (other.instanceID or other.key == "mapID") and not contains(results, other) then
+			return true
+		end
+	end
+end
 local BuildMapData
 local RetailMapDataStyleMetatable = {
 	__mode = "kv",
@@ -394,9 +406,12 @@ BuildMapData = function(cachedMapData, mapID)
 				mapData.SortType = "Global";
 			end
 
-			-- Cache all of the Current Maps with the same data.
+			-- Cache all of the Current Maps with the same data (e.g. the floors of an instance), except for a map which
+			-- has more than what was found for this one: that one is built by itself once it is needed
 			for id,_ in pairs(currentMaps) do
-				cachedMapData[id] = mapData;
+				if id == mapID or not HasOtherRootGroups(id, results) then
+					cachedMapData[id] = mapData;
+				end
 			end
 		else
 			-- If we don't have any data cached for this mapID and it exists in game, report it to the chat window.
