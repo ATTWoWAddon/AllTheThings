@@ -5618,6 +5618,82 @@ root(ROOTS.WorldDrops, {
 				871,	-- Saltscale Warrior
 			},
 		}),
+		i(5117, {	-- Vibrant Plume
+			maps = {
+				MAP.ALTERAC_VALLEY,
+				MAP.AZSHARA,
+				MAP.BADLANDS,
+				MAP.BLASTED_LANDS,
+				MAP.DEADWIND_PASS,
+				MAP.DUSKWOOD,
+				MAP.FELWOOD,
+				MAP.FERALAS,
+				MAP.MOONGLADE,
+				MAP.MOUNT_HYJAL,
+				MAP.STONETALON_MOUNTAINS,
+				MAP.TANARIS,
+				MAP.THE_HINTERLANDS,
+				MAP.THOUSAND_NEEDLES,
+				MAP.TIRISFAL_GLADES,
+				MAP.WESTERN_PLAGUELANDS,
+				MAP.WINTERSPRING,
+			},
+			crs = {
+				6648,	-- Antilos
+				5347,	-- Antilus the Soarer
+				5982,	-- Black Slayer
+				12579,	-- Bloodfury Ripper
+				1809,	-- Carrion Vulture
+				8075,	-- Edana Hatetalon
+				5429,	-- Fire Roc
+				5300,	-- Frayfeather Hippogryph
+				5306,	-- Frayfeather Patriarch
+				5305,	-- Frayfeather Skystormer
+				5304,	-- Frayfeather Stagwing
+				272392,	-- Giant Moonstrider
+				8207,	-- Greater Firebird
+				4490,	-- Grenka Bloodscreech
+				7099,	-- Ironbeak Hunter
+				7097,	-- Ironbeak Owl
+				7098,	-- Ironbeak Screecher
+				7808,	-- Marauding Owlbeast
+				272391,	-- Moonstrider
+				249491,	-- Mountain Squallclimber
+				5362,	-- Northspring Harpy
+				5363,	-- Northspring Roguefeather
+				5364,	-- Northspring Slayer
+				5366,	-- Northspring Windcaller
+				14343,	-- Olm the Wise
+				1811,	-- Plaguewing Vulture
+				2928,	-- Primitive Owlbeast
+				8210,	-- Razortalon
+				5428,	-- Roc
+				2929,	-- Savage Owlbeast
+				4100,	-- Screeching Harpy
+				4101,	-- Screeching Roguefeather
+				4104,	-- Screeching Windcaller
+				5430,	-- Searing Roc
+				5930,	-- Sister Riven
+				7376,	-- Sky Shadow
+				8299,	-- Spiteflayer
+				14283,	-- Stormpike Owl
+				6380,	-- Thunderhead Consort
+				6375,	-- Thunderhead Hippogryph
+				6379,	-- Thunderhead Patriarch
+				6378,	-- Thunderhead Skystormer
+				6377,	-- Thunderhead Stagwing
+				2927,	-- Vicious Owlbeast
+				7455,	-- Winterspring Owl
+				7456,	-- Winterspring Screecher
+				249222,	-- Wormwing Ambusher
+				249223,	-- Wormwing Fledgling
+				249220,	-- Wormwing Harpy
+				249221,	-- Wormwing Windwitch
+				2931,	-- Zaricotl
+				260826,	-- Zarrat Wormwing
+				222243,	-- Zopilote
+			},
+		}),
 		i(9260, {	-- Volatile Rum
 			coords = {
 				{ 54.0, 93.0, MAP.TANARIS },	-- Land's End Beach

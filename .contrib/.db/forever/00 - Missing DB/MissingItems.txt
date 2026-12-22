@@ -1106,7 +1106,6 @@ i(5106),	-- Deprecated Red Mask
 i(5113),	-- Mark of the Syndicate
 i(5114),	-- Severed Talon
 i(5115),	-- Broken Wishbone
-i(5117),	-- Vibrant Plume
 i(5118),	-- Large Flat Tooth
 i(5119),	-- Fine Loose Hair
 i(5120),	-- Long Tail Hair
