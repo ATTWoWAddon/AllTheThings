@@ -1498,6 +1498,8 @@ local function AddQuestInfoToTooltip(info, quests, reference)
 end
 local function RowOnEnter(self)
 	local reference = self.ref;
+	-- Lets a click on an Objective use its quest item (see Quest Items.lua)
+	local questItemID = app.UpdateQuestItemButton(self);
 	-- app.PrintDebug("RowOnEnter",app:SearchLink(reference),reference and reference.working,GameTooltip.ATT_IsRefreshing,GameTooltip.ATT_AttachComplete,GameTooltip.ATT_IsModifierKeyDown)
 	if not reference then return; end
 	reference.working = nil;
@@ -1596,6 +1598,12 @@ local function RowOnEnter(self)
 		if reference.questID then
 			tooltipInfo[#tooltipInfo + 1] = {
 				left = L.QUEST_ROW_INSTRUCTIONS,
+			}
+		end
+		if questItemID then
+			-- (rawget: databases which aren't rebuilt yet don't have this text)
+			tooltipInfo[#tooltipInfo + 1] = {
+				left = (rawget(L, "QUEST_ITEM_ROW_INSTRUCTIONS") or "Left Click to use %s"):format(select(2, app.WOWAPI.GetItemInfo(questItemID)) or ("item:" .. questItemID)),
 			}
 		end
 	end
@@ -1710,6 +1718,8 @@ local function RowOnEnter(self)
 	end
 end
 local function RowOnLeave(self, redraw)
+	-- The mouse is still on the row, only the button for its quest item is in between (see Quest Items.lua)
+	if redraw ~= "redraw" and app.IsQuestItemButtonOver(self) then return; end
 	local reference = self.ref;
 	if reference then reference.working = nil; end
 	app.ActiveRowReference = nil;
@@ -1721,6 +1731,7 @@ local function RowOnLeave(self, redraw)
 		GameTooltip.ATT_RedrawReference = reference;
 		return;
 	end
+	app.HideQuestItemButton();
 	GameTooltip.ATT_RedrawReference = nil;
 	GameTooltip:ClearATTReferenceTexture();
 	GameTooltip:ClearLines();

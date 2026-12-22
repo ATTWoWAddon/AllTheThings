@@ -205,6 +205,7 @@ src\UI\Instance Difficulty Icon.lua
 src\UI\Minimap Button.lua
 src\UI\Waypoints.lua
 src\UI\World Map Button.lua
+src\UI\Quest Items.lua
 src\UI\Window Definitions.lua
 
 # Window Definitions
