@@ -572,9 +572,9 @@ i(10940,{description="Obtained from disenchanting uncommon (green) quality garme
 i(11137,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 36-45.",q=1,rwp=70305}),
 i(11082,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 26-30.",q=2,rwp=70305}),
 i(10998,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 21-25.",q=2,rwp=70305}),
-i(16203,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",q=2}),
+i(16203,{cost={{"i",16202,3}},description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",q=2}),
 i(16202,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 51-55.",q=2}),
-i(10939,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",q=2}),
+i(10939,{cost={{"i",10938,3}},description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",q=2}),
 i(10938,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 11-15, except shields and off-hand frills.",q=2}),
 i(11135,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 36-40.",q=2,rwp=70305}),
 i(11134,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 31-35.",q=2,rwp=70305}),
@@ -2408,7 +2408,7 @@ i(27659,{f=55,lvl=55,q=1})}}),
 prof(333,{awp=20005,phase=17,g={
 ah(13262,{type="s",g={
 i(22445,{description="Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shields and off-hand frills within the ilvl bracket 87-120.",q=1}),
-i(22446,{description="Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 102-120, except shields and off-hand frills.",q=2}),
+i(22446,{cost={{"i",22447,3}},description="Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 102-120, except shields and off-hand frills.",q=2}),
 i(22447,{description="Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 80-98, except shields and off-hand frills.",q=2}),
 i(22449,{description="Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 100-115.",q=3}),
 i(22448,{description="Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 68-97.",q=3}),
@@ -3070,7 +3070,7 @@ i(25707,{coords={1000203005580,1000495003130,1000495007150,1000631007070,1000721
 i(25700,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather.",q=1}),
 i(21887,{description="Can be skinned from any skinnable TBC mobs.",q=1}),
 i(25649,{q=1,g={
-i(21887,{q=1})}}),
+i(21887,{cost={{"i",25649,5}},q=1})}}),
 i(29548,{coords={1040683506100,1050623007700,1090725003840},crs={18877,20332,21004,21722},description="Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction.",q=1}),
 i(35229,{q=1}),
 i(25708,{crs={17132,17133,18205,19183},description="Clefthoofs can be found all over Nagrand.",maps_disp={107},q=1}),
@@ -3464,10 +3464,10 @@ i(34750,{f=55,lvl=70,q=1})}}),
 prof(333,{phase=30,g={
 ah(13262,{type="s",g={
 i(34054,{description="Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, shields and off-hand frills within the ilvl bracket 130-182.",q=1}),
-i(34055,{description="Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 154-182, except shields and off-hand frills.",q=2}),
+i(34055,{cost={{"i",34056,3}},description="Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 154-182, except shields and off-hand frills.",q=2}),
 i(34056,{description="Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 130-150, except shields and off-hand frills.",q=2}),
 i(34057,{description="Obtained from disenchanting all epic (purple) quality WotLK gear within the ilvl bracket 200-225.",q=4}),
-i(34052,{description="Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 167-200.",q=3}),
+i(34052,{cost={{"i",34053,3}},description="Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 167-200.",q=3}),
 i(34053,{description="Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 130-166.",q=3})}}),
 h(-243,{
 i(44449,{awp=30100,q=1}),
@@ -4310,7 +4310,7 @@ prof(393,{description="The following items can be gathered by skinning creatures
 i(44128,{description="Arctic Fur is a rare skinned drop from any skinnable creatures.",q=3}),
 i(33568,{description="Can be skinned from any skinnable WotLK mobs.",q=1}),
 i(33567,{q=1,g={
-i(33568,{q=1})}}),
+i(33568,{cost={{"i",33567,5}},q=1})}}),
 i(38557,{coords={1140239002990,1150194006110,1190465002670,1270285006260},crs={25713,28378,31402,31403,32572},maps_disp={155,200},q=1}),
 i(38561,{coords={1140822003130,1150513002390,1150573001230,1200276004670,1200471005490,1200559006420},crs={25454,26293,26358,26359,26467,29390,30148,30291,30422},q=1}),
 i(38558,{coords={1140411005820,1140549007040,1140674003200,1150171004950,1150262004950,1180534007600,1180791006720},crs={24562,24563,24566,25294,25582,25619,25622,26402,26413,26445,26605,26606,30204,30205,30333,30541,30543,31037,31039,31747,31780},maps_disp={132,157},q=1})}}),
@@ -4648,9 +4648,9 @@ i(62656,{f=55,lvl=80,q=1})}}),
 prof(333,{phase=40,g={
 ah(13262,{type="s",g={
 i(52555,{description="Obtained from disenchanting uncommon (green) quality Cataclysm garments, amulets, rings, shields and off-hand frills within the ilvl bracket 272-312.",q=1}),
-i(52719,{description="Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 306-318, except shields and off-hand frills.",q=2}),
+i(52719,{cost={{"i",52718,3}},description="Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 306-318, except shields and off-hand frills.",q=2}),
 i(52718,{description="Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 272-305, except shields and off-hand frills.",q=2}),
-i(52721,{description="Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 318-346.",q=3}),
+i(52721,{cost={{"i",52720,3}},description="Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 318-346.",q=3}),
 i(52722,{description="Obtained from disenchanting all epic (purple) quality Cataclysm gear within the ilvl bracket 353-410.",q=4}),
 i(52720,{description="Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 288-316.",q=3})}}),
 h(-243,{
@@ -5982,10 +5982,10 @@ i(81401,{f=55,lvl=85,q=1})}}),
 prof(333,{phase=50,g={
 ah(13262,{type="s",g={
 i(80433,{description="Can be obtained by disenchanting epics from Mogu'shan Vaults, Heart of Fear, or Terrace of Endless Spring",q=3}),
-i(74247,{q=3}),
+i(74247,{cost={{"i",74252,3}},q=3}),
 i(94289,{awp=50200,description="Can be obtained by disenchanting epics from Throne of Thunder",phase=52,q=3}),
 i(74250,{q=2}),
-i(74248,{q=4}),
+i(74248,{cost={{"i",105718,3}},q=4}),
 i(105718,{awp=50400,phase=51,q=4}),
 i(74252,{q=3}),
 i(74249,{q=1})}}),
@@ -6110,17 +6110,17 @@ flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,learnedAt=100,q=1,requireSkill=356})})}}),
 prof(182,{phase=50,g={
 ah(2366,{type="s",g={
-i(89639,{q=1}),
+i(89639,{cost={{"i",97624,10}},q=1}),
 i(97624,{awp=50300,q=1}),
-i(79011,{q=1}),
+i(79011,{cost={{"i",97623,10}},q=1}),
 i(97623,{awp=50300,q=1}),
 i(72238,{q=2}),
-i(72234,{q=1}),
-i(72237,{q=1}),
+i(72234,{cost={{"i",97619,10}},q=1}),
+i(72237,{cost={{"i",97620,10}},q=1}),
 i(97620,{awp=50300,q=1}),
-i(72235,{q=1}),
+i(72235,{cost={{"i",97621,10}},q=1}),
 i(97621,{awp=50300,q=1}),
-i(79010,{q=1}),
+i(79010,{cost={{"i",97622,10}},q=1}),
 i(97622,{awp=50300,q=1}),
 i(97619,{awp=50300,q=1})}})}}),
 prof(773,{phase=50,g={
@@ -6984,8 +6984,8 @@ prof(186,{phase=50,g={
 ah(2575,{type="s",g={
 i(72094,{q=2}),
 i(97512,{awp=50300,q=1}),
-i(72092,{q=1}),
-i(72093,{q=1}),
+i(72092,{cost={{"i",97512,10}},q=1}),
+i(72093,{cost={{"i",97546,10}},q=1}),
 i(97546,{awp=50300,q=1}),
 i(72103,{q=2})}}),
 ah(2656,{type="s",g={

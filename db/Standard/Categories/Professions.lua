@@ -1371,9 +1371,9 @@ i(225671),
 i(225672)}),
 x(12,{awp=120001,g={
 i(246447,{spellID=1269450}),
-i(246450,{b=1}),
+i(246450,{b=1,cost={{"i",246449,5}}}),
 i(246585,{b=1}),
-i(246448,{spellID=1269451}),
+i(246448,{cost={{"i",246447,5}},spellID=1269451}),
 i(262724,{f=55}),
 i(246320,{b=1,requireSkill=171,spellID=1241751,g={
 cu(3150)}}),
@@ -1408,12 +1408,12 @@ cu(3157)}}),
 i(246335,{b=1,requireSkill=197,spellID=1241733,g={
 cu(3160)}}),
 i(260630,{b=1,spellID=1269429,g={
-i(247788,{b=1,spellID=1269429})}}),
-i(246449,{spellID=1269452}),
+i(247788,{b=1,cost={{"i",260630,5}},spellID=1269429})}}),
+i(246449,{cost={{"i",246448,5}},spellID=1269452}),
 i(247719,{b=1,spellID=1269427,g={
-i(247724,{b=1})}}),
+i(247724,{b=1,cost={{"i",247719,5}}})}}),
 i(247725,{b=1,spellID=1269426,g={
-i(247726,{b=1})}})}})}})}}),
+i(247726,{b=1,cost={{"i",247725,5}}})}})}})}})}}),
 prof(171,{awp=10100,g={
 h(-12,{awp=100107,requireSkill=171,g={
 ach(18733,{requireSkill=171}),
@@ -5497,9 +5497,11 @@ r(192849,{learnedAt=20,requireSkill=773,skillID=2508})}}),
 q(40058,{c={12},coords=6300432004320,lvl=10,qg=89398,requireSkill=773,sourceQuest=40057}),
 q(39936,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300432004320,lvl=10,qg=89398,requireSkill=773,sourceQuest=39935}),
 q(40059,{c={12},coords=6300540001540,lvl=10,qg=97736,requireSkill=773,sourceQuest=40058,g={
-i(129105,{requireSkill=773,spellID=210267})}}),
+i(129105,{requireSkill=773,spellID=210267}),
+i(136821,{cost={{"i",129105,10}},requireSkill=773})}}),
 q(39937,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300540001540,lvl=10,qg=97736,requireSkill=773,sourceQuest=39936,g={
-i(129105,{requireSkill=773,spellID=210267})}}),
+i(129105,{requireSkill=773,spellID=210267}),
+i(136821,{cost={{"i",129105,10}},requireSkill=773})}}),
 q(40060,{c={12},coords=6300540001540,lvl=10,qg=97736,requireSkill=773,sourceQuest=40059,g={
 r(192851,{learnedAt=20,requireSkill=773,skillID=2508})}}),
 q(39938,{c={1,2,3,4,5,6,7,8,9,10,11,13},coords=6300540001540,lvl=10,qg=97736,requireSkill=773,sourceQuest=39937,g={
@@ -5536,6 +5538,7 @@ r(192804,{learnedAt=20,requireSkill=773,skillID=2508})}}),
 q(39953,{coords=6270416003720,lvl=10,maps={703,704,705},qg=92195,requireSkill=773,sourceQuests={39943,39950,40052}}),
 q(39957,{coords=6270416003720,cost={{"i",124124,1}},lvl=45,qg=92195,requireSkill=773,sourceQuest=39953,g={
 i(129204,{requireSkill=773,spellID=211808}),
+i(137187,{cost={{"i",129204,25},{"i",124124,1}},requireSkill=773}),
 r(191659,{learnedAt=40,requireSkill=773,skillID=2508})}}),
 q(39942,{description="There is a chance of getting this quest when milling Aethril.",lvl=10,qs=136909,requireSkill=773,g={
 r(209658,{requireSkill=773,skillID=2508})}}),
@@ -6587,7 +6590,7 @@ r(194750,{learnedAt=40,requireSkill=165,skillID=2526})}}),
 q(40198,{coords=6270354002960,lvl=10,qg=93522,requireSkill=165,sourceQuests={40192,40327},g={
 r(194709,{learnedAt=40,requireSkill=165,skillID=2526}),
 r(194705,{learnedAt=40,requireSkill=165,skillID=2526}),
-i(130077,{requireSkill=165}),
+i(130077,{cost={{"i",130078,3}},requireSkill=165}),
 i(130078,{requireSkill=165,spellID=195093})}}),
 q(40199,{coords=6270354002960,lvl=10,qg=98931,requireSkill=165,sourceQuest=40198,g={
 r(194745,{learnedAt=40,requireSkill=165,skillID=2526}),

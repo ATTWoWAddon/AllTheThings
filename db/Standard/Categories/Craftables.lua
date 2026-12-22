@@ -690,15 +690,15 @@ prof(333,{
 ah(13262,{type="s",g={
 i(11176,{rwp=70305,u=2}),
 i(16204,{description="Obtained from disenchanting uncommon (green) quality gear below max unscaled ilvl.",spellID=262119}),
-i(156930,{awp=70305,description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",spellID=262120}),
+i(156930,{awp=70305,cost={{"i",16204,3}},description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",spellID=262120}),
 i(11083,{rwp=70305,u=2}),
 i(10940,{description="Obtained from disenchanting very low ilvl vanilla gear, or bought from enchanting suppliers."}),
 i(11137,{rwp=70305,u=2}),
 i(11082,{rwp=70305,u=2}),
 i(10998,{rwp=70305,u=2}),
-i(16203,{description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",spellID=20040}),
+i(16203,{cost={{"i",16202,3}},description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",spellID=20040}),
 i(16202,{description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",spellID=20039}),
-i(10939,{description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy Lesser Magic Essences from enchanting suppliers and use them to create Greater Magic Essence.",spellID=13362}),
+i(10939,{cost={{"i",10938,3}},description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy Lesser Magic Essences from enchanting suppliers and use them to create Greater Magic Essence.",spellID=13362}),
 i(10938,{description="Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy these from enchanting suppliers.",spellID=13361}),
 i(11135,{rwp=70305,u=2}),
 i(11134,{rwp=70305,u=2}),
@@ -1174,81 +1174,81 @@ i(8836,{rwp=40003,u=2}),
 i(13468),
 i(8839),
 i(108336,{awp=60002,spellID=153842,g={
-i(8839)}}),
+i(8839,{cost={{"i",108336,10}}})}}),
 i(2450),
 i(108320,{awp=60002,spellID=153843,g={
-i(2450)}}),
+i(2450,{cost={{"i",108320,10}}})}}),
 i(2453),
 i(108322,{awp=60002,spellID=153844,g={
-i(2453)}}),
+i(2453,{cost={{"i",108322,10}}})}}),
 i(3819),
 i(108329,{awp=60002,spellID=153847,g={
-i(3819)}}),
+i(3819,{cost={{"i",108329,10}}})}}),
 i(13463,{providers={}}),
 i(108339,{awp=60002,spellID=153848,g={
-i(13463)}}),
+i(13463,{cost={{"i",108339,10}}})}}),
 i(2449),
 i(108319,{awp=60002,spellID=153850,g={
-i(2449)}}),
+i(2449,{cost={{"i",108319,10}}})}}),
 i(3818),
 i(108328,{awp=60002,spellID=153851,g={
-i(3818)}}),
+i(3818,{cost={{"i",108328,10}}})}}),
 i(4625),
 i(108332,{awp=60002,spellID=153854,g={
-i(4625)}}),
+i(4625,{cost={{"i",108332,10}}})}}),
 i(8845),
 i(108337,{awp=60002,spellID=153855,g={
-i(8845)}}),
+i(8845,{cost={{"i",108337,10}}})}}),
 i(13464,{providers={}}),
 i(108340,{awp=60002,spellID=153857,g={
-i(13464)}}),
+i(13464,{cost={{"i",108340,10}}})}}),
 i(3821),
 i(108331,{awp=60002,spellID=153858,g={
-i(3821)}}),
+i(3821,{cost={{"i",108331,10}}})}}),
 i(3369),
 i(108327,{awp=60002,spellID=153859,g={
-i(3369)}}),
+i(3369,{cost={{"i",108327,10}}})}}),
 i(8846),
 i(108338,{awp=60002,spellID=153860,g={
-i(8846)}}),
+i(8846,{cost={{"i",108338,10}}})}}),
 i(13467),
 i(108343,{awp=60002,spellID=153862,g={
-i(13467)}}),
+i(13467,{cost={{"i",108343,10}}})}}),
 i(3358),
 i(108326,{awp=60002,spellID=153864,g={
-i(3358)}}),
+i(3358,{cost={{"i",108326,10}}})}}),
 i(3356),
 i(108324,{awp=60002,spellID=153865,g={
-i(3356)}}),
+i(3356,{cost={{"i",108324,10}}})}}),
 i(3357),
 i(108325,{awp=60002,spellID=153867,g={
-i(3357)}}),
+i(3357,{cost={{"i",108325,10}}})}}),
 i(785),
 i(108318,{awp=60002,spellID=153868,g={
-i(785)}}),
+i(785,{cost={{"i",108318,10}}})}}),
 i(13465,{providers={}}),
 i(108341,{awp=60002,spellID=153870,g={
-i(13465)}}),
+i(13465,{cost={{"i",108341,10}}})}}),
 i(2447),
 i(8831,{providers={}}),
 i(108333,{awp=60002,spellID=153873,g={
-i(8831)}}),
+i(8831,{cost={{"i",108333,10}}})}}),
 i(765),
 i(13466),
 i(108342,{awp=60002,spellID=153875,g={
-i(13466)}}),
+i(13466,{cost={{"i",108342,10}}})}}),
 i(3820),
 i(108330,{awp=60002,spellID=153877,g={
-i(3820)}}),
+i(3820,{cost={{"i",108330,10}}})}}),
 i(8838,{providers={}}),
 i(108335,{awp=60002,spellID=153878,g={
-i(8838)}}),
+i(8838,{cost={{"i",108335,10}}})}}),
 i(2452),
 i(108321,{awp=60002,spellID=153879,g={
-i(2452)}}),
+i(2452,{cost={{"i",108321,10}}})}}),
 i(3355),
 i(108323,{awp=60002,spellID=153885,g={
-i(3355)}}),
+i(3355,{cost={{"i",108323,10}}})}}),
 i(8153)}})}}),
 prof(773,{
 ah(51005,{type="s",g={
@@ -1839,27 +1839,27 @@ i(2770),
 i(11370),
 i(2776),
 i(108296,{awp=60002,spellID=153813,g={
-i(2776)}}),
+i(2776,{cost={{"i",108296,10}}})}}),
 i(2772),
 i(108297,{awp=60002,spellID=153814,g={
-i(2772)}}),
+i(2772,{cost={{"i",108297,10}}})}}),
 i(22203),
 i(3858),
 i(108300,{awp=60002,spellID=153817,g={
-i(3858)}}),
+i(3858,{cost={{"i",108300,10}}})}}),
 i(2775,{description="Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits."}),
 i(108294,{awp=60002,spellID=153811,g={
-i(2775)}}),
+i(2775,{cost={{"i",108294,10}}})}}),
 i(22202),
 i(10620,{providers={}}),
 i(108298,{awp=60002,providers={},spellID=153815,g={
-i(10620)}}),
+i(10620,{cost={{"i",108298,10}}})}}),
 i(2771),
 i(108295,{awp=60002,spellID=153812,g={
-i(2771)}}),
+i(2771,{cost={{"i",108295,10}}})}}),
 i(7911,{description="Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins."}),
 i(108299,{awp=60002,spellID=153816,g={
-i(7911)}}),
+i(7911,{cost={{"i",108299,10}}})}}),
 i(2836),
 i(12365,{providers={}}),
 i(2838),
@@ -2524,7 +2524,7 @@ i(27659,{f=55,lvl=23,spellID=33262})}}),
 prof(333,{awp=20005,g={
 ah(13262,{type="s",g={
 i(22445,{description="Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shields and off-hand frills."}),
-i(22446,{description="Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills.",spellID=32978}),
+i(22446,{cost={{"i",22447,3}},description="Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills.",spellID=32978}),
 i(22447,{description="Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills. This gives you Greater Planar Essence which you then have to split into Lesser Planar Essence.",spellID=32977}),
 i(22449,{description="Obtained from disenchanting all rare (blue) quality TBC gear."}),
 i(22448,{description="Obtained from disenchanting all rare (blue) quality TBC gear. This gives you Large Prismatic Shard which you then have to split into Small Prismatic Shard by crafting. Requires skill level 35 to learn from trainer."}),
@@ -2745,33 +2745,33 @@ prof(182,{awp=20005,g={
 ah(2366,{type="s",g={
 i(22790),
 i(108348,{awp=60002,spellID=153839,g={
-i(22790)}}),
+i(22790,{cost={{"i",108348,10}}})}}),
 i(22786,{description="Found near edges and highly uneven terrain."}),
 i(108345,{awp=60002,spellID=153849,g={
-i(22786)}}),
+i(22786,{cost={{"i",108345,10}}})}}),
 i(22795,{f=55,lvl=10,requireSkill=182,spellID=28527}),
 i(22794,{description="Can uncommonly be looted when gathering TBC herbs."}),
 i(22785),
 i(108344,{awp=60002,spellID=153852,g={
-i(22785)}}),
+i(22785,{cost={{"i",108344,10}}})}}),
 i(22788,{lvl=23,spellID=28714}),
 i(22793),
 i(108351,{awp=60002,spellID=153869,g={
-i(22793)}}),
+i(22793,{cost={{"i",108351,10}}})}}),
 i(35229,{awp=20400}),
 i(22791),
 i(108349,{awp=60002,spellID=153871,g={
-i(22791)}}),
+i(22791,{cost={{"i",108349,10}}})}}),
 i(22797,{lvl=25,rwp=30300,spellID=28726,u=2}),
 i(22792,{coords={1000627001950,1050292008130,1050348004040,1050639006830},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates."}),
 i(108350,{awp=60002,spellID=153872,g={
-i(22792)}}),
+i(22792,{cost={{"i",108350,10}}})}}),
 i(22787),
 i(108346,{awp=60002,spellID=153874,g={
-i(22787)}}),
+i(22787,{cost={{"i",108346,10}}})}}),
 i(22789,{coords={1000627001950,1040365003250,1040434005580,1050292008130},description="Found near the base of trees."}),
 i(108347,{awp=60002,spellID=153881,g={
-i(22789)}}),
+i(22789,{cost={{"i",108347,10}}})}}),
 i(24401)}})}}),
 prof(773,{awp=20005,g={
 ah(51005,{type="s",g={
@@ -3201,16 +3201,16 @@ prof(186,{awp=20005,g={
 ah(2575,{type="s",g={
 i(23425),
 i(108302,{awp=60002,spellID=153819,g={
-i(23425)}}),
+i(23425,{cost={{"i",108302,10}}})}}),
 i(23427),
 i(108303,{awp=60002,spellID=153820,g={
-i(23427)}}),
+i(23427,{cost={{"i",108303,10}}})}}),
 i(23424),
 i(108301,{awp=60002,spellID=153818,g={
-i(23424)}}),
+i(23424,{cost={{"i",108301,10}}})}}),
 i(23426),
 i(108304,{awp=60002,spellID=153821,g={
-i(23426)}}),
+i(23426,{cost={{"i",108304,10}}})}}),
 i(35229,{awp=20400})}}),
 ah(2656,{type="s",g={
 i(23446),
@@ -3233,7 +3233,7 @@ i(25707,{coords={1000203005580,1000495003130,1000495007150,1000631007070,1000721
 i(25700,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather."}),
 i(21887,{description="Can be skinned from any skinnable TBC mobs."}),
 i(25649,{requireSkill=393,spellID=163205,g={
-i(21887)}}),
+i(21887,{cost={{"i",25649,5}}})}}),
 i(29548,{coords={1040683506100,1050623007700,1090725003840},crs={18877,20332,21004,21722},description="Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction."}),
 i(35229),
 i(25708,{crs={17132,17133,18205,19183},description="Clefthoofs can be found all over Nagrand.",maps_disp={107}}),
@@ -3657,10 +3657,10 @@ i(34750,{f=55,lvl=27,spellID=57285})}),
 prof(333,{
 ah(13262,{type="s",g={
 i(34054,{description="Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, shields and off-hand frills."}),
-i(34055,{description="Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills.",spellID=44122}),
+i(34055,{cost={{"i",34056,3}},description="Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills.",spellID=44122}),
 i(34056,{description="Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills. This gives you Greater Cosmic Essence which you then have to split into Lesser Cosmic Essence.",spellID=44123}),
 i(34057,{description="Obtained from disenchanting all epic (purple) quality WotLK gear."}),
-i(34052,{description="Obtained from disenchanting all rare (blue) quality WotLK gear."}),
+i(34052,{cost={{"i",34053,3}},description="Obtained from disenchanting all rare (blue) quality WotLK gear."}),
 i(34053,{description="Seemingly no longer obtainable but from niche means, there never was any use for them but to convert into Dream Shards.",spellID=61755})}}),
 h(-243,{
 i(44449,{awp=30100,f=55}),
@@ -3853,29 +3853,29 @@ prof(182,{
 ah(2366,{type="s",g={
 i(36903),
 i(108353,{awp=60002,spellID=153838,g={
-i(36903)}}),
+i(36903,{cost={{"i",108353,10}}})}}),
 i(37921,{description="Is obtained from gathering other herbs."}),
 i(108358,{awp=60002,spellID=153846,g={
-i(37921)}}),
+i(37921,{cost={{"i",108358,10}}})}}),
 i(39970,{coords=1140706003370}),
 i(108359,{awp=60002,spellID=153853,g={
-i(39970)}}),
+i(39970,{cost={{"i",108359,10}}})}}),
 i(36908,{description="Can uncommonly be looted when gathering WotLK herbs."}),
 i(36901,{coords={1150488004840,1150635007250},description="Found on grassy terrain."}),
 i(108352,{awp=60002,spellID=153856,g={
-i(36901)}}),
+i(36901,{cost={{"i",108352,10}}})}}),
 i(36906),
 i(108356,{awp=60002,spellID=153863,g={
-i(36906)}}),
+i(36906,{cost={{"i",108356,10}}})}}),
 i(36905),
 i(108355,{awp=60002,spellID=153866,g={
-i(36905)}}),
+i(36905,{cost={{"i",108355,10}}})}}),
 i(36907,{coords=1210332006670,description="Found around the lower tiers of Zul'Drak."}),
 i(108357,{awp=60002,spellID=153880,g={
-i(36907)}}),
+i(36907,{cost={{"i",108357,10}}})}}),
 i(36904,{coords=1140516004500,description="Found around inland waters and waterways."}),
 i(108354,{awp=60002,spellID=153882,g={
-i(36904)}})}})}),
+i(36904,{cost={{"i",108354,10}}})}})}})}),
 prof(773,{
 ah(51005,{type="s",g={
 i(39343,{providers={{"i",36901},{"i",36903},{"i",36904},{"i",36905},{"i",36906},{"i",36907},{"i",37921},{"i",39970}}}),
@@ -4528,13 +4528,13 @@ prof(186,{
 ah(2575,{type="s",g={
 i(36909),
 i(108305,{awp=60002,spellID=153822,g={
-i(36909)}}),
+i(36909,{cost={{"i",108305,10}}})}}),
 i(36912),
 i(108306,{awp=60002,spellID=153823,g={
-i(36912)}}),
+i(36912,{cost={{"i",108306,10}}})}}),
 i(36910),
 i(108391,{awp=60002,spellID=153890,g={
-i(36910)}})}}),
+i(36910,{cost={{"i",108391,10}}})}})}}),
 ah(2656,{type="s",g={
 i(36916),
 i(36913),
@@ -4544,7 +4544,7 @@ prof(393,{description="The following items can be gathered by skinning creatures
 i(44128,{description="Arctic Fur is a rare skinned drop from any skinnable creatures."}),
 i(33568,{description="Can be skinned from any skinnable WotLK mobs."}),
 i(33567,{requireSkill=393,spellID=59926,g={
-i(33568)}}),
+i(33568,{cost={{"i",33567,5}}})}}),
 i(38557,{coords={1140239002990,1150194006110,1190465002670,1270285006260},crs={25713,28378,31402,31403,32572},maps_disp={155,200}}),
 i(38561,{coords={1140822003130,1150513002390,1150573001230,1200276004670,1200471005490,1200559006420},crs={25454,26293,26358,26359,26467,29390,30148,30291,30422}}),
 i(38558,{coords={1140411005820,1140549007040,1140674003200,1150171004950,1150262004950,1180534007600,1180791006720},crs={24562,24563,24566,25294,25582,25619,25622,26402,26413,26445,26605,26606,30204,30205,30333,30541,30543,31037,31039,31747,31780},maps_disp={132,157}})}}),
@@ -4905,9 +4905,9 @@ i(62656,{f=55,lvl=30,spellID=87568})}),
 prof(333,{
 ah(13262,{type="s",g={
 i(52555,{description="Obtained from disenchanting uncommon (green) quality Cataclysm gear."}),
-i(52719,{description="Obtained from disenchanting uncommon (green) quality Cataclysm gear.",spellID=74187}),
+i(52719,{cost={{"i",52718,3}},description="Obtained from disenchanting uncommon (green) quality Cataclysm gear.",spellID=74187}),
 i(52718,{description="Obtained from disenchanting uncommon (green) quality Cataclysm gear.",spellID=74186}),
-i(52721,{description="Obtained from disenchanting rare (blue) quality Cataclysm gear."}),
+i(52721,{cost={{"i",52720,3}},description="Obtained from disenchanting rare (blue) quality Cataclysm gear."}),
 i(52722,{description="Obtained from disenchanting all epic (purple) quality Cataclysm gear."}),
 i(52720,{description="Obtained from disenchanting rare (blue) quality Cataclysm gear.",spellID=74188})}}),
 h(-243,{
@@ -5053,23 +5053,23 @@ prof(182,{
 ah(2366,{type="s",g={
 i(52985,{description="Can be found near and in waters."}),
 i(108362,{awp=60002,spellID=153841,g={
-i(52985)}}),
+i(52985,{cost={{"i",108362,10}}})}}),
 i(52983,{description="Mount Hyjal is the better place to look for these."}),
 i(108360,{awp=60002,spellID=153845,g={
-i(52983)}}),
+i(52983,{cost={{"i",108360,10}}})}}),
 i(52986),
 i(108363,{awp=60002,spellID=153861,g={
-i(52986)}}),
+i(52986,{cost={{"i",108363,10}}})}}),
 i(63122,{f=55,requireSkill=182,spellID=88728}),
 i(52984,{coords={2040227006540,2040410003620,2050383006410,2050504003540},description="Can be found near the base of vegetation and structures."}),
 i(108361,{awp=60002,spellID=153876,g={
-i(52984)}}),
+i(52984,{cost={{"i",108361,10}}})}}),
 i(52987,{providers={{"i",69817}}}),
 i(108364,{awp=60002,spellID=153883,g={
-i(52987)}}),
+i(52987,{cost={{"i",108364,10}}})}}),
 i(52988,{coords={2440398004920,2490497003220,2490562002260,2490566004890,2490620007790}}),
 i(108365,{awp=60002,spellID=153884,g={
-i(52988)}})}})}),
+i(52988,{cost={{"i",108365,10}}})}})}})}),
 prof(773,{
 ah(51005,{type="s",g={
 i(61979,{providers={{"o",202747},{"o",202748},{"o",202749},{"o",202750},{"o",202751},{"o",202752}}}),
@@ -5691,13 +5691,13 @@ p(293,{description="Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins
 ah(2575,{type="s",g={
 i(52185,{providers={{"i",67539}}}),
 i(108308,{awp=60002,spellID=153825,g={
-i(52185)}}),
+i(52185,{cost={{"i",108308,10}}})}}),
 i(53038),
 i(108307,{awp=60002,spellID=153824,g={
-i(53038)}}),
+i(53038,{cost={{"i",108307,10}}})}}),
 i(52183,{providers={{"i",67539}}}),
 i(108309,{awp=60002,spellID=153826,g={
-i(52183)}})}}),
+i(52183,{cost={{"i",108309,10}}})}})}}),
 ah(2656,{type="s",g={
 i(52186),
 i(53039),
@@ -6318,10 +6318,10 @@ i(81401,{f=55,lvl=10,spellID=124240})}),
 prof(333,{
 ah(13262,{type="s",g={
 i(80433,{description="Can be obtained by disenchanting epics from Mogu'shan Vaults, Heart of Fear, or Terrace of Endless Spring"}),
-i(74247),
+i(74247,{cost={{"i",74252,3}}}),
 i(94289,{awp=50200,description="Can be obtained by disenchanting epics from Throne of Thunder"}),
 i(74250),
-i(74248),
+i(74248,{cost={{"i",105718,3}}}),
 i(105718,{awp=50400,spellID=149087}),
 i(74252,{spellID=103850}),
 i(74249)}}),
@@ -6456,17 +6456,17 @@ flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,requireSkill=356})})}),
 prof(182,{
 ah(2366,{type="s",g={
-i(89639),
+i(89639,{cost={{"i",97624,10}}}),
 i(97624,{awp=50300,spellID=141661}),
-i(79011),
+i(79011,{cost={{"i",97623,10}}}),
 i(97623,{awp=50300,spellID=141660}),
 i(72238),
-i(72234),
-i(72237),
+i(72234,{cost={{"i",97619,10}}}),
+i(72237,{cost={{"i",97620,10}}}),
 i(97620,{awp=50300,spellID=141657}),
-i(72235),
+i(72235,{cost={{"i",97621,10}}}),
 i(97621,{awp=50300,spellID=141658}),
-i(79010),
+i(79010,{cost={{"i",97622,10}}}),
 i(97622,{awp=50300,spellID=141659}),
 i(97619,{awp=50300,spellID=141656})}})}),
 prof(773,{
@@ -7340,8 +7340,8 @@ prof(186,{
 ah(2575,{type="s",g={
 i(72094),
 i(97512,{awp=50300,spellID=141363}),
-i(72092),
-i(72093),
+i(72092,{cost={{"i",97512,10}}}),
+i(72093,{cost={{"i",97546,10}}}),
 i(97546,{awp=50300,spellID=141406}),
 i(72103)}}),
 ah(2656,{type="s",g={
@@ -7872,9 +7872,9 @@ prof(333,{
 ah(13262,{type="s",g={
 i(109693),
 i(115504,{spellID=170443}),
-i(111245),
+i(111245,{cost={{"i",115502,10}}}),
 i(115502,{spellID=170440}),
-i(113588)}}),
+i(113588,{cost={{"i",115504,10}}})}}),
 h(-243,{
 i(110631,{f=55}),
 i(110632,{f=55}),
@@ -8057,39 +8057,39 @@ r(265829,{awp=80001,requireSkill=182,skillID=2551})}}),
 i(109625,{spellID=157023}),
 i(109624,{spellID=157022}),
 i(116053,{b=1}),
-i(109125),
-i(109124),
-i(109126),
+i(109125,{cost={{"i",109625,10}}}),
+i(109124,{cost={{"i",109624,10}}}),
+i(109126,{cost={{"i",109626,10}}}),
 i(109626,{spellID=157024}),
-i(109128),
+i(109128,{cost={{"i",109628,10}}}),
 i(109628,{spellID=157027}),
-i(109127),
+i(109127,{cost={{"i",109627,10}}}),
 i(109627,{spellID=157025})}})}),
 prof(773,{
 cat(106,{
 sp(163294,{
-i(112303,{spellID=178253,g={
+i(112303,{cost={{"i",112278,1},{"i",112277,1},{"i",112276,1},{"i",112275,1},{"i",112274,1},{"i",112273,1},{"i",112272,1},{"i",112271,1}},spellID=178253,g={
 i(112319,{bonusID=525,f=53,lvl=35,spellID=162918,g={
 i(112319,{bonusID=558,f=53,lvl=35,spellID=162918,u=2,g={
 i(112319,{bonusID=559,f=53,lvl=35,spellID=162918,u=2}),
 i(112319,{bonusID=594,f=53,lvl=35,spellID=162918,u=2}),
 i(112319,{bonusID=619,f=53,lvl=35,spellID=162918,u=2}),
 i(112319,{bonusID=620,f=53,lvl=35,spellID=162918,u=2})}})}})}}),
-i(112304,{spellID=178254,g={
+i(112304,{cost={{"i",112302,1},{"i",112301,1},{"i",112300,1},{"i",112299,1},{"i",112298,1},{"i",112297,1},{"i",112296,1},{"i",112295,1}},spellID=178254,g={
 i(112320,{bonusID=525,f=53,lvl=35,spellID=162920,g={
 i(112320,{bonusID=558,f=53,lvl=35,spellID=162920,u=2,g={
 i(112320,{bonusID=559,f=53,lvl=35,spellID=162920,u=2}),
 i(112320,{bonusID=594,f=53,lvl=35,spellID=162920,u=2}),
 i(112320,{bonusID=619,f=53,lvl=35,spellID=162920,u=2}),
 i(112320,{bonusID=620,f=53,lvl=35,spellID=162920,u=2})}})}})}}),
-i(112305,{spellID=178252,g={
+i(112305,{cost={{"i",112286,1},{"i",112285,1},{"i",112284,1},{"i",112283,1},{"i",112282,1},{"i",112281,1},{"i",112280,1},{"i",112279,1}},spellID=178252,g={
 i(112317,{bonusID=525,f=53,lvl=35,spellID=162914,g={
 i(112317,{bonusID=558,f=53,lvl=35,spellID=162914,u=2,g={
 i(112317,{bonusID=559,f=53,lvl=35,spellID=162914,u=2}),
 i(112317,{bonusID=594,f=53,lvl=35,spellID=162914,u=2}),
 i(112317,{bonusID=619,f=53,lvl=35,spellID=162914,u=2}),
 i(112317,{bonusID=620,f=53,lvl=35,spellID=162914,u=2})}})}})}}),
-i(112306,{spellID=178251,g={
+i(112306,{cost={{"i",112294,1},{"i",112293,1},{"i",112292,1},{"i",112291,1},{"i",112290,1},{"i",112289,1},{"i",112288,1},{"i",112287,1}},spellID=178251,g={
 i(112318,{bonusID=525,f=53,lvl=35,spellID=162916,g={
 i(112318,{bonusID=558,f=53,lvl=35,spellID=162916,u=2,g={
 i(112318,{bonusID=559,f=53,lvl=35,spellID=162916,u=2}),
@@ -8313,17 +8313,17 @@ r(158754,{collectible=false,rank=9,requireSkill=186,rwp=80001,u=2}),
 r(2656,{requireSkill=186}),
 r(265847,{awp=80001,requireSkill=186,skillID=2567})}}),
 i(109992,{spellID=157516}),
-i(109118),
+i(109118,{cost={{"i",109992,10}}}),
 i(115508,{b=1}),
 i(109991,{spellID=157517}),
-i(109119)}})}),
+i(109119,{cost={{"i",109991,10}}})}})}),
 prof(393,{
 ah(8613,{type="s",g={
 i(111351,{b=1,description="This item can drop while skinning mobs in Draenor.",f=200,lvl=10,requireSkill=393,spellID=160321,g={
 r(158756,{collectible=false,rank=9,requireSkill=393,rwp=80001,u=2}),
 r(194174,{awp=70003,requireSkill=393}),
 r(265865,{awp=80001,requireSkill=393,skillID=2559})}}),
-i(110609),
+i(110609,{cost={{"i",110610,10}}}),
 i(110610,{requireSkill=393,spellID=159069})}})}),
 prof(197,{
 h(-88,{
@@ -9798,10 +9798,10 @@ i(153611,{spellID=267081}),
 i(153612,{spellID=267081}),
 i(153613,{spellID=267081})}),
 flt(53,{
-i(159128,{f=53,lvl=50,spellID=276202}),
-i(159125,{f=53,lvl=50,spellID=276176}),
-i(159126,{f=53,lvl=50,spellID=276123}),
-i(159127,{f=53,lvl=50,spellID=276135}),
+i(159128,{cost={{"i",153634,1},{"i",153633,1},{"i",153632,1},{"i",153631,1},{"i",153630,1},{"i",153629,1},{"i",153628,1},{"i",153606,1}},f=53,lvl=50,spellID=276202}),
+i(159125,{cost={{"i",153627,1},{"i",153626,1},{"i",153625,1},{"i",153624,1},{"i",153623,1},{"i",153622,1},{"i",153621,1},{"i",153605,1}},f=53,lvl=50,spellID=276176}),
+i(159126,{cost={{"i",153620,1},{"i",153619,1},{"i",153618,1},{"i",153617,1},{"i",153616,1},{"i",153615,1},{"i",153614,1},{"i",153604,1}},f=53,lvl=50,spellID=276123}),
+i(159127,{cost={{"i",153613,1},{"i",153612,1},{"i",153611,1},{"i",153610,1},{"i",153609,1},{"i",153608,1},{"i",153607,1},{"i",153603,1}},f=53,lvl=50,spellID=276135}),
 i(169302,{awp=80200,f=53,lvl=50,spellID=300813}),
 i(169328,{awp=80200,f=53,lvl=50,spellID=300913}),
 i(169321,{awp=80200,f=53,lvl=50,spellID=300830}),
@@ -10618,18 +10618,18 @@ flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,requireSkill=356})})}),
 prof(182,{
 ah(2366,{type="s",g={
-i(169701),
+i(169701,{cost={{"i",169700,10}}}),
 i(169700,{spellID=305764}),
 i(187699,{awp=90200}),
-i(168589),
+i(168589,{cost={{"i",168591,10}}}),
 i(168591,{spellID=300798}),
 i(171315,{requireSkill=773,spellID=307135}),
 i(169697,{spellID=300748}),
-i(168586),
+i(168586,{cost={{"i",169550,10}}}),
 i(169550,{requireSkill=773,spellID=300692}),
-i(170554,{spellID=305580}),
+i(170554,{cost={{"i",169699,10}},spellID=305580}),
 i(169699,{spellID=305761}),
-i(168583),
+i(168583,{cost={{"i",169698,10}}}),
 i(169698,{spellID=305580})}})}),
 prof(773,{
 ah(311418,{type="s",g={
@@ -10716,10 +10716,10 @@ i(173093,{spellID=311628}),
 i(173094,{spellID=311628}),
 i(173095,{spellID=311628})}),
 flt(53,{
-i(173087,{f=53,lvl=60,spellID=331624}),
-i(173069,{f=53,lvl=60,spellID=347047}),
-i(173096,{f=53,lvl=60,spellID=311444}),
-i(173078,{f=53,lvl=60,spellID=333734})}),
+i(173087,{cost={{"i",173095,1},{"i",173094,1},{"i",173093,1},{"i",173092,1},{"i",173091,1},{"i",173090,1},{"i",173089,1},{"i",173088,1}},f=53,lvl=60,spellID=331624}),
+i(173069,{cost={{"i",173077,1},{"i",173076,1},{"i",173075,1},{"i",173074,1},{"i",173073,1},{"i",173072,1},{"i",173071,1},{"i",173070,1}},f=53,lvl=60,spellID=347047}),
+i(173096,{cost={{"i",173104,1},{"i",173103,1},{"i",173102,1},{"i",173101,1},{"i",173100,1},{"i",173099,1},{"i",173098,1},{"i",173097,1}},f=53,lvl=60,spellID=311444}),
+i(173078,{cost={{"i",173086,1},{"i",173085,1},{"i",173084,1},{"i",173083,1},{"i",173082,1},{"i",173081,1},{"i",173080,1},{"i",173079,1}},f=53,lvl=60,spellID=333734})}),
 h(-101,{
 s(109356,173050,{f=1,lvl=50}),
 s(115031,173428,{f=28,lvl=50}),
@@ -11002,20 +11002,20 @@ i(173192,{f=55,lvl=50,spellID=310945}),
 i(186975,{awp=90100,f=55,spellID=355046})})})}}),
 x(10,{awp=100002,g={
 i(190456,{b=1}),
-i(198046,{b=1}),
+i(198046,{b=1,cost={{"i",190455,10}}}),
 i(228368,{awp=110000}),
 i(198048,{b=1}),
 i(198056,{b=1}),
 i(198058,{b=1}),
 i(198059,{b=1}),
 i(190454,{b=1,rwp=100100,u=2}),
-i(197921,{b=1}),
+i(197921,{b=1,cost={{"i",200686,10}}}),
 i(201832),
 i(190453,{b=1}),
 i(204440,{awp=100100,b=1,cost={{"i",204717,2}}}),
 i(206959,{awp=100200,b=1}),
 i(211516,{awp=100206,b=1,cost={{"i",211515,2}}}),
-i(191529,{b=1,spellID=395662}),
+i(191529,{b=1,cost={{"i",191526,5}},spellID=395662}),
 i(191526,{b=1,spellID=395663}),
 i(204462,{awp=100100,b=1,spellID=408595}),
 h(-679,{awp=110207,g={
@@ -12937,10 +12937,10 @@ i(198478,{b=1,f=53,spellID=384615}),
 i(194872,{b=1,f=53,spellID=382957}),
 i(198477,{b=1,f=53,spellID=386624}),
 i(198481,{b=1,f=53,spellID=384532}),
-i(198088,{f=53,lvl=70,spellID=384615}),
-i(198086,{f=53,lvl=70,spellID=382957}),
-i(198087,{f=53,lvl=70,spellID=386624}),
-i(198089,{f=53,lvl=70,spellID=384532}),
+i(198088,{cost={{"i",194808,1},{"i",194807,1},{"i",194806,1},{"i",194805,1},{"i",194804,1},{"i",194803,1},{"i",194802,1},{"i",194801,1}},f=53,lvl=70,spellID=384615}),
+i(198086,{cost={{"i",194799,1},{"i",194792,1},{"i",194790,1},{"i",194789,1},{"i",194788,1},{"i",194787,1},{"i",194786,1},{"i",194785,1}},f=53,lvl=70,spellID=382957}),
+i(198087,{cost={{"i",194800,1},{"i",194798,1},{"i",194797,1},{"i",194796,1},{"i",194795,1},{"i",194794,1},{"i",194793,1},{"i",194791,1}},f=53,lvl=70,spellID=386624}),
+i(198089,{cost={{"i",194816,1},{"i",194815,1},{"i",194814,1},{"i",194813,1},{"i",194812,1},{"i",194811,1},{"i",194810,1},{"i",194809,1}},f=53,lvl=70,spellID=384532}),
 i(194827,{f=55,spellID=383058}),
 i(194785,{spellID=382147}),
 i(194786,{spellID=382147}),
@@ -15042,7 +15042,8 @@ ah(225251,{providers={{"i",225251}},type="i"}),
 h(-26,{
 ah(224640,{providers={{"i",224640}},type="i",g={
 i(219191,{b=1,f=200,requireSkill=202,spellID=448280}),
-i(221968,{f=200,requireSkill=202,spellID=448282})}}),
+i(221968,{f=200,requireSkill=202,spellID=448282,g={
+i(219192,{b=1,cost={{"i",221968,15}},f=200,requireSkill=202,spellID=452422})}})}}),
 ah(224822,{providers={{"i",224822}},type="i",g={
 r(447340,{learnedAt=35,requireSkill=202,skillID=2875}),
 r(447313,{requireSkill=202,skillID=2875}),
@@ -15081,7 +15082,7 @@ i(221903,{b=1,f=55,lvl=68,requireSkill=202,spellID=452929,g={
 r(447350,{learnedAt=40,requireSkill=202,skillID=2875})}}),
 i(221907,{b=1,f=55,lvl=68,requireSkill=202,spellID=452767,g={
 r(447351,{learnedAt=40,requireSkill=202,skillID=2875})}})}})}}),
-i(219192,{b=1,description="NOTE: Some of these require a specific specialization to discover.",f=200,requireSkill=202,spellID=452422,g={
+i(219192,{b=1,cost={{"i",219191,15}},description="NOTE: Some of these require a specific specialization to discover.",f=200,requireSkill=202,spellID=452422,g={
 r(447325,{description="Requires specialization - Profession Gear to discover",learnedAt=90,requireSkill=202,skillID=2875}),
 r(447327,{description="Requires specialization - Profession Gear to discover",learnedAt=90,requireSkill=202,skillID=2875}),
 r(447331,{description="Requires specialization - Profession Gear to discover",learnedAt=90,requireSkill=202,skillID=2875}),
@@ -15714,10 +15715,10 @@ flt(53,{
 i(219933,{f=53,lvl=70,spellID=345231}),
 i(219932,{f=53,lvl=70,spellID=345229}),
 i(219931,{f=53,lvl=70,spellID=336126}),
-i(222680,{f=53,lvl=80,spellID=463095}),
-i(219672,{f=53,lvl=80,spellID=463108}),
-i(222653,{f=53,lvl=80,spellID=463610}),
-i(222671,{f=53,lvl=80,spellID=463611})}),
+i(222680,{cost={{"i",222688,1},{"i",222687,1},{"i",222686,1},{"i",222685,1},{"i",222684,1},{"i",222683,1},{"i",222682,1},{"i",222681,1}},f=53,lvl=80,spellID=463095}),
+i(219672,{cost={{"i",222670,1},{"i",222669,1},{"i",222668,1},{"i",222667,1},{"i",222666,1},{"i",222665,1},{"i",222664,1},{"i",222663,1}},f=53,lvl=80,spellID=463108}),
+i(222653,{cost={{"i",222661,1},{"i",222660,1},{"i",222659,1},{"i",222658,1},{"i",222657,1},{"i",222656,1},{"i",222655,1},{"i",222654,1}},f=53,lvl=80,spellID=463610}),
+i(222671,{cost={{"i",222679,1},{"i",222678,1},{"i",222677,1},{"i",222676,1},{"i",222675,1},{"i",222674,1},{"i",222673,1},{"i",222672,1}},f=53,lvl=80,spellID=463611})}),
 h(-101,{
 s(221015,225372,{f=1,lvl=80}),
 s(221011,225368,{f=29,lvl=80}),
@@ -16225,7 +16226,7 @@ i(238213,{awp=110200}),
 i(240216,{awp=110200}),
 i(246504,{awp=110200,b=1}),
 i(224838,{b=1,spellID=453371}),
-i(210939),
+i(210939,{cost={{"i",217707,5}}}),
 i(224583,{b=1,requireSkill=186,spellID=453371}),
 i(224584,{b=1,requireSkill=186,spellID=453372}),
 i(213611)}}),
@@ -17548,7 +17549,7 @@ r(1225335,{learnedAt=75,requireSkill=356,skillID=2911})}),
 ah(262796,{type="i",g={
 i(262796,{cost={{"i",262800,1},{"i",262795,1}},f=55,spellID=1269474}),
 i(262795,{cost={{"i",262794,5}},f=55,spellID=1269472}),
-i(262800,{cost={{"i",262799,20}},f=55,spellID=1269472}),
+i(262800,{cost={{"i",262799,5}},f=55,spellID=1269472}),
 i(262794,{cost={{"i",262793,20}},f=55,spellID=1269455}),
 i(262799,{cost={{"i",262798,20}},f=55,spellID=1269460}),
 i(262793,{cost={{"i",262792,100}},f=55,spellID=1269454}),
@@ -17563,10 +17564,10 @@ i(266102,{spellID=1277702})}}),
 i(241148,{f=55,lvl=80,spellID=1237919}),
 i(262649,{f=55,spellID=1290196}),
 i(243248,{b=1,spellID=1235485,g={
-i(243343,{b=1,spellID=1235221})}}),
+i(243343,{b=1,cost={{"i",243248,10}},spellID=1235221})}}),
 i(238494,{spellID=1277705}),
 i(238371,{spellID=1303624}),
-i(243302,{b=1,spellID=1235333}),
+i(243302,{b=1,cost={{"i",243342,10}},spellID=1235333}),
 i(279207,{awp=120100,spellID=1306258}),
 i(274593,{awp=120100,spellID=1225292}),
 i(238377,{spellID=1235030}),
@@ -17913,10 +17914,10 @@ i(245811,{f=200})}}),
 ah(1230078,{type="s",g={
 i(245813,{f=200})}}),
 flt(53,{
-i(245855,{b=1,f=53,lvl=80,spellID=1245001}),
-i(245829,{b=1,f=53,lvl=80,spellID=1245050}),
-i(245846,{b=1,f=53,lvl=80,spellID=1245051}),
-i(245750,{b=1,f=53,lvl=80,spellID=1244254}),
+i(245855,{b=1,cost={{"i",245863,1},{"i",245862,1},{"i",245861,1},{"i",245860,1},{"i",245859,1},{"i",245858,1},{"i",245857,1},{"i",245856,1}},f=53,lvl=80,spellID=1245001}),
+i(245829,{b=1,cost={{"i",245837,1},{"i",245836,1},{"i",245835,1},{"i",245834,1},{"i",245833,1},{"i",245832,1},{"i",245831,1},{"i",245830,1}},f=53,lvl=80,spellID=1245050}),
+i(245846,{b=1,cost={{"i",245854,1},{"i",245853,1},{"i",245852,1},{"i",245851,1},{"i",245850,1},{"i",245849,1},{"i",245848,1},{"i",245847,1}},f=53,lvl=80,spellID=1245051}),
+i(245750,{b=1,cost={{"i",245845,1},{"i",245844,1},{"i",245843,1},{"i",245842,1},{"i",245841,1},{"i",245840,1},{"i",245839,1},{"i",245838,1}},f=53,lvl=80,spellID=1244254}),
 i(246305,{b=1,f=53,spellID=1245001}),
 i(246304,{b=1,f=53,spellID=1245050}),
 i(246306,{b=1,f=53,spellID=1245051}),

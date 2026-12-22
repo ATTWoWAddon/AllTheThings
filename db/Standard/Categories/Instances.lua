@@ -889,7 +889,7 @@ qo(3,{coords=810247007600,crs={14530,14536},description="This is the hardest dem
 qo(4,{coords=830603001320,crs={14531,14535},description="Kite him using Aspect of the Cheetah. Keep Serpent Sting on at all times and use Concussive Shot whenever he gets close. It is important to remain beyond 30 yards of the Demonic Doom, yet within range to use Arcane Shot so that he continues chasing you. If you rely completely on Serpent Sting for damage, he will break aggro and return to where he started. Once you apply Serpent Sting, count to 4, and apply it again before it wears off (the damage does stack). You will be able to see this by a 2nd damage listing \"Stinging Trauma\", which will continue to increase each time the sting is applied.\n\nBe sure to clear the area you plan on fighting so as to not get dazed by another NPC wandering by.\n\nLocated in Winterspring.",providers={{"i",18955}},u=2}),
 i(18707,{b=1,cost={{"i",18724,1}},spellID=23192,u=2,g={
 ach(11296,{awp=70003,c={3},rwp=70003,u=2}),
-s(7448,18713,{b=1,c={3},f=32,lvl=25,u=2})}}),
+s(7448,18713,{b=1,c={3},cost={{"i",18724,1},{"i",18707,1}},f=32,lvl=25,u=2})}}),
 s(7449,18715,{b=1,c={3},description="Go back to Felwood after having completed all the quests and a chat icon will become available, allowing you to interact with one of the ancients. Speak to him and he will give you the staff.",f=28,lvl=25,sourceQuests={7634,7635,7636},spellID=14097,u=2})}}),
 q(7508,{awp=10100,c={1,2},cr=14368,maps={234},qs=18513,rwp=30300,sourceQuest=7507,u=2}),
 q(7509,{awp=10100,c={1,2},maps={234},qg=14368,rwp=30300,sourceQuest=7508,u=2,g={
@@ -7619,6 +7619,7 @@ q(3374,{coords=510137007170,description="You get the Oathstone by talking to Ith
 qo(1,{cost={{"i",10455,1}},u=2})}}),
 q(3528,{coords=710668002240,qg=8579,rwp=40003,sourceQuest=4787,u=2,g={
 qo(1,{cr=8443,providers={{"i",10465},{"i",10662},{"i",10663}},u=2}),
+i(10662,{cost={{"i",10663,1},{"i",10465,1}},u=2}),
 s(4064,10749,{b=1,f=7,loc=40,u=2}),
 s(4065,10750,{b=1,f=20,u=2}),
 s(4066,10751,{b=1,f=4,loc=40,u=2})}}),
@@ -10912,7 +10913,7 @@ qo(1,{cr=16809,providers={{"i",72597}}})}}),
 q(29689,{awp=40300,coords=1000566006660,lvl=20,qg=16819,r=2}),
 q(29688,{awp=40300,coords=1000550003630,lvl=20,qg=16575,r=1}),
 q(10763,{coords=1000511006030,lvl=20,qg=21209,r=2,rwp=40003,sourceQuest=10762,u=2,g={
-qo(1,{providers={{"i",23445},{"o",181802}},u=2}),
+qo(1,{providers={{"i",23445}},u=2}),
 qo(2,{providers={{"i",22445}},u=2}),
 qo(3,{providers={{"i",22574}},u=2})}}),
 q(10754,{cr=22037,lvl=20,maps={104},qs=31239,r=2,rwp=40003,u=2}),
@@ -10965,7 +10966,7 @@ qo(1,{providers={{"n",16700}},u=2}),
 qo(2,{providers={{"n",17465}},u=2}),
 qo(3,{providers={{"n",17671}},u=2})}}),
 q(10757,{coords=1000531003820,lvl=20,qg=16583,r=1,rwp=40003,sourceQuest=10756,u=2,g={
-qo(1,{providers={{"i",23445},{"o",181802}},u=2}),
+qo(1,{providers={{"i",23445}},u=2}),
 qo(2,{providers={{"i",22445}},u=2}),
 qo(3,{providers={{"i",22574}},u=2})}}),
 q(10670,{coords=1080774003860,lvl=25,qg=21465,sourceQuests={10665,10666},g={
@@ -20684,7 +20685,7 @@ qo(4,{c={4},providers={{"i",74750}}}),
 i(74749,{c={4},coords={840506006100,850576006560},cost={{"i",74246,1},{"g",100000000}},description="Just log out for 12 hours. Read a book or something!",qgs={57800,57801},g={
 i(74748,{c={4},spellID=104581})}}),
 i(74750,{c={4},coords=2410290002500,cost={{"i",74748,1}},providers={{"n",55488}},g={
-i(74752,{c={4}})}})}}),
+i(74752,{c={4},cost={{"i",74750,1},{"i",74748,1}}})}})}}),
 q(30093,{c={4},coords=2170700004080,lvl=35,qg=57770,sourceQuest=30092,g={
 qo(1,{c={4},coords=2170644005600,providers={{"n",57802}}})}}),
 q(30109,{c={4},coords=420526007760,lvl=35,qg=57770,sourceQuest=30108,g={
@@ -32073,7 +32074,7 @@ ach(8992),
 gach(9417)}),
 h(-19,{crs={76806,76814,76865,76877,76906,76973,76974,77182,77231,77325,77477,77557,77692},g={
 i(115510,{b=1,spellID=170470,u=2,g={
-i(115509,{b=1,u=2})}})}}),
+i(115509,{b=1,cost={{"i",115510,300}},u=2})}})}}),
 d(112,{cr=94870,difficulties={17,14,15,16},g={
 e(1154,{npcID=76806,g={
 i(115479,{u=2})}}),
@@ -51568,7 +51569,7 @@ inst(1183,{coords=15360593006480,maps={1674,1697},savedInstanceID=2289,g={
 h(-45,{
 q(59520,{coords=15360594007290,lvl=10,qg=165052,sourceQuest=59223,g={
 qo(1,{providers={{"i",183724}}}),
-qo(2,{cr=164267,providers={{"i",176057},{"o",354987}}}),
+qo(2,{cr=164267,providers={{"i",176057}}}),
 s(109176,175533,{b=1,f=4,loc=41,lvl=48}),
 s(109175,175532,{b=1,f=7,loc=41,lvl=48}),
 s(109174,175531,{b=1,f=5,loc=41,lvl=48}),
@@ -57648,12 +57649,12 @@ fp(2849,{cr=199619}),
 fp(2848,{cr=199616})}),
 h(-45,{
 q(66690,{coords=20230416005670,lvl=20,qg=190164,sourceQuests={66834,70374},g={
-qo(1,{cr=186151,providers={{"i",193483},{"o",381966}}}),
+qo(1,{cr=186151,providers={{"i",193483}}}),
 i(200251,{b=1,f=51,lvl=58}),
 crit(55235,{achID=16405,id=5})}}),
 q(66658,{coords=20230314007100,lvl=20,qg=193985,sourceQuest=66657,g={
-qo(1,{providers={{"i",200115},{"o",381966},{"o",385357}}}),
-qo(2,{providers={{"i",200100},{"o",381966},{"o",385357}}}),
+qo(1,{providers={{"i",200115},{"o",385357}}}),
+qo(2,{providers={{"i",200100},{"o",385357}}}),
 qo(3,{coords=20230400005840,providers={{"o",377538}}}),
 qo(4,{coords=20230397005900,providers={{"o",377537}}}),
 s(181330,197891,{b=1,f=5,loc=40,lvl=58}),
@@ -64276,7 +64277,7 @@ crit(116124,{achID=63531})}}),
 e(2883,{crs={259447,259854},g={
 s(309516,275938,{f=2,loc=40}),
 i(279449,{f=55,spellID=1306733,g={
-s(309515,275937,{f=2,loc=40})}}),
+s(309515,275937,{cost={{"i",279449,4}},f=2,loc=40})}}),
 i(278290,{rwp=120200}),
 de(25812,{itemID=279131,spellID=1306045}),
 crit(116125,{achID=63521}),

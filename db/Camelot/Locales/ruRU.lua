@@ -1388,7 +1388,6 @@ L.TRACK_ACC_WIDE = "|c" .. _.DefaultColors.Account .. "Отслеживать н
 L.TRACKING_PROGRESS = "Отслеживание выполнения"
 L.TRADEABLE = "Можно передать"
 L.TRADESKILLS = "Профессии"
-L.TRADESKILLS_HARVEST_REAGENTS_DESC = "Для участников проекта: сбор сведений о реагентах рецептов"
 L.TRADESKILLS_MISSING_RECIPES_TITLE = "Недостающие рецепты"
 L.TSM_IMPORT_POPUP = "Скопируйте это в окно импорта группы TSM"
 L.TSM_WARNING_1 = "Использование данной команды может сломать Ваши существующие настройки TSM при перераспределении предметов к "

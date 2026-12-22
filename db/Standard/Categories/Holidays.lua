@@ -15592,7 +15592,7 @@ i(226238,{cr=227795,description="Drops from Sand Devils In the Timeless Tunnel."
 o(456038,{coords=710645005180,description="Behind the Story Time Stage, next to the Hearthstone Table.",e=242,g={
 i(226235,{e=242})}}),
 n(227816,{coords=710636004880,description="Below the Fashion Frenzy platform.",e=242,g={
-i(226242,{b=1,description="Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",e=242})}}),
+i(226242,{b=1,cost={{"i",226241,1},{"i",226238,1},{"i",226237,1},{"i",226236,1},{"i",226235,1},{"i",226234,1},{"i",226233,1},{"i",226232,1}},description="Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",e=242})}}),
 crit(69850,{achID=40871,e=242,id=2})}}),
 q(84583,{coords=710630005020,e=242,lvl=10,qgs={226683,232404,232405,232406,232407},sourceQuest=83831}),
 q(84595,{coords=710619005050,description="Talk to Riko, Shademaster Kiryn, then Sully. Visit Gizmo's grave in the Jade Forest, then chase him down to return to Riko. Wait 5 minutes for Riko to send you mail.",e=242,lvl=10,qg=229749,sourceQuest=84583,g={
