@@ -5705,6 +5705,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 14864,"Warleader's Belt",2,0,0,0,-1,54,0,0,0,59,0,24580,0,32,0,-1,-1
 14865,"Warleader's Greaves",2,0,0,0,-1,55,0,0,0,60,0,16388,0,32,0,-1,-1
 14866,"Warleader's Crown",2,0,0,0,-1,57,0,0,0,62,0,16388,0,32,0,-1,-1
+14867,"Warleader's Leggings",2,0,0,0,-1,57,0,0,0,62,0,16388,0,32,0,-1,-1
 14868,"Warleader's Shoulders",2,0,0,0,-1,56,0,0,0,61,0,16388,0,32,0,-1,-1
 14869,"Warleader's Bracers",2,0,0,0,-1,53,0,0,0,58,0,16388,0,32,0,-1,-1
 14870,"Monster - Axe, 2H Horde Massive Spiked",0,0,0,0,-1,1,0,0,0,1,0,24580,0,0,0,-1,-1
@@ -11864,6 +11865,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 278670,"Edge of Obsession",4,0,0,0,-1,60,0,0,0,70,0,1073741828,0,32,0,-1,-1
 278671,Parallax,4,0,0,0,-1,60,0,0,0,70,0,1073741824,0,32,768,-1,-1
 278678,"Drazhuul, Harvester of Empires",4,0,0,0,-1,60,0,0,0,70,0,1073741824,0,32,0,-1,-1
+278685,"Armplates of Dominion",4,0,0,0,-1,60,0,0,0,75,0,1073741828,0,32,0,-1,-1
 278914,"Crystalheart Skullcap",4,0,0,0,-1,60,0,0,0,65,0,1073741828,0,32,0,-1,-1
 278915,"Pauldrons of Shattered Summits",4,0,0,0,-1,60,0,0,0,72,0,1073741828,0,32,0,-1,-1
 278916,"Waistguard of Hidden Splendor",4,0,0,0,-1,60,0,0,0,70,0,1073741828,0,32,0,-1,-1
@@ -11893,6 +11895,7 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 278944,"Waistguard of the Inexorable",4,0,0,0,-1,60,0,0,0,72,0,1073741824,0,32,0,-1,-1
 278946,"Deepburn Mantle",4,0,0,0,-1,60,0,0,0,72,0,1073741828,0,32,0,-1,-1
 278947,"Hands of the Ancestors",4,0,0,0,-1,60,0,0,0,65,0,1073741828,0,32,0,-1,-1
+278948,"Destructive Bindings",4,0,0,0,-1,60,0,0,0,72,0,1073741824,0,32,0,-1,-1
 278951,"Darklash Girdle",4,0,0,0,-1,60,0,0,0,72,0,1073741828,0,32,0,-1,-1
 278956,"Doomseer Breastplate",4,0,0,0,-1,60,0,0,0,72,0,1073741828,0,32,0,-1,-1
 278957,"Buriza-Do Kyanon",4,0,0,0,-1,60,0,0,0,70,0,1073741824,0,32,0,-1,-1
@@ -11917,7 +11920,9 @@ ID,Display_lang,OverallQualityID,ExpansionID,MinFactionID,MinReputation,Allowabl
 278979,"Warden's Resolve",4,0,0,0,-1,60,0,0,0,72,0,1073741824,0,32,0,-1,-1
 278985,Felbrand,4,0,0,0,-1,60,0,0,0,70,0,1073741824,0,32,1280,-1,-1
 278986,"Defiance Waistcord",4,0,0,0,-1,60,0,0,0,72,0,1073741824,0,32,0,-1,-1
+278987,"Doomwarden Spaulders",4,0,0,0,-1,60,0,0,0,72,0,1073741824,0,32,0,-1,-1
 278988,"Legionmaster's Handgrips",4,0,0,0,-1,60,0,0,0,72,0,1073741828,0,32,0,-1,-1
+278989,"Worldbreaker Belt",4,0,0,0,-1,60,0,0,0,72,0,1073741828,0,32,0,-1,-1
 278991,"Ancient Verdict",4,0,0,0,-1,60,0,0,0,62,0,1073741824,0,32,0,-1,-1
 278992,"Barrow Bastion",4,0,0,0,-1,60,0,0,0,65,0,1073741828,0,32,0,-1,-1
 279047,"Black Court Bindings",4,0,0,0,-1,60,0,0,0,75,0,0,0,32,0,-1,-1
