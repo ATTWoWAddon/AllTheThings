@@ -8,6 +8,18 @@ local rawget, next, pairs, rawset, type, tinsert, tremove, setmetatable, print,m
 	= rawget, next, pairs, rawset, type, tinsert, tremove, setmetatable, print,math.sqrt,math.floor,getmetatable
 -- This is a hidden frame that intercepts all of the event notifications that we have registered for.
 local appName, app = ...;
+-- ReagentsDB[reagentItemID][recipeID] = craftedItemID * 10000 + reagentCount
+-- Both are in one number, since a table for each pair costs a lot of memory. Read and write them with these functions.
+-- The source files have { craftedItemID, reagentCount }: the Parser packs them (FieldTypes/ReagentPairs.cs, keep it the same)
+app.PackReagent = function(craftedItemID, reagentCount)
+	return (craftedItemID or 0) * 10000 + reagentCount;
+end
+-- Returns: craftedItemID (nil if the recipe doesn't craft an item), reagentCount
+app.UnpackReagent = function(info)
+	local reagentCount = info % 10000;
+	local craftedItemID = (info - reagentCount) / 10000;
+	return craftedItemID > 0 and craftedItemID or nil, reagentCount;
+end
 if not app.ReagentsDB then
 	app.ReagentsDB = {};
 end

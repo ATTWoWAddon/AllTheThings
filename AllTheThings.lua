@@ -1446,7 +1446,7 @@ local function GetCraftingOutputRecipes(thing)
 	local itemID = thing.itemID
 	for reagent,recipes in pairs(app.ReagentsDB) do
 		for recipeID,info in pairs(recipes) do
-			if info[1] == itemID then
+			if app.UnpackReagent(info) == itemID then
 				if recipeIDs then recipeIDs[#recipeIDs + 1] = recipeID
 				else recipeIDs = { recipeID } end
 			end

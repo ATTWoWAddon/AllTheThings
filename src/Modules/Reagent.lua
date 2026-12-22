@@ -74,10 +74,11 @@ do
 	local CraftedItemRecipes, RecipeReagents
 	local function BuildRecipeLookups()
 		CraftedItemRecipes, RecipeReagents = {}, {}
-		local itemID, reagents
+		local UnpackReagent = app.UnpackReagent
+		local itemID, count, reagents
 		for reagent,recipes in pairs(app.ReagentsDB) do
 			for recipeID,info in pairs(recipes) do
-				itemID = info[1]
+				itemID, count = UnpackReagent(info)
 				-- TODO: some potential to prioritize recipes known by the current character
 				if itemID and not CraftedItemRecipes[itemID] then
 					CraftedItemRecipes[itemID] = recipeID
@@ -87,7 +88,7 @@ do
 					reagents = {}
 					RecipeReagents[recipeID] = reagents
 				end
-				reagents[reagent] = info[2]
+				reagents[reagent] = count
 			end
 		end
 	end

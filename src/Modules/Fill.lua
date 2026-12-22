@@ -78,7 +78,7 @@ local function DetermineRecipeOutputGroups(group, FillData)
 	local craftedItems = FillData.CraftedItems
 
 	local recipeMod = recipeID / RECIPEMOD_THRESHOLD
-	local craftedItemID = info[1];
+	local craftedItemID = app.UnpackReagent(info);
 	if craftedItemID and not craftedItems[craftedItemID]
 		and not craftedItems[craftedItemID + recipeMod] and skipLevel > 1 then
 		craftedItems[craftedItemID + recipeMod] = true
@@ -146,8 +146,8 @@ local FillFunctions = {
 		local groups = {};
 		-- find recipe(s) which creates this item
 		for recipeID,info in pairs(itemRecipes) do
-			craftedItemID = info[1];
-			-- app.PrintDebug(app:RawSearchLink("itemID",itemID),"x",info[2],"=>",app:RawSearchLink("itemID",craftedItemID),"via",app:RawSearchLink("spellID",recipeID));
+			craftedItemID = app.UnpackReagent(info);
+			-- app.PrintDebug(app:RawSearchLink("itemID",itemID),"x",info % 10000,"=>",app:RawSearchLink("itemID",craftedItemID),"via",app:RawSearchLink("spellID",recipeID));
 			if craftedItemID and not craftableItemIDs[craftedItemID] and (expandedNesting or not craftedItems[craftedItemID]) then
 				-- app.PrintDebug("recipeID",recipeID);
 				recipe = SearchForObject("recipeID",recipeID,"key") or app.CreateRecipe(recipeID)

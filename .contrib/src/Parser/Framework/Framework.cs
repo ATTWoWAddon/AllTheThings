@@ -3734,6 +3734,14 @@ namespace ATT
 								}
 							}
 							break;
+						case "ReagentsDB":
+						case "SeasonOfDiscoveryReagentsDB":
+							{
+								// a number for each pair instead of a table, only in the compiled database
+								var packed = ReagentPairs.Pack(exportDB.Key, exportDB.Value);
+								referenceDB.Append(ExportPureLua(packed).Insert(0, $"_.{exportDB.Key}={LuaNewLine}").ToString()).AppendLine();
+							}
+							break;
 						case "ExplorationAreaPositionDB":
 							{
 								// the addon reads these like the 'coords' of any other Thing, so they use the same format
