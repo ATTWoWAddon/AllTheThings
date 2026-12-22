@@ -1531,12 +1531,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Golden Beryl
-						providers = {
-							{ "i", 153700 },	-- Golden Beryl
-							{ "o", 322616 },	-- Precious Geode
-							{ "o", 322617 },	-- Precious Geode
-							{ "o", 322618 },	-- Precious Geode
-						},
+						provider = { "i", 153700 },	-- Golden Beryl
 					}),
 				},
 			}),
@@ -1571,12 +1566,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Rubellite
-						providers = {
-							{ "i", 153701 },	-- Rubellite
-							{ "o", 322618 },	-- Precious Geode
-							{ "o", 322619 },	-- Precious Geode
-							{ "o", 322615 },	-- Precious Geode
-						},
+						provider = { "i", 153701 },	-- Rubellite
 					}),
 				},
 			}),
@@ -1593,10 +1583,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/20 Siren's Pollen
-						providers = {
-							{ "i", 152509 },	-- Siren's Pollen
-							{ "o", 289311 },	-- Explosives
-						},
+						provider = { "i", 152509 },	-- Siren's Pollen
 						crs = {
 							142935,	-- Pollen-Coated Swarmer
 							143510,	-- Pollen-Coated Drone

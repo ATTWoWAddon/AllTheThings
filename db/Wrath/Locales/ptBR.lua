@@ -2381,7 +2381,6 @@ localize(ObjectNames, {
 	[181757] = "Grão de Pinhoquieto",
 	[181770] = "Cristal Corrompido",
 	[181771] = "Cristal Corrompido",
-	[181802] = "Baú Reforçado com Adamantita",
 	[181845] = "Tomo Selado",
 	[181846] = "Tomo Selado",
 	[181847] = "Tomo Selado",

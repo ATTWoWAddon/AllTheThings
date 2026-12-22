@@ -1710,22 +1710,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						coord = { 60.9, 44.9, EMERALD_DREAM },
 					}),
 					objective(2, {	-- 0/1 Show Q'onzu the pollen and the research notes
-						providers = {
-							{ "i", 208775 },	-- Ashphodel Research Notes
-							{ "o", 410156 },	-- Flame Seed
-						},
-						coords = {
-							{ 35.0, 20.1, EMERALD_DREAM },
-							{ 35.1, 46.7, EMERALD_DREAM },
-							{ 44.4, 24.1, EMERALD_DREAM },
-							{ 46.7, 19.4, EMERALD_DREAM },
-							{ 49.1, 42.7, EMERALD_DREAM },
-							{ 59.1, 50.9, EMERALD_DREAM },
-							{ 59.3, 48.0, EMERALD_DREAM },
-							{ 60.2, 43.7, EMERALD_DREAM },
-							{ 61.0, 51.1, EMERALD_DREAM },
-							{ 61.2, 41.6, EMERALD_DREAM },
-						},
+						provider = { "i", 208775 },	-- Ashphodel Research Notes
 						crs = {
 							210591,	-- Searing Herbalist
 							210592,	-- Searing Rootguard

@@ -196,15 +196,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/10 Deep Sea Satin
-						providers = {
-							{ "i", 152577 },	-- Deep Sea Satin
-							{ "o", 268897 },	-- Ancient Gong
-							{ "o", 293878 },	-- Greater Idol of Gonk
-						},
-						coords = {
-							{ 56.2, 87.3, DAZARALOR },
-							{ 50.5, 12.4, DAZARALOR },
-						},
+						provider = { "i", 152577 },	-- Deep Sea Satin
 					}),
 				},
 			}),
@@ -327,10 +319,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/20 Siren's Pollen
-						providers = {
-							{ "i", 152509 },	-- Siren's Pollen
-							{ "o", 289311 },	-- Explosives
-						},
+						provider = { "i", 152509 },	-- Siren's Pollen
 						coord = { 61.9, 33.7, VOLDUN },
 						crs = {
 							142935,	-- Pollen-Coated Swarmer
@@ -391,19 +380,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/20 Tidespray Linen
-						providers = {
-							{ "i", 152576 },	-- Tidespray Linen
-							{ "o", 268897 },	-- Ancient Gong
-							{ "o", 290129 },	-- War Supply Crate
-							{ "o", 293876 },	-- Idol of Gonk
-							{ "o", 293878 },	-- Greater Idol of Gonk
-						},
-						coords = {
-							{ 56.2, 87.3, DAZARALOR },
-							{ 51.3, 68.7, DAZARALOR },
-							{ 50.4, 11.3, DAZARALOR },
-							{ 50.5, 12.4, DAZARALOR },
-						},
+						provider = { "i", 152576 },	-- Tidespray Linen
 					}),
 				},
 			}),
@@ -573,19 +550,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/20 Tidespray Linen
-						providers = {
-							{ "i", 152576 },	-- Tidespray Linen
-							{ "o", 268897 },	-- Ancient Gong
-							{ "o", 290129 },	-- War Supply Crate
-							{ "o", 293876 },	-- Idol of Gonk
-							{ "o", 293878 },	-- Greater Idol of Gonk
-						},
-						coords = {
-							{ 56.2, 87.3, DAZARALOR },
-							{ 51.3, 68.7, DAZARALOR },
-							{ 50.4, 11.3, DAZARALOR },
-							{ 50.5, 12.4, DAZARALOR },
-						},
+						provider = { "i", 152576 },	-- Tidespray Linen
 					}),
 				},
 			}),
@@ -605,13 +570,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/5 Viridium
-						providers = {
-							{ "i", 153704 },	-- Viridium
-							{ "o", 322616 },	-- Precious Geode
-							{ "o", 322617 },	-- Precious Geode
-							{ "o", 322604 },	-- Precious Geode
-							{ "o", 282647 },	-- Jani's Stash
-						},
+						provider = { "i", 153704 },	-- Viridium
 					}),
 				},
 			}),

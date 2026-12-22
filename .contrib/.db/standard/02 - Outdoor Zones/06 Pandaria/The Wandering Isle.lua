@@ -967,9 +967,6 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Loot and Equip a Trainee's Crossbow
 						providers = {
 							{ "i", 73211 },	-- Trainee's Crossbow
-							{ "o", 210005 },	-- Weapon Rack
-							{ "o", 195519 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210016 },	-- Weapon Rack
 						},
 					}),
@@ -987,20 +984,14 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Loot and Equip a Trainee's Axe
 						providers = {
 							{ "i", 76391 },	-- Trainee's Axe
-							{ "o", 195519 },	-- Weapon Rack
-							{ "o", 210005 },	-- Weapon Rack
 							{ "o", 210020 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210019 },	-- Weapon Rack
 						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Shield
 						providers = {
 							{ "i", 73213 },	-- Trainee's Shield
-							{ "o", 195519 },	-- Weapon Rack
-							{ "o", 210005 },	-- Weapon Rack
 							{ "o", 210020 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210019 },	-- Weapon Rack
 						},
 					}),
@@ -1008,9 +999,7 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Loot and Equip a Trainee's Sword
 						providers = {
 							{ "i", 73210 },	-- Trainee's Sword
-							{ "o", 210005 },	-- Weapon Rack
 							{ "o", 210020 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 						},
 					}),
 					-- #endif
@@ -1032,16 +1021,12 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Loot and Equip a Trainee's Spellblade
 						providers = {
 							{ "i", 76390 },	-- Trainee's Spellblade
-							{ "o", 210005 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210015 },	-- Weapon Rack
 						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Hand Fan
 						providers = {
 							{ "i", 76392 },	-- Trainee's Hand Fan
-							{ "o", 210005 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210015 },	-- Weapon Rack
 						},
 					}),
@@ -1058,16 +1043,12 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Loot and Equip a Trainee's Mace
 						providers = {
 							{ "i", 73207 },	-- Trainee's Mace
-							{ "o", 210005 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210017 },	-- Weapon Rack
 						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Book of Prayers
 						providers = {
 							{ "i", 76393 },	-- Trainee's Book of Prayers
-							{ "o", 210005 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210017 },	-- Weapon Rack
 						},
 					}),
@@ -1102,16 +1083,12 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Loot and Equip a Trainee's Dagger
 						providers = {
 							{ "i", 73208 },	-- Trainee's Dagger
-							{ "o", 210005 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210018 },	-- Weapon Rack
 						},
 					}),
 					objective(2, {	-- Loot and Equip a Second Trainee's Dagger
 						providers = {
 							{ "i", 73212 },	-- Trainee's Dagger
-							{ "o", 210005 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210018 },	-- Weapon Rack
 						},
 					}),
@@ -1128,20 +1105,14 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Loot and Equip a Trainee's Axe
 						providers = {
 							{ "i", 76391 },	-- Trainee's Axe
-							{ "o", 195519 },	-- Weapon Rack
-							{ "o", 210005 },	-- Weapon Rack
 							{ "o", 210020 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210019 },	-- Weapon Rack
 						},
 					}),
 					objective(2, {	-- Loot and Equip a Trainee's Shield
 						providers = {
 							{ "i", 73213 },	-- Trainee's Shield
-							{ "o", 195519 },	-- Weapon Rack
-							{ "o", 210005 },	-- Weapon Rack
 							{ "o", 210020 },	-- Weapon Rack
-							{ "o", 181627 },	-- Weapon Rack
 							{ "o", 210019 },	-- Weapon Rack
 						},
 					}),

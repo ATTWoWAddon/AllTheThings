@@ -2380,7 +2380,6 @@ localize(ObjectNames, {
 	[181757] = "Tannenruhgetreide",
 	[181770] = "Verderbter Kristall",
 	[181771] = "Verderbter Kristall",
-	[181802] = "Adamantitbeschlagene Truhe",
 	[181845] = "Versiegelter Foliant",
 	[181846] = "Versiegelter Foliant",
 	[181847] = "Versiegelter Foliant",

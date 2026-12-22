@@ -28,10 +28,7 @@ root(ROOTS.ExpansionFeatures,
 									provider = { "n", 88557 },	-- Critical Strike Taladite
 								}),
 								objective(2, {	-- 0/1 Critical Strike Taladite
-									providers = {
-										{ "i", 115803 },	-- Critical Strike Taladite
-										{ "o", 241561 },	-- Jewel of the Fallen Star
-									},
+									provider = { "i", 115803 },	-- Critical Strike Taladite
 								}),
 							},
 						}),
@@ -43,10 +40,7 @@ root(ROOTS.ExpansionFeatures,
 									provider = { "n", 88558 },	-- Haste Taladite
 								}),
 								objective(2, {	-- 0/2 Haste Taladite
-									providers = {
-										{ "i", 115804 },	-- Haste Taladite
-										{ "o", 241561 },	-- Jewel of the Fallen Star
-									},
+									provider = { "i", 115804 },	-- Haste Taladite
 								}),
 							},
 						}),

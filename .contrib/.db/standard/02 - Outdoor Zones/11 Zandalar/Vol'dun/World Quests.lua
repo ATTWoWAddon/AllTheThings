@@ -1204,12 +1204,7 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Golden Beryl
-						providers = {
-							{ "i", 153700 },	-- Golden Beryl
-							{ "o", 322616 },	-- Precious Geode
-							{ "o", 322617 },	-- Precious Geode
-							{ "o", 322618 },	-- Precious Geode
-						},
+						provider = { "i", 153700 },	-- Golden Beryl
 					}),
 				},
 			}),
@@ -1218,13 +1213,7 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Kyanite
-						providers = {
-							{ "i", 153705 },	-- Kyanite
-							{ "o", 322604 },	-- Precious Geode
-							{ "o", 322615 },	-- Precious Geode
-							{ "o", 322617 },	-- Precious Geode
-							{ "o", 282647 },	-- Jani's Stash
-						},
+						provider = { "i", 153705 },	-- Kyanite
 					}),
 				},
 			}),
@@ -1243,12 +1232,7 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Rubellite
-						providers = {
-							{ "i", 153701 },	-- Rubellite
-							{ "o", 322618 },	-- Precious Geode
-							{ "o", 322619 },	-- Precious Geode
-							{ "o", 322615 },	-- Precious Geode
-						},
+						provider = { "i", 153701 },	-- Rubellite
 					}),
 				},
 			}),

@@ -1707,22 +1707,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 						},
 					}),
 					objective(5, {	-- 0/1 Fatescribe's Implement
-						providers = {
-							{ "i", 185771 },	-- Fatescribe's Implement
-							{ "o", 368989 },	-- Anima Vessel
-						},
-						coords = {
-							{ 44.0, 56.0, KORTHIA },
-							{ 44.6, 52.8, KORTHIA },
-							{ 45.7, 54.9, KORTHIA },
-							{ 46.2, 49.4, KORTHIA },
-							{ 46.9, 50.5, KORTHIA },
-							{ 47.5, 55.7, KORTHIA },
-							{ 49.0, 52.2, KORTHIA },
-							{ 49.2, 48.7, KORTHIA },
-							{ 50.3, 54.0, KORTHIA },
-							{ 53.0, 49.6, KORTHIA },
-						},
+						provider = { "i", 185771 },	-- Fatescribe's Implement
 						crs = {
 							177187,	-- Empowered Ravager
 							177201,	-- Mawsworn Warden

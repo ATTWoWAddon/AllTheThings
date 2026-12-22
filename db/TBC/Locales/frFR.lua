@@ -2400,7 +2400,6 @@ localize(ObjectNames, {
 	[181757] = "Céréales calmepins",
 	[181770] = "Cristal corrompu",
 	[181771] = "Cristal corrompu",
-	[181802] = "Coffre cerclé d'adamantite",
 	[181845] = "Tome scellé",
 	[181846] = "Tome scellé",
 	[181847] = "Tome scellé",

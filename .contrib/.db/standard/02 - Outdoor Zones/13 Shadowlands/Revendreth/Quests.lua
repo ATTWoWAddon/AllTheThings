@@ -1764,27 +1764,11 @@ maproot(SHADOWLANDS, REVENDRETH, {
 						coord = { 50.4, 64.5, REVENDRETH },
 					}),
 					objective(2, {	-- 0/3 Pristine Deathwalker Paw
-						providers = {
-							{ "i", 178996 },	-- Pristine Deathwalker Paw
-							{ "o", 364337 },	-- Hopebreaker Snare
-						},
-						coords = {
-							{ 43.4, 68.3, REVENDRETH },
-							{ 44.6, 69.8, REVENDRETH },
-							{ 50.4, 64.5, REVENDRETH },
-						},
+						provider = { "i", 178996 },	-- Pristine Deathwalker Paw
 						cr = 168855,	-- Rotting Deathwalker
 					}),
 					objective(3, {	-- 0/3 Prized Fearspinner Fangs
-						providers = {
-							{ "i", 178997 },	-- Prized Fearspinner Fangs
-							{ "o", 364337 },	-- Hopebreaker Snare
-						},
-						coords = {
-							{ 43.4, 68.3, REVENDRETH },
-							{ 44.6, 69.8, REVENDRETH },
-							{ 50.4, 64.5, REVENDRETH },
-						},
+						provider = { "i", 178997 },	-- Prized Fearspinner Fangs
 						crs = {
 							156636,	-- Lurking Fearspinner
 							168724,	-- Engorged Fearspinner
@@ -1813,7 +1797,6 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					objective(1, {	-- 0/1 Renathal's Journal Pages
 						providers = {
 							{ "i", 180834 },	-- Renathal's Journal Pages
-							{ "o", 353405 },	-- Lid
 							{ "o", 351541 },	-- Secret Treasure
 						},
 					}),

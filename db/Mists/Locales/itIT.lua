@@ -4042,7 +4042,6 @@ localize(ObjectNames, {
 	[223537] = "Scialle Cuorfiamma",
 	[223538] = "Tridente dell'Oratore del Fiume",
 	[223539] = "Artigli di Tigre di Neve Lesta",
-	[270999] = "Gabbia di Legno",
 	[294336] = "Mela Marcia",
 	[307277] = "Vecchio Fiasco",
 	[307307] = "Barile Spezzato",

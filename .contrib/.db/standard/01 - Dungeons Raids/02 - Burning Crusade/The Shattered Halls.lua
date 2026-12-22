@@ -71,10 +71,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					lvl = lvlsquish(68, 68, 10),
 					groups = {
 						objective(1, {	-- Fel Iron Bar
-							providers = {
-								{ "i", 23445 },	-- Fel Iron Bar
-								{ "o", 181802 },	-- Adamantite Bound Chest
-							},
+							provider = { "i", 23445 },	-- Fel Iron Bar
 						}),
 						objective(2, {	-- Arcane Dust
 							provider = { "i", 22445 },	-- Arcane Dust
@@ -322,10 +319,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					lvl = lvlsquish(68, 68, 10),
 					groups = {
 						objective(1, {	-- Fel Iron Bar
-							providers = {
-								{ "i", 23445 },	-- Fel Iron Bar
-								{ "o", 181802 },	-- Adamantite Bound Chest
-							},
+							provider = { "i", 23445 },	-- Fel Iron Bar
 						}),
 						objective(2, {	-- Arcane Dust
 							provider = { "i", 22445 },	-- Arcane Dust

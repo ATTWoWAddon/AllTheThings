@@ -33,7 +33,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							objective(1, {	-- 0/1 Earthbound Primordial Core
 								providers = {
 									{ "i", 200200 },	-- Earthbound Primordial Core
-									{ "o", 390748 },	-- Challenger's Cache
 									{ "o", 381660 },	-- Earthbound Primordial Core
 								},
 							}),

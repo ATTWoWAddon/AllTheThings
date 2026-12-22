@@ -764,10 +764,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 												provider = { "n", 170654 },	-- Kalisthene
 											}),
 											objective(3, {	-- 0/1 Curious Blueprint
-												providers = {
-													{ "i", 180481 },	-- Curious Blueprint
-													{ "o", 354052 },	-- Victor's Chest
-												},
+												provider = { "i", 180481 },	-- Curious Blueprint
 											}),
 										},
 									}),

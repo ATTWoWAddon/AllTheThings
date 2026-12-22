@@ -1080,19 +1080,7 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Deep Sea Satin
-						providers = {
-							{ "i", 152577 },	-- Deep Sea Satin
-							{ "o", 271667 },	-- Naga Cage
-							{ "o", 271839 },	-- Sethrak Cage
-							{ "o", 272754 },	-- Frog Container
-							{ "o", 276269 },	-- Blood Troll Cage
-						},
-						coords = {
-							{ 80.0, 32.4, NAZMIR },
-							{ 27.4, 38.6, NAZMIR },
-							{ 81.1, 55.4, NAZMIR },
-							{ 32.2, 45.1, NAZMIR },
-						},
+						provider = { "i", 152577 },	-- Deep Sea Satin
 					}),
 				},
 			}),
@@ -1128,13 +1116,7 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Kubiline
-						providers = {
-							{ "i", 153702 },	-- Kubiline
-							{ "o", 322604 },	-- Precious Geode
-							{ "o", 322615 },	-- Precious Geode
-							{ "o", 322619 },	-- Precious Geode
-							{ "o", 281898 },	-- Dazar's Forgotten Chest
-						},
+						provider = { "i", 153702 },	-- Kubiline
 					}),
 				},
 			}),
@@ -1195,10 +1177,7 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/20 Siren's Pollen
-						providers = {
-							{ "i", 152509 },	-- Siren's Pollen
-							{ "o", 289311 },	-- Explosives
-						},
+						provider = { "i", 152509 },	-- Siren's Pollen
 						coord = { 61.9, 33.7, VOLDUN },
 						crs = {
 							142935,	-- Pollen-Coated Swarmer
@@ -1211,12 +1190,7 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Solstone
-						providers = {
-							{ "i", 153703 },	-- Solstone
-							{ "o", 322616 },	-- Precious Geode
-							{ "o", 322619 },	-- Precious Geode
-							{ "o", 322618 },	-- Precious Geode
-						},
+						provider = { "i", 153703 },	-- Solstone
 					}),
 				},
 			}),

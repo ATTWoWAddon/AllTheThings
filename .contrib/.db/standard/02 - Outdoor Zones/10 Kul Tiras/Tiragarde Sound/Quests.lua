@@ -2144,15 +2144,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(2, {	-- 0/1 Cutwater Corsair Orders
-						providers = {
-							{ "i", 153681 },	-- Cutwater Corsair Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coords = {
-							{ 76.3, 83.7, TIRAGARDE_SOUND },
-							{ 76.5, 84.8, TIRAGARDE_SOUND },
-							{ 77.6, 84.7, TIRAGARDE_SOUND },
-						},
+						provider = { "i", 153681 },	-- Cutwater Corsair Orders
 						crs = {
 							129013,	-- Cutwater Knife Juggler
 							129025,	-- Cutwater Duelist

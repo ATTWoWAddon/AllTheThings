@@ -575,10 +575,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				requireSkill = HERBALISM,
 				groups = {
 					objective(1, {	-- 0/40 Dreamleaf
-						providers = {
-							{ "i", 124102 },	-- Dreamleaf
-							{ "o", 241682 },	-- Dry Harpy Nest
-						},
+						provider = { "i", 124102 },	-- Dreamleaf
 						coord = { 44.9, 75.3, VALSHARAH },
 						crs = {
 							92321,	-- Mature Deathblossom

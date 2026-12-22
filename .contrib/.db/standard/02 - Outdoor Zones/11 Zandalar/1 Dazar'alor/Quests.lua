@@ -492,14 +492,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 						cr = 120900,	-- Amani Warrior
 					}),
 					objective(2, {	-- 0/6 Sandfury Head
-						providers = {
-							{ "i", 158898 },	-- Sandfury Head
-							{ "o", 268897 },	-- Ancient Gong
-						},
-						coords = {
-							{ 46.4, 74.1, DAZARALOR },
-							{ 56.2, 87.3, DAZARALOR },
-						},
+						provider = { "i", 158898 },	-- Sandfury Head
 						crs = {
 							121017,	-- Sandfury Axe Thrower <Sandfury Tribe>
 							130230,	-- Sandfury Dunerider

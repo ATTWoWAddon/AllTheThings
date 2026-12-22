@@ -1678,17 +1678,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					cost = { { "i",	172053, 30 } },	-- 30x Tenebrous Ribs
 					groups = {
 						objective(1, {	-- 0/30 Tenebrous Ribs
-							providers = {
-								{ "i", 172053 },	-- Tenebrous Ribs
-								{ "o", 369375 },	-- Triggered Trap
-								{ "o", 373529 },	-- Tranquil Concordance
-								{ "o", 375998 },	-- Enlightened Incense Burner
-							},
-							coords = {
-								{ 36.5, 50.9, ZERETH_MORTIS },
-								{ 38.9, 48.5, ZERETH_MORTIS },
-								{ 35.6, 52.8, ZERETH_MORTIS },
-							},
+							provider = { "i", 172053 },	-- Tenebrous Ribs
 						}),
 					},
 				}),
@@ -1716,19 +1706,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					cost = { { "i",	187704, 5 } },	-- 5x Protoflesh
 					groups = {
 						objective(1, {	-- 0/5 Protoflesh
-							providers = {
-								{ "i", 187704 },	-- Protoflesh
-								{ "o", 369375 },	-- Triggered Trap
-								{ "o", 369685 },	-- Terraforming Record
-								{ "o", 370512 },	-- Ultimus Locus Arrangement
-								{ "o", 373562 },	-- Excitable Concordance
-							},
-							coords = {
-								{ 36.5, 50.9, ZERETH_MORTIS },
-								{ 61.2, 28.3, ZERETH_MORTIS },
-								{ 50.0, 32.4, ZERETH_MORTIS },
-								{ 31.7, 54.7, ZERETH_MORTIS },
-							},
+							provider = { "i", 187704 },	-- Protoflesh
 						}),
 					},
 				}),

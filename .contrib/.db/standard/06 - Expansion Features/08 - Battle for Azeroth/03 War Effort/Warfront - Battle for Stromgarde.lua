@@ -1513,10 +1513,7 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									groups = {
 										objective(1, {	-- 0/20 Deadly Solstone
-											providers = {
-												{ "i", 153710 },	-- Deadly Solstone
-												{ "o", 281388 },	-- Jani's Stash
-											},
+											provider = { "i", 153710 },	-- Deadly Solstone
 										}),
 									},
 								}),
@@ -1731,17 +1728,7 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									groups = {
 										objective(1, {	-- 0/40 Tidespray Linen
-											providers = {
-												{ "i", 152576 },	-- Tidespray Linen
-												{ "o", 205098 },	-- Ball and Chain
-												{ "o", 208002 },	-- Goblin Teleporter
-												{ "o", 281485 },	-- Stormsong Mead
-											},
-											coords = {
-												{ 37.5, 38.4, BORALUS },
-												{ 28.2, 66.6, BORALUS },
-												{ 64.9, 83.7, BORALUS },
-											},
+											provider = { "i", 152576 },	-- Tidespray Linen
 										}),
 									},
 								}),
@@ -1982,10 +1969,7 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									groups = {
 										objective(1, {	-- 0/20 Deadly Solstone
-											providers = {
-												{ "i", 153710 },	-- Deadly Solstone
-												{ "o", 281388 },	-- Jani's Stash
-											},
+											provider = { "i", 153710 },	-- Deadly Solstone
 										}),
 									},
 								}),
@@ -2207,19 +2191,7 @@ root(ROOTS.ExpansionFeatures,
 									isWeekly = true,
 									groups = {
 										objective(1, {	-- 0/40 Tidespray Linen
-											providers = {
-												{ "i", 152576 },	-- Tidespray Linen
-												{ "o", 268897 },	-- Ancient Gong
-												{ "o", 290129 },	-- War Supply Crate
-												{ "o", 293876 },	-- Idol of Gonk
-												{ "o", 293878 },	-- Greater Idol of Gonk
-											},
-											coords = {
-												{ 56.2, 87.3, DAZARALOR },
-												{ 51.3, 68.7, DAZARALOR },
-												{ 50.4, 11.3, DAZARALOR },
-												{ 50.5, 12.4, DAZARALOR },
-											},
+											provider = { "i", 152576 },	-- Tidespray Linen
 										}),
 									},
 								}),

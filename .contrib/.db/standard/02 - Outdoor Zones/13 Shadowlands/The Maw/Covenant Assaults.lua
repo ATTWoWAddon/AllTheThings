@@ -1402,15 +1402,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 								},
 							}),
 							objective(2, {	-- 0/6 Ghastly Crown
-								providers = {
-									{ "i", 185912 },	-- Ghastly Crown
-									{ "o", 354937 },	-- Pain Conduit
-								},
-								coords = {
-									{ 24.7, 17.3, THE_MAW },
-									{ 26.9, 14.8, THE_MAW },
-									{ 31.1, 15.2, THE_MAW },
-								},
+								provider = { "i", 185912 },	-- Ghastly Crown
 								crs = {
 									168233,	-- Ghastly Willbreaker
 									178143,	-- Flameforge Master

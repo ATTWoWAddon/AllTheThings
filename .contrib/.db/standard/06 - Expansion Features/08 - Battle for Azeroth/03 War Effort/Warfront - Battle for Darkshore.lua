@@ -1552,10 +1552,7 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 67.6, 24.1, BORALUS },
 									groups = {
 										objective(1, {	-- 0/20 Masterful Kubiline
-											providers = {
-												{ "i", 153713 },	-- Masterful Kubiline
-												{ "o", 281388 },	-- Jani's Stash
-											},
+											provider = { "i", 153713 },	-- Masterful Kubiline
 										}),
 									},
 								}),
@@ -1622,12 +1619,7 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 67.6, 24.1, BORALUS },
 									groups = {
 										objective(1, {	-- 0/20 Scarlet Diamond
-											providers = {
-												{ "i", 154121 },	-- Scarlet Diamond
-												{ "o", 322618 },	-- Precious Geode
-												{ "o", 322615 },	-- Precious Geode
-												{ "o", 322619 },	-- Precious Geode
-											},
+											provider = { "i", 154121 },	-- Scarlet Diamond
 										}),
 									},
 								}),
@@ -1959,15 +1951,7 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 52.5, 93.3, DAZARALOR },
 									groups = {
 										objective(1, {	-- 0/30 Deep Sea Satin
-											providers = {
-												{ "i", 152577 },	-- Deep Sea Satin
-												{ "o", 268897 },	-- Ancient Gong
-												{ "o", 293878 },	-- Greater Idol of Gonk
-											},
-											coords = {
-												{ 56.2, 87.3, DAZARALOR },
-												{ 50.5, 12.4, DAZARALOR },
-											},
+											provider = { "i", 152577 },	-- Deep Sea Satin
 										}),
 									},
 								}),
@@ -2007,10 +1991,7 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.9, 93.1, DAZARALOR },
 									groups = {
 										objective(1, {	-- 0/20 Masterful Kubiline
-											providers = {
-												{ "i", 153713 },	-- Masterful Kubiline
-												{ "o", 281388 },	-- Jani's Stash
-											},
+											provider = { "i", 153713 },	-- Masterful Kubiline
 										}),
 									},
 								}),
@@ -2077,12 +2058,7 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 51.9, 93.1, DAZARALOR },
 									groups = {
 										objective(1, {	-- 0/20 Scarlet Diamond
-											providers = {
-												{ "i", 154121 },	-- Scarlet Diamond
-												{ "o", 322618 },	-- Precious Geode
-												{ "o", 322615 },	-- Precious Geode
-												{ "o", 322619 },	-- Precious Geode
-											},
+											provider = { "i", 154121 },	-- Scarlet Diamond
 										}),
 									},
 								}),
@@ -2148,10 +2124,7 @@ root(ROOTS.ExpansionFeatures,
 									coord = { 53.8, 94.4, DAZARALOR },
 									groups = {
 										objective(1, {	-- 0/30 Stringy Loins
-											providers = {
-												{ "i", 154897 },	-- Stringy Loins
-												{ "o", 290129 },	-- War Supply Crate
-											},
+											provider = { "i", 154897 },	-- Stringy Loins
 											coord = { 51.3, 68.7, DAZARALOR },
 											crs = {
 												130575,	-- Wandering Axebeak

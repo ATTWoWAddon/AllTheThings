@@ -347,15 +347,7 @@ maproot(KUL_TIRAS, BORALUS, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/10 Deep Sea Satin
-						providers = {
-							{ "i", 152577 },	-- Deep Sea Satin
-							{ "o", 205098 },	-- Ball and Chain
-							{ "o", 208002 },	-- Goblin Teleporter
-						},
-						coords = {
-							{ 37.5, 38.4, BORALUS },
-							{ 28.2, 66.6, BORALUS },
-						},
+						provider = { "i", 152577 },	-- Deep Sea Satin
 					}),
 				},
 			}),
@@ -468,10 +460,7 @@ maproot(KUL_TIRAS, BORALUS, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/20 Siren's Pollen
-						providers = {
-							{ "i", 152509 },	-- Siren's Pollen
-							{ "o", 289311 },	-- Explosives
-						},
+						provider = { "i", 152509 },	-- Siren's Pollen
 						crs = {
 							142935,	-- Pollen-Coated Swarmer
 							143510,	-- Pollen-Coated Drone
@@ -542,17 +531,7 @@ maproot(KUL_TIRAS, BORALUS, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/20 Tidespray Linen
-						providers = {
-							{ "i", 152576 },	-- Tidespray Linen
-							{ "o", 205098 },	-- Ball and Chain
-							{ "o", 208002 },	-- Goblin Teleporter
-							{ "o", 281485 },	-- Stormsong Mead
-						},
-						coords = {
-							{ 37.5, 38.4, BORALUS },
-							{ 28.2, 66.6, BORALUS },
-							{ 64.9, 83.7, BORALUS },
-						},
+						provider = { "i", 152576 },	-- Tidespray Linen
 					}),
 				},
 			}),
@@ -718,13 +697,7 @@ maproot(KUL_TIRAS, BORALUS, {
 				lvl = 120,
 				groups = {
 					objective(1, {	-- 0/5 Kubiline
-						providers = {
-							{ "i", 153702 },	-- Kubiline
-							{ "o", 322604 },	-- Precious Geode
-							{ "o", 322615 },	-- Precious Geode
-							{ "o", 322619 },	-- Precious Geode
-							{ "o", 281898 },	-- Dazar's Forgotten Chest
-						},
+						provider = { "i", 153702 },	-- Kubiline
 					}),
 				},
 			}),

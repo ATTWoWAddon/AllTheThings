@@ -9024,7 +9024,7 @@ s(140879,30533,{b=1,f=7,loc=46,lvl=70,q=4})}})}})}}),
 inst(259,{attunement={{"i",28395}},coords=19440476605198,lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",lvl=65,mapID=246,savedInstanceID=540,zoneTextAreaID=3714,g={
 h(-45,{
 q(10763,{coords=19440511006030,lvl=68,qg=21209,r=2,rwp=40003,sourceQuest=10762,g={
-qo(1,{providers={{"i",23445},{"o",181802}}}),
+qo(1,{providers={{"i",23445}}}),
 qo(2,{providers={{"i",22445}}}),
 qo(3,{providers={{"i",22574}}})}}),
 q(10754,{cr=22037,lvl=68,maps={1948},qs=31239,r=2,rwp=40003}),
@@ -9059,7 +9059,7 @@ qo(1,{providers={{"n",16700}}}),
 qo(2,{providers={{"n",17465}}}),
 qo(3,{providers={{"n",17671}}})}}),
 q(10757,{coords=19440531003820,lvl=68,qg=16583,r=1,rwp=40003,sourceQuest=10756,g={
-qo(1,{providers={{"i",23445},{"o",181802}}}),
+qo(1,{providers={{"i",23445}}}),
 qo(2,{providers={{"i",22445}}}),
 qo(3,{providers={{"i",22574}}})}}),
 q(10670,{coords=19520774003860,lvl=67,qg=21465,sourceQuests={10665,10666},g={

@@ -198,9 +198,6 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							objective(2, {	-- 0/1 Aelric's Corrupted Tinderbox
 								providers = {
 									{ "i", 220212 },	-- Aelric's Corrupted Tinderbox
-									{ "o", 441225 },	-- Deepwalker Crate
-									{ "o", 441181 },	-- Research Cache
-									{ "o", 441189 },	-- Stolen Items
 									{ "o", 441190 },	-- Aelric's Corrupted Tinderbox
 								},
 							}),

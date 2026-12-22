@@ -609,11 +609,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						repeatable = true,	-- Aiding Our Allies
 						groups = {
 							objective(1, {	-- 0/5 Big Gamy Ribs
-								providers = {
-									{ "i", 124119 },	-- Big Gamy Ribs
-									{ "o", 268734 },	-- Crystallized Fel
-								},
-								coord = { 31.6, 29.9, HIGHMOUNTAIN },
+								provider = { "i", 124119 },	-- Big Gamy Ribs
 							}),
 						},
 					}),

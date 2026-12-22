@@ -1077,10 +1077,7 @@ maproot(PANDARIA, TOWNLONG_STEPPES, {
 						coord = { 66.4, 49.2, TOWNLONG_STEPPES },
 					}),
 					objective(3, {	-- 0/1 Stone Key
-						providers = {
-							{ "i", 81178 },	-- Stone Key
-							{ "o", 270999 },	-- Wooden Cage
-						},
+						provider = { "i", 81178 },	-- Stone Key
 						crs = {
 							60692,	-- Osul Marauder
 							60725,	-- Urang <Osul Champion>

@@ -2273,13 +2273,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Kyanite
-						providers = {
-							{ "i", 153705 },	-- Kyanite
-							{ "o", 322604 },	-- Precious Geode
-							{ "o", 322615 },	-- Precious Geode
-							{ "o", 322617 },	-- Precious Geode
-							{ "o", 282647 },	-- Jani's Stash
-						},
+						provider = { "i", 153705 },	-- Kyanite
 					}),
 				},
 			}),
@@ -2327,12 +2321,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Solstone
-						providers = {
-							{ "i", 153703 },	-- Solstone
-							{ "o", 322616 },	-- Precious Geode
-							{ "o", 322619 },	-- Precious Geode
-							{ "o", 322618 },	-- Precious Geode
-						},
+						provider = { "i", 153703 },	-- Solstone
 					}),
 				},
 			}),
@@ -2361,19 +2350,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/20 Tidespray Linen
-						providers = {
-							{ "i", 152576 },	-- Tidespray Linen
-							{ "o", 205098 },	-- Ball and Chain
-							{ "o", 271667 },	-- Naga Cage
-							{ "o", 280978 },	-- Water Bucket
-							{ "o", 281879 },	-- Live Explosive Trap
-						},
-						coords = {
-							{ 44.8, 57.5, STORMSONG_VALLEY },
-							{ 65.1, 62.2, STORMSONG_VALLEY },
-							{ 56.0, 63.0, STORMSONG_VALLEY },
-							{ 30.7, 51.3, STORMSONG_VALLEY },
-						},
+						provider = { "i", 152576 },	-- Tidespray Linen
 					}),
 				},
 			}),
@@ -2381,13 +2358,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Viridium
-						providers = {
-							{ "i", 153704 },	-- Viridium
-							{ "o", 322616 },	-- Precious Geode
-							{ "o", 322617 },	-- Precious Geode
-							{ "o", 322604 },	-- Precious Geode
-							{ "o", 282647 },	-- Jani's Stash
-						},
+						provider = { "i", 153704 },	-- Viridium
 					}),
 				},
 			}),

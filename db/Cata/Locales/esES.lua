@@ -2559,7 +2559,6 @@ localize(ObjectNames, {
 	[181757] = "Grano Semprepino",
 	[181770] = "Cristal corrupto",
 	[181771] = "Cristal corrupto",
-	[181802] = "Cofre reforzado con adamantita",
 	[181845] = "Escritos sellados",
 	[181846] = "Escritos sellados",
 	[181847] = "Escritos sellados",

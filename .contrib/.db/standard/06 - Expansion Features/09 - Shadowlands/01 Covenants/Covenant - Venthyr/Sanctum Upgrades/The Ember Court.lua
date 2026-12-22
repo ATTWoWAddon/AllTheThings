@@ -1137,15 +1137,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											provider = { "i", 172052 },	-- Aethereal Meat
 										}),
 										objective(3, {	-- 0/20 Phantasmal Haunch
-											providers = {
-												{ "i", 172055 },	-- Phantasmal Haunch
-												{ "o", 344588 },	-- Stewart's Stewpendous Stew
-												{ "o", 353868 },	-- Hidden Hoard
-												{ "o", 353869 },	-- Hidden Hoard
-												{ "o", 353870 },	-- Hidden Hoard
-											},
+											provider = { "i", 172055 },	-- Phantasmal Haunch
 											coords = {
-												{ 41.4, 49.1, BASTION },
 												{ 58.8, 13.0, BASTION },
 												{ 47.4, 16.6, BASTION },
 												{ 48.0, 44.6, BASTION },
@@ -1400,12 +1393,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									minReputation = { FACTION_THE_EMBER_COURT, FRIENDLY },
 									groups = {
 										objective(1, {	-- 0/20 Death Blossom
-											providers = {
-												{ "i", 169701 },	-- Death Blossom
-												{ "o", 345458 },	-- Prize Bag
-												{ "o", 345459 },	-- Bladesworn Supply Cache
-												{ "o", 354052 },	-- Victor's Chest
-											},
+											provider = { "i", 169701 },	-- Death Blossom
 											coords = {
 												{ 52.2, 48.9, MALDRAXXUS },
 												{ 33.2, 81.0, MALDRAXXUS },
@@ -1415,7 +1403,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										objective(2, {	-- 0/50 Candle Wax Chunk
 											providers = {
 												{ "i", 181473 },	-- Candle Wax Chunk
-												{ "o", 357526 },	-- Empty Water Bucket
 												{ "o", 355945 },	-- Candle Drip
 												{ "o", 355943 },	-- Large Candle Stub
 												{ "o", 355944 },	-- Small Candle Stub

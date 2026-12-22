@@ -10092,7 +10092,7 @@ qo(1,{cr=16809,providers={{"i",72597}}})}}),
 q(29689,{awp=40300,coords=19440566006660,lvl=66,qg=16819,r=2}),
 q(29688,{awp=40300,coords=19440550003630,lvl=66,qg=16575,r=1}),
 q(10763,{coords=19440511006030,lvl=68,qg=21209,r=2,rwp=40003,sourceQuest=10762,u=2,g={
-qo(1,{providers={{"i",23445},{"o",181802}},u=2}),
+qo(1,{providers={{"i",23445}},u=2}),
 qo(2,{providers={{"i",22445}},u=2}),
 qo(3,{providers={{"i",22574}},u=2})}}),
 q(10754,{cr=22037,lvl=68,maps={1948},qs=31239,r=2,rwp=40003,u=2}),
@@ -10145,7 +10145,7 @@ qo(1,{providers={{"n",16700}},u=2}),
 qo(2,{providers={{"n",17465}},u=2}),
 qo(3,{providers={{"n",17671}},u=2})}}),
 q(10757,{coords=19440531003820,lvl=68,qg=16583,r=1,rwp=40003,sourceQuest=10756,u=2,g={
-qo(1,{providers={{"i",23445},{"o",181802}},u=2}),
+qo(1,{providers={{"i",23445}},u=2}),
 qo(2,{providers={{"i",22445}},u=2}),
 qo(3,{providers={{"i",22574}},u=2})}}),
 q(10670,{coords=19520774003860,lvl=67,qg=21465,sourceQuests={10665,10666},g={

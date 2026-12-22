@@ -359,15 +359,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Bilge Rat Orders
-						providers = {
-							{ "i", 153680 },	-- Bilge Rat Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coords = {
-							{ 76.3, 83.7, TIRAGARDE_SOUND },
-							{ 76.5, 84.8, TIRAGARDE_SOUND },
-							{ 77.6, 84.7, TIRAGARDE_SOUND },
-						},
+						provider = { "i", 153680 },	-- Bilge Rat Orders
 						crs = {
 							128991,	-- Vulpera Padfoot <The Bilge Rats>
 							128994,	-- Bristleback Horker <The Bilge Rats>
@@ -380,15 +372,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(2, {	-- 0/1 Cutwater Corsair Orders
-						providers = {
-							{ "i", 153681 },	-- Cutwater Corsair Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coords = {
-							{ 76.3, 83.7, TIRAGARDE_SOUND },
-							{ 76.5, 84.8, TIRAGARDE_SOUND },
-							{ 77.6, 84.7, TIRAGARDE_SOUND },
-						},
+						provider = { "i", 153681 },	-- Cutwater Corsair Orders
 						crs = {
 							129013,	-- Cutwater Knife Juggler
 							129025,	-- Cutwater Duelist
@@ -412,15 +396,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Bilge Rat Orders
-						providers = {
-							{ "i", 153680 },	-- Bilge Rat Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coords = {
-							{ 76.3, 83.7, TIRAGARDE_SOUND },
-							{ 76.5, 84.8, TIRAGARDE_SOUND },
-							{ 77.6, 84.7, TIRAGARDE_SOUND },
-						},
+						provider = { "i", 153680 },	-- Bilge Rat Orders
 						crs = {
 							128991,	-- Vulpera Padfoot <The Bilge Rats>
 							128994,	-- Bristleback Horker <The Bilge Rats>
@@ -433,15 +409,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(2, {	-- 0/1 Cutwater Corsair Orders
-						providers = {
-							{ "i", 153681 },	-- Cutwater Corsair Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coords = {
-							{ 76.3, 83.7, TIRAGARDE_SOUND },
-							{ 76.5, 84.8, TIRAGARDE_SOUND },
-							{ 77.6, 84.7, TIRAGARDE_SOUND },
-						},
+						provider = { "i", 153681 },	-- Cutwater Corsair Orders
 						crs = {
 							129013,	-- Cutwater Knife Juggler
 							129025,	-- Cutwater Duelist
@@ -466,15 +434,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/10 Deep Sea Satin
-						providers = {
-							{ "i", 152577 },	-- Deep Sea Satin
-							{ "o", 205098 },	-- Ball and Chain
-							{ "o", 208002 },	-- Goblin Teleporter
-						},
-						coords = {
-							{ 37.5, 38.4, BORALUS },
-							{ 28.2, 66.6, BORALUS },
-						},
+						provider = { "i", 152577 },	-- Deep Sea Satin
 					}),
 				},
 			}),
