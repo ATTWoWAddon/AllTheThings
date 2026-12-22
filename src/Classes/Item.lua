@@ -325,7 +325,13 @@ cache.DefaultFunctions.icon = CacheInfo
 local function default_specs(t)
 	return app.GetFixedItemSpecInfo(t.itemID);
 end
-local function default_costCollectibles(t)
+-- The modItemIDs which aren't a Cost for anything, which is nearly every Item. They are kept in one flat table, since an
+-- entry in the cache of Items is a table of its own (and most of these Items never need one for anything else).
+-- Remembered until the next reload, the same as the results in the cache
+local NoCosts = {}
+app.Memory.AddRoot("Items which aren't a Cost", NoCosts, "class caches")
+-- Returns the Things which Item 't' is a Cost for, or nil when there are none
+local function FindCostCollectibles(t)
 	local results, id;
 	local modItemID = t.modItemID;
 	local itemID = t.itemID
@@ -373,10 +379,9 @@ local function default_costCollectibles(t)
 	end
 	if results and #results > 0 then
 		-- not sure we need to copy these into another table
-		-- app.PrintDebug("default_costCollectibles",id,#results,app:SearchLink(t))
+		-- app.PrintDebug("FindCostCollectibles",id,#results,app:SearchLink(t))
 		return results;
 	end
-	return app.EmptyTable;
 end
 local itemFields = {
 	_cache = function(t)
@@ -431,7 +436,20 @@ local itemFields = {
 	end,
 	indicatorIcon = app.GetQuestIndicator,
 	costCollectibles = function(t)
-		return cache.GetCachedField(t, "costCollectibles", default_costCollectibles);
+		local id = t.modItemID;
+		if not id then return; end
+		if NoCosts[id] then return app.EmptyTable; end
+		-- (not through 'GetCachedField', which gives the Item its table in the cache before there is anything to put in it)
+		local cached = cache[id];
+		local results = cached and cached.costCollectibles;
+		if results then return results; end
+		results = FindCostCollectibles(t);
+		if results then
+			cache.SetCachedField(t, "costCollectibles", results);
+			return results;
+		end
+		NoCosts[id] = true;
+		return app.EmptyTable;
 	end,
 	collectibleAsCost = app.CollectibleAsCost,
 	costsCount = function(t)
