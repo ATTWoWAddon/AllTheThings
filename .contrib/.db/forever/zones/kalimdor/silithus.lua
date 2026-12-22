@@ -1987,12 +1987,16 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			n(14472, {	-- Gretheer
-				isBounty = true,
 				coords = {
 					{ 28.8, 42.2, MAP.SILITHUS },
 					{ 39.8, 55.2, MAP.SILITHUS },
 					{ 48.8, 62.6, MAP.SILITHUS },
 					{ 61.8, 64.4, MAP.SILITHUS },
+				},
+				groups = {
+					i(286612, {	-- Sand-Covered Silk Sash
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14477, {	-- Grubthor
@@ -2028,12 +2032,16 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				},
 			}),
 			n(14476, {	-- Krellack
-				isBounty = true,
 				coords = {
 					{ 59.8, 19.6, MAP.SILITHUS },
 					{ 65.8, 30.0, MAP.SILITHUS },
 					{ 62.8, 42.4, MAP.SILITHUS },
 					{ 69.6, 41.0, MAP.SILITHUS },
+				},
+				groups = {
+					i(286609, {	-- Krellack's Carapace
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14473, {	-- Lapress

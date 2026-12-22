@@ -1507,13 +1507,17 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				},
 			}),
 			n(5345, {	-- Diamond Head
-				isBounty = true,
 				coords = {
 					{ 21.6, 50.0, MAP.FERALAS },
 					{ 21.6, 55.2, MAP.FERALAS },
 					{ 22.4, 58.0, MAP.FERALAS },
 					{ 35.0, 58.0, MAP.FERALAS },
 					{ 36.0, 54.4, MAP.FERALAS },
+				},
+				groups = {
+					i(284848, {	-- Diamond Studded Belt
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(5354, {	-- Gnarl Leafbrother

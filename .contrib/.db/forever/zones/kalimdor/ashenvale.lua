@@ -1372,11 +1372,15 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				},
 			}),
 			n(12037, {	-- Ursol'lok
-				isBounty = true,
 				coords = {
 					{ 83.0, 49.0, MAP.ASHENVALE },
 					{ 83.4, 60.4, MAP.ASHENVALE },
 					{ 88.6, 68.4, MAP.ASHENVALE },
+				},
+				groups = {
+					i(284573, {	-- Ursol'lok's Paws
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),
