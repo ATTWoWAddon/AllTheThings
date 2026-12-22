@@ -56,6 +56,9 @@ end
 
 -- Search Results Lib
 local searchCache, working = {}, nil;
+-- (for '/att memory': each result is a copy of part of the list, kept until the cache is wiped below, and nothing
+-- but this file holds the cache, so the report could not see what tooltips and searches add up to while playing)
+app.Memory.AddRoot("search results", searchCache)
 app.GetCachedData = function(cacheKey, method, ...)
 	if IsRetrieving(cacheKey) then return; end
 	local cache = searchCache[cacheKey];
