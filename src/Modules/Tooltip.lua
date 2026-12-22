@@ -1340,6 +1340,7 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 			end
 		end
 		AttachTypicalSearchResults(self, "npcID", npc_id)
+		app.AddTargetQuestItemToTooltip(self, guid)
 	end
 	return true;
 end

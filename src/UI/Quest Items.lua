@@ -9,12 +9,15 @@
 -- motion off instead was tried first, and clicks didn't work in Forever.) The row can still get an OnLeave from the button appearing
 -- on top of it, so that one is held back until the mouse has really left (see app.IsQuestItemButtonOver).
 -- The game doesn't allow to show, move or change it in combat, so it's hidden when combat starts and rows work as usual.
+--
+-- The keybinding "Use Quest Item on Target" (Bindings.xml) presses a second secure button, which uses the item of an
+-- unfinished Objective of the targeted NPC. In combat it keeps the item for the target which combat started with.
 local _, app = ...;
 
 -- Global locals
-local ipairs, CreateFrame, InCombatLockdown, IsModifierKeyDown, UIParent
-	= ipairs, CreateFrame, InCombatLockdown, IsModifierKeyDown, UIParent;
-local GetItemCount, GetItemSpell = app.WOWAPI.GetItemCount, app.WOWAPI.GetItemSpell;
+local ipairs, tonumber, CreateFrame, InCombatLockdown, IsModifierKeyDown, UIParent, UnitGUID
+	= ipairs, tonumber, CreateFrame, InCombatLockdown, IsModifierKeyDown, UIParent, UnitGUID;
+local GetItemCount, GetItemSpell, issecretvalue = app.WOWAPI.GetItemCount, app.WOWAPI.GetItemSpell, app.WOWAPI.issecretvalue;
 local C_QuestLog_IsOnQuest = C_QuestLog.IsOnQuest;
 
 -- Whether the item is in the bags and does something when it's used
@@ -145,5 +148,63 @@ events:RegisterEvent("PLAYER_REGEN_DISABLED");
 events:RegisterEvent("PLAYER_REGEN_ENABLED");
 events:SetScript("OnEvent", function(self, event)
 	InCombat = event == "PLAYER_REGEN_DISABLED";
-	if InCombat then HideButton(); end
+	if InCombat then
+		HideButton();
+		app.UpdateTargetQuestItem();
+	end
 end);
+
+-- The button of the keybinding. It's never shown, and has to exist before its key is pressed for the first time.
+local TARGET_BUTTON = "AllTheThingsTargetQuestItemButton";
+local TARGET_BINDING = "CLICK " .. TARGET_BUTTON .. ":LeftButton";
+_G["BINDING_NAME_" .. TARGET_BINDING] = rawget(app.L, "KEYBIND_TARGET_QUEST_ITEM") or "Use Quest Item on Target";
+
+-- Returns the itemID to use on the unit, or nil without any: the one of the first unfinished Objective which lists the
+-- NPC (as a provider or a creature) and has an item to use. The game can keep secret which NPC a unit is.
+local function GetQuestItemForUnit(unit)
+	local guid = UnitGUID(unit);
+	if not guid or issecretvalue(guid) then return; end
+	local unitType, _, _, _, _, npcID = ("-"):split(guid);
+	npcID = (unitType == "Creature" or unitType == "Vehicle") and tonumber(npcID);
+	if not npcID then return; end
+	local things, lone = app.GetRawFieldThings("creatureID", npcID);
+	if lone then return GetUsableQuestItem(lone); end
+	if things then
+		for _,thing in ipairs(things) do
+			local itemID = GetUsableQuestItem(thing);
+			if itemID then return itemID; end
+		end
+	end
+end
+
+local TargetButton = CreateFrame("Button", TARGET_BUTTON, UIParent, "SecureActionButtonTemplate");
+TargetButton:Hide();
+-- Used once per key press, when the key is released (see CreateButton)
+TargetButton:RegisterForClicks("AnyUp", "AnyDown");
+TargetButton:SetAttribute("useOnKeyDown", false);
+-- Without a number these also count for a key with Shift, Ctrl or Alt
+TargetButton:SetAttribute("type", "item");
+-- Puts the item for the target on the button. Without one the key does nothing.
+app.UpdateTargetQuestItem = function()
+	if InCombatLockdown() then return; end
+	local itemID = GetQuestItemForUnit("target");
+	if TargetButton.itemID ~= itemID then
+		TargetButton.itemID = itemID;
+		TargetButton:SetAttribute("item", itemID and ("item:" .. itemID) or nil);
+	end
+end
+-- Runs before the item is used. Outside of combat that's all it takes, so nothing is done each time the target changes.
+TargetButton:SetScript("PreClick", app.UpdateTargetQuestItem);
+
+-- Adds which item the key uses to the tooltip of the target. Not in combat, where the button can hold another item.
+app.AddTargetQuestItemToTooltip = function(tooltip, guid)
+	if InCombatLockdown() then return; end
+	local key = GetBindingKey(TARGET_BINDING);
+	if not key then return; end
+	local targetGUID = UnitGUID("target");
+	if not targetGUID or issecretvalue(targetGUID) or targetGUID ~= guid then return; end
+	local itemID = GetQuestItemForUnit("target");
+	if not itemID then return; end
+	tooltip:AddLine((rawget(app.L, "TARGET_QUEST_ITEM_TOOLTIP") or "Press %s to use %s"):format(
+		GetBindingText(key), select(2, app.WOWAPI.GetItemInfo(itemID)) or ("item:" .. itemID)));
+end

@@ -14,6 +14,8 @@
   <Binding name="ALLTHETHINGS_TARGETMINILIST" category="BINDING_HEADER_ALLTHETHINGS">
     AllTheThings.Keybindings.MiniListForTarget();
   </Binding>
+  <Binding name="CLICK AllTheThingsTargetQuestItemButton:LeftButton" category="BINDING_HEADER_ALLTHETHINGS">
+  </Binding>
   <Binding name="ALLTHETHINGS_REFRESHCOLLECTIONS" category="BINDING_HEADER_ALLTHETHINGS">
     AllTheThings.RefreshCollections();
   </Binding>

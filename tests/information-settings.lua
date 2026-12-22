@@ -433,6 +433,8 @@ local function verifyModifiers(fixture)
 		GetPlayerInfoByGUID=function() end,
 	}, {__index=fixture.env})
 	fixture.app.PlayerProgressCacheByGUID = {["Player-fixture"]={3,10,"Fixture Player"}}
+	-- (the keybinding for quest items has its own test: quest-items.lua)
+	fixture.app.AddTargetQuestItemToTooltip = function() end
 	local preamble = [[local app = ...; local L = app.L; local PLAYER_TOOLTIPS = {};
 local timeFormatter = {Format=function() return "Fixture age" end};
 local AttachTypicalSearchResults = function() end;

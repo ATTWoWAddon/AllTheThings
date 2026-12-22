@@ -12,7 +12,8 @@ L.ABBREVIATIONS[L.UNSORTED .. " %> " .. L.UNSORTED] = "|T" .. app.asset("WindowI
 
 -- Binding Localizations
 -- Each group of keybindings is a section of its own, since the game's keybinding list doesn't show headers inside a section.
--- The names of the Window keybindings and of windows which a game version doesn't have are set in Features - Keybindings.lua.
+-- The names of the Window keybindings and of windows which a game version doesn't have are set in Features - Keybindings.lua,
+-- the one which uses a quest item on the target in Quest Items.lua.
 BINDING_HEADER_ALLTHETHINGS = L.TITLE
 BINDING_NAME_ALLTHETHINGS_OPENSETTINGS = L.KEYBIND_OPEN_SETTINGS
 BINDING_NAME_ALLTHETHINGS_TOGGLEMAINLIST = L.TOGGLE_MAINLIST
