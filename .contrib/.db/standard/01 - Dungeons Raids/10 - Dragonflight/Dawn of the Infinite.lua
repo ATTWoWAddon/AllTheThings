@@ -16,7 +16,7 @@ local DIVERGENT = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "歧路",
-		tw = "Divergent",	-- TODO: verify it.
+		tw = "分歧",
 	},
 	description = {
 		en = "Low Drop Chance",

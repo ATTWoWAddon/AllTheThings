@@ -596,7 +596,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 							-- TODO: pt = "",
 							-- TODO: ru = "",
 							cn = "痹体恐惧氛围",
-							tw = "Aura of Paralyzing Dread",	-- TODO: verify it.
+							tw = "麻痺恐懼光環",
 						},
 						description = {
 							en = "You need to be debuffed from the Nightmare Amalgam to proc this quest. (do not engage it, just run away)",

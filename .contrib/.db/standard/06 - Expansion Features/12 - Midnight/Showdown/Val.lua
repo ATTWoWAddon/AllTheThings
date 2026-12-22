@@ -42,7 +42,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							--pt = "Portal Bridges",
 							--ru = "Portal Bridges",
 							cn = "传送门桥梁",
-							tw = "Portal Bridges",	-- TODO: verify it.
+							tw = "傳送門橋接器",
 						},
 						description = {
 							en = "Portal Bridges are teleporters used to instantly move around Val.",

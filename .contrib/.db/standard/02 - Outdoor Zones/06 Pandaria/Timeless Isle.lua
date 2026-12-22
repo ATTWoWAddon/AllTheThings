@@ -1756,7 +1756,7 @@ maproot(PANDARIA, {
 						pt = "Baú de Kukuru",
 						ru = "клада Кукуру",
 						cn = "库库鲁的宝箱",
-						tw = "Kukuru's Cache",	-- TODO: verify it.
+						tw = "庫庫魯的貯物箱",
 					},
 					description = {
 						en = "Buy a Kukuru's Cache Key to open this. Has a very small chance of containing a Burden of Eternity and more frequently, the Bonkers pet.",
