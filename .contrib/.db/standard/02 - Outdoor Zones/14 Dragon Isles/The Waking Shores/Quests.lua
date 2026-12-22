@@ -2086,7 +2086,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				sourceQuests = { 66114 },	-- For the Benefit of the Queen
 				provider = { "n", 193955 },	-- Lillistrasza
 				coord = { 59.9, 70.4, THE_WAKING_SHORES },
-				qi = 198857,	-- Lucky Duck (TOY!) (QI!)
 				groups = {
 					objective(1, {	-- 0/5 Soft Ruby Feather
 						providers = {
@@ -2129,6 +2128,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						provider = { "n", 193991 },	-- Lyrastrasz
 						coord = { 60.0, 72.6, THE_WAKING_SHORES },
 					}),
+					i(198857),	-- Lucky Duck (TOY!)
 				},
 			}),
 			q(66101, {	-- From Such Great Heights
