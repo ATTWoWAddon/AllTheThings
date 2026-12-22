@@ -1353,9 +1353,13 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				},
 			}),
 			n(10639, {	-- Rorgish Jowl
-				isBounty = true,
 				coords = {
 					{ 36.6, 35.4, MAP.ASHENVALE },
+				},
+				groups = {
+					i(284700, {	-- Den Guardian's Crusher
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(3792, {	-- Terrowulf Packlord
