@@ -1,6 +1,6 @@
-"""Builds the ReagentsDB of WoW Forever and the Classic flavours from the clients' data tables.
+"""Builds the ReagentsDB of WoW Forever, the Classic flavours and Retail from the clients' data tables.
 
-Usage: python ReagentsDB.py [flavour ...]    (e.g. "python ReagentsDB.py Forever TBC", every flavour by default)
+Usage: python ReagentsDB.py [flavour ...]    (e.g. "python ReagentsDB.py Forever Retail", every flavour by default)
 
 Reads SpellReagents and SpellEffect from wago.tools, for the build of the SpellEffect file in the flavour's .wago folder.
 Only the recipes which are sourced in the compiled DB (db/<flavour>) are written, so parse the flavour first, and run
@@ -11,8 +11,14 @@ Recipes which don't craft an item (enchants) aren't written: nothing in the addo
 
 Season of Discovery is played on the Classic Era client, which loads the ReferenceDB of Era. The recipes which are only
 sourced in Season of Discovery are in the file of Era as SeasonOfDiscoveryReagentsDB, see src/base.lua.
-Retail has its own file, which is harvested in game (ReagentsDB.Retail.lua).
+
+Retail needs more tables, because its newer recipes (Dragonflight and later) don't name their item and reagents directly:
+- CraftingData has the item, or one item per quality in CraftingDataItemQuality: the lowest quality is written.
+- ModifiedCraftingSpellSlot has the reagent slots. Every item which fits a required slot (any quality) is a reagent of the
+  recipe. Optional slots (finishing reagents, embellishments, missives...) aren't written.
+"/att harvest-reagents" collects the same data in game, which is a way to check this file (see Retail/Tradeskills.lua).
 """
+import collections
 import csv
 import glob
 import io
@@ -34,9 +40,15 @@ FLAVOURS = {
     "Wrath": ("Wrath", WAGO + "03 - Wrath of the Lich King", ITEMS + "03 - Wrath.lua", OUTPUT + "Wrath.lua", "WRATH"),
     "Cata": ("Cata", WAGO + "04 - Cataclysm", ITEMS + "04 - Cataclysm.lua", OUTPUT + "Cataclysm.lua", "CATA"),
     "Mists": ("Mists", WAGO + "05 - Mists of Pandaria", ITEMS + "05 - Mists of Pandaria.lua", OUTPUT + "Mists of Pandaria.lua", "MOP"),
+    # Without a file for the names of the items: they come from ItemSparse
+    "Retail": ("Standard", WAGO + "12 - Midnight", None, OUTPUT + "Retail.lua", "NOT ANYCLASSIC"),
 }
 # Create Item, Create Loot
 CRAFT_EFFECTS = {24, 157}
+# Retail also: Create Random Item, Craft Loot (their EffectItemType is the item which the recipe shows)
+RETAIL_CRAFT_EFFECTS = CRAFT_EFFECTS | {59, 294}
+# Retail: Craft Item, Craft Enchant (their EffectMiscValue_0 is a CraftingData ID)
+CRAFTING_DATA_EFFECTS = {288, 301}
 
 
 def read(path):
@@ -59,10 +71,12 @@ def table(name, build):
     url = f"https://wago.tools/db2/{name}/csv?build={build}"
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(request, timeout=120) as response:
-        return list(csv.DictReader(io.StringIO(response.read().decode("utf-8"))))
+        # One row at a time: the tables of Retail are too big to keep whole
+        yield from csv.DictReader(io.TextIOWrapper(response, encoding="utf-8", newline=""))
 
 
 def sourced_recipes(compiled):
+    # Retail also has recipes which are only the spellID of the item which teaches them
     files = glob.glob(os.path.join(ROOT, "db", compiled, "Categories", "*.lua"))
     if not files:
         raise SystemExit(f"db/{compiled} is not compiled, parse it first")
@@ -70,7 +84,7 @@ def sourced_recipes(compiled):
     recipes = set()
     for path in files:
         if os.path.basename(path) not in skipped:
-            recipes.update(int(match) for match in re.findall(r"(?<![A-Za-z_])r\((\d+)", read(path)))
+            recipes.update(int(match) for match in re.findall(r"(?:(?<![A-Za-z_])r\(|\bspellID=)(\d+)", read(path)))
     return recipes
 
 
@@ -93,6 +107,48 @@ def build_reagents(sourced, spell_reagents, crafted):
     return reagents
 
 
+def retail_crafted(build, qualities):
+    """The item of every recipe: { [recipeID] = itemID }. qualities: { [itemID] = CraftingQualityID }"""
+    data_items = {int(row["ID"]): int(row["CraftedItemID"]) for row in table("CraftingData", build)}
+    quality_items = collections.defaultdict(list)
+    for row in table("CraftingDataItemQuality", build):
+        quality_items[int(row["CraftingDataID"])].append(int(row["ItemID"]))
+    for data, items in quality_items.items():
+        data_items[data] = min(items, key=lambda item: (qualities.get(item, 0), item))
+    simple, modern = {}, {}
+    for row in table("SpellEffect", build):
+        effect, recipe = int(row["Effect"]), int(row["SpellID"])
+        if effect in CRAFTING_DATA_EFFECTS:
+            item = data_items.get(int(row["EffectMiscValue_0"]))
+            if item:
+                modern.setdefault(recipe, item)
+        elif effect in RETAIL_CRAFT_EFFECTS and int(row["EffectItemType"]):
+            simple.setdefault(recipe, int(row["EffectItemType"]))
+    return {**simple, **modern}
+
+
+def add_slot_reagents(reagents, sourced, crafted, build, slot_items):
+    """Adds the items which fit the required reagent slots. slot_items: { [ModifiedCraftingReagentItemID] = itemIDs }"""
+    category_items = collections.defaultdict(list)
+    for row in table("ModifiedCraftingReagentItem", build):
+        category_items[int(row["ModifiedCraftingCategoryID"])] += slot_items.get(int(row["ID"]), [])
+    slot_categories = collections.defaultdict(list)
+    for row in table("MCRSlotXMCRCategory", build):
+        slot_categories[int(row["ModifiedCraftingReagentSlotID"])].append(int(row["ModifiedCraftingCategoryID"]))
+    # ReagentType 1: basic reagent. Flag 4: any other slot which has to be filled (sparks, heraldry)
+    required = {
+        int(row["ID"])
+        for row in table("ModifiedCraftingReagentSlot", build)
+        if int(row["ReagentType"]) == 1 or int(row["Flags"]) & 4
+    }
+    for row in table("ModifiedCraftingSpellSlot", build):
+        recipe, slot, count = int(row["SpellID"]), int(row["ModifiedCraftingReagentSlotID"]), int(row["ReagentCount"])
+        if recipe in sourced and recipe in crafted and slot in required and count > 0:
+            for category in slot_categories[slot]:
+                for item in category_items[category]:
+                    reagents.setdefault(item, {})[recipe] = (crafted[recipe], count)
+
+
 def write_db(lines, name, reagents, names):
     lines += [f"ExportDB._Compressed.{name} = true", f"ExportDB.{name} = {{"]
     for item in sorted(reagents):
@@ -110,15 +166,27 @@ def summary(reagents):
 def build_flavour(flavour):
     compiled, wago, items, output, preprocessor = FLAVOURS[flavour]
     build = current_build(wago)
-    names = item_names(items)
-    crafted = {}
-    for row in table("SpellEffect", build):
-        if int(row["Effect"]) in CRAFT_EFFECTS and int(row["EffectItemType"]):
-            crafted.setdefault(int(row["SpellID"]), int(row["EffectItemType"]))
-    spell_reagents = table("SpellReagents", build)
-
     sourced = sourced_recipes(compiled)
+    if flavour == "Retail":
+        names = {int(row["ID"]): row["Display_lang"].replace("\n", " ") for row in table("ItemSparse", build)}
+        qualities, slot_items = {}, collections.defaultdict(list)
+        for row in table("Item", build):
+            item = int(row["ID"])
+            qualities[item] = int(row["CraftingQualityID"])
+            # Item also has items which aren't in the game (anymore)
+            if int(row["ModifiedCraftingReagentItemID"]) and item in names:
+                slot_items[int(row["ModifiedCraftingReagentItemID"])].append(item)
+        crafted = retail_crafted(build, qualities)
+    else:
+        names = item_names(items)
+        crafted = {}
+        for row in table("SpellEffect", build):
+            if int(row["Effect"]) in CRAFT_EFFECTS and int(row["EffectItemType"]):
+                crafted.setdefault(int(row["SpellID"]), int(row["EffectItemType"]))
+    spell_reagents = list(table("SpellReagents", build))
     reagents = build_reagents(sourced, spell_reagents, crafted)
+    if flavour == "Retail":
+        add_slot_reagents(reagents, sourced, crafted, build, slot_items)
     lines = [f"-- #if {preprocessor}"] if preprocessor else []
     lines += [
         "-- WARNING: THIS DOCUMENT IS DYNAMICALLY GENERATED. DO NOT MANUALLY UPDATE!",
