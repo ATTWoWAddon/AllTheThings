@@ -11,6 +11,6 @@ createLocalizationString({
 		ko = "배치",	-- TODO: verify it.
 		ru = "Макет",	-- TODO: verify it.
 		cn = "布局",	-- TODO: verify it.
-		tw = "版面配置",	-- TODO: verify it.
+		tw = "版面配置",
 	},
 })

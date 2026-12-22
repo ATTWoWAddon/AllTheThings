@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "\n\n|cffff0000Aplica-se imediatamente|r",	-- TODO: verify it.
 		ru = "\n\n|cffff0000Применяется сразу|r",	-- TODO: verify it.
 		cn = "\n\n|cffff0000立即生效|r",	-- TODO: verify it.
-		tw = "\n\n|cffff0000立即生效|r",	-- TODO: verify it.
+		tw = "\n\n|cffff0000立即生效|r",
 	},
 })

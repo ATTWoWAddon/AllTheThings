@@ -14,6 +14,6 @@ createLocalizationString({
 		pt = "Essências do Coração de Azeroth",
 		ru = "Азеритовые сущности",
 		cn = "艾泽拉斯之心精华",
-		tw = "艾澤拉斯精華",
+		tw = "艾澤萊精華",
 	},
 })

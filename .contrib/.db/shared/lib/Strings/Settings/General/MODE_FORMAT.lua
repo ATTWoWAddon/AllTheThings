@@ -15,6 +15,6 @@ createLocalizationString({
 		pt = "{MODE} {EXTRA} {WHO} {TYPE}",	-- TODO: verify it.
 		ru = "{EXTRA} {WHO} {TYPE} {MODE}",	-- TODO: verify it.
 		-- TODO: cn = "",
-		-- TODO: tw = "",
+		tw = "{EXTRA} {WHO} {TYPE} {MODE}",
 	},
 })
