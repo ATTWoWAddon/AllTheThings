@@ -408,26 +408,7 @@ maproot(KALIMDOR, SILITHUS, {
 				lvl = 54,
 			})),
 			applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, q(8308, {	-- Brann Bronzebeard's Lost Letter
-				provider = { "i", 20461 },	-- Brann Bronzebeard's Lost Letter
-				crs = {
-					13301,	-- Hive'Ashi Ambusher
-					11722,	-- Hive'Ashi Defender
-					13136,	-- Hive'Ashi Drone
-					11723,	-- Hive'Ashi Sandstalker
-					11698,	-- Hive'Ashi Stinger
-					11724,	-- Hive'Ashi Swarmer
-					11721,	-- Hive'Ashi Worker
-					11730,	-- Hive'Regal Ambusher
-					11731,	-- Hive'Regal Burrower
-					11734,	-- Hive'Regal Hive Lord
-					11733,	-- Hive'Regal Slavemaker
-					11732,	-- Hive'Regal Spitfire
-					11729,	-- Hive'Zora Hive Sister
-					11728,	-- Hive'Zora Reaver
-					11726,	-- Hive'Zora Tunneler
-					11727,	-- Hive'Zora Wasp
-					11725,	-- Hive'Zora Waywatcher
-				},
+				qs = 20461,	-- Brann Bronzebeard's Lost Letter (QS!)
 				lvl = 58,
 				groups = {
 					i(20723),	-- Brann's Trusty Pick
@@ -2328,6 +2309,27 @@ maproot(KALIMDOR, SILITHUS, {
 		}),
 		n(ZONE_DROPS, {
 			applyclassicphase(SOD_PHASE_SIX, i(234010)),	-- Ancient Sandworm Bile
+			applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20461, {	-- Brann Bronzebeard's Lost Letter
+				crs = {
+					13301,	-- Hive'Ashi Ambusher
+					11722,	-- Hive'Ashi Defender
+					13136,	-- Hive'Ashi Drone
+					11723,	-- Hive'Ashi Sandstalker
+					11698,	-- Hive'Ashi Stinger
+					11724,	-- Hive'Ashi Swarmer
+					11721,	-- Hive'Ashi Worker
+					11730,	-- Hive'Regal Ambusher
+					11731,	-- Hive'Regal Burrower
+					11734,	-- Hive'Regal Hive Lord
+					11733,	-- Hive'Regal Slavemaker
+					11732,	-- Hive'Regal Spitfire
+					11729,	-- Hive'Zora Hive Sister
+					11728,	-- Hive'Zora Reaver
+					11726,	-- Hive'Zora Tunneler
+					11727,	-- Hive'Zora Wasp
+					11725,	-- Hive'Zora Waywatcher
+				},
+			})),
 			i(20404, {	-- Encrypted Twilight Text
 				crs = {
 					15308,	-- Twilight Prophet <Twilight's Hammer>
