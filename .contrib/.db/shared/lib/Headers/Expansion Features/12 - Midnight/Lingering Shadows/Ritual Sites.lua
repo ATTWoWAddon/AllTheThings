@@ -12,6 +12,6 @@ RITUAL_SITES = createHeader({
 		pt = "Sítios Ritualísticos",
 		ru = "Места проведения ритуалов",
 		cn = "仪式场地",
-		tw = "儀式地點第",
+		tw = "儀式地點",
 	},
 });

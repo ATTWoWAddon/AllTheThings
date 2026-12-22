@@ -15,7 +15,8 @@ TITANFORGED = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "泰坦造物",
-		tw = "Titanforged",	-- TODO: verify it.
 		-- #endif
+		-- The zhTW gear bonus has a different name from spell 257215 (泰坦之塑).
+		tw = "泰坦造物",
 	},
 });

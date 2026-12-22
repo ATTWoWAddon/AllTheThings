@@ -12,6 +12,6 @@ CURRENCIES = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		-- TODO: cn = "",
-		-- TODO: tw = "",
+		tw = "貨幣",
 	},
 });
