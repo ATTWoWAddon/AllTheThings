@@ -3413,26 +3413,19 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.9, 53.5, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 The Resplendent Pools
-							providers = {
-								{ "i", 198480 },	-- The Resplendent Pools
-								{ "o", 381955 },	-- Challenger's Cache
-							},
+							provider = { "i", 198480 },	-- The Resplendent Pools
 							crs = {
 								190484,	-- Kyrakka
 								199790,	-- Kyrakka
 							},
 						}),
 						objective(2, {	-- 0/1 The Spiral of the Kurgans
-							providers = {
-								{ "i", 198482 },	-- The Spiral of the Kurgans
-								{ "o", 381966 },	-- Challenger's Cache
-							},
+							provider = { "i", 198482 },	-- The Spiral of the Kurgans
 							cr = 186151,	-- Balakar Khan
 						}),
 						objective(3, {	-- 0/1 Brackenhide's Decay
 							providers = {
 								{ "i", 198484 },	-- Brackenhide's Decay
-								{ "o", 390747 },	-- Challenger's Cache
 								{ "o", 380834 },	-- Decay Tainted Chest
 							},
 							cr = 186121,	-- Decatriarch Wratheye
@@ -3456,34 +3449,22 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 7.8, 53.4, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/1 The Great Halls
-							providers = {
-								{ "i", 198512 },	-- The Great Halls
-								{ "o", 390749 },	-- Challenger's Cache
-							},
+							provider = { "i", 198512 },	-- The Great Halls
 							cr = 189729,	-- Primal Tsunami
 						}),
 						objective(2, {	-- 0/1 The Academy
-							providers = {
-								{ "i", 198513 },	-- The Academy
-								{ "o", 381967 },	-- Challenger's Cache
-							},
+							provider = { "i", 198513 },	-- The Academy
 							crs = {
 								189670,	-- Headmaster
 								190609,	-- Echo of Doragosa
 							},
 						}),
 						objective(3, {	-- 0/1 The Sealed Vault
-							providers = {
-								{ "i", 198514 },	-- The Sealed Vault
-								{ "o", 381946 },	-- Challenger's Cache
-							},
+							provider = { "i", 198514 },	-- The Sealed Vault
 							cr = 186738,	-- Umbrelskul
 						}),
 						objective(4, {	-- 0/1 The Fire Labs
-							providers = {
-								{ "i", 198515 },	-- The Fire Labs
-								{ "o", 390748 },	-- Challenger's Cache
-							},
+							provider = { "i", 198515 },	-- The Fire Labs
 							cr = 189901,	-- Warlord Sargha
 						}),
 					},

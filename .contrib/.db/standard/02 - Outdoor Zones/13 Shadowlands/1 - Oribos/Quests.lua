@@ -1100,10 +1100,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Golden Orb of Energy
-						providers = {
-							{ "i", 178575 },	-- Golden Orb of Energy
-							{ "o", 354986 },	-- Challenger's Cache
-						},
+						provider = { "i", 178575 },	-- Golden Orb of Energy
 						cr = 164218,	-- Lord Chamberlain
 					}),
 					i(178591),	-- Ancient Venthyr Relic
@@ -1122,10 +1119,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 The Origin of Death
-						providers = {
-							{ "i", 178569 },	-- The Origin of Death
-							{ "o", 354990 },	-- Challenger's Cache
-						},
+						provider = { "i", 178569 },	-- The Origin of Death
 						cr = 162693,	-- Nalthor the Rimebinder
 					}),
 				},
@@ -1140,10 +1134,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 A Slimy Correspondence
-						providers = {
-							{ "i", 178571 },	-- A Slimy Correspondence
-							{ "o", 354987 },	-- Challenger's Cache
-						},
+						provider = { "i", 178571 },	-- A Slimy Correspondence
 						cr = 164267,	-- Margrave Stradama
 					}),
 				},
@@ -1160,7 +1151,6 @@ maproot(SHADOWLANDS, ORIBOS, {
 					objective(1, {	-- 0/1 Ancient Broker Headpiece
 						providers = {
 							{ "i", 178576 },	-- Ancient Broker Headpiece
-							{ "o", 354988 },	-- Challenger's Cache
 							{ "o", 355346 },	-- Kaal's Armaments
 						},
 						cr = 162099,	-- General Kaal <Commander of the Stone Legion>
@@ -1177,10 +1167,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Fading Memory Glass
-						providers = {
-							{ "i", 178570 },	-- Fading Memory Glass
-							{ "o", 354989 },	-- Challenger's Cache
-						},
+						provider = { "i", 178570 },	-- Fading Memory Glass
 						cr = 162061,	-- Devos <Paragon of Doubt>
 					}),
 				},
@@ -1197,7 +1184,6 @@ maproot(SHADOWLANDS, ORIBOS, {
 					objective(1, {	-- 0/1 Strange Ritual Mask
 						providers = {
 							{ "i", 178574 },	-- Strange Ritual Mask
-							{ "o", 354985 },	-- Challenger's Cache
 							{ "o", 355295 },	-- Dusty Cache of Ancient Treasure
 						},
 					}),
@@ -1213,10 +1199,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Ring of Otherworldly Metal
-						providers = {
-							{ "i", 178572 },	-- Ring of Otherworldly Metal
-							{ "o", 354991 },	-- Challenger's Cache
-						},
+						provider = { "i", 178572 },	-- Ring of Otherworldly Metal
 						cr = 165946,	-- Mordretha, the Endless Empress
 					}),
 				},
@@ -1231,10 +1214,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Unusual Automaton Parts
-						providers = {
-							{ "i", 178573 },	-- Unusual Automaton Parts
-							{ "o", 354972 },	-- Challenger's Cache
-						},
+						provider = { "i", 178573 },	-- Unusual Automaton Parts
 						cr = 164517,	-- Tred'ova
 					}),
 				},
@@ -1249,10 +1229,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Tome of Dredger Alchemy
-						providers = {
-							{ "i", 178583 },	-- Tome of Dredger Alchemy
-							{ "o", 354986 },	-- Challenger's Cache
-						},
+						provider = { "i", 178583 },	-- Tome of Dredger Alchemy
 						cr = 164218,	-- Lord Chamberlain
 					}),
 				},
@@ -1267,10 +1244,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Nalthor's Phylactery Instructions
-						providers = {
-							{ "i", 178577 },	-- Nalthor's Phylactery Instructions
-							{ "o", 354990 },	-- Challenger's Cache
-						},
+						provider = { "i", 178577 },	-- Nalthor's Phylactery Instructions
 						cr = 162693,	-- Nalthor the Rimebinder
 					}),
 				},
@@ -1285,10 +1259,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Stradama's Lost Ledger
-						providers = {
-							{ "i", 178579 },	-- Stradama's Lost Ledger
-							{ "o", 354987 },	-- Challenger's Cache
-						},
+						provider = { "i", 178579 },	-- Stradama's Lost Ledger
 						cr = 164267,	-- Margrave Stradama
 					}),
 				},
@@ -1305,7 +1276,6 @@ maproot(SHADOWLANDS, ORIBOS, {
 					objective(1, {	-- 0/1 Medallion of Orientation
 						providers = {
 							{ "i", 178584 },	-- Medallion of Orientation
-							{ "o", 354988 },	-- Challenger's Cache
 							{ "o", 355346 },	-- Kaal's Armaments
 						},
 						cr = 162099,	-- General Kaal <Commander of the Stone Legion>
@@ -1322,10 +1292,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Strange Doll
-						providers = {
-							{ "i", 178578 },	-- Strange Doll
-							{ "o", 354989 },	-- Challenger's Cache
-						},
+						provider = { "i", 178578 },	-- Strange Doll
 						cr = 162061,	-- Devos <Paragon of Doubt>
 					}),
 				},
@@ -1342,7 +1309,6 @@ maproot(SHADOWLANDS, ORIBOS, {
 					objective(1, {	-- 0/1 Golden Death Mask
 						providers = {
 							{ "i", 178582 },	-- Golden Death Mask
-							{ "o", 354985 },	-- Challenger's Cache
 							{ "o", 355295 },	-- Dusty Cache of Ancient Treasure
 						},
 					}),
@@ -1358,10 +1324,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Champion's Coin
-						providers = {
-							{ "i", 178580 },	-- Champion's Coin
-							{ "o", 354991 },	-- Challenger's Cache
-						},
+						provider = { "i", 178580 },	-- Champion's Coin
 						cr = 165946,	-- Mordretha, the Endless Empress
 					}),
 				},
@@ -1376,10 +1339,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				_drop = { "g" },	-- Anima Trash
 				groups = {
 					objective(1, {	-- 0/1 Engorged Gorm Larva
-						providers = {
-							{ "i", 178581 },	-- Engorged Gorm Larva
-							{ "o", 354972 },	-- Challenger's Cache
-						},
+						provider = { "i", 178581 },	-- Engorged Gorm Larva
 						cr = 164517,	-- Tred'ova
 					}),
 				},

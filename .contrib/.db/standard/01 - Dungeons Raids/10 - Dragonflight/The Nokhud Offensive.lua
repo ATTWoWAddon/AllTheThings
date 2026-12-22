@@ -39,10 +39,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					coord = { 41.6, 56.7, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/1 Medallion of the Ancestors
-							providers = {
-								{ "i", 193483 },	-- Medallion of the Ancestors
-								{ "o", 381966 },	-- Challenger's Cache
-							},
+							provider = { "i", 193483 },	-- Medallion of the Ancestors
 							cr = 186151,	-- Balakar Khan
 						}),
 						i(200251),	-- Medallion of the Ancestors
@@ -56,14 +53,12 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Sarantuya the Ever-True
 							providers = {
 								{ "i", 200115 },	-- Sarantuya the Ever-True
-								{ "o", 381966 },	-- Challenger's Cache
 								{ "o", 385357 },	-- Ancestors' Treasure Trove
 							},
 						}),
 						objective(2, {	-- 0/1 Batubar the Relentless
 							providers = {
 								{ "i", 200100 },	-- Batubar the Relentless
-								{ "o", 381966 },	-- Challenger's Cache
 								{ "o", 385357 },	-- Ancestors' Treasure Trove
 							},
 						}),

@@ -20,10 +20,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 							provider = { "i", 183724 },	-- Poxedskin Sample
 						}),
 						objective(2, {	-- 0/1 Margrave Stradama's Plasm
-							providers = {
-								{ "i", 176057 },	-- Margrave Stradama's Plasm
-								{ "o", 354987 },	-- Challenger's Cache
-							},
+							provider = { "i", 176057 },	-- Margrave Stradama's Plasm
 							cr = 164267,	-- Margrave Stradama
 						}),
 						i(175533),	-- Corpse-Stitcher's Amice

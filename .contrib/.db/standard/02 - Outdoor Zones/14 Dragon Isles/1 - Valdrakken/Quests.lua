@@ -600,10 +600,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Headteacher's Ledger
-						providers = {
-							{ "i", 193405 },	-- Headteacher's Ledger
-							{ "o", 381967 },	-- Challenger's Cache
-						},
+						provider = { "i", 193405 },	-- Headteacher's Ledger
 						crs = {
 							189670,	-- Headmaster
 							190609,	-- Echo of Doragosa
@@ -670,10 +667,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Crystalline Focus
-						providers = {
-							{ "i", 193403 },	-- Crystalline Focus
-							{ "o", 381946 },	-- Challenger's Cache
-						},
+						provider = { "i", 193403 },	-- Crystalline Focus
 						cr = 186738,	-- Umbrelskul
 					}),
 				},
@@ -695,10 +689,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Kyrakka's Fangs
-						providers = {
-							{ "i", 193397 },	-- Kyrakka's Fangs
-							{ "o", 381955 },	-- Challenger's Cache
-						},
+						provider = { "i", 193397 },	-- Kyrakka's Fangs
 						crs = {
 							190484,	-- Kyrakka
 							193435,	-- Kyrakka
@@ -713,10 +704,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Dreamwisp of Entangled Memories
-						providers = {
-							{ "i", 193417 },	-- Dreamwisp of Entangled Memories
-							{ "o", 381967 },	-- Challenger's Cache
-						},
+						provider = { "i", 193417 },	-- Dreamwisp of Entangled Memories
 						crs = {
 							189670,	-- Headmaster
 							190609,	-- Echo of Doragosa
@@ -768,10 +756,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Primal-Infused Dragon Egg
-						providers = {
-							{ "i", 193412 },	-- Primal-Infused Dragon Egg
-							{ "o", 381955 },	-- Challenger's Cache
-						},
+						provider = { "i", 193412 },	-- Primal-Infused Dragon Egg
 						crs = {
 							190484,	-- Kyrakka
 							193435,	-- Kyrakka
@@ -786,10 +771,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Sindragosa's Records
-						providers = {
-							{ "i", 193415 },	-- Sindragosa's Records
-							{ "o", 381946 },	-- Challenger's Cache
-						},
+						provider = { "i", 193415 },	-- Sindragosa's Records
 						cr = 186738,	-- Umbrelskul
 					}),
 				},
@@ -800,10 +782,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				timeline = { ADDED_10_0_2, REMOVED_10_1_0 },
 				groups = {
 					objective(1, {	-- 0/1 Plume of the Sky Mother
-						providers = {
-							{ "i", 193413 },	-- Plume of the Sky Mother
-							{ "o", 381966 },	-- Challenger's Cache
-						},
+						provider = { "i", 193413 },	-- Plume of the Sky Mother
 						cr = 186151,	-- Balakar Khan
 					}),
 				},

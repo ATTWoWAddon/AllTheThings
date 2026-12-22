@@ -350,10 +350,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								maps = { 2082, 2083 },	-- Halls of Infusion
 								groups = {
 									objective(1, {	-- 0/10 Ancient Titansteel Ingot
-										providers = {
-											{ "i", 198038 },	-- Ancient Titansteel Ingot
-											{ "o", 390749 },	-- Challenger's Cache
-										},
+										provider = { "i", 198038 },	-- Ancient Titansteel Ingot
 										cr = 189719,	-- Watcher Irideus
 									}),
 									objective(2, {	-- 0/1 Defeat the Primal Tsunami
