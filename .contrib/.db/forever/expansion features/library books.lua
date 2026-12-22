@@ -64,13 +64,15 @@ local LibraryBooksOnInit =
 	local g=t.g;
 	for i=1,#g,1 do
 		local o = g[i];
-		if not o.qgs then
+		if not o.qg and not o.qgs then
+			o.qg = t.qg;
 			o.qgs = t.qgs;
 		end
 		if not o.coords then
 			o.coords = t.coords;
 		end
 	end
+	t.qg = nil;
 	t.qgs = nil;
 	t.coords = nil;
 	return t;

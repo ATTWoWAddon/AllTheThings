@@ -1483,7 +1483,7 @@ local function BuildSourceParent(group)
 	end
 	-- group with some Source-able data can be treated as specific Source
 	if not specificSource and (
-		group.npcID or group.crs or group.providers
+		group.npcID or group.cr or group.crs or group.providers
 	) then
 		specificSource = true;
 	end
@@ -1578,10 +1578,9 @@ local function BuildSourceParent(group)
 							end
 							break
 						-- or a header with tagged NCPs
-						elseif parent.headerID and parent.crs then
-							local npcs = parent.crs
-							for i=1,#npcs do
-								parents[#parents + 1] = CreateObject(SearchForObject("npcID", npcs[i], "field") or {["npcID"] = npcs[i]}, true)
+						elseif parent.headerID and (parent.cr or parent.crs) then
+							for _,npcID in app.EachID(parent.cr, parent.crs) do
+								parents[#parents + 1] = CreateObject(SearchForObject("npcID", npcID, "field") or {["npcID"] = npcID}, true)
 							end
 							break
 						end
@@ -1599,10 +1598,9 @@ local function BuildSourceParent(group)
 					end
 				end
 				-- Things tagged with many npcIDs should show all those NPCs as a Source
-				if thing.crs then
-					-- app.PrintDebug("thing.crs",#thing.crs)
+				if thing.cr or thing.crs then
 					local parentNPC;
-					for _,npcID in ipairs(thing.crs) do
+					for _,npcID in app.EachID(thing.cr, thing.crs) do
 						parentNPC = CreateObject(SearchForObject("npcID", npcID, "field") or {["npcID"] = npcID}, true)
 						parents[#parents + 1] = parentNPC
 						-- achievement criteria can nest inside their Source for clarity
@@ -1638,9 +1636,9 @@ local function BuildSourceParent(group)
 						end
 					end
 				end
-				-- Things tagged with qgs should show the quest givers as a Source
-				if thing.qgs then
-					for _,id in ipairs(thing.qgs) do
+				-- Things tagged with qg/qgs should show the quest givers as a Source
+				if thing.qg or thing.qgs then
+					for _,id in app.EachID(thing.qg, thing.qgs) do
 						-- app.PrintDebug("Root Provider",type,id);
 						local pRef = SearchForObject("npcID", id, "field");
 						if pRef then
@@ -1652,11 +1650,11 @@ local function BuildSourceParent(group)
 						end
 					end
 				end
-				-- Things tagged with qss should show where the quest starters are obtained as a Source
+				-- Things tagged with qs/qss should show where the quest starters are obtained as a Source
 				-- (e.g. the object a book is looted from, with the book nested inside),
 				-- or the quest starter itself when it has no known source
-				if thing.qss then
-					for _,id in ipairs(thing.qss) do
+				if thing.qs or thing.qss then
+					for _,id in app.EachID(thing.qs, thing.qss) do
 						local found
 						local items = SearchForField("itemID", id)
 						if items then

@@ -73,7 +73,7 @@ local BREWFEST_TOKEN_COST = function(cost)
 end
 -- #endif
 local BREWFEST_RIDING_RAMS_ONUPDATE = [[function(t)
-	if not (_.IsQuestFlaggedCompleted(t.sourceQuests[1])) then
+	if not (_.IsQuestFlaggedCompleted(t.sourceQuest)) then
 -- #if NOT ANYCLASSIC
 		t.description = "You are unable to purchase the rams from the vendor because you did not complete the 'Brewfest Riding Rams' quest back in 2007. :(";
 		if t.g then

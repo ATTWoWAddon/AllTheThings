@@ -20,20 +20,20 @@ p(329,{awp=40200,b=1,itemID=71726,npcID=54438,q=3,spellID=101606,u=2}),
 ach(8793,{awp=50402,providers={{"i",106244}},u=2}),
 p(1364,{awp=50402,b=1,itemID=106244,npcID=74405,q=3,spellID=149792,u=2})}}),
 x(2,{awp=20003,u=3,g={
-q(63768,{altQuests={63767},coords=2100426007160,crs={5111,6735,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={84,85,87,88,103,110,111,998},qgs={17249},u=2,g={
+q(63768,{altQuests={63767},coords=2100426007160,crs={5111,6735,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={84,85,87,88,103,110,111,998},qg=17249,u=2,g={
 toy(32542,{b=1,description="Obtained if you set up a 6 Month WoW Subscription between 5th May 2021 until 5th Nov 2022.",q=3,u=3})}}),
-q(65285,{altQuests={65284},coords=2100426007160,crs={5111,6740,6741,6746,6929,16618,16739,19046,19232},maps={84,85,87,88,103,110,111,998},qgs={17249},u=2,g={
+q(65285,{altQuests={65284},coords=2100426007160,crs={5111,6740,6741,6746,6929,16618,16739,19046,19232},maps={84,85,87,88,103,110,111,998},qg=17249,u=2,g={
 toy(33219,{b=1,description="Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th August 2022.",q=3,u=3})}}),
-q(65562,{altQuests={65561},coords=2100426007160,crs={5111,6740,6741,6746,6929,16618,16739,19046,19232},maps={84,85,87,88,103,110,111,998},qgs={17249},u=2,g={
+q(65562,{altQuests={65561},coords=2100426007160,crs={5111,6740,6741,6746,6929,16618,16739,19046,19232},maps={84,85,87,88,103,110,111,998},qg=17249,u=2,g={
 s(134092,23705,{b=1,description="Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th August 2022 or a 12 Month WoW Subscription between 11th November 2022 until 15th January 2023.",f=9,q=4,u=3})}})}}),
 x(3,{awp=30003,u=3,g={
-q(72523,{altQuests={72522},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qgs={17249},u=2,g={
+q(72523,{altQuests={72522},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qg=17249,u=2,g={
 mnt(394209,{b=1,description="Obtained if you set up a 12 Month WoW Subscription between 11th November 2022 until 15th January 2023.",itemID=201699,lvl=20,q=4,u=3})}}),
-q(74941,{altQuests={74940},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qgs={17249},u=2,g={
+q(74941,{altQuests={74940},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qg=17249,u=2,g={
 p(4233,{b=1,itemID=187794,npcID=181485,q=3,spellID=359755,u=3})}}),
-q(75492,{altQuests={75491},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qgs={17249},u=2,g={
+q(75492,{altQuests={75491},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qg=17249,u=2,g={
 p(4236,{b=1,itemID=204982,npcID=200900,q=3,spellID=407786,u=3})}}),
-q(70863,{altQuests={70862},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qgs={17249},u=2,g={
+q(70863,{altQuests={70862},coords=2100426007160,crs={5111,6740,6746,6929,19232,28687,29532,31557,32413},maps={84,85,87,88,103,110,111,998},qg=17249,u=2,g={
 p(4235,{b=1,itemID=200060,npcID=196534,q=3,spellID=388541,u=3})}}),
 mnt(416158,{b=1,description="Obtained if you set up a 12 Month WoW Subscription after 27th October 2023.",itemID=207097,lvl=20,q=4,u=2}),
 p(4273,{b=1,description="Obtained if you set up a 6 Month WoW Subscription after 10th January 2024.",itemID=209877,npcID=211012,q=3,spellID=423843,u=2}),
@@ -48,19 +48,19 @@ p(4850,{description="Obtained if you set up a 6/12 Month WoW Subscription after 
 h(-521,{u=3,g={
 x(1,{awp=10100,description="These rewards were made available to anyone who purchased an original Collector's Edition of World of Warcraft.\n\nThere may still be copies online, but expect to lose a sizable chunk of real world currency for it.",u=3,g={
 h(-45,{awp=11505,rwp=40006,u=2,g={
-q(91888,{coords=2240282007580,crs={5111,6735,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a 2024 employee 30th anniversary collector's edition.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.",maps={84,85,87,88,89,103,110,111,998},qgs={17249},rwp=30002,u=2,g={
+q(91888,{coords=2240282007580,crs={5111,6735,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a 2024 employee 30th anniversary collector's edition.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.",maps={84,85,87,88,89,103,110,111,998},qg=17249,rwp=30002,u=2,g={
 ach(662,{awp=30002,u=2}),
 ach(663,{awp=30002,u=2}),
 ach(664,{awp=30002,u=2}),
 p(93,{awp=10100,b=1,itemID=13584,npcID=11326,q=3,spellID=17708,u=2}),
 p(92,{awp=10100,b=1,itemID=13583,npcID=11325,q=3,spellID=17707,u=2}),
 p(94,{awp=10100,b=1,itemID=13582,npcID=11327,q=3,spellID=17709,u=2})}})}})}}),
-q(63865,{awp=20501,coords=2100426007160,crs={5111,6735,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a Collector's Edition of The Burning Crusade.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.\n\nNOTE: Non-EU accounts will not receive Lurky's Egg if redeemed.",maps={84,85,87,88,89,103,110,111,998},qgs={17249},rwp=30400,u=2,g={
+q(63865,{awp=20501,coords=2100426007160,crs={5111,6735,6740,6741,6746,6929,16618,16739,19046,19232},description="These rewards were made available to anyone who purchased a Collector's Edition of The Burning Crusade.\n\nThere may still be copies online, but expect to a sizable chunk of real world currency for it.\n\nNOTE: Non-EU accounts will not receive Lurky's Egg if redeemed.",maps={84,85,87,88,89,103,110,111,998},qg=17249,rwp=30400,u=2,g={
 p(131,{b=1,itemID=25535,npcID=18381,q=3,spellID=32298,u=2}),
 ach(665,{awp=30002,rwp=30002,u=2}),(_.OnInitDB.RegionExclusiveEU)(
 p(111,{b=1,description="This was only available in the EU.",itemID=30360,npcID=15358,q=3,spellID=24988,u=2}))}}),
 h(-524,{awp=20501,description="These rewards were made available to anyone who purchased a Deluxe Edition of The Burning Crusade Classic.",u=3,g={
-q(63450,{coords=2240280007580,crs={5111,6735,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={84,85,87,88,89,103,110,111,998},qgs={17249},rwp=20505,sym={{"select","itemID",38233}},u=2,g={
+q(63450,{coords=2240280007580,crs={5111,6735,6740,6741,6746,6929,16618,16739,17630,19046,19232},maps={84,85,87,88,89,103,110,111,998},qg=17249,rwp=20505,sym={{"select","itemID",38233}},u=2,g={
 toy(184871,{b=1,q=3,u=2}),
 mnt(348459,{b=1,itemID=184865,lvl=20,q=4,u=2})}})}}),
 h(-694,{awp=50502,description="These rewards were made available to anyone who purchased the Outland Heroic Pack of The Burning Crusade Classic Anniversary.",u=3,g={

@@ -93,6 +93,12 @@ app.ResolveQuestData = function(t)
 		end
 
 		-- Apply the common data to the faction group
+		-- (what it has a single ID of isn't filled up with a list of the common data, or the other way around)
+		for one,many in pairs(app.SINGLE_ID_FIELDS) do
+			if questData[one] or questData[many] then
+				t[one] = nil; t[many] = nil;
+			end
+		end
 		for key,value in pairs(t) do
 			if not questData[key] then
 				questData[key] = value;
@@ -298,6 +304,14 @@ app.GetRelativeField = GetRelativeField;
 app.GetRawRelativeField = GetRawRelativeField
 app.GetAllNestedGroupsByFunc = GetAllNestedGroupsByFunc
 app.GetRelativeValue = GetRelativeValue;
+-- Returns both fields of the closest group which has an ID in either of them, for app.EachID (see app.SINGLE_ID_FIELDS)
+app.GetRelativeIDs = function(group, one, many)
+	while group do
+		local id, ids = group[one], group[many];
+		if id or ids then return id, ids; end
+		group = rawget(group, "sourceParent") or group.parent;
+	end
+end
 app.IsComplete = function(o)
 	local total = o.total
 	if total and total > 0 then return total == o.progress; end
@@ -309,9 +323,9 @@ end
 local GetItemIcon = app.WOWAPI.GetItemIcon;
 local GetSpellIcon = app.WOWAPI.GetSpellIcon
 app.GetIconFromProviders = function(group)
-	local qss = group.qss;
-	if qss then
-		local icon = GetItemIcon(qss[1]);
+	local qs = app.FirstID(group.qs, group.qss);
+	if qs then
+		local icon = GetItemIcon(qs);
 		if icon then return icon; end
 	end
 	local providers = group.providers

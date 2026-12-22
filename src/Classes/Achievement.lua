@@ -501,9 +501,9 @@ do
 				if not IsRetrieving(name) then return name end
 
 				-- criteria with sourceQuests data
-				local sourceQuests = t.sourceQuests;
-				if sourceQuests then
-					for k,id in ipairs(sourceQuests) do
+				local sourceQuest, sourceQuests = t.sourceQuest, t.sourceQuests;
+				if sourceQuest or sourceQuests then
+					for _,id in app.EachID(sourceQuest, sourceQuests) do
 						name = app.GetQuestName(id);
 						t.__questname = name
 						if not IsRetrieving(name) and not name:find("Quest #") then return name; end

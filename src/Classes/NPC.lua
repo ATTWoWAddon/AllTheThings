@@ -461,8 +461,8 @@ local function GetDisplayID(data)
 	local npcID = data.npcID
 	if npcID then return NPCDisplayIDFromID[npcID] end
 
-	local qgs = data.qgs
-	if qgs and #qgs > 0 then return NPCDisplayIDFromID[qgs[1]] end
+	local qg = app.FirstID(data.qg, data.qgs)
+	if qg then return NPCDisplayIDFromID[qg] end
 
 	local providers = data.providers
 	if providers and #providers > 0 then

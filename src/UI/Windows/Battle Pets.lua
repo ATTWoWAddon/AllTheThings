@@ -135,16 +135,13 @@ local function BuildBattlePets(data, flat)
 					if not battlepet.coords then battlepet.coords = {}; end
 					MergeCoords(battlepet.coords, coords);
 				end
-				if o.parent and not o.sourceQuests then
+				if o.parent and not o.sourceQuest and not o.sourceQuests then
 					local questID = GetRelativeValue(o, "questID");
 					if questID then
 						AddSourceQuest(battlepet, questID);
 					else
-						local sourceQuests = GetRelativeValue(o, "sourceQuests");
-						if sourceQuests then
-							for _,sourceQuestID in ipairs(sourceQuests) do
-								AddSourceQuest(battlepet, sourceQuestID);
-							end
+						for _,sourceQuestID in app.EachID(app.GetRelativeIDs(o, "sourceQuest", "sourceQuests")) do
+							AddSourceQuest(battlepet, sourceQuestID);
 						end
 					end
 				end
@@ -154,6 +151,8 @@ local function BuildBattlePets(data, flat)
 				app.Sort(sources, app.SortDefaults.Accessibility);
 			end
 			if sources[1] then
+				-- (its own source quest replaces those of the other sources, like a list of them does)
+				if sources[1].sourceQuest then battlepet.sourceQuests = nil; end
 				for key,value in pairs(sources[1]) do
 					-- the coords of every source are already merged
 					if key ~= "coords" then

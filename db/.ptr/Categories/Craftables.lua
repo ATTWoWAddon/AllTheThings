@@ -1941,11 +1941,11 @@ i(7428,{crs={684,768,1713},maps_disp={51,224},rwp=30100,u=2}),
 i(8368,{maps_disp={36},rwp=30100,u=2}),
 i(15416,{maps_disp={287}}),
 i(7286),
-i(15415,{crs={14020},description="Blizzard being Blizzard, Blue Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",maps_disp={287}}),
+i(15415,{cr=14020,description="Blizzard being Blizzard, Blue Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",maps_disp={287}}),
 i(12607),
 i(15412,{maps_disp={220}}),
 i(15408,{description="Can be skinned from scorpids in Silithus.",maps_disp={81}}),
-i(15414,{crs={14020},description="Blizzard being Blizzard, Red Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",maps_disp={287}}),
+i(15414,{cr=14020,description="Blizzard being Blizzard, Red Dragonscale is only obtainable from Chromaggus in Blackwing Lair. All other sources are removed.",maps_disp={287}}),
 i(8154,{maps_disp={71}}),
 i(8167,{maps_disp={64,71}}),
 i(8165,{maps_disp={220}})})}}),
@@ -7574,7 +7574,7 @@ flt(56,{
 i(82441),
 i(82447,{b=1})})}),
 h(-45,{
-q(31752,{isDaily=1,lvl=10,qgs={43929},g={
+q(31752,{isDaily=1,lvl=10,qg=43929,g={
 i(86623,{b=1,sym={{"select","itemID",87250,87251,41508,44413,15996,11826,4401,11825,21277}},g={
 i(97985,{awp=50300,b=1,lvl=40,rwp=70003,u=2}),
 p(1320,{b=1,itemID=103670,npcID=73011,spellID=147124}),
@@ -8048,7 +8048,7 @@ flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,requireSkill=356})})}),
 prof(182,{
 flt(101,{
-p(1432,{crs={95132},itemID=118595,npcID=83594,requireSkill=182,spellID=167394})}),
+p(1432,{cr=95132,itemID=118595,npcID=83594,requireSkill=182,spellID=167394})}),
 ah(2366,{type="s",g={
 i(111350,{b=1,description="This can drop from any herb gathering node on Draenor.",f=200,lvl=10,requireSkill=182,spellID=160319,g={
 r(158745,{collectible=false,rank=9,requireSkill=182,rwp=80001,u=2}),
@@ -8390,7 +8390,7 @@ i(114838,{lvl=35,rwp=60200,spellID=187573,u=2}),
 i(114837,{lvl=35,rwp=60200,spellID=188598,u=2}),
 i(122540,{awp=60100,lvl=35,rwp=60200,spellID=187574,u=2})})}),
 h(-45,{
-q(34774,{isDaily=1,lvl=10,qgs={77789},g={
+q(34774,{isDaily=1,lvl=10,qg=77789,g={
 ach(9071,{
 crit(25132,{achID=9071,id=1,providers={{"i",113994}}}),
 crit(25133,{achID=9071,id=2,providers={{"i",113995}}}),
@@ -9057,7 +9057,7 @@ i(133942,{f=55,lvl=40,spellID=202852})}),
 flt(56,{
 i(127004)})}),
 h(-45,{
-q(40753,{isDaily=1,lvl=45,qgs={101527},g={
+q(40753,{isDaily=1,lvl=45,qg=101527,g={
 i(132892,{b=1,sym={{"select","itemID",113258},{"pop"},{"select","itemID",136631,136630,136629,136632}},g={
 p(1806,{b=1,itemID=136911,npcID=99505,spellID=210683})}})}})})}}),
 x(8,{awp=80001,g={
@@ -10340,7 +10340,7 @@ i(164733,{awp=80105,b=1,lvl=50,requireSkill=197,spellID=282473}),
 i(158381,{f=55,lvl=40,spellID=267198}),
 i(159791,{f=55,requireSkill=197,spellID=268965})})}),
 h(-45,{awp=80200,g={
-q(56042,{isDaily=1,lvl=50,qgs={153897},g={
+q(56042,{isDaily=1,lvl=50,qg=153897,g={
 i(168740,{b=1,sym={{"select","itemID",132892},{"pop"}},g={
 i(170060,{b=1,spellID=303556,g={
 i(170055,{b=1}),
@@ -11737,11 +11737,11 @@ de(10964,{itemID=256170,spellID=1260069}),
 de(10965,{itemID=256171,spellID=1260070})}}),
 h(-26,{
 r(391185,{cost={{"i",200479,1}},description="Discovered only after obtaining all 5 Glimmers and then disenchanting a Sophic Amalgamation. Turn on +HQT Tracking to see which Glimmers you have already disenchanted",learnedAt=50,providers={{"s",13262}},requireSkill=333,skillID=2825,sourceQuests={71934,71935,71936,71937,71938}}),
-hqt(71936,{cost={{"i",201358,1}},providers={{"s",13262}},requireSkill=333,sourceQuests={71939}}),
-hqt(71937,{cost={{"i",201359,1}},providers={{"s",13262}},requireSkill=333,sourceQuests={71940}}),
-hqt(71934,{cost={{"i",201356,1}},providers={{"s",13262}},requireSkill=333,sourceQuests={71941}}),
-hqt(71935,{cost={{"i",201357,1}},providers={{"s",13262}},requireSkill=333,sourceQuests={71942}}),
-hqt(71938,{cost={{"i",201360,1}},providers={{"s",13262}},requireSkill=333,sourceQuests={71943}}),
+hqt(71936,{cost={{"i",201358,1}},providers={{"s",13262}},requireSkill=333,sourceQuest=71939}),
+hqt(71937,{cost={{"i",201359,1}},providers={{"s",13262}},requireSkill=333,sourceQuest=71940}),
+hqt(71934,{cost={{"i",201356,1}},providers={{"s",13262}},requireSkill=333,sourceQuest=71941}),
+hqt(71935,{cost={{"i",201357,1}},providers={{"s",13262}},requireSkill=333,sourceQuest=71942}),
+hqt(71938,{cost={{"i",201360,1}},providers={{"s",13262}},requireSkill=333,sourceQuest=71943}),
 hqt(71939,{an="i:201358",providers={{"i",201358}},requireSkill=333}),
 hqt(71940,{an="i:201359",providers={{"i",201359}},requireSkill=333}),
 hqt(71941,{an="i:201356",providers={{"i",201356}},requireSkill=333}),

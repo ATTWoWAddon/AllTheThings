@@ -15,14 +15,14 @@ prof(171,{awp=10100,g={
 x(1,{requireSkill=171}),
 x(2,{awp=20003,requireSkill=171,g={
 q(10906,{altQuests={10905,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10902,{altQuests={10897,10899},awp=20005,coords=19550458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qgs={19052},requireSkill=171,rwp=40300,sourceQuests={10906},g={
+q(10902,{altQuests={10897,10899},awp=20005,coords=19550458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,g={
 r(28677,{requireSkill=28677})}}),
 q(10905,{altQuests={10906,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10897,{altQuests={10899,10902},awp=20005,coords=19460441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qgs={17909},requireSkill=171,rwp=40300,sourceQuests={10905},g={
-qo(1,{crs={17975},providers={{"i",31744}},requireSkill=171}),
+q(10897,{altQuests={10899,10902},awp=20005,coords=19460441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,g={
+qo(1,{cr=17975,providers={{"i",31744}},requireSkill=171}),
 r(28675,{requireSkill=28675})}}),
 q(10907,{altQuests={10905,10906},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10899,{altQuests={10897,10902},awp=20005,coords=19530441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qgs={22427},requireSkill=171,rwp=40300,sourceQuests={10907},g={
+q(10899,{altQuests={10897,10902},awp=20005,coords=19530441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,g={
 r(28672,{requireSkill=28672})}})}})}}),
 prof(261,{c={3},description="Lets the Hunter train their pet with various abilities that they have learned.\n\nGets replaced by the Pet Talent Trees in Wrath.",lvl=10,rwp=30002,g={
 r(24493,{lvl=20,rank=1}),
@@ -46,7 +46,7 @@ r(26177,{crs={157,454,547,1191,1192},lvl=12,rank=2}),
 r(26178,{crs={345,4511,4512,4514},lvl=24,rank=3}),
 r(26179,{lvl=36,rank=4,u=1}),
 r(26201,{crs={5992,8303},lvl=48,rank=5}),
-r(27685,{crs={16117},lvl=60,rank=6}),
+r(27685,{cr=16117,lvl=60,rank=6}),
 r(16827,{crs={1196,1995,3106,3124,3281},lvl=10,rank=1}),
 r(16828,{crs={822,1130,1778,1961,1997,2163,2232,3108,3127,5823,15652,16348},lvl=10,rank=2}),
 r(16829,{crs={1189,1216,1225,2351,3619,3809,3812,4821,4822,6788,16349},lvl=16,rank=3}),
@@ -56,7 +56,7 @@ r(16832,{crs={731,922,1088,5268,5352,5422},lvl=40,rank=6}),
 r(3010,{crs={1816,5274,7099,7444,7455,8301,8958,9695,14343,14344},lvl=48,rank=7}),
 r(3009,{crs={7445,7456,17034,17039},lvl=57,rank=8}),
 r(27347,{crs={17129,18220,18257,20671,22100,22265},lvl=64,phase=17,rank=9}),
-r(25076,{crs={731},lvl=30,phase=17}),
+r(25076,{cr=731,lvl=30,phase=17}),
 r(1742,{crs={1199,1553,2042,2070,2321,2957,3035,3068,3121,3246},lvl=10,rank=1}),
 r(1753,{crs={2237,2323,2384,3241,3245,4067},lvl=15,rank=2}),
 r(1754,{crs={681,683,736,2385,4126,4538,4539},lvl=25,rank=3}),
@@ -76,7 +76,7 @@ r(23992,{lvl=20,rank=1}),
 r(24439,{lvl=30,rank=2}),
 r(24444,{lvl=40,rank=3}),
 r(24445,{lvl=50,rank=4}),
-r(27351,{crs={21864},lvl=60,phase=17,rank=5}),
+r(27351,{cr=21864,lvl=60,phase=17,rank=5}),
 r(24446,{lvl=20,rank=1}),
 r(24447,{lvl=30,rank=2}),
 r(24448,{lvl=40,rank=3}),
@@ -89,12 +89,12 @@ r(24597,{crs={9696,18033,18476,20058,20330,21956},lvl=56,rank=4}),
 r(35299,{crs={524,1126,1985,2954,2966,3099},phase=17,rank=1}),
 r(35300,{crs={157,1190,3100,3225,17199},lvl=8,phase=17,rank=2}),
 r(35302,{crs={547,1192,17527},lvl=16,phase=17,rank=3}),
-r(35303,{crs={345},lvl=24,phase=17,rank=4}),
+r(35303,{cr=345,lvl=24,phase=17,rank=4}),
 r(35304,{lvl=32,phase=17,rank=5,u=1}),
 r(35305,{lvl=40,phase=17,rank=6,u=1}),
-r(35306,{crs={5992},lvl=48,phase=17,rank=7}),
+r(35306,{cr=5992,lvl=48,phase=17,rank=7}),
 r(35307,{crs={16117,16934,19189,19349},lvl=56,phase=17,rank=8}),
-r(35308,{crs={22123},lvl=63,phase=17,rank=9}),
+r(35308,{cr=22123,lvl=63,phase=17,rank=9}),
 r(4187,{lvl=10,rank=1}),
 r(4188,{lvl=12,rank=2}),
 r(4189,{lvl=18,rank=3}),
@@ -114,7 +114,7 @@ r(14919,{lvl=40,rank=5}),
 r(14920,{lvl=50,rank=6}),
 r(14921,{lvl=60,rank=7}),
 r(27047,{lvl=70,phase=17,rank=8}),
-r(24844,{awp=20001,crs={20797},lvl=10,rank=1}),
+r(24844,{awp=20001,cr=20797,lvl=10,rank=1}),
 r(25008,{crs={3247,3249,3424,3630,3631,5056,5756},lvl=15,rank=2}),
 r(25009,{crs={3472,4117,4118,4119},lvl=25,rank=3}),
 r(25010,{crs={4347,4348,5307,5308},lvl=41,rank=4}),
@@ -129,7 +129,7 @@ r(24553,{lvl=36,rank=6}),
 r(24554,{lvl=42,rank=7}),
 r(24555,{lvl=48,rank=8}),
 r(24629,{lvl=54,rank=9}),
-r(24630,{crs={22100},lvl=60,rank=10}),
+r(24630,{cr=22100,lvl=60,rank=10}),
 r(27362,{lvl=70,phase=17,rank=11}),
 r(24492,{lvl=20,rank=1}),
 r(24502,{lvl=30,rank=2}),
@@ -147,7 +147,7 @@ r(24583,{crs={4139,4140,4696,4697,4699,5937,7078},lvl=30,rank=2}),
 r(24586,{crs={5422,5423,5424,5988,7405,7803,8926,9691,9695,11735},lvl=40,rank=3}),
 r(24587,{crs={9698,11736,11737,14476},lvl=56,rank=4}),
 r(27361,{crs={21864,22100},lvl=64,phase=17,rank=5}),
-r(24423,{crs={154},lvl=16,rank=1}),
+r(24423,{cr=154,lvl=16,rank=1}),
 r(24577,{crs={4158,4694,4861},lvl=32,rank=2}),
 r(24578,{crs={1809,7097,8927},lvl=48,rank=3}),
 r(24579,{crs={7456,8602,17035},lvl=56,rank=4}),
@@ -178,7 +178,7 @@ cat(224,{requireSkill=164,g={
 r(36122,{learnedAt=260,phase=17,requireSkill=9788}),
 r(36124,{learnedAt=260,phase=17,requireSkill=9788})}})}}),
 prof(9787,{description="These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.\n\nNOTE: You may only have one of these specializations active per character. If you wish to finish your collection, you must level several Blacksmiths and complete the opposing specialization(s).",rwp=40001,sourceQuests={5284,5302},g={
-prof(17041,{awp=20003,description="These items can only be crafted by Master Axesmith specialized Weaponsmiths.",sourceQuests={5306},g={
+prof(17041,{awp=20003,description="These items can only be crafted by Master Axesmith specialized Weaponsmiths.",sourceQuest=5306,g={
 r(34542,{learnedAt=375,phase=17,requireSkill=17041}),
 r(36261,{learnedAt=375,phase=17,requireSkill=17041}),
 r(34543,{learnedAt=350,phase=17,requireSkill=17041}),
@@ -187,7 +187,7 @@ r(36135,{learnedAt=330,phase=17,requireSkill=17041}),
 r(36134,{learnedAt=330,phase=17,requireSkill=17041}),
 r(34541,{learnedAt=350,phase=17,requireSkill=17041}),
 r(36260,{learnedAt=375,phase=17,requireSkill=17041})}}),
-prof(17040,{awp=20003,description="These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",sourceQuests={5305},g={
+prof(17040,{awp=20003,description="These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",sourceQuest=5305,g={
 r(34548,{learnedAt=375,phase=17,requireSkill=17040}),
 r(34546,{learnedAt=375,phase=17,requireSkill=17040}),
 r(36262,{learnedAt=375,phase=17,requireSkill=17040}),
@@ -196,7 +196,7 @@ r(36137,{learnedAt=330,phase=17,requireSkill=17040}),
 r(36136,{learnedAt=330,phase=17,requireSkill=17040}),
 r(36263,{learnedAt=375,phase=17,requireSkill=17040}),
 r(34547,{learnedAt=350,phase=17,requireSkill=17040})}}),
-prof(17039,{awp=20003,description="These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",sourceQuests={5307},g={
+prof(17039,{awp=20003,description="These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",sourceQuest=5307,g={
 r(36258,{learnedAt=375,phase=17,requireSkill=17039}),
 r(34537,{learnedAt=375,phase=17,requireSkill=17039}),
 r(34535,{learnedAt=350,phase=17,requireSkill=17039}),
@@ -211,10 +211,10 @@ r(36128,{learnedAt=260,phase=17,requireSkill=9787}),
 r(36126,{learnedAt=260,phase=17,requireSkill=9787})}})}}),
 x(1,{awp=10100,requireSkill=164,g={
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords=14550502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={5164},r=2,requireSkill=164,rwp=40003}),
-q(5301,{altQuests={5283,5284,5302},coords=14540798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={11177},r=1,requireSkill=164,rwp=40003}),
-q(5284,{altQuests={5283,5301,5302},coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11146},r=2,requireSkill=164,rwp=40003}),
-q(5302,{altQuests={5283,5284,5301},coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11178},r=1,requireSkill=164,rwp=40003})}})}})}),
+q(5283,{altQuests={5284,5301,5302},coords=14550502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,rwp=40003}),
+q(5301,{altQuests={5283,5284,5302},coords=14540798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,rwp=40003}),
+q(5284,{altQuests={5283,5301,5302},coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=40003}),
+q(5302,{altQuests={5283,5284,5301},coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=40003})}})}})}),
 prof(185,{awp=10100,g={
 x(1,{requireSkill=185,g={
 ach(123,{requireSkill=185}),
@@ -651,12 +651,12 @@ r(35587,{learnedAt=375,phase=17,requireSkill=165})}}),
 cat(936,{requireSkill=165,g={
 r(36075,{learnedAt=260,phase=17,requireSkill=10660})}})}}),
 h(-45,{lvl=40,requireSkill=165,rwp=40003,g={
-q(5141,{altQuests={5143,5144},coords=14470374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7866},r=2,requireSkill=165}),
-q(5145,{altQuests={5146,5148},coords=14180626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7867},r=1,requireSkill=165}),
-q(5144,{altQuests={5141,5143},coords=14270636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7868},r=2,requireSkill=165}),
-q(5146,{altQuests={5145,5148},coords=14170282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7869},r=1,requireSkill=165}),
-q(5143,{altQuests={5141,5144},coords=14440894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7870},r=2,requireSkill=165,sourceQuests={2853}}),
-q(5148,{altQuests={5145,5146},coords=14340366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7871},r=1,requireSkill=165,sourceQuests={2860}})}})}}),
+q(5141,{altQuests={5143,5144},coords=14470374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7866,r=2,requireSkill=165}),
+q(5145,{altQuests={5146,5148},coords=14180626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7867,r=1,requireSkill=165}),
+q(5144,{altQuests={5141,5143},coords=14270636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7868,r=2,requireSkill=165}),
+q(5146,{altQuests={5145,5148},coords=14170282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7869,r=1,requireSkill=165}),
+q(5143,{altQuests={5141,5144},coords=14440894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7870,r=2,requireSkill=165,sourceQuest=2853}),
+q(5148,{altQuests={5145,5146},coords=14340366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7871,r=1,requireSkill=165,sourceQuest=2860})}})}}),
 x(2,{awp=20003,requireSkill=165})}}),
 prof(633,{awp=10100,c={4},description="Lockpicking needs to be leveled up by practicing on lockboxes found in the world and junkboxes looted by using your pickpocket ability on appropriately leveled mobs.",DontEnforceSkillRequirements=1,OnTooltip=_.OnTooltipDB.ForLockpicking,OnUpdate=_.OnUpdateDB.ForLockpicking,g={
 r(1804,{c={4},providers={{"i",5060}}}),
@@ -739,16 +739,16 @@ prof(197,{
 h(-823,{coords={14400600007200,14530210005300,14570387008520,19420131302623,19520450202354},requireSkill=197,sym={{"select","itemID",14342}}}),
 x(2,{awp=20003,requireSkill=197,g={
 h(-45,{awp=20005,phase=17,requireSkill=197,rwp=40003,g={
-q(10831,{altQuests={10832,10833},coords=19550665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={1946},qgs={22208},requireSkill=197,g={
+q(10831,{altQuests={10832,10833},coords=19550665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={1946},qg=22208,requireSkill=197,g={
 qo(1,{coords=19460800006500,providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197}),
 r(26798,{requireSkill=197}),
 i(31522,{q=1,requireSkill=197,g={
 i(31524,{q=1,requireSkill=197}),
 i(31525,{q=1,requireSkill=197})}})}}),
-q(10833,{altQuests={10831,10832},coords=19550666006820,description="Upon finishing this quest, you will become a Shadoweave Tailor.",lvl=60,maps={1948},qgs={22212},requireSkill=197,g={
+q(10833,{altQuests={10831,10832},coords=19550666006820,description="Upon finishing this quest, you will become a Shadoweave Tailor.",lvl=60,maps={1948},qg=22212,requireSkill=197,g={
 qo(1,{coords=19480580007100,providers={{"i",31736}},requireSkill=197}),
 r(26801,{requireSkill=197})}}),
-q(10832,{altQuests={10831,10833},coords=19550666006840,description="Upon finishing this quest, you will become a Spellfire Tailor.",lvl=60,maps={1953},qgs={22213},requireSkill=197,g={
-qo(1,{crs={22408},providers={{"i",31741},{"i",31742}},requireSkill=197}),
+q(10832,{altQuests={10831,10833},coords=19550666006840,description="Upon finishing this quest, you will become a Spellfire Tailor.",lvl=60,maps={1953},qg=22213,requireSkill=197,g={
+qo(1,{cr=22408,providers={{"i",31741},{"i",31742}},requireSkill=197}),
 r(26797,{requireSkill=197})}})}})}})})}})
 end)

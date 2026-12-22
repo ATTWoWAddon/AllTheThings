@@ -26,10 +26,16 @@ local function Cache(field, id, o)
 end
 local function Add(o, parent)
 	o.parent = parent
+	-- The Parser writes a single ID without a list (see app.SINGLE_ID_FIELDS)
+	if single then
+		for one,many in pairs({ qs = "qss", sourceQuest = "sourceQuests" }) do
+			if o[many] and #o[many] == 1 then o[one] = o[many][1]; o[many] = nil end
+		end
+	end
 	if o.questID then Cache("questID", o.questID, o) end
 	if o.itemID then Cache("itemID", o.itemID, o) end
-	for _,id in ipairs(o.sourceQuests or {}) do Cache("sourceQuestID", id, o) end
-	for _,id in ipairs(o.qss or {}) do Cache("qItemID", id, o) end
+	for _,id in ipairs(o.sourceQuests or { o.sourceQuest }) do Cache("sourceQuestID", id, o) end
+	for _,id in ipairs(o.qss or { o.qs }) do Cache("qItemID", id, o) end
 	for _,p in ipairs(o.providers or {}) do if p[1] == "i" then Cache("qItemID", p[2], o) end end
 	for _,child in ipairs(o.g or {}) do Add(child, o) end
 	return o
@@ -51,6 +57,7 @@ local function Clone(o, ignoreChildren)
 end
 
 local layout, reports
+local single
 local app = {
 	EmptyTable = {},
 	ReturnTrue = function() return true end,
@@ -72,6 +79,7 @@ local app = {
 		table.insert(p.g, index or (#p.g + 1), o)
 	end,
 }
+assert(loadfile(root .. "/lib/Table.lua"))("ATT", app)
 app.NestObjects = function(p, g) for i=1,#g do app.NestObject(p, g[i]) end end
 local env = setmetatable({
 	app = app,
@@ -108,8 +116,12 @@ local function Chain(name, database, questID)
 	return table.concat(Rows(group.g and group.g[1].g, {}), " "), group
 end
 local function Expect(name, database, questID, expected, message)
-	local actual = Chain(name, database, questID)
-	check(actual == expected, message .. ": expected '" .. expected .. "', got '" .. actual .. "'")
+	-- both ways the source quests and starter items can be stored
+	for _,form in ipairs({ "lists", "single IDs" }) do
+		single = form == "single IDs"
+		local actual = Chain(name, database, questID)
+		check(actual == expected, message .. " (" .. form .. "): expected '" .. expected .. "', got '" .. actual .. "'")
+	end
 end
 
 -- Quest 1 rewards Item 10, which starts quest 2, which quest 3 requires

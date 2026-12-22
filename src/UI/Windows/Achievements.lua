@@ -207,7 +207,7 @@ local function BuildAchievements(data, flat)
 				end
 				if mostAccessibleSource.parent then
 					achievement.sourceParent = mostAccessibleSource.parent;
-					if not mostAccessibleSource.sourceQuests then
+					if not mostAccessibleSource.sourceQuest and not mostAccessibleSource.sourceQuests then
 						local questID = GetRelativeValue(mostAccessibleSource, "questID");
 						if questID then
 							if not achievement.sourceQuests then
@@ -217,21 +217,8 @@ local function BuildAchievements(data, flat)
 								achievement.sourceQuests[#achievement.sourceQuests+1] = questID
 							end
 						else
-							local sourceQuests = GetRelativeValue(mostAccessibleSource, "sourceQuests");
-							if sourceQuests then
-								if not achievement.sourceQuests then
-									achievement.sourceQuests = {};
-									for k,questID in ipairs(sourceQuests) do
-										achievement.sourceQuests[#achievement.sourceQuests+1] = questID
-									end
-								else
-									for k,questID in ipairs(sourceQuests) do
-										if not contains(achievement.sourceQuests, questID) then
-											achievement.sourceQuests[#achievement.sourceQuests+1] = questID
-										end
-									end
-								end
-							end
+							-- (the achievement has none itself: they are those of its source, which has none either)
+							achievement.sourceQuests = app.ListIDs(app.GetRelativeIDs(mostAccessibleSource, "sourceQuest", "sourceQuests"));
 						end
 					end
 				end

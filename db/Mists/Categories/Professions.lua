@@ -72,7 +72,7 @@ crit(15054,{achID=5191,id=3,providers={{"i",63407}}}),
 crit(15055,{achID=5191,id=4,providers={{"i",64356}}}),
 crit(15057,{achID=5191,id=6,providers={{"i",64381}}}),
 crit(15099,{achID=5191,id=7,providers={{"i",64648}}})}})}}),
-h(-58,{awp=50004,coords=3900836003100,crs={64922},requireSkill=794,g={
+h(-58,{awp=50004,coords=3900836003100,cr=64922,requireSkill=794,g={
 i(87534,{b=1,cost={{"i",87399,1}},q=1,requireSkill=794,g={
 cu(398,{requireSkill=794})}}),
 i(87533,{b=1,cost={{"i",87399,1}},q=1,requireSkill=794,g={
@@ -185,63 +185,63 @@ crit(20630,{achID=7331,id=2,providers={{"i",79899}}}),
 crit(20631,{achID=7331,id=3,providers={{"i",79900}}})}})}}),
 h(-45,{requireSkill=794,g={
 h(-497,{awp=50200,requireSkill=794,g={
-q(32686,{qss={95383},requireSkill=794,g={
+q(32686,{qs=95383,requireSkill=794,g={
 crit(22947,{achID=8219,id=1})}}),
-q(32687,{qss={95384},requireSkill=794,g={
+q(32687,{qs=95384,requireSkill=794,g={
 crit(22948,{achID=8219,id=2})}}),
-q(32688,{qss={95385},requireSkill=794,g={
+q(32688,{qs=95385,requireSkill=794,g={
 crit(22949,{achID=8219,id=3})}}),
-q(32689,{qss={95386},requireSkill=794,g={
+q(32689,{qs=95386,requireSkill=794,g={
 crit(22950,{achID=8219,id=4})}}),
-q(32690,{qss={95387},requireSkill=794,g={
+q(32690,{qs=95387,requireSkill=794,g={
 crit(22951,{achID=8219,id=5})}}),
-q(32691,{qss={95388},requireSkill=794,g={
+q(32691,{qs=95388,requireSkill=794,g={
 crit(22952,{achID=8219,id=6})}}),
-q(32692,{qss={95389},requireSkill=794,g={
+q(32692,{qs=95389,requireSkill=794,g={
 crit(22953,{achID=8219,id=7})}}),
-q(32693,{qss={95390},requireSkill=794,g={
+q(32693,{qs=95390,requireSkill=794,g={
 crit(22954,{achID=8219,id=8})}})}}),
 h(-498,{requireSkill=794,g={
-q(31793,{qss={89176},requireSkill=794,g={
+q(31793,{qs=89176,requireSkill=794,g={
 crit(21970,{achID=7612,id=8})}}),
-q(31791,{qss={89174},requireSkill=794,g={
+q(31791,{qs=89174,requireSkill=794,g={
 crit(21967,{achID=7612,id=6})}}),
-q(31792,{qss={89175},requireSkill=794,g={
+q(31792,{qs=89175,requireSkill=794,g={
 crit(21969,{achID=7612,id=7})}}),
-q(31786,{qss={89169},requireSkill=794,g={
+q(31786,{qs=89169,requireSkill=794,g={
 crit(21954,{achID=7612,id=1})}}),
-q(31794,{qss={85477},requireSkill=794,g={
+q(31794,{qs=85477,requireSkill=794,g={
 crit(21971,{achID=7612,id=9})}}),
-q(31787,{qss={89170},requireSkill=794,g={
+q(31787,{qs=89170,requireSkill=794,g={
 crit(21956,{achID=7612,id=2})}}),
-q(31805,{qss={89209},requireSkill=794,g={
+q(31805,{qs=89209,requireSkill=794,g={
 crit(21972,{achID=7612,id=10})}}),
-q(31789,{qss={89172},requireSkill=794,g={
+q(31789,{qs=89172,requireSkill=794,g={
 crit(21960,{achID=7612,id=4})}}),
-q(31788,{qss={89171},requireSkill=794,g={
+q(31788,{qs=89171,requireSkill=794,g={
 crit(21958,{achID=7612,id=3})}}),
-q(31790,{qss={89173},requireSkill=794,g={
+q(31790,{qs=89173,requireSkill=794,g={
 crit(21965,{achID=7612,id=5})}})}}),
 h(-500,{requireSkill=794,g={
-q(31802,{qss={89183},requireSkill=794,g={
+q(31802,{qs=89183,requireSkill=794,g={
 crit(21980,{achID=7612,id=18})}}),
-q(31800,{qss={89181},requireSkill=794,g={
+q(31800,{qs=89181,requireSkill=794,g={
 crit(21978,{achID=7612,id=16})}}),
-q(31799,{qss={89180},requireSkill=794,g={
+q(31799,{qs=89180,requireSkill=794,g={
 crit(21977,{achID=7612,id=15})}}),
-q(31796,{qss={85558},requireSkill=794,g={
+q(31796,{qs=85558,requireSkill=794,g={
 crit(21974,{achID=7612,id=12})}}),
-q(31801,{qss={89182},requireSkill=794,g={
+q(31801,{qs=89182,requireSkill=794,g={
 crit(21979,{achID=7612,id=17})}}),
-q(31795,{qss={85557},requireSkill=794,g={
+q(31795,{qs=85557,requireSkill=794,g={
 crit(21973,{achID=7612,id=11})}}),
-q(31803,{qss={89184},requireSkill=794,g={
+q(31803,{qs=89184,requireSkill=794,g={
 crit(21981,{achID=7612,id=19})}}),
-q(31804,{qss={89185},requireSkill=794,g={
+q(31804,{qs=89185,requireSkill=794,g={
 crit(21982,{achID=7612,id=20})}}),
-q(31797,{qss={89178},requireSkill=794,g={
+q(31797,{qs=89178,requireSkill=794,g={
 crit(21975,{achID=7612,id=13})}}),
-q(31798,{qss={89179},requireSkill=794,g={
+q(31798,{qs=89179,requireSkill=794,g={
 crit(21976,{achID=7612,id=14})}})}})}})}})}}),
 h(-12,{awp=10100,g={
 x(1,{
@@ -300,20 +300,20 @@ q(29482,{coords={840556008580,850556004580,870666005500,880468003360,89054000386
 r(28672,{requireSkill=28672})}})}})}}),
 x(2,{awp=20003,requireSkill=171,g={
 q(10906,{altQuests={10905,10907},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10902,{altQuests={10897,10899},awp=20005,coords=1110458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qgs={19052},requireSkill=171,rwp=40300,sourceQuests={10906},u=2,g={
+q(10902,{altQuests={10897,10899},awp=20005,coords=1110458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,u=2,g={
 r(28677,{requireSkill=28677,u=2})}}),
 q(10905,{altQuests={10906,10907},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10897,{altQuests={10899,10902},awp=20005,coords=1020441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qgs={17909},requireSkill=171,rwp=40300,sourceQuests={10905},u=2,g={
-qo(1,{crs={17975},providers={{"i",31744}},requireSkill=171,u=2}),
+q(10897,{altQuests={10899,10902},awp=20005,coords=1020441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,u=2,g={
+qo(1,{cr=17975,providers={{"i",31744}},requireSkill=171,u=2}),
 r(28675,{requireSkill=28675,u=2})}}),
 q(10907,{altQuests={10905,10906},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10899,{altQuests={10897,10902},awp=20005,coords=1090441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qgs={22427},requireSkill=171,rwp=40300,sourceQuests={10907},u=2,g={
+q(10899,{altQuests={10897,10902},awp=20005,coords=1090441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,u=2,g={
 r(28672,{requireSkill=28672,u=2})}})}}),
 x(3,{awp=30003,requireSkill=171,g={
-q(14151,{awp=30200,coords=1250424003200,phase=32,qgs={28703},repeatable=1,requireSkill=171,g={
+q(14151,{awp=30200,coords=1250424003200,phase=32,qg=28703,repeatable=1,requireSkill=171,g={
 r(66659,{learnedAt=440,requireSkill=171})}})}}),
 x(5,{awp=50004,requireSkill=171,g={
-q(30597,{cost={{"i",72238,3}},maps={424},qss={80240},requireSkill=171,rwp=50200,u=2,g={
+q(30597,{cost={{"i",72238,3}},maps={424},qs=80240,requireSkill=171,rwp=50200,u=2,g={
 i(80240,{b=1,lvl=85,q=3,requireSkill=171,u=2}),
 i(75274,{b=1,f=53,lvl=85,q=3,requireSkill=171,u=2})}})}})}}),
 prof(164,{
@@ -333,7 +333,7 @@ r(36122,{learnedAt=260,phase=17,requireSkill=9788,u=2}),
 r(55187,{learnedAt=415,phase=30,requireSkill=164,u=2}),
 r(36124,{learnedAt=260,phase=17,requireSkill=9788,u=2})}})}}),
 prof(9787,{description="These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.\n\nNOTE: You may only have one of these specializations active per character. If you wish to finish your collection, you must level several Blacksmiths and complete the opposing specialization(s).",rwp=40001,sourceQuests={5284,5302},u=2,g={
-prof(17041,{awp=20003,description="These items can only be crafted by Master Axesmith specialized Weaponsmiths.",sourceQuests={5306},u=2,g={
+prof(17041,{awp=20003,description="These items can only be crafted by Master Axesmith specialized Weaponsmiths.",sourceQuest=5306,u=2,g={
 r(34542,{learnedAt=375,phase=17,requireSkill=17041,u=2}),
 r(36261,{learnedAt=375,phase=17,requireSkill=17041,u=2}),
 r(34543,{learnedAt=350,phase=17,requireSkill=17041,u=2}),
@@ -342,7 +342,7 @@ r(36135,{awp=70105,learnedAt=330,phase=17,requireSkill=17041,u=2}),
 r(36134,{awp=70105,learnedAt=330,phase=17,requireSkill=17041,u=2}),
 r(34541,{learnedAt=350,phase=17,requireSkill=17041,u=2}),
 r(36260,{learnedAt=375,phase=17,requireSkill=17041,u=2})}}),
-prof(17040,{awp=20003,description="These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",sourceQuests={5305},u=2,g={
+prof(17040,{awp=20003,description="These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",sourceQuest=5305,u=2,g={
 r(34548,{learnedAt=375,phase=17,requireSkill=17040,u=2}),
 r(34546,{learnedAt=375,phase=17,requireSkill=17040,u=2}),
 r(36262,{learnedAt=375,phase=17,requireSkill=17040,u=2}),
@@ -351,7 +351,7 @@ r(36137,{awp=70105,learnedAt=330,phase=17,requireSkill=17040,u=2}),
 r(36136,{awp=70105,learnedAt=330,phase=17,requireSkill=17040,u=2}),
 r(36263,{learnedAt=375,phase=17,requireSkill=17040,u=2}),
 r(34547,{learnedAt=350,phase=17,requireSkill=17040,u=2})}}),
-prof(17039,{awp=20003,description="These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",sourceQuests={5307},u=2,g={
+prof(17039,{awp=20003,description="These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",sourceQuest=5307,u=2,g={
 r(36258,{learnedAt=375,phase=17,requireSkill=17039,u=2}),
 r(34537,{learnedAt=375,phase=17,requireSkill=17039,u=2}),
 r(34535,{learnedAt=350,phase=17,requireSkill=17039,u=2}),
@@ -368,10 +368,10 @@ r(36128,{learnedAt=260,phase=17,requireSkill=9787,u=2}),
 r(36126,{learnedAt=260,phase=17,requireSkill=9787,u=2})}})}}),
 x(1,{awp=10100,requireSkill=164,g={
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords=870502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={5164},r=2,requireSkill=164,rwp=40003,u=2}),
-q(5301,{altQuests={5283,5284,5302},coords=850798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qgs={11177},r=1,requireSkill=164,rwp=40003,u=2}),
-q(5284,{altQuests={5283,5301,5302},coords=870498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11146},r=2,requireSkill=164,rwp=40003,u=2}),
-q(5302,{altQuests={5283,5284,5301},coords=850796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qgs={11178},r=1,requireSkill=164,rwp=40003,u=2})}})}}),
+q(5283,{altQuests={5284,5301,5302},coords=870502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,rwp=40003,u=2}),
+q(5301,{altQuests={5283,5284,5302},coords=850798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,rwp=40003,u=2}),
+q(5284,{altQuests={5283,5301,5302},coords=870498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=40003,u=2}),
+q(5302,{altQuests={5283,5284,5301},coords=850796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=40003,u=2})}})}}),
 x(5,{awp=50004,requireSkill=164})}),
 prof(185,{awp=10100,g={
 h(-12,{awp=30002,requireSkill=185,g={
@@ -629,7 +629,7 @@ crit(20583,{achID=7327,id=39,providers={{"s",104312}}}),
 crit(20563,{achID=7327,id=40,providers={{"s",104298}}}),
 crit(20564,{achID=7327,id=41,providers={{"s",104299}}}),
 crit(20565,{achID=7327,id=42,providers={{"s",104300}}})}}),
-ah(1357,{description="Summon Nomi once per day using your Cooking School Bell, complete the daily he gives and you'll soon (42+ days later), earn your Apron.\n\nThen this little bastard will learn nothing and burn all of your food in Dalaran.",providers={{"i",86425}},requireSkill=185,sourceQuests={31521},type="fa",g={
+ah(1357,{description="Summon Nomi once per day using your Cooking School Bell, complete the daily he gives and you'll soon (42+ days later), earn your Apron.\n\nThen this little bastard will learn nothing and burn all of your food in Dalaran.",providers={{"i",86425}},requireSkill=185,sourceQuest=31521,type="fa",g={
 h(-12,{requireSkill=185,g={
 ach(7325,{requireSkill=185,g={
 crit(20537,{achID=7325,id=1,providers={{"i",86425}}})}})}}),
@@ -637,54 +637,54 @@ h(-31,{requireSkill=185,g={
 faction(1357,{providers={{"n",64337}},requireSkill=185,g={
 crit(20538,{achID=7325,id=2})}})}}),
 h(-45,{requireSkill=185,g={
-q(31820,{minReputation={1357,6},qgs={64337},requireSkill=185,g={
-heir(86468,{b=2,f=9,q=7,requireSkill=185,sourceID=271694,sourceQuests={31820}})}}),
-q(31337,{isDaily=1,minReputation={1357,6},qgs={64337},requireSkill=185,g={
+q(31820,{minReputation={1357,6},qg=64337,requireSkill=185,g={
+heir(86468,{b=2,f=9,q=7,requireSkill=185,sourceID=271694,sourceQuest=31820})}}),
+q(31337,{isDaily=1,minReputation={1357,6},qg=64337,requireSkill=185,g={
 cu(402,{requireSkill=185}),
 i(90735,{b=1,q=1,requireSkill=185})}}),
-q(31332,{isDaily=1,maxReputation={1357,2},minReputation={1357,1},qgs={64337},requireSkill=185,g={
+q(31332,{isDaily=1,maxReputation={1357,2},minReputation={1357,1},qg=64337,requireSkill=185,g={
 qo(1,{providers={{"i",74660}},requireSkill=185})}}),
-q(31333,{isDaily=1,maxReputation={1357,3},minReputation={1357,2},qgs={64337},requireSkill=185,g={
+q(31333,{isDaily=1,maxReputation={1357,3},minReputation={1357,2},qg=64337,requireSkill=185,g={
 qo(1,{providers={{"i",74854}},requireSkill=185})}}),
-q(31334,{isDaily=1,maxReputation={1357,4},minReputation={1357,3},qgs={64337},requireSkill=185,g={
+q(31334,{isDaily=1,maxReputation={1357,4},minReputation={1357,3},qg=64337,requireSkill=185,g={
 qo(1,{providers={{"i",74866}},requireSkill=185})}}),
-q(31335,{isDaily=1,maxReputation={1357,5},minReputation={1357,4},qgs={64337},requireSkill=185,g={
+q(31335,{isDaily=1,maxReputation={1357,5},minReputation={1357,4},qg=64337,requireSkill=185,g={
 qo(1,{providers={{"i",85583}},requireSkill=185})}}),
-q(31336,{isDaily=1,maxReputation={1357,6},minReputation={1357,5},qgs={64337},requireSkill=185,g={
+q(31336,{isDaily=1,maxReputation={1357,6},minReputation={1357,5},qg=64337,requireSkill=185,g={
 qo(1,{providers={{"i",74851}},requireSkill=185})}})}})}}),
 h(-45,{requireSkill=185,g={
-q(31281,{coords=3760536005120,cost={{"i",86057,5}},qgs={64231},requireSkill=185}),
-q(31302,{coords=3760536005120,cost={{"i",86069,5}},qgs={64231},requireSkill=185,sourceQuests={31281}}),
-q(31479,{coords=3760536005120,cost={{"i",74845,1}},qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31281,{coords=3760536005120,cost={{"i",86057,5}},qg=64231,requireSkill=185}),
+q(31302,{coords=3760536005120,cost={{"i",86069,5}},qg=64231,requireSkill=185,sourceQuest=31281}),
+q(31479,{coords=3760536005120,cost={{"i",74845,1}},qg=64231,requireSkill=185,sourceQuest=31302,g={
 r(125589,{requireSkill=185})}}),
-q(31480,{coords=3760532005220,cost={{"i",75026,1}},qgs={58717},requireSkill=185,sourceQuests={31479}}),
-q(31311,{coords=3760536005120,cost={{"i",74833,5}},qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31480,{coords=3760532005220,cost={{"i",75026,1}},qg=58717,requireSkill=185,sourceQuest=31479}),
+q(31311,{coords=3760536005120,cost={{"i",74833,5}},qg=64231,requireSkill=185,sourceQuest=31302,g={
 r(124694,{requireSkill=185})}}),
-q(31467,{coords=3760530005130,cost={{"i",74642,5}},qgs={58712},requireSkill=185,sourceQuests={31311}}),
-q(31478,{coords=3760536005120,cost={{"i",74839,5}},qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31467,{coords=3760530005130,cost={{"i",74642,5}},qg=58712,requireSkill=185,sourceQuest=31311}),
+q(31478,{coords=3760536005120,cost={{"i",74839,5}},qg=64231,requireSkill=185,sourceQuest=31302,g={
 r(125588,{requireSkill=185})}}),
-q(31477,{coords=3760534005160,cost={{"i",74654,5}},qgs={58716},requireSkill=185,sourceQuests={31478}}),
-q(31472,{coords=3760536005120,cost={{"i",74856,5}},qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31477,{coords=3760534005160,cost={{"i",74654,5}},qg=58716,requireSkill=185,sourceQuest=31478}),
+q(31472,{coords=3760536005120,cost={{"i",74856,5}},qg=64231,requireSkill=185,sourceQuest=31302,g={
 r(125586,{requireSkill=185})}}),
-q(31474,{coords=3760525005160,cost={{"i",74644,5}},qgs={58714},requireSkill=185,sourceQuests={31472}}),
-q(31475,{coords=3760536005120,cost={{"i",74857,5}},qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31474,{coords=3760525005160,cost={{"i",74644,5}},qg=58714,requireSkill=185,sourceQuest=31472}),
+q(31475,{coords=3760536005120,cost={{"i",74857,5}},qg=64231,requireSkill=185,sourceQuest=31302,g={
 r(125587,{requireSkill=185})}}),
-q(31476,{coords=3760525005170,cost={{"i",74651,5}},qgs={58715},requireSkill=185,sourceQuests={31475}}),
-q(31470,{coords=3760536005120,cost={{"i",74841,5}},qgs={64231},requireSkill=185,sourceQuests={31302},g={
+q(31476,{coords=3760525005170,cost={{"i",74651,5}},qg=58715,requireSkill=185,sourceQuest=31475}),
+q(31470,{coords=3760536005120,cost={{"i",74841,5}},qg=64231,requireSkill=185,sourceQuest=31302,g={
 r(125584,{requireSkill=185})}}),
-q(31471,{coords=3760527005200,cost={{"i",74643,5}},qgs={58713},requireSkill=185,sourceQuests={31470}}),
-q(31536,{coords=3760535005120,cost={{"i",87658,1}},qgs={64395},requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
+q(31471,{coords=3760527005200,cost={{"i",74643,5}},qg=58713,requireSkill=185,sourceQuest=31470}),
+q(31536,{coords=3760535005120,cost={{"i",87658,1}},qg=64395,requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
 ah(145062,{awp=50400,phase=54,requireSkill=185,type="s",g={
 q(33018,{coords=5540521004650,providers={{"o",221376}},requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
-q(33020,{coords=5540412007340,maps={429,430},qgs={72426},requireSkill=185,sourceQuests={33018}}),
-q(33107,{coords=4290688005840,maps={430},modelScale=2,providers={{"o",221413}},requireSkill=185,sourceQuests={33020}}),
-q(33021,{coords=3760536005120,qgs={64231},requireSkill=185,sourceQuests={33107}}),
-q(33022,{coords=3760536005120,qgs={64231},requireSkill=185,sourceQuests={33021},g={
+q(33020,{coords=5540412007340,maps={429,430},qg=72426,requireSkill=185,sourceQuest=33018}),
+q(33107,{coords=4290688005840,maps={430},modelScale=2,providers={{"o",221413}},requireSkill=185,sourceQuest=33020}),
+q(33021,{coords=3760536005120,qg=64231,requireSkill=185,sourceQuest=33107}),
+q(33022,{coords=3760536005120,qg=64231,requireSkill=185,sourceQuest=33021,g={
 r(145038,{learnedAt=600,requireSkill=185})}}),
-q(33024,{coords=3760536005120,cost={{"i",101661,1}},maps={439,440,441,442},qgs={64231},requireSkill=185,sourceQuests={33022},g={
+q(33024,{coords=3760536005120,cost={{"i",101661,1}},maps={439,440,441,442},qg=64231,requireSkill=185,sourceQuest=33022,g={
 r(145061,{learnedAt=600,requireSkill=185})}}),
-q(33026,{coords=3760536005120,cost={{"i",101661,1}},qgs={64231},requireSkill=185,sourceQuests={33024}}),
-q(33027,{coords=3760536005120,qgs={64231},requireSkill=185,sourceQuests={33026},g={
+q(33026,{coords=3760536005120,cost={{"i",101661,1}},qg=64231,requireSkill=185,sourceQuest=33024}),
+q(33027,{coords=3760536005120,qg=64231,requireSkill=185,sourceQuest=33026,g={
 r(145062,{learnedAt=600,requireSkill=185})}})}})}})}})}}),
 prof(333),
 prof(202,{awp=10100,g={
@@ -1925,15 +1925,15 @@ r(127007,{learnedAt=600,requireSkill=773})}})}})}})}}),
 prof(755,{awp=10100,phase=17,g={
 x(4,{awp=40003,phase=40,requireSkill=755,g={
 h(-45,{requireSkill=755,g={
-q(28778,{c={1,2,6},qss={65895},requireSkill=755,g={
+q(28778,{c={1,2,6},qs=65895,requireSkill=755,g={
 i(52351,{b=1,f=53,lvl=81,q=3,requireSkill=755})}}),
-q(28776,{c={1,2,6,10,11},qss={65897},requireSkill=755,g={
+q(28776,{c={1,2,6,10,11},qs=65897,requireSkill=755,g={
 i(52352,{b=1,f=53,lvl=81,q=3,requireSkill=755})}}),
-q(28777,{c={2,5,7,10,11},qss={65894},requireSkill=755,g={
+q(28777,{c={2,5,7,10,11},qs=65894,requireSkill=755,g={
 i(52354,{b=1,f=53,lvl=81,q=3,requireSkill=755})}}),
-q(25047,{c={3,4,7,10,11},qss={52197},requireSkill=755,g={
+q(25047,{c={3,4,7,10,11},qs=52197,requireSkill=755,g={
 i(52199,{b=1,f=53,lvl=81,q=3,requireSkill=755})}}),
-q(28775,{c={2,5,7,8,9,10,11},qss={65896},requireSkill=755,g={
+q(28775,{c={2,5,7,8,9,10,11},qs=65896,requireSkill=755,g={
 i(52353,{b=1,f=53,lvl=81,q=3,requireSkill=755})}})}}),
 cat(834,{requireSkill=755,g={
 r(73404,{learnedAt=500,requireSkill=755}),
@@ -2870,12 +2870,12 @@ r(35588,{learnedAt=375,phase=17,requireSkill=10660,u=2})}}),
 cat(935,{requireSkill=165,u=2,g={
 r(35587,{learnedAt=375,phase=17,requireSkill=165,u=2})}})}}),
 h(-45,{lvl=40,requireSkill=165,rwp=40003,u=2,g={
-q(5141,{altQuests={5143,5144},coords=760374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7866},r=2,requireSkill=165,u=2}),
-q(5145,{altQuests={5146,5148},coords=150626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qgs={7867},r=1,requireSkill=165,u=2}),
-q(5144,{altQuests={5141,5143},coords=320636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7868},r=2,requireSkill=165,u=2}),
-q(5146,{altQuests={5145,5148},coords=140282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qgs={7869},r=1,requireSkill=165,u=2}),
-q(5143,{altQuests={5141,5144},coords=690894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7870},r=2,requireSkill=165,sourceQuests={2853},u=2}),
-q(5148,{altQuests={5145,5146},coords=2240366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qgs={7871},r=1,requireSkill=165,sourceQuests={2860},u=2})}})}}),
+q(5141,{altQuests={5143,5144},coords=760374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7866,r=2,requireSkill=165,u=2}),
+q(5145,{altQuests={5146,5148},coords=150626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7867,r=1,requireSkill=165,u=2}),
+q(5144,{altQuests={5141,5143},coords=320636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7868,r=2,requireSkill=165,u=2}),
+q(5146,{altQuests={5145,5148},coords=140282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7869,r=1,requireSkill=165,u=2}),
+q(5143,{altQuests={5141,5144},coords=690894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7870,r=2,requireSkill=165,sourceQuest=2853,u=2}),
+q(5148,{altQuests={5145,5146},coords=2240366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7871,r=1,requireSkill=165,sourceQuest=2860,u=2})}})}}),
 x(2,{awp=20003,requireSkill=165})}}),
 prof(633,{awp=10100,c={4},description="Lockpicking now skills up as you level, you no longer need to practice. Hovering over your Pick Lock ability will show the current level of box you can open.",DontEnforceSkillRequirements=1,g={
 r(1804,{c={4}}),
@@ -2979,17 +2979,17 @@ prof(197,{
 h(-823,{coords={470490603358,560571103752,760107707471,890431008027,890480501854,950131302623,1080450202354},requireSkill=197,sym={{"select","itemID",14342}}}),
 x(2,{awp=20003,requireSkill=197,g={
 h(-45,{awp=20005,phase=17,requireSkill=197,rwp=40003,u=2,g={
-q(10831,{altQuests={10832,10833},coords=1110665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={102},qgs={22208},requireSkill=197,u=2,g={
+q(10831,{altQuests={10832,10833},coords=1110665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={102},qg=22208,requireSkill=197,u=2,g={
 qo(1,{coords=1020800006500,providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197,u=2}),
 r(26798,{requireSkill=197,u=2}),
 i(31522,{q=1,requireSkill=197,u=2,g={
 i(31524,{q=1,requireSkill=197,u=2}),
 i(31525,{q=1,requireSkill=197,u=2})}})}}),
-q(10833,{altQuests={10831,10832},coords=1110666006820,description="Upon finishing this quest, you will become a Shadoweave Tailor.",lvl=60,maps={104},qgs={22212},requireSkill=197,u=2,g={
+q(10833,{altQuests={10831,10832},coords=1110666006820,description="Upon finishing this quest, you will become a Shadoweave Tailor.",lvl=60,maps={104},qg=22212,requireSkill=197,u=2,g={
 qo(1,{coords=1040580007100,providers={{"i",31736}},requireSkill=197,u=2}),
 r(26801,{requireSkill=197,u=2})}}),
-q(10832,{altQuests={10831,10833},coords=1110666006840,description="Upon finishing this quest, you will become a Spellfire Tailor.",lvl=60,maps={109},qgs={22213},requireSkill=197,u=2,g={
-qo(1,{crs={22408},providers={{"i",31741},{"i",31742}},requireSkill=197,u=2}),
+q(10832,{altQuests={10831,10833},coords=1110666006840,description="Upon finishing this quest, you will become a Spellfire Tailor.",lvl=60,maps={109},qg=22213,requireSkill=197,u=2,g={
+qo(1,{cr=22408,providers={{"i",31741},{"i",31742}},requireSkill=197,u=2}),
 r(26797,{requireSkill=197,u=2})}})}})}}),
 x(3,{awp=30003,requireSkill=197}),
 x(4,{awp=40003,requireSkill=197})})}})

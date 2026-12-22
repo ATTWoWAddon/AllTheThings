@@ -1189,6 +1189,19 @@ local MergeFuncByKeyClone = setmetatable({
 }, { __index = function(t,key)
 	return Assign_Direct
 end})
+-- The two fields of a single ID and of a list of them are one property (see app.SINGLE_ID_FIELDS): when merging one of
+-- them, the other can't stay next to it (or isn't missing when the other one is there)
+for one,many in pairs(app.SINGLE_ID_FIELDS) do
+	for field,other in pairs({ [one] = many, [many] = one }) do
+		MergeFuncByKey[field] = function(g, k, v)
+			g[k] = v
+			if rawget(g, other) ~= nil then g[other] = nil end
+		end
+		MergeFuncByKeyNoReplace[field] = function(g, k, v)
+			if rawget(g, k) == nil and rawget(g, other) == nil then g[k] = v end
+		end
+	end
+end
 -- have merge skip fields do nothing
 for k,v in pairs(MergeSkipFields) do
 	MergeFuncByKey[k] = app.EmptyFunction

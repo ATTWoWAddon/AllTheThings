@@ -37,11 +37,7 @@ local PendingAfterCombat, RetryQueued, UpdateQueued, LastMapID, WarnedFull, Warn
 -- Collect the npcIDs of every Rare listed under a RARES header of this map,
 -- plus every other NPC of the map (others) so shortened names don't target them
 local function AddCreatures(o, others)
-	if o.cr then others[o.cr] = true; end
-	local crs = o.crs;
-	if crs then
-		for _,id in ipairs(crs) do others[id] = true; end
-	end
+	for _,id in app.EachID(o.cr, o.crs) do others[id] = true; end
 	if o.qg then others[o.qg] = true; end
 end
 local function CollectRares(group, mapID, out, seen, others, underRares)

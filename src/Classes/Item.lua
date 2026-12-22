@@ -102,6 +102,7 @@ local function GroupMatchesParams(group, key, value, ignoreModID)
 		if group.npcID == value then return true; end
 		-- treat encounters with this NPC as a match for the NPC
 		if group.encounterID then
+			if group.cr == value then return true end
 			local crs = group.crs
 			if crs and contains(crs, value) then
 				return true

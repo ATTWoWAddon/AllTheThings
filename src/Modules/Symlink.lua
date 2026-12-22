@@ -568,7 +568,7 @@ if GetAchievementNumCriteria then
 					criteriaObject = nil;
 				elseif assetID and assetID > 0 then
 					app.print("'achievement_criteria' NPC type missing NPC Source group!","NPC",assetID,app:Linkify("Achievement #"..achievementID,app.Colors.ChatLink,"search:achievementID:"..achievementID))
-					criteriaObject.crs = { assetID };
+					criteriaObject.cr = assetID;
 				end
 			-- Items
 			elseif criteriaType == 36	-- Acquiring items (soulbound)
@@ -952,9 +952,9 @@ local function GetRelativeFieldInSet(group, field, set)
 	end
 end
 local function GetNpcIDForDrops(group)
-	-- assuming for any 'crs' references on an encounter/header group that all crs are linked to the same resulting content
+	-- assuming for any 'cr'/'crs' references on an encounter/header group that all crs are linked to the same resulting content
 	-- Fyrakk Assaults uses two headers with 'crs' test that when changing this check
-	return group.npcID or ((group.encounterID or group.isWorldQuest) and group.crs and group.crs[1])
+	return group.npcID or ((group.encounterID or group.isWorldQuest) and app.FirstID(group.cr, group.crs))
 end
 -- A search result for an NPC/Object (tooltip or popout) already lists every reference to it directly, so the NPC/OBJECT
 -- Fillers would add the same groups a second time (e.g. a Zone Drop listed once plainly and again under its 'Zone Drop' header)

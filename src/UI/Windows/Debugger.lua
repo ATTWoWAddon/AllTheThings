@@ -359,6 +359,13 @@ local ExportKeyValueHandlers = {
 	end
 }
 ExportKeyValueHandlers.qgs = ExportKeyValueHandlers.crs
+ExportKeyValueHandlers.cr = function(key, value)
+	return key .. " = " .. value .. ",\t-- " .. (app.NPCNameFromID[value] or UNKNOWN);
+end
+ExportKeyValueHandlers.qg = ExportKeyValueHandlers.cr
+ExportKeyValueHandlers.sourceQuest = function(key, value)
+	return key .. " = " .. value .. ",\t-- " .. (app.GetQuestName(value) or UNKNOWN);
+end
 ExportKeyValueHandlers.nextQuests = ExportKeyValueHandlers.sourceQuests
 local function ExportRawDataToString(data, depth)
 	-- ignore string-keyed entries; they should not be exported
@@ -1110,7 +1117,7 @@ app:CreateWindow("Debugger", {
 				if ot == "GameObject" then
 					providers[#providers+1] = { "o", npcID }
 				else
-					info.qgs = {npcID};
+					info.qg = npcID;
 				end
 				local faction = UnitFactionGroup(npc);
 				if faction then

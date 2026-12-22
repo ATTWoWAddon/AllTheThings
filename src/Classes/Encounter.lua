@@ -61,7 +61,7 @@ else
 			t.encounterID = id;
 			return t;
 		else
-			local npcID = t.npcID or (t.crs and t.crs[1]) or (t.qgs and t.qgs[1]);
+			local npcID = t.npcID or app.FirstID(t.cr, t.crs) or app.FirstID(t.qg, t.qgs);
 			if npcID then
 				t = app.CreateNPC(npcID, t);
 				t.encounterID = id;

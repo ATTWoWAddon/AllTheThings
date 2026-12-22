@@ -3454,7 +3454,7 @@ i(7075,{coords={14280370006000,14280623004680,14280650002700,14460480004800,1446
 i(2675,{description="Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",maps={1436,1439,1440},q=1}),
 i(2674,{description="Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",maps={1436,1439,1440},q=1}),
 i(1081,{crs={217,442,505,539,569,930,949,1111,1184,1185,1195,2348,2349,2350,2563,2565,3819,3820,3821,4005,4006,4007,4040,4263,4264},maps={1416,1417,1424,1431,1432,1433,1437,1440,1442},q=1,rwp=40003}),
-i(2924,{coords=14320543005780,crs={1693},description="Drops from crocolisks in the level bracket 10-20 like crocolisks in Loch Modan.",q=1}),
+i(2924,{coords=14320543005780,cr=1693,description="Drops from crocolisks in the level bracket 10-20 like crocolisks in Loch Modan.",q=1}),
 i(22644,{awp=20001,coords={14310640002010,14310770006000,14310860005400},crs={217,930},description="Drops from spiders in the level bracket 10-35 like spiders in Duskwood.",q=1}),
 i(7069,{coords={14170520005000,14430300007800,14430440005200,14430500003200,14430530008600,14430610005000,14430620007300,14460320007200,14460449004480,14460460007200,14510200002500,14510290002500,14510320001600},crs={2762,8667,9397,11576,11577,11578,11744,11745,14455},q=1}),
 i(7067,{coords={14170360005700,14180090008000,14180180004100,14180420007800,14180540008200,14280370006000,14280623004680,14280650002700,14460480004800,14460490002500,14480420004000,14510314001400},crs={92,2592,2735,2736,2791,5465,7031,7032,7135,7136,9396,11746,11747},maps={232},q=1}),
@@ -3529,9 +3529,9 @@ i(5524,{description="Drops commonly from humanoid- and beast sea creatures like 
 i(5500,{q=2}),
 i(5498,{q=2}),
 i(5504,{q=1})}}),
-i(5470,{coords=14130470004800,crs={3240},description="Drops from lizards in the level bracket 15-30 like Stormsnouts in The Barrens.",q=1}),
+i(5470,{coords=14130470004800,cr=3240,description="Drops from lizards in the level bracket 15-30 like Stormsnouts in The Barrens.",q=1}),
 i(12202,{coords={14340330001800,14340460001200},crs={682,1085},description="Drops from tigers in the level bracket 30-60 like tigers in Stranglethorn Vale.",q=1}),
-i(3712,{coords={14450615000830,14450625003380},crs={4397},description="Drops from turtles in the level bracket 30-60 like Mudrock turtles in Dustwallow Marsh.",q=1}),
+i(3712,{coords={14450615000830,14450625003380},cr=4397,description="Drops from turtles in the level bracket 30-60 like Mudrock turtles in Dustwallow Marsh.",q=1}),
 i(5117,{crs={1809,2927,2928,2929,2931,4100,4101,4104,4490,5300,5304,5305,5306,5347,5362,5363,5364,5366,5428,5429,5430,5930,5982,6375,6377,6378,6379,6380,6648,7097,7098,7099,7376,7455,7456,7808,8075,8207,8210,8299,12579,14283,14343},maps={1418,1419,1420,1422,1425,1430,1441,1442,1444,1446,1447,1448,1452},q=1}),
 i(9260,{coords={14460540009300,14460740004700},crs={7855,7856,7857,7858,7899,7901,7902,15685},f=55,q=1}),
 i(12205,{coords={14450341002250,14450552005480},crs={4376,4377,4378,4379,4415},description="Drops from spiders in the level bracket 35-60 like spiders in Dustwallow Marsh.",q=1}),
@@ -5760,7 +5760,7 @@ x(1,{
 i(6150,{description="Can be pickpocketed from Classic humanoids."}),
 i(5373,{description="While there's no evidence to suggest that having this item will make the thing you want drop for you, Crieve totally got his second binding after only 97 weeks of Baron Geddon with this bad boy in his bags. Without it, it'd probably have been more than that!",q=1})}),
 x(3,{awp=30003,g={
-i(37674,{coords=1150478004940,crs={27539},description="If only they would have read this."}),
+i(37674,{coords=1150478004940,cr=27539,description="If only they would have read this."}),
 flt(55,{
 i(40202,{f=55,lvl=75,q=1})}),
 flt(102,{

@@ -999,39 +999,30 @@ local InformationTypes = {
 			local label = L.QUEST_GIVER;
 
 			-- Quests started by an item show the item as the giver first; their quest givers are where they get turned in.
-			local qss = reference.qss;
-			if qss then
-				for _,itemID in ipairs(qss) do
-					tooltipInfo[#tooltipInfo+1] = {
-						left = label,
-						right = ConversionMethods.qs(itemID, reference),
-					}
-					label = nil;
-				end
+			for _,itemID in app.EachID(reference.qs, reference.qss) do
+				tooltipInfo[#tooltipInfo+1] = {
+					left = label,
+					right = ConversionMethods.qs(itemID, reference),
+				}
+				label = nil;
 			end
 
-			local qgs = reference.qgs;
-			if qgs then
-				for _,creatureID in ipairs(qgs) do
-					tooltipInfo[#tooltipInfo+1] = {
-						left = label,
-						right = ConversionMethods.creatureName(creatureID, reference),
-					}
-					label = nil;
-				end
+			for _,creatureID in app.EachID(reference.qg, reference.qgs) do
+				tooltipInfo[#tooltipInfo+1] = {
+					left = label,
+					right = ConversionMethods.creatureName(creatureID, reference),
+				}
+				label = nil;
 			end
 		end,
 	}),
 	CreateInformationType("qis", { text = L.QUEST_ITEMS, priority = 2.06, ShouldDisplayInExternalTooltips = false,
 		Process = function(t, reference, tooltipInfo)
-			local qis = reference.qis
-			if qis then
-				for i=1,#qis do
-					tooltipInfo[#tooltipInfo+1] = {
-						left = (i == 1 and L.QUEST_ITEMS),
-						right = ConversionMethods.itemNameAndIcon(qis[i], reference),
-					}
-				end
+			for i,itemID in app.EachID(reference.qi, reference.qis) do
+				tooltipInfo[#tooltipInfo+1] = {
+					left = (i == 1 and L.QUEST_ITEMS),
+					right = ConversionMethods.itemNameAndIcon(itemID, reference),
+				}
 			end
 		end,
 	}),
@@ -1040,12 +1031,9 @@ local InformationTypes = {
 			local label = t.text;
 
 			-- Quests started by an item show where that item is obtained first, marked with the item's icon.
-			local qss = reference.qss;
-			if qss then
-				for _,itemID in ipairs(qss) do
-					if AppendCoordinates(tooltipInfo, label, t.maxcoords, GetItemSourceCoords(itemID, reference), GetItemIcon(itemID)) then
-						label = nil;
-					end
+			for _,itemID in app.EachID(reference.qs, reference.qss) do
+				if AppendCoordinates(tooltipInfo, label, t.maxcoords, GetItemSourceCoords(itemID, reference), GetItemIcon(itemID)) then
+					label = nil;
 				end
 			end
 
@@ -1353,7 +1341,7 @@ local InformationTypes = {
 		GetValue = (app.GameBuildVersion >= 30000 or app.IsForever) and GetValueForInformationType or function(t, reference)
 			local value = GetValueForInformationType(t, reference);
 			if value then
-				if reference.sourceQuests then
+				if reference.sourceQuest or reference.sourceQuests then
 					AppendInformationTextEntry({
 						left = L.ACHIEVEMENT_PRE_WRATH_SOURCE_QUEST_INFO,
 						wrap = true,
@@ -1388,21 +1376,20 @@ local InformationTypes = {
 	CreateInformationType("crs", { text = L.CREATURES_LIST, ShouldDisplayInExternalTooltips = false,
 		limit = 25,
 		Process = function(t, reference, tooltipInfo)
-			local crs = reference.crs;
-			if crs then
-				-- extreme amounts of creatures tagged, then only list a summary of how many...
-				if #crs > t.limit then
+			local cr, crs = reference.cr, reference.crs;
+			local count = app.CountIDs(cr, crs);
+			-- extreme amounts of creatures tagged, then only list a summary of how many...
+			if count > t.limit then
+				tooltipInfo[#tooltipInfo+1] = {
+					left = CREATURE,
+					right = L.CREATURES_COUNT:format(count),
+				}
+			else
+				for i,creatureID in app.EachID(cr, crs) do
 					tooltipInfo[#tooltipInfo+1] = {
-						left = CREATURE,
-						right = L.CREATURES_COUNT:format(#crs),
+						left = (i == 1 and CREATURE),
+						right = ConversionMethods.creatureName(creatureID, reference),
 					}
-				else
-					for i,creatureID in ipairs(crs) do
-						tooltipInfo[#tooltipInfo+1] = {
-							left = (i == 1 and CREATURE),
-							right = ConversionMethods.creatureName(creatureID, reference),
-						}
-					end
 				end
 			end
 		end,
@@ -1684,7 +1671,7 @@ local InformationTypes = {
 			end
 
 			-- Description for Unobtainable Things
-			if reference.u and (not reference.crs or reference.itemID or reference.sourceID) then
+			if reference.u and (not (reference.cr or reference.crs) or reference.itemID or reference.sourceID) then
 				-- specifically-tagged NYI groups which are under 'Unsorted' should show a slightly different message
 				if reference.u == app.PhaseConstants.NEVER_IMPLEMENTED and app.GetRelativeValue(reference, "_missing") then
 					tooltipInfo[#tooltipInfo+1] = { left = L.UNSORTED_DESC, wrap = true, color = app.Colors.ChatLinkError }

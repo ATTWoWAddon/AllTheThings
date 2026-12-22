@@ -126,6 +126,40 @@ namespace ATT
 		}
 
 		/// <summary>
+		/// The ID lists which the addon also reads as a single number, with the name the number has.<para/>
+		/// Keep this the same as app.SINGLE_ID_FIELDS in lib/Table.lua.
+		/// </summary>
+		private static readonly Dictionary<string, string> SingleIDFields = new Dictionary<string, string>
+		{
+			{ "crs", "cr" },
+			{ "qgs", "qg" },
+			{ "qis", "qi" },
+			{ "qss", "qs" },
+			{ "sourceQuests", "sourceQuest" },
+		};
+
+		/// <summary>
+		/// Writes the ID lists which hold a single ID as that number instead, which doesn't need a table in game:
+		/// qgs = { 123 } becomes qg = 123. The given data stays as it is; it's returned itself when nothing changes.
+		/// </summary>
+		/// <param name="data">The data dictionary.</param>
+		/// <returns>The data to export.</returns>
+		private static IDictionary<string, object> WithSingleIDs(IDictionary<string, object> data)
+		{
+			IDictionary<string, object> result = data;
+			foreach (var field in SingleIDFields)
+			{
+				if (data.TryGetValue(field.Key, out object value) && value is List<object> ids && ids.Count == 1 && ids[0].GetType().IsNumeric())
+				{
+					if (result == data) result = new Dictionary<string, object>(data);
+					result.Remove(field.Key);
+					result[field.Value] = ids[0];
+				}
+			}
+			return result;
+		}
+
+		/// <summary>
 		/// Export the contents of the dictionary to the builder in a compressed, minified format.
 		/// Only whitelisted fields will be written in order to preserve memory and filesize.
 		/// </summary>
@@ -133,6 +167,8 @@ namespace ATT
 		/// <param name="data">The data dictionary.</param>
 		private static void ExportCompressedLua(Exporter builder, IDictionary<string, object> data)
 		{
+			data = WithSingleIDs(data);
+
 			// If the dictionary doesn't have any content, then return immediately.
 			if (!data.Any())
 			{

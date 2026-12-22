@@ -189,7 +189,7 @@ x(10.02,{awp=100200,g={
 mm(207775,{b=1,questID=77146})}})}),
 x(11,{awp=110002,g={
 x(11.0000001,{awp=110000,g={
-mm(223510,{b=1,qis={235692},questID=82177})}})}})}}),
+mm(223510,{b=1,qi=235692,questID=82177})}})}})}}),
 h(-101,{awp=60003,sharedDescription="If you obtain this item, please provide as much information as you can about how and where you got it.",g={
 x(6,{
 x(6.0002,{awp=60002,g={
@@ -338,7 +338,7 @@ q(57193),
 q(57408)}}),
 x(8.0205,{awp=80205,g={
 q(57550),
-q(57640,{description="Type: |cFFf09f26PvP|r\nCategory: |cFFf09f26Korrak's Revenge|r",lvl=10,maps={1537},qgs={13151}})}}),
+q(57640,{description="Type: |cFFf09f26PvP|r\nCategory: |cFFf09f26Korrak's Revenge|r",lvl=10,maps={1537},qg=13151})}}),
 x(8.03,{awp=80300,g={
 q(58576),
 q(59038),

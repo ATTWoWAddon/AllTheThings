@@ -3792,12 +3792,9 @@ local ProviderTypeChecks = {
 		-- app.PrintTable(providers)
 		-- app.PrintTable(objRef.qgs)
 		local found
-		-- n providers are turned into qgs on quest objects
-		local qgs = objRef.qgs
-		if qgs then
-			for _,qg in ipairs(qgs) do
-				if qg == providerID then found = 1 break end
-			end
+		-- n providers are turned into qg/qgs on quest objects
+		for _,qg in app.EachID(objRef.qg, objRef.qgs) do
+			if qg == providerID then found = 1 break end
 		end
 		if not found and providers then
 			for _,provider in ipairs(providers) do

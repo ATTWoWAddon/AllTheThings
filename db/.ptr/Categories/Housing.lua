@@ -203,16 +203,16 @@ r(1306803,{awp=120100,requireSkill=2984}),
 r(1306804,{awp=120100,requireSkill=2984})})}}),
 h(-45,{awp=110207,g={
 q(93057,{description="Triggers on login. Requires a re-log if purchasing Midnight via in-game shop.",isBreadcrumb=1,maps={2351,2352},nextQuests={91863}}),
-q(91863,{maps={2351,2352},sourceQuests={93057}}),
-q(94455,{maps={2351,2352},sourceQuests={91863}}),
-q(91968,{maps={2351,2352},sourceQuests={94455}}),
-q(91969,{maps={2351,2352},sourceQuests={91968}}),
-q(94210,{maps={2351,2352},sourceQuests={91969}}),
-q(94379,{coords={23510553005760,23520531004010},qgs={233063,233708},sourceQuests={94210},g={
+q(91863,{maps={2351,2352},sourceQuest=93057}),
+q(94455,{maps={2351,2352},sourceQuest=91863}),
+q(91968,{maps={2351,2352},sourceQuest=94455}),
+q(91969,{maps={2351,2352},sourceQuest=91968}),
+q(94210,{maps={2351,2352},sourceQuest=91969}),
+q(94379,{coords={23510553005760,23520531004010},qgs={233063,233708},sourceQuest=94210,g={
 i(266892,{awp=120000,spellID=1278769,g={
 campsite(146),
 campsite(145)}})}}),
-q(92816,{customCollect={"NPE"},lc={1,"questID",91863,"lvl",60},lvl=10,maps={2351,2352},sourceQuests={94379},g={
+q(92816,{customCollect={"NPE"},lc={1,"questID",91863,"lvl",60},lvl=10,maps={2351,2352},sourceQuest=94379,g={
 i(254504,{spellID=1258142})}}),
 q(93647,{coords={23510536005660,23510542005800,23520539003950},qgs={255519,255520}}),
 q(89450,{awp=120000,coords={23510553005760,23520531004010},qgs={233063,233708},g={
@@ -228,7 +228,7 @@ i(274473,{awp=120100}),
 i(259126,{rwp=120100,u=2})}}),
 hqt(95389,{awp=120007,isWeekly=1,g={
 i(269010)}}),
-q(98204,{awp=120100,coords={23510537005740,23520527003760},description="Decor offered by the quest is on a rotation and is different per character on your account.\nYou can complete and obtain only 1 of 2 offered Decor Scenarios per Housing Area, per week.\nYou can buy additional copies of the Decor from the Cursed Keepsake after Scenario Completion with 'Keepsake Corruption' you have gathered as currency.",isWeekly=1,maps={0},qgs={262726},qis={274481},g={
+q(98204,{awp=120100,coords={23510537005740,23520527003760},description="Decor offered by the quest is on a rotation and is different per character on your account.\nYou can complete and obtain only 1 of 2 offered Decor Scenarios per Housing Area, per week.\nYou can buy additional copies of the Decor from the Cursed Keepsake after Scenario Completion with 'Keepsake Corruption' you have gathered as currency.",isWeekly=1,maps={0},qg=262726,qi=274481,g={
 de(10896,{itemID=255712,spellID=1259323}),
 de(9289,{itemID=253396,spellID=1256290}),
 de(9627,{itemID=253703,spellID=1257073}),
@@ -257,19 +257,19 @@ de(1154,{itemID=253481,spellID=1256475}),
 de(10368,{itemID=254561,spellID=1258213}),
 de(9290,{itemID=253397,spellID=1256291}),
 de(5796,{itemID=249923,spellID=1250092})}})}}),
-q(96780,{awp=120100,coords={23510552006190,23520551004360},qgs={263258}}),
-q(95387,{awp=120100,coords={23510542005600,23520531003810},cost={{"i",269937,3}},qgs={260485},repeatable=1}),
-q(97073,{awp=120100,coords={23510531005450,23520552004360},qgs={267856}}),
-q(92578,{coords={840561007710,850529008900,23390529006800},lvl=10,qgs={252312},g={
-de(4172,{itemID=248116,sourceQuests={92578},spellID=1246280})}}),
-q(92577,{coords={840561007710,850529008900,23390529006800},lvl=10,qgs={252312},g={
-de(1693,{itemID=245259,sourceQuests={92577},spellID=1238340})}}),
-q(92572,{coords={840561007710,850529008900,23390529006800},lvl=10,qgs={252312},g={
-de(9247,{itemID=253173,sourceQuests={92572},spellID=1255725})}}),
-q(92581,{coords={840561007710,850529008900,23390529006800},lvl=10,qgs={252312},g={
-de(4029,{itemID=247915,sourceQuests={92581},spellID=1245901})}}),
-q(92580,{coords={840561007710,850529008900,23390529006800},lvl=10,qgs={252312},g={
-de(2330,{itemID=246487,sourceQuests={92580},spellID=1242335}),
+q(96780,{awp=120100,coords={23510552006190,23520551004360},qg=263258}),
+q(95387,{awp=120100,coords={23510542005600,23520531003810},cost={{"i",269937,3}},qg=260485,repeatable=1}),
+q(97073,{awp=120100,coords={23510531005450,23520552004360},qg=267856}),
+q(92578,{coords={840561007710,850529008900,23390529006800},lvl=10,qg=252312,g={
+de(4172,{itemID=248116,sourceQuest=92578,spellID=1246280})}}),
+q(92577,{coords={840561007710,850529008900,23390529006800},lvl=10,qg=252312,g={
+de(1693,{itemID=245259,sourceQuest=92577,spellID=1238340})}}),
+q(92572,{coords={840561007710,850529008900,23390529006800},lvl=10,qg=252312,g={
+de(9247,{itemID=253173,sourceQuest=92572,spellID=1255725})}}),
+q(92581,{coords={840561007710,850529008900,23390529006800},lvl=10,qg=252312,g={
+de(4029,{itemID=247915,sourceQuest=92581,spellID=1245901})}}),
+q(92580,{coords={840561007710,850529008900,23390529006800},lvl=10,qg=252312,g={
+de(2330,{itemID=246487,sourceQuest=92580,spellID=1242335}),
 i(265822,{spellID=1277282})}}),
 q(95413,{awp=120001,coords={23510529005980,23520519003950,23930495006580},isWeekly=1,qgs={260942,260943,260957,260958},g={
 i(290661,{awp=120200,rwp=130000,spellID=1331381}),
@@ -335,15 +335,15 @@ q(95583,{awp=120100,coords={23510536005760,23520534004080},cost={{"i",268972,1}}
 i(269937)}}),
 q(95595,{awp=120100,coords={23510682007540,23520583006170},cost={{"i",269020,1}},qgs={240465,256750},repeatable=1,g={
 i(269937)}}),
-q(95593,{awp=120100,coords={23510390007400,23520621008220},cost={{"i",268978,1}},qgs={257168},repeatable=1,g={
+q(95593,{awp=120100,coords={23510390007400,23520621008220},cost={{"i",268978,1}},qg=257168,repeatable=1,g={
 i(269937)}})}}),
 h(-745,{awp=120001,g={
-q(95407,{coords=23520519003950,qgs={260942},repeatable=1}),
-q(95408,{coords=23520519003950,qgs={260942},repeatable=1}),
-q(95409,{coords=23520519003950,qgs={260942},repeatable=1}),
-q(95410,{coords=23510529005980,qgs={260943},repeatable=1}),
-q(95411,{coords=23510529005980,qgs={260943},repeatable=1}),
-q(95412,{coords=23510529005980,qgs={260943},repeatable=1})}}),
+q(95407,{coords=23520519003950,qg=260942,repeatable=1}),
+q(95408,{coords=23520519003950,qg=260942,repeatable=1}),
+q(95409,{coords=23520519003950,qg=260942,repeatable=1}),
+q(95410,{coords=23510529005980,qg=260943,repeatable=1}),
+q(95411,{coords=23510529005980,qg=260943,repeatable=1}),
+q(95412,{coords=23510529005980,qg=260943,repeatable=1})}}),
 h(-22,{awp=110207,description="It is advised to use the |cffffffffNPC Filler for the Mini List|r to allow these Items to fill properly under NPCs within your current Housing Neighborhood.",g={
 de(12458,{awp=120007,crs={255222,255278},itemID=259469,spellID=1265036}),
 de(1452,{crs={255222,255278},itemID=244662,spellID=1237792}),
@@ -890,9 +890,9 @@ de(15285,{cost={{"c",3363,10}},itemID=263875,spellID=1270749}),
 de(25128,{cost={{"c",3363,10}},itemID=276312,spellID=1299420}),
 q(97075)}}),
 h(-45,{
-q(95336,{coords={23510542005680,23520527003840},isWeekly=1,qgs={263442}}),
+q(95336,{coords={23510542005680,23520527003840},isWeekly=1,qg=263442}),
 q(95768,{coords={23510544005600,23520530003750},isWeekly=1,qgs={262240,262669}}),
-q(95673,{coords={23510543005710,23520525003860},isWeekly=1,qgs={262234},g={
+q(95673,{coords={23510543005710,23520525003860},isWeekly=1,qg=262234,g={
 o(642704,{
 i(270210)})}})}),
 h(-47,{
@@ -914,7 +914,7 @@ de(7700,{cost={{"c",3363,10}},itemID=250703,spellID=1251192})}}),
 h(-45,{
 q(92429,{coords={23510542005610,23520529003910},isWeekly=1,lvl=25,qgs={251056,254255},g={
 i(251632,{spellID=1252797})}}),
-q(92417,{coords={23510549005730,23520532003800},isWeekly=1,lvl=25,qgs={250970},g={
+q(92417,{coords={23510549005730,23520532003800},isWeekly=1,lvl=25,qg=250970,g={
 i(257886),
 i(257889),
 o(610259,{
@@ -924,11 +924,11 @@ i(257892),
 i(257893),
 i(257894),
 i(257903)}}),
-q(92402,{coords=23520521003810,isWeekly=1,lvl=25,qgs={254536},qis={251492},g={
+q(92402,{coords=23520521003810,isWeekly=1,lvl=25,qg=254536,qi=251492,g={
 o(572561,{
 i(251273)})}}),
-q(92443,{coords={23510542005610,23520529003760},isWeekly=1,lvl=25,qgs={254255}}),
-q(92445,{coords={23510541005700,23520525003840},isWeekly=1,lvl=25,qgs={251185}}),
+q(92443,{coords={23510542005610,23520529003760},isWeekly=1,lvl=25,qg=254255}),
+q(92445,{coords={23510541005700,23520525003840},isWeekly=1,lvl=25,qg=251185}),
 q(94654,{isWeekly=1}),
 q(94660,{isWeekly=1}),
 q(94662,{isWeekly=1}),
@@ -1086,13 +1086,13 @@ de(9423,{cost={{"c",3363,15}},itemID=253526,spellID=1256591}),
 de(9476,{cost={{"c",3363,15}},itemID=253599,spellID=1256818}),
 cq(92710,{b=1,cost={{"c",3363,30}},description="Once you've purchased this item, you can talk to Hesta Forlath in Midnight Silvermoon City (/att n:252916) to purchase paintings.\n\nYou can safely delete this item.",itemID=253802,spellID=1257276})}}),
 h(-45,{
-q(92608,{coords={23510538005560,23520530003720},isWeekly=1,lvl=25,qgs={252717},g={
+q(92608,{coords={23510538005560,23520530003720},isWeekly=1,lvl=25,qg=252717,g={
 i(253316,{spellID=1256057})}})})}),
 h(-788,{awp=120100,g={
 h(-12,{
-ach(63605,{coords=23520520003820,crs={272031},description="There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find them yourself or you can ask 'Taggi' to activate minimap locations of the Souvenirs already found by your neighbors.",g={
+ach(63605,{coords=23520520003820,cr=272031,description="There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find them yourself or you can ask 'Taggi' to activate minimap locations of the Souvenirs already found by your neighbors.",g={
 crit(116395,{achID=63606,id=2})}}),
-ach(63441,{coords=23510546005770,crs={272031},description="There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find them yourself or you can ask 'Taggi' to activate minimap locations of the Souvenirs already found by your neighbors.",g={
+ach(63441,{coords=23510546005770,cr=272031,description="There are 60 'hidden' Souvenirs that you must find in your neighborhood. You can find them yourself or you can ask 'Taggi' to activate minimap locations of the Souvenirs already found by your neighbors.",g={
 crit(116394,{achID=63606,id=1})}}),
 ach(63606,{maps={2351,2352}})}),
 ah(63605,{sharedDescription="Can only interact with the Souvenirs if your own House is in the Neighborhood where this Endeavor is active.",type="a",g={
@@ -1146,7 +1146,7 @@ n(266697,{coords=23520347007220,g={
 crit(118057,{achID=63605,id=24})}}),
 n(266698,{coords=23520377005700,g={
 crit(118058,{achID=63605,id=25})}}),
-n(266699,{coords=23520421004300,crs={270647},description="Pop the Balloon inside the Toy Vendor's Shop.",g={
+n(266699,{coords=23520421004300,cr=270647,description="Pop the Balloon inside the Toy Vendor's Shop.",g={
 crit(118059,{achID=63605,id=26})}}),
 n(266700,{coords=23520444002950,g={
 crit(118060,{achID=63605,id=27})}}),
@@ -1198,15 +1198,15 @@ n(266723,{coords=23520571003880,g={
 crit(118083,{achID=63605,id=50})}}),
 n(266724,{coords={23520455006460,23520553005030,23520619004390},description="This Souvenir will appear at the Waterfall at Stoneveli Ridge and will flow down with the water. It will despawn once it washes ashore and a Tortollan kid takes it.",g={
 crit(118084,{achID=63605,id=51})}}),
-n(266725,{coords=23520391003130,crs={272966},description="This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence, Shaman's Surging Totem or Mage's Blizzard, on the 'Suspiciously Dry Soil'.",g={
+n(266725,{coords=23520391003130,cr=272966,description="This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence, Shaman's Surging Totem or Mage's Blizzard, on the 'Suspiciously Dry Soil'.",g={
 crit(118085,{achID=63605,id=52})}}),
-n(266726,{crs={242053},description="This Souvenir can be found in the back of Kirt's Public Carriage.",maps={2352},g={
+n(266726,{cr=242053,description="This Souvenir can be found in the back of Kirt's Public Carriage.",maps={2352},g={
 crit(118086,{achID=63605,id=53})}}),
-n(266727,{coords={23520480005380,23520482005780,23520526006160,23520610005540,23520648005620},crs={270576},description="On a turtle who may waddle around a bit...",g={
+n(266727,{coords={23520480005380,23520482005780,23520526006160,23520610005540,23520648005620},cr=270576,description="On a turtle who may waddle around a bit...",g={
 crit(118087,{achID=63605,id=54})}}),
 n(266728,{coords=23520368004680,description="Area wide spawn. If you don't see the Souvenir, do as the area vignette states: 'Stay a While and Glisten'. Sit in middle Beach Chair and Relax. Nearby geyser will spit out the Souvenir... Eventually...",g={
 crit(118088,{achID=63605,id=55})}}),
-n(266729,{crs={270577},description="This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash into the Kite with your Flying Mount to force it to land on the ground.",maps={2352},g={
+n(266729,{cr=270577,description="This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash into the Kite with your Flying Mount to force it to land on the ground.",maps={2352},g={
 crit(118089,{achID=63605,id=56})}}),
 n(266730,{coords=23520621008220,g={
 crit(118090,{achID=63605,id=57})}}),
@@ -1319,15 +1319,15 @@ n(266662,{coords=23510535005450,g={
 crit(118023,{achID=63441,id=50})}}),
 n(266663,{coords={23510549004280,23510560005110,23510624005750,23510639006330},description="This Souvenir will appear at the Waterfall at Stoneveli Ridge and will flow down with the water. It will despawn once it washes ashore and a Tortollan kid takes it.",g={
 crit(118024,{achID=63441,id=51})}}),
-n(266664,{coords=23510472005970,crs={272966},description="This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence, Shaman's Surging Totem or Mage's Blizzard, on the 'Suspiciously Dry Soil'.",g={
+n(266664,{coords=23510472005970,cr=272966,description="This Souvenir requires usage of a water-based AoE spell, such as Druid's Efflorescence, Shaman's Surging Totem or Mage's Blizzard, on the 'Suspiciously Dry Soil'.",g={
 crit(118025,{achID=63441,id=52})}}),
-n(266665,{crs={256645},description="This Souvenir can be found in the back of Communal Cart.",maps={2351},g={
+n(266665,{cr=256645,description="This Souvenir can be found in the back of Communal Cart.",maps={2351},g={
 crit(118026,{achID=63441,id=53})}}),
-n(266666,{coords=23510678005550,crs={266840},description="On a turtle who may waddle around a bit...",g={
+n(266666,{coords=23510678005550,cr=266840,description="On a turtle who may waddle around a bit...",g={
 crit(118027,{achID=63441,id=54})}}),
 n(266667,{coords=23510526007310,description="Area wide spawn. If you don't see the Souvenir, do as the area vignette states: 'Stay a While and Glisten'. Sit in middle Beach Chair and Relax. Nearby geyser will spit out the Souvenir... Eventually...",g={
 crit(118028,{achID=63441,id=55})}}),
-n(266668,{crs={267939},description="This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash into the Kite with your Flying Mount to force it to land on the ground.",maps={2351},g={
+n(266668,{cr=267939,description="This Souvenir can be found flying around the neighborhood on the back of a Kite. Crash into the Kite with your Flying Mount to force it to land on the ground.",maps={2351},g={
 crit(118029,{achID=63441,id=56})}}),
 n(266669,{coords=23510392007380,description="Under the bartender, in the body of the ship.",g={
 crit(118030,{achID=63441,id=57})}}),
@@ -1377,8 +1377,8 @@ de(26871,{cost={{"c",3363,20}},itemID=280215,spellID=1307947}),
 de(26373,{cost={{"c",3363,15}},itemID=280242,spellID=1307976}),
 de(26364,{cost={{"c",3363,5}},itemID=280244,spellID=1307978})}})}),
 h(-45,{
-q(97521,{coords={23510544005600,23520529003900},isWeekly=1,qgs={268107}}),
-q(96960,{coords={23510391007410,23520622008220},isWeekly=1,qgs={257168}})})}})}}),
+q(97521,{coords={23510544005600,23520529003900},isWeekly=1,qg=268107}),
+q(96960,{coords={23510391007410,23520622008220},isWeekly=1,qg=257168})})}})}}),
 m(2352,{awp=110207,petBattleLvl=25,g={
 h(-30,{
 exp(16704,{collectible=false,coords=23520622007690}),
@@ -1392,114 +1392,114 @@ exp(16818,{collectible=false,coords=23520573003420}),
 exp(16378,{collectible=false,coords=23520383003960}),
 exp(16588,{collectible=false,coords=23520530003510})}),
 h(-32,{
-fp(3078,{coords=23520563005800,crs={236118}}),
-fp(3072,{coords=23520566002770,crs={236111}}),
-fp(3077,{coords=23520381006280,crs={236117}}),
-fp(3074,{coords=23520346003420,crs={236113}}),
-fp(3076,{coords=23520433004490,crs={236116}}),
-fp(3079,{coords=23520637004140,crs={236119}}),
-fp(3075,{coords=23520324004590,crs={236115}}),
-fp(3073,{coords=23520513003960,crs={236112}})}),
+fp(3078,{coords=23520563005800,cr=236118}),
+fp(3072,{coords=23520566002770,cr=236111}),
+fp(3077,{coords=23520381006280,cr=236117}),
+fp(3074,{coords=23520346003420,cr=236113}),
+fp(3076,{coords=23520433004490,cr=236116}),
+fp(3079,{coords=23520637004140,cr=236119}),
+fp(3075,{coords=23520324004590,cr=236115}),
+fp(3073,{coords=23520513003960,cr=236112})}),
 ah(92969,{type="q",g={
-q(92437,{coords={23520527003750,23520632003830},qgs={248854},g={
+q(92437,{coords={23520527003750,23520632003830},qg=248854,g={
 de(373,{itemID=245375,spellID=1238500})}}),
-q(92961,{coords={23520527003750,23520581003010},qgs={248854},g={
+q(92961,{coords={23520527003750,23520581003010},qg=248854,g={
 de(374,{itemID=245384,spellID=1238509})}}),
-q(92962,{coords={23520527003750,23520692002670},qgs={248854},g={
+q(92962,{coords={23520527003750,23520692002670},qg=248854,g={
 de(378,{itemID=245355,spellID=1238477})}}),
-q(92963,{coords={23520527003750,23520631004670},qgs={248854},g={
+q(92963,{coords={23520527003750,23520631004670},qg=248854,g={
 de(389,{itemID=245356,spellID=1238478})}}),
-q(92964,{coords={23520527003750,23520649005100},qgs={248854},g={
+q(92964,{coords={23520527003750,23520649005100},qg=248854,g={
 de(390,{itemID=245376,spellID=1238501})}}),
-q(92965,{coords={23520527003750,23520596005250},qgs={248854},g={
+q(92965,{coords={23520527003750,23520596005250},qg=248854,g={
 de(494,{itemID=235523,spellID=1217181})}}),
-q(92966,{coords={23520527003750,23520646005760,23520669005700},description="Inside the cave.",qgs={248854},g={
+q(92966,{coords={23520527003750,23520646005760,23520669005700},description="Inside the cave.",qg=248854,g={
 de(528,{itemID=236676,spellID=1220600})}}),
-q(92967,{coords={23520527003750,23520583006510},qgs={248854},g={
+q(92967,{coords={23520527003750,23520583006510},qg=248854,g={
 de(530,{itemID=236678,spellID=1220603})}}),
-q(92968,{coords={23520527003750,23520528006690},qgs={248854},g={
+q(92968,{coords={23520527003750,23520528006690},qg=248854,g={
 de(529,{itemID=236677,spellID=1220601})}}),
-q(92969,{coords={23520527003750,23520554007150},qgs={248854},g={
+q(92969,{coords={23520527003750,23520554007150},qg=248854,g={
 de(1122,{itemID=242951,spellID=1234097})}}),
-q(92970,{coords={23520391006000,23520527003750},qgs={248854},g={
+q(92970,{coords={23520391006000,23520527003750},qg=248854,g={
 de(2496,{itemID=246742,spellID=1243651})}}),
-q(92971,{coords={23520409006130,23520527003750},qgs={248854},g={
+q(92971,{coords={23520409006130,23520527003750},qg=248854,g={
 de(1994,{itemID=246104,spellID=1240791})}}),
-q(92972,{coords={23520454006430,23520458006490,23520527003750},description="Inside the cave.",qgs={248854},g={
+q(92972,{coords={23520454006430,23520458006490,23520527003750},description="Inside the cave.",qg=248854,g={
 de(1993,{itemID=246103,spellID=1240790})}}),
-q(92973,{coords={23520463005790,23520527003750},qgs={248854},g={
+q(92973,{coords={23520463005790,23520527003750},qg=248854,g={
 de(1991,{itemID=246101,spellID=1240788})}}),
-q(92974,{coords={23520527003750,23520550005070},qgs={248854},g={
+q(92974,{coords={23520527003750,23520550005070},qg=248854,g={
 de(2101,{itemID=246246,spellID=1241384})}}),
-q(92975,{coords={23520499005660,23520527003750},qgs={248854},g={
+q(92975,{coords={23520499005660,23520527003750},qg=248854,g={
 de(2100,{itemID=246245,spellID=1241383})}}),
-q(92976,{coords={23520477006200,23520527003750},qgs={248854},g={
+q(92976,{coords={23520477006200,23520527003750},qg=248854,g={
 de(2099,{itemID=246243,spellID=1241365})}}),
-q(92977,{coords={23520527003750,23520645608560},qgs={248854},g={
+q(92977,{coords={23520527003750,23520645608560},qg=248854,g={
 de(1739,{itemID=245548,spellID=1238937})}}),
-q(92978,{coords={23520527003750,23520542007360},qgs={248854},g={
+q(92978,{coords={23520527003750,23520542007360},qg=248854,g={
 de(1280,{itemID=243334,spellID=1235453})}}),
-q(92979,{coords={23520527003750,23520616007940,23520624007950},description="Inside the cave.",qgs={248854},g={
+q(92979,{coords={23520527003750,23520616007940,23520624007950},description="Inside the cave.",qg=248854,g={
 de(1123,{itemID=245334,spellID=1238434})}}),
-q(92980,{coords={23520286004680,23520527003750},qgs={248854},g={
+q(92980,{coords={23520286004680,23520527003750},qg=248854,g={
 de(1745,{itemID=245556,spellID=1239013})}}),
-q(92981,{coords={23520299004820,23520527003750},qgs={248854},g={
+q(92981,{coords={23520299004820,23520527003750},qg=248854,g={
 de(1738,{itemID=245547,spellID=1238936})}}),
-q(92982,{coords={23520527003750,23520619008250},qgs={248854},g={
+q(92982,{coords={23520527003750,23520619008250},qg=248854,g={
 de(1435,{itemID=244531,spellID=1237679})}}),
-q(92983,{coords={23520425004470,23520527003750},qgs={248854},g={
+q(92983,{coords={23520425004470,23520527003750},qg=248854,g={
 de(496,{itemID=245372,spellID=1238496})}}),
-q(92984,{coords={23520427005390,23520527003750},qgs={248854},g={
+q(92984,{coords={23520427005390,23520527003750},qg=248854,g={
 de(495,{itemID=245336,spellID=1238437})}}),
-q(92985,{coords={23520371004590,23520527003750},qgs={248854},g={
+q(92985,{coords={23520371004590,23520527003750},qg=248854,g={
 de(1996,{itemID=246106,spellID=1240793})}}),
-q(92986,{coords={23520366005420,23520527003750},qgs={248854},g={
+q(92986,{coords={23520366005420,23520527003750},qg=248854,g={
 de(726,{itemID=239075,spellID=1227187})}}),
-q(92987,{coords={23520366005790,23520527003750},qgs={248854},g={
+q(92987,{coords={23520366005790,23520527003750},qg=248854,g={
 de(383,{itemID=235677,spellID=1218169})}}),
-q(92988,{coords={23520346006020,23520527003750},qgs={248854},g={
+q(92988,{coords={23520346006020,23520527003750},qg=248854,g={
 de(377,{itemID=235675,spellID=1218167})}}),
-q(92989,{coords={23520340007270,23520527003750},qgs={248854},g={
+q(92989,{coords={23520340007270,23520527003750},qg=248854,g={
 de(9471,{itemID=253589,spellID=1256806})}}),
-q(92990,{coords={23520497004240,23520527003750},qgs={248854},g={
+q(92990,{coords={23520497004240,23520527003750},qg=248854,g={
 de(2113,{itemID=246258,spellID=1241396})}}),
-q(92991,{coords={23520492002720,23520527003750},qgs={248854},g={
+q(92991,{coords={23520492002720,23520527003750},qg=248854,g={
 de(2109,{itemID=246254,spellID=1241392})}}),
-q(92992,{coords={23520410002840,23520527003750},qgs={248854},g={
+q(92992,{coords={23520410002840,23520527003750},qg=248854,g={
 de(1772,{itemID=245578,spellID=1239161})}}),
-q(92993,{coords={23520400003200,23520527003750},qgs={248854},g={
+q(92993,{coords={23520400003200,23520527003750},qg=248854,g={
 de(1771,{itemID=245576,spellID=1239160})}}),
-q(92994,{coords={23520369003290,23520527003750},qgs={248854},g={
+q(92994,{coords={23520369003290,23520527003750},qg=248854,g={
 de(1770,{itemID=245575,spellID=1239159})}}),
-q(92995,{coords={23520309003110,23520527003750},qgs={248854},g={
+q(92995,{coords={23520309003110,23520527003750},qg=248854,g={
 de(10860,{itemID=255650,spellID=1259165})}}),
-q(92996,{coords={23520290002820,23520527003750},qgs={248854},g={
+q(92996,{coords={23520290002820,23520527003750},qg=248854,g={
 de(2342,{itemID=246502,spellID=1242366})}}),
-q(92997,{coords={23520211003000,23520527003750},qgs={248854},g={
+q(92997,{coords={23520211003000,23520527003750},qg=248854,g={
 de(1997,{itemID=246107,spellID=1240794})}}),
-q(92998,{coords={23520262003790,23520527003750},qgs={248854},g={
+q(92998,{coords={23520262003790,23520527003750},qg=248854,g={
 de(1992,{itemID=246102,spellID=1240789})}}),
-q(92999,{coords={23520283004010,23520527003750},qgs={248854},g={
+q(92999,{coords={23520283004010,23520527003750},qg=248854,g={
 de(1878,{itemID=245662,spellID=1239623})}}),
-q(93000,{coords={23520527003750,23520590004550,23520592004490},description="Inside the cave.",qgs={248854},g={
+q(93000,{coords={23520527003750,23520590004550,23520592004490},description="Inside the cave.",qg=248854,g={
 de(985,{itemID=241618,spellID=1231528})}}),
-q(93001,{coords={23520527003750,23520568005230},qgs={248854},g={
+q(93001,{coords={23520527003750,23520568005230},qg=248854,g={
 de(1488,{itemID=244782,spellID=1237900})}}),
-q(93002,{coords={23520527003750,23520578004200},qgs={248854},g={
+q(93002,{coords={23520527003750,23520578004200},qg=248854,g={
 de(1162,{itemID=253490,spellID=1256484})}}),
-q(93003,{coords={23520527003750,23520567002750},qgs={248854},g={
+q(93003,{coords={23520527003750,23520567002750},qg=248854,g={
 de(11719,{itemID=257690,spellID=1261851})}}),
-q(93004,{coords={23520527003750,23520553003990},qgs={248854},g={
+q(93004,{coords={23520527003750,23520553003990},qg=248854,g={
 de(1486,{itemID=244780,spellID=1237898})}}),
-q(93005,{coords={23520527003750,23520603005680},qgs={248854},g={
+q(93005,{coords={23520527003750,23520603005680},qg=248854,g={
 de(994,{itemID=253441,spellID=1256434})}}),
-q(93006,{coords={23520527003750,23520537003980},qgs={248854},g={
+q(93006,{coords={23520527003750,23520537003980},qg=248854,g={
 de(1153,{itemID=253479,spellID=1256473})}}),
-q(93007,{coords={23520527003750,23520573003930},qgs={248854},g={
+q(93007,{coords={23520527003750,23520573003930},qg=248854,g={
 de(9255,{itemID=253181,spellID=1255733})}}),
-q(93008,{coords={23520524002880,23520527003750},qgs={248854},g={
+q(93008,{coords={23520524002880,23520527003750},qg=248854,g={
 de(80,{itemID=235994,spellID=1219380})}}),
-q(93009,{coords={23520527003750,23520536004200},qgs={248854},g={
+q(93009,{coords={23520527003750,23520536004200},qg=248854,g={
 de(2110,{itemID=246255,spellID=1241393})}})}}),
 h(-58,{
 n(257297,{coords=23520636007960}),
@@ -1533,114 +1533,114 @@ exp(16690,{collectible=false,coords=23510410007560}),
 exp(16589,{collectible=false,coords=23510556005620}),
 exp(16753,{collectible=false,coords=23510622007690})}),
 h(-32,{
-fp(2978,{coords=23510663005650,crs={227952}}),
-fp(2972,{coords=23510548005120,crs={227801}}),
-fp(2974,{coords=23510427005590,crs={227902}}),
-fp(2975,{coords=23510478006990,crs={227901}}),
-fp(2973,{coords=23510681007560,crs={227894}}),
-fp(2980,{coords=23510592007180,crs={227896}}),
-fp(2976,{coords=23510527008170,crs={227900}}),
-fp(2979,{coords=23510536005970,crs={227878}})}),
+fp(2978,{coords=23510663005650,cr=227952}),
+fp(2972,{coords=23510548005120,cr=227801}),
+fp(2974,{coords=23510427005590,cr=227902}),
+fp(2975,{coords=23510478006990,cr=227901}),
+fp(2973,{coords=23510681007560,cr=227894}),
+fp(2980,{coords=23510592007180,cr=227896}),
+fp(2976,{coords=23510527008170,cr=227900}),
+fp(2979,{coords=23510536005970,cr=227878})}),
 ah(93109,{type="q",g={
-q(93073,{coords={23510537005020,23510537005740},qgs={253596},g={
+q(93073,{coords={23510537005020,23510537005740},qg=253596,g={
 de(523,{itemID=236654,spellID=1220525})}}),
-q(93074,{coords={23510537005740,23510556004980},qgs={253596},g={
+q(93074,{coords={23510537005740,23510556004980},qg=253596,g={
 de(524,{itemID=236655,spellID=1220526})}}),
-q(93075,{coords={23510537005740,23510564004800},qgs={253596},g={
+q(93075,{coords={23510537005740,23510564004800},qg=253596,g={
 de(525,{itemID=236666,spellID=1220575})}}),
-q(93077,{coords={23510537005740,23510580004890},qgs={253596},g={
+q(93077,{coords={23510537005740,23510580004890},qg=253596,g={
 de(1436,{itemID=244532,spellID=1237680})}}),
-q(93078,{coords={23510537005740,23510636004480},qgs={253596},g={
+q(93078,{coords={23510537005740,23510636004480},qg=253596,g={
 de(1437,{itemID=244533,spellID=1237681})}}),
-q(93079,{coords={23510537005740,23510623004890},qgs={253596},g={
+q(93079,{coords={23510537005740,23510623004890},qg=253596,g={
 de(1438,{itemID=244534,spellID=1237682})}}),
-q(93080,{coords={23510537005740,23510626005170},qgs={253596},g={
+q(93080,{coords={23510537005740,23510626005170},qg=253596,g={
 de(1700,{itemID=245266,spellID=1238349})}}),
-q(93081,{coords={23510537005740,23510703004980},qgs={253596},g={
+q(93081,{coords={23510537005740,23510703004980},qg=253596,g={
 de(1723,{itemID=245532,spellID=1238730})}}),
-q(93082,{coords={23510537005740,23510689005250},qgs={253596},g={
+q(93082,{coords={23510537005740,23510689005250},qg=253596,g={
 de(1724,{itemID=245533,spellID=1238731})}}),
-q(93083,{coords={23510537005740,23510721004170},qgs={253596},g={
+q(93083,{coords={23510537005740,23510721004170},qg=253596,g={
 de(1736,{itemID=245545,spellID=1238933})}}),
-q(93084,{coords={23510537005740,23510607006460},qgs={253596},g={
+q(93084,{coords={23510537005740,23510607006460},qg=253596,g={
 de(1737,{itemID=245546,spellID=1238935})}}),
-q(93085,{coords={23510387008030,23510537005740},qgs={253596},g={
+q(93085,{coords={23510387008030,23510537005740},qg=253596,g={
 de(2114,{itemID=246259,spellID=1241397})}}),
-q(93087,{coords={23510537005740,23510556005240},qgs={253596},g={
+q(93087,{coords={23510537005740,23510556005240},qg=253596,g={
 de(2115,{itemID=246260,spellID=1241398})}}),
-q(93088,{coords={23510537005740,23510637005620},qgs={253596},g={
+q(93088,{coords={23510537005740,23510637005620},qg=253596,g={
 de(2116,{itemID=246261,spellID=1241399})}}),
-q(93091,{coords={23510537005740,23510647005810},qgs={253596},g={
+q(93091,{coords={23510537005740,23510647005810},qg=253596,g={
 de(1977,{itemID=246036,spellID=1240463})}}),
-q(93097,{coords={23510537005740,23510578006350},qgs={253596},g={
+q(93097,{coords={23510537005740,23510578006350},qg=253596,g={
 de(2087,{itemID=246217,spellID=1241183})}}),
-q(93098,{coords={23510537005740,23510683006890},qgs={253596},g={
+q(93098,{coords={23510537005740,23510683006890},qg=253596,g={
 de(2088,{itemID=246218,spellID=1241184})}}),
-q(93099,{coords={23510537005740,23510682007570},qgs={253596},g={
+q(93099,{coords={23510537005740,23510682007570},qg=253596,g={
 de(2093,{itemID=246224,spellID=1241204})}}),
-q(93100,{coords={23510537005740,23510648007300},qgs={253596},g={
+q(93100,{coords={23510537005740,23510648007300},qg=253596,g={
 de(2384,{itemID=246587,spellID=1242811})}}),
-q(93101,{coords={23510537005740,23510619007870},qgs={253596},g={
+q(93101,{coords={23510537005740,23510619007870},qg=253596,g={
 de(2454,{itemID=246687,spellID=1243355})}}),
-q(93102,{coords={23510537005740,23510620008870},qgs={253596},g={
+q(93102,{coords={23510537005740,23510620008870},qg=253596,g={
 de(7842,{itemID=250920,spellID=1251656})}}),
-q(93103,{coords={23510537005740,23510579008630},qgs={253596},g={
+q(93103,{coords={23510537005740,23510579008630},qg=253596,g={
 de(2098,{itemID=246241,spellID=1241323})}}),
-q(93104,{coords={23510537005740,23510580008000},qgs={253596},g={
+q(93104,{coords={23510537005740,23510580008000},qg=253596,g={
 de(2546,{itemID=246880,spellID=1244152})}}),
-q(93105,{coords={23510537005740,23510538008200},qgs={253596},g={
+q(93105,{coords={23510537005740,23510538008200},qg=253596,g={
 de(2549,{itemID=246883,spellID=1244155})}}),
-q(93106,{coords={23510522008180,23510537005740},qgs={253596},g={
+q(93106,{coords={23510522008180,23510537005740},qg=253596,g={
 de(2592,{itemID=247221,spellID=1244574})}}),
-q(93107,{coords={23510534008460,23510537005740},qgs={253596},g={
+q(93107,{coords={23510534008460,23510537005740},qg=253596,g={
 de(4386,{itemID=248246,spellID=1246777})}}),
-q(93108,{coords={23510504008300,23510537005740},qgs={253596},g={
+q(93108,{coords={23510504008300,23510537005740},qg=253596,g={
 de(8907,{itemID=251973,spellID=1253706})}}),
-q(93109,{coords={23510478008840,23510537005740},qgs={253596},g={
+q(93109,{coords={23510478008840,23510537005740},qg=253596,g={
 de(1879,{itemID=245680,spellID=1239679})}}),
-q(93110,{coords={23510442008670,23510537005740},qgs={253596},g={
+q(93110,{coords={23510442008670,23510537005740},qg=253596,g={
 de(81,{itemID=245398,spellID=1238523})}}),
-q(93111,{coords={23510395007020,23510400007300,23510537005740},description="Inside the cave.",qgs={253596},g={
+q(93111,{coords={23510395007020,23510400007300,23510537005740},description="Inside the cave.",qg=253596,g={
 de(1744,{itemID=245555,spellID=1239012})}}),
-q(93115,{coords={23510422006630,23510537005740},qgs={253596},g={
+q(93115,{coords={23510422006630,23510537005740},qg=253596,g={
 de(2446,{itemID=246614,spellID=1243050})}}),
-q(93131,{coords={23510447006640,23510537005740},qgs={253596},g={
+q(93131,{coords={23510447006640,23510537005740},qg=253596,g={
 de(2534,{itemID=246868,spellID=1244140})}}),
-q(93132,{coords={23510426005040,23510537005740},description="Under the water.",qgs={253596},g={
+q(93132,{coords={23510426005040,23510537005740},description="Under the water.",qg=253596,g={
 de(2535,{itemID=246869,spellID=1244141})}}),
-q(93133,{coords={23510518008000,23510537005740},qgs={253596},g={
+q(93133,{coords={23510518008000,23510537005740},qg=253596,g={
 de(2548,{itemID=246882,spellID=1244154})}}),
-q(93134,{coords={23510452005630,23510537005740},qgs={253596},g={
+q(93134,{coords={23510452005630,23510537005740},qg=253596,g={
 de(4562,{itemID=248760,spellID=1247666})}}),
-q(93135,{coords={23510456005690,23510537005740},qgs={253596},g={
+q(93135,{coords={23510456005690,23510537005740},qg=253596,g={
 de(1774,{itemID=245581,spellID=1239185})}}),
-q(93136,{coords={23510472005970,23510537005740},qgs={253596},g={
+q(93136,{coords={23510472005970,23510537005740},qg=253596,g={
 de(1776,{itemID=245583,spellID=1239193})}}),
-q(93137,{coords={23510518007270,23510537005740},qgs={253596},g={
+q(93137,{coords={23510518007270,23510537005740},qg=253596,g={
 de(1844,{itemID=245649,spellID=1239527})}}),
-q(93138,{coords={23510537005740,23510590007370},qgs={253596},g={
+q(93138,{coords={23510537005740,23510590007370},qg=253596,g={
 de(2105,{itemID=246250,spellID=1241388})}}),
-q(93139,{coords={23510537005740,23510645006920},qgs={253596},g={
+q(93139,{coords={23510537005740,23510645006920},qg=253596,g={
 de(2108,{itemID=246253,spellID=1241391})}}),
-q(93140,{coords={23510537005740,23510571005830},qgs={253596},g={
+q(93140,{coords={23510537005740,23510571005830},qg=253596,g={
 de(2104,{itemID=246249,spellID=1241387})}}),
-q(93141,{coords={23510504007680,23510537005740},qgs={253596},g={
+q(93141,{coords={23510504007680,23510537005740},qg=253596,g={
 de(8917,{itemID=251981,spellID=1253720})}}),
-q(93142,{coords={23510510006160,23510537005740},qgs={253596},g={
+q(93142,{coords={23510510006160,23510537005740},qg=253596,g={
 de(11720,{itemID=257691,spellID=1261852})}}),
-q(93143,{coords={23510495006000,23510537005740},qgs={253596},g={
+q(93143,{coords={23510495006000,23510537005740},qg=253596,g={
 de(984,{itemID=241617,spellID=1231527})}}),
-q(93147,{coords={23510510008960,23510537005740},qgs={253596},g={
+q(93147,{coords={23510510008960,23510537005740},qg=253596,g={
 de(1163,{itemID=253493,spellID=1256487})}}),
-q(93148,{coords={23510433006950,23510537005740},qgs={253596},g={
+q(93148,{coords={23510433006950,23510537005740},qg=253596,g={
 de(1356,{itemID=244169,spellID=1236505})}}),
-q(93149,{coords={23510392007400,23510537005740},qgs={253596},g={
+q(93149,{coords={23510392007400,23510537005740},qg=253596,g={
 de(1329,{itemID=243495,spellID=1235725})}}),
-q(93150,{coords={23510393005760,23510397005780,23510537005740},description="Inside the cave.",qgs={253596},g={
+q(93150,{coords={23510393005760,23510397005780,23510537005740},description="Inside the cave.",qg=253596,g={
 de(987,{itemID=241620,spellID=1231531})}}),
-q(93151,{coords={23510400007850,23510537005740},qgs={253596},g={
+q(93151,{coords={23510400007850,23510537005740},qg=253596,g={
 de(11721,{itemID=257692,spellID=1261853})}}),
-q(93152,{coords={23510537005740,23510587006950},qgs={253596},g={
+q(93152,{coords={23510537005740,23510587006950},qg=253596,g={
 de(988,{itemID=241621,spellID=1231532})}})}}),
 h(-58,{
 n(257303,{coords=23510394007020}),

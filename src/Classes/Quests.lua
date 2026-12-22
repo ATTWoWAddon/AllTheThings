@@ -860,9 +860,9 @@ local function GenerateSourceQuestString(quest)
 				info[#info+1] = c
 			end
 			return app.TableConcat(info, nil, nil, ":");
-		elseif quest.sourceQuests then
+		elseif quest.sourceQuest or quest.sourceQuests then
 			local info = {};
-			for _,sq in ipairs(quest.sourceQuests) do
+			for _,sq in app.EachID(quest.sourceQuest, quest.sourceQuests) do
 				info[#info+1] = sq
 				info[#info+1] = IsQuestFlaggedCompleted(sq) and "1" or "0"
 			end
@@ -1977,10 +1977,11 @@ local createQuest = app.CreateClass("Quest", "questID", {
 		return IsQuestSaved(t.questID);
 	end,
 	missingSourceQuests = function(t)
-		if t.sourceQuests and #t.sourceQuests > 0 then
+		local one, many = t.sourceQuest, t.sourceQuests;
+		if one or many then
 			local includeBreadcrumbs = app.Settings:Get("Thing:QuestsLocked");
 			local sq;
-			for _,sourceQuestID in ipairs(t.sourceQuests) do
+			for _,sourceQuestID in app.EachID(one, many) do
 				if not IsQuestFlaggedCompleted(sourceQuestID) then
 					-- consider the breadcrumb as an actual sq since the user is tracking them
 					if includeBreadcrumbs then
@@ -1997,15 +1998,16 @@ local createQuest = app.CreateClass("Quest", "questID", {
 		end
 	end,
 	missingReqs = function(t)
-		local sourceQuests = t.sourceQuests;
-		if sourceQuests and #sourceQuests > 0 then
+		local one, many = t.sourceQuest, t.sourceQuests;
+		local count = app.CountIDs(one, many);
+		if count > 0 then
 			local sq, O, B, L, A, F;
 			local prereqs = t.prereqs or {};
-			local sqreq = t.sqreq or #sourceQuests;
+			local sqreq = t.sqreq or count;
 			local missing = 0;
 			t.prereqs = prereqs;
 			wipe(prereqs);
-			for _,sourceQuestID in ipairs(sourceQuests) do
+			for _,sourceQuestID in app.EachID(one, many) do
 				if not IsQuestFlaggedCompleted(sourceQuestID) then
 					sq = Search("questID", sourceQuestID, "field");
 					if sq then
@@ -2029,7 +2031,7 @@ local createQuest = app.CreateClass("Quest", "questID", {
 					prereqs[sourceQuestID] = "C";
 				end
 			end
-			return (#sourceQuests - missing) < sqreq;
+			return (count - missing) < sqreq;
 		end
 	end,
 	indicatorIcon = GetQuestIndicator,
@@ -2090,7 +2092,7 @@ local function GetCreatureObjectiveIcon()
 end
 -- Whether an objective is tied to a creature (an NPC provider or a cr/crs list)
 local function ObjectiveHasCreature(t)
-	if t.crs or t.cr then return true end
+	if t.cr or t.crs then return true end
 	local providers = t.providers
 	if providers then
 		for i=1,#providers do
@@ -2443,12 +2445,11 @@ app.AddEventHandler("OnLoad", function()
 		Process = function(t, reference, tooltipInfo)
 			-- Show Quest Prereqs
 			local isDebugMode = app.MODE_DEBUG;
-			local sourceQuests = reference.sourceQuests;
-			if sourceQuests and (isDebugMode or not reference.saved) then
+			local one, many = reference.sourceQuest, reference.sourceQuests;
+			if (one or many) and (isDebugMode or not reference.saved) then
 				local prereqs, bc, bestMatch, sqs = {}, {}, nil, nil;
-				local sourceQuestID, sq
-				for i=1,#sourceQuests do
-					sourceQuestID = sourceQuests[i]
+				local sq
+				for _,sourceQuestID in app.EachID(one, many) do
 					if sourceQuestID > 0 and (isDebugMode or not IsQuestFlaggedCompleted(sourceQuestID)) then
 						sqs = SearchForField("questID", sourceQuestID);
 						if #sqs > 0 then
@@ -2456,10 +2457,10 @@ app.AddEventHandler("OnLoad", function()
 								sq = sqs[j]
 								if sq.questID == sourceQuestID and not sq.objectiveID then
 									if isDebugMode or (not IsQuestFlaggedCompleted(sourceQuestID) and app.GroupFilter(sq)) then
-										if sq.sourceQuests then
+										if sq.sourceQuest or sq.sourceQuests then
 											-- Always prefer the source quest with additional source quest data.
 											bestMatch = sq;
-										elseif not sq.itemID and (not bestMatch or not bestMatch.sourceQuests) then
+										elseif not sq.itemID and (not bestMatch or not (bestMatch.sourceQuest or bestMatch.sourceQuests)) then
 											-- Otherwise try to find the version of the quest that isn't an item.
 											bestMatch = sq;
 										end
@@ -2802,11 +2803,8 @@ local function AddQuestItems(group)
 		g[#g + 1] = app.CreateItem(itemID, {OnSetVisibility=app.AlwaysShowUpdate})
 	end
 
-	local qis = group.qis
-	if qis then
-		for i=1,#qis do
-			AddQuestItem(qis[i])
-		end
+	for _,itemID in app.EachID(group.qi, group.qis) do
+		AddQuestItem(itemID)
 	end
 	-- items used by a quest are often listed as providers on the quest or on its objectives
 	local function AddProviderItems(providers)
@@ -2855,11 +2853,8 @@ local function AddQuestMobs(group)
 		g[#g + 1] = app.CreateNPC(npcID, {OnSetVisibility=app.AlwaysShowUpdate})
 	end
 	local function AddMobsFrom(ref)
-		local crs = ref.crs
-		if crs then
-			for i=1,#crs do
-				AddQuestMob(crs[i])
-			end
+		for _,npcID in app.EachID(ref.cr, ref.crs) do
+			AddQuestMob(npcID)
 		end
 		local providers = ref.providers
 		if providers then
@@ -2986,18 +2981,11 @@ local function BackTraceForSelf(parents, questID, checkQuestID)
 	end
 end
 -- QUEST CHAIN STARTERS --
--- The Items which start a quest, as an array: its 'qss' and any Item in its providers. Returns nil when it has none, or
+-- The Items which start a quest, as an array: its 'qs' or 'qss' and any Item in its providers. Returns nil when it has none, or
 -- isn't a quest.
 local function GetStarterItemIDs(quest)
 	if quest.key ~= "questID" then return end
-	local itemIDs
-	local qss = quest.qss
-	if qss then
-		for i=1,#qss do
-			itemIDs = itemIDs or {}
-			itemIDs[#itemIDs + 1] = qss[i]
-		end
-	end
+	local itemIDs = app.ListIDs(quest.qs, quest.qss)
 	local providers = quest.providers
 	if providers then
 		for _,p in ipairs(providers) do
@@ -3010,12 +2998,12 @@ local function GetStarterItemIDs(quest)
 	return itemIDs
 end
 -- The quests which have to be done to obtain the given Source of an Item, as an array: the quest which rewards it,
--- otherwise the 'sourceQuests' closest to it. Returns nil when that Source doesn't need any quest.
+-- otherwise the source quests closest to it. Returns nil when that Source doesn't need any quest.
 local function GetQuestsForItemSource(source)
 	while source do
 		if source.key == "questID" then return { source.questID } end
-		local sqs = source.sourceQuests
-		if sqs and #sqs > 0 then return sqs end
+		local sqs = app.ListIDs(source.sourceQuest, source.sourceQuests)
+		if sqs then return sqs end
 		source = source.parent
 	end
 end
@@ -3042,10 +3030,10 @@ local function AddStarterSourceQuests(sourceQuests, questID, itemID)
 		end
 	end
 end
--- Everything which comes before a quest in its chain, as a new array: its 'sourceQuests' and the quests which have to
+-- Everything which comes before a quest in its chain, as a new array: its source quests and the quests which have to
 -- be done to obtain the Item that starts it. Returns nil when there is nothing before it.
 local function GetChainSourceQuests(quest)
-	local sourceQuests = quest.sourceQuests and app.CloneArray(quest.sourceQuests) or {}
+	local sourceQuests = app.ListIDs(quest.sourceQuest, quest.sourceQuests) or {}
 	local itemIDs = GetStarterItemIDs(quest)
 	if itemIDs then
 		for i=1,#itemIDs do
@@ -3084,7 +3072,7 @@ local function ForEachQuestStartedWithin(group, add)
 		end
 	end
 end
--- Calls 'add' with each quest that 'questID' directly leads to: those which list it in their 'sourceQuests', and those
+-- Calls 'add' with each quest that 'questID' directly leads to: those which list it as a source quest, and those
 -- started by an Item which can only be obtained by doing it
 local function ForEachFollowupQuest(questID, add)
 	local function addStarted(o)
@@ -3149,6 +3137,7 @@ local function MapSourceQuestsRecursive(parentQuestID, questID, currentDepth, de
 
 		-- The quests needed to obtain the Item which starts it are part of the chain
 		questRef.sourceQuests = GetChainSourceQuests(questRef)
+		questRef.sourceQuest = nil
 		NestStarterItems(questRef)
 
 		questRef.SortType = "Total"
@@ -3442,6 +3431,7 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 					count = count + 1
 					local ref = WrapNestedQuest(app.CloneClassInstance(o))
 					ref.sourceQuests = GetChainSourceQuests(ref)
+					ref.sourceQuest = nil
 					NestStarterItems(ref)
 					ref.SortType = "Total"
 					ref.__chainDepth = depth
@@ -3493,7 +3483,7 @@ local function NestSourceQuestsFlat(questChainRoot, questID)
 end
 
 local function BuildSourceQuestChain(group)
-	if not ((group.key == "questID" and group.questID) or group.sourceQuests) then return end
+	if not ((group.key == "questID" and group.questID) or group.sourceQuest or group.sourceQuests) then return end
 
 	GetRelativeValue(group, "window").isQuestChain = true
 
@@ -3509,7 +3499,7 @@ local function BuildSourceQuestChain(group)
 	end
 
 	-- Check to see if Source Quests are listed elsewhere.
-	if group.questID and not group.sourceQuests then
+	if group.questID and not group.sourceQuest and not group.sourceQuests then
 		local questID = group.questID;
 		local qs = SearchForField("questID", group.questID);
 		if #qs > 1 then
@@ -3517,12 +3507,12 @@ local function BuildSourceQuestChain(group)
 			local i = #qs
 			while not sq and i > 0 do
 				-- found another group with this questID that has sourceQuests listed
-				if qs[i].questID == questID and qs[i].sourceQuests then sq = qs[i]; end
+				if qs[i].questID == questID and (qs[i].sourceQuest or qs[i].sourceQuests) then sq = qs[i]; end
 				i = i - 1;
 			end
 			-- copy the found sq sourceQuests into the group
 			if sq then
-				group.sourceQuests = app.CloneArray(sq.sourceQuests)
+				group.sourceQuests = app.ListIDs(sq.sourceQuest, sq.sourceQuests)
 			end
 		end
 	end

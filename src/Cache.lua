@@ -993,6 +993,9 @@ local function cacheQuestStarterItem(group, qsItemID)
 end
 fieldConverters.creatureID = cacheCreatureID;
 fieldConverters.npcID = cacheCreatureID;
+fieldConverters.cr = cacheCreatureID;
+fieldConverters.qg = cacheCreatureID;
+fieldConverters.qs = cacheQuestStarterItem;
 fieldConverters.crs = function(group, value)
 	for i=1,#value do
 		cacheCreatureID(group, value[i]);
@@ -1133,6 +1136,9 @@ fieldConverters.lc = function(group, value)
 		end
 	end
 end
+fieldConverters.sourceQuest = function(group, value)
+	CacheField(group, "sourceQuestID", value);
+end
 fieldConverters.sourceQuests = function(group, value)
 	for i=1,#value do
 		CacheField(group, "sourceQuestID", value[i]);
@@ -1194,6 +1200,9 @@ fieldConverters.poiIDs = function(group, value)		-- Referenced in World Quests W
 		CacheField(group, "poiID", value[i])
 	end
 end
+fieldConverters.qi = function(group, value)
+	CacheField(group, "qItemID", value);
+end
 fieldConverters.qis = function(group, value)		-- Referenced in Modules/Search
 	for i=1,#value do
 		CacheField(group, "qItemID", value[i])
@@ -1249,13 +1258,13 @@ do	-- Async Runner keys
 local Runner = app.FunctionRunner
 app.AddEventHandler("OnInit", function() Runner.Run() end)
 local function CheckGroupSourceQuestsForUnlock(group)
-	local sqs = group.sourceQuests
-	if not sqs then return end	-- this should be verified by parser
+	local sq, sqs = group.sourceQuest, group.sourceQuests
+	if not sq and not sqs then return end	-- this should be verified by parser
 
 	local IsQuestFlaggedCompleted = app.IsQuestFlaggedCompleted
-	local req = group.sqreq or #sqs
-	for i=1,#sqs do
-		if IsQuestFlaggedCompleted(sqs[i]) then
+	local req = group.sqreq or app.CountIDs(sq, sqs)
+	for _,questID in app.EachID(sq, sqs) do
+		if IsQuestFlaggedCompleted(questID) then
 			req = req - 1
 		end
 	end

@@ -90,12 +90,7 @@ local function PlotCachedCoords()
 									end
 								end
 							end
-							if group.qgs then
-								creatureID = group.qgs[1];
-							end
-							if group.crs then
-								creatureID = group.crs[1];
-							end
+							creatureID = app.FirstID(group.cr, group.crs) or app.FirstID(group.qg, group.qgs) or creatureID;
 						end
 						if creatureID then
 							if not rootByCreatureID[creatureID] then
@@ -176,12 +171,10 @@ local function TryAddGroupWaypoints(group)
 		end
 	end
 end
--- Quests started by an item (qss) also plot where that item is obtained:
+-- Quests started by an item (qs/qss) also plot where that item is obtained:
 -- the closest coordinates on each place the item is sourced (e.g. the object a book is looted from)
 local function TryAddQuestStarterWaypoints(group)
-	local qss = group.qss;
-	if not qss then return end
-	for _,itemID in ipairs(qss) do
+	for _,itemID in app.EachID(group.qs, group.qss) do
 		for _,o in ipairs(SearchForObject("itemID", itemID, "field", true)) do
 			local source = o;
 			while source do
@@ -237,15 +230,13 @@ local function AddNestedTomTomWaypoints(group, depth, rootOnly)
 			end
 		end
 		-- if the Thing is specifically NOT a Quest
-		-- check for the search result of the sourceQuests of the Thing
+		-- check for the search result of the source quests of the Thing
 		-- e.g. Achievement using sourceQuest
 		if group.key ~= "questID" then
-			if group.sourceQuests then
-				for _,questID in ipairs(group.sourceQuests) do
-					for _,o in ipairs(SearchForObject("questID", questID, "field", true)) do
-						-- app.PrintDebug("WP:sq-Search:",o.hash)
-						AddNestedTomTomWaypoints(o, depth + 1)
-					end
+			for _,questID in app.EachID(group.sourceQuest, group.sourceQuests) do
+				for _,o in ipairs(SearchForObject("questID", questID, "field", true)) do
+					-- app.PrintDebug("WP:sq-Search:",o.hash)
+					AddNestedTomTomWaypoints(o, depth + 1)
 				end
 			end
 		end
@@ -323,10 +314,8 @@ AddTomTomProviderResults = function(group, depth)
 			WaypointRunner.Run(AddTomTomRawSearchResultWaypoints, ProviderToField[p[1]], p[2])
 		end
 	end
-	if group.crs then
-		for _,npcID in ipairs(group.crs) do
-			WaypointRunner.Run(AddTomTomRawSearchResultWaypoints, "npcID", npcID)
-		end
+	for _,npcID in app.EachID(group.cr, group.crs) do
+		WaypointRunner.Run(AddTomTomRawSearchResultWaypoints, "npcID", npcID)
 	end
 	-- is Cost really something that we'd plot for a waypoint? Probably not...
 end

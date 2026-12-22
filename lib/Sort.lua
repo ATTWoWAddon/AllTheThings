@@ -14,9 +14,10 @@ local ipairs, tostring, type, table_sort, pcall
 local sortA, sortB;
 local function calculateSourceQuestDepth(group, text)
 	if group.sourceQuestDepth then return group.sourceQuestDepth; end
-	if group.sourceQuests then
+	local sourceQuest, sourceQuests = group.sourceQuest, group.sourceQuests;
+	if sourceQuest or sourceQuests then
 		local maxDepth, results, depth = 0, nil, nil;
-		for i,sourceQuestID in ipairs(group.sourceQuests) do
+		for _,sourceQuestID in app.EachID(sourceQuest, sourceQuests) do
 			results = app.SearchForField("questID", sourceQuestID);
 			if results and #results > 0 then
 				depth = calculateSourceQuestDepth(results[1]) + 1;

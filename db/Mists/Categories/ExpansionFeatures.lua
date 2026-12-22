@@ -17,99 +17,99 @@ i(32464,{providers={{"o",185877}},q=1})}),
 prof(393,{
 i(32470,{crs={23169,23264,23267,23269,23285,23326},q=1})}),
 h(-45,{
-q(11041,{minReputation={1015,0},qss={32621},sourceQuests={10870},g={
+q(11041,{minReputation={1015,0},qs=32621,sourceQuest=10870,g={
 qo(1,{providers={{"n",23264}}}),
 qo(2,{providers={{"n",23269}}}),
 s(143210,32866,{b=1,f=7,loc=47,q=2}),
 s(143211,32867,{b=1,f=4,loc=45,q=2}),
 s(143209,32865,{b=1,f=5,loc=44,q=2}),
 s(143212,32868,{b=1,f=6,loc=41,q=2})}}),
-q(11020,{coords=1040659008640,isDaily=1,maxReputation={1015,42000},qgs={23141},sourceQuests={11019},g={
-qo(1,{coords=1040728008180,crs={22252},providers={{"i",32502},{"i",32503}}}),
+q(11020,{coords=1040659008640,isDaily=1,maxReputation={1015,42000},qg=23141,sourceQuest=11019,g={
+qo(1,{coords=1040728008180,cr=22252,providers={{"i",32502},{"i",32503}}}),
 i(32502,{crs={21305,21408,21462,21864,21878,21879,21901,23020},q=1})}}),
-q(11050,{coords=1040659008640,maxReputation={1015,42000},qgs={23141},repeatable=1,sourceQuests={11049},g={
+q(11050,{coords=1040659008640,maxReputation={1015,42000},qg=23141,repeatable=1,sourceQuest=11049,g={
 qo(1,{cost={{"i",32506,1}}})}}),
-q(11012,{coords=1040593005870,qgs={22113},sourceQuests={10870}}),
-q(11107,{coords=1040660008640,minReputation={1015,42000},qgs={23140},sourceQuests={11092}}),
-q(11100,{coords=1040624002840,minReputation={932,0},qgs={21402},qis={32842},sourceQuests={11099}}),
-q(11095,{coords=1040562005960,minReputation={934,0},qgs={21955},qis={32842},sourceQuests={11094}}),
-q(11083,{coords=1040716008760,minReputation={1015,3000},qgs={23166},sourceQuests={11075},g={
+q(11012,{coords=1040593005870,qg=22113,sourceQuest=10870}),
+q(11107,{coords=1040660008640,minReputation={1015,42000},qg=23140,sourceQuest=11092}),
+q(11100,{coords=1040624002840,minReputation={932,0},qg=21402,qi=32842,sourceQuest=11099}),
+q(11095,{coords=1040562005960,minReputation={934,0},qg=21955,qi=32842,sourceQuest=11094}),
+q(11083,{coords=1040716008760,minReputation={1015,3000},qg=23166,sourceQuest=11075,g={
 qo(1,{providers={{"n",23305}}}),
 qo(2,{providers={{"n",23324}}})}}),
-q(11086,{coords=1040663008560,isDaily=1,maps={107},maxReputation={1015,42000},qgs={23139},sourceQuests={11084},g={
+q(11086,{coords=1040663008560,isDaily=1,maps={107},maxReputation={1015,42000},qg=23139,sourceQuest=11084,g={
 qo(1,{coords=1070120004060,providers={{"n",22341},{"n",22342},{"n",22343},{"n",22363},{"n",22393},{"n",23393}}})}}),
-q(11071,{coords=1040655008530,qgs={23348},sourceQuests={11070},g={
-ach(1638,{sourceQuests={11071}}),
+q(11071,{coords=1040655008530,qg=23348,sourceQuest=11070,g={
+ach(1638,{sourceQuest=11071}),
 i(32863,{b=1,f=53,q=3})}}),
-q(11068,{coords=1040652008520,qgs={23344},sourceQuests={11067}}),
-q(11064,{coords=1040652008570,qgs={23340},sourceQuests={11063}}),
-q(11067,{coords=1040652008550,qgs={23342},sourceQuests={11064}}),
-q(11069,{coords=1040652008510,qgs={23345},sourceQuests={11068}}),
-q(11070,{coords=1040652008490,qgs={23346},sourceQuests={11069}}),
-q(11077,{coords=1040634008740,isDaily=1,maxReputation={1015,42000},minReputation={1015,3000},qgs={23376},sourceQuests={11075},g={
+q(11068,{coords=1040652008520,qg=23344,sourceQuest=11067}),
+q(11064,{coords=1040652008570,qg=23340,sourceQuest=11063}),
+q(11067,{coords=1040652008550,qg=23342,sourceQuest=11064}),
+q(11069,{coords=1040652008510,qg=23345,sourceQuest=11068}),
+q(11070,{coords=1040652008490,qg=23346,sourceQuest=11069}),
+q(11077,{coords=1040634008740,isDaily=1,maxReputation={1015,42000},minReputation={1015,3000},qg=23376,sourceQuest=11075,g={
 qo(1,{providers={{"n",23169}}}),
 qo(2,{providers={{"n",23326}}})}}),
-q(11063,{coords=1040659008720,qgs={22433},sourceQuests={11084}}),
-q(11014,{coords=1040662008560,qgs={23139},sourceQuests={11013}}),
-q(11092,{coords=1040660008640,minReputation={1015,21000},qgs={23140},sourceQuests={11084},g={
+q(11063,{coords=1040659008720,qg=22433,sourceQuest=11084}),
+q(11014,{coords=1040662008560,qg=23139,sourceQuest=11013}),
+q(11092,{coords=1040660008640,minReputation={1015,21000},qg=23140,sourceQuest=11084,g={
 i(32864,{b=1,f=53,minReputation={1015,21000},q=3})}}),
-q(11013,{coords=1040593005870,qgs={22113},qis={32469},sourceQuests={11012}}),
-q(11109,{coords=1110678001720,minReputation={1015,42000},qgs={23462},sourceQuests={11107},g={
+q(11013,{coords=1040593005870,qg=22113,qi=32469,sourceQuest=11012}),
+q(11109,{coords=1110678001720,minReputation={1015,42000},qg=23462,sourceQuest=11107,g={
 mnt(41515,{b=1,itemID=32859,lvl=70,q=4})}}),
-q(11099,{coords=1040662008560,minReputation={932,3000},qgs={23139},qis={32842},sourceQuests={11092}}),
-q(11094,{coords=1040662008560,minReputation={934,3000},qgs={23139},qis={32842},sourceQuests={11092}}),
-q(11108,{coords=1040662008560,qgs={23139},sourceQuests={11107}}),
-q(11110,{coords=1110678001800,minReputation={1015,42000},qgs={23464},sourceQuests={11107},g={
+q(11099,{coords=1040662008560,minReputation={932,3000},qg=23139,qi=32842,sourceQuest=11092}),
+q(11094,{coords=1040662008560,minReputation={934,3000},qg=23139,qi=32842,sourceQuest=11092}),
+q(11108,{coords=1040662008560,qg=23139,sourceQuest=11107}),
+q(11110,{coords=1110678001800,minReputation={1015,42000},qg=23464,sourceQuest=11107,g={
 mnt(41516,{b=1,itemID=32860,lvl=70,q=4})}}),
-q(11018,{isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=186,sourceQuests={11014},g={
+q(11018,{isDaily=1,maxReputation={1015,42000},qg=23140,requireSkill=186,sourceQuest=11014,g={
 qo(1,{cost={{"i",32464,40}},requireSkill=186})}}),
-q(11017,{isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=182,sourceQuests={11014},g={
+q(11017,{isDaily=1,maxReputation={1015,42000},qg=23140,requireSkill=182,sourceQuest=11014,g={
 qo(1,{cost={{"i",32468,40}},requireSkill=182})}}),
-q(11016,{isDaily=1,maxReputation={1015,42000},qgs={23140},requireSkill=393,sourceQuests={11014},g={
+q(11016,{isDaily=1,maxReputation={1015,42000},qg=23140,requireSkill=393,sourceQuest=11014,g={
 qo(1,{cost={{"i",32470,35}},requireSkill=393})}}),
-q(11015,{isDaily=1,maxReputation={1015,42000},qgs={23140},sourceQuests={11014},g={
+q(11015,{isDaily=1,maxReputation={1015,42000},qg=23140,sourceQuest=11014,g={
 qo(1,{cost={{"i",32427,30}}})}}),
-q(11111,{coords=1110676001840,minReputation={1015,42000},qgs={23463},sourceQuests={11107},g={
+q(11111,{coords=1110676001840,minReputation={1015,42000},qg=23463,sourceQuest=11107,g={
 mnt(41513,{b=1,itemID=32857,lvl=70,q=4})}}),
-q(11054,{coords=1040668008600,minReputation={1015,3000},qgs={23291},sourceQuests={11053},g={
+q(11054,{coords=1040668008600,minReputation={1015,3000},qg=23291,sourceQuest=11053,g={
 qo(1,{cost={{"i",21887,10}}}),
-qo(2,{crs={20931},providers={{"i",32666}}})}}),
-q(11076,{coords=1040630008780,isDaily=1,maxReputation={1015,42000},qgs={23149},sourceQuests={11075},g={
+qo(2,{cr=20931,providers={{"i",32666}}})}}),
+q(11076,{coords=1040630008780,isDaily=1,maxReputation={1015,42000},qg=23149,sourceQuest=11075,g={
 qo(1,{providers={{"i",32723},{"o",185939}}})}}),
-q(11053,{coords=1040660008640,minReputation={1015,3000},qgs={23140},sourceQuests={11014},g={
+q(11053,{coords=1040660008640,minReputation={1015,3000},qg=23140,sourceQuest=11014,g={
 i(32694,{b=1,f=53,minReputation={1015,3000},q=2})}}),
-q(11082,{coords=1040630008780,qgs={23149},sourceQuests={11081},g={
+q(11082,{coords=1040630008780,qg=23149,sourceQuest=11081,g={
 qo(1,{providers={{"i",32734}}}),
 qo(2,{providers={{"n",23309}}})}}),
-q(11084,{coords=1040660008640,minReputation={1015,9000},qgs={23140},sourceQuests={11053},g={
+q(11084,{coords=1040660008640,minReputation={1015,9000},qg=23140,sourceQuest=11053,g={
 i(32695,{b=1,f=53,minReputation={1015,9000},q=3})}}),
-q(11090,{coords=1040662008560,maps={107},qgs={23427},sourceQuests={11089},g={
+q(11090,{coords=1040662008560,maps={107},qg=23427,sourceQuest=11089,g={
 qo(1,{coords=1070106004140,providers={{"i",32825},{"n",22357}}}),
 s(143215,32871,{b=1,f=7,loc=40,q=2}),
 s(143213,32869,{b=1,f=5,loc=42,q=2}),
 s(143216,32872,{b=1,f=27,q=2}),
 s(143214,32870,{b=1,f=6,loc=46,q=2})}}),
-q(11112,{coords=1110668001840,minReputation={1015,42000},qgs={23461},sourceQuests={11107},g={
+q(11112,{coords=1110668001840,minReputation={1015,42000},qg=23461,sourceQuest=11107,g={
 mnt(41514,{b=1,itemID=32858,lvl=70,q=4})}}),
-q(11055,{coords=1040668008600,isDaily=1,maxReputation={1015,42000},qgs={23291},sourceQuests={11054},g={
+q(11055,{coords=1040668008600,isDaily=1,maxReputation={1015,42000},qg=23291,sourceQuest=11054,g={
 qo(1,{providers={{"n",23311}}})}}),
-q(11101,{coords=1040624002940,isDaily=1,maxReputation={1015,42000},minReputation={932,0},qgs={23452},qis={32853},sourceQuests={11100}}),
-q(11097,{coords=1040566005860,isDaily=1,maxReputation={1015,42000},minReputation={934,0},qgs={23434},qis={32843},sourceQuests={11095}}),
-q(11081,{description="The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",minReputation={1015,3000},qss={32726}}),
-q(11049,{coords=1040659008640,qgs={23141},sourceQuests={11019},g={
+q(11101,{coords=1040624002940,isDaily=1,maxReputation={1015,42000},minReputation={932,0},qg=23452,qi=32853,sourceQuest=11100}),
+q(11097,{coords=1040566005860,isDaily=1,maxReputation={1015,42000},minReputation={934,0},qg=23434,qi=32843,sourceQuest=11095}),
+q(11081,{description="The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",minReputation={1015,3000},qs=32726}),
+q(11049,{coords=1040659008640,qg=23141,sourceQuest=11019,g={
 qo(1,{cost={{"i",32506,1}}})}}),
-q(11075,{coords=1040660008640,minReputation={1015,3000},qgs={23140},sourceQuests={11053}}),
-q(11035,{coords=1040659008640,isDaily=1,maxReputation={1015,42000},qgs={23141},sourceQuests={11019},g={
-qo(1,{crs={23188},providers={{"i",32509}}})}}),
-q(11089,{coords=1040662008560,maps={108},qgs={23427},sourceQuests={11084},g={
+q(11075,{coords=1040660008640,minReputation={1015,3000},qg=23140,sourceQuest=11053}),
+q(11035,{coords=1040659008640,isDaily=1,maxReputation={1015,42000},qg=23141,sourceQuest=11019,g={
+qo(1,{cr=23188,providers={{"i",32509}}})}}),
+q(11089,{coords=1040662008560,maps={108},qg=23427,sourceQuest=11084,g={
 qo(1,{providers={{"i",23448}}}),
 qo(2,{providers={{"i",23784}}}),
 qo(3,{providers={{"i",23786}}}),
 qo(4,{coords=1080440004100,crs={23093,23100},providers={{"i",32822}}})}}),
-q(11113,{coords=1110666001780,minReputation={1015,42000},qgs={23466},sourceQuests={11107},g={
+q(11113,{coords=1110666001780,minReputation={1015,42000},qg=23466,sourceQuest=11107,g={
 mnt(41518,{b=1,itemID=32862,lvl=70,q=4})}}),
-q(11019,{coords=1040659008640,qgs={23141},sourceQuests={11013}}),
-q(11114,{coords=1110666001860,minReputation={1015,42000},qgs={23465},sourceQuests={11107},g={
+q(11019,{coords=1040659008640,qg=23141,sourceQuest=11013}),
+q(11114,{coords=1110666001860,minReputation={1015,42000},qg=23465,sourceQuest=11107,g={
 mnt(41517,{b=1,itemID=32861,lvl=70,q=4})}})}),
 h(-58,{
 n(23489,{coords=1040656008590,description="To access this vendor, you must reach Exalted with the Netherwing and claim one of the netherwing drakes in Shattrath.",minReputation={1015,42000},sourceQuests={11109,11110,11111,11112,11113,11114},g={
@@ -122,8 +122,8 @@ mnt(41518,{b=1,itemID=32862,lvl=70,q=4})}})}),
 h(-63,{
 i(32427,{b=1,crs={23169,23264,23267,23269,23285,23286,23305,23324,23326,23501},q=1}),
 i(32506,{b=1,crs={23169,23264,23269,23285,23286,23324,23326,23501},providers={{"o",185877},{"o",185881},{"o",185915}},q=2}),
-i(32621,{b=1,coords=1040746008650,crs={23267},lvl=70,minReputation={1015,0},q=1}),
-i(32724,{b=1,coords=1040694008600,crs={23286},q=1,sym={{"select","itemID",32506,32464,32468,32470}},g={
+i(32621,{b=1,coords=1040746008650,cr=23267,lvl=70,minReputation={1015,0},q=1}),
+i(32724,{b=1,coords=1040694008600,cr=23286,q=1,sym={{"select","itemID",32506,32464,32468,32470}},g={
 i(32726,{b=1,lvl=70,minReputation={1015,3000},q=1})}})})}})}}),
 x(3,{awp=30003,g={
 h(-413,{awp=30100,maps={118,170},phase=31,g={
@@ -131,7 +131,7 @@ h(-12,{awp=30200,g={
 ach(3676,{minReputation={1094,42000},r=2,sourceQuests={13702,13732,13733,13734,13735}}),
 ach(2756,{sourceQuests={13667,13668}}),
 ach(2758,{sourceQuests={13684,13685,13688,13689,13690,13691,13693,13694,13695,13696}}),
-ach(2773,{sourceQuests={13664}}),
+ach(2773,{sourceQuest=13664}),
 ach(2836,{
 crit(9918,{achID=2836,crs={33559,33738,35332},id=2,providers={{"s",64805}}}),
 crit(10225,{achID=2836,crs={33558,33740,35331},id=4,providers={{"s",64809}}}),
@@ -235,626 +235,626 @@ title(120),
 crit(9677,{achID=2771,id=6,r=1}),
 crit(9677,{achID=2816,id=7,r=1})}})}})}}),
 h(-32,{awp=30200,g={
-fp(340,{coords=1180726002260,crs={33849}})}}),
+fp(340,{coords=1180726002260,cr=33849})}}),
 h(-45,{
-q(13666,{awp=30200,coords=1180765001940,isDaily=1,maps={116},qgs={33625},r=2,sourceQuests={13828,13835,13837},g={
+q(13666,{awp=30200,coords=1180765001940,isDaily=1,maps={116},qg=33625,r=2,sourceQuests={13828,13835,13837},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(45192,{b=1,q=1})}}),
-q(13757,{awp=30200,coords=1180763001900,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qgs={33592},r=2,sourceQuests={13689,13706},g={
+q(13757,{awp=30200,coords=1180763001900,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qg=33592,r=2,sourceQuests={13689,13706},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13746,{awp=30200,coords=1180765001980,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qgs={33335},r=2,sourceQuests={13688,13704},g={
+q(13746,{awp=30200,coords=1180765001980,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qg=33335,r=2,sourceQuests={13688,13704},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13741,{awp=30200,coords=1180766001950,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qgs={33312},r=2,sourceQuests={13685,13703},g={
+q(13741,{awp=30200,coords=1180766001950,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qg=33312,r=2,sourceQuests={13685,13703},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13603,{awp=30200,coords=1180766001910,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qgs={33225},r=2,sourceQuests={13593,13684},g={
+q(13603,{awp=30200,coords=1180766001910,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qg=33225,r=2,sourceQuests={13593,13684},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13752,{awp=30200,coords=1180761001910,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qgs={33593},r=2,sourceQuests={13690,13705},g={
+q(13752,{awp=30200,coords=1180761001910,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qg=33593,r=2,sourceQuests={13690,13705},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13673,{awp=30200,coords=1180763002440,isDaily=1,maps={116},qgs={33542},r=1,sourceQuests={13829,13838,13839},g={
+q(13673,{awp=30200,coords=1180763002440,isDaily=1,maps={116},qg=33542,r=1,sourceQuests={13829,13838,13839},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(45192,{b=1,q=1})}}),
-q(13768,{awp=30200,coords=1180760002450,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qgs={33372},r=1,sourceQuests={13693,13708},g={
+q(13768,{awp=30200,coords=1180760002450,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qg=33372,r=1,sourceQuests={13693,13708},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13762,{awp=30200,coords=1180765002460,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qgs={33361},r=1,sourceQuests={13691,13707},g={
+q(13762,{awp=30200,coords=1180765002460,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qg=33361,r=1,sourceQuests={13691,13707},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13783,{awp=30200,coords=1180765002390,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qgs={33379},r=1,sourceQuests={13696,13711},g={
+q(13783,{awp=30200,coords=1180765002390,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qg=33379,r=1,sourceQuests={13696,13711},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13773,{awp=30200,coords=1180762002460,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qgs={33403},r=1,sourceQuests={13694,13709},g={
+q(13773,{awp=30200,coords=1180762002460,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qg=33403,r=1,sourceQuests={13694,13709},g={
 qo(1,{coords=1160605005150,providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13778,{awp=30200,coords=1180765002420,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qgs={33373},r=1,sourceQuests={13695,13710},g={
+q(13778,{awp=30200,coords=1180765002420,isDaily=1,maps={116},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qg=33373,r=1,sourceQuests={13695,13710},g={
 qo(1,{providers={{"i",44981}}}),
 i(44987,{b=1,q=1})}}),
-q(13735,{awp=30200,coords=1180763001900,qgs={33592},races={4},sourceQuests={13725},g={
+q(13735,{awp=30200,coords=1180763001900,qg=33592,races={4},sourceQuest=13725,g={
 p(214,{b=1,itemID=44998,npcID=33238,q=3,r=2,spellID=62609}),
 cu(241)}}),
-q(13733,{awp=30200,coords=1180765001980,qgs={33335},races={7},sourceQuests={13723},g={
+q(13733,{awp=30200,coords=1180765001980,qg=33335,races={7},sourceQuest=13723,g={
 p(214,{b=1,itemID=44998,npcID=33238,q=3,r=2,spellID=62609}),
 cu(241)}}),
-q(13732,{awp=30200,coords=1180766001950,qgs={33312},races={3},sourceQuests={13713},g={
+q(13732,{awp=30200,coords=1180766001950,qg=33312,races={3},sourceQuest=13713,g={
 p(214,{b=1,itemID=44998,npcID=33238,q=3,r=2,spellID=62609}),
 cu(241)}}),
-q(13702,{awp=30200,coords=1180766001910,qgs={33225},races={1},sourceQuests={13699},g={
+q(13702,{awp=30200,coords=1180766001910,qg=33225,races={1},sourceQuest=13699,g={
 p(214,{b=1,itemID=44998,npcID=33238,q=3,r=2,spellID=62609}),
 cu(241)}}),
-q(13734,{awp=30200,coords=1180761001910,qgs={33593},races={11},sourceQuests={13724},g={
+q(13734,{awp=30200,coords=1180761001910,qg=33593,races={11},sourceQuest=13724,g={
 p(214,{b=1,itemID=44998,npcID=33238,q=3,r=2,spellID=62609}),
 cu(241)}}),
-q(13737,{awp=30200,coords=1180760002450,qgs={33372},races={8},sourceQuests={13727},g={
+q(13737,{awp=30200,coords=1180760002450,qg=33372,races={8},sourceQuest=13727,g={
 p(216,{b=1,itemID=45022,npcID=33239,q=3,r=1,spellID=62746}),
 cu(241)}}),
-q(13736,{awp=30200,coords=1180765002460,qgs={33361},races={2},sourceQuests={13726},g={
+q(13736,{awp=30200,coords=1180765002460,qg=33361,races={2},sourceQuest=13726,g={
 p(216,{b=1,itemID=45022,npcID=33239,q=3,r=1,spellID=62746}),
 cu(241)}}),
-q(13740,{awp=30200,coords=1180765002390,qgs={33379},races={10},sourceQuests={13731},g={
+q(13740,{awp=30200,coords=1180765002390,qg=33379,races={10},sourceQuest=13731,g={
 p(216,{b=1,itemID=45022,npcID=33239,q=3,r=1,spellID=62746}),
 cu(241)}}),
-q(13738,{awp=30200,coords=1180762002460,qgs={33403},races={6},sourceQuests={13728},g={
+q(13738,{awp=30200,coords=1180762002460,qg=33403,races={6},sourceQuest=13728,g={
 p(216,{b=1,itemID=45022,npcID=33239,q=3,r=1,spellID=62746}),
 cu(241)}}),
-q(13739,{awp=30200,coords=1180765002420,qgs={33373},races={5},sourceQuests={13729},g={
+q(13739,{awp=30200,coords=1180765002420,qg=33373,races={5},sourceQuest=13729,g={
 p(216,{b=1,itemID=45022,npcID=33239,q=3,r=1,spellID=62746}),
 cu(241)}}),
-q(13681,{coords=1180740002460,isDaily=1,maps={120},qgs={33435},rwp=40001,sourceQuests={13820},u=2,g={
+q(13681,{coords=1180740002460,isDaily=1,maps={120},qg=33435,rwp=40001,sourceQuest=13820,u=2,g={
 qo(1,{providers={{"i",45278},{"i",45281},{"o",194461},{"o",194463}},u=2})}}),
-q(14074,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34880},r=2,sourceAchievements={3676},g={
+q(14074,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34880,r=2,sourceAchievements={3676},g={
 qo(1,{crs={34838,34839,34965},providers={{"i",46859},{"o",195274}}}),
 cu(241)}}),
-q(14143,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34771},r=1,sourceAchievements={3677},g={
+q(14143,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34771,r=1,sourceAchievements={3677},g={
 qo(1,{crs={34838,34839,34965},providers={{"i",46859},{"o",195274}}}),
 cu(241)}}),
-q(13689,{awp=30200,coords=1180765001940,qgs={33625},races={4,22},sourceQuests={13679},g={
+q(13689,{awp=30200,coords=1180765001940,qg=33625,races={4,22},sourceQuest=13679,g={
 crit(9749,{achID=2758,id=12})}}),
-q(13688,{awp=30200,coords=1180765001940,qgs={33625},races={7},sourceQuests={13679},g={
+q(13688,{awp=30200,coords=1180765001940,qg=33625,races={7},sourceQuest=13679,g={
 crit(9742,{achID=2758,id=18})}}),
-q(13685,{awp=30200,coords=1180765001940,qgs={33625},races={3},sourceQuests={13679},g={
+q(13685,{awp=30200,coords=1180765001940,qg=33625,races={3},sourceQuest=13679,g={
 crit(9740,{achID=2758,id=16})}}),
-q(13691,{awp=30200,coords=1180763002440,qgs={33542},races={2,9,26},sourceQuests={13680},g={
+q(13691,{awp=30200,coords=1180763002440,qg=33542,races={2,9,26},sourceQuest=13680,g={
 crit(9746,{achID=2758,id=2})}}),
-q(13693,{awp=30200,coords=1180763002440,qgs={33542},races={8},sourceQuests={13680},g={
+q(13693,{awp=30200,coords=1180763002440,qg=33542,races={8},sourceQuest=13680,g={
 crit(9757,{achID=2758,id=4})}}),
-q(13696,{awp=30200,coords=1180763002440,qgs={33542},races={10},sourceQuests={13680},g={
+q(13696,{awp=30200,coords=1180763002440,qg=33542,races={10},sourceQuest=13680,g={
 crit(9755,{achID=2758,id=6})}}),
-q(13684,{awp=30200,coords=1180765001940,qgs={33625},races={1,25},sourceQuests={13679},g={
+q(13684,{awp=30200,coords=1180765001940,qg=33625,races={1,25},sourceQuest=13679,g={
 crit(9738,{achID=2758,id=20})}}),
-q(13690,{awp=30200,coords=1180765001940,qgs={33625},races={11},sourceQuests={13679},g={
+q(13690,{awp=30200,coords=1180765001940,qg=33625,races={11},sourceQuest=13679,g={
 crit(9744,{achID=2758,id=14})}}),
-q(13694,{awp=30200,coords=1180763002440,qgs={33542},races={6},sourceQuests={13680},g={
+q(13694,{awp=30200,coords=1180763002440,qg=33542,races={6},sourceQuest=13680,g={
 crit(9753,{achID=2758,id=8})}}),
-q(13695,{awp=30200,coords=1180763002440,qgs={33542},races={5},sourceQuests={13680},g={
+q(13695,{awp=30200,coords=1180763002440,qg=33542,races={5},sourceQuest=13680,g={
 crit(9751,{achID=2758,id=10})}}),
-q(13760,{awp=30200,coords=1180763001900,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qgs={33652},r=2,sourceQuests={13689,13706},g={
+q(13760,{awp=30200,coords=1180763001900,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qg=33652,r=2,sourceQuests={13689,13706},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13749,{awp=30200,coords=1180766001980,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qgs={33648},r=2,sourceQuests={13688,13704},g={
+q(13749,{awp=30200,coords=1180766001980,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qg=33648,r=2,sourceQuests={13688,13704},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13744,{awp=30200,coords=1180767001940,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qgs={33315},r=2,g={
+q(13744,{awp=30200,coords=1180767001940,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qg=33315,r=2,g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13592,{awp=30200,coords=1180765001910,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qgs={33222},r=2,sourceQuests={13593,13684},g={
+q(13592,{awp=30200,coords=1180765001910,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qg=33222,r=2,sourceQuests={13593,13684},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13755,{awp=30200,coords=1180761001920,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qgs={33655},r=2,sourceQuests={13690,13705},g={
+q(13755,{awp=30200,coords=1180761001920,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qg=33655,r=2,sourceQuests={13690,13705},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13771,{awp=30200,coords=1180760002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qgs={33540},r=1,g={
+q(13771,{awp=30200,coords=1180760002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qg=33540,r=1,g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13765,{awp=30200,coords=1180765002450,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qgs={33405},r=1,sourceQuests={13691,13707},g={
+q(13765,{awp=30200,coords=1180765002450,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qg=33405,r=1,sourceQuests={13691,13707},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13786,{awp=30200,coords=1180764002380,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qgs={33538},r=1,sourceQuests={13696,13711},g={
+q(13786,{awp=30200,coords=1180764002380,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qg=33538,r=1,sourceQuests={13696,13711},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13776,{awp=30200,coords=1180763002470,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qgs={33539},r=1,sourceQuests={13694,13709},g={
+q(13776,{awp=30200,coords=1180763002470,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qg=33539,r=1,sourceQuests={13694,13709},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13781,{awp=30200,coords=1180766002410,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qgs={33541},r=1,sourceQuests={13695,13710},g={
+q(13781,{awp=30200,coords=1180766002410,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qg=33541,r=1,sourceQuests={13695,13710},g={
 qo(1,{providers={{"n",32255}}}),
 i(44987,{b=1,q=1})}}),
-q(13669,{awp=30200,coords=1180765001940,isDaily=1,maps={115},qgs={33625},r=2,sourceQuests={13828,13835,13837},g={
+q(13669,{awp=30200,coords=1180765001940,isDaily=1,maps={115},qg=33625,r=2,sourceQuests={13828,13835,13837},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(45192,{b=1,q=1})}}),
-q(13758,{awp=30200,coords=1180763001900,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qgs={33592},r=2,sourceQuests={13689,13706},g={
+q(13758,{awp=30200,coords=1180763001900,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qg=33592,r=2,sourceQuests={13689,13706},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13747,{awp=30200,coords=1180765001980,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qgs={33335},r=2,sourceQuests={13688,13704},g={
+q(13747,{awp=30200,coords=1180765001980,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qg=33335,r=2,sourceQuests={13688,13704},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13742,{awp=30200,coords=1180766001950,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qgs={33312},r=2,sourceQuests={13685,13703},g={
+q(13742,{awp=30200,coords=1180766001950,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qg=33312,r=2,sourceQuests={13685,13703},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13600,{awp=30200,coords=1180766001910,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qgs={33225},r=2,sourceQuests={13593,13684},g={
+q(13600,{awp=30200,coords=1180766001910,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qg=33225,r=2,sourceQuests={13593,13684},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13753,{awp=30200,coords=1180761001910,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qgs={33593},r=2,sourceQuests={13690,13705},g={
+q(13753,{awp=30200,coords=1180761001910,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qg=33593,r=2,sourceQuests={13690,13705},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13674,{awp=30200,coords=1180763002440,isDaily=1,maps={115},qgs={33542},r=1,sourceQuests={13829,13838,13839},g={
+q(13674,{awp=30200,coords=1180763002440,isDaily=1,maps={115},qg=33542,r=1,sourceQuests={13829,13838,13839},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(45192,{b=1,q=1})}}),
-q(13769,{awp=30200,coords=1180760002450,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qgs={33372},r=1,sourceQuests={13693,13708},g={
+q(13769,{awp=30200,coords=1180760002450,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qg=33372,r=1,sourceQuests={13693,13708},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13763,{awp=30200,coords=1180765002460,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qgs={33361},r=1,sourceQuests={13691,13707},g={
+q(13763,{awp=30200,coords=1180765002460,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qg=33361,r=1,sourceQuests={13691,13707},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13784,{awp=30200,coords=1180765002390,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qgs={33379},r=1,sourceQuests={13696,13711},g={
+q(13784,{awp=30200,coords=1180765002390,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qg=33379,r=1,sourceQuests={13696,13711},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13774,{awp=30200,coords=1180762002460,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qgs={33403},r=1,sourceQuests={13694,13709},g={
+q(13774,{awp=30200,coords=1180762002460,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qg=33403,r=1,sourceQuests={13694,13709},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13779,{awp=30200,coords=1180765002420,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qgs={33373},r=1,sourceQuests={13695,13710},g={
+q(13779,{awp=30200,coords=1180765002420,isDaily=1,maps={115},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qg=33373,r=1,sourceQuests={13695,13710},g={
 qo(1,{providers={{"i",44978},{"o",194238}}}),
 i(44987,{b=1,q=1})}}),
-q(13790,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180698002330,isDaily=1,maxReputation={1094,42000},qgs={33771},r=2,sourceQuests={13794},g={
+q(13790,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180698002330,isDaily=1,maxReputation={1094,42000},qg=33771,r=2,sourceQuest=13794,g={
 qo(1,{crs={33738,33739,33740,33743,33744,33745,33746,33747,33748,33749},providers={{"i",45500}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13811,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180698002330,isDaily=1,maxReputation={1124,42000},qgs={33771},r=1,sourceQuests={13794},g={
+q(13811,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180698002330,isDaily=1,maxReputation={1124,42000},qg=33771,r=1,sourceQuest=13794,g={
 qo(1,{crs={33738,33739,33740,33743,33744,33745,33746,33747,33748,33749},providers={{"i",45500}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13793,{awp=30200,c={6},coords=1180736002000,isDaily=1,maxReputation={1094,42000},qgs={33770},r=2,sourceQuests={13795},g={
+q(13793,{awp=30200,c={6},coords=1180736002000,isDaily=1,maxReputation={1094,42000},qg=33770,r=2,sourceQuest=13795,g={
 qo(1,{crs={33738,33739,33740,33743,33744,33745,33746,33747,33748,33749},providers={{"i",45500}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13814,{awp=30200,c={6},coords=1180736002000,isDaily=1,maxReputation={1124,42000},qgs={33770},r=1,sourceQuests={13795},g={
+q(13814,{awp=30200,c={6},coords=1180736002000,isDaily=1,maxReputation={1124,42000},qg=33770,r=1,sourceQuest=13795,g={
 qo(1,{crs={33738,33739,33740,33743,33744,33745,33746,33747,33748,33749},providers={{"i",45500}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13855,{awp=30200,coords=1180764001900,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qgs={33654,33870},qis={46106},r=2,sourceQuests={13689,13706},g={
+q(13855,{awp=30200,coords=1180764001900,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qgs={33654,33870},qi=46106,r=2,sourceQuests={13689,13706},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13852,{awp=30200,coords=1180765001990,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qgs={33649,33870},qis={46106},r=2,sourceQuests={13688,13704},g={
+q(13852,{awp=30200,coords=1180765001990,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qgs={33649,33870},qi=46106,r=2,sourceQuests={13688,13704},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13851,{awp=30200,coords=1180766001960,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qgs={33309,33870},qis={46106},r=2,sourceQuests={13685,13703},g={
+q(13851,{awp=30200,coords=1180766001960,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qgs={33309,33870},qi=46106,r=2,sourceQuests={13685,13703},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13847,{awp=30200,coords=1180766001920,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qgs={33223,33870},qis={46106},r=2,sourceQuests={13593,13684},g={
+q(13847,{awp=30200,coords=1180766001920,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qgs={33223,33870},qi=46106,r=2,sourceQuests={13593,13684},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13854,{awp=30200,coords=1180761001910,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qgs={33656,33870},qis={46106},r=2,sourceQuests={13690,13705},g={
+q(13854,{awp=30200,coords=1180761001910,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qgs={33656,33870},qi=46106,r=2,sourceQuests={13690,13705},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13857,{awp=30200,coords=1180759002440,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qgs={33545,33870},qis={46106},r=1,sourceQuests={13693,13708},g={
+q(13857,{awp=30200,coords=1180759002440,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qgs={33545,33870},qi=46106,r=1,sourceQuests={13693,13708},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13856,{awp=30200,coords=1180764002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qgs={33544,33870},qis={46106},r=1,sourceQuests={13691,13707},g={
+q(13856,{awp=30200,coords=1180764002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qgs={33544,33870},qi=46106,r=1,sourceQuests={13691,13707},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13859,{awp=30200,coords=1180765002390,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qgs={33548,33870},qis={46106},r=1,sourceQuests={13696,13711},g={
+q(13859,{awp=30200,coords=1180765002390,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qgs={33548,33870},qi=46106,r=1,sourceQuests={13696,13711},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13858,{awp=30200,coords=1180761002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qgs={33549,33870},qis={46106},r=1,sourceQuests={13694,13709},g={
+q(13858,{awp=30200,coords=1180761002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qgs={33549,33870},qi=46106,r=1,sourceQuests={13694,13709},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13860,{awp=30200,coords=1180765002430,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qgs={33547,33870},qis={46106},r=1,sourceQuests={13695,13710},g={
+q(13860,{awp=30200,coords=1180765002430,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qgs={33547,33870},qi=46106,r=1,sourceQuests={13695,13710},g={
 qo(1,{providers={{"n",33438}}}),
 qo(2,{providers={{"n",33550}}}),
 qo(3,{providers={{"n",33429}}}),
 i(44987,{b=1,q=1})}}),
-q(13861,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33759,33870},qis={46106},r=2,sourceQuests={13794},g={
+q(13861,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33759,33870},qi=46106,r=2,sourceQuest=13794,g={
 qo(1,{providers={{"n",34127}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13862,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33759,33870},qis={46106},r=1,sourceQuests={13794},g={
+q(13862,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33759,33870},qi=46106,r=1,sourceQuest=13794,g={
 qo(1,{providers={{"n",34127}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13863,{awp=30200,c={6},coords=1180738002000,isDaily=1,qgs={33762,33870},qis={46106},r=1,sourceQuests={13795},g={
+q(13863,{awp=30200,c={6},coords=1180738002000,isDaily=1,qgs={33762,33870},qi=46106,r=1,sourceQuest=13795,g={
 qo(1,{providers={{"n",34127}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13864,{awp=30200,c={6},coords=1180738002000,isDaily=1,qgs={33762,33870},qis={46106},r=2,sourceQuests={13795},g={
+q(13864,{awp=30200,c={6},coords=1180738002000,isDaily=1,qgs={33762,33870},qi=46106,r=2,sourceQuest=13795,g={
 qo(1,{providers={{"n",34127}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(24442,{awp=30200,crs={34838,34839},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qss={49676},sourceAchievements={2771,2817},g={
+q(24442,{awp=30200,crs={34838,34839},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qs=49676,sourceAchievements={2771,2817},g={
 qo(1,{coords=1700439002450,providers={{"i",49678},{"o",201367}}})}}),
-q(14076,{awp=30200,coords=1180762001960,isDaily=1,maps={120},minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34912},r=2,sourceAchievements={3676},g={
+q(14076,{awp=30200,coords=1180762001960,isDaily=1,maps={120},minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34912,r=2,sourceAchievements={3676},g={
 qo(1,{coords=1200434005930,providers={{"i",46889},{"i",46893},{"n",34920},{"o",195308}}}),
 cu(241)}}),
-q(14092,{awp=30200,coords=1180761002400,isDaily=1,maps={120},minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34914},r=1,sourceAchievements={3677},g={
+q(14092,{awp=30200,coords=1180761002400,isDaily=1,maps={120},minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34914,r=1,sourceAchievements={3677},g={
 qo(1,{coords=1200434005930,providers={{"i",46889},{"i",46893},{"n",34920},{"o",195308}}}),
 cu(241)}}),
-q(13846,{awp=30200,coords=1180695002240,isDaily=1,maxReputation={1106,42000},qgs={34210},sourceQuests={13702,13732,13733,13734,13735,13736,13737,13738,13739,13740}}),
-q(14105,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qgs={34882},sourceAchievements={2771,2817},g={
+q(13846,{awp=30200,coords=1180695002240,isDaily=1,maxReputation={1106,42000},qg=34210,sourceQuests={13702,13732,13733,13734,13735,13736,13737,13738,13739,13740}}),
+q(14105,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qg=34882,sourceAchievements={2771,2817},g={
 qo(1,{coords=1180642002160,providers={{"n",34808}}}),
 cu(241)}}),
-q(14101,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qgs={34882},sourceAchievements={2771,2817},g={
+q(14101,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qg=34882,sourceAchievements={2771,2817},g={
 qo(1,{coords=1700504001560,providers={{"i",47006},{"n",34980}}}),
 cu(241)}}),
-q(13794,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180696002280,isBreadcrumb=1,nextQuests={13682,13789,13790,13809,13810,13811,13861,13862},qgs={33817},sourceQuests={13702,13732,13733,13734,13735,13736,13737,13738,13739,13740}}),
-q(14108,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qgs={35094},sourceAchievements={2771,2817},g={
+q(13794,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180696002280,isBreadcrumb=1,nextQuests={13682,13789,13790,13809,13810,13811,13861,13862},qg=33817,sourceQuests={13702,13732,13733,13734,13735,13736,13737,13738,13739,13740}}),
+q(14108,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qg=35094,sourceAchievements={2771,2817},g={
 qo(1,{providers={{"i",46954},{"n",34925}}}),
 qo(2,{providers={{"n",35092}}}),
 cu(241)}}),
-q(14090,{awp=30200,coords=1180762001960,isDaily=1,maps={120},minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34912},r=2,sourceAchievements={3676},g={
+q(14090,{awp=30200,coords=1180762001960,isDaily=1,maps={120},minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34912,r=2,sourceAchievements={3676},g={
 qo(1,{coords=1200446008200,providers={{"i",46885},{"n",29618}}}),
 cu(241)}}),
-q(14141,{awp=30200,coords=1180761002400,isDaily=1,maps={120},minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34914},r=1,sourceAchievements={3677},g={
+q(14141,{awp=30200,coords=1180761002400,isDaily=1,maps={120},minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34914,r=1,sourceAchievements={3677},g={
 qo(1,{coords=1200446008200,providers={{"i",46885},{"n",29618}}}),
 cu(241)}}),
-q(14095,{awp=30200,crs={34925},description="Defeating the Kraken during |cFFFFD700Get Kraken|r rewards this item.",isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qss={46955},sourceAchievements={2771,2817}}),
-q(13627,{coords=1180742002460,isDaily=1,maps={127},qgs={33434},rwp=40001,sourceQuests={13820},u=2,g={
+q(14095,{awp=30200,cr=34925,description="Defeating the Kraken during |cFFFFD700Get Kraken|r rewards this item.",isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qs=46955,sourceAchievements={2771,2817}}),
+q(13627,{coords=1180742002460,isDaily=1,maps={127},qg=33434,rwp=40001,sourceQuest=13820,u=2,g={
 qo(1,{providers={{"i",45045},{"i",45046},{"n",33308}},u=2})}}),
-q(13625,{awp=30200,coords=1180765001950,isDaily=1,qgs={33647,33843},qis={46069},r=2,sourceQuests={13828,13835,13837},g={
+q(13625,{awp=30200,coords=1180765001950,isDaily=1,qgs={33647,33843},qi=46069,r=2,sourceQuests={13828,13835,13837},g={
 qo(1,{providers={{"n",33229}}}),
 qo(2,{providers={{"n",33243}}}),
 qo(3,{providers={{"n",33272}}}),
 i(45192,{b=1,q=1})}}),
-q(13677,{awp=30200,coords=1180762002440,isDaily=1,qgs={33659,33842},qis={46070},r=1,sourceQuests={13829,13838,13839},g={
+q(13677,{awp=30200,coords=1180762002440,isDaily=1,qgs={33659,33842},qi=46070,r=1,sourceQuests={13829,13838,13839},g={
 qo(1,{providers={{"n",33229}}}),
 qo(2,{providers={{"n",33243}}}),
 qo(3,{providers={{"n",33272}}}),
 i(45192,{b=1,q=1})}}),
-q(13828,{awp=30200,coords=1180765001940,qgs={33625,33843},qis={46069},r=2,sourceQuests={13667},g={
+q(13828,{awp=30200,coords=1180765001940,qgs={33625,33843},qi=46069,r=2,sourceQuest=13667,g={
 qo(1,{coords=1180726001920,providers={{"n",33973}}}),
 qo(2,{providers={{"n",33229}}})}}),
-q(13829,{awp=30200,coords=1180762002430,qgs={33542,33842},qis={46070},r=1,sourceQuests={13668},g={
+q(13829,{awp=30200,coords=1180762002430,qgs={33542,33842},qi=46070,r=1,sourceQuest=13668,g={
 qo(1,{coords=1180726001920,providers={{"n",33973}}}),
 qo(2,{providers={{"n",33229}}})}}),
-q(13837,{awp=30200,coords=1180764001940,qgs={33646,33843},qis={46069},r=2,sourceQuests={13667},g={
+q(13837,{awp=30200,coords=1180764001940,qgs={33646,33843},qi=46069,r=2,sourceQuest=13667,g={
 qo(1,{coords=1180726001880,providers={{"n",33972}}}),
 qo(2,{providers={{"n",33272}}})}}),
-q(13839,{awp=30200,coords=1180763002430,qgs={33658,33842},qis={46070},r=1,sourceQuests={13668},g={
+q(13839,{awp=30200,coords=1180763002430,qgs={33658,33842},qi=46070,r=1,sourceQuest=13668,g={
 qo(1,{coords=1180726001880,providers={{"n",33972}}}),
 qo(2,{providers={{"n",33272}}})}}),
-q(13835,{awp=30200,coords=1180765001950,qgs={33647,33843},qis={46069},r=2,sourceQuests={13667},g={
+q(13835,{awp=30200,coords=1180765001950,qgs={33647,33843},qi=46069,r=2,sourceQuest=13667,g={
 qo(1,{coords=1180732001920,providers={{"n",33974}}}),
 qo(2,{providers={{"n",33243}}})}}),
-q(13838,{awp=30200,coords=1180762002440,qgs={33659,33842},qis={46070},r=1,sourceQuests={13668},g={
+q(13838,{awp=30200,coords=1180762002440,qgs={33659,33842},qi=46070,r=1,sourceQuest=13668,g={
 qo(1,{coords=1180732001920,providers={{"n",33974}}}),
 qo(2,{providers={{"n",33243}}})}}),
-q(14102,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qgs={34882},sourceAchievements={2771,2817},g={
+q(14102,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qg=34882,sourceAchievements={2771,2817},g={
 qo(1,{coords=1700438002560,providers={{"i",47009},{"n",34965}}}),
 cu(241)}}),
-q(14104,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qgs={34882},sourceAchievements={2771,2817},g={
+q(14104,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qg=34882,sourceAchievements={2771,2817},g={
 qo(1,{coords=1700586003160,providers={{"i",47029},{"n",35012}}}),
 cu(241)}}),
-q(14152,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34880},r=2,sourceAchievements={3676},g={
+q(14152,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34880,r=2,sourceAchievements={3676},g={
 qo(1,{providers={{"n",34947}}}),
 qo(2,{providers={{"n",34907}}}),
 cu(241)}}),
-q(14136,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34771},r=1,sourceAchievements={3677},g={
+q(14136,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34771,r=1,sourceAchievements={3677},g={
 qo(1,{providers={{"n",34947}}}),
 qo(2,{providers={{"n",34907}}}),
 cu(241)}}),
-q(14080,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34880},r=2,sourceAchievements={3676},g={
+q(14080,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34880,r=2,sourceAchievements={3676},g={
 qo(1,{providers={{"n",34838},{"n",34839}}}),
 cu(241)}}),
-q(14140,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34771},r=1,sourceAchievements={3677},g={
+q(14140,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34771,r=1,sourceAchievements={3677},g={
 qo(1,{providers={{"n",34838},{"n",34839}}}),
 cu(241)}}),
-q(13789,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33763},r=2,sourceQuests={13794},g={
+q(13789,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qg=33763,r=2,sourceQuest=13794,g={
 qo(1,{providers={{"n",31731},{"n",31738},{"n",34728},{"n",34734}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13810,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33763},r=1,sourceQuests={13794},g={
+q(13810,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qg=33763,r=1,sourceQuest=13794,g={
 qo(1,{providers={{"n",31731},{"n",31738},{"n",34728},{"n",34734}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13791,{awp=30200,c={6},coords=1180738001960,isDaily=1,qgs={33769},r=2,sourceQuests={13795},g={
+q(13791,{awp=30200,c={6},coords=1180738001960,isDaily=1,qg=33769,r=2,sourceQuest=13795,g={
 qo(1,{providers={{"n",31731},{"n",31738},{"n",34728},{"n",34734}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13813,{awp=30200,c={6},coords=1180738001960,isDaily=1,qgs={33769},r=1,sourceQuests={13795},g={
+q(13813,{awp=30200,c={6},coords=1180738001960,isDaily=1,qg=33769,r=1,sourceQuest=13795,g={
 qo(1,{providers={{"n",31731},{"n",31738},{"n",34728},{"n",34734}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13667,{awp=30200,coords=1180696002280,qgs={33817},r=2,g={
+q(13667,{awp=30200,coords=1180696002280,qg=33817,r=2,g={
 crit(9698,{achID=2756,id=2})}}),
-q(13668,{awp=30200,coords=1180696002280,qgs={33817},r=1,g={
+q(13668,{awp=30200,coords=1180696002280,qg=33817,r=1,g={
 crit(9699,{achID=2756,id=3})}}),
-q(13679,{awp=30200,coords=1180765001940,qgs={33625},r=2,sourceQuests={13672},g={
+q(13679,{awp=30200,coords=1180765001940,qg=33625,r=2,sourceQuest=13672,g={
 qo(1,{coords=1180714001960,providers={{"n",33447},{"n",33448}}})}}),
-q(13680,{awp=30200,coords=1180763002440,qgs={33542},r=1,sourceQuests={13678},g={
+q(13680,{awp=30200,coords=1180763002440,qg=33542,r=1,sourceQuest=13678,g={
 qo(1,{coords=1180714001960,providers={{"n",33447},{"n",33448}}})}}),
-q(13634,{awp=30200,coords=1180694002300,maps={21},qgs={33417},r=1,sourceQuests={13668},g={
+q(13634,{awp=30200,coords=1180694002300,maps={21},qg=33417,r=1,sourceQuest=13668,g={
 qo(1,{coords=210531002810,providers={{"i",45062},{"o",194341}}})}}),
-q(13633,{awp=30200,coords=1180694002300,maps={52},qgs={33417},r=2,sourceQuests={13667},g={
+q(13633,{awp=30200,coords=1180694002300,maps={52},qg=33417,r=2,sourceQuest=13667,g={
 qo(1,{coords=520532002810,providers={{"i",45062},{"o",194341}}})}}),
-q(14016,{awp=30200,coords=1180694002300,phase=32,qgs={33417},sourceQuests={13664},g={
+q(14016,{awp=30200,coords=1180694002300,phase=32,qg=33417,sourceQuest=13664,g={
 qo(1,{coords=1180794002320,providers={{"n",35127}}})}}),
-q(13664,{awp=30200,coords=1180694002300,qgs={33417},sourceQuests={13663,13702,13732,13733,13734,13735,13736,13737,13738,13739,13740},g={
+q(13664,{awp=30200,coords=1180694002300,qg=33417,sourceQuests={13663,13702,13732,13733,13734,13735,13736,13737,13738,13739,13740},g={
 qo(1,{coords=1180714002380,providers={{"i",45568},{"n",33785},{"n",33870}}})}}),
-q(14017,{awp=30200,coords=1180694002300,phase=32,qgs={33417},sourceQuests={14016},g={
-qo(1,{coords=1180616002260,crs={35113},providers={{"i",47048}}})}}),
-q(13663,{awp=30200,coords=1180694002300,qgs={33417},sourceQuests={13654},g={
+q(14017,{awp=30200,coords=1180694002300,phase=32,qg=33417,sourceQuest=14016,g={
+qo(1,{coords=1180616002260,cr=35113,providers={{"i",47048}}})}}),
+q(13663,{awp=30200,coords=1180694002300,qg=33417,sourceQuest=13654,g={
 qo(1,{coords=1180778002160,providers={{"i",45083},{"n",33519}}}),
 qo(2,{coords={1180404001290,1180541000860},providers={{"i",45121},{"o",194423}}}),
 qo(3,{coords={1180404001290,1180541000860},providers={{"i",45122},{"o",194424}}})}}),
-q(13820,{coords=1180696002280,isBreadcrumb=1,nextQuests={13627,13681},qgs={33817},rwp=40001,u=2}),
-q(13670,{awp=30200,coords=1180765001940,isDaily=1,maps={117,127},qgs={33625},r=2,sourceQuests={13828,13835,13837},g={
+q(13820,{coords=1180696002280,isBreadcrumb=1,nextQuests={13627,13681},qg=33817,rwp=40001,u=2}),
+q(13670,{awp=30200,coords=1180765001940,isDaily=1,maps={117,127},qg=33625,r=2,sourceQuests={13828,13835,13837},g={
 qo(1,{providers={{"i",45003}}}),
 i(45192,{b=1,q=1})}}),
-q(13759,{awp=30200,coords=1180763001900,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qgs={33592},r=2,sourceQuests={13689,13706},g={
+q(13759,{awp=30200,coords=1180763001900,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qg=33592,r=2,sourceQuests={13689,13706},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13748,{awp=30200,coords=1180765001980,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qgs={33335},r=2,sourceQuests={13688,13704},g={
+q(13748,{awp=30200,coords=1180765001980,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qg=33335,r=2,sourceQuests={13688,13704},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13743,{awp=30200,coords=1180766001950,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qgs={33312},r=2,sourceQuests={13685,13703},g={
+q(13743,{awp=30200,coords=1180766001950,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qg=33312,r=2,sourceQuests={13685,13703},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13616,{awp=30200,coords=1180766001910,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qgs={33225},r=2,sourceQuests={13593,13684},g={
+q(13616,{awp=30200,coords=1180766001910,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qg=33225,r=2,sourceQuests={13593,13684},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13754,{awp=30200,coords=1180761001910,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qgs={33593},r=2,sourceQuests={13690,13705},g={
+q(13754,{awp=30200,coords=1180761001910,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qg=33593,r=2,sourceQuests={13690,13705},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13675,{awp=30200,coords=1180762002430,isDaily=1,maps={117,127},qgs={33542},r=1,sourceQuests={13829,13838,13839},g={
+q(13675,{awp=30200,coords=1180762002430,isDaily=1,maps={117,127},qg=33542,r=1,sourceQuests={13829,13838,13839},g={
 qo(1,{providers={{"i",45003}}}),
 i(45192,{b=1,q=1})}}),
-q(13770,{awp=30200,coords=1180760002450,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qgs={33372},r=1,sourceQuests={13693,13708},g={
+q(13770,{awp=30200,coords=1180760002450,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qg=33372,r=1,sourceQuests={13693,13708},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13764,{awp=30200,coords=1180765002460,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qgs={33361},r=1,sourceQuests={13691,13707},g={
+q(13764,{awp=30200,coords=1180765002460,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qg=33361,r=1,sourceQuests={13691,13707},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13785,{awp=30200,coords=1180765002390,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qgs={33379},r=1,sourceQuests={13696,13711},g={
+q(13785,{awp=30200,coords=1180765002390,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qg=33379,r=1,sourceQuests={13696,13711},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13775,{awp=30200,coords=1180762002460,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qgs={33403},r=1,sourceQuests={13694,13709},g={
+q(13775,{awp=30200,coords=1180762002460,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qg=33403,r=1,sourceQuests={13694,13709},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(13780,{awp=30200,coords=1180765002420,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qgs={33373},r=1,sourceQuests={13695,13710},g={
+q(13780,{awp=30200,coords=1180765002420,isDaily=1,maps={117,127},OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qg=33373,r=1,sourceQuests={13695,13710},g={
 qo(1,{providers={{"i",45003}}}),
 i(44987,{b=1,q=1})}}),
-q(14107,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qgs={35094},sourceAchievements={2771,2817},g={
+q(14107,{awp=30200,coords=1180694002310,isDaily=1,OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.CRUSADER_DAILY,phase=32,qg=35094,sourceAchievements={2771,2817},g={
 qo(1,{providers={{"i",47033},{"i",47035},{"n",32149},{"o",195344}}})}}),
-q(13761,{awp=30200,coords=1180764001900,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qgs={33654},r=2,sourceQuests={13689,13706},g={
+q(13761,{awp=30200,coords=1180764001900,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13717,qg=33654,r=2,sourceQuests={13689,13706},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13750,{awp=30200,coords=1180765001990,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qgs={33649},r=2,sourceQuests={13688,13704},g={
+q(13750,{awp=30200,coords=1180765001990,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13715,qg=33649,r=2,sourceQuests={13688,13704},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13745,{awp=30200,coords=1180766001960,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qgs={33309},r=2,sourceQuests={13685,13703},g={
+q(13745,{awp=30200,coords=1180766001960,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13714,qg=33309,r=2,sourceQuests={13685,13703},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13665,{awp=30200,coords=1180766001920,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qgs={33223},r=2,sourceQuests={13593,13684},g={
+q(13665,{awp=30200,coords=1180766001920,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13718,qg=33223,r=2,sourceQuests={13593,13684},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13756,{awp=30200,coords=1180761001910,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qgs={33656},r=2,sourceQuests={13690,13705},g={
+q(13756,{awp=30200,coords=1180761001910,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13716,qg=33656,r=2,sourceQuests={13690,13705},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13772,{awp=30200,coords=1180759002440,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qgs={33545},r=1,sourceQuests={13693,13708},g={
+q(13772,{awp=30200,coords=1180759002440,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13719,qg=33545,r=1,sourceQuests={13693,13708},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13767,{awp=30200,coords=1180764002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qgs={33544},r=1,sourceQuests={13691,13707},g={
+q(13767,{awp=30200,coords=1180764002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13697,qg=33544,r=1,sourceQuests={13691,13707},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13787,{awp=30200,coords=1180765002390,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qgs={33548},r=1,sourceQuests={13696,13711},g={
+q(13787,{awp=30200,coords=1180765002390,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13722,qg=33548,r=1,sourceQuests={13696,13711},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13777,{awp=30200,coords=1180761002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qgs={33549},r=1,sourceQuests={13694,13709},g={
+q(13777,{awp=30200,coords=1180761002460,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13720,qg=33549,r=1,sourceQuests={13694,13709},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(13782,{awp=30200,coords=1180765002430,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qgs={33547},r=1,sourceQuests={13695,13710},g={
+q(13782,{awp=30200,coords=1180765002430,isDaily=1,OnUpdate=_.OnUpdateDB.IsOnQuestVisibleOverride13721,qg=33547,r=1,sourceQuests={13695,13710},g={
 qo(1,{crs={33285,33306,33382,33383,33384,33558,33561,33562,33564,33565},providers={{"i",45127}}}),
 i(44987,{b=1,q=1})}}),
-q(14077,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34880},r=2,sourceAchievements={3676},g={
+q(14077,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34880,r=2,sourceAchievements={3676},g={
 qo(1,{providers={{"i",46870},{"n",34852}}}),
 cu(241)}}),
-q(14144,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34771},r=1,sourceAchievements={3677},g={
+q(14144,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34771,r=1,sourceAchievements={3677},g={
 qo(1,{providers={{"i",46870},{"n",34852}}}),
 cu(241)}}),
-q(13795,{awp=30200,c={6},coords=1180696002280,qgs={33817},sourceQuests={13702,13732,13733,13734,13735,13736,13737,13738,13739,13740}}),
-q(13641,{awp=30200,coords=1180694002300,maps={127},qgs={33417},sourceQuests={13633,13634},g={
-qo(1,{coords=1270470004140,crs={33422},providers={{"i",45064}}})}}),
-q(13643,{awp=30200,coords=1180694002300,qgs={33417},sourceQuests={13641},g={
+q(13795,{awp=30200,c={6},coords=1180696002280,qg=33817,sourceQuests={13702,13732,13733,13734,13735,13736,13737,13738,13739,13740}}),
+q(13641,{awp=30200,coords=1180694002300,maps={127},qg=33417,sourceQuests={13633,13634},g={
+qo(1,{coords=1270470004140,cr=33422,providers={{"i",45064}}})}}),
+q(13643,{awp=30200,coords=1180694002300,qg=33417,sourceQuest=13641,g={
 qo(1,{coords=1180792002300,providers={{"i",45070},{"n",33439},{"o",194537}}}),
 qo(2,{coords=1180796002360,providers={{"i",45070},{"n",33455},{"o",194539}}}),
 qo(3,{coords=1180796002280,providers={{"i",45070},{"n",33457},{"o",194538}}})}}),
-q(13725,{awp=30200,coords=1180763001900,qgs={33592},r=2,sourceQuests={13717},g={
+q(13725,{awp=30200,coords=1180763001900,qg=33592,r=2,sourceQuest=13717,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9773,{achID=2760,id=3,r=2})}}),
-q(13723,{awp=30200,coords=1180765001980,qgs={33335},r=2,sourceQuests={13715},g={
+q(13723,{awp=30200,coords=1180765001980,qg=33335,r=2,sourceQuest=13715,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9775,{achID=2762,id=3,r=2})}}),
-q(13713,{awp=30200,coords=1180766001950,qgs={33312},r=2,sourceQuests={13714},g={
+q(13713,{awp=30200,coords=1180766001950,qg=33312,r=2,sourceQuest=13714,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9776,{achID=2763,id=3,r=2})}}),
-q(13699,{awp=30200,coords=1180766001910,qgs={33225},r=2,sourceQuests={13718},g={
+q(13699,{awp=30200,coords=1180766001910,qg=33225,r=2,sourceQuest=13718,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9777,{achID=2764,id=3,r=2})}}),
-q(13724,{awp=30200,coords=1180761001910,qgs={33593},r=2,sourceQuests={13716},g={
+q(13724,{awp=30200,coords=1180761001910,qg=33593,r=2,sourceQuest=13716,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9774,{achID=2761,id=3,r=2})}}),
-q(13727,{awp=30200,coords=1180760002450,qgs={33372},r=1,sourceQuests={13719},g={
+q(13727,{awp=30200,coords=1180760002450,qg=33372,r=1,sourceQuest=13719,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9784,{achID=2766,id=3,r=1})}}),
-q(13726,{awp=30200,coords=1180765002460,qgs={33361},r=1,sourceQuests={13697},g={
+q(13726,{awp=30200,coords=1180765002460,qg=33361,r=1,sourceQuest=13697,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9783,{achID=2765,id=3,r=1})}}),
-q(13731,{awp=30200,coords=1180765002390,qgs={33379},r=1,sourceQuests={13722},g={
+q(13731,{awp=30200,coords=1180765002390,qg=33379,r=1,sourceQuest=13722,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9785,{achID=2767,id=3,r=1})}}),
-q(13728,{awp=30200,coords=1180762002460,qgs={33403},r=1,sourceQuests={13720},g={
+q(13728,{awp=30200,coords=1180762002460,qg=33403,r=1,sourceQuest=13720,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9786,{achID=2768,id=3,r=1})}}),
-q(13729,{awp=30200,coords=1180765002420,qgs={33373},r=1,sourceQuests={13721},g={
+q(13729,{awp=30200,coords=1180765002420,qg=33373,r=1,sourceQuest=13721,g={
 qo(1,{coords=1180688002040,providers={{"n",33707}}}),
 crit(9787,{achID=2769,id=3,r=1})}}),
-q(13717,{awp=30200,coords=1180763001900,qgs={33592},r=2,sourceQuests={13689,13706},g={
+q(13717,{awp=30200,coords=1180763001900,qg=33592,r=2,sourceQuests={13689,13706},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13715,{awp=30200,coords=1180765001980,qgs={33335},r=2,sourceQuests={13688,13704},g={
+q(13715,{awp=30200,coords=1180765001980,qg=33335,r=2,sourceQuests={13688,13704},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13714,{awp=30200,coords=1180766001950,qgs={33312},r=2,sourceQuests={13685,13703},g={
+q(13714,{awp=30200,coords=1180766001950,qg=33312,r=2,sourceQuests={13685,13703},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13718,{awp=30200,coords=1180766001910,qgs={33225},r=2,sourceQuests={13593,13684},g={
+q(13718,{awp=30200,coords=1180766001910,qg=33225,r=2,sourceQuests={13593,13684},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13716,{awp=30200,coords=1180761001910,qgs={33593},r=2,sourceQuests={13690,13705},g={
+q(13716,{awp=30200,coords=1180761001910,qg=33593,r=2,sourceQuests={13690,13705},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13719,{awp=30200,coords=1180760002450,qgs={33372},r=1,sourceQuests={13693,13708},g={
+q(13719,{awp=30200,coords=1180760002450,qg=33372,r=1,sourceQuests={13693,13708},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13697,{awp=30200,coords=1180765002460,qgs={33361},r=1,sourceQuests={13691,13707},g={
+q(13697,{awp=30200,coords=1180765002460,qg=33361,r=1,sourceQuests={13691,13707},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13722,{awp=30200,coords=1180765002390,qgs={33379},r=1,sourceQuests={13696,13711},g={
+q(13722,{awp=30200,coords=1180765002390,qg=33379,r=1,sourceQuests={13696,13711},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13720,{awp=30200,coords=1180762002460,qgs={33403},r=1,sourceQuests={13694,13709},g={
+q(13720,{awp=30200,coords=1180762002460,qg=33403,r=1,sourceQuests={13694,13709},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13721,{awp=30200,coords=1180765002420,qgs={33373},r=1,sourceQuests={13695,13710},g={
+q(13721,{awp=30200,coords=1180765002420,qg=33373,r=1,sourceQuests={13695,13710},g={
 qo(1,{providers={{"i",44987}}})}}),
-q(13654,{awp=30200,coords=1180694002300,maps={127},qgs={33417},sourceQuests={13643},g={
-qo(1,{coords=1270386005960,crs={33498},providers={{"i",45080},{"i",45082}}})}}),
-q(13682,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33759},r=2,sourceQuests={13664,13794},g={
+q(13654,{awp=30200,coords=1180694002300,maps={127},qg=33417,sourceQuest=13643,g={
+qo(1,{coords=1270386005960,cr=33498,providers={{"i",45080},{"i",45082}}})}}),
+q(13682,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qg=33759,r=2,sourceQuests={13664,13794},g={
 qo(1,{providers={{"n",33687}}}),
 qo(2,{providers={{"n",33695}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13809,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qgs={33759},r=1,sourceQuests={13664,13794},g={
+q(13809,{awp=30200,c={1,2,3,4,5,7,8,9,10,11},coords=1180699002340,isDaily=1,qg=33759,r=1,sourceQuests={13664,13794},g={
 qo(1,{providers={{"n",33687}}}),
 qo(2,{providers={{"n",33695}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13788,{awp=30200,c={6},coords=1180738002000,isDaily=1,qgs={33762},r=2,sourceQuests={13664,13795},g={
+q(13788,{awp=30200,c={6},coords=1180738002000,isDaily=1,qg=33762,r=2,sourceQuests={13664,13795},g={
 qo(1,{providers={{"n",33687}}}),
 qo(2,{providers={{"n",33695}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13812,{awp=30200,c={6},coords=1180738002000,isDaily=1,qgs={33762},r=1,sourceQuests={13664,13795},g={
+q(13812,{awp=30200,c={6},coords=1180738002000,isDaily=1,qg=33762,r=1,sourceQuests={13664,13795},g={
 qo(1,{providers={{"n",33687}}}),
 qo(2,{providers={{"n",33695}}}),
 i(46114,{b=1,q=1}),
 cu(241,{providers={{"i",45724}}})}}),
-q(13671,{awp=30200,coords=1180764001940,isDaily=1,qgs={33646},r=2,sourceQuests={13828,13835,13837},g={
+q(13671,{awp=30200,coords=1180764001940,isDaily=1,qg=33646,r=2,sourceQuests={13828,13835,13837},g={
 qo(1,{providers={{"n",29720},{"n",31718},{"n",31783},{"n",32257}}}),
 i(45192,{b=1,q=1})}}),
-q(13676,{awp=30200,coords=1180763002430,isDaily=1,qgs={33658},r=1,sourceQuests={13829,13838,13839},g={
+q(13676,{awp=30200,coords=1180763002430,isDaily=1,qg=33658,r=1,sourceQuests={13829,13838,13839},g={
 qo(1,{providers={{"n",29720},{"n",31718},{"n",31783},{"n",32257}}}),
 i(45192,{b=1,q=1})}}),
-q(13672,{awp=30200,coords=1180765001940,qgs={33625},r=2,sourceQuests={13828,13835,13837},g={
+q(13672,{awp=30200,coords=1180765001940,qg=33625,r=2,sourceQuests={13828,13835,13837},g={
 qo(1,{providers={{"i",45192}}})}}),
-q(13678,{awp=30200,coords=1180762002430,qgs={33542},r=1,sourceQuests={13829,13838,13839},g={
+q(13678,{awp=30200,coords=1180762002430,qg=33542,r=1,sourceQuests={13829,13838,13839},g={
 qo(1,{providers={{"i",45192}}})}}),
-q(13706,{awp=30200,coords=1180763001900,qgs={33592},races={1,3,7,11,25},sourceQuests={13684,13685,13688,13690},g={
+q(13706,{awp=30200,coords=1180763001900,qg=33592,races={1,3,7,11,25},sourceQuests={13684,13685,13688,13690},g={
 crit(9747,{achID=2758,id=13})}}),
-q(13704,{awp=30200,coords=1180765001980,qgs={33335},races={1,3,4,11,22,25},sourceQuests={13684,13685,13689,13690},g={
+q(13704,{awp=30200,coords=1180765001980,qg=33335,races={1,3,4,11,22,25},sourceQuests={13684,13685,13689,13690},g={
 crit(9743,{achID=2758,id=19})}}),
-q(13703,{awp=30200,coords=1180766001950,qgs={33312},races={1,4,7,11,22,25},sourceQuests={13684,13688,13689,13690},g={
+q(13703,{awp=30200,coords=1180766001950,qg=33312,races={1,4,7,11,22,25},sourceQuests={13684,13688,13689,13690},g={
 crit(9741,{achID=2758,id=17})}}),
-q(13707,{awp=30200,coords=1180765002460,qgs={33361},races={5,6,8,10},sourceQuests={13693,13694,13695,13696},g={
+q(13707,{awp=30200,coords=1180765002460,qg=33361,races={5,6,8,10},sourceQuests={13693,13694,13695,13696},g={
 crit(9756,{achID=2758,id=3})}}),
-q(13708,{awp=30200,coords=1180760002450,qgs={33372},races={2,5,6,9,10,26},sourceQuests={13691,13694,13695,13696},g={
+q(13708,{awp=30200,coords=1180760002450,qg=33372,races={2,5,6,9,10,26},sourceQuests={13691,13694,13695,13696},g={
 crit(9754,{achID=2758,id=5})}}),
-q(13711,{awp=30200,coords=1180765002390,qgs={33379},races={2,5,6,8,9,26},sourceQuests={13691,13693,13694,13695},g={
+q(13711,{awp=30200,coords=1180765002390,qg=33379,races={2,5,6,8,9,26},sourceQuests={13691,13693,13694,13695},g={
 crit(9752,{achID=2758,id=7})}}),
-q(13593,{awp=30200,coords=1180766001910,qgs={33225},races={3,4,7,11,22},sourceQuests={13685,13688,13689,13690},g={
+q(13593,{awp=30200,coords=1180766001910,qg=33225,races={3,4,7,11,22},sourceQuests={13685,13688,13689,13690},g={
 crit(9739,{achID=2758,id=21})}}),
-q(13705,{awp=30200,coords=1180761001910,qgs={33593},races={1,3,4,7,22,25},sourceQuests={13684,13685,13688,13689},g={
+q(13705,{awp=30200,coords=1180761001910,qg=33593,races={1,3,4,7,22,25},sourceQuests={13684,13685,13688,13689},g={
 crit(9745,{achID=2758,id=15})}}),
-q(13709,{awp=30200,coords=1180762002460,qgs={33403},races={2,5,8,9,10,26},sourceQuests={13691,13693,13695,13696},g={
+q(13709,{awp=30200,coords=1180762002460,qg=33403,races={2,5,8,9,10,26},sourceQuests={13691,13693,13695,13696},g={
 crit(9750,{achID=2758,id=9})}}),
-q(13710,{awp=30200,coords=1180765002420,qgs={33373},races={2,6,8,9,10,26},sourceQuests={13691,13693,13694,13696},g={
+q(13710,{awp=30200,coords=1180765002420,qg=33373,races={2,6,8,9,10,26},sourceQuests={13691,13693,13694,13696},g={
 crit(9748,{achID=2758,id=11})}}),
-q(14112,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34912},r=2,sourceAchievements={3676},g={
+q(14112,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34912,r=2,sourceAchievements={3676},g={
 qo(1,{crs={35060,35061,35071},providers={{"i",47037}}}),
 cu(241)}}),
-q(14145,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34914},r=1,sourceAchievements={3677},g={
+q(14145,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34914,r=1,sourceAchievements={3677},g={
 qo(1,{crs={35060,35061,35071},providers={{"i",47037}}}),
 cu(241)}}),
-q(14096,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qgs={34880},r=2,sourceAchievements={3676},g={
+q(14096,{awp=30200,coords=1180762001960,isDaily=1,minReputation={1094,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SILVER_COVENTANT_DAILY,phase=32,qg=34880,r=2,sourceAchievements={3676},g={
 qo(1,{coords=1180608002300,providers={{"n",34956}}}),
 qo(2,{providers={{"n",34716}}}),
 cu(241)}}),
-q(14142,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qgs={34771},r=1,sourceAchievements={3677},g={
+q(14142,{awp=30200,coords=1180761002400,isDaily=1,minReputation={1124,42000},OnClick=_.OnClickDB.PopoutLinkedAchievement,OnTooltip=_.OnTooltipDB.WithRequiredAchievement,OnUpdate=_.OnUpdateDB.SUNREAVERS_DAILY,phase=32,qg=34771,r=1,sourceAchievements={3677},g={
 qo(1,{coords=1180608002300,providers={{"n",34956}}}),
 qo(2,{providers={{"n",34716}}}),
 cu(241)}})}),
 ah(50379,{awp=30200,phase=33,r=2,type="i",g={
-q(14443,{coords=1180742003120,description="The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'Forge of Souls', 'Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",qss={50379},r=2}),
-q(14444,{coords=1180742003120,maps={115},qgs={36624},r=2,sourceQuests={14443},g={
+q(14443,{coords=1180742003120,description="The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'Forge of Souls', 'Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",qs=50379,r=2}),
+q(14444,{coords=1180742003120,maps={115},qg=36624,r=2,sourceQuest=14443,g={
 qo(1,{coords=1150598005460,providers={{"n",27990}},r=2})}}),
-q(14457,{coords=1260396005760,qgs={36669},r=2,sourceQuests={14444},g={
-qo(1,{coords=1260626001500,crs={36776},providers={{"i",49536}},r=2})}}),
-q(20438,{coords=1250396005760,qgs={36669},r=2,sourceQuests={14457},g={
-qo(1,{coords=1250444004760,crs={36856},providers={{"i",49648}},r=2})}}),
-q(20439,{coords=1250396005760,qgs={36669},r=2,sourceQuests={20438},g={
-qo(1,{coords=1250698003160,crs={36670},providers={{"i",49698}},r=2})}}),
-q(24454,{coords=1250396005760,description="Turning in this quest triggers a lore exposition.",qgs={36669},qis={49698},r=2,sourceQuests={20439}}),
-q(24461,{coords=1180742003120,maps={184},qgs={36624},r=2,sourceQuests={24454},g={
-qo(1,{crs={36494},providers={{"i",49718},{"i",49723},{"i",49739},{"i",49740}},r=2})}}),
-q(24476,{coords=1180742003120,maps={183},qgs={36624},r=2,sourceQuests={24461},g={
+q(14457,{coords=1260396005760,qg=36669,r=2,sourceQuest=14444,g={
+qo(1,{coords=1260626001500,cr=36776,providers={{"i",49536}},r=2})}}),
+q(20438,{coords=1250396005760,qg=36669,r=2,sourceQuest=14457,g={
+qo(1,{coords=1250444004760,cr=36856,providers={{"i",49648}},r=2})}}),
+q(20439,{coords=1250396005760,qg=36669,r=2,sourceQuest=20438,g={
+qo(1,{coords=1250698003160,cr=36670,providers={{"i",49698}},r=2})}}),
+q(24454,{coords=1250396005760,description="Turning in this quest triggers a lore exposition.",qg=36669,qi=49698,r=2,sourceQuest=20439}),
+q(24461,{coords=1180742003120,maps={184},qg=36624,r=2,sourceQuest=24454,g={
+qo(1,{cr=36494,providers={{"i",49718},{"i",49723},{"i",49739},{"i",49740}},r=2})}}),
+q(24476,{coords=1180742003120,maps={183},qg=36624,r=2,sourceQuest=24461,g={
 qo(1,{providers={{"i",49750},{"i",49920},{"n",37094}},r=2})}}),
-q(24480,{coords=1180742003120,description="Just enter the instance and a special event will unfold. There is no need to talk to Jaina.",maps={185},qgs={36624},r=2,sourceQuests={24476},g={
+q(24480,{coords=1180742003120,description="Just enter the instance and a special event will unfold. There is no need to talk to Jaina.",maps={185},qg=36624,r=2,sourceQuest=24476,g={
 qo(1,{providers={{"i",49766},{"i",50254},{"n",37158}},r=2})}}),
-q(24522,{coords=1180742003120,description="If you accidentally enter the raid before turning in the quest, you will have to use your hearthstone to get out or walk through the whole empty instance to a portal at the end.",maps={122},qgs={36624},qis={49870},r=2,sourceQuests={24480}}),
-q(24535,{coords=1220446004540,qgs={37527},r=2,sourceQuests={24522},g={
+q(24522,{coords=1180742003120,description="If you accidentally enter the raid before turning in the quest, you will have to use your hearthstone to get out or walk through the whole empty instance to a portal at the end.",maps={122},qg=36624,qi=49870,r=2,sourceQuest=24480}),
+q(24535,{coords=1220446004540,qg=37527,r=2,sourceQuest=24522,g={
 qo(1,{coords=1220530008020,providers={{"n",37205},{"n",37552}},r=2})}}),
-q(24553,{c={1,2,3,4,6,8,9,10},coords=1220446004540,maps={336},qgs={37527},r=2,sourceQuests={24535},g={
+q(24553,{c={1,2,3,4,6,8,9,10},coords=1220446004540,maps={336},qg=37527,r=2,sourceQuest=24535,g={
 qo(1,{providers={{"i",49871},{"i",49879},{"o",201794}},r=2})}}),
-q(24595,{c={5,7,11},coords=1220446004540,maps={336},qgs={37527},r=2,sourceQuests={24535},g={
+q(24595,{c={5,7,11},coords=1220446004540,maps={336},qg=37527,r=2,sourceQuest=24535,g={
 qo(1,{providers={{"i",49871},{"i",49879},{"o",201794}},r=2})}}),
-q(24796,{c={1,2,3,4,6,8,9,10},coords=1180742003120,maps={125},qgs={36624},qis={49871},r=2,sourceQuests={24553},g={
+q(24796,{c={1,2,3,4,6,8,9,10},coords=1180742003120,maps={125},qg=36624,qi=49871,r=2,sourceQuest=24553,g={
 crit(12903,{achID=4596,id=3,phase=33})}}),
-q(24795,{c={5,7,11},coords=1180742003120,maps={125},qgs={36624},qis={49871},r=2,sourceQuests={24595},g={
+q(24795,{c={5,7,11},coords=1180742003120,maps={125},qg=36624,qi=49871,r=2,sourceQuest=24595,g={
 crit(12902,{achID=4596,id=2,phase=33})}})}}),
 ah(50380,{awp=30200,phase=33,r=1,type="i",g={
-q(24554,{coords=1180742003120,description="The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'The Forge of Souls', 'The Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",qss={50380},r=1}),
-q(24555,{coords=1180742003120,maps={115},qgs={36642},r=1,sourceQuests={24554},g={
+q(24554,{coords=1180742003120,description="The Battered Hilt is a somewhat rare drop from the Icecrown dungeons 'The Forge of Souls', 'The Pit of Saron', and 'The Halls of Reflection'. Alternatively it can also be bought from the Auction House.",qs=50380,r=1}),
+q(24555,{coords=1180742003120,maps={115},qg=36642,r=1,sourceQuest=24554,g={
 qo(1,{coords=1150598005460,providers={{"n",27990}},r=1})}}),
-q(24557,{coords=1250698003160,maps={126},qgs={36670},r=1,sourceQuests={24555},g={
-qo(1,{coords=1260360005380,crs={36774},providers={{"i",49872}},r=1})}}),
-q(24556,{coords=1250698003160,qgs={36670},r=1,sourceQuests={24557},g={
-qo(1,{coords=1250444004760,crs={36856},providers={{"i",49648}},r=1})}}),
-q(24451,{coords=1250698003160,qgs={36670},r=1,sourceQuests={24556},g={
-qo(1,{coords=1250396005760,crs={36669},providers={{"i",49698}},r=1})}}),
-q(24558,{coords=1250698003160,description="Turning in this quest triggers a lore exposition.",qgs={36670},qis={49698},r=1,sourceQuests={24451}}),
-q(24559,{coords=1180742003120,maps={184},qgs={36642},r=1,sourceQuests={24558},g={
-qo(1,{crs={36494},providers={{"i",49718},{"i",49723},{"i",49739},{"i",49740}},r=1})}}),
-q(24560,{coords=1180742003120,maps={183},qgs={36642},r=1,sourceQuests={24559},g={
+q(24557,{coords=1250698003160,maps={126},qg=36670,r=1,sourceQuest=24555,g={
+qo(1,{coords=1260360005380,cr=36774,providers={{"i",49872}},r=1})}}),
+q(24556,{coords=1250698003160,qg=36670,r=1,sourceQuest=24557,g={
+qo(1,{coords=1250444004760,cr=36856,providers={{"i",49648}},r=1})}}),
+q(24451,{coords=1250698003160,qg=36670,r=1,sourceQuest=24556,g={
+qo(1,{coords=1250396005760,cr=36669,providers={{"i",49698}},r=1})}}),
+q(24558,{coords=1250698003160,description="Turning in this quest triggers a lore exposition.",qg=36670,qi=49698,r=1,sourceQuest=24451}),
+q(24559,{coords=1180742003120,maps={184},qg=36642,r=1,sourceQuest=24558,g={
+qo(1,{cr=36494,providers={{"i",49718},{"i",49723},{"i",49739},{"i",49740}},r=1})}}),
+q(24560,{coords=1180742003120,maps={183},qg=36642,r=1,sourceQuest=24559,g={
 qo(1,{providers={{"i",49750},{"i",49920},{"n",37094}},r=1})}}),
-q(24561,{coords=1180742003120,description="Just enter the instance and a special event will unfold. There is no need to talk to Sylvanas.",maps={185},qgs={36642},r=1,sourceQuests={24560},g={
+q(24561,{coords=1180742003120,description="Just enter the instance and a special event will unfold. There is no need to talk to Sylvanas.",maps={185},qg=36642,r=1,sourceQuest=24560,g={
 qo(1,{providers={{"i",49766},{"i",50254},{"n",37158}},r=1})}}),
-q(24562,{coords=1180742003120,description="If you accidentally enter the raid before turning in the quest, you will have to use your hearthstone to get out or walk through the whole empty instance to a portal at the end.",maps={122},qgs={36642},qis={49870},r=1,sourceQuests={24561}}),
-q(24563,{coords=1220446004540,qgs={37527},r=1,sourceQuests={24562},g={
+q(24562,{coords=1180742003120,description="If you accidentally enter the raid before turning in the quest, you will have to use your hearthstone to get out or walk through the whole empty instance to a portal at the end.",maps={122},qg=36642,qi=49870,r=1,sourceQuest=24561}),
+q(24563,{coords=1220446004540,qg=37527,r=1,sourceQuest=24562,g={
 qo(1,{coords=1220530008020,providers={{"n",37205},{"n",37552}},r=1})}}),
-q(24564,{c={1,2,3,4,6,8,9,10},coords=1220446004540,qgs={37527},races={2,5,6,8,9,26},sourceQuests={24563},g={
+q(24564,{c={1,2,3,4,6,8,9,10},coords=1220446004540,qg=37527,races={2,5,6,8,9,26},sourceQuest=24563,g={
 qo(1,{providers={{"i",49871},{"i",49879},{"o",201794}},r=1})}}),
-q(24598,{c={5,7,11},coords=1220446004540,qgs={37527},races={2,5,6,8,9,26},sourceQuests={24563},g={
+q(24598,{c={5,7,11},coords=1220446004540,qg=37527,races={2,5,6,8,9,26},sourceQuest=24563,g={
 qo(1,{providers={{"i",49871},{"i",49879},{"o",201794}},r=1})}}),
-q(24594,{c={1,2,3,4,6,8,9,10},coords=1220446004540,qgs={37527},races={10},sourceQuests={24563},g={
+q(24594,{c={1,2,3,4,6,8,9,10},coords=1220446004540,qg=37527,races={10},sourceQuest=24563,g={
 qo(1,{providers={{"i",49871},{"i",49879},{"o",201794}},r=1})}}),
-q(24596,{c={5,7,11},coords=1220446004540,qgs={37527},races={10},sourceQuests={24563},g={
+q(24596,{c={5,7,11},coords=1220446004540,qg=37527,races={10},sourceQuest=24563,g={
 qo(1,{providers={{"i",49871},{"i",49879},{"o",201794}},r=1})}}),
-q(24801,{coords=1180742003120,maps={125},qgs={36642},qis={49871},races={2,5,6,8,9,26},sourceQuests={24564},g={
+q(24801,{coords=1180742003120,maps={125},qg=36642,qi=49871,races={2,5,6,8,9,26},sourceQuest=24564,g={
 crit(12907,{achID=4596,id=7,phase=33})}}),
-q(24799,{c={5,7,11},coords=1180742003120,maps={125},qgs={36642},qis={49871},races={2,5,6,8,9,26},sourceQuests={24598},g={
+q(24799,{c={5,7,11},coords=1180742003120,maps={125},qg=36642,qi=49871,races={2,5,6,8,9,26},sourceQuest=24598,g={
 crit(12905,{achID=4596,id=5,phase=33})}}),
-q(24800,{c={1,2,3,4,6,8,9,10},coords=1180742003120,maps={125},qgs={36642},qis={49871},races={10},sourceQuests={24594},g={
+q(24800,{c={1,2,3,4,6,8,9,10},coords=1180742003120,maps={125},qg=36642,qi=49871,races={10},sourceQuest=24594,g={
 crit(12906,{achID=4596,id=6,phase=33})}}),
-q(24798,{c={5,7,11},coords=1180742003120,maps={125},qgs={36642},qis={49871},races={10},sourceQuests={24596},g={
+q(24798,{c={5,7,11},coords=1180742003120,maps={125},qg=36642,qi=49871,races={10},sourceQuest=24596,g={
 crit(12904,{achID=4596,id=4,phase=33})}})}}),
 h(-56,{awp=30200,g={
 o(194618,{coords=1180759001980,r=2,g={
@@ -1407,26 +1407,26 @@ s(201982,47073,{b=1,cost={{"c",2711,30}},f=6,loc=43,lvl=80,q=4,r=2}),
 s(176436,47093,{b=1,cost={{"c",2711,30}},f=7,loc=43,lvl=80,q=4,r=2})}})})}})}}),
 x(4,{awp=40003,g={
 h(-414,{awp=40200,lvl=32,phase=41,g={
-q(29328,{coords=2040698003420,qgs={53652},sourceQuests={29336},g={
+q(29328,{coords=2040698003420,qg=53652,sourceQuest=29336,g={
 qo(2,{coords=2040698003420,providers={{"n",53670}}})}}),
-q(29327,{coords=2490477008890,qgs={53524},sourceQuests={29335},g={
+q(29327,{coords=2490477008890,qg=53524,sourceQuest=29335,g={
 qo(1,{coords=2490344007800,providers={{"n",53518}}})}}),
-q(29330,{coords=3380514002570,qgs={53925},sourceQuests={29338}}),
-q(29329,{coords=2070565001240,qgs={53738},sourceQuests={29337}}),
-q(29331,{coords=3380514002570,qgs={54168},sourceQuests={29330},g={
+q(29330,{coords=3380514002570,qg=53925,sourceQuest=29338}),
+q(29329,{coords=2070565001240,qg=53738,sourceQuest=29337}),
+q(29331,{coords=3380514002570,qg=54168,sourceQuest=29330,g={
 s(213390,71268,{b=1,f=3,q=4}),
 s(213389,71267,{b=1,f=3,q=4}),
 s(213392,71270,{b=1,f=3,q=4}),
 s(213391,71269,{b=1,f=3,q=4})}}),
-q(29336,{coords=2490343007760,maps={204},qgs={53519},sourceQuests={29327}}),
-q(29337,{coords=2040698003420,maps={207},qgs={53652},sourceQuests={29328}}),
-q(29335,{coords=1980602003010,maps={249},qgs={54312},sourceQuests={29326}}),
-q(29338,{coords=2070640004600,qgs={53738},sourceQuests={29329}}),
-q(29439,{coords=840744001880,isBreadcrumb=1,nextQuests={29326},qgs={45226},r=2}),
-q(29440,{coords=850504003820,isBreadcrumb=1,nextQuests={29326},qgs={45244},r=1}),
-q(29437,{coords=1980620002490,qgs={40289},sourceQuests={29326},g={
+q(29336,{coords=2490343007760,maps={204},qg=53519,sourceQuest=29327}),
+q(29337,{coords=2040698003420,maps={207},qg=53652,sourceQuest=29328}),
+q(29335,{coords=1980602003010,maps={249},qg=54312,sourceQuest=29326}),
+q(29338,{coords=2070640004600,qg=53738,sourceQuest=29329}),
+q(29439,{coords=840744001880,isBreadcrumb=1,nextQuests={29326},qg=45226,r=2}),
+q(29440,{coords=850504003820,isBreadcrumb=1,nextQuests={29326},qg=45244,r=1}),
+q(29437,{coords=1980620002490,qg=40289,sourceQuest=29326,g={
 qo(1,{coords=1980490001940,providers={{"n",54314}}})}}),
-q(29326,{coords=1980606003140,qgs={54313},sourceQuests={29439,29440},g={
+q(29326,{coords=1980606003140,qg=54313,sourceQuests={29439,29440},g={
 n(54313,{description="Ignore Thrall if you are doing the initial quests around Nordrassil, he will become relevant later in the story."})}})}}),
 m(338,{awp=40200,coords=1980275005630,description="The Molten Front is a volcanic daily quest hub added before the release of Firelands with Patch 4.2. It can be accessed via the Portal to the Firelands in Mount Hyjal. As players complete more daily quests, phasing will occur that shows how the Avengers of Hyjal are making progress against the fire elementals and agents of the Firelord.",icon=514278,lvl=85,phase=4002,providers={{"o",208900}},g={
 h(-12,{
@@ -1456,7 +1456,7 @@ crit(17884,{achID=5870,coords=3380343005640,id=7,providers={{"n",53259}}}),
 crit(17886,{achID=5870,coords={3380554006840,3380666006360},id=8,providers={{"n",52921}}}),
 crit(17889,{achID=5870,coords=3380456008560,id=9,providers={{"n",52824}}}),
 crit(17867,{achID=5879,id=5})}),
-ach(5867,{crs={52552},providers={{"s",101167}},g={
+ach(5867,{cr=52552,providers={{"s",101167}},g={
 crit(17873,{achID=5879,id=11})}}),
 ach(5864,{maps={198},g={
 crit(17870,{achID=5879,id=8})}}),
@@ -1516,190 +1516,190 @@ exp(5746,{collectible=false}),
 exp(5748,{collectible=false}),
 exp(5749,{collectible=false})}),
 h(-45,{awp=40001,g={
-q(29263,{awp=40200,coords=3380470008940,isDaily=1,qgs={53196},sourceQuests={29281},g={
+q(29263,{awp=40200,coords=3380470008940,isDaily=1,qg=53196,sourceQuest=29281,g={
 qo(1,{coords=3380478004860,providers={{"i",69759},{"n",53112}}})}}),
-q(29244,{awp=40200,qgs={52493},u=2}),
-q(29195,{awp=40200,coords=1980271005440,qgs={52838},sourceQuests={29145},g={
+q(29244,{awp=40200,qg=52493,u=2}),
+q(29195,{awp=40200,coords=1980271005440,qg=52838,sourceQuest=29145,g={
 qo(1,{coords=1980274005560,providers={{"n",52863}}}),
 crit(17794,{achID=5859,id=2})}}),
-q(29298,{awp=40200,maps={80},qgs={11801},qss={69854},sourceAchievements={5859},g={
+q(29298,{awp=40200,maps={80},qg=11801,qs=69854,sourceAchievements={5859},g={
 i(69854,{b=1,description="This item will be mailed to you after completing the achievement Legacy of Leyara.",lvl=85,q=1})}}),
-q(29281,{awp=40200,coords=3380470009000,cost={{"c",416,125}},qgs={53214},sourceQuests={29181,29214},g={
+q(29281,{awp=40200,coords=3380470009000,cost={{"c",416,125}},qg=53214,sourceQuests={29181,29214},g={
 crit(17818,{achID=5866,id=7})}}),
-q(29139,{awp=40200,coords=3380485008620,isDaily=1,qgs={52467},sourceQuests={29201},g={
+q(29139,{awp=40200,coords=3380485008620,isDaily=1,qg=52467,sourceQuest=29201,g={
 qo(1,{providers={{"i",69749},{"n",53107},{"o",208545}}})}}),
-q(29284,{awp=40200,coords=1980271006250,qgs={52669},sourceQuests={29283}}),
-q(29125,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29284,{awp=40200,coords=1980271006250,qg=52669,sourceQuest=29283}),
+q(29125,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{coords=1980416005600,providers={{"i",69645},{"n",52401}}})}}),
-q(29137,{awp=40200,coords=3380455008580,isDaily=1,qgs={52824},sourceQuests={29201},g={
+q(29137,{awp=40200,coords=3380455008580,isDaily=1,qg=52824,sourceQuest=29201,g={
 qo(1,{providers={{"n",52633},{"n",52771},{"n",53090},{"n",53129}}})}}),
-q(29138,{awp=40200,coords={3380456008580,3380468009000},isDaily=1,qgs={53080},sourceQuests={29201},g={
+q(29138,{awp=40200,coords={3380456008580,3380468009000},isDaily=1,qg=53080,sourceQuest=29201,g={
 qo(1,{providers={{"i",69240},{"n",52834}}})}}),
-q(29297,{awp=40200,coords=3380662006540,isDaily=1,qgs={54163},sourceQuests={29214,29281},g={
+q(29297,{awp=40200,coords=3380662006540,isDaily=1,qg=54163,sourceQuests={29214,29281},g={
 qo(1,{providers={{"i",69832},{"n",52661}}})}}),
-q(29147,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29147,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{providers={{"i",69234},{"n",52595}}}),
 qo(2,{providers={{"i",69234},{"n",52596}}}),
 qo(3,{providers={{"i",69234},{"n",52594}}})}}),
-q(29199,{awp=40200,coords=1980271006270,qgs={52838},sourceQuests={29198}}),
-q(29283,{awp=40200,coords=3380444008840,cost={{"c",416,125}},qgs={53882},sourceQuests={29181,29214},g={
+q(29199,{awp=40200,coords=1980271006270,qg=52838,sourceQuest=29198}),
+q(29283,{awp=40200,coords=3380444008840,cost={{"c",416,125}},qg=53882,sourceQuests={29181,29214},g={
 crit(17817,{achID=5866,id=6})}}),
-q(29197,{awp=40200,coords=1980271006250,qgs={52669},sourceQuests={29196},g={
+q(29197,{awp=40200,coords=1980271006250,qg=52669,sourceQuest=29196,g={
 qo(1,{coords=1980260006120,providers={{"n",52906}}}),
 qo(2,{coords=1980244005580,providers={{"n",52907}}}),
 qo(3,{coords=1980416005640,providers={{"n",52903}}})}}),
-q(29181,{awp=40200,coords=3380470009130,cost={{"c",416,150}},maps={198},qgs={52135},sourceQuests={29201},g={
+q(29181,{awp=40200,coords=3380470009130,cost={{"c",416,150}},maps={198},qg=52135,sourceQuest=29201,g={
 crit(17815,{achID=5866,id=4})}}),
-q(29160,{awp=40200,coords=3380660006400,isDaily=1,qgs={52921},sourceQuests={29205},g={
+q(29160,{awp=40200,coords=3380660006400,isDaily=1,qg=52921,sourceQuest=29205,g={
 qo(1,{coords=3380657004570,providers={{"i",69214},{"o",208423},{"o",208431}}})}}),
-q(29122,{awp=40100,coords=1980271006190,isDaily=1,qgs={52671},sourceQuests={29101},g={
+q(29122,{awp=40100,coords=1980271006190,isDaily=1,qg=52671,sourceQuest=29101,g={
 qo(1,{coords=1980244005560,providers={{"n",52383}}})}}),
-q(29255,{awp=40200,coords=3380506008730,isDaily=1,qgs={52489},sourceQuests={29254},g={
+q(29255,{awp=40200,coords=3380506008730,isDaily=1,qg=52489,sourceQuest=29254,g={
 qo(1,{crs={52503,52504},providers={{"i",69722}}})}}),
-q(29210,{awp=40200,coords=3380648006680,isDaily=1,qgs={52494},sourceQuests={29192,29211},sqreq=1,g={
+q(29210,{awp=40200,coords=3380648006680,isDaily=1,qg=52494,sourceQuests={29192,29211},sqreq=1,g={
 qo(1,{coords=3380571904994}),
 qo(2,{coords={3380605006000,3380614004850,3380619005290,3380642006610,3380647005930,3380663005220,3380681006650,3380689005830},crs={52884,52885,52886,52887,52888,52889,52890}})}}),
-q(29275,{awp=40200,coords=3380656006600,isDaily=1,qgs={52478},sourceQuests={29214,29272},g={
+q(29275,{awp=40200,coords=3380656006600,isDaily=1,qg=52478,sourceQuests={29214,29272},g={
 qo(1,{coords=3380698005490,providers={{"i",69810},{"o",208588}}}),
 qo(2,{coords=3380665005950,providers={{"i",69811},{"o",208589},{"o",208590}}}),
 qo(3,{coords=3380658005450,providers={{"i",69812},{"o",208592}}}),
-qo(4,{coords=3380641006040,crs={52662},providers={{"i",69813},{"o",208593}}})}}),
-q(29279,{awp=40200,coords=3380470009000,cost={{"c",416,125}},qgs={53881},sourceQuests={29181,29214},g={
+qo(4,{coords=3380641006040,cr=52662,providers={{"i",69813},{"o",208593}}})}}),
+q(29279,{awp=40200,coords=3380470009000,cost={{"c",416,125}},qg=53881,sourceQuests={29181,29214},g={
 crit(17819,{achID=5866,id=8})}}),
-q(29265,{awp=40200,coords=3380424005980,isDaily=1,qgs={52444},sourceQuests={29206},g={
+q(29265,{awp=40200,coords=3380424005980,isDaily=1,qg=52444,sourceQuest=29206,g={
 qo(1,{coords=3380506004650,providers={{"i",69765},{"o",208551}}})}}),
-q(29290,{awp=40200,coords=3380346005640,isDaily=1,qgs={52491},g={
+q(29290,{awp=40200,coords=3380346005640,isDaily=1,qg=52491,g={
 qo(1,{providers={{"n",53308},{"n",53309},{"n",53469}}}),
 qo(2,{providers={{"n",53477},{"n",53478},{"n",53479}}}),
 qo(3,{providers={{"n",53310}}})}}),
-q(29264,{awp=40200,coords=3380424005980,isDaily=1,qgs={52444},sourceQuests={29206},g={
+q(29264,{awp=40200,coords=3380424005980,isDaily=1,qg=52444,sourceQuest=29206,g={
 qo(1,{providers={{"n",53085},{"n",53093},{"n",53143}}})}}),
-q(29182,{awp=40100,coords={1980271006250,1980426004560},qgs={50068,52669},sourceQuests={29181}}),
+q(29182,{awp=40100,coords={1980271006250,1980426004560},qgs={50068,52669},sourceQuest=29181}),
 q(29391,{coords={840261003830,840430007190,840431007370,840625003000,840631007140,870265007020,870624003050,890296004840,890396001160,890450005050,1030555004790,1250259004310,1250378006380,1250478004120},description="Only available to players who have not quested through Mount Hyjal.",isBreadcrumb=1,nextQuests={29389},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2,u=2}),
 q(29390,{coords={250566004700,250599006350,850234009420,850456000590,850498007640,850583004570,850590004440,850667004950,880426005740,1100625006050,1250487003960,1250592002740,9980440003540,9980618007560,9980665004980},description="Only available to players who have not quested through Mount Hyjal.",isBreadcrumb=1,nextQuests={29389},providers={{"o",206109},{"o",206116},{"o",207279},{"o",207323},{"o",207324},{"o",207325},{"o",208317}},r=1,u=2}),
 q(29387,{coords={840261003830,840430007190,840431007370,840625003000,840631007140,870265007020,870624003050,890296004840,890396001160,890450005050,1030555004790,1250259004310,1250378006380,1250478004120},isBreadcrumb=1,lvl=85,nextQuests={29145},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
 q(29388,{coords={250566004700,250599006350,850234009420,850456000590,850498007640,850583004570,850590004440,850667004950,880426005740,1100625006050,1250487003960,1250592002740,9980440003540,9980618007560,9980665004980},isBreadcrumb=1,lvl=85,nextQuests={29145},providers={{"o",206109},{"o",206116},{"o",207279},{"o",207323},{"o",207324},{"o",207325},{"o",208317}},r=1}),
-q(29389,{awp=40200,coords=1980195003780,isBreadcrumb=1,nextQuests={29145},qgs={52838},sourceQuests={25372,29390,29391}}),
-q(29179,{awp=40200,coords=3380455008580,isDaily=1,qgs={52824},sourceQuests={29201},g={
+q(29389,{awp=40200,coords=1980195003780,isBreadcrumb=1,nextQuests={29145},qg=52838,sourceQuests={25372,29390,29391}}),
+q(29179,{awp=40200,coords=3380455008580,isDaily=1,qg=52824,sourceQuest=29201,g={
 qo(1,{providers={{"n",52503},{"n",52504}}})}}),
-q(29274,{awp=40200,coords=3380420006120,isDaily=1,qgs={52478},sourceQuests={29272},g={
+q(29274,{awp=40200,coords=3380420006120,isDaily=1,qg=52478,sourceQuest=29272,g={
 qo(1,{crs={53152,54339},providers={{"i",69816}}})}}),
-q(29273,{awp=40200,coords=3380512008520,isDaily=1,qgs={52477},sourceQuests={29272},g={
+q(29273,{awp=40200,coords=3380512008520,isDaily=1,qg=52477,sourceQuest=29272,g={
 qo(1,{coords=3380210002900,providers={{"i",69806}}}),
 qo(2,{coords=3380300003100,providers={{"i",69806}}}),
 qo(3,{coords=3380230004000,providers={{"i",69806}}})}}),
-q(29203,{awp=40200,coords=3380470009000,qgs={52135},sourceQuests={29280},g={
+q(29203,{awp=40200,coords=3380470009000,qg=52135,sourceQuest=29280,g={
 qo(1,{coords=3380650005820,providers={{"n",53366}}}),
 crit(17796,{achID=5859,id=4})}}),
-q(29209,{awp=40200,qgs={52494},u=2}),
-q(29206,{awp=40200,coords=3380458008580,isDaily=1,qgs={52824},sourceQuests={29181},g={
+q(29209,{awp=40200,qg=52494,u=2}),
+q(29206,{awp=40200,coords=3380458008580,isDaily=1,qg=52824,sourceQuest=29181,g={
 qo(1,{providers={{"n",53217},{"n",53355}}})}}),
-q(29200,{awp=40200,coords=1980271006270,qgs={52838},sourceQuests={29199},g={
+q(29200,{awp=40200,coords=1980271006270,qg=52838,sourceQuest=29199,g={
 qo(1,{coords=1980066003380,providers={{"n",53014}}}),
 crit(17795,{achID=5859,id=3})}}),
-q(29254,{awp=40200,coords=3380506008700,qgs={52489},sourceQuests={29249},g={
+q(29254,{awp=40200,coords=3380506008700,qg=52489,sourceQuest=29249,g={
 crit(17820,{achID=5866,id=9})}}),
-q(29278,{awp=40200,coords=3380470008940,isDaily=1,qgs={53196},sourceQuests={29281},g={
+q(29278,{awp=40200,coords=3380470008940,isDaily=1,qg=53196,sourceQuest=29281,g={
 qo(1,{coords=3380510005060,providers={{"i",69807},{"o",208576},{"o",208587},{"o",208672}}})}}),
-q(29289,{awp=40200,coords=3380346005640,isDaily=1,qgs={52491},sourceQuests={29293,29296},g={
+q(29289,{awp=40200,coords=3380346005640,isDaily=1,qg=52491,sourceQuests={29293,29296},g={
 qo(1,{providers={{"n",53249}}})}}),
-q(29162,{awp=40100,coords=1980271006200,isDaily=1,qgs={52671},sourceQuests={29161},g={
+q(29162,{awp=40100,coords=1980271006200,isDaily=1,qg=52671,sourceQuest=29161,g={
 qo(1,{providers={{"i",69232},{"n",52749}}})}}),
-q(29272,{awp=40200,coords=3380518003100,description="Anren Shadowseeker is found inside The Molten Flow, which requires you to pick 'Into the Fire' as the second stage of assault on the Molten Front.",qgs={53233},sourceQuests={29181},g={
+q(29272,{awp=40200,coords=3380518003100,description="Anren Shadowseeker is found inside The Molten Flow, which requires you to pick 'Into the Fire' as the second stage of assault on the Molten Front.",qg=53233,sourceQuest=29181,g={
 qo(1,{providers={{"n",53234}}}),
 crit(17821,{achID=5866,id=10})}}),
-q(29280,{awp=40200,coords=1980271006250,qgs={52669},sourceQuests={29279}}),
-q(29145,{awp=40100,coords=1980271006250,qgs={52669},sourceQuests={29387,29388,29389}}),
-q(29287,{awp=40200,coords=3380346005640,isDaily=1,qgs={52491},sourceQuests={29264,29265},g={
+q(29280,{awp=40200,coords=1980271006250,qg=52669,sourceQuest=29279}),
+q(29145,{awp=40100,coords=1980271006250,qg=52669,sourceQuests={29387,29388,29389}}),
+q(29287,{awp=40200,coords=3380346005640,isDaily=1,qg=52491,sourceQuests={29264,29265},g={
 qo(1,{coords=3380508002300,providers={{"i",69836},{"o",208630}}})}}),
-q(29164,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29164,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{providers={{"i",69235},{"n",52219},{"n",52289},{"n",52300},{"n",52383},{"n",52399},{"n",52649},{"n",52749},{"n",52766},{"n",52791},{"n",52794},{"n",52795},{"n",52816},{"n",53264},{"n",53265},{"n",53267},{"n",53271},{"n",54362}}})}}),
-q(29249,{awp=40200,coords=3380506008700,qgs={52489},sourceQuests={29245},g={
+q(29249,{awp=40200,coords=3380506008700,qg=52489,sourceQuest=29245,g={
 qo(1,{coords=3380535009050,providers={{"i",69675},{"o",208537}}})}}),
-q(29101,{awp=40200,coords=1980271006190,isDaily=1,qgs={52671},sourceQuests={29198},g={
+q(29101,{awp=40200,coords=1980271006190,isDaily=1,qg=52671,sourceQuest=29198,g={
 qo(1,{providers={{"n",52177},{"n",52218}}})}}),
-q(29159,{awp=40200,coords=3380660006400,isDaily=1,qgs={52921},sourceQuests={29205},g={
+q(29159,{awp=40200,coords=3380660006400,isDaily=1,qg=52921,sourceQuest=29205,g={
 qo(1,{coords=3380664005680,providers={{"n",52648},{"n",52981}}})}}),
-q(29123,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29123,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{providers={{"n",52219},{"n",52289},{"n",52300},{"n",52383},{"n",52399},{"n",52649},{"n",52749},{"n",52766},{"n",52791},{"n",52794},{"n",52795},{"n",52816},{"n",53264},{"n",53265},{"n",53267},{"n",53271},{"n",54362}}})}}),
-q(29127,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29127,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{providers={{"n",52219},{"n",52289},{"n",52300},{"n",52383},{"n",52399},{"n",52649},{"n",52749},{"n",52766},{"n",52791},{"n",52794},{"n",52795},{"n",52816},{"n",53264},{"n",53265},{"n",53267},{"n",53271},{"n",54362}}})}}),
-q(29149,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29149,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{providers={{"n",52219},{"n",52289},{"n",52300},{"n",52383},{"n",52399},{"n",52649},{"n",52749},{"n",52766},{"n",52791},{"n",52794},{"n",52795},{"n",52816},{"n",53264},{"n",53265},{"n",53267},{"n",53271},{"n",54362}}})}}),
-q(29163,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29163,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{providers={{"n",52219},{"n",52289},{"n",52300},{"n",52383},{"n",52399},{"n",52649},{"n",52749},{"n",52766},{"n",52791},{"n",52794},{"n",52795},{"n",52816},{"n",53264},{"n",53265},{"n",53267},{"n",53271},{"n",54362}}})}}),
-q(29248,{awp=40200,coords=1980275006250,isDaily=1,qgs={52986},sourceQuests={29198},g={
-qo(1,{crs={52791},providers={{"i",69679}}})}}),
-q(29246,{awp=40200,coords=1980275006250,isDaily=1,qgs={52986},sourceQuests={29198},g={
+q(29248,{awp=40200,coords=1980275006250,isDaily=1,qg=52986,sourceQuest=29198,g={
+qo(1,{cr=52791,providers={{"i",69679}}})}}),
+q(29246,{awp=40200,coords=1980275006250,isDaily=1,qg=52986,sourceQuest=29198,g={
 qo(1,{crs={52300,53264},providers={{"i",69678}}})}}),
-q(29293,{awp=40200,coords=3380344005640,isDaily=1,qgs={53259},sourceQuests={29206},g={
+q(29293,{awp=40200,coords=3380344005640,isDaily=1,qg=53259,sourceQuest=29206,g={
 qo(1,{coords=3380260003640,providers={{"i",69837},{"n",53243}}})}}),
-q(29211,{awp=40200,coords=3380648006680,isDaily=1,qgs={52494},sourceQuests={29205},g={
+q(29211,{awp=40200,coords=3380648006680,isDaily=1,qg=52494,sourceQuest=29205,g={
 qo(1,{coords=3380710003850,providers={{"o",208474}}})}}),
-q(29299,{awp=40200,coords=3380506008730,isDaily=1,qgs={52489},sourceQuests={29254},g={
+q(29299,{awp=40200,coords=3380506008730,isDaily=1,qg=52489,sourceQuest=29254,g={
 qo(1,{providers={{"n",53013}}})}}),
-q(29288,{awp=40200,coords=3380346005640,isDaily=1,qgs={52491},sourceQuests={29265},g={
+q(29288,{awp=40200,coords=3380346005640,isDaily=1,qg=52491,sourceQuest=29265,g={
 qo(1,{coords=3380236004200,providers={{"i",69845},{"n",53275}}})}}),
-q(29257,{awp=40200,coords=3380506008730,isDaily=1,qgs={52489},sourceQuests={29254},g={
-qo(1,{coords=3380495005020,crs={53090},providers={{"i",69725},{"o",208540}}})}}),
+q(29257,{awp=40200,coords=3380506008730,isDaily=1,qg=52489,sourceQuest=29254,g={
+qo(1,{coords=3380495005020,cr=53090,providers={{"i",69725},{"o",208540}}})}}),
 q(29243,{awp=40200,coords={3380516008260,3380576004960},isDaily=1,qgs={52495,53056},sourceQuests={29159,29160,29189,29192,29210,29283},sqreq=4,g={
 qo(1,{coords=3380508002300,providers={{"n",53055},{"n",53759},{"n",53771},{"n",53834},{"n",53864}}})}}),
-q(29305,{awp=40200,coords=3380361005620,isDaily=1,qgs={52492},sourceQuests={29283,29287,29288,29289,29290},sqreq=4,g={
+q(29305,{awp=40200,coords=3380361005620,isDaily=1,qg=52492,sourceQuests={29283,29287,29288,29289,29290},sqreq=4,g={
 qo(1,{coords=3380508002300,providers={{"n",53055},{"n",53759},{"n",53771},{"n",53834},{"n",53864}}})}}),
-q(29166,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29198},g={
+q(29166,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29198,g={
 qo(1,{providers={{"i",69236},{"o",208442}}})}}),
-q(29296,{awp=40200,coords=3380344005640,isDaily=1,qgs={53259},sourceQuests={29206},g={
+q(29296,{awp=40200,coords=3380344005640,isDaily=1,qg=53259,sourceQuest=29206,g={
 qo(1,{coords=3380258003760,providers={{"n",52660},{"n",53245}}})}}),
-q(29295,{awp=40200,coords=3380360005660,isDaily=1,qgs={53304},sourceQuests={29181,29281},g={
+q(29295,{awp=40200,coords=3380360005660,isDaily=1,qg=53304,sourceQuests={29181,29281},g={
 qo(1,{coords=3380316004780,providers={{"i",69860},{"n",52107}}})}}),
-q(29165,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29164},g={
+q(29165,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29164,g={
 qo(1,{coords=1980416005600,providers={{"i",69225},{"n",52766}}})}}),
-q(29304,{awp=40200,coords=3380455008580,isDaily=1,qgs={52824},sourceQuests={29201},g={
+q(29304,{awp=40200,coords=3380455008580,isDaily=1,qg=52824,sourceQuest=29201,g={
 qo(1,{coords=3380484007200,providers={{"n",53152},{"n",54339}}})}}),
-q(29202,{awp=40200,coords=1980271006250,qgs={52669},sourceQuests={29201}}),
-q(29276,{awp=40200,coords=3380660006580,isDaily=1,qgs={52477},sourceQuests={29214,29272},g={
+q(29202,{awp=40200,coords=1980271006250,qg=52669,sourceQuest=29201}),
+q(29276,{awp=40200,coords=3380660006580,isDaily=1,qg=52477,sourceQuests={29214,29272},g={
 qo(1,{coords=3380654005040,providers={{"i",69808},{"n",52648}}}),
 qo(2,{coords=3380666005680,providers={{"i",69809},{"n",52981}}})}}),
-q(29205,{awp=40200,coords=3380455008580,isDaily=1,qgs={52824},sourceQuests={29204}}),
-q(29141,{awp=40200,coords=3380455008580,isDaily=1,qgs={52824},sourceQuests={29201},g={
+q(29205,{awp=40200,coords=3380455008580,isDaily=1,qg=52824,sourceQuest=29204}),
+q(29141,{awp=40200,coords=3380455008580,isDaily=1,qg=52824,sourceQuest=29201,g={
 qo(1,{coords=3380480007560,providers={{"n",52552}}})}}),
-q(29215,{awp=40200,coords=1980271006250,qgs={52669},sourceQuests={29214}}),
-q(29245,{awp=40200,coords=3380701003960,providers={{"o",208535}},qis={69675},sourceQuests={29214}}),
-q(29126,{awp=40200,coords=1980271006250,isDaily=1,qgs={52669},sourceQuests={29125},g={
+q(29215,{awp=40200,coords=1980271006250,qg=52669,sourceQuest=29214}),
+q(29245,{awp=40200,coords=3380701003960,providers={{"o",208535}},qi=69675,sourceQuest=29214}),
+q(29126,{awp=40200,coords=1980271006250,isDaily=1,qg=52669,sourceQuest=29125,g={
 qo(1,{coords=1980414005620,providers={{"i",68997},{"n",52399}}})}}),
-q(29128,{awp=40200,coords=1980271006160,isDaily=1,qgs={53073},sourceQuests={29201},g={
+q(29128,{awp=40200,coords=1980271006160,isDaily=1,qg=53073,sourceQuest=29201,g={
 qo(1,{providers={{"n",52289},{"n",52300},{"n",53264},{"n",53265},{"n",53267},{"n",53271}}})}}),
-q(29311,{awp=40200,coords=1980076003460,qgs={11801},qis={69855},sourceQuests={29310},g={
+q(29311,{awp=40200,coords=1980076003460,qg=11801,qi=69855,sourceQuest=29310,g={
 toy(71259,{b=1,lvl=85,q=1})}}),
-q(29198,{awp=40200,coords=1980271006250,qgs={52838},sourceQuests={29197},g={
+q(29198,{awp=40200,coords=1980271006250,qg=52838,sourceQuest=29197,g={
 qo(1,{coords=1980270006260,providers={{"n",52845}}}),
 crit(17813,{achID=5866,id=2})}}),
-q(29214,{awp=40200,coords=3380470009130,cost={{"c",416,150}},maps={198},qgs={52135},sourceQuests={29201},g={
+q(29214,{awp=40200,coords=3380470009130,cost={{"c",416,150}},maps={198},qg=52135,sourceQuest=29201,g={
 crit(17816,{achID=5866,id=5})}}),
-q(29310,{awp=40200,coords=630405005350,maps={198},qgs={11801},sourceQuests={29303},g={
+q(29310,{awp=40200,coords=630405005350,maps={198},qg=11801,sourceQuest=29303,g={
 qo(1,{coords=1980076003460,providers={{"i",69855},{"o",208791}}})}}),
-q(29192,{awp=40200,coords=3380648006680,isDaily=1,qgs={52494},sourceQuests={29205},g={
+q(29192,{awp=40200,coords=3380648006680,isDaily=1,qg=52494,sourceQuest=29205,g={
 qo(1,{providers={{"n",52804}}})}}),
-q(29204,{awp=40200,coords=3380506008730,isBreadcrumb=1,isDaily=1,nextQuests={29205},qgs={52824},sourceQuests={29214},u=2}),
-q(29161,{awp=40200,coords=1980271006200,isDaily=1,qgs={52671},sourceQuests={29198},g={
+q(29204,{awp=40200,coords=3380506008730,isBreadcrumb=1,isDaily=1,nextQuests={29205},qg=52824,sourceQuest=29214,u=2}),
+q(29161,{awp=40200,coords=1980271006200,isDaily=1,qg=52671,sourceQuest=29198,g={
 qo(1,{providers={{"i",69649},{"n",40240}}})}}),
-q(29201,{awp=40200,coords=1980270006270,qgs={52845},sourceQuests={29200},g={
+q(29201,{awp=40200,coords=1980270006270,qg=52845,sourceQuest=29200,g={
 crit(17814,{achID=5866,id=3})}}),
-q(29196,{awp=40200,coords=1980273005520,qgs={52845},sourceQuests={29195}}),
-q(29142,{awp=40200,coords=3380455008580,isDaily=1,qgs={52824},sourceQuests={29201},g={
+q(29196,{awp=40200,coords=1980273005520,qg=52845,sourceQuest=29195}),
+q(29142,{awp=40200,coords=3380455008580,isDaily=1,qg=52824,sourceQuest=29201,g={
 qo(1,{coords=3380478007300,providers={{"n",52122},{"n",52661},{"n",52871},{"n",52872},{"n",54343}}})}}),
-q(29303,{awp=40200,coords=800516004480,maps={63},qgs={11801},sourceQuests={29302},g={
+q(29303,{awp=40200,coords=800516004480,maps={63},qg=11801,sourceQuest=29302,g={
 qo(1,{coords=630405005350,providers={{"i",69855},{"o",208790}}})}}),
-q(29247,{awp=40200,coords=1980275006250,isDaily=1,qgs={52986},sourceQuests={29198},g={
-qo(1,{crs={52289},providers={{"i",69677}}})}}),
-q(29302,{awp=40200,coords=800516004480,qgs={11801},sourceQuests={29298},g={
+q(29247,{awp=40200,coords=1980275006250,isDaily=1,qg=52986,sourceQuest=29198,g={
+qo(1,{cr=52289,providers={{"i",69677}}})}}),
+q(29302,{awp=40200,coords=800516004480,qg=11801,sourceQuest=29298,g={
 qo(1,{providers={{"i",69855}}})}}),
-q(29282,{awp=40200,coords=1980272006260,qgs={52669},sourceQuests={29281}}),
-q(29189,{awp=40200,coords=3380660006400,isDaily=1,qgs={52921},sourceQuests={29205},g={
+q(29282,{awp=40200,coords=1980272006260,qg=52669,sourceQuest=29281}),
+q(29189,{awp=40200,coords=3380660006400,isDaily=1,qg=52921,sourceQuest=29205,g={
 qo(1,{providers={{"n",52751},{"n",52783},{"n",52784},{"n",52989},{"n",52991},{"n",52992}}})}}),
-q(29148,{awp=40200,coords=1980271006250,description="You have to quit your bird vehicle before you can use the Quill of the Bird-Queen to summon Millagazor.",isDaily=1,qgs={52669},sourceQuests={29147},g={
+q(29148,{awp=40200,coords=1980271006250,description="You have to quit your bird vehicle before you can use the Quill of the Bird-Queen to summon Millagazor.",isDaily=1,qg=52669,sourceQuest=29147,g={
 qo(1,{coords=1980132004460,providers={{"i",69212},{"n",52649}}})}}),
-q(29143,{awp=40200,coords=3380485008620,isDaily=1,qgs={52467},sourceQuests={29201},g={
+q(29143,{awp=40200,coords=3380485008620,isDaily=1,qg=52467,sourceQuest=29201,g={
 qo(1,{coords=3380423606945,providers={{"n",53083}}})}}),
 h(-47,{awp=40200,g={
 cu(416)}})}}),
@@ -1713,7 +1713,7 @@ n(50815,{coords={3380336005260,3380368003480}}),
 n(54324,{coords=3380200005080}),
 n(54321,{coords=3380606005960})}),
 h(-58,{
-n(53881,{coords=3380441008635,sourceQuests={29279},g={
+n(53881,{coords=3380441008635,sourceQuest=29279,g={
 p(318,{b=1,itemID=70160,npcID=53661,q=3,spellID=99668}),
 toy(70161,{b=1,q=3}),
 i(70110,{b=1,f=52,lvl=85,q=4}),
@@ -1724,7 +1724,7 @@ i(70143,{b=1,f=53,lvl=85,q=4}),
 r(100585,{b=1,itemID=70176,learnedAt=515,q=3,requireSkill=197}),
 r(100583,{b=1,itemID=70174,learnedAt=510,q=3,requireSkill=165}),
 r(100586,{b=1,itemID=70175,learnedAt=500,q=3,requireSkill=165})}}),
-n(53214,{coords=3380469009000,sourceQuests={29281},g={
+n(53214,{coords=3380469009000,sourceQuest=29281,g={
 s(212552,70117,{b=1,f=7,loc=45,lvl=85,q=4}),
 s(212550,70115,{b=1,f=6,loc=47,lvl=85,q=4}),
 s(212549,70114,{b=1,f=5,loc=45,lvl=85,q=4}),
@@ -1744,7 +1744,7 @@ s(212554,70120,{b=1,f=7,loc=45,lvl=85,q=4}),
 r(100687,{b=1,itemID=71078,learnedAt=525,q=3,requireSkill=202}),
 r(100587,{b=1,itemID=70177,learnedAt=515,q=3,requireSkill=202}),
 s(212553,70118,{b=1,f=4,loc=44,lvl=85,q=4})}}),
-n(53882,{coords=3380444508880,sourceQuests={29283},g={
+n(53882,{coords=3380444508880,sourceQuest=29283,g={
 p(317,{b=1,itemID=70140,npcID=53658,q=3,spellID=99663}),
 toy(70159,{b=1,lvl=85,q=3}),
 s(212556,70122,{b=1,f=5,loc=44,lvl=85,q=4}),
@@ -1929,30 +1929,30 @@ i(78872,{b=1,c={2,5,9},lvl=85,q=4}),
 i(78873,{b=1,c={1,3,7},lvl=85,q=4}),
 i(78871,{b=1,c={4,6,8,11},lvl=85,q=4})}})),(_.OnInitDB.ShouldExcludeFromTooltipForBuffs_1224923)(
 h(-27,{crs={54432,54938,54969},description="The following can drop from specific final bosses in heroic dungeons on Protocol Twilight difficulty or from the new End Time, Hour of Twilight, or Well of Eternity heroic dungeons.",maps={398,399,400,401,402,403,404,405,406},g={
-s(216398,78482,{b=1,c={3,10,11},crs={39705},f=29,lvl=85,maps={283,284},q=4}),
-s(216403,78487,{b=1,c={1,2,6},crs={42333},f=26,lvl=85,maps={324},q=4}),
-s(216402,78486,{b=1,c={5,7,8,9,10,11},crs={44566},f=28,lvl=85,maps={322,323},q=4}),
-s(216396,78480,{b=1,c={3},crs={39378},f=32,lvl=85,maps={297,298,299},q=4}),
-s(216401,78485,{b=1,c={2,5,7,10,11},crs={43875},f=23,lvl=85,maps={325},q=4}),
-s(216400,78484,{b=1,c={5,7,8,9,11},crs={40484},f=20,lvl=85,maps={293},q=4}),
-s(216399,78483,{b=1,c={4},crs={49541},f=20,lvl=85,maps={291,292},q=4}),
-s(216397,78481,{b=1,c={4,7,10},crs={44819},f=21,lvl=85,maps={277},q=4}),
-s(216404,78488,{b=1,c={1,2,6},crs={46964},f=25,lvl=85,maps={310,311,312,313,314,315,316},q=4}),
-i(78382,{b=1,c={2,5,7,10,11},crs={44819},f=51,lvl=85,maps={277},q=4}),
-i(78440,{b=1,c={1,2,6},crs={49541},f=52,lvl=85,maps={291,292},q=4}),
-i(78427,{b=1,c={2,5,7,8,9,10,11},crs={42333},f=52,lvl=85,maps={324},q=4}),
-i(78421,{b=1,c={3,4,7,10,11},crs={46964},f=52,lvl=85,maps={310,311,312,313,314,315,316},q=4}),
-i(77977,{b=1,c={1,2,6},crs={44566},f=53,lvl=85,maps={322,323},q=4}),
-i(77976,{b=1,c={2,5,7,10,11},crs={39378},f=53,lvl=85,maps={297,298,299},q=4}),
-i(77978,{b=1,c={1,2,6,10,11},crs={40484},f=53,lvl=85,maps={293},q=4}),
-i(77975,{b=1,c={5,7,8,9,11},crs={39705},f=53,lvl=85,maps={283,284},q=4}),
-i(77974,{b=1,c={3,4,7,10,11},crs={43875},f=53,lvl=85,maps={325},q=4})}})),
+s(216398,78482,{b=1,c={3,10,11},cr=39705,f=29,lvl=85,maps={283,284},q=4}),
+s(216403,78487,{b=1,c={1,2,6},cr=42333,f=26,lvl=85,maps={324},q=4}),
+s(216402,78486,{b=1,c={5,7,8,9,10,11},cr=44566,f=28,lvl=85,maps={322,323},q=4}),
+s(216396,78480,{b=1,c={3},cr=39378,f=32,lvl=85,maps={297,298,299},q=4}),
+s(216401,78485,{b=1,c={2,5,7,10,11},cr=43875,f=23,lvl=85,maps={325},q=4}),
+s(216400,78484,{b=1,c={5,7,8,9,11},cr=40484,f=20,lvl=85,maps={293},q=4}),
+s(216399,78483,{b=1,c={4},cr=49541,f=20,lvl=85,maps={291,292},q=4}),
+s(216397,78481,{b=1,c={4,7,10},cr=44819,f=21,lvl=85,maps={277},q=4}),
+s(216404,78488,{b=1,c={1,2,6},cr=46964,f=25,lvl=85,maps={310,311,312,313,314,315,316},q=4}),
+i(78382,{b=1,c={2,5,7,10,11},cr=44819,f=51,lvl=85,maps={277},q=4}),
+i(78440,{b=1,c={1,2,6},cr=49541,f=52,lvl=85,maps={291,292},q=4}),
+i(78427,{b=1,c={2,5,7,8,9,10,11},cr=42333,f=52,lvl=85,maps={324},q=4}),
+i(78421,{b=1,c={3,4,7,10,11},cr=46964,f=52,lvl=85,maps={310,311,312,313,314,315,316},q=4}),
+i(77977,{b=1,c={1,2,6},cr=44566,f=53,lvl=85,maps={322,323},q=4}),
+i(77976,{b=1,c={2,5,7,10,11},cr=39378,f=53,lvl=85,maps={297,298,299},q=4}),
+i(77978,{b=1,c={1,2,6,10,11},cr=40484,f=53,lvl=85,maps={293},q=4}),
+i(77975,{b=1,c={5,7,8,9,11},cr=39705,f=53,lvl=85,maps={283,284},q=4}),
+i(77974,{b=1,c={3,4,7,10,11},cr=43875,f=53,lvl=85,maps={325},q=4})}})),
 h(-47,{(_.OnInitDB.ShouldExcludeFromTooltipForBuffs_1224923)(
 cu(3281,{crs={3887,4278,39378,39425,39428,39587,39625,39665,39679,39698,39700,39705,39731,39732,39788,40177,40319,40484,40586,40765,40788,42188,42333,43214,43438,43612,43614,43778,43873,43875,43878,44566,44577,44819,46962,46963,46964,47162,47296,47626,47739,49045,49541,54123,54431,54432,54445,54544,54590,54853,54938,54968,54969,55085},description="Two Obsidian Fragments drop per boss in Protocol Twilight and the final boss of each dungeon will drop an extra three Obsidian Fragments if players have defeated all of the other bosses in the dungeon.",maps={277,283,284,291,292,293,297,298,299,310,311,312,313,314,315,316,322,323,324,325,398,399,400,401,402,403,404,405,406}}))}),
 h(-58,{
 h(-612,_.ResolveQuestData({aqd=
-{coords=840794007160,qgs={241468}},hqd=
-{coords=850472007010,qgs={241467}},g={
+{coords=840794007160,qg=241468},hqd=
+{coords=850472007010,qg=241467},g={
 i(78869,{b=1,c={2,5,9},cost={{"c",3281,55}},lvl=85,q=4}),
 i(78870,{b=1,c={1,3,7},cost={{"c",3281,55}},lvl=85,q=4}),
 i(78868,{b=1,c={4,6,8,11},cost={{"c",3281,55}},lvl=85,q=4}),
@@ -2096,73 +2096,73 @@ i(239110,{b=1,cost={{"c",3281,1}},q=4,g={
 cu(395)}})}}))})}}),
 h(-415,{awp=40100,lvl=85,maps={50,210},phase=4001,g={
 h(-45,{
-q(29151,{coords=2100551004220,qgs={52234},r=2,sourceQuests={29150},g={
+q(29151,{coords=2100551004220,qg=52234,r=2,sourceQuest=29150,g={
 qo(1,{coords=2100549004200,providers={{"o",208419}}})}}),
-q(29238,{coords=2100347002940,qgs={52234},r=1,sourceQuests={29237},g={
+q(29238,{coords=2100347002940,qg=52234,r=1,sourceQuest=29237,g={
 qo(1,{coords=2100549004200,providers={{"o",208419}}})}}),
-q(29153,{coords=2100411007300,maps={337},qgs={2496},r=2,g={
-qo(1,{crs={52148},providers={{"i",69774}}})}}),
-q(29251,{coords=2100411007300,maps={337},qgs={2496},r=1,g={
-qo(1,{crs={52148},providers={{"i",69774}}})}}),
-q(29121,{coords=500760006660,qgs={52371},r=2,sourceQuests={29213},g={
+q(29153,{coords=2100411007300,maps={337},qg=2496,r=2,g={
+qo(1,{cr=52148,providers={{"i",69774}}})}}),
+q(29251,{coords=2100411007300,maps={337},qg=2496,r=1,g={
+qo(1,{cr=52148,providers={{"i",69774}}})}}),
+q(29121,{coords=500760006660,qg=52371,r=2,sourceQuest=29213,g={
 qo(1,{coords=500760006660,providers={{"i",68937},{"o",208376}}})}}),
-q(29232,{coords=500760006660,qgs={52371},r=1,sourceQuests={29231},g={
+q(29232,{coords=500760006660,qg=52371,r=1,sourceQuest=29231,g={
 qo(1,{coords=500760006660,providers={{"i",68937},{"o",208376}}})}}),
-q(29100,{coords=840259002920,qgs={52654},r=2,sourceQuests={29156}}),
-q(29219,{coords=850326006860,qgs={53081},r=1,sourceQuests={29157}}),
-q(29235,{coords=500383005020,qgs={52996},r=1,sourceQuests={29233}}),
-q(29131,{coords=500477001200,qgs={52410},r=2,sourceQuests={29124}}),
-q(29116,{coords=500641002010,description="Automatically granted after turning in |cFFFFD700The Hunter's Revenge|r.",providers={{"o",208365}},r=2,sourceQuests={29115},g={
+q(29100,{coords=840259002920,qg=52654,r=2,sourceQuest=29156}),
+q(29219,{coords=850326006860,qg=53081,r=1,sourceQuest=29157}),
+q(29235,{coords=500383005020,qg=52996,r=1,sourceQuest=29233}),
+q(29131,{coords=500477001200,qg=52410,r=2,sourceQuest=29124}),
+q(29116,{coords=500641002010,description="Automatically granted after turning in |cFFFFD700The Hunter's Revenge|r.",providers={{"o",208365}},r=2,sourceQuest=29115,g={
 qo(1,{coords=500770006800,providers={{"n",52372}}})}}),
-q(29228,{coords=500641002010,description="Automatically granted after turning in |cFFFFD700The Hunter's Revenge|r.",providers={{"o",208365}},r=1,sourceQuests={29227},g={
+q(29228,{coords=500641002010,description="Automatically granted after turning in |cFFFFD700The Hunter's Revenge|r.",providers={{"o",208365}},r=1,sourceQuest=29227,g={
 qo(1,{coords=500770006800,providers={{"n",52372}}})}}),
-q(29118,{coords=500646002200,description="This version is available if you abandon the quest that was granted automatically.",providers={{"o",208365}},r=2,sourceQuests={29115},g={
+q(29118,{coords=500646002200,description="This version is available if you abandon the quest that was granted automatically.",providers={{"o",208365}},r=2,sourceQuest=29115,g={
 qo(1,{coords=500770006800,providers={{"n",52372}}})}}),
-q(29229,{coords=500646002200,description="This version is available if you abandon the quest that was granted automatically.",providers={{"o",208365}},r=1,sourceQuests={29227},g={
+q(29229,{coords=500646002200,description="This version is available if you abandon the quest that was granted automatically.",providers={{"o",208365}},r=1,sourceQuest=29227,g={
 qo(1,{coords=500770006800,providers={{"n",52372}}})}}),
-q(29213,{coords=500771006910,qgs={52234},r=2,sourceQuests={29120}}),
-q(29231,{coords=500771006890,qgs={52234},r=1,sourceQuests={29230}}),
-q(29152,{coords=2100553004190,qgs={52646},r=2,sourceQuests={29151}}),
-q(29250,{coords=2100335003030,qgs={53078},r=1,sourceQuests={29238}}),
-q(29120,{coords=500779006810,qgs={52234},r=2,sourceQuests={29116,29118},g={
+q(29213,{coords=500771006910,qg=52234,r=2,sourceQuest=29120}),
+q(29231,{coords=500771006890,qg=52234,r=1,sourceQuest=29230}),
+q(29152,{coords=2100553004190,qg=52646,r=2,sourceQuest=29151}),
+q(29250,{coords=2100335003030,qg=53078,r=1,sourceQuest=29238}),
+q(29120,{coords=500779006810,qg=52234,r=2,sourceQuests={29116,29118},g={
 qo(1,{coords=500771606904,providers={{"n",52372}}})}}),
-q(29230,{coords=500777006830,qgs={52234},r=1,sourceQuests={29228,29229},g={
+q(29230,{coords=500777006830,qg=52234,r=1,sourceQuests={29228,29229},g={
 qo(1,{coords=500771606904,providers={{"n",52372}}})}}),
-q(29105,{coords=500525006650,qgs={52281},r=2,sourceQuests={29104}}),
-q(29223,{coords=500633003990,qgs={52980},r=1,sourceQuests={29222}}),
-q(29103,{coords=500528006720,qgs={52281},r=2,sourceQuests={29102},g={
+q(29105,{coords=500525006650,qg=52281,r=2,sourceQuest=29104}),
+q(29223,{coords=500633003990,qg=52980,r=1,sourceQuest=29222}),
+q(29103,{coords=500528006720,qg=52281,r=2,sourceQuest=29102,g={
 qo(1,{providers={{"n",52224}}}),
 qo(2,{providers={{"n",52225},{"n",52279},{"n",52280},{"n",53555},{"n",53556},{"n",53557}}})}}),
-q(29221,{coords=500633003990,qgs={52980},r=1,sourceQuests={29220},g={
+q(29221,{coords=500633003990,qg=52980,r=1,sourceQuest=29220,g={
 qo(1,{providers={{"n",52224}}}),
 qo(2,{providers={{"n",52978},{"n",53440},{"n",53441},{"n",53442},{"n",53443},{"n",53444},{"n",53445}}})}}),
-q(29267,{coords=500761006670,pb=1,qgs={52374},r=2,sourceQuests={29121},g={
+q(29267,{coords=500761006670,pb=1,qg=52374,r=2,sourceQuest=29121,g={
 p(301,{b=1,itemID=68833,npcID=52226,pb=1,q=1,spellID=96571,g={
 crit(23588,{achID=8397,awp=50400,id=15,pb=1})}})}}),
-q(29268,{coords=500761006670,pb=1,qgs={52374},r=1,sourceQuests={29232},g={
+q(29268,{coords=500761006670,pb=1,qg=52374,r=1,sourceQuest=29232,g={
 p(301,{b=1,itemID=68833,npcID=52226,pb=1,q=1,spellID=96571,g={
 crit(23588,{achID=8397,awp=50400,id=15,pb=1})}})}}),
-q(29104,{qgs={52234},r=2,sourceQuests={29103}}),
-q(29222,{qgs={52234},r=1,sourceQuests={29221}}),
-q(29115,{coords=500503002170,qgs={52346},r=2,sourceQuests={29114},g={
+q(29104,{qg=52234,r=2,sourceQuest=29103}),
+q(29222,{qg=52234,r=1,sourceQuest=29221}),
+q(29115,{coords=500503002170,qg=52346,r=2,sourceQuest=29114,g={
 qo(1,{coords=500645002110,providers={{"n",52349}}})}}),
-q(29227,{coords=500503002170,qgs={52294,52346},r=1,sourceQuests={29226},g={
+q(29227,{coords=500503002170,qgs={52294,52346},r=1,sourceQuest=29226,g={
 qo(1,{coords=500645002110,providers={{"n",52349}}})}}),
 q(29156,{coords={840261003830,840430007190,840431007370,840625003000,840631007140,870265007020,870624003050,890296004840,890396001160,890450005050},isBreadcrumb=1,nextQuests={29100},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321}},r=2,rwp=70003}),
 q(29157,{coords={850234009420,850456000590,850498007640,850583004570,850590004440,850667004950,880426005740,9980440003540,9980618007560,9980665004980},isBreadcrumb=1,nextQuests={29219},providers={{"o",206109},{"o",206116},{"o",207323},{"o",207324}},r=1,rwp=70003}),
-q(29158,{coords=840259602932,isBreadcrumb=1,qgs={52654},r=2,rwp=70003}),
+q(29158,{coords=840259602932,isBreadcrumb=1,qg=52654,r=2,rwp=70003}),
 q(29220,{coords=850326006820,qgs={52234,53081},r=1}),
-q(29102,{coords=840259002920,qgs={52654},r=2,sourceQuests={29100}}),
-q(29236,{coords=500390005120,qgs={53008},r=1,sourceQuests={29235}}),
-q(29133,{coords=500478001180,qgs={52753},r=2,sourceQuests={29131}}),
-q(29114,{coords=500441002290,qgs={52294},r=2,sourceQuests={29105}}),
-q(29226,{coords=500441002290,qgs={52294},r=1,sourceQuests={29223}}),
-q(29150,{coords=2100551004220,qgs={52234},r=2,sourceQuests={29133},g={
+q(29102,{coords=840259002920,qg=52654,r=2,sourceQuest=29100}),
+q(29236,{coords=500390005120,qg=53008,r=1,sourceQuest=29235}),
+q(29133,{coords=500478001180,qg=52753,r=2,sourceQuest=29131}),
+q(29114,{coords=500441002290,qg=52294,r=2,sourceQuest=29105}),
+q(29226,{coords=500441002290,qg=52294,r=1,sourceQuest=29223}),
+q(29150,{coords=2100551004220,qg=52234,r=2,sourceQuest=29133,g={
 qo(1,{providers={{"n",52604}}})}}),
-q(29237,{coords=2100347002940,qgs={52234},r=1,sourceQuests={29236},g={
+q(29237,{coords=2100347002940,qg=52234,r=1,sourceQuest=29236,g={
 qo(1,{providers={{"n",53011}}})}}),
-q(29233,{qgs={52234},r=1,sourceQuests={29232}}),
-q(29124,{coords=500760006660,qgs={52234},r=2,sourceQuests={29121}})})}}),
+q(29233,{qg=52234,r=1,sourceQuest=29232}),
+q(29124,{coords=500760006660,qg=52234,r=2,sourceQuest=29121})})}}),
 m(245,{description="Tol Barad Peninsula is the northernmost region of the island of Tol Barad and is a major daily quest hub in World of Warcraft: Cataclysm.",icon=409548,petBattleLvl=23,g={
 h(-12,{
 ach(5375,{minReputation={1177,42000},r=2}),
@@ -2180,175 +2180,175 @@ cs(28271,{c={8},itemID=22739,lvl=60,providers={{"o",202780},{"o",207724}},q=3})}
 prof(186,{
 p(293,{itemID=67282,npcID=50722,q=3,spellID=93838})})}),
 h(-45,{awp=40001,g={
-q(27948,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qgs={48255},r=2,g={
-qo(1,{crs={46507},providers={{"i",62803}}}),
+q(27948,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qg=48255,r=2,g={
+qo(1,{cr=46507,providers={{"i",62803}}}),
 cu(391),
 crit(16698,{achID=5718,id=17,r=2})}}),
-q(28684,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qgs={48360},r=1,g={
-qo(1,{crs={46507},providers={{"i",62803}}}),
+q(28684,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qg=48360,r=1,g={
+qo(1,{cr=46507,providers={{"i",62803}}}),
 cu(391),
 crit(16732,{achID=5719,id=17,r=1})}}),
-q(28275,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qgs={48254},r=2,g={
+q(28275,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qg=48254,r=2,g={
 qo(1,{providers={{"n",48286}}}),
 cu(391),
 crit(16703,{achID=5718,id=22,r=2})}}),
-q(28696,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qgs={48361},r=1,g={
+q(28696,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qg=48361,r=1,g={
 qo(1,{providers={{"n",48286}}}),
 cu(391),
 crit(16737,{achID=5719,id=22,r=1})}}),
-q(27972,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qgs={48255},r=2,g={
+q(27972,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qg=48255,r=2,g={
 qo(1,{providers={{"i",62810},{"o",206580}}}),
 cu(391),
 crit(16684,{achID=5718,id=4,r=2})}}),
-q(28680,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qgs={48360},r=1,g={
+q(28680,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qg=48360,r=1,g={
 qo(1,{providers={{"i",62810},{"o",206580}}}),
 cu(391),
 crit(16718,{achID=5719,id=4,r=1})}}),
-q(27987,{coords=2450729506095,isDaily=1,maxReputation={1177,42000},qgs={48254},r=2,g={
+q(27987,{coords=2450729506095,isDaily=1,maxReputation={1177,42000},qg=48254,r=2,g={
 qo(1,{providers={{"i",62818},{"o",206586}}}),
 cu(391),
 crit(16693,{achID=5718,awp=40003,id=12,r=2})}}),
-q(28698,{coords=2450558007845,isDaily=1,maxReputation={1178,42000},qgs={48361},r=1,g={
+q(28698,{coords=2450558007845,isDaily=1,maxReputation={1178,42000},qg=48361,r=1,g={
 qo(1,{providers={{"i",62818},{"o",206586}}}),
 cu(391),
 crit(16727,{achID=5719,awp=40003,id=12,r=1})}}),
-q(27970,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qgs={48255},r=2,g={
+q(27970,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qg=48255,r=2,g={
 qo(1,{providers={{"n",47287}}}),
 cu(391),
 crit(16682,{achID=5718,id=2,r=2})}}),
-q(28678,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qgs={48360},r=1,g={
+q(28678,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qg=48360,r=1,g={
 qo(1,{providers={{"n",47287}}}),
 cu(391),
 crit(16716,{achID=5719,id=2,r=1})}}),
-q(28059,{coords=2450734005920,isDaily=1,maxReputation={1177,42000},qgs={47240},r=2,g={
+q(28059,{coords=2450734005920,isDaily=1,maxReputation={1177,42000},qg=47240,r=2,g={
 qo(1,{providers={{"n",47447}}}),
 cu(391),
 crit(16686,{achID=5718,awp=40003,id=6,r=2})}}),
-q(28682,{awp=40003,coords=2450535508060,isDaily=1,maxReputation={1178,42000},qgs={48358},r=1,g={
+q(28682,{awp=40003,coords=2450535508060,isDaily=1,maxReputation={1178,42000},qg=48358,r=1,g={
 qo(1,{providers={{"n",47447}}}),
 cu(391),
 crit(16720,{achID=5719,id=6,r=1})}}),
-q(28046,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qgs={48250},r=2,g={
+q(28046,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qg=48250,r=2,g={
 qo(1,{providers={{"n",46823}}}),
 cu(391),
 crit(16700,{achID=5718,id=19,r=2})}}),
-q(28693,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qgs={48363},r=1,g={
+q(28693,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qg=48363,r=1,g={
 qo(1,{providers={{"n",46825}}}),
 cu(391),
 crit(16734,{achID=5719,id=19,r=1})}}),
-q(27967,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qgs={48250},r=2,g={
+q(27967,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qg=48250,r=2,g={
 qo(1,{providers={{"n",46571}}}),
 cu(391),
 crit(16691,{achID=5718,id=10,r=2})}}),
-q(28691,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qgs={48363},r=1,g={
+q(28691,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qg=48363,r=1,g={
 qo(1,{providers={{"n",46571}}}),
 cu(391),
 crit(16725,{achID=5719,id=10,r=1})}}),
-q(27978,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qgs={48254},r=2,g={
+q(27978,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qg=48254,r=2,g={
 qo(1,{providers={{"n",47181},{"n",47182},{"n",47183}}}),
 cu(391),
 crit(16692,{achID=5718,id=11,r=2})}}),
-q(28697,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qgs={48361},r=1,g={
+q(28697,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qg=48361,r=1,g={
 qo(1,{providers={{"n",47181},{"n",47182},{"n",47183}}}),
 cu(391),
 crit(16726,{achID=5719,id=11,r=1})}}),
-q(28063,{awp=40003,coords=2450734005920,isDaily=1,maxReputation={1177,42000},qgs={47240},r=2,g={
-qo(1,{crs={47130},providers={{"i",62921},{"o",206664}}}),
+q(28063,{awp=40003,coords=2450734005920,isDaily=1,maxReputation={1177,42000},qg=47240,r=2,g={
+qo(1,{cr=47130,providers={{"i",62921},{"o",206664}}}),
 cu(391),
 crit(16687,{achID=5718,id=7,r=2})}}),
-q(28685,{coords=2450535508060,isDaily=1,maxReputation={1178,42000},qgs={48358},r=1,g={
-qo(1,{crs={47130},providers={{"i",62921},{"o",206664}}}),
+q(28685,{coords=2450535508060,isDaily=1,maxReputation={1178,42000},qg=48358,r=1,g={
+qo(1,{cr=47130,providers={{"i",62921},{"o",206664}}}),
 cu(391),
 crit(16721,{achID=5719,awp=40003,id=7,r=1})}}),
-q(27992,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qgs={48250},r=2,g={
+q(27992,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qg=48250,r=2,g={
 qo(1,{providers={{"i",62829},{"i",62830},{"o",206644},{"o",206651},{"o",206652}}}),
 cu(391),
 crit(16699,{achID=5718,id=18,r=2})}}),
-q(28692,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qgs={48363},r=1,g={
+q(28692,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qg=48363,r=1,g={
 qo(1,{providers={{"i",62829},{"i",62830},{"o",206644},{"o",206651},{"o",206652}}}),
 cu(391),
 crit(16733,{achID=5719,id=18,r=1})}}),
-q(28130,{coords=2450734005920,isDaily=1,maxReputation={1177,42000},qgs={47240},r=2,g={
+q(28130,{coords=2450734005920,isDaily=1,maxReputation={1177,42000},qg=47240,r=2,g={
 qo(1,{providers={{"n",47627},{"n",47642},{"n",47657},{"n",47659}}}),
 cu(391),
 crit(16695,{achID=5718,awp=40003,id=14,r=2})}}),
-q(28686,{coords=2450535508060,isDaily=1,maxReputation={1178,42000},qgs={48358},r=1,g={
+q(28686,{coords=2450535508060,isDaily=1,maxReputation={1178,42000},qg=48358,r=1,g={
 qo(1,{providers={{"n",47627},{"n",47642},{"n",47657},{"n",47659}}}),
 cu(391),
 crit(16729,{achID=5719,awp=40003,id=14,r=1})}}),
-q(27971,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qgs={48255},r=2,g={
+q(27971,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qg=48255,r=2,g={
 qo(1,{providers={{"n",46605}}}),
 cu(391),
 crit(16683,{achID=5718,id=3,r=2})}}),
-q(28679,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qgs={48360},r=1,g={
+q(28679,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qg=48360,r=1,g={
 qo(1,{providers={{"n",46605}}}),
 cu(391),
 crit(16717,{achID=5719,id=3,r=1})}}),
-q(27966,{coords=2450748005960,isDaily=1,maxReputation={1177,42000},qgs={48250},r=2,g={
+q(27966,{coords=2450748005960,isDaily=1,maxReputation={1177,42000},qg=48250,r=2,g={
 qo(1,{crs={46569,46582,46586,46597},providers={{"i",62808}}}),
 cu(391),
 crit(16690,{achID=5718,awp=40003,id=9,r=2})}}),
-q(28690,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qgs={48363},r=1,g={
+q(28690,{awp=40003,coords=2450549007930,isDaily=1,maxReputation={1178,42000},qg=48363,r=1,g={
 qo(1,{crs={46569,46582,46586,46597},providers={{"i",62808}}}),
 cu(391),
 crit(16724,{achID=5719,id=9,r=1})}}),
-q(28050,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qgs={48255},r=2,g={
+q(28050,{awp=40003,coords=2450737505760,isDaily=1,maxReputation={1177,42000},qg=48255,r=2,g={
 qo(1,{providers={{"n",46608}}}),
 cu(391),
 crit(16685,{achID=5718,id=5,r=2})}}),
-q(28681,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qgs={48360},r=1,g={
+q(28681,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qg=48360,r=1,g={
 qo(1,{providers={{"n",46608}}}),
 cu(391),
 crit(16719,{achID=5719,id=5,r=1})}}),
-q(27991,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qgs={48254},r=2,g={
+q(27991,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qg=48254,r=2,g={
 qo(1,{providers={{"n",47304}}}),
 cu(391),
 crit(16694,{achID=5718,id=13,r=2})}}),
-q(28700,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qgs={48361},r=1,g={
+q(28700,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qg=48361,r=1,g={
 qo(1,{providers={{"n",47304}}}),
 cu(391),
 crit(16728,{achID=5719,id=13,r=1})}}),
-q(28137,{awp=40003,coords=2450734005920,isDaily=1,maxReputation={1177,42000},qgs={47240},r=2,g={
-qo(1,{crs={47642},providers={{"i",63047},{"o",206754}}}),
+q(28137,{awp=40003,coords=2450734005920,isDaily=1,maxReputation={1177,42000},qg=47240,r=2,g={
+qo(1,{cr=47642,providers={{"i",63047},{"o",206754}}}),
 cu(391),
 crit(16696,{achID=5718,id=15,r=2})}}),
-q(28687,{awp=40003,coords=2450535508060,isDaily=1,maxReputation={1178,42000},qgs={48358},r=1,g={
-qo(1,{crs={47642},providers={{"i",63047},{"o",206754}}}),
+q(28687,{awp=40003,coords=2450535508060,isDaily=1,maxReputation={1178,42000},qg=48358,r=1,g={
+qo(1,{cr=47642,providers={{"i",63047},{"o",206754}}}),
 cu(391),
 crit(16730,{achID=5719,id=15,r=1})}}),
-q(27949,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qgs={48250},r=2,g={
+q(27949,{awp=40003,coords=2450748005960,isDaily=1,maxReputation={1177,42000},qg=48250,r=2,g={
 qo(1,{providers={{"o",206570}}}),
 cu(391),
 crit(16689,{achID=5718,id=8,r=2})}}),
-q(28689,{coords=2450549007930,isDaily=1,maxReputation={1178,42000},qgs={48363},r=1,g={
+q(28689,{coords=2450549007930,isDaily=1,maxReputation={1178,42000},qg=48363,r=1,g={
 qo(1,{providers={{"o",206570}}}),
 cu(391),
 crit(16723,{achID=5719,awp=40003,id=8,r=1})}}),
-q(27944,{coords=2450737505760,isDaily=1,maxReputation={1177,42000},qgs={48255},r=2,g={
+q(27944,{coords=2450737505760,isDaily=1,maxReputation={1177,42000},qg=48255,r=2,g={
 qo(1,{providers={{"n",46508}}}),
 cu(391),
 crit(16697,{achID=5718,awp=40003,id=16,r=2})}}),
-q(28683,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qgs={48360},r=1,g={
+q(28683,{awp=40003,coords=2450552008130,isDaily=1,maxReputation={1178,42000},qg=48360,r=1,g={
 qo(1,{providers={{"n",46508}}}),
 cu(391),
 crit(16731,{achID=5719,id=16,r=1})}}),
-q(27975,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qgs={48254},r=2,g={
+q(27975,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qg=48254,r=2,g={
 qo(1,{providers={{"n",46648}}}),
 cu(391),
 crit(16702,{achID=5718,id=21,r=2})}}),
-q(28695,{coords=2450558007845,isDaily=1,maxReputation={1178,42000},qgs={48361},r=1,g={
+q(28695,{coords=2450558007845,isDaily=1,maxReputation={1178,42000},qg=48361,r=1,g={
 qo(1,{providers={{"n",46648}}}),
 cu(391),
 crit(16736,{achID=5719,awp=40003,id=21,r=1})}}),
-q(28065,{awp=40003,coords=2450734005920,isDaily=1,maxReputation={1177,42000},qgs={47240},r=2,g={
+q(28065,{awp=40003,coords=2450734005920,isDaily=1,maxReputation={1177,42000},qg=47240,r=2,g={
 cu(391)}}),
-q(28721,{awp=40003,coords=2450535508060,isDaily=1,maxReputation={1178,42000},qgs={48358},r=1,g={
+q(28721,{awp=40003,coords=2450535508060,isDaily=1,maxReputation={1178,42000},qg=48358,r=1,g={
 cu(391)}}),
-q(27973,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qgs={48254},r=2,g={
+q(27973,{awp=40003,coords=2450729506095,isDaily=1,maxReputation={1177,42000},qg=48254,r=2,g={
 qo(1,{crs={46630,46641,46643,48285},providers={{"i",62811},{"o",206583}}}),
 cu(391),
 crit(16701,{achID=5718,id=20,r=2})}}),
-q(28694,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qgs={48361},r=1,g={
+q(28694,{awp=40003,coords=2450558007845,isDaily=1,maxReputation={1178,42000},qg=48361,r=1,g={
 qo(1,{crs={46630,46641,46643,48285},providers={{"i",62811},{"o",206583}}}),
 cu(391),
 crit(16735,{achID=5719,id=20,r=1})}})}}),
@@ -2412,7 +2412,7 @@ i(62471,{b=1,cost={{"c",391,125}},f=53,lvl=85,minReputation={1177,42000},q=4}),
 i(62470,{b=1,cost={{"c",391,125}},f=53,lvl=85,minReputation={1177,42000},q=4}),
 i(62468,{b=1,cost={{"c",391,125}},f=53,lvl=85,minReputation={1177,42000},q=4})}})}),
 h(-63,{
-p(278,{b=1,crs={47676},itemID=64403,npcID=48641,q=3,spellID=90637})})}})}}),
+p(278,{b=1,cr=47676,itemID=64403,npcID=48641,q=3,spellID=90637})})}})}}),
 x(5,{awp=50004,phase=50,g={
 h(-416,{awp=50300,description="During 5.3 a big battle occurred in Barrens.",maps={1,10,390},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,rwp=50400,u=2,g={
 h(-12,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,u=2,g={
@@ -2422,40 +2422,40 @@ ach(8306,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 el
 title(230,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,r=2,u=2})}})}}),
 h(-45,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,u=2,g={
 q(32892,{isBreadcrumb=1,nextQuests={32806},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,u=2}),
-q(32808,{coords=3900832002960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={61962},r=2,sourceQuests={32807},u=2}),
-q(32809,{coords=10544000980,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71027},r=2,sourceQuests={32808},u=2,g={
+q(32808,{coords=3900832002960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=61962,r=2,sourceQuest=32807,u=2}),
+q(32809,{coords=10544000980,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71027,r=2,sourceQuest=32808,u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",98002}},u=2}),
 qo(2,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",98003}},u=2}),
 qo(3,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",98004}},u=2}),
 qo(4,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",71362}},u=2})}}),
-q(32810,{coords=10544000980,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71027},r=2,sourceQuests={32809},u=2,g={
+q(32810,{coords=10544000980,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71027,r=2,sourceQuest=32809,u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",71320}},u=2})}}),
-q(32871,{coords=10518003920,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71320},r=2,sourceQuests={32810},u=2}),
-q(32811,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={70978},r=2,sourceQuests={32871},u=2,g={
+q(32871,{coords=10518003920,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71320,r=2,sourceQuest=32810,u=2}),
+q(32811,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=70978,r=2,sourceQuest=32871,u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97530}},u=2}),
 qo(2,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97543}},u=2}),
 qo(3,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97544}},u=2}),
 qo(4,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97545}},u=2}),
 crit(23534,{achID=8306,id=2,r=2,u=2})}}),
-q(32895,{coords=3900858005960,isBreadcrumb=1,isWeekly=1,nextQuests={32872},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71336},r=2,sourceQuests={32811},u=2}),
-q(32872,{coords=10498004000,isWeekly=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71333},r=2,sourceQuests={32811,32895},u=2,g={
+q(32895,{coords=3900858005960,isBreadcrumb=1,isWeekly=1,nextQuests={32872},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71336,r=2,sourceQuest=32811,u=2}),
+q(32872,{coords=10498004000,isWeekly=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71333,r=2,sourceQuests={32811,32895},u=2,g={
 i(97849,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
 crit(23337,{achID=8306,id=4,r=2,u=2})}}),
-q(32812,{coords=3900832002960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={61962},r=1,sourceQuests={32807},u=2}),
-q(32867,{coords=10498004000,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71333},r=1,sourceQuests={32812},u=2,g={
+q(32812,{coords=3900832002960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=61962,r=1,sourceQuest=32807,u=2}),
+q(32867,{coords=10498004000,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71333,r=1,sourceQuest=32812,u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",71310}},u=2})}}),
-q(32819,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={70978},r=1,sourceQuests={32867},u=2,g={
+q(32819,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=70978,r=1,sourceQuest=32867,u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97530}},u=2}),
 qo(2,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97544}},u=2}),
 qo(3,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97545}},u=2}),
 qo(4,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",97543}},u=2})}}),
-q(32813,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={70978},r=1,sourceQuests={32819},u=2,g={
+q(32813,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=70978,r=1,sourceQuest=32819,u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",71043}},u=2})}}),
-q(32814,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={70978},r=1,sourceQuests={32813},u=2,g={
+q(32814,{coords=10497004010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=70978,r=1,sourceQuest=32813,u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,providers={{"o",219391}},u=2}),
 crit(23537,{achID=8307,id=2,r=1,u=2})}}),
-q(32896,{coords=3900622002380,isBreadcrumb=1,isWeekly=1,nextQuests={32862},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71483},r=1,sourceQuests={32814},u=2}),
-q(32862,{coords=10498004000,isWeekly=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qgs={71333},r=1,sourceQuests={32814,32896},u=2,g={
+q(32896,{coords=3900622002380,isBreadcrumb=1,isWeekly=1,nextQuests={32862},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71483,r=1,sourceQuest=32814,u=2}),
+q(32862,{coords=10498004000,isWeekly=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,qg=71333,r=1,sourceQuests={32814,32896},u=2,g={
 i(97849,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
 crit(23338,{achID=8307,id=4,r=1,u=2})}})}}),
 h(-47,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will be removed when the Siege of Orgrimmar phase begins."	end	end,u=2,g={
@@ -2645,58 +2645,58 @@ i(95888,{b=1,c={2,5,9},lvl=90,phase=5201,q=4}),
 i(95889,{b=1,c={1,3,7,10},lvl=90,phase=5201,q=4}),
 i(95887,{b=1,c={4,6,8,11},lvl=90,phase=5201,q=4})}})),
 h(-45,{
-q(91702,{isDaily=1,qgs={64028},r=2,g={
+q(91702,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91706,{isDaily=1,qgs={64028},r=2,g={
+q(91706,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91704,{isDaily=1,qgs={64028},r=2,g={
+q(91704,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91710,{isDaily=1,qgs={64028},r=2,g={
+q(91710,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91718,{isDaily=1,qgs={64028},r=2,g={
+q(91718,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91714,{isDaily=1,qgs={64028},r=2,g={
+q(91714,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91708,{isDaily=1,qgs={64028},r=2,g={
+q(91708,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91712,{isDaily=1,qgs={64028},r=2,g={
+q(91712,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91716,{isDaily=1,qgs={64028},r=2,g={
+q(91716,{isDaily=1,qg=64028,r=2,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91701,{isDaily=1,qgs={63994},r=1,g={
+q(91701,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91705,{isDaily=1,qgs={63994},r=1,g={
+q(91705,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91703,{isDaily=1,qgs={63994},r=1,g={
+q(91703,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91709,{isDaily=1,qgs={63994},r=1,g={
+q(91709,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91717,{isDaily=1,qgs={63994},r=1,g={
+q(91717,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91713,{isDaily=1,qgs={63994},r=1,g={
+q(91713,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91707,{isDaily=1,qgs={63994},r=1,g={
+q(91707,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91711,{isDaily=1,qgs={63994},r=1,g={
+q(91711,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}}),
-q(91715,{isDaily=1,qgs={63994},r=1,g={
+q(91715,{isDaily=1,qg=63994,r=1,g={
 cu(3414,{phase=5201}),
 cu(3350)}})}),
 h(-47,{(_.OnInitDB.ShouldExcludeFromTooltipForBuffs_1272162)(
@@ -4026,371 +4026,371 @@ i(92784,{b=1,f=53,lvl=90,q=4}),
 crit(22457,{achID=7932,coords=4180128006470,id=2,providers={{"n",68320}},r=2})}})}),
 h(-45,{
 h(-210,{
-q(32172,{coords=4180883001400,crs={67557},isDaily=1,qgs={67558},r=2,sourceQuests={32186}}),
-q(32143,{coords=4180160007880,isDaily=1,qgs={67976},r=2,sourceQuests={32109}}),
-q(32247,{coords=4180899002450,qgs={68392,68399},r=2,sourceQuests={32246},g={
+q(32172,{coords=4180883001400,cr=67557,isDaily=1,qg=67558,r=2,sourceQuest=32186}),
+q(32143,{coords=4180160007880,isDaily=1,qg=67976,r=2,sourceQuest=32109}),
+q(32247,{coords=4180899002450,qgs={68392,68399},r=2,sourceQuest=32246,g={
 qo(1,{coords={4180796002500,4180802001760},providers={{"n",68332},{"n",68333},{"n",68334}},r=2}),
 qo(2,{coords=4180796002500,providers={{"n",68331}},r=2}),
 qo(3,{coords=4180804001760,providers={{"n",68312}},r=2})}}),
-q(32377,{coords=3790651006080,qgs={68375},r=2,sourceQuests={32370},g={
+q(32377,{coords=3790651006080,qg=68375,r=2,sourceQuest=32370,g={
 qo(1,{providers={{"i",92766}},r=2}),
-qo(2,{coords=3790614005740,crs={68367},providers={{"i",92763}},r=2}),
-qo(3,{coords=3790614005740,crs={68369},providers={{"i",92764}},r=2}),
-qo(4,{coords=3790618005780,crs={68368},providers={{"i",92765}},r=2})}}),
-q(32248,{coords=4180895003260,lvl=90,maps={487},qgs={67940},r=2,sourceQuests={32109}}),
-q(32170,{coords=4180888001360,crs={67555},isDaily=1,qgs={67558},r=2,sourceQuests={32184}}),
-q(32452,{coords=4180947002830,isDaily=1,qgs={68908},r=2,sourceQuests={32109}}),
-q(32315,{coords=4180945002840,minReputation={1376,19750},qgs={67940},r=2,sourceQuests={32194,32243},g={
+qo(2,{coords=3790614005740,cr=68367,providers={{"i",92763}},r=2}),
+qo(3,{coords=3790614005740,cr=68369,providers={{"i",92764}},r=2}),
+qo(4,{coords=3790618005780,cr=68368,providers={{"i",92765}},r=2})}}),
+q(32248,{coords=4180895003260,lvl=90,maps={487},qg=67940,r=2,sourceQuest=32109}),
+q(32170,{coords=4180888001360,cr=67555,isDaily=1,qg=67558,r=2,sourceQuest=32184}),
+q(32452,{coords=4180947002830,isDaily=1,qg=68908,r=2,sourceQuest=32109}),
+q(32315,{coords=4180945002840,minReputation={1376,19750},qg=67940,r=2,sourceQuests={32194,32243},g={
 qo(1,{providers={{"n",68744}},r=2})}}),
-q(32148,{coords=4180896003310,isDaily=1,qgs={67631},r=2,sourceQuests={32109},g={
+q(32148,{coords=4180896003310,isDaily=1,qg=67631,r=2,sourceQuest=32109,g={
 qo(1,{coords={4180774002220,4180798002720},providers={{"n",67602},{"n",67826}},r=2})}}),
-q(32194,{coords=3790599007540,qgs={67734},r=2,sourceQuests={32193},g={
+q(32194,{coords=3790599007540,qg=67734,r=2,sourceQuest=32193,g={
 qo(1,{crs={67804,67805,67806},providers={{"i",93189}},r=2}),
 crit(22428,{achID=7928,id=5,r=2})}}),
-q(32166,{coords=4180944002930,isDaily=1,qss={91856},r=2,g={
-qo(1,{coords=4180516008900,crs={60358},providers={{"i",91817}},r=2})}}),
-q(32164,{coords=4180944002930,isDaily=1,qss={91854},r=2,g={
-qo(1,{coords=4180320007640,crs={60616},providers={{"i",91814}},r=2}),
-qo(2,{coords=4180656004740,crs={59763},providers={{"i",91815}},r=2})}}),
-q(32165,{coords=4180944002930,isDaily=1,qss={91855},r=2,g={
+q(32166,{coords=4180944002930,isDaily=1,qs=91856,r=2,g={
+qo(1,{coords=4180516008900,cr=60358,providers={{"i",91817}},r=2})}}),
+q(32164,{coords=4180944002930,isDaily=1,qs=91854,r=2,g={
+qo(1,{coords=4180320007640,cr=60616,providers={{"i",91814}},r=2}),
+qo(2,{coords=4180656004740,cr=59763,providers={{"i",91815}},r=2})}}),
+q(32165,{coords=4180944002930,isDaily=1,qs=91855,r=2,g={
 qo(1,{crs={66549,66587,66595},providers={{"i",91816}},r=2})}}),
-q(32186,{coords=4180587003870,isDaily=1,qgs={67508},qis={91836},r=2,sourceQuests={32166}}),
-q(32184,{coords=4180403006000,isDaily=1,qgs={67503},qis={91834},r=2,sourceQuests={32164}}),
-q(32185,{coords=4180129003770,isDaily=1,qgs={67498},qis={91835},r=2,sourceQuests={32165}}),
-q(32401,{coords=3790563003420,qgs={68939},r=2,sourceQuests={32400},g={
+q(32186,{coords=4180587003870,isDaily=1,qg=67508,qi=91836,r=2,sourceQuest=32166}),
+q(32184,{coords=4180403006000,isDaily=1,qg=67503,qi=91834,r=2,sourceQuest=32164}),
+q(32185,{coords=4180129003770,isDaily=1,qg=67498,qi=91835,r=2,sourceQuest=32165}),
+q(32401,{coords=3790563003420,qg=68939,r=2,sourceQuest=32400,g={
 qo(1,{coords=3790558003200,providers={{"n",68936}},r=2})}}),
-q(32383,{coords=3790592008430,qgs={68417},qis={92950},r=2,sourceQuests={32382},g={
+q(32383,{coords=3790592008430,qg=68417,qi=92950,r=2,sourceQuest=32382,g={
 qo(1,{providers={{"n",68484}},r=2}),
 qo(2,{providers={{"n",68487}},r=2}),
 qo(3,{providers={{"n",68488}},r=2})}}),
-q(32154,{coords=4180163007790,isDaily=1,qgs={68166},qis={93187},r=2,sourceQuests={32109},g={
+q(32154,{coords=4180163007790,isDaily=1,qg=68166,qi=93187,r=2,sourceQuest=32109,g={
 qo(1,{providers={{"n",68784}},r=2}),
 qo(2,{providers={{"n",68785}},r=2}),
 qo(3,{providers={{"n",68786}},r=2})}}),
-q(32420,{coords=5010345004870,qgs={68687},r=2,sourceQuests={32416},g={
+q(32420,{coords=5010345004870,qg=68687,r=2,sourceQuest=32416,g={
 qo(1,{providers={{"n",68751}},r=2})}}),
-q(32414,{coords=4180944002840,minReputation={1376,29600},qgs={67940},r=2,sourceQuests={32394},g={
+q(32414,{coords=4180944002840,minReputation={1376,29600},qg=67940,r=2,sourceQuest=32394,g={
 qo(1,{coords=4180890003360,providers={{"n",67848}},r=2})}}),
-q(32446,{coords=4180163007790,isDaily=1,qgs={68166},r=2,sourceQuests={32109},g={
-qo(1,{crs={67285},providers={{"i",93179},{"i",93180}},r=2})}}),
-q(32145,{isDaily=1,qgs={67528},r=2,sourceQuests={32143},g={
+q(32446,{coords=4180163007790,isDaily=1,qg=68166,r=2,sourceQuest=32109,g={
+qo(1,{cr=67285,providers={{"i",93179},{"i",93180}},r=2})}}),
+q(32145,{isDaily=1,qg=67528,r=2,sourceQuest=32143,g={
 qo(1,{coords=4180108005820,providers={{"n",67435}},r=2}),
 qo(2,{coords=4180132005780,providers={{"n",67429}},r=2}),
 qo(3,{coords=4180132005640,providers={{"n",67427}},r=2})}}),
-q(32171,{coords=4180883001400,crs={67556},isDaily=1,qgs={67558},r=2,sourceQuests={32185}}),
-q(32347,{coords=4190310002790,isDaily=1,qgs={68275},r=2,sourceQuests={32109},g={
+q(32171,{coords=4180883001400,cr=67556,isDaily=1,qg=67558,r=2,sourceQuest=32185}),
+q(32347,{coords=4190310002790,isDaily=1,qg=68275,r=2,sourceQuest=32109,g={
 qo(1,{providers={{"n",67861},{"n",68114},{"n",68126},{"n",68308}},r=2})}}),
-q(32146,{coords=4180159007850,isDaily=1,qgs={67386},r=2,sourceQuests={32109},g={
+q(32146,{coords=4180159007850,isDaily=1,qg=67386,r=2,sourceQuest=32109,g={
 qo(1,{coords=4180106005680,providers={{"n",67399}},r=2})}}),
-q(32382,{coords=4180944002840,minReputation={1376,7900},qgs={67940},qis={92950},r=2,sourceQuests={32426},g={
+q(32382,{coords=4180944002840,minReputation={1376,7900},qg=67940,qi=92950,r=2,sourceQuest=32426,g={
 qo(1,{providers={{"n",68742}},r=2})}}),
-q(32397,{coords=3790592008430,qgs={68417},r=2,sourceQuests={32382},g={
+q(32397,{coords=3790592008430,qg=68417,r=2,sourceQuest=32382,g={
 qo(1,{providers={{"i",92950}},r=2}),
 qo(2,{coords=3790583008420,providers={{"i",92804},{"o",216664}},r=2}),
 crit(22426,{achID=7928,id=3,r=2})}}),
-q(32316,{coords=3940666003410,qgs={67948},r=2,sourceQuests={32315},g={
+q(32316,{coords=3940666003410,qg=67948,r=2,sourceQuest=32315,g={
 qo(1,{providers={{"n",68006}},r=2}),
 crit(22431,{achID=7928,id=6,r=2})}}),
-q(32153,{coords=4180896003310,isDaily=1,qgs={67631},r=2,sourceQuests={32109},g={
+q(32153,{coords=4180896003310,isDaily=1,qg=67631,r=2,sourceQuest=32109,g={
 qo(1,{coords=4180796002820,providers={{"n",67646}},r=2})}}),
-q(32119,{coords=4190310002790,isDaily=1,qgs={68275},r=2,sourceQuests={32109}}),
-q(32156,{coords=4180161007790,isDaily=1,qgs={67444},r=2,sourceQuests={32109},g={
-qo(1,{crs={68700},providers={{"i",93009}},r=2})}}),
-q(32416,{coords=570400005040,qgs={68651},r=2,sourceQuests={32460}}),
-q(32109,{qgs={68399},r=2,sourceQuests={32247},g={
+q(32119,{coords=4190310002790,isDaily=1,qg=68275,r=2,sourceQuest=32109}),
+q(32156,{coords=4180161007790,isDaily=1,qg=67444,r=2,sourceQuest=32109,g={
+qo(1,{cr=68700,providers={{"i",93009}},r=2})}}),
+q(32416,{coords=570400005040,qg=68651,r=2,sourceQuest=32460}),
+q(32109,{qg=68399,r=2,sourceQuest=32247,g={
 crit(22424,{achID=7928,id=1,r=2})}}),
-q(32371,{coords=3790651006080,qgs={68375},r=2,sourceQuests={32377},g={
+q(32371,{coords=3790651006080,qg=68375,r=2,sourceQuest=32377,g={
 qo(1,{providers={{"i",92766}},r=2}),
 qo(2,{coords=3790604005530,providers={{"o",216625}},r=2}),
 qo(3,{providers={{"n",68357}},r=2}),
 crit(22432,{achID=7928,id=7,r=2})}}),
-q(32122,{coords=4190310002790,isDaily=1,qgs={68275},r=2,sourceQuests={32109},g={
+q(32122,{coords=4190310002790,isDaily=1,qg=68275,r=2,sourceQuest=32109,g={
 qo(1,{coords=4180838002280,providers={{"n",68169}},r=2}),
 qo(2,{coords=4180836002260,providers={{"n",68170}},r=2})}}),
-q(32346,{coords=4190310002790,isDaily=1,qgs={68275},r=2,sourceQuests={32109},g={
+q(32346,{coords=4190310002790,isDaily=1,qg=68275,r=2,sourceQuest=32109,g={
 qo(1,{coords={4180840001860,4180844001600},providers={{"n",68070},{"n",68073}},r=2})}}),
-q(32419,{coords=5010345004870,qgs={68687},r=2,sourceQuests={32416},g={
+q(32419,{coords=5010345004870,qg=68687,r=2,sourceQuest=32416,g={
 qo(1,{providers={{"n",68050},{"n",68051},{"n",68760},{"n",68761},{"n",70352}},r=2})}}),
-q(32421,{coords=5010345004870,qgs={68687},qis={93159},r=2,sourceQuests={32416},g={
+q(32421,{coords=5010345004870,qg=68687,qi=93159,r=2,sourceQuest=32416,g={
 qo(1,{providers={{"i",93159}},r=2})}}),
-q(32116,{coords=4180896003310,isDaily=1,qgs={67631},r=2,sourceQuests={32109}}),
-q(32149,{coords=4180945002860,isDaily=1,qgs={67630},r=2,sourceQuests={32109},g={
+q(32116,{coords=4180896003310,isDaily=1,qg=67631,r=2,sourceQuest=32109}),
+q(32149,{coords=4180945002860,isDaily=1,qg=67630,r=2,sourceQuest=32109,g={
 qo(1,{providers={{"i",91907},{"o",216229}},r=2})}}),
-q(32451,{coords=4180898003240,isDaily=1,qgs={68908},r=2}),
-q(32417,{coords=5010345004870,qgs={68687},r=2,sourceQuests={32416},g={
+q(32451,{coords=4180898003240,isDaily=1,qg=68908,r=2}),
+q(32417,{coords=5010345004870,qg=68687,r=2,sourceQuest=32416,g={
 qo(1,{providers={{"n",68647},{"n",68756},{"n",68757},{"n",68758},{"n",70350},{"n",70351}},r=2})}}),
-q(32115,{coords=4190310002790,isDaily=1,qgs={68275},r=2,sourceQuests={32109},g={
+q(32115,{coords=4190310002790,isDaily=1,qg=68275,r=2,sourceQuest=32109,g={
 qo(1,{coords=4180834001680,providers={{"n",68074}},r=2})}}),
-q(32152,{coords=4180896003310,isDaily=1,qgs={67631},r=2,sourceQuests={32109},g={
-qo(1,{crs={67929},providers={{"i",92493}},r=2})}}),
-q(32426,{coords=5000674004710,qgs={68526},r=2,sourceQuests={32381},g={
+q(32152,{coords=4180896003310,isDaily=1,qg=67631,r=2,sourceQuest=32109,g={
+qo(1,{cr=67929,providers={{"i",92493}},r=2})}}),
+q(32426,{coords=5000674004710,qg=68526,r=2,sourceQuest=32381,g={
 qo(2,{providers={{"i",92978}},r=2}),
 crit(22425,{achID=7928,id=2,r=2})}}),
-q(32150,{coords=4180945002860,isDaily=1,qgs={67630},r=2,sourceQuests={32109},g={
+q(32150,{coords=4180945002860,isDaily=1,qg=67630,r=2,sourceQuest=32109,g={
 qo(1,{coords=4180784002920,providers={{"n",67756}},r=2})}}),
-q(32400,{coords=4180945002840,minReputation={1376,42000},qgs={67940},r=2,sourceQuests={32336,32337,32338},g={
+q(32400,{coords=4180945002840,minReputation={1376,42000},qg=67940,r=2,sourceQuests={32336,32337,32338},g={
 qo(1,{providers={{"n",68748}},r=2})}}),
-q(32380,{coords=4180895003250,description="Do not ignore the first objective - you are required to buy the portal reagents from Proveditor Grantley and use the portal!",minReputation={1376,3950},qgs={67940},r=2,sourceQuests={32109},g={
+q(32380,{coords=4180895003250,description="Do not ignore the first objective - you are required to buy the portal reagents from Proveditor Grantley and use the portal!",minReputation={1376,3950},qg=67940,r=2,sourceQuest=32109,g={
 qo(2,{providers={{"n",68952}},r=2})}}),
-q(32394,{coords=3790328002610,qgs={67734},r=2,sourceQuests={32393},g={
+q(32394,{coords=3790328002610,qg=67734,r=2,sourceQuest=32393,g={
 qo(1,{providers={{"n",68504}},r=2}),
 crit(22434,{achID=7928,id=8,r=2})}}),
-q(32362,{coords=5010263003910,qgs={68106},r=2,sourceQuests={32331},g={
+q(32362,{coords=5010263003910,qg=68106,r=2,sourceQuest=32331,g={
 qo(1,{providers={{"n",68108}},r=2}),
 crit(22427,{achID=7928,id=4,r=2})}}),
-q(32332,{coords=3790488005030,qgs={68003},r=2,sourceQuests={32321},g={
-qo(1,{coords=4220658007160,crs={68117},providers={{"i",92539}},r=2})}}),
-q(32335,{coords=4180938002750,qgs={68538},r=2,sourceQuests={32332,32333,32334},g={
+q(32332,{coords=3790488005030,qg=68003,r=2,sourceQuest=32321,g={
+qo(1,{coords=4220658007160,cr=68117,providers={{"i",92539}},r=2})}}),
+q(32335,{coords=4180938002750,qg=68538,r=2,sourceQuests={32332,32333,32334},g={
 qo(1,{coords=4180890003180,providers={{"n",68538}},r=2}),
 crit(22433,{achID=7928,id=10,r=2})}}),
-q(32336,{coords=4180938002750,minReputation={1376,39500},qgs={68538},r=2,sourceQuests={32335},g={
-qo(1,{coords=4180436008600,crs={68545},providers={{"i",92561}},r=2}),
+q(32336,{coords=4180938002750,minReputation={1376,39500},qg=68538,r=2,sourceQuest=32335,g={
+qo(1,{coords=4180436008600,cr=68545,providers={{"i",92561}},r=2}),
 crit(22436,{achID=7928,id=11,r=2})}}),
-q(32355,{coords=4180945002850,minReputation={1376,35540},qgs={67940},r=2,sourceQuests={32423},g={
+q(32355,{coords=4180945002850,minReputation={1376,35540},qg=67940,r=2,sourceQuest=32423,g={
 qo(1,{providers={{"n",68747}},r=2})}}),
-q(32338,{coords=4180938002750,minReputation={1376,39500},qgs={68538},r=2,sourceQuests={32335},g={
-qo(1,{coords=3880626003420,crs={61010},providers={{"i",92562}},r=2}),
+q(32338,{coords=4180938002750,minReputation={1376,39500},qg=68538,r=2,sourceQuest=32335,g={
+qo(1,{coords=3880626003420,cr=61010,providers={{"i",92562}},r=2}),
 crit(22736,{achID=7928,id=11,r=2})}}),
-q(32337,{coords=4180938002750,minReputation={1376,39500},qgs={68538},r=2,sourceQuests={32335},g={
+q(32337,{coords=4180938002750,minReputation={1376,39500},qg=68538,r=2,sourceQuest=32335,g={
 qo(1,{coords=3760230003060,providers={{"n",68554}},r=2}),
 qo(2,{coords=3900307009230,providers={{"i",92560},{"o",216421}},r=2}),
 crit(22735,{achID=7928,id=11,r=2})}}),
-q(32331,{coords=4180945002840,minReputation={1376,11850},qgs={67940},r=2,sourceQuests={32383,32397}}),
-q(32370,{coords=4180944002850,minReputation={1376,23700},qgs={67940},r=2,sourceQuests={32316},g={
+q(32331,{coords=4180945002840,minReputation={1376,11850},qg=67940,r=2,sourceQuests={32383,32397}}),
+q(32370,{coords=4180944002850,minReputation={1376,23700},qg=67940,r=2,sourceQuest=32316,g={
 qo(1,{providers={{"n",68745}},r=2})}}),
-q(32321,{coords=3790530004640,qgs={68004},r=2,sourceQuests={32355},g={
+q(32321,{coords=3790530004640,qg=68004,r=2,sourceQuest=32355,g={
 qo(1,{coords=3790530004640,providers={{"n",68004}},r=2}),
 qo(2,{coords=3790530004640,providers={{"n",68150}},r=2})}}),
-q(32157,{coords=4180159007850,isDaily=1,qgs={67386},r=2,sourceQuests={32452},g={
+q(32157,{coords=4180159007850,isDaily=1,qg=67386,r=2,sourceQuest=32452,g={
 qo(1,{providers={{"n",67281},{"n",67283},{"n",67563},{"n",67564},{"n",67637},{"n",67638},{"n",67869},{"n",67870},{"n",67871},{"n",67873},{"n",68825},{"n",68826}},r=2})}}),
-q(32393,{coords=4180945002840,minReputation={1376,27650},qgs={67940},r=2,sourceQuests={32371},g={
+q(32393,{coords=4180945002840,minReputation={1376,27650},qg=67940,r=2,sourceQuest=32371,g={
 qo(1,{providers={{"n",68746}},r=2})}}),
-q(32333,{coords=3790488005030,qgs={68003},r=2,sourceQuests={32321},g={
+q(32333,{coords=3790488005030,qg=68003,r=2,sourceQuest=32321,g={
 qo(1,{coords=3710335003430,providers={{"o",216427}},r=2}),
 qo(3,{providers={{"i",92557}},r=2})}}),
-q(32455,{coords=3790559003190,qgs={68987},r=2,sourceQuests={32401},g={
+q(32455,{coords=3790559003190,qg=68987,r=2,sourceQuest=32401,g={
 qo(1,{providers={{"i",93362}},r=2}),
 mnt(136163,{b=1,itemID=93385,lvl=80,q=4,r=2}),
 crit(22437,{achID=7928,id=12,r=2})}}),
-q(32243,{coords=3790598007600,qgs={67716},r=2,sourceQuests={32193},g={
-qo(1,{coords=3790582007100,crs={68815},providers={{"i",93190}},r=2}),
+q(32243,{coords=3790598007600,qg=67716,r=2,sourceQuest=32193,g={
+qo(1,{coords=3790582007100,cr=68815,providers={{"i",93190}},r=2}),
 crit(22430,{achID=7928,id=5,r=2})}}),
-q(32121,{coords=4190310002790,isDaily=1,qgs={68275},r=2,sourceQuests={32109},g={
+q(32121,{coords=4190310002790,isDaily=1,qg=68275,r=2,sourceQuest=32109,g={
 qo(1,{coords=4180810001560,providers={{"n",68061}},r=2})}}),
-q(32334,{coords=3790488005030,qgs={68003},r=2,sourceQuests={32321},g={
+q(32334,{coords=3790488005030,qg=68003,r=2,sourceQuest=32321,g={
 o(216362,{r=2,g={
 i(92557,{q=1,r=2})}})}}),
-q(32381,{coords=5000674004710,qgs={68526},r=2,sourceQuests={32380},g={
+q(32381,{coords=5000674004710,qg=68526,r=2,sourceQuest=32380,g={
 qo(4,{providers={{"i",92977}},r=2}),
 qo(5,{providers={{"i",92976}},r=2}),
 qo(6,{providers={{"i",92975}},r=2})}}),
-q(32193,{coords=4180944002840,minReputation={1376,15800},qgs={67940},r=2,sourceQuests={32331},g={
+q(32193,{coords=4180944002840,minReputation={1376,15800},qg=67940,r=2,sourceQuest=32331,g={
 qo(1,{providers={{"n",68743}},r=2})}}),
-q(32151,{coords=4180896003310,isDaily=1,qgs={67631},r=2,sourceQuests={32109},g={
-qo(1,{coords=4180785001990,crs={67929},providers={{"i",93022},{"o",216160}},r=2})}}),
-q(32460,{coords=890390003280,description="If you leave before completing this quest, you may need to abandon it and pick it near the east gate of Darnassus rather than returning to where you originally picked it up.",qgs={68651},r=2,sourceQuests={32414}}),
-q(32158,{coords=4180161007790,isDaily=1,qgs={68182},r=2,sourceQuests={32109},g={
+q(32151,{coords=4180896003310,isDaily=1,qg=67631,r=2,sourceQuest=32109,g={
+qo(1,{coords=4180785001990,cr=67929,providers={{"i",93022},{"o",216160}},r=2})}}),
+q(32460,{coords=890390003280,description="If you leave before completing this quest, you may need to abandon it and pick it near the east gate of Darnassus rather than returning to where you originally picked it up.",qg=68651,r=2,sourceQuest=32414}),
+q(32158,{coords=4180161007790,isDaily=1,qg=68182,r=2,sourceQuest=32109,g={
 qo(1,{coords=4180196006200,providers={{"n",67371}},r=2})}}),
-q(32144,{coords=4180160007790,isDaily=1,qgs={67444},r=2,sourceQuests={32109},g={
+q(32144,{coords=4180160007790,isDaily=1,qg=67444,r=2,sourceQuest=32109,g={
 qo(1,{providers={{"o",216150}},r=2})}}),
-q(32418,{coords=5010345004870,qgs={68687},r=2,sourceQuests={32416},g={
+q(32418,{coords=5010345004870,qg=68687,r=2,sourceQuest=32416,g={
 qo(1,{providers={{"n",68752}},r=2}),
 qo(2,{providers={{"n",68754}},r=2}),
 qo(3,{providers={{"n",68753}},r=2}),
 qo(4,{providers={{"n",68755}},r=2})}}),
-q(32142,{coords=4180159007850,isDaily=1,qgs={67386},r=2,sourceQuests={32451},g={
+q(32142,{coords=4180159007850,isDaily=1,qg=67386,r=2,sourceQuest=32451,g={
 qo(1,{providers={{"n",67334},{"n",67346},{"n",67357},{"n",67362},{"n",67429},{"n",67461},{"n",67520},{"n",67767},{"n",67785},{"n",67786},{"n",67880}},r=2})}}),
-q(32423,{coords=5010346004870,qgs={68687},r=2,sourceQuests={32417,32418,32419,32420,32421},g={
+q(32423,{coords=5010346004870,qg=68687,r=2,sourceQuests={32417,32418,32419,32420,32421},g={
 qo(1,{providers={{"n",68687}},r=2}),
 crit(22538,{achID=7928,id=9,r=2})}})}),
 h(-211,{
-q(32169,{crs={67439},isDaily=1,qgs={67447},r=1,sourceQuests={32183}}),
-q(32352,{coords=3920683004490,qgs={68287},r=1,sourceQuests={32351},g={
+q(32169,{cr=67439,isDaily=1,qg=67447,r=1,sourceQuest=32183}),
+q(32352,{coords=3920683004490,qg=68287,r=1,sourceQuest=32351,g={
 qo(1,{providers={{"n",68284}},r=1}),
 crit(22449,{achID=7929,id=6,r=1})}}),
-q(32413,{coords={5010505004830,5020504004840},description="To be able to pick up this quest, head to Domination Point in Krasarang Wilds and take the flightpath back to Dalaran.",isBreadcrumb=1,nextQuests={32398},qgs={68586},r=1,sourceQuests={32412}}),
-q(32406,{coords=5020640004790,qgs={68586},r=1,sourceQuests={32405}}),
-q(32127,{coords=4180093605040,isDaily=1,qgs={67767},r=1,sourceQuests={32126,32235},g={
+q(32413,{coords={5010505004830,5020504004840},description="To be able to pick up this quest, head to Domination Point in Krasarang Wilds and take the flightpath back to Dalaran.",isBreadcrumb=1,nextQuests={32398},qg=68586,r=1,sourceQuest=32412}),
+q(32406,{coords=5020640004790,qg=68586,r=1,sourceQuest=32405}),
+q(32127,{coords=4180093605040,isDaily=1,qg=67767,r=1,sourceQuests={32126,32235},g={
 qo(1,{coords=4180126007560,providers={{"n",67626}},r=1}),
 qo(2,{coords=4180150007640,providers={{"n",67627}},r=1})}}),
-q(32191,{coords=3790571007860,qgs={67603},r=1,sourceQuests={32190},g={
+q(32191,{coords=3790571007860,qg=67603,r=1,sourceQuest=32190,g={
 qo(1,{coords=3790572007620,providers={{"n",67574}},r=1}),
 crit(22441,{achID=7929,id=4,r=1})}}),
-q(32167,{coords=4180117006080,crs={67436},isDaily=1,qgs={67447},r=1,sourceQuests={32181}}),
-q(32128,{coords=4180090205120,isDaily=1,qgs={67880},r=1,sourceQuests={32126,32235},g={
+q(32167,{coords=4180117006080,cr=67436,isDaily=1,qg=67447,r=1,sourceQuest=32181}),
+q(32128,{coords=4180090205120,isDaily=1,qg=67880,r=1,sourceQuests={32126,32235},g={
 qo(1,{providers={{"n",67505}},r=1}),
 qo(2,{providers={{"n",67566}},r=1})}}),
-q(32163,{coords=4180096805090,isDaily=1,qss={91822},r=1,g={
-qo(1,{coords=4180516008900,crs={60358},providers={{"i",91817}},r=1})}}),
-q(32161,{coords=4180096705090,isDaily=1,qss={91819},r=1,g={
-qo(1,{coords=4180320007640,crs={60616},providers={{"i",91814}},r=1}),
-qo(2,{coords=4180656004740,crs={59763},providers={{"i",91815}},r=1})}}),
-q(32162,{coords=4180097005100,isDaily=1,qss={91821},r=1,g={
+q(32163,{coords=4180096805090,isDaily=1,qs=91822,r=1,g={
+qo(1,{coords=4180516008900,cr=60358,providers={{"i",91817}},r=1})}}),
+q(32161,{coords=4180096705090,isDaily=1,qs=91819,r=1,g={
+qo(1,{coords=4180320007640,cr=60616,providers={{"i",91814}},r=1}),
+qo(2,{coords=4180656004740,cr=59763,providers={{"i",91815}},r=1})}}),
+q(32162,{coords=4180097005100,isDaily=1,qs=91821,r=1,g={
 qo(1,{crs={66549,66587,66595},providers={{"i",91816}},r=1})}}),
-q(32183,{coords=4180587003870,isDaily=1,qgs={67508},qis={91836},r=1,sourceQuests={32163}}),
-q(32181,{coords=4180403006000,isDaily=1,qgs={67503},qis={91834},r=1,sourceQuests={32161}}),
-q(32182,{coords=4180130003770,isDaily=1,qgs={67498},qis={91835},r=1,sourceQuests={32162}}),
-q(32214,{coords=4180120005370,isDaily=1,qgs={67608},qis={92475},r=1,sourceQuests={32108},g={
+q(32183,{coords=4180587003870,isDaily=1,qg=67508,qi=91836,r=1,sourceQuest=32163}),
+q(32181,{coords=4180403006000,isDaily=1,qg=67503,qi=91834,r=1,sourceQuest=32161}),
+q(32182,{coords=4180130003770,isDaily=1,qg=67498,qi=91835,r=1,sourceQuest=32162}),
+q(32214,{coords=4180120005370,isDaily=1,qg=67608,qi=92475,r=1,sourceQuest=32108,g={
 qo(1,{coords=4180258005780,providers={{"n",67689}},r=1})}}),
-q(32192,{coords=3790571007890,qgs={67581},r=1,sourceQuests={32190},g={
+q(32192,{coords=3790571007890,qg=67581,r=1,sourceQuest=32190,g={
 crit(22442,{achID=7929,id=4,r=1})}}),
-q(32399,{coords=3790559003390,qgs={67844},r=1,sourceQuests={32398},g={
+q(32399,{coords=3790559003390,qg=67844,r=1,sourceQuest=32398,g={
 qo(1,{coords=3790558003200,providers={{"n",68225}},r=1}),
 mnt(136164,{b=1,itemID=93386,lvl=80,q=4,r=1}),
 crit(22454,{achID=7929,id=12,r=1})}}),
-q(32236,{coords=4180222006030,isDaily=1,qgs={67554},r=1,sourceQuests={32108},g={
+q(32236,{coords=4180222006030,isDaily=1,qg=67554,r=1,sourceQuest=32108,g={
 qo(1,{providers={{"i",93026}},r=1}),
 qo(2,{coords=4180222006200,providers={{"n",68653}},r=1})}}),
-q(32242,{coords=3920327008350,qgs={67840},r=1,sourceQuests={32256}}),
-q(32378,{coords=3790538004910,qgs={68370},r=1,sourceQuests={32376},g={
+q(32242,{coords=3920327008350,qg=67840,r=1,sourceQuest=32256}),
+q(32378,{coords=3790538004910,qg=68370,r=1,sourceQuest=32376,g={
 qo(1,{coords={3790534004800,3790568004780},providers={{"n",68401},{"n",68410}},r=1})}}),
-q(32251,{coords=4180104005370,maps={488,489},qgs={67939},r=1,sourceQuests={32108}}),
-q(32372,{coords=4630382004640,qgs={68025},qis={92510},r=1,sourceQuests={32320},g={
+q(32251,{coords=4180104005370,maps={488,489},qg=67939,r=1,sourceQuest=32108}),
+q(32372,{coords=4630382004640,qg=68025,qi=92510,r=1,sourceQuest=32320,g={
 qo(1,{providers={{"n",68041}},r=1}),
 qo(2,{providers={{"n",68044}},r=1}),
 qo(3,{providers={{"n",68048}},r=1}),
 crit(22440,{achID=7929,id=3,r=1})}}),
-q(32123,{coords=4180092305310,isDaily=1,qgs={67618},r=1,sourceQuests={32108},g={
+q(32123,{coords=4180092305310,isDaily=1,qg=67618,r=1,sourceQuest=32108,g={
 qo(1,{providers={{"n",67354},{"n",67425},{"n",67689},{"n",67905},{"n",67913},{"n",68682},{"n",69029}},r=1})}}),
-q(32108,{coords=4180109005300,qgs={68072},r=1,sourceQuests={32250},g={
+q(32108,{coords=4180109005300,qg=68072,r=1,sourceQuest=32250,g={
 crit(22438,{achID=7929,id=1,r=1})}}),
-q(32351,{coords=4180104005370,minReputation={1375,19750},qgs={67939},r=1,sourceQuests={32384}}),
-q(32168,{coords=4180117006080,crs={67438},isDaily=1,qgs={67447},r=1,sourceQuests={32182}}),
-q(32319,{coords=3790716009310,qgs={68023},qis={92510},r=1,sourceQuests={32318},g={
+q(32351,{coords=4180104005370,minReputation={1375,19750},qg=67939,r=1,sourceQuest=32384}),
+q(32168,{coords=4180117006080,cr=67438,isDaily=1,qg=67447,r=1,sourceQuest=32182}),
+q(32319,{coords=3790716009310,qg=68023,qi=92510,r=1,sourceQuest=32318,g={
 qo(1,{providers={{"n",68083}},r=1})}}),
-q(32235,{coords=4180090505120,isDaily=1,qgs={67880},qis={92019},r=1,sourceQuests={32108},g={
+q(32235,{coords=4180090505120,isDaily=1,qg=67880,qi=92019,r=1,sourceQuest=32108,g={
 qo(1,{coords=4180114005620,providers={{"n",67359}},r=1})}}),
-q(32329,{coords=4180104005370,minReputation={1375,23700},qgs={67939},r=1,sourceQuests={32352}}),
-q(32130,{coords=4180798003010,isDaily=1,qgs={67402},r=1,sourceQuests={32108},g={
+q(32329,{coords=4180104005370,minReputation={1375,23700},qg=67939,r=1,sourceQuest=32352}),
+q(32130,{coords=4180798003010,isDaily=1,qg=67402,r=1,sourceQuest=32108,g={
 qo(1,{crs={67296,67297,67304,67317,67369,67441,67971},providers={{"i",92474}},r=1})}}),
-q(32405,{coords=5020543002830,qgs={68586},r=1,sourceQuests={32404},g={
+q(32405,{coords=5020543002830,qg=68586,r=1,sourceQuest=32404,g={
 qo(1,{providers={{"n",68587}},r=1})}}),
-q(32134,{coords=4180798003010,isDaily=1,qgs={67402},r=1,sourceQuests={32108},g={
+q(32134,{coords=4180798003010,isDaily=1,qg=67402,r=1,sourceQuest=32108,g={
 qo(1,{coords=4180860003320,providers={{"n",67545}},r=1}),
 qo(2,{coords=4180860003320,providers={{"n",67541}},r=1})}}),
-q(32135,{coords=4180797003040,isDaily=1,qgs={67628},r=1,sourceQuests={32450},g={
+q(32135,{coords=4180797003040,isDaily=1,qg=67628,r=1,sourceQuest=32450,g={
 qo(1,{coords=4180810002360,providers={{"n",67636}},r=1})}}),
-q(32326,{coords=4180104005370,minReputation={1375,35540},qgs={67939},r=1,sourceQuests={32392}}),
-q(32344,{coords=4210362004110,isDaily=1,qgs={68274},r=1,sourceQuests={32449}}),
-q(32403,{coords=5020314005040,qgs={68586},r=1,sourceQuests={32402},g={
+q(32326,{coords=4180104005370,minReputation={1375,35540},qg=67939,r=1,sourceQuest=32392}),
+q(32344,{coords=4210362004110,isDaily=1,qg=68274,r=1,sourceQuest=32449}),
+q(32403,{coords=5020314005040,qg=68586,r=1,sourceQuest=32402,g={
 qo(1,{providers={{"n",68695}},r=1})}}),
-q(32348,{coords=4210362004110,isDaily=1,qgs={68274},r=1,sourceQuests={32449},g={
+q(32348,{coords=4210362004110,isDaily=1,qg=68274,r=1,sourceQuest=32449,g={
 qo(1,{providers={{"n",67297},{"n",67304},{"n",68310}},r=1})}}),
-q(32199,{coords=4180129005340,isDaily=1,qgs={67562},r=1,sourceQuests={32108},g={
+q(32199,{coords=4180129005340,isDaily=1,qg=67562,r=1,sourceQuest=32108,g={
 qo(1,{crs={67896,68583,68584},providers={{"i",91869}},r=1})}}),
-q(32410,{coords=5010509004800,qgs={68586},r=1,sourceQuests={32406},g={
+q(32410,{coords=5010509004800,qg=68586,r=1,sourceQuest=32406,g={
 qo(1,{providers={{"n",68728}},r=1})}}),
-q(32120,{coords=4210362004110,isDaily=1,qgs={68274},r=1,sourceQuests={32449},g={
+q(32120,{coords=4210362004110,isDaily=1,qg=68274,r=1,sourceQuest=32449,g={
 qo(1,{crs={68070,68073},providers={{"i",92704}},r=1})}}),
-q(32379,{coords=3790538004910,qgs={68370},r=1,sourceQuests={32376},g={
+q(32379,{coords=3790538004910,qg=68370,r=1,sourceQuest=32376,g={
 i(92801,{q=1,r=1}),
 i(92802,{q=1,r=1}),
 i(92803,{q=1,r=1})}}),
-q(32368,{coords=3790603005520,qgs={68287},r=1,sourceQuests={32448},g={
-qo(1,{coords=3790568004780,crs={68401},providers={{"i",92801}},r=1}),
+q(32368,{coords=3790603005520,qg=68287,r=1,sourceQuest=32448,g={
+qo(1,{coords=3790568004780,cr=68401,providers={{"i",92801}},r=1}),
 qo(2,{providers={{"i",92802}},r=1}),
-qo(3,{coords=3790534004800,crs={68410},providers={{"i",92803}},r=1}),
+qo(3,{coords=3790534004800,cr=68410,providers={{"i",92803}},r=1}),
 i(92756,{q=1,r=1}),
 crit(22451,{achID=7929,id=8,r=1})}}),
-q(32197,{coords=4180129005340,isDaily=1,qgs={67562},r=1,sourceQuests={32108},g={
+q(32197,{coords=4180129005340,isDaily=1,qg=67562,r=1,sourceQuest=32108,g={
 qo(1,{crs={67895,67896,68584,68585},providers={{"i",91874}},r=1})}}),
-q(32343,{coords=4210362004110,isDaily=1,qgs={68274},r=1,sourceQuests={32449},g={
-qo(1,{crs={68169},providers={{"i",92736}},r=1}),
-qo(2,{crs={68170},providers={{"i",92735}},r=1})}}),
-q(32412,{coords=5010509004800,qgs={68586},r=1,sourceQuests={32411},g={
+q(32343,{coords=4210362004110,isDaily=1,qg=68274,r=1,sourceQuest=32449,g={
+qo(1,{cr=68169,providers={{"i",92736}},r=1}),
+qo(2,{cr=68170,providers={{"i",92735}},r=1})}}),
+q(32412,{coords=5010509004800,qg=68586,r=1,sourceQuest=32411,g={
 qo(1,{providers={{"n",68632}},r=1}),
 crit(22539,{achID=7929,id=11,r=1})}}),
-q(32141,{coords=4180224006040,isDaily=1,qgs={67537},r=1,sourceQuests={32108},g={
+q(32141,{coords=4180224006040,isDaily=1,qg=67537,r=1,sourceQuest=32108,g={
 qo(1,{coords={4180178006170,4180180005960,4180187006340,4180193005980,4180193006190,4180203006020,4180203006280,4180203006410,4180209006170,4180212005780},providers={{"i",91848},{"o",216716}},r=1})}}),
-q(32237,{coords=4180253005830,isDaily=1,qgs={67553},r=1,sourceQuests={32108}}),
-q(32318,{coords=3790716009310,qgs={67866},r=1,sourceQuests={32284},g={
+q(32237,{coords=4180253005830,isDaily=1,qg=67553,r=1,sourceQuest=32108}),
+q(32318,{coords=3790716009310,qg=67866,r=1,sourceQuest=32284,g={
 qo(1,{crs={68026,68027},providers={{"i",92499}},r=1})}}),
-q(32256,{coords=4180104005370,minReputation={1375,3950},qgs={67939},r=1,sourceQuests={32108}}),
-q(32137,{coords=4180256005830,isDaily=1,qgs={67542},r=1,sourceQuests={32136},g={
+q(32256,{coords=4180104005370,minReputation={1375,3950},qg=67939,r=1,sourceQuest=32108}),
+q(32137,{coords=4180256005830,isDaily=1,qg=67542,r=1,sourceQuest=32136,g={
 qo(1,{coords={4180248006420,4180252006030,4180254006210,4180262006380,4180264006250,4180267006510,4180272006040,4180274005900,4180278006310,4180280006200},providers={{"i",91846},{"o",216176},{"o",216314}},r=1})}}),
-q(32133,{coords=4180798003040,isDaily=1,qgs={67628},r=1,sourceQuests={32108},g={
+q(32133,{coords=4180798003040,isDaily=1,qg=67628,r=1,sourceQuest=32108,g={
 qo(1,{providers={{"n",67744}},r=1}),
 qo(2,{providers={{"n",67742}},r=1}),
 qo(3,{providers={{"n",67743}},r=1})}}),
-q(32284,{coords=4180096205120,minReputation={1375,7900},qgs={67865},r=1,sourceQuests={32257},g={
+q(32284,{coords=4180096205120,minReputation={1375,7900},qg=67865,r=1,sourceQuest=32257,g={
 qo(1,{providers={{"i",92501}},r=1})}}),
-q(32139,{isDaily=1,qgs={67534},r=1,sourceQuests={32138}}),
-q(32221,{coords=4180120005370,isDaily=1,qgs={67608},r=1,sourceQuests={32108},g={
+q(32139,{isDaily=1,qg=67534,r=1,sourceQuest=32138}),
+q(32221,{coords=4180120005370,isDaily=1,qg=67608,r=1,sourceQuest=32108,g={
 qo(1,{providers={{"n",67354},{"n",67425},{"n",67599},{"n",67689},{"n",67905},{"n",67971},{"n",68682},{"n",69029}},r=1})}}),
-q(32118,{coords=4180802003000,isDaily=1,qgs={67847},r=1,sourceQuests={32449}}),
-q(32126,{coords=4180095505090,isDaily=1,qgs={67767},r=1,sourceQuests={32108},g={
+q(32118,{coords=4180802003000,isDaily=1,qg=67847,r=1,sourceQuest=32449}),
+q(32126,{coords=4180095505090,isDaily=1,qg=67767,r=1,sourceQuest=32108,g={
 qo(1,{providers={{"n",67639}},r=1})}}),
-q(32398,{coords=4180104005370,minReputation={1375,42000},qgs={67939},r=1,sourceQuests={32412,32413},g={
+q(32398,{coords=4180104005370,minReputation={1375,42000},qg=67939,r=1,sourceQuests={32412,32413},g={
 qo(1,{providers={{"n",68726}},r=1})}}),
-q(32327,{coords=570400005040,description="Be aware that ANY abilities will decloak you. Your destination is the burrow under Cenarion Enclave, accessed at coords 38.9, 33.1.",qgs={68077},r=1,sourceQuests={32326}}),
-q(32392,{coords=3790329002630,qgs={68337},r=1,sourceQuests={32391},g={
+q(32327,{coords=570400005040,description="Be aware that ANY abilities will decloak you. Your destination is the burrow under Cenarion Enclave, accessed at coords 38.9, 33.1.",qg=68077,r=1,sourceQuest=32326}),
+q(32392,{coords=3790329002630,qg=68337,r=1,sourceQuest=32391,g={
 crit(22452,{achID=7929,id=9,r=1})}}),
-q(32320,{coords={4610446006690,4630384004660},qgs={68025},r=1,sourceQuests={32319},g={
+q(32320,{coords={4610446006690,4630384004660},qg=68025,r=1,sourceQuest=32319,g={
 qo(1,{providers={{"n",68472}},r=1}),
 i(92510,{q=1,r=1})}}),
-q(32244,{coords=3790571007860,qgs={67603},r=1,sourceQuests={32190},g={
-qo(1,{coords=3790582007100,crs={67752},providers={{"i",92072}},r=1}),
+q(32244,{coords=3790571007860,qg=67603,r=1,sourceQuest=32190,g={
+qo(1,{coords=3790582007100,cr=67752,providers={{"i",92072}},r=1}),
 crit(22443,{achID=7929,id=4,r=1})}}),
-q(32363,{coords=4180104005370,minReputation={1375,27650},qgs={67939},r=1,sourceQuests={32330},g={
+q(32363,{coords=4180104005370,minReputation={1375,27650},qg=67939,r=1,sourceQuest=32330,g={
 qo(1,{providers={{"n",68724}},r=1})}}),
-q(32250,{coords=4180074106270,qgs={67867,68072},r=1,sourceQuests={32249},g={
+q(32250,{coords=4180074106270,qgs={67867,68072},r=1,sourceQuest=32249,g={
 qo(1,{coords={4180102006380,4180106005340,4180156005780},providers={{"n",67900},{"n",67901},{"n",67902}},r=1}),
 qo(2,{coords=4180106005320,providers={{"n",67927}},r=1}),
 qo(3,{coords=4180156005780,providers={{"n",67926}},r=1})}}),
-q(32391,{coords=4180104005370,minReputation={1375,31515},qgs={67939},r=1,sourceQuests={32368},g={
+q(32391,{coords=4180104005370,minReputation={1375,31515},qg=67939,r=1,sourceQuest=32368,g={
 qo(1,{providers={{"n",68725}},r=1})}}),
-q(32449,{coords=4180090405120,isDaily=1,qgs={67880},r=1,sourceQuests={32108}}),
-q(32409,{coords=5010509004800,qgs={68586},r=1,sourceQuests={32406},g={
+q(32449,{coords=4180090405120,isDaily=1,qg=67880,r=1,sourceQuest=32108}),
+q(32409,{coords=5010509004800,qg=68586,r=1,sourceQuest=32406,g={
 qo(1,{providers={{"n",68047}},r=1}),
 qo(2,{providers={{"n",68707},{"n",68708}},r=1})}}),
-q(32411,{coords=5010509004800,qgs={68586},qis={93124},r=1,sourceQuests={32408,32409,32410},g={
+q(32411,{coords=5010509004800,qg=68586,qi=93124,r=1,sourceQuests={32408,32409,32410},g={
 qo(1,{providers={{"n",68711}},r=1}),
 qo(2,{providers={{"n",68714}},r=1}),
 qo(3,{providers={{"n",68715}},r=1}),
 qo(4,{providers={{"n",68716}},r=1}),
 qo(5,{providers={{"n",68717}},r=1})}}),
-q(32408,{coords=5010509004800,qgs={68586},r=1,sourceQuests={32406},g={
+q(32408,{coords=5010509004800,qg=68586,r=1,sourceQuest=32406,g={
 qo(1,{providers={{"n",68049}},r=1})}}),
-q(32402,{coords=4180104005370,minReputation={1375,39500},qgs={67939},r=1,sourceQuests={32328}}),
-q(32342,{coords=4210362004110,isDaily=1,qgs={68274},r=1,sourceQuests={32449},g={
-qo(1,{crs={68061},providers={{"i",92708}},r=1})}}),
-q(32450,{coords=4180090005130,isDaily=1,qgs={67880},r=1,sourceQuests={32108}}),
-q(32448,{coords=3790603005520,qgs={68287},r=1,sourceQuests={32363},g={
+q(32402,{coords=4180104005370,minReputation={1375,39500},qg=67939,r=1,sourceQuest=32328}),
+q(32342,{coords=4210362004110,isDaily=1,qg=68274,r=1,sourceQuest=32449,g={
+qo(1,{cr=68061,providers={{"i",92708}},r=1})}}),
+q(32450,{coords=4180090005130,isDaily=1,qg=67880,r=1,sourceQuest=32108}),
+q(32448,{coords=3790603005520,qg=68287,r=1,sourceQuest=32363,g={
 i(93212,{q=1,r=1})}}),
-q(32190,{coords=4180104005370,minReputation={1375,11850},qgs={67939},r=1,sourceQuests={32372},g={
+q(32190,{coords=4180104005370,minReputation={1375,11850},qg=67939,r=1,sourceQuest=32372,g={
 qo(1,{providers={{"n",68721}},r=1})}}),
-q(32376,{coords=4180104005370,minReputation={1375,15800},qgs={67939},r=1,sourceQuests={32191,32192,32244},g={
+q(32376,{coords=4180104005370,minReputation={1375,15800},qg=67939,r=1,sourceQuests={32191,32192,32244},g={
 qo(1,{providers={{"i",93019}},r=1})}}),
-q(32384,{coords=3790538004910,qgs={68370},r=1,sourceQuests={32378,32379},g={
+q(32384,{coords=3790538004910,qg=68370,r=1,sourceQuests={32378,32379},g={
 qo(1,{coords=3790568004400,providers={{"n",68378}},r=1}),
 crit(22448,{achID=7929,id=5,r=1})}}),
-q(32238,{coords=4180222006030,isDaily=1,qgs={67554},r=1,sourceQuests={32108},g={
+q(32238,{coords=4180222006030,isDaily=1,qg=67554,r=1,sourceQuest=32108,g={
 qo(1,{coords=4180190006260,providers={{"n",67967},{"n",68011}},r=1})}}),
-q(32328,{coords=570400005040,qgs={68077},r=1,sourceQuests={32327},g={
+q(32328,{coords=570400005040,qg=68077,r=1,sourceQuest=32327,g={
 crit(22453,{achID=7929,id=10,r=1})}}),
-q(32404,{coords=5020451005400,qgs={68586},r=1,sourceQuests={32403},g={
+q(32404,{coords=5020451005400,qg=68586,r=1,sourceQuest=32403,g={
 qo(1,{providers={{"n",68042}},r=1}),
 qo(2,{providers={{"n",68043}},r=1})}}),
-q(32257,{coords=3900209001570,qgs={67834},r=1,sourceQuests={32242},g={
-qo(2,{coords=3900182001200,crs={67833},providers={{"i",92425}},r=1}),
+q(32257,{coords=3900209001570,qg=67834,r=1,sourceQuest=32242,g={
+qo(2,{coords=3900182001200,cr=67833,providers={{"i",92425}},r=1}),
 crit(22439,{achID=7929,id=2,r=1})}}),
-q(32222,{coords=4180118005430,isDaily=1,providers={{"o",216322}},r=1,sourceQuests={32108},g={
+q(32222,{coords=4180118005430,isDaily=1,providers={{"o",216322}},r=1,sourceQuest=32108,g={
 qo(1,{coords=4180216005120,providers={{"n",68012}},r=1})}}),
-q(32223,{coords=4180118005430,isDaily=1,providers={{"o",216322}},r=1,sourceQuests={32108},g={
+q(32223,{coords=4180118005430,isDaily=1,providers={{"o",216322}},r=1,sourceQuest=32108,g={
 qo(1,{coords=4180190007080,providers={{"n",68028}},r=1})}}),
-q(32131,{coords=4180798003010,isDaily=1,qgs={67402},r=1,sourceQuests={32108},g={
+q(32131,{coords=4180798003010,isDaily=1,qg=67402,r=1,sourceQuest=32108,g={
 qo(1,{coords=4180785001990,crs={67441,67971},providers={{"i",91823},{"o",216160}},r=1})}}),
-q(32345,{coords=4210362004110,isDaily=1,qgs={68274},r=1,sourceQuests={32449},g={
+q(32345,{coords=4210362004110,isDaily=1,qg=68274,r=1,sourceQuest=32449,g={
 qo(1,{providers={{"n",68074}},r=1})}}),
-q(32330,{coords=1100540002040,qgs={16802},r=1,sourceQuests={32329},g={
+q(32330,{coords=1100540002040,qg=16802,r=1,sourceQuest=32329,g={
 qo(1,{providers={{"n",68430}},r=1}),
 qo(2,{providers={{"n",68086}},r=1}),
 qo(3,{providers={{"n",68085}},r=1}),
 crit(22450,{achID=7929,id=7,r=1})}}),
-q(32136,{coords=4180129005340,isDaily=1,qgs={67535},r=1,sourceQuests={32108}}),
-q(32138,{coords=4180129005340,isDaily=1,qgs={67535},r=1,sourceQuests={32108}}),
-q(32140,{coords=4180129005340,isDaily=1,qgs={67535},r=1,sourceQuests={32108}}),
-q(32132,{coords=4180798003040,isDaily=1,qgs={67628},r=1,sourceQuests={32108},g={
+q(32136,{coords=4180129005340,isDaily=1,qg=67535,r=1,sourceQuest=32108}),
+q(32138,{coords=4180129005340,isDaily=1,qg=67535,r=1,sourceQuest=32108}),
+q(32140,{coords=4180129005340,isDaily=1,qg=67535,r=1,sourceQuest=32108}),
+q(32132,{coords=4180798003040,isDaily=1,qg=67628,r=1,sourceQuest=32108,g={
 qo(1,{coords=4180834002220,providers={{"n",67423}},r=1})}})})}),
 h(-58,{
 n(69059,{coords=4180945002920,r=2,g={
@@ -4473,66 +4473,66 @@ s(275850,93269,{b=1,f=5,loc=47,lvl=90,minReputation={1375,21000},q=4,r=1}),
 i(93253,{b=1,f=53,lvl=90,minReputation={1375,21000},q=4}),
 mnt(135418,{b=1,cost=20000000,itemID=93169,lvl=80,minReputation={1375,42000},q=4})}})})}})),
 h(-417,{isRaid=1,maps={433},rwp=60002,g={
-q(31488,{c={1,2,3,5,6,7,8,9,10,11},coords={3910596007580,3930366007660},phase=50,qgs={64047,64144},qis={87261}}),
-q(31489,{c={4},coords={3910596007580,3930366007660},phase=50,qgs={64047,64144},qis={87262}}),
-q(31454,{coords=4330546007260,phase=50,qgs={64616},sourceQuests={31488,31489},sqreq=1}),
-q(31468,{coords=4330546007260,minReputation={1359,9000},phase=50,qgs={64616},sourceQuests={31454}}),
-q(31473,{coords=4330546007260,maps={456,471,472,473,474,475},phase=50,qgs={64616},sourceQuests={31454},g={
+q(31488,{c={1,2,3,5,6,7,8,9,10,11},coords={3910596007580,3930366007660},phase=50,qgs={64047,64144},qi=87261}),
+q(31489,{c={4},coords={3910596007580,3930366007660},phase=50,qgs={64047,64144},qi=87262}),
+q(31454,{coords=4330546007260,phase=50,qg=64616,sourceQuests={31488,31489},sqreq=1}),
+q(31468,{coords=4330546007260,minReputation={1359,9000},phase=50,qg=64616,sourceQuest=31454}),
+q(31473,{coords=4330546007260,maps={456,471,472,473,474,475},phase=50,qg=64616,sourceQuest=31454,g={
 qo(1,{providers={{"i",87208}}}),
 qo(2,{providers={{"i",87209}}})}}),
-q(31481,{coords=4330546007260,maps={456},phase=50,qgs={64616},sourceQuests={31468,31473},g={
+q(31481,{coords=4330546007260,maps={456},phase=50,qg=64616,sourceQuests={31468,31473},g={
 qo(1,{providers={{"i",87210}}})}}),
-q(91786,{coords=4330546007260,maps={429},phase=50,qgs={64616},sourceQuests={31468,31473},g={
+q(91786,{coords=4330546007260,maps={429},phase=50,qg=64616,sourceQuests={31468,31473},g={
 qo(1,{providers={{"i",248204}}})}}),
-q(31482,{coords=4330546007260,phase=50,qgs={64616},sourceQuests={31481},g={
+q(31482,{coords=4330546007260,phase=50,qg=64616,sourceQuest=31481,g={
 ach(7533),
 i(89873,{b=1,q=5,sourceAchievements={7533}}),
 i(89882,{b=1,q=5,sourceAchievements={7533}}),
 i(89881,{b=1,q=5,sourceAchievements={7533}})}}),
-q(31483,{coords=4330546007260,isBreadcrumb=1,nextQuests={32246,32249},phase=50,qgs={64616},sourceQuests={31482}}),
-q(32373,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=2,sourceQuests={31482,32109}}),
-q(32427,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=1,sourceQuests={31482,32108}}),
-q(32374,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=2,sourceQuests={32373}}),
-q(32429,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=1,sourceQuests={32427}}),
-q(32474,{awp=50100,coords=4330546007260,cost={{"c",396,1600}},phase=51,qgs={64616},r=2,sourceQuests={32373},g={
+q(31483,{coords=4330546007260,isBreadcrumb=1,nextQuests={32246,32249},phase=50,qg=64616,sourceQuest=31482}),
+q(32373,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=2,sourceQuests={31482,32109}}),
+q(32427,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=1,sourceQuests={31482,32108}}),
+q(32374,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=2,sourceQuest=32373}),
+q(32429,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=1,sourceQuest=32427}),
+q(32474,{awp=50100,coords=4330546007260,cost={{"c",396,1600}},phase=51,qg=64616,r=2,sourceQuest=32373,g={
 ach(8030,{r=2})}}),
-q(32476,{awp=50100,coords=4330546007260,cost={{"c",396,1600}},phase=51,qgs={64616},r=1,sourceQuests={32427},g={
+q(32476,{awp=50100,coords=4330546007260,cost={{"c",396,1600}},phase=51,qg=64616,r=1,sourceQuest=32427,g={
 ach(8031,{r=1})}}),
-q(32388,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=2,sourceQuests={32374,32474},g={
+q(32388,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=2,sourceQuests={32374,32474},g={
 qo(1,{coords=4180122005460,providers={{"n",67461}}})}}),
-q(32430,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=1,sourceQuests={32429,32476},g={
+q(32430,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=1,sourceQuests={32429,32476},g={
 qo(1,{coords=4180862002500,providers={{"n",67801}}})}}),
-q(32389,{awp=50100,coords=4330546007260,phase=51,pvp=1,qgs={64616},r=2,sourceQuests={32374,32474}}),
-q(32431,{awp=50100,coords=4330546007260,phase=51,pvp=1,qgs={64616},r=1,sourceQuests={32429,32476}}),
-q(32390,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=2,sourceQuests={32388,32389},g={
+q(32389,{awp=50100,coords=4330546007260,phase=51,pvp=1,qg=64616,r=2,sourceQuests={32374,32474}}),
+q(32431,{awp=50100,coords=4330546007260,phase=51,pvp=1,qg=64616,r=1,sourceQuests={32429,32476}}),
+q(32390,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=2,sourceQuests={32388,32389},g={
 ach(7534),
 i(93403,{b=1,q=5,sourceAchievements={7534,8008}})}}),
-q(32432,{awp=50100,coords=4330546007260,phase=51,qgs={64616},r=1,sourceQuests={32430,32431},g={
+q(32432,{awp=50100,coords=4330546007260,phase=51,qg=64616,r=1,sourceQuests={32430,32431},g={
 ach(8008),
 i(93403,{b=1,q=5,sourceAchievements={7534,8008}})}}),
-q(32457,{awp=50100,coords=4330546007260,isBreadcrumb=1,phase=51,qgs={64616},sourceQuests={32390,32432}}),
-q(32590,{awp=50200,coords=4330546007260,phase=52,qgs={64616},sourceQuests={32390,32432}}),
-q(32592,{awp=50200,coords=4330546007260,minReputation={1359,42000},phase=52,qgs={69782},sourceQuests={32590}}),
-q(32591,{awp=50200,coords=4330546007260,phase=52,qgs={69782},sourceQuests={32590},g={
+q(32457,{awp=50100,coords=4330546007260,isBreadcrumb=1,phase=51,qg=64616,sourceQuests={32390,32432}}),
+q(32590,{awp=50200,coords=4330546007260,phase=52,qg=64616,sourceQuests={32390,32432}}),
+q(32592,{awp=50200,coords=4330546007260,minReputation={1359,42000},phase=52,qg=69782,sourceQuest=32590}),
+q(32591,{awp=50200,coords=4330546007260,phase=52,qg=69782,sourceQuest=32590,g={
 qo(1,{providers={{"i",94593}}}),
 qo(2,{cost={{"i",72095,40}}})}}),
-q(32593,{awp=50200,coords=4330546007260,phase=52,qgs={69782},sourceQuests={32591,32592}}),
-q(32594,{awp=50200,coords=5040600002860,phase=52,qgs={70100},sourceQuests={32593},g={
+q(32593,{awp=50200,coords=4330546007260,phase=52,qg=69782,sourceQuests={32591,32592}}),
+q(32594,{awp=50200,coords=5040600002860,phase=52,qg=70100,sourceQuest=32593,g={
 qo(1,{providers={{"i",95432}}}),
 qo(2,{providers={{"i",95433}}})}}),
-q(32595,{awp=50200,coords=4330546007260,phase=52,qgs={69782},sourceQuests={32594},g={
-i(95346,{b=1,q=5,sourceQuests={32595}}),
-i(95345,{b=1,q=5,sourceQuests={32595}}),
-i(95344,{b=1,q=5,sourceQuests={32595}}),
-i(95347,{b=1,q=5,sourceQuests={32595}})}}),
-q(32596,{awp=50200,coords=4330752007640,maps={508,509,510,511,512,513,514,515},phase=52,qgs={70476},sourceQuests={32595},g={
+q(32595,{awp=50200,coords=4330546007260,phase=52,qg=69782,sourceQuest=32594,g={
+i(95346,{b=1,q=5,sourceQuest=32595}),
+i(95345,{b=1,q=5,sourceQuest=32595}),
+i(95344,{b=1,q=5,sourceQuest=32595}),
+i(95347,{b=1,q=5,sourceQuest=32595})}}),
+q(32596,{awp=50200,coords=4330752007640,maps={508,509,510,511,512,513,514,515},phase=52,qg=70476,sourceQuest=32595,g={
 qo(1,{providers={{"i",94594}}})}}),
-q(32597,{awp=50200,coords=4330546007260,maps={508,509,510,511,512,513,514,515},phase=52,qgs={69782},sourceQuests={32595},g={
+q(32597,{awp=50200,coords=4330546007260,maps={508,509,510,511,512,513,514,515},phase=52,qg=69782,sourceQuest=32595,g={
 qo(1,{providers={{"i",94867}}}),
 ach(7535)}}),
-q(32598,{awp=50200,coords=4330546007260,isBreadcrumb=1,phase=52,qgs={69782},sourceQuests={32596,32597}}),
-q(32805,{awp=50300,coords=4330546007260,phase=53,qgs={69782},sourceQuests={32596,32597}}),
-q(32861,{awp=50300,coords=4330732007960,phase=53,qgs={71424},sourceQuests={32805},g={
+q(32598,{awp=50200,coords=4330546007260,isBreadcrumb=1,phase=52,qg=69782,sourceQuests={32596,32597}}),
+q(32805,{awp=50300,coords=4330546007260,phase=53,qg=69782,sourceQuests={32596,32597}}),
+q(32861,{awp=50300,coords=4330732007960,phase=53,qg=71424,sourceQuest=32805,g={
 ach(7536),
 s(279147,98149,{b=1,f=3,lvl=90,q=4,sourceAchievements={7536}}),
 s(279148,98150,{b=1,f=3,lvl=90,q=4,sourceAchievements={7536}}),
@@ -4540,17 +4540,17 @@ s(279268,98335,{b=1,f=3,lvl=90,q=4,sourceAchievements={7536}}),
 s(279144,98146,{b=1,f=3,lvl=90,q=4,sourceAchievements={7536}}),
 s(279145,98147,{b=1,f=3,lvl=90,q=4,sourceAchievements={7536}}),
 s(279146,98148,{b=1,f=3,lvl=90,q=4,sourceAchievements={7536}})}}),
-q(32870,{awp=50300,coords=4330732007960,isBreadcrumb=1,nextQuests={33088},phase=53,qgs={71426},sourceQuests={32805}}),
-q(33088,{awp=50400,coords=4330546007260,phase=54,qgs={69782},sourceQuests={32870}}),
-q(33098,{awp=50400,coords=5540346005380,cost={{"c",777,5000}},phase=54,qgs={72695},sourceQuests={33088}}),
-q(33100,{awp=50400,coords=5540346005380,phase=54,qgs={72695},sourceQuests={33088},g={
+q(32870,{awp=50300,coords=4330732007960,isBreadcrumb=1,nextQuests={33088},phase=53,qg=71426,sourceQuest=32805}),
+q(33088,{awp=50400,coords=4330546007260,phase=54,qg=69782,sourceQuest=32870}),
+q(33098,{awp=50400,coords=5540346005380,cost={{"c",777,5000}},phase=54,qg=72695,sourceQuest=33088}),
+q(33100,{awp=50400,coords=5540346005380,phase=54,qg=72695,sourceQuest=33088,g={
 qo(1,{coords=5540425006220,providers={{"n",71955}}}),
 qo(2,{coords=5540355004820,providers={{"n",71952}}}),
 qo(3,{coords=5540357006270,providers={{"n",71953}}}),
 qo(4,{coords=5540424004840,providers={{"n",71954}}})}}),
-q(33104,{awp=50400,coords=5540346005380,phase=54,qgs={72695},sourceQuests={33098,33100},sym={{"select","itemID",102457}},g={
+q(33104,{awp=50400,coords=5540346005380,phase=54,qg=72695,sourceQuests={33098,33100},sym={{"select","itemID",102457}},g={
 qo(1,{coords=3900832002960,providers={{"n",72723}}})}}),
-q(33105,{awp=50400,coords=3900832002960,maps={557,558,559,560,561,562,563,564,565,566,567,568,569,570},phase=54,qgs={72723},sourceQuests={33104},g={
+q(33105,{awp=50400,coords=3900832002960,maps={557,558,559,560,561,562,563,564,565,566,567,568,569,570},phase=54,qg=72723,sourceQuest=33104,g={
 qo(1,{providers={{"n",71865}}}),
 ach(8325)}}),
 s(281858,102248,{awp=50400,b=1,cost={{"i",102457,1},{"i",98148,1}},f=3,lvl=90,phase=54,q=5}),
@@ -4571,69 +4571,69 @@ faction(1271,{icon=646324,g={
 crit(19395,{achID=6827,id=8,r=1}),
 crit(19395,{achID=6828,id=8,r=2})}})}),
 h(-45,{
-q(30149,{coords=3710573004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58413},sourceQuests={30142},g={
+q(30149,{coords=3710573004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58413,sourceQuest=30142,g={
 qo(1,{providers={{"i",74641}}})}}),
-q(31707,{coords=3710575004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58228},sourceQuests={30142},g={
+q(31707,{coords=3710575004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58228,sourceQuest=30142,g={
 qo(1,{coords=3740334004620,providers={{"n",65647}}})}}),
-q(30151,{coords=3710575004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671},sourceQuests={30142},g={
+q(30151,{coords=3710575004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671},sourceQuest=30142,g={
 qo(1,{providers={{"i",79043}}}),
 ach(7289)}}),
-q(31701,{coords=3710578004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={56564},sourceQuests={30142},g={
+q(31701,{coords=3710578004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=56564,sourceQuest=30142,g={
 qo(1,{coords=3710648002560,providers={{"n",63538}}})}}),
-q(30158,{coords=3710575004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58228},sourceQuests={30142},g={
+q(30158,{coords=3710575004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58228,sourceQuest=30142,g={
 qo(1,{coords=3710686002740,providers={{"i",79025},{"o",210277}}})}}),
-q(30157,{coords=3710584004460,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58510},sourceQuests={30142},g={
+q(30157,{coords=3710584004460,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58510,sourceQuest=30142,g={
 qo(1,{coords=3710652003200,providers={{"i",78947},{"n",58220},{"n",58243},{"n",58244}}})}}),
-q(30156,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671,65672,65673,65674,65724},sourceQuests={30142},g={
-qo(1,{coords=3710668002760,crs={58218},providers={{"i",79027},{"i",79028}}}),
-i(79028,{coords=3710684002640,crs={58219},q=1})}}),
-q(30147,{coords=3710573004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58413},requireSkill=794,sourceQuests={30142},g={
-qo(1,{crs={62596},providers={{"i",79049}},requireSkill=794})}}),
-q(30148,{coords=3710573004510,description="Requires Windwool- or Heavy Windwool Bandages. Any other bandages will not provide progression regardless of how well they heal.",isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58413},requireSkill=129,sourceQuests={30142},g={
+q(30156,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671,65672,65673,65674,65724},sourceQuest=30142,g={
+qo(1,{coords=3710668002760,cr=58218,providers={{"i",79027},{"i",79028}}}),
+i(79028,{coords=3710684002640,cr=58219,q=1})}}),
+q(30147,{coords=3710573004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58413,requireSkill=794,sourceQuest=30142,g={
+qo(1,{cr=62596,providers={{"i",79049}},requireSkill=794})}}),
+q(30148,{coords=3710573004510,description="Requires Windwool- or Heavy Windwool Bandages. Any other bandages will not provide progression regardless of how well they heal.",isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58413,requireSkill=129,sourceQuest=30142,g={
 qo(1,{coords=3710654002820,providers={{"i",72985},{"i",72986},{"n",58416}},requireSkill=129})}}),
-q(31709,{coords=3710574004400,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58508},g={
+q(31709,{coords=3710574004400,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58508,g={
 qo(1,{coords=3740620002400,providers={{"i",88966}}}),
 qo(2,{coords=3740350003200,providers={{"i",88966}}}),
 qo(3,{coords=3740610007200,providers={{"i",88966}}})}}),
-q(31703,{isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58564},sourceQuests={30142},g={
+q(31703,{isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58564,sourceQuest=30142,g={
 qo(1,{coords=3710626002720,providers={{"n",65613}}})}}),
-q(31712,{coords=3710576004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58228},sourceQuests={30187},g={
+q(31712,{coords=3710576004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58228,sourceQuest=30187,g={
 qo(1,{coords=3750576002780,providers={{"n",65621},{"n",65623},{"n",65624}}})}}),
-q(31705,{isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58564},sourceQuests={30150},g={
+q(31705,{isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58564,sourceQuest=30150,g={
 qo(1,{coords=3710570004160,providers={{"i",89113},{"n",65616}}})}}),
-q(31702,{coords=3710576004490,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58564},sourceQuests={30142},g={
+q(31702,{coords=3710576004490,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58564,sourceQuest=30142,g={
 qo(1,{coords=3710638002260,providers={{"n",65612}}})}}),
-q(31704,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58384,65669,65670,65671},sourceQuests={30142},g={
+q(31704,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58384,65669,65670,65671},sourceQuest=30142,g={
 qo(1,{coords=3710551004650,providers={{"i",89052},{"o",214862},{"o",214863}}})}}),
-q(31716,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58384,65669,65670,65671},sourceQuests={30142},g={
+q(31716,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58384,65669,65670,65671},sourceQuest=30142,g={
 qo(1,{coords=3710551004650,providers={{"i",89053},{"o",214862},{"o",214863}}})}}),
-q(30159,{coords=3710584004460,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58510},sourceQuests={30142},g={
+q(30159,{coords=3710584004460,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58510,sourceQuest=30142,g={
 qo(1,{coords=3710691002790,providers={{"i",79067},{"o",210238},{"o",210239},{"o",210240}}})}}),
-q(30155,{coords=3710575004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58228},sourceQuests={30142},g={
+q(30155,{coords=3710575004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58228,sourceQuest=30142,g={
 qo(1,{coords=3710648002940,providers={{"n",58212},{"n",63532}}})}}),
-q(31714,{coords=3710572004360,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58511},sourceQuests={30187},g={
+q(31714,{coords=3710572004360,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58511,sourceQuest=30187,g={
 qo(1,{coords=3710564002740,providers={{"i",88894},{"n",65641}}})}}),
-q(31708,{coords=3710572004350,isDaily=1,maps={374},maxReputation={1271,42000},minReputation={1271,9000},qgs={58511},sourceQuests={30142},g={
+q(31708,{coords=3710572004350,isDaily=1,maps={374},maxReputation={1271,42000},minReputation={1271,9000},qg=58511,sourceQuest=30142,g={
 qo(1,{coords=3740713002195,providers={{"i",88895},{"o",214843},{"o",214844}}})}}),
-q(31194,{coords=3710575004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58564},sourceQuests={30142},g={
+q(31194,{coords=3710575004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58564,sourceQuest=30142,g={
 qo(1,{coords=3710696003120,providers={{"n",63536}}})}}),
-q(30146,{coords=3710573004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58413},requireSkill=356,sourceQuests={30142},g={
+q(30146,{coords=3710573004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58413,requireSkill=356,sourceQuest=30142,g={
 qo(1,{crs={151583,197531},providers={{"i",79046}},requireSkill=356})}}),
-q(31699,{coords=3710582004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58509},sourceQuests={30142},g={
+q(31699,{coords=3710582004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58509,sourceQuest=30142,g={
 qo(1,{coords=3710630002460,providers={{"n",65635}}})}}),
-q(30150,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58384,65669,65670,65671},sourceQuests={30142},g={
-qo(1,{coords=3710550004700,crs={58363},providers={{"i",79030}}})}}),
-q(31713,{isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58506},sourceQuests={30142},g={
+q(30150,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58384,65669,65670,65671},sourceQuest=30142,g={
+qo(1,{coords=3710550004700,cr=58363,providers={{"i",79030}}})}}),
+q(31713,{isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58506,sourceQuest=30142,g={
 qo(1,{coords=3750563002660,providers={{"i",88855},{"o",214845},{"o",214986}}})}}),
-q(31715,{coords=3710575004490,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58564},sourceQuests={30187},g={
+q(31715,{coords=3710575004490,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58564,sourceQuest=30187,g={
 qo(1,{coords=3710556002900,providers={{"n",65628}}})}}),
-q(30154,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671,65672,65673,65674,65679,65723,65724},sourceQuests={30142},g={
+q(30154,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671,65672,65673,65674,65679,65723,65724},sourceQuest=30142,g={
 qo(1,{coords=3710634002680,crs={63537,63538,65612,67085},providers={{"i",85282}}})}}),
-q(31711,{coords=3710576004490,isDaily=1,maps={374},maxReputation={1271,42000},minReputation={1271,9000},qgs={58564},sourceQuests={30142},g={
+q(31711,{coords=3710576004490,isDaily=1,maps={374},maxReputation={1271,42000},minReputation={1271,9000},qg=58564,sourceQuest=30142,g={
 qo(1,{coords=3740346004180,providers={{"n",65614}}})}}),
-q(31700,{coords=3710582004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58509},sourceQuests={30142},g={
+q(31700,{coords=3710582004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58509,sourceQuest=30142,g={
 qo(1,{coords=3710630002640,providers={{"i",89054},{"o",214865},{"o",214866},{"o",214867},{"o",214868}}})}}),
-q(30152,{coords=3710585004370,description="This quest is on a rotation thus only occasionally available. There are no other quests in it's place from the quest giver.\nIs also available for players who are Exalted with the faction given prerequisite quests are completed.",isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58420},sourceQuests={30144},g={
+q(30152,{coords=3710585004370,description="This quest is on a rotation thus only occasionally available. There are no other quests in it's place from the quest giver.\nIs also available for players who are Exalted with the faction given prerequisite quests are completed.",isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58420,sourceQuest=30144,g={
 qo(1,{providers={{"n",58438}}}),
 qo(2,{providers={{"n",58530}}}),
 i(90537,{b=1,description="Contains a reward of Valor Points based on how well you place in the race.",q=3,g={
@@ -4645,60 +4645,60 @@ i(90544,{b=1,q=3}),
 i(90540,{b=1,q=3})}}),
 ach(7290,{description="You can do as many attempts as you need, simply dismount the serpent or abandon the quest.\n\nYou can easily get the first place by doing the run on your own fast flying mount. Simply be mounted and activate autorun while interacting with the quest giver."}),
 ach(7291)}}),
-q(31717,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58564},sourceQuests={30144},g={
+q(31717,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58564,sourceQuest=30144,g={
 qo(1,{coords=3710580004380,providers={{"n",58506}}})}}),
-q(31718,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58564},sourceQuests={30144},g={
+q(31718,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58564,sourceQuest=30144,g={
 qo(1,{coords=3710574004400,providers={{"n",58508}}})}}),
-q(31719,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58564},sourceQuests={30144},g={
+q(31719,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58564,sourceQuest=30144,g={
 qo(1,{coords=3710582004500,providers={{"n",58509}}})}}),
-q(31721,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58564},sourceQuests={30144},g={
+q(31721,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58564,sourceQuest=30144,g={
 qo(1,{coords=3710572004360,providers={{"n",58511}}})}}),
-q(31720,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qgs={58564},sourceQuests={30144},g={
+q(31720,{coords=3710576004480,isDaily=1,maxReputation={1271,42000},minReputation={1271,21000},qg=58564,sourceQuest=30144,g={
 qo(1,{coords=3710584004460,providers={{"n",58510}}})}}),
-q(31698,{coords=3710575004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={58228},sourceQuests={30142},g={
+q(31698,{coords=3710575004500,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58228,sourceQuest=30142,g={
 qo(1,{coords=3710638002260,providers={{"n",63537},{"n",63538},{"n",65612},{"n",67085}}})}}),
-q(31710,{coords=3710575004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65672,65673,65674,65724},sourceQuests={30142},g={
-qo(1,{coords=3710572003380,crs={65658},providers={{"i",88907}}})}}),
-q(31706,{coords=3710575004510,isDaily=1,maps={374},maxReputation={1271,42000},minReputation={1271,9000},qgs={58228},sourceQuests={30142},g={
+q(31710,{coords=3710575004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65672,65673,65674,65724},sourceQuest=30142,g={
+qo(1,{coords=3710572003380,cr=65658,providers={{"i",88907}}})}}),
+q(31706,{coords=3710575004510,isDaily=1,maps={374},maxReputation={1271,42000},minReputation={1271,9000},qg=58228,sourceQuest=30142,g={
 qo(1,{coords=3740568007270,providers={{"n",65622},{"n",65653}}})}}),
-q(33250,{awp=50400,coords=3710576004480,cost={{"i",104286,1}},OnUpdate=_.OnUpdateDB.OnUpdateRRQCR1000,phase=54,qgs={58564},repeatable=1}),
-q(30135,{coords=3710653003160,qgs={58225},sourceQuests={30134},g={
+q(33250,{awp=50400,coords=3710576004480,cost={{"i",104286,1}},OnUpdate=_.OnUpdateDB.OnUpdateRRQCR1000,phase=54,qg=58564,repeatable=1}),
+q(30135,{coords=3710653003160,qg=58225,sourceQuest=30134,g={
 qo(1,{coords=3710648002940,providers={{"n",58212},{"n",63532}}})}}),
-q(30138,{coords=3710653003160,qgs={58225},sourceQuests={30135,30136,30137},g={
+q(30138,{coords=3710653003160,qg=58225,sourceQuests={30135,30136,30137},g={
 i(78962,{q=1}),
 i(78960,{q=1}),
 i(78961,{q=1})}}),
-q(30137,{coords=3710653003160,qgs={58225},sourceQuests={30134},g={
+q(30137,{coords=3710653003160,qg=58225,sourceQuest=30134,g={
 qo(1,{coords=3710691002790,providers={{"i",78959},{"o",210238},{"o",210239},{"o",210240}}})}}),
-q(30136,{coords=3710653003160,qgs={58225},sourceQuests={30134},g={
+q(30136,{coords=3710653003160,qg=58225,sourceQuest=30134,g={
 qo(1,{coords=3710652003200,providers={{"i",78947},{"n",58220},{"n",58243},{"n",58244}}})}}),
-q(30145,{coords=3710585004370,description="This is a terribly designed escort quest wrapped as a tutorial, where the tutorial part only will be a distraction for unfamiliar players. Your main objective is to keep up with the Instructor, which means cutting corners and going through cloud rings for speed boosts. Read through the monologue in the chat afterwards for the information dump.",minReputation={1271,21000},qgs={58420},sourceQuests={30144},g={
+q(30145,{coords=3710585004370,description="This is a terribly designed escort quest wrapped as a tutorial, where the tutorial part only will be a distraction for unfamiliar players. Your main objective is to keep up with the Instructor, which means cutting corners and going through cloud rings for speed boosts. Read through the monologue in the chat afterwards for the information dump.",minReputation={1271,21000},qg=58420,sourceQuest=30144,g={
 qo(1,{coords=3710586004360,providers={{"n",58444}}})}}),
-q(30187,{coords=3710585004370,minReputation={1271,21000},qgs={58420},sourceQuests={30145},g={
+q(30187,{coords=3710585004370,minReputation={1271,21000},qg=58420,sourceQuest=30145,g={
 qo(1,{providers={{"n",58438}}})}}),
-q(30144,{coords=3710585004370,minReputation={1271,21000},qgs={58420},sourceQuests={30143},g={
+q(30144,{coords=3710585004370,minReputation={1271,21000},qg=58420,sourceQuest=30143,g={
 qo(1,{providers={{"n",58426}}})}}),
-q(30142,{coords=3710575004510,qgs={58228},sourceQuests={30139,30140,30141}}),
-q(31784,{coords=3710576004480,maxReputation={1271,42000},OnUpdate=_.OnUpdateDB.OnUpdateRRQCR500,qgs={58564},repeatable=1,g={
+q(30142,{coords=3710575004510,qg=58228,sourceQuests={30139,30140,30141}}),
+q(31784,{coords=3710576004480,maxReputation={1271,42000},OnUpdate=_.OnUpdateDB.OnUpdateRRQCR500,qg=58564,repeatable=1,g={
 qo(1,{cost={{"i",89155,1}}})}}),
-q(31810,{coords=3710577004500,description="You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",minReputation={1271,42000},qgs={58564},g={
+q(31810,{coords=3710577004500,description="You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",minReputation={1271,42000},qg=58564,g={
 mnt(123992,{b=1,itemID=85430,lvl=90,minReputation={1271,42000},q=4})}}),
-q(31811,{coords=3710577004500,description="You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",minReputation={1271,42000},qgs={58564},g={
+q(31811,{coords=3710577004500,description="You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",minReputation={1271,42000},qg=58564,g={
 mnt(123993,{b=1,itemID=85429,lvl=90,minReputation={1271,42000},q=4})}}),
-q(30188,{coords=3710577004500,description="You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",minReputation={1271,42000},qgs={58564},g={
+q(30188,{coords=3710577004500,description="You will receive the mount that corresponds to the color of egg you selected. To get the other two mounts, you may purchase them from the vendor or do the questline again on another character.",minReputation={1271,42000},qg=58564,g={
 mnt(113199,{b=1,itemID=79802,lvl=90,minReputation={1271,42000},q=4})}}),
 q(32461,{awp=50100,description="You are offered this quest after looting a Cloud Serpent mount without having completed the introductory quest for the Order of the Cloud Serpent.",isBreadcrumb=1,nextQuests={30134}}),
-q(31373,{coords=3900858006220,isBreadcrumb=1,nextQuests={30134},qgs={64484},r=2}),
-q(31375,{coords=3900606002180,isBreadcrumb=1,nextQuests={30134},qgs={64533},r=1}),
-q(30139,{coords=3710653003160,providers={{"n",58225}},qss={78962},sourceQuests={30138},g={
+q(31373,{coords=3900858006220,isBreadcrumb=1,nextQuests={30134},qg=64484,r=2}),
+q(31375,{coords=3900606002180,isBreadcrumb=1,nextQuests={30134},qg=64533,r=1}),
+q(30139,{coords=3710653003160,providers={{"n",58225}},qs=78962,sourceQuest=30138,g={
 qo(1,{providers={{"i",78962}}})}}),
-q(30140,{coords=3710653003160,providers={{"n",58225}},qss={78960},sourceQuests={30138},g={
+q(30140,{coords=3710653003160,providers={{"n",58225}},qs=78960,sourceQuest=30138,g={
 qo(1,{providers={{"i",78960}}})}}),
-q(30141,{coords=3710653003160,providers={{"n",58225}},qss={78961},sourceQuests={30138},g={
+q(30141,{coords=3710653003160,providers={{"n",58225}},qs=78961,sourceQuest=30138,g={
 qo(1,{providers={{"i",78961}}})}}),
-q(30143,{coords=3710576004490,minReputation={1271,21000},qgs={58564},sourceQuests={30142},g={
+q(30143,{coords=3710576004490,minReputation={1271,21000},qg=58564,sourceQuest=30142,g={
 qo(1,{providers={{"n",58572}}})}}),
-q(30134,{coords=3710577004500,qgs={58564},sourceQuests={31373,31375,32461}})}),
+q(30134,{coords=3710577004500,qg=58564,sourceQuests={31373,31375,32461}})}),
 h(-47,{
 r(130487,{description="This is learned by completing the Riding the Skies quest chain upon reaching Exalted with the Order of the Cloud Serpents.",minReputation={1271,42000},rwp=60002,sourceQuests={30188,31810,31811}})}),
 h(-56,{
@@ -4724,63 +4724,63 @@ mnt(123993,{b=1,cost=30000000,itemID=85429,lvl=90,minReputation={1271,42000},q=4
 mnt(113199,{b=1,cost=30000000,itemID=79802,lvl=90,minReputation={1271,42000},q=4})}})})}}),
 h(-418,{c={10},lore="The Peak of Serenity is a hidden monastery and sanctuary located high in the north-central reaches of Pandaria's Kun-Lai Summit. It served primarily as a training ground and place of refuge for monks, and was easily accessible to them through Zen Pilgrimage. In this way, it served a very similar function for monks as Moonglade did for druids and Acherus: The Ebon Hold did for death knights.",lvl=20,maps={379},g={
 h(-45,{
-q(31834,{awp=50004,coords=3790486004280,lvl=20,qgs={66260},sourceQuests={31856},g={
+q(31834,{awp=50004,coords=3790486004280,lvl=20,qg=66260,sourceQuest=31856,g={
 qo(1,{coords=3790470604015,providers={{"n",66138}}}),
 s(273661,89551,{b=1,f=28,q=3}),
 s(273663,89553,{b=1,f=28,q=3})}}),
-q(31837,{awp=50004,coords=3790486004280,lvl=60,qgs={66260},sourceQuests={31836,31859},g={
+q(31837,{awp=50004,coords=3790486004280,lvl=60,qg=66260,sourceQuests={31836,31859},g={
 qo(1,{coords=3790485404149,providers={{"n",66180}}}),
 s(273674,89564,{b=1,f=5,loc=45,q=3}),
 s(273675,89565,{b=1,f=5,loc=45,q=3})}}),
-q(31839,{awp=50004,coords=3790486004280,lvl=80,qgs={66260},sourceQuests={31838,31861},g={
+q(31839,{awp=50004,coords=3790486004280,lvl=80,qg=66260,sourceQuests={31838,31861},g={
 qo(1,{coords=3790474904093,providers={{"n",66207}}}),
 s(273697,89606,{b=1,f=29,q=3}),
 s(273686,89576,{b=1,f=29,q=3}),
 s(273687,89577,{b=1,f=29,q=3})}}),
-q(31835,{awp=50004,coords=3790486004280,lvl=40,qgs={66260},sourceQuests={31833,31857},g={
+q(31835,{awp=50004,coords=3790486004280,lvl=40,qg=66260,sourceQuests={31833,31857},g={
 qo(1,{coords=3790480403902,providers={{"n",65899}}}),
 s(273672,89562,{b=1,f=5,loc=45,q=3}),
 s(273671,89561,{b=1,f=5,loc=45,q=3})}}),
-q(31838,{awp=50004,coords=3790486004280,lvl=70,qgs={66260},sourceQuests={31837,31860},g={
+q(31838,{awp=50004,coords=3790486004280,lvl=70,qg=66260,sourceQuests={31837,31860},g={
 qo(1,{coords=3790480604137,providers={{"n",66257}}}),
 s(273679,89569,{b=1,f=5,loc=45,q=3}),
 s(273677,89567,{b=1,f=5,loc=45,q=3})}}),
-q(31833,{awp=50004,coords=3790486004280,lvl=30,qgs={66260},rwp=70305,sourceQuests={31834,31855},g={
+q(31833,{awp=50004,coords=3790486004280,lvl=30,qg=66260,rwp=70305,sourceQuests={31834,31855},g={
 qo(1,{coords=3790485903953,providers={{"n",65960}}}),
 s(273665,89555,{b=1,f=5,loc=45,q=3}),
 s(273666,89556,{b=1,f=5,loc=45,q=3}),
 s(273668,89558,{b=1,f=5,loc=45,q=3})}}),
-q(31836,{awp=50004,coords=3790486004280,lvl=50,qgs={66260},sourceQuests={31835,31858},g={
+q(31836,{awp=50004,coords=3790486004280,lvl=50,qg=66260,sourceQuests={31835,31858},g={
 qo(1,{coords=3790488704033,providers={{"n",66255}}}),
 s(273660,89550,{b=1,f=5,loc=40,q=3}),
 s(273658,89548,{b=1,f=5,loc=40,q=3}),
 s(273659,89549,{b=1,f=5,loc=40,q=3})}}),
-q(31944,{awp=50004,coords=3790486004280,lvl=90,qgs={66260},sourceQuests={31839,31989},g={
+q(31944,{awp=50004,coords=3790486004280,lvl=90,qg=66260,sourceQuests={31839,31989},g={
 s(273960,90010,{b=1,f=28,q=3}),
 s(273962,90012,{b=1,f=28,q=3}),
 s(273961,90011,{b=1,f=28,q=3})}}),
-q(31840,{awp=50004,coords=3790486004280,isDaily=1,lvl=20,qgs={66260},sourceQuests={31834},g={
+q(31840,{awp=50004,coords=3790486004280,isDaily=1,lvl=20,qg=66260,sourceQuest=31834,g={
 qo(1,{coords=3790470604015,providers={{"n",66138}}})}}),
-q(31844,{awp=50004,coords=3790486004280,isDaily=1,lvl=60,qgs={66260},sourceQuests={31837},g={
+q(31844,{awp=50004,coords=3790486004280,isDaily=1,lvl=60,qg=66260,sourceQuest=31837,g={
 qo(1,{coords=3790470604015,providers={{"n",66138}}})}}),
-q(31846,{awp=50004,coords=3790486004280,isDaily=1,lvl=80,qgs={66260},sourceQuests={31839},g={
+q(31846,{awp=50004,coords=3790486004280,isDaily=1,lvl=80,qg=66260,sourceQuest=31839,g={
 qo(1,{coords=3790474904093,providers={{"n",66207}}})}}),
-q(31842,{awp=50004,coords=3790486004280,isDaily=1,lvl=40,qgs={66260},sourceQuests={31835},g={
+q(31842,{awp=50004,coords=3790486004280,isDaily=1,lvl=40,qg=66260,sourceQuest=31835,g={
 qo(1,{coords=3790480403902,providers={{"n",65899}}})}}),
-q(31845,{awp=50004,coords=3790486004280,isDaily=1,lvl=70,qgs={66260},sourceQuests={31838},g={
+q(31845,{awp=50004,coords=3790486004280,isDaily=1,lvl=70,qg=66260,sourceQuest=31838,g={
 qo(1,{coords=3790480604137,providers={{"n",66257}}})}}),
-q(31841,{awp=50004,coords=3790486004280,isDaily=1,lvl=30,qgs={66260},rwp=70305,sourceQuests={31833},g={
+q(31841,{awp=50004,coords=3790486004280,isDaily=1,lvl=30,qg=66260,rwp=70305,sourceQuest=31833,g={
 qo(1,{coords=3790485903953,providers={{"n",65960}}})}}),
-q(31843,{awp=50004,coords=3790486004280,isDaily=1,lvl=50,qgs={66260},sourceQuests={31836},g={
+q(31843,{awp=50004,coords=3790486004280,isDaily=1,lvl=50,qg=66260,sourceQuest=31836,g={
 qo(1,{coords=3790488704033,providers={{"n",66255}}})}}),
-q(31856,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=20,nextQuests={31834},qgs={66260}}),
-q(31855,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=30,nextQuests={31833},qgs={66260},rwp=70305,sourceQuests={31834}}),
-q(31857,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=40,nextQuests={31835},qgs={66260},rwp=80001,sourceQuests={31833}}),
-q(31858,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=50,nextQuests={31836},qgs={66260},rwp=80001,sourceQuests={31835}}),
-q(31859,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=60,nextQuests={31837},qgs={66260},rwp=80001,sourceQuests={31836}}),
-q(31860,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=70,nextQuests={31838},qgs={66260},rwp=80001,sourceQuests={31837}}),
-q(31861,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=80,nextQuests={31839},qgs={66260},rwp=80001,sourceQuests={31838}}),
-q(31989,{coords=3790486004280,isBreadcrumb=1,lvl=90,nextQuests={31944},qgs={66260},sourceQuests={31839},u=1})}),
+q(31856,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=20,nextQuests={31834},qg=66260}),
+q(31855,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=30,nextQuests={31833},qg=66260,rwp=70305,sourceQuest=31834}),
+q(31857,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=40,nextQuests={31835},qg=66260,rwp=80001,sourceQuest=31833}),
+q(31858,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=50,nextQuests={31836},qg=66260,rwp=80001,sourceQuest=31835}),
+q(31859,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=60,nextQuests={31837},qg=66260,rwp=80001,sourceQuest=31836}),
+q(31860,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=70,nextQuests={31838},qg=66260,rwp=80001,sourceQuest=31837}),
+q(31861,{awp=50004,coords=3790486004280,isBreadcrumb=1,lvl=80,nextQuests={31839},qg=66260,rwp=80001,sourceQuest=31838}),
+q(31989,{coords=3790486004280,isBreadcrumb=1,lvl=90,nextQuests={31944},qg=66260,sourceQuest=31839,u=1})}),
 h(-58,{awp=50004,g={
 n(66354,{description="All items on this vendor are quest rewards. You must have completed the respective quests to purchase the rewards.",sym={{"select","questID",31837,31835,31838,31833,31836}}}),
 n(66356,{coords=3790504404261,description="The blue-quality staves on this vendor are quest rewards. You must have completed the respective quests to purchase the rewards.",sym={{"select","questID",31834,31839,31944}},g={
@@ -4848,9 +4848,9 @@ crit(20687,{achID=7385,id=8})}}),
 crit(21499,{achID=6874,r=2}),
 crit(21499,{achID=7509,r=1})}),
 h(-45,{
-q(30567,{coords=3710388003110,lvl=90,qgs={59569},g={
+q(30567,{coords=3710388003110,lvl=90,qg=59569,g={
 qo(1,{providers={{"n",58739}}})}}),
-q(30442,{coords=3710380003000,isDaily=1,lvl=90,qgs={59569},rwp=60002,g={
+q(30442,{coords=3710380003000,isDaily=1,lvl=90,qg=59569,rwp=60002,g={
 qo(3,{providers={{"n",58739}}})}})})}),
 m(487,{petBattleLvl=23,g={
 h(-12,{
@@ -4871,7 +4871,7 @@ crit(20433,{achID=7272,id=3,providers={{"n",64281}}})}),
 crit(21504,{achID=6874,r=2}),
 crit(21504,{achID=7509,r=1})}),
 h(-45,{
-q(31207,{coords=3790686004830,lvl=90,qgs={63315},g={
+q(31207,{coords=3790686004830,lvl=90,qg=63315,g={
 qo(1,{providers={{"n",63316},{"n",64280},{"n",64281},{"n",64286},{"n",64894}}}),
 s(274270,90466,{b=1,f=23,q=3}),
 s(274269,90465,{b=1,f=28,q=3}),
@@ -4910,7 +4910,7 @@ crit(20681,{achID=7385,id=2})}}),
 crit(21502,{achID=6874,r=2}),
 crit(21502,{achID=7509,r=1})}),
 h(-45,{
-q(31611,{coords={3790726009300,4330510004373},description="If you don't see questgiver in The Veiled Stair, look in the Binan Village to the north.",lvl=90,qgs={63367}})})}),
+q(31611,{coords={3790726009300,4330510004373},description="If you don't see questgiver in The Veiled Stair, look in the Binan Village to the north.",lvl=90,qg=63367})})}),
 m(523,{awp=50300,phase=53,g={
 h(-12,{
 ach(8316),
@@ -4969,7 +4969,7 @@ crit(20689,{achID=7385,id=10})}),
 crit(21500,{achID=6874,r=2}),
 crit(21500,{achID=7509,r=1})}),
 h(-45,{
-q(31613,{coords=3710474003700,lvl=90,qgs={62321}})})}),
+q(31613,{coords=3710474003700,lvl=90,qg=62321})})}),
 m(522,{awp=50300,phase=53,g={
 h(-12,{
 ach(8327,{providers={{"n",71030}}}),
@@ -5005,7 +5005,7 @@ ach(7249,{providers={{"n",62465}}}),
 crit(21501,{achID=6874,r=2}),
 crit(21501,{achID=7509,r=1})}),
 h(-45,{
-q(31058,{coords=4180544007520,lvl=90,maps={450},qgs={65289},g={
+q(31058,{coords=4180544007520,lvl=90,maps={450},qg=65289,g={
 qo(1,{providers={{"n",62465}}})}})}),
 h(-56,{
 o(212278,{
@@ -5759,59 +5759,59 @@ crit(19392,{achID=6827,id=6,r=1}),
 crit(19392,{achID=6828,id=6,r=2})}}),
 faction(1358,{coords=4180684004350,icon=88710,providers={{"n",63721}}})}),
 h(-45,{
-q(30613,{coords=4180709003900,isDaily=1,qgs={60135},qis={80403},requireSkill=356,g={
-qo(1,{coords=4180684004780,crs={59936},providers={{"i",80437}},requireSkill=356}),
+q(30613,{coords=4180709003900,isDaily=1,qg=60135,qi=80403,requireSkill=356,g={
+qo(1,{coords=4180684004780,cr=59936,providers={{"i",80437}},requireSkill=356}),
 crit(21992,{achID=7614,id=6})}}),
-q(30754,{coords=4180716004000,isDaily=1,qgs={60674},requireSkill=356,g={
+q(30754,{coords=4180716004000,isDaily=1,qg=60674,requireSkill=356,g={
 qo(1,{providers={{"i",81116}},requireSkill=356}),
 crit(21998,{achID=7614,id=12})}}),
-q(30588,{coords=4180708004010,isDaily=1,qgs={59586},requireSkill=356,g={
+q(30588,{coords=4180708004010,isDaily=1,qg=59586,requireSkill=356,g={
 qo(1,{coords=4180630004040,providers={{"n",59714}},requireSkill=356}),
 crit(21990,{achID=7614,id=4})}}),
-q(30658,{coords=4180709003900,isDaily=1,qgs={60135},qis={80403},requireSkill=356,g={
-qo(1,{coords=4180510006060,crs={60037},providers={{"i",80529}},requireSkill=356}),
+q(30658,{coords=4180709003900,isDaily=1,qg=60135,qi=80403,requireSkill=356,g={
+qo(1,{coords=4180510006060,cr=60037,providers={{"i",80529}},requireSkill=356}),
 crit(21993,{achID=7614,id=7})}}),
-q(30586,{coords=4180712004190,isDaily=1,qgs={59584},requireSkill=356,g={
+q(30586,{coords=4180712004190,isDaily=1,qg=59584,requireSkill=356,g={
 qo(1,{coords={4180684004010,4180689003640,4180694003790,4180695003950,4180701004110,4180705003640,4180706003880,4180716003650,4180717003940,4180717004050},providers={{"i",80277},{"o",211118}},requireSkill=356}),
 crit(21989,{achID=7614,id=3})}}),
-q(30753,{coords=4180716004000,isDaily=1,qgs={60674},requireSkill=356,g={
+q(30753,{coords=4180716004000,isDaily=1,qg=60674,requireSkill=356,g={
 qo(1,{coords=4180682004320,providers={{"n",60408}},requireSkill=356}),
 crit(21996,{achID=7614,id=10})}}),
-q(30678,{coords=4180708004130,isDaily=1,qgs={60136},qis={80599},requireSkill=356,g={
-qo(1,{coords=4180610005020,crs={60278},providers={{"i",80600}},requireSkill=356}),
+q(30678,{coords=4180708004130,isDaily=1,qg=60136,qi=80599,requireSkill=356,g={
+qo(1,{coords=4180610005020,cr=60278,providers={{"i",80600}},requireSkill=356}),
 crit(21994,{achID=7614,id=8})}}),
-q(30763,{coords=4180705003750,isDaily=1,qgs={60675},requireSkill=356,g={
+q(30763,{coords=4180705003750,isDaily=1,qg=60675,requireSkill=356,g={
 qo(1,{providers={{"i",81122}},requireSkill=356}),
 crit(22000,{achID=7614,id=14})}}),
-q(30698,{coords=4180708004130,isDaily=1,qgs={60136},requireSkill=356,g={
+q(30698,{coords=4180708004130,isDaily=1,qg=60136,requireSkill=356,g={
 qo(1,{coords={4180564005390,4180633004870},providers={{"i",80830},{"o",214547}},requireSkill=356}),
 crit(21995,{achID=7614,id=9})}}),
-q(30584,{coords=4180712004180,isDaily=1,qgs={59584},requireSkill=356,g={
+q(30584,{coords=4180712004180,isDaily=1,qg=59584,requireSkill=356,g={
 qo(1,{providers={{"i",80260}},requireSkill=356}),
 i(81175,{f=55,lvl=85,q=1,requireSkill=356}),
 crit(21987,{achID=7614,id=1})}}),
-q(30700,{coords=4180708004020,isDaily=1,qgs={59586},requireSkill=356,g={
-qo(1,{coords=4180736003820,crs={60401},providers={{"i",80831}},requireSkill=356}),
+q(30700,{coords=4180708004020,isDaily=1,qg=59586,requireSkill=356,g={
+qo(1,{coords=4180736003820,cr=60401,providers={{"i",80831}},requireSkill=356}),
 crit(21999,{achID=7614,id=13})}}),
-q(30701,{coords=4180705003750,isDaily=1,qgs={60675},requireSkill=356,g={
+q(30701,{coords=4180705003750,isDaily=1,qg=60675,requireSkill=356,g={
 qo(1,{crs={58880,58881,61090,61091,66748},providers={{"i",80832}},requireSkill=356}),
 crit(21997,{achID=7614,id=11})}}),
-q(30585,{coords=4180717003870,isDaily=1,qgs={60673},requireSkill=356,g={
+q(30585,{coords=4180717003870,isDaily=1,qg=60673,requireSkill=356,g={
 qo(1,{coords=4180342003160,providers={{"n",59689}},requireSkill=356}),
-qo(2,{coords=4180342003160,crs={59689},providers={{"i",80262}},requireSkill=356}),
+qo(2,{coords=4180342003160,cr=59689,providers={{"i",80262}},requireSkill=356}),
 crit(21988,{achID=7614,id=2})}}),
-q(30598,{coords=4180716003860,isDaily=1,qgs={60673},requireSkill=356,g={
+q(30598,{coords=4180716003860,isDaily=1,qg=60673,requireSkill=356,g={
 qo(2,{providers={{"i",80310},{"o",211169}},requireSkill=356}),
 qo(3,{crs={59765,79344},providers={{"i",80303}},requireSkill=356}),
 crit(21991,{achID=7614,id=5})}}),
-q(31664,{collectible=false,qss={88563},repeatable=1,g={
+q(31664,{collectible=false,qs=88563,repeatable=1,g={
 qo(1,{providers={{"i",88604}}})}}),
-q(31443,{description="Found while fishing in any inland body of water on Pandaria.\n\n",isDaily=1,qss={86542},requireSkill=356,g={
-qo(1,{coords={3710229003330,3710507002130},crs={70323},providers={{"i",86542},{"o",212171},{"o",218629},{"o",218630}},requireSkill=356})}}),
-q(31446,{description="Found while fishing in any inland body of water on Pandaria.",isDaily=1,qss={86545},requireSkill=356,g={
-qo(1,{coords={3710382007700,3710560002030},crs={70323},providers={{"i",86545},{"o",212169},{"o",212174},{"o",218539}},requireSkill=356})}}),
-q(31444,{description="Found while fishing in inland water near Sha-touched land.",isDaily=1,qss={86544},requireSkill=356,g={
-qo(1,{coords={3790414008480,3790693008540,3790707008560},crs={70323},providers={{"i",86544},{"o",212177},{"o",218650},{"o",218651}},requireSkill=356})}})}),
+q(31443,{description="Found while fishing in any inland body of water on Pandaria.\n\n",isDaily=1,qs=86542,requireSkill=356,g={
+qo(1,{coords={3710229003330,3710507002130},cr=70323,providers={{"i",86542},{"o",212171},{"o",218629},{"o",218630}},requireSkill=356})}}),
+q(31446,{description="Found while fishing in any inland body of water on Pandaria.",isDaily=1,qs=86545,requireSkill=356,g={
+qo(1,{coords={3710382007700,3710560002030},cr=70323,providers={{"i",86545},{"o",212169},{"o",212174},{"o",218539}},requireSkill=356})}}),
+q(31444,{description="Found while fishing in inland water near Sha-touched land.",isDaily=1,qs=86544,requireSkill=356,g={
+qo(1,{coords={3790414008480,3790693008540,3790707008560},cr=70323,providers={{"i",86544},{"o",212177},{"o",218650},{"o",218651}},requireSkill=356})}})}),
 h(-46,{
 n(70323,{coords={3710508002080,3710558002140,3760372007060,3790342004420,3790734008640,3880356005300,4180332003320,4220264001600,5540476005480},description="Fished out of the daily Pandaria fishing holes.",g={
 i(88563,{b=2,q=7,requireSkill=356})}})}),
@@ -5834,104 +5834,104 @@ toy(86596,{b=1,minReputation={1358,6},q=3}),
 s(273193,88710,{b=1,f=2,loc=40,minReputation={1358,6},q=4})}})})}}),
 ah(1341,{description="Each day, the August Celestials require your aid at one of their temples. Speak to the representative in your faction's Vale of Eternal Blossoms shrine to find out where your help is needed (|cff3f48ccSage Whiteheart for Alliance|r and |cff880015Sage Lotusbloom for Horde|r).\n\nThe dailies will be in one of these locations:\nJade Forest - Temple of the Jade Serpent\nKrasarang Wilds - Cradle of Chi-Ji\nKun-Lai Summit - Temple of the White Tiger\nTownlong Steppes - Niuzao Temple\n\n",icon=645203,lvl=90,type="fa",g={
 h(-12,{
-ach(7287,{maps={418},sourceQuests={30739}}),
+ach(7287,{maps={418},sourceQuest=30739}),
 ach(6543)}),
 h(-31,{
 faction(1341,{icon=645203,g={
 crit(19388,{achID=6827,id=2,r=1}),
 crit(19388,{achID=6828,id=2,r=2})}})}),
 h(-45,{
-q(31378,{coords=3900846006360,isDaily=1,maps={418},maxReputation={1341,42000},qgs={64032},r=2,sourceQuests={31512}}),
-q(31379,{coords=3900627002330,isDaily=1,maps={418},maxReputation={1341,42000},qgs={64001},r=1,sourceQuests={31511}}),
-q(30716,{coords=4180316006160,isDaily=1,maxReputation={1341,42000},qgs={60528},sourceQuests={31378,31379},g={
+q(31378,{coords=3900846006360,isDaily=1,maps={418},maxReputation={1341,42000},qg=64032,r=2,sourceQuest=31512}),
+q(31379,{coords=3900627002330,isDaily=1,maps={418},maxReputation={1341,42000},qg=64001,r=1,sourceQuest=31511}),
+q(30716,{coords=4180316006160,isDaily=1,maxReputation={1341,42000},qg=60528,sourceQuests={31378,31379},g={
 qo(1,{providers={{"n",60487}}})}}),
-q(30717,{coords=4180320006180,isDaily=1,maxReputation={1341,42000},qgs={60529},sourceQuests={31378,31379},g={
+q(30717,{coords=4180320006180,isDaily=1,maxReputation={1341,42000},qg=60529,sourceQuests={31378,31379},g={
 qo(1,{coords=4180345007290,providers={{"i",80938},{"o",211451},{"o",211452},{"o",211453}}})}}),
-q(30718,{coords=4180318006150,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={31378,31379},g={
+q(30718,{coords=4180318006150,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuests={31378,31379},g={
 qo(1,{providers={{"n",60601},{"n",60602},{"n",60603}}})}}),
 ah(7287,{description="Requires completing August Celestials dailies at the Cradle of Chi-Ji for a total of 15 days. After you complete the first set of dailies, you'll be given an additional quest to defeat a challenger. You can only work on the achievement on days when the August Celestials request your aid at the Temple of the Red Crane.",icon=605484,isDaily=1,maxReputation={1341,42000},sourceQuests={30716,30717,30718},type="a",g={
-q(30725,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},g={
+q(30725,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,g={
 qo(1,{coords=4180318007100,providers={{"n",60530}}})}}),
-q(30726,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30725},g={
+q(30726,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30725,g={
 qo(1,{coords=4180320007640,providers={{"n",60532}}})}}),
-q(30727,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30726},g={
+q(30727,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30726,g={
 qo(1,{coords=4180318007100,providers={{"n",60530}}})}}),
-q(30728,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30727},g={
+q(30728,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30727,g={
 qo(1,{coords=4180320007060,providers={{"n",60534}}})}}),
-q(30729,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30728},g={
+q(30729,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30728,g={
 qo(1,{coords=4180288007560,providers={{"n",60535}}})}}),
-q(30730,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30729},g={
+q(30730,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30729,g={
 qo(1,{coords=4180316008020,providers={{"n",60536}}})}}),
-q(30731,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30730},g={
+q(30731,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30730,g={
 qo(1,{coords=4180366007480,providers={{"n",60537}}})}}),
-q(30732,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30731},g={
+q(30732,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30731,g={
 qo(1,{coords=4180346008300,providers={{"n",60538}}})}}),
-q(30733,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30732},g={
+q(30733,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30732,g={
 qo(1,{coords=4180342007420,providers={{"n",60539}}})}}),
-q(30734,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30733},g={
+q(30734,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30733,g={
 qo(1,{coords=4180278007020,providers={{"n",60540}}})}}),
-q(30735,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30734},g={
+q(30735,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30734,g={
 qo(1,{coords=4180320007080,providers={{"n",60541}}})}}),
-q(30736,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30735},g={
+q(30736,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30735,g={
 qo(1,{coords=4180366007600,providers={{"n",60542}}})}}),
-q(30737,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30736},g={
+q(30737,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30736,g={
 qo(1,{coords=4180348008260,providers={{"n",60543}}})}}),
-q(30738,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30737},g={
+q(30738,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30737,g={
 qo(1,{coords=4180288007250,providers={{"n",60544}}})}}),
-q(30739,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30738},g={
+q(30739,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30738,g={
 qo(1,{coords=4180362007540,providers={{"n",60545}}})}}),
-q(30740,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qgs={60506},sourceQuests={30739},g={
+q(30740,{coords=4180318006140,isDaily=1,maxReputation={1341,42000},qg=60506,sourceQuest=30739,g={
 qo(1,{coords=4180344008140,providers={{"n",60546}}})}})}}),
-q(31380,{coords=3900846006360,isDaily=1,maps={379},maxReputation={1341,42000},qgs={64032},r=2,sourceQuests={31512}}),
-q(31381,{coords=3900627002330,isDaily=1,maps={379},maxReputation={1341,42000},qgs={64001},r=1,sourceQuests={31511}}),
-q(31517,{coords=3790672005590,isDaily=1,maxReputation={1341,42000},qgs={60968},g={
+q(31380,{coords=3900846006360,isDaily=1,maps={379},maxReputation={1341,42000},qg=64032,r=2,sourceQuest=31512}),
+q(31381,{coords=3900627002330,isDaily=1,maps={379},maxReputation={1341,42000},qg=64001,r=1,sourceQuest=31511}),
+q(31517,{coords=3790672005590,isDaily=1,maxReputation={1341,42000},qg=60968,g={
 qo(1,{coords=3790710005580,providers={{"n",64757}}})}}),
-q(30880,{coords=3790672005590,isDaily=1,maxReputation={1341,42000},qgs={60968},g={
+q(30880,{coords=3790672005590,isDaily=1,maxReputation={1341,42000},qg=60968,g={
 qo(1,{coords=3790708005180,providers={{"n",60994}}})}}),
-q(30879,{coords=3790672005590,isDaily=1,maxReputation={1341,42000},qgs={60968},g={
+q(30879,{coords=3790672005590,isDaily=1,maxReputation={1341,42000},qg=60968,g={
 qo(1,{coords=3790708005180,providers={{"n",60996}}})}}),
-q(30881,{coords=3790703005130,isDaily=1,maxReputation={1341,42000},qgs={60968},sourceQuests={30879},g={
+q(30881,{coords=3790703005130,isDaily=1,maxReputation={1341,42000},qg=60968,sourceQuest=30879,g={
 qo(1,{coords=3790716004540,providers={{"n",60980}}}),
 qo(2,{coords=3790716004520,providers={{"n",60979}}})}}),
-q(30882,{coords=3790703005130,isDaily=1,maxReputation={1341,42000},qgs={60968},sourceQuests={30880},g={
+q(30882,{coords=3790703005130,isDaily=1,maxReputation={1341,42000},qg=60968,sourceQuest=30880,g={
 qo(1,{coords=3790716004540,providers={{"n",60978}}})}}),
-q(30885,{coords=3790717004500,isDaily=1,maxReputation={1341,42000},qgs={60968},sourceQuests={30882},g={
+q(30885,{coords=3790717004500,isDaily=1,maxReputation={1341,42000},qg=60968,sourceQuest=30882,g={
 qo(1,{coords=3790666004660,providers={{"n",61013}}})}}),
-q(30883,{coords=3790717004490,isDaily=1,maxReputation={1341,42000},qgs={60968},sourceQuests={30881},g={
+q(30883,{coords=3790717004490,isDaily=1,maxReputation={1341,42000},qg=60968,sourceQuest=30881,g={
 qo(1,{coords=3790666004640,providers={{"n",60997}}})}}),
-q(30902,{coords=3790664004630,isDaily=1,maxReputation={1341,42000},qgs={60968},sourceQuests={30885},g={
+q(30902,{coords=3790664004630,isDaily=1,maxReputation={1341,42000},qg=60968,sourceQuest=30885,g={
 qo(1,{coords=3790688004380,providers={{"n",61012}}})}}),
-q(30907,{coords=3790665004640,isDaily=1,maxReputation={1341,42000},qgs={60968},sourceQuests={30883},g={
+q(30907,{coords=3790665004640,isDaily=1,maxReputation={1341,42000},qg=60968,sourceQuest=30883,g={
 qo(1,{coords=3790686004360,providers={{"n",61007}}}),
 qo(2,{coords=3790690004380,providers={{"n",61004}}}),
 qo(3,{coords=3790688004360,providers={{"n",61006}}})}}),
-q(31492,{coords=3790685005630,isDaily=1,maxReputation={1341,42000},qgs={60981},g={
+q(31492,{coords=3790685005630,isDaily=1,maxReputation={1341,42000},qg=60981,g={
 qo(1,{coords=3790686004670,providers={{"o",214628}}})}}),
-q(31376,{coords=3900846006360,isDaily=1,maps={371},maxReputation={1341,42000},qgs={64032},r=2,sourceQuests={31512}}),
-q(31377,{coords=3900627002330,isDaily=1,maps={371},maxReputation={1341,42000},qgs={64001},r=1,sourceQuests={31511}}),
-q(30065,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qgs={57324},g={
+q(31376,{coords=3900846006360,isDaily=1,maps={371},maxReputation={1341,42000},qg=64032,r=2,sourceQuest=31512}),
+q(31377,{coords=3900627002330,isDaily=1,maps={371},maxReputation={1341,42000},qg=64001,r=1,sourceQuest=31511}),
+q(30065,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qg=57324,g={
 qo(1,{coords=3710550005680,providers={{"i",77452},{"o",210087}}})}}),
-q(30063,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qgs={57319},g={
+q(30063,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qg=57319,g={
 qo(1,{coords=3710538005460,crs={57327,57330,57396},providers={{"i",77419}}})}}),
-q(30068,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qgs={57324},sourceQuests={30066},g={
+q(30068,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qg=57324,sourceQuest=30066,g={
 qo(1,{coords=3710542006080,providers={{"n",57871}}})}}),
-q(30066,{coords=3710539006190,isDaily=1,maxReputation={1341,42000},qgs={57324},g={
+q(30066,{coords=3710539006190,isDaily=1,maxReputation={1341,42000},qg=57324,g={
 qo(1,{coords=3710552005720,providers={{"i",77475},{"n",57316},{"n",57326},{"n",57400}}})}}),
-q(30064,{coords=3710539006190,isDaily=1,maxReputation={1341,42000},qgs={57319},g={
+q(30064,{coords=3710539006190,isDaily=1,maxReputation={1341,42000},qg=57319,g={
 qo(1,{coords=3710561005210,providers={{"i",77432},{"o",210085},{"o",210086}}})}}),
-q(30006,{coords=3710539006190,isDaily=1,maxReputation={1341,42000},qgs={57324},g={
+q(30006,{coords=3710539006190,isDaily=1,maxReputation={1341,42000},qg=57324,g={
 qo(1,{coords=3710554005640,providers={{"n",57327},{"n",57330},{"n",57389},{"n",57396}}})}}),
-q(30067,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qgs={57324},g={
+q(30067,{coords=3710538006180,isDaily=1,maxReputation={1341,42000},qg=57324,g={
 qo(1,{coords=3710576006220,providers={{"n",57389}}})}}),
-q(31382,{coords=3900846006360,isDaily=1,maps={388},maxReputation={1341,42000},qgs={64032},r=2,sourceQuests={31512}}),
-q(31383,{coords=3900627002330,isDaily=1,maps={388},maxReputation={1341,42000},qgs={64001},r=1,sourceQuests={31511}}),
-q(30954,{coords=3880393006220,isDaily=1,maxReputation={1341,42000},qgs={61581},g={
+q(31382,{coords=3900846006360,isDaily=1,maps={388},maxReputation={1341,42000},qg=64032,r=2,sourceQuest=31512}),
+q(31383,{coords=3900627002330,isDaily=1,maps={388},maxReputation={1341,42000},qg=64001,r=1,sourceQuest=31511}),
+q(30954,{coords=3880393006220,isDaily=1,maxReputation={1341,42000},qg=61581,g={
 qo(1,{coords=3880414006110,providers={{"i",82353},{"o",211765},{"o",211766}}})}}),
-q(30953,{coords=3880391006200,isDaily=1,maxReputation={1341,42000},qgs={61585},g={
+q(30953,{coords=3880391006200,isDaily=1,maxReputation={1341,42000},qg=61585,g={
 qo(1,{coords=3880418006120,providers={{"i",82381},{"n",61570}}})}}),
-q(30955,{coords=3880389006250,isDaily=1,maxReputation={1341,42000},qgs={61583},g={
+q(30955,{coords=3880389006250,isDaily=1,maxReputation={1341,42000},qg=61583,g={
 qo(1,{coords=3880413006210,providers={{"n",62233},{"o",212131},{"o",212132},{"o",212133}}})}}),
-q(30952,{coords=3880393006220,isDaily=1,maxReputation={1341,42000},qgs={61580},g={
+q(30952,{coords=3880393006220,isDaily=1,maxReputation={1341,42000},qg=61580,g={
 qo(1,{coords=3880418006120,providers={{"n",61502},{"n",61508},{"n",61514}}})}})}),
 h(-58,{
 _.ResolveQuestData({aqd=
@@ -6004,194 +6004,194 @@ crit(19389,{achID=6828,id=1,r=2}),
 crit(22174,{achID=7297}),
 crit(109535,{achID=7297,id=7})}})}),
 h(-45,{
-q(31755,{coords=3900566004360,isDaily=1,lc={1,"questID",30312},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58468},rwp=50400,u=2,g={
+q(31755,{coords=3900566004360,isDaily=1,lc={1,"questID",30312},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58468,rwp=50400,u=2,g={
 qo(1,{coords=3900494002160,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63934},{"n",63935},{"n",65804},{"n",65817},{"n",65818}},u=2})}}),
-q(31754,{coords=3900566004360,isDaily=1,lc={1,"questID",30320,"questID",31756,"questID",31758},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58471},rwp=50400,u=2,g={
+q(31754,{coords=3900566004360,isDaily=1,lc={1,"questID",30320,"questID",31756,"questID",31758},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58471,rwp=50400,u=2,g={
 qo(1,{coords=3900516002500,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",89123},{"n",65762}},u=2})}}),
-q(31762,{coords=3900566004360,isDaily=1,lc={1,"questID",31760},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58465},rwp=50400,u=2,g={
+q(31762,{coords=3900566004360,isDaily=1,lc={1,"questID",31760},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58465,rwp=50400,u=2,g={
 qo(1,{coords=3900470002920,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",65824}},u=2})}}),
-q(30320,{coords=3900566004360,isDaily=1,lc={1,"questID",31754,"questID",31756,"questID",31758},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58468},rwp=50400,u=2,g={
-qo(1,{coords=3900411002260,crs={59219},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",89297},{"n",59231}},u=2})}}),
-q(30312,{coords=3900566004360,isDaily=1,lc={1,"questID",31755},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58468},rwp=50400,u=2,g={
+q(30320,{coords=3900566004360,isDaily=1,lc={1,"questID",31754,"questID",31756,"questID",31758},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58468,rwp=50400,u=2,g={
+qo(1,{coords=3900411002260,cr=59219,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",89297},{"n",59231}},u=2})}}),
+q(30312,{coords=3900566004360,isDaily=1,lc={1,"questID",31755},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58468,rwp=50400,u=2,g={
 qo(1,{coords=3900532002800,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84242},{"n",59183}},u=2})}}),
-q(31756,{coords=3900566004360,isDaily=1,lc={1,"questID",30320,"questID",31754,"questID",31758},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58471},rwp=50400,u=2,g={
+q(31756,{coords=3900566004360,isDaily=1,lc={1,"questID",30320,"questID",31754,"questID",31758},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58471,rwp=50400,u=2,g={
 qo(1,{coords=3900510002220,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"o",214895}},u=2}),
 qo(2,{coords=3900478001900,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"o",214899}},u=2}),
 qo(3,{coords=3900431002790,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"o",214900}},u=2}),
 qo(4,{coords=3900368001830,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"o",214901}},u=2})}}),
-q(31758,{coords=3900566004360,isDaily=1,lc={1,"questID",30320,"questID",31754,"questID",31756},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58471},rwp=50400,u=2,g={
+q(31758,{coords=3900566004360,isDaily=1,lc={1,"questID",30320,"questID",31754,"questID",31756},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58471,rwp=50400,u=2,g={
 qo(1,{coords=3900430002220,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",65868},{"o",213289}},u=2})}}),
-q(30309,{coords=3900566004360,isDaily=1,lc={1,"questID",30308,"questID",30310,"questID",31757},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58465},rwp=50400,u=2,g={
+q(30309,{coords=3900566004360,isDaily=1,lc={1,"questID",30308,"questID",30310,"questID",31757},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58465,rwp=50400,u=2,g={
 qo(1,{coords=3900454002360,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",59156}},u=2})}}),
-q(31760,{coords=3900566004360,isDaily=1,lc={1,"questID",31762},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58465},rwp=50400,u=2,g={
-qo(1,{coords=3900440001600,crs={65978},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",65962}},u=2})}}),
-q(30308,{coords=3900566004360,isDaily=1,lc={1,"questID",30309,"questID",30310,"questID",31757},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58465},rwp=50400,u=2,g={
+q(31760,{coords=3900566004360,isDaily=1,lc={1,"questID",31762},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58465,rwp=50400,u=2,g={
+qo(1,{coords=3900440001600,cr=65978,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",65962}},u=2})}}),
+q(30308,{coords=3900566004360,isDaily=1,lc={1,"questID",30309,"questID",30310,"questID",31757},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58465,rwp=50400,u=2,g={
 qo(1,{coords=3900460002380,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",59157}},u=2})}}),
-q(30307,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,u=2,g={
+q(30307,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,u=2,g={
 qo(1,{coords=3900464002360,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58412},{"n",58460},{"n",65810}},u=2})}}),
-q(30310,{coords=3900566004360,isDaily=1,lc={1,"questID",30308,"questID",30309,"questID",31757},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58465},rwp=50400,u=2,g={
+q(30310,{coords=3900566004360,isDaily=1,lc={1,"questID",30308,"questID",30309,"questID",31757},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58465,rwp=50400,u=2,g={
 qo(1,{coords=3900440002320,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",59158}},u=2})}}),
-q(31757,{coords=3900566004360,isDaily=1,lc={1,"questID",30308,"questID",30309,"questID",30310},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58465},rwp=50400,u=2,g={
+q(31757,{coords=3900566004360,isDaily=1,lc={1,"questID",30308,"questID",30309,"questID",30310},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58465,rwp=50400,u=2,g={
 qo(1,{coords=3900462002700,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",65935}},u=2})}}),
-q(31243,{coords=3900566004360,isDaily=1,lc={1,"questID",31246},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
-q(31246,{coords=3900424004600,isDaily=1,lc={1,"questID",31243},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,u=2}),
-q(30286,{coords=3900352007520,isDaily=1,lc={1,"questID",30285},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59337},rwp=50400,sourceQuests={31243,31246},u=2,g={
+q(31243,{coords=3900566004360,isDaily=1,lc={1,"questID",31246},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
+q(31246,{coords=3900424004600,isDaily=1,lc={1,"questID",31243},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,u=2}),
+q(30286,{coords=3900352007520,isDaily=1,lc={1,"questID",30285},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59337,rwp=50400,sourceQuests={31243,31246},u=2,g={
 qo(1,{OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63949}},u=2})}}),
-q(30297,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58911},rwp=50400,u=2,g={
+q(30297,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58911,rwp=50400,u=2,g={
 qo(1,{coords=3900287004330,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63695},{"n",245163}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30289,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58911},rwp=50400,sourceQuests={31243,31246},u=2}),
-q(30296,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58911},rwp=50400,u=2,g={
+q(30289,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58911,rwp=50400,sourceQuests={31243,31246},u=2}),
+q(30296,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58911,rwp=50400,u=2,g={
 qo(1,{coords=3950531005930,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",62881},{"n",245153}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30287,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58911},rwp=50400,sourceQuests={31243,31246},u=2}),
-q(31293,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58911},rwp=50400,sourceQuests={31243,31246},u=2}),
-q(30288,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59336},rwp=50400,sourceQuests={31243,31246},u=2}),
-q(30290,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58911},rwp=50400,sourceQuests={31243,31246},u=2}),
-q(30285,{coords=3900352007520,isDaily=1,lc={1,"questID",30286},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59337},rwp=50400,sourceQuests={31243,31246},u=2,g={
-qo(1,{coords=3900370007260,crs={64201},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",86099}},u=2})}}),
-q(31242,{coords=3900566004360,isDaily=1,lc={1,"questID",31245,"questID",31249},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
-q(31245,{coords=3900424004600,isDaily=1,lc={1,"questID",31242,"questID",31249},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,u=2}),
-q(31249,{coords=3900566004360,isDaily=1,lc={1,"questID",31242,"questID",31245},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,u=2}),
-q(30236,{coords=3900338007220,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30287,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58911,rwp=50400,sourceQuests={31243,31246},u=2}),
+q(31293,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58911,rwp=50400,sourceQuests={31243,31246},u=2}),
+q(30288,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59336,rwp=50400,sourceQuests={31243,31246},u=2}),
+q(30290,{coords=3900352007500,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58911,rwp=50400,sourceQuests={31243,31246},u=2}),
+q(30285,{coords=3900352007520,isDaily=1,lc={1,"questID",30286},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59337,rwp=50400,sourceQuests={31243,31246},u=2,g={
+qo(1,{coords=3900370007260,cr=64201,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",86099}},u=2})}}),
+q(31242,{coords=3900566004360,isDaily=1,lc={1,"questID",31245,"questID",31249},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
+q(31245,{coords=3900424004600,isDaily=1,lc={1,"questID",31242,"questID",31249},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,u=2}),
+q(31249,{coords=3900566004360,isDaily=1,lc={1,"questID",31242,"questID",31245},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,u=2}),
+q(30236,{coords=3900338007220,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900350008990,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58778},{"n",244975}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30195,{coords=3900338006980,isDaily=1,lc={1,"questID",30190},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58820},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30195,{coords=3900338006980,isDaily=1,lc={1,"questID",30190},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58820,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900331005840,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",244172},{"o",210537},{"o",210538},{"o",210539}},u=2})}}),
-q(30263,{coords=3900339007220,isDaily=1,lc={1,"questID",30232,"questID",30237,"questID",30238},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30263,{coords=3900339007220,isDaily=1,lc={1,"questID",30232,"questID",30237,"questID",30238},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900298005300,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",65131},{"n",65132}},u=2})}}),
-q(30194,{coords=3900339007220,isDaily=1,lc={1,"questID",30191,"questID",30192},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30194,{coords=3900339007220,isDaily=1,lc={1,"questID",30191,"questID",30192},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900242007740,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58456}},u=2})}}),
-q(30239,{coords=3900339007220,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={30237},u=2,g={
+q(30239,{coords=3900339007220,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuest=30237,u=2,g={
 qo(1,{coords=3900474006560,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58817},{"n",246479}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30196,{coords=3900338007020,isDaily=1,lc={1,"questID",30193,"questID",30231},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58818},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30196,{coords=3900338007020,isDaily=1,lc={1,"questID",30193,"questID",30231},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58818,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900480006960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",85681},{"o",213350},{"o",213352},{"o",213353}},u=2})}}),
-q(30193,{coords=3900338007020,isDaily=1,lc={1,"questID",30196,"questID",30231},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58818},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
-qo(1,{coords=3900294005500,crs={58454},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",79244}},u=2})}}),
-q(30192,{coords=3900352007400,isDaily=1,lc={1,"questID",30191,"questID",30194},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58819},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30193,{coords=3900338007020,isDaily=1,lc={1,"questID",30196,"questID",30231},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58818,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+qo(1,{coords=3900294005500,cr=58454,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",79244}},u=2})}}),
+q(30192,{coords=3900352007400,isDaily=1,lc={1,"questID",30191,"questID",30194},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58819,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900355007430,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",85782},{"o",213369}},u=2})}}),
-q(30231,{coords=3900338007020,isDaily=1,lc={1,"questID",30193,"questID",30196},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58818},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30231,{coords=3900338007020,isDaily=1,lc={1,"questID",30193,"questID",30196},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58818,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900377006460,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",79250},{"i",79344},{"n",58767}},u=2})}}),
-q(30235,{coords=3900339007220,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30235,{coords=3900339007220,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900306307924,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",87807},{"n",58771},{"n",244995}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30238,{coords=3900339007220,isDaily=1,lc={1,"questID",30232,"questID",30237,"questID",30263},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30238,{coords=3900339007220,isDaily=1,lc={1,"questID",30232,"questID",30237,"questID",30263},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900453007030,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"o",210419}},u=2})}}),
-q(30232,{coords=3900339007220,isDaily=1,lc={1,"questID",30237,"questID",30238,"questID",30263},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
-qo(1,{coords=3900274005980,crs={58457},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84121}},u=2})}}),
-q(30190,{coords=3900352007400,isDaily=1,lc={1,"questID",30195},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58819},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30232,{coords=3900339007220,isDaily=1,lc={1,"questID",30237,"questID",30238,"questID",30263},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+qo(1,{coords=3900274005980,cr=58457,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84121}},u=2})}}),
+q(30190,{coords=3900352007400,isDaily=1,lc={1,"questID",30195},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58819,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900370007580,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58673}},u=2})}}),
-q(30191,{coords=3900352007400,isDaily=1,lc={1,"questID",30192,"questID",30194},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58819},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
-qo(1,{coords=3900377008080,crs={58673},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",85778},{"o",213365}},u=2})}}),
-q(30237,{coords=3900339007220,isDaily=1,lc={1,"questID",30232,"questID",30238,"questID",30263},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+q(30191,{coords=3900352007400,isDaily=1,lc={1,"questID",30192,"questID",30194},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58819,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
+qo(1,{coords=3900377008080,cr=58673,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",85778},{"o",213365}},u=2})}}),
+q(30237,{coords=3900339007220,isDaily=1,lc={1,"questID",30232,"questID",30238,"questID",30263},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={31242,31245,31249},u=2,g={
 qo(1,{coords=3900480006960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58671}},u=2})}}),
-q(31131,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
-q(30284,{coords=3900424004600,isDaily=1,lc={1,"questID",30342},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,sourceQuests={31131},u=2,g={
+q(31131,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
+q(30284,{coords=3900424004600,isDaily=1,lc={1,"questID",30342},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900412004800,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",59404}},u=2})}}),
-q(30338,{coords=3900424004600,isDaily=1,lc={1,"questID",30265,"questID",30291},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,sourceQuests={31131},u=2,g={
+q(30338,{coords=3900424004600,isDaily=1,lc={1,"questID",30265,"questID",30291},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900405004700,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84655},{"o",212762},{"o",212763},{"o",212764},{"o",212765},{"o",212766}},u=2})}}),
-q(30342,{coords=3900424004600,isDaily=1,lc={1,"questID",30284},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,sourceQuests={31131},u=2,g={
+q(30342,{coords=3900424004600,isDaily=1,lc={1,"questID",30284},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900390005080,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58455}},u=2})}}),
-q(30339,{coords=3900422004580,isDaily=1,lc={1,"questID",30340},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59341},rwp=50400,sourceQuests={31131},u=2,g={
+q(30339,{coords=3900422004580,isDaily=1,lc={1,"questID",30340},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59341,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900405004200,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84240},{"o",212742}},u=2})}}),
-q(30265,{coords=3900424004600,isDaily=1,lc={1,"questID",30291,"questID",30338},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,sourceQuests={31131},u=2,g={
+q(30265,{coords=3900424004600,isDaily=1,lc={1,"questID",30291,"questID",30338},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900425004760,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84646},{"o",212759},{"o",212760},{"o",212761}},u=2})}}),
-q(30340,{coords=3900422004580,isDaily=1,lc={1,"questID",30339},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59341},rwp=50400,sourceQuests={31131},u=2,g={
+q(30340,{coords=3900422004580,isDaily=1,lc={1,"questID",30339},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59341,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900425005250,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84241},{"o",212744}},u=2})}}),
-q(30291,{coords=3900424004600,isDaily=1,lc={1,"questID",30265,"questID",30338},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,sourceQuests={31131},u=2,g={
-qo(1,{coords=3900425004600,crs={62984},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84656}},u=2})}}),
-q(30314,{coords=3900436004620,isDaily=1,lc={1,"questID",30313,"questID",30341},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59342},rwp=50400,sourceQuests={31131},u=2,g={
+q(30291,{coords=3900424004600,isDaily=1,lc={1,"questID",30265,"questID",30338},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,sourceQuest=31131,u=2,g={
+qo(1,{coords=3900425004600,cr=62984,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",84656}},u=2})}}),
+q(30314,{coords=3900436004620,isDaily=1,lc={1,"questID",30313,"questID",30341},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59342,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900446005140,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",59378},{"n",63044}},u=2})}}),
-q(30313,{coords=3900436004620,isDaily=1,lc={1,"questID",30314,"questID",30341},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59342},rwp=50400,sourceQuests={31131},u=2,g={
+q(30313,{coords=3900436004620,isDaily=1,lc={1,"questID",30314,"questID",30341},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59342,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900404005580,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58672}},u=2})}}),
-q(30341,{coords=3900436004620,isDaily=1,lc={1,"questID",30313,"questID",30314},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59342},rwp=50400,sourceQuests={31131},u=2,g={
+q(30341,{coords=3900436004620,isDaily=1,lc={1,"questID",30313,"questID",30314},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59342,rwp=50400,sourceQuest=31131,u=2,g={
 qo(1,{coords=3900444004380,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",89366},{"n",59379}},u=2})}}),
-q(30385,{coords=3900339007220,isDaily=1,lc={1,"questID",31247,"questID",31250,"questID",31297},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={30190,30191,30192,30193,30194,30195,30196,30231,30232,30237,30238,30263},u=2}),
-q(31247,{coords=3900424004600,isDaily=1,lc={1,"questID",30385,"questID",31250,"questID",31297},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,sourceQuests={30265,30284,30291,30313,30314,30338,30339,30340,30341,30342},u=2}),
-q(31250,{coords=3900566004360,isDaily=1,lc={1,"questID",30385,"questID",31247,"questID",31297},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
-q(31297,{isDaily=1,lc={1,"questID",30385,"questID",31247,"questID",31250},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59337},rwp=50400,u=2}),
-q(30244,{coords=3900213007140,isDaily=1,lc={1,"questID",30246,"questID",30261,"questID",30444},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58920},rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
+q(30385,{coords=3900339007220,isDaily=1,lc={1,"questID",31247,"questID",31250,"questID",31297},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={30190,30191,30192,30193,30194,30195,30196,30231,30232,30237,30238,30263},u=2}),
+q(31247,{coords=3900424004600,isDaily=1,lc={1,"questID",30385,"questID",31250,"questID",31297},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,sourceQuests={30265,30284,30291,30313,30314,30338,30339,30340,30341,30342},u=2}),
+q(31250,{coords=3900566004360,isDaily=1,lc={1,"questID",30385,"questID",31247,"questID",31297},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,sourceQuests={30307,30308,30309,30310,30312,30320,31754,31755,31756,31757,31758,31760,31762},u=2}),
+q(31297,{isDaily=1,lc={1,"questID",30385,"questID",31247,"questID",31250},maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59337,rwp=50400,u=2}),
+q(30244,{coords=3900213007140,isDaily=1,lc={1,"questID",30246,"questID",30261,"questID",30444},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58920,rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
 qo(1,{coords=3900112005960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63974},{"n",63976}},u=2})}}),
-q(30266,{coords=3900214007120,isDaily=1,lc={1,"questID",30243,"questID",30245},maxReputation={1269,42000},qgs={59340},sourceQuests={30240,30242,30306},g={
+q(30266,{coords=3900214007120,isDaily=1,lc={1,"questID",30243,"questID",30245},maxReputation={1269,42000},qg=59340,sourceQuests={30240,30242,30306},g={
 qo(1,{coords={3900054004410,3900054007210},providers={{"n",63973},{"n",64336}}})}}),
-q(30264,{coords=3900214007150,isDaily=1,maps={388,422},maxReputation={1269,42000},minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58919},rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
+q(30264,{coords=3900214007150,isDaily=1,maps={388,422},maxReputation={1269,42000},minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58919,rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
 qo(1,{coords=3900154006620,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",65336}},u=2}),
 qo(2,{coords={3880810009160,4220674001440},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63972}},u=2}),
 qo(3,{coords=4220658001260,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",64274}},u=2}),
 qo(4,{coords=4220686001860,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",64275}},u=2})}}),
-q(30245,{coords=3900213007140,isDaily=1,lc={1,"questID",30243,"questID",30266},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58920},rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
+q(30245,{coords=3900213007140,isDaily=1,lc={1,"questID",30243,"questID",30266},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58920,rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
 qo(1,{coords={3900088003780,3900110004320,3900130003860,3900160003220,3900170004700},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58930}},u=2})}}),
-q(30243,{coords=3900213007140,isDaily=1,lc={1,"questID",30245,"questID",30266},maps={388,422},maxReputation={1269,42000},qgs={58920},sourceQuests={30240,30242,30306},g={
+q(30243,{coords=3900213007140,isDaily=1,lc={1,"questID",30245,"questID",30266},maps={388,422},maxReputation={1269,42000},qg=58920,sourceQuests={30240,30242,30306},g={
 qo(1,{coords={3880810009160,4220674001440},providers={{"n",63972}}})}}),
-q(30444,{coords=3900214007150,isDaily=1,lc={1,"questID",30244,"questID",30246,"questID",30261},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58919},rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
+q(30444,{coords=3900214007150,isDaily=1,lc={1,"questID",30244,"questID",30246,"questID",30261},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58919,rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
 qo(1,{coords=3900140003520,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58927},{"n",58928}},u=2})}}),
-q(30261,{coords=3900181006350,isDaily=1,lc={1,"questID",30244,"questID",30246,"questID",30444},maxReputation={1269,42000},qgs={58704},sourceQuests={30240,30242,30306},g={
+q(30261,{coords=3900181006350,isDaily=1,lc={1,"questID",30244,"questID",30246,"questID",30444},maxReputation={1269,42000},qg=58704,sourceQuests={30240,30242,30306},g={
 qo(1,{coords=3900182006340,providers={{"n",58704}}})}}),
-q(30242,{coords=3900214007120,isDaily=1,lc={1,"questID",30240},maxReputation={1269,42000},qgs={59340},sourceQuests={30385,31247,31250,31297},g={
+q(30242,{coords=3900214007120,isDaily=1,lc={1,"questID",30240},maxReputation={1269,42000},qg=59340,sourceQuests={30385,31247,31250,31297},g={
 crit(20534,{achID=7319,id=2})}}),
-q(30240,{coords=3900214007120,isDaily=1,lc={1,"questID",30242},maxReputation={1269,42000},qgs={59340},sourceQuests={30385,31247,31250,31297},g={
+q(30240,{coords=3900214007120,isDaily=1,lc={1,"questID",30242},maxReputation={1269,42000},qg=59340,sourceQuests={30385,31247,31250,31297},g={
 crit(20533,{achID=7319,id=1})}}),
-q(30306,{coords=3900214007160,isDaily=1,maxReputation={1269,42000},qgs={58919},sourceQuests={30385,31247,31250,31297},g={
+q(30306,{coords=3900214007160,isDaily=1,maxReputation={1269,42000},qg=58919,sourceQuests={30385,31247,31250,31297},g={
 qo(1,{coords=3900190007240,providers={{"n",58992}}})}}),
-q(30248,{coords=3900213007140,isDaily=1,lc={1,"questID",30249,"questID",30251},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58920},rwp=50400,sourceQuests={30245},u=2,g={
+q(30248,{coords=3900213007140,isDaily=1,lc={1,"questID",30249,"questID",30251},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58920,rwp=50400,sourceQuest=30245,u=2,g={
 qo(1,{coords={3900153602510,3900170004870},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",58949},{"n",246386}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30246,{coords=3900214007160,isDaily=1,lc={1,"questID",30244,"questID",30261,"questID",30444},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58919},rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
+q(30246,{coords=3900214007160,isDaily=1,lc={1,"questID",30244,"questID",30261,"questID",30444},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58919,rwp=50400,sourceQuests={30240,30242,30306},u=2,g={
 qo(1,{coords=3900112005960,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63974},{"n",63976}},u=2})}}),
-q(30249,{coords=3900213007140,isDaily=1,lc={1,"questID",30248,"questID",30251},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58920},rwp=50400,sourceQuests={30244},u=2,g={
+q(30249,{coords=3900213007140,isDaily=1,lc={1,"questID",30248,"questID",30251},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58920,rwp=50400,sourceQuest=30244,u=2,g={
 qo(1,{coords=3900062005860,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63978},{"n",246383}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30251,{coords=3900214007160,isDaily=1,lc={1,"questID",30248,"questID",30249},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58919},rwp=50400,sourceQuests={30246},u=2,g={
+q(30251,{coords=3900214007160,isDaily=1,lc={1,"questID",30248,"questID",30249},maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58919,rwp=50400,sourceQuest=30246,u=2,g={
 qo(1,{coords=3900079203380,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",63977},{"n",246384}},u=2}),
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30283,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58469},rwp=50400,u=2}),
-q(30281,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58470},rwp=50400,u=2}),
-q(30482,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58470},rwp=50400,sourceQuests={30281},u=2,g={
+q(30283,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58469,rwp=50400,u=2}),
+q(30281,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58470,rwp=50400,u=2}),
+q(30482,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58470,rwp=50400,sourceQuest=30281,u=2,g={
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(31136,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,u=2,g={
+q(31136,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,u=2,g={
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30226,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58503},rwp=50400,u=2}),
-q(30282,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58503},rwp=50400,u=2}),
-q(30481,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59333},rwp=50400,u=2}),
-q(30233,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,u=2,g={
+q(30226,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58503,rwp=50400,u=2}),
+q(30282,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58503,rwp=50400,u=2}),
+q(30481,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59333,rwp=50400,u=2}),
+q(30233,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,u=2,g={
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(31244,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,u=2}),
-q(31240,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,u=2}),
-q(30304,{coords=3900340003820,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58504},rwp=50400,u=2}),
-q(30305,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59333},rwp=50400,u=2}),
-q(30200,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58503},rwp=50400,u=2}),
-q(30293,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58471},rwp=50400,u=2}),
-q(31295,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,u=2}),
-q(30299,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59334},rwp=50400,u=2}),
-q(30301,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59332},rwp=50400,u=2}),
-q(30298,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59332},rwp=50400,u=2}),
-q(30292,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58471},rwp=50400,u=2}),
-q(30205,{coords=3900336004060,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={63266},rwp=50400,u=2}),
-q(30206,{coords=3900336004060,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={63266},rwp=50400,u=2}),
-q(30204,{coords=3900340003820,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58504},rwp=50400,u=2}),
-q(30225,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58503},rwp=50400,u=2,g={
+q(31244,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,u=2}),
+q(31240,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,u=2}),
+q(30304,{coords=3900340003820,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58504,rwp=50400,u=2}),
+q(30305,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59333,rwp=50400,u=2}),
+q(30200,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58503,rwp=50400,u=2}),
+q(30293,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58471,rwp=50400,u=2}),
+q(31295,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,u=2}),
+q(30299,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59334,rwp=50400,u=2}),
+q(30301,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59332,rwp=50400,u=2}),
+q(30298,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59332,rwp=50400,u=2}),
+q(30292,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58471,rwp=50400,u=2}),
+q(30205,{coords=3900336004060,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=63266,rwp=50400,u=2}),
+q(30206,{coords=3900336004060,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=63266,rwp=50400,u=2}),
+q(30204,{coords=3900340003820,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58504,rwp=50400,u=2}),
+q(30225,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58503,rwp=50400,u=2,g={
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30277,{coords=3950340003820,isDaily=1,maxReputation={1269,42000},minReputation={1269,21000},qgs={58503},g={
+q(30277,{coords=3950340003820,isDaily=1,maxReputation={1269,42000},minReputation={1269,21000},qg=58503,g={
 qo(2,{coords=3950497003000,providers={{"i",87790},{"o",214394}}}),
 crit(20975,{achID=7324,id=1})}}),
-q(30302,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59332},rwp=50400,u=2,g={
+q(30302,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59332,rwp=50400,u=2,g={
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30300,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59334},rwp=50400,u=2}),
-q(31248,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,u=2}),
-q(31294,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59338},rwp=50400,sourceQuests={30235,30236,30239},u=2}),
-q(31296,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59337},rwp=50400,u=2}),
-q(30280,{coords=3950340003820,isDaily=1,maxReputation={1269,42000},qgs={58503},g={
+q(30300,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59334,rwp=50400,u=2}),
+q(31248,{coords=3900566004360,isDaily=1,maxReputation={1269,42000},minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,u=2}),
+q(31294,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59338,rwp=50400,sourceQuests={30235,30236,30239},u=2}),
+q(31296,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59337,rwp=50400,u=2}),
+q(30280,{coords=3950340003820,isDaily=1,maxReputation={1269,42000},qg=58503,g={
 qo(1,{coords=3900222001480,providers={{"n",64965}}}),
 crit(20979,{achID=7324,id=2})}}),
-q(30228,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58503},rwp=50400,u=2}),
-q(30234,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59343},rwp=50400,u=2,g={
+q(30228,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58503,rwp=50400,u=2}),
+q(30234,{coords=3900424004600,isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59343,rwp=50400,u=2,g={
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(30227,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58503},rwp=50400,u=2,g={
+q(30227,{isDaily=1,maxReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58503,rwp=50400,u=2,g={
 i(90625,{b=1,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=1,u=2})}}),
-q(32011,{coords=3900846006360,isBreadcrumb=1,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={64032},r=2,rwp=50400,u=2}),
-q(32010,{coords=3900627002330,isBreadcrumb=1,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={64001},r=1,rwp=50400,u=2}),
-q(30642,{coords=3900572504300,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59905},rwp=50400,sourceQuests={30641},u=2,g={
+q(32011,{coords=3900846006360,isBreadcrumb=1,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=64032,r=2,rwp=50400,u=2}),
+q(32010,{coords=3900627002330,isBreadcrumb=1,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=64001,r=1,rwp=50400,u=2}),
+q(30642,{coords=3900572504300,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59905,rwp=50400,sourceQuest=30641,u=2,g={
 qo(1,{coords=3900447907634,description="Kill the constructs, the orb in the middle will give you a damage boost and the green orbs will heal you.",OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",60403}},u=2}),
 qo(2,{coords=3900453007620,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",80807},{"o",211396}},u=2}),
 s(274348,90601,{b=1,f=7,loc=42,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
@@ -6204,23 +6204,23 @@ s(274347,90600,{b=1,f=7,loc=42,lvl=90,OnUpdate=function(t)if settings:GetUnobtai
 s(274356,90609,{b=1,f=4,loc=42,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
 s(274346,90599,{b=1,f=5,loc=42,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
 crit(20515,{achID=7315,id=4,u=2})}}),
-q(30641,{coords=3900572504300,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59905},rwp=50400,sourceQuests={30640},u=2,g={
+q(30641,{coords=3900572504300,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59905,rwp=50400,sourceQuest=30640,u=2,g={
 qo(1,{coords=3950583704445,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",64889}},u=2}),
 qo(2,{coords=3960511008160,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",80222},{"o",211393}},u=2})}}),
-q(30640,{coords=3900572504300,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59905},rwp=50400,sourceQuests={30639},u=2,g={
+q(30640,{coords=3900572504300,lvl=90,minReputation={1269,21000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59905,rwp=50400,sourceQuest=30639,u=2,g={
 qo(1,{coords=3900214002010,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"i",80808},{"o",211395}},u=2})}}),
-q(30646,{coords=3900742004180,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59906},rwp=50400,sourceQuests={30645},u=2,g={
+q(30646,{coords=3900742004180,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59906,rwp=50400,sourceQuest=30645,u=2,g={
 i(90596,{b=1,f=51,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=4,u=2}),
 i(90593,{b=1,f=51,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=4,u=2}),
 i(90594,{b=1,f=51,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=4,u=2}),
 i(90592,{b=1,f=51,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=4,u=2}),
 i(90595,{b=1,f=51,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=4,u=2}),
 crit(20516,{achID=7315,id=5,u=2})}}),
-q(30645,{coords=3900564404326,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58468},rwp=50400,sourceQuests={30644},u=2}),
-q(30643,{coords=3900566004360,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,sourceQuests={30642},u=2}),
-q(31384,{coords=3900842006240,isBreadcrumb=1,lvl=90,qgs={64031},r=2}),
-q(31385,{coords=3900630002220,isBreadcrumb=1,lvl=90,qgs={64007},r=1}),
-q(30639,{coords=3900566004360,lvl=90,minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={58408},rwp=50400,sourceQuests={30635,30636,30637,30654},u=2,g={
+q(30645,{coords=3900564404326,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58468,rwp=50400,sourceQuest=30644,u=2}),
+q(30643,{coords=3900566004360,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,sourceQuest=30642,u=2}),
+q(31384,{coords=3900842006240,isBreadcrumb=1,lvl=90,qg=64031,r=2}),
+q(31385,{coords=3900630002220,isBreadcrumb=1,lvl=90,qg=64007,r=1}),
+q(30639,{coords=3900566004360,lvl=90,minReputation={1269,9000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=58408,rwp=50400,sourceQuests={30635,30636,30637,30654},u=2,g={
 qo(1,{coords=3950420005340,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",64647}},u=2}),
 qo(2,{coords=3950480002880,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,providers={{"n",64663}},u=2}),
 i(90615,{b=1,f=52,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
@@ -6229,39 +6229,39 @@ i(90618,{b=1,f=52,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(5
 i(90617,{b=1,f=52,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
 i(90616,{b=1,f=52,lvl=90,OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,q=3,u=2}),
 crit(20514,{achID=7315,id=3,u=2})}}),
-q(31387,{coords=3900844006160,isBreadcrumb=1,lvl=90,minReputation={1269,21000},qgs={64030},r=2,rwp=50100,u=2}),
-q(31389,{coords=3900630002120,isBreadcrumb=1,lvl=90,minReputation={1269,21000},qgs={64002},r=1,rwp=50100,u=2}),
-q(30644,{coords=3900447907634,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qgs={59905},rwp=50400,sourceQuests={30643},u=2})}),
+q(31387,{coords=3900844006160,isBreadcrumb=1,lvl=90,minReputation={1269,21000},qg=64030,r=2,rwp=50100,u=2}),
+q(31389,{coords=3900630002120,isBreadcrumb=1,lvl=90,minReputation={1269,21000},qg=64002,r=1,rwp=50100,u=2}),
+q(30644,{coords=3900447907634,lvl=90,minReputation={1269,42000},OnUpdate=function(t)if settings:GetUnobtainableFilter(54)then	t.u=2 else	t.u=nil t.description="This will become unavailable when the Siege of Orgrimmar phase begins."	end	end,qg=59905,rwp=50400,sourceQuest=30643,u=2})}),
 h(-46,{description="These aren't really rares, they're elite quest mobs that are only available on certain days when their respective quest chain is active.",g={
-n(58778,{coords=3900350008990,crs={244975},g={
+n(58778,{coords=3900350008990,cr=244975,g={
 crit(20521,{achID=7317,id=5,providers={{"s",129950}}})}}),
-n(58949,{coords=3900153602510,crs={246386},g={
+n(58949,{coords=3900153602510,cr=246386,g={
 crit(20530,{achID=7317,id=14})}}),
-n(63695,{coords=3900370008100,crs={245163},g={
+n(63695,{coords=3900370008100,cr=245163,g={
 crit(20524,{achID=7317,id=8})}}),
-n(58474,{coords=3950758004750,crs={245926},g={
+n(58474,{coords=3950758004750,cr=245926,g={
 crit(20526,{achID=7317,id=10})}}),
-n(58768,{coords=3900464005930,crs={246178},g={
+n(58768,{coords=3900464005930,cr=246178,g={
 crit(20517,{achID=7317,id=1})}}),
-n(62881,{coords=3900390007470,crs={245153},g={
+n(62881,{coords=3900390007470,cr=245153,g={
 crit(20525,{achID=7317,id=9})}}),
-n(63101,{coords=3900680005500,crs={246242},g={
+n(63101,{coords=3900680005500,cr=246242,g={
 crit(20519,{achID=7317,id=3})}}),
-n(62880,{coords=3950768007200,crs={246031},g={
+n(62880,{coords=3950768007200,cr=246031,g={
 crit(20528,{achID=7317,id=12})}}),
-n(63691,{coords=3950758004750,crs={246032},g={
+n(63691,{coords=3950758004750,cr=246032,g={
 crit(20529,{achID=7317,id=13})}}),
-n(63978,{coords=3900062705850,crs={246383},g={
+n(63978,{coords=3900062705850,cr=246383,g={
 crit(20531,{achID=7317,id=15})}}),
-n(58771,{coords=3900306307924,crs={244995},g={
+n(58771,{coords=3900306307924,cr=244995,g={
 crit(20522,{achID=7317,id=6,providers={{"s",129949}}})}}),
-n(63240,{coords=3900400004800,crs={246246},g={
+n(63240,{coords=3900400004800,cr=246246,g={
 crit(20520,{achID=7317,id=4})}}),
-n(58817,{coords=3900474006560,crs={246479},g={
+n(58817,{coords=3900474006560,cr=246479,g={
 crit(20523,{achID=7317,id=7})}}),
-n(58769,{coords=3900374005090,crs={246176},g={
+n(58769,{coords=3900374005090,cr=246176,g={
 crit(20518,{achID=7317,id=2})}}),
-n(63977,{coords=3900079203380,crs={246384},g={
+n(63977,{coords=3900079203380,cr=246384,g={
 crit(20532,{achID=7317,id=16})}}),
 n(63510,{coords=3950768007200,crs={63509,64669,64670,64671}})}}),
 h(-58,{
@@ -6362,33 +6362,33 @@ i(83777,{b=1,q=1,sourceAchievements={6847}}),
 i(94197,{awp=50200,b=1,maps={504},phase=52,q=1,sourceAchievements={8049}}),
 i(83774,{b=1,q=1,sourceAchievements={6858}})}}),
 h(-45,{
-q(31055,{coords=3900832002960,lvl=90,providers={{"i",83769},{"n",61962}},qss={83076}}),
-q(31094,{coords=3900832002960,lvl=90,qgs={61962},qss={83771}}),
-q(32602,{awp=50200,coords=3900832002960,lvl=90,phase=52,providers={{"n",61962}},qss={94199}}),
-q(31097,{coords=3900832002960,lvl=90,qgs={61962},qss={83773}}),
-q(31093,{coords=3900832002960,lvl=90,qgs={61962},qss={83770}}),
-q(31288,{coords=3900836003100,isDaily=1,lvl=90,qgs={63984}}),
-q(31289,{coords=3900836003100,isDaily=1,lvl=90,qgs={63984}}),
-q(32601,{awp=50200,coords=3900832002960,lvl=90,phase=52,providers={{"n",61962}},qss={94198}}),
-q(31103,{coords=3900832002960,lvl=90,qgs={61962},qss={83780}}),
-q(31095,{coords=3900832002960,lvl=90,qgs={61962},qss={83772}}),
-q(32806,{awp=50300,coords=3900832002960,maps={523},phase=53,qgs={61962,63577},sourceQuests={32892},g={
+q(31055,{coords=3900832002960,lvl=90,providers={{"i",83769},{"n",61962}},qs=83076}),
+q(31094,{coords=3900832002960,lvl=90,qg=61962,qs=83771}),
+q(32602,{awp=50200,coords=3900832002960,lvl=90,phase=52,providers={{"n",61962}},qs=94199}),
+q(31097,{coords=3900832002960,lvl=90,qg=61962,qs=83773}),
+q(31093,{coords=3900832002960,lvl=90,qg=61962,qs=83770}),
+q(31288,{coords=3900836003100,isDaily=1,lvl=90,qg=63984}),
+q(31289,{coords=3900836003100,isDaily=1,lvl=90,qg=63984}),
+q(32601,{awp=50200,coords=3900832002960,lvl=90,phase=52,providers={{"n",61962}},qs=94198}),
+q(31103,{coords=3900832002960,lvl=90,qg=61962,qs=83780}),
+q(31095,{coords=3900832002960,lvl=90,qg=61962,qs=83772}),
+q(32806,{awp=50300,coords=3900832002960,maps={523},phase=53,qgs={61962,63577},sourceQuest=32892,g={
 i(98133,{b=1,q=3})}}),
-q(31367,{awp=100207,coords=3900856006020,isBreadcrumb=1,nextQuests={31015},qgs={64508},r=2,rwp=50100,u=2,g={
+q(31367,{awp=100207,coords=3900856006020,isBreadcrumb=1,nextQuests={31015},qg=64508,r=2,rwp=50100,u=2,g={
 qo(1,{coords=3900848006000,providers={{"n",65716}},u=2})}}),
-q(31368,{awp=100207,coords=3900624002160,isBreadcrumb=1,nextQuests={31015},qgs={64531},r=1,rwp=50100,u=2,g={
+q(31368,{awp=100207,coords=3900624002160,isBreadcrumb=1,nextQuests={31015},qg=64531,r=1,rwp=50100,u=2,g={
 qo(1,{coords=3900848006000,providers={{"n",65716}},u=2})}}),
-q(32815,{awp=50300,coords=3900831002970,phase=53,qgs={61962},sourceQuests={32807}}),
-q(31102,{coords=3900832002960,lvl=90,qgs={61962},qss={83779}}),
-q(31100,{coords=3900832002960,lvl=90,qgs={61962},qss={83777}}),
-q(32807,{awp=50300,coords=3900832002960,maps={520,521},phase=53,qgs={61962},sourceQuests={32806},g={
+q(32815,{awp=50300,coords=3900831002970,phase=53,qg=61962,sourceQuest=32807}),
+q(31102,{coords=3900832002960,lvl=90,qg=61962,qs=83779}),
+q(31100,{coords=3900832002960,lvl=90,qg=61962,qs=83777}),
+q(32807,{awp=50300,coords=3900832002960,maps={520,521},phase=53,qg=61962,sourceQuest=32806,g={
 i(98133,{b=1,q=3}),
 crit(23535,{achID=8306,id=1,r=2,rwp=50400,u=2}),
 crit(23535,{achID=8307,id=1,r=1,rwp=50400,u=2})}}),
-q(32600,{awp=50200,coords=3900832002960,lvl=90,phase=52,providers={{"n",61962}},qss={94197}}),
-q(31291,{coords=3900836003100,isDaily=1,qgs={63983},g={
+q(32600,{awp=50200,coords=3900832002960,lvl=90,phase=52,providers={{"n",61962}},qs=94197}),
+q(31291,{coords=3900836003100,isDaily=1,qg=63983,g={
 qo(1,{providers={{"n",64198}}})}}),
-q(31096,{coords=3900832002960,lvl=90,qgs={61962},qss={83774}}),
+q(31096,{coords=3900832002960,lvl=90,qg=61962,qs=83774}),
 q(31015,{coords=3900832002960,qgs={61962,63577},sourceQuests={31367,31368},g={
 qo(1,{coords=3900825002950,providers={{"o",212526}}})}})}),
 h(-58,{
@@ -6448,7 +6448,7 @@ crit(21269,{achID=7294,id=10,providers={{"s",129676}}}),
 crit(21270,{achID=7294,id=11,providers={{"s",129675}}}),
 crit(22568,{achID=7294,id=12,providers={{"s",130109}}})}),
 ach(7293)}),
-n(66175,{cost={{"i",85267,1}},crs={66172},description="Each tree is a one-time use vanity item that lasts three minutes."}),
+n(66175,{cost={{"i",85267,1}},cr=66172,description="Each tree is a one-time use vanity item that lasts three minutes."}),
 n(65916,{cost={{"i",85216,1}},description="Enigma Seeds will result in a Fool's Cap, Green Tea Leaf, Rain Poppy, Silkweed, Snow Lily or a Golden Lotus being grown in the plot. As with herbing, Golden Lotus will result in only 1 received, while the rest 2-4 will be received. Unlike gathering them in the wild, however, Golden Lotuses harvested from an Enigma Seed will not give the [Luck of the Lotus] buff.",g={
 i(79011,{providers={{"o",209355}},q=1}),
 i(72234,{providers={{"o",209349}},q=1}),
@@ -6456,13 +6456,13 @@ i(72238,{providers={{"o",209354}},q=2}),
 i(72237,{providers={{"o",209353}},q=1}),
 i(72235,{providers={{"o",209350}},q=1}),
 i(79010,{providers={{"o",209351}},q=1})}}),
-n(65989,{cost={{"i",85217,1}},crs={65986},g={
+n(65989,{cost={{"i",85217,1}},cr=65986,g={
 i(74250,{q=2}),
 i(74249,{q=1})}}),
 i(85219,{b=1,crs={66152,66161},description="This seed is acquired by harvesting crops at Sunsong Ranch, albeit very rarely.",f=55,q=3,g={
 p(650,{itemID=85220,npcID=63365,q=3,spellID=123778})}}),
 i(97988,{awp=50300,b=1,description="Can only be harvested along with normal crops or Portal Shard crops.",lvl=90,phase=53,q=1,rwp=70003}),
-n(67482,{cost={{"i",91806,1}},crs={67446},phase=51,g={
+n(67482,{cost={{"i",91806,1}},cr=67446,phase=51,g={
 i(91865,{b=1,f=55,q=1,r=2}),
 i(91866,{b=1,f=55,q=1,r=2}),
 i(91864,{b=1,f=55,q=1,r=2}),
@@ -6471,19 +6471,19 @@ i(91863,{b=1,f=55,q=1,r=1}),
 i(91860,{b=1,f=55,q=1,r=2}),
 i(91861,{b=1,f=55,q=1,r=1}),
 i(91862,{b=1,f=55,q=1,r=1})}}),
-n(66016,{cost={{"i",89202,1}},crs={66013},g={
+n(66016,{cost={{"i",89202,1}},cr=66013,g={
 i(72120,{q=1}),
 i(72163,{q=3})}}),
-n(65973,{cost={{"i",85215,1}},crs={65965},g={
+n(65973,{cost={{"i",85215,1}},cr=65965,g={
 i(72094,{q=2}),
 i(72092,{q=1}),
 i(72103,{q=2})}}),
-n(66043,{cost={{"i",89233,1}},crs={66040},description="This is the without a doubt the most efficient way to farm motes as a solo player every day. The rest of the seeds are trash in comparison.",g={
+n(66043,{cost={{"i",89233,1}},cr=66040,description="This is the without a doubt the most efficient way to farm motes as a solo player every day. The rest of the seeds are trash in comparison.",g={
 i(89112,{b=1,q=1})}}),
-n(66192,{cost={{"i",85268,1}},crs={66189},description="Each tree is a one-time use vanity item that lasts three minutes."}),
-n(66006,{cost={{"i",89197,1}},crs={66003},g={
+n(66192,{cost={{"i",85268,1}},cr=66189,description="Each tree is a one-time use vanity item that lasts three minutes."}),
+n(66006,{cost={{"i",89197,1}},cr=66003,g={
 i(72988,{q=1})}}),
-n(66173,{cost={{"i",85269,1}},crs={66171},description="Each tree is a one-time use vanity item that lasts three minutes."}),
+n(66173,{cost={{"i",85269,1}},cr=66171,description="Each tree is a one-time use vanity item that lasts three minutes."}),
 n(58567,{cost={{"i",79102,1}},crs={58566,60113,63157},g={
 i(74840,{q=1})}}),
 n(66113,{cost={{"i",89328,1}},crs={66108,66109,66112},g={
@@ -6509,372 +6509,372 @@ i(85497,{b=1,description="Once you hit Best Friend with Sho you receive this in 
 p(1042,{b=1,itemID=85222,npcID=63370,q=3,spellID=123784})}}),
 s(273989,90042,{b=1,description="Once you hit Best Friend with Old Hillpaw you receive this in the mail.",f=4,loc=40,minReputation={1276,6},q=1})}),
 h(-45,{
-q(31937,{coords=3760532005180,description="You never have to loot a Vintage Bug Sprayer ever again!",providers={{"o",215162}},qss={89813},sourceQuests={30523}}),
-q(31329,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,5},qss={86436}}),
-q(30252,{coords=3760520004810,qgs={58721},g={
+q(31937,{coords=3760532005180,description="You never have to loot a Vintage Bug Sprayer ever again!",providers={{"o",215162}},qs=89813,sourceQuest=30523}),
+q(31329,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,5},qs=86436}),
+q(30252,{coords=3760520004810,qg=58721,g={
 qo(1,{coords=3760520004860,providers={{"n",58719}}})}}),
-q(30534,{coords=3760521004900,description="Also requires reputation level of \"Best Friends\" with whomever you want assisting you on the farm.",minReputation={1272,42000},providers={{"o",215705}},sourceQuests={30529},g={
+q(30534,{coords=3760521004900,description="Also requires reputation level of \"Best Friends\" with whomever you want assisting you on the farm.",minReputation={1272,42000},providers={{"o",215705}},sourceQuest=30529,g={
 qo(1,{providers={{"n",57298},{"n",57402},{"n",58647},{"n",58705},{"n",58706},{"n",58707},{"n",58708},{"n",58709},{"n",58710},{"n",58761}}})}}),
-q(32189,{awp=50100,coords=3760528005200,description="Only available on days that Barnaby Fletcher is visiting the Market.",phase=51,qgs={58718}}),
-q(31341,{coords=3760530005200,qgs={58709},sourceQuests={31340},g={
+q(32189,{awp=50100,coords=3760528005200,description="Only available on days that Barnaby Fletcher is visiting the Market.",phase=51,qg=58718}),
+q(31341,{coords=3760530005200,qg=58709,sourceQuest=31340,g={
 qo(1,{coords=3760298004240,providers={{"i",86465},{"n",64389}}})}}),
-q(31538,{coords=3760530005160,minReputation={1275,5},qgs={58647},sourceQuests={31537},g={
+q(31538,{coords=3760530005160,minReputation={1275,5},qg=58647,sourceQuest=31537,g={
 qo(1,{coords=3760552005080,providers={{"i",87763},{"n",56133}}})}}),
-q(31325,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,2},qss={86433}}),
-q(31328,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,4},qss={86435}}),
-q(31323,{coords=3760536005260,minReputation={1273,5},qgs={58710},sourceQuests={31322},g={
+q(31325,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,2},qs=86433}),
+q(31328,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,4},qs=86435}),
+q(31323,{coords=3760536005260,minReputation={1273,5},qg=58710,sourceQuest=31322,g={
 qo(1,{cost={{"i",75038,20}}})}}),
-q(31320,{coords=3760536005260,minReputation={1273,2},qgs={58710},g={
-qo(1,{coords=3760550005040,crs={64319},providers={{"i",81407}}})}}),
-q(31322,{coords=3760536005260,minReputation={1273,4},qgs={58710},sourceQuests={31321},g={
+q(31320,{coords=3760536005260,minReputation={1273,2},qg=58710,g={
+qo(1,{coords=3760550005040,cr=64319,providers={{"i",81407}}})}}),
+q(31322,{coords=3760536005260,minReputation={1273,4},qg=58710,sourceQuest=31321,g={
 qo(1,{cost={{"i",75037,10}}})}}),
-q(31321,{coords=3760536005260,minReputation={1273,3},qgs={58710},sourceQuests={31320},g={
-qo(1,{coords=3760550005040,crs={64319},providers={{"i",81415}}})}}),
-q(31537,{coords=3760530005160,minReputation={1275,4},qgs={58647},sourceQuests={31534},g={
+q(31321,{coords=3760536005260,minReputation={1273,3},qg=58710,sourceQuest=31320,g={
+qo(1,{coords=3760550005040,cr=64319,providers={{"i",81415}}})}}),
+q(31537,{coords=3760530005160,minReputation={1275,4},qg=58647,sourceQuest=31534,g={
 qo(1,{coords=3760536005260,providers={{"i",87558},{"n",58710}}}),
 qo(2,{coords=3760530005200,providers={{"i",87558},{"n",58717}}}),
 qo(3,{coords=3760522004880,providers={{"i",87558},{"n",58646}}}),
 qo(4,{coords=3760546004700,providers={{"i",87558},{"n",64597}}})}}),
-q(30517,{coords=3760522004880,minReputation={1272,25500},qgs={58646},sourceQuests={31946}}),
-q(30518,{coords=3760522004880,qgs={58646},sourceQuests={30517},g={
+q(30517,{coords=3760522004880,minReputation={1272,25500},qg=58646,sourceQuest=31946}),
+q(30518,{coords=3760522004880,qg=58646,sourceQuest=30517,g={
 qo(1,{coords=3760508003740,providers={{"n",59491}}})}}),
-q(31947,{coords=3760522004880,qgs={58646},sourceQuests={30518},g={
+q(31947,{coords=3760522004880,qg=58646,sourceQuest=30518,g={
 qo(1,{coords=3760520004860,cost={{"i",79102,3}},providers={{"n",59990}}}),
 qo(2,{coords=3760520004860,providers={{"n",58567},{"n",60113},{"n",63157}}}),
 qo(3,{cost={{"i",74840,15}}})}}),
-q(30516,{coords=3760387005170,minReputation={1272,9000},qgs={57385},sourceQuests={30260},g={
+q(30516,{coords=3760387005170,minReputation={1272,9000},qg=57385,sourceQuest=30260,g={
 qo(1,{coords=3760362005330,providers={{"i",80122},{"o",210945},{"o",211117}}})}}),
-q(30260,{coords=3760522004880,qgs={58646},sourceQuests={30257}}),
-q(30524,{coords=3760417003010,qgs={58705},sourceQuests={30523},g={
+q(30260,{coords=3760522004880,qg=58646,sourceQuest=30257}),
+q(30524,{coords=3760417003010,qg=58705,sourceQuest=30523,g={
 qo(1,{coords=3760431002960,providers={{"i",80136},{"o",210961},{"o",211120},{"o",211122}}})}}),
-q(30523,{coords=3760522004880,minReputation={1272,21000},qgs={58646},sourceQuests={30516}}),
-q(30529,{coords=3760522004880,description="Must have all Tillers votes collected to start this quest.",minReputation={1272,42000},qgs={58646},sourceQuests={30528}}),
-q(30521,{coords=3760522004880,minReputation={1272,37800},qgs={58646}}),
-q(30522,{coords=3760447003410,qgs={57402},sourceQuests={30521},g={
+q(30523,{coords=3760522004880,minReputation={1272,21000},qg=58646,sourceQuest=30516}),
+q(30529,{coords=3760522004880,description="Must have all Tillers votes collected to start this quest.",minReputation={1272,42000},qg=58646,sourceQuest=30528}),
+q(30521,{coords=3760522004880,minReputation={1272,37800},qg=58646}),
+q(30522,{coords=3760447003410,qg=57402,sourceQuest=30521,g={
 qo(1,{coords=3760380004300,providers={{"n",59505}}})}}),
-q(30525,{coords=3760522004880,qgs={58646},sourceQuests={30522},g={
+q(30525,{coords=3760522004880,qg=58646,sourceQuest=30522,g={
 qo(1,{coords=3760447002060,providers={{"i",80140},{"o",210968}}}),
 qo(2,{coords=3760484001840,providers={{"i",80141},{"o",210969}}}),
 qo(3,{coords=3760393001820,providers={{"i",80142},{"o",210970}}}),
 qo(4,{coords=3760425002250,providers={{"i",80143},{"o",210971}}})}}),
-q(30527,{coords=3760522004880,qgs={58646},sourceQuests={30525},g={
+q(30527,{coords=3760522004880,qg=58646,sourceQuest=30525,g={
 qo(1,{coords=3760520004860,cost={{"i",89329,4}},providers={{"n",59990}}}),
 qo(2,{coords=3760520004860,providers={{"n",66123},{"n",66128},{"n",66129}}}),
 qo(3,{cost={{"i",74848,20}}})}}),
-q(30528,{coords=3760522004880,qgs={58646},sourceQuests={30527},g={
+q(30528,{coords=3760522004880,qg=58646,sourceQuest=30527,g={
 qo(1,{coords=3760324002040,providers={{"n",59567}}})}}),
-q(32682,{coords=3760546004700,description="Must also have a fully unlocked farm.",minReputation={1272,42000},qgs={64597},sourceQuests={30529}}),
-q(31313,{coords={3760417003010,3760528005180},qgs={58705},sourceQuests={31312},g={
+q(32682,{coords=3760546004700,description="Must also have a fully unlocked farm.",minReputation={1272,42000},qg=64597,sourceQuest=30529}),
+q(31313,{coords={3760417003010,3760528005180},qg=58705,sourceQuest=31312,g={
 qo(1,{coords=3760542004460,providers={{"n",64312}}}),
 qo(2,{coords=3760552004740,providers={{"n",64315}}}),
 qo(3,{coords=3760562004520,providers={{"n",64313}}}),
 qo(4,{coords=3760546004700,providers={{"n",64327}}})}}),
-q(30535,{coords=3760522004880,qgs={58646},sourceQuests={30252},g={
-qo(2,{coords=3760528005200,crs={58718},providers={{"i",80295}}})}}),
-q(30254,{coords=3760522004880,qgs={58646},sourceQuests={30535},g={
+q(30535,{coords=3760522004880,qg=58646,sourceQuest=30252,g={
+qo(2,{coords=3760528005200,cr=58718,providers={{"i",80295}}})}}),
+q(30254,{coords=3760522004880,qg=58646,sourceQuest=30535,g={
 qo(1,{coords=3760520004840,providers={{"n",59985}}}),
-qo(2,{coords=3760520004840,crs={59990},providers={{"i",80302}}})}}),
-q(30255,{coords=3760522004880,qgs={58646},sourceQuests={30254},g={
+qo(2,{coords=3760520004840,cr=59990,providers={{"i",80302}}})}}),
+q(30255,{coords=3760522004880,qg=58646,sourceQuest=30254,g={
 qo(1,{coords=3760520004840,providers={{"i",59987},{"i",79104}}})}}),
-q(30256,{coords=3760522004880,qgs={58646},sourceQuests={30255},g={
+q(30256,{coords=3760522004880,qg=58646,sourceQuest=30255,g={
 qo(1,{coords=3760520004840,crs={59833,59991},providers={{"i",80314}}}),
 ach(7292)}}),
-q(30257,{coords=3760522004880,qgs={58646},sourceQuests={30256},g={
+q(30257,{coords=3760522004880,qg=58646,sourceQuest=30256,g={
 qo(1,{coords=3760528004810,providers={{"i",79269},{"o",210582}}})}}),
-q(31945,{coords=3760532005160,qgs={58706},sourceQuests={30257},g={
+q(31945,{coords=3760532005160,qg=58706,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",80591,1}},providers={{"n",59990}}}),
 qo(2,{coords=3760520004860,providers={{"n",63160},{"n",63164},{"n",63165}}}),
 qo(3,{cost={{"i",74843,5}}})}}),
-q(30526,{coords=3760424005020,minReputation={1272,21600},qgs={59533},g={
-qo(1,{coords=3760290003800,crs={64309},providers={{"i",80144}}})}}),
-q(31338,{coords=3760530005200,minReputation={1277,3},qgs={58709},g={
+q(30526,{coords=3760424005020,minReputation={1272,21600},qg=59533,g={
+qo(1,{coords=3760290003800,cr=64309,providers={{"i",80144}}})}}),
+q(31338,{coords=3760530005200,minReputation={1277,3},qg=58709,g={
 qo(1,{coords=3760349103834,providers={{"i",86446},{"n",64385}}})}}),
-q(31339,{coords=3760530005200,minReputation={1277,4},qgs={58709},sourceQuests={31338},g={
+q(31339,{coords=3760530005200,minReputation={1277,4},qg=58709,sourceQuest=31338,g={
 qo(1,{coords=3760350003860,providers={{"i",86446},{"n",64386}}})}}),
-q(31531,{coords=3760531005200,minReputation={1278,4},qgs={58708},sourceQuests={31529},g={
+q(31531,{coords=3760531005200,minReputation={1278,4},qg=58708,sourceQuest=31529,g={
 qo(1,{coords=3760454001820,providers={{"n",59528}}})}}),
-q(31529,{coords=3760531005200,minReputation={1278,3},qgs={58708},g={
+q(31529,{coords=3760531005200,minReputation={1278,3},qg=58708,g={
 qo(1,{coords=3760440002260,providers={{"n",59513},{"n",59514},{"n",59515}}})}}),
-q(31532,{coords=3760531005200,minReputation={1278,5},qgs={58708},sourceQuests={31531},g={
+q(31532,{coords=3760531005200,minReputation={1278,5},qg=58708,sourceQuest=31531,g={
 qo(1,{coords=3760466001660,providers={{"n",64937}}})}}),
-q(30258,{coords=3760522004880,qgs={58646},sourceQuests={31945}}),
-q(30259,{coords=3760442003420,qgs={57401},sourceQuests={30258},g={
+q(30258,{coords=3760522004880,qg=58646,sourceQuest=31945}),
+q(30259,{coords=3760442003420,qg=57401,sourceQuest=30258,g={
 qo(1,{coords=3760432003940,providers={{"i",80116},{"o",210938},{"o",210942}}})}}),
-q(31946,{coords=3760442003420,qgs={57401},sourceQuests={30258},g={
+q(31946,{coords=3760442003420,qg=57401,sourceQuest=30258,g={
 qo(1,{coords=3760520004860,cost={{"i",80590,2}},providers={{"n",59990}}}),
 qo(2,{coords=3760520004860,providers={{"n",63154},{"n",63156},{"n",63158}}}),
 qo(3,{cost={{"i",74841,10}}})}}),
-q(30519,{coords=3760523004880,minReputation={1272,29400},qgs={58646}}),
-q(31948,{coords=3760547004700,qgs={64597},sourceQuests={30519},g={
+q(30519,{coords=3760523004880,minReputation={1272,29400},qg=58646}),
+q(31948,{coords=3760547004700,qg=64597,sourceQuest=30519,g={
 qo(1,{coords=3760566002200,providers={{"i",89902},{"i",89903}}})}}),
-q(31949,{coords=3760547004700,qgs={64597},sourceQuests={31948},g={
+q(31949,{coords=3760547004700,qg=64597,sourceQuest=31948,g={
 qo(1,{coords=3760520004860,cost={{"i",89326,3}},providers={{"n",59990}}}),
 qo(2,{coords=3760520004860,providers={{"n",66080},{"n",66084},{"n",66085}}}),
 qo(3,{cost={{"i",74846,15}}})}}),
-q(31340,{coords=3760530005200,minReputation={1277,5},qgs={58709},sourceQuests={31339},g={
+q(31340,{coords=3760530005200,minReputation={1277,5},qg=58709,sourceQuest=31339,g={
 qo(1,{coords=3760302004360,providers={{"n",64391}}})}}),
-q(31314,{coords={3760417003010,3760528005180},qgs={58705},sourceQuests={31313},g={
+q(31314,{coords={3760417003010,3760528005180},qg=58705,sourceQuest=31313,g={
 i(86428,{b=1,description="Contains a number of Pandarian rare quality Gems.",q=3})}}),
-q(32198,{awp=50100,coords=3760532005140,description="Available only on days where Barnaby Fletcher is in Halfhill.",phase=51,qgs={67565},sourceQuests={32189},g={
+q(32198,{awp=50100,coords=3760532005140,description="Available only on days where Barnaby Fletcher is in Halfhill.",phase=51,qg=67565,sourceQuest=32189,g={
 i(91806,{b=1,f=55,q=1})}}),
-q(31938,{coords=3760532005180,qss={89814},sourceQuests={30529}}),
-q(31936,{coords=3760517004870,description="You never have to loot a Rusty Watering Can ever again!",providers={{"o",215135}},qss={89812},sourceQuests={30516}}),
-q(31534,{coords=3760530005160,minReputation={1275,3},qgs={58647},g={
-qo(1,{coords={3760446003400,3760530005170},crs={57402},providers={{"i",87554}}}),
-qo(2,{coords=3760532005180,crs={58706},providers={{"i",87555}}}),
-qo(3,{coords={3760416003000,3760528005180},crs={58705},providers={{"i",87556}}}),
-qo(4,{coords={3760482003380,3760483003390},crs={57298},providers={{"i",87553}}})}}),
-q(31315,{coords=3770315005330,providers={{"o",213767}},qis={86421},sourceQuests={31314},g={
+q(31938,{coords=3760532005180,qs=89814,sourceQuest=30529}),
+q(31936,{coords=3760517004870,description="You never have to loot a Rusty Watering Can ever again!",providers={{"o",215135}},qs=89812,sourceQuest=30516}),
+q(31534,{coords=3760530005160,minReputation={1275,3},qg=58647,g={
+qo(1,{coords={3760446003400,3760530005170},cr=57402,providers={{"i",87554}}}),
+qo(2,{coords=3760532005180,cr=58706,providers={{"i",87555}}}),
+qo(3,{coords={3760416003000,3760528005180},cr=58705,providers={{"i",87556}}}),
+qo(4,{coords={3760482003380,3760483003390},cr=57298,providers={{"i",87553}}})}}),
+q(31315,{coords=3770315005330,providers={{"o",213767}},qi=86421,sourceQuest=31314,g={
 ach(7296)}}),
-q(31312,{coords=3760434002910,crs={59639},description="Requires a reputation level of Exalted with The Tillers and Best Friend with all Halfhill farmers to drop.",minReputation={1272,42000},qss={86404}}),
-q(31372,{coords=3900870006080,isBreadcrumb=1,qgs={64036},r=2,u=2}),
-q(31374,{coords=3900604002280,isBreadcrumb=1,qgs={64011},r=1,u=2}),
-q(31326,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,3},qss={86434}}),
-q(31672,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31312,{coords=3760434002910,cr=59639,description="Requires a reputation level of Exalted with The Tillers and Best Friend with all Halfhill farmers to drop.",minReputation={1272,42000},qs=86404}),
+q(31372,{coords=3900870006080,isBreadcrumb=1,qg=64036,r=2,u=2}),
+q(31374,{coords=3900604002280,isBreadcrumb=1,qg=64011,r=1,u=2}),
+q(31326,{crs={59119,59120,59121,59122,59123,59124,59125,59126,59127,59128,59129,59130,59131,59132,59133,59134,59135},minReputation={1280,3},qs=86434}),
+q(31672,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",80592,1}},providers={{"n",59990}}})}}),
-q(31942,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31942,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",89329,1}},providers={{"n",59990}}})}}),
-q(31673,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31673,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",80593,1}},providers={{"n",59990}}})}}),
-q(30337,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(30337,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{providers={{"i",79885}}}),
 qo(2,{providers={{"i",79885}}}),
 qo(3,{providers={{"i",79885}}}),
 qo(4,{providers={{"i",79885}}})}}),
-q(31941,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31941,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",89328,1}},providers={{"n",59990}}})}}),
-q(30335,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(30335,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760298003340,providers={{"n",59119},{"n",59120},{"n",59121},{"n",59122},{"n",59123},{"n",59124},{"n",59125}}})}}),
-q(30334,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(30334,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760330002730,providers={{"i",79824},{"o",210763},{"o",210764},{"o",210765},{"o",210766},{"o",210767},{"o",210768},{"o",210769}}})}}),
-q(31670,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31670,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",80590,1}},providers={{"n",59990}}})}}),
-q(31669,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31669,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",79102,1}},providers={{"n",59990}}})}}),
-q(30336,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(30336,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760308004800,providers={{"n",59126},{"n",59127},{"n",59128},{"n",59129},{"n",59130}}})}}),
-q(30333,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(30333,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760486001880,providers={{"n",59516}}})}}),
-q(31674,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31674,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",80594,1}},providers={{"n",59990}}})}}),
-q(31675,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31675,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",80595,1}},providers={{"n",59990}}})}}),
-q(31943,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31943,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",89326,1}},providers={{"n",59990}}})}}),
-q(31671,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qgs={58646},sourceQuests={30257},g={
+q(31671,{coords=3760522004880,isDaily=1,maxReputation={1272,42000},qg=58646,sourceQuest=30257,g={
 qo(1,{coords=3760520004860,cost={{"i",80591,1}},providers={{"n",59990}}})}}),
-q(30402,{coords={3760344004680,3760530005200},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1277,6},qgs={58709},sourceQuests={30257},g={
+q(30402,{coords={3760344004680,3760530005200},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1277,6},qg=58709,sourceQuest=30257,g={
 qo(1,{cost={{"i",74647,5}}})}}),
-q(30471,{coords=3760527005040,isDaily=1,maxReputation={1277,6},qgs={64464},sourceQuests={30257},g={
-qo(1,{coords=3760330002720,crs={59124},providers={{"i",79827}}})}}),
-q(30324,{coords=3760530005200,isDaily=1,maxReputation={1277,6},qgs={58709},sourceQuests={30257},g={
+q(30471,{coords=3760527005040,isDaily=1,maxReputation={1277,6},qg=64464,sourceQuest=30257,g={
+qo(1,{coords=3760330002720,cr=59124,providers={{"i",79827}}})}}),
+q(30324,{coords=3760530005200,isDaily=1,maxReputation={1277,6},qg=58709,sourceQuest=30257,g={
 qo(1,{coords=3760298003340,providers={{"n",59119},{"n",59120},{"n",59121},{"n",59122},{"n",59123},{"n",59124},{"n",59125}}})}}),
-q(30386,{coords={3760316005800,3760530005160},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1275,6},qgs={58647},sourceQuests={30257},g={
+q(30386,{coords={3760316005800,3760530005160},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1275,6},qg=58647,sourceQuest=30257,g={
 qo(1,{cost={{"i",74651,5}}})}}),
-q(30474,{coords=3760527005040,isDaily=1,maxReputation={1275,6},qgs={64464},sourceQuests={30257},g={
+q(30474,{coords=3760527005040,isDaily=1,maxReputation={1275,6},qg=64464,sourceQuest=30257,g={
 qo(1,{coords=3760298003340,crs={59119,59120,59121,59122,59123,59124,59125},providers={{"i",79871}}})}}),
-q(30327,{coords=3760530005160,isDaily=1,maxReputation={1275,6},qgs={58647},sourceQuests={30257},g={
+q(30327,{coords=3760530005160,isDaily=1,maxReputation={1275,6},qg=58647,sourceQuest=30257,g={
 qo(1,{coords=3760323003510,providers={{"o",210760}}})}}),
-q(30421,{coords={3760482003380,3760483003390},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1283,6},qgs={57298},sourceQuests={30257},g={
+q(30421,{coords={3760482003380,3760483003390},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1283,6},qg=57298,sourceQuest=30257,g={
 qo(1,{cost={{"i",74654,5}}})}}),
-q(30475,{coords=3760527005040,isDaily=1,maxReputation={1283,6},qgs={64464},sourceQuests={30257},g={
-qo(1,{coords=3760530005140,crs={58712},providers={{"i",80232},{"i",80233}}}),
-i(80232,{crs={59641},q=1})}}),
-q(30317,{coords=3760483003390,isDaily=1,maxReputation={1283,6},qgs={57298},sourceQuests={30257},g={
-qo(1,{coords=3760564605035,crs={60231},providers={{"n",59574}}})}}),
-q(30427,{coords={3760416003000,3760528005180},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1282,6},qgs={58705},sourceQuests={30257},g={
+q(30475,{coords=3760527005040,isDaily=1,maxReputation={1283,6},qg=64464,sourceQuest=30257,g={
+qo(1,{coords=3760530005140,cr=58712,providers={{"i",80232},{"i",80233}}}),
+i(80232,{cr=59641,q=1})}}),
+q(30317,{coords=3760483003390,isDaily=1,maxReputation={1283,6},qg=57298,sourceQuest=30257,g={
+qo(1,{coords=3760564605035,cr=60231,providers={{"n",59574}}})}}),
+q(30427,{coords={3760416003000,3760528005180},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1282,6},qg=58705,sourceQuest=30257,g={
 qo(1,{cost={{"i",74655,5}}})}}),
-q(30473,{coords=3760527005040,isDaily=1,maxReputation={1282,6},qgs={64464},sourceQuests={30257},g={
-qo(1,{coords=3760330002720,crs={59124},providers={{"i",79828}}})}}),
-q(30326,{coords=3760528005180,isDaily=1,maxReputation={1282,6},qgs={58705},sourceQuests={30257},g={
+q(30473,{coords=3760527005040,isDaily=1,maxReputation={1282,6},qg=64464,sourceQuest=30257,g={
+qo(1,{coords=3760330002720,cr=59124,providers={{"i",79828}}})}}),
+q(30326,{coords=3760528005180,isDaily=1,maxReputation={1282,6},qg=58705,sourceQuest=30257,g={
 qo(1,{coords=3760316002880,crs={59131,59132,59133,59134,59135},providers={{"i",79866}}})}}),
-q(30390,{coords=3760532005180,description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1281,6},qgs={58706},sourceQuests={30257},g={
+q(30390,{coords=3760532005180,description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1281,6},qg=58706,sourceQuest=30257,g={
 qo(1,{cost={{"i",74644,5}}})}}),
-q(30479,{coords=3760527005040,isDaily=1,maxReputation={1281,6},qgs={64464},sourceQuests={30257},g={
+q(30479,{coords=3760527005040,isDaily=1,maxReputation={1281,6},qg=64464,sourceQuest=30257,g={
 qo(1,{coords={3760379003850,3760425004150,3760465004890},providers={{"i",80231},{"o",211025}}})}}),
-q(30322,{coords=3760532005180,isDaily=1,maxReputation={1281,6},qgs={58706},sourceQuests={30257},g={
-qo(1,{coords=3760566004700,crs={59581},providers={{"i",80213}}}),
-qo(2,{coords=3760562004700,crs={59583},providers={{"i",80214}}}),
-qo(3,{coords=3760552005060,crs={59582},providers={{"i",80215}}}),
-qo(4,{coords=3760556005200,crs={59585},providers={{"i",80216}}})}}),
-q(30414,{coords={3760446003400,3760530005170},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1279,6},qgs={57402},sourceQuests={30257},g={
+q(30322,{coords=3760532005180,isDaily=1,maxReputation={1281,6},qg=58706,sourceQuest=30257,g={
+qo(1,{coords=3760566004700,cr=59581,providers={{"i",80213}}}),
+qo(2,{coords=3760562004700,cr=59583,providers={{"i",80214}}}),
+qo(3,{coords=3760552005060,cr=59582,providers={{"i",80215}}}),
+qo(4,{coords=3760556005200,cr=59585,providers={{"i",80216}}})}}),
+q(30414,{coords={3760446003400,3760530005170},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1279,6},qg=57402,sourceQuest=30257,g={
 qo(1,{cost={{"i",74642,5}}})}}),
-q(30477,{coords=3760527005040,isDaily=1,maxReputation={1279,6},qgs={64464},sourceQuests={30257},g={
-qo(1,{coords=3760436002960,crs={59639},providers={{"i",80228}}})}}),
-q(30319,{coords=3760530005170,isDaily=1,maxReputation={1279,6},qgs={57402},sourceQuests={30257},g={
+q(30477,{coords=3760527005040,isDaily=1,maxReputation={1279,6},qg=64464,sourceQuest=30257,g={
+qo(1,{coords=3760436002960,cr=59639,providers={{"i",80228}}})}}),
+q(30319,{coords=3760530005170,isDaily=1,maxReputation={1279,6},qg=57402,sourceQuest=30257,g={
 qo(1,{coords=3760396004580,providers={{"n",59530}}})}}),
-q(30439,{coords=3760536005260,description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1273,6},qgs={58710},sourceQuests={30257},g={
+q(30439,{coords=3760536005260,description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1273,6},qg=58710,sourceQuest=30257,g={
 qo(1,{cost={{"i",74643,5}}})}}),
-q(30478,{coords=3760527005040,isDaily=1,maxReputation={1273,6},qgs={64464},sourceQuests={30257},g={
-qo(1,{coords=3760530005200,crs={58717},providers={{"i",80234},{"i",80235},{"i",80236}}}),
+q(30478,{coords=3760527005040,isDaily=1,maxReputation={1273,6},qg=64464,sourceQuest=30257,g={
+qo(1,{coords=3760530005200,cr=58717,providers={{"i",80234},{"i",80235},{"i",80236}}}),
 o(211020,{coords=3760527004790,g={
 i(80234,{q=1})}}),
 o(211022,{coords=3760528004790,g={
 i(80235,{q=1})}})}}),
-q(30321,{coords=3760536005260,isDaily=1,maxReputation={1273,6},qgs={58710},sourceQuests={30257},g={
+q(30321,{coords=3760536005260,isDaily=1,maxReputation={1273,6},qg=58710,sourceQuest=30257,g={
 qo(1,{coords=3760386005160,providers={{"n",57306},{"n",57308}}})}}),
-q(30396,{coords={3760310005300,3760531005190},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1276,6},qgs={58707},sourceQuests={30257},g={
+q(30396,{coords={3760310005300,3760531005190},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1276,6},qg=58707,sourceQuest=30257,g={
 qo(1,{cost={{"i",74649,5}}})}}),
-q(30476,{coords=3760527005040,isDaily=1,maxReputation={1276,6},qgs={64464},sourceQuests={30257},g={
+q(30476,{coords=3760527005040,isDaily=1,maxReputation={1276,6},qg=64464,sourceQuest=30257,g={
 qo(1,{coords=3760432002800,providers={{"i",80229},{"o",211021}}})}}),
-q(30318,{coords=3760531005190,isDaily=1,maxReputation={1276,6},qgs={58707},sourceQuests={30257},g={
-qo(1,{coords=3760324005120,crs={58918},providers={{"i",80223}}})}}),
-q(30408,{coords={3760296003060,3760531005200},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1278,6},qgs={58708},sourceQuests={30257},g={
+q(30318,{coords=3760531005190,isDaily=1,maxReputation={1276,6},qg=58707,sourceQuest=30257,g={
+qo(1,{coords=3760324005120,cr=58918,providers={{"i",80223}}})}}),
+q(30408,{coords={3760296003060,3760531005200},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1278,6},qg=58708,sourceQuest=30257,g={
 qo(1,{cost={{"i",74645,5}}})}}),
-q(30472,{coords=3760527005040,isDaily=1,maxReputation={1278,6},qgs={64464},sourceQuests={30257},g={
+q(30472,{coords=3760527005040,isDaily=1,maxReputation={1278,6},qg=64464,sourceQuest=30257,g={
 qo(1,{coords=3760297003450,providers={{"i",79870},{"o",210873}}})}}),
-q(30325,{coords=3760531005200,isDaily=1,maxReputation={1278,6},qgs={58708},sourceQuests={30257},g={
+q(30325,{coords=3760531005200,isDaily=1,maxReputation={1278,6},qg=58708,sourceQuest=30257,g={
 qo(1,{coords=3760298003390,providers={{"o",210955}}}),
 qo(2,{coords=3760298003430,providers={{"o",210890}}}),
 qo(3,{coords=3760300003560,providers={{"n",59123}}})}}),
-q(30433,{coords={3760450003380,3760530005180},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1280,6},qgs={58761},sourceQuests={30257},g={
+q(30433,{coords={3760450003380,3760530005180},description="This quest becomes available when you have the food in your inventory.",isDaily=1,maxReputation={1280,6},qg=58761,sourceQuest=30257,g={
 qo(1,{cost={{"i",74652,5}}})}}),
-q(30470,{coords=3760527005040,isDaily=1,maxReputation={1280,6},qgs={64464},sourceQuests={30257},g={
+q(30470,{coords=3760527005040,isDaily=1,maxReputation={1280,6},qg=64464,sourceQuest=30257,g={
 qo(1,{coords={3760389001660,3760452001950,3760489001920},providers={{"i",80134},{"o",210958},{"o",210959},{"o",210960}}})}}),
-q(30323,{coords=3760530005180,isDaily=1,maxReputation={1280,6},qgs={58761},sourceQuests={30257},g={
+q(30323,{coords=3760530005180,isDaily=1,maxReputation={1280,6},qg=58761,sourceQuest=30257,g={
 qo(1,{coords={3760400002060,3760448002320,3760476001980},crs={59513,59514,59515},providers={{"i",80138}}}),
 qo(2,{coords={3760400002060,3760448002320,3760476001980},crs={59513,59514,59515},providers={{"i",80137}}}),
 qo(3,{coords={3760400002060,3760448002320,3760476001980},crs={59513,59514,59515},providers={{"i",80139}}})}}),
-q(32642,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=1,sourceQuests={32682},g={
+q(32642,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=1,sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",80593,8}},providers={{"n",59990}}})}}),
-q(32643,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1375,42000},phase=52,providers={{"o",218750},{"o",218765}},r=1,sourceQuests={32642},g={
+q(32643,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1375,42000},phase=52,providers={{"o",218750},{"o",218765}},r=1,sourceQuest=32642,g={
 qo(1,{coords=3760520004860,providers={{"n",63223},{"n",63228},{"n",63229}}}),
 qo(2,{cost={{"i",74844,40}}})}}),
-q(32944,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=2,sourceQuests={32682},g={
+q(32944,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=2,sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",80590,8}},providers={{"n",59990}}})}}),
-q(32945,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1387,42000},phase=52,providers={{"o",218750},{"o",218765}},r=2,sourceQuests={32944},g={
+q(32945,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1387,42000},phase=52,providers={{"o",218750},{"o",218765}},r=2,sourceQuest=32944,g={
 qo(1,{coords=3760520004860,providers={{"n",63154},{"n",63156},{"n",63158}}}),
 qo(2,{cost={{"i",74841,40}}})}}),
-q(32647,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuests={32682},g={
+q(32647,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",80595,8}},providers={{"n",59990}}})}}),
-q(32648,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1269,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuests={32647},g={
+q(32648,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1269,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuest=32647,g={
 qo(1,{coords=3760520004860,providers={{"n",63260},{"n",63264},{"n",63265}}}),
 qo(2,{cost={{"i",74850,40}}})}}),
-q(32645,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=2,sourceQuests={32682},g={
+q(32645,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=2,sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",89326,8}},providers={{"n",59990}}})}}),
-q(32646,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1376,42000},phase=52,providers={{"o",218750},{"o",218765}},r=2,sourceQuests={32645},g={
+q(32646,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1376,42000},phase=52,providers={{"o",218750},{"o",218765}},r=2,sourceQuest=32645,g={
 qo(1,{coords=3760520004860,providers={{"n",66080},{"n",66084},{"n",66085}}}),
 qo(2,{cost={{"i",74846,40}}})}}),
-q(32649,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuests={32682},g={
+q(32649,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",79102,8}},providers={{"n",59990}}})}}),
-q(32650,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1270,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuests={32649},g={
+q(32650,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1270,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuest=32649,g={
 qo(1,{providers={{"n",58567},{"n",60113},{"n",63157}}}),
 qo(2,{cost={{"i",74840,40}}})}}),
-q(32942,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=1,sourceQuests={32682},g={
+q(32942,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},r=1,sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",80591,8}},providers={{"n",59990}}})}}),
-q(32943,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1388,42000},phase=52,providers={{"o",218750},{"o",218765}},r=1,sourceQuests={32942},g={
+q(32943,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1388,42000},phase=52,providers={{"o",218750},{"o",218765}},r=1,sourceQuest=32942,g={
 qo(1,{providers={{"n",63160},{"n",63164},{"n",63165}}}),
 qo(2,{cost={{"i",74843,40}}})}}),
-q(32653,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuests={32682},g={
+q(32653,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",89329,8}},providers={{"n",59990}}})}}),
-q(32657,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1341,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuests={32653},g={
+q(32657,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1341,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuest=32653,g={
 qo(1,{providers={{"n",66123},{"n",66128},{"n",66129}}}),
 qo(2,{cost={{"i",74848,40}}})}}),
-q(32658,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuests={32682},g={
+q(32658,{awp=50200,coords=3760523004870,isDaily=1,phase=52,providers={{"o",218750}},sourceQuest=32682,g={
 qo(1,{coords=3760520004860,cost={{"i",80592,8}},providers={{"n",59990}}})}}),
-q(32659,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1337,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuests={32658},g={
+q(32659,{awp=50200,coords=3760517004870,isDaily=1,maxReputation={1337,42000},phase=52,providers={{"o",218750},{"o",218765}},sourceQuest=32658,g={
 qo(1,{providers={{"n",63180},{"n",63184},{"n",63185}}}),
 qo(2,{cost={{"i",74842,40}}})}}),
-q(30400,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58709},repeatable=1,g={
+q(30400,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58709,repeatable=1,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30399,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58709},repeatable=1,g={
+q(30399,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58709,repeatable=1,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30398,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58709},repeatable=1,g={
+q(30398,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58709,repeatable=1,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30401,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58709},repeatable=1,g={
+q(30401,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58709,repeatable=1,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30397,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58709},repeatable=1,g={
+q(30397,{coords={3760344004680,3760530005200},maxReputation={1277,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58709,repeatable=1,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30382,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58647},repeatable=1,sourceQuests={30257},g={
+q(30382,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58647,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30381,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58647},repeatable=1,sourceQuests={30257},g={
+q(30381,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58647,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30189,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58647},repeatable=1,sourceQuests={30257},g={
+q(30189,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58647,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}}),
 i(79320,{b=1,f=55,lvl=90,q=1})}}),
-q(30383,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58647},repeatable=1,sourceQuests={30257},g={
+q(30383,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58647,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30160,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58647},repeatable=1,sourceQuests={30257},g={
+q(30160,{coords={3760316005800,3760530005160},maxReputation={1275,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58647,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30419,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57298},repeatable=1,sourceQuests={30257},g={
+q(30419,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57298,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30418,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57298},repeatable=1,sourceQuests={30257},g={
+q(30418,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57298,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30417,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57298},repeatable=1,sourceQuests={30257},g={
+q(30417,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57298,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30420,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={57298},repeatable=1,sourceQuests={30257},g={
+q(30420,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=57298,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30416,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57298},repeatable=1,sourceQuests={30257},g={
+q(30416,{coords={3760482003380,3760483003390},maxReputation={1283,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57298,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30425,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58705},repeatable=1,sourceQuests={30257},g={
+q(30425,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58705,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30424,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58705},repeatable=1,sourceQuests={30257},g={
+q(30424,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58705,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30423,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58705},repeatable=1,sourceQuests={30257},g={
+q(30423,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58705,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30426,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58705},repeatable=1,sourceQuests={30257},g={
+q(30426,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58705,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30422,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58705},repeatable=1,sourceQuests={30257},g={
+q(30422,{coords={3760416003000,3760528005180},maxReputation={1282,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58705,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30388,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58706},repeatable=1,sourceQuests={30257},g={
+q(30388,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58706,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30387,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58706},repeatable=1,sourceQuests={30257},g={
+q(30387,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58706,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30380,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58706},repeatable=1,sourceQuests={30257},g={
+q(30380,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58706,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30389,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58706},repeatable=1,sourceQuests={30257},g={
+q(30389,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58706,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30379,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58706},repeatable=1,sourceQuests={30257},g={
+q(30379,{coords=3760532005180,maxReputation={1281,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58706,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30412,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57402},repeatable=1,sourceQuests={30257},g={
+q(30412,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57402,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30411,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57402},repeatable=1,sourceQuests={30257},g={
+q(30411,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57402,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30410,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57402},repeatable=1,sourceQuests={30257},g={
+q(30410,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57402,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30413,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={57402},repeatable=1,sourceQuests={30257},g={
+q(30413,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=57402,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30409,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={57402},repeatable=1,sourceQuests={30257},g={
+q(30409,{coords={3760446003400,3760530005170},maxReputation={1279,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=57402,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30437,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58710},repeatable=1,sourceQuests={30257},g={
+q(30437,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58710,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30436,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58710},repeatable=1,sourceQuests={30257},g={
+q(30436,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58710,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30435,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58710},repeatable=1,sourceQuests={30257},g={
+q(30435,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58710,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30438,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58710},repeatable=1,sourceQuests={30257},g={
+q(30438,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58710,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30434,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58710},repeatable=1,sourceQuests={30257},g={
+q(30434,{coords=3760536005260,maxReputation={1273,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58710,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30394,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58707},repeatable=1,sourceQuests={30257},g={
+q(30394,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58707,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30393,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58707},repeatable=1,sourceQuests={30257},g={
+q(30393,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58707,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30392,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58707},repeatable=1,sourceQuests={30257},g={
+q(30392,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58707,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30395,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58707},repeatable=1,sourceQuests={30257},g={
+q(30395,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58707,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30391,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58707},repeatable=1,sourceQuests={30257},g={
+q(30391,{coords={3760310005300,3760531005190},maxReputation={1276,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58707,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30406,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58708},repeatable=1,sourceQuests={30257},g={
+q(30406,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58708,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30405,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58708},repeatable=1,sourceQuests={30257},g={
+q(30405,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58708,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30404,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58708},repeatable=1,sourceQuests={30257},g={
+q(30404,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58708,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30407,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58708},repeatable=1,sourceQuests={30257},g={
+q(30407,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58708,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30403,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58708},repeatable=1,sourceQuests={30257},g={
+q(30403,{coords={3760296003060,3760531005200},maxReputation={1278,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58708,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}}),
-q(30431,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58761},repeatable=1,sourceQuests={30257},g={
+q(30431,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58761,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79265,1}}})}}),
-q(30430,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58761},repeatable=1,sourceQuests={30257},g={
+q(30430,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58761,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79266,1}}})}}),
-q(30429,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58761},repeatable=1,sourceQuests={30257},g={
+q(30429,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58761,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79267,1}}})}}),
-q(30432,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qgs={58761},repeatable=1,sourceQuests={30257},g={
+q(30432,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR540,qg=58761,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79268,1}}})}}),
-q(30428,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qgs={58761},repeatable=1,sourceQuests={30257},g={
+q(30428,{coords={3760450003380,3760530005180},maxReputation={1280,6},OnUpdate=_.OnUpdateDB.OnUpdateRRQBR900,qg=58761,repeatable=1,sourceQuest=30257,g={
 qo(1,{cost={{"i",79264,1}}})}})}),
 h(-56,{
 o(210565,{coords={3710546005430,3710558002840,3710653003230,3760315003190,3760331005810,3760436003950,3760485004970,3760503003140,3790689004860,4180318006930,4220663007090},description="Can be found all around Pandaria.",maps={388,390},g={
@@ -6890,7 +6890,7 @@ i(79104,{b=1,description="You don't need to keep this in your bags.",q=1})}}),
 o(211331,{coords=3760520004850,g={
 i(80513,{b=1,description="You don't need to keep this in your bags.",q=1})}})}),
 h(-58,{
-n(67565,{awp=50100,coords=3760532005160,phase=51,sourceQuests={32198},g={
+n(67565,{awp=50100,coords=3760532005160,phase=51,sourceQuest=32198,g={
 i(91806,{b=1,f=55,q=1})}}),
 n(58706,{coords=3760532005160,g={
 i(89814,{b=1,cost=800000,minReputation={1272,0},q=1}),
@@ -6950,26 +6950,26 @@ cl(9,{awp=50200,description="The Warlock Green Fire is a special visual effect f
 h(-45,{c={9},lvl=35,g={
 i(92426,{c={9},crs={50358,69664,69996,69997,69998,69999,70000,70001,70002,70003},lvl=90,maps={504},q=4}),
 i(92441,{b=1,c={9},cost={{"i",5512,1},{"i",92426,1}},lvl=90,maps={504},q=4}),
-q(32295,{c={9},lvl=35,maps={504},qss={92441}}),
-q(32307,{c={9},coords={840398008540,850538003580},isBreadcrumb=1,lvl=35,nextQuests={32309,32310},qgs={5496,88705},sourceQuests={32295},g={
+q(32295,{c={9},lvl=35,maps={504},qs=92441}),
+q(32307,{c={9},coords={840398008540,850538003580},isBreadcrumb=1,lvl=35,nextQuests={32309,32310},qgs={5496,88705},sourceQuest=32295,g={
 qo(1,{c={9},lvl=35,providers={{"i",92441}}})}}),
-q(32310,{c={9},coords={840398008540,870502000680},lvl=35,qgs={5173,5496},r=2,sourceQuests={32307},g={
+q(32310,{c={9},coords={840398008540,870502000680},lvl=35,qgs={5173,5496},r=2,sourceQuest=32307,g={
 qo(1,{c={9},coords=840402008490,lvl=35,providers={{"o",212212}}}),
 i(83078,{c={9},lvl=35,q=1})}}),
-q(32309,{c={9},coords=850538003580,lvl=35,qgs={88705},r=1,sourceQuests={32307},g={
+q(32309,{c={9},coords=850538003580,lvl=35,qg=88705,r=1,sourceQuest=32307,g={
 qo(1,{c={9},lvl=35,providers={{"o",212212}}}),
 i(83078,{c={9},lvl=35,q=1})}}),
-q(32317,{c={9},coords={840398008540,850538003580,870502000680},lvl=35,qgs={5173,5496,88705},qis={92471},sourceQuests={32309,32310},g={
+q(32317,{c={9},coords={840398008540,850538003580,870502000680},lvl=35,qgs={5173,5496,88705},qi=92471,sourceQuests={32309,32310},g={
 qo(1,{c={9},lvl=35,providers={{"i",92494},{"o",216325},{"o",216327}}}),
 qo(2,{c={9},lvl=35,providers={{"i",92495},{"o",216325},{"o",216327},{"o",216328}}}),
 qo(3,{c={9},lvl=35,providers={{"i",92496},{"o",216325},{"o",216326},{"o",216327}}}),
 qo(4,{c={9},lvl=35,providers={{"i",92497},{"o",216325},{"o",216327}}})}}),
-q(32324,{c={9},lvl=35,sourceQuests={32317}}),
-q(32325,{c={9},cost={{"i",92556,1}},lvl=35,maps={490,491,492,493,494,495,496,497},sourceQuests={32324},g={
+q(32324,{c={9},lvl=35,sourceQuest=32317}),
+q(32325,{c={9},cost={{"i",92556,1}},lvl=35,maps={490,491,492,493,494,495,496,497},sourceQuest=32324,g={
 sp(101508,{c={9},lvl=35}),
 mnt(148972,{c={9},lvl=35}),
 mnt(148970,{c={9},lvl=35})}}),
-q(32340,{c={9},lvl=35,maps={490,491,492,493,494,495,496,497},sourceQuests={32325}})}})}}),
+q(32340,{c={9},lvl=35,maps={490,491,492,493,494,495,496,497},sourceQuest=32325})}})}}),
 h(-652,{awp=50200,coords={3710525601885,3790751106747,3880365808567,4220474206154},lvl=85,maps={418},phase=52,g={
 h(-12,{
 ach(8078)}),

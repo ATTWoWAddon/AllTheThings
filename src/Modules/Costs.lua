@@ -311,16 +311,11 @@ local function DoCollectibleCheckForItemRef(ref, itemID, itemUnbound)
 			end
 		end
 	end
-	local refqss = ref.qss
-	if refqss and type(refqss) == "table" then
-		local c
-		for i=1,#refqss do
-			c = refqss[i]
-			if c == itemID then
-				-- a quest is started with a single one of its starter item
-				CostTotals.AddItem(itemID, 1, ref)
-				break
-			end
+	for _,starterItemID in app.EachID(ref.qs, ref.qss) do
+		if starterItemID == itemID then
+			-- a quest is started with a single one of its starter item
+			CostTotals.AddItem(itemID, 1, ref)
+			break
 		end
 	end
 end
@@ -619,15 +614,15 @@ local function ReVerifyBlockedParent(parent)
 	end
 end
 local function SendUpdatesToNextCostLinks(c, refresh)
-	local sentUpdates, costs, providers, qss
+	local sentUpdates, costs, providers, qs, qss
 	while c do
-		costs, providers, qss = c.cost, c.providers, c.qss
+		costs, providers, qs, qss = c.cost, c.providers, c.qs, c.qss
 		-- update quest starter items: they count as a cost of the quest they start (see DoCollectibleCheckForItemRef)
-		if qss and type(qss) == "table" then
+		if qs or qss then
 			local Timing = app.Timing
-			for i=1,#qss do
+			for _,itemID in app.EachID(qs, qss) do
 				if Timing and Timing.Enabled then Timing.Count("cost update asked for a quest starter item") end
-				QueueCostTypeUpdate("i", qss[i], refresh, true)
+				QueueCostTypeUpdate("i", itemID, refresh, true)
 				sentUpdates = true
 			end
 		end
@@ -1128,8 +1123,8 @@ local function BuildCost(group)
 		if objectiveCosts then cost = objectiveCosts end
 	end
 	local providers = group.providers;
-	local qss = group.qss
-	if not cost and not providers and not qss then return end
+	local qs, qss = group.qs, group.qss
+	if not cost and not providers and not qs and not qss then return end
 
 	-- Pop out the cost objects into their own sub-groups for accessibility
 	local costGroup = app.CreateRawText(L.COST, {
@@ -1177,15 +1172,10 @@ local function BuildCost(group)
 			end
 		end
 	end
-	if qss then
-		local costItem, c
-		for i=1,#qss do
-			c = qss[i]
-			-- print("Cost",c[1],c[2],c[3]);
-			costItem = app.CreateCostItem(SearchForObject("itemID", c, "field") or app.CreateItem(c), 1)
-			if costItem then
-				app.NestObject(costGroup, costItem)
-			end
+	for _,itemID in app.EachID(qs, qss) do
+		local costItem = app.CreateCostItem(SearchForObject("itemID", itemID, "field") or app.CreateItem(itemID), 1)
+		if costItem then
+			app.NestObject(costGroup, costItem)
 		end
 	end
 	app.NestObject(group, costGroup, nil, 1);

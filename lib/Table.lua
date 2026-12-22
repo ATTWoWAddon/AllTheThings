@@ -12,6 +12,51 @@ local pairs, select, table_concat,next,type,math_floor
 
 -- App locals
 
+-- ID Fields
+-- A Thing with a single ID of one of these has it as a plain number in the field on the left, so that it doesn't need a
+-- table. With more it has a list of them in the field on the right. The Parser picks which one to write.
+-- Code which adds IDs while playing can use the list for a single ID as well. The list counts when both are there.
+-- Read them with the functions below: they take the values of both fields, and either can be nil.
+app.SINGLE_ID_FIELDS = {
+	cr = "crs",
+	qg = "qgs",
+	qi = "qis",
+	qs = "qss",
+	sourceQuest = "sourceQuests",
+};
+local function NextID(ids, i)
+	i = i + 1;
+	if type(ids) == "number" then
+		if i == 1 then return i, ids; end
+	else
+		local id = ids[i];
+		if id then return i, id; end
+	end
+end
+local NO_IDS = {};
+-- Iterates every ID, without making any tables:
+--	for i,creatureID in app.EachID(group.cr, group.crs) do
+app.EachID = function(id, ids)
+	return NextID, ids or id or NO_IDS, 0;
+end
+-- The number of IDs
+app.CountIDs = function(id, ids)
+	return ids and #ids or id and 1 or 0;
+end
+-- The first ID, or nil without any
+app.FirstID = function(id, ids)
+	if ids then return ids[1]; end
+	return id;
+end
+-- All of the IDs in a new list, or nil without any
+app.ListIDs = function(id, ids)
+	if not ids then return id and { id } or nil; end
+	if #ids == 0 then return; end
+	local list = {};
+	for i=1,#ids do list[i] = ids[i]; end
+	return list;
+end
+
 -- Coordinates
 -- 'coords' holds every point of a Thing, whatever map it is on. The Parser writes a point as one number,
 -- 'mapID * 1e10 + x * 1e7 + y * 100' (x and y with 2 decimals, 5 digits each): { 51.84, 48.53 } on map 2393 is

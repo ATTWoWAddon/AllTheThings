@@ -12,7 +12,7 @@ ach(523),
 ach(524),
 ach(521),
 ach(520),
-ach(2358,{c={2},sourceQuests={7647},g={
+ach(2358,{c={2},sourceQuest=7647,g={
 crit(8907,{achID=2358,id=1,questID=9737,u=1})}}),
 ach(16),
 ach(2716),
