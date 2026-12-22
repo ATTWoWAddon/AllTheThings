@@ -1963,7 +1963,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						sourceQuest = 58805,	-- Continued Incubation
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
-						qi = 175063,	-- Aqir Egg Cluster (TOY!)
+						groups = {
+							i(175063),	-- Aqir Egg Cluster (TOY!)
+						},
 					}),
 					q(58811, {	-- A Balanced Diet
 						sourceQuest = 58810,	-- Coming Out of His Shell

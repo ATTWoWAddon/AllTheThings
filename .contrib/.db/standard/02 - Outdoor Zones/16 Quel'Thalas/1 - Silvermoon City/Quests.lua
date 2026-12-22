@@ -41,7 +41,9 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			sourceQuest = 94012,	-- Lost Lil' Strider
 			qg = 257039,	-- Hawkrancher Saman
 			coord = { 41.8, 76.4, MAP.MIDNIGHT.SILVERMOON_CITY },
-			qi = 263871,	-- Holy Pet Leash (QI!)
+			groups = {
+				i(263871),	-- Holy Pet Leash (TOY!)
+			},
 		}),
 		-- Catalyst
 		q(93687, {	-- Taste True Power
