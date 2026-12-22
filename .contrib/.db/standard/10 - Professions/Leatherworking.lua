@@ -506,7 +506,9 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				groups = {
 					r(194709),	-- Warhide Footpads [Rank 2] (RECIPE!)
 					r(194705),	-- Warhide Shoulderguard [Rank 2] (RECIPE!)
-					i(130077),	-- Highmountain Leatherworking Pattern (QI!)
+					i(130077, {	-- Highmountain Leatherworking Pattern (QI!)
+						cost = { { "i", 130078, 3 } },	-- 3x Leatherworking Pattern Scrap
+					}),
 					i(130078),	-- Leatherworking Pattern Scrap (QI!)
 				},
 			}),

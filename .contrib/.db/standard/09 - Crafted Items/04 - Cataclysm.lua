@@ -350,6 +350,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			}),
 			-- Essences:
 			i(52719, {	-- Greater Celestial Essence
+				cost = { { "i", 52718, 3 } },	-- 3x Lesser Celestial Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) quality Cataclysm gear.",
 				-- #elseif BEFORE WOD
@@ -365,6 +366,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			}),
 			-- Shards and crystals:
 			i(52721, {	-- Heavenly Shard
+				cost = { { "i", 52720, 3 } },	-- 3x Small Heavenly Shard
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting rare (blue) quality Cataclysm gear.",
 				-- #elseif BEFORE WOD
@@ -719,19 +721,31 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				description = "Can be found near and in waters.",
 			}),
 			i(108362, {	-- Azshara's Veil Stem
-				groups = { i(52985) },	-- Azshara's Veil
+				groups = {
+					i(52985, {	-- Azshara's Veil
+						cost = { { "i", 108362, 10 } },	-- 10x Azshara's Veil Stem
+					}),
+				},
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52983, {	-- Cinderbloom
 				description = "Mount Hyjal is the better place to look for these.",
 			}),
 			i(108360, {	-- Cinderbloom Petal
-				groups = { i(52983) },	-- Cinderbloom
+				groups = {
+					i(52983, {	-- Cinderbloom
+						cost = { { "i", 108360, 10 } },	-- 10x Cinderbloom Petal
+					}),
+				},
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52986),	-- Heartblossom
 			i(108363, {	-- Heartblossom Petal
-				groups = { i(52986) },	-- Heartblossom
+				groups = {
+					i(52986, {	-- Heartblossom
+						cost = { { "i", 108363, 10 } },	-- 10x Heartblossom Petal
+					}),
+				},
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(63122),	-- Lifegiving Seed
@@ -745,7 +759,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				description = "Can be found near the base of vegetation and structures.",
 			}),
 			i(108361, {	-- Stormvine Stalk
-				groups = { i(52984) },	-- Stormvine
+				groups = {
+					i(52984, {	-- Stormvine
+						cost = { { "i", 108361, 10 } },	-- 10x Stormvine Stalk
+					}),
+				},
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52987, {	-- Twilight Jasmine
@@ -756,7 +774,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				},
 			}),
 			i(108364, {	-- Twilight Jasmine Petal
-				groups = { i(52987) },	-- Twilight Jasmine
+				groups = {
+					i(52987, {	-- Twilight Jasmine
+						cost = { { "i", 108364, 10 } },	-- 10x Twilight Jasmine Petal
+					}),
+				},
 				timeline = { ADDED_6_0_2 },
 			}),
 			i(52988, {	-- Whiptail
@@ -769,7 +791,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				},
 			}),
 			i(108365, {	-- Whiptail Stem
-				groups = { i(52988) },	-- Whiptail
+				groups = {
+					i(52988, {	-- Whiptail
+						cost = { { "i", 108365, 10 } },	-- 10x Whiptail Stem
+					}),
+				},
 				timeline = { ADDED_6_0_2 },
 			}),
 		}),
@@ -1619,14 +1645,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			i(108308, {	-- Elementium Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
-					i(52185),	-- Elementium Ore
+					i(52185, {	-- Elementium Ore
+						cost = { { "i", 108308, 10 } },	-- 10x Elementium Ore Nugget
+					}),
 				},
 			}),
 			i(53038),	-- Obsidium Ore
 			i(108307, {	-- Obsidium Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
-					i(53038),	-- Obsidium Ore
+					i(53038, {	-- Obsidium Ore
+						cost = { { "i", 108307, 10 } },	-- 10x Obsidium Ore Nugget
+					}),
 				},
 			}),
 			i(52183, {	-- Pyrite Ore
@@ -1637,7 +1667,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			i(108309, {	-- Pyrite Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
-					i(52183),	-- Pyrite Ore
+					i(52183, {	-- Pyrite Ore
+						cost = { { "i", 108309, 10 } },	-- 10x Pyrite Ore Nugget
+					}),
 				},
 			}),
 			-- Not Ore --

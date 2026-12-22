@@ -835,7 +835,6 @@ ExportDB.ReagentsDB = {
 	},
 	[2934] = {	-- Ruined Leather Scraps
 		[2881] = { 2318, 3 },	-- Light Leather
-		[163206] = { 2318, 3 },	-- Light Leather
 	},
 	[2996] = {	-- Bolt of Linen Cloth
 		[2385] = { 2568, 1 },	-- Brown Linen Vest
@@ -1391,7 +1390,6 @@ ExportDB.ReagentsDB = {
 		[9985] = { 7956, 1 },	-- Bronze Warhammer
 		[9986] = { 7957, 2 },	-- Bronze Greatsword
 		[9987] = { 7958, 1 },	-- Bronze Battle Axe
-		[11923] = { 9718, 4 },	-- Reforged Blade of Heroes
 		[15972] = { 12259, 2 },	-- Glinting Steel Dagger
 	},
 	[3470] = {	-- Rough Grinding Stone
@@ -1452,7 +1450,6 @@ ExportDB.ReagentsDB = {
 		[9820] = { 7917, 3 },	-- Barbaric Iron Gloves
 		[9916] = { 7963, 3 },	-- Steel Breastplate
 		[11643] = { 9366, 4 },	-- Golden Scale Gauntlets
-		[11923] = { 9718, 2 },	-- Reforged Blade of Heroes
 		[19667] = { 15870, 1 },	-- Golden Skeleton Key
 		[280671] = { 163964, 4 },	-- Barbaric Iron Hauberk
 	},
@@ -1633,7 +1630,6 @@ ExportDB.ReagentsDB = {
 		[9916] = { 7963, 16 },	-- Steel Breastplate
 		[9935] = { 7922, 14 },	-- Steel Plate Helm
 		[11643] = { 9366, 10 },	-- Golden Scale Gauntlets
-		[11923] = { 9718, 4 },	-- Reforged Blade of Heroes
 		[12590] = { 10498, 4 },	-- Gyromatic Micro-Adjustor
 		[15972] = { 12259, 10 },	-- Glinting Steel Dagger
 		[15973] = { 12260, 10 },	-- Searing Golden Blade
@@ -1942,7 +1938,6 @@ ExportDB.ReagentsDB = {
 		[226135] = { 132536, 2 },	-- Heavy Scale Hood
 		[226136] = { 132537, 2 },	-- Spritescale Circlet
 		[226137] = { 132544, 1 },	-- Spritescale Boots
-		[426169] = { 210566, 1 },	-- Somnowl Feather Strand
 	},
 	[4304] = {	-- Thick Leather
 		[8804] = { 7064, 2 },	-- Crimson Silk Gloves
@@ -2325,7 +2320,6 @@ ExportDB.ReagentsDB = {
 	},
 	[4537] = {	-- Tel'Abim Banana
 		[126655] = { 86432, 1 },	-- Banana-Infused Rum
-		[420286] = { 208646, 5 },	-- ?
 	},
 	[4603] = {	-- Raw Spotted Yellowtail
 		[18238] = { 6887, 1 },	-- Spotted Yellowtail
@@ -2646,7 +2640,6 @@ ExportDB.ReagentsDB = {
 		[8770] = { 7054, 2 },	-- Robe of Power
 		[8802] = { 7063, 4 },	-- Crimson Silk Robe
 		[8804] = { 7064, 2 },	-- Crimson Silk Gloves
-		[11923] = { 9718, 2 },	-- Reforged Blade of Heroes
 		[12594] = { 10500, 2 },	-- Fire Goggles
 		[12595] = { 10508, 2 },	-- Mithril Blunderbuss
 		[12716] = { 10577, 1 },	-- Goblin Mortar
@@ -3349,9 +3342,6 @@ ExportDB.ReagentsDB = {
 	[9379] = {	-- Sang'thraze the Deflector
 		[11654] = { 9372, 1 },	-- Sul'thraze the Lasher
 	},
-	[9719] = {	-- Broken Blade of Heroes
-		[11923] = { 9718, 1 },	-- Reforged Blade of Heroes
-	},
 	[10026] = {	-- Black Mageweave Boots
 		[8895] = { 7189, 1 },	-- Goblin Rocket Boots
 		[12905] = { 10724, 1 },	-- Gnomish Rocket Boots
@@ -3383,9 +3373,6 @@ ExportDB.ReagentsDB = {
 	},
 	[10308] = {	-- Scroll of Intellect IV
 		[1261587] = { 246420, 10 },	-- Kharanos Bookcase
-	},
-	[10465] = {	-- Egg of Hakkar
-		[12735] = { 10662, 1 },	-- Filled Egg of Hakkar
 	},
 	[10500] = {	-- Fire Goggles
 		[12897] = { 10545, 1 },	-- Gnomish Goggles
@@ -3506,12 +3493,8 @@ ExportDB.ReagentsDB = {
 		[12715] = { 10644, 1 },	-- Recipe: Goblin Rocket Fuel
 		[12895] = { 10713, 1 },	-- Plans: Inlaid Mithril Cylinder
 	},
-	[10663] = {	-- Essence of Hakkar
-		[12735] = { 10662, 1 },	-- Filled Egg of Hakkar
-	},
 	[10938] = {	-- Lesser Magic Essence
 		[7421] = { 6218, 1 },	-- Runed Copper Rod
-		[13361] = { 10939, 3 },	-- Greater Magic Essence
 		[14293] = { 11287, 1 },	-- Lesser Magic Wand
 	},
 	[10939] = {	-- Greater Magic Essence
@@ -4256,15 +4239,6 @@ ExportDB.ReagentsDB = {
 		[413518] = { 206484, 12 },	-- Strength of Menethil
 		[416684] = { 207557, 1 },	-- Magebane Nexus
 		[416687] = { 207560, 5 },	-- Sacred Guardian
-	},
-	[12886] = {	-- Pamela's Doll's Head
-		[17133] = { 12885, 1 },	-- Pamela's Doll
-	},
-	[12887] = {	-- Pamela's Doll's Left Side
-		[17133] = { 12885, 1 },	-- Pamela's Doll
-	},
-	[12888] = {	-- Pamela's Doll's Right Side
-		[17133] = { 12885, 1 },	-- Pamela's Doll
 	},
 	[13422] = {	-- Stonescale Eel
 		[17551] = { 13423, 1 },	-- Stonescale Oil
@@ -5052,7 +5026,6 @@ ExportDB.ReagentsDB = {
 	[16202] = {	-- Lesser Eternal Essence
 		[14809] = { 11289, 2 },	-- Lesser Mystic Wand
 		[14810] = { 11290, 2 },	-- Greater Mystic Wand
-		[20039] = { 16203, 3 },	-- Greater Eternal Essence
 	},
 	[16203] = {	-- Greater Eternal Essence
 		[17181] = { 12810, 3 },	-- Enchanted Leather
@@ -5068,43 +5041,6 @@ ExportDB.ReagentsDB = {
 		[25126] = { 20746, 5 },	-- Lesser Wizard Oil
 		[25321] = { 20832, 4 },	-- Moonsoul Crown
 		[26872] = { 21748, 4 },	-- Figurine - Jade Owl
-		[262119] = { 156930, 3 },	-- Rich Illusion Dust
-	},
-	[16645] = {	-- Shredder Operating Manual - Page 1
-		[20529] = { 16642, 1 },	-- Shredder Operating Manual - Chapter 1
-	},
-	[16646] = {	-- Shredder Operating Manual - Page 2
-		[20529] = { 16642, 1 },	-- Shredder Operating Manual - Chapter 1
-	},
-	[16647] = {	-- Shredder Operating Manual - Page 3
-		[20529] = { 16642, 1 },	-- Shredder Operating Manual - Chapter 1
-	},
-	[16648] = {	-- Shredder Operating Manual - Page 4
-		[20529] = { 16642, 1 },	-- Shredder Operating Manual - Chapter 1
-	},
-	[16649] = {	-- Shredder Operating Manual - Page 5
-		[20530] = { 16643, 1 },	-- Shredder Operating Manual - Chapter 2
-	},
-	[16650] = {	-- Shredder Operating Manual - Page 6
-		[20530] = { 16643, 1 },	-- Shredder Operating Manual - Chapter 2
-	},
-	[16651] = {	-- Shredder Operating Manual - Page 7
-		[20530] = { 16643, 1 },	-- Shredder Operating Manual - Chapter 2
-	},
-	[16652] = {	-- Shredder Operating Manual - Page 8
-		[20530] = { 16643, 1 },	-- Shredder Operating Manual - Chapter 2
-	},
-	[16653] = {	-- Shredder Operating Manual - Page 9
-		[20531] = { 16644, 1 },	-- Shredder Operating Manual - Chapter 3
-	},
-	[16654] = {	-- Shredder Operating Manual - Page 10
-		[20531] = { 16644, 1 },	-- Shredder Operating Manual - Chapter 3
-	},
-	[16655] = {	-- Shredder Operating Manual - Page 11
-		[20531] = { 16644, 1 },	-- Shredder Operating Manual - Chapter 3
-	},
-	[16656] = {	-- Shredder Operating Manual - Page 12
-		[20531] = { 16644, 1 },	-- Shredder Operating Manual - Chapter 3
 	},
 	[17010] = {	-- Fiery Core
 		[20848] = { 16980, 4 },	-- Flarecore Mantle
@@ -5187,9 +5123,6 @@ ExportDB.ReagentsDB = {
 		[402155] = { 203820, 1 },	-- Gurubashi Headdress
 		[416686] = { 207559, 4 },	-- Stormwatcher
 	},
-	[17193] = {	-- Sulfuron Hammer
-		[21160] = { 17182, 1 },	-- Sulfuras, Hand of Ragnaros
-	},
 	[17194] = {	-- Holiday Spices
 		[21143] = { 17197, 1 },	-- Gingerbread Cookie
 		[21144] = { 17198, 1 },	-- Winter Veil Eggnog
@@ -5205,9 +5138,6 @@ ExportDB.ReagentsDB = {
 	},
 	[17203] = {	-- Sulfuron Ingot
 		[21161] = { 17193, 8 },	-- Sulfuron Hammer
-	},
-	[17204] = {	-- Eye of Sulfuras
-		[21160] = { 17182, 1 },	-- Sulfuras, Hand of Ragnaros
 	},
 	[18232] = {	-- Field Repair Bot 74A
 		[68067] = { 49040, 2 },	-- Jeeves
@@ -5340,108 +5270,6 @@ ExportDB.ReagentsDB = {
 		[23486] = { 18984, 1 },	-- Dimensional Ripper - Everlook
 		[23489] = { 18986, 2 },	-- Ultrasafe Transporter: Gadgetzan
 		[26011] = { 21277, 2 },	-- Tranquil Mechanical Yeti
-	},
-	[18707] = {	-- Ancient Rune Etched Stave
-		[23192] = { 18713, 1 },	-- Rhok'delar, Longbow of the Ancient Keepers
-	},
-	[18724] = {	-- Enchanted Black Dragon Sinew
-		[23192] = { 18713, 1 },	-- Rhok'delar, Longbow of the Ancient Keepers
-	},
-	[19227] = {	-- Ace of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19230] = {	-- Two of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19231] = {	-- Three of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19232] = {	-- Four of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19233] = {	-- Five of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19234] = {	-- Six of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19235] = {	-- Seven of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19236] = {	-- Eight of Beasts
-		[23677] = { 19228, 1 },	-- Beasts Deck
-	},
-	[19258] = {	-- Ace of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19259] = {	-- Two of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19260] = {	-- Three of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19261] = {	-- Four of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19262] = {	-- Five of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19263] = {	-- Six of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19264] = {	-- Seven of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19265] = {	-- Eight of Warlords
-		[23678] = { 19257, 1 },	-- Warlords Deck
-	},
-	[19268] = {	-- Ace of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19269] = {	-- Two of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19270] = {	-- Three of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19271] = {	-- Four of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19272] = {	-- Five of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19273] = {	-- Six of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19274] = {	-- Seven of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19275] = {	-- Eight of Elementals
-		[23679] = { 19267, 1 },	-- Elementals Deck
-	},
-	[19276] = {	-- Ace of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
-	},
-	[19278] = {	-- Two of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
-	},
-	[19279] = {	-- Three of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
-	},
-	[19280] = {	-- Four of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
-	},
-	[19281] = {	-- Five of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
-	},
-	[19282] = {	-- Six of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
-	},
-	[19283] = {	-- Seven of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
-	},
-	[19284] = {	-- Eight of Portals
-		[23680] = { 19277, 1 },	-- Portals Deck
 	},
 	[19441] = {	-- Huge Venom Sac
 		[23787] = { 19440, 1 },	-- Powerful Anti-Venom
@@ -6093,9 +5921,6 @@ ExportDB.ReagentsDB = {
 		[1263813] = { 258197, 2 },	-- Crystal Signpost
 		[1313520] = { 265331, 2 },	-- Draenei Holo-Junction
 	},
-	[22447] = {	-- Lesser Planar Essence
-		[32977] = { 22446, 3 },	-- Greater Planar Essence
-	},
 	[22448] = {	-- Small Prismatic Shard
 		[28022] = { 22449, 3 },	-- Large Prismatic Shard
 		[30318] = { 23762, 2 },	-- Ultra-Spectropic Detection Goggles
@@ -6374,33 +6199,20 @@ ExportDB.ReagentsDB = {
 		[1263669] = { 258202, 2 },	-- Grand Drape of the Exiles
 		[1263812] = { 258215, 1 },	-- Halaa Bench
 	},
-	[22572] = {	-- Mote of Air
-		[28100] = { 22451, 10 },	-- Primal Air
-	},
 	[22573] = {	-- Mote of Earth
-		[28101] = { 22452, 10 },	-- Primal Earth
 		[28579] = { 22849, 3 },	-- Ironshield Potion
 		[29654] = { 23528, 1 },	-- Fel Sharpening Stone
 		[29656] = { 23529, 2 },	-- Adamantite Sharpening Stone
 		[30303] = { 23781, 2 },	-- Elemental Blasting Powder
 	},
 	[22574] = {	-- Mote of Fire
-		[28102] = { 21884, 10 },	-- Primal Fire
 		[28556] = { 22833, 2 },	-- Elixir of Major Firepower
 		[30303] = { 23781, 1 },	-- Elemental Blasting Powder
 	},
-	[22575] = {	-- Mote of Life
-		[28106] = { 21886, 10 },	-- Primal Life
-	},
-	[22576] = {	-- Mote of Mana
-		[28105] = { 22457, 10 },	-- Primal Mana
-	},
 	[22577] = {	-- Mote of Shadow
-		[28104] = { 22456, 10 },	-- Primal Shadow
 		[58523] = { 43491, 1 },	-- Bad Clams
 	},
 	[22578] = {	-- Mote of Water
-		[28103] = { 21885, 10 },	-- Primal Water
 		[28549] = { 22827, 2 },	-- Elixir of Major Frost Power
 		[40514] = { 32508, 3 },	-- Necklace of the Deep
 	},
@@ -6455,9 +6267,6 @@ ExportDB.ReagentsDB = {
 		[414565] = { 206646, 1 },	-- Languished Leather
 		[414566] = { 206647, 1 },	-- Scourged Scales
 		[414567] = { 206648, 1 },	-- Undeath Metal
-	},
-	[22726] = {	-- Splinter of Atiesh
-		[28324] = { 22727, 40 },	-- Frame of Atiesh
 	},
 	[22785] = {	-- Felweed
 		[28543] = { 22823, 1 },	-- Elixir of Camouflage
@@ -7437,7 +7246,6 @@ ExportDB.ReagentsDB = {
 	},
 	[25649] = {	-- Knothide Leather Scraps
 		[32454] = { 21887, 5 },	-- Knothide Leather
-		[163205] = { 21887, 5 },	-- Knothide Leather
 	},
 	[25699] = {	-- Crystal-Infused Leather
 		[32498] = { 25695, 8 },	-- Felstalker Belt
@@ -7749,9 +7557,6 @@ ExportDB.ReagentsDB = {
 		[1263815] = { 258201, 2 },	-- Shattrath Lamppost
 		[1263817] = { 258200, 1 },	-- Shattrath Sconce
 	},
-	[31121] = {	-- Costume Scraps
-		[38156] = { 31122, 5 },	-- Overseer Disguise
-	},
 	[31525] = {	-- Vial of Primal Reagents
 		[38614] = { 31530, 1 },	-- Sample of Primal Mooncloth
 	},
@@ -7760,102 +7565,6 @@ ExportDB.ReagentsDB = {
 	},
 	[31671] = {	-- Serpent Flesh
 		[38868] = { 31673, 1 },	-- Crunchy Serpent
-	},
-	[31882] = {	-- Ace of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31883] = {	-- Eight of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31884] = {	-- Five of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31885] = {	-- Four of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31886] = {	-- Seven of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31887] = {	-- Six of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31888] = {	-- Three of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31889] = {	-- Two of Blessings
-		[39480] = { 31890, 1 },	-- Blessings Deck
-	},
-	[31892] = {	-- Ace of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31893] = {	-- Eight of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31894] = {	-- Five of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31895] = {	-- Four of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31896] = {	-- Seven of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31898] = {	-- Six of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31899] = {	-- Three of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31900] = {	-- Two of Storms
-		[39481] = { 31891, 1 },	-- Storms Deck
-	},
-	[31901] = {	-- Ace of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31902] = {	-- Eight of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31903] = {	-- Five of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31904] = {	-- Four of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31905] = {	-- Seven of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31906] = {	-- Six of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31908] = {	-- Three of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31909] = {	-- Two of Furies
-		[39483] = { 31907, 1 },	-- Furies Deck
-	},
-	[31910] = {	-- Ace of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
-	},
-	[31911] = {	-- Eight of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
-	},
-	[31912] = {	-- Five of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
-	},
-	[31913] = {	-- Four of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
-	},
-	[31915] = {	-- Seven of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
-	},
-	[31916] = {	-- Six of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
-	},
-	[31917] = {	-- Three of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
-	},
-	[31918] = {	-- Two of Lunacy
-		[39484] = { 31914, 1 },	-- Lunacy Deck
 	},
 	[32227] = {	-- Crimson Spinel
 		[39705] = { 32193, 1 },	-- Bold Crimson Spinel
@@ -8037,7 +7746,6 @@ ExportDB.ReagentsDB = {
 		[330234] = { 180058, 6 },	-- Relic of the Past III
 	},
 	[33567] = {	-- Borean Leather Scraps
-		[59926] = { 33568, 5 },	-- Borean Leather
 		[64661] = { 33568, 5 },	-- Borean Leather
 	},
 	[33568] = {	-- Borean Leather
@@ -8084,17 +7792,11 @@ ExportDB.ReagentsDB = {
 		[330192] = { 180057, 5 },	-- Relic of the Past II
 		[330193] = { 180058, 6 },	-- Relic of the Past III
 	},
-	[33784] = {	-- Darkrune Fragment
-		[43521] = { 32643, 5 },	-- Darkrune
-	},
 	[33823] = {	-- Bloodfin Catfish
 		[43761] = { 33867, 1 },	-- Broiled Bloodfin
 	},
 	[33824] = {	-- Crescent-Tail Skullfish
 		[43707] = { 33825, 1 },	-- Skullfish Soup
-	},
-	[34024] = {	-- Flask of Vrykul Blood
-		[43972] = { 33614, 1 },	-- Empty Apothecary's Flask
 	},
 	[34052] = {	-- Dream Shard
 		[56197] = { 42340, 1 },	-- Dream Signet
@@ -8103,9 +7805,6 @@ ExportDB.ReagentsDB = {
 		[67146] = { 47604, 8 },	-- Merlin's Robe
 		[75265] = { 54445, 1 },	-- Otherworldly Bag
 		[217644] = { 138790, 5 },	-- Tome of Illusions: Northrend
-	},
-	[34053] = {	-- Small Dream Shard
-		[61755] = { 34052, 3 },	-- Dream Shard
 	},
 	[34054] = {	-- Infinite Dust
 		[55900] = { 41511, 2 },	-- Bolt of Imbued Frostweave
@@ -8122,9 +7821,6 @@ ExportDB.ReagentsDB = {
 		[217644] = { 138790, 8 },	-- Tome of Illusions: Northrend
 		[1262824] = { 257094, 4 },	-- Mark of the Mages' Eye
 		[1262825] = { 257101, 2 },	-- Stampwhistle's Postal Portal
-	},
-	[34056] = {	-- Lesser Cosmic Essence
-		[44123] = { 34055, 3 },	-- Greater Cosmic Essence
 	},
 	[34057] = {	-- Abyss Crystal
 		[67081] = { 47579, 4 },	-- Black Chitin Bracers
@@ -9019,13 +8715,11 @@ ExportDB.ReagentsDB = {
 		[1272662] = { 264676, 4 },	-- Dalaran Sewer Gate
 	},
 	[37700] = {	-- Crystallized Air
-		[49234] = { 35623, 10 },	-- Eternal Air
 		[55199] = { 41238, 5 },	-- Cloak of Tormented Skies
 		[55206] = { 41245, 2 },	-- Deadly Saronite Dirk
 		[60631] = { 38441, 4 },	-- Cloak of Harsh Winds
 	},
 	[37701] = {	-- Crystallized Earth
-		[49248] = { 35624, 10 },	-- Eternal Earth
 		[53936] = { 40213, 2 },	-- Mighty Arcane Protection Potion
 		[54220] = { 40097, 1 },	-- Elixir of Protection
 		[54553] = { 40672, 1 },	-- Tempered Saronite Breastplate
@@ -9049,7 +8743,6 @@ ExportDB.ReagentsDB = {
 		[59589] = { 43971, 5 },	-- Frostsavage Cowl
 	},
 	[37702] = {	-- Crystallized Fire
-		[49244] = { 36860, 10 },	-- Eternal Fire
 		[53937] = { 40215, 2 },	-- Mighty Frost Protection Potion
 		[55174] = { 41181, 2 },	-- Honed Cobalt Cleaver
 		[55177] = { 41182, 2 },	-- Savage Cobalt Slicer
@@ -9069,7 +8762,6 @@ ExportDB.ReagentsDB = {
 		[67326] = { 47828, 3 },	-- Goblin Beam Welder
 	},
 	[37703] = {	-- Crystallized Shadow
-		[49246] = { 35627, 10 },	-- Eternal Shadow
 		[51569] = { 38591, 4 },	-- Dark Arctic Leggings
 		[51570] = { 38592, 5 },	-- Dark Arctic Chestpiece
 		[53942] = { 40216, 2 },	-- Mighty Nature Protection Potion
@@ -9080,7 +8772,6 @@ ExportDB.ReagentsDB = {
 		[60630] = { 44445, 2 },	-- Scaled Icewalkers
 	},
 	[37704] = {	-- Crystallized Life
-		[49247] = { 35625, 10 },	-- Eternal Life
 		[53902] = { 46379, 3 },	-- Flask of Stoneblood
 		[53938] = { 40217, 2 },	-- Mighty Shadow Protection Potion
 		[56008] = { 41601, 2 },	-- Shining Spellthread
@@ -9088,7 +8779,6 @@ ExportDB.ReagentsDB = {
 		[60366] = { 44331, 1 },	-- Elixir of Lightning Speed
 	},
 	[37705] = {	-- Crystallized Water
-		[49245] = { 35622, 10 },	-- Eternal Water
 		[51568] = { 38590, 6 },	-- Black Chitinguard Boots
 		[53281] = { 39690, 1 },	-- Volatile Blasting Trigger
 		[53939] = { 40214, 2 },	-- Mighty Fire Protection Potion
@@ -10453,102 +10143,6 @@ ExportDB.ReagentsDB = {
 		[59958] = { 44148, 1 },	-- Mages Deck
 		[59959] = { 44148, 1 },	-- Mages Deck
 	},
-	[44260] = {	-- Ace of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44261] = {	-- Two of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44262] = {	-- Three of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44263] = {	-- Four of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44264] = {	-- Five of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44265] = {	-- Six of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44266] = {	-- Seven of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44267] = {	-- Eight of Prisms
-		[60245] = { 44259, 1 },	-- Prisms Deck
-	},
-	[44268] = {	-- Ace of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44269] = {	-- Two of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44270] = {	-- Three of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44271] = {	-- Four of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44272] = {	-- Five of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44273] = {	-- Six of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44274] = {	-- Seven of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44275] = {	-- Eight of Nobles
-		[60255] = { 44326, 1 },	-- Nobles Deck
-	},
-	[44277] = {	-- Ace of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44278] = {	-- Two of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44279] = {	-- Three of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44280] = {	-- Four of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44281] = {	-- Five of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44282] = {	-- Six of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44284] = {	-- Seven of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44285] = {	-- Eight of Chaos
-		[60265] = { 44276, 1 },	-- Chaos Deck
-	},
-	[44286] = {	-- Ace of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
-	[44287] = {	-- Two of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
-	[44288] = {	-- Three of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
-	[44289] = {	-- Four of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
-	[44290] = {	-- Five of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
-	[44291] = {	-- Six of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
-	[44292] = {	-- Seven of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
-	[44293] = {	-- Eight of Undeath
-		[60276] = { 44294, 1 },	-- Undeath Deck
-	},
 	[44499] = {	-- Salvaged Iron Golem Parts
 		[60866] = { 41508, 1 },	-- Mechano-Hog
 		[60867] = { 44413, 1 },	-- Mekgineer's Chopper
@@ -10556,12 +10150,10 @@ ExportDB.ReagentsDB = {
 	[44500] = {	-- Elementium-Plated Exhaust Pipe
 		[60866] = { 41508, 1 },	-- Mechano-Hog
 		[60867] = { 44413, 1 },	-- Mekgineer's Chopper
-		[1229702] = { 240190, 1 },	-- Deathcycle Exhaust System
 	},
 	[44501] = {	-- Goblin-Machined Piston
 		[60866] = { 41508, 8 },	-- Mechano-Hog
 		[60867] = { 44413, 8 },	-- Mekgineer's Chopper
-		[1229691] = { 240188, 4 },	-- Void-Forged Inline Four Engine
 		[1272688] = { 264708, 1 },	-- Home Defense Gadget
 	},
 	[44834] = {	-- Wild Turkey
@@ -10610,9 +10202,6 @@ ExportDB.ReagentsDB = {
 	[44958] = {	-- Ethereal Oil
 		[62410] = { 8827, 3 },	-- Elixir of Water Walking
 	},
-	[45038] = {	-- Fragment of Val'anyr
-		[62812] = { 45039, 30 },	-- Shattered Fragments of Val'anyr
-	},
 	[45087] = {	-- Runed Orb
 		[63187] = { 45550, 6 },	-- Belt of the Titans
 		[63188] = { 45559, 6 },	-- Battlelord's Plate Boots
@@ -10637,9 +10226,6 @@ ExportDB.ReagentsDB = {
 	},
 	[46315] = {	-- Thorned Bloodcup
 		[65001] = { 46314, 8 },	-- Bloodcup Braid
-	},
-	[46702] = {	-- Ancient Device Fragment
-		[65435] = { 46387, 5 },	-- Ancient Slotted Device
 	},
 	[46784] = {	-- Ripe Elwynn Pumpkin
 		[62044] = { 44836, 1 },	-- Pumpkin Pie
@@ -10690,9 +10276,6 @@ ExportDB.ReagentsDB = {
 		[67145] = { 47586, 4 },	-- Bejeweled Wizard's Bracers
 		[67146] = { 47604, 8 },	-- Merlin's Robe
 		[67147] = { 47588, 4 },	-- Royal Moonshroud Bracers
-	},
-	[49655] = {	-- Lovely Charm
-		[69531] = { 49916, 10 },	-- Lovely Charm Bracelet
 	},
 	[49908] = {	-- Primordial Saronite
 		[70550] = { 49891, 8 },	-- Leggings of Woven Death
@@ -11408,14 +10991,8 @@ ExportDB.ReagentsDB = {
 		[93841] = { 67274, 8 },	-- Enchanted Lantern
 		[1262331] = { 257404, 4 },	-- Pyrewood Glass Bottle
 	},
-	[52718] = {	-- Lesser Celestial Essence
-		[74186] = { 52719, 3 },	-- Greater Celestial Essence
-	},
 	[52719] = {	-- Greater Celestial Essence
 		[93843] = { 67275, 4 },	-- Magic Lamp
-	},
-	[52720] = {	-- Small Heavenly Shard
-		[74188] = { 52721, 3 },	-- Heavenly Shard
 	},
 	[52721] = {	-- Heavenly Shard
 		[93841] = { 67274, 8 },	-- Enchanted Lantern
@@ -11862,19 +11439,8 @@ ExportDB.ReagentsDB = {
 		[1261259] = { 245621, 2 },	-- Gilnean Wooden Table
 		[1261278] = { 245623, 2 },	-- Gilnean Rocking Chair
 	},
-	[57177] = {	-- Tainted Hide
-		[78978] = { 57180, 4 },	-- Tainted Hide Pouch
-	},
 	[57180] = {	-- Tainted Hide Pouch
 		[78982] = { 57184, 1 },	-- Demoniac Vessel
-	},
-	[57181] = {	-- Crushed Nightstalker Leg
-		[78981] = { 57183, 20 },	-- Demoniac Commixture
-		[78983] = { 57183, 20 },	-- Demoniac Commixture
-	},
-	[57182] = {	-- Screecher Brain Paste
-		[78981] = { 57183, 2 },	-- Demoniac Commixture
-		[78983] = { 57183, 2 },	-- Demoniac Commixture
 	},
 	[57183] = {	-- Demoniac Commixture
 		[78984] = { 57184, 1 },	-- Demoniac Vessel
@@ -12013,102 +11579,6 @@ ExportDB.ReagentsDB = {
 		[1261278] = { 245623, 5 },	-- Gilnean Rocking Chair
 		[1262370] = { 257402, 5 },	-- "Unity of Thorns" Tapestry
 	},
-	[61988] = {	-- Ace of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61989] = {	-- Two of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61990] = {	-- Three of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61991] = {	-- Four of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61992] = {	-- Five of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61993] = {	-- Six of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61994] = {	-- Seven of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61995] = {	-- Eight of Embers
-		[86043] = { 62021, 1 },	-- Volcanic Deck
-	},
-	[61996] = {	-- Ace of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[61997] = {	-- Two of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[61998] = {	-- Three of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[61999] = {	-- Four of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[62000] = {	-- Five of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[62001] = {	-- Six of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[62002] = {	-- Seven of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[62003] = {	-- Eight of Stones
-		[86229] = { 62046, 1 },	-- Earthquake Deck
-	},
-	[62004] = {	-- Ace of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62005] = {	-- Two of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62006] = {	-- Three of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62007] = {	-- Four of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62008] = {	-- Five of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62009] = {	-- Six of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62010] = {	-- Seven of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62011] = {	-- Eight of the Winds
-		[86217] = { 62045, 1 },	-- Hurricane Deck
-	},
-	[62012] = {	-- Ace of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
-	[62013] = {	-- Two of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
-	[62014] = {	-- Three of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
-	[62015] = {	-- Four of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
-	[62016] = {	-- Five of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
-	[62017] = {	-- Six of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
-	[62018] = {	-- Seven of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
-	[62019] = {	-- Eight of Waves
-		[86241] = { 62044, 1 },	-- Tsunami Deck
-	},
 	[62323] = {	-- Deathwing Scale Fragment
 		[86649] = { 87566, 1 },	-- Runed Staff
 	},
@@ -12150,15 +11620,6 @@ ExportDB.ReagentsDB = {
 	[62791] = {	-- Blood Shrimp
 		[88021] = { 62659, 1 },	-- Hearty Seafood Soup
 		[88047] = { 62656, 1 },	-- Whitecrest Gumbo
-	},
-	[62823] = {	-- Letherio's Spherule
-		[88259] = { 62828, 1 },	-- Twilight Tripetricine
-	},
-	[62824] = {	-- Finister's Spherule
-		[88259] = { 62828, 1 },	-- Twilight Tripetricine
-	},
-	[62825] = {	-- Kiyuubi's Spherule
-		[88259] = { 62828, 1 },	-- Twilight Tripetricine
 	},
 	[65365] = {	-- Folded Obsidium
 		[76179] = { 54850, 3 },	-- Hardened Obsidium Bracers
@@ -12251,18 +11712,6 @@ ExportDB.ReagentsDB = {
 		[99460] = { 69954, 4 },	-- Boots of the Black Flame
 		[1261255] = { 245517, 1 },	-- Gilnean Cauldron
 		[1262318] = { 257095, 1 },	-- Twilight Fire Canister
-	},
-	[70994] = {	-- Pyreshell Fragment
-		[100463] = { 70995, 3 },	-- Dull Pyreshell Focus
-	},
-	[70997] = {	-- Rhyolite Fragment
-		[100464] = { 70996, 3 },	-- Dull Rhyolite Focus
-	},
-	[70999] = {	-- Obsidian-Flecked Chitin Fragment
-		[100465] = { 70998, 3 },	-- Dull Chitinous Focus
-	},
-	[71000] = {	-- Emberstone Fragment
-		[100466] = { 71001, 3 },	-- Dull Emberstone Focus
 	},
 	[71805] = {	-- Queen's Garnet
 		[101795] = { 71879, 1 },	-- Delicate Queen's Garnet
@@ -12931,9 +12380,6 @@ ExportDB.ReagentsDB = {
 		[116498] = { 74247, 5 },	-- Ethereal Shard
 		[118237] = { 74249, 1 },	-- Spirit Dust
 	},
-	[74252] = {	-- Small Ethereal Shard
-		[103850] = { 74247, 3 },	-- Ethereal Shard
-	},
 	[74642] = {	-- Charbroiled Tiger Steak
 		[145038] = { 101630, 5 },	-- Noodle Cart Kit
 	},
@@ -13002,12 +12448,6 @@ ExportDB.ReagentsDB = {
 		[104312] = { 74656, 1 },	-- Chun Tian Spring Rolls
 		[126654] = { 87264, 1 },	-- Four Senses Brew
 		[1266563] = { 247220, 1 },	-- Mushan Dumpling Stack
-	},
-	[74748] = {	-- Charged Decoder Ring
-		[104581] = { 74752, 1 },	-- Solved Cipher
-	},
-	[74750] = {	-- Singed Cipher
-		[104581] = { 74752, 1 },	-- Solved Cipher
 	},
 	[74832] = {	-- Barley
 		[125078] = { 81406, 1 },	-- Roasted Barley Tea
@@ -13644,9 +13084,6 @@ ExportDB.ReagentsDB = {
 		[114773] = { 76088, 4 },	-- Flask of Winter's Bite
 		[114775] = { 76098, 1 },	-- Master Mana Potion
 	},
-	[79028] = {	-- Saltback Meat Scrap
-		[110456] = { 79027, 5 },	-- Saltback Meat
-	},
 	[79101] = {	-- Prismatic Scale
 		[124125] = { 85570, 12 },	-- Toughened Leg Armor
 		[124579] = { 85846, 10 },	-- Stormscale Helm
@@ -13732,102 +13169,6 @@ ExportDB.ReagentsDB = {
 		[1261237] = { 247731, 4 },	-- Hanging Paper Lanterns
 		[1261241] = { 247669, 8 },	-- Lorewalker's Bookcase
 		[1261245] = { 247856, 3 },	-- Serenity Peak Tent
-	},
-	[79283] = {	-- Ace of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79284] = {	-- Two of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79285] = {	-- Three of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79286] = {	-- Four of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79287] = {	-- Five of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79288] = {	-- Six of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79289] = {	-- Seven of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79290] = {	-- Eight of Tigers
-		[111860] = { 79323, 1 },	-- Tiger Deck
-	},
-	[79291] = {	-- Ace of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79292] = {	-- Two of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79293] = {	-- Three of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79294] = {	-- Four of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79295] = {	-- Five of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79296] = {	-- Six of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79297] = {	-- Seven of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79298] = {	-- Eight of Oxen
-		[111868] = { 79324, 1 },	-- Ox Deck
-	},
-	[79299] = {	-- Ace of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79300] = {	-- Two of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79301] = {	-- Three of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79302] = {	-- Four of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79303] = {	-- Five of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79304] = {	-- Six of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79305] = {	-- Seven of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79306] = {	-- Eight of Cranes
-		[111876] = { 79325, 1 },	-- Crane Deck
-	},
-	[79307] = {	-- Ace of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
-	},
-	[79308] = {	-- Two of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
-	},
-	[79309] = {	-- Three of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
-	},
-	[79310] = {	-- Four of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
-	},
-	[79311] = {	-- Five of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
-	},
-	[79312] = {	-- Six of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
-	},
-	[79313] = {	-- Seven of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
-	},
-	[79314] = {	-- Eight of Serpents
-		[111884] = { 79326, 1 },	-- Serpent Deck
 	},
 	[79333] = {	-- Inscribed Fan
 		[111909] = { 79334, 1 },	-- Inscribed Jade Fan
@@ -14042,9 +13383,6 @@ ExportDB.ReagentsDB = {
 	[85585] = {	-- Red Beans
 		[124229] = { 81408, 1 },	-- Red Bean Bun
 	},
-	[86547] = {	-- Skyshard
-		[126180] = { 86546, 10 },	-- Sky Crystal
-	},
 	[87812] = {	-- Jade Serpent Commission
 		[127378] = { 87811, 1 },	-- Commissioned Painting
 	},
@@ -14065,27 +13403,6 @@ ExportDB.ReagentsDB = {
 	},
 	[88808] = {	-- Fine Canvas
 		[128922] = { 88806, 1 },	-- Portrait of Madam Goya
-	},
-	[89112] = {	-- Mote of Harmony
-		[129352] = { 76061, 10 },	-- Spirit of Harmony
-	},
-	[90166] = {	-- Akkalou's Clamshell
-		[131582] = { 90172, 1 },	-- Clamshell Band
-	},
-	[90167] = {	-- Akkalar's Clamshell
-		[131582] = { 90172, 1 },	-- Clamshell Band
-	},
-	[90168] = {	-- Kishak's Clamshell
-		[131582] = { 90172, 1 },	-- Clamshell Band
-	},
-	[90169] = {	-- Damlak's Clamshell
-		[131582] = { 90172, 1 },	-- Clamshell Band
-	},
-	[90170] = {	-- Clamstok's Clamshell
-		[131582] = { 90172, 1 },	-- Clamshell Band
-	},
-	[90171] = {	-- Odd'nirok's Clamshell
-		[131582] = { 90172, 1 },	-- Clamshell Band
 	},
 	[94111] = {	-- Lightning Steel Ingot
 		[138876] = { 94575, 5 },	-- The Planar Edge, Reborn
@@ -14170,30 +13487,6 @@ ExportDB.ReagentsDB = {
 	[94590] = {	-- Lionheart Champion, Reborn
 		[138893] = { 94592, 1 },	-- Lionheart Executioner, Reborn
 	},
-	[97512] = {	-- Ghost Iron Nugget
-		[141363] = { 72092, 10 },	-- Ghost Iron Ore
-	},
-	[97546] = {	-- Kyparite Fragment
-		[141406] = { 72093, 10 },	-- Kyparite
-	},
-	[97619] = {	-- Torn Green Tea Leaf
-		[141656] = { 72234, 10 },	-- Green Tea Leaf
-	},
-	[97620] = {	-- Rain Poppy Petal
-		[141657] = { 72237, 10 },	-- Rain Poppy
-	},
-	[97621] = {	-- Silkweed Stem
-		[141658] = { 72235, 10 },	-- Silkweed
-	},
-	[97622] = {	-- Snow Lily Petal
-		[141659] = { 79010, 10 },	-- Snow Lily
-	},
-	[97623] = {	-- Fool's Cap Spores
-		[141660] = { 79011, 10 },	-- Fool's Cap
-	},
-	[97624] = {	-- Desecrated Herb Pod
-		[141661] = { 89639, 10 },	-- Desecrated Herb
-	},
 	[98617] = {	-- Hardened Magnificent Hide
 		[142952] = { 98600, 28 },	-- Pennyroyal Leggings
 		[142953] = { 98601, 28 },	-- Krasari Prowler Britches
@@ -14250,9 +13543,6 @@ ExportDB.ReagentsDB = {
 		[145310] = { 101749, 1 },	-- Stuffed Lushrooms
 		[145311] = { 101750, 1 },	-- Fluffy Silkfeather Omelet
 	},
-	[105718] = {	-- Sha Crystal Fragment
-		[149087] = { 74248, 3 },	-- Sha Crystal
-	},
 	[108257] = {	-- Truesteel Ingot
 		[171694] = { 116453, 100 },	-- Steelforged Greataxe
 		[171695] = { 116454, 100 },	-- Steelforged Saber
@@ -14284,198 +13574,6 @@ ExportDB.ReagentsDB = {
 		[397855] = { 202209, 125 },	-- Remarkable Steelforged Essence
 		[397856] = { 202210, 50 },	-- Impressive Truesteel Essence
 		[397857] = { 202211, 75 },	-- Remarkable Truesteel Essence
-	},
-	[108294] = {	-- Silver Ore Nugget
-		[153811] = { 2775, 10 },	-- Silver Ore
-	},
-	[108295] = {	-- Tin Ore Nugget
-		[153812] = { 2771, 10 },	-- Tin Ore
-	},
-	[108296] = {	-- Gold Ore Nugget
-		[153813] = { 2776, 10 },	-- Gold Ore
-	},
-	[108297] = {	-- Iron Ore Nugget
-		[153814] = { 2772, 10 },	-- Iron Ore
-	},
-	[108298] = {	-- Thorium Ore Nugget
-		[153815] = { 10620, 10 },	-- Thorium Ore
-	},
-	[108299] = {	-- Truesilver Ore Nugget
-		[153816] = { 7911, 10 },	-- Truesilver Ore
-	},
-	[108300] = {	-- Mithril Ore Nugget
-		[153817] = { 3858, 10 },	-- Mithril Ore
-	},
-	[108301] = {	-- Fel Iron Ore Nugget
-		[153818] = { 23424, 10 },	-- Fel Iron Ore
-	},
-	[108302] = {	-- Adamantite Ore Nugget
-		[153819] = { 23425, 10 },	-- Adamantite Ore
-	},
-	[108303] = {	-- Eternium Ore Nugget
-		[153820] = { 23427, 10 },	-- Eternium Ore
-	},
-	[108304] = {	-- Khorium Ore Nugget
-		[153821] = { 23426, 10 },	-- Khorium Ore
-	},
-	[108305] = {	-- Cobalt Ore Nugget
-		[153822] = { 36909, 10 },	-- Cobalt Ore
-	},
-	[108306] = {	-- Saronite Ore Nugget
-		[153823] = { 36912, 10 },	-- Saronite Ore
-	},
-	[108307] = {	-- Obsidium Ore Nugget
-		[153824] = { 53038, 10 },	-- Obsidium Ore
-	},
-	[108308] = {	-- Elementium Ore Nugget
-		[153825] = { 52185, 10 },	-- Elementium Ore
-	},
-	[108309] = {	-- Pyrite Ore Nugget
-		[153826] = { 52183, 10 },	-- Pyrite Ore
-	},
-	[108318] = {	-- Mageroyal Petal
-		[153868] = { 785, 10 },	-- Mageroyal
-	},
-	[108319] = {	-- Earthroot Stem
-		[153850] = { 2449, 10 },	-- Earthroot
-	},
-	[108320] = {	-- Briarthorn Bramble
-		[153843] = { 2450, 10 },	-- Briarthorn
-	},
-	[108321] = {	-- Swiftthistle Leaf
-		[153879] = { 2452, 10 },	-- Swiftthistle
-	},
-	[108322] = {	-- Bruiseweed Stem
-		[153844] = { 2453, 10 },	-- Bruiseweed
-	},
-	[108323] = {	-- Wild Steelbloom Petal
-		[153885] = { 3355, 10 },	-- Wild Steelbloom
-	},
-	[108324] = {	-- Kingsblood Petal
-		[153865] = { 3356, 10 },	-- Kingsblood
-	},
-	[108325] = {	-- Liferoot Stem
-		[153867] = { 3357, 10 },	-- Liferoot
-	},
-	[108326] = {	-- Khadgar's Whisker Stem
-		[153864] = { 3358, 10 },	-- Khadgar's Whisker
-	},
-	[108327] = {	-- Grave Moss Leaf
-		[153859] = { 3369, 10 },	-- Grave Moss
-	},
-	[108328] = {	-- Fadeleaf Petal
-		[153851] = { 3818, 10 },	-- Fadeleaf
-	},
-	[108329] = {	-- Dragon's Teeth Stem
-		[153847] = { 3819, 10 },	-- Dragon's Teeth
-	},
-	[108330] = {	-- Stranglekelp Blade
-		[153877] = { 3820, 10 },	-- Stranglekelp
-	},
-	[108331] = {	-- Goldthorn Bramble
-		[153858] = { 3821, 10 },	-- Goldthorn
-	},
-	[108332] = {	-- Firebloom Petal
-		[153854] = { 4625, 10 },	-- Firebloom
-	},
-	[108333] = {	-- Purple Lotus Petal
-		[153873] = { 8831, 10 },	-- Purple Lotus
-	},
-	[108335] = {	-- Sungrass Stalk
-		[153878] = { 8838, 10 },	-- Sungrass
-	},
-	[108336] = {	-- Blindweed Stem
-		[153842] = { 8839, 10 },	-- Blindweed
-	},
-	[108337] = {	-- Ghost Mushroom Cap
-		[153855] = { 8845, 10 },	-- Ghost Mushroom
-	},
-	[108338] = {	-- Gromsblood Leaf
-		[153860] = { 8846, 10 },	-- Gromsblood
-	},
-	[108339] = {	-- Dreamfoil Blade
-		[153848] = { 13463, 10 },	-- Dreamfoil
-	},
-	[108340] = {	-- Golden Sansam Leaf
-		[153857] = { 13464, 10 },	-- Golden Sansam
-	},
-	[108341] = {	-- Mountain Silversage Stalk
-		[153870] = { 13465, 10 },	-- Mountain Silversage
-	},
-	[108342] = {	-- Sorrowmoss Leaf
-		[153875] = { 13466, 10 },	-- Sorrowmoss
-	},
-	[108343] = {	-- Icecap Petal
-		[153862] = { 13467, 10 },	-- Icecap
-	},
-	[108344] = {	-- Felweed Stalk
-		[153852] = { 22785, 10 },	-- Felweed
-	},
-	[108345] = {	-- Dreaming Glory Petal
-		[153849] = { 22786, 10 },	-- Dreaming Glory
-	},
-	[108346] = {	-- Ragveil Cap
-		[153874] = { 22787, 10 },	-- Ragveil
-	},
-	[108347] = {	-- Terocone Leaf
-		[153881] = { 22789, 10 },	-- Terocone
-	},
-	[108348] = {	-- Ancient Lichen Petal
-		[153839] = { 22790, 10 },	-- Ancient Lichen
-	},
-	[108349] = {	-- Netherbloom Leaf
-		[153871] = { 22791, 10 },	-- Netherbloom
-	},
-	[108350] = {	-- Nightmare Vine Stem
-		[153872] = { 22792, 10 },	-- Nightmare Vine
-	},
-	[108351] = {	-- Mana Thistle Leaf
-		[153869] = { 22793, 10 },	-- Mana Thistle
-	},
-	[108352] = {	-- Goldclover Leaf
-		[153856] = { 36901, 10 },	-- Goldclover
-	},
-	[108353] = {	-- Adder's Tongue Stem
-		[153838] = { 36903, 10 },	-- Adder's Tongue
-	},
-	[108354] = {	-- Tiger Lily Petal
-		[153882] = { 36904, 10 },	-- Tiger Lily
-	},
-	[108355] = {	-- Lichbloom Stalk
-		[153866] = { 36905, 10 },	-- Lichbloom
-	},
-	[108356] = {	-- Icethorn Bramble
-		[153863] = { 36906, 10 },	-- Icethorn
-	},
-	[108357] = {	-- Talandra's Rose Petal
-		[153880] = { 36907, 10 },	-- Talandra's Rose
-	},
-	[108358] = {	-- Deadnettle Bramble
-		[153846] = { 37921, 10 },	-- Deadnettle
-	},
-	[108359] = {	-- Fire Leaf Bramble
-		[153853] = { 39970, 10 },	-- Fire Leaf
-	},
-	[108360] = {	-- Cinderbloom Petal
-		[153845] = { 52983, 10 },	-- Cinderbloom
-	},
-	[108361] = {	-- Stormvine Stalk
-		[153876] = { 52984, 10 },	-- Stormvine
-	},
-	[108362] = {	-- Azshara's Veil Stem
-		[153841] = { 52985, 10 },	-- Azshara's Veil
-	},
-	[108363] = {	-- Heartblossom Petal
-		[153861] = { 52986, 10 },	-- Heartblossom
-	},
-	[108364] = {	-- Twilight Jasmine Petal
-		[153883] = { 52987, 10 },	-- Twilight Jasmine
-	},
-	[108365] = {	-- Whiptail Stem
-		[153884] = { 52988, 10 },	-- Whiptail
-	},
-	[108391] = {	-- Titanium Ore Nugget
-		[153890] = { 36910, 10 },	-- Titanium Ore
 	},
 	[108996] = {	-- Alchemical Catalyst
 		[156560] = { 109262, 5 },	-- Draenic Philosopher's Stone
@@ -14800,31 +13898,10 @@ ExportDB.ReagentsDB = {
 	[109223] = {	-- Healing Tonic
 		[156584] = { 109226, 1 },	-- Draenic Rejuvenation Potion
 	},
-	[109624] = {	-- Broken Frostweed Stem
-		[157022] = { 109124, 10 },	-- Frostweed
-	},
-	[109625] = {	-- Broken Fireweed Stem
-		[157023] = { 109125, 10 },	-- Fireweed
-	},
-	[109626] = {	-- Gorgrond Flytrap Ichor
-		[157024] = { 109126, 10 },	-- Gorgrond Flytrap
-	},
-	[109627] = {	-- Starflower Petal
-		[157025] = { 109127, 10 },	-- Starflower
-	},
-	[109628] = {	-- Nagrand Arrowbloom Petal
-		[157027] = { 109128, 10 },	-- Nagrand Arrowbloom
-	},
 	[109693] = {	-- Draenic Dust
 		[162948] = { 112321, 1 },	-- Enchanted Dust
 		[169091] = { 111245, 20 },	-- Luminous Shard
 		[177043] = { 119293, 3 },	-- Secret of Draenor Enchanting
-	},
-	[109991] = {	-- True Iron Nugget
-		[157517] = { 109119, 10 },	-- True Iron Ore
-	},
-	[109992] = {	-- Blackrock Fragment
-		[157516] = { 109118, 10 },	-- Blackrock Ore
 	},
 	[110609] = {	-- Raw Beast Hide
 		[168839] = { 114811, 4 },	-- Hexweave Leggings
@@ -14881,9 +13958,6 @@ ExportDB.ReagentsDB = {
 		[1260988] = { 245436, 9 },	-- Blackrock Weapon Rack
 		[1261081] = { 245432, 20 },	-- Blackrock Bunkbed
 		[1261122] = { 244323, 10 },	-- Orcish Sleeping Cot
-	},
-	[110610] = {	-- Raw Beast Hide Scraps
-		[159069] = { 110609, 10 },	-- Raw Beast Hide
 	},
 	[110611] = {	-- Burnished Leather
 		[171267] = { 116171, 100 },	-- Powerful Burnished Cloak
@@ -15103,102 +14177,6 @@ ExportDB.ReagentsDB = {
 	[112185] = {	-- Wind Scale Fragment
 		[163232] = { 29547, 10 },	-- Wind Scales
 	},
-	[112271] = {	-- Eight of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112272] = {	-- Seven of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112273] = {	-- Six of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112274] = {	-- Four of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112275] = {	-- Five of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112276] = {	-- Three of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112277] = {	-- Two of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112278] = {	-- Ace of Iron
-		[162887] = { 112303, 1 },	-- Iron Deck
-	},
-	[112279] = {	-- Eight of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112280] = {	-- Seven of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112281] = {	-- Six of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112282] = {	-- Five of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112283] = {	-- Four of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112284] = {	-- Three of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112285] = {	-- Two of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112286] = {	-- Ace of Visions
-		[162891] = { 112305, 1 },	-- Visions Deck
-	},
-	[112287] = {	-- Eight of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112288] = {	-- Seven of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112289] = {	-- Six of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112290] = {	-- Five of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112291] = {	-- Four of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112292] = {	-- Three of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112293] = {	-- Two of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112294] = {	-- Ace of War
-		[162890] = { 112306, 1 },	-- War Deck
-	},
-	[112295] = {	-- Eight of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
-	[112296] = {	-- Seven of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
-	[112297] = {	-- Six of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
-	[112298] = {	-- Five of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
-	[112299] = {	-- Four of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
-	[112300] = {	-- Three of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
-	[112301] = {	-- Two of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
-	[112302] = {	-- Ace of the Moon
-		[162889] = { 112304, 1 },	-- Moon Deck
-	},
 	[112377] = {	-- War Paints
 		[163294] = { 112270, 10 },	-- Darkmoon Card of Draenor
 		[165804] = { 113131, 100 },	-- Warmaster's Firestick
@@ -15355,15 +14333,6 @@ ExportDB.ReagentsDB = {
 	[115352] = {	-- Telmor-Aruuna Hard Cheese
 		[1266560] = { 245428, 5 },	-- Hungry Human's Platter
 	},
-	[115502] = {	-- Small Luminous Shard
-		[170440] = { 111245, 10 },	-- Luminous Shard
-	},
-	[115504] = {	-- Fractured Temporal Crystal
-		[170443] = { 113588, 10 },	-- Temporal Crystal
-	},
-	[115510] = {	-- Elemental Rune
-		[170470] = { 115509, 300 },	-- Elemental Tablet
-	},
 	[115524] = {	-- Taladite Crystal
 		[170702] = { 128013, 70 },	-- Taladite Amplifier
 		[170703] = { 115529, 200 },	-- Unstable Greater Taladite Amplifier
@@ -15425,15 +14394,6 @@ ExportDB.ReagentsDB = {
 	},
 	[117454] = {	-- Gorgrond Grapes
 		[1260985] = { 244318, 6 },	-- Wine Barrel
-	},
-	[118333] = {	-- Universal Language Compensator
-		[174515] = { 118377, 1 },	-- Universal Language Module
-	},
-	[118334] = {	-- Universal Language Filter
-		[174515] = { 118377, 1 },	-- Universal Language Module
-	},
-	[118335] = {	-- Universal Language Repository
-		[174515] = { 118377, 1 },	-- Universal Language Module
 	},
 	[118472] = {	-- Savage Blood
 		[166366] = { 128010, 15 },	-- Weapon Crystal
@@ -16214,7 +15174,6 @@ ExportDB.ReagentsDB = {
 		[209510] = { 136692, 8 },	-- Aqual Mark
 		[209511] = { 136693, 8 },	-- Straszan Mark
 		[209646] = { 134125, 20 },	-- Mecha-Bond Imprint Matrix
-		[211808] = { 137187, 1 },	-- Felsoul Ink
 		[213916] = { 137686, 50 },	-- Steelbound Harness
 		[229041] = { 142075, 10 },	-- Imbued Silkweave Bag
 		[229043] = { 142075, 8 },	-- Imbued Silkweave Bag
@@ -17293,15 +16252,6 @@ ExportDB.ReagentsDB = {
 		[1260719] = { 247918, 5 },	-- Nightborne Jeweler's Table
 		[1260757] = { 245557, 10 },	-- Shaded Suramar Window
 	},
-	[129105] = {	-- Ley Dust
-		[210267] = { 136821, 10 },	-- Ley Pigment
-	},
-	[129204] = {	-- Vial of Felsoul Blood
-		[211808] = { 137187, 25 },	-- Felsoul Ink
-	},
-	[130078] = {	-- Leatherworking Pattern Scrap
-		[195093] = { 130077, 3 },	-- Highmountain Leatherworking Pattern
-	},
 	[130172] = {	-- Sangrite
 		[195859] = { 130226, 1 },	-- Deep Amber Pendant
 		[195860] = { 130227, 1 },	-- Skystone Pendant
@@ -17976,27 +16926,6 @@ ExportDB.ReagentsDB = {
 	[138979] = {	-- Spicy Sharp Cheddar
 		[407100] = { 204848, 2 },	-- Charitable Cheddar
 	},
-	[140652] = {	-- Seed of Solar Fire
-		[224301] = { 139551, 1 },	-- The Sunbloom
-	},
-	[140653] = {	-- Pure Drop of Shaladrassil's Sap
-		[224301] = { 139551, 1 },	-- The Sunbloom
-	},
-	[140656] = {	-- Rod of the Ascended
-		[224310] = { 139568, 1 },	-- Staff of the Lightborn
-	},
-	[140657] = {	-- Crest of the Lightborn
-		[224310] = { 139568, 1 },	-- Staff of the Lightborn
-	},
-	[140658] = {	-- Skull of Nithogg
-		[228132] = { 139579, 1 },	-- The Dragonslayers
-	},
-	[140659] = {	-- Skull of Shar'thos
-		[228132] = { 139579, 1 },	-- The Dragonslayers
-	},
-	[140660] = {	-- Haft of the God-King
-		[228132] = { 139579, 1 },	-- The Dragonslayers
-	},
 	[140781] = {	-- X-87 Battle Circuit
 		[198990] = { 132531, 50 },	-- Reaves Module: Piloted Combat Mode
 	},
@@ -18033,21 +16962,6 @@ ExportDB.ReagentsDB = {
 	[142543] = {	-- Scroll of Town Portal
 		[232323] = { 142542, 10 },	-- Tome of Town Portal
 	},
-	[144073] = {	-- Ship Mast
-		[234647] = { 143931, 1 },	-- ?
-	},
-	[144074] = {	-- Mainsail
-		[234647] = { 143931, 1 },	-- ?
-	},
-	[144075] = {	-- Waxy Reeds
-		[234647] = { 143931, 1 },	-- ?
-	},
-	[144076] = {	-- Rigging Rope
-		[234647] = { 143931, 1 },	-- ?
-	},
-	[144077] = {	-- Submarine Tar
-		[234647] = { 143931, 20 },	-- ?
-	},
 	[144329] = {	-- Hardened Felglass
 		[235753] = { 144331, 6 },	-- Tailored Skullblasters
 		[235754] = { 144332, 6 },	-- Rugged Skullblasters
@@ -18074,18 +16988,6 @@ ExportDB.ReagentsDB = {
 	},
 	[146714] = {	-- Hammer of Forgotten Heroes
 		[239415] = { 146667, 1 },	-- Rethu's Incessant Courage
-	},
-	[150939] = {	-- Soul Crystal Fragment
-		[245537] = { 150940, 3 },	-- Soul Crystal
-	},
-	[151141] = {	-- Darkened Scrap of Vellum
-		[245805] = { 150941, 50 },	-- Voidcallers' Scroll
-	},
-	[151167] = {	-- Twisted Fiber
-		[245863] = { 151166, 10 },	-- Nightmare-Catcher
-	},
-	[151168] = {	-- Emeraldine Plume
-		[245863] = { 151166, 8 },	-- Nightmare-Catcher
 	},
 	[151180] = {	-- Grimy Lamp
 		[245988] = { 151197, 1 },	-- Polished Lamp
@@ -20104,18 +19006,6 @@ ExportDB.ReagentsDB = {
 		[290361] = { 152876, 1 },	-- Umbra Shard
 		[1263870] = { 258559, 1 },	-- Tidesage's Totem
 	},
-	[152890] = {	-- Smashed Portal Generator
-		[253871] = { 152965, 1 },	-- Vishax's Portal Generator
-	},
-	[152891] = {	-- Power Cell
-		[253871] = { 152965, 1 },	-- Vishax's Portal Generator
-	},
-	[152940] = {	-- Arc Circuit
-		[253871] = { 152965, 1 },	-- Vishax's Portal Generator
-	},
-	[152941] = {	-- Conductive Sheath
-		[253871] = { 152965, 1 },	-- Vishax's Portal Generator
-	},
 	[153050] = {	-- Shimmerscale
 		[256757] = { 154153, 6 },	-- Shimmerscale Armguards
 		[256758] = { 154152, 10 },	-- Shimmerscale Waistguard
@@ -20223,102 +19113,6 @@ ExportDB.ReagentsDB = {
 		[305803] = { 170438, 15 },	-- Unsettling Cragscale Boots
 		[305806] = { 170442, 40 },	-- Maddening Cragscale Greaves
 		[305807] = { 170443, 60 },	-- Eldritch Cragscale Greaves
-	},
-	[153603] = {	-- Ace of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153604] = {	-- Ace of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153605] = {	-- Ace of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153606] = {	-- Ace of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
-	},
-	[153607] = {	-- Two of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153608] = {	-- Three of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153609] = {	-- Four of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153610] = {	-- Five of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153611] = {	-- Six of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153612] = {	-- Seven of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153613] = {	-- Eight of the Tides
-		[267081] = { 159127, 1 },	-- Darkmoon Deck: Tides
-	},
-	[153614] = {	-- Two of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153615] = {	-- Three of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153616] = {	-- Four of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153617] = {	-- Five of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153618] = {	-- Six of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153619] = {	-- Seven of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153620] = {	-- Eight of Squalls
-		[267083] = { 159126, 1 },	-- Darkmoon Deck: Squalls
-	},
-	[153621] = {	-- Two of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153622] = {	-- Three of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153623] = {	-- Four of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153624] = {	-- Five of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153625] = {	-- Six of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153626] = {	-- Seven of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153627] = {	-- Eight of Fathoms
-		[267085] = { 159125, 1 },	-- Darkmoon Deck: Fathoms
-	},
-	[153628] = {	-- Two of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
-	},
-	[153629] = {	-- Three of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
-	},
-	[153630] = {	-- Four of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
-	},
-	[153631] = {	-- Five of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
-	},
-	[153632] = {	-- Six of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
-	},
-	[153633] = {	-- Seven of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
-	},
-	[153634] = {	-- Eight of Blockades
-		[267087] = { 159128, 1 },	-- Darkmoon Deck: Blockades
 	},
 	[153635] = {	-- Ultramarine Pigment
 		[264776] = { 158187, 1 },	-- Ultramarine Ink
@@ -21058,12 +19852,6 @@ ExportDB.ReagentsDB = {
 		[1260475] = { 245418, 6 },	-- Zanchuli Tapestry
 		[1315445] = { 283299, 5 },	-- Nomad's Round Cushion
 	},
-	[158886] = {	-- Super-Charged Engine
-		[265935] = { 153594, 1 },	-- Xiwyllag ATV
-	},
-	[158887] = {	-- Monelite Reinforced Chassis
-		[265935] = { 153594, 1 },	-- Xiwyllag ATV
-	},
 	[159959] = {	-- Nylon Thread
 		[257095] = { 154686, 20 },	-- Tidespray Linen Sandals
 		[257096] = { 154687, 10 },	-- Tidespray Linen Mittens
@@ -21538,9 +20326,6 @@ ExportDB.ReagentsDB = {
 	},
 	[161137] = {	-- Blast-Fired Electric Servomotor
 		[274621] = { 161134, 20 },	-- Mecha-Mogul Mk2
-	},
-	[161344] = {	-- Abyssal Fragment
-		[275121] = { 161345, 20 },	-- Abhorrent Essence of the Abyss
 	},
 	[162460] = {	-- Hydrocore
 		[253186] = { 161888, 15 },	-- Stormsteel Legguards
@@ -22332,9 +21117,6 @@ ExportDB.ReagentsDB = {
 		[342887] = { 183823, 1 },	-- Potion of Unhindered Passing
 		[1316306] = { 284504, 15 },	-- Levitating Lich Library
 	},
-	[168591] = {	-- Marrowroot Petal
-		[300798] = { 168589, 10 },	-- Marrowroot
-	},
 	[168635] = {	-- Leviathan's Eye
 		[298799] = { 168636, 1 },	-- Leviathan's Eye of Strength
 		[298800] = { 168637, 1 },	-- Leviathan's Eye of Agility
@@ -22519,9 +21301,6 @@ ExportDB.ReagentsDB = {
 	[169456] = {	-- Seabreeze Saddle Blanket
 		[301411] = { 168419, 2 },	-- Comfortable Rider's Barding
 	},
-	[169550] = {	-- Rising Glory Petal
-		[300692] = { 168586, 10 },	-- Rising Glory
-	},
 	[169610] = {	-- S.P.A.R.E. Crate
 		[291598] = { 167064, 8 },	-- 500S-Cybergenic Powercore
 		[291788] = { 167062, 2 },	-- Armored Vaultbot Key
@@ -22555,20 +21334,8 @@ ExportDB.ReagentsDB = {
 		[1243801] = { 246606, 2 },	-- Mechagon Armory Rack
 		[1243803] = { 246485, 3 },	-- Mechagnome Sustenance Distributor
 	},
-	[169687] = {	-- Fragment of Zem'lan's Lost Treasure Map
-		[302933] = { 169693, 15 },	-- Zem'lan's Lost Treasure Map
-	},
 	[169697] = {	-- Nightshade Petal
 		[300748] = { 171315, 9 },	-- Nightshade
-	},
-	[169698] = {	-- Widowbloom Petal
-		[305580] = { 168583, 10 },	-- Widowbloom
-	},
-	[169699] = {	-- Vigil's Torch Petal
-		[305761] = { 170554, 10 },	-- Vigil's Torch
-	},
-	[169700] = {	-- Death Blossom Petal
-		[305764] = { 169701, 10 },	-- Death Blossom
 	},
 	[169701] = {	-- Death Blossom
 		[256133] = { 171370, 2 },	-- Potion of Specter Swiftness
@@ -22589,14 +21356,8 @@ ExportDB.ReagentsDB = {
 		[343679] = { 173381, 5 },	-- Crafter's Mark I
 		[360318] = { 187850, 25 },	-- Sustaining Armor Polish
 	},
-	[169774] = {	-- Progression Sprocket
-		[302348] = { 168844, 4 },	-- Perfection-Enhancing Gearbox
-	},
 	[169883] = {	-- Animate Grease
 		[303000] = { 169882, 1 },	-- Sapphronetta Flivvers Action Figure
-	},
-	[170068] = {	-- Mardivas's Magnificent Desalinating Pouch
-		[303688] = { 169763, 1 },	-- Mardivas's Magnificent Desalinating Pouch
 	},
 	[170553] = {	-- Void Focus Splinter
 		[307172] = { 171320, 10 },	-- Void Focus
@@ -23616,102 +22377,6 @@ ExportDB.ReagentsDB = {
 		[321029] = { 175970, 1 },	-- Tranquil Ink
 		[1261982] = { 257048, 20 },	-- Aspirant's Meditation Pool
 	},
-	[173070] = {	-- Ace of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173071] = {	-- Two of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173072] = {	-- Three of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173073] = {	-- Four of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173074] = {	-- Five of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173075] = {	-- Six of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173076] = {	-- Seven of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173077] = {	-- Eight of Putrescence
-		[311629] = { 173069, 1 },	-- Darkmoon Deck: Putrescence
-	},
-	[173079] = {	-- Ace of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173080] = {	-- Two of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173081] = {	-- Three of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173082] = {	-- Four of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173083] = {	-- Five of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173084] = {	-- Six of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173085] = {	-- Seven of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173086] = {	-- Eight of Repose
-		[311625] = { 173078, 1 },	-- Darkmoon Deck: Repose
-	},
-	[173088] = {	-- Ace of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173089] = {	-- Two of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173090] = {	-- Three of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173091] = {	-- Four of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173092] = {	-- Five of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173093] = {	-- Six of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173094] = {	-- Seven of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173095] = {	-- Eight of Voracity
-		[311628] = { 173087, 1 },	-- Darkmoon Deck: Voracity
-	},
-	[173097] = {	-- Ace of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
-	[173098] = {	-- Two of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
-	[173099] = {	-- Three of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
-	[173100] = {	-- Four of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
-	[173101] = {	-- Five of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
-	[173102] = {	-- Six of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
-	[173103] = {	-- Seven of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
-	[173104] = {	-- Eight of the Indomitable
-		[311626] = { 173096, 1 },	-- Darkmoon Deck: Indomitable
-	},
 	[173108] = {	-- Oriblase
 		[310504] = { 172906, 1 },	-- Grounded Ectoplasmic Specs
 		[310533] = { 172920, 1 },	-- Optical Target Embiggener
@@ -23967,9 +22632,6 @@ ExportDB.ReagentsDB = {
 		[1263241] = { 258244, 5 },	-- Broker's Hex Table
 		[1315335] = { 283301, 3 },	-- Fae Moonbough Scroll
 	},
-	[173937] = {	-- Severed Oculus
-		[313033] = { 174041, 1 },	-- Eyeball Jelly
-	},
 	[174327] = {	-- Malformed Gnasher
 		[314960] = { 174351, 5 },	-- K'Bab
 		[314962] = { 174349, 3 },	-- Ghastly Goulash
@@ -23986,27 +22648,6 @@ ExportDB.ReagentsDB = {
 		[314961] = { 174350, 8 },	-- Dubious Delight
 		[314962] = { 174349, 8 },	-- Ghastly Goulash
 		[314963] = { 174348, 3 },	-- Grilled Gnasher
-	},
-	[174756] = {	-- Aqir Relic Fragment
-		[316364] = { 174761, 6 },	-- ?
-	},
-	[174758] = {	-- Voidwarped Relic Fragment
-		[316373] = { 174768, 6 },	-- ?
-	},
-	[174759] = {	-- Mogu Relic Fragment
-		[316374] = { 174767, 6 },	-- ?
-	},
-	[174760] = {	-- Mantid Relic Fragment
-		[316375] = { 174766, 6 },	-- ?
-	},
-	[174764] = {	-- Tol'vir Relic Fragment
-		[316372] = { 174765, 6 },	-- ?
-	},
-	[175141] = {	-- All-Seeing Left Eye
-		[319109] = { 175140, 1 },	-- All-Seeing Eyes
-	},
-	[175142] = {	-- All-Seeing Right Eye
-		[319109] = { 175140, 1 },	-- All-Seeing Eyes
 	},
 	[175788] = {	-- Tranquil Pigment
 		[321029] = { 175970, 1 },	-- Tranquil Ink
@@ -24497,15 +23138,6 @@ ExportDB.ReagentsDB = {
 		[345916] = { 184451, 8 },	-- Vesper of Calling
 		[345978] = { 184481, 6 },	-- Ring of Warding
 	},
-	[180654] = {	-- Fae Ornament
-		[334176] = { 180652, 1 },	-- Fae Dreamcatcher
-	},
-	[180655] = {	-- Raw Dream Fibers
-		[334176] = { 180652, 1 },	-- Fae Dreamcatcher
-	},
-	[180656] = {	-- Enchanted Bough
-		[334176] = { 180652, 1 },	-- Fae Dreamcatcher
-	},
 	[180657] = {	-- Crystallized Ichor
 		[334271] = { 180718, 1 },	-- Ordinary Crystal
 	},
@@ -24678,21 +23310,6 @@ ExportDB.ReagentsDB = {
 		[359671] = { 187742, 15 },	-- Crafter's Mark of the First Ones
 		[1315292] = { 283260, 3 },	-- Anima-Powered Anvil
 		[1315468] = { 283303, 5 },	-- Nomad's Steel Forge
-	},
-	[180754] = {	-- Gardener's Hammer
-		[334397] = { 180753, 1 },	-- Twinklestar's Gardening Toolkit
-	},
-	[180756] = {	-- Gardener's Flute
-		[334397] = { 180753, 1 },	-- Twinklestar's Gardening Toolkit
-	},
-	[180757] = {	-- Gardener's Wand
-		[334397] = { 180753, 1 },	-- Twinklestar's Gardening Toolkit
-	},
-	[180758] = {	-- Gardener's Basket
-		[334397] = { 180753, 1 },	-- Twinklestar's Gardening Toolkit
-	},
-	[180759] = {	-- Diary of the Night
-		[334397] = { 180753, 1 },	-- Twinklestar's Gardening Toolkit
 	},
 	[181298] = {	-- Banewood Survival Kit
 		[336055] = { 181299, 1 },	-- Wornthrough Bag
@@ -25076,51 +23693,6 @@ ExportDB.ReagentsDB = {
 	[182309] = {	-- Rigid Vellum
 		[338235] = { 182059, 1 },	-- Scroll of Castigation
 	},
-	[182326] = {	-- Dominion Etching: Pain
-		[339047] = { 182329, 1 },	-- Domination's Calling
-	},
-	[182327] = {	-- Dominion Etching: Loss
-		[339047] = { 182329, 1 },	-- Domination's Calling
-	},
-	[182328] = {	-- Dominion Etching: Grief
-		[339047] = { 182329, 1 },	-- Domination's Calling
-	},
-	[182620] = {	-- Empty Water Bucket
-		[339799] = { 182599, 1 },	-- Bucket of Clean Water
-	},
-	[183111] = {	-- Animated Ulna
-		[340714] = { 183114, 1 },	-- Carpal
-	},
-	[183112] = {	-- Animated Radius
-		[340714] = { 183114, 1 },	-- Carpal
-	},
-	[183113] = {	-- Flexing Phalanges
-		[340714] = { 183114, 1 },	-- Carpal
-	},
-	[183416] = {	-- Mail Courier's Left Runner
-		[341505] = { 182719, 1 },	-- Mail Courier's Runners
-	},
-	[183417] = {	-- Mail Courier's Right Runner
-		[341505] = { 182719, 1 },	-- Mail Courier's Runners
-	},
-	[183419] = {	-- Hopebreaker's Left Boot
-		[341506] = { 183418, 1 },	-- Hopebreaker's Boots
-	},
-	[183420] = {	-- Hopebreaker's Right Boot
-		[341506] = { 183418, 1 },	-- Hopebreaker's Boots
-	},
-	[183422] = {	-- Stone Legion Left Sabaton
-		[341507] = { 183421, 1 },	-- Stone Legion Sabatons
-	},
-	[183423] = {	-- Stone Legion Right Sabaton
-		[341507] = { 183421, 1 },	-- Stone Legion Sabatons
-	},
-	[183427] = {	-- Researcher's Left Slipper
-		[341508] = { 183425, 1 },	-- Researcher's Slippers
-	},
-	[183430] = {	-- Researcher's Right Slipper
-		[341508] = { 183425, 1 },	-- Researcher's Slippers
-	},
 	[183597] = {	-- Fleshstitched Cookie
 		[338059] = { 182160, 3 },	-- Bag of Twigin Treats
 	},
@@ -25258,33 +23830,6 @@ ExportDB.ReagentsDB = {
 		[352443] = { 185960, 40 },	-- Vestige of Origins
 		[352444] = { 185960, 40 },	-- Vestige of Origins
 		[352445] = { 185960, 40 },	-- Vestige of Origins
-	},
-	[186183] = {	-- Lil' Abom Head
-		[353204] = { 186188, 1 },	-- Lil' Abom
-	},
-	[186184] = {	-- Lil' Abom Torso
-		[353204] = { 186188, 1 },	-- Lil' Abom
-	},
-	[186185] = {	-- Lil' Abom Legs
-		[353204] = { 186188, 1 },	-- Lil' Abom
-	},
-	[186186] = {	-- Lil' Abom Right Hand
-		[353204] = { 186188, 1 },	-- Lil' Abom
-	},
-	[186187] = {	-- Lil' Abom Spare Arm
-		[353204] = { 186188, 1 },	-- Lil' Abom
-	},
-	[186600] = {	-- Quartered Ancient Ring
-		[354232] = { 186603, 1 },	-- Nilganihmaht's Stone Ring
-	},
-	[186601] = {	-- Quartered Ancient Ring
-		[354232] = { 186603, 1 },	-- Nilganihmaht's Stone Ring
-	},
-	[186602] = {	-- Quartered Ancient Ring
-		[354232] = { 186603, 1 },	-- Nilganihmaht's Stone Ring
-	},
-	[186604] = {	-- Quartered Ancient Ring
-		[354232] = { 186603, 1 },	-- Nilganihmaht's Stone Ring
 	},
 	[187633] = {	-- Bufonid Lattice
 		[364584] = { 189382, 1 },	-- Archetype of Serenity
@@ -25782,9 +24327,6 @@ ExportDB.ReagentsDB = {
 		[426332] = { 210646, 7 },	-- Flourishing Dream Helm
 		[1261896] = { 256427, 5 },	-- Wingrest Signal Brazier
 	},
-	[190198] = {	-- Sandworn Chest Key Fragment
-		[366956] = { 190197, 5 },	-- Sandworn Chest Key
-	},
 	[190311] = {	-- Draconium Ore
 		[365735] = { 189541, 5 },	-- Primal Molten Alloy
 		[367595] = { 190485, 6 },	-- Draconium Knuckles
@@ -25929,7 +24471,6 @@ ExportDB.ReagentsDB = {
 		[1272572] = { 264679, 2 },	-- Valdrakken Wall Shelf
 	},
 	[190315] = {	-- Rousing Earth
-		[367152] = { 190316, 10 },	-- Awakened Earth
 		[374438] = { 192903, 2 },	-- Zen Mystic Sapphire
 		[374478] = { 192876, 1 },	-- Frameless Lens
 		[374480] = { 192883, 2 },	-- Glossy Stone
@@ -25977,12 +24518,10 @@ ExportDB.ReagentsDB = {
 		[391185] = { 200618, 1 },	-- Primal Invocation Extract
 		[391814] = { 200905, 20 },	-- Illusion: Primal Earth
 		[392944] = { 201023, 1 },	-- Draconic Treatise on Skinning
-		[394276] = { 190315, 1 },	-- Rousing Earth
 		[422338] = { 210003, 100 },	-- Shalasar's Sophic Vellum
 		[1261885] = { 248111, 1 },	-- Verdant Valdrakken Vase
 	},
 	[190320] = {	-- Rousing Fire
-		[367161] = { 190321, 10 },	-- Awakened Fire
 		[374440] = { 192910, 2 },	-- Sensei's Sundered Onyx
 		[374477] = { 191474, 1 },	-- Draconic Vial
 		[374483] = { 192894, 1 },	-- Blotting Sand
@@ -26036,13 +24575,11 @@ ExportDB.ReagentsDB = {
 		[390839] = { 200470, 5 },	-- Illusion: Primal Mastery
 		[391185] = { 200618, 1 },	-- Primal Invocation Extract
 		[391815] = { 200906, 20 },	-- Illusion: Primal Fire
-		[394277] = { 190320, 1 },	-- Rousing Fire
 		[406275] = { 204708, 2 },	-- Shadowflame-Tempered Armor Patch
 		[408282] = { 204995, 1 },	-- Shadowed Alloy
 		[422338] = { 210003, 150 },	-- Shalasar's Sophic Vellum
 	},
 	[190322] = {	-- Rousing Order
-		[367163] = { 190324, 10 },	-- Awakened Order
 		[385985] = { 198807, 2 },	-- Titan-Infused Creature Bait
 		[391808] = { 201158, 3 },	-- Scepter of Spectacle: Order
 	},
@@ -26111,7 +24648,6 @@ ExportDB.ReagentsDB = {
 		[391846] = { 196968, 8 },	-- Cliffside Wylderdrake: Steel and Yellow Armor
 		[391848] = { 197579, 8 },	-- Windborne Velocidrake: Steel and Orange Armor
 		[393796] = { 201407, 2 },	-- Tinker: Arclight Vital Correctors
-		[394280] = { 190322, 1 },	-- Rousing Order
 		[407161] = { 204854, 25 },	-- Immaculate Coalescing Dracothyst
 		[408218] = { 203300, 8 },	-- Winding Slitherdrake: Blue and Silver Armor
 		[408220] = { 203304, 8 },	-- Winding Slitherdrake: Yellow and Silver Armor
@@ -26127,7 +24663,6 @@ ExportDB.ReagentsDB = {
 		[1263237] = { 258253, 3 },	-- Titanic Tyrhold Fountain
 	},
 	[190326] = {	-- Rousing Air
-		[367165] = { 190327, 10 },	-- Awakened Air
 		[370547] = { 191384, 1 },	-- Aerated Mana Potion
 		[374437] = { 192900, 2 },	-- Crafty Queen's Ruby
 		[381270] = { 197720, 4 },	-- Aerated Phial of Quick Hands
@@ -26177,13 +24712,11 @@ ExportDB.ReagentsDB = {
 		[390839] = { 200470, 5 },	-- Illusion: Primal Mastery
 		[391185] = { 200618, 1 },	-- Primal Invocation Extract
 		[391813] = { 200883, 20 },	-- Illusion: Primal Air
-		[394278] = { 190326, 1 },	-- Rousing Air
 		[406106] = { 204238, 5 },	-- Draconic Phial Cauldron
 		[408304] = { 205012, 10 },	-- Reserve Parachute
 		[1261919] = { 256171, 1 },	-- Five Flights' Grimoire
 	},
 	[190328] = {	-- Rousing Frost
-		[367166] = { 190329, 10 },	-- Awakened Frost
 		[370539] = { 191378, 1 },	-- Refreshing Healing Potion
 		[374439] = { 192906, 2 },	-- Energized Vibrant Emerald
 		[382338] = { 198265, 1 },	-- Portable Alchemist's Lab Bench
@@ -26238,11 +24771,9 @@ ExportDB.ReagentsDB = {
 		[390839] = { 200470, 5 },	-- Illusion: Primal Mastery
 		[391185] = { 200618, 1 },	-- Primal Invocation Extract
 		[391816] = { 200907, 20 },	-- Illusion: Primal Frost
-		[394284] = { 190328, 1 },	-- Rousing Frost
 		[406106] = { 204238, 5 },	-- Draconic Phial Cauldron
 	},
 	[190330] = {	-- Rousing Decay
-		[367167] = { 190331, 10 },	-- Awakened Decay
 		[382323] = { 198292, 1 },	-- Grease Grenade
 		[382333] = { 198281, 1 },	-- Sticky Warp Grenade
 		[382356] = { 198213, 1 },	-- EZ-Thro Gravitational Displacer
@@ -26266,7 +24797,6 @@ ExportDB.ReagentsDB = {
 		[376566] = { 194052, 5 },	-- Forlorn Funeral Pall
 		[383545] = { 194894, 8 },	-- Weathered Explorer's Stave
 		[383573] = { 194738, 1 },	-- Illusion Parchment: Shadow Orb
-		[394285] = { 190330, 1 },	-- Rousing Decay
 		[405879] = { 204633, 3 },	-- Cauldron of Extracted Putrescence
 	},
 	[190388] = {	-- Lupine Lattice
@@ -26447,7 +24977,6 @@ ExportDB.ReagentsDB = {
 		[383538] = { 198431, 1 },	-- Jetscale Sigil
 		[384869] = { 194732, 1 },	-- Illusion Parchment: Love Charm
 		[386667] = { 199188, 1 },	-- Tinker: Polarity Amplifier
-		[394286] = { 190451, 1 },	-- Rousing Ire
 		[400026] = { 203375, 2 },	-- Crimson Combatant's Medallion
 		[400027] = { 203376, 2 },	-- Crimson Combatant's Insignia of Alacrity
 		[400028] = { 203377, 2 },	-- Crimson Combatant's Emblem
@@ -26464,7 +24993,6 @@ ExportDB.ReagentsDB = {
 		[430092] = { 211608, 4 },	-- Draconic Combatant's Emblem
 	},
 	[190451] = {	-- Rousing Ire
-		[367567] = { 190450, 10 },	-- Awakened Ire
 		[374495] = { 192998, 2 },	-- Crimson Combatant's Jeweled Amulet
 		[374496] = { 192997, 2 },	-- Crimson Combatant's Jeweled Signet
 		[403131] = { 204095, 3 },	-- Obsidian Combatant's Jeweled Amulet
@@ -26641,9 +25169,6 @@ ExportDB.ReagentsDB = {
 		[408318] = { 205025, 1 },	-- Undulating Sporecloak
 		[408326] = { 205168, 1 },	-- Shadowed Impact Buckler
 		[426332] = { 210646, 1 },	-- Flourishing Dream Helm
-	},
-	[190455] = {	-- Concentrated Primal Focus
-		[391609] = { 198046, 10 },	-- Concentrated Primal Infusion
 	},
 	[190456] = {	-- Artisan's Mettle
 		[370472] = { 191342, 10 },	-- Aerated Phial of Deftness
@@ -26935,9 +25460,6 @@ ExportDB.ReagentsDB = {
 		[430088] = { 211564, 6 },	-- Draconic Combatant's Draconium Sabatons
 		[430089] = { 211569, 6 },	-- Draconic Combatant's Draconium Waistguard
 		[430096] = { 211615, 6 },	-- Draconic Combatant's Plate Goggles
-	},
-	[191160] = {	-- Sweetsuckle Bloom
-		[386212] = { 198981, 5 },	-- ?
 	},
 	[191239] = {	-- Draconium Needle Set
 		[376563] = { 194537, 1 },	-- Fiddle with Draconium Fabric Cutters
@@ -27494,9 +26016,6 @@ ExportDB.ReagentsDB = {
 		[376554] = { 193542, 4 },	-- Master's Wildercloth Gardening Hat
 		[382338] = { 198265, 3 },	-- Portable Alchemist's Lab Bench
 		[1261885] = { 248111, 2 },	-- Verdant Valdrakken Vase
-	},
-	[191526] = {	-- Lesser Illustrious Insight
-		[395663] = { 191529, 5 },	-- Illustrious Insight
 	},
 	[191570] = {	-- Dragon's Alchemical Solution
 		[370743] = { 193365, 2 },	-- Basic Potion Alchemical Experimentation
@@ -30842,102 +29361,6 @@ ExportDB.ReagentsDB = {
 		[1261919] = { 256171, 4 },	-- Five Flights' Grimoire
 		[1261933] = { 256170, 9 },	-- Draconic Scribe's Basin
 	},
-	[194785] = {	-- Ace of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194786] = {	-- Two of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194787] = {	-- Three of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194788] = {	-- Four of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194789] = {	-- Five of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194790] = {	-- Six of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194791] = {	-- Seven of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194792] = {	-- Eight of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194793] = {	-- Ace of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194794] = {	-- Two of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194795] = {	-- Three of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194796] = {	-- Four of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194797] = {	-- Five of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194798] = {	-- Six of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194799] = {	-- Seven of Fire
-		[382147] = { 198086, 1 },	-- Darkmoon Deck: Inferno
-	},
-	[194800] = {	-- Eight of Frost
-		[382414] = { 198087, 1 },	-- Darkmoon Deck: Rime
-	},
-	[194801] = {	-- Ace of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194802] = {	-- Two of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194803] = {	-- Three of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194804] = {	-- Four of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194805] = {	-- Five of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194806] = {	-- Six of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194807] = {	-- Seven of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194808] = {	-- Eight of Air
-		[382415] = { 198088, 1 },	-- Darkmoon Deck: Dance
-	},
-	[194809] = {	-- Ace of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
-	[194810] = {	-- Two of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
-	[194811] = {	-- Three of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
-	[194812] = {	-- Four of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
-	[194813] = {	-- Five of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
-	[194814] = {	-- Six of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
-	[194815] = {	-- Seven of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
-	[194816] = {	-- Eight of Earth
-		[382416] = { 198089, 1 },	-- Darkmoon Deck: Watcher
-	},
 	[194829] = {	-- Fated Fortune Card
 		[381412] = { 197792, 1 },	-- Fated Fortune Cookie
 	},
@@ -31226,7 +29649,6 @@ ExportDB.ReagentsDB = {
 		[405803] = { 204401, 2 },	-- Spore Keeper's Baton
 		[418579] = { 208187, 1 },	-- Verdant Conduit
 		[422337] = { 209998, 50 },	-- Lydiara's Binding Rune
-		[426172] = { 210535, 1 },	-- Mark of the Slumbering Somnowl
 		[1272572] = { 264679, 1 },	-- Valdrakken Wall Shelf
 	},
 	[194874] = {	-- Scribe's Fastened Quill
@@ -31274,9 +29696,6 @@ ExportDB.ReagentsDB = {
 		[381413] = { 197793, 1 },	-- Yusa's Hearty Stew
 		[381420] = { 197795, 3 },	-- Hoard of Draconic Delicacies
 		[424899] = { 210041, 5 },	-- Shipment of Goods
-	},
-	[197708] = {	-- Unstable Matrix Core
-		[381319] = { 197733, 5 },	-- Unsustainable Containment Core
 	},
 	[197735] = {	-- Finished Prototype Explorer's Barding
 		[383587] = { 197352, 1 },	-- Renewed Proto-Drake: Steel and Yellow Armor
@@ -32478,26 +30897,11 @@ ExportDB.ReagentsDB = {
 	[198796] = {	-- Quack-E Quack Modulator
 		[382332] = { 193572, 1 },	-- Quack-E
 	},
-	[199197] = {	-- Bottled Essence
-		[391331] = { 190453, 1 },	-- Spark of Ingenuity
-	},
 	[199344] = {	-- Magma Thresher
 		[381418] = { 197794, 2 },	-- Grand Banquet of the Kalu'ak
 	},
 	[199345] = {	-- Rimefin Tuna
 		[381417] = { 197794, 2 },	-- Grand Banquet of the Kalu'ak
-	},
-	[199836] = {	-- Dimmed Primeval Fire
-		[388242] = { 199686, 1 },	-- Unstable Elemental Confluence
-	},
-	[199837] = {	-- Dimmed Primeval Earth
-		[388242] = { 199686, 1 },	-- Unstable Elemental Confluence
-	},
-	[199838] = {	-- Dimmed Primeval Storm
-		[388242] = { 199686, 1 },	-- Unstable Elemental Confluence
-	},
-	[199839] = {	-- Dimmed Primeval Water
-		[388242] = { 199686, 1 },	-- Unstable Elemental Confluence
 	},
 	[199924] = {	-- Strong Sea Kelp
 		[387828] = { 199695, 3 },	-- Iskaaran Fishing Net
@@ -32507,15 +30911,6 @@ ExportDB.ReagentsDB = {
 	},
 	[200061] = {	-- Prismatic Leaper
 		[381415] = { 197794, 2 },	-- Grand Banquet of the Kalu'ak
-	},
-	[200064] = {	-- Marmoni's Prize
-		[388591] = { 200063, 1 },	-- Observant Riddle "Treat"
-	},
-	[200065] = {	-- Adventurer's Lost Soap Bar
-		[388591] = { 200063, 1 },	-- Observant Riddle "Treat"
-	},
-	[200066] = {	-- Well-Preserved Bone
-		[388591] = { 200063, 1 },	-- Observant Riddle "Treat"
 	},
 	[200075] = {	-- Flying Fish Bones
 		[387827] = { 199694, 1 },	-- Flying Fish Bone Charm
@@ -32597,9 +30992,6 @@ ExportDB.ReagentsDB = {
 	[200196] = {	-- Nokhud Battle Barding
 		[389162] = { 200201, 1 },	-- Nokhud Battlegear
 		[397803] = { 200201, 1 },	-- Nokhud Battlegear
-	},
-	[200686] = {	-- Primal Focus
-		[391682] = { 197921, 10 },	-- Primal Infusion
 	},
 	[200860] = {	-- Draconic Stopper
 		[374477] = { 191474, 5 },	-- Draconic Vial
@@ -32740,12 +31132,6 @@ ExportDB.ReagentsDB = {
 	[203406] = {	-- Torn Morqut Kite
 		[400815] = { 203415, 1 },	-- Traditional Morqut Kite
 	},
-	[203735] = {	-- Shattered Hakkari Bijou
-		[401544] = { 203737, 1 },	-- Restored Hakkari Bijou
-	},
-	[203736] = {	-- Fragmented Hakkari Bijou
-		[401544] = { 203737, 1 },	-- Restored Hakkari Bijou
-	},
 	[203862] = {	-- Brilliant Mana Oil
 		[402125] = { 203812, 1 },	-- Gurubashi Poker
 	},
@@ -32768,42 +31154,6 @@ ExportDB.ReagentsDB = {
 	},
 	[204215] = {	-- Dormant Primordial Fragment
 		[403483] = { 204217, 10 },	-- Unstable Elementium
-	},
-	[204340] = {	-- Torn Recipe Scrap
-		[404592] = { 204073, 30 },	-- Ratcipe: Deviously Deviled Eggs
-	},
-	[204352] = {	-- Leftover Elemental Slime
-		[404680] = { 192785, 50 },	-- Gooey Snailemental
-	},
-	[204360] = {	-- Strange Petrified Orb
-		[405737] = { 204363, 1 },	-- Particularly Ordinary Egg
-	},
-	[204363] = {	-- Particularly Ordinary Egg
-		[405747] = { 204364, 1 },	-- Magically Altered Egg
-	},
-	[204364] = {	-- Magically Altered Egg
-		[405750] = { 204366, 1 },	-- Egg of Unknown Contents
-	},
-	[204366] = {	-- Egg of Unknown Contents
-		[405783] = { 204367, 1 },	-- Sleeping Ancient Mammoth
-	},
-	[204367] = {	-- Sleeping Ancient Mammoth
-		[405795] = { 192790, 1 },	-- Mossy Mammoth
-	},
-	[204369] = {	-- Scrap of Black Dragonscales
-		[405737] = { 204363, 1 },	-- Particularly Ordinary Egg
-	},
-	[204371] = {	-- Drop of Blue Dragon Magic
-		[405747] = { 204364, 1 },	-- Magically Altered Egg
-	},
-	[204372] = {	-- Speck of Bronze Dust
-		[405783] = { 204367, 1 },	-- Sleeping Ancient Mammoth
-	},
-	[204374] = {	-- Emerald Dragon Brooch
-		[405795] = { 192790, 1 },	-- Mossy Mammoth
-	},
-	[204375] = {	-- Everburning Ruby Coals
-		[405750] = { 204366, 1 },	-- Egg of Unknown Contents
 	},
 	[204440] = {	-- Spark of Shadowflame
 		[365729] = { 190508, 1 },	-- Primal Molten Warglaive
@@ -32943,9 +31293,6 @@ ExportDB.ReagentsDB = {
 		[422330] = { 209351, 400 },	-- Erden's Dreamleaf Grip
 		[425263] = { 210244, 20 },	-- Contract: Dream Wardens
 	},
-	[204462] = {	-- Dracothyst Shard
-		[408595] = { 204463, 10 },	-- Dracothyst
-	},
 	[204463] = {	-- Dracothyst
 		[405879] = { 204633, 1 },	-- Cauldron of Extracted Putrescence
 		[406106] = { 204238, 2 },	-- Draconic Phial Cauldron
@@ -32972,17 +31319,11 @@ ExportDB.ReagentsDB = {
 		[405879] = { 204633, 1 },	-- Cauldron of Extracted Putrescence
 		[1261892] = { 256430, 1 },	-- Valdrakken Hanging Cauldron
 	},
-	[204717] = {	-- Splintered Spark of Shadowflame
-		[406381] = { 204440, 2 },	-- Spark of Shadowflame
-	},
 	[204793] = {	-- Suja's Sweet Salt
 		[399038] = { 202710, 1 },	-- Grilled Southfury Salmon
 	},
 	[204857] = {	-- Ancient Elementium Fragment
 		[409224] = { 204832, 20 },	-- Reclaimed Gauntlet Chassis
-	},
-	[204872] = {	-- Ripped Recipe Scrap
-		[407373] = { 204849, 30 },	-- Ratcipe: Charitable Cheddar
 	},
 	[204994] = {	-- Shadowed Alloy
 		[408283] = { 205046, 5 },	-- Shadowed Razing Annihilator
@@ -33030,47 +31371,8 @@ ExportDB.ReagentsDB = {
 		[422330] = { 209351, 3 },	-- Erden's Dreamleaf Grip
 		[426332] = { 210646, 2 },	-- Flourishing Dream Helm
 	},
-	[206009] = {	-- Ouroboros Tablet
-		[411656] = { 206014, 1 },	-- Ouroboros Tablet
-	},
-	[206010] = {	-- Designs of Flesh
-		[411656] = { 206014, 1 },	-- Ouroboros Tablet
-	},
-	[206011] = {	-- Designs of Bone
-		[411662] = { 206015, 1 },	-- Ouroboros Tablet
-	},
-	[206012] = {	-- Designs of Mind
-		[411663] = { 206016, 1 },	-- Ouroboros Tablet
-	},
-	[206013] = {	-- Designs of Soul
-		[411665] = { 206017, 1 },	-- Ouroboros Tablet
-	},
-	[206014] = {	-- Ouroboros Tablet
-		[411662] = { 206015, 1 },	-- Ouroboros Tablet
-	},
-	[206015] = {	-- Ouroboros Tablet
-		[411663] = { 206016, 1 },	-- Ouroboros Tablet
-	},
-	[206016] = {	-- Ouroboros Tablet
-		[411665] = { 206017, 1 },	-- Ouroboros Tablet
-	},
-	[206017] = {	-- Ouroboros Tablet
-		[411706] = { 205151, 1 },	-- Salverun
-	},
-	[206021] = {	-- Kob'rok's Luminescent Scale
-		[411706] = { 205151, 1 },	-- Salverun
-	},
 	[206370] = {	-- Blood of Innocents
 		[413755] = { 206508, 1 },	-- Gauntlets of the Unrelenting
-	},
-	[206470] = {	-- Construct's Hook
-		[413666] = { 206473, 1 },	-- Makeshift Grappling Hook
-	},
-	[206471] = {	-- Abomination's Chain
-		[413666] = { 206473, 1 },	-- Makeshift Grappling Hook
-	},
-	[206472] = {	-- Faerlina's Sewing Kit
-		[413666] = { 206473, 1 },	-- Makeshift Grappling Hook
 	},
 	[206959] = {	-- Spark of Dreams
 		[365729] = { 190508, 1 },	-- Primal Molten Warglaive
@@ -33231,18 +31533,6 @@ ExportDB.ReagentsDB = {
 		[414567] = { 206648, 50 },	-- Undeath Metal
 		[414590] = { 206787, 35 },	-- Bucket Kickers
 	},
-	[207813] = {	-- ?
-		[417775] = { 207827, 1 },	-- ?
-	},
-	[207814] = {	-- ?
-		[417775] = { 207827, 1 },	-- ?
-	},
-	[207816] = {	-- ?
-		[417775] = { 207827, 1 },	-- ?
-	},
-	[208191] = {	-- Time-Lost Fragment
-		[418446] = { 208146, 3 },	-- Incomplete Tablet
-	},
 	[208212] = {	-- Dreaming Essence
 		[418579] = { 208187, 1 },	-- Verdant Conduit
 		[420740] = { 208746, 1 },	-- Dreamtender's Charm
@@ -33258,50 +31548,8 @@ ExportDB.ReagentsDB = {
 	[208395] = {	-- Nascent Whelpling's Dreaming Crest
 		[414985] = { 206977, 1 },	-- Enchanted Whelpling's Dreaming Crest
 	},
-	[208396] = {	-- Splintered Spark of Dreams
-		[419168] = { 206959, 2 },	-- Spark of Dreams
-	},
-	[208644] = {	-- ?
-		[420286] = { 208646, 5 },	-- ?
-	},
-	[208966] = {	-- ?
-		[421891] = { 208965, 1 },	-- ?
-	},
-	[208967] = {	-- ?
-		[421891] = { 208965, 1 },	-- ?
-	},
-	[208970] = {	-- ?
-		[421892] = { 208969, 1 },	-- ?
-	},
-	[208971] = {	-- ?
-		[421892] = { 208969, 1 },	-- ?
-	},
-	[208984] = {	-- First Booster Part
-		[424084] = { 210022, 1 },	-- Mimiron's Jumpjets
-	},
-	[209055] = {	-- Third Booster Part
-		[424084] = { 210022, 1 },	-- Mimiron's Jumpjets
-	},
 	[209352] = {	-- Prototype Binding Rune
 		[422337] = { 209998, 1 },	-- Lydiara's Binding Rune
-	},
-	[209416] = {	-- Turtle Eggshell Shards
-		[420286] = { 208646, 3 },	-- ?
-	},
-	[209419] = {	-- Charred Elemental Remains
-		[422739] = { 192807, 20 },	-- Renewed Magmammoth
-	},
-	[209781] = {	-- Second Booster Part
-		[424084] = { 210022, 1 },	-- Mimiron's Jumpjets
-	},
-	[209795] = {	-- ?
-		[423408] = { 208944, 1 },	-- ?
-	},
-	[209797] = {	-- ?
-		[423408] = { 208944, 1 },	-- ?
-	},
-	[209799] = {	-- ?
-		[423408] = { 208944, 1 },	-- ?
 	},
 	[210001] = {	-- Prototype Order Vellum
 		[422338] = { 210003, 1 },	-- Shalasar's Sophic Vellum
@@ -33492,30 +31740,6 @@ ExportDB.ReagentsDB = {
 	[210456] = {	-- Dreaming Antler Fragment
 		[418579] = { 208187, 1 },	-- Verdant Conduit
 		[420740] = { 208746, 1 },	-- Dreamtender's Charm
-	},
-	[210565] = {	-- Soft Somnowl Feather
-		[426169] = { 210566, 5 },	-- Somnowl Feather Strand
-	},
-	[210566] = {	-- Somnowl Feather Strand
-		[426172] = { 210535, 1 },	-- Mark of the Slumbering Somnowl
-	},
-	[210681] = {	-- Chipped Quick Topaz
-		[436544] = { 216643, 3 },	-- Flawed Quick Topaz
-	},
-	[210714] = {	-- Chipped Deadly Sapphire
-		[436535] = { 216644, 3 },	-- Flawed Deadly Sapphire
-	},
-	[210715] = {	-- Chipped Masterful Amethyst
-		[436548] = { 216640, 3 },	-- Flawed Masterful Amethyst
-	},
-	[210716] = {	-- Chipped Swift Opal
-		[436549] = { 216639, 3 },	-- Flawed Swift Opal
-	},
-	[210717] = {	-- Chipped Hungering Ruby
-		[436547] = { 216641, 3 },	-- Flawed Hungering Ruby
-	},
-	[210718] = {	-- Hungering Ruby
-		[436559] = { 211103, 3 },	-- Perfect Hungering Ruby
 	},
 	[210796] = {	-- Mycobloom
 		[427185] = { 210816, 4 },	-- Algari Alchemist Stone
@@ -33861,24 +32085,6 @@ ExportDB.ReagentsDB = {
 		[432962] = { 212719, 25 },	-- Algari Flask Cauldron
 		[432963] = { 212751, 40 },	-- Algari Potion Cauldron
 	},
-	[210874] = {	-- Filled Vial
-		[427813] = { 210977, 1 },	-- Coalesced Moonlight
-	},
-	[210875] = {	-- Filled Vial
-		[427813] = { 210977, 1 },	-- Coalesced Moonlight
-	},
-	[210876] = {	-- Filled Vial
-		[427813] = { 210977, 1 },	-- Coalesced Moonlight
-	},
-	[210877] = {	-- Filled Vial
-		[427813] = { 210977, 1 },	-- Coalesced Moonlight
-	},
-	[210879] = {	-- Filled Vial
-		[427813] = { 210977, 1 },	-- Coalesced Moonlight
-	},
-	[210880] = {	-- Filled Vial
-		[427813] = { 210977, 1 },	-- Coalesced Moonlight
-	},
 	[210930] = {	-- Bismuth
 		[435324] = { 213750, 5 },	-- Engraved Gemcutter
 		[435326] = { 213756, 3 },	-- Marbled Stone
@@ -34081,24 +32287,6 @@ ExportDB.ReagentsDB = {
 		[450286] = { 222505, 1 },	-- Ironclaw Razorstone
 		[450287] = { 222508, 1 },	-- Ironclaw Weightstone
 	},
-	[211106] = {	-- Masterful Amethyst
-		[436560] = { 211108, 3 },	-- Perfect Masterful Amethyst
-	},
-	[211107] = {	-- Quick Topaz
-		[436557] = { 211110, 3 },	-- Perfect Quick Topaz
-	},
-	[211109] = {	-- Chipped Sustaining Emerald
-		[436546] = { 216642, 3 },	-- Flawed Sustaining Emerald
-	},
-	[211123] = {	-- Deadly Sapphire
-		[436556] = { 211102, 3 },	-- Perfect Deadly Sapphire
-	},
-	[211124] = {	-- Swift Opal
-		[436561] = { 211101, 3 },	-- Perfect Swift Opal
-	},
-	[211125] = {	-- Sustaining Emerald
-		[436558] = { 211105, 3 },	-- Perfect Sustaining Emerald
-	},
 	[211296] = {	-- Spark of Omens
 		[427185] = { 210816, 1 },	-- Algari Alchemist Stone
 		[435382] = { 215133, 1 },	-- Binding of Binding
@@ -34185,18 +32373,6 @@ ExportDB.ReagentsDB = {
 		[450245] = { 222458, 1 },	-- Sanctified Steps
 		[450246] = { 222459, 1 },	-- Beledar's Bulwark
 		[450250] = { 222463, 1 },	-- Siphoning Stiletto
-	},
-	[211297] = {	-- Fractured Spark of Omens
-		[428667] = { 211296, 2 },	-- Spark of Omens
-	},
-	[211483] = {	-- Frenzied Sand Globule
-		[430164] = { 211485, 1 },	-- Elementally Charged Silt
-	},
-	[211484] = {	-- Frenzied Water Globule
-		[430164] = { 211485, 1 },	-- Elementally Charged Silt
-	},
-	[211515] = {	-- Splintered Spark of Awakening
-		[429921] = { 211516, 2 },	-- Spark of Awakening
 	},
 	[211516] = {	-- Spark of Awakening
 		[365729] = { 190508, 1 },	-- Primal Molten Warglaive
@@ -35513,27 +33689,6 @@ ExportDB.ReagentsDB = {
 		[435386] = { 215137, 1 },	-- Algari Competitor's Signet
 		[435387] = { 215144, 1 },	-- Algari Competitor's Amulet
 	},
-	[216639] = {	-- Flawed Swift Opal
-		[436555] = { 211124, 3 },	-- Swift Opal
-	},
-	[216640] = {	-- Flawed Masterful Amethyst
-		[436554] = { 211106, 3 },	-- Masterful Amethyst
-	},
-	[216641] = {	-- Flawed Hungering Ruby
-		[436553] = { 210718, 3 },	-- Hungering Ruby
-	},
-	[216642] = {	-- Flawed Sustaining Emerald
-		[436552] = { 211125, 3 },	-- Sustaining Emerald
-	},
-	[216643] = {	-- Flawed Quick Topaz
-		[436551] = { 211107, 3 },	-- Quick Topaz
-	},
-	[216644] = {	-- Flawed Deadly Sapphire
-		[436550] = { 211123, 3 },	-- Deadly Sapphire
-	},
-	[217707] = {	-- Imperfect Null Stone
-		[440698] = { 210939, 5 },	-- Null Stone
-	},
 	[218336] = {	-- Kaheti Swarm Chitin
 		[444068] = { 219501, 10 },	-- Vambraces of Deepening Darkness
 		[444070] = { 219502, 10 },	-- Adrenal Surge Clasp
@@ -35616,9 +33771,6 @@ ExportDB.ReagentsDB = {
 		[447378] = { 225645, 5 },	-- Dredger's Goggles
 		[447379] = { 225646, 10 },	-- 4UT0-41M3R
 		[1213620] = { 232985, 50 },	-- 22H Slicks
-	},
-	[219191] = {	-- Hastily Scrawled Notes
-		[448280] = { 219192, 15 },	-- Comprehensibly Organized Ideas
 	},
 	[219672] = {	-- Darkmoon Deck: Radiance
 		[444193] = { 226025, 1 },	-- Darkmoon Sigil: Radiance
@@ -35982,7 +34134,6 @@ ExportDB.ReagentsDB = {
 		[450240] = { 222449, 1 },	-- Charged Crusher
 		[450241] = { 222450, 1 },	-- Charged Invoker
 		[450242] = { 222451, 1 },	-- Charged Slicer
-		[1229682] = { 240182, 1 },	-- Skull-Scythe Handlebars
 	},
 	[219946] = {	-- Storm Dust
 		[445318] = { 224108, 10 },	-- Oil of Beledar's Grace
@@ -36267,14 +34418,7 @@ ExportDB.ReagentsDB = {
 		[445354] = { 224073, 2 },	-- Enchanted Gilded Harbinger Crest
 		[445355] = { 224405, 2 },	-- Scepter of Radiant Magics
 		[446985] = { 222862, 3 },	-- Magically "Infinite" Messenger
-		[1229690] = { 240185, 1 },	-- Pulsing Void Crystal
 		[1259690] = { 253171, 6 },	-- Replica Awakening Machine Stasis Pod
-	},
-	[220122] = {	-- Offering of Pure Water
-		[444691] = { 220123, 1 },	-- Ominous Offering
-	},
-	[220124] = {	-- Jar of Mucus
-		[444691] = { 220123, 1 },	-- Ominous Offering
 	},
 	[220134] = {	-- Dilly-Dally Dace
 		[442644] = { 219002, 2 },	-- Specular Rainbowfish Lure
@@ -36326,24 +34470,6 @@ ExportDB.ReagentsDB = {
 	},
 	[220153] = {	-- Awoken Coelacanth
 		[445100] = { 222720, 1 },	-- The Sushi Special
-	},
-	[220367] = {	-- Chipped Stalwart Pearl
-		[445307] = { 220368, 3 },	-- Flawed Stalwart Pearl
-	},
-	[220368] = {	-- Flawed Stalwart Pearl
-		[445308] = { 220370, 3 },	-- Stalwart Pearl
-	},
-	[220370] = {	-- Stalwart Pearl
-		[445309] = { 220369, 3 },	-- Perfect Stalwart Pearl
-	},
-	[220371] = {	-- Chipped Versatile Diamond
-		[445310] = { 220372, 3 },	-- Flawed Versatile Diamond
-	},
-	[220372] = {	-- Flawed Versatile Diamond
-		[445313] = { 220374, 3 },	-- Versatile Diamond
-	},
-	[220374] = {	-- Versatile Diamond
-		[445315] = { 220373, 3 },	-- Perfect Versatile Diamond
 	},
 	[220788] = {	-- Nascent Weathered Harbinger Crest
 		[445399] = { 224069, 1 },	-- Enchanted Weathered Harbinger Crest
@@ -36792,7 +34918,6 @@ ExportDB.ReagentsDB = {
 		[447379] = { 225646, 1 },	-- 4UT0-41M3R
 		[455005] = { 225370, 4 },	-- Algari Competitor's Rifle
 		[1213620] = { 232985, 6 },	-- 22H Slicks
-		[1229682] = { 240182, 3 },	-- Skull-Scythe Handlebars
 		[1259681] = { 245323, 1 },	-- Shredderwheel Storage Chest
 		[1259724] = { 246066, 5 },	-- Schmancy Goblin String Lights
 	},
@@ -37211,20 +35336,7 @@ ExportDB.ReagentsDB = {
 		[447372] = { 221966, 4 },	-- Wormhole Generator: Khaz Algar
 		[455005] = { 225370, 1 },	-- Algari Competitor's Rifle
 		[1213620] = { 232985, 2 },	-- 22H Slicks
-		[1229679] = { 240179, 6 },	-- Voidflame Wheel
 		[1259778] = { 253252, 5 },	-- Replica Rumbling Wastes Drill Pod
-	},
-	[221925] = {	-- Recalibrated Safety Switch
-		[1229682] = { 240182, 1 },	-- Skull-Scythe Handlebars
-	},
-	[221945] = {	-- Irresistible Red Button
-		[1229682] = { 240182, 1 },	-- Skull-Scythe Handlebars
-	},
-	[221955] = {	-- Convincingly Realistic Jumper Cables
-		[1229690] = { 240185, 1 },	-- Pulsing Void Crystal
-	},
-	[221968] = {	-- Legibly Scribbled Notes
-		[448282] = { 219192, 15 },	-- Comprehensibly Organized Ideas
 	},
 	[222417] = {	-- Core Alloy
 		[438914] = { 217143, 2 },	-- Algari Competitor's Plate Breastplate
@@ -38118,107 +36230,11 @@ ExportDB.ReagentsDB = {
 	[222653] = {	-- Darkmoon Deck: Symbiosis
 		[444194] = { 226028, 1 },	-- Darkmoon Sigil: Symbiosis
 	},
-	[222654] = {	-- Ace of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222655] = {	-- Two of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222656] = {	-- Three of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222657] = {	-- Four of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222658] = {	-- Five of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222659] = {	-- Six of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222660] = {	-- Seven of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222661] = {	-- Eight of Symbiosis
-		[455392] = { 222653, 1 },	-- Darkmoon Deck: Symbiosis
-	},
-	[222663] = {	-- Ace of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
-	[222664] = {	-- Two of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
-	[222665] = {	-- Three of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
-	[222666] = {	-- Four of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
-	[222667] = {	-- Five of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
-	[222668] = {	-- Six of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
-	[222669] = {	-- Seven of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
-	[222670] = {	-- Eight of Radiance
-		[455393] = { 219672, 1 },	-- Darkmoon Deck: Radiance
-	},
 	[222671] = {	-- Darkmoon Deck: Vivacity
 		[444195] = { 226031, 1 },	-- Darkmoon Sigil: Vivacity
 	},
-	[222672] = {	-- Ace of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
-	[222673] = {	-- Two of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
-	[222674] = {	-- Three of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
-	[222675] = {	-- Four of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
-	[222676] = {	-- Five of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
-	[222677] = {	-- Six of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
-	[222678] = {	-- Seven of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
-	[222679] = {	-- Eight of Vivacity
-		[455391] = { 222671, 1 },	-- Darkmoon Deck: Vivacity
-	},
 	[222680] = {	-- Darkmoon Deck: Ascension
 		[444192] = { 226022, 1 },	-- Darkmoon Sigil: Ascension
-	},
-	[222681] = {	-- Ace of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
-	},
-	[222682] = {	-- Two of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
-	},
-	[222683] = {	-- Three of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
-	},
-	[222684] = {	-- Four of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
-	},
-	[222685] = {	-- Five of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
-	},
-	[222686] = {	-- Six of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
-	},
-	[222687] = {	-- Seven of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
-	},
-	[222688] = {	-- Eight of Ascension
-		[455394] = { 222680, 1 },	-- Darkmoon Deck: Ascension
 	},
 	[222695] = {	-- Twined Herbs
 		[445087] = { 222707, 1 },	-- Hallowfall Chili
@@ -38579,33 +36595,9 @@ ExportDB.ReagentsDB = {
 		[454397] = { 224832, 2 },	-- Exquisite Weavercloth Bolt
 		[1260326] = { 245305, 5 },	-- Undermine Bean Bag Chair
 	},
-	[222890] = {	-- Weavercloth Spellthread
-		[1229680] = { 240181, 5 },	-- Boarhide Deathcycle Seat
-	},
 	[223512] = {	-- Basically Beef
 		[442652] = { 219007, 10 },	-- Elusive Creature Lure
 		[442654] = { 219019, 3 },	-- Beast Lure Scent
-	},
-	[223641] = {	-- Essence of Northrend
-		[449639] = { 219325, 1 },	-- Band of Radiant Echoes
-	},
-	[223642] = {	-- Memory of Northrend
-		[449621] = { 223641, 20 },	-- Essence of Northrend
-	},
-	[223643] = {	-- Essence of Kalimdor
-		[449639] = { 219325, 1 },	-- Band of Radiant Echoes
-	},
-	[223644] = {	-- Memory of Kalimdor
-		[449623] = { 223643, 20 },	-- Essence of Kalimdor
-	},
-	[223645] = {	-- Essence of the Eastern Kingdoms
-		[449639] = { 219325, 1 },	-- Band of Radiant Echoes
-	},
-	[223646] = {	-- Memory of the Eastern Kingdoms
-		[449628] = { 223645, 20 },	-- Essence of the Eastern Kingdoms
-	},
-	[223647] = {	-- Lifeless Stone Ring
-		[449639] = { 219325, 1 },	-- Band of Radiant Echoes
 	},
 	[223968] = {	-- Spongey Scramble
 		[445482] = { 222747, 3 },	-- Rockslide Shake
@@ -38915,30 +36907,6 @@ ExportDB.ReagentsDB = {
 		[1213515] = { 234246, 3 },	-- Glyph of the Admiral's Pistol Shot
 		[1259673] = { 252758, 8 },	-- Boulder Springs Hot Tub
 	},
-	[226232] = {	-- Green Hills of Stranglethorn - Page 6
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
-	[226233] = {	-- Green Hills of Stranglethorn - Page 11
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
-	[226234] = {	-- Green Hills of Stranglethorn - Page 16
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
-	[226235] = {	-- Green Hills of Stranglethorn - Page 18
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
-	[226236] = {	-- Green Hills of Stranglethorn - Page 21
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
-	[226237] = {	-- Green Hills of Stranglethorn - Page 25
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
-	[226238] = {	-- Green Hills of Stranglethorn - Page 27
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
-	[226241] = {	-- Shredded Green Hills of Stranglethorn
-		[458507] = { 226242, 1 },	-- Green Hills of Stranglethorn
-	},
 	[227208] = {	-- Bismuth Rod
 		[445361] = { 224114, 1 },	-- Runed Bismuth Rod
 	},
@@ -39025,12 +36993,6 @@ ExportDB.ReagentsDB = {
 		[1228342] = { 238044, 5 },	-- Pure Precise Fiber
 		[1228343] = { 238042, 5 },	-- Pure Dexterous Fiber
 		[1228344] = { 238045, 5 },	-- Pure Chronomantic Fiber
-	},
-	[228938] = {	-- Peculiar Gem
-		[463482] = { 44124, 1 },	-- Peculiar Key
-	},
-	[228941] = {	-- Inert Peculiar Key
-		[463482] = { 44124, 1 },	-- Peculiar Key
 	},
 	[228956] = {	-- Junk Bucket
 		[447338] = { 221859, 1 },	-- Gyrating Gear
@@ -39395,9 +37357,6 @@ ExportDB.ReagentsDB = {
 		[455007] = { 225368, 10 },	-- Algari Competitor's Pillar
 		[455008] = { 225369, 10 },	-- Algari Competitor's Staff
 	},
-	[230905] = {	-- Fractured Spark of Fortunes
-		[467635] = { 230906, 2 },	-- Spark of Fortunes
-	},
 	[230906] = {	-- Spark of Fortunes
 		[427185] = { 210816, 1 },	-- Algari Alchemist Stone
 		[435382] = { 215133, 1 },	-- Binding of Binding
@@ -39572,12 +37531,6 @@ ExportDB.ReagentsDB = {
 		[450246] = { 222459, 1 },	-- Beledar's Bulwark
 		[450250] = { 222463, 1 },	-- Siphoning Stiletto
 	},
-	[231757] = {	-- Fractured Spark of Starlight
-		[468717] = { 231756, 2 },	-- Spark of Starlight
-	},
-	[232605] = {	-- Thunderous Fragment
-		[471342] = { 232573, 5 },	-- Thunderous Runekey
-	},
 	[232875] = {	-- Spark of Radiance
 		[1228942] = { 239652, 2 },	-- Martyr's Crown
 		[1228943] = { 239653, 2 },	-- Martyr's Gloves
@@ -39677,57 +37630,6 @@ ExportDB.ReagentsDB = {
 		[1237543] = { 244584, 2 },	-- Farstrider's Plated Bracers
 		[1251983] = { 251073, 2 },	-- Voidstone Shielding Array
 		[1282456] = { 268477, 4 },	-- P.O.W. x3
-	},
-	[234327] = {	-- Turbulent Fragment
-		[1213756] = { 232570, 3 },	-- Turbulent Runekey
-	},
-	[234328] = {	-- Torrential Fragment
-		[1213755] = { 232572, 7 },	-- Torrential Runekey
-	},
-	[234380] = {	-- Steamboil Fuel Tank
-		[1214329] = { 232983, 1 },	-- Steamboil
-	},
-	[234381] = {	-- Handcrank Fuel Tank
-		[1214328] = { 232984, 1 },	-- Handcrank
-	},
-	[234386] = {	-- Handcrank Fuel Injector
-		[1214328] = { 232984, 1 },	-- Handcrank
-	},
-	[234387] = {	-- Steamboil Fuel Injector
-		[1214329] = { 232983, 1 },	-- Steamboil
-	},
-	[234415] = {	-- Handcrank Casing
-		[1214328] = { 232984, 1 },	-- Handcrank
-	},
-	[234416] = {	-- Steamboil Casing
-		[1214329] = { 232983, 1 },	-- Steamboil
-	},
-	[234417] = {	-- Handcrank Gears
-		[1214328] = { 232984, 1 },	-- Handcrank
-	},
-	[234418] = {	-- Steamboil Gears
-		[1214329] = { 232983, 1 },	-- Steamboil
-	},
-	[234419] = {	-- Steamboil Mounting System
-		[1214329] = { 232983, 1 },	-- Steamboil
-	},
-	[234420] = {	-- Handcrank Mounting System
-		[1214328] = { 232984, 1 },	-- Handcrank
-	},
-	[234427] = {	-- Mega-Mecha Fork
-		[1214131] = { 236961, 1 },	-- Inoperative Mega-Mecha Gorilla
-	},
-	[234430] = {	-- Mega-Mecha Grease
-		[1214131] = { 236961, 1 },	-- Inoperative Mega-Mecha Gorilla
-	},
-	[234431] = {	-- Mega-Mecha Gorilla Batteries
-		[1214131] = { 236961, 1 },	-- Inoperative Mega-Mecha Gorilla
-	},
-	[234432] = {	-- Mega-Mecha Engine
-		[1214131] = { 236961, 1 },	-- Inoperative Mega-Mecha Gorilla
-	},
-	[234433] = {	-- Mega-Mecha Chasis
-		[1214131] = { 236961, 1 },	-- Inoperative Mega-Mecha Gorilla
 	},
 	[235803] = {	-- Potion of Mysterious Celerity
 		[1218388] = { 236959, 1 },	-- Empty Mysterious Potion
@@ -41198,12 +39100,6 @@ ExportDB.ReagentsDB = {
 	[239107] = {	-- Black Blood Infused Bar
 		[1226650] = { 235712, 4 },	-- Void-Crystal Panther
 	},
-	[239157] = {	-- Nemesis Shard
-		[1227781] = { 237434, 1 },	-- Faceless Mask of the Nemesis
-	},
-	[239158] = {	-- Nemesis Shard
-		[1227781] = { 237434, 1 },	-- Faceless Mask of the Nemesis
-	},
 	[239198] = {	-- Arcanoweave Bolt
 		[1228942] = { 239652, 12 },	-- Martyr's Crown
 		[1228945] = { 239648, 12 },	-- Martyr's Bindings
@@ -41395,27 +39291,6 @@ ExportDB.ReagentsDB = {
 		[1246929] = { 262611, 4 },	-- Voidstrider Saddlebag
 		[1296512] = { 279350, 8 },	-- Twilight's Blade Bedroll
 		[1296514] = { 279353, 4 },	-- Tortollan Slingsack
-	},
-	[240178] = {	-- Voidflame-Resistant Hide
-		[1229679] = { 240179, 1 },	-- Voidflame Wheel
-	},
-	[240180] = {	-- Void-Scarred Boarhide
-		[1229680] = { 240181, 1 },	-- Boarhide Deathcycle Seat
-	},
-	[240183] = {	-- Twisted Skull-Scythe Handlebars
-		[1229682] = { 240182, 1 },	-- Skull-Scythe Handlebars
-	},
-	[240186] = {	-- Depleted Void Crystal
-		[1229690] = { 240185, 1 },	-- Pulsing Void Crystal
-	},
-	[240189] = {	-- Void-Forged Engine Block
-		[1229691] = { 240188, 1 },	-- Void-Forged Inline Four Engine
-	},
-	[240191] = {	-- Magic-Lined Manifold
-		[1229702] = { 240190, 1 },	-- Deathcycle Exhaust System
-	},
-	[240193] = {	-- Tentacle Spokes
-		[1229679] = { 240179, 1 },	-- Voidflame Wheel
 	},
 	[240972] = {	-- Sin'dorei Lens
 		[1230477] = { 251487, 2 },	-- Prismatic Focusing Iris
@@ -42197,12 +40072,6 @@ ExportDB.ReagentsDB = {
 		[1264645] = { 259232, 5 },	-- Sunforged Leatherworker's Toolset
 		[1264646] = { 259234, 5 },	-- Sunforged Needle Set
 		[1291683] = { 273059, 4 },	-- Hunter's Ritual Stone
-	},
-	[243248] = {	-- Anomaly Filament
-		[1235485] = { 243343, 10 },	-- Angler's Anomaly
-	},
-	[243342] = {	-- Bloom Bauble
-		[1235484] = { 243302, 10 },	-- Aquarius Bloom
 	},
 	[243574] = {	-- Song Gear
 		[1229856] = { 244701, 2 },	-- Perfected Cogwheel
@@ -43587,109 +41456,13 @@ ExportDB.ReagentsDB = {
 		[1230072] = { 246304, 1 },	-- Darkmoon Dominion: Hunt
 		[1230076] = { 245875, 1 },	-- Darkmoon Sigil: Hunt
 	},
-	[245830] = {	-- Ace of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245831] = {	-- Two of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245832] = {	-- Three of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245833] = {	-- Four of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245834] = {	-- Five of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245835] = {	-- Six of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245836] = {	-- Seven of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245837] = {	-- Eight of Hunt
-		[1253219] = { 245829, 1 },	-- Darkmoon Deck: Hunt
-	},
-	[245838] = {	-- Ace of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
-	[245839] = {	-- Two of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
-	[245840] = {	-- Three of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
-	[245841] = {	-- Four of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
-	[245842] = {	-- Five of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
-	[245843] = {	-- Six of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
-	[245844] = {	-- Seven of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
-	[245845] = {	-- Eight of Void
-		[1253220] = { 245750, 1 },	-- Darkmoon Deck: Void
-	},
 	[245846] = {	-- Darkmoon Deck: Rot
 		[1230071] = { 246306, 1 },	-- Darkmoon Dominion: Rot
 		[1230075] = { 245877, 1 },	-- Darkmoon Sigil: Rot
 	},
-	[245847] = {	-- Ace of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
-	[245848] = {	-- Two of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
-	[245849] = {	-- Three of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
-	[245850] = {	-- Four of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
-	[245851] = {	-- Five of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
-	[245852] = {	-- Six of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
-	[245853] = {	-- Seven of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
-	[245854] = {	-- Eight of Rot
-		[1253222] = { 245846, 1 },	-- Darkmoon Deck: Rot
-	},
 	[245855] = {	-- Darkmoon Deck: Blood
 		[1230070] = { 246305, 1 },	-- Darkmoon Dominion: Blood
 		[1230074] = { 245871, 1 },	-- Darkmoon Sigil: Blood
-	},
-	[245856] = {	-- Ace of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
-	},
-	[245857] = {	-- Two of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
-	},
-	[245858] = {	-- Three of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
-	},
-	[245859] = {	-- Four of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
-	},
-	[245860] = {	-- Five of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
-	},
-	[245861] = {	-- Six of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
-	},
-	[245862] = {	-- Seven of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
-	},
-	[245863] = {	-- Eight of Blood
-		[1253221] = { 245855, 1 },	-- Darkmoon Deck: Blood
 	},
 	[245864] = {	-- Sanguithorn Pigment
 		[1230017] = { 245801, 10 },	-- Munsell Ink
@@ -43773,24 +41546,6 @@ ExportDB.ReagentsDB = {
 		[1246905] = { 262455, 10 },	-- Font of Gleaming Water
 		[1290561] = { 272194, 1 },	-- Vantus Rune: Tides
 		[1315433] = { 282190, 20 },	-- Apple Bobbing Bucket
-	},
-	[246240] = {	-- Devoured Energy-Pod
-		[1241314] = { 246159, 20 },	-- Translocated Gorger
-	},
-	[246447] = {	-- Apprentice's Scribbles
-		[1269450] = { 246448, 5 },	-- Artisan's Ledger
-	},
-	[246448] = {	-- Artisan's Ledger
-		[1269451] = { 246449, 5 },	-- Mentor's Helpful Handiwork
-	},
-	[246449] = {	-- Mentor's Helpful Handiwork
-		[1269452] = { 246450, 5 },	-- Artisan's Consortium Gold Star
-	},
-	[247719] = {	-- Multicraft Matrix
-		[1269427] = { 247724, 5 },	-- Multicraft Manifold
-	},
-	[247725] = {	-- Resourceful Rebar
-		[1269426] = { 247726, 5 },	-- Resourceful Routing
 	},
 	[248012] = {	-- Dornic Fir Lumber
 		[1245993] = { 239170, 6 },	-- Dornic Mine and Cheese Platter
@@ -44697,12 +42452,6 @@ ExportDB.ReagentsDB = {
 		[1315433] = { 282190, 10 },	-- Apple Bobbing Bucket
 		[1315440] = { 282184, 6 },	-- Spidery Witch Hat
 	},
-	[257756] = {	-- Handful of Sand
-		[1262119] = { 257757, 20 },	-- Sack of Fragrant Sands
-	},
-	[257758] = {	-- ?
-		[1262119] = { 257757, 1 },	-- Sack of Fragrant Sands
-	},
 	[259894] = {	-- Perfect Preservatives
 		[1245993] = { 239170, 10 },	-- Dornic Mine and Cheese Platter
 		[1245994] = { 246709, 5 },	-- Earthen Hospitality Cheese-Like Brick
@@ -44715,9 +42464,6 @@ ExportDB.ReagentsDB = {
 		[1266555] = { 247222, 15 },	-- Drake Kebab Platter
 		[1266560] = { 245428, 5 },	-- Hungry Human's Platter
 		[1266563] = { 247220, 8 },	-- Mushan Dumpling Stack
-	},
-	[260630] = {	-- Ingenious Identifier
-		[1269429] = { 247788, 5 },	-- Ingenious Identity
 	},
 	[260947] = {	-- ?
 		[1264713] = { 259120, 1 },	-- ?
@@ -44820,54 +42566,6 @@ ExportDB.ReagentsDB = {
 		[1264954] = { 259108, 1 },	-- ?
 		[1265114] = { 259105, 1 },	-- ?
 		[1265115] = { 259108, 1 },	-- ?
-	},
-	[262792] = {	-- Shredded Bloomline
-		[1269453] = { 262793, 100 },	-- Stranded Bloomline
-	},
-	[262793] = {	-- Stranded Bloomline
-		[1269454] = { 262794, 20 },	-- Weak Bloomline
-	},
-	[262794] = {	-- Weak Bloomline
-		[1269455] = { 262795, 5 },	-- Angler's Bloomline
-	},
-	[262795] = {	-- Angler's Bloomline
-		[1269472] = { 262796, 1 },	-- Midnight Angler's Grand Line
-	},
-	[262797] = {	-- Shredded Glimmerline
-		[1269458] = { 262798, 100 },	-- Stranded Glimmerline
-	},
-	[262798] = {	-- Stranded Glimmerline
-		[1269459] = { 262799, 20 },	-- Weak Glimmerline
-	},
-	[262799] = {	-- Weak Glimmerline
-		[1269460] = { 262800, 5 },	-- Angler's Glimmerline
-	},
-	[262800] = {	-- Angler's Glimmerline
-		[1269472] = { 262796, 1 },	-- Midnight Angler's Grand Line
-	},
-	[265603] = {	-- Privateer's Teeth Half of Key
-		[1276358] = { 265602, 1 },	-- Amani Privateer's Key
-	},
-	[265610] = {	-- Privateer's Loop Half of Key
-		[1276358] = { 265602, 1 },	-- Amani Privateer's Key
-	},
-	[265833] = {	-- Page 1 of a Book of Sonnets
-		[1277307] = { 265832, 1 },	-- Incomplete Booklet of Sonnets
-	},
-	[265834] = {	-- Page 2 of a Book of Sonnets
-		[1277307] = { 265832, 1 },	-- Incomplete Booklet of Sonnets
-	},
-	[265835] = {	-- Page 3 of a Book of Sonnets
-		[1277307] = { 265832, 1 },	-- Incomplete Booklet of Sonnets
-	},
-	[269245] = {	-- Delicious Sporesnack
-		[1284976] = { 269240, 4 },	-- Luminous Sporeglider
-	},
-	[271341] = {	-- Galactic Voidsliver
-		[1288884] = { 271342, 5 },	-- Galactic Void Matrix
-	},
-	[271424] = {	-- Diver's Key Fragment
-		[1289036] = { 271423, 3 },	-- Diver's Key
 	},
 	[272392] = {	-- Broken Lynx Leash
 		[1291046] = { 270058, 1 },	-- Rope Lynx Harness
@@ -45225,9 +42923,6 @@ ExportDB.ReagentsDB = {
 		[1261492] = { 244765, 4 },	-- Thalassian Competitor's Mail Footlinks
 		[1261493] = { 244766, 4 },	-- Thalassian Competitor's Plate Dunkers
 		[1282457] = { 268479, 10 },	-- Thalassian Competitor's Rifle
-	},
-	[279449] = {	-- Hex Troll Mask Fragment
-		[1306733] = { 275937, 4 },	-- Hex Lord's Visage
 	},
 	[284249] = {	-- Duck-Eye Glass Bead
 		[1315691] = { 284244, 2 },	-- Lillistrasza's Lucky Duck Plushie

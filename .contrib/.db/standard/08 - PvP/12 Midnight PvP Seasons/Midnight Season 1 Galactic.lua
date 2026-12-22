@@ -834,7 +834,11 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.MID, {
 				}),
 				i(271341, {	-- Galactic Voidsliver
 					timeline = { ADDED_12_0_5, REMOVED_12_0_7 },
-					groups = { i(271342) },	-- Galactic Void Matrix
+					groups = {
+						i(271342, {	-- Galactic Void Matrix
+							cost = { { "i", 271341, 5 } },	-- 5x Galactic Voidsliver
+						}),
+					},
 				}),
 			}),
 		},

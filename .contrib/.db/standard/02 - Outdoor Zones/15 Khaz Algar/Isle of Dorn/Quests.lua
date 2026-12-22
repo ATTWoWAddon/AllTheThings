@@ -1084,7 +1084,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 67.0, 47.3, ISLE_OF_DORN },
 				groups = {
 					o(413246, {	-- Elemental Silt Mound
-						i(211485),	-- Elementally Charged Silt (QI!)
+						i(211485, {	-- Elementally Charged Silt (QI!)
+							cost = {
+								{ "i", 211483, 1 },	-- 1x Frenzied Sand Globule
+								{ "i", 211484, 1 },	-- 1x Frenzied Water Globule
+							},
+						}),
 					}),
 					i(211483),	-- Frenzied Sand Globule (QI!)
 					i(211484),	-- Frenzied Water Globule (QI!)

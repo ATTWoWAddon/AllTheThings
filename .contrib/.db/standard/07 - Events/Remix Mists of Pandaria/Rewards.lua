@@ -120,34 +120,82 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			i(220371),	-- Chipped Versatile Diamond
 
 			------ Rare Gem ------
-			i(216644),	-- Flawed Deadly Sapphire
-			i(216641),	-- Flawed Hungering Ruby
-			i(216640),	-- Flawed Masterful Amethyst
-			i(216643),	-- Flawed Quick Topaz
-			i(220368),	-- Flawed Stalwart Pearl
-			i(216642),	-- Flawed Sustaining Emerald
-			i(216639),	-- Flawed Swift Opal
-			i(220372),	-- Flawed Versatile Diamond
+			i(216644, {	-- Flawed Deadly Sapphire
+				cost = { { "i", 210714, 3 } },	-- 3x Chipped Deadly Sapphire
+			}),
+			i(216641, {	-- Flawed Hungering Ruby
+				cost = { { "i", 210717, 3 } },	-- 3x Chipped Hungering Ruby
+			}),
+			i(216640, {	-- Flawed Masterful Amethyst
+				cost = { { "i", 210715, 3 } },	-- 3x Chipped Masterful Amethyst
+			}),
+			i(216643, {	-- Flawed Quick Topaz
+				cost = { { "i", 210681, 3 } },	-- 3x Chipped Quick Topaz
+			}),
+			i(220368, {	-- Flawed Stalwart Pearl
+				cost = { { "i", 220367, 3 } },	-- 3x Chipped Stalwart Pearl
+			}),
+			i(216642, {	-- Flawed Sustaining Emerald
+				cost = { { "i", 211109, 3 } },	-- 3x Chipped Sustaining Emerald
+			}),
+			i(216639, {	-- Flawed Swift Opal
+				cost = { { "i", 210716, 3 } },	-- 3x Chipped Swift Opal
+			}),
+			i(220372, {	-- Flawed Versatile Diamond
+				cost = { { "i", 220371, 3 } },	-- 3x Chipped Versatile Diamond
+			}),
 
 			------ Epic Gem ------
-			i(211123),	-- Deadly Sapphire
-			i(210718),	-- Hungering Ruby
-			i(211106),	-- Masterful Amethyst
-			i(211107),	-- Quick Topaz
-			i(220370),	-- Stalwart Pearl
-			i(211125),	-- Sustaining Emerald
-			i(211124),	-- Swift Opal
-			i(220374),	-- Versatile Diamond
+			i(211123, {	-- Deadly Sapphire
+				cost = { { "i", 216644, 3 } },	-- 3x Flawed Deadly Sapphire
+			}),
+			i(210718, {	-- Hungering Ruby
+				cost = { { "i", 216641, 3 } },	-- 3x Flawed Hungering Ruby
+			}),
+			i(211106, {	-- Masterful Amethyst
+				cost = { { "i", 216640, 3 } },	-- 3x Flawed Masterful Amethyst
+			}),
+			i(211107, {	-- Quick Topaz
+				cost = { { "i", 216643, 3 } },	-- 3x Flawed Quick Topaz
+			}),
+			i(220370, {	-- Stalwart Pearl
+				cost = { { "i", 220368, 3 } },	-- 3x Flawed Stalwart Pearl
+			}),
+			i(211125, {	-- Sustaining Emerald
+				cost = { { "i", 216642, 3 } },	-- 3x Flawed Sustaining Emerald
+			}),
+			i(211124, {	-- Swift Opal
+				cost = { { "i", 216639, 3 } },	-- 3x Flawed Swift Opal
+			}),
+			i(220374, {	-- Versatile Diamond
+				cost = { { "i", 220372, 3 } },	-- 3x Flawed Versatile Diamond
+			}),
 
 			------ Legendary Gem ------
-			i(211102),	-- Perfect Deadly Sapphire
-			i(211103),	-- Perfect Hungering Ruby
-			i(211108),	-- Perfect Masterful Amethyst
-			i(211110),	-- Perfect Quick Topaz
-			i(220369),	-- Perfect Stalwart Pearl
-			i(211105),	-- Perfect Sustaining Emerald
-			i(211101),	-- Perfect Swift Opal
-			i(220373),	-- Perfect Versatile Diamond
+			i(211102, {	-- Perfect Deadly Sapphire
+				cost = { { "i", 211123, 3 } },	-- 3x Deadly Sapphire
+			}),
+			i(211103, {	-- Perfect Hungering Ruby
+				cost = { { "i", 210718, 3 } },	-- 3x Hungering Ruby
+			}),
+			i(211108, {	-- Perfect Masterful Amethyst
+				cost = { { "i", 211106, 3 } },	-- 3x Masterful Amethyst
+			}),
+			i(211110, {	-- Perfect Quick Topaz
+				cost = { { "i", 211107, 3 } },	-- 3x Quick Topaz
+			}),
+			i(220369, {	-- Perfect Stalwart Pearl
+				cost = { { "i", 220370, 3 } },	-- 3x Stalwart Pearl
+			}),
+			i(211105, {	-- Perfect Sustaining Emerald
+				cost = { { "i", 211125, 3 } },	-- 3x Sustaining Emerald
+			}),
+			i(211101, {	-- Perfect Swift Opal
+				cost = { { "i", 211124, 3 } },	-- 3x Swift Opal
+			}),
+			i(220373, {	-- Perfect Versatile Diamond
+				cost = { { "i", 220374, 3 } },	-- 3x Versatile Diamond
+			}),
 		}),
 		filter(TRINKET_F, {
 			------ Tinker ------

@@ -7,7 +7,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 		n(AZERITE_ESSENCES, {
 			i(169687, {	-- Fragment of Zem'lan's Lost Treasure Map
 				i(169693, {	-- Zem'Lans Lost Treasure Map (CI!)
-					i(168616),	-- Stalwart Worldvein (Rank 2)
+					cost = { { "i", 169687, 15 } },	-- 15x Fragment of Zem'lan's Lost Treasure Map
+					groups = {
+						i(168616),	-- Stalwart Worldvein (Rank 2)
+					},
 				}),
 			}),
 		}),

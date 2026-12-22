@@ -450,6 +450,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			}),
 			-- Essences:
 			i(34055, {	-- Greater Cosmic Essence
+				cost = { { "i", 34056, 3 } },	-- 3x Lesser Cosmic Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills.",
 				-- #elseif BEFORE WOD
@@ -472,6 +473,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				-- #endif
 			}),
 			i(34052, {	-- Dream Shard
+				cost = { { "i", 34053, 3 } },	-- 3x Small Dream Shard
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting all rare (blue) quality WotLK gear.",
 				-- #elseif BEFORE WOD
@@ -913,7 +915,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(108353, {	-- Adder's Tongue Stem
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(36903),	-- Adder's Tongue
+					i(36903, {	-- Adder's Tongue
+						cost = { { "i", 108353, 10 } },	-- 10x Adder's Tongue Stem
+					}),
 				},
 			}),
 			i(37921, {	-- Deadnettle
@@ -922,7 +926,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(108358, {	-- Deadnettle Bramble
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(37921),	-- Deadnettle
+					i(37921, {	-- Deadnettle
+						cost = { { "i", 108358, 10 } },	-- 10x Deadnettle Bramble
+					}),
 				},
 			}),
 			i(39970, {	-- Fire Leaf
@@ -931,7 +937,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(108359, {	-- Fire Leaf Bramble
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(39970),	-- Fire Leaf
+					i(39970, {	-- Fire Leaf
+						cost = { { "i", 108359, 10 } },	-- 10x Fire Leaf Bramble
+					}),
 				},
 			}),
 			i(36908, {	-- Frost Lotus
@@ -947,21 +955,27 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(108352, {	-- Goldclover Leaf
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(36901),	-- Goldclover
+					i(36901, {	-- Goldclover
+						cost = { { "i", 108352, 10 } },	-- 10x Goldclover Leaf
+					}),
 				},
 			}),
 			i(36906),	-- Icethorn
 			i(108356, {	-- Icethorn Bramble
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(36906),	-- Icethorn
+					i(36906, {	-- Icethorn
+						cost = { { "i", 108356, 10 } },	-- 10x Icethorn Bramble
+					}),
 				},
 			}),
 			i(36905),	-- Lichbloom
 			i(108355, {	-- Lichbloom Stalk
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(36905),	-- Lichbloom
+					i(36905, {	-- Lichbloom
+						cost = { { "i", 108355, 10 } },	-- 10x Lichbloom Stalk
+					}),
 				},
 			}),
 			i(36907, {	-- Talandra's Rose
@@ -971,7 +985,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(108357, {	-- Talandra's Rose Petal
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(36907),	-- Talandra's Rose
+					i(36907, {	-- Talandra's Rose
+						cost = { { "i", 108357, 10 } },	-- 10x Talandra's Rose Petal
+					}),
 				},
 			}),
 			i(36904, {	-- Tiger Lily
@@ -981,7 +997,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(108354, {	-- Tiger Lily Petal
 				timeline = { ADDED_6_0_2 },
 				groups = {
-					i(36904),	-- Tiger Lily
+					i(36904, {	-- Tiger Lily
+						cost = { { "i", 108354, 10 } },	-- 10x Tiger Lily Petal
+					}),
 				},
 			}),
 		}),
@@ -2104,21 +2122,27 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			i(108305, {	-- Cobalt Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
-					i(36909),	-- Cobalt Ore
+					i(36909, {	-- Cobalt Ore
+						cost = { { "i", 108305, 10 } },	-- 10x Cobalt Ore Nugget
+					}),
 				},
 			}),
 			i(36912),	-- Saronite Ore
 			i(108306, {	-- Saronite Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
-					i(36912),	-- Saronite Ore
+					i(36912, {	-- Saronite Ore
+						cost = { { "i", 108306, 10 } },	-- 10x Saronite Ore Nugget
+					}),
 				},
 			}),
 			i(36910),	-- Titanium Ore
 			i(108391, {	-- Titanium Ore Nugget
 				timeline = {ADDED_6_0_2},
 				groups = {
-					i(36910),	-- Titanium Ore
+					i(36910, {	-- Titanium Ore
+						cost = { { "i", 108391, 10 } },	-- 10x Titanium Ore Nugget
+					}),
 				},
 			}),
 			-- Not Ore --
@@ -2169,7 +2193,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			}),
 			i(33567, {	-- Borean Leather Scraps
 				groups = {
-					i(33568),	-- Borean Leather
+					i(33568, {	-- Borean Leather
+						cost = { { "i", 33567, 5 } },	-- 5x Borean Leather Scraps
+					}),
 				},
 			}),
 			i(38557, {	-- Icy Dragonscale

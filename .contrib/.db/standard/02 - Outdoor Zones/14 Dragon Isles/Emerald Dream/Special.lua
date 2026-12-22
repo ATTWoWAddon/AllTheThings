@@ -121,6 +121,14 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					coord = { 80.3, 65.1, ZANGARMARSH },
 				}),
 				i(210977, {	-- Coalesced Moonlight
+					cost = {
+						{ "i", 210874, 1 },	-- 1x Filled Vial
+						{ "i", 210875, 1 },	-- 1x Filled Vial
+						{ "i", 210876, 1 },	-- 1x Filled Vial
+						{ "i", 210877, 1 },	-- 1x Filled Vial
+						{ "i", 210879, 1 },	-- 1x Filled Vial
+						{ "i", 210880, 1 },	-- 1x Filled Vial
+					},
 					providers = {
 						{ "i", 210880 },	-- Filled Vial "B"
 						{ "i", 210879 },	-- Filled Vial "D"

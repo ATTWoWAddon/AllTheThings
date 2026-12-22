@@ -4,7 +4,9 @@
 
 root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 	filter(REAGENTS, {
-		i(190450),	-- Awakened Ire
+		i(190450, {	-- Awakened Ire
+			cost = { { "i", 190451, 10 } },	-- 10x Rousing Ire
+		}),
 		i(190451),	-- Rousing Ire
 	}),
 	filter(RECIPES, {

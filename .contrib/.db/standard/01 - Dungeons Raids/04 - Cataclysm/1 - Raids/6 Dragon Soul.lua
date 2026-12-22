@@ -60,7 +60,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								provider = { "n", 55488 },	-- Corastrasza
 								coord = { 29.0, 25.0, TWILIGHT_HIGHLANDS },
 								cost = { { "i", 74748, 1 } },	-- Charged Decoder Ring
-								groups = { i(74752) },	-- Solved Cipher
+								groups = {
+									i(74752, {	-- Solved Cipher
+										cost = {
+											{ "i", 74748, 1 },	-- 1x Charged Decoder Ring
+											{ "i", 74750, 1 },	-- 1x Singed Cipher
+										},
+									}),
+								},
 							}),
 						},
 					}),

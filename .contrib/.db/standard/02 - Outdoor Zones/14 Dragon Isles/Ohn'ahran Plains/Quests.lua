@@ -316,6 +316,9 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						objective(2, {	-- 0/1 Sweetsuckle Incense
 							provider = { "i", 198981 },	-- Sweetsuckle Incense
 						}),
+						i(198981, {	-- Sweetsuckle Incense (QI!)
+							cost = { { "i", 191160, 5 } },	-- 5x Sweetsuckle Bloom
+						}),
 						i(191160),	-- Sweetsuckle Bloom
 					},
 				}),

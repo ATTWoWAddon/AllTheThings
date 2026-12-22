@@ -238,6 +238,13 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 							{ "i", 62823 },	-- Letherio's Spherule
 						},
 					}),
+					i(62828, {	-- Twilight Tripetricine (QI!)
+						cost = {
+							{ "i", 62823, 1 },	-- 1x Letherio's Spherule
+							{ "i", 62824, 1 },	-- 1x Finister's Spherule
+							{ "i", 62825, 1 },	-- 1x Kiyuubi's Spherule
+						},
+					}),
 					i(62824, {	-- Finister's Spherule
 						coord = { 25.0, 25.8, SEARING_GORGE },
 						cr = 47311,	-- Minister Finister

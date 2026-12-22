@@ -1029,6 +1029,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			i(156930, {	-- Rich Illusion Dust
+				cost = { { "i", 16204, 3 } },	-- 3x Light Illusion Dust
 				timeline = { ADDED_7_3_5 },
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
@@ -1067,6 +1068,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			i(16203, {	-- Greater Eternal Essence
+				cost = { { "i", 16202, 3 } },	-- 3x Lesser Eternal Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
 				-- #elseif BEFORE WOD
@@ -1081,6 +1083,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			i(10939, {	-- Greater Magic Essence
+				cost = { { "i", 10938, 3 } },	-- 3x Lesser Magic Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy Lesser Magic Essences from enchanting suppliers and use them to create Greater Magic Essence.",
 				-- #elseif BEFORE WOD
@@ -1817,7 +1820,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(2996),	-- Bolt of Linen Cloth
 						i(2997),	-- Bolt of Woolen Cloth
 						i(858),	-- Lesser Healing Potion
-						i(2318),	-- Light Leather
+						i(2318, {	-- Light Leather
+							-- #if AFTER WOD
+							cost = { { "i", 2934, 3 } },	-- 3x Ruined Leather Scraps
+							-- #endif
+						}),
 						i(2319),	-- Medium Leather
 						i(2455),	-- Minor Mana Potion
 					},]]
@@ -2195,28 +2202,36 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(108336, {	-- Blindweed Stem
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(8839),	-- Blindweed
+						i(8839, {	-- Blindweed
+							cost = { { "i", 108336, 10 } },	-- 10x Blindweed Stem
+						}),
 					},
 				}),
 				i(2450),	-- Briarthorn
 				i(108320, {	-- Briarthorn Bramble
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(2450),	-- Briarthorn
+						i(2450, {	-- Briarthorn
+							cost = { { "i", 108320, 10 } },	-- 10x Briarthorn Bramble
+						}),
 					},
 				}),
 				i(2453),	-- Bruiseweed
 				i(108322, {	-- Bruiseweed Stem
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(2453),	-- Bruiseweed
+						i(2453, {	-- Bruiseweed
+							cost = { { "i", 108322, 10 } },	-- 10x Bruiseweed Stem
+						}),
 					},
 				}),
 				i(3819),	-- Dragon's Teeth [CATA+] / Wintersbite
 				i(108329, {	-- Dragon's Teeth Stem
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3819),	-- Dragon's Teeth
+						i(3819, {	-- Dragon's Teeth
+							cost = { { "i", 108329, 10 } },	-- 10x Dragon's Teeth Stem
+						}),
 					},
 				}),
 				i(13463, {	-- Dreamfoil
@@ -2228,35 +2243,45 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(108339, {	-- Dreamfoil Blade
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(13463),	-- Dreamfoil
+						i(13463, {	-- Dreamfoil
+							cost = { { "i", 108339, 10 } },	-- 10x Dreamfoil Blade
+						}),
 					},
 				}),
 				i(2449),	-- Earthroot
 				i(108319, {	-- Earthroot Stem
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(2449),	-- Earthroot
+						i(2449, {	-- Earthroot
+							cost = { { "i", 108319, 10 } },	-- 10x Earthroot Stem
+						}),
 					},
 				}),
 				i(3818),	-- Fadeleaf
 				i(108328, {	-- Fadeleaf Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3818),	-- Fadeleaf
+						i(3818, {	-- Fadeleaf
+							cost = { { "i", 108328, 10 } },	-- 10x Fadeleaf Petal
+						}),
 					},
 				}),
 				i(4625),	-- Firebloom
 				i(108332, {	-- Firebloom Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(4625),	-- Firebloom
+						i(4625, {	-- Firebloom
+							cost = { { "i", 108332, 10 } },	-- 10x Firebloom Petal
+						}),
 					},
 				}),
 				i(8845),	-- Ghost Mushroom
 				i(108337, {	-- Ghost Mushroom Cap
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(8845),	-- Ghost Mushroom
+						i(8845, {	-- Ghost Mushroom
+							cost = { { "i", 108337, 10 } },	-- 10x Ghost Mushroom Cap
+						}),
 					},
 				}),
 				i(13464, {	-- Golden Sansam
@@ -2268,63 +2293,81 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(108340, {	-- Golden Sansam Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(13464),	-- Golden Sansam
+						i(13464, {	-- Golden Sansam
+							cost = { { "i", 108340, 10 } },	-- 10x Golden Sansam Leaf
+						}),
 					},
 				}),
 				i(3821),	-- Goldthorn
 				i(108331, {	-- Goldthorn Bramble
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3821),	-- Goldthorn
+						i(3821, {	-- Goldthorn
+							cost = { { "i", 108331, 10 } },	-- 10x Goldthorn Bramble
+						}),
 					},
 				}),
 				i(3369),	-- Grave Moss
 				i(108327, {	-- Grave Moss Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3369),	-- Grave Moss
+						i(3369, {	-- Grave Moss
+							cost = { { "i", 108327, 10 } },	-- 10x Grave Moss Leaf
+						}),
 					},
 				}),
 				i(8846),	-- Gromsblood
 				i(108338, {	-- Gromsblood Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(8846),	-- Gromsblood
+						i(8846, {	-- Gromsblood
+							cost = { { "i", 108338, 10 } },	-- 10x Gromsblood Leaf
+						}),
 					},
 				}),
 				i(13467),	-- Icecap
 				i(108343, {	-- Icecap Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(13467),	-- Icecap
+						i(13467, {	-- Icecap
+							cost = { { "i", 108343, 10 } },	-- 10x Icecap Petal
+						}),
 					},
 				}),
 				i(3358),	-- Khadgar's Whisker
 				i(108326, {	-- Khadgar's Whisker Stem
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3358),	-- Khadgar's Whisker
+						i(3358, {	-- Khadgar's Whisker
+							cost = { { "i", 108326, 10 } },	-- 10x Khadgar's Whisker Stem
+						}),
 					},
 				}),
 				i(3356),	-- Kingsblood
 				i(108324, {	-- Kingsblood Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3356),	-- Kingsblood
+						i(3356, {	-- Kingsblood
+							cost = { { "i", 108324, 10 } },	-- 10x Kingsblood Petal
+						}),
 					},
 				}),
 				i(3357),	-- Liferoot
 				i(108325, {	-- Liferoot Stem
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3357),	-- Liferoot
+						i(3357, {	-- Liferoot
+							cost = { { "i", 108325, 10 } },	-- 10x Liferoot Stem
+						}),
 					},
 				}),
 				i(785),	-- Mageroyal
 				i(108318, {	-- Mageroyal Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(785),	-- Mageroyal
+						i(785, {	-- Mageroyal
+							cost = { { "i", 108318, 10 } },	-- 10x Mageroyal Petal
+						}),
 					},
 				}),
 				i(13465, {	-- Mountain Silversage
@@ -2336,7 +2379,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(108341, {	-- Mountain Silversage Stalk
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(13465),	-- Mountain Silversage
+						i(13465, {	-- Mountain Silversage
+							cost = { { "i", 108341, 10 } },	-- 10x Mountain Silversage Stalk
+						}),
 					},
 				}),
 				i(2447),	-- Peacebloom
@@ -2349,7 +2394,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(108333, {	-- Purple Lotus Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(8831),	-- Purple Lotus
+						i(8831, {	-- Purple Lotus
+							cost = { { "i", 108333, 10 } },	-- 10x Purple Lotus Petal
+						}),
 					},
 				}),
 				i(765),	-- Silverleaf
@@ -2357,14 +2404,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(108342, {	-- Sorrowmoss Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(13466),	-- Sorrowmoss
+						i(13466, {	-- Sorrowmoss
+							cost = { { "i", 108342, 10 } },	-- 10x Sorrowmoss Leaf
+						}),
 					},
 				}),
 				i(3820),	-- Stranglekelp
 				i(108330, {	-- Stranglekelp Blade
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3820),	-- Stranglekelp
+						i(3820, {	-- Stranglekelp
+							cost = { { "i", 108330, 10 } },	-- 10x Stranglekelp Blade
+						}),
 					},
 				}),
 				i(8838, {	-- Sungrass
@@ -2376,21 +2427,27 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				i(108335, {	-- Sungrass Stalk
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(8838),	-- Sungrass
+						i(8838, {	-- Sungrass
+							cost = { { "i", 108335, 10 } },	-- 10x Sungrass Stalk
+						}),
 					},
 				}),
 				i(2452),	-- Swiftthistle
 				i(108321, {	-- Swiftthistle Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(2452),	-- Swiftthistle
+						i(2452, {	-- Swiftthistle
+							cost = { { "i", 108321, 10 } },	-- 10x Swiftthistle Leaf
+						}),
 					},
 				}),
 				i(3355),	-- Wild Steelbloom
 				i(108323, {	-- Wild Steelbloom Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(3355),	-- Wild Steelbloom
+						i(3355, {	-- Wild Steelbloom
+							cost = { { "i", 108323, 10 } },	-- 10x Wild Steelbloom Petal
+						}),
 					},
 				}),
 				i(8153),	-- Wildvine
@@ -3664,14 +3721,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(108296, {	-- Gold Ore Nugget
 							timeline = { ADDED_6_0_2 },
 							groups = {
-								i(2776),	-- Gold Ore
+								i(2776, {	-- Gold Ore
+									cost = { { "i", 108296, 10 } },	-- 10x Gold Ore Nugget
+								}),
 							},
 						}),
 						i(2772),	-- Iron Ore
 						i(108297, {	-- Iron Ore Nugget
 							timeline = { ADDED_6_0_2 },
 							groups = {
-								i(2772),	-- Iron Ore
+								i(2772, {	-- Iron Ore
+									cost = { { "i", 108297, 10 } },	-- 10x Iron Ore Nugget
+								}),
 							},
 						}),
 						applyclassicphase(PHASE_FIVE, i(22203)),	-- Large Obsidian Shard
@@ -3679,7 +3740,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(108300, {	-- Mithril Ore Nugget
 							timeline = { ADDED_6_0_2 },
 							groups = {
-								i(3858),	-- Mithril Ore
+								i(3858, {	-- Mithril Ore
+									cost = { { "i", 108300, 10 } },	-- 10x Mithril Ore Nugget
+								}),
 							},
 						}),
 						i(2775, {	-- Silver Ore
@@ -3688,7 +3751,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(108294, {	-- Silver Ore Nugget
 							timeline = { ADDED_6_0_2 },
 							groups = {
-								i(2775),	-- Silver Ore
+								i(2775, {	-- Silver Ore
+									cost = { { "i", 108294, 10 } },	-- 10x Silver Ore Nugget
+								}),
 							},
 						}),
 						applyclassicphase(PHASE_FIVE, i(22202)),	-- Small Obsidian Shard
@@ -3705,14 +3770,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 							},
 							timeline = { ADDED_6_0_2 },
 							groups = {
-								i(10620),	-- Thorium Ore
+								i(10620, {	-- Thorium Ore
+									cost = { { "i", 108298, 10 } },	-- 10x Thorium Ore Nugget
+								}),
 							},
 						}),
 						i(2771),	-- Tin Ore
 						i(108295, {	-- Tin Ore Nugget
 							timeline = { ADDED_6_0_2 },
 							groups = {
-								i(2771),	-- Tin Ore
+								i(2771, {	-- Tin Ore
+									cost = { { "i", 108295, 10 } },	-- 10x Tin Ore Nugget
+								}),
 							},
 						}),
 						i(7911, {	-- Truesilver Ore
@@ -3721,7 +3790,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(108299, {	-- Truesilver Ore Nugget
 							timeline = { ADDED_6_0_2 },
 							groups = {
-								i(7911),	-- Truesilver Ore
+								i(7911, {	-- Truesilver Ore
+									cost = { { "i", 108299, 10 } },	-- 10x Truesilver Ore Nugget
+								}),
 							},
 						}),
 						-- ____________________________________________

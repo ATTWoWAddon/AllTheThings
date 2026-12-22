@@ -95,9 +95,13 @@ root(ROOTS.Professions, n(CRAFTING_ORDERS, {
 			}),
 			expansion(EXPANSION.MID, {
 				i(246447),	-- Apprentice's Scribbles
-				i(246450),	-- Artisan's Consortium Gold Star
+				i(246450, {	-- Artisan's Consortium Gold Star
+					cost = { { "i", 246449, 5 } },	-- 5x Mentor's Helpful Handiwork
+				}),
 				i(246585),	-- Artisan's Consortium Payout
-				i(246448),	-- Artisan's Ledger
+				i(246448, {	-- Artisan's Ledger
+					cost = { { "i", 246447, 5 } },	-- 5x Apprentice's Scribbles
+				}),
 				i(262724),	-- Currency Wallet
 				i(246320, {	-- Flicker of Midnight Alchemy Knowledge
 					currency(PROFESSION_KNOWLEDGE.MID.ALCHEMY),
@@ -148,14 +152,22 @@ root(ROOTS.Professions, n(CRAFTING_ORDERS, {
 					currency(PROFESSION_KNOWLEDGE.MID.TAILORING),
 				}),
 				i(260630, {	-- Ingenious Identifier
-					i(247788),	-- Ingenious Identity
+					i(247788, {	-- Ingenious Identity
+						cost = { { "i", 260630, 5 } },	-- 5x Ingenious Identifier
+					}),
 				}),
-				i(246449),	-- Mentor's Helpful Handiwork
+				i(246449, {	-- Mentor's Helpful Handiwork
+					cost = { { "i", 246448, 5 } },	-- 5x Artisan's Ledger
+				}),
 				i(247719, {	-- Multicraft Matrix
-					i(247724),	-- Multicraft Manifold
+					i(247724, {	-- Multicraft Manifold
+						cost = { { "i", 247719, 5 } },	-- 5x Multicraft Matrix
+					}),
 				}),
 				i(247725, {	-- Resourceful Rebar
-					i(247726),	-- Resourceful Routing
+					i(247726, {	-- Resourceful Routing
+						cost = { { "i", 247725, 5 } },	-- 5x Resourceful Rebar
+					}),
 				}),
 			}),
 		}),

@@ -459,6 +459,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				}),
 				-- Essences:
 				i(22446, {	-- Greater Planar Essence
+					cost = { { "i", 22447, 3 } },	-- 3x Lesser Planar Essence
 					-- #if AFTER 9.0.1
 					description = "Obtained from disenchanting uncommon (green) quality TBC weapons, except shields and off-hand frills.",
 					-- #elseif BEFORE WOD
@@ -952,7 +953,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108348, {	-- Ancient Lichen Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22790),	-- Ancient Lichen
+						i(22790, {	-- Ancient Lichen
+							cost = { { "i", 108348, 10 } },	-- 10x Ancient Lichen Petal
+						}),
 					},
 				}),
 				i(22786, {	-- Dreaming Glory
@@ -961,7 +964,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108345, {	-- Dreaming Glory Petal
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22786),	-- Dreaming Glory
+						i(22786, {	-- Dreaming Glory
+							cost = { { "i", 108345, 10 } },	-- 10x Dreaming Glory Petal
+						}),
 					},
 				}),
 				i(22795),	-- Fel Blossom
@@ -972,7 +977,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108344, {	-- Felweed Stalk
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22785),	-- Felweed
+						i(22785, {	-- Felweed
+							cost = { { "i", 108344, 10 } },	-- 10x Felweed Stalk
+						}),
 					},
 				}),
 				i(22788),	-- Flame Cap
@@ -980,7 +987,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108351, {	-- Mana Thistle Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22793),	-- Mana Thistle
+						i(22793, {	-- Mana Thistle
+							cost = { { "i", 108351, 10 } },	-- 10x Mana Thistle Leaf
+						}),
 					},
 				}),
 				i(35229, {	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
@@ -990,7 +999,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108349, {	-- Netherbloom Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22791),	-- Netherbloom
+						i(22791, {	-- Netherbloom
+							cost = { { "i", 108349, 10 } },	-- 10x Netherbloom Leaf
+						}),
 					},
 				}),
 				i(22797, {	-- Nightmare Seed
@@ -1008,14 +1019,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108350, {	-- Nightmare Vine Stem
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22792),	-- Nightmare Vine
+						i(22792, {	-- Nightmare Vine
+							cost = { { "i", 108350, 10 } },	-- 10x Nightmare Vine Stem
+						}),
 					},
 				}),
 				i(22787),	-- Ragveil
 				i(108346, {	-- Ragveil Cap
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22787),	-- Ragveil
+						i(22787, {	-- Ragveil
+							cost = { { "i", 108346, 10 } },	-- 10x Ragveil Cap
+						}),
 					},
 				}),
 				i(22789, {	-- Terocone
@@ -1030,7 +1045,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108347, {	-- Terocone Leaf
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(22789),	-- Terocone
+						i(22789, {	-- Terocone
+							cost = { { "i", 108347, 10 } },	-- 10x Terocone Leaf
+						}),
 					},
 				}),
 				i(24401),	-- Unidentified Plant Parts (Quest Item for Zangarmarsh q(9802) and q(9784))
@@ -1770,28 +1787,36 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				i(108302, {	-- Adamantite Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(23425),	-- Adamantite Ore
+						i(23425, {	-- Adamantite Ore
+							cost = { { "i", 108302, 10 } },	-- 10x Adamantite Ore Nugget
+						}),
 					}
 				}),
 				i(23427),	-- Eternium Ore
 				i(108303, {	-- Eternium Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(23427),	-- Eternium Ore
+						i(23427, {	-- Eternium Ore
+							cost = { { "i", 108303, 10 } },	-- 10x Eternium Ore Nugget
+						}),
 					}
 				}),
 				i(23424),	-- Fel Iron Ore
 				i(108301, {	-- Fel Iron Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(23424),	-- Fel Iron Ore
+						i(23424, {	-- Fel Iron Ore
+							cost = { { "i", 108301, 10 } },	-- 10x Fel Iron Ore Nugget
+						}),
 					}
 				}),
 				i(23426),	-- Khorium Ore
 				i(108304, {	-- Khorium Ore Nugget
 					timeline = { ADDED_6_0_2 },
 					groups = {
-						i(23426),	-- Khorium Ore
+						i(23426, {	-- Khorium Ore
+							cost = { { "i", 108304, 10 } },	-- 10x Khorium Ore Nugget
+						}),
 					}
 				}),
 				i(35229, {timeline = {ADDED_2_4_0}}),	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
@@ -1984,7 +2009,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 			}),
 			i(25649, {	-- Knothide Leather Scraps
 				groups = {
-					i(21887),	-- Knothide Leather
+					i(21887, {	-- Knothide Leather
+						cost = { { "i", 25649, 5 } },	-- 5x Knothide Leather Scraps
+					}),
 				},
 			}),
 			i(29548, {	-- Nether Dragonscales

@@ -2049,6 +2049,13 @@ battleground(1478, {	-- Ashran
 			i(114845),	-- Tome of Blink [Mage]
 			i(118333),	-- Universal Language Compensator [Part 1 of 3]
 			i(118334),	-- Universal Language Filter [Part 2 of 3]
+			i(118377, {	-- Universal Language Module
+				cost = {
+					{ "i", 118333, 1 },	-- 1x Universal Language Compensator
+					{ "i", 118334, 1 },	-- 1x Universal Language Filter
+					{ "i", 118335, 1 },	-- 1x Universal Language Repository
+				},
+			}),
 			i(118335),	-- Universal Language Repository [Part 3 of 3]
 			i(117016),	-- Wand of Arcane Imprisonment
 			i(117013),	-- Wand of Lightning Shield

@@ -493,6 +493,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(4, {	-- 0/1 Unstable Mix
 							provider = { "i", 33616 },	-- Unstable Mix
 						}),
+						i(33614, {	-- Empty Apothecary's Flask (QI!)
+							cost = { { "i", 34024, 1 } },	-- 1x Flask of Vrykul Blood
+						}),
 						i(34024),	-- Flask of Vrykul Blood (QI!)
 					}
 				}),

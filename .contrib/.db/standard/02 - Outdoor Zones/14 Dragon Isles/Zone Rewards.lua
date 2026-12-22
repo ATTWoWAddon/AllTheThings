@@ -30,7 +30,9 @@ maproot(DRAGON_ISLES, {
 			i(200222),	-- White Bell Pigment
 			--
 			i(199197, {	-- Bottled Essence x5
-				i(190453),	-- Spark of Ingenuity
+				i(190453, {	-- Spark of Ingenuity
+					cost = { { "i", 199197, 1 } },	-- 1x Bottled Essence
+				}),
 			}),
 			i(191784),	-- Dragon Shard of Knowledge
 			i(198058),	-- Titan Training Matrix III

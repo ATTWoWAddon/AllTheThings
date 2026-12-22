@@ -4840,14 +4840,24 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 						qg = 97736,	-- Baric Stormrunner <Illidari>
 						coord = { 54.0, 15.4, AZSUNA },
 						classes = { DEMONHUNTER },
-						groups = { i(129105) },	-- Ley Dust
+						groups = {
+							i(129105),	-- Ley Dust
+							i(136821, {	-- Ley Pigment (QI!)
+								cost = { { "i", 129105, 10 } },	-- 10x Ley Dust
+							}),
+						},
 					}),
 					q(39937, {	-- Opposites Repel (non-DH)
 						sourceQuest = 39936,	-- Inscription of the Body (non-DH)
 						qg = 97736,	-- Baric Stormrunner <Illidari>
 						coord = { 54.0, 15.4, AZSUNA },
 						classes = exclude(DEMONHUNTER, ALL_CLASSES),
-						groups = { i(129105) },	-- Ley Dust
+						groups = {
+							i(129105),	-- Ley Dust
+							i(136821, {	-- Ley Pigment (QI!)
+								cost = { { "i", 129105, 10 } },	-- 10x Ley Dust
+							}),
+						},
 					}),
 					q(40060, {	-- Containing the Demon Within (DH)
 						sourceQuest = 40059,	-- Opposites Repel (DH)
@@ -5015,7 +5025,13 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 						coord = { 41.6, 37.2, LEGION_DALARAN },
 						cost = { { "i", 124124, 1 } },	-- 1x Blood of Sargeras
 						groups = {
-							i(129204),	-- Vial of Felsoul Blood (RECIPE!)
+							i(129204),	-- Vial of Felsoul Blood (QI!)
+							i(137187, {	-- Felsoul Ink (QI!)
+								cost = {
+									{ "i", 124124, 1 },	-- 1x Blood of Sargeras
+									{ "i", 129204, 25 },	-- 25x Vial of Felsoul Blood
+								},
+							}),
 							r(191659),	-- Darkmoon Card of the Legion [Rank 1] (RECIPE!)
 						},
 					}),

@@ -1079,7 +1079,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.TWW, {
 		n(DISCOVERY, {
 			salvagerecipe(447312, 224640, {	-- Invent / Invent
 				i(219191),	-- Hastily Scrawled Notes
-				i(221968),	-- Legibly Scribbled Notes
+				i(221968, {	-- Legibly Scribbled Notes
+					i(219192, {	-- Comprehensibly Organized Ideas
+						cost = { { "i", 221968, 15 } },	-- 15x Legibly Scribbled Notes
+					}),
+				}),
 			}),
 			salvagerecipe(447310, 224822, {	-- Scour Through Scrap / Scour Through Scrap
 				r(447340),	-- Chaos Circuit
@@ -1136,6 +1140,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TWW, {
 				}),
 			}),
 			i(219192, {	-- Comprehensibly Organized Ideas
+				cost = { { "i", 219191, 15 } },	-- 15x Hastily Scrawled Notes
 				description = "NOTE: Some of these require a specific specialization to discover.",
 				groups = {
 					r(447325, {	-- Aqirite Brainwave Projector
@@ -1920,10 +1925,54 @@ root(ROOTS.Craftables, expansion(EXPANSION.TWW, {
 			i(219933),	-- Algari Competitor's Emblem
 			i(219932),	-- Algari Competitor's Insignia of Alacrity
 			i(219931),	-- Algari Competitor's Medallion
-			i(222680),	-- Darkmoon Deck: Ascension
-			i(219672),	-- Darkmoon Deck: Radiance
-			i(222653),	-- Darkmoon Deck: Symbiosis
-			i(222671),	-- Darkmoon Deck: Vivacity
+			i(222680, {	-- Darkmoon Deck: Ascension
+				cost = {
+					{ "i", 222681, 1 },	-- 1x Ace of Ascension
+					{ "i", 222682, 1 },	-- 1x Two of Ascension
+					{ "i", 222683, 1 },	-- 1x Three of Ascension
+					{ "i", 222684, 1 },	-- 1x Four of Ascension
+					{ "i", 222685, 1 },	-- 1x Five of Ascension
+					{ "i", 222686, 1 },	-- 1x Six of Ascension
+					{ "i", 222687, 1 },	-- 1x Seven of Ascension
+					{ "i", 222688, 1 },	-- 1x Eight of Ascension
+				},
+			}),
+			i(219672, {	-- Darkmoon Deck: Radiance
+				cost = {
+					{ "i", 222663, 1 },	-- 1x Ace of Radiance
+					{ "i", 222664, 1 },	-- 1x Two of Radiance
+					{ "i", 222665, 1 },	-- 1x Three of Radiance
+					{ "i", 222666, 1 },	-- 1x Four of Radiance
+					{ "i", 222667, 1 },	-- 1x Five of Radiance
+					{ "i", 222668, 1 },	-- 1x Six of Radiance
+					{ "i", 222669, 1 },	-- 1x Seven of Radiance
+					{ "i", 222670, 1 },	-- 1x Eight of Radiance
+				},
+			}),
+			i(222653, {	-- Darkmoon Deck: Symbiosis
+				cost = {
+					{ "i", 222654, 1 },	-- 1x Ace of Symbiosis
+					{ "i", 222655, 1 },	-- 1x Two of Symbiosis
+					{ "i", 222656, 1 },	-- 1x Three of Symbiosis
+					{ "i", 222657, 1 },	-- 1x Four of Symbiosis
+					{ "i", 222658, 1 },	-- 1x Five of Symbiosis
+					{ "i", 222659, 1 },	-- 1x Six of Symbiosis
+					{ "i", 222660, 1 },	-- 1x Seven of Symbiosis
+					{ "i", 222661, 1 },	-- 1x Eight of Symbiosis
+				},
+			}),
+			i(222671, {	-- Darkmoon Deck: Vivacity
+				cost = {
+					{ "i", 222672, 1 },	-- 1x Ace of Vivacity
+					{ "i", 222673, 1 },	-- 1x Two of Vivacity
+					{ "i", 222674, 1 },	-- 1x Three of Vivacity
+					{ "i", 222675, 1 },	-- 1x Four of Vivacity
+					{ "i", 222676, 1 },	-- 1x Five of Vivacity
+					{ "i", 222677, 1 },	-- 1x Six of Vivacity
+					{ "i", 222678, 1 },	-- 1x Seven of Vivacity
+					{ "i", 222679, 1 },	-- 1x Eight of Vivacity
+				},
+			}),
 		}),
 		n(WEAPONS, {
 			i(225372),	-- Algari Competitor's Lamp
@@ -2496,7 +2545,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TWW, {
 			i(240216, {timeline={ADDED_11_2_0}}),	-- K'areshi Resonating Stone
 			i(246504, {timeline={ADDED_11_2_0}}),	-- Inscrutable Ore (QS!)
 			i(224838),	-- Null Sliver
-			i(210939),	-- Null Stone
+			i(210939, {	-- Null Stone
+				cost = { { "i", 217707, 5 } },	-- 5x Imperfect Null Stone
+			}),
 			i(224583),	-- Slab of Slate
 			i(224584),	-- Erosion-Polished Slate
 			i(213611),	-- Writhing Sample

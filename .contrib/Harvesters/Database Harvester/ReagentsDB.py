@@ -9,9 +9,9 @@ this (and parse) again whenever recipes were sourced or a new build is out.
 ReagentsDB[reagentItemID][recipeID] = { craftedItemID, reagentCount }
 Recipes which don't craft an item (enchants) aren't written: nothing in the addon uses them.
 
-Some recipes are cast by using one of their reagents ("Combine 10 fragments"). Such an item can lose a charge for it, on top
-of the reagents of the recipe: the data tables (and the in-game recipe) then say 9 where 10 are needed. ItemEffect tells
-which items do, and they are counted, so the file has the amount which players need.
+Combinations ("Combine 10 fragments") aren't written: they belong to no profession, and are cast by using one of their
+reagents (see ItemEffect). In the DB, the combined item has its parts as "cost" instead. (The tables often say 9 where 10 are
+needed, because the used item isn't counted.)
 
 Season of Discovery is played on the Classic Era client, which loads the ReferenceDB of Era. The recipes which are only
 sourced in Season of Discovery are in the file of Era as SeasonOfDiscoveryReagentsDB, see src/base.lua.
@@ -23,8 +23,9 @@ Retail needs more tables, because its newer recipes (Dragonflight and later) don
 Opening a profession while debugging collects the same data in game, which is a way to check this file (see
 Retail/Tradeskills.lua).
 
-Every recipe of a profession which has an item and reagents, but no source in ATT, is listed as a warning: it isn't in the
-file until it's sourced. Recipes in Never Implemented aren't listed, those in Unsorted are.
+What ATT is missing is listed as a warning. Things in Never Implemented aren't listed, those in Unsorted are.
+- Every recipe of a profession which has an item and reagents, but no source: it isn't in the file until it's sourced.
+- Every combination of items which ATT has, when it doesn't have the combined item: source it, with its parts as "cost".
 """
 import collections
 import csv
@@ -100,46 +101,75 @@ def sourced_recipes(compiled):
     return recipes
 
 
-def warn_unsourced(flavour, compiled, build, sourced, crafted, with_reagents, names):
-    """Prints the profession recipes which can't be written because ATT has no source for them."""
-    # Category 11: professions, 9: secondary professions
-    professions = {int(row["ID"]): row["DisplayName_lang"] for row in table("SkillLine", build) if row["CategoryID"] in ("9", "11")}
-    skills = {
-        int(row["Spell"]): professions[int(row["SkillLine"])]
-        for row in table("SkillLineAbility", build)
-        if int(row["SkillLine"]) in professions
-    }
-    unimplemented = os.path.join("db", compiled, "Categories", "NeverImplemented.lua")
-    known = sourced | (compiled_recipes(unimplemented) if os.path.exists(os.path.join(ROOT, unimplemented)) else set())
-    missing = sorted((skills[recipe], recipe) for recipe in with_reagents if recipe in skills and recipe in crafted and recipe not in known)
+def compiled_items(paths):
+    items = set()
+    for path in paths:
+        text = read(path)
+        # i(itemID, s(sourceID,itemID, the starter items of quests, and any other class with the itemID first
+        items.update(int(match) for match in re.findall(r"(?<![A-Za-z_])(?!q\(|r\(|n\(|o\(|m\()[a-z]+\((\d+)", text))
+        items.update(int(match) for match in re.findall(r"(?<![A-Za-z_])s\(\d+,(\d+)", text))
+        items.update(int(match) for match in re.findall(r"\b(?:qs|qi|itemID)=(\d+)", text))
+    return items
+
+
+def warn_unsourced(flavour, compiled, sourced, crafted, recipe_reagents, skills, combinations, names):
+    """Prints the profession recipes which can't be written because ATT has no source for them, and the combinations of
+    sourced items into an item which ATT doesn't have."""
+    folder = os.path.join("db", compiled, "Categories")
+    files = {name: os.path.join(folder, name) for name in os.listdir(os.path.join(ROOT, folder)) if name.endswith(".lua")}
+    ignored = [files[name] for name in ("NeverImplemented.lua",) if name in files]
+    known = sourced.union(*(compiled_recipes(path) for path in ignored))
+    missing = sorted((skills[recipe], recipe) for recipe in recipe_reagents if recipe in skills and recipe in crafted and recipe not in known)
     if missing:
         print(f"WARNING: {len(missing)} {flavour} recipes have no source in ATT and aren't written:")
     for skill, recipe in missing:
         print(f"  {skill}: recipe {recipe} -> item {crafted[recipe]} {names.get(crafted[recipe], '?')}")
 
+    items = compiled_items(path for name, path in files.items() if name not in ("NeverImplemented.lua", "Unsorted.lua"))
+    unimplemented = compiled_items(ignored)
+    missing = sorted(
+        (crafted[recipe], recipe)
+        for recipe in combinations
+        if crafted[recipe] not in items and crafted[recipe] not in unimplemented and all(item in items for item in recipe_reagents[recipe])
+    )
+    if missing:
+        print(f"WARNING: {len(missing)} {flavour} combinations make an item which ATT doesn't have:")
+    for output, recipe in missing:
+        parts = " + ".join(f"{item} {names.get(item, '?')}" for item in sorted(recipe_reagents[recipe]))
+        print(f"  item {output} {names.get(output, '?')} (spell {recipe}) from {parts}")
 
-def consumed_by_use(folder, build):
-    """The (itemID, spellID) of every item which uses itself up by casting the spell: it's used (TriggerType 0) and has
-    one charge, after which it's gone (Charges -1)."""
+
+def used_items(folder, build):
+    """The (itemID, spellID) of every item which casts the spell when it's used (TriggerType 0)."""
     def rows(name):
         path = os.path.join(ROOT, folder, f"{name}.{build}.csv")
         if os.path.exists(path):
             with open(path, encoding="utf-8-sig", newline="") as file:
                 yield from csv.DictReader(file)
 
-    effects, consumed = {}, set()
+    effects, used = {}, set()
     for row in rows("ItemEffect"):
-        if row["TriggerType"] == "0" and row["Charges"] == "-1":
+        if row["TriggerType"] == "0":
             effects[row["ID"]] = int(row["SpellID"])
             # The clients up to Mists have the item in the same table, the others in ItemXItemEffect
             if "ParentItemID" in row:
-                consumed.add((int(row["ParentItemID"]), int(row["SpellID"])))
+                used.add((int(row["ParentItemID"]), int(row["SpellID"])))
     for row in rows("ItemXItemEffect"):
         if row["ItemEffectID"] in effects:
-            consumed.add((int(row["ItemID"]), effects[row["ItemEffectID"]]))
-    if not consumed:
+            used.add((int(row["ItemID"]), effects[row["ItemEffectID"]]))
+    if not used:
         raise SystemExit(f"No ItemEffect data for {build} in {folder}")
-    return consumed
+    return used
+
+
+def profession_skills(build):
+    """The profession of every recipe: { [recipeID] = name }. Category 11: professions, 9: secondary professions"""
+    professions = {int(row["ID"]): row["DisplayName_lang"] for row in table("SkillLine", build) if row["CategoryID"] in ("9", "11")}
+    return {
+        int(row["Spell"]): professions[int(row["SkillLine"])]
+        for row in table("SkillLineAbility", build)
+        if int(row["SkillLine"]) in professions
+    }
 
 
 def item_names(path):
@@ -147,7 +177,7 @@ def item_names(path):
     return {int(item): name.replace('\\"', '"') for item, name in re.findall(pattern, read(path), re.M)}
 
 
-def build_reagents(sourced, spell_reagents, crafted, consumed):
+def build_reagents(sourced, spell_reagents, crafted):
     reagents = {}
     for row in spell_reagents:
         recipe = int(row["SpellID"])
@@ -158,10 +188,6 @@ def build_reagents(sourced, spell_reagents, crafted, consumed):
             if item > 0 and count > 0:
                 entry = reagents.setdefault(item, {})
                 entry[recipe] = (crafted[recipe], count + entry.get(recipe, (0, 0))[1])
-    for item, recipe in consumed:
-        if recipe in reagents.get(item, {}):
-            output, count = reagents[item][recipe]
-            reagents[item][recipe] = (output, count + 1)
     return reagents
 
 
@@ -242,12 +268,22 @@ def build_flavour(flavour):
             if int(row["Effect"]) in CRAFT_EFFECTS and int(row["EffectItemType"]):
                 crafted.setdefault(int(row["SpellID"]), int(row["EffectItemType"]))
     spell_reagents = list(table("SpellReagents", build))
-    consumed = consumed_by_use(wago, build)
-    reagents = build_reagents(sourced, spell_reagents, crafted, consumed)
-    with_reagents = {int(row["SpellID"]) for row in spell_reagents if any(int(row[f"ReagentCount_{index}"]) > 0 for index in range(8))}
+    recipe_reagents = {}
+    for row in spell_reagents:
+        items = {int(row[f"Reagent_{index}"]) for index in range(8) if int(row[f"ReagentCount_{index}"]) > 0}
+        if items:
+            recipe_reagents[int(row["SpellID"])] = items
+    skills, used = profession_skills(build), used_items(wago, build)
+    combinations = {
+        recipe
+        for recipe, items in recipe_reagents.items()
+        if recipe in crafted and recipe not in skills and any((item, recipe) in used for item in items)
+    }
+    reagents = build_reagents(sourced - combinations, spell_reagents, crafted)
     if flavour == "Retail":
-        add_slot_reagents(reagents, sourced, crafted, build, slot_items)
-        with_reagents |= {int(row["SpellID"]) for row in table("ModifiedCraftingSpellSlot", build)}
+        add_slot_reagents(reagents, sourced - combinations, crafted, build, slot_items)
+        for row in table("ModifiedCraftingSpellSlot", build):
+            recipe_reagents.setdefault(int(row["SpellID"]), set())
     lines = [f"-- #if {preprocessor}"] if preprocessor else []
     lines += [
         "-- WARNING: THIS DOCUMENT IS DYNAMICALLY GENERATED. DO NOT MANUALLY UPDATE!",
@@ -257,13 +293,13 @@ def build_flavour(flavour):
     write_db(lines, "ReagentsDB", reagents, names)
     print(f"{flavour} {build}: {summary(reagents)}")
     if flavour == "Era":
-        season = build_reagents(sourced_recipes("VanillaSOD") - sourced, spell_reagents, crafted, consumed)
+        season = build_reagents(sourced_recipes("VanillaSOD") - sourced - combinations, spell_reagents, crafted)
         lines.append("-- The recipes which are only sourced in Season of Discovery")
         write_db(lines, "SeasonOfDiscoveryReagentsDB", season, names)
         print(f"Season of Discovery {build}: {summary(season)} more")
         # What only Season of Discovery has isn't missing in Era
         sourced |= sourced_recipes("VanillaSOD")
-    warn_unsourced(flavour, compiled, build, sourced, crafted, with_reagents, names)
+    warn_unsourced(flavour, compiled, sourced, crafted, recipe_reagents, skills, combinations, names)
     if preprocessor:
         lines.append("-- #endif")
     with open(os.path.join(ROOT, output), "w", encoding="utf-8", newline="\n") as file:
