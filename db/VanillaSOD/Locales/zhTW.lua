@@ -265,9 +265,9 @@ L.AUTO_SYNC_ACC_DATA_TOOLTIP = "如果您希望 ATT 在登錄或重新載入用�
 L.AUTO_WQ_LIST_CHECKBOX = "自動打開世界任務列表"
 L.AUTO_WQ_LIST_CHECKBOX_TOOLTIP = "如果你想讓'世界任務'列表自動出現請啟用此選項。每當你切換區域時列表將自動更新。\n\n你也可以將此設定綁定到一個按鍵上。\n\n按鍵設定 -> 插件 -> ALL THE THINGS -> 打開/關閉世界任務列表\n\n快捷命令：/attwq"
 L.AVAILABILITY = "可取得性"
-L.AZERITE_ESSENCE = "艾澤拉斯精華"
-L.AZERITE_ESSENCE_ID = "艾澤拉斯精華 ID"
-L.AZERITE_ESSENCES_CHECKBOX = "|T" .. _.asset("Expansion_BFA") .. ":0|t 艾澤拉斯精華"
+L.AZERITE_ESSENCE = "艾澤萊精華"
+L.AZERITE_ESSENCE_ID = "艾澤萊精華 ID"
+L.AZERITE_ESSENCES_CHECKBOX = "|T" .. _.asset("Expansion_BFA") .. ":0|t 艾澤萊精華"
 L.AZERITE_ESSENCES_CHECKBOX_TOOLTIP = "啟用此選項以追蹤艾澤拉斯精華。\n\n預設情況下每個角色都會被追蹤。"
 L.BACKGROUND_TOOLTIP = "設定所有 ATT 視窗的背景顏色和透明度。"
 L.BATTLE_PETS_CHECKBOX = "戰鬥寵物"
@@ -754,6 +754,7 @@ L.LOOT_SPEC_DESC_2 = "在個人拾取地城，副本和戶外事件中，此設�
 L.LOOT_SPEC_UNKNOWN = "拾取專精未知"
 L.LOOT_TABLE_CHANCE = "拾取列表機率"
 L.LORE = "傳言"
+L.LOWER = "下層"
 L.MACROS_LABEL = "巨集"
 L.MAIN_LIST = "主清單"
 L.MAIN_LIST_REQUIRES_REFRESH = "[打開主列表更新進度]"
@@ -1174,11 +1175,13 @@ L.SHARED_APPEARANCES_CHECKBOX = "共享外觀"
 L.SHARED_APPEARANCES_CHECKBOX_TOOLTIP = "啟用該選項可以在指標提示中看到外觀相似的物品。\n\n注意：不符合裝備類型的物品會顯示在列表中。這是為了幫助你判斷收藏進度。\n\n如果你對此感到困惑，從 ATT v1.5.0 開始，你可以點擊右鍵物品，打開物品和它的共享外觀，進入它們自己的獨立小列表。"
 L.SHOPPING_OP_MISSING_1 = "預設缺少'購物'操作分配。"
 L.SHOPPING_OP_MISSING_2 = "輸入'/tsm operations'創建或者分配一個。"
+L.SHORTCUT_PATH = "路徑"
+L.SHORTCUTS = "捷徑"
 L.SHOW_ALL_LEARNABLE_QUEST_REWARDS_CHECKBOX = "所有可學的任務獎勵"
 L.SHOW_ALL_LEARNABLE_QUEST_REWARDS_CHECKBOX_TOOLTIP = "停用此選項可隱藏任務中列為“在個人拾取中不可用”的物品。\n\n這對於追蹤您的職業無法在世界掉落中使用的物品很有用，但仍會將任務標記為已完成。\n\n某些物品可能被錯誤標記：此設定將隱藏您可以獲得的物品！"
 L.SHOW_ALL_SEASONAL = "所有季節性事件"
 L.SHOW_ALL_SEASONAL_TOOLTIP = "啟用此設定可顯示所有季節性事件，而不是僅顯示當前活動的季節性事件。\n\n注意：季節性活動將提前7天自動顯示為活動狀態。"
-L.SHOW_BOE_CHECKBOX = "裝備綁定/拾取綁定物品"
+L.SHOW_BOE_CHECKBOX = "裝備綁定／戰隊綁定物品"
 L.SHOW_BOE_CHECKBOX_TOOLTIP = "如果要隱藏裝備綁定/拾取綁定物品，請啟用此設定。\n\n當你嘗試為角色完成經典舊世並且不想專門用於可以在分身或拍賣行上放置的物品時，停用此設定非常有用。\n\n即：不要因為毀滅之錘而擾亂你的思緒。"
 L.SHOW_BOUNTIES_CHECKBOX = "顯示懸賞"
 L.SHOW_BOUNTIES_CHECKBOX_TOOLTIP = "啟用此選項後，帶有懸賞的事物（例如掉落尚不清楚的稀有怪）會像目標一樣列出：它們會顯示在清單中，但不計入任何總數。\n\n你可以在懸賞視窗（/attbounty）中找到所有懸賞。"
@@ -1210,7 +1213,7 @@ L.SHOW_RECIPES_CHECKBOX = "顯示配方"
 L.SHOW_RECIPES_CHECKBOX_TOOLTIP = "如果您想在指標提示中看到任何角色可以用某種材料製作的所有配方列表，請啟用此選項。"
 L.SHOW_REMAINING_CHECKBOX = "顯示剩餘事物"
 L.SHOW_REMAINING_CHECKBOX_TOOLTIP = "如果你想查看剩餘事物數量而不是總進度，請啟用此選項。"
-L.SHOW_SKYRIDING_CHECKBOX = "天空騎術"
+L.SHOW_SKYRIDING_CHECKBOX = "飛龍騎術"
 L.SIMPLE_ZONE_DROPS_CHECKBOX = "簡化地區掉落"
 L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP = "啟用此選項後，會在生物的工具提示中直接列出地區掉落物品，省略「地區掉落」標題。"
 L.SKIP_AUTO_REFRESH = "不自動刷新！"
@@ -1240,7 +1243,7 @@ L.SPELL_FINDER = "法術搜尋器"
 L.SPELL_ID = "法術 ID"
 L.SPELL_NAME = "法術名稱"
 L.SPLIT = "按難度"
-L.STRANGER_THINGS_LABEL = "Stranger Things"
+L.STRANGER_THINGS_LABEL = "怪奇物語"
 L.SUMMARIZE_CHECKBOX = "總結事物"
 L.SUMMARIZE_CHECKBOX_TOOLTIP = "啟用該選項可在指標提示中總結事物。例如，如果一個事物可以變成另一個事物的商人，那麼在指標提示中顯示另一個事物，以提供其多種用途的可見性。如果一個事物作為許多其他事物的容器，這個選項將顯示該容器所包含的所有其他事物。\n\n我們建議你保持此設定開啟。"
 L.SWITCH_NO_NEXT_PROFILE = "沒有可切換的下一個設定檔。"
@@ -1339,6 +1342,7 @@ L.UPDATES_PAUSED = "更新已暫停"
 L.UPGRADE = "升級"
 L.UPON_COMPLETION = "前置條件"
 L.UPON_COMPLETION_DESC = "以上任務需要完成後才能夠完成以下的事情。"
+L.UPPER = "上層"
 L.USEFUL_FOR = "適用角色：%s"
 L.USEFUL_FOR_CHECKBOX = "適用角色"
 L.USEFUL_FOR_CHECKBOX_TOOLTIP = "顯示尚未學會此配方，且已儲存的專業技能與技能等級符合需求的角色。登入各角色並開啟其專業技能視窗後，才會快取其專業技能等級。"
@@ -1397,7 +1401,7 @@ localize(L.HEADER_NAMES, {
 	[-232] = "1.x.x 版更新",
 	[-243] = "護甲附魔",
 	[-316] = "Burly Brawl",
-	[-317] = "Wild Polymorph",
+	[-317] = "狂野變形",
 	[-318] = "T0.5套裝",
 	[-341] = "共享外觀",
 	[-342] = "獨特外觀",
@@ -1430,7 +1434,7 @@ localize(L.HEADER_NAMES, {
 	[-613] = "夢魘林地",
 	[-614] = "(初級)學徒",
 	[-615] = "詛咒歌劇",
-	[-616] = "Aura of Paralyzing Dread",
+	[-616] = "麻痺恐懼光環",
 	[-617] = "Emotional Damage",
 	[-618] = "擊敗一名中尉",
 	[-620] = "與死者交談",
@@ -1455,14 +1459,14 @@ localize(L.HEADER_NAMES, {
 	[-647] = "採集",
 	[-688] = "血月",
 	[-697] = "祖爾格拉布：哈卡困難模式",
-	[-723] = "Elemental Invasions",
 	[-724] = "東部王國的長者",
 	[-725] = "卡林多的長者",
 	[-726] = "聯盟的長者",
 	[-727] = "地城中的長者",
 	[-728] = "部落的長者",
 	[-782] = "中國促銷活動（經典版）",
-	[-800] = "Alliance Outrunners",
+	[-800] = "聯盟信差",
+	[-823] = "月井",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-25] = "術士可以教導他們的惡魔新技能，一些高等級的魔典只能從你陣營首都的惡魔訓練師那裡購買。",
@@ -1495,7 +1499,7 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-615] = "每天會隨機選出 3 場歌劇中的 1 場。",
 	[-616] = "需要先受到 Nightmare Amalgam 施加的減益效果，才能觸發這項任務。（不要與它交戰，直接跑開即可。）",
 	[-627] = "此事件從午夜起每 2 小時發生一次，持續 60 分鐘。事件進行期間，灼熱峽谷會開放瑟銀兄弟會的每日任務。以往提升瑟銀兄弟會的聲望相當費時，因此這個每日任務據點的加入會非常受歡迎。\n事件進行時，會出現新的 NPC，灼熱峽谷的戶外區域也會發生一些環境變化。",
-	[-632] = "這個賽季起初將會有 25 級的上限，還會帶來全新的 25 級終局內容，包括帶有全新機制的 10 人玩家黑澗深淵副本、全新設計的首領來挑戰玩家的戰術實力，同時還會給予新獎勵。",
+	[-632] = "這個賽季起初將會有 25 級的上限，還會帶來全新的 25 級終局內容，包括帶有全新機制的 10 人玩家黑澗深淵副本、全新與重新設計的首領來挑戰玩家的戰術實力，同時還會給予新獎勵。",
 	[-638] = "此事件以遍布艾澤拉斯的傳送門為核心，傳送門通常會出現 Emerald Dragon World Boss。這些新事件著重 PvE，要求玩家在傳送門周圍或內部完成任務。\n\n事件旨在提供滿等玩法與更多變化，包括新陣營 Emerald Wardens、新物品與套裝，也豐富升級過程。角色最早從 25 級起即可參加 Nightmare Incursions，取得經驗值與聲望。\n\nNightmare Incursions 也以組隊玩法為設計方向，每項任務最多可分享給另外 4 名玩家。有些任務要求擊敗首領級敵人或運用採集專業技能。這不代表無法單人完成，只是效率可能較低。",
 	[-639] = "紋刻是最近在探索賽季實現的一個新系統，它允許每個職業通過解鎖新的獨特能力來自訂他們的遊戲體驗！",
 	[-641] = "從 50 級開始，聖騎士可以在西瘟疫之地完成一系列任務，獲得一件能召喚專屬侍從的聖物。這名侍從可以透過參與戰鬥，以及接受聖騎士法術的治療來升級。（進入戰鬥後，在他攻擊怪物時不斷施放等級 1 的聖光閃現即可。）",
@@ -1513,6 +1517,11 @@ localize(L.HEADER_LORE, {
 	[-318] = "Dungeon Set 2 職業套裝通常稱為 Tier 0.5，須完成漫長的任務線，將終局地城可掉落的第一套職業裝備升級成更強版本。現行《魔獸世界》中，這些套裝深受收藏家追捧，因為浩劫與重生上線時，整條任務線已從遊戲中完全移除。在《魔獸世界》經典版中，記得在此之前讓所有角色完成這條任務線！",
 	[-349] = "可透過重置首領來無限刷取這些物品。",
 	[-388] = "木喉熊怪居住在艾薩拉與費伍德森林兩地。一般認為他們是唯一逃過惡魔腐化的熊怪部族，但未腐化且所屬部族不明的庫羅格，以及《燃燒的遠征》中位於藍謎島的靜松部族，可能推翻這項說法。如今許多其他種族不分敵我地獵殺熊怪，因此木喉熊怪很少信任外人。\n\n冒險者若前往費伍德森林北部的木喉要塞，並證明自己是木喉熊怪的朋友，便會發現他們最重視友誼。雖然他們沒有珍貴珠寶或世俗財富，木喉熊怪的薩滿傳統依然深厚。他們精於以獸皮製作護甲，也樂於與族中朋友分享治療與復活的知識。此外，聲望高於「不友好」後，便能暢通無阻地穿越他們的隧道，前往月光林地與冬泉谷。",
+})
+localize(L.FILTER_ID_TYPES, {
+	[2] = "造型",
+	[57] = "專業技能裝備",
+	[114] = "坐騎裝備",
 })
 localize(ObjectNames, {
 	[31] = "老舊獅子雕像",
