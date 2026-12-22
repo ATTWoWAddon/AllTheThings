@@ -976,11 +976,15 @@ local function SetPortraitIcon(self, data)
 	end
 	return true
 end
-app.AddEventHandler("OnSettingsRefreshed", function()
+-- Caches the settings used to draw the rows. Filled on OnStartup as well: the settings are first refreshed
+-- (OnSettingsRefreshed) only once one changes, so the rows drawn after login would go without them until then
+local function CacheWindowSettings()
 	AdjustRowIndents = app.Settings:GetTooltipSetting("Adjust:RowIndents");
 	PortaitSettingsCache.ALL = app.Settings:GetTooltipSetting("IconPortraits");
 	PortaitSettingsCache.questID = app.Settings:GetTooltipSetting("IconPortraitsForQuests");
-end);
+end
+app.AddEventHandler("OnStartup", CacheWindowSettings)
+app.AddEventHandler("OnSettingsRefreshed", CacheWindowSettings)
 
 -- Row & Group Processing Functions
 local function CalculateRowBack(data)
