@@ -658,7 +658,6 @@ maproot(SHADOWLANDS, THE_MAW, {
 							objective(1, {	-- 0/50 Anima Charged Rune
 								providers = {
 									{ "i", 185729 },	-- Anima Charged Rune
-									{ "o", 333214 },	-- Soul Cage
 									{ "o", 367979 },	-- Anima Charged Rune
 									{ "o", 367980 },	-- Anima Charged Rune
 								},
@@ -1411,11 +1410,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 								},
 							}),
 							objective(3, {	-- 0/6 Shade Eyes
-								providers = {
-									{ "i", 185913 },	-- Shade Eyes
-									{ "o", 354937 },	-- Pain Conduit
-								},
-								coord = { 26.9, 14.8, THE_MAW },
+								provider = { "i", 185913 },	-- Shade Eyes
 								crs = {
 									178789,	-- Soulstarved Shadower
 									178820,	-- Famished Darkness

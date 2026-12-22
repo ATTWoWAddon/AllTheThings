@@ -329,10 +329,7 @@ maproot(ZANDALAR, NAZMIR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/25 Skycaller Gem Chip
-						providers = {
-							{ "i", 157861 },	-- Skycaller Gem Chip
-							{ "o", 271839 },	-- Sethrak Cage
-						},
+						provider = { "i", 157861 },	-- Skycaller Gem Chip
 						coords = {
 							{ 46.2, 23.3, ZULDAZAR },
 							{ 27.4, 38.6, NAZMIR },
@@ -354,10 +351,7 @@ maproot(ZANDALAR, NAZMIR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/25 Skycaller Gem Chip
-						providers = {
-							{ "i", 157861 },	-- Skycaller Gem Chip
-							{ "o", 271839 },	-- Sethrak Cage
-						},
+						provider = { "i", 157861 },	-- Skycaller Gem Chip
 						coords = {
 							{ 46.2, 23.3, ZULDAZAR },
 							{ 27.4, 38.6, NAZMIR },

@@ -1207,15 +1207,7 @@ maproot(BROKEN_ISLES, BROKEN_SHORE, {
 					coord = { 44.6, 63.2, BROKEN_SHORE },
 					groups = {
 						objective(1, {	-- 0/1 Mysterious Runebound Scroll
-							providers = {
-								{ "i", 147430 },	-- Mysterious Runebound Scroll
-								{ "o", 240323 },	-- Libram of Fel Knowledge
-								{ "o", 265572 },	-- Prison Cage
-							},
-							coords = {
-								{ 60.0, 49.3, BROKEN_SHORE },
-								{ 45.3, 65.8, BROKEN_SHORE },
-							},
+							provider = { "i", 147430 },	-- Mysterious Runebound Scroll
 						}),
 					},
 				}),

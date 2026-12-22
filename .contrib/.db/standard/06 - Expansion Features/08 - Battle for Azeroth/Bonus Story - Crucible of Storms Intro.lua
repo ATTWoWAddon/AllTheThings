@@ -21,10 +21,7 @@ root(ROOTS.ExpansionFeatures, {
 					},
 					groups = {
 						objective(1, {	-- 0/1 Azsharan Medallion
-							providers = {
-								{ "i", 165605 },	-- Azsharan Medallion
-								{ "o", 271667 },	-- Naga Cage
-							},
+							provider = { "i", 165605 },	-- Azsharan Medallion
 							coords = {
 								{ 77.1, 66.5, ZULDAZAR },
 								{ 80.0, 32.4, NAZMIR },
@@ -51,10 +48,7 @@ root(ROOTS.ExpansionFeatures, {
 					},
 					groups = {
 						objective(1, {	-- 0/1 Azsharan Medallion
-							providers = {
-								{ "i", 165668 },	-- Azsharan Medallion
-								{ "o", 271667 },	-- Naga Cage
-							},
+							provider = { "i", 165668 },	-- Azsharan Medallion
 							coords = {
 								{ 77.1, 66.5, ZULDAZAR },
 								{ 80.0, 32.4, NAZMIR },

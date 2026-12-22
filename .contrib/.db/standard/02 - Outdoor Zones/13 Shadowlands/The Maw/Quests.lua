@@ -935,10 +935,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				coord = { 46.9, 41.7, THE_MAW },
 				groups = {
 					objective(1, {	-- 0/10 Essence of Misery
-						providers = {
-							{ "i", 184614 },	-- Essence of Misery
-							{ "o", 368434 },	-- Tears of the Damned
-						},
+						provider = { "i", 184614 },	-- Essence of Misery
 						coord = { 25.3, 40.7, THE_MAW },
 						crs = {
 							169605,	-- Mawsworn Collector

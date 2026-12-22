@@ -686,7 +686,6 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 						9329,	-- The Forsaken [Non-Blood Elf Only]
 					},
 					qg = 16187,	-- Quartermaster Lymel <General Goods>
-					qg = 16187,	-- Quartermaster Lymel <General Goods>
 					qi = 22549,	-- Quartermaster Lymel's Bill of Lading
 					coord = { 47.3, 29.3, GHOSTLANDS },
 					races = { BLOODELF },

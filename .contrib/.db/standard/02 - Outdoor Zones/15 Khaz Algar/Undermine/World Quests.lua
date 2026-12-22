@@ -395,10 +395,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				coord = { 47.1, 55.7, UNDERMINE },
 				groups = {
 					objective(1, {	-- 0/12 Grease Residue
-						providers = {
-							{ "i", 231893 },	-- Grease Residue
-							{ "o", 290129 },	-- War Supply Crate
-						},
+						provider = { "i", 231893 },	-- Grease Residue
 						crs = {
 							228863,	-- Underrider Pillager
 							230626,	-- Underrider Roadhog

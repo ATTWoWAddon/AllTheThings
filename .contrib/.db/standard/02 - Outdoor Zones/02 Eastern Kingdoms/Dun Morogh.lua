@@ -2670,7 +2670,6 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			q(26078, {	-- Extinguish the Fires
 				sourceQuest = 25998,	-- Get to the Airfield
 				qg = 41853,	-- Commander Stonebreaker
-				qg = 41853,	-- Commander Stonebreaker
 				qi = 56803,	-- Firefighting Gear (PQI!)
 				coord = { 78.3, 20.5, DUN_MOROGH },
 				timeline = { ADDED_4_0_3 },

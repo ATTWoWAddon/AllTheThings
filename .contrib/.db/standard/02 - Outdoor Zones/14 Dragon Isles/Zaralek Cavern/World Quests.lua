@@ -168,10 +168,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								},
 							}),
 							objective(3, {	-- 0/1 Zaqali Bone Needle
-								providers = {
-									{ "i", 204315 },	-- Zaqali Bone Needle
-									{ "o", 388904 },	-- Ancient Ebon Spear
-								},
+								provider = { "i", 204315 },	-- Zaqali Bone Needle
 								coord = { 32.9, 42.2, ZARALEK_CAVERN },
 								crs = {
 									199971,	-- Zaqali Ritualist

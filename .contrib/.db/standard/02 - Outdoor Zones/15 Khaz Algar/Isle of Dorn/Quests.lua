@@ -320,10 +320,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 41.8, 72.6, ISLE_OF_DORN },
 				groups = {
 					objective(1, {	-- 0/10 Fungarian Chunks
-						providers = {
-							{ "i", 213233 },	-- Fungarian Chunks
-							{ "o", 416954 },	-- Ore Fragment
-						},
+						provider = { "i", 213233 },	-- Fungarian Chunks
 						coord = { 37.3, 74.3, ISLE_OF_DORN },
 						crs = {
 							212577,	-- Budling Morel
@@ -833,10 +830,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				coord = { 48.6, 83.0, ISLE_OF_DORN },
 				groups = {
 					objective(1, {	-- 0/8 Pilfered Pearl
-						providers = {
-							{ "i", 212176 },	-- Pilfered Pearl
-							{ "o", 414869 },	-- Weapons Crate
-						},
+						provider = { "i", 212176 },	-- Pilfered Pearl
 						coord = { 41.1, 73.0, ISLE_OF_DORN },
 						crs = {
 							214432,	-- Pearlfin Sparkleseeker

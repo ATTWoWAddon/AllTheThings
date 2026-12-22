@@ -384,11 +384,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(3, {	-- 0/1 Blacktooth Bruiser Orders
-						providers = {
-							{ "i", 153682 },	-- Blacktooth Bruiser Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coord = { 76.5, 84.8, TIRAGARDE_SOUND },
+						provider = { "i", 153682 },	-- Blacktooth Bruiser Orders
 					}),
 				},
 			}),
@@ -421,11 +417,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(3, {	-- 0/1 Blacktooth Bruiser Orders
-						providers = {
-							{ "i", 153682 },	-- Blacktooth Bruiser Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coord = { 76.5, 84.8, TIRAGARDE_SOUND },
+						provider = { "i", 153682 },	-- Blacktooth Bruiser Orders
 					}),
 				},
 			}),

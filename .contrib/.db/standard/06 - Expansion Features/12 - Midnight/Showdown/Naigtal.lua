@@ -106,7 +106,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								{ 48.5, 81.9, NAIGTAL },
 								{ 60.0, 22.1, VAL },
 							},
-							groups = sharedData({ modID = 6 }, {
+							groups = appendGroups(sharedData({ modID = 6 }, {
 								-- Mythic appearances
 								i(276794),	-- Archmage's Cord of Light
 								i(276792),	-- Belt of the Illidari Vanguard
@@ -127,14 +127,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								i(276799, {modID = 3 }),	-- Riftstalker's Shade Cloak
 								i(276790, {modID = 3 }),	-- Runed Illidari Wraps
 								i(276791, {modID = 3 }),	-- Tala'saan's Training Belt
-							}),
-							groups = {
+							}), {
 								objective(1, {	-- 0/4 Void Commander's Emblem
 									provider = { "i", 277554 },	-- Void Commander's Emblem
 									coord = { 77.1, 70.8, NAIGTAL },
 									cr = 260875,	-- Nexus-Captain Leth'ir
 								}),
-							},
+							}),
 						}),
 						q(97072, {	-- A Swampy Welcome to Naigtal
 							sourceQuest = 96054,	-- Surveying the Mana-Bog

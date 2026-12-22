@@ -405,9 +405,6 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				requireSkill = ALCHEMY,
 				races = HORDE_ONLY,
 				groups = appendGroups(DRAENOR_ALCHEMY, {
-					i(111812),	-- Alchemy Lab, lvl 1
-				}),
-				groups = {
 					objective(1, {	-- 0/1 Or'Nak slain
 						provider = { "n", 81243 },	-- Or'Nak
 						coord = { 41.6, 40.6, FROSTFIRE_RIDGE },
@@ -417,7 +414,8 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 						coord = { 41.6, 40.6, FROSTFIRE_RIDGE },
 						cr = 81243,	-- Or'Nak
 					}),
-				},
+					i(111812),	-- Alchemy Lab, lvl 1
+				}),
 			}),
 			q(33473, {	-- Back to Bladespire Citadel
 				sourceQuest = 33470,	-- Pool of Visions
@@ -568,14 +566,12 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 				requireSkill = TAILORING,
 				races = HORDE_ONLY,
 				groups = appendGroups(DRAENOR_TAILORING, {
-					i(111816),	-- Tailoring Emporium, Level 1
-				}),
-				groups = {
 					objective(1, {	-- 0/1 Hexweave Swatch Created
 						provider = { "o", 236445 },	-- Flytrap Ichor
 						coord = { 20.4, 60.7, FROSTFIRE_RIDGE },
 					}),
-				},
+					i(111816),	-- Tailoring Emporium, Level 1
+				}),
 			}),
 			q(34292, {	-- Eliminate the Shadow Council
 				sourceQuest = 34280,	-- All is Revealed

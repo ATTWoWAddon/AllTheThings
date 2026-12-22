@@ -77,10 +77,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						coord = { 61.4, 42.8, ZERETH_MORTIS },
 					}),
 					objective(3, {	-- 0/1 Explosive Core
-						providers = {
-							{ "i", 187841 },	-- Explosive Core
-							{ "o", 373529 },	-- Tranquil Concordance
-						},
+						provider = { "i", 187841 },	-- Explosive Core
 						coord = { 38.9, 48.5, ZERETH_MORTIS },
 						cr = 181862,	-- Defective Reformatter
 					}),

@@ -1535,10 +1535,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					coord = { 70.3, 32.5, ARDENWEALD },
 					groups = {
 						objective(1, {	-- 0/15 Featureless Mask
-							providers = {
-								{ "i", 173800 },	-- Featureless Mask
-								{ "o", 339319 },	-- Enchanted Cage
-							},
+							provider = { "i", 173800 },	-- Featureless Mask
 							coord = { 72.4, 36.4, ARDENWEALD },
 							crs = {
 								160290,	-- Masked Sylvar

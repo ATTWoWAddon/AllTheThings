@@ -226,10 +226,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 42.3, 31.5, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/30 Warped Flesh
-							providers = {
-								{ "i", 187950 },	-- Warped Flesh
-								{ "o", 373497 },	-- Mawsteel Shard
-							},
+							provider = { "i", 187950 },	-- Warped Flesh
 							coord = { 45.8, 23.5, ZERETH_MORTIS },
 							crs = {
 								181111,	-- The Cosmic Hungerer
@@ -349,10 +346,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					qi = 187620,	-- Winding Seed (PQI!)
 					groups = {
 						objective(1, {	-- 0/3 Winding Seed
-							providers = {
-								{ "i", 187619 },	-- Winding Seed
-								{ "o", 369781 },	-- Neglected Conductor
-							},
+							provider = { "i", 187619 },	-- Winding Seed
 							crs = {
 								180819,	-- Forgotten Caretaker
 								180932,	-- Aged Mauler

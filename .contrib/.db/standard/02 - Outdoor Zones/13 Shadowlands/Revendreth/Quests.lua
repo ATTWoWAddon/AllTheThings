@@ -1496,10 +1496,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					coord = { 35.0, 53.9, REVENDRETH },
 					groups = {
 						objective(1, {	-- 0/4 Pungent Swarmer Toxin
-							providers = {
-								{ "i", 178898 },	-- Pungent Swarmer Toxin
-								{ "o", 364348 },	-- Bottle of Settling Ash
-							},
+							provider = { "i", 178898 },	-- Pungent Swarmer Toxin
 							coord = { 37.8, 59.2, REVENDRETH },
 							cr = 160613,	-- Ravenous Swarm
 						}),
@@ -1742,10 +1739,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				crs = { 160716 },	-- Sinstone Rampager
 				groups = {
 					objective(1, {	-- 0/1 Bell of Remembrance
-						providers = {
-							{ "i", 174674 },	-- Bell of Remembrance
-							{ "o", 358040 },	-- Catacombs Cache
-						},
+						provider = { "i", 174674 },	-- Bell of Remembrance
 						coord = { 67.4, 30.3, REVENDRETH },
 						cr = 160716,	-- Sinstone Rampager
 					}),
@@ -1757,11 +1751,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				coord = { 48.5, 68.4, REVENDRETH },
 				groups = {
 					objective(1, {	-- 0/3 Doomfang Skull
-						providers = {
-							{ "i", 179316 },	-- Doomfang Skull
-							{ "o", 364337 },	-- Hopebreaker Snare
-						},
-						coord = { 50.4, 64.5, REVENDRETH },
+						provider = { "i", 179316 },	-- Doomfang Skull
 					}),
 					objective(2, {	-- 0/3 Pristine Deathwalker Paw
 						provider = { "i", 178996 },	-- Pristine Deathwalker Paw

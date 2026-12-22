@@ -892,10 +892,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = {41.3, 53.1, HALLOWFALL },
 				groups = {
 					objective(1, {	-- 0/8 Shacklefang Leafnose Meat
-						providers = {
-							{ "i", 222920 },	-- Shacklefang Leafnose Meat
-							{ "o", 441864 },	-- Portal to Somewhere
-						},
+						provider = { "i", 222920 },	-- Shacklefang Leafnose Meat
 						coord = { 63.5, 43.9, HALLOWFALL },
 						cr = 223167,	-- Shacklefang Leafnose
 					}),
@@ -1290,10 +1287,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				coord = { 54.5, 25.3, HALLOWFALL },
 				groups = {
 					objective(1, {	-- 0/12 Sunless Shard
-						providers = {
-							{ "i", 217709 },	-- Sunless Shard
-							{ "o", 418863 },	-- Training Cage
-						},
+						provider = { "i", 217709 },	-- Sunless Shard
 						coord = { 53.2, 29.3, HALLOWFALL },
 						crs = {
 							219601,	-- Sunless Beckoner

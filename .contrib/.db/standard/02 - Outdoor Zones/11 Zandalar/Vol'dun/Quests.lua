@@ -1114,10 +1114,7 @@ maproot(ZANDALAR, VOLDUN, {
 						provider = { "i", 151273 },	-- Knickknacks
 					}),
 					objective(2, {	-- 0/6 Roaring Idol
-						providers = {
-							{ "i", 151278 },	-- Roaring Idol
-							{ "o", 271839 },	-- Sethrak Cage
-						},
+						provider = { "i", 151278 },	-- Roaring Idol
 						coord = { 54.8, 40.3, VOLDUN },
 						crs = {
 							122745,	-- Faithless Sandscout
@@ -2696,10 +2693,7 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(2, {	-- 0/10 Thistlevine Seeds
-						providers = {
-							{ "i", 152644 },	-- Thistlevine Seeds
-							{ "o", 290129 },	-- War Supply Crate
-						},
+						provider = { "i", 152644 },	-- Thistlevine Seeds
 						coord = { 53.2, 84.2, VOLDUN },
 						crs = {
 							126817,	-- Carnivorous Thistlevine

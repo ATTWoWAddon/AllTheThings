@@ -1600,7 +1600,6 @@ maproot(PANDARIA, {
 				q(30499, {	-- Get Back Here! (H)
 					sourceQuest = 30000,	-- The Jade Serpent
 					qg = 57242,	-- Elder Sage Wind-Yi
-					qg = 57242,	-- Elder Sage Wind-Yi
 					qi = 86067,	-- Horde Missive
 					coord = { 55.8, 57.0, THE_JADE_FOREST },
 					races = HORDE_ONLY,

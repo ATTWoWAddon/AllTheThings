@@ -38,10 +38,7 @@ maproot(NAZJATAR, {
 				petbattle(q(56386)),	-- Elderspawn of Nalaada
 				q(57340, {	-- Fathom Ray Feast
 					objective(1, {	-- 0/8 Fathom Ray Meat
-						providers = {
-							{ "i", 171254 },	-- Fathom Ray Meat
-							{ "o", 327408 },	-- Memory Pylon
-						},
+						provider = { "i", 171254 },	-- Fathom Ray Meat
 						coord = { 67.4, 47.3, NAZJATAR },
 						crs = {
 							145967,	-- Fathom Ray

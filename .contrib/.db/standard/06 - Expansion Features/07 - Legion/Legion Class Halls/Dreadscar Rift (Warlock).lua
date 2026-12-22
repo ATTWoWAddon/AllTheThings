@@ -471,10 +471,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 60.8, 30.6, AZSUNA },
 							groups = {
 								objective(1, {	-- 0/1 Bloodstone
-									providers = {
-										{ "i", 127710 },	-- Bloodstone
-										{ "o", 239775 },	-- Coral Trident Rack
-									},
+									provider = { "i", 127710 },	-- Bloodstone
 									coord = { 62.7, 43.6, AZSUNA },
 									cr = 104878,	-- Narashi Spitescale
 								}),

@@ -633,10 +633,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									cr = 107525,	-- Spitespeaker Lir'kess
 								}),
 								objective(2, {	-- 0/5 Nar'thalas Scroll
-									providers = {
-										{ "i", 139185 },	-- Nar'thalas Scroll
-										{ "o", 239775 },	-- Coral Trident Rack
-									},
+									provider = { "i", 139185 },	-- Nar'thalas Scroll
 									coord = { 62.7, 43.6, AZSUNA },
 									crs = {
 										89024,	-- Hatecoil Fathom-Stalker

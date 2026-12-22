@@ -1019,8 +1019,10 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, n(206245, {	-- Unleashed Nature Spirit
-				provider = { "n", 206248 },	-- Wooden Effigy
-				provider = { "i", 206466 },	-- Prairie Crown
+				providers = {
+					{ "n", 206248 },	-- Wooden Effigy
+					{ "i", 206466 },	-- Prairie Crown
+				},
 				coord = { 37.8, 49.6, MULGORE },
 				cost = { { "i", 206469, 3 } },	-- Prairie Flower
 				groups = {

@@ -221,10 +221,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 55.9, 51.9, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/8 Howling Heart
-							providers = {
-								{ "i", 198691 },	-- Howling Heart
-								{ "o", 385033 },	-- Unstable Storm Totem
-							},
+							provider = { "i", 198691 },	-- Howling Heart
 							coord = { 80.1, 62.7, OHNAHRAN_PLAINS },
 							crs = {
 								187843,	-- Stormbound Colossus

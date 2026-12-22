@@ -2285,7 +2285,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					},
 					races = HORDE_ONLY,
 					isYearly = true,
-					groups = BREWFEST_TOKEN,
 					groups = appendGroups(BREWFEST_TOKEN, {
 						objective(1, {	-- 0/3 Kegs Delivered
 							provider = { "i", 33797 },	-- Portable Brewfest Keg

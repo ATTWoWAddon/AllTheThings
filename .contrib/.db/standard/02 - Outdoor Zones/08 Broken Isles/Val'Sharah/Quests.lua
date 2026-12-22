@@ -142,10 +142,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 					cr = 91318,	-- Chieftain Graw
 					groups = {
 						objective(1, {	-- 0/1 Chieftain's Beads
-							providers = {
-								{ "i", 128340 },	-- Chieftain's Beads
-								{ "o", 242275 },	-- Nightmare Totem
-							},
+							provider = { "i", 128340 },	-- Chieftain's Beads
 							coord = { 48.7, 88.4, VALSHARAH },
 							cr = 91318,	-- Chieftain Graw
 						}),

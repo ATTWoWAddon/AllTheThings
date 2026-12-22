@@ -205,7 +205,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					sourceQuests = { 64958 },	-- The Forces Gather
 					provider = { "n", 181183 },	-- Highlord Bolvar Fordragon
 					coord = { 35.0, 64.7, ZERETH_MORTIS },
-					groups = bubbleDown({b=1},{	-- Quest reward versions are BoP
+					groups = appendGroups(bubbleDown({b=1},{	-- Quest reward versions are BoP
 						i(190968),	-- Genesis Fields Report (QI!)
 						i(190969),	-- Provis Flora Report (QI!)
 						i(190971),	-- Terrace of Formation Report (QI!)
@@ -213,8 +213,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						i(188011),	-- Choral Sash
 						i(188033),	-- Harmonium Girdle
 						i(188017),	-- Staccato Belt
-					}),
-					groups = {
+					}), {
 						objective(1, {	-- 0/1 Genesis Fields Report
 							provider = { "i", 190968 },	-- Genesis Fields Report
 						}),
@@ -224,7 +223,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						objective(3, {	-- 0/1 Terrace of Formation Report
 							provider = { "i", 190971 },	-- Terrace of Formation Report
 						}),
-					},
+					}),
 				}),
 				q(65771, {	-- Favor of the First Ones
 					sourceQuests = { 64958 },	-- The Forces Gather
@@ -246,10 +245,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					coord = { 34.8, 64.2, ZERETH_MORTIS },
 					groups = {
 						objective(1, {	-- 0/15 Latent Protein
-							providers = {
-								{ "i", 190975 },	-- Latent Protein
-								{ "o", 375998 },	-- Enlightened Incense Burner
-							},
+							provider = { "i", 190975 },	-- Latent Protein
 							coord = { 35.6, 52.8, ZERETH_MORTIS },
 							crs = {
 								178098,	-- Cervid Grazer
@@ -1104,13 +1100,12 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					sourceQuests = { 64936 },	-- Searching High and Low
 					provider = { "n", 184949 },	-- Pocopoc
 					coord = { 48.0, 34.0, ZERETH_MORTIS },
-					groups = bubbleDown({b=1},{	-- Quest reward versions are BoP
+					groups = appendGroups(bubbleDown({b=1},{	-- Quest reward versions are BoP
 						i(188022),	-- Anthemic Coif
 						i(188009),	-- Choral Slippers
 						i(188029),	-- Harmonium Percussive Stompers
 						i(188013),	-- Staccato Boots
-					}),
-					groups = {
+					}), {
 						objective(2, {	-- 0/100% Vessel defended
 							providers = {
 								{ "n", 183629 },	-- Bloated Mite
@@ -1124,7 +1119,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 								{ 48.4, 33.0, ZERETH_MORTIS },
 							},
 						}),
-					},
+					}),
 				}),
 				q(65237, {	-- Oracle, Heal Thyself
 					sourceQuests = { 64937 },	-- You Light Up My Life
@@ -1215,13 +1210,12 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					},
 					provider = { "n", 180903 },	-- Firim
 					coord = { 55.9, 29.9, ZERETH_MORTIS },
-					groups = bubbleDown({b=1},{	-- Quest reward versions are BoP
+					groups = appendGroups(bubbleDown({b=1},{	-- Quest reward versions are BoP
 						i(188021),	-- Anthemic Gauntlets
 						i(188008),	-- Choral Handwraps
 						i(188030),	-- Harmonium Gauntlets
 						i(188014),	-- Staccato Grips
-					}),
-					groups = {
+					}), {
 						objective(4, {	-- 0/67 striker
 							provider = { "n", 181663 },	-- Mawsworn Striker
 							coord = { 57.0, 29.8, ZERETH_MORTIS },
@@ -1242,7 +1236,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 							provider = { "n", 181665 },	-- Fettered Gunner
 							coord = { 57.2, 27.2, ZERETH_MORTIS },
 						}),
-					},
+					}),
 				}),
 				q(64727, {	-- The Infinite Circle
 					sourceQuests = { 64722 },	-- Knocking On Death's Door

@@ -144,7 +144,6 @@ maproot(KALIMDOR, DUROTAR, {
 						sourceQuest = 1517,	-- Call of Earth (2/3)
 						altQuests = { 1521 },	-- Call to Earth (3/3 Mulgore)
 						qg = 5891,	-- Minor Manifestation of Earth
-						qg = 5891,	-- Minor Manifestation of Earth
 						qi = 6656,	-- Rough Quartz
 						coord = { 44.0, 76.0, DUROTAR },
 						races = HORDE_ONLY,
@@ -431,7 +430,6 @@ maproot(KALIMDOR, DUROTAR, {
 					})),
 					q(3090, {	-- Tainted Parchment
 						sourceQuest = 788,	-- Cutting Teeth
-						qg = 3143,	-- Gornek
 						qg = 3143,	-- Gornek
 						qi = 9579,	-- Tainted Parchment
 						coords = {

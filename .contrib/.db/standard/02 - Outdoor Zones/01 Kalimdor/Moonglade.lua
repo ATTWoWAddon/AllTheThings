@@ -440,7 +440,6 @@ maproot(KALIMDOR, MOONGLADE, {
 					ZANGARMARSH,
 				},
 				timeline = { ADDED_2_1_0, REMOVED_4_0_1 },
-				maps = { ZANGARMARSH },
 				classes = { DRUID },
 				lvl = 70,
 			})),

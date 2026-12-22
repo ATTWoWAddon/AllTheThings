@@ -429,7 +429,6 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								13610,	-- Thorim's Sigil
 							},
 							qg = 33957,	-- Prospector Loren
-							qg = 33957,	-- Prospector Loren
 							qi = 45791,	-- Sigils of the Watchers
 							groups = {
 								i(45796, {	-- Celestial Planetarium Key
@@ -1930,7 +1929,6 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							13611,	-- Mimiron's Sigil
 							13610,	-- Thorim's Sigil
 						},
-						qg = 33957,	-- Prospector Loren
 						qg = 33957,	-- Prospector Loren
 						qi = 45791,	-- Sigils of the Watchers
 						timeline = { REMOVED_7_3_5 },

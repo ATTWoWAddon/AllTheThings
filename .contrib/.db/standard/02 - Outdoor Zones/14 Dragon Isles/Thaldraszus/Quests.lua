@@ -715,10 +715,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					sourceQuests = { 71179 },	-- Look to the Overlook
 					provider = { "n", 189174 },	-- Commander Thadezus
 					coord = { 52.7, 67.3, THALDRASZUS },
-					groups ={
-						i(197097),	-- Highland Drake: Spined Back (MM!)
-						i(192795),	-- Rejuvenating Draught
-					},
 					groups = {
 						objective(1, {	-- 0/100% Quell the Primalist threat
 							providers = {
@@ -732,6 +728,8 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 								{ "n", 190210 },	-- Magmasworn Earthshaper
 							},
 						}),
+						i(197097),	-- Highland Drake: Spined Back (MM!)
+						i(192795),	-- Rejuvenating Draught
 					},
 				}),
 				q(66471, {	-- Prime Planning
@@ -1251,10 +1249,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					coord = { 37.9, 75.4, THALDRASZUS },
 					groups = {
 						objective(1, {	-- 0/5 Watery Essence
-							providers = {
-								{ "i", 191473 },	-- Watery Essence
-								{ "o", 376337 },	-- Pile of Windswept Time Sand
-							},
+							provider = { "i", 191473 },	-- Watery Essence
 							coord = { 35.5, 72.8, THALDRASZUS },
 							crs = {
 								187318,	-- Churning Splash

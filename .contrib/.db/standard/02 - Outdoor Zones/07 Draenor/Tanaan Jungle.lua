@@ -298,12 +298,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/15 Iron Horde Naval Manifest
-						providers = {
-							{ "i", 128429 },	-- Iron Horde Naval Manifest
-							{ "o", 239839 },	-- Box of Iron Horde Equipment
-							{ "o", 239979 },	-- Bottle of Machinery Grease
-							{ "o", 243205 },	-- Inferno Shot
-						},
+						provider = { "i", 128429 },	-- Iron Horde Naval Manifest
 						coords = {
 							{ 39.6, 33.4, TANAAN_JUNGLE },
 							{ 37.0, 37.8, TANAAN_JUNGLE },
@@ -330,12 +325,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/15 Iron Horde Naval Manifest
-						providers = {
-							{ "i", 128429 },	-- Iron Horde Naval Manifest
-							{ "o", 239839 },	-- Box of Iron Horde Equipment
-							{ "o", 239979 },	-- Bottle of Machinery Grease
-							{ "o", 243205 },	-- Inferno Shot
-						},
+						provider = { "i", 128429 },	-- Iron Horde Naval Manifest
 						coords = {
 							{ 39.6, 33.4, TANAAN_JUNGLE },
 							{ 37.0, 37.8, TANAAN_JUNGLE },
@@ -395,10 +385,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/25 Bleeding Hollow Ritual Blade
-						providers = {
-							{ "i", 128428 },	-- Bleeding Hollow Ritual Blade
-							{ "o", 241659 },	-- Grappling Hook and Rope
-						},
+						provider = { "i", 128428 },	-- Bleeding Hollow Ritual Blade
 						coord = { 20.7, 53.3, TANAAN_JUNGLE },
 						crs = {
 							89699,	-- Bleeding Hollow Hunter
@@ -420,10 +407,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- 0/25 Bleeding Hollow Ritual Blade
-						providers = {
-							{ "i", 128428 },	-- Bleeding Hollow Ritual Blade
-							{ "o", 241659 },	-- Grappling Hook and Rope
-						},
+						provider = { "i", 128428 },	-- Bleeding Hollow Ritual Blade
 						coord = { 20.7, 53.3, TANAAN_JUNGLE },
 						crs = {
 							89699,	-- Bleeding Hollow Hunter

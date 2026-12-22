@@ -787,7 +787,6 @@ maproot(KALIMDOR, TELDRASSIL, {
 			q(941, {	-- Planting the Heart
 				sourceQuest = 927,	-- The Moss-twined Heart
 				qg = 2080,	-- Denalan
-				qg = 2080,	-- Denalan
 				qi = 5217,	-- Tainted Heart
 				coords = {
 					{ 60.8, 68.4, TELDRASSIL },
@@ -1381,8 +1380,10 @@ maproot(KALIMDOR, TELDRASSIL, {
 				groups = { i(18610) },	-- Keen Machete
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(206245, {	-- Unleashed Nature Spirit
-				provider = { "n", 206248 },	-- Wooden Effigy
-				provider = { "i", 208760 },	-- Glade Crown
+				providers = {
+					{ "n", 206248 },	-- Wooden Effigy
+					{ "i", 208760 },	-- Glade Crown
+				},
 				coord = { 66.8, 58.0, TELDRASSIL },
 				cost = { { "i", 208609, 3 } },	-- Glade Flower
 				groups = {

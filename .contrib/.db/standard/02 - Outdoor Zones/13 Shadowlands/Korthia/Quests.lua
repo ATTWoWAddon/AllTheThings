@@ -230,12 +230,6 @@ maproot(SHADOWLANDS, KORTHIA, {
 					sourceQuests = { 64007 },	-- Charge of the Covenants
 					provider = { "n", 177228 },	-- Highlord Bolvar Fordragon
 					coord = { 62.8, 24.9, KORTHIA },
-					groups =  {
-						i(187438),	-- Anima Survey Notes (QI!)
-						i(187436),	-- Fauna of Korthia Report (QI!)
-						i(187437),	-- Keeper's Respite Defense Report (QI!)
-						i(187439),	-- Mawsworn Movement Report (QI!)
-					},
 					groups = {
 						objective(1, {	-- 0/1 Keeper's Respite Defense Report
 							provider = { "i", 187437 },	-- Keeper's Respite Defense Report
@@ -254,6 +248,10 @@ maproot(SHADOWLANDS, KORTHIA, {
 								177293,	-- Mawsworn Torturer
 							},
 						}),
+						i(187438),	-- Anima Survey Notes (QI!)
+						i(187436),	-- Fauna of Korthia Report (QI!)
+						i(187437),	-- Keeper's Respite Defense Report (QI!)
+						i(187439),	-- Mawsworn Movement Report (QI!)
 					},
 				}),
 				q(64556, {	-- In Need of Assistance
@@ -1033,10 +1031,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 							coord = { 72.4, 30.6, MALDRAXXUS },
 						}),
 						objective(2, {	-- 0/10 Token of Baron Kel'Thuzad's Favor
-							providers = {
-								{ "i", 185773 },	-- Token of Baron Kel'Thuzad's Favor
-								{ "o", 355040 },	-- Rune of Rituals
-							},
+							provider = { "i", 185773 },	-- Token of Baron Kel'Thuzad's Favor
 							coord = { 63.8, 33.2, MALDRAXXUS },
 							crs = {
 								172557,	-- Lichsworn Guardian
@@ -1392,11 +1387,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 					coord = { 24.2, 30.0, BASTION },
 					groups = {
 						objective(1, {	-- 0/5 Tainted Centurion Core
-							providers = {
-								{ "i", 185853 },	-- Tainted Centurion Core
-								{ "o", 334206 },	-- Kyrian Weapon Rack
-								{ "o", 368252 },	-- Anima Channeler
-							},
+							provider = { "i", 185853 },	-- Tainted Centurion Core
 							coords = {
 								{ 27.4, 22.3, BASTION },
 								{ 22.8, 25.0, BASTION },
@@ -1679,15 +1670,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				crs = { 177204 },	-- Mawsworn Interrogator
 				groups = {
 					objective(2, {	-- 0/1 Korthian Scrollcase
-						providers = {
-							{ "i", 185827 },	-- Korthian Scrollcase
-							{ "o", 368989 },	-- Anima Vessel
-							{ "o", 369289 },	-- Spectral Key
-						},
-						coords = {
-							{ 45.7, 54.9, KORTHIA },
-							{ 62.8, 51.5, KORTHIA },
-						},
+						provider = { "i", 185827 },	-- Korthian Scrollcase
 					}),
 					objective(3, {	-- 0/1 Weight of Judgment
 						provider = { "i", 185830 },	-- Weight of Judgment
@@ -2643,10 +2626,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 61.7, 23.9, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/12 Devoured Anima
-						providers = {
-							{ "i", 186166 },	-- Devoured Anima
-							{ "o", 368930 },	-- Abandoned Razorwing Egg
-						},
+						provider = { "i", 186166 },	-- Devoured Anima
 						coord = { 35.8, 58.4, KORTHIA },
 						crs = {
 							177198,	-- Ravenous Scavenger
@@ -2739,10 +2719,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 						cr = 177299,	-- Shardhide Growler
 					}),
 					objective(2, {	-- 0/6 Gromit Foot
-						providers = {
-							{ "i", 186456 },	-- Gromit Foot
-							{ "o", 369289 },	-- Spectral Key
-						},
+						provider = { "i", 186456 },	-- Gromit Foot
 						coord = { 62.8, 51.5, KORTHIA },
 						crs = {
 							177185,	-- Crested Gromit
@@ -2775,11 +2752,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 61.5, 23.5, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/8 Mawsworn Grimoire
-						providers = {
-							{ "i", 185753 },	-- Mawsworn Grimoire
-							{ "o", 367989 },	-- Mawsworn Cage
-							{ "o", 369289 },	-- Spectral Key
-						},
+						provider = { "i", 185753 },	-- Mawsworn Grimoire
 						coords = {
 							{ 56.9, 35.1, KORTHIA },
 							{ 62.8, 51.5, KORTHIA },
@@ -3130,17 +3103,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 61.2, 21.2, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/12 Mawsworn Emblem
-						providers = {
-							{ "i", 185751 },	-- Mawsworn Emblem
-							{ "o", 367989 },	-- Mawsworn Cage
-							{ "o", 368989 },	-- Anima Vessel
-							{ "o", 369289 },	-- Spectral Key
-						},
-						coords = {
-							{ 56.9, 35.1, KORTHIA },
-							{ 45.7, 54.9, KORTHIA },
-							{ 62.8, 51.5, KORTHIA },
-						},
+						provider = { "i", 185751 },	-- Mawsworn Emblem
 					}),
 				},
 			}),
@@ -3169,15 +3132,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				coord = { 63.3, 25.2, KORTHIA },
 				groups = {
 					objective(1, {	-- 0/12 Scrap Metal
-						providers = {
-							{ "i", 186458 },	-- Scrap Metal
-							{ "o", 368989 },	-- Anima Vessel
-							{ "o", 369289 },	-- Spectral Key
-						},
-						coords = {
-							{ 45.7, 54.9, KORTHIA },
-							{ 62.8, 51.5, KORTHIA },
-						},
+						provider = { "i", 186458 },	-- Scrap Metal
 					}),
 				},
 			}),

@@ -1516,10 +1516,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 49.0, 64.2, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/6 Flask of Dwarven Antifreeze
-							providers = {
-								{ "i", 191042 },	-- Flask of Dwarven Antifreeze
-								{ "o", 378055 },	-- Coldsnap Sagittate Bush
-							},
+							provider = { "i", 191042 },	-- Flask of Dwarven Antifreeze
 							coord = { 50.9, 62.3, THE_AZURE_SPAN },
 							crs = {
 								185814,	-- Shiverweb Crusher
@@ -1784,13 +1781,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 					coord = { 67.3, 44.3, THE_AZURE_SPAN },
 					groups = {
 						objective(1, {	-- 0/40 Whispering Fragments
-							providers = {
-								{ "i", 200110 },	-- Whispering Fragments
-								{ "o", 381570 },	-- Crumbling Tablet
-								{ "o", 381571 },	-- Scratched Tablet
-								{ "o", 381572 },	-- Sundered Flame Journal
-								{ "o", 381573 },	-- Discarded Journal
-							},
+							provider = { "i", 200110 },	-- Whispering Fragments
 							coords = {
 								{ 70.2, 43.3, THE_AZURE_SPAN },
 								{ 70.2, 46.2, THE_AZURE_SPAN },

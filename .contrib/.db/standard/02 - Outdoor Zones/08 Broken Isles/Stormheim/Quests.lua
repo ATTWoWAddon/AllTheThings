@@ -231,10 +231,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			groups = {
 				objective(1, {	-- 0/1 Gutspill's Head
-					providers = {
-						{ "i", 128508 },	-- Gutspill's Head
-						{ "o", 243840 },	-- Mightstone Banner
-					},
+					provider = { "i", 128508 },	-- Gutspill's Head
 					coord = { 44.7, 41.0, STORMHEIM },
 					cr = 90747,	-- Slash Gutspill
 				}),
@@ -242,7 +239,6 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 					providers = {
 						{ "i", 128509 },	-- Rumblehoof's Head
 						{ "o", 243840 },	-- Mightstone Banner
-						{ "o", 243841 },	-- Bloodtotem Standard
 					},
 					coords = {
 						{ 44.7, 41.0, STORMHEIM },
@@ -382,12 +378,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			qi = 128511,	-- Challenger's Tribute (PQI!)
 			groups = {
 				objective(1, {	-- 0/1 Challenger's Tribute
-					providers = {
-						{ "i", 128512 },	-- Challenger's Tribute
-						{ "o", 243841 },	-- Bloodtotem Standard
-						{ "o", 243840 },	-- Mightstone Banner
-						{ "o", 243842 },	-- Tideskorn Banner
-					},
+					provider = { "i", 128512 },	-- Challenger's Tribute
 					coords = {
 						{ 42.7, 45.7, STORMHEIM },
 						{ 44.7, 41.0, STORMHEIM },
@@ -481,12 +472,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			groups = {
 				objective(1, {	-- 0/50 Storm Drake Scale
-					providers = {
-						{ "i", 122609 },	-- Storm Drake Scale
-						{ "o", 206306 },	-- Whelp Cage
-						{ "o", 245667 },	-- Whelp Cage
-						{ "o", 251257 },	-- Tideskorn Harpoon Launcher
-					},
+					provider = { "i", 122609 },	-- Storm Drake Scale
 					coords = {
 						{ 45.2, 71.2, STORMHEIM },
 						{ 43.2, 69.0, STORMHEIM },
@@ -519,12 +505,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 			groups = {
 				objective(1, {	-- 0/50 Storm Drake Scale
-					providers = {
-						{ "i", 122609 },	-- Storm Drake Scale
-						{ "o", 206306 },	-- Whelp Cage
-						{ "o", 245667 },	-- Whelp Cage
-						{ "o", 251257 },	-- Tideskorn Harpoon Launcher
-					},
+					provider = { "i", 122609 },	-- Storm Drake Scale
 					coords = {
 						{ 45.2, 71.2, STORMHEIM },
 						{ 43.2, 69.0, STORMHEIM },

@@ -688,11 +688,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				qi = 174211,	-- Maldraxxian Weapon (PQI!)
 				groups = {
 					objective(1, {	-- 0/1 Suspicious Weapon
-						providers = {
-							{ "i", 174212 },	-- Suspicious Weapon
-							{ "o", 276201 },	-- Scrolls
-							{ "o", 340005 },	-- Suspicious Crate
-						},
+						provider = { "i", 174212 },	-- Suspicious Weapon
 						coords = {
 							{ 49.1, 54.7, REVENDRETH },
 							{ 52.2, 46.6, REVENDRETH },

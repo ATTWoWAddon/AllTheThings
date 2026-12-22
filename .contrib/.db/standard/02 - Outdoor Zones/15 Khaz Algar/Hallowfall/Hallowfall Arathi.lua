@@ -91,10 +91,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 								coord = { 67.0, 20.9, HALLOWFALL },
 							}),
 							objective(3, {	-- 0/1 Idona Seerstone's Tinderbox
-								providers = {
-									{ "i", 219453 },	-- Idona Seerstone's Tinderbox
-									{ "o", 414370 },	-- Shadow-Soured Squash
-								},
+								provider = { "i", 219453 },	-- Idona Seerstone's Tinderbox
 								coord = { 64.0, 33.6, HALLOWFALL },
 								cr = 206194,	-- Invasive Lashroom
 							}),

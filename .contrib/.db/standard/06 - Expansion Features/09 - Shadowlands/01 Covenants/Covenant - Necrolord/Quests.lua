@@ -363,10 +363,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				coord = { 66.3, 26.3, MALDRAXXUS },
 				groups = {
 					objective(1, {	-- 0/6 Overdue Scroll
-						providers = {
-							{ "i", 182609 },	-- Overdue Scroll
-							{ "o", 355040 },	-- Rune of Rituals
-						},
+						provider = { "i", 182609 },	-- Overdue Scroll
 						coord = { 63.8, 33.2, MALDRAXXUS },
 						cr = 173503,	-- Studious Acolyte
 					}),
@@ -1017,9 +1014,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 57530 },	-- Gharmal's Tower
 				provider = { "n", 173194 },	-- Alexandros Mograine
 				coord = { 27.3, 23.8, MALDRAXXUS },
-				groups= {
-					i(182658),	-- Mantle of Eternal Victory (QI!)
-				},
 				groups = {
 					objective(1, {	-- 0/1 Mantle of Eternal Victory
 						providers = {
@@ -1029,6 +1023,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						coord = { 27.4, 23.8, MALDRAXXUS },
 						cr = 167437,	-- Margrave Gharmal
 					}),
+					i(182658),	-- Mantle of Eternal Victory (QI!)
 				},
 			}),
 			q(59265, {	-- Prying Eyes
@@ -1177,12 +1172,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				sourceQuests = { 59020 },	-- The Third Fall of Kel'Thuzad
 				provider = { "n", 161907 },	-- Baroness Draka
 				coord = { 49.6, 50.6, SEAT_OF_THE_PRIMUS },
-				groups = LFR_WEAPON_GROUP,
-				groups = {
+				groups = appendGroups(LFR_WEAPON_GROUP, {
 					objective(1, {	-- 0/1 Staff returned to Primus statue
 						provider = { "n", 173624 },	-- Staff of the Primus
 					}),
-				},
+				}),
 			}),
 			q(59678, {	-- Sustain, In Vain
 				sourceQuests = { 59653 },	-- Don't Cross Courage

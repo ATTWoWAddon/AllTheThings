@@ -535,10 +535,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							},
 						}),
 						objective(2, {	-- 0/1 Sargerei Robe
-							providers = {
-								{ "i", 112891 },	-- Sargerei Robe
-								{ "o", 234457 },	-- Fruit Basket
-							},
+							provider = { "i", 112891 },	-- Sargerei Robe
 							coord = { 51.1, 77.4, DRAENOR_SHADOWMOON_VALLEY },
 							cr = 84908,	-- Nightshade Consort
 						}),
@@ -912,10 +909,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Bleeding Hollow Hunting Map
-							providers = {
-								{ "i", 127006 },	-- Bleeding Hollow Hunting Map
-								{ "o", 241659 },	-- Grappling Hook and Rope
-							},
+							provider = { "i", 127006 },	-- Bleeding Hollow Hunting Map
 							coord = { 20.7, 53.3, TANAAN_JUNGLE },
 							crs = {
 								89699,	-- Bleeding Hollow Hunter
@@ -936,10 +930,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/8 Bleeding Hollow Hunting Map
-							providers = {
-								{ "i", 127006 },	-- Bleeding Hollow Hunting Map
-								{ "o", 241659 },	-- Grappling Hook and Rope
-							},
+							provider = { "i", 127006 },	-- Bleeding Hollow Hunting Map
 							coord = { 20.7, 53.3, TANAAN_JUNGLE },
 							crs = {
 								89699,	-- Bleeding Hollow Hunter
@@ -3077,13 +3068,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				requireSkill = ENGINEERING,
 				races = HORDE_ONLY,
 				groups = appendGroups(DRAENOR_ENGINEERING, {
-					i(109258),	-- Engineering Works, lvl 1
-				}),
-				groups = {
 					objective(1, {	-- 0/5 Clefthoof subdued
 						provider = { "i", 116759 },	-- Blixthraz's Frightening Grudgesolver
 					}),
-				},
+					i(109258),	-- Engineering Works, lvl 1
+				}),
 			}),
 			q(36592, {	-- Bigger is Better
 				sourceQuests = {

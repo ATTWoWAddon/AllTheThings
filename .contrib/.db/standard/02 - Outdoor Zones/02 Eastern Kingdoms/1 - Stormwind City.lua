@@ -911,12 +911,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(2, {	-- 0/3 Timeless Nightstone
 						provider = { "i", 52098 },	-- Timeless Nightstone
 					}),
-				},
+				}),
 			}),
 			q(27106, {	-- A Villain Unmasked
 				sourceQuest = 27092,	-- Cataclysm in the Catacombs
@@ -1599,12 +1598,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(1, {	-- 0/10 Elemental Goo
 						provider = { "i", 52506 },	-- Elemental Goo
 					}),
-				},
+				}),
 			}),
 			q(5673, {	-- Elune's Grace [Stormwind City]
 				altQuests = {
@@ -2609,12 +2607,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(2, {	-- 0/3 Solid Zephyrite
 						provider = { "i", 52086 },	-- Solid Zephyrite
 					}),
-				},
+				}),
 			}),
 			q(25155, {	-- Ogrezonians in the Mood
 				qg = 50480,	-- Isabel Jones
@@ -2623,12 +2620,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(2, {	-- 0/3 Jagged Jasper
 						provider = { "i", 52121 },	-- Jagged Jasper
 					}),
-				},
+				}),
 			}),
 			q(6187, {	-- Order Must Be Restored
 				sourceQuest = 6186,	-- The Blightcaller Cometh

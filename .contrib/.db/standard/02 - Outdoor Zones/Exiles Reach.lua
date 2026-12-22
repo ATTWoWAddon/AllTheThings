@@ -1325,10 +1325,7 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Ward Stone
-						providers = {
-							{ "i", 168599 },	-- Ward Stone
-							{ "o", 326651 },	-- Catapult
-						},
+						provider = { "i", 168599 },	-- Ward Stone
 						coord = { 46.9, 36.2, EXILES_REACH },
 						crs = {
 							153581,	-- Grunk
@@ -1373,10 +1370,7 @@ maproot(EXILES_REACH, bubbleDownSelf({
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Ward Stone
-						providers = {
-							{ "i", 168599 },	-- Ward Stone
-							{ "o", 326651 },	-- Catapult
-						},
+						provider = { "i", 168599 },	-- Ward Stone
 						coord = { 46.9, 36.2, EXILES_REACH },
 						crs = {
 							153581,	-- Grunk

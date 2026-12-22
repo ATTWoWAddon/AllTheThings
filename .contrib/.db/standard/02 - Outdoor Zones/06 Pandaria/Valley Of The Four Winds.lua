@@ -202,10 +202,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						isDaily = true,
 						groups = {
 							objective(1, {	-- 0/4 Cindergut Pepper
-								providers = {
-									{ "i", 79864 },	-- Cindergut Pepper
-									{ "o", 210955 },	-- Kunzen Ritual Candle
-								},
+								provider = { "i", 79864 },	-- Cindergut Pepper
 								coord = { 31.6, 39.4, VALLEY_OF_THE_FOUR_WINDS },
 								crs = {
 									59119,	-- Kunzen Ravager

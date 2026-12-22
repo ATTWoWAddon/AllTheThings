@@ -1154,10 +1154,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 							coord = { 58.0, 66.4, MAP.MIDNIGHT.THE_COILED_ISLE },
 						}),
 						objective(2, {	-- 0/50 Sea Creature Meat
-							providers = {
-								{ "i", 264704 },	-- Sea Creature Meat
-								{ "o", 618319 },	-- Yl'mul's Ribcage
-							},
+							provider = { "i", 264704 },	-- Sea Creature Meat
 							coord = { 57.0, 65.7, MAP.MIDNIGHT.THE_COILED_ISLE },
 							crs = {
 								257288,	-- Aspfrill Grouper

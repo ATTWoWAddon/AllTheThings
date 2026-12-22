@@ -1660,11 +1660,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					coord = { 44.1, 67.0, MAP.MIDNIGHT.EVERSONG_WOODS },
 					groups = {
 						objective(1, {	-- 0/6 Twilight's Blade Missive
-							providers = {
-								{ "i", 244844 },	-- Twilight's Blade Missive
-								{ "o", 554493 },	-- Dropped Weapon
-								{ "o", 554498 },	-- Dropped Shield
-							},
+							provider = { "i", 244844 },	-- Twilight's Blade Missive
 							coords = {
 								{ 43.2, 69.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 								{ 44.0, 69.4, MAP.MIDNIGHT.EVERSONG_WOODS },

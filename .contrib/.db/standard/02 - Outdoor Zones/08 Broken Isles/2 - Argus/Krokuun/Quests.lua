@@ -63,10 +63,7 @@ maproot(BROKEN_ISLES, ARGUS, KROKUUN, {
 			coord = { 60.7, 47.2, KROKUUN },
 			groups = {
 				objective(1, {	-- 0/1 Immaculate Felcore
-					providers = {
-						{ "i", 151851 },	-- Immaculate Felcore
-						{ "o", 244601 },	-- Spire Stabilizer
-					},
+					provider = { "i", 151851 },	-- Immaculate Felcore
 					coord = { 55.5, 35.3, KROKUUN },
 					crs = {
 						125103,	-- Igneous Crusher

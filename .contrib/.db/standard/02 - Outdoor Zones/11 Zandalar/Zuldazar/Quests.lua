@@ -1212,10 +1212,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/12 Traitorous Zandalari Head
-						providers = {
-							{ "i", 151384 },	-- Traitorous Zandalari Head
-							{ "o", 272388 },	-- Training Gate
-						},
+						provider = { "i", 151384 },	-- Traitorous Zandalari Head
 						coord = { 71.8, 24.7, ZULDAZAR },
 						crs = {
 							124066,	-- Atal'zul Zealot
@@ -2027,11 +2024,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				coord = { 73.7, 61.0, ZULDAZAR },
 				groups = {
 					objective(1, {	-- 0/5 Tortollan Scroll
-						providers = {
-							{ "i", 153022 },	-- Tortollan Scroll
-							{ "o", 271667 },	-- Naga Cage
-							{ "o", 278189 },	-- Nazeshi Cage
-						},
+						provider = { "i", 153022 },	-- Tortollan Scroll
 						coords = {
 							{ 77.1, 66.5, ZULDAZAR },
 							{ 75.1, 66.5, ZULDAZAR },
@@ -2693,10 +2686,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/25 Partially Digested Pod
-						providers = {
-							{ "i", 155917 },	-- Partially Digested Pod
-							{ "o", 290136 },	-- Rivermud
-						},
+						provider = { "i", 155917 },	-- Partially Digested Pod
 						coord = { 62.5, 38.9, ZULDAZAR },
 						crs = {
 							126722,	-- Diemetradon

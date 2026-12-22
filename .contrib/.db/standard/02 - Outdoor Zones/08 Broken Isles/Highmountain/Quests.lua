@@ -156,10 +156,7 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 			coord = { 40.0, 52.2, HIGHMOUNTAIN },
 			groups = {
 				objective(1, {	-- 0/4 Bristlefur Pelt
-					providers = {
-						{ "i", 128286 },	-- Bristlefur Pelt
-						{ "o", 246685 },	-- Grain Sack
-					},
+					provider = { "i", 128286 },	-- Bristlefur Pelt
 					coord = { 36.3, 43.9, HIGHMOUNTAIN },
 					crs = {
 						96146,	-- Bristlefur Bear

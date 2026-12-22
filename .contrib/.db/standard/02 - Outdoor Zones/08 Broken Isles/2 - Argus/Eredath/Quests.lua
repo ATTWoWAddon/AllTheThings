@@ -93,10 +93,7 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			coord = { 46.7, 68.8, EREDATH },
 			groups = {
 				objective(1, {	-- 0/5 Fragmented Prayers
-					providers = {
-						{ "i", 147763 },	-- Fragmented Prayers
-						{ "o", 271100 },	-- Frantic Wall Scrawling
-					},
+					provider = { "i", 147763 },	-- Fragmented Prayers
 					coord = { 48.2, 66.4, EREDATH },
 					crs = {
 						121250,	-- Shadow-Touched Krokul

@@ -1384,7 +1384,6 @@ L.TRACK_ACC_WIDE = "|c" .. _.DefaultColors.Account .. "Rastrear para toda la cue
 L.TRACKING_PROGRESS = "Rastreando progreso"
 L.TRADEABLE = "Comerciable"
 L.TRADESKILLS = "Profesiones"
-L.TRADESKILLS_HARVEST_REAGENTS_DESC = "Pensado para que los colaboradores recopilen información de los componentes de las recetas"
 L.TRADESKILLS_MISSING_RECIPES_TITLE = "Recetas que faltan"
 L.TSM_IMPORT_POPUP = "Copia esto en la ventana emergente de importación de grupos de TSM"
 L.TSM_WARNING_1 = "Ejecutar este comando puede destruir potencialmente su configuración TSM existente al reasignar elementos a la "

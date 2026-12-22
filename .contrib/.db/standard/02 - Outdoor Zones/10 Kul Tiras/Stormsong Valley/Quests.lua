@@ -176,11 +176,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				},
 				groups = {
 					objective(1, {	-- 0/10 Foul-Smelling Sample
-						providers = {
-							{ "i", 157850 },	-- Foul-Smelling Sample
-							{ "o", 281887 },	-- Stinky Potion
-							{ "o", 281888 },	-- Pot of Viscous Goop
-						},
+						provider = { "i", 157850 },	-- Foul-Smelling Sample
 						coords = {
 							{ 47.0, 69.6, STORMSONG_VALLEY },
 							{ 46.7, 69.6, STORMSONG_VALLEY },
@@ -217,7 +213,6 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						providers = {
 							{ "i", 156482 },	-- Zeth'jir Harpoon
 							{ "o", 279302 },	-- Zeth'jir Harpoon
-							{ "o", 281879 },	-- Live Explosive Trap
 						},
 						coords = {
 							{ 31.5, 47.0, STORMSONG_VALLEY },
@@ -368,10 +363,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/8 Spider Silk
-						providers = {
-							{ "i", 159839 },	-- Spider Silk
-							{ "o", 288151 },	-- Sack of Flour
-						},
+						provider = { "i", 159839 },	-- Spider Silk
 						coord = { 29.4, 69.7, STORMSONG_VALLEY },
 						crs = {
 							137000,	-- Cellar Crawler
@@ -387,7 +379,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				},
 				provider = { "n", 137554 },	-- Toki
 				coord = { 34.3, 26.2, STORMSONG_VALLEY },
-				groups = bubbleDown({ races = ALLIANCE_ONLY }, {	-- even the hidden Horde appearances can only be unlocked by completing the quest on an Alliance character
+				groups = appendGroups(bubbleDown({ races = ALLIANCE_ONLY }, {	-- even the hidden Horde appearances can only be unlocked by completing the quest on an Alliance character
 					i(160335),	-- Tidespeaker Soles
 					i(160338),	-- Darkwater Waders
 					i(160341),	-- Stormchaser Footgear
@@ -401,8 +393,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					h(i(161283)),	-- Exiled Veteran's Sabatons
 					h(i(161282)),	-- Resilient Outcast's Footguards
 					h(i(161281)),	-- Scorching Sands Treads
-				}),
-				groups = {
+				}), {
 					objective(1, {	-- 0/1 Ai'twen mounted
 						provider = { "n", 137549 },	-- Ai'twen
 					}),
@@ -414,7 +405,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						},
 						coord = { 36.6, 28.6, STORMSONG_VALLEY },
 					}),
-				},
+				}),
 			}),
 			q(52070, {	-- Bauer Backup
 				sourceQuests = { 51712 },	-- Eye For an Eye
@@ -1557,10 +1548,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Drenched Mainspring
-						providers = {
-							{ "i", 155829 },	-- Drenched Mainspring
-							{ "o", 278762 },	-- Stormsong Proclamation
-						},
+						provider = { "i", 155829 },	-- Drenched Mainspring
 						coord = { 61.7, 64.1, STORMSONG_VALLEY },
 						cr = 130131,	-- Rewired Harvester
 					}),
@@ -1649,7 +1637,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				},
 				provider = { "n", 137453 },	-- Loroja <Watcher of Ai'twen>
 				coord = { 35.7, 31.2, STORMSONG_VALLEY },
-				groups = bubbleDown({ races = ALLIANCE_ONLY }, {	-- Horde characters do not earn appearances from this quest.
+				groups = appendGroups(bubbleDown({ races = ALLIANCE_ONLY }, {	-- Horde characters do not earn appearances from this quest.
 					i(160395),	-- Ai'twen's Light
 					i(160396),	-- Ai'twen's Defender
 					i(160352),	-- Darkwater Grasps
@@ -1659,13 +1647,12 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					--
 					h(i(161284)),	-- Faithless Dinorider's Focus
 					h(i(161286)),	-- Faithless Dinorider's Shield
-				}),
-				groups = {
+				}), {
 					objective(1, {	-- 0/1 Offering Placed
 						provider = { "n", 137717 },	-- Seaweed offering
 						coord = { 35.6, 31.2, STORMSONG_VALLEY },
 					}),
-				},
+				}),
 			}),
 			q(50385, {	-- Indefatigable Purpose
 				sourceQuests = { 53105 },	-- Misplaced Faith
@@ -1995,10 +1982,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Zeth'jir Channeling Rod
-						providers = {
-							{ "i", 158200 },	-- Zeth'jir Channeling Rod
-							{ "o", 281879 },	-- Live Explosive Trap
-						},
+						provider = { "i", 158200 },	-- Zeth'jir Channeling Rod
 						coord = { 30.7, 51.3, STORMSONG_VALLEY },
 						cr = 130824,	-- Zeth'jir Seacaller
 					}),

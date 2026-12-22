@@ -505,11 +505,11 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 50.4, 74.3, AZSHARA },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups ={ i(49211) },	-- Mound o' Meat (QI!)
 				groups = {
 					objective(1, {	-- 0/1 Secret of Azsharite Discovered
 						provider = { "i", 49211 },	-- Mound o' Meat
 					}),
+					i(49211),	-- Mound o' Meat (QI!)
 				},
 			}),
 			q(3504, {	-- Betrayed (1/4)

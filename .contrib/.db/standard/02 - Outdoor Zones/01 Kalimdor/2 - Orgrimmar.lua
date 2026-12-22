@@ -832,12 +832,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(2, {	-- 0/3 Timeless Nightstone
 						provider = { "i", 52098 },	-- Timeless Nightstone
 					}),
-				},
+				}),
 			}),
 			q(50341, {	-- A Recent Discovery
 				sourceQuest = 49977,	-- Summons to Orgrimmar
@@ -1303,12 +1302,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(1, {	-- 0/10 Elemental Goo
 						provider = { "i", 52506 },	-- Elemental Goo
 					}),
-				},
+				}),
 			}),
 			q(26235, {	-- Even Thieves Get Hungry
 				qg = 42506,	-- Marogg
@@ -1715,12 +1713,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(2, {	-- 0/3 Solid Zephyrite
 						provider = { "i", 52086 },	-- Solid Zephyrite
 					}),
-				},
+				}),
 			}),
 			q(26556, {	-- No Dumping Allowed
 				qg = 43239,	-- Razgar
@@ -1744,12 +1741,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(2, {	-- 0/3 Jagged Jasper
 						provider = { "i", 52121 },	-- Jagged Jasper
 					}),
-				},
+				}),
 			}),
 			q(2752, {	-- On Iron Pauldrons
 				description =
@@ -2025,12 +2021,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
-				groups = {
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
 					objective(1, {	-- 0/10 Stardust No. 2 Tested
 						provider = { "i", 52507 },	-- Stardust No. 2
 					}),
-				},
+				}),
 			}),
 			q(53779, {	-- The Lies of a Loa
 				sourceQuest = 53777,	-- Where He Died

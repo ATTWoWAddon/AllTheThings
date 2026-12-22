@@ -1538,11 +1538,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 					coord = { 80.6, 30.7, OHNAHRAN_PLAINS },
 					groups = {
 						objective(1, {	-- 0/4 Mudfin Totem
-							providers = {
-								{ "i", 191143 },	-- Mudfin Totem
-								{ "o", 376173 },	-- Bakar Cage
-								{ "o", 376278 },	-- Khasar's Cage
-							},
+							provider = { "i", 191143 },	-- Mudfin Totem
 							coords = {
 								{ 81.2, 31.7, OHNAHRAN_PLAINS },
 								{ 80.6, 30.8, OHNAHRAN_PLAINS },

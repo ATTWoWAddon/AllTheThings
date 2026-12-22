@@ -484,11 +484,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/6 Amani Head
-						providers = {
-							{ "i", 160107 },	-- Amani Head
-							{ "o", 268897 },	-- Ancient Gong
-						},
-						coord = { 56.2, 87.3, DAZARALOR },
+						provider = { "i", 160107 },	-- Amani Head
 						cr = 120900,	-- Amani Warrior
 					}),
 					objective(2, {	-- 0/6 Sandfury Head
@@ -794,11 +790,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/3 Tongue of Gahz'ragon
-						providers = {
-							{ "i", 152184 },	-- Tongue of Gahz'ragon
-							{ "o", 268897 },	-- Ancient Gong
-						},
-						coord = { 56.2, 87.3, DAZARALOR },
+						provider = { "i", 152184 },	-- Tongue of Gahz'ragon
 						cr = 120850,	-- Gahz'ragon <Spawn of Gahz'rilla>
 					}),
 				},

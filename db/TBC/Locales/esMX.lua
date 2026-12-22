@@ -373,7 +373,6 @@ L.TOTAL_REAGENTS_DESC = "Muestra el desglose de los componentes totales necesari
 L.TOY_DESC = "Haz click en este botón para seleccionar un juguete aleatorio basado en lo que te falta."
 L.TOY_ID = "ID del Juguete"
 L.TOYS_CHECKBOX_TOOLTIP = "Activa esta opción para rastrar juguetes.\n\nLa mayoría de juguetes hacen algo divertido. Otros, como los juguetes de Piedra de Hogar, pueden usarse en vez de tu Piedra de Hogar y ahorrarte un hueco en tus bolsas! También tienen efectos interesantes ... Genial!"
-L.TRADESKILLS_HARVEST_REAGENTS_DESC = "Pensado para que los colaboradores recopilen información de los materiales de las recetas"
 L.TWITCH_BUTTON_TOOLTIP = "Haz click en este botón para copiar el enlace a mi canal de Twitch.\n\n¡Puedes preguntarme dudas cuando esté haciendo directos e intentaré responderte lo mejor que pueda!"
 L.UNCHECK_ALL_BUTTON_TOOLTIP = "Haz click en este botón para desactivar todas las opciones a la vez."
 L.UNOBTAINABLE_LABEL = "Contenido no obtenible"

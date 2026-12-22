@@ -757,8 +757,10 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				groups = { recipe(453689, { classes = { WARRIOR, PALADIN, PRIEST, SHAMAN, ROGUE, DRUID } }) },	-- Engrave Ring - Mace Specialization
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210500, {	-- Rune of the Stars
-				provider = { "n", 212209 },	-- Vodyanoi
-				provider = { "i", 210499 },	-- Marshroom
+				providers = {
+					{ "n", 212209 },	-- Vodyanoi
+					{ "i", 210499 },	-- Marshroom
+				},
 				coord = { 31.0, 18.0, WETLANDS },
 				classes = { DRUID },
 				groups = { recipe(424718) },	-- Engrave Pants - Starsurge

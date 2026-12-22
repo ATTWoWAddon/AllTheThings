@@ -1188,11 +1188,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				coord = { 49.6, 46.2, EMERALD_DREAM },
 				groups = {
 					objective(1, {	-- 0/1 Wolf Spirit Stone
-						providers = {
-							{ "i", 209428 },	-- Wolf Spirit Stone
-							{ "o", 410156 },	-- Flame Seed
-						},
-						coord = { 62.7, 54.0, EMERALD_DREAM },
+						provider = { "i", 209428 },	-- Wolf Spirit Stone
 						cr = 210643,	-- Sister Eydlin
 					}),
 					objective(2, {	-- 0/1 Leaf Spirit Stone
@@ -1670,11 +1666,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				coord = { 65.8, 37.6, EMERALD_DREAM },
 				groups = {
 					objective(1, {	-- 0/20 Bloodied Armor Scrap
-						providers = {
-							{ "i", 209875 },	-- Bloodied Armor Scrap
-							{ "o", 410156 },	-- Flame Seed
-						},
-						coord = { 62.7, 54.0, EMERALD_DREAM },
+						provider = { "i", 209875 },	-- Bloodied Armor Scrap
 						crs = {
 							210591,	-- Searing Herbalist
 							210592,	-- Searing Rootguard

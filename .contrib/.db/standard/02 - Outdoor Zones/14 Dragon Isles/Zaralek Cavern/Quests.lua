@@ -173,10 +173,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					coord = { 59.4, 68.9, ZARALEK_CAVERN },
 					groups = {
 						objective(1, {	-- 0/6 Sundered Flame Expedition Notes
-							providers = {
-								{ "i", 204713 },	-- Sundered Flame Expedition Notes
-								{ "o", 389047 },	-- Prison Door
-							},
+							provider = { "i", 204713 },	-- Sundered Flame Expedition Notes
 							coord = { 59.8, 72.8, ZARALEK_CAVERN },
 							crs = {
 								199941,	-- Sundered Defender <The Sundered Flame>

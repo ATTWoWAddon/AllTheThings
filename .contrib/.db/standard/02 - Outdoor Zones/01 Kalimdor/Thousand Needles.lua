@@ -587,7 +587,6 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 			q(1114, {	-- Delivery to the Gnomes
 				sourceQuest = 1112,	-- Parts for Kravel
 				qg = 4452,	-- Kravel Koalbeard
-				qg = 4452,	-- Kravel Koalbeard
 				qi = 5802,	-- Delicate Car Parts
 				coord = { 78.8, 77.3, THOUSAND_NEEDLES },
 				timeline = { REMOVED_4_0_3 },

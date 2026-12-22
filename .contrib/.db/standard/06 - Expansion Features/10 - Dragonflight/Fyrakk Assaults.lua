@@ -84,10 +84,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							},
 						}),
 						objective(2, {	-- 0/5 Ward of Igira
-							providers = {
-								{ "i", 203430 },	-- Ward of Igira
-								{ "o", 387517 },	-- Infusing Hammer
-							},
+							provider = { "i", 203430 },	-- Ward of Igira
 							coords = {
 								{ 73.8, 71.3, OHNAHRAN_PLAINS },
 								{ 52.9, 33.0, THE_AZURE_SPAN },
@@ -105,11 +102,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							},
 						}),
 						objective(3, {	-- 0/5 Ward of Fyrakk
-							providers = {
-								{ "i", 203683 },	-- Ward of Fyrakk
-								{ "o", 387515 },	-- Molten Slag
-								{ "o", 387516 },	-- Infused Spear
-							},
+							provider = { "i", 203683 },	-- Ward of Fyrakk
 							coords = {
 								{ 74.5, 71.7, OHNAHRAN_PLAINS },
 								{ 74.0, 71.9, OHNAHRAN_PLAINS },

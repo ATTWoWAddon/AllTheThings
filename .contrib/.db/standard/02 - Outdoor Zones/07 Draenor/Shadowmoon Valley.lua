@@ -697,13 +697,11 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				requireSkill = BLACKSMITHING,
 				races = ALLIANCE_ONLY,
 				groups = appendGroups(DRAENOR_BLACKSMITHING, {
-					i(111813),	-- The Forge, Level 1
-				}),
-				groups = {
 					objective(1, {	-- 0/1 Duna Found
 						provider = { "n", 85114 },	-- Duna
 					}),
-				},
+					i(111813),	-- The Forge, Level 1
+				}),
 			}),
 			q(34582, {	-- Finding a Foothold
 				sourceQuests = {
@@ -1019,14 +1017,12 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				requireSkill = TAILORING,
 				races = ALLIANCE_ONLY,
 				groups = appendGroups(DRAENOR_TAILORING, {
-					i(111816),	-- Tailoring Emporium, Level 1
-				}),
-				groups = {
 					objective(1, {	-- 0/1 Hexweave Swatch Created
 						provider = { "o", 236615 },	-- Flytrap Ichor
 						coord = { 58.2, 26.6, DRAENOR_SHADOWMOON_VALLEY },
 					}),
-				},
+					i(111816),	-- Tailoring Emporium, Level 1
+				}),
 			}),
 			q(33813, {	-- In Need of a Hero
 				sourceQuest = 33070,	-- Think of the Children! (must have picked up)
@@ -1273,15 +1269,13 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				groups = appendGroups(DRAENOR_JEWELCRAFTING, {
-					i(111814),	-- Gem Boutique, Level 1
-				}),
-				groups = {
 					objective(1, {	-- 0/1 Empowered Crystal
 						provider = { "i", 115516 },	-- Empowered Crystal
 						coord = { 50.4, 20.2, DRAENOR_SHADOWMOON_VALLEY },
 						cr = 85394,	-- Morakh Chillwhisper
 					}),
-				},
+					i(111814),	-- Gem Boutique, Level 1
+				}),
 			}),
 			q(34996, {	-- Rotting Riverbeasts
 				qg = 80859,	-- Rangari Duula
@@ -1420,9 +1414,6 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				requireSkill = ENGINEERING,
 				races = ALLIANCE_ONLY,
 				groups = appendGroups(DRAENOR_ENGINEERING, {
-					i(109258),	-- Engineering Works, lvl 1
-				}),
-				groups = {
 					objective(1, {	-- 0/1 Pilfered Parts
 						providers = {
 							{ "i", 115279 },	-- Pilfered Parts
@@ -1430,7 +1421,8 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 						},
 						coord = { 66.9, 27.4, DRAENOR_SHADOWMOON_VALLEY },
 					}),
-				},
+					i(109258),	-- Engineering Works, lvl 1
+				}),
 			}),
 			q(33066, {	-- Soul Shards of Summoning
 				sourceQuest = 33112,	-- Ominous Portents

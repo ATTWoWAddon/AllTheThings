@@ -1169,7 +1169,6 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				-- #if BEFORE 6.0.0
 				learnedAt = 365,
 				-- #endif
-				maps = SHADOWMOON_VALLEY,
 				maps = {
 					SHADOWMOON_VALLEY,
 				},

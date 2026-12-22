@@ -548,10 +548,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			coord = { 69.0, 54.1, SURAMAR },
 			groups = {
 				objective(1, {	-- 0/8 Sashj'tar Fang
-					providers = {
-						{ "i", 132244 },	-- Sashj'tar Fang
-						{ "o", 245321 },	-- Katarine's Cage
-					},
+					provider = { "i", 132244 },	-- Sashj'tar Fang
 					coord = { 69.2, 57.8, SURAMAR },
 					crs = {
 						99070,	-- Sashj'tar Reef Runner
@@ -2870,7 +2867,6 @@ maproot(BROKEN_ISLES, SURAMAR, {
 				objective(1, {	-- 0/3 Stack of Letters
 					providers = {
 						{ "i", 137601 },	-- Stack of Letters
-						{ "o", 250086 },	-- Cask of Arcwine
 						{ "o", 266285 },	-- The Magistrix Will Fall!
 					},
 					coords = {
@@ -2996,10 +2992,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			coord = { 30.0, 69.4, SURAMAR },
 			groups = {
 				objective(1, {	-- 0/8 Legion Emblem
-					providers = {
-						{ "i", 133807 },	-- Legion Emblem
-						{ "o", 246568 },	-- Felsoul Cage
-					},
+					provider = { "i", 133807 },	-- Legion Emblem
 					coord = { 26.3, 90.0, SURAMAR },
 					crs = {
 						99581,	-- Wrathguard Fury

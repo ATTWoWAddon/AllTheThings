@@ -2627,7 +2627,8 @@ i(67414,{b=1,q=1,requireSkill=356}),
 crit(15821,{achID=5477,awp=40200,id=1,phase=40,r=1})}}),
 q(28790,{awp=40001,coords={1250487003960,1250592002740,14240566004700,14240599006350,14540234009420,14540456000590,14540498007640,14540504003820,14540583004570,14540590004440,14540667004950,14560426005740,14580440003540,14580618007560,14580665004980,19540625006050},isBreadcrumb=1,lvl=80,nextQuests={28805},providers={{"o",206109},{"o",206116},{"o",207279},{"o",207323},{"o",207324},{"o",207325},{"o",208317}},qg=45244,r=1,rwp=80300}),
 q(25160,{awp=40003,coords=14540724003460,isDaily=1,qg=50482,r=1,requireSkill=755,g={
-qo(2,{providers={{"i",52098}},requireSkill=755})}}),
+qo(2,{providers={{"i",52098}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(26557,{awp=40001,coords=14540657004110,isDaily=1,lvl=10,qg=43239,r=1,requireSkill=356,g={
 qo(1,{providers={{"i",58946}},requireSkill=356}),
 qo(2,{crs={35096,99119},providers={{"i",58949}},requireSkill=356}),
@@ -2684,7 +2685,8 @@ q(2378,{altQuests={2380},c={4},coords=14580832006900,isBreadcrumb=1,lvl=16,nextQ
 q(26804,{awp=40003,coords=14540494005920,qg=3310,races={9},sourceQuest=26803}),
 q(27686,{awp=40003,description="After creating Forged Documents with Inscription, search the city for an NPC to accept them - the quest can end in a variety of different places.",isDaily=1,qs=63276,r=1,requireSkill=773}),
 q(25162,{awp=40003,coords=14540724003440,isDaily=1,qg=50482,r=1,requireSkill=755,g={
-qo(1,{providers={{"i",52506}},requireSkill=755})}}),
+qo(1,{providers={{"i",52506}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(26235,{awp=40003,coords=14540565006250,isDaily=1,qg=42506,r=1,requireSkill=185,g={
 qo(1,{coords=14540584006400,cr=42594,providers={{"i",57879}},requireSkill=185}),
 cu(402,{requireSkill=185}),
@@ -2715,13 +2717,15 @@ q(4494,{coords=14540552005580,lvl=50,maps={1446},qg=7010,r=1,rwp=40003,sourceQue
 q(26803,{awp=40003,coords=14540486007100,qg=3144,races={9}}),
 q(1509,{c={9},coords=14540370005960,lvl=20,qg=5910,races={2,5},rwp=40003,sourceQuest=1508,u=2}),
 q(25158,{awp=40003,coords=14540724003440,isDaily=1,qg=50482,r=1,requireSkill=755,g={
-qo(2,{providers={{"i",52086}},requireSkill=755})}}),
+qo(2,{providers={{"i",52086}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(26556,{awp=40001,coords=14540657004110,isDaily=1,lvl=10,qg=43239,r=1,requireSkill=356,g={
 qo(1,{providers={{"i",58945}},requireSkill=356}),
 i(67414,{b=1,q=1,requireSkill=356}),
 crit(15818,{achID=5477,awp=40200,id=1,phase=40,r=1})}}),
 q(25161,{awp=40003,coords=14540724003440,isDaily=1,qg=50482,r=1,requireSkill=755,g={
-qo(2,{providers={{"i",52121}},requireSkill=755})}}),
+qo(2,{providers={{"i",52121}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(2752,{coords=14540762003740,description="This questline begins with the quest 'Barbaric Battlements', which requires Classic Blacksmithing skill level 140.",learnedAt=140,lvl=32,qg=7790,r=1,requireSkill=164,sourceQuest=2751,g={
 qo(1,{cost={{"i",7958,4}},requireSkill=164}),
 qo(2,{cost={{"i",7956,4}},requireSkill=164}),
@@ -2750,7 +2754,8 @@ qo(1,{providers={{"i",7464},{"n",5676}},u=2})}}),
 q(28805,{awp=40001,coords=14540504003820,qg=45244,r=1,sourceQuest=28790,g={
 qo(1,{coords=14540509003780,providers={{"o",207416}}})}}),
 q(25159,{awp=40003,coords=14540724003440,isDaily=1,qg=50482,r=1,requireSkill=755,g={
-qo(1,{providers={{"i",52507}},requireSkill=755})}}),
+qo(1,{providers={{"i",52507}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(2756,{coords=14540806002320,learnedAt=210,lvl=40,qg=7792,r=1,requireSkill=164,rwp=40003,u=2,g={
 qo(1,{cost={{"i",7963,4}},requireSkill=164,u=2}),
 qo(2,{cost={{"i",7922,4}},requireSkill=164,u=2}),
@@ -5570,7 +5575,8 @@ q(14161,{awp=40003,coords=14470291006620,qg=35091,r=1,sourceQuest=14162,g={
 qo(1,{providers={{"n",35245}}})}}),
 q(26337,{awp=40003,coords=14470535004750,providers={{"o",204050}},r=1,sourceQuest=26335}),
 q(14377,{awp=40003,coords=14470504007430,qg=36077,r=1,sourceQuests={14370,14371},g={
-qo(1,{providers={{"i",49211}}})}}),
+qo(1,{providers={{"i",49211}}}),
+i(49211,{q=1})}}),
 q(3504,{coords=14540750003420,lvl=44,qg=4485,qi=10643,r=1,rwp=40003,u=2}),
 q(3505,{coords=14470222005140,lvl=44,qg=8576,r=1,rwp=40003,sourceQuest=3504,u=2,g={
 qo(1,{providers={{"n",6199}},u=2}),
@@ -9848,7 +9854,7 @@ q(6125,{c={11},coords=14500562003040,lvl=14,maps={1457},qg=11802,r=2,rwp=40003,s
 q(6130,{c={11},coords=14500562003040,lvl=14,maps={1456},qg=11802,r=1,rwp=40003,sourceQuest=6129,u=2}),
 q(6762,{coords=14570352000800,lvl=54,qg=4217,r=2,rwp=40003,sourceQuest=6761,u=2}),
 q(1123,{coords=14560784002840,lvl=54,qg=5769,r=1,rwp=40003,sourceQuests={1000,1004,1018},u=2}),
-q(10978,{awp=20100,c={11},coords=14500725006330,lvl=70,maps={1946},phase=18,qg=22837,qi=32074,rwp=40001,sourceQuest=10965,u=2}),
+q(10978,{awp=20100,c={11},coords=14500725006330,lvl=70,maps={258,1946},phase=18,qg=22837,qi=32074,rwp=40001,sourceQuest=10965,u=2}),
 q(28343,{awp=40003,c={11},coords=14500524004040,lvl=47,maps={242},qg=12042,sourceQuest=28289,g={
 qo(1,{providers={{"o",207103}}}),
 qo(2,{cr=9024,providers={{"i",63469}}}),
@@ -17752,7 +17758,8 @@ qo(2,{coords=14370647007550,providers={{"i",2784},{"o",2084}},u=2})}}),
 q(336,{coords=14530401008530,lvl=25,qg=1435,qi=2788,r=2,rwp=40003,sourceQuest=335,u=2}),
 q(28825,{awp=40001,coords={1250259004310,1250378006380,1250478004120,14530261003830,14530430007190,14530431007370,14530625003000,14530631007140,14530746001880,14550265007020,14550624003050,14570296004840,14570396001160,14570450005050,19470555004790},isBreadcrumb=1,lvl=80,nextQuests={28826},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},qg=45226,r=2,rwp=80300}),
 q(25154,{awp=40003,coords=14530638006120,isDaily=1,qg=50480,r=2,requireSkill=755,g={
-qo(2,{providers={{"i",52098}},requireSkill=755})}}),
+qo(2,{providers={{"i",52098}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(27106,{awp=40003,coords=14530504004240,providers={{"o",205198}},r=2,rwp=70003,sourceQuest=27092,g={
 qo(2,{coords=14530850003120,providers={{"n",2439},{"n",45014}}}),
 s(209029,63919,{b=1,f=6,loc=42,q=3}),
@@ -17806,7 +17813,8 @@ crit(15813,{achID=5476,awp=40200,id=1,phase=40,r=2})}}),
 q(6261,{coords=14530770006120,description="This quest gets marked as completed when you complete the quest 'Dungar Longdrink' (26395).",lvl=10,qg=1323,qi=16115,races={1},rwp=40003,sourceQuest=6281,u=2}),
 q(26395,{awp=40003,coords=14530772006100,qg=1323,qi=16115,races={1},sourceQuest=26394}),
 q(25156,{awp=40003,coords=14530638006120,isDaily=1,qg=50480,r=2,requireSkill=755,g={
-qo(1,{providers={{"i",52506}},requireSkill=755})}}),
+qo(1,{providers={{"i",52506}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(5673,{altQuests={5672,5675},c={5},coords=14530388002660,lvl=20,qg=376,races={4},rwp=30002,u=2}),
 q(7637,{c={2},coords=14530486005000,cost=1500000,lvl=60,maps={1455},qg=928,r=2,rwp=40003,sourceQuests={7638,7670},u=2}),
 q(7640,{c={2},coords=14530486005000,lvl=60,maps={1423},qg=928,qi=18752,r=2,rwp=40003,sourceQuest=7639,u=2,g={
@@ -17880,9 +17888,11 @@ s(209036,63926,{b=1,f=6,loc=42,q=2}),
 s(209035,63925,{b=1,f=7,loc=43,q=2})}}),
 q(26960,{awp=40003,coords=14530858003170,qg=29611,r=2,rwp=70003}),
 q(25105,{awp=40003,coords=14530638006120,isDaily=1,qg=50480,r=2,requireSkill=755,g={
-qo(2,{providers={{"i",52086}},requireSkill=755})}}),
+qo(2,{providers={{"i",52086}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(25155,{awp=40003,coords=14530638006120,isDaily=1,qg=50480,r=2,requireSkill=755,g={
-qo(2,{providers={{"i",52121}},requireSkill=755})}}),
+qo(2,{providers={{"i",52121}},requireSkill=755}),
+cu(361,{requireSkill=755})}}),
 q(6187,{coords=14530798003860,lvl=56,maps={1423},qg=29611,r=2,rwp=40003,sourceQuest=6186,u=2,g={
 qo(1,{coords=14230230006820,providers={{"n",11878}},u=2}),
 s(128671,16996,{b=1,f=32,q=3,u=2}),

@@ -1974,10 +1974,7 @@ maproot(DRAENOR, DRAENOR_NAGRAND, {
 				coord = { 79.2, 52.6, DRAENOR_NAGRAND },
 				groups = {
 					objective(1, {	-- 0/10 Raw Windroc
-						providers = {
-							{ "i", 113085 },	-- Raw Windroc
-							{ "o", 230115 },	-- Sabermaw Cage
-						},
+						provider = { "i", 113085 },	-- Raw Windroc
 						coord = { 73.8, 60.5, DRAENOR_NAGRAND },
 						crs = {
 							79398,	-- Windroc

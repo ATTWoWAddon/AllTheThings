@@ -1670,12 +1670,7 @@ maproot(DRAENOR, GORGROND, {
 					coord = { 41.4, 66.1, GORGROND },
 					groups = {
 						objective(1, {	-- 0/30 Ogre Tooth
-							providers = {
-								{ "i", 108898 },	-- Ogre Tooth
-								{ "o", 233284 },	-- Shackle
-								{ "o", 233369 },	-- Nazgrel's Cage
-								{ "o", 233438 },	-- Ogre Cage
-							},
+							provider = { "i", 108898 },	-- Ogre Tooth
 							coords = {
 								{ 40.3, 64.9, GORGROND },
 								{ 36.9, 70.5, GORGROND },

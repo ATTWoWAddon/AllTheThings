@@ -2588,10 +2588,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									isDaily = true,
 									groups = {
 										objective(1, {	-- 0/4 Shrouded Necromancer Head
-											providers = {
-												{ "i", 180296 },	-- Shrouded Necromancer Head
-												{ "o", 349073 },	-- Dripping Candle
-											},
+											provider = { "i", 180296 },	-- Shrouded Necromancer Head
 											coord = { 41.2, 58.7, REVENDRETH },
 											cr = 170405,	-- Shrouded Necromancer
 										}),

@@ -338,7 +338,6 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			objective(1, {	-- 0/3 Stack of Letters
 				providers = {
 					{ "i", 137601 },	-- Stack of Letters
-					{ "o", 250086 },	-- Cask of Arcwine
 					{ "o", 266285 },	-- The Magistrix Will Fall!
 				},
 				coords = {

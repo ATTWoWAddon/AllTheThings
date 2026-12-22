@@ -680,10 +680,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 				coord = { 44.6, 66.4, AZJ_KAHET },
 				groups = {
 					objective(1, {	-- 0/1 Tuning Crystal
-						providers = {
-							{ "i", 218188 },	-- Tuning Crystal
-							{ "o", 443311 },	-- Functional Extractor
-						},
+						provider = { "i", 218188 },	-- Tuning Crystal
 						coord = { 48.2, 61.9, AZJ_KAHET },
 						crs = {
 							220712,	-- Black Blood Harvester

@@ -109,10 +109,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/8 Marine Identification Badge
-						providers = {
-							{ "i", 156599 },	-- Marine Identification Badge
-							{ "o", 278774 },	-- Hawk Cage
-						},
+						provider = { "i", 156599 },	-- Marine Identification Badge
 						coord = { 79.5, 38.5, TIRAGARDE_SOUND },
 						crs = {
 							130363,	-- Hardened Mutineer
@@ -173,10 +170,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						cr = 126991,	-- Guarded Quillrat
 					}),
 					objective(2, {	-- 0/4 Fuzzy Tail
-						providers = {
-							{ "i", 152988 },	-- Fuzzy Tail
-							{ "o", 276447 },	-- Sprung Beartrap
-						},
+						provider = { "i", 152988 },	-- Fuzzy Tail
 						coord = { 76.5, 61.7, TIRAGARDE_SOUND },
 						cr = 126625,	-- Mountain Raccoon
 					}),
@@ -1181,10 +1175,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Wood-Adorned Skull
-						providers = {
-							{ "i", 154993 },	-- Wood-Adorned Skull
-							{ "o", 280578 },	-- Loamy Soil
-						},
+						provider = { "i", 154993 },	-- Wood-Adorned Skull
 						coord = { 66.2, 16.6, TIRAGARDE_SOUND },
 						crs = {
 							129624,	-- Timberfang Lurker
@@ -1631,19 +1622,17 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				provider = { "n", 128927 },	-- Venrik
 				coord = { 77.3, 83.9, TIRAGARDE_SOUND },
 				races = ALLIANCE_ONLY,
-					groups = {
-						i(155083),	-- Crow's Nest Spotlight
-						i(155081),	-- Great Sea Buckler
-						i(158285),	-- Navigator's Belt
-						i(158287),	-- Freebooter Buckle
-						i(158286),	-- Outrigger Cinch
-						i(158284),	-- Sea Raider's Greatbelt
-					},
 				groups = {
 					objective(1, {	-- 0/6 Irontide Recruiting Poster torn down
 						provider = { "o", 278308 },	-- Irontide Recruiting Poster
 						coord = { 76.5, 84.8, TIRAGARDE_SOUND },
 					}),
+					i(155083),	-- Crow's Nest Spotlight
+					i(155081),	-- Great Sea Buckler
+					i(158285),	-- Navigator's Belt
+					i(158287),	-- Freebooter Buckle
+					i(158286),	-- Outrigger Cinch
+					i(158284),	-- Sea Raider's Greatbelt
 				},
 			}),
 			q(54946, {	-- Report to Gila
@@ -2156,11 +2145,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					objective(3, {	-- 0/1 Blacktooth Bruiser Orders
-						providers = {
-							{ "i", 153682 },	-- Blacktooth Bruiser Orders
-							{ "o", 278308 },	-- Irontide Recruiting Poster
-						},
-						coord = { 76.5, 84.8, TIRAGARDE_SOUND },
+						provider = { "i", 153682 },	-- Blacktooth Bruiser Orders
 					}),
 				},
 			}),
@@ -2222,24 +2207,9 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				provider = { "n", 126620 },	-- Flynn Fairwind
 				coord = { 80.2, 75.2, TIRAGARDE_SOUND },
 				races = ALLIANCE_ONLY,
-					groups = {
-						i(152719),	-- Azerite Cutlass (QI!)
-						i(152720),	-- Trickshot's Azerite Powder Horn (QI!)
-						i(155077),	-- Ashvane Captain's Cutlass
-						i(155071),	-- Salty Dog's Harpoon
-						i(155080),	-- Seafury Tamer
-						i(155066),	-- Overseer's Authority
-						i(155058),	-- Irontide Gambler's Dagger
-						i(155063),	-- Trickshot Speargun
-						i(155073),	-- Waverider Warstaff
-						i(155052),	-- Port-Ruffian's Cleaver
-					},
 				groups = {
 					objective(1, {	-- 0/3 Azerite Cutlass
-						providers = {
-							{ "i", 152719 },	-- Azerite Cutlass
-							{ "o", 276243 },	-- Tangled Rigging
-						},
+						provider = { "i", 152719 },	-- Azerite Cutlass
 						coord = { 77.1, 76.3, TIRAGARDE_SOUND },
 						crs = {
 							126719,	-- Irontide Cutthroat <Irontide Raiders>
@@ -2251,6 +2221,16 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						coord = { 78.6, 77.6, TIRAGARDE_SOUND },
 						cr = 126774,	-- Irontide Trickshot <Irontide Raiders>
 					}),
+					i(152719),	-- Azerite Cutlass (QI!)
+					i(152720),	-- Trickshot's Azerite Powder Horn (QI!)
+					i(155077),	-- Ashvane Captain's Cutlass
+					i(155071),	-- Salty Dog's Harpoon
+					i(155080),	-- Seafury Tamer
+					i(155066),	-- Overseer's Authority
+					i(155058),	-- Irontide Gambler's Dagger
+					i(155063),	-- Trickshot Speargun
+					i(155073),	-- Waverider Warstaff
+					i(155052),	-- Port-Ruffian's Cleaver
 				},
 			}),
 			q(52253, {	-- The Keys to Success in Freehold

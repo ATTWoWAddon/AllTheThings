@@ -45,17 +45,15 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 					sourceQuests = { 90749 },	-- Our Mutual Enemy
 					provider = { "n", 236485 },	-- Lady Liadrin
 					coord = { 5.5, 47.0, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
-					groups	= {
-						i(248554),	-- Twilightbreaker's Gauntlets
-						i(248552),	-- Twilightbreaker's Gloves
-						i(248553),	-- Twilightbreaker's Grips
-						i(248551),	-- Twilightbreaker's Handwraps
-					},
 					groups = {
 						objective(1, {	-- 0/10 Invading Shadow slain
 							provider = { "n", 244740 },	-- Invading Shadow
 							coord = { 10.0, 42.0, MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR },
 						}),
+						i(248554),	-- Twilightbreaker's Gauntlets
+						i(248552),	-- Twilightbreaker's Gloves
+						i(248553),	-- Twilightbreaker's Grips
+						i(248551),	-- Twilightbreaker's Handwraps
 					},
 				}),
 				q(86711, {	-- Amani Clarion Call

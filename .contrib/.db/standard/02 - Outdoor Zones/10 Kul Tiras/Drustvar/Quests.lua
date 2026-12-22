@@ -605,11 +605,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/5 Control Charm
-						providers = {
-							{ "i", 157821 },	-- Control Charm
-							{ "o", 298459 },	-- Heartsbane Scroll
-							{ "o", 298555 },	-- Wicker Charm
-						},
+						provider = { "i", 157821 },	-- Control Charm
 						coords = {
 							{ 57.6, 30.0, DRUSTVAR },
 							{ 24.7, 50.7, DRUSTVAR },
@@ -1291,20 +1287,12 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/4 Organic Matter Sample
-						providers = {
-							{ "i", 156950 },	-- Organic Matter Sample
-							{ "o", 281152 },	-- Cuirass
-						},
+						provider = { "i", 156950 },	-- Organic Matter Sample
 						coord = { 21.1, 57.6, DRUSTVAR },
 						cr = 133116,	-- Timber Mongrel
 					}),
 					objective(2, {	-- 0/3 Bag of Reagents
-						providers = {
-							{ "i", 156951 },	-- Bag of Reagents
-							{ "o", 281146 },	-- Boots
-							{ "o", 281147 },	-- Gauntlet
-							{ "o", 281148 },	-- Sword
-						},
+						provider = { "i", 156951 },	-- Bag of Reagents
 						coords = {
 							{ 21.3, 57.1, DRUSTVAR },
 							{ 22.0, 55.9, DRUSTVAR },
@@ -1804,11 +1792,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						coord = { 20.6, 57.4, DRUSTVAR },
 					}),
 					objective(2, {	-- 0/1 Cage Key
-						providers = {
-							{ "i", 156859 },	-- Cage Key
-							{ "o", 281148 },	-- Sword
-							{ "o", 281152 },	-- Cuirass
-						},
+						provider = { "i", 156859 },	-- Cage Key
 						coords = {
 							{ 21.9, 57.0, DRUSTVAR },
 							{ 21.1, 57.6, DRUSTVAR },
@@ -2209,10 +2193,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				-- Not required for "Drust Do It."
 				groups = {
 					objective(1, {	-- 0/6 Runic Power Core
-						providers = {
-							{ "i", 152394 },	-- Runic Power Core
-							{ "o", 298459 },	-- Heartsbane Scroll
-						},
+						provider = { "i", 152394 },	-- Runic Power Core
 						coord = { 57.6, 30.0, DRUSTVAR },
 						crs = {
 							126355,	-- Awoken Guardian
