@@ -2441,6 +2441,7 @@ localize(ObjectNames, {
 	[652449] = "Tas d’os",
 	[653847] = "Plancher mal fixé",
 	[654121] = "Fourreau brodé",
+	[654126] = "Ancre érodée",
 	[654507] = "Coffre de documents",
 	[654508] = "Coffre de documents",
 	[654618] = "Caisse de fournitures de Rog’mar",

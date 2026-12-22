@@ -1414,8 +1414,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				qg = 255038,	-- Veteran of the Third War
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
 				coord = { 8.8, 46.4, MAP.MOUNT_HYJAL },
+				maps = { MAP.THOUSAND_NEEDLES },
 				races = { NIGHTELF, ORC, TAUREN, TROLL, SKYBORNE_HORDE },
 				lvl = 54,
+				groups = {
+					objective(1, {	-- Find the Veteran of the Third War's markings on the Great Lift
+						provider = { "o", 652438 },	-- Carving
+						coord = { 31.9, 24.0, MAP.THOUSAND_NEEDLES },
+					}),
+				},
 			}),
 			q(97009, {	-- Maerion's Misery
 				qg = 267097,	-- Maerion Thaelemaches
@@ -2584,6 +2591,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				maps = { MAP.REDRIDGE_MOUNTAINS },
 				races = { HUMAN, DWARF, GNOME, UNDEAD, SKYBORNE_ALLIANCE },
 				lvl = 54,
+				groups = {
+					objective(1, {	-- Tobin's spot on Lake Everstill visited
+						provider = { "o", 654126 },	-- Weathered Anchor
+						coord = { 30.5, 56.7, MAP.REDRIDGE_MOUNTAINS },
+					}),
+				},
 			}),
 			q(93830, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane

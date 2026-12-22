@@ -3772,7 +3772,8 @@ s(308960,274719,{b=1,f=5,loc=47,requireSkill=165}),
 s(308961,274720,{b=1,f=6,loc=47,requireSkill=165})}}),
 q(91755,{coords=24820540008420,lvl=54,qg=248367,g={
 qo(1,{cr=248395,providers={{"i",247892}}})}}),
-q(92101,{coords=24820088004640,lvl=54,qg=255038,qi=274795,races={2,4,6,8,96},sourceQuest=96550}),
+q(92101,{coords=24820088004640,lvl=54,maps={1441},qg=255038,qi=274795,races={2,4,6,8,96},sourceQuest=96550,g={
+qo(1,{coords=14410319002400,providers={{"o",652438}}})}}),
 q(97009,{coords={24820534003340,24820632002580},lvl=56,qg=267097,g={
 qo(1,{cr=249230,providers={{"i",276100}}})}}),
 q(91697,{coords=24820210008000,lvl=54,qg=256646,sourceQuest=93831,g={
@@ -4009,7 +4010,8 @@ qo(1,{coords=24820664007900}),
 qo(2,{coords=24820628008270}),
 qo(3,{coords=24820661008320})}}),
 q(96978,{coords=24820414004500,description="Click the Crow Effigy here to summon Jereman.",lvl=54,qg=267158,sourceQuest=96931}),
-q(93510,{coords=24820088004640,lvl=54,maps={1433},qg=255038,qi=274795,races={1,3,5,7,95},sourceQuest=96550}),
+q(93510,{coords=24820088004640,lvl=54,maps={1433},qg=255038,qi=274795,races={1,3,5,7,95},sourceQuest=96550,g={
+qo(1,{coords=14330305005670,providers={{"o",654126}}})}}),
 q(93830,{coords=24820202007820,lvl=54,minReputation={2747,0},qg=256626,g={
 qo(1,{providers={{"i",263029},{"i",263030}}})}}),
 q(95273,{coords=24820202007820,lvl=54,minReputation={2747,0},qg=256626,g={

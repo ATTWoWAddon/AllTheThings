@@ -2430,6 +2430,7 @@ localize(ObjectNames, {
 	[652449] = "Knochenhaufen",
 	[653847] = "Lose Diele",
 	[654121] = "Geschmückte Waffenscheide",
+	[654126] = "Verwitterter Anker",
 	[654507] = "Dokumententruhe",
 	[654508] = "Dokumententruhe",
 	[654618] = "Vorratskiste von Rog'mar",

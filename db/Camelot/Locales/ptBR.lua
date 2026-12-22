@@ -2351,6 +2351,7 @@ localize(ObjectNames, {
 	[649374] = "Flor Vibrante",
 	[650929] = "A Magia Perdida dos Mestres de Runas",
 	[653847] = "Tábua Solta",
+	[654126] = "Âncora Desgastada",
 	[654507] = "Baú de Documentos",
 	[654508] = "Baú de Documentos",
 	[654618] = "Caixote de Suprimentos de Rog'mar",

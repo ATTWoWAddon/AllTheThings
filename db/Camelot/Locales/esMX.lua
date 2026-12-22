@@ -530,6 +530,7 @@ localize(ObjectNames, {
 	[649094] = "Pila de rocas",
 	[649232] = "Corriente de gases de pantano",
 	[653847] = "Tabla de piso suelta",
+	[654126] = "Ancla deteriorada",
 	[656366] = "Trozo de cristal de Naxxramas",
 	[656789] = "Cajón de embalaje perdido",
 	[658115] = "Cajón de embalaje perdido",
