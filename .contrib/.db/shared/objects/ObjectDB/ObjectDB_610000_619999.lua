@@ -1280,6 +1280,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "茉薇妲的筆記",
 		},
 	},
+[613848] = {
+		readable = "Battle Cache",
+		model = 198238,
+		text = {
+			en = "Battle Cache",
+		},
+	},
 [613850] = {
 		readable = "Hawkstrider Husbandry: Unabridged Edition",
 		model = 6081198,

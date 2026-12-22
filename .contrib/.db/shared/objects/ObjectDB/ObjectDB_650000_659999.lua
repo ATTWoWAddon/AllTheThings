@@ -5837,6 +5837,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "破舊的錨",
 		},
 	},
+[654150] = {
+		readable = "Broken Fishing Basket",
+		model = 195352,
+		text = {
+			en = "Broken Fishing Basket",
+		},
+	},
 [654168] = {
 		readable = "Skyborne Portal to Dalaran",
 		model = 197051,

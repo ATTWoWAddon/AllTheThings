@@ -1370,14 +1370,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96561, {	-- Last Wishes
-				-- TODO: Wowhead doesn't list the quest giver yet.
+				sourceQuest = 96558,	-- Soldier's Solace
+				qs = 274800,	-- Fishing Trip (QS!)
+				provider = { "o", 654150 },	-- Broken Fishing Basket
 				qi = 274795,	-- Embroidered Scabbard (PQI!)
+				coord = { 35.7, 45.0, MAP.MOUNT_HYJAL },
 				lvl = 56,
-				groups = {
-					objective(1, {	-- 0/1 Fishing Trip
-						provider = { "i", 274800 },	-- Fishing Trip
-					}),
-				},
 			}),
 			q(90854, {	-- Leather for Inclement Weather
 				qg = 244511,	-- Zet'gan
@@ -1920,7 +1918,14 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				coord = { 27.6, 50.8, MAP.MOUNT_HYJAL },
 				lvl = 56,
 				groups = {
-					objective(1),	-- 0/1 Spirits put to rest
+					objective(1, {	-- 0/1 Spirits put to rest
+						providers = {
+							{ "n", 255691 },	-- Spectral Frostwyrm
+							{ "o", 613848 },	-- Battle Cache
+						},
+						coord = { 28.9, 52.7, MAP.MOUNT_HYJAL },
+					}),
+					i(274800),	-- Fishing Trip (QS!)
 					i(274384),	-- Illegible Dogtags
 					i(274383),	-- Kanai's Knife
 					i(274386),	-- Toy Soldier
