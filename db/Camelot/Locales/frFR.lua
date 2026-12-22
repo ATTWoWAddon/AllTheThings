@@ -2176,6 +2176,7 @@ localize(ObjectNames, {
 	[178244] = "Coffret d'entraînement",
 	[178553] = "Alvéole de la Ruche'Ashi",
 	[178609] = "Neige d'hiver",
+	[178785] = "Fournitures de Gouffrefer",
 	[179485] = "Piège cassé",
 	[179486] = "Cantine endommagée",
 	[179487] = "Cantine détrempée",

@@ -409,6 +409,10 @@ battleground(MAP.ALTERAC_VALLEY, {
 				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/10 Irondeep Supplies
+						providers = {
+							{ "i",  17522 },	-- Irondeep Supplies
+							{ "o", 178785 },	-- Irondeep Supplies
+						},
 						cost = {{ "i", 17522, 10 }},	-- 10x Irondeep Supplies
 					}),
 				},
@@ -421,6 +425,10 @@ battleground(MAP.ALTERAC_VALLEY, {
 				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/10 Irondeep Supplies
+						providers = {
+							{ "i",  17522 },	-- Irondeep Supplies
+							{ "o", 178785 },	-- Irondeep Supplies
+						},
 						cost = {{ "i", 17522, 10 }},	-- 10x Irondeep Supplies
 					}),
 				},

@@ -2116,6 +2116,7 @@ localize(ObjectNames, {
 	[178244] = "Baú de Exercício",
 	[178553] = "Receptáculo Colme'Ashi",
 	[178609] = "Neve de Feriado",
+	[178785] = "Suprimentos dos Ferrofundo",
 	[179485] = "Armadilha Quebrada",
 	[179486] = "Maleta Surrada",
 	[179487] = "Maleta Encharcada",

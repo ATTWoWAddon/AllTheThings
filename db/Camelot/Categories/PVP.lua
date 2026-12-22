@@ -161,10 +161,10 @@ q(8387,{coords={
 qo(1,{cost={{"i",20560,3}}})}}),
 q(5892,{coords={
 [1459]={{43.1,17.6}}},maxReputation={730,42000},qgs={12096},r=2,repeatable=1,sourceQuests={7121},g={
-qo(1,{cost={{"i",17522,10}}})}}),
+qo(1,{cost={{"i",17522,10}},providers={{"o",178785}}})}}),
 q(6985,{coords={
 [1459]={{46.6,84.2}}},maxReputation={729,42000},qgs={12097},r=1,repeatable=1,g={
-qo(1,{cost={{"i",17522,10}}})}}),
+qo(1,{cost={{"i",17522,10}},providers={{"o",178785}}})}}),
 q(6881,{coords={
 [1459]={{43.9,12.6}}},maxReputation={730,42000},qgs={13442},r=2,repeatable=1,g={
 qo(1,{cost={{"i",17423,1}}})}}),

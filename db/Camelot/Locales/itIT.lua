@@ -1791,6 +1791,7 @@ localize(ObjectNames, {
 	[178227] = "Cesto del Totem di Murgut",
 	[178553] = "Baccello dell'Alveare Ashi",
 	[178609] = "Neve Festiva",
+	[178785] = "Scorte di Ferrofondo",
 	[179485] = "Trappola Rotta",
 	[179486] = "Scrigno di Rovinato",
 	[179487] = "Scrigno Fradicio",

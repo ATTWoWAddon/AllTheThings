@@ -2167,6 +2167,7 @@ localize(ObjectNames, {
 	[178244] = "Übungsschließkassette",
 	[178553] = "Kapsel des Ashischwarms",
 	[178609] = "Feiertagsschnee",
+	[178785] = "Vorräte der Eisenschachtmine",
 	[179485] = "Beschädigte Falle",
 	[179486] = "Ramponierte Schließkiste",
 	[179487] = "Durchnässte Schließkiste",

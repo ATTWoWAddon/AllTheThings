@@ -3038,7 +3038,6 @@ i(17482),	-- Monster - Shield, B01 WoodCopperCap
 i(17505),	-- Ichman's Beacon
 i(17506),	-- Vipore's Beacon
 i(17507),	-- Slidore's Beacon
-i(17522),	-- Irondeep Supplies
 i(17542),	-- Coldtooth Supplies
 i(17562),	-- Knight-Lieutenant's Dreadweave Boots
 i(17563),	-- Knight-Captain's Dreadweave Bracers

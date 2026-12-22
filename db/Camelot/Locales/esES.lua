@@ -2250,6 +2250,7 @@ localize(ObjectNames, {
 	[178244] = "Arcón de prácticas",
 	[178553] = "Vaina de Colmen'Ashi",
 	[178609] = "Nieve de Vacaciones",
+	[178785] = "Suministros de Ferrohondo",
 	[179485] = "Trampa rota",
 	[179486] = "Baúl maltrecho",
 	[179487] = "Baúl encharcado",
