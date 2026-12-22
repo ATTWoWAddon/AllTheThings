@@ -213,12 +213,15 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 		}),
 		n(TREASURES, {
 			o(614679, {	-- Crest of Lordaeron
-				i(268579, {	-- Crest of Lordaeron (QS!)
-					races = ALLIANCE_ONLY,
-				}),
-				i(275521, {	-- Crest of Lordaeron (QS!)
-					races = HORDE_ONLY,
-				}),
+				description = "Found in one of these spots, random per instance:\n\n- Top of the east tower, left of the doors. Enter it from the alley at the dungeon entrance.\n- Inside the closed crypt next to that tower. Opening it can spawn a banshee.\n- Top of the west tower, left of the doors, by the Abandoned's courtyard.\n- Bottom of the northwest tower, by the split staircase.\n- The gazebo in the far northwest, where Bjork patrols.",
+				groups = {
+					i(268579, {	-- Crest of Lordaeron (QS!)
+						races = ALLIANCE_ONLY,
+					}),
+					i(275521, {	-- Crest of Lordaeron (QS!)
+						races = HORDE_ONLY,
+					}),
+				},
 			}),
 		}),
 		n(ZONE_DROPS, {

@@ -3413,9 +3413,9 @@ e(3408,{npcID=255699,g={
 s(158620,6641,{b=1,f=26,lvl=22}),
 s(158621,6642,{b=1,f=6,loc=42,lvl=22})}})}),
 h(-56,{
-o(614679,{
+o(614679,{description="Found in one of these spots, random per instance:\n\n- Top of the east tower, left of the doors. Enter it from the alley at the dungeon entrance.\n- Inside the closed crypt next to that tower. Opening it can spawn a banshee.\n- Top of the west tower, left of the doors, by the Abandoned's courtyard.\n- Bottom of the northwest tower, by the split staircase.\n- The gazebo in the far northwest, where Bjork patrols.",g={
 i(268579,{b=1,r=2}),
-i(275521,{b=1,r=1})})}),
+i(275521,{b=1,r=1})}})}),
 h(-63,{
 i(268535,{b=1,lvl=16}),
 s(317505,286981,{crs={250618,250624,250626,255964},f=6,loc=43,lvl=16}),
