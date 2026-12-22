@@ -661,7 +661,7 @@ end
 -- an Item would list them a second time under itself (they use it as a cost)
 local function CreateObjectFromProviderReferences(objectID, refs)
 	if not refs then return end
-	local root, coords, hasCoords, maps, itemID, sourceParent
+	local root, coords, maps, itemID, sourceParent
 	local o, providers, p, refCoords, refMaps
 	for i=1,#refs do
 		o = refs[i]
@@ -678,14 +678,8 @@ local function CreateObjectFromProviderReferences(objectID, refs)
 						-- used in more than one place: no single source to show
 						sourceParent = false
 					end
-					-- (coords are kept by map: { [mapID] = { { x, y }, ... } })
 					refCoords = o.coords
-					if refCoords then
-						for mapID,coordsForMap in pairs(refCoords) do
-							coords[mapID] = app.ArrayAppend(coords[mapID] or {}, coordsForMap)
-							hasCoords = true
-						end
-					end
+					if refCoords then app.AppendCoords(coords, refCoords) end
 					refMaps = o.maps
 					if refMaps then app.ArrayAppend(maps, refMaps) end
 					if not itemID then
@@ -703,7 +697,7 @@ local function CreateObjectFromProviderReferences(objectID, refs)
 		end
 	end
 	if not root then return end
-	if hasCoords then root.coords = coords end
+	if #coords > 0 then root.coords = coords end
 	if #maps > 0 then root.maps = maps end
 	if itemID and not app.ObjectIcons[objectID] then
 		root.icon = app.WOWAPI.GetItemIcon(itemID)

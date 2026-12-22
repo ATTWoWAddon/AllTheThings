@@ -98,4 +98,19 @@ check(run({ name = "root", key = "x", g = {
 	{ name = "maps", key = "npcID", maps = { 1 }, g = { { name = "sub", key = "itemID", coords = OTHER } } },
 	{ name = "last", key = "npcID", maps = { 1 } },
 } }) == "after@1 last@1 maps@1 npc@1", "a group covers its maps for its own content only")
+-- An Object which is only a provider gets the coords of the groups using it (AllTheThings.lua)
+do
+	local file = assert(io.open(root .. "/AllTheThings.lua", "rb"))
+	local source = file:read("*a"):gsub("\r\n", "\n")
+	file:close()
+	local first = assert(source:find("local function CreateObjectFromProviderReferences", 1, true))
+	local last = assert(source:find("app.CreateObjectFromProviderReferences =", first, true))
+	local env = setmetatable({ app = setmetatable({ ObjectIcons = { [5] = 1 } }, { __index = app }), CreateObject = function(t) return t end }, { __index = _G })
+	local Create = setfenv(assert(loadstring(source:sub(first, last - 1) .. "\nreturn CreateObjectFromProviderReferences")), env)()
+	local providers = { { "o", 5 } }
+	assert(#Create(5, { { providers = providers, coords = 23930481005420 } }).coords == 1, "a single point")
+	local coords = Create(5, { { providers = providers, coords = 23930481005420 }, { providers = providers, coords = { 14440744004340, 23930450005520 } } }).coords
+	assert(#coords == 3 and app.HasCoordOnMap(coords, 1444) and app.HasCoordOnMap(coords, 2393), "the points of every group")
+	assert(Create(5, { { providers = providers } }).coords == nil, "no coords without any")
+end
 print("packed-coords.lua: " .. total .. " assertions passed")
