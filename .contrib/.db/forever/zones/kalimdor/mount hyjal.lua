@@ -857,7 +857,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(95107, {	-- Deeproar Down
 				qg = 256627,	-- Elder Mistpaw <The Wise>
 				coord = { 21.4, 79.0, MAP.MOUNT_HYJAL },
-				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, FRIENDLY },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Chieftain Deeproar slain
@@ -1487,7 +1487,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(95108, {	-- Mystic Mix
 				qg = 256650,	-- Elder Pinespeaker
 				coord = { 21.6, 79.2, MAP.MOUNT_HYJAL },
-				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, FRIENDLY },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/2 Deadwood Death Mystic slain
@@ -1862,7 +1862,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(93832, {	-- Shatter the Stonewatchers
 				qg = 256627,	-- Elder Mistpaw <The Wise>
 				coord = { 21.4, 79.0, MAP.MOUNT_HYJAL },
-				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, FRIENDLY },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/6 Eternal Sentry slain
@@ -2620,7 +2620,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(95273, {	-- Water of Hyjal
 				qg = 256626,	-- Fennar Mossmane
 				coord = { 20.2, 78.2, MAP.MOUNT_HYJAL },
-				minReputation = { FACTION_BARKSKIN_BURROW, NEUTRAL },
+				minReputation = { FACTION_BARKSKIN_BURROW, FRIENDLY },
 				lvl = 54,
 				groups = {
 					objective(1, {	-- 0/1 Secrets of the depths discovered
