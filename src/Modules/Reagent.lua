@@ -274,7 +274,7 @@ do
 		if not Collector:CheckStatusForScan() then return end
 
 		Collector:UpdateStatus()
-		-- the ReagentsDB may have changed since the last scan (/att harvest-reagents)
+		-- the ReagentsDB may have changed since the last scan (opening a profession while debugging)
 		CraftedItemRecipes, RecipeReagents = nil, nil
 		wipe(Collector.InfoGroup.g)
 		local runner = Collector.Runner

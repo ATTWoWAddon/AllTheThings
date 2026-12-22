@@ -20,7 +20,11 @@ Retail needs more tables, because its newer recipes (Dragonflight and later) don
 - CraftingData has the item, or one item per quality in CraftingDataItemQuality: the lowest quality is written.
 - ModifiedCraftingSpellSlot has the reagent slots. Every item which fits a required slot (any quality) is a reagent of the
   recipe. Optional slots (finishing reagents, embellishments, missives...) aren't written.
-"/att harvest-reagents" collects the same data in game, which is a way to check this file (see Retail/Tradeskills.lua).
+Opening a profession while debugging collects the same data in game, which is a way to check this file (see
+Retail/Tradeskills.lua).
+
+Every recipe of a profession which has an item and reagents, but no source in ATT, is listed as a warning: it isn't in the
+file until it's sourced. Recipes in Never Implemented aren't listed, those in Unsorted are.
 """
 import collections
 import csv
@@ -79,8 +83,12 @@ def table(name, build):
         yield from csv.DictReader(io.TextIOWrapper(response, encoding="utf-8", newline=""))
 
 
-def sourced_recipes(compiled):
+def compiled_recipes(path):
     # Retail also has recipes which are only the spellID of the item which teaches them
+    return {int(match) for match in re.findall(r"(?:(?<![A-Za-z_])r\(|\bspellID=)(\d+)", read(path))}
+
+
+def sourced_recipes(compiled):
     files = glob.glob(os.path.join(ROOT, "db", compiled, "Categories", "*.lua"))
     if not files:
         raise SystemExit(f"db/{compiled} is not compiled, parse it first")
@@ -88,8 +96,26 @@ def sourced_recipes(compiled):
     recipes = set()
     for path in files:
         if os.path.basename(path) not in skipped:
-            recipes.update(int(match) for match in re.findall(r"(?:(?<![A-Za-z_])r\(|\bspellID=)(\d+)", read(path)))
+            recipes |= compiled_recipes(path)
     return recipes
+
+
+def warn_unsourced(flavour, compiled, build, sourced, crafted, with_reagents, names):
+    """Prints the profession recipes which can't be written because ATT has no source for them."""
+    # Category 11: professions, 9: secondary professions
+    professions = {int(row["ID"]): row["DisplayName_lang"] for row in table("SkillLine", build) if row["CategoryID"] in ("9", "11")}
+    skills = {
+        int(row["Spell"]): professions[int(row["SkillLine"])]
+        for row in table("SkillLineAbility", build)
+        if int(row["SkillLine"]) in professions
+    }
+    unimplemented = os.path.join("db", compiled, "Categories", "NeverImplemented.lua")
+    known = sourced | (compiled_recipes(unimplemented) if os.path.exists(os.path.join(ROOT, unimplemented)) else set())
+    missing = sorted((skills[recipe], recipe) for recipe in with_reagents if recipe in skills and recipe in crafted and recipe not in known)
+    if missing:
+        print(f"WARNING: {len(missing)} {flavour} recipes have no source in ATT and aren't written:")
+    for skill, recipe in missing:
+        print(f"  {skill}: recipe {recipe} -> item {crafted[recipe]} {names.get(crafted[recipe], '?')}")
 
 
 def consumed_by_use(folder, build):
@@ -218,8 +244,10 @@ def build_flavour(flavour):
     spell_reagents = list(table("SpellReagents", build))
     consumed = consumed_by_use(wago, build)
     reagents = build_reagents(sourced, spell_reagents, crafted, consumed)
+    with_reagents = {int(row["SpellID"]) for row in spell_reagents if any(int(row[f"ReagentCount_{index}"]) > 0 for index in range(8))}
     if flavour == "Retail":
         add_slot_reagents(reagents, sourced, crafted, build, slot_items)
+        with_reagents |= {int(row["SpellID"]) for row in table("ModifiedCraftingSpellSlot", build)}
     lines = [f"-- #if {preprocessor}"] if preprocessor else []
     lines += [
         "-- WARNING: THIS DOCUMENT IS DYNAMICALLY GENERATED. DO NOT MANUALLY UPDATE!",
@@ -233,6 +261,9 @@ def build_flavour(flavour):
         lines.append("-- The recipes which are only sourced in Season of Discovery")
         write_db(lines, "SeasonOfDiscoveryReagentsDB", season, names)
         print(f"Season of Discovery {build}: {summary(season)} more")
+        # What only Season of Discovery has isn't missing in Era
+        sourced |= sourced_recipes("VanillaSOD")
+    warn_unsourced(flavour, compiled, build, sourced, crafted, with_reagents, names)
     if preprocessor:
         lines.append("-- #endif")
     with open(os.path.join(ROOT, output), "w", encoding="utf-8", newline="\n") as file:

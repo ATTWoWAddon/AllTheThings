@@ -221,7 +221,7 @@ app:CreateWindow("Tradeskills", {
 		local MissingRecipes = {}
 		-- The harvested ReagentsDB in the Saved Variables, to replace the content of ReagentsDB.Retail.lua. It uses the readable
 		-- format of that file, [reagentItemID][recipeID] = { craftedItemID, reagentCount }, and starts with everything already known.
-		-- nil until something is harvested (/att harvest-reagents, or opening a profession while debugging)
+		-- nil until a profession is opened while debugging. ReagentsDB.py writes that file, this is a way to compare it with the game
 		local HarvestedReagents
 		local function StartReagentHarvest()
 			if HarvestedReagents then return end
@@ -336,27 +336,6 @@ app:CreateWindow("Tradeskills", {
 				end
 			end
 		end
-		local function HarvestRecipes()
-			StartReagentHarvest()
-			local Runner = self:GetRunner()
-			Runner.SetPerFrame(100);
-			local Run = Runner.Run;
-			for spellID in app.CachedFieldIDs("spellID") do
-				Run(CacheRecipeSchematic, spellID);
-			end
-			Runner.OnEnd(function()
-				app.print("Harvested all Sourced Recipes & Reagents => [Reagents]")
-			end);
-		end
-		-- Allows using /att harvest-reagents to collect all recipe data for ReagentDB
-		app.ChatCommands.Add("harvest-reagents", function(args)
-			HarvestRecipes()
-			return true
-		end, {
-			Category = "Maintenance",
-			"Usage : /att harvest-reagents",
-			L.TRADESKILLS_HARVEST_REAGENTS_DESC,
-		})
 		local function UpdateLocalizedCategories(self, updates)
 			if not updates.Categories then
 				-- app.PrintDebug("UpdateLocalizedCategories",self.lastTradeSkillID)

@@ -35,7 +35,7 @@ local env = setmetatable({
 }, { __index = _G })
 setfenv(assert(loadstring(read("/src/base.lua", "-- ReagentsDB[reagentItemID]", "if not app.ReagentsDB then"))), env)()
 local start, cache = setfenv(assert(loadstring(
-	read("/src/UI/Windows/Retail/Tradeskills.lua", "local MissingRecipes = {}", "local function HarvestRecipes()")
+	read("/src/UI/Windows/Retail/Tradeskills.lua", "local MissingRecipes = {}", "local function UpdateLocalizedCategories(")
 	.. "\nreturn StartReagentHarvest, CacheRecipeSchematic")), env)()
 
 cache(100)
