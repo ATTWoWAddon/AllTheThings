@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Todas as instâncias",	-- TODO: verify it.
 		ru = "Все подземелья",	-- TODO: verify it.
 		cn = "所有副本",	-- TODO: verify it.
-		tw = "所有副本",	-- TODO: verify it.
+		tw = "所有副本",
 	},
 })
