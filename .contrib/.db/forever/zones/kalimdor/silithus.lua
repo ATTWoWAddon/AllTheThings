@@ -1052,6 +1052,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
 				lvl = 53,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 			}),
 			q(9415, {	-- Report to Marshal Bluewall
 				qg = 17082,	-- Rifleman Torrig
@@ -1105,6 +1106,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 50.8, 69.5, MAP.SILITHUS },
 				races = HORDE_ONLY,
 				lvl = 53,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 				sym = {{ "select", "itemID",
 					13446,	-- Major Healing Potion
 					13444,	-- Major Mana Potion
