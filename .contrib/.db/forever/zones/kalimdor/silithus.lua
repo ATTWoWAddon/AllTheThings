@@ -59,20 +59,20 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			prof(SKINNING, {
 				i(20501, {	-- Heavy Silithid Carapace
 					crs = {
-						11723,	-- Hive'Ashi Sandstalker
-						11730,	-- Hive'Regal Ambusher
-						11734,	-- Hive'Regal Hive Lord
-						15323,	-- Hive'Zara Sandstalker
-						11728,	-- Hive'Zora Reaver
+					11723,	-- Hive'Ashi Sandstalker
+					11730,	-- Hive'Regal Ambusher
+					11734,	-- Hive'Regal Hive Lord
+					15323,	-- Hive'Zara Sandstalker
+					11728,	-- Hive'Zora Reaver
 					},
 				}),
 				i(20500, {	-- Light Silithid Carapace
 					crs = {
-						13136,	-- Hive'Ashi Drone
-						11698,	-- Hive'Ashi Stinger
-						11724,	-- Hive'Ashi Swarmer
-						11732,	-- Hive'Regal Spitfire
-						11727,	-- Hive'Zora Wasp
+					13136,	-- Hive'Ashi Drone
+					11698,	-- Hive'Ashi Stinger
+					11724,	-- Hive'Ashi Swarmer
+					11732,	-- Hive'Regal Spitfire
+					11727,	-- Hive'Zora Wasp
 					},
 				}),
 				i(20498),	-- Silithid Chitin
@@ -466,25 +466,6 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					20460,	-- Brann Bronzebeard's Lost Letter (QS!)
 					20461,	-- Brann Bronzebeard's Lost Letter (QS!)
 				},
-				crs = {
-					13301,	-- Hive'Ashi Ambusher
-					11722,	-- Hive'Ashi Defender
-					13136,	-- Hive'Ashi Drone
-					11723,	-- Hive'Ashi Sandstalker
-					11698,	-- Hive'Ashi Stinger
-					11724,	-- Hive'Ashi Swarmer
-					11721,	-- Hive'Ashi Worker
-					11730,	-- Hive'Regal Ambusher
-					11731,	-- Hive'Regal Burrower
-					11734,	-- Hive'Regal Hive Lord
-					11733,	-- Hive'Regal Slavemaker
-					11732,	-- Hive'Regal Spitfire
-					11729,	-- Hive'Zora Hive Sister
-					11728,	-- Hive'Zora Reaver
-					11726,	-- Hive'Zora Tunneler
-					11727,	-- Hive'Zora Wasp
-					11725,	-- Hive'Zora Waywatcher
-				},
 				lvl = 58,
 				groups = {
 					i(20723),	-- Brann's Trusty Pick
@@ -499,33 +480,33 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 					objective(1, {	-- 0/1 Hive'Ashi Silithid Brain
 						provider = { "i", 20457 },	-- Hive'Ashi Silithid Brain
 						crs = {
-							13301,	-- Hive'Ashi Ambusher
-							11722,	-- Hive'Ashi Defender
-							13136,	-- Hive'Ashi Drone
-							11723,	-- Hive'Ashi Sandstalker
-							11698,	-- Hive'Ashi Stinger
-							11724,	-- Hive'Ashi Swarmer
-							11721,	-- Hive'Ashi Worker
+						13301,	-- Hive'Ashi Ambusher
+						11722,	-- Hive'Ashi Defender
+						13136,	-- Hive'Ashi Drone
+						11723,	-- Hive'Ashi Sandstalker
+						11698,	-- Hive'Ashi Stinger
+						11724,	-- Hive'Ashi Swarmer
+						11721,	-- Hive'Ashi Worker
 						},
 					}),
 					objective(2, {	-- 0/1 Hive'Zora Silithid Brain
 						provider = { "i", 20458 },	-- Hive'Zora Silithid Brain
 						crs = {
-							11729,	-- Hive'Zora Hive Sister
-							11728,	-- Hive'Zora Reaver
-							11726,	-- Hive'Zora Tunneler
-							11727,	-- Hive'Zora Wasp
-							11725,	-- Hive'Zora Waywatcher
+						11729,	-- Hive'Zora Hive Sister
+						11728,	-- Hive'Zora Reaver
+						11726,	-- Hive'Zora Tunneler
+						11727,	-- Hive'Zora Wasp
+						11725,	-- Hive'Zora Waywatcher
 						},
 					}),
 					objective(3, {	-- 0/1 Hive'Regal Silithid Brain
 						provider = { "i", 20459 },	-- Hive'Regal Silithid Brain
 						crs = {
-							11730,	-- Hive'Regal Ambusher
-							11731,	-- Hive'Regal Burrower
-							11734,	-- Hive'Regal Hive Lord
-							11733,	-- Hive'Regal Slavemaker
-							11732,	-- Hive'Regal Spitfire
+						11730,	-- Hive'Regal Ambusher
+						11731,	-- Hive'Regal Burrower
+						11734,	-- Hive'Regal Hive Lord
+						11733,	-- Hive'Regal Slavemaker
+						11732,	-- Hive'Regal Spitfire
 						},
 					}),
 				},
@@ -2502,6 +2483,27 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(20461, {	-- Brann Bronzebeard's Lost Letter
+				crs = {
+					13301,	-- Hive'Ashi Ambusher
+					11722,	-- Hive'Ashi Defender
+					13136,	-- Hive'Ashi Drone
+					11723,	-- Hive'Ashi Sandstalker
+					11698,	-- Hive'Ashi Stinger
+					11724,	-- Hive'Ashi Swarmer
+					11721,	-- Hive'Ashi Worker
+					11730,	-- Hive'Regal Ambusher
+					11731,	-- Hive'Regal Burrower
+					11734,	-- Hive'Regal Hive Lord
+					11733,	-- Hive'Regal Slavemaker
+					11732,	-- Hive'Regal Spitfire
+					11729,	-- Hive'Zora Hive Sister
+					11728,	-- Hive'Zora Reaver
+					11726,	-- Hive'Zora Tunneler
+					11727,	-- Hive'Zora Wasp
+					11725,	-- Hive'Zora Waywatcher
+				},
+			}),
 			i(20404, {	-- Encrypted Twilight Text
 				crs = {
 					15308,	-- Twilight Prophet <Twilight's Hammer>
