@@ -7015,7 +7015,7 @@ s(317948,287076,{awp=16001,b=1,f=36})}}),
 q(9416,{coords={
 [1451]={{49,36.7}}},isBreadcrumb=1,lvl=53,nextQuests={9422},qgs={17081},r=1,u=1}),
 q(9415,{coords={
-[1451]={{50.7,34.7}}},isBreadcrumb=1,lvl=53,nextQuests={9419},qgs={17082},r=2}),
+[1451]={{50.7,34.7}}},isBreadcrumb=1,lvl=53,nextQuests={9419},qgs={17082},r=2,u=1}),
 q(8352,{coords={
 [1451]={{48.6,37.8}}},lvl=54,minReputation={609,21000},qgs={15306},sourceQuests={8351},u=1,g={
 qo(1,{cost={{"i",20515,1}}}),
@@ -7024,7 +7024,7 @@ i(20721,{f=52,lvl=60}),
 s(164448,20722,{f=31}),
 s(164447,20720,{f=20})}})}}),
 q(9419,{coords={
-[1451]={{33.3,51.1}}},lvl=53,qgs={17080},r=2,sourceQuests={9415},sym={{"select","itemID",13446,13444}},g={
+[1451]={{33.3,51.1}}},lvl=53,qgs={17080},r=2,sourceQuests={9415},sym={{"select","itemID",13446,13444}},u=1,g={
 qo(1,{providers={{"o",181597},{"o",181598}}})}}),
 q(9422,{coords={
 [1451]={{50.8,69.5}}},lvl=53,qgs={17079},r=1,sourceQuests={9416},sym={{"select","itemID",13446,13444}},u=1,g={

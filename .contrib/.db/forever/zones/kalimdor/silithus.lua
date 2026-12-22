@@ -1060,6 +1060,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
 				lvl = 53,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 			}),
 			q(8352, {	-- Scepter of the Council
 				sourceQuest = 8351,	-- Bor Wishes to Speak
@@ -1087,6 +1088,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 33.3, 51.1, MAP.SILITHUS },
 				races = ALLIANCE_ONLY,
 				lvl = 53,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 				sym = {{ "select", "itemID",
 					13446,	-- Major Healing Potion
 					13444,	-- Major Mana Potion
