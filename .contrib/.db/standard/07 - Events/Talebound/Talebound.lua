@@ -427,6 +427,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288977, {	-- Hero Mistcrest Pouch
 							sourceAchievement = 64436,	-- Traveler's Purse Exchanged
+							questID = 100348,
 						}),
 						i(288978, {	-- Hero Mistcrest Pouch
 							sourceAchievement = 64437,	-- Traveler's Cache Exchanged (60000 Ducats)
@@ -467,6 +468,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288963, {	-- Venomstone Cache
 							sourceAchievement = 64428,	-- Veteran: The Final Confrontation's Conclusion
+							questID = 100337,
 						}),
 						i(288968, {	-- Voidlight Marl Crystal
 							sourceAchievement = 64440,	-- The Antiquarian's Chapter Complete
