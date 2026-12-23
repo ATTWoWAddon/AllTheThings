@@ -23,18 +23,20 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 					i(202061),	-- Empty Fish Barrel
 				},
 			}),
+			i(202072, {	-- Frigid Floe Fish
+				description = "You'll need 100 of these fish. They can be found in open waters in the Azure Span. After using them with the barrel, you'll receive a Half-Filled Fish Barrel.",
+				coord = { 12.4, 50.0, THE_AZURE_SPAN },
+			}),
 			i(202061, {	-- Step 3: Fill the Barrel
 				name = "Step 3: Fill the Barrel",
 				description = "Time to go fishing! You'll need to fill up the barrel with various fish from around The Dragon Isles.",
 				sourceQuests = { 72676 },	-- Step 1: Dance, Dance 'Til You're Dead
 				requireSkill = FISHING,
 				cost = { { "i", 202072, 100 } },	-- 100x Frigid Floe Fish
-				groups = {
-					i(202072, {	-- Frigid Floe Fish
-						description = "You'll need 100 of these fish. They can be found in open waters in the Azure Span. After using them with the barrel, you'll receive a Half-Filled Fish Barrel.",
-						coord = { 12.4, 50.0, THE_AZURE_SPAN },
-					}),
-				},
+			}),
+			i(202073, {	-- Calamitous Carp
+				description = "You'll need 25 of these fish. Keep in mind, they're rarer drops, so this will take longer than the Frigid Floe Fish.",
+				coord = { 35.8, 64.6, THE_WAKING_SHORES },
 			}),
 			i(202066, {	-- Step 4: Keep Filling the Barrel
 				name = "Step 4: Keep Filling the Barrel",
@@ -42,12 +44,10 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				sourceQuests = { 72676 },	-- Step 1: Dance, Dance 'Til You're Dead
 				requireSkill = FISHING,
 				cost = { { "i", 202073, 25 } },	-- 25x Calamitous Carp
-				groups = {
-					i(202073, {	-- Calamitous Carp
-						description = "You'll need 25 of these fish. Keep in mind, they're rarer drops, so this will take longer than the Frigid Floe Fish.",
-						coord = { 35.8, 64.6, THE_WAKING_SHORES },
-					}),
-				},
+			}),
+			i(202074, {	-- Kingfin, the Wise Whiskerfish
+				description = "Just one! But it'll take a while. Having good Perception on your Profession gear may help.",
+				coord = { 56.0, 44.5, THALDRASZUS },
 			}),
 			hqt(72808, {	-- Step 5: One Last Fish
 				name = "Step 5: One Last Fish",
@@ -56,10 +56,6 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				cost = { { "i", 202074, 1 } },	-- 1x Kingfin, the Wise Whiskerfish
 				requireSkill = FISHING,
 				groups = {
-					i(202074, {	-- Kingfin, the Wise Whiskerfish
-						description = "Just one! But it'll take a while. Having good Perception on your Profession gear may help.",
-						coord = { 56.0, 44.5, THALDRASZUS },
-					}),
 					i(202068),	-- Brimming Fish Barrel
 				},
 			}),

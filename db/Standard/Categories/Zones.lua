@@ -105019,15 +105019,16 @@ crit(50031,{achID=14313,id=1})}}),
 o(354646,{coords=15650529003720,description="The path to get up to the treasure starts at |cFFFFFFFF50.6, 38.8|r.",questID=61065,g={
 p(2909,{b=1,itemID=180642,npcID=171238,spellID=334157}),
 crit(50033,{achID=14313,id=3})}}),
+ah(355041,{type="o",g={
 o(355041,{coords=15650638003750,cost={{"i",180753,1}},cr=171349,description="Combine the |cff1eff00Diary of the Night|r, |cff1eff00Gardener's Basket|r, |cff1eff00Gardener's Hammer|r, |cff1eff00Gardener's Flute|r, and |cff1eff00Gardener's Wand|r to create |cff0070ddTwinklestar's Gardening Toolkit|r. Take the toolkit to Twinklestar at |cFFFFFFFF63.8, 37.5|r. He will grant you the \"Moonsight\" buff, allowing you to see the treasure behind him.",questID=61074,g={
+mnt(334352,{b=1,itemID=180731,lvl=10}),
+crit(50039,{achID=14313,id=9})}}),
 i(180759,{b=1,coords=15650390005690,spellID=334397}),
 i(180758,{b=1,coords=15650403005260,spellID=334397}),
 i(180756,{b=1,coords=15650384005800,spellID=334397}),
 i(180754,{b=1,coords=15650397005430,spellID=334397}),
 i(180757,{b=1,coords=15650388006010,spellID=334397}),
-i(180753,{b=1,coords=15650638003750,cost={{"i",180757,1},{"i",180754,1},{"i",180756,1},{"i",180758,1},{"i",180759,1}}}),
-mnt(334352,{b=1,itemID=180731,lvl=10}),
-crit(50039,{achID=14313,id=9})}}),
+i(180753,{b=1,coords=15650638003750,cost={{"i",180757,1},{"i",180754,1},{"i",180756,1},{"i",180758,1},{"i",180759,1}}})}}),
 o(355000,{coords=15650361006520,cost={{"i",180652,1}},description="You need to dispel the barrier with |cff0070ddFae Dreamcatcher|r, which you create by combining |cff1eff00Enchanted Bough|r, and |cff1eff00Fae Ornament|r, and |cff1eff00Raw Dream Fibers|r.",questID=61110,g={
 s(112333,179549,{b=1,f=23,lvl=48}),
 p(2914,{b=1,itemID=180637,npcID=171225,spellID=334151}),
@@ -110178,10 +110179,11 @@ crit(50082,{achID=14314,id=7})}}),
 n(173488,{coords=15250573004330,cost={{"c",1820,99}},questID=62063,g={
 p(3009,{b=1,itemID=182612,npcID=173531,spellID=339668}),
 crit(50078,{achID=14314,id=3})}}),
+ah(352703,{type="o",g={
 o(352703,{coords=15250385003990,cost={{"i",179823,1}},description="Read the |cFFFFFFFFNote What Says Where You Put The Key|r near the treasure to figure out where the key is.\n\n- 'By one of those big lamps' = |cFFFFFFFF43.8, 41.4|r / |cFFFFFFFF41.6, 41.2|r\n- 'In another storehouse' = |cFFFFFFFF38.2, 43.7|r",isDaily=1,questID=60579,g={
 i(180379,{b=1,requireSkill=197}),
 s(112985,180401,{b=1,f=25,lvl=48}),
-s(114311,182723,{b=1,f=6,loc=41,lvl=48}),
+s(114311,182723,{b=1,f=6,loc=41,lvl=48})}}),
 i(179823,{b=1,coords={15250382004370,15250414003850,15250429004150,15250433004470,15250436003810,15250439004150,15250442004410,15250447003880},spellID=329044})}}),
 o(353792,{coords={15250570006970,15250582007120,15250583006780,15250595007030,15250598007870,15250602007960,15250613007580,15250619007510,15250620007970,15250756006880,15250766006760,15250768006470,15250770006910,15250775006780,15250778007100,15250781006640,15250781006650},isDaily=1,g={
 s(112978,180393,{b=1,f=5,loc=41,lvl=48}),
@@ -126186,14 +126188,15 @@ s(187748,205981,{f=25})}}),
 o(396339,{coords=21330567004870,cr=203225,description="Go to his position, he will fly up a bit, go under his shadow on earth and 'help' him until he get 5 stacks of buff. After that - he will fly around a bit and reveal pouch.",questID=75320,g={
 i(205191,{b=1,f=53,lvl=70,spellID=408607})}}),
 o(401828,{coords=21330642007500,description="Use the console nearby and solve the puzzle to unlock.",questID=75745,sourceQuest=72964}),
+ah(388911,{type="o",g={
 o(388911,{coords=21330431008260,cost={{"i",204323,1}},description="Must catch the Thieving Rock Mouse 5 times for the key to open the chest",questID=74995,g={
+crit(59227,{achID=17786,id=8})}}),
 hqt(75526,{coords=21330430008260,providers={{"n",203073}}}),
 hqt(75527,{coords=21330421008020,providers={{"n",204277}},sourceQuest=75526}),
 hqt(75534,{coords=21330417008150,providers={{"n",204279}},sourceQuest=75527}),
 hqt(75535,{coords=21330428008220,providers={{"n",204280}},sourceQuest=75534}),
 h(-405,{coords=21330437008390,providers={{"n",204289}},sourceQuest=75535,g={
-i(204323,{spellID=404320})}}),
-crit(59227,{achID=17786,id=8})}}),
+i(204323,{spellID=404320})}})}}),
 o(385586,{coords=21330474004860,g={
 crit(58828,{achID=17567,id=3})}}),
 o(386086,{coords=21330323003940,description="You'll need to pick up 3x stacks of a Insidious Insight debuff from Seething Orbs located in the Zaqali Caldera (Plot coords in Debug).\n\nWarning: While you may click each Seething Orb with multiple players, when the first player clicks the Seething Cache, the debuff will be removed from all nearby players and the cache itself will be gone!",questID=73410,g={
@@ -141946,31 +141949,34 @@ o(617534,{coords=23950446004560,questID=93908,g={
 i(265828),
 de(14583,{description="Complete any quest after looting the 'Gilded Armillary Sphere' to automatically collect this item.",itemID=262453,spellID=1280666}),
 crit(111475,{achID=61960,id=5})}}),
+ah(617881,{type="o",g={
 o(617881,{coords=23930243006930,cost={{"i",263870,1}},questID=93967,g={
 p(5003,{b=1,itemID=267838,npcID=259728,spellID=1281048}),
+crit(111471,{achID=61960,id=1})}}),
 n(257049,{coords=23930242006950,cost={{"i",265674,1}},questID=94626}),
 o(620206,{coords=23930241006950,g={
-i(263870,{b=1,spellID=1270733})}}),
-crit(111471,{achID=61960,id=1})}}),
+i(263870,{b=1,spellID=1270733})}})}}),
+ah(587307,{type="o",g={
 o(587307,{coords=23950405006100,cost={{"i",256397,1},{"i",256232,10}},questID=93061,g={
 de(8875,{itemID=251912,spellID=1253498}),
+crit(111478,{achID=61960,id=8})}}),
 n(251405,{coords=23950408006050,g={
 i(256397,{b=1})}}),
 o(587443,{type="AsGenericObjectContainer",g={
 i(256232,{b=1}),
 o(587443,{type="AsSubGenericObject"}),
 o(626983,{type="AsSubGenericObject"}),
-o(626987,{type="AsSubGenericObject"})}}),
-crit(111478,{achID=61960,id=8})}}),
+o(626987,{type="AsSubGenericObject"})}})}}),
+ah(613252,{type="o",g={
 o(613252,{coords=23950389007610,cost={{"i",258769,1},{"i",258770,1},{"i",258768,1}},description="Pick up the torch and find three keys in your general area.",questID=93456,g={
 de(1173,{itemID=243106,spellID=1234639}),
+crit(111472,{achID=61960,id=2})}}),
 o(613269,{coords=23950376007480,g={
 i(258768,{b=1})}}),
 o(613272,{coords=23950403007580,g={
 i(258770,{b=1})}}),
 o(613271,{coords=23950385007350,g={
-i(258769,{b=1})}}),
-crit(111472,{achID=61960,id=2})}})}}),
+i(258769,{b=1})}})}})}}),
 ah(62104,{type="a",g={
 o(613850,{coords=23950578005090,questID=93562,g={
 crit(111832,{achID=62104,id=5})}}),
@@ -146210,10 +146216,11 @@ crit(111870,{achID=62126,id=7})}}),
 o(618016,{coords={24440522003120,24440533003220},description="Enter through the Portcullis on the left side.",qg=257141,questID=93996,g={
 de(14597,{itemID=262467,spellID=1268861}),
 crit(111868,{achID=62126,id=5})}}),
+ah(572819,{type="o",g={
 o(572819,{coords=24050258006730,cost={{"i",251519,1}},description="Drink the Potion of Dissociation from the nearby table in order to be able to see the Key.",questID=92414,g={
+crit(111864,{achID=62126,id=2})}}),
 o(572906,{coords=24050260006870,g={
-i(251519,{b=1,spellID=401840})}}),
-crit(111864,{achID=62126,id=2})}})}}),
+i(251519,{b=1,spellID=401840})}})}})}}),
 ah(62104,{type="a",g={
 o(618558,{coords=24050405005860,questID=94395,g={
 crit(111836,{achID=62104,id=19})}}),
