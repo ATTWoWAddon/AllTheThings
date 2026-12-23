@@ -29,6 +29,7 @@ local function BuildReagents(group)
 		sourceIgnored = true,
 		skipFull = true,
 		SortPriority = -2.35,
+		OnUpdate = app.Modules.Costs.UpdateTotalsHeader,
 		g = {},
 		OnClick = app.UI.OnClick.OnlySortingRightClick,
 	});
@@ -47,7 +48,8 @@ local function BuildReagents(group)
 		-- if the Window itself has it assigned, instead of trying to determine if the Window matches the Event Window
 		local function RefreshIfExisting(window, suffix)
 			-- app.PrintDebug("Reagent.TC.Refresh?",window and window.Suffix,window and window.__RefreshReagentCollector,window and window.data._fillcomplete)
-			if window and window.__RefreshReagentCollector then
+			-- (nothing to work out while the header is hidden, see the Total Cost header)
+			if window and window.__RefreshReagentCollector and app.Modules.Costs.ShowPopoutTotals() then
 				window.__RefreshReagentCollector:BeginNewScan()
 			end
 		end

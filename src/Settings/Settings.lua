@@ -479,6 +479,7 @@ local TooltipSettingsBase = {
 		["Currencies"] = true,
 		["QuestChain:Layout"] = "flat",
 		["Popout:AvailableFrom"] = true,
+		["Popout:Totals"] = true,
 		["WorldQuestsList:Currencies"] = true,
 		["SocialProgress"] = true,
 

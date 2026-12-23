@@ -1185,6 +1185,19 @@ local function BuildCost(group)
 	app.NestObject(group, costGroup, nil, 1);
 end
 
+-- Whether popouts show their Total Cost and Total Reagents headers (also used by the Reagents Module)
+local function ShowPopoutTotals()
+	return app.Settings:GetTooltipSetting("Popout:Totals")
+end
+api.ShowPopoutTotals = ShowPopoutTotals
+-- OnUpdate of those headers: hides them while the setting is off, so popouts which are already open follow it as well.
+-- While it is on, nothing is returned and the header is updated like any other group
+api.UpdateTotalsHeader = function(data)
+	if ShowPopoutTotals() then return end
+	data.visible = false
+	return true
+end
+
 local RefreshCollectorHooked
 -- Begins an async operation using a Runner to progressively accumulate the entirety of the 'cost'/'provider'
 -- information contained by all groups within the provided 'group'
@@ -1198,6 +1211,7 @@ local function BuildTotalCost(group)
 		sourceIgnored = true,
 		skipFull = true,
 		SortPriority = -2.4,
+		OnUpdate = api.UpdateTotalsHeader,
 		g = {},
 		OnClick = app.UI.OnClick.OnlySortingRightClick,
 	});
@@ -1216,7 +1230,8 @@ local function BuildTotalCost(group)
 		-- if the Window itself has it assigned, instead of trying to determine if the Window matches the Event Window
 		local function RefreshIfExisting(window, suffix)
 			-- app.PrintDebug("Cost.TC.Refresh?",window and window.Suffix,window and window.__RefreshCostCollector,window and window.data._fillcomplete)
-			if window and window.__RefreshCostCollector then
+			-- (nothing to work out while the header is hidden: turning the setting on updates the popouts, which scans them)
+			if window and window.__RefreshCostCollector and ShowPopoutTotals() then
 				window.__RefreshCostCollector:BeginNewScan()
 			end
 		end

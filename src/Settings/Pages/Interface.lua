@@ -4,7 +4,8 @@ local L, settings = app.L, app.Settings;
 -- Settings: Interface Page (the ATT lists; tooltips have their own page)
 local child = settings:CreateOptionsPage(L.INTERFACE_PAGE, appName);
 
--- Only popouts (dynamic windows) can show the Also Available From header, so only they need an update
+-- Only popouts (dynamic windows) can show the Also Available From, Total Cost and Total Reagents headers, so only they
+-- need an update
 local function UpdatePopouts()
 	for _,window in pairs(app.Windows) do
 		if window.dynamic and window:IsVisible() then window:Update(true); end
@@ -51,6 +52,7 @@ settings.CreateOptionSections(child, {
 			{ value = "upon", text = rawget(L, "QUEST_CHAIN_LAYOUT_UPON") or "Upon Completion" },
 		} },
 		{ type = "check", key = "Popout:AvailableFrom", advanced = true, text = L.POPOUT_AVAILABLE_FROM_CHECKBOX, tooltip = L.POPOUT_AVAILABLE_FROM_CHECKBOX_TOOLTIP, OnChanged = UpdatePopouts },
+		{ type = "check", key = "Popout:Totals", text = rawget(L, "POPOUT_TOTALS_CHECKBOX") or "Show Total Cost & Reagents", tooltip = rawget(L, "POPOUT_TOTALS_CHECKBOX_TOOLTIP") or "Enable this option if you want popouts to list the Total Cost and Total Reagents of everything in them.\n\nThis does not affect the Cost of the Thing itself.", OnChanged = UpdatePopouts },
 		{ type = "check", key = "Sort:Progress", advanced = true, text = L.SORT_BY_PROGRESS_CHECKBOX, tooltip = L.SORT_BY_PROGRESS_CHECKBOX_TOOLTIP },
 		-- (the Dynamic Categories style is on the Windows page, next to the layout of each window)
 	} },
