@@ -164,6 +164,7 @@ index.
 | [fill-sub-fillers.lua](../../tests/fill-sub-fillers.lua) | [Sub-Fillers](../../src/Modules/Fill.lua) follow their parent in order and require both settings to be enabled in the same scope. |
 | [packed-coords.lua](../../tests/packed-coords.lua) | [Coordinate readers][table] accept packed and mixed points. [Map caching][cache] avoids duplicates and [provider objects][startup] inherit coordinates. |
 | [single-ids.lua](../../tests/single-ids.lua) | [Single IDs and lists][table] agree across [merging](../../src/DataHandling.lua), [quest resolution][base], [caching][cache], and the [Parser field mapping][export]. |
+| [combat-object-tooltip.lua](../../tests/combat-object-tooltip.lua) | [Object tooltips in combat](../../src/Modules/Tooltip.lua) show only the nearest of several Objects with the same name, and all of them when it is unknown. |
 | [sort-secret-values.lua](../../tests/sort-secret-values.lua) | [String sorting](../../lib/Sort.lua) avoids lowercasing values marked secret by the fixture. |
 
 ### Profiles and windows

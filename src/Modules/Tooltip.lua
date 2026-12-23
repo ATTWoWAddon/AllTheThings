@@ -1096,9 +1096,22 @@ do
 				-- "Object #123" is the placeholder for an Object without a known name
 				if name and not name:find("^Object #") then return name end
 			end,
+			-- Objects often share a name on one map (e.g. the four Stones of Binding in Blasted Lands). Out of combat only
+			-- the one nearest to the player is shown, so do the same here; ATT's own names aren't secret.
+			GetBestID = GetBestObjectIDForName,
 			Candidates = {}, Builds = {}, Retry = {},
 		},
 	}
+	-- The text to show for a candidate. When several IDs share its name, that's the block of the best of them right now
+	-- (the player moves between hovers, so it can't be decided when the candidates are built), or every ID's rows if the
+	-- kind can't tell which one is best.
+	local function GetBlock(kind, candidate)
+		local blocks = candidate.blocks
+		if blocks and kind.GetBestID then
+			return blocks[kind.GetBestID(candidate.names[1])] or candidate
+		end
+		return candidate
+	end
 	-- Builds still in progress, per map. Each hover only searches NPCs for BUILD_BUDGET_MS and continues on the next
 	-- hover: the tooltip runs inside Blizzard's tooltip handler, where a full build of a large instance (e.g. right after
 	-- a boss kill refreshed the collection data) runs into the "script ran too long" limit.
@@ -1165,6 +1178,8 @@ do
 						local right = #rights > 0 and table_concat(rights, "\n") or nil
 						local secretName = issecretvalue(name)
 						local named = not secretName and byName[name]
+						-- This ID's own text, for names that end up shared by IDs with different text (see GetBlock)
+						if named then named.ownBlocks[npcID] = { left = left, right = right, summary = summary } end
 						if candidate then
 							-- A second ID with the same text: show the shared text without any one Creature ID
 							-- (a block merged by name already holds this text, so it stays as it is)
@@ -1178,6 +1193,7 @@ do
 							named.left = named.left and left and (named.left .. "\n" .. left) or named.left or left
 							named.right = named.right and right and (named.right .. "\n" .. right) or named.right or right
 							named.merged = true
+							named.blocks = named.ownBlocks
 							named.progress = named.progress + (group.progress or 0)
 							named.total = named.total + (group.total or 0)
 							if named.total > 0 then
@@ -1194,6 +1210,7 @@ do
 								summary = summary,
 								progress = group.progress or 0,
 								total = group.total or 0,
+								ownBlocks = { [npcID] = { left = left, right = right, summary = summary } },
 								-- A secret name can't be merged with others of the same name, so several blocks may show
 								-- for one unit; start each on its own line so they don't run together
 								separator = secretName and "\n" or "",
@@ -1260,14 +1277,15 @@ do
 				return
 			end
 			CompareRefusals = 0
-			if candidate.left then
+			local block = GetBlock(kind, candidate)
+			if block.left then
 				anyText = true
-				leftOutput = leftOutput .. DisplayFragment(gate, candidate.separator .. candidate.left)
-				rightOutput = rightOutput .. DisplayFragment(gate, candidate.separator .. (candidate.right or " "))
+				leftOutput = leftOutput .. DisplayFragment(gate, candidate.separator .. block.left)
+				rightOutput = rightOutput .. DisplayFragment(gate, candidate.separator .. (block.right or " "))
 			end
-			if candidate.summary then
+			if block.summary then
 				anySummary = true
-				summaryOutput = summaryOutput .. DisplayFragment(gate, (candidate.separator ~= "" and " " or "") .. candidate.summary)
+				summaryOutput = summaryOutput .. DisplayFragment(gate, (candidate.separator ~= "" and " " or "") .. block.summary)
 			end
 		end
 		-- Progress on the first row, next to the unit name (the name row's own text is secret, so it isn't measured).
