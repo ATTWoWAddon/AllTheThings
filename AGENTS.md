@@ -67,7 +67,8 @@ PRs changing ATT data must also include a `Data Sources` section as described be
 
 ## Sources for Data Changes
 
-- Every data addition, correction, or removal must be supported by an in-game screenshot, an ATT Contribute data export (`Contributor Report`), a Wowhead page, or a Wago DB2 record (`wago.tools`).
+- Every data addition, correction, or removal requires evidence. The standard sources are an in-game screenshot, an ATT Contribute data export (`Contributor Report`), a Wowhead page, or a Wago DB2 record (`wago.tools`).
+- You may also cite an official website solely to verify a brand name, the name of a collaboration event, or the title of a creative work. Link directly to the page showing that name or title in the relevant language. All other details, including event dates, rewards, and game mechanics, still require a standard source.
 - When citing Wowhead or Wago, include a direct link to the relevant page or record in the PR or related issue.
 - For Wago, identify the DB2 table, record ID, and client build in the link or accompanying text. Include the locale for localized data.
 - Attach the evidence directly to the PR or related issue, or link to accessible evidence. If evidence is attached to an issue, link that issue from the PR and identify the relevant attachment or report.
@@ -88,6 +89,7 @@ PRs changing ATT data must also include a `Data Sources` section as described be
 
 ## Data Sources
 - [Affected IDs, relevant version/context, and evidence (screenshot, Contributor Report, direct Wowhead link, or direct Wago DB2 link)]
+[Direct links to official websites are also accepted for brand names, collaboration event names, and titles of creative works only.]
 [Omit this section when the PR changes no ATT data.]
 
 ## AI Assistance
@@ -103,3 +105,4 @@ AI assistance was used with `[actual model name(s)]` for [implementation, analys
 ```
 
 For data-related issues, include the affected IDs, versions, and context described in [Sources for Data Changes](#sources-for-data-changes). Attach or link to an in-game screenshot or Contributor Report, or link directly to the relevant Wowhead page or Wago DB2 record.
+You may also link directly to an official website solely to verify a brand name, the name of a collaboration event, or the title of a creative work.
