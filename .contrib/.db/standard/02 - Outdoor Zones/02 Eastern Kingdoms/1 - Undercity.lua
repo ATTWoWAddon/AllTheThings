@@ -675,7 +675,6 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 					objective(2, {	-- 0/1 Corpse Worm
 						provider = { "i", 69907 },	-- Corpse Worm
 					}),
-					i(69907),	-- Corpse Worm
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),

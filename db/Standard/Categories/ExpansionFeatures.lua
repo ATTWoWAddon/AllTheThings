@@ -2696,7 +2696,6 @@ q(30157,{coords=3710584004460,isDaily=1,lvl=10,maxReputation={1271,42000},minRep
 qo(1,{coords=3710652003200,providers={{"i",78947},{"n",58220},{"n",58243},{"n",58244}}})}}),
 q(30156,{coords=3710574004530,isDaily=1,lvl=10,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671,65672,65673,65674,65724},sourceQuest=30142,g={
 qo(1,{coords=3710668002760,cr=58218,providers={{"i",79027},{"i",79028}}}),
-i(79027,{cost={{"i",79028,5}},spellID=110455}),
 i(79028,{coords=3710684002640,cr=58219,spellID=110456})}}),
 q(30147,{coords=3710573004510,isDaily=1,lvl=10,maxReputation={1271,42000},minReputation={1271,9000},qg=58413,requireSkill=794,sourceQuest=30142,g={
 qo(1,{cr=62596,providers={{"i",79049}},requireSkill=794})}}),
@@ -15290,8 +15289,7 @@ i(139317,{c={4}}),
 i(139316,{c={4}}),
 i(139318,{c={4}})}})}}),
 q(42678,{c={4},coords=6410404005290,lvl=45,maps={751,752,753,754,755,756},qg=110164,sourceQuests={43251,43252},g={
-qo(1,{c={4},cr=98970,providers={{"i",139319}}}),
-i(139319,{c={4}})}}),
+qo(1,{c={4},cr=98970,providers={{"i",139319}}})}}),
 q(42680,{c={4},coords=6260409007550,lvl=45,qg=98102,sourceQuest=42678,g={
 s(81018,139746,{b=1,c={4},f=5,loc=43,lvl=45}),
 i(139506,{b=1,f=55}),
@@ -15919,8 +15917,6 @@ q(43335,{c={3},coords=6500367003540,lvl=10,qg=107425,sourceQuest=42390,g={
 qo(3,{c={3},providers={{"n",110075}}}),
 qo(5,{c={3},coords={6500355004060,6500358003770,6500367003640,6500370003860,6500371003760},providers={{"i",137609},{"o",251615},{"o",251969}}}),
 qo(6,{c={3},coords=6500372003840,cr=107503,providers={{"i",137612}}}),
-i(137612,{b=1,c={3},spellID=213416}),
-i(137609,{b=1,c={3},spellID=432325}),
 i(137613,{b=1,c={3},f=55,spellID=213306})}}),
 q(42392,{c={3},coords=6500367003540,lvl=10,qg=107425,sourceQuest=43335,g={
 i(137612,{b=1,c={3},spellID=213416}),
@@ -23632,8 +23628,7 @@ s(114049,182258,{b=1,customCollect={"SL_COV_NEC"},f=3,lvl=60}),
 s(114076,182285,{b=1,customCollect={"SL_COV_NEC"},f=3,lvl=60}),
 s(114058,182267,{b=1,customCollect={"SL_COV_NEC"},f=3,lvl=60})}}),
 q(57473,{coords=15360273002380,customCollect={"SL_COV_NEC"},lvl=60,qg=173194,sourceQuest=57530,g={
-qo(1,{coords=15360274002380,cr=167437,customCollect={"SL_COV_NEC"},providers={{"i",182658},{"o",357331}}}),
-i(182658,{customCollect={"SL_COV_NEC"}})}}),
+qo(1,{coords=15360274002380,cr=167437,customCollect={"SL_COV_NEC"},providers={{"i",182658},{"o",357331}}})}}),
 q(59265,{coords=15360508002440,customCollect={"SL_COV_NEC"},lvl=60,qg=164619,sourceQuest=58007,g={
 qo(1,{crs={158977,159105,159636,160059,160204,160226,160230,164798,173996},customCollect={"SL_COV_NEC"},providers={{"i",175795}}})}}),
 q(60067,{coords=15360318003030,customCollect={"SL_COV_NEC"},lvl=60,qg=172002,sourceQuest=60098,g={
@@ -28621,9 +28616,7 @@ q(66598,{coords=20220472009030,lvl=10,minReputation={2507,7},qg=189066,sourceQue
 q(70215,{coords=20240459004070,lvl=10,minReputation={2507,7},qg=189764,sourceQuest=66598}),
 q(66582,{coords=20240459004070,lvl=10,minReputation={2507,7},qg=189764,sourceQuest=70215,g={
 qo(1,{minReputation={2507,7},providers={{"i",192448}}}),
-qo(2,{minReputation={2507,7},providers={{"i",198605}}}),
-i(198605,{minReputation={2507,7}}),
-i(192448,{minReputation={2507,7}})}}),
+qo(2,{minReputation={2507,7},providers={{"i",198605}}})}}),
 q(70154,{coords=20240459004070,lvl=10,minReputation={2507,7},qg=189764,sourceQuest=66582}),
 q(70156,{coords=20240486003030,lvl=10,minReputation={2507,7},qg=189764,qi=198858,sourceQuest=70154,g={
 qo(3,{coords={20240480003000,20240482003020},minReputation={2507,7},providers={{"n",195427},{"n",195429},{"n",195535}}}),
@@ -28636,27 +28629,21 @@ q(70702,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete 
 i(200587,{b=1,minReputation={2507,7}})}}),
 q(71138,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200527}}}),
-i(200527,{minReputation={2507,7}}),
 crit(54641,{achID=16292,id=7,minReputation={2507,7}})}}),
 q(71157,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200556}}}),
-i(200556,{minReputation={2507,7}}),
 crit(54645,{achID=16292,id=8,minReputation={2507,7}})}}),
 q(71161,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200557}}}),
-i(200557,{minReputation={2507,7}}),
 crit(54639,{achID=16292,id=6,minReputation={2507,7}})}}),
 q(71162,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200558}}}),
-i(200558,{minReputation={2507,7}}),
 crit(54642,{achID=16292,id=1,minReputation={2507,7}})}}),
 q(71165,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200560}}}),
-i(200560,{minReputation={2507,7}}),
 crit(54643,{achID=16292,id=5,minReputation={2507,7}})}}),
 q(71178,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",199556}}}),
-i(199556,{minReputation={2507,7}}),
 crit(54640,{achID=16292,id=4,minReputation={2507,7}})}}),
 q(71146,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lc={1,"questID",75444},lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,10},nextQuests={71138,71157,71161,71162,71165,71178,75444},qg=196643,sourceQuest=70702,g={
 i(200590,{b=1,minReputation={2507,7}})}}),
@@ -28670,8 +28657,7 @@ i(200595,{b=1,minReputation={2507,7}})}}),
 q(71151,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,23},nextQuests={71138,71157,71161,71162,71165,71178},qg=196643,sourceQuest=71150,g={
 i(200596,{b=1,minReputation={2507,7}})}}),
 q(75154,{awp=100007,coords=20220472009030,DisablePartySync=1,lvl=10,minReputation={2507,7},qg=189066,sourceQuest=75444,g={
-qo(1,{minReputation={2507,7},providers={{"i",204438}}}),
-i(204438,{minReputation={2507,7}})}})}})}}),
+qo(1,{minReputation={2507,7},providers={{"i",204438}}})}})}})}}),
 h(-460,{minReputation={2507,8},g={
 h(-12,{minReputation={2507,8},g={
 ach(16572,{minReputation={2507,8},sym={{"partial_achievement",16570}}}),
@@ -28825,8 +28811,7 @@ qo(1,{coords=20220546002140,cr=195915,minReputation={2507,1},providers={{"i",200
 q(71005,{coords=20220490008270,isWeekly=1,lvl=20,maxReputation={2507,25},minReputation={2507,1},providers={{"o",381668}},g={
 i(200140,{minReputation={2507,1}})}}),
 q(70995,{coords=20220476008300,isWeekly=1,lvl=10,maxReputation={2507,25},minReputation={2507,1},providers={{"o",381664}},g={
-qo(1,{cost={{"i",200143,1}},minReputation={2507,1}}),
-i(200143,{minReputation={2507,1}})}}),
+qo(1,{cost={{"i",200143,1}},minReputation={2507,1}})}}),
 q(70992,{coords=20220480008220,isWeekly=1,lvl=10,maxReputation={2507,25},minReputation={2507,1},providers={{"o",381650}},g={
 qo(1,{minReputation={2507,1},providers={{"i",200162}}})}}),
 q(71004,{coords=20220471008280,isWeekly=1,lvl=20,maxReputation={2507,25},minReputation={2507,1},providers={{"o",381667}},g={
@@ -29066,8 +29051,7 @@ q(66546,{coords=20250551005620,lvl=36,minReputation={2507,24},qg=192820,sourceQu
 qo(2,{coords=20250550005610,minReputation={2507,24},providers={{"o",377058}}}),
 qo(3,{coords=20250551005620,minReputation={2507,24},providers={{"o",377054}}}),
 qo(4,{coords=20250551005630,minReputation={2507,24},providers={{"o",377059}}}),
-qo(8,{coords=20250558005710,minReputation={2507,24},providers={{"i",192768},{"o",377062},{"o",377063},{"o",377064}}}),
-i(192768,{minReputation={2507,24},spellID=374243})}}),
+qo(8,{coords=20250558005710,minReputation={2507,24},providers={{"i",192768},{"o",377062},{"o",377063},{"o",377064}}})}}),
 q(66547,{coords=20250544005550,lvl=36,minReputation={2507,24},qg=192967,sourceQuest=66546,g={
 crit(57033,{achID=16808,id=2})}}),
 q(69888,{coords=20220472008270,description="This quest will become available on the next weekly reset after completing |cffffff00It Belongs in a Museum... Eventually|r.",lvl=36,minReputation={2507,24},qg=187276,sourceQuest=66547,g={
@@ -29326,8 +29310,7 @@ qo(4,{coords=20230566005460,minReputation={2503,4},providers={{"n",199873}}}),
 qo(5,{coords=20230530005020,minReputation={2503,4},providers={{"n",199874}}})}}),
 q(70299,{coords=20230559005190,isDaily=1,lvl=20,maxReputation={2503,25},minReputation={2503,4},qg=185867,g={
 qo(1,{coords=20230801006270,crs={187843,191233,191235},minReputation={2503,4},providers={{"i",198691}}}),
-qo(2,{coords={20230248003500,20230252003380,20230256003420},minReputation={2503,4},providers={{"n",188343},{"n",191229},{"n",191259}}}),
-i(198691,{minReputation={2503,4}})}}),
+qo(2,{coords={20230248003500,20230252003380,20230256003420},minReputation={2503,4},providers={{"n",188343},{"n",191229},{"n",191259}}})}}),
 q(71241,{coords=20230556005250,isDaily=1,lvl=20,maxReputation={2503,25},minReputation={2503,4},qg=185870,g={
 qo(1,{coords=20230428004400,minReputation={2503,4},providers={{"o",382177}}}),
 i(200674,{minReputation={2503,4}})}}),
@@ -30414,8 +30397,7 @@ qo(5,{minReputation={2510,12},providers={{"i",197845}}})}}),
 q(67075,{coords=20250582005880,lvl=36,minReputation={2510,12},qg=192480,sourceQuest=70703,g={
 qo(1,{coords=20250578005560,minReputation={2510,12},providers={{"o",377962}}}),
 qo(2,{coords=20250581005870,minReputation={2510,12},providers={{"o",378900}}}),
-qo(3,{minReputation={2510,12},providers={{"i",198355}}}),
-i(198355,{minReputation={2510,12},spellID=382822})}}),
+qo(3,{minReputation={2510,12},providers={{"i",198355}}})}}),
 q(67076,{coords=20250582005880,lvl=36,minReputation={2510,12},qg=192480,sourceQuest=67075}),
 q(67077,{coords=20250621005930,lvl=36,minReputation={2510,12},qg=192573,sourceQuest=67076}),
 q(67078,{coords=20250622005920,lvl=36,minReputation={2510,12},qg=192496,sourceQuest=67077,g={
@@ -32551,8 +32533,7 @@ crit(61624,{achID=19486,awp=100206,id=8})}})}}),
 q(74573,{coords=20230752006920,isWeekly=1,lvl=60,qg=201648,g={
 qo(1,{coords={20230730007240,20230734007000,20230748007200},providers={{"n",203460},{"n",203485},{"n",203488}}})}}),
 q(74570,{coords=20230756006910,isWeekly=1,lvl=60,qg=201861,g={
-qo(1,{providers={{"i",203731}}}),
-i(203731,{spellID=401534})}}),
+qo(1,{providers={{"i",203731}}})}}),
 q(75168,{coords=20230749006960,isWeekly=1,lvl=60,qg=201090,g={
 qo(1,{coords=20230760007100,providers={{"n",200931}}})}}),
 q(74571,{coords=20230751006960,isWeekly=1,lvl=60,qg=201876,g={
@@ -33642,7 +33623,6 @@ i(202099,{b=1}),
 i(202101,{b=1}),
 i(198151,{b=1}),
 i(194746,{b=1}),
-i(194714,{b=1}),
 i(198084,{b=1}),
 r(377978,{requireSkill=171,skillID=2823,u=5}),
 r(377981,{learnedAt=10,requireSkill=164,skillID=2822,u=5}),
@@ -33683,8 +33663,7 @@ i(191784,{b=1})}}),
 q(69979,{coords=20230517003300,lvl=20,qg=193110,sourceQuest=69946,g={
 qo(1,{coords=20230492003680,providers={{"n",193676}}}),
 qo(2,{coords=20230492003680,cr=193676,providers={{"i",198137}}}),
-i(191784,{b=1}),
-i(198137)}}),
+i(191784,{b=1})}}),
 q(69919,{coords={20230720008110,21120354005880},lvl=10,qgs={193108,194026},g={
 qo(1,{coords=20230720008100,providers={{"n",193108}}}),
 s(180694,193528,{f=57,spellID=395473}),
@@ -33747,7 +33726,6 @@ crit(56169,{achID=16683,id=5})}}),
 q(70899,{awp=100005,coords=21120839005320,lvl=40,qg=196475,sourceQuest=70881,g={
 qo(1,{providers={{"i",200120}}}),
 i(199197,{b=1,spellID=391331}),
-i(200120,{spellID=389437}),
 crit(56170,{achID=16683,id=6})}}),
 q(70900,{awp=100005,coords=21120839005320,lvl=40,qg=196475,sourceQuest=70899,g={
 crit(56171,{achID=16683,id=7})}}),

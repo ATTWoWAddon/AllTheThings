@@ -136,7 +136,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					objective(3, {	-- 0/1 Recruitment Fliers
 						provider = { "i", 250440 },	-- Recruitment Fliers
 					}),
-					i(250440),	-- Recruitment Fliers
 				},
 			}),
 			q(92144, {	-- No Squatters

@@ -2368,9 +2368,6 @@ maproot(KALIMDOR, DARKSHORE, {
 							{ "i", 46702 },	-- Ancient Device Fragment
 						},
 					}),
-					i(46387, {	-- Ancient Slotted Device (QI!)
-						cost = { { "i", 46702, 5 } },	-- 5x Ancient Device Fragment
-					}),
 					o(195055, {	-- Buried Debris
 						description = "Use the detector to spawn these on the beach.",
 						provider = { "i", 46388 },	-- Buried Artifact Detector

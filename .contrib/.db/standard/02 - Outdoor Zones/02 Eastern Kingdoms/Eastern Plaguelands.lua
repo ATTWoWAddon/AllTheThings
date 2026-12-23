@@ -3151,13 +3151,6 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							{ "i", 12888 },	-- Pamela's Doll's Right Side
 						},
 					}),
-					i(12885, {	-- Pamela's Doll (QI!)
-						cost = {
-							{ "i", 12886, 1 },	-- 1x Pamela's Doll's Head
-							{ "i", 12887, 1 },	-- 1x Pamela's Doll's Left Side
-							{ "i", 12888, 1 },	-- 1x Pamela's Doll's Right Side
-						},
-					}),
 				},
 			}),
 			q(27384, {	-- Pamela's Doll
@@ -3172,13 +3165,6 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							{ "i", 12886 },	-- Pamela's Doll's Head
 							{ "i", 12887 },	-- Pamela's Doll's Left Side
 							{ "i", 12888 },	-- Pamela's Doll's Right Side
-						},
-					}),
-					i(12885, {	-- Pamela's Doll (QI!)
-						cost = {
-							{ "i", 12886, 1 },	-- 1x Pamela's Doll's Head
-							{ "i", 12887, 1 },	-- 1x Pamela's Doll's Left Side
-							{ "i", 12888, 1 },	-- 1x Pamela's Doll's Right Side
 						},
 					}),
 				},

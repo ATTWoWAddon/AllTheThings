@@ -864,7 +864,6 @@ maproot(KALIMDOR, ORGRIMMAR, {
 							99119,	-- Weakened Mosshoof Stag
 						},
 					}),
-					i(58949),	-- Stag Eye
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),

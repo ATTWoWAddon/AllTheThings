@@ -109,6 +109,8 @@ def compiled_items(paths):
         items.update(int(match) for match in re.findall(r"(?<![A-Za-z_])(?!q\(|r\(|n\(|o\(|m\()[a-z]+\((\d+)", text))
         items.update(int(match) for match in re.findall(r"(?<![A-Za-z_])s\(\d+,(\d+)", text))
         items.update(int(match) for match in re.findall(r"\b(?:qs|qi|itemID)=(\d+)", text))
+        # the items of objectives (an item with a count is a cost, which isn't a source)
+        items.update(int(match) for match in re.findall(r'\{"i",(\d+)\}', text))
     return items
 
 

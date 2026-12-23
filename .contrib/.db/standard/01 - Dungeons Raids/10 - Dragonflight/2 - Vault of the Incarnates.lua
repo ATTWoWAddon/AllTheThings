@@ -683,7 +683,6 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 								provider = { "i", 200225 },	-- Shard of the Greatstaff
 								cr = 190245,	-- Broodkeeper Diurna
 							}),
-							i(200225),	-- Shard of the Greatstaff
 						},
 					}),
 				}),
@@ -730,7 +729,6 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 								provider = { "i", 200226 },	-- Shard of the Greatstaff
 								cr = 190245,	-- Broodkeeper Diurna
 							}),
-							i(200226),	-- Shard of the Greatstaff
 						},
 					}),
 				}),
@@ -760,7 +758,6 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 								provider = { "i", 200227 },	-- Shard of the Greatstaff
 								cr = 190245,	-- Broodkeeper Diurna
 							}),
-							i(200227),	-- Shard of the Greatstaff
 						},
 					}),
 				}),

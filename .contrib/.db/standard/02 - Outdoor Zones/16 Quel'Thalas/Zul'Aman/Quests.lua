@@ -2354,7 +2354,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 									236185,	-- Vilebranch Hexwarder
 								},
 							}),
-							i(262659),	-- Vilebranch Hex Fetish
 						},
 					}),
 					q(92952, {	-- Mission to Maisara

@@ -509,7 +509,6 @@ maproot(KALIMDOR, AZSHARA, {
 					objective(1, {	-- 0/1 Secret of Azsharite Discovered
 						provider = { "i", 49211 },	-- Mound o' Meat
 					}),
-					i(49211),	-- Mound o' Meat (QI!)
 				},
 			}),
 			q(3504, {	-- Betrayed (1/4)
@@ -721,7 +720,6 @@ maproot(KALIMDOR, AZSHARA, {
 					objective(1, {	-- 0/1 Approach Archmage Xylem while wearing your Wizard Hat
 						provider = { "i", 49201 },	-- Dingy Wizard Hat
 					}),
-					i(49201),	-- Dingy Wizard Hat (QI!)
 				},
 			}),
 			q(14390, {	-- Easy is Boring
@@ -2157,7 +2155,6 @@ maproot(KALIMDOR, AZSHARA, {
 					objective(1, {	-- 0/3 Spitelash Runestones destroyed
 						provider = { "i", 49629 },	-- Gob Squad Flare
 					}),
-					i(49629),	-- Gob Squad Flare (QI!)
 				},
 			}),
 			q(14262, {	-- To Gut a Fish

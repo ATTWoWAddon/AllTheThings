@@ -281,7 +281,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 					objective(2, {	-- 0/10 Pests punted
 						provider = { "i", 219525 },	-- Globe of Nourishment
 					}),
-					i(219525),	-- Globe of Nourishment (QI!)
 				},
 			}),
 			q(81615, {	-- Wick Points

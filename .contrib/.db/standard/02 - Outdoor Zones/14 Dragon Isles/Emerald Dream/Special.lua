@@ -71,7 +71,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					i(210535, {	-- Mark of the Slumbering Somnowl (CI!)
 						cost = {
 							{ "i", 210566, 1 },	-- 1x Somnowl Feather Strand
-							{ "i", 194864, 3 },	-- 3x Runed Writhebark
+							{ "i", 194864, 1 },	-- 1x Runed Writhebark
 						},
 					}),
 				},

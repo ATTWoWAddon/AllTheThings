@@ -1638,7 +1638,6 @@ maproot(KALIMDOR, DUROTAR, {
 							objective(1, {	-- 0/4 Sleeping Lazy Peons awakened
 								provider = { "i", 16114 },	-- Foreman's Blackjack
 							}),
-							i(16114),	-- Foreman's Blackjack (QI!)
 						},
 					}),
 					q(25134, {	-- Lazy Peons (replaced by 37446)

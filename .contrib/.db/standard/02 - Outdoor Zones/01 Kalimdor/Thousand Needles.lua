@@ -542,7 +542,6 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 					objective(1, {	-- 0/1 Oil Drilling Rig defended
 						provider = { "i", 56011 },	-- Oil Drilling Rig
 					}),
-					i(56011),	-- Oil Drilling Rig (QI!)
 				},
 			}),
 			q(25799, {	-- Defend the Drill [H]
@@ -555,7 +554,6 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 					objective(1, {	-- 0/1 Oil Drilling Rig defended
 						provider = { "i", 56011 },	-- Oil Drilling Rig
 					}),
-					i(56011),	-- Oil Drilling Rig (QI!)
 				},
 			}),
 			q(25825, {	-- Deliver the Goods [A]

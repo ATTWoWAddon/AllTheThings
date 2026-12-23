@@ -9882,8 +9882,8 @@ toy(267472,{awp=120100,e=266,races={7,37}})}}),
 n(259603,{awp=120100,coords=4690363003650,e=266,r=2,g={
 i(267381,{e=266,f=55,spellID=1280336}),
 i(267380,{e=266,f=55,spellID=431058})}})}}),
-h(-590,{awp=70105,e=249,sharedDescription="Thousand Boat Bash must be available for this World Quest to display.",g={
-h(-62,{e=249,g={
+h(-590,{awp=70105,e=249,g={
+h(-62,{e=249,sharedDescription="Thousand Boat Bash must be available for this World Quest to display.",g={
 q(45808,{e=249,isWorldQuest=1,maps={64},g={
 i(144074,{b=1,e=249,spellID=234647})}}),
 q(45806,{e=249,isWorldQuest=1,maps={64}}),
@@ -9897,7 +9897,9 @@ i(144076,{b=1,e=249,spellID=234647})}}),
 q(45810,{e=249,isWorldQuest=1,maps={64},qis={143950,143951,143952},r=1,g={
 i(144073,{b=1,e=249,spellID=234647})}}),
 q(45811,{e=249,isWorldQuest=1,maps={64},qis={144032,144033,144034},r=2,g={
-i(144073,{b=1,e=249,spellID=234647})}})}})}}),
+i(144073,{b=1,e=249,spellID=234647})}})}}),
+i(143931,{cost={{"i",144077,20},{"i",144076,1},{"i",144075,1},{"i",144074,1},{"i",144073,1}},e=249,f=55,spellID=234449}),
+i(144077,{b=1,e=249,spellID=234647})}}),
 h(-70,{awp=60202,difficultyID=24,e=239,g={
 h(-12,{awp=100107,e=239,g={
 ach(19079,{description="Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",e=239,rwp=100200,u=2,g={

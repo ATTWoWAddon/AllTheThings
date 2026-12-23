@@ -1023,7 +1023,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						coord = { 27.4, 23.8, MALDRAXXUS },
 						cr = 167437,	-- Margrave Gharmal
 					}),
-					i(182658),	-- Mantle of Eternal Victory (QI!)
 				},
 			}),
 			q(59265, {	-- Prying Eyes

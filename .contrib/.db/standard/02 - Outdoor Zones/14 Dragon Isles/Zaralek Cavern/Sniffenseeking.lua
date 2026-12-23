@@ -118,8 +118,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								},
 								coord = { 59.9, 56.6, ZARALEK_CAVERN },
 							}),
-							i(206002),	-- Flame-Engulfed Key Fragment
-							i(206001),	-- Frost-Encased Key Fragment
 							i(206000),	-- Frostfire Key
 						},
 					}),
@@ -142,8 +140,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "o", 400987 },	-- Double-Locked Chest looted
 								coord = { 56.7, 57.2, ZARALEK_CAVERN },
 							}),
-							i(205185),	-- Muddy Key
-							i(205186),	-- Sticky Key
 						},
 					}),
 					q(75397, {	-- Those Rascally Worms
@@ -217,7 +213,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								coord = { 60.2, 56.2, ZARALEK_CAVERN },
 								cr = 204430,	-- Shade of Skytalon
 							}),
-							i(205202),	-- Small Key
 						},
 					}),
 					q(75516, {	-- Successful Interventions
@@ -249,7 +244,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								coord = { 54.6, 51.2, ZARALEK_CAVERN },
 								cr = 201747,	-- Bogg <Eternal Stench>
 							}),
-							i(205277),	-- Stolen Key
 						},
 					}),
 					q(75621, {	-- Element Whispers
@@ -264,7 +258,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "o", 401296 },	-- Elementally Guarded Geode opened
 								coord = { 56.0, 51.2, ZARALEK_CAVERN },
 							}),
-							i(205689),	-- Champion's Crystal
 						},
 					}),
 					q(75517, {	-- Sneak and Sniff
@@ -281,7 +274,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "o", 401816 },	-- Treasure Chest
 								coord = { 56.6, 53.2, ZARALEK_CAVERN },
 							}),
-							i(205412),	-- Jangly Key
 						},
 					}),
 					q(76081, {	-- Liars of Spirit
@@ -296,7 +288,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								coord = { 60.0, 56.2, ZARALEK_CAVERN },
 								cr = 205540,	-- Pahi'rys
 							}),
-							i(205990),	-- Fierce Key
 						},
 					}),
 					q(76014, {	-- Living Statue
@@ -315,7 +306,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								coord = { 58.0, 56.2, ZARALEK_CAVERN },
 								cr = 204419,	-- Empowered Protector Lynaera
 							}),
-							i(205938),	-- Heated Titan Key
 						},
 					}),
 					q(76027, {	-- Flapping and Screaming
@@ -344,7 +334,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "n", 205613 },	-- Crystal Wormling
 								coord = { 56.6, 54.4, ZARALEK_CAVERN },
 							}),
-							i(205941),	-- Spit-covered Key
 						},
 					}),
 				})),
@@ -392,7 +381,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 								provider = { "o", 398699 },	-- Treasure Chest
 								coord = { 56.1, 49.0, ZARALEK_CAVERN },
 							}),
-							i(204867),	-- Metal Key
 						},
 					}),
 					q(74877, {	-- Best Friends

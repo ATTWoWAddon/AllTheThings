@@ -263,7 +263,6 @@ maproot(KALIMDOR, MULGORE, {
 							objective(1, {	-- 0/1 Offering Placed
 								provider = { "i", 50465 },	-- Water Pitcher
 							}),
-							i(50465),	-- Water Pitcher (QI!)
 						},
 					}),
 					q(24852, {	-- Our Tribe, Imprisoned
@@ -1606,7 +1605,6 @@ maproot(KALIMDOR, MULGORE, {
 					objective(1, {	-- 0/1 Well Cleansed
 						provider = { "i", 5415 },	-- Thunderhorn Cleansing Totem
 					}),
-					i(5415),	-- Thunderhorn Cleansing Totem (QI!)
 					i(57235),	-- Bloodhoof War Shield
 					i(57226),	-- Touch of Dawn
 					i(57210),	-- Thunderhorn Gloves
@@ -1712,7 +1710,6 @@ maproot(KALIMDOR, MULGORE, {
 					objective(1, {	-- 0/1 Cleanse the Wildmane Well
 						provider = { "i", 5416 },	-- Wildmane Cleansing Totem
 					}),
-					i(5416),	-- Wildmane Cleansing Totem (QI!)
 					i(57238),	-- Cliff Running Boots
 					i(57229),	-- Duskwatcher's Leggings
 					i(131373, {	-- Duskwatcher's Legguards
@@ -1775,7 +1772,6 @@ maproot(KALIMDOR, MULGORE, {
 					objective(1, {	-- 0/1 Well Cleansed
 						provider = { "i", 5411 },	-- Winterhoof Cleansing Totem
 					}),
-					i(5411),	-- Winterhoof Cleansing Totem (QI!)
 					i(57221),	-- Legs of the Long Day
 					i(57205),	-- Plains Hunter Guards
 				},

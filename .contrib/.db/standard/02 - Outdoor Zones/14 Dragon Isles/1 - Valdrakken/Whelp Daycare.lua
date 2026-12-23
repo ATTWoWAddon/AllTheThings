@@ -284,7 +284,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/5 Bluebill Waddler slain with Rusziona
 								provider = { "i", 202293 },	-- Rusziona's Whistle
 							}),
-							i(202293),	-- Rusziona's Whistle (QI!)
 						},
 					}),
 					------ Day 4 ------
@@ -365,7 +364,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(4, {	-- 0/1 Ruby Hatchling fed
 								provider = { "i", 193826 },	-- Trusty Dragonkin Rake
 							}),
-							i(193826),	-- Trusty Dragonkin Rake
 						},
 					}),
 					q(72992, {	-- You're Playing Wrong!
@@ -793,7 +791,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(73133, {	-- Cozy Camouflage
@@ -890,7 +887,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(74488, {	-- Runaway Rusziona
@@ -901,7 +897,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(73132, {	-- Scanning the Stacks
@@ -917,7 +912,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(74489, {	-- Zhoomsa
@@ -928,7 +922,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Start the Race at Celetiros and Complete It
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 				})),
@@ -941,7 +934,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Complete the Race
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(77429, {	-- Practice Makes Perfect: Posidriss
@@ -952,7 +944,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Complete the Race
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(77426, {	-- Practice Makes Perfect: Rusziona
@@ -963,7 +954,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Complete the Race
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(77428, {	-- Practice Makes Perfect: Zalethgos
@@ -974,7 +964,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Complete the Race
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 					q(77427, {	-- Practice Makes Perfect: Zhusadormu
@@ -985,7 +974,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							objective(1, {	-- 0/1 Complete the Race
 								provider = { "i", 203684 },	-- Silver Timepiece
 							}),
-							i(203684),	-- Silver Timepiece (QI!)
 						},
 					}),
 				})),

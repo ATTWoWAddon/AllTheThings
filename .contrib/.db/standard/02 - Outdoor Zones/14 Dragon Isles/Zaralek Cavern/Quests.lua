@@ -617,7 +617,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 							provider = { "o", 389172 },	-- Enchanted Spying Glass
 							coord = { 50.8, 25.3, ZARALEK_CAVERN },
 						}),
-						i(204819),	-- Flight Master's Report
 					},
 				}),
 				q(74393, {	-- Report: Battlefield Ruins
@@ -886,7 +885,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						objective(1, {	-- 0/7 Specimen Tanks Destroyed
 							provider = { "i", 204271 },	-- Blacktalon Napalm
 						}),
-						i(204271),	-- Blacktalon Napalm
 					},
 				}),
 				q(74523, {	-- A Traitor's Due
@@ -1135,7 +1133,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					objective(2, {	-- 0/9 Smelly Dirt slain
 						provider = { "n", 204568 },	-- Smelly Dirt
 					}),
-					i(204377),	-- Glow Spores
 				},
 			}),
 			q(74859, {	-- Sporemoth Exterminator
@@ -1410,7 +1407,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					objective(5, {	-- 0/1 Waste Disposal Notes
 						provider = { "i", 204334 },	-- Waste Disposal Notes
 					}),
-					i(204334),	-- Waste Disposal Notes
 					i(204345),	-- Note to Disposal Site
 				},
 			}),
@@ -1439,7 +1435,6 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					objective(1, {	-- 0/6 Photograph Evidence
 						provider = { "i", 204698 },	-- Cataloging Camera
 					}),
-					i(204698),	-- Cataloging Camera
 				},
 			}),
 			q(73039, {	-- Restless Death

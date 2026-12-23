@@ -4586,7 +4586,6 @@ q(30157,{coords=3710584004460,isDaily=1,maxReputation={1271,42000},minReputation
 qo(1,{coords=3710652003200,providers={{"i",78947},{"n",58220},{"n",58243},{"n",58244}}})}}),
 q(30156,{coords=3710574004530,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671,65672,65673,65674,65724},sourceQuest=30142,g={
 qo(1,{coords=3710668002760,cr=58218,providers={{"i",79027},{"i",79028}}}),
-i(79027,{cost={{"i",79028,5}},q=1}),
 i(79028,{coords=3710684002640,cr=58219,q=1})}}),
 q(30147,{coords=3710573004510,isDaily=1,maxReputation={1271,42000},minReputation={1271,9000},qg=58413,requireSkill=794,sourceQuest=30142,g={
 qo(1,{cr=62596,providers={{"i",79049}},requireSkill=794})}}),

@@ -1843,7 +1843,6 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 					objective(1, {	-- 0/1 Use the Tongue of Ba-Shon in the Valley of Emperors
 						provider = { "i", 81712 },	-- The Tongue of Ba-Shon
 					}),
-					i(81712),	-- The Tongue of Ba-Shon (QI!)
 				},
 			}),
 			q(30800, {	-- Stealing Their Thunder King
@@ -2610,7 +2609,6 @@ maproot(PANDARIA, KUN_LAI_SUMMIT, {
 						provider = { "n", 61333 },	-- Malevolent Fury
 						coord = { 45.4, 85.8, KUN_LAI_SUMMIT },
 					}),
-					i(81741),	-- Blinding Rage Trap (QI!)
 					i(88079),	-- Waterfall Cap
 					i(88078),	-- Mushan Hide Cap
 					i(88077),	-- Dreaming Spirit Cap

@@ -485,7 +485,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 33617 },	-- Balanced Concoction
 						}),
 						objective(2, {	-- 0/1 Empty Apothecary's Flask
-							provider = { "i", 33614 },	-- Empty Apothecary's Flask
+							providers = {
+								{ "i", 33614 },	-- Empty Apothecary's Flask
+								{ "i", 34024 },	-- Flask of Vrykul Blood
+							},
 						}),
 						objective(3, {	-- 0/1 Flask of Vrykul Blood
 							provider = { "i", 33615 },	-- Flask of Vrykul Blood
@@ -493,10 +496,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(4, {	-- 0/1 Unstable Mix
 							provider = { "i", 33616 },	-- Unstable Mix
 						}),
-						i(33614, {	-- Empty Apothecary's Flask (QI!)
-							cost = { { "i", 34024, 1 } },	-- 1x Flask of Vrykul Blood
-						}),
-						i(34024),	-- Flask of Vrykul Blood (QI!)
 					}
 				}),
 				q(11457, {	-- Arming Kamagua
@@ -840,7 +839,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						i(35873),	-- Interlinked Chain Girdle
 						i(35872),	-- Iron-Studded Leggings
 						--
-						i(33441),	-- Tillinghast's Plagued Meat (QI!)
 					},
 				}),
 				q(11290, {	-- Dragonflayer Battle Plans
@@ -956,7 +954,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						i(35857),	-- Munificent Bulwark
 						i(35858),	-- Tome of Alacrity
 						--
-						i(33621),	-- Plague Spray (QI!)
 					},
 				}),
 				q(11287, {	-- Find Sage Mistwalker
@@ -1107,7 +1104,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/20 Winterskorn Vrykul Dismembered
 							provider = { "i", 33342 },	-- The Brave's Machete
 						}),
-						i(33342),	-- The Brave's Machete (QI!)
 					},
 				}),
 				q(11232, {	-- Guide Our Sights
@@ -1420,7 +1416,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 								24128,	-- Wild Worg
 							},
 						}),
-						i(33221),	-- Plaguehound Cage (QI!)
 					},
 				}),
 				q(11436, {	-- Let's Go Surfing Now
@@ -1432,7 +1427,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/1 Go Harpoon Surfing
 							provider = { "i", 34078 },	-- Icehammer's Harpoon Controller
 						}),
-						i(34078)	-- Icehammer's Harpoon Controller
 					},
 				}),
 				q(11494, {	-- Lightning Infused Relics
@@ -1487,7 +1481,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/4 Runed Stone Giant Corpse Analyzed
 							provider = { "i", 33806 },	-- Runeseeking Pick
 						}),
-						i(33806),	-- Runeseeking Pick (QI!)
 					},
 				}),
 				q(11365, {	-- March of the Giants (H)
@@ -1499,7 +1492,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/4 Runed Stone Giant Corpses Analyzed
 							provider = { "i", 33806 },	-- Runeseeking Pick
 						}),
-						i(33806),	-- Runeseeking Pick (QI!)
 					},
 				}),
 				q(11349, {	-- Mastering the Runes (A)
@@ -2341,7 +2333,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						i(35843),	-- Ramshorn-Inlaid Shoulders
 						i(35839),	-- Runed Clamshell Choker
 						--
-						i(33349),	-- Plague Vials (QI!)
 					},
 				}),
 				q(11303, {	-- The Ambush
@@ -2623,7 +2614,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/7 Chill Nymphs Freed
 							provider = { "i", 33606 },	-- Lurielle's Pendant
 						}),
-						i(33606),	-- Lurielle's Pendant (QI!)
 					},
 				}),
 				q(11455, {	-- The Fragrance of Money
@@ -2730,7 +2720,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/1 Compare Runes with the Broken Tablet
 							provider = { "i", 33819 },	-- Rune Sample
 						}),
-						i(33819),	-- Rune Sample (QI!)
 					},
 				}),
 				q(11366, {	-- The Lodestone (H)
@@ -2742,7 +2731,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/1 Compare Runes with the Broken Tablet
 							provider = { "i", 33819 },	-- Rune Sample
 						}),
-						i(33819),	-- Rune Sample (QI!)
 					},
 				}),
 				q(11519, {	-- The Lost Shield of the Aesirites
@@ -3175,7 +3163,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						i(35861),	-- Inescapable Girdle
 						i(35862),	-- Light-Bound Chestguard
 						--
-						i(33613),	-- Abomination Assembly Kit (QI!)
 					},
 				}),
 				q(11418, {	-- We Call Him Steelfeather

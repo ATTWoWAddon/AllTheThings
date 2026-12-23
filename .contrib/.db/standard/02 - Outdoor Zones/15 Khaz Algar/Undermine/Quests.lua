@@ -712,7 +712,6 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						objective(1, {	-- 0/1 Read the note on the paystub
 							provider = { "i", 232464 },	-- Crumpled Paystub
 						}),
-						i(232464),	-- Crumpled Paystub (QI!)
 					},
 				}),
 				q(83124, {	-- B.I.R.D. Watching
@@ -2150,7 +2149,6 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 						provider = { "i", 228549 },	-- Massive Kaja'mite Chunk
 						cr = 228588,	-- Raging Kaja'mite Gemsplitter
 					}),
-					i(228948),	-- Jazz's Shrink Ray (QI!)
 					--
 					i(232762),	-- Dust-Covered Cloak
 					i(232763),	-- Kaja-Infused Cloak
@@ -2167,7 +2165,6 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					objective(2, {	-- 0/6 Agitated Kaja'crawler slain
 						provider = { "n", 228556 },	-- Agitated Kaja'crawler
 					}),
-					i(228948),	-- Jazz's Shrink Ray (QI!)
 				},
 			}),
 			q(84439, {	-- Kaja'Conclusions
@@ -2381,7 +2378,6 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				objective(1, {	-- 0/8 Blood slimes cleaned
 					provider = { "i", 232897 },	-- Blood-B-Gone
 				}),
-				i(232897),	-- Blood-B-Gone (QI!)
 			},
 		}),
 		q(86178, {	-- Side Gig: Cleanin' the Coast

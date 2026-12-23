@@ -250,7 +250,6 @@ root("Zones", m(DRAGON_ISLES, {
 								cr = 191445,	-- Katrinasa
 							}),
 							i(194109),	-- Verdant Dracthyr's Band
-							i(191729),	-- Toxin Antidote
 						},
 					}),
 					q(65075, {	-- The Healing Wings

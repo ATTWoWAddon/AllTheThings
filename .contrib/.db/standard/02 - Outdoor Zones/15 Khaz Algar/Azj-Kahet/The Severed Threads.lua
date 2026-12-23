@@ -617,7 +617,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							objective(1, {	-- 0/3 Gelatinous Unguent tested
 								provider = { "i", 219323 },	-- Gelatinous Unguent
 							}),
-							i(219323),	-- Gelatinous Unguent (QI!)
 						},
 					}),
 					q(81502, {	-- Testing Formulae: Malodorous Philter
@@ -628,7 +627,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							objective(1, {	-- 0/3 Malodorous Philter tested
 								provider = { "i", 219322 },	-- Malodorous Philter
 							}),
-							i(219322),	-- Malodorous Philter (QI!)
 						},
 					}),
 					q(81501, {	-- Testing Formulae: Roiling Elixir
@@ -639,7 +637,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 							objective(1, {	-- 0/3 Roiling Elixir tested
 								provider = { "i", 219324 },	-- Roiling Elixir
 							}),
-							i(219324),	-- Roiling Elixir (QI!)
 						},
 					}),
 					q(81480, {	-- Wild Reagents: Maddening Deep

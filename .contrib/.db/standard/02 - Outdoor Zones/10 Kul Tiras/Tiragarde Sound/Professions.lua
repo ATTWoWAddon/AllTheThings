@@ -23,7 +23,6 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						objective(3, {	-- 0/1 Overseer Korgus slain
 							provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
 						}),
-						i(155648),	-- Jewel of the Tides
 					},
 				}),
 			}),

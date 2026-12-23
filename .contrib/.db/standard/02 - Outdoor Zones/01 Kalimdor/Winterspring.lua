@@ -1818,7 +1818,6 @@ maproot(KALIMDOR, WINTERSPRING, {
 					objective(1, {	-- 0/4 Winterfall Earth Totem overloaded
 						provider = { "i", 64637 },	-- Tanrir's Overcharged Totem
 					}),
-					i(64637),	-- Tanrir's Overcharged Totem (PQI!)
 				},
 			}),
 			q(28842, {	-- Umbranse's Deliverance

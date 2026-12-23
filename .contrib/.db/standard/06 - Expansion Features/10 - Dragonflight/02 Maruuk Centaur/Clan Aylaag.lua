@@ -241,7 +241,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								{ 24.8, 35.0, OHNAHRAN_PLAINS },
 							},
 						}),
-						i(198691),	-- Howling Heart
 					},
 				}),
 				q(71241, {	-- Duck, Duck, Trap

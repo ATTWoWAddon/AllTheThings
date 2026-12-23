@@ -135,9 +135,6 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 							coord = { 66.8, 27.6, THE_JADE_FOREST },
 							cr = 58218,	-- Saltback Turtle
 						}),
-						i(79027, {	-- Saltback Meat (QI!)
-							cost = { { "i", 79028, 5 } },	-- 5x Saltback Meat Scrap
-						}),
 						i(79028, {	-- Saltback Meat Scrap (QI!)
 							coord = { 68.4, 26.4, THE_JADE_FOREST },
 							cr = 58219,	-- Saltback Yearling

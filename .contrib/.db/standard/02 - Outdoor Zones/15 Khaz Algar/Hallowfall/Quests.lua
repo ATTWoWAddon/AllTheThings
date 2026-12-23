@@ -604,7 +604,6 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					objective(1, {	-- 0/10 Cages Burned
 						provider = { "i", 211945 },	-- Torch of Holy Flame
 					}),
-					i(211945),	-- Torch of Holy Flame (QI!)
 				},
 			}),
 			q(78689, {	-- If it Leads, it Bleeds

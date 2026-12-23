@@ -160,7 +160,6 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 					objective(1, {	-- 0/8 Cinderbud Destroyed
 						provider = { "i", 222963 },	-- Lava Globs
 					}),
-					i(222963),	-- Lava Globs (QI!)
 				},
 			}),
 			q(83079, {	-- Mineral Buildup

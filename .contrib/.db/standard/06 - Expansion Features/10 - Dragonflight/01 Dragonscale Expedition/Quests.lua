@@ -69,7 +69,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							objective(1, {	-- 0/1 Fenistrasza's Skull
 								cost = {{ "i", 200143, 1 }},	-- Fenistrasza's Skull
 							}),
-							i(200143),	-- Fenistrasza's Skull (QI!)
 						},
 					}),
 					q(70992, {	-- Wanted: Lost Tuskarr Kite
@@ -1003,7 +1002,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								},
 								coord = { 55.8, 57.1, THALDRASZUS },
 							}),
-							i(192768),	-- Titan Disc
 						},
 					}),
 					q(66547, {	-- It Belongs in a Museum... Eventually

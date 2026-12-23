@@ -523,8 +523,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								coord = { 37.2, 38.4, HIGHMOUNTAIN },
 								cr = 107503,	-- Spinetusk Piglet
 							}),
-							i(137612),	-- Raw Meat
-							i(137609),	-- Wood
 							i(137613),	-- Hearty Steak
 						},
 					}),

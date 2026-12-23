@@ -3098,7 +3098,6 @@ maproot(KALIMDOR, TANARIS, {
 					objective(1, {	-- 0/10 "Signatures" Obtained
 						provider = { "i", 52038 },	-- Refurbished Ogre Suit
 					}),
-					i(52038),	-- Refurbished Ogre Suit (QI!)
 				},
 			}),
 			q(2875, {	-- WANTED: Andre Firebeard

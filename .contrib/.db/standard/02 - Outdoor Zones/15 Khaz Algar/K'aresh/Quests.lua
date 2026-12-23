@@ -541,7 +541,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 						objective(2, {	-- 0/1 1 of 3
 							provider = { "i", 233222 },	-- Nullbomb
 						}),
-						i(233222),	-- Nullbomb (PQI!)
 					},
 				}),
 				q(84864, {	-- Her Dark Side
@@ -788,7 +787,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							provider = { "n", 230634 },	-- Xal'atath <The Harbinger>
 							coord = { 61.2, 39.2, KARESH },
 						}),
-						i(232599),	-- Tabiqa Dagger (PQI!)
 						--
 						i(237881),	-- Wastelander's Worn Gauntlets
 						i(237866),	-- Wastelander's Worn Gloves
@@ -1017,7 +1015,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 								},
 								coord = { 58.3, 26.3, KARESH },
 							}),
-							i(237136),	-- Wastes Scanner (PQI!)
 							--
 						},
 					}),
@@ -1283,7 +1280,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/1 Travel to Stormsong Valley
 								provider = { "i", 230030 },	-- Cartel Ve Communicator
 							}),
-							i(230030),	-- Cartel Ve Communicator (PQI!)
 						},
 					}),
 					q(85076, {	-- Don't Bee Crazy
@@ -1441,7 +1437,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Honey Bees documented
 								provider = { "i", 230729 },	-- Appropriated Azerothian Camera
 							}),
-							i(230729),	-- Appropriated Azerothian Camera (PQI!)
 						},
 					}),
 					q(85257, {	-- Primus Buzzness
@@ -1463,7 +1458,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 									{ "o", 475164 },	-- Ve'nari's Package
 								},
 							}),
-							i(230210),	-- Tranquilizing Dart (PQI!)
 						},
 					}),
 					q(85256, {	-- Botany, Finally
@@ -1551,7 +1545,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 								provider = { "n", 232395 },	-- Queen Bee
 								coord = { 76.2, 29.6, KARESH },
 							}),
-							i(231163),	-- Appropriated Azerothian Camera (PQI!)
 						},
 					}),
 					q(85262, {	-- The Royal Procession
@@ -1828,7 +1821,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/12 Slateback Roamer doused
 								provider = { "i", 233195 },	-- Pheromone Disperser
 							}),
-							i(233195),	-- Pheromone Disperser (PQI!)
 						},
 					}),
 					q(86192, {	-- On a Bed of Bones They Lie
@@ -1864,7 +1856,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(2, {	-- 0/10 Ball caught
 								provider = { "i", 229420 },	-- Anima Orb
 							}),
-							i(229420),	-- Anima Orb (PQI!)
 						},
 					}),
 					------ Stay awhile and listen ------
@@ -1898,7 +1889,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/8 Regal Thorntails doused
 								provider = { "i", 233487 },	-- Pheromone Disperser
 							}),
-							i(233487),	-- Pheromone Disperser (PQI!)
 						},
 					}),
 					q(86362, {	-- What Does the Fox Dream?
@@ -1909,7 +1899,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/5 Blood samples collected
 								provider = { "i", 233552 },	-- Tranquilizing Dart
 							}),
-							i(233552),	-- Tranquilizing Dart (PQI!)
 						},
 					}),
 					q(86351, {	-- Strike a Pose
@@ -1920,7 +1909,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Regal Thorntails documented
 								provider = { "i", 233488 },	-- Appropriated Azerothian Camera
 							}),
-							i(233488),	-- Appropriated Azerothian Camera (PQI!)
 						},
 					}),
 					q(86360, {	-- Fantastic Ms. Fox
@@ -1942,7 +1930,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Ball caught
 								provider = { "i", 229420 },	-- Anima Orb
 							}),
-							i(229420),	-- Anima Orb (PQI!)
 						},
 					}),
 					q(86392, {	-- Foxy Footwork
@@ -2237,7 +2224,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Ball caught
 								provider = { "i", 229420 },	-- Anima Orb
 							}),
-							i(229420),	-- Anima Orb (PQI!)
 						},
 					}),
 					q(86604, {	-- Dubious Intent
@@ -2266,7 +2252,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(2, {	-- 0/6 Lassoed Necrorays delivered
 								provider = { "n", 237925 },	-- Lassoed Necroray
 							}),
-							i(235851),	-- Lasso (PQI!)
 						},
 					}),
 					q(86606, {	-- The Golden Ooze
@@ -2357,7 +2342,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/7 Domineering K'arrocs documented
 								provider = { "i", 237012 },	-- Appropriated Azerothian Camera
 							}),
-							i(237012),	-- Appropriated Azerothian Camera (PQI!)
 						},
 					}),
 					q(87413, {	-- Bird Bath
@@ -2368,7 +2352,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/7 Domineering K'arrocs washed
 								provider = { "i", 237013 },	-- Anima Vacuum
 							}),
-							i(237013),	-- Anima Vacuum (PQI!)
 						},
 					}),
 					q(87414, {	-- Medical Maneuvers
@@ -2379,7 +2362,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/8 Domineering K'arrocs shrunk and collected
 								provider = { "i", 237030 },	-- Condenser Disc
 							}),
-							i(237030),	-- Condenser Disc (PQI!)
 						},
 					}),
 					q(87415, {	-- The Skies of K'aresh
@@ -2725,7 +2707,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 								provider = { "n", 232613 },	-- Queen Bee
 								coord = { 72.8, 36.6, KARESH },
 							}),
-							i(238903),	-- Appropriated Azerothian Camera (PQI!)
 						},
 					}),
 				}),
@@ -2789,7 +2770,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/5 Blood samples collected
 								provider = { "i", 238912 },	-- Tranquilizing Dart
 							}),
-							i(238912),	-- Tranquilizing Dart (PQI!)
 						},
 					}),
 					q(89057, {	-- Pee-Yew de Foxy
@@ -2800,7 +2780,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/8 Regal Thorntail doused
 								provider = { "i", 238911 },	-- Pheromone Disperser
 							}),
-							i(238911),	-- Pheromone Disperser (PQI!)
 						},
 					}),
 					q(89212, {	-- Royal Photographer
@@ -2811,7 +2790,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Regal Thorntails documented
 								provider = { "i", 238906 },	-- Appropriated Azerothian Camera
 							}),
-							i(238906),	-- Appropriated Azerothian Camera (PQI!)
 						},
 					}),
 					q(85465, {	-- Play Ball
@@ -2822,7 +2800,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Ball caught
 								provider = { "i", 238907 },	-- Anima Orb
 							}),
-							i(238907),	-- Anima Orb (QI!)
 						},
 					}),
 					q(85721, {	-- Killer Instinct
@@ -2945,7 +2922,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Ball caught
 								provider = { "i", 238915 },	-- Anima Orb
 							}),
-							i(238915),	-- Anima Orb (PQI!)
 						},
 					}),
 					q(89197, {	-- Ray Ranching
@@ -2959,7 +2935,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(2, {	-- 0/6 Lassoed Necrorays delivered
 								provider = { "n", 237925 },	-- Lassoed Necroray
 							}),
-							i(238910),	-- Lasso (QI!)
 						},
 					}),
 				}),
@@ -2972,7 +2947,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/10 Domineering K'arrocs washed
 								provider = { "i", 238909 },	-- Anima Vacuum
 							}),
-							i(238909),	-- Anima Vacuum (PQI!)
 						},
 					}),
 					q(89213, {	-- Flights of Fancy
@@ -2983,7 +2957,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/7 Domineering K'arrocs documented
 								provider = { "i", 238908 },	-- Appropriated Azerothian Camera
 							}),
-							i(238908),	-- Appropriated Azerothian Camera (PQI!)
 						},
 					}),
 					q(89238, {	-- Follow-up Appointment
@@ -2994,7 +2967,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 							objective(1, {	-- 0/8 Domineering K'arrocs shrunk and collected
 								provider = { "i", 238913 },	-- Condenser Disc
 							}),
-							i(238913),	-- Condenser Disc (PQI!)
 						},
 					}),
 					q(86342, {	-- Soaring over K'aresh
@@ -4323,7 +4295,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 						objective(1, {	-- 0/8 Void Marking extracted
 							provider = { "i", 235898 },	-- Containment Trap
 						}),
-						i(235898),	-- Containment Trap (PQI!)
 						--
 						i(235913),	-- Marking Matrix (QI!) (Reward, required for the Warrant)
 					},
@@ -4401,7 +4372,6 @@ maproot(KHAZ_ALGAR, KARESH, {
 						objective(1, {	-- 0/15 Shadowguard Essence scanned
 							provider = { "i", 236766 },	-- Essence Scanner
 						}),
-						i(236766),	-- Essence Scanner (PQI!)
 						--
 						i(236762),	-- Tazavesh Facade (QI!) (Reward, required for the Warrant)
 					},

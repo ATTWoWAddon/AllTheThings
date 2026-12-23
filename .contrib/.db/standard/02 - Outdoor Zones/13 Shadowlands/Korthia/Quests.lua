@@ -248,10 +248,6 @@ maproot(SHADOWLANDS, KORTHIA, {
 								177293,	-- Mawsworn Torturer
 							},
 						}),
-						i(187438),	-- Anima Survey Notes (QI!)
-						i(187436),	-- Fauna of Korthia Report (QI!)
-						i(187437),	-- Keeper's Respite Defense Report (QI!)
-						i(187439),	-- Mawsworn Movement Report (QI!)
 					},
 				}),
 				q(64556, {	-- In Need of Assistance

@@ -12,7 +12,6 @@ maproot(DRAGON_ISLES, {
 					objective(1, {	-- 0/1 Approach the Chamber of the Guardian
 						provider = { "i", 223988 },	-- Dalaran Hearthstone
 					}),
-					i(223988),	-- Dalaran Hearthstone (QI!)
 				},
 			}),
 			q(81654, {	-- The Harbinger
@@ -27,7 +26,6 @@ maproot(DRAGON_ISLES, {
 					objective(1, {	-- 0/1 Approach the Chamber of the Guardian
 						provider = { "i", 223988 },	-- Dalaran Hearthstone
 					}),
-					i(223988),	-- Dalaran Hearthstone (QI!)
 				},
 			}),
 			q(79010, {	-- Door to the Ren'dorei
