@@ -263,6 +263,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(89015, {	-- Deadliest Catch [A]
+				sourceQuest = 89228,	-- Winter Frontier Fishery [A]
 				qg = 240482,	-- Berdun Cliffbrew
 				coord = { 12.6, 77.2, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -287,6 +288,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(91611, {	-- Deadliest Catch [H]
+				sourceQuest = 91610,	-- Winter Frontier Fishery [H]
 				qg = 3621,	-- Kurll
 				coord = { 21.8, 52.0, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -404,6 +406,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(89013, {	-- Gettin' Buzzed [A]
+				sourceQuest = 89001,	-- Home on the Range [A]
 				qg = 240482,	-- Berdun Cliffbrew <Innkeeper>
 				qi = 238501,	-- Pellet Gun (PQI!)
 				coord = { 12.4, 77.2, MAP.AZSHARA },
@@ -421,6 +424,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(91608, {	-- Gettin' Buzzed [H]
+				sourceQuest = 91488,	-- Home on the Range [H]
 				qg = 3621,	-- Kurll
 				coord = { 21.8, 52.0, MAP.AZSHARA },
 				qi = 238501,	-- Pellet Gun (PQI!)
@@ -1256,6 +1260,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(89228, {	-- Winter Frontier Fishery [A]
+				sourceQuest = 89001,	-- Home on the Range [A]
 				qg = 240482,	-- Berdun Cliffbrew
 				coord = { 12.6, 77.2, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1268,6 +1273,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(91610, {	-- Winter Frontier Fishery [H]
+				sourceQuest = 91488,	-- Home on the Range [H]
 				qg = 3621,	-- Kurll
 				coord = { 21.8, 52.0, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
