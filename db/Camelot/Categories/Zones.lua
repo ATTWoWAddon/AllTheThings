@@ -9587,7 +9587,7 @@ qo(3,{cost={{"i",8394,1}}}),
 i(8411,{b=1,f=55,spellID=10668})}}),
 q(96799,{awp=16001,coords=14190660001940,lvl=45,qg=266524,r=2,sourceQuest=96811,g={
 qo(1)}}),
-q(81919,{awp=16001,c={3,11},coords=14190506001420,lvl=45,qg=7506,qi=220216,sourceQuest=81917,g={
+q(81919,{awp=16001,coords=14190506001420,lvl=45,qg=7506,qi=220216,sourceQuest=81917,g={
 qo(1,{cr=221740,providers={{"i",220213}}}),
 i(219345,{b=1,f=53,lvl=50,spellID=443265})}}),
 q(81917,{awp=16001,coords=14190506001420,lvl=45,qg=7506,sourceQuest=81900,g={
@@ -9724,7 +9724,7 @@ r(1254979,{awp=16001,cr=6004,itemID=252928,learnedAt=255,requireSkill=165,skillI
 r(19051,{cr=5981,itemID=15727,learnedAt=240,requireSkill=165,skillID=2945}),
 r(1254976,{awp=16001,cr=6006,itemID=252931,learnedAt=260,requireSkill=165,skillID=2945}),
 i(8393,{crs={5988,8301}}),
-i(8391,{crs={5984,5985,8300}}),
+i(8391,{crs={5984,5985,8300,272386}}),
 i(18665,{c={5},crs={8716,8717,8718,12396,12397},f=53,lvl=60}),
 i(8396,{crs={5982,8299}})})}}),
 m(1428,{icon=236734,lore="The Burning Steppes hold the only accessible land passage from the Kingdom of Stormwind to Khaz Modan and Lordaeron. The highway is thus well traveled, but still very dangerous. Now virtually abandoned by the Kingdom of Stormwind, the Burning Steppes is controlled by minions of the black dragonflight and agents of the firelord Ragnaros.\n\nThis rugged region is full of craggy foothills, scattered boulders and warring factions. Rivers of lava dot the landscape, as well as charred earth and burning ruins. The sky is a red hue here, due to sporadic eruptions from Blackrock Mountain. Blackrock Spire, an orc stronghold in the Second War, stands proud and defiant among the mountains. Dark Iron dwarves control the fortress's deeps, though rumor has it that Ragnaros the Fire Lord still broods in the shadows. Black dragons under Nefarion hold the spire's upper levels, and the two groups battle constantly for supremacy. The surrounding countryside is home to Blackrock orcs and Fire-Gut ogres, all brutal castoffs from the Second War. The Molten Span, a massive stone edifice in the north, bridges a river of fire and leads to Khaz Modan.",g={

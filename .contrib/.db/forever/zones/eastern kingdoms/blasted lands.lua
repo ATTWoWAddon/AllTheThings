@@ -62,7 +62,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				qi = 220216,	-- Infernal Lasso (PQI!)
 				coord = { 50.6, 14.2, MAP.BLASTED_LANDS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				classes = { HUNTER, DRUID },
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/1 Fel Lifeblood
@@ -711,9 +710,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			}),
 			i(8391, {	-- Snickerfang Jowl
 				crs = {
-					8300,	-- Ravage
-					5985,	-- Snickerfang Hyena
-					5984,	-- Starving Snickerfang
+					  8300,	-- Ravage
+					  5985,	-- Snickerfang Hyena
+					272386,	-- Snickerfang Matriarch
+					  5984,	-- Starving Snickerfang
 				},
 			}),
 			i(18665, {	-- The Eye of Shadow
