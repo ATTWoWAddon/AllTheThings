@@ -30,7 +30,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				groups = {
 					objective(1, {	-- 0/1 Use the alchemist's lab bench
 						provider = { "o", 428997 },	-- Alchemist's Lab Bench
-						coord = { 49.0, 49.6, ISLE_OF_DORN },
+						coord = { 47.3, 70.5, DORNOGAL },
 					}),
 				},
 			}),
@@ -40,7 +40,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				groups = {
 					objective(1, {	-- 0/1 Use the blacksmith's table
 						provider = { "o", 439919 },	-- Blacksmith's Table
-						coord = { 49.5, 47.9, ISLE_OF_DORN },
+						coord = { 49.1, 63.2, DORNOGAL },
 					}),
 				},
 			}),
@@ -50,7 +50,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				groups = {
 					objective(1, {	-- 0/1 Use the engineering table
 						provider = { "o", 439915 },	-- Tinker's Workbench
-						coord = { 49.5, 46.1, ISLE_OF_DORN },
+						coord = { 49.1, 56.1, DORNOGAL },
 					}),
 				},
 			}),
@@ -60,7 +60,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				groups = {
 					objective(1, {	-- 0/1 Use the scribe's drafting table
 						provider = { "o", 429000 },	-- Scribe's Drafting Table
-						coord = { 49.4, 49.8, ISLE_OF_DORN },
+						coord = { 48.7, 70.9, DORNOGAL },
 					}),
 				},
 			}),
@@ -70,7 +70,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				groups = {
 					objective(1, {	-- 0/1 Use the jeweler's bench
 						provider = { "o", 428999 },	-- Jeweler's Bench
-						coord = { 49.6, 49.8, ISLE_OF_DORN },
+						coord = { 49.6, 71.2, DORNOGAL },
 					}),
 				},
 			}),
@@ -80,7 +80,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				groups = {
 					objective(1, {	-- 0/1 Use the leatherworker's tool bench
 						provider = { "o", 428996 },	-- Leatherworker's Tool Bench
-						coord = { 50.8, 46.8, ISLE_OF_DORN },
+						coord = { 54.6, 58.9, DORNOGAL },
 					}),
 				},
 			}),
@@ -90,7 +90,7 @@ maproot(KHAZ_ALGAR, DORNOGAL, {
 				groups = {
 					objective(1, {	-- 0/1 Use the tailor's work table
 						provider = { "o", 428998 },	-- Tailor's Work Table
-						coord = { 50.8, 47.9, ISLE_OF_DORN },
+						coord = { 54.5, 63.4, DORNOGAL },
 					}),
 				},
 			}),
