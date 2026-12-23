@@ -116,6 +116,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				sourceQuest = 91497,	-- Seals of the Sin'dorei
 				qg = 247449,	-- Sin'dorei Tome of Summoning
 				qi = 249390,	-- Seals of the Sin'dorei (PQI!)
+				coord = { 59.5, 31.4, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 44,
@@ -178,10 +179,10 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				races = HORDE_ONLY,
 				lvl = 44,
 				groups = {
-					objective(1, {	-- 0/10 Blood Elf Reclaimer slain
+					objective(1, {	-- 0/6 Blood Elf Reclaimer slain
 						provider = { "n", 6199 },	-- Blood Elf Reclaimer
 					}),
-					objective(2, {	-- 0/10 Blood Elf Surveyor slain
+					objective(2, {	-- 0/6 Blood Elf Surveyor slain
 						provider = { "n", 6198 },	-- Blood Elf Surveyor
 					}),
 				},
@@ -923,6 +924,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(91497, {	-- Seals of the Sin'dorei
 				sourceQuest = 3505,	-- Betrayed
 				qg = 247449,	-- Sin'dorei Tome of Summoning
+				coord = { 59.5, 31.4, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 44,
@@ -947,6 +949,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(91538, {	-- Sin'dorei Tome of Summoning
 				qg = 247449,	-- Sin'dorei Tome of Summoning
 				qi = 246770,	-- Sin'dorei Tome of Summoning (PQI!)
+				coord = { 59.5, 31.4, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 44,
