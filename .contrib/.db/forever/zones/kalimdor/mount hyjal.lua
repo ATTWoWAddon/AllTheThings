@@ -286,6 +286,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				requireSkill = ALCHEMY,
 				races = HORDE_ONLY,
 				lvl = 60,
+				groups = {
+					i(274277),	-- Recipe: Flask of Natural Accuracy (RECIPE!)
+					i(274278),	-- Recipe: Flask of Natural Aggression (RECIPE!)
+					i(274279),	-- Recipe: Flask of Natural Precision (RECIPE!)
+					i(274280),	-- Recipe: Flask of Natural Swiftness (RECIPE!)
+				},
 			}),
 			q(92612, {	-- Aid from Moonglade
 				sourceQuest = 96131,	-- An Oldstone But An Old Friend
@@ -3050,6 +3056,22 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 
 root(ROOTS.HiddenQuestTriggers, {
 	q(95032, {	-- completed together with Head Scratcher (92446) at Zet'gan, 13.9, 54.8 (Contributor Report); likely its Alliance version, as Feathers in Flight also flags 95027
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96396, {	-- completed by learning Recipe: Flask of Natural Accuracy (274277), whose use effect also flags this quest
+		name = "Learned Flask of Natural Accuracy",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96397, {	-- completed by learning Recipe: Flask of Natural Aggression (274278), whose use effect also flags this quest
+		name = "Learned Flask of Natural Aggression",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96398, {	-- completed by learning Recipe: Flask of Natural Precision (274279), whose use effect also flags this quest
+		name = "Learned Flask of Natural Precision",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96399, {	-- completed by learning Recipe: Flask of Natural Swiftness (274280), whose use effect also flags this quest
+		name = "Learned Flask of Natural Swiftness",
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 	q(96452, {	-- TODO: unknown trigger; completed at 21.7, 56.9 in Mount Hyjal (Contributor Report)

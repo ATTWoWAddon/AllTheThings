@@ -3319,6 +3319,10 @@ local phases = {
 -- Automatic Types
 L.QUEST_NAMES = {
 	[78682] = "S03 - Rogue 35 Quest Reward",
+	[96396] = "Learned Flask of Natural Accuracy",
+	[96397] = "Learned Flask of Natural Aggression",
+	[96398] = "Learned Flask of Natural Precision",
+	[96399] = "Learned Flask of Natural Swiftness",
 }
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {

@@ -3561,7 +3561,11 @@ qo(1,{coords=24820713004870,providers={{"o",613773}}}),
 qo(2,{coords=24820693004550,providers={{"o",659199}}}),
 qo(3,{coords=24820702004860,providers={{"o",659200}}}),
 s(309456,275649,{b=1,f=8,spellID=1297378})}}),
-q(96404,{coords=24820710005120,lvl=60,qg=264797,r=1,requireSkill=171}),
+q(96404,{coords=24820710005120,lvl=60,qg=264797,r=1,requireSkill=171,g={
+r(1293559,{b=1,itemID=274277,learnedAt=300,questID=96396,requireSkill=171,skillID=2937}),
+r(1293560,{b=1,itemID=274278,learnedAt=300,questID=96397,requireSkill=171,skillID=2937}),
+r(1293561,{b=1,itemID=274279,learnedAt=300,questID=96398,requireSkill=171,skillID=2937}),
+r(1293562,{b=1,itemID=274280,learnedAt=300,questID=96399,requireSkill=171,skillID=2937})}}),
 q(92612,{coords=24820732008180,lvl=54,maps={1450},qg=256222,qi=272925,sourceQuest=96131}),
 q(96255,{coords=24820407008030,lvl=54,providers={{"o",652449}},sourceQuest=96435,g={
 qo(1,{providers={{"n",264306}}})}}),

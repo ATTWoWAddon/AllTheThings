@@ -175,6 +175,10 @@ i(250992, 1251745);	-- Superior Mender's Potion
 i(284871, 1317279);	-- Transmute: Legionite
 i(18257, 22732);	-- Major Rejuvenation Potion
 i(288206, 11447);	-- Draught of Water Walking
+i(274277, 1293559);	-- Flask of Natural Accuracy
+i(274278, 1293560);	-- Flask of Natural Aggression
+i(274279, 1293561);	-- Flask of Natural Precision
+i(274280, 1293562);	-- Flask of Natural Swiftness
 --[[
 --- UNKNOWN ---
 r(2365),	-- Draught of Tongues
@@ -184,11 +188,6 @@ i(13517),	-- Recipe: Alchemists' Stone
 r(24266),	-- Gurubashi Mojo Madness
 r(1250775),	-- Revealing Draught
 i(250362),	-- TODO: Item name not known yet.
--- New Raid??
-i(274277, 1293559);	-- Flask of Natural Accuracy
-i(274278, 1293560);	-- Flask of Natural Aggression
-i(274279, 1293561);	-- Flask of Natural Precision
-i(274280, 1293562);	-- Flask of Natural Swiftness
 --- UNRELEASED CONTENT ---
 -- BRD
 i(20761, 25146);	-- Transmute: Elemental Fire

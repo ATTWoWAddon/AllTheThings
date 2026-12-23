@@ -5491,6 +5491,7 @@ ExportDB.ReagentsDB = {
 		[1251734] = { 250937, 2 },	-- Major Spellblasting Potion
 		[1251747] = { 250949, 2 },	-- Major Mender's Potion
 		[1263078] = { 279990, 2 },	-- Alchemy Laboratory
+		[1293561] = { 274275, 9 },	-- Flask of Natural Precision
 	},
 	[13464] = {	-- Golden Sansam
 		[22732] = { 18253, 4 },	-- Major Rejuvenation Potion
@@ -5499,6 +5500,7 @@ ExportDB.ReagentsDB = {
 		[1250785] = { 250336, 3 },	-- Elixir of Wicked Regeneration
 		[1250787] = { 250338, 2 },	-- Elixir of Sages
 		[1250792] = { 250343, 3 },	-- Elixir of Nature Power
+		[1293559] = { 274273, 9 },	-- Flask of Natural Accuracy
 	},
 	[13465] = {	-- Mountain Silversage
 		[17571] = { 13452, 2 },	-- Elixir of the Mongoose
@@ -5511,6 +5513,7 @@ ExportDB.ReagentsDB = {
 		[1251734] = { 250937, 1 },	-- Major Spellblasting Potion
 		[1251751] = { 250953, 2 },	-- Dragonfire Potion
 		[1263070] = { 279947, 4 },	-- Seed Hybridizer
+		[1293560] = { 274274, 6 },	-- Flask of Natural Aggression
 	},
 	[13466] = {	-- Plaguebloom
 		[17555] = { 13447, 2 },	-- Elixir of the Sages
@@ -5528,6 +5531,7 @@ ExportDB.ReagentsDB = {
 		[17636] = { 13511, 6 },	-- Flask of Distilled Wisdom
 		[17638] = { 13513, 20 },	-- Flask of Chromatic Resistance
 		[23077] = { 18634, 4 },	-- Gyrofreeze Ice Reflector
+		[1293562] = { 274276, 6 },	-- Flask of Natural Swiftness
 	},
 	[13468] = {	-- Black Lotus
 		[17634] = { 13506, 1 },	-- Flask of Petrification
@@ -6413,6 +6417,10 @@ ExportDB.ReagentsDB = {
 	[18256] = {	-- Imbued Vial
 		[22732] = { 18253, 1 },	-- Major Rejuvenation Potion
 		[1251753] = { 250955, 1 },	-- Potion of Beast Slaying
+		[1293559] = { 274273, 1 },	-- Flask of Natural Accuracy
+		[1293560] = { 274274, 1 },	-- Flask of Natural Aggression
+		[1293561] = { 274275, 1 },	-- Flask of Natural Precision
+		[1293562] = { 274276, 1 },	-- Flask of Natural Swiftness
 	},
 	[18512] = {	-- Larval Acid
 		[22923] = { 18508, 8 },	-- Swift Flight Bracers
@@ -6501,9 +6509,21 @@ ExportDB.ReagentsDB = {
 	[248820] = {	-- Torbernite
 		[1252368] = { 250619, 4 },	-- Legionite Glaive
 	},
+	[248821] = {	-- Demonsage
+		[1293559] = { 274273, 12 },	-- Flask of Natural Accuracy
+		[1293560] = { 274274, 18 },	-- Flask of Natural Aggression
+	},
 	[248822] = {	-- Death Lotus
 		[1252368] = { 250619, 1 },	-- Legionite Glaive
 		[1266935] = { 260822, 1 },	-- Ultrasafe Rechargeable Battery
+		[1293559] = { 274273, 1 },	-- Flask of Natural Accuracy
+		[1293560] = { 274274, 1 },	-- Flask of Natural Aggression
+		[1293561] = { 274275, 1 },	-- Flask of Natural Precision
+		[1293562] = { 274276, 1 },	-- Flask of Natural Swiftness
+	},
+	[248823] = {	-- Marefoil
+		[1293561] = { 274275, 12 },	-- Flask of Natural Precision
+		[1293562] = { 274276, 18 },	-- Flask of Natural Swiftness
 	},
 	[248824] = {	-- Fel Hide
 		[1254965] = { 252488, 1 },	-- Forceful Rugged Armor Kit
