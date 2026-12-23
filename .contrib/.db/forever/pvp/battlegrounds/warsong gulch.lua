@@ -53,9 +53,6 @@ battleground(MAP.WARSONG_GULCH, {
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(62048),	-- Master of Warsong Gulch
-			ach(64028, {	-- Master of Warsong Gulch (second copy, not seen earned yet)
-				timeline = { TIMELINE.CREATED_1_60_1 },
-			}),
 		}),
 		n(FACTIONS, {
 			faction(FACTION_SILVERWING_SENTINELS, {	-- Silverwing Sentinels

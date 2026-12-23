@@ -4,7 +4,19 @@ _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
 local ach,cl,flt,fp,h,i,q,s=_.CreateAchievement,_.CreateCharacterClass,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateQuest,_.CreateItemSource;
 categories.NeverImplemented={
 h(-12,{
-ach(64283)}),
+ach(64283),
+ach(64021),
+ach(64022),
+ach(64023),
+ach(64024),
+ach(64025),
+ach(64026),
+ach(64027),
+ach(64028),
+ach(64029),
+ach(64031),
+ach(64032),
+ach(64033)}),
 h(-811,{
 flt(55,{
 i(288896,{f=55,spellID=4042}),

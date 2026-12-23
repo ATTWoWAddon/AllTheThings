@@ -20,9 +20,6 @@ battleground(MAP.ARATHI_BASIN, {
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(62047),	-- Master of Arathi Basin
-			ach(64027, {	-- Master of Arathi Basin (second copy, not seen earned yet)
-				timeline = { TIMELINE.CREATED_1_60_1 },
-			}),
 		}),
 		n(FACTIONS, {
 			faction(FACTION_THE_DEFILERS, {	-- The Defilers

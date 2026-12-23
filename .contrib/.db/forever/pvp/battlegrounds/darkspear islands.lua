@@ -9,9 +9,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(62049),	-- Master of Darkspear Islands
-			ach(64029, {	-- Master of Darkspear Islands (second copy, not seen earned yet)
-				timeline = { TIMELINE.CREATED_1_60_1 },
-			}),
 		}),
 		n(FACTIONS, {
 			faction(2798, {	-- Darkspear Raiders

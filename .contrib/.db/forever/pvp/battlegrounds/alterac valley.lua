@@ -49,9 +49,6 @@ battleground(MAP.ALTERAC_VALLEY, {
 		}),
 		n(ACHIEVEMENTS, {
 			ach(62046),	-- Master of Alterac Valley
-			ach(64026, {	-- Master of Alterac Valley (second copy, not seen earned yet)
-				timeline = { TIMELINE.CREATED_1_60_1 },
-			}),
 		}),
 		explorationHeader({
 			exploration(2959),	-- Dun Baldar
