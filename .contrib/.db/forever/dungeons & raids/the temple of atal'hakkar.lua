@@ -264,12 +264,14 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/1 Filled Egg of Hakkar
-						providers = {
-							{ "i", 10662 },	-- Filled Egg of Hakkar
-							{ "i", 10465 },	-- Egg of Hakkar
-							{ "i", 10663 },	-- Essence of Hakkar
-						},
+						provider = { "i", 10662 },	-- Filled Egg of Hakkar
 						cr = 8443,	-- Avatar of Hakkar
+					}),
+					i(10662, {	-- Filled Egg of Hakkar (QI!)
+						cost = {
+							{ "i", 10465, 1 },	-- 1x Egg of Hakkar
+							{ "i", 10663, 1 },	-- 1x Essence of Hakkar
+						},
 					}),
 					i(10749),	-- Avenguard Helm
 					i(10750),	-- Lifeforce Dirk
