@@ -200,6 +200,8 @@ app.AddEventHandler("OnStartup", function()
 	app.AddEventHandler("OnSettingsRefreshed", CacheFilterFunctions)
 end)
 
+---@alias ATTUpdateGroup fun(group: ATTVisibilityRow, parent?: ATTVisibilityRow)
+
 --- Fields used to keep a visible row's path open during incremental updates.
 ---@class ATTVisibilityRow
 ---@field parent? ATTVisibilityRow
@@ -207,6 +209,12 @@ end)
 ---@field visible? boolean
 ---@field forceShow? boolean
 ---@field sourceIgnored? boolean
+---@field OnUpdate? fun(self: ATTVisibilityRow, parent?: ATTVisibilityRow, updateGroup?: ATTUpdateGroup): boolean?
+
+-- forceShow is consumed during each pass. Remember which rows asked to keep
+-- their parents visible. Weak keys let closed windows release their rows.
+---@type table<ATTVisibilityRow, boolean>
+local KeepsParentsVisible = setmetatable({}, { __mode = "k" })
 
 --- A visible source-ignored row also needs its path because it adds no progress.
 ---@param parent? ATTVisibilityRow
@@ -214,9 +222,9 @@ end)
 ---@param visibility ATTVisibility
 local function ShowRow(parent, group, visibility)
 	group.visible = true
-	if not parent then return end
 	if visibility == Visibility.ShowWithParents or group.sourceIgnored then
-		parent.forceShow = true
+		KeepsParentsVisible[group] = true
+		if parent then parent.forceShow = true end
 	end
 end
 
@@ -252,6 +260,7 @@ local ReadsZeroWhenMissing = setmetatable({}, { __mode = "k", __index = function
 end })
 local function UpdateGroup(group, parent)
 	group.visible = nil
+	if KeepsParentsVisible[group] then KeepsParentsVisible[group] = nil end
 
 	-- local debug = group.itemID == 202183
 	-- if debug then app.PrintDebug("UG",group.hash,parent and parent.hash) end
@@ -509,18 +518,54 @@ end
 app.TopLevelUpdateGroup = TopLevelUpdateGroup;
 ]]--
 
+--- A direct update skips siblings, including +Locked quests. Reuse their
+--- last visibility checks only if the parent previously needed them.
+---@param parent ATTVisibilityRow
+---@return boolean?
+local function HasChildKeepingParentVisible(parent)
+	local children = parent.g
+	if not children then return end
+	for i=1,#children do
+		local child = children[i]
+		if KeepsParentsVisible[child] and child.visible then return true end
+	end
+end
+
+--- Rebuild a single level of the path without recounting any sibling.
+---@param parent ATTVisibilityRow
+---@param changed ATTVisibilityRow
+local function UpdateParentVisibility(parent, changed)
+	local wasForced = KeepsParentsVisible[parent]
+	if wasForced then KeepsParentsVisible[parent] = nil end
+
+	-- The Tracker keeps log headers and active quests visible even when the
+	-- last follow-up reward is collected. Don't rerun other OnUpdate handlers.
+	local onUpdate = parent.OnUpdate
+	if (onUpdate and onUpdate == app.ForceShowUpdate)
+		or KeepsParentsVisible[changed]
+		or (wasForced and HasChildKeepingParentVisible(parent)) then
+		parent.forceShow = true
+	end
+	parent.visible = nil
+	SetGroupVisibility(rawget(parent, "parent"), parent)
+end
+
 -- Adjusts the progress/total of the group's parent chain, and refreshes visibility based on the new values
 local function AdjustParentProgress(group, progChange, totalChange, costChange, upgradeChange)
 	-- rawget, .parent will default to sourceParent in some cases
-	local parent = group and not group.sourceIgnored and rawget(group, "parent")
+	local parent = group and rawget(group, "parent")
 	if not parent then return end
 
 	-- app.PrintDebug("APP:",parent.progress,progChange,parent.total,totalChange,costChange,upgradeChange,app:SearchLink(parent))
-	if group.skipParentTotal then
+	-- The tracker lists follow-up quests under a source-ignored header.
+	-- They can keep the path visible without contributing any counters.
+	if group.sourceIgnored then
+		totalChange, progChange, costChange, upgradeChange = 0, 0, 0, 0
+	elseif group.skipParentTotal then
 		totalChange, progChange = 0, 0
 	end
-	parent.total = parent.total + totalChange
-	parent.progress = parent.progress + progChange
+	if totalChange ~= 0 then parent.total = parent.total + totalChange end
+	if progChange ~= 0 then parent.progress = parent.progress + progChange end
 	if costChange ~= 0 then
 		local cost = (parent.costTotal or 0) + costChange
 		parent.costTotal = cost ~= 0 and cost or nil
@@ -533,8 +578,7 @@ local function AdjustParentProgress(group, progChange, totalChange, costChange, 
 	-- app.PrintDebug("END:",parent.progress,parent.total)
 	-- verify visibility of the group, always a 'group' since it is already a parent of another group, as long as it's not the root window data
 	if not parent.window then
-		parent.visible = nil
-		SetGroupVisibility(rawget(parent, "parent"), parent)
+		UpdateParentVisibility(parent, group)
 	end
 	AdjustParentProgress(parent, progChange, totalChange, costChange, upgradeChange)
 end
@@ -630,11 +674,13 @@ local function DirectGroupUpdate(group)
 	end
 	local prevTotal, prevProg, prevCost, prevUpgrade
 		= group.total, group.progress, group.costTotal or 0, group.upgradeTotal or 0
+	local keptParentsVisible = KeepsParentsVisible[group]
 	TopLevelUpdateGroup(group)
 	local progChange, totalChange, costChange, upgradeChange
 		= group.progress - prevProg, group.total - prevTotal, (group.costTotal or 0) - prevCost, (group.upgradeTotal or 0) - prevUpgrade
-	-- Something to change for a visible group prior to the DGU or changed in visibility
-	if progChange ~= 0 or totalChange ~= 0 or costChange ~= 0 or upgradeChange ~= 0 then
+	-- A +Locked row can appear or disappear without changing any totals.
+	if keptParentsVisible ~= KeepsParentsVisible[group]
+		or progChange ~= 0 or totalChange ~= 0 or costChange ~= 0 or upgradeChange ~= 0 then
 		local isHidden = not group.visible
 		-- app.PrintDebug("DGU:Change",window.Suffix,wasHidden,"=>",isHidden,app:SearchLink(group),progChange, totalChange, costChange, upgradeChange)
 		if not isHidden or isHidden ~= wasHidden then

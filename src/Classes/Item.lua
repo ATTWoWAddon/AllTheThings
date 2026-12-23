@@ -494,8 +494,9 @@ itemFields.collectibleAsUpgrade = app.Modules.Upgrade.CollectibleAsUpgrade;
 app.CreateItem = app.CreateClass(CLASS, KEY, itemFields,
 "AsHQT", {
 	CACHE = function() return "Quests" end,
+	-- Only items tracked as hidden quests inherit the quest's account limit.
 	ImportFrom = "Quest",
-	ImportFields = { "repeatable", "trackable", "saved" },
+	ImportFields = { "repeatable", "trackable", "saved", "isOneTimeQuestUnavailable", "OnSetVisibility" },
 	CollectibleType = function() return "QuestsHidden" end,
 	collectible = app.CollectibleAsQuest,
 	locked = app.GlobalVariants.AndLockCriteria.locked,

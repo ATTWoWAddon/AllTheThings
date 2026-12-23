@@ -150,7 +150,15 @@ local function GetCatalystIcon(data, iconOnly)
 		return L[iconOnly and "CATALYST_ICON" or "CATALYST_TEXT"];
 	end
 end
+-- The legend reserves texture index zero for content unavailable to this
+-- character. Quest tooltips also use it when listing related quests.
+app.UI.UnavailableOnCharacterIcon = "|T" .. L.UNOBTAINABLE_ITEM_TEXTURES[0] .. ":0|t"
 local function GetCollectibleIcon(data, iconOnly)
+	if data.isOneTimeQuestUnavailable then
+		if iconOnly then return app.UI.UnavailableOnCharacterIcon end
+		-- Before the Parser exports this label, indexing L would cache UNKNOWN.
+		return rawget(L, "QUEST_UNAVAILABLE_ON_CHARACTER") or "Unavailable to this character"
+	end
 	if data.collectible then
 		local collected = data.collected
 		if not collected and data.collectedwarband then
@@ -342,9 +350,9 @@ local function GetProgressTextForTooltip(data)
 			__Text[#__Text + 1] = stateIcon
 		end
 	end
-	-- Container
-	local isContainer = data.isContainer
-	if isContainer then
+	-- After a chain redraw the account setting can make the quest look
+	-- collectible again. A single remaining reward still needs its count.
+	if data.isContainer or (data.total == 1 and data.isOneTimeQuestUnavailable) then
 		__Text[#__Text + 1] = GetProgressColorText(data.progress or 0, data.total)
 	end
 
