@@ -79,6 +79,9 @@ app.EquipmentFilters = {
 if app.GameBuildVersion < 40000 then
 	app.EquipmentFilters[37] = true; -- Ammo (removed with Cataclysm)
 end
+if app.GameBuildVersion < 50000 then
+	app.EquipmentFilters[36] = true; -- Thrown (removed with Mists of Pandaria)
+end
 if app.GameBuildVersion >= 70000 then
 	app.EquipmentFilters[11] = true; -- Artifacts
 end
@@ -119,7 +122,7 @@ settings.CreateCheckList(child, {
 		{ title = L.FILTERS_GROUP_WEAPONS, items = CreateItems({
 			21, 22, 23, 24, 25, 26,	-- 1H Axes, 2H Axes, 1H Maces, 2H Maces, 1H Swords, 2H Swords
 			20, 34, 29, 28, 35,		-- Daggers, Fist Weapons, Polearms, Staves, Warglaives
-			32, 33, 31, 27,			-- Bows, Crossbows, Guns, Wands
+			32, 33, 31, 27, 36,		-- Bows, Crossbows, Guns, Wands, Thrown
 		}) },
 		{ title = L.FILTERS_GROUP_OFFHANDS, items = CreateItems({ 8, 1 }) },	-- Shields, Off-hands
 		{ title = L.FILTERS_GROUP_ARMOR_TYPES, items = CreateItems({ 4, 5, 6, 7 }) },	-- Cloth, Leather, Mail, Plate
