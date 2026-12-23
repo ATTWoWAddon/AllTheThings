@@ -319,7 +319,7 @@ AddTomTomProviderResults = function(group, depth)
 	end
 	-- is Cost really something that we'd plot for a waypoint? Probably not...
 end
-app.AddTomTomWaypoint = function(group)
+function app.AddTomTomWaypoint(group)
 	-- app.PrintDebug("WP:Global",app:SearchLink(group))
 	wipe(__TomTomWaypointCache);
 	__TomTomWaypointCount = 0;

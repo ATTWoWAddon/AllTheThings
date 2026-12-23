@@ -3,6 +3,8 @@ local app = select(2, ...);
 local L = app.L;
 
 -- App locals
+local CollectionState = app.CollectionState
+local Visibility = app.Visibility
 ---@type function,function,function,function,function
 local AssignChildren, GetRelativeField, GetRelativeValue, SearchForField, GetRelativeByFunc =
 	app.AssignChildren, app.GetRelativeField, app.GetRelativeValue, app.SearchForField, app.GetRelativeByFunc;
@@ -47,8 +49,12 @@ local DefaultQuestIcon = app.asset("Interface_Quest");
 local DefaultWorldQuestIcon = app.asset("Interface_WorldQuest");
 local RepeatableQuestIcon = app.asset("Interface_Questd");
 
--- Module locals
-local OneTimeQuests, ATTCharacterData
+-- Once-per-account quests have no entry until identified, then false until
+-- ATT records the GUID of the character that completed the quest.
+---@type table<integer, string|false>
+local OneTimeQuests
+---@type table<string, ATTAccountCharacter>
+local ATTCharacterData
 local AccountWideLockedQuestsCache = {}
 local Runner = app.CreateRunner("quests")
 -- Quest data requests are paced by time: each frame runs them until 1 ms has gone by. A request is a quick call, so a
@@ -499,10 +505,10 @@ app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, acco
 	if not currentCharacter.PriorQuests then currentCharacter.PriorQuests = {} end
 	if not accountWideData.OneTimeQuests then accountWideData.OneTimeQuests = {} end
 
-	-- Current character collections shouldn't use '2' ever... so clear any 'inaccurate' data
+	-- Shared credit belongs only in the account cache.
 	local currentQuestsCache = currentCharacter[CACHE]
 	for questID,completion in pairs(currentQuestsCache) do
-		if completion == 2 then currentQuestsCache[questID] = nil; end
+		if completion == CollectionState.CollectedByAnyCharacter then currentQuestsCache[questID] = nil end
 	end
 
 	ATTCharacterData = characterData;
@@ -1783,7 +1789,6 @@ app.GlobalVariants.WithAutoName = {
 
 -- Party Sync Support
 local IsQuestReplayable = C_QuestLog.IsQuestReplayable
-local OnSetVisibilityForNestedQuest
 if IsQuestReplayable then
 	-- Provide support for Party Sync'd Quests here
 	local IsQuestReplayedRecently = C_QuestLog.IsQuestReplayedRecently
@@ -1794,11 +1799,6 @@ if IsQuestReplayable then
 		end
 		return IsQuestFlaggedCompleted(questID);
 	end;
-
-	-- Causes a group to remain visible if it is replayable, regardless of collection status
-	OnSetVisibilityForNestedQuest = function(data)
-		return not IsQuestSaved(data.questID)
-	end
 
 	-- Detect state changes
 	local function LeavePartySync()
@@ -1823,10 +1823,6 @@ if IsQuestReplayable then
 		-- check if we are in a Party Sync session when loading in
 		IsPartySyncActive = C_QuestSession.Exists();
 	end);
-else
-	OnSetVisibilityForNestedQuest = function(data)
-		return not IsQuestFlaggedCompleted(data.questID)
-	end
 end
 
 -- Quest Lib
@@ -2124,12 +2120,12 @@ local function OnSetVisibilityForObjective(t)
 	if not questID then return; end
 	if C_QuestLog_IsOnQuest(questID) then
 		if not t.saved or app.CollectedItemVisibilityFilter(t) then
-			return 2;
+			return Visibility.ShowWithParents
 		end
 	elseif ShowPreCollectibleObjectives and t.cost and not t.providers and not t.saved then
 		-- (in a popout the Objectives are inside of their own header, which only shows for an Objective which keeps it)
 		local parent = t.parent;
-		return (parent and parent.questID) and true or 2;
+		return (parent and parent.questID) and Visibility.Show or Visibility.ShowWithParents
 	end
 end
 -- The first Item or Currency of the cost of a pre-collectible Objective, which names it outside of the quest log
@@ -2418,26 +2414,30 @@ app.AddEventHandler("OnLoad", function()
 		end
 	end
 
+	--- Show the account limit and, if known, the character who used it.
+	---@param _ ATTInformationType
+	---@param reference {questID?: integer}
+	---@param tooltipInfo ATTTooltipLine[]
+	local function AddOneTimeQuestInfo(_, reference, tooltipInfo)
+		if not reference.questID then return end
+		local ownerGUID = OneTimeQuests[reference.questID]
+		if ownerGUID == nil then return end
+
+		---@type ATTTooltipLine
+		local line = { left = L.QUEST_ONCE_PER_ACCOUNT }
+		if ownerGUID then
+			local owner = ATTCharacterData[ownerGUID]
+			line.right = L.COMPLETED_BY:format(owner and owner.text or UNKNOWN)
+		else
+			line.color = "ffcf271b"
+		end
+		tooltipInfo[#tooltipInfo + 1] = line
+	end
+
 	app.Settings.CreateInformationType("OneTimeQuest", {
 		text = "OneTimeQuest",
 		priority = 11001, HideCheckBox = true, ForceActive = true,
-		Process = function(t, reference, tooltipInfo)
-			if reference.questID then
-				local oneTimeQuestCharGuid = OneTimeQuests[reference.questID];
-				if oneTimeQuestCharGuid then
-					local charData = ATTCharacterData[oneTimeQuestCharGuid];
-					tooltipInfo[#tooltipInfo + 1] = {
-						left = L.QUEST_ONCE_PER_ACCOUNT,
-						right = L.COMPLETED_BY:format(charData and charData.text or UNKNOWN),
-					}
-				elseif oneTimeQuestCharGuid == false then
-					tooltipInfo[#tooltipInfo + 1] = {
-						left = L.QUEST_ONCE_PER_ACCOUNT,
-						color = "ffcf271b",
-					}
-				end
-			end
-		end,
+		Process = AddOneTimeQuestInfo,
 	})
 	app.Settings.CreateInformationType("QuestPreReqs", {
 		text = "QuestPreReqs",
@@ -2930,33 +2930,59 @@ app.AddEventHandler("OnNewPopoutGroup", GroupQuestObjectives)
 
 
 -- Quest Nesting Behaviours
+--- A quest in a chain tracks this character's progress, including Party Sync replays.
+---@class ATTQuestChainEntry
+---@field questID integer
+---@field locked? boolean
+---@field saved? boolean
+---@field trackable? boolean
+---@field nestedSkipped? boolean
+---@field parent? {questID?: integer, saved?: boolean, nestedSkipped?: boolean}
+
+--- Count required steps, including repeatables, and propagate skipped breadcrumbs.
+---@param quest ATTQuestChainEntry
+---@return boolean?
+local function IsNestedQuestCollectible(quest)
+	if quest.locked and not app.Settings:Get("Thing:QuestsLocked") then return end
+	if quest.saved then return true end
+	local parent = quest.parent
+	if parent and (parent.nestedSkipped or parent.questID and parent.saved) then
+		quest.nestedSkipped = true
+		return
+	end
+	if quest.trackable and rawget(quest, "collectible") then return end
+	return true
+end
+
+--- Only a step saved by this character contributes to chain progress.
+---@param quest ATTQuestChainEntry
+---@return ATTCollectionState|false|nil
+local function GetNestedQuestCredit(quest)
+	return quest.saved and CollectionState.Direct
+end
+
+--- Keep unsaved or replayable steps visible even when they have no progress.
+---@param quest ATTQuestChainEntry
+---@return boolean
+local function OnSetVisibilityForNestedQuest(quest)
+	return not IsQuestSaved(quest.questID)
+end
+
+-- Class fields are getters. The update pass invokes the returned callback.
+local function GetNestedQuestVisibilityHandler()
+	return OnSetVisibilityForNestedQuest
+end
+
 local Wrap = app.WrapObject
 local CreateNestedQuest = app.ExtendClass("Quest", "QuestNested", "questID", {
 	RefreshCollectionOnly = true,
 	IsClassIsolated = true,
-	collectible = function(t)
-		-- don't consider locked quests which have been skipped if not tracking locked quests
-		if t.locked and not app.Settings:Get("Thing:QuestsLocked") then
-			return
-		end
-		if t.saved then return true end
-		-- don't consider incomplete quest collectible if it has a parent which has become saved (perhaps a skipped breadcrumb)
-		local parent = t.parent
-		if parent and (parent.nestedSkipped or parent.questID and parent.saved) then
-			t.nestedSkipped = true
-			return
-		end
-		-- force collectible for normally un-collectible but trackable (repeatable) Quests to make sure it shows in list if the quest needs to be completed to progress
-		-- unless a quest is specifically set to be non-collectible directly
-		if t.trackable and rawget(t, "collectible") then
-			return
-		end
-		return true
-	end,
-	collected = function(t) return t.saved and 1 end,
-	OnSetVisibility = function(t) return OnSetVisibilityForNestedQuest end,
+	collectible = IsNestedQuestCollectible,
+	collected = GetNestedQuestCredit,
+	OnSetVisibility = GetNestedQuestVisibilityHandler,
 })
-local WrapNestedQuest = function(base)
+-- Preserve the source quest's details while applying the chain rules above.
+local function WrapNestedQuest(base)
 	return Wrap(CreateNestedQuest(), base)
 end
 

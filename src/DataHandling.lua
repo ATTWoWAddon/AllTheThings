@@ -50,15 +50,20 @@ local SetGroupVisibility, SetThingVisibility, BaseSetGroupVisibility, BaseSetThi
 local function SetDefaultVisibility(parent, group)
 	group.visible = true
 end
--- Visibility Checks
--- nil - the check doesn't result in a visible outcome
--- true - the check resulted in a visible outcome
--- 2 - the check resulted in a visible outcome and should force the parent to also persist visibility
+-- Visibility checks, including OnSetVisibility, return nil to try the next check.
+-- A row without progress can also keep its parents visible up to the root.
+---@enum ATTVisibility
+local Visibility = {
+	Show = true,
+	ShowWithParents = 2,
+}
+app.Visibility = Visibility
+
 local function Visibility_ForceShow(group)
 	if group.forceShow then
 		group.forceShow = nil
 		-- Continue the forceShow visibility outward
-		return 2
+		return Visibility.ShowWithParents
 	end
 end
 local function Visibility_Total_Group(group)
@@ -88,25 +93,25 @@ end
 local function Visibility_Trackable_Group(group)
 	if TrackableFilter(group) then
 		local visible = not group.saved or GroupVisibilityFilter(group)
-		return visible and 2 or nil
+		return visible and Visibility.ShowWithParents or nil
 	end
 end
 local function Visibility_Trackable_Thing(group)
 	if TrackableFilter(group) then
 		local visible = not group.saved or ThingVisibilityFilter(group)
-		return visible and 2 or nil
+		return visible and Visibility.ShowWithParents or nil
 	end
 end
 -- A Bounty (isBounty) is listed like an Objective: it shows (and keeps what it is inside of in the list) without
 -- counting toward any total, so players can find it and report what it drops
 local function Visibility_Bounty_Group(group)
 	if ShowBounties and group.isBounty then
-		return (not group.saved or GroupVisibilityFilter(group)) and 2 or nil
+		return (not group.saved or GroupVisibilityFilter(group)) and Visibility.ShowWithParents or nil
 	end
 end
 local function Visibility_Bounty_Thing(group)
 	if ShowBounties and group.isBounty then
-		return (not group.saved or ThingVisibilityFilter(group)) and 2 or nil
+		return (not group.saved or ThingVisibilityFilter(group)) and Visibility.ShowWithParents or nil
 	end
 end
 local function Visibility_Custom(group)
@@ -116,7 +121,7 @@ local function Visibility_Custom(group)
 end
 local function Visibility_LootMode(group)
 	if ((group.itemID and group.f) or group.sym) then
-		return 2
+		return Visibility.ShowWithParents
 	end
 end
 if app.__perf then
@@ -194,6 +199,27 @@ app.AddEventHandler("OnStartup", function()
 	CacheFilterFunctions()
 	app.AddEventHandler("OnSettingsRefreshed", CacheFilterFunctions)
 end)
+
+--- Fields used to keep a visible row's path open during incremental updates.
+---@class ATTVisibilityRow
+---@field parent? ATTVisibilityRow
+---@field g? ATTVisibilityRow[]
+---@field visible? boolean
+---@field forceShow? boolean
+---@field sourceIgnored? boolean
+
+--- A visible source-ignored row also needs its path because it adds no progress.
+---@param parent? ATTVisibilityRow
+---@param group ATTVisibilityRow
+---@param visibility ATTVisibility
+local function ShowRow(parent, group, visibility)
+	group.visible = true
+	if not parent then return end
+	if visibility == Visibility.ShowWithParents or group.sourceIgnored then
+		parent.forceShow = true
+	end
+end
+
 BaseSetGroupVisibility = function(parent, group)
 	-- Set visible initially based on the global 'default' visibility, or whether the group should inherently be shown
 	local visible
@@ -201,15 +227,7 @@ BaseSetGroupVisibility = function(parent, group)
 		visible = GroupVisibilityChecks[i](group)
 		-- Apply the visibility to the group
 		if visible then
-			group.visible = true
-			if not parent then return end
-
-			-- source ignored group which is determined to be visible should ensure the parent is also visible
-			if visible == 2 or group.sourceIgnored then
-				parent.forceShow = true
-				-- app.PrintDebug("SGV:ForceParent",parent.text,group.sourceIgnored and "via Source Ignored" or "via Hierarchy",group.text)
-			end
-			return
+			return ShowRow(parent, group, visible)
 		end
 	end
 end
@@ -219,15 +237,7 @@ BaseSetThingVisibility = function(parent, group)
 		visible = ThingVisibilityChecks[i](group)
 		-- Apply the visibility to the group
 		if visible then
-			group.visible = true
-			if not parent then return end
-
-			-- source ignored group which is determined to be visible should ensure the parent is also visible
-			if visible == 2 or group.sourceIgnored then
-				parent.forceShow = true
-				-- app.PrintDebug("STV:ForceParent",parent.text,"via Source Ignored",group.text)
-			end
-			return
+			return ShowRow(parent, group, visible)
 		end
 	end
 end
