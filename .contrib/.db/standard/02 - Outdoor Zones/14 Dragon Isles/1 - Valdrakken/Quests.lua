@@ -497,12 +497,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				},
 			}),
 			q(79513, {	-- Dragon Isles Adventuring: Being Yourself
+				description = "The residents only answer after you have completed their own side quests, such as For the Ward! for Zuttiki.",
 				sourceQuests = {
 					79514,	-- Don't Threaten Me With a Good Time
 					79515,	-- Gather Your Rosebuds
-					-- Requires quest completions for proper NPC dialogs
-					65920,	-- For the Ward! (unlocks dialog with Zuttiki)
-					-- maybe more?
 				},
 				provider = { "n", 216950 },	-- Scalecommander Viridia
 				coord = { 29.5, 49.5, VALDRAKKEN },
