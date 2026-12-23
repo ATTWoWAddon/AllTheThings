@@ -930,6 +930,14 @@ ResolveSymbolicLink = function(o, refonly)
 		-- global resolve cache if it's a 'Thing'
 		-- app.PrintDebug("Thing Results",oHash,#cloned)
 		ResolveCache[oHash] = cloned;
+		-- The first to ask gets copies as well, like everyone after it. Given the cached ones themselves, a list which
+		-- nested them (e.g. a Mini List) was held by this cache through their 'parent' after it was released, and the
+		-- cached ones had whatever that list filled into them
+		if not refonly then
+			local copies = {};
+			MergeObjects(copies, cloned, true);
+			return copies;
+		end
 	elseif oKey ~= false then
 		-- otherwise can store it in the object itself (like a header from the Main list with symlink), if it's not specifically a pseudo-symlink resolve group
 		o.resolved = cloned;

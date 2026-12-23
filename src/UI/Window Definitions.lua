@@ -1014,7 +1014,6 @@ end
 local function SetRowData(self, row, data)
 	if row.ref ~= data then
 		-- New data, update everything
-		row.__ref = row.ref;
 		row.ref = data;
 		if not data then
 			row.back = 0;

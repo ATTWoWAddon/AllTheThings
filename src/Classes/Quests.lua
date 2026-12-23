@@ -1911,9 +1911,13 @@ local function GetQuestVisibilityHandler()
 	if app.Settings.Collectibles.QuestsLocked then return ShowUnavailableQuest end
 end
 
-local QuestsWhichDeterminedCost = {}
+-- (both by the quest itself, with weak keys: a quest which is a copy inside a list, e.g. a Mini List, must not be
+-- kept by these once its list is gone. Through its parents one such quest held the whole list of a map in memory.
+-- What is kept for a quest doesn't refer to it, so the keys can go)
+local QuestsWhichDeterminedCost = setmetatable({}, { __mode = "k" })
 -- jank af refactor this to use GetCache
 local QuestWithReputationCostCollectibles = setmetatable({}, {
+	__mode = "k",
 	__index = function(t, quest)
 		QuestsWhichDeterminedCost[quest] = true
 		local costCollectibles = quest.__costCollectibles
