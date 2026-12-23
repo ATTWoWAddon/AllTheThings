@@ -67,8 +67,9 @@ PRs changing ATT data must also include a `Data Sources` section as described be
 
 ## Sources for Data Changes
 
-- Every data addition, correction, or removal must be supported by an in-game screenshot, an ATT Contribute data export (`Contributor Report`), or a Wowhead source.
-- When using Wowhead as a source, include a direct link to the relevant page in the PR or related issue.
+- Every data addition, correction, or removal must be supported by an in-game screenshot, an ATT Contribute data export (`Contributor Report`), a Wowhead page, or a Wago DB2 record (`wago.tools`).
+- When citing Wowhead or Wago, include a direct link to the relevant page or record in the PR or related issue.
+- For Wago, identify the DB2 table, record ID, and client build in the link or accompanying text. Include the locale for localized data.
 - Attach the evidence directly to the PR or related issue, or link to accessible evidence. If evidence is attached to an issue, link that issue from the PR and identify the relevant attachment or report.
 - Identify the affected records, such as item, quest, achievement, NPC, or object IDs, and explain which evidence supports each change or group of changes.
 - Include the relevant WoW flavour and client build, ATT version, and any region, event, location, or observation date needed to interpret the evidence.
@@ -86,7 +87,7 @@ PRs changing ATT data must also include a `Data Sources` section as described be
 [Omit this section when the PR adds no new feature.]
 
 ## Data Sources
-- [Affected IDs, screenshot/Contributor Report attachment or link, or direct Wowhead page link, and relevant version/context]
+- [Affected IDs, relevant version/context, and evidence (screenshot, Contributor Report, direct Wowhead link, or direct Wago DB2 link)]
 [Omit this section when the PR changes no ATT data.]
 
 ## AI Assistance
@@ -101,4 +102,4 @@ AI assistance was used with `[actual model name(s)]` for [specific tasks].
 AI assistance was used with `[actual model name(s)]` for [implementation, analysis, or drafting this issue].
 ```
 
-For data-related issues, attach or link the screenshot or Contributor Report, or include a direct link to the relevant Wowhead page. Provide the affected IDs and relevant version/context.
+For data-related issues, include the affected IDs, versions, and context described in [Sources for Data Changes](#sources-for-data-changes). Attach or link to an in-game screenshot or Contributor Report, or link directly to the relevant Wowhead page or Wago DB2 record.
