@@ -116,9 +116,23 @@ local function OnTooltipForShortcut(t, tooltipInfo)
 		}
 	end
 end
+-- Whether something is still needed as a cost (e.g. the tokens of a raid) or has an upgrade is only worked out for the
+-- groups in the database, and only after the shortcuts are built when logging in. So every group in the copy reads it
+-- from the group it is a copy of (see __merge in Classes/base.lua) instead of keeping what it was when it was copied.
+local function FollowSource(copy, source)
+	copy.__merge = rawget(source, "__merge") or source
+	copy.isCost = nil
+	copy.isOwnedCost = nil
+	copy.isUpgrade = nil
+	local g, sourceGroups = copy.g, source.g
+	if g and sourceGroups then
+		for i=1,#g do FollowSource(g[i], sourceGroups[i]) end
+	end
+end
 -- A copy of the group as it is in the database, which updates along with the list
 local function CreateShortcut(source, entry)
 	local o = app.CloneClassInstance(source)
+	FollowSource(o, source)
 	o.parent = ShortcutsHeader
 	o.__shortcut = entry
 	o.__shortcutSource = source

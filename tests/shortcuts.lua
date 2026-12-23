@@ -38,6 +38,13 @@ local function fixture()
 	local zones = add(rootData, { text = "Zones", hash = "headerID1", key = "headerID", headerID = 1 })
 	local kalimdor = add(zones, { text = "Kalimdor", hash = "mapID12", key = "mapID", mapID = 12 })
 	local winterspring = add(kalimdor, { text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
+	-- (like the classes of the game, a group reads whether it is a cost from the group it is a copy of)
+	local token = setmetatable(add(winterspring, { text = "Token", hash = "itemID5", key = "itemID", itemID = 5 }), {
+		__index = function(t, key)
+			local merge = (key == "isCost" or key == "isOwnedCost" or key == "isUpgrade") and rawget(t, "__merge")
+			return merge and merge[key] or nil
+		end,
+	})
 	local quest = add(winterspring, { text = "First One's Free", hash = "questID97266", key = "questID", questID = 97266 })
 	-- a hidden list (e.g. the Hidden Quest Triggers) has a Winterspring of its own, and a map which is nowhere else
 	local hidden = { text = "Hidden", hash = "HIDDEN", key = "HIDDEN", g = {} }
@@ -55,6 +62,7 @@ local function fixture()
 			local function clone(src)
 				local c = {}
 				for k, v in pairs(src) do c[k] = v end
+				setmetatable(c, getmetatable(src))
 				if src.g then
 					c.g = {}
 					for i = 1, #src.g do
@@ -114,7 +122,7 @@ local function fixture()
 	}, { __index = _G })
 	local api = setfenv(assert(loadstring(chunk)), env)()
 	return {
-		app = app, api = api, root = rootData, zones = zones, winterspring = winterspring, quest = quest,
+		app = app, api = api, root = rootData, zones = zones, winterspring = winterspring, quest = quest, token = token,
 		printed = printed, events = events,
 	}
 end
@@ -141,6 +149,14 @@ check(header.g[1].parent == header and header.g[1].g[1].parent == header.g[1], "
 check(f.printed[#f.printed]:find("Added Winterspring", 1, true), "a chat line says it was added")
 header.OnUpdate(header)
 check(header.visible == true and header.total == 0, "the header shows, and starts from no totals of its own")
+
+-- A copy of a token follows the one in the database, whose costs are only known later and change
+local tokenCopy = header.g[1].g[1]
+check(tokenCopy.itemID == 5 and tokenCopy ~= f.token and not tokenCopy.isCost, "the token in it is a copy, not needed yet")
+f.token.isCost = true
+check(tokenCopy.isCost == true, "it is needed once the one in the database is")
+f.token.isCost = nil
+check(not tokenCopy.isCost, "and no longer needed when that one isn't")
 
 -- Its tooltip shows where it is in the Main list
 local info = {}
@@ -171,6 +187,14 @@ check(#account.Shortcuts == 1 and account.Shortcuts[1].path == "ROOT>headerID1>m
 check(header.g[1].__shortcutSource == f.winterspring, "and it is the one listed")
 f.app.ToggleShortcut(f.winterspring)
 check(#account.Shortcuts == 0, "clicking it in the Main list removes it")
+
+-- A token which was needed when it was copied stops being needed along with the one in the database
+f.token.isCost = true
+f.app.ToggleShortcut(f.winterspring)
+check(header.g[1].g[1].isCost == true, "a needed token is needed in a new shortcut")
+f.token.isCost = nil
+check(not header.g[1].g[1].isCost, "until the one in the database no longer is")
+f.app.ToggleShortcut(f.winterspring)
 
 -- The header itself is no shortcut
 check(not f.app.ToggleShortcut(header), "the header can't be added")
