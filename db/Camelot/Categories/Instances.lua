@@ -1270,7 +1270,7 @@ s(158721,6910,{f=4,loc=46}),
 s(158722,6911,{f=5,loc=45}),
 s(158720,6909,{f=26}),
 crit(18526,{achID=62032,awp=16001,id=2})})}}),
-inst(2974,{awp=16001,icon=409547,lvl=55,mapID=9974,zoneTextAreaID=16554,g={
+inst(2974,{awp=16001,coords=14470388003360,icon=409547,lvl=55,mapID=9974,zoneTextAreaID=16554,g={
 h(-45,{
 q(92070,{awp=16001,lvl=47,g={
 qo(1,{providers={{"i",249698}}}),
