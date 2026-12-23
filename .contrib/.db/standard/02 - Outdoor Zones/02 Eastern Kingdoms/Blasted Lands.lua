@@ -300,10 +300,12 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Demoniac Vessel
-						providers = {
-							{ "i", 57184 },	-- Demoniac Vessel
-							{ "i", 57180 },	-- Tainted Hide Pouch
-							{ "i", 57183 },	-- Demoniac Commixture
+						provider = { "i", 57184 },	-- Demoniac Vessel
+					}),
+					i(57184, {	-- Demoniac Vessel (QI!)
+						cost = {
+							{ "i", 57180, 1 },	-- 1x Tainted Hide Pouch
+							{ "i", 57183, 1 },	-- 1x Demoniac Commixture
 						},
 					}),
 				},
@@ -316,10 +318,12 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Demoniac Vessel
-						providers = {
-							{ "i", 57184 },	-- Demoniac Vessel
-							{ "i", 57180 },	-- Tainted Hide Pouch
-							{ "i", 57183 },	-- Demoniac Commixture
+						provider = { "i", 57184 },	-- Demoniac Vessel
+					}),
+					i(57184, {	-- Demoniac Vessel (QI!)
+						cost = {
+							{ "i", 57180, 1 },	-- 1x Tainted Hide Pouch
+							{ "i", 57183, 1 },	-- 1x Demoniac Commixture
 						},
 					}),
 				},

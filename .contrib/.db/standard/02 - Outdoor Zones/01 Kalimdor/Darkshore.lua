@@ -2363,10 +2363,10 @@ maproot(KALIMDOR, DARKSHORE, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					objective(1, {	-- 0/1 Ancient Slotted Device
-						providers = {
-							{ "i", 46387 },	-- Ancient Slotted Device
-							{ "i", 46702 },	-- Ancient Device Fragment
-						},
+						provider = { "i", 46387 },	-- Ancient Slotted Device
+					}),
+					i(46387, {	-- Ancient Slotted Device (QI!)
+						cost = { { "i", 46702, 5 } },	-- 5x Ancient Device Fragment
 					}),
 					o(195055, {	-- Buried Debris
 						description = "Use the detector to spawn these on the beach.",

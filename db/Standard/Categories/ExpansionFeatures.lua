@@ -2695,7 +2695,8 @@ qo(1,{coords=3710686002740,providers={{"i",79025},{"o",210277}}})}}),
 q(30157,{coords=3710584004460,isDaily=1,lvl=10,maxReputation={1271,42000},minReputation={1271,9000},qg=58510,sourceQuest=30142,g={
 qo(1,{coords=3710652003200,providers={{"i",78947},{"n",58220},{"n",58243},{"n",58244}}})}}),
 q(30156,{coords=3710574004530,isDaily=1,lvl=10,maxReputation={1271,42000},minReputation={1271,9000},qgs={65669,65670,65671,65672,65673,65674,65724},sourceQuest=30142,g={
-qo(1,{coords=3710668002760,cr=58218,providers={{"i",79027},{"i",79028}}}),
+qo(1,{coords=3710668002760,cr=58218,providers={{"i",79027}}}),
+i(79027,{cost={{"i",79028,5}},spellID=110455}),
 i(79028,{coords=3710684002640,cr=58219,spellID=110456})}}),
 q(30147,{coords=3710573004510,isDaily=1,lvl=10,maxReputation={1271,42000},minReputation={1271,9000},qg=58413,requireSkill=794,sourceQuest=30142,g={
 qo(1,{cr=62596,providers={{"i",79049}},requireSkill=794})}}),
@@ -10462,10 +10463,7 @@ artifact(757,{b=1,c={5},itemID=128825,rwp=80001,sourceID=77402,spellID=214859,u=
 artifact(756,{b=1,c={5},itemID=128825,rwp=80001,sourceID=77401,spellID=214859,u=2}),
 artifact(759,{b=1,c={5},itemID=128825,rwp=80001,sourceID=77404,spellID=214859,u=2})}}),
 h(-136,{icon=1345176,g={
-ah(139568,{cost={{"i",140657,1},{"i",140656,1}},type="i",g={
-i(139568,{b=1,c={5},f=55,spellID=220705}),
-i(140657,{b=1,c={5},f=55,spellID=224310}),
-i(140656,{b=1,c={5},f=55,spellID=224310})}}),
+i(139568,{b=1,c={5},cost={{"i",140657,1},{"i",140656,1}},f=55,spellID=220705}),
 artifact(910,{b=1,c={5},itemID=128825,sourceID=80705,spellID=214859}),
 artifact(909,{b=1,c={5},itemID=128825,sourceID=80704,spellID=214859}),
 artifact(911,{b=1,c={5},itemID=128825,sourceID=80706,spellID=214859}),
@@ -11272,10 +11270,7 @@ artifact(930,{b=1,c={11},itemID=128858,rwp=80001,sourceID=80641,spellID=214842,u
 artifact(931,{b=1,c={11},itemID=128858,rwp=80001,sourceID=80642,spellID=214842,u=2}),
 artifact(932,{b=1,c={11},itemID=128858,rwp=80001,sourceID=80643,spellID=214842,u=2})}}),
 h(-136,{icon=1251967,g={
-ah(139551,{cost={{"i",140653,1},{"i",140652,1}},type="i",g={
-i(139551,{b=1,c={11},f=55,spellID=220663}),
-i(140652,{b=1,c={11},f=55,spellID=224301}),
-i(140653,{b=1,c={11},f=55,spellID=224301})}}),
+i(139551,{b=1,c={11},cost={{"i",140653,1},{"i",140652,1}},f=55,spellID=220663}),
 artifact(425,{b=1,c={11},itemID=128858,sourceID=77021,spellID=214842}),
 artifact(423,{b=1,c={11},itemID=128858,sourceID=77019,spellID=214842}),
 artifact(424,{b=1,c={11},itemID=128858,sourceID=77020,spellID=214842}),

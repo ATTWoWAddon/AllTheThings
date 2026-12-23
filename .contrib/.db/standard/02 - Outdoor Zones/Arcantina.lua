@@ -117,7 +117,7 @@ maproot(ARCANTINA, {
 					i(257757, {	-- Sack of Fragrant Sands (QI!)
 						cost = {
 							{ "i", 257756, 20 },	-- 20x Handful of Sand
-							{ "i", 257758, 1 },	-- 1x ?
+							{ "i", 257758, 1 },	-- 1x Empty Pouch
 						},
 					}),
 					o(607115, {	-- Loosened Sand

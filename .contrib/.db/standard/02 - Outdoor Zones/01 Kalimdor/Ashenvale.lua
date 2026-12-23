@@ -1006,10 +1006,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Divined Scroll
-						providers = {
-							{ "i", 5455 },	-- Divined Scroll
-							{ "i", 5456 },	-- Divining Scroll
-							{ "i", 12220 },	-- Intact Elemental Bracer
+						provider = { "i", 5455 },	-- Divined Scroll
+					}),
+					i(5455, {	-- Divined Scroll (QI!)
+						cost = {
+							{ "i", 5456, 1 },	-- 1x Divining Scroll
+							{ "i", 12220, 5 },	-- 5x Intact Elemental Bracer
 						},
 					}),
 					i(5456),	-- Divining Scroll
@@ -1171,15 +1173,18 @@ maproot(KALIMDOR, ASHENVALE, {
 				qi = 46316,	-- Orc-Hair Braid (PQI!)
 				groups = {
 					objective(1, {	-- 0/1 Bloodcup Braid
-						providers = {
-							{ "i", 46314 },	-- Bloodcup Braid
-							{ "i", 46316 },	-- Orc-Hair Braid
-						},
+						provider = { "i", 46314 },	-- Bloodcup Braid
 					}),
 					objective(2, {	-- 0/8 Thorned Bloodcup
 						providers = {
 							{ "i", 46315 },	-- Thorned Bloodcup
 							{ "o", 194997 },	-- Thorned Bloodcup
+						},
+					}),
+					i(46314, {	-- Bloodcup Braid (QI!)
+						cost = {
+							{ "i", 46316, 1 },	-- 1x Orc-Hair Braid
+							{ "i", 46315, 8 },	-- 8x Thorned Bloodcup
 						},
 					}),
 					--
@@ -2178,10 +2183,12 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Divined Scroll
-						providers = {
-							{ "i", 5455 },	-- Divined Scroll
-							{ "i", 5456 },	-- Divining Scroll
-							{ "i", 12220 },	-- Intact Elemental Bracer
+						provider = { "i", 5455 },	-- Divined Scroll
+					}),
+					i(5455, {	-- Divined Scroll (QI!)
+						cost = {
+							{ "i", 5456, 1 },	-- 1x Divining Scroll
+							{ "i", 12220, 5 },	-- 5x Intact Elemental Bracer
 						},
 					}),
 					i(5456),	-- Divining Scroll
@@ -2815,30 +2822,36 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 23,
 				groups = {
 					objective(1, {	-- Shredder Operating Manual - Chapter 1
-						providers = {
-							{ "i", 16642 },	-- Shredder Operating Manual - Chapter 1
-							{ "i", 16645 },	-- Shredder Operating Manual - Page 1
-							{ "i", 16646 },	-- Shredder Operating Manual - Page 2
-							{ "i", 16647 },	-- Shredder Operating Manual - Page 3
-							{ "i", 16648 },	-- Shredder Operating Manual - Page 4
-						},
+						provider = { "i", 16642 },	-- Shredder Operating Manual - Chapter 1
 					}),
 					objective(2, {	-- Shredder Operating Manual - Chapter 2
-						providers = {
-							{ "i", 16643 },	-- Shredder Operating Manual - Chapter 2
-							{ "i", 16649 },	-- Shredder Operating Manual - Page 5
-							{ "i", 16650 },	-- Shredder Operating Manual - Page 6
-							{ "i", 16651 },	-- Shredder Operating Manual - Page 7
-							{ "i", 16652 },	-- Shredder Operating Manual - Page 8
-						},
+						provider = { "i", 16643 },	-- Shredder Operating Manual - Chapter 2
 					}),
 					objective(3, {	-- Shredder Operating Manual - Chapter 3
-						providers = {
-							{ "i", 16644 },	-- Shredder Operating Manual - Chapter 3
-							{ "i", 16653 },	-- Shredder Operating Manual - Page 9
-							{ "i", 16654 },	-- Shredder Operating Manual - Page 10
-							{ "i", 16655 },	-- Shredder Operating Manual - Page 11
-							{ "i", 16656 },	-- Shredder Operating Manual - Page 12
+						provider = { "i", 16644 },	-- Shredder Operating Manual - Chapter 3
+					}),
+					i(16642, {	-- Shredder Operating Manual - Chapter 1 (QI!)
+						cost = {
+							{ "i", 16645, 1 },	-- 1x Shredder Operating Manual - Page 1
+							{ "i", 16646, 1 },	-- 1x Shredder Operating Manual - Page 2
+							{ "i", 16647, 1 },	-- 1x Shredder Operating Manual - Page 3
+							{ "i", 16648, 1 },	-- 1x Shredder Operating Manual - Page 4
+						},
+					}),
+					i(16643, {	-- Shredder Operating Manual - Chapter 2 (QI!)
+						cost = {
+							{ "i", 16649, 1 },	-- 1x Shredder Operating Manual - Page 5
+							{ "i", 16650, 1 },	-- 1x Shredder Operating Manual - Page 6
+							{ "i", 16651, 1 },	-- 1x Shredder Operating Manual - Page 7
+							{ "i", 16652, 1 },	-- 1x Shredder Operating Manual - Page 8
+						},
+					}),
+					i(16644, {	-- Shredder Operating Manual - Chapter 3 (QI!)
+						cost = {
+							{ "i", 16653, 1 },	-- 1x Shredder Operating Manual - Page 9
+							{ "i", 16654, 1 },	-- 1x Shredder Operating Manual - Page 10
+							{ "i", 16655, 1 },	-- 1x Shredder Operating Manual - Page 11
+							{ "i", 16656, 1 },	-- 1x Shredder Operating Manual - Page 12
 						},
 					}),
 					i(16740),	-- Shredder Operating Gloves

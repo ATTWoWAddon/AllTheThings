@@ -2227,7 +2227,8 @@ h(-823,{coords={14310490603358,14370571103752,14470107707471,14570431008027,1457
 x(2,{awp=20003,requireSkill=197,g={
 h(-45,{awp=20005,phase=17,requireSkill=197,rwp=40003,u=2,g={
 q(10831,{altQuests={10832,10833},coords=19550665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",lvl=60,maps={1946},qg=22208,requireSkill=197,u=2,g={
-qo(1,{coords=19460800006500,providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197,u=2}),
+qo(1,{coords=19460800006500,providers={{"i",31530}},requireSkill=197,u=2}),
+i(31530,{cost={{"i",31525,1},{"i",31524,1}},q=1,requireSkill=197,u=2}),
 r(26798,{requireSkill=197,u=2}),
 i(31522,{q=1,requireSkill=197,u=2,g={
 i(31524,{q=1,requireSkill=197,u=2}),

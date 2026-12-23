@@ -485,16 +485,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 33617 },	-- Balanced Concoction
 						}),
 						objective(2, {	-- 0/1 Empty Apothecary's Flask
-							providers = {
-								{ "i", 33614 },	-- Empty Apothecary's Flask
-								{ "i", 34024 },	-- Flask of Vrykul Blood
-							},
+							provider = { "i", 33614 },	-- Empty Apothecary's Flask
 						}),
 						objective(3, {	-- 0/1 Flask of Vrykul Blood
 							provider = { "i", 33615 },	-- Flask of Vrykul Blood
 						}),
 						objective(4, {	-- 0/1 Unstable Mix
 							provider = { "i", 33616 },	-- Unstable Mix
+						}),
+						i(34024),	-- Flask of Vrykul Blood (QI!)
+						i(33614, {	-- Empty Apothecary's Flask (QI!)
+							cost = { { "i", 34024, 1 } },	-- 1x Flask of Vrykul Blood
 						}),
 					}
 				}),

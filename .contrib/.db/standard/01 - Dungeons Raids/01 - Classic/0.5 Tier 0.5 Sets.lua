@@ -2188,11 +2188,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							},
 						}),
 						objective(2, {	-- 0/1 Lord Valthalak's Amulet
-							providers = {
-								{ "i", 22048 },	-- Lord Valthalak's Amulet
-								{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
+							cost = {
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},
@@ -2220,11 +2222,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							},
 						}),
 						objective(2, {	-- 0/1 Lord Valthalak's Amulet
-							providers = {
-								{ "i", 22048 },	-- Lord Valthalak's Amulet
-								{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
+							cost = {
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},
@@ -2250,11 +2254,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							},
 						}),
 						objective(3, {	-- 0/1 Lord Valthalak's Amulet
-							providers = {
-								{ "i", 22048 },	-- Lord Valthalak's Amulet
-								{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
+							cost = {
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},
@@ -2274,11 +2280,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							},
 						}),
 						objective(2, {	-- 0/1 Lord Valthalak's Amulet
-							providers = {
-								{ "i", 22048 },	-- Lord Valthalak's Amulet
-								{ "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
+							cost = {
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},

@@ -8090,7 +8090,8 @@ h(-12,{awp=100007,requireSkill=197,g={
 ach(17499,{requireSkill=197,rwp=100007,sourceQuests={10831,10832,10833},sqreq=1,u=2})}}),
 h(-45,{awp=20005,requireSkill=197,rwp=40003,u=2,g={
 q(10831,{altQuests={10832,10833},coords=1110665006930,description="Upon finishing this quest, you will become a Mooncloth Tailor.",maps={102},qg=22208,requireSkill=197,u=2,g={
-qo(1,{coords=1020800006500,providers={{"i",31524},{"i",31525},{"i",31530}},requireSkill=197,u=2}),
+qo(1,{coords=1020800006500,providers={{"i",31530}},requireSkill=197,u=2}),
+i(31530,{cost={{"i",31525,1},{"i",31524,1}},requireSkill=197,u=2}),
 r(26798,{requireSkill=197,u=2}),
 i(31522,{requireSkill=197,u=2,g={
 i(31524,{requireSkill=197,spellID=38614,u=2}),

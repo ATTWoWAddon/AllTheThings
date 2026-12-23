@@ -473,17 +473,21 @@ qo(1,{providers={{"i",22052},{"n",16118}}}),
 qo(2,{providers={{"i",21984}}})}}),
 q(8990,{c={1,4},cost={{"i",22115,1}},lvl=58,maps={33,234,239},qg=16033,sourceQuest=8985,g={
 qo(1,{providers={{"i",22050},{"n",16097}}}),
-qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
+qo(2,{providers={{"i",22048}}}),
+i(22048,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},q=1})}}),
 q(8989,{c={2,7,11},cost={{"i",22115,1}},lvl=58,maps={33,250,251,252,253,254,255},qg=16033,sourceQuest=8986,g={
 qo(1,{providers={{"i",22049},{"n",16080}}}),
-qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
+qo(2,{providers={{"i",22048}}}),
+i(22048,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},q=1})}}),
 q(8991,{c={5,8},cost={{"i",22115,1}},lvl=58,maps={33,317},qg=16033,sourceQuest=8987,g={
 qo(1,{providers={{"i",22051},{"n",16101}}}),
 qo(2,{providers={{"i",22051},{"n",16102}}}),
-qo(3,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
+qo(3,{providers={{"i",22048}}}),
+i(22048,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},q=1})}}),
 q(8992,{c={3,9},cost={{"i",22115,1}},lvl=58,maps={33,476},qg=16033,sourceQuest=8988,g={
 qo(1,{providers={{"i",22052},{"n",16118}}}),
-qo(2,{providers={{"i",21984},{"i",22046},{"i",22047},{"i",22048}}})}}),
+qo(2,{providers={{"i",22048}}}),
+i(22048,{cost={{"i",21984,1},{"i",22046,1},{"i",22047,1}},q=1})}}),
 q(8961,{c={1,2,3,4,5,7,8,9,11},cost={{"i",22115,1}},lvl=58,maps={33,242,250,251,252,253,254,255,1420,1422,1423,1451},qg=16033,sourceQuests={8960,9032},g={
 qo(1,{providers={{"i",21987}}}),
 qo(2,{providers={{"i",21988}}}),
@@ -6056,7 +6060,8 @@ i(10455,{b=1,f=53,q=2})}}),
 q(3374,{coords=14350137007170,description="You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",lvl=48,OnUpdate=function(t)if not t.collected and _.IsQuestFlaggedCompleted(3373)and _.WOWAPI.GetItemCount(10455,true)<1 then	if not settings.AccountWide.Quests then	t.u=2 else	t.u=nil end	t.description="|cffaa0000You have completed the previous quest, but deleted the item needed to complete this quest. As such, you'll be unable to complete the quest chain. Sorry!|r" end	end,qg=5353,qs=10589,rwp=40003,sourceQuest=3373,g={
 qo(1,{cost={{"i",10455,1}}})}}),
 q(3528,{coords=14460668002240,lvl=40,qg=8579,rwp=40003,sourceQuest=4787,g={
-qo(1,{cr=8443,providers={{"i",10465},{"i",10662},{"i",10663}}}),
+qo(1,{cr=8443,providers={{"i",10662}}}),
+i(10662,{cost={{"i",10663,1},{"i",10465,1}},q=1}),
 s(123948,10749,{b=1,f=7,loc=40,q=3}),
 s(123949,10750,{b=1,f=20,q=3}),
 s(123950,10751,{b=1,f=4,loc=40,q=3})}}),
