@@ -3561,7 +3561,7 @@ qo(1,{coords=24820713004870,providers={{"o",613773}}}),
 qo(2,{coords=24820693004550,providers={{"o",659199}}}),
 qo(3,{coords=24820702004860,providers={{"o",659200}}}),
 s(309456,275649,{b=1,f=8,spellID=1297378})}}),
-q(96404,{coords=24820710005120,lvl=60,qg=264797,r=1,requireSkill=171,g={
+q(96404,{coords=24820710005120,lvl=60,minReputation={2765,3000},qg=264797,requireSkill=171,g={
 r(1293559,{b=1,itemID=274277,learnedAt=300,questID=96396,requireSkill=171,skillID=2937}),
 r(1293560,{b=1,itemID=274278,learnedAt=300,questID=96397,requireSkill=171,skillID=2937}),
 r(1293561,{b=1,itemID=274279,learnedAt=300,questID=96398,requireSkill=171,skillID=2937}),
@@ -3660,7 +3660,7 @@ s(308777,274265,{b=1,f=21}),
 s(308779,274270,{b=1,f=22}),
 s(308780,274271,{b=1,f=20})}}),
 q(93521,{coords=24820769003540,lvl=57,providers={{"o",710894}},qi=270301,sourceQuest=92169}),
-q(96414,{coords=24820710005120,lvl=60,qg=264797,requireSkill=202,g={
+q(96414,{coords=24820710005120,lvl=60,minReputation={2765,3000},qg=264797,requireSkill=202,g={
 r(1293849,{b=1,itemID=274389,learnedAt=300,questID=96412,requireSkill=202,skillID=2941}),
 r(1293850,{b=1,itemID=274390,learnedAt=300,questID=96413,requireSkill=202,skillID=2941})}}),
 q(92017,{coords=24820684004660,lvl=56,qg=264795,g={
@@ -3703,7 +3703,7 @@ qo(1),
 s(309482,275701,{b=1,f=28}),
 s(309481,275700,{b=1,f=23}),
 s(309480,275698,{b=1,f=23})}}),
-q(96422,{coords=24820710005120,lvl=60,qg=264797,requireSkill=333,g={
+q(96422,{coords=24820710005120,lvl=60,minReputation={2765,3000},qg=264797,requireSkill=333,g={
 r(1219577,{b=1,itemID=274391,learnedAt=300,questID=96418,requireSkill=333,skillID=2940}),
 r(1219578,{b=1,itemID=274392,learnedAt=300,questID=96419,requireSkill=333,skillID=2940}),
 r(1219581,{b=1,itemID=274395,learnedAt=300,questID=96420,requireSkill=333,skillID=2940}),
@@ -3739,7 +3739,7 @@ s(317943,287077,{b=1,f=36})}}),
 q(92014,{coords={24820437003620,24820438003780},lvl=54,qg=249234,r=2,sourceQuest=92015,g={
 qo(1,{crs={249474,252864},providers={{"i",274586}}}),
 i(275633,{b=1,f=55,spellID=1297109})}}),
-q(96344,{coords=24820710005120,description="Requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",lvl=60,qg=264797,g={
+q(96344,{coords=24820710005120,description="Requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",lvl=60,minReputation={2765,3000},qg=264797,g={
 i(274020,{b=1})}}),
 q(96494,{coords={24820437003620,24820438003780},lvl=54,qg=249234,r=2,sourceQuest=92593}),
 q(97000,{coords=14580548003800,lvl=54,qg=4604,r=1}),
@@ -3879,7 +3879,7 @@ qo(1,{coords=24820606006110,providers={{"n",250812},{"n",250856}}}),
 qo(2,{coords={24820604006120,24820606006140},providers={{"n",250783},{"n",250819}}})}}),
 q(92960,{coords=24820438003220,lvl=54,qg=263406,g={
 qo(1,{cr=249230,providers={{"i",271220}}})}}),
-q(96351,{coords=24820706005120,lvl=60,qg=255151,r=1}),
+q(96351,{coords=24820706005120,lvl=60,minReputation={2765,3000},qg=255151}),
 q(96558,{coords=24820276005080,lvl=56,qg=265375,sourceQuest=93567,g={
 qo(1,{coords=24820289005270,providers={{"n",255691},{"o",613848}}}),
 i(274800,{b=1,lvl=55}),

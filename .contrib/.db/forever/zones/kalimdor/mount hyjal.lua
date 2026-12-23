@@ -283,8 +283,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96404, {	-- A Useful Concoction
 				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
 				requireSkill = ALCHEMY,
-				races = HORDE_ONLY,
 				lvl = 60,
 				groups = {
 					i(274277),	-- Recipe: Flask of Natural Accuracy (RECIPE!)
@@ -746,6 +746,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96414, {	-- Choice Ammunition
 				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
 				requireSkill = ENGINEERING,
 				lvl = 60,
 				groups = {
@@ -949,6 +950,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96422, {	-- Dust to Dust
 				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
 				requireSkill = ENCHANTING,
 				lvl = 60,
 				groups = {
@@ -1159,6 +1161,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				description = "Requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",
 				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
 				lvl = 60,
 				groups = {
 					i(274020),	-- Seal of Armorcrafting
@@ -1935,7 +1938,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 			q(96351, {	-- Skill Issue
 				qg = 255151,	-- Rhylin Stonethorn
 				coord = { 70.6, 51.2, MAP.MOUNT_HYJAL },
-				races = HORDE_ONLY,
+				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
 				lvl = 60,
 			}),
 			q(96558, {	-- Soldier's Solace
