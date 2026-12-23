@@ -1385,12 +1385,12 @@ local function HandleLeftClickControl(self, reference, window)
 			window.fullCollapsed = HasExpandedSubgroup(reference);
 		end
 		-- the header: expand if all immediate subgroups are collapsed, otherwise collapse.
-		-- any other group: expand everything unless that is what it does already, otherwise collapse
+		-- any other group: the opposite of how it shows: expand everything in it if collapsed, otherwise collapse
 		local expand
 		if self.index < 1 then
 			expand = not window.fullCollapsed
 		else
-			expand = GetExpandedState(reference) ~= EXPAND_ALL
+			expand = not GetExpandedState(reference)
 		end
 		ExpandGroupsRecursively(reference, expand, true);
 		window:Update();

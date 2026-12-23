@@ -247,7 +247,7 @@ end
 local onClickForDynamicCategory = function(row, button)
 	local o = row.ref;
 	if not o.lazy and button == "LeftButton" and IsControlKeyDown() and not IsShiftKeyDown() and not IsAltKeyDown()
-		and app.GetExpandedState(o) ~= app.EXPAND_ALL and o.dynamicWindow and o.dynamicWindow.data then
+		and not app.GetExpandedState(o) and o.dynamicWindow and o.dynamicWindow.data then
 		-- (collapsing it again is what the list does by itself)
 		local window = o.dynamicWindow;
 		if window.PausableUpdate and (window.HasPendingUpdate or window.__pausedUpdate or not window.data.TLUG) then
