@@ -2,6 +2,9 @@
 -- Estimates where ATT's memory sits, by walking every table which can be reached from the addon.
 --   /att memory			walks and shows the report in a copyable box (add a number for more rows)
 --   /att memory reads		reloads the UI and records which search cache lists get asked for, for the report
+--   /att memory holders	shows what else refers to the lists a root is meant to hold alone (the Mini Lists kept per map)
+--   /att memory leaked		the same, and takes apart the lists which were released but are still there, to show which
+--							of their Things something holds (reload the UI afterwards)
 -- The same from code: AllTheThings.Memory.Report(rows)
 -- What it can see: tables reachable from the addon table and its saved variables (fields, keys and metatables).
 -- What it can not see: tables only held by a file's local variables or by a function, the functions' own code,
@@ -40,8 +43,31 @@ app.Memory = Memory
 -- They are walked after everything else, so they only count what nothing else reaches
 local ExtraRoots = {}
 -- ('label': the root it is listed under, when that is another one's name)
-Memory.AddRoot = function(name, t, label)
-	ExtraRoots[#ExtraRoots + 1] = { name = name, t = t, label = label or name }
+-- ('soleHolder': nothing else is meant to refer to its values, which '/att memory holders' then checks)
+Memory.AddRoot = function(name, t, label, soleHolder)
+	ExtraRoots[#ExtraRoots + 1] = { name = name, t = t, label = label or name, soleHolder = soleHolder }
+end
+-- Tables which are meant to go away at some point (e.g. each Mini List which is built) can be given to track: the
+-- reports show how many of each name are still there after a collection, wherever they are held. Tracking doesn't
+-- keep a table alive (weak keys, and the name it is kept with doesn't refer to it).
+local Tracked = setmetatable({}, { __mode = "k" })
+Memory.Track = function(name, t)
+	Tracked[t] = name
+end
+-- Returns a line with how many tracked tables of each name are still there, or nil without any
+local function TrackedLine()
+	local counts, names = {}, {}
+	for _,name in next,Tracked do
+		if not counts[name] then
+			counts[name] = 0
+			names[#names + 1] = name
+		end
+		counts[name] = counts[name] + 1
+	end
+	if #names == 0 then return end
+	table_sort(names)
+	for i=1,#names do names[i] = names[i] .. ": " .. counts[names[i]] end
+	return "Tracked tables which are still there: " .. table.concat(names, ", ")
 end
 -- The data caches of the Classes ('app.CreateCache': a table of fields for each id, e.g. the name, link and icon of
 -- an Item). Only the Class which made one holds it, so each is given to the report as a root, and listed by itself
@@ -468,6 +494,8 @@ local function Walk(rows)
 	if addonKB then
 		Line("Not reached (file locals, function code, tables only functions hold): %.2f MB", addonKB / 1024 - reached / MB)
 	end
+	local tracked = TrackedLine()
+	if tracked then Line("%s", tracked) end
 	Section("Tables by root (the nearest one):", byRoot, "tables")
 	-- The Things of each root, and how many of them are copies made for its list (they have a 'sourceParent')
 	do
@@ -650,6 +678,317 @@ local function Walk(rows)
 	visited, seenStrings, seenFunctions, queue, queueRoot, queueKey, queueFromFrame = nil, nil, nil, nil, nil, nil, nil
 	collectgarbage("collect")
 	app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"))
+end
+
+-- Holders: what else refers to the tables of a root which is meant to be their only holder
+-- Such a root (given as 'soleHolder', e.g. the Mini Lists kept per map, or any root with weak values) releases a value
+-- by removing it, which only frees the memory when nothing else refers to it. For each value it has after a
+-- collection, this looks for the shortest way to it from the saved variables, the addon table and the other roots,
+-- without going through that root itself, and shows that way as the fields to follow. The list which a window shows
+-- at the moment is expected to be found (window > data). A table inside the value counts as well (its 'parent' leads back to it), so the way shown
+-- ends where something outside first points into it.
+-- It only follows tables: a value which only a function, a coroutine or the game itself still holds has no way
+-- shown. Weak references are not followed, except that the values of a table with weak keys are (Lua 5.1 keeps
+-- such a key alive when its own value refers to it).
+local MAX_HOLDER_STEPS = 14
+-- Leaked lists: which of their Things are held
+-- A tracked list (see Memory.Track) which no root keeps any more but which is still there is held by something that
+-- can't be followed. Every Thing inside a list leads to the whole list through its 'parent', so the holder may only
+-- have one of them. This takes those lists apart ('parent', 'sourceParent', 'g' and 'window' removed from every
+-- Thing inside), collects, and reports the Things which are still there: those are the ones something holds
+-- directly, and their type and ids say where to look. The lists are not in use any more, but whatever holds one of
+-- their Things has a Thing without a parent afterwards: reload the UI after reading the result.
+local function DescribeThing(t)
+	local ids = {}
+	for key,value in next,t do
+		if type(key) == "string" and type(value) == "number" and key:sub(-2) == "ID" then
+			ids[#ids + 1] = key .. " " .. value
+		end
+	end
+	table_sort(ids)
+	local text = GetThingType(t)
+	if #ids > 0 then text = text .. " (" .. table.concat(ids, ", ", 1, #ids > 3 and 3 or #ids) .. ")" end
+	return text
+end
+-- Takes the tracked lists apart which aren't in 'kept'. Returns the Things they had (weak keys, with a description of
+-- each), how many lists and how many Things that were
+local function TakeLeakedListsApart(kept)
+	local probe = setmetatable({}, { __mode = "k" })
+	local queue, head, tail, lists, things = {}, 1, 0, 0, 0
+	for list in next,Tracked do
+		if not kept[list] then
+			lists = lists + 1
+			tail = tail + 1
+			queue[tail] = list
+		end
+	end
+	while head <= tail do
+		local t = queue[head]
+		queue[head] = nil
+		head = head + 1
+		if probe[t] == nil then
+			things = things + 1
+			local description = DescribeThing(t)
+			local parent = rawget(t, "parent")
+			if type(parent) == "table" then description = description .. " under " .. DescribeThing(parent) end
+			probe[t] = description
+			local g = rawget(t, "g")
+			if type(g) == "table" then
+				for i=1,#g do
+					if type(g[i]) == "table" then
+						tail = tail + 1
+						queue[tail] = g[i]
+					end
+				end
+			end
+		end
+	end
+	-- (only once each has its description, which names its parent)
+	for t in next,probe do
+		rawset(t, "parent", nil)
+		rawset(t, "sourceParent", nil)
+		rawset(t, "g", nil)
+		rawset(t, "window", nil)
+	end
+	return probe, lists, things
+end
+local MAX_HELD_ROWS = 40
+-- Where the tables which could be followed point into the leaked lists (before they are taken apart): the Things
+-- of those lists which were reached from something outside of their own list, grouped by where that way starts,
+-- with one of them as an example. 'from' is what each table was first reached from, 'WayTo' gives the way as text
+local MAX_ENTRY_ROWS = 20
+local function ReportLeakedEntries(Line, kept, from, WayTo)
+	local inList, things, queue, head, tail = {}, {}, {}, 1, 0
+	for list in next,Tracked do
+		if not kept[list] then
+			tail = tail + 1
+			queue[tail] = list
+		end
+	end
+	if tail == 0 then return end
+	while head <= tail do
+		local t = queue[head]
+		head = head + 1
+		if not inList[t] then
+			inList[t] = true
+			things[#things + 1] = t
+			local g = rawget(t, "g")
+			if type(g) == "table" then
+				inList[g] = true
+				for i=1,#g do
+					if type(g[i]) == "table" then
+						tail = tail + 1
+						queue[tail] = g[i]
+					end
+				end
+			end
+		end
+	end
+	local entries, counts, examples, starts = 0, {}, {}, {}
+	for i=1,#things do
+		local t = things[i]
+		local holder = from[t]
+		if holder ~= nil and not inList[holder] then
+			entries = entries + 1
+			local way, start = WayTo(t)
+			if not counts[start] then
+				counts[start] = 0
+				starts[#starts + 1] = start
+				examples[start] = DescribeThing(t) .. ": " .. way
+			end
+			counts[start] = counts[start] + 1
+		end
+	end
+	Line("Of the Things in lists which are still there without a root keeping them, " .. entries
+		.. " are referred to from outside of their list by a table which could be followed:")
+	table_sort(starts, function(a, b) return counts[a] > counts[b] end)
+	for i=1,#starts do
+		if i > MAX_ENTRY_ROWS then
+			Line("  (" .. (#starts - MAX_ENTRY_ROWS) .. " more places)")
+			break
+		end
+		Line("  " .. counts[starts[i]] .. " x from " .. starts[i])
+		Line("      e.g. " .. examples[starts[i]])
+	end
+	-- (emptied, not only dropped: what is left of them on the stack must not keep the Things for the check which follows)
+	for key in next,inList do inList[key] = nil end
+	for i=1,#things do things[i] = nil end
+	for i=1,tail do queue[i] = nil end
+end
+local function ReportLeakedLists(Line, kept)
+	local probe, lists, things = TakeLeakedListsApart(kept)
+	if lists == 0 then
+		Line("No tracked list is still there without a root keeping it.")
+		return
+	end
+	collectgarbage("collect")
+	collectgarbage("collect")
+	local held, byType, types = 0, {}, {}
+	for _,description in next,probe do
+		held = held + 1
+		local name = description:match("^[^(]+") or description
+		if not byType[name] then
+			byType[name] = 0
+			types[#types + 1] = name
+		end
+		byType[name] = byType[name] + 1
+	end
+	Line(lists .. " lists were still there without a root keeping them, with " .. things .. " Things. Taken apart, "
+		.. held .. " of those Things are still held by something:")
+	table_sort(types, function(a, b) return byType[a] > byType[b] end)
+	for i=1,#types do Line("  " .. byType[types[i]] .. " x " .. types[i]) end
+	local shown = 0
+	for _,description in next,probe do
+		shown = shown + 1
+		if shown > MAX_HELD_ROWS then
+			Line("  (" .. (held - MAX_HELD_ROWS) .. " more)")
+			break
+		end
+		Line("  held: " .. description)
+	end
+	Line("Reload the UI now: whatever holds these has Things without a parent.")
+end
+local function FindHolders(takeApart)
+	collectgarbage("collect")
+	local lines = {}
+	local function Line(text) lines[#lines + 1] = text end
+	local _, build = GetBuildInfo()
+	Line("Memory holders: ATT " .. tostring(app.Version) .. " | build " .. tostring(build))
+
+	-- the values to find, and the tables of their roots, which must not be followed
+	local targets, targetOrder, skipped = {}, {}, {}
+	for i=1,#ExtraRoots do
+		local root = ExtraRoots[i]
+		local meta = getmetatable(root.t)
+		local mode = type(meta) == "table" and rawget(meta, "__mode")
+		if root.soleHolder or (type(mode) == "string" and mode:find("v")) then
+			skipped[root.t] = true
+			for key,value in next,root.t do
+				if type(value) == "table" then
+					local target = targets[value]
+					if not target then
+						target = { root = root.name, keys = {} }
+						targets[value] = target
+						targetOrder[#targetOrder + 1] = value
+					end
+					target.keys[#target.keys + 1] = tostring(key)
+				end
+			end
+		end
+	end
+	if #targetOrder == 0 then
+		Line("The roots to check hold nothing at the moment.")
+		app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"))
+		return
+	end
+
+	-- breadth first from every root: 'from' is the table (or the root's name) each table was first reached from
+	local from, fromKey = {}, {}
+	local queue, head, tail = {}, 1, 0
+	local function Enqueue(t, holder, key)
+		if from[t] ~= nil or skipped[t] then return end
+		from[t], fromKey[t] = holder, key
+		tail = tail + 1
+		queue[tail] = t
+	end
+	skipped[_G], skipped[from], skipped[fromKey], skipped[queue] = true, true, true, true
+	skipped[targets], skipped[targetOrder], skipped[lines], skipped[ExtraRoots] = true, true, true, true
+	for _,name in pairs(SavedVariableNames) do
+		local value = _G[name]
+		if type(value) == "table" then Enqueue(value, "saved: " .. name, nil) end
+	end
+	Enqueue(app, "app", nil)
+	for i=1,#ExtraRoots do
+		Enqueue(ExtraRoots[i].t, "local: " .. ExtraRoots[i].name, nil)
+	end
+	local sinceYield = 0
+	while head <= tail do
+		local t = queue[head]
+		queue[head] = nil
+		head = head + 1
+		local meta = getmetatable(t)
+		local weakKeys, weakValues
+		if type(meta) == "table" then
+			Enqueue(meta, t, "(metatable)")
+			local mode = rawget(meta, "__mode")
+			if type(mode) == "string" then
+				weakKeys, weakValues = mode:find("k"), mode:find("v")
+			end
+		end
+		-- (a table with weak values holds none of them; one with weak keys still holds its values)
+		if not weakValues then
+			for key,value in next,t do
+				if type(value) == "table" then Enqueue(value, t, key) end
+				if not weakKeys and type(key) == "table" then Enqueue(key, t, "(a key)") end
+			end
+		end
+		sinceYield = sinceYield + 1
+		if sinceYield >= TABLES_PER_FRAME then
+			sinceYield = 0
+			coroutine.yield()
+		end
+	end
+
+	-- the way to each value, from its root down
+	local function Describe(key)
+		local keyType = type(key)
+		if keyType == "string" then return key end
+		if keyType == "number" then return "[" .. key .. "]" end
+		return "[" .. keyType .. "]"
+	end
+	-- The fields which lead to the table from its root, and the first few of them alone (to group the ways by)
+	local function WayTo(value)
+		local steps, at, count = {}, value, 0
+		-- (a root's own table was reached from its name, without a field)
+		while type(from[at]) == "table" do
+			count = count + 1
+			steps[count] = Describe(fromKey[at])
+			at = from[at]
+		end
+		at = from[at]
+		local way = tostring(at)
+		local start = way
+		-- (only the steps nearest to the root and to the value are shown of a long way)
+		local shown = 0
+		for step=count,1,-1 do
+			shown = shown + 1
+			if shown <= 3 then start = start .. " > " .. steps[step] end
+			if count <= MAX_HOLDER_STEPS or shown <= MAX_HOLDER_STEPS - 4 or step <= 4 then
+				way = way .. " > " .. steps[step]
+			elseif shown == MAX_HOLDER_STEPS - 3 then
+				way = way .. " > ... (" .. (count - MAX_HOLDER_STEPS + 1) .. " more)"
+			end
+		end
+		return way, start
+	end
+	local tracked = TrackedLine()
+	if tracked then Line(tracked) end
+	Line(tail .. " tables followed. Each value is shown with the fields which lead to it, or into it:")
+	for i=1,#targetOrder do
+		local value = targetOrder[i]
+		local target = targets[value]
+		local name = target.root .. " [" .. table.concat(target.keys, ", ") .. "]"
+		local text = rawget(value, "text") or rawget(value, "name")
+		if type(text) == "string" then name = name .. " (" .. text .. ")" end
+		if from[value] == nil then
+			Line(name .. ": nothing which can be followed refers to it (a file's local table, a function or a coroutine still may)")
+		else
+			Line(name .. ": " .. WayTo(value))
+		end
+	end
+	if takeApart then ReportLeakedEntries(Line, targets, from, WayTo) end
+	-- ('skipped' has these tables as keys, and they have every table which was followed)
+	from, fromKey, queue, skipped = nil, nil, nil, nil
+	collectgarbage("collect")
+	if takeApart then ReportLeakedLists(Line, targets) end
+	app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"))
+end
+-- Looks for what else refers to the values of the roots which are meant to be their only holder (see FindHolders)
+-- 'takeApart': also takes the tracked lists apart which no root keeps, to see which of their Things are held
+-- (see ReportLeakedLists; needs a reload of the UI afterwards)
+Memory.Holders = function(takeApart)
+	app.print("Looking for what holds on to kept tables: the game may stutter for a few seconds.")
+	app.StartCoroutine("MemoryHolders", function() FindHolders(takeApart) end)
 end
 
 -- Walks every table reachable from the addon and shows the report ('rows' per section, 25 by default)
