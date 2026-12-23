@@ -329,11 +329,16 @@ local function AddTomTomAlternateDirectResults(group, depth)
 	if __TomTomWaypointCount == 0 and depth == 0 then
 		-- app.PrintDebug("WP:NestedSearchScan",group.hash)
 		-- queue searches for 2 layers of groups
-		local e = app.EmptyTable;
-		for _,o in ipairs(group.g or e) do
-			QueueWaypointSearch(AddTomTomSearchResultWaypoints, o)
-			for _,p in ipairs(o.g or e) do
-				QueueWaypointSearch(AddTomTomSearchResultWaypoints, p)
+		local g = group.g
+		if g then
+			for _,o in ipairs(g) do
+				QueueWaypointSearch(AddTomTomSearchResultWaypoints, o)
+				local og = o.g
+				if og then
+					for _,p in ipairs(og) do
+						QueueWaypointSearch(AddTomTomSearchResultWaypoints, p)
+					end
+				end
 			end
 		end
 	end
@@ -479,9 +484,11 @@ app.AddEventHandler("OnReady", function()
 			if type(waypointsByMapID) ~= "table" then return false; end
 
 			for mapID,waypointsByMap in pairs(waypointsByMapID) do
-				for waypointUID,waypoint in pairs(type(waypointsByMap) == "table" and waypointsByMap or app.EmptyTable) do
-					if type(waypoint) == "table" and waypoint.from == "ATT" then
-						return true;
+				if type(waypointsByMap) == "table" then
+					for waypointUID,waypoint in pairs(waypointsByMap) do
+						if type(waypoint) == "table" and waypoint.from == "ATT" then
+							return true;
+						end
 					end
 				end
 			end
@@ -499,22 +506,24 @@ app.AddEventHandler("OnReady", function()
 				if type(waypointsByMapID) ~= "table" then return end
 				local done;
 				for _,waypointsByMap in pairs(waypointsByMapID) do
-					for _,waypoint in pairs(type(waypointsByMap) == "table" and waypointsByMap or app.EmptyTable) do
-						local thingPaths = type(waypoint) == "table" and waypoint.from == "ATT" and waypoint.thingPaths;
-						if thingPaths then
-							local things = ThingsByPaths[thingPaths];
-							if not things then
-								things = ResolveSourcePaths(thingPaths);
-								ThingsByPaths[thingPaths] = things;
-							end
-							if #things > 0 then
-								local complete = true;
-								for i=1,#things do
-									if not IsThingDone(things[i]) then complete = false; break; end
+					if type(waypointsByMap) == "table" then
+						for _,waypoint in pairs(waypointsByMap) do
+							local thingPaths = type(waypoint) == "table" and waypoint.from == "ATT" and waypoint.thingPaths;
+							if thingPaths then
+								local things = ThingsByPaths[thingPaths];
+								if not things then
+									things = ResolveSourcePaths(thingPaths);
+									ThingsByPaths[thingPaths] = things;
 								end
-								if complete then
-									done = done or {};
-									done[#done + 1] = waypoint;
+								if #things > 0 then
+									local complete = true;
+									for i=1,#things do
+										if not IsThingDone(things[i]) then complete = false; break; end
+									end
+									if complete then
+										done = done or {};
+										done[#done + 1] = waypoint;
+									end
 								end
 							end
 						end
