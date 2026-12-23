@@ -617,6 +617,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(2, {	-- 0/1 Blood of Immol'thar
 						provider = { "i", 285949 },	-- Blood of Immol'thar
 					}),
+					i(280899),	-- Gauntlets of Glory
+					i(280905),	-- Handguards of Glory
+					i(280949),	-- Spiritcaller Gauntlets
+					i(280958),	-- Spiritcaller Gloves
+					i(280952),	-- Spiritcaller Grips
 				},
 			}),
 			q(99010, {	-- Blood Pact (Sentinel)
@@ -631,6 +636,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(2, {	-- 0/1 Blood of Immol'thar
 						provider = { "i", 285949 },	-- Blood of Immol'thar
 					}),
+					i(280920),	-- Gloves of Conviction
+					i(280913),	-- Handguards of Conviction
+					i(280925),	-- Justice Gauntlets
+					i(280931),	-- Justice Gloves
+					i(280938),	-- Justice Handguards
 				},
 			}),
 			q(99008, {	-- Blood Pact (Warden)
@@ -645,6 +655,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(2, {	-- 0/1 Blood of Immol'thar
 						provider = { "i", 285949 },	-- Blood of Immol'thar
 					}),
+					i(280991),	-- Grovekeeper Gauntlets
+					i(281003),	-- Grovekeeper Grips
+					i(280965),	-- Grovekeeper Handguards
+					i(280997),	-- Grovekeeper Mitts
 				},
 			}),
 			q(96957, {	-- Bone Sweet Bone
@@ -1212,6 +1226,8 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Stone Heart of the Watcher
 						provider = { "i", 285952 },	-- Stone Heart of the Watcher
 					}),
+					i(280902),	-- Breastplate of Glory
+					i(280908),	-- Chestguard of Glory
 				},
 			}),
 			q(99025, {	-- Heart of Flesh, Heart of Stone (Sentinel)
@@ -1246,6 +1262,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Stone Heart of the Watcher
 						provider = { "i", 285952 },	-- Stone Heart of the Watcher
 					}),
+					i(280988),	-- Grovekeeper Armor
+					i(280974),	-- Grovekeeper Chestguard
+					i(280994),	-- Grovekeeper Leathers
+					i(281000),	-- Grovekeeper Vest
 				},
 			}),
 			q(96616, {	-- Herbs for the Bruised and Weary
@@ -2236,6 +2256,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Corrupted Helm of the Warden
 						provider = { "i", 279031 },	-- Corrupted Helm of the Warden
 					}),
+					i(280992),	-- Grovekeeper Antlers
+					i(280977),	-- Grovekeeper Cover
+					i(280998),	-- Grovekeeper Cowl
+					i(280986),	-- Grovekeeper Headdress
 					i(280455),	-- Manaflare Crown
 					i(280898),	-- Wildstalker's Helm
 				},
@@ -2284,7 +2308,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Gandling's Signet Ring
 						provider = { "i", 285962 },	-- Gandling's Signet Ring
 					}),
+					i(280889),	-- Demonheart Boots
+					i(280900),	-- Greaves of Glory
 					i(280906),	-- Sabatons of Glory
+					i(280945),	-- Spiritcaller Greaves
 				},
 			}),
 			q(99039, {	-- The Path of Frost (Sentinel)
@@ -2303,6 +2330,10 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						provider = { "i", 285962 },	-- Gandling's Signet Ring
 					}),
 					i(280914),	-- Boots of Conviction
+					i(280926),	-- Justice Greaves
+					i(280939),	-- Justice Sabatons
+					i(280932),	-- Justice Treads
+					i(280921),	-- Treads of Conviction
 				},
 			}),
 			q(99042, {	-- The Path of Frost (Warden)
@@ -2320,6 +2351,12 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Gandling's Signet Ring
 						provider = { "i", 285962 },	-- Gandling's Signet Ring
 					}),
+					i(280967),	-- Grovekeeper Boots
+					i(280996),	-- Grovekeeper Sandals
+					i(281002),	-- Grovekeeper Stompers
+					i(280990),	-- Grovekeeper Treads
+					i(280452),	-- Manaflare Boots
+					i(280894),	-- Wildstalker's Greaves
 				},
 			}),
 			q(90647, {	-- The Staff of the Mountain
@@ -2350,6 +2387,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(280882),	-- Demonheart Spaulders
 					i(280909),	-- Pauldrons of Glory
 					i(280903),	-- Shoulders of Glory
+					i(280944),	-- Spiritcaller Epaulets
+					i(280962),	-- Spiritcaller Mantle
+					i(280956),	-- Spiritcaller Spaulders
 				},
 			}),
 			q(98979, {	-- The Weight of the World (Sentinel)
@@ -2367,6 +2407,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Shattered Pauldron of Rivendare
 						provider = { "i", 285873 },	-- Shattered Pauldron of Rivendare
 					}),
+					i(280876),	-- Grimstitch Spaulders
 					i(280935),	-- Justice Epaulets
 					i(280942),	-- Justice Pauldrons
 					i(280929),	-- Justice Spaulders
