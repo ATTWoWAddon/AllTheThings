@@ -3,7 +3,7 @@ setlocal EnableExtensions DisableDelayedExpansion
 set "DOWNLOAD_FAILED="
 pushd "%~dp0"
 if errorlevel 1 goto :cannot_enter
-set "BUILD=1.60.1.71542"
+set "BUILD=1.60.1.71619"
 @REM Pass "force_overwrite" to refresh files already downloaded for this build.
 set "FORCE_OVERWRITE="
 if /i "%~1"=="force_overwrite" set "FORCE_OVERWRITE=1"
