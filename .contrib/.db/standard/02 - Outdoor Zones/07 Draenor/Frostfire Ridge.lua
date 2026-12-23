@@ -1883,7 +1883,10 @@ maproot(DRAENOR, FROSTFIRE_RIDGE, {
 			q(32796, {	-- To the Garrison
 				sourceQuest = 32795,	-- The Eldest
 				qg = 70941,	-- Ga'nar
-				coord = { 49.7, 51.5, 532 },	-- Grulloc's Grotto
+				coords = {
+					{ 49.7, 51.5, 532 },	-- Grulloc's Grotto
+					{ 52.7, 65.1, 532 },	-- Grulloc's Grotto
+				},
 				races = HORDE_ONLY,
 			}),
 			q(33622, {	-- To the Slaughter

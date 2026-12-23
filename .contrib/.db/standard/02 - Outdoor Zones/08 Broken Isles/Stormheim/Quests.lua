@@ -236,10 +236,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 					cr = 90747,	-- Slash Gutspill
 				}),
 				objective(2, {	-- 0/1 Rumblehoof's Head
-					providers = {
-						{ "i", 128509 },	-- Rumblehoof's Head
-						{ "o", 243840 },	-- Mightstone Banner
-					},
+					provider = { "i", 128509 },	-- Rumblehoof's Head
 					coords = {
 						{ 44.7, 41.0, STORMHEIM },
 						{ 42.7, 45.7, STORMHEIM },

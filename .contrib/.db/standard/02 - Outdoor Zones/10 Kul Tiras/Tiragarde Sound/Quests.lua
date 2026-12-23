@@ -2222,13 +2222,13 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						cr = 126774,	-- Irontide Trickshot <Irontide Raiders>
 					}),
 					i(155077),	-- Ashvane Captain's Cutlass
+					i(155058),	-- Irontide Gambler's Dagger
+					i(155066),	-- Overseer's Authority
+					i(155052),	-- Port-Ruffian's Cleaver
 					i(155071),	-- Salty Dog's Harpoon
 					i(155080),	-- Seafury Tamer
-					i(155066),	-- Overseer's Authority
-					i(155058),	-- Irontide Gambler's Dagger
 					i(155063),	-- Trickshot Speargun
 					i(155073),	-- Waverider Warstaff
-					i(155052),	-- Port-Ruffian's Cleaver
 				},
 			}),
 			q(52253, {	-- The Keys to Success in Freehold

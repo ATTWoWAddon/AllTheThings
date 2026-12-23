@@ -2786,6 +2786,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 					description = "Given to you after failing to defend a 'Tree-fense' event.",
 					provider = { "o", 613217 },	-- Retrieved Crumpled Present
 					coords = {
+						{ 40.8, 61.3, FOUNDERS_POINT },
 						{ 41.3, 43.2, FOUNDERS_POINT },
 						{ 58.1, 63.6, RAZORWIND_SHORES },
 					},

@@ -14,7 +14,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				_drop = { "g" },	-- Drop Polished Pet Charm
 				sym = {{"select","itemID",
 					116421,	-- Flying Battle-Training Stone
-					POLISHED_PET_CHARM,
 				}},
 			}),
 			q(70851, {	-- Born to Be Wilder

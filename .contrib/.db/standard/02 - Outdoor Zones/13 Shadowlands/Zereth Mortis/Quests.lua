@@ -582,7 +582,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						64832,	-- Reclaiming Provis Esper
 					},
 					provider = { "n", 183168 },	-- Elder Ara
-					coord = { 56.2, 57.9, ZERETH_MORTIS },
+					coords = {
+						{ 52.6, 51.8, ZERETH_MORTIS },
+						{ 53.0, 59.6, ZERETH_MORTIS },
+						{ 53.2, 54.4, ZERETH_MORTIS },
+						{ 53.4, 56.4, ZERETH_MORTIS },
+						{ 54.2, 51.2, ZERETH_MORTIS },
+						{ 54.8, 49.4, ZERETH_MORTIS },
+					},
 				}),
 				q(64834, {	-- Glow and Behold
 					sourceQuests = { 64837 },	-- The Pilgrim's Journey

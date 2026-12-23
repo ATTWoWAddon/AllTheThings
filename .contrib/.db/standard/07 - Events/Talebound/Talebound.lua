@@ -449,6 +449,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288961, {	-- Nebulous Voidcache
 							sourceAchievement = 64445,	-- The Witch and the Scribe Complete
+							questID = 100346,
 						}),
 						i(288974, {	-- Outfitter's Crate
 							sourceAchievement = 64441,	-- The Outfitter's Story Complete

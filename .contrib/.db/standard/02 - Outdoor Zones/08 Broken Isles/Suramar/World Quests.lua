@@ -336,10 +336,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		q(44799),	-- Safe Keeping
 		q(42962, {	-- Secret Correspondence
 			objective(1, {	-- 0/3 Stack of Letters
-				providers = {
-					{ "i", 137601 },	-- Stack of Letters
-					{ "o", 266285 },	-- The Magistrix Will Fall!
-				},
+				providers = { "i", 137601 },	-- Stack of Letters
 				coords = {
 					{ 49.2, 76.6, SURAMAR },
 					{ 46.9, 72.0, SURAMAR },
