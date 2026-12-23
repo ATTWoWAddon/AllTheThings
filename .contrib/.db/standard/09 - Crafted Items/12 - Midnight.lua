@@ -1237,10 +1237,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		i(241148),	-- Amani Angler's Ward
 		i(262649),	-- An Angler's Deep Dive
-		i(243248, {	-- Anomaly Filament
-			i(243343, {	-- Angler's Anomaly
-				cost = { { "i", 243248, 10 } },	-- 10x Anomaly Filament
-			}),
+		i(243248),	-- Anomaly Filament
+		i(243343, {	-- Angler's Anomaly
+			cost = { { "i", 243248, 10 } },	-- 10x Anomaly Filament
 		}),
 		i(238494),	-- Another's Treasure
 		i(238371),	-- Arcane Wyrmfish

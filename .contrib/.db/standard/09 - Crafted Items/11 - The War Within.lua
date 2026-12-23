@@ -1079,10 +1079,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.TWW, {
 		n(DISCOVERY, {
 			salvagerecipe(447312, 224640, {	-- Invent / Invent
 				i(219191),	-- Hastily Scrawled Notes
-				i(221968, {	-- Legibly Scribbled Notes
-					i(219192, {	-- Comprehensibly Organized Ideas
-						cost = { { "i", 221968, 15 } },	-- 15x Legibly Scribbled Notes
-					}),
+				i(221968),	-- Legibly Scribbled Notes
+				i(219192, {	-- Comprehensibly Organized Ideas
+					cost = { { "i", 221968, 15 } },	-- 15x Legibly Scribbled Notes
 				}),
 			}),
 			salvagerecipe(447310, 224822, {	-- Scour Through Scrap / Scour Through Scrap

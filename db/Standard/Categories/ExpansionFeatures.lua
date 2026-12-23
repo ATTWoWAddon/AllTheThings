@@ -16939,9 +16939,9 @@ crit(45361,{achID=13141,id=11,pvp=1})}}),
 ach(13141,{pvp=1}),
 ach(13129,{pvp=1})}),
 h(-141,{
-i(169687,{b=1,f=55,lvl=50,spellID=302933,g={
+i(169687,{b=1,f=55,lvl=50,spellID=302933}),
 i(169693,{b=1,cost={{"i",169687,15}},questID=57063,spellID=302150,type="ihqt",g={
-i(168616,{b=1,f=55,lvl=50,spellID=298607})}})}})}),
+i(168616,{b=1,f=55,lvl=50,spellID=298607})}})}),
 h(-45,{
 q(51903,{lc={1,"questID",51994},lvl=40,r=2,sourceQuest=53061}),
 q(51904,{lc={1,"questID",51994},lvl=40,maps={1022},r=2,sourceQuest=51903}),
@@ -21478,8 +21478,8 @@ q(56074,{coords=15300493006670,isWorldQuest=1}),
 q(56178,{isWorldQuest=1})}),
 h(-63,{
 i(172494,{b=1,f=55,spellID=309411}),
-i(173937,{spellID=313033,g={
-i(174041,{cost={{"i",173937,1}},f=55,spellID=274910})}}),
+i(173937,{spellID=313033}),
+i(174041,{cost={{"i",173937,1}},f=55,spellID=274910}),
 i(170553,{b=1,description="The fastest way is to farm them inside Lesser Vision. To unlock these and the related recipes, you need to complete the Descending Into Madness quest."})}),
 i(173372,{b=1,f=55,g={
 i(173375,{b=1,f=55,factionID=2415,repeatable=1,spellID=311646}),

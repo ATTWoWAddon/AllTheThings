@@ -151,23 +151,20 @@ root(ROOTS.Professions, n(CRAFTING_ORDERS, {
 				i(246335, {	-- Glimmer of Midnight Tailoring Knowledge
 					currency(PROFESSION_KNOWLEDGE.MID.TAILORING),
 				}),
-				i(260630, {	-- Ingenious Identifier
-					i(247788, {	-- Ingenious Identity
-						cost = { { "i", 260630, 5 } },	-- 5x Ingenious Identifier
-					}),
+				i(260630),	-- Ingenious Identifier
+				i(247788, {	-- Ingenious Identity
+					cost = { { "i", 260630, 5 } },	-- 5x Ingenious Identifier
 				}),
 				i(246449, {	-- Mentor's Helpful Handiwork
 					cost = { { "i", 246448, 5 } },	-- 5x Artisan's Ledger
 				}),
-				i(247719, {	-- Multicraft Matrix
-					i(247724, {	-- Multicraft Manifold
-						cost = { { "i", 247719, 5 } },	-- 5x Multicraft Matrix
-					}),
+				i(247719),	-- Multicraft Matrix
+				i(247724, {	-- Multicraft Manifold
+					cost = { { "i", 247719, 5 } },	-- 5x Multicraft Matrix
 				}),
-				i(247725, {	-- Resourceful Rebar
-					i(247726, {	-- Resourceful Routing
-						cost = { { "i", 247725, 5 } },	-- 5x Resourceful Rebar
-					}),
+				i(247725),	-- Resourceful Rebar
+				i(247726, {	-- Resourceful Routing
+					cost = { { "i", 247725, 5 } },	-- 5x Resourceful Rebar
 				}),
 			}),
 		}),

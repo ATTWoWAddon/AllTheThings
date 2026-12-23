@@ -68,25 +68,21 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			i(187430),	-- Harvester's Sinvyr Chalice
-			i(183420, {	-- Hopebreaker's Right Boot
+			i(183420, { classes = LEATHER_CLASSES }),	-- Hopebreaker's Right Boot
+			i(183418, {	-- Hopebreaker's Boots
+				cost = {
+					{ "i", 183419, 1 },	-- 1x Hopebreaker's Left Boot
+					{ "i", 183420, 1 },	-- 1x Hopebreaker's Right Boot
+				},
 				classes = LEATHER_CLASSES,
-				groups = {
-					i(183418, {	-- Hopebreaker's Boots
-						cost = {
-							{ "i", 183419, 1 },	-- Hopebreaker's Left Boot
-						},
-					}),
-				},
 			}),
-			i(183417, {	-- Mail Courier's Right Runner
-				classes = MAIL_CLASSES,
-				groups = {
-					i(182719, {	-- Mail Courier's Runners
-						cost = {
-							{ "i", 183416, 1 },	-- Mail Courier's Left Runner
-						},
-					}),
+			i(183417, { classes = MAIL_CLASSES }),	-- Mail Courier's Right Runner
+			i(182719, {	-- Mail Courier's Runners
+				cost = {
+					{ "i", 183416, 1 },	-- 1x Mail Courier's Left Runner
+					{ "i", 183417, 1 },	-- 1x Mail Courier's Right Runner
 				},
+				classes = MAIL_CLASSES,
 			}),
 			i(174378, {	-- Mortegore Scroll
 				crs = {
@@ -101,28 +97,24 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					161257,	-- Stacka
 				},
 			}),
-			i(183430, {	-- Researcher's Right Slipper
-				classes = CLOTH_CLASSES,
-				groups = {
-					i(183425, {	-- Researcher's Slippers
-						cost = {
-							{ "i", 183427, 1 },	-- Researcher's Left Slipper
-						},
-					}),
+			i(183430, { classes = CLOTH_CLASSES }),	-- Researcher's Right Slipper
+			i(183425, {	-- Researcher's Slippers
+				cost = {
+					{ "i", 183427, 1 },	-- 1x Researcher's Left Slipper
+					{ "i", 183430, 1 },	-- 1x Researcher's Right Slipper
 				},
+				classes = CLOTH_CLASSES,
 			}),
 			i(183970, {	-- Royal Arcanist's Ritual Blade
 				crs = { 165270 },	-- Royal Arcanist
 			}),
-			i(183423, {	-- Stone Legion Right Sabaton
-				classes = PLATE_CLASSES,
-				groups = {
-					i(183421, {	-- Stone Legion Sabatons
-						cost = {
-							{ "i", 183422, 1 },	-- Stone Legion Left Sabaton
-						},
-					}),
+			i(183423, { classes = PLATE_CLASSES }),	-- Stone Legion Right Sabaton
+			i(183421, {	-- Stone Legion Sabatons
+				cost = {
+					{ "i", 183422, 1 },	-- 1x Stone Legion Left Sabaton
+					{ "i", 183423, 1 },	-- 1x Stone Legion Right Sabaton
 				},
+				classes = PLATE_CLASSES,
 			}),
 			i(178557, {	-- Supply Chain Memo
 				sourceQuests = { 57727 },	-- Stonevigil Unrest

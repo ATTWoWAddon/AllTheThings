@@ -949,65 +949,52 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		timeline = { ADDED_2_0_5 },
 		groups = {
 			header(HEADERS.Spell, 2366, {	-- Herb Gathering
-				i(22790),	-- Ancient Lichen
-				i(108348, {	-- Ancient Lichen Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22790, {	-- Ancient Lichen
-							cost = { { "i", 108348, 10 } },	-- 10x Ancient Lichen Petal
-						}),
-					},
+				i(22790, {	-- Ancient Lichen
+					-- #if AFTER WOD
+					cost = { { "i", 108348, 10 } },	-- 10x Ancient Lichen Petal
+					-- #endif
 				}),
+				i(108348, { timeline = { ADDED_6_0_2 } }),	-- Ancient Lichen Petal
 				i(22786, {	-- Dreaming Glory
+					-- #if AFTER WOD
+					cost = { { "i", 108345, 10 } },	-- 10x Dreaming Glory Petal
+					-- #endif
 					description = "Found near edges and highly uneven terrain.",
 				}),
-				i(108345, {	-- Dreaming Glory Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22786, {	-- Dreaming Glory
-							cost = { { "i", 108345, 10 } },	-- 10x Dreaming Glory Petal
-						}),
-					},
-				}),
+				i(108345, { timeline = { ADDED_6_0_2 } }),	-- Dreaming Glory Petal
 				i(22795),	-- Fel Blossom
 				i(22794, {	-- Fel Lotus
 					description = "Can uncommonly be looted when gathering TBC herbs.",
 				}),
-				i(22785),	-- Felweed
-				i(108344, {	-- Felweed Stalk
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22785, {	-- Felweed
-							cost = { { "i", 108344, 10 } },	-- 10x Felweed Stalk
-						}),
-					},
+				i(22785, {	-- Felweed
+					-- #if AFTER WOD
+					cost = { { "i", 108344, 10 } },	-- 10x Felweed Stalk
+					-- #endif
 				}),
+				i(108344, { timeline = { ADDED_6_0_2 } }),	-- Felweed Stalk
 				i(22788),	-- Flame Cap
-				i(22793),	-- Mana Thistle
-				i(108351, {	-- Mana Thistle Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22793, {	-- Mana Thistle
-							cost = { { "i", 108351, 10 } },	-- 10x Mana Thistle Leaf
-						}),
-					},
+				i(22793, {	-- Mana Thistle
+					-- #if AFTER WOD
+					cost = { { "i", 108351, 10 } },	-- 10x Mana Thistle Leaf
+					-- #endif
 				}),
+				i(108351, { timeline = { ADDED_6_0_2 } }),	-- Mana Thistle Leaf
 				i(35229, {	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 					timeline = { ADDED_2_4_0 },
 				}),
-				i(22791),	-- Netherbloom
-				i(108349, {	-- Netherbloom Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22791, {	-- Netherbloom
-							cost = { { "i", 108349, 10 } },	-- 10x Netherbloom Leaf
-						}),
-					},
+				i(22791, {	-- Netherbloom
+					-- #if AFTER WOD
+					cost = { { "i", 108349, 10 } },	-- 10x Netherbloom Leaf
+					-- #endif
 				}),
+				i(108349, { timeline = { ADDED_6_0_2 } }),	-- Netherbloom Leaf
 				i(22797, {	-- Nightmare Seed
 					timeline = { REMOVED_3_3_0 },	-- Danny Donkey: Must confirm how this applies to Classic!
 				}),
 				i(22792, {	-- Nightmare Vine
+					-- #if AFTER WOD
+					cost = { { "i", 108350, 10 } },	-- 10x Nightmare Vine Stem
+					-- #endif
 					coords = {
 						{ 63.9, 68.3, BLADES_EDGE_MOUNTAINS },	-- Death's Door
 						{ 34.8, 40.4, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Wrath
@@ -1016,24 +1003,17 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					},
 					description = "Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
 				}),
-				i(108350, {	-- Nightmare Vine Stem
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22792, {	-- Nightmare Vine
-							cost = { { "i", 108350, 10 } },	-- 10x Nightmare Vine Stem
-						}),
-					},
+				i(108350, { timeline = { ADDED_6_0_2 } }),	-- Nightmare Vine Stem
+				i(22787, {	-- Ragveil
+					-- #if AFTER WOD
+					cost = { { "i", 108346, 10 } },	-- 10x Ragveil Cap
+					-- #endif
 				}),
-				i(22787),	-- Ragveil
-				i(108346, {	-- Ragveil Cap
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22787, {	-- Ragveil
-							cost = { { "i", 108346, 10 } },	-- 10x Ragveil Cap
-						}),
-					},
-				}),
+				i(108346, { timeline = { ADDED_6_0_2 } }),	-- Ragveil Cap
 				i(22789, {	-- Terocone
+					-- #if AFTER WOD
+					cost = { { "i", 108347, 10 } },	-- 10x Terocone Leaf
+					-- #endif
 					coords = {
 						{ 43.4, 55.8, SHADOWMOON_VALLEY },	-- Sketh'lon Base Camp
 						{ 36.5, 32.5, SHADOWMOON_VALLEY },	-- Sketh'lon Wreckage
@@ -1042,14 +1022,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 					},
 					description = "Found near the base of trees.",
 				}),
-				i(108347, {	-- Terocone Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(22789, {	-- Terocone
-							cost = { { "i", 108347, 10 } },	-- 10x Terocone Leaf
-						}),
-					},
-				}),
+				i(108347, { timeline = { ADDED_6_0_2 } }),	-- Terocone Leaf
 				i(24401),	-- Unidentified Plant Parts (Quest Item for Zangarmarsh q(9802) and q(9784))
 			}),
 		},
@@ -1783,42 +1756,30 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 		timeline = { ADDED_2_0_5 },
 		groups = {
 			header(HEADERS.Spell, 2575, {	-- Mining
-				i(23425),	-- Adamantite Ore
-				i(108302, {	-- Adamantite Ore Nugget
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(23425, {	-- Adamantite Ore
-							cost = { { "i", 108302, 10 } },	-- 10x Adamantite Ore Nugget
-						}),
-					}
+				i(23425, {	-- Adamantite Ore
+					-- #if AFTER WOD
+					cost = { { "i", 108302, 10 } },	-- 10x Adamantite Ore Nugget
+					-- #endif
 				}),
-				i(23427),	-- Eternium Ore
-				i(108303, {	-- Eternium Ore Nugget
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(23427, {	-- Eternium Ore
-							cost = { { "i", 108303, 10 } },	-- 10x Eternium Ore Nugget
-						}),
-					}
+				i(108302, { timeline = { ADDED_6_0_2 } }),	-- Adamantite Ore Nugget
+				i(23427, {	-- Eternium Ore
+					-- #if AFTER WOD
+					cost = { { "i", 108303, 10 } },	-- 10x Eternium Ore Nugget
+					-- #endif
 				}),
-				i(23424),	-- Fel Iron Ore
-				i(108301, {	-- Fel Iron Ore Nugget
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(23424, {	-- Fel Iron Ore
-							cost = { { "i", 108301, 10 } },	-- 10x Fel Iron Ore Nugget
-						}),
-					}
+				i(108303, { timeline = { ADDED_6_0_2 } }),	-- Eternium Ore Nugget
+				i(23424, {	-- Fel Iron Ore
+					-- #if AFTER WOD
+					cost = { { "i", 108301, 10 } },	-- 10x Fel Iron Ore Nugget
+					-- #endif
 				}),
-				i(23426),	-- Khorium Ore
-				i(108304, {	-- Khorium Ore Nugget
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(23426, {	-- Khorium Ore
-							cost = { { "i", 108304, 10 } },	-- 10x Khorium Ore Nugget
-						}),
-					}
+				i(108301, { timeline = { ADDED_6_0_2 } }),	-- Fel Iron Ore Nugget
+				i(23426, {	-- Khorium Ore
+					-- #if AFTER WOD
+					cost = { { "i", 108304, 10 } },	-- 10x Khorium Ore Nugget
+					-- #endif
 				}),
+				i(108304, { timeline = { ADDED_6_0_2 } }),	-- Khorium Ore Nugget
 				i(35229, {timeline = {ADDED_2_4_0}}),	-- Nether Residue (Quest Item for Shattrath q(11875) Gaining the Advantage)
 			}),
 			header(HEADERS.Spell, 2656, {	-- Smelting
@@ -2005,15 +1966,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE,
 				description = "Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather.",
 			}),
 			i(21887, {	-- Knothide Leather
+				cost = { { "i", 25649, 5 } },	-- 5x Knothide Leather Scraps
 				description = "Can be skinned from any skinnable TBC mobs.",
 			}),
-			i(25649, {	-- Knothide Leather Scraps
-				groups = {
-					i(21887, {	-- Knothide Leather
-						cost = { { "i", 25649, 5 } },	-- 5x Knothide Leather Scraps
-					}),
-				},
-			}),
+			i(25649),	-- Knothide Leather Scraps
 			i(29548, {	-- Nether Dragonscales
 				description = "Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction.",
 				crs = {

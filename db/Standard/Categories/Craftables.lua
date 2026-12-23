@@ -1172,83 +1172,58 @@ prof(182,{description="It is beneficial to gather all herbs in the area even if 
 ah(2366,{type="s",g={
 i(8836,{rwp=40003,u=2}),
 i(13468),
-i(8839),
-i(108336,{awp=60002,spellID=153842,g={
-i(8839,{cost={{"i",108336,10}}})}}),
-i(2450),
-i(108320,{awp=60002,spellID=153843,g={
-i(2450,{cost={{"i",108320,10}}})}}),
-i(2453),
-i(108322,{awp=60002,spellID=153844,g={
-i(2453,{cost={{"i",108322,10}}})}}),
-i(3819),
-i(108329,{awp=60002,spellID=153847,g={
-i(3819,{cost={{"i",108329,10}}})}}),
-i(13463,{providers={}}),
-i(108339,{awp=60002,spellID=153848,g={
-i(13463,{cost={{"i",108339,10}}})}}),
-i(2449),
-i(108319,{awp=60002,spellID=153850,g={
-i(2449,{cost={{"i",108319,10}}})}}),
-i(3818),
-i(108328,{awp=60002,spellID=153851,g={
-i(3818,{cost={{"i",108328,10}}})}}),
-i(4625),
-i(108332,{awp=60002,spellID=153854,g={
-i(4625,{cost={{"i",108332,10}}})}}),
-i(8845),
-i(108337,{awp=60002,spellID=153855,g={
-i(8845,{cost={{"i",108337,10}}})}}),
-i(13464,{providers={}}),
-i(108340,{awp=60002,spellID=153857,g={
-i(13464,{cost={{"i",108340,10}}})}}),
-i(3821),
-i(108331,{awp=60002,spellID=153858,g={
-i(3821,{cost={{"i",108331,10}}})}}),
-i(3369),
-i(108327,{awp=60002,spellID=153859,g={
-i(3369,{cost={{"i",108327,10}}})}}),
-i(8846),
-i(108338,{awp=60002,spellID=153860,g={
-i(8846,{cost={{"i",108338,10}}})}}),
-i(13467),
-i(108343,{awp=60002,spellID=153862,g={
-i(13467,{cost={{"i",108343,10}}})}}),
-i(3358),
-i(108326,{awp=60002,spellID=153864,g={
-i(3358,{cost={{"i",108326,10}}})}}),
-i(3356),
-i(108324,{awp=60002,spellID=153865,g={
-i(3356,{cost={{"i",108324,10}}})}}),
-i(3357),
-i(108325,{awp=60002,spellID=153867,g={
-i(3357,{cost={{"i",108325,10}}})}}),
-i(785),
-i(108318,{awp=60002,spellID=153868,g={
-i(785,{cost={{"i",108318,10}}})}}),
-i(13465,{providers={}}),
-i(108341,{awp=60002,spellID=153870,g={
-i(13465,{cost={{"i",108341,10}}})}}),
+i(8839,{cost={{"i",108336,10}}}),
+i(108336,{awp=60002,spellID=153842}),
+i(2450,{cost={{"i",108320,10}}}),
+i(108320,{awp=60002,spellID=153843}),
+i(2453,{cost={{"i",108322,10}}}),
+i(108322,{awp=60002,spellID=153844}),
+i(3819,{cost={{"i",108329,10}}}),
+i(108329,{awp=60002,spellID=153847}),
+i(13463,{cost={{"i",108339,10}},providers={}}),
+i(108339,{awp=60002,spellID=153848}),
+i(2449,{cost={{"i",108319,10}}}),
+i(108319,{awp=60002,spellID=153850}),
+i(3818,{cost={{"i",108328,10}}}),
+i(108328,{awp=60002,spellID=153851}),
+i(4625,{cost={{"i",108332,10}}}),
+i(108332,{awp=60002,spellID=153854}),
+i(8845,{cost={{"i",108337,10}}}),
+i(108337,{awp=60002,spellID=153855}),
+i(13464,{cost={{"i",108340,10}},providers={}}),
+i(108340,{awp=60002,spellID=153857}),
+i(3821,{cost={{"i",108331,10}}}),
+i(108331,{awp=60002,spellID=153858}),
+i(3369,{cost={{"i",108327,10}}}),
+i(108327,{awp=60002,spellID=153859}),
+i(8846,{cost={{"i",108338,10}}}),
+i(108338,{awp=60002,spellID=153860}),
+i(13467,{cost={{"i",108343,10}}}),
+i(108343,{awp=60002,spellID=153862}),
+i(3358,{cost={{"i",108326,10}}}),
+i(108326,{awp=60002,spellID=153864}),
+i(3356,{cost={{"i",108324,10}}}),
+i(108324,{awp=60002,spellID=153865}),
+i(3357,{cost={{"i",108325,10}}}),
+i(108325,{awp=60002,spellID=153867}),
+i(785,{cost={{"i",108318,10}}}),
+i(108318,{awp=60002,spellID=153868}),
+i(13465,{cost={{"i",108341,10}},providers={}}),
+i(108341,{awp=60002,spellID=153870}),
 i(2447),
-i(8831,{providers={}}),
-i(108333,{awp=60002,spellID=153873,g={
-i(8831,{cost={{"i",108333,10}}})}}),
+i(8831,{cost={{"i",108333,10}},providers={}}),
+i(108333,{awp=60002,spellID=153873}),
 i(765),
-i(13466),
-i(108342,{awp=60002,spellID=153875,g={
-i(13466,{cost={{"i",108342,10}}})}}),
-i(3820),
-i(108330,{awp=60002,spellID=153877,g={
-i(3820,{cost={{"i",108330,10}}})}}),
-i(8838,{providers={}}),
-i(108335,{awp=60002,spellID=153878,g={
-i(8838,{cost={{"i",108335,10}}})}}),
-i(2452),
-i(108321,{awp=60002,spellID=153879,g={
-i(2452,{cost={{"i",108321,10}}})}}),
-i(3355),
-i(108323,{awp=60002,spellID=153885,g={
-i(3355,{cost={{"i",108323,10}}})}}),
+i(13466,{cost={{"i",108342,10}}}),
+i(108342,{awp=60002,spellID=153875}),
+i(3820,{cost={{"i",108330,10}}}),
+i(108330,{awp=60002,spellID=153877}),
+i(8838,{cost={{"i",108335,10}},providers={}}),
+i(108335,{awp=60002,spellID=153878}),
+i(2452,{cost={{"i",108321,10}}}),
+i(108321,{awp=60002,spellID=153879}),
+i(3355,{cost={{"i",108323,10}}}),
+i(108323,{awp=60002,spellID=153885}),
 i(8153)}})}}),
 prof(773,{
 ah(51005,{type="s",g={
@@ -1837,29 +1812,22 @@ prof(186,{description="Mining veins are usually found on uneven terrain and moun
 sp(2575,{
 i(2770),
 i(11370),
-i(2776),
-i(108296,{awp=60002,spellID=153813,g={
-i(2776,{cost={{"i",108296,10}}})}}),
-i(2772),
-i(108297,{awp=60002,spellID=153814,g={
-i(2772,{cost={{"i",108297,10}}})}}),
+i(2776,{cost={{"i",108296,10}}}),
+i(108296,{awp=60002,spellID=153813}),
+i(2772,{cost={{"i",108297,10}}}),
+i(108297,{awp=60002,spellID=153814}),
 i(22203),
-i(3858),
-i(108300,{awp=60002,spellID=153817,g={
-i(3858,{cost={{"i",108300,10}}})}}),
-i(2775,{description="Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits."}),
-i(108294,{awp=60002,spellID=153811,g={
-i(2775,{cost={{"i",108294,10}}})}}),
+i(3858,{cost={{"i",108300,10}}}),
+i(108300,{awp=60002,spellID=153817}),
+i(2775,{cost={{"i",108294,10}},description="Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits."}),
+i(108294,{awp=60002,spellID=153811}),
 i(22202),
-i(10620,{providers={}}),
-i(108298,{awp=60002,providers={},spellID=153815,g={
-i(10620,{cost={{"i",108298,10}}})}}),
-i(2771),
-i(108295,{awp=60002,spellID=153812,g={
-i(2771,{cost={{"i",108295,10}}})}}),
-i(7911,{description="Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins."}),
-i(108299,{awp=60002,spellID=153816,g={
-i(7911,{cost={{"i",108299,10}}})}}),
+i(10620,{cost={{"i",108298,10}},providers={}}),
+i(108298,{awp=60002,providers={},spellID=153815}),
+i(2771,{cost={{"i",108295,10}}}),
+i(108295,{awp=60002,spellID=153812}),
+i(7911,{cost={{"i",108299,10}},description="Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins."}),
+i(108299,{awp=60002,spellID=153816}),
 i(2836),
 i(12365,{providers={}}),
 i(2838),
@@ -2743,35 +2711,27 @@ flt(200,{
 r(43308,{awp=20300,b=1,description="Can be fished from schools.",itemID=34109,requireSkill=356})})}}),
 prof(182,{awp=20005,g={
 ah(2366,{type="s",g={
-i(22790),
-i(108348,{awp=60002,spellID=153839,g={
-i(22790,{cost={{"i",108348,10}}})}}),
-i(22786,{description="Found near edges and highly uneven terrain."}),
-i(108345,{awp=60002,spellID=153849,g={
-i(22786,{cost={{"i",108345,10}}})}}),
+i(22790,{cost={{"i",108348,10}}}),
+i(108348,{awp=60002,spellID=153839}),
+i(22786,{cost={{"i",108345,10}},description="Found near edges and highly uneven terrain."}),
+i(108345,{awp=60002,spellID=153849}),
 i(22795,{f=55,lvl=10,requireSkill=182,spellID=28527}),
 i(22794,{description="Can uncommonly be looted when gathering TBC herbs."}),
-i(22785),
-i(108344,{awp=60002,spellID=153852,g={
-i(22785,{cost={{"i",108344,10}}})}}),
+i(22785,{cost={{"i",108344,10}}}),
+i(108344,{awp=60002,spellID=153852}),
 i(22788,{lvl=23,spellID=28714}),
-i(22793),
-i(108351,{awp=60002,spellID=153869,g={
-i(22793,{cost={{"i",108351,10}}})}}),
+i(22793,{cost={{"i",108351,10}}}),
+i(108351,{awp=60002,spellID=153869}),
 i(35229,{awp=20400}),
-i(22791),
-i(108349,{awp=60002,spellID=153871,g={
-i(22791,{cost={{"i",108349,10}}})}}),
+i(22791,{cost={{"i",108349,10}}}),
+i(108349,{awp=60002,spellID=153871}),
 i(22797,{lvl=25,rwp=30300,spellID=28726,u=2}),
-i(22792,{coords={1000627001950,1050292008130,1050348004040,1050639006830},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates."}),
-i(108350,{awp=60002,spellID=153872,g={
-i(22792,{cost={{"i",108350,10}}})}}),
-i(22787),
-i(108346,{awp=60002,spellID=153874,g={
-i(22787,{cost={{"i",108346,10}}})}}),
-i(22789,{coords={1000627001950,1040365003250,1040434005580,1050292008130},description="Found near the base of trees."}),
-i(108347,{awp=60002,spellID=153881,g={
-i(22789,{cost={{"i",108347,10}}})}}),
+i(22792,{coords={1000627001950,1050292008130,1050348004040,1050639006830},cost={{"i",108350,10}},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates."}),
+i(108350,{awp=60002,spellID=153872}),
+i(22787,{cost={{"i",108346,10}}}),
+i(108346,{awp=60002,spellID=153874}),
+i(22789,{coords={1000627001950,1040365003250,1040434005580,1050292008130},cost={{"i",108347,10}},description="Found near the base of trees."}),
+i(108347,{awp=60002,spellID=153881}),
 i(24401)}})}}),
 prof(773,{awp=20005,g={
 ah(51005,{type="s",g={
@@ -3199,18 +3159,14 @@ flt(53,{
 i(25653,{f=53,lvl=27,spellID=48776})})}}),
 prof(186,{awp=20005,g={
 ah(2575,{type="s",g={
-i(23425),
-i(108302,{awp=60002,spellID=153819,g={
-i(23425,{cost={{"i",108302,10}}})}}),
-i(23427),
-i(108303,{awp=60002,spellID=153820,g={
-i(23427,{cost={{"i",108303,10}}})}}),
-i(23424),
-i(108301,{awp=60002,spellID=153818,g={
-i(23424,{cost={{"i",108301,10}}})}}),
-i(23426),
-i(108304,{awp=60002,spellID=153821,g={
-i(23426,{cost={{"i",108304,10}}})}}),
+i(23425,{cost={{"i",108302,10}}}),
+i(108302,{awp=60002,spellID=153819}),
+i(23427,{cost={{"i",108303,10}}}),
+i(108303,{awp=60002,spellID=153820}),
+i(23424,{cost={{"i",108301,10}}}),
+i(108301,{awp=60002,spellID=153818}),
+i(23426,{cost={{"i",108304,10}}}),
+i(108304,{awp=60002,spellID=153821}),
 i(35229,{awp=20400})}}),
 ah(2656,{type="s",g={
 i(23446),
@@ -3231,9 +3187,8 @@ i(29539,{coords={1040455001300,1040458002860,1040530502555,1040652502250,1040661
 i(25699,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1040630000780,1040730008540,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180,23169,23264,23326},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning most mobs can also give Fel Scales"}),
 i(25707,{coords={1000203005580,1000495003130,1000495007150,1000631007070,1000721005700,1000728004240,1050348004040,1050610001100,1050675001170,1080206007350,1080603003870,1080659008500,1090408007250,1090564006000,1090663006180},crs={16176,16177,16178,16863,16880,16950,18464,18465,18884,19852,20557,22255,23219}}),
 i(25700,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather."}),
-i(21887,{description="Can be skinned from any skinnable TBC mobs."}),
-i(25649,{requireSkill=393,spellID=163205,g={
-i(21887,{cost={{"i",25649,5}}})}}),
+i(21887,{cost={{"i",25649,5}},description="Can be skinned from any skinnable TBC mobs."}),
+i(25649,{requireSkill=393,spellID=163205}),
 i(29548,{coords={1040683506100,1050623007700,1090725003840},crs={18877,20332,21004,21722},description="Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction."}),
 i(35229),
 i(25708,{crs={17132,17133,18205,19183},description="Clefthoofs can be found all over Nagrand.",maps_disp={107}}),
@@ -3851,31 +3806,23 @@ flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,requireSkill=356})})}),
 prof(182,{
 ah(2366,{type="s",g={
-i(36903),
-i(108353,{awp=60002,spellID=153838,g={
-i(36903,{cost={{"i",108353,10}}})}}),
-i(37921,{description="Is obtained from gathering other herbs."}),
-i(108358,{awp=60002,spellID=153846,g={
-i(37921,{cost={{"i",108358,10}}})}}),
-i(39970,{coords=1140706003370}),
-i(108359,{awp=60002,spellID=153853,g={
-i(39970,{cost={{"i",108359,10}}})}}),
+i(36903,{cost={{"i",108353,10}}}),
+i(108353,{awp=60002,spellID=153838}),
+i(37921,{cost={{"i",108358,10}},description="Is obtained from gathering other herbs."}),
+i(108358,{awp=60002,spellID=153846}),
+i(39970,{coords=1140706003370,cost={{"i",108359,10}}}),
+i(108359,{awp=60002,spellID=153853}),
 i(36908,{description="Can uncommonly be looted when gathering WotLK herbs."}),
-i(36901,{coords={1150488004840,1150635007250},description="Found on grassy terrain."}),
-i(108352,{awp=60002,spellID=153856,g={
-i(36901,{cost={{"i",108352,10}}})}}),
-i(36906),
-i(108356,{awp=60002,spellID=153863,g={
-i(36906,{cost={{"i",108356,10}}})}}),
-i(36905),
-i(108355,{awp=60002,spellID=153866,g={
-i(36905,{cost={{"i",108355,10}}})}}),
-i(36907,{coords=1210332006670,description="Found around the lower tiers of Zul'Drak."}),
-i(108357,{awp=60002,spellID=153880,g={
-i(36907,{cost={{"i",108357,10}}})}}),
-i(36904,{coords=1140516004500,description="Found around inland waters and waterways."}),
-i(108354,{awp=60002,spellID=153882,g={
-i(36904,{cost={{"i",108354,10}}})}})}})}),
+i(36901,{coords={1150488004840,1150635007250},cost={{"i",108352,10}},description="Found on grassy terrain."}),
+i(108352,{awp=60002,spellID=153856}),
+i(36906,{cost={{"i",108356,10}}}),
+i(108356,{awp=60002,spellID=153863}),
+i(36905,{cost={{"i",108355,10}}}),
+i(108355,{awp=60002,spellID=153866}),
+i(36907,{coords=1210332006670,cost={{"i",108357,10}},description="Found around the lower tiers of Zul'Drak."}),
+i(108357,{awp=60002,spellID=153880}),
+i(36904,{coords=1140516004500,cost={{"i",108354,10}},description="Found around inland waters and waterways."}),
+i(108354,{awp=60002,spellID=153882})}})}),
 prof(773,{
 ah(51005,{type="s",g={
 i(39343,{providers={{"i",36901},{"i",36903},{"i",36904},{"i",36905},{"i",36906},{"i",36907},{"i",37921},{"i",39970}}}),
@@ -4526,15 +4473,12 @@ i(44446,{f=113}),
 i(38399,{f=113})})}),
 prof(186,{
 ah(2575,{type="s",g={
-i(36909),
-i(108305,{awp=60002,spellID=153822,g={
-i(36909,{cost={{"i",108305,10}}})}}),
-i(36912),
-i(108306,{awp=60002,spellID=153823,g={
-i(36912,{cost={{"i",108306,10}}})}}),
-i(36910),
-i(108391,{awp=60002,spellID=153890,g={
-i(36910,{cost={{"i",108391,10}}})}})}}),
+i(36909,{cost={{"i",108305,10}}}),
+i(108305,{awp=60002,spellID=153822}),
+i(36912,{cost={{"i",108306,10}}}),
+i(108306,{awp=60002,spellID=153823}),
+i(36910,{cost={{"i",108391,10}}}),
+i(108391,{awp=60002,spellID=153890})}}),
 ah(2656,{type="s",g={
 i(36916),
 i(36913),
@@ -4542,9 +4486,8 @@ i(41163),
 i(37663,{OnTooltip=_.OnTooltipDB.IsSpellOnCooldown_55208})}})}),
 prof(393,{description="The following items can be gathered by skinning creatures on Northrend. Note that Borean Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",g={
 i(44128,{description="Arctic Fur is a rare skinned drop from any skinnable creatures."}),
-i(33568,{description="Can be skinned from any skinnable WotLK mobs."}),
-i(33567,{requireSkill=393,spellID=59926,g={
-i(33568,{cost={{"i",33567,5}}})}}),
+i(33568,{cost={{"i",33567,5}},description="Can be skinned from any skinnable WotLK mobs."}),
+i(33567,{requireSkill=393,spellID=59926}),
 i(38557,{coords={1140239002990,1150194006110,1190465002670,1270285006260},crs={25713,28378,31402,31403,32572},maps_disp={155,200}}),
 i(38561,{coords={1140822003130,1150513002390,1150573001230,1200276004670,1200471005490,1200559006420},crs={25454,26293,26358,26359,26467,29390,30148,30291,30422}}),
 i(38558,{coords={1140411005820,1140549007040,1140674003200,1150171004950,1150262004950,1180534007600,1180791006720},crs={24562,24563,24566,25294,25582,25619,25622,26402,26413,26445,26605,26606,30204,30205,30333,30541,30543,31037,31039,31747,31780},maps_disp={132,157}})}}),
@@ -5051,25 +4994,19 @@ flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,requireSkill=356})})}),
 prof(182,{
 ah(2366,{type="s",g={
-i(52985,{description="Can be found near and in waters."}),
-i(108362,{awp=60002,spellID=153841,g={
-i(52985,{cost={{"i",108362,10}}})}}),
-i(52983,{description="Mount Hyjal is the better place to look for these."}),
-i(108360,{awp=60002,spellID=153845,g={
-i(52983,{cost={{"i",108360,10}}})}}),
-i(52986),
-i(108363,{awp=60002,spellID=153861,g={
-i(52986,{cost={{"i",108363,10}}})}}),
+i(52985,{cost={{"i",108362,10}},description="Can be found near and in waters."}),
+i(108362,{awp=60002,spellID=153841}),
+i(52983,{cost={{"i",108360,10}},description="Mount Hyjal is the better place to look for these."}),
+i(108360,{awp=60002,spellID=153845}),
+i(52986,{cost={{"i",108363,10}}}),
+i(108363,{awp=60002,spellID=153861}),
 i(63122,{f=55,requireSkill=182,spellID=88728}),
-i(52984,{coords={2040227006540,2040410003620,2050383006410,2050504003540},description="Can be found near the base of vegetation and structures."}),
-i(108361,{awp=60002,spellID=153876,g={
-i(52984,{cost={{"i",108361,10}}})}}),
-i(52987,{providers={{"i",69817}}}),
-i(108364,{awp=60002,spellID=153883,g={
-i(52987,{cost={{"i",108364,10}}})}}),
-i(52988,{coords={2440398004920,2490497003220,2490562002260,2490566004890,2490620007790}}),
-i(108365,{awp=60002,spellID=153884,g={
-i(52988,{cost={{"i",108365,10}}})}})}})}),
+i(52984,{coords={2040227006540,2040410003620,2050383006410,2050504003540},cost={{"i",108361,10}},description="Can be found near the base of vegetation and structures."}),
+i(108361,{awp=60002,spellID=153876}),
+i(52987,{cost={{"i",108364,10}},providers={{"i",69817}}}),
+i(108364,{awp=60002,spellID=153883}),
+i(52988,{coords={2440398004920,2490497003220,2490562002260,2490566004890,2490620007790},cost={{"i",108365,10}}}),
+i(108365,{awp=60002,spellID=153884})}})}),
 prof(773,{
 ah(51005,{type="s",g={
 i(61979,{providers={{"o",202747},{"o",202748},{"o",202749},{"o",202750},{"o",202751},{"o",202752}}}),
@@ -5689,15 +5626,12 @@ prof(186,{
 flt(101,{
 p(293,{description="Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require a mining skill of 475-500.",itemID=67282,npcID=50722,requireSkill=186,spellID=93838})}),
 ah(2575,{type="s",g={
-i(52185,{providers={{"i",67539}}}),
-i(108308,{awp=60002,spellID=153825,g={
-i(52185,{cost={{"i",108308,10}}})}}),
-i(53038),
-i(108307,{awp=60002,spellID=153824,g={
-i(53038,{cost={{"i",108307,10}}})}}),
-i(52183,{providers={{"i",67539}}}),
-i(108309,{awp=60002,spellID=153826,g={
-i(52183,{cost={{"i",108309,10}}})}})}}),
+i(52185,{cost={{"i",108308,10}},providers={{"i",67539}}}),
+i(108308,{awp=60002,spellID=153825}),
+i(53038,{cost={{"i",108307,10}}}),
+i(108307,{awp=60002,spellID=153824}),
+i(52183,{cost={{"i",108309,10}},providers={{"i",67539}}}),
+i(108309,{awp=60002,spellID=153826})}}),
 ah(2656,{type="s",g={
 i(52186),
 i(53039),
@@ -15042,8 +14976,8 @@ ah(225251,{providers={{"i",225251}},type="i"}),
 h(-26,{
 ah(224640,{providers={{"i",224640}},type="i",g={
 i(219191,{b=1,f=200,requireSkill=202,spellID=448280}),
-i(221968,{f=200,requireSkill=202,spellID=448282,g={
-i(219192,{b=1,cost={{"i",221968,15}},f=200,requireSkill=202,spellID=452422})}})}}),
+i(221968,{f=200,requireSkill=202,spellID=448282}),
+i(219192,{b=1,cost={{"i",221968,15}},f=200,requireSkill=202,spellID=452422})}}),
 ah(224822,{providers={{"i",224822}},type="i",g={
 r(447340,{learnedAt=35,requireSkill=202,skillID=2875}),
 r(447313,{requireSkill=202,skillID=2875}),
@@ -17563,8 +17497,8 @@ i(238490,{b=1,g={
 i(266102,{spellID=1277702})}}),
 i(241148,{f=55,lvl=80,spellID=1237919}),
 i(262649,{f=55,spellID=1290196}),
-i(243248,{b=1,spellID=1235485,g={
-i(243343,{b=1,cost={{"i",243248,10}},spellID=1235221})}}),
+i(243248,{b=1,spellID=1235485}),
+i(243343,{b=1,cost={{"i",243248,10}},spellID=1235221}),
 i(238494,{spellID=1277705}),
 i(238371,{spellID=1303624}),
 i(243302,{b=1,cost={{"i",243342,10}},spellID=1235333}),
