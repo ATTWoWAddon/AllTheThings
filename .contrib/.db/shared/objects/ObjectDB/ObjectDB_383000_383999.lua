@@ -250,7 +250,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "얼라이언스 현상금",
 			pt = "Recompensa da Aliança",
 			ru = "Награда Альянса",
-			-- TODO: cn = "",
+			cn = "联盟赏金",
 			-- TODO: tw = "",
 		},
 	},

@@ -1253,7 +1253,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "작은 보물 상자",
 			pt = "Baú do Tesouro Pequeno",
 			ru = "Маленький сундук с сокровищами",
-			-- TODO: cn = "",
+			cn = "小宝箱",
 			tw = "小型藏寶箱",
 		},
 	},

@@ -12,7 +12,7 @@ createLocalizationString({
 		ko = "+HQT",	-- TODO: verify it.
 		pt = "+HQT",	-- TODO: verify it.
 		ru = "+HQT",	-- TODO: verify it.
-		-- TODO: cn = "",
+		cn = "+隐藏任务追踪",
 		tw = "+HQT",
 	},
 })

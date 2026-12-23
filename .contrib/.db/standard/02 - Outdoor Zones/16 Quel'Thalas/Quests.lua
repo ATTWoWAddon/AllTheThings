@@ -16,7 +16,7 @@ local BY_BLOOD_AND_HONOR_WE_SERVE = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "完成此任务线将为此账号解锁暗夜精灵的圣骑士职业。",
 		-- TODO: tw = "",
 	},
 });
@@ -34,7 +34,7 @@ local CALL_OF_LIGHT = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "完成此任务线将为此账号解锁暗矛巨魔的圣骑士职业。",
 		-- TODO: tw = "",
 	},
 });

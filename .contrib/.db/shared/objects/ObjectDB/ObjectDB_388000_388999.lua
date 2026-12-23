@@ -420,7 +420,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "활성화된 차원문",
 			pt = "Pórtico Ativo",
 			ru = "Активные путевые врата",
-			-- TODO: cn = "",
+			cn = "激活的界门",
 			tw = "運作中的傳送門",
 		},
 	},

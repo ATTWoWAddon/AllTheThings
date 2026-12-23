@@ -97,7 +97,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			ru = "Монумент Джозефа Редпата",
-			-- TODO: cn = "",
+			cn = "约瑟夫·雷德帕斯的纪念碑",
 			-- TODO: tw = "",
 		},
 	},
