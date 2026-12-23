@@ -2,8 +2,8 @@
 do
 local _, app = ...;
 local L = app.L
-local pairs, ipairs, math_floor, tinsert
-	= pairs, ipairs, math.floor, tinsert;
+local pairs, ipairs, type, math_floor, tinsert
+	= pairs, ipairs, type, math.floor, tinsert;
 local C_SuperTrack = C_SuperTrack;
 local C_QuestLog_IsOnQuest = C_QuestLog.IsOnQuest;
 local AttachTooltipSearchResults = app.Modules.Tooltip.AttachTooltipSearchResults;
