@@ -3739,7 +3739,7 @@ s(317943,287077,{b=1,f=36})}}),
 q(92014,{coords={24820437003620,24820438003780},lvl=54,qg=249234,r=2,sourceQuest=92015,g={
 qo(1,{crs={249474,252864},providers={{"i",274586}}}),
 i(275633,{b=1,f=55,spellID=1297109})}}),
-q(96344,{coords=24820710005120,description="Requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",lvl=60,minReputation={2765,3000},qg=264797,g={
+q(96344,{coords=24820710005120,lvl=60,minReputation={2765,3000},qg=264797,sourceQuest=96351,g={
 i(274020,{b=1})}}),
 q(96494,{coords={24820437003620,24820438003780},lvl=54,qg=249234,r=2,sourceQuest=92593}),
 q(97000,{coords=14580548003800,lvl=54,qg=4604,r=1}),
@@ -3778,6 +3778,9 @@ q(93828,{coords=24820202007820,lvl=54,minReputation={2747,0},qg=256626,g={
 qo(1,{coords=24820205007860,providers={{"o",617129}}})}}),
 q(92147,{coords=24820544006380,lvl=55,qg=260825,g={
 qo(1,{crs={249220,249221,249222,249223,249473,260826},providers={{"i",268997}}})}}),
+q(96366,{coords=24820710005120,lvl=60,qg=264797,sourceQuest=96344,g={
+qo(1),
+i(274020,{b=1})}}),
 q(95569,{coords=24820732008180,lvl=54,qg=256222,g={
 qo(1,{coords={24820587007560,24820605007950,24820644008050,24820669007100,24820672008500,24820690007980,24820716008350,24820718007440},providers={{"i",269920},{"o",644820}}})}}),
 q(91564,{coords=24820156005020,lvl=54,qg=249968,r=2,requireSkill=202,sym={{"select","itemID",15993}},g={
@@ -3879,7 +3882,7 @@ qo(1,{coords=24820606006110,providers={{"n",250812},{"n",250856}}}),
 qo(2,{coords={24820604006120,24820606006140},providers={{"n",250783},{"n",250819}}})}}),
 q(92960,{coords=24820438003220,lvl=54,qg=263406,g={
 qo(1,{cr=249230,providers={{"i",271220}}})}}),
-q(96351,{coords=24820706005120,lvl=60,minReputation={2765,3000},qg=255151}),
+q(96351,{coords=24820706005120,description="Turning it in requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",lvl=60,minReputation={2765,3000},qg=255151}),
 q(96558,{coords=24820276005080,lvl=56,qg=265375,sourceQuest=93567,g={
 qo(1,{coords=24820289005270,providers={{"n",255691},{"o",613848}}}),
 i(274800,{b=1,lvl=55}),

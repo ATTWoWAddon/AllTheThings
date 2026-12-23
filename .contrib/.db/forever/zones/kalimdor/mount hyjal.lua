@@ -1158,7 +1158,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96344, {	-- Friendly Advice
-				description = "Requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",
+				sourceQuest = 96351,	-- Skill Issue
 				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
 				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
@@ -1326,6 +1326,17 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 							249473,	-- Sarinnia Wormwing
 						},
 					}),
+				},
+			}),
+			q(96366, {	-- Honorable Mentions
+				sourceQuest = 96344,	-- Friendly Advice
+				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
+				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				-- TODO: Confirm the Guardians of Hyjal reputation it requires.
+				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Armor slot selected for study
+					i(274020),	-- Seal of Armorcrafting
 				},
 			}),
 			q(95569, {	-- Hope for Hatchlings
@@ -1936,6 +1947,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96351, {	-- Skill Issue
+				description = "Turning it in requires 300 skill in Blacksmithing, Leatherworking or Tailoring.",
 				qg = 255151,	-- Rhylin Stonethorn
 				coord = { 70.6, 51.2, MAP.MOUNT_HYJAL },
 				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
