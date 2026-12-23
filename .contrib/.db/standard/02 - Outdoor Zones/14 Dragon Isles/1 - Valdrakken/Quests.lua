@@ -512,7 +512,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					}),
 					objective(3, {	-- 0/1 Waywatcher Alvi interviewed
 						provider = { "n", 191753 },	-- Waywatcher Alvi
-						coord = { 54.6, 69.4, THALDRASZUS },
+						coords = {
+							{ 33.2, 49.4, OHNAHRAN_PLAINS },	-- After completing Alvi's side quests
+							{ 54.6, 69.4, THALDRASZUS },
+						},
 					}),
 					objective(4, {	-- 0/1 Hunter Narman interviewed
 						provider = { "n", 191924 },	-- Hunter Narman
