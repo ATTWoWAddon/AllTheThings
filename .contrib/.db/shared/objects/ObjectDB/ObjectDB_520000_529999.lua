@@ -1069,6 +1069,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "懸賞：解放幽坑城",
 		},
 	},
+[525441] = {
+		readable = "Wasp Nest",
+		text = {
+			en = "Wasp Nest",
+		},
+	},
 [525458] = {
 		readable = "Trash Pile",
 		model = 3930676,

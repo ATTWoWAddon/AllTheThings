@@ -408,7 +408,6 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(89013, {	-- Gettin' Buzzed [A]
 				sourceQuest = 89001,	-- Home on the Range [A]
 				qg = 240482,	-- Berdun Cliffbrew <Innkeeper>
-				qi = 238501,	-- Pellet Gun (PQI!)
 				coord = { 12.4, 77.2, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
@@ -416,7 +415,15 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				sym = {{ "select", "itemID", 250955 }},	-- Potion of Beast Slaying
 				groups = {
 					objective(1, {	-- 0/5 Wild Honey
-						provider = { "i", 238503 },	-- Wild Honey
+						providers = {
+							{ "i", 238503 },	-- Wild Honey
+							{ "o", 525441 },	-- Wasp Nest
+							{ "i", 238501 },	-- Pellet Gun
+						},
+						coords = {
+							{ 17.6, 51.5, MAP.AZSHARA },
+							{ 19.4, 53.7, MAP.AZSHARA },
+						},
 						cr = 236028,	-- Honey Wasp
 					}),
 					i(290333),	-- Berdun's Trusty Rifle
@@ -427,14 +434,21 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				sourceQuest = 91488,	-- Home on the Range [H]
 				qg = 3621,	-- Kurll
 				coord = { 21.8, 52.0, MAP.AZSHARA },
-				qi = 238501,	-- Pellet Gun (PQI!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 45,
 				sym = {{ "select", "itemID", 250955 }},	-- Potion of Beast Slaying
 				groups = {
 					objective(1, {	-- 0/5 Wild Honey
-						provider = { "i", 238503 },	-- Wild Honey
+						providers = {
+							{ "i", 238503 },	-- Wild Honey
+							{ "o", 525441 },	-- Wasp Nest
+							{ "i", 238501 },	-- Pellet Gun
+						},
+						coords = {
+							{ 17.6, 51.5, MAP.AZSHARA },
+							{ 19.4, 53.7, MAP.AZSHARA },
+						},
 						cr = 236028,	-- Honey Wasp
 					}),
 					i(290333),	-- Berdun's Trusty Rifle

@@ -1115,12 +1115,12 @@ qo(2,{coords=14470614002510,providers={{"i",235471},{"o",507731}}})}}),
 q(9364,{c={8},coords=14470296004060,lvl=60,qg=8379,qi=23250,sourceQuest=9362,g={
 qo(1,{crs={6190,6193,6194,6195,6196},providers={{"n",16479}}}),
 r(28272,{c={8},itemID=4142,lvl=60})}}),
-q(89013,{awp=16001,coords=14470124007720,lvl=45,qg=240482,qi=238501,r=2,sourceQuest=89001,sym={{"select","itemID",250955}},g={
-qo(1,{cr=236028,providers={{"i",238503}}}),
+q(89013,{awp=16001,coords=14470124007720,lvl=45,qg=240482,r=2,sourceQuest=89001,sym={{"select","itemID",250955}},g={
+qo(1,{coords={14470176005150,14470194005370},cr=236028,providers={{"i",238501},{"i",238503},{"o",525441}}}),
 s(318434,290333,{b=1,f=31}),
 r(1251753,{b=1,itemID=250999,learnedAt=280,requireSkill=171,skillID=2937})}}),
-q(91608,{awp=16001,coords=14470218005200,lvl=45,qg=3621,qi=238501,r=1,sourceQuest=91488,sym={{"select","itemID",250955}},g={
-qo(1,{cr=236028,providers={{"i",238503}}}),
+q(91608,{awp=16001,coords=14470218005200,lvl=45,qg=3621,r=1,sourceQuest=91488,sym={{"select","itemID",250955}},g={
+qo(1,{coords={14470176005150,14470194005370},cr=236028,providers={{"i",238501},{"i",238503},{"o",525441}}}),
 s(318434,290333,{b=1,f=31}),
 r(1251753,{b=1,itemID=250999,learnedAt=280,requireSkill=171,skillID=2937})}}),
 q(88884,{awp=16001,coords=14470504004260,lvl=47,qg=239831,r=2,sourceQuest=88917,g={

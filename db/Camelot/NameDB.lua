@@ -1528,6 +1528,7 @@ local ObjectNames = {
 	[524284] = "Highborne Tablet",
 	[524298] = "Highborne Tablet",
 	[524759] = "Sesspira's Hoard",
+	[525441] = "Wasp Nest",
 	[525677] = "Mark of the Queen",
 	[527828] = "Saria's Knapsack",
 	[554626] = "Lumber Pile",
