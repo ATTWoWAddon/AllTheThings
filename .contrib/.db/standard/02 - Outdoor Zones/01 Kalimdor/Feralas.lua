@@ -1263,7 +1263,6 @@ maproot(KALIMDOR, FERALAS, {
 						timeline = { ADDED_7_0_3 },
 					}),
 					--
-					i(52833),	-- Modified Soul Orb (QI!)
 				},
 			}),
 			q(25344, {	-- Ogre Abduction [H]
@@ -1287,7 +1286,6 @@ maproot(KALIMDOR, FERALAS, {
 						timeline = { ADDED_7_0_3 },
 					}),
 					--
-					i(52833),	-- Modified Soul Orb (QI!)
 				},
 			}),
 			q(27134, {	-- Ogre in the Field

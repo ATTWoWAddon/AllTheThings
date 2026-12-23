@@ -1363,7 +1363,6 @@ maproot(KALIMDOR, {
 								objective(1, {	-- 0/1 Wrathion's Journal delivered to MOTHER
 									provider = { "i", 170493 },	-- Wrathion's Journal
 								}),
-								i(170493),	-- Wrathion's Journal (QI!)
 							},
 						}),
 					}),

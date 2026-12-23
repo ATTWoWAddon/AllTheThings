@@ -100,8 +100,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(2, {	-- 0/1 Energized Arcana Vessel
 							provider = { "i", 198605 },	-- Energized Arcana Vessel
 						}),
-						i(198605),	-- Energized Arcana Vessel
-						i(192448),	-- Imbued Arcana Vessel
 					},
 				}),
 				q(70154, {	-- A Gateway to Somewhere
@@ -199,7 +197,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Waygate activated
 							provider = { "i", 200527 },	-- Enchanted Arcana Vessel
 						}),
-						i(200527),	-- Enchanted Arcana Vessel
 						crit(54641, {	-- Rusza'thar Reach
 							achievementID = 16292,	-- Mastering the Waygates
 						}),
@@ -224,7 +221,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Waygate activated
 							provider = { "i", 200556 },	-- Enchanted Arcana Vessel
 						}),
-						i(200556),	-- Enchanted Arcana Vessel
 						crit(54645, {	-- Skytop Observatory
 							achievementID = 16292,	-- Mastering the Waygates
 						}),
@@ -249,7 +245,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Waygate activated
 							provider = { "i", 200557 },	-- Enchanted Arcana Vessel
 						}),
-						i(200557),	-- Enchanted Arcana Vessel
 						crit(54639, {	-- Vakthros
 							achievementID = 16292,	-- Mastering the Waygates
 						}),
@@ -274,7 +269,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Waygate activated
 							provider = { "i", 200558 },	-- Enchanted Arcana Vessel
 						}),
-						i(200558),	-- Enchanted Arcana Vessel
 						crit(54642, {	-- Algeth'era
 							achievementID = 16292,	-- Mastering the Waygates
 						}),
@@ -299,7 +293,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Waygate activated
 							provider = { "i", 200560 },	-- Enchanted Arcana Vessel
 						}),
-						i(200560),	-- Enchanted Arcana Vessel
 						crit(54640, {	-- Eon's Fringe
 							achievementID = 16292,	-- Mastering the Waygates
 						}),
@@ -324,7 +317,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Waygate activated
 							provider = { "i", 199556 },	-- Enchanted Arcana Vessel
 						}),
-						i(199556),	-- Enchanted Arcana Vessel
 						crit(54643, {	-- Shady Sanctuary
 							achievementID = 16292,	-- Mastering the Waygates
 						}),
@@ -426,7 +418,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/1 Waygate activated
 							provider = { "i", 204438 },	-- Enchanted Arcana Vessel
 						}),
-						i(204438),	-- Enchanted Arcana Vessel
 					},
 				}),
 			}),

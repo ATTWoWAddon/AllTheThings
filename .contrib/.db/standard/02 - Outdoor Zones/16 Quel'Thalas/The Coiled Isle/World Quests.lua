@@ -212,7 +212,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 							{ "o", 615898 },	-- Swamp Apple
 						},
 					}),
-					i(260420),	-- Swamp Apple
 				},
 			}),
 			q(94967, {	-- Ki'clak Snack Attack
@@ -234,7 +233,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 						provider = { "n", 256872 },	-- Ki'clak <The Snip Snapper>
 						coord = { 69.2, 52.2, MAP.MIDNIGHT.THE_COILED_ISLE },
 					}),
-					i(267085),	-- Swirling Ectoplasm
 					ach(63633, {	-- A Stack of Snacks
 						coord = { 69.3, 52.3, MAP.MIDNIGHT.THE_COILED_ISLE },
 						cr = 256872,	-- Ki'clak <The Snip Shapper>

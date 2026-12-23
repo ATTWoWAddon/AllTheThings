@@ -666,7 +666,6 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 					objective(1, {	-- 0/4 Tend to mossy earthen
 						provider = { "i", 218353 },	-- Caustic Solvent
 					}),
-					i(218353),	-- Caustic Solvent (QI!)
 				},
 			}),
 			q(80689, {	-- Tending to Ausgazur
@@ -1308,7 +1307,6 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 					objective(1, {	-- 0/6 Trackers attached to fog beasts
 						provider = { "i", 219469 },	-- Fog Beast Tracker
 					}),
-					i(219469),	-- Fog Beast Tracker (QI!)
 				},
 			}),
 			q(81558, {	-- Unnatural Predators
@@ -1806,7 +1804,6 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 					objective(1, {	-- 0/6 Rescue Refinery Workers
 						provider = { "i", 218356 },	-- Healing Clay
 					}),
-					i(218356),	-- Healing Clay (QI!)
 				},
 			}),
 			q(79149, {	-- Rampage in the Refinery
@@ -2199,7 +2196,6 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				objective(1, {	-- 0/6 Flyers Handed Out
 					provider = { "i", 224417 },	-- Stack of Flyers
 				}),
-				i(224417),	-- Stack of Flyers (QI!)
 			},
 		}),
 		q(82956, {	-- To Opportunity Point

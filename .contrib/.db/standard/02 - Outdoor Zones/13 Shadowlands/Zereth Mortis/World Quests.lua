@@ -114,7 +114,6 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						provider = { "n", 182690 },	-- Octolus <Lidless Corrupter>
 						coord = { 47.4, 64.0, ZERETH_MORTIS },
 					}),
-					i(187999),	-- Fishing Portal
 				},
 			}),
 			q(65089, {	-- Frog'it

@@ -206,9 +206,6 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					provider = { "n", 181183 },	-- Highlord Bolvar Fordragon
 					coord = { 35.0, 64.7, ZERETH_MORTIS },
 					groups = appendGroups(bubbleDown({b=1},{	-- Quest reward versions are BoP
-						i(190968),	-- Genesis Fields Report (QI!)
-						i(190969),	-- Provis Flora Report (QI!)
-						i(190971),	-- Terrace of Formation Report (QI!)
 						i(188025),	-- Anthemic Links
 						i(188011),	-- Choral Sash
 						i(188033),	-- Harmonium Girdle

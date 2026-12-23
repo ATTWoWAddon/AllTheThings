@@ -846,7 +846,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							},
 							coord = { 55.6, 69.3, THALDRASZUS },
 						}),
-						i(191405),	-- Alvi's "Ledger" [book]
 					},
 				}),
 				q(66100, {	-- Supplying in Weight
@@ -1648,9 +1647,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							},
 							coord = { 43.5, 81.1, THALDRASZUS },
 						}),
-						i(200463),	-- Mistyvale Map: Black Market Auction House
-						i(200462),	-- Mistyvale Map: Butterfly Garden
-						i(200461),	-- Mistyvale Map: Training Grounds
 					},
 				}),
 				q(70838, {	-- Rebels With a Cause
@@ -1796,7 +1792,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							objective(1, {	-- 0/8 Rebels captured
 								provider = { "i", 202855 },	-- Maldra's Ring of Elemental Binding
 							}),
-							i(202855),	-- Maldra's Ring of Elemental Binding
 						},
 					}),
 					q(72415, {	-- Rebel Rousing Writings
@@ -1834,11 +1829,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 									{ "o", 385002 },	-- Rebel Writings
 								},
 							}),
-							i(202702),	-- The Dragonkin Voice 1: A Dragonkin's Worth
-							i(202699),	-- The Dragonkin Voice 2: 100 Centuries Abandoned
-							i(202700),	-- The Dragonkin Voice 3: 100 Centuries Independent
-							i(202698),	-- The Dragonkin Voice 4: Might & Right
-							i(202701),	-- The Dragonkin Voice 5: The Rebel Code
 						},
 					}),
 					q(72416, {	-- Temporary Accommodations
@@ -1884,7 +1874,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							objective(1, {	-- 0/1 Belaphon confronted
 								provider = { "i", 203390 },	-- Maldra's Ring of Elemental Binding
 							}),
-							i(203390),	-- Maldra's Ring of Elemental Binding
 						},
 					}),
 					q(72421, {	-- The Quill to Power
@@ -1906,7 +1895,6 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 							objective(1, {	-- 0/12 Rebels informed of coming changes
 								provider = { "i", 203383 },	-- Notes on Dragonkin Equality
 							}),
-							i(203383),	-- Notes on Dragonkin Equality
 						},
 					}),
 					q(75230, {	-- Reconcilable Dissidents

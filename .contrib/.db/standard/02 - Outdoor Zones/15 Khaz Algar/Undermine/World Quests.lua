@@ -217,7 +217,6 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 					objective(1, {	-- 0/8 Sample Potions given
 						provider = { "i", 231900 },	-- Sample Potion
 					}),
-					i(231900),	-- Sample Potion (QI!)
 				},
 			}),
 			q(85500, {	-- Hazardous Waste

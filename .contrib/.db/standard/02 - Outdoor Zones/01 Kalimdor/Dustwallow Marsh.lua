@@ -1909,7 +1909,6 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 					objective(1, {	-- 0/6 Raptors Captured
 						provider = { "i", 33069 },	-- Sturdy Rope
 					}),
-					i(33069),	-- Sturdy Rope (QI!)
 				},
 			}),
 			q(11146, {	-- Raptor Captor
@@ -3254,7 +3253,6 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 						timeline = { ADDED_7_0_3 },
 					}),
 					--
-					i(33070),	-- Raptor Bait (QI!)
 				},
 			}),
 			q(11147, {	-- Unleash the Raptors

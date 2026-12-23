@@ -889,7 +889,6 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 								provider = { "i", 205994 },	-- Tome of the Earth-Warder
 								cr = 201668,	-- Neltharion
 							}),
-							i(205994),	-- Tome of the Earth-Warder (N)
 						},
 					}),
 				}),
@@ -941,7 +940,6 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 								provider = { "i", 205996 },	-- Tome of the Earth-Warder
 								cr = 201668,	-- Neltharion
 							}),
-							i(205996),	-- Tome of the Earth-Warder (H)
 						},
 					}),
 				}),
@@ -979,7 +977,6 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 								provider = { "i", 205997 },	-- Tome of the Earth-Warder
 								cr = 201668,	-- Neltharion
 							}),
-							i(205997),	-- Tome of the Earth-Warder
 						},
 					}),
 				}),

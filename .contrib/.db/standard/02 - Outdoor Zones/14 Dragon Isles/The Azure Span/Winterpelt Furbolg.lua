@@ -45,7 +45,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, { header(HEADERS.Faction, FACTION_WINTERPE
 						provider = { "n", 199303 },	-- Winterpelt Forager
 						coord = { 67.6, 17.2, THE_AZURE_SPAN },
 					}),
-					i(202246),	-- Winterpelt Jewelry
 				},
 			}),
 			q(72588, {	-- Primalist Pillagers

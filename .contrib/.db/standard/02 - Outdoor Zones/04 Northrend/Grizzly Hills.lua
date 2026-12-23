@@ -135,7 +135,6 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						objective(1, {	-- 0/10 Charge Level
 							provider = { "i", 36936 },	-- Golem Control Unit
 						}),
-						i(36936),	-- Golem Control Unit (QI!)
 					},
 				}),
 				q(12198, {	-- ... Or Maybe We Don't (H)

@@ -867,7 +867,6 @@ maproot(KHAZ_ALGAR, {
 						i(223461),	-- Algari Warden's Helm
 						i(223443),	-- Algari Warden's Hood
 						i(223438),	-- Algari Warden's Vestment
-						i(217309),	-- Arathi Warhorn (QI!)
 					},
 				}),
 				q(78950, {	-- Cutting Off the Legs

@@ -616,7 +616,6 @@ maproot(KUL_TIRAS, MECHAGON, {
 					i(169593, {	-- Large Storage Fragment
 						description = "Dropped by mobs in Junkwatt Depot once '|cffffffffDiscs of Norgannon|r' has been completed the same day.\n\nThis appears to have a lower droprate than the other three discs.",
 					}),
-					i(169474),	-- Corrupted Data Disc
 				},
 			}),
 			q(56328, {	-- Do Not Drink	-- 56329 also popped. Possibly a daily?

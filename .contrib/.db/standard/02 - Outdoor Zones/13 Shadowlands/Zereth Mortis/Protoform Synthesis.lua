@@ -173,7 +173,6 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 								{ 71.3, 27.8, ZERETH_MORTIS },
 							},
 						}),
-						i(189500),	-- Cervid Lattice
 						i(189457),	-- Schematic: Deathrunner (RECIPE!)
 					},
 				}),

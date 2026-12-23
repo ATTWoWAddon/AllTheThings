@@ -486,7 +486,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						objective(1, {	-- 0/12 Banners planted in Djaradin Corpses
 							provider = { "i", 193915 },	-- Flag of the Black Dragonflight
 						}),
-						i(193915),	-- Flag of the Black Dragonflight
 					},
 				}),
 				q(65840, {	-- Same as the Old Boss

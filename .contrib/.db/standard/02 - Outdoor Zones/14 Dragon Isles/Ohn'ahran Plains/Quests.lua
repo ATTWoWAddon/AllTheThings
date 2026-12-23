@@ -958,7 +958,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						objective(1, {	-- 0/6 Wild Bushfruit
 							provider = { "i", 192743 },	-- Wild Bushfruit
 						}),
-						i(192743),	-- Wild Bushfruit
 					},
 				}),
 				q(65770, {	-- A Promise Is A Promise
@@ -1068,7 +1067,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						i(191085),	-- Perfectly Tender Turtle Meat (QI!)
 						i(191084),	-- Reptilian Eggshell (QI!)
 						i(191083),	-- Sourbloom (QI!)
-						i(192098),	-- Herbed Turtle Meat
 					},
 				}),
 				q(65905, {	-- More Than Weeds
@@ -1366,9 +1364,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 								189928,	-- Ukhel Gravestirrer
 							},
 						}),
-						i(198074),	-- Josanak, the Certain Victory
-						i(198073),	-- Karha, the Serene Wind
-						i(198075),	-- Tsegzaya, the Brambled Bow
 					},
 				}),
 				q(66655, {	-- Reagents of De-Necromancy
@@ -1697,7 +1692,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							provider = { "n", 186334 },	-- Hypoxicron
 							coord = { 60.8, 17.4, OHNAHRAN_PLAINS },
 						}),
-						i(193601),	-- The Black Locus
 					},
 				}),
 				q(66700, {	-- The Black Locus
@@ -2060,9 +2054,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							objective(3, {	-- 0/1 Tauren Necklace
 								provider = { "i", 202414 },	-- Tauren Necklace
 							}),
-							i(202405),	-- Bloody Axe
-							i(202414),	-- Tauren Necklace
-							i(202415),	-- Unique Headdress
 						},
 					}),
 					q(74946, {	-- A Place of Refuge
@@ -2091,7 +2082,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 							objective(1, {	-- 0/15 Shikaar Banners planted
 								provider = { "i", 203470 },	-- Shikaar Banners
 							}),
-							i(203470),	-- Shikaar Banners
 						},
 					}),
 					q(72599, {	-- Joint Rescue Operation
@@ -2365,10 +2355,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						provider = { "i", 193060 },	-- Ongke the Ottuk
 					}),
 					i(198039),	-- Rock of Appreciation (TOY!)
-					i(193059),	-- Raidu the Rabbit
-					i(193062),	-- Taichek the Timbertooth
-					i(193061),	-- Dumen the Duckling
-					i(193060),	-- Ongke the Ottuk
 				},
 			}),
 			q(71027, {	-- WANTED: Mara'nar the Thunderous

@@ -496,7 +496,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 						objective(2, {	-- 0/8 Suffusion Supplies destroyed
 							provider = { "i", 208184 },	-- Dreamy Dust
 						}),
-						i(208184),	-- Dreamy Dust (QI!)
 					},
 				}),
 				q(76329, {	-- In and Out Scout
@@ -1130,7 +1129,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					objective(1, {	-- 0/8 Weakened podlings transmogrified
 						provider = { "i", 210227 },	-- Q'onzu's Faerie Feather
 					}),
-					i(210227),	-- Q'onzu's Faerie Feather (QI!)
 				},
 			}),
 			q(78066, {	-- The Answers You've Earned

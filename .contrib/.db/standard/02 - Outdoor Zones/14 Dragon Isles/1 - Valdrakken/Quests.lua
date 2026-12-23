@@ -422,7 +422,6 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					objective(1, {	-- 0/1 Resplendent Gemstone
 						provider = { "i", 201793 },	-- Resplendent Gemstone
 					}),
-					i(201793),	-- Resplendent Gemstone
 				},
 			}),
 			------ 10.2.6

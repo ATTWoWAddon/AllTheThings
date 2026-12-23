@@ -59,7 +59,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 								192961,	-- Ayanga
 							},
 						}),
-						i(198138),	-- Lightning-Infused Rock
 					},
 				}),
 				q(70146, {	-- Highlands Rebuttal

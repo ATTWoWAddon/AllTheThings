@@ -217,7 +217,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 					objective(1, {	-- 0/5 Vigilant Nestguard corpses collected
 						provider = { "i", 216664 },	-- Threadling Lure
 					}),
-					i(216664),	-- Threading Lure (QI!)
 				},
 			}),
 			q(82266, {	-- Tower Washing Simulator

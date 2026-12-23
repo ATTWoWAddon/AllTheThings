@@ -185,7 +185,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 							},
 							coord = { 28.9, 56.8, THE_FORBIDDEN_REACH },
 						}),
-						i(203656),	-- Odd Device
 					},
 				}),
 				q(74443, {	-- Is Another Dragon's Treasure?
@@ -211,7 +210,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 							},
 							coord = { 29.9, 54.2, THE_FORBIDDEN_REACH },
 						}),
-						i(203381),	-- Sealed Letter to Neltharion
 					},
 				}),
 				q(74983, {	-- Authentic Authorization
@@ -235,7 +233,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 								{ 31.0, 55.9, THE_FORBIDDEN_REACH },
 							},
 						}),
-						i(204305),	-- Neltharion-Signed Notes
 					},
 				}),
 				q(74984, {	-- Authentic Authorization
@@ -325,7 +322,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 								{ "o", 385743 },	-- Recipe Pages
 							},
 						}),
-						i(202294),	-- Recipe Pages
 						-- Still available from Quest, but since 10.2 its also buyable from a vendor
 						-- #if BEFORE 10.2.0
 						i(202196),	-- Zskera Vault Key
@@ -369,10 +365,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 							},
 							coord = { 30.2, 58.1, THE_FORBIDDEN_REACH },
 						}),
-						i(204208),	-- Primordial Earth Core
-						i(204209),	-- Primordial Flame Core
-						i(204210),	-- Primordial Storm Core
-						i(204212),	-- Primordial Water Core
 						i(203701),	-- Neltharion Gift Token
 						-- Still available from Quest, but since 10.2 its also buyable from a vendor
 						-- #if BEFORE 10.2.0
@@ -407,8 +399,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 							},
 							coord = { 29.2, 58.0, THE_FORBIDDEN_REACH },
 						}),
-						i(204353),	-- Primordial Jeweler's Kit
-						i(204685),	-- Primordial Anvil
 					},
 				}),
 				-- Evoker Tablets

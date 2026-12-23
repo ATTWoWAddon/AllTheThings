@@ -926,7 +926,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						i(194360),	-- Expedition Mercenary's Belt
 						i(194359),	-- Expedition Researcher's Sash
 						i(194361),	-- Field Scout's Belt
-						i(191131),	-- Oathstone Fragment
 					},
 				}),
 				q(66056, {	-- Forging A New Future
@@ -1326,7 +1325,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						objective(1, {	-- 0/1 Photograph Dervishian near the Proto-Dragon Skeleton
 							provider = { "i", 192465 },	-- Wulferd's Award-Winning Camera
 						}),
-						i(192465),	-- Wulferd's Award-Winning Camera
 					},
 				}),
 			}),
@@ -1426,7 +1424,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						objective(1, {	-- 0/8 Injured Hornstriders healed
 							provider = { "i", 194434 },	-- Pungent Salve
 						}),
-						i(194434),	-- Pungent Salve
 					},
 				}),
 				q(66892, {	-- Deluge Dilemma
@@ -2057,7 +2054,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					objective(1, {	-- 0/8 Glittery Streams siphoned
 						provider = { "i", 200747 },	-- Zikkori's Water Siphoning Device
 					}),
-					i(200747),	-- Zikkori's Water Siphoning Device
 				},
 			}),
 			q(66998, {	-- Fighting Fire with... Water

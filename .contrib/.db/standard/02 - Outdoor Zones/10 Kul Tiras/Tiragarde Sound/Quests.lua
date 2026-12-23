@@ -2221,8 +2221,6 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						coord = { 78.6, 77.6, TIRAGARDE_SOUND },
 						cr = 126774,	-- Irontide Trickshot <Irontide Raiders>
 					}),
-					i(152719),	-- Azerite Cutlass (QI!)
-					i(152720),	-- Trickshot's Azerite Powder Horn (QI!)
 					i(155077),	-- Ashvane Captain's Cutlass
 					i(155071),	-- Salty Dog's Harpoon
 					i(155080),	-- Seafury Tamer

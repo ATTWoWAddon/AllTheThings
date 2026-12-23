@@ -146,7 +146,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						objective(1, {	-- 0/6 Allies healed
 							provider = { "i", 203731 },	-- Enchanted Bandage
 						}),
-						i(203731),	-- Enchanted Bandage
 					},
 				}),
 				q(75168, {	-- Air Control

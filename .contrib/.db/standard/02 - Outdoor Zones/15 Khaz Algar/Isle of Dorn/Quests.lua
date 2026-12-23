@@ -170,7 +170,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 					objective(1, {	-- 0/5 Damaged Arcane Relics destroyed
 						provider = { "i", 211535 },	-- Scroll of Shattering
 					}),
-					i(211535),	-- Scroll of Shattering (QI!)
 				},
 			}),
 			q(78533, {	-- Secure the Beach
@@ -423,7 +422,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 					objective(1, {	-- 0/10 Orders distributed
 						provider = { "i", 213271 },	-- Work Orders
 					}),
-					i(213271),	-- Work Orders (QI!)
 				},
 			}),
 			q(80022, {	-- Calling the Stormriders
@@ -609,7 +607,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 						provider = { "n", 217670 },	-- Rotbark the Unfelled
 						coord = { 52.8, 69.4, ISLE_OF_DORN },
 					}),
-					i(215142),	-- Freydrin's Shillelagh (QI!)
 					i(219769),	-- Sporefused Chainmail
 					i(219767),	-- Sporefused Cowl
 					i(219768),	-- Sporefused Greaves
@@ -1460,7 +1457,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 						coord = { 59.6, 29.8, ISLE_OF_DORN },
 						cr = 224372,	-- Nightshade Abductor
 					}),
-					i(224104),	-- Flashfire Thurible (QI!)
 				},
 			}),
 			q(80214, {	-- A Time to Kill at the Lumber Mill
@@ -1743,7 +1739,6 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 					},
 					coord = { 61.6, 70.1, ISLE_OF_DORN },
 				}),
-				i(225886),	-- Shattered Relic Fragments
 			},
 		}),
 		q(79213, {	-- The Anachronism

@@ -43,7 +43,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 								provider = { "n", 210306 },	-- Phebis of the Burning Sea
 								coord = { 69.2, 82.2, EMERALD_DREAM },
 							}),
-							i(208983),	-- Yvelyn''s Assistance (QI!)
 						},
 					}),
 					q(76519, {	-- All The Children
@@ -258,7 +257,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 							objective(1, {	-- 0/8 Podlings Transmogrified
 								provider = { "i", 210227 },	-- Q'onzu's Faerie Feather
 							}),
-							i(210227),	-- Q'onzu's Faerie Feather (QI!)
 						},
 					}),
 					q(77756, {	-- Flight of the Dragons
@@ -449,7 +447,6 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 							objective(1, {	-- 0/8 Cantankerous Turtles Mollified
 								provider = { "i", 211302 },	-- Slumberfruit
 							}),
-							i(211302),	-- Slumberfruit (QI!)
 						},
 					}),
 				})),

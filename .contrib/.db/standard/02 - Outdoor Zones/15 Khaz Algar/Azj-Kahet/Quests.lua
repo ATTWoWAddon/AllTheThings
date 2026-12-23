@@ -463,7 +463,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 					objective(1, {	-- 0/6 Battleshells retrieved
 						provider = { "i", 213392 },	-- Scent Grenade
 					}),
-					i(213392),	-- Smoke Grenade (QI!)
 				},
 			}),
 			q(79121, {	-- Bug Test
@@ -1036,7 +1035,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 					objective(1, {	-- 0/15 Debugger Hat Tests
 						provider = { "i", 213629 },	-- Debugger Hat
 					}),
-					i(213629),	-- Debugger Hat (QI!)
 				},
 			}),
 			q(79538, {	-- Smelly Shrubberies
@@ -1069,7 +1067,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						provider = { "o", 421784 },	-- Niffen Protection Incense
 						coord = { 76.7, 58.8, AZJ_KAHET },
 					}),
-					i(219392),	-- Flameflow 7000 (QI!)
 				},
 			}),
 		}),
@@ -1651,7 +1648,6 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 					objective(1, {	-- 0/1 Breastplate and Tinderbox placed in forge
 						provider = { "i", 223515 },	-- Breastplate and Tinderbox
 					}),
-					i(223515),	-- Breastplate and Tinderbox (QI!)
 					i(223444),	-- Arathi Defender's Breeches
 					i(223462),	-- Honorable Arathi Breastplate
 					i(223450),	-- Honored Soldier's Chainmail

@@ -800,7 +800,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									provider = { "i", 139319 },	-- The Raven's Eye
 									cr = 98970,	-- Latosius
 								}),
-								i(139319),	-- The Raven's Eye
 							},
 						}),
 						q(42680, {	-- Deciphering the Letter

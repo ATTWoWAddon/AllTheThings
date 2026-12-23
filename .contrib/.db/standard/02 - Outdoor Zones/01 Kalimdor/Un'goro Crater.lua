@@ -1285,7 +1285,6 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 					objective(1, {	-- 0/1 Desconstruct the Broken Darkspear
 						provider = { "i", 142389 },	-- Broken Darkspear
 					}),
-					i(142389),	-- Broken Darkspear (QI!)
 				},
 			}),
 			q(24730, {	-- Roll the Bones

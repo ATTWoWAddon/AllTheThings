@@ -887,7 +887,6 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					objective(1, {	-- 0/1 Return to Stormwind
 						provider = { "i", 183185 },	-- Chromie's Scroll
 					}),
-					i(183185),	-- Chromie's Scroll (A) (QI!)
 				},
 			}),
 			q(47202, {	-- A Personal Message

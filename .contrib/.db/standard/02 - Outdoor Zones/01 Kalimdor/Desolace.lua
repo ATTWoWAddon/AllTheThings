@@ -776,7 +776,6 @@ maproot(KALIMDOR, DESOLACE, {
 					}),
 					i(55911),	-- Stubborn Legguards
 					--
-					i(49166),	-- Spear of the Kolkar Khan (QI!)
 				},
 			}),
 			q(14339, {	-- Delivery Device
@@ -914,7 +913,6 @@ maproot(KALIMDOR, DESOLACE, {
 					objective(1, {	-- 0/1 Raging Vortex Created
 						provider = { "i", 48110 },	-- Vortex Gem
 					}),
-					i(48110),	-- Vortex Gem (QI!)
 				},
 			}),
 			q(5421, {	-- Fish in a Bucket
@@ -1987,7 +1985,6 @@ maproot(KALIMDOR, DESOLACE, {
 					objective(1, {	-- 0/5 Cenarion Seeds planted
 						provider = { "i", 49150 },	-- Cenarion Seeds
 					}),
-					i(49150),	-- Cenarion Seeds (QI!)
 				},
 			}),
 			q(14358, {	-- Ten Pounds of Flesh (A)

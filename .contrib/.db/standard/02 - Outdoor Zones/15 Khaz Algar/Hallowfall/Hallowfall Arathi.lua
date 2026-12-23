@@ -355,7 +355,6 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 								objective(2, {	-- 0/1 Dirt-Cracker Pick used
 									provider = { "i", 215467 },	-- Dirt-Cracker Pick
 								}),
-								i(215467),	-- Dirt-Cracker Pick (QI!)
 							},
 						}),
 						q(78657, {	-- The Midnight Sentry
@@ -568,7 +567,6 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 										{ "o", 403458 },	-- Dauntless Draught
 									},
 								}),
-								i(219198),	-- Attica's Cave Torch (QI!)
 							},
 						}),
 						q(78972, {	-- Harvest Havoc
@@ -598,7 +596,6 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 								objective(2, {	-- 0/40 Contaminated Goo washed away
 									provider = { "i", 211942 },	-- Water Hose
 								}),
-								i(211942),	-- Water Hose (QI!)
 							},
 						}),
 						q(78589, {	-- Invasive Cuisine
@@ -625,7 +622,6 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 									provider = { "n", 215107 },	-- Demoralized Recruit
 									coord = { 63.6, 25.8, HALLOWFALL },
 								}),
-								i(211872),	-- Patrol Torch (QI!)
 							},
 						}),
 						q(82995, {	-- Nerubian Device

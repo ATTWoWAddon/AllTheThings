@@ -295,7 +295,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 									objective(3, {	-- 0/1 Tyrhold Conduit
 										provider = { "i", 198355 },	-- Tyrhold Conduit
 									}),
-									i(198355),	-- Tyrhold Conduit
 								}
 							}),
 							q(67076, {	-- A Spark of Discovery

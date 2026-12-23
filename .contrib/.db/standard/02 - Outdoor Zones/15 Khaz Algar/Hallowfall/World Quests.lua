@@ -277,7 +277,6 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						provider = { "n", 226065 },	-- Hollow Gigantobella
 						coord = { 70.8, 34.6, HALLOWFALL },
 					}),
-					i(225555),	-- Periapt of Pure Flame (QI!)
 				},
 			}),
 			q(82288, {	-- Work Hard, Play Hard

@@ -721,7 +721,6 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 						provider = { "i", 69956 },	-- Blind Cavefish
 					}),
 					i(67414),	-- Bag of Shiny Things
-					i(69956),	-- Blind Cavefish
 				},
 			}),
 			q(1195, {	-- The Sacred Flame (1/3)

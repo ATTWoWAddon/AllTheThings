@@ -341,8 +341,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 						},
 						coord = { 43.6, 62.3, THE_FORBIDDEN_REACH },
 					}),
-					i(204561),	-- Primalist Cache Key
-					i(204852),	-- Primalist Scriptures
 				},
 			}),
 			-- Iskaara
@@ -590,7 +588,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 						provider = { "n", 200488 },	-- Farscale Tidelord
 						coord = { 74.6, 66.8, THE_FORBIDDEN_REACH },
 					}),
-					i(202361),	-- Farscale Supplies
 				},
 			}),
 			q(73715, {	-- Driftwood Derby
@@ -615,7 +612,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 						provider = { "i", 202364 },	-- Everburning Ember
 						cr = 200911,	-- Volcanakk
 					}),
-					i(202364),	-- Everburning Ember
 				},
 			}),
 			q(73178, {	-- Hands Off Our Booty!
@@ -785,7 +781,6 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 						provider = { "n", 200583 },	-- Primal Stormtalon
 						coord = { 63.2, 54.0, THE_FORBIDDEN_REACH },
 					}),
-					i(202642),	-- Proto-Killing Spear
 				},
 			}),
 			q(75026, {	-- Up to the Highest Height!

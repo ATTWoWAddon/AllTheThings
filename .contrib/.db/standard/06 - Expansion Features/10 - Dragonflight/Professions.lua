@@ -111,7 +111,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					--
 					i(198151),	-- Cracked Heart in a Bottle++
 					i(194746),	-- Thomas's Empty Bottle
-					i(194714),	-- Miguel's Gift
 					i(198084),	-- Miguel's Gift
 					-- Recipes
 					r(377978,{u=TRAINING}),	-- Heart in a Bottle (ALCHEMY)
@@ -232,7 +231,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						cr = 193676,	-- Thousandmile <The Elderbull>
 					}),
 					i(191784),	-- Dragon Shard of Knowledge
-					i(198137),	-- Esoteric Dragon Shard of Knowledge
 				},
 			}),
 			q(69919, {	-- A Craft in Need
@@ -505,7 +503,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							provider = { "i", 200120 },	-- Irideus' Power Core
 						}),
 						i(199197),	-- Bottled Essence
-						i(200120),	-- Irideus' Power Core
 					},
 				}),
 				q(70900, {	-- Innovating the Engine

@@ -177,7 +177,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 192721 },	-- Eastern Arcane Distortation
 						}),
 						i(191953),	-- Bag of Helpful Goods
-						i(191952),	-- Ley Scepter
 					},
 				}),
 				q(65702, {	-- Driven Mad
@@ -607,10 +606,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							},
 							coord = { 13.9, 49.4, THE_AZURE_SPAN },
 						}),
-						i(194120),	-- Decorated Teapot
-						i(194121),	-- Handcrafted Boat
-						i(194115),	-- Stone Sculpture
-						i(194119),	-- Ornamented Shield
 					},
 				}),
 				q(65850, {	-- The Cycle of the Sea
@@ -1741,7 +1736,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						objective(1, {	-- 0/1 Ice Cold Antidote administered
 							provider = { "i", 199930 },	-- Ice Cold Antidote
 						}),
-						i(199930),	-- Ice Cold Antidote
 					},
 				}),
 				q(70859, {	-- What the Guardian Beholds
@@ -1845,7 +1839,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 						objective(1, {	-- 0/3 Anomalies Recorded
 							provider = { "i", 191909 },	-- R.A.D.
 						}),
-						i(191909),	-- R.A.D
 					},
 				}),
 				q(66352, {	-- What the Enemy Knows
@@ -1898,7 +1891,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 189236 },	-- Lathos Sunband
 							coord = { 65.6, 60.8, THE_AZURE_SPAN },
 						}),
-						i(192110),	-- R.A.D.D.E.R
 					},
 				}),
 				q(66426, {	-- Running Out of Time
@@ -2134,7 +2126,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							provider = { "n", 192593 },	-- Azure Defender
 							coord = { 46.0, 38.8, THE_AZURE_SPAN },
 						}),
-						i(192471),	-- Arch Instructor's Wand
 					},
 				}),
 			}),
@@ -2481,9 +2472,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 								},
 								coord = { 64.4, 15.1, THALDRASZUS },
 							}),
-							i(202240),	-- Tome of Fanciful Spheres
-							i(202241),	-- Tome of Rolling
-							i(202242),	-- Tome of Sticking
 						},
 					}),
 					q(72933, {	-- Rolling Out
@@ -2729,8 +2717,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 									},
 									coord = { 33.8, 84.1, THE_CAPE_OF_STRANGLETHORN },
 								}),
-								i(202281),	-- Gold Ingot
-								i(202284),	-- Worn Brass Key
 							},
 						}),
 						q(72534, {	-- Settled With the Baron
@@ -2807,7 +2793,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 										{ 88.7, 56.4, CRYSTALSONG_FOREST },
 									},
 								}),
-								i(202044),	-- Crystal Focus Fragment
 							},
 						}),
 						q(72679, {	-- An Arcane Requiem
@@ -3153,8 +3138,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 									},
 									coord = { 67.1, 11.8, THALDRASZUS },
 								}),
-								i(203184),	-- Malygos's Lingering Essence
-								i(203183),	-- Sindragosa's Lingering Essence
 							},
 						}),
 						q(72949, {	-- Swiftly to the Archives
@@ -3271,7 +3254,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 								objective(1, {	-- 0/20 Ephemeral Sand
 									provider = { "i", 202703 },	-- Ephemeral Sand
 								}),
-								i(202703),	-- Ephemeral Sand
 							},
 						}),
 						q(73198, {	-- Forget Her Not
@@ -3297,8 +3279,6 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 									},
 									coord = { 19.8, 47.9, OHNAHRAN_PLAINS },
 								}),
-								i(203913),	-- Blossoming Manaheart
-								i(203855),	-- Fragile Manaheart
 							},
 						}),
 						q(73199, {	-- Rhapsody in Blue
