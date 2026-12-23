@@ -158,6 +158,7 @@ index.
 | Suite | Behavior and source |
 | --- | --- |
 | [database-root-check.lua](../../tests/database-root-check.lua) | [Database membership][cache] excludes hidden lists, window copies, and parent cycles, and resets when the root changes. |
+| `cost-heirloom-tokens.lua` | Upgrade tokens of Heirlooms are only a cost when the upgrades are collected |
 | [item-no-costs.lua](../../tests/item-no-costs.lua) | [Item cost lookups](../../src/Classes/Item.lua) cache matches by variant and remember misses without allocating a [cache entry](../../src/Classes/base.lua) or losing other fields. |
 | [gather-source-refs.lua](../../tests/gather-source-refs.lua) | [Source lookups][cache] distinguish `gather`, a lone `select`, and `symselector` references. |
 | [fill-sub-fillers.lua](../../tests/fill-sub-fillers.lua) | [Sub-Fillers](../../src/Modules/Fill.lua) follow their parent in order and require both settings to be enabled in the same scope. |

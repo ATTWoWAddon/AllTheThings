@@ -143,8 +143,12 @@ setmetatable(GroupFilledWithMissingCollectibles, { __index = function(t,ref)
 	t[hash] = false
 	local hasFilledCollectibles
 	local clone = CreateObject(ref, true)
+	-- only what gets filled in counts, the content of the group itself was checked before. Without its own (empty) content
+	-- the clone of a wrapped Thing uses the content of the Thing which it wraps: the unlock of a Heirloom made its upgrade
+	-- tokens a cost, even when upgrades are not collected
+	clone.g = {}
 	FillGroups(clone, CostLinkedFillOptions)
-	if clone.g then
+	if #clone.g > 0 then
 		hasFilledCollectibles = CheckCollectible(clone)
 		-- app.PrintDebug("fill.g",ref.hash,hasFilledCollectibles)
 	end
