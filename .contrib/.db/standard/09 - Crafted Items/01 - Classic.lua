@@ -1029,6 +1029,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			i(156930, {	-- Rich Illusion Dust
+				cost = { { "i", 16204, 3 } },	-- 3x Light Illusion Dust
 				timeline = { ADDED_7_3_5 },
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
@@ -1067,6 +1068,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			i(16203, {	-- Greater Eternal Essence
+				cost = { { "i", 16202, 3 } },	-- 3x Lesser Eternal Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear.",
 				-- #elseif BEFORE WOD
@@ -1081,6 +1083,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			i(10939, {	-- Greater Magic Essence
+				cost = { { "i", 10938, 3 } },	-- 3x Lesser Magic Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) and rare (blue) qualities of vanilla gear below max unscaled ilvl. You can also buy Lesser Magic Essences from enchanting suppliers and use them to create Greater Magic Essence.",
 				-- #elseif BEFORE WOD
@@ -1817,7 +1820,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						i(2996),	-- Bolt of Linen Cloth
 						i(2997),	-- Bolt of Woolen Cloth
 						i(858),	-- Lesser Healing Potion
-						i(2318),	-- Light Leather
+						i(2318, {	-- Light Leather
+							-- #if AFTER WOD
+							cost = { { "i", 2934, 3 } },	-- 3x Ruined Leather Scraps
+							-- #endif
+						}),
 						i(2319),	-- Medium Leather
 						i(2455),	-- Minor Mana Potion
 					},]]
@@ -2191,208 +2198,178 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 					timeline = { REMOVED_4_0_3 }
 				}),
 				i(13468),	-- Black Lotus
-				i(8839),	-- Blindweed
-				i(108336, {	-- Blindweed Stem
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(8839),	-- Blindweed
-					},
+				i(8839, {	-- Blindweed
+					-- #if AFTER WOD
+					cost = { { "i", 108336, 10 } },	-- 10x Blindweed Stem
+					-- #endif
 				}),
-				i(2450),	-- Briarthorn
-				i(108320, {	-- Briarthorn Bramble
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(2450),	-- Briarthorn
-					},
+				i(108336, { timeline = { ADDED_6_0_2 } }),	-- Blindweed Stem
+				i(2450, {	-- Briarthorn
+					-- #if AFTER WOD
+					cost = { { "i", 108320, 10 } },	-- 10x Briarthorn Bramble
+					-- #endif
 				}),
-				i(2453),	-- Bruiseweed
-				i(108322, {	-- Bruiseweed Stem
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(2453),	-- Bruiseweed
-					},
+				i(108320, { timeline = { ADDED_6_0_2 } }),	-- Briarthorn Bramble
+				i(2453, {	-- Bruiseweed
+					-- #if AFTER WOD
+					cost = { { "i", 108322, 10 } },	-- 10x Bruiseweed Stem
+					-- #endif
 				}),
-				i(3819),	-- Dragon's Teeth [CATA+] / Wintersbite
-				i(108329, {	-- Dragon's Teeth Stem
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3819),	-- Dragon's Teeth
-					},
+				i(108322, { timeline = { ADDED_6_0_2 } }),	-- Bruiseweed Stem
+				i(3819, {	-- Dragon's Teeth [CATA+] / Wintersbite
+					-- #if AFTER WOD
+					cost = { { "i", 108329, 10 } },	-- 10x Dragon's Teeth Stem
+					-- #endif
 				}),
+				i(108329, { timeline = { ADDED_6_0_2 } }),	-- Dragon's Teeth Stem
 				i(13463, {	-- Dreamfoil
+					-- #if AFTER WOD
+					cost = { { "i", 108339, 10 } },	-- 10x Dreamfoil Blade
+					-- #endif
 					providers = {
 						-- #if BEFORE CATA
 						-- #endif
 					},
 				}),
-				i(108339, {	-- Dreamfoil Blade
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(13463),	-- Dreamfoil
-					},
+				i(108339, { timeline = { ADDED_6_0_2 } }),	-- Dreamfoil Blade
+				i(2449, {	-- Earthroot
+					-- #if AFTER WOD
+					cost = { { "i", 108319, 10 } },	-- 10x Earthroot Stem
+					-- #endif
 				}),
-				i(2449),	-- Earthroot
-				i(108319, {	-- Earthroot Stem
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(2449),	-- Earthroot
-					},
+				i(108319, { timeline = { ADDED_6_0_2 } }),	-- Earthroot Stem
+				i(3818, {	-- Fadeleaf
+					-- #if AFTER WOD
+					cost = { { "i", 108328, 10 } },	-- 10x Fadeleaf Petal
+					-- #endif
 				}),
-				i(3818),	-- Fadeleaf
-				i(108328, {	-- Fadeleaf Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3818),	-- Fadeleaf
-					},
+				i(108328, { timeline = { ADDED_6_0_2 } }),	-- Fadeleaf Petal
+				i(4625, {	-- Firebloom
+					-- #if AFTER WOD
+					cost = { { "i", 108332, 10 } },	-- 10x Firebloom Petal
+					-- #endif
 				}),
-				i(4625),	-- Firebloom
-				i(108332, {	-- Firebloom Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(4625),	-- Firebloom
-					},
+				i(108332, { timeline = { ADDED_6_0_2 } }),	-- Firebloom Petal
+				i(8845, {	-- Ghost Mushroom
+					-- #if AFTER WOD
+					cost = { { "i", 108337, 10 } },	-- 10x Ghost Mushroom Cap
+					-- #endif
 				}),
-				i(8845),	-- Ghost Mushroom
-				i(108337, {	-- Ghost Mushroom Cap
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(8845),	-- Ghost Mushroom
-					},
-				}),
+				i(108337, { timeline = { ADDED_6_0_2 } }),	-- Ghost Mushroom Cap
 				i(13464, {	-- Golden Sansam
+					-- #if AFTER WOD
+					cost = { { "i", 108340, 10 } },	-- 10x Golden Sansam Leaf
+					-- #endif
 					providers = {
 						-- #if BEFORE CATA
 						-- #endif
 					},
 				}),
-				i(108340, {	-- Golden Sansam Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(13464),	-- Golden Sansam
-					},
+				i(108340, { timeline = { ADDED_6_0_2 } }),	-- Golden Sansam Leaf
+				i(3821, {	-- Goldthorn
+					-- #if AFTER WOD
+					cost = { { "i", 108331, 10 } },	-- 10x Goldthorn Bramble
+					-- #endif
 				}),
-				i(3821),	-- Goldthorn
-				i(108331, {	-- Goldthorn Bramble
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3821),	-- Goldthorn
-					},
+				i(108331, { timeline = { ADDED_6_0_2 } }),	-- Goldthorn Bramble
+				i(3369, {	-- Grave Moss
+					-- #if AFTER WOD
+					cost = { { "i", 108327, 10 } },	-- 10x Grave Moss Leaf
+					-- #endif
 				}),
-				i(3369),	-- Grave Moss
-				i(108327, {	-- Grave Moss Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3369),	-- Grave Moss
-					},
+				i(108327, { timeline = { ADDED_6_0_2 } }),	-- Grave Moss Leaf
+				i(8846, {	-- Gromsblood
+					-- #if AFTER WOD
+					cost = { { "i", 108338, 10 } },	-- 10x Gromsblood Leaf
+					-- #endif
 				}),
-				i(8846),	-- Gromsblood
-				i(108338, {	-- Gromsblood Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(8846),	-- Gromsblood
-					},
+				i(108338, { timeline = { ADDED_6_0_2 } }),	-- Gromsblood Leaf
+				i(13467, {	-- Icecap
+					-- #if AFTER WOD
+					cost = { { "i", 108343, 10 } },	-- 10x Icecap Petal
+					-- #endif
 				}),
-				i(13467),	-- Icecap
-				i(108343, {	-- Icecap Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(13467),	-- Icecap
-					},
+				i(108343, { timeline = { ADDED_6_0_2 } }),	-- Icecap Petal
+				i(3358, {	-- Khadgar's Whisker
+					-- #if AFTER WOD
+					cost = { { "i", 108326, 10 } },	-- 10x Khadgar's Whisker Stem
+					-- #endif
 				}),
-				i(3358),	-- Khadgar's Whisker
-				i(108326, {	-- Khadgar's Whisker Stem
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3358),	-- Khadgar's Whisker
-					},
+				i(108326, { timeline = { ADDED_6_0_2 } }),	-- Khadgar's Whisker Stem
+				i(3356, {	-- Kingsblood
+					-- #if AFTER WOD
+					cost = { { "i", 108324, 10 } },	-- 10x Kingsblood Petal
+					-- #endif
 				}),
-				i(3356),	-- Kingsblood
-				i(108324, {	-- Kingsblood Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3356),	-- Kingsblood
-					},
+				i(108324, { timeline = { ADDED_6_0_2 } }),	-- Kingsblood Petal
+				i(3357, {	-- Liferoot
+					-- #if AFTER WOD
+					cost = { { "i", 108325, 10 } },	-- 10x Liferoot Stem
+					-- #endif
 				}),
-				i(3357),	-- Liferoot
-				i(108325, {	-- Liferoot Stem
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3357),	-- Liferoot
-					},
+				i(108325, { timeline = { ADDED_6_0_2 } }),	-- Liferoot Stem
+				i(785, {	-- Mageroyal
+					-- #if AFTER WOD
+					cost = { { "i", 108318, 10 } },	-- 10x Mageroyal Petal
+					-- #endif
 				}),
-				i(785),	-- Mageroyal
-				i(108318, {	-- Mageroyal Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(785),	-- Mageroyal
-					},
-				}),
+				i(108318, { timeline = { ADDED_6_0_2 } }),	-- Mageroyal Petal
 				i(13465, {	-- Mountain Silversage
+					-- #if AFTER WOD
+					cost = { { "i", 108341, 10 } },	-- 10x Mountain Silversage Stalk
+					-- #endif
 					providers = {
 						-- #if BEFORE CATA
 						-- #endif
 					},
 				}),
-				i(108341, {	-- Mountain Silversage Stalk
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(13465),	-- Mountain Silversage
-					},
-				}),
+				i(108341, { timeline = { ADDED_6_0_2 } }),	-- Mountain Silversage Stalk
 				i(2447),	-- Peacebloom
 				i(8831, {	-- Purple Lotus
+					-- #if AFTER WOD
+					cost = { { "i", 108333, 10 } },	-- 10x Purple Lotus Petal
+					-- #endif
 					providers = {
 						-- #if BEFORE CATA
 						-- #endif
 					},
 				}),
-				i(108333, {	-- Purple Lotus Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(8831),	-- Purple Lotus
-					},
-				}),
+				i(108333, { timeline = { ADDED_6_0_2 } }),	-- Purple Lotus Petal
 				i(765),	-- Silverleaf
-				i(13466),	-- Sorrowmoss [CATA+] / Plaguebloom
-				i(108342, {	-- Sorrowmoss Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(13466),	-- Sorrowmoss
-					},
+				i(13466, {	-- Sorrowmoss [CATA+] / Plaguebloom
+					-- #if AFTER WOD
+					cost = { { "i", 108342, 10 } },	-- 10x Sorrowmoss Leaf
+					-- #endif
 				}),
-				i(3820),	-- Stranglekelp
-				i(108330, {	-- Stranglekelp Blade
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3820),	-- Stranglekelp
-					},
+				i(108342, { timeline = { ADDED_6_0_2 } }),	-- Sorrowmoss Leaf
+				i(3820, {	-- Stranglekelp
+					-- #if AFTER WOD
+					cost = { { "i", 108330, 10 } },	-- 10x Stranglekelp Blade
+					-- #endif
 				}),
+				i(108330, { timeline = { ADDED_6_0_2 } }),	-- Stranglekelp Blade
 				i(8838, {	-- Sungrass
+					-- #if AFTER WOD
+					cost = { { "i", 108335, 10 } },	-- 10x Sungrass Stalk
+					-- #endif
 					providers = {
 						-- #if BEFORE CATA
 						-- #endif
 					},
 				}),
-				i(108335, {	-- Sungrass Stalk
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(8838),	-- Sungrass
-					},
+				i(108335, { timeline = { ADDED_6_0_2 } }),	-- Sungrass Stalk
+				i(2452, {	-- Swiftthistle
+					-- #if AFTER WOD
+					cost = { { "i", 108321, 10 } },	-- 10x Swiftthistle Leaf
+					-- #endif
 				}),
-				i(2452),	-- Swiftthistle
-				i(108321, {	-- Swiftthistle Leaf
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(2452),	-- Swiftthistle
-					},
+				i(108321, { timeline = { ADDED_6_0_2 } }),	-- Swiftthistle Leaf
+				i(3355, {	-- Wild Steelbloom
+					-- #if AFTER WOD
+					cost = { { "i", 108323, 10 } },	-- 10x Wild Steelbloom Petal
+					-- #endif
 				}),
-				i(3355),	-- Wild Steelbloom
-				i(108323, {	-- Wild Steelbloom Petal
-					timeline = { ADDED_6_0_2 },
-					groups = {
-						i(3355),	-- Wild Steelbloom
-					},
-				}),
+				i(108323, { timeline = { ADDED_6_0_2 } }),	-- Wild Steelbloom Petal
 				i(8153),	-- Wildvine
 			}),
 		},
@@ -3660,39 +3637,37 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 						-- Ores
 						i(2770),	-- Copper Ore
 						i(11370),	-- Dark Iron Ore
-						i(2776),	-- Gold Ore
-						i(108296, {	-- Gold Ore Nugget
-							timeline = { ADDED_6_0_2 },
-							groups = {
-								i(2776),	-- Gold Ore
-							},
+						i(2776, {	-- Gold Ore
+							-- #if AFTER WOD
+							cost = { { "i", 108296, 10 } },	-- 10x Gold Ore Nugget
+							-- #endif
 						}),
-						i(2772),	-- Iron Ore
-						i(108297, {	-- Iron Ore Nugget
-							timeline = { ADDED_6_0_2 },
-							groups = {
-								i(2772),	-- Iron Ore
-							},
+						i(108296, { timeline = { ADDED_6_0_2 } }),	-- Gold Ore Nugget
+						i(2772, {	-- Iron Ore
+							-- #if AFTER WOD
+							cost = { { "i", 108297, 10 } },	-- 10x Iron Ore Nugget
+							-- #endif
 						}),
+						i(108297, { timeline = { ADDED_6_0_2 } }),	-- Iron Ore Nugget
 						applyclassicphase(PHASE_FIVE, i(22203)),	-- Large Obsidian Shard
-						i(3858),	-- Mithril Ore
-						i(108300, {	-- Mithril Ore Nugget
-							timeline = { ADDED_6_0_2 },
-							groups = {
-								i(3858),	-- Mithril Ore
-							},
+						i(3858, {	-- Mithril Ore
+							-- #if AFTER WOD
+							cost = { { "i", 108300, 10 } },	-- 10x Mithril Ore Nugget
+							-- #endif
 						}),
+						i(108300, { timeline = { ADDED_6_0_2 } }),	-- Mithril Ore Nugget
 						i(2775, {	-- Silver Ore
+							-- #if AFTER WOD
+							cost = { { "i", 108294, 10 } },	-- 10x Silver Ore Nugget
+							-- #endif
 							description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
 						}),
-						i(108294, {	-- Silver Ore Nugget
-							timeline = { ADDED_6_0_2 },
-							groups = {
-								i(2775),	-- Silver Ore
-							},
-						}),
+						i(108294, { timeline = { ADDED_6_0_2 } }),	-- Silver Ore Nugget
 						applyclassicphase(PHASE_FIVE, i(22202)),	-- Small Obsidian Shard
 						i(10620, {	-- Thorium Ore
+							-- #if AFTER WOD
+							cost = { { "i", 108298, 10 } },	-- 10x Thorium Ore Nugget
+							-- #endif
 							providers = {
 								-- #if BEFORE CATA
 								-- #endif
@@ -3704,26 +3679,20 @@ root(ROOTS.Craftables, expansion(EXPANSION.CLASSIC, {
 								-- #endif
 							},
 							timeline = { ADDED_6_0_2 },
-							groups = {
-								i(10620),	-- Thorium Ore
-							},
 						}),
-						i(2771),	-- Tin Ore
-						i(108295, {	-- Tin Ore Nugget
-							timeline = { ADDED_6_0_2 },
-							groups = {
-								i(2771),	-- Tin Ore
-							},
+						i(2771, {	-- Tin Ore
+							-- #if AFTER WOD
+							cost = { { "i", 108295, 10 } },	-- 10x Tin Ore Nugget
+							-- #endif
 						}),
+						i(108295, { timeline = { ADDED_6_0_2 } }),	-- Tin Ore Nugget
 						i(7911, {	-- Truesilver Ore
+							-- #if AFTER WOD
+							cost = { { "i", 108299, 10 } },	-- 10x Truesilver Ore Nugget
+							-- #endif
 							description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
 						}),
-						i(108299, {	-- Truesilver Ore Nugget
-							timeline = { ADDED_6_0_2 },
-							groups = {
-								i(7911),	-- Truesilver Ore
-							},
-						}),
+						i(108299, { timeline = { ADDED_6_0_2 } }),	-- Truesilver Ore Nugget
 						-- ____________________________________________
 						-- Stones:
 						i(2836),	-- Coarse Stone

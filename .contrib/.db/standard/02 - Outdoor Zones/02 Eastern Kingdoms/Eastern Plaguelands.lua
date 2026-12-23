@@ -3144,11 +3144,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Pamela's Doll
-						providers = {
-							{ "i", 12885 },	-- Pamela's Doll
-							{ "i", 12886 },	-- Pamela's Doll's Head
-							{ "i", 12887 },	-- Pamela's Doll's Left Side
-							{ "i", 12888 },	-- Pamela's Doll's Right Side
+						provider = { "i", 12885 },	-- Pamela's Doll
+					}),
+					i(12885, {	-- Pamela's Doll (QI!)
+						cost = {
+							{ "i", 12886, 1 },	-- 1x Pamela's Doll's Head
+							{ "i", 12887, 1 },	-- 1x Pamela's Doll's Left Side
+							{ "i", 12888, 1 },	-- 1x Pamela's Doll's Right Side
 						},
 					}),
 				},
@@ -3160,11 +3162,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				timeline = { ADDED_4_0_3 },
 				groups = {
 					objective(1, {	-- 0/1 Pamela's Doll
-						providers = {
-							{ "i", 12885 },	-- Pamela's Doll
-							{ "i", 12886 },	-- Pamela's Doll's Head
-							{ "i", 12887 },	-- Pamela's Doll's Left Side
-							{ "i", 12888 },	-- Pamela's Doll's Right Side
+						provider = { "i", 12885 },	-- Pamela's Doll
+					}),
+					i(12885, {	-- Pamela's Doll (QI!)
+						cost = {
+							{ "i", 12886, 1 },	-- 1x Pamela's Doll's Head
+							{ "i", 12887, 1 },	-- 1x Pamela's Doll's Left Side
+							{ "i", 12888, 1 },	-- 1x Pamela's Doll's Right Side
 						},
 					}),
 				},

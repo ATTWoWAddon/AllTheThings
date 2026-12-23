@@ -70,7 +70,6 @@ root(ROOTS.Secrets, expansion(EXPANSION.SL, {
 					{ 20.2, 67.0, THE_MAW },	-- Soulsteel Anvil
 				},
 				questID = 63707,
-				cost = { { "i", 185474, 1 }, },	-- Armored Husk
 				groups = {
 					i(185630, {	-- Stygia Bar
 						cost = {

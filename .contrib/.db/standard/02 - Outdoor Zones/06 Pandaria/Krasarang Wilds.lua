@@ -1519,17 +1519,9 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				},
 			}),
 			n(66936, {	-- Clawlord Kril'mandar <The Pinch King>
-				provider = { "i", 90172 },	-- Clamshell Band
 				description = "Summoned with Clamshell Band, which is created by items dropping from makrura along the coast of Pandaria. Akkalou and Akkalar can be found in The Jade Forest, Damlak in Krasarang Wilds, Kishak in Kun-Lai Summit, Odd'nirok in Townlong Steppes and Clamstok in the Dread Wastes.",
 				coord = { 12.6, 82.0, KRASARANG_WILDS },
-				cost = {
-					{ "i", 90170, 1 },	-- Clamstok's Clamshell [Dread Wastes]
-					{ "i", 90169, 1 },	-- Damlak's Clamshell [Krasarang Wilds]
-					{ "i", 90168, 1 },	-- Kishak's Clamshell [Kun-Lai Summit]
-					{ "i", 90167, 1 },	-- Akkalar's Clamshell [The Jade Forest]
-					{ "i", 90166, 1 },	-- Akkalou's Clamshell [The Jade Forest]
-					{ "i", 90171, 1 },	-- Odd'nirok's Clamshell [Townlong Steppes]
-				},
+				cost = { { "i", 90172, 1 } },	-- 1x Clamshell Band
 				groups = {
 					i(90087, {	-- Lobstmourne
 						description = "Everyone in the group that tags Clawlord will receive their own copy of this item. Bring friends to spread the fun.",
@@ -1700,6 +1692,16 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(90172, {	-- Clamshell Band
+				cost = {
+					{ "i", 90166, 1 },	-- 1x Akkalou's Clamshell
+					{ "i", 90167, 1 },	-- 1x Akkalar's Clamshell
+					{ "i", 90168, 1 },	-- 1x Kishak's Clamshell
+					{ "i", 90169, 1 },	-- 1x Damlak's Clamshell
+					{ "i", 90170, 1 },	-- 1x Clamstok's Clamshell
+					{ "i", 90171, 1 },	-- 1x Odd'nirok's Clamshell
+				},
+			}),
 		}),
 	},
 });

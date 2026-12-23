@@ -128,12 +128,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					minReputation = { FACTION_ORDER_OF_THE_CLOUD_SERPENT, HONORED },
 					groups = {
 						objective(1, {	-- 0/3 Hatchling fed
-							providers = {
-								{ "i", 79027 },	-- Saltback Meat (QI!)
-								{ "i", 79028 },	-- Saltback Meat Scrap
-							},
+							provider = { "i", 79027 },	-- Saltback Meat (QI!)
 							coord = { 66.8, 27.6, THE_JADE_FOREST },
 							cr = 58218,	-- Saltback Turtle
+						}),
+						i(79027, {	-- Saltback Meat (QI!)
+							cost = { { "i", 79028, 5 } },	-- 5x Saltback Meat Scrap
 						}),
 						i(79028, {	-- Saltback Meat Scrap (QI!)
 							coord = { 68.4, 26.4, THE_JADE_FOREST },

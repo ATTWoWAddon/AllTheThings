@@ -3325,6 +3325,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 									coord = { 63.6, 48.8, TANARIS },
 									groups = {
 										i(226242, {	-- Green Hills of Stranglethorn (QI!)
+											cost = {
+												{ "i", 226232, 1 },	-- 1x Green Hills of Stranglethorn - Page 6
+												{ "i", 226233, 1 },	-- 1x Green Hills of Stranglethorn - Page 11
+												{ "i", 226234, 1 },	-- 1x Green Hills of Stranglethorn - Page 16
+												{ "i", 226235, 1 },	-- 1x Green Hills of Stranglethorn - Page 18
+												{ "i", 226236, 1 },	-- 1x Green Hills of Stranglethorn - Page 21
+												{ "i", 226237, 1 },	-- 1x Green Hills of Stranglethorn - Page 25
+												{ "i", 226238, 1 },	-- 1x Green Hills of Stranglethorn - Page 27
+												{ "i", 226241, 1 },	-- 1x Shredded Green Hills of Stranglethorn
+											},
 											description = "Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",
 										}),
 									},

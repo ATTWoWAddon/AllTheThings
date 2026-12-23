@@ -9414,8 +9414,8 @@ s(295651,248719,{awp=110205,e=101,f=3})}})}}),
 h(-58,{e=101,g={
 h(-22,{awp=30202,crs={34645,34681,34682,34683,34684,34685,34783,34787,35337,35338,35340,35341,35342,35343},description="These items can be found on any of the holiday vendors.",e=101,g={
 i(44835,{e=101}),
-i(46888,{cost={{"i",44838,1},{"i",44837,1},{"i",44836,1},{"i",44840,1},{"i",44839,1}},e=101,requireSkill=185,spellID=66486,g={
-i(46887,{e=101,f=55,requireSkill=185,spellID=66476})}}),
+i(46888,{e=101,requireSkill=185,spellID=66486}),
+i(46887,{cost={{"i",44838,1},{"i",44837,1},{"i",44836,1},{"i",44840,1},{"i",44839,1},{"i",46888,1}},e=101,f=55,requireSkill=185,spellID=66476}),
 i(46809,{b=1,e=101,f=200,r=2,requireSkill=185,g={
 r(62051,{b=1,e=101,itemID=44859,requireSkill=185,skillID=2548}),
 r(62049,{b=1,e=101,itemID=44858,requireSkill=185,skillID=2548}),
@@ -9513,8 +9513,8 @@ s(7794,19808,{collectible=false,description="Keep this in your bank until the ap
 i(19807,{e=6})}})}})}}),
 h(-589,{awp=70205,e=266,g={
 q(47709,{coords=4690363003650,e=266,isYearly=1,qg=124280,r=2})}}),
-h(-590,{awp=70105,e=249,sharedDescription="Thousand Boat Bash must be available for this World Quest to display.",g={
-h(-62,{e=249,g={
+h(-590,{awp=70105,e=249,g={
+h(-62,{e=249,sharedDescription="Thousand Boat Bash must be available for this World Quest to display.",g={
 q(45808,{e=249,isWorldQuest=1,maps={64},g={
 i(144074,{b=1,e=249,spellID=234647})}}),
 q(45806,{e=249,isWorldQuest=1,maps={64}}),
@@ -9528,7 +9528,10 @@ i(144076,{b=1,e=249,spellID=234647})}}),
 q(45810,{e=249,isWorldQuest=1,maps={64},qis={143950,143951,143952},r=1,g={
 i(144073,{b=1,e=249,spellID=234647})}}),
 q(45811,{e=249,isWorldQuest=1,maps={64},qis={144032,144033,144034},r=2,g={
-i(144073,{b=1,e=249,spellID=234647})}})}})}}),
+i(144073,{b=1,e=249,spellID=234647})}})}}),
+i(143931,{cost={{"i",144077,20},{"i",144076,1},{"i",144075,1},{"i",144074,1},{"i",144073,1}},e=249,f=55,spellID=234449}),
+h(-63,{e=249,g={
+i(144077,{b=1,e=249,spellID=234647})}})}}),
 h(-70,{awp=60202,difficultyID=24,e=239,g={
 h(-12,{awp=100107,e=239,g={
 ach(19079,{description="Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",e=239,rwp=100200,u=2,g={
@@ -15051,7 +15054,7 @@ i(226238,{cr=227795,description="Drops from Sand Devils In the Timeless Tunnel."
 o(456038,{coords=710645005180,description="Behind the Story Time Stage, next to the Hearthstone Table.",e=242,g={
 i(226235,{e=242})}}),
 n(227816,{coords=710636004880,description="Below the Fashion Frenzy platform.",e=242,g={
-i(226242,{b=1,description="Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",e=242})}}),
+i(226242,{b=1,cost={{"i",226241,1},{"i",226238,1},{"i",226237,1},{"i",226236,1},{"i",226235,1},{"i",226234,1},{"i",226233,1},{"i",226232,1}},description="Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",e=242})}}),
 crit(69850,{achID=40871,e=242,id=2})}}),
 q(84583,{coords=710630005020,e=242,lvl=10,qgs={226683,232404,232405,232406,232407},sourceQuest=83831}),
 q(84595,{coords=710619005050,description="Talk to Riko, Shademaster Kiryn, then Sully. Visit Gizmo's grave in the Jade Forest, then chase him down to return to Riko. Wait 5 minutes for Riko to send you mail.",e=242,lvl=10,qg=229749,sourceQuest=84583,g={

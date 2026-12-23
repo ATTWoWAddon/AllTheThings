@@ -487,8 +487,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					})),
 					n(ZONE_DROPS, {
 						i(172494),	-- Baruk Idol
-						i(173937, {	-- Severed Oculus
-							i(174041),	-- Eyeball Jelly
+						i(173937),	-- Severed Oculus
+						i(174041, {	-- Eyeball Jelly
+							cost = { { "i", 173937, 1 } },	-- 1x Severed Oculus
 						}),
 						i(170553, {	-- Void Focus Splinter
 							description = "The fastest way is to farm them inside Lesser Vision. To unlock these and the related recipes, you need to complete the Descending Into Madness quest.",

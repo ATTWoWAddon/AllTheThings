@@ -120,8 +120,9 @@ maproot(NAZJATAR, {
 					-- Drops
 					i(170489),	-- Mardivas's Handmade Handbag
 					i(170475),	-- Mardivas's Retention Dimension Invention
-					i(170068, {	-- Mardivas's Magnificent Desalinating Pouch
-						i(169763),	-- Mardivas's Magnificent Desalinating Pouch
+					i(170068),	-- Mardivas's Magnificent Desalinating Pouch
+					i(169763, {	-- Mardivas's Magnificent Desalinating Pouch
+						cost = { { "i", 170068, 1 } },	-- 1x Mardivas's Magnificent Desalinating Pouch
 					}),
 					i(170477),	-- Mardivas's Universally Lauded Tote
 					i(169215),	-- Silver Knife (A)

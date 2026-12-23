@@ -332,7 +332,13 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				i(136675),	-- Barm's Mortar and Pestle (QI!)
 				i(128515),	-- Cracked Dual-Chambered Mixing Flask (QI!)
 				i(136674),	-- Ripe Pumpkin Juice (QI!)
-				i(136673),	-- Rivermane Remedy (QI!)
+				i(136673, {	-- Rivermane Remedy (QI!)
+					provider = { "i", 136675 },	-- Barm's Mortar and Pestle
+					cost = {
+						{ "i", 124103, 4 },	-- 4x Foxflower
+						{ "i", 136674, 1 },	-- 1x Ripe Pumpkin Juice
+					},
+				}),
 			},
 		}),
 		q(39334, {	-- Thanks for Flasking

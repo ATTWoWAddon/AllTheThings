@@ -175,8 +175,8 @@ local NonCollectibleBaseItems = {
 
 local i = function(id, t)
 	CurrentItemID = id
-	-- store the base Item
-	if t then
+	-- store the base Item (an Item without any nested content is no artifact weapon, and stays a plain Item)
+	if t and (t.g or t.groups or t[1]) then
 		local rawitem = i(id)
 		if NonCollectibleBaseItems[id] then
 			rawitem.collectible = false
@@ -190,7 +190,7 @@ local i = function(id, t)
 		-- wrap all nested artifacts with the raw itemID of themselves modified by artifactID/offhand
 		t = bubbleDownFiltered(NoData, AssignArtifactItemID, t);
 	else
-		t = i(id)
+		t = i(id, t)
 	end
 	return t
 end
@@ -985,8 +985,10 @@ root(ROOTS.ExpansionFeatures,
 						}),
 						HiddenAppearance(1345176, {
 							i(139568, {	-- Staff of the Lightborn
-								i(140657),	-- Crest of the Lightborn [Priest Hidden Artifact Appearance]
-								i(140656),	-- Rod of the Ascended - Priest Artifact Appearance item
+								cost = {
+									{ "i", 140656, 1 },	-- 1x Rod of the Ascended
+									{ "i", 140657, 1 },	-- 1x Crest of the Lightborn
+								},
 							}),
 							artifact(910),	-- Find Hidden Artifact Skin
 							artifact(909),	-- Complete 30 Legion Dungeons Hidden
@@ -1982,8 +1984,10 @@ root(ROOTS.ExpansionFeatures,
 						}),
 						HiddenAppearance(1251967, {
 							i(139551, {	-- The Sunbloom
-								i(140652),	-- Seed of Solar Fire
-								i(140653),	-- Pure Drop of Shaladrassil's Sap
+								cost = {
+									{ "i", 140652, 1 },	-- 1x Seed of Solar Fire
+									{ "i", 140653, 1 },	-- 1x Pure Drop of Shaladrassil's Sap
+								},
 							}),
 							artifact(425),	-- Find Hidden Artifact Skin
 							artifact(423),	-- Complete 30 Legion Dungeons Hidden

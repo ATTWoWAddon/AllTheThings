@@ -135,12 +135,24 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.DF, {
 		i(194728),	-- Fiery Spirit++
 		i(194729),	-- Fiery Spirit+++
 		-- Awakened
-		i(190327),	-- Awakened Air
-		i(190331),	-- Awakened Decay
-		i(190316),	-- Awakened Earth
-		i(190321),	-- Awakened Fire
-		i(190329),	-- Awakened Frost
-		i(190324),	-- Awakened Order
+		i(190327, {	-- Awakened Air
+			cost = { { "i", 190326, 10 } },	-- 10x Rousing Air
+		}),
+		i(190331, {	-- Awakened Decay
+			cost = { { "i", 190330, 10 } },	-- 10x Rousing Decay
+		}),
+		i(190316, {	-- Awakened Earth
+			cost = { { "i", 190315, 10 } },	-- 10x Rousing Earth
+		}),
+		i(190321, {	-- Awakened Fire
+			cost = { { "i", 190320, 10 } },	-- 10x Rousing Fire
+		}),
+		i(190329, {	-- Awakened Frost
+			cost = { { "i", 190328, 10 } },	-- 10x Rousing Frost
+		}),
+		i(190324, {	-- Awakened Order
+			cost = { { "i", 190322, 10 } },	-- 10x Rousing Order
+		}),
 		-- Rousing
 		i(190326),	-- Rousing Air
 		i(190330),	-- Rousing Decay

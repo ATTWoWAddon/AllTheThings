@@ -38861,7 +38861,7 @@ r(430092,{b=1,cost={{"i",190450,3}},itemID=211611,pvp=1,requireSkill=773,rwp=110
 r(430091,{b=1,cost={{"i",190450,3}},itemID=211610,pvp=1,requireSkill=773,rwp=110002,skillID=2828,u=2}),
 r(430090,{b=1,cost={{"i",190450,3}},itemID=211609,pvp=1,requireSkill=773,rwp=110002,skillID=2828,u=2})}})}})}}),
 flt(56,{pvp=1,g={
-i(190450,{pvp=1,spellID=394286}),
+i(190450,{cost={{"i",190451,10}},pvp=1,spellID=394286}),
 i(190451,{pvp=1,spellID=367567})}}),
 flt(200,{pvp=1,g={
 r(375176,{b=1,itemID=201257,pvp=1,requireSkill=165,rwp=110000,skillID=2830,u=2}),
@@ -46464,6 +46464,7 @@ i(112005,{b=1,c={2},f=200,lvl=40,spellID=168802}),
 i(114845,{b=1,c={8},f=200,lvl=40,spellID=168795}),
 i(118333,{spellID=174515}),
 i(118334,{spellID=174515}),
+i(118377,{cost={{"i",118335,1},{"i",118334,1},{"i",118333,1}}}),
 i(118335,{spellID=174515}),
 i(117016,{b=1,f=55,lvl=40,spellID=171366}),
 i(117013,{b=1,f=55,lvl=40,spellID=171725}),

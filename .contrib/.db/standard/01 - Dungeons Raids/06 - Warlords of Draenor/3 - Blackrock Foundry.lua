@@ -463,8 +463,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				ach(9417),	-- Blackrock Foundry Guild Run
 			}),
 			CommonBossDrops({
-				un(REMOVED_FROM_GAME, i(115510, {	-- Elemental Rune
-					un(REMOVED_FROM_GAME, i(115509)),	-- Elemental Tablet
+				un(REMOVED_FROM_GAME, i(115510)),	-- Elemental Rune
+				un(REMOVED_FROM_GAME, i(115509, {	-- Elemental Tablet
+					cost = { { "i", 115510, 300 } },	-- 300x Elemental Rune
 				})),
 			}),
 			Difficulty(DIFFICULTY.RAID.MULTI.ALL).AddGroups({

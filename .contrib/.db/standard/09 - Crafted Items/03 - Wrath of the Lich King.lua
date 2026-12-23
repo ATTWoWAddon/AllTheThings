@@ -450,6 +450,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			}),
 			-- Essences:
 			i(34055, {	-- Greater Cosmic Essence
+				cost = { { "i", 34056, 3 } },	-- 3x Lesser Cosmic Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) quality WotLK weapons, except shields and off-hand frills.",
 				-- #elseif BEFORE WOD
@@ -472,6 +473,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				-- #endif
 			}),
 			i(34052, {	-- Dream Shard
+				cost = { { "i", 34053, 3 } },	-- 3x Small Dream Shard
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting all rare (blue) quality WotLK gear.",
 				-- #elseif BEFORE WOD
@@ -656,6 +658,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			-- #endif
 			i(41164, {timeline = {REMOVED_4_0_1}}),	-- Mammoth Cutters
 			i(42546),	-- Mana Injector Kit
+			i(41166, {	-- Runic Healing Injector
+				cost = {
+					{ "i", 33447, 20 },	-- 20x Runic Healing Potion
+					{ "i", 37567, 1 },	-- 1x Healing Injector Kit
+				},
+			}),
+			i(42545, {	-- Runic Mana Injector
+				cost = {
+					{ "i", 33448, 20 },	-- 20x Runic Mana Potion
+					{ "i", 42546, 1 },	-- 1x Mana Injector Kit
+				},
+			}),
 			i(41165, {timeline = {REMOVED_4_0_1}}),	-- Saronite Razorheads
 			i(40769),	-- Scrapbot Construction Kit
 			i(23775, {timeline = {ADDED_3_0_8}}),	-- Titanium Toolbox
@@ -909,81 +923,68 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 	}),
 	prof(HERBALISM, {
 		header(HEADERS.Spell, 2366, {	-- Herb Gathering
-			i(36903),	-- Adder's Tongue
-			i(108353, {	-- Adder's Tongue Stem
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(36903),	-- Adder's Tongue
-				},
+			i(36903, {	-- Adder's Tongue
+				-- #if AFTER WOD
+				cost = { { "i", 108353, 10 } },	-- 10x Adder's Tongue Stem
+				-- #endif
 			}),
+			i(108353, { timeline = { ADDED_6_0_2 } }),	-- Adder's Tongue Stem
 			i(37921, {	-- Deadnettle
+				-- #if AFTER WOD
+				cost = { { "i", 108358, 10 } },	-- 10x Deadnettle Bramble
+				-- #endif
 				description = "Is obtained from gathering other herbs.",
 			}),
-			i(108358, {	-- Deadnettle Bramble
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(37921),	-- Deadnettle
-				},
-			}),
+			i(108358, { timeline = { ADDED_6_0_2 } }),	-- Deadnettle Bramble
 			i(39970, {	-- Fire Leaf
+				-- #if AFTER WOD
+				cost = { { "i", 108359, 10 } },	-- 10x Fire Leaf Bramble
+				-- #endif
 				coord = { 70.6, 33.7, BOREAN_TUNDRA },	-- The Southern Geyser Fields
 			}),
-			i(108359, {	-- Fire Leaf Bramble
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(39970),	-- Fire Leaf
-				},
-			}),
+			i(108359, { timeline = { ADDED_6_0_2 } }),	-- Fire Leaf Bramble
 			i(36908, {	-- Frost Lotus
 				description = "Can uncommonly be looted when gathering WotLK herbs.",
 			}),
 			i(36901, {	-- Goldclover
+				-- #if AFTER WOD
+				cost = { { "i", 108352, 10 } },	-- 10x Goldclover Leaf
+				-- #endif
 				coords = {
 					{ 48.8, 48.4, DRAGONBLIGHT },	-- Ruby Dragonshrine
 					{ 63.5, 72.5, DRAGONBLIGHT },	-- Emerald Dragonshrine
 				},
 				description = "Found on grassy terrain.",
 			}),
-			i(108352, {	-- Goldclover Leaf
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(36901),	-- Goldclover
-				},
+			i(108352, { timeline = { ADDED_6_0_2 } }),	-- Goldclover Leaf
+			i(36906, {	-- Icethorn
+				-- #if AFTER WOD
+				cost = { { "i", 108356, 10 } },	-- 10x Icethorn Bramble
+				-- #endif
 			}),
-			i(36906),	-- Icethorn
-			i(108356, {	-- Icethorn Bramble
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(36906),	-- Icethorn
-				},
+			i(108356, { timeline = { ADDED_6_0_2 } }),	-- Icethorn Bramble
+			i(36905, {	-- Lichbloom
+				-- #if AFTER WOD
+				cost = { { "i", 108355, 10 } },	-- 10x Lichbloom Stalk
+				-- #endif
 			}),
-			i(36905),	-- Lichbloom
-			i(108355, {	-- Lichbloom Stalk
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(36905),	-- Lichbloom
-				},
-			}),
+			i(108355, { timeline = { ADDED_6_0_2 } }),	-- Lichbloom Stalk
 			i(36907, {	-- Talandra's Rose
+				-- #if AFTER WOD
+				cost = { { "i", 108357, 10 } },	-- 10x Talandra's Rose Petal
+				-- #endif
 				coord = { 33.2, 66.7, ZULDRAK },	-- Lower Zul'Drak
 				description = "Found around the lower tiers of Zul'Drak.",
 			}),
-			i(108357, {	-- Talandra's Rose Petal
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(36907),	-- Talandra's Rose
-				},
-			}),
+			i(108357, { timeline = { ADDED_6_0_2 } }),	-- Talandra's Rose Petal
 			i(36904, {	-- Tiger Lily
+				-- #if AFTER WOD
+				cost = { { "i", 108354, 10 } },	-- 10x Tiger Lily Petal
+				-- #endif
 				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
 				description = "Found around inland waters and waterways.",
 			}),
-			i(108354, {	-- Tiger Lily Petal
-				timeline = { ADDED_6_0_2 },
-				groups = {
-					i(36904),	-- Tiger Lily
-				},
-			}),
+			i(108354, { timeline = { ADDED_6_0_2 } }),	-- Tiger Lily Petal
 		}),
 	}),
 	prof(INSCRIPTION, {
@@ -2100,27 +2101,24 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 	}),
 	prof(MINING, {
 		header(HEADERS.Spell, 2575, {	-- Mining
-			i(36909),	-- Cobalt Ore
-			i(108305, {	-- Cobalt Ore Nugget
-				timeline = {ADDED_6_0_2},
-				groups = {
-					i(36909),	-- Cobalt Ore
-				},
+			i(36909, {	-- Cobalt Ore
+				-- #if AFTER WOD
+				cost = { { "i", 108305, 10 } },	-- 10x Cobalt Ore Nugget
+				-- #endif
 			}),
-			i(36912),	-- Saronite Ore
-			i(108306, {	-- Saronite Ore Nugget
-				timeline = {ADDED_6_0_2},
-				groups = {
-					i(36912),	-- Saronite Ore
-				},
+			i(108305, { timeline = {ADDED_6_0_2} }),	-- Cobalt Ore Nugget
+			i(36912, {	-- Saronite Ore
+				-- #if AFTER WOD
+				cost = { { "i", 108306, 10 } },	-- 10x Saronite Ore Nugget
+				-- #endif
 			}),
-			i(36910),	-- Titanium Ore
-			i(108391, {	-- Titanium Ore Nugget
-				timeline = {ADDED_6_0_2},
-				groups = {
-					i(36910),	-- Titanium Ore
-				},
+			i(108306, { timeline = {ADDED_6_0_2} }),	-- Saronite Ore Nugget
+			i(36910, {	-- Titanium Ore
+				-- #if AFTER WOD
+				cost = { { "i", 108391, 10 } },	-- 10x Titanium Ore Nugget
+				-- #endif
 			}),
+			i(108391, { timeline = {ADDED_6_0_2} }),	-- Titanium Ore Nugget
 			-- Not Ore --
 			--[[	No need to list Tradegoods w/ many other sources
 			-- Uncommon gem
@@ -2165,13 +2163,10 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 				description = "Arctic Fur is a rare skinned drop from any skinnable creatures.",
 			}),
 			i(33568, {	-- Borean Leather
+				cost = { { "i", 33567, 5 } },	-- 5x Borean Leather Scraps
 				description = "Can be skinned from any skinnable WotLK mobs.",
 			}),
-			i(33567, {	-- Borean Leather Scraps
-				groups = {
-					i(33568),	-- Borean Leather
-				},
-			}),
+			i(33567),	-- Borean Leather Scraps
 			i(38557, {	-- Icy Dragonscale
 				coords = {
 					{ 23.9, 29.9, BOREAN_TUNDRA },	-- Coldarra

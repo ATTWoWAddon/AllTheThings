@@ -2350,10 +2350,12 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				lvl = 50,
 				groups = {
 					objective(1, {	-- 0/1 Good Luck Charm
-						providers = {
-							{ "i", 12723 },	-- Good Luck Charm
-							{ "i", 12721 },	-- Good Luck Half-Charm
-							{ "i", 12722 },	-- Good Luck Other-Half-Charm
+						provider = { "i", 12723 },	-- Good Luck Charm
+					}),
+					i(12723, {	-- Good Luck Charm (QI!)
+						cost = {
+							{ "i", 12721, 1 },	-- 1x Good Luck Half-Charm
+							{ "i", 12722, 1 },	-- 1x Good Luck Other-Half-Charm
 						},
 					}),
 					i(13473),	-- Felstone Good Luck Charm

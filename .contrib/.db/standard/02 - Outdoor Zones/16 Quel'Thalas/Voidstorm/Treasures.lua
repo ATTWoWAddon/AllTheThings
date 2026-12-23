@@ -99,17 +99,17 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 				questID = 93996,
 				groups = { i(262467) },	-- Void Elf Round Table (DECOR!)
 			}),
-			o(572819, {	-- Void-Shielded Tomb
-				description = "Drink the Potion of Dissociation from the nearby table in order to be able to see the Key.",
-				coord = { 25.8, 67.3, MAP.MIDNIGHT.VOIDSTORM },
-				questID = 92414,
-				cost = { { "i", 251519, 1 } },	-- 1x Key of Fused Darkness
-				groups = {
-					o(572906, {	-- Key of Fused Darkness
-						coord = { 26.0, 68.7, MAP.MIDNIGHT.VOIDSTORM },
-						['groups'] = { i(251519) },	-- Key of Fused Darkness
-					}),
-				},
+			header(HEADERS.Object, 572819, {	-- Void-Shielded Tomb
+				o(572819, {	-- Void-Shielded Tomb
+					description = "Drink the Potion of Dissociation from the nearby table in order to be able to see the Key.",
+					coord = { 25.8, 67.3, MAP.MIDNIGHT.VOIDSTORM },
+					questID = 92414,
+					cost = { { "i", 251519, 1 } },	-- 1x Key of Fused Darkness
+				}),
+				o(572906, {	-- Key of Fused Darkness
+					coord = { 26.0, 68.7, MAP.MIDNIGHT.VOIDSTORM },
+					['groups'] = { i(251519) },	-- Key of Fused Darkness
+				}),
 			}),
 		}),
 		header(HEADERS.Achievement, 62104, {	-- Midnight Lore Hunter

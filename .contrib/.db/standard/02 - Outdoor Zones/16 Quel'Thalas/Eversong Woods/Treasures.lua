@@ -76,70 +76,76 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					}),
 				},
 			}),
-			o(617881, {	-- Rookery Cache
-				coord = { 24.3, 69.3, MAP.MIDNIGHT.SILVERMOON_CITY },
-				questID = 93967,
-				cost = { { "i", 263870, 1 } },	-- 1x Rookery Cache Key
-				groups = {
-					i(267838),	-- Sunwing Hatchling (PET!)
-					n(257049, {	-- Mischevious Chick
-						coord = { 24.2, 69.5, MAP.MIDNIGHT.SILVERMOON_CITY },
-						questID = 94626,
-						cost = { { "i", 265674, 1 } },	-- 1x Tasty Meat
-					}),
-					o(620206, {	-- Rookery Cache Key
-						coord = { 24.1, 69.5, MAP.MIDNIGHT.SILVERMOON_CITY },
-						groups = { i(263870) },	-- Rookery Cache Key
-					}),
-				},
+			header(HEADERS.Object, 617881, {	-- Rookery Cache
+				o(617881, {	-- Rookery Cache
+					coord = { 24.3, 69.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+					questID = 93967,
+					cost = { { "i", 263870, 1 } },	-- 1x Rookery Cache Key
+					groups = {
+						i(267838),	-- Sunwing Hatchling (PET!)
+					},
+				}),
+				n(257049, {	-- Mischevious Chick
+					coord = { 24.2, 69.5, MAP.MIDNIGHT.SILVERMOON_CITY },
+					questID = 94626,
+					cost = { { "i", 265674, 1 } },	-- 1x Tasty Meat
+				}),
+				o(620206, {	-- Rookery Cache Key
+					coord = { 24.1, 69.5, MAP.MIDNIGHT.SILVERMOON_CITY },
+					groups = { i(263870) },	-- Rookery Cache Key
+				}),
 			}),
-			o(587307, {	-- Stone Vat
-				coord = { 40.5, 61.0, MAP.MIDNIGHT.EVERSONG_WOODS },
-				questID = 93061,
-				cost = {
-					{ "i", 256232, 10 },	-- 10x Bunch of Ripe Grapes
-					{ "i", 256397,  1 },	-- 1x Packet of Instant Yeast
-				},
-				groups = {
-					i(251912),	-- Goldenmist Grapes (DECOR!)
-					n(251405, {
-						coord = { 40.8, 60.5, MAP.MIDNIGHT.EVERSONG_WOODS },
-						groups = { i(256397) },	-- Packet of Instant Yeast
-					}),
-					o_repeated({	-- Ripe Grapes
-						groups = {
-							i(256232),	-- Bunch of Ripe Grapes
-							o(587443),	-- Ripe Grapes
-							o(626983),	-- Ripe Grapes
-							o(626987),	-- Ripe Grapes
-						},
-					}),
-				},
+			header(HEADERS.Object, 587307, {	-- Stone Vat
+				o(587307, {	-- Stone Vat
+					coord = { 40.5, 61.0, MAP.MIDNIGHT.EVERSONG_WOODS },
+					questID = 93061,
+					cost = {
+						{ "i", 256232, 10 },	-- 10x Bunch of Ripe Grapes
+						{ "i", 256397,  1 },	-- 1x Packet of Instant Yeast
+					},
+					groups = {
+						i(251912),	-- Goldenmist Grapes (DECOR!)
+					},
+				}),
+				n(251405, {
+					coord = { 40.8, 60.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+					groups = { i(256397) },	-- Packet of Instant Yeast
+				}),
+				o_repeated({	-- Ripe Grapes
+					groups = {
+						i(256232),	-- Bunch of Ripe Grapes
+						o(587443),	-- Ripe Grapes
+						o(626983),	-- Ripe Grapes
+						o(626987),	-- Ripe Grapes
+					},
+				}),
 			}),
-			o(613252, {	-- Triple-Locked Safebox
-				description = "Pick up the torch and find three keys in your general area.",
-				coord = { 38.9, 76.1, MAP.MIDNIGHT.EVERSONG_WOODS },
-				questID = 93456,
-				cost = {
-					{ "i", 258768, 1 },	-- 1x Battered Safebox Key
-					{ "i", 258770, 1 },	-- 1x Tarnished Safebox Key
-					{ "i", 258769, 1 },	-- 1x Worn Safebox Key
-				},
-				groups = {
-					i(243106),	-- Gemmed Eversong Lantern (DECOR!)
-					o(613269, {	-- Battered Safebox Key
-						coord = { 37.6, 74.8, MAP.MIDNIGHT.EVERSONG_WOODS },
-						groups = { i(258768) },	-- Battered Safebox Key
-					}),
-					o(613272, {	-- Tarnished Safebox Key
-						coord = { 40.3, 75.8, MAP.MIDNIGHT.EVERSONG_WOODS },
-						groups = { i(258770) },	-- Tarnished Safebox Key
-					}),
-					o(613271, {	-- Worn Safebox Key
-						coord = { 38.5, 73.5, MAP.MIDNIGHT.EVERSONG_WOODS },
-						groups = { i(258769) },	-- Worn Safebox Key
-					}),
-				},
+			header(HEADERS.Object, 613252, {	-- Triple-Locked Safebox
+				o(613252, {	-- Triple-Locked Safebox
+					description = "Pick up the torch and find three keys in your general area.",
+					coord = { 38.9, 76.1, MAP.MIDNIGHT.EVERSONG_WOODS },
+					questID = 93456,
+					cost = {
+						{ "i", 258768, 1 },	-- 1x Battered Safebox Key
+						{ "i", 258770, 1 },	-- 1x Tarnished Safebox Key
+						{ "i", 258769, 1 },	-- 1x Worn Safebox Key
+					},
+					groups = {
+						i(243106),	-- Gemmed Eversong Lantern (DECOR!)
+					},
+				}),
+				o(613269, {	-- Battered Safebox Key
+					coord = { 37.6, 74.8, MAP.MIDNIGHT.EVERSONG_WOODS },
+					groups = { i(258768) },	-- Battered Safebox Key
+				}),
+				o(613272, {	-- Tarnished Safebox Key
+					coord = { 40.3, 75.8, MAP.MIDNIGHT.EVERSONG_WOODS },
+					groups = { i(258770) },	-- Tarnished Safebox Key
+				}),
+				o(613271, {	-- Worn Safebox Key
+					coord = { 38.5, 73.5, MAP.MIDNIGHT.EVERSONG_WOODS },
+					groups = { i(258769) },	-- Worn Safebox Key
+				}),
 			}),
 		}),
 		header(HEADERS.Achievement, 62104, {	-- Midnight Lore Hunter

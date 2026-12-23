@@ -61,12 +61,14 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Sample of Primal Mooncloth
-							providers = {
-								{ "i", 31530 },	-- Sample of Primal Mooncloth
-								{ "i", 31524 },	-- Square of Imbued Netherweave
-								{ "i", 31525 },	-- Vial of Primal Reagents
-							},
+							provider = { "i", 31530 },	-- Sample of Primal Mooncloth
 							coord = { 80.0, 65.0, ZANGARMARSH },
+						}),
+						i(31530, {	-- Sample of Primal Mooncloth (QI!)
+							cost = {
+								{ "i", 31524, 1 },	-- 1x Square of Imbued Netherweave
+								{ "i", 31525, 1 },	-- 1x Vial of Primal Reagents
+							},
 						}),
 						r(MOONCLOTH_TAILORING),
 						i(31522, {	-- Primal Mooncloth Supplies

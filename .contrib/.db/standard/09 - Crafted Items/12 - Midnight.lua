@@ -1210,7 +1210,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				cost = { { "i", 262794, 5 } },	-- 5x Weak Bloomline
 			}),
 			i(262800, {	-- Angler's Glimmerline (Epic Quality)
-				cost = { { "i", 262799, 20 } },	-- 20x Weak Glimmerline
+				cost = { { "i", 262799, 5 } },	-- 5x Weak Glimmerline
 			}),
 			i(262794, {	-- Weak Bloomline (Rare Quality)
 				cost = { { "i", 262793, 20 } },	-- 20x Stranded Bloomline
@@ -1237,12 +1237,15 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 		}),
 		i(241148),	-- Amani Angler's Ward
 		i(262649),	-- An Angler's Deep Dive
-		i(243248, {	-- Anomaly Filament
-			i(243343),	-- Angler's Anomaly
+		i(243248),	-- Anomaly Filament
+		i(243343, {	-- Angler's Anomaly
+			cost = { { "i", 243248, 10 } },	-- 10x Anomaly Filament
 		}),
 		i(238494),	-- Another's Treasure
 		i(238371),	-- Arcane Wyrmfish
-		i(243302),	-- Aquarius Bloom
+		i(243302, {	-- Aquarius Bloom
+			cost = { { "i", 243342, 10 } },	-- 10x Bloom Bauble
+		}),
 		i(279207, { timeline = { ADDED_12_1_0 } }),	-- Blackened Sludgefish
 		i(274593, { timeline = { ADDED_12_1_0 } }),	-- Blightswarmer
 		i(238377),	-- Blood Hunter
@@ -1651,10 +1654,54 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 			i(245813),	-- Transcribe: Void
 		}),
 		filter(TRINKET_F, {
-			i(245855),	-- Darkmoon Deck: Blood
-			i(245829),	-- Darkmoon Deck: Hunt
-			i(245846),	-- Darkmoon Deck: Rot
-			i(245750),	-- Darkmoon Deck: Void
+			i(245855, {	-- Darkmoon Deck: Blood
+				cost = {
+					{ "i", 245856, 1 },	-- 1x Ace of Blood
+					{ "i", 245857, 1 },	-- 1x Two of Blood
+					{ "i", 245858, 1 },	-- 1x Three of Blood
+					{ "i", 245859, 1 },	-- 1x Four of Blood
+					{ "i", 245860, 1 },	-- 1x Five of Blood
+					{ "i", 245861, 1 },	-- 1x Six of Blood
+					{ "i", 245862, 1 },	-- 1x Seven of Blood
+					{ "i", 245863, 1 },	-- 1x Eight of Blood
+				},
+			}),
+			i(245829, {	-- Darkmoon Deck: Hunt
+				cost = {
+					{ "i", 245830, 1 },	-- 1x Ace of Hunt
+					{ "i", 245831, 1 },	-- 1x Two of Hunt
+					{ "i", 245832, 1 },	-- 1x Three of Hunt
+					{ "i", 245833, 1 },	-- 1x Four of Hunt
+					{ "i", 245834, 1 },	-- 1x Five of Hunt
+					{ "i", 245835, 1 },	-- 1x Six of Hunt
+					{ "i", 245836, 1 },	-- 1x Seven of Hunt
+					{ "i", 245837, 1 },	-- 1x Eight of Hunt
+				},
+			}),
+			i(245846, {	-- Darkmoon Deck: Rot
+				cost = {
+					{ "i", 245847, 1 },	-- 1x Ace of Rot
+					{ "i", 245848, 1 },	-- 1x Two of Rot
+					{ "i", 245849, 1 },	-- 1x Three of Rot
+					{ "i", 245850, 1 },	-- 1x Four of Rot
+					{ "i", 245851, 1 },	-- 1x Five of Rot
+					{ "i", 245852, 1 },	-- 1x Six of Rot
+					{ "i", 245853, 1 },	-- 1x Seven of Rot
+					{ "i", 245854, 1 },	-- 1x Eight of Rot
+				},
+			}),
+			i(245750, {	-- Darkmoon Deck: Void
+				cost = {
+					{ "i", 245838, 1 },	-- 1x Ace of Void
+					{ "i", 245839, 1 },	-- 1x Two of Void
+					{ "i", 245840, 1 },	-- 1x Three of Void
+					{ "i", 245841, 1 },	-- 1x Four of Void
+					{ "i", 245842, 1 },	-- 1x Five of Void
+					{ "i", 245843, 1 },	-- 1x Six of Void
+					{ "i", 245844, 1 },	-- 1x Seven of Void
+					{ "i", 245845, 1 },	-- 1x Eight of Void
+				},
+			}),
 			i(246305),	-- Darkmoon Dominion: Blood
 			i(246304),	-- Darkmoon Dominion: Hunt
 			i(246306),	-- Darkmoon Dominion: Rot

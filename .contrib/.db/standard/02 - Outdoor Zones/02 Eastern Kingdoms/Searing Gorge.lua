@@ -231,11 +231,13 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				timeline = { ADDED_4_0_3 },
 				groups = {
 					objective(1, {	-- 0/1 Twilight Tripetricine
-						providers = {
-							{ "i", 62828 },	-- Twilight Tripetricine
-							{ "i", 62824 },	-- Finister's Spherule
-							{ "i", 62825 },	-- Kiyuubi's Spherule
-							{ "i", 62823 },	-- Letherio's Spherule
+						provider = { "i", 62828 },	-- Twilight Tripetricine
+					}),
+					i(62828, {	-- Twilight Tripetricine (QI!)
+						cost = {
+							{ "i", 62824, 1 },	-- 1x Finister's Spherule
+							{ "i", 62825, 1 },	-- 1x Kiyuubi's Spherule
+							{ "i", 62823, 1 },	-- 1x Letherio's Spherule
 						},
 					}),
 					i(62824, {	-- Finister's Spherule

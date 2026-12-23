@@ -432,8 +432,9 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				}),
 				BossOnly(COILED_ALTAR, {
 					i(275938),	-- Hex Lord's Gaze (COSMETIC!)
-					i(279449, {	-- Hex Troll Mask Fragment
-						i(275937),	-- Hex Lord's Visage (COSMETIC!)
+					i(279449),	-- Hex Troll Mask Fragment
+					i(275937, {	-- Hex Lord's Visage (COSMETIC!)
+						cost = { { "i", 279449, 4 } },	-- 4x Hex Troll Mask Fragment
 					}),
 					i(278290, { timeline = { REMOVED_12_2_0 } }),	-- Nebulous Voidcache: The Coiled Altar
 					i(279131),	-- Pillar of the Coiled Isle (DECOR!)

@@ -71,7 +71,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					i(210535, {	-- Mark of the Slumbering Somnowl (CI!)
 						cost = {
 							{ "i", 210566, 1 },	-- 1x Somnowl Feather Strand
-							{ "i", 194864, 3 },	-- 3x Runed Writhebark
+							{ "i", 194864, 1 },	-- 1x Runed Writhebark
 						},
 					}),
 				},
@@ -121,6 +121,14 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					coord = { 80.3, 65.1, ZANGARMARSH },
 				}),
 				i(210977, {	-- Coalesced Moonlight
+					cost = {
+						{ "i", 210874, 1 },	-- 1x Filled Vial
+						{ "i", 210875, 1 },	-- 1x Filled Vial
+						{ "i", 210876, 1 },	-- 1x Filled Vial
+						{ "i", 210877, 1 },	-- 1x Filled Vial
+						{ "i", 210879, 1 },	-- 1x Filled Vial
+						{ "i", 210880, 1 },	-- 1x Filled Vial
+					},
 					providers = {
 						{ "i", 210880 },	-- Filled Vial "B"
 						{ "i", 210879 },	-- Filled Vial "D"

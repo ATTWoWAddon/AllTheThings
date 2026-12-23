@@ -494,6 +494,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 33616 },	-- Unstable Mix
 						}),
 						i(34024),	-- Flask of Vrykul Blood (QI!)
+						i(33614, {	-- Empty Apothecary's Flask (QI!)
+							cost = { { "i", 34024, 1 } },	-- 1x Flask of Vrykul Blood
+						}),
 					}
 				}),
 				q(11457, {	-- Arming Kamagua

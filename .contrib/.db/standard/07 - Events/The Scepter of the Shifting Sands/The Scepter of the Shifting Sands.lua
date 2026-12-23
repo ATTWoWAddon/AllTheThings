@@ -370,8 +370,10 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 						objective(1, {	-- 0/1 Draconic For Dummies: Volume II
 							provider = { "i", 21111 },	-- Draconic For Dummies: Volume II
 						}),
-						i(21112, {	-- Magical Book Binding
+						i(21112),	-- Magical Book Binding
+						i(21111, {	-- Draconic For Dummies: Volume II
 							cost = {
+								{ "i", 21112, 1 },	-- Magical Book Binding
 								{ "i", 21103, 1 },	-- Draconic for Dummies [Chapter I] (Doctor Weavil)
 								{ "i", 21104, 1 },	-- Draconic for Dummies [Chapter II] (Blasted Lands Demons)
 								{ "i", 21105, 1 },	-- Draconic for Dummies [Chapter III] (Winterspring Demons)
@@ -380,9 +382,6 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 								{ "i", 21108, 1 },	-- Draconic for Dummies [Chapter VI] (Onyxia)
 								{ "i", 21109, 1 },	-- Draconic for Dummies [Chapter VII] (Blackwing Lair)
 								{ "i", 21110, 1 },	-- Draconic for Dummies [Chapter VIII] (Ragnaros)
-							},
-							groups = {
-								i(21111),	-- Draconic For Dummies: Volume II
 							},
 						}),
 						i(21517),	-- Gnomish Turban of Psychic Might

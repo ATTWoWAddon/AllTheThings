@@ -653,10 +653,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				isDaily = true,
 				groups = {
 					objective(1, {	-- Try out Winterspring Cat Toy
-						providers = {
-							{ "i", 68668 },	-- Winterspring Cat Toy
-							{ "i", 68663 },	-- Tough Yeti Hide
-							{ "i", 68662 },	-- Wildkin Feather
+						provider = { "i", 68668 },	-- Winterspring Cat Toy
+					}),
+					i(68668, {	-- Winterspring Cat Toy (QI!)
+						cost = {
+							{ "i", 68662, 5 },	-- 5x Wildkin Feather
+							{ "i", 68663, 1 },	-- 1x Tough Yeti Hide
 						},
 					}),
 					i(68663, {	-- Tough Yeti Hide
