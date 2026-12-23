@@ -52,12 +52,9 @@ battleground(MAP.WARSONG_GULCH, {
 	icon = 236350,
 	groups = {
 		n(ACHIEVEMENTS, {
-			-- CRIEVE NOTE: Not sure which one is which.
-			ach(62048, {	-- Master of Warsong Gulch
-				--races = HORDE_ONLY,
-			}),
-			ach(64028, {	-- Master of Warsong Gulch
-				--races = ALLIANCE_ONLY,
+			ach(62048),	-- Master of Warsong Gulch
+			ach(64028, {	-- Master of Warsong Gulch (second copy, not seen earned yet)
+				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 		}),
 		n(FACTIONS, {

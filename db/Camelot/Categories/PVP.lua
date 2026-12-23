@@ -5,22 +5,22 @@ local ach,cl,crit,exp,faction,h,i,m,mnt,n,pvprank,q,qo,s,title=_.CreateAchieveme
 categories.PVP=
 h(-303,{pvp=1,SortPriority=55,g={
 h(-12,{
-ach(63340,{r=2,sourceQuest=96915}),
-ach(63341,{r=2,sourceQuest=96918}),
-ach(63342,{r=2,sourceQuest=96921}),
-ach(62041,{r=2}),
-ach(62042,{r=2}),
-ach(62043,{r=2}),
-ach(62044,{r=2}),
-ach(62045,{r=2}),
-ach(64031,{r=1,sourceQuest=96915}),
-ach(64032,{r=1,sourceQuest=96918}),
-ach(64033,{r=1,sourceQuest=96921}),
-ach(64021,{r=1}),
-ach(64022,{r=1}),
-ach(64023,{r=1}),
-ach(64024,{r=1}),
-ach(64025,{r=1})}),
+ach(63340,{sourceQuest=96915}),
+ach(63341,{sourceQuest=96918}),
+ach(63342,{sourceQuest=96921}),
+ach(62041),
+ach(62042),
+ach(62043),
+ach(62044),
+ach(62045),
+ach(64031,{sourceQuest=96915,u=1}),
+ach(64032,{sourceQuest=96918,u=1}),
+ach(64033,{sourceQuest=96921,u=1}),
+ach(64021,{u=1}),
+ach(64022,{u=1}),
+ach(64023,{u=1}),
+ach(64024,{u=1}),
+ach(64025,{u=1})}),
 h(-292,{
 m(1459,{awp=16001,icon=236388,lore="Alterac Valley is a battleground players fight in frosty Alterac between the Frostwolf Clan (Horde) and Stormpike Guard (Alliance). Alterac Valley is notable both for how many people can queue per side (40) as well as how much honor each game rewards.",lvl=51,g={
 n(13419,{isRaid=1,r=1,g={
@@ -39,7 +39,7 @@ s(163796,19113,{f=5,loc=43,u=1}),
 i(19109,{b=1,f=52,lvl=58,u=1})}}),
 h(-12,{
 ach(62046),
-ach(64026)}),
+ach(64026,{u=1})}),
 h(-30,{
 exp(2959),
 exp(3299),
@@ -268,7 +268,7 @@ s(163443,18231,{f=10})})}}),
 m(1461,{awp=16001,icon=236385,lore="Arathi Basin is a 15v15 battleground located in Arathi Highlands. Players fight over five bases (Stables, Mines, Blacksmith, Lumber Mill, and Farm) which reward teams with resources. The more bases a team controls, the faster they accumulate resources. A team with all five bases captured will gain 30 resources per second.\n\nThe game is won when one team reaches 2000 resources. The most common way of winning is to hold three bases and defend, with the Blacksmith being a key base.",g={
 h(-12,{
 ach(62047),
-ach(64027)}),
+ach(64027,{u=1})}),
 h(-31,{
 faction(510,{icon=237568,OnTooltip=_.OnTooltipDB.ForArathiBasin,r=1,g={
 crit(5318,{achID=62047,id=1})}}),
@@ -488,13 +488,13 @@ i(21118,{b=1,f=53,lvl=38,minReputation={509,3000},spellID=25747}),
 i(21119,{b=1,f=53,lvl=28,minReputation={509,3000},spellID=25750})}})})}}),
 m(2524,{awp=16001,icon=441150,g={
 h(-12,{
-ach(62049,{r=1}),
-ach(64029,{r=2})}),
+ach(62049),
+ach(64029,{u=1})}),
 h(-31,{
 faction(2798,{icon=132485,r=1,g={
-crit(120304,{achID=62049,id=1,r=1})}}),
+crit(120304,{achID=62049,id=1})}}),
 faction(2799,{icon=132486,r=2,g={
-crit(120305,{achID=62049,id=2,r=1})}})}),
+crit(120305,{achID=62049,id=2})}})}),
 h(-45,{
 q(98887,{coords={14130466000860,14160630005980,14170736002920,14540806003060,14560578007680,14580582009760},lvl={30,39},qg=15350,r=1,g={
 qo(1,{cost={{"i",274895,3}}})}}),
@@ -662,7 +662,7 @@ s(308374,272957,{b=1,f=6,loc=41,lvl=60,minReputation={2799,42000}})}})})}}),
 m(1460,{awp=16001,icon=236350,lore="Warsong Gulch is a 10v10 capture-the-flag style battleground that traces the conflict between the Silverwing Sentinels seeking revenge on the orcs that chopped down the Ashenvale forest during the Third War.",g={
 h(-12,{
 ach(62048),
-ach(64028)}),
+ach(64028,{u=1})}),
 h(-31,{
 faction(890,{icon=132279,maps={1440},OnTooltip=_.OnTooltipDB.ForWarsongGulch,r=2,g={
 crit(5334,{achID=62048,id=2})}}),

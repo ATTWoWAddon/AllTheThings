@@ -48,12 +48,9 @@ battleground(MAP.ALTERAC_VALLEY, {
 			}),
 		}),
 		n(ACHIEVEMENTS, {
-			-- CRIEVE NOTE: Not sure which one is which.
-			ach(62046, {	-- Master of Alterac Valley
-				--races = HORDE_ONLY,
-			}),
-			ach(64026, {	-- Master of Alterac Valley
-				--races = ALLIANCE_ONLY,
+			ach(62046),	-- Master of Alterac Valley
+			ach(64026, {	-- Master of Alterac Valley (second copy, not seen earned yet)
+				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 		}),
 		explorationHeader({

@@ -19,12 +19,9 @@ battleground(MAP.ARATHI_BASIN, {
 	icon = 236385,
 	groups = {
 		n(ACHIEVEMENTS, {
-			-- CRIEVE NOTE: Not sure which one is which.
-			ach(62047, {	-- Master of Arathi Basin
-				--races = HORDE_ONLY,
-			}),
-			ach(64027, {	-- Master of Arathi Basin
-				--races = ALLIANCE_ONLY,
+			ach(62047),	-- Master of Arathi Basin
+			ach(64027, {	-- Master of Arathi Basin (second copy, not seen earned yet)
+				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 		}),
 		n(FACTIONS, {

@@ -8,11 +8,9 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 	icon = 441150,
 	groups = {
 		n(ACHIEVEMENTS, {
-			ach(62049, {	-- Master of Darkspear Islands
-				races = HORDE_ONLY,
-			}),
-			ach(64029, {	-- Master of Darkspear Islands
-				races = ALLIANCE_ONLY,
+			ach(62049),	-- Master of Darkspear Islands
+			ach(64029, {	-- Master of Darkspear Islands (second copy, not seen earned yet)
+				timeline = { TIMELINE.CREATED_1_60_1 },
 			}),
 		}),
 		n(FACTIONS, {
