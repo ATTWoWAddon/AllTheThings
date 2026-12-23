@@ -1143,7 +1143,7 @@ q(5534,{coords=14470534002180,lvl=47,qg=8420,sourceQuest=3601,g={
 qo(1,{crs={6195,6196,7885,7886},providers={{"i",13815}}})}}),
 q(86796,{awp=16001,coords=14470658001480,lvl=47,qg=237007,g={
 qo(1)}}),
-q(86747,{awp=16001,lvl=47,maxReputation={576,42000},repeatable=1,sourceQuest=86746,g={
+q(86747,{awp=16001,coords=14470420003880,lvl=47,maxReputation={576,42000},qg=235903,repeatable=1,sourceQuest=86746,g={
 qo(1,{crs={6200,6201,6202,236867,236874,236876},providers={{"i",235256}}})}}),
 q(91685,{awp=16001,coords=14470224005180,lvl=45,qg=247473,qi=247238,r=1,g={
 qo(1,{coords=14470404007980,cr=247972,providers={{"i",246938}}}),
