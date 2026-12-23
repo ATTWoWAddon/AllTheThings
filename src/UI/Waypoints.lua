@@ -16,6 +16,8 @@ local WaypointRunner = app.CreateRunner("waypoint");
 WaypointRunner.SetPerFrameDefault(5)
 local __TomTomWaypointCache = setmetatable({}, app.MetaTable.AutoTableOfTablesOfTables);
 local __TomTomWaypointCount, __PlottedGroup;
+---@type ATTQuestRow? # The chain root stays valid through queued source searches.
+local plottedQuestChain
 -- Determine the best (closest) waypoint compared to player location
 local function PlotBestWaypoint()
 	local pmap, px, py = app.GetPlayerPosition()
@@ -171,14 +173,41 @@ local function TryAddGroupWaypoints(group)
 		end
 	end
 end
+-- Each click replaces the shared coordinate cache and the Runner's end callback.
+-- Ignore older searches, including provider lookups queued in a previous frame.
+local waypointRequest = 0
+---@param request integer
+---@param search function
+local function RunWaypointSearch(request, search, ...)
+	if request == waypointRequest then search(...) end
+end
+
+--- Schedule a search in the current click's quest chain and coordinate cache.
+---@param search function
+local function QueueWaypointSearch(search, ...)
+	WaypointRunner.Run(RunWaypointSearch, waypointRequest, search, ...)
+end
+
+--- A starter's sourceParent or a search can point outside the chain. Use
+--- the displayed root for related quests, including hidden NPCs and objects.
+--- Objectives and independent unlocks keep their own tracking rules.
+---@param source {CACHE?: string, characterUnlock?: boolean, isOneTimeQuestUnavailable?: boolean}
+---@return boolean?
+local function IsUnavailableQuestSource(source)
+	if plottedQuestChain and source.CACHE == "Quests" and not source.characterUnlock then
+		return app.IsOneTimeQuestUnavailable(source, plottedQuestChain)
+	end
+	return source.isOneTimeQuestUnavailable
+end
 -- Quests started by an item (qs/qss) also plot where that item is obtained:
--- the closest coordinates on each place the item is sourced (e.g. the object a book is looted from)
+-- the nearest available source of each item (e.g. the object a book is looted from).
+-- A reward's parent quest can be unavailable even when the item is visible.
 local function TryAddQuestStarterWaypoints(group)
 	for _,itemID in app.EachID(group.qs, group.qss) do
 		for _,o in ipairs(SearchForObject("itemID", itemID, "field", true)) do
 			local source = o;
 			while source do
-				if source.coords then
+				if source.coords and not IsUnavailableQuestSource(source) then
 					TryAddGroupWaypoints(source);
 					break;
 				end
@@ -192,7 +221,11 @@ local function AddTomTomParentCoords(group)
 	local parent = group.sourceParent or group.parent;
 	while parent do
 		-- app.PrintDebug("WP:Parent:",parent.hash)
-		TryAddGroupWaypoints(parent);
+		-- A visible reward can lead back to an unavailable quest. Only a
+		-- direct click on that quest should plot its coordinates.
+		if not IsUnavailableQuestSource(parent) then
+			TryAddGroupWaypoints(parent);
+		end
 		if __TomTomWaypointCount > 0 then
 			break;
 		end
@@ -206,8 +239,10 @@ local function AddNestedTomTomWaypoints(group, depth, rootOnly)
 		if group.plotting then return false; end
 		group.plotting = true;
 		-- app.PrintDebug("WP:depth",depth,app:SearchLink(group))
-		-- always plot directly clicked otherwise don't plot saved or inaccessible groups
-		if depth == 0 or (not group.saved and not group.missingSourceQuests) then
+		-- +Locked can show a quest already done by another character. Skip its
+		-- locations on group clicks, but still visit independently visible children.
+		local skipQuest = depth > 0 and IsUnavailableQuestSource(group)
+		if depth == 0 or not (skipQuest or group.saved or group.missingSourceQuests) then
 			-- app.PrintDebug("WP:Group",app:SearchLink(group))
 			TryAddGroupWaypoints(group);
 			TryAddQuestStarterWaypoints(group);
@@ -232,7 +267,7 @@ local function AddNestedTomTomWaypoints(group, depth, rootOnly)
 		-- if the Thing is specifically NOT a Quest
 		-- check for the search result of the source quests of the Thing
 		-- e.g. Achievement using sourceQuest
-		if group.key ~= "questID" then
+		if not skipQuest and group.key ~= "questID" then
 			for _,questID in app.EachID(group.sourceQuest, group.sourceQuests) do
 				for _,o in ipairs(SearchForObject("questID", questID, "field", true)) do
 					-- app.PrintDebug("WP:sq-Search:",o.hash)
@@ -242,7 +277,7 @@ local function AddNestedTomTomWaypoints(group, depth, rootOnly)
 		end
 		group.plotting = nil;
 		-- no waypoints added yet, then try adding waypoints via the providers afterwards
-		if __TomTomWaypointCount == 0 then
+		if not skipQuest and __TomTomWaypointCount == 0 then
 			AddTomTomProviderResults(group, 0)
 		end
 	end
@@ -258,22 +293,28 @@ local function AddTomTomParentChainWaypoint(group, depth)
 		group.plotting = nil;
 	end
 end
-local function AddTomTomRawSearchResultWaypoints(field, value)
+-- Searches restart at depth zero. Only a lookup for the clicked row itself
+-- may use a restricted quest's coordinates, even if a provider has the same ID.
+local function AddTomTomRawSearchResultWaypoints(field, value, direct)
 	if not field or not app.ThingKeys[field] or not tonumber(value) or tonumber(value) < 1 then return end
 
 	for _,o in ipairs(SearchForObject(field, value, "field", true)) do
 		-- app.PrintDebug("WP:Search:",o,field,value,app:RawSearchLink(field, value))
-		AddNestedTomTomWaypoints(o, 0, true);
-		AddTomTomParentCoords(o);
+		if direct or not IsUnavailableQuestSource(o) then
+			AddNestedTomTomWaypoints(o, 0, true);
+			AddTomTomParentCoords(o);
+		end
 	end
 end
 local function AddTomTomSearchResultWaypoints(group)
 	if not group.visible then return end
+	local direct = group == __PlottedGroup
+	if not direct and IsUnavailableQuestSource(group) then return end
 
 	local key = group.key;
 	if not key then return end
 
-	AddTomTomRawSearchResultWaypoints(key, group[key])
+	AddTomTomRawSearchResultWaypoints(key, group[key], direct)
 end
 local function AddTomTomAlternateDirectResults(group, depth)
 	if not group.visible then return end
@@ -290,9 +331,9 @@ local function AddTomTomAlternateDirectResults(group, depth)
 		-- queue searches for 2 layers of groups
 		local e = app.EmptyTable;
 		for _,o in ipairs(group.g or e) do
-			WaypointRunner.Run(AddTomTomSearchResultWaypoints, o);
+			QueueWaypointSearch(AddTomTomSearchResultWaypoints, o)
 			for _,p in ipairs(o.g or e) do
-				WaypointRunner.Run(AddTomTomSearchResultWaypoints, p);
+				QueueWaypointSearch(AddTomTomSearchResultWaypoints, p)
 			end
 		end
 	end
@@ -311,23 +352,28 @@ AddTomTomProviderResults = function(group, depth)
 	-- grab providers from this group and try to plot their waypoints...
 	if group.providers then
 		for _,p in ipairs(group.providers) do
-			WaypointRunner.Run(AddTomTomRawSearchResultWaypoints, ProviderToField[p[1]], p[2])
+			QueueWaypointSearch(AddTomTomRawSearchResultWaypoints, ProviderToField[p[1]], p[2])
 		end
 	end
 	for _,npcID in app.EachID(group.cr, group.crs) do
-		WaypointRunner.Run(AddTomTomRawSearchResultWaypoints, "npcID", npcID)
+		QueueWaypointSearch(AddTomTomRawSearchResultWaypoints, "npcID", npcID)
 	end
 	-- is Cost really something that we'd plot for a waypoint? Probably not...
 end
-app.AddTomTomWaypoint = function(group)
+-- A new selection supersedes any unfinished route, even across windows.
+function app.AddTomTomWaypoint(group)
 	-- app.PrintDebug("WP:Global",app:SearchLink(group))
+	waypointRequest = waypointRequest + 1
 	wipe(__TomTomWaypointCache);
 	__TomTomWaypointCount = 0;
 	__PlottedGroup = group;
+	-- Use the displayed parent path before any lookup follows sourceParent.
+	local root = app.GetRelativeGroup(group, "window")
+	plottedQuestChain = root and app.IsQuestChainRow(root) and root or nil
 	-- attempt to cache all coords
-	WaypointRunner.Run(AddNestedTomTomWaypoints, group, 0);
-	WaypointRunner.Run(AddTomTomParentChainWaypoint, group, 0);
-	WaypointRunner.Run(AddTomTomAlternateDirectResults, group, 0);
+	QueueWaypointSearch(AddNestedTomTomWaypoints, group, 0)
+	QueueWaypointSearch(AddTomTomParentChainWaypoint, group, 0)
+	QueueWaypointSearch(AddTomTomAlternateDirectResults, group, 0)
 	-- actually send the coords now that every coord has been cached
 	WaypointRunner.OnEnd(PlotCachedCoords);
 end

@@ -48,6 +48,9 @@ end
 -- But when that project comes around I guess we will see what happens...
 
 local CreateCharacterUnlockQuestItem = app.ExtendClass("Item", "CharacterUnlockQuestItem", "questID", {
+	-- Item-backed unlocks track a quest just like CharacterUnlockQuest below.
+	ImportFrom = "Quest",
+	ImportFields = { "isOneTimeQuestUnavailable", "OnSetVisibility" },
 	CACHE = function() return CACHE_QUESTS end,
 	collectible = Collectible,
 	collected = CollectedAsQuest,

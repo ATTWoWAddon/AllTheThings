@@ -320,8 +320,9 @@ do
 	},
 	"WithQuest", {
 		CACHE = function() return "Quests" end,
+		-- A hidden quest can use up its account completion on another character.
 		ImportFrom = "Quest",
-		ImportFields = { "repeatable", "altcollected", "trackable", "saved" },
+		ImportFields = { "repeatable", "altcollected", "trackable", "saved", "isOneTimeQuestUnavailable", "OnSetVisibility" },
 		CollectibleType = function() return "QuestsHidden" end,
 		collectible = app.GlobalVariants.AndLockCriteria.collectible or app.CollectibleAsQuest,
 		locked = app.GlobalVariants.AndLockCriteria.locked,

@@ -894,16 +894,34 @@ local function AttachTooltipSearchResults(tooltip, method, ...)
 	-- The ATT window row being hovered only applies to its own tooltip. Other tooltips shown at the same time (e.g. the
 	-- comparison tooltips of the equipped item) would otherwise read the row's Item ID, description and PvP note.
 	local row = app.ActiveRowReference
+	---@type ATTQuestRow?
+	local questRow
 	if row then
 		local owner = tooltip.GetOwner and tooltip:GetOwner()
 		if not (owner and owner.ref == row) then
 			app.ActiveRowReference = nil
+		elseif row.isOneTimeQuestUnavailable or app.IsQuestChainRow(row) then
+			questRow = row
 		end
 	end
 	app.SetSkipLevel(1);
 	local status, group, working = pcall(app.GetCachedSearchResultsForTooltip, method, ...)
 	app.SetSkipLevel(0);
 	if status then
+		if questRow then
+			-- An ID-only placeholder lacks the prerequisites. Let RowOnEnter
+			-- supply the details if the search did not find the quest.
+			if not group or group.missing then return end
+			-- Keep the link's rewards for Contains. The chain rearranges
+			-- them for display, and the cached link belongs to all windows.
+			group = app.CloneObject(group, true)
+			-- An explicit false also overrides the search class's status getter.
+			group.isOneTimeQuestUnavailable = questRow.isOneTimeQuestUnavailable or false
+			if group.isOneTimeQuestUnavailable and app.IsQuestChainRow(questRow) then
+				-- Only the chain calculated its totals with account tracking off.
+				group.progress, group.total = questRow.progress, questRow.total
+			end
+		end
 		if group then
 			-- If nothing was put into the tooltip initially, mark the text of the source.
 			if tooltip:NumLines() == 0 then

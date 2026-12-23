@@ -168,8 +168,9 @@ app.CreateObject = app.CreateClass("Object", "objectID", {
 function(t) return t.type == "AsGenericObjectContainer" end,
 "AsSubGenericObjectWithQuest", {
 	CACHE = function() return "Quests" end,
+	-- Both object variants track hidden quests, including once-per-account limits.
 	ImportFrom = "Quest",
-	ImportFields = { "repeatable", "trackable", "saved" },
+	ImportFields = { "repeatable", "trackable", "saved", "isOneTimeQuestUnavailable", "OnSetVisibility" },
 	CollectibleType = function() return "QuestsHidden" end,
 	collectible = app.GlobalVariants.AndLockCriteria.collectible,
 	collected = function(t)
@@ -188,7 +189,7 @@ function(t) return t.type == "AsSubGenericObject" end,
 "WithQuest", {
 	CACHE = function() return "Quests" end,
 	ImportFrom = "Quest",
-	ImportFields = { "repeatable", "trackable", "saved" },
+	ImportFields = { "repeatable", "trackable", "saved", "isOneTimeQuestUnavailable", "OnSetVisibility" },
 	CollectibleType = function() return "QuestsHidden" end,
 	collectible = app.GlobalVariants.AndLockCriteria.collectible,
 	collected = function(t)
