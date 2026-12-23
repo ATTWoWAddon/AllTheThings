@@ -150,6 +150,7 @@ index.
 | [battle-pet-coords.lua](../../tests/battle-pet-coords.lua) | The [Battle Pets window][pet-window] combines coordinates from sources and NPCs without duplicates or changes to the source records. |
 | [battle-pet-progression.lua](../../tests/battle-pet-progression.lua) | [Pet collection rules][pets] apply Max Copies and Max Level & Rare settings. |
 | [retail-profession-ranks.lua](../../tests/retail-profession-ranks.lua) | The [Tradeskills window](../../src/UI/Windows/Retail/Tradeskills.lua) [schedules refreshes][callback] for personal ranks, ignores other players' views, and handles missing recipe APIs. |
+| [rare-macro-world-bosses.lua](../../tests/rare-macro-world-bosses.lua) | The [Rare Target Macro](../../src/Modules/RareMacro.lua) lists the Rares of a zone and the world bosses from before Mists of Pandaria. |
 | [reagents-harvest.lua](../../tests/reagents-harvest.lua) | The [Tradeskills window](../../src/UI/Windows/Retail/Tradeskills.lua) keeps reagent pairs as numbers in memory, saves readable pairs during a harvest, and skips optional reagents. |
 | [reagents-season.lua](../../tests/reagents-season.lua) | [Reagent initialization][base] adds Season of Discovery recipes to Classic Era only while that season is active. Packing and unpacking preserve the crafted item ID and count, even when the ID is missing. |
 

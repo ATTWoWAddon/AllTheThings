@@ -1,5 +1,6 @@
 -- Rare Target Macro
--- Keeps an account macro up to date with a /tar line for each Rare that ATT sources in the current zone,
+-- Keeps an account macro up to date with a /tar line for each Rare that ATT sources in the current zone
+-- (and each world boss from before Mists of Pandaria, see IsRareWorldBoss),
 -- plus a second one for the rest when they don't all fit in one.
 local _, app = ...;
 local L = app.L;
@@ -28,7 +29,7 @@ local MAX_ACCOUNT_MACROS = MAX_ACCOUNT_MACROS or 120;
 -- /tar matches the start of a name, so when the full names don't fit, names are cut to the shortest prefix
 -- no other known NPC in the zone shares, but never below this many characters
 local MIN_PREFIX = 4;
-local RARES;
+local RARES, WORLD_BOSSES;
 
 -- The event frame is only created once the option is turned on
 local Frame, GetFrame;
@@ -244,8 +245,26 @@ local function IsListedAsRare(o)
 	return false;
 end
 
+-- Whether the NPC is a world boss from before Mists of Pandaria. Those respawn as rarely as Rares do;
+-- since Mists they respawn much faster, so the later ones are left out.
+-- They are listed under a WORLD_BOSSES header, usually of their expansion. One without an expansion
+-- (e.g. listed in its zone) only counts in the versions of the game which have no later ones.
+local MISTS_EXPANSION, MISTS_BUILD = 5, 50000;
+local function IsRareWorldBoss(o)
+	local parent = o.parent;
+	if not (WORLD_BOSSES and parent and parent.headerID == WORLD_BOSSES) then return false end
+	if app.GameBuildVersion < MISTS_BUILD then return true end
+	while parent do
+		local expansionID = parent.expansionID;
+		if expansionID then return expansionID < MISTS_EXPANSION end
+		parent = parent.parent;
+	end
+	return false;
+end
+
 local function GetRaresForMap(mapID)
 	RARES = RARES or app.HeaderConstants.RARES;
+	WORLD_BOSSES = WORLD_BOSSES or app.HeaderConstants.WORLD_BOSSES;
 	local rares, seen, others = {}, {}, {};
 	local results = app.SearchForField("mapID", mapID);
 	if not results then return rares, others end
@@ -255,10 +274,11 @@ local function GetRaresForMap(mapID)
 		end
 	end
 	-- Rares sourced in another zone which also appear here (their maps or coords list this map),
-	-- e.g. Ghost Howl, a Mulgore Rare which can also spawn in Thunder Bluff
+	-- e.g. Ghost Howl, a Mulgore Rare which can also spawn in Thunder Bluff.
+	-- World bosses are listed by expansion instead of by zone, so they are found the same way (e.g. Garr in Mount Hyjal)
 	for _,result in ipairs(results) do
 		local npcID = result.key == "npcID" and result.npcID;
-		if npcID and npcID > 0 and not seen[npcID] and IsListedAsRare(result) then
+		if npcID and npcID > 0 and not seen[npcID] and (IsListedAsRare(result) or IsRareWorldBoss(result)) then
 			seen[npcID] = true;
 			tinsert(rares, result);
 			AddCreatures(result, others);
