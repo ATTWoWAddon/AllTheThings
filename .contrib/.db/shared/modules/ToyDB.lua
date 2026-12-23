@@ -1688,10 +1688,12 @@ i(286718);	-- Peculiar Pocket Portal
 i(288332);	-- Resonant Azerite Matrix
 i(286763);	-- Reusable Azerite Geode
 --- UNSORTED ---
+i(293961);	-- Anguish Incarnate
 i(288349);	-- Anguished Victory
 i(289563);	-- Astalor's Personal Crystal
 i(288298);	-- Azerite Embracer
 i(288359);	-- Delver's Harrowing Portal
+i(294477);	-- Devouring Champion's Illustrious Banner
 i(289218);	-- Hacked Titan Scanner
 i(291979);	-- Rocky's Secret Handshake
 i(286474);	-- Shan Hai Hearthstone

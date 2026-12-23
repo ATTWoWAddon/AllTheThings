@@ -2640,6 +2640,7 @@ i(287533, 1299728);	-- Remade Crystalline Elemental
 i(223500, 449260);	-- Waxter
 --- UNSORTED ---
 i(0, 1329673);	-- Azerite Comet
+i(277520, 1302225);	-- Discordant Core Drake
 i(291497, 1332375);	-- Fractalite Flyer
 i(284388, 1316061);	-- Fragment of Midnight
 i(281138, 1310212);	-- Frost Drake
@@ -2655,6 +2656,7 @@ i(0, 1329211);	-- Primeval Azerite Golem
 i(284389, 1316063);	-- Primeval Venomwing
 i(277524, 1302232);	-- Radiant Core Drake
 i(276463, 1299729);	-- Raging Bloodshard
+i(289689, 1329334);	-- Resonating Worldshard
 i(0, 1299731);	-- Sanctified Bonewarden
 i(276422, 1299648);	-- Soulfire Pegasus
 i(288956, 1327233);	-- Spawn of Quicksilver
