@@ -74,7 +74,11 @@ app.EquipmentFilters = {
 	[53] = true,  -- Trinket
 
 	[57] = true,  -- Profession Equipment
+	[113] = true, -- Bags
 }
+if app.GameBuildVersion < 40000 then
+	app.EquipmentFilters[37] = true; -- Ammo (removed with Cataclysm)
+end
 if app.GameBuildVersion >= 70000 then
 	app.EquipmentFilters[11] = true; -- Artifacts
 end
@@ -88,7 +92,7 @@ local function CreateItems(filterIDs)
 	local items = {};
 	for _,filterID in ipairs(filterIDs) do
 		local name = itemFilterNames[filterID];
-		if name and (filterID ~= 11 or app.GameBuildVersion >= 70000) then
+		if name and app.EquipmentFilters[filterID] then	-- some only exist in certain versions of the game
 			items[#items + 1] = {
 				text = name,
 				tooltip = L.FILTER_ID..": "..filterID,
@@ -128,6 +132,8 @@ settings.CreateCheckList(child, {
 		{ title = OTHER or "Other", items = CreateItems({
 			11,	-- Artifacts (TODO: move to separate Thing instead of Filter Type)
 			57,	-- Profession Equipment
+			37,	-- Ammo
+			113,	-- Bags
 		}) },
 	},
 });
