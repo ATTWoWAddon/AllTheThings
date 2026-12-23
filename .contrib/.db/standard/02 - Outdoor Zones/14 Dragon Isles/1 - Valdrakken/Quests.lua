@@ -506,31 +506,35 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				coord = { 29.5, 49.5, VALDRAKKEN },
 				timeline = { ADDED_10_2_7 },
 				groups = {
-					objective(3, {	-- 0/1 alvi complete
+					objective(2, {	-- 0/1 Scout Santuun interviewed
+						provider = { "n", 196734 },	-- Scout Santuun
+						coord = { 39.6, 49.6, OHNAHRAN_PLAINS },
+					}),
+					objective(3, {	-- 0/1 Waywatcher Alvi interviewed
 						provider = { "n", 191753 },	-- Waywatcher Alvi
 						coord = { 54.6, 69.4, THALDRASZUS },
 					}),
-					objective(4, {	-- 0/1 Hunter Narman slain
+					objective(4, {	-- 0/1 Hunter Narman interviewed
 						provider = { "n", 191924 },	-- Hunter Narman
 						coord = { 63.6, 40.4, OHNAHRAN_PLAINS },
 					}),
-					objective(5, {	-- 0/1 Windsage Dawa slain
+					objective(5, {	-- 0/1 Windsage Dawa interviewed
 						provider = { "n", 190192 },	-- Windsage Dawa
 						coord = { 62.8, 35.4, OHNAHRAN_PLAINS },
 					}),
-					objective(6, {	-- 0/1 Zuttiki slain
+					objective(6, {	-- 0/1 Zuttiki interviewed
 						provider = { "n", 190527 },	-- Zuttiki <Attendant>
 						coord = { 49.6, 58.8, THALDRASZUS },
 					}),
-					objective(7, {	-- 0/1 Gnoll Mon-Ark slain
+					objective(7, {	-- 0/1 Gnoll Mon-Ark interviewed
 						provider = { "n", 183997 },	-- Gnoll Mon-Ark
 						coord = { 12.8, 22.0, THE_AZURE_SPAN },
 					}),
-					objective(8, {	-- 0/1 Ecologist Tharu slain
+					objective(8, {	-- 0/1 Ecologist Tharu interviewed
 						provider = { "n", 186428 },	-- Ecologist Tharu
 						coord = { 74.4, 42.0, THE_WAKING_SHORES },
 					}),
-					objective(9, {	-- 0/1 Ecologist Iskha slain
+					objective(9, {	-- 0/1 Ecologist Iskha interviewed
 						provider = { "n", 186410 },	-- Ecologist Iskha
 						coord = { 74.4, 42.0, THE_WAKING_SHORES },
 					}),
