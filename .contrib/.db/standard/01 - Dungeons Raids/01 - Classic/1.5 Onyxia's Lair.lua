@@ -227,12 +227,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 									timeline = { ADDED_7_0_3, REMOVED_7_0_3_LAUNCH },
 									classes = { HUNTER },
 								}),
-								i(18713, {	-- Rhok'delar, Longbow of the Ancient Keepers
-									cost = {
-										{ "i", 18707, 1 },	-- 1x Ancient Rune Etched Stave
-										{ "i", 18724, 1 },	-- 1x Enchanted Black Dragon Sinew
-									},
-								}),
+								i(18713),	-- Rhok'delar, Longbow of the Ancient Keepers
 							},
 						}),
 						i(18715, {	-- Lok'delar, Stave of the Ancient Keepers

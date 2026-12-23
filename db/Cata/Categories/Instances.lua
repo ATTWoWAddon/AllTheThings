@@ -876,7 +876,7 @@ qo(2,{coords=14280253006590,crs={14529,14534},description="Use Concussive Shot/S
 qo(3,{coords=14510247007600,crs={14530,14536},description="This is the hardest demon:\n\nStrengths:\n* He does NOT predictably chase you. He frequently stops to fear (disorienting you and causing around 800 damage also) or will stop to shoot homing beetles at you.\n* The homing beetles basically prevent you from bandaging. They move extremely slow but hit extremely hard\n* If you leave melee range (further than 2-3 range or so), he uses an instant cast fear spell that also does 700-800 damage instantly, and he can cast these quickly, almost seemingly chain casting. Shadow protection potions do absorb this damage, however, even with greater potions, he tears through them very fast. It's also likely that the fear will send you into the homing beetles\n* Seemingly unlimited mana bar, so Viper Sting is useless\n* Scorpid sting has very little/no effect on him\n* Melees extremely hard and fast (200+) when in normal form\n\nWeaknesses:\n* If you use Rank 3 Wing Clip on him, it immobilizes him completely with \"Crippling Clip\" for 30 seconds.\n* The homing missiles (creepings) are not fired when you remain in melee range\n* He does NOT cast his fear when you remain in melee range\n* Must be 'chilled' via Frost Trap prior to fully engaging\n\nLocated in Silithus.",providers={{"i",18954}},u=2}),
 qo(4,{coords=14520603001320,crs={14531,14535},description="Kite him using Aspect of the Cheetah. Keep Serpent Sting on at all times and use Concussive Shot whenever he gets close. It is important to remain beyond 30 yards of the Demonic Doom, yet within range to use Arcane Shot so that he continues chasing you. If you rely completely on Serpent Sting for damage, he will break aggro and return to where he started. Once you apply Serpent Sting, count to 4, and apply it again before it wears off (the damage does stack). You will be able to see this by a 2nd damage listing \"Stinging Trauma\", which will continue to increase each time the sting is applied.\n\nBe sure to clear the area you plan on fighting so as to not get dazed by another NPC wandering by.\n\nLocated in Winterspring.",providers={{"i",18955}},u=2}),
 i(18707,{b=1,cost={{"i",18724,1}},lvl=60,q=4,u=2,g={
-s(129617,18713,{b=1,c={3},cost={{"i",18724,1},{"i",18707,1}},f=32,lvl=60,q=4,u=2})}}),
+s(129617,18713,{b=1,c={3},f=32,lvl=60,q=4,u=2})}}),
 s(129619,18715,{b=1,c={3},description="Go back to Felwood after having completed all the quests and a chat icon will become available, allowing you to interact with one of the ancients. Speak to him and he will give you the staff.",f=28,lvl=60,q=4,sourceQuests={7634,7635,7636},u=2})}}),
 q(7508,{awp=10100,c={1,2},cr=14368,lvl=60,maps={234},qs=18513,rwp=30300,sourceQuest=7507,u=2}),
 q(7509,{awp=10100,c={1,2},lvl=60,maps={234},qg=14368,rwp=30300,sourceQuest=7508,u=2,g={
@@ -19844,7 +19844,7 @@ qo(4,{c={4},providers={{"i",74750}}}),
 i(74749,{c={4},coords={14530506006100,14540576006560},cost={{"i",74246,1},{"g",100000000}},description="Just log out for 12 hours. Read a book or something!",q=1,qgs={57800,57801},g={
 i(74748,{c={4},q=1})}}),
 i(74750,{c={4},coords=2410290002500,cost={{"i",74748,1}},providers={{"n",55488}},q=1,g={
-i(74752,{c={4},cost={{"i",74750,1},{"i",74748,1}},q=1})}})}}),
+i(74752,{c={4},q=1})}})}}),
 q(30093,{c={4},coords=2170700004080,qg=57770,sourceQuest=30092,g={
 qo(1,{c={4},coords=2170644005600,providers={{"n",57802}}})}}),
 q(30109,{c={4},coords=14300526007760,qg=57770,sourceQuest=30108,g={

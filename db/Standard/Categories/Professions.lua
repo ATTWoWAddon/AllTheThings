@@ -5538,7 +5538,7 @@ r(192804,{learnedAt=20,requireSkill=773,skillID=2508})}}),
 q(39953,{coords=6270416003720,lvl=10,maps={703,704,705},qg=92195,requireSkill=773,sourceQuests={39943,39950,40052}}),
 q(39957,{coords=6270416003720,cost={{"i",124124,1}},lvl=45,qg=92195,requireSkill=773,sourceQuest=39953,g={
 i(129204,{requireSkill=773,spellID=211808}),
-i(137187,{cost={{"i",129204,25},{"i",124124,1}},requireSkill=773}),
+i(137187,{cost={{"i",129204,25}},requireSkill=773}),
 r(191659,{learnedAt=40,requireSkill=773,skillID=2508})}}),
 q(39942,{description="There is a chance of getting this quest when milling Aethril.",lvl=10,qs=136909,requireSkill=773,g={
 r(209658,{requireSkill=773,skillID=2508})}}),

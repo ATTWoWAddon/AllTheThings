@@ -5027,10 +5027,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 						groups = {
 							i(129204),	-- Vial of Felsoul Blood (QI!)
 							i(137187, {	-- Felsoul Ink (QI!)
-								cost = {
-									{ "i", 124124, 1 },	-- 1x Blood of Sargeras
-									{ "i", 129204, 25 },	-- 25x Vial of Felsoul Blood
-								},
+								cost = { { "i", 129204, 25 } },	-- 25x Vial of Felsoul Blood (and the Blood of Sargeras of the quest)
 							}),
 							r(191659),	-- Darkmoon Card of the Legion [Rank 1] (RECIPE!)
 						},

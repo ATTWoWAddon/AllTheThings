@@ -889,7 +889,7 @@ qo(3,{coords=810247007600,crs={14530,14536},description="This is the hardest dem
 qo(4,{coords=830603001320,crs={14531,14535},description="Kite him using Aspect of the Cheetah. Keep Serpent Sting on at all times and use Concussive Shot whenever he gets close. It is important to remain beyond 30 yards of the Demonic Doom, yet within range to use Arcane Shot so that he continues chasing you. If you rely completely on Serpent Sting for damage, he will break aggro and return to where he started. Once you apply Serpent Sting, count to 4, and apply it again before it wears off (the damage does stack). You will be able to see this by a 2nd damage listing \"Stinging Trauma\", which will continue to increase each time the sting is applied.\n\nBe sure to clear the area you plan on fighting so as to not get dazed by another NPC wandering by.\n\nLocated in Winterspring.",providers={{"i",18955}},u=2}),
 i(18707,{b=1,cost={{"i",18724,1}},spellID=23192,u=2,g={
 ach(11296,{awp=70003,c={3},rwp=70003,u=2}),
-s(7448,18713,{b=1,c={3},cost={{"i",18724,1},{"i",18707,1}},f=32,lvl=25,u=2})}}),
+s(7448,18713,{b=1,c={3},f=32,lvl=25,u=2})}}),
 s(7449,18715,{b=1,c={3},description="Go back to Felwood after having completed all the quests and a chat icon will become available, allowing you to interact with one of the ancients. Speak to him and he will give you the staff.",f=28,lvl=25,sourceQuests={7634,7635,7636},spellID=14097,u=2})}}),
 q(7508,{awp=10100,c={1,2},cr=14368,maps={234},qs=18513,rwp=30300,sourceQuest=7507,u=2}),
 q(7509,{awp=10100,c={1,2},maps={234},qg=14368,rwp=30300,sourceQuest=7508,u=2,g={
@@ -20685,7 +20685,7 @@ qo(4,{c={4},providers={{"i",74750}}}),
 i(74749,{c={4},coords={840506006100,850576006560},cost={{"i",74246,1},{"g",100000000}},description="Just log out for 12 hours. Read a book or something!",qgs={57800,57801},g={
 i(74748,{c={4},spellID=104581})}}),
 i(74750,{c={4},coords=2410290002500,cost={{"i",74748,1}},providers={{"n",55488}},g={
-i(74752,{c={4},cost={{"i",74750,1},{"i",74748,1}}})}})}}),
+i(74752,{c={4}})}})}}),
 q(30093,{c={4},coords=2170700004080,lvl=35,qg=57770,sourceQuest=30092,g={
 qo(1,{c={4},coords=2170644005600,providers={{"n",57802}}})}}),
 q(30109,{c={4},coords=420526007760,lvl=35,qg=57770,sourceQuest=30108,g={
