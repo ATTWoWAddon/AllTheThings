@@ -474,12 +474,13 @@ app.AddEventHandler("OnReady", function()
 
 		local function AreAnyATTWaypointsPersisted()
 			-- If there are any persisted waypoints, recover their tooltips
+			-- Addons standing in for TomTom can keep other values in here, so only tables are read
 			local waypointsByMapID = tomTom.waypoints;
-			if not waypointsByMapID then return false; end
+			if type(waypointsByMapID) ~= "table" then return false; end
 
 			for mapID,waypointsByMap in pairs(waypointsByMapID) do
-				for waypointUID,waypoint in pairs(waypointsByMap) do
-					if waypoint.from == "ATT" then
+				for waypointUID,waypoint in pairs(type(waypointsByMap) == "table" and waypointsByMap or app.EmptyTable) do
+					if type(waypoint) == "table" and waypoint.from == "ATT" then
 						return true;
 					end
 				end
@@ -495,11 +496,11 @@ app.AddEventHandler("OnReady", function()
 			local function RemoveCompletedWaypoints()
 				if not app.Settings:GetTooltipSetting("Waypoints:AutoRemove") then return end
 				local waypointsByMapID = tomTom.waypoints;
-				if not waypointsByMapID then return end
+				if type(waypointsByMapID) ~= "table" then return end
 				local done;
 				for _,waypointsByMap in pairs(waypointsByMapID) do
-					for _,waypoint in pairs(waypointsByMap) do
-						local thingPaths = waypoint.from == "ATT" and waypoint.thingPaths;
+					for _,waypoint in pairs(type(waypointsByMap) == "table" and waypointsByMap or app.EmptyTable) do
+						local thingPaths = type(waypoint) == "table" and waypoint.from == "ATT" and waypoint.thingPaths;
 						if thingPaths then
 							local things = ThingsByPaths[thingPaths];
 							if not things then
