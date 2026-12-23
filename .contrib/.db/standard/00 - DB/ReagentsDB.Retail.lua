@@ -16756,9 +16756,6 @@ ExportDB.ReagentsDB = {
 	[135538] = {	-- Bear Fur
 		[187058] = { 127364, 5 },	-- Silkweave Hood Lining
 	},
-	[136342] = {	-- Obliterum Ash
-		[207520] = { 124125, 100 },	-- Obliterum
-	},
 	[136538] = {	-- Namha's Stonehide Leather
 		[208596] = { 136539, 10 },	-- Tanned Stonehide Leather
 	},
@@ -21333,9 +21330,6 @@ ExportDB.ReagentsDB = {
 		[1243793] = { 246597, 2 },	-- Perpetual Motion Crate
 		[1243801] = { 246606, 2 },	-- Mechagon Armory Rack
 		[1243803] = { 246485, 3 },	-- Mechagnome Sustenance Distributor
-	},
-	[169697] = {	-- Nightshade Petal
-		[300748] = { 171315, 9 },	-- Nightshade
 	},
 	[169701] = {	-- Death Blossom
 		[256133] = { 171370, 2 },	-- Potion of Specter Swiftness

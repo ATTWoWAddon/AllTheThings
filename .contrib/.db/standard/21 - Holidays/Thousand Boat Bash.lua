@@ -77,6 +77,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.THOUSAND_BOAT_BASH, n(THOUSAND_BOAT_BASH_
 				{ "i", 144077, 20 },	-- 20x Submarine Tar
 			},
 		}),
-		i(144077),	-- Submarine Tar -- TODO: where it is found
+		n(ZONE_DROPS, {
+			i(144077),	-- Submarine Tar
+		}),
 	},
 })));

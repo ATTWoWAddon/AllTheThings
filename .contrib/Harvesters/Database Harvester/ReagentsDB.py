@@ -9,6 +9,8 @@ this (and parse) again whenever recipes were sourced or a new build is out.
 ReagentsDB[reagentItemID][recipeID] = { craftedItemID, reagentCount }
 Recipes which don't craft an item (enchants) aren't written: nothing in the addon uses them.
 
+EXCLUDED_RECIPES lists the recipes which nobody can craft anymore: they are left out by hand.
+
 Combinations ("Combine 10 fragments") aren't written: they belong to no profession, and are cast by using one of their
 reagents (see ItemEffect). In the DB, the combined item has its parts as "cost" instead. (The tables often say 9 where 10 are
 needed, because the used item isn't counted.)
@@ -58,6 +60,12 @@ CRAFT_EFFECTS = {24, 157}
 RETAIL_CRAFT_EFFECTS = CRAFT_EFFECTS | {59, 294}
 # Retail: Craft Item, Craft Enchant (their EffectMiscValue_0 is a CraftingData ID)
 CRAFTING_DATA_EFFECTS = {288, 301}
+# Recipes which are never written: the client still has them, but nobody can craft them anymore. (Recipes which ATT marks as
+# removed don't belong here: whoever learned them can still craft them.)
+EXCLUDED_RECIPES = {
+    207520,  # Obliterum, from Obliterum Ash
+    300748,  # Nightshade, from Nightshade Petals
+}
 
 
 def read(path):
@@ -252,7 +260,7 @@ def summary(reagents):
 def build_flavour(flavour):
     compiled, wago, items, output, preprocessor = FLAVOURS[flavour]
     build = current_build(wago)
-    sourced = sourced_recipes(compiled)
+    sourced = sourced_recipes(compiled) - EXCLUDED_RECIPES
     if flavour == "Retail":
         names = {int(row["ID"]): row["Display_lang"].replace("\n", " ") for row in table("ItemSparse", build)}
         qualities, slot_items = {}, collections.defaultdict(list)
@@ -276,6 +284,8 @@ def build_flavour(flavour):
         if items:
             recipe_reagents[int(row["SpellID"])] = items
     skills, used = profession_skills(build), used_items(wago, build)
+    for recipe in EXCLUDED_RECIPES:
+        recipe_reagents.pop(recipe, None)
     combinations = {
         recipe
         for recipe, items in recipe_reagents.items()
@@ -295,7 +305,7 @@ def build_flavour(flavour):
     write_db(lines, "ReagentsDB", reagents, names)
     print(f"{flavour} {build}: {summary(reagents)}")
     if flavour == "Era":
-        season = build_reagents(sourced_recipes("VanillaSOD") - sourced - combinations, spell_reagents, crafted)
+        season = build_reagents(sourced_recipes("VanillaSOD") - EXCLUDED_RECIPES - sourced - combinations, spell_reagents, crafted)
         lines.append("-- The recipes which are only sourced in Season of Discovery")
         write_db(lines, "SeasonOfDiscoveryReagentsDB", season, names)
         print(f"Season of Discovery {build}: {summary(season)} more")
