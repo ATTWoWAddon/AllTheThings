@@ -1171,16 +1171,16 @@ maproot(KALIMDOR, ASHENVALE, {
 				qi = 46316,	-- Orc-Hair Braid (PQI!)
 				groups = {
 					objective(1, {	-- 0/1 Bloodcup Braid
-						provider = { "i", 46314 },	-- Bloodcup Braid
+						providers = {
+							{ "i", 46314 },	-- Bloodcup Braid
+							{ "i", 46316 },	-- Orc-Hair Braid
+						},
 					}),
 					objective(2, {	-- 0/8 Thorned Bloodcup
 						providers = {
 							{ "i", 46315 },	-- Thorned Bloodcup
 							{ "o", 194997 },	-- Thorned Bloodcup
 						},
-					}),
-					i(46316, {	-- Orc-Hair Braid (QI!)
-						i(46314),	-- Bloodcup Braid (QI!)
 					}),
 					--
 					i(56655),	-- Bloodcup Slippers

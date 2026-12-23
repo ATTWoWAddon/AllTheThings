@@ -11,8 +11,8 @@ Recipes which don't craft an item (enchants) aren't written: nothing in the addo
 
 EXCLUDED_RECIPES lists the recipes which nobody can craft anymore: they are left out by hand.
 
-Combinations ("Combine 10 fragments") aren't written: they belong to no profession, and are cast by using one of their
-reagents (see ItemEffect). In the DB, the combined item has its parts as "cost" instead. (The tables often say 9 where 10 are
+Combinations ("Combine 10 fragments") aren't written: they belong to no profession, and an item casts them: one of
+their reagents, or another item (see ItemEffect). In the DB, the combined item has its parts as "cost" instead. (The tables often say 9 where 10 are
 needed, because the used item isn't counted.)
 
 Season of Discovery is played on the Classic Era client, which loads the ReferenceDB of Era. The recipes which are only
@@ -149,24 +149,25 @@ def warn_unsourced(flavour, compiled, sourced, crafted, recipe_reagents, skills,
         print(f"  item {output} {names.get(output, '?')} (spell {recipe}) from {parts}")
 
 
-def used_items(folder, build):
-    """The (itemID, spellID) of every item which casts the spell when it's used (TriggerType 0)."""
+def item_spells(folder, build):
+    """The spells which items cast: { [spellID] = set of trigger types }. 0: when used, 6 (learns the spell) isn't listed."""
     def rows(name):
         path = os.path.join(ROOT, folder, f"{name}.{build}.csv")
         if os.path.exists(path):
             with open(path, encoding="utf-8-sig", newline="") as file:
                 yield from csv.DictReader(file)
 
-    effects, used = {}, set()
+    effects, used = {}, collections.defaultdict(set)
     for row in rows("ItemEffect"):
-        if row["TriggerType"] == "0":
-            effects[row["ID"]] = int(row["SpellID"])
+        if row["TriggerType"] != "6":
+            effects[row["ID"]] = (int(row["SpellID"]), int(row["TriggerType"]))
             # The clients up to Mists have the item in the same table, the others in ItemXItemEffect
             if "ParentItemID" in row:
-                used.add((int(row["ParentItemID"]), int(row["SpellID"])))
+                used[int(row["SpellID"])].add(int(row["TriggerType"]))
     for row in rows("ItemXItemEffect"):
         if row["ItemEffectID"] in effects:
-            used.add((int(row["ItemID"]), effects[row["ItemEffectID"]]))
+            spell, trigger = effects[row["ItemEffectID"]]
+            used[spell].add(trigger)
     if not used:
         raise SystemExit(f"No ItemEffect data for {build} in {folder}")
     return used
@@ -283,13 +284,13 @@ def build_flavour(flavour):
         items = {int(row[f"Reagent_{index}"]) for index in range(8) if int(row[f"ReagentCount_{index}"]) > 0}
         if items:
             recipe_reagents[int(row["SpellID"])] = items
-    skills, used = profession_skills(build), used_items(wago, build)
+    skills, used = profession_skills(build), item_spells(wago, build)
     for recipe in EXCLUDED_RECIPES:
         recipe_reagents.pop(recipe, None)
     combinations = {
         recipe
-        for recipe, items in recipe_reagents.items()
-        if recipe in crafted and recipe not in skills and any((item, recipe) in used for item in items)
+        for recipe in recipe_reagents
+        if recipe in crafted and recipe not in skills and recipe in used
     }
     reagents = build_reagents(sourced - combinations, spell_reagents, crafted)
     if flavour == "Retail":
@@ -311,7 +312,8 @@ def build_flavour(flavour):
         print(f"Season of Discovery {build}: {summary(season)} more")
         # What only Season of Discovery has isn't missing in Era
         sourced |= sourced_recipes("VanillaSOD")
-    warn_unsourced(flavour, compiled, sourced, crafted, recipe_reagents, skills, combinations, names)
+    # (not those which only turn an item into junk once it's used up, see the trigger types)
+    warn_unsourced(flavour, compiled, sourced, crafted, recipe_reagents, skills, {recipe for recipe in combinations if 0 in used[recipe]}, names)
     if preprocessor:
         lines.append("-- #endif")
     with open(os.path.join(ROOT, output), "w", encoding="utf-8", newline="\n") as file:

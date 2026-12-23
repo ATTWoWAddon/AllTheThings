@@ -688,17 +688,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 				},
 				groups = {
 					i(44835, { timeline = { ADDED_3_2_2 } }),	-- Autumnal Herbs
-					i(46888, {	-- Bountiful Basket
+					i(46888, { timeline = { ADDED_3_2_2 } }),	-- Bountiful Basket
+					i(46887, {	-- Bountiful Feast
 						timeline = { ADDED_3_2_2 },
 						cost = {
+							{ "i", 46888, 1 },	-- Bountiful Basket
 							{ "i", 44839, 1 },	-- Candied Sweet Potato
 							{ "i", 44840, 1 },	-- Cranberry Chutney
 							{ "i", 44836, 1 },	-- Pumpkin Pie
 							{ "i", 44837, 1 },	-- Spice Bread Stuffing
 							{ "i", 44838, 1 },	-- Slow-Roasted Turkey
-						},
-						groups = {
-							i(46887),	-- Bountiful Feast
 						},
 					}),
 					i(46809, {	-- Bountiful Cookbook

@@ -658,6 +658,18 @@ root(ROOTS.Craftables, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_
 			-- #endif
 			i(41164, {timeline = {REMOVED_4_0_1}}),	-- Mammoth Cutters
 			i(42546),	-- Mana Injector Kit
+			i(41166, {	-- Runic Healing Injector
+				cost = {
+					{ "i", 33447, 20 },	-- 20x Runic Healing Potion
+					{ "i", 37567, 1 },	-- 1x Healing Injector Kit
+				},
+			}),
+			i(42545, {	-- Runic Mana Injector
+				cost = {
+					{ "i", 33448, 20 },	-- 20x Runic Mana Potion
+					{ "i", 42546, 1 },	-- 1x Mana Injector Kit
+				},
+			}),
 			i(41165, {timeline = {REMOVED_4_0_1}}),	-- Saronite Razorheads
 			i(40769),	-- Scrapbot Construction Kit
 			i(23775, {timeline = {ADDED_3_0_8}}),	-- Titanium Toolbox

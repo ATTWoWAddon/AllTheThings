@@ -9777,8 +9777,8 @@ s(295651,248719,{awp=110205,e=101,f=3})}})}}),
 h(-58,{e=101,g={
 h(-22,{awp=30202,crs={34645,34681,34682,34683,34684,34685,34783,34787,35337,35338,35340,35341,35342,35343},description="These items can be found on any of the holiday vendors.",e=101,g={
 i(44835,{e=101}),
-i(46888,{cost={{"i",44838,1},{"i",44837,1},{"i",44836,1},{"i",44840,1},{"i",44839,1}},e=101,requireSkill=185,spellID=66486,g={
-i(46887,{e=101,f=55,requireSkill=185,spellID=66476})}}),
+i(46888,{e=101,requireSkill=185,spellID=66486}),
+i(46887,{cost={{"i",44838,1},{"i",44837,1},{"i",44836,1},{"i",44840,1},{"i",44839,1},{"i",46888,1}},e=101,f=55,requireSkill=185,spellID=66476}),
 i(46809,{b=1,e=101,f=200,r=2,requireSkill=185,g={
 r(62051,{b=1,e=101,itemID=44859,requireSkill=185,skillID=2548}),
 r(62049,{b=1,e=101,itemID=44858,requireSkill=185,skillID=2548}),

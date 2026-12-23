@@ -1511,7 +1511,7 @@ q(39430,{coords=6270416003280,lvl=10,qg=92458,requireSkill=171,sourceQuest=39332
 i(136675,{requireSkill=171,spellID=209418}),
 i(128515,{requireSkill=171}),
 i(136674,{requireSkill=171,spellID=103583}),
-i(136673,{requireSkill=171})}}),
+i(136673,{cost={{"i",136674,1},{"i",124103,4}},providers={{"i",136675}},requireSkill=171})}}),
 q(39334,{coords={6410704004660,6500552008420},lvl=10,qgs={92242,93974},requireSkill=171,sourceQuest=39430}),
 q(39335,{coords=6270416003280,lvl=10,maps={731},qg=92458,requireSkill=171,sourceQuest=39430}),
 q(39336,{coords=6270416003280,lvl=10,qg=92458,requireSkill=171,sourceQuest=39335}),

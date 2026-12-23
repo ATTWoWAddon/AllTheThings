@@ -2115,18 +2115,18 @@ maproot(KALIMDOR, UNGORO_CRATER, {
 			}),
 		}),
 		n(SPECIAL, {
-			i(11020, {	-- Evergreen Pouch
+			i(11024, {	-- Evergreen Herb Casing
+				provider = { "i", 11020 },	-- Evergreen Pouch
 				cost = {
 					{ "i", 11018, 2 },	-- 2x Un'Goro Soil
 					{ "i", 11022, 1 },	-- 1x Packet of Tharlendris Seeds
 				},
 				timeline = { REMOVED_4_0_3 },
 				groups = {
-					i(11024, {	-- Evergreen Herb Casing
-						i(11040),	-- Morrowgrain
-					}),
+					i(11040),	-- Morrowgrain
 				},
 			}),
+			i(11020, { timeline = { REMOVED_4_0_3 } }),	-- Evergreen Pouch
 		}),
 		n(TREASURES, {
 			i(11315, {	-- Bloodpetal Sprout
