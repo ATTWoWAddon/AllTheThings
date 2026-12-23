@@ -66,6 +66,16 @@ local ShortcutsHeader
 local function ShortcutText(key, default)
 	return rawget(L, key) or default
 end
+-- The group in the Main list with this key and ID. The search also finds groups of the hidden lists (e.g. the Hidden
+-- Quest Triggers of a raid are listed under a raid of their own), which would never show as a shortcut: they are only
+-- used when the Main list has none.
+local function FindShortcutObject(key, id)
+	local results = app.SearchForObject(key, id, "key", true)
+	for i=1,#results do
+		if app.IsInDatabase(results[i]) then return results[i] end
+	end
+	return results[1]
+end
 -- The group in the database which the saved shortcut is
 local function FindShortcutSource(entry)
 	local path = entry.path
@@ -76,7 +86,10 @@ local function FindShortcutSource(entry)
 	end
 	local key, id = entry.key, entry.id
 	if key and id then
-		return app.SearchForObject(key, id, "key")
+		local ref = FindShortcutObject(key, id)
+		-- (it moved, or was saved as a group of a hidden list: save where it is now, so that a click on it finds it)
+		if ref and app.IsInDatabase(ref) then entry.path = app.GenerateSourceHash(ref) end
+		return ref
 	end
 end
 -- Where the group is in the Main list, e.g. "Zones > Kalimdor > Winterspring"
@@ -211,7 +224,7 @@ local function GetShortcutSource(o)
 	local key = o.key
 	local id = key and o[key]
 	if id then
-		return app.SearchForObject(key, id, "key")
+		return FindShortcutObject(key, id)
 	end
 end
 local function RefreshShortcuts()

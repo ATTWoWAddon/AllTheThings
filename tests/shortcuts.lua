@@ -39,6 +39,10 @@ local function fixture()
 	local kalimdor = add(zones, { text = "Kalimdor", hash = "mapID12", key = "mapID", mapID = 12 })
 	local winterspring = add(kalimdor, { text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
 	local quest = add(winterspring, { text = "First One's Free", hash = "questID97266", key = "questID", questID = 97266 })
+	-- a hidden list (e.g. the Hidden Quest Triggers) has a Winterspring of its own, and a map which is nowhere else
+	local hidden = { text = "Hidden", hash = "HIDDEN", key = "HIDDEN", g = {} }
+	add(hidden, { text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
+	add(hidden, { text = "Nowhere", hash = "mapID99", key = "mapID", mapID = 99 })
 	local printed, events = {}, {}
 	local app = {
 		L = {},
@@ -82,16 +86,22 @@ local function fixture()
 			end
 			return search(g, level)
 		end,
-		SearchForObject = function(key, id)
-			local found
+		IsInDatabase = function(o)
+			while o.parent do o = o.parent end
+			return o == rootData
+		end,
+		SearchForObject = function(key, id, _, allowMultiple)
+			local found = {}
 			local function walk(o)
 				-- (the real search uses the cache of the database, which has no copies)
-				if found or o.IgnoreBuildRequests then return end
-				if o.key == key and o[key] == id then found = o; return end
+				if o.IgnoreBuildRequests then return end
+				if o.key == key and o[key] == id then found[#found + 1] = o end
 				for i = 1, #(o.g or {}) do walk(o.g[i]) end
 			end
+			-- (the hidden list first: the order of the results is not to be relied on)
+			walk(hidden)
 			walk(rootData)
-			return found
+			return allowMultiple and found or found[1]
 		end,
 		DirectGroupUpdate = function() end,
 		GetExpandedState = function(o) return o.expanded or nil end,
@@ -154,6 +164,14 @@ check(f.printed[#f.printed]:find("Removed First One's Free", 1, true), "a chat l
 f.app.ToggleShortcut(header.g[1])
 check(#account.Shortcuts == 0 and #header.g == 0, "a shortcut is removed by clicking it")
 
+-- A copy of a group which a hidden list has as well adds the one in the Main list, which can show
+f.app.ToggleShortcut({ text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
+check(#account.Shortcuts == 1 and account.Shortcuts[1].path == "ROOT>headerID1>mapID12>mapID83",
+	"the group in the Main list is added, not the one in a hidden list")
+check(header.g[1].__shortcutSource == f.winterspring, "and it is the one listed")
+f.app.ToggleShortcut(f.winterspring)
+check(#account.Shortcuts == 0, "clicking it in the Main list removes it")
+
 -- The header itself is no shortcut
 check(not f.app.ToggleShortcut(header), "the header can't be added")
 check(#account.Shortcuts == 0, "nothing is saved for the header")
@@ -171,6 +189,22 @@ local rebuilt = g.root.g[1]
 check(#rebuilt.g == 2, "the shortcuts which can be found are listed")
 check(rebuilt.g[1].mapID == 83 and rebuilt.g[2].questID == 97266, "in the order they were added, found by path or ID")
 check(#saved.Shortcuts == 3, "the one which can't be found is kept")
+
+check(saved.Shortcuts[3].path == "ROOT>headerID1>mapID12>mapID83>questID97266", "one which moved is saved with its new path")
+
+-- One which was saved as the group of a hidden list becomes the one in the Main list
+local m = fixture()
+local wrong = { Shortcuts = {
+	{ path = "HIDDEN>mapID83", key = "mapID", id = 83 },
+	{ path = "HIDDEN>mapID99", key = "mapID", id = 99 },
+} }
+m.events.OnSavedVariablesAvailable({}, wrong)
+m.api.Add(m.root)
+check(m.root.g[1].g[1].__shortcutSource == m.winterspring, "a shortcut saved from a hidden list is repaired")
+check(wrong.Shortcuts[1].path == "ROOT>headerID1>mapID12>mapID83", "and saved with the path in the Main list")
+check(wrong.Shortcuts[2].path == "HIDDEN>mapID99", "one which only a hidden list has is left as it is")
+m.app.ToggleShortcut(m.winterspring)
+check(#wrong.Shortcuts == 1, "clicking the repaired one in the Main list removes it")
 
 -- The header starts expanded, and is as expanded after a reload as it was before it
 check(rebuilt.expanded == true, "the header starts expanded")
