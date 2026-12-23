@@ -1122,7 +1122,6 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				qg = 235903,	-- Ekkal
 				coord = { 42.0, 38.8, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/5 Legashi Satyr slain
