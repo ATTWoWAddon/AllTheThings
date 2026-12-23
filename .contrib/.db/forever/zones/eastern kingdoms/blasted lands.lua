@@ -66,6 +66,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Fel Lifeblood
 						provider = { "i", 220213 },	-- Fel Lifeblood
+						coords = {
+							{ 45.8, 52.6, MAP.BLASTED_LANDS },
+							{ 46.8, 34.6, MAP.BLASTED_LANDS },
+							{ 46.8, 51.4, MAP.BLASTED_LANDS },
+							{ 47.8, 38.0, MAP.BLASTED_LANDS },
+							{ 47.8, 48.6, MAP.BLASTED_LANDS },
+							{ 49.2, 37.6, MAP.BLASTED_LANDS },
+							{ 50.7, 36.4, MAP.BLASTED_LANDS },
+						},
 						cr = 221740,	-- Calefactus the Unleashed
 					}),
 					i(219345),	-- Infernal Lasso
