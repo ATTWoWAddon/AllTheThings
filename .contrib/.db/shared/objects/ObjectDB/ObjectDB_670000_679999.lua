@@ -726,11 +726,11 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		},
 	},
 [673385] = {
-		readable = "Grain Sack",
+		readable = "Blackrock Supplies",
 		model = 199100,
 		ignorewowhead = true,
 		text = {
-			en = "Grain Sack",
+			en = "Blackrock Supplies",
 			-- TODO: de = "",
 			-- TODO: es = "",
 			-- TODO: mx = "",
@@ -739,7 +739,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "黑石补给品",
 			-- TODO: tw = "",
 		},
 	},

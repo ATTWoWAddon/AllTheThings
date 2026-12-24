@@ -3521,7 +3521,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "바람의 심장",
 			pt = "Coração do Vento",
 			ru = "Сердце ветра",
-			-- TODO: cn = "",
+			cn = "风之心",
 			-- TODO: tw = "",
 		},
 	},

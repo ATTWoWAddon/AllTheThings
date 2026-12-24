@@ -13,7 +13,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "此角色无法完成",
 		tw = "此角色無法完成",	-- TODO: verify it.
 	},
 })

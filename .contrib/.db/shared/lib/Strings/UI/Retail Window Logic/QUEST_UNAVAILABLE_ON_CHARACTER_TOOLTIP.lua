@@ -13,7 +13,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "此任务每个帐号只能完成一次，已由其他角色完成。",
 		tw = "此任務每個帳號只能完成一次，已由其他角色完成。",	-- TODO: verify it.
 	},
 })

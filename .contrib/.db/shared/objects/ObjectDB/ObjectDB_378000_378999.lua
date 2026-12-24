@@ -658,7 +658,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "고대 티탄강철 주괴",
 			pt = "Lingotes de Aço Titânico Antigo",
 			ru = "Древние слитки титановой стали",
-			-- TODO: cn = "",
+			cn = "上古泰坦精钢铸块",
 			tw = "遠古泰坦鍛鋼錠",
 		},
 	},

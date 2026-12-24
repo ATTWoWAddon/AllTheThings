@@ -2996,7 +2996,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "만능분쇄기 마크1",
 			pt = "Retalhomestre 1.0",
 			ru = "\"Утиль-жеватор-1\"",
-			-- TODO: cn = "",
+			cn = "拆解大师Mk1型",
 			tw = "Mk1型撕碎大師",
 		},
 	},
