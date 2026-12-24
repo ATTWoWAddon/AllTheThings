@@ -2067,7 +2067,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				coord = { 73.6, 49.8, DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				sym = {{"select","itemID",
-					929,	-- Battle Axe
+					926,	-- Battle Axe
 					2025,	-- Bearded Axe
 					2029,	-- Cleaver
 					922,	-- Dacian Falx

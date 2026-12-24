@@ -2219,8 +2219,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					{ 28.2, 77.5, STRANGLETHORN_VALE },
 				},
 				sym = {{"select", "itemID",
-					2846,	-- Pattern: Thick Murloc Armor (RECIPE!)
-					5788,	-- Pattern: Murloc Scale Bracers (RECIPE!)
+					5789,	-- Pattern: Murloc Scale Bracers (RECIPE!)
+					5788,	-- Pattern: Thick Murloc Armor (RECIPE!)
 				}},
 			}),
 			n(734, {	-- Corporal Bluth <Camp Trader>
