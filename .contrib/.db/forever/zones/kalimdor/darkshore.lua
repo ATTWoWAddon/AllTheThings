@@ -1244,6 +1244,16 @@ maproot(MAP.KALIMDOR, MAP.DARKSHORE, {
 			}),
 		}),
 		n(VENDORS, {
+			n(4182, {	-- Dalmond <General Goods>
+				coord = { 37.4, 40.4, MAP.DARKSHORE },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(4187, {	-- Harlon Thornguard <Armorer & Shieldsmith>
 				coord = { 37.0, 41.2, MAP.DARKSHORE },
 				races = ALLIANCE_ONLY,

@@ -1165,6 +1165,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				sym = {{ "select", "itemID",
 					2946,	-- Balanced Throwing Dagger
 					4498,	-- Brown Leather Satchel
+					3111,	-- Crude Throwing Axe
 					2519,	-- Heavy Shot
 					1179,	-- Ice Cold Milk
 					2516,	-- Light Shot
@@ -1173,6 +1174,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 					2515,	-- Sharp Arrow
 					4470,	-- Simple Wood
 					4496,	-- Small Brown Pouch
+					2947,	-- Small Throwing Knife
 					3131,	-- Weighted Throwing Axe
 				}},
 				groups = {
@@ -1183,6 +1185,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(1682, {	-- Yanni Stoutheart <General Supplies>
+				coord = { 34.8, 48.4, MAP.LOCH_MODAN },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 		}),
 		n(ZONE_DROPS, {

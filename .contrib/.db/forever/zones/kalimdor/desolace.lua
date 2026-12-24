@@ -1573,6 +1573,20 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 		}),
 		n(VENDORS, {
+			n(12960, {	-- Christi Galvanis <General Goods>
+				coord = { 66.4, 6.8, MAP.DESOLACE },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(253139, {	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
@@ -1680,6 +1694,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
+					2523,	-- Bullova
+					2522,	-- Crescent Axe
+					2530,	-- Francisca
+					2531,	-- Great Axe
 					12249,	-- Merciless Axe
 				}},
 				groups = {
@@ -1775,6 +1793,20 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					i(7561),	-- Schematic: Goblin Jumper Cables (RECIPE!)
 					i(13308),	-- Schematic: Ice Deflector (RECIPE!)
 				},
+			}),
+			n(12027, {	-- Tukk <General Goods Vendor>
+				coord = { 25.0, 71.8, MAP.DESOLACE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(12245, {	-- Vendor-Tron 1000
 				coord = { 60.2, 38.0, MAP.DESOLACE },

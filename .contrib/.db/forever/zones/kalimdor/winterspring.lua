@@ -1082,6 +1082,18 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					{ "pop" },
 				},
 			}),
+			n(2084, {	-- Natheril Raincaller <General Goods>
+				coord = { 51.4, 30.8, MAP.WINTERSPRING },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(266861, {	-- Nelanna Keeneye <Quartermaster>
 				coord = { 52.8, 40.4, MAP.WINTERSPRING },
 				timeline = { TIMELINE.ADDED_1_60_1 },

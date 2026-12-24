@@ -1109,6 +1109,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				sym = {{ "select", "itemID",
 					2946,	-- Balanced Throwing Dagger
 					4498,	-- Brown Leather Satchel
+					3111,	-- Crude Throwing Axe
 					2519,	-- Heavy Shot
 					1179,	-- Ice Cold Milk
 					2516,	-- Light Shot
@@ -1117,6 +1118,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 					2515,	-- Sharp Arrow
 					4470,	-- Simple Wood
 					4496,	-- Small Brown Pouch
+					2947,	-- Small Throwing Knife
 					3131,	-- Weighted Throwing Axe
 				}},
 			}),
@@ -1263,6 +1265,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			}),
 			n(3534, {	-- Wallace the Blind <Weaponsmith>
 				coord = { 46.4, 86.4, MAP.SILVERPINE_FOREST },
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					1197,	-- Giant Mace
+					853,	-- Hatchet
+					2207,	-- Jambiya
+					852,	-- Mace
+					854,	-- Quarter Staff
+					1196,	-- Tabar
+				}},
 				groups = {
 					i(4817, {	-- Blessed Claymore
 						isLimited = true,

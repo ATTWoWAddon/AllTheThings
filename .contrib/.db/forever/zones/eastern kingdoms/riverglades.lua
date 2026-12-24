@@ -2553,6 +2553,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					2521,	-- Flamberge
 					2522,	-- Crescent Axe
 					2523,	-- Bullova
+					3108,	-- Heavy Throwing Dagger
 					2524,	-- Truncheon
 					2525,	-- War Hammer
 					2526,	-- Main Gauche
@@ -2635,6 +2636,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife
@@ -2761,6 +2763,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				coord = { 78.3, 51.8, MAP.RIVERGLADES },
 				sym = { SymSelector.select("BMAH") },	-- Select BMAH header
 			}),
+			n(260343, {	-- Maka <General Goods>
+				coord = { 58.2, 45.8, MAP.RIVERGLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(259860, {	-- Martha Wellsworth <General Goods>
 				coord = { 64.2, 84.0, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
@@ -2771,6 +2785,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife

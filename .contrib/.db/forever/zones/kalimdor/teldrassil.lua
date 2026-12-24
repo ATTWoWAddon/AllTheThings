@@ -379,6 +379,14 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 							2131,	-- Shortsword
 						}},
 					}),
+					n(3587, {	-- Lyrai <General Supplies>
+						coord = { 59.4, 41.0, MAP.TELDRASSIL },
+						races = ALLIANCE_ONLY,
+						sym = {{ "select", "itemID",
+							3111,	-- Crude Throwing Axe
+							2947,	-- Small Throwing Knife
+						}},
+					}),
 					n(3613, {	-- Meri Ironweave <Armorer & Shieldcrafter>
 						coords = {
 							{ 56.2, 59.4, MAP.TELDRASSIL },
@@ -1891,6 +1899,24 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 			}),
 		}),
 		n(VENDORS, {
+			n(3608, {	-- Aldia <General Supplies>
+				coord = { 55.4, 57.2, MAP.TELDRASSIL },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(3610, {	-- Jeena Featherbow <Bowyer>
+				coord = { 55.8, 59.2, MAP.TELDRASSIL },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+				}},
+			}),
 			n(10118, {	-- Nessa Shadowsong <Fishing Supplies>
 				coord = { 56.2, 92.4, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
@@ -1921,6 +1947,20 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 					i(6325),	-- Recipe: Brilliant Smallfish (RECIPE!)
 					i(6328),	-- Recipe: Longjaw Mud Snapper (RECIPE!)
 				},
+			}),
+			n(3609, {	-- Shalomon <Weaponsmith>
+				coord = { 56.2, 59.4, MAP.TELDRASSIL },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2488,	-- Gladius
+					2491,	-- Large Axe
+					2494,	-- Stiletto
+					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
+					2495,	-- Walking Stick
+					2493,	-- Wooden Mallet
+				}},
 			}),
 		}),
 		n(ZONE_DROPS, {

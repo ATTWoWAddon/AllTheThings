@@ -1221,6 +1221,18 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					i(16113),	-- Manual: Mageweave Bandage (RECIPE!)
 				},
 			}),
+			n(4896, {	-- Charity Mipsy <General Goods>
+				coord = { 67.4, 51.4, MAP.DUSTWALLOW_MARSH },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(6567, {	-- Ghok'kah <Tailoring Supplies>
 				coord = { 35.2, 30.8, MAP.DUSTWALLOW_MARSH, },
 				races = HORDE_ONLY,

@@ -1110,6 +1110,16 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					}),
 				},
 			}),
+			n(4876, {	-- Jawn Highmesa <General Goods>
+				coord = { 46.0, 51.4, MAP.THOUSAND_NEEDLES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+				}},
+			}),
 			n(6730, {	-- Jinky Twizzlefixxit <Engineering Supplies>
 				-- NOTE: There is still a Jinky Twizzlefixxit, but she doesn't sell things anymore. New ID and everything.
 				coord = { 77.7, 77.8, MAP.THOUSAND_NEEDLES },

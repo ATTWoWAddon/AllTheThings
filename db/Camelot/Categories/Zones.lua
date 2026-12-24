@@ -139,12 +139,13 @@ r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-58,{
 n(4234,{coords=14570546008320,r=2,sym={{"select","itemID",2527,2535}}}),
 n(4172,{coords=14570546008360,r=2,sym={{"select","symselector",10},{"pop"}}}),
-n(4203,{coords=14570588004450,r=2,sym={{"select","itemID",2025,15905,1198,2029,851,922,15904,927,2024,925,1197,2030,2028,853,2207,2209,2507,15909,15906,15907,928,852,924,854,3026,2026,2027,15903,1196}}}),
+n(4203,{coords=14570588004450,r=2,sym={{"select","itemID",2946,926,2025,15905,1198,2029,3111,851,922,15904,3137,927,2024,925,1197,15326,2030,2028,853,3108,2207,3107,2209,2507,15909,15906,15907,928,923,852,924,2208,854,3026,2026,2027,3135,15903,2947,1196,3131,15327}}}),
 n(4240,{coords=14570554007460,r=2,sym={{"select","itemID",2451,1201,2448,2446,2445,2129,17189,17190,17192,17188,17184,17186}}}),
 n(4216,{coords=14570495506944,r=2,sym={{"select","itemID",22250}}}),
 n(4164,{coords=14570568005360,r=2,sym={{"select","symselector",34,7,8,37,29,31},{"pop"}}}),
 n(4236,{coords=14570526007700,r=2,sym={{"select","symselector",24,25,26,28,29,30,31},{"pop"},{"select","itemID",2463}}}),
 n(4180,{coords=14570578007160,r=2,sym={{"select","itemID",2523,2521,2531,2525,2533,2529}}}),
+n(4170,{coords=14570644005300,r=2,sym={{"select","itemID",2946,3111,3137,3108,3107,3135,2947,3131}}}),
 n(4168,{coords=14570646002160,r=2,g={
 r(7633,{isLimited=1,itemID=6272,learnedAt=45,requireSkill=197,skillID=2948}),
 r(7643,{isLimited=1,itemID=6275,learnedAt=90,requireSkill=197,skillID=2948}),
@@ -154,7 +155,7 @@ r(12064,{isLimited=1,itemID=10311,learnedAt=185,requireSkill=197,skillID=2948})}
 n(4223,{coords=14570485002160,r=2,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
 n(4232,{coords=14570642005900,r=2,sym={{"select","itemID",926,2025,2523,2029,2522,927,2530,2531,853,12249,1196}}}),
 n(6735,{coords=14570672001580,r=2,sym={{"select","symselector",18,19},{"pop"}}}),
-n(4231,{coords=14570610006360,r=2,sym={{"select","itemID",1194,2025,2479,1198,2029,2130,2492,851,2139,2024,1197,2488,2030,2134,2028,853,2207,2491,2480,852,2208,854,2026,2027,2131,2132,2494,1196,2490,2495,2493}}}),
+n(4231,{coords=14570610006360,r=2,sym={{"select","itemID",1194,2025,2479,1198,2029,2130,2492,851,2139,2024,1197,2488,2030,2134,2028,853,2207,2491,2480,852,2208,854,2026,2027,2131,2132,2494,1196,2490,2489,2495,2493}}}),
 n(3561,{coords=14570388003540,r=2}),
 n(4173,{coords=14570633006630,r=2,sym={{"select","itemID",11303,3027,3026,11306}},g={
 s(317958,287063,{awp=16001,f=36,isLimited=1,lvl=12}),
@@ -169,6 +170,7 @@ mnt(23219,{itemID=18767,lvl=60}),
 mnt(23338,{itemID=18902,lvl=60})}})),
 n(4177,{coords=14570556007500,r=2,sym={{"select","symselector",32,33,34,37,44,38,40,41},{"pop"},{"select","itemID",2451,2448,17189,17190}}}),
 n(4171,{coords=14570616006380,r=2,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
+n(4241,{coords=14570700004440,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(4233,{coords=14570604006340,r=2,sym={{"select","itemID",925,1197,2030,2028,928,852,924,854,2026}}}),
 n(4229,{coords=14570610001770,r=2,g={
 r(13931,{isLimited=1,itemID=11223,learnedAt=235,requireSkill=333,skillID=2940}),
@@ -184,7 +186,7 @@ n(8665,{coords=14570698004540,r=2,g={
 p(68,{itemID=8500,npcID=7553,spellID=10707}),
 p(67,{itemID=8501,npcID=7555,spellID=10706}),
 p(5158,{awp=16001,itemID=280803,npcID=7556,spellID=10705})}}),
-n(4235,{coords=14570627006560,r=2,g={
+n(4235,{coords=14570627006560,r=2,sym={{"select","itemID",2946,3111,3137,15326,3108,3107,3135,2947,3131,15327}},g={
 s(160461,12247,{f=20,isLimited=1,lvl=27})}}),
 n(4226,{coords=14570558002450,r=2,g={
 r(6624,{isLimited=1,itemID=5642,learnedAt=150,requireSkill=171,skillID=2937}),
@@ -507,7 +509,9 @@ r(23190,{isLimited=1,itemID=18731,learnedAt=125,requireSkill=165,skillID=2945})}
 n(3315,{coords=14540626005060,r=1,sym={{"select","symselector",25,6,9,28,10,11,30},{"pop"}},g={
 s(160469,12255,{f=4,isLimited=1,loc=46,lvl=41}),
 s(156835,2463,{f=5,loc=42,lvl=32})}}),
+n(3313,{coords=14540480008020,r=1,sym={{"select","itemID",2946,3111,3137,15326,3108,3107,3135,2947,3131,15327}}}),
 n(5812,{coords=14540824002360,r=1,sym={{"select","symselector",32,33,34,37,44,38,40},{"pop"},{"select","itemID",2451,2448,2446,17189,17190,17192}}}),
+n(3349,{coords=14540298007400,r=1,sym={{"select","itemID",2527,2535}}}),
 n(3314,{coords=14540474006860,r=1,sym={{"select","itemID",1194,2479,1198,2130,2492,851,2139,1197,2488,2134,853,2207,2491,2480,852,854,2132,2131,2494,1196,2490,2489,2495,2493}}}),
 n(8404,{coords=14540376007580,description="This NPC walks around in a circle in the Valley of Spirits.",r=1,g={
 p(75,{itemID=10360,npcID=7565,spellID=10714}),
@@ -516,7 +520,7 @@ p(78,{itemID=10392,npcID=7567,spellID=10717}),
 p(5153,{awp=16001,itemID=280703,npcID=271915,spellID=1309547})}}),
 n(3400,{coords=14540576005320,r=1,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
 n(3405,{coords=14540550003960,r=1,sym={{"select","itemID",22250}}}),
-n(3409,{coords=14540750003660,r=1,sym={{"select","itemID",926,2025,2029,927,2030,853,2507,928,854,3026,1196,2495}}})})}}),
+n(3409,{coords=14540750003660,r=1,sym={{"select","itemID",2946,926,2025,2029,3111,3137,927,15326,2030,853,3108,3107,2507,928,854,3026,3135,2947,1196,2495,3131,15327}}})})}}),
 m(1456,{icon=255144,isRaid=1,lore="Thunder Bluff is the Tauren capital city located in the northern part of the region of Mulgore. The whole of the city is built on bluffs several hundred feet above the surrounding landscape, and is accessible by elevators on the southwestern and northeastern sides.",g={
 h(-59,{
 n(11869,{coords=14560412006140,r=1,g={
@@ -657,7 +661,7 @@ n(3025,{coords=14560523004780,r=1,sym={{"select","symselector",22},{"pop"}}}),
 n(3015,{coords=14560468004580,r=1,sym={{"select","itemID",11303,3027,11307,3026,11306}},g={
 s(317958,287063,{awp=16001,f=36,isLimited=1,lvl=12})}}),
 n(3002,{coords=14560343505658,r=1,sym={{"sub","common_vendor",4599}}}),
-n(8362,{coords=14560390006440,r=1,sym={{"select","itemID",11284,277113,277115,277114,2946,4498,3137,15326,4497,2519,4499,1179,11285,3107,2516,1205,2901,1645,3030,159,2512,2515,3135,4470,7005,4496,3033,11291,1708,4540,3131,15327}}}),
+n(8362,{coords=14560390006440,r=1,sym={{"select","itemID",11284,277113,277115,277114,2946,4498,3111,3137,15326,4497,2519,3108,4499,1179,11285,3107,2516,1205,2901,1645,3030,159,2512,2515,3135,4470,7005,4496,2947,3033,11291,1708,4540,3131,15327}}}),
 n(3005,{coords=14560438004510,r=1,sym={{"select","symselector",131},{"pop"}},g={
 r(1255095,{awp=16001,itemID=252812,learnedAt=135,requireSkill=165,skillID=2945}),
 r(1255096,{awp=16001,itemID=252811,learnedAt=135,requireSkill=165,skillID=2945}),
@@ -970,6 +974,7 @@ n(6028,{coords={14400734006040,14400736006040},r=1,sym={{"select","symselector",
 n(3954,{coords=14400351005210,r=2,g={
 r(13536,{isLimited=1,itemID=11101,learnedAt=140,requireSkill=333,skillID=2940}),
 r(13419,{b=1,isLimited=1,itemID=11039,learnedAt=110,requireSkill=333,skillID=2940})}}),
+n(3962,{coords=14400348005080,r=2,sym={{"select","itemID",3137,3108,3107,3135}}}),
 n(3956,{coords=14400508006700,r=2,g={
 r(7256,{b=1,isLimited=1,itemID=6054,learnedAt=135,requireSkill=171,skillID=2937})}}),
 n(3958,{coords=14400348004980,r=2,g={
@@ -1581,6 +1586,7 @@ i(5332,{b=1,cr=3619,spellID=6084})}}),
 o(409496,{awp=16001,coords=14390596002220,g={
 i(209843,{b=1})}})}),
 h(-58,{
+n(4182,{coords=14390374004040,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(4187,{coords=14390370004120,r=2,sym={{"select","symselector",34},{"pop"},{"select","itemID",17187,1202}}}),
 n(4307,{coords=14390370005640,r=2,sym={{"select","symselector",20},{"pop"},{"select","itemID",6368}},g={
 r(6501,{itemID=5528,learnedAt=90,requireSkill=185,skillID=2939}),
@@ -1918,6 +1924,7 @@ o(176582,{coords={14430181008650,14430203007130,14430234007710},description="You
 s(158433,6367,{f=57,learnedAt=100,lvl=25,requireSkill=356}),
 i(13545)}})}),
 h(-58,{
+n(12960,{coords=14430664000680,r=2,sym={{"select","itemID",2946,3137,15326,3108,3107,3135,3131,15327}}}),
 n(253139,{awp=16001,coords=14430662007940,minReputation={93,3000},g={
 r(1248460,{b=1,cost={{"i",254432,60}},itemID=249486,learnedAt=140,requireSkill=333,skillID=2940}),
 r(1248498,{b=1,cost={{"i",254432,60}},itemID=249489,learnedAt=205,requireSkill=333,skillID=2940}),
@@ -1945,7 +1952,7 @@ r(1251738,{b=1,cost={{"i",254432,60}},itemID=250985,learnedAt=190,requireSkill=1
 r(1251732,{b=1,cost={{"i",254432,60}},itemID=250979,learnedAt=185,requireSkill=171,skillID=2937}),
 r(1286792,{b=1,cost={{"i",254432,60}},itemID=269901,learnedAt=190,requireSkill=202,skillID=2941}),
 r(1286796,{b=1,cost={{"i",254432,60}},itemID=269903,learnedAt=140,requireSkill=202,skillID=2941})}}),
-n(12045,{coords=14430258007100,r=1,sym={{"select","itemID",12249}},g={
+n(12045,{coords=14430258007100,r=1,sym={{"select","itemID",2523,2522,2530,2531,12249}},g={
 s(160464,12250,{f=22,isLimited=1,lvl=29})}}),
 n(8150,{coords=14430662000660,r=2,sym={{"select","symselector",18,17},{"pop"}},g={
 r(15910,{b=1,itemID=12240,learnedAt=200,requireSkill=185,skillID=2939}),
@@ -1968,6 +1975,7 @@ r(15865,{b=1,itemID=12233,learnedAt=175,requireSkill=185,skillID=2939}),
 r(3979,{b=1,itemID=13310,learnedAt=180,requireSkill=202,skillID=2941}),
 r(9273,{b=1,itemID=7561,learnedAt=165,requireSkill=202,skillID=2941}),
 r(3957,{b=1,itemID=13308,learnedAt=155,requireSkill=202,skillID=2941})}}),
+n(12027,{coords=14430250007180,r=1,sym={{"select","itemID",2946,3137,15326,3108,3107,3135,3131,15327}}}),
 n(12245,{coords=14430602003800,sym={{"select","itemID",2325,6532,3857,2320,6217,8925,2928,3371,2321,6256,4340,1710,8343,4400,2692,3372,3827,2678,2901,6530,4342,2604,4289,4291,7005,3713,3466,2880,4399,4341}},g={
 r(7149,{b=1,itemID=5973,learnedAt=145,requireSkill=165,skillID=2945}),
 r(3772,{b=1,itemID=7613,learnedAt=130,requireSkill=165,skillID=2945}),
@@ -2328,10 +2336,13 @@ o(3239,{coords=14110593005770,cost={{"i",4882,1}},g={
 i(4881,{b=1})}})}),
 h(-58,{
 n(3166,{coords=14110530004080,r=1,sym={{"select","symselector",23,15},{"pop"}}}),
+n(3158,{coords=14110426006740,r=1,sym={{"select","itemID",3111,2947}}}),
 n(3165,{coords=14110520004110,r=1,sym={{"select","itemID",2506,2507,11362,5439}}}),
 n(3881,{coords=14110512004260,r=1,sym={{"select","symselector",18,22},{"pop"}},g={
 r(6413,{itemID=5483,learnedAt=20,requireSkill=185,skillID=2939})}}),
 n(3160,{coords=14110406006780,r=1,sym={{"select","symselector",27,12},{"pop"}}}),
+n(3164,{coords=14110542004220,r=1,sym={{"select","itemID",2946,3111,2947,3131}}}),
+n(3186,{coords=14110562007340,r=1,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(3159,{coords=14110404006800,r=1,sym={{"select","itemID",1194,2479,2130,2139,2134,2480,2132,2131}}}),
 n(3161,{coords={14110404006780,14110406006780},r=1,sym={{"select","symselector",39},{"pop"},{"select","itemID",17183,1200}}}),
 n(10369,{coords=14110564007320,r=1,sym={{"select","itemID",2492,2488,2506,2507,2491,2494,2490,2489,2495,2493}}}),
@@ -2586,6 +2597,7 @@ n(13476,{coords=14450364003040,r=1,g={
 r(7924,{itemID=16084,learnedAt=125,rank=3,requireSkill=129}),
 r(7929,{itemID=16112,learnedAt=180,requireSkill=129,skillID=2942}),
 r(10840,{itemID=16113,learnedAt=210,requireSkill=129,skillID=2942})}}),
+n(4896,{coords=14450674005140,r=2,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(6567,{coords=14450352003080,r=1,g={
 r(3862,{isLimited=1,itemID=4355,learnedAt=165,requireSkill=197,skillID=2948})}}),(function(t)if _.RaceIndex==1 then	t.minReputation=nil end	return t end)(
 n(4885,{coords=14450652005140,minReputation={72,42000},r=2,g={
@@ -2958,9 +2970,9 @@ o(463209,{awp=16001,coords=14480652000330,g={
 i(228134,{b=1})}})}),
 h(-58,{
 n(10379,{coords=14480348005300,r=1,sym={{"select","itemID",2527,2523,2522,2530,2531,2532,2524,2525,2533,2535}}}),
-n(2806,{coords=14480348005320,r=1,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
+n(2806,{coords=14480348005320,r=1,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,3108,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
 r(15933,{itemID=16110,learnedAt=225,requireSkill=185,skillID=2939})}}),
-n(2803,{coords=14480622002560,r=2,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
+n(2803,{coords=14480622002560,r=2,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,3108,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
 r(15933,{itemID=16110,learnedAt=225,requireSkill=185,skillID=2939})}}),
 n(15315,{coords=14480624002580,r=2,sym={{"select","itemID",2520,2523,2522,2528,2521,2530,2531,2526,2534,2529}}}),
 n(14522,{c={9},coords=14480362004460,sourceQuest=7625,g={
@@ -3302,6 +3314,7 @@ r(7259,{b=1,isLimited=1,itemID=6057,learnedAt=190,requireSkill=171,skillID=2937}
 n(9548,{coords=14440748004560,r=1,sym={{"select","itemID",3024,3025,3027,3023,11362,3026,5439}},g={
 s(160250,11308,{f=32,isLimited=1,lvl=44})}}),
 n(10293,{coords=14440308004320,r=2,sym={{"select","symselector",6,11},{"pop"}}}),
+n(7942,{coords=14440306004340,r=2,sym={{"select","itemID",2946,3137,15326,3108,3107,3135,3131,15327}}}),
 n(7854,{coords=14440744004280,r=1,g={
 r(1254965,{awp=16001,itemID=252942,learnedAt=235,requireSkill=165,skillID=2945}),
 r(9202,{b=1,isLimited=1,itemID=7451,learnedAt=165,requireSkill=165,skillID=2945}),
@@ -3469,6 +3482,7 @@ i(18402,{b=1,f=52})}}),
 q(1185,{coords=14500448803560,lvl=54,qg=11939,sourceQuest=6845}),
 q(1124,{coords=14500517004510,lvl=54,qg=11801,qi=17355,sourceQuests={1123,6762}})}),
 h(-58,{
+n(12021,{coords=14500450003460,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(7940,{coords=14500516003320,g={
 r(18423,{b=1,isLimited=1,itemID=14488,learnedAt=235,requireSkill=197,skillID=2948}),
 r(18409,{b=1,isLimited=1,itemID=14472,learnedAt=220,requireSkill=197,skillID=2948}),
@@ -4179,6 +4193,7 @@ r(1292977,{b=1,itemID=274008,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292978,{b=1,itemID=274009,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292979,{b=1,itemID=274010,learnedAt=300,requireSkill=197,skillID=2948}),
 r(1292980,{b=1,itemID=274011,learnedAt=300,requireSkill=197,skillID=2948})}}),
+n(258380,{awp=16001,coords=24820156005040,r=2,sym={{"select","itemID",3111,2947}}}),
 n(256629,{coords=24820210007860,g={
 s(308868,274417,{b=1,cost={{"i",263439,10}},f=1,lvl=53,minReputation={2747,21000}}),
 i(262801,{b=1,cost={{"i",263439,15}},f=113,minReputation={2747,9000}}),
@@ -4190,6 +4205,8 @@ i(256036),
 r(1257492,{b=1,cost={{"i",263439,10}},itemID=254134,learnedAt=255,minReputation={2747,9000},requireSkill=197,skillID=2948}),
 r(1294014,{b=1,cost={{"i",263439,5}},itemID=274415,learnedAt=275,minReputation={2747,3000},requireSkill=185,skillID=2939}),
 s(308871,274420,{b=1,cost={{"i",263439,20}},f=28,lvl=53,minReputation={2747,21000}})}}),
+n(43411,{coords=24820708005040,sym={{"select","itemID",2946,3111,3137,15326,3108,3107,3135,2947,3131,15327}}}),
+n(244512,{awp=16001,coords=24820130005280,r=1,sym={{"select","itemID",3111,2947}}}),
 n(266901,{coords=24820588004180,g={
 r(1244436,{itemID=255729,learnedAt=275,requireSkill=129,skillID=2942}),
 r(1257487,{b=1,itemID=254124,learnedAt=250,requireSkill=197,skillID=2948}),
@@ -4546,7 +4563,11 @@ mnt(23248,{itemID=18795,lvl=60})}})),
 n(5940,{coords=14120476005500,r=1,g={
 r(7751,{itemID=6325,requireSkill=185,skillID=2939}),
 r(7753,{itemID=6328,learnedAt=50,requireSkill=185,skillID=2939})}}),
+n(3072,{coords=14120448007700,r=1,sym={{"select","itemID",3111,2947}}}),
 n(3078,{coords=14120454005840,r=1,sym={{"select","itemID",2509,2510}}}),
+n(3077,{coords={14120452006200,14120456005840},r=1,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}}),
+n(3073,{coords=14120438007780,r=1,sym={{"select","itemID",1194,2479,2130,2139,2134,2480,2132,2131}}}),
+n(3076,{coords={14120452006140,14120458005760},r=1,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(264078,{awp=16001,coords=14120346002280,r=1,g={
 r(1301528,{b=1,itemID=276978,learnedAt=175,minReputation={2787,3000},requireSkill=165,skillID=2945}),
 r(1301529,{b=1,itemID=276979,learnedAt=175,minReputation={2787,3000},requireSkill=165,skillID=2945}),
@@ -5329,7 +5350,7 @@ r(1297131,{awp=16001,b=1,itemID=275591,learnedAt=295,minReputation={609,9000},re
 r(1297130,{awp=16001,b=1,itemID=275590,learnedAt=290,minReputation={609,9000},requireSkill=165,skillID=2945}),
 r(1297133,{awp=16001,b=1,itemID=275593,learnedAt=290,minReputation={609,9000},requireSkill=165,skillID=2945}),
 r(1297134,{awp=16001,b=1,itemID=275594,learnedAt=295,minReputation={609,9000},requireSkill=165,skillID=2945})}}),
-n(15174,{coords=14510518003900,sym={{"select","symselector",18,22},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,3030,2515,3135,4470,3033,11291,15327}}}),
+n(15174,{coords=14510518003900,sym={{"select","symselector",18,22},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,3108,11285,3107,3030,2515,3135,4470,3033,11291,15327}}}),
 n(15419,{coords=14510520003970,sym={{"select","symselector",130},{"pop"}},g={
 r(25081,{b=1,itemID=20732,learnedAt=300,minReputation={609,3000},requireSkill=333,skillID=2940}),
 r(25082,{b=1,itemID=20733,learnedAt=300,minReputation={609,9000},requireSkill=333,skillID=2940}),
@@ -5573,6 +5594,8 @@ i(209851,{b=1})}})}),
 h(-58,{
 n(9549,{coords=14420452005920,r=1,sym={{"select","itemID",2507,3026}},g={
 s(160246,11304,{f=32,isLimited=1,lvl=14})}}),
+n(4084,{coords=14420354000620,r=2,sym={{"select","itemID",2946,3107,3135,3131}}}),
+n(4082,{coords=14420458005860,r=1,sym={{"select","itemID",2946,3107,3135,3131}}}),
 n(4188,{coords=14420354000700,r=2,sym={{"select","symselector",9,13},{"pop"}}}),
 n(4083,{coords=14420476006160,r=1,g={
 r(7257,{b=1,isLimited=1,itemID=6055,learnedAt=165,requireSkill=171,skillID=2937})}}),
@@ -5590,7 +5613,7 @@ s(157937,4833,{f=6,loc=41,lvl=23}),
 s(157938,4835,{f=6,loc=41,lvl=25})}}),
 n(269152,{awp=16001,r=1,g={
 mnt(1303075,{b=1,itemID=277960,lvl=40})}}),
-n(4086,{coords=14420582005160,g={
+n(4086,{coords=14420582005160,sym={{"select","itemID",926,922,927,925,2209,928,923,924}},g={
 s(157923,4817,{f=26,lvl=17}),
 s(157924,4818,{f=26,isLimited=1,lvl=19}),
 s(157939,4836,{f=1,lvl=23}),
@@ -5911,7 +5934,7 @@ r(18244,{itemID=13946,learnedAt=250,requireSkill=185,skillID=2939}),
 r(18238,{itemID=13939,learnedAt=225,requireSkill=185,skillID=2939})}}),
 n(7733,{coords=14460524002780,sym={{"select","symselector",18,22},{"pop"}},g={
 r(22480,{itemID=18046,learnedAt=225,requireSkill=185,skillID=2939})}}),
-n(8139,{coords=14460670002200,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
+n(8139,{coords=14460670002200,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,3108,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
 r(20626,{b=1,isLimited=1,itemID=16767,learnedAt=225,requireSkill=185,skillID=2939})}}),
 n(14743,{coords=14460521702788,description="Gnomish Engineers can speak to Jhordy to learn the recipe.",requireSkill=20219,g={
 r(23489,{learnedAt=285,requireSkill=20219,skillID=2941})}}),
@@ -6023,6 +6046,7 @@ n(3591,{r=2,sym={{"select","symselector",24},{"pop"}}}),
 n(3590,{r=2,sym={{"select","symselector",14},{"pop"}}}),
 n(3589,{r=2,sym={{"select","itemID",2506,2507}}}),
 n(3588,{r=2,sym={{"select","itemID",1194,2479,2130,2139,2134,2480,2132,2131}}}),
+n(3587,{coords=14380594004100,r=2,sym={{"select","itemID",3111,2947}}}),
 n(3613,{coords={14380562005940,14380562005960},r=2,sym={{"select","symselector",37},{"pop"},{"select","itemID",1201,17186}}}),
 n(3612,{coords={14380562005940,14380562005960},r=2,sym={{"select","symselector",29},{"pop"}}})})}}),
 h(-12,{
@@ -6275,11 +6299,14 @@ s(163619,18611,{f=5,loc=46,lvl=4})}}),
 n(276099,{awp=16001,coords={14380534007040,14380550006780},g={
 s(317488,286749,{f=28,lvl=5})}})}),
 h(-58,{
+n(3608,{coords=14380554005720,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),
+n(3610,{coords=14380558005920,r=2,sym={{"select","itemID",2506,2507}}}),
 n(10118,{coords=14380562009240,r=2,sym={{"select","itemID",6368}},g={
 r(7752,{itemID=6326,requireSkill=185,skillID=2939})}}),
 n(4265,{coords=14380572006120,r=2,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}},g={
 r(7751,{itemID=6325,requireSkill=185,skillID=2939}),
-r(7753,{itemID=6328,learnedAt=50,requireSkill=185,skillID=2939})}})}),
+r(7753,{itemID=6328,learnedAt=50,requireSkill=185,skillID=2939})}}),
+n(3609,{coords=14380562005940,r=2,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}})}),
 h(-63,{
 s(158776,7095,{coords={14380434003540,14380436002980,14380526005240},crs={2005,2029},f=4,loc=47,lvl=4}),
 i(5206,{cr=3569,f=55,spellID=5665}),
@@ -6915,6 +6942,7 @@ i(208800,{b=1})}}),
 o(409700,{awp=16001,coords=14130563000880,g={
 i(209847,{b=1})}})}),
 h(-58,{
+n(3481,{coords=14130516003000,r=1,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(3495,{coords=14130627003630,g={
 r(23068,{b=1,isLimited=1,itemID=18648,learnedAt=150,requireSkill=202,skillID=2941})}}),
 n(3493,{coords=14130622003840,sym={{"select","symselector",40},{"pop"},{"select","itemID",2445,17188}},g={
@@ -6937,18 +6965,19 @@ n(3490,{coords=14130514003020,r=1,g={
 r(7255,{b=1,isLimited=1,itemID=6053,learnedAt=100,requireSkill=171,skillID=2937})}}),
 n(3491,{coords=14130622003740,sym={{"select","itemID",2025,2029,2024,2030,2028,2208,2026,2027}}}),
 n(3483,{coords=14130512002900,r=1,sym={{"select","symselector",34,31},{"pop"}}}),
+n(3498,{coords=14130618003880,sym={{"select","itemID",2946,3107,3135,3131}}}),
 n(3683,{coords=14130418003860,r=1,sym={{"select","symselector",7},{"pop"}},g={
 r(6688,{isLimited=1,itemID=5772,learnedAt=90,requireSkill=197,skillID=2948}),
 s(157906,4782,{f=4,isLimited=1,loc=42,lvl=13}),
 s(157905,4781,{f=4,isLimited=1,loc=42,lvl=15}),
 s(157908,4786,{f=4,isLimited=1,loc=45,lvl=15})}}),
 n(3497,{coords=14130628003820,sym={{"select","symselector",20},{"pop"},{"select","itemID",6330,6368}}}),
-n(3658,{coords={14130524003060,14130618003820},description="Travels on the road between Ratchet and The Crossroads.",g={
+n(3658,{coords={14130524003060,14130618003820},description="Travels on the road between Ratchet and The Crossroads.",sym={{"select","itemID",1198,851,1197,853,2207,852,854,1196}},g={
 s(157897,4765,{f=25,isLimited=1,lvl=9}),
 s(157898,4766,{f=25,isLimited=1,lvl=8}),
 s(157904,4778,{f=24,isLimited=1,lvl=14}),
 s(157903,4777,{f=24,isLimited=1,lvl=13})}}),
-n(3479,{coords=14130512002920,r=1,g={
+n(3479,{coords=14130512002920,r=1,sym={{"select","itemID",1198,851,1197,853,2207,852,854,1196}},g={
 s(157897,4765,{f=25,isLimited=1,lvl=9}),
 s(157898,4766,{f=25,isLimited=1,lvl=8})}}),
 n(3684,{coords=14130418003860,r=1,sym={{"select","symselector",31},{"pop"}},g={
@@ -7211,6 +7240,7 @@ n(6496,{coords=14410774007690,g={
 i(7228,{f=55,lvl=15,spellID=435})}}),
 n(4877,{coords=14410460005160,r=1,g={
 r(7149,{b=1,isLimited=1,itemID=5973,learnedAt=145,requireSkill=165,skillID=2945})}}),
+n(4876,{coords=14410460005140,r=1,sym={{"select","itemID",3137,3108,3107,3135}}}),
 n(6730,{coords=14410777007780,g={
 r(9269,{b=1,isLimited=1,itemID=7560,learnedAt=125,requireSkill=202,skillID=2941}),
 r(3939,{b=1,isLimited=1,itemID=13309,learnedAt=120,requireSkill=202,skillID=2941})}}),
@@ -7274,7 +7304,7 @@ s(164497,21320,{b=1,f=6,loc=42}),
 s(164498,21322,{b=1,f=7,loc=42})}}),
 q(8471,{crs={7438,7439,7440,7441,7442,10738,10916},lvl=50,minReputation={576,0},qs=20742})}),
 h(-58,{
-n(11555,{coords=14480652000260,minReputation={576,9000},sym={{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,1708,15327}},g={
+n(11555,{coords=14480652000260,minReputation={576,9000},sym={{"select","itemID",11284,4498,3137,15326,4497,2519,3108,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,1708,15327}},g={
 s(163057,16768,{b=1,f=1,spellID=20631}),
 s(163058,16769,{b=1,f=23,lvl=47})}}),
 n(11557,{coords=14480656000280,g={
@@ -7487,7 +7517,7 @@ h(-58,{
 n(3000,{coords=14490440000720,sym={{"select","itemID",2527,2520,2523,2522,2528,2521,2530,2531,2526,2532,2534,2524,2525,2533,2535,2529}}}),
 n(11701,{awp=16001,coords=14490714007380,minReputation={630,42000},r=1,g={
 mnt(64659,{b=1,itemID=46102,lvl=60})}}),
-n(12959,{coords=14490432000780,sym={{"select","symselector",18,22},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,3030,2515,3135,4470,3033,11291,15327}},g={
+n(12959,{coords=14490432000780,sym={{"select","symselector",18,22},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,3108,11285,3107,3030,2515,3135,4470,3033,11291,15327}},g={
 r(19084,{isLimited=1,itemID=15758,learnedAt=265,requireSkill=10660,skillID=2945})}})}),
 h(-63,{
 i(11116,{b=1,lvl=48}),
@@ -7718,6 +7748,7 @@ n(11183,{coords=14520616003780,sym={{"select","symselector",6,28},{"pop"}}}),
 n(11187,{coords=14520612003900,sym={{"select","symselector",18,20,22},{"pop"}},g={
 r(15933,{itemID=16110,learnedAt=225,requireSkill=185,skillID=2939})}}),
 n(2303,{coords=14520520002920,r=2,sym={{"select","symselector",18},{"pop"}}}),
+n(2084,{coords=14520514003080,r=2,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(266861,{awp=16001,coords=14520528004040,g={
 mnt(1309271,{cost=2000000,itemID=280579,minReputation={2819,42000}}),
 i(275969,{b=1,cost={{"i",12800,1},{"i",12655,8}},f=52,lvl=60,minReputation={2819,3000}}),
@@ -8024,9 +8055,10 @@ n(7978,{coords=14550324002120,description="Walks around The Mystic Ward.",r=2,sy
 n(5152,{coords=14550232001760,r=2,sym={{"select","itemID",2527,2532,2524,2525,2533,2535}}}),
 n(5128,{coords=14550402003340,r=2,sym={{"sub","common_vendor",5565}},g={
 r(23190,{isLimited=1,itemID=18731,learnedAt=125,requireSkill=165,skillID=2945})}}),
-n(5120,{coords=14550618008880,r=2,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027,2521,2529}}}),
+n(5120,{coords=14550618008880,r=2,sym={{"select","itemID",2946,2520,1198,3111,851,922,3137,2024,2528,15326,3108,2207,3107,2209,923,2526,2208,2534,2027,2521,3135,2947,3131,15327,2529}}}),
 n(5123,{coords=14550728006480,r=2,sym={{"select","itemID",3024,3023,2509,2510}}}),
 n(5106,{coords=14550326005820,r=2,sym={{"select","symselector",37},{"pop"},{"select","itemID",1201,17186}}}),
+n(5101,{coords=14550390007340,r=2,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(5125,{coords=14550548008860,r=2,sym={{"select","symselector",32,38,40},{"pop"},{"select","itemID",2448,17189}}}),
 n(5102,{coords=14550366006660,r=2,sym={{"select","itemID",1194,2479,2130,2492,2139,2488,2134,2491,2480,2132,2131,2494,2490,2489,2495,2493}}}),
 n(5160,{coords=14550606003820,r=2,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
@@ -8498,7 +8530,7 @@ s(157299,3427,{f=10}),
 s(161167,13896,{f=2,loc=42}),
 s(161169,13898,{f=2,loc=42}),
 s(161168,13897,{f=2,loc=42})}}),
-n(1287,{coords=14530640006860,r=2,sym={{"select","itemID",926,2025,1198,2029,851,922,927,2024,15808,925,1197,2030,853,15809,2207,2209,15807,928,852,924,2208,854,2026,2027}}}),
+n(1287,{coords=14530640006860,r=2,sym={{"select","itemID",926,2025,1198,2029,851,922,927,2024,15808,925,1197,2030,2028,853,15809,2207,2209,15807,928,923,852,924,2208,854,2026,2027,1196}}}),
 n(1313,{coords=14530556008560,r=2,g={
 r(11476,{isLimited=1,itemID=9301,learnedAt=250,requireSkill=171,skillID=2937})}}),
 n(12781,{description="Found within the Champion's Hall.",pvp=1,r=2,sym={{"select","itemID",272698,272699,274969}},g={
@@ -8516,6 +8548,7 @@ i(1941)}}),
 n(1320,{coords=14530720006220,r=2,sym={{"select","symselector",28,30},{"pop"},{"select","itemID",2463}}}),
 n(1350,{coords=14530534005800,r=2,sym={{"select","symselector",10},{"pop"}}}),
 n(5510,{coords=14530618003620,r=2,sym={{"select","itemID",2509,2510}}}),
+n(1285,{coords=14530644007200,r=2,sym={{"select","itemID",2946,3111,3137,15326,3108,3107,3135,2947,3131,15327}}}),
 n(1341,{coords=14530772006160,r=2,sym={{"select","symselector",38,40},{"pop"}}}),
 n(1309,{coords=14530520008360,r=2,sym={{"select","symselector",10},{"pop"}}})})}}),
 m(1458,{icon=255133,isRaid=1,lore="The Undercity is the capital city of the Forsaken undead of the Horde.\n\nFar beneath the ruined Capital City of the kingdom of Lordaeron, its royal crypts were turned into a bastion of evil and undeath. Originally intended by Prince Arthas to be the Scourge's seat of power, the budding \"Undercity\" was abandoned when Arthas was recalled to aid the Lich King in the distant Northrend. In Arthas' absence, the Dark Lady, Sylvanas Windrunner, led the rebel Forsaken to the Undercity, and claimed it for her own. Since taking up residence, the Forsaken worked to complete the Undercity's construction by dredging the twisted maze of catacombs, tombs, and dungeons that Arthas began.",g={
@@ -8717,7 +8750,7 @@ i(278265,{awp=16001,f=55,spellID=7737})}}),
 n(4569,{coords=14580770005000,r=1,sym={{"select","itemID",1198,851,922,2024,2207,2209,923,2208,2027}}}),
 n(4561,{coords=14580640003740,r=1,sym={{"select","itemID",277113,277115,277114,2325,5956,2324,6260,6532,3857,2320,6217,8925,3371,2321,6256,2605,4340,8343,4400,2692,3372,2678,2901,6530,4342,2604,4289,6529,4536,4291,7005,3713,3466,2880,4399,4341}},g={
 r(20017,{b=1,isLimited=1,itemID=16217,learnedAt=265,requireSkill=333,skillID=2940})}}),
-n(4555,{coords=14580692004890,r=1,sym={{"select","symselector",18},{"pop"},{"select","itemID",11284,2946,4498,3137,15326,4497,2519,11285,3107,2516,3030,2512,2515,3135,4470,4496,3033,11291,3131,15327}}}),
+n(4555,{coords=14580692004890,r=1,sym={{"select","symselector",18},{"pop"},{"select","itemID",11284,2946,4498,3137,15326,4497,2519,3108,11285,3107,2516,3030,2512,2515,3135,4470,4496,3033,11291,3131,15327}}}),
 n(4585,{coords=14580756005160,r=1}),
 n(4775,{coords=14580641005060,r=1,sym={{"select","itemID",277113,277115,277114,5956,2324,6260,6532,3857,2320,6217,8925,3371,2321,6256,2605,4400,2692,3372,2678,2901,6530,2604,4289,6529,4536,4291,7005,3713,3466,2880,4399}}}),
 n(4601,{coords=14580586003260,r=1,sym={{"select","itemID",926,2025,2029,927,853,15811,15810,1196}}}),
@@ -8987,6 +9020,8 @@ h(-56,{
 o(423896,{awp=16001,coords=14160484005770,g={
 i(215815,{b=1})}})}),
 h(-58,{
+n(252019,{awp=16001,coords=14160120007020,r=2,sym={{"select","itemID",5239,5210,5236,5211,5209,5347,5238,5208}}}),
+n(28989,{awp=16001,coords=14160172007140,sym={{"select","itemID",3027,2506,2507,2505,3026,2504}}}),
 n(28990,{awp=16001,coords={14160200006340,14160200006360},sym={{"select","itemID",2451,2448,2446,2445,17189,17190,17192,17188}}}),
 n(29547,{awp=16001,coords=14160144006580,sym={{"select","symselector",19},{"pop"}},g={
 i(285359,{f=55,lvl=45,spellID=1137})}}),
@@ -9000,8 +9035,10 @@ r(1301539,{b=1,itemID=276989,learnedAt=175,minReputation={2740,3000},requireSkil
 r(1301534,{b=1,itemID=276984,learnedAt=175,minReputation={2740,3000},requireSkill=164,skillID=2938}),
 r(1301535,{b=1,itemID=276985,learnedAt=175,minReputation={2740,3000},requireSkill=164,skillID=2938}),
 s(316387,285327,{b=1,f=9,minReputation={2740,42000}})}}),
+n(275625,{awp=16001,coords=14160146007120,r=2,sym={{"select","itemID",2207,2209,15909,15906,15907,2208,15904,15905,15903}}}),
 n(30885,{awp=16001,coords=14160160007100,r=2,sym={{"select","symselector",125},{"pop"},{"exclude","headerID",-101},{"exclude","itemID",272698,272699,274969}}}),
 n(275603,{awp=16001,coords={14160124007100,14160126007080},r=2,sym={{"select","symselector",38,40},{"pop"}}}),
+n(252000,{awp=16001,coords=14160158006860,r=2,sym={{"select","itemID",2361,35,3661,2508,37,12282,2092,36,2504,25,876,2362}}}),
 n(2480,{coords=14160380003800,g={
 r(3454,{b=1,isLimited=1,itemID=14634,learnedAt=200,requireSkill=171,skillID=2937})}}),
 n(32337,{awp=16001,coords=14160200006720,r=2,g={
@@ -9011,6 +9048,8 @@ n(32333,{awp=16001,coords={14160160007040,14160162007060},r=2,sym={{"select","np
 n(251999,{awp=16001,coords=14160154006820,sym={{"select","itemID",7341,7340,7339,7338,7342,7337}}}),
 n(252083,{coords=14160124006580,r=2,sym={{"select","itemID",21219,21099}}}),
 n(251975,{awp=16001,sym={{"select","itemID",7341,7340,7339,7338,7342,7337}}}),
+n(275622,{awp=16001,coords=14160146007080,r=2,sym={{"select","itemID",926,2025,2029,927,853,15811,15810,1196}}}),
+n(251955,{awp=16001,coords=14160202006740,r=2,sym={{"select","itemID",2209}}}),
 n(32334,{awp=16001,coords=14160162007120,r=2,sym={{"select","symselector",125},{"find","headerID",-101},{"pop"}}}),
 n(275596,{awp=16001,coords=14160126007100,r=2,sym={{"select","symselector",25,26},{"pop"}}}),
 n(2684,{coords=14160473003520,g={
@@ -9020,7 +9059,9 @@ n(251981,{awp=16001,coords={14160164006540,14160164006560},r=2,sym={{"select","i
 n(6779,{coords=14160860007960,g={
 r(9513,{b=1,c={4},itemID=18160,learnedAt=60,requireSkill=185,skillID=2939})}}),
 n(251976,{awp=16001,sym={{"select","itemID",7341,7340,7339,7338,7342,7337}}}),
+n(275623,{awp=16001,coords=14160146007120,r=2,sym={{"select","itemID",1198,851,922,2024,2207,2209,923,2208,2027}}}),
 n(275598,{awp=16001,coords=14160126007100,r=2,sym={{"select","symselector",25,26},{"pop"}}}),
+n(275626,{awp=16001,coords=14160146007120,r=2,sym={{"select","itemID",925,1197,2028,852,924,2026}}}),
 n(256372,{awp=16001,coords=14160144006640,r=2,g={
 i(285104,{b=1,f=55,spellID=1317605})}}),
 n(6777,{coords=14160860008000,g={
@@ -9324,6 +9365,7 @@ r(7929,{itemID=16112,learnedAt=180,requireSkill=129,skillID=2942}),
 r(10840,{itemID=16113,learnedAt=210,requireSkill=129,skillID=2942})}}),
 n(2812,{coords=14170464004700,r=2,g={
 r(7258,{b=1,isLimited=1,itemID=6056,learnedAt=190,requireSkill=171,skillID=2937})}}),
+n(2820,{coords=14170740003240,r=1,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(2810,{coords=14170465004740,r=2,g={
 r(7149,{b=1,isLimited=1,itemID=5973,learnedAt=145,requireSkill=165,skillID=2945}),
 r(15855,{b=1,itemID=12228,learnedAt=175,requireSkill=185,skillID=2939})}}),
@@ -9341,7 +9383,8 @@ s(160247,11305,{f=32,isLimited=1,lvl=30})}}),
 n(2814,{coords=14170456004760,r=2,sym={{"select","symselector",22},{"pop"}},g={
 r(4094,{b=1,itemID=4609,learnedAt=175,requireSkill=185,skillID=2939})}}),
 n(2819,{coords=14170748003460,r=1,g={
-r(4096,{isLimited=1,itemID=13287,learnedAt=140,r=1,requireSkill=165,skillID=2945})}})}),
+r(4096,{isLimited=1,itemID=13287,learnedAt=140,r=1,requireSkill=165,skillID=2945})}}),
+n(2808,{coords=14170464004740,r=2,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}})}),
 h(-63,{
 i(4479,{crs={2572,2573,2574,2760},f=55,lvl=25,spellID=4132}),
 s(158226,5624,{coords={14170220006220,14170260005800},cr=2584,description="This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item.",f=4,loc=40}),
@@ -9572,6 +9615,7 @@ i(4843,{b=1})}}),
 o(423899,{awp=16001,coords=14180567003990,g={
 i(215820,{b=1})}})}),
 h(-58,{
+n(2908,{coords=14180030004600,r=1,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(9179,{coords=14180424005250,g={
 r(3494,{b=1,itemID=10858,learnedAt=130,requireSkill=164,skillID=2938})}}),
 n(1407,{coords={14180030004740,14180030004760},r=1,sym={{"select","symselector",11,30},{"pop"},{"select","itemID",2528,2530,2531,2532,2534,2533,2535,2529}}})}),
@@ -10024,6 +10068,7 @@ s(156684,2195,{b=1,f=20}),
 s(158246,5761,{b=1,f=24}),
 i(961,{f=55,spellID=433})}})}),
 h(-58,{
+n(829,{coords=14260300007140,r=2,sym={{"select","itemID",3111,2947}}}),
 n(3162,{coords=14260302004520,r=2,sym={{"select","symselector",29},{"pop"}}}),
 n(836,{coords=14260288006640,r=2,sym={{"select","symselector",24,14},{"pop"}}}),
 n(1104,{coords=14260288006780,r=2,sym={{"select","symselector",41},{"pop"},{"select","itemID",2129,17184}}}),
@@ -10305,6 +10350,7 @@ r(33388,{awp=16001,cost=1000000,lvl=40}),
 r(33391,{awp=16001,cost=10000000,learnedAt=150,lvl=60})}}))}),
 h(-58,{
 n(1240,{coords=14260452005180,r=2,sym={{"select","symselector",37},{"pop"}}}),
+n(1698,{coords=14260688005580,r=2,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}}),
 n(1238,{coords=14260452005190,r=2,sym={{"select","symselector",24,8,29,14},{"pop"}}}),
 n(1273,{coords=14260453005210,r=2,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}}),
 n(8508,{coords=14260316004460,r=2,g={
@@ -10312,7 +10358,8 @@ r(7751,{itemID=6325,requireSkill=185,skillID=2939})}}),
 n(1243,{coords=14260407006510,r=2,sym={{"select","itemID",2509,2510}}}),
 n(1247,{coords=14260474005260,r=2,sym={{"select","symselector",21,18},{"pop"}},g={
 i(2894,{f=55,spellID=11007}),
-i(2686,{f=55,spellID=11007})}}),(function(t)if _.RaceIndex==7 then	t.minReputation=nil end	return t end)(
+i(2686,{f=55,spellID=11007})}}),
+n(1691,{coords=14260472005240,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),(function(t)if _.RaceIndex==7 then	t.minReputation=nil end	return t end)(
 n(7955,{coords=14260490004800,minReputation={54,42000},r=2,g={
 mnt(10969,{itemID=8595,lvl=40,requireSkill=553}),
 mnt(17453,{itemID=13321,lvl=40,requireSkill=553}),
@@ -10320,7 +10367,8 @@ mnt(10873,{itemID=8563,lvl=40,requireSkill=553}),
 mnt(17454,{itemID=13322,lvl=40,requireSkill=553}),
 mnt(23225,{itemID=18772,lvl=60,requireSkill=553}),
 mnt(23223,{itemID=18773,lvl=60,requireSkill=553}),
-mnt(23222,{itemID=18774,lvl=60,requireSkill=553})}})),(function(t)if _.RaceIndex==3 then	t.minReputation=nil end	return t end)(
+mnt(23222,{itemID=18774,lvl=60,requireSkill=553})}})),
+n(3177,{coords=14260630004980,r=2,sym={{"select","itemID",2492,2491,2490,2493}}}),(function(t)if _.RaceIndex==3 then	t.minReputation=nil end	return t end)(
 n(1261,{coords=14260634005060,minReputation={47,42000},r=2,g={
 mnt(6899,{itemID=5872,lvl=40}),
 mnt(6777,{itemID=5864,lvl=40}),
@@ -10590,7 +10638,7 @@ n(2481,{coords=14310180005440,g={
 r(3449,{b=1,itemID=6068,learnedAt=165,requireSkill=171,skillID=2937})}}),
 n(2668,{coords=14310758004540,r=2,g={
 r(3869,{b=1,isLimited=1,itemID=14627,learnedAt=110,requireSkill=197,skillID=2948})}}),
-n(225,{coords=14310736004980,r=2,sym={{"select","itemID",929,2025,2029,922,927,2024,925,2030,2028,2209,928,923,924,12249,2208,2026,2027}},g={
+n(225,{coords=14310736004980,r=2,sym={{"select","itemID",926,2025,2029,922,927,2024,925,2030,2028,2209,928,923,924,12249,2208,2026,2027}},g={
 s(160461,12247,{f=20,isLimited=1,lvl=27})}}),
 n(3134,{coords=14310818001980,g={
 s(157933,4829,{f=4,isLimited=1,loc=45,lvl=24}),
@@ -10604,6 +10652,7 @@ r(9273,{b=1,isLimited=1,itemID=7561,learnedAt=165,requireSkill=202,skillID=2941}
 n(1672,{coords=14310757004470,r=2,g={
 r(1257013,{isLimited=1,itemID=253665,learnedAt=5,requireSkill=197,skillID=2948}),
 r(1257017,{isLimited=1,itemID=253668,learnedAt=70,requireSkill=197,skillID=2948})}}),
+n(227,{coords=14310738004560,r=2,sym={{"select","itemID",3137,3108,3107,3135}}}),
 n(226,{coords=14310738004860,r=2,sym={{"select","symselector",38},{"pop"},{"select","itemID",2446,17192}},g={
 s(157919,4799,{f=3,isLimited=1,lvl=18}),
 s(157917,4797,{f=3,isLimited=1,lvl=20}),
@@ -10895,6 +10944,7 @@ i(12888,{spellID=17133})}})}),
 h(-58,{
 n(12384,{coords=14230113002650,description="Vendor will not sell anything until you complete his quest.",sourceQuest=6164,sym={{"select","symselector",17},{"pop"}},g={
 i(15902,{b=1,cost=80000,description="Contains a random green item. In later expansions due to gold inflation, this might not be a bad purchase, but if you're trying to buy it before say Legion, don't bother.",isLimited=1})}}),
+n(11038,{coords={14230698005360,14230794006380},sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(240604,{coords=14230952007840,sym={{"select","itemID",21219,21099}}}),
 n(12941,{coords=14230709004810,g={
 r(19082,{b=1,isLimited=1,itemID=15756,learnedAt=265,requireSkill=165,skillID=2945})}}),
@@ -11014,6 +11064,7 @@ qo(1,{crs={69,299},providers={{"i",750}}}),
 s(156062,80,{b=1,f=4,loc=47}),
 s(158302,6070,{b=1,f=5,loc=43})}})}),
 h(-58,{
+n(152,{coords=14290474004140,r=2,sym={{"select","itemID",3111,2947}}}),
 n(190,{coords=14290476004140,r=2,sym={{"select","symselector",24,14},{"pop"}}}),
 n(1213,{coords=14290476004140,r=2,sym={{"select","symselector",41},{"pop"},{"select","itemID",2129,17184}}}),
 n(78,{coords=14290472004180,r=2,sym={{"select","itemID",1194,2479,2130,2139,2134,2480,2131,2132}}}),
@@ -11305,13 +11356,14 @@ s(157923,4817,{f=26,isLimited=1,lvl=17}),
 s(157924,4818,{f=26,isLimited=1,lvl=19})}}),
 n(465,{coords=14290438006580,r=2,sym={{"select","symselector",16,18},{"pop"},{"select","itemID",2723,2594,2593,2595,2596}},g={
 i(1939)}}),
+n(151,{coords=14290438006600,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(54,{coords=14290414006580,r=2,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}}),
 n(6367,{coords=14290442005320,r=2,g={
 p(40,{itemID=8485,npcID=7385,spellID=10673}),
 p(41,{itemID=8486,npcID=7384,spellID=10674}),
 p(43,{itemID=8487,npcID=7382,spellID=10676}),
 p(45,{itemID=8488,npcID=7381,spellID=10678})}}),
-n(1250,{coords=14290832006670,r=2,sym={{"select","itemID",277113,277115,277114,2946,5956,2324,6260,4498,2320,6217,3371,6256,2516,2678,2901,2604,159,2512,4289,6529,4536,4470,7005,4496,2880,3131}},g={
+n(1250,{coords=14290832006670,r=2,sym={{"select","itemID",277113,277115,277114,2946,5956,2324,6260,4498,2320,6217,3111,3371,6256,2516,2678,2901,2604,159,2512,4289,6529,4536,4470,7005,4496,2947,2880,3131}},g={
 r(7633,{isLimited=1,itemID=6272,learnedAt=45,requireSkill=197,skillID=2948})}}),(function(t)if _.RaceIndex==1 then	t.minReputation=nil end	return t end)(
 n(384,{coords=14290840006540,minReputation={72,42000},r=2,g={
 mnt(458,{itemID=5656,lvl=40}),
@@ -11570,9 +11622,11 @@ r(7256,{b=1,isLimited=1,itemID=6054,learnedAt=135,requireSkill=171,skillID=2937}
 n(2397,{coords=14240630001960,r=1,sym={{"select","itemID",2692,2678,6330,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
 n(2698,{coords=14240920003860,r=1,g={
 r(3772,{b=1,isLimited=1,itemID=7613,learnedAt=130,requireSkill=165,skillID=2945})}}),
+n(2265,{coords={14240316004690,14240324004430},r=2,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}}),
 n(2264,{coords={14240354004360,14240364004420,14240364004530,14240364004560,14240367004450,14240368004420},r=2,sym={{"select","symselector",8},{"pop"}}}),
 n(2388,{coords=14240626001900,r=1,sym={{"select","symselector",18,22},{"pop"}},g={
 i(3703,{f=55,spellID=11008})}}),
+n(2401,{coords=14240624001980,r=1,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(3536,{coords=14240800003900,sym={{"select","symselector",26},{"pop"}},g={
 s(157915,4795,{f=5,isLimited=1,loc=43,lvl=20}),
 s(157936,4832,{f=5,isLimited=1,loc=46,lvl=24}),
@@ -11599,7 +11653,7 @@ r(3862,{isLimited=1,itemID=4355,learnedAt=165,requireSkill=197,skillID=2948}),
 r(6704,{b=1,isLimited=1,itemID=5788,learnedAt=145,requireSkill=165,skillID=2945})}}),
 n(2380,{coords=14240509005710,r=2,g={
 r(7257,{b=1,isLimited=1,itemID=6055,learnedAt=165,requireSkill=171,skillID=2937})}}),
-n(3539,{coords=14240604002600,r=1,sym={{"select","itemID",12249}},g={
+n(3539,{coords=14240604002600,r=1,sym={{"select","itemID",926,922,927,925,2209,928,923,924,12249}},g={
 s(157923,4817,{f=26,isLimited=1,lvl=17}),
 s(157928,4824,{f=21,isLimited=1,lvl=22}),
 s(160461,12247,{f=20,isLimited=1,lvl=27}),
@@ -11614,6 +11668,7 @@ s(157920,4800,{f=6,isLimited=1,loc=46,lvl=18}),
 s(157922,4816,{f=6,isLimited=1,loc=46,lvl=19}),
 s(157937,4833,{f=6,isLimited=1,loc=41,lvl=23}),
 s(157938,4835,{f=6,isLimited=1,loc=41,lvl=25})}}),
+n(3541,{coords=14240490005520,r=2,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
 n(3537,{coords={14240504005080,14240556003460,14240608001980},g={
 s(157933,4829,{f=4,isLimited=1,loc=45,lvl=24}),
 s(157939,4836,{f=1,isLimited=1,lvl=23}),
@@ -11884,9 +11939,10 @@ n(1474,{coords=14320360004600,r=2,g={
 r(7643,{isLimited=1,itemID=6275,learnedAt=90,requireSkill=197,skillID=2948}),
 r(6688,{isLimited=1,itemID=5772,learnedAt=90,requireSkill=197,skillID=2948})}}),
 n(1469,{coords=14320253004250,r=2,sym={{"select","itemID",2511,2509}}}),
-n(1685,{coords=14320826006320,r=2,sym={{"select","itemID",2946,4498,2519,1179,2516,159,2512,2515,4470,4496,3131}},g={
+n(1685,{coords=14320826006320,r=2,sym={{"select","itemID",2946,4498,3111,2519,1179,2516,159,2512,2515,4470,4496,2947,3131}},g={
 r(7255,{b=1,isLimited=1,itemID=6053,learnedAt=100,requireSkill=171,skillID=2937}),
-r(6617,{isLimited=1,itemID=5640,learnedAt=60,requireSkill=171,skillID=2937})}})}),
+r(6617,{isLimited=1,itemID=5640,learnedAt=60,requireSkill=171,skillID=2937})}}),
+n(1682,{coords=14320348004840,r=2,sym={{"select","itemID",2946,3111,2947,3131}}})}),
 h(-63,{
 s(158129,5319,{coords={14320552006820,14320660003780},cr=2478,f=5,loc=41,lvl=15}),
 i(3173),
@@ -12110,7 +12166,8 @@ n(3088,{coords=14330188004130,r=2,sym={{"select","itemID",2511,3023}}}),
 n(793,{coords=14330255004650,r=2,sym={{"select","itemID",2445,17188}},g={
 s(157926,4821,{f=8,isLimited=1,lvl=18}),
 s(157925,4820,{f=8,isLimited=1,lvl=20}),
-s(157927,4822,{f=8,isLimited=1,lvl=18})}})}),
+s(157927,4822,{f=8,isLimited=1,lvl=18})}}),
+n(791,{coords={14330234004740,14330284004740},r=2,sym={{"select","itemID",2946,3107,3135,3131}}})}),
 h(-63,{
 s(156316,1446,{coords={14330414003980,14330620004400,14330748007880},cr=440,f=6,loc=47,lvl=14}),
 s(156319,1455,{coords={14330286001460,14330356000960,14330696005740},crs={435,4464},f=22}),
@@ -12606,7 +12663,7 @@ i(271647,{isLimited=1})}}),
 n(259962,{coords=25480790005420,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
 n(260566,{coords=25480786005360,sym={{"select","itemID",3024,3025,3023}},g={
 r(23069,{b=1,itemID=18650,learnedAt=200,requireSkill=202,skillID=2941})}}),
-n(255897,{coords=25480771005290,sym={{"select","itemID",2520,2521,2522,2523,2524,2525,2526,2527,11284,4498,8925,3137,3371,15326,4497,2519,11285,3107,3372,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
+n(255897,{coords=25480771005290,sym={{"select","itemID",2520,2521,2522,2523,3108,2524,2525,2526,2527,11284,4498,8925,3137,3371,15326,4497,2519,11285,3107,3372,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
 s(309605,276200,{b=1,f=7,loc=44,lvl=40,minReputation={2827,3000}}),
 i(276202,{b=1,f=52,lvl=40,minReputation={2827,3000}}),
 s(309606,276201,{b=1,f=6,loc=46,lvl=40,minReputation={2827,3000}}),
@@ -12616,7 +12673,7 @@ s(309604,276199,{b=1,f=2,loc=40,minReputation={2827,21000}})}}),
 n(272435,{coords=25480377007600,r=2,sym={{"select","symselector",32,11,30},{"pop"},{"select","itemID",17189,2448,2463}}}),
 n(260487,{coords=25480784005510,sym={{"select","itemID",6330,6368}},g={
 i(271657)}}),
-n(255895,{coords=25480766005330,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
+n(255895,{coords=25480766005330,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,3108,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
 r(20626,{b=1,itemID=16767,learnedAt=225,requireSkill=185,skillID=2939})}}),
 n(263440,{coords=25480672002160,sym={{"select","itemID",2527,2524,2525}}}),
 n(255894,{coords=25480788005400,sym={{"select","symselector",18,22},{"pop"}},g={
@@ -12632,7 +12689,8 @@ n(260560,{coords=25480768005110,g={
 i(271654)}}),
 n(256657,{awp=16001,coords=25480598004600,r=1,sym={{"select","symselector",32,11,30},{"pop"},{"select","itemID",2527,2520,2523,2522,2521,2448,2526,17189,2524,2525}}}),
 n(263326,{coords=25480783005180,sym={{"select","symselector",67}}}),
-n(259860,{coords=25480642008400,r=2,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
+n(260343,{coords=25480582004580,r=1,sym={{"select","itemID",3137,15326,3108,3107,3135,15327}}}),
+n(259860,{coords=25480642008400,r=2,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,3108,1179,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
 r(1252357,{b=1,itemID=251460,learnedAt=190,requireSkill=164,skillID=2938}),
 r(1295834,{b=1,itemID=274977,learnedAt=185,requireSkill=185,skillID=2939})}}),
 n(272646,{coords=25480636008260,r=2,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
@@ -13044,7 +13102,7 @@ r(6702,{b=1,isLimited=1,itemID=5786,learnedAt=65,requireSkill=165,skillID=2945})
 r(6703,{b=1,isLimited=1,itemID=5787,learnedAt=70,requireSkill=165,skillID=2945}),
 r(6686,{isLimited=1,itemID=5771,learnedAt=50,requireSkill=197,skillID=2948}),
 r(8607,{itemID=6892,learnedAt=40,requireSkill=185,skillID=2939})}}),
-n(2140,{coords=14210441003970,r=1,sym={{"select","itemID",2946,4498,2519,1179,2516,159,2512,2515,4470,4496,3131}}}),
+n(2140,{coords=14210441003970,r=1,sym={{"select","itemID",2946,4498,3111,2519,1179,2516,159,2512,2515,4470,4496,2947,3131}}}),
 n(5748,{coords=14210330001780,r=1,sym={{"select","itemID",6368}},g={
 r(7753,{itemID=6328,learnedAt=50,requireSkill=185,skillID=2939})}}),
 n(5758,{coords=14210540008220,r=1,sym={{"select","symselector",130},{"pop"}},g={
@@ -13060,7 +13118,7 @@ n(3528,{coords={14210464007180,14210464007270,14210465007240,14210466007260},r=2
 n(3532,{coords={14210440007390,14210442007340,14210446007340},r=2,sym={{"select","symselector",29},{"pop"}}}),
 n(3530,{coords={14210458007140,14210462007170,14210464007260,14210465007230,14210466007280,14210477007220},r=2,sym={{"select","symselector",8},{"pop"}}}),
 n(3553,{coords=14210432004120,r=1,sym={{"select","symselector",34},{"pop"}}}),
-n(3534,{coords=14210464008640,g={
+n(3534,{coords=14210464008640,sym={{"select","itemID",1198,851,1197,853,2207,852,854,1196}},g={
 s(157923,4817,{f=26,isLimited=1,lvl=17}),
 s(157924,4818,{f=26,isLimited=1,lvl=19}),
 s(160246,11304,{f=32,isLimited=1,lvl=14}),
@@ -13577,8 +13635,8 @@ i(213165,{b=1})}}),
 o(674124,{awp=16001,coords=14340144002720,cost={{"i",221324,1}},description="Opened with the Brittle Key from the Hidden Stash in Stonetalon Mountains. The key expires after an hour, so travel here quickly.",g={
 i(281347,{b=1})}})}),
 h(-58,{
-n(2846,{coords=14340282007750,sym={{"select","itemID",2846,5788}}}),
-n(734,{coords=14340380000300,r=2,sym={{"select","symselector",18,19},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,3030,2515,3135,4470,3033,11291,15327}},g={
+n(2846,{coords=14340282007750,sym={{"select","itemID",5789,5788}}}),
+n(734,{coords=14340380000300,r=2,sym={{"select","symselector",18,19},{"pop"},{"select","itemID",11284,4498,3137,15326,4497,2519,3108,11285,3107,3030,2515,3135,4470,3033,11291,15327}},g={
 r(15861,{b=1,itemID=12231,learnedAt=175,requireSkill=185,skillID=2939}),
 r(15855,{b=1,itemID=12228,learnedAt=175,requireSkill=185,skillID=2939})}}),
 n(2672,{coords=14340270008250,g={
@@ -13602,12 +13660,12 @@ r(3969,{isLimited=1,itemID=13311,learnedAt=200,requireSkill=202,skillID=2941})}}
 n(2839,{coords=14340283007460,sym={{"select","itemID",3027,3026}},g={
 s(160247,11305,{f=32,isLimited=1,lvl=30})}}),
 n(1147,{coords={14340314002920,14340316002900},r=1,sym={{"select","symselector",11,30},{"pop"}}}),
-n(2483,{coords=14340358001070,g={
+n(2483,{coords=14340358001070,sym={{"select","itemID",2523,2522,2530,2531}},g={
 s(160464,12250,{f=22,isLimited=1,lvl=29}),
 r(3498,{b=1,isLimited=1,itemID=12164,learnedAt=160,requireSkill=164,skillID=2938})}}),
 n(248809,{awp=16001,coords=14340278007720,g={
 i(248613,{f=55,lvl=15,spellID=435})}}),
-n(2843,{coords=14340275007750,sym={{"select","itemID",2520,2521,2526,2529}},g={
+n(2843,{coords=14340275007750,sym={{"select","itemID",2520,2528,2521,2526,2534,2529}},g={
 s(160462,12248,{f=20,isLimited=1,lvl=29}),
 r(3492,{isLimited=1,itemID=12162,learnedAt=135,requireSkill=164,skillID=2938})}}),
 n(2664,{coords=14340282007440,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}},g={
@@ -13617,7 +13675,7 @@ r(7213,{itemID=6039,learnedAt=175,requireSkill=185,skillID=2939}),
 r(18242,{itemID=13943,learnedAt=240,requireSkill=185,skillID=2939}),
 r(20916,{itemID=17062,learnedAt=175,requireSkill=185,skillID=2939}),
 r(7828,{itemID=6369,learnedAt=175,requireSkill=185,skillID=2939})}}),
-n(2840,{coords=14340283007520,g={
+n(2840,{coords=14340283007520,sym={{"select","itemID",1197,852}},g={
 s(157904,4778,{f=24,isLimited=1,lvl=14}),
 s(157903,4777,{f=24,isLimited=1,lvl=13})}}),
 n(8679,{coords=14340510003520,g={
@@ -13642,9 +13700,9 @@ n(2849,{coords=14340282007760,sym={{"select","symselector",6,9,11,13},{"pop"},{"
 n(2699,{coords=14340284007600,g={
 r(3778,{isLimited=1,itemID=14635,learnedAt=160,requireSkill=165,skillID=2945}),
 r(22711,{isLimited=1,itemID=18239,learnedAt=175,requireSkill=165,skillID=2945})}}),
-n(1149,{coords=14340316002800,r=1,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
+n(1149,{coords=14340316002800,r=1,sym={{"select","itemID",11284,4498,3137,15326,4497,2519,3108,11285,3107,1205,1645,3030,159,2515,3135,4470,3033,11291,1708,15327}},g={
 r(15915,{itemID=16111,learnedAt=225,requireSkill=185,skillID=2939})}}),
-n(1146,{coords=14340322002800,r=1,sym={{"select","itemID",2527,2520,2522,2526,2524,2525}},g={
+n(1146,{coords=14340322002800,r=1,sym={{"select","itemID",2527,2520,2523,2522,2521,2526,2524,2525}},g={
 s(160464,12250,{f=22,isLimited=1,lvl=29}),
 s(160462,12248,{f=20,isLimited=1,lvl=29}),
 r(3498,{b=1,isLimited=1,itemID=12164,learnedAt=160,requireSkill=164,skillID=2938})}}),
@@ -14540,9 +14598,12 @@ n(2116,{coords=14200324006620,r=1,sym={{"select","symselector",39},{"pop"},{"sel
 n(3522,{coords=14200526005560,r=1,sym={{"select","symselector",15},{"pop"}},g={
 r(7630,{isLimited=1,itemID=6270,learnedAt=35,requireSkill=197,skillID=2948})}}),
 n(2137,{coords=14200604005280,r=1,sym={{"select","symselector",23},{"pop"}}}),
+n(2117,{coords=14200324006640,r=1,sym={{"select","itemID",1194,2479,2130,2139,2134,2480,2132,2131}}}),
+n(2115,{coords=14200322006540,r=1,sym={{"select","itemID",3111,2947}}}),
 n(3550,{coords=14200658005960,r=1,g={
 r(7751,{itemID=6325,requireSkill=185,skillID=2939}),
 r(7752,{itemID=6326,requireSkill=185,skillID=2939})}}),
+n(2134,{coords=14200610005240,r=1,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(2136,{coords=14200602005330,r=1,sym={{"select","itemID",2492,2488,2491,2494,2490,2489,2495,2493}}}),
 n(3548,{coords=14200618005000,r=1,sym={{"select","itemID",22250}}}),
 n(12943,{coords=14200832006960,r=1,g={
@@ -15080,6 +15141,7 @@ n(4305,{coords=14360362009000,r=2,sym={{"select","symselector",20},{"pop"},{"sel
 r(6501,{itemID=5528,learnedAt=90,requireSkill=185,skillID=2939}),
 r(7752,{itemID=6326,requireSkill=185,skillID=2939}),
 r(15915,{itemID=16111,learnedAt=225,requireSkill=185,skillID=2939})}}),
+n(491,{coords=14360568004720,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),
 n(1668,{coords=14360577005370,r=2,sym={{"select","itemID",2507,3026}},g={
 s(160246,11304,{f=32,isLimited=1,lvl=14})}})}),
 h(-63,{
@@ -15411,6 +15473,7 @@ s(157935,4831,{f=5,isLimited=1,loc=46,lvl=21})}}),
 n(2682,{coords=14370264002580,r=2,g={
 r(3939,{b=1,isLimited=1,itemID=13309,learnedAt=120,requireSkill=202,skillID=2941}),
 r(3952,{isLimited=1,itemID=14639,learnedAt=140,requireSkill=202,skillID=2941})}}),
+n(1452,{coords=14370120005780,r=2,sym={{"select","itemID",3137,3108,3107,3135}}}),
 n(1454,{coords=14370081005580,r=2,g={
 r(7643,{isLimited=1,itemID=6275,learnedAt=90,requireSkill=197,skillID=2948}),
 r(6688,{isLimited=1,itemID=5772,learnedAt=90,requireSkill=197,skillID=2948}),
@@ -15423,7 +15486,7 @@ s(157931,4827,{f=4,isLimited=1,loc=45,lvl=23})}}),
 n(1461,{coords=14370113005960,r=2,sym={{"select","itemID",3024,3023}}}),
 n(1459,{coords=14370113005840,r=2,sym={{"select","itemID",2507,3026}},g={
 s(160246,11304,{f=32,isLimited=1,lvl=14})}}),
-n(1448,{coords=14370108005680,r=2,sym={{"select","itemID",5956,4498,3137,4497,2519,4400,1179,3107,1205,2901,3030,159,2515,3135,4470,3033,11291,3466,2880,4399}}}),
+n(1448,{coords=14370108005680,r=2,sym={{"select","itemID",5956,4498,3137,4497,2519,4400,3108,1179,3107,1205,2901,3030,159,2515,3135,4470,3033,11291,3466,2880,4399}}}),
 n(1457,{coords=14370105006020,r=2}),
 n(3178,{coords=14370080005830,r=2,sym={{"select","symselector",20},{"pop"},{"select","itemID",6533,6532,273636,6256,6530,6368,6529,6365}},g={
 r(20916,{itemID=17062,learnedAt=175,requireSkill=185,skillID=2939}),
@@ -15977,10 +16040,13 @@ s(156862,2509,{f=31,lvl=4}),
 s(156863,2510,{f=31})}),
 flt(36,{
 s(157042,2946,{f=36,lvl=3}),
+s(157138,3111,{f=36}),
 s(157141,3137,{f=36,lvl=22}),
 s(162233,15326,{f=36,lvl=35}),
+s(157137,3108,{f=36,lvl=22}),
 s(157136,3107,{f=36,lvl=11}),
 s(157140,3135,{f=36,lvl=11}),
+s(157043,2947,{f=36}),
 s(157139,3131,{f=36,lvl=3}),
 s(162234,15327,{f=36,lvl=35})}),
 flt(27,{
@@ -16429,6 +16495,8 @@ o(616907,{description="Spawns randomly throughout Zephras Isle.",sourceQuest=935
 i(255663,{f=55,spellID=1259231})}}),
 o(626752,{coords={25210560005870,25210661006530}})}),
 h(-58,{
+n(252390,{coords=25210630007780,sym={{"select","itemID",2946,3111,2947,3131}}}),
+n(256507,{coords=25210628007740,sym={{"select","itemID",2030,928,854,2495}}}),
 n(254089,{coords=25210430004320,sym={{"select","symselector",18,22,17},{"pop"}},g={
 i(252027,{f=55,lvl=5,spellID=431}),
 i(252026,{f=55,lvl=5,spellID=434}),
@@ -16469,6 +16537,7 @@ s(308605,273812,{b=1,f=10}),
 s(308606,273813,{b=1,f=10}),
 s(308607,273814,{b=1,f=10})}}),
 n(257421,{coords=25210448004420,sym={{"select","itemID",2131,1194,2134,2479,2130,2480,2139,2132,2488,2489,2490,2491,2492,2493,2494,2495,2506,2507}}}),
+n(251537,{coords=25210428002440,sym={{"select","itemID",3111,2947}}}),
 n(254151,{coords=25210638003600,g={
 r(1301454,{b=1,itemID=276961,learnedAt=50,minReputation={2758,3000},requireSkill=165,skillID=2945}),
 r(1301456,{b=1,itemID=276963,learnedAt=55,minReputation={2758,3000},requireSkill=165,skillID=2945}),
@@ -16520,7 +16589,8 @@ r(1301421,{b=1,itemID=276928,learnedAt=60,minReputation={2758,9000},requireSkill
 r(1301425,{b=1,itemID=276932,learnedAt=60,minReputation={2758,9000},requireSkill=164,skillID=2938}),
 p(5135,{b=1,itemID=280347,minReputation={2758,21000},npcID=271368,spellID=1308283}),
 s(311474,280363,{b=1,f=2,loc=41,lvl=15,minReputation={2758,42000}})}}),
-n(251905,{coords=25210439004380,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}})}),
+n(251905,{coords=25210439004380,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
+n(254358,{coords=25210446004540,sym={{"select","itemID",2946,3111,2947,3131}}})}),
 h(-63,{
 s(308608,273815,{crs={252664,252665,252762,252763,252764,252765,252767,256966,270201},f=10}),
 s(310985,277069,{f=5,loc=43,lvl=4}),

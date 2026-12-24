@@ -1151,6 +1151,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 					}),
 				},
 			}),
+			n(2265, {	-- Hillsbrad Apprentice Blacksmith
+				coords = {
+					{ 31.6, 46.9, MAP.HILLSBRAD_FOOTHILLS },
+					{ 32.4, 44.3, MAP.HILLSBRAD_FOOTHILLS },
+				},
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2488,	-- Gladius
+					2491,	-- Large Axe
+					2494,	-- Stiletto
+					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
+					2495,	-- Walking Stick
+					2493,	-- Wooden Mallet
+				}},
+			}),
 			n(2264, {	-- Hillsbrad Tailor
 				coords = {
 					{ 35.4, 43.6, MAP.HILLSBRAD_FOOTHILLS },
@@ -1179,6 +1196,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				groups = {
 					i(3703),	-- Southshore Stout
 				},
+			}),
+			n(2401, {	-- Kayren Soothallow <General Goods>
+				coord = { 62.4, 19.8, MAP.HILLSBRAD_FOOTHILLS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(3536, {	-- Kris Legace <Freewheeling Tradeswoman>
 				coord = { 80.0, 39.0, MAP.HILLSBRAD_FOOTHILLS },
@@ -1309,6 +1338,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				coord = { 60.4, 26.0, MAP.HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
+					926,	-- Battle Axe
+					922,	-- Dacian Falx
+					927,	-- Double Axe
+					925,	-- Flail
+					2209,	-- Kris
+					928,	-- Long Staff
+					923,	-- Longsword
+					924,	-- Maul
 					12249,	-- Merciless Axe
 				}},
 				groups = {
@@ -1362,6 +1399,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(3541, {	-- Sarah Raycroft <General Goods>
+				coord = { 49.0, 55.2, MAP.HILLSBRAD_FOOTHILLS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(3537, {	-- Zixil <Merchant Supreme>
 				coords = {

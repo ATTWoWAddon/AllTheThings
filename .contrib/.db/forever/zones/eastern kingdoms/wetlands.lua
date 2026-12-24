@@ -1433,6 +1433,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 					}),
 				},
 			}),
+			n(1452, {	-- Gruham Rumdnul <General Supplies>
+				coord = { 12.0, 57.8, MAP.WETLANDS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+				}},
+			}),
 			n(1454, {	-- Jennabink Powerseam <Tailoring Supplies & Specialty Goods>
 				coord = { 8.1, 55.8, MAP.WETLANDS },
 				races = ALLIANCE_ONLY,
@@ -1494,6 +1504,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
 					4400,	-- Heavy Stock
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					3107,	-- Keen Throwing Knife
 					1205,	-- Melon Juice

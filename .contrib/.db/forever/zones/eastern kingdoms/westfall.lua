@@ -1032,6 +1032,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 					i(16111),	-- Recipe: Spiced Chili Crab (RECIPE!)
 				},
 			}),
+			n(491, {	-- Quartermaster Lewis <Quartermaster>
+				coord = { 56.8, 47.2, MAP.WESTFALL },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(1668, {	-- William MacGregor <Bowyer>
 				coord = { 57.7, 53.7, MAP.WESTFALL },
 				races = ALLIANCE_ONLY,

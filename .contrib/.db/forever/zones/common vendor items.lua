@@ -743,10 +743,13 @@ root(ROOTS.Zones, n(COMMON_VENDOR_ITEMS, {
 			}),
 			filter(THROWN, {
 				i(2946),	-- Balanced Throwing Dagger
+				i(3111),	-- Crude Throwing Axe
 				i(3137),	-- Deadly Throwing Axe
 				i(15326),	-- Gleaming Throwing Axe
+				i(3108),	-- Heavy Throwing Dagger
 				i(3107),	-- Keen Throwing Knife
 				i(3135),	-- Sharp Throwing Axe
+				i(2947),	-- Small Throwing Knife
 				i(3131),	-- Weighted Throwing Axe
 				i(15327),	-- Wicked Throwing Dagger
 			}),

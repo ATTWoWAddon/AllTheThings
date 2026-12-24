@@ -1180,7 +1180,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				coord = { 73.6, 49.8, MAP.DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				sym = {{"select","itemID",
-					929,	-- Battle Axe
+					926,	-- Battle Axe
 					2025,	-- Bearded Axe
 					2029,	-- Cleaver
 					922,	-- Dacian Falx
@@ -1244,6 +1244,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(227, {	-- Mabel Solaj <General Goods Vendor>
+				coord = { 73.8, 45.6, MAP.DUSKWOOD },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+				}},
 			}),
 			n(226, {	-- Morg Gnarltree <Armorer>
 				coord = { 73.8, 48.6, MAP.DUSKWOOD },

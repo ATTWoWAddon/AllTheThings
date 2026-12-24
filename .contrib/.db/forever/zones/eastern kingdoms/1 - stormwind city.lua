@@ -2787,18 +2787,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 					925,	-- Flail
 					1197,	-- Giant Mace
 					2030,	-- Gnarled Staff
+					2028,	-- Hammer
 					853,	-- Hatchet
 					15809,	-- Heavy Crossbow
 					2207,	-- Jambiya
 					2209,	-- Kris
 					15807,	-- Light Crossbow
 					928,	-- Long Staff
+					923,	-- Longsword
 					852,	-- Mace
 					924,	-- Maul
 					2208,	-- Poniard
 					854,	-- Quarter Staff
 					2026,	-- Rock Hammer
 					2027,	-- Scimitar
+					1196,	-- Tabar
 				}},
 			}),
 			n(1313, {	-- Maria Lumere <Alchemy Supplies>
@@ -2910,6 +2913,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 				sym = {{ "select", "itemID",
 					2509,	-- Ornate Blunderbuss
 					2510,	-- Solid Blunderbuss
+				}},
+			}),
+			n(1285, {	-- Thurman Mullby <General Goods Vendor>
+				coord = { 64.4, 72.0, MAP.STORMWIND_CITY },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
 				}},
 			}),
 			n(1341, {	-- Wilhelm Strang <Mail Armor Merchant>

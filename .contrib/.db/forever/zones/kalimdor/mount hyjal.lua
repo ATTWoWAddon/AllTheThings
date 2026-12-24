@@ -2959,6 +2959,15 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(274011),	-- Pattern: Demonheart Boots
 				},
 			}),
+			n(258380, {	-- Caitir Flinthew <Innkeeper>
+				coord = { 15.6, 50.4, MAP.MOUNT_HYJAL },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(256629, {	-- Dala Fairmaw <Quartermaster>
 				coord = { 21.0, 78.6, MAP.MOUNT_HYJAL },
 				groups = {
@@ -3000,6 +3009,30 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						cost = { { "i", 263439, 20 } },	-- 20x Deadwood Tribal Beads
 					}),
 				},
+			}),
+			n(43411, {	-- Lenedil Moonwing <General Goods>
+				coord = { 70.8, 50.4, MAP.MOUNT_HYJAL },
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
+			n(244512, {	-- Ortak Lomgok <Innkeeper>
+				coord = { 13.0, 52.8, MAP.MOUNT_HYJAL },
+				races = HORDE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
 			}),
 			n(266901, {	-- Pexmit <Someone's Minion>
 				coord = { 58.8, 41.8, MAP.MOUNT_HYJAL },

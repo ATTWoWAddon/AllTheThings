@@ -268,6 +268,7 @@ maproot(MAP.KALIMDOR, {
 						15326,	-- Gleaming Throwing Axe
 						4497,	-- Heavy Brown Bag
 						2519,	-- Heavy Shot
+						3108,	-- Heavy Throwing Dagger
 						11285,	-- Jagged Arrow
 						3107,	-- Keen Throwing Knife
 						1205,	-- Melon Juice

@@ -2196,6 +2196,24 @@ maproot(MAP.ZEPHRAS_ISLE, {
 			}),
 		}),
 		n(VENDORS, {
+			n(252390, {	-- Antelariaa Cloudgaze <General Goods>
+				coord = { 63.0, 77.8, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(256507, {	-- Belann Windwood <Staff Merchant>
+				coord = { 62.8, 77.4, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					2030,	-- Gnarled Staff
+					928,	-- Long Staff
+					854,	-- Quarter Staff
+					2495,	-- Walking Stick
+				}},
+			}),
 			n(254089, {	-- Coriella Calmbreeze <Innkeeper>
 				coord = { 43.0, 43.2, MAP.ZEPHRAS_ISLE },
 				sym = {
@@ -2399,6 +2417,13 @@ maproot(MAP.ZEPHRAS_ISLE, {
 					2507,	-- Laminated Recurve Bow
 				}},
 			}),
+			n(251537, {	-- Uualia Suncrest <General Goods>
+				coord = { 42.8, 24.4, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(254151, {	-- Vayn Moongaze
 				coord = { 63.8, 36.0, MAP.ZEPHRAS_ISLE },
 				groups = bubbleDownClassicRep(FACTION_NIGHTCLAW_DRUIDS, {
@@ -2474,6 +2499,15 @@ maproot(MAP.ZEPHRAS_ISLE, {
 					3713,	-- Soothing Spices
 					11291,	-- Star Wood
 					272941,	-- Thick Logs
+				}},
+			}),
+			n(254358, {	-- Veena Vericloud <General Goods>
+				coord = { 44.6, 45.4, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
 				}},
 			}),
 		}),

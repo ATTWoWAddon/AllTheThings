@@ -975,6 +975,26 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 					}),
 				},
 			}),
+			n(4084, {	-- Chylina <General Supplies>
+				coord = { 35.4, 6.2, MAP.STONETALON_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(4082, {	-- Grawnal <General Goods>
+				coord = { 45.8, 58.6, MAP.STONETALON_MOUNTAINS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(4188, {	-- Illyanie <Cloth Armor Merchant>
 				coord = { 35.4, 7.0, MAP.STONETALON_MOUNTAINS },
 				races = ALLIANCE_ONLY,
@@ -1034,8 +1054,18 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 			}),
 			n(4086, {	-- Veenix <Venture Co. Merchant>
 				coord = { 58.2, 51.6, MAP.STONETALON_MOUNTAINS },
+				sym = {{ "select", "itemID",
+					926,	-- Battle Axe
+					922,	-- Dacian Falx
+					927,	-- Double Axe
+					925,	-- Flail
+					2209,	-- Kris
+					928,	-- Long Staff
+					923,	-- Longsword
+					924,	-- Maul
+				}},
 				groups = {
-					i(4817),	-- Orb of Power
+					i(4817),	-- Blessed Claymore
 					i(4818, {	-- Executioner's Sword
 						isLimited = true,
 					}),

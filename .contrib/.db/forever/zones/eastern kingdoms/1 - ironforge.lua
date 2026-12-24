@@ -1419,13 +1419,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 				coord = { 61.8, 88.8, MAP.IRONFORGE },
 				races = ALLIANCE_ONLY,
 				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
 					2520,	-- Broadsword
 					1198,	-- Claymore
+					3111,	-- Crude Throwing Axe
 					851,	-- Cutlass
 					922,	-- Dacian Falx
+					3137,	-- Deadly Throwing Axe
 					2024,	-- Espadon
 					2528,	-- Falchion
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
 					2207,	-- Jambiya
+					3107,	-- Keen Throwing Knife
 					2209,	-- Kris
 					923,	-- Longsword
 					2526,	-- Main Gauche
@@ -1433,6 +1439,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 					2534,	-- Rondel
 					2027,	-- Scimitar
 					2521,	-- Flamberge
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
 					2529,	-- Zweihander
 				}},
 			}),
@@ -1457,6 +1467,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 						17186,	-- Small Targe
 					},
 				},
+			}),
+			n(5101, {	-- Bryllia Ironbrand <General Goods Vendor>
+				coord = { 39.0, 73.4, MAP.IRONFORGE },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(5125, {	-- Dolkin Craghelm
 				coord = { 54.8, 88.6, MAP.IRONFORGE },

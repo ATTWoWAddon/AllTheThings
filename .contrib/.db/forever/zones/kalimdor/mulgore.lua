@@ -1868,12 +1868,64 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 					i(6328),	-- Recipe: Longjaw Mud Snapper (RECIPE!)
 				},
 			}),
+			n(3072, {	-- Kawnie Softbreeze <General Goods>
+				coord = { 44.8, 77.0, MAP.MULGORE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(3078, {	-- Kennah Hawkseye <Gunsmith>
 				coord = { 45.4, 58.4, MAP.MULGORE },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
 					2509,	-- Ornate Blunderbuss
 					2510,	-- Solid Blunderbuss
+				}},
+			}),
+			n(3077, {	-- Mahnott Roughwound <Weaponsmith>
+				coords = {
+					{ 45.2, 62.0, MAP.MULGORE },
+					{ 45.6, 58.4, MAP.MULGORE },
+				},
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2488,	-- Gladius
+					2491,	-- Large Axe
+					2494,	-- Stiletto
+					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
+					2495,	-- Walking Stick
+					2493,	-- Wooden Mallet
+				}},
+			}),
+			n(3073, {	-- Marjak Keenblade <Weaponsmith>
+				coord = { 43.8, 77.8, MAP.MULGORE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1194,	-- Bastard Sword
+					2479,	-- Broad Axe
+					2130,	-- Club
+					2139,	-- Dirk
+					2134,	-- Hand Axe
+					2480,	-- Large Club
+					2132,	-- Short Staff
+					2131,	-- Shortsword
+				}},
+			}),
+			n(3076, {	-- Moorat Longstride <General Goods>
+				coords = {
+					{ 45.2, 61.4, MAP.MULGORE },
+					{ 45.8, 57.6, MAP.MULGORE },
+				},
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
 				}},
 			}),
 			n(264078, {	-- Sutara Plainstalker <Quartermaster>

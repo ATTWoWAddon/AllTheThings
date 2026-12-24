@@ -1457,6 +1457,16 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 					}),
 				},
 			}),
+			n(3962, {	-- Haljan Oakheart <General Goods>
+				coord = { 34.8, 50.8, MAP.ASHENVALE },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+				}},
+			}),
 			n(3956, {	-- Harklan Moongrove <Alchemy Supplies>
 				coords = {
 					{ 50.8, 67.0, MAP.ASHENVALE },

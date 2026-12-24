@@ -1359,6 +1359,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 					}),
 				},
 			}),
+			n(2820, {	-- Graud <General Goods>
+				coord = { 74.0, 32.4, MAP.ARATHI_HIGHLANDS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(2810, {	-- Hammon Karwn <Superior Tradesman>
 				coord = { 46.5, 47.4, MAP.ARATHI_HIGHLANDS },
 				races = ALLIANCE_ONLY,
@@ -1440,6 +1452,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(2808, {	-- Vikki Lonsav <General Goods>
+				coord = { 46.4, 47.4, MAP.ARATHI_HIGHLANDS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 		}),
 		n(ZONE_DROPS, {

@@ -1685,6 +1685,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					}),
 				},
 			}),
+			n(11038, {	-- Caretaker Alen <The Argent Dawn>
+				coords = {
+					{ 69.8, 53.6, MAP.EASTERN_PLAGUELANDS },
+					{ 79.4, 63.8, MAP.EASTERN_PLAGUELANDS },
+				},
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(240604, {	-- Carrie Hearthfire <Head Chef>
 				coord = { 95.2, 78.4, MAP.EASTERN_PLAGUELANDS },
 				sym = {{ "select", "itemID",

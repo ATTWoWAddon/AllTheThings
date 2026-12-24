@@ -361,6 +361,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					}),
 				}),
 				n(VENDORS, {
+					n(152, {	-- Brother Danil <General Supplies>
+						coord = { 47.4, 41.4, MAP.ELWYNN_FOREST },
+						races = ALLIANCE_ONLY,
+						sym = {{ "select", "itemID",
+							3111,	-- Crude Throwing Axe
+							2947,	-- Small Throwing Knife
+						}},
+					}),
 					n(190, {	-- Dermot Johns <Cloth & Leather Armor Merchant>
 						coord = { 47.6, 41.4, MAP.ELWYNN_FOREST },
 						races = ALLIANCE_ONLY,
@@ -2002,6 +2010,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					i(1939),	-- Skin of Sweet Rum
 				},
 			}),
+			n(151, {	-- Brog Hamfist <General Supplies>
+				coord = { 43.8, 66.0, MAP.ELWYNN_FOREST },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(54, {	-- Corina Steele <Weaponsmith>
 				coord = { 41.4, 65.8, MAP.ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
@@ -2040,6 +2058,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					4498,	-- Brown Leather Satchel
 					2320,	-- Coarse Thread
 					6217,	-- Copper Rod
+					3111,	-- Crude Throwing Axe
 					3371,	-- Empty Vial
 					6256,	-- Fishing Pole
 					2516,	-- Light Shot
@@ -2054,6 +2073,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					4470,	-- Simple Wood
 					7005,	-- Skinning Knife
 					4496,	-- Small Brown Pouch
+					2947,	-- Small Throwing Knife
 					2880,	-- Weak Flux
 					3131,	-- Weighted Throwing Axe
 				}},

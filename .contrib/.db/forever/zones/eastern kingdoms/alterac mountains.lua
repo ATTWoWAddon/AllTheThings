@@ -1130,6 +1130,33 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 			}),
 		}),
 		n(VENDORS, {
+			n(252019, {	-- Abra Cadabra <Wands>
+				coord = { 12.0, 70.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					5239,	-- Blackbone Wand
+					5210,	-- Burning Wand
+					5236,	-- Combustible Wand
+					5211,	-- Dusk Wand
+					5209,	-- Gloom Wand
+					5347,	-- Pestilent Wand
+					5238,	-- Pitchwood Wand
+					5208,	-- Smoldering Wand
+				}},
+			}),
+			n(28989, {	-- Aemara <Bowyer>
+				coord = { 17.2, 71.4, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					3027,	-- Heavy Recurve Bow
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+					2505,	-- Polished Shortbow
+					3026,	-- Reinforced Bow
+					2504,	-- Worn Shortbow
+				}},
+			}),
 			n(28990, {	-- Anthony Durain <Shields>
 				coords = {
 					{ 20.0, 63.4, MAP.ALTERAC_MOUNTAINS },
@@ -1179,6 +1206,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					},
 				}),
 			}),
+			n(275625, {	-- Bartram Haller <Dagger & Fist Weapon Merchant>
+				coord = { 14.6, 71.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					2207,	-- Jambiya
+					2209,	-- Kris
+					15909,	-- Left-Handed Blades
+					15906,	-- Left-Handed Brass Knuckles
+					15907,	-- Left-Handed Claw
+					2208,	-- Poniard
+					15904,	-- Right-Handed Blades
+					15905,	-- Right-Handed Brass Knuckles
+					15903,	-- Right-Handed Claw
+				}},
+			}),
 			n(30885, {	-- Blazik Fireclaw <Armor Quartermaster>
 				coord = { 16.0, 71.0, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1204,6 +1247,25 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					},
 					{ "pop" },
 				},
+			}),
+			n(252000, {	-- Brammold Deepmine <Antiques>
+				coord = { 15.8, 68.6, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					2361,	-- Battleworn Hammer
+					35,	-- Bent Staff
+					3661,	-- Handcrafted Staff
+					2508,	-- Old Blunderbuss
+					37,	-- Worn Axe
+					12282,	-- Worn Battleaxe
+					2092,	-- Worn Dagger
+					36,	-- Worn Mace
+					2504,	-- Worn Shortbow
+					25,	-- Worn Shortsword
+					876,	-- Worn Wooden Buckler
+					2362,	-- Worn Wooden Shield
+				}},
 			}),
 			n(2480, {	-- Bro'kin <Alchemy Supplies>
 				coord = { 38.0, 38.0, MAP.ALTERAC_MOUNTAINS },
@@ -1264,6 +1326,29 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					7338,	-- Mood Ring
 					7342,	-- Silver Piffeny Band
 					7337,	-- The Rock
+				}},
+			}),
+			n(275622, {	-- Kerta the Bold <Axe & Polearm Merchant>
+				coord = { 14.6, 70.8, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					926,	-- Battle Axe
+					2025,	-- Bearded Axe
+					2029,	-- Cleaver
+					927,	-- Double Axe
+					853,	-- Hatchet
+					15811,	-- Heavy Spear
+					15810,	-- Short Spear
+					1196,	-- Tabar
+				}},
+			}),
+			n(251955, {	-- Lucian Trias <Bread & Cheese Vendor>
+				coord = { 20.2, 67.4, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					2209,	-- Kris
 				}},
 			}),
 			n(32334, {	-- Nixi Fireclaw <Weapons Quartermaster>
@@ -1344,6 +1429,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					7337,	-- The Rock
 				}},
 			}),
+			n(275623, {	-- Valaden Silverblade <Sword Merchant>
+				coord = { 14.6, 71.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					922,	-- Dacian Falx
+					2024,	-- Espadon
+					2207,	-- Jambiya
+					2209,	-- Kris
+					923,	-- Longsword
+					2208,	-- Poniard
+					2027,	-- Scimitar
+				}},
+			}),
 			n(275598, {	-- Valerie Langrom <Leather Armor Merchant>
 				coord = { 12.6, 71.0, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1355,6 +1456,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					},
 					{ "pop" },
 				},
+			}),
+			n(275626, {	-- Walther Whiteford <Mace Merchant>
+				coord = { 14.6, 71.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					925,	-- Flail
+					1197,	-- Giant Mace
+					2028,	-- Hammer
+					852,	-- Mace
+					924,	-- Maul
+					2026,	-- Rock Hammer
+				}},
 			}),
 			n(256372, {	-- Windle Sparkshine
 				coord = { 14.4, 66.4, MAP.ALTERAC_MOUNTAINS },

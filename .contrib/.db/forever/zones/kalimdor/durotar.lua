@@ -1860,6 +1860,14 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					{ "pop" },
 				},
 			}),
+			n(3158, {	-- Duokna <General Goods>
+				coord = { 42.6, 67.4, MAP.DUROTAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(3165, {	-- Ghrawt <Bowyer>
 				coord = { 52.0, 41.1, MAP.DUROTAR },
 				races = HORDE_ONLY,
@@ -1894,6 +1902,26 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					},
 					{ "pop" },
 				},
+			}),
+			n(3164, {	-- Jark <General Goods>
+				coord = { 54.2, 42.2, MAP.DUROTAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(3186, {	-- K'waii <General Goods>
+				coord = { 56.2, 73.4, MAP.DUROTAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 			n(3159, {	-- Kzan Thornslash <Weaponsmith>
 				coord = { 40.4, 68.0, MAP.DUROTAR },

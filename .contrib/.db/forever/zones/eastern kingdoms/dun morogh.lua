@@ -399,6 +399,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 					}),
 				}),
 				n(VENDORS, {
+					n(829, {	-- Adlin Pridedrift <General Supplies>
+						coord = { 30.0, 71.4, MAP.DUN_MOROGH },
+						races = ALLIANCE_ONLY,
+						sym = {{ "select", "itemID",
+							3111,	-- Crude Throwing Axe
+							2947,	-- Small Throwing Knife
+						}},
+					}),
 					n(3162, {	-- Burdrak Harglhelm <Leather Armor Merchant>
 						coord = { 30.2, 45.2, MAP.DUN_MOROGH },
 						races = ALLIANCE_ONLY,
@@ -1997,6 +2005,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 					{ "pop" },
 				},
 			}),
+			n(1698, {	-- Frast Dokner <Apprentice Weaponsmith>
+				coord = { 68.8, 55.8, MAP.DUN_MOROGH },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2488,	-- Gladius
+					2491,	-- Large Axe
+					2494,	-- Stiletto
+					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
+					2495,	-- Walking Stick
+					2493,	-- Wooden Mallet
+				}},
+			}),
 			n(1238, {	-- Gamili Frosthide
 				coord = { 45.2, 51.9, MAP.DUN_MOROGH },
 				races = ALLIANCE_ONLY,
@@ -2054,6 +2076,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 					i(2686),	-- Thunder Ale
 				},
 			}),
+			n(1691, {	-- Kreg Bilmn <General Supplies>
+				coord = { 47.2, 52.4, MAP.DUN_MOROGH },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(7955, {	-- Milli Featherwhistle <Mechanostrider Merchant>
 				coord = { 49.0, 48.0, MAP.DUN_MOROGH },
 				-- Available to Gnomes without faction requirements.
@@ -2074,6 +2106,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 					i(18773),	-- Swift White Mechanostrider (MOUNT!)
 					i(18774),	-- Swift Yellow Mechanostrider (MOUNT!)
 				},
+			}),
+			n(3177, {	-- Turuk Amberstill <Dwarven Weaponsmith>
+				coord = { 63.0, 49.8, MAP.DUN_MOROGH },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2491,	-- Large Axe
+					2490,	-- Tomahawk
+					2493,	-- Wooden Mallet
+				}},
 			}),
 			n(1261, {	-- Veron Amberstill <Ram Breeder>
 				coord = { 63.4, 50.6, MAP.DUN_MOROGH },

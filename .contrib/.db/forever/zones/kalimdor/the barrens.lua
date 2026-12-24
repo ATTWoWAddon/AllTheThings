@@ -3396,6 +3396,16 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 		}),
 		n(VENDORS, {
+			n(3481, {	-- Barg <General Supplies>
+				coord = { 51.6, 30.0, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(3495, {	-- Gagsprocket <Engineering Goods>
 				coord = { 62.7, 36.3, MAP.THE_BARRENS },
 				groups = {
@@ -3507,6 +3517,15 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					{ "pop" },
 				},
 			}),
+			n(3498, {	-- Jazzik <General Supplies>
+				coord = { 61.8, 38.8, MAP.THE_BARRENS },
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(3683, {	-- Kiknikle <Stylish Clothier>
 				coord = { 41.8, 38.6, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
@@ -3546,6 +3565,16 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					{ 61.8, 38.2, MAP.THE_BARRENS },
 				},
 				description = "Travels on the road between Ratchet and The Crossroads.",
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					1197,	-- Giant Mace
+					853,	-- Hatchet
+					2207,	-- Jambiya
+					852,	-- Mace
+					854,	-- Quarter Staff
+					1196,	-- Tabar
+				}},
 				groups = {
 					i(4765, {	-- Enamelled Broadsword
 						isLimited = true,
@@ -3564,6 +3593,16 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			n(3479, {	-- Nargal Deatheye <Weaponsmith>
 				coord = { 51.2, 29.2, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					1197,	-- Giant Mace
+					853,	-- Hatchet
+					2207,	-- Jambiya
+					852,	-- Mace
+					854,	-- Quarter Staff
+					1196,	-- Tabar
+				}},
 				groups = {
 					i(4765, {	-- Enamelled Broadsword
 						isLimited = true,

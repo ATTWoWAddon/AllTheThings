@@ -775,6 +775,17 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			}),
 		}),
 		n(VENDORS, {
+			n(12021, {	-- Daeolyn Summerleaf <General Goods>
+				coord = { 45.0, 34.6, MAP.MOONGLADE },
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(7940, {	-- Darnall <Tailoring Supplies>
 				coord = { 51.6, 33.2, MAP.MOONGLADE },
 				groups = {

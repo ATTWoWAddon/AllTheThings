@@ -969,6 +969,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 			}),
 		}),
 		n(VENDORS, {
+			n(2908, {	-- Grawl <General Goods>
+				coord = { 3.0, 46.0, MAP.BADLANDS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(9179, {	-- Jazzrik <Blacksmithing Supplies>
 				coord = { 42.4, 52.5, MAP.BADLANDS },
 				groups = {

@@ -2476,6 +2476,28 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 					{ "pop" },
 				},
 			}),
+			n(2117, {	-- Harold Raims <Apprentice Weaponsmith>
+				coord = { 32.4, 66.4, MAP.TIRISFAL_GLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1194,	-- Bastard Sword
+					2479,	-- Broad Axe
+					2130,	-- Club
+					2139,	-- Dirk
+					2134,	-- Hand Axe
+					2480,	-- Large Club
+					2132,	-- Short Staff
+					2131,	-- Shortsword
+				}},
+			}),
+			n(2115, {	-- Joshua Kien <General Supplies>
+				coord = { 32.2, 65.4, MAP.TIRISFAL_GLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(3550, {	-- Martine Tramblay <Fishing Supplies>
 				coord = { 65.8, 59.6, MAP.TIRISFAL_GLADES },
 				races = HORDE_ONLY,
@@ -2483,6 +2505,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 					i(6325),	-- Recipe: Brilliant Smallfish (RECIPE!)
 					i(6326),	-- Recipe: Slitherskin Mackerel (RECIPE!)
 				},
+			}),
+			n(2134, {	-- Mrs. Winters <General Supplies>
+				coord = { 61.0, 52.4, MAP.TIRISFAL_GLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 			n(2136, {	-- Oliver Dwor <Apprentice Weaponsmith>
 				coord = { 60.2, 53.3, MAP.TIRISFAL_GLADES },

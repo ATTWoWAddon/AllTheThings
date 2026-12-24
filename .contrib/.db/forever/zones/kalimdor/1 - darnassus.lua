@@ -793,35 +793,48 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 				races = ALLIANCE_ONLY,
 				sym = {{ "select", "itemID",
 				-- all done
+					2946,	-- Balanced Throwing Dagger
+					926,	-- Battle Axe
 					2025,	-- Bearded Axe
 					15905,	-- Brass Knuckles
 					1198,	-- Claymore
 					2029,	-- Cleaver
+					3111,	-- Crude Throwing Axe
 					851,	-- Cutlass
 					922,	-- Dacian Falx
 					15904,	-- Deadly Fist Blades
+					3137,	-- Deadly Throwing Axe
 					927,	-- Double Axe
 					2024,	-- Espadon
 					925,	-- Flail
 					1197,	-- Giant Mace
+					15326,	-- Gleaming Throwing Axe
 					2030,	-- Gnarled Staff
 					2028,	-- Hammer
 					853,	-- Hatchet
+					3108,	-- Heavy Throwing Dagger
 					2207,	-- Jambiya
+					3107,	-- Keen Throwing Knife
 					2209,	-- Kris
 					2507,	-- Laminated Recurve Bow
 				15909,	-- Left-Handed Blades
 				15906,	-- Left-Handed Brass Knuckles
 				15907,	-- Left-Handed Claw
 					928,	-- Long Staff
+					923,	-- Longsword
 					852,	-- Mace
 					924,	-- Maul
+					2208,	-- Poniard
 					854,	-- Quarter Staff
 					3026,	-- Reinforced Bow
 					2026,	-- Rock Hammer
 					2027,	-- Scimitar
+					3135,	-- Sharp Throwing Axe
 					15903,	-- Slicing Claw
+					2947,	-- Small Throwing Knife
 					1196,	-- Tabar
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
 				}},
 			}),
 			n(4240, {	-- Caynrus
@@ -893,6 +906,20 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					2525,	-- War Hammer
 					2533,	-- War Maul
 					2529,	-- Zweihander
+				}},
+			}),
+			n(4170, {	-- Ellandrieth <General Goods Vendor>
+				coord = { 64.4, 53.0, MAP.DARNASSUS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
 				}},
 			}),
 			n(4168, {	-- Elynna <Tailoring Supplies>
@@ -994,6 +1021,7 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					2494,	-- Stiletto
 					1196,	-- Tabar
 					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
 					2495,	-- Walking Stick
 					2493,	-- Wooden Mallet
 				}},
@@ -1087,6 +1115,16 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					2027,	-- Scimitar
 				}},
 			}),
+			n(4241, {	-- Mydrannul <General Goods Vendor>
+				coord = { 70.0, 44.4, MAP.DARNASSUS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(4233, {	-- Mythidan
 				coord = { 60.4, 63.4, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
@@ -1158,6 +1196,18 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 			n(4235, {	-- Turian <Thrown Weapons Merchant>
 				coord = { 62.7, 65.6, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 				groups = {
 					i(12247, {	-- Broad Bladed Knife
 						isLimited = true,

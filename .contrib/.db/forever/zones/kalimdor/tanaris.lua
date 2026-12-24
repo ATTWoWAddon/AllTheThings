@@ -1536,6 +1536,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife

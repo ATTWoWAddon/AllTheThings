@@ -945,10 +945,12 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					277114,	-- Apprentice's Skinning Satchel
 					2946,	-- Balanced Throwing Dagger
 					4498,	-- Brown Leather Satchel
+					3111,	-- Crude Throwing Axe
 					3137,	-- Deadly Throwing Axe
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					4499,	-- Huge Brown Sack
 					1179,	-- Ice Cold Milk
 					11285,	-- Jagged Arrow
@@ -965,6 +967,7 @@ maproot(MAP.KALIMDOR, MAP.THUNDER_BLUFF, {
 					4470,	-- Simple Wood
 					7005,	-- Skinning Knife
 					4496,	-- Small Brown Pouch
+					2947,	-- Small Throwing Knife
 					3033,	-- Solid Shot
 					11291,	-- Star Wood
 					1708,	-- Sweet Nectar

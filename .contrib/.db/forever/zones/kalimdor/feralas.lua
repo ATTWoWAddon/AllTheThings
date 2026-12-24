@@ -1680,6 +1680,20 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					{ "pop" },
 				},
 			}),
+			n(7942, {	-- Faralorn <General Supplies>
+				coord = { 30.6, 43.4, MAP.FERALAS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(7854, {	-- Jangdor Swiftstrider <Leatherworking Supplies>
 				coords = {
 					{ 74.4, 42.8, MAP.FERALAS },

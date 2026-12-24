@@ -1831,6 +1831,22 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 					i(2463),	-- Studded Doublet
 				},
 			}),
+			n(3313, {	-- Trak'gen <General Goods Merchant>
+				coord = { 48.0, 80.2, MAP.ORGRIMMAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(5812, {	-- Tumi <Heavy Armor Merchant>
 				coord = { 82.4, 23.6, ORGRIMMAR },
 				races = HORDE_ONLY,
@@ -1854,6 +1870,14 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 						17192,	-- Reinforced Targe
 					},
 				},
+			}),
+			n(3349, {	-- Ukra'nor <Staff Merchant>
+				coord = { 29.8, 74.0, MAP.ORGRIMMAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2527,	-- Battle Staff
+					2535,	-- War Staff
+				}},
 			}),
 			n(3314, {	-- Urtharo <Weapon Merchant>
 				coord = { 47.4, 68.6, MAP.ORGRIMMAR },
@@ -1926,18 +1950,28 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				coord = { 75.0, 36.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
+					2946,	-- Balanced Throwing Dagger
 					926,	-- Battle Axe
 					2025,	-- Bearded Axe
 					2029,	-- Cleaver
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
 					927,	-- Double Axe
+					15326,	-- Gleaming Throwing Axe
 					2030,	-- Gnarled Staff
 					853,	-- Hatchet
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
 					2507,	-- Laminated Recurve Bow
 					928,	-- Long Staff
 					854,	-- Quarter Staff
 					3026,	-- Reinforced Bow
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
 					1196,	-- Tabar
 					2495,	-- Walking Stick
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
 				}},
 			}),
 		}),

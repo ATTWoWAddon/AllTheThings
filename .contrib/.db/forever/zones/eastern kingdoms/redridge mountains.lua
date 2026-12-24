@@ -1012,6 +1012,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 					}),
 				},
 			}),
+			n(791, {	-- Lindsay Ashlock <General Supplies>
+				coords = {
+					{ 23.4, 47.4, MAP.REDRIDGE_MOUNTAINS },
+					{ 28.4, 47.4, MAP.REDRIDGE_MOUNTAINS },
+				},
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 		}),
 		n(ZONE_DROPS, {
 			i(1446, {	-- Blackrock Boots

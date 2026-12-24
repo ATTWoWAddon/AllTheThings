@@ -2493,8 +2493,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			n(2846, {	-- Blixrez Goodstitch <Leatherworking Supplies>
 				coord = { 28.2, 77.5, MAP.STRANGLETHORN_VALE },
 				sym = {{ "select", "itemID",
-					2846,	-- Pattern: Thick Murloc Armor (RECIPE!)
-					5788,	-- Pattern: Murloc Scale Bracers (RECIPE!)
+					5789,	-- Pattern: Murloc Scale Bracers (RECIPE!)
+					5788,	-- Pattern: Thick Murloc Armor (RECIPE!)
 				}},
 			}),
 			n(734, {	-- Corporal Bluth <Camp Trader>
@@ -2513,6 +2513,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 						15326,	-- Gleaming Throwing Axe
 						4497,	-- Heavy Brown Bag
 						2519,	-- Heavy Shot
+						3108,	-- Heavy Throwing Dagger
 						11285,	-- Jagged Arrow
 						3107,	-- Keen Throwing Knife
 						3030,	-- Razor Arrow
@@ -2627,6 +2628,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			n(2483, {	-- Jaquilina Dramet <Superior Axecrafter>
 				coord = { 35.8, 10.7, MAP.STRANGLETHORN_VALE },
+				sym = {{ "select", "itemID",
+					2523,	-- Bullova
+					2522,	-- Crescent Axe
+					2530,	-- Francisca
+					2531,	-- Great Axe
+				}},
 				groups = {
 					i(12250, {	-- Midnight Axe
 						isLimited = true,
@@ -2647,8 +2654,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				coord = { 27.5, 77.5, MAP.STRANGLETHORN_VALE },
 				sym = {{ "select", "itemID",
 					2520,	-- Broadsword
+					2528,	-- Falchion
 					2521,	-- Flamberge
 					2526,	-- Main Gauche
+					2534,	-- Rondel
 					2529,	-- Zweihander
 				}},
 				groups = {
@@ -2686,6 +2695,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			n(2840, {	-- Kizz Bluntstrike <Macecrafter>
 				coord = { 28.3, 75.2, MAP.STRANGLETHORN_VALE },
+				sym = {{ "select", "itemID",
+					1197,	-- Giant Mace
+					852,	-- Mace
+				}},
 				groups = {
 					i(4778, {	-- Heavy Spiked Mace
 						isLimited = true,
@@ -2813,6 +2826,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife
 					1205,	-- Melon Juice
@@ -2837,7 +2851,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				sym = {{ "select", "itemID",
 					2527,	-- Battle Staff
 					2520,	-- Broadsword
+					2523,	-- Bullova
 					2522,	-- Crescent Axe
+					2521,	-- Flamberge
 					2526,	-- Main Gauche
 					2524,	-- Truncheon
 					2525,	-- War Hammer
