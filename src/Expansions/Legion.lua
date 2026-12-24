@@ -474,7 +474,7 @@ local function legion_relinquished_base(ResolveFunctions)
 		finalize(finalized, searchResults);	-- Push the unprocessed Bosses to the finalized list.
 
 		-- World Quest Rewards
-		select(finalized, searchResults, o, "select", "mapID",
+		select(finalized, searchResults, o, "select", "UiMapID",
 			905,	-- Argus
 			630,	-- Azsuna
 			646,	-- Broken Shore

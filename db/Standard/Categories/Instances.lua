@@ -547,7 +547,7 @@ s(7407,18544,{b=1,f=5,loc=44,lvl=25,u=2}),
 s(7613,19134,{b=1,f=5,loc=45,lvl=25,u=2}),
 s(7612,19133,{b=1,f=4,loc=46,lvl=25,u=2}),
 i(18543,{b=1,f=52,lvl=25,u=2})}})}}),
-inst(741,{coords=330541808325,cr=14387,isLockoutShared=1,isRaid=1,lore="The Molten Core was created during the War of the Three Hammers more than 300 years ago. Near the end of the war, Thaurissan, the leader of the Dark Iron Dwarves, sought to summon a powerful fire elemental to defeat the combined forces of the Bronzebeard and Wildhammer clans. He was more successful than he could have imagined, as he released Ragnaros the Firelord from millennia of captivity under the Redridge Mountains.\n\nRagnaros destroyed the city of Thaurissan and created the volcano of Blackrock Mountain. He dwells there to this day with his elemental servants and the enslaved remnants of the Dark Iron dwarf clan. The burning lake where Ragnaros lies sleeping acts as a rift connecting to the plane of fire, allowing the malicious elementals to pass through.",mapID=232,savedInstanceID=409,g={
+inst(741,{coords=330541808325,cr=14387,isLockoutShared=1,isRaid=1,lore="The Molten Core was created during the War of the Three Hammers more than 300 years ago. Near the end of the war, Thaurissan, the leader of the Dark Iron Dwarves, sought to summon a powerful fire elemental to defeat the combined forces of the Bronzebeard and Wildhammer clans. He was more successful than he could have imagined, as he released Ragnaros the Firelord from millennia of captivity under the Redridge Mountains.\n\nRagnaros destroyed the city of Thaurissan and created the volcano of Blackrock Mountain. He dwells there to this day with his elemental servants and the enslaved remnants of the Dark Iron dwarf clan. The burning lake where Ragnaros lies sleeping acts as a rift connecting to the plane of fire, allowing the malicious elementals to pass through.",savedInstanceID=409,UiMapID=232,g={
 ah(17182,{isRaid=1,type="i",g={
 ach(429,{c={1,2,6,7,11,13},providers={{"i",17182}}}),
 s(7098,17182,{b=1,c={1,2,6,7,11,13},cost={{"i",17193,1},{"i",17204,1}},f=24,lvl=25,spellID=21142})}}),
@@ -860,7 +860,7 @@ i(18815,{b=1,f=53,lvl=25,spellID=23266}),
 i(17082,{b=1,f=53,lvl=25}),
 i(17982,{b=1,f=52,lvl=25,rwp=10400,u=2}),
 i(21110,{awp=10900,b=1,rwp=40003,u=2})}})}}),
-inst(760,{coords=700523007620,isLockoutShared=1,isRaid=1,lore="Onyxia is the daughter of the mighty dragon Deathwing, and sister of the scheming Nefarian, Lord of Blackrock Spire.\n\nIt is said that Onyxia delights in corrupting the mortal races by meddling in their political affairs. To this end it is believed that she takes on various humanoid forms and uses her charm and power to influence delicate matters between the different races. Some believe that Onyxia has even assumed an alias once used by her father - the title of the royal House Prestor. When not meddling in mortal concerns, Onyxia resides in a fiery cave below the Dragonmurk, a dismal swamp located within Dustwallow Marsh. There she is guarded by her kin, the remaining members of the insidious black dragonflight.",mapID=248,savedInstanceID=249,zoneTextAreaID=2159,g={
+inst(760,{coords=700523007620,isLockoutShared=1,isRaid=1,lore="Onyxia is the daughter of the mighty dragon Deathwing, and sister of the scheming Nefarian, Lord of Blackrock Spire.\n\nIt is said that Onyxia delights in corrupting the mortal races by meddling in their political affairs. To this end it is believed that she takes on various humanoid forms and uses her charm and power to influence delicate matters between the different races. Some believe that Onyxia has even assumed an alias once used by her father - the title of the royal House Prestor. When not meddling in mortal concerns, Onyxia resides in a fiery cave below the Dragonmurk, a dismal swamp located within Dustwallow Marsh. There she is guarded by her kin, the remaining members of the insidious black dragonflight.",savedInstanceID=249,UiMapID=248,zoneTextAreaID=2159,g={
 h(-45,{awp=10001,g={
 q(24428,{awp=30300,lvl=30,maps={84},qs=49644,r=2,g={
 i(49486,{b=1,f=52}),
@@ -1027,7 +1027,7 @@ s(7087,17078,{b=1,f=3,lvl=25,u=2}),
 i(18813,{b=1,f=52,lvl=25,u=2}),
 i(17064,{b=1,f=53,lvl=25,u=2}),
 i(21108,{awp=10900,b=1,rwp=40003,u=2})}})}})}}),
-inst(742,{awp=10600,coords=330642007100,isLockoutShared=1,isRaid=1,lore="In the dark recesses of the mountain's peak, Nefarian, the eldest son of Deathwing, conducts some of his most awful experimentation, controlling mighty beings like puppets and combining the eggs of different dragonflights with horrific results. Should he prove successful, even darker pursuits rest on the horizon.\n\nAnd, yet, the Lord of Blackrock is not a mere scientist - he is a great dragon cornered in his lair. Can he truly be defeated by mortal hands?",mapID=287,maps={288,289,290},providers={{"o",179879}},savedInstanceID=469,g={
+inst(742,{awp=10600,coords=330642007100,isLockoutShared=1,isRaid=1,lore="In the dark recesses of the mountain's peak, Nefarian, the eldest son of Deathwing, conducts some of his most awful experimentation, controlling mighty beings like puppets and combining the eggs of different dragonflights with horrific results. Should he prove successful, even darker pursuits rest on the horizon.\n\nAnd, yet, the Lord of Blackrock is not a mere scientist - he is a great dragon cornered in his lair. Can he truly be defeated by mortal hands?",maps={288,289,290},providers={{"o",179879}},savedInstanceID=469,UiMapID=287,g={
 h(-12,{awp=70200,g={
 ach(11742,{
 crit(36404,{achID=11761,id=25})})}}),
@@ -1749,7 +1749,7 @@ s(7824,19857,{b=1,f=3,lvl=25,u=2}),
 s(8057,20264,{b=1,f=7,loc=44,lvl=25,u=2}),
 s(8050,20257,{b=1,f=6,loc=44,lvl=25,u=2}),
 s(7823,19855,{b=1,f=7,loc=46,lvl=25,u=2})}})}}),
-inst(743,{awp=10900,coords=3270589301426,isLockoutShared=1,isRaid=1,lore="Deep within the deserts of Silithus lies an ancient and powerful race of beings known as the Qiraji. One thousand years ago, the Night Elves and Bronze Dragonflight combined their considerable powers to seal the Qiraji behind the scarab wall with the help of the children of some of the aspects. This is remembered as the \"War of the Shifting Sands\".\n\nRecently it was discovered that some of the Qiraji were finding ways past the wall. Anachronos, the bronze dragon, helped the adventurers of Azeroth open the Scarab Wall to prevent more incursions. The mortal races have now banded together to confront the evil Qiraji in their own land. A champion has opened the gate and the Horde and Alliance have driven the armies of the Qiraji back into the ruins in retreat. It now falls to heroes to delve into the lair of the Qiraji and put an end to their masters once and for all",mapID=247,savedInstanceID=509,g={
+inst(743,{awp=10900,coords=3270589301426,isLockoutShared=1,isRaid=1,lore="Deep within the deserts of Silithus lies an ancient and powerful race of beings known as the Qiraji. One thousand years ago, the Night Elves and Bronze Dragonflight combined their considerable powers to seal the Qiraji behind the scarab wall with the help of the children of some of the aspects. This is remembered as the \"War of the Shifting Sands\".\n\nRecently it was discovered that some of the Qiraji were finding ways past the wall. Anachronos, the bronze dragon, helped the adventurers of Azeroth open the Scarab Wall to prevent more incursions. The mortal races have now banded together to confront the evil Qiraji in their own land. A champion has opened the gate and the Horde and Alliance have driven the armies of the Qiraji back into the ruins in retreat. It now falls to heroes to delve into the lair of the Qiraji and put an end to their masters once and for all",savedInstanceID=509,UiMapID=247,g={
 h(-31,{
 faction(609,{icon=132136,maps={81},g={
 crit(2045,{achID=953,awp=20003,id=2})}})}),
@@ -2639,7 +2639,7 @@ s(8940,22730,{b=1,f=4,loc=45,lvl=25}),
 s(8531,21582,{b=1,f=4,loc=45,lvl=25}),
 i(21596,{b=1,f=52,lvl=25}),
 i(21579,{b=1,f=53,lvl=25,spellID=26391})}})}}),
-inst(754,{awp=11100,isLockoutShared=1,isRaid=1,mapID=162,maps={163,164,165,166,167},rwp=30002,savedInstanceID=533,u=2,g={
+inst(754,{awp=11100,isLockoutShared=1,isRaid=1,maps={163,164,165,166,167},rwp=30002,savedInstanceID=533,u=2,UiMapID=162,g={
 d(9,{sourceQuest=9121,u=2,g={
 ah(22631,{c={5,8,9,11},isRaid=1,maps={75},type="i",u=2,g={
 ach(425,{c={5,8,9,11},providers={{"i",22589},{"i",22630},{"i",22631},{"i",22632}},u=2}),
@@ -3557,7 +3557,7 @@ s(2651,6911,{b=1,f=5,loc=45,lvl=10}),
 s(76388,132553,{awp=70003,b=1,f=6,loc=45,lvl=10}),
 s(2650,6910,{b=1,f=4,loc=46,lvl=10}),
 s(89440,151441,{awp=70300,b=1,f=7,loc=47,lvl=10})}})}}),
-inst(228,{coords=350390601812,description="The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",mapID=242,maps={243},savedInstanceID=230,g={
+inst(228,{coords=350390601812,description="The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",maps={243},savedInstanceID=230,UiMapID=242,g={
 h(-31,{
 faction(59,{maps={32},OnTooltip=_.OnTooltipDB.ThoriumBrotherhood})}),
 h(-45,{
@@ -4148,7 +4148,7 @@ s(4460,12553,{awp=70302,b=1,f=5,loc=47,lvl=22}),
 i(11934,{b=1,f=52,lvl=22}),
 i(11815,{b=1,f=53,lvl=22,spellID=15600}),
 i(12033)}})})}}),
-inst(63,{coords={520426007180,550256005100},mapID=291,maps={292},savedInstanceID=36,zoneTextAreaID=1581,g={
+inst(63,{coords={520426007180,550256005100},maps={292},savedInstanceID=36,UiMapID=291,zoneTextAreaID=1581,g={
 h(-45,{
 q(168,{coords=840702004080,qg=656,r=2,rwp=40003,u=2,g={
 qo(1,{providers={{"i",1894}},u=2}),
@@ -4541,7 +4541,7 @@ i(18361,{c={3},lvl=23,rwp=40003,u=2}),
 i(18359,{c={2},lvl=23,rwp=40003,u=2})}}),
 o(179547,{maps={235,236,237,238,239},g={
 i(18365,{description="Required for the Retribution Paladin Hidden Artifact Appearance. This can be found in various places throughout all the wings of Dire Maul.\n\n North: Southwest corner of Guard Fengus's courtyard or next to King Gordok and Cho'Rush the Observer.\n\n East: Eastern wall of the garden, the ledge above the garden, next to Lethtendris, or next to Alzzin the Wildshaper.\n\n West: By the southern generator in Immol'thar's room."})}}),
-h(-355,{coords=690648303024,mapID=239,g={
+h(-355,{coords=690648303024,UiMapID=239,g={
 h(-63,{
 i(18289,{crs={11461,11462,11464,11465,13021},f=51,lvl=17}),
 s(7250,18296,{crs={11451,11452,11454,11455,11456,11457},f=6,loc=43,lvl=17}),
@@ -4599,7 +4599,7 @@ crit(545,{achID=644,id=2}),
 crit(70565,{achID=40998,awp=110005,e=242,id=2}),
 crit(70565,{achID=41000,awp=110005,e=242,id=2})}}),
 d(24,{sym={{"sub","tw_instance",1276}}})}}),
-h(-356,{coords=690624802448,mapID=235,g={
+h(-356,{coords=690624802448,UiMapID=235,g={
 h(-63,{awp=100105,g={
 i(18250,{b=1,crs={11441,11444,11445,11448,11450,14321,14323,14325,14326,14351}})}}),
 h(-45,{awp=100105,g={
@@ -4699,7 +4699,7 @@ s(7363,18481,{b=1,f=24,lvl=19}),
 i(18500,{b=1,f=52,lvl=19}),
 s(7404,18538,{b=1,f=22,lvl=19}),
 s(7398,18531,{b=1,f=24,lvl=19})}})}}),
-h(-357,{coords=690603203017,mapID=236,maps={237,238},g={
+h(-357,{coords=690603203017,maps={237,238},UiMapID=236,g={
 h(-58,{
 n(14371,{
 r(22902,{itemID=18487,requireSkill=197,skillID=2540})})}),
@@ -4768,7 +4768,7 @@ i(18395,{b=1,f=52,lvl=17}),
 crit(70566,{achID=40998,awp=110005,e=242,id=3}),
 crit(70566,{achID=41000,awp=110005,e=242,id=3})}}),
 d(24,{sym={{"sub","tw_instance",230}}})}})}}),
-inst(231,{coords=300301007460,description="Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern Stranglethorn.",mapID=226,maps={227,228,229},savedInstanceID=90,g={
+inst(231,{coords=300301007460,description="Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern Stranglethorn.",maps={227,228,229},savedInstanceID=90,UiMapID=226,g={
 h(-63,{
 s(3325,9510,{crs={6228,6235,7079,7800},f=6,loc=47,lvl=11}),
 s(185348,5108,{cr=6212,f=5,loc=42,lvl=12}),
@@ -5421,7 +5421,7 @@ s(8761,22269,{b=1,f=3,lvl=23,u=2}),
 s(4766,13142,{b=1,f=7,loc=45,lvl=23,u=2}),
 i(13098,{b=1,f=52,lvl=23,u=2}),
 i(22268,{b=1,f=53,lvl=23,spellID=27675,u=2})}})})}}),
-inst(232,{coords=660357005550,mapID=280,maps={67,68,281},savedInstanceID=349,zoneTextAreaID=2100,g={
+inst(232,{coords=660357005550,maps={67,68,281},savedInstanceID=349,UiMapID=280,zoneTextAreaID=2100,g={
 h(-45,{
 q(27697,{awp=40003,lvl=10,qg=12238,g={
 qo(1,{providers={{"n",12236}}})}}),
@@ -5543,7 +5543,7 @@ i(17707,{b=1,f=51,lvl=14}),
 s(7178,17714,{b=1,f=6,loc=43,lvl=14}),
 s(7177,17711,{b=1,f=7,loc=46,lvl=14}),
 i(17713,{b=1,f=52,lvl=14})}})}})}}),
-inst(226,{coords=860525205783,mapID=213,savedInstanceID=389,g={
+inst(226,{coords=860525205783,savedInstanceID=389,UiMapID=213,g={
 h(-45,{
 q(30998,{awp=50004,lvl=7,qg=61823,r=2,g={
 qo(1,{crs={61412,61666,61672,61678,61705},providers={{"i",82605}}})}}),
@@ -5662,7 +5662,7 @@ s(42165,82883,{b=1,f=25,lvl=6,spellID=258981}),
 s(89428,151425,{awp=70300,b=1,f=6,loc=44,lvl=6}),
 s(89427,151424,{awp=70300,b=1,f=5,loc=45,lvl=6}),
 s(42168,82886,{b=1,f=7,loc=47,lvl=6})}})}}),
-inst(233,{coords=640435002520,mapID=300,savedInstanceID=129,zoneTextAreaID=722,g={
+inst(233,{coords=640435002520,savedInstanceID=129,UiMapID=300,zoneTextAreaID=722,g={
 h(-45,{
 q(6626,{coords=100490009400,qg=12866,rwp=40003,u=2,g={
 qo(1,{providers={{"n",7873}},u=2}),
@@ -5764,7 +5764,7 @@ s(4072,10763,{b=1,f=7,loc=40,lvl=17}),
 s(4073,10764,{b=1,f=6,loc=42,lvl=17}),
 s(4071,10762,{b=1,f=4,loc=42,lvl=17}),
 s(4074,10765,{b=1,f=5,loc=44,lvl=17})}})}}),
-inst(234,{coords=1990410009460,mapID=301,savedInstanceID=47,zoneTextAreaID=491,g={
+inst(234,{coords=1990410009460,savedInstanceID=47,UiMapID=301,zoneTextAreaID=491,g={
 h(-45,{
 q(1102,{coords=880362005980,qg=4451,r=1,rwp=40003,u=2,g={
 qo(1,{providers={{"i",5793}},u=2}),
@@ -6347,8 +6347,8 @@ ach(6911,{u=2}),
 ach(6912,{u=2}),
 ach(6913,{u=2,g={
 cs(131229,{u=2})}})}})}}),
-inst(246,{coords=220690707296,mapID=476,maps={477,478,479},savedInstanceID=1007,g={
-ah(18368,{description="With 10.1.5, Blizzard readded the original version of Scholomance!\n\nThank you, Blizzard!\n  -Crieve\n\nHere is how to get started:\n\n1. Obtain 'Krastinov's Bag of Horrors' from the rare spawn Doctor Theolen Krastinov in Scholomance, Heroic difficulty. This step can be skipped if you are accompanied by someone who already has the toy.\n\n2. Defeat Darkmaster Gandling in Headmaster's Retreat and enter the upper level centre room.\n\n3. Find a pile of bones on the ground in the southeastern part of the room, and use the toy 'Krastinov's Bag of Horrors'.\n\n4. Eva Sarkhoff should now have spawned, but you cannot interact with her before you remove the toy visage/buff named 'Surgical Alterations'.\n\n5. Accept Eva Sarkhoof's quest and her Inert Spectral Essence. Loot Eva's Femur from the pile of bones.\n\n6. Walk back upstairs to The Viewing Room. There are two bookcases in the southwestern corner of the room. Eva's Journal can be found on a middle shelf on the backside of the left bookcase.\n\n7. Obtain the reagents 3x Dark Runes and 5x Essence of Undeath and use the Inert Spectral Essence. Equip the crafted trinket 'Spectral Essence'.\n\n8. Obtain candles from doing objectives around Caer Darrow (outside Scholomance):\n8.1 Loot 'The Deed to Andorhal' from inside Andorhal Townhall at 43.35, 69.3, and give it to Magistrate Marduke at 70.5, 74.0.\n8.2 Loot 'Bucket of Fountain Water' from the candlelit fountain at 68.9, 78.8, and give it to Joseph Dirte at 68.0, 74.8.\n8.3 Loot 'Trampled Doll' from the meatwagon in Darrowshire at 35.7, 83.5. (Eastern Plaguelands!), return to Caer Darrow and give it to Sammy at 69.15, 78.7.\n8.4 Loot 'The Road Ahead' from a wall inside old Corin's Crossing tavern  at 55.0, 64.0. (Eastern Plaguelands!), return to Caer Darrow and give it to Artist Renfray at 65.8, 75.4.\n8.5 Loot 'Undelivered Shipment of Smokes' from a wagon behind the fountain at King's Square in Stratholme, return to Caer Darrow and give it to Rory at 63.4, 75.5.\n\n9. Use Eva's Journal to begin the ritual at 69.7, 71.7, inside Caer Darrow keep/open world Scholomance.",mapID=306,maps={307,308,309},sourceQuest=76249,type="a",g={
+inst(246,{coords=220690707296,maps={477,478,479},savedInstanceID=1007,UiMapID=476,g={
+ah(18368,{description="With 10.1.5, Blizzard readded the original version of Scholomance!\n\nThank you, Blizzard!\n  -Crieve\n\nHere is how to get started:\n\n1. Obtain 'Krastinov's Bag of Horrors' from the rare spawn Doctor Theolen Krastinov in Scholomance, Heroic difficulty. This step can be skipped if you are accompanied by someone who already has the toy.\n\n2. Defeat Darkmaster Gandling in Headmaster's Retreat and enter the upper level centre room.\n\n3. Find a pile of bones on the ground in the southeastern part of the room, and use the toy 'Krastinov's Bag of Horrors'.\n\n4. Eva Sarkhoff should now have spawned, but you cannot interact with her before you remove the toy visage/buff named 'Surgical Alterations'.\n\n5. Accept Eva Sarkhoof's quest and her Inert Spectral Essence. Loot Eva's Femur from the pile of bones.\n\n6. Walk back upstairs to The Viewing Room. There are two bookcases in the southwestern corner of the room. Eva's Journal can be found on a middle shelf on the backside of the left bookcase.\n\n7. Obtain the reagents 3x Dark Runes and 5x Essence of Undeath and use the Inert Spectral Essence. Equip the crafted trinket 'Spectral Essence'.\n\n8. Obtain candles from doing objectives around Caer Darrow (outside Scholomance):\n8.1 Loot 'The Deed to Andorhal' from inside Andorhal Townhall at 43.35, 69.3, and give it to Magistrate Marduke at 70.5, 74.0.\n8.2 Loot 'Bucket of Fountain Water' from the candlelit fountain at 68.9, 78.8, and give it to Joseph Dirte at 68.0, 74.8.\n8.3 Loot 'Trampled Doll' from the meatwagon in Darrowshire at 35.7, 83.5. (Eastern Plaguelands!), return to Caer Darrow and give it to Sammy at 69.15, 78.7.\n8.4 Loot 'The Road Ahead' from a wall inside old Corin's Crossing tavern  at 55.0, 64.0. (Eastern Plaguelands!), return to Caer Darrow and give it to Artist Renfray at 65.8, 75.4.\n8.5 Loot 'Undelivered Shipment of Smokes' from a wagon behind the fountain at King's Square in Stratholme, return to Caer Darrow and give it to Rory at 63.4, 75.5.\n\n9. Use Eva's Journal to begin the ritual at 69.7, 71.7, inside Caer Darrow keep/open world Scholomance.",maps={307,308,309},sourceQuest=76249,type="a",UiMapID=306,g={
 h(-12,{awp=40003,g={
 ach(18368,{awp=100105,maps={22,23,317},sourceQuest=76249}),
 ach(18558,{awp=100105}),
@@ -7278,7 +7278,7 @@ s(6833,16702,{crs={10398,10400,10419,10422},f=4,loc=45,lvl=22,rwp=40003,u=2}),
 s(6854,16723,{crs={10408,10409,10418,10424},f=7,loc=45,lvl=22,rwp=40003,u=2}),
 s(6816,16685,{crs={10398,10400,10419,10422,10425},f=4,loc=45,lvl=22,rwp=40003,u=2}),
 s(6845,16714,{crs={10426,10463,10464},f=5,loc=43,lvl=22,rwp=40003,u=2})}),
-h(-365,{coords=230276601164,mapID=317,sym={{"select","instanceID",236},{"pop"},{"contains","headerID",-12,-45,-63}},g={
+h(-365,{coords=230276601164,sym={{"select","instanceID",236},{"pop"},{"contains","headerID",-12,-45,-63}},UiMapID=317,g={
 h(-63,{
 i(12811),
 i(12734,{b=1,providers={{"o",175966}}}),
@@ -7377,7 +7377,7 @@ i(22334,{b=1,f=52,lvl=17,u=6})}}),
 n(16387,{description="Summoned and defeated as part of the Atiesh quest chain to get the Greatstaff of the Guardian.",rwp=30002,u=2,g={
 s(8942,22736,{b=1,collectible=false,f=25,spellID=28347,u=2})}}),
 d(24,{sym={{"sub","tw_instance",236}}})}}),
-h(-366,{coords=230437601752,mapID=318,providers={{"o",175369}},sym={{"select","instanceID",236},{"pop"},{"contains","headerID",-12,-45,-63}},g={
+h(-366,{coords=230437601752,providers={{"o",175369}},sym={{"select","instanceID",236},{"pop"},{"contains","headerID",-12,-45,-63}},UiMapID=318,g={
 h(-63,{
 r(20033,{cr=10398,itemID=16248,requireSkill=333,skillID=2494}),
 r(19092,{cr=10406,itemID=15768,requireSkill=165,rwp=20005,skillID=2532,u=2}),
@@ -7475,7 +7475,7 @@ s(6818,16687,{b=1,f=4,loc=46,lvl=23,u=2}),
 s(6840,16709,{b=1,f=5,loc=46,lvl=23,u=2}),
 s(6850,16719,{b=1,f=5,loc=46,lvl=23,u=2})}}),
 d(24,{sym={{"sub","tw_instance",1292}}})}})}}),
-inst(238,{coords=840505006650,mapID=225,savedInstanceID=34,g={
+inst(238,{coords=840505006650,savedInstanceID=34,UiMapID=225,g={
 h(-45,{
 q(389,{coords=840577004790,qg=1646,r=2,rwp=40001,sourceQuest=373,u=2}),
 q(27737,{awp=40003,lvl=10,qg=46410,r=2,g={
@@ -7556,7 +7556,7 @@ s(89260,151074,{awp=70300,b=1,f=7,loc=41,lvl=10}),
 s(499,1934,{b=1,f=5,loc=46,lvl=10}),
 s(76402,132569,{awp=70003,b=1,f=6,loc=46,lvl=10}),
 s(641,2168,{b=1,f=4,loc=47,lvl=10})}})}}),
-inst(237,{coords=510760004520,mapID=220,savedInstanceID=109,g={
+inst(237,{coords=510760004520,savedInstanceID=109,UiMapID=220,g={
 h(-45,{
 q(9053,{c={11},coords=780716007600,qg=9619,rwp=40003,sourceQuest=9051,u=2,g={
 qo(1,{providers={{"i",22444}},u=2}),
@@ -7735,7 +7735,7 @@ s(4115,10836,{b=1,f=27,lvl=21}),
 s(4114,10835,{b=1,f=8,lvl=21}),
 s(4113,10833,{b=1,f=6,loc=40,lvl=21}),
 i(10829,{b=1,f=51,lvl=21})}})}}),
-inst(239,{coords={150607003740,160366002940},mapID=230,maps={16,231},savedInstanceID=70,g={
+inst(239,{coords={150607003740,160366002940},maps={16,231},savedInstanceID=70,UiMapID=230,g={
 h(-44,{
 prof(333,{
 n(11073,{description="To get the Annora to spawn, you'll have to kill all scorpions first."})})}),
@@ -7930,7 +7930,7 @@ i(7672),
 s(3268,9418,{b=1,f=26,lvl=15,spellID=248198}),
 s(3264,9413,{b=1,f=24,lvl=15}),
 i(11118,{b=1,f=52,lvl=15})}})}}),
-inst(240,{coords=110552006610,mapID=279,savedInstanceID=43,g={
+inst(240,{coords=110552006610,savedInstanceID=43,UiMapID=279,g={
 h(-45,{
 q(26870,{awp=40003,lvl=8,qg=5768,g={
 qo(1,{providers={{"n",3669}}}),
@@ -8058,7 +8058,7 @@ i(10441,{b=1,lvl=7}),
 s(2422,6461,{b=1,f=4,loc=41,lvl=8}),
 s(2542,6627,{b=1,f=7,loc=42,lvl=8}),
 i(6463,{b=1,f=52,lvl=8})}})}}),
-inst(241,{coords=710392002130,mapID=219,savedInstanceID=209,zoneTextAreaID=978,g={
+inst(241,{coords=710392002130,savedInstanceID=209,UiMapID=219,zoneTextAreaID=978,g={
 h(-45,{
 q(27070,{awp=40003,lvl=15,qg=7407,g={
 qo(1,{providers={{"i",9234}}}),
@@ -8564,7 +8564,7 @@ s(12713,28766,{b=1,f=3,lvl=27}),
 s(12712,28765,{b=1,f=3,lvl=27}),
 i(28763,{b=1,f=52,lvl=27}),
 i(28757,{b=1,f=52,lvl=27})}})}}),
-inst(746,{coords=1050693102367,isLockoutShared=1,isRaid=1,lore="When the infamous Dragon Aspect, Deathwing, discovered the Dark Portal and Draenor, he felt sure that few of Draenor's denizens would dare challenge the black dragonflight, so he scattered clutches of his eggs throughout the world.\n\nDeathwing made a serious miscalculation when he chose to leave his eggs under meager guardianship in Blade's Edge Mountains. The guardian dragons were torn from the sky by the gronn living in Blade's Edge, and the leader of the gronn, Gruul, impaled the wyrms he fought on the stone spires of the mountains.\n\nToday Gruul the Dragonkiller is worshipped as a deity by the ogres of Blade's Edge Mountains. His powerful sons ravage both the spires of their home and the plains of Nagrand. Gruul's unparalleled strength and experience in battle would pose a serious threat if he ever chose to attack Horde or Alliance forces in Outland.",mapID=330,savedInstanceID=565,g={
+inst(746,{coords=1050693102367,isLockoutShared=1,isRaid=1,lore="When the infamous Dragon Aspect, Deathwing, discovered the Dark Portal and Draenor, he felt sure that few of Draenor's denizens would dare challenge the black dragonflight, so he scattered clutches of his eggs throughout the world.\n\nDeathwing made a serious miscalculation when he chose to leave his eggs under meager guardianship in Blade's Edge Mountains. The guardian dragons were torn from the sky by the gronn living in Blade's Edge, and the leader of the gronn, Gruul, impaled the wyrms he fought on the stone spires of the mountains.\n\nToday Gruul the Dragonkiller is worshipped as a deity by the ogres of Blade's Edge Mountains. His powerful sons ravage both the spires of their home and the plains of Nagrand. Gruul's unparalleled strength and experience in battle would pose a serious threat if he ever chose to attack Horde or Alliance forces in Outland.",savedInstanceID=565,UiMapID=330,g={
 e(1564,{npcID=18831,g={
 i(29763,{b=2,c={2,4,7},lvl=27,spellID=238156}),
 i(29764,{b=2,c={1,5,11},lvl=27,spellID=238156}),
@@ -8595,7 +8595,7 @@ s(12746,28810,{b=1,f=6,loc=47,lvl=27}),
 i(28830,{b=1,f=53,lvl=27,spellID=34774}),
 i(28823,{b=1,f=53,lvl=27,spellID=37705}),
 i(31750)}})}}),
-inst(747,{coords=1000475105208,isLockoutShared=1,isRaid=1,lore="After the Legion came to Outland, Magtheridon controlled all but small pockets of Outland. Even so, he was taken largely by surprise when Illidan and his allies conquered the Black Temple. Many believed that Magtheridon had been slain in the attack, but, when Illidan discovered that Magtheridon's blood had a transformative, corrupting effect on orcs, the beaten pit lord was dragged to Hellfire Citadel.\n\nBound by chains both physical and magical, Magtheridon survives, at the brink of death. Each day, Illidan's minions drain his tainted blood, pooling it for a purpose as malevolent as Magtheridon himself: the creation of a new army of barbaric fel orcs.",mapID=331,savedInstanceID=544,g={
+inst(747,{coords=1000475105208,isLockoutShared=1,isRaid=1,lore="After the Legion came to Outland, Magtheridon controlled all but small pockets of Outland. Even so, he was taken largely by surprise when Illidan and his allies conquered the Black Temple. Many believed that Magtheridon had been slain in the attack, but, when Illidan discovered that Magtheridon's blood had a transformative, corrupting effect on orcs, the beaten pit lord was dragged to Hellfire Citadel.\n\nBound by chains both physical and magical, Magtheridon survives, at the brink of death. Each day, Illidan's minions drain his tainted blood, pooling it for a purpose as malevolent as Magtheridon himself: the creation of a new army of barbaric fel orcs.",savedInstanceID=544,UiMapID=331,g={
 h(-45,{
 q(11002,{lvl=30,maps={100},qs=32385,r=2,g={
 i(28792,{b=1,f=52}),
@@ -8651,7 +8651,7 @@ i(23441),
 i(23439),
 i(23438),
 i(23437)}})}})}}),
-inst(748,{coords={1020502004100,1020519003290},isLockoutShared=1,isRaid=1,lore="Whoever controls the water controls Outland.\n\nThese are the words of Lord Illidan Stormrage to his most trusted lieutenant, Lady Vashj. Shortly after the Third War, when Illidan requested the aid of the naga, a group of naga led by Lady Vashj answered his call. Ever since, Vashj has displayed a fierce dedication to Illidan.\n\nNow the naga witch carefully monitors Coilfang's operations from her seat of power within Serpentshrine Cavern. Far more at home here among the waters of the reservoir than locked within the cold stone walls of Black Temple, Vashj maintains a close eye on her minions and personally oversees the draining of Zangarmarsh.\n\nWhether her loyalties belong to Illidan alone, however, remains to be seen.",mapID=332,savedInstanceID=548,g={
+inst(748,{coords={1020502004100,1020519003290},isLockoutShared=1,isRaid=1,lore="Whoever controls the water controls Outland.\n\nThese are the words of Lord Illidan Stormrage to his most trusted lieutenant, Lady Vashj. Shortly after the Third War, when Illidan requested the aid of the naga, a group of naga led by Lady Vashj answered his call. Ever since, Vashj has displayed a fierce dedication to Illidan.\n\nNow the naga witch carefully monitors Coilfang's operations from her seat of power within Serpentshrine Cavern. Far more at home here among the waters of the reservoir than locked within the cold stone walls of Black Temple, Vashj maintains a close eye on her minions and personally oversees the draining of Zangarmarsh.\n\nWhether her loyalties belong to Illidan alone, however, remains to be seen.",savedInstanceID=548,UiMapID=332,g={
 h(-45,{awp=20100,g={
 q(10944,{coords=3320480001820,description="After you defeat Fathom-Lord Karathress, Seer Olum will be freed from his cage and offer you the quest.",lvl=30,maps={104},qg=22820,sourceQuest=10708})}}),
 h(-63,{
@@ -8773,7 +8773,7 @@ i(30621,{b=1,f=53,lvl=27,spellID=38326}),
 i(32895,{b=1,lvl=27,rwp=40003,spellID=42801,u=2,g={
 i(32897,{u=2})}}),
 i(29906,{f=55})}})}}),
-inst(749,{coords=1090737306371,isLockoutShared=1,isRaid=1,lore="With Outland serving as the strategic battlefront in the ongoing Burning Crusade, the Naaru used Tempest Keep to reach the shattered land. However, when the Naaru set out from their stronghold, Prince Kael'thas and his blood elves quickly raided the dimensional fortress and assumed control over its satellite structures. Guided by some unknown purpose, Kael'thas manipulates the keep's otherworldly technologies, using them to harness the chaotic energies of the Netherstorm itself.",mapID=334,savedInstanceID=550,g={
+inst(749,{coords=1090737306371,isLockoutShared=1,isRaid=1,lore="With Outland serving as the strategic battlefront in the ongoing Burning Crusade, the Naaru used Tempest Keep to reach the shattered land. However, when the Naaru set out from their stronghold, Prince Kael'thas and his blood elves quickly raided the dimensional fortress and assumed control over its satellite structures. Guided by some unknown purpose, Kael'thas manipulates the keep's otherworldly technologies, using them to harness the chaotic energies of the Netherstorm itself.",savedInstanceID=550,UiMapID=334,g={
 h(-45,{
 q(11007,{lvl=30,qs=32405,g={
 i(30018,{b=1,f=51}),
@@ -8887,7 +8887,7 @@ s(13694,30311,{collectible=false,cr=21272,f=25,lvl=27,u=5}),
 i(32896,{b=1,lvl=27,rwp=40003,spellID=42801,u=2,g={
 i(32897,{u=2})}}),
 i(29905,{f=55})}})}}),
-inst(750,{coords={710647004990,750360001610},isLockoutShared=1,isRaid=1,lore="The Battle of Mount Hyjal was the final bloody conflict that concluded the Third War. The battle was the culmination of years of fighting between the various mortal forces of Azeroth and the demonic and undead armies of the Burning Legion, and saw the demons' invasion end in decisive failure.\n\nSpecifically, the event took place as part of the invasion of Kalimdor phase of the war, where Archimonde struck directly at the World Tree Nordrassil on Mount Hyjal as part of his endgame. The battle began when a mortal coalition of night elves, Alliance, and New Horde elements arrayed themselves before the World Tree to halt Archimonde's advance. Though they were unable to stand against the Legion indefinitely, they aimed to buy time for Malfurion Stormrage to prepare a proper defense.",mapID=329,savedInstanceID=534,g={
+inst(750,{coords={710647004990,750360001610},isLockoutShared=1,isRaid=1,lore="The Battle of Mount Hyjal was the final bloody conflict that concluded the Third War. The battle was the culmination of years of fighting between the various mortal forces of Azeroth and the demonic and undead armies of the Burning Legion, and saw the demons' invasion end in decisive failure.\n\nSpecifically, the event took place as part of the invasion of Kalimdor phase of the war, where Archimonde struck directly at the World Tree Nordrassil on Mount Hyjal as part of his endgame. The battle began when a mortal coalition of night elves, Alliance, and New Horde elements arrayed themselves before the World Tree to halt Archimonde's advance. Though they were unable to stand against the Legion indefinitely, they aimed to buy time for Malfurion Stormrage to prepare a proper defense.",savedInstanceID=534,UiMapID=329,g={
 h(-12,{
 ach(959,{maps={75},minReputation={990,42000}})}),
 h(-31,{
@@ -9421,7 +9421,7 @@ i(32497,{b=1,f=52,lvl=27}),
 i(32496,{b=1,f=53,lvl=27,spellID=37655}),
 i(32483,{b=1,f=53,lvl=27,spellID=40396})}})}),
 d(24,{sym={{"sub","tw_instance",751}}})}}),
-inst(77,{awp=20300,coords=950818006430,isRaid=1,lore="When the high elves were first exiled and landed in Lordaeron, they met violent clashes with the forest trolls, who viewed them as defiling their homeland. At the time of the founding of Quel'Thalas, the Amani Empire was the most powerful empire in the Eastern Kingdoms; they still held much of northern Lordaeron in their territorial grasp.\n\nEventually, the high elves joined with the humans of Arathor and defeated the forest trolls in an immense battle that signaled the end of the forest trolls' empire. The Amani would never recover enough to extend their land beyond their home province of Zul'Aman, but they continued to be an enemy of humans and elves for thousands of years.\n\nZul'jin, planning to take revenge against Quel'Thalas, saw the opportunity when most of the blood elves and Horde were busy fighting on Outland. He had his champions harness the power of the loa with the help of the cunning Hex Lord Malacrass.",mapID=333,rwp=40100,savedInstanceID=568,u=2,g={
+inst(77,{awp=20300,coords=950818006430,isRaid=1,lore="When the high elves were first exiled and landed in Lordaeron, they met violent clashes with the forest trolls, who viewed them as defiling their homeland. At the time of the founding of Quel'Thalas, the Amani Empire was the most powerful empire in the Eastern Kingdoms; they still held much of northern Lordaeron in their territorial grasp.\n\nEventually, the high elves joined with the humans of Arathor and defeated the forest trolls in an immense battle that signaled the end of the forest trolls' empire. The Amani would never recover enough to extend their land beyond their home province of Zul'Aman, but they continued to be an enemy of humans and elves for thousands of years.\n\nZul'jin, planning to take revenge against Quel'Thalas, saw the opportunity when most of the blood elves and Horde were busy fighting on Outland. He had his champions harness the power of the loa with the help of the cunning Hex Lord Malacrass.",rwp=40100,savedInstanceID=568,u=2,UiMapID=333,g={
 d(1,{u=2,g={
 h(-45,{u=2,g={
 q(11165,{coords=950710006890,qg=23761,sourceQuest=11164,u=2}),
@@ -9793,7 +9793,7 @@ s(12365,28268,{b=1,f=5,loc=44,lvl=27,modID=2}),
 s(12163,27937,{b=1,f=23,lvl=27,modID=2}),
 s(12072,27797,{b=1,f=5,loc=41,lvl=27,modID=2}),
 s(12121,27876,{b=1,f=23,lvl=27,modID=2})}})}})})}}),
-inst(248,{coords=1000476505357,lore="Hellfire Ramparts make up the first wing of Hellfire Citadel. The citadel itself sits in the center of the zone, in the middle of a broken-up wall that divided the zone before the conflict began. The Ramparts takes place atop this wall along the sides of the citadel.",mapID=347,savedInstanceID=543,g={
+inst(248,{coords=1000476505357,lore="Hellfire Ramparts make up the first wing of Hellfire Citadel. The citadel itself sits in the center of the zone, in the middle of a broken-up wall that divided the zone before the conflict began. The Ramparts takes place atop this wall along the sides of the citadel.",savedInstanceID=543,UiMapID=347,g={
 h(-45,{
 q(9587,{maps={100},qs=23890,r=2,rwp=40300,u=2}),
 q(9588,{maps={100},qs=23892,r=1,rwp=40300,u=2}),
@@ -10035,7 +10035,7 @@ gach(5082,{awp=40003}),
 ach(884,{providers={{"i",35513}}}),
 mnt(46628,{b=1,itemID=35513,lvl=10})}})}),
 d(24,{sym={{"sub","tw_instance",249}}})}}),
-inst(250,{coords=1080396305767,lore="Its inhabitants are mostly ethereals opposing the Consortium. The ethereals of the Consortium cannot enter due to the anti-ethereal wards set by Nexus-Prince Shaffar; they have attempted to breach the gates with little success, but have still tested whether or not their efforts worked - often resulting in the spontaneous combustion (for lack of a better term) of the ethereal tester sent through the gate. According to the Consortium, the ethereals in the Mana-Tombs are robbing it blind and if you wish to do business with them, you'll have to aid in taking out the competition.",mapID=272,savedInstanceID=557,g={
+inst(250,{coords=1080396305767,lore="Its inhabitants are mostly ethereals opposing the Consortium. The ethereals of the Consortium cannot enter due to the anti-ethereal wards set by Nexus-Prince Shaffar; they have attempted to breach the gates with little success, but have still tested whether or not their efforts worked - often resulting in the spontaneous combustion (for lack of a better term) of the ethereal tester sent through the gate. According to the Consortium, the ethereals in the Mana-Tombs are robbing it blind and if you wish to do business with them, you'll have to aid in taking out the competition.",savedInstanceID=557,UiMapID=272,g={
 h(-45,{
 q(29583,{awp=40300,coords=1080576005360,isBreadcrumb=1,lvl=15,qg=21400,r=2}),
 q(29582,{awp=40300,coords=1080498004530,isBreadcrumb=1,lvl=15,qg=19606,r=1}),
@@ -10162,7 +10162,7 @@ gach(5071,{awp=40003}),
 i(23572),
 i(33835)}})}),
 d(24,{sym={{"sub","tw_instance",250}}})}}),
-inst(251,{coords=750268003680,description="This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",lore="Old Hillsbrad Foothills is one of the timeways accessible in the Caverns of Time. The setting is seven years before WoW's present, to when the future Warchief Thrall was a slave of Aedelas Blackmoore, master of Durnholde Keep. The questing involves helping Thrall escape. The instance area in question spans from Southshore (where familiar personalities of WoW present can be found) to Tarren Mill.",mapID=274,savedInstanceID=560,g={
+inst(251,{coords=750268003680,description="This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",lore="Old Hillsbrad Foothills is one of the timeways accessible in the Caverns of Time. The setting is seven years before WoW's present, to when the future Warchief Thrall was a slave of Aedelas Blackmoore, master of Durnholde Keep. The questing involves helping Thrall escape. The instance area in question spans from Southshore (where familiar personalities of WoW present can be found) to Tarren Mill.",savedInstanceID=560,UiMapID=274,g={
 h(-45,{
 q(10284,{qg=17876,rwp=40300,sourceQuest=10283,u=2}),
 q(29599,{awp=40300,lvl=15,qg=17876,sourceQuest=29598,g={
@@ -10378,7 +10378,7 @@ crit(4029,{achID=1287,awp=30002,id=8})}),
 gach(5074,{awp=40003}),
 i(23572),
 i(33834)}})})}}),
-inst(253,{coords=1080396307355,lore="Auchindoun is a former draenei holy site and Horde fortress in the middle of the Bone Wastes in Outland's Terokkar Forest. It was a hallowed ground until the Shadow Council took over, summoned an extremely powerful demon as old as time itself, and destroyed half of Terokkar Forest in the process. Different factions now vie for power in this magical spot: Ethereals suck the arcane energy from the Mana-Tombs, the Burning Legion harvests souls inside the Auchenai Crypts, arakkoa zealots work dark magic in the Sethekk Halls, and the Shadow Council plots its domination of Outland from within the Shadow Labyrinth.",mapID=260,savedInstanceID=555,g={
+inst(253,{coords=1080396307355,lore="Auchindoun is a former draenei holy site and Horde fortress in the middle of the Bone Wastes in Outland's Terokkar Forest. It was a hallowed ground until the Shadow Council took over, summoned an extremely powerful demon as old as time itself, and destroyed half of Terokkar Forest in the process. Different factions now vie for power in this magical spot: Ethereals suck the arcane energy from the Mana-Tombs, the Burning Legion harvests souls inside the Auchenai Crypts, arakkoa zealots work dark magic in the Sethekk Halls, and the Shadow Council plots its domination of Outland from within the Shadow Labyrinth.",savedInstanceID=555,UiMapID=260,g={
 h(-45,{
 q(29645,{awp=40300,lvl=20,qg=54890,g={
 qo(1,{providers={{"n",18794}}}),
@@ -10585,7 +10585,7 @@ gach(5081,{awp=40003}),
 qo(1,{qg=20977,questID=10886}),
 i(23572),
 i(33861)}})})}}),
-inst(255,{coords=750372008330,lore="The Black Morass (also known as Opening of the Dark Portal) is one of the timeways accessible in the Caverns of Time. In this wing, a group of players must defend the last Guardian Medivh, in a swamp known as The Black Morass. The Guardian Medivh, possessed by Sargeras, attempts to open the Dark Portal to Draenor, while wave upon wave of dragonkin of the Infinite Dragonflight attempt to defeat Medivh in order to alter time and halt the invasion of Azeroth from Draenor.",mapID=273,savedInstanceID=269,g={
+inst(255,{coords=750372008330,lore="The Black Morass (also known as Opening of the Dark Portal) is one of the timeways accessible in the Caverns of Time. In this wing, a group of players must defend the last Guardian Medivh, in a swamp known as The Black Morass. The Guardian Medivh, possessed by Sargeras, attempts to open the Dark Portal to Draenor, while wave upon wave of dragonkin of the Infinite Dragonflight attempt to defeat Medivh in order to alter time and halt the invasion of Azeroth from Draenor.",savedInstanceID=269,UiMapID=273,g={
 h(-45,{
 q(10298,{qg=20201,rwp=40300,sourceQuest=10297,u=2}),
 q(9837,{coords=2730488007180,maps={111},qg=15608,rwp=70100,sourceQuest=9836,u=2,g={
@@ -10651,7 +10651,7 @@ crit(4032,{achID=1287,awp=30002,id=10})}),
 gach(5076,{awp=40003}),
 i(33858),
 i(23572)}})})}}),
-inst(256,{coords=1000460605174,lore="The Blood Furnace is the second wing of the Hellfire Citadel. The instance takes place above Hellfire Ramparts, inside of the tower that overlooks the ramparts itself. The pit lord Magtheridon is entrapped by the fel orcs' sorcery at the base of the tower and they're using his blood to manufacture a new Fel Horde, infused with his demonic energy.",mapID=261,savedInstanceID=542,g={
+inst(256,{coords=1000460605174,lore="The Blood Furnace is the second wing of the Hellfire Citadel. The instance takes place above Hellfire Ramparts, inside of the tower that overlooks the ramparts itself. The pit lord Magtheridon is entrapped by the fel orcs' sorcery at the base of the tower and they're using his blood to manufacture a new Fel Horde, infused with his demonic energy.",savedInstanceID=542,UiMapID=261,g={
 h(-45,{
 q(9607,{coords=1000564006670,qg=17479,r=2,rwp=40300,sourceQuest=9575,u=2}),
 q(9608,{coords=1000549003600,qg=17558,r=1,rwp=40300,sourceQuest=9572,u=2}),
@@ -10751,7 +10751,7 @@ gach(5068,{awp=40003}),
 i(33814),
 i(23572)}})}),
 d(24,{sym={{"sub","tw_instance",256}}})}}),
-inst(257,{coords=1090717405495,lore="Since Kael'thas and his blood elves seized Tempest Keep from the naaru they have had quite the time to investigate and find a usage for the technology in it. The Botanica appears to be the satellite chosen especially for this purpose. Here, blood elf scientists carry out experiments on the flora in Outland, how naaru technology can be used to create and manipulate living beings, and how all this can grant the blood elves new powers. It seems, however, that the results were not quite as expected, and thus some of the experiments have gotten out of control...",mapID=266,savedInstanceID=553,g={
+inst(257,{coords=1090717405495,lore="Since Kael'thas and his blood elves seized Tempest Keep from the naaru they have had quite the time to investigate and find a usage for the technology in it. The Botanica appears to be the satellite chosen especially for this purpose. Here, blood elf scientists carry out experiments on the flora in Outland, how naaru technology can be used to create and manipulate living beings, and how all this can grant the blood elves new powers. It seems, however, that the results were not quite as expected, and thus some of the experiments have gotten out of control...",savedInstanceID=553,UiMapID=266,g={
 h(-45,{
 q(29669,{awp=40300,lvl=20,sourceQuest=29667,g={
 qo(1,{providers={{"n",17977}}})}}),
@@ -10910,7 +10910,7 @@ crit(4035,{achID=1287,awp=30002,id=13})}),
 gach(5079,{awp=40003}),
 i(33860),
 i(23572)}})})}}),
-inst(259,{coords=1000476605198,lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",mapID=246,savedInstanceID=540,g={
+inst(259,{coords=1000476605198,lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",savedInstanceID=540,UiMapID=246,g={
 h(-45,{
 q(29655,{awp=40300,lvl=20,qg=54931,r=1,g={
 qo(1,{cr=16809,providers={{"i",72597}}})}}),
@@ -11056,7 +11056,7 @@ i(23572)}}),
 n(17301,{
 i(31716)})}),
 d(24,{sym={{"sub","tw_instance",259}}})}}),
-inst(260,{coords=1020489503584,lore="The Slave Pens is the place where the Naga force their Broken workers to toil for resources in the darkness in order to achieve their goal of draining the marsh completely and claiming control of its water.",mapID=265,savedInstanceID=547,g={
+inst(260,{coords=1020489503584,lore="The Slave Pens is the place where the Naga force their Broken workers to toil for resources in the darkness in order to achieve their goal of draining the marsh completely and claiming control of its water.",savedInstanceID=547,UiMapID=265,g={
 h(-45,{
 q(29564,{awp=40300,lvl=10,qg=54668,g={
 qo(1,{providers={{"n",17941}}})}}),
@@ -11237,7 +11237,7 @@ gach(5077,{awp=40003}),
 i(31721),
 i(23572),
 i(33827)}})})}}),
-inst(262,{coords=1020542403445,lore="Underbog is the 2nd 5-man instance within the Coilfang Reservoir found on the east side of the naga invested complex. The Underbog is home to the last vestiges of natural life left within Coilfang Reservoir that has not been completely stamped out by the Naga incursion. The only Naga presence in this section defends the structure they built to house their hydra god, Ghaz'an. The rest of the Underbog is a natural habitat, home to the most powerful species of animal life in Zangarmarsh.",mapID=262,savedInstanceID=546,g={
+inst(262,{coords=1020542403445,lore="Underbog is the 2nd 5-man instance within the Coilfang Reservoir found on the east side of the naga invested complex. The Underbog is home to the last vestiges of natural life left within Coilfang Reservoir that has not been completely stamped out by the Naga incursion. The only Naga presence in this section defends the structure they built to house their hydra god, Ghaz'an. The rest of the Underbog is a natural habitat, home to the most powerful species of animal life in Zangarmarsh.",savedInstanceID=546,UiMapID=262,g={
 h(-45,{
 q(29568,{awp=40300,lvl=10,qg=54678,g={
 qo(1,{providers={{"n",17770}}})}}),
@@ -11358,7 +11358,7 @@ ach(1289),
 ach(1288),
 ach(11320,{awp=70100,g={
 i(142210,{b=1})}})}}),
-inst(753,{awp=30002,coords=1230500001190,isLockoutShared=1,isRaid=1,lore="Overlooking the frozen plains of the Great Dragonblight and the inhospitable wastes of Borean Tundra lies a region known to the denizens of Northrend as Wintergrasp. Seated atop a high plateau, Wintergrasp has remained undisturbed for ages, its icy winds howling unheard amongst the ancient titan fortifications that dot the landscape. The fortress with its domed watchtowers guards the entrance to the Vault of Archavon, which contains titan relics of untold power, protected by ancient giants. It is their task to protect the artifacts, and they are bitter about the intrusion by both sides.\n\nHowever, an abundance of elemental materials and its strategically important titan fortifications are making Wintergrasp the focus of a vicious tug-of-war between the Horde and the Alliance. And then there are the persistent rumors of an ancient titan vault beneath Wintergrasp's keep. One can only marvel at the thought of what treasures may be waiting there...",mapID=156,savedInstanceID=624,g={
+inst(753,{awp=30002,coords=1230500001190,isLockoutShared=1,isRaid=1,lore="Overlooking the frozen plains of the Great Dragonblight and the inhospitable wastes of Borean Tundra lies a region known to the denizens of Northrend as Wintergrasp. Seated atop a high plateau, Wintergrasp has remained undisturbed for ages, its icy winds howling unheard amongst the ancient titan fortifications that dot the landscape. The fortress with its domed watchtowers guards the entrance to the Vault of Archavon, which contains titan relics of untold power, protected by ancient giants. It is their task to protect the artifacts, and they are bitter about the intrusion by both sides.\n\nHowever, an abundance of elemental materials and its strategically important titan fortifications are making Wintergrasp the focus of a vicious tug-of-war between the Horde and the Alliance. And then there are the persistent rumors of an ancient titan vault beneath Wintergrasp's keep. One can only marvel at the thought of what treasures may be waiting there...",savedInstanceID=624,UiMapID=156,g={
 h(-19,{crs={31125,33993,35013,38433},description="These can drop from any of the bosses on any difficulty.",g={
 ach(2081,{providers={{"i",43959},{"i",44083}}}),
 mnt(61465,{b=1,itemID=43959,lvl=10,r=2}),
@@ -12371,7 +12371,7 @@ s(19549,40583,{b=1,c={2},f=7,loc=46,lvl=30,modID=1}),
 s(19544,40577,{b=1,c={2},f=7,loc=46,lvl=30,modID=1}),
 s(19534,40567,{b=1,c={6},f=7,loc=46,lvl=30,modID=1}),
 s(19523,40556,{b=1,c={6},f=7,loc=46,lvl=30,modID=1})}})})}}),
-inst(754,{awp=30002,coords={230357002290,1150874005110},description="Make sure you go through 'Wards of the Dread Citadel' prior to farming this raid, then you will be able to obtain Scourgestones and special reagents during your grind. See the respective header for more information.",isLockoutShared=1,isRaid=1,lore="Naxxramas looms above the Dragonblight. A necropolis of black stone and frozen plague, torn from the earth and bound to the will of the Scourge. Within its halls, Kel'Thuzad commands the undead host, weaving plague and death from the citadel's frozen heart. It is a fortress of despair, its shadow falling upon Wintergarde Keep and its corridors echoing with the whispers of the damned, and with the cold promise of what awaits those who dare breach its gates.",mapID=162,maps={163,164,165,166,167},savedInstanceID=533,g={
+inst(754,{awp=30002,coords={230357002290,1150874005110},description="Make sure you go through 'Wards of the Dread Citadel' prior to farming this raid, then you will be able to obtain Scourgestones and special reagents during your grind. See the respective header for more information.",isLockoutShared=1,isRaid=1,lore="Naxxramas looms above the Dragonblight. A necropolis of black stone and frozen plague, torn from the earth and bound to the will of the Scourge. Within its halls, Kel'Thuzad commands the undead host, weaving plague and death from the citadel's frozen heart. It is a fortress of despair, its shadow falling upon Wintergarde Keep and its corridors echoing with the whispers of the damned, and with the cold promise of what awaits those who dare breach its gates.",maps={163,164,165,166,167},savedInstanceID=533,UiMapID=162,g={
 d(3,{
 h(-12,{
 ach(578,{
@@ -13286,7 +13286,7 @@ i(207702)})}}),
 h(-12,{awp=70200,g={
 ach(11750,{
 crit(36411,{achID=11761,id=32})})}})}}),
-inst(755,{awp=30002,coords=1150600005670,isLockoutShared=1,isRaid=1,lore="Deep beneath Wyrmrest Temple lies the Obsidian Sanctum. A black dragonflight domain of living stone and shadow, meant as a refuge for the brood's eggs. But something else now stirs in the dark: a clutch of twilight dragon eggs, pulsing with a power never meant to be born. Sartharion the Onyx Guardian stands watch over them, and the Wyrmrest Accord seeks to see the twilight ended before it can hatch.",mapID=155,savedInstanceID=615,g={
+inst(755,{awp=30002,coords=1150600005670,isLockoutShared=1,isRaid=1,lore="Deep beneath Wyrmrest Temple lies the Obsidian Sanctum. A black dragonflight domain of living stone and shadow, meant as a refuge for the brood's eggs. But something else now stirs in the dark: a clutch of twilight dragon eggs, pulsing with a power never meant to be born. Sartharion the Onyx Guardian stands watch over them, and the Wyrmrest Accord seeks to see the twilight ended before it can hatch.",savedInstanceID=615,UiMapID=155,g={
 d(3,{
 h(-12,{
 ach(624,{
@@ -13378,7 +13378,7 @@ i(40432,{b=1,f=53,lvl=30,modID=1,spellID=60485}),
 i(43345,{b=1,f=113}),
 i(43346,{b=1,description="Contains gold.",modID=1}),
 crit(5889,{achID=1658,id=2})}})})}}),
-inst(756,{awp=30002,coords=1140275002660,isLockoutShared=1,isRaid=1,lore="Deep within the Nexus of Coldarra, at a confluence of ley lines where the world's magic flows, lies the Eye of Eternity: The seat of power for Malygos the Spell-Weaver and the blue dragonflight. Driven mad by grief, the Aspect of Magic has awakened to a world he believes has abused magic recklessly, and so he has begun siphoning all latent arcane energy into the Focusing Iris within his sanctum, intent on hoarding it from the 'unworthy'. His war against the Kirin Tor has already begun, and only by breaching his domain can the Nexus War be ended before all magic is bound to his will.",mapID=141,savedInstanceID=616,g={
+inst(756,{awp=30002,coords=1140275002660,isLockoutShared=1,isRaid=1,lore="Deep within the Nexus of Coldarra, at a confluence of ley lines where the world's magic flows, lies the Eye of Eternity: The seat of power for Malygos the Spell-Weaver and the blue dragonflight. Driven mad by grief, the Aspect of Magic has awakened to a world he believes has abused magic recklessly, and so he has begun siphoning all latent arcane energy into the Focusing Iris within his sanctum, intent on hoarding it from the 'unworthy'. His war against the Kirin Tor has already begun, and only by breaching his domain can the Nexus War be ended before all magic is bound to his will.",savedInstanceID=616,UiMapID=141,g={
 d(3,{
 h(-45,{
 q(13384,{coords=1150597005460,lvl=30,qg=27990,sourceQuest=13372,g={
@@ -13455,7 +13455,7 @@ i(40532,{b=1,f=53,lvl=30,modID=1,spellID=60526}),
 i(40531,{b=1,f=53,lvl=30,modID=1,spellID=60319}),
 i(44651),
 crit(5890,{achID=1658,id=4})}})})}}),
-inst(759,{awp=30100,coords=1200415001790,isLockoutShared=1,isRaid=1,lore="Beneath the storm-wracked mountains of the Storm Peaks lies a titan fortress whose gates were never meant to open. Ulduar is a prison built by Titans to contain Yogg-Saron, the Old God of Death, whose whispers bleed through the stone and into the dreams of Northrend. For millennia the facility held, but the prison weakens, and its keepers have fallen silent. Now champions descend into the ancient halls to confront the horror the titans could not destroy, before its influence spreads beyond the reach of any cell.",mapID=147,maps={148,149,150,151,152},savedInstanceID=603,g={
+inst(759,{awp=30100,coords=1200415001790,isLockoutShared=1,isRaid=1,lore="Beneath the storm-wracked mountains of the Storm Peaks lies a titan fortress whose gates were never meant to open. Ulduar is a prison built by Titans to contain Yogg-Saron, the Old God of Death, whose whispers bleed through the stone and into the dreams of Northrend. For millennia the facility held, but the prison weakens, and its keepers have fallen silent. Now champions descend into the ancient halls to confront the horror the titans could not destroy, before its influence spreads beyond the reach of any cell.",maps={148,149,150,151,152},savedInstanceID=603,UiMapID=147,g={
 ah(46017,{c={2,5,7,10,11,13},description="Collect 30 x |cFFFF8000Fragment of Val'anyr|r from the bosses of Ulduar. Hard modes have higher drop chances.",isRaid=1,type="i",g={
 ach(3142,{c={2,5,7,10,11,13},providers={{"i",46017}},sourceQuest=13629}),
 q(13622,{c={2,5,7,10,11,13},cost={{"i",45038,30}},lvl=30,qs=45039}),
@@ -14310,7 +14310,7 @@ i(45530,{b=1,f=52,lvl=30,modID=3}),
 i(45522,{b=1,f=53,lvl=30,modID=3,spellID=64792}),
 crit(39295,{achID=12310,awp=70305})}})}),
 d(24,{sym={{"sub","tw_instance",759}}})}}),
-inst(757,{awp=30200,coords=1180750002180,isLockoutShared=1,isRaid=1,lore="In the shadow of Icecrown Citadel, the Argent Crusade has raised the Crusaders' Coliseum. A ring of consecrated stone where the Horde and Alliance are tested to forge champions for the march on the Lich King's gates.",mapID=172,maps={173},savedInstanceID=649,g={
+inst(757,{awp=30200,coords=1180750002180,isLockoutShared=1,isRaid=1,lore="In the shadow of Icecrown Citadel, the Argent Crusade has raised the Crusaders' Coliseum. A ring of consecrated stone where the Horde and Alliance are tested to forge champions for the march on the Lich King's gates.",maps={173},savedInstanceID=649,UiMapID=172,g={
 h(-12,{
 ach(3917),
 ach(3918),
@@ -15749,7 +15749,7 @@ s(22814,47513,{b=1,f=25,lvl=30,r=1,u=2}),
 s(22827,47526,{b=1,f=23,lvl=30,r=2,u=2}),
 s(22809,47506,{b=1,f=25,lvl=30,r=2,u=2}),
 s(22826,47525,{b=1,f=28,lvl=30,r=1,u=2})}})}})})}}),
-inst(758,{awp=30300,coords=1180537008700,isLockoutShared=1,isRaid=1,lore="Perched upon the frozen glacier of Icecrown, the Icecrown Citadel rises as the Scourge's greatest fortress. A spire of saronite and ice built around the Frozen Throne itself. Deep within its fissure sits the Lich King, master of the undead, who commands his countless minions from the throne that once held the spirit of Ner'zhul. It is the last bastion of his power, and the final hurdle for those who would see the Scourge ended.",mapID=186,maps={187,188,189,190,191,192,193,699,1359},savedInstanceID=631,g={
+inst(758,{awp=30300,coords=1180537008700,isLockoutShared=1,isRaid=1,lore="Perched upon the frozen glacier of Icecrown, the Icecrown Citadel rises as the Scourge's greatest fortress. A spire of saronite and ice built around the Frozen Throne itself. Deep within its fissure sits the Lich King, master of the undead, who commands his countless minions from the throne that once held the spirit of Ner'zhul. It is the last bastion of his power, and the final hurdle for those who would see the Scourge ended.",maps={187,188,189,190,191,192,193,699,1359},savedInstanceID=631,UiMapID=186,g={
 ah(49623,{c={1,2,6},description="These quests can only be completed on 25-Man Normal or Heroic difficulty.",isRaid=1,type="i",g={
 q(24545,{c={1,2,6},lvl=30,maps={115},minReputation={1156,3000},qg=37120,g={
 qo(1,{coords=1150759002080,providers={{"i",49869},{"o",201937}}}),
@@ -17355,7 +17355,7 @@ s(24840,50738,{b=1,f=23,lvl=30,modID=1}),
 s(24836,50734,{b=1,f=23,lvl=30,modID=1}),
 s(24835,50733,{b=1,f=33,lvl=30,modID=1}),
 i(51315,{b=1})}})})})}}),
-inst(761,{awp=30305,coords=1150612005270,isLockoutShared=1,isRaid=1,lore="Beneath Wyrmrest Temple, the Ruby Sanctum has long stood as the red dragonflight's most sacred chamber. Home to its largest clutch of eggs and the future of the brood. But its guardians lie slain and its wards shattered: the black dragonflight has breached the sanctum, led by Halion, the Twilight Destroyer, a herald of Deathwing come to shatter the Wyrmrest Accord and crush any who stand in his master's path. The red flight's future now rests on those who descend into its halls.",mapID=200,savedInstanceID=724,g={
+inst(761,{awp=30305,coords=1150612005270,isLockoutShared=1,isRaid=1,lore="Beneath Wyrmrest Temple, the Ruby Sanctum has long stood as the red dragonflight's most sacred chamber. Home to its largest clutch of eggs and the future of the brood. But its guardians lie slain and its wards shattered: the black dragonflight has breached the sanctum, led by Halion, the Twilight Destroyer, a herald of Deathwing come to shatter the Wyrmrest Accord and crush any who stand in his master's path. The red flight's future now rests on those who descend into its halls.",savedInstanceID=724,UiMapID=200,g={
 h(-45,{
 q(26013,{coords=1150597005460,lvl=30,qg=27990,sourceQuest=26012}),
 q(26034,{lvl=30,qg=40429,sourceQuest=26013,g={
@@ -17434,7 +17434,7 @@ i(54588,{b=1,f=53,lvl=30,modID=1,spellID=75474}),
 i(54589,{b=1,f=53,lvl=30,modID=1,spellID=75495}),
 i(54591,{b=1,f=53,lvl=30,modID=1,spellID=75481}),
 i(54590,{b=1,f=53,lvl=30,modID=1,spellID=75457})}})})}}),
-inst(271,{awp=30002,coords=1150283005160,mapID=132,savedInstanceID=619,g={
+inst(271,{awp=30002,coords=1150283005160,savedInstanceID=619,UiMapID=132,g={
 h(-12,{
 ach(481,{
 crit(4044,{achID=1288,id=6})}),
@@ -17535,7 +17535,7 @@ r(53951,{b=1,itemID=41790,requireSkill=755,skillID=2522}),
 crit(5442,{achID=481,id=5}),
 crit(5611,{achID=492,id=5}),
 crit(5611,{achID=1658,id=8})}})})}}),
-inst(272,{awp=30002,coords=1150260005060,mapID=157,maps={158,159},savedInstanceID=601,g={
+inst(272,{awp=30002,coords=1150260005060,maps={158,159},savedInstanceID=601,UiMapID=157,g={
 h(-12,{
 ach(480,{
 crit(4043,{achID=1288,id=5})}),
@@ -17632,7 +17632,7 @@ r(53980,{awp=30003,b=1,itemID=41796,requireSkill=755,rwp=40003,skillID=2522,u=2}
 crit(5610,{achID=491,id=4}),
 crit(5610,{achID=1658,id=5})}})}),
 d(24,{sym={{"sub","tw_instance",272}}})}}),
-inst(273,{awp=30002,coords=1210286008690,mapID=160,maps={161},savedInstanceID=600,g={
+inst(273,{awp=30002,coords=1210286008690,maps={161},savedInstanceID=600,UiMapID=160,g={
 h(-12,{
 ach(482,{
 crit(4045,{achID=1288,id=7})}),
@@ -17732,7 +17732,7 @@ gach(5099,{awp=40003}),
 r(53965,{awp=30003,b=1,itemID=41795,requireSkill=755,rwp=40003,skillID=2522,u=2}),
 crit(9261,{achID=493,id=5}),
 crit(9261,{achID=1658,id=14})}})})}}),
-inst(274,{awp=30002,coords=1210763002110,mapID=153,maps={154},savedInstanceID=604,g={
+inst(274,{awp=30002,coords=1210763002110,maps={154},savedInstanceID=604,UiMapID=153,g={
 h(-12,{
 ach(484,{
 crit(4047,{achID=1288,id=9})}),
@@ -17874,7 +17874,7 @@ crit(7512,{achID=2136,id=18})}),
 crit(5614,{achID=495,id=5}),
 crit(5614,{achID=1658,id=16})}})}),
 d(24,{sym={{"sub","tw_instance",274}}})}}),
-inst(275,{awp=30002,coords=1200380001470,lore="Upon departing Azeroth, the titans entrusted loyal protectors with safeguarding Ulduar, an enigmatic city nestled in the mountains of the Storm Peaks. Designated supreme among his brethren was the guardian known as Loken, but with the power of the titan complex in his hands, he turned to darkness and plunged the region into chaos.",mapID=138,maps={139},savedInstanceID=602,g={
+inst(275,{awp=30002,coords=1200380001470,lore="Upon departing Azeroth, the titans entrusted loyal protectors with safeguarding Ulduar, an enigmatic city nestled in the mountains of the Storm Peaks. Designated supreme among his brethren was the guardian known as Loken, but with the power of the titan complex in his hands, he turned to darkness and plunged the region into chaos.",maps={139},savedInstanceID=602,UiMapID=138,g={
 h(-12,{
 ach(486,{
 crit(4049,{achID=1288,id=11})}),
@@ -17998,7 +17998,7 @@ crit(7516,{achID=2136,id=24})}),
 crit(5616,{achID=497,id=5}),
 crit(5616,{achID=1658,id=9})}})}),
 d(24,{sym={{"sub","tw_instance",275}}})}}),
-inst(276,{awp=30300,coords=1180523008930,mapID=185,savedInstanceID=668,g={
+inst(276,{awp=30300,coords=1180523008930,savedInstanceID=668,UiMapID=185,g={
 h(-12,{
 ach(4518),
 ach(4521)}),
@@ -18084,7 +18084,7 @@ e(603,{npcID=36954,g={
 gach(5114,{awp=40003}),
 ach(4526),
 crit(13181,{achID=4521,id=4})}})})}}),
-inst(277,{awp=30002,coords=1200448001450,mapID=140,savedInstanceID=599,g={
+inst(277,{awp=30002,coords=1200448001450,savedInstanceID=599,UiMapID=140,g={
 h(-12,{
 ach(485,{
 crit(4048,{achID=1288,id=10})}),
@@ -18173,7 +18173,7 @@ gach(5102,{awp=40003}),
 r(53991,{awp=30003,b=1,itemID=41792,requireSkill=755,rwp=40003,skillID=2522,u=2}),
 crit(5615,{achID=496,id=3}),
 crit(5615,{achID=1658,id=6})}})})}}),
-inst(278,{awp=30300,coords=1180523008930,mapID=184,savedInstanceID=658,g={
+inst(278,{awp=30300,coords=1180523008930,savedInstanceID=658,UiMapID=184,g={
 h(-12,{
 ach(4517),
 ach(4520)}),
@@ -18269,7 +18269,7 @@ e(610,{npcID=36658,g={
 gach(5113,{awp=40003}),
 i(252421,{awp=120001,b=1,f=53,lvl=78,modID=2,spellID=1254641}),
 crit(13175,{achID=4520,id=4})}})})}}),
-inst(279,{awp=30002,coords=750569008240,mapID=130,maps={131},savedInstanceID=595,g={
+inst(279,{awp=30002,coords=750569008240,maps={131},savedInstanceID=595,UiMapID=130,g={
 h(-12,{
 ach(479,{
 crit(4042,{achID=1288,id=4})}),
@@ -18371,7 +18371,7 @@ i(43697,{rwp=40001,u=2}),
 gach(5106,{awp=40003}),
 crit(6434,{achID=500,id=5}),
 crit(6434,{achID=1658,id=13})}})})}}),
-inst(280,{awp=30300,coords=1180523008930,mapID=183,savedInstanceID=632,g={
+inst(280,{awp=30300,coords=1180523008930,savedInstanceID=632,UiMapID=183,g={
 h(-12,{
 ach(4516),
 ach(4519)}),
@@ -18449,7 +18449,7 @@ gach(5112,{awp=40003}),
 ach(4523),
 crit(13168,{achID=4519,id=3})}})}),
 d(24,{sym={{"sub","tw_instance",280}}})}}),
-inst(281,{awp=30002,coords=1140281002810,mapID=129,savedInstanceID=576,g={
+inst(281,{awp=30002,coords=1140281002810,savedInstanceID=576,UiMapID=129,g={
 h(-12,{
 ach(478,{
 crit(4041,{achID=1288,id=3})}),
@@ -18559,7 +18559,7 @@ r(53988,{awp=30003,b=1,itemID=41794,requireSkill=755,rwp=40003,skillID=2522,u=2}
 crit(5609,{achID=490,id=5}),
 crit(5609,{achID=1658,id=7})}})}),
 d(24,{sym={{"sub","tw_instance",281}}})}}),
-inst(282,{awp=30002,coords=1140281002810,mapID=142,maps={143,144,145,146},savedInstanceID=578,g={
+inst(282,{awp=30002,coords=1140281002810,maps={143,144,145,146},savedInstanceID=578,UiMapID=142,g={
 h(-12,{
 ach(487,{
 crit(4050,{achID=1288,id=12})}),
@@ -18674,7 +18674,7 @@ i(52676,{b=1,description="This bag is only available if you queue for the instan
 mnt(59568,{b=1,itemID=43953,lvl=10})}}),
 crit(5617,{achID=498,id=5}),
 crit(5617,{achID=1658,id=10})}})})}}),
-inst(283,{awp=30002,coords=1250666006790,description="The bosses are random on all difficulties.",mapID=168,savedInstanceID=608,g={
+inst(283,{awp=30002,coords=1250666006790,description="The bosses are random on all difficulties.",savedInstanceID=608,UiMapID=168,g={
 h(-12,{
 ach(1865,{
 crit(7510,{achID=2136,id=15})})}),
@@ -18788,7 +18788,7 @@ ach(1816,{
 crit(7509,{achID=2136,id=14})}),
 r(53948,{awp=30003,b=1,itemID=41791,requireSkill=755,rwp=40003,skillID=2522,u=2}),
 crit(5613,{achID=1658,id=15})}})})}}),
-inst(284,{awp=30200,coords=1180740002090,mapID=171,savedInstanceID=650,g={
+inst(284,{awp=30200,coords=1180740002090,savedInstanceID=650,UiMapID=171,g={
 h(-12,{
 ach(4296,{r=2}),
 ach(4298,{r=2}),
@@ -18965,7 +18965,7 @@ gach(5111,{awp=40003}),
 ach(3804),
 crit(12553,{achID=4297,id=9,r=1}),
 crit(12553,{achID=4298,id=9,r=2})}})})}}),
-inst(285,{awp=30002,coords=1170582004890,mapID=133,maps={134,135},savedInstanceID=574,g={
+inst(285,{awp=30002,coords=1170582004890,maps={134,135},savedInstanceID=574,UiMapID=133,g={
 h(-12,{
 ach(477,{
 crit(4040,{achID=1288,id=2})}),
@@ -19082,7 +19082,7 @@ r(54019,{b=1,itemID=41793,requireSkill=755,skillID=2522}),
 crit(5608,{achID=489,id=5}),
 crit(5608,{achID=1658,id=11})}})}),
 d(24,{sym={{"sub","tw_instance",285}}})}}),
-inst(286,{awp=30002,coords=1170570004700,mapID=136,maps={137},savedInstanceID=575,g={
+inst(286,{awp=30002,coords=1170570004700,maps={137},savedInstanceID=575,UiMapID=136,g={
 h(-12,{
 ach(488,{
 crit(4051,{achID=1288,id=13})}),
@@ -19240,7 +19240,7 @@ mnt(98718,{itemID=67151,lvl=10})}}),
 n(50061,{coords={2070406005240,2070454003900,2070454006380,2070566004260,2070572005900},isRaid=1,g={
 s(35587,69876,{awp=40100,f=6,loc=44,lvl=32}),
 s(34271,67239,{f=6,loc=44,lvl=32,rwp=40100,u=2})}})}}),
-inst(75,{coords=2440461004790,isLockoutShared=1,isRaid=1,mapID=282,savedInstanceID=757,g={
+inst(75,{coords=2440461004790,isLockoutShared=1,isRaid=1,savedInstanceID=757,UiMapID=282,g={
 h(-12,{
 gach(5425)}),
 e(139,{npcID=47120,g={
@@ -19937,7 +19937,7 @@ s(32615,65019,{b=1,f=4,loc=42,lvl=32}),
 s(32618,65022,{b=1,f=7,loc=45,lvl=32}),
 s(32648,65057,{b=1,f=5,loc=45,lvl=32}),
 i(65026,{b=1,f=53,lvl=32,spellID=92350})}})}})}}),
-inst(72,{coords=2410342007770,isLockoutShared=1,isRaid=1,mapID=294,maps={295,296},savedInstanceID=671,g={
+inst(72,{coords=2410342007770,isLockoutShared=1,isRaid=1,maps={295,296},savedInstanceID=671,UiMapID=294,g={
 h(-12,{
 ach(4850,{
 crit(16061,{achID=5506,id=13})}),
@@ -20124,7 +20124,7 @@ s(29989,60236,{b=1,f=5,loc=47,lvl=32}),
 s(29983,60229,{b=1,f=7,loc=47,lvl=32}),
 i(60226,{b=1,f=52,lvl=32}),
 i(60233,{b=1,f=53,lvl=32,spellID=91173})}})}})}}),
-inst(74,{coords=2490383708063,isLockoutShared=1,isRaid=1,mapID=328,savedInstanceID=754,g={
+inst(74,{coords=2490383708063,isLockoutShared=1,isRaid=1,savedInstanceID=754,UiMapID=328,g={
 h(-12,{
 ach(4851,{
 crit(16060,{achID=5506,id=12})}),
@@ -20681,7 +20681,7 @@ i(69150,{b=1,f=53,lvl=32,modID=5,spellID=97138}),
 i(69110,{b=1,f=53,lvl=32,modID=5,spellID=97119}),
 i(69167,{b=1,f=53,lvl=32,modID=5,spellID=97143})}})}}),
 d(24,{sym={{"sub","tw_instance",78}}})}}),
-inst(187,{awp=40300,coords={710647004990,750619002720},isLockoutShared=1,isRaid=1,mapID=409,maps={410,411,412,413,414,415},savedInstanceID=967,g={
+inst(187,{awp=40300,coords={710647004990,750619002720},isLockoutShared=1,isRaid=1,maps={410,411,412,413,414,415},savedInstanceID=967,UiMapID=409,g={
 ah(6181,{c={4},isRaid=1,type="a",g={
 q(29802,{c={4},coords=4090502005960,description="Yes, you actually have to pay the 10 000 gold to progress on this questline.",lvl=35,qg=55476,qi=74256,sourceQuest=29801,g={
 qo(3,{c={4},cost={{"i",74752,1}}}),
@@ -21220,7 +21220,7 @@ s(39848,78471,{b=1,f=32,lvl=32,spellID=109859})}})}}),
 n(53879,{sharedDescription="For the encounter Spine of Deathwing:\n\nKill the Corruption tentacles on Deathwing's back and stay in its place to be secured by Grasping Tendrils during Deathwing's rolls. The objective is to allow Hideous Amalgamations to consume Corrupted Blood, and kill them when facing the forward armour plating on Deathwing's back. Then kill the revealed Burning Tendon, move forward and repeat the process.",g={
 n(55891),
 n(55870)}})}}),
-inst(66,{coords=340717705298,mapID=283,maps={284},savedInstanceID=645,g={
+inst(66,{coords=340717705298,maps={284},savedInstanceID=645,UiMapID=283,g={
 h(-45,{
 q(28741,{lvl=30,qg=49476,sourceQuest=28738,g={
 qo(1,{providers={{"n",39705}}}),
@@ -21341,7 +21341,7 @@ crit(13550,{achID=5506,id=2})}),
 gach(5134),
 i(56316,{b=1,modID=2,rwp=50004,u=2})}})}),
 d(24,{sym={{"sub","tw_instance",66}}})}}),
-inst(184,{awp=40300,coords={710647004990,750577003040},description="Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",mapID=401,maps={402,403,404,405,406},savedInstanceID=938,g={
+inst(184,{awp=40300,coords={710647004990,750577003040},description="Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",maps={402,403,404,405,406},savedInstanceID=938,UiMapID=401,g={
 h(-45,{
 q(30097,{lvl=35,qg=57864,g={
 qo(1,{providers={{"i",77955}}}),
@@ -21408,7 +21408,7 @@ s(37297,72817,{b=1,f=7,loc=46,lvl=32,modID=2}),
 s(37304,72824,{b=1,f=5,loc=42,lvl=32,modID=2}),
 s(37303,72823,{b=1,f=5,loc=40,lvl=32,modID=2})}})}),
 d(24,{sym={{"sub","tw_instance",184}}})}}),
-inst(71,{coords=2410192005420,lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",mapID=293,savedInstanceID=670,g={
+inst(71,{coords=2410192005420,lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",savedInstanceID=670,UiMapID=293,g={
 h(-45,{
 q(28854,{lvl=30,qg=50387,g={
 qo(1,{providers={{"n",40484}}}),
@@ -21506,7 +21506,7 @@ ach(5062,{
 crit(13552,{achID=4844,id=6}),
 crit(13552,{achID=5506,id=6})}),
 gach(5138)}})})}}),
-inst(70,{coords=2490718105216,mapID=297,maps={298,299},savedInstanceID=644,g={
+inst(70,{coords=2490718105216,maps={298,299},savedInstanceID=644,UiMapID=297,g={
 h(-45,{
 q(28746,{lvl=30,qg=39908,sourceQuest=28654,g={
 s(34084,66913,{b=1,f=7,loc=44}),
@@ -21647,7 +21647,7 @@ crit(13553,{achID=5506,id=7})}),
 gach(5139),
 ach(5295,{
 crit(15260,{achID=4845,id=14})})}})})}}),
-inst(186,{awp=40300,coords={710647004990,750662002920},mapID=399,maps={400},savedInstanceID=940,g={
+inst(186,{awp=40300,coords={710647004990,750662002920},maps={400},savedInstanceID=940,UiMapID=399,g={
 h(-45,{
 q(30103,{lvl=35,qgs={54548,54634,54972,55779},sourceQuest=30102,g={
 s(37335,72858,{b=1,f=4,loc=44,lvl=32}),
@@ -21694,7 +21694,7 @@ i(72901,{b=1,f=53,lvl=32,modID=2,spellID=110008}),
 s(37340,72863,{b=1,f=28,lvl=32,modID=2}),
 s(37343,72866,{b=1,f=25,lvl=32,modID=2}),
 i(72900,{b=1,f=53,lvl=32,modID=2,spellID=102666})}})})}}),
-inst(69,{coords=2490605306429,mapID=277,savedInstanceID=755,g={
+inst(69,{coords=2490605306429,savedInstanceID=755,UiMapID=277,g={
 h(-45,{
 q(28870,{coords=2490549003270,isBreadcrumb=1,lvl=30,nextQuests={28781,28783},qg=47684,sourceQuest=28520}),
 q(28781,{lvl=30,qg=50038,sourceQuest=28870,g={
@@ -21793,7 +21793,7 @@ crit(13574,{achID=4844,id=8}),
 crit(13574,{achID=5506,id=8})}),
 gach(5140)}})}),
 d(24,{sym={{"sub","tw_instance",69}}})}}),
-inst(67,{coords=2070475005205,mapID=324,savedInstanceID=725,g={
+inst(67,{coords=2070475005205,savedInstanceID=725,UiMapID=324,g={
 h(-45,{
 q(28814,{lvl=30,qg=50048,sourceQuest=28815,g={
 qo(1,{providers={{"n",42333}}}),
@@ -21893,7 +21893,7 @@ ach(5287,{
 crit(15252,{achID=4845,id=6})}),
 i(56350,{b=1,modID=2,rwp=50004,u=2})}})}),
 d(24,{sym={{"sub","tw_instance",67}}})}}),
-inst(68,{coords=2490767608444,mapID=325,savedInstanceID=657,g={
+inst(68,{coords=2490767608444,savedInstanceID=657,UiMapID=325,g={
 h(-45,{
 q(28779,{lvl=30,qg=49943,sourceQuest=28845,g={
 qo(1,{cr=43878,providers={{"i",65660}}}),
@@ -21992,7 +21992,7 @@ i(206182,{b=1,f=51,lvl=58,u=2}),
 i(206185,{b=1,f=52,lvl=58,u=2}),
 i(206184,{b=1,f=52,lvl=58,u=2})}}),
 d(24,{sym={{"sub","tw_instance",68}}})}}),
-inst(65,{coords=2040710002900,mapID=322,maps={323},savedInstanceID=643,g={
+inst(65,{coords=2040710002900,maps={323},savedInstanceID=643,UiMapID=322,g={
 h(-45,{
 q(28834,{description="Be careful not to oneshot the boss, otherwise you might not be able to turn in the quest.",lvl=30,qg=50270,r=2,g={
 s(33106,65654,{b=1,f=7,loc=45}),
@@ -22095,7 +22095,7 @@ crit(13551,{achID=5506,id=3})}),
 gach(5135),
 ach(5286,{rwp=100200,u=2})}})}),
 d(24,{sym={{"sub","tw_instance",65}}})}}),
-inst(185,{awp=40300,coords={710647004990,750229006440},mapID=398,savedInstanceID=939,g={
+inst(185,{awp=40300,coords={710647004990,750229006440},savedInstanceID=939,UiMapID=398,g={
 h(-45,{
 q(30104,{lvl=35,qg=57864,sourceQuests={30096,30097},g={
 i(72880,{b=1,f=52,lvl=32}),
@@ -22152,7 +22152,7 @@ i(72899,{b=1,f=53,lvl=32,spellID=109888})}})}),
 n(55500,{sharedDescription="|CFFFF0000Listen to Illidan, these mobs do have lethal abilities!|r",g={
 n(54927),
 n(54500)}})}}),
-inst(77,{awp=40100,coords=950818006430,mapID=333,savedInstanceID=568,g={
+inst(77,{awp=40100,coords=950818006430,savedInstanceID=568,UiMapID=333,g={
 d(2,{
 h(-45,{
 q(29188,{qg=23761,u=2}),
@@ -22279,7 +22279,7 @@ s(35487,69575,{b=1,f=23,lvl=32,modID=2}),
 s(35492,69580,{b=1,f=6,loc=40,lvl=32,modID=2}),
 s(35494,69582,{b=1,f=7,loc=41,lvl=32,modID=2}),
 s(35486,69574,{b=1,f=5,loc=41,lvl=32,modID=2})}})})}}),
-inst(76,{awp=40100,coords=500720003290,mapID=337,savedInstanceID=859,g={
+inst(76,{awp=40100,coords=500720003290,savedInstanceID=859,UiMapID=337,g={
 d(2,{
 ah(17366,{awp=100007,description="To unlock the Zul'Gurub content of patch 10.0.7:\n\n1. Kill any two bosses to spawn Jin'do the Godbreaker. Cache of Madness does not count.\n\n2. Head to the Altar of the Light, and enter the ground floor using either side entrance.\n\n3. Look for a gong by the southern entrance. On the ground in front of it lies a Shattered Hakkari Bijou. Loot it.\n\n4. Go upstairs towards Jin'do the Godbreaker, and kill at least one Gurubashi Spirit Warrior on your way. (You will need it for the encounter!)\n\n5. Pull Jin'do the Godbreaker and burst him down until Phase 2 begins. (This phase begins even if you oneshot him.)\n\n6. Walk back downstairs and inside the ground floor where you found the Shattered Hakkari Bijou, and a Fragmented Hakkari Bijou lays in its place. Loot it.\n\n7. Finish the boss encounter above by pulling a Gurubashi Spirit up to Hakkari's Chains, and wait until they break the chain protection with their ability 'Body Slam'. Then you can 'kill' the chains, and kill Jin'do.\n\n8. Combine the Shattered Hakkari Bijou with the Fragmented Hakkari Bijou, and accept the quest 'Restored Hakkari Bijou'.\n\n9. Travel to Dazar'alor in Zandalar. |CFFFF0000Beware Alliance players, this is a Horde city!|r You can get here using the ship service from Echo Isles in Durotar. From the Port of Zuldazar, fly eastwards to the south-facing building entrances. Above the transmogrifier shop is the Yojamba Exchange, where you can turn in the quest at Rin'wosho the Trader.\n\n10. Zul'Gurub is now unlocked for your account, and the vendor Rin'Wosho with his wares can now be found at the beginning of the dungeon.\n\n11. Protip: Start the Gurubashi Tribute farm as early as possible as it is a decent source for coins. See the header for Brazier of Madness for more information.",type="a",g={
 h(-12,{
@@ -27132,7 +27132,7 @@ s(49823,95016,{b=1,f=3,lvl=35}),
 s(49804,94997,{b=1,f=5,loc=45,lvl=35}),
 s(49815,95008,{b=1,f=6,loc=47,lvl=35}),
 s(49824,95017,{b=1,f=3,lvl=35})}})}})}}),
-inst(369,{awp=50400,coords={3900723004430,15300723004430},isRaid=1,mapID=556,maps={557,558,559,560,561,562,563,564,565,566,567,568,569,570},savedInstanceID=1136,g={
+inst(369,{awp=50400,coords={3900723004430,15300723004430},isRaid=1,maps={557,558,559,560,561,562,563,564,565,566,567,568,569,570},savedInstanceID=1136,UiMapID=556,g={
 h(-12,{
 ach(8458),
 ach(8459),
@@ -31599,7 +31599,7 @@ s(64391,115432,{b=1,f=7,loc=45,lvl=40}),
 crit(25767,{achID=9423,id=1}),
 gcat(25769,{achID=9418}),
 crit(27651,{achID=9838,awp=60100,id=26})}})}}),
-inst(477,{coords=5500329003830,isRaid=1,mapID=612,maps={610,611,613,614,615},savedInstanceID=1228,g={
+inst(477,{coords=5500329003830,isRaid=1,maps={610,611,613,614,615},savedInstanceID=1228,UiMapID=612,g={
 h(-12,{
 ach(8986),
 ach(8987),
@@ -32067,7 +32067,7 @@ s(67095,113850,{b=1,f=4,loc=42,lvl=40,modID=6}),
 i(113860,{b=1,f=52,lvl=40,modID=6}),
 s(62652,113857,{b=1,f=28,lvl=40,modID=6}),
 s(67178,113855,{b=1,f=7,loc=41,lvl=40,modID=6})}})})}}),
-inst(457,{coords=5430515502723,isRaid=1,mapID=598,maps={596,597,599,600},savedInstanceID=1205,g={
+inst(457,{coords=5430515502723,isRaid=1,maps={596,597,599,600},savedInstanceID=1205,UiMapID=598,g={
 h(-12,{
 ach(11740,{awp=70200,g={
 crit(36402,{achID=11761,id=23})}}),
@@ -33159,7 +33159,7 @@ i(120285,{b=2,c={4,6,8,11},lvl=40,r=2}),
 i(120211,{b=2,c={4,6,8,11},lvl=40,r=1})}})}),
 h(-56,{
 o(237452,{coords=5990518004490,isWeekly=1,questID=34405})})}}),
-inst(669,{awp=60200,coords=5340455605361,isRaid=1,mapID=661,maps={662,663,664,665,666,667,668,669,670},savedInstanceID=1448,g={
+inst(669,{awp=60200,coords=5340455605361,isRaid=1,maps={662,663,664,665,666,667,668,669,670},savedInstanceID=1448,UiMapID=661,g={
 h(-12,{
 ach(11631,{awp=70200,g={
 crit(36383,{achID=11761,id=4})}}),
@@ -35213,7 +35213,7 @@ heir(133585,{modID=23,rwp=70003,spellID=201371,u=2}),
 heir(133596,{modID=23,rwp=70003,spellID=201409,u=2}),
 heir(133598,{modID=23,rwp=70003,spellID=201414,u=2}),
 heir(133597,{modID=23,rwp=70003,spellID=201407,u=2})}})})}}),
-inst(547,{coords=5350462707392,mapID=593,savedInstanceID=1182,g={
+inst(547,{coords=5350462707392,savedInstanceID=1182,UiMapID=593,g={
 d(101,{difficulties={1,2,23},g={
 e(1185,{npcID=75839}),
 e(1186,{npcID=76177}),
@@ -35288,7 +35288,7 @@ e(1216,{npcID=75927}),
 e(1225,{npcID=77734,g={
 ach(10080)}})}),
 d(24,{sym={{"sub","tw_instance",547}}})}}),
-inst(385,{coords=5250499302480,mapID=573,savedInstanceID=1175,g={
+inst(385,{coords=5250499302480,savedInstanceID=1175,UiMapID=573,g={
 d(101,{difficulties={1,2,23},g={
 e(888,{npcID=74787}),
 e(893,{crs={74366,74475}}),
@@ -35417,7 +35417,7 @@ e(1163,{crs={79545,79548}}),
 e(1133,{npcID=80005,g={
 ach(10082)}})}),
 d(24,{sym={{"sub","tw_instance",536}}})}}),
-inst(558,{coords=5430453601352,mapID=595,savedInstanceID=1195,g={
+inst(558,{coords=5430453601352,savedInstanceID=1195,UiMapID=595,g={
 d(101,{difficulties={1,2,23},g={
 e(1235,{crs={81297,81305}}),
 e(1236,{crs={80805,80808,80816}}),
@@ -40547,7 +40547,7 @@ crit(32354,{achID=11181,u=2})}})})}),
 h(-21,{
 r(227239,{b=1,crs={91007,95676,95888,96028,96759,98208,98965,98970,99192,102387,102446,104218,114790,120793,122314,124729},itemID=141591,lvl=10,requireSkill=773,skillID=2508}),
 r(227240,{b=1,crs={102387,102446,114895,122314,124729},description="Supposedly able to drop from any Legion Dungeon final boss while on Heroic/Mythic, but only certain ones have been confirmed recently as indicated by the Creatures tagged on this Item.",itemID=141592,lvl=10,requireSkill=773,skillID=2508})}),
-inst(777,{coords=6270662006830,description="The bosses are random on all difficulties except Mythic.",mapID=732,savedInstanceID=1544,g={
+inst(777,{coords=6270662006830,description="The bosses are random on all difficulties except Mythic.",savedInstanceID=1544,UiMapID=732,g={
 d(101,{difficulties={1,2,23},g={
 h(-651,{
 e(1697,{npcID=102387,g={
@@ -41383,7 +41383,7 @@ i(137486,{b=1,f=53,lvl=40,modID=23,spellID=214980}),
 i(137495,{b=1,f=54,lvl=40,modID=23}),
 i(137493,{b=1,f=54,lvl=40,modID=23})}})}),
 d(24,{sym={{"sub","tw_instance",800}}})}}),
-inst(762,{coords=6410590003130,mapID=733,savedInstanceID=1466,g={
+inst(762,{coords=6410590003130,savedInstanceID=1466,UiMapID=733,g={
 h(-62,{
 q(42745,{isWorldQuest=1,g={
 qo(2,{providers={{"n",99192}}}),
@@ -41598,7 +41598,7 @@ s(78921,137314,{b=1,f=4,loc=43,lvl=40,modID=23}),
 i(137315,{b=1,f=53,lvl=40,modID=23,spellID=214224}),
 i(137317,{b=1,f=54,lvl=40,modID=23})}})}),
 d(24,{sym={{"sub","tw_instance",762}}})}}),
-inst(716,{coords=6300612004110,mapID=713,savedInstanceID=1456,g={
+inst(716,{coords=6300612004110,savedInstanceID=1456,UiMapID=713,g={
 h(-63,{
 r(209645,{b=1,itemID=137726,lvl=10,requireSkill=202,skillID=2500}),
 prof(773,{
@@ -42253,7 +42253,7 @@ i(137329,{b=1,f=53,lvl=40,modID=23,spellID=215670}),
 i(133634,{b=1,f=52,lvl=40,modID=23}),
 i(133684,{b=1,f=54,lvl=40,modID=23}),
 i(133683,{b=1,f=54,lvl=40,modID=23})}})})}}),
-inst(767,{coords=6500495006850,mapID=731,savedInstanceID=1458,g={
+inst(767,{coords=6500495006850,savedInstanceID=1458,UiMapID=731,g={
 h(-12,{
 ach(10996,{cr=111746,description="As soon as you jump into the hole at the start of the dungeon, follow the cliff's path near |cFFFFD700Spiritwalker Ebonhorn|r to a hidden grotto and buy a |cFFFFD700Ketchum Tablet|r from the |cFFFFD700Mushroom Merchant|r.",providers={{"i",140212}},g={
 crit(31787,{achID=10996,description="Dive right where the barrel ride ends and find a pathway to a somewhat hidden cave where the snail is located at.",id=1,providers={{"n",111882}}}),
@@ -42822,7 +42822,7 @@ s(83053,142127,{b=1,f=7,loc=46,lvl=40,modID=23}),
 s(83036,142142,{b=1,f=5,loc=40,lvl=40,modID=23}),
 i(142306,{b=1,f=54,lvl=40,modID=23}),
 i(142182,{b=1,f=54,lvl=40,modID=23})}})})}}),
-inst(945,{awp=70300,coords=8820222005590,mapID=903,savedInstanceID=1753,g={
+inst(945,{awp=70300,coords=8820222005590,savedInstanceID=1753,UiMapID=903,g={
 h(-56,{
 o(277384,{repeatable=1,g={
 s(90989,152854,{b=1,f=1,lvl=40})}})}),
@@ -42999,7 +42999,7 @@ s(89359,151322,{b=1,f=6,loc=44,lvl=40,modID=23}),
 i(151289,{b=1,f=54,lvl=40,modID=23}),
 i(151296,{b=1,f=54,lvl=40,modID=23}),
 i(151292,{b=1,f=54,lvl=40,modID=23})}})})}}),
-inst(726,{mapID=749,savedInstanceID=1516,g={
+inst(726,{savedInstanceID=1516,UiMapID=749,g={
 h(-62,{
 q(43639,{isWorldQuest=1,g={
 qo(1,{providers={{"n",111060}}}),

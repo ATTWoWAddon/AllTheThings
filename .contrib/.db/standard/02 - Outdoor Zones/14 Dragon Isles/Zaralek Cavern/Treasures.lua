@@ -197,7 +197,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						205339,	-- Formula: Enchanted Wyrm's Shadowflame Crest (RECIPE!)
 						205337,	-- Formula: Titan Training Matrix V (RECIPE!)
 					},{"finalize"},
-					{"select","mapID",ZARALEK_CAVERN},
+					{"select","UiMapID",ZARALEK_CAVERN},
 					{"find","headerID",COMMON_BOSS_DROPS},{"pop"},	-- Obtained Weapons/Armor confirmed by Wowhead/Runaway
 				},
 				groups = appendAllGroups({
@@ -299,7 +299,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					o(401846, {	-- Smelly Treasure Chest
 						isRepeatable = true,
 						sym = {
-							{"select","mapID",ZARALEK_CAVERN},
+							{"select","UiMapID",ZARALEK_CAVERN},
 							{"find","headerID",COMMON_BOSS_DROPS},{"pop"},	-- Obtained Weapons/Armor confirmed by Wowhead/Runaway
 							{"select","itemID", 202275},	-- Renewed Proto-Drake: Plated Jaw (MM!)
 						},
@@ -311,7 +311,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				isRepeatable = true,
 				-- Dont link coords. Its 2 many
 				sym = {
-					{"select","mapID",ZARALEK_CAVERN},
+					{"select","UiMapID",ZARALEK_CAVERN},
 					{"find","headerID",COMMON_BOSS_DROPS},
 					{"find","headerID",BACK},{"pop"},	-- Only Cloak/Ring drop from these it appears
 					{"select","itemID", 202275},	-- Renewed Proto-Drake: Plated Jaw (MM!)

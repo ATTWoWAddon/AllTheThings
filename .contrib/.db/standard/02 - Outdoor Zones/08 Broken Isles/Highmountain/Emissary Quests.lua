@@ -12,7 +12,7 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 					sym = {
 						{"select", "itemID", 141592},	-- Technique: Codex of the Tranquil Mind [Rank 3] (RECIPE!)
 						{"finalize"},	-- Push the processed items on to the finalized stack and ignore further queries on them.
-						{"select", "mapID", HIGHMOUNTAIN},
+						{"select", "UiMapID", HIGHMOUNTAIN},
 						{"find", "headerID", ZONE_REWARDS },
 						{"pop"},
 					},

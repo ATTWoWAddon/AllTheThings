@@ -1,5 +1,5 @@
 -- Run from the repository root: lua5.1 tests/shortcuts.lua
--- Exercises the Shortcuts of the Main list (adding, removing and rebuilding them) without the game UI.
+-- Exercises Main list shortcuts and popouts. See tomtom-paths.lua for external paths.
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = arg[1] or "."
 local total = 0
@@ -19,15 +19,19 @@ local first = assert(source:find("-- Shortcuts\n", 1, true))
 local last = assert(source:find("-- Implementation\n", 1, true))
 local chunk = source:sub(first, last - 1) .. "\nreturn { Add = AddShortcutsHeader, Build = BuildShortcuts, Save = SaveShortcutsExpanded }\n"
 
--- WoW's string.split (only what Prime.lua uses)
+-- Use the addon's path reader and writer so a change to a map's runtime hash cannot
+-- silently invalidate saved shortcuts, including ones below more than one map.
+local paths = assert(read("src/Cache.lua"):match("%-%- Source Path Generation(.-)%-%- Cache Verification"))
+
+-- WoW's string.split as used by shortcuts.
 string.split = function(sep, text)
 	local parts = {}
 	for part in (text .. sep):gmatch("(.-)" .. sep:gsub("%p", "%%%0")) do parts[#parts + 1] = part end
 	return unpack(parts)
 end
 
-local function fixture()
-	-- root > Zones > Kalimdor > Winterspring (mapID 83), and a quest elsewhere
+local function fixture(savedVariables, profiles)
+	-- root > Zones > Kalimdor > Winterspring (UiMapID 83), and a quest elsewhere
 	local rootData = { text = "ATT", hash = "ROOT", key = "ROOT", g = {} }
 	local function add(parent, o)
 		o.parent = parent
@@ -36,8 +40,8 @@ local function fixture()
 		return o
 	end
 	local zones = add(rootData, { text = "Zones", hash = "headerID1", key = "headerID", headerID = 1 })
-	local kalimdor = add(zones, { text = "Kalimdor", hash = "mapID12", key = "mapID", mapID = 12 })
-	local winterspring = add(kalimdor, { text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
+	local kalimdor = add(zones, { text = "Kalimdor", hash = "UiMapID12", key = "UiMapID", UiMapID = 12 })
+	local winterspring = add(kalimdor, { text = "Winterspring", hash = "UiMapID83", key = "UiMapID", UiMapID = 83 })
 	-- (like the classes of the game, a group reads whether it is a cost from the group it is a copy of)
 	local token = setmetatable(add(winterspring, { text = "Token", hash = "itemID5", key = "itemID", itemID = 5 }), {
 		__index = function(t, key)
@@ -48,14 +52,21 @@ local function fixture()
 	local quest = add(winterspring, { text = "First One's Free", hash = "questID97266", key = "questID", questID = 97266 })
 	-- a hidden list (e.g. the Hidden Quest Triggers) has a Winterspring of its own, and a map which is nowhere else
 	local hidden = { text = "Hidden", hash = "HIDDEN", key = "HIDDEN", g = {} }
-	add(hidden, { text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
-	add(hidden, { text = "Nowhere", hash = "mapID99", key = "mapID", mapID = 99 })
+	add(hidden, { text = "Winterspring", hash = "UiMapID83", key = "UiMapID", UiMapID = 83 })
+	add(hidden, { text = "Nowhere", hash = "UiMapID99", key = "UiMapID", UiMapID = 99 })
 	local printed, events = {}, {}
 	local app = {
 		L = {},
 		print = function(text) printed[#printed + 1] = text end,
 		Settings = { GetTooltipSetting = function() return true end },
-		AddEventHandler = function(name, f) events[name] = f end,
+		-- OnSavedVariablesAvailable runs synchronously, in registration order.
+		AddEventHandler = function(name, f)
+			local previous = events[name]
+			events[name] = function(...)
+				if previous then previous(...) end
+				f(...)
+			end
+		end,
 		GetDatabaseRoot = function() return rootData end,
 		CreateRawText = function(text, t) t.text = text; t.key = "strKey"; t.hash = "strKey" .. text; return t end,
 		CloneClassInstance = function(o)
@@ -74,25 +85,6 @@ local function fixture()
 				return c
 			end
 			return clone(o)
-		end,
-		GenerateSourceHash = function(o)
-			local function gen(g)
-				if g.parent then return gen(g.parent) .. ">" .. g.hash end
-				return g.hash
-			end
-			return gen(o)
-		end,
-		SearchForSourcePath = function(g, hashes, level, count)
-			local function search(list, lvl)
-				if not list then return end
-				for i = 1, #list do
-					if list[i].hash == hashes[lvl] then
-						if lvl == count then return list[i] end
-						return search(list[i].g, lvl + 1)
-					end
-				end
-			end
-			return search(g, level)
 		end,
 		IsInDatabase = function(o)
 			while o.parent do o = o.parent end
@@ -119,7 +111,11 @@ local function fixture()
 	local env = setmetatable({
 		app = app, L = app.L, IsControlKeyDown = function() return true end,
 		tinsert = table.insert, tremove = table.remove,
+		AllTheThingsSavedVariables = savedVariables, AllTheThingsProfiles = profiles,
 	}, { __index = _G })
+	-- Load the real one-time fixes before the cache and Prime, as in the TOC.
+	setfenv(assert(loadfile(root .. "/lib/Refresh.lua")), env)("AllTheThings", app)
+	setfenv(assert(loadstring(paths, "@Cache.lua")), env)()
 	local api = setfenv(assert(loadstring(chunk)), env)()
 	return {
 		app = app, api = api, root = rootData, zones = zones, winterspring = winterspring, quest = quest, token = token,
@@ -140,10 +136,25 @@ header.OnUpdate(header)
 check(header.visible == false, "the header is hidden while there are no shortcuts")
 
 -- Adding the group itself (a row of the Main list)
+local oldPath = "ROOT>headerID1>mapID12>mapID83"
+local currentPath = "ROOT>headerID1>UiMapID12>UiMapID83"
 check(f.app.ToggleShortcut(f.winterspring), "Ctrl + Right Click handles the click")
 check(#account.Shortcuts == 1, "the shortcut is saved")
-check(account.Shortcuts[1].path == "ROOT>headerID1>mapID12>mapID83", "the shortcut is saved by its path")
-check(account.Shortcuts[1].key == "mapID" and account.Shortcuts[1].id == 83, "and by its key and ID")
+check(account.Shortcuts[1].path == currentPath, "new shortcuts use the same hashes as the UI map class")
+check(account.Shortcuts[1].key == "UiMapID" and account.Shortcuts[1].id == 83, "and by its key and ID")
+-- The shared reader must match the exact hash. These stand-ins deliberately
+-- share an ID so that treating mapID as an alias would open the wrong group.
+do
+	local ui = { hash = "UiMapID429", parent = f.root }
+	local physical = { hash = "mapID429", parent = f.root }
+	local groups = { ui, physical }
+	for _,group in ipairs(groups) do
+		local hashes = { (">"):split(f.app.GenerateSourceHash(group)) }
+		check(f.app.SearchForSourcePath(groups, hashes, 2, #hashes) == group, "round-trip the exact hash " .. group.hash)
+	end
+	local hashes = { (">"):split(oldPath) }
+	check(not f.app.SearchForSourcePath(f.root.g, hashes, 2, #hashes), "a raw lookup cannot silently upgrade a path")
+end
 check(#header.g == 1 and header.g[1] ~= f.winterspring, "the header lists a copy of the group")
 check(header.g[1].parent == header and header.g[1].g[1].parent == header.g[1], "the copy is parented to the header")
 check(f.printed[#f.printed]:find("Added Winterspring", 1, true), "a chat line says it was added")
@@ -166,7 +177,7 @@ check(info[1].right == "Zones > Kalimdor > Winterspring", "the tooltip shows the
 -- Adding a copy (e.g. a row of a popout) adds the group in the database instead
 local popoutCopy = { text = "First One's Free", hash = "questID97266", key = "questID", questID = 97266 }
 f.app.ToggleShortcut(popoutCopy)
-check(#account.Shortcuts == 2 and account.Shortcuts[2].path == "ROOT>headerID1>mapID12>mapID83>questID97266",
+check(#account.Shortcuts == 2 and account.Shortcuts[2].path == currentPath .. ">questID97266",
 	"a copy outside the database is added as the group it is a copy of")
 local kept = header.g[1]
 check(header.g[1] == kept and #header.g == 2, "existing shortcuts are kept when another is added")
@@ -181,8 +192,8 @@ f.app.ToggleShortcut(header.g[1])
 check(#account.Shortcuts == 0 and #header.g == 0, "a shortcut is removed by clicking it")
 
 -- A copy of a group which a hidden list has as well adds the one in the Main list, which can show
-f.app.ToggleShortcut({ text = "Winterspring", hash = "mapID83", key = "mapID", mapID = 83 })
-check(#account.Shortcuts == 1 and account.Shortcuts[1].path == "ROOT>headerID1>mapID12>mapID83",
+f.app.ToggleShortcut({ text = "Winterspring", hash = "UiMapID83", key = "UiMapID", UiMapID = 83 })
+check(#account.Shortcuts == 1 and account.Shortcuts[1].path == currentPath,
 	"the group in the Main list is added, not the one in a hidden list")
 check(header.g[1].__shortcutSource == f.winterspring, "and it is the one listed")
 f.app.ToggleShortcut(f.winterspring)
@@ -309,18 +320,25 @@ check(#account.Shortcuts == 0, "nothing is saved for the header")
 -- After a reload, the saved shortcuts are rebuilt from the database; unknown ones are kept but not shown
 local g = fixture()
 local saved = { Shortcuts = {
-	{ path = "ROOT>headerID1>mapID12>mapID83", key = "mapID", id = 83 },
+	{ path = oldPath, key = "mapID", id = 83 },
 	{ path = "ROOT>headerID9", key = "headerID", id = 9 },
 	{ path = "ROOT>moved>questID97266", key = "questID", id = 97266 },
 } }
 g.events.OnSavedVariablesAvailable({}, saved)
+check(saved.OneTimeFixes.UpgradeUiMapData == 1, "the account records the one-time UI map upgrade")
+check(saved.Shortcuts[1].key == "UiMapID", "migrate the fallback key on a saved map shortcut")
+check(saved.Shortcuts[1].path == currentPath, "migrate both ancestors before the database is ready")
+check(saved.Shortcuts[2].path == "ROOT>headerID9", "a non-map path stays unchanged")
+local hashes = { (">"):split(saved.Shortcuts[1].path) }
+check(g.app.SearchForSourcePath(g.root.g, hashes, 2, #hashes) == g.winterspring,
+	"the upgraded path resolves through both map levels before falling back to ID")
 g.api.Add(g.root)
 local rebuilt = g.root.g[1]
 check(#rebuilt.g == 2, "the shortcuts which can be found are listed")
-check(rebuilt.g[1].mapID == 83 and rebuilt.g[2].questID == 97266, "in the order they were added, found by path or ID")
+check(rebuilt.g[1].UiMapID == 83 and rebuilt.g[2].questID == 97266, "in the order they were added, found by path or ID")
 check(#saved.Shortcuts == 3, "the one which can't be found is kept")
 
-check(saved.Shortcuts[3].path == "ROOT>headerID1>mapID12>mapID83>questID97266", "one which moved is saved with its new path")
+check(saved.Shortcuts[3].path == currentPath .. ">questID97266", "one which moved is saved with its new path")
 
 -- One which was saved as the group of a hidden list becomes the one in the Main list
 local m = fixture()
@@ -331,10 +349,83 @@ local wrong = { Shortcuts = {
 m.events.OnSavedVariablesAvailable({}, wrong)
 m.api.Add(m.root)
 check(m.root.g[1].g[1].__shortcutSource == m.winterspring, "a shortcut saved from a hidden list is repaired")
-check(wrong.Shortcuts[1].path == "ROOT>headerID1>mapID12>mapID83", "and saved with the path in the Main list")
-check(wrong.Shortcuts[2].path == "HIDDEN>mapID99", "one which only a hidden list has is left as it is")
+check(wrong.Shortcuts[1].path == currentPath, "and saved with the path in the Main list")
+check(wrong.Shortcuts[2].path == "HIDDEN>UiMapID99", "a hidden-only group keeps its location with the new key")
 m.app.ToggleShortcut(m.winterspring)
 check(#wrong.Shortcuts == 1, "clicking the repaired one in the Main list removes it")
+
+-- Upgrade every map ancestor in place, even if the leaf is a quest and its
+-- content is temporarily unavailable. Keep the player's order and header state.
+do
+	local quest = { path = oldPath .. ">questID97266", key = "questID", id = 97266 }
+	local missing = { path = "mapID-2>mapID12>mapID83.3__17>itemID99", key = "itemID", id = 99 }
+	local unusual = { path = "ROOT>strKeymapID83>mapID83text>mapID>itemID88", key = "itemID", id = 88 }
+	local entries = { quest, missing, unusual, collapsed = true }
+	local data = { Shortcuts = entries }
+	local first = fixture()
+	first.events.OnSavedVariablesAvailable({}, data)
+	check(data.Shortcuts == entries and entries[1] == quest and entries[2] == missing and entries[3] == unusual,
+		"the original shortcut list and records keep their positions")
+	check(quest.path == currentPath .. ">questID97266" and quest.key == "questID" and quest.id == 97266,
+		"the map ancestors change without reassigning the quest")
+	check(missing.path == "UiMapID-2>UiMapID12>UiMapID83.3__17>itemID99", "preserve negative IDs, ranks and unique suffixes")
+	check(unusual.path == "ROOT>strKeymapID83>mapID83text>mapID>itemID88", "text resembling map keys stays intact")
+	-- Put a second occurrence first in the ID search. The saved path must still
+	-- open the quest under Winterspring, even when the ID alone is ambiguous.
+	table.insert(first.zones.g, 1, { parent = first.zones, key = "questID", questID = 97266, hash = "questID97266" })
+	first.api.Add(first.root)
+	check(not first.root.g[1].expanded and #entries == 3 and #first.root.g[1].g == 1, "unavailable shortcuts remain saved")
+	check(first.root.g[1].g[1].__shortcutSource == first.quest, "the full path selects the original occurrence of the quest")
+	local again = fixture()
+	again.api.Add(again.root)
+	again.events.OnSavedVariablesAvailable({}, data)
+	check(again.root.g[1].g[1].__shortcutSource == again.quest, "the migrated path still resolves after another login")
+	again.app.ToggleShortcut(again.quest)
+	check(#entries == 2 and entries[1] == missing and entries.collapsed, "a main-list click removes the migrated shortcut")
+end
+
+-- A shortcut with only a key and ID gets its current path from the Main list
+-- once the database has loaded.
+do
+	local entry = { key = "mapID", id = 83 }
+	local login = fixture()
+	login.events.OnSavedVariablesAvailable({}, { Shortcuts = { entry } })
+	check(entry.key == "UiMapID" and entry.path == nil, "upgrade a map key even when no path was saved")
+	login.api.Add(login.root)
+	check(entry.path == currentPath and login.root.g[1].g[1].__shortcutSource == login.winterspring,
+		"restore the map by its ID and save its current path")
+end
+
+-- Popouts share source paths with shortcuts. An open window has global settings,
+-- while a closed one can leave only a profile layout or an anchor in another window.
+do
+	local open = { key = "mapID", id = 83, dynamic = true, visible = true, sourcePath = oldPath, x = 42 }
+	local closed = oldPath .. ">questID97266"
+	local currentClosed = currentPath .. ">questID97266"
+	local windows = {
+		[oldPath] = open,
+		-- A popout can lose its original path and still be restored by key and ID.
+		MissingSource = { dynamic = true, visible = true, key = "mapID", id = 83 },
+		Prime = { relativeTo = "ATTWindow" .. oldPath },
+		MiniList = { relativeTo = "ATTWindowROOT>mapID-2" },
+	}
+	local points = { { X = -42 } }
+	local profiles = { Profiles = {
+		Default = { Windows = { [closed] = points } },
+		Alt = { Windows = { [oldPath] = { Width = 400 }, [currentPath] = { Width = 0 } } },
+	} }
+	local login = fixture({ Windows = windows }, profiles)
+	login.events.OnSavedVariablesAvailable({}, {})
+	check(windows[oldPath] == nil and windows[currentPath] == open and open.x == 42 and open.visible,
+		"move the open popout without losing its position or visibility")
+	check(open.key == "UiMapID" and open.id == 83 and open.sourcePath == currentPath, "popout source and suffix agree")
+	check(windows.MissingSource.key == "UiMapID" and windows.MissingSource.id == 83, "migrate a popout's fallback key without a path")
+	check(windows.Prime.relativeTo == "ATTWindow" .. currentPath, "anchors follow the renamed frame")
+	check(profiles.Profiles.Alt.Windows[currentPath].Width == 0, "newer profile settings take precedence")
+	local layouts = profiles.Profiles.Default.Windows
+	check(layouts[closed] == nil and layouts[currentClosed] == points, "a closed popout keeps its profile layout")
+	check(windows.MiniList.relativeTo == "ATTWindowROOT>UiMapID-2", "upgrade an anchor even if its target is closed")
+end
 
 -- The header starts expanded, and is as expanded after a reload as it was before it
 check(rebuilt.expanded == true, "the header starts expanded")

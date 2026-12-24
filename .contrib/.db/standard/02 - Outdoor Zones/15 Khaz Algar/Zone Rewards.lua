@@ -119,11 +119,11 @@ maproot(KHAZ_ALGAR, {
 		}),
 		i(244865, {	-- Pinnacle Cache (S3)
 			sym = {	-- [K'aresh Zone Rewards content]
-				{"select","mapID",KARESH},{"pop"},
+				{"select","UiMapID",KARESH},{"pop"},
 				{"where","headerID",ZONE_REWARDS},{"pop"},
 				{"where","headerID",ARMOR},{"finalize"},
 
-				{"select","mapID",KARESH},{"pop"},
+				{"select","UiMapID",KARESH},{"pop"},
 				{"where","headerID",ZONE_REWARDS},{"pop"},
 				{"where","headerID",WEAPONS},
 			},
@@ -131,11 +131,11 @@ maproot(KHAZ_ALGAR, {
 		}),
 		i(228361, {	-- Seasoned Adventurer's Cache (S1)
 			sym = {	-- [Khaz Algar Zone Rewards content]
-				{"select","mapID",KHAZ_ALGAR},{"pop"},
+				{"select","UiMapID",KHAZ_ALGAR},{"pop"},
 				{"where","headerID",ZONE_REWARDS},{"pop"},
 				{"where","headerID",ARMOR},{"finalize"},
 
-				{"select","mapID",KHAZ_ALGAR},{"pop"},
+				{"select","UiMapID",KHAZ_ALGAR},{"pop"},
 				{"where","headerID",ZONE_REWARDS},{"pop"},
 				{"where","headerID",WEAPONS},
 			},
@@ -147,13 +147,13 @@ maproot(KHAZ_ALGAR, {
 		}),
 		i(235639, {	-- Seasoned Adventurer's Cache (Undermine)
 			sym = {	-- [Undermine Zone Rewards content]
-				{"select","mapID",KHAZ_ALGAR},{"pop"},
-				{"where","mapID",UNDERMINE},{"pop"},
+				{"select","UiMapID",KHAZ_ALGAR},{"pop"},
+				{"where","UiMapID",UNDERMINE},{"pop"},
 				{"where","headerID",ZONE_REWARDS},{"pop"},
 				{"where","headerID",ARMOR},{"finalize"},
 
-				{"select","mapID",KHAZ_ALGAR},{"pop"},
-				{"where","mapID",UNDERMINE},{"pop"},
+				{"select","UiMapID",KHAZ_ALGAR},{"pop"},
+				{"where","UiMapID",UNDERMINE},{"pop"},
 				{"where","headerID",ZONE_REWARDS},{"pop"},
 				{"where","headerID",WEAPONS},
 			},

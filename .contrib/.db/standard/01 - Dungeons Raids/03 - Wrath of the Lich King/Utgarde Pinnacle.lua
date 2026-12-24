@@ -26,7 +26,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(286, {	-- Utgarde Pinnacle
-		mapID = UTGARDE_PINNACLE,
+		UiMapID = UTGARDE_PINNACLE,
 		coord = { 57.0, 47.0, HOWLING_FJORD },
 		timeline = { ADDED_3_0_2 },
 		maps = { UTGARDE_PINNACLE_FLOOR2 },

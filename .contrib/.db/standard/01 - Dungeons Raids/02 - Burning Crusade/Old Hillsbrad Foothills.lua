@@ -31,7 +31,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 2367,	-- Old Hillsbrad Foothills
 		-- #endif
-		mapID = CAVERNS_OF_TIME_OLD_HILLSBRAD_FOOTHILLS,
+		UiMapID = CAVERNS_OF_TIME_OLD_HILLSBRAD_FOOTHILLS,
 		coord = { 26.8, 36.8, CAVERNS_OF_TIME },
 		timeline = { ADDED_2_0_3 },
 		lvl = lvlsquish(63, 63, 15),

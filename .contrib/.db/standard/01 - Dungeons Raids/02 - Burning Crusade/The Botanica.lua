@@ -29,7 +29,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3847,	-- The Botanica
 		-- #endif
-		mapID = TEMPEST_KEEP_BOTANICA,
+		UiMapID = TEMPEST_KEEP_BOTANICA,
 		coord = { 71.74, 54.95, NETHERSTORM },	-- The Botanica, Netherstorm
 		timeline = { ADDED_2_0_3 },
 		lvl = lvlsquish(65, 65, 20),

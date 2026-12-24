@@ -20,7 +20,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 					i(204579),	-- Condensed Necromantic Magic
 				},
 				sym = {
-					{"select", "mapID", THE_FORBIDDEN_REACH },{"pop"},
+					{"select", "UiMapID", THE_FORBIDDEN_REACH },{"pop"},
 					{"where", "headerID", ZONE_REWARDS },{"pop"},
 					{"not", "itemID", 204276 },	-- Untapped Forbidden Knowledge (TODO: verify this exclusion)
 				},

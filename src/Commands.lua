@@ -457,9 +457,10 @@ AddSlashCommands({"att","allthethings","attc"}, function(cmd)
 	elseif cmd == "help" then
 		return app.ChatCommands.PrintHelp(args[1])
 	elseif cmd then
-		-- Special case for rendering a custom mapID in the Minilist
-		if cmd:sub(1, 6) == "mapid:" then
-			app.ToggleMiniListForCurrentZone(tonumber(cmd:sub(7)))
+		-- The old mapID command and the explicit UiMapID command both open the Mini List.
+		local mapID = cmd:match("^uimapid:(.*)$") or cmd:match("^mapid:(.*)$")
+		if mapID then
+			app.ToggleMiniListForCurrentZone(tonumber(mapID))
 			return true
 		end
 		-- Search for the Link in the database

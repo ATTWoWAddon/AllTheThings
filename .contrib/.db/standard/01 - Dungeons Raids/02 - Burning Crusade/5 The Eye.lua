@@ -18,7 +18,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 		-- #if BEFORE WRATH
 		attunement = { { "q", 10888 } },	-- Trial of the Naaru: Magtheridon
 		-- #endif
-		mapID = TEMPEST_KEEP_THE_EYE,
+		UiMapID = TEMPEST_KEEP_THE_EYE,
 		coord = { 73.73, 63.71, NETHERSTORM },	-- The Eye, Netherstorm
 		sharedLockout = 1,
 		isRaid = true,

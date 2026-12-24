@@ -2269,7 +2269,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					}),
 					i(191139, {	-- Tribute of the Enlightened Elders
 						sym = {
-							{"select","mapID",ZERETH_MORTIS},
+							{"select","UiMapID",ZERETH_MORTIS},
 							{"find","headerID",ZONE_REWARDS},{"pop"},
 							{"not","itemID",190336},	-- Thrumming Powerstone
 						},

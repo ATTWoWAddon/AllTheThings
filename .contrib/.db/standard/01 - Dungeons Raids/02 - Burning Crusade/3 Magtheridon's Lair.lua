@@ -8,7 +8,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3836,	-- Magtheridon's Lair
 		-- #endif
-		mapID = MAGTHERIDONS_LAIR,
+		UiMapID = MAGTHERIDONS_LAIR,
 		coord = { 47.51, 52.08, HELLFIRE_PENINSULA },	-- Magtheridon's Lair, Hellfire Peninsula
 		sharedLockout = 1,
 		isRaid = true,

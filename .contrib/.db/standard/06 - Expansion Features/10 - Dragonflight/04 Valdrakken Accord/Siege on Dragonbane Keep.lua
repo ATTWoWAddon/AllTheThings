@@ -27,7 +27,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					i(202142),	-- Dragonbane Keep Strongbox [RARE]
 					i(200072, {	-- Dragonbane Keep Strongbox [EPIC]
 						sym = {
-							{"select", "mapID",
+							{"select", "UiMapID",
 								DRAGON_ISLES,
 								THE_WAKING_SHORES,
 								OHNAHRAN_PLAINS,

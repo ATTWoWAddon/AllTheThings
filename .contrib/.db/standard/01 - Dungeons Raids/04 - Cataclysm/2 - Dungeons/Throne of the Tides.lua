@@ -23,7 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(65, {	-- Throne of the Tides
-		mapID = 322,
+		UiMapID = 322,
 		coord = { 71.00, 29.00, VASHJIR_ABYSSAL_DEPTHS },	-- Abyssal Depths, Vashj'ir
 		timeline = { ADDED_4_0_3 },
 		maps = { 323 },

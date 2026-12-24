@@ -25,7 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(271, {	-- Ahn'kahet: The Old Kingdom
-		mapID = AHNKAHET_THE_OLD_KINGDOM,
+		UiMapID = AHNKAHET_THE_OLD_KINGDOM,
 		coord = { 28.3, 51.6, DRAGONBLIGHT },
 		timeline = { ADDED_3_0_2 },
 		lvl = lvlsquish(68, 68, 15),

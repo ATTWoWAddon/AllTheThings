@@ -25,7 +25,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3717,	-- The Slave Pens
 		-- #endif
-		mapID = COILFANG_RESERVOIR_SLAVE_PENS,
+		UiMapID = COILFANG_RESERVOIR_SLAVE_PENS,
 		coord = { 48.95, 35.84, ZANGARMARSH },	-- The Slave Pens, Zangarmarsh
 		timeline = { ADDED_2_0_3 },
 		lvl = lvlsquish(59, 59, 10),

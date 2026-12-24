@@ -46,7 +46,8 @@ namespace ATT
 			ObjectData.Create("followerID", "follower", "_.CreateFollower", "f");
 			ObjectData.Create("missionID", "gm", "_.CreateGarrisonMission", "f");
 			ObjectData.Create("talentID", "gt", "_.CreateGarrisonTalent", "f");
-			ObjectData.Create<MapData>("mapID", "m", "_.CreateMap", "f");
+			// Keep the compact m(id) constructor keyed by the UI view, including dungeon floors.
+			ObjectData.Create<MapData>("UiMapID", "m", "_.CreateMap", "f");
 			ObjectData.Create("illusionID", "ill", "_.CreateIllusion", "f", "spellID", "type");
 			ObjectData.Create<RecipeData>("recipeID", "r", "_.CreateRecipe", "f", "spellID", "modID", "bonusID");
 			ObjectData.Create("azeriteessenceID", "aze", "_.CreateAzeriteEssence", "f");

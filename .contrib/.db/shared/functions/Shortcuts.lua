@@ -196,7 +196,7 @@
 ---@field altAchID? AchievementID # Alternate achievement ID used for the Horde variant.
 ---@field criteriaID? CriteriaID # Achievement criterion ID or legacy criterion index.
 ---@field factionID? FactionID # Reputation faction ID.
----@field mapID? UiMapID # UI map ID for a zone or map object.
+---@field UiMapID? UiMapID # Primary UI view for a zone, instance or map object.
 ---@field map? UiMapID # Legacy singular map field.
 ---@field maps? UiMapID[] # UI map IDs associated with this object.
 ---@field difficultyID? DifficultyID # Instance difficulty ID, including parser multi-difficulty IDs.
@@ -350,7 +350,7 @@
 
 --- UI map parser object used to group content for a zone or map.
 ---@class ATTMapObject: ATTObject
----@field mapID UiMapID # UI map ID represented by this object.
+---@field UiMapID UiMapID # UI map ID represented by this object.
 
 --- Currency parser object identified by a currency type ID.
 ---@class ATTCurrencyObject: ATTObject
@@ -2518,16 +2518,16 @@ inst = function(id, t)									-- Create an INSTANCE Object
 	-- #if BEFORE WRATH
 	-- Not yet supported in classic.
 	if t and (t.groups or t.g) then
-		-- Convert to a MAP ID.
-		if not t.mapID then
+		-- Use the first listed UI view only when the author supplied no primary view.
+		if not t.UiMapID then
 			if t.maps then
-				t.mapID = t.maps[1];
+				t.UiMapID = t.maps[1];
 				table.remove(t.maps, 1);
 				if #t.maps < 1 then
 					t.maps = nil;
 				end
 			else
-				--error("Instance Missing a MapID: " .. id);
+				--error("Instance Missing a UiMapID: " .. id);
 			end
 		end
 	end
@@ -2535,7 +2535,7 @@ inst = function(id, t)									-- Create an INSTANCE Object
 	return t;
 end
 
---- Creates a UI map object; achievement IDs must be placed on child objects.
+--- Creates a UI map object keyed by UiMapID. Place achievements on child objects.
 ---@param id UiMapID # UI map ID.
 ---@param t? ATTObject|ATTObjectArray # Optional object fields or an array of child objects.
 ---@return ATTMapObject # Map object identified by its UI map ID.
@@ -2546,7 +2546,7 @@ map = function(id, t)									-- Create a MAP Object
 			error("Do not attach 'achievementID' to a map.")
 		end
 	end
-	return struct("mapID", id, t);
+	return struct("UiMapID", id, t);
 end
 m = map;												-- Create a MAP Object (alternative shortcut)
 --- Create an MISSION Object.
@@ -3584,10 +3584,10 @@ root = function(category, g)							-- Create a ROOT CATEGORY Object
 	return o;
 end
 --- Registers a battleground map beneath the Battlegrounds header in the PvP root.
----@param mapID UiMapID # UI map ID of the battleground to register under the PvP root.
+---@param uiMapID UiMapID # UI map ID of the battleground to register under the PvP root.
 ---@param g? ATTObject|ATTObjectArray # Battleground map metadata or child objects.
-battleground = function(mapID, g)						-- Create a BATTLEGROUND in the PvP header.
-	root(ROOTS.PVP, n(BATTLEGROUNDS, { m(mapID, g) }));
+battleground = function(uiMapID, g)						-- Create a BATTLEGROUND in the PvP header.
+	root(ROOTS.PVP, n(BATTLEGROUNDS, { m(uiMapID, g) }));
 end
 --- Registers an instance under the Instances root.
 ---@param instID JournalInstanceID # Instance journal ID.

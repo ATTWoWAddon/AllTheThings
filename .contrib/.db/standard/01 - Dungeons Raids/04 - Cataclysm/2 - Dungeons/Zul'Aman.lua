@@ -27,7 +27,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_RISE_OF_THE_ZANDALARI, inst(77, {	-- Zul'Aman
-		mapID = ZULAMAN,
+		UiMapID = ZULAMAN,
 		coord = { 81.8, 64.3, GHOSTLANDS },	-- Zul'Aman, Ghostlands
 		_drop = { "isRaid" },	-- prevent merging isRaid from BC version
 		timeline = { ADDED_4_1_0 },

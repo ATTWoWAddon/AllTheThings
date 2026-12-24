@@ -11,8 +11,7 @@ namespace ATT
 	partial class Export
 	{
 		/// <summary>
-		/// The map data class.
-		/// This helper class acquires additional data from Wago to the constructor.
+		/// Enrich a UI map with pet and player levels from the matching UiMap and area records.
 		/// </summary>
 		public class MapData : ObjectData
 		{
@@ -43,7 +42,7 @@ namespace ATT
 			/// <param name="fields">The fields.</param>
 			public override void Build(Exporter builder, IDictionary<string, object> data, IList<string> fields)
 			{
-				if (data.TryGetValue("mapID", out long mapID))
+				if (data.TryGetValue("UiMapID", out long uiMapID))
 				{
 					if (data.TryGetValue("g", out List<object> g))
 					{
@@ -78,7 +77,7 @@ namespace ATT
 					}
 
 					// If we have a pet battle level available in Wago, let's apply it!
-					if (!data.ContainsKey("petBattleLvl") && WagoData.TryGetUiMapIDAssociations<UiMapAssignment>(mapID, out var associations))
+					if (!data.ContainsKey("petBattleLvl") && WagoData.TryGetUiMapIDAssociations<UiMapAssignment>(uiMapID, out var associations))
 					{
 						foreach (var association in associations)
 						{
@@ -94,7 +93,7 @@ namespace ATT
 					}
 
 					// If we have a level requirement in Wago, let's apply that!
-					if (WagoData.TryGetValue<UiMap>(mapID, out var uiMap))
+					if (WagoData.TryGetValue<UiMap>(uiMapID, out var uiMap))
 					{
 						if (uiMap.ContentTuningID > 0 && WagoData.TryGetValue<ContentTuning>(uiMap.ContentTuningID, out var tuning))
 						{

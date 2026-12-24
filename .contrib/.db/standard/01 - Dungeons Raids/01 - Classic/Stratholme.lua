@@ -78,7 +78,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		-- #endif
 		zoneTextAreaID = 2017,	-- Stratholme
 		-- #if BEFORE 4.0.3
-		mapID = STRATHOLME,
+		UiMapID = STRATHOLME,
 		maps = { 318 },	-- Stratholme (OLD)
 		-- #endif
 		lvl =
@@ -633,7 +633,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(MAIN_GATE, {
 				-- #if AFTER 4.0.3
-				mapID = STRATHOLME,	-- Main Gate
+				UiMapID = STRATHOLME,	-- Main Gate
 				sym = {
 					{"select","instanceID",236},{"pop"},	-- Select the overall Stratholme instance
 					{"contains","headerID",ACHIEVEMENTS,QUESTS,ZONE_DROPS},	-- Select the common Achievements/Quests/Zone Drops
@@ -966,7 +966,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(SERVICE_ENTRANCE, {
 				provider = { "o", 175369 },	-- Elders' Square Service Entrance
 				-- #if AFTER 4.0.3
-				mapID = 318,	-- Service Entrance
+				UiMapID = 318,	-- Service Entrance
 				sym = {
 					{ "select", "instanceID", 236 }, { "pop" },						-- Select the overall Stratholme instance
 					{ "contains", "headerID", ACHIEVEMENTS, QUESTS, ZONE_DROPS },	-- Select the common Achievements/Quests/Zone Drops

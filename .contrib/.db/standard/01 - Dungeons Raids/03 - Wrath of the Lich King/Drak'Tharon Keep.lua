@@ -23,7 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(273, {	-- Drak'Tharon Keep
-		mapID = DRAKTHARON_KEEP,
+		UiMapID = DRAKTHARON_KEEP,
 		coord = { 28.6, 86.9, ZULDRAK },
 		timeline = { ADDED_3_0_2 },
 		maps = { DRAKTHARON_KEEP_FLOOR2 },

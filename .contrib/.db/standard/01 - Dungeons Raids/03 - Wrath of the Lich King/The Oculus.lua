@@ -23,7 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(282, {	-- The Oculus
-		mapID = THE_OCULUS,
+		UiMapID = THE_OCULUS,
 		coord = { 28.1, 28.1, BOREAN_TUNDRA },
 		timeline = { ADDED_3_0_2 },
 		maps = { THE_OCULUS_FLOOR2, THE_OCULUS_FLOOR3, THE_OCULUS_FLOOR4, THE_OCULUS_FLOOR5 },

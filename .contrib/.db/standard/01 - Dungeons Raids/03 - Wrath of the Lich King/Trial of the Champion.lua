@@ -43,7 +43,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_THREE, {
 	inst(284, {	-- Trial of the Champion
-		mapID = TRIAL_OF_THE_CHAMPION,
+		UiMapID = TRIAL_OF_THE_CHAMPION,
 		coord = { 74.0, 20.9, ICECROWN },
 		timeline = { ADDED_3_2_0 },
 		lvl = lvlsquish(75, 75, 25),

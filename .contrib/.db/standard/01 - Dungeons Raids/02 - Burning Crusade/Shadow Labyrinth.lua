@@ -27,7 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3789,	-- Shadow Labyrinth
 		-- #endif
-		mapID = AUCHINDOUN_SHADOW_LABYRINTH,
+		UiMapID = AUCHINDOUN_SHADOW_LABYRINTH,
 		coord = { 39.63, 73.55, TEROKKAR_FOREST },	-- Shadow Labyrinth, Terokkar Forest
 		-- #if BEFORE CATA
 		attunement = { { "i", 27991 } },	-- Shadow Labyrinth Key

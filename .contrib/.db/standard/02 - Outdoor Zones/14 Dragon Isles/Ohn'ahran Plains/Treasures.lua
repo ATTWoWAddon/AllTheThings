@@ -19,7 +19,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				coord = { 56.0, 78.7, OHNAHRAN_PLAINS },
 				isWeekly = true,
 				sym = {
-					{"select","mapID",DRAGON_ISLES,},{"pop"},
+					{"select","UiMapID",DRAGON_ISLES,},{"pop"},
 					{"where","headerID", ZONE_REWARDS},{"pop"},
 					SYM.SUB.INVTYPE_ALL_SLOTS,
 					{"select", "itemID",

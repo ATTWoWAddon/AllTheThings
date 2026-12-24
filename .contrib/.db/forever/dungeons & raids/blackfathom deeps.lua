@@ -6,7 +6,7 @@ instanceroot(227, {	-- Blackfathom Deeps
 	icon = 136325,
 	zoneTextAreaID = 719,	-- Blackfathom Deeps
 	coord = { 14.0, 11.1, MAP.ASHENVALE },
-	mapID = MAP.BLACKFATHOM_DEEPS,
+	UiMapID = MAP.BLACKFATHOM_DEEPS,
 	lvl = 19,
 	groups = {
 		n(ZONE_DROPS, {

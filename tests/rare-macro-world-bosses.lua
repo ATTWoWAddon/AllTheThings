@@ -25,7 +25,7 @@ local function list(build)
 		results[#results + 1] = o	-- (its coords are in the zone)
 		return o
 	end
-	local zone = add(nil, { key = "mapID", mapID = ZONE })
+	local zone = add(nil, { key = "UiMapID", UiMapID = ZONE })
 	results[1] = zone
 	npc(add(zone, { key = "headerID", headerID = RARES }), 1)
 	npc(add(zone, { key = "headerID", headerID = OTHER }), 2)
@@ -41,7 +41,7 @@ local function list(build)
 		HeaderConstants = { RARES = RARES, WORLD_BOSSES = WORLD_BOSSES },
 		AddEventHandler = function() end,
 		EachID = function() return function() end end,
-		SearchForField = function(field, id) return field == "mapID" and id == ZONE and results or nil end,
+		SearchForField = function(field, id) return field == "UiMapID" and id == ZONE and results or nil end,
 	}
 	local env = setmetatable({ C_Timer = {}, tinsert = table.insert }, { __index = _G })
 	local GetRaresForMap = setfenv(assert(loadstring(source)), env)("AllTheThings", app)

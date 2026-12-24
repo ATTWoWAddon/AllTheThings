@@ -4,7 +4,7 @@ local L = _.L;
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,artifact,campsite,cat,cd,cl,cq,crit,cs,cu,de,en,ens,exp,faction,flt,follower,fp,gb,gm,h,heir,hqt,hqtbr,i,ill,m,mm,mnt,n,o,p,prof,q,qo,r,rfl,s,sp,title,toy=_.CreateAchievement,_.CreateHeader,_.CreateArtifact,_.CreateWarbandScene,_.CreateCategory,_.CreateConduit,_.CreateCharacterClass,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateCurrencyClass,_.CreateDecor,_.CreateEnsemble,_.CreateEnsembleSpell,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFollower,_.CreateFlightPath,_.CreateGarrisonBuilding,_.CreateGarrisonMission,_.CreateCustomHeader,_.CreateHeirloom,_.CreateHQT,_.CreateHQTBonusRep,_.CreateItem,_.CreateIllusion,_.CreateMap,_.CreateMountMod,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateRuneforgeLegendary,_.CreateItemSource,_.CreateSpell,_.CreateTitle,_.CreateToy;
 categories.Zones=
-h(-732,{mapID=947,SortPriority=10,g={
+h(-732,{SortPriority=10,UiMapID=947,g={
 h(-12,{awp=30002,g={
 ach(973),
 ach(974),
@@ -76416,7 +76416,7 @@ q(44993,{lvl=45,pb=1,qg=115787,r=1,sourceQuest=44990}),
 q(45006,{lvl=45,pb=1,qg=115787,sourceQuest=45004})}})}}),
 h(-28,{
 q(42420,{isWorldQuest=1,qg=107376,g={
-i(157825,{b=1,spellID=263151,sym={{"select","itemID",141592},{"finalize"},{"select","mapID",630},{"find","headerID",-64},{"pop"}},g={
+i(157825,{b=1,spellID=263151,sym={{"select","itemID",141592},{"finalize"},{"select","UiMapID",630},{"find","headerID",-64},{"pop"}},g={
 r(235705,{b=1,itemID=144316,lvl=10,requireSkill=333,skillID=2487})}}),
 i(137563,{b=1,sym={{"select","itemID",157825}},u=2}),
 i(146750,{b=1,spellID=242113,sym={{"select","itemID",157825}},u=2}),
@@ -76433,7 +76433,7 @@ toy(147843,{b=1}),
 i(151462,{awp=70205,b=1,rwp=80001,u=2})}}),
 i(146902,{b=1,spellID=243133,sym={{"select","itemID",152107},{"pop"}},u=2})}}),
 q(42422,{qg=107379,repeatable=1,g={
-i(157827,{b=1,spellID=263153,sym={{"select","itemID",141592},{"finalize"},{"select","mapID",630},{"find","headerID",-64},{"pop"}}}),
+i(157827,{b=1,spellID=263153,sym={{"select","itemID",141592},{"finalize"},{"select","UiMapID",630},{"find","headerID",-64},{"pop"}}}),
 i(137565,{b=1,sym={{"select","itemID",157827}},u=2}),
 i(146752,{b=1,spellID=242321,sym={{"select","itemID",157827}},u=2}),
 i(151469,{b=1,spellID=246757,sym={{"select","itemID",157827}},u=2}),
@@ -78792,7 +78792,7 @@ q(44971,{lvl=45,pb=1,qg=115784,r=1,sourceQuest=44948}),
 q(44958,{lvl=45,pb=1,qg=115784,sourceQuest=44957})}})}}),
 h(-28,{
 q(42233,{isWorldQuest=1,qg=106902,g={
-i(157823,{b=1,spellID=263149,sym={{"select","itemID",141592},{"finalize"},{"select","mapID",650},{"find","headerID",-64},{"pop"}},g={
+i(157823,{b=1,spellID=263149,sym={{"select","itemID",141592},{"finalize"},{"select","UiMapID",650},{"find","headerID",-64},{"pop"}},g={
 r(235704,{b=1,itemID=144313,lvl=10,requireSkill=333,skillID=2487})}}),
 i(137561,{b=1,sym={{"select","itemID",157823}},u=2}),
 i(154904,{b=1,spellID=257631,sym={{"select","itemID",157823}},u=2}),
@@ -80611,7 +80611,7 @@ q(44975,{lvl=45,pb=1,qg=115785,r=1,sourceQuest=44973}),
 q(44981,{lvl=45,pb=1,qg=115785,sourceQuest=44980})}})}}),
 h(-28,{
 q(42234,{isWorldQuest=1,qg=106904,g={
-i(157824,{b=1,spellID=263150,sym={{"select","itemID",141592},{"finalize"},{"select","mapID",634},{"find","headerID",-64},{"pop"}},g={
+i(157824,{b=1,spellID=263150,sym={{"select","itemID",141592},{"finalize"},{"select","UiMapID",634},{"find","headerID",-64},{"pop"}},g={
 r(235703,{b=1,itemID=144310,lvl=10,requireSkill=333,skillID=2487})}}),
 i(154905,{b=1,spellID=257632,sym={{"select","itemID",157824}},u=2}),
 i(151466,{b=1,spellID=246760,sym={{"select","itemID",157824}},u=2}),
@@ -82029,7 +82029,7 @@ p(1807,{description="Found in Felsoul Hold. May be elusive, shares spawn with Th
 crit(33135,{achID=11233,id=29,pb=1})}})}}),
 h(-28,{
 q(42421,{isWorldQuest=1,qgs={97140,115736},g={
-i(157826,{b=1,spellID=263152,sym={{"select","itemID",141592},{"finalize"},{"select","mapID",680},{"find","headerID",-64},{"pop"}},g={
+i(157826,{b=1,spellID=263152,sym={{"select","itemID",141592},{"finalize"},{"select","UiMapID",680},{"find","headerID",-64},{"pop"}},g={
 i(140495,{b=1}),
 s(81403,140013,{b=1,f=7,loc=41,lvl=40})}}),
 i(154907,{b=1,spellID=257634,sym={{"select","itemID",157826}},u=2}),
@@ -83934,7 +83934,7 @@ p(1737,{description="May be difficult to find. Can be found in the grassy area i
 crit(33120,{achID=11233,id=14,pb=1})}})}}),
 h(-28,{
 q(42170,{isWorldQuest=1,qg=106901,g={
-i(157822,{b=1,spellID=263148,sym={{"select","itemID",141592},{"finalize"},{"select","mapID",641},{"find","headerID",-64},{"pop"}},g={
+i(157822,{b=1,spellID=263148,sym={{"select","itemID",141592},{"finalize"},{"select","UiMapID",641},{"find","headerID",-64},{"pop"}},g={
 r(235706,{b=1,itemID=144319,lvl=10,requireSkill=333,skillID=2487}),
 p(1803,{itemID=130167,npcID=99389,spellID=195369})}}),
 i(154903,{b=1,spellID=257630,sym={{"select","itemID",157822}},u=2}),
@@ -85842,7 +85842,7 @@ i(153210,{b=1,cost={{"c",1508,650}},f=55,lvl=45,spellID=254777,sym={{"sub","legi
 i(153205,{b=1,cost={{"c",1508,650}},f=55,lvl=45,spellID=254778,sym={{"sub","legion_relinquished",{"INVTYPE_WAIST"},2,4,5,6,7}}}),
 i(153212,{b=1,cost={{"c",1508,650}},f=55,lvl=45,spellID=254779,sym={{"sub","legion_relinquished",{"INVTYPE_LEGS"},2,4,5,6,7}}}),
 i(153207,{b=1,cost={{"c",1508,650}},f=55,lvl=45,spellID=254780,sym={{"sub","legion_relinquished",{"INVTYPE_FEET"},2,4,5,6,7}}}),
-i(153214,{b=1,cost={{"c",1508,650}},f=55,lvl=45,spellID=254781,sym={{"sub","legion_relinquished",{"INVTYPE_FINGER"}},{"select","mapID",619},{"find","headerID",-92},{"pop"}}}),
+i(153214,{b=1,cost={{"c",1508,650}},f=55,lvl=45,spellID=254781,sym={{"sub","legion_relinquished",{"INVTYPE_FINGER"}},{"select","UiMapID",619},{"find","headerID",-92},{"pop"}}}),
 i(153216,{b=1,cost={{"c",1508,650}},f=55,lvl=45,spellID=254782,sym={{"sub","legion_relinquished",{"INVTYPE_TRINKET"}}},g={
 i(136736,{b=1,f=53,lvl=40}),
 i(134322,{b=1,f=53,lvl=40}),
@@ -85896,7 +85896,7 @@ q(48600,{c={1,2,3,4,5,6,7,8,9,10,11,12},coords={8310397002630,8830458002490},lvl
 q(48870,{cost={{"i",152991,1},{"i",152992,1},{"i",152993,1}},description="You need to collect three bones from various locations around the zone. After you have done the initial collection and summoning process, you can always summon the rare.\n\nYou must have |cFFFFFFFFCall of the Devourer|r in your inventory to be able to see the bones.",g={
 qo(1,{crs={126171,126193},providers={{"i",152786}}})}})}),
 h(-46,{
-n(127090,{coords=8850736007180,isDaily=1,questID=48817,sym={{"select","mapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},g={
+n(127090,{coords=8850736007180,isDaily=1,questID=48817,sym={{"select","UiMapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},g={
 s(90897,153324,{b=1,f=8,lvl=45}),
 crit(37611,{achID=12078,id=56})}}),
 n(127096,{coords=8850760005620,isDaily=1,questID=48818,g={
@@ -85926,7 +85926,7 @@ crit(37608,{achID=12078,id=59})}}),
 n(126254,{coords=8850626005440,isDaily=1,questID=48813,g={
 i(153113,{f=55,lvl=40,spellID=254344}),
 crit(37612,{achID=12078,id=55})}}),
-n(122947,{coords=8850576003360,isDaily=1,questID=49240,sym={{"select","mapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
+n(122947,{coords=8850576003360,isDaily=1,questID=49240,sym={{"select","UiMapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
 s(90904,153327,{b=1,f=20,lvl=45}),
 crit(37658,{achID=12078,id=8})}}),
 n(127705,{coords={8850655002660,8850666001780},cost={{"i",153013,1},{"i",152999,100}},cr=126073,description="Collect 100 |cFFFFD700Imp Meat|r from Felspawn Imps and combine them to create a |cFFFFD700Disgusting Feast|r. Place the feast at the cave's northern fel pool to summon the rare.",isDaily=1,modelScale=0.63,questID=48970,g={
@@ -85952,7 +85952,7 @@ crit(37607,{achID=12078,id=60})}}),
 n(126115,{coords=8850664005420,description="Inside the cave.",isDaily=1,questID=48811,g={
 i(153113,{f=55,lvl=40,spellID=254344}),
 crit(37648,{achID=12078,id=19})}}),
-n(127300,{coords=8850556002180,isDaily=1,questID=48824,sym={{"select","mapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},g={
+n(127300,{coords=8850556002180,isDaily=1,questID=48824,sym={{"select","UiMapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},g={
 s(90888,153319,{b=1,f=24,lvl=45}),
 crit(37614,{achID=12078,id=53})}}),
 n(126199,{coords=8850530003660,isDaily=1,questID=48810,g={
@@ -85961,7 +85961,7 @@ crit(37649,{achID=12078,id=18})}}),
 n(127291,{coords=8850532002840,isDaily=1,questID=48822,g={
 i(153113,{f=55,lvl=40,spellID=254344}),
 crit(37613,{achID=12078,id=54})}}),
-n(127118,{coords=8850516005460,isDaily=1,questID=48820,sym={{"select","mapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},g={
+n(127118,{coords=8850516005460,isDaily=1,questID=48820,sym={{"select","UiMapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},g={
 s(90881,153312,{b=1,f=26,lvl=45}),
 crit(37605,{achID=12078,id=2})}}),
 n(126338,{coords=8850616006500,isDaily=1,modelScale=0.65,questID=48814,g={
@@ -86001,7 +86001,7 @@ s(90823,153285,{b=1,f=4,loc=41,lvl=45}),
 crit(37960,{achID=12074,id=22})}}),
 o(277208,{coords=8850757005260,questID=49021,g={
 crit(37699,{achID=12074,id=16})}}),
-o(273519,{sym={{"select","mapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},type="AsGenericObjectContainer",g={
+o(273519,{sym={{"select","UiMapID",885},{"find","headerID",-55},{"find","filterID",4},{"pop"}},type="AsGenericObjectContainer",g={
 s(90991,152857,{b=1,f=25,lvl=40}),
 s(90922,153344,{b=1,f=7,loc=43,lvl=45}),
 s(90918,153340,{b=1,f=7,loc=42,lvl=45}),
@@ -86626,18 +86626,18 @@ follower(1056,{collectible=false,u=5})}})}})}),
 h(-63,{
 i(152575,{b=1,coords=8300712006420,crs={122835,123130},sourceQuest=48460})}),
 h(-46,{
-n(124775,{coords=8300450005880,isDaily=1,questID=48564,sym={{"select","mapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
+n(124775,{coords=8300450005880,isDaily=1,questID=48564,sym={{"select","UiMapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
 s(90782,153255,{b=1,f=23,lvl=45}),
 crit(37642,{achID=12078,id=25})}}),
 n(122912,{coords=8300336007520,isDaily=1,questID=48562,g={
 i(153113,{f=55,lvl=40,spellID=254344}),
 crit(37644,{achID=12078,id=23})}}),
-n(122911,{coords=8300392005940,isDaily=1,questID=48563,sym={{"select","mapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
+n(122911,{coords=8300392005940,isDaily=1,questID=48563,sym={{"select","UiMapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
 s(90850,153299,{b=1,f=25,lvl=45}),
 crit(37643,{achID=12078,id=24})}}),
 n(125820,{coords=8300422007000,isDaily=1,questID=48666,g={
 crit(37650,{achID=12078,id=17})}}),
-n(125824,{coords=8330386003940,isDaily=1,questID=48561,sym={{"select","mapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
+n(125824,{coords=8330386003940,isDaily=1,questID=48561,sym={{"select","UiMapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
 s(90885,153316,{b=1,f=26,lvl=45}),
 crit(37646,{achID=12078,id=21})}}),
 n(126419,{coords=8300710003240,isDaily=1,modelScale=0.63,questID=48667,g={
@@ -86648,12 +86648,12 @@ crit(37659,{achID=12078,id=9})}}),
 n(123464,{coords=8300530003100,isDaily=1,modelScale=0.8,questID=48565,g={
 toy(153124,{b=1}),
 crit(37641,{achID=12078,id=26})}}),
-n(123689,{coords=8300554008040,isDaily=1,questID=48628,sym={{"select","mapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
+n(123689,{coords=8300554008040,isDaily=1,questID=48628,sym={{"select","UiMapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
 s(90924,153329,{b=1,f=20,lvl=45}),
 crit(37655,{achID=12078,id=5})}}),
 n(125479,{coords=8300702008160,isDaily=1,questID=48665,g={
 crit(37651,{achID=12078,id=16})}}),
-n(124804,{coords=8300696005680,isDaily=1,questID=48664,sym={{"select","mapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
+n(124804,{coords=8300696005680,isDaily=1,questID=48664,sym={{"select","UiMapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},g={
 s(90803,153263,{b=1,f=21,lvl=45}),
 crit(37653,{achID=12078,id=14})}}),
 n(125388,{coords=8300610002060,isDaily=1,questID=48629,g={
@@ -86683,7 +86683,7 @@ crit(37594,{achID=12074,id=3})}}),
 o(277344,{coords=8300559007420,description="Use |cFFFFD700Shroud of Arcane Echoes|r to open the chest.",questID=49156,g={
 s(90821,153283,{b=1,f=4,loc=42,lvl=45}),
 crit(37959,{achID=12074,id=21})}}),
-o(271849,{sym={{"select","mapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},type="AsGenericObjectContainer",g={
+o(271849,{sym={{"select","UiMapID",830},{"find","headerID",-55},{"find","filterID",7},{"pop"}},type="AsGenericObjectContainer",g={
 s(90991,152857,{b=1,f=25,lvl=40}),
 de(28632,{awp=120105,itemID=282164,spellID=1313091}),
 o(271849,{coords={8300527007600,8300531007310,8300552008110,8300562008050,8300568007220,8300582007180,8300585007980,8300593007330,8300603007610},isDaily=1,questID=47753,type="AsSubGenericObject"}),
@@ -86898,8 +86898,8 @@ i(166300,{b=1,g={
 toy(166879,{b=1}),
 r(284294,{b=1,itemID=166279,lvl=10,requireSkill=773,skillID=2507})}})}}),
 q(50599,{coords=11610675202156,isWorldQuest=1,qg=135808,r=2,g={
-i(165869,{b=1,sym={{"select","itemID",157996},{"finalize"},{"select","mapID",895},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
-i(165867,{b=1,sym={{"select","mapID",876},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
+i(165869,{b=1,sym={{"select","itemID",157996},{"finalize"},{"select","UiMapID",895},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
+i(165867,{b=1,sym={{"select","UiMapID",876},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
 i(163857,{b=1,sym={{"sub","bfa_azerite_armor_chest"}}})}}),
 q(54458,{awp=80100,coords=11610675202156,minReputation={2160,42000},qg=135808,r=2,repeatable=1,g={
 i(166295,{b=1,g={
@@ -88642,8 +88642,8 @@ p(2386,{coords=8960274007220,npcID=143045,pb=1,g={
 crit(41287,{achID=12930,id=14,pb=1})}})}}),
 h(-28,{
 q(50600,{isWorldQuest=1,qg=135815,r=2,g={
-i(165870,{b=1,sym={{"select","mapID",896},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
-i(165867,{b=1,sym={{"select","mapID",876},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
+i(165870,{b=1,sym={{"select","UiMapID",896},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
+i(165867,{b=1,sym={{"select","UiMapID",876},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
 i(163857,{b=1,sym={{"sub","bfa_azerite_armor_chest"}}})}}),
 q(54456,{awp=80100,minReputation={2161,42000},qg=135815,r=2,repeatable=1,g={
 i(166297,{b=1,g={
@@ -91343,8 +91343,8 @@ r(290473,{b=1,itemID=166807,lvl=10,requireSkill=185,skillID=2541}),
 r(287112,{b=1,itemID=166264,lvl=10,requireSkill=185,skillID=2541})}})}}),
 q(50604,{coords=9420405403641,isWorldQuest=1,qg=135793,sym={{"select","itemID",165680,165679,165683,165678,165661,165660,165662,165666,165667,165665,165664}}}),
 q(50601,{coords=9420592906933,isWorldQuest=1,qg=135800,r=2,g={
-i(165868,{b=1,sym={{"select","mapID",942},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
-i(165867,{b=1,sym={{"select","mapID",876},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
+i(165868,{b=1,sym={{"select","UiMapID",942},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
+i(165867,{b=1,sym={{"select","UiMapID",876},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
 i(163857,{b=1,sym={{"sub","bfa_azerite_armor_chest"}}})}}),
 q(54457,{awp=80100,coords=9420592906933,isDaily=1,minReputation={2162,42000},qg=135800,r=2,g={
 i(166294,{b=1,spellID=287671,g={
@@ -94612,8 +94612,8 @@ q(54462,{awp=80100,coords=11640670707144,minReputation={2103,42000},qg=131287,r=
 i(166292,{b=1,g={
 toy(166701,{b=1})}})}}),
 q(50598,{coords=11640670707144,isWorldQuest=1,qg=131287,r=1,g={
-i(165866,{b=1,sym={{"select","mapID",862},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
-i(165863,{b=1,sym={{"select","mapID",875},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
+i(165866,{b=1,sym={{"select","UiMapID",862},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
+i(165863,{b=1,sym={{"select","UiMapID",875},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
 i(163857,{b=1,sym={{"sub","bfa_azerite_armor_chest"}}})}})}),
 h(-31,{
 faction(2157,{r=1,g={
@@ -96145,8 +96145,8 @@ i(166282,{b=1,g={
 toy(166308,{b=1,lvl=10}),
 p(2567,{b=1,itemID=166716,npcID=149372,spellID=289622})}})}}),
 q(50602,{coords=8630391107947,isWorldQuest=1,qg=135459,r=1,g={
-i(165865,{b=1,sym={{"select","mapID",863},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
-i(165863,{b=1,sym={{"select","mapID",875},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
+i(165865,{b=1,sym={{"select","UiMapID",863},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
+i(165863,{b=1,sym={{"select","UiMapID",875},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
 i(163857,{b=1,sym={{"sub","bfa_azerite_armor_chest"}}})}})}),
 h(-30,{
 exp(9049),
@@ -97517,8 +97517,8 @@ i(166290,{b=1,g={
 toy(166703,{b=1}),
 toy(166880,{b=1})}})}}),
 q(50603,{coords=8640566804974,isWorldQuest=1,qg=135804,r=1,g={
-i(165864,{b=1,sym={{"select","mapID",864},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
-i(165863,{b=1,sym={{"select","mapID",875},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
+i(165864,{b=1,sym={{"select","UiMapID",864},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_CLOAK"}}}),
+i(165863,{b=1,sym={{"select","UiMapID",875},{"find","headerID",-64},{"extract","itemID"},{"invtype","INVTYPE_2HWEAPON","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_HOLDABLE","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND"}}}),
 i(163857,{b=1,sym={{"sub","bfa_azerite_armor_chest"}}})}})}),
 h(-30,{
 exp(8855),
@@ -104102,7 +104102,7 @@ s(113517,181211,{b=1,f=20,lvl=60}),
 s(113523,181219,{b=1,f=23,lvl=60}),
 s(113520,181214,{b=1,f=25,lvl=60}),
 i(181549,{b=1,spellID=336456})}}),
-q(65033,{awp=90105,coords=16700347005650,customCollect={"SL_SKIP"},isDaily=1,lvl={50,59},pvp=1,qg=174922,sourceQuest=65032,sym={{"select","mapID",1533},{"find","headerID",-64},{"finalize"},{"select","mapID",1536},{"find","headerID",-64},{"finalize"},{"select","mapID",1565},{"find","headerID",-64},{"finalize"},{"select","mapID",1525},{"find","headerID",-64},{"finalize"},{"merge"},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET"}}}),
+q(65033,{awp=90105,coords=16700347005650,customCollect={"SL_SKIP"},isDaily=1,lvl={50,59},pvp=1,qg=174922,sourceQuest=65032,sym={{"select","UiMapID",1533},{"find","headerID",-64},{"finalize"},{"select","UiMapID",1536},{"find","headerID",-64},{"finalize"},{"select","UiMapID",1565},{"find","headerID",-64},{"finalize"},{"select","UiMapID",1525},{"find","headerID",-64},{"finalize"},{"merge"},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET"}}}),
 q(64850,{awp=90105,coords=19110355004690,customCollect={"SL_SKIP"},isDaily=1,lc={1,"lvl",60},lvl=50,qg=181328,sourceQuest=64849,g={
 qo(1,{providers={{"n",151329},{"n",151331},{"n",153165},{"n",153174},{"n",155250},{"n",155251},{"n",156239},{"n",169859},{"n",185009},{"n",185017},{"n",185021},{"n",185025}}})}}),
 q(62776,{coords=15650492005220,customCollect={"SL_SKIP"},lvl=50,qg=172431,sourceQuest=62763}),
@@ -112992,7 +112992,7 @@ qo(1,{coords=19700658004580,providers={{"n",182563}}}),
 qo(2,{coords={19700642004810,19700651004580,19700652004380,19700654004240,19700664004380,19700664004520},providers={{"i",187996},{"o",373479}}})}}),
 q(66042,{coords=19700350006480,isWeekly=1,lvl=60,qg=181183,sourceQuest=65305,g={
 qo(1,{providers={{"n",178229},{"n",178508},{"n",178778},{"n",179043},{"n",180424},{"n",180917},{"n",181360},{"n",183646},{"n",183737},{"n",183746},{"n",183748},{"n",183927}}}),
-i(191139,{b=1,f=55,sym={{"select","mapID",1970},{"find","headerID",-64},{"pop"},{"not","itemID",190336}},g={
+i(191139,{b=1,f=55,sym={{"select","UiMapID",1970},{"find","headerID",-64},{"pop"},{"not","itemID",190336}},g={
 cq(65482,{b=1,itemID=189716,spellID=366298}),
 i(189462,{b=1,spellID=364521})}})}})}),
 h(-46,{
@@ -113439,17 +113439,17 @@ cq(65474,{b=1,itemID=189710,spellID=366282})}})}),
 h(-58,{
 n(185713,{coords=19700352006570,g={
 i(191036,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368920,sym={{"select","itemID",190389,190726,190374,190390,190597,190602,190582}}}),
-i(190763,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368099,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_WAIST"}}}),
-i(190762,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368098,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_FEET"}}}),
-i(190761,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368096,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_WRIST"}}}),
+i(190763,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368099,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_WAIST"}}}),
+i(190762,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368098,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_FEET"}}}),
+i(190761,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368096,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_WRIST"}}}),
 i(191037,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368921,sym={{"select","itemID",188106}}}),
-i(190760,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368095,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_CHEST","INVTYPE_ROBE"}}}),
-i(190759,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368094,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_CLOAK"}}}),
-i(190758,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368093,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_HAND"}}}),
-i(190757,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368092,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_HEAD"}}}),
-i(190756,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368090,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_LEGS"}}}),
+i(190760,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368095,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_CHEST","INVTYPE_ROBE"}}}),
+i(190759,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368094,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_CLOAK"}}}),
+i(190758,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368093,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_HAND"}}}),
+i(190757,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368092,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_HEAD"}}}),
+i(190756,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368090,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_LEGS"}}}),
 i(190764,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368100,sym={{"select","itemID",188053,188044,188106,188045}}}),
-i(190755,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368089,sym={{"select","mapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_SHOULDER"}}}),
+i(190755,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368089,sym={{"select","UiMapID",1970},{"find","headerID",-63},{"pop"},{"extract","itemID"},{"invtype","INVTYPE_SHOULDER"}}}),
 i(190741,{cost={{"c",1813,500}},f=55,lvl=60,spellID=368069,sym={{"select","itemID",188041,188056,188040,188042,188043,188051,188039,188047,188046,188038,188050,188049,188048}}})}}),
 n(185587,{coords=19700606005100,g={
 s(168499,188054,{b=1,cost={{"i",190189,160}},f=3,lvl=60,modID=28}),
@@ -113932,7 +113932,7 @@ r(429945,{learnedAt=80,requireSkill=333,skillID=2825,u=2})}}),
 i(217109,{b=1,f=55,lvl=70,u=2}),
 i(211515,{b=1,spellID=429921,u=2})}})}),
 h(-47,{
-i(200073,{b=1,f=55,lvl=60,rwp=100206,sym={{"select","itemID",201458,201460,201055,201455,201456,201054,201048,201053,201050,201461,201457,201049,201056,201459,201051,201052},{"select","mapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"}},u=2,g={
+i(200073,{b=1,f=55,lvl=60,rwp=100206,sym={{"select","itemID",201458,201460,201055,201455,201456,201054,201048,201053,201050,201461,201457,201049,201056,201459,201051,201052},{"select","UiMapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"}},u=2,g={
 i(202171,{b=1,u=2}),
 i(202172,{b=1,u=2})}}),
 i(201921,{b=2,description="This is only awarded if your character is currently max Renown with this reputation.",f=55,factionID=2507,minReputation={2507,25},repeatable=1,rwp=100206,spellID=395658,u=2}),
@@ -116842,7 +116842,7 @@ r(414988,{b=1,itemID=210172,requireSkill=333,skillID=2825}),
 mm(203315,{b=1,questID=73803}),
 mm(203332,{b=1,questID=73821}),
 mm(203357,{b=1,questID=73849})}),
-o(408720,{sym={{"select","mapID",2200},{"pop"},{"where","headerID",-63},{"select","objectID",408719},{"pop"}}})}),
+o(408720,{sym={{"select","UiMapID",2200},{"pop"},{"where","headerID",-63},{"select","objectID",408719},{"pop"}}})}),
 h(-58,{
 n(208170,{coords=22000496006280,g={
 r(429149,{b=1,itemID=211399,requireSkill=773,skillID=2828})}}),
@@ -118177,7 +118177,7 @@ h(-56,{
 o(380860,{coords=20230735005620,questID=70402,g={
 toy(200869,{b=1}),
 crit(54709,{achID=16299,id=4})}}),
-o(381981,{coords=20230560007870,isWeekly=1,providers={{"o",381712}},questID=71033,sym={{"select","mapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"},{"select","itemID",201028,201027,201031,201034,201030,201025,201029,201024,201032,201382,201384,201381,201380,201385,201383,201442,201443}}}),
+o(381981,{coords=20230560007870,isWeekly=1,providers={{"o",381712}},questID=71033,sym={{"select","UiMapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"},{"select","itemID",201028,201027,201031,201034,201030,201025,201029,201024,201032,201382,201384,201381,201380,201385,201383,201442,201443}}}),
 o(376581,{coords={20230250003780,20230253003740,20230313007060,20230322006810,20230324003890,20230327003700,20230335004240,20230348003700,20230350004190,20230353003690,20230353006630,20230354006580,20230360004100,20230361004170,20230494006730,20230494006770,20230505006640,20230509006650,20230719005670,20230734005610,20230746003920,20230747004040,20230752004160,20230755004050,20230837005340,20230855005470,20230864005070,20230865005320},description="Does not show on minimap.\nEach 'cluster' of nearby coords has an independent spawn.\nPersists 90 sec once opened.\nRespawn: 60m",g={
 s(183098,201028,{f=6,loc=47}),
 s(183097,201027,{f=6,loc=46}),
@@ -122346,7 +122346,7 @@ mm(197609,{b=1,questID=69813,g={
 crit(56320,{achID=16704,id=9,providers={{"i",197609}}})}}),
 crit(58469,{achID=17525,id=12})}})}),
 h(-56,{
-o(386633,{coords=21510488007310,isWeekly=1,questID=74567,sym={{"select","mapID",2151},{"pop"},{"where","headerID",-64},{"pop"},{"not","itemID",204276}},g={
+o(386633,{coords=21510488007310,isWeekly=1,questID=74567,sym={{"select","UiMapID",2151},{"pop"},{"where","headerID",-64},{"pop"},{"not","itemID",204276}},g={
 i(204573,{b=1,f=55,lvl=70,spellID=405669}),
 i(204574,{b=1,f=55,lvl=70,spellID=405674}),
 i(204575,{b=1,f=55,lvl=70,spellID=405680}),
@@ -126154,7 +126154,7 @@ h(-49,{
 i(205260,{b=1}),
 i(205288,{b=1}),
 i(205347,{b=1}),
-i(205346,{b=1,sym={{"select","mapID",2133},{"pop"},{"where","headerID",-62},{"pop"},{"where","headerID",-47},{"pop"}}}),
+i(205346,{b=1,sym={{"select","UiMapID",2133},{"pop"},{"where","headerID",-62},{"pop"},{"where","headerID",-47},{"pop"}}}),
 i(205342,{b=2,f=55,factionID=2564,lvl=60,repeatable=1,spellID=409490})}),
 h(-55,{
 i(206009,{b=1,f=55,lvl=70,spellID=411656}),
@@ -126225,15 +126225,15 @@ n(200618,{coords=21330429006030,questID=75231,g={
 i(204642)}}),
 o(386079,{coords=21330297004060,cost={{"i",202869,1}},description="Loot the key under the massive corebeasts's head, then use it to open the chest",questID=73395,g={
 crit(59219,{achID=17786,id=9})}}),
-o(386088,{sym={{"select","itemID",205340,205338,205339,205337},{"finalize"},{"select","mapID",2133},{"find","headerID",-19},{"pop"}},type="AsGenericObjectContainer",g={
+o(386088,{sym={{"select","itemID",205340,205338,205339,205337},{"finalize"},{"select","UiMapID",2133},{"find","headerID",-19},{"pop"}},type="AsGenericObjectContainer",g={
 mm(202275,{b=1,questID=73059}),
 o(386088,{coords={21330381004980,21330400005130,21330408005020,21330417004460,21330419004710},isDaily=1,questID=73548,type="AsSubGenericObject"}),
 o(386089,{coords={21330304004370,21330319003970,21330326004420,21330331003990,21330354004180,21330360004460},isDaily=1,questID=73551,type="AsSubGenericObject"}),
 o(386090,{coords={21330290005490,21330301005140,21330320005290,21330324005030,21330351005220,21330364005230},isDaily=1,questID=73552,type="AsSubGenericObject"}),
 o(386091,{coords={21330273004220,21330282004630,21330282005150,21330286004870,21330289004420},isDaily=1,questID=73553,type="AsSubGenericObject"})}}),
 o(401845,{coords={21330257004360,21330282005370,21330302004010,21330325005300,21330359004520,21330388008490,21330391006200,21330411003500,21330413005590,21330428007810,21330441004150,21330444003510,21330450001570,21330453007020,21330457005260,21330459002240,21330459002250,21330459008730,21330466008050,21330470002670,21330473006200,21330479004880,21330491004090,21330513002430,21330527006540,21330528003230,21330529002340,21330529002350,21330531004760,21330541007760,21330544002290,21330545002290,21330569003100,21330575007040,21330575007050,21330587004370,21330600006300,21330625004200,21330629006990,21330652005530},cost={{"i",191304,1}},g={
-o(401846,{repeatable=1,sym={{"select","mapID",2133},{"find","headerID",-19},{"pop"},{"select","itemID",202275}}})}}),
-o(401844,{description="These spawn basically everywhere in the zone, 120+ coords not listed :)",repeatable=1,sym={{"select","mapID",2133},{"find","headerID",-19},{"find","headerID",-89},{"pop"},{"select","itemID",202275}},g={
+o(401846,{repeatable=1,sym={{"select","UiMapID",2133},{"find","headerID",-19},{"pop"},{"select","itemID",202275}}})}}),
+o(401844,{description="These spawn basically everywhere in the zone, 120+ coords not listed :)",repeatable=1,sym={{"select","UiMapID",2133},{"find","headerID",-19},{"find","headerID",-89},{"pop"},{"select","itemID",202275}},g={
 mm(203313,{b=1,questID=73801})}}),
 o(396020,{type="AsGenericObjectContainer",g={
 o(396020,{coords=21840637008260,isDaily=1,questID=75303,type="AsSubGenericObject"}),
@@ -127140,7 +127140,7 @@ i(209837,{awp=100200,b=1,lvl=70,spellID=423532}),
 i(209839,{awp=100200,b=1,lvl=70,spellID=423537}),
 i(217243,{awp=100206,b=1,lvl=70,spellID=439060}),
 i(217242,{awp=100206,b=1,lvl=70,spellID=439058}),
-i(215362,{awp=100206,b=1,description="Rewarded from any 'Awakened' Zone Activity",f=55,lvl=70,sym={{"select","mapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","filterID",4,5,6,7,53},{"finalize"},{"select","mapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101},{"finalize"},{"select","symselector",50}},g={
+i(215362,{awp=100206,b=1,description="Rewarded from any 'Awakened' Zone Activity",f=55,lvl=70,sym={{"select","UiMapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","filterID",4,5,6,7,53},{"finalize"},{"select","UiMapID",1978},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101},{"finalize"},{"select","symselector",50}},g={
 i(202172,{b=1})}}),
 flt(4,{
 s(179951,191989,{b=1,f=4,loc=45,lvl=60}),
@@ -133430,11 +133430,11 @@ o(558108,{coords=23710496002680,questID=91643,g={
 crit(107307,{achID=60890,id=2})}}),
 o(558112,{coords=23710721002940,questID=91647,g={
 crit(107309,{achID=60890,id=4})}})}}),
-o(549326,{description="Can be found at random locations through Untethered space.",maps={2371,2472},minReputation={2658,11},sym={{"select","mapID",2274},{"pop"},{"where","mapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
+o(549326,{description="Can be found at random locations through Untethered space.",maps={2371,2472},minReputation={2658,11},sym={{"select","UiMapID",2274},{"pop"},{"where","UiMapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
 i(243147,{b=1,f=55,spellID=1238119}),
 i(243219,{b=1,f=55,spellID=1235082}),
 i(242371,{b=1,f=55,spellID=1231999})}}),
-o(516626,{description="Can be found at random locations through Untethered space.",lc={1,"renownID",2658.11},maps={2371,2472},minReputation={2658,4},sym={{"select","mapID",2274},{"pop"},{"where","mapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
+o(516626,{description="Can be found at random locations through Untethered space.",lc={1,"renownID",2658.11},maps={2371,2472},minReputation={2658,4},sym={{"select","UiMapID",2274},{"pop"},{"where","UiMapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
 i(243147,{b=1,f=55,spellID=1238119}),
 i(243219,{b=1,f=55,spellID=1235082}),
 i(242371,{b=1,f=55,spellID=1231999})}}),
@@ -134747,11 +134747,11 @@ o(558372,{coords=23710489005720,questID=91686,g={
 crit(107313,{achID=60890,id=10})}}),
 o(558105,{coords=24720585009150,questID=91642,g={
 crit(107315,{achID=60890,id=8})}})}}),
-o(516571,{description="Can be found at random locations throughout K'aresh.",maps={2371,2472},minReputation={2658,11},sym={{"select","mapID",2274},{"pop"},{"where","mapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
+o(516571,{description="Can be found at random locations throughout K'aresh.",maps={2371,2472},minReputation={2658,11},sym={{"select","UiMapID",2274},{"pop"},{"where","UiMapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
 i(243147,{b=1,f=55,spellID=1238119}),
 i(243219,{b=1,f=55,spellID=1235082}),
 i(242371,{b=1,f=55,spellID=1231999})}}),
-o(516444,{description="Can be found at random locations throughout K'aresh.",lc={1,"renownID",2658.11},maps={2371,2472},minReputation={2658,4},sym={{"select","mapID",2274},{"pop"},{"where","mapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
+o(516444,{description="Can be found at random locations throughout K'aresh.",lc={1,"renownID",2658.11},maps={2371,2472},minReputation={2658,4},sym={{"select","UiMapID",2274},{"pop"},{"where","UiMapID",2371},{"pop"},{"where","headerID",-63},{"pop"}},g={
 i(243147,{b=1,f=55,spellID=1238119}),
 i(243219,{b=1,f=55,spellID=1235082}),
 i(242371,{b=1,f=55,spellID=1231999})}})}),
@@ -134865,12 +134865,12 @@ h(-62,{
 ah(42737,{type="a",g={
 q(89294,{coords=23710772004890,isWorldQuest=1,g={
 qo(3,{coords={23710770004940,23710772004900},providers={{"n",243371},{"n",243372},{"n",243373}}}),
-i(244842,{b=1,f=55,lvl=80,sym={{"select","mapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","mapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
+i(244842,{b=1,f=55,lvl=80,sym={{"select","UiMapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","UiMapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
 crit(106248,{achID=42737,id=2})}}),
 q(89293,{coords=23710563002730,isWorldQuest=1,g={
 qo(2,{coords=23710584002820,providers={{"n",242707}}}),
 qo(3,{coords=23710614002800,providers={{"n",242705}}}),
-i(244842,{b=1,f=55,lvl=80,sym={{"select","mapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","mapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
+i(244842,{b=1,f=55,lvl=80,sym={{"select","UiMapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","UiMapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
 crit(106246,{achID=42737,id=1})}})}}),
 q(89241,{coords=23710726001240,isWorldQuest=1,pvp=1}),
 q(85855,{coords=23710551006340,isWorldQuest=1,g={
@@ -134880,7 +134880,7 @@ qo(1,{coords=23710740003260,providers={{"n",234845}}}),
 qo(3,{coords=23710740003260,providers={{"n",234845}}}),
 qo(4,{providers={{"i",232323},{"o",483713}}}),
 i(241353,{requireSkill=356}),
-i(245611,{b=1,description="|cFFE50D12Only the first Bag of the Week on your entire B.Net Account can contain a Pet or a Mount!|r",f=55,lvl=80,sym={{"select","mapID",2274},{"pop"},{"where","mapID",2371},{"pop"},{"where","headerID",-64},{"pop"}},g={
+i(245611,{b=1,description="|cFFE50D12Only the first Bag of the Week on your entire B.Net Account can contain a Pet or a Mount!|r",f=55,lvl=80,sym={{"select","UiMapID",2274},{"pop"},{"where","UiMapID",2371},{"pop"},{"where","headerID",-64},{"pop"}},g={
 p(4848,{itemID=245274,npcID=245506,spellID=1238346}),
 p(4847,{itemID=245273,npcID=245505,spellID=1238341}),
 mnt(1233561,{b=1,itemID=242734,lvl=10}),
@@ -139636,10 +139636,10 @@ s(220550,224706,{b=1,f=24,lvl=70})}),
 i(229354,{b=1,f=55,lvl=68,sym={{"select","itemID",228361},{"pop"}}}),
 i(224784,{b=1,f=55,lvl=80,rwp=110100,sym={{"select","itemID",228361},{"pop"}},u=2}),
 i(239118,{awp=110100,b=1,f=55,lvl=80,rwp=110200,sym={{"select","itemID",228361},{"pop"}},u=2}),
-i(244865,{awp=110200,b=1,f=55,lvl=80,sym={{"select","mapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","mapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
-i(228361,{b=1,f=55,lvl=80,rwp=110100,sym={{"select","mapID",2274},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","mapID",2274},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}},u=2}),
+i(244865,{awp=110200,b=1,f=55,lvl=80,sym={{"select","UiMapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","UiMapID",2371},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
+i(228361,{b=1,f=55,lvl=80,rwp=110100,sym={{"select","UiMapID",2274},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","UiMapID",2274},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}},u=2}),
 i(239120,{awp=110100,b=1,f=55,lvl=80,rwp=110200,sym={{"select","itemID",228361},{"pop"}},u=2}),
-i(235639,{awp=110100,b=1,f=55,lvl=80,sym={{"select","mapID",2274},{"pop"},{"where","mapID",2346},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","mapID",2274},{"pop"},{"where","mapID",2346},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
+i(235639,{awp=110100,b=1,f=55,lvl=80,sym={{"select","UiMapID",2274},{"pop"},{"where","UiMapID",2346},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"finalize"},{"select","UiMapID",2274},{"pop"},{"where","UiMapID",2346},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-101}}}),
 i(235610,{awp=110100,b=1,f=55,lvl=80,sym={{"select","itemID",235639},{"pop"}}}),
 i(245280,{awp=110200,b=1,f=55,lvl=80,sym={{"select","itemID",228361},{"pop"}}}),
 i(244883,{awp=110200,b=1,f=55,lvl=80,sym={{"select","itemID",235639},{"pop"}}}),
@@ -140448,7 +140448,7 @@ i(262662,{b=1,cost={{"c",1792,2000}},f=55,pvp=1,g={
 i(137642,{b=2,pvp=1})}})}})}})}}),
 h(-45,{
 q(95468,{coords=23930491006460,isWeekly=1,qg=256210,g={
-i(265995,{b=1,f=55,lvl=78,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}}),
+i(265995,{b=1,f=55,lvl=78,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}}),
 q(94012,{coords=23930418007640,lvl=80,qg=257039,g={
 qo(1,{coords=23930368007060,providers={{"n",257255}}}),
 qo(2,{coords=23930308006700,providers={{"n",257262}}}),
@@ -140513,94 +140513,94 @@ q(93756,{coords=23930491006460,isWeekly=1,lvl=90,qg=256210}),
 q(93757,{coords=23930491006460,isWeekly=1,lvl=90,qg=256210}),
 q(93751,{coords=23930491006460,isWeekly=1,lvl=90,qg=256210}),
 q(93744,{coords=23930490006460,isWeekly=1,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93890,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93767,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(94457,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93909,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93911,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93912,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93913,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93769,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93891,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(96727,{awp=120007,coords=23930490006460,isWeekly=1,g={
-i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93910,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(95843,{awp=120005,coords=23930490006460,isWeekly=1,g={
-i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93889,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(93892,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(98232,{awp=120100,coords=23930490006460,isWeekly=1,g={
-i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{spellID=1306929})}}),
 q(93766,{coords=23930490006460,isWeekly=1,lvl=80,g={
-i(268490,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}}),
 q(95842,{awp=120005,coords=23930490006460,isWeekly=1,g={
-i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268490,{awp=120001,f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(254677,{awp=120001,b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279527,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
 i(279575,{awp=120100,spellID=1306929})}})}),
 h(-55,{awp=120100,g={
 campsite(155,{cost={{"i",279575,1}}}),
@@ -141742,10 +141742,10 @@ h(-47,{
 cu(3394),
 cu(3379),
 i(242241),
-i(269701,{f=55,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
-i(268489,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(263465,{b=1,f=55,lvl=80,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279522,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}),
+i(269701,{f=55,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268489,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(263465,{b=1,f=55,lvl=80,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279522,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}),
 h(-58,{
 n(242723,{coords=23950435004750,g={
 en(259074,{b=1,cost={{"c",3379,100}},minReputation={2711,2},spellID=1264409,tmogSetID=5386,g={
@@ -142358,10 +142358,10 @@ de(15494,{itemID=264259,spellID=1271504}),
 crit(112420,{achID=62260,id=5})}),
 ach(42278,{description="Currently requires completing all 7 Legends on ONE character, and due to the account-wide lockout per week of completing 'Lost Legends' (89268) you can only get credit for one legend for one character per week! Choose wisely!"})}),
 h(-29,{
-i(269703,{f=55,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
-i(268487,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(263467,{b=1,f=55,lvl=80,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279525,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}),
+i(269703,{f=55,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268487,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(263467,{b=1,f=55,lvl=80,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279525,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}),
 h(-45,{
 ah(61574.01,{type="crit",g={
 q(88993,{coords=24130542005310,lc={1,"achID",61574},lvl=83,qg=238170,sourceQuest=89268,g={
@@ -146080,10 +146080,10 @@ h(-29,{
 o(560325,{coords=24050268006790,isWeekly=1,questID=91719})}),
 h(-45,{
 q(90962,{coords=24050268006790,isWorldQuest=1,g={
-i(269704,{f=55,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
-i(268485,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(260940,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279526,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}}),
+i(269704,{f=55,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268485,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(260940,{b=1,f=55,lvl=90,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279526,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}}),
 q(94581,{coords=24050268006790,isWorldQuest=1,g={
 i(260979,{b=1,f=55,lvl=90})}}),
 q(92365,{coords={24050264006750,24050268006800},lvl=90,qg=248114,g={
@@ -148044,9 +148044,9 @@ s(301023,257015,{b=1,f=20,lvl=80}),
 s(301946,259351,{b=1,f=34,lvl=80}),
 s(300999,256991,{b=1,f=23,lvl=80}),
 s(301021,257013,{b=1,f=23,lvl=80})}),
-i(264274,{awp=120001,b=1,f=55,lvl=80,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(260193,{awp=120001,b=1,f=55,lvl=80,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(279520,{awp=120100,f=55,rwp=120200,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})})}}),
+i(264274,{awp=120001,b=1,f=55,lvl=80,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(260193,{awp=120001,b=1,f=55,lvl=80,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(279520,{awp=120100,f=55,rwp=120200,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})})}}),
 m(2541,{awp=120001,icon=_.asset("Arcantina"),g={
 h(-12,{
 ach(61083),

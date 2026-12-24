@@ -486,7 +486,7 @@ local function Check_coords(objRef, maxCoordDistance)
 		-- quest has an accurate coord on accurate map
 		if closest > maxCoordDistance then
 			local reportData = BuildGenericReportData(objRef, id)
-			reportData.VerifyOrAddCoords = ("Closest %s Coordinates are off by: %.2f on mapID: %d"):format(relCoords and "relative" or "existing", closest, mapID)
+			reportData.VerifyOrAddCoords = ("Closest %s Coordinates are off by: %.2f on UiMapID: %d"):format(relCoords and "relative" or "existing", closest, mapID)
 			AddReportData(objRef.__type,id,reportData)
 			return 1
 		end
@@ -494,7 +494,7 @@ local function Check_coords(objRef, maxCoordDistance)
 		local reportData = BuildGenericReportData(objRef, id)
 		reportData.MissingMap = "No Coordinates on current Map!"
 		if liveMapID ~= mapID then
-			reportData.MissingMap = ("No Coordinates on current Map! (RealMapID: %s, Live mapID: %s)"):format(tostring(mapID), tostring(liveMapID))
+			reportData.MissingMap = ("No Coordinates on current Map! (RealMapID: %s, Live UiMapID: %s)"):format(tostring(mapID), tostring(liveMapID))
 		end
 		AddReportData(objRef.__type,id,reportData)
 		return 1

@@ -8,7 +8,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3618,	-- Gruul's Lair
 		-- #endif
-		mapID = GRUULS_LAIR,
+		UiMapID = GRUULS_LAIR,
 		coord = { 69.31, 23.67, BLADES_EDGE_MOUNTAINS },	-- Gruul's Lair, Blade's Edge Mountain
 		sharedLockout = 1,
 		isRaid = true,

@@ -23,7 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(277, {	-- Halls of Stone
-		mapID = HALLS_OF_STONE,
+		UiMapID = HALLS_OF_STONE,
 		coord = { 44.8, 14.5, THE_STORM_PEAKS },
 		timeline = { ADDED_3_0_2 },
 		lvl = lvlsquish(75, 75, 20),

@@ -46,7 +46,7 @@ root(ROOTS.Instances, {
 			{ "q", 9122 },	-- The Dread Citadel - Naxxramas [Revered]
 			{ "q", 9123 },	-- The Dread Citadel - Naxxramas [Exalted]
 		},
-		mapID = MAP.NAXXRAMAS,
+		UiMapID = MAP.NAXXRAMAS,
 		isRaid = true,
 		lvl = 60,
 		groups = {

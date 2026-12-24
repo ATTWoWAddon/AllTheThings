@@ -30,7 +30,7 @@ instanceroot(228, {	-- Blackrock Depths
 	icon = 136326,
 	zoneTextAreaID = 1584,	-- Blackrock Depths
 	description = "The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",
-	mapID = MAP.BLACKROCK_DEPTHS,
+	UiMapID = MAP.BLACKROCK_DEPTHS,
 	coord = { 39.06, 18.12, MAP.BLACKROCK_MOUNTAIN_LEVEL3 },
 	lvl = 42,
 	groups = {

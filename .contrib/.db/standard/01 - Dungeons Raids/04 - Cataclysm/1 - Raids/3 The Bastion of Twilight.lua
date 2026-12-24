@@ -4,7 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(72, {	-- The Bastion of Twilight
-		mapID = 294,
+		UiMapID = 294,
 		coord = { 34.2, 77.7, TWILIGHT_HIGHLANDS },
 		timeline = { ADDED_4_0_3 },
 		maps = { 295, 296 },

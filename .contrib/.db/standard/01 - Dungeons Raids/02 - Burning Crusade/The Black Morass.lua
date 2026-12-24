@@ -25,7 +25,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 2366,	-- The Black Morass
 		-- #endif
-		mapID = CAVERNS_OF_TIME_BLACK_MORASS,
+		UiMapID = CAVERNS_OF_TIME_BLACK_MORASS,
 		coord = { 37.2, 83.3, CAVERNS_OF_TIME },
 		-- #if BEFORE 4.2.0
 		description = "You must have obtained the quest \"The Black Morass\" in order to enter.",

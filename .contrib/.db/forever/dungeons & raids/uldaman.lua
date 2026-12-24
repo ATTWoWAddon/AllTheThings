@@ -11,7 +11,7 @@ instanceroot(239, {	-- Uldaman
 	lore = "Uldaman is an ancient Titan vault buried deep within the Khaz Mountains, accessible from the Badlands. Partially excavated, it has since fallen into the hands of the Dark Iron dwarves who seek to corrupt its riches for their master, Ragnaros.",
 	icon = 136363,
 	zoneTextAreaID = 1337,	-- Uldaman
-	mapID = MAP.ULDAMAN,
+	UiMapID = MAP.ULDAMAN,
 	coords = {
 		{ 36.6, 29.4, MAP.ULDAMAN_OUTDOORS },	-- Uldaman [Front], Uldaman [Badlands]
 		{ 64.0, 44.0, MAP.BADLANDS },	-- Uldaman [Side]

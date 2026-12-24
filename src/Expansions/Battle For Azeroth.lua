@@ -140,7 +140,7 @@ local function bfa_azerite_armor_chest_zonedrops(ResolveFunctions)
 	local select, pop, where, is, invtype, myModID = ResolveFunctions.select, ResolveFunctions.pop, ResolveFunctions.where, ResolveFunctions.is, ResolveFunctions.invtype, ResolveFunctions.myModID;
 	return function(finalized, searchResults, o)
 		-- World Quest Rewards
-		select(finalized, searchResults, o, "select", "mapID",
+		select(finalized, searchResults, o, "select", "UiMapID",
 			896,	-- Drustvar
 			942,	-- Stormsong Valley
 			895,	-- Tiragarde Sound

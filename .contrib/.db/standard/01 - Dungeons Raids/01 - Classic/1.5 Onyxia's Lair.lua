@@ -53,7 +53,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		},
 		attunement = { { "i", 16309 } },	-- Drakefire Amulet
 		-- #endif
-		mapID = ONYXIAS_LAIR,
+		UiMapID = ONYXIAS_LAIR,
 		coord = { 52.3, 76.2, DUSTWALLOW_MARSH },
 		-- #if NOT ANYCLASSIC
 		-- TODO: Double check this in Retail.

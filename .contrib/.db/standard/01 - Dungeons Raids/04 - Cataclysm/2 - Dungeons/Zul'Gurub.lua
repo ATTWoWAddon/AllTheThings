@@ -91,7 +91,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_RISE_OF_THE_ZANDALARI, inst(76, {	-- Zul'Gurub
-		mapID = ZULGURUB,
+		UiMapID = ZULGURUB,
 		coord = { 72.0, 32.9, NORTHERN_STRANGLETHORN },	-- Zul'Gurub
 		_drop = { "isRaid" },	-- prevent merging isRaid from Classic version
 		timeline = { ADDED_4_1_0 },

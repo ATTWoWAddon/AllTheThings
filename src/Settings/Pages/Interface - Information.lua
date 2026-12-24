@@ -1115,7 +1115,7 @@ local InformationTypes = {
 			end
 			if maps and #maps > 0 then
 				local mapNames,uniques,name = {},{},nil;
-				local rootMapID = reference.mapID
+				local rootMapID = reference.UiMapID
 				local myRealMapID = app.RealMapID
 				local onMyMap = myRealMapID and rootMapID == myRealMapID
 				if rootMapID then uniques[app.GetMapName(rootMapID) or rootMapID] = true; end
@@ -1459,7 +1459,14 @@ local InformationTypes = {
 	CreateInformationType("headerID", { text = L.HEADER_ID }),
 	CreateInformationType("illusionID", { minBuild = 70000, text = L.ILLUSION_ID }),
 	CreateInformationType("instanceID", { text = L.INSTANCE_ID }),
-	CreateInformationType("mapID", { text = L.MAP_ID }),
+	-- Keep the saved tooltip preference under its original name across profiles.
+	-- The active row takes precedence over its underlying group, as for other ID fields.
+	CreateInformationType("mapID", { text = L.MAP_ID,
+		GetValue = function(t, reference)
+			local row = app.ActiveRowReference
+			return row and row.UiMapID or reference.UiMapID
+		end,
+	}),
 	CreateInformationType("objectID", { text = L.OBJECT_ID }),
 	CreateInformationType("raceID", { text = L.RACE_ID }),
 	CreateInformationType("runeforgepowerID", { minBuild = 90000, text = L.RUNEFORGE_POWER_ID }),

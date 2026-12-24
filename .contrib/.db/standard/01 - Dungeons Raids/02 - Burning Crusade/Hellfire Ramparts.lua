@@ -25,7 +25,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3562,	-- Hellfire Ramparts
 		-- #endif
-		mapID = HELLFIRE_CITADEL_RAMPARTS,
+		UiMapID = HELLFIRE_CITADEL_RAMPARTS,
 		coord = { 47.65, 53.57, HELLFIRE_PENINSULA },	-- Hellfire Ramparts, Hellfire Peninsula
 		timeline = { ADDED_2_0_3 },
 		lvl = lvlsquish(57, 57, 10),

@@ -499,7 +499,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					i(205347),	-- Gathered Niffen Resources (Thieving Critters)
 					i(205346, {	-- Hidden Niffen Treasure (Wroms, Vertical)
 						sym = {
-							{"select", "mapID", ZARALEK_CAVERN },
+							{"select", "UiMapID", ZARALEK_CAVERN },
 							{"pop"},
 							{"where", "headerID", WORLD_QUESTS },
 							{"pop"},

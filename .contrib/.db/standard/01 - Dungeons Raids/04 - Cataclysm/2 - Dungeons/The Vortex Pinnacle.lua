@@ -21,7 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(68, {	-- The Vortex Pinnacle
-		mapID = 325,
+		UiMapID = 325,
 		coord = { 76.76, 84.44, ULDUM },	-- Vortex Pinnacle
 		timeline = { ADDED_4_0_3 },
 		groups = {

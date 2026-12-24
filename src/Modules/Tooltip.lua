@@ -87,7 +87,7 @@ if app.IsRetail then
 						if not closestObjectID and not mappedObjectID then
 							-- check the parent hierarchy for a map or maps
 							local hierarchyMaps
-							local hierarchyMapID = app.GetRelativeValue(searchResult, "mapID")
+							local hierarchyMapID = app.GetRelativeValue(searchResult, "UiMapID")
 							-- app.PrintDebug("Check hierarchy map",app:SearchLink(searchResult),hierarchyMapID)
 							if hierarchyMapID == mapID then
 								-- app.PrintDebug("Object by hierarchy map",app:SearchLink(searchResult),hierarchyMapID)
@@ -157,7 +157,7 @@ else
 								end
 							end
 						end
-						if GetRelativeValue(searchResult, "mapID") == mapID then
+						if GetRelativeValue(searchResult, "UiMapID") == mapID then
 							dist = distance(px, py, 0.5, 0.5);
 							if dist and dist < closestDistance then
 								closestDistance = dist;
@@ -198,7 +198,7 @@ else
 							if app.HasCoordOnMap(relativeCoords, mapID) then return objectID; end
 							located = true;
 						end
-						local relativeMapID = GetRelativeValue(searchResult, "mapID");
+						local relativeMapID = GetRelativeValue(searchResult, "UiMapID");
 						if relativeMapID then
 							if relativeMapID == mapID then return objectID; end
 							located = true;
@@ -1138,7 +1138,7 @@ do
 		local build = kind.Builds[mapID]
 		if not build then
 			local ids, count = {}, { 0 }
-			for _,group in ipairs(SearchForField("mapID", mapID) or app.EmptyTable) do
+			for _,group in ipairs(SearchForField("UiMapID", mapID) or app.EmptyTable) do
 				kind.Collect(group, ids, count)
 			end
 			local npcIDs = {}

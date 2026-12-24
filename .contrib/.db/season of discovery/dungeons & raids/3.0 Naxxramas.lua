@@ -41,7 +41,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 	description = "[TBC] \nNAXX is the raid that opened in SoD Phase 7. \nThe Loot and Quest information is still unclear. It will be added after the wowhead guide is updated.",
 	zoneTextAreaID = 3456,	-- Naxxramas
 	sourceQuest = 9121,	-- The Dread Citadel - Naxxramas [Honored]
-	mapID = NAXXRAMAS,
+	UiMapID = NAXXRAMAS,
 	timeline = { ADDED_1_11_0 },
 	maps = { NAXXRAMAS_LEVEL2, NAXXRAMAS_LEVEL3, NAXXRAMAS_LEVEL4, NAXXRAMAS_LEVEL5, NAXXRAMAS_LEVEL6 },
 	isRaid = true,

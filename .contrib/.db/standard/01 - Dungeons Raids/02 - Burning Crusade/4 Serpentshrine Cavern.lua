@@ -11,7 +11,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 		-- #if BEFORE WRATH
 		attunement = { { "q", 10901 } },	-- The Cudgel of Kar'desh
 		-- #endif
-		mapID = SERPENTSHRINE_CAVERN,
+		UiMapID = SERPENTSHRINE_CAVERN,
 		coords = {
 			{ 50.2, 41.0, ZANGARMARSH },	-- underwater entrance
 			{ 51.9, 32.9, ZANGARMARSH },	-- pipe entrance

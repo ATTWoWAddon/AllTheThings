@@ -27,7 +27,7 @@ local PREYSEEKER_BOX_SYM_SEASON_ONE = {
 	SymSelector.select("MIDNIGHT_PREY_EVENT_COMPLETION_SEASON_ONE"),{"pop"},
 	{"where","headerID",WEAPONS},{"finalize"},
 
-	{"select","mapID",MAP.MIDNIGHT.QUELTHALAS},{"pop"},
+	{"select","UiMapID",MAP.MIDNIGHT.QUELTHALAS},{"pop"},
 	{"where","headerID",ZONE_REWARDS},{"pop"},
 	{"where","headerID",ARMOR},{"pop"},
 	{"where","filterID",TRINKET_F},

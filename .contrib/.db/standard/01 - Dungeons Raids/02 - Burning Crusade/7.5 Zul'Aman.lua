@@ -8,7 +8,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3805,	-- Zul'Aman
 		-- #endif
-		mapID = ZULAMAN,
+		UiMapID = ZULAMAN,
 		coord = { 81.8, 64.3, GHOSTLANDS },	-- Zul'Aman, Ghostlands
 		isRaid = true,
 		timeline = { ADDED_2_3_0, REMOVED_4_1_0 },

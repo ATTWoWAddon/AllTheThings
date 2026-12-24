@@ -562,7 +562,7 @@ s(129489,18544,{b=1,f=5,loc=44,lvl=60,q=4,u=2}),
 s(129948,19134,{b=1,f=5,loc=45,lvl=60,q=4,u=2}),
 s(129947,19133,{b=1,f=4,loc=46,lvl=60,q=4,u=2}),
 i(18543,{b=1,f=52,lvl=60,q=4,u=2})}})}}),
-inst(741,{attunement={{"q",7848}},coords=330541808325,cr=14387,isLockoutShared=1,isRaid=1,lore="The Molten Core was created during the War of the Three Hammers more than 300 years ago. Near the end of the war, Thaurissan, the leader of the Dark Iron Dwarves, sought to summon a powerful fire elemental to defeat the combined forces of the Bronzebeard and Wildhammer clans. He was more successful than he could have imagined, as he released Ragnaros the Firelord from millennia of captivity under the Redridge Mountains.\n\nRagnaros destroyed the city of Thaurissan and created the volcano of Blackrock Mountain. He dwells there to this day with his elemental servants and the enslaved remnants of the Dark Iron dwarf clan. The burning lake where Ragnaros lies sleeping acts as a rift connecting to the plane of fire, allowing the malicious elementals to pass through.",lvl=50,mapID=232,savedInstanceID=409,g={
+inst(741,{attunement={{"q",7848}},coords=330541808325,cr=14387,isLockoutShared=1,isRaid=1,lore="The Molten Core was created during the War of the Three Hammers more than 300 years ago. Near the end of the war, Thaurissan, the leader of the Dark Iron Dwarves, sought to summon a powerful fire elemental to defeat the combined forces of the Bronzebeard and Wildhammer clans. He was more successful than he could have imagined, as he released Ragnaros the Firelord from millennia of captivity under the Redridge Mountains.\n\nRagnaros destroyed the city of Thaurissan and created the volcano of Blackrock Mountain. He dwells there to this day with his elemental servants and the enslaved remnants of the Dark Iron dwarf clan. The burning lake where Ragnaros lies sleeping acts as a rift connecting to the plane of fire, allowing the malicious elementals to pass through.",lvl=50,savedInstanceID=409,UiMapID=232,g={
 ah(17182,{isRaid=1,type="i",g={
 ach(429,{c={1,2,6,7,11},providers={{"i",17182}}}),
 s(128780,17182,{b=1,c={1,2,6,7,11},cost={{"i",17193,1},{"i",17204,1}},f=24,lvl=60,q=5})}}),
@@ -863,7 +863,7 @@ i(18815,{b=1,f=53,lvl=60,q=4}),
 i(17082,{b=1,f=53,lvl=60,q=4}),
 i(17982,{b=1,f=52,lvl=60,q=3,rwp=10400,u=2}),
 i(21110,{awp=10900,b=1,phase=15,q=4,rwp=40003})}})}}),
-inst(760,{coords=14450523007620,isRaid=1,lore="Onyxia is the daughter of the mighty dragon Deathwing, and sister of the scheming Nefarian, Lord of Blackrock Spire.\n\nIt is said that Onyxia delights in corrupting the mortal races by meddling in their political affairs. To this end it is believed that she takes on various humanoid forms and uses her charm and power to influence delicate matters between the different races. Some believe that Onyxia has even assumed an alias once used by her father - the title of the royal House Prestor. When not meddling in mortal concerns, Onyxia resides in a fiery cave below the Dragonmurk, a dismal swamp located within Dustwallow Marsh. There she is guarded by her kin, the remaining members of the insidious black dragonflight.",lvl=60,mapID=248,savedInstanceID=249,zoneTextAreaID=2159,g={
+inst(760,{coords=14450523007620,isRaid=1,lore="Onyxia is the daughter of the mighty dragon Deathwing, and sister of the scheming Nefarian, Lord of Blackrock Spire.\n\nIt is said that Onyxia delights in corrupting the mortal races by meddling in their political affairs. To this end it is believed that she takes on various humanoid forms and uses her charm and power to influence delicate matters between the different races. Some believe that Onyxia has even assumed an alias once used by her father - the title of the royal House Prestor. When not meddling in mortal concerns, Onyxia resides in a fiery cave below the Dragonmurk, a dismal swamp located within Dustwallow Marsh. There she is guarded by her kin, the remaining members of the insidious black dragonflight.",lvl=60,savedInstanceID=249,UiMapID=248,zoneTextAreaID=2159,g={
 h(-45,{awp=10001,g={
 q(24428,{awp=30300,lvl=80,maps={1453},phase=32,qs=49644,r=2,g={
 i(49486,{b=1,f=52,q=4}),
@@ -1028,7 +1028,7 @@ s(128752,17078,{awp=10001,b=1,f=3,lvl=60,OnUpdate=_.OnUpdateDB.RemovedWithPhase5
 i(18813,{awp=10001,b=1,f=52,lvl=60,OnUpdate=_.OnUpdateDB.RemovedWithPhase51_100001,q=4,rwp=100000}),
 i(17064,{awp=10001,b=1,f=53,lvl=60,OnUpdate=_.OnUpdateDB.RemovedWithPhase51_100001,q=4,rwp=100000}),
 i(21108,{awp=10900,b=1,OnUpdate=_.OnUpdateDB.RemovedWithPhase51_100001,phase=15,q=4,rwp=40003})})}})}}),
-inst(742,{attunement={{"q",7761}},awp=10600,coords=330642007100,isLockoutShared=1,isRaid=1,lore="In the dark recesses of the mountain's peak, Nefarian, the eldest son of Deathwing, conducts some of his most awful experimentation, controlling mighty beings like puppets and combining the eggs of different dragonflights with horrific results. Should he prove successful, even darker pursuits rest on the horizon.\n\nAnd, yet, the Lord of Blackrock is not a mere scientist - he is a great dragon cornered in his lair. Can he truly be defeated by mortal hands?",lvl=50,mapID=287,maps={288,289,290},phase=13,providers={{"o",179879}},savedInstanceID=469,g={
+inst(742,{attunement={{"q",7761}},awp=10600,coords=330642007100,isLockoutShared=1,isRaid=1,lore="In the dark recesses of the mountain's peak, Nefarian, the eldest son of Deathwing, conducts some of his most awful experimentation, controlling mighty beings like puppets and combining the eggs of different dragonflights with horrific results. Should he prove successful, even darker pursuits rest on the horizon.\n\nAnd, yet, the Lord of Blackrock is not a mere scientist - he is a great dragon cornered in his lair. Can he truly be defeated by mortal hands?",lvl=50,maps={288,289,290},phase=13,providers={{"o",179879}},savedInstanceID=469,UiMapID=287,g={
 h(-45,{
 q(7781,{maps={1453},qs=19003,r=2}),
 q(7782,{coords=14530856003180,qg=29611,r=2,sourceQuest=7781,g={
@@ -1737,7 +1737,7 @@ s(130474,19857,{b=1,f=3,lvl=60,q=4}),
 s(130850,20264,{b=1,f=7,loc=44,lvl=60,q=4}),
 s(130843,20257,{b=1,f=6,loc=44,lvl=60,q=4}),
 s(130472,19855,{b=1,f=7,loc=46,lvl=60,q=4})})}}),
-inst(743,{awp=10900,coords=3270589301426,isLockoutShared=1,isRaid=1,lore="Deep within the deserts of Silithus lies an ancient and powerful race of beings known as the Qiraji. One thousand years ago, the Night Elves and Bronze Dragonflight combined their considerable powers to seal the Qiraji behind the scarab wall with the help of the children of some of the aspects. This is remembered as the \"War of the Shifting Sands\".\n\nRecently it was discovered that some of the Qiraji were finding ways past the wall. Anachronos, the bronze dragon, helped the adventurers of Azeroth open the Scarab Wall to prevent more incursions. The mortal races have now banded together to confront the evil Qiraji in their own land. A champion has opened the gate and the Horde and Alliance have driven the armies of the Qiraji back into the ruins in retreat. It now falls to heroes to delve into the lair of the Qiraji and put an end to their masters once and for all",lvl=50,mapID=247,phase=15,savedInstanceID=509,g={
+inst(743,{awp=10900,coords=3270589301426,isLockoutShared=1,isRaid=1,lore="Deep within the deserts of Silithus lies an ancient and powerful race of beings known as the Qiraji. One thousand years ago, the Night Elves and Bronze Dragonflight combined their considerable powers to seal the Qiraji behind the scarab wall with the help of the children of some of the aspects. This is remembered as the \"War of the Shifting Sands\".\n\nRecently it was discovered that some of the Qiraji were finding ways past the wall. Anachronos, the bronze dragon, helped the adventurers of Azeroth open the Scarab Wall to prevent more incursions. The mortal races have now banded together to confront the evil Qiraji in their own land. A champion has opened the gate and the Horde and Alliance have driven the armies of the Qiraji back into the ruins in retreat. It now falls to heroes to delve into the lair of the Qiraji and put an end to their masters once and for all",lvl=50,phase=15,savedInstanceID=509,UiMapID=247,g={
 h(-31,{
 faction(609,{icon=132136,maps={1451},g={
 crit(2045,{achID=953,awp=20003,id=1,phase=17})}})}),
@@ -2623,7 +2623,7 @@ s(133129,22730,{b=1,f=4,loc=45,lvl=60,q=4}),
 s(132019,21582,{b=1,f=4,loc=45,lvl=60,q=4}),
 i(21596,{b=1,f=52,lvl=60,q=4}),
 i(21579,{b=1,f=53,lvl=60,q=4})}})}}),
-inst(754,{awp=11100,isRaid=1,lore="An ancient Nerubian ziggurat, Naxxramas was torn free from the ground by agents of the Lich King to serve as Kel'Thuzad's base of operations as he spreads the plague throughout Lordaeron.\n\nDue to Kel'Thuzad fighting a war against the Scarlet Crusade, the Argent Dawn, the Forsaken and the humans of the Alliance, as well as constant incursions of adventurers from every race and nation into the Scourge-controlled Plaguelands on a daily basis, his forces have been severely taxed to maintain the security of his necropolis. But now that the gates of Naxxramas are open, Kel'Thuzad's new forces are rapidly sweeping away all opposition to the Scourge.",mapID=162,maps={163,164,165,166,167},rwp=30002,savedInstanceID=533,u=2,g={
+inst(754,{awp=11100,isRaid=1,lore="An ancient Nerubian ziggurat, Naxxramas was torn free from the ground by agents of the Lich King to serve as Kel'Thuzad's base of operations as he spreads the plague throughout Lordaeron.\n\nDue to Kel'Thuzad fighting a war against the Scarlet Crusade, the Argent Dawn, the Forsaken and the humans of the Alliance, as well as constant incursions of adventurers from every race and nation into the Scourge-controlled Plaguelands on a daily basis, his forces have been severely taxed to maintain the security of his necropolis. But now that the gates of Naxxramas are open, Kel'Thuzad's new forces are rapidly sweeping away all opposition to the Scourge.",maps={163,164,165,166,167},rwp=30002,savedInstanceID=533,u=2,UiMapID=162,g={
 d(9,{lvl=60,phase=16,sourceQuest=9121,u=2,g={
 ah(22631,{c={5,8,9,11},isRaid=1,maps={75},type="i",u=2,g={
 ach(425,{c={5,8,9,11},providers={{"i",22589},{"i",22630},{"i",22631},{"i",22632}},u=2}),
@@ -3469,7 +3469,7 @@ ach(632),
 s(121636,6909,{b=1,f=26,lvl=24,q=3}),
 s(121638,6911,{b=1,f=5,loc=45,lvl=24,q=3}),
 s(121637,6910,{b=1,f=4,loc=46,lvl=24,q=3})}})}}),
-inst(228,{coords=350390601812,description="The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",lore="Once the capital city of the Dark Iron dwarves, this volcanic labyrinth now serves as the seat of power for Ragnaros the Firelord. Ragnaros has uncovered the secret to creating life from stone and plans to build an army of unstoppable golems to aid him in conquering the whole of Blackrock Mountain. Obsessed with defeating Nefarian and his draconic minions, Ragnaros will go to any extreme to achieve final victory.",lvl=42,mapID=242,maps={243},savedInstanceID=230,zoneTextAreaID=1584,g={
+inst(228,{coords=350390601812,description="The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",lore="Once the capital city of the Dark Iron dwarves, this volcanic labyrinth now serves as the seat of power for Ragnaros the Firelord. Ragnaros has uncovered the secret to creating life from stone and plans to build an army of unstoppable golems to aid him in conquering the whole of Blackrock Mountain. Obsessed with defeating Nefarian and his draconic minions, Ragnaros will go to any extreme to achieve final victory.",lvl=42,maps={243},savedInstanceID=230,UiMapID=242,zoneTextAreaID=1584,g={
 h(-31,{
 faction(59,{maps={1427},OnTooltip=_.OnTooltipDB.ThoriumBrotherhood})}),
 h(-45,{
@@ -4465,7 +4465,7 @@ i(18361,{c={3},lvl=54,q=3,rwp=40003}),
 i(18359,{c={2},lvl=54,q=3,rwp=40003})}}),
 o(179547,{maps={235,236,237,238,239},g={
 i(18365,{description="This can be found in various places throughout all the wings of Dire Maul.\n\n North: Southwest corner of Guard Fengus's courtyard or next to King Gordok and Cho'Rush the Observer.\n\n East: Eastern wall of the garden, the ledge above the garden, next to Lethtendris, or next to Alzzin the Wildshaper.\n\n West: By the southern generator in Immol'thar's room.",lore="This item is utterly worthless, however there was a rumor that this item could be used to obtain the original Ashbringer via fishing."})}}),
-h(-355,{coords=14440648303024,mapID=239,g={
+h(-355,{coords=14440648303024,UiMapID=239,g={
 h(-63,{
 i(18289,{crs={11461,11462,11464,11465,13021},f=51,lvl=51,q=3}),
 s(129244,18296,{crs={11451,11452,11454,11455,11456,11457},f=6,loc=43,lvl=51,q=3}),
@@ -4521,7 +4521,7 @@ s(129266,18318,{b=1,f=6,loc=47,lvl=54,q=3}),
 i(18314,{b=1,f=52,lvl=54,q=3}),
 i(18315,{b=1,f=52,lvl=54,q=3}),
 crit(545,{achID=644,id=1})}})}}),
-h(-356,{attunement={{"i",18249}},coords=14440624802448,mapID=235,g={
+h(-356,{attunement={{"i",18249}},coords=14440624802448,UiMapID=235,g={
 h(-63,{
 i(18250,{b=1,crs={11441,11444,11445,11448,11450,14321,14323,14325,14326,14351},description="NOTE: Do NOT Free Knot if you are doing a Tribute Run. He runs away.",q=2,rwp=40003})}),
 h(-19,{crs={14321,14323,14326},description="The following items can drop from any of the guards.",g={
@@ -4614,7 +4614,7 @@ s(129426,18481,{b=1,f=24,lvl=55,q=2}),
 i(18500,{b=1,f=52,lvl=56,q=3}),
 s(129483,18538,{b=1,f=22,lvl=58,q=4}),
 s(129476,18531,{b=1,f=24,lvl=57,q=3})}})}}),
-h(-357,{attunement={{"i",18249}},coords=14440603203017,mapID=236,maps={237,238},g={
+h(-357,{attunement={{"i",18249}},coords=14440603203017,maps={237,238},UiMapID=236,g={
 h(-58,{
 n(14371,{
 r(22902,{itemID=18487,learnedAt=300,q=1,requireSkill=197})})}),
@@ -4680,7 +4680,7 @@ s(129323,18375,{b=1,f=5,loc=43,lvl=57,q=3}),
 s(129328,18380,{b=1,f=7,loc=46,lvl=57,q=3}),
 s(129326,18378,{b=1,f=6,loc=46,lvl=57,q=3}),
 i(18395,{b=1,f=52,lvl=57,q=3})}})}})}}),
-inst(231,{coords=14260184003860,lore="Located in Dun Morogh, the technological wonder known as Gnomeregan has been the gnomes' capital city for generations. Recently, a hostile race of mutant troggs infested several regions of Dun Morogh - including the great gnome city. In a desperate attempt to destroy the invading troggs, High Tinker Mekkatorque ordered the emergency venting of the city's radioactive waste tanks. Several gnomes sought shelter from the airborne pollutants as they waited for the troggs to die or flee. Unfortunately, though the troggs became irradiated from the toxic assault - their siege continued, unabated. Those gnomes who were not killed by noxious seepage were forced to flee, seeking refuge in the nearby dwarven city of Ironforge. There, High Tinker Mekkatorque set out to enlist brave souls to help his people reclaim their beloved city.\n\nIt is rumored that Mekkatorque's once-trusted advisor, Mekgineer Thermaplug, betrayed his people by allowing the invasion to happen. Now, his sanity shattered, Thermaplug remains in Gnomeregan - furthering his dark schemes and acting as the city's new techno-overlord.",lvl=19,mapID=226,maps={227,228,229},savedInstanceID=90,zoneTextAreaID=133,g={
+inst(231,{coords=14260184003860,lore="Located in Dun Morogh, the technological wonder known as Gnomeregan has been the gnomes' capital city for generations. Recently, a hostile race of mutant troggs infested several regions of Dun Morogh - including the great gnome city. In a desperate attempt to destroy the invading troggs, High Tinker Mekkatorque ordered the emergency venting of the city's radioactive waste tanks. Several gnomes sought shelter from the airborne pollutants as they waited for the troggs to die or flee. Unfortunately, though the troggs became irradiated from the toxic assault - their siege continued, unabated. Those gnomes who were not killed by noxious seepage were forced to flee, seeking refuge in the nearby dwarven city of Ironforge. There, High Tinker Mekkatorque set out to enlist brave souls to help his people reclaim their beloved city.\n\nIt is rumored that Mekkatorque's once-trusted advisor, Mekgineer Thermaplug, betrayed his people by allowing the invasion to happen. Now, his sanity shattered, Thermaplug remains in Gnomeregan - furthering his dark schemes and acting as the city's new techno-overlord.",lvl=19,maps={227,228,229},savedInstanceID=90,UiMapID=226,zoneTextAreaID=133,g={
 h(-63,{
 s(122938,9510,{crs={6228,6235,7079,7800},f=6,loc=47,lvl=27,q=3}),
 s(193798,5108,{cr=6212,f=5,loc=42,lvl=27,q=1}),
@@ -4832,7 +4832,7 @@ r(15628,{b=1,itemID=11828,learnedAt=205,q=2,requireSkill=202}),
 r(3960,{itemID=4414,learnedAt=165,q=2,requireSkill=202}),
 r(3940,{itemID=4410,learnedAt=120,q=2,requireSkill=202}),
 r(3933,{itemID=4409,learnedAt=100,q=2,requireSkill=202})}})}}),
-inst(232,{coords=14430357005550,lore="Protected by the fierce Maraudine centaur, Maraudon is one of the most sacred sites within Desolace. The great temple/cavern is the burial place of Zaetar, one of two immortal sons born to the demigod, Cenarius. Legend holds that Zaetar and the earth elemental princess, Theradras, sired the misbegotten centaur race. It is said that upon their emergence, the barbaric centaur turned on their father and killed him. Some believe that Theradras, in her grief, trapped Zaetar's spirit within the winding cavern - used its energies for some malign purpose. The subterranean tunnels are populated by the vicious, long-dead ghosts of the Centaur Khans, as well as Theradras' own raging, elemental minions.",lvl=41,mapID=280,maps={67,68,281},savedInstanceID=349,zoneTextAreaID=2100,g={
+inst(232,{coords=14430357005550,lore="Protected by the fierce Maraudine centaur, Maraudon is one of the most sacred sites within Desolace. The great temple/cavern is the burial place of Zaetar, one of two immortal sons born to the demigod, Cenarius. Legend holds that Zaetar and the earth elemental princess, Theradras, sired the misbegotten centaur race. It is said that upon their emergence, the barbaric centaur turned on their father and killed him. Some believe that Theradras, in her grief, trapped Zaetar's spirit within the winding cavern - used its energies for some malign purpose. The subterranean tunnels are populated by the vicious, long-dead ghosts of the Centaur Khans, as well as Theradras' own raging, elemental minions.",lvl=41,maps={67,68,281},savedInstanceID=349,UiMapID=280,zoneTextAreaID=2100,g={
 h(-45,{
 q(7065,{coords=14430638001060,lvl=45,qg=13698,r=2,rwp=40003,g={
 qo(1,{providers={{"n",12201}}}),
@@ -4937,7 +4937,7 @@ i(17707,{b=1,f=51,lvl=48,q=3}),
 s(128974,17714,{b=1,f=6,loc=43,lvl=48,q=3}),
 s(128971,17711,{b=1,f=7,loc=46,lvl=48,q=3}),
 i(17713,{b=1,f=52,lvl=48,q=3})}})}})}}),
-inst(226,{coords=14540506005160,lore="Ragefire Chasm consists of a network of volcanic caverns that lie below the orcs' new capital city of Orgrimmar. Recently, rumors have spread that a cult loyal to the demonic Shadow Council has taken up residence within the Chasm's fiery depths. This cult, known as the Burning Blade, threatens the very sovereignty of Durotar. Many believe that the orc Warchief, Thrall, is aware of the Blade's existence and has chosen not to destroy it in the hopes that its members might lead him straight to the Shadow Council. Either way, the dark powers emanating from Ragefire Chasm could undo all that the orcs have fought to attain",lvl=13,mapID=213,savedInstanceID=389,zoneTextAreaID=2437,g={
+inst(226,{coords=14540506005160,lore="Ragefire Chasm consists of a network of volcanic caverns that lie below the orcs' new capital city of Orgrimmar. Recently, rumors have spread that a cult loyal to the demonic Shadow Council has taken up residence within the Chasm's fiery depths. This cult, known as the Burning Blade, threatens the very sovereignty of Durotar. Many believe that the orc Warchief, Thrall, is aware of the Blade's existence and has chosen not to destroy it in the hopes that its members might lead him straight to the Shadow Council. Either way, the dark powers emanating from Ragefire Chasm could undo all that the orcs have fought to attain",lvl=13,savedInstanceID=389,UiMapID=213,zoneTextAreaID=2437,g={
 h(-45,{
 q(5728,{coords=14540320003780,lvl=9,qg=4949,r=1,rwp=40003,sourceQuest=5727,g={
 qo(1,{providers={{"n",11519}}}),
@@ -4979,7 +4979,7 @@ s(126210,14151,{b=1,f=20,lvl=13,q=3}),
 s(126209,14150,{b=1,f=4,loc=42,lvl=13,q=3}),
 s(126206,14147,{b=1,f=6,loc=43,lvl=13,q=3})}}),
 n(11519,{rwp=50004})}}),
-inst(233,{coords=14130500009200,lore="Crafted from the same mighty vines as Razorfen Kraul, Razorfen Downs is the traditional capital city of the quillboar race. The sprawling, thorn-ridden labyrinth houses a veritable army of loyal quillboar as well as their high priests - the Death's Head tribe. Recently, however, a looming shadow has fallen over the crude den. Agents of the undead Scourge - led by the lich, Amnennar the Coldbringer - have taken control over the quillboar race and turned the maze of thorns into a bastion of undead might. Now the quillboar fight a desperate battle to reclaim their beloved city before Amnennar spreads his control across the Barrens.",lvl=35,mapID=300,savedInstanceID=129,zoneTextAreaID=722,g={
+inst(233,{coords=14130500009200,lore="Crafted from the same mighty vines as Razorfen Kraul, Razorfen Downs is the traditional capital city of the quillboar race. The sprawling, thorn-ridden labyrinth houses a veritable army of loyal quillboar as well as their high priests - the Death's Head tribe. Recently, however, a looming shadow has fallen over the crude den. Agents of the undead Scourge - led by the lich, Amnennar the Coldbringer - have taken control over the quillboar race and turned the maze of thorns into a bastion of undead might. Now the quillboar fight a desperate battle to reclaim their beloved city before Amnennar spreads his control across the Barrens.",lvl=35,savedInstanceID=129,UiMapID=300,zoneTextAreaID=722,g={
 h(-45,{
 q(6626,{coords=14130490009400,lvl=28,qg=12866,rwp=40003,g={
 qo(1,{providers={{"n",7873}}}),
@@ -5048,7 +5048,7 @@ s(123962,10763,{b=1,f=7,loc=40,lvl=40,q=3}),
 s(123963,10764,{b=1,f=6,loc=42,lvl=37,q=3}),
 s(123961,10762,{b=1,f=4,loc=42,lvl=37,q=3}),
 s(123964,10765,{b=1,f=5,loc=44,lvl=37,q=3})}})}}),
-inst(234,{coords=14130409409455,lore="Ten thousand years ago - during the War of the Ancients, the mighty demigod, Agamaggan, came forth to battle the Burning Legion. Though the colossal boar fell in combat, his actions helped save Azeroth from ruin. Yet over time, in the areas where his blood fell, massive thorn-ridden vines sprouted from the earth.\n\nThe quillboar - believed to be the mortal offspring of the mighty god, came to occupy these regions and hold them sacred. The heart of these thorn-colonies was known as the Razorfen. The great mass of Razorfen Kraul was conquered by the old crone, Charlga Razorflank. Under her rule, the shamanistic quillboar stage attacks on rival tribes as well as Horde villages. Some speculate that Charlga has even been negotiating with agents of the Scourge - aligning her unsuspecting tribe with the ranks of the Undead for some insidious purpose.",lvl=17,mapID=301,savedInstanceID=47,zoneTextAreaID=491,g={
+inst(234,{coords=14130409409455,lore="Ten thousand years ago - during the War of the Ancients, the mighty demigod, Agamaggan, came forth to battle the Burning Legion. Though the colossal boar fell in combat, his actions helped save Azeroth from ruin. Yet over time, in the areas where his blood fell, massive thorn-ridden vines sprouted from the earth.\n\nThe quillboar - believed to be the mortal offspring of the mighty god, came to occupy these regions and hold them sacred. The heart of these thorn-colonies was known as the Razorfen. The great mass of Razorfen Kraul was conquered by the old crone, Charlga Razorflank. Under her rule, the shamanistic quillboar stage attacks on rival tribes as well as Horde villages. Some speculate that Charlga has even been negotiating with agents of the Scourge - aligning her unsuspecting tribe with the ranks of the Undead for some insidious purpose.",lvl=17,savedInstanceID=47,UiMapID=301,zoneTextAreaID=491,g={
 h(-45,{
 q(1102,{coords=14560362005980,lvl=29,qg=4451,r=1,rwp=40003,g={
 qo(1,{providers={{"i",5793}}}),
@@ -5268,7 +5268,7 @@ s(122429,8226,{f=25,lvl=26,q=3}),
 s(122145,7760,{f=5,loc=46,lvl=34,q=3}),
 s(122116,7727,{f=5,loc=41,lvl=27,q=3}),
 s(122142,7757,{f=28,lvl=32,q=3})})}}),
-inst(246,{attunement={{"i",13704}},coords=14220690707296,lore="The Scholomance is housed within a series of crypts that lie beneath the ruined keep of Caer Darrow. Once owned by the noble Barov family, Caer Darrow fell to ruin following the Second War. As the wizard Kel'thuzad enlisted followers for his Cult of the Damned he would often promise immortality in exchange for serving his Lich King. The Barov family fell to Kel'thuzad's charismatic influence and donated the keep and its crypts to the Scourge. The cultists then killed the Barovs and turned the ancient crypts into a school for necromancy known as the Scholomance. Though Kel'thuzad no longer resides in the crypts, devoted cultists and instructors still remain. The powerful lich, Ras Frostwhisper, rules over the site and guards it in the Scourge's name - while the mortal necromancer, Darkmaster Gandling, serves as the school's insidious headmaster.",lvl=55,mapID=476,maps={306,307,308,309},savedInstanceID=289,sourceQuests={5505,5511},zoneTextAreaID=2057,g={
+inst(246,{attunement={{"i",13704}},coords=14220690707296,lore="The Scholomance is housed within a series of crypts that lie beneath the ruined keep of Caer Darrow. Once owned by the noble Barov family, Caer Darrow fell to ruin following the Second War. As the wizard Kel'thuzad enlisted followers for his Cult of the Damned he would often promise immortality in exchange for serving his Lich King. The Barov family fell to Kel'thuzad's charismatic influence and donated the keep and its crypts to the Scourge. The cultists then killed the Barovs and turned the ancient crypts into a school for necromancy known as the Scholomance. Though Kel'thuzad no longer resides in the crypts, devoted cultists and instructors still remain. The powerful lich, Ras Frostwhisper, rules over the site and guards it in the Scourge's name - while the mortal necromancer, Darkmaster Gandling, serves as the school's insidious headmaster.",lvl=55,maps={306,307,308,309},savedInstanceID=289,sourceQuests={5505,5511},UiMapID=476,zoneTextAreaID=2057,g={
 h(-12,{awp=30002,rwp=50004,g={
 ach(645)}}),
 h(-45,{awp=10300,rwp=50004,g={
@@ -5590,7 +5590,7 @@ i(5442,{q=1}),
 s(121034,6220,{b=1,f=20,lvl=20,q=3}),
 s(121136,6324,{b=1,f=4,loc=42,lvl=20,q=3}),
 s(121201,6392,{b=1,f=4,loc=45,lvl=20,q=3})}})}}),
-inst(236,{lore="Once the jewel of northern Lordaeron, the city of Stratholme is where Prince Arthas turned against his mentor, Uther Lightbringer, and slaughtered hundreds of his own subjects who were believed to have contracted the dreaded plague of undeath. Arthas' downward spiral and ultimate surrender to the Lich King soon followed. The broken city is now inhabited by the undead Scourge	-- led by the powerful lich, Kel'Thuzad. A contingent of Scarlet Crusaders, led by Grand Crusader Dathrohan, also holds a portion of the ravaged city. The two sides are locked in constant, violent combat. Those adventurers brave (or foolish) enough to enter Stratholme will be forced to contend with both factions before long. It is said that the city is guarded by three massive watchtowers, as well as powerful necromancers, banshees and abominations. There have also been reports of a malefic Death Knight riding atop an unholy steed, dispensing indiscriminate wrath on all those who venture within the realm of the Scourge.",lvl=48,mapID=317,maps={318},savedInstanceID=329,zoneTextAreaID=2017,g={
+inst(236,{lore="Once the jewel of northern Lordaeron, the city of Stratholme is where Prince Arthas turned against his mentor, Uther Lightbringer, and slaughtered hundreds of his own subjects who were believed to have contracted the dreaded plague of undeath. Arthas' downward spiral and ultimate surrender to the Lich King soon followed. The broken city is now inhabited by the undead Scourge	-- led by the powerful lich, Kel'Thuzad. A contingent of Scarlet Crusaders, led by Grand Crusader Dathrohan, also holds a portion of the ravaged city. The two sides are locked in constant, violent combat. Those adventurers brave (or foolish) enough to enter Stratholme will be forced to contend with both factions before long. It is said that the city is guarded by three massive watchtowers, as well as powerful necromancers, banshees and abominations. There have also been reports of a malefic Death Knight riding atop an unholy steed, dispensing indiscriminate wrath on all those who venture within the realm of the Scourge.",lvl=48,maps={318},savedInstanceID=329,UiMapID=317,zoneTextAreaID=2017,g={
 h(-12,{
 ach(646,{
 crit(550,{achID=646,id=1,providers={{"n",10813}}})})}),
@@ -5868,7 +5868,7 @@ s(128396,16687,{b=1,f=4,loc=46,lvl=56,q=3}),
 s(128418,16709,{b=1,f=5,loc=46,lvl=56,q=3}),
 s(128428,16719,{b=1,f=5,loc=46,lvl=56,q=3}),
 crit(3270,{achID=646,id=1})}})}})}}),
-inst(63,{coords=14360422008260,lore="Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",lvl=10,mapID=291,maps={55,292},savedInstanceID=36,zoneTextAreaID=1581,g={
+inst(63,{coords=14360422008260,lore="Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",lvl=10,maps={55,292},savedInstanceID=36,UiMapID=291,zoneTextAreaID=1581,g={
 h(-45,{
 q(168,{coords=14530702004080,lvl=14,qg=656,r=2,rwp=40003,g={
 qo(1,{providers={{"i",1894}}}),
@@ -5964,7 +5964,7 @@ n(645,{rwp=40003,g={
 p(44,{itemID=8490,petTypeID=8,q=1,spellID=10677}),
 s(120261,5198,{b=1,f=27,lvl=17,q=3}),
 s(120260,5197,{b=1,f=23,lvl=16,q=3})}})}}),
-inst(238,{coords=14530516006940,lore="The Stockade is a high-security prison complex, hidden beneath the canal district of Stormwind city. Presided over by Warden Thelwater, the Stockade is home to petty crooks, political insurgents, murderers and a score of the most dangerous criminals in the land. Recently, a prisoner-led revolt has resulted in a state of pandemonium within the stockade - where the guards have been driven out and the convicts roam free. Warden Thelwater has managed to escape the holding area and is currently enlisting brave thrill-seekers to venture into the prison and kill the uprising's mastermind - the cunning felon, Bazil Thredd.",lvl=15,mapID=225,savedInstanceID=34,g={
+inst(238,{coords=14530516006940,lore="The Stockade is a high-security prison complex, hidden beneath the canal district of Stormwind city. Presided over by Warden Thelwater, the Stockade is home to petty crooks, political insurgents, murderers and a score of the most dangerous criminals in the land. Recently, a prisoner-led revolt has resulted in a state of pandemonium within the stockade - where the guards have been driven out and the convicts roam free. Warden Thelwater has managed to escape the holding area and is currently enlisting brave thrill-seekers to venture into the prison and kill the uprising's mastermind - the cunning felon, Bazil Thredd.",lvl=15,savedInstanceID=34,UiMapID=225,g={
 h(-45,{
 q(389,{coords=14530577004790,lvl=16,qg=1646,r=2,rwp=40001,sourceQuest=373}),
 q(377,{coords=14310720004680,lvl=24,qg=270,r=2,rwp=40001,g={
@@ -6004,7 +6004,7 @@ i(3630,{q=1})}}),
 n(1716,{rwp=40001,g={
 ach(633),
 i(2926,{q=1})}})}}),
-inst(237,{coords=14350692005480,lore="Over a thousand years ago, the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, attempted to bring back an ancient blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire buckled in upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows. There they erected a great temple to Hakkar - where they could prepare for his arrival into the physical world. The great dragon Aspect, Ysera, learned of the Atal'ai's plans and smashed the temple beneath the marshes. To this day, the temple's drowned ruins are guarded by the green dragons who prevent anyone from getting in or out. However, it is believed that some of the fanatical Atal'ai may have survived Ysera's wrath - and recommitted themselves to the dark service of Hakkar.",lvl=45,mapID=220,savedInstanceID=109,g={
+inst(237,{coords=14350692005480,lore="Over a thousand years ago, the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, attempted to bring back an ancient blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire buckled in upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows. There they erected a great temple to Hakkar - where they could prepare for his arrival into the physical world. The great dragon Aspect, Ysera, learned of the Atal'ai's plans and smashed the temple beneath the marshes. To this day, the temple's drowned ruins are guarded by the green dragons who prevent anyone from getting in or out. However, it is believed that some of the fanatical Atal'ai may have survived Ysera's wrath - and recommitted themselves to the dark service of Hakkar.",lvl=45,savedInstanceID=109,UiMapID=220,g={
 h(-45,{
 q(9053,{c={11},coords=14490716007600,lvl=50,phase=14,qg=9619,rwp=40003,sourceQuest=9051,g={
 qo(1,{providers={{"i",22444}}}),
@@ -6168,7 +6168,7 @@ s(124026,10836,{b=1,f=27,lvl=50,q=3}),
 s(124025,10835,{b=1,f=8,lvl=50,q=3}),
 s(124023,10833,{b=1,f=6,loc=40,lvl=50,q=3}),
 i(10829,{b=1,f=51,lvl=50,q=3})}})}}),
-inst(239,{coords={160366002940,14180640004400},lore="Uldaman is an ancient Titan vault buried deep within the Khaz Mountains, accessible from the Badlands. Partially excavated, it has since fallen into the hands of the Dark Iron dwarves who seek to corrupt its riches for their master, Ragnaros.",lvl=35,mapID=230,maps={16,231},savedInstanceID=70,g={
+inst(239,{coords={160366002940,14180640004400},lore="Uldaman is an ancient Titan vault buried deep within the Khaz Mountains, accessible from the Badlands. Partially excavated, it has since fallen into the hands of the Dark Iron dwarves who seek to corrupt its riches for their master, Ragnaros.",lvl=35,maps={16,231},savedInstanceID=70,UiMapID=230,g={
 h(-44,{
 prof(333,{
 n(11073,{description="To get the Annora to spawn, you'll have to kill all scorpions first."})})}),
@@ -6334,7 +6334,7 @@ i(7672,{q=1}),
 s(122861,9418,{b=1,f=26,lvl=40,q=3}),
 s(122857,9413,{b=1,f=24,lvl=40,q=3}),
 i(11118,{b=1,f=52,lvl=40,q=3})}})}}),
-inst(240,{coords={14130459003570,14140520005520},lore="Recently, a night elf druid named Naralex discovered a network of underground caverns within the heart of the Barrens. Dubbed the 'Wailing Caverns', these natural caves were filled with steam fissures which produced long, mournful wails as they vented. Naralex believed he could use the caverns' underground springs to restore lushness and fertility to the Barrens - but to do so would require siphoning the energies of the fabled Emerald Dream.\n\nOnce connected to the Dream, however, the druid's vision somehow became a nightmare. Soon the Wailing Caverns began to change - the waters turned foul and the once-docile creatures inside metamorphosed into vicious, deadly predators. It is said that Naralex himself still resides somewhere inside the heart of the labyrinth, trapped beyond the edges of the Emerald Dream. Even his former acolytes have been corrupted by their master's waking nightmare - transformed into the wicked Druids of the Fang.",lvl=10,mapID=279,savedInstanceID=43,g={
+inst(240,{coords={14130459003570,14140520005520},lore="Recently, a night elf druid named Naralex discovered a network of underground caverns within the heart of the Barrens. Dubbed the 'Wailing Caverns', these natural caves were filled with steam fissures which produced long, mournful wails as they vented. Naralex believed he could use the caverns' underground springs to restore lushness and fertility to the Barrens - but to do so would require siphoning the energies of the fabled Emerald Dream.\n\nOnce connected to the Dream, however, the druid's vision somehow became a nightmare. Soon the Wailing Caverns began to change - the waters turned foul and the once-docile creatures inside metamorphosed into vicious, deadly predators. It is said that Naralex himself still resides somewhere inside the heart of the labyrinth, trapped beyond the edges of the Emerald Dream. Even his former acolytes have been corrupted by their master's waking nightmare - transformed into the wicked Druids of the Fang.",lvl=10,savedInstanceID=43,UiMapID=279,g={
 h(-45,{description="To get to the quest giver hub outside the instance:\n\nWhen facing the mouth of the cave, you should see that the entrance looks like a skull. The questgivers are in the left eye. To get there, climb up the mountain, drop onto the head, drop onto the brow, drop onto the nose, face the instance, and go into the eye on the left",g={
 q(1487,{coords=14130460003570,lvl=15,qg=5768,rwp=40003,g={
 qo(1,{providers={{"n",3636}}}),
@@ -6424,7 +6424,7 @@ i(10441,{b=1,lvl=15,q=1}),
 s(121269,6461,{b=1,f=4,loc=41,lvl=20,q=3}),
 s(121428,6627,{b=1,f=6,loc=42,lvl=20,q=3}),
 i(6463,{b=1,f=52,lvl=20,q=3})}})}}),
-inst(241,{coords=14460390001900,lore="Troll legends tell of a powerful sword called Sul'thraze the Lasher, a weapon capable of instilling fear and weakness in even the most formidable of foes. Long ago, the weapon was split in half. However, rumors have circulated that the two halves may be found somewhere within Zul'Farrak's walls. Reports have also suggested that a band of mercenaries fleeing Gadgetzan wandered into the city and became trapped. Their fate remains unknown. But perhaps most disturbing of all are the hushed whispers of an ancient creature sleeping within a sacred pool at the city's heart - a mighty demigod who will wreak untold destruction upon any adventurer foolish enough to awaken him.",lvl=39,mapID=219,savedInstanceID=209,zoneTextAreaID=978,g={
+inst(241,{coords=14460390001900,lore="Troll legends tell of a powerful sword called Sul'thraze the Lasher, a weapon capable of instilling fear and weakness in even the most formidable of foes. Long ago, the weapon was split in half. However, rumors have circulated that the two halves may be found somewhere within Zul'Farrak's walls. Reports have also suggested that a band of mercenaries fleeing Gadgetzan wandered into the city and became trapped. Their fate remains unknown. But perhaps most disturbing of all are the hushed whispers of an ancient creature sleeping within a sacred pool at the city's heart - a mighty demigod who will wreak untold destruction upon any adventurer foolish enough to awaken him.",lvl=39,savedInstanceID=209,UiMapID=219,zoneTextAreaID=978,g={
 h(-45,{
 q(2768,{coords=14460525002850,lvl=40,qg=7407,rwp=40003,g={
 qo(1,{providers={{"i",8548}}}),
@@ -6874,7 +6874,7 @@ s(139112,28766,{b=1,f=3,lvl=70,q=4}),
 s(139111,28765,{b=1,f=3,lvl=70,q=4}),
 i(28763,{b=1,f=52,lvl=70,q=4}),
 i(28757,{b=1,f=52,lvl=70,q=4})}})}}),
-inst(746,{coords=19490693102367,isLockoutShared=1,isRaid=1,lore="When the infamous Dragon Aspect, Deathwing, discovered the Dark Portal and Draenor, he felt sure that few of Draenor's denizens would dare challenge the black dragonflight, so he scattered clutches of his eggs throughout the world.\n\nDeathwing made a serious miscalculation when he chose to leave his eggs under meager guardianship in Blade's Edge Mountains. The guardian dragons were torn from the sky by the gronn living in Blade's Edge, and the leader of the gronn, Gruul, impaled the wyrms he fought on the stone spires of the mountains.\n\nToday Gruul the Dragonkiller is worshipped as a deity by the ogres of Blade's Edge Mountains. His powerful sons ravage both the spires of their home and the plains of Nagrand. Gruul's unparalleled strength and experience in battle would pose a serious threat if he ever chose to attack Horde or Alliance forces in Outland.",lvl=68,mapID=330,savedInstanceID=565,g={
+inst(746,{coords=19490693102367,isLockoutShared=1,isRaid=1,lore="When the infamous Dragon Aspect, Deathwing, discovered the Dark Portal and Draenor, he felt sure that few of Draenor's denizens would dare challenge the black dragonflight, so he scattered clutches of his eggs throughout the world.\n\nDeathwing made a serious miscalculation when he chose to leave his eggs under meager guardianship in Blade's Edge Mountains. The guardian dragons were torn from the sky by the gronn living in Blade's Edge, and the leader of the gronn, Gruul, impaled the wyrms he fought on the stone spires of the mountains.\n\nToday Gruul the Dragonkiller is worshipped as a deity by the ogres of Blade's Edge Mountains. His powerful sons ravage both the spires of their home and the plains of Nagrand. Gruul's unparalleled strength and experience in battle would pose a serious threat if he ever chose to attack Horde or Alliance forces in Outland.",lvl=68,savedInstanceID=565,UiMapID=330,g={
 h(-19,{crs={18831,19044},g={
 cu(42,{phase=20})}}),
 e(1564,{npcID=18831,g={
@@ -6906,7 +6906,7 @@ s(139156,28810,{b=1,f=6,loc=47,lvl=70,q=4}),
 i(28830,{b=1,f=53,lvl=70,q=4}),
 i(28823,{b=1,f=53,lvl=70,q=4}),
 i(31750,{q=1})}})}}),
-inst(747,{coords=19440475105208,isLockoutShared=1,isRaid=1,lore="After the Legion came to Outland, Magtheridon controlled all but small pockets of Outland. Even so, he was taken largely by surprise when Illidan and his allies conquered the Black Temple. Many believed that Magtheridon had been slain in the attack, but, when Illidan discovered that Magtheridon's blood had a transformative, corrupting effect on orcs, the beaten pit lord was dragged to Hellfire Citadel.\n\nBound by chains both physical and magical, Magtheridon survives, at the brink of death. Each day, Illidan's minions drain his tainted blood, pooling it for a purpose as malevolent as Magtheridon himself: the creation of a new army of barbaric fel orcs.",lvl=68,mapID=331,savedInstanceID=544,g={
+inst(747,{coords=19440475105208,isLockoutShared=1,isRaid=1,lore="After the Legion came to Outland, Magtheridon controlled all but small pockets of Outland. Even so, he was taken largely by surprise when Illidan and his allies conquered the Black Temple. Many believed that Magtheridon had been slain in the attack, but, when Illidan discovered that Magtheridon's blood had a transformative, corrupting effect on orcs, the beaten pit lord was dragged to Hellfire Citadel.\n\nBound by chains both physical and magical, Magtheridon survives, at the brink of death. Each day, Illidan's minions drain his tainted blood, pooling it for a purpose as malevolent as Magtheridon himself: the creation of a new army of barbaric fel orcs.",lvl=68,savedInstanceID=544,UiMapID=331,g={
 h(-45,{
 q(11002,{maps={1944},qs=32385,r=2,g={
 i(28792,{b=1,f=52,q=4}),
@@ -6961,7 +6961,7 @@ i(23441,{q=3}),
 i(23439,{q=3}),
 i(23438,{q=3}),
 i(23437,{q=3})}})}})}}),
-inst(748,{coords={19460502004100,19460519003290},isLockoutShared=1,isRaid=1,lore="Whoever controls the water controls Outland.\n\nThese are the words of Lord Illidan Stormrage to his most trusted lieutenant, Lady Vashj. Shortly after the Third War, when Illidan requested the aid of the naga, a group of naga led by Lady Vashj answered his call. Ever since, Vashj has displayed a fierce dedication to Illidan.\n\nNow the naga witch carefully monitors Coilfang's operations from her seat of power within Serpentshrine Cavern. Far more at home here among the waters of the reservoir than locked within the cold stone walls of Black Temple, Vashj maintains a close eye on her minions and personally oversees the draining of Zangarmarsh.\n\nWhether her loyalties belong to Illidan alone, however, remains to be seen.",lvl=68,mapID=332,phase=18,savedInstanceID=548,g={
+inst(748,{coords={19460502004100,19460519003290},isLockoutShared=1,isRaid=1,lore="Whoever controls the water controls Outland.\n\nThese are the words of Lord Illidan Stormrage to his most trusted lieutenant, Lady Vashj. Shortly after the Third War, when Illidan requested the aid of the naga, a group of naga led by Lady Vashj answered his call. Ever since, Vashj has displayed a fierce dedication to Illidan.\n\nNow the naga witch carefully monitors Coilfang's operations from her seat of power within Serpentshrine Cavern. Far more at home here among the waters of the reservoir than locked within the cold stone walls of Black Temple, Vashj maintains a close eye on her minions and personally oversees the draining of Zangarmarsh.\n\nWhether her loyalties belong to Illidan alone, however, remains to be seen.",lvl=68,phase=18,savedInstanceID=548,UiMapID=332,g={
 h(-45,{awp=20100,g={
 q(10944,{coords=3320480001820,description="After you defeat Fathom-Lord Karathress, Seer Olum will be freed from his cage and offer you the quest.",maps={1948},qg=22820,sourceQuest=10708})}}),
 h(-63,{
@@ -7076,7 +7076,7 @@ i(30621,{b=1,f=53,lvl=70,q=4}),
 i(32895,{b=1,lvl=70,q=4,rwp=40003,g={
 i(32897,{q=2})}}),
 i(29906,{f=55,q=1})}})}}),
-inst(749,{coords=19530737306371,isLockoutShared=1,isRaid=1,lore="With Outland serving as the strategic battlefront in the ongoing Burning Crusade, the Naaru used Tempest Keep to reach the shattered land. However, when the Naaru set out from their stronghold, Prince Kael'thas and his blood elves quickly raided the dimensional fortress and assumed control over its satellite structures. Guided by some unknown purpose, Kael'thas manipulates the keep's otherworldly technologies, using them to harness the chaotic energies of the Netherstorm itself.",lvl=70,mapID=334,phase=18,savedInstanceID=550,g={
+inst(749,{coords=19530737306371,isLockoutShared=1,isRaid=1,lore="With Outland serving as the strategic battlefront in the ongoing Burning Crusade, the Naaru used Tempest Keep to reach the shattered land. However, when the Naaru set out from their stronghold, Prince Kael'thas and his blood elves quickly raided the dimensional fortress and assumed control over its satellite structures. Guided by some unknown purpose, Kael'thas manipulates the keep's otherworldly technologies, using them to harness the chaotic energies of the Netherstorm itself.",lvl=70,phase=18,savedInstanceID=550,UiMapID=334,g={
 h(-45,{
 q(11007,{qs=32405,g={
 i(30018,{b=1,f=51,q=4}),
@@ -7184,7 +7184,7 @@ s(140657,30311,{collectible=false,cr=21272,f=25,lvl=70,q=5}),
 i(32896,{b=1,lvl=70,q=4,rwp=40003,g={
 i(32897,{q=2})}}),
 i(29905,{f=55,q=1})}})}}),
-inst(750,{coords={750360001610,14460647004990},isLockoutShared=1,isRaid=1,lore="The Battle of Mount Hyjal was the final bloody conflict that concluded the Third War. The battle was the culmination of years of fighting between the various mortal forces of Azeroth and the demonic and undead armies of the Burning Legion, and saw the demons' invasion end in decisive failure.\n\nSpecifically, the event took place as part of the invasion of Kalimdor phase of the war, where Archimonde struck directly at the World Tree Nordrassil on Mount Hyjal as part of his endgame. The battle began when a mortal coalition of night elves, Alliance, and New Horde elements arrayed themselves before the World Tree to halt Archimonde's advance. Though they were unable to stand against the Legion indefinitely, they aimed to buy time for Malfurion Stormrage to prepare a proper defense.",lvl=70,mapID=329,phase=19,savedInstanceID=534,zoneTextAreaID=3606,g={
+inst(750,{coords={750360001610,14460647004990},isLockoutShared=1,isRaid=1,lore="The Battle of Mount Hyjal was the final bloody conflict that concluded the Third War. The battle was the culmination of years of fighting between the various mortal forces of Azeroth and the demonic and undead armies of the Burning Legion, and saw the demons' invasion end in decisive failure.\n\nSpecifically, the event took place as part of the invasion of Kalimdor phase of the war, where Archimonde struck directly at the World Tree Nordrassil on Mount Hyjal as part of his endgame. The battle began when a mortal coalition of night elves, Alliance, and New Horde elements arrayed themselves before the World Tree to halt Archimonde's advance. Though they were unable to stand against the Legion indefinitely, they aimed to buy time for Malfurion Stormrage to prepare a proper defense.",lvl=70,phase=19,savedInstanceID=534,UiMapID=329,zoneTextAreaID=3606,g={
 h(-12,{
 ach(959,{maps={75},minReputation={990,42000}})}),
 h(-31,{
@@ -7696,7 +7696,7 @@ s(142870,32524,{b=1,f=3,lvl=70,q=4}),
 i(32497,{b=1,f=52,lvl=70,q=4}),
 i(32496,{b=1,f=53,lvl=70,q=4}),
 i(32483,{b=1,f=53,lvl=70,q=4})}})}}),
-inst(77,{awp=20300,coords=19420818006430,isRaid=1,lore="When the high elves were first exiled and landed in Lordaeron, they met violent clashes with the forest trolls, who viewed them as defiling their homeland. At the time of the founding of Quel'Thalas, the Amani Empire was the most powerful empire in the Eastern Kingdoms; they still held much of northern Lordaeron in their territorial grasp.\n\nEventually, the high elves joined with the humans of Arathor and defeated the forest trolls in an immense battle that signaled the end of the forest trolls' empire. The Amani would never recover enough to extend their land beyond their home province of Zul'Aman, but they continued to be an enemy of humans and elves for thousands of years.\n\nZul'jin, planning to take revenge against Quel'Thalas, saw the opportunity when most of the blood elves and Horde were busy fighting on Outland. He had his champions harness the power of the loa with the help of the cunning Hex Lord Malacrass.",lvl=68,mapID=333,phase=20,rwp=40100,savedInstanceID=568,g={
+inst(77,{awp=20300,coords=19420818006430,isRaid=1,lore="When the high elves were first exiled and landed in Lordaeron, they met violent clashes with the forest trolls, who viewed them as defiling their homeland. At the time of the founding of Quel'Thalas, the Amani Empire was the most powerful empire in the Eastern Kingdoms; they still held much of northern Lordaeron in their territorial grasp.\n\nEventually, the high elves joined with the humans of Arathor and defeated the forest trolls in an immense battle that signaled the end of the forest trolls' empire. The Amani would never recover enough to extend their land beyond their home province of Zul'Aman, but they continued to be an enemy of humans and elves for thousands of years.\n\nZul'jin, planning to take revenge against Quel'Thalas, saw the opportunity when most of the blood elves and Horde were busy fighting on Outland. He had his champions harness the power of the loa with the help of the cunning Hex Lord Malacrass.",lvl=68,phase=20,rwp=40100,savedInstanceID=568,UiMapID=333,g={
 h(-45,{
 q(11165,{coords=19420710006890,lvl=70,qg=23761,sourceQuest=11164}),
 q(11178,{lvl=70,maps={1942},qs=33102}),
@@ -8046,7 +8046,7 @@ s(138614,28268,{b=1,f=5,loc=44,lvl=70,q=3}),
 s(138284,27937,{b=1,f=23,lvl=68,q=3}),
 s(138144,27797,{b=1,f=5,loc=41,lvl=70,q=3}),
 s(138223,27876,{b=1,f=23,lvl=70,q=3})}})}})}})}}),
-inst(248,{coords=19440476505357,lore="Hellfire Ramparts make up the first wing of Hellfire Citadel. The citadel itself sits in the center of the zone, in the middle of a broken-up wall that divided the zone before the conflict began. The Ramparts takes place atop this wall along the sides of the citadel.",lvl=57,mapID=347,savedInstanceID=543,zoneTextAreaID=3562,g={
+inst(248,{coords=19440476505357,lore="Hellfire Ramparts make up the first wing of Hellfire Citadel. The citadel itself sits in the center of the zone, in the middle of a broken-up wall that divided the zone before the conflict began. The Ramparts takes place atop this wall along the sides of the citadel.",lvl=57,savedInstanceID=543,UiMapID=347,zoneTextAreaID=3562,g={
 h(-45,{
 q(9587,{lvl=59,maps={1944},qs=23890,r=2,rwp=40300}),
 q(9588,{lvl=59,maps={1944},qs=23892,r=1,rwp=40300}),
@@ -8257,7 +8257,7 @@ s(144560,34610,{b=1,f=4,loc=42,lvl=70,q=4}),
 s(144563,34613,{b=1,f=5,loc=41,lvl=70,q=4}),
 mnt(46628,{b=1,itemID=35513,lvl=40,q=4}),
 s(144564,34614,{b=1,f=6,loc=42,lvl=70,q=4})}})}})}}),
-inst(250,{coords=19520396305767,lore="Its inhabitants are mostly ethereals opposing the Consortium. The ethereals of the Consortium cannot enter due to the anti-ethereal wards set by Nexus-Prince Shaffar; they have attempted to breach the gates with little success, but have still tested whether or not their efforts worked - often resulting in the spontaneous combustion (for lack of a better term) of the ethereal tester sent through the gate. According to the Consortium, the ethereals in the Mana-Tombs are robbing it blind and if you wish to do business with them, you'll have to aid in taking out the competition.",lvl=61,mapID=272,savedInstanceID=557,zoneTextNames={DUNGEON_FLOOR_MANATOMBS1},g={
+inst(250,{coords=19520396305767,lore="Its inhabitants are mostly ethereals opposing the Consortium. The ethereals of the Consortium cannot enter due to the anti-ethereal wards set by Nexus-Prince Shaffar; they have attempted to breach the gates with little success, but have still tested whether or not their efforts worked - often resulting in the spontaneous combustion (for lack of a better term) of the ethereal tester sent through the gate. According to the Consortium, the ethereals in the Mana-Tombs are robbing it blind and if you wish to do business with them, you'll have to aid in taking out the competition.",lvl=61,savedInstanceID=557,UiMapID=272,zoneTextNames={DUNGEON_FLOOR_MANATOMBS1},g={
 h(-45,{
 q(10981,{coords=19490528001500,lvl=70,maxReputation={933,42000},minReputation={933,21000},qg=22919,repeatable=1,sourceQuest=10977,g={
 qo(1,{cost={{"i",31941,1}}}),
@@ -8368,7 +8368,7 @@ s(142428,32082,{b=1,f=8,lvl=70,q=4}),
 i(27828,{b=1,f=53,lvl=70,q=3}),
 s(138746,28400,{b=1,f=25,lvl=70,q=3}),
 s(138184,27837,{b=1,f=5,loc=46,lvl=70,q=3})}})}})}}),
-inst(251,{coords=750268003680,description="This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",lore="Old Hillsbrad Foothills is one of the timeways accessible in the Caverns of Time. The setting is seven years before WoW's present, to when the future Warchief Thrall was a slave of Aedelas Blackmoore, master of Durnholde Keep. The questing involves helping Thrall escape. The instance area in question spans from Southshore (where familiar personalities of WoW present can be found) to Tarren Mill.",lvl=63,mapID=274,savedInstanceID=560,zoneTextAreaID=2367,g={
+inst(251,{coords=750268003680,description="This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",lore="Old Hillsbrad Foothills is one of the timeways accessible in the Caverns of Time. The setting is seven years before WoW's present, to when the future Warchief Thrall was a slave of Aedelas Blackmoore, master of Durnholde Keep. The questing involves helping Thrall escape. The instance area in question spans from Southshore (where familiar personalities of WoW present can be found) to Tarren Mill.",lvl=63,savedInstanceID=560,UiMapID=274,zoneTextAreaID=2367,g={
 h(-45,{
 q(10284,{lvl=66,qg=17876,rwp=40300,sourceQuest=10283}),
 q(12513,{awp=20403,coords=14460539002890,lvl=66,qg=28126,races={1,3,7},g={
@@ -8563,7 +8563,7 @@ i(23572,{phase=17,q=3}),
 s(142419,32073,{b=1,f=7,loc=41,lvl=70,q=4}),
 s(139701,29355,{b=1,f=28,lvl=70,q=4}),
 i(33834,{q=1})}})}})}}),
-inst(253,{attunement={{"i",27991}},coords=19520396307355,lore="Auchindoun is a former draenei holy site and Horde fortress in the middle of the Bone Wastes in Outland's Terokkar Forest. It was a hallowed ground until the Shadow Council took over, summoned an extremely powerful demon as old as time itself, and destroyed half of Terokkar Forest in the process. Different factions now vie for power in this magical spot: Ethereals suck the arcane energy from the Mana-Tombs, the Burning Legion harvests souls inside the Auchenai Crypts, arakkoa zealots work dark magic in the Sethekk Halls, and the Shadow Council plots its domination of Outland from within the Shadow Labyrinth.",lvl=65,mapID=260,savedInstanceID=555,zoneTextAreaID=3789,g={
+inst(253,{attunement={{"i",27991}},coords=19520396307355,lore="Auchindoun is a former draenei holy site and Horde fortress in the middle of the Bone Wastes in Outland's Terokkar Forest. It was a hallowed ground until the Shadow Council took over, summoned an extremely powerful demon as old as time itself, and destroyed half of Terokkar Forest in the process. Different factions now vie for power in this magical spot: Ethereals suck the arcane energy from the Mana-Tombs, the Burning Legion harvests souls inside the Auchenai Crypts, arakkoa zealots work dark magic in the Sethekk Halls, and the Shadow Council plots its domination of Outland from within the Shadow Labyrinth.",lvl=65,savedInstanceID=555,UiMapID=260,zoneTextAreaID=3789,g={
 h(-45,{
 q(10178,{coords=19520399007230,lvl=68,qg=19496,rwp=40300}),
 q(10095,{lvl=68,providers={{"o",182947}},rwp=40300,sourceQuest=10094,g={
@@ -8735,7 +8735,7 @@ i(23572,{phase=17,q=3}),
 s(139594,29248,{b=1,f=5,loc=47,lvl=70,q=4}),
 i(33861,{q=1}),
 s(139706,29360,{b=1,f=20,lvl=70,q=4})}})}})}}),
-inst(255,{attunement={{"q",10296}},coords=750372008330,description="You must have obtained the quest \"The Black Morass\" in order to enter.",lore="The Black Morass (also known as Opening of the Dark Portal) is one of the timeways accessible in the Caverns of Time. In this wing, a group of players must defend the last Guardian Medivh, in a swamp known as The Black Morass. The Guardian Medivh, possessed by Sargeras, attempts to open the Dark Portal to Draenor, while wave upon wave of dragonkin of the Infinite Dragonflight attempt to defeat Medivh in order to alter time and halt the invasion of Azeroth from Draenor.",lvl=65,mapID=273,savedInstanceID=269,zoneTextAreaID=2366,g={
+inst(255,{attunement={{"q",10296}},coords=750372008330,description="You must have obtained the quest \"The Black Morass\" in order to enter.",lore="The Black Morass (also known as Opening of the Dark Portal) is one of the timeways accessible in the Caverns of Time. In this wing, a group of players must defend the last Guardian Medivh, in a swamp known as The Black Morass. The Guardian Medivh, possessed by Sargeras, attempts to open the Dark Portal to Draenor, while wave upon wave of dragonkin of the Infinite Dragonflight attempt to defeat Medivh in order to alter time and halt the invasion of Azeroth from Draenor.",lvl=65,savedInstanceID=269,UiMapID=273,zoneTextAreaID=2366,g={
 h(-45,{
 q(10298,{lvl=66,qg=20201,rwp=40300,sourceQuest=10297,g={
 i(29323,{b=1,f=52,q=3}),
@@ -8800,7 +8800,7 @@ s(139593,29247,{b=1,f=5,loc=45,lvl=70,q=4}),
 s(139599,29253,{b=1,f=7,loc=45,lvl=70,q=4}),
 i(23572,{phase=17,q=3}),
 s(139702,29356,{b=1,f=26,lvl=70,q=4})}})}})}}),
-inst(256,{coords=19440460605174,lore="The Blood Furnace is the second wing of the Hellfire Citadel. The instance takes place above Hellfire Ramparts, inside of the tower that overlooks the ramparts itself. The pit lord Magtheridon is entrapped by the fel orcs' sorcery at the base of the tower and they're using his blood to manufacture a new Fel Horde, infused with his demonic energy.",lvl=58,mapID=261,savedInstanceID=542,zoneTextAreaID=3713,g={
+inst(256,{coords=19440460605174,lore="The Blood Furnace is the second wing of the Hellfire Citadel. The instance takes place above Hellfire Ramparts, inside of the tower that overlooks the ramparts itself. The pit lord Magtheridon is entrapped by the fel orcs' sorcery at the base of the tower and they're using his blood to manufacture a new Fel Horde, infused with his demonic energy.",lvl=58,savedInstanceID=542,UiMapID=261,zoneTextAreaID=3713,g={
 h(-45,{
 q(9607,{coords=19440564006670,lvl=59,qg=17479,r=2,rwp=40300,sourceQuest=9575,g={
 i(25714,{b=1,f=51,q=3}),
@@ -8887,7 +8887,7 @@ s(137859,27512,{b=1,f=25,lvl=70,q=3}),
 s(138610,28264,{b=1,f=5,loc=42,lvl=70,q=3}),
 s(139591,29245,{b=1,f=6,loc=47,lvl=70,q=4}),
 s(137869,27522,{b=1,f=6,loc=43,lvl=70,q=3})}})}}))}}),
-inst(257,{coords=19530717405495,lore="Since Kael'thas and his blood elves seized Tempest Keep from the naaru they have had quite the time to investigate and find a usage for the technology in it. The Botanica appears to be the satellite chosen especially for this purpose. Here, blood elf scientists carry out experiments on the flora in Outland, how naaru technology can be used to create and manipulate living beings, and how all this can grant the blood elves new powers. It seems, however, that the results were not quite as expected, and thus some of the experiments have gotten out of control...",lvl=65,mapID=266,savedInstanceID=553,zoneTextAreaID=3847,g={
+inst(257,{coords=19530717405495,lore="Since Kael'thas and his blood elves seized Tempest Keep from the naaru they have had quite the time to investigate and find a usage for the technology in it. The Botanica appears to be the satellite chosen especially for this purpose. Here, blood elf scientists carry out experiments on the flora in Outland, how naaru technology can be used to create and manipulate living beings, and how all this can grant the blood elves new powers. It seems, however, that the results were not quite as expected, and thus some of the experiments have gotten out of control...",lvl=65,savedInstanceID=553,UiMapID=266,zoneTextAreaID=3847,g={
 h(-45,{
 q(10257,{coords=19530583008640,lvl=67,qg=19481,sourceQuest=10256,g={
 qo(1,{providers={{"i",28769}}})}})}),
@@ -9026,7 +9026,7 @@ i(33860,{q=1}),
 i(23572,{phase=17,q=3}),
 s(139708,29362,{b=1,f=25,lvl=70,q=4}),
 s(140879,30533,{b=1,f=7,loc=46,lvl=70,q=4})}})}})}}),
-inst(259,{attunement={{"i",28395}},coords=19440476605198,lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",lvl=65,mapID=246,savedInstanceID=540,zoneTextAreaID=3714,g={
+inst(259,{attunement={{"i",28395}},coords=19440476605198,lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",lvl=65,savedInstanceID=540,UiMapID=246,zoneTextAreaID=3714,g={
 h(-45,{
 q(10763,{coords=19440511006030,lvl=68,qg=21209,r=2,rwp=40003,sourceQuest=10762,g={
 qo(1,{providers={{"i",23445}}}),
@@ -9146,7 +9146,7 @@ i(23572,{phase=17,q=3}),
 s(139694,29348,{b=1,f=34,lvl=70,q=4})}}),
 n(17301,{
 i(31716,{q=1})})}}))}}),
-inst(260,{coords=19460489503584,lore="The Slave Pens is the place where the Naga force their Broken workers to toil for resources in the darkness in order to achieve their goal of draining the marsh completely and claiming control of its water.",lvl=59,mapID=265,savedInstanceID=547,zoneTextAreaID=3717,g={
+inst(260,{coords=19460489503584,lore="The Slave Pens is the place where the Naga force their Broken workers to toil for resources in the darkness in order to achieve their goal of draining the marsh completely and claiming control of its water.",lvl=59,savedInstanceID=547,UiMapID=265,zoneTextAreaID=3717,g={
 h(-45,{
 q(9876,{coords=19460784006200,isBreadcrumb=1,lvl=62,nextQuests={9738},qg=17841,rwp=40300,sourceQuest=9732}),
 q(9738,{coords=19460523003600,lvl=62,maps={262},qg=17884,rwp=40300,sourceQuest=9876,g={
@@ -9298,7 +9298,7 @@ i(23572,{phase=17,q=3}),
 i(33827,{q=1}),
 s(139589,29243,{b=1,f=6,loc=43,lvl=70,q=4}),
 s(139697,29351,{b=1,f=32,lvl=70,q=4})}})}})}}),
-inst(262,{coords=19460542403445,lore="Underbog is the 2nd 5-man instance within the Coilfang Reservoir found on the east side of the naga invested complex. The Underbog is home to the last vestiges of natural life left within Coilfang Reservoir that has not been completely stamped out by the Naga incursion. The only Naga presence in this section defends the structure they built to house their hydra god, Ghaz'an. The rest of the Underbog is a natural habitat, home to the most powerful species of animal life in Zangarmarsh.",lvl=60,mapID=262,savedInstanceID=546,zoneTextAreaID=3716,g={
+inst(262,{coords=19460542403445,lore="Underbog is the 2nd 5-man instance within the Coilfang Reservoir found on the east side of the naga invested complex. The Underbog is home to the last vestiges of natural life left within Coilfang Reservoir that has not been completely stamped out by the Naga incursion. The only Naga presence in this section defends the structure they built to house their hydra god, Ghaz'an. The rest of the Underbog is a natural habitat, home to the most powerful species of animal life in Zangarmarsh.",lvl=60,savedInstanceID=546,UiMapID=262,zoneTextAreaID=3716,g={
 h(-45,{
 q(9715,{coords=19460194005000,lvl=63,qg=17856,rwp=40300,g={
 qo(1,{cost={{"i",24246,5}}})}}),
@@ -9399,7 +9399,7 @@ ach(2138,{maps={141,155,162},sym={{"meta_achievement",1859,1857,2186,2139,2140,2
 mnt(59976,{b=1,itemID=44164,lvl=70,OnUpdate=_.OnUpdateDB.RemovedWithPhase40_30100,q=4,rwp=30100,u=2})}}),
 ach(1289,{sym={{"meta_achievement",492,491,500,493,495,497,496,490,498,494,489,499}}}),
 ach(1288,{sym={{"meta_achievement",481,480,479,482,484,486,485,478,487,483,477,488}}})}}),
-inst(753,{awp=30002,coords=1230500001190,isRaid=1,lore="Overlooking the frozen plains of the Great Dragonblight and the inhospitable wastes of Borean Tundra lies a region known to the denizens of Northrend as Wintergrasp. Seated atop a high plateau, Wintergrasp has remained undisturbed for ages, its icy winds howling unheard amongst the ancient titan fortifications that dot the landscape. The fortress with its domed watchtowers guards the entrance to the Vault of Archavon, which contains titan relics of untold power, protected by ancient giants. It is their task to protect the artifacts, and they are bitter about the intrusion by both sides.\n\nHowever, an abundance of elemental materials and its strategically important titan fortifications are making Wintergrasp the focus of a vicious tug-of-war between the Horde and the Alliance. And then there are the persistent rumors of an ancient titan vault beneath Wintergrasp's keep. One can only marvel at the thought of what treasures may be waiting there...",lvl=80,mapID=156,savedInstanceID=624,g={
+inst(753,{awp=30002,coords=1230500001190,isRaid=1,lore="Overlooking the frozen plains of the Great Dragonblight and the inhospitable wastes of Borean Tundra lies a region known to the denizens of Northrend as Wintergrasp. Seated atop a high plateau, Wintergrasp has remained undisturbed for ages, its icy winds howling unheard amongst the ancient titan fortifications that dot the landscape. The fortress with its domed watchtowers guards the entrance to the Vault of Archavon, which contains titan relics of untold power, protected by ancient giants. It is their task to protect the artifacts, and they are bitter about the intrusion by both sides.\n\nHowever, an abundance of elemental materials and its strategically important titan fortifications are making Wintergrasp the focus of a vicious tug-of-war between the Horde and the Alliance. And then there are the persistent rumors of an ancient titan vault beneath Wintergrasp's keep. One can only marvel at the thought of what treasures may be waiting there...",lvl=80,savedInstanceID=624,UiMapID=156,g={
 h(-19,{crs={31125,33993,35013,38433},description="These can drop from any of the bosses on any difficulty.",g={
 ach(2081,{providers={{"i",43959},{"i",44083}}}),
 mnt(61465,{b=1,itemID=43959,lvl=40,q=4,r=2}),
@@ -10410,7 +10410,7 @@ s(173176,40583,{b=1,c={2},f=7,loc=46,lvl=80,q=4}),
 s(173171,40577,{b=1,c={2},f=7,loc=46,lvl=80,q=4}),
 s(173161,40567,{b=1,c={6},f=7,loc=46,lvl=80,q=4}),
 s(173150,40556,{b=1,c={6},f=7,loc=46,lvl=80,q=4})}})})}}),
-inst(754,{awp=30002,coords=1150874005110,isRaid=1,lore="Naxxramas looms above the Dragonblight. A necropolis of black stone and frozen plague, torn from the earth and bound to the will of the Scourge. Within its halls, Kel'Thuzad commands the undead host, weaving plague and death from the citadel's frozen heart. It is a fortress of despair, its shadow falling upon Wintergarde Keep and its corridors echoing with the whispers of the damned, and with the cold promise of what awaits those who dare breach its gates.",mapID=162,maps={163,164,165,166,167},savedInstanceID=533,g={
+inst(754,{awp=30002,coords=1150874005110,isRaid=1,lore="Naxxramas looms above the Dragonblight. A necropolis of black stone and frozen plague, torn from the earth and bound to the will of the Scourge. Within its halls, Kel'Thuzad commands the undead host, weaving plague and death from the citadel's frozen heart. It is a fortress of despair, its shadow falling upon Wintergarde Keep and its corridors echoing with the whispers of the damned, and with the cold promise of what awaits those who dare breach its gates.",maps={163,164,165,166,167},savedInstanceID=533,UiMapID=162,g={
 d(3,{lvl=80,g={
 h(-12,{
 ach(578),
@@ -10882,7 +10882,7 @@ s(173023,40405,{b=1,f=3,lvl=80,q=4}),
 s(173022,40403,{b=1,f=3,lvl=80,q=4}),
 s(173018,40398,{b=1,f=4,loc=46,lvl=80,q=4}),
 i(40399,{b=1,f=52,lvl=80,q=4})}})})}})}}),
-inst(755,{awp=30002,coords=1150600005670,isRaid=1,lore="Deep beneath Wyrmrest Temple lies the Obsidian Sanctum. A black dragonflight domain of living stone and shadow, meant as a refuge for the brood's eggs. But something else now stirs in the dark: a clutch of twilight dragon eggs, pulsing with a power never meant to be born. Sartharion the Onyx Guardian stands watch over them, and the Wyrmrest Accord seeks to see the twilight ended before it can hatch.",lvl=80,mapID=155,savedInstanceID=615,g={
+inst(755,{awp=30002,coords=1150600005670,isRaid=1,lore="Deep beneath Wyrmrest Temple lies the Obsidian Sanctum. A black dragonflight domain of living stone and shadow, meant as a refuge for the brood's eggs. But something else now stirs in the dark: a clutch of twilight dragon eggs, pulsing with a power never meant to be born. Sartharion the Onyx Guardian stands watch over them, and the Wyrmrest Accord seeks to see the twilight ended before it can hatch.",lvl=80,savedInstanceID=615,UiMapID=155,g={
 d(3,{
 h(-12,{
 ach(624,{
@@ -10952,7 +10952,7 @@ i(40431,{b=1,f=53,lvl=80,q=4}),
 i(40432,{b=1,f=53,lvl=80,q=4}),
 i(43345,{b=1,f=113,q=4}),
 i(43346,{b=1,description="Contains gold.",q=4})}})}})}}),
-inst(756,{awp=30002,coords=1140275002660,isRaid=1,lore="Deep within the Nexus of Coldarra, at a confluence of ley lines where the world's magic flows, lies the Eye of Eternity: The seat of power for Malygos the Spell-Weaver and the blue dragonflight. Driven mad by grief, the Aspect of Magic has awakened to a world he believes has abused magic recklessly, and so he has begun siphoning all latent arcane energy into the Focusing Iris within his sanctum, intent on hoarding it from the 'unworthy'. His war against the Kirin Tor has already begun, and only by breaching his domain can the Nexus War be ended before all magic is bound to his will.",lvl=80,mapID=141,savedInstanceID=616,g={
+inst(756,{awp=30002,coords=1140275002660,isRaid=1,lore="Deep within the Nexus of Coldarra, at a confluence of ley lines where the world's magic flows, lies the Eye of Eternity: The seat of power for Malygos the Spell-Weaver and the blue dragonflight. Driven mad by grief, the Aspect of Magic has awakened to a world he believes has abused magic recklessly, and so he has begun siphoning all latent arcane energy into the Focusing Iris within his sanctum, intent on hoarding it from the 'unworthy'. His war against the Kirin Tor has already begun, and only by breaching his domain can the Nexus War be ended before all magic is bound to his will.",lvl=80,savedInstanceID=616,UiMapID=141,g={
 d(3,{
 h(-45,{
 q(13384,{coords=1150597005460,OnUpdate=_.OnUpdateDB.RemovedWithPhase31_30100,qg=27990,sourceQuest=13372,g={
@@ -11017,7 +11017,7 @@ i(40532,{b=1,f=53,lvl=80,q=4}),
 i(40531,{b=1,f=53,lvl=80,q=4}),
 i(44651,{q=1}),
 crit(5890,{achID=1658,id=1})}})})}}),
-inst(759,{awp=30100,coords=1200415001790,isRaid=1,lore="Beneath the storm-wracked mountains of the Storm Peaks lies a titan fortress whose gates were never meant to open. Ulduar is a prison built by Titans to contain Yogg-Saron, the Old God of Death, whose whispers bleed through the stone and into the dreams of Northrend. For millennia the facility held, but the prison weakens, and its keepers have fallen silent. Now champions descend into the ancient halls to confront the horror the titans could not destroy, before its influence spreads beyond the reach of any cell.",lvl=80,mapID=147,maps={148,149,150,151,152},phase=31,savedInstanceID=603,g={
+inst(759,{awp=30100,coords=1200415001790,isRaid=1,lore="Beneath the storm-wracked mountains of the Storm Peaks lies a titan fortress whose gates were never meant to open. Ulduar is a prison built by Titans to contain Yogg-Saron, the Old God of Death, whose whispers bleed through the stone and into the dreams of Northrend. For millennia the facility held, but the prison weakens, and its keepers have fallen silent. Now champions descend into the ancient halls to confront the horror the titans could not destroy, before its influence spreads beyond the reach of any cell.",lvl=80,maps={148,149,150,151,152},phase=31,savedInstanceID=603,UiMapID=147,g={
 ah(46017,{c={2,5,7,11},description="Collect 30 x |cFFFF8000Fragment of Val'anyr|r from the bosses of Ulduar. Hard modes have higher drop chances.",isRaid=1,phase=3101,type="i",g={
 ach(3142,{c={2,5,7,11},providers={{"i",46017}},sourceQuest=13629}),
 q(13622,{cost={{"i",45038,30}},qs=45039}),
@@ -11794,7 +11794,7 @@ i(45525,{b=1,f=52,lvl=80,q=4}),
 i(45530,{b=1,f=52,lvl=80,q=4}),
 i(45522,{b=1,f=53,lvl=80,q=4}),
 crit(9967,{achID=2893})}})}})}}),
-inst(757,{awp=30200,coords=1180750002180,isRaid=1,lore="In the shadow of Icecrown Citadel, the Argent Crusade has raised the Crusaders' Coliseum. A ring of consecrated stone where the Horde and Alliance are tested to forge champions for the march on the Lich King's gates.",lvl=80,mapID=172,maps={173},phase=32,savedInstanceID=649,g={
+inst(757,{awp=30200,coords=1180750002180,isRaid=1,lore="In the shadow of Icecrown Citadel, the Argent Crusade has raised the Crusaders' Coliseum. A ring of consecrated stone where the Horde and Alliance are tested to forge champions for the march on the Lich King's gates.",lvl=80,maps={173},phase=32,savedInstanceID=649,UiMapID=172,g={
 h(-12,{
 ach(3917),
 ach(3918),
@@ -13216,7 +13216,7 @@ s(176768,47513,{b=1,f=25,lvl=80,q=4,r=1}),
 s(176781,47526,{b=1,f=23,lvl=80,q=4,r=2}),
 s(176763,47506,{b=1,f=25,lvl=80,q=4,r=2}),
 s(176780,47525,{b=1,f=28,lvl=80,q=4,r=1})})}})})}}),
-inst(758,{awp=30300,coords=1180537008700,isRaid=1,lore="Perched upon the frozen glacier of Icecrown, the Icecrown Citadel rises as the Scourge's greatest fortress. A spire of saronite and ice built around the Frozen Throne itself. Deep within its fissure sits the Lich King, master of the undead, who commands his countless minions from the throne that once held the spirit of Ner'zhul. It is the last bastion of his power, and the final hurdle for those who would see the Scourge ended.",lvl=80,mapID=186,maps={187,188,189,190,191,192,193},phase=33,savedInstanceID=631,g={
+inst(758,{awp=30300,coords=1180537008700,isRaid=1,lore="Perched upon the frozen glacier of Icecrown, the Icecrown Citadel rises as the Scourge's greatest fortress. A spire of saronite and ice built around the Frozen Throne itself. Deep within its fissure sits the Lich King, master of the undead, who commands his countless minions from the throne that once held the spirit of Ner'zhul. It is the last bastion of his power, and the final hurdle for those who would see the Scourge ended.",lvl=80,maps={187,188,189,190,191,192,193},phase=33,savedInstanceID=631,UiMapID=186,g={
 ah(49623,{c={1,2,6},description="These quests can only be completed on 25-Man Normal or Heroic difficulty.",isRaid=1,lvl=80,phase=3301,type="i",g={
 q(24545,{maps={115},minReputation={1156,3000},qg=37120,g={
 qo(1,{coords=1150759002080,providers={{"i",49869},{"o",201937}}}),
@@ -14627,7 +14627,7 @@ s(178687,50738,{b=1,f=23,lvl=80,q=4}),
 s(178683,50734,{b=1,f=23,lvl=80,q=4}),
 s(178682,50733,{b=1,f=33,lvl=80,q=4}),
 i(51315,{b=1,q=4})}})})})}}),
-inst(761,{awp=30305,coords=1150612005270,isRaid=1,lore="Beneath Wyrmrest Temple, the Ruby Sanctum has long stood as the red dragonflight's most sacred chamber. Home to its largest clutch of eggs and the future of the brood. But its guardians lie slain and its wards shattered: the black dragonflight has breached the sanctum, led by Halion, the Twilight Destroyer, a herald of Deathwing come to shatter the Wyrmrest Accord and crush any who stand in his master's path. The red flight's future now rests on those who descend into its halls.",lvl=80,mapID=200,phase=3302,savedInstanceID=724,g={
+inst(761,{awp=30305,coords=1150612005270,isRaid=1,lore="Beneath Wyrmrest Temple, the Ruby Sanctum has long stood as the red dragonflight's most sacred chamber. Home to its largest clutch of eggs and the future of the brood. But its guardians lie slain and its wards shattered: the black dragonflight has breached the sanctum, led by Halion, the Twilight Destroyer, a herald of Deathwing come to shatter the Wyrmrest Accord and crush any who stand in his master's path. The red flight's future now rests on those who descend into its halls.",lvl=80,phase=3302,savedInstanceID=724,UiMapID=200,g={
 h(-45,{
 q(26013,{coords=1150597005460,qg=27990,sourceQuest=26012}),
 q(26034,{qg=40429,sourceQuest=26013,g={
@@ -14704,7 +14704,7 @@ i(54588,{b=1,f=53,lvl=80,q=4}),
 i(54589,{b=1,f=53,lvl=80,q=4}),
 i(54591,{b=1,f=53,lvl=80,q=4}),
 i(54590,{b=1,f=53,lvl=80,q=4})}})})}}),
-inst(271,{awp=30002,coords=1150283005160,lvl=68,mapID=132,savedInstanceID=619,g={
+inst(271,{awp=30002,coords=1150283005160,lvl=68,savedInstanceID=619,UiMapID=132,g={
 h(-12,{
 ach(481),
 ach(17291,{phase=31}),
@@ -14857,7 +14857,7 @@ e(582,{npcID=29310,g={
 crit(63331,{achID=19430,id=3,phase=33})}}),
 e(584,{npcID=29311,g={
 crit(63329,{achID=19430,id=1,phase=33})}})}}))}}),
-inst(272,{awp=30002,coords=1150260005060,lvl=67,mapID=157,maps={158,159},savedInstanceID=601,g={
+inst(272,{awp=30002,coords=1150260005060,lvl=67,maps={158,159},savedInstanceID=601,UiMapID=157,g={
 h(-12,{
 ach(480),
 ach(17285,{phase=31}),
@@ -14972,7 +14972,7 @@ e(586,{npcID=28921,g={
 crit(63326,{achID=19429,id=1,phase=33})}}),
 e(587,{npcID=29120,g={
 crit(63327,{achID=19429,id=2,phase=33})}})}}))}}),
-inst(273,{awp=30002,coords=1210286008690,lvl=69,mapID=160,maps={161},savedInstanceID=600,g={
+inst(273,{awp=30002,coords=1210286008690,lvl=69,maps={161},savedInstanceID=600,UiMapID=160,g={
 h(-12,{
 ach(482),
 ach(17292,{phase=31}),
@@ -15110,7 +15110,7 @@ e(590,{npcID=27483,g={
 crit(63336,{achID=19431,id=3,phase=33})}}),
 e(591,{npcID=26632,g={
 crit(63337,{achID=19431,id=4,phase=33})}})}}))}}),
-inst(274,{awp=30002,coords=1210763002110,lvl=71,mapID=153,maps={154},savedInstanceID=604,g={
+inst(274,{awp=30002,coords=1210763002110,lvl=71,maps={154},savedInstanceID=604,UiMapID=153,g={
 h(-12,{
 ach(484),
 ach(17295,{phase=31}),
@@ -15268,7 +15268,7 @@ e(595,{npcID=29932,g={
 crit(63341,{achID=19433,id=3,phase=33})}}),
 e(596,{npcID=29306,g={
 crit(63343,{achID=19433,id=5,phase=33})}})}}))}}),
-inst(275,{awp=30002,coords=1200380001470,lore="Upon departing Azeroth, the titans entrusted loyal protectors with safeguarding Ulduar, an enigmatic city nestled in the mountains of the Storm Peaks. Designated supreme among his brethren was the guardian known as Loken, but with the power of the titan complex in his hands, he turned to darkness and plunged the region into chaos.",lvl=75,mapID=138,maps={139},savedInstanceID=602,g={
+inst(275,{awp=30002,coords=1200380001470,lore="Upon departing Azeroth, the titans entrusted loyal protectors with safeguarding Ulduar, an enigmatic city nestled in the mountains of the Storm Peaks. Designated supreme among his brethren was the guardian known as Loken, but with the power of the titan complex in his hands, he turned to darkness and plunged the region into chaos.",lvl=75,maps={139},savedInstanceID=602,UiMapID=138,g={
 h(-12,{
 ach(486),
 ach(17299,{phase=31}),
@@ -15415,7 +15415,7 @@ e(599,{npcID=28546,g={
 crit(63350,{achID=19435,id=3,phase=33})}}),
 e(600,{npcID=28923,g={
 crit(63348,{achID=19435,id=1,phase=33})}})}}))}}),
-inst(276,{awp=30300,coords=1180523008930,lvl=78,mapID=185,phase=33,savedInstanceID=668,g={
+inst(276,{awp=30300,coords=1180523008930,lvl=78,phase=33,savedInstanceID=668,UiMapID=185,g={
 h(-12,{
 ach(4518),
 ach(4521)}),
@@ -15500,7 +15500,7 @@ s(178430,50309,{b=1,f=1,lvl=80,q=4}),
 s(178433,50314,{b=1,f=4,loc=45,lvl=80,q=4}),
 i(50306,{b=1,f=52,lvl=80,q=4}),
 crit(13181,{achID=4521,id=1})}})}})}}),
-inst(277,{awp=30002,coords=1200448001450,lvl=75,mapID=140,savedInstanceID=599,g={
+inst(277,{awp=30002,coords=1200448001450,lvl=75,savedInstanceID=599,UiMapID=140,g={
 h(-12,{
 ach(485),
 ach(17297,{phase=31}),
@@ -15630,7 +15630,7 @@ e(606,{npcID=28234,g={
 crit(63346,{achID=19434,id=3,phase=33})}}),
 e(607,{npcID=27978,g={
 crit(63344,{achID=19434,id=1,phase=33})}})}}))}}),
-inst(278,{awp=30300,coords=1180523008930,lvl=78,mapID=184,phase=33,savedInstanceID=658,g={
+inst(278,{awp=30300,coords=1180523008930,lvl=78,phase=33,savedInstanceID=658,UiMapID=184,g={
 h(-12,{
 ach(4517),
 ach(4520)}),
@@ -15726,7 +15726,7 @@ s(178396,50268,{b=1,f=25,lvl=80,q=4}),
 s(178410,50284,{b=1,f=7,loc=44,lvl=80,q=4}),
 s(178395,50267,{b=1,f=22,lvl=80,q=4}),
 crit(13175,{achID=4520,id=1})}})}})}}),
-inst(279,{awp=30002,coords=750569008240,lvl=75,mapID=130,maps={131},savedInstanceID=595,g={
+inst(279,{awp=30002,coords=750569008240,lvl=75,maps={131},savedInstanceID=595,UiMapID=130,g={
 h(-12,{
 ach(479),
 ach(17302,{phase=31}),
@@ -15878,7 +15878,7 @@ e(613,{npcID=26532,g={
 crit(63376,{achID=19438,id=3,phase=33})}}),
 e(614,{npcID=26533,g={
 crit(63374,{achID=19438,id=1,phase=33})}})}}))}}),
-inst(280,{awp=30300,coords=1180523008930,lvl=78,mapID=183,phase=33,savedInstanceID=632,g={
+inst(280,{awp=30300,coords=1180523008930,lvl=78,phase=33,savedInstanceID=632,UiMapID=183,g={
 h(-12,{
 ach(4516),
 ach(4519)}),
@@ -15954,7 +15954,7 @@ s(178359,50208,{b=1,f=7,loc=41,lvl=80,q=4}),
 s(178365,50215,{b=1,f=7,loc=47,lvl=80,q=4}),
 s(178361,50210,{b=1,f=25,lvl=80,q=4}),
 crit(13168,{achID=4519,id=1})}})}})}}),
-inst(281,{awp=30002,coords=1140281002810,lvl=68,mapID=129,savedInstanceID=576,g={
+inst(281,{awp=30002,coords=1140281002810,lvl=68,savedInstanceID=576,UiMapID=129,g={
 h(-12,{
 ach(478),
 ach(17283,{phase=31}),
@@ -16119,7 +16119,7 @@ e(620,{npcID=26794,g={
 crit(63322,{achID=19428,id=1,phase=33})}}),
 e(621,{npcID=26723,g={
 crit(63324,{achID=19428,id=3,phase=33})}})}}))}}),
-inst(282,{awp=30002,coords=1140281002810,lvl=77,mapID=142,maps={143,144,145,146},savedInstanceID=578,g={
+inst(282,{awp=30002,coords=1140281002810,lvl=77,maps={143,144,145,146},savedInstanceID=578,UiMapID=142,g={
 h(-12,{
 ach(487),
 ach(17300,{phase=31}),
@@ -16287,7 +16287,7 @@ e(624,{npcID=27655,g={
 crit(63356,{achID=19436,id=1,phase=33})}}),
 e(625,{npcID=27656,g={
 crit(63360,{achID=19436,id=3,phase=33})}})}}))}}),
-inst(283,{awp=30002,coords=1250666006790,description="The bosses are random on all difficulties.",lvl=75,mapID=168,savedInstanceID=608,g={
+inst(283,{awp=30002,coords=1250666006790,description="The bosses are random on all difficulties.",lvl=75,savedInstanceID=608,UiMapID=168,g={
 h(-12,{
 ach(1865)}),
 h(-45,{
@@ -16432,7 +16432,7 @@ i(46010,{b=1,f=52,lvl=80,q=4})}})}})),(_.OnInitDB.ShouldExcludeFromTooltipForBuf
 h(-73,{lvl=80,phase=33,g={
 e(632,{npcID=31134,g={
 ach(19432)}})}}))}}),
-inst(284,{awp=30200,coords=1180740002090,lvl=75,mapID=171,phase=32,savedInstanceID=650,g={
+inst(284,{awp=30200,coords=1180740002090,lvl=75,phase=32,savedInstanceID=650,UiMapID=171,g={
 h(-12,{
 ach(4296,{providers={{"s",68663}},r=2}),
 ach(4298,{providers={{"s",68663}},r=2}),
@@ -16593,7 +16593,7 @@ h(-73,{lvl=80,phase=33,g={
 e(637,{npcID=35451,g={
 crit(63310,{achID=19425,r=1}),
 crit(63310,{achID=19426,r=2})}})}}))}}),
-inst(285,{awp=30002,coords=1170582004890,lvl=67,mapID=133,maps={134,135},savedInstanceID=574,g={
+inst(285,{awp=30002,coords=1170582004890,lvl=67,maps={134,135},savedInstanceID=574,UiMapID=133,g={
 h(-12,{
 ach(477),
 ach(17213,{phase=31}),
@@ -16724,7 +16724,7 @@ crit(63318,{achID=19427,id=1,phase=33}),
 crit(63321,{achID=19427,id=3,phase=33})}}),
 e(640,{npcID=23954,g={
 crit(63320,{achID=19427,id=4,phase=33})}})}}))}}),
-inst(286,{awp=30002,coords=1170570004700,lvl=75,mapID=136,maps={137},savedInstanceID=575,g={
+inst(286,{awp=30002,coords=1170570004700,lvl=75,maps={137},savedInstanceID=575,UiMapID=136,g={
 h(-12,{
 ach(488),
 ach(17301,{phase=31}),

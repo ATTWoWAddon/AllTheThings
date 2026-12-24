@@ -631,7 +631,7 @@ app:CreateWindow("Debugger", {
 		local mapID = app.CurrentMapID;
 		if mapID then
 			local mapInfo = C_Map_GetMapInfo(mapID);
-			header = not mapInfo and { key = "mapID", mapID = mapID, g = { header } } or header
+			header = not mapInfo and { key = "UiMapID", UiMapID = mapID, g = { header } } or header
 			local pos = C_Map_GetPlayerMapPosition(mapID, "player");
 			if pos then
 				local px, py = pos:GetXY();
@@ -639,7 +639,7 @@ app:CreateWindow("Debugger", {
 			end
 			if mapInfo then
 				while mapID and mapID ~= 0 do
-					header = { key = "mapID", mapID = mapID, g = { header } }
+					header = { key = "UiMapID", UiMapID = mapID, g = { header } }
 					mapInfo = C_Map_GetMapInfo(mapID);
 					mapID = mapInfo and mapInfo.parentMapID or 0;
 				end
@@ -792,7 +792,7 @@ app:CreateWindow("Debugger", {
 			if mapID then
 				local mapInfo, info;
 				repeat
-					info = { key = "mapID", ["mapID"] = mapID, ["g"] = info and { info } or nil };
+					info = { key = "UiMapID", ["UiMapID"] = mapID, ["g"] = info and { info } or nil };
 					mapInfo = C_Map_GetMapInfo(mapID);
 					if mapInfo then
 						mapID = mapInfo.parentMapID;

@@ -80,8 +80,8 @@ local function defaultComparison(a,b)
 		return acomp < bcomp
 	end
 	-- Maps
-	acomp = a.mapID;
-	bcomp = b.mapID;
+	acomp = a.UiMapID;
+	bcomp = b.UiMapID;
 	if acomp then
 		if not bcomp then return true; end
 	elseif bcomp then
@@ -363,11 +363,11 @@ app.SortDefaults = setmetatable({
 			-- neither a or b exists, equality returns false
 			return false;
 		end
-		if a.mapID or a.maps then
-			if not (b.mapID or b.maps) then
+		if a.UiMapID or a.maps then
+			if not (b.UiMapID or b.maps) then
 				return true;
 			end
-		elseif b.mapID or b.maps then
+		elseif b.UiMapID or b.maps then
 			return false;
 		end
 		if a.isRaid then

@@ -59,7 +59,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 		1417,	-- Sunken Temple
 		1477,	-- The Temple of Atal'hakkar
 	},
-	mapID = MAP.SUNKEN_TEMPLE,
+	UiMapID = MAP.SUNKEN_TEMPLE,
 	coord = { 69.2, 54.8, MAP.SWAMP_OF_SORROWS },
 	lvl = 45,
 	groups = {

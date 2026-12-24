@@ -9,7 +9,7 @@ root(ROOTS.Instances, {
 		zoneTextAreaID = 2677,	-- Blackwing Lair
 		attunement = { { "q", 7761 } },	-- Blackhand's Command
 		provider = { "o", 179879 },	-- Orb of Command
-		mapID = MAP.BLACKWING_LAIR,
+		UiMapID = MAP.BLACKWING_LAIR,
 		coord = { 64.2, 71.0, MAP.BLACKROCK_MOUNTAIN },
 		sharedLockout = 1,
 		isRaid = true,

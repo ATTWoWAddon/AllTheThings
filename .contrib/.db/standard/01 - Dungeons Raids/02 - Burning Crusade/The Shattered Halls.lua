@@ -27,7 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3714,	-- The Shattered Halls
 		-- #endif
-		mapID = HELLFIRE_CITADEL_SHATTERED_HALLS,
+		UiMapID = HELLFIRE_CITADEL_SHATTERED_HALLS,
 		coord = { 47.66, 51.98, HELLFIRE_PENINSULA },	-- The Shattered Halls, Hellfire Peninsula
 		-- #if BEFORE CATA
 		attunement = { { "i", 28395 } },	-- Shattered Halls Key

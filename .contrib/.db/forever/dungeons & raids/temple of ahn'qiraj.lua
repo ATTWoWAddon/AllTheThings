@@ -30,7 +30,7 @@ root(ROOTS.Instances, {
 		lore = "Dark whispers ride on the winds of Silithus desert. An old god stirs in his wretched lair and the entire world shall soon be the target of his wrath.\n\nAfter thousands of years of slumber, the old god, C'thun has awakened and is quickly regenerating his power. Once he has reached full potential nothing will be able to stop him. The dragons that so humbly sacrificed themselves so long ago to imprison C'thun are weakened or enslaved in the temple, so the charge of protecting the land falls to other heroes.\n\nHeroes must enter Temple of Ahn'Qiraj, challenge C'thun's most wicked servants, and slay a god. The road will not be easy and it is wrought with peril at every turn. Will the heroes turn back now or face C'thun in his mighty lair and put an end to him once and for all?",
 		zoneTextAreaID = 3428,	-- Ahn'Qiraj
 		coord = { 46.76, 7.53, AHNQIRAJ_THE_FALLEN_KINGDOM },
-		mapID = MAP.TEMPLE_OF_AHNQIRAJ,
+		UiMapID = MAP.TEMPLE_OF_AHNQIRAJ,
 		isRaid = true,
 		lvl = 50,
 		groups = {

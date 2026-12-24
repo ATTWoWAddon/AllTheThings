@@ -39,7 +39,7 @@ instanceroot(760, {	-- Onyxia's Lair
 		{ "i", 226500, 1 },	-- Chipped Drakefire Amulet
 		{ "i", 16309, 1 },	-- Drakefire Amulet
 	},
-	mapID = ONYXIAS_LAIR,
+	UiMapID = ONYXIAS_LAIR,
 	coord = { 52.3, 76.2, DUSTWALLOW_MARSH },
 	isRaid = true,
 	lvl = 60,

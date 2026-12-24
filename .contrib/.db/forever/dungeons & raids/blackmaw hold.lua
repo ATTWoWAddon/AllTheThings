@@ -5,7 +5,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 	-- Blizzard lists it for levels 55-60.
 	--lore = "",
 	icon = 409547,
-	mapID = MAP.BLACKMAW_HOLD,
+	UiMapID = MAP.BLACKMAW_HOLD,
 	zoneTextAreaID = 16554,	-- Blackmaw Hold
 	coord = { 38.8, 33.6, MAP.AZSHARA },
 	timeline = { TIMELINE.ADDED_1_60_1 },

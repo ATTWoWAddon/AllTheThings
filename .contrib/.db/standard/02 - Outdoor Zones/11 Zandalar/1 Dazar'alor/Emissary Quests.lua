@@ -53,7 +53,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 					i(165866, {	-- Zandalari Empire Equipment Cache
 						sym = {
 							-- Include the one extra.
-							{"select", "mapID", ZULDAZAR},
+							{"select", "UiMapID", ZULDAZAR},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_WRIST", "INVTYPE_HAND", "INVTYPE_WAIST", "INVTYPE_LEGS", "INVTYPE_FEET", "INVTYPE_CLOAK", },	-- Only include a couple of inventory types.
@@ -61,7 +61,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 					}),
 					i(165863, {	-- Zandalari Weapons Cache
 						sym = {
-							{"select", "mapID", ZANDALAR},
+							{"select", "UiMapID", ZANDALAR},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_2HWEAPON", "INVTYPE_WEAPON", "INVTYPE_SHIELD", "INVTYPE_HOLDABLE", "INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_WEAPONMAINHAND", "INVTYPE_WEAPONOFFHAND" },	-- Only include a couple of inventory types.

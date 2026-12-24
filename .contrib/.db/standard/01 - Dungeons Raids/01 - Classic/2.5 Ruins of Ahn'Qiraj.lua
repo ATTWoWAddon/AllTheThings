@@ -49,7 +49,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3429,	-- Ruins of Ahn'Qiraj
 		-- #endif
-		mapID = RUINS_OF_AHNQIRAJ,
+		UiMapID = RUINS_OF_AHNQIRAJ,
 		coord = { 58.93, 14.26, AHNQIRAJ_THE_FALLEN_KINGDOM },
 		sharedLockout = 1,
 		isRaid = true,

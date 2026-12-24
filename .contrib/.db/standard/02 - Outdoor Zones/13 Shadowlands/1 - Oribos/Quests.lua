@@ -783,19 +783,19 @@ maproot(SHADOWLANDS, ORIBOS, {
 				isDaily = true,
 				lvl = { 50, 59 },
 				sym = {
-					{"select", "mapID", BASTION },
+					{"select", "UiMapID", BASTION },
 					{"find", "headerID", ZONE_REWARDS },
 					{"finalize"},
 
-					{"select", "mapID", MALDRAXXUS },
+					{"select", "UiMapID", MALDRAXXUS },
 					{"find", "headerID", ZONE_REWARDS },
 					{"finalize"},
 
-					{"select", "mapID", ARDENWEALD },
+					{"select", "UiMapID", ARDENWEALD },
 					{"find", "headerID", ZONE_REWARDS },
 					{"finalize"},
 
-					{"select", "mapID", REVENDRETH },
+					{"select", "UiMapID", REVENDRETH },
 					{"find", "headerID", ZONE_REWARDS },
 					{"finalize"},
 

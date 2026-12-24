@@ -8,7 +8,7 @@ root(ROOTS.Instances, {
 		lore = "The Molten Core was created during the War of the Three Hammers more than 300 years ago. Near the end of the war, Thaurissan, the leader of the Dark Iron Dwarves, sought to summon a powerful fire elemental to defeat the combined forces of the Bronzebeard and Wildhammer clans. He was more successful than he could have imagined, as he released Ragnaros the Firelord from millennia of captivity under the Redridge Mountains.\n\nRagnaros destroyed the city of Thaurissan and created the volcano of Blackrock Mountain. He dwells there to this day with his elemental servants and the enslaved remnants of the Dark Iron dwarf clan. The burning lake where Ragnaros lies sleeping acts as a rift connecting to the plane of fire, allowing the malicious elementals to pass through.",
 		zoneTextAreaID = 2717,	-- Molten Core
 		attunement = { { "q", 7848 } },	-- Attunement to the Core
-		mapID = MAP.MOLTEN_CORE,
+		UiMapID = MAP.MOLTEN_CORE,
 		coord = { 54.18, 83.25, MAP.BLACKROCK_MOUNTAIN },
 		sharedLockout = 1,
 		isRaid = true,

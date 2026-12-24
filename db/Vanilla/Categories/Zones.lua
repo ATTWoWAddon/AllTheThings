@@ -4,7 +4,7 @@ local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,crit,exp,faction,flt,fp,h,i,m,mnt,n,o,p,prof,q,qo,r,s=_.CreateAchievement,_.CreateHeader,_.CreateAchievementCriteria,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource;
 categories.Zones=
-h(-732,{mapID=947,SortPriority=10,g={
+h(-732,{SortPriority=10,UiMapID=947,g={
 h(-22,{
 flt(113),
 flt(4,{

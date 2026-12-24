@@ -23,7 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(279, {	-- The Culling of Stratholme
-		mapID = THE_CULLING_OF_STRATHOLME,
+		UiMapID = THE_CULLING_OF_STRATHOLME,
 		coord = { 56.9, 82.4, CAVERNS_OF_TIME },
 		timeline = { ADDED_3_0_2 },
 		maps = { THE_CULLING_OF_STRATHOLME_FLOOR2 },

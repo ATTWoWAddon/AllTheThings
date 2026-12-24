@@ -447,8 +447,8 @@ maproot(KHAZ_ALGAR, KARESH, {
 					maps = { KARESH_TAZAVESH, KARESH },
 					-- No quest attached to them.
 					sym = {	-- Zone Drop (This may need to change as the R11 Trait states "Find bigger treasures". Dunno if that means better rewards or some other reward pool.)
-						{"select","mapID",KHAZ_ALGAR},{"pop"},
-						{"where","mapID",KARESH},{"pop"},
+						{"select","UiMapID",KHAZ_ALGAR},{"pop"},
+						{"where","UiMapID",KARESH},{"pop"},
 						{"where","headerID",ZONE_DROPS},{"pop"},
 					},
 					groups = {	-- Has a chance to drop following
@@ -464,8 +464,8 @@ maproot(KHAZ_ALGAR, KARESH, {
 					maps = { KARESH_TAZAVESH, KARESH },
 					-- No quest attached to them.
 					sym = {	-- Zone Drop
-						{"select","mapID",KHAZ_ALGAR},{"pop"},
-						{"where","mapID",KARESH},{"pop"},
+						{"select","UiMapID",KHAZ_ALGAR},{"pop"},
+						{"where","UiMapID",KARESH},{"pop"},
 						{"where","headerID",ZONE_DROPS},{"pop"},
 					},
 					groups = {	-- Has a chance to drop following

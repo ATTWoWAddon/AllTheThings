@@ -516,6 +516,14 @@ for _,profile in ipairs(profiles) do
 	for _,debugging in ipairs({false,true}) do
 		local fixture = makeFixture(profile[2], debugging)
 		fixture:Initialize()
+		-- Profiles keep the mapID preference. Only ATT's UiMapID field supplies its value.
+		local mapInfo = fixture:Types().mapID
+		local group = { UiMapID = 429, savedInstanceID = 36 }
+		equal(mapInfo:GetValue(group), 429, "Map setting reads the UI view")
+		fixture.app.ActiveRowReference = { UiMapID = 37 }
+		equal(mapInfo:GetValue(group), 37, "Active view overrides the underlying group")
+		fixture.app.ActiveRowReference = nil
+		equal(mapInfo:GetValue({ mapID = 36 }), nil, "Raw game fields are not ATT UI views")
 		local regionKey = "Show:CharacterRegion"
 		local showRegionByDefault = profile[1] == "Forever"
 		equal(fixture.settings:GetTooltipSetting(regionKey), showRegionByDefault, "Character region default for " .. profile[1])

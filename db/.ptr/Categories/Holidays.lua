@@ -1173,7 +1173,7 @@ p(125,{b=1,cost={{"i",241215,1}},e=13,itemID=23002,npcID=16547,spellID=28738}),
 p(127,{b=1,cost={{"i",241215,1}},e=13,itemID=23015,npcID=16549,spellID=28740}),
 p(157,{b=1,cost={{"i",241215,1}},e=13,itemID=32617,npcID=23231,spellID=40613,g={
 crit(52727,{achID=275,e=13,id=2,providers={{"i",32617}}})}})}})}})}}),
-h(-37,{awp=10600,e=1,mapID=407,maps={408},g={
+h(-37,{awp=10600,e=1,maps={408},UiMapID=407,g={
 h(-12,{awp=40300,e=1,g={
 ach(6019,{e=1,providers={{"s",102864}}}),
 ach(6028,{e=1}),

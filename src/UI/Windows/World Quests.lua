@@ -48,11 +48,11 @@ app:CreateWindow("WorldQuests", {
 			app.TryPopulateQuestRewards(questObject);
 			return questObject;
 		end
-		local MapContainer = app.GetFieldContainer("mapID");
+		local MapContainer = app.GetFieldContainer("UiMapID");
 		local function CreateMapWithStyle(id)
 			local mapObject = app.CreateMap(id, { progress = 0, total = 0 });
 			for _,data in ipairs(MapContainer[id]) do
-				if data.mapID and data.icon then
+				if data.UiMapID and data.icon then
 					mapObject.name = data.name;
 					mapObject.icon = data.icon;
 					mapObject.lvl = data.lvl;
@@ -179,7 +179,7 @@ app:CreateWindow("WorldQuests", {
 		end
 		-- World Quests (Tasks)
 		self.MergeTasks = function(self, mapObject)
-			local mapID = mapObject.mapID;
+			local mapID = mapObject.UiMapID;
 			if not mapID then return; end
 			local pois = C_TaskQuest_GetQuestsForPlayerByMapID(mapID);
 			-- if mapObject.__debug then
@@ -232,7 +232,7 @@ app:CreateWindow("WorldQuests", {
 		local MapPOIs = {}
 		-- Area POIs (Points of Interest)
 		self.MergeAreaPOIs = function(self, mapObject)
-			local mapID = mapObject.mapID
+			local mapID = mapObject.UiMapID
 			if not mapID then return end
 
 			local pois = app.ArrayAppend(C_AreaPoiInfo_GetAreaPOIForMap(mapID), C_AreaPoiInfo_GetEventsForMap(mapID))
@@ -252,7 +252,7 @@ app:CreateWindow("WorldQuests", {
 				if #o > 0 then
 					local clone = app.__CreateObject(o[1])
 					if not poiMapID and not poi.isPrimaryMapForPOI then
-						poiMapID = app.GetRelativeValue(o[1], "mapID")
+						poiMapID = app.GetRelativeValue(o[1], "UiMapID")
 					end
 					if #o > 1 then
 						for i=2,#o do
@@ -303,7 +303,7 @@ app:CreateWindow("WorldQuests", {
 		end
 		-- Storylines/Map Quest Icons
 		self.MergeStorylines = function(self, mapObject)
-			local mapID = mapObject.mapID;
+			local mapID = mapObject.UiMapID;
 			if not mapID then return; end
 			C_QuestLine_RequestQuestLinesForMap(mapID);
 			local questLines = C_QuestLine_GetAvailableQuestLines(mapID)
@@ -339,7 +339,7 @@ app:CreateWindow("WorldQuests", {
 		end
 		-- Static Repeatables
 		self.MergeRepeatables = function(self, mapObject)
-			local mapID = mapObject.mapID;
+			local mapID = mapObject.UiMapID;
 			if not mapID then return; end
 			local repeatables = RepeatablesPerMapID[mapID]
 			if not repeatables then return end
@@ -364,10 +364,10 @@ app:CreateWindow("WorldQuests", {
 
 		end
 		self.BuildMapAndChildren = function(self, mapObject)
-			if not mapObject.mapID then return; end
+			if not mapObject.UiMapID then return; end
 
-			-- print("Build Map",mapObject.mapID,mapObject.text);
-			-- mapObject.__debug = mapObject.mapID == 1462
+			-- print("Build Map",mapObject.UiMapID,mapObject.text);
+			-- mapObject.__debug = mapObject.UiMapID == 1462
 
 			-- Merge Tasks for Zone
 			self:MergeTasks(mapObject)
@@ -379,7 +379,7 @@ app:CreateWindow("WorldQuests", {
 			self:MergeAreaPOIs(mapObject)
 
 			-- look for quests on map child maps as well
-			local mapChildInfos = C_Map_GetMapChildrenInfo(mapObject.mapID, 3);
+			local mapChildInfos = C_Map_GetMapChildrenInfo(mapObject.UiMapID, 3);
 			if mapChildInfos then
 				for _,mapInfo in ipairs(mapChildInfos) do
 					-- start fetching the data while other stuff is setup

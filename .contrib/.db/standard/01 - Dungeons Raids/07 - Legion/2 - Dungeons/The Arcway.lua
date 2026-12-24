@@ -4,7 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(726, {	-- The Arcway
-		mapID = 749,
+		UiMapID = 749,
 		lvl = 110,
 		groups = {
 			n(WORLD_QUESTS, {

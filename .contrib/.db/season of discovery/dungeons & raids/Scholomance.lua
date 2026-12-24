@@ -1254,7 +1254,7 @@ instanceroot(246, {	-- Scholomance
 		5511,	-- The Key to Scholomance [Horde]
 	},
 	cost = { { "i", 13704, 1 } },	-- Skeleton Key
-	mapID = SCHOLOMANCE,
+	UiMapID = SCHOLOMANCE,
 	coord = { 69.07, 72.96, WESTERN_PLAGUELANDS },
 	maps = {
 		306, 307, 308, 309,

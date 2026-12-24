@@ -12,7 +12,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 			groups = {
 				i(200095, {	-- Supply-Laden Soup Pot
 					sym = {
-						{"select", "mapID",
+						{"select", "UiMapID",
 							DRAGON_ISLES,
 							THE_WAKING_SHORES,
 							OHNAHRAN_PLAINS,

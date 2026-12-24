@@ -479,15 +479,16 @@ local classesByKey = setmetatable({}, {
 		rawset(t, key, value);
 	end,
 });
--- Returns the constructor for an already defined class with the given name and key, if there is one
--- (e.g. a class which an extension addon may have defined before ATT needs it)
+-- Saved waypoint hashes contain a class key but no class name. Pass nil for
+-- the name to look up that key and skip unsupported classes. Callers checking
+-- for an extension can still require its named class to be registered.
 app.GetClassConstructor = function(className, classKey)
-	if classDefinitions[className] then
+	if className == nil or classDefinitions[className] then
 		return rawget(classesByKey, classKey);
 	end
 end
 local ClassPriorityLookup = {
-"mapID",
+"UiMapID",
 "explorationID",
 "sourceID",
 "encounterID",

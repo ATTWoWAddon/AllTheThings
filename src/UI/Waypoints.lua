@@ -16,6 +16,9 @@ local WaypointRunner = app.CreateRunner("waypoint");
 WaypointRunner.SetPerFrameDefault(5)
 local __TomTomWaypointCache = setmetatable({}, app.MetaTable.AutoTableOfTablesOfTables);
 local __TomTomWaypointCount, __PlottedGroup;
+-- TomTom persists two independent lists of ATT paths. Mark each whole list
+-- once so a future mapID can coexist with the old spelling of UiMapID.
+local TomTomPathPrefix = "ATTv2:";
 ---@type ATTQuestRow? # The chain root stays valid through queued source searches.
 local plottedQuestChain
 -- Determine the best (closest) waypoint compared to player location
@@ -135,8 +138,8 @@ local function PlotCachedCoords()
 						TomTom:AddWaypoint(mapID, xnormal, y / 1000, {
 							from = "ATT",
 							persistent = true,
-							sourcePath = sourcePath,
-							thingPaths = thingPaths,
+							sourcePath = TomTomPathPrefix .. sourcePath,
+							thingPaths = thingPaths and TomTomPathPrefix .. thingPaths,
 							title = (isSecret and EVENTTRACE_SECRET_FMT:format(NAME)) or first.text or RETRIEVING_DATA
 						}, root);
 					end
@@ -382,25 +385,49 @@ function app.AddTomTomWaypoint(group)
 	-- actually send the coords now that every coord has been cached
 	WaypointRunner.OnEnd(PlotCachedCoords);
 end
--- Turns ";"-separated source hashes (as saved with ATT's TomTom waypoints) back into groups
+-- A newer ATT may have changed either list. Leave the whole waypoint to
+-- TomTom in that case, including when checking completed Things for removal.
+local function CanReadPaths(paths)
+	if paths == nil then return true; end
+	if type(paths) ~= "string" then return false; end
+	local prefix = paths:match("^ATTv[^:;>]*:");
+	return not prefix or prefix == TomTomPathPrefix;
+end
+local function CanReadWaypoint(waypoint)
+	return CanReadPaths(waypoint.sourcePath) and CanReadPaths(waypoint.thingPaths);
+end
+
+-- A standalone map or a detached pair such as UiMapID12>UiMapID83 has no
+-- matching parent in the database. Only use the leaf ID with its own class.
+-- External saves can contain keys that this version of ATT hasn't registered.
+local function RestoreDetachedGroup(hashes)
+	if #hashes == 0 or #hashes > 2 then return end
+	local key, id = hashes[#hashes]:match("^(%a+ID)(%-?%d+)$");
+	if not key then return end
+	if #hashes == 2 and hashes[1]:match("^(%a+ID)%-?%d+$") ~= key then return end
+	if key == "creatureID" then key = "npcID"; end
+	local create = app.GetClassConstructor(nil, key);
+	if create then return create(tonumber(id)); end
+end
+
+-- Decode a supported list locally. TomTom owns the saved string and can
+-- restore unversioned paths long after ATT's account migration has run.
 local function ResolveSourcePaths(sourceString)
+	local current = sourceString:sub(1, #TomTomPathPrefix) == TomTomPathPrefix;
+	if current then sourceString = sourceString:sub(#TomTomPathPrefix + 1); end
 	local groups = {};
 	---@diagnostic disable-next-line: undefined-field
 	local sourceStrings = { (";"):split(sourceString) };
 	for i,sourcePath in ipairs(sourceStrings) do
+		if not current then sourcePath = app.UpgradeUiMapSourcePath(sourcePath); end
 		---@diagnostic disable-next-line: undefined-field
 		local hashes = { (">"):split(sourcePath) };
 		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes);
-		if ref then
-			groups[#groups+1] = ref
-		else
-			---@diagnostic disable-next-line: undefined-field
-			hashes = { ("ID"):split(sourcePath) };
-			if #hashes == 3 then
-				ref = app.CreateClassInstance(hashes[1] .. "ID", tonumber(hashes[3]));
-				if ref then groups[#groups+1] = ref end
-			end
-		end
+		if not ref then ref = RestoreDetachedGroup(hashes); end
+		-- A partial v2 list could make a pin look complete while a missing
+		-- Thing still needs visiting. Legacy lists keep their best-effort lookup.
+		if current and not ref then return nil; end
+		if ref then groups[#groups+1] = ref end
 	end
 	return groups;
 end
@@ -416,15 +443,21 @@ end
 app.AddEventHandler("OnReady", function()
 	local tomTom = TomTom;
 	if tomTom then
+		-- TomTom may copy the options. Remember unsupported sources by their
+		-- complete saved string, without changing any of its persistent fields.
+		local unresolvedSources = {};
 		local oldAddWaypoint = tomTom.AddWaypoint;
 		tomTom.AddWaypoint = function(self, m, x, y, opts, root, ...)
 			if opts and (opts.from == "ATT" and opts.sourcePath) then
 				local sourceString = opts.sourcePath;
-				if sourceString then
+				if CanReadWaypoint(opts) then
 					if not root then
 						root = ResolveSourcePaths(sourceString);
 					end
-					if #root > 0 then
+					if not root then
+						unresolvedSources[sourceString] = true;
+					elseif #root > 0 then
+						unresolvedSources[sourceString] = nil;
 						local first = root[1];
 						if IsRetrieving(opts.title) then
 							local text = first.text;
@@ -509,10 +542,12 @@ app.AddEventHandler("OnReady", function()
 					if type(waypointsByMap) == "table" then
 						for _,waypoint in pairs(waypointsByMap) do
 							local thingPaths = type(waypoint) == "table" and waypoint.from == "ATT" and waypoint.thingPaths;
-							if thingPaths then
+							if thingPaths and CanReadWaypoint(waypoint) and not unresolvedSources[waypoint.sourcePath] then
+								-- The prefix is part of the cache key. Identical untagged and
+								-- v2 path text can refer to different groups.
 								local things = ThingsByPaths[thingPaths];
 								if not things then
-									things = ResolveSourcePaths(thingPaths);
+									things = ResolveSourcePaths(thingPaths) or app.EmptyTable;
 									ThingsByPaths[thingPaths] = things;
 								end
 								if #things > 0 then

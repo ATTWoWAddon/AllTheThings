@@ -58,7 +58,7 @@ app.ChatCommands.Add("check-fps", function()
 	for flightpathID,flightPaths in pairs(app.GetFieldContainer("flightpathID")) do
 		for i,o in ipairs(flightPaths) do
 			if not (o.cr or o.crs or o.npcID or o.objectID or o.providers) and (not o.u or o.u >= 11) then
-				local mapID = app.GetRelativeValue(o, "mapID");
+				local mapID = app.GetRelativeValue(o, "UiMapID");
 				if mapID then
 					local missingOnMap = missingByMapID[mapID];
 					if not missingOnMap then
@@ -121,7 +121,7 @@ local function CacheFlightPathDataForTarget(nodes)
 end
 local GOSSIP_SHOW_REGISTERED;
 app.AddEventHandler("OnCurrentMapIDChanged", function()
-	local flightPathsInMap = app.GetRawField("flightPathsByMapID", app.CurrentMapID);
+	local flightPathsInMap = app.GetRawField("flightPathsByUiMapID", app.CurrentMapID);
 	if flightPathsInMap then
 		if not GOSSIP_SHOW_REGISTERED then
 			app:RegisterEvent("GOSSIP_SHOW");

@@ -4,7 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(669, {	-- Hellfire Citadel
-		mapID = 661,
+		UiMapID = 661,
 		coord = { 45.56, 53.61, TANAAN_JUNGLE },
 		timeline = { ADDED_6_2_0 },
 		maps = { 662, 663, 664, 665, 666, 667, 668, 669, 670 },

@@ -21,7 +21,7 @@ local function BuildDiscordMapInfoTable(id, mapInfo)
 	-- Builds a table to be used in the SetupReportDialog to display text which is copied into Discord for player reports
 	mapInfo = mapInfo or C_Map_GetMapInfo(id)
 	local info = {
-		id and ("mapID:"..id.." ("..(mapInfo.name or ("Map ID #" .. id))..")") or "mapID:??",
+		id and ("UiMapID:"..id.." ("..(mapInfo.name or ("Map ID #" .. id))..")") or "UiMapID:??",
 		"real-name:"..(GetRealZoneText() or "?"),
 		"sub-name:"..(GetSubZoneText() or "?"),
 	};
@@ -124,11 +124,11 @@ local AsyncPause
 -- Returns whether map 'id' has an instance or map group which isn't one of 'results', the groups found for another map
 -- e.g. the old raid Zul'Gurub is on maps 233 and 337, but the dungeon which replaced it only on 337
 local function HasOtherRootGroups(id, results)
-	local others = app.SearchForField("mapID", id)
+	local others = app.SearchForField("UiMapID", id)
 	local other
 	for i=1,#others do
 		other = others[i]
-		if (other.instanceID or other.key == "mapID") and not contains(results, other) then
+		if (other.instanceID or other.key == "UiMapID") and not contains(results, other) then
 			return true
 		end
 	end
@@ -152,7 +152,7 @@ BuildMapData = function(cachedMapData, mapID)
 		local mapData, cacheIDs;
 
 		-- Get all results for this map
-		local results = app.SearchForField("mapID", mapID)
+		local results = app.SearchForField("UiMapID", mapID)
 		-- app.PrintDebug("RetailMapDataStyleMetatable.results",mapID,results and #results)
 		if results and #results > 0 then
 			-- I tend to like this way of finding sub-maps, but it does mean we rely on Blizzard and get whatever maps they happen to claim
@@ -162,7 +162,7 @@ BuildMapData = function(cachedMapData, mapID)
 			-- local submapinfos = ArrayAppend(C_Map_GetMapChildrenInfo(mapID, 5), C_Map_GetMapChildrenInfo(mapID, 6))
 			-- if submapinfos then
 				-- for _,mapInfo in ipairs(submapinfos) do
-					-- subresults = app.SearchForField("mapID", mapInfo.mapID)
+					-- subresults = app.SearchForField("UiMapID", mapInfo.mapID)
 					-- app.PrintDebug("Adding Sub-Map Results:",mapInfo.mapID,mapInfo.mapType,#subresults)
 					-- results = ArrayAppend(results, subresults)
 				-- end
@@ -171,13 +171,13 @@ BuildMapData = function(cachedMapData, mapID)
 			local rootMap, result, altrootmap
 			for i=1,#results do
 				result = results[i]
-				if result.key == "mapID" then
-					if result.mapID == mapID then
+				if result.key == "UiMapID" then
+					if result.UiMapID == mapID then
 						-- app.PrintDebug("Found Root Map Result:",mapID,app:SearchLink(result))
 						rootMap = result
 						break
 					else
-						-- app.PrintDebug("Found Alt-Root Map Result:",result.mapID,app:SearchLink(result))
+						-- app.PrintDebug("Found Alt-Root Map Result:",result.UiMapID,app:SearchLink(result))
 						altrootmap = result
 					end
 				end
@@ -185,7 +185,7 @@ BuildMapData = function(cachedMapData, mapID)
 			-- in case we enter a sub-map without hitting the root map first (i.e. reload in a cave, certain delve maps, etc.)
 			if altrootmap and not rootMap then
 				-- make sure to add the results for the root map
-				results = app.ArrayAppendDistinct(results, app.SearchForField("mapID", altrootmap.mapID))
+				results = app.ArrayAppendDistinct(results, app.SearchForField("UiMapID", altrootmap.UiMapID))
 				rootMap = altrootmap
 			end
 			local rootMaps = rootMap and rootMap.maps
@@ -194,7 +194,7 @@ BuildMapData = function(cachedMapData, mapID)
 				for i=1,#rootMaps do
 					subMapID = rootMaps[i]
 					if subMapID ~= mapID then
-						subresults = app.SearchForField("mapID", subMapID)
+						subresults = app.SearchForField("UiMapID", subMapID)
 						-- app.PrintDebug("Adding Sub-Map Results:",subMapID,#subresults)
 						results = app.ArrayAppendDistinct(results, subresults)
 					end
@@ -220,10 +220,10 @@ BuildMapData = function(cachedMapData, mapID)
 				if AsyncPause then AsyncPause() end
 				-- do not use any raw Source groups in the final list
 				group = DataCloner(results[i])
-				groupmapID = group.mapID
+				groupmapID = group.UiMapID
 				groupmaps = group.maps
 				-- Instance/Map/Class/Header(of current map) groups are allowed as root of minilist
-				if (group.instanceID or (groupmapID and (group.key == "mapID" or (group.headerID and groupmapID == mapID))) or group.key == "classID")
+				if (group.instanceID or (groupmapID and (group.key == "UiMapID" or (group.headerID and groupmapID == mapID))) or group.key == "classID")
 					-- and actually match this minilist...
 					-- only if this group mapID matches the minilist mapID directly or by maps
 					and (groupmapID == mapID or (groupmaps and contains(groupmaps, mapID))) then
@@ -233,14 +233,14 @@ BuildMapData = function(cachedMapData, mapID)
 				end
 			end
 			groups = {};
-			mapData = { mapID = mapID, g = groups }
+			mapData = { UiMapID = mapID, g = groups }
 
 			-- first merge all root groups into the list
 			local groupMaps
 			for i=1,#rootGroups do
 				group = rootGroups[i]
-				if group.mapID then
-					currentMaps[group.mapID] = true
+				if group.UiMapID then
+					currentMaps[group.UiMapID] = true
 				end
 				groupMaps = group.maps
 				if groupMaps then
@@ -333,7 +333,7 @@ BuildMapData = function(cachedMapData, mapID)
 				end
 
 				-- If we're trying to map in another 'map', nest it into a special group for external maps
-				if group.instanceID or group.mapID then
+				if group.instanceID or group.UiMapID then
 					externalMaps[#externalMaps + 1] = group
 					group = nil
 				end
@@ -374,7 +374,7 @@ BuildMapData = function(cachedMapData, mapID)
 					local topGroup = mapG[1]
 					if not topGroup.external
 						-- only shift up certain group types
-						and (topGroup.instanceID or topGroup.classID or topGroup.mapID or topGroup.headerID)
+						and (topGroup.instanceID or topGroup.classID or topGroup.UiMapID or topGroup.headerID)
 					then
 						mapData.g = nil;
 						-- don't persist the parent links since this will now be a minilist root
@@ -400,7 +400,7 @@ BuildMapData = function(cachedMapData, mapID)
 						mapData = app.CreateCustomHeader(mapData.headerID, mapData)
 					end
 				else
-					mapData = app.CreateMap(mapData.mapID, mapData);
+					mapData = app.CreateMap(mapData.UiMapID, mapData);
 				end
 				-- sort top level by name if not in an instance
 				mapData.SortType = "Global";
@@ -506,7 +506,7 @@ local function TrySwapFromCache(self)
 	local now = GetTimePreciseSec()
 	-- window to keep cached maps/not re-build & update them
 	local expired = now - 60
-	local mapID = self.mapID
+	local mapID = self.UiMapID
 	if mapID == 0 then return end
 
 	local header = CachedMapData[mapID]
@@ -522,8 +522,8 @@ local function TrySwapFromCache(self)
 		self.HasPendingUpdate = true
 	end
 	local newData = header ~= self.data
-	-- Update the mapID into the data for external reference in case not a real map
-	header.mapID = self.mapID;
+	-- A shared list can be shown for different views. Expose the active key on its header.
+	header.UiMapID = self.UiMapID;
 	self:SetData(header)
 	-- app.PrintDebug("Loaded Swap Map Data",mapID)
 	-- Reset the Fill if needed
@@ -572,7 +572,7 @@ local function ContinueBuild(self, build)
 	if build.dropped then
 		-- (something else built map data in one go meanwhile, with the same locals: see the metatable)
 		build.dropped = nil
-		build.co = NewBuildCoroutine(build.mapID)
+		build.co = NewBuildCoroutine(build.UiMapID)
 	end
 	local timed = TimingBegin()
 	BuildStarted, BuildCalls = debugprofilestop(), 0
@@ -587,22 +587,22 @@ local function ContinueBuild(self, build)
 		return
 	end
 	ActiveBuild = nil
-	if self.mapID ~= build.mapID then return end
+	if self.UiMapID ~= build.UiMapID then return end
 	if not ok then
 		-- It couldn't pause where it was asked to (inside of something which can't be yielded from): in one go then
 		app.PrintDebug("MiniList build over frames failed:", mapData)
 		timed = TimingBegin()
-		mapData = BuildMapData(CachedMapData, build.mapID)
+		mapData = BuildMapData(CachedMapData, build.UiMapID)
 		TimingEnd("minilist build in one go", timed)
 	end
 	if mapData then
-		rawset(CachedMapData, build.mapID, mapData)
-		self:ShowMapData(build.mapID)
+		rawset(CachedMapData, build.UiMapID, mapData)
+		self:ShowMapData(build.UiMapID)
 	end
 end
 local function StartBuild(self, mapID)
 	if not BuildRunner then BuildRunner = app.CreateRunner("minilist-build") end
-	local build = { mapID = mapID, co = NewBuildCoroutine(mapID) }
+	local build = { UiMapID = mapID, co = NewBuildCoroutine(mapID) }
 	ActiveBuild = build
 	BuildRunner.Run(ContinueBuild, self, build)
 end
@@ -631,7 +631,7 @@ app:CreateWindow("MiniList", {
 	-- IsTopLevel = true,
 	-- Preload = true,
 	-- Debugging = true,
-	-- mapID = -1,
+	-- UiMapID = -1,
 	Defaults = {
 		["y"] = 0,
 		["x"] = 0,
@@ -646,27 +646,27 @@ app:CreateWindow("MiniList", {
 	RootCommands = { "mini", "minilist" },
 	-- Called when the minilist should be shown with the specified mapID
 	SetMapID = function(self, mapID, force)
-		if self.mapID and self.data then
+		if self.UiMapID and self.data then
 			self.data._lastshown = GetTimePreciseSec()
 		end
 		-- don't allow bad values
 		mapID = tonumber(mapID) or 0
 		-- (already being built from scratch for this map: showing the window while it has no data asks for that)
-		if ActiveBuild and ActiveBuild.mapID == mapID and self.mapID == mapID then
+		if ActiveBuild and ActiveBuild.UiMapID == mapID and self.UiMapID == mapID then
 			self:Show();
 			return
 		end
 		-- app.PrintDebug("SetMapID",mapID,force)
 		if force and mapID ~= 0 then
 			CachedMapData[mapID] = nil
-			self.mapID = nil
+			self.UiMapID = nil
 		end
-		if mapID == self.mapID then
+		if mapID == self.UiMapID then
 			self:Show();
 			return
 		end
-		-- app.PrintDebug("new map",self.mapID,"=>",mapID);
-		self.mapID = mapID;
+		-- app.PrintDebug("new map",self.UiMapID,"=>",mapID);
+		self.UiMapID = mapID;
 		-- (the list which is replaced, and any other still kept, goes once it wasn't shown for a while)
 		app.CallbackHandlers.DelayedCallback(ReleaseUnusedMapData, KEEP_MAP_DATA_SEC + 1)
 
@@ -772,7 +772,8 @@ app:CreateWindow("MiniList", {
 		app.AddEventHandler("OnCurrentMapIDChanged", app.LocationTrigger)
 	end,
 	OnSave = function(self, settings)
-		settings.mapID = self.mapID;	-- is this really useful for something?
+		-- Retire the old saved field on the next window save.
+		settings.UiMapID, settings.mapID = self.UiMapID, nil;
 	end,
 	-- This is called when showing the window when no data is present, or manually
 	OnRebuild = function(self)
@@ -787,13 +788,13 @@ app.LocationTrigger = function(forceNewMap)
 
 	if forceNewMap then
 		wipe(CachedMapData)
-		window.mapID = nil
+		window.UiMapID = nil
 	end
 	if window:IsVisible() then
 		app.CallbackHandlers.AfterCombatOrDelayedCallback(window.RefreshLocation, 0.1, window)
 	else
 		window:GetRunner().Reset()
-		window.mapID = nil
+		window.UiMapID = nil
 		window.data = nil
 		window:CancelBuild()
 	end

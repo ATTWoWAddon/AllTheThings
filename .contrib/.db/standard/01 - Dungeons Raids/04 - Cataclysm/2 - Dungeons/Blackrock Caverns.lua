@@ -25,7 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(66, {	-- Blackrock Caverns
-		mapID = 283,
+		UiMapID = 283,
 		coord = { 71.77, 52.98, BLACKROCK_MOUNTAIN_LEVEL2 },
 		timeline = { ADDED_4_0_3 },
 		maps = { 284 },

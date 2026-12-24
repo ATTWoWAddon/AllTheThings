@@ -47,7 +47,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(547, {	-- Auchindoun
-		mapID = 593,
+		UiMapID = 593,
 		coord = { 46.27, 73.92, TALADOR },
 		lvl = 94,
 		groups = {

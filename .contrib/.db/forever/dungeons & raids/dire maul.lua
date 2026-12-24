@@ -128,7 +128,7 @@ instanceroot(230, {	-- Dire Maul
 		2577,	-- Eldreth Row
 		3217,	-- "The Maul" now points to Dire Maul.
 	},
-	mapID = MAP.DIRE_MAUL,
+	UiMapID = MAP.DIRE_MAUL,
 	lvl = 44,
 	groups = {
 		n(FACTIONS, {

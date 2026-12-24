@@ -24,7 +24,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(71, {	-- Grim Batol
 		lore = "Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",
-		mapID = 293,
+		UiMapID = 293,
 		coord = { 19.2, 54.2, TWILIGHT_HIGHLANDS },
 		timeline = { ADDED_4_0_3 },
 		groups = {

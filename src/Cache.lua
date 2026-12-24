@@ -430,6 +430,8 @@ app.SearchForObject = function(field, id, require, allowMultiple)
 end
 
 -- Source Path Generation
+-- Write current class hashes. The saved-variable migration runs before the
+-- main list is built, so new and restored shortcuts compare by the same path.
 local function GenerateSourceHash(group)
 	local parent = group.parent;
 	if parent then
@@ -441,6 +443,8 @@ end
 app.GenerateSourceHash = GenerateSourceHash;
 
 -- Hash-Based Searching
+-- Match each segment exactly. Readers of older saved data upgrade their own
+-- paths before lookup so distinct classes can share the same numeric ID.
 local function SearchForSourcePath(g, hashes, level, count)
 	if not g then return end
 
@@ -556,11 +560,11 @@ app.AddGenericFieldConverter = function(field)
 end
 
 local allowMapCaching = true
-do	-- MapID & ExplorationID Key Cache
--- Whether or not to ignore the mapID in a coord for a given key.
+do	-- UiMapID & ExplorationID Key Cache
+-- Some group types supply coordinates for display only. Skip their views in the location index.
 local IsKeyIgnoredForCoord = setmetatable({
 	instanceID = app.ReturnTrue,
-	mapID = app.ReturnTrue,
+	UiMapID = app.ReturnTrue,
 	objectiveID = app.ReturnTrue,
 	difficultyID = app.ReturnTrue,
 }, {
@@ -576,7 +580,8 @@ IsKeyIgnoredForCoord.headerID = function(group)
 	return parent and IsKeyIgnoredForCoord[parent.key](parent);
 end
 
--- MapID Caching
+-- One location index serves explicit UI views, additional maps and coordinate maps.
+-- The remapping runners below also register ATT's negative list keys in this index.
 local currentMapGroup = {}
 -- Returns true only if the group became the caching group of the map, which its uncacher has to undo.
 -- (a group without sub-groups never does, so most Things with coords or maps have nothing to undo)
@@ -592,10 +597,10 @@ local function cacheMapID(group, mapID)
 		currentMapGroup[mapID] = group
 	end
 
-	CacheField(group, "mapID", mapID);
+	CacheField(group, "UiMapID", mapID);
 	return captured
 end
-fieldConverters.mapID = cacheMapID;
+fieldConverters.UiMapID = cacheMapID;
 fieldConverters.maps = function(group, value)
 	local captured
 	for i=1,#value do
@@ -606,7 +611,7 @@ end
 fieldConverters.flightpathID = function(group, value)
 	CacheField(group, "flightpathID", value);
 	for mapID,_ in next,currentMapGroup do
-		CacheField(group, "flightPathsByMapID", mapID);
+		CacheField(group, "flightPathsByUiMapID", mapID);
 	end
 end
 fieldConverters.coords = function(group, coords)
@@ -624,14 +629,14 @@ end
 
 -- Map Uncachers
 local function uncacheMap(group, mapID)
-	-- remove this group's mapID if it is the current map group for this mapID
+	-- Release this view when leaving the group that claimed it.
 	if currentMapGroup[mapID] == group then
 		-- app.PrintDebug("<<<map:",mapID,group.key,group[group.key])
 		currentMapGroup[mapID] = nil
 	end
 end
 mapKeyUncachers = {
-	["mapID"] = uncacheMap,
+	["UiMapID"] = uncacheMap,
 	["maps"] = function(group, maps)
 		for i=1,#maps do
 			uncacheMap(group, maps[i]);
@@ -646,43 +651,43 @@ mapKeyUncachers = {
 end
 do	-- Map Remapping / Zone Text Parsing
 -- Map Remapping
--- This feature takes the original mapID and allows modifications on it to
--- change the displayed name and the content of the mini list.
+-- Art, area and name matches can redirect a client view to a separate Mini List.
+-- Negative keys identify these internal lists when the client has no separate UI map.
 local C_Map_GetAreaInfo, C_Map_GetMapInfo, tremove, nextCustomMapID, L
 	= C_Map.GetAreaInfo, C_Map.GetMapInfo, tremove, -2, app.L
 local MapRemapping = setmetatable({}, app.MetaTable.AutoTableOfTables);
 local function zoneArtIDRunner(group, value)
 	-- If this group uses a normal map, we want to rip out the cache for it.
 	-- Doing it after the cache is finished allows us to still prevent the coordinates
-	-- on relative objects and npcs from getting cached to the parent mapID.
+	-- on relative objects and npcs from getting cached to the parent UI view.
 	local originalMaps = group.maps;
-	local originalMapID = group.mapID or (originalMaps and originalMaps[1]);
+	local originalMapID = group.UiMapID or (originalMaps and originalMaps[1]);
 	if originalMapID then
-		-- Generate a new unique mapID (negative)
+		-- Give this artwork its own Mini List key.
 		local mapID = nextCustomMapID;
 		nextCustomMapID = nextCustomMapID - 1;
 		if originalMaps then
-			if group.mapID then
+			if group.UiMapID then
 				originalMaps[#originalMaps + 1] = mapID
 			else
-				group.mapID = nil;
+				group.UiMapID = nil;
 			end
 		else
 			group.maps = {mapID};
 		end
 
-		-- Manually assign the name of this map since it is not a real mapID.
-		CacheField(group, "mapID", mapID);
+		-- Use the group name because the client has no record for a negative key.
+		CacheField(group, "UiMapID", mapID);
 		L.MAP_ID_TO_ZONE_TEXT[mapID] = group.text
 
-		-- Remap the original mapID to the new mapID when it encounters any of these artIDs.
+		-- Any of these active art IDs selects the group's Mini List.
 		local artIDs = MapRemapping[originalMapID].artIDs;
 		for i=1,#value do
 			artIDs[value[i]] = mapID;
 		end
 
-		-- Uncache the original mapID
-		local mapIDCache = currentCache.mapID;
+		-- Keep this group off the base view when a different phase is active.
+		local mapIDCache = currentCache.UiMapID;
 		mapIDCache = mapIDCache[originalMapID];
 		for i=#mapIDCache,1,-1 do
 			if mapIDCache[i] == group then
@@ -693,24 +698,24 @@ local function zoneArtIDRunner(group, value)
 	end
 end
 local function zoneTextAreasRunner(group, value)
-	local mapID = group.mapID;
+	local mapID = group.UiMapID;
 	if not mapID then
-		-- Generate a new unique mapID (negative)
+		-- Give the area an internal key when it lacks an explicit UI view.
 		mapID = nextCustomMapID;
 		nextCustomMapID = nextCustomMapID - 1;
 		local maps = group.maps
 		if maps then maps[#maps + 1] = mapID
 		else group.maps = {mapID} end
 
-		-- Manually assign the name of this map since it is not a real mapID.
-		CacheField(group, "mapID", mapID);
+		-- Allow a location lookup by this internal list key.
+		CacheField(group, "UiMapID", mapID);
 	end
 
 	-- Use the localizer to force the minilist to display this as if it was a map file.
 	local name = C_Map_GetAreaInfo(value[1]);
 	if name then L.MAP_ID_TO_ZONE_TEXT[mapID] = name end
 
-	-- Remap the original mapID to the new mapID when it encounters any of these artIDs.
+	-- Register each area on the relevant UI views and their parents.
 	local mapIDs, info = {}, nil;
 	local coords = group.coords
 	if coords then
@@ -724,7 +729,7 @@ local function zoneTextAreasRunner(group, value)
 			end
 		end
 	else
-		local parentMapID = app.GetRelativeValue(group.parent, "mapID");
+		local parentMapID = app.GetRelativeValue(group.parent, "UiMapID");
 		if parentMapID then
 			mapIDs[parentMapID] = 1;
 			info = C_Map_GetMapInfo(parentMapID);
@@ -755,20 +760,20 @@ local function zoneTextAreasRunner(group, value)
 	end
 end
 local function zoneTextNamesRunner(group, value)
-	local mapID = group.mapID;
+	local mapID = group.UiMapID;
 	if not mapID then
-		-- Generate a new unique mapID (negative)
+		-- Assign one internal key to all aliases for this group.
 		mapID = nextCustomMapID;
 		nextCustomMapID = nextCustomMapID - 1;
 		local maps = group.maps
 		if maps then maps[#maps + 1] = mapID
 		else group.maps = {mapID} end
 
-		-- Manually assign the name of this map since it is not a real mapID.
-		CacheField(group, "mapID", mapID);
+		-- Index the group under this key so a name match can retrieve it.
+		CacheField(group, "UiMapID", mapID);
 	end
 
-	-- Remap the original mapID to the new mapID when it encounters any of these artIDs.
+	-- Match these names on each coordinate view, falling back to the parent's view.
 	if group.coords then
 		for _,originalMapID in EachCoordMap(group.coords) do
 			local names = MapRemapping[originalMapID].names;
@@ -777,7 +782,7 @@ local function zoneTextNamesRunner(group, value)
 			end
 		end
 	else
-		local originalMapID = app.GetRelativeValue(group.parent, "mapID");
+		local originalMapID = app.GetRelativeValue(group.parent, "UiMapID");
 		if originalMapID then
 			local names = MapRemapping[originalMapID].names;
 			for i=1,#value do
@@ -803,7 +808,7 @@ fieldConverters.instanceID = function(group, value)
 end
 fieldConverters.isContinent = function(group, value)
 	runners[#runners + 1] = function()
-		local mapID = group.mapID;
+		local mapID = group.UiMapID;
 		if mapID then
 			MapRemapping[mapID].isContinent = true;
 		end

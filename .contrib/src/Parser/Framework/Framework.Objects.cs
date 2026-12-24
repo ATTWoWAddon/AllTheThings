@@ -102,7 +102,7 @@ namespace ATT
 			public static IDictionary<string, string[]> MERGE_FROM_OBJECT_FIELDS { get; set; }
 
 			/// <summary>
-			/// The set of MapID values and linked coord-shift requirements
+			/// The set of UiMapID values and linked coord-shift requirements
 			/// </summary>
 			public static IDictionary<long, CoordShift> MAPID_COORD_SHIFTS { get; set; }
 
@@ -857,7 +857,7 @@ namespace ATT
 						foreach (IDictionary<string, object> mergeObject in mergeObjects)
 						{
 							// If we're relative to a map object
-							if (mergeObject.ContainsKey("criteriaID") && data.ContainsKey("mapID"))
+							if (mergeObject.ContainsKey("criteriaID") && data.ContainsKey("UiMapID"))
 							{
 								// (and not under NYI or Unsorted)
 								if (data.ContainsKey("_nyi") || data.ContainsKey("_unsorted"))
@@ -1624,7 +1624,7 @@ namespace ATT
 						case "petBattleLvl":
 						case "followerID":
 						case "isRaid":
-						case "mapID":
+						case "UiMapID":
 						case "races":
 						case "zoneTextArtIDs":
 						case "zoneTextAreaID":

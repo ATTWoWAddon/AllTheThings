@@ -87,7 +87,7 @@ namespace ATT.FieldTypes
 						if (coordObj is List<object> coordData)
 						{
 							var coord = new Coord();
-							coord.MapID = (int)keyValuePair.Key;
+							coord.UiMapID = (int)keyValuePair.Key;
 							if (coordData[0].TryConvert(out double eDouble, warnOnConvert: true))
 							{
 								coord.X = (float)eDouble;
@@ -138,7 +138,7 @@ namespace ATT.FieldTypes
 						{
 							case 0: coord.X = (float)eDouble; break;
 							case 1: coord.Y = (float)eDouble; break;
-							case 2: coord.MapID = (int)eDouble; break;
+							case 2: coord.UiMapID = (int)eDouble; break;
 							default: LogError("Excessive entries for a single 'coord'", _data); break;
 						}
 					}
@@ -176,7 +176,7 @@ namespace ATT.FieldTypes
 		/// <summary>
 		/// Exports the points without tables for their maps: each point is one number which holds its map as well
 		/// (see <see cref="Coord.TryPack"/>), sorted by map, X and Y. A single point exports the number itself, more export a list.
-		/// A point which can't be packed exports as { X, Y, MapID }, always within a list.
+		/// A point which can't be packed exports as { X, Y, UiMapID }, always within a list.
 		/// The addon reads all of these through app.EachCoord (lib/Table.lua), so change both together.
 		/// </summary>
 		public object AsExportType()
@@ -187,13 +187,13 @@ namespace ATT.FieldTypes
 			var points = new List<object>(sortedList.Count);
 			foreach (var coord in sortedList)
 			{
-				points.Add(coord.TryPack(out long packed) ? (object)packed : new List<object> { coord.X, coord.Y, coord.MapID });
+				points.Add(coord.TryPack(out long packed) ? (object)packed : new List<object> { coord.X, coord.Y, coord.UiMapID });
 			}
 			return points.Count == 1 && points[0] is long ? points[0] : points;
 		}
 
 		/// <summary>
-		/// Converts one area of ExportDB.ExplorationAreaPositionDB, { [mapID] = { { X, Y }, ... } }, to the format of <see cref="AsExportType"/>.
+		/// Converts one area of ExportDB.ExplorationAreaPositionDB, { [UiMapID] = { { X, Y }, ... } }, to the format of <see cref="AsExportType"/>.
 		/// The harvested source files stay by map; only the compiled database is packed.
 		/// </summary>
 		public static object PackExplorationArea(object area)
@@ -215,7 +215,7 @@ namespace ATT.FieldTypes
 			return coords.AsExportType();
 		}
 
-		private void MergePoints(int mapID, object points)
+		private void MergePoints(int uiMapID, object points)
 		{
 			if (points is List<object> list && list.All(p => p is List<object> xy && xy.Count == 2))
 			{
@@ -223,14 +223,14 @@ namespace ATT.FieldTypes
 				{
 					if (xy[0].TryConvert(out double x) && xy[1].TryConvert(out double y))
 					{
-						Merge(new Coord { X = (float)x, Y = (float)y, MapID = mapID });
+						Merge(new Coord { X = (float)x, Y = (float)y, UiMapID = uiMapID });
 						continue;
 					}
-					LogError($"Invalid exploration position on map {mapID}: {ToJSON(xy)}");
+					LogError($"Invalid exploration position on map {uiMapID}: {ToJSON(xy)}");
 				}
 				return;
 			}
-			LogError($"Invalid exploration positions on map {mapID}: {ToJSON(points)}");
+			LogError($"Invalid exploration positions on map {uiMapID}: {ToJSON(points)}");
 		}
 
 		public void Validate()
@@ -264,15 +264,18 @@ namespace ATT.FieldTypes
 		}
 	}
 
+	/// <summary>
+	/// A point in a UI map view. Both packed and list exports preserve the same UiMapID.
+	/// </summary>
 	public class Coord : IEquatable<Coord>, IComparable<Coord>
 	{
 		public float X;
 		public float Y;
-		public int MapID;
+		public int UiMapID;
 
 		public int CompareTo(Coord other)
 		{
-			int mapCompare = MapID.CompareTo(other.MapID);
+			int mapCompare = UiMapID.CompareTo(other.UiMapID);
 			if (mapCompare != 0) return mapCompare;
 
 			int xCompare = X.CompareTo(other.X);
@@ -281,7 +284,7 @@ namespace ATT.FieldTypes
 			return Y.CompareTo(other.Y);
 		}
 
-		public bool Equals(Coord other) => X == other.X && Y == other.Y && MapID == other.MapID;
+		public bool Equals(Coord other) => X == other.X && Y == other.Y && UiMapID == other.UiMapID;
 
 		public override bool Equals(object obj) => obj is Coord other && Equals(other);
 
@@ -292,7 +295,7 @@ namespace ATT.FieldTypes
 				int hash = 17;
 				hash = hash * 23 + X.GetHashCode();
 				hash = hash * 23 + Y.GetHashCode();
-				hash = hash * 23 + MapID.GetHashCode();
+				hash = hash * 23 + UiMapID.GetHashCode();
 				return hash;
 			}
 		}
@@ -301,7 +304,7 @@ namespace ATT.FieldTypes
 		{
 			X = X,
 			Y = Y,
-			MapID = MapID
+			UiMapID = UiMapID
 		};
 
 		public float DistanceTo(Coord other)
@@ -311,10 +314,10 @@ namespace ATT.FieldTypes
 			return (float)Math.Sqrt(dx * dx + dy * dy);
 		}
 
-		public override string ToString() => $"[{X},{Y},{MapID}]";
+		public override string ToString() => $"[{X},{Y},{UiMapID}]";
 
 		/// <summary>
-		/// Packs the point into one number: MapID, then X * 100 and Y * 100 with 5 digits each.
+		/// Packs the point into one number: UiMapID, then X * 100 and Y * 100 with 5 digits each.
 		/// { 51.84, 48.53, 2393 } is 2393 05184 04853, so 23930518404853.
 		/// Fails without losing anything for values outside of 0 to 100 or with more than 2 decimals.
 		/// </summary>
@@ -325,7 +328,7 @@ namespace ATT.FieldTypes
 			decimal x = (decimal)X * 100, y = (decimal)Y * 100;
 			if (x < 0 || y < 0 || x > 10000 || y > 10000 || x != decimal.Truncate(x) || y != decimal.Truncate(y)) return false;
 
-			packed = MapID * 10000000000L + (long)x * 100000 + (long)y;
+			packed = UiMapID * 10000000000L + (long)x * 100000 + (long)y;
 			return true;
 		}
 
@@ -335,6 +338,6 @@ namespace ATT.FieldTypes
 			X <= 100 &&
 			//Y >= 0 &&
 			Y <= 100 &&
-			MapID > 0;
+			UiMapID > 0;
 	}
 }

@@ -35,7 +35,7 @@ local GetTrackedVignette = C_SuperTrack.GetSuperTrackedVignette or function() re
 local function PlotUserWaypoint(pos)
 	C_SuperTrack.SetSuperTrackedUserWaypoint(false)
 	C_Map.ClearUserWaypoint()
-	C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(pos.mapID, pos.x, pos.y, pos.z))
+	C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(pos.UiMapID, pos.x, pos.y, pos.z))
 	C_SuperTrack.SetSuperTrackedUserWaypoint(true)
 	ActiveWaypointGUID = pos.guid
 	-- app.PrintDebug("ActiveWaypointGUID",ActiveWaypointGUID)
@@ -55,7 +55,7 @@ local function GetWaypointLink(guid, text)
 							Runner.Run(SetTrackedVignette, guid)
 						end
 					else
-						pos.mapID = mapID
+						pos.UiMapID = mapID
 						pos.guid = guid
 						Callback(PlotUserWaypoint, pos)
 					end

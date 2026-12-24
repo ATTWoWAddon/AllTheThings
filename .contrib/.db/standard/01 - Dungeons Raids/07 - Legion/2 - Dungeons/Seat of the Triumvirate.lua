@@ -8,7 +8,7 @@
 -- }
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(945, {	-- Seat of the Triumvirate
-		mapID = 903,
+		UiMapID = 903,
 		coord = { 22.2, 55.9, EREDATH },
 		timeline = { ADDED_7_3_0 },
 		lvl = 110,

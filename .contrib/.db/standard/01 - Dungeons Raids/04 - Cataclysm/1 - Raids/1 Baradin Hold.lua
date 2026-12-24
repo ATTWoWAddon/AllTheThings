@@ -4,7 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(75, {	-- Baradin Hold
-		mapID = 282,
+		UiMapID = 282,
 		coord = { 46.1, 47.9, TOL_BARAD },
 		sharedLockout = 1,
 		isRaid = true,

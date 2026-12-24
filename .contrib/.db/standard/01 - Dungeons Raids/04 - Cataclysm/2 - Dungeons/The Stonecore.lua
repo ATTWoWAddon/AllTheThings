@@ -23,7 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(67, {	-- The Stonecore
-		mapID = 324,
+		UiMapID = 324,
 		coord = { 47.50, 52.05, DEEPHOLM },
 		timeline = { ADDED_4_0_3 },
 		groups = {

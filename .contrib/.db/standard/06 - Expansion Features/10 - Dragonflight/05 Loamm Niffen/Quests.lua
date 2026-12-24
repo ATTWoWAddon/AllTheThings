@@ -18,7 +18,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								i(205985),	-- Loamm Niffen Insignia [Epic 500]
 								i(205983, {	-- Scentsational Niffen Treasures
 									sym = {
-										{"select", "mapID", ZARALEK_CAVERN },
+										{"select", "UiMapID", ZARALEK_CAVERN },
 										{"pop"},
 										{"where", "headerID", WORLD_QUESTS },
 										{"pop"},

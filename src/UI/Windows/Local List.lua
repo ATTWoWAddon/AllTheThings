@@ -12,8 +12,8 @@ local HasCoordOnMap = app.HasCoordOnMap;
 -- Local variables
 local __currentMapID;
 function LocalMapFilter(group)
-	if group.mapID then
-		if group.mapID == __currentMapID then
+	if group.UiMapID then
+		if group.UiMapID == __currentMapID then
 			return true;
 		end
 	elseif group.coords and HasCoordOnMap(group.coords, __currentMapID) then
@@ -84,7 +84,7 @@ app:CreateWindow("Local List", {
 			back = 1,
 			indent = 0,
 			OnUpdate = function(t)
-				local data = CachedLocalMapData[self.mapID];
+				local data = CachedLocalMapData[self.UiMapID];
 				if data and data ~= t.g then
 					t.g = data;
 					self:AssignChildren();
@@ -93,8 +93,8 @@ app:CreateWindow("Local List", {
 			end,
 		}));
 		self.SetMapID = function(self, mapID, show)
-			if mapID and mapID ~= self.mapID then
-				self.mapID = mapID;
+			if mapID and mapID ~= self.UiMapID then
+				self.UiMapID = mapID;
 				self:Rebuild();
 			end
 			if show then
@@ -103,12 +103,13 @@ app:CreateWindow("Local List", {
 		end
 	end,
 	OnLoad = function(self, settings)
-		self:SetMapID(app.CurrentMapID or settings.mapID);
+		-- Older window settings stored the same UI view under mapID.
+		self:SetMapID(app.CurrentMapID or settings.UiMapID or settings.mapID);
 		app.AddEventHandler("OnCurrentMapIDChanged", function()
 			self:SetMapID(app.CurrentMapID);
 		end);
 	end,
 	OnSave = function(self, settings)
-		settings.mapID = self.mapID;
+		settings.UiMapID, settings.mapID = self.UiMapID, nil;
 	end,
 });

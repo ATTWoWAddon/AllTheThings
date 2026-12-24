@@ -4,7 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(187, {	-- Dragon Soul
-		mapID = 409,	-- Wyrmrest Temple [Starting Area]
+		UiMapID = 409,	-- Wyrmrest Temple [Starting Area]
 		coords = {
 			{ 64.7, 49.9, TANARIS },	-- entrance to CoT
 			{ 61.9, 27.2, CAVERNS_OF_TIME },	-- actual raid entrance

@@ -11,7 +11,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 		-- #if BEFORE WRATH
 		attunement = { { "q", 10445 } },	-- The Vials of Eternity
 		-- #endif
-		mapID = THE_BATTLE_FOR_MOUNT_HYJAL,
+		UiMapID = THE_BATTLE_FOR_MOUNT_HYJAL,
 		coords = {
 			{ 36.0, 16.1, CAVERNS_OF_TIME },	-- raid entrance
 			{ 64.7, 49.9, TANARIS },	-- entrance to CoT, Tanaris

@@ -222,7 +222,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 			o(408720, {	-- Laden Somnut
 				sym = {
 					-- add zone drop into loot table
-					{"select","mapID",EMERALD_DREAM},{"pop"},{"where","headerID",ZONE_DROPS},
+					{"select","UiMapID",EMERALD_DREAM},{"pop"},{"where","headerID",ZONE_DROPS},
 					-- replace small somnut at renown 11
 					{"select","objectID",408719},{"pop"},
 				},

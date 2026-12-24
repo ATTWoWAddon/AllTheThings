@@ -65,7 +65,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 		}),
 		o_repeated({	-- Legion War Supplies
 			sym = {
-				{"select","mapID",ANTORAN_WASTES},	-- get Antoran Wastes
+				{"select","UiMapID",ANTORAN_WASTES},	-- get Antoran Wastes
 				{"find","headerID",SPECIAL},	-- get Special
 				{"find","filterID",CLOTH},{"pop"},	-- get Cloth
 			},

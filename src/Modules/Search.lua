@@ -74,6 +74,9 @@ local KeyMaps = setmetatable({
 	["journal:1"] = "encounterID",
 	i = "modItemID",
 	item = "modItemID",
+	-- Kinds are lowercased before lookup. Keep old map links working without a second cache field.
+	map = "UiMapID",
+	uimap = "UiMapID",
 	m = "spellID",
 	mount = "spellID",
 	mm = "itemID",

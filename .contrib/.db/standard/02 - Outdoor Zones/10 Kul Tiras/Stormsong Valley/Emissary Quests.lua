@@ -48,7 +48,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				groups = {
 					i(165868, {	-- Storm's Wake Equipment Cache
 						sym = {
-							{"select", "mapID", STORMSONG_VALLEY},
+							{"select", "UiMapID", STORMSONG_VALLEY},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_WRIST", "INVTYPE_HAND", "INVTYPE_WAIST", "INVTYPE_LEGS", "INVTYPE_FEET", "INVTYPE_CLOAK", },	-- Only include a couple of inventory types.
@@ -56,7 +56,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					}),
 					i(165867, {	-- Kul Tiran Weapons Cache
 						sym = {
-							{"select", "mapID", KUL_TIRAS},
+							{"select", "UiMapID", KUL_TIRAS},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_2HWEAPON", "INVTYPE_WEAPON", "INVTYPE_SHIELD", "INVTYPE_HOLDABLE", "INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_WEAPONMAINHAND", "INVTYPE_WEAPONOFFHAND" },	-- Only include a couple of inventory types.

@@ -21,7 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(272, {	-- Azjol-Nerub
-		mapID = AZJOL_NERUB,
+		UiMapID = AZJOL_NERUB,
 		coord = { 26.0, 50.6, DRAGONBLIGHT },
 		maps = { AZJOL_NERUB_FLOOR2, AZJOL_NERUB_FLOOR3 },
 		lvl = lvlsquish(67, 67, 15),

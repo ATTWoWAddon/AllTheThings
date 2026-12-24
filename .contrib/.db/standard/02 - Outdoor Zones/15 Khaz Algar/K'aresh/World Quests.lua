@@ -24,11 +24,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						}),
 						i(244842, {	-- Fabled Veteran's Cache
 							sym = {	-- [K'aresh Zone Rewards content]
-								{"select","mapID",KARESH},{"pop"},
+								{"select","UiMapID",KARESH},{"pop"},
 								{"where","headerID",ZONE_REWARDS},{"pop"},
 								{"where","headerID",ARMOR},{"finalize"},
 
-								{"select","mapID",KARESH},{"pop"},
+								{"select","UiMapID",KARESH},{"pop"},
 								{"where","headerID",ZONE_REWARDS},{"pop"},
 								{"where","headerID",WEAPONS},
 							},
@@ -48,11 +48,11 @@ maproot(KHAZ_ALGAR, KARESH, {
 						}),
 						i(244842, {	-- Fabled Veteran's Cache
 							sym = {	-- [K'aresh Zone Rewards content]
-								{"select","mapID",KARESH},{"pop"},
+								{"select","UiMapID",KARESH},{"pop"},
 								{"where","headerID",ZONE_REWARDS},{"pop"},
 								{"where","headerID",ARMOR},{"finalize"},
 
-								{"select","mapID",KARESH},{"pop"},
+								{"select","UiMapID",KARESH},{"pop"},
 								{"where","headerID",ZONE_REWARDS},{"pop"},
 								{"where","headerID",WEAPONS},
 							},
@@ -98,8 +98,8 @@ maproot(KHAZ_ALGAR, KARESH, {
 					i(245611, {	-- Wriggling Pinnacle Cache
 						description = "|cFFE50D12Only the first Bag of the Week on your entire B.Net Account can contain a Pet or a Mount!|r",
 						sym = {	-- K'aresh Zone Reward
-							{"select","mapID",KHAZ_ALGAR},{"pop"},
-							{"where","mapID",KARESH},{"pop"},
+							{"select","UiMapID",KHAZ_ALGAR},{"pop"},
+							{"where","UiMapID",KARESH},{"pop"},
 							{"where","headerID",ZONE_REWARDS},{"pop"},
 						},
 						groups = {

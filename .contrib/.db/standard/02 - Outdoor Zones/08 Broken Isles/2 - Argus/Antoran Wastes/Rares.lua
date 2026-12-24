@@ -9,7 +9,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			isDaily = true,
 			coord = { 73.6, 71.8, ANTORAN_WASTES },
 			sym = {
-				{"select","mapID",ANTORAN_WASTES},	-- get Antoran Wastes
+				{"select","UiMapID",ANTORAN_WASTES},	-- get Antoran Wastes
 				{"find","headerID",SPECIAL},	-- get Special
 				{"find","filterID",CLOTH},{"pop"},	-- get Cloth
 			},
@@ -98,7 +98,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			isDaily = true,
 			coord = { 57.6, 33.6, ANTORAN_WASTES },
 			sym = {
-				{"select","mapID",KROKUUN},	-- get Krokuun
+				{"select","UiMapID",KROKUUN},	-- get Krokuun
 				{"find","headerID",SPECIAL},	-- get Special
 				{"find","filterID",PLATE},{"pop"},	-- get Plate
 			},
@@ -196,7 +196,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			isDaily = true,
 			coord = { 55.6, 21.8, ANTORAN_WASTES },
 			sym = {
-				{"select","mapID",ANTORAN_WASTES},	-- get Antoran Wastes
+				{"select","UiMapID",ANTORAN_WASTES},	-- get Antoran Wastes
 				{"find","headerID",SPECIAL},	-- get Special
 				{"find","filterID",CLOTH},{"pop"},	-- get Cloth
 			},
@@ -225,7 +225,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			isDaily = true,
 			coord = { 51.6, 54.6, ANTORAN_WASTES },
 			sym = {
-				{"select","mapID",ANTORAN_WASTES},	-- get Antoran Wastes
+				{"select","UiMapID",ANTORAN_WASTES},	-- get Antoran Wastes
 				{"find","headerID",SPECIAL},	-- get Special
 				{"find","filterID",CLOTH},{"pop"},	-- get Cloth
 			},

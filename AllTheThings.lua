@@ -136,7 +136,7 @@ end
 local TooltipSourceFields = {
 	"professionID",
 	"instanceID",
-	"mapID",
+	"UiMapID",
 	"maps",
 	"npcID",
 	"questID"
@@ -317,7 +317,7 @@ local function AddContainsData(group, tooltipInfo)
 							-- end
 						end
 					else
-						locationGroup = SearchForObject(field, id, "field") or (id and field == "mapID" and C_Map_GetMapInfo(id));
+						locationGroup = SearchForObject(field, id, "field") or (id and field == "UiMapID" and C_Map_GetMapInfo(id));
 						locationName = locationGroup and TryColorizeName(locationGroup, locationGroup.name);
 					end
 					-- print("contains info",entry.itemID,field,id,locationGroup,locationName)
@@ -761,7 +761,7 @@ local function GetSearchResults(method, paramA, paramB, options, background)
 				if app.MODE_ACCOUNT then
 					for i,j in ipairs(group) do
 						if j.rank == rank and RecursiveUnobtainableFilter(j) then
-							if j.mapID or j.parent == nil or j.parent.parent == nil then
+							if j.UiMapID or j.parent == nil or j.parent.parent == nil then
 								regroup[#regroup+1] = setmetatable({["g"] = {}}, { __index = j })
 							else
 								regroup[#regroup+1] = j
@@ -771,7 +771,7 @@ local function GetSearchResults(method, paramA, paramB, options, background)
 				else
 					for i,j in ipairs(group) do
 						if j.rank == rank and RecursiveCharacterRequirementsFilter(j) and RecursiveUnobtainableFilter(j) and RecursiveGroupRequirementsFilter(j) then
-							if j.mapID or j.parent == nil or j.parent.parent == nil then
+							if j.UiMapID or j.parent == nil or j.parent.parent == nil then
 								regroup[#regroup+1] = setmetatable({["g"] = {}}, { __index = j })
 							else
 								regroup[#regroup+1] = j
@@ -1378,7 +1378,7 @@ app.ThingKeys = {
 	flightpathID = true,
 	-- professionID = true,
 	-- categoryID = true,
-	-- mapID = true,
+	-- UiMapID = true,
 	conduitID = true,
 	currencyID = true,
 	itemID = true,
@@ -1564,7 +1564,7 @@ local function BuildSourceParent(group)
 							parents[#parents + 1] = CreateObject(parent, true)
 							break
 						-- or a map
-						elseif parent.mapID then
+						elseif parent.UiMapID then
 							parent = app.CreateVisualHeaderWithGroups(CreateObject(parent, true))
 							parents[#parents + 1] = parent
 							-- achievement criteria can nest inside their Source for clarity

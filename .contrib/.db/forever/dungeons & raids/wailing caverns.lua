@@ -9,7 +9,7 @@ instanceroot(240, {	-- Wailing Caverns
 		"The Wailing Caverns",	-- To fix Us client
 		"Las Cuevas de los Lamentos",	-- To fix Es and Mx clients
 	},
-	mapID = MAP.WAILING_CAVERNS,
+	UiMapID = MAP.WAILING_CAVERNS,
 	coords = {
 		{ 52.0, 55.2, MAP.KALIMDOR },
 		{ 45.9, 35.7, MAP.THE_BARRENS },

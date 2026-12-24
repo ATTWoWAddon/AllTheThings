@@ -17,7 +17,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 1337,	-- Uldaman
 		-- #endif
-		mapID = ULDAMAN,
+		UiMapID = ULDAMAN,
 		coords = {
 			-- #if AFTER CATA
 			{ 36.6, 29.4, ULDAMAN_OUTDOORS },	-- Uldaman [Front], Uldaman [Badlands]

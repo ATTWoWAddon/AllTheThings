@@ -10,7 +10,7 @@ instanceroot(246, {	-- Scholomance
 		5511,	-- The Key to Scholomance [Horde]
 	},
 	attunement = { { "i", 13704 } },	-- Skeleton Key
-	mapID = MAP.SCHOLOMANCE,
+	UiMapID = MAP.SCHOLOMANCE,
 	coord = { 69.07, 72.96, MAP.WESTERN_PLAGUELANDS },
 	lvl = 55,
 	groups = {

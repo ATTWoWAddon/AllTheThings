@@ -40,7 +40,7 @@ maproot(BROKEN_ISLES, ARGUS, KROKUUN, {
 		}),
 		o_repeated({	-- Eredar War Supplies
 			sym = {
-				{"select","mapID",KROKUUN},	-- get Krokuun
+				{"select","UiMapID",KROKUUN},	-- get Krokuun
 				{"find","headerID",SPECIAL},	-- get Special
 				{"find","filterID",PLATE},{"pop"},	-- get Plate
 			},

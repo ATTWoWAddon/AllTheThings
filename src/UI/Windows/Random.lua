@@ -57,7 +57,7 @@ local function DefaultSelectionFilter(o) return o.collectible and not o.collecte
 -- Named-Functions (if not ignored) for whether to select data pertaining to a specific named-Thing
 local SelectionFilters = setmetatable({
 	Achievement = function(o)
-		return o.collectible and not o.collected and not o.mapID and not o.criteriaID;
+		return o.collectible and not o.collected and not o.UiMapID and not o.criteriaID;
 	end,
 	-- Campsites - default
 	-- Decor - default
@@ -80,7 +80,7 @@ local SelectionFilters = setmetatable({
 	-- Titles - default
 	-- Toy - default
 	Zone = function(o)
-		return (((o.total or 0) - (o.progress or 0)) > 0) and not o.instanceID and not excludedZones[o.mapID];
+		return (((o.total or 0) - (o.progress or 0)) > 0) and not o.instanceID and not excludedZones[o.UiMapID];
 	end,
 }, { __index = function() return DefaultSelectionFilter end})
 -- Named-TypeIDs for the field to Select for a given named-Thing
@@ -97,7 +97,7 @@ local TypeIDLookups = {
 	Raid = "instanceID",
 	Titles = "titleID",
 	Toy = "toyID",
-	Zone = "mapID",
+	Zone = "UiMapID",
 }
 local TextLookups = {};
 local function OnClickForSearchCategory(row, button)

@@ -1360,7 +1360,7 @@ namespace ATT
 					{
 						Coord jcoord = coords[j];
 						// do we need to concern with map-based minimum coord distances?
-						if (icoord.MapID == jcoord.MapID)
+						if (icoord.UiMapID == jcoord.UiMapID)
 						{
 							float distance = icoord.DistanceTo(jcoord);
 							if (distance <= 0)
@@ -1397,9 +1397,9 @@ namespace ATT
 			for (int i = 0; i < coords.Count; i++)
 			{
 				Coord coord = coords[i];
-				if (Objects.MAPID_COORD_SHIFTS.TryGetValue(coord.MapID, out CoordShift shiftInfo))
+				if (Objects.MAPID_COORD_SHIFTS.TryGetValue(coord.UiMapID, out CoordShift shiftInfo))
 				{
-					// an applicable shift exists for the mapID of this coord, make sure the timeline of the data
+					// A shift exists for this UI map. Make sure the timeline of the data
 					// is prior to the shift occurring (old unchanged data => shift, new current data = accurate)
 					if (dataTimelineEntry == null)
 					{
@@ -2110,8 +2110,7 @@ namespace ATT
 		/// </summary>
 		private static void Validate_LocationData(IDictionary<string, object> data)
 		{
-			// check if any coord is not 3 parameters: [ X, Y, MapID ]
-			// inherently performed by Coords.Validate() checking MapID > 0)
+			// Coords.Validate() checks the UI map ID in each { X, Y, UiMapID } point.
 
 			// maps & coords
 			if (data.TryGetValue("maps", out List<object> maps))
@@ -2119,10 +2118,10 @@ namespace ATT
 				if (data.TryGetValue(out Coords coords) && !data.ContainsKey("instanceID"))
 				{
 					List<object> redundant = new List<object>();
-					// check if any coord has a mapID which matches a maps mapID
+					// Coordinates already index these UI maps for location searches.
 					foreach (Coord coord in coords)
 					{
-						if (maps.TrySmartContains(coord.MapID, out object mapsValue))
+						if (maps.TrySmartContains(coord.UiMapID, out object mapsValue))
 						{
 							if (maps.Remove(mapsValue))
 							{
@@ -2131,7 +2130,7 @@ namespace ATT
 						}
 					}
 
-					// remove the key itself if no mapID values remain
+					// Omit the list if all views were covered by coordinates.
 					if (maps.Count == 0)
 					{
 						data.Remove("maps");
@@ -3417,12 +3416,12 @@ namespace ATT
 									var dict = new Dictionary<long, object>();
 									foreach (var uiMapAssociation in associations)
 									{
-										var mapID = uiMapAssociation.UiMapID;
-										if (MAPID_MERGE_REPLACEMENTS.TryGetValue(mapID, out long replacementMapID))
+										var uiMapID = uiMapAssociation.UiMapID;
+										if (MAPID_MERGE_REPLACEMENTS.TryGetValue(uiMapID, out long replacementMapID))
 										{
-											mapID = replacementMapID;
+											uiMapID = replacementMapID;
 										}
-										if (mapID > 0) dict[mapID] = mapID;
+										if (uiMapID > 0) dict[uiMapID] = uiMapID;
 									}
 									if (dict.Count > 0)
 									{
@@ -4252,7 +4251,8 @@ namespace ATT
 			}
 			if (data.TryGetValue("_maps", out object maps))
 			{
-				DuplicateDataIntoGroups(data, maps, "mapID");
+				// _maps attaches content to UI map nodes, including individual floors.
+				DuplicateDataIntoGroups(data, maps, "UiMapID");
 				cloned = true;
 			}
 			if (data.TryGetValue("_encounter", out object encounterData))

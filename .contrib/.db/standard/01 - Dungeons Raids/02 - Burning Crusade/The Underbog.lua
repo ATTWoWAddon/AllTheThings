@@ -27,7 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3716,	-- The Underbog
 		-- #endif
-		mapID = COILFANG_RESERVOIR_UNDERBOG,
+		UiMapID = COILFANG_RESERVOIR_UNDERBOG,
 		coord = { 54.24, 34.45, ZANGARMARSH },	-- The Underbog, Zangarmarsh
 		timeline = { ADDED_2_0_3 },
 		lvl = lvlsquish(60, 60, 10),

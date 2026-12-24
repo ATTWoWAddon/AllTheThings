@@ -103,7 +103,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			1477,	-- The Temple of Atal'hakkar
 		},
 		-- #endif
-		mapID = SUNKEN_TEMPLE,
+		UiMapID = SUNKEN_TEMPLE,
 		coords = {
 			-- #if AFTER CATA
 			{ 76.0, 45.2, SWAMP_OF_SORROWS },

@@ -4,7 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(767, {	-- Neltharion's Lair
-		mapID = 731,
+		UiMapID = 731,
 		coord = { 49.5, 68.5, HIGHMOUNTAIN },
 		lvl = 98,
 		groups = {

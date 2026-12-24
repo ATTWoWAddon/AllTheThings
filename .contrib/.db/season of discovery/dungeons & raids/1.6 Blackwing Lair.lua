@@ -40,7 +40,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 	zoneTextAreaID = 2677,	-- Blackwing Lair
 	sourceQuest = 7761,	-- Blackhand's Command
 	provider = { "o", 179879 },	-- Orb of Command
-	mapID = BLACKWING_LAIR,
+	UiMapID = BLACKWING_LAIR,
 	coord = { 64.2, 71.0, BLACKROCK_MOUNTAIN },
 	timeline = { ADDED_1_6_0 },
 	maps = { BLACKWING_LAIR_LEVEL2, BLACKWING_LAIR_LEVEL3, BLACKWING_LAIR_LEVEL4 },

@@ -14,7 +14,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				groups = {
 					i(165870, {	-- Order of Embers Equipment Cache
 						sym = {
-							{"select", "mapID", DRUSTVAR},
+							{"select", "UiMapID", DRUSTVAR},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_WRIST", "INVTYPE_HAND", "INVTYPE_WAIST", "INVTYPE_LEGS", "INVTYPE_FEET", "INVTYPE_CLOAK", },	-- Only include a couple of inventory types.
@@ -22,7 +22,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 					}),
 					i(165867, {	-- Kul Tiran Weapons Cache
 						sym = {
-							{"select", "mapID", KUL_TIRAS},
+							{"select", "UiMapID", KUL_TIRAS},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_2HWEAPON", "INVTYPE_WEAPON", "INVTYPE_SHIELD", "INVTYPE_HOLDABLE", "INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_WEAPONMAINHAND", "INVTYPE_WEAPONOFFHAND" },	-- Only include a couple of inventory types.

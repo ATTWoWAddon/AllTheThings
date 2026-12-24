@@ -1305,8 +1305,8 @@ RIVERGLADES = 2548;
 MAP.RIVERGLADES = 2548;
 SHENDRALAS = 2652;
 MAP.SHENDRALAS = 2652;
--- New Dungeons: the client has no uiMap for them, so these are made up (instance ID + 7000) and set as the
--- instances' mapID, which their zoneTextAreaID then remaps to.
+-- These dungeons have no client UI map. ATT uses the instance ID plus 7000 as a
+-- synthetic UiMapID so zoneTextAreaID can route the Mini List to the instance.
 BLACKMAW_HOLD = 9974;
 MAP.BLACKMAW_HOLD = 9974;
 THE_SHAPERS_TERRACE = 10001;

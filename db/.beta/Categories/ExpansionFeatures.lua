@@ -29720,7 +29720,7 @@ ach(16529,{minReputation={2511,30},rwp=110007,u=2}),
 ach(41181,{awp=110007,minReputation={2511,30},g={
 crit(64607,{achID=19466,id=3})}})}),
 q(70893,{coords=20240135004850,isWeekly=1,lvl=60,minReputation={2511,3},qg=196620,g={
-i(200095,{b=1,f=55,lvl=60,sym={{"select","mapID",1978,2022,2023,2024,2025},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"}},g={
+i(200095,{b=1,f=55,lvl=60,sym={{"select","UiMapID",1978,2022,2023,2024,2025},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"}},g={
 i(200652),
 i(215362,{awp=100206,b=1,f=55,lvl=70}),
 r(381418,{b=1,itemID=198131,requireSkill=185,skillID=2824}),
@@ -30766,7 +30766,7 @@ crit(64578,{achID=19483,awp=100206,id=2})}})}}),
 h(-29,{minReputation={2510,5},g={
 toy(200116,{b=1,minReputation={2510,5}}),
 i(202142,{b=1,f=55,lvl=60,minReputation={2510,5}}),
-i(200072,{b=1,f=55,lvl=60,minReputation={2510,5},sym={{"select","mapID",1978,2022,2023,2024,2025},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"}}})}}),
+i(200072,{b=1,f=55,lvl=60,minReputation={2510,5},sym={{"select","UiMapID",1978,2022,2023,2024,2025},{"pop"},{"where","headerID",-64},{"pop"},{"invtype","INVTYPE_HEAD","INVTYPE_NECK","INVTYPE_SHOULDER","INVTYPE_CLOAK","INVTYPE_CHEST","INVTYPE_ROBE","INVTYPE_WRIST","INVTYPE_HAND","INVTYPE_WAIST","INVTYPE_LEGS","INVTYPE_FEET","INVTYPE_FINGER","INVTYPE_TRINKET","INVTYPE_WEAPON","INVTYPE_SHIELD","INVTYPE_RANGED","INVTYPE_RANGEDRIGHT","INVTYPE_2HWEAPON","INVTYPE_WEAPONMAINHAND","INVTYPE_WEAPONOFFHAND","INVTYPE_HOLDABLE"}}})}}),
 h(-56,{minReputation={2510,5},g={
 o(381357,{coords=20220278006840,minReputation={2510,5},g={
 crit(55264,{achID=16412,id=1,minReputation={2510,5}})}}),
@@ -31124,7 +31124,7 @@ h(-170,{
 h(-45,{
 q(75665,{coords=21330562005620,isWeekly=1,lvl=10,maxReputation={2564,20},minReputation={2564,1},qg=204254,g={
 i(205985,{b=2,f=55,factionID=2564,lvl=60,minReputation={2564,1},repeatable=1,spellID=411580}),
-i(205983,{b=1,f=55,lvl=70,minReputation={2564,1},sym={{"select","mapID",2133},{"pop"},{"where","headerID",-62},{"pop"},{"where","headerID",-47},{"pop"}},g={
+i(205983,{b=1,f=55,lvl=70,minReputation={2564,1},sym={{"select","UiMapID",2133},{"pop"},{"where","headerID",-62},{"pop"},{"where","headerID",-47},{"pop"}},g={
 i(205982,{b=1,minReputation={2564,1},spellID=411553}),
 i(202172,{b=1,minReputation={2564,1}}),
 i(204717,{b=1,minReputation={2564,1},spellID=406381})}})}}),
@@ -33429,7 +33429,7 @@ q(70723,{isWeekly=1,lvl=10,maps={2022,2023,2024,2025},qs=199691,sourceQuest=7124
 cu(2122)}}),
 q(70752,{isWeekly=1,lvl=10,maps={2022,2023,2024,2025},qs=199748,sourceQuest=71242,g={
 cu(2122)}})}),
-h(-47,{maps={2022,2023,2024,2025},sym={{"select","mapID",2151},{"pop"},{"where","headerID",-64},{"pop"},{"exclude","itemID",202196}},g={
+h(-47,{maps={2022,2023,2024,2025},sym={{"select","UiMapID",2151},{"pop"},{"where","headerID",-64},{"pop"},{"exclude","itemID",202196}},g={
 p(3355,{b=1,itemID=200183,npcID=192258,spellID=389143}),
 p(3299,{b=1,itemID=200260,npcID=189130,spellID=389378}),
 p(3310,{b=1,itemID=200263,npcID=189132,spellID=389384}),
@@ -36381,9 +36381,9 @@ i(252607,{b=1,spellID=1271425}),
 i(252608,{b=1})}}),
 q(94361,{coords=24370316002610,lvl=80,qgs={241928,242704,251601},sourceQuest=91933}),
 q(89507,{coords={23950567006590,24050389005320,24130661006150,24370316002630},isWeekly=1,lvl=80,qgs={241928,248658,257632,257633},g={
-i(269702,{f=55,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
-i(268488,{f=55,rwp=120001,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
-i(263466,{b=1,f=55,lvl=80,rwp=120100,sym={{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}}),
+i(269702,{f=55,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}}),
+i(268488,{f=55,rwp=120001,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}},u=2}),
+i(263466,{b=1,f=55,lvl=80,rwp=120100,sym={{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"whereany","headerID",-88,-101}}})}}),
 q(94834,{lvl=83,qs=265746}),
 h(-14,{
 q(91430,{coords=25790441003150,repeatable=1,g={
@@ -36777,10 +36777,10 @@ flt(50,{
 i(262928,{b=1,f=55,lvl=80}),
 i(262938,{b=1,f=55,lvl=80}),
 i(262936,{b=1,f=55,lvl=80}),
-i(257023,{b=1,f=55,lvl=80,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}}),
-i(257026,{b=1,f=55,lvl=80,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}}),
-i(262346,{b=1,f=55,lvl=80,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}}),
-i(268545,{f=55,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","mapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}})}),
+i(257023,{b=1,f=55,lvl=80,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}}),
+i(257026,{b=1,f=55,lvl=80,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}}),
+i(262346,{b=1,f=55,lvl=80,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}}),
+i(268545,{f=55,sym={{"select","symselector",55},{"pop"},{"where","headerID",-88},{"finalize"},{"select","symselector",55},{"pop"},{"where","headerID",-101},{"finalize"},{"select","UiMapID",2537},{"pop"},{"where","headerID",-64},{"pop"},{"where","headerID",-88},{"pop"},{"where","filterID",53}}})}),
 hqtbr(95000,{isWeekly=1,maxReputation={2764,20},rwp=120001,u=2}),
 hqtbr(95001,{isWeekly=1,maxReputation={2764,20},rwp=120001,u=2}),
 hqtbr(95002,{isWeekly=1,maxReputation={2764,20},rwp=120001,u=2}),

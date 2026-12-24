@@ -75,7 +75,7 @@ instanceroot(316, {	-- Scarlet Monastery
 	icon =	136354,
 	zoneTextAreaID = 796,
 	coord = { 82.6, 32.4, MAP.TIRISFAL_GLADES },
-	mapID = MAP.SCARLET_MONASTERY,
+	UiMapID = MAP.SCARLET_MONASTERY,
 	lvl = 25,
 	groups = {
 		n(QUESTS, {

@@ -66,7 +66,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(558, {	-- Iron Docks
-		mapID = 595,
+		UiMapID = 595,
 		coord = { 45.36, 13.52, GORGROND },
 		lvl = 92,
 		groups = {

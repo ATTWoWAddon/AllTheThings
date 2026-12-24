@@ -4,7 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(74, {	-- Throne of the Four Winds
-		mapID = 328,
+		UiMapID = 328,
 		coord = { 38.37, 80.63, ULDUM },	-- Throne of the Four Winds
 		sharedLockout = 1,
 		isRaid = true,

@@ -18,7 +18,7 @@ local last = assert(source:find("-- Shared Mini List Behaviours", first, true), 
 
 -- The database: which groups are found for each map
 local raid = { key = "instanceID", instanceID = 76, maps = { 233, 337 }, g = { { name = "Hakkar" } } }
-local dungeon = { key = "instanceID", instanceID = 76, mapID = 337, g = { { name = "Heroic" } } }
+local dungeon = { key = "instanceID", instanceID = 76, UiMapID = 337, g = { { name = "Heroic" } } }
 local quest = { key = "questID", questID = 29153, name = "Quest" }
 local floors = { key = "instanceID", instanceID = 768, maps = { 777, 778 }, g = { { name = "Boss" } } }
 local clue = { key = "objectID", objectID = 1, name = "Clue" }
@@ -38,7 +38,11 @@ end
 local app = {
 	EmptyTable = {},
 	Settings = { GetTooltipSetting = function() end },
-	SearchForField = function(_, id) return byMap[id] or {} end,
+	-- Every lookup, including the other roots of a shared floor, uses the UI map index.
+	SearchForField = function(field, id)
+		assert(field == "UiMapID", "Mini List searched the wrong map field")
+		return byMap[id] or {}
+	end,
 	AssignFieldValue = function(t, field, value) t[field] = value end,
 	CreateInstance = function(_, t) return t end,
 	AssignChildren = function() end,
@@ -73,6 +77,7 @@ check(names(build(cached, 337)) == "Hakkar Heroic Quest", "map 337 has the raid,
 -- Straight to map 337
 cached = {}
 local data = build(cached, 337)
+check(data.UiMapID == 337 and data.mapID == nil, "the list header carries the requested UI view")
 check(cached[337] == data and cached[233] == data, "map 233 shares it, since nothing of its own is missing")
 
 -- The floors of one instance still share one list

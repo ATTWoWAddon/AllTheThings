@@ -1431,7 +1431,7 @@ inst(754, {	-- Naxxramas
 	-- #if AFTER 10.1.5
 	description = "Make sure you go through 'Wards of the Dread Citadel' prior to farming this raid, then you will be able to obtain Scourgestones and special reagents during your grind. See the respective header for more information.",
 	-- #endif
-	mapID = NAXXRAMAS,
+	UiMapID = NAXXRAMAS,
 	coords = {
 		{ 87.4, 51.1, DRAGONBLIGHT },
 		-- #if AFTER 10.1.5

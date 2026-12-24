@@ -333,6 +333,7 @@ end
 app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
 	if not accountWideData.Shortcuts then accountWideData.Shortcuts = {} end
 	SavedShortcuts = accountWideData.Shortcuts
+	-- Refresh migrates saved paths and fallback keys before the first rebuild.
 	LoadShortcutsExpanded()
 	BuildShortcuts()
 end)

@@ -37,7 +37,7 @@ app:CreateWindow("Maps", {
 				if #g < 1 then
 					-- Cache all maps by their ID number, starting with maps we reference in our DB.
 					local mapsByID = {};
-					for mapID,cachedMaps in pairs(app.GetFieldContainer("mapID")) do
+					for mapID,cachedMaps in pairs(app.GetFieldContainer("UiMapID")) do
 						if not mapsByID[mapID] then
 							local mapObject = app.CreateMap(mapID, {
 								mapInfo = C_Map_GetMapInfo(mapID),
@@ -45,7 +45,7 @@ app:CreateWindow("Maps", {
 								collected = true,
 								statistic = tostring(#cachedMaps),
 							});
-							mapObject.sym = {{ "select", "mapID", mapID }};
+							mapObject.sym = {{ "select", "UiMapID", mapID }};
 							mapsByID[mapID] = mapObject;
 							mapObject.g = {};	-- Doing this prevents the CreateMap function from creating an exploration header.
 						end

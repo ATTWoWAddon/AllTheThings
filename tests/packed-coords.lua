@@ -78,7 +78,7 @@ local chunk = assert(loadstring("local app, CacheField = ...\n"
 	.. section("local fieldConverters, runners", "app.AddGenericFieldConverter")
 	.. section("local allowMapCaching = true", "end\ndo	-- Map Remapping") .. "\nend\nreturn _CacheFields", "@Cache.lua"))
 local CacheFields = chunk(app, function(group, field, value)
-	if field == "mapID" then cached[#cached + 1] = group.name .. "@" .. value end
+	if field == "UiMapID" then cached[#cached + 1] = group.name .. "@" .. value end
 end)
 local function run(group)
 	cached = {}
@@ -87,7 +87,7 @@ local function run(group)
 	return table.concat(cached, " ")
 end
 check(run({ name = "a", key = "questID", coords = { OTHER, TWO, ONE } }) == "a@1 a@2393", "a Thing is cached once per map")
-check(run({ name = "zone", key = "mapID", mapID = 2393, g = {
+check(run({ name = "zone", key = "UiMapID", UiMapID = 2393, g = {
 	{ name = "in", key = "questID", coords = ONE },
 	{ name = "out", key = "questID", coords = { OTHER, ONE } },
 	{ name = "obj", key = "objectiveID", coords = OTHER },

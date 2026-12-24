@@ -58,10 +58,10 @@ maproot(DRAGON_ISLES, {
 				timeline = { ADDED_10_2_6_SEASON_FOUR },
 				sym = {
 					-- DF > Zone Rewards (Armors)
-					{"select","mapID",DRAGON_ISLES},{"pop"},{"where","headerID",ZONE_REWARDS},{"pop"},
+					{"select","UiMapID",DRAGON_ISLES},{"pop"},{"where","headerID",ZONE_REWARDS},{"pop"},
 						{"whereany","filterID",CLOTH,LEATHER,MAIL,PLATE,TRINKET_F},{"finalize"},
 					-- DF > Zone Rewards (Weapons)
-					{"select","mapID",DRAGON_ISLES},{"pop"},{"where","headerID",ZONE_REWARDS},{"pop"},
+					{"select","UiMapID",DRAGON_ISLES},{"pop"},{"where","headerID",ZONE_REWARDS},{"pop"},
 						{"where","headerID",WEAPONS},{"finalize"},
 					-- World Drops > DF
 					SymSelector.select("DRAGONFLIGHT_WORLDDROP_WEAPONS"),

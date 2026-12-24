@@ -35,7 +35,7 @@ local function CreateWorldMapButton()
 
 	button:SetScript("OnEnter", function(self)
 		local mapID = WorldMapFrame:GetMapID();
-		self.mapID = mapID;
+		self.UiMapID = mapID;
 		if mapID then
 			local mapInfo = C_Map_GetMapInfo(mapID);
 			if mapInfo then
@@ -56,7 +56,7 @@ local function CreateWorldMapButton()
 		GameTooltip:ClearLines();
 	end);
 	button:SetScript("OnClick", function(self)
-		local mapID = self.mapID;
+		local mapID = self.UiMapID;
 		if mapID and mapID > 0 then
 			app.ToggleMiniListForCurrentZone(mapID);
 		end

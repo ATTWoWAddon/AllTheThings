@@ -763,7 +763,7 @@ namespace ATT
 				"instanceID",
 				"heirloomUnlockID",
 				"heirloomLevelID",
-				"mapID",
+				"UiMapID",
 				"questID",
 				"questIDA",
 				"questIDH",
@@ -1579,7 +1579,7 @@ namespace ATT
 				case "isRaid":
 				case "isWorldQuest":
 				case "lore":
-				case "mapID":
+				case "UiMapID":
 				case "maps":
 				case "missionID":
 				case "model":

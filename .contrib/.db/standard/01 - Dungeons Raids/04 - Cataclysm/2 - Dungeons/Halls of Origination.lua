@@ -29,7 +29,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(70, {	-- Halls of Origination
-		mapID = 297,
+		UiMapID = 297,
 		coord = { 71.81, 52.16, ULDUM },	-- Halls of Origination
 		timeline = { ADDED_4_0_3 },
 		maps = { 298, 299 },

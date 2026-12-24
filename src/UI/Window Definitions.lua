@@ -3995,7 +3995,8 @@ function app:CreateMiniListForGroup(group)
 	popout:SetVisible(true);
 end
 function app:CreateMiniListFromSource(key, id, sourcePath)
-	-- If we provided the original source path, then we can find the exact element to popout.
+	-- Refresh has already migrated the saved path and fallback key. Prefer
+	-- the exact source when the same object occurs in multiple groups.
 	if sourcePath then
 		local hashes = { (">"):split(sourcePath) };
 		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes);

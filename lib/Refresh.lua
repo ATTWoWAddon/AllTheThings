@@ -292,6 +292,116 @@ end
 OneTimeFixFunctions.MoveBattlePetsExtensionWindow = function()
 	RenameSavedWindow("/attbattlepets", "Battle Pets")
 end
+
+-- Upgrade only complete map hashes. Keep CreateHash's optional rank and
+-- nomerge suffixes and leave labels containing "mapID" untouched.
+local function UpgradeMapHash(hash)
+	if hash:sub(1, 5) == "mapID" then
+		local base = hash:gsub("__%d+$", ""):gsub("%.%d+$", "")
+		if base:match("^mapID%-?%d+$") then
+			return "UiMapID" .. hash:sub(6)
+		end
+	end
+	return hash
+end
+-- ATT owns its shortcuts and popouts. TomTom stores its own copies, so its
+-- reader also needs this conversion after the account fix has run.
+function app.UpgradeUiMapSourcePath(path)
+	if type(path) ~= "string" or not path:find("mapID", 1, true) then return path end
+	return (path:gsub("[^>]+", UpgradeMapHash))
+end
+
+-- Saved Debugger groups lose their runtime key when cleaned. Follow only the
+-- history array and its child lists, leaving coordinates and metadata intact.
+local function UpgradeDebugMapGroups(groups)
+	if type(groups) ~= "table" then return end
+	for _,group in ipairs(groups) do
+		if type(group) == "table" then
+			local id, key = group.mapID, group.key
+			-- Keep conflicting IDs for review. A cleaned ATT map may have no key,
+			-- but a Blizzard map info record carries mapType or parentMapID.
+			if type(id) == "number" and id % 1 == 0
+				and (key == nil or key == "mapID" or key == "UiMapID")
+				and group.mapType == nil and group.parentMapID == nil
+				and (group.UiMapID == nil or group.UiMapID == id) then
+				group.UiMapID, group.mapID = id, nil
+				if key == "mapID" then group.key = "UiMapID" end
+			end
+			UpgradeDebugMapGroups(group.g)
+		end
+	end
+end
+
+-- Upgrade ATT's saved map references before Prime and the tools read them.
+-- Keep the full path even for unavailable content. An ID alone can point
+-- to a different occurrence of the same quest, item or map.
+OneTimeFixFunctions.UpgradeUiMapData = function(_, accountWideData)
+	local upgrade = app.UpgradeUiMapSourcePath
+	local shortcuts = accountWideData.Shortcuts
+	if type(shortcuts) == "table" then
+		for _,entry in ipairs(shortcuts) do
+			if type(entry) == "table" then
+				if entry.key == "mapID" then entry.key = "UiMapID" end
+				entry.path = upgrade(entry.path)
+				-- Removed locations are keys in a set. Rebuild it separately so
+				-- converting one path cannot skip another during traversal.
+				if type(entry.removedPaths) == "table" then
+					local removed = {}
+					for path, value in pairs(entry.removedPaths) do
+						removed[upgrade(path)] = value
+					end
+					entry.removedPaths = removed
+				end
+			end
+		end
+	end
+
+	-- A popout uses its path as its window suffix. Collect old names first
+	-- so RenameSavedWindow can move layouts without adding keys during iteration.
+	local moves = {}
+	local function QueueWindow(suffix)
+		local current = upgrade(suffix)
+		if current ~= suffix then moves[suffix] = current end
+	end
+	local saved = AllTheThingsSavedVariables
+	local windows = type(saved) == "table" and saved.Windows
+	if type(windows) == "table" then
+		-- List and Item Filter persist literal field names for their searches.
+		local list = windows.List
+		if type(list) == "table" and list.DataType == "mapID" then list.DataType = "UiMapID" end
+		local filter = windows["Item Filter"]
+		local setup = type(filter) == "table" and filter.SearchSetup
+		if type(setup) == "table" and setup.field == "mapID" then setup.field = "UiMapID" end
+
+		for suffix,settings in pairs(windows) do
+			if type(settings) == "table" then
+				if settings.dynamic then
+					if settings.key == "mapID" then settings.key = "UiMapID" end
+					settings.sourcePath = upgrade(settings.sourcePath)
+					QueueWindow(suffix)
+				end
+				if type(settings.relativeTo) == "string" then
+					QueueWindow(settings.relativeTo:match("^ATTWindow(.+)$"))
+				end
+			end
+		end
+	end
+	-- Closing a popout clears its global entry. A profile can still remember
+	-- its position, even when no open window refers to it.
+	local profiles = AllTheThingsProfiles and AllTheThingsProfiles.Profiles
+	if type(profiles) == "table" then
+		for _,profile in pairs(profiles) do
+			if type(profile) == "table" and type(profile.Windows) == "table" then
+				for suffix in pairs(profile.Windows) do QueueWindow(suffix) end
+			end
+		end
+	end
+	for oldSuffix,newSuffix in pairs(moves) do
+		RenameSavedWindow(oldSuffix, newSuffix)
+	end
+	UpgradeDebugMapGroups(AllTheThingsDebugData)
+end
+
 --- Run on every login after saved settings load; prebuild the lazy target before dependent windows apply anchors.
 --- GetWindow constructs the frame without showing it; this also covers logins after the one-time migration marker is set.
 app.AddEventHandler("OnAfterSavedVariablesAvailable", function()

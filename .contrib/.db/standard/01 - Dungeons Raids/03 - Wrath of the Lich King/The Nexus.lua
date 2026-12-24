@@ -23,7 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(281, {	-- The Nexus
-		mapID = THE_NEXUS,
+		UiMapID = THE_NEXUS,
 		coord = { 28.1, 28.1, BOREAN_TUNDRA },
 		timeline = { ADDED_3_0_2 },
 		lvl = lvlsquish(68, 68, 10),

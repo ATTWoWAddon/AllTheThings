@@ -155,7 +155,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(477, {	-- Highmaul
-		mapID = 612,
+		UiMapID = 612,
 		coord = { 32.9, 38.3, DRAENOR_NAGRAND },
 		maps = { 610, 611, 613, 614, 615 },
 		isRaid = true,

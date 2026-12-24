@@ -5,7 +5,7 @@
 local SANDWORN_RELIC = 190189;
 local function Sym_BrokerItem(...)
 	return {
-		{"select", "mapID", ZERETH_MORTIS },	-- Select Zereth Mortis
+		{"select", "UiMapID", ZERETH_MORTIS },	-- Select Zereth Mortis
 		{"find", "headerID", ZONE_DROPS },	-- Select Zone Drops
 		{"pop"},								-- Discard the Header and acquire all of their children.
 		{"extract", "itemID"},					-- Only Items!

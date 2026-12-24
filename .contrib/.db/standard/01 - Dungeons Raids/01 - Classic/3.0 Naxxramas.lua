@@ -53,7 +53,7 @@ applyclassicphase(PHASE_SIX,
 			{ "q", 9123 },	-- The Dread Citadel - Naxxramas [Exalted]
 		},
 		-- #endif
-		mapID = NAXXRAMAS,
+		UiMapID = NAXXRAMAS,
 		timeline = { ADDED_1_11_0, REMOVED_3_0_2 },
 		maps = { NAXXRAMAS_LEVEL2, NAXXRAMAS_LEVEL3, NAXXRAMAS_LEVEL4, NAXXRAMAS_LEVEL5, NAXXRAMAS_LEVEL6 },
 		-- #if AFTER CATA

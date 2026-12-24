@@ -5,7 +5,7 @@
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(777, {	-- Assault on Violet Hold (Legion)
 		description = "The bosses are random on all difficulties except Mythic.",
-		mapID = 732,
+		UiMapID = 732,
 		coord = { 66.2, 68.3, LEGION_DALARAN },
 		lvl = 105,
 		groups = {

@@ -48,14 +48,14 @@ app.GetPlayerPosition = function()
 end
 
 -- Current Map Detection
--- Returns the mapID ATT uses for the instance the player is in, if any.
+-- Returns the UI view or internal list key ATT uses for this instance, if any.
 local function GetCurrentInstanceMapID()
 	local instanceName, instanceType, _, _, _, _, _, instanceID = GetInstanceInfo();
 	if not instanceType or instanceType == "none" then return end
 
-	-- Instances without a mapID of their own get a custom one in their maps (see the zoneText runners in Cache.lua).
+	-- Instances without a UiMapID of their own can get a custom key in maps (see the zoneText runners in Cache.lua).
 	local function GetMapIDForGroup(group)
-		return group.mapID or (group.maps and group.maps[#group.maps]);
+		return group.UiMapID or (group.maps and group.maps[#group.maps]);
 	end
 
 	-- ATT keys instances by journal ID, which often differs from the game's instance ID (Dire Maul: 230 vs 429) or
@@ -78,6 +78,8 @@ local function GetCurrentInstanceMapID()
 		end
 	end
 end
+-- RealMapID is the player's original UI map. CurrentMapID also supports ATT's negative
+-- list keys and 0 for an unresolved location. Neither field identifies the physical instance.
 local CurrentMapID;
 local function CalculateCurrentMapID()
 	local originalMapID = C_Map_GetBestMapForUnit("player");
@@ -189,7 +191,7 @@ local function CalculateCurrentMapID()
 			end
 		end
 	else
-		-- No map for the player (e.g. dungeons in WoW Forever): use the instance's mapID when we know the instance.
+		-- Some dungeons have no player map. Try the instance's UI view before checking zone names.
 		local instanceMapID = GetCurrentInstanceMapID();
 		if instanceMapID then return instanceMapID; end
 		local zoneTexts,substitutions = {}, nil;
@@ -232,7 +234,7 @@ local function InternalUpdateLocation()
 	-- Acquire the new map ID.
 	local mapID = CalculateCurrentMapID() or 0
 	if mapID == 0 then
-		-- some places really have no mapID, so don't loop infinitely and retain prior values
+		-- Stop when the client supplies no view. Do not retry the same location indefinitely.
 		if EmptyMapRetry > 10 and not app.RealMapID then
 			if CurrentMapID == 0 then return end
 			CurrentMapID = 0
@@ -269,10 +271,10 @@ if app.GameBuildVersion >= 82000 or app.IsForever then
 	app.AddEventRegistration("WAYPOINT_UPDATE", UpdateLocation);
 end
 
--- Maps Class
-app.CreateMap = app.CreateClass("Map", "mapID", {
+-- Map objects use the UI view key. Blizzard's map info records above still expose mapID.
+app.CreateMap = app.CreateClass("Map", "UiMapID", {
 	name = function(t)
-		return GetMapName(t.mapID);
+		return GetMapName(t.UiMapID);
 	end,
 	icon = function(t)
 		return app.asset("Category_Zones");
@@ -283,13 +285,13 @@ app.CreateMap = app.CreateClass("Map", "mapID", {
 		end
 	end,
 	artID = function(t)
-		return C_Map_GetMapArtID(t.mapID);
+		return C_Map_GetMapArtID(t.UiMapID);
 	end,
 	lvl = function(t)
-		return C_Map_GetMapLevels(t.mapID);
+		return C_Map_GetMapLevels(t.UiMapID);
 	end,
 	playerCoord = function(t)
-		local mapID = t.mapID
+		local mapID = t.UiMapID
 		if mapID < 0 then mapID = app.RealMapID end
 		local position = mapID and C_Map_GetPlayerMapPosition(mapID, "player")
 		if position then
@@ -298,7 +300,7 @@ app.CreateMap = app.CreateClass("Map", "mapID", {
 		end
 	end,
 	isCurrentMap = function(t)
-		if CurrentMapID == t.mapID then
+		if CurrentMapID == t.UiMapID then
 			return true;
 		end
 		local maps = t.maps;
@@ -308,7 +310,7 @@ app.CreateMap = app.CreateClass("Map", "mapID", {
 	end,
 	ignoreSourceLookup = app.ReturnTrue,
 	isMinilistHeader = function(t)
-		local mapinfo = C_Map_GetMapInfo(t.mapID)
+		local mapinfo = C_Map_GetMapInfo(t.UiMapID)
 		local mapType = mapinfo and mapinfo.mapType or 0
 		local isHeader = mapType > 2
 		t.isMinilistHeader = isHeader
@@ -318,7 +320,7 @@ app.CreateMap = app.CreateClass("Map", "mapID", {
 },
 "WithHeader", {
 	name = function(t)
-		return L.HEADER_NAMES[t.headerID] or GetMapName(t.mapID);
+		return L.HEADER_NAMES[t.headerID] or GetMapName(t.UiMapID);
 	end,
 	icon = function(t)
 		return L.HEADER_ICONS[t.headerID] or app.asset("Category_Zones");
@@ -419,8 +421,8 @@ app.CreateExploration = app.CreateClass(CLASSNAME, KEY, {
 	icon = function(t)
 		return app.asset("Category_Exploration");
 	end,
-	mapID = function(t)
-		return t.parent and (t.parent.mapID or (t.parent.parent and t.parent.parent.mapID));
+	UiMapID = function(t)
+		return t.parent and (t.parent.UiMapID or (t.parent.parent and t.parent.parent.UiMapID));
 	end,
 	collectible = app.ReturnTrue,
 	collected = function(t)
@@ -506,7 +508,7 @@ local function CacheExplorationForAllMaps()
 		end
 	end
 	local saved = {}
-	for mapID,_ in pairs(app.GetFieldContainer("mapID")) do
+	for mapID,_ in pairs(app.GetFieldContainer("UiMapID")) do
 		if C_Map_GetMapArtID(mapID) then
 			app.print("Checking Map " .. mapID .. "...");
 			coroutine.yield()
@@ -636,7 +638,7 @@ local function PrintDiscordInformationForExploration(o, type)
 	ReportedAreas[areaID] = o
 
 	local text = o.text or "???"
-	local mapID = o.mapID
+	local mapID = o.UiMapID
 	if mapID then
 		text = text .. " (" .. GetMapName(mapID) .. ")"
 	end
@@ -695,7 +697,7 @@ local function GetExplorationByZoneOrSubzone(mapID)
 		local foundExploration
 
 		-- Look in existing ATT data
-		local mapObject = app.SearchForObject("mapID", mapID, "key")
+		local mapObject = app.SearchForObject("UiMapID", mapID, "key")
 		if mapObject and mapObject.g then
 			for _,o in ipairs(mapObject.g) do
 				if o.headerID == app.HeaderConstants.EXPLORATION and o.g then
@@ -721,12 +723,12 @@ local function GetExplorationByZoneOrSubzone(mapID)
 				-- app.PrintDebug("mappedExploration",mappedExploration,mappedExploration and mappedExploration.__type)
 				-- Not in ATT at all
 				if not mappedExploration then
-					foundExploration = app.CreateExploration(expectedAreaID, { mapID = mapID, name = name })
+					foundExploration = app.CreateExploration(expectedAreaID, { UiMapID = mapID, name = name })
 					PrintDiscordInformationForExploration(foundExploration, type)
 				-- In ATT as NYI or Unsorted
 				elseif mappedExploration._missing or app.GetRelativeValue(mappedExploration, "_nyi") then
 					-- Inject some data into the exploration object so we can report about it properly
-					mappedExploration.mapID = mapID
+					mappedExploration.UiMapID = mapID
 					mappedExploration.name = name
 					PrintDiscordInformationForExploration(mappedExploration, type)
 					foundExploration = mappedExploration
@@ -792,7 +794,7 @@ local function InternalCheckExplorationForPlayerPosition()
 		end
 		if not ReportedAreas[areaID] then
 			if #app.SearchForField("explorationID", areaID) < 1 then
-				PrintDiscordInformationForExploration(app.CreateExploration(areaID, { mapID = mapID}));
+				PrintDiscordInformationForExploration(app.CreateExploration(areaID, { UiMapID = mapID}));
 			end
 		end
 	end
@@ -890,7 +892,7 @@ local function PrintReportedAreaSummary()
 
 		local areasByMapID = setmetatable({}, app.MetaTable.AutoTable);
 		for i,o in ipairs(reportedAreas) do
-			tinsert(areasByMapID[o.mapID], o);
+			tinsert(areasByMapID[o.UiMapID], o);
 		end
 		for mapID,areas in pairs(areasByMapID) do
 			app.Sort(areas, app.SortDefaults.text);
@@ -937,7 +939,7 @@ local function GenerateHitsForMap(grid, mapID)
 		end
 	end
 	if not any then
-		app.print("No Exploration Areas Found in",app:SearchLink(app.SearchForObject("mapID",mapID,"key")))
+		app.print("No Exploration Areas Found in",app:SearchLink(app.SearchForObject("UiMapID",mapID,"key")))
 	end
 	return any, areaHits
 end
@@ -949,7 +951,7 @@ local function IncorporateHitsIntoDBs(hits, mapID, reportedAreasByID)
 	for areaID,coords in pairs(hits) do
 		foundArea = app.SearchForObject("explorationID", areaID)
 		if not foundArea or not FilterInGame(foundArea) then
-			reportedAreasByID[areaID] = app.CreateExploration(areaID, { mapID = mapID});
+			reportedAreasByID[areaID] = app.CreateExploration(areaID, { UiMapID = mapID});
 		end
 		tinsert(ExplorationDB[mapID], areaID)
 
@@ -970,7 +972,7 @@ local function IncorporateHitsIntoDBs(hits, mapID, reportedAreasByID)
 	end
 	app.print("Captured",count,"Areas")
 end
--- Saves the positions in the format of the source files, { [areaID] = { [mapID] = { { x, y }, ... } } }
+-- Save positions in the source format, { [areaID] = { [UiMapID] = { { x, y }, ... } } }.
 local function SaveHarvestedPositions()
 	local byArea = {}
 	for areaID,coords in pairs(ExplorationAreaPositionDB) do
@@ -994,10 +996,10 @@ local function HarvestExploration()
 		end
 	end
 	local saved = {}
-	for mapID,objects in pairs(app.GetFieldContainer("mapID")) do
+	for mapID,objects in pairs(app.GetFieldContainer("UiMapID")) do
 		-- only check exploration on Zone maps where we have a raw map listed in ATT
 		local mapInfo = C_Map_GetMapInfo(mapID)
-		if mapInfo and (mapInfo.mapType == 3 or mapInfo.mapType == 6) and C_Map_GetMapArtID(mapID) and app.SearchForObject("mapID",mapID,"key") then
+		if mapInfo and (mapInfo.mapType == 3 or mapInfo.mapType == 6) and C_Map_GetMapArtID(mapID) and app.SearchForObject("UiMapID",mapID,"key") then
 			app.print("Harvesting Map " .. mapID .. "...");
 			-- Find all points on the grid that have explored an area and make note of them.
 			local ok, any, hits = pcall(GenerateHitsForMap, grid, mapID);
@@ -1009,7 +1011,7 @@ local function HarvestExploration()
 
 				-- If any were found, update the content of the exploration headers.
 				for i,object in ipairs(objects) do
-					if object.key == "mapID" and (object.mapID == mapID or (object.maps and contains(object.maps, mapID))) then
+					if object.key == "UiMapID" and (object.UiMapID == mapID or (object.maps and contains(object.maps, mapID))) then
 						-- Cache or Create the Exploration Header
 						local explorationHeader = nil;
 						if object.g then
@@ -1052,7 +1054,7 @@ local function HarvestExploration()
 						for _,areaID in ipairs(ExplorationDB[mapID]) do
 							if not byExplorationID[areaID] then
 								local o = app.CreateExploration(areaID);
-								o.mapID = mapID;
+								o.UiMapID = mapID;
 								o.parent = explorationHeader;
 								explorationHeader.g[#explorationHeader.g+1] = o
 								byExplorationID[areaID] = o;
@@ -1137,14 +1139,15 @@ app.ChatCommands.Add("harvest-map", function(args)
 	PrintReportedAreaSummary()
 end, {
 	Category = "Maintenance",
-	"Usage : /att harvest-map mapID [granularity] [simplify]",
+	"Usage : /att harvest-map UiMapID [granularity] [simplify]",
 })
 
 
--- Instance Class
+-- Instance identity and lockouts keep their own keys. A missing explicit UI view
+-- still falls back to the first entry in maps, in the order supplied by the database.
 local instanceFields = {
 	name = function(t)
-		return GetMapName(t.mapID);
+		return GetMapName(t.UiMapID);
 	end,
 	icon = function(t)
 		return app.asset("Category_Zones");
@@ -1154,11 +1157,11 @@ local instanceFields = {
 			return 1;
 		end
 	end,
-	mapID = function(t)
+	UiMapID = function(t)
 		return t.maps and t.maps[1];
 	end,
 	lvl = function(t)
-		local mapID = t.mapID;
+		local mapID = t.UiMapID;
 		return mapID and C_Map_GetMapLevels(mapID);
 	end,
 	locks = function(t)
@@ -1176,7 +1179,7 @@ local instanceFields = {
 		return t.locks;
 	end,
 	isCurrentMap = function(t)
-		if CurrentMapID == t.mapID then
+		if CurrentMapID == t.UiMapID then
 			return true;
 		end
 		local maps = t.maps;

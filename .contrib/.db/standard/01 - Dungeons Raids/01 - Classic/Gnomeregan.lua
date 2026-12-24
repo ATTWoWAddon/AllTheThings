@@ -66,7 +66,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			"Workshop Entrance",
 		},
 		-- #endif
-		mapID = GNOMEREGAN,
+		UiMapID = GNOMEREGAN,
 		coords = {
 			-- #if AFTER MOP
 			{ 30.1, 74.6, NEW_TINKERTOWN_LOWER },	-- Gnomeregan [Dun Morogh]

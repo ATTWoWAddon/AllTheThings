@@ -7,7 +7,7 @@ root(ROOTS.Instances, {
 	inst(76, {	-- Zul'Gurub
 		lore = "Over a thousand years ago the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, called forth the avatar of an ancient and terrible blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire collapsed upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows, where they erected a great temple to Hakkar in order to prepare for his arrival into the physical world.",
 		zoneTextAreaID = 19,	-- Zul'Gurub
-		mapID = MAP.ZULGURUB,
+		UiMapID = MAP.ZULGURUB,
 		isRaid = true,
 		lvl = 58,
 		groups = {

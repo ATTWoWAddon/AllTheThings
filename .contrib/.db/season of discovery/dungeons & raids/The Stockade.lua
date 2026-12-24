@@ -8,7 +8,7 @@ instanceroot(238, {	-- The Stockade
 	zoneTextNames = {
 		"Stormwind Stockade",	-- enUS
 	},
-	mapID = THE_STOCKADE,
+	UiMapID = THE_STOCKADE,
 	coords = {
 		{ 41.2, 58.0, STORMWIND_CITY },
 	},

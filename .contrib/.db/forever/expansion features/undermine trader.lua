@@ -74,7 +74,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(228, {	-- Blackrock Depths
-						mapID = MAP.BLACKROCK_DEPTHS,
+						UiMapID = MAP.BLACKROCK_DEPTHS,
 						groups = sharedData({
 							isDaily = true,
 						},{
@@ -91,7 +91,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(229, {	-- Blackrock Spire
-						mapID = MAP.BLACKROCK_SPIRE,
+						UiMapID = MAP.BLACKROCK_SPIRE,
 						groups = sharedData({
 							isDaily = true,
 						},{
@@ -125,7 +125,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(246, {	-- Scholomance
-						mapID = MAP.SCHOLOMANCE,
+						UiMapID = MAP.SCHOLOMANCE,
 						groups = sharedData({
 							isDaily = true,
 						},{
@@ -145,7 +145,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(236, {	-- Stratholme
-						mapID = MAP.STRATHOLME,
+						UiMapID = MAP.STRATHOLME,
 						groups = sharedData({
 							isDaily = true,
 						},{
@@ -178,7 +178,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(237, {	-- The Temple of Atal'hakkar
-						mapID = MAP.SUNKEN_TEMPLE,
+						UiMapID = MAP.SUNKEN_TEMPLE,
 						groups = sharedData({
 							isDaily = true,
 						},{

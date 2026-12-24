@@ -24,7 +24,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(285, {	-- Utgarde Keep
-		mapID = UTGARDE_KEEP,
+		UiMapID = UTGARDE_KEEP,
 		coord = { 58.2, 48.9, HOWLING_FJORD },
 		timeline = { ADDED_3_0_2 },
 		maps = { UTGARDE_KEEP_FLOOR2, UTGARDE_KEEP_FLOOR3 },

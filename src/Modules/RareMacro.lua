@@ -46,7 +46,7 @@ local function CollectRares(group, mapID, out, seen, others, underRares)
 	if not g then return end
 	for _,o in ipairs(g) do
 		-- don't wander into other maps nested in this one
-		if not (o.mapID and o.key == "mapID" and o.mapID ~= mapID) then
+		if not (o.UiMapID and o.key == "UiMapID" and o.UiMapID ~= mapID) then
 			local npcID = o.npcID;
 			if underRares and npcID and npcID > 0 then
 				if not seen[npcID] then
@@ -186,8 +186,8 @@ end
 -- (e.g. Uldaman's outdoor caves, which belong to the instance)
 local function CoversMap(result, mapID)
 	local key = result.key;
-	if key ~= "mapID" and key ~= "instanceID" then return false end
-	if result.mapID == mapID then return true end
+	if key ~= "UiMapID" and key ~= "instanceID" then return false end
+	if result.UiMapID == mapID then return true end
 	local maps = result.maps;
 	if maps then
 		for _,id in ipairs(maps) do
@@ -266,7 +266,7 @@ local function GetRaresForMap(mapID)
 	RARES = RARES or app.HeaderConstants.RARES;
 	WORLD_BOSSES = WORLD_BOSSES or app.HeaderConstants.WORLD_BOSSES;
 	local rares, seen, others = {}, {}, {};
-	local results = app.SearchForField("mapID", mapID);
+	local results = app.SearchForField("UiMapID", mapID);
 	if not results then return rares, others end
 	for _,result in ipairs(results) do
 		if CoversMap(result, mapID) then

@@ -538,7 +538,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				},
 				-- #if after 10.0.7
 				sym = {
-					{"select","mapID",THE_FORBIDDEN_REACH},{"pop"},
+					{"select","UiMapID",THE_FORBIDDEN_REACH},{"pop"},
 					{"where","headerID",ZONE_REWARDS},{"pop"},
 					{"exclude","itemID",202196},	-- Zskera Vault Key
 				},

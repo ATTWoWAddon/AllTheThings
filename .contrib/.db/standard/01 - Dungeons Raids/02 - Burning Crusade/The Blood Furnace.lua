@@ -25,7 +25,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3713,	-- The Blood Furnace
 		-- #endif
-		mapID = HELLFIRE_CITADEL_BLOOD_FURNACE,
+		UiMapID = HELLFIRE_CITADEL_BLOOD_FURNACE,
 		coord = { 46.06, 51.74, HELLFIRE_PENINSULA },	-- The Blood Furnace, Hellfire Peninsula
 		timeline = { ADDED_2_0_3 },
 		lvl = lvlsquish(58, 58, 10),

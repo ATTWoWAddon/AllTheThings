@@ -214,7 +214,7 @@ end
 -- Returns the best mapID for a group based on that group's coordinate and map data. If the current mapID is included in any of those fields, it will return that. This is used exclusively within tooltips and does not need to reference the source parent.
 local function GetBestMapForGroup(group, currentMapID)
 	if group then
-		local mapID = group.mapID;
+		local mapID = group.UiMapID;
 		if mapID and mapID == currentMapID then
 			return mapID;
 		end

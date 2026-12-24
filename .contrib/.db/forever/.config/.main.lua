@@ -4,7 +4,7 @@
 EXPANSION_DEFAULT_TIMELINES[EXPANSION.CLASSIC] = "added 1.60.0";
 assignRootCategoryHeader( 1, ROOTS.Instances, DUNGEONS_AND_RAIDS);
 assignRootCategoryHeader(10, ROOTS.Zones, OUTDOOR_ZONES, {
-	mapID = 947,	-- Assign the Azeroth mapID. (is this necessary?
+	UiMapID = 947,	-- Use the Azeroth view for the Outdoor Zones root.
 });
 assignRootCategoryHeader(15, ROOTS.WorldDrops, WORLD_DROPS);
 assignRootCategoryHeader(20, ROOTS.Craftables, CRAFTED_ITEMS, {

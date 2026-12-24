@@ -904,7 +904,7 @@ maproot(BROKEN_ISLES, ARGUS, THE_VINDICAAR_ANTORAN_WASTES_UPPER, {
 					i(153214, {	-- Relinquished Ring
 						sym = {
 							{"sub", "legion_relinquished", {"INVTYPE_FINGER"} },	-- Rings Only!
-							{"select", "mapID", BROKEN_ISLES},
+							{"select", "UiMapID", BROKEN_ISLES},
 							{"find", "headerID", FINGER},	-- Select only the Finger Headers
 							{"pop"},	-- Discard the item set Headers and acquire all of their children.
 						},

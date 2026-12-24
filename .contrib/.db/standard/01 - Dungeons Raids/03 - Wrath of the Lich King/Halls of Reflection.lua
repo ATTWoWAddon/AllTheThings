@@ -21,7 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(276, {	-- Halls of Reflection
-		mapID = HALLS_OF_REFLECTION,
+		UiMapID = HALLS_OF_REFLECTION,
 		coord = { 52.3, 89.3, ICECROWN },
 		timeline = { ADDED_3_3_0 },
 		lvl = lvlsquish(78, 78, 25),

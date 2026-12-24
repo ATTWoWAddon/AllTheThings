@@ -12,7 +12,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		-- #if BEFORE 5.4.0
 		attunement = { { "q", 7848 } },	-- Attunement to the Core
 		-- #endif
-		mapID = MOLTEN_CORE,
+		UiMapID = MOLTEN_CORE,
 		coord = { 54.18, 83.25, BLACKROCK_MOUNTAIN },
 		sharedLockout = 1,
 		isRaid = true,

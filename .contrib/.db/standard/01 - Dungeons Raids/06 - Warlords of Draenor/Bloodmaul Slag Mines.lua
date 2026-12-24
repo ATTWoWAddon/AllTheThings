@@ -48,7 +48,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(385, {	-- Bloodmaul Slag Mines
-		mapID = 573,
+		UiMapID = 573,
 		coord = { 49.93, 24.8, FROSTFIRE_RIDGE },
 		lvl = 90,
 		groups = {

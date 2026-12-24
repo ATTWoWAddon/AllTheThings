@@ -173,7 +173,7 @@ local function CreateAttunementEntry(group)
 	local data = {
 		icon = group.icon or (instance and instance.icon),
 		isRaid = group.isRaid or (instance and instance.isRaid),
-		mapID = group.mapID or (instance and instance.mapID),
+		UiMapID = group.UiMapID or (instance and instance.UiMapID),
 		coords = group.coords or (instance and instance.coords),
 		skipFill = 2,
 		attunementRequirements = GetCharacterAttunements(group),
@@ -196,7 +196,7 @@ local function CreateAttunementEntry(group)
 	elseif key == "difficultyID" and instance then
 		-- The Difficulty class names itself after its source parent: "Heroic [The Arcatraz]".
 		data.icon = nil;
-		data.sourceParent = app.CreateInstance(instance.instanceID, { mapID = instance.mapID });
+		data.sourceParent = app.CreateInstance(instance.instanceID, { UiMapID = instance.UiMapID });
 		return app.CreateDifficulty(group.difficultyID, data);
 	end
 	local prefix = instance and instance ~= group and instance.text;

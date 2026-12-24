@@ -30,7 +30,7 @@ maproot(ZANDALAR, VOLDUN, {
 				groups = {
 					i(165864, {	-- Voldunai Equipment Cache
 						sym = {
-							{"select", "mapID", VOLDUN},
+							{"select", "UiMapID", VOLDUN},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_WRIST", "INVTYPE_HAND", "INVTYPE_WAIST", "INVTYPE_LEGS", "INVTYPE_FEET", "INVTYPE_CLOAK", },	-- Only include a couple of inventory types.
@@ -38,7 +38,7 @@ maproot(ZANDALAR, VOLDUN, {
 					}),
 					i(165863, {	-- Zandalari Weapons Cache
 						sym = {
-							{"select", "mapID", ZANDALAR},
+							{"select", "UiMapID", ZANDALAR},
 							{"find", "headerID", ZONE_REWARDS },
 							{"extract", "itemID" },	-- Select the Items.
 							{"invtype", "INVTYPE_2HWEAPON", "INVTYPE_WEAPON", "INVTYPE_SHIELD", "INVTYPE_HOLDABLE", "INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_WEAPONMAINHAND", "INVTYPE_WEAPONOFFHAND" },	-- Only include a couple of inventory types.

@@ -134,7 +134,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							201051,	-- Tyrhold Slippers
 							201052,	-- Tyrhold Visage
 						},
-						{"select", "mapID",
+						{"select", "UiMapID",
 							DRAGON_ISLES,
 							-- THE_WAKING_SHORES,	-- Does not Reward Citadel Crusher/Obsidian Cosmetic Items	March 2024
 							-- OHNAHRAN_PLAINS,	-- Does not Reward Nokhud Cosmetic Items					March 2024

@@ -27,7 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		-- #if BEFORE MOP
 		zoneTextNames = { [[~DUNGEON_FLOOR_MANATOMBS1]] },	-- Mana Tombs
 		-- #endif
-		mapID = AUCHINDOUN_MANA_TOMBS,
+		UiMapID = AUCHINDOUN_MANA_TOMBS,
 		coord = { 39.63, 57.67, TEROKKAR_FOREST },	-- Mana-Tombs, Terokkar Forest
 		timeline = { ADDED_2_0_3 },
 		lvl = lvlsquish(61, 61, 15),

@@ -3,6 +3,7 @@
 -- e.g. if a group contains 'spellID=123' then all matching groups with 'spellID=123' will share the same 'type' and 'learnedAt' values
 -- Reminder: This should match the 'compressed' field name, not necessarily the field name used in the db folders!
 
+-- Use the same UI view key for both merge directions. Additional views stay in maps.
 MERGE_OBJECT_FIELDS = {
 	spellID = { "type","learnedAt","requireSkill","skillID" },
 	recipeID = { "requireSkill","_requireSkill","learnedAt","skillID",
@@ -17,7 +18,7 @@ MERGE_OBJECT_FIELDS = {
 	},
 	speciesID = { "pb","crs","itemID" },
 	instanceID = { "isRaid" },
-	mapID = { "maps" },
+	UiMapID = { "maps" },
 	mountID = { "itemID", "_drop" },
 	questID = { "type","sourceQuests","altQuests","isBreadcrumb","c","r","races","lvl","OnTooltip","_type","_area","_category","_text","name","description","nextQuests","isDaily","isMonthly","isYearly","repeatable","g","poiIDs","lc" },
 	itemID = { "_class","_subclass","_inventoryType","ignoreBonus","minReputation","spellID","decorID","crs","mountID","speciesID","recipeID","questID","type","illusionID","b","factionID","repeatable","OnTooltip","requireSkill","buildingID","runeforgepowerID","conduitID","races","c","collectible","_wipe","lvl","r","q","petTypeID","f","learnedAt" },
@@ -31,7 +32,7 @@ MERGE_FROM_OBJECT_FIELDS = {
 	artifactID = { "races" },
 	speciesID = { "pb" },
 	instanceID = { "isRaid" },
-	mapID = { "maps" },
+	UiMapID = { "maps" },
 	questID = { "sourceQuests", "isBreadcrumb", "nextQuests" },
 	itemID = { "collectible","c","customCollect","isWeekly","isYearly","isDaily","r","type","sourceQuests","sourceAchievements",},
 	sourceID = { "requireSkill","races" },

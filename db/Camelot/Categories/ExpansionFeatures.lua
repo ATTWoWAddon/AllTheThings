@@ -1476,7 +1476,7 @@ hqt(96196,{an="n:247231",isDaily=1}),
 hqt(96195,{an="n:247209",isDaily=1}),
 hqt(96194,{an="n:247207",isDaily=1}),
 hqt(96197,{an="n:247234",isDaily=1})}),
-inst(228,{mapID=242,g={
+inst(228,{UiMapID=242,g={
 hqt(83946,{an="n:9056",isDaily=1}),
 hqt(83945,{an="n:9016",isDaily=1}),
 hqt(83944,{an="n:9537",isDaily=1}),
@@ -1487,7 +1487,7 @@ hqt(83940,{an="n:9017",isDaily=1}),
 hqt(83939,{an="n:9156",isDaily=1}),
 hqt(83938,{an="n:9938",isDaily=1}),
 hqt(83937,{an="n:9019",isDaily=1})}}),
-inst(229,{mapID=250,g={
+inst(229,{UiMapID=250,g={
 hqt(83947,{an="n:9196",isDaily=1}),
 hqt(83948,{an="n:9236",isDaily=1}),
 hqt(83949,{an="n:9237",isDaily=1}),
@@ -1500,14 +1500,14 @@ hqt(83955,{an="n:9816",isDaily=1}),
 hqt(83956,{an="n:10429",isDaily=1}),
 hqt(83957,{an="n:10430",isDaily=1}),
 hqt(83958,{an="n:10363",isDaily=1})}}),
-inst(230,{mapID=239,g={
+inst(230,{UiMapID=239,g={
 hqt(83959,{an="n:14354",isDaily=1}),
 hqt(83960,{an="n:14327",isDaily=1}),
 hqt(83961,{an="n:13280",isDaily=1}),
 hqt(83962,{an="n:11490",isDaily=1}),
 hqt(83963,{an="n:11492",isDaily=1}),
 hqt(83964,{an="n:11501",isDaily=1})}}),
-inst(246,{mapID=476,g={
+inst(246,{UiMapID=476,g={
 hqt(83971,{an="n:10506",isDaily=1}),
 hqt(83972,{an="n:10503",isDaily=1}),
 hqt(83973,{an="n:11622",isDaily=1}),
@@ -1521,7 +1521,7 @@ hqt(83980,{an="n:10507",isDaily=1}),
 hqt(83981,{an="n:10504",isDaily=1}),
 hqt(83982,{an="n:10502",isDaily=1}),
 hqt(83983,{an="n:1853",isDaily=1})}}),
-inst(236,{mapID=317,maps={318},g={
+inst(236,{maps={318},UiMapID=317,g={
 hqt(83984,{an="n:11058",isDaily=1}),
 hqt(83985,{an="n:10516",isDaily=1}),
 hqt(83986,{an="n:11143",isDaily=1}),
@@ -1543,7 +1543,7 @@ hqt(96200,{an="n:261813",isDaily=1}),
 hqt(96201,{an="n:261812",isDaily=1}),
 hqt(96202,{an="n:262127",isDaily=1}),
 hqt(96203,{an="n:261809",isDaily=1})}),
-inst(237,{mapID=220,g={
+inst(237,{UiMapID=220,g={
 hqt(96185,{an="n:8580",isDaily=1}),
 hqt(96186,{an="n:5710",isDaily=1}),
 hqt(96187,{an="n:5721",isDaily=1}),

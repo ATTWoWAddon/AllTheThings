@@ -25,7 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(274, {	-- Gundrak
-		mapID = GUNDRAK,
+		UiMapID = GUNDRAK,
 		coord = { 76.3, 21.1, ZULDRAK },
 		timeline = { ADDED_3_0_2 },
 		maps = { GUNDRAK_FLOOR2 },

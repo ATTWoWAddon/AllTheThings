@@ -9,7 +9,7 @@ local PREYSEEKER_BOX_SYM = {
 	SymSelector.select("MIDNIGHT_PREY_EVENT_COMPLETION"),{"pop"},
 	{"where","headerID",WEAPONS},{"finalize"},
 
-	{"select","mapID",MAP.MIDNIGHT.QUELTHALAS},{"pop"},
+	{"select","UiMapID",MAP.MIDNIGHT.QUELTHALAS},{"pop"},
 	{"where","headerID",ZONE_REWARDS},{"pop"},
 	{"where","headerID",ARMOR},{"pop"},
 	{"where","filterID",TRINKET_F},

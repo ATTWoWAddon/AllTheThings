@@ -30,7 +30,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(283, {	-- The Violet Hold (Wrath)
 		description = "The bosses are random on all difficulties.",
-		mapID = THE_VIOLET_HOLD_WRATH,
+		UiMapID = THE_VIOLET_HOLD_WRATH,
 		coord = { 66.6, 67.9, NORTHREND_DALARAN },
 		timeline = { ADDED_3_0_2 },
 		lvl = lvlsquish(75, 75, 15),
