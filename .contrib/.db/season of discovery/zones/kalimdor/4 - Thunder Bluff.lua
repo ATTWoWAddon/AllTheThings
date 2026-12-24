@@ -295,12 +295,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 			q(3786, {	-- Morrowgrain Research (2/2)
 				sourceQuest = 3782,	-- Morrowgrain Research (1/2)
 				qg = 9087,	-- Bashana Runetotem
+				qi = 11020,	-- Evergreen Pouch (PQI!)
 				coord = { 70.8, 33.8, THUNDER_BLUFF },
 				races = HORDE_ONLY,
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/10 Morrowgrain
-						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+						provider = { "i", 11040 },	-- Morrowgrain
 					}),
 					i(11887),	-- Cenarion Circle Cache
 				},

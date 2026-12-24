@@ -558,13 +558,14 @@ maproot(KALIMDOR, DARNASSUS, {
 			q(3785, {	-- Morrowgrain Research (2/2)
 				sourceQuest = 3781,	-- Morrowgrain Research (1/2)
 				qg = 4217,	-- Mathrengyl Bearwalker
+				qi = 11020,	-- Evergreen Pouch (PQI!)
 				coord = { 35.2, 8.0, DARNASSUS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/10 Morrowgrain
-						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+						provider = { "i", 11040 },	-- Morrowgrain
 					}),
 					i(11887),	-- Cenarion Circle Cache
 				},

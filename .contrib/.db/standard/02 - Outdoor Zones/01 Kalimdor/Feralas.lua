@@ -2121,13 +2121,14 @@ maproot(KALIMDOR, FERALAS, {
 					3788,	-- Jonespyre's Request
 				},
 				qg = 7879,	-- Quintis Jonespyre
+				qi = 11020,	-- Evergreen Pouch (PQI!)
 				coord = { 32.4, 43.8, FERALAS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/10 Morrowgrain
-						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+						provider = { "i", 11040 },	-- Morrowgrain
 					}),
 					i(11888),	-- Quintis' Research Gloves
 					i(11889),	-- Bark Iron Pauldrons

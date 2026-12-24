@@ -745,8 +745,8 @@ qo(3,{cost={{"i",2310,5}},requireSkill=165}),
 r(8322,{itemID=6710,learnedAt=90,q=2,requireSkill=165})}}),
 q(3781,{coords=14570348000880,lvl=47,qg=3516,qi=11103,r=2,rwp=40003,sourceQuest=3764,g={
 i(11022,{q=1})}}),
-q(3785,{coords=14570352000800,lvl=47,qg=4217,r=2,rwp=40003,sourceQuest=3781,g={
-qo(1,{cost={{"i",11040,10}}}),
+q(3785,{coords=14570352000800,lvl=47,qg=4217,qi=11020,r=2,rwp=40003,sourceQuest=3781,g={
+qo(1,{providers={{"i",11040}}}),
 i(11887,{b=1,q=1})}}),
 q(3803,{coords=14570352000800,lvl=47,qg=4217,r=2,repeatable=1,rwp=40003,sourceQuest=3785,g={
 qo(1,{cost={{"i",11040,10}}}),
@@ -2445,8 +2445,8 @@ qo(2,{providers={{"i",2320}},requireSkill=165}),
 r(5244,{description="This recipe is not soulbound and can be mailed to Horde alts.",itemID=5083,learnedAt=40,q=2,requireSkill=165})}}),
 q(1130,{coords=14130448005900,isBreadcrumb=1,lvl=20,nextQuests={1131},qg=3387,r=1,rwp=40003}),
 q(3782,{coords=14560784002840,lvl=47,qg=5769,qi=11103,r=1,rwp=40003,sourceQuest=3761}),
-q(3786,{coords=14560708003380,lvl=47,qg=9087,r=1,rwp=40003,sourceQuest=3782,g={
-qo(1,{cost={{"i",11040,10}}}),
+q(3786,{coords=14560708003380,lvl=47,qg=9087,qi=11020,r=1,rwp=40003,sourceQuest=3782,g={
+qo(1,{providers={{"i",11040}}}),
 i(11887,{b=1,q=1})}}),
 q(3804,{coords=14560708003380,lvl=47,qg=9087,r=1,repeatable=1,rwp=40003,sourceQuest=3786,g={
 qo(1,{cost={{"i",11040,10}}}),
@@ -5284,8 +5284,8 @@ q(2942,{coords=14440389001320,lvl=42,providers={{"o",144063}},qis={9306,9307},r=
 qo(1,{providers={{"i",9307}}}),
 s(123065,9654,{b=1,f=27,q=2}),
 i(9655,{b=1,f=52,q=2})}}),
-q(3791,{coords=14440324004380,lvl=47,qg=7879,r=2,rwp=40003,sourceQuests={3787,3788},g={
-qo(1,{cost={{"i",11040,10}}}),
+q(3791,{coords=14440324004380,lvl=47,qg=7879,qi=11020,r=2,rwp=40003,sourceQuests={3787,3788},g={
+qo(1,{providers={{"i",11040}}}),
 s(124529,11888,{b=1,f=4,loc=44,q=2}),
 s(124530,11889,{b=1,f=7,loc=41,q=2})}}),
 q(2975,{coords=14440742004460,lvl=38,qg=7777,r=1,rwp=40003,sourceQuest=2981,g={

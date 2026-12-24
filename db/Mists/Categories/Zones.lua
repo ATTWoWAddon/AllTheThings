@@ -879,8 +879,8 @@ qo(3,{cost={{"i",2310,5}},requireSkill=165}),
 r(8322,{itemID=6710,learnedAt=90,q=2,requireSkill=165})}}),
 q(3781,{coords=890348000880,lvl=47,qg=3516,qi=11103,r=2,rwp=40003,sourceQuest=3764,u=2,g={
 i(11022,{q=1,u=2})}}),
-q(3785,{coords=890352000800,lvl=47,qg=4217,r=2,rwp=40003,sourceQuest=3781,u=2,g={
-qo(1,{cost={{"i",11040,10}},u=2}),
+q(3785,{coords=890352000800,lvl=47,qg=4217,qi=11020,r=2,rwp=40003,sourceQuest=3781,u=2,g={
+qo(1,{providers={{"i",11040}},u=2}),
 i(11887,{b=1,q=1,u=2})}}),
 q(3803,{coords=890352000800,lvl=47,qg=4217,r=2,repeatable=1,rwp=40003,sourceQuest=3785,u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
@@ -4878,8 +4878,8 @@ qo(2,{providers={{"i",2320}},requireSkill=165}),
 r(5244,{description="This recipe is not soulbound and can be mailed to Horde alts.",itemID=5083,learnedAt=40,q=2,requireSkill=165})}}),
 q(1130,{coords=100448005900,isBreadcrumb=1,lvl=20,nextQuests={1131},qg=3387,r=1,rwp=40003,u=2}),
 q(3782,{coords=880784002840,lvl=47,qg=5769,qi=11103,r=1,rwp=40003,sourceQuest=3761,u=2}),
-q(3786,{coords=880708003380,lvl=47,qg=9087,r=1,rwp=40003,sourceQuest=3782,u=2,g={
-qo(1,{cost={{"i",11040,10}},u=2}),
+q(3786,{coords=880708003380,lvl=47,qg=9087,qi=11020,r=1,rwp=40003,sourceQuest=3782,u=2,g={
+qo(1,{providers={{"i",11040}},u=2}),
 i(11887,{b=1,q=1,u=2})}}),
 q(3804,{coords=880708003380,lvl=47,qg=9087,r=1,repeatable=1,rwp=40003,sourceQuest=3786,u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
@@ -10077,8 +10077,8 @@ q(2942,{coords=690389001320,lvl=42,providers={{"o",144063}},qis={9306,9307},r=2,
 qo(1,{providers={{"i",9307}},u=2}),
 s(123065,9654,{b=1,f=27,q=2,u=2}),
 i(9655,{b=1,f=52,q=2,u=2})}}),
-q(3791,{coords=690324004380,lvl=47,qg=7879,r=2,rwp=40003,sourceQuests={3787,3788},u=2,g={
-qo(1,{cost={{"i",11040,10}},u=2}),
+q(3791,{coords=690324004380,lvl=47,qg=7879,qi=11020,r=2,rwp=40003,sourceQuests={3787,3788},u=2,g={
+qo(1,{providers={{"i",11040}},u=2}),
 s(124529,11888,{b=1,f=4,loc=44,q=2,u=2}),
 s(124530,11889,{b=1,f=7,loc=41,q=2,u=2})}}),
 q(25448,{awp=40003,coords=690512001780,qg=40035,r=2,g={
