@@ -6,7 +6,6 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 		filter(CONSUMABLES, {
 			i(250951),	-- Caustic Smog Potion
 			i(247240),	-- Discolored Healing Potion
-			i(250952),	-- Disorienting Smog Potion
 			i(250953),	-- Dragonfire Potion
 			i(250328),	-- Elixir of Cunning
 			i(250350),	-- Elixir of Ferocity

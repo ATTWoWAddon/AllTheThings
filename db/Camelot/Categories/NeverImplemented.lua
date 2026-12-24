@@ -1,7 +1,7 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local ach,cl,flt,fp,h,i,q,s=_.CreateAchievement,_.CreateCharacterClass,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateQuest,_.CreateItemSource;
+local ach,cl,flt,fp,h,i,q,r,s=_.CreateAchievement,_.CreateCharacterClass,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateQuest,_.CreateRecipe,_.CreateItemSource;
 categories.NeverImplemented={
 h(-12,{
 ach(64283),
@@ -150,6 +150,8 @@ h(-32,{
 fp(3206,{collectible=false}),
 fp(3207,{collectible=false}),
 fp(3208,{collectible=false})}),
+i(250952,{f=55,lvl=45,spellID=1252544}),
+r(1251750,{b=1,itemID=250996,requireSkill=171}),
 s(302227,260704,{b=1,f=4,loc=40}),
 i(262887,{f=55,lvl=10,spellID=1269670}),
 s(313005,281693,{b=1,f=5,loc=40}),
