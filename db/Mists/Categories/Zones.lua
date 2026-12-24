@@ -8441,7 +8441,7 @@ q(831,{coords=10520004340,qg=3139,qi=4883,r=1,rwp=40003,sourceQuest=830,u=2}),
 q(25232,{awp=40003,coords=10522004310,lvl=8,qg=3142,r=1,g={
 qo(1,{crs={3195,3196,3199},providers={{"i",52564}}})}}),
 q(924,{coords=100624002000,lvl=9,qg=3521,r=1,rwp=40100,sourceQuest=809,u=2,g={
-q(926,{coords=100624002000,providers={{"o",5620}},r=1,repeatable=1,rwp=40003,sourceQuest=924,u=2,g={
+q(926,{coords=100624002000,providers={{"o",5620},{"o",5621}},r=1,repeatable=1,rwp=40003,sourceQuest=924,u=2,g={
 qo(1,{coords=100470001900,providers={{"i",4986},{"o",3525}},questID=924,u=2})}}),
 s(120453,5420,{b=1,f=4,loc=42,q=2,u=2})}}),
 q(25196,{awp=40003,coords=10522004300,qg=3142,r=1,sourceQuest=25232}),

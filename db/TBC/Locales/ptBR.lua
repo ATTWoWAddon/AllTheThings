@@ -1677,6 +1677,7 @@ localize(ObjectNames, {
 	[4406] = "Ovos de Lenhateia",
 	[4608] = "Broto de Muscoide",
 	[5620] = "Pedras do Poder Defeituosas",
+	[5621] = "Pedras do Poder Defeituosas",
 	[6751] = "Planta Frutífera Estranha",
 	[6752] = "Planta Frondosa Estranha",
 	[6906] = "Ninho de Raptor Vermelho",

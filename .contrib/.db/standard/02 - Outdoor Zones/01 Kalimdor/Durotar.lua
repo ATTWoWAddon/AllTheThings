@@ -3403,7 +3403,10 @@ maproot(KALIMDOR, DUROTAR, {
 				groups = {
 					q(926, {	-- Flawed Power Stone
 						sourceQuest = 924,	-- The Demon Seed
-						provider = { "o", 5620 },	-- Flawed Power Stones
+						providers = {
+							{ "o", 5620 },	-- Flawed Power Stones
+							{ "o", 5621 },	-- Flawed Power Stones
+						},
 						coord = { 62.4, 20.0, THE_BARRENS },
 						timeline = { REMOVED_4_0_3 },
 						races = HORDE_ONLY,

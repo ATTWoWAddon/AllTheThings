@@ -1730,6 +1730,7 @@ localize(ObjectNames, {
 	[4406] = "Huevos de Tejemadera",
 	[4608] = "Brote de Brezomadera",
 	[5620] = "Piedras de energía imperfectas",
+	[5621] = "Piedras de energía imperfectas",
 	[6751] = "Planta con extraños frutos",
 	[6752] = "Planta con extrañas hojas",
 	[6906] = "Nido de raptor rojo",

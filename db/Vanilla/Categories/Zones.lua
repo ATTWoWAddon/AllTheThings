@@ -2640,7 +2640,7 @@ r(1515)}}),
 q(830,{qi=4883,qs=4881,r=1,rwp=40003}),
 q(831,{coords=14110520004340,qg=3139,qi=4883,r=1,rwp=40003,sourceQuest=830}),
 q(924,{coords=14130624002000,lvl=9,qg=3521,r=1,rwp=40100,sourceQuest=809,g={
-q(926,{coords=14130624002000,providers={{"o",5620}},r=1,repeatable=1,rwp=40003,sourceQuest=924,g={
+q(926,{coords=14130624002000,providers={{"o",5620},{"o",5621}},r=1,repeatable=1,rwp=40003,sourceQuest=924,g={
 qo(1,{coords=14130470001900,providers={{"i",4986},{"o",3525}},questID=924})}}),
 s(158161,5420,{b=1,f=4,loc=42,q=2})}}),
 q(6068,{c={3},coords=14540678001780,isBreadcrumb=1,lvl=10,nextQuests={6062},qg=3407,races={2,5,8},rwp=40003}),

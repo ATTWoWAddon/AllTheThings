@@ -1681,6 +1681,7 @@ localize(ObjectNames, {
 	[4406] = "Waldwebereier",
 	[4608] = "Bäumlingsspross",
 	[5620] = "Fehlerhafte Kraftsteine",
+	[5621] = "Fehlerhafte Kraftsteine",
 	[6751] = "Sonderbare fruchtbeladene Pflanze",
 	[6752] = "Sonderbare wedelbestückte Pflanze",
 	[6906] = "Rotraptornest",
