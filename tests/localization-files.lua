@@ -101,6 +101,14 @@ for _, flavour in ipairs(FLAVOURS) do
 			loaded = loaded + 1
 		end
 		check(next(app.L) ~= nil, folder .. " has no strings")
+		-- The Commands page and the first use of a legacy macro share a
+		-- translated format. Both spellings must survive locale fallbacks.
+		local old, current = "/att mapID:337", "/att UiMapID:337"
+		local warning = app.L.COMMANDS_DEPRECATED:format(old, current)
+		check(warning:find(old, 1, true) and warning:find(current, 1, true),
+			folder .. " is missing the replacement command in " .. client)
+		check(app.L.CHAT_COMMANDS_TEXT:find("UiMapID:1234", 1, true),
+			folder .. " must use the current map command in " .. client)
 		if client ~= "enUS" then
 			-- Something was translated, unless the flavour's file for this language has no translations
 			local changed = false

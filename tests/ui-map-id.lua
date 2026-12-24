@@ -114,13 +114,24 @@ for _,kind in ipairs({"map", "mapID", "uimap", "UiMapID"}) do
 end
 assert(app.Modules.Search.GetKeyField("m") == "spellID", "the mount alias is independent of m() in the database")
 
--- Both spellings open the Mini List. Older macros can also use a negative remap key.
-local opened
+-- The deprecated command still opens the same view, but a macro should only
+-- print its replacement once per UI session. Search links never trigger it.
+local opened, messages = nil, {}
+app.L.COMMANDS_DEPRECATED = "%s is deprecated. Use %s instead."
+app.print = function(message) messages[#messages + 1] = message end
 app.ToggleMiniListForCurrentZone = function(id) opened = id end
+app.SearchForLink("mapID:337")
+env.SlashCmdList.ATTATT("mapID:")
+assert(#messages == 0, "links and missing IDs must not consume the first valid warning")
 env.SlashCmdList.ATTATT("UiMapID:429")
-assert(opened == 429)
+assert(opened == 429 and #messages == 0)
+env.SlashCmdList.ATTATT("mapID:337")
+assert(opened == 337 and #messages == 1)
+assert(messages[1] == "/att mapID:337 is deprecated. Use /att UiMapID:337 instead.")
 env.SlashCmdList.ATTATT("mapID:-2")
-assert(opened == -2)
+assert(opened == -2 and #messages == 1)
+env.SlashCmdList.ATTATT("UIMAPID:337")
+assert(opened == 337 and #messages == 1)
 
 -- The Local List can restore an older saved view before the first location update.
 -- After that, the live map takes precedence and the next save retires the old key.

@@ -65,6 +65,9 @@ y = y - settings.CreatePageSectionHeader(content, L.COMMANDS_HEADER_LABEL, y)
 AddText(L.COMMANDS_PART_1)
 -- The example was added during Warlords
 if app.GameBuildVersion >= 60000 then AddText(L.COMMANDS_PART_2) end
+-- Both commands open the Mini List for the same example view. The generic
+-- "map" search in the columns below still opens a search result.
+AddText(L.COMMANDS_DEPRECATED:format("/att mapID:337", "/att UiMapID:337"))
 local ROW_HEIGHT, COLUMN_WIDTH, COMMAND_X = 16, 312, 140
 local function AddColumn(commands, x)
 	local count = 0

@@ -433,8 +433,9 @@ do
 	end
 end
 
--- Allows a user to use /att [cmd]
--- This is the base Slash for all Commands!
+-- Keep macros using /att mapID working. Warn once per UI session so a
+-- frequently used macro doesn't repeat the deprecation message in chat.
+local warnedAboutMapID
 AddSlashCommands({"att","allthethings","attc"}, function(cmd)
 	-- app.PrintDebug("root command:",cmd)
 	if cmd == "" then
@@ -457,10 +458,17 @@ AddSlashCommands({"att","allthethings","attc"}, function(cmd)
 	elseif cmd == "help" then
 		return app.ChatCommands.PrintHelp(args[1])
 	elseif cmd then
-		-- The old mapID command and the explicit UiMapID command both open the Mini List.
-		local mapID = cmd:match("^uimapid:(.*)$") or cmd:match("^mapid:(.*)$")
-		if mapID then
-			app.ToggleMiniListForCurrentZone(tonumber(mapID))
+		-- Only the legacy slash command is deprecated. Search links have
+		-- their own aliases and must never print a warning when opened.
+		local legacyID = cmd:match("^mapid:(.*)$")
+		local view = legacyID or cmd:match("^uimapid:(.*)$")
+		if view then
+			local id = tonumber(view)
+			if legacyID and id and not warnedAboutMapID then
+				warnedAboutMapID = true
+				app.print(app.L.COMMANDS_DEPRECATED:format("/att mapID:" .. id, "/att UiMapID:" .. id))
+			end
+			app.ToggleMiniListForCurrentZone(id)
 			return true
 		end
 		-- Search for the Link in the database
