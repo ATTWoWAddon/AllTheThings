@@ -2052,7 +2052,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "발드라켄으로 통하는 차원문",
 			pt = "Portal para Valdrakken",
 			ru = "Портал в Вальдраккен",
-			cn = "通往瓦德拉肯的传送门",
+			-- TODO: cn = "",
 			tw = "沃卓肯傳送門",
 		},
 	},

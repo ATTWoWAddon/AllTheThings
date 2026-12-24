@@ -12,7 +12,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "비활성화된 신호 송신기",
 			pt = "Transmissor de Sinal Desativado",
 			ru = "Отключенный передатчик",
-			cn = "关闭的信号发射机",
+			-- TODO: cn = "",
 			-- TODO: tw = "",
 		},
 	},

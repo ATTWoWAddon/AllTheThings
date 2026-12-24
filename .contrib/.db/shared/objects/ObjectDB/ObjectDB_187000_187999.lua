@@ -1535,7 +1535,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			cn = "通缉：赫米特·奈辛瓦里，大自然的敌人",
+			-- TODO: cn = "",
 			-- TODO: tw = "",
 		},
 	},

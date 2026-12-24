@@ -12,7 +12,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "올빼미 조각상",
 			pt = "Estátua de Coruja",
 			ru = "Статуя совы",
-			cn = "猫头鹰雕像",
+			-- TODO: cn = "",
 			tw = "貓頭鷹雕像",
 		},
 	},

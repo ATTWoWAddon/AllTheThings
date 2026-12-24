@@ -2409,7 +2409,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			pt = "Crisol Etéreo Potencializado",
 			ru = "Заряженное горнило Пустоты",
-			cn = "强化虚空坩埚",
+			-- TODO: cn = "",
 			-- TODO: tw = "",
 		},
 	},

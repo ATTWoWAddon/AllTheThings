@@ -284,7 +284,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "달정령의 징표",
 			pt = "Marca do Espírito da Lua",
 			ru = "Метка Духа Луны",
-			cn = "月魂印记",
+			-- TODO: cn = "",
 			tw = "月梟之靈印記",
 		},
 	},
