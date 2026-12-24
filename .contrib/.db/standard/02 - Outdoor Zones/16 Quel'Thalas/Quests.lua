@@ -7,7 +7,7 @@ local BY_BLOOD_AND_HONOR_WE_SERVE = createHeader({
     icon = 7967298,
     questLineID = 6392,
 	lore = {
-		en = "Completion of this questline will unlock Paladins as a class for Night Elves for this account.",
+		en = "A story following the Night Elf paladins as they forge their own path.",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -16,7 +16,7 @@ local BY_BLOOD_AND_HONOR_WE_SERVE = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务线将为此账号解锁暗夜精灵的圣骑士职业。",
+		cn = "一段讲述暗夜精灵圣骑士开辟自身道路的故事。",
 		-- TODO: tw = "",
 	},
 });
@@ -25,7 +25,7 @@ local CALL_OF_LIGHT = createHeader({
     icon = 7845016,
     questLineID = 6286,
 	lore = {
-		en = "Completion of this questline will unlock Paladins as a class for Darkspear Trolls for this account.",
+		en = "A story following the Darkspear troll paladins as they find a new beginning.",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
@@ -34,7 +34,7 @@ local CALL_OF_LIGHT = createHeader({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务线将为此账号解锁暗矛巨魔的圣骑士职业。",
+		cn = "一段讲述暗矛巨魔圣骑士寻找全新起点的故事。",
 		-- TODO: tw = "",
 	},
 });

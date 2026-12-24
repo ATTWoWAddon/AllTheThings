@@ -7515,7 +7515,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			pt = "Tesouro Afundado",
 			ru = "Затонувшее сокровище",
-			cn = "沉没的宝箱",
+			cn = "水下宝藏",
 			-- TODO: tw = "",
 		},
 	},

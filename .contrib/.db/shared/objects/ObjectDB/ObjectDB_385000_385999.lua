@@ -17,9 +17,9 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		},
 	},
 [385002] = {
-		readable = "Eroded Fossil",
+		readable = "Rebel Writings",
 		text = {
-			en = "Eroded Fossil",
+			en = "Rebel Writings",
 			-- TODO: de = "",
 			-- TODO: es = "",
 			-- TODO: mx = "",
@@ -28,7 +28,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			cn = "被侵蚀的化石",
+			cn = "叛军文字",
 			-- TODO: tw = "",
 		},
 	},
