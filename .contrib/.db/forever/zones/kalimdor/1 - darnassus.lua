@@ -480,7 +480,7 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/10 Morrowgrain
-						provider = { "i", 11040 },	-- Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
 					}),
 					i(11887),	-- Cenarion Circle Cache
 				},

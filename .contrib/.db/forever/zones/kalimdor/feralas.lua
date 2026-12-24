@@ -1005,7 +1005,7 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/10 Morrowgrain
-						provider = { "i", 11040 },	-- Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
 					}),
 					i(11888),	-- Quintis' Research Gloves
 					i(11889),	-- Bark Iron Pauldrons
