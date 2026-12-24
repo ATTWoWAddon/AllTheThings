@@ -21,11 +21,7 @@ local OBSIDIAN_FRAGMENT_EXCHANGE_VENDOR = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "黑曜碎片",
-		-- #if MOP
-		tw = "龍眠協調者軍需官",
-		-- #else
 		tw = "黑曜石碎魂交易商",
-		-- #endif
 	},
 });
 local PROTOCOL_MAPS = {
