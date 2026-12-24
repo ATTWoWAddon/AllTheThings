@@ -1472,6 +1472,7 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 				coord = { 18.2, 60.0, MAP.ASHENVALE },
 				races = ALLIANCE_ONLY,
 				groups = {
+					-- TODO: confirm in game that Harlown still sells this (Wowhead Forever only lists it as a drop).
 					i(7361, {	-- Pattern: Herbalist's Gloves (RECIPE!)
 						isLimited = true,
 					}),
@@ -1597,6 +1598,9 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 					3834,	-- Crazed Ancient
 					3919,	-- Withered Ancient
 				},
+			}),
+			i(7361, {	-- Pattern: Herbalist's Gloves (RECIPE!)
+				cr = 3783,	-- Shadethicket Raincaller
 			}),
 			i(251455, {	-- Plans: Bronze Dory (RECIPE!)
 				cr = 3727,	-- Dark Strand Enforcer

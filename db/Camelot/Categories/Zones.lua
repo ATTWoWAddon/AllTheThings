@@ -991,6 +991,7 @@ s(156264,1351,{coords={14400758007360,14400774007540},cr=3808,description="This 
 r(1248459,{awp=16001,b=1,cr=3725,itemID=249475,learnedAt=90,requireSkill=333,skillID=2940}),
 r(7776,{awp=16001,cr=3715,itemID=6346,learnedAt=80,requireSkill=333,skillID=2940}),
 r(13617,{crs={3834,3919},itemID=11151,learnedAt=145,requireSkill=333,skillID=2940}),
+r(9146,{cr=3783,itemID=7361,learnedAt=110,requireSkill=165,skillID=2945}),
 r(1252352,{awp=16001,b=1,cr=3727,itemID=251455,learnedAt=95,requireSkill=164,skillID=2938}),
 r(1252353,{awp=16001,b=1,cr=3771,itemID=251456,learnedAt=130,requireSkill=164,skillID=2938}),
 r(1250151,{awp=16001,b=1,cr=3809,itemID=250182,learnedAt=175,requireSkill=185,skillID=2939}),
