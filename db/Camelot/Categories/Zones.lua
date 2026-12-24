@@ -972,8 +972,6 @@ r(13536,{isLimited=1,itemID=11101,learnedAt=140,requireSkill=333,skillID=2940}),
 r(13419,{b=1,isLimited=1,itemID=11039,learnedAt=110,requireSkill=333,skillID=2940})}}),
 n(3956,{coords=14400508006700,r=2,g={
 r(7256,{b=1,isLimited=1,itemID=6054,learnedAt=135,requireSkill=171,skillID=2937})}}),
-n(6731,{coords=14400182006000,r=2,g={
-r(9146,{isLimited=1,itemID=7361,learnedAt=110,requireSkill=165,skillID=2945})}}),
 n(3958,{coords=14400348004980,r=2,g={
 r(7149,{b=1,isLimited=1,itemID=5973,learnedAt=145,requireSkill=165,skillID=2945})}}),
 n(3955,{coords=14400495006710,r=2,g={

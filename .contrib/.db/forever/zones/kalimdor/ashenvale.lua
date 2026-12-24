@@ -1468,16 +1468,6 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 					}),
 				},
 			}),
-			n(6731, {	-- Harlown Darkweave <Leatherworking Supplies>
-				coord = { 18.2, 60.0, MAP.ASHENVALE },
-				races = ALLIANCE_ONLY,
-				groups = {
-					-- TODO: confirm in game that Harlown still sells this (Wowhead Forever only lists it as a drop).
-					i(7361, {	-- Pattern: Herbalist's Gloves (RECIPE!)
-						isLimited = true,
-					}),
-				},
-			}),
 			n(3958, {	-- Lardan <Leatherworking Supplies>
 				coord = { 34.8, 49.8, MAP.ASHENVALE },
 				races = ALLIANCE_ONLY,
