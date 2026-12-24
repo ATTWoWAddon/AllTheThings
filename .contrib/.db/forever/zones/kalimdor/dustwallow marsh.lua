@@ -1384,6 +1384,14 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					}),
 				},
 			}),
+			n(4889, {	-- Torq Ironblast <Gunsmith>
+				coord = { 67.4, 48.0, MAP.DUSTWALLOW_MARSH },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3024,	-- BKP 2700 "Enforcer"
+					3023,	-- Large Bore Blunderbuss
+				}},
+			}),
 			n(4899, {	-- Uma Bartulm <Herbalism & Alchemy Supplies>
 				coord = { 64.0, 47.6, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,

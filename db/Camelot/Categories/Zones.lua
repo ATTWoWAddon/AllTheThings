@@ -2625,6 +2625,7 @@ s(157934,4830,{f=5,isLimited=1,loc=46,lvl=23}),
 s(157935,4831,{f=5,isLimited=1,loc=46,lvl=21}),
 s(157937,4833,{f=6,isLimited=1,loc=41,lvl=23}),
 s(157938,4835,{f=6,isLimited=1,loc=41,lvl=25})}}),
+n(4889,{coords=14450674004800,r=2,sym={{"select","itemID",3024,3023}}}),
 n(4899,{coords=14450640004760,r=2,sym={{"select","itemID",22250}}}),
 n(9552,{coords=14450356003020,r=1,sym={{"select","itemID",3027,3026}},g={
 s(160247,11305,{f=32,isLimited=1,lvl=30})}}),
@@ -4545,6 +4546,7 @@ mnt(23248,{itemID=18795,lvl=60})}})),
 n(5940,{coords=14120476005500,r=1,g={
 r(7751,{itemID=6325,requireSkill=185,skillID=2939}),
 r(7753,{itemID=6328,learnedAt=50,requireSkill=185,skillID=2939})}}),
+n(3078,{coords=14120454005840,r=1,sym={{"select","itemID",2509,2510}}}),
 n(264078,{awp=16001,coords=14120346002280,r=1,g={
 r(1301528,{b=1,itemID=276978,learnedAt=175,minReputation={2787,3000},requireSkill=165,skillID=2945}),
 r(1301529,{b=1,itemID=276979,learnedAt=175,minReputation={2787,3000},requireSkill=165,skillID=2945}),
@@ -6961,7 +6963,7 @@ n(8307,{coords=14130550003200,r=1,sym={{"select","symselector",21},{"pop"},{"sel
 n(3482,{coords=14130516003000,r=1,g={
 r(6418,{itemID=5488,learnedAt=100,requireSkill=185,skillID=2939}),
 r(6416,{itemID=5486,learnedAt=50,requireSkill=185,skillID=2939})}}),
-n(3488,{coords=14130510002900,r=1,sym={{"select","itemID",2507,3026}},g={
+n(3488,{coords=14130510002900,r=1,sym={{"select","itemID",2511,2507,2509,3026}},g={
 s(160246,11304,{f=32,isLimited=1,lvl=14})}}),
 n(3492,{coords=14130622003840,sym={{"select","symselector",26,13},{"pop"}},g={
 s(157915,4795,{f=5,isLimited=1,loc=43,lvl=20}),
@@ -7216,7 +7218,7 @@ n(6548,{coords=14410783007570,g={
 p(52,{itemID=11023,npcID=7394,spellID=10685})}}),
 n(4878,{coords=14410452005060,g={
 r(3449,{b=1,itemID=6068,learnedAt=165,requireSkill=171,skillID=2937})}}),
-n(9551,{coords=14410450005060,r=1,sym={{"select","itemID",3027,3026}},g={
+n(9551,{coords=14410450005060,r=1,sym={{"select","itemID",3024,3027,2511,3023,2509,3026}},g={
 s(160247,11305,{f=32,isLimited=1,lvl=30}),
 s(160246,11304,{f=32,isLimited=1,lvl=14})}}),
 n(3053,{coords=14410804007690,sym={{"select","itemID",3024,3023}}})}),

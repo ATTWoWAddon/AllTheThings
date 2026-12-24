@@ -1138,7 +1138,11 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				coord = { 45.0, 50.6, MAP.THOUSAND_NEEDLES },
 				races = HORDE_ONLY,
 				sym = {{"select","itemID",
+					3024,	-- BKP 2700 "Enforcer"
 					3027,	-- Heavy Recurve Bow
+					2511,	-- Hunter's Boomstick
+					3023,	-- Large Bore Blunderbuss
+					2509,	-- Ornate Blunderbuss
 					3026,	-- Reinforced Bow
 				}},
 				groups = {

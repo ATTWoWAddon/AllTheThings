@@ -1868,6 +1868,14 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 					i(6328),	-- Recipe: Longjaw Mud Snapper (RECIPE!)
 				},
 			}),
+			n(3078, {	-- Kennah Hawkseye <Gunsmith>
+				coord = { 45.4, 58.4, MAP.MULGORE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2509,	-- Ornate Blunderbuss
+					2510,	-- Solid Blunderbuss
+				}},
+			}),
 			n(264078, {	-- Sutara Plainstalker <Quartermaster>
 				coord = { 34.6, 22.8, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
