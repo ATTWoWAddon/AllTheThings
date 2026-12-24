@@ -965,6 +965,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蛇之庫藏",
 		},
 	},
+[673725] = {
+		readable = "Dreambound Cache",
+		model = 219372,
+		text = {
+			en = "Dreambound Cache",
+		},
+	},
 [673863] = {
 		readable = "Ossified Relic",
 		model = 6153817,

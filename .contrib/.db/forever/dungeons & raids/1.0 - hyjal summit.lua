@@ -94,7 +94,9 @@ instanceroot(2981, {	-- Hyjal Summit
 				250081,	-- Vaelorian
 			},
 			groups = {
+				i(278498),	-- Astraea's Promise
 				i(278539),	-- Astral Veil
+				i(278269),	-- Basaltus' Seal
 				i(278256),	-- Belt of Endless Marches
 				i(278255),	-- Echoesworn Brigandine
 				i(278254),	-- Footwraps of the Fallen Watch
@@ -104,6 +106,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278266),	-- Legionstriders
 				i(278520),	-- Moonscribe Trousers
 				i(278526),	-- Pauldrons of Zin-Azshari
+				i(278259),	-- Phantom Commander Cloak
 				i(278218),	-- Rumination
 				i(278257),	-- Spiritbound Wristguards
 				i(278263),	-- Spritewing Mantle
@@ -124,6 +127,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278295),	-- Girdle of Soothing Winds
 				i(278537),	-- Great-Horn Gauntlets
 				i(278277),	-- Huntmaster's Gauntlets
+				i(278499),	-- Kindred Bands
 				i(278278),	-- Libram of the Wild Sky
 				i(278547),	-- Nighthunt Signet
 				i(278273),	-- Roostkeeper's Visage
@@ -154,6 +158,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278303),	-- Shattering Star Girdle
 				i(279487),	-- Shoulders of the First Priestess
 				i(278309),	-- Starfall Leggings
+				i(278540),	-- Starlight Throwing Knives
 				i(278307),	-- Starshaper Vestments
 				i(278305),	-- Wand of Pale Light
 			},
@@ -167,9 +172,11 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278314),	-- Chain of the Dark Elder
 				i(278313),	-- Cowl of Winter's Grace
 				i(278542),	-- Dreamsap Wristguards
+				i(278223),	-- Fang of the Forlorn
 				i(278480),	-- Foreststalker Treads
 				i(278316),	-- Froststride Sabatons
 				i(278312),	-- Frozen Shoulderpads
+				i(278323),	-- Great Bear's Mark
 				i(278318),	-- Headdress of Enduring Faith
 				i(278315),	-- Helm of the Unbreakable
 				i(278319),	-- Leggings of the White Summit
@@ -189,7 +196,9 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279040),	-- Corrupted Boots of the Warden
 				i(278451),	-- Crown of Vigilance
 				i(278390),	-- Godhunter Grips
+				i(278393),	-- Primeval Beast Girdle
 				i(278410),	-- Spaulders of the King's Hunt
+				i(278502),	-- Stillwind's Bindings
 				i(16665),	-- Tome of Tranquilizing Shot
 				i(278389),	-- Wildweave Pants
 				i(278224),	-- Yjn'raathma, Sword of the Still Wind
@@ -228,9 +237,6 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279492),	-- Boots of Gentle Rain
 				i(278428),	-- Cincture of Possession
 				i(278545),	-- Dawnbloom Bracers
-				i(278441, {	-- Dreamless Sky Epaulets
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
 				i(278504),	-- Gharalis' Nightmare
 				i(278228),	-- Halberd of Regret
 				i(278432),	-- Helm of the Empty Vessel
@@ -268,39 +274,51 @@ instanceroot(2981, {	-- Hyjal Summit
 				250082,	-- Elder Sendariel
 				250083,	-- Lady Starsong <Augur of Thorns>
 				250084,	-- Baelin Ashleaf
+				250085,	-- Mave Whisperwind <Priestess of Thorns>
 				263142,	-- Baelin Ashleaf
 				263143,	-- Baelin Ashleaf
 			},
 			groups = {
+				i(278409),	-- Ashleaf Treads
 				i(278454),	-- Astralthorn Dagger
-				i(278269),	-- Basaltus' Seal
+				i(278458),	-- Bracers of Natural Order
+				i(278446),	-- Cloak of the Verdant Conclave
+				i(278459),	-- Direclaw Greaves
 				i(278522),	-- Footpads of the Sisterhood
 				i(278455),	-- Footwraps of Serenity
+				i(278407),	-- Gloves of Flourishing Grace
+				i(278392),	-- Grovemender's Cinch
+				i(278460),	-- Idol of the Wild Court
 				i(278443),	-- Leggings of Ancient Council
+				i(278411),	-- Legplates of Predatory Instinct
 				i(279488),	-- Nightsaber Leggings
-				i(278259),	-- Phantom Commander Cloak
+				i(278506),	-- Ring of Root and Star
 				i(278456),	-- Rootbinder's Boots
 				i(278447),	-- Sacred Glade Talwar
 				i(278457),	-- Starsong Circlet
+				i(279490),	-- Vanguard Greathelm
 			},
 		}),
 		e(3348, {	-- Nythus the Dreambound
 			creatureID = 250078,
+			provider = { "o", 673725 },	-- Dreambound Cache
 			groups = {
-				i(278395, {	-- Band of the Bound Wyrm
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278395),	-- Band of the Bound Wyrm
 				i(278476),	-- Bark of the Scale
+				i(278444),	-- Boots of Emerald Lightning
 				i(278408),	-- Chaps of Faded Reverie
 				i(278405),	-- Despair's End
 				i(278394),	-- Drake Root Pauldrons
+				i(278507),	-- Dream Prison Shackles
 				i(278429),	-- Dreambound Husk
+				i(278441),	-- Dreamless Sky Epaulets
 				i(278464),	-- Gloves of Bitter Service
 				i(278475),	-- Gorget of Remorse
-				i(278461, {	-- Secare'alas, Edge of Shattering Skies
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278448),	-- Lucid Slumber Leggings
+				i(278461),	-- Secare'alas, Edge of Shattering Skies
 				i(278473),	-- Sky-Shorn Bracers
+				i(266151),	-- Twisted Bough of the World Tree
+				i(278452),	-- Warplate of Burden
 			},
 		}),
 		e(3349, {	-- The Wild King
@@ -308,18 +326,25 @@ instanceroot(2981, {	-- Hyjal Summit
 			groups = {
 				i(280207),	-- Amalgamation Splitter
 				i(280212),	-- Band of Fallen Ambition
+				i(280211),	-- Bracers of Borrowed Power
+				i(280208),	-- Bracers of the Unmade King
 				i(280205),	-- Cloak of Wild Majesty
 				i(279026),	-- Corrupted Chestguard of the Harbinger
 				i(279025),	-- Corrupted Chestguard of the Sentinel
 				i(279024),	-- Corrupted Chestguard of the Warden
 				i(280213),	-- Darkened Apotheosis Signet
 				i(278481),	-- Final Bloom Spaulders
+				i(280209),	-- Gloves of Stolen Divinity
 				i(278495),	-- King's Covenant
 				i(279482),	-- Mantle of Malignant Ascension
+				i(278486),	-- Mortal King Legguards
 				i(280603),	-- Mossmane Groverunner (MOUNT!)
 				i(280210),	-- Ritualforged Breastplate
 				i(278477),	-- Sorlandris, Branch of a Thousand Shapes
+				i(278478),	-- Temerabor, Greatsword of Reckoning
+				i(278488),	-- Thaloruun, Crown of the Wild King
 				i(291869),	-- Wild God's Blessing
+				i(278487),	-- Wild God's Favor
 				i(278427),	-- Worldspine Maul
 			},
 		}),
