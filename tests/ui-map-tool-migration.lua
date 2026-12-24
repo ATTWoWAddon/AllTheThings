@@ -12,6 +12,7 @@ local function login(account, saved, history, profiles)
 		AddEventHandler = function(name, callback) events[name] = callback end,
 	}
 	local env = setmetatable({
+		app = app, tinsert = table.insert,
 		AllTheThingsSavedVariables = saved, AllTheThingsDebugData = history, AllTheThingsProfiles = profiles,
 	}, { __index = _G })
 	setfenv(assert(loadfile(root .. "/lib/Refresh.lua")), env)("AllTheThings", app)
@@ -19,12 +20,14 @@ local function login(account, saved, history, profiles)
 	return env
 end
 
--- Capture the tool definitions without creating frames. The Debugger has
--- one root, so appending its clone stands in for merging into an empty list.
-local function restore(env)
+-- Capture the tools without creating frames. Each root in these fixtures is
+-- distinct, so appending its clone stands in for merging into the history.
+local function restore(env, rawText)
 	local function noop() end
 	local windows = {}
-	local app = {
+	local app = env.app
+	local services = {
+		L = { SESSION_HISTORY_IMPORT_RAW = "Import" }, asset = noop,
 		CallbackHandlers = {}, AddEventHandler = noop, RegisterDataStyleExporter = noop,
 		WOWAPI = {}, Modules = { Item = {}, RetrievingData = {} }, GetRelativeValue = noop,
 		LocalizeGlobal = function(name) return env[name] end,
@@ -35,6 +38,7 @@ local function restore(env)
 			return dst
 		end,
 	}
+	for name,service in pairs(services) do app[name] = service end
 	env.C_Map, env.C_QuestLog, env.C_TaxiMap = {}, {}, {}
 	setfenv(assert(loadfile(root .. "/src/Classes/base.lua")), env)("AllTheThings", app)
 	app.CreateClass("Map", "UiMapID", {})
@@ -50,9 +54,25 @@ local function restore(env)
 		windows[name]:OnSave(output[name])
 	end
 	local debugger = windows.Debugger
-	debugger.data, debugger.AssignChildren = { g = {}, options = {} }, noop
+	-- Drive the actual Raw Import option, including the paste callback. The
+	-- window places its actions before the restored groups in the live list.
+	-- Plain action labels avoid the frame renderer's text formatting.
+	app.CreateRawText = function(text, row) row.text = text return row end
+	debugger.AssignChildren, debugger.RegisterEvent, debugger.Update = noop, noop, noop
+	debugger.SetData = function(self, data) self.data = data end
+	debugger:OnInit({})
 	debugger:OnLoad({})
-	return debugger.data.g[1], output
+	local options = debugger.data.options
+	if rawText then
+		app.ShowPopupDialogWithMultiLineEditBox = function(_, _, paste) paste(rawText) end
+		for _,option in ipairs(options) do
+			if option.text == app.L.SESSION_HISTORY_IMPORT_RAW then
+				assert(option.OnClick())
+				break
+			end
+		end
+	end
+	return debugger.data.g[#options + 1], output
 end
 
 -- A single login upgrades the same saved map in a shortcut, a popout, the
@@ -146,4 +166,24 @@ login({}, nil, { unknown, internal, fractional })
 assert(unknown.UiMapID == 0 and unknown.mapID == nil)
 assert(internal.UiMapID == -2 and internal.mapID == nil)
 assert(fractional.UiMapID == nil and fractional.mapID == 1.5)
+
+-- Pastes arrive after the account fix. Upgrade both raw history and the live
+-- tree before class selection, leaving the metadata on a single root alone.
+local imported = {}
+local after = login(account, saved, imported)
+local direct = restore(after, "{mapID=429,g={{questID=72}},mapInfo={mapID=429}}")
+assert(direct and direct.__type == "Map" and direct.UiMapID == 429)
+assert(direct.g[1].__type == "Quest" and direct.g[1].parent == direct)
+assert(imported[1].mapID == nil and imported[1].UiMapID == 429 and imported[1].mapInfo.mapID == 429)
+
+-- An export can wrap several roots. Recurse through old nested maps and
+-- leave the adjacent current-format root usable on the next login.
+local wrapped = {}
+local group = restore(login(account, saved, wrapped),
+	'{g={{key="mapID",mapID=12,g={{mapID=429}}},{UiMapID=37}}}')
+assert(group.__type == "Map" and group.UiMapID == 12 and group.g[1].__type == "Map")
+assert(#wrapped == 2 and wrapped[1].key == "UiMapID" and wrapped[1].g[1].mapID == nil)
+assert(wrapped[1].g[1].UiMapID == 429 and wrapped[2].UiMapID == 37)
+local reloaded = restore(login(account, saved, wrapped))
+assert(reloaded.__type == "Map" and reloaded.g[1].UiMapID == 429)
 print("ui-map-tool-migration: passed")

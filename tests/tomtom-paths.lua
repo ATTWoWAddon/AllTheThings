@@ -98,10 +98,12 @@ assert(not events.OnThingCollected, "without TomTom there is no removal hook")
 -- reload would. Record the exact options and the groups supplied to TomTom.
 local pins, added, removed = {}, {}, {}
 local tom = { waypoints = { [429] = pins } }
-function tom:AddWaypoint(map, x, y, opts, groups, ...)
-	added[opts] = { groups = groups, extra = ... }
+function tom:AddWaypoint(map, x, y, opts, ...)
+	local groups, extra = ...
+	added[opts] = { map = map, x = x, y = y, groups = groups, extra = extra, count = select("#", ...), args = {...} }
 	pins[opts] = opts
-	return opts
+	-- Extra return values expose accidental truncation by the wrapper.
+	return opts, extra, select("#", ...)
 end
 function tom:ReloadWaypoints()
 	for _,pin in pairs(pins) do self:AddWaypoint(429, 0.1, 0.2, pin) end
@@ -141,6 +143,7 @@ app.AddTomTomWaypoint(ui)
 local plotted
 for opts in pairs(pins) do if opts.persistent then plotted = opts end end
 assert(plotted and plotted.from == "ATT")
+assert(added[plotted].count == 1 and #added[plotted].groups == 2)
 local first, second = "ROOT>UiMapID429>questID1", "ROOT>UiMapID429>questID2"
 for _,paths in ipairs({ plotted.sourcePath, plotted.thingPaths }) do
 	assert(paths == "ATTv2:" .. first .. ";" .. second or paths == "ATTv2:" .. second .. ";" .. first)
@@ -148,6 +151,9 @@ end
 tom:AddWaypoint(429, 0.1, 0.2, plotted)
 local groups = added[plotted].groups
 assert(#groups == 2 and groups[1].parent == ui and groups[2].parent == ui and conversions == 4)
+local marker = {}
+local uid, echoed, count = tom:AddWaypoint(429, 0.1, 0.2, plotted, groups, marker, nil)
+assert(uid == plotted and echoed == marker and count == 3 and added[plotted].groups == groups)
 
 -- Older maps can be standalone or detached. Unrecognized v2 classes cannot
 -- borrow a registered constructor even when the numeric ID is identical.
@@ -192,4 +198,78 @@ assert(removed[multi] and removed[plotted] and removed[current])
 assert(removed[pending] and pins[incomplete])
 assert(pins[noThings] and pins[unknownSource] and pins[unknownThings] and pins[unknownMinor])
 assert(conversions == 12 and multi.thingPaths == old .. ">questID1;" .. old .. ">questID2")
+
+-- An older plotter could omit the root of one path. A completed first quest
+-- cannot stand in for the second, even with another quest of that ID at root.
+local mixed = old .. ">questID1;mapID429>questID2"
+local mixedThings = pin(old, mixed)
+tom:AddWaypoint(429, 0, 0, mixedThings)
+assert(added[mixedThings].groups[1] == ui and mixedThings.title == ui.text)
+events.OnThingCollected()
+assert(pins[mixedThings], "keep a partially resolved legacy Thing list")
+database.g[4] = { hash = "questID2", trackable = true, saved = true }
+events.OnRefreshComplete()
+assert(pins[mixedThings], "do not discard a detached path's first segment")
+
+-- A missing or partially resolved source goes to TomTom unchanged, including
+-- third-party options, omitted arguments and nil slots in the argument list.
+local missingSource = pin(old .. ">questID404", old)
+assert(tom:AddWaypoint(429, 0.3, 0.4, missingSource) == missingSource, "forward a missing legacy source")
+assert(added[missingSource].count == 0 and missingSource.title == nil)
+local mixedSource = pin(mixed, old)
+local custom = {}
+mixedSource.callbacks = custom
+uid, echoed, count = tom:AddWaypoint(429, 0.3, 0.4, mixedSource, nil, custom, nil, "last")
+assert(uid == mixedSource and echoed == custom and count == 4)
+local forwarded = added[mixedSource]
+assert(forwarded.map == 429 and forwarded.x == 0.3 and forwarded.y == 0.4)
+assert(forwarded.count == 4 and forwarded.groups == nil and forwarded.extra == custom)
+assert(forwarded.args[3] == nil and forwarded.args[4] == "last")
+assert(not mixedSource.title and mixedSource.callbacks == custom and mixedSource.sourcePath == mixed)
+events.OnThingCollected()
+assert(pins[missingSource] and pins[mixedSource])
+
+-- Another addon's options and extra arguments are opaque to ATT.
+local external = { from = "Other", sourcePath = old, thingPaths = old, callbacks = custom }
+uid, echoed, count = tom:AddWaypoint(429, 0, 0, external, "opaque", custom)
+assert(uid == external and echoed == custom and count == 2 and added[external].groups == "opaque")
+assert(external.callbacks == custom and not external.title)
+events.OnThingCollected()
+assert(pins[external])
+
+-- Retry failed reads after data arrives. A source can become available
+-- without another AddWaypoint, and TomTom can re-add the same Thing paths.
+local lateSource = pin(available .. ">questID4", available)
+local lateThings = pin(available, available .. ";ROOT>UiMapID429>questID10")
+tom:AddWaypoint(429, 0, 0, lateSource)
+tom:AddWaypoint(429, 0, 0, lateThings)
+events.OnThingCollected()
+assert(pins[lateSource] and pins[lateThings])
+ui.g[3], ui.g[4] = quest(4), quest(10)
+tom:AddWaypoint(429, 0, 0, lateThings)
+events.OnRefreshComplete()
+assert(removed[lateSource], "retry the source on a later completion check")
+assert(pins[lateThings], "the newly resolved quest still needs visiting")
+ui.g[4].saved = true
+events.OnThingCollected()
+assert(removed[lateThings], "retry the same Thing paths instead of caching a miss")
+
+-- A miss on an unversioned list must be retried too, even when none of its
+-- paths resolved. Exercise both the root key and its generated class hash.
+database.key, database.hash = "ROOT", "ROOTNOKEY"
+local oldMissing = old .. ">questID5"
+local lateLegacy = pin(old, oldMissing)
+local partialLegacy = pin("ROOTNOKEY>mapID429", old .. ">questID1;" .. oldMissing)
+local legacySource = pin(oldMissing, old)
+for _,opts in ipairs({ lateLegacy, partialLegacy, legacySource }) do
+	assert(tom:AddWaypoint(429, 0, 0, opts) == opts)
+end
+events.OnRefreshComplete()
+assert(pins[lateLegacy] and pins[partialLegacy] and pins[legacySource])
+ui.g[5] = quest(5)
+events.OnRefreshComplete()
+assert(removed[legacySource] and pins[lateLegacy] and pins[partialLegacy])
+ui.g[5].saved = true
+events.OnThingCollected()
+assert(removed[lateLegacy] and removed[partialLegacy])
 print("tomtom-paths: passed")

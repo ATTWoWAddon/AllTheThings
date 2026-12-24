@@ -415,6 +415,8 @@ end
 local function ResolveSourcePaths(sourceString)
 	local current = sourceString:sub(1, #TomTomPathPrefix) == TomTomPathPrefix;
 	if current then sourceString = sourceString:sub(#TomTomPathPrefix + 1); end
+	local database = app:GetDatabaseRoot();
+	local rootHash = database.hash or database.name or database.text;
 	local groups = {};
 	---@diagnostic disable-next-line: undefined-field
 	local sourceStrings = { (";"):split(sourceString) };
@@ -422,14 +424,19 @@ local function ResolveSourcePaths(sourceString)
 		if not current then sourcePath = app.UpgradeUiMapSourcePath(sourcePath); end
 		---@diagnostic disable-next-line: undefined-field
 		local hashes = { (">"):split(sourcePath) };
-		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes);
-		if not ref then ref = RestoreDetachedGroup(hashes); end
-		-- A partial v2 list could make a pin look complete while a missing
-		-- Thing still needs visiting. Legacy lists keep their best-effort lookup.
-		if current and not ref then return nil; end
-		if ref then groups[#groups+1] = ref end
+		-- Searching from the second segment assumes the first is the root.
+		-- Skipping a detached parent could match an unrelated top-level Thing.
+		local ref;
+		if hashes[1] == rootHash or hashes[1] == database.key then
+			ref = app.SearchForSourcePath(database.g, hashes, 2, #hashes);
+		else
+			ref = RestoreDetachedGroup(hashes);
+		end
+		-- A partial list can look complete while a missing Thing still needs visiting.
+		if not ref then return nil; end
+		groups[#groups+1] = ref;
 	end
-	return groups;
+	if groups[1] then return groups; end
 end
 -- Whether a plotted Thing no longer needs visiting: collected, saved (completed), or all of its content done.
 -- Anything without progress to check (e.g. a vendor with nothing left listed) keeps its waypoint.
@@ -443,21 +450,28 @@ end
 app.AddEventHandler("OnReady", function()
 	local tomTom = TomTom;
 	if tomTom then
-		-- TomTom may copy the options. Remember unsupported sources by their
-		-- complete saved string, without changing any of its persistent fields.
-		local unresolvedSources = {};
+		-- TomTom can copy the options. Remember successful reads by saved path
+		-- and retry missing sources on later updates as the database fills in.
+		local resolvedSources = {};
+		local function HasResolvedSource(sourcePath)
+			if not sourcePath then return false; end
+			if resolvedSources[sourcePath] then return true; end
+			if not ResolveSourcePaths(sourcePath) then return false; end
+			resolvedSources[sourcePath] = true;
+			return true;
+		end
 		local oldAddWaypoint = tomTom.AddWaypoint;
-		tomTom.AddWaypoint = function(self, m, x, y, opts, root, ...)
-			if opts and (opts.from == "ATT" and opts.sourcePath) then
+		tomTom.AddWaypoint = function(self, m, x, y, opts, ...)
+			if type(opts) == "table" and opts.from == "ATT" and opts.sourcePath then
 				local sourceString = opts.sourcePath;
 				if CanReadWaypoint(opts) then
-					if not root then
+					-- Fresh ATT plots already supply the groups as the first extra argument.
+					local root = ...;
+					if root == nil then
 						root = ResolveSourcePaths(sourceString);
 					end
-					if not root then
-						unresolvedSources[sourceString] = true;
-					elseif #root > 0 then
-						unresolvedSources[sourceString] = nil;
+					if type(root) == "table" and type(root[1]) == "table" then
+						resolvedSources[sourceString] = true;
 						local first = root[1];
 						if IsRetrieving(opts.title) then
 							local text = first.text;
@@ -501,13 +515,14 @@ app.AddEventHandler("OnReady", function()
 							callbacks.world.tooltip_show = callbacks.minimap.tooltip_show;
 							opts.callbacks = callbacks;
 						end
-					else
-						--print("Failed to rebuild TomTom Waypoint");
-						return;
+						return oldAddWaypoint(self, m, x, y, opts, root, select(2, ...));
 					end
+					resolvedSources[sourceString] = nil;
 				end
 			end
-			return oldAddWaypoint(self, m, x, y, opts, root, ...);
+			-- Failed or unsupported restores still belong to TomTom. Preserve
+			-- the exact argument list, including omitted and nil arguments.
+			return oldAddWaypoint(self, m, x, y, opts, ...);
 		end
 
 		local function AreAnyATTWaypointsPersisted()
@@ -542,15 +557,15 @@ app.AddEventHandler("OnReady", function()
 					if type(waypointsByMap) == "table" then
 						for _,waypoint in pairs(waypointsByMap) do
 							local thingPaths = type(waypoint) == "table" and waypoint.from == "ATT" and waypoint.thingPaths;
-							if thingPaths and CanReadWaypoint(waypoint) and not unresolvedSources[waypoint.sourcePath] then
+							if thingPaths and CanReadWaypoint(waypoint) and HasResolvedSource(waypoint.sourcePath) then
 								-- The prefix is part of the cache key. Identical untagged and
 								-- v2 path text can refer to different groups.
 								local things = ThingsByPaths[thingPaths];
 								if not things then
-									things = ResolveSourcePaths(thingPaths) or app.EmptyTable;
-									ThingsByPaths[thingPaths] = things;
+									things = ResolveSourcePaths(thingPaths);
+									if things then ThingsByPaths[thingPaths] = things; end
 								end
-								if #things > 0 then
+								if things then
 									local complete = true;
 									for i=1,#things do
 										if not IsThingDone(things[i]) then complete = false; break; end

@@ -311,8 +311,31 @@ function app.UpgradeUiMapSourcePath(path)
 	return (path:gsub("[^>]+", UpgradeMapHash))
 end
 
--- Saved Debugger groups lose their runtime key when cleaned. Follow only the
--- history array and its child lists, leaving coordinates and metadata intact.
+-- Shortcuts can be restored separately from the account's one-time fixes.
+-- Only unversioned entries use mapID for UI maps. Version 2 stores literal
+-- hashes, and an unknown version must remain saved for a compatible reader.
+app.ShortcutPathVersion = 2
+function app.UpgradeUiMapShortcut(entry)
+	if type(entry) ~= "table" then return false end
+	if entry.pathVersion == nil then
+		if entry.key == "mapID" then entry.key = "UiMapID" end
+		entry.path = app.UpgradeUiMapSourcePath(entry.path)
+		-- Removed locations are keys in a set. Rebuild it separately so
+		-- converting one path cannot skip another during traversal.
+		if type(entry.removedPaths) == "table" then
+			local removed = {}
+			for path, value in pairs(entry.removedPaths) do
+				removed[app.UpgradeUiMapSourcePath(path)] = value
+			end
+			entry.removedPaths = removed
+		end
+		entry.pathVersion = app.ShortcutPathVersion
+	end
+	return entry.pathVersion == app.ShortcutPathVersion
+end
+
+-- Cleaned Debugger groups can lose their runtime key. Visit only history
+-- roots and their child lists, leaving coordinates and metadata intact.
 local function UpgradeDebugMapGroups(groups)
 	if type(groups) ~= "table" then return end
 	for _,group in ipairs(groups) do
@@ -331,6 +354,8 @@ local function UpgradeDebugMapGroups(groups)
 		end
 	end
 end
+-- Manual imports can bring back old exports after the account fix has run.
+app.UpgradeDebugMapGroups = UpgradeDebugMapGroups
 
 -- Upgrade ATT's saved map references before Prime and the tools read them.
 -- Keep the full path even for unavailable content. An ID alone can point
@@ -340,19 +365,7 @@ OneTimeFixFunctions.UpgradeUiMapData = function(_, accountWideData)
 	local shortcuts = accountWideData.Shortcuts
 	if type(shortcuts) == "table" then
 		for _,entry in ipairs(shortcuts) do
-			if type(entry) == "table" then
-				if entry.key == "mapID" then entry.key = "UiMapID" end
-				entry.path = upgrade(entry.path)
-				-- Removed locations are keys in a set. Rebuild it separately so
-				-- converting one path cannot skip another during traversal.
-				if type(entry.removedPaths) == "table" then
-					local removed = {}
-					for path, value in pairs(entry.removedPaths) do
-						removed[upgrade(path)] = value
-					end
-					entry.removedPaths = removed
-				end
-			end
+			app.UpgradeUiMapShortcut(entry)
 		end
 	end
 

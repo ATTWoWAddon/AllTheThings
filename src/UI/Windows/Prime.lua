@@ -84,52 +84,213 @@ local function IsRemovedPath(entry, source)
 		return entry.removedPaths[path], path
 	end
 end
--- Fresh clicks and shortcuts without removals still take the first Main
--- result, falling back to a hidden group only if no Main group exists.
-local function FindShortcutObject(key, id, entry)
-	local results = app.SearchForObject(key, id, "key", true)
-	if not entry or not entry.removedPaths then
-		for i=1,#results do
-			if app.IsInDatabase(results[i]) then return results[i] end
+-- Match candidates and repeated removals against the same saved history.
+-- A borrowed row cannot prove a root alias for the shortcut being removed.
+local function MatchesRemovalHistory(entry, source, savedPath)
+	local removed, target = IsRemovedPath(entry, source)
+	if not target then return end
+	if savedPath and savedPath ~= target then return entry.removedPaths[savedPath] end
+	if not removed and app.IsInDatabase(source) then
+		local root = app:GetDatabaseRoot()
+		local rootHash = app.GenerateSourceHash(root)
+		if root.key and root.key ~= rootHash then
+			removed = entry.removedPaths[root.key .. target:sub(#rootHash + 1)]
 		end
-		return results[1]
 	end
-	-- After a removal, prefer the exact saved occurrence even if it is
-	-- hidden and appears last. Otherwise require a unique remaining Main
-	-- location or, with none, a unique hidden substitute.
-	local best, bestPath, bestIsMain, ambiguous
+	return removed, target
+end
+-- Look up either a saved entry or a clicked row. Only a saved path claims
+-- possible Main destinations when checking for conflicts with other entries.
+local function FindShortcutObject(entry, clicked, claim)
+	local key, id
+	if entry then
+		key, id = entry.key, entry.id
+	else
+		key = clicked.key
+		id = key and clicked[key]
+	end
+	if not key or not id then return end
+	local path = entry and entry.path
+	local results = app.SearchForObject(key, id, "key", true)
+	if entry and entry.removedPaths then
+		-- Check the entire history before reserving any Main destinations.
+		-- An exact hidden source can come last, and separate results may
+		-- represent the same path. Never modify the shared search results.
+		local candidates, seen = {}, {}
+		for i=1,#results do
+			local ref = results[i]
+			local removed, target = MatchesRemovalHistory(entry, ref)
+			if not removed and not seen[target] then
+				if target == path and not app.IsInDatabase(ref) then return ref, ref end
+				seen[target] = true
+				candidates[#candidates + 1] = ref
+			end
+		end
+		results = candidates
+	end
+	local main, hidden, exact, multipleMain, multipleHidden
 	for i=1,#results do
 		local ref = results[i]
-		local removed, path = IsRemovedPath(entry, ref)
-		if not removed then
-			if path == entry.path then return ref end
-			local main = app.IsInDatabase(ref)
-			if not best or (main and not bestIsMain) then
-				best, bestPath, bestIsMain, ambiguous = ref, path, main, false
-			elseif main == bestIsMain and path ~= bestPath then
-				ambiguous = true
+		if entry and (entry.keepHiddenPath or entry.verifyHiddenPath) then
+			-- Check the full hidden path before a Main fallback can claim
+			-- the location the player just removed. A matching ID is not enough.
+			if not app.IsInDatabase(ref) and app.GenerateSourceHash(ref) == path then return ref, ref end
+		elseif app.IsInDatabase(ref) then
+			-- New popout clicks use the first Main result. A saved entry
+			-- needs a unique destination even when it has no path yet.
+			if clicked then return ref end
+			if path then claim(app.GenerateSourceHash(ref), path) end
+			if main and main ~= ref then multipleMain = true end
+			main = ref
+		else
+			-- A cached row identifies itself even among several hidden hits.
+			-- Finish the search so a Main result still wins for popouts.
+			if ref == clicked or (path and app.GenerateSourceHash(ref) == path) then exact = ref end
+			if hidden and hidden ~= ref then multipleHidden = true end
+			hidden = ref
+		end
+	end
+	if main and not multipleMain then return main, exact end
+	if exact then return exact, exact end
+	-- With no saved path, several hidden rows are indistinguishable by ID.
+	if not main and not multipleHidden then return hidden end
+end
+-- Older Main paths can start with the root key instead of its generated
+-- hash. Only canonicalize a path whose entire tail resolves in this tree.
+local function PrepareShortcut(entry)
+	if not app.UpgradeUiMapShortcut(entry) then return false end
+	local path = entry.path
+	if path then
+		if type(path) ~= "string" then return false end
+		local root = app:GetDatabaseRoot()
+		local key = root.key
+		if key and path:sub(1, #key + 1) == key .. ">" and key ~= app.GenerateSourceHash(root) then
+			local hashes = { (">"):split(path) }
+			local ref = app.SearchForSourcePath(root.g, hashes, 2, #hashes)
+			if ref then entry.path = app.GenerateSourceHash(ref) end
+		end
+	end
+	return true
+end
+-- Join fragments of the same original path before deciding whether it moved.
+-- Keep the first record and its settings, filling only compatible missing
+-- fields. The source may be unavailable until a later login.
+local function MergeShortcut(first, entry)
+	if (first.key == nil or entry.key == nil or first.key == entry.key)
+		and (first.id == nil or entry.id == nil or first.id == entry.id) then
+		if first.key == nil then first.key = entry.key end
+		if first.id == nil then first.id = entry.id end
+		-- Compatible fragments may remember different removals. Keep
+		-- their union on the first record without sharing another table.
+		if entry.removedPaths then
+			first.removedPaths = first.removedPaths or {}
+			for path, removed in pairs(entry.removedPaths) do
+				if removed then first.removedPaths[path] = true end
 			end
 		end
 	end
-	if not ambiguous then return best end
+	if entry.keepHiddenPath then first.keepHiddenPath = true end
+	if entry.verifyHiddenPath then first.verifyHiddenPath = true end
+	if entry.requireExactPath then first.requireExactPath = true end
 end
--- The group in the database which the saved shortcut is
-local function FindShortcutSource(entry)
+-- Build the ordered list for one rebuild. Entries without a known path
+-- stay separate so a later login can retry them without losing their order.
+local function PrepareShortcuts(removed)
+	local matches, byPath = {}, {}
+	for _,entry in ipairs(SavedShortcuts) do
+		local readable = PrepareShortcut(entry)
+		-- A key-only backup needs a real source before it can join a path.
+		if readable and not entry.path then
+			-- Exclude the removed occurrence before this lookup can turn
+			-- an ambiguous backup into a duplicate of the deleted shortcut.
+			if removed and entry.key == removed.key and entry.id == removed.id then
+				entry.excludedPaths = entry.excludedPaths or {}
+				entry.excludedPaths[removed.path] = true
+			end
+			local ref = FindShortcutObject(entry)
+			if ref then
+				local path = app.GenerateSourceHash(ref)
+				if not (entry.excludedPaths and entry.excludedPaths[path]) then
+					entry.path, entry.excludedPaths = path, nil
+				end
+			end
+		end
+		local path = readable and entry.path
+		local first = path and byPath[path]
+		if first then
+			MergeShortcut(first, entry)
+		else
+			if path then byPath[path] = entry end
+			matches[#matches + 1] = { entry = entry, path = path }
+		end
+	end
+	return matches
+end
+-- Main locations can start with the root key or its generated hash, even
+-- when the rest of the path cannot be resolved in this login.
+local function IsMainRoot(root, hash)
+	return hash == root.key or hash == app.GenerateSourceHash(root)
+end
+-- The shared reader starts at segment two. Verify the Main root first so a
+-- hidden path with an identical tail cannot match a different occurrence.
+local function FindShortcutSource(entry, claim)
 	local path = entry.path
-	if path then
+	if not entry.keepHiddenPath then
 		local hashes = { (">"):split(path) }
-		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes)
-		-- The shared lookup starts at segment two. After a removal a
-		-- matching tail under a different root cannot prove an exact hit.
-		if ref and (not entry.removedPaths or app.GenerateSourceHash(ref) == path) then return ref end
+		local root = app:GetDatabaseRoot()
+		if IsMainRoot(root, hashes[1]) then
+			local ref = app.SearchForSourcePath(root.g, hashes, 2, #hashes)
+			if ref then return ref, ref end
+		end
 	end
-	local key, id = entry.key, entry.id
-	if key and id then
-		local ref = FindShortcutObject(key, id, entry)
-		-- (it moved, or was saved as a group of a hidden list: save where it is now, so that a click on it finds it)
-		if ref and app.IsInDatabase(ref) then entry.path = app.GenerateSourceHash(ref) end
-		return ref
+	return FindShortcutObject(entry, nil, claim)
+end
+-- Reserve upgraded paths before applying any moves, including paths whose
+-- copies are already shown. Track conflicts by original path so a restored
+-- duplicate cannot bypass a previous conflict.
+local function ResolveShortcuts(old, removed)
+	local matches, owners, conflicts = PrepareShortcuts(removed), {}, {}
+	-- The displayed source can be borrowed. Its saved root tells us
+	-- whether the player removed a Main shortcut.
+	local root = removed and app:GetDatabaseRoot()
+	local removedMain = removed and IsMainRoot(root, removed.path:match("^[^>]+"))
+	local function Claim(target, path)
+		local owner = owners[target]
+		if owner and owner ~= path then
+			conflicts[owner], conflicts[path] = true, true
+		end
+		owners[target] = path
 	end
+	for _,match in ipairs(matches) do
+		local entry, path = match.entry, match.path
+		if path then
+			-- Check the merged backup before recording this removal. A row
+			-- already excluded as a fallback cannot create a new conflict
+			-- or pin a previously unmarked hidden shortcut.
+			if removedMain and entry.key == removed.key and entry.id == removed.id
+				and not MatchesRemovalHistory(entry, removed.source, removed.path) then
+				if IsMainRoot(root, path:match("^[^>]+")) then
+					entry.requireExactPath = true
+				elseif not entry.keepHiddenPath then
+					entry.verifyHiddenPath = true
+				end
+			end
+			if removed then RememberRemovedPath(entry, removed) end
+			-- A displayed copy may only be borrowing a hidden group. Recheck
+			-- its original path on every rebuild until that branch returns.
+			local previous = old[entry] and old[entry].__shortcutSource
+			if previous and app.GenerateSourceHash(previous) == path then
+				match.source, match.exact = previous, previous
+			else
+				match.source, match.exact = FindShortcutSource(entry, Claim)
+				if match.source then match.target = app.GenerateSourceHash(match.source) end
+			end
+			if entry.requireExactPath then conflicts[path] = true end
+			Claim(path, path)
+			if match.target then Claim(match.target, path) end
+		end
+	end
+	return matches, conflicts
 end
 -- Where the group is in the Main list, e.g. "Zones > Kalimdor > Winterspring"
 local function GetShortcutPathText(o)
@@ -182,7 +343,9 @@ local function CreateShortcut(source, entry)
 	end
 	return o
 end
-local function BuildShortcuts()
+-- Rebuild visible rows on login and after each toggle. Missing sources
+-- keep their saved positions until a later lookup finds them.
+local function BuildShortcuts(removed)
 	if not ShortcutsHeader then return end
 	-- (the ones which are already listed stay as they are, e.g. as expanded as they were)
 	local old = {}
@@ -192,16 +355,35 @@ local function BuildShortcuts()
 	end
 	g = {}
 	if SavedShortcuts then
-		local source
-		for _,entry in ipairs(SavedShortcuts) do
-			if old[entry] then
-				g[#g + 1] = old[entry]
-			else
-				-- (one which can't be found, e.g. content which isn't in this version of the game, is kept for when it is)
-				source = FindShortcutSource(entry)
-				if source then g[#g + 1] = CreateShortcut(source, entry) end
+		-- Apply only unopposed moves, preserving the original order and
+		-- retaining unreadable or temporarily unavailable records in place.
+		local matches, conflicts = ResolveShortcuts(old, removed)
+		for i,match in ipairs(matches) do
+			local entry = match.entry
+			SavedShortcuts[i] = entry
+			if conflicts[match.path] then
+				-- Only the exact owner may keep the row. Remember a missing
+				-- owner across logins until its own source is available again.
+				match.source = match.exact
+				entry.requireExactPath = not match.exact or nil
+			elseif match.source ~= match.exact and app.IsInDatabase(match.source) then
+				entry.path = match.target
+			end
+			if match.exact and entry.verifyHiddenPath then
+				-- A missing neighbour may only become identifiable on a later
+				-- login. Never promote a temporarily borrowed source.
+				if not app.IsInDatabase(match.exact) then entry.keepHiddenPath = true end
+				entry.verifyHiddenPath = nil
+			end
+			if match.source then
+				local copy = old[entry]
+				if not copy or copy.__shortcutSource ~= match.source then
+					copy = CreateShortcut(match.source, entry)
+				end
+				g[#g + 1] = copy
 			end
 		end
+		for i=#SavedShortcuts,#matches+1,-1 do SavedShortcuts[i] = nil end
 	end
 	ShortcutsHeader.g = g
 end
@@ -274,11 +456,7 @@ local function GetShortcutSource(o)
 		end
 		p = parent
 	end
-	local key = o.key
-	local id = key and o[key]
-	if id then
-		return FindShortcutObject(key, id)
-	end
+	return FindShortcutObject(nil, o)
 end
 local function RefreshShortcuts()
 	if not ShortcutsHeader then return end
@@ -286,41 +464,49 @@ local function RefreshShortcuts()
 	local window = app:GetWindow("Prime", true)
 	if window then app.CallbackHandlers.Callback(window.Update, window) end
 end
--- Both the original row and its shortcut copy remove the saved path.
--- A displayed copy can be borrowing a hidden group with a different path.
-local function RemoveShortcut(index, source)
-	local removed = tremove(SavedShortcuts, index)
-	for _,entry in ipairs(SavedShortcuts) do
-		RememberRemovedPath(entry, removed)
+-- A backup can add duplicates between rebuilds. Remove all readable copies
+-- of this path together and leave other occurrences and future formats alone.
+local function RemoveShortcut(source, path)
+	local removed
+	for i=#SavedShortcuts,1,-1 do
+		local saved = SavedShortcuts[i]
+		if PrepareShortcut(saved) and saved.path == path then
+			tremove(SavedShortcuts, i)
+			removed = true
+		end
 	end
-	BuildShortcuts()
-	RefreshShortcuts()
-	app.print(ShortcutText("SHORTCUT_REMOVED", "Removed %s from your Shortcuts."):format(source.text or "?"))
+	if not removed then return end
+	-- Only this rebuild needs the removed location, including for a
+	-- path-only record whose key and ID come from the displayed source.
+	local key = source.key
+	BuildShortcuts({ path = path, key = key, id = source[key], source = source })
 	return true
 end
 -- Ctrl + Right Click on a row (see the click handlers in Window Definitions)
 app.ToggleShortcut = function(o)
 	if not o or o == ShortcutsHeader or not SavedShortcuts then return end
-	-- On a shortcut: remove it
 	local entry = o.__shortcut
-	if entry then
-		for i=#SavedShortcuts,1,-1 do
-			if SavedShortcuts[i] == entry then return RemoveShortcut(i, o) end
-		end
-		return
-	end
-	local source = GetShortcutSource(o)
+	if entry and not PrepareShortcut(entry) then return end
+	local source = o.__shortcutSource or GetShortcutSource(o)
 	local key = source and source.key
 	if not key or source == app:GetDatabaseRoot() then
 		app.print(ShortcutText("SHORTCUT_NOT_FOUND", "This can't be added as a Shortcut."))
 		return true
 	end
-	local path = app.GenerateSourceHash(source)
-	-- On a group which is already a shortcut: remove it as well
-	for i=#SavedShortcuts,1,-1 do
-		if SavedShortcuts[i].path == path then return RemoveShortcut(i, source) end
+	-- A copy may be borrowing a hidden group. Remove its saved location.
+	local path = entry and entry.path or app.GenerateSourceHash(source)
+	if RemoveShortcut(source, path) then
+		RefreshShortcuts()
+		app.print(ShortcutText("SHORTCUT_REMOVED", "Removed %s from your Shortcuts."):format(source.text or "?"))
+		return true
 	end
-	SavedShortcuts[#SavedShortcuts + 1] = { path = path, key = key, id = source[key] }
+	if entry then return end
+	-- Keep a deliberately added hidden path independent of the Main row.
+	-- Unmarked legacy shortcuts can still follow a move into the Main list.
+	SavedShortcuts[#SavedShortcuts + 1] = {
+		path = path, pathVersion = app.ShortcutPathVersion, key = key, id = source[key],
+		keepHiddenPath = not app.IsInDatabase(source) or nil,
+	}
 	BuildShortcuts()
 	RefreshShortcuts()
 	app.print(ShortcutText("SHORTCUT_ADDED", "Added %s to your Shortcuts."):format(source.text or "?"))
@@ -333,7 +519,7 @@ end
 app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
 	if not accountWideData.Shortcuts then accountWideData.Shortcuts = {} end
 	SavedShortcuts = accountWideData.Shortcuts
-	-- Refresh migrates saved paths and fallback keys before the first rebuild.
+	-- BuildShortcuts also upgrades backups restored after the initial login.
 	LoadShortcutsExpanded()
 	BuildShortcuts()
 end)

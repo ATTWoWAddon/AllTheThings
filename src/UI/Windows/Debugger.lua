@@ -759,16 +759,15 @@ app:CreateWindow("Debugger", {
 										for key,_ in pairs(data) do
 											keyCount = keyCount + 1;
 										end
-										if keyCount == 1 and data.g then
-											for i,o in ipairs(data.g) do
-												ConvertCoordsForGroup(o);
-												MergeObject(self.data.g, CloneObject(o));
-												MergeObject(self.rawData, o);
-											end
-										else
-											ConvertCoordsForGroup(data);
-											MergeObject(self.data.g, CloneObject(data));
-											MergeObject(self.rawData, data);
+										-- A paste can contain one group or a wrapper around several.
+										-- Upgrade both forms before the live clones select their classes
+										-- and the original groups enter the saved history.
+										local groups = keyCount == 1 and data.g or { data };
+										app.UpgradeDebugMapGroups(groups);
+										for _,o in ipairs(groups) do
+											ConvertCoordsForGroup(o);
+											MergeObject(self.data.g, CloneObject(o));
+											MergeObject(self.rawData, o);
 										end
 										self:AssignChildren();
 										self:Update(true);
