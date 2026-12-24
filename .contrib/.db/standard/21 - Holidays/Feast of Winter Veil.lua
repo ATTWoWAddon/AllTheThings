@@ -117,7 +117,16 @@ local STOLEN_PRESENT_GROUPS = {
 	i(172219, { timeline = { ADDED_8_2_5 } }),	-- Wild Holly (TOY!)
 	i(45057),	-- Wind-Up Train Wrecker (TOY!)
 	i(188680, { timeline = { ADDED_9_1_5 } }),	-- Winter Veil Chorus Book (TOY!)
-	i(218308, { timeline = { ADDED_12_1_7 } }),	-- Winter Veil Cracker (TOY!)
+	i(218308, {	-- Winter Veil Cracker (TOY!)
+		timeline = { ADDED_12_1_7 },
+		groups = {
+			i(233013),	-- Coal Cookie
+			i(234126),	-- Icicle Cupcake
+			i(219286),	-- Puntable Globe Yeti (CI!)
+			i(234127),	-- Puntable Grumpling (CI!)
+			i(219289),	-- Puntable Tiny Snowman (CI!)
+		},
+	}),
 	i(210656, { timeline = { ADDED_11_0_7 } }),	-- Winter Veil Socks (TOY!)
 	i(178530, { timeline = { ADDED_9_1_5 } }),	-- Wreath-A-Rang (TOY!)
 	i(116691, { timeline = { ADDED_6_0_2 } }),	-- Zhevra Lounge Cushion (TOY!)

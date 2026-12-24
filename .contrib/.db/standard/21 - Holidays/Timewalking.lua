@@ -453,6 +453,24 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 						i(227717, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Sermons of the Naaru
 						i(227711, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Tusked Branch of War
 					})),
+					n(DECOR, {
+						i(287665, {	-- Scarlet Cathedral Altar (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287662, {	-- Scarlet Crusade Banner (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287649, {	-- Scarlet Crusade Cannon (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287652, {	-- Scarlet Crusader's Shield (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+					}),
 					filter(MISC, sharedData({
 						cost = { { "c", TIMEWARPED_BADGE, 50 } },
 						modID = 0,

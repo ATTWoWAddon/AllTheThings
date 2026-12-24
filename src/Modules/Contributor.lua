@@ -3485,6 +3485,7 @@ MobileDB.GameObject = {
 	[568428] = true,	-- Sky's Hope (q:91509)
 	[568477] = true,	-- Ghostland Pepper (q:91989)
 	[568528] = true,	-- Coldwind Lumber
+	[569209] = true,	-- Candy Cane Dispenser
 	[569408] = true,	-- Coldwind Lumber
 	[569722] = true,	-- Coldwind Lumber
 	[569785] = true,	-- Coldwind Lumber
