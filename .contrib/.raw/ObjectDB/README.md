@@ -2,33 +2,38 @@
 
 ## Source
 
-On December 2, 2026 (Taipei time), an LLM scanned Wowhead's public object
+On December 25, 2026 (Taipei time), an LLM scanned Wowhead's public object
 listings for IDs 1 through 8,999,999 in 11 locales across the seven editions
 linked below. Classic uses Wowhead's shared catalogue, which does not
 distinguish Classic Era from Season of Discovery for each object.
 The scan excluded PTR listings.
 
-Two object pages supplement the listings.
+Within each edition, all 11 locales returned the same set of IDs. Grouping
+the 585,695 listing entries by edition and object ID gives 53,245 rows.
+Two object pages explain exceptions to the usual export rules.
 
-- The English Retail listing omitted [Syndicate Documents (1740)](https://www.wowhead.com/object=1740/syndicate-documents).
-    Its object page supplies the English name.
+- [Syndicate Documents (1740)](https://www.wowhead.com/object=1740/syndicate-documents)
+    appears on its English Retail page but in none of the Retail listings.
+    The export includes this extra row with only the English name.
 - The [Wrath page for object 181011](https://www.wowhead.com/wotlk/it/object=181011/magister-duskwithers-journal)
     shows the English name. The Italian translation remains unconfirmed, so
     the `it` field is empty.
 
 ## Collection workflow
 
-The LLM used Safari to open the public object listings by locale and ID range.
-It kept batches below 1,000 results and saved each page as HTML using Safari's
-Page Source format.
+The LLM used the built-in browser in Codex to scan 799 batches, each covering
+one edition, locale and ID range with fewer than 1,000 results. It opened a
+fresh tab for each batch, followed the page controls and read the IDs and
+display names from the object links. It saved each batch as JSON with its
+source URL.
 
-A local Python script read the IDs and names from the object list's embedded
-JSON. It checked the locale and ID filters and matched the number of unique IDs
-against the result total shown in Safari. The audit kept the raw HTML, verified
-JSON, and a log of completed ranges.
+Local Python checks verified the edition, locale, ID filters and page ranges.
+The number of unique IDs had to match the total Wowhead displayed for each
+batch. Empty batches required an explicit zero-result message.
 
-Each export joins names by object ID within one edition. Missing translations
-stay empty even when another edition has a name for the same ID.
+For 46 names across six Retail objects, Wowhead displayed a quality icon in
+place of text. The exports retain the previous quality suffix where the name
+and tier matched the archived listing for the same object and locale.
 
 ## Formats and sizes
 
@@ -38,28 +43,33 @@ ID order. The byte counts link to the files.
 
 | Wowhead listing | IDs | TSV (bytes) | TSV (bits) | CSV (bytes) | CSV (bits) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Retail](https://www.wowhead.com/objects) | 29,662 | [6,527,998](Retail%20-%20ObjectDB.tsv) | 52,223,984 | [6,559,587](Retail%20-%20ObjectDB.csv) | 52,476,696 |
+| [Retail](https://www.wowhead.com/objects) | 29,738 | [6,547,819](Retail%20-%20ObjectDB.tsv) | 52,382,552 | [6,579,484](Retail%20-%20ObjectDB.csv) | 52,635,872 |
 | [Classic](https://www.wowhead.com/classic/objects) | 2,013 | [395,290](Classic%20-%20ObjectDB.tsv) | 3,162,320 | [397,598](Classic%20-%20ObjectDB.csv) | 3,180,784 |
 | [Burning Crusade](https://www.wowhead.com/tbc/objects) | 2,431 | [530,194](Burning%20Crusade%20-%20ObjectDB.tsv) | 4,241,552 | [532,974](Burning%20Crusade%20-%20ObjectDB.csv) | 4,263,792 |
 | [Wrath](https://www.wowhead.com/wotlk/objects) | 3,263 | [700,970](Wrath%20-%20ObjectDB.tsv) | 5,607,760 | [704,664](Wrath%20-%20ObjectDB.csv) | 5,637,312 |
 | [Cataclysm](https://www.wowhead.com/cata/objects) | 4,366 | [938,488](Cataclysm%20-%20ObjectDB.tsv) | 7,507,904 | [943,279](Cataclysm%20-%20ObjectDB.csv) | 7,546,232 |
 | [Mists](https://www.wowhead.com/mop-classic/objects) | 6,117 | [1,287,714](Mists%20-%20ObjectDB.tsv) | 10,301,712 | [1,294,318](Mists%20-%20ObjectDB.csv) | 10,354,544 |
-| [Forever](https://www.wowhead.com/forever/objects) | 5,309 | [942,551](Forever%20-%20ObjectDB.tsv) | 7,540,408 | [948,197](Forever%20-%20ObjectDB.csv) | 7,585,576 |
-| **Total** | **53,161** | **11,323,205** | **90,585,640** | **11,380,617** | **91,044,936** |
+| [Forever](https://www.wowhead.com/forever/objects) | 5,318 | [942,878](Forever%20-%20ObjectDB.tsv) | 7,543,024 | [948,533](Forever%20-%20ObjectDB.csv) | 7,588,264 |
+| **Total** | **53,246** | **11,343,353** | **90,746,824** | **11,400,850** | **91,206,800** |
 
-The 53,161 records cover 33,971 distinct IDs. An ID counts once per edition,
-regardless of file format. Across all seven editions, CSV uses 57,412 more
-bytes (459,296 bits) than TSV. CRLF accounts for 53,168 extra bytes,
+The 53,246 records cover 34,056 distinct IDs. An ID counts once per edition,
+regardless of file format. Across all seven editions, CSV uses 57,497 more
+bytes (459,976 bits) than TSV. CRLF accounts for 53,253 extra bytes,
 one per line including the headers. Quoting names that contain commas
-accounts for the rest.
+accounts for the remaining 4,244 bytes.
 
 All files share the following header.
 
 `id`, `en`, `de`, `es`, `mx`, `fr`, `it`, `ko`, `pt`, `ru`, `cn`, `tw`
 
-Empty language fields indicate unavailable or unconfirmed names, including
-Wowhead's bracketed English fallbacks. Keep all 12 fields on each row,
-including the separators for trailing empty fields.
+Empty fields indicate unavailable or unconfirmed names. In non-English
+columns, a name entirely enclosed in square brackets is treated as a
+fallback and left blank. A prefix such as `[PH]` alone does not trigger this
+rule. Except for the Wrath case above, the exports keep unbracketed names
+even when they match English. Names never come from another edition or
+locale.
+
+Keep all 12 fields on each row, including trailing empty fields.
 
 ## Escaping object names
 

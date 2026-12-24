@@ -4046,6 +4046,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 618822,Ancient Sword,Uraltes Schwert,Espada antigua,Espada antigua,Épée ancienne,,,Espada Antiga,Древний меч,,上古之劍
 618987,Stranglekelp,Würgetang,Alga estranguladora,Alga estranguladora,Étouffante,,갈래물풀,Estrangulalga,Удавник,,荊棘藻
 619030,Scorched Dwarf,Verbrannter Zwerg,Enano chamuscado,Enano agostado,Nain brûlé,,그을린 드워프,Anão Chamuscado,Опаленный дворф,烧焦的矮人,
+619105,Icecap,,,,,,,,,,
 619450,Lady's Tear Moss,Damentränenmoos,Musgo de lágrima de doncella,Moho de lágrima de dama,Mousse des larmes de la Dame,Lady's Tear Moss,여신의 눈물 이끼,Musgo Lágrima-de-dama,"Мох ""Девичьи слезы""",,女士之淚苔蘚
 619896,Forgotten Shrine,Vergessener Schrein,Santuario olvidado,Santuario olvidado,Sanctuaire oublié,Forgotten Shrine,잊힌 사당,Santuário Esquecido,Забытое святилище,被遗忘的神龛,遺忘的聖壇
 620422,Riverweed,Flusskraut,Alga de río,Hierba de río,Algue de rivière,Riverweed,강물풀,Erva-do-rio,Речные водоросли,河草,河草
@@ -4169,6 +4170,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 631333,Bonfire,Lagerfeuer,Fogata,,Feu de joie,Bonfire,화톳불,Fogueira,Большой костер,篝火,篝火
 631334,Bonfire,Lagerfeuer,Fogata,,Feu de joie,Bonfire,화톳불,Fogueira,Большой костер,篝火,篝火
 631335,Campfire,Lagerfeuer,Hoguera,,Feu de camp,Campfire,모닥불,Fogueira,Костер,营火,營火
+633661,Portal to the Dream,,,,,,,,,,
 637622,Crystallized Fel-Slime,Kristallisierter Teufelsschleim,,,Gelée gangrenée cristallisée,Crystalized Fel-Slime,결정화된 지옥수액,,Кристаллизованная слизь Скверны,邪能软泥结晶,
 638767,Rusting Metal Chunk,Rostender Metallbrocken,,,Morceau de métal rouillé,Rusting Metal Chunk,녹슨 금속 덩어리,,Ржавый кусок металла,生锈的金属块,
 638849,Cookpot,Kochtopf,Olla,Olla,Marmite,Cookpot,요리 단지,Panela,Котелок,烹锅,烹調鍋
@@ -4420,6 +4422,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 650902,Tarnished Highfeather Bangle,Angelaufener Hochfederarmreif,,,Bracelet hauteplume terni,Tarnished Highfeather Bangle,빛바랜 높은깃털 팔찌,,Потускневший браслет Высокопарящих,黯淡的高羽手镯,
 650928,Olvek's Chest,Olveks Truhe,Cofre de Olvek,Cofre de Olvek,Coffre d’Olvek,Olvek's Chest,올베크의 보관함,Baú de Olvek,Сундук Ольвека,奥尔韦克的箱子,歐維克的箱子
 650929,The Lost Magic of the Runemasters,Die verlorene Magie der Runenmeister,La magia perdida de los maestros de runas,La magia perdida de los maestros de runas,La magie perdue des maîtres des runes,The Lost Magic of the Runemasters,잃어버린 룬술사의 마법,A Magia Perdida dos Mestres de Runas,Утерянная магия мастеров рун,符文大师的失落魔法,符文大師的失傳魔法
+651023,Cache of the Warden,,,,,,,,,,
 651048,Prickly Pinecone,Stacheliger Kiefernzapfen,,,Pomme de pin piquante,Prickly Pinecone,까칠까칠한 솔방울,,Колючая шишка,刺手的松果,
 651262,Unmarked Grave,Nicht gekennzeichnetes Grab,,,Tombe sans nom,Unmarked Grave,이름 없는 무덤,,Могила без надписи,不起眼的墓穴,
 651409,Corrupted Growth,Verderbter Auswuchs,,,Excroissance corrompue,Corrupted Growth,,,Нарост порчи,腐化赘生物,
@@ -4460,6 +4463,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 654126,Weathered Anchor,Verwitterter Anker,Ancla desgastada,Ancla deteriorada,Ancre érodée,Weathered Anchor,마모된 닻,Âncora Desgastada,Потертый якорь,风化的锚,破舊的錨
 654150,Broken Fishing Basket,Kaputter Angelkorb,,,Nasse brisée,Broken Fishing Basket,망가진 낚시 바구니,,Разбитая корзина рыболова,破损的鱼篓,
 654168,Skyborne Portal to Dalaran,Portal der Himmelsgeborenen nach Dalaran,Portal de los cielonatos a Dalaran,Portal cielonato a Dalaran,Portail éolide vers Dalaran,Skyborne Portal to Dalaran,달라란으로 통하는 스카이본 차원문,Portal Celonato para Dalaran,Портал небеснорожденных в Даларан,通往达拉然的天裔传送门,天裔精靈達拉然傳送門
+654504,Wild Chicken Egg,,,,,,,,,,
 654507,Document Chest,Dokumententruhe,Cofre de documentos,Cofre de documentos,Coffre de documents,Document Chest,문서함,Baú de Documentos,Ящик с документами,文件箱,文件箱
 654508,Document Chest,Dokumententruhe,Cofre de documentos,Cofre de documentos,Coffre de documents,Document Chest,문서함,Baú de Documentos,Ящик с документами,文件箱,文件箱
 654509,Especially Delicious Berry Bush,Strauch mit besonders leckeren Beeren,,,Buisson à baies particulièrement goûteuses,Especially Delicious Berry Bush,무척이나 맛있는 열매 덤불,,Куст с особенно вкусными ягодами,特别美味的浆果丛,
@@ -4987,6 +4991,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 661518,Stolen Shipment,Gestohlene Lieferung,Envío robado,Envío robado,Cargaison volée,Stolen Shipment,도난당한 화물,Carregamento Roubado,Украденный груз,被盗的货物,遭竊的貨物
 661778,Statue of Malorne,Statue von Malorne,Estatua de Malorne,Estatua de Malorne,Statue de Malorne,Statue of Malorne,말로른 조각상,Estátua de Malorne,Статуя Малорна,玛洛恩雕像,瑪洛尼雕像
 664122,Gozwin's Mechanic's Log,Gozwins Mechanikerlogbuch,Registro de mecánico de Gozwin,Registro de mecánico de Gozwin,Journal de mécano de Gozwin,Gozwin's Mechanic's Log,고즈윈의 정비사 일지,Registro de Mecânico de Gozwin,Журнал механика Гозвина,,
+665113,Del'lynar's Effects,,,,,,,,,,
 665153,Drum of Crude Oil,Fass mit Rohöl,Bidón de petróleo,Tambor de petróleo crudo,Baril de pétrole brut,Drum of Crude Oil,석유 드럼통,Tambor de Petróleo Bruto,Бочка неочищенной нефти,原油桶,一桶原油
 665209,Summoning Circle,Beschwörungskreis,Círculo de Invocación,Círculo de Invocación,Cercle d’invocation,Summoning Circle,소환 마법진,Círculo de Evocação,Круг призыва,召唤法阵,召喚法陣
 665266,Mountaineer Ylva's Body,Gebirgsjägerin Ylvas Leiche,Cuerpo de la montaraz Ylva,Cuerpo de la montaraz Ylva,Cadavre de la montagnarde Ylva,Mountaineer Ylva's Body,산악경비대 일바의 시신,Corpo da Montanhista Ylva,Тело горного пехотинца Ильвы,巡山人伊尔瓦的遗体,巡山人葉法的屍體
@@ -5079,6 +5084,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 673497,"One ""Gerenzo"", of Stonetalon","Ein gewisser ""Gerenzo"" aus dem Steinkrallengebirge","Un tal ""Gerenzo"" de Sierra Espolón","Un ""Gerenzo"", de Espolón",Un certain « Gerenzo » des Serres-Rocheuses,"One ""Gerenzo"", of Stonetalon","일명 돌발톱의 ""게렌조""","Um Tal ""Gerenzo"", das Torres de Pedra","Некий ""Геренцо"" из Когтистых гор",,石爪山的「格雷蘇」
 673515,Memory of Valor,Erinnerung an die Valors,Recuerdo de valor,Memoria de los Valor,Souvenir des Valor,Memory of Valor,밸러 가문의 추억,Memória de Bravura,Воспоминание о доблести,瓦罗家忆旧,勇氣回憶
 673520,Archival Panel,Archivkonsole,,,Panneau d’archivage,,,,,,
+673725,Dreambound Cache,,,,,,,,,,
 673851,Titan Panel,Titanentafel,,,Panneau des Titans,,,,,,
 673928,Torn Page,Ausgerissene Seite,Página arrancada,,Page déchirée,,찢어진 책장,,Вырванная страница,,
 673933,Blisterweed,Blasenkraut,Hierba ampolla,Hierba ampolla,Cloquette,Blisterweed,물집풀,Pustulerva,Жгуч-трава,水疱草,灼蝕草
@@ -5093,6 +5099,9 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 676839,Star of Elune,,,,,,,,,,
 677339,Letter from Dragha,Brief von Dragha,Carta de Dragha,,Lettre de Dragha,Letter from Dragha,드라가의 편지,Carta de Drahga,Письмо от Драгха,,來自德拉卡的信
 677445,Shrine of Coalescence,Schrein der Vereinigung,,,Sanctuaire de la coalescence,,응결의 제단,,Святилище слияния,聚合神龛,
+677486,Wilting Dreamfoil,,,,,,,,,,
+677487,Wilting Mountain Silversage,,,,,,,,,,
+678004,Gem-Encrusted Thorium Vein,,,,,,,,,,
 678183,Spell Focus,Zauber-Fokus,Enfoque de hechizo,,Focalisation de sort,,,Concentração de Feitiço,Средоточие заклинаний,,法器
 678414,Torn Page,Ausgerissene Seite,Página arrancada,Página arrancada,Page déchirée,Torn Page,찢어진 책장,,Вырванная страница,撕下的书页,
 678585,Essene's Waterskin,Essenes Wasserschlauch,,,Outre d’Essène,Essene's Waterskin,에센의 물주머니,,Бурдюк Эссин,,

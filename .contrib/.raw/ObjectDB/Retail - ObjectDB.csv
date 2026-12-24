@@ -610,7 +610,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 131474,The Discs of Norgannon,Die Scheiben von Norgannon,Los Discos de Norgannon,Los Discos de Norgannon,Les disques de Norgannon,Dischi di Norgannon,노르간논의 원반,Os Discos de Norgannon,Диски Норганнона,诺甘农圆盘,諾甘農圓盤
 131978,Large Mithril Bound Chest,Große mithrilbeschlagene Truhe,Cofre reforzado con mitril grande,Cofre reforzado con mitril grande,Grand coffre cerclé de mithril,Grossa Cassa Rinforzata di Ferro,큰 미스릴 궤짝,Baú Grande Reforçado com Mithril,Окованный мифрилом большой сундук,大型秘银储物箱,大型秘銀箱子
 131979,Large Darkwood Chest,Große Dunkelholztruhe,Cofre grande de Leñoscuro,Cofre grande de Leñoscuro,Grand coffre de sombrebois,Grossa Cassa di Boscoscuro,큰 흑단 궤짝,Baú de Lenhanegra Grande,Большой сундук из темного дерева,大型黑木箱,大型暗木箱
-133234,Altar of Archaedas,,,,,,,,,,
+133234,Altar of Archaedas,Altar von Archaedas,Altar de Archaedas,Altar de Archaedas,Autel d'Archaedas,Altare di Archaedas,아카에다스의 제단,Altar de Arkhaedas,Алтарь Аркедаса,阿扎达斯祭坛,阿札達斯祭壇
 133737,Event's Portal,,,,,,,,,,
 138492,Shards of Myzrael,Splitter von Myzrael,Fragmentos de Myzrael,Fragmentos de Myzrael,Fragments de Myzrael,Frammento di Myzrael,미즈라엘의 결정,Estilhaços de Myzrael,Кристаллы Мизраэль,密斯莱尔水晶碎块,密斯賴爾水晶裂片
 138496,HornCover,Hornabdeckung,HornCover,HornCover,HornCover,HornCover,뿔피리,CapaTrompa,Чехол для рогов,HornCover,號角護套
@@ -4131,7 +4131,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 201989,Mailbox,Briefkasten,Buzón,Buzón,Boîte aux lettres,Cassetta della Posta,우체통,Caixa de Correio,Почтовый ящик,邮箱,郵箱
 201990,Mailbox,Briefkasten,Buzón,,Boîte aux lettres,,,,,,
 202003,Uther the Lightbringer,Uther der Lichtbringer,Uther el Iluminado,Uther el Iluminado,"Uther, le Porteur de Lumière",Uther l'Araldo della Luce,빛의 수호자 우서,"Uther, o Arauto da Luz",Утер Светоносный,光明使者乌瑟尔,『光明使者』烏瑟
-202065,Dweller's Crate,Schützlingskiste,Cajón del lugareño,,Caisse d’habitant,"""Borsellino"" della ""Damigella""",,Caixote do Cidadão,Коробка обитателя,住民的箱子,
+202065,Dweller's Crate,Schützlingskiste,Cajón del lugareño,Cajón del morador,Caisse d’habitant,"""Borsellino"" della ""Damigella""",,Caixote do Cidadão,Коробка обитателя,住民的箱子,
 202079,Portal to Dalaran,Portal nach Dalaran,Portal a Dalaran,Portal a Dalaran,Portail vers Dalaran,Portale per Dalaran,달라란으로 통하는 차원문,Portal para Dalaran,Портал в Даларан,到达拉然的传送门,達拉然傳送門
 202080,Dart's Nest,Pfeils Nest,Nido de Dardo,Nido de Dardo,Œuf de Flèche,Nido di Dart,바람뿔의 둥지,Ninho da Saltadora,Гнездо Дарта,达尔特的卵,達爾特的巢
 202081,Takk's Nest,Takks Nest,Nido de Takk,Nido de Takk,Œuf de Takk,Nido di Takk,타크의 둥지,Ninho de Takk,Гнездо Такка,塔克的卵,塔克的巢
@@ -4148,7 +4148,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 202158,Discarded Supplies,Weggeworfene Vorräte,Suministros desechados,Suministros desechados,Fournitures abandonnées,Rifornimenti Abbandonati,버려진 보급품,Suprimentos Descartados,Выброшенные припасы,被弃的补给品,被丟棄的補給品
 202159,Discarded Supplies,Weggeworfene Vorräte,Suministros desechados,Suministros desechados,Fournitures abandonnées,Rifornimenti Abbandonati,버려진 보급품,Suprimentos Descartados,Выброшенные припасы,被弃的补给品,被丟棄的補給品
 202160,Discarded Supplies,Weggeworfene Vorräte,Suministros desechados,Suministros desechados,Fournitures abandonnées,Rifornimenti Abbandonati,버려진 보급품,Suprimentos Descartados,Выброшенные припасы,被弃的补给品,被丟棄的補給品
-202165,Suspicious Mound of Dirt,Verdächtiger Erdhaufen,Túmulo de barro sospechoso,,Monticule de terre suspect,Mucchio di Terra Sospetto,,Monte de Terra Suspeito,Подозрительная куча грязи,一堆可疑的泥土,
+202165,Suspicious Mound of Dirt,Verdächtiger Erdhaufen,Túmulo de barro sospechoso,Túmulo de barro sospechoso,Monticule de terre suspect,Mucchio di Terra Sospetto,,Monte de Terra Suspeito,Подозрительная куча грязи,一堆可疑的泥土,
 202168,Ball and chain,Kugel und Kette,Bola y cadena,Bola y cadena,Boulets et chaînes,Palla con Catena,족쇄,Bola e Corrente,Ядро на цепи,链球,
 202176,Mailbox,Briefkasten,Buzón,Buzón,Boîte aux lettres,Cassetta della Posta,우체통,Caixa de Correio,Почтовый ящик,邮箱,郵箱
 202177,Gunship Armory,Truhe des Kanonenboots,Arsenal de la nave de guerra,Arsenal de la nave de guerra,Armurerie de la canonnière,Armeria della Cannoniera,,Arsenal da Belonave,Оружейная боевого корабля,炮舰军械库,砲艇軍械庫
@@ -7499,7 +7499,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 225568,Anvil,Amboss,Yunque,Yunque,Enclume,Incudine,모루,Bigorna,Наковальня,铁砧,鐵砧
 225577,Garrison Building Stable 1,Garrison Building Stable 1,Garrison Building Stable 1,Garrison Building Stable 1,Garrison Building Stable 1,Edificio Guarnigione - Scuderia 1,주둔지 건물 마구간 1,Guarnição Prédio Estábulo 1,Garrison Building Stable 1,Garrison Building Stable 1,Garrison Building Stable 1
 225578,Garrison Building Stable 2,Garrison Building Stable 2,Garrison Building Stable 2,Garrison Building Stable 2,Garrison Building Stable 2,Edificio Guarnigione - Scuderia 2,주둔지 건물 마구간 2,Guarnição Prédio Estábulo 2,Garrison Building Stable 2,Garrison Building Stable 2,
-225579,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3,Edificio Guarnigione - Scuderia 3,Garrison Building Stable 3,Guarnição Prédio Estábulo 3,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3
+225579,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3,Edificio Guarnigione - Scuderia 3,주둔지 건물 마구간 3,Guarnição Prédio Estábulo 3,Garrison Building Stable 3,Garrison Building Stable 3,Garrison Building Stable 3
 225596,Prickly Nopal,Stachlige Kaktusfeige,Nopalito espinoso,Nopal espinoso,Nopal épineux,Nopal Spinoso,가시투성이 통통선인장,Nopálea Espinhenta,Колючий нопаль,刺皮仙人掌,多刺仙人掌
 225623,Sacrificial Altar,Opferaltar,Altar de sacrificios,Altar de sacrificio,Autel sacrificiel,Altare Sacrificale,희생의 제단,Altar de Sacrifícios,Жертвенный алтарь,祭坛,獻祭壇
 225624,Murloc Slop Pile,Haufen von Murlocpampe,Montón de bazofia de múrloc,Montón de desechos de múrloc,Tas de pâté murloc,Spezzatino di Murloc,코르크론 물동이,Pilha de Meleca de Murloc,Мясо мурлока,鱼人水渍,
@@ -13751,7 +13751,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 281381,Jani's Stash,Janis Schatz,Alijo de Jani,Alijo de Jani,Planque de Jani,Scorte di Jani,,Tesouro do Jani,Сундук Джани,,
 281385,Mysterious Trashpile,Mysteriöser Müllhaufen,Montón de basura misteriosa,Pila de basura misteriosa,Tas de déchets mystérieux,Pila di Rifiuti Misteriosa,정체불명의 쓰레기 더미,Pilha de Lixo Misteriosa,Загадочная куча мусора,神秘垃圾堆,謎樣的垃圾堆
 281387,Blasting Powder,Sprengpulver,Pólvora,Pólvora explosiva,Poudre d’explosion,Polvere Esplosiva,화약,Pó Explosivo,Порох,火药,火藥粉
-281388,Jani's Stash,Janis Schatz,Alijo de Jani,,Planque de Jani,Scorte di Jani,자니의 보관함,Tesouro do Jani,Сундук Джани,加尼的储物箱,
+281388,Jani's Stash,Janis Schatz,Alijo de Jani,,Planque de Jani,Scorte di Jani,자니의 보관함,Tesouro do Jani,Сундук Джани,加尼的储物箱,迦尼的寶物
 281389,Mysterious Trashpile,Mysteriöser Müllhaufen,Montón de basura misteriosa,Pila de basura misteriosa,Tas de déchets mystérieux,Pila di Rifiuti Misteriosa,정체불명의 쓰레기 더미,Pilha de Lixo Misteriosa,Загадочная куча мусора,神秘垃圾堆,謎樣的垃圾堆
 281390,Jani's Stash,Janis Schatz,Alijo de Jani,Alijo de Jani,Planque de Jani,Scorte di Jani,자니의 보관함,Tesouro do Jani,Сундук Джани,加尼的储物箱,迦尼的寶物
 281397,Cutwater Treasure Chest,Schatztruhe der Schwertwasserkorsaren,Arqueta Aguacortada,Cofre del tesoro surcamar,Coffre au trésor des Éperonneurs,Cassa del Tesoro degli Sferzamaree,바다가름 보물 상자,Baú do Tesouro dos Corta-água,Сундук с сокровищами братства Волнорезов,破浪宝箱,分水寶箱
@@ -14236,7 +14236,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 288595,Warm Goat Milk,Warme Ziegenmilch,Leche de cabra tibia,,Lait de chèvre chaud,Latte di Capra Caldo,,Leite de Cabra Morno,Теплое козье молоко,温热羊奶,
 288596,Cache of Secrets,Truhe der Geheimnisse,Alijo de secretos,Alijo de secretos,Cache de secrets,Cassa di Segreti,비밀의 보관함,Baú de Segredos,Тайник с секретами,秘密宝箱,秘密寶箱
 288600,Kaja'mite Chunk,Kaja'mitbrocken,Trozo de kaja'mita,Trozo de kaja'mita,Morceau de kaja’mite,Frammento di Kaja'mite,카자마이트 덩어리,Pedaço de Jakamita,Кусок каджа'мита,一大块卡亚矿石,卡迦邁礦石塊
-288601,Inconspicuous Seaforium Bomb,Unauffällige Zephyriumbombe,Bomba de seforio inadvertida,,Bombe d’hydroglycérine discrète,Bomba di Nitronite Incospicua,눈에 띄지 않는 시포리움 폭탄,Bomba de Cequatrum Discreta,Неприметная сефориевая бомба,,
+288601,Inconspicuous Seaforium Bomb,Unauffällige Zephyriumbombe,Bomba de seforio inadvertida,,Bombe d’hydroglycérine discrète,Bomba di Nitronite Incospicua,눈에 띄지 않는 시포리움 폭탄,Bomba de Cequatrum Discreta,Неприметная сефориевая бомба,,不起眼的爆鹽炸藥
 288604,Treasure Chest,Schatztruhe,Arqueta,Cofre del tesoro,Coffre au trésor,Cassa del Tesoro,보물 상자,Baú do Tesouro,Сундук с сокровищами,宝箱,藏寶箱
 288609,Tortollan Chest,Tortollanertruhe,Cofre tortoliano,Cofre tortollano,Coffre tortollan,Cassa dei Tortolliani,,Baú Tortollano,Тортолланский сундук,始祖龟宝箱,托爾托寶箱
 288617,Scrap-O-Matic 1000,,,,,,,,,,
@@ -14891,7 +14891,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 293678,Abyssal Essence,Abgrundessenz,Esencia abisal,,Essence abyssale,,,Essência Abissal,Сущность Бездны,,深淵精華
 293681,Parasite Crate,Parasitkiste,Cajón parasitario,,Caisse parasite,Cassa Infestata,,Caixa de Parasitas,Ящик с паразитами,,寄生蟲木箱
 293682,Remote-Detonation Deathbomb,Ferngezündete Todesbombe,Bomba mortal de control remoto,Bomba mortal de detonación remota,Bombe létale à détonation télécommandée,Bomba Letale con Controllo a Distanza,,Bomba Mortal de Detonação Remota,Смертобомба с дистанционным взрывателем,,
-293683,Nightborne Trap,Falle der Nachtgeborenen,Trampa Nocheterna,,Piège sacrenuit,Trappola dei Nobili Oscuri,,Armadilha dos Filhos da Noite,Ловушка ночнорожденных,夜之子陷阱,
+293683,Nightborne Trap,Falle der Nachtgeborenen,Trampa Nocheterna,,Piège sacrenuit,Trappola dei Nobili Oscuri,,Armadilha dos Filhos da Noite,Ловушка ночнорожденных,夜之子陷阱,夜裔陷阱
 293684,Portal to Undercity,Portal nach Unterstadt,Portal a Entrañas,Portal a Entrañas,Portail vers Fossoyeuse,Portale per Sepulcra,언더시티로 통하는 차원문,Portal para Cidade Baixa,Портал в Подгород,通往幽暗城的传送门,幽暗城傳送門
 293687,Altar of Storms,Altar der Stürme,Altar de las tormentas,Altar de Tormentas,Autel des Tempêtes,Altare delle Tempeste,폭풍의 제단,Altar das Tempestades,Алтарь бури,风暴祭坛,風暴祭壇
 293688,Vigil Hill Documents,Dokumente der Wachkuppe,Documentos de Alto del Vigía,Documentos de Colina de la Vigilia,Documents de la colline de la Vigie,Documenti di Colle Vigile,경계의 언덕 서류,Documentos da Colina da Vigília,Документы Дозорного Холма,戒卫岭文件,守望山丘文件
@@ -15678,7 +15678,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 308100,Engine Gearing,Motorteile,Engranaje de motor,Equipamiento de motor,Rouages de moteur,Ingranaggio di Motore,엔진 장치,Peças de Motor,Шестеренки двигателя,引擎传动装置,引擎齒輪
 308102,Cannon Ammo,Kanonenmunition,Munición para cañón,,Munition de canon,Munizione per Cannone,대포 탄약,Munição de Canhão,Артиллерийские снаряды,火炮弹药,砲彈
 308103,Azerite Cannon Balls,Azeritkanonenkugeln,Balas de cañón de azerita,Balas de cañón de azerita,Boulets de canon en azérite,Palle di Cannone d'Azerite,아제라이트 포탄,Balas de Canhão de Azerita,Азеритовые пушечные ядра,艾泽里特炮弹,艾澤萊晶岩砲彈
-308105,Dark Iron Mole Machine,Maulwurfmaschine der Dunkeleisenzwerge,Máquina topo Hierro Negro,Máquina topo Hierro Negro,Taupe mécanique sombrefer,Trivella dei Ferroscuro,검은무쇠 굴착기,Máquina Toupeira dos Ferro Negro,Буровая установка клана Черного Железа,,
+308105,Dark Iron Mole Machine,Maulwurfmaschine der Dunkeleisenzwerge,Máquina topo Hierro Negro,Máquina topo Hierro Negro,Taupe mécanique sombrefer,Trivella dei Ferroscuro,검은무쇠 굴착기,Máquina Toupeira dos Ferro Negro,Буровая установка клана Черного Железа,,黑鐵鑽地機
 308114,Door to Old Ironforge,Tür zur Altstadt von Eisenschmiede,Puerta a Antigua Forjaz,Puerta a la Antigua Forjaz,Porte du Vieux Forgefer,Porta della Vecchia Forgiardente,구 아이언포지로 통하는 문,Porta da Antiga Altaforja,"Дверь в ""Старый Стальгорн""",旧铁炉堡的门,通往舊鐵爐堡的門
 308381,Alliance Cage,Allianzkäfig,Jaula de la Alianza,Jaula de la Alianza,Cage de l’Alliance,Gabbia dell'Alleanza,얼라이언스 철창,Jaula da Aliança,Клетка Альянса,联盟笼子,聯盟牢籠
 309488,The Bloodied Glaive of Vol'jin,Vol'jins blutige Gleve,Guja ensangrentada de Vol'jin,,Glaive de Vol’jin ensanglanté,,,A Glaive Ensanguentada de Vol'jin,Окровавленный боевой клинок Вол'джина,,
@@ -15783,13 +15783,13 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 311168,Control Switch,Kontrollschalter,Interruptor de control,Interruptor de control,Interrupteur,Pulsante di Controllo,제어 스위치,Interruptor de Controle,Переключатель управления,,控制開關
 311169,Alliance Supplies,Allianzvorräte,Suministros de la Alianza,Suministros de la Alianza,Fournitures de l’Alliance,Rifornimenti dell'Alleanza,얼라이언스 보급품,Suprimentos da Aliança,Припасы Альянса,联盟补给商,聯盟補給品
 311173,Control Switch,Kontrollschalter,Interruptor de control,Interruptor de control,Interrupteur,Pulsante di Controllo,제어 스위치,Interruptor de Controle,Переключатель управления,,控制開關
-311174,Volatile Azerite Weapons,Instabile Azeritwaffen,Armas de azerita volátil,Armas de azerita volátil,Armes à azérite volatile,Armi d'Azerite Instabili,불안정한 아제라이트 무기,Armas de Azerita Voláteis,Нестабильная азеритовая взрывчатка,,
+311174,Volatile Azerite Weapons,Instabile Azeritwaffen,Armas de azerita volátil,Armas de azerita volátil,Armes à azérite volatile,Armi d'Azerite Instabili,불안정한 아제라이트 무기,Armas de Azerita Voláteis,Нестабильная азеритовая взрывчатка,,不穩定的艾澤萊武器
 311182,Crawler Mine Parts,Kriecherminenteile,Piezas de mina reptadora,,Pièces de mine rampante,Parti di Mina Strisciante,거미 지뢰 부품,Peças da Mina Rastejante,Детали ползучей мины,蛛形地雷零件,爬行者地雷零件
 311183,Remote Mine Controls,Minenfernsteuerung,Control remoto para minas,,Télécommande de mine,Controlli a Distanza delle Mine,지뢰 원격 조종기,Controle Remoto de Mina,Пульт управления минами,远程地雷控制器,遙控地雷控制器
 311194,Power Control,Energiezufuhrsteuerung,Control de energía,,Contrôle de l’alimentation,Controllo Energetico,동력 조종기,Controle de Força,Пульт управления,电源控制器,能量控制
 311202,Bulwark of the Mountain King,Bollwerk des Bergkönigs,Baluarte del Rey de la Montaña,,Rempart du roi de la montagne,Baluardo dei Re della Montagna,,Baluarte dos Reis da Montanha,Доспехи горного короля,,
 311206,Spider Ichor,Spinnensekret,Icor de araña,Icor de araña,Ichor d’araignée,Icore di Ragno,거미 체액,Linfa de Aranha,Паучья лимфа,蜘蛛的毒液,蜘蛛的毒液
-311211,Master Key,Generalschlüssel,Llave maestra,Llave maestra,Passe-partout,Chiave Universale,만능 열쇠,Chave-mestra,Мастер-ключ,,
+311211,Master Key,Generalschlüssel,Llave maestra,Llave maestra,Passe-partout,Chiave Universale,만능 열쇠,Chave-mestra,Мастер-ключ,,萬用鑰匙
 311214,Exit Portal,Ausgangsportal,Salir del portal,Portal de salida,Portail de sortie,Portale di Uscita,차원문 출구,Portal de Saída,Портал выхода,,出口傳送門
 311215,Ominous Whispering Dagger,Ominöser flüsternder Dolch,Daga de susurros ominosos,,Dague aux murmures inquiétants,Pugnale Sussurrante Inquietante,불길한 속삭임의 단검,Adaga Sussurrante Agourenta,Зловещий шепчущий кинжал,不祥的低语之匕,
 311217,Wooden Cage,Hölzerner Käfig,Jaula de madera,Jaula de madera,Cage en bois,Gabbia di Legno,나무 우리,Jaula de Madeira,Деревянная клетка,,木籠
@@ -15919,7 +15919,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 316423,Sack of Dried Star Moss,Sack mit getrocknetem Sternmoos,Saco de musgo estelar seco,Fardo de musgo estelar desecado,Sac de mousse étoilée séchée,Sacca di Muschio Stellare Secco,말린 별이끼 자루,Saco de Musgo-estrela Seco,Мешочек сушеного звездного мха,一袋风干的星光苔,一袋乾燥星苔
 316424,Sand Shifter Scales,Sandschleicherschuppen,Escamas de recorrearena,Escamas de cambiarenas,Écailles de trouble-sable,Scaglie di Sfidasabbia,모래 꼬물치 비늘,Escamas de Transpositor de Areia,Чешуя песочного плутишки,海砂变色鱼鳞,變幻沙礫魚鱗片
 316430,Storm Silver Shards,Sturmsilbersplitter,Fragmentos de plata de tormenta,Esquirlas de plata de tormenta,Éclats de foudrargent,Schegge di Argento della Tempesta,폭풍 은 조각,Estilhaços de Prata Procelosa,Осколки штормового серебра,雷银碎片,風暴白銀破片
-316432,Master Key,Generalschlüssel,Llave maestra,Llave maestra,Passe-partout,Chiave Universale,만능 열쇠,Chave-mestra,Мастер-ключ,,
+316432,Master Key,Generalschlüssel,Llave maestra,Llave maestra,Passe-partout,Chiave Universale,만능 열쇠,Chave-mestra,Мастер-ключ,,萬用鑰匙
 316433,Alliance Banner,Allianzbanner,Estandarte de la Alianza,,Bannière de l’Alliance,Stendardo dell'Alleanza,,Estandarte da Aliança,Знамя Альянса,联盟旗帜,聯盟旌旗
 316434,Azerite Chest,Azerittruhe,Cofre de azerita,,Coffre d’azérite,,아제라이트 상자,Baú de Azerita,Сундук с азеритом,,艾澤萊晶岩箱
 316440,Azerite Chest,Azerittruhe,Cofre de azerita,Cofre de azerita,Coffre d’azérite,Cassa d'Azerite,아제라이트 상자,Baú de Azerita,Сундук с азеритом,,艾澤萊晶岩箱
@@ -16320,7 +16320,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 325884,Angel Scale Starfish,Engelsschuppenseestern,Estrella marina de escamas angelicales,Estrella de mar angelical,Étoile de mer à écailles d’ange,Stella Marina con Scaglie d'Angelo,천사비늘 불가사리,Estrela-do-mar Escamosa Angelical,Ангельская чешуйчатая морская звезда,天使鳞片海星,天使鱗海星
 325888,Dream Rift,Traumriss,Falla del Sueño,,Faille du Rêve,Fenditura del Sogno,꿈의 균열,Fenda do Sonho,Портал Сна,,
 325890,Hyper-Compressed Ocean,Hyperkomprimierter Ozean,Océano hipercomprimido,Océano hipercomprimido,Océan hyper-comprimé,Oceano Ultra Compresso,초압축 바다,Oceano Hipercomprimido,Гиперсжатый океан,压缩海洋,超壓縮海洋
-325891,Inhibitor Crystal,Unterdrückungskristall,Cristal inhibidor,,Cristal inhibiteur,Cristallo Inibitore,억제 수정,Cristal Inibidor,Кристалл-подавитель,,
+325891,Inhibitor Crystal,Unterdrückungskristall,Cristal inhibidor,,Cristal inhibiteur,Cristallo Inibitore,억제 수정,Cristal Inibidor,Кристалл-подавитель,抑制水晶,
 325892,Deeplight Torch,Tiefenlichtfackel,Antorcha de luz profunda,Antorcha de luz profunda,Torche des profondeurs,Torcia della Luce Profonda,깊은빛 횃불,Tocha Rutilume,Факел глубинного света,深渊之光火把,深光火炬
 325894,Arcane Cache,Arkane Truhe,Alijo Arcano,Alijo arcano,Cache des Arcanes,Cassa Arcana,비전 보관함,Baú Arcano,Чародейский тайник,奥术宝箱,秘法貯藏箱
 325895,PRESS IN CASE OF TELEMANTIC EMERGENCY - O.,IM TELEMANTISCHEN NOTFALL SCHALTER DRÜCKEN - O.,PULSAR EN CASO DE EMERGENCIA TELEMÁNTICA - O.,PULSAR EN CASO DE EMERGENCIA TELEMÁNTICA - O.,APPUYER EN CAS D’URGENCE TÉLÉMANTIQUE - O.,PREMERE IN CASO DI EMERGENZA TELEMANTICA - O.,이동술 중 비상 상태 발생 시 누르시오. - 오큘레스,APERTE EM CASO DE EMERGÊNCIA TELEMÂNTICA – O.,НАЖАТЬ В СЛУЧАЕ ТЕЛЕМАНТИЧЕСКОЙ КАТАСТРОФЫ - О.,出现紧急传送事件时按下——老欧,發生傳送意外狀況時請按這裡 - 歐庫雷斯。
@@ -18865,7 +18865,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 358327,Patience Focus,Fokus der Geduld,Enfoque de paciencia,Enfoque de paciencia,Focalisateur de patience,Focus della Pazienza,인내의 집중 장치,Foco da Paciência,Средоточие терпения,,耐性核心
 358329,Patience Focus,Fokus der Geduld,Enfoque de paciencia,Enfoque de paciencia,Focalisateur de patience,Focus della Pazienza,인내의 집중 장치,Foco da Paciência,Средоточие терпения,,耐性核心
 358335,Grimoire of Ancient Summoning,Zauberfoliant der uralten Beschwörungen,Grimorio de invocación antigua,Grimorio de invocaciones ancestrales,Grimoire d’invocation ancestrale,Grimorio dell'Evocazione Antica,고대 소환의 고서,Grimório de Evocação Ancestral,Гримуар древнего ритуала призыва,远古召唤魔典,遠古召喚魔典
-358339,Pile of Debris,Trümmerhaufen,Montón de escombros,Pila de escombros,Tas de débris,Mucchio di Macerie,잔해 무더기,Pilha de Destroços,Куча обломков,,
+358339,Pile of Debris,Trümmerhaufen,Montón de escombros,Pila de escombros,Tas de débris,Mucchio di Macerie,잔해 무더기,Pilha de Destroços,Куча обломков,,一堆雜物
 358341,Barrel of Parts,Fass voller Teile,Barrica de piezas,Barril de partes,Tonneau de membres,Barile di Pezzi,,Barril de Peças,Бочка с частями,,
 358342,Spare Part,Ersatzteil,Pieza de repuesto,Pieza de repuesto,Membre de rechange,Pezzo di Ricambio,,Peça Sobressalente,Запчасть,,
 358343,Spare Part,Ersatzteil,Pieza de repuesto,Pieza de repuesto,Membre de rechange,Pezzo di Ricambio,,Peça Sobressalente,Запчасть,,
@@ -19357,7 +19357,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 368939,Signature Authorization Device and Transport Facility,Signaturautorisierungsgerät und Transporteinrichtung,Dispositivo distintivo de autorización e instalaciones de transporte,Dispositivo para autorización de firma y servicio de transporte,Dispositifs d’authentification des signatures et de transport,Dispositivo di Autorizzazione e Struttura di Trasporto,서명 인증 장치 및 이동 시설,Instalação de Transporte e Dispositivo de Autorização de Assinatura,Валидация подписей и транспорт,签名授权装置和运输设施,簽名授權裝置和交通設施
 368944,Death Gate to Korthia,Schwarzes Tor nach Korthia,Portón de la muerte a Korthia,Puerta de la muerte a Korthia,Porte de la mort vers Korthia,Portale della Morte per Korthia,코르시아로 통하는 죽음의 관문,Portão da Morte para Korthia,Врата смерти в Кортию,通向刻希亚的死亡之门,
 368945,Curator's Addendum,Addendum der Kuratorin,Apéndice de la conservadora,Anexo de la Curadora,Annexe de la Conservatrice,Aggiunta del Curatore,영지 관리인의 부록,Adendo da Curadora,Приложение Куратора,照管者的附录,監管者的附錄
-368946,Stolen Anima Vessel,Gestohlenes Animagefäß,Receptáculo de ánima robado,,Réceptacle d’anima volé,Ricettacolo d'Animum Rubato,도둑맞은 령 용기,Recipiente de Ânima Roubada,Сосуд с украденной анимой,失窃的心能容器,遭竊的靈魄容器
+368946,Stolen Anima Vessel,Gestohlenes Animagefäß,Receptáculo de ánima robado,Vasija de ánima robada,Réceptacle d’anima volé,Ricettacolo d'Animum Rubato,도둑맞은 령 용기,Recipiente de Ânima Roubada,Сосуд с украденной анимой,失窃的心能容器,遭竊的靈魄容器
 368947,Stolen Anima Vessel,Gestohlenes Animagefäß,Receptáculo de ánima robado,,Réceptacle d’anima volé,Ricettacolo d'Animum Rubato,도둑맞은 령 용기,Recipiente de Ânima Roubada,Сосуд с украденной анимой,失窃的心能容器,遭竊的靈魄容器
 368948,Stolen Anima Vessel,Gestohlenes Animagefäß,Receptáculo de ánima robado,Vasija de ánima robada,Réceptacle d’anima volé,Ricettacolo d'Animum Rubato,도둑맞은 령 용기,Recipiente de Ânima Roubada,Сосуд с украденной анимой,失窃的心能容器,遭竊的靈魄容器
 368949,Stolen Anima Vessel,Gestohlenes Animagefäß,Receptáculo de ánima robado,Vasija de ánima robada,Réceptacle d’anima volé,Ricettacolo d'Animum Rubato,도둑맞은 령 용기,Recipiente de Ânima Roubada,Сосуд с украденной анимой,失窃的心能容器,遭竊的靈魄容器
@@ -20381,7 +20381,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 378269,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice,,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice,10PM_Primalist_Shrine01_Ice
 378271,Rimefin Tuna Pool,Raureifflossenthunfischschwarm,Charco de atunes hieloaleta,Charco de atún escarchaleta,Banc de thons frimageoires,Banco di Tonni Pinnabrina,서리지느러미 다랑어 떼,Cardume de Atum Barbatana-da-geada,Косяк льдистого тунца,淞鳍金枪鱼池,霜鰭鮪魚群
 378280,Unfertilized Breezehunter Egg,Unbefruchtetes Brisenjägerei,Huevo de cazabrisas sin fertilizar,Huevo de buscabrisas no fertilizado,Œuf de chasse-brise non fécondé,Uovo di Cacciabrezza Non Fecondato,수정되지 않은 미풍사냥꾼 알,Ovo de Caçabrisa Não Fertilizado,Неоплодотворенное яйцо охотницы ветров,未受精的微风猎手之卵,未受精的狩風鷹蛋
-378281,Silver Scale,Silberschuppe,Escama de plata,,Écaille d’argent,Scaglia Argentea,은빛 비늘,Escama de Prata,Серебряная чешуйка,白银之鳞,白銀鱗片
+378281,Silver Scale,Silberschuppe,Escama de plata,Escama de plata,Écaille d’argent,Scaglia Argentea,은빛 비늘,Escama de Prata,Серебряная чешуйка,白银之鳞,白銀鱗片
 378282,Supply Chest,Vorratstruhe,Cofre de suministros,Cofre de suministros,Coffre de fournitures,Cassa di Rifornimenti,보급품 보관함,Baú de Suprimentos,Сундук с припасами,补给宝箱,補給箱
 378286,Tyrhold Console,Tyrholdkonsole,Consola de Tyrhold,Consola de Fuerte Tyr,Console du bastion de Tyr,Console del Forte di Tyr,티르홀드 제어장치,Console do Baluarte de Tyr,Панель управления Тирхолда,提尔要塞控制台,提爾堡控制臺
 378348,Sunlight Flower,Sonnenlichtblume,Flor de luz solar,Flor de luz solar,Fleur de soleil,Fior di Sole,햇살꽃,Flor da Luz do Sol,Солнцецвет,日光花朵,日光之花
@@ -20402,7 +20402,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 378566,Mailbox,Briefkasten,Buzón,Buzón,Boîte aux lettres,Cassetta della Posta,우체통,Caixa de Correio,Почтовый ящик,邮箱,郵箱
 378702,Edict: Dark Talons,Edikt: Dunkelkrallen,Edicto: Garfas Oscuras,Edicto: Garfas Oscuras,Édit : les Serres-Noires,Editto: Artigli Oscuri,칙령: 검은 갈퀴발톱,Édito: Garras Sombrias,Эдикт: Темные Когти,军令：暗爪营,諭令：黑爪兵團
 378704,Edict: Evoker,Edikt: Rufer,Edicto: evocador,Edicto: Evocador,Édit : les évocateurs,Editto: Evocatore,칙령: 기원사,Édito: Conjurante,Эдикт: пробудитель,军令：唤魔师,諭令：喚能師
-378706,Ancient Titansteel Ingots,Uralte Titanenstahlbarren,Lingotes de acero titánico ancestral,,Anciens lingots d’acier-titan,Lingotti di Titanacciaio Antico,고대 티탄강철 주괴,Lingotes de Aço Titânico Antigo,Древние слитки титановой стали,,遠古泰坦鍛鋼錠
+378706,Ancient Titansteel Ingots,Uralte Titanenstahlbarren,Lingotes de acero titánico ancestral,Lingotes de acero de titanes antiguo,Anciens lingots d’acier-titan,Lingotti di Titanacciaio Antico,고대 티탄강철 주괴,Lingotes de Aço Titânico Antigo,Древние слитки титановой стали,上古泰坦精钢铸块,遠古泰坦鍛鋼錠
 378707,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01
 378708,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01
 378709,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01,10TI_Titan_Raid_Prison01
@@ -21374,7 +21374,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 384839,Waking Earth,Erwachende Erde,Tierra despierta,Tierra lúcida,Terre en éveil,Risveglio Terra,깨어나는 대지,Terra Desperta,Пробуждающая земля,觉醒大地,甦醒之土
 384842,Best-root Bush,Bestwurzelstrauch,Arbusto de raíz superior,Arbusto buena raíz,Buisson de bellerave,Cespuglio di Radicissima,질 좋은 뿌리 덤불,Arbusto de Melhorraiz,Куст чудокорня,佳根丛,尤根灌木叢
 384843,Magical Creature Manual,Handbuch der magischen Kreaturen,Manual de criaturas mágicas,Manual de criaturas mágicas,Manuel sur les créatures magiques,Manuale della Creatura Magica,마법 생명체 설명서,Manual de Criaturas Mágicas,Руководство по магическим существам,魔法生物指南,魔法生物手冊
-384844,Broken Titan Orb,Kaputte Titanenkugel,Orbe titánico roto,Orbe titánico roto,Orbe des Titans brisé,Globo Titanico Rotto,,Orbe Titânico Partido,Сломанная сфера титанов,,碎裂泰坦寶珠
+384844,Broken Titan Orb,Kaputte Titanenkugel,Orbe titánico roto,Orbe titánico roto,Orbe des Titans brisé,Globo Titanico Rotto,,Orbe Titânico Partido,Сломанная сфера титанов,破碎的泰坦宝珠,碎裂泰坦寶珠
 384854,Unfinished Painting,Unvollendetes Gemälde,Cuadro sin terminar,Cuadro a medias,Peinture inachevée,Quadro Incompleto,완성되지 않은 그림,Pintura Incompleta,Незаконченная картина,未完成的油画,未完成的油畫
 384855,Beaver Dam,Biberdamm,Presa del castor,Presa de castores,Barrage de castor,Diga del Castoro,비버 댐,Barragem de Castor,Бобровая запруда,河狸之堤,河狸水壩
 384857,Beaver Dam,Biberdamm,Presa del castor,Presa de castores,Barrage de castor,Diga del Castoro,비버 댐,Barragem de Castor,Бобровая запруда,河狸之堤,河狸水壩
@@ -21597,7 +21597,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 385959,Dazzling Spectacles,Bezaubernde Brille,Anteojos deslumbrantes,Gafas despampanantes,Lunettes d’enfer,Occhiali Accecanti,현란한 안경,Óculos Ofuscantes,Ослепительные очки,炫目眼镜,炫麗眼鏡
 385960,Rhinestone Sunglasses,Strassbesetzte Sonnenbrille,Gafas de sol con bisutería,Gafas de sol con bisutería,Lunettes de soleil en strass,Occhiali da Sole con Strass,라인석 색안경,Óculos Escuros de Vidrilho,Солнцезащитные очки со стразами,莱茵石太阳镜,萊茵石太陽眼鏡
 385961,Rumble Coin Bag,Rumble-Münzenbeutel,Bolsa de monedas de Warcraft Rumble,Bolsa de monedas Rumble,Sac de pièces Rumble,Borsa di Monete di Rumble,럼블 코인 가방,Bolsa de Moedas de Rumble,Мешочек с монетами Rumble,魔兽游戏币袋,兵團零錢袋
-385962,Titan Console,Titanenschalttafel,Consola titánica,Consola titánica,Console des Titans,Console dei Titani,,Console Titânico,Панель управления титанов,,泰坦控制臺
+385962,Titan Console,Titanenschalttafel,Consola titánica,Consola titánica,Console des Titans,Console dei Titani,,Console Titânico,Панель управления титанов,泰坦控制台,泰坦控制臺
 385968,Honeyfreeze Honeycomb,Honigfrostwabe,Panal mielgélida,Miel gelimielosa,Rayon de miel givremiel,Favo di Mielgelo,꿀얼음 벌집,Favo de Gelamel,Ледосахарные соты,蜜凝蜂巢,凍蜜蜂巢
 385989,Honeyfreeze Honeycomb,Honigfrostwabe,Panal mielgélida,Miel gelimielosa,Rayon de miel givremiel,Favo di Mielgelo,꿀얼음 벌집,Favo de Gelamel,Ледосахарные соты,蜜凝蜂巢,凍蜜蜂巢
 385990,Mender Supplies,Heilvorräte,Suministros de ensalmador,,Fournitures de soins,,치유사 보급품,Suprimentos de Reparação,Припасы целителей,愈疗者补给,治癒者補給品
@@ -21730,7 +21730,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 386398,Geyser Flower,Geysirblume,Flor de géiser,Flor de géiser,Fleur des geysers,Fiore di Geyser,간헐천 꽃,Flor do Gêiser,Гейзерный цветок,喷泉花,噴泉花
 386400,Half-Restored Totem,Halb wiederhergestelltes Totem,Tótem a medio restaurar,Tótem a medio restaurar,Totem partiellement restauré,,반쯤 복원된 토템,Totem Meio Restaurado,Наполовину восстановленный тотем,修复了一半的图腾,
 386402,Incense Burner,Räuchergefäß,Quemador de incienso,Quemador de incienso,Brûle-encens,Incensiere,향로,Incensório,Курильница,焚香炉,薰香爐
-386413,Titan Orb,Titanenkugel,Orbe titánico,Orbe titánico,Orbe des Titans,Globo dei Titani,,Orbe Titânico,Сфера титанов,,泰坦寶珠
+386413,Titan Orb,Titanenkugel,Orbe titánico,Orbe titánico,Orbe des Titans,Globo dei Titani,,Orbe Titânico,Сфера титанов,泰坦宝珠,泰坦寶珠
 386419,Spellsworn Gateway,Tor der Zauberverschworenen,Portal jurahechizos,Portal jurahechizos,Porte sorcelige,Varco dei Giuramagie,주문서약 관문,Portal dos Devotos da Magia,Врата Зачарованных,法誓传送门,誓法者傳送門
 386420,Spellsworn Gateway,Tor der Zauberverschworenen,Portal jurahechizos,Portal jurahechizos,Porte sorcelige,Varco dei Giuramagie,주문서약 관문,Portal dos Devotos da Magia,Врата Зачарованных,法誓传送门,誓法者傳送門
 386421,Primordial Fire Cache,Urzeitliche Flammentruhe,Alijo de fuego primordial,Alijo de fuego primordial,Cache de feu primordial,Cassa del Fuoco Primordiale,태고의 화염 보관함,Baú Ígneo Primordial,Тайник изначального огня,始源烈焰宝箱,原初之火貯藏箱
@@ -21802,7 +21802,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 386556,Dusty Vase,Staubige Vase,Jarrón polvoriento,Jarrón polvoriento,Vase poussiéreux,Vaso Polveroso,먼지투성이 꽃병,Vaso Empoeirado,Пыльная ваза,满是尘土的花瓶,布滿灰塵的飾瓶
 386559,Secured Shipment,Gesicherte Lieferung,Envío asegurado,Cargamento protegido,Cargaison sécurisée,Spedizione in Sicurezza,보호되는 화물,Carregamento Protegido,Защищенные ресурсы,夺得的货物,封住的貨箱
 386573,Ornate Key Box,Verzierte Schlüsselschatulle,Caja de llave ornamentada,Caja de llave ornamentada,Boîte à clé ornée,Cassetta Portachiavi Adornata,화려한 열쇠 상자,Baú Ornado,Изысканная коробка для ключей,华丽的钥匙盒,華麗的鑰匙盒
-386577,Titan Transporter,Titanentransporter,Transportador de los titanes,Transportador titánico,Transporteur des Titans,Trasportatore dei Titani,,Transportador Titânico,Телепорт титанов,,泰坦傳送器
+386577,Titan Transporter,Titanentransporter,Transportador de los titanes,Transportador titánico,Transporteur des Titans,Trasportatore dei Titani,,Transportador Titânico,Телепорт титанов,泰坦转运器,泰坦傳送器
 386578,Neltharion Gift Token,Neltharions Geschenkmarke,Vale de obsequio de Neltharion,Ficha de regalo de Neltharion,Jeton offert par Neltharion,Emblema Dono di Neltharion,넬타리온 선물 징표,Ficha de Presente de Neltharion,Подарочный жетон Нелтариона,奈萨里奥礼券,奈薩里奧贈禮勳章
 386579,Neltharion Gift Token,Neltharions Geschenkmarke,Vale de obsequio de Neltharion,Ficha de regalo de Neltharion,Jeton offert par Neltharion,Emblema Dono di Neltharion,넬타리온 선물 징표,Ficha de Presente de Neltharion,Подарочный жетон Нелтариона,奈萨里奥礼券,奈薩里奧贈禮勳章
 386580,Neltharion Gift Token,Neltharions Geschenkmarke,Vale de obsequio de Neltharion,Ficha de regalo de Neltharion,Jeton offert par Neltharion,Emblema Dono di Neltharion,넬타리온 선물 징표,Ficha de Presente de Neltharion,Подарочный жетон Нелтариона,奈萨里奥礼券,奈薩里奧贈禮勳章
@@ -22440,10 +22440,10 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 403471,Temporal Hourglass,Temporalstundenglas,Reloj de arena temporal,Reloj de arena temporal,Sablier temporel,Clessidra Temporale,시간의 모래시계,Ampulheta Temporal,Песочные часы времени,时光沙漏,時光沙漏
 403482,Time-Portal to Feralas,Zeitportal nach Feralas,Portal temporal a Feralas,,Portail temporel vers Féralas,,페랄라스로 통하는 시간 차원문,Portal do Tempo para Feralas,Хронопортал в Фералас,,
 403483,Time-Portal to Everywhere Inn,Zeitportal zum Gasthaus am Irgendwo,Portal temporal a la Posada de Todas Partes,Portal temporal a la Posada Omnipresencia,Portail temporel vers l’auberge de Tout-Lieu,Portale Temporale per la Locanda Ovunque,사방팔방 여관으로 통하는 시간 차원문,Portal do Tempo para Estalagem Todaparte,Хронопортал в Таверну Всего Света,,隨地旅店時間傳送門
-403485,Temple of Order: Winterskorn War,Tempel der Ordnung: Krieger der Winterskorn,Templo del Orden: Guerra de los Inbjerskorn,,Temple de l’Ordre : Guerre des Mörghiver,Tempio dell'Ordine: Guerra dei Geloskorn,질서의 신전: 윈터스코른 전쟁,Templo da Ordem: Guerra de Hiberfel,Храм Порядка: Снежескорнская война,秩序神殿：蔑冬之战,秩序神殿：溫特斯考恩之戰
-403486,Ordering of Azeroth: Firelord's Fall,Die Ordnung von Azeroth: Fall des Feuerlords,Orden de Azeroth: Caída del Señor del Fuego,,Ordonnancement d’Azeroth : la chute du seigneur du Feu,Ordine di Azeroth: Caduta del Signore del Fuoco,아제로스의 질서: 불의 군주의 몰락,Ordenamento de Azeroth: Queda do Senhor do Fogo,Формирование Азерота: падение Повелителя Огня,艾泽拉斯定序：炎魔之王的败退,艾澤拉斯的創世：炎魔之殞
-403487,Black Empire: Primordial Azeroth,Das Schwarze Imperium: Urzeitliches Azeroth,Imperio Negro: Azeroth primordial,,Empire noir : Azeroth primordiale,Impero Nero: Azeroth Primordiale,검은 제국: 태고의 아제로스,Império Negro: Azeroth Primordial,Темная Империя: первозданный Азерот,黑暗帝国：原始艾泽拉斯,黑暗帝國：原初艾澤拉斯
-403488,Portal to Tyrhold,Portal nach Tyrhold,Portal a Tyrhold,,Portail vers le bastion de Tyr,Portale per il Forte di Tyr,티르홀드로 통하는 차원문,Portal para o Baluarte de Tyr,Портал в Тирхолд,通往提尔要塞的传送门,提爾堡傳送門
+403485,Temple of Order: Winterskorn War,Tempel der Ordnung: Krieger der Winterskorn,Templo del Orden: Guerra de los Inbjerskorn,Templo del Orden: Guerra de Inbjerskorn,Temple de l’Ordre : Guerre des Mörghiver,Tempio dell'Ordine: Guerra dei Geloskorn,질서의 신전: 윈터스코른 전쟁,Templo da Ordem: Guerra de Hiberfel,Храм Порядка: Снежескорнская война,秩序神殿：蔑冬之战,秩序神殿：溫特斯考恩之戰
+403486,Ordering of Azeroth: Firelord's Fall,Die Ordnung von Azeroth: Fall des Feuerlords,Orden de Azeroth: Caída del Señor del Fuego,Orden de Azeroth: Caída del Señor del fuego,Ordonnancement d’Azeroth : la chute du seigneur du Feu,Ordine di Azeroth: Caduta del Signore del Fuoco,아제로스의 질서: 불의 군주의 몰락,Ordenamento de Azeroth: Queda do Senhor do Fogo,Формирование Азерота: падение Повелителя Огня,艾泽拉斯定序：炎魔之王的败退,艾澤拉斯的創世：炎魔之殞
+403487,Black Empire: Primordial Azeroth,Das Schwarze Imperium: Urzeitliches Azeroth,Imperio Negro: Azeroth primordial,Imperio Negro: Azeroth primigenio,Empire noir : Azeroth primordiale,Impero Nero: Azeroth Primordiale,검은 제국: 태고의 아제로스,Império Negro: Azeroth Primordial,Темная Империя: первозданный Азерот,黑暗帝国：原始艾泽拉斯,黑暗帝國：原初艾澤拉斯
+403488,Portal to Tyrhold,Portal nach Tyrhold,Portal a Tyrhold,Portal al Fuerte Tyr,Portail vers le bastion de Tyr,Portale per il Forte di Tyr,티르홀드로 통하는 차원문,Portal para o Baluarte de Tyr,Портал в Тирхолд,通往提尔要塞的传送门,提爾堡傳送門
 403492,Duskrise Acreage Keyflame,Schlüsselflamme des Dämmerhöhenackers,Llave ardiente del Paraje Alzaocaso,Magnaflama de Acres Alto del Ocaso,Flammeclé de la terre du Crépuscule,Guardafiamma degli Acri Crepuscolari,황혼오름 부지 열쇠불꽃,Chama-chave do Recanto do Entardecer,Ключевой огонь подъема Сумерек,暮升辽原钥焰,暮升之地鑰炎
 403497,Specimen Tank,Probenbehälter,Tanque de espécimen,Tanque de espécimen,Cuve à spécimen,Contenitore di Esemplari,표본 보관통,Tanque de Espécimes,Контейнер с образцом,样本箱,樣本櫃
 403498,Eva's Journal,Evas Tagebuch,Diario de Eva,Diario de Eva,Journal d’Éva,Diario di Eva,에바의 일지,Diário de Eva,Дневник Евы,,伊娃的日誌
@@ -22504,11 +22504,11 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 403768,Time-Displaced Titanic Device,Zeitverschobenes Titanengerät,Dispositivo titánico desplazado en el tiempo,Dispositivo titánico cronodesplazado,Appareil des Titans déplacé dans le temps,Dispositivo Titanico Dislocato nel Tempo,시간 속을 방황하는 티탄 장치,Dispositivo Titânico Deslocado no Tempo,Затерянное во времени устройство титанов,时空错位的泰坦设备,時空錯置的泰坦裝置
 403785,Antlered Skull,Schädel mit Geweih,Calavera cornamentada,Calavera con cornamenta,Crâne à ramures,Teschio con Corna,뿔 달린 두개골,Caveira Galhada,Рогатый череп,长鹿角的颅骨,帶角顱骨
 403786,Antlered Skull,Schädel mit Geweih,Calavera cornamentada,,Crâne à ramures,Teschio con Corna,뿔 달린 두개골,Caveira Galhada,Рогатый череп,长鹿角的颅骨,帶角顱骨
-403790,Black Empire: Primordial Azeroth,Das Schwarze Imperium: Urzeitliches Azeroth,Imperio Negro: Azeroth primordial,,Empire noir : Azeroth primordiale,Impero Nero: Azeroth Primordiale,검은 제국: 태고의 아제로스,Império Negro: Azeroth Primordial,Темная Империя: первозданный Азерот,黑暗帝国：原始艾泽拉斯,黑暗帝國：原初艾澤拉斯
+403790,Black Empire: Primordial Azeroth,Das Schwarze Imperium: Urzeitliches Azeroth,Imperio Negro: Azeroth primordial,Imperio Negro: Azeroth primigenio,Empire noir : Azeroth primordiale,Impero Nero: Azeroth Primordiale,검은 제국: 태고의 아제로스,Império Negro: Azeroth Primordial,Темная Империя: первозданный Азерот,黑暗帝国：原始艾泽拉斯,黑暗帝國：原初艾澤拉斯
 403806,Smoldering Blossom,Schwelende Blüte,Flor incandescente,Flor humeante,Floraison ardente,Bocciolo Infuocato,이글거리는 꽃,Flor Fumegante,Тлеющий цветок,焖燃之花,悶燃花朵
 403810,Wrathion's Tab,Furorions Abrechnung,Cuenta de Wrathion,,Ardoise d’Irion,,래시온의 장부,,Записная книжка Гневиона,,怒西昂的帳單
 403816,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_Clicable_Préincant_Dragon_Bronze_Générique,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_일반_용_청동_사전시전_클릭가능,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_Generic_Dragon_Bronze_Precast_Clickable,10FX_Generic_Dragon_Bronze_Precast_Clickable
-403835,Portal to Tyrhold,Portal nach Tyrhold,Portal a Tyrhold,,Portail vers le bastion de Tyr,Portale per il Forte di Tyr,티르홀드로 통하는 차원문,Portal para o Baluarte de Tyr,Портал в Тирхолд,通往提尔要塞的传送门,提爾堡傳送門
+403835,Portal to Tyrhold,Portal nach Tyrhold,Portal a Tyrhold,Portal al Fuerte Tyr,Portail vers le bastion de Tyr,Portale per il Forte di Tyr,티르홀드로 통하는 차원문,Portal para o Baluarte de Tyr,Портал в Тирхолд,通往提尔要塞的传送门,提爾堡傳送門
 403837,Azmerlothian Hourglass,Azmerlothianisches Stundenglas,Reloj de arena de Azmerloth,Reloj de arena azmurlotiano,Sablier azmerlothien,Clessidra di Azmerloth,아즈메로스 모래시계,Ampulheta Azmerlothiana,Азмерлотские песочные часы,艾鱼拉斯沙漏,亞茲莫洛斯的沙漏
 403840,Demonic Gateway,Dämonisches Tor,Portal demoníaco,Portal demoníaco,Porte des démons,Varco Demoniaco,악마의 관문,Portal Demoníaco,Демонические врата,,惡魔之門
 403843,Mechanized Cog,Mechanisiertes Zahnrad,Engranaje mecanizado,Engranaje mecanizado,Rouage mécanique,Ingranaggio Meccanizzato,기계화 톱니바퀴,Engrenagem Mecanizada,Механическая шестеренка,机械化齿轮,機械齒輪
@@ -22658,12 +22658,12 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 405593,Azerothian Archives!,Archive von Azeroth!,¡Archivo de Azeroth!,¡Archivos azerothianos!,Archives d’Azeroth !,Archivi Azerothiani!,아제로스 기록 보관소!,Arquivo Azerothiano!,Азеротские Архивы!,艾泽拉斯档案馆！,艾澤拉斯文庫！
 405607,Barrier Fragment,Barrierenfragment,Fragmento de barrera,Fragmento de barrera,Fragment de barrière,Frammento di Barriera,방벽 파편,Fragmento de Barreira,Фрагмент барьера,屏障碎片,屏障碎片
 405610,Suffusion Supplies,Durchdringungsvorräte,Suministros de carga,Suministros de coalescencia,Fournitures de suffusion,Rifornimenti di Soffusione,열화의 보급품,Suprimentos de Sufusão,Припасы для насыщения,弥散补给,元素灌能補給品
-405611,Portal to Tyrhold,Portal nach Tyrhold,Portal a Tyrhold,Portal al Fuerte Tyr,Portail vers le bastion de Tyr,Portale per il Forte di Tyr,,Portal para o Baluarte de Tyr,Портал в Тирхолд,,提爾堡傳送門
+405611,Portal to Tyrhold,Portal nach Tyrhold,Portal a Tyrhold,Portal al Fuerte Tyr,Portail vers le bastion de Tyr,Portale per il Forte di Tyr,,Portal para o Baluarte de Tyr,Портал в Тирхолд,通往提尔要塞的传送门,提爾堡傳送門
 405724,Primalist Focus,Primalistenfokus,Foco primalista,Enfoque primalista,Focalisateur primaliste,Focus Primalista,원시술사 집중점,Foco Primevista,Средоточие стихий,拜荒者法器,洪荒使者法器
 405824,Dreamseed Soil,Traumsaaterde,Tierra con semillas del Sueño,Tierra de semilla onírica,Sol pour graine onirique,Suolo del Semonirico,꿈씨앗 토양,Solo de Semente do Sonho,Почва для семени Сна,梦境之种壤土,夢境種子土壤
 405840,Forgotten Fishing Pole,Vergessene Angelrute,Caña de pescar olvidada,Caña de pescar olvidada,Canne à pêche oubliée,,잊힌 낚싯대,Vara de Pescar Esquecida,Забытая удочка,,被遺忘的釣魚竿
 405854,Boon of the Firelands,Segen der Feuerlande,Favor de las Tierras de Fuego,Bendición de las Tierras de Fuego,Faveur des terres de Feu,Dono delle Terre del Fuoco,불의 땅의 은혜,Dádiva das Terras do Fogo,Дар Огненных Просторов,火焰之地的恩泽,
-405914,Portal to Nighthold,Portal zur Nachtfestung,Portal al Bastión Nocturno,Portal a La Fortaleza Nocturna,Portail vers le palais Sacrenuit,Portale per la Rocca della Notte,,Portal para o Baluarte da Noite,Портал в Цитадель Ночи,,暗夜堡傳送門
+405914,Portal to Nighthold,Portal zur Nachtfestung,Portal al Bastión Nocturno,Portal a La Fortaleza Nocturna,Portail vers le palais Sacrenuit,Portale per la Rocca della Notte,,Portal para o Baluarte da Noite,Портал в Цитадель Ночи,通往暗夜要塞的传送门,暗夜堡傳送門
 405929,Dreamseed Cache,Traumsaattruhe,Alijo de semillas del Sueño,Alijo de semilla onírica,Cache de graine onirique,Cassa del Semonirico,꿈씨앗 보관함,Baú de Sementes do Sonho,Сундук семени Сна,,夢境種子貯藏箱
 405930,Dreamseed Cache,Traumsaattruhe,Alijo de semillas del Sueño,Alijo de semilla onírica,Cache de graine onirique,Cassa del Semonirico,꿈씨앗 보관함,Baú de Sementes do Sonho,Сундук семени Сна,梦境之种宝箱,夢境種子貯藏箱
 405931,Dreamseed Cache,Traumsaattruhe,Alijo de semillas del Sueño,Alijo de semilla onírica,Cache de graine onirique,Cassa del Semonirico,꿈씨앗 보관함,Baú de Sementes do Sonho,Сундук семени Сна,梦境之种秘宝,夢境種子貯藏箱
@@ -22807,7 +22807,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 408026,The Fourth Clue,Der vierte Hinweis,La cuarta pista,,Le quatrième indice,Quarto Indizio,,A Quarta Pista,Четвертая подсказка,,
 408027,The Fifth Clue,Der fünfte Hinweis,La quinta pista,La quinta pista,Le cinquième indice,Quinto Indizio,다섯 번째 단서,A Quinta Pista,Пятая подсказка,第五条线索,第五條線索
 408028,The Sixth Clue,Der sechste Hinweis,La sexta pista,La sexta pista,Le sixième indice,Sesto Indizio,여섯 번째 단서,A Sexta Pista,Шестая подсказка,第六条线索,第六條線索
-408047,Disc of Tyr,Scheibe von Tyr,Disco de Tyr,Disco de Tyr,Disque de Tyr,Disco di Tyr,,Disco de Tyr,Диск Тира,,提爾圓盤
+408047,Disc of Tyr,Scheibe von Tyr,Disco de Tyr,Disco de Tyr,Disque de Tyr,Disco di Tyr,,Disco de Tyr,Диск Тира,提尔的圆盘,提爾圓盤
 408054,Shiversnap Blossom,Schauderschnappblüte,Flor del escalofrío,Flor de Quiebrefrío,Fleur de Frisséclat,Bocciolo di Spezzabrividi,오한아귀 꽃,Flor dos Arrepios,Цветок Морозной Дрожи,瞬颤花,碎顫花
 408060,The First Clue,Der erste Hinweis,La primera pista,La primera pista,Le premier indice,Primo Indizio,첫 번째 단서,A Primeira Pista,Первая подсказка,第一条线索,第一條線索
 408066,Root Restoration Fruit,Wurzelwiederherstellungsfrucht,Fruta de restauración de raíces,Fruta restauradora de raíces,Fruit de restauration des racines,Frutto della Rigenerazione delle Radici,뿌리의 복원 과일,Fruta de Restauração de Raiz,Плод восстановления корней,愈根之果,
@@ -22828,13 +22828,13 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 408178,Jani's Junkpile,Janis Müllhaufen,Montón de chatarra de Jani,,Pile de déchets de Jani,,자니의 쓰레기 더미,Pilha de Sucata do Jani,Куча мусора Джани,加尼的垃圾堆,
 408203,Altar of Regeneration,Altar der Regeneration,Altar de regeneración,,Autel de régénération,,재생의 제단,Altar da Regeneração,Алтарь регенерации,再生祭坛,
 408205,Jani's Junkpile,Janis Müllhaufen,Montón de chatarra de Jani,,Pile de déchets de Jani,,자니의 쓰레기 더미,Pilha de Sucata do Jani,Куча мусора Джани,加尼的垃圾堆,
-408208,Altar of the Loa,Altar der Loa,Altar de los loa,Altar del loa,Autel des Loas,,로아의 제단,Altar dos Loas,Алтарь лоа,洛阿神灵祭坛,
-408212,Kevo ya Siti Offering,Opfergabe für Kevo ya Siti,Ofrenda de Kevo ya Siti,Ofrenda para Kevo ya Siti,Offrande à Kevo ya Siti,,케보 야 시티 공물,Oferenda de Kevo ya Siti,Подношение Кево йа Сити,希蒂-柯沃供品,
+408208,Altar of the Loa,Altar der Loa,Altar de los loa,Altar del loa,Autel des Loas,Altare dei Loa,로아의 제단,Altar dos Loas,Алтарь лоа,洛阿神灵祭坛,
+408212,Kevo ya Siti Offering,Opfergabe für Kevo ya Siti,Ofrenda de Kevo ya Siti,Ofrenda para Kevo ya Siti,Offrande à Kevo ya Siti,Offerta per Kevo ya Siti,케보 야 시티 공물,Oferenda de Kevo ya Siti,Подношение Кево йа Сити,希蒂-柯沃供品,
 408213,Loa Offering,Opfergabe für die Loa,Ofrenda de los loa,,Offrande aux Loas,,로아 공물,Oferenda dos Loas,Подношение лоа,洛阿神灵供品,
 408224,Hastily Scrawled Stone,Hastig beschriebener Stein,Piedra inscrita con prisas,Piedra escrita con prisa,Pierre griffonnée à la hâte,Pietra Scarabocchiata di Fretta,급히 갈겨쓴 바위,Pedra Escrito às Pressas,Наспех исцарапанный камень,,
 408226,Ancient Key Mold,Uralte Schlüsselform,Molde de llave antiguo,Molde de llave antiguo,Moule de clé antique,Antico Stampo della Chiave,고대 열쇠 거푸집,Molde de Chave Antiga,Древняя форма для ключа,,
 408227,Leave Delve,Tiefe verlassen,Salir de la profundidad,Abandonar abismo,Quitter le Gouffre,Abbandona Scorribanda,구렁 나가기,Sair da Imersão,Выход из вылазки,离开地下堡,離開探究
-408241,Lukou Offering,Opfergabe für Lukou,Ofrenda de Lukou,Ofrenda para Lukou,Offrande à Lukou,,루코우 공물,Oferenda de Lukou,Подношение Луку,露可供品,
+408241,Lukou Offering,Opfergabe für Lukou,Ofrenda de Lukou,Ofrenda para Lukou,Offrande à Lukou,Offerta per Lukou,루코우 공물,Oferenda de Lukou,Подношение Луку,露可供品,
 408281,The First Clue,Der erste Hinweis,Primera pista,La primera pista,Le premier indice,Primo Indizio,첫 번째 단서,A Primeira Pista,Первая подсказка,第一条线索,第一條線索
 408293,Clue Scrap,Hinweisfetzen,Parte de pista,Trozo de pista,Fragment d’indice,Pezzetto d'Indizio,단서 조각,Fragmento de Pista,Обрывки информации,线索碎片,線索碎塊
 408294,Clue Scrap,Hinweisfetzen,Parte de pista,Trozo de pista,Fragment d’indice,Pezzetto d'Indizio,단서 조각,Fragmento de Pista,Обрывки информации,线索碎片,線索碎塊
@@ -23035,7 +23035,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 410154,Skyfire Turret,Himmelsfeuergeschütz,Torreta de El Abrasacielos,Torreta de fuego aéreo,Tourelle brûleciel,Torretta della Fuoco Celeste,하늘불꽃 포탑,Torreta do Celesfogo,"Турель ""Небесного огня""",天火炮台,天火號砲塔
 410155,Skyfire Turret,Himmelsfeuergeschütz,Torreta de El Abrasacielos,Torreta de fuego aéreo,Tourelle brûleciel,Torretta della Fuoco Celeste,하늘불꽃 포탑,Torreta do Celesfogo,"Турель ""Небесного огня""",天火炮台,天火號砲塔
 410156,Flame Seed,Flammensamen,Semilla de llamas,Semilla de llamas,Graine de flammes,Seme delle Fiamme,화염 씨앗,Semente de Fogo,Огненное семя,火种,烈焰種子
-410171,Escape Rope,Fluchtseil,,,Corde d’évasion,Corda per Fuga,,,Спасательная веревка,,逃脫繩索
+410171,Escape Rope,Fluchtseil,Cuerda de escape,Cuerda de escape,Corde d’évasion,Corda per Fuga,,,Спасательная веревка,逃生绳,逃脫繩索
 410179,Loose Dirt Mound,Lockerer Erdhaufen,Montículo de porquería blanda,Montículo de tierra suelta,Monticule de terre meuble,Mucchio di Terra Smossa,푸석푸석한 흙더미,Monte de Terra Solta,Куча рыхлой земли,松软的泥土堆,鬆軟的泥土堆
 410181,Loose Dirt Mound,Lockerer Erdhaufen,Montículo de porquería blanda,Montículo de tierra suelta,Monticule de terre meuble,Mucchio di Terra Smossa,푸석푸석한 흙더미,Monte de Terra Solta,Куча рыхлой земли,松软的泥土堆,鬆軟的泥土堆
 410185,Spawning Pool,Laichbecken,Poza emergente,Poza emergente,Bassin de ponte,Fossa di Riproduzione,웅덩이 생성,Poça de Aparecimento,Омут рождения,孵化池,孵化池
@@ -23068,7 +23068,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 410582,Essence of Dreams,Essenz der Träume,Esencia de los sueños,Esencia de los sueños,Essence des rêves,Essenza dei Sogni,꿈의 정수,Essência dos Sonhos,Сущность снов,梦境精华,夢之精華
 410737,The Fourth Clue,Der vierte Hinweis,La cuarta pista,,Le quatrième indice,Quarto Indizio,,A Quarta Pista,Четвертая подсказка,,
 410764,Sample of Cinder Pollen,Probe Glutpollen,Muestra de polen de ceniza,Muestra de polen cinéreo,Échantillon de pollen des cendres,Campione di Polline Cinereo,잿불 꽃가루 표본,Amostra de Pólen de Cinzas,Образец пепельной пыльцы,燃烬花粉样本,燼火花粉樣本
-410786,Alydrus' Research Notes,Alydrus' Forschungsnotizen,Notas de investigación de Alydrus,Notas de investigación de Alydrus,Notes de recherche d’Alydrus,Appunti di Ricerca di Alydrus,,Anotações de Pesquisa de Alydrus,Исследовательские записи Алидрии,,艾利卓思的研究筆記
+410786,Alydrus' Research Notes,Alydrus' Forschungsnotizen,Notas de investigación de Alydrus,Notas de investigación de Alydrus,Notes de recherche d’Alydrus,Appunti di Ricerca di Alydrus,,Anotações de Pesquisa de Alydrus,Исследовательские записи Алидрии,阿丽杜丝的研究笔记,艾利卓思的研究筆記
 410833,The Reforging of the Tyr's Guard,Die Neuschmiedung von Tyrs Wache,La reforja de la Guardia de Tyr,La reconstrucción de la Guardia de Tyr,Reforger la Garde de Tyr,Riforgiatura della Guardia di Tyr,티르의 수호병 재결성,Reforja da Guarda de Tyr,Возрождение Стражей Тира,提尔近卫的重建,重鑄提爾的衛士
 410834,Catalogue of Cagables,Katalog der Kompetenz,Catálogo de enjaulables,Catálogo de criaturas enjaulables,Catalogue des capturables,Catalogo di Ingabbiabili,애완동물 목록,Catálogo de Enjauláveis,Каталог пойманных,可捕捉物目录,可圈養動物編目
 410877,Scarlet Munitions,Scharlachrote Munition,Munición Escarlata,Municiones escarlata,Munitions écarlates,Munizioni Scarlatte,붉은십자군 군수품,Munições Escarlate,Боеприпасы Алого ордена,血色弹药,血色軍需品
@@ -23147,8 +23147,8 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 411793,Arkonite Pillar,Arkonitsäule,Pilar de arkonita,Pilar de arconita,Pilier d’arkonite,Pilastro d'Argonite,,Pilar de Arkonita,Каронитовый столп,阿肯尼特晶柱,亞克晶石柱
 411794,Arkonite Pillar,Arkonitsäule,Pilar de arkonita,Pilar de arconita,Pilier d’arkonite,Pilastro d'Argonite,,Pilar de Arkonita,Каронитовый столп,阿肯尼特晶柱,亞克晶石柱
 411795,Arkonite Pillar,Arkonitsäule,Pilar de arkonita,Pilar de arconita,Pilier d’arkonite,Pilastro d'Argonite,,Pilar de Arkonita,Каронитовый столп,阿肯尼特晶柱,亞克晶石柱
-411821,Prepared Wood,Vorbereitetes Holz,Madera preparada,,Bois préparé,,준비된 나무,Madeira Preparada,Деревянная заготовка,准备停当的木柴,
-411822,Rush'kah Paint,Rush'kah-Farbe,Pintura del rush'kah,,Peinture de rush’kah,,러쉬카 물감,Tinta da Rush'kah,Краска для руш'ки,鲁希卡颜料,
+411821,Prepared Wood,Vorbereitetes Holz,Madera preparada,,Bois préparé,Legna Preparata,준비된 나무,Madeira Preparada,Деревянная заготовка,准备停当的木柴,
+411822,Rush'kah Paint,Rush'kah-Farbe,Pintura del rush'kah,,Peinture de rush’kah,Vernice della Rush'kah,러쉬카 물감,Tinta da Rush'kah,Краска для руш'ки,鲁希卡颜料,
 411844,Finished Rush'kah,Fertiger Rush'kah,Rush'kah terminado,,Rush’kah achevé,,완성된 러쉬카,Rush'kah Finalizada,Готовая руш'ка,完成的鲁希卡,
 411845,Mailbox,Briefkasten,Buzón,Buzón,Boîte aux lettres,Cassetta della Posta,우체통,Caixa de Correio,Почтовый ящик,邮箱,郵箱
 411854,Feast,Festmahl,Festín,Festín,Festin,Banchetto,잔칫상,Banquete,Пиршество,盛宴,噬食
@@ -23169,7 +23169,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 412926,Anvil,Amboss,Yunque,Yunque,Enclume,Incudine,모루,Bigorna,Наковальня,铁砧,鐵砧
 412949,Mailbox,Briefkasten,Buzón,Buzón,Boîte aux lettres,Cassetta della Posta,우체통,Caixa de Correio,Почтовый ящик,邮箱,郵箱
 412950,Moon-Blessed Claw,Mondgesegnete Klaue,Garra bendecida por la luna,,Griffe bénie par la Lune,,,Garra Abençoada pela Lua,Благословленный луной коготь,,月祐之爪
-412955,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
+412955,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,Potenziamento di Tzadah,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
 412967,Helm of Memories,Helm der Erinnerungen,Yelmo de los recuerdos,Yelmo de recuerdos,Heaume des souvenirs,Elmo dei Ricordi,기억의 투구,Elmo das Memórias,Шлем воспоминаний,回忆头盔,回憶頭盔
 412995,Small Box of Vials,Kleine Schachtel mit Phiolen,Caja pequeña de viales,,Petite boîte de fioles,Piccola Scatola di Fiale,작은 약병 상자,Caixinha de Ampolas,Маленькая коробка с флаконами,一小箱瓶子,一小箱的瓶子
 413043,Smolderbark Cage,Qualmrindenkäfig,Jaula de corteza ígnea,Jaula de corteza ardiente,Cage cendrécorce,Gabbia di Corteccia Infuocata,불꽃껍질 우리,Jaula de Cascabrasa,Клетка из тлеющей коры,阴燃树皮囚笼,悶燒樹皮牢籠
@@ -23178,10 +23178,10 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 413047,Aqirite,Aqirit,Aqirita,Aqirita,Aqirite,Aqirite,아퀴라이트,Aqirita,Акирит,亚基矿,亞基岩
 413049,Ironclaw,Eisenklaue,Colmilloférreo,Garraférrea,Griffefer,Grinfiaferro,무쇠발톱,Garraférrea,Когтесталь,镔爪矿,鐵爪礦
 413126,Box of Artisanal Goods,Kasten mit Handwerkswaren,Caja de bienes artesanales,Caja de objetos artesanales,Boîte de produits artisanaux,Scatola di Beni Artigianali,장인 상품 상자,Livro de Mercadorias Artesanais,Коробка с товарами ремесленников,一箱工匠货物,一箱工藝商品
-413136,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
-413137,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
-413138,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
-413160,Loa Offering,Opfergabe für die Loa,Ofrenda de los loa,,Offrande aux Loas,,로아 공물,Oferenda dos Loas,Подношение лоа,洛阿神灵供品,
+413136,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,Potenziamento di Tzadah,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
+413137,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,Potenziamento di Tzadah,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
+413138,Tzadah's Empowerment,Tzadahs Stärkung,Potenciación de Tzadah,,Renforcement de Tzadah,Potenziamento di Tzadah,자다의 강화,Potencialização de Tzadah,Усиление Тцады,特赛达的强能,
+413160,Loa Offering,Opfergabe für die Loa,Ofrenda de los loa,,Offrande aux Loas,Offerta per i Loa,로아 공물,Oferenda dos Loas,Подношение лоа,洛阿神灵供品,
 413164,Loa Offering,Opfergabe für die Loa,Ofrenda de los loa,Ofrenda para loa,Offrande aux Loas,,로아 공물,Oferenda dos Loas,Подношение лоа,洛阿神灵供品,
 413172,Unraveling Sands,Auflösungssand,Arenas desentrañantes,Arenas descomponedoras,Sables de désagrégation,Sabbie Disvelanti,해체의 모래,Areias do Desate,Расплетающие пески,拆解之沙,崩解之沙
 413184,Tarantula Egg,Tarantelei,Huevo de tarántula,Huevo de tarántula,Œuf de tarentule,Uovo di Tarantola,타란툴라 알,Ovo de Tarântula,Яйцо тарантула,狼蛛卵,
@@ -23234,7 +23234,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 414045,Fresh Demon Blood,Frisches Dämonenblut,Sangre de demonio fresca,,Sang de démon frais,Sangue Demoniaco Fresco,뜨거운 악마 피,Sangue de Demônio Fresco,Свежая кровь демона,,
 414047,Fresh Demon Blood,Frisches Dämonenblut,Sangre de demonio fresca,,Sang de démon frais,Sangue Demoniaco Fresco,뜨거운 악마 피,Sangue de Demônio Fresco,Свежая кровь демона,,
 414048,Fresh Demon Blood,Frisches Dämonenblut,Sangre de demonio fresca,,Sang de démon frais,Sangue Demoniaco Fresco,뜨거운 악마 피,,Свежая кровь демона,,
-414068,Sealed Letter,,,,Lettre scellée,,,Carta Lacrada,,,
+414068,Sealed Letter,Versiegelter Brief,Carta lacrada,Carta lacrada,Lettre scellée,,,Carta Lacrada,Запечатанное письмо,密封的信函,
 414075,Molten Treatise Vol. 1,Geschmolzene Abhandlung Band 1,"Tratado de arrabio, Vol. 1","Tratado ardiente, Vol. 1",Traité en fusion vol. 1,Trattato Fuso Vol. 1,타오르는 논문 제1권,Tratado do Derretido Vol. 1,"Трактат пламени, том 1",熔火论述第1卷,熔火論述第1冊
 414080,Molten Treatise Vol. 2,Geschmolzene Abhandlung Band 2,"Tratado de arrabio, Vol. 2","Tratado ardiente, Vol. 2",Traité en fusion vol. 2,Trattato Fuso Vol. 2,타오르는 논문 제2권,Tratado do Derretido Vol. 2,"Трактат пламени, том 2",熔火论述第2卷,熔火論述第2冊
 414081,Molten Treatise Vol. 3,Geschmolzene Abhandlung Band 3,"Tratado de arrabio, Vol. 3","Tratado ardiente, Vol. 3",Traité en fusion vol. 3,Trattato Fuso Vol. 3,타오르는 논문 제3권,Tratado do Derretido Vol. 3,"Трактат пламени, том 3",熔火论述第3卷,熔火論述第3冊
@@ -23302,7 +23302,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 415220,Void Rift,Leerenriss,Falla de Vacío,Falla del Vacío,Faille du Vide,Fenditura del Vuoto,공허의 균열,Fissura do Caos,Разлом Бездны,虚空裂隙,虛無裂隙
 415222,Void Rift,Leerenriss,Falla de Vacío,Falla del Vacío,Faille du Vide,Fenditura del Vuoto,공허의 균열,Fissura do Caos,Разлом Бездны,虚空裂隙,虛無裂隙
 415223,Void Rift,Leerenriss,Falla de Vacío,Falla del Vacío,Faille du Vide,Fenditura del Vuoto,공허의 균열,Fissura do Caos,Разлом Бездны,虚空裂隙,虛無裂隙
-415230,Ritual Circle,Ritualkreis,Círculo ritual,,Cercle rituel,,의식 진,Círculo Ritual,Ритуальный круг,仪式法阵,
+415230,Ritual Circle,Ritualkreis,Círculo ritual,,Cercle rituel,Circolo del Rituale,의식 진,Círculo Ritual,Ритуальный круг,仪式法阵,
 415296,Repair Kit,Reparaturset,Kit de reparación,Kit de reparación,Trousse de réparation,Kit per Riparazioni,수리 도구,Kit de Reparos,Комплект для ремонта,修理工具箱,修理包
 415303,Magically-Sealed Parcel,Magisch versiegeltes Paket,Paquete sellado con magia,Paquete sellado con magia,Colis scellé par magie,Pacco Sigillato Magicamente,마법으로 봉인된 꾸러미,Embrulho Magicamente Selado,Посылка с магической печатью,,
 415325,Rift to Telogrus,Riss nach Telogrus,Falla a Telogrus,Falla a Telogrus,Faille vers Telogrus,Fenditura per Telogrus,텔로그러스로 통하는 균열,Fissura para Telogrus,Разлом в Телогрус,前往泰洛古斯的裂隙,通往特洛古斯的裂隙
@@ -23457,7 +23457,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 420180,Magical Chest,Magische Truhe,Cofre mágico,Cofre mágico,Coffre magique,Cassa Magica,마법 상자,Baú Mágico,Магический сундук,魔法宝箱,魔法箱子
 420183,Memorial Plant,Gedenkpflanze,Planta conmemorativa,Planta conmemorativa,Plante du monument,Pianta del Ricordo,기념 식물,Planta Memorial,Растение мемориала,追悼植物,紀念植物
 420195,Golden Egg Heirloom,"Erbstück ""Goldenes Ei""",Reliquia de huevo dorado,Reliquia de huevo de oro,Œuf doré d’héritage,Uovo Dorato Cimelio,황금알 가보,Ovo de Ouro Herdado,Наследуемое золотое яйцо,金蛋传家宝,
-420686,Jani's Blessing,Janis Segen,Bendición de Jani,,Bénédiction de Jani,,자니의 축복,Bênção de Jani,Дар Джани,加尼的祝福,
+420686,Jani's Blessing,Janis Segen,Bendición de Jani,,Bénédiction de Jani,Benedizione di Jani,자니의 축복,Bênção de Jani,Дар Джани,加尼的祝福,
 420722,Lost Page,Verlorene Seite,Página perdida,Página perdida,Page perdue,Pagina Perduta,잃어버린 책장,Página Perdida,Потерянная страница,失落纸页,遺失的書頁
 420730,Vein of Ore,Erzader,Filón de mena,Filón de mena,Filon de minerai,Vena di Minerali,광맥,Veio de Minério,Рудная жила,矿脉,礦脈
 420734,Ashenfold,Aschenbruch,Cenizarruga,Cenibrote,Cendrepli,Cineride,잿빛무리,Redil Cinzento,Пепельный рубеж,烬褶花,灰坑
@@ -24134,8 +24134,8 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 442825,Barrowstone,Grabhügelstein,Piedra de túmulo,Piedra de túmulo,Pierre de tertre,Pietra dell'Eremo,무덤석,Pedra da Gruta,Курганный камень,,獸穴石
 442826,Barrowstone,Grabhügelstein,Piedra de túmulo,Piedra de túmulo,Pierre de tertre,Pietra dell'Eremo,무덤석,Pedra da Gruta,Курганный камень,,獸穴石
 442827,Barrowstone,Grabhügelstein,Piedra de túmulo,Piedra de túmulo,Pierre de tertre,Pietra dell'Eremo,무덤석,Pedra da Gruta,Курганный камень,,獸穴石
-442836,Ritual Circle,Ritualkreis,Círculo ritual,,Cercle rituel,,의식 진,Círculo Ritual,Ритуальный круг,仪式法阵,
-442838,Ritual Circle,Ritualkreis,Círculo ritual,,Cercle rituel,,의식 진,Círculo Ritual,Ритуальный круг,仪式法阵,
+442836,Ritual Circle,Ritualkreis,Círculo ritual,,Cercle rituel,Circolo del Rituale,의식 진,Círculo Ritual,Ритуальный круг,仪式法阵,
+442838,Ritual Circle,Ritualkreis,Círculo ritual,,Cercle rituel,Circolo del Rituale,의식 진,Círculo Ritual,Ритуальный круг,仪式法阵,
 443309,Storage Rack,Lagerregal,Estante de almacenamiento,Expositor de almacenamiento,Râtelier de stockage,Rastrelliera di Conservazione,저장 선반,Prateleira,Стойка хранилища,储物架,儲藏架
 443311,Functional Extractor,Funktionstüchtiger Extraktor,Extractor operativo,Extractor funcional,Extracteur opérationnel,Estrattore Funzionale,기능하는 추출기,Extrator Funcional,Рабочий экстрактор,运转正常的提取器,功能正常的吸取器
 443312,Harmonizing Instrument,Harmonisierendes Instrument,Instrumento armonizador,Instrumento armonizador,Instrument d’harmonisation,Strumento Armonizzante,조화의 기구,Instrumento Harmonizante,Гармонизирующий инструмент,调谐装置,和諧樂器
@@ -24539,7 +24539,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 453352,Undeployed Tesla Coil,Nicht eingesetzte Teslaspule,Bobina Tesla sin desplegar,Espiral Tesla sin desplegar,Bobine Tesla non déployée,Bobina Elettromagnetica Non Schierata,배치되지 않은 테슬라 코일,Bobina de Tesla Desarmada,Неразмещенный разрядник,未部署的电磁圈,尚未佈署的特斯拉線圈
 453359,Dark Ritual,Dunkles Ritual,Ritual oscuro,Ritual oscuro,Rituel des ténèbres,Rituale Oscuro,암흑의 의식,Ritual das Trevas,Темный ритуал,黑暗仪式,黑暗儀式
 453366,Central Archives Console,Konsole des Zentralarchivs,Consola del archivo central,Consola de los archivos central,Console de l’archive centrale,Console Centrale degli Archivi,중앙 기록 보관소 제어장치,Console do Arquivo Central,Консоль центральных архивов,中央档案馆控制台,中央文庫控制臺
-453367,Waygate,,,,,,,,,,
+453367,Waygate,Tor,Puerta,Portal,Portail d’accès,Portale di Traslocazione,차원문,Pórtico,Путевые врата,界门,甬道之門
 453374,Shadowed Essence,Schattige Essenz,Esencia ensombrecida,Esencia ensombrecida,Essence ombreuse,Essenza Adombrata,어둠에 물든 정수,Essência Sombria,Затененная сущность,缀影精华,暗影精華
 453522,Anvil,Amboss,Yunque,Yunque,Enclume,Incudine,모루,Bigorna,Наковальня,铁砧,鐵砧
 453539,Forge,Schmiede,Forja,Forja,Forge,Forgia,가열로,Forja,Горн,熔炉,熔爐
@@ -25138,7 +25138,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 462505,Refined Kaja'mite Crystal,Veredelter Kaja'mitkristall,Cristal de kaja'mita refinada,Cristal de kaja'mita refinado,Cristal de kaja’mite raffiné,Cristallo di Kaja'mite Raffinato,정제된 카자마이트 수정,Cristal de Jakamita Refinado,Обработанный кристалл каджамита,精炼的卡亚矿石结晶,精煉卡迦邁水晶
 462506,The Chronicle of Ages,Die Chronik der Zeitalter,La Crónica de los Tiempos,La crónica de las eras,La chronique des âges,,세월의 연대기,A Crônica das Eras,Хроника веков,历代记,
 462533,Spare Excavation Rocket,Ersatzausgrabungsrakete,Cohete de excavación de repuesto,Cohete de excavación de repuesto,Fusée d’excavation supplémentaire,Razzo da Scavo di Scorta,예비용 발굴 로켓,Foguete da Escavação Sobressalente,Запасная ракета для раскопок,备用挖掘火箭,備用挖掘火箭
-463104,Nola's Last Wish,Nolas letzter Wunsch,Último deseo de Nola,Última voluntad de Nola,La dernière volonté de Nola,Ultima Volontà di Nola,놀라의 마지막 소원,O Açoitante Desejo de Nola,Последняя просьба Нолы,诺拉的遗愿,諾菈的最後心願
+463104,Nola's Last Wish,Nolas letzter Wunsch,Último deseo de Nola,Última voluntad de Nola,La dernière volonté de Nola,Ultima Volontà di Nola,놀라의 마지막 소원,O Último Desejo de Nola,Последняя просьба Нолы,诺拉的遗愿,諾菈的最後心願
 463176,Alexstrasza's Replica Staff,Nachbildung: Alexstraszas Stab,Réplica de bastón de Alexstrasza,Réplica del bastón de Alexstrasza,Réplique du bâton d’Alexstrasza,Replica del Bastone di Alexstrasza,복제 알렉스트라자의 지팡이,Réplica do Cajado de Alexstrasza,Копия посоха Алекстразы,阿莱克丝塔萨的仿制的法杖,雅立史卓莎的法杖複製品
 463177,Replica Dreadbow of the Banshee,Nachbildung des Schreckensbogens der Banshee,Réplica del arco terrorífico de la Reina Alma en Pena,Réplica del arco del terror del alma en pena,Réplique de l’arc d’effroi de la banshee,Replica dell'Arco del Terrore della Banshee,복제 밴시의 공포활,Réplica do Arco Medonho da Banshee,Копия жуткого лука банши,仿制的女妖惧弓,女妖驚懼之弓複製品
 463539,Pilfered Earthen Chest,Geplünderte Kiste der Irdenen,Cofre terráneo afanado,Cofre terráneo saqueado,Coffre terrestre pillé,Forziere dei Terrigeni Rubato,도난당한 토석인 보관함,Baú Terrano Furtado,Украденный сундук земельников,掠夺的土灵宝箱,失竊的土靈箱子
@@ -26139,6 +26139,25 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 510772,Weighty Variable Rod,Schwerer Stab der Variablen,Vara variable pesada,Vara variable pesada,Bâtonnet variable alourdi,Verga Variabile Pesante,묵직한 변수 막대,Bastão de Variáveis Pesadas,Увесистый переменный жезл,沉重的变量之杖,沉重的變數節杖
 513694,Support Beam,Stützbalken,Viga de apoyo,Viga de apoyo,Poutre de soutènement,Raggio di Supporto,지지대 불빛,Viga de Sustentação,Опора,支承梁,支撐樑
 514045,Disco Light,Discolicht,Luz de discoteca,Luz de disco,Éclairage disco,Luce da Discoteca,디스코 조명,Luz de Discoteca,Диско-подсветка,迪斯科灯光,迪斯可燈光
+514097,Derek Proudmoore,,,,,,,,,,
+514138,Forge,,,,,,,,,,
+514226,Mailbox,,,,,,,,,,
+514231,Mailbox,,,,,,,,,,
+514300,Scrap-O-Matic 1000,,,Chatarramático 1000,,,,,Утилетрон-1000,,
+514322,Mailbox,,,,,,,,,,
+514714,Mailbox,,,,,,,,,,
+514771,The Assemblage of Houses,,,,,,,,,,
+515094,Tandred Proudmoore,,,,,,,,,,
+515223,Anvil,,,,,,,,,,
+515406,Forge,,,,,,,,,,
+515445,Anvil,,,,,,,,,,
+515465,Anvil,,,,,,,,,,
+515591,Anvil,,,,,,,,,,
+515658,Forge,,,,,,,,,,
+515711,Forge,,,,,,,,,,
+515908,Mailbox,,,,,,,,,,
+515931,Forge,,,,,,,,,,
+516082,"""The Ambassador""",,,,,,,,,,
 516141,Ripped Note,Zerfetzte Notiz,Nota arrancada,Nota rasgada,Note déchirée,Nota Stracciata,뜯어진 쪽지,Bilhete Rasgado,Рваная записка,被撕破的便笺,撕碎的紙條
 516142,Ripped Note,Zerfetzte Notiz,Nota arrancada,Nota rasgada,Note déchirée,Nota Stracciata,,Bilhete Rasgado,Рваная записка,,撕碎的紙條
 516143,Ripped Note,Zerfetzte Notiz,Nota arrancada,Nota rasgada,Note déchirée,Nota Stracciata,,Bilhete Rasgado,Рваная записка,被撕破的便笺,
@@ -26304,6 +26323,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 520359,Smuggled Cargo,Geschmuggelte Ladung,Carga de contrabando,Cargamento de contrabando,Cargaison de contrebande,Carico di Contrabbando,밀수된 화물,Carga Contrabandeada,Контрабандный груз,私运的货物,走私的貨物
 521829,Ethereal Console,Astrale Konsole,Consola de los etéreos,Consola etérea,Console éthérienne,Console Eterea,에테리얼 제어장치,Console Etéreo,Астральная консоль,虚灵控制台,以太控制臺
 522157,Bomb Pile,Bombenhaufen,Pila de bombas,Pila de bombas,Pile de bombes,Mucchio di Bombe,폭탄 더미,Pilha de Bombas,Груда бомб,一堆炸弹,炸彈堆
+522443,Mailbox,Briefkasten,Buzón,Buzón,Boîte aux lettres,,,,,,
 523281,Refulgent Copper,Glänzendes Kupfer,Cobre refulgente,Cobre refulgente,Cuivre éclatant,Rame Rifulgente,광명구리,Cobre Refulgente,Сверкающая медь,耀辉铜矿,輝煌銅礦
 523282,Rich Refulgent Copper,Reiches glänzendes Kupfer,Cobre refulgente rico,Cobre refulgente rico,Cuivre éclatant riche,Rame Rifulgente Ricco,풍부한 광명구리,Cobre Refulgente Enriquecido,Богатые залежи сверкающей меди,富耀辉铜矿,豐產輝煌銅礦
 523283,Refulgent Copper Seam,Glänzendes Kupferflöz,Veta de cobre refulgente,Veta de cobre refulgente,Veine de cuivre éclatant,Vena di Rame Rifulgente,광명구리 융기,Jazida de Cobre Refulgente,Пласт сверкающей меди,耀辉铜矿层,輝煌銅礦層
@@ -26482,9 +26502,9 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 525956,Rutaani Floratender's Sword,Schwert des Rutaani-Florahüters,Espada de cuidador de la flora rutaani,Espada de cuidaflora rutaani,Épée de soigne-flore rutaani,Spada del Curaflora Radiceo,루타니 식물지기의 검,Espada do Florador Rutaani,Меч рутаани-ботаника,芦塔尼护花者之剑,魯坦尼植物看管者之劍
 525957,Voidstorm Defense Spear,Leerensturmverteidigungsspeer,Lanza de defensa de la Tormenta del Vacío,Lanza defensiva de la Tormenta del Vacío,Lance de défense contre la tempête du Vide,Lancia da Difesa della Tempesta del Vuoto,공허폭풍 방어용 창,Lança de Defesa da Tempestade do Caos,Копье борца с Бурей Бездны,虚影风暴卫戍长矛,虛無風暴防禦之矛
 525958,Metalworking Cheat Sheet,Spickzettel zu Metallarbeiten,Guía rápida para trabajar con metales,,Le travail du métal pour les nuls,Promemoria sulla Lavorazione dei Metalli,금속공예 종합 도해,Folha de Artimanhas de Metalurgia,Памятка по обработке металлов,金属冶炼备忘单,金工作弊小抄
-525959,Carefully Racked Spear,Sorgfältig gehämmerter Speer,Lanza cuidadosamente colocada,,Lance rangée soigneusement,Lancia Riposta con Attenzione,세심하게 비치된 창,Lança Cuidadosamente Guardada,Аккуратно закрепленное копье,精心架起的长矛,小心置架的長矛
+525959,Carefully Racked Spear,Sorgfältig gehämmerter Speer,Lanza cuidadosamente colocada,Lanza cuidadosamente exhibida,Lance rangée soigneusement,Lancia Riposta con Attenzione,세심하게 비치된 창,Lança Cuidadosamente Guardada,Аккуратно закрепленное копье,精心架起的长矛,小心置架的長矛
 525960,Silvermoon Smithing Kit,Silbermondschmiedeset,Equipo de herrería de Lunargenta,,Kit de forge de Lune-d’Argent,Kit da Forgiatura di Lunargenta,실버문 대장기술 도구,Kit de Ferraria de Luaprata,Луносветский кузнечный набор,银月城锻造工具,銀月城鍛造組
-525961,Deconstructed Forge Techniques,Dekonstruierte Schmiedetechniken,Técnicas de forja deconstruidas,,Manifeste pour une forge déconstruite,Tecniche di Forgiatura Decostruite,분해된 제련소 기법,Técnicas de Forja Desconstruídas,Подробный разбор способов ковки,解构的熔铸技巧,解構熔爐技術
+525961,Deconstructed Forge Techniques,Dekonstruierte Schmiedetechniken,Técnicas de forja deconstruidas,Técnicas de forja deconstruidas,Manifeste pour une forge déconstruite,Tecniche di Forgiatura Decostruite,분해된 제련소 기법,Técnicas de Forja Desconstruídas,Подробный разбор способов ковки,解构的熔铸技巧,解構熔爐技術
 525962,Failed Experiment,Fehlgeschlagenes Experiment,Experimento fallido,,Expérience ratée,Esperimento Fallito,실패한 실험체,Experimento Fracassado,Неудавшийся эксперимент,失败的实验品,失敗的實驗品
 525963,Pristine Potion,Makelloser Trank,Poción prístina,Poción prístina,Potion immaculée,Pozione Immacolata,온전한 물약,Poção Impecável,Безупречное зелье,原初药水,原始藥水
 525964,Measured Ladle,Abgemessene Kelle,Cuchara de medición,Cucharón medido,Louche graduée,Mestolo Graduato,신중한 국자,Concha Mensurada,Мерный черпак,度量柄勺,量杓
@@ -26693,6 +26713,9 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 532597,Unraveling Sands,Auflösungssand,Arenas desentrañantes,Arenas descomponedoras,Sables de désagrégation,Sabbie Disvelanti,해체의 모래,Areias Deslindantes,Расплетающие пески,拆解之沙,崩解之沙
 532620,Volatile Energy Barrel,Instabiles Energiefass,Barril de energía volátil,Barril de energía volátil,Baril d’énergie volatile,Barile d'Energia Instabile,불안정한 마력 통,Barril de Energia Volátil,Бочка с нестабильной энергией,不稳定的能量桶,易變能量桶
 532626,Technical Schematic,Technischer Bauplan,Esquema técnico,Esquema técnico,Schéma technique,Schema Tecnico,기술 설계도,Diagrama Técnico,Технический чертеж,科技结构图,技術結構圖
+535545,Anvil,,Yunque,,,,,,,,
+535570,Mailbox,,Buzón,,,,,,,,
+535597,Forge,,Forja,,,,,,,,
 535948,Storm Glass,Sturmglas,Cristal tormentoso,Cristal de tormenta,Verre de tempête,,폭풍 유리,,Бурестекло,,風暴玻璃
 535958,Portal to the Infinite Bazaar,Portal zum Ewigen Basar,Portal al Bazar Infinito,Portal al Bazar Infinito,Portail vers le bazar Infini,Portale per il Bazar dell'Infinito,무한의 시장으로 통하는 차원문,Portal para o Bazar Infinito,Портал на бесконечный базар,通往永恒集市的传送门,無限市集傳送門
 535959,Portal to Dalaran,Portal nach Dalaran,Portal a Dalaran,Portal a Dalaran,Portail vers Dalaran,Portale per Dalaran,달라란으로 통하는 차원문,Portal para Dalaran,Портал в Даларан,通往达拉然的传送门,達拉然傳送門
@@ -26709,7 +26732,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 536290,Luckydo,Glücksbringer,Grisgrís,Grisgrís,Grigri,Portabene,복덩이,Sorte-sim,Удачка,幸运符,幸運星
 536306,Twilight's Blade Obelisk,Obelisk der Zwielichtklinge,Obelisco de la Hoja Crepuscular,Obelisco de la Daga Crepuscular,Obélisque de la Lame du Crépuscule,Obelisco della Lama del Crepuscolo,황혼의 칼날단 방첨탑,Obelisco da Lâmina Crepuscular,Обелиск Сумеречного Клинка,暮光之刃方尖碑,暮光之刃方尖碑
 536313,Bloody Trail,Blutspur,Reguero de sangre,Rastro de sangre,Traînée sanglante,Scia di Sangue,피투성이 길,Rastro Sangrento,Кровавый след,血迹,血跡
-536475,Portal to Razorwind Shores,Portal zur Klingenschluchtküste,Portal a las Costas del Ventajo,Portal a Costas del Ventajo,Portail vers les rivages de Tranchevent,Portale per le Sponde Brezza Aguzza,칼끝바람 해안으로 통하는 차원문,Portal para a Costa dos Ventos Cortantes,Портал на берега Колючего Ветра,,烈風海岸傳送門
+536475,Portal to Razorwind Shores,Portal zur Klingenschluchtküste,Portal a las Costas del Ventajo,Portal a Costas del Ventajo,Portail vers les rivages de Tranchevent,Portale per le Sponde Brezza Aguzza,칼끝바람 해안으로 통하는 차원문,Portal para a Costa dos Ventos Cortantes,Портал на берега Колючего Ветра,通往烈风海岸的传送门,烈風海岸傳送門
 536490,Void Portal,Leerenportal,Portal del Vacío,Portal del Vacío,Portail du Vide,Portale del Vuoto,공허의 차원문,Portal do Caos,Врата Бездны,虚空传送门,虛無傳送門
 536609,Forge,Schmiede,Forja,Forja,Forge,Forgia,가열로,Forja,Горн,熔炉,熔爐
 536656,Rumpled Papers,Zerknitterte Papiere,Papeles arrugados,Papeles arrugados,Papier froissé,Fogli Accartocciati,구겨진 종이,Papéis Amassados,Мятые бумаги,皱巴巴的纸张,凌亂的紙張
@@ -26816,7 +26839,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 546928,Dornic Fir Lumber,Dorntannenholz,Madera de abeto de Dorn,,Bois d’épicéa de Dornic,,도르닉 전나무 목재,Lenha de Abeto de Dornic,Древесина дорнской ели,多恩冷杉木料,多尼克冷杉木材
 546955,Dragonpine Lumber,Drachenkiefernholz,Madera de pinodragón,Madera de pinodragón,Bois de pin-des-dragons,Legname di Pino Draconico,용침엽수 목재,Lenha de Dracopinho,Древесина драконьей сосны,龙松木料,龍松木材
 547064,Cut Lightwood Lumber,Gehacktes Lichtholz,Madera de madera de Luz cortada,Luximadera talada,Rondin de bois clair,Catasta di Chiarolegno Tagliato,절단된 빛나무 목재,Lenha de Lumineira Cortada,Распиленные светодрева,切好的光木,削切光木材
-547188,Rootway to Stormwind,Wurzelpfad nach Sturmwind,Sendarraíz a Ventormenta,,Nouée vers Hurlevent,,스톰윈드로 통하는 뿌릿길,Senda do Raizedo para Ventobravo,Корнистый путь в Штормград,通向暴风城的林根之路,
+547188,Rootway to Stormwind,Wurzelpfad nach Sturmwind,Sendarraíz a Ventormenta,,Nouée vers Hurlevent,Radivia per Roccavento,스톰윈드로 통하는 뿌릿길,Senda do Raizedo para Ventobravo,Корнистый путь в Штормград,通向暴风城的林根之路,
 547190,Rootway to Orgrimmar,Wurzelpfad nach Orgrimmar,Sendarraíz a Orgrimmar,Raizportal a Orgrimmar,Nouée vers Orgrimmar,Radivia per Orgrimmar,오그리마로 통하는 뿌릿길,Senda do Raizedo para Orgrimmar,Корнистый путь в Оргриммар,通向奥格瑞玛的林根之路,
 547193,Sturdy Fireplace,Stabiler Kamin,Chimenea recia,Chimenea sólida,Foyer robuste,Camino Robusto,튼튼한 난로,Lareira Robusta,Прочный очаг,牢固的壁炉,結實壁爐
 547258,Dragonpine Lumber,Drachenkiefernholz,Madera de pinodragón,Madera de pinodragón,Bois de pin-des-dragons,Legname di Pino Draconico,용침엽수 목재,Lenha de Dracopinho,Древесина драконьей сосны,龙松木料,龍松木材
@@ -26960,7 +26983,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 553646,Arden Lumber,Ardenholz,Madera de Ardenweald,Madera de Arden,Bois d’Arden,Legname di Arden,몽환 목재,Lenha de Ardena,Арденвельдская древесина,炽蓝木料,
 553747,Luminescent Ward,Leuchtender Zauberschutz,Resguardo luminiscente,Resguardo luminiscente,Protection luminescente,Protezione Luminescente,영롱한 수호물,Proteção Luminescente,Мерцающий оберег,冷光结界,冷光結界
 553763,Invasive Fungi,Invasive Pilze,Hongos invasores,Hongos invasivos,Champignon envahissant,Funghi Invasivi,공격적인 진균,Fungos Invasores,Инвазивные грибы,入侵的真菌,
-553793,Shield,Schild,Escudo,,Bouclier,,방패,Escudo,Щит,护盾,
+553793,Shield,Schild,Escudo,,Bouclier,Scudo,방패,Escudo,Щит,护盾,
 553804,Arden Lumber,Ardenholz,Madera de Ardenweald,Madera de Arden,Bois d’Arden,Legname di Arden,몽환 목재,Lenha de Ardena,Арденвельдская древесина,炽蓝木料,亞登木材
 553808,Gomphusta's Chest,Gomphustas Truhe,Cofre de Setáceo,Cofre de Gonfidista,Coffre de Chanterella,Forziere di Gomfusta,곰푸스타의 보관함,Baú de Gomphusta,Сундук Гомфусты,螺菌的宝箱,釘菇斯塔的箱子
 553818,Infinitely Mysterious Portal,Ewiges Mysteriöses Portal,Portal infinitamente misterioso,Portal infinitamente misterioso,Portail infiniment mystérieux,Portale Infinitamente Misterioso,무한한 수수께끼의 차원문,Portal Infinitamente Misterioso,Бесконечно таинственный портал,,無限神秘傳送門
@@ -27048,7 +27071,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 555879,Orb of Translocation,Translokationskugel,Orbe de traslado,Orbe de traslado,Orbe de transposition,Sfera di Traslocazione,순간이동의 보주,Orbe de Deslocamento,Сфера транслокации,传送宝珠,傳送之門
 555910,Flame of the Covenant,Flamme des Pakts,Llama de la curia,Llama del Pacto,Flamme du Concordat,Fiamma della Congrega,성약의 불길,Chama do Pacto,Пламя содружества,盟约之焰,誓盟之火
 555912,Flame of the Sunreavers,Flamme der Sonnenhäscher,Llama de los Atracasol,Llama de los los Atracasol,Flamme des Saccage-Soleil,Fiamma dei Predatori del Sole,선리버의 불길,Chama dos Fendessol,Пламя Похитителей Солнца,夺日者之焰,奪日者之火
-555937,Grappling Hook,Greifhaken,Gancho,,Grappin,Rampino,,Gancho de Escalada,Крюк,抓钩,繩鉤
+555937,Grappling Hook,Greifhaken,Gancho,Gancho de agarre,Grappin,Rampino,,Gancho de Escalada,Крюк,抓钩,繩鉤
 556076,Darkpine Lumber,Düsterkiefernholz,Madera de pinoscuro,,Bois de sombrepin,Legname di Pinoscuro,어둠소나무 목재,Lenha de Pinhonegro,Древесина темной сосны,黑松木料,暗松木材
 556121,Radiant Glowcap,Leuchtende Glühkappe,Fluochampiñón radiante,Fluochampiñón radiante,Chapeluisant radieux,Cappaluce Radioso,광휘의 초롱버섯,Chapéu-opalino Radiante,Сияющая огнешляпка,光耀亮顶蘑菇,聖輝白閃菇
 556259,Bonfire,Feuer,Fogata,Fogata,Feu de joie,Falò,화톳불,Fogueira,Большой костер,篝火,篝火
@@ -27285,6 +27308,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 569166,Midsummer Bonfire,Sonnenwendfreudenfeuer,Fogata del Solsticio de Verano,Fogata del Solsticio de Verano,Feu de joie du solstice d’été,Falò di Mezza Estate,한여름 축제 화톳불,Fogueira de Solstício,Костер Огненного солнцеворота,仲夏篝火,仲夏篝火
 569167,Midsummer Bonfire,Sonnenwendfreudenfeuer,Fogata del Solsticio de Verano,Fogata del Solsticio de Verano,Feu de joie du solstice d’été,Falò di Mezza Estate,한여름 축제 화톳불,Fogueira de Solstício,Костер Огненного солнцеворота,仲夏篝火,仲夏篝火
 569169,Midsummer Voidfire,Leerenfeuer des Sonnenwendfests,Fuego del Vacío del Solsticio de Verano,Fuego del Vacío del Solsticio de Verano,Feu du Vide du solstice d’été,Falò del Vuoto di Mezza Estate,한여름 축제 공허불꽃,Fogo do Caos de Solstício,Огонь Бездны Огненного солнцеворота,仲夏虚空之火,仲夏虛無之火
+569209,Candy Cane Gift Dispenser,,,,,,,,,,
 569408,Coldwind Lumber,Kaltwindholz,Madera vientofrío,Madera vientofrío,Bois de Vent-froid,Legname di Ventogelido,눈바람 목재,Lenha do Vento Frio,Морозная древесина,冷风木料,冷風木材
 569427,Waygate,Tor,Puerta,Portal,Portail d’accès,Portale di Traslocazione,차원문,Pórtico,Путевые врата,界门,甬道之門
 569722,Coldwind Lumber,Kaltwindholz,Madera vientofrío,Madera vientofrío,Bois de Vent-froid,Legname di Ventogelido,눈바람 목재,Lenha do Vento Frio,Морозная древесина,冷风木料,冷風木材
@@ -27430,7 +27454,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 571300,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,Polilla brillante,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
 571301,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,Polilla brillante,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
 571302,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,Polilla brillante,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
-571303,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
+571303,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,Polilla brillante,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
 571304,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,Polilla brillante,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
 571305,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,Polilla brillante,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
 571306,Glowing Moth,Leuchtende Motte,Polilla resplandeciente,Polilla brillante,Phalène luminescent,Falena Luminosa,빛나는 나방,Mariposa Brilhante,Светящийся мотылек,发光的飞蛾,發光蛾
@@ -27579,6 +27603,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 573086,Orb of Translocation,Translokationskugel,Orbe de traslado,Orbe de traslado,Orbe de transposition,Sfera di Traslocazione,순간이동의 보주,Orbe de Deslocamento,Сфера транслокации,传送宝珠,傳送之門
 573095,Reliquary's Lost Paint Supplies,Verlorene Malutensilien der Archäologischen Akademie,Suministros de pintura perdidos del Relicario,Suministros de pintura perdidos del Relicario,Fournitures de peinture perdues du Reliquaire,Materiali Perduti da Pittura del Reliquiario,성물회의 잃어버린 물감 보급품,Suprimentos de Tinta Perdidos do Relicário,Потерянные рисовальные принадлежности Реликвария,遗物厅丢失的绘画工具,聖匣的失落油漆補給品
 573141,Invasive Fungi,Invasive Pilze,Hongos invasores,Hongos invasivos,Champignon envahissant,Funghi Invasivi,공격적인 진균,Fungos Invasores,Инвазивные грибы,入侵的真菌,入侵的真菌
+573150,Return to Quillgrave,Nach Tintengrab zurückkehren,Volver a Tumbaspina,Regresar a Tumbapluma,Retourner à Plumetombe,Ritorno a Fossalieve,깃털무덤으로 귀환,Voltar para Penúria,Вернуться в Мертвословье,返回棘坟镇,返回羽筆之墓
 573307,Kemet's Simmering Cauldron,Kemets köchelnder Kessel,Caldera bullente de Kemet,Caldero hirviente de Kemet,Chaudron en ébullition de Kemet,Calderone Bollente di Kemet,케메트의 끓어 오르는 가마솥,Caldeirão Ebuliente de Kemet,Кипящий котел Кемета,科美特的炖煮大锅,克梅特的悶燒大鍋
 573350,Portal to Silverglade Refuge,Portal zur Silberwiesenzuflucht,Portal al Refugio Claro de Plata,Portal a Refugio Claroargento,Portail vers le refuge de Reflet-d’Argent,Portale per il Rifugio di Radargento,은빛숲 피난처로 통하는 차원문,Portal para Refúgio Clarargênteo,Портал в Приют Серебристой Поляны,通往银林避难所的传送门,銀林避難所傳送門
 573355,Portal to Bel'ameth,Portal nach Bel'ameth,Portal a Bel'ameth,Portal a Bel'ameth,Portail vers Bel’ameth,Portale per Bel'ameth,벨라메스로 통하는 차원문,Portal para Bel'ameth,Портал в Бел'амет,通往贝拉梅斯的传送门,貝拉梅斯傳送門
@@ -27824,7 +27849,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 584571,Undermine Mechanic's Hanging Lamp,Hängelampe des Mechanikers aus Lorenhall,Lámpara colgante de mecánico de Minahonda,,Lampe suspendue de mécanicien de Terremine,Lampada a Sospensione del Meccanico di Cavafonda,언더마인 정비사의 걸이식 등불,Lâmpada Suspensa do Mecânico da Inframina,Подвесная лампа механика Нижней Шахты,,幽坑城技師的掛燈
 584615,Ironwood Lumber,Eisenholz,Maderaférrea,Madera xiloférrea,Bois de bois-de-fer,Legname di Legnoduro,강철나무 목재,Lenha de Pau-ferro,Древесина железного дерева,,鐵木木材
 584668,Portal to Silvermoon City,Portal nach Silbermond,Portal a Ciudad de Lunargenta,Portal a Ciudad de Lunargenta,Portail vers Lune-d’Argent,Portale per Lunargenta,실버문으로 통하는 차원문,Portal para Luaprata,Портал в Луносвет,通往银月城的传送门,銀月城傳送門
-584694,Ironwood Lumber,Eisenholz,Maderaférrea,,Bois de bois-de-fer,Legname di Legnoduro,강철나무 목재,Lenha de Pau-ferro,Древесина железного дерева,,鐵木木材
+584694,Ironwood Lumber,Eisenholz,Maderaférrea,Madera xiloférrea,Bois de bois-de-fer,Legname di Legnoduro,강철나무 목재,Lenha de Pau-ferro,Древесина железного дерева,,鐵木木材
 584741,Forgotten Crypt,Vergessene Gruft,Cripta Olvidada,Cripta olvidada,Crypte oubliée,Cripta Dimenticata,잊힌 납골당,Cripta Esquecida,Забытый склеп,被遗忘的墓穴,被遺忘的墓穴
 584749,Amani Cart,Amanikarren,Carro Amani,Carreta amani,Chariot amani,Carretto degli Amani,아마니 수레,Carroça Amani,Аманийская тележка,阿曼尼货车,阿曼尼推車
 584750,Lost Page from Nostro's Compendium,Verlorene Seite aus Nostros Kompendium,Página perdida del compendio de Nostro,,Page perdue du guide de Nostro,Pagina Perduta del Compendio di Nostro,잃어버린 노스트로의 개론 책장,Página Perdida do Compêndio de Nostro,Потерянная страница из справочника Ностро,《诺斯特罗的屠龙技术纲要》的失落纸页,
@@ -27956,7 +27981,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 587696,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,Luogo del Tesoro,보물 위치,Local de Tesouro,Местонахождение сокровища,,
 587697,Treasure Location,Schatzfundort,Ubicación del tesoro,Ubicación de tesoro,Emplacement du trésor,Luogo del Tesoro,,,Местонахождение сокровища,,寶藏位置
 587698,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,Luogo del Tesoro,,,Местонахождение сокровища,,寶藏位置
-587699,Treasure Location,Schatzfundort,Ubicación del tesoro,Ubicación de tesoro,Emplacement du trésor,Luogo del Tesoro,보물 위치,,Местонахождение сокровища,,寶藏位置
+587699,Treasure Location,Schatzfundort,Ubicación del tesoro,Ubicación de tesoro,Emplacement du trésor,Luogo del Tesoro,보물 위치,,Местонахождение сокровища,宝藏位置,寶藏位置
 587700,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,Luogo del Tesoro,보물 위치,,Местонахождение сокровища,宝藏位置,寶藏位置
 587701,Treasure Location,Schatzfundort,Ubicación del tesoro,Ubicación de tesoro,Emplacement du trésor,Luogo del Tesoro,보물 위치,,Местонахождение сокровища,,
 587702,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,,,Local de Tesouro,Местонахождение сокровища,,寶藏位置
@@ -27989,7 +28014,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 587729,Treasure Location,Schatzfundort,Ubicación del tesoro,Ubicación de tesoro,Emplacement du trésor,Luogo del Tesoro,보물 위치,Local de Tesouro,Местонахождение сокровища,,
 587730,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,Luogo del Tesoro,,Local de Tesouro,Местонахождение сокровища,宝藏位置,
 587731,Treasure Location,Schatzfundort,Ubicación del tesoro,Ubicación de tesoro,Emplacement du trésor,Luogo del Tesoro,보물 위치,,Местонахождение сокровища,,寶藏位置
-587732,Treasure Location,Schatzfundort,,,Emplacement du trésor,Luogo del Tesoro,,,Местонахождение сокровища,,寶藏位置
+587732,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,Luogo del Tesoro,,,Местонахождение сокровища,,寶藏位置
 587733,Treasure Location,Schatzfundort,Ubicación del tesoro,Ubicación de tesoro,Emplacement du trésor,Luogo del Tesoro,,,Местонахождение сокровища,,寶藏位置
 587734,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,,보물 위치,Local de Tesouro,Местонахождение сокровища,,寶藏位置
 587735,Treasure Location,Schatzfundort,Ubicación del tesoro,,Emplacement du trésor,Luogo del Tesoro,보물 위치,,Местонахождение сокровища,,
@@ -28101,6 +28126,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 612937,Silvermoon Special,Silbermondspezial,Especial de Lunargenta,Especial de Lunargenta,Œuvre de Lune-d’Argent,Celebrità di Lunargenta,실버문 특수,Especial de Luaprata,Луносветская традиция,银月城特制,銀月城特製品
 613049,Loose Rock,Lockerer Stein,Roca suelta,Roca suelta,Rocher mobile,Roccia Smossa,바위 덩어리,Pedra Solta,Шаткий камень,松动的岩石,鬆脫的岩石
 613196,The Den Mailbox,Briefkasten der Höhle,Buzón del Cubil,El buzón del Cubil,Boîte aux lettres de la Tanière,Cassetta della Posta dell'Antro,소굴 우체통,Caixa de Correio do Covil,Почтовый ящик Логова,大巢穴邮箱,大巢穴郵箱
+613217,Retrieved Crumpled Present,,,,,,,,,,
 613242,Antique Nobleman's Signet Ring,Antiker Siegelring des Adligen,Anillo con sello antiguo de noble,Sello de noble antiguo,Chevalière antique de noble,Anello con Sigillo del Nobiluomo Antico,오래된 귀족의 인장 반지,Anel-sinete do Nobre Antigo,Антикварное кольцо-печатка аристократа,古老的贵族印戒,古老貴族璽戒
 613252,Triple-Locked Safebox,Dreifach verriegelte Truhe,Caja fuerte con triple cierre,Caja fuerte de triple cerrojo,Coffre-fort extra-fort,Cassetta di Sicurezza con Serratura Tripla,3중 잠금 안전함,Cofre com Tranca Tripla,Сейф с тремя замками,三道锁的保险箱,三重鎖保險箱
 613253,Barrel of Apples,Apfelfass,Barril de manzanas,Barril de manzanas,Tonneau de pommes,Barile di Mele,사과가 든 통,Barril de Maçãs,Бочка с яблоками,苹果桶,一桶蘋果
@@ -28223,7 +28249,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 616055,Forgotten Cache,Vergessene Truhe,Alijo olvidado,Alijo olvidado,Cache oubliée,Cassa Dimenticata,잊힌 보관함,Arca Esquecida,Забытый нефрит,被遗忘的宝箱,被遺忘的儲物箱
 616056,Orb of Translocation: Cloak & Capture Merchant Plaza,Translokationskugel: Verstecken & Fangen-Händlerplatz,Orbe de traslado: Plaza de Mercaderes de Sigilo y Captura,Orbe de traslado: Plaza de Mercaderes Sigilo y Secuestro,Orbe de transposition : place marchande – Capture et furtivité,Sfera di Traslocazione: Piazza del Mercante Nascondi e Cattura,순간이동의 보주: 은신과 포획 상인 광장,Orbe de Deslocamento: Praça do Comerciante de Camuflagem e Captura,"Сфера транслокации: торговая площадь ""Плащ и захват""",传送宝珠：隐匿与捕获市集广场,傳送之門：隱蔽與捕捉商人廣場
 616058,Radiant Echo?,Strahlendes Echo?,¿Eco radiante?,,Écho radieux ?,,광휘의 메아리?,,Сияющий отголосок?,,
-616072,Arcanist's Potion,,,,,,,,,,
+616072,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Зелье чародея,奥术师药水,秘法師藥水
 616093,Totally Normal Ordinary Armchair,Ganz gewöhnlicher herkömmlicher Sessel,Silla de lo más corriente y normal,Sillón común y corriente totalmente normal,Fauteuil tout ce qu’il y a de plus normal,Poltrona Completamente Normale,전적으로 평범하디 평범한 안락의자,Poltrona Comum Totalmente Normal,Совершенно нормальное простое кресло,再正常不过的普通扶手椅,平凡無奇的扶手椅
 616209,Lever,Hebel,Palanca,Palanca,Levier,Leva,지렛대,Alavanca,Рычаг,拉杆,拉桿
 616212,Radiant Echo?,,,,Écho radieux ?,,광휘의 메아리?,,,,
@@ -28738,6 +28764,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 629585,Tome of Reflection,,,,,,,,,,
 629595,Portal to Ohn'ahran Plains,Portal zu den Ebenen von Ohn'ahra,Portal a las Llanuras de Ohn'ahra,Portal a las Llanuras de Ohn'ahra,Portail vers les plaines d’Ohn’ahra,Portale per le Pianure di Ohn'ahra,온아라 평야로 통하는 차원문,Portal para a Chapada Ohn'ahrana,Портал на равнины Он'ары,通往欧恩哈拉平原的传送门,雍亞拉平原傳送門
 629603,Glistening Seed Bag,Funkelnder Saatsack,Bolsa de semillas reluciente,Bolsa de semillas reluciente,Sac de graines scintillant,Sacca di Semi Splendente,번뜩이는 씨앗 주머니,Bolsa de Sementes Brilhante,Блестящая сумка с семенами,闪烁的种子袋,發光種子袋
+629629,A Salvaged Gift,,,,,,,,,,
 629654,Portal to Orgrimmar,Portal nach Orgrimmar,Portal a Orgrimmar,,Portail vers Orgrimmar,,,,Портал в Оргриммар,,
 629655,Portal to Stormwind,Portal nach Sturmwind,,,Portail vers Hurlevent,,,Portal para Ventobravo,Портал в Штормград,,
 630572,Portal to Grief Spire,Portal zur Kummerspitze,Portal a la Aguja del Pesar,Portal a Aguja del Pesar,Portail vers la flèche du Deuil,Portale per la Guglia della Pena,비탄의 첨탑으로 통하는 차원문,Portal para o Pináculo da Mágoa,Портал в Шпиль Горя,通往哀痛尖塔的传送门,悲慟尖塔傳送門
@@ -28750,7 +28777,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 630961,Scouting Scope,Spähfernrohr,Mira de exploración,Mira de exploración,Télescope d’éclairage,Mirino da Ricognizione,정찰 조준경,Mira de Patrulha,Оптический прицел,侦察镜,偵察瞄準鏡
 631027,Bowl of Innards,Schale mit Innereien,Cuenco de entrañas,Cuenco de tripas,Coupe de tripes,Scodella d'Interiora,내장 그릇,Tigela de Vísceras,Миска с внутренностями,一碗内脏,一盆臟器
 631030,Pup Present,Welpengeschenk,,,Petit cadeau de chiot,,,,Подарок для щенка,,
-631254,Archaedas,,,,,,,,,,
+631254,Archaedas,Archaedas,Archaedas,Archaedas,Archaedas,Archaedas,아카에다스,Arkhaedas,Аркедас,阿扎达斯,阿札達斯
 631263,Cage Controls,Käfigsteuerung,Controles de jaula,Controles de la jaula,Commandes de cage,Controlli della Gabbia,우리 제어 장치,Controles da Jaula,Панель управления клеткой,牢笼控制器,籠子控制器
 631316,Troll Bones,Trollknochen,Huesos de trol,Huesos de trol,Ossements trolls,Ossa di Troll,트롤 뼈,Ossada de Troll,Кости тролля,巨魔骨头,食人妖骸骨
 631317,Leather Band,Lederband,Sortija de cuero,Collar de cuero,Bandeau en cuir,Fascia di Cuoio,가죽띠,Faixa de Couro,Кожаный обруч,皮革项圈,皮環
@@ -28776,7 +28803,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 639007,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT,12.0 Raid - Voidspire - Void Portal - ADT
 639065,Large Strongbox,Große Schließkassette,Caja fuerte grande,Caja fuerte grande,Grand coffre renforcé,Forziere Grande,커다란 금고,Caixa-forte Grande,Большой сейф,大型保险箱,大型保險箱
 639073,Snow Pile,Schneehaufen,Montón de nieve,Montón de nieve,Tas de neige,Mucchio di Neve,눈 무더기,Pilha de Neve,Куча снега,雪堆,雪堆
-639242,Tyr's Security Disc,,,,,,,,,,
+639242,Tyr's Security Disc,Tyrs Sicherheitsscheibe,Disco de seguridad de Tyr,Disco de seguridad de Tyr,Disque de sécurité de Tyr,Disco di Sicurezza di Tyr,티르의 보안 원반,Disco de Segurança de Tyr,Диск безопасности Тира,提尔的安保圆盘,提爾的安全圓盤
 639265,Orb of Translocation,Translokationskugel,Orbe de traslado,Orbe de traslado,Orbe de transposition,Sfera di Traslocazione,순간이동의 보주,Orbe de Deslocamento,Сфера транслокации,传送宝珠,傳送之門
 639266,Orb of Translocation,Translokationskugel,Orbe de traslado,Orbe de traslado,Orbe de transposition,Sfera di Traslocazione,순간이동의 보주,Orbe de Deslocamento,Сфера транслокации,传送宝珠,傳送之門
 639267,Loa Shrine,Schrein der Loa,Santuario de los loa,Santuario loa,Sanctuaire de Loa,Santuario dei Loa,로아 제단,Santuário dos Loas,Святилище лоа,洛阿神龛,羅亞聖壇
@@ -28832,12 +28859,12 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 641507,Cage Controls,Käfigsteuerung,Controles de jaula,Controles de la jaula,Commandes de cage,Controlli della Gabbia,우리 제어 장치,Controles da Jaula,Панель управления клеткой,牢笼控制器,籠子控制器
 641546,Pup Treat,Welpenleckerli,Chuchería para cachorros,Chuchería para mascotas,Friandise pour chiot,Dolcetto per Cucciolo,강아지 간식,Petisco para Filhotes,Лакомство для щенка,幼崽零食,幼犬點心
 641565,Faintly Glowing Gem,Schwach leuchtender Edelstein,Gema con resplandor tenue,Gema con resplandor tenue,Gemme légèrement luminescente,Gemma Debolmente Luminosa,희미하게 빛나는 보석,Gema Levemente Faiscante,Тускло блестящий самоцвет,散发微光的宝石,微微發光的寶石
-641669,Archivum Data Disc,,,,,,,,,,
+641669,Archivum Data Disc,Datenscheibe des Archivums,Disco de datos de El Archivum,,Disque de données de l’Archivum,Disco dati dell'Archivum,,,Диск доступа к Архиву,档案馆数据圆盘,
 641729,Portal to Falconwing Square,Portal zum Falkenplatz,Portal a la Plaza Alalcón,Portal a Plaza Alalcón,Portail vers la place de l’Épervier,Portale per Piazza del Falco,매날개 광장으로 통하는 차원문,Portal para a Praça Asa do Falcão,Портал на площадь Соколиных Крыльев,通往鹰翼广场的传送门,獵鷹之翼廣場傳送門
 641790,Rough Barricade,Grobe Barrikade,Barricada tosca,Barricada burda,Barricade irrégulière,Barricata Abbozzata,투박한 방벽,Barricada Improvisada,Грубо сколоченная баррикада,简陋的路障,粗糙的路障
 641800,Ancient Acolyte Scroll,Uralte Schriftrolle des Akolythen,Pergamino de acólito antiguo,Pergamino de acólito antiguo,Parchemin d’acolyte antique,Antica Pergamena dell'Accolito,고대 수행사제 두루마리,Pergaminho Ancestral do Acólito,Древний свиток послушника,远古助祭卷轴,遠古侍僧卷軸
-641844,Reply-Code Alpha,,,,,,,,,,
-641852,Portal to Dalaran,,,,,,,,,,
+641844,Reply-Code Alpha,Antwortcode Alpha,Código de respuesta Alfa,,Code-réponse Alpha,Codice di Risposta Alfa,,,"Код отклика ""Альфа""",回复代码阿尔法,
+641852,Portal to Dalaran,Portal nach Dalaran,Portal a Dalaran,,Portail vers Dalaran,Portale per Dalaran,,,Портал в Даларан,通往达拉然的传送门,
 641968,Plaque,Plakette,Placa,Placa,Plaque,Placca,명판,Placa,Табличка,铭牌,牌匾
 641984,Crumbling Urn,Bröckelnde Urne,Urna medio deshecha,Urna ruinosa,Urne croulante,Urna Fatiscente,바스러지는 항아리,Urna aos Pedaços,Хрупкая урна,破碎的骨灰瓮,碎裂的甕
 642021,A Tarnished Amani Glaive,Eine befleckte Amanigleve,Guja Amani deslustrada,Una guja amani deslustrada,Un glaive amani terni,Lama Rovinata degli Amani,빛바랜 아마니 전투검,Uma Glaive Amani Manchada,Потускневшая аманийская глефа,失去光泽的阿曼尼战刃,晦暗阿曼尼戰刃
@@ -28891,7 +28918,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 642786,Zul'jan's Stash,Zul'jans Truhe,Alijo de Zul'jan,Alijo de Zul'jan,Planque de Zul’jan,Scorta di Zul'jan,줄잔의 비축품,Estoque de Zul'jan,Тайник Зул'джана,祖尔加的储藏箱,祖爾詹的儲物箱
 642820,Incense,Räucherwerk,Incienso,Incienso,Encens,Incenso,향,Incenso,Благовония,熏香,薰香
 642828,Incense,Räucherwerk,Incienso,Incienso,Encens,Incenso,향,Incenso,Благовония,熏香,薰香
-642847,Coreway Gate,,,,,,,,,,
+642847,Coreway Gate,Kernwegtor,Puerta de la Vía del Núcleo,Puerta de Paso Horadado,Portail de la galerie Primaire,Cancello dell'Arteria del Nucleo,중심로 관문,Portão do Duto Central,Ворота Артерии,心核隧途大门,地心通途大門
 642938,Amani Sarcophagus,Sarkophag der Amani,Sarcófago Amani,Sarcófago amani,Sarcophage amani,Sarcofago degli Amani,아마니 석관,Sarcófago Amani,Аманийский саркофаг,阿曼尼石棺,阿曼尼石棺
 642963,Clutch Portal,Gelegeportal,Portal de nidada,Portal por cerrarse,Portail de la couvée,Portale per l'Ammasso,산란무리 차원문,Portal da Ninhada,Портал к кладке,卵簇传送门,窩巢傳送門
 642979,Exit Portal,Ausgangsportal,Portal de salida,Portal de salida,Portail de sortie,Portale di Uscita,차원문 출구,Portal de Saída,Портал выхода,撤退传送门,離開傳送門
@@ -28909,9 +28936,9 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 644794,Rotleaf Bush,Faulblattstrauch,Arbusto de pudrehojas,,Buisson de putrifeuilles,,썩은잎 덤불,Arbusto de Putrifólia,Гнилолистный куст,腐叶灌木,腐葉叢
 644813,Smoldering Incense,Schwelendes Räucherwerk,Incienso humeante,Incienso llameante,Encens fumant,Incenso Fumante,타들어가는 향,Incenso Fumegante,Курящиеся благовония,焖燃的熏香,悶燃薰香
 644835,Stolen Artifacts,Gestohlene Artefakte,Artefactos robados,Artefactos robados,Artéfacts volés,Manufatti Rubati,도난당한 유물,Artefatos Roubados,Украденные артефакты,失窃的神器,偷來的神器
-644925,Failsafe Waygate,,,,,,,,,,
+644925,Failsafe Waygate,Sicherungstor,Puerta de resguardo,Portal infalible,Portail d’accès de secours,Portale di Traslocazione Salvavita,안전장치 차원문,Pórtico de Emergência,Резервные путевые врата,应急界门,故障防護甬道之門
 645159,Undisturbed Sarcophagus,Unberührter Sarkophag,Sarcófago intacto,Sarcófago no perturbado,Sarcophage intact,Sarcofago Indisturbato,손대지 않은 석관,Sarcófago Inviolado,Нетронутый саркофаг,未受惊扰的石棺,未受侵擾的石棺
-645174,Waygate,,,,,,,,,,
+645174,Waygate,Tor,Puerta,Portal,Portail d’accès,Portale di Traslocazione,차원문,Pórtico,Путевые врата,界门,甬道之門
 645181,Exquisite Treasure,Exquisiter Schatz,Tesoro exquisito,Tesoro maravilloso,Trésor exquis,Tesoro Splendido,진귀한 보물,Tesouro Requintado,Изысканное сокровище,绝美宝藏,精緻寶藏
 645182,Crystalline Treasure,Kristalliner Schatz,Tesoro cristalino,Tesoro cristalino,Trésor cristallin,Tesoro Cristallino,결정화된 보물,Tesouro Cristalino,Кристаллическое сокровище,晶灿宝藏,晶化寶藏
 645183,Ethereal Treasure,Astraler Schatz,Tesoro etéreo,Tesoro etéreo,Trésor éthérien,Tesoro Etereo,실체 없는 보물,Tesouro Etéreo,Эфемерное сокровище,虚灵宝藏,以太寶藏
@@ -29092,12 +29119,32 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 652337,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01,12TR_Amani_Special_StatueEyes_Right01
 652338,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01,12TR_Amani_Special_StatueEyes_Left01
 652366,Envenomated Copper,Vergiftetes Kupfer,Cobre envenenado,Cobre envenenado,Cuivre envenimé,Rame Venefico,맹독 깃든 구리,Cobre Empeçonhado,Отравленная медь,涂毒铜矿石,毒化紅銅
+652369,Hazy Bottle,Nebelhafte Flasche,Botella empañada,Botella opaca,Bouteille opaque,Bottiglia Offuscata,희끄무레한 병,Garrafa de Zonzeira,Помутневшая бутылка,朦胧之瓶,朦朧瓶子
 652399,Venomous Salve,Giftige Salbe,Bálsamo venenoso,Bálsamo venenoso,Baume toxique,Pomata Velenosa,맹독 연고,Bálsamo Peçonhento,Ядовитый бальзам,烈毒药膏,劇毒藥膏
 652448,Fungal Processor,Pilzverarbeiter,Procesadora fúngica,Procesador fúngico,Appareil de traitement fongique,Processore Fungino,진균 처리 장치,Processador Fúngico,Переработчик грибов,真菌处理器,真菌處理器
 652477,Warded Lockbox,Geschützte Schließkassette,Arcón resguardado,Arcón protegido,Coffret protégé,Scrigno Protetto,수호 금고,Caixa-forte Protegida,Защищенный сейф,结界锁箱,受保護帶鎖箱
 652482,Ossified Relic,Verknöchertes Relikt,Reliquia osificada,Reliquia osificada,Relique ossifiée,Reliquia Ossificata,골화 성물,Relíquia Ossificada,Окостеневшая реликвия,骨化圣物,骨化聖物
 652562,Bottled Spirits,Flaschengeister,Licores embotellados,Espíritus embotellados,Esprits en bouteille,Spiriti Imbottigliati,병에 담긴 영혼,Espíritos Engarrafados,Духи в бутылке,瓶装精魂,瓶裝靈魂
 652569,Forgotten Alchemy,Vergessene Alchemie,Alquimia olvidada,Alquimia olvidada,Alchimie oubliée,Alchimia Dimenticata,잊힌 연금술,Alquimia Esquecida,Забытая алхимия,被遗忘的炼金术,被遺忘的鍊金術
+652625,Pungent Brew,Stinkendes Gebräu,Cerveza acre,Cerveza acre,Mixture âcre,Miscela Pungente,톡 쏘는 혼합물,Preparo Pungente,Жгучий отвар,刺鼻佳酿,刺鼻烈酒
+652627,Bubbling Elixir,Blubberndes Elixier,Elixir burbujeante,Elixir burbujeante,Élixir bouillonnant,Elisir Ribollente,보글거리는 비약,Elixir Borbulhante,Булькающий эликсир,冒泡药剂,冒泡藥劑
+652628,Viscous Tincture,Zähflüssige Tinktur,Tintura viscosa,Tintura viscosa,Teinture visqueuse,Tintura Viscosa,농밀한 약제,Tintura Viscosa,Вязкая настойка,黏稠酊剂,黏稠酊劑
+652629,Cloudy Elixir,Trübes Elixier,Elixir nebuloso,Elixir nublado,Élixir trouble,Elisir Torbido,흐릿한 비약,Elixir Neblinoso,Мутный эликсир,浑浊药剂,混濁藥劑
+652630,Clotted Liquid,Geronnene Flüssigkeit,Líquido coagulado,Líquido coagulado,Liquide coagulé,Liquido Coagulato,응고된 액체,Líquido Coagulado,Сгустившаяся жидкость,凝结液体,凝結液體
+652631,Smoky Draught,Rauchiges Gebräu,Cerveza ahumada,Jarabe humeante,Breuvage enfumé,Fiasca Fumosa,희뿌연 비약,Tisana Fumegante,Дымчатое снадобье,冒烟饮剂,冒煙藥劑
+652632,Glowing Flask,Leuchtendes Fläschchen,Frasco brillante,Frasco brillante,Flacon rayonnant,Tonico Luminoso,반짝이는 영약,Frasco Brilhante,Светящийся настой,辉光合剂,發光精煉藥劑
+652633,Weathered Flask,Verwittertes Fläschchen,Frasco desgastado,Frasco deteriorado,Flacon ébréché,Borraccia Logora,마모된 영약,Frasco Desgastado,Выцветший настой,陈旧合剂,陳舊精煉藥劑
+652634,Fuming Vial,Rauchende Phiole,Vial humeante,Vial humeante,Fiole fumante,Fiala Fumante,연기를 뿜는 약병,Ampola Fumegante,Дымящийся флакон,萦烟小瓶,濃臭瓶子
+652635,Waxy Phial,Wächserne Phiole,Ampolla cerosa,Ampolla de cera,Flasque lustrée,Fiala Cerosa,번들거리는 약병,Cera com Cera,Вощеный флакон,蜡质瓶剂,蠟質藥瓶
+652636,Murky Phial,Mysteriöse Phiole,Ampolla turbia,Ampolla turbia,Flasque boueuse,Fiala Fosca,탁한 약병,Tubo Turvo,Помутневший флакон,浑浊瓶剂,污濁藥瓶
+652637,Milky Brew,Milchiges Gebräu,Cerveza lechosa,Brebaje lechoso,Mixture laiteuse,Miscela Lattiginosa,우윳빛 혼합물,Preparo Leitoso,Молочный отвар,乳白佳酿,乳白烈酒
+652638,Pallid Vial,Blasse Phiole,Vial pálido,Vial pálido,Flacon blafard,Fiala Pallida,창백한 약병,Ampola Pálida,Бесцветный флакон,苍白瓶剂,蒼白的瓶子
+652639,Brackish Liquid,Brackflüssigkeit,Líquido salobre,Líquido salobre,Liquide saumâtre,Liquido Salmastro,소금기 어린 액체,Líquido Salobro,Солоноватая жидкость,,淡海液體
+652640,Luminous Tincture,Leuchtende Tinktur,Tintura luminosa,Tintura luminosa,Teinture lumineuse,Tintura Luminosa,영롱한 약제,Tintura Luminosa,Сияющая настойка,,發光酊劑
+652641,Foaming Draught,Schäumendes Gebräu,Jarabe espumeante,Jarabe espumoso,Breuvage mousseux,Fiasca Schiumante,거품 이는 비약,Tisana Espumante,Пенистое снадобье,起泡饮剂,起泡藥劑
+652642,Glowing Flask,Leuchtendes Fläschchen,Frasco brillante,Frasco brillante,Flacon rayonnant,Tonico Luminoso,반짝이는 영약,Frasco Brilhante,Светящееся снадобье,辉光合剂,發光精煉藥劑
+652644,Mysterious Potion,Mysteriöser Trank,Poción misteriosa,Poción misteriosa,Potion mystérieuse,Pozione Enigmatica,수수께끼의 물약,Poção Misteriosa,Загадочное зелье,神秘药水,神秘藥水
+652645,Tarnished Bottle,Befleckte Flasche,Botella deslustrada,Botella deslustrada,Bouteille ternie,Bottiglia Annerita,빛바랜 병,Garrafa Manchada,Потускневшая бутылка,黯淡之瓶,黯淡的瓶子
 652674,Tomb Exit,Grabausgang,Salida de la tumba,Salida de la tumba,Sortie de la tombe,Uscita dalla Tomba,무덤 출구,Saída da Tumba,Выход из гробницы,陵墓出口,墓穴出口
 652705,Soulguide Charm,Seelenführeramulett,Talismán de guía de almas,Talismán de guía de almas,Charme guidesprit,Talismano della Guida dell'Anima,영혼인도 부적,Patuá Guia-almas,Талисман проводника душ,引魂护符,靈魂嚮導符咒
 652974,Ice Hole,,,,,,,,,冰洞,
@@ -29130,7 +29177,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 654147,Torrential Gorgerswarm,Strömender Fresserschwarm,Enjambre de engullidores torrencial,Enjambre de atiborradores torrencial,Banc de goinfres torrentiel,Bancoingordo Torrenziale,거센 포식무리,Enxame de Engolidor Torrencial,Стая потоковых проглотов,洪流吞噬者虫群,奔流噬群
 654148,Waxy Lump,Wachsstück,Pegote de cera,,Tas de cire,,,Caroço de Cera,Восковой комок,蜡团,
 654250,Mound of Dirt,Erdhaufen,Montón de tierra,Túmulo de barro,Monticule de poussière,Mucchio di Terra,흙무더기,Montículo de Terra,Куча грязи,泥土堆,一堆泥土
-654406,Portal to Dornogal,,,,,,,,,,
+654406,Portal to Dornogal,Portal nach Dornogal,Portal a Dornogal,Portal a Dornogal,Portail vers Dornogal,Portale per Dornogal,도르노갈로 통하는 차원문,Portal para Dornogal,Портал в Дорногал,通往多恩诺嘉尔的传送门,多恩諾加傳送門
 654422,Energized Crystal Conductor,Energiegeladener Kristallleiter,Conductor de cristal energizado,Conductor de cristal energizado,Conducteur de cristal énergisé,Cristallo Conduttore Energizzato,충만한 수정 전도체,Condutor de Cristais Energizados,Заряженный хрустальный громоотвод,充能的水晶导体,充能水晶導體
 654497,Energized Crystal Conductor,Energiegeladener Kristallleiter,Conductor de cristal energizado,Conductor de cristal energizado,Conducteur de cristal énergisé,Cristallo Conduttore Energizzato,충만한 수정 전도체,Condutor de Cristais Energizados,Заряженный хрустальный громоотвод,充能的水晶导体,充能水晶導體
 654586,Worn Tablet,Abgenutzte Tafel,Tablilla desgastada,Tablilla desgastada,Tablette usée,Tavoletta Consunta,마모된 서판,Tabuleta Desgastada,Потрепанная табличка,磨损的石板,磨損的石板
@@ -29160,13 +29207,13 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 655271,Hal'hadar Pocket-Storage,Taschenlager der Hal'hadar,Almacenamiento de bolsillo Hal'hadar,Almacenamiento de bolsillo hal'hadar,Stockage de poche hal’hadar,Stoccaggio Portatile degli Hal'hadar,할하다르 휴대용 저장소,Armazenabolso Hal'hadar,Хал'хадарское мини-хранилище,哈尔哈达尔口袋仓库,赫哈達儲物口袋
 655349,Forgotten Altar,Vergessener Altar,Altar olvidado,Altar olvidado,Autel oublié,Altare Dimenticato,잊힌 제단,Altar Esquecido,Забытый алтарь,被遗忘的祭坛,被遺忘的祭壇
 655487,Amani Cornucopia,Füllhorn der Amani,Cornucopia Amani,Cornucopia amani,Corne d’abondance amani,,,Cornucópia Amani,Аманийское изобилие,,阿曼尼豐饒盛宴
-655488,Feast of Knowledge,Festmahl des Wissens,Festín de conocimiento,Festín del conocimiento,Festin de connaissance,Banchetto della Conoscenza,,Banquete de Conhecimento,Пир знаний,,知識盛宴
+655488,Feast of Knowledge,Festmahl des Wissens,Festín de conocimiento,Festín del conocimiento,Festin de connaissance,Banchetto della Conoscenza,지식의 잔칫상,Banquete de Conhecimento,Пир знаний,知识盛宴,知識盛宴
 655489,Loa's Gathering,Sammlung des Loas,Cosecha de loa,Congregación de los loa,Cueillette des Loas,Raccolto dei Loa,,Coleta dos Loas,Собрание лоа,,
-655491,Hearty Amani Cornucopia,Herzhaftes Füllhorn der Amani,Cornucopia Amani copiosa,Cornucopia amani abundante,Corne d’abondance amani copieuse,,든든한 아마니 풍요의 뿔,Cornucópia Amani Substancial,Сытное аманийское изобилие,,
-655492,Hearty Feast of Knowledge,Herzhaftes Festmahl des Wissens,Festín de conocimiento copioso,Festín del conocimiento abundante,Festin de connaissance copieux,,,Banquete de Conhecimento Substancial,Сытный пир знаний,,
-655493,Hearty Loa's Gathering,Herzhafte Sammlung des Loas,,,Cueillette des Loas copieuse,Raccolto dei Loa Abbondante,든든한 로아의 모둠상,Coleta dos Loas Substancial,Сытное собрание лоа,,澎湃羅亞集結
+655491,Hearty Amani Cornucopia,Herzhaftes Füllhorn der Amani,Cornucopia Amani copiosa,Cornucopia amani abundante,Corne d’abondance amani copieuse,,든든한 아마니 풍요의 뿔,Cornucópia Amani Substancial,Сытное аманийское изобилие,丰盛的阿曼尼丰饶角,
+655492,Hearty Feast of Knowledge,Herzhaftes Festmahl des Wissens,Festín de conocimiento copioso,Festín del conocimiento abundante,Festin de connaissance copieux,Banchetto della Conoscenza Abbondante,,Banquete de Conhecimento Substancial,Сытный пир знаний,,
+655493,Hearty Loa's Gathering,Herzhafte Sammlung des Loas,,,Cueillette des Loas copieuse,Raccolto dei Loa Abbondante,든든한 로아의 모둠상,Coleta dos Loas Substancial,Сытное собрание лоа,丰盛的神灵聚会,澎湃羅亞集結
 655499,Stack of Coins,Stapel Münzen,Montón de monedas,Montón de monedas,Pile de pièces,,,Pilha de Moedas,Горка монет,叠放的硬币,一疊硬幣
-655555,Tyr's Security Disc,,,,,,,,,,
+655555,Tyr's Security Disc,Tyrs Sicherheitsscheibe,Disco de seguridad de Tyr,Disco de seguridad de Tyr,Disque de sécurité de Tyr,Disco di Sicurezza di Tyr,티르의 보안 원반,Disco de Segurança de Tyr,Диск безопасности Тира,提尔的安保圆盘,提爾的安全圓盤
 655738,Nullframe Holoprint,Holodruck: Nullpanzerung,Holoplano de ensamblaje nulo,,Impression holographique d’exossature néantine,Oloimpronta dalla Corazza Nulla,무위전투복 홀로그램 출력물,,Голографический чертеж нуль-панциря,虚无机甲全息投影,空無機甲全像圖
 655890,Bubbling Beryl,Blubbernder Beryll,Berilo burbujeante,Berilo burbujeante,Béryl bouillonnant,Berillo Ribollente,부글거리는 녹주어,Berilo Borbulhante,Бурлящий берилл,冒泡绿柱石,冒泡綠柱魚群
 655891,Willow Sea,Seeweide,Mar sauce,Cardumen gorgonia,Eau saulée,Salicina Marina,버들의 바다,Mar de Salgueiro,Коралловое море,海柳,柳海魚群
@@ -29202,7 +29249,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 656192,Lightforged Beacon,Lichtgeschmiedetes Signal,Baliza forjada por la Luz,Faro templeluz,Balise sancteforge,Dislocatore Forgialuce,빛벼림 신호기,Sinalizador Forjado a Luz,Маяк озаренных,光铸道标,光鑄信標
 656235,Anvil,Amboss,Yunque,Yunque,Enclume,Incudine,모루,Bigorna,Наковальня,铁砧,鐵砧
 656238,Ceremonial Drum,Zeremonielle Trommel,Tambor ceremonial,Tambor ceremonial,Tambour de cérémonie,Tamburo Cerimoniale,의식용 북,Tambor Cerimonial,Ритуальный барабан,仪式用鼓,儀祭之鼓
-656264,Mysterious Potion,,,,,,,,,,
+656264,Mysterious Potion,Mysteriöser Trank,Poción misteriosa,Poción misteriosa,Potion mystérieuse,Pozione Enigmatica,수수께끼의 물약,Poção Misteriosa,Загадочное зелье,神秘药水,神秘藥水
 656268,Void Particle Rift,Leerenpartikelriss,Falla de partículas de Vacío,,Faille de particules du Vide,Fenditura di Particelle del Vuoto,공허 입자 균열,Fissura de Partículas do Caos,Разлом частиц Бездны,虚空粒子裂隙,虛無粒子裂隙
 656382,Bar Tab Barrel,,Barril de la cuenta,Barril de la cuenta del bar,,,,Barril na Conta,,,
 656389,Bar Tab Barrel,,Barril de la cuenta,,,,,Barril na Conta,,,
@@ -29308,7 +29355,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 660678,Crate of Bombs,Kiste mit Bomben,Cajón de bombas,Cajón de bombas,Caisse de bombes,Cassa di Bombe,폭탄 상자,Caixote de Bombas,Ящик с бомбами,炸弹箱,一箱炸彈
 660683,Relic Raider Lockpicks,Dietriche der Relikträuber,Ganzúas de asaltante de reliquias,Ganzúas de asaltante de reliquia,Rossignols des pille-reliques,Grimaldelli dei Saccheggiatori di Reliquie,성물 약탈자 자물쇠따개,Gazuas dos Saqueadores de Relíquias,Отмычки расхитителей реликвий,遗物劫掠者开锁器,聖物劫掠者開鎖工具
 660684,Relic Raider Excavator,Ausgräber der Relikträuber,Excavadora de asaltante de reliquias,Excavadora de asaltante de reliquia,Excavateur des pille-reliques,Scavatore dei Saccheggiatori di Reliquie,성물 약탈자 발굴기,Escavadora dos Saqueadores de Relíquias,Землекоп расхитителей реликвий,遗物劫掠者挖掘者,聖物劫掠者挖掘機
-660687,Relic Raider Grapple,Greifhaken der Relikträuber,Gancho de asaltante de reliquias,Agarre de asaltante de reliquia,Grappin des pille-reliques,Gancio dei Saccheggiatori di Reliquie,,,Крюк расхитителей реликвий,遗物劫掠者抓钩,聖物劫掠者爪鉤
+660687,Relic Raider Grapple,Greifhaken der Relikträuber,Gancho de asaltante de reliquias,Agarre de asaltante de reliquia,Grappin des pille-reliques,Gancio dei Saccheggiatori di Reliquie,,Gancho dos Saqueadores de Relíquias,Крюк расхитителей реликвий,遗物劫掠者抓钩,聖物劫掠者爪鉤
 660735,Mysterious Corpse,Mysteriöse Leiche,Cadáver misterioso,,Cadavre mystérieux,Cadavere Misterioso,수수께끼의 시체,Cadáver Misterioso,Загадочный труп,神秘的尸骸,神秘屍體
 660740,Bloody Table,Blutiger Tisch,Mesa sangrienta,,Table ensanglantée,Tavolo Insanguinato,피투성이 탁자,Mesa Ensanguentada,Окровавленный стол,血迹斑斑的桌子,血淋淋的桌子
 660741,Bone Pile,Knochenhaufen,Montón de huesos,,Tas d’os,Cumulo d'Ossa,뼈 무더기,Pilha de Ossos,Груда костей,骨堆,骨堆
@@ -29428,7 +29475,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 669318,Survival Journals,Überlebenstagebücher,Diarios de supervivencia,Diarios de supervivencia,Journaux de survie,Diari di Sopravvivenza,생존 일지,Diários de Sobrevivência,Дневники выживания,生存日志,生存日誌
 669320,Profaned Plaque,Entweihte Plakette,Placa profanada,Placa profanada,Plaque profanée,Placca Profanata,더럽혀진 명판,Placa Profanada,Оскверненная табличка,被亵渎的铭牌,褻瀆飾板
 670349,Vile Venom,Abscheuliches Gift,Veneno vil,Veneno vil,Venin infâme,Veleno Vile,부정한 맹독,Peçonha Torpe,Гадкий яд,恶毒之液,邪惡毒液
-670350,Cursed Oddity,Verfluchte Kuriosität,Rareza maldita,Rareza maldita,Curiosité maudite,Stranezza Maledetta,저주받은 진귀품,Esquisitices Amaldiçoadas,Проклятая диковинка,受诅珍玩,詛咒奇物
+670350,Cursed Oddity,Verfluchte Kuriosität,Rareza maldita,Rareza maldita,Curiosité maudite,Stranezza Maledetta,저주받은 진귀품,Esquisitices Amaldiçoadas,Проклятая диковинка,受诅奇异钓点,詛咒奇物
 670351,Viscous Venom,Zähflüssiges Toxin,Veneno viscoso,Veneno viscoso,Venin visqueux,Veleno Vischioso,점성 맹독,Peçonha Viscosa,Вязкий яд,粘稠毒液,黏稠毒液
 670411,Clutch Portal,Gelegeportal,,,Portail de la couvée,,,,Портал к кладке,,窩巢傳送門
 670429,Mailbox,Briefkasten,Buzón,Buzón,Boîte aux lettres,Cassetta della Posta,우체통,Caixa de Correio,Почтовый ящик,邮箱,郵箱
@@ -29511,7 +29558,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 673987,Enter Nalorakk's Rest,Betretet Nalorakks Ruh,Entra en el Descanso de Nalorakk,,Entrer dans le Repos de Nalorakk,Ingresso per il Riposo di Nalorakk,날로라크의 안식처 입장,Entrar no Repouso de Nalorakk,Войти в приют Налоракка,,進入納羅拉克之憩
 673988,Enter the Cave Towers,Betretet die Höhlentürme,Entrada a las Torres de la Cueva,Entrar a Las Torres de la Cueva,Entrer dans la grotte aux Tours,Ingresso nelle Torri della Caverna,동굴 탑 입장,Entrar nas Torres Cavernosas,Войти в пещерные башни,,進入洞穴高塔
 673994,Jan'alai Tear,Jan'alais Riss,Lágrima de Jan'alai,Lágrima de Jan'alai,Larme de Jan’alai,Lacrima di Jan'alai,,Lágrima de Jan'alai,Слеза Джан'алай,,賈納雷之淚
-674108,Nomad's Campfire Grill,Lagerfeuergrill des Nomaden,,,,,,,Гриль для костра кочевника,,
+674108,Nomad's Campfire Grill,Lagerfeuergrill des Nomaden,,,Grille pour feu de camp de nomade,,,,Гриль для костра кочевника,,
 674112,Vulpera Postbox,Vulpera-Briefkasten,Buzón vulpera,,Boîte aux lettres vulpérine,,,,,,
 674118,Anima-Powered Kyrian Oven,Anima-betriebener kyrianischer Ofen,,,Four kyrian à anima,,,,,,
 674181,Portal Out,Portal nach draußen,Portal al exterior,Portal de salida,Portail de sortie,Portale d'Uscita,바깥으로 통하는 차원문,Portal de Saída,Портал на выход,外出传送门,傳送離開
@@ -29524,7 +29571,7 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 675077,Portal to Magisters' Terrace,Portal zur Terrasse der Magister,Portal al Bancal del Magister,Portal al Bancal del Magister,Portail vers la terrasse des Magistères,Portale per la Terrazza dei Magistri,마법학자의 정원으로 통하는 차원문,Portal para o Terraço dos Magísteres,Портал на террасу Магистров,通往魔导师平台的传送门,博學者殿堂傳送門
 675089,Portal to Silvermoon City,Portal nach Silbermond,Portal a la Ciudad de Lunargenta,Portal a Ciudad de Lunargenta,Portail vers Lune-d’Argent,Portale per Lunargenta,실버문으로 통하는 차원문,Portal para Luaprata,Портал в Луносвет,通往银月城的传送门,銀月城傳送門
 675629,Broken Urn,Zerbrochene Urne,Urna rota,Urna rota,Urne brisée,Urna Rotta,깨진 단지,Urna Quebrada,Разбитая урна,破损的瓮,破損的甕
-675666,Amani Open Fire Grill,,Parrilla abierta Amani,,Grill amani à foyer ouvert,,,,,,
+675666,Amani Open Fire Grill,Offener Amanigrill,Parrilla abierta Amani,,Grill amani à foyer ouvert,,,,Аманийский гриль на открытом огне,,
 675766,Lightforged Control Console,Lichtgeschmiedete Steuerkonsole,,,Console de contrôle sancteforge,,,,,,
 675778,Funerary Urn,Graburne,Urna funeraria,,Urne funéraire,Urna Sepolcrale,장례 단지,Urna Funerária,Погребальная урна,,骨灰罈
 675782,Lightforged Recall Beacon,,,,,,,,,,
@@ -29600,14 +29647,14 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 679038,Mural,Wandbild,Mural,Mural,Fresque,Murale,벽화,Mural,Роспись,墙绘,壁畫
 679039,Mural,Wandbild,Mural,Mural,Fresque,Murale,벽화,Mural,Роспись,墙绘,壁畫
 679040,Mural,Wandbild,Mural,Mural,Fresque,Murale,벽화,Mural,Роспись,墙绘,壁畫
-679169,Front Door,,,,,,,,,,
+679169,Front Door,Vordertür,,,Porte d’entrée,,,,Парадная дверь,,
 679402,Filled Candy Bucket,Voller Eimer mit Süßigkeiten,Cubo lleno de caramelos,Cubo lleno de caramelos,Seau de bonbons rempli,,가득 찬 사탕 바구니,Balde de Doces Cheio,Наполненный кулек конфет,盛满糖果的糖罐,裝滿的糖果桶
 687987,Portal to Zuldazar,Portal nach Zuldazar,Portal a Zuldazar,,Portail vers Zuldazar,,,,Портал в Зулдазар,,
 688376,Ula'tek's Ruin,Ula'teks Untergang,Ruina de Ula'tek,Ruina de Ula'tek,Ruine d’Ula’tek,Rovina di Ula'tek,울라텍의 폐허,Ruína de Ula'tek,Останки Ула'тек,乌拉特克的遗物箱,烏拉特克廢墟
-688386,The Curse of Darkhaven,,,,,,,,,,
-689202,The Tales of Greenthistle Wood,,,,,,,,,,
-689203,Greywake's Expedition,,,,,,,,,,
-689204,The Fae Court,,,,,,,,,,
+688386,The Curse of Darkhaven,Der Fluch von Dunkelhafen,La maldición de Refugioscuro,La maldición de Amparo Umbrío,La malédiction de Sombrehavre,La Maledizione di Lidoscuro,어둠안식처의 저주,A Maldição do Retiro Sombrio,Проклятие Темного Приюта,《暗湾镇的诅咒》,暗隱村的詛咒
+689202,The Tales of Greenthistle Wood,Die Geschichten des Gründistelwaldes,Las historias del Bosque de Cardoverde,Los relatos del Bosque de Cardoverde,Les récits du bois de Verchardon,Storie del Bosco Cardoverde,초록엉겅퀴 숲의 이야기,As Lendas da Mata de Espinho-verde,Истории Чертополохового леса,《绿蓟林的故事》,綠薊森林的故事
+689203,Greywake's Expedition,Grauwachts Expedition,Expedición de Estelagrís,Expedición de Estelagris,Expédition de Gris-Sillage,Spedizione di Sciagrigia,그레이웨이크의 원정대,Expedição da Vigília Cinzenta,Экспедиция Грейвейка,《格雷威克的远征》,格雷維克遠征隊
+689204,The Fae Court,Der Faehof,La corte sílfide,La corte de las hadas,La cour des Faë,Corte dei Silfi,페이 궁정,A Corte Feéria,Волшебный двор,《魅夜王庭》,妖精之廷
 689304,Ancestral Bounty,Beute der Ahnen,Botín ancestral,Recompensa ancestral,Prime ancestrale,Bottino Ancestrale,선조의 은혜,Recompensa Ancestral,Сокровища предков,先祖馈赠,先祖賞金
 691654,Ghost Gear,Geisterausrüstung,Equipo fantasmal,Equipo fantasmal,Équipement de chasse aux fantômes,Equipaggiamento Fantasma,유령 장비,Equipamento Fantasma,Призрачное снаряжение,抓鬼用具,鬼魅裝備
 693662,Hex Mask,Hexmaske,Máscara de maleficio,Máscara de maleficio,Masque maléficieux,,,Máscara Bagateira,Маска сглаза,,妖術面具
@@ -29615,49 +29662,78 @@ id,en,de,es,mx,fr,it,ko,pt,ru,cn,tw
 693666,Hexed Flame,Verhexte Flamme,Llama maldita,Llama embrujada,Flamme maléficiée,,,Chama Bagateada,Заколдованное пламя,,妖術烈焰
 693668,Broken Tablet,Zerbrochene Schrifttafel,Tablilla rota,Tablilla rota,Tablette brisée,,,Tabuleta Partida,Расколотая скрижаль,,破損的石板
 693671,Looming Effigy,Drohendes Bildnis,Efigie amenazante,Efigie amenazante,Effigie menaçante,,,Efígie Ameaçadora,Угрожающий идол,,逼近的咒像
-693873,Scarecrow Pepe,Vogelscheuchen-Pepe,Pepe espantapájaros,Pepe espantapájaros,Pépé épouvantail,,,Pepe Espantalho,Пугало Пепе,,稻草皮皮
+693873,Scarecrow Pepe,Vogelscheuchen-Pepe,Pepe espantapájaros,Pepe espantapájaros,Pépé épouvantail,Pepe Spaventapasseri,,Pepe Espantalho,Пугало Пепе,,稻草皮皮
 693948,Scroll of K'aresh's Fall,Schriftrolle von K'areshs Fall,Pergamino sobre la caída de K'aresh,,Parchemin de la chute de K’aresh,Pergamena della Caduta di K'aresh,크아레쉬의 몰락 두루마리,Pergaminho da Queda de K'aresh,"Свиток ""Падение К'ареша""",,凱瑞西殞落卷軸
 693949,Tale of the Penultimate Lich King,Geschichte des vorletzten Lichkönigs,Historia del penúltimo Rey Exánime,Relato del penúltimo Rey Exánime,Conte de l’avant-dernier roi-liche,Storia del Penultimo Re dei Lich,,Conto do Penúltimo Lich Rei,История предпоследнего Короля-лича,,倒數第二個巫妖王的故事
 693951,Tome of Silvermoon Intrigue,Foliant der Silbermondintrigen,Escrito sobre intrigas de Lunargenta,Tomo de intriga de Lunargenta,Tome d’intrigue de Lune-d’Argent,Tomo dell'Intrigo di Lunargenta,,Tomo da Intriga de Luaprata,Фолиант интриг Луносвета,,銀月陰謀之書
 693952,Tome of Kings,Foliant der Könige,,,Tome des rois,,,Tomo dos Reis,Фолиант королей,,
-694696,Level Up,,,,,,,,,,
-694697,Level Up,,,,,,,,,,
-694726,Tarnished Bottle,,,,,,,,,,
-694728,Weathered Flask,,,,,,,,,,
+693959,Tale of the First Warchief,,,,,,,,,,
+693960,Origin of the Silver Hand,,,,,,,,,,
+693962,Tome of the Sea,,,,,,,,,,
+693963,A Brief History of the Titans,,,,,Breve Storia dei Titani,,,,,
+694696,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power
+694697,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power
+694726,Tarnished Bottle,Befleckte Flasche,Botella deslustrada,Botella deslustrada,Bouteille ternie,Bottiglia Annerita,빛바랜 병,Garrafa Manchada,Потускневшая бутылка,黯淡之瓶,黯淡的瓶子
+694728,Weathered Flask,Verwittertes Fläschchen,Frasco desgastado,Frasco deteriorado,Flacon ébréché,Tonico Logoro,마모된 영약,Frasco Desgastado,Выцветший настой,陈旧合剂,陳舊精煉藥劑
+694973,Militant Phalanx,Militante Phalanx,Falange militante,Falange militante,Phalange militante,Falange Militante,전투적인 결사단원,Falange Militante,Воинский строй,好战的方阵兵,好戰的方陣兵
+695219,Return to Quillgrave,Nach Tintengrab zurückkehren,Volver a Tumbaspina,Regresar a Tumbapluma,Retourner à Plumetombe,Ritorno a Fossalieve,깃털무덤으로 귀환,Voltar para Penúria,Вернуться в Мертвословье,返回棘坟镇,返回羽筆之墓
+695220,Return to Quillgrave,Nach Tintengrab zurückkehren,Volver a Tumbaspina,Regresar a Tumbapluma,Retourner à Plumetombe,Ritorno a Fossalieve,깃털무덤으로 귀환,Voltar para Penúria,Вернуться в Мертвословье,,返回羽筆之墓
+695221,Return to Quillgrave,Nach Tintengrab zurückkehren,Volver a Tumbaspina,Regresar a Tumbapluma,Retourner à Plumetombe,Ritorno a Fossalieve,깃털무덤으로 귀환,Voltar para Penúria,Вернуться в Мертвословье,返回棘坟镇,返回羽筆之墓
 696084,Small Trunk,Kleine Truhe,Baúl pequeño,,Petite malle,,,,,小型宝箱,小型木箱
 696085,Enter the Catacombs,Betretet die Katakomben,,Entrar a Las Catacumbas,,,,,Войти в катакомбы,,
 696099,Enter the Central Chamber,Betretet die zentrale Kammer,Entra en la cámara central,Entrar a la Cámara Central,Entrer dans la salle centrale,,,Entrar na Câmara Central,Войти в центральный зал,,進入中央房間
 696116,Impressive Treasure Chest,Beeindruckende Schatztruhe,Arqueta impresionante,Cofre del tesoro impresionante,Coffre au trésor impressionnant,Cassa del Tesoro Impressionante,훌륭한 보물 궤짝,Baú do Tesouro Impressionante,Впечатляющий сундук с сокровищами,,壯觀寶箱
 696117,Adequate Treasure Chest,Angemessene Schatztruhe,Arqueta decente,,Coffre au trésor adéquat,Cassa del Tesoro Adeguata,괜찮은 보물 궤짝,,Неплохой сундук с сокровищами,,
 696921,Bladed Barrier,Klingenbewehrte Barriere,Barrera con filo,Barrera filosa,Barrière tranchante,Barriera Tagliente,칼날 방벽,Barreira Cortante,Преграда клинков,,帶刃屏障
+696975,Collision Wall,Kollisionswand,Muro de colisión,Muro de colisión,Mur de collision,Muro di Collisione,충돌 벽,Parede de Colisão,Стена,碰撞墙,碰撞牆
+696976,Collision Wall,Kollisionswand,Muro de colisión,Muro de colisión,Mur de collision,Muro di Collisione,충돌 벽,Parede de Colisão,Стена,碰撞墙,碰撞牆
+697116,Ashwood Lumber,,,,,,,,Ясеневая древесина,,
+701603,Greenthistle Wood,Gründistelwald,Bosque de Cardoverde,Bosque de Cardoverde,Bois de Verchardon,Bosco Cardoverde,초록엉겅퀴 숲,Mata de Espinho-verde,Чертополоховый лес,,綠薊森林
+701604,Grove of the Night Court,Hain des Nachthofes,Arboleda de la Corte de la Noche,Páramo de la Corte de la Noche,Bosquet de la cour de la Nuit,Bosco della Corte Notturna,밤의 궁정 숲,Bosque da Corte Noturna,Роща Ночного Двора,,夜廷林地
+701605,Darkhaven,Dunkelhafen,Refugioscuro,,Sombrehavre,Lidoscuro,어둠안식처,Retiro Sombrio,Темный Приют,,暗隱村
+701606,Greywake's Expedition,Grauwachts Expedition,Expedición de Estelagrís,Expedición de Estelagris,Expédition de Gris-Sillage,Spedizione di Sciagrigia,그레이웨이크의 원정대,Expedição da Vigília Cinzenta,Экспедиция Грейвейка,格雷威克的远征,格雷維克遠征隊
+701607,The Final Confrontation,Die letzte Konfrontation,Enfrentamiento final,El último enfrentamiento,L’affrontement final,Scontro Finale,최후의 대결,O Confronto Final,Решающее сражение,,最後決戰
 701639,Amani Tablet,Schrifttafel der Amani,,Tablilla amani,Tablette amani,Tavoletta degli Amani,,Tabuleta Amani,Аманийская табличка,,
-705736,Arcanist's Potion,,,,,,,,,,
-705743,Outfitter Supplies,,,,,,,,,,
+702341,Large White Winter Veil Gift,Großes weißes Winterhauchgeschenk,,,,,,,Большой белый подарок к Зимнему Покрову,,
+702497,Gilded Red Wrapped Gift,Vergoldetes rotes verpacktes Geschenk,,,,,,,Красно-золотистый упакованный подарок,,
+702499,Small Green Wrapped Gift,Kleines grünes verpacktes Geschenk,,,,,,,Маленький зеленый упакованный подарок,,
+705736,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Зелье чародея,奥术师药水,秘法師藥水
+705743,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
 705929,Mislaid Treasure,Verlegte Schätze,Tesoro extraviado,Tesoro extraviado,Trésor fourvoyé,Tesoro Smarrito,잘못 놓인 보물,Tesouro Mal Guardado,Потерянное сокровище,错放的宝藏,亂放的寶藏
 705955,Mislaid Treasure,Verlegte Schätze,Tesoro extraviado,Tesoro extraviado,Trésor fourvoyé,Tesoro Smarrito,잘못 놓인 보물,Tesouro Mal Guardado,Потерянное сокровище,,亂放的寶藏
 705956,Mislaid Treasure,Verlegte Schätze,Tesoro extraviado,Tesoro extraviado,Trésor fourvoyé,Tesoro Smarrito,잘못 놓인 보물,Tesouro Mal Guardado,Потерянное сокровище,错放的宝藏,亂放的寶藏
 705957,Mislaid Treasure,Verlegte Schätze,Tesoro extraviado,,Trésor fourvoyé,,잘못 놓인 보물,Tesouro Mal Guardado,Потерянное сокровище,,亂放的寶藏
 705958,Mislaid Treasure,Verlegte Schätze,Tesoro extraviado,Tesoro extraviado,Trésor fourvoyé,,,Tesouro Mal Guardado,Потерянное сокровище,,亂放的寶藏
 705959,Mislaid Treasure,Verlegte Schätze,Tesoro extraviado,Tesoro extraviado,Trésor fourvoyé,Tesoro Smarrito,잘못 놓인 보물,Tesouro Mal Guardado,Потерянное сокровище,错放的宝藏,亂放的寶藏
+706050,Portal to Orgrimmar,,,,,,,,,,
+706061,Portal to Ironforge,,,,,,,,,,
 706422,Portal to Stormwind,Portal nach Sturmwind,Portal a Ventormenta,,Portail vers Hurlevent,Portale per Roccavento,스톰윈드로 통하는 차원문,Portal para Ventobravo,Портал в Штормград,通往暴风城的传送门,暴風城傳送門
 706423,Portal to Undercity,Portal nach Unterstadt,Portal a Entrañas,Portal a Entrañas,Portail vers Fossoyeuse,Portale per Sepulcra,언더시티로 통하는 차원문,Portal para Cidade Baixa,Портал в Подгород,,幽暗城傳送門
-707723,Arcanist's Potion,,,,,,,,,,
-707725,Arcanist's Potion,,,,,,,,,,
-707726,Arcanist's Potion,,,,,,,,,,
-707728,Arcanist's Potion,,,,,,,,,,
-707729,Arcanist's Potion,,,,,,,,,,
+706555,Return to Quillgrave,Nach Tintengrab zurückkehren,Volver a Tumbaspina,Regresar a Tumbapluma,Retourner à Plumetombe,Ritorno a Fossalieve,깃털무덤으로 귀환,Voltar para Penúria,Возвращение в Мертвословье,返回棘坟镇,返回羽筆之墓
+706627,A Musical Gift,,,,,,,,,,
+706900,A Slightly Jostled Gift,,,,,,,,,,
+706918,A Wintery Fresh Gift,,,,,,,,,,
+707723,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Чародейское зелье,奥术师药水,秘法師藥水
+707724,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Чародейское зелье,奥术师药水,秘法師藥水
+707725,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Чародейское зелье,奥术师药水,秘法師藥水
+707726,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Чародейское зелье,奥术师药水,秘法師藥水
+707728,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Чародейское зелье,奥术师药水,秘法師藥水
+707729,Arcanist's Potion,Trank der Arkanistin,Poción de arcanista,Poción de arcanista,Potion d’arcaniste,Pozione dell'Arcanista,비전술사의 물약,Poção da Arcanista,Чародейское зелье,奥术师药水,秘法師藥水
 707739,Explorers' League Rope,Seil der Forscherliga,Cuerda de la Liga de Expedicionarios,Cuerda de la Liga de Expedicionarios,Corde de la Ligue des explorateurs,Corda della Lega degli Esploratori,탐험가 연맹 밧줄,Corda da Liga dos Exploradores,Веревка Лиги исследователей,探险者协会绳子,探險者協會套繩
-707748,Outfitter Supplies,,,,,,,,,,
-707750,Outfitter Supplies,,,,,,,,,,
-707751,Outfitter Supplies,,,,,,,,,,
-707752,Outfitter Supplies,,,,,,,,,,
-707753,Outfitter Supplies,,,,,,,,,,
-707754,Outfitter Supplies,,,,,,,,,,
-707755,Outfitter Supplies,,,,,,,,,,
-707756,Outfitter Supplies,,,,,,,,,,
-707757,Outfitter Supplies,,,,,,,,,,
-707758,Outfitter Supplies,,,,,,,,,,
-707759,Outfitter Supplies,,,,,,,,,,
-707760,Outfitter Supplies,,,,,,,,,,
-707761,Outfitter Supplies,,,,,,,,,,
-707762,Outfitter Supplies,,,,,,,,,,
+707748,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707749,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707750,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707751,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707752,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707753,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707754,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707755,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707756,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707757,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707758,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707759,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707760,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707761,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+707762,Outfitter Supplies,Ausstattungsvorräte,Suministros de sastre,Suministros de proveedor,Étoffes de tailleur,Rifornimenti per Stilisti,재단사 보급품,Suprimentos de Provedor,Материалы экипировщика,整装物资,服飾商補給品
+711119,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power
+718910,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power,Power
