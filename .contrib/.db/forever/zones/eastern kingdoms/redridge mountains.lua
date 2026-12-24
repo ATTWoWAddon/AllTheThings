@@ -229,7 +229,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 						providers = {
 							{ "i", 280839 },	-- Stolen Supplies (QI!)
 							{ "o", 673384 },	-- Water Barrel
-							{ "o", 673385 },	-- Grain Sack
+							{ "o", 673385 },	-- Blackrock Supplies
 							{ "o", 673399 },	-- Meat Haunch
 						},
 						coords = {
