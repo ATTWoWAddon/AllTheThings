@@ -75,13 +75,60 @@ app.GetAuctionPrice = function(itemID)
 	end
 end
 
+-- Item Variants
+-- Some items share one itemID but have several appearances, e.g. a raid BoE with one per difficulty. For those, the
+-- cheapest price of each appearance is kept as well: { [itemID] = { [sourceID] = unit price } }. It is saved in
+-- AllTheThingsAD.AuctionVariants, next to the prices per itemID, so the list and Buy All know which one is for sale.
+local auctionVariants = {};
+local VariantSources = {};
+-- Returns the sourceIDs ATT knows for the itemID as { [sourceID] = true }, or false unless there are several.
+local function GetVariantSources(itemID)
+	local sources = VariantSources[itemID];
+	if sources ~= nil then return sources; end
+	-- (game versions without appearances can't read them from links either)
+	if not app.GetSourceID then return false; end
+	local count, sourceID = 0, nil;
+	sources = {};
+	for _,o in ipairs(app.GetRawField("itemID", itemID) or app.EmptyTable) do
+		sourceID = o.sourceID;
+		if sourceID and o.itemID == itemID and not sources[sourceID] then
+			sources[sourceID] = true;
+			count = count + 1;
+		end
+	end
+	sources = count > 1 and sources or false;
+	VariantSources[itemID] = sources;
+	return sources;
+end
+-- Keeps the unit price of an auction if it's the cheapest one of its appearance. Returns false if the link can't
+-- tell the appearance yet, which needs the item to be loaded.
+local function AddVariantPrice(itemID, link, price)
+	local sourceID = link and app.GetSourceID(link, true);
+	if not sourceID then return false; end
+	-- (an appearance ATT doesn't know can't be listed)
+	if GetVariantSources(itemID)[sourceID] then
+		local variants = auctionVariants[itemID];
+		if not variants then
+			variants = {};
+			auctionVariants[itemID] = variants;
+		end
+		variants[sourceID] = math_min(variants[sourceID] or GoldCap, price);
+	end
+	return true;
+end
+-- Returns true if the auction link is the appearance Buy All wants. Jobs without a sourceID accept every auction of
+-- their item (e.g. each random suffix teaches the same appearance). Links which can't be read never match.
+local function IsWantedVariant(job, link)
+	return not job.sourceID or (link and app.GetSourceID(link, true) == job.sourceID) or false;
+end
+
 -- API Differences
 local CanFullScan, ReceiveAuctions, RunFullScan, OnClickForAuctionItem;
 -- When the current full scan was sent (time()), until its data arrives
 local ScanStartedAt;
 if C_AuctionHouse then
-	local C_AuctionHouse_ReplicateItems, C_AuctionHouse_GetNumReplicateItems, C_AuctionHouse_GetReplicateItemInfo
-		= C_AuctionHouse.ReplicateItems, C_AuctionHouse.GetNumReplicateItems, C_AuctionHouse.GetReplicateItemInfo
+	local C_AuctionHouse_ReplicateItems, C_AuctionHouse_GetNumReplicateItems, C_AuctionHouse_GetReplicateItemInfo, C_AuctionHouse_GetReplicateItemLink
+		= C_AuctionHouse.ReplicateItems, C_AuctionHouse.GetNumReplicateItems, C_AuctionHouse.GetReplicateItemInfo, C_AuctionHouse.GetReplicateItemLink
 
 	-- Only allow a scan once every 15 minutes.
 	local cooldown = 0;
@@ -125,14 +172,40 @@ if C_AuctionHouse then
 		end
 	end
 	]]--
-	ReceiveAuctions = function(callback)
+	-- Reads the appearance of the auctions whose item wasn't loaded during the scan, once it is.
+	-- unread: { [itemID] = { { auction index, unit price }, ... } }, onRead: called after prices were added
+	local currentScan = 0;
+	local function ReadVariantsOnLoad(unread, onRead)
+		if not (Item and Item.CreateFromItemID) then return; end
+		local scan, queued = currentScan, nil;
+		for itemID,auctions in pairs(unread) do
+			Item:CreateFromItemID(itemID):ContinueOnItemLoad(function()
+				-- a newer scan replaced these auctions
+				if scan ~= currentScan then return; end
+				local added;
+				for _,auction in ipairs(auctions) do
+					added = AddVariantPrice(itemID, C_AuctionHouse_GetReplicateItemLink(auction[1]), auction[2]) or added;
+				end
+				if not added or queued then return; end
+				queued = true;
+				-- several items load at about the same time: refresh once for all of them
+				C_Timer.After(0.5, function()
+					queued = nil;
+					if scan == currentScan then onRead(); end
+				end);
+			end);
+		end
+	end
+	ReceiveAuctions = function(callback, onVariantsRead)
 		-- Gather the Auctions
 		-- TODO: this is completely wrong for commodity items
 		local numItems = C_AuctionHouse_GetNumReplicateItems();
 		if numItems > 0 then
 			app.PrintDebug("Received data for", numItems, "auctions");
-			local auction, price;
-			local listings = {};
+			local auction, price, link;
+			local listings, unread = {}, {};
+			currentScan = currentScan + 1;
+			wipe(auctionVariants);
 			for i=0,numItems-1 do
 				auction = {C_AuctionHouse_GetReplicateItemInfo(i)};
 				local itemID = auction[17]
@@ -154,9 +227,22 @@ if C_AuctionHouse then
 				-- keep the price of a single unit, so stacks compare fairly
 				price = GetUnitPrice(price, auction[3])
 				auctionData[itemID] = math_min(lowestPrice, price)
+				-- one itemID, several appearances: the link tells which one this is
+				if itemID and C_AuctionHouse_GetReplicateItemLink and GetVariantSources(itemID) then
+					link = C_AuctionHouse_GetReplicateItemLink(i);
+					if not AddVariantPrice(itemID, link, price) then
+						local auctions = unread[itemID];
+						if not auctions then
+							auctions = {};
+							unread[itemID] = auctions;
+						end
+						auctions[#auctions + 1] = { i, price };
+					end
+				end
 			end
 			ComputeMarketPrices(listings);
 			callback(numItems);
+			ReadVariantsOnLoad(unread, onVariantsRead);
 		end
 	end
 	RunFullScan = function(self)
@@ -529,7 +615,7 @@ elseif C_AuctionHouse and C_AuctionHouse.SendBrowseQuery and C_AuctionHouse.Send
 			for index=1,C_AuctionHouse.GetNumItemSearchResults(itemKey) do
 				info = C_AuctionHouse.GetItemSearchResultInfo(itemKey, index);
 				buyout = info and info.buyoutAmount;
-				if buyout and buyout > 0 and buyout <= maxPrice and not info.containsOwnerItem
+				if buyout and buyout > 0 and buyout <= maxPrice and not info.containsOwnerItem and IsWantedVariant(job, info.itemLink)
 					and (not job.result or buyout < job.result.buyout) then
 					job.result = { auctionID = info.auctionID, buyout = buyout };
 					job.foundOnKey = true;
@@ -824,18 +910,21 @@ if BuyAllBackend then
 	local function BuildQueue(group)
 		wipe(queue);
 		local seen, pending = {}, 0;
-		local itemID, price, maxPrice, known;
+		local itemID, price, maxPrice, known, sourceID, key;
 		for _,o in ipairs(group.g or app.EmptyTable) do
 			itemID, price = o.itemID, o.price;
+			-- an item with several appearances: only buy the one of this row
+			sourceID = itemID and GetVariantSources(itemID) and o.sourceID or nil;
+			key = sourceID and ("s" .. sourceID) or itemID;
 			-- Only things ATT tracks as collectible and still missing (some items have an appearance
 			-- but aren't collectible, e.g. profession tools like the Arclight Spanner).
-			if itemID and price and price > 0 and o.collectible and not o.collected and not o.saved and not seen[itemID] then
+			if itemID and price and price > 0 and o.collectible and not o.collected and not o.saved and not seen[key] then
 				maxPrice, known = GetMaximumPriceForItem(itemID);
 				if price <= maxPrice then
 					-- (without a vendor price the limit is the lowest it can be, so these are fine either way)
 					if o.isCost or app.GroupFilter(o) then
-						seen[itemID] = true;
-						queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price };
+						seen[key] = true;
+						queue[#queue + 1] = { itemID = itemID, sourceID = sourceID, link = o.link, row = o, price = price };
 					end
 				elseif not known and price <= MaximumPrice and (o.isCost or app.GroupFilter(o)) then
 					pending = pending + 1;
@@ -982,6 +1071,11 @@ app:CreateWindow("Auctions", {
 	},
 	OnInit = function(self, handlers)
 		AuctionsWindow = self;
+		-- Rebuilds the list from the auction data
+		local function RebuildList()
+			wipe(self.data.g);
+			self:Update(true);
+		end
 		local function ProcessAuctions()
 			ScanStartedAt = nil;
 			pcall(self.UnregisterEvent, self, "AUCTION_ITEM_LIST_UPDATE");
@@ -992,9 +1086,9 @@ app:CreateWindow("Auctions", {
 
 				-- Write back the valid auction data to saved variables.
 				AllTheThingsAuctionData = auctionData;
-				wipe(self.data.g);
-				self:Update(true);
-			end);
+				AllTheThingsAD.AuctionVariants = auctionVariants;
+				RebuildList();
+			end, RebuildList);
 		end
 		handlers.AUCTION_ITEM_LIST_UPDATE = ProcessAuctions;
 		handlers.REPLICATE_ITEM_LIST_UPDATE = ProcessAuctions;
@@ -1184,6 +1278,7 @@ app:CreateWindow("Auctions", {
 							app.print(L.AUCTIONS_SCAN_STARTED or "Full Scan started: retrieving the scan data from the server can take a minute. Keep the Auction House open until it finishes!");
 							wipe(self.data.g);
 							wipe(auctionData);
+							wipe(auctionVariants);
 							self:Update(true);
 
 							-- Register for the event and send the query.
@@ -1245,6 +1340,7 @@ app:CreateWindow("Auctions", {
 					OnClick = function(row, button)
 						wipe(self.data.g);
 						wipe(auctionData);
+						wipe(auctionVariants);
 						self:Update(true);
 						return true;
 					end,
@@ -1464,10 +1560,9 @@ app:CreateWindow("Auctions", {
 					if next(auctionData) then
 						-- Search the ATT Database for information related to the auction links (items, species, etc)
 						local searchResultsByKey = {}
-						local searchResult, key, keys, value
-						for itemID,price in pairs(auctionData) do
-							-- TODO: investigate if this needs to properly handle multiple variants of an item, or if AH data is just bad
-							searchResult = app.SearchForObject("itemID", itemID, "field")
+						local key, keys, value
+						-- Adds what ATT knows about an auctioned item (searchResult, or nil) to the category of its type
+						local function AddResult(itemID, price, searchResult)
 							-- items the DB doesn't know at all get their own category: items used by quests (objective providers,
 							-- quest starters, provided quest items, costs) are known even without a source of their own,
 							-- and known reagents stay under Materials
@@ -1523,9 +1618,21 @@ app:CreateWindow("Auctions", {
 											costItems = {}
 											searchResultsByKey.Item = costItems
 										end
-										costItems["cost" .. itemID] = costItem
+										costItems["cost" .. value] = costItem
 									end
 								end
+							end
+						end
+						local variants
+						for itemID,price in pairs(auctionData) do
+							variants = auctionVariants[itemID]
+							if variants then
+								-- several appearances share the itemID: one row for each one that is for sale
+								for sourceID,variantPrice in pairs(variants) do
+									AddResult(itemID, variantPrice, app.SearchForObject("sourceID", sourceID, "field"))
+								end
+							else
+								AddResult(itemID, price, app.SearchForObject("itemID", itemID, "field"))
 							end
 						end
 
@@ -1668,6 +1775,7 @@ app:CreateWindow("Auctions", {
 		if AllTheThingsAuctionData then
 			auctionData = AllTheThingsAuctionData;
 		end
+		auctionVariants = AllTheThingsAD and AllTheThingsAD.AuctionVariants or auctionVariants;
 		self:UpdatePosition();
 	end,
 	OnLoad = function(self, settings)
@@ -1675,6 +1783,7 @@ app:CreateWindow("Auctions", {
 		if AllTheThingsAuctionData then
 			auctionData = AllTheThingsAuctionData;
 		end
+		auctionVariants = AllTheThingsAD and AllTheThingsAD.AuctionVariants or auctionVariants;
 		if settings.LastCmd then
 			ParseCommand(self, settings.LastCmd, true);
 		end
