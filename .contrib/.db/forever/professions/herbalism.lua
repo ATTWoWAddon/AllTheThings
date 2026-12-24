@@ -741,6 +741,567 @@ profession(HERBALISM, {
 			},
 			sym = gather(2449),	-- Earthroot
 		}),
+		o(657384, {	-- Mageroyal
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.SILVERPINE_FOREST,
+				MAP.ASHENVALE,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.STONETALON_MOUNTAINS,
+				MAP.ZEPHRAS_ISLE,
+				MAP.WESTFALL,
+				MAP.WETLANDS,
+				MAP.DUROTAR,
+			},
+			sym = gather(
+				785,	-- Mageroyal
+				2452,	-- Swiftthistle
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
+		}),
+		o(657385, {	-- Briarthorn
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.SILVERPINE_FOREST,
+				MAP.STONETALON_MOUNTAINS,
+				MAP.WESTFALL,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.WETLANDS,
+				MAP.ASHENVALE,
+			},
+			sym = gather(
+				2450,	-- Briarthorn
+				2452,	-- Swiftthistle
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
+		}),
+		o(657386, {	-- Bruiseweed
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.STONETALON_MOUNTAINS,
+				MAP.DESOLACE,
+				MAP.ASHENVALE,
+				MAP.SILVERPINE_FOREST,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.WESTFALL,
+				MAP.THOUSAND_NEEDLES,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.WETLANDS,
+			},
+			sym = gather(
+				2453,	-- Bruiseweed
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
+		}),
+		o(657387, {	-- Wild Steelbloom
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.RIVERGLADES,
+				MAP.STONETALON_MOUNTAINS,
+				MAP.THOUSAND_NEEDLES,
+				MAP.THE_BARRENS,
+				MAP.BADLANDS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.STRANGLETHORN_VALE,
+				MAP.WETLANDS,
+				MAP.ASHENVALE,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.DESOLACE,
+			},
+			sym = gather(
+				3355,	-- Wild Steelbloom
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
+		}),
+		o(657388, {	-- Kingsblood
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.RIVERGLADES,
+				MAP.STONETALON_MOUNTAINS,
+				MAP.THOUSAND_NEEDLES,
+				MAP.BADLANDS,
+				MAP.STRANGLETHORN_VALE,
+				MAP.DESOLACE,
+				MAP.THE_BARRENS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.DUSTWALLOW_MARSH,
+				MAP.ASHENVALE,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.DUSKWOOD,
+				MAP.WETLANDS,
+				MAP.ALTERAC_MOUNTAINS,
+				MAP.SWAMP_OF_SORROWS,
+			},
+			sym = gather(
+				3356,	-- Kingsblood
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
+		}),
+		o(657389, {	-- Grave Moss
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.SHENDRALAS,
+				MAP.DESOLACE,
+				MAP.THE_BARRENS,
+			},
+			sym = gather(
+				3369,	-- Grave Moss
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
+		}),
+		o(657390, {	-- Liferoot
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.DUSTWALLOW_MARSH,
+				MAP.ASHENVALE,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.RIVERGLADES,
+				MAP.STRANGLETHORN_VALE,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.WETLANDS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.DESOLACE,
+				MAP.ALTERAC_MOUNTAINS,
+				MAP.FERALAS,
+			},
+			sym = gather(
+				3357,	-- Liferoot
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
+		}),
+		o(657391, {	-- Fadeleaf
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.DUSTWALLOW_MARSH,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.STRANGLETHORN_VALE,
+				MAP.THE_HINTERLANDS,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.ALTERAC_MOUNTAINS,
+				MAP.BADLANDS,
+			},
+			sym = gather(
+				3818,	-- Fadeleaf
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
+		}),
+		o(657392, {	-- Khadgar's Whisker
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.DUSTWALLOW_MARSH,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.STRANGLETHORN_VALE,
+				MAP.FERALAS,
+				MAP.ALTERAC_MOUNTAINS,
+				MAP.BADLANDS,
+				MAP.RIVERGLADES,
+				MAP.THE_HINTERLANDS,
+				MAP.ARATHI_HIGHLANDS,
+			},
+			sym = gather(
+				3358,	-- Khadgar's Whisker
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
+		}),
+		o(657393, {	-- Wintersbite
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.ALTERAC_MOUNTAINS },
+			sym = gather(
+				3819,	-- Wintersbite
+				249424,	-- Rosecap
+				268417	-- Unusual Herb Seeds
+			),
+		}),
+		o(657394, {	-- Stranglekelp
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.DESOLACE,
+				MAP.RIVERGLADES,
+				MAP.THE_BARRENS,
+				MAP.HILLSBRAD_FOOTHILLS,
+				MAP.SILVERPINE_FOREST,
+				MAP.WESTFALL,
+				MAP.THE_HINTERLANDS,
+				MAP.ASHENVALE,
+				MAP.STRANGLETHORN_VALE,
+				MAP.DUSTWALLOW_MARSH,
+				MAP.TANARIS,
+				MAP.FERALAS,
+			},
+			sym = gather(
+				3820,	-- Stranglekelp
+				249399,	-- Frilled Lichen
+				268416	-- Uncommon Herb Seeds
+			),
+		}),
+		o(657395, {	-- Firebloom
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.SEARING_GORGE,
+				MAP.TANARIS,
+				MAP.BLASTED_LANDS,
+				MAP.BADLANDS,
+			},
+			sym = gather(
+				4625,	-- Firebloom
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657396, {	-- Purple Lotus
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.THE_HINTERLANDS,
+				MAP.FERALAS,
+				MAP.AZSHARA,
+				MAP.STRANGLETHORN_VALE,
+				MAP.TANARIS,
+				MAP.ASHENVALE,
+				MAP.BADLANDS,
+			},
+			sym = gather(
+				8831,	-- Purple Lotus
+				8153,	-- Wildvine
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657397, {	-- Goldthorn
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.DUSTWALLOW_MARSH,
+				MAP.STRANGLETHORN_VALE,
+				MAP.RIVERGLADES,
+				MAP.FERALAS,
+				MAP.ARATHI_HIGHLANDS,
+				MAP.SWAMP_OF_SORROWS,
+				MAP.THE_HINTERLANDS,
+				MAP.ALTERAC_MOUNTAINS,
+				MAP.BADLANDS,
+			},
+			sym = gather(
+				3821,	-- Goldthorn
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657398, {	-- Arthas' Tears
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.WESTERN_PLAGUELANDS,
+				MAP.EASTERN_PLAGUELANDS,
+			},
+			sym = gather(
+				8836,	-- Arthas' Tears
+				249424,	-- Rosecap
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657399, {	-- Sungrass
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.FERALAS,
+				MAP.UNGORO_CRATER,
+				MAP.THE_HINTERLANDS,
+				MAP.AZSHARA,
+				MAP.BLASTED_LANDS,
+				MAP.EASTERN_PLAGUELANDS,
+				MAP.SILITHUS,
+				MAP.WESTERN_PLAGUELANDS,
+				MAP.BURNING_STEPPES,
+			},
+			sym = gather(
+				8838,	-- Sungrass
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657400, {	-- Blindweed
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.SWAMP_OF_SORROWS,
+				MAP.UNGORO_CRATER,
+			},
+			sym = gather(
+				8839,	-- Blindweed
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657401, {	-- Ghost Mushroom
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.THE_HINTERLANDS },
+			sym = gather(
+				8845,	-- Ghost Mushroom
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657402, {	-- Gromsblood
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.DESOLACE,
+				MAP.BLASTED_LANDS,
+			},
+			sym = gather(
+				8846,	-- Gromsblood
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657403, {	-- Golden Sansam
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.THE_HINTERLANDS,
+				MAP.EASTERN_PLAGUELANDS,
+				MAP.SILITHUS,
+				MAP.BURNING_STEPPES,
+				MAP.FERALAS,
+				MAP.AZSHARA,
+				MAP.UNGORO_CRATER,
+			},
+			sym = gather(
+				13464,	-- Golden Sansam
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657404, {	-- Dreamfoil
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.MOUNT_HYJAL,
+				MAP.UNGORO_CRATER,
+				MAP.BURNING_STEPPES,
+				MAP.AZSHARA,
+				MAP.SILITHUS,
+				MAP.EASTERN_PLAGUELANDS,
+				MAP.WESTERN_PLAGUELANDS,
+			},
+			sym = gather(
+				13463,	-- Dreamfoil
+				249274	-- Stranglevine
+			),
+		}),
+		o(657405, {	-- Mountain Silversage
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.MOUNT_HYJAL,
+				MAP.EASTERN_PLAGUELANDS,
+				MAP.AZSHARA,
+				MAP.BURNING_STEPPES,
+				MAP.WINTERSPRING,
+				MAP.WESTERN_PLAGUELANDS,
+				MAP.SILITHUS,
+				MAP.UNGORO_CRATER,
+			},
+			sym = gather(
+				13465,	-- Mountain Silversage
+				13468,	-- Black Lotus
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657406, {	-- Icecap
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.WINTERSPRING },
+			sym = gather(
+				13467,	-- Icecap
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657408, {	-- Plaguebloom
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.EASTERN_PLAGUELANDS,
+				MAP.WESTERN_PLAGUELANDS,
+			},
+			sym = gather(
+				13466,	-- Plaguebloom
+				13468,	-- Black Lotus
+				249274,	-- Stranglevine
+				268418	-- Scarce Herb Seeds
+			),
+		}),
+		o(657409, {	-- Black Lotus
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.MOUNT_HYJAL,
+				MAP.BURNING_STEPPES,
+				MAP.WINTERSPRING,
+				MAP.EASTERN_PLAGUELANDS,
+				MAP.SILITHUS,
+			},
+			sym = gather(
+				13468,	-- Black Lotus
+				249274	-- Stranglevine
+			),
+		}),
+		o(657410, {	-- Demonsage
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.MOUNT_HYJAL },
+			sym = gather(
+				248821,	-- Demonsage
+				13465,	-- Mountain Silversage
+				249274,	-- Stranglevine
+				248822	-- Death Lotus
+			),
+		}),
+		o(657411, {	-- Marefoil
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.MOUNT_HYJAL },
+			sym = gather(
+				248823,	-- Marefoil
+				13468,	-- Black Lotus
+				13463,	-- Dreamfoil
+				249274,	-- Stranglevine
+				248822	-- Death Lotus
+			),
+		}),
+		o(657454, {	-- Wilted Peacebloom
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.MULGORE,
+				MAP.TIRISFAL_GLADES,
+				MAP.DUROTAR,
+			},
+			sym = gather(2447),	-- Peacebloom
+		}),
+		o(657455, {	-- Stunted Silverleaf
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = {
+				MAP.MULGORE,
+				MAP.DUROTAR,
+				MAP.TIRISFAL_GLADES,
+			},
+			sym = gather(765),	-- Silverleaf
+		}),
+		o(657456, {	-- Peacebloom (The Barrens)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				2447,	-- Peacebloom
+				5056	-- Root Sample
+			),
+		}),
+		o(657457, {	-- Silverleaf (The Barrens)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				765,	-- Silverleaf
+				5056	-- Root Sample
+			),
+		}),
+		o(657458, {	-- Earthroot (The Barrens)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				2449,	-- Earthroot
+				5056,	-- Root Sample
+				249399	-- Frilled Lichen
+			),
+		}),
+		o(657459, {	-- Mageroyal (The Barrens)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				785,	-- Mageroyal
+				2452,	-- Swiftthistle
+				5056,	-- Root Sample
+				249399	-- Frilled Lichen
+			),
+		}),
+		o(657460, {	-- Briarthorn (The Barrens)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				2450,	-- Briarthorn
+				2452,	-- Swiftthistle
+				249399,	-- Frilled Lichen
+				5056	-- Root Sample
+			),
+		}),
+		o(657461, {	-- Bruiseweed (The Barrens)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.THE_BARRENS },
+			sym = gather(
+				2453,	-- Bruiseweed
+				249399,	-- Frilled Lichen
+				5056	-- Root Sample
+			),
+		}),
+		o(657462, {	-- Sungrass (Felwood)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.FELWOOD },
+			sym = gather(
+				8838,	-- Sungrass
+				249274	-- Stranglevine
+			),
+		}),
+		o(657463, {	-- Gromsblood (Felwood)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.FELWOOD },
+			sym = gather(
+				8846,	-- Gromsblood
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
+		}),
+		o(657464, {	-- Golden Sansam (Felwood)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.FELWOOD },
+			sym = gather(
+				13464,	-- Golden Sansam
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
+		}),
+		o(657465, {	-- Dreamfoil (Felwood)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.FELWOOD },
+			sym = gather(
+				13463,	-- Dreamfoil
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
+		}),
+		o(657466, {	-- Mountain Silversage (Felwood)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.FELWOOD },
+			sym = gather(
+				13465,	-- Mountain Silversage
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
+		}),
+		o(657467, {	-- Plaguebloom (Felwood)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.FELWOOD },
+			sym = gather(
+				13466,	-- Plaguebloom
+				13468,	-- Black Lotus
+				249274,	-- Stranglevine
+				11514	-- Fel Creep
+			),
+		}),
+		o(657468, {	-- Arthas' Tears (Felwood)
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.FELWOOD },
+			sym = gather(
+				8836,	-- Arthas' Tears
+				249424,	-- Rosecap
+				11514	-- Fel Creep
+			),
+		}),
 		o(566786, {	-- Demonsage
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			maps = { MAP.MOUNT_HYJAL },

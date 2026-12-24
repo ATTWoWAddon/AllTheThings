@@ -535,6 +535,8 @@ localize(ObjectNames, {
 	[654126] = "Ancla deteriorada",
 	[656366] = "Trozo de cristal de Naxxramas",
 	[656789] = "Cajón de embalaje perdido",
+	[657392] = "Mostacho de Khadgar",
+	[657393] = "Invernalia",
 	[658115] = "Cajón de embalaje perdido",
 	[658116] = "Cajón de embalaje perdido",
 	[658117] = "Cajón de embalaje perdido",

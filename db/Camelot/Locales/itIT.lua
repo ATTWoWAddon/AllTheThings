@@ -1872,6 +1872,18 @@ localize(ObjectNames, {
 	[657380] = "Fogliargenta",
 	[657382] = "Sbocciapace",
 	[657383] = "Bulboterro",
+	[657384] = "Magareale",
+	[657385] = "Grandespina",
+	[657396] = "Loto Purpureo",
+	[657399] = "Erbasole",
+	[657400] = "Erbacieca",
+	[657401] = "Fungo Fantasma",
+	[657402] = "Sangue di Grommash",
+	[657403] = "Sansam Dorato",
+	[657404] = "Foglia Onirica",
+	[657405] = "Ramargento Montano",
+	[657406] = "Corolla Invernale",
+	[657409] = "Loto Nero",
 })
 for key,value in pairs({
 	[3] = "Saldo Battle.net",
