@@ -196,6 +196,112 @@ f.token.isCost = nil
 check(not header.g[1].g[1].isCost, "until the one in the database no longer is")
 f.app.ToggleShortcut(f.winterspring)
 
+-- Simulate logins with different branches of the same quest available.
+-- These IDs are local to the fixture. Branch 1 is already used by Zones.
+local function loginWithQuest(data, branches, hidden)
+	local f, rows = fixture(), {}
+	local function add(parent, key, id)
+		local row = { parent = parent, g = {}, key = key, [key] = id, hash = key .. id }
+		table.insert(parent.g, row)
+		return row
+	end
+	for _,branch in ipairs(branches) do
+		rows[branch] = add(add(f.root, "headerID", branch), "questID", 42)
+	end
+	if hidden then
+		-- Nowhere (99) is the fixture's hidden-only map.
+		local parent = f.app.SearchForObject(f.winterspring.key, 99, "key")
+		rows.hidden = add(parent, "questID", 42)
+		if hidden == "last" then
+			-- Give Main an identical path below its root and put the exact
+			-- hidden row after the competing candidates in the search results.
+			add(add(f.root, parent.key, 99), "questID", 42)
+			local search = f.app.SearchForObject
+			f.app.SearchForObject = function(key, id, require, multiple)
+				local hits = search(key, id, require, multiple)
+				if multiple and hits[1] == rows.hidden then table.insert(hits, table.remove(hits, 1)) end
+				return hits
+			end
+		end
+	end
+	rows.other = add(f.root, "questID", 43)
+	rows.item = add(f.root, "itemID", 42)
+	f.events.OnSavedVariablesAvailable({}, data)
+	f.api.Add(f.root)
+	return f.app, rows, f.root.g[1]
+end
+
+-- Removing a quest occurrence while its neighbour is still visible must
+-- survive a later login without that neighbour. Both removal gestures count.
+for _,copy in ipairs({ false, true }) do
+	local data = { Shortcuts = { collapsed = true } }
+	local app, rows, header = loginWithQuest(data, { 2, 3, 4 })
+	app.ToggleShortcut(rows[2])
+	app.ToggleShortcut(rows[3])
+	app.ToggleShortcut(rows[4])
+	local kept = data.Shortcuts[2]
+	local original = kept.path
+	app.ToggleShortcut(copy and header.g[1] or rows[2])
+	app.ToggleShortcut(copy and rows[4] or header.g[2])
+	check(#data.Shortcuts == 1 and data.Shortcuts[1] == kept and header.g[1].__shortcutSource == rows[3],
+		"both removals leave the surviving occurrence in place")
+	app, rows, header = loginWithQuest(data, { 2, 4 })
+	check(#header.g == 0 and kept.path == original and not header.expanded,
+		"removed locations cannot replace a missing occurrence after login")
+	app, rows, header = loginWithQuest(data, { 4, 5, 2, 6 })
+	check(#header.g == 0 and kept.path == original, "do not guess between two new locations")
+	app, rows, header = loginWithQuest(data, { 5, 2, 3, 4 })
+	check(header.g[1].__shortcutSource == rows[3], "the saved path still wins over a possible move")
+	app, rows, header = loginWithQuest(data, { 4, 2 }, true)
+	check(header.g[1].__shortcutSource == rows.hidden and kept.path == original,
+		"a hidden substitute does not change the saved path")
+	app, rows, header = loginWithQuest(data, { 2, 5, 4 })
+	local moved = app.GenerateSourceHash(rows[5])
+	check(header.g[1].__shortcutSource == rows[5] and kept.path == moved, "accept one genuinely new location")
+	app, rows, header = loginWithQuest(data, { 2 })
+	check(#header.g == 0 and kept.path == moved, "the sole remaining hit is still excluded after a move")
+	app.ToggleShortcut(rows[2])
+	check(#header.g == 1 and header.g[1].__shortcutSource == rows[2] and #data.Shortcuts == 2,
+		"the player can still add a removed location as a separate shortcut")
+	app, rows, header = loginWithQuest(data, { 2, 5 })
+	check(#header.g == 2 and header.g[1].__shortcutSource == rows[5] and header.g[2].__shortcutSource == rows[2],
+		"both shortcuts return in saved order")
+end
+
+-- Removing a borrowed copy concerns its saved Main path. A separate hidden
+-- shortcut, even one restored after login, must still be able to use that row.
+do
+	local data = {}
+	local app, rows, header = loginWithQuest(data, { 2 })
+	app.ToggleShortcut(rows[2])
+	app, rows, header = loginWithQuest(data, {}, true)
+	check(header.g[1].__shortcutSource == rows.hidden, "borrow the hidden row while Main is absent")
+	local path = app.GenerateSourceHash(rows.hidden)
+	table.insert(data.Shortcuts, { key = "questID", id = 42, path = path })
+	app.ToggleShortcut(header.g[1])
+	app, rows, header = loginWithQuest(data, { 2 }, true)
+	check(#header.g == 1 and header.g[1].__shortcutSource == rows.hidden and data.Shortcuts[1].path == path,
+		"remember the removed Main path instead of the borrowed hidden source")
+	app, rows, header = loginWithQuest(data, { 2, 3, 4 }, "last")
+	check(#header.g == 1 and header.g[1].__shortcutSource == rows.hidden and data.Shortcuts[1].path == path,
+		"check the full hidden path before choosing among new Main locations")
+end
+
+-- The same number on a different class or a different quest must not
+-- acquire removal history. Deleting the last matching entry ends its scope.
+do
+	local data = {}
+	local app, rows = loginWithQuest(data, { 2 })
+	app.ToggleShortcut(rows.other)
+	app.ToggleShortcut(rows.item)
+	app.ToggleShortcut(rows[2])
+	app.ToggleShortcut(rows[2])
+	check(not data.Shortcuts[1].removedPaths and not data.Shortcuts[2].removedPaths,
+		"leave unrelated keys and IDs alone")
+	app.ToggleShortcut(rows[2])
+	check(not data.Shortcuts[3].removedPaths, "a new shortcut starts without exclusions")
+end
+
 -- The header itself is no shortcut
 check(not f.app.ToggleShortcut(header), "the header can't be added")
 check(#account.Shortcuts == 0, "nothing is saved for the header")

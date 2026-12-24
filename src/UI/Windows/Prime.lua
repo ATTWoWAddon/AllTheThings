@@ -66,15 +66,52 @@ local ShortcutsHeader
 local function ShortcutText(key, default)
 	return rawget(L, key) or default
 end
--- The group in the Main list with this key and ID. The search also finds groups of the hidden lists (e.g. the Hidden
--- Quest Triggers of a raid are listed under a raid of their own), which would never show as a shortcut: they are only
--- used when the Main list has none.
-local function FindShortcutObject(key, id)
-	local results = app.SearchForObject(key, id, "key", true)
-	for i=1,#results do
-		if app.IsInDatabase(results[i]) then return results[i] end
+-- Remember a removal only on surviving shortcuts for the same Thing.
+-- Keep the history across moves, but never block a new shortcut the
+-- player deliberately adds at a previously removed location.
+local function RememberRemovedPath(entry, removed)
+	if entry.path and removed.path and entry.path ~= removed.path
+		and entry.key and entry.key == removed.key and entry.id and entry.id == removed.id then
+		entry.removedPaths = entry.removedPaths or {}
+		entry.removedPaths[removed.path] = true
 	end
-	return results[1]
+end
+-- Compare the full location, including the root of a hidden list. Return
+-- the hash as well so a restore can compare candidates without rebuilding it.
+local function IsRemovedPath(entry, source)
+	if entry and entry.removedPaths then
+		local path = app.GenerateSourceHash(source)
+		return entry.removedPaths[path], path
+	end
+end
+-- Fresh clicks and shortcuts without removals still take the first Main
+-- result, falling back to a hidden group only if no Main group exists.
+local function FindShortcutObject(key, id, entry)
+	local results = app.SearchForObject(key, id, "key", true)
+	if not entry or not entry.removedPaths then
+		for i=1,#results do
+			if app.IsInDatabase(results[i]) then return results[i] end
+		end
+		return results[1]
+	end
+	-- After a removal, prefer the exact saved occurrence even if it is
+	-- hidden and appears last. Otherwise require a unique remaining Main
+	-- location or, with none, a unique hidden substitute.
+	local best, bestPath, bestIsMain, ambiguous
+	for i=1,#results do
+		local ref = results[i]
+		local removed, path = IsRemovedPath(entry, ref)
+		if not removed then
+			if path == entry.path then return ref end
+			local main = app.IsInDatabase(ref)
+			if not best or (main and not bestIsMain) then
+				best, bestPath, bestIsMain, ambiguous = ref, path, main, false
+			elseif main == bestIsMain and path ~= bestPath then
+				ambiguous = true
+			end
+		end
+	end
+	if not ambiguous then return best end
 end
 -- The group in the database which the saved shortcut is
 local function FindShortcutSource(entry)
@@ -82,11 +119,13 @@ local function FindShortcutSource(entry)
 	if path then
 		local hashes = { (">"):split(path) }
 		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes)
-		if ref then return ref end
+		-- The shared lookup starts at segment two. After a removal a
+		-- matching tail under a different root cannot prove an exact hit.
+		if ref and (not entry.removedPaths or app.GenerateSourceHash(ref) == path) then return ref end
 	end
 	local key, id = entry.key, entry.id
 	if key and id then
-		local ref = FindShortcutObject(key, id)
+		local ref = FindShortcutObject(key, id, entry)
 		-- (it moved, or was saved as a group of a hidden list: save where it is now, so that a click on it finds it)
 		if ref and app.IsInDatabase(ref) then entry.path = app.GenerateSourceHash(ref) end
 		return ref
@@ -247,6 +286,18 @@ local function RefreshShortcuts()
 	local window = app:GetWindow("Prime", true)
 	if window then app.CallbackHandlers.Callback(window.Update, window) end
 end
+-- Both the original row and its shortcut copy remove the saved path.
+-- A displayed copy can be borrowing a hidden group with a different path.
+local function RemoveShortcut(index, source)
+	local removed = tremove(SavedShortcuts, index)
+	for _,entry in ipairs(SavedShortcuts) do
+		RememberRemovedPath(entry, removed)
+	end
+	BuildShortcuts()
+	RefreshShortcuts()
+	app.print(ShortcutText("SHORTCUT_REMOVED", "Removed %s from your Shortcuts."):format(source.text or "?"))
+	return true
+end
 -- Ctrl + Right Click on a row (see the click handlers in Window Definitions)
 app.ToggleShortcut = function(o)
 	if not o or o == ShortcutsHeader or not SavedShortcuts then return end
@@ -254,12 +305,9 @@ app.ToggleShortcut = function(o)
 	local entry = o.__shortcut
 	if entry then
 		for i=#SavedShortcuts,1,-1 do
-			if SavedShortcuts[i] == entry then tremove(SavedShortcuts, i) end
+			if SavedShortcuts[i] == entry then return RemoveShortcut(i, o) end
 		end
-		BuildShortcuts()
-		RefreshShortcuts()
-		app.print(ShortcutText("SHORTCUT_REMOVED", "Removed %s from your Shortcuts."):format(o.text or "?"))
-		return true
+		return
 	end
 	local source = GetShortcutSource(o)
 	local key = source and source.key
@@ -270,13 +318,7 @@ app.ToggleShortcut = function(o)
 	local path = app.GenerateSourceHash(source)
 	-- On a group which is already a shortcut: remove it as well
 	for i=#SavedShortcuts,1,-1 do
-		if SavedShortcuts[i].path == path then
-			tremove(SavedShortcuts, i)
-			BuildShortcuts()
-			RefreshShortcuts()
-			app.print(ShortcutText("SHORTCUT_REMOVED", "Removed %s from your Shortcuts."):format(source.text or "?"))
-			return true
-		end
+		if SavedShortcuts[i].path == path then return RemoveShortcut(i, source) end
 	end
 	SavedShortcuts[#SavedShortcuts + 1] = { path = path, key = key, id = source[key] }
 	BuildShortcuts()
