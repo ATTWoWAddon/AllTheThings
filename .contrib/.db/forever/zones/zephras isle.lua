@@ -600,9 +600,35 @@ maproot(MAP.ZEPHRAS_ISLE, {
 					i(5175),	-- Earth Totem
 				},
 			}),
+			q(98517, {	-- Call of Fire (Breadcrumb)
+				qgs = {
+					3032,	-- Beram Skychaser <Shaman Trainer>
+					3344,	-- Kardris Dreamseeker <Shaman Trainer>
+					3066,	-- Narm Skychaser <Shaman Trainer>
+					3173,	-- Swart <Shaman Trainer>
+				},
+				coords = {
+					{ 22.8, 19.4, MAP.THUNDER_BLUFF },
+					{ 38.8, 36.4, MAP.ORGRIMMAR },
+					{ 48.4, 59.2, MAP.MULGORE },
+					{ 54.4, 42.6, MAP.DUROTAR },
+				},
+				classes = { SHAMAN },
+				races = { SKYBORNE_HORDE },
+				isBreadcrumb = true,
+				lvl = 10,
+			}),
 			q(97243, {	-- Call of Fire
-				qg = 252382,	-- Sessaria Skystride
-				coord = { 58.2, 78.4, MAP.ZEPHRAS_ISLE },
+				sourceQuest = 98517,	-- Call of Fire (Breadcrumb)
+				qgs = {
+					254082,	-- Aarnor Galestrike <Shaman Trainer>
+					252382,	-- Sessaria Skystride <Shaman Trainer>
+				},
+				qi = 6653,	-- Torch of the Dormant Flame (PQI!)
+				coords = {
+					{ 43.4, 44.8, MAP.ZEPHRAS_ISLE },
+					{ 58.2, 78.4, MAP.ZEPHRAS_ISLE },
+				},
 				classes = { SHAMAN },
 				races = { SKYBORNE_HORDE },
 				lvl = 10,
@@ -633,6 +659,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				lvl = 10,
 				groups = {
 					i(5176),	-- Fire Totem
+					i(263412),	-- Totem of Charged Flames
 				},
 			}),
 			q(97963, {	-- Camping 101: Alchemy
@@ -1282,7 +1309,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				lvl = 4,
 				groups = {
 					i(263411),	-- Windcharged Leaf
-					i(263412),	-- Windcarved Effigy
+					i(263412),	-- Totem of Charged Flames
 				},
 			}),
 			q(93165, {	-- Mercy Falls on Deaf Ears

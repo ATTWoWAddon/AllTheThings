@@ -995,7 +995,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				sourceQuest = 1525,	-- Call of Fire (3/5)
 				qg = 5900,	-- Telf Joolam
 				coord = { 38.6, 58.8, MAP.DUROTAR },
-				races = HORDE_ONLY,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				repeatable = true,
 				lvl = 10,

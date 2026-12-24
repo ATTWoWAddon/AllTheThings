@@ -74,7 +74,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						altQuests = { 1516 },	-- Call of Earth (1/3 Durotar)
 						qg = 5888,	-- Seer Ravenfeather
 						coord = { 44.8, 76.2, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						lvl = 4,
 						groups = {
@@ -90,7 +90,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						qg = 5888,	-- Seer Ravenfeather
 						qi = 6635,	-- Earth Sapta
 						coord = { 44.8, 76.2, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						lvl = 4,
 					}),
@@ -100,7 +100,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						qg = 5891,	-- Minor Manifestation of Earth
 						qi = 6656,	-- Rough Quartz
 						coord = { 53.8, 80.4, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						lvl = 4,
 						groups = {
@@ -115,7 +115,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						altQuests = { 1463 },	-- Earth Sapta (Durotar)
 						qg = 5888,	-- Seer Ravenfeather
 						coord = { 44.8, 76.2, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						repeatable = true,
 						lvl = 4,

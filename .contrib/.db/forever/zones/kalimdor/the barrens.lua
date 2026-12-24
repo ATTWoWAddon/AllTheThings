@@ -393,14 +393,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 3173,	-- Swart <Shaman Trainer>
 				coord = { 54.4, 42.6, MAP.DUROTAR },
 				classes = { SHAMAN },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				isBreadcrumb = true,
 				lvl = 10,
 			}),
 			q(2984, {	-- Call of Fire (1/5) [Mulgore]
 				qg = 3066,	-- Narm Skychaser <Shaman Trainer>
 				coord = { 48.4, 59.2, MAP.MULGORE },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN },
 				classes = { SHAMAN },
 				isBreadcrumb = true,
 				lvl = 10,
@@ -409,7 +409,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 5892,	-- Searn Firewarder
 				coord = { 37.8, 37.4, MAP.ORGRIMMAR },
 				classes = { SHAMAN },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				isBreadcrumb = true,
 				lvl = 10,
 			}),
@@ -417,7 +417,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 5906,	-- Xanis Flameweaver
 				coord = { 25.2, 21.0, MAP.THUNDER_BLUFF },
 				classes = { SHAMAN },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				isBreadcrumb = true,
 				lvl = 10,
 			}),
@@ -430,7 +430,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 				qg = 5907,	-- Kranal Fiss
 				coord = { 55.8, 20.0, MAP.THE_BARRENS },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -441,7 +441,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 1524,	-- Call of Fire (2/5)
 				qg = 5900,	-- Telf Joolam
 				coord = { 38.6, 58.8, MAP.DUROTAR },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -466,7 +466,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 5900,	-- Telf Joolam
 				qi = 6653,	-- Torch of the Dormant Flame
 				coord = { 38.6, 58.8, MAP.DUROTAR },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -484,7 +484,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 1526,	-- Call of Fire (4/5)
 				provider = { "o", 61934 },	-- Brazier of the Dormant Flame
 				coord = { 38.9, 58.2, MAP.DUROTAR },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -493,6 +493,9 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 						description = "You must keep this in your bags forever.",
 					}),
 					i(6654),	-- Torch of the Eternal Flame
+					i(263412, {	-- Totem of Charged Flames
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			q(2985, {	-- Call of Water (1/9) [Durotar]
