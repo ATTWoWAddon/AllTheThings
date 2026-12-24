@@ -139,16 +139,12 @@ instanceroot(2981, {	-- Hyjal Summit
 			creatureID = 249787,	-- Anara Chillwind
 			groups = {
 				i(278300),	-- Astral Bindings
-				i(278500, {	-- Convergence Plate
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278500),	-- Convergence Plate
 				i(278302),	-- Crown of the Crescent Hunt
 				i(278221),	-- Eventide Blade
 				i(278310),	-- Gauntlets of Lunar Resolve
 				i(278524),	-- Moon Guard Warhelm
-				i(278308, {	-- Moonsplitter Cord
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278308),	-- Moonsplitter Cord
 				i(278306),	-- Moonstep Slippers
 				i(278538),	-- Oath of Elune
 				i(278301),	-- Phasewalkers
@@ -191,16 +187,12 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279042),	-- Corrupted Boots of the Harbinger
 				i(279041),	-- Corrupted Boots of the Sentinel
 				i(279040),	-- Corrupted Boots of the Warden
-				i(278451, {	-- Crown of Vigilance
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278451),	-- Crown of Vigilance
 				i(278390),	-- Godhunter Grips
 				i(278410),	-- Spaulders of the King's Hunt
 				i(16665),	-- Tome of Tranquilizing Shot
 				i(278389),	-- Wildweave Pants
-				i(278224, {	-- Yjn'raathma, Sword of the Still Wind
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278224),	-- Yjn'raathma, Sword of the Still Wind
 			},
 		}),
 		e(3344, {	-- Ancient of Decay
@@ -263,9 +255,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278474),	-- Legplates of Mourning
 				i(278450),	-- Phantomspeaker Mask
 				i(278505),	-- Shackles of Lost Sisters
-				i(278463, {	-- Shriekstep Slippers
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278463),	-- Shriekstep Slippers
 				i(278229),	-- Soulrip Staff
 				i(278449),	-- Tunic of the Restless
 				i(278445),	-- Vambraces of Bound Spirit
@@ -328,9 +318,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279482),	-- Mantle of Malignant Ascension
 				i(280603),	-- Mossmane Groverunner (MOUNT!)
 				i(280210),	-- Ritualforged Breastplate
-				i(278477, {	-- Sorlandris, Branch of a Thousand Shapes
-					timeline = { TIMELINE.CREATED_1_60_1 },
-				}),
+				i(278477),	-- Sorlandris, Branch of a Thousand Shapes
 				i(291869),	-- Wild God's Blessing
 				i(278427),	-- Worldspine Maul
 			},
@@ -339,6 +327,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			i(279513),	-- Dream's Divide
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
 			i(279517),	-- Frost Giant Belt
+			i(279519),	-- Gift of Cenarius (TOY!)
 			i(279515),	-- Howling Peak Helm
 			i(279516),	-- Overgrowth Leggings
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
