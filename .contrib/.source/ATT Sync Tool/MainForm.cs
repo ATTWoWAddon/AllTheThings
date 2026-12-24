@@ -1,253 +1,296 @@
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Linq;
-using System.Runtime.InteropServices;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
-using Microsoft.Win32;
 
 namespace ATT
 {
-	public partial class MainForm : Form
+	/// <summary>
+	/// The only window: pick a game version, check the accounts and characters, then combine them.
+	/// It shows what will change before anything is written.
+	/// </summary>
+	public sealed class MainForm : Form
 	{
-		#region Static Functionality
-		/// <summary>
-		/// Whether or not the addon should startup automatically.
-		/// </summary>
-		public static PropertyChanged<bool> StartupAutomatically { get; }
-
-		/// <summary>
-		/// Get whether or not the program should startup automatically.
-		/// </summary>
-		/// <returns></returns>
-		private static bool GetStartupAutomatically()
+		/// <summary>A game version in the drop-down list.</summary>
+		private sealed class FlavorItem
 		{
-			try
+			public string Folder;
+			public override string ToString()
 			{
-				using (RegistryKey key = Registry.CurrentUser.OpenSubKey(@"SOFTWARE\ATT\ATT Sync Tool", true))
+				switch (Folder)
 				{
-					if (key != null)
-					{
-						bool StartupAutomatically = Convert.ToBoolean(key.GetValue("StartupAutomatically", false));
-						key.Close();
-						return StartupAutomatically;
-					}
-					else
-					{
-						Registry.CurrentUser.CreateSubKey(@"SOFTWARE\ARR\ATT Sync Tool")?.Close();
-						return true;
-					}
+					case "_retail_": return "Retail";
+					case "_forever_": return "Forever";
+					case "_classic_": return "Classic (progression)";
+					case "_classic_era_": return "Classic Era (Era, Hardcore, Season of Discovery)";
+					case "_anniversary_": return "Classic Anniversary";
+					default: return Folder.Trim('_').Replace('_', ' ');
 				}
 			}
-			catch (Exception e)
-			{
-				Trace.WriteLine(e);
-			}
-			return false;
 		}
 
-		/// <summary>
-		/// Set whether or not the program should startup automatically.
-		/// </summary>
-		/// <param name="startup">Whether or not to startup automatically.</param>
-		private static void SetStartupAutomatically(bool startup)
-		{
-			try
-			{
-				using (RegistryKey rk = Registry.CurrentUser.OpenSubKey("SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run", true))
-				{
-					if (rk != null)
-					{
-						if (startup)
-							rk.SetValue(Application.ProductName, Application.ExecutablePath);
-						else
-							rk.DeleteValue(Application.ProductName, false);
-						rk.Close();
-					}
-				}
-			}
-			catch (Exception e)
-			{
-				Trace.WriteLine(e);
-			}
-			try
-			{
-				using (RegistryKey rk = Registry.CurrentUser.OpenSubKey(@"SOFTWARE\ATT\ATT Sync Tool", true))
-				{
-					if (rk != null)
-					{
-						rk.SetValue("StartupAutomatically", startup ? 1 : 0);
-						rk.Close();
-					}
-				}
-			}
-			catch (Exception e)
-			{
-				Trace.WriteLine(e);
-			}
+		/// <summary>Extra World of Warcraft folders the player added, one per line.</summary>
+		private static readonly string FolderList = Path.Combine(
+			Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ATT Sync Tool", "folders.txt");
 
-			Trace.WriteLine(startup ? "Start with Windows." : "Do NOT start with Windows.");
-		}
+		private readonly ComboBox flavors = new ComboBox { DropDownStyle = ComboBoxStyle.DropDownList, Width = 330 };
+		private readonly ListView accountList = CreateList("Account", 200, "Characters", 80, "File saved", 140, "Status", 420);
+		private readonly ListView characterList = CreateList("Character", 230, "Class", 100, "Level", 50, "Ruleset", 80, "Last played", 140, "Change", 320);
+		private readonly Label summary = new Label { AutoSize = true, Margin = new Padding(3, 8, 3, 8) };
+		private readonly Button combine = CreateButton("Combine accounts");
+		private readonly Button restore = CreateButton("Undo last combine");
 
-		/// <summary>
-		/// Class constructor.
-		/// </summary>
-		static MainForm()
-		{
-			Tracer.Initialize();
-
-			// Cache whether or not the setting for starting the tool with Windows is turned on.
-			StartupAutomatically = new PropertyChanged<bool>(GetStartupAutomatically());
-			StartupAutomatically.OnValueChanged += SetStartupAutomatically;
-		}
-		#endregion
+		private List<AccountFile> accounts = new List<AccountFile>();
+		private List<CharacterChange> plan = new List<CharacterChange>();
+		/// <summary>Characters the player switched on or off. Others use the default.</summary>
+		private readonly Dictionary<string, bool> characterChoices = new Dictionary<string, bool>();
+		/// <summary>Set while the lists are filled, so check box events aren't taken for clicks.</summary>
+		private bool filling;
 
 		public MainForm()
 		{
-			InitializeComponent();
-			Tracer.OnWrite += Tracer_OnWrite;
-			StartupAutomatically.OnValueChanged += StartupAutomatically_OnValueChanged;
-			ATT.Database.Initialize();
+			Text = "ATT Sync Tool";
+			Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+			Font = SystemFonts.MessageBoxFont;
+			AutoScaleMode = AutoScaleMode.Dpi;
+			ClientSize = new Size(980, 680);
+			MinimumSize = new Size(700, 500);
+			StartPosition = FormStartPosition.CenterScreen;
+
+			var refresh = CreateButton("Refresh");
+			var addFolder = CreateButton("Add WoW folder...");
+			var top = CreateRow(new Label { Text = "Game version:", AutoSize = true, Margin = new Padding(3, 9, 3, 3) }, flavors, refresh, addFolder);
+			var bottom = CreateRow(combine, restore);
+			var layout = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, Padding = new Padding(8) };
+			layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+			layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+			layout.RowStyles.Add(new RowStyle(SizeType.Percent, 30));
+			layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+			layout.RowStyles.Add(new RowStyle(SizeType.Percent, 70));
+			layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+			layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+			layout.Controls.Add(top);
+			layout.Controls.Add(CreateHeading("Accounts to combine"));
+			layout.Controls.Add(accountList);
+			layout.Controls.Add(CreateHeading("Characters to copy (untick one to keep it on its own account)"));
+			layout.Controls.Add(characterList);
+			layout.Controls.Add(summary);
+			layout.Controls.Add(bottom);
+			Controls.Add(layout);
+
+			flavors.SelectedIndexChanged += (sender, e) => ShowAccounts();
+			accountList.ItemChecked += (sender, e) => { if (!filling) ShowCharacters(); };
+			characterList.ItemChecked += (sender, e) =>
+			{
+				if (filling) return;
+				characterChoices[(string)e.Item.Tag] = e.Item.Checked;
+				ShowCharacters();
+			};
+			refresh.Click += (sender, e) => Reload();
+			addFolder.Click += (sender, e) => AddFolder();
+			combine.Click += (sender, e) => Combine();
+			restore.Click += (sender, e) => Restore();
+			Shown += (sender, e) => Reload();
 		}
 
-		~MainForm()
+		#region Controls
+		/// <param name="columns">Pairs of a column title and its width.</param>
+		private static ListView CreateList(params object[] columns)
 		{
-			StartupAutomatically.OnValueChanged -= StartupAutomatically_OnValueChanged;
-			Tracer.OnWrite -= Tracer_OnWrite;
+			var list = new ListView { Dock = DockStyle.Fill, View = View.Details, CheckBoxes = true, FullRowSelect = true, ShowItemToolTips = true };
+			for (int i = 0; i < columns.Length; i += 2) list.Columns.Add((string)columns[i], (int)columns[i + 1]);
+			return list;
+		}
+
+		private static Button CreateButton(string text)
+		{
+			return new Button { Text = text, AutoSize = true, Padding = new Padding(8, 3, 8, 3) };
+		}
+
+		private static Label CreateHeading(string text)
+		{
+			return new Label { Text = text, AutoSize = true, Margin = new Padding(3, 8, 3, 3), Font = new Font(SystemFonts.MessageBoxFont, FontStyle.Bold) };
+		}
+
+		private static FlowLayoutPanel CreateRow(params Control[] controls)
+		{
+			var row = new FlowLayoutPanel { Dock = DockStyle.Fill, AutoSize = true, WrapContents = false };
+			row.Controls.AddRange(controls);
+			return row;
+		}
+		#endregion
+
+		#region Lists
+		/// <summary>The accounts of the selected game version.</summary>
+		private IEnumerable<AccountFile> CurrentAccounts =>
+			accounts.Where(account => account.Flavor == (flavors.SelectedItem as FlavorItem)?.Folder);
+
+		private static IEnumerable<string> ReadFolders()
+		{
+			return File.Exists(FolderList) ? File.ReadAllLines(FolderList).Where(line => line.Trim().Length > 0) : Enumerable.Empty<string>();
 		}
 
 		/// <summary>
-		/// When the Startup Automatically value changes, notify the log.
+		/// Read all files again. The game version, the unticked accounts and the character choices are kept.
 		/// </summary>
-		/// <param name="shouldStartupAutomatically">Whether the tool should startup automatically with windows.</param>
-		private void StartupAutomatically_OnValueChanged(bool shouldStartupAutomatically)
+		private void Reload()
 		{
-			if (InvokeRequired)
+			Run(() =>
 			{
-				Invoke((MethodInvoker)delegate { StartupAutomatically_OnValueChanged(shouldStartupAutomatically); });
-				return;
-			}
-			checkBoxStartUp.Checked = shouldStartupAutomatically;
+				var selected = (flavors.SelectedItem as FlavorItem)?.Folder;
+				var roots = SyncEngine.FindInstallations().Concat(ReadFolders())
+					.Distinct(StringComparer.OrdinalIgnoreCase);
+				accounts = SyncEngine.FindAccounts(roots);
+				flavors.Items.Clear();
+				flavors.Items.AddRange(accounts.Select(account => account.Flavor).Distinct()
+					.Select(folder => (object)new FlavorItem { Folder = folder }).ToArray());
+				var index = flavors.Items.Cast<FlavorItem>().ToList().FindIndex(item => item.Folder == selected);
+				if (flavors.Items.Count > 0) flavors.SelectedIndex = Math.Max(index, 0);
+				else ShowAccounts();
+			});
 		}
 
-		private void Tracer_OnWrite(string message)
+		private void ShowAccounts()
 		{
-			if (InvokeRequired)
+			var unticked = new HashSet<string>(accountList.Items.Cast<ListViewItem>()
+				.Where(item => !item.Checked).Select(item => ((AccountFile)item.Tag).FilePath));
+			filling = true;
+			accountList.Items.Clear();
+			var names = CurrentAccounts.GroupBy(account => account.Name).ToDictionary(group => group.Key, group => group.Count());
+			foreach (var account in CurrentAccounts)
 			{
-				Invoke((MethodInvoker)delegate { Tracer_OnWrite(message); });
-				return;
-			}
-			var utcNow = DateTime.Now;
-			message = utcNow.ToShortDateString() + " " + utcNow.ToLongTimeString() + ": " + message;
-			if (textBoxATT.Text.Length > 0 && !textBoxATT.Text.EndsWith(Environment.NewLine)) textBoxATT.Text += Environment.NewLine;
-			textBoxATT.Text += message;
-		}
-
-
-		/// <summary>
-		/// Sync the WTF folder with the ATT Database.
-		/// </summary>
-		public async Task Sync()
-		{
-			if (buttonSyncNow.Enabled)
-			{
-				buttonSyncNow.Enabled = false;
-				if (timerOncePerHour.Enabled)
+				// The same account can exist in a second World of Warcraft folder, such as a copy from another computer.
+				var name = names[account.Name] > 1 ? $"{account.Name} ({account.Root})" : account.Name;
+				var item = new ListViewItem(new[]
 				{
-					timerOncePerHour.Stop();
-					timerOncePerHour.Start();
-				}
-
-				// Sync the Saved Variables with the Database.
-				Trace.WriteLine("Syncing with ATT Saved Variables...");
-				ATT.Database.SyncWithSavedVariables();
-				Trace.WriteLine("Sync complete.");
-				buttonSyncNow.Enabled = true;
+					name, account.Characters.Count(character => !character.Data.IsTrue("isWarbandCache")).ToString(),
+					File.GetLastWriteTime(account.FilePath).ToString("g"), account.Problem ?? "Ready",
+				})
+				{ Tag = account, ToolTipText = account.FilePath };
+				item.Checked = account.Problem == null && !unticked.Contains(account.FilePath);
+				if (account.Problem != null) item.ForeColor = SystemColors.GrayText;
+				accountList.Items.Add(item);
 			}
+			filling = false;
+			ShowCharacters();
 		}
 
-		private void FormMain_Shown(object sender, EventArgs e)
+		private bool IsIncluded(IGrouping<string, CharacterRecord> copies)
 		{
-			checkBoxStartUp.Checked = StartupAutomatically.Value;
-			Hide();
+			return characterChoices.TryGetValue(copies.Key, out bool choice) ? choice : !SyncEngine.IsHardcore(copies);
 		}
 
-		private void FormMain_Resize(object sender, EventArgs e)
+		private void ShowCharacters()
 		{
-			if (this.WindowState == FormWindowState.Minimized)
+			var selected = accountList.Items.Cast<ListViewItem>().Where(item => item.Checked)
+				.Select(item => (AccountFile)item.Tag).Where(account => account.Problem == null).ToList();
+			var groups = selected.SelectMany(account => account.Characters).Where(character => character.CanShare)
+				.GroupBy(character => character.Key).ToList();
+			var included = groups.ToDictionary(group => group.Key, IsIncluded);
+			plan = SyncEngine.Plan(selected, key => included.TryGetValue(key, out bool include) && include);
+			var changes = plan.ToLookup(change => change.Source.Key);
+
+			filling = true;
+			var top = characterList.TopItem?.Index ?? 0;
+			characterList.BeginUpdate();
+			characterList.Items.Clear();
+			foreach (var group in groups.OrderByDescending(group => group.Max(copy => copy.LastPlayed)))
 			{
-				Hide();
+				var newest = group.OrderByDescending(copy => copy.LastPlayed).First();
+				var added = changes[group.Key].Count(item => item.Existing == null);
+				var updated = changes[group.Key].Count() - added;
+				var change = !included[group.Key] ? "Stays on its account"
+					: string.Join(", ", new[]
+					{
+						added > 0 ? $"New on {added} account{(added == 1 ? "" : "s")}" : null,
+						updated > 0 ? $"Updated on {updated} account{(updated == 1 ? "" : "s")}" : null,
+					}.Where(text => text != null));
+				characterList.Items.Add(new ListViewItem(new[]
+				{
+					newest.Realm.Length > 0 ? $"{newest.Name} - {newest.Realm}" : newest.Name, newest.Class, newest.Level.ToString(),
+					group.Select(copy => copy.Ruleset).FirstOrDefault(ruleset => ruleset != null) ?? "",
+					DateTimeOffset.FromUnixTimeSeconds(newest.LastPlayed).LocalDateTime.ToString("g"),
+					change.Length > 0 ? change : "Up to date",
+				})
+				{ Tag = group.Key, Checked = included[group.Key] });
 			}
-		}
+			characterList.EndUpdate();
+			if (characterList.Items.Count > 0) characterList.TopItem = characterList.Items[Math.Min(top, characterList.Items.Count - 1)];
+			filling = false;
 
-		private void notifyIconATT_MouseDoubleClick(object sender, MouseEventArgs e)
-		{
-			Show();
+			var targets = plan.Select(change => change.Target).Distinct().Count();
+			summary.Text = accounts.Count == 0 ? "No ATT data found. Use \"Add WoW folder...\" to pick your World of Warcraft folder."
+				: selected.Count < 2 ? "Tick at least two accounts to combine them."
+				: plan.Count == 0 ? "These accounts already have the same characters."
+				: $"{plan.Count} character update{(plan.Count == 1 ? "" : "s")} for {targets} account{(targets == 1 ? "" : "s")}.";
+			if (groups.Any(SyncEngine.IsHardcore)) summary.Text += " Hardcore characters stay on their account unless you tick them.";
+			combine.Enabled = plan.Count > 0;
+			restore.Enabled = SyncEngine.LatestBackup(CurrentAccounts) != null;
 		}
+		#endregion
 
-		private void contextMenuStripATT_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
+		#region Actions
+		/// <summary>
+		/// Run an action with a wait cursor and show what went wrong, if anything.
+		/// </summary>
+		private void Run(Action action)
 		{
-			switch (e.ClickedItem.Text)
+			Cursor = Cursors.WaitCursor;
+			try
 			{
-				case "Show":
-					Show();
-					break;
-				case "Exit":
-					Environment.Exit(0);
-					break;
-				default:
-					_ = Sync();
-					break;
+				action();
 			}
-		}
-
-		private void timerOncePerHour_Tick(object sender, EventArgs e)
-		{
-			_ = Sync();
-		}
-
-		protected override void OnVisibleChanged(EventArgs e)
-		{
-			base.OnVisibleChanged(e);
-			if (this.Visible)
+			catch (Exception e) when (e is IOException || e is UnauthorizedAccessException || e is InvalidOperationException
+				|| e is FormatException || e is System.Security.SecurityException)
 			{
-				this.WindowState = FormWindowState.Normal;
-				notifyIconATT.Visible = false;
+				MessageBox.Show(this, e.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
 			}
-			else
+			finally
 			{
-				notifyIconATT.Visible = true;
+				filling = false;
+				Cursor = Cursors.Default;
 			}
 		}
 
-		private void checkBoxStartUp_CheckedChanged(object sender, EventArgs e)
+		private void AddFolder()
 		{
-			StartupAutomatically.Value = checkBoxStartUp.Checked;
-		}
-
-		private void buttonSyncNow_Click(object sender, EventArgs e)
-		{
-			_ = Sync();
-		}
-
-		private void buttonExportToCSV_Click(object sender, EventArgs e)
-		{
-			var dialogResult = dialogExportAsCSV.ShowDialog();
-			if (dialogResult == DialogResult.OK)
+			using (var dialog = new FolderBrowserDialog { Description = "Pick a World of Warcraft folder. It contains folders such as _retail_ or _classic_era_." })
 			{
-				Trace.WriteLine($"Exporting Account Data to CSV Files...{Environment.NewLine}\t{dialogExportAsCSV.SelectedPath}");
-				var directoryInfo = new DirectoryInfo(dialogExportAsCSV.SelectedPath);
-				if (!directoryInfo.Exists) directoryInfo.Create();
-				Database.ExportToCSV(directoryInfo.FullName);
-				Trace.WriteLine($"Finished exporting files.");
-				Process.Start("explorer.exe", dialogExportAsCSV.SelectedPath);
+				if (dialog.ShowDialog(this) != DialogResult.OK) return;
+				Run(() =>
+				{
+					var root = SyncEngine.NormalizeRoot(dialog.SelectedPath)
+						?? throw new InvalidOperationException("That isn't a World of Warcraft folder.");
+					Directory.CreateDirectory(Path.GetDirectoryName(FolderList));
+					File.WriteAllLines(FolderList, ReadFolders().Concat(new[] { root }).Distinct(StringComparer.OrdinalIgnoreCase));
+				});
 			}
+			Reload();
 		}
+
+		private void Combine()
+		{
+			Run(() =>
+			{
+				var backups = SyncEngine.Apply(plan);
+				MessageBox.Show(this, $"Done. Your old files are saved in:{Environment.NewLine}{string.Join(Environment.NewLine, backups)}"
+					+ $"{Environment.NewLine}{Environment.NewLine}ATT counts the new characters the next time you log in.",
+					Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
+			});
+			Reload();
+		}
+
+		private void Restore()
+		{
+			var backup = SyncEngine.LatestBackup(CurrentAccounts);
+			if (backup == null) return;
+			if (MessageBox.Show(this, $"Put back the files from {backup.Substring(0, 16)}? ATT data saved after that is moved to a backup folder and no longer counts in the game.",
+				Text, MessageBoxButtons.OKCancel, MessageBoxIcon.Question) != DialogResult.OK) return;
+			Run(() => SyncEngine.Restore(CurrentAccounts, backup));
+			Reload();
+		}
+		#endregion
 	}
 }

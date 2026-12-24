@@ -1,4 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The tool is one executable without NuGet packages or a Lua runtime, so
+    players can download it and run it on its own.
+  -->
   <PropertyGroup>
     <Platforms>x64</Platforms>
     <Platform>x64</Platform>
@@ -18,14 +22,4 @@
   <PropertyGroup Condition="'$(Configuration)' == 'Classic Era' Or '$(Configuration)' == 'Classic TBC' Or '$(Configuration)' == 'Classic Wrath'">
     <Optimize>true</Optimize>
   </PropertyGroup>
-  <ItemGroup>
-    <!--
-      MSBuild generates the KeraLua binding redirect in ATT Sync Tool.exe.config
-      when NLua needs it. A fixed version in App.config would go stale when
-      Dependabot updates KeraLua in Directory.Packages.props.
-    -->
-    <PackageReference Include="KeraLua" />
-    <PackageReference Include="NLua" />
-    <ProjectReference Include="..\Database\Database.csproj" />
-  </ItemGroup>
 </Project>

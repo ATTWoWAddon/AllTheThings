@@ -128,7 +128,7 @@ $groups = @{
 		Required = @(
 			'.contrib/src/Parser/Program.cs',
 			'.contrib/src/MiniJSON/MiniJSON.cs',
-			'.contrib/.source/ATT Sync Tool/MainForm.Designer.cs'
+			'.contrib/.source/ATT Sync Tool/MainForm.cs'
 		)
 		Minimum = 3
 	}
