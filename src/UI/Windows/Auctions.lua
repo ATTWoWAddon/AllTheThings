@@ -310,12 +310,23 @@ local AuctionsWindow;
 -- Each item is only waited for once: items the game can't load (it answers with success = false, or loads them
 -- without a vendor price) would otherwise queue a refresh on every Update and keep the window refreshing forever.
 local PendingVendorPrices, RequestedVendorPrices, VendorPriceRefreshQueued = {}, {}, nil;
+-- The game can drop an item from its cache again after loading it (a scan asks for thousands of them), which would make
+-- a price that was already known unknown later on: remember every vendor price once it was seen.
+local VendorPrices = {};
+local function GetVendorPrice(itemID)
+	local vendorPrice = VendorPrices[itemID];
+	if not vendorPrice then
+		vendorPrice = select(11, GetItemInfo(itemID));
+		VendorPrices[itemID] = vendorPrice;
+	end
+	return vendorPrice;
+end
 local VendorPriceFrame = CreateFrame("Frame");
 VendorPriceFrame:RegisterEvent("GET_ITEM_INFO_RECEIVED");
 VendorPriceFrame:SetScript("OnEvent", function(_, _, itemID, success)
 	if not itemID or not PendingVendorPrices[itemID] then return end
 	PendingVendorPrices[itemID] = nil;
-	if not success or not select(11, GetItemInfo(itemID)) then return end
+	if not success or not GetVendorPrice(itemID) then return end
 	if VendorPriceRefreshQueued or not AuctionsWindow then return end
 	VendorPriceRefreshQueued = true;
 	C_Timer.After(0.5, function()
@@ -327,7 +338,7 @@ end);
 -- Maximum Above Vendor Price, and whether that limit is known. Items without a vendor price count their full price.
 local function GetMaximumPriceForItem(itemID)
 	if MaximumAboveVendor >= GoldCap or not itemID then return MaximumPrice, true; end
-	local vendorPrice = select(11, GetItemInfo(itemID));
+	local vendorPrice = GetVendorPrice(itemID);
 	if not vendorPrice then
 		if not RequestedVendorPrices[itemID] then
 			RequestedVendorPrices[itemID] = true;
@@ -806,8 +817,10 @@ if BuyAllBackend then
 			end
 		end);
 	end
-	-- Fills the queue with the rows the Appearances list shows (the same checks as the window's VisibilityFilter)
-	-- and returns how many candidates still wait for their vendor price, which the Maximum Above Vendor Price needs.
+	-- Fills the queue with the missing appearances the Appearances list shows: the same price limits and filters,
+	-- checked here instead of using the rows' visibility, which is only right once the window refreshed
+	-- (like in UpdateGroup, an item which is needed as a cost isn't filtered).
+	-- Returns how many candidates still wait for their vendor price, which the Maximum Above Vendor Price needs.
 	local function BuildQueue(group)
 		wipe(queue);
 		local seen, pending = {}, 0;
@@ -818,17 +831,22 @@ if BuyAllBackend then
 			-- but aren't collectible, e.g. profession tools like the Arclight Spanner).
 			if itemID and price and price > 0 and o.collectible and not o.collected and not o.saved and not seen[itemID] then
 				maxPrice, known = GetMaximumPriceForItem(itemID);
-				if not known then
+				if price <= maxPrice then
+					-- (without a vendor price the limit is the lowest it can be, so these are fine either way)
+					if o.isCost or app.GroupFilter(o) then
+						seen[itemID] = true;
+						queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price };
+					end
+				elseif not known and price <= MaximumPrice and (o.isCost or app.GroupFilter(o)) then
 					pending = pending + 1;
-				elseif price <= maxPrice and app.VisibilityFilter(o) then
-					seen[itemID] = true;
-					queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price };
 				end
 			end
 		end
 		return pending;
 	end
 	local function BeginBuyAll()
+		-- Show the same items in the list
+		if AuctionsWindow then AuctionsWindow:Update(true); end
 		total, bought = #queue, 0;
 		if total < 1 then
 			running = false;
@@ -846,7 +864,8 @@ if BuyAllBackend then
 		running = true;
 		ProcessNext();
 	end
-	-- How long (seconds) Buy All waits for missing vendor prices before it starts without those items
+	-- Buy All waits for missing vendor prices as long as they keep arriving, and starts without the rest once none did for
+	-- PRICE_WAIT seconds (some items never load). While waiting, it says how many are left every PRICE_WAIT seconds.
 	local PRICE_WAIT, PRICE_WAIT_STEP = 10, 0.5;
 	StartBuyAll = function(group)
 		if running then
@@ -862,14 +881,25 @@ if BuyAllBackend then
 		local pending = BuildQueue(group);
 		if pending < 1 then return BeginBuyAll(); end
 		running = true;
-		app.print((rawget(L, "AUCTIONS_BUY_ALL_LOADING") or "Loading the vendor prices of %d items first..."):format(pending));
-		local waited = 0;
+		local function PrintLoading()
+			app.print((rawget(L, "AUCTIONS_BUY_ALL_LOADING") or "Loading the vendor prices of %d items first..."):format(pending));
+		end
+		PrintLoading();
+		-- waited: seconds since the last price arrived, sincePrint: seconds since the last message
+		local waited, sincePrint, lastPending = 0, 0, pending;
 		local function Wait()
 			if not running then return end
 			if not Backend.IsOpen() then return Finish() end
-			waited = waited + PRICE_WAIT_STEP;
+			waited, sincePrint = waited + PRICE_WAIT_STEP, sincePrint + PRICE_WAIT_STEP;
 			pending = BuildQueue(group);
+			if pending ~= lastPending then
+				waited, lastPending = 0, pending;
+			end
 			if pending > 0 and waited < PRICE_WAIT then
+				if sincePrint >= PRICE_WAIT then
+					sincePrint = 0;
+					PrintLoading();
+				end
 				return C_Timer_After(PRICE_WAIT_STEP, Wait);
 			end
 			BeginBuyAll();
@@ -887,11 +917,24 @@ end
 do	-- Auction Item Type
 	local KEY = "itemID"
 	-- Only update an Auction Item if it's within the price limits
+	-- Learned appearances which are still needed as a cost for something else are listed under Miscellaneous (a second
+	-- Auction Item with 'learnedCost') instead of Appearances ('isAppearance'), which is about what is left to learn.
 	local function OnUpdateAuctionItem(t, parent, UpdateGroup)
-		local price = t.price
-		if price <= GetMaximumPriceForItem(t.itemID) then return end
-
-		return true
+		if t.price > GetMaximumPriceForItem(t.itemID) then
+			t.visible = nil
+			return true
+		end
+		if t.learnedCost then
+			if t.collected and t.isCost then return end
+			t.visible = nil
+			return true
+		end
+		if t.isAppearance and t.isCost and t.collected and not app.CollectedItemVisibilityFilter(t) then
+			-- still counts toward the progress of Appearances
+			if UpdateGroup then UpdateGroup(t, parent) end
+			t.visible = nil
+			return true
+		end
 	end
 	local function SummaryForAuctionItem(t)
 		return t.price and GetCoinTextureString(t.price) or ""
@@ -1464,7 +1507,25 @@ app:CreateWindow("Auctions", {
 
 							-- First time this key value was used.
 							if not keys[value] then
-								keys[value] = app.CreateAuctionItem(searchResult, tonumber(price))
+								local auctionItem = app.CreateAuctionItem(searchResult, tonumber(price))
+								keys[value] = auctionItem
+								local option = data.metas[__type]
+								if option and option.BuyAll then
+									auctionItem.isAppearance = true
+									-- used as a cost: also list it under Miscellaneous, where it only shows once its appearance is learned
+									local usedAsCost = app.SearchForField("itemIDAsCost", itemID)
+									if usedAsCost and #usedAsCost > 0 then
+										local costItem = app.CreateAuctionItem(searchResult, tonumber(price))
+										costItem.learnedCost = true
+										costItem.skipParentTotal = true
+										local costItems = searchResultsByKey.Item
+										if not costItems then
+											costItems = {}
+											searchResultsByKey.Item = costItems
+										end
+										costItems["cost" .. itemID] = costItem
+									end
+								end
 							end
 						end
 
