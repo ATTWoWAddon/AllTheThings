@@ -1,3 +1,4 @@
+-- Keep the label short on the shared Quests row. The hover tooltip expands HQT.
 createLocalizationString({
 	readable = "+HQT",
 	constant = "QUESTS_HIDDEN_TRACKER_CHECKBOX",
@@ -12,7 +13,7 @@ createLocalizationString({
 		ko = "+HQT",	-- TODO: verify it.
 		pt = "+HQT",	-- TODO: verify it.
 		ru = "+HQT",	-- TODO: verify it.
-		cn = "+隐藏任务追踪",
+		cn = "+HQT",
 		tw = "+HQT",
 	},
 })
