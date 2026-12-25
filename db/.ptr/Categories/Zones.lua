@@ -1281,7 +1281,7 @@ qo(3,{cost={{"i",2310,5}},requireSkill=165}),
 r(8322,{itemID=6710,requireSkill=165,skillID=2532})}}),
 q(3781,{coords=890348000880,qg=3516,qi=11103,r=2,rwp=40003,sourceQuest=3764,u=2,g={
 i(11022,{u=2})}}),
-q(3785,{coords=890352000800,qg=4217,r=2,rwp=40003,sourceQuest=3781,u=2,g={
+q(3785,{coords=890352000800,qg=4217,qi=11020,r=2,rwp=40003,sourceQuest=3781,u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
 i(11887,{b=1,u=2})}}),
 q(3803,{coords=890352000800,qg=4217,r=2,repeatable=1,rwp=40003,sourceQuest=3785,u=2,g={
@@ -5096,7 +5096,7 @@ qo(2,{providers={{"i",2320}},requireSkill=165}),
 r(5244,{description="This recipe is not soulbound and can be mailed to both Alliance and Horde alts.",itemID=5083,requireSkill=165,skillID=2532})}}),
 q(1130,{coords=100448005900,isBreadcrumb=1,nextQuests={1131},qg=3387,r=1,rwp=40003,u=2}),
 q(3782,{coords=880784002840,qg=5769,qi=11103,r=1,rwp=40003,sourceQuest=3761,u=2}),
-q(3786,{coords=880708003380,qg=9087,r=1,rwp=40003,sourceQuest=3782,u=2,g={
+q(3786,{coords=880708003380,qg=9087,qi=11020,r=1,rwp=40003,sourceQuest=3782,u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
 i(11887,{b=1,u=2})}}),
 q(3804,{coords=880708003380,qg=9087,r=1,repeatable=1,rwp=40003,sourceQuest=3786,u=2,g={
@@ -8971,7 +8971,7 @@ s(80586,139292,{b=1,f=21,r=1})}}),
 q(25232,{awp=40003,coords=10522004310,qg=3142,r=1,g={
 qo(1,{crs={3195,3196,3199},providers={{"i",52564}}})}}),
 q(924,{coords=100624002000,qg=3521,r=1,rwp=40100,sourceQuest=809,u=2,g={
-q(926,{coords=100624002000,providers={{"o",5620}},r=1,repeatable=1,rwp=40003,sourceQuest=924,u=2,g={
+q(926,{coords=100624002000,providers={{"o",5620},{"o",5621}},r=1,repeatable=1,rwp=40003,sourceQuest=924,u=2,g={
 qo(1,{coords=100470001900,providers={{"i",4986},{"o",3525}},questID=924,u=2})}}),
 s(2098,5420,{b=1,f=4,loc=42,u=2})}}),
 q(25196,{awp=40003,coords=10522004300,qg=3142,r=1,sourceQuest=25232}),
@@ -10777,7 +10777,7 @@ q(2942,{coords=690389001320,providers={{"o",144063}},qis={9306,9307},r=2,rwp=400
 qo(1,{providers={{"i",9307}},u=2}),
 s(3380,9654,{b=1,f=27,u=2}),
 i(9655,{b=1,f=52,u=2})}}),
-q(3791,{coords=690324004380,qg=7879,r=2,rwp=40003,sourceQuests={3787,3788},u=2,g={
+q(3791,{coords=690324004380,qg=7879,qi=11020,r=2,rwp=40003,sourceQuests={3787,3788},u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
 s(4300,11888,{b=1,f=4,loc=44,u=2}),
 s(4301,11889,{b=1,f=7,loc=41,u=2})}}),
@@ -25729,7 +25729,7 @@ n(2481,{coords=470180005440,rwp=40003,u=2,g={
 r(3449,{itemID=6068,requireSkill=171,skillID=2485,u=2})}}),
 n(2668,{coords=470758004540,r=2,g={
 r(3869,{isLimited=1,itemID=14627,requireSkill=197,skillID=2540})}}),
-n(225,{coords=470736004980,r=2,sym={{"select","itemID",929,2025,2029,922,927,2024,925,2030,2028,2209,928,923,924,2208,2026,2027}},g={
+n(225,{coords=470736004980,r=2,sym={{"select","itemID",926,2025,2029,922,927,2024,925,2030,2028,2209,928,923,924,2208,2026,2027}},g={
 s(4371,12247,{f=20,isLimited=1,lvl=12}),
 s(4373,12249,{f=22,isLimited=1,lvl=12})}}),
 n(3134,{coords=470818001980,g={
@@ -140418,7 +140418,7 @@ r(1230066,{cost={{"c",1792,7500}},itemID=257259,pvp=1,requireSkill=773,skillID=2
 r(1230065,{cost={{"c",1792,7500}},itemID=268366,pvp=1,requireSkill=773,skillID=2913})}}),
 flt(50,{pvp=1,g={
 i(257535,{b=1,cost={{"c",1792,5000},{"i",253307,3}},f=55,lvl=90,pvp=1,rwp=120100,spellID=1261765,u=2}),
-i(276187,{awp=120100,cost={{"c",1792,5000},{"i",253307,3}},f=55,pvp=1,rwp=120200,spellID=1309139,u=2})}}),
+i(276187,{awp=120100,cost={{"c",1792,5000},{"i",253307,3}},f=55,pvp=1,rwp=120200,u=2})}}),
 flt(56,{pvp=1,g={
 i(256607,{b=1,cost={{"c",1792,175}},pvp=1,rwp=120100,u=2}),
 i(256559,{cost={{"c",1792,175}},pvp=1,rwp=120100,u=2}),
@@ -145339,8 +145339,7 @@ crit(118101,{achID=63388,id=6,questID=98754}),
 crit(118102,{achID=63388,id=7,questID=97325}),
 crit(118103,{achID=63388,id=8,questID=97239}),
 crit(118104,{achID=63388,id=9,questID=97214}),
-crit(118105,{achID=63388,id=10,questID=98753}),
-crit(115445,{achID=63214,id=7})}),
+crit(118105,{achID=63388,id=10,questID=98753})}),
 ach(63209,{
 de(21862,{itemID=272013}),
 crit(114828,{achID=63209,id=2,providers={{"n",262568}}}),
@@ -145361,7 +145360,8 @@ crit(113664,{achID=62515,id=4,questID=95704}),
 crit(114202,{achID=62515,id=2,questID=92950}),
 crit(114204,{achID=62515,id=6,questID=96221}),
 crit(114850,{achID=63214,id=2})}),
-ach(64716),
+ach(64716,{
+crit(115445,{achID=63214,id=7})}),
 ach(64478,{pvp=1}),
 ach(63232,{
 p(5210,{itemID=289629,npcID=279198,spellID=1329129}),
@@ -147857,7 +147857,7 @@ q(93012,{coords=24370444006670,qg=259778,sourceQuest=93011,g={
 p(5007,{itemID=268557,npcID=260149,spellID=1282832}),
 crit(113021,{achID=62297,id=1})}}),
 hqt(92898,{coords=24370438006840,description="Dialogue becomes available after completing 'Dead End' (93012).",qg=253848,sourceQuest=93012})}})}}),
-h(-753,{awp=120007,description="With the return of Jan’alai, Loa of Fire comes a return to past traditions. She’s ready to bring a new clutch of eggs into the world but Loa Speaker Brek requires assistance with the ceremony and with ensuring all the Loa’s young are released safely from their eggs. Be a part of welcoming the first of her offspring and protecting them as they take their first steps.",g={
+h(-753,{awp=120007,g={
 q(94868,{coords=24370551001830,lvl=83,qg=245512,g={
 qo(5,{providers={{"i",273844}}})}}),
 q(94869,{coords=24370551001830,lvl=83,qg=245512,qi=269612}),

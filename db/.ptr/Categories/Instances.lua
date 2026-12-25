@@ -4294,7 +4294,7 @@ de(4401,{awp=110207,itemID=248332,spellID=1246969})}})}),
 d(2,{awp=40003,g={
 e(89,{npcID=47162,g={
 ach(5366,{
-crit(16041,{achID=4845,id=16})}),
+crit(16041,{achID=4845,id=15})}),
 s(32727,65163,{b=1,f=20,lvl=32,modID=2}),
 s(31829,63470,{b=1,f=7,loc=41,lvl=32,modID=2,rwp=110105,u=2}),
 s(287847,238939,{awp=110105,b=1,f=7,loc=41,lvl=32,modID=2}),
@@ -4306,7 +4306,7 @@ s(287846,238938,{awp=110105,b=1,f=5,loc=42,lvl=32,modID=2}),
 s(93814,157628,{awp=70305,b=1,f=4,loc=44,lvl=7,modID=2})}}),
 e(90,{npcID=47296,g={
 ach(5367,{
-crit(16042,{achID=4845,id=17})}),
+crit(16042,{achID=4845,id=16})}),
 s(32728,65164,{b=1,f=25,lvl=32,modID=2}),
 s(31832,63473,{b=1,f=3,lvl=32,modID=2}),
 s(93933,157752,{awp=70305,b=1,f=4,loc=43,lvl=7,modID=2}),
@@ -4315,7 +4315,7 @@ s(31833,63474,{b=1,f=7,loc=44,lvl=32,modID=2}),
 s(31834,63475,{b=1,f=6,loc=44,lvl=32,modID=2})}}),
 e(91,{npcID=43778,g={
 ach(5368,{
-crit(16043,{achID=4845,id=18})}),
+crit(16043,{achID=4845,id=17})}),
 s(32731,65167,{b=1,f=28,lvl=32,modID=2}),
 s(32729,65165,{b=1,f=24,lvl=32,modID=2}),
 s(32730,65166,{b=1,f=25,lvl=32,modID=2}),
@@ -4324,13 +4324,13 @@ s(93934,157753,{awp=70305,b=1,f=5,loc=42,lvl=7,modID=2}),
 s(93935,157754,{awp=70305,b=1,f=6,loc=44,lvl=7,modID=2})}}),
 e(92,{npcID=47626,g={
 ach(5369,{
-crit(16044,{achID=4845,id=19})}),
+crit(16044,{achID=4845,id=18})}),
 s(32732,65168,{b=1,f=22,lvl=32,modID=2}),
 s(32733,65170,{b=1,f=21,lvl=32,modID=2}),
 i(65169,{b=1,f=52,lvl=32,modID=2})}}),
 e(93,{npcID=47739,g={
 ach(5370,{
-crit(16045,{achID=4845,id=20})}),
+crit(16045,{achID=4845,id=19})}),
 s(32734,65171,{b=1,f=23,lvl=32,modID=2}),
 s(32736,65173,{b=1,f=25,lvl=32,modID=2}),
 s(32735,65172,{b=1,f=27,lvl=32,modID=2}),
@@ -4342,7 +4342,7 @@ crit(14383,{achID=4844,id=9}),
 crit(14383,{achID=5506,id=9})}),
 gach(5141),
 ach(5371,{
-crit(16046,{achID=4845,id=21})}),
+crit(16046,{achID=4845,id=20})}),
 s(31842,63485,{b=1,f=5,loc=40,lvl=32,modID=2}),
 s(31837,63478,{b=1,f=7,loc=40,lvl=32,modID=2}),
 s(31841,63484,{b=1,f=4,loc=43,lvl=32,modID=2}),
@@ -7113,7 +7113,7 @@ s(89259,151073,{awp=70300,b=1,f=7,loc=46,lvl=8,modID=1})}})}),
 d(2,{awp=40003,g={
 e(96,{npcID=46962,g={
 ach(5503,{
-crit(16047,{achID=4845,id=22})}),
+crit(16047,{achID=4845,id=21})}),
 s(31799,63433,{b=1,f=4,loc=42,lvl=32,modID=2}),
 s(31803,63437,{b=1,f=4,loc=43,lvl=32,modID=2}),
 s(31800,63434,{b=1,f=7,loc=44,lvl=32,modID=2}),
@@ -7128,7 +7128,7 @@ s(31806,63444,{b=1,f=7,loc=47,lvl=32,modID=2}),
 s(31805,63440,{b=1,f=4,loc=47,lvl=32,modID=2})}}),
 e(98,{npcID=4278,g={
 ach(5504,{
-crit(16048,{achID=4845,id=23})}),
+crit(16048,{achID=4845,id=22})}),
 s(31807,63445,{b=1,f=22,lvl=32,modID=2}),
 s(31811,63449,{b=1,f=5,loc=41,lvl=32,modID=2}),
 s(31810,63448,{b=1,f=3,lvl=32,modID=2}),
@@ -7148,7 +7148,7 @@ e(100,{npcID=46964,g={
 ach(5505,{
 crit(16086,{achID=5505}),
 crit(16544,{achID=5505}),
-crit(16049,{achID=4845,id=24})}),
+crit(16049,{achID=4845,id=23})}),
 ach(5093,{
 crit(14384,{achID=4844,id=10}),
 crit(14384,{achID=5506,id=10})}),
@@ -21501,7 +21501,7 @@ e(131,{npcID=39625,g={
 ach(5297,{rwp=110100,u=2})}}),
 e(134,{npcID=40484,g={
 ach(5298,{
-crit(15263,{achID=4845,id=25})}),
+crit(15263,{achID=4845,id=24})}),
 ach(5062,{
 crit(13552,{achID=4844,id=6}),
 crit(13552,{achID=5506,id=6})}),
@@ -21628,13 +21628,13 @@ s(27730,56430,{b=1,f=25,lvl=32})}})}}),
 d(2,{
 h(-12,{
 ach(5296,{
-crit(15261,{achID=4845,id=15})})}),
+crit(15261,{achID=4845,id=14})})}),
 e(124,{npcID=39425,g={
 ach(5293,{
-crit(15258,{achID=4845,id=12})})}}),
+crit(15258,{achID=4845,id=11})})}}),
 e(125,{npcID=39428,g={
 ach(5294,{
-crit(15259,{achID=4845,id=13})})}}),
+crit(15259,{achID=4845,id=12})})}}),
 e(126,{npcID=39788}),
 e(127,{npcID=39587}),
 e(128,{npcID=39731,g={
@@ -21646,7 +21646,7 @@ crit(13553,{achID=4844,id=7}),
 crit(13553,{achID=5506,id=7})}),
 gach(5139),
 ach(5295,{
-crit(15260,{achID=4845,id=14})})}})})}}),
+crit(15260,{achID=4845,id=13})})}})})}}),
 inst(186,{awp=40300,coords={710647004990,750662002920},mapID=399,maps={400},savedInstanceID=940,g={
 h(-45,{
 q(30103,{lvl=35,qgs={54548,54634,54972,55779},sourceQuest=30102,g={
@@ -21781,13 +21781,13 @@ d(2,{
 e(117,{npcID=44577}),
 e(118,{crs={43614,49045},g={
 ach(5291,{
-crit(15256,{achID=4845,id=10})})}}),
+crit(15256,{achID=4845,id=9})})}}),
 e(119,{npcID=43612,g={
 ach(5290,{
-crit(15255,{achID=4845,id=9})})}}),
+crit(15255,{achID=4845,id=8})})}}),
 e(122,{npcID=44819,g={
 ach(5292,{
-crit(15257,{achID=4845,id=11})}),
+crit(15257,{achID=4845,id=10})}),
 ach(5066,{
 crit(13574,{achID=4844,id=8}),
 crit(13574,{achID=5506,id=8})}),
@@ -21889,8 +21889,7 @@ ach(5063,{
 crit(13562,{achID=4844,id=4}),
 crit(13562,{achID=5506,id=4})}),
 gach(5136),
-ach(5287,{
-crit(15252,{achID=4845,id=6})}),
+ach(5287),
 i(56350,{b=1,modID=2,rwp=50004,u=2})}})}),
 d(24,{sym={{"sub","tw_instance",67}}})}}),
 inst(68,{coords=2490767608444,mapID=325,savedInstanceID=657,g={
@@ -21942,7 +21941,7 @@ s(27424,55855,{crs={45477,45912,45915,45917,45919,45922,45924,45926,45928,45930,
 i(55854,{crs={45477,45912,45915,45917,45919,45922,45924,45926,45928,45930,45935},f=53,lvl=30,spellID=91142})}),
 h(-12,{
 ach(5289,{
-crit(22268,{achID=4845,id=8})})}),
+crit(22268,{achID=4845,id=7})})}),
 e(114,{npcID=43878,g={
 s(27683,56357,{b=1,f=20,lvl=32}),
 i(157601,{awp=70305,b=1,f=51,lvl=32}),
@@ -21982,7 +21981,7 @@ crit(13568,{achID=4844,id=5}),
 crit(13568,{achID=5506,id=5})}),
 gach(5137),
 ach(5288,{
-crit(15253,{achID=4845,id=7})}),
+crit(15253,{achID=4845,id=6})}),
 i(56372,{b=1,modID=2,rwp=50004,u=2})}})}),
 h(-68,{awp=100100,rwp=100200,u=2,g={
 i(206183,{b=1,f=51,lvl=58,u=2}),
@@ -35258,7 +35257,7 @@ d(104,{difficulties={2,23},g={
 e(1185,{npcID=75839}),
 e(1186,{npcID=76177,g={
 ach(9023,{cr=76283,g={
-crit(25550,{achID=9396,id=8})}})}}),
+crit(25550,{achID=9396,id=5})}})}}),
 e(1216,{npcID=75927,g={
 ach(9551)}}),
 e(1225,{npcID=77734,g={
@@ -35392,10 +35391,10 @@ crit(27629,{achID=9838,awp=60100})}})}),
 d(104,{difficulties={2,23},g={
 e(1138,{crs={77803,77816},g={
 ach(9024,{cr=81834,g={
-crit(25555,{achID=9396,id=9})}})}}),
+crit(25555,{achID=9396,id=6})}})}}),
 e(1163,{crs={79545,79548},g={
 ach(9007,{cr=80936,g={
-crit(25556,{achID=9396,id=10})}})}}),
+crit(25556,{achID=9396,id=7})}})}}),
 e(1133,{npcID=80005,g={
 ach(9052,{
 crit(25536,{achID=9391,id=6})}),
@@ -35434,7 +35433,7 @@ s(59660,110056,{b=1,f=31}),
 i(110017,{b=1,f=53,spellID=1323746})}}),
 e(1237,{npcID=79852,sym={{"sub","common_wod_dungeon_drop",103,-100,-102},{"sub","common_wod_dungeon_drop",103,-102}},g={
 s(59661,110057,{b=1,f=23}),
-i(109997,{b=1,f=53,spellID=165485})}}),
+i(109997,{b=1,f=53,spellID=1336774})}}),
 e(1238,{crs={83612,83613,83616},sym={{"sub","common_wod_dungeon_drop",103,-98,-93,-95},{"sub","common_wod_dungeon_drop",103,-93,-95},{"sub","common_wod_dungeon_drop",103,-95}},g={
 s(59663,110059,{b=1,f=28}),
 s(59662,110058,{b=1,f=34}),
@@ -35451,7 +35450,7 @@ i(110017,{b=1,bonusID=4746,f=53,modID=1,spellID=1323746})})}}),
 e(1237,{npcID=79852,sym={{"sub","common_wod_dungeon_drop",1,-100,-102},{"sub","common_wod_dungeon_drop",1,-102}},g={
 h(-228,{
 s(61145,110057,{b=1,bonusID=4746,f=23,modID=1}),
-i(109997,{b=1,bonusID=4746,f=53,modID=1,spellID=165485})})}}),
+i(109997,{b=1,bonusID=4746,f=53,modID=1,spellID=1336774})})}}),
 e(1238,{crs={83612,83613,83616},sym={{"sub","common_wod_dungeon_drop",1,-98,-93,-95},{"sub","common_wod_dungeon_drop",1,-93,-95},{"sub","common_wod_dungeon_drop",1,-95}},g={
 h(-228,{
 s(61149,110059,{b=1,bonusID=4746,f=28,modID=1}),
@@ -35460,19 +35459,16 @@ s(59664,110060,{b=1,bonusID=4746,f=27,modID=1})}),
 crit(27626,{achID=9838,awp=60100})}})}),
 d(104,{difficulties={2,23},g={
 h(-12,{
-ach(9081,{
-crit(25548,{achID=9396,id=6})})}),
+ach(9081)}),
 e(1235,{crs={81297,81305},g={
-ach(9083,{crs={81603,83026,84520},g={
-crit(25547,{achID=9396,id=5})}})}}),
+ach(9083,{crs={81603,83026,84520}})}}),
 e(1236,{crs={80805,80808,80816}}),
 e(1237,{npcID=79852}),
 e(1238,{crs={83612,83613,83616},g={
 ach(9047,{
 crit(25532,{achID=9391,id=2})}),
 gach(9370),
-ach(9082,{
-crit(25549,{achID=9396,id=7})})}})}}),
+ach(9082)}})}}),
 d(2,{
 e(1235,{crs={81297,81305},sym={{"sub","common_wod_dungeon_drop",2,-90,-92},{"sub","common_wod_dungeon_drop",2,-92}},g={
 s(61142,110055,{b=1,f=21,modID=2}),
@@ -35482,7 +35478,7 @@ s(61144,110056,{b=1,f=31,modID=2}),
 i(110017,{b=1,f=53,modID=2,spellID=1323746})}}),
 e(1237,{npcID=79852,sym={{"sub","common_wod_dungeon_drop",2,-100,-102},{"sub","common_wod_dungeon_drop",2,-102}},g={
 s(61146,110057,{b=1,f=23,modID=2}),
-i(109997,{b=1,f=53,modID=2,spellID=165485})}}),
+i(109997,{b=1,f=53,modID=2,spellID=1336774})}}),
 e(1238,{crs={83612,83613,83616},sym={{"sub","common_wod_dungeon_drop",2,-98,-93,-95},{"sub","common_wod_dungeon_drop",2,-93,-95},{"sub","common_wod_dungeon_drop",2,-95}},g={
 s(61150,110059,{b=1,f=28,modID=2}),
 s(61148,110058,{b=1,f=34,modID=2}),
@@ -35533,17 +35529,17 @@ crit(27631,{achID=9838,awp=60100})}})}),
 d(104,{difficulties={2,23},g={
 e(1139,{npcID=75509,g={
 ach(9018,{
-crit(25559,{achID=9396,id=13})})}}),
+crit(25559,{achID=9396,id=10})})}}),
 e(1168,{npcID=75829}),
 e(1140,{npcID=75452,g={
 ach(9025,{cr=77006,g={
-crit(25560,{achID=9396,id=14})}})}}),
+crit(25560,{achID=9396,id=11})}})}}),
 e(1160,{npcID=76407,g={
 ach(9054,{
 crit(25537,{achID=9391,id=7})}),
 gach(9375),
 ach(9026,{cr=76518,g={
-crit(25561,{achID=9396,id=15})}})}})}}),
+crit(25561,{achID=9396,id=12})}})}})}}),
 d(2,{
 e(1139,{npcID=75509,sym={{"sub","common_wod_dungeon_drop",2,-96,-89},{"sub","common_wod_dungeon_drop",2,-89}},g={
 s(61170,110035,{b=1,f=1,modID=2})}}),
@@ -35741,7 +35737,7 @@ crit(27628,{achID=9838,awp=60100})}})}),
 d(104,{difficulties={2,23},g={
 e(1214,{npcID=81522,g={
 ach(9017,{
-crit(25557,{achID=9396,id=11})})}}),
+crit(25557,{achID=9396,id=8})})}}),
 e(1207,{crs={83892,83893,83894}}),
 e(1209,{crs={84550,84666}}),
 e(1208,{npcID=82682,g={
@@ -35751,7 +35747,7 @@ ach(9053,{
 crit(25535,{achID=9391,id=5})}),
 gach(9374),
 ach(9223,{cr=84329,g={
-crit(25558,{achID=9396,id=12})}}),
+crit(25558,{achID=9396,id=9})}}),
 i(114138,{u=2})}})}}),
 d(2,{
 e(1214,{npcID=81522,sym={{"sub","common_wod_dungeon_drop",2,-89,-93},{"sub","common_wod_dungeon_drop",2,-93}},g={
@@ -35839,20 +35835,20 @@ h(-12,{
 ach(9058,{cr=77075,g={
 follower(178),
 title(110,{style=2}),
-crit(25563,{achID=9396,id=17})}})}),
+crit(25563,{achID=9396,id=14})}})}),
 e(1226,{npcID=76413,g={
 ach(9045,{
-crit(25562,{achID=9396,id=16})})}}),
+crit(25562,{achID=9396,id=13})})}}),
 e(1227,{npcID=76021}),
 n(77081,{description="This rare spawns to the right of Kyrak, the second boss.",g={
 p(1533,{itemID=117528,npcID=86532,spellID=172998})}}),
 e(1228,{crs={79912,80098}}),
 e(1229,{npcID=76585,g={
 ach(9056,{
-crit(25564,{achID=9396,id=18})})}}),
+crit(25564,{achID=9396,id=15})})}}),
 e(1234,{npcID=77120,g={
 ach(9057,{cr=82428,g={
-crit(25565,{achID=9396,id=19})}}),
+crit(25565,{achID=9396,id=16})}}),
 ach(9055,{
 crit(25538,{achID=9391,id=8})}),
 gach(9376)}})}}),
@@ -46557,16 +46553,16 @@ crit(41269,{achID=12722,description="The first trinket is in the first room, on 
 crit(41270,{achID=12722,description="The trinket is located on the inside of the stairwell that leads up to the closed door in the room that is next to the pedestal for the rejected serpent followers."}),
 crit(41271,{achID=12722,description="At 44.2 / 32.6, the brute slams the ground and knocks you up. The trinket is on the ledge."}),
 crit(41272,{achID=12722,description="It is on the right pillar after coming down the stairs to the final boss."}),
-crit(41388,{achID=12812,id=22})}),
+crit(41388,{achID=12812,id=19})}),
 e(2171,{npcID=134993,g={
 ach(12721,{
-crit(41389,{achID=12812,id=24})})}}),
+crit(41389,{achID=12812,id=21})})}}),
 e(2172,{npcID=136160,g={
 ach(12848),
 gach(13008),
 ach(12723,{description="On the final boss, there are two sarcophagi with 2 greenish stones in front of them. Simply pull the boss and have 1 party member stand on each stone. Lights will start filling up around the bottom. When they are full, it locks in and the rightmost sarcophagus will begin to shake. Simply kill the boss at this point and Miimii is yours!",g={
 p(2202,{b=1,itemID=161214,npcID=140125,spellID=274776}),
-crit(41387,{achID=12812,id=23})}}),
+crit(41387,{achID=12812,id=20})}}),
 mnt(266058,{b=1,itemID=159921,lvl=10})}})}}),
 d(24,{sym={{"sub","tw_instance",1041}}})}}),
 inst(1178,{awp=80200,coords=14620731003630,maps={1490,1491,1493,1494,1497},savedInstanceID=2097,g={
@@ -47057,10 +47053,10 @@ s(229808,231825,{awp=110002,b=1,f=6,loc=42,lvl=68,rwp=110100,u=2})}})}}),
 d(23,{difficulties={23,8},g={
 e(2173,{npcID=129208,g={
 ach(12727,{
-crit(41385,{achID=12812,id=20})})}}),
+crit(41385,{achID=12812,id=17})})}}),
 e(2140,{npcID=128652,g={
 ach(12726,{
-crit(41386,{achID=12812,id=21})}),
+crit(41386,{achID=12812,id=18})}),
 ach(12847),
 gach(13007)}})}})}}),
 inst(1030,{coords=8640519002540,maps={1038,1043},savedInstanceID=1877,g={
@@ -47362,7 +47358,7 @@ i(161137,{b=1,crs={129214,130485,133463,136139,136643},description="Seems to req
 i(161132,{b=1,crs={129214,130485,133463,136139,136643},description="Seems to require at least 200 BFA Engineering Skill to drop.",lvl=50,requireSkill=202})}),
 e(2109,{npcID=129214,g={
 ach(12855,{
-crit(41383,{achID=12812,id=18})}),
+crit(41383,{achID=12812,id=15})}),
 s(95890,159638,{b=1,f=24,modID=23}),
 s(95518,159663,{b=1,f=8,modID=23}),
 s(95584,158353,{b=1,f=5,loc=43,modID=23}),
@@ -47394,7 +47390,7 @@ e(2116,{crs={129232,132713},g={
 ach(12846),
 gach(13006),
 ach(12854,{
-crit(41384,{achID=12812,id=19})}),
+crit(41384,{achID=12812,id=16})}),
 r(274621,{b=1,itemID=161135,lvl=10,requireSkill=202,skillID=2499}),
 s(95586,158364,{awp=110200,b=1,customCollect={"HOA"},f=5,loc=40,lvl=50,modID=23}),
 s(98401,159360,{awp=110200,b=1,customCollect={"HOA"},f=6,loc=41,lvl=50,modID=23}),
@@ -47512,8 +47508,7 @@ s(95708,159253,{b=1,f=4,loc=44,modID=2}),
 i(159625,{b=1,f=53,modID=2,spellID=268828})}})}),
 d(23,{difficulties={8,23},g={
 e(2157,{npcID=131318,g={
-ach(12498,{
-crit(41377,{achID=12812,id=14})}),
+ach(12498),
 s(95497,159652,{b=1,f=23,modID=23}),
 s(95721,159324,{b=1,f=5,loc=43,modID=23}),
 s(95735,159443,{b=1,f=7,loc=46,modID=23}),
@@ -47532,8 +47527,7 @@ s(95716,159269,{b=1,f=4,loc=46,modID=23}),
 s(95734,159436,{b=1,f=7,loc=47,modID=23}),
 s(98426,159396,{b=1,f=6,loc=47,modID=23})}}),
 e(2130,{npcID=131383,g={
-ach(12549,{
-crit(41375,{achID=12812,id=13})}),
+ach(12549),
 s(95468,159654,{b=1,f=22,modID=23}),
 s(95524,159665,{b=1,f=8,modID=23}),
 s(98374,159292,{b=1,f=3,modID=23}),
@@ -47545,8 +47539,7 @@ i(159626,{b=1,f=53,modID=23,spellID=268035})}}),
 e(2158,{npcID=133007,g={
 ach(12502),
 gach(13003),
-ach(12499,{
-crit(41376,{achID=12812,id=15})}),
+ach(12499),
 mnt(273541,{b=1,itemID=160829,lvl=10}),
 s(95506,159655,{b=1,f=29,modID=23}),
 s(95739,159446,{b=1,f=7,loc=40,lvl=50,modID=23}),
@@ -47675,7 +47668,7 @@ s(96219,159363,{b=1,f=6,loc=47,modID=23}),
 i(159627,{b=1,f=53,modID=23,spellID=266047})}}),
 e(2099,{npcID=127490,g={
 ach(12457,{
-crit(41382,{achID=12812,id=16})}),
+crit(41382,{achID=12812,id=13})}),
 s(95688,159441,{b=1,f=7,loc=43,modID=23}),
 s(95866,159389,{b=1,f=6,loc=43,modID=23}),
 s(95868,159390,{b=1,f=6,loc=44,modID=23}),
@@ -47689,7 +47682,7 @@ e(2096,{npcID=127503,g={
 ach(12842),
 gach(13005),
 ach(12462,{
-crit(41381,{achID=12812,id=17})}),
+crit(41381,{achID=12812,id=14})}),
 s(95508,159129,{b=1,f=28,modID=23}),
 s(95487,159658,{b=1,f=23,modID=23}),
 s(95466,159657,{b=1,f=31,modID=23}),
