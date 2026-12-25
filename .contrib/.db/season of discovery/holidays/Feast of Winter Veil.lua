@@ -119,7 +119,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
-			description = "Given prior to 2015 exclusively to non-spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4 },
 			coords = {
@@ -136,7 +135,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
-			description = "Given prior to 2015 exclusively to spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4 },
 			coords = {

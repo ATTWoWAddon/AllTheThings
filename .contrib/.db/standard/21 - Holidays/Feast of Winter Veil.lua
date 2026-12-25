@@ -1130,7 +1130,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
-			description = "Given prior to 2015 exclusively to non-spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
 			coords = {
@@ -1157,7 +1156,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
-			description = "Given prior to 2015 exclusively to spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
 			coords = {
@@ -1426,7 +1424,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		},
 		q(11528, {	-- A Winter Veil Gift (2007)
+			-- #if NOT ANYCLASSIC
 			description = "Gift from 2007.",
+			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = {
 				-- #if ANYCLASSIC
@@ -1452,7 +1452,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(13203, {	-- A Winter Veil Gift (2008)
+			-- #if NOT ANYCLASSIC
 			description = "Gift from 2008.",
+			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_2_4_3, REMOVED_3_3_0 },
 			coords = {
@@ -1479,7 +1481,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(13966, {	-- A Winter Veil Gift (2009)
+			-- #if NOT ANYCLASSIC
 			description = "Gift from 2009.",
+			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_3_3_0, REMOVED_4_0_3_LAUNCH },
 			coords = {
@@ -1498,7 +1502,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(28878, {	-- A Winter Veil Gift (2010)
+			-- #if NOT ANYCLASSIC
 			description = "Gift from 2010.",
+			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_0_3_LAUNCH, REMOVED_4_2_0 },
 			coords = {
@@ -1514,7 +1520,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(29385, {	-- A Winter Veil Gift (2011)
+			-- #if NOT ANYCLASSIC
 			description = "Gift from 2011.",
+			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_2_0, REMOVED_5_1_0 },
 			coords = {
@@ -1532,7 +1540,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(32106, {	-- A Winter Veil Gift (2012)
+			-- #if NOT ANYCLASSIC
 			description = "Gift from 2012.",
+			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_1_0, REMOVED_5_4_0 },
 			coords = {
@@ -1549,7 +1559,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 		}),
 		q(33252, {	-- A Winter Veil Gift (2013)
+			-- #if NOT ANYCLASSIC
 			description = "Gift from 2013.",
+			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_4_0, REMOVED_6_0_2 },
 			coords = {
