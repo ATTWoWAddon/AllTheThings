@@ -147226,7 +147226,7 @@ q(93012,{coords=24370444006670,qg=259778,sourceQuest=93011,g={
 p(5007,{itemID=268557,npcID=260149,spellID=1282832}),
 crit(113021,{achID=62297,id=1})}}),
 hqt(92898,{coords=24370438006840,description="Dialogue becomes available after completing 'Dead End' (93012).",qg=253848,sourceQuest=93012})}})}}),
-h(-753,{awp=120007,description="With the return of Jan’alai, Loa of Fire comes a return to past traditions. She’s ready to bring a new clutch of eggs into the world but Loa Speaker Brek requires assistance with the ceremony and with ensuring all the Loa’s young are released safely from their eggs. Be a part of welcoming the first of her offspring and protecting them as they take their first steps.",g={
+h(-753,{awp=120007,g={
 q(94868,{coords=24370551001830,lvl=83,qg=245512,g={
 qo(5,{providers={{"i",273844}}})}}),
 q(94869,{coords=24370551001830,lvl=83,qg=245512,qi=269612}),

@@ -2,6 +2,25 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+local A_FIERY_BLAST_FROM_THE_PAST = createHeader({
+    readable = "A Fiery Blast from the Past",
+    icon = 6119038,
+    questLineID = 6128,
+	lore = {
+		en = "With the return of Jan’alai, Loa of Fire comes a return to past traditions. She’s ready to bring a new clutch of eggs into the world but Loa Speaker Brek requires assistance with the ceremony and with ensuring all the Loa’s young are released safely from their eggs. Be a part of welcoming the first of her offspring and protecting them as they take their first steps.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 	n(QUESTS, {
 		n(BONUS_OBJECTIVES, {
@@ -2464,24 +2483,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 		-- #else
 		}),
 		-- #endif
-		n(createHeader({
-			readable = "A Fiery Blast from the Past",
-			icon = 6119038,
-			text = {
-				en = "A Fiery Blast from the Past",
-				de = "Eine feurige Erinnerung",
-				es = "Ascuas del pasado",
-				mx = "Las llamas del pasado",
-				fr = "Une explosion venue du passé",
-				it = "Un ardente ritorno di fiamma",
-				ko = "불타오르는 과거",
-				pt = "Um estouro do passado",
-				ru = "Горячий привет из прошлого",
-				cn = "往日火冲",
-				tw = "來自過去的烈焰衝擊",
-			},
-		}), {
-			description = "With the return of Jan’alai, Loa of Fire comes a return to past traditions. She’s ready to bring a new clutch of eggs into the world but Loa Speaker Brek requires assistance with the ceremony and with ensuring all the Loa’s young are released safely from their eggs. Be a part of welcoming the first of her offspring and protecting them as they take their first steps.",
+		n(A_FIERY_BLAST_FROM_THE_PAST, {
 			timeline = { ADDED_12_0_7 },
 			groups = {
 				q(94868, {	-- It Takes Two
