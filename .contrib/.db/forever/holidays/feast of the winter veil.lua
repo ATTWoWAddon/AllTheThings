@@ -198,10 +198,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			}),
 			q(99145, {	-- A Winter Veil Gift
-				-- TODO: Wowhead doesn't list the quest giver or objectives yet.
-				timeline = { TIMELINE.CREATED_1_60_1 },
+				-- TODO: provider object (a present under the tree) and its Orgrimmar coord
+				coord = { 33.5, 66.1, MAP.IRONFORGE },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				isYearly = true,
 				groups = {
-					i(286210),	-- A Winter Veil Gift
+					i(286210, {	-- A Winter Veil Gift
+						i(286203),	-- Festive Mystery Gift (TOY!)
+					}),
 				},
 			}),
 			q(6961, {	-- Great-father Winter is Here! (Horde)

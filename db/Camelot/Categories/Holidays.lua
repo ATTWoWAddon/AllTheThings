@@ -264,8 +264,9 @@ r(21923,{e=14,itemID=17709,learnedAt=190,requireSkill=171,skillID=2937}),
 r(21940,{e=14,itemID=17720,learnedAt=190,requireSkill=202,skillID=2941}),
 i(21325,{b=1,e=14,f=55,spellID=26067}),
 i(21213,{e=14,f=106,lvl=40,spellID=25860})}}),
-q(99145,{e=14,u=1,g={
-i(286210,{b=1,e=14})}}),
+q(99145,{awp=16001,coords=14550335006610,e=14,isYearly=1,g={
+i(286210,{b=1,e=14,g={
+toy(286203,{e=14})}})}}),
 q(6961,{coords=14540532006660,e=14,isYearly=1,lvl=10,qg=13418,r=1}),
 q(7021,{coords=14560438005860,e=14,isYearly=1,lvl=10,qg=13431,r=1}),
 q(7024,{coords=14580680003900,e=14,isYearly=1,lvl=10,qg=13429,r=1}),

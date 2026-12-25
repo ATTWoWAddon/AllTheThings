@@ -1,5 +1,4 @@
 1.60.1.69876
-i(286203),	--
 1.60.1.70450
 i(288185),	-- Adventurer's Tent
 
@@ -9,7 +8,6 @@ i(288185),	-- Adventurer's Tent
 Missing in ToyDB.lua
 
 1.60.1.69876
-i(286203),	--
 1.60.1.70450
 i(288185),	-- Adventurer's Tent
 1.60.1.70862

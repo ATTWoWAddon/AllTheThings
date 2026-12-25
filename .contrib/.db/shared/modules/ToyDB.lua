@@ -75,7 +75,7 @@ i(288185);	-- Adventurer's Tent
 i(279471);	-- Alcaz Operative Insignia
 i(279519);	-- Gift of Cenarius
 i(284164);	-- Scarlet Hearthstone
-i(286203);	-- TODO: name (listed in Forever's Toy table)
+i(286203);	-- Festive Mystery Gift
 i(286573);	-- Unleashed Swarm
 -- #if FOREVER
 -- Older items that Forever's Toy table lists as toys; gated so they stay items in the other flavours.
