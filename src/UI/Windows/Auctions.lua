@@ -1679,9 +1679,12 @@ app:CreateWindow("Auctions", {
 		if settings.LastCmd then
 			ParseCommand(self, settings.LastCmd, true);
 		end
+		MaximumAboveVendor = settings.MaximumAboveVendor or GoldCap;
 	end,
 	OnSave = function(self, settings)
 		settings.LastCmd = LastCmd;
+		-- Saved in copper, 0 included; no limit is saved as nothing
+		settings.MaximumAboveVendor = MaximumAboveVendor < GoldCap and MaximumAboveVendor or nil;
 	end,
 	OnRebuild = function(self)
 		self:UpdatePosition();
