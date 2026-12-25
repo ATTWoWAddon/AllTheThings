@@ -533,11 +533,11 @@ r(21945,{e=14,itemID=17724,learnedAt=190,q=1,requireSkill=197}),
 r(21913,{e=14,itemID=17706,learnedAt=190,q=2,requireSkill=164}),
 r(21923,{e=14,itemID=17709,learnedAt=190,q=1,requireSkill=171}),
 r(21940,{e=14,itemID=17720,learnedAt=190,q=2,requireSkill=202})}})}}),
-q(11528,{awp=20300,description="Gift from 2007.",e=14,lvl=10,maps={1454,1455},providers={{"o",187236}},rwp=30002,g={
+q(11528,{awp=20300,coords={14540519006880,14550335006600},description="Gift from 2007.",e=14,lvl=10,providers={{"o",187236}},rwp=30002,g={
 i(34426,{b=1,e=14,q=1,g={
 p(191,{b=1,e=14,itemID=34425,petTypeID=10,q=3,spellID=54187})}}),
 crit(6250,{achID=1705,e=14,id=1})}}),
-q(13203,{awp=20403,description="Gift from 2008.",e=14,lvl=10,maps={1454,1455},providers={{"o",187236}},rwp=30300,g={
+q(13203,{awp=20403,coords={14540519006880,14550335006600},description="Gift from 2008.",e=14,lvl=10,providers={{"o",187236}},rwp=30300,g={
 i(43504,{awp=30002,e=14,u=1,g={
 toy(37710,{b=1,e=14,q=2,u=1})}}),
 crit(8739,{achID=1706,e=14,id=1,u=1})}}),

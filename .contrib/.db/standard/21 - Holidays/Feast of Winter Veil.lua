@@ -1420,7 +1420,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				ADDED_2_3_0, REMOVED_2_4_3,
 				-- #endif
 			},
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 66.0, IRONFORGE },
+				-- #if AFTER CATA
+				{ 49.5, 77.6, ORGRIMMAR },
+				-- #else
+				{ 51.9, 68.8, ORGRIMMAR },
+				-- #endif
+			},
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
@@ -1433,7 +1440,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Gift from 2008.",
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_2_4_3, REMOVED_3_3_0 },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 66.0, IRONFORGE },
+				-- #if AFTER CATA
+				{ 49.5, 77.6, ORGRIMMAR },
+				-- #else
+				{ 51.9, 68.8, ORGRIMMAR },
+				-- #endif
+			},
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
@@ -1453,7 +1467,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Gift from 2009.",
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_3_3_0, REMOVED_4_0_3_LAUNCH },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 66.0, IRONFORGE },
+				-- #if AFTER CATA
+				{ 49.5, 77.6, ORGRIMMAR },
+				-- #else
+				{ 51.9, 68.8, ORGRIMMAR },
+				-- #endif
+			},
 			lvl = 10,
 			groups = {
 				i(46740, {	-- Winter Veil Gift
@@ -1465,7 +1486,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Gift from 2010.",
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_0_3_LAUNCH, REMOVED_4_2_0 },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 66.0, IRONFORGE },
+				{ 49.5, 77.6, ORGRIMMAR },
+			},
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
@@ -1478,7 +1502,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Gift from 2011.",
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_2_0, REMOVED_5_1_0 },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 66.0, IRONFORGE },
+				{ 49.5, 77.6, ORGRIMMAR },
+			},
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
@@ -1493,7 +1520,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Gift from 2012.",
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_1_0, REMOVED_5_4_0 },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 66.0, IRONFORGE },
+				{ 49.5, 77.6, ORGRIMMAR },
+			},
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
@@ -1507,7 +1537,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Gift from 2013.",
 			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_4_0, REMOVED_6_0_2 },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 66.0, IRONFORGE },
+				{ 49.5, 77.6, ORGRIMMAR },
+			},
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
