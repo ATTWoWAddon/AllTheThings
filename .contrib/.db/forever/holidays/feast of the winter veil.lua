@@ -2,12 +2,12 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
--- WoWHead doesn't list specific colors on all of the vendors, but if you visit on the opposite faction, they sell both. It's based on the character's faction. Putting this in here in case its different and we need two separate distinctions.
+-- The Horde vendors sell the green pattern and the Alliance vendors the red one, no matter which faction you play.
 local HOLIDAY_VENDOR_GROUPS_GREEN = {
-	-- Nothing yet
+	i(34261, { timeline = { TIMELINE.ADDED_1_60_1 } }),	-- Pattern: Green Winter Clothes (RECIPE!)
 };
 local HOLIDAY_VENDOR_GROUPS_RED = {
-	-- Nothing yet
+	i(34319, { timeline = { TIMELINE.ADDED_1_60_1 } }),	-- Pattern: Red Winter Clothes (RECIPE!)
 };
 
 root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
@@ -58,29 +58,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 		}),
 		n(MAILBOX, {
-			description = "These recipes are mailed to characters with the corresponding profession(s) at the start of the event.",
-			groups = {
-				i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
-				-- TODO: Wowhead doesn't list a source for these in Forever yet; this follows how they were mailed in TBC. Confirm during the first Winter Veil.
-				i(34261, {	-- Pattern: Green Winter Clothes (RECIPE!)
-					description = "Horde Tailors receive this pattern in the mail.",
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(34319, {	-- Pattern: Red Winter Clothes (RECIPE!)
-					description = "Alliance Tailors receive this pattern in the mail.",
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(34262, {	-- Pattern: Winter Boots (RECIPE!)
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(17712, {	-- Winter Veil Disguise Kit (TOY!)
-					description = "Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",
-					sourceQuests = {
-						7045,	-- A Smokywood Pastures Thank You! (Alliance)
-						6984,	-- A Smokywood Pastures Thank You! (Horde)
-					},
-				}),
-			},
+			i(17712, {	-- Winter Veil Disguise Kit (TOY!)
+				description = "Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",
+				sourceQuests = {
+					7045,	-- A Smokywood Pastures Thank You! (Alliance)
+					6984,	-- A Smokywood Pastures Thank You! (Horde)
+				},
+			}),
 		}),
 		n(QUESTS, {
 			q(8744, {	-- A Carefully Wrapped Present
@@ -522,16 +506,19 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				crs = {
 					13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 					13420,	-- Penney Copperpinch <Smokywood Pastures>
-					13432,	-- Seersa Jinglepocket <Smokywood Pastures>
+					13435,	-- Khole Jinglepocket <Smokywood Pastures>
+					13432,	-- Seersa Copperpinch <Smokywood Pastures>
 					13429,	-- Nardstrum Copperpinch <Smokywood Pastures>
 				},
 				maps = {
 					MAP.IRONFORGE,
 					MAP.ORGRIMMAR,
+					MAP.STORMWIND_CITY,
 					MAP.THUNDER_BLUFF,
 					MAP.UNDERCITY,
 				},
 				groups = {
+					i(34262, { timeline = { TIMELINE.ADDED_1_60_1 } }),	-- Pattern: Winter Boots (RECIPE!)
 					i(17201),	-- Recipe: Egg Nog / Recipe: Winter Veil Egg Nog[5.4.1+] (RECIPE!)
 					i(17200),	-- Recipe: Gingerbread Cookie (RECIPE!)
 					i(17303),	-- Blue Ribboned Wrapping Paper
@@ -554,7 +541,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				coord = { 53.0, 66.0, MAP.ORGRIMMAR },
 				groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 			}),
-			n(13432, {	-- Seersa Jinglepocket <Smokywood Pastures>
+			n(13432, {	-- Seersa Copperpinch <Smokywood Pastures>
 				coord = { 43.8, 59.2, MAP.THUNDER_BLUFF },
 				groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 			}),

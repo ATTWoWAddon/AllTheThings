@@ -219,11 +219,7 @@ h(-574,{e=14,g={
 h(-19,{e=14,g={
 s(164648,21525,{b=1,crs={1853,10899,11486},e=14,f=2,loc=40,maps={234,250,476}}),
 s(164647,21524,{b=1,crs={9019,9237,10997},e=14,f=2,loc=40,maps={242,250,317}})}}),
-h(-39,{description="These recipes are mailed to characters with the corresponding profession(s) at the start of the event.",e=14,g={
-r(21945,{e=14,itemID=17724,learnedAt=155,requireSkill=197,skillID=2948}),
-r(44950,{awp=16001,b=1,description="Horde Tailors receive this pattern in the mail.",e=14,itemID=34261,learnedAt=250,requireSkill=197,skillID=2948}),
-r(44958,{awp=16001,b=1,description="Alliance Tailors receive this pattern in the mail.",e=14,itemID=34319,learnedAt=250,requireSkill=197,skillID=2948}),
-r(44953,{awp=16001,b=1,e=14,itemID=34262,learnedAt=285,requireSkill=165,skillID=2945}),
+h(-39,{e=14,g={
 toy(17712,{description="Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",e=14,sourceQuests={6984,7045}})}}),
 h(-45,{e=14,g={
 q(8744,{coords={14540520006920,14550335006650},e=14,isYearly=1,providers={{"o",180743}},g={
@@ -329,7 +325,8 @@ qo(1,{cr=13602,e=14,providers={{"i",17662}}})}}),
 q(6983,{coords=14160354007260,e=14,isYearly=1,lvl=30,maps={1454},qg=13636,r=1,sourceQuest=6963,g={
 qo(1,{cr=13602,e=14,providers={{"i",17662}}})}})}}),
 h(-58,{e=14,g={
-h(-22,{crs={13420,13429,13432,13433},description="These items can be found on any of the holiday vendors.",e=14,maps={1454,1455,1456,1458},g={
+h(-22,{crs={13420,13429,13432,13433,13435},description="These items can be found on any of the holiday vendors.",e=14,maps={1453,1454,1455,1456,1458},g={
+r(44953,{awp=16001,b=1,e=14,itemID=34262,learnedAt=285,requireSkill=165,skillID=2945}),
 r(21144,{e=14,itemID=17201,learnedAt=35,requireSkill=185,skillID=2939}),
 r(21143,{e=14,itemID=17200,requireSkill=185,skillID=2939}),
 i(17303,{e=14,f=55}),
@@ -338,11 +335,16 @@ i(17307,{e=14,f=55}),
 i(17344,{e=14,f=55,spellID=433}),
 i(17194,{e=14,f=106}),
 i(17196,{e=14,f=55,spellID=11007})}}),
-n(13435,{coords=14530628007020,e=14}),
-n(13429,{coords=14580684003980,e=14}),
-n(13420,{coords=14540530006600,e=14}),
-n(13432,{coords=14560438005920,e=14}),
-n(13433,{coords=14550334006700,e=14})}}),
+n(13435,{coords=14530628007020,e=14,g={
+r(44958,{awp=16001,b=1,e=14,itemID=34319,learnedAt=250,requireSkill=197,skillID=2948})}}),
+n(13429,{coords=14580684003980,e=14,g={
+r(44950,{awp=16001,b=1,e=14,itemID=34261,learnedAt=250,requireSkill=197,skillID=2948})}}),
+n(13420,{coords=14540530006600,e=14,g={
+r(44950,{awp=16001,b=1,e=14,itemID=34261,learnedAt=250,requireSkill=197,skillID=2948})}}),
+n(13432,{coords=14560438005920,e=14,g={
+r(44950,{awp=16001,b=1,e=14,itemID=34261,learnedAt=250,requireSkill=197,skillID=2948})}}),
+n(13433,{coords=14550334006700,e=14,g={
+r(44958,{awp=16001,b=1,e=14,itemID=34319,learnedAt=250,requireSkill=197,skillID=2948})}})}}),
 n(15760,{crs={15780,15781,15782,15783,15784,15785,15786,15787,15788,15789,15790,15791,15792,15793,15794,15795},description="Type /kiss while targeting any Winter Reveler to receive one of the following items.\n\nNOTE: While the debuff persists, you will be unable to kiss another one.",e=14,g={
 i(21212,{b=1,e=14,f=55,lvl=40,spellID=25860}),
 i(21519,{b=1,e=14,spellID=26004})}}),
