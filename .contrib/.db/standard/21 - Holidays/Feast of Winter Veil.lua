@@ -1458,7 +1458,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Gift from 2008.",
 			-- #endif
 			provider = { "o", 187236 },	-- Winter Veil Gift
-			timeline = { ADDED_2_4_3, REMOVED_3_3_0 },
+			timeline = {
+				-- #if ANYCLASSIC
+				CREATED_2_4_3, ADDED_3_0_2, REMOVED_3_3_0,	-- Not in the TBC Classic client.
+				-- #else
+				ADDED_2_4_3, REMOVED_3_3_0,
+				-- #endif
+			},
 			coords = {
 				{ 33.5, 66.0, IRONFORGE },
 				-- #if AFTER CATA
@@ -1471,14 +1477,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			_drop = { "g" },
 			groups = {
 				i(43504, {	-- Winter Veil Gift
-					timeline = {
-						-- #if ANYCLASSIC
-						CREATED_2_4_3, ADDED_3_0_2,
-						-- #else
-						ADDED_2_4_3,
-						-- #endif
-					},
-					groups = { i(37710) },	-- Crashin' Thrashin' Racer Controller (TOY!)
+					i(37710, {	-- Crashin' Thrashin' Racer Controller (TOY!)
+						timeline = {
+							-- #if ANYCLASSIC
+							CREATED_2_4_3, ADDED_3_0_2,
+							-- #else
+							ADDED_2_4_3,
+							-- #endif
+						},
+					}),
 				}),
 			},
 		}),
