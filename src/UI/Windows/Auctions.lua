@@ -919,20 +919,21 @@ do	-- Auction Item Type
 	-- Only update an Auction Item if it's within the price limits
 	-- Learned appearances which are still needed as a cost for something else are listed under Miscellaneous (a second
 	-- Auction Item with 'learnedCost') instead of Appearances ('isAppearance'), which is about what is left to learn.
+	-- Hidden rows need visible = false: a nil reads the wrapped database entry's own visibility, which is true for a cost.
 	local function OnUpdateAuctionItem(t, parent, UpdateGroup)
 		if t.price > GetMaximumPriceForItem(t.itemID) then
-			t.visible = nil
+			t.visible = false
 			return true
 		end
 		if t.learnedCost then
 			if t.collected and t.isCost then return end
-			t.visible = nil
+			t.visible = false
 			return true
 		end
 		if t.isAppearance and t.isCost and t.collected and not app.CollectedItemVisibilityFilter(t) then
 			-- still counts toward the progress of Appearances
 			if UpdateGroup then UpdateGroup(t, parent) end
-			t.visible = nil
+			t.visible = false
 			return true
 		end
 	end
