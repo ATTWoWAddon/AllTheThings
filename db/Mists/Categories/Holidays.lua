@@ -1429,11 +1429,11 @@ p(117,{awp=10804,e=14,itemID=21309,npcID=15710,q=1,spellID=26045}),
 p(118,{awp=10804,e=14,itemID=21308,npcID=15706,q=1,spellID=26529}),
 p(120,{awp=10804,e=14,itemID=21305,npcID=15705,q=1,spellID=26541})}}),
 crit(6255,{achID=1689,awp=30002,e=14,id=7})}}),
-q(8767,{awp=10804,c={1,2,3,4,6,10},description="Given prior to 2015 exclusively to non-spell casters.",e=14,isYearly=1,maps={85,87},providers={{"o",180746}},rwp=60203,g={
+q(8767,{awp=10804,c={1,2,3,4,6,10},coords={850492007820,870335006590},description="Given prior to 2015 exclusively to non-spell casters.",e=14,isYearly=1,providers={{"o",180746}},rwp=60203,g={
 i(21270,{b=1,e=14,q=1,g={
 i(21235,{b=1,e=14,f=55,q=1})}}),
 crit(6252,{achID=1689,awp=30002,e=14,id=4})}}),
-q(8788,{awp=10804,c={5,7,8,9,11},description="Given prior to 2015 exclusively to spell casters.",e=14,isYearly=1,maps={85,87},providers={{"o",180746}},rwp=60203,g={
+q(8788,{awp=10804,c={5,7,8,9,11},coords={850492007820,870335006590},description="Given prior to 2015 exclusively to spell casters.",e=14,isYearly=1,providers={{"o",180746}},rwp=60203,g={
 i(21271,{b=1,e=14,q=1,g={
 i(21241,{b=1,e=14,f=55,q=1})}}),
 crit(6253,{achID=1689,awp=30002,e=14,id=5})}}),

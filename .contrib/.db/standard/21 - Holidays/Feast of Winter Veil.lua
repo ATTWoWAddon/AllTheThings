@@ -1133,14 +1133,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Given prior to 2015 exclusively to non-spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
-			-- #if AFTER CATA
-			maps = { IRONFORGE, ORGRIMMAR },
-			-- #else
 			coords = {
 				{ 33.5, 65.9, IRONFORGE },
+				-- #if AFTER CATA
+				{ 49.2, 78.2, ORGRIMMAR },
+				-- #else
 				{ 51.9, 69.5, ORGRIMMAR },
+				-- #endif
 			},
-			-- #endif
 			classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
 			isYearly = true,
 			_drop = { "g" },
@@ -1160,14 +1160,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			description = "Given prior to 2015 exclusively to spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
-			-- #if AFTER CATA
-			maps = { IRONFORGE, ORGRIMMAR },
-			-- #else
 			coords = {
 				{ 33.5, 65.9, IRONFORGE },
+				-- #if AFTER CATA
+				{ 49.2, 78.2, ORGRIMMAR },
+				-- #else
 				{ 51.9, 69.5, ORGRIMMAR },
+				-- #endif
 			},
-			-- #endif
 			classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
 			isYearly = true,
 			_drop = { "g" },
