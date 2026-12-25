@@ -1677,9 +1677,8 @@ i(280821);	-- Trail of Halazzi
 -- PATCH 12.1.7 --
 ------------------
 i(288899);	-- Hexed Tiny Tome
-i(288912);	-- Wood-Cursed Hearthstone
---- UNSORTED ---
 i(286660);	-- Throw Bow
+i(288912);	-- Wood-Cursed Hearthstone
 
 ------------------
 -- PATCH 12.2.0 --

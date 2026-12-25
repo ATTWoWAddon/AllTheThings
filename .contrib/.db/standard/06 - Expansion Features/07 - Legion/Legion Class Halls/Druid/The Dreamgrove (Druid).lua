@@ -631,35 +631,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						q(40647, {	-- When Dreams Become Nightmares
-							sourceQuests = { 41792 },	-- The Third Trial of Ursol
-							provider = { "n", 104535 },	-- Lea Stonepaw
+							sourceQuest = 41792,	-- The Third Trial of Ursol
+							qg = 104535,	-- Lea Stonepaw
 							coord = { 51.3, 36.8, GRIZZLY_HILLS },
 							maps = { 757 },	-- Ursoc's Lair
+							qi = 136414,	-- Flask of Moonwell Water (PQI!)
 							groups = {
-								i(136414),	-- Flask of Moonwell Water (PQI!)
-								--
 								o(248853, {	-- Claws of Ursoc
 									coord = { 50.5, 26.6, 757 },	-- Ursoc's Lair
 									groups = {
 										i(128821, {	-- Claws of Ursoc
 											ItemAppearanceModifierID = 9,
 											groups = {
-												artifact(265, {	-- Standard Troll
-													races = { TROLL, ZANDALARI },
-												}),
-												artifact(264, {	-- Standard Tauren
-													races = { TAUREN, HIGHMOUNTAIN_TAUREN },
-												}),
-												artifact(266, {	-- Standard Worgen / Kultiran
-													races = { WORGEN, KULTIRAN },
-												}),
-												artifact(121, {	-- Standard Night Elf
-													races = { NIGHTELF },
-												}),
+												artifact(265, { races = { TROLL, ZANDALARI } }),	-- Standard Troll
+												artifact(264, { races = { TAUREN, HIGHMOUNTAIN_TAUREN } }),	-- Standard Tauren
+												artifact(266, { races = { WORGEN, KULTIRAN } }),	-- Standard Worgen / Kultiran
+												artifact(121, { races = { NIGHTELF } }),	-- Standard Night Elf
 											},
 										}),
 									},
 								}),
+								--
+								i(284646, { timeline = { ADDED_12_1_7 } }),	-- Dreamgrove Statue Of Tenacity (DECOR!)
 							},
 						}),
 						q(41918, {	-- The Dreamer Returns
@@ -732,6 +725,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 										}),
 									},
 								}),
+								i(284652, { timeline = { ADDED_12_1_7 } }),	-- Dreamgrove Statue Of Regrowth (DECOR!)
 							},
 						}),
 					}),
@@ -1654,6 +1648,27 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							i(136789),	-- Tome of the Wilds: Mount Form (CI!)
 							i(136790),	-- Tome of the Wilds: Track Beasts (CI!)
 							i(136787),	-- Tome of the Wilds: Treant Form (CI!)
+						},
+					}),
+					n(98059, {	-- Skysea Wanderer <Decor Specialist>
+					coord = { 62.0, 36.8, THE_DREAMGROVE },
+						groups = {
+							i(284650, {	-- Dreamgrove Statue Of Balance (DECOR!)
+								cost = { { "i", ORDER_RESOURCES, 350 } },
+								timeline = { ADDED_12_1_7 },
+							}),
+							i(284648, {	-- Dreamgrove Statue Of Ferocity (DECOR!)
+								cost = { { "i", ORDER_RESOURCES, 350 } },
+								timeline = { ADDED_12_1_7 },
+							}),
+							i(284652, {	-- Dreamgrove Statue Of Regrowth (DECOR!)
+								cost = { { "i", ORDER_RESOURCES, 350 } },
+								timeline = { ADDED_12_1_7 },
+							}),
+							i(284646, {	-- Dreamgrove Statue Of Tenacity (DECOR!)
+								cost = { { "i", ORDER_RESOURCES, 350 } },
+								timeline = { ADDED_12_1_7 },
+							}),
 						},
 					}),
 				}),

@@ -1756,7 +1756,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 			},
 		}),
-		q(99262, {	-- A Tiny, Fragile Gift (2026)
+		q(99343, {	-- A Tiny, Fragile Gift (2026)
 			description = "Gift from 2026.",
 			provider = { "o", 702445 },	-- Tiny, Fragile Gift
 			coords = {
