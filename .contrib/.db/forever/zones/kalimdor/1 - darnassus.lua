@@ -1072,6 +1072,28 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					i(18902),	-- Swift Stormsaber (MOUNT!)
 				},
 			}),
+			n(4217, {	-- Mathrengyl Bearwalker <Druid Trainer>
+				sourceQuest = 3785,	-- Morrowgrain Research
+				coord = { 35.2, 8.0, MAP.DARNASSUS },
+				races = ALLIANCE_ONLY,
+				groups = {
+					i(11020, {	-- Evergreen Pouch
+						groups = {
+							i(11024, {	-- Evergreen Herb Casing
+								cost = {
+									{ "i", 11020, 1 },	-- Evergreen Pouch
+									{ "i", 11018, 2 },	-- Un'Goro Soil
+									{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
+								},
+								groups = {
+									i(11040),	-- Morrowgrain
+								},
+							}),
+						},
+					}),
+					i(11022),	-- Packet of Tharlendris Seeds
+				},
+			}),
 			n(4177, {	-- Melea
 				coord = { 55.6, 75.0, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,

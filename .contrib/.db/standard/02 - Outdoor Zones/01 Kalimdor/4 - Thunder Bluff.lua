@@ -873,6 +873,29 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					{ "pop" },
 				},
 			}),
+			n(9087, {	-- Bashana Runetotem
+				sourceQuest = 3786,	-- Morrowgrain Research
+				coord = { 70.8, 33.8, THUNDER_BLUFF },
+				races = HORDE_ONLY,
+				timeline = { REMOVED_5_0_4 },
+				groups = {
+					i(11020, {	-- Evergreen Pouch
+						groups = {
+							i(11024, {	-- Evergreen Herb Casing
+								cost = {
+									{ "i", 11020, 1 },	-- Evergreen Pouch
+									{ "i", 11018, 2 },	-- Un'Goro Soil
+									{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
+								},
+								groups = {
+									i(11040),	-- Morrowgrain
+								},
+							}),
+						},
+					}),
+					i(11022),	-- Packet of Tharlendris Seeds
+				},
+			}),
 			n(50483, {	-- Brave Tuho <Thunder Bluff Quartermaster>
 				coord = { 47.05, 50.23, THUNDER_BLUFF },
 				timeline = { ADDED_4_0_3 },

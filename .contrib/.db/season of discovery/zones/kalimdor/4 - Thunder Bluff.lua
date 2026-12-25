@@ -567,6 +567,28 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					{ "pop" },
 				},
 			}),
+			n(9087, {	-- Bashana Runetotem
+				sourceQuest = 3786,	-- Morrowgrain Research
+				coord = { 70.8, 33.8, THUNDER_BLUFF },
+				races = HORDE_ONLY,
+				groups = {
+					i(11020, {	-- Evergreen Pouch
+						groups = {
+							i(11024, {	-- Evergreen Herb Casing
+								cost = {
+									{ "i", 11020, 1 },	-- Evergreen Pouch
+									{ "i", 11018, 2 },	-- Un'Goro Soil
+									{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
+								},
+								groups = {
+									i(11040),	-- Morrowgrain
+								},
+							}),
+						},
+					}),
+					i(11022),	-- Packet of Tharlendris Seeds
+				},
+			}),
 			n(3019, {	-- Delgo Ragetotem <Axe Merchant>
 				coord = { 53.8, 57.2, THUNDER_BLUFF },
 				races = HORDE_ONLY,
