@@ -1257,13 +1257,44 @@ local function HandleLeftClickDefault(self, reference, window)
 	end
 end
 
--- Whether auctions of this item can have a longer name than the item itself, like "of the Eagle".
--- Only weapons and armor of Uncommon quality or better get those random suffixes. Without a known quality, assume it can.
-local function CanHaveNameSuffix(item)
-	local classID = select(6, app.WOWAPI.GetItemInfoInstant(item.itemID));
-	if classID ~= 2 and classID ~= 4 then return classID == nil; end
-	local quality = select(3, app.WOWAPI.GetItemInfo(item.itemID)) or item.q;
-	return not quality or quality > 1;
+-- Finds the deepest Auction House category which contains the item, as the path Auctionator names it, like
+-- "Armor/Leather/Hands". Nothing for items without a category (tabards aren't listed under Armor, for example).
+local function GetAuctionCategoryPath(categories, parentFilters, classID, subClassID, inventoryType)
+	for _,category in ipairs(categories) do
+		-- A sub category which shares the filters of its parent is only another way to show all of it
+		local filters, subCategories = category.filters, category.subCategories;
+		if filters and filters ~= parentFilters then
+			for _,filter in ipairs(filters) do
+				if filter.classID == classID and (not filter.subClassID or filter.subClassID == subClassID)
+					and (not filter.inventoryType or filter.inventoryType == inventoryType) then
+					local path = subCategories and GetAuctionCategoryPath(subCategories, filters, classID, subClassID, inventoryType);
+					return path and (category.name .. "/" .. path) or category.name;
+				end
+			end
+		end
+	end
+end
+
+-- Builds the Auctionator search for an item. Auctions of weapons and armor of Uncommon quality or better can have a random
+-- suffix like "of the Eagle", so these can't be searched by their exact name: their category and quality keep out
+-- other items (like the recipe to craft it) instead. Everything else is an exact search.
+local function CreateAuctionatorSearch(item)
+	local itemID = item.itemID;
+	local classID, subClassID = select(6, app.WOWAPI.GetItemInfoInstant(itemID));
+	-- Without a known quality, assume it can have a suffix
+	local quality = select(3, app.WOWAPI.GetItemInfo(itemID)) or item.q;
+	local isGear = classID == 2 or classID == 4;
+	if classID and (not isGear or (quality and quality < 2)) then
+		return { searchString = item.name, isExact = true };
+	end
+	return {
+		searchString = item.name,
+		isExact = false,
+		categoryKey = isGear and AuctionCategories and GetAuctionCategoryPath(AuctionCategories, nil, classID, subClassID,
+			C_Item and C_Item.GetItemInventoryTypeByID and C_Item.GetItemInventoryTypeByID(itemID)) or nil,
+		-- Bonus IDs (added in 6.0) can upgrade the quality of an item, so only the older versions can rely on it
+		quality = app.GameBuildVersion < 60000 and quality or nil,
+	};
 end
 
 local function HandleLeftClickShift(self, reference, window)
@@ -1301,22 +1332,29 @@ local function HandleLeftClickShift(self, reference, window)
 				app:ShowPopupDialogWithMultiLineEditBox(search, nil, rawget(L, "TSM_IMPORT_POPUP") or "Copy this to your TSM Import Group Popup");
 				return true;
 			elseif Auctionator and Auctionator.API and (AuctionatorShoppingFrame and (AuctionatorShoppingFrame:IsVisible() or count > 1)) then
-				-- Auctionator needs unique Item Names, and whether only that exact name should be found.
-				-- (a name shared with an item which can have a suffix is searched the loose way)
-				local exactByName = {}
+				-- Auctionator needs unique Item Names. Items which share a name share one search, which has to find all of them.
+				local searchByName = {}
 				for i=1,#missingItems do
 					local item = missingItems[i];
 					local name = item.name;
 					if name then
-						exactByName[name] = exactByName[name] ~= false and not CanHaveNameSuffix(item);
+						local search = CreateAuctionatorSearch(item);
+						local other = searchByName[name];
+						if not other then
+							searchByName[name] = search;
+						else
+							other.isExact = other.isExact and search.isExact;
+							if other.categoryKey ~= search.categoryKey then other.categoryKey = nil; end
+							if other.quality ~= search.quality then other.quality = nil; end
+						end
 					end
 				end
 
-				-- Build the array of names. Older versions of Auctionator can't mix exact and loose searches.
+				-- Build the array of searches. Older versions of Auctionator only take names.
 				local MultiSearchAdvanced = Auctionator.API.v1.MultiSearchAdvanced;
 				local arr = {};
-				for name,isExact in pairs(exactByName) do
-					arr[#arr + 1] = MultiSearchAdvanced and { searchString = name, isExact = isExact } or name;
+				for name,search in pairs(searchByName) do
+					arr[#arr + 1] = MultiSearchAdvanced and search or name;
 				end
 				(MultiSearchAdvanced or Auctionator.API.v1.MultiSearch)(L.TITLE, arr);
 				return;
