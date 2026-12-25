@@ -400,28 +400,28 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149025 },	-- Sentry Brazier
 						},
-						coord = { 33.0, 60.0, MAP.SEARING_GORGE },
+						coord = { 35.7, 60.7, MAP.SEARING_GORGE },
 					}),
 					objective(2, {	-- Southern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149030 },	-- Sentry Brazier
 						},
-						coord = { 44.0, 60.0, MAP.SEARING_GORGE },
+						coord = { 43.8, 61.0, MAP.SEARING_GORGE },
 					}),
 					objective(3, {	-- Eastern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149031 },	-- Sentry Brazier
 						},
-						coord = { 50.0, 55.0, MAP.SEARING_GORGE },
+						coord = { 49.8, 54.8, MAP.SEARING_GORGE },
 					}),
 					objective(4, {	-- Northern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149032 },	-- Sentry Brazier
 						},
-						coord = { 33.0, 54.0, MAP.SEARING_GORGE },
+						coord = { 33.4, 54.5, MAP.SEARING_GORGE },
 					}),
 					i(10742),	-- Dragonflight Leggings
 					i(10743),	-- Drakefire Headguard
