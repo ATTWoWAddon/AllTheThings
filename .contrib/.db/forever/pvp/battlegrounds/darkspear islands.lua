@@ -25,7 +25,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
-				-- TODO: One of 98887/98888 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 30, 39 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -37,6 +36,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
+				repeatable = true,
 				lvl = { 30, 39 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -48,7 +48,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
-				-- TODO: One of 98889/98890 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 40, 49 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -60,6 +59,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
+				repeatable = true,
 				lvl = { 40, 49 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -71,7 +71,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
-				-- TODO: One of 98891/98892 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 50, 59 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -83,6 +82,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
+				repeatable = true,
 				lvl = { 50, 59 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -94,7 +94,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
-				-- TODO: One of 98893/98894 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 60, 69 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -106,6 +105,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15350,	-- Horde Warbringer
 				coords = HORDE_WARBRINGER_COORDS,
 				races = HORDE_ONLY,
+				repeatable = true,
 				lvl = { 60, 69 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -170,7 +170,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				races = ALLIANCE_ONLY,
-				-- TODO: One of 98899/98900 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 50, 59 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -182,6 +181,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				races = ALLIANCE_ONLY,
+				repeatable = true,
 				lvl = { 50, 59 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -193,7 +193,6 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				races = ALLIANCE_ONLY,
-				-- TODO: One of 98901/98902 is likely repeatable, like 98895/98896; confirm in game which one.
 				lvl = { 60, 69 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
@@ -205,6 +204,7 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				qg = 15351,	-- Alliance Brigadier General
 				coords = ALLIANCE_BRIGADIER_COORDS,
 				races = ALLIANCE_ONLY,
+				repeatable = true,
 				lvl = { 60, 69 },
 				groups = {
 					objective(1, {	-- 0/3 Darkspear Islands Mark of Honor
