@@ -1259,7 +1259,10 @@ end
 
 -- Finds the deepest Auction House category which contains the item, as the path Auctionator names it, like
 -- "Armor/Leather/Hands". Nothing for items without a category (tabards aren't listed under Armor, for example).
+-- A category for the slot of the item goes first: cloaks have their own, next to the one for all Cloth.
+-- Also returns whether the category is for that slot.
 local function GetAuctionCategoryPath(categories, parentFilters, classID, subClassID, inventoryType)
+	local otherPath;
 	for _,category in ipairs(categories) do
 		-- A sub category which shares the filters of its parent is only another way to show all of it
 		local filters, subCategories = category.filters, category.subCategories;
@@ -1267,12 +1270,23 @@ local function GetAuctionCategoryPath(categories, parentFilters, classID, subCla
 			for _,filter in ipairs(filters) do
 				if filter.classID == classID and (not filter.subClassID or filter.subClassID == subClassID)
 					and (not filter.inventoryType or filter.inventoryType == inventoryType) then
-					local path = subCategories and GetAuctionCategoryPath(subCategories, filters, classID, subClassID, inventoryType);
-					return path and (category.name .. "/" .. path) or category.name;
+					local path, isSlot;
+					if subCategories then
+						path, isSlot = GetAuctionCategoryPath(subCategories, filters, classID, subClassID, inventoryType);
+					end
+					if path then
+						path = category.name .. "/" .. path;
+					else
+						path, isSlot = category.name, filter.inventoryType ~= nil;
+					end
+					if isSlot then return path, true; end
+					otherPath = otherPath or path;
+					break;
 				end
 			end
 		end
 	end
+	return otherPath, false;
 end
 
 -- Builds the Auctionator search for an item. Auctions of weapons and armor of Uncommon quality or better can have a random
