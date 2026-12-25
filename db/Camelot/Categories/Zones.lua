@@ -11362,13 +11362,9 @@ i(203755,{b=1})}})}),
 h(-58,{
 n(2046,{coords=14290417006590,r=2,sym={{"select","symselector",37},{"pop"},{"select","itemID",1201,17186}}}),
 n(844,{coords={14290426006660,14290688007160,14290750007240,14310196006060,14310508006660,14310750004640,14330291004740,14360574005220,14360578006500},description="This vendor travels in a big circuit from Elwynn Forest (stopping in Goldshire) to Westfall (stopping in Sentinel Hill) to Duskwood (stopping in Darkshire) to Redridge Mountains (stopping in Lakeshire) and then back to Elwynn Forest. If you cannot find him in this zone, check one of the other three.",r=2,g={
-s(157903,4777,{f=24,isLimited=1,lvl=13}),
-s(157904,4778,{f=24,isLimited=1,lvl=14}),
 s(157915,4795,{f=5,isLimited=1,loc=43,lvl=20}),
 s(157916,4796,{f=5,isLimited=1,loc=43,lvl=20}),
-s(157914,4794,{f=5,isLimited=1,loc=43,lvl=20}),
-s(157923,4817,{f=26,isLimited=1,lvl=17}),
-s(157924,4818,{f=26,isLimited=1,lvl=19})}}),
+s(157914,4794,{f=5,isLimited=1,loc=43,lvl=20})}}),
 n(465,{coords=14290438006580,r=2,sym={{"select","symselector",16,18},{"pop"},{"select","itemID",2723,2594,2593,2595,2596}},g={
 i(1939)}}),
 n(151,{coords=14290438006600,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),

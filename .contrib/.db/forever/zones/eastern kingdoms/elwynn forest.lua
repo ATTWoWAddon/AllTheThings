@@ -1966,12 +1966,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(4777, {	-- Ironwood Maul
-						isLimited = true,
-					}),
-					i(4778, {	-- Heavy Spiked Mace
-						isLimited = true,
-					}),
 					i(4795, {	-- Bear Bracers
 						isLimited = true,
 					}),
@@ -1979,12 +1973,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 						isLimited = true,
 					}),
 					i(4794, {	-- Wolf Bracers
-						isLimited = true,
-					}),
-					i(4817, {	-- Blessed Claymore
-						isLimited = true,
-					}),
-					i(4818, {	-- Executioner's Sword
 						isLimited = true,
 					}),
 				},
