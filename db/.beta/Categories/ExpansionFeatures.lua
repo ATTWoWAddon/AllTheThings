@@ -22448,7 +22448,7 @@ i(180990,{customCollect={"SL_COV_KYR"},spellID=335437})}}),
 q(61199,{coords=15330503002140,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171671,g={
 qo(1,{coords={15330244002640,15330246002320,15330250001870,15330268002640,15330274002330,15330381005220,15330381005920,15330403005890,15330408005230,15330504007940},customCollect={"SL_COV_KYR"},providers={{"i",180946},{"o",355494},{"o",355495},{"o",355496},{"o",355497},{"o",355498},{"o",355499}}})}}),
 q(61146,{coords=15330502002130,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171677,g={
-qo(1,{crs={156364,156434,157558,157560,158628,158629,165720,171008},customCollect={"SL_COV_KYR"}})}}),
+qo(1,{crs={156364,156434,157558,157560,158628,158629,165720,171008},customCollect={"SL_COV_KYR"},providers={{"i",180785}}})}}),
 q(61182,{coords=15330503002140,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171671,g={
 qo(1,{customCollect={"SL_COV_KYR"},providers={{"i",180851}}})}}),
 q(61166,{coords=15330503002140,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171671,g={
@@ -22456,9 +22456,9 @@ qo(1,{coords={15330500001690,15330510001840,15330515001730,15330515001900},custo
 q(61159,{coords=15330504002120,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171676,g={
 qo(1,{coords=15330414004910,customCollect={"SL_COV_KYR"},providers={{"i",180816},{"o",344588}}})}}),
 q(61157,{coords=15330504002120,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171676,g={
-qo(1,{customCollect={"SL_COV_KYR"}})}}),
+qo(1,{customCollect={"SL_COV_KYR"},providers={{"i",180809}}})}}),
 q(61196,{coords=15330502002130,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171677,g={
-qo(1,{customCollect={"SL_COV_KYR"}})}}),
+qo(1,{customCollect={"SL_COV_KYR"},providers={{"i",180898}}})}}),
 q(61156,{coords=15330504002120,customCollect={"SL_COV_KYR"},isDaily=1,lvl=60,qg=171676,g={
 qo(1,{customCollect={"SL_COV_KYR"},providers={{"i",180796}}})}})}}),
 h(-62,{customCollect={"SL_COV_KYR"},g={
@@ -23635,7 +23635,7 @@ q(61983,{coords=16980524003840,customCollect={"SL_COV_NEC"},isWeekly=1,lvl=60,qg
 q(62844,{coords=16700400006840,customCollect={"SL_COV_NEC"},isBreadcrumb=1,lvl=60,nextQuests={62845},qg=164079,sourceQuest=62837}),
 q(62846,{coords=16980524003840,customCollect={"SL_COV_NEC"},lvl=60,qg=161909,sourceQuest=62845}),
 q(61869,{customCollect={"SL_COV_NEC"},lvl=60,qg=164679,sourceQuest=61594,g={
-qo(1,{customCollect={"SL_COV_NEC"},providers={{"o",357094}}})}}),
+qo(1,{customCollect={"SL_COV_NEC"},providers={{"i",182249},{"o",357094}}})}}),
 q(62448,{coords=16980497005060,customCollect={"SL_COV_NEC"},lvl=60,qg=161907,sourceQuest=60272}),
 q(61323,{coords=15360499001780,customCollect={"SL_COV_NEC"},lvl=60,qg=158529,sourceQuests={57644,61252,61335},g={
 qo(1,{coords=15360504001580,customCollect={"SL_COV_NEC"},providers={{"n",171814}}}),
