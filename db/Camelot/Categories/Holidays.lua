@@ -226,18 +226,18 @@ r(44958,{awp=16001,b=1,description="Alliance Tailors receive this pattern in the
 r(44953,{awp=16001,b=1,e=14,itemID=34262,learnedAt=285,requireSkill=165,skillID=2945}),
 toy(17712,{description="Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",e=14,sourceQuests={6984,7045}})}}),
 h(-45,{e=14,g={
-q(8744,{coords={14540495007850,14550335006650},e=14,isYearly=1,providers={{"o",180743}},qi=21191,g={
+q(8744,{coords={14540520006920,14550335006650},e=14,isYearly=1,providers={{"o",180743}},qi=21191,g={
 i(21254,{b=1,e=14,f=55,spellID=24869})}}),
-q(8803,{coords={14540496007770,14550336006610},e=14,isYearly=1,lvl=10,providers={{"o",180793}},qi=21363,g={
+q(8803,{coords={14540523006890,14550336006610},e=14,isYearly=1,lvl=10,providers={{"o",180793}},qi=21363,g={
 i(21328,{b=1,e=14,spellID=26074})}}),
-q(8768,{coords={14540496007820,14550336006630},e=14,isYearly=1,lvl=20,providers={{"o",180747}},qi=21310,g={
+q(8768,{coords={14540521007000,14550336006630},e=14,isYearly=1,lvl=20,providers={{"o",180747}},qi=21310,g={
 p(119,{e=14,itemID=21301,npcID=15698,spellID=26533}),
 p(118,{e=14,itemID=21308,npcID=15706,spellID=26529}),
 p(120,{e=14,itemID=21305,npcID=15705,spellID=26541}),
 p(117,{e=14,itemID=21309,npcID=15710,spellID=26045})}}),
-q(8767,{c={1,2,3,4},description="Given prior to 2015 exclusively to non-spell casters.",e=14,isYearly=1,maps={1454,1455},providers={{"o",180746}},qi=21270,g={
+q(8767,{coords={14540519006950,14550335006590},e=14,isYearly=1,providers={{"o",180746}},qi=21270,g={
 i(21235,{b=1,e=14,f=55,spellID=24005})}}),
-q(8788,{c={5,7,8,9,11},description="Given prior to 2015 exclusively to spell casters.",e=14,isYearly=1,maps={1454,1455},providers={{"o",180746}},qi=21271,g={
+q(8788,{c={5,7,8,9,11},e=14,isYearly=1,maps={1454,1455},providers={{"o",180746}},qi=21271,u=1,g={
 i(21241,{b=1,e=14,f=55,spellID=24355})}}),
 q(7045,{coords=14550334006700,e=14,isYearly=1,lvl=30,qg=13433,r=2,sourceQuest=7043,g={
 i(17726,{b=1,e=14,g={
@@ -255,7 +255,7 @@ r(21945,{e=14,itemID=17724,learnedAt=155,requireSkill=197,skillID=2948}),
 r(21913,{e=14,itemID=17706,learnedAt=165,requireSkill=164,skillID=2938}),
 r(21923,{e=14,itemID=17709,learnedAt=190,requireSkill=171,skillID=2937}),
 r(21940,{e=14,itemID=17720,learnedAt=190,requireSkill=202,skillID=2941})}})}}),
-q(8769,{coords={14540495007870,14550336006650},e=14,isYearly=1,lvl=40,providers={{"o",180748}},qi=21327,g={
+q(8769,{coords={14540520006950,14550336006650},e=14,isYearly=1,lvl=40,providers={{"o",180748}},qi=21327,g={
 r(21931,{e=14,itemID=17725,learnedAt=190,requireSkill=333,skillID=2940}),
 r(21943,{e=14,itemID=17722,learnedAt=165,requireSkill=165,skillID=2945}),
 r(21945,{e=14,itemID=17724,learnedAt=155,requireSkill=197,skillID=2948}),
@@ -264,7 +264,7 @@ r(21923,{e=14,itemID=17709,learnedAt=190,requireSkill=171,skillID=2937}),
 r(21940,{e=14,itemID=17720,learnedAt=190,requireSkill=202,skillID=2941}),
 i(21325,{b=1,e=14,f=55,spellID=26067}),
 i(21213,{e=14,f=106,lvl=40,spellID=25860})}}),
-q(99145,{awp=16001,coords=14550335006610,e=14,isYearly=1,providers={{"o",694801}},g={
+q(99145,{awp=16001,coords={14540525006950,14550335006610},e=14,isYearly=1,providers={{"o",694801}},g={
 i(286210,{b=1,e=14,g={
 toy(286203,{e=14})}})}}),
 q(6961,{coords=14540532006660,e=14,isYearly=1,lvl=10,qg=13418,r=1}),

@@ -73,7 +73,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			qi = 21191,	-- Carefully Wrapped Present (PQI!)
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
-				{ 49.5, 78.5, ORGRIMMAR },
+				{ 52.2, 68.9, ORGRIMMAR },
 			},
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -87,7 +87,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			qi = 21363,	-- Festive Gift (PQI!)
 			coords = {
 				{ 33.6, 66.1, IRONFORGE },
-				{ 49.6, 77.7, ORGRIMMAR },
+				{ 52.4, 68.9, ORGRIMMAR },
 			},
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -100,7 +100,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			qi = 21310,	-- Gaily Wrapped Present (PQI!)
 			coords = {
 				{ 33.6, 66.3, IRONFORGE },
-				{ 49.6, 78.2, ORGRIMMAR },
+				{ 52.0, 69.7, ORGRIMMAR },
 			},
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -118,7 +118,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			qi = 21270,	-- Gently Shaken Gift (PQI!)
 			timeline = { ADDED_1_8_4 },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 65.9, IRONFORGE },
+				{ 51.9, 69.5, ORGRIMMAR },
+			},
 			classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
 			isYearly = true,
 			_drop = { "g" },
@@ -129,7 +132,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			provider = { "o", 180746 },	-- Gently Shaken Gift
 			qi = 21271,	-- Gently Shaken Gift (PQI!)
 			timeline = { ADDED_1_8_4 },
-			maps = { IRONFORGE, ORGRIMMAR },
+			coords = {
+				{ 33.5, 65.9, IRONFORGE },
+				{ 51.9, 69.5, ORGRIMMAR },
+			},
 			classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
 			isYearly = true,
 			_drop = { "g" },
@@ -140,7 +146,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			qi = 21327,	-- Ticking Present (PQI!)
 			coords = {
 				{ 33.6, 66.5, IRONFORGE },
-				{ 49.5, 78.7, ORGRIMMAR },
+				{ 52.0, 69.5, ORGRIMMAR },
 			},
 			timeline = { ADDED_1_8_4 },
 			isYearly = true,

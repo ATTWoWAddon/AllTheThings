@@ -88,7 +88,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				qi = 21191,	-- Carefully Wrapped Present (PQI!)
 				coords = {
 					{ 33.5, 66.5, MAP.IRONFORGE },
-					{ 49.5, 78.5, MAP.ORGRIMMAR },
+					{ 52.0, 69.2, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				_drop = { "g" },
@@ -101,7 +101,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				qi = 21363,	-- Festive Gift (PQI!)
 				coords = {
 					{ 33.6, 66.1, MAP.IRONFORGE },
-					{ 49.6, 77.7, MAP.ORGRIMMAR },
+					{ 52.3, 68.9, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				lvl = 10,
@@ -113,7 +113,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				qi = 21310,	-- Gaily Wrapped Present (PQI!)
 				coords = {
 					{ 33.6, 66.3, MAP.IRONFORGE },
-					{ 49.6, 78.2, MAP.ORGRIMMAR },
+					{ 52.1, 70.0, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				lvl = 20,
@@ -125,24 +125,26 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					i(21309),	-- Tiny Snowman (PET!)
 				},
 			}),
-			q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
-				description = "Given prior to 2015 exclusively to non-spell casters.",
+			q(8767, {	-- A Gently Shaken Gift
 				provider = { "o", 180746 },	-- Gently Shaken Gift
 				qi = 21270,	-- Gently Shaken Gift (PQI!)
-				maps = { MAP.IRONFORGE, MAP.ORGRIMMAR },
-				classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
+				coords = {
+					{ 33.5, 65.9, MAP.IRONFORGE },
+					{ 51.9, 69.5, MAP.ORGRIMMAR },
+				},
 				isYearly = true,
 				_drop = { "g" },
 				groups = {
 					i(21235),	-- Winter Veil Roast
 				},
 			}),
-			q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
-				description = "Given prior to 2015 exclusively to spell casters.",
+			q(8788, {	-- A Gently Shaken Gift [Spell Casters Only]
+				-- Spell casters get 8767 like everyone else in Forever, and the item of this version is named "DEPRECATED ITEM".
 				provider = { "o", 180746 },	-- Gently Shaken Gift
 				qi = 21271,	-- Gently Shaken Gift (PQI!)
 				maps = { MAP.IRONFORGE, MAP.ORGRIMMAR },
 				classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
+				timeline = { TIMELINE.CREATED_1_60_1 },
 				isYearly = true,
 				_drop = { "g" },
 				groups = {
@@ -181,7 +183,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				qi = 21327,	-- Ticking Present (PQI!)
 				coords = {
 					{ 33.6, 66.5, MAP.IRONFORGE },
-					{ 49.5, 78.7, MAP.ORGRIMMAR },
+					{ 52.0, 69.5, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				lvl = 40,
@@ -199,8 +201,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 			q(99145, {	-- A Winter Veil Gift
 				provider = { "o", 694801 },	-- Winter Veil Gift
-				-- TODO: Orgrimmar coord
-				coord = { 33.5, 66.1, MAP.IRONFORGE },
+				coords = {
+					{ 33.5, 66.1, MAP.IRONFORGE },
+					{ 52.5, 69.5, MAP.ORGRIMMAR },
+				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				isYearly = true,
 				groups = {

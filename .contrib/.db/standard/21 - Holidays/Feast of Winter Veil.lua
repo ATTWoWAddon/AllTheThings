@@ -1070,7 +1070,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
+				-- #if AFTER CATA
 				{ 49.5, 78.5, ORGRIMMAR },
+				-- #else
+				{ 52.2, 68.9, ORGRIMMAR },
+				-- #endif
 			},
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -1090,7 +1094,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			coords = {
 				{ 33.6, 66.1, IRONFORGE },
+				-- #if AFTER CATA
 				{ 49.6, 77.7, ORGRIMMAR },
+				-- #else
+				{ 52.4, 68.9, ORGRIMMAR },
+				-- #endif
 			},
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -1105,7 +1113,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			coords = {
 				{ 33.6, 66.3, IRONFORGE },
+				-- #if AFTER CATA
 				{ 49.6, 78.2, ORGRIMMAR },
+				-- #else
+				{ 52.0, 69.7, ORGRIMMAR },
+				-- #endif
 			},
 			timeline = { ADDED_1_2_0 },
 			isYearly = true,
@@ -1125,7 +1137,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				{ "i", 21270 },	-- Gently Shaken Gift
 			},
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
+			-- #if AFTER CATA
 			maps = { IRONFORGE, ORGRIMMAR },
+			-- #else
+			coords = {
+				{ 33.5, 65.9, IRONFORGE },
+				{ 51.9, 69.5, ORGRIMMAR },
+			},
+			-- #endif
 			classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
 			isYearly = true,
 			_drop = { "g" },
@@ -1146,7 +1165,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				{ "i", 21271 },	-- Gently Shaken Gift
 			},
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
+			-- #if AFTER CATA
 			maps = { IRONFORGE, ORGRIMMAR },
+			-- #else
+			coords = {
+				{ 33.5, 65.9, IRONFORGE },
+				{ 51.9, 69.5, ORGRIMMAR },
+			},
+			-- #endif
 			classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
 			isYearly = true,
 			_drop = { "g" },
@@ -1327,7 +1353,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			},
 			coords = {
 				{ 33.6, 66.5, IRONFORGE },
+				-- #if AFTER CATA
 				{ 49.5, 78.7, ORGRIMMAR },
+				-- #else
+				{ 52.0, 69.5, ORGRIMMAR },
+				-- #endif
 			},
 			timeline = { ADDED_1_8_4 },
 			isYearly = true,
