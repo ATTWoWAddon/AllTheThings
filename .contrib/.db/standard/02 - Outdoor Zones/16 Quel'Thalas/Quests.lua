@@ -2,43 +2,6 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
-local BY_BLOOD_AND_HONOR_WE_SERVE = createHeader({
-    readable = "By Blood and Honor We Serve",
-    icon = 7967298,
-    questLineID = 6392,
-	lore = {
-		en = "A story following the Night Elf paladins as they forge their own path.",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		cn = "一段讲述暗夜精灵圣骑士开辟自身道路的故事。",
-		-- TODO: tw = "",
-	},
-});
-local CALL_OF_LIGHT = createHeader({
-    readable = "Call of Light",
-    icon = 7845016,
-    questLineID = 6286,
-	lore = {
-		en = "A story following the Darkspear troll paladins as they find a new beginning.",
-		-- TODO: de = "",
-		-- TODO: es = "",
-		-- TODO: mx = "",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
-		cn = "一段讲述暗矛巨魔圣骑士寻找全新起点的故事。",
-		-- TODO: tw = "",
-	},
-});
-
 maproot(MAP.MIDNIGHT.QUELTHALAS, {
 	timeline = { ADDED_12_0_1_LAUNCH },
 	groups = {
@@ -1813,7 +1776,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 					}),
 				},
 			}),
-			n(BY_BLOOD_AND_HONOR_WE_SERVE, {	-- By Blood and Honor We Serve
+			header(HEADERS.Achievement, 64856, {	-- Forging Their Own Path
 				timeline = { ADDED_12_2_0 },
 				groups = {
 					q(99284, {	-- The Moon Casts No Light
@@ -1864,7 +1827,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 					}),
 				},
 			}),
-			n(CALL_OF_LIGHT, {	-- Call of Light
+			header(HEADERS.Achievement, 64855, {	-- Different Beginnings
 				timeline = { ADDED_12_2_0 },
 				groups = {
 					q(96736, {	-- It Just Takes One
@@ -1933,6 +1896,93 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						qg = 268306,	-- Keeta
 						coord = { 62.1, 62.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 						groups = { i(253483) },	-- Blood Knight Marker (DECOR!)
+					}),
+				},
+			}),
+			header(HEADERS.Achievement, 64854, {	-- Order of the Martyr
+				timeline = { ADDED_12_2_0 },
+				groups = {
+					q(95665, {	-- Forsake Not the Light
+						qg = 265458,	-- Alonsus Faol
+						coord = { 45.0, 74.5, MAP.MIDNIGHT.SILVERMOON_CITY },
+					}),
+					q(95666, {	-- Searching for Compassion
+						sourceQuest = 95665,	-- Forsake Not the Light
+						qg = 262192,	-- Alonsus Faol
+						coord = { 52.1, 83.3, WESTERN_PLAGUELANDS },
+					}),
+					q(95740, {	-- An Affliction Shared
+						sourceQuest = 95665,	-- Forsake Not the Light
+						qg = 262203,	-- Leonid Barthalomew the Revered
+						coord = { 52.1, 83.2, WESTERN_PLAGUELANDS },
+					}),
+					q(95741, {	-- Flowers for Andorhal
+						sourceQuests = {
+							95666,	-- Searching for Compassion
+							95740,	-- An Affliction Shared
+						},
+						qg = 262203,	-- Leonid Barthalomew the Revered
+						coord = { 52.1, 83.2, WESTERN_PLAGUELANDS },
+					}),
+					q(95742, {	-- Burden of the Son
+						sourceQuest = 95741,	-- Flowers for Andorhal
+						qg = 262375,	-- Argent Squire Adria
+						coord = { 15.2, 28.1, EASTERN_PLAGUELANDS },
+					}),
+					q(95743, {	-- One's Own Grave
+						sourceQuest = 95742,	-- Burden of the Son
+						qg = 262192,	-- Alonsus Faol
+						coord = { 15.3, 28.1, EASTERN_PLAGUELANDS },
+					}),
+					------ Stay awhile and listen ------
+					--hqt(??, {	-- Stay awhile and listen: Leonid Barthalomew the Revered
+					--	name = "Stay awhile and listen: Leonid Barthalomew the Revered",
+					--	description = "Dialogue becomes available after accepting 'One's Own Grave' (95743).",
+					--	sourceQuest = 95742,	-- Burden of the Son
+					--	qg = 268241,	-- Leonid Barthalomew the Revered
+					--	coord = { 15.3, 28.0, EASTERN_PLAGUELANDS },
+					--}),
+					--
+					q(95744, {	-- A Scarlet Trail
+						sourceQuest = 95743,	-- One's Own Grave
+						qg = 272983,	-- Alonsus Faol
+						coord = { 79.2, 40.9, TIRISFAL_GLADES },
+					}),
+					q(95746, {	-- Holiness in Retribution
+						sourceQuest = 95744,	-- A Scarlet Trail
+						qg = 262215,	-- Renault Mograine
+						coord = { 79.2, 41.0, TIRISFAL_GLADES },
+						maps = { 2662 },	-- Scarlet Monastery
+					}),
+					q(95745, {	-- Blood on the Flagstones
+						description = "Becomes available after entering the Scarlet Monastery.",
+						sourceQuest = 95744,	-- A Scarlet Trail
+						qg = 265275,	-- Renault Mograine
+						coord = { 33.5, 78.4, 2662 },	-- Scarlet Monastery
+					}),
+					q(95747, {	-- May the Dead Stay Dead
+						sourceQuests = {
+							95746,	-- Holiness in Retribution
+							95745,	-- Blood on the Flagstones
+						},
+						qg = 265277,	-- Alonsus Faol
+						coord = { 49.1, 78.9, 2662 },	-- Scarlet Monastery
+					}),
+					q(95749, {	-- Unbury the Past
+						sourceQuest = 95747,	-- May the Dead Stay Dead
+						qg = 265275,	-- Renault Mograine
+						coord = { 49.1, 89.9, 2662 },	-- Scarlet Monastery
+					}),
+					q(95750, {	-- A Hallowed Legacy
+						sourceQuest = 95749,	-- Unbury the Past
+						qg = 265277,	-- Alonsus Faol
+						coord = { 41.7, 79.4, 2662 },	-- Scarlet Monastery
+					}),
+					q(97221, {	-- Order of the Martyr
+						sourceQuest = 95750,	-- A Hallowed Legacy
+						qg = 262192,	-- Alonsus Faol
+						coord = { 52.1, 83.3, WESTERN_PLAGUELANDS },
+						groups = { i(289772) },	-- Silver Hand Candelabra (DECOR!)
 					}),
 				},
 			}),

@@ -1587,8 +1587,6 @@ localize(L.HEADER_NAMES, {
 	[-770] = "Surtos Malditos",
 	[-790] = "Invasões Aqir",
 	[-817] = "Loja de Rumo às Lendas",
-	[-841] = "Servimos por sangue e honra",
-	[-842] = "Chamado da luz",
 	[-843] = "Gritos Radiantes",
 })
 localize(L.HEADER_DESCRIPTIONS, {

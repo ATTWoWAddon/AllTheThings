@@ -1651,8 +1651,6 @@ localize(L.HEADER_NAMES, {
 	[-770] = "Vagues de Malédiction",
 	[-790] = "Invasions des Aqir",
 	[-817] = "Boutique des Entrelacs de l’histoire",
-	[-841] = "Par le sang et l’honneur nous servons",
-	[-842] = "L’appel de la Lumière",
 	[-843] = "Cris radieux",
 })
 localize(L.HEADER_DESCRIPTIONS, {

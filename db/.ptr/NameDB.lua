@@ -866,8 +866,6 @@ localize(L.HEADER_NAMES, {
 	[-817] = "Talebound Store",
 	[-819] = "Dungeons & Dragons",
 	[-823] = "Moonwell",
-	[-841] = "By Blood and Honor We Serve",
-	[-842] = "Call of Light",
 	[-843] = "Radiant Screams",
 	[-844] = "Winter Veil in your Neighborhood",
 })
@@ -1021,8 +1019,6 @@ localize(L.HEADER_LORE, {
 	[-423] = "The Iron Horde have activated their Dark Portal and have begun streaming through it in the Blasted Lands. They've made it all the way to Blackrock Spire and have designs on the rest of Azeroth. In the Blasted Lands, Nethergarde Keep has fallen, Okril'lon Hold (previously Dreadmaul Hold) has been taken over, and the Dreadmaul tribe have taken up with the Iron Horde as endless numbers of orcs stream from the Dark Portal.",
 	[-753] = "With the return of Jan’alai, Loa of Fire comes a return to past traditions. She’s ready to bring a new clutch of eggs into the world but Loa Speaker Brek requires assistance with the ceremony and with ensuring all the Loa’s young are released safely from their eggs. Be a part of welcoming the first of her offspring and protecting them as they take their first steps.",
 	[-759] = "The worlds of Naigtal and Val are distant frontiers caught in the widening shadow of the Void. Reached only through unstable portals deep within Voidstorm, these realms have become strongholds for powerful enemies directing attacks against Azeroth.",
-	[-841] = "A story following the Night Elf paladins as they forge their own path.",
-	[-842] = "A story following the Darkspear troll paladins as they find a new beginning.",
 })
 localize(L.HEADER_ICONS, {
 	[-2] = 450908,
@@ -1667,8 +1663,6 @@ localize(L.HEADER_ICONS, {
 	[-817] = 2744751,
 	[-819] = 134153,
 	[-823] = 134754,
-	[-841] = 7967298,
-	[-842] = 7845016,
 	[-843] = 5788297,
 	[-844] = 7539550,
 })

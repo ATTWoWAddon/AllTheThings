@@ -2652,7 +2652,7 @@ i(284387, 1316059);	-- Midnight Singularity
 i(286143, 1319277);	-- Preystalker's Agony
 i(286105, 1319118);	-- Preystalker's Ire
 i(286142, 1319276);	-- Preystalker's Rage
-i(0, 1329211);	-- Primeval Azerite Golem
+i(289443, 1329211);	-- Primeval Azerite Golem
 i(284389, 1316063);	-- Primeval Venomwing
 i(277524, 1302232);	-- Radiant Core Drake
 i(276463, 1299729);	-- Raging Bloodshard
@@ -2662,6 +2662,6 @@ i(276422, 1299648);	-- Soulfire Pegasus
 i(288956, 1327233);	-- Spawn of Quicksilver
 i(0, 1328057);	-- Sunblessed War Raptor
 i(260362, 1266216);	-- Twilight Gladiator's Goredrake
-i(0, 1329206);	-- Unmarred Crystal Golem
+i(289444, 1329206);	-- Unmarred Crystal Golem
 i(277516, 1302214);	-- Vicious Geode Worm [H]
 i(277517, 1302215);	-- Vicious Geode Worm [H]

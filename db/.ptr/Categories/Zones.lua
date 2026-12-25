@@ -148107,7 +148107,8 @@ ach(41805,{awp=120001,g={
 crit(104582,{achID=42045,id=3}),
 crit(104582,{achID=61839,id=5}),
 crit(104582,{achID=62110,id=5})}}),
-ach(62188,{awp=120001}),
+ach(64855,{awp=120200,sourceQuest=97468}),
+ach(64856,{awp=120200,sourceQuest=99292}),
 ach(62386,{
 mnt(1253924,{b=1,itemID=252011,lvl=10})}),
 ach(62110,{
@@ -148126,6 +148127,8 @@ p(4910,{itemID=258189,npcID=254689,spellID=1262925})}),
 ach(62057),
 ach(61910,{
 title(766,{awp=120005})}),
+ach(62188,{awp=120001}),
+ach(64854,{awp=120200,sourceQuest=97221}),
 ach(60891,{awp=120001}),
 ach(63713,{awp=120107,sourceQuest=95307}),
 ach(61854,{
@@ -148544,7 +148547,7 @@ hqt(98431,{coords=23930354007030,qg=268839,sourceQuest=95812}),
 q(95813,{coords=23930276001090,qg=262877,sourceQuest=95812,g={
 s(309077,274934,{f=25}),
 crit(116097,{achID=63519,id=2})}})}})}}),
-h(-841,{awp=120200,g={
+ah(64856,{awp=120200,type="a",g={
 q(99284,{coords=23930471007230,qg=276522}),
 q(99286,{coords=23930470007240,qg=276516,sourceQuest=99284}),
 q(99287,{coords=24370224006100,qgs={276644,276724},sourceQuest=99286}),
@@ -148554,7 +148557,7 @@ q(99290,{coords=23950448008330,qg=276906,sourceQuest=99289}),
 q(99291,{coords=23950418008590,qg=277078,sourceQuest=99290}),
 q(99292,{coords=23930470007240,qg=276516,sourceQuest=99291,g={
 de(32794,{itemID=289770,spellID=1329648})}})}}),
-h(-842,{awp=120200,g={
+ah(64855,{awp=120200,type="a",g={
 q(96736,{coords=23930543006290,qg=266066}),
 q(96737,{coords=23930324007610,qg=266096,sourceQuest=96736}),
 q(96738,{coords=23950583005210,qg=266223,sourceQuest=96737,g={
@@ -148572,7 +148575,22 @@ q(96993,{coords=23950582006060,qg=266224,sourceQuest=96741}),
 q(96742,{coords=23950626006290,qg=268260,sourceQuest=96993}),
 q(96743,{coords=23950620006280,qg=268295,sourceQuest=96742}),
 q(97468,{coords=23950621006280,qg=268306,sourceQuest=96743,g={
-de(1156,{itemID=253483,spellID=1256477})}})}})}),
+de(1156,{itemID=253483,spellID=1256477})}})}}),
+ah(64854,{awp=120200,type="a",g={
+q(95665,{coords=23930450007450,qg=265458}),
+q(95666,{coords=220521008330,qg=262192,sourceQuest=95665}),
+q(95740,{coords=220521008320,qg=262203,sourceQuest=95665}),
+q(95741,{coords=220521008320,qg=262203,sourceQuests={95666,95740}}),
+q(95742,{coords=230152002810,qg=262375,sourceQuest=95741}),
+q(95743,{coords=230153002810,qg=262192,sourceQuest=95742}),
+q(95744,{coords=180792004090,qg=272983,sourceQuest=95743}),
+q(95746,{coords=180792004100,maps={2662},qg=262215,sourceQuest=95744}),
+q(95745,{coords=26620335007840,description="Becomes available after entering the Scarlet Monastery.",qg=265275,sourceQuest=95744}),
+q(95747,{coords=26620491007890,qg=265277,sourceQuests={95745,95746}}),
+q(95749,{coords=26620491008990,qg=265275,sourceQuest=95747}),
+q(95750,{coords=26620417007940,qg=265277,sourceQuest=95749}),
+q(97221,{coords=220521008330,qg=262192,sourceQuest=95750,g={
+de(32795,{itemID=289772,spellID=1329651})}})}})}),
 h(-246,{sharedDescription="Rewarded from most repeatable treasures.",g={
 i(259189,{b=1,requireSkill=171,spellID=1264572}),
 i(259188,{b=1,requireSkill=171,spellID=1264572}),

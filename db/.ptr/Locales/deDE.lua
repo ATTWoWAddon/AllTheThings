@@ -1600,8 +1600,6 @@ localize(L.HEADER_NAMES, {
 	[-770] = "Fluchwellen",
 	[-790] = "Aqirinvasionen",
 	[-817] = "Shop von Ruf der Legenden",
-	[-841] = "Wir dienen mit Blut und Ehre",
-	[-842] = "Ruf des Lichts",
 	[-843] = "Strahlende Schreie",
 })
 localize(L.HEADER_DESCRIPTIONS, {

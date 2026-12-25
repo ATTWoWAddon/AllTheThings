@@ -470,8 +470,6 @@ localize(L.HEADER_NAMES, {
 	[-767] = "Tesoro escondido del Trecho Azur",
 	[-770] = "Oleadas de Maldición",
 	[-817] = "Tienda de Relatos",
-	[-841] = "Servimos por nuestra sangre y nuestro honor",
-	[-842] = "Llamado de Luz",
 	[-843] = "Gritos Radiantes",
 })
 localize(L.HEADER_DESCRIPTIONS, {

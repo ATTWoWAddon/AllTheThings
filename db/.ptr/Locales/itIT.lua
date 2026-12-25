@@ -1572,8 +1572,6 @@ localize(L.HEADER_NAMES, {
 	[-770] = "Scariche di Maledizione",
 	[-790] = "Invasioni degli Aqir",
 	[-817] = "Negozio dei Racconti del Terrore",
-	[-841] = "Noi serviamo per il sangue e l'onore",
-	[-842] = "Richiamo della Luce",
 	[-843] = "Grida Radiose",
 })
 localize(L.HEADER_DESCRIPTIONS, {

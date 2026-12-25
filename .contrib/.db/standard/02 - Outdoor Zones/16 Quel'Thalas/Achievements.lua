@@ -7,7 +7,8 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(41805, { timeline = { ADDED_12_0_1_LAUNCH } }),	-- Arator's Journey
-			ach(62188, { timeline = { ADDED_12_0_1_LAUNCH } }),	-- More Than Just Their Roots (Automated)
+			ach(64855, { timeline = { ADDED_12_2_0 } }),	-- Different Beginnings
+			ach(64856, { timeline = { ADDED_12_2_0 } }),	-- Forging Their Own Path
 			ach(62386, {	-- Light Up the Night
 				i(252011),	-- Brilliant Petalwing (MOUNT)
 			}),
@@ -40,6 +41,8 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 			ach(61910, {	-- Mrglgrgl of Grglmrgl
 				title(766, { timeline = { ADDED_12_0_5 } }),	-- <Name>, Mrglgrgl of Grglmrgl
 			}),
+			ach(62188, { timeline = { ADDED_12_0_1_LAUNCH } }),	-- More Than Just Their Roots (Automated)
+			ach(64854, { timeline = { ADDED_12_2_0 } }),	-- Order of the Martyr
 			ach(60891, { timeline = { ADDED_12_0_1_LAUNCH } }),	-- The Crimson Rogue
 			ach(63713, { timeline = { ADDED_12_1_7 } }),	-- The Coreway Advance
 			ach(61854, {	-- The Midnight Explorer
