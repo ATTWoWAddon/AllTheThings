@@ -1761,7 +1761,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			provider = { "o", 702445 },	-- Tiny, Fragile Gift
 			coords = {
 				{ 33.4, 65.6, IRONFORGE },
-				{ 49.5, 78.7, ORGRIMMAR },
+				{ 49.8, 78.4, ORGRIMMAR },
 			},
 			timeline = { ADDED_12_1_7 },
 			_drop = { "g" },
@@ -1769,6 +1769,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				i(287099, {	-- Tiny, Fragile Gift
 					i(287093),	-- The Ornament of Midnight (DECOR!)
 				}),
+				i(ENCHANTED_SNOWFLAKE),
 			},
 		}),
 		q(7022, {	-- Greatfather Winter is Here! (Alliance)
