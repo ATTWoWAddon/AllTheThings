@@ -1338,6 +1338,21 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 			},
 		}),
+		q(99262, {	-- A Gently Shaken Gift (2026)
+			description = "Gift from 2026.",
+			provider = { "o", 180746 },	-- Gently Shaken Gift
+			coords = {
+				{ 33.4, 65.6, IRONFORGE },
+				{ 49.5, 78.7, ORGRIMMAR },
+			},
+			timeline = { ADDED_12_1_7 },
+			_drop = { "g" },
+			groups = {
+				i(244906, {	-- Gently Shaken Gift
+					i(286661),	-- Petite Snow Buddy (PET!)
+				}),
+			},
+		}),
 		q(8769, {	-- A Ticking Present
 			provider = { "o", 180748 },	-- Ticking Present
 			coords = {
@@ -1729,6 +1744,21 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 
 			},
 		}),]]--
+		q(99262, {	-- A Tiny, Fragile Gift (2026)
+			description = "Gift from 2026.",
+			provider = { "o", 702445 },	-- Tiny, Fragile Gift
+			coords = {
+				{ 33.4, 65.6, IRONFORGE },
+				{ 49.5, 78.7, ORGRIMMAR },
+			},
+			timeline = { ADDED_12_1_7 },
+			_drop = { "g" },
+			groups = {
+				i(287099, {	-- Tiny, Fragile Gift
+					i(287093),	-- The Ornament of Midnight (DECOR!)
+				}),
+			},
+		}),
 		q(7022, {	-- Greatfather Winter is Here! (Alliance)
 			qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 			coords = {

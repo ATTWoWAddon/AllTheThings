@@ -4285,6 +4285,9 @@ cq(81618,{b=1,e=14,itemID=219289,spellID=443164,u=2})}})}})}}),
 q(91041,{awp=110007,coords={850495007870,870334006560},description="Gift from 2025.",e=14,lvl=10,providers={{"o",180746}},rwp=110207,u=2,g={
 i(244906,{b=1,e=14,u=2,g={
 toy(245580,{b=1,e=14,u=2})}})}}),
+q(99262,{awp=120107,coords={850495007870,870334006560},description="Gift from 2026.",e=14,providers={{"o",180746},{"o",702445}},g={
+i(244906,{b=1,e=14,g={
+p(5188,{e=14,itemID=286661,npcID=276433,spellID=1320982})}})}}),
 q(8769,{awp=10804,coords={850495007870,870336006650},e=14,isYearly=1,lvl=10,providers={{"o",180748}},g={
 i(21327,{b=1,e=14,g={
 r(21931,{e=14,itemID=17725,requireSkill=333,skillID=2494}),
@@ -4318,35 +4321,35 @@ r(21913,{e=14,itemID=17706,requireSkill=164,skillID=2477}),
 r(21923,{e=14,itemID=17709,requireSkill=171,skillID=2485}),
 r(21940,{e=14,itemID=17720,requireSkill=202,skillID=2506})}}),
 crit(6224,{achID=279,awp=30002,e=14,id=3})}}),
-q(11528,{awp=20300,description="Gift from 2007.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=20403,u=2,g={
+q(11528,{awp=20300,coords={850495007760,870335006600},description="Gift from 2007.",e=14,lvl=10,providers={{"o",187236}},rwp=20403,u=2,g={
 i(34426,{b=1,e=14,u=2,g={
 p(191,{b=1,e=14,itemID=34425,npcID=24968,spellID=54187,u=2})}}),
 crit(6250,{achID=1689,awp=30002,e=14,id=1}),
 crit(6250,{achID=1705,e=14,id=1,u=2})}}),
-q(13203,{awp=20403,description="Gift from 2008.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=30300,u=2,g={
+q(13203,{awp=20403,coords={850495007760,870335006600},description="Gift from 2008.",e=14,lvl=10,providers={{"o",187236}},rwp=30300,u=2,g={
 i(43504,{b=1,e=14,u=2,g={
 toy(37710,{b=1,e=14,u=2})}}),
 crit(8739,{achID=1689,awp=30002,e=14,id=8,u=2}),
 crit(8739,{achID=1706,e=14,id=2,u=2})}}),
-q(13966,{awp=30300,description="Gift from 2009.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=40003,u=2,g={
+q(13966,{awp=30300,coords={850495007760,870335006600},description="Gift from 2009.",e=14,lvl=10,providers={{"o",187236}},rwp=40003,u=2,g={
 i(46740,{b=1,e=14,u=2,g={
 i(46725,{b=1,e=14,f=55,spellID=67533,u=2})}}),
 crit(13256,{achID=1689,e=14,id=9,u=2}),
 crit(13256,{achID=6059,awp=40300,e=14,id=1})}}),
-q(28878,{awp=40003,description="Gift from 2010.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=40200,u=2,g={
+q(28878,{awp=40003,coords={850495007760,870335006600},description="Gift from 2010.",e=14,lvl=10,providers={{"o",187236}},rwp=40200,u=2,g={
 i(67443,{b=1,e=14,u=2,g={
 toy(46709,{b=1,e=14,u=2})}}),
 crit(18349,{achID=6060,awp=60203,e=14,id=1})}}),
-q(29385,{awp=40200,description="Gift from 2011.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=50100,u=2,g={
+q(29385,{awp=40200,coords={850495007760,870335006600},description="Gift from 2011.",e=14,lvl=10,providers={{"o",187236}},rwp=50100,u=2,g={
 i(70938,{b=1,e=14,u=2,g={
 s(36332,70923,{e=14,f=2,loc=42,u=2})}}),
 i(70928,{b=1,e=14,r=2,rwp=40200,u=2}),
 i(70932,{b=1,e=14,r=1,rwp=40200,u=2})}}),
-q(32106,{awp=50100,description="Gift from 2012.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=50400,u=2,g={
+q(32106,{awp=50100,coords={850495007760,870335006600},description="Gift from 2012.",e=14,lvl=10,providers={{"o",187236}},rwp=50400,u=2,g={
 i(90892,{b=1,e=14,u=2,g={
 toy(90888,{b=1,e=14,u=2}),
 toy(90883,{b=1,e=14,u=2})}})}}),
-q(33252,{awp=50400,description="Gift from 2013.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=60002,u=2,g={
+q(33252,{awp=50400,coords={850495007760,870335006600},description="Gift from 2013.",e=14,lvl=10,providers={{"o",187236}},rwp=60002,u=2,g={
 i(104319,{b=1,e=14,u=2,g={
 toy(104318,{b=1,e=14,u=2})}}),
 crit(23916,{achID=8698,e=14,id=1})}}),

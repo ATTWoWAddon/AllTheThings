@@ -4755,6 +4755,7 @@ i(252199, 4899);	-- Festive Eve
 i(286654, 5186);	-- Grump
 i(284094, 5170);	-- Hex-Cursed Manifestation
 i(283378, 5169);	-- Inquisitor's Messenger
+i(286661, 5188);	-- Petite Snow Buddy
 i(283375, 5168);	-- Slayer's Faithful Tracker
 i(284103, 5171);	-- Zyg'ee <The Hadorable Tyrant>
 --- UNSORTED ---
@@ -4762,7 +4763,6 @@ i(286652, 5184);	-- Bump
 i(286655, 5187);	-- Frump
 i(285304, 5178);	-- Kabonk
 i(286653, 5185);	-- Lump
-i(286661, 5188);	-- Petite Snow Buddy
 
 ------------------
 -- PATCH 12.2.0 --
