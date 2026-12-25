@@ -149,7 +149,7 @@ BuildMapData = function(cachedMapData, mapID)
 			app.print("Invalid mapID for MiniList cache!",mapID)
 			return
 		end
-		local mapData;
+		local mapData, cacheIDs;
 
 		-- Get all results for this map
 		local results = app.SearchForField("mapID", mapID)
@@ -408,9 +408,11 @@ BuildMapData = function(cachedMapData, mapID)
 
 			-- Cache all of the Current Maps with the same data (e.g. the floors of an instance), except for a map which
 			-- has more than what was found for this one: that one is built by itself once it is needed
+			-- (kept only once the list is complete, see the end of this function)
+			cacheIDs = {};
 			for id,_ in pairs(currentMaps) do
 				if id == mapID or not HasOtherRootGroups(id, results) then
-					cachedMapData[id] = mapData;
+					cacheIDs[#cacheIDs + 1] = id;
 				end
 			end
 		else
@@ -437,7 +439,7 @@ BuildMapData = function(cachedMapData, mapID)
 					}),
 				},
 			});
-			cachedMapData[mapID] = mapData;
+			cacheIDs = { mapID };
 		end
 		-- The locals of this file which the build worked with still refer to what it made: the copies in 'rootGroups'
 		-- and 'mapGroups' are inside of the list now, and each leads to the whole list through its 'parent'. Left as
@@ -449,6 +451,12 @@ BuildMapData = function(cachedMapData, mapID)
 		app.AssignChildren(mapData);
 		mapData._lastshown = GetTimePreciseSec()
 		mapData._firstshow = true
+		-- The list is only kept for its maps now that it is complete. A build over frames can be given up at any of its
+		-- pauses (the map changed again, or another build restarted it): a list kept before the last pause stayed
+		-- without its parents and '_lastshown' then, and showing that map again failed in TrySwapFromCache
+		for i=1,#cacheIDs do
+			cachedMapData[cacheIDs[i]] = mapData;
+		end
 		-- (for '/att memory': how many of the lists which were built are still in memory, kept here or not)
 		if app.Memory then app.Memory.Track("Mini List built", mapData) end
 		-- app.PrintDebug("Built new map data for",mapID)
