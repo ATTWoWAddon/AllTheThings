@@ -548,6 +548,7 @@ MobileDB.Creature = {
 	  [2545] = true,	-- "Pretty Boy" Duncan
 	  [2608] = true,	-- Commander Amaren
 	  [7777] = true,	-- Rok Orhan
+	  [8256] = true,	-- Curator Thorius
 	 [10881] = true,	-- Bluff Runner Windstrider
 	 [14305] = true,	-- Human Orphan
 	 [14444] = true,	-- Orcish Orphan
