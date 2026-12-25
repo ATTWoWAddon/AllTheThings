@@ -70,7 +70,6 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 
 		-- 8.2.0
 		expansion(EXPANSION.BFA, patch(2,0), {
-			i(169326),	-- Abyssal Shard
 			i(167652),	-- Blueprint: Hundred-Fathom Lure
 			i(168023),	-- DNT- Smashed Transport Relay
 			i(168030),	-- DNT - Hyperbolic Circuit
@@ -117,7 +116,6 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(174385),	-- Battle Supplies
 			i(175265),	-- Belt of Prime Command
 			i(178463),	-- Bestial Epigraph
-			i(182249),	-- Bindings of Fleshcrafting
 			i(172889),	-- Blackthorn Antidote
 			i(181139),	-- Blueprint: Charm of Alacrity
 			i(181241),	-- Blueprint: Charm of Buff 7
@@ -138,7 +136,6 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(175977),	-- Command Lattice Mir
 			i(173004),	-- Command Lattice Omu
 			i(175978),	-- Command Lattice Pio
-			i(180785),	-- Condensed Essence
 			i(178142),	-- Condensed Stygia
 			i(178875),	-- Corpsehound Whistle
 			i(175839),	-- Corrupted Anima
@@ -157,13 +154,11 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(174492),	-- Dripping Fangs
 			i(177894),	-- Earthen Jar
 			i(175411),	-- Effused Powder
-			i(180809),	-- Elysian Horn
 			i(174075),	-- Emeni's Magnificent Skin
 			i(168803),	-- Emergency Supplies
 			i(173149),	-- Empty Anima Crystal
 			i(181496),	-- Endmire Blossom
 			i(175793),	-- Enlarged Gluegland
-			i(180898),	-- Ephemeral Draught
 			i(180471),	-- Essence Dust
 			i(174991),	-- Everlife Root Fiber
 			i(177950),	-- Falk's Note
@@ -176,7 +171,6 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(171106),	-- Gathered Necrotic Shards
 			i(179321),	-- Gildenite
 			i(174331),	-- Goliath Gauntlet
-			i(183961),	-- Gorm "Juice"
 			i(172951),	-- Gormherd Branch
 			i(173385),	-- Greenflame Candle
 			i(181861),	-- Ground Twilight Bark
@@ -211,7 +205,6 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(173728),	-- Meaty Exopods
 			i(180437),	-- Medallion of Dominion
 			i(174750),	-- Memetic Anima
-			i(172220),	-- Mirror Fragment
 			i(180800),	-- Misshapen Cypher of Relocation
 			i(180262),	-- Missing Eye
 			i(173899),	-- Mysterious Hooks
@@ -423,7 +416,6 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(189586),	-- Beacon Purifier
 			i(191670),	-- Beaded Feather Band
 			i(192750),	-- Black Iron Javelin
-			i(193401),	-- Bloodstained Musken-hide Greatbelt
 			i(191124),	-- Bloody Key
 			i(191243),	-- Blue Dragon Relic
 			i(192507),	-- Boku's Empowerment Totems
@@ -438,24 +430,16 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(199303),	-- Clopper's Knapsack
 			i(191938),	-- Congealing Essence
 			i(200529),	-- Constructed Arcana
-			i(193404),	-- Core of Aqueous Corruption
-			i(193403),	-- Crystalline Focus
-			i(193402),	-- Decatriarch's Fetish
 			i(191853),	-- Draconic Crystal
 			i(192194),	-- Draconic Tools
 			i(191848),	-- Draconium Angle Iron (profession?)
-			i(193417),	-- Dreamwisp of Entangled Memories
 			i(190960, {sourceID = 169560 }),	-- Duck Tail Feathers
 			i(191104),	-- Durgun's Paw
 			i(193049),	-- Earth Key [DNT/UNUSED]
 			i(194428),	-- Elemental Soul Cage NYI
 			i(191117),	-- Enchanted Claws
-			i(193858),	-- Enchanted Tools
 			i(191551),	-- Encrusted Key [DNT]
-			i(191308),	-- Envenomed Spear
-			i(192496),	-- Exhumed Hunter's Spear
 			i(193839),	-- Explosive Ash
-			i(194564),	-- Extra-Delicious Riverbeast Meat
 			i(191120),	-- Extra-shiny Gorloc Scale
 			i(191788),	-- Field Sampling Tool
 			i(193856),	-- Flowery's Rake
@@ -463,12 +447,8 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(191115),	-- Giant Temporal Mote
 			i(191088),	-- Gorloc Scrimshaw
 			i(190174),	-- Haunch of Salamander Meat
-			i(193405),	-- Headteacher's Ledger
-			i(193416),	-- Holographic Distributor
-			i(193395),	-- Hourglass of Shifting Sands
 			i(192123),	-- Job Description
 			i(191105),	-- Kerwal's Paw
-			i(193397),	-- Kyrakka's Fangs
 			i(200873),	-- Leftover Bread
 			i(200548),	-- Maldra's Manacles Key
 			i(191702),	-- Matilda's Favorite Fishing Rod
@@ -480,14 +460,12 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(189362),	-- Pheromone Gland
 			i(191246),	-- Pieces of Firewood
 			i(194425),	-- Plains Boar Ribs
-			i(193413),	-- Plume of the Sky Mother
 			i(193046),	-- Portal Spike
 			i(193047),	-- Portal Spike
 			i(193048),	-- Portal Spike
 			i(191247),	-- Potential Relics
 			i(191281),	-- Pound of Blubbery Flesh
 			i(199633),	-- Prepfoot Cell Key
-			i(193412),	-- Primal-Infused Dragon Egg
 			i(193267),	-- Pristine Hide
 			i(198812),	-- Rae'ana Alchemy Kit
 			i(199907),	-- Rebel Plans
@@ -501,9 +479,7 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(191116),	-- Shiny Gorloc Scale
 			i(190972),	-- Shiverweb Silk DEPRECATED
 			i(190974),	-- Silk Slasher
-			i(193415),	-- Sindragosa's Records
 			i(191245),	-- Sockeye Salmon
-			i(193396),	-- Spellbound Musken-Hide Satchel
 			i(192752),	-- Staff Headpiece
 			i(191719),	-- Sticky Key
 			i(194565),	-- Stone Ponoliak Figure
@@ -517,7 +493,6 @@ root(ROOTS.NeverImplemented, filter(QUEST_ITEMS, {
 			i(195392),	-- Thaldraszian Acorn Extract
 			i(192482),	-- Timewalker Staff
 			i(192551),	-- Timewalker Staff
-			i(193409),	-- Time-Lost Curio
 			i(197952),	-- Titan Disc
 			i(199199),	-- Tough Moose Flank
 			i(192188),	-- Tuskarr Fishing Gear
