@@ -1346,7 +1346,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			timeline = { ADDED_12_1_7 },
 			_drop = { "g" },
 			groups = {
-				i(244906, {	-- Gently Shaken Gift
+				i(286667, {	-- Gently Shaken Gift
 					i(286661),	-- Petite Snow Buddy (PET!)
 				}),
 			},
@@ -1751,7 +1751,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(286660),	-- Throw Bow (TOY!)
+				i(286668, {	-- Winter Veil Gift
+					i(286660),	-- Throw Bow (TOY!)
+				}),
 			},
 		}),
 		q(99262, {	-- A Tiny, Fragile Gift (2026)
