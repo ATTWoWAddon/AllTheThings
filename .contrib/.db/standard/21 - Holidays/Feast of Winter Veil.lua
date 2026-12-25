@@ -1091,7 +1091,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			coords = {
 				{ 33.6, 66.1, IRONFORGE },
 				-- #if AFTER CATA
-				{ 49.6, 77.7, ORGRIMMAR },
+				{ 49.6, 78.2, ORGRIMMAR },
 				-- #else
 				{ 52.4, 68.9, ORGRIMMAR },
 				-- #endif
