@@ -4194,8 +4194,7 @@ crit(62678,{achID=19130,e=14,id=2,providers={{"n",211403}}})}}),
 ach(20511,{awp=110007,e=14,providers={{"i",218310},{"n",221054}}}),
 ach(20510,{awp=110007,e=14,providers={{"i",218310}}}),
 ach(42192,{awp=110207,e=14,providers={{"i",243304}}}),
-ach(64174,{awp=120107,e=14,providers={{"i",286660}},g={
-crit(118214,{achID=64174,e=14,id=3,questID=99263,u=1})}})}}),
+ach(64174,{awp=120107,e=14,providers={{"i",286660}}})}}),
 flt(101,{awp=70300,e=14,pb=1,g={
 p(2114,{description="This pet spawns inside the globe located in Orgrimmar or Ironforge, and since 2019 its spawn rate has been greatly increased. Only one yeti is up at a time. When it spawns it will be a Level 1-3 Yeti by itself so be prepared. If you have a hard time competing with others for the pet you can make a macro that does the following:\n\n|cFFFFFFFF/tar globe yeti|r\n\n Spam this macro along with an |cFFFFFFFFInteract With Target|r key bind.\n\nYou can also try doing it while in War Mode since there are usually less people.",e=14,maps={85,87},npcID=128156,pb=1})}}),
 h(-19,{e=14,g={
@@ -4408,6 +4407,9 @@ i(244908,{b=1,e=14,u=2,g={
 toy(243304,{b=1,e=14,u=2}),
 p(4851,{e=14,itemID=245544,npcID=245616,spellID=1238915,u=2})}}),
 crit(105273,{achID=42192,e=14,id=3})}}),
+q(99263,{awp=120107,coords={850498007790,870335006650},description="Gift from 2026.",e=14,providers={{"o",187236}},g={
+toy(286660,{e=14}),
+crit(118214,{achID=64174,e=14,id=3})}}),
 q(7022,{coords=870332006780,e=14,isYearly=1,lvl=10,qg=13433,r=2}),
 q(7023,{coords=5820418004720,e=14,isYearly=1,lvl=10,qgs={13435,23010,96304},r=2}),
 q(6961,{coords=850524007700,e=14,isYearly=1,lvl=10,qg=13418,r=1}),

@@ -1728,11 +1728,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 			},
 		}),
-		--[[q(91042, {	-- A Winter Veil Gift (2026)
+		q(99263, {	-- A Winter Veil Gift (2026)
 			description = "Gift from 2026.",
-			providers = {
-
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
 				{ 49.8, 77.9, ORGRIMMAR },
@@ -1741,9 +1739,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-
+				i(286660),	-- Throw Bow (TOY!)
 			},
-		}),]]--
+		}),
 		q(99262, {	-- A Tiny, Fragile Gift (2026)
 			description = "Gift from 2026.",
 			provider = { "o", 702445 },	-- Tiny, Fragile Gift
