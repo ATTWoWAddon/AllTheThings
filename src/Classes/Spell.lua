@@ -205,6 +205,11 @@ do
 	end
 	-- Classic flavours and Forever teach professions and other spells in ranks
 	local UsesSpellRanks = app.IsClassic or app.IsForever
+	-- Ranks which have a name of their own, so they can't be matched by name like the others: [lower rank] = next rank
+	-- The game no longer reports the lower rank as known once the next one is trained (SkillLineAbility.SupercedesSpell)
+	local ReplacedByRank = app.IsForever and {
+		[33388] = 33391,	-- Apprentice Riding -> Journeyman Riding
+	}
 	-- Asks the game about every spell in the database (tens of thousands of recipes in Retail), so it is done over
 	-- as many frames as that takes (see app.CreateSlicedHandler). What comes after the list is one last step.
 	local saved, none, IsAccountCached
@@ -322,6 +327,16 @@ do
 							break;
 						end
 					end
+				end
+			end
+		end
+
+		if ReplacedByRank then
+			-- Knowing the next rank means the replaced one was trained before it
+			local IsCached = app.IsCached
+			for spellID,nextSpellID in pairs(ReplacedByRank) do
+				if saved[nextSpellID] or IsCached(CACHE, nextSpellID) then
+					saved[spellID] = true
 				end
 			end
 		end
