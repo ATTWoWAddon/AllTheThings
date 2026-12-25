@@ -198,7 +198,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			}),
 			q(99145, {	-- A Winter Veil Gift
-				-- TODO: provider object (a present under the tree) and its Orgrimmar coord
+				provider = { "o", 694801 },	-- Winter Veil Gift
+				-- TODO: Orgrimmar coord
 				coord = { 33.5, 66.1, MAP.IRONFORGE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				isYearly = true,
