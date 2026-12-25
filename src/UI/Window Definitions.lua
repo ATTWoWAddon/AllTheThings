@@ -1347,7 +1347,9 @@ local function HandleLeftClickShift(self, reference, window)
 				return true;
 			elseif Auctionator and Auctionator.API and (AuctionatorShoppingFrame and (AuctionatorShoppingFrame:IsVisible() or count > 1)) then
 				-- Auctionator needs unique Item Names. Items which share a name share one search, which has to find all of them.
-				local searchByName = {}
+				-- The searches keep the order of the rows. Older versions of Auctionator only take names.
+				local MultiSearchAdvanced = Auctionator.API.v1.MultiSearchAdvanced;
+				local searchByName, arr = {}, {};
 				for i=1,#missingItems do
 					local item = missingItems[i];
 					local name = item.name;
@@ -1356,6 +1358,7 @@ local function HandleLeftClickShift(self, reference, window)
 						local other = searchByName[name];
 						if not other then
 							searchByName[name] = search;
+							arr[#arr + 1] = MultiSearchAdvanced and search or name;
 						else
 							other.isExact = other.isExact and search.isExact;
 							if other.categoryKey ~= search.categoryKey then other.categoryKey = nil; end
@@ -1364,12 +1367,6 @@ local function HandleLeftClickShift(self, reference, window)
 					end
 				end
 
-				-- Build the array of searches. Older versions of Auctionator only take names.
-				local MultiSearchAdvanced = Auctionator.API.v1.MultiSearchAdvanced;
-				local arr = {};
-				for name,search in pairs(searchByName) do
-					arr[#arr + 1] = MultiSearchAdvanced and search or name;
-				end
 				(MultiSearchAdvanced or Auctionator.API.v1.MultiSearch)(L.TITLE, arr);
 				return;
 			elseif TSMAPI and TSMAPI.Auction then
