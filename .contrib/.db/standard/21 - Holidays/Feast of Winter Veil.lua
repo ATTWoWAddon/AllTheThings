@@ -1064,10 +1064,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 	}),
 	n(QUESTS, {
 		q(8744, {	-- A Carefully Wrapped Present
-			providers = {
-				{ "o", 180743 },	-- Carefully Wrapped Present
-				{ "i", 21191 },	-- Carefully Wrapped Present
-			},
+			provider = { "o", 180743 },	-- Carefully Wrapped Present
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
 				-- #if AFTER CATA
@@ -1080,18 +1077,17 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 			_drop = { "g" },
 			groups = {
-				i(128650, { timeline = { ADDED_6_2_2 } }),	-- "Merry Munchkin" Costume
-				i(116451, { timeline = { ADDED_6_0_2 } }),	-- Warm Blue Woolen Socks
-				i(116450, { timeline = { ADDED_6_0_2 } }),	-- Warm Green Woolen Socks
-				i(116448, { timeline = { ADDED_6_0_2 } }),	-- Warm Red Woolen Socks
-				i(21254),	-- Winter Veil Cookie
+				i(21191, {	-- Carefully Wrapped Present
+					i(128650, { timeline = { ADDED_6_2_2 } }),	-- "Merry Munchkin" Costume
+					i(116451, { timeline = { ADDED_6_0_2 } }),	-- Warm Blue Woolen Socks
+					i(116450, { timeline = { ADDED_6_0_2 } }),	-- Warm Green Woolen Socks
+					i(116448, { timeline = { ADDED_6_0_2 } }),	-- Warm Red Woolen Socks
+					i(21254),	-- Winter Veil Cookie
+				}),
 			},
 		}),
 		q(8803, {	-- A Festive Gift
-			providers = {
-				{ "o", 180793 },	-- Festive Gift
-				{ "i", 21363 },	-- Festive Gift
-			},
+			provider = { "o", 180793 },	-- Festive Gift
 			coords = {
 				{ 33.6, 66.1, IRONFORGE },
 				-- #if AFTER CATA
@@ -1104,13 +1100,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(21328) },	-- Wand of Holiday Cheer
+			groups = {
+				i(21363, {	-- Festive Gift
+					i(21328),	-- Wand of Holiday Cheer
+				}),
+			},
 		}),
 		q(8768, {	-- A Gaily Wrapped Present
-			providers = {
-				{ "o", 180747 },	-- Gaily Wrapped Present
-				{ "i", 21310 },	-- Gaily Wrapped Present
-			},
+			provider = { "o", 180747 },	-- Gaily Wrapped Present
 			coords = {
 				{ 33.6, 66.3, IRONFORGE },
 				-- #if AFTER CATA
@@ -1124,18 +1121,17 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 20,
 			_drop = { "g" },
 			groups = {
-				i(21301, { timeline = { ADDED_1_8_4 } }),	-- Father Winter's Helper (PET!)
-				i(21309, { timeline = { ADDED_1_8_4 } }),	-- Tiny Snowman (PET!)
-				i(21308, { timeline = { ADDED_1_8_4 } }),	-- Winter Reindeer (PET!)
-				i(21305, { timeline = { ADDED_1_8_4 } }),	-- Winter's Little Helper (PET!)
+				i(21310, {	-- Gaily Wrapped Present
+					i(21301, { timeline = { ADDED_1_8_4 } }),	-- Father Winter's Helper (PET!)
+					i(21309, { timeline = { ADDED_1_8_4 } }),	-- Tiny Snowman (PET!)
+					i(21308, { timeline = { ADDED_1_8_4 } }),	-- Winter Reindeer (PET!)
+					i(21305, { timeline = { ADDED_1_8_4 } }),	-- Winter's Little Helper (PET!)
+				}),
 			},
 		}),
 		q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
 			description = "Given prior to 2015 exclusively to non-spell casters.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 21270 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
 			-- #if AFTER CATA
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1149,21 +1145,20 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 			_drop = { "g" },
 			groups = {
-				-- #if BEFORE 6.2.2
-				i(116692, { timeline = { ADDED_6_0_2 } }),	-- Fuzzy Green Lounge Cushion (TOY!)
-				i(116689, { timeline = { ADDED_6_0_2 } }),	-- Pineapple Lounge Cushion (TOY!)
-				i(116690, { timeline = { ADDED_6_0_2 } }),	-- Safari Lounge Cushion (TOY!)
-				i(116691, { timeline = { ADDED_6_0_2 } }),	-- Zhevra Lounge Cushion (TOY!)
-				-- #endif
-				i(21235, { timeline = { REMOVED_6_2_3 } }),	-- Winter Veil Roast
+				i(21270, {	-- Gently Shaken Gift
+					-- #if BEFORE 6.2.2
+					i(116692, { timeline = { ADDED_6_0_2 } }),	-- Fuzzy Green Lounge Cushion (TOY!)
+					i(116689, { timeline = { ADDED_6_0_2 } }),	-- Pineapple Lounge Cushion (TOY!)
+					i(116690, { timeline = { ADDED_6_0_2 } }),	-- Safari Lounge Cushion (TOY!)
+					i(116691, { timeline = { ADDED_6_0_2 } }),	-- Zhevra Lounge Cushion (TOY!)
+					-- #endif
+					i(21235, { timeline = { REMOVED_6_2_3 } }),	-- Winter Veil Roast
+				}),
 			},
 		}),
 		q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
 			description = "Given prior to 2015 exclusively to spell casters.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 21271 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_1_8_4, REMOVED_6_2_3 },
 			-- #if AFTER CATA
 			maps = { IRONFORGE, ORGRIMMAR },
@@ -1177,180 +1172,174 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 			_drop = { "g" },
 			groups = {
-				-- #if BEFORE 6.2.2
-				i(116692, { timeline = { ADDED_6_0_2 } }),	-- Fuzzy Green Lounge Cushion (TOY!)
-				i(116689, { timeline = { ADDED_6_0_2 } }),	-- Pineapple Lounge Cushion (TOY!)
-				i(116690, { timeline = { ADDED_6_0_2 } }),	-- Safari Lounge Cushion (TOY!)
-				i(116691, { timeline = { ADDED_6_0_2 } }),	-- Zhevra Lounge Cushion (TOY!)
-				-- #endif
-				i(21241, { timeline = { REMOVED_6_2_3 } }),	-- Winter Veil Eggnog
+				i(21271, {	-- Gently Shaken Gift
+					-- #if BEFORE 6.2.2
+					i(116692, { timeline = { ADDED_6_0_2 } }),	-- Fuzzy Green Lounge Cushion (TOY!)
+					i(116689, { timeline = { ADDED_6_0_2 } }),	-- Pineapple Lounge Cushion (TOY!)
+					i(116690, { timeline = { ADDED_6_0_2 } }),	-- Safari Lounge Cushion (TOY!)
+					i(116691, { timeline = { ADDED_6_0_2 } }),	-- Zhevra Lounge Cushion (TOY!)
+					-- #endif
+					i(21241, { timeline = { REMOVED_6_2_3 } }),	-- Winter Veil Eggnog
+				}),
 			},
 		}),
 		q(39658, {	-- A Gently Shaken Gift (2015)
 			description = "Gift from 2015.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 128652 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_6_2_2, REMOVED_7_0_3 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
-				i(128776, { timeline = { ADDED_6_2_2 } }),	-- Red Wooden Sled (TOY!)
+				i(128652, {	-- Gently Shaken Gift
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
+					i(128776, { timeline = { ADDED_6_2_2 } }),	-- Red Wooden Sled (TOY!)
+				}),
 			},
 		}),
 		q(43364, {	-- A Gently Shaken Gift (2016)
 			description = "Gift from 2016.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 139343 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_7_0_3, REMOVED_7_3_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
-				i(139337, { timeline = { ADDED_7_0_3 } }),	-- Disposable Winter Veil Suits (TOY!)
+				i(139343, {	-- Gently Shaken Gift
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
+					i(139337, { timeline = { ADDED_7_0_3 } }),	-- Disposable Winter Veil Suits (TOY!)
+				}),
 			},
 		}),
 		q(50420, {	-- A Gently Shaken Gift (2017)
 			description = "Gift from 2017. You will receive only one faction's Hearthstation. In order to obtain the opposite faction's, you will need to have a character on that side open this gift.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 151345 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_7_3_5, REMOVED_8_0_1 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
-				i(151343, {	-- Hearthstation (A) (TOY!)
-					timeline = { ADDED_7_3_5 },
-					races = ALLIANCE_ONLY,
-				}),
-				i(151344, {	-- Hearthstation (H) (TOY!)
-					timeline = { ADDED_7_3_5 },
-					races = HORDE_ONLY,
+				i(151345, {	-- Gently Shaken Gift
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
+					i(151343, {	-- Hearthstation (A) (TOY!)
+						timeline = { ADDED_7_3_5 },
+						races = ALLIANCE_ONLY,
+					}),
+					i(151344, {	-- Hearthstation (H) (TOY!)
+						timeline = { ADDED_7_3_5 },
+						races = HORDE_ONLY,
+					}),
 				}),
 			},
 		}),
 		q(53011, {	-- A Gently Shaken Gift (2018)
 			description = "Gift from 2018.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 162974 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_8_0_1, REMOVED_8_2_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
-				i(162973, { timeline = { ADDED_8_0_1 } }),	-- Greatfather Winter's Hearthstone (TOY!)
+				i(162974, {	-- Gently Shaken Gift
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
+					i(162973, { timeline = { ADDED_8_0_1 } }),	-- Greatfather Winter's Hearthstone (TOY!)
+				}),
 			},
 		}),
 		q(57643, {	-- A Gently Shaken Gift (2019)
 			description = "Gift from 2019.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 172225 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_8_2_5, REMOVED_9_0_1 },	-- Should have been removed earlier?
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
-				i(172219, { timeline = { ADDED_8_2_5 } }),	-- Wild Holly (TOY!)
+				i(172225, {	-- Gently Shaken Gift
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
+					i(172219, { timeline = { ADDED_8_2_5 } }),	-- Wild Holly (TOY!)
+				}),
 			},
 		}),
 		q(60238, {	-- A Gently Shaken Gift (2020)
 			description = "Gift from 2020.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 178529 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_9_0_1, REMOVED_9_0_2 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
-				i(178530),	-- Wreath-A-Rang (TOY!)
+				i(178529, {	-- Gently Shaken Gift
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
+					i(178530),	-- Wreath-A-Rang (TOY!)
+				}),
 			},
 		}),
 		q(64581, {	-- A Gently Shaken Gift (2021)
 			description = "Gift from 2021.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 187520 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_9_1_5, REMOVED_9_1_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
-				i(187422),	-- Rockin' Rollin' Racer Customizer 19.9.3 (TOY!)
+				i(187520, {	-- Gently Shaken Gift
+					i(128768, { timeline = { ADDED_6_2_2 } }),	-- Candy Cane
+					i(187422),	-- Rockin' Rollin' Racer Customizer 19.9.3 (TOY!)
+				}),
 			},
 		}),
 		q(66508, {	-- A Gently Shaken Gift (2022)
 			description = "Gift from 2022.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 192093 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_10_0_2_LAUNCH, REMOVED_10_0_2_LAUNCH },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
-			groups = { i(191925) },	-- Falling Star Flinger (TOY!)
+			groups = {
+				i(192093, {	-- Gently Shaken Gift
+					i(191925),	-- Falling Star Flinger (TOY!)
+				}),
+			},
 		}),
 		q(78504, {	-- A Gently Shaken Gift (2023)
 			description = "Gift from 2023.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 210657 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_10_2_0, REMOVED_10_2_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
-			groups = { i(210656) },	-- Winter Veil Socks (TOY!)
+			groups = {
+				i(210657, {	-- Gently Shaken Gift
+					i(210656),	-- Winter Veil Socks (TOY!)
+				}),
+			},
 		}),
 		q(80684, {	-- A Gently Shaken Gift (2024)
 			description = "Gift from 2024.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 218309 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			timeline = { ADDED_11_0_7, REMOVED_11_0_7 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			_drop = { "g" },
 			groups = {
-				i(218308, {	-- Winter Veil Cracker (TOY!)
-					i(233013),	-- Coal Cookie
-					i(234126),	-- Icicle Cupcake
-					i(219286),	-- Puntable Globe Yeti (CI!)
-					i(234127),	-- Puntable Grumpling (CI!)
-					i(219289),	-- Puntable Tiny Snowman (CI!)
+				i(218309, {	-- Gently Shaken Gift
+					i(218308, {	-- Winter Veil Cracker (TOY!)
+						i(233013),	-- Coal Cookie
+						i(234126),	-- Icicle Cupcake
+						i(219286),	-- Puntable Globe Yeti (CI!)
+						i(234127),	-- Puntable Grumpling (CI!)
+						i(219289),	-- Puntable Tiny Snowman (CI!)
+					}),
 				}),
 			},
 		}),
 		q(91041, {	-- A Gently Shaken Gift (2025)
 			description = "Gift from 2025.",
-			providers = {
-				{ "o", 180746 },	-- Gently Shaken Gift
-				{ "i", 244906 },	-- Gently Shaken Gift
-			},
+			provider = { "o", 180746 },	-- Gently Shaken Gift
 			coords = {
 				{ 33.4, 65.6, IRONFORGE },
 				{ 49.5, 78.7, ORGRIMMAR },
 			},
 			timeline = { ADDED_11_0_7, "removed 11.2.7.64978" },
 			_drop = { "g" },
-			groups = { i(245580) },	-- Rolling Snowball (TOY!)
+			groups = {
+				i(244906, {	-- Gently Shaken Gift
+					i(245580),	-- Rolling Snowball (TOY!)
+				}),
+			},
 		}),
 		q(8769, {	-- A Ticking Present
-			providers = {
-				{ "o", 180748 },	-- Ticking Present
-				{ "i", 21327 },	-- Ticking Present
-			},
+			provider = { "o", 180748 },	-- Ticking Present
 			coords = {
 				{ 33.6, 66.5, IRONFORGE },
 				-- #if AFTER CATA
@@ -1364,14 +1353,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 40,
 			_drop = { "g" },
 			groups = {
-				i(17725),	-- Formula: Enchant Weapon - Winter's Might (RECIPE!)
-				i(21325),	-- Mechanical Greench
-				i(17722),	-- Pattern: Gloves of the Greatfather (RECIPE!)
-				i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
-				i(17706),	-- Plans: Edge of Winter (RECIPE!)
-				i(21213),	-- Preserved Holly
-				i(17709),	-- Recipe: Elixir of Frost Power (RECIPE!)
-				i(17720),	-- Schematic: Snowmaster 9000 (RECIPE!)
+				i(21327, {	-- Ticking Present
+					i(17725),	-- Formula: Enchant Weapon - Winter's Might (RECIPE!)
+					i(21325),	-- Mechanical Greench
+					i(17722),	-- Pattern: Gloves of the Greatfather (RECIPE!)
+					i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
+					i(17706),	-- Plans: Edge of Winter (RECIPE!)
+					i(21213),	-- Preserved Holly
+					i(17709),	-- Recipe: Elixir of Frost Power (RECIPE!)
+					i(17720),	-- Schematic: Snowmaster 9000 (RECIPE!)
+				}),
 			},
 		}),
 		{	-- A Smokywood Pastures' Thank You!
@@ -1421,10 +1412,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		},
 		q(11528, {	-- A Winter Veil Gift (2007)
 			description = "Gift from 2007.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 34426 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = {
 				-- #if ANYCLASSIC
 				ADDED_2_3_0, REMOVED_3_0_2,
@@ -1435,20 +1423,21 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(34425, { timeline = { ADDED_2_3_0 } }) },	-- Clockwork Rocket Bot (PET!)
+			groups = {
+				i(34426, {	-- Winter Veil Gift
+					i(34425, { timeline = { ADDED_2_3_0 } }),	-- Clockwork Rocket Bot (PET!)
+				}),
+			},
 		}),
 		q(13203, {	-- A Winter Veil Gift (2008)
 			description = "Gift from 2008.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 43504 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_2_4_3, REMOVED_3_3_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(37710, {	-- Crashin' Thrashin' Racer Controller (TOY!)
+				i(43504, {	-- Winter Veil Gift
 					timeline = {
 						-- #if ANYCLASSIC
 						CREATED_2_4_3, ADDED_3_0_2,
@@ -1456,229 +1445,227 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 						ADDED_2_4_3,
 						-- #endif
 					},
+					groups = { i(37710) },	-- Crashin' Thrashin' Racer Controller (TOY!)
 				}),
 			},
 		}),
 		q(13966, {	-- A Winter Veil Gift (2009)
 			description = "Gift from 2009.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 46740 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_3_3_0, REMOVED_4_0_3_LAUNCH },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
-			groups = { i(46725, { timeline = { ADDED_3_3_0 } }) },	-- Red Rider Air Rifle
+			groups = {
+				i(46740, {	-- Winter Veil Gift
+					i(46725, { timeline = { ADDED_3_3_0 } }),	-- Red Rider Air Rifle
+				}),
+			},
 		}),
 		q(28878, {	-- A Winter Veil Gift (2010)
 			description = "Gift from 2010.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 67443 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_0_3_LAUNCH, REMOVED_4_2_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(46709, { timeline = { ADDED_4_0_3_LAUNCH } }) },	-- MiniZep Controller (TOY!)
+			groups = {
+				i(67443, {	-- Winter Veil Gift
+					i(46709, { timeline = { ADDED_4_0_3_LAUNCH } }),	-- MiniZep Controller (TOY!)
+				}),
+			},
 		}),
 		q(29385, {	-- A Winter Veil Gift (2011)
 			description = "Gift from 2011.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 70938 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_4_2_0, REMOVED_5_1_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(70923, { timeline = { ADDED_4_2_0 } }),	-- Gaudy Winter Veil Sweater
+				i(70938, {	-- Winter Veil Gift
+					i(70923, { timeline = { ADDED_4_2_0 } }),	-- Gaudy Winter Veil Sweater
+				}),
 				a(i(70928, { timeline = { REMOVED_4_2_0 } })),	-- Gift Receipt [A] (QS!)
 				h(i(70932, { timeline = { REMOVED_4_2_0 } })),	-- Gift Receipt [H] (QS!)
 			},
 		}),
 		q(32106, {	-- A Winter Veil Gift (2012)
 			description = "Gift from 2012.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 90892 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_1_0, REMOVED_5_4_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(90888, { timeline = { ADDED_5_1_0 } }),	-- Special Edition Foot Ball (TOY!)
-				i(90883, { timeline = { ADDED_5_1_0 } }),	-- The Pigskin (TOY!)
+				i(90892, {	-- Winter Veil Gift
+					i(90888, { timeline = { ADDED_5_1_0 } }),	-- Special Edition Foot Ball (TOY!)
+					i(90883, { timeline = { ADDED_5_1_0 } }),	-- The Pigskin (TOY!)
+				}),
 			},
 		}),
 		q(33252, {	-- A Winter Veil Gift (2013)
 			description = "Gift from 2013.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 104319 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_5_4_0, REMOVED_6_0_2 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(104318, { timeline = { ADDED_5_4_0 } }) },	-- Crashin' Thrashin' Flyer Controller (TOY!)
+			groups = {
+				i(104319, {	-- Winter Veil Gift
+					i(104318, { timeline = { ADDED_5_4_0 } }),	-- Crashin' Thrashin' Flyer Controller (TOY!)
+				}),
+			},
 		}),
 		q(36617, {	-- A Winter Veil Gift (2014)
 			description = "Gift from 2014.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 116761 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_6_0_2, REMOVED_6_2_2 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(116763, { timeline = { ADDED_6_0_2 } }) },	-- Crashin' Thrashin' Shredder Controller (TOY!)
+			groups = {
+				i(116761, {	-- Winter Veil Gift
+					i(116763, { timeline = { ADDED_6_0_2 } }),	-- Crashin' Thrashin' Shredder Controller (TOY!)
+				}),
+			},
 		}),
 		q(39659, {	-- A Winter Veil Gift (2015)
 			description = "Gift from 2015.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 128653 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_6_2_2, REMOVED_7_0_3 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(108632, { timeline = { ADDED_6_2_2 } }),	-- Crashin' Thrashin' Flamer Controller (TOY!)
+				i(128653, {	-- Winter Veil Gift
+					i(108632, { timeline = { ADDED_6_2_2 } }),	-- Crashin' Thrashin' Flamer Controller (TOY!)
+				}),
 			},
 		}),
 		q(43363, {	-- A Winter Veil Gift (2016)
 			description = "Gift from 2016.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 139341 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_7_0_3, REMOVED_7_3_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(128636, { timeline = { ADDED_7_0_3 } }),	-- Endothermic Blaster (TOY!)
+				i(139341, {	-- Winter Veil Gift
+					i(128636, { timeline = { ADDED_7_0_3 } }),	-- Endothermic Blaster (TOY!)
+				}),
 			},
 		}),
 		q(47751, {	-- A Winter Veil Gift (2017)
 			description = "Gift from 2017. You will receive only one factions Toy Weapon Set. In order to obtain the opposite factions, you will need to have a character on that side open this gift.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 151350 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_7_3_0, REMOVED_8_0_1_LAUNCH },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				a(i(151349, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [A] (TOY!)
-				h(i(151348, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [H] (TOY!)
+				i(151350, {	-- Winter Veil Gift
+					a(i(151349, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [A] (TOY!)
+					h(i(151348, { timeline = { ADDED_7_3_0 } })),	-- Toy Weapon Set [H] (TOY!)
+				}),
 			},
 		}),
 		q(52965, {	-- A Winter Veil Gift (2018)
 			description = "Gift from 2018. You will receive only one factions Toy Armor Set  In order to obtain the opposite factions, you will need to have a character on that side open this gift.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 162644 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_8_0_1, REMOVED_8_2_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				a(i(162643, { timeline = { ADDED_8_0_1 } })),	-- Toy Armor Set [A] (TOY!)
-				h(i(162642, { timeline = { ADDED_8_0_1 } })),	-- Toy Armor Set [H] (TOY!)
+				i(162644, {	-- Winter Veil Gift
+					a(i(162643, { timeline = { ADDED_8_0_1 } })),	-- Toy Armor Set [A] (TOY!)
+					h(i(162642, { timeline = { ADDED_8_0_1 } })),	-- Toy Armor Set [H] (TOY!)
+				}),
 			},
 		}),
 		q(57642, {	-- A Winter Veil Gift (2019)
 			description = "Gift from 2019.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 172224 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_8_2_5, REMOVED_9_0_1 },	-- Should have been removed earlier?
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				a(i(172223, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Battleship (TOY!)
-				h(i(172222, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Juggernaught (TOY!)
+				i(172224, {	-- Winter Veil Gift
+					a(i(172223, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Battleship (TOY!)
+					h(i(172222, { timeline = { ADDED_8_2_5 } })),	-- Crashin' Thrashin' Juggernaught (TOY!)
+				}),
 			},
 		}),
 		q(60239, {	-- A Winter Veil Gift (2020)
 			description = "Gift from 2020.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 178528 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_9_0_1, REMOVED_9_0_2 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(178533) },	-- Jingles (PET!)
+			groups = {
+				i(178528, {	-- Winter Veil Gift
+					i(178533),	-- Jingles (PET!)
+				}),
+			},
 		}),
 		q(64639, {	-- A Winter Veil Gift (2021)
 			description = "Gift from 2021.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 187561 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_9_1_5, REMOVED_9_1_5 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(187560) },	-- Rockin' Rollin' Racer Pack (CI!)
+			groups = {
+				i(187561, {	-- Winter Veil Gift
+					i(187560),	-- Rockin' Rollin' Racer Pack (CI!)
+				}),
+			},
 		}),
 		q(66507, {	-- A Winter Veil Gift (2022)
 			description = "Gift from 2022.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 192094 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_10_0_2_LAUNCH, REMOVED_10_0_2_LAUNCH },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(191937) },	-- Falling Star Catcher (TOY!)
+			groups = {
+				i(192094, {	-- Winter Veil Gift
+					i(191937),	-- Falling Star Catcher (TOY!)
+				}),
+			},
 		}),
 		q(78131, {	-- A Winter Veil Gift (2023)
 			description = "Gift from 2023.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 209871 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_10_2_0, REMOVED_10_2_0 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(208825) },	-- Junior Timekeeper's Racing Belt (TOY!)
+			groups = {
+				i(209871, {	-- Winter Veil Gift
+					i(208825),	-- Junior Timekeeper's Racing Belt (TOY!)
+				}),
+			},
 		}),
 		q(80685, {	-- A Winter Veil Gift (2024)
 			description = "Gift from 2024.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 218311 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			timeline = { ADDED_11_0_7, REMOVED_11_0_7 },
 			maps = { IRONFORGE, ORGRIMMAR },
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(218310),	-- Box of Puntables (TOY!)
-				i(232653),	-- Portentous Present (PET!)
+				i(218311, {	-- Winter Veil Gift
+					i(218310),	-- Box of Puntables (TOY!)
+					i(232653),	-- Portentous Present (PET!)
+				}),
 			},
 		}),
 		q(91042, {	-- A Winter Veil Gift (2025)
 			description = "Gift from 2025.",
-			providers = {
-				{ "o", 187236 },	-- Winter Veil Gift
-				{ "i", 244908 },	-- Winter Veil Gift
-			},
+			provider = { "o", 187236 },	-- Winter Veil Gift
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
 				{ 49.8, 77.9, ORGRIMMAR },
@@ -1687,8 +1674,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 10,
 			_drop = { "g" },
 			groups = {
-				i(243304),	-- Jubilant Snowman Costume (TOY!)
-				i(245544),	-- Tiny Snow Buddy (PET!)
+				i(244908, {	-- Winter Veil Gift
+					i(243304),	-- Jubilant Snowman Costume (TOY!)
+					i(245544),	-- Tiny Snow Buddy (PET!)
+				}),
 			},
 		}),
 		--[[q(91042, {	-- A Winter Veil Gift (2026)
