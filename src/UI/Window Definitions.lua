@@ -1257,6 +1257,15 @@ local function HandleLeftClickDefault(self, reference, window)
 	end
 end
 
+-- Whether auctions of this item can have a longer name than the item itself, like "of the Eagle".
+-- Only weapons and armor of Uncommon quality or better get those random suffixes. Without a known quality, assume it can.
+local function CanHaveNameSuffix(item)
+	local classID = select(6, app.WOWAPI.GetItemInfoInstant(item.itemID));
+	if classID ~= 2 and classID ~= 4 then return classID == nil; end
+	local quality = select(3, app.WOWAPI.GetItemInfo(item.itemID)) or item.q;
+	return not quality or quality > 1;
+end
+
 local function HandleLeftClickShift(self, reference, window)
 	-- If we're at the Auction House
 	local isTSMOpen = TSM_API and TSM_API.IsUIVisible("AUCTION");
@@ -1292,19 +1301,24 @@ local function HandleLeftClickShift(self, reference, window)
 				app:ShowPopupDialogWithMultiLineEditBox(search, nil, rawget(L, "TSM_IMPORT_POPUP") or "Copy this to your TSM Import Group Popup");
 				return true;
 			elseif Auctionator and Auctionator.API and (AuctionatorShoppingFrame and (AuctionatorShoppingFrame:IsVisible() or count > 1)) then
-				-- Auctionator needs unique Item Names. Nothing else.
-				local uniqueNames = {}
+				-- Auctionator needs unique Item Names, and whether only that exact name should be found.
+				-- (a name shared with an item which can have a suffix is searched the loose way)
+				local exactByName = {}
 				for i=1,#missingItems do
-					local name = missingItems[i].name;
-					if name then uniqueNames[name] = 1; end
+					local item = missingItems[i];
+					local name = item.name;
+					if name then
+						exactByName[name] = exactByName[name] ~= false and not CanHaveNameSuffix(item);
+					end
 				end
 
-				-- Build the array of names.
+				-- Build the array of names. Older versions of Auctionator can't mix exact and loose searches.
+				local MultiSearchAdvanced = Auctionator.API.v1.MultiSearchAdvanced;
 				local arr = {};
-				for key,value in pairs(uniqueNames) do
-					arr[#arr + 1] = key
+				for name,isExact in pairs(exactByName) do
+					arr[#arr + 1] = MultiSearchAdvanced and { searchString = name, isExact = isExact } or name;
 				end
-				Auctionator.API.v1.MultiSearch(L.TITLE, arr);
+				(MultiSearchAdvanced or Auctionator.API.v1.MultiSearch)(L.TITLE, arr);
 				return;
 			elseif TSMAPI and TSMAPI.Auction then
 				-- This was the old, better, TSM API that made sense.
