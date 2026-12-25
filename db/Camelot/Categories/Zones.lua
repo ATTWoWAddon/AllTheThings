@@ -168,6 +168,11 @@ mnt(1294897,{awp=16001,b=1,itemID=274706,lvl=40}),
 mnt(23221,{itemID=18766,lvl=60}),
 mnt(23219,{itemID=18767,lvl=60}),
 mnt(23338,{itemID=18902,lvl=60})}})),
+n(4217,{coords=14570352000800,r=2,sourceQuest=3785,g={
+i(11020,{b=1,spellID=13399,g={
+i(11024,{b=1,cost={{"i",11022,1},{"i",11018,2},{"i",11020,1}},g={
+i(11040)}})}}),
+i(11022)}}),
 n(4177,{coords=14570556007500,r=2,sym={{"select","symselector",32,33,34,37,44,38,40,41},{"pop"},{"select","itemID",2451,2448,17189,17190}}}),
 n(4171,{coords=14570616006380,r=2,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
 n(4241,{coords=14570700004440,r=2,sym={{"select","itemID",2946,3111,2947,3131}}}),
@@ -643,6 +648,11 @@ qo(1,{cost={{"i",11018,20}}})}}),
 q(264,{coords=14560281902531,lvl=12,maps={1421},qg=5543,qi=6145,r=1})}),
 h(-58,{
 n(8359,{coords=14560456005580,r=1,sym={{"select","symselector",26,31},{"pop"}}}),
+n(9087,{coords=14560708003380,r=1,sourceQuest=3786,g={
+i(11020,{b=1,spellID=13399,g={
+i(11024,{b=1,cost={{"i",11022,1},{"i",11018,2},{"i",11020,1}},g={
+i(11040)}})}}),
+i(11022)}}),
 n(3019,{coords=14560538005720,r=1,sym={{"select","itemID",926,2025,2523,2029,2522,927,2530,2531,853,12249,1196,37}}}),
 n(8360,{coords=14560452005660,r=1,sym={{"select","symselector",34,40},{"pop"},{"select","itemID",17187,2445,17188,1202}}}),
 n(3020,{coords=14560582005200,r=1,sym={{"select","itemID",925,1197,2030,2028,928,852,924,854,2026}}}),
@@ -3328,6 +3338,11 @@ n(7852,{coords=14440306004260,r=2,g={
 r(9202,{b=1,isLimited=1,itemID=7451,learnedAt=165,requireSkill=165,skillID=2945}),
 r(19061,{isLimited=1,itemID=15734,learnedAt=245,requireSkill=10658,skillID=2945}),
 r(10509,{b=1,isLimited=1,itemID=8385,learnedAt=180,requireSkill=165,skillID=2945})}}),
+n(7879,{coords=14440324004380,r=2,sourceQuest=3791,g={
+i(11020,{b=1,spellID=13399,g={
+i(11024,{b=1,cost={{"i",11022,1},{"i",11018,2},{"i",11020,1}},g={
+i(11040)}})}}),
+i(11022)}}),
 n(1695,{coords=14440894004580,r=2,sym={{"select","symselector",25,26},{"pop"}}}),
 n(8145,{coords=14440746004280,r=1,g={
 r(18247,{itemID=13949,learnedAt=275,requireSkill=185,skillID=2939}),
