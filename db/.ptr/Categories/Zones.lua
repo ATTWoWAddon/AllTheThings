@@ -140443,6 +140443,7 @@ q(93965,{coords=23930418007640,lvl=80,qg=257039,sourceQuest=94012,g={
 toy(263871,{b=1})}}),
 q(93687,{coords=23930402006480,lvl=90,qg=243229,rwp=120100,u=2}),
 q(96614,{awp=120100,coords=23930402006480,qg=243229,rwp=120200,u=2}),
+q(99495,{awp=120200,coords=23930402006480,qg=243229,rwp=130000}),
 q(94430,{coords=23930486006200,lvl=90,qg=239676,rwp=120100,u=2}),
 q(94417,{coords=23930486006200,lvl=90,qg=239676,rwp=120100,sourceQuest=94430,u=2}),
 q(94432,{coords=23930486006200,lvl=90,qg=239676,rwp=120100,sourceQuest=94417,u=2}),
@@ -145313,6 +145314,11 @@ i(271424,{coords={25120612001400,25120636001320,25120654000560,25120672000500},c
 i(282183,{f=55})})}}),
 m(2587,{awp=120200,icon=8452459,lore="An expansive zone hidden eons ago by the Titans, where Azeroth’s champions and their new allies, the Thraegar, an ancient race of crystalline, dwarflike creatures, make a stand against the Devouring Host.",lvl=90,g={
 h(-12,{
+ach(64758,{
+de(36099,{itemID=293595,spellID=1335816}),
+crit(120318,{achID=64758,id=1,questID=95796}),
+crit(120319,{achID=64758,id=2,questID=95620}),
+crit(120320,{achID=64758,id=3,questID=95797})}),
 ach(64484,{
 crit(119583,{achID=64484,id=2,questID=99393}),
 crit(119652,{achID=64484,id=9,questID=100043}),
@@ -145355,7 +145361,6 @@ sp(1331393),
 crit(113515,{achID=62515,id=9,questID=96490}),
 crit(113596,{achID=62515,id=8,questID=95532}),
 crit(113597,{achID=62515,id=3,questID=95610}),
-crit(113663,{achID=62515,id=1,questID=95840}),
 crit(113664,{achID=62515,id=4,questID=95704}),
 crit(114202,{achID=62515,id=2,questID=92950}),
 crit(114204,{achID=62515,id=6,questID=96221}),
@@ -145460,7 +145465,15 @@ hqt(98820,{coords=25870526007420,description="Dialogue becomes available after a
 ah(62515,{type="a",g={
 ah(62515.01,{type="crit",g={
 q(100407,{coords=25870231003750,description="Quest is pushed once you step into the liquid Azerite in given area",isBreadcrumb=1,nextQuests={95837},sourceQuest=98130}),
-q(95837,{coords=25870516008080,qg=262859,qi=271104,sourceQuests={98130,100407}})}}),
+q(95837,{coords=25870516008080,qg=262859,qi=271104,sourceQuests={98130,100407}}),
+q(95838,{coords=25870516008080,qg=262859,sourceQuest=95837}),
+q(95839,{coords=25870516008080,qg=262859,sourceQuest=95838,g={
+o(652149,{coords=25870516008040,g={
+i(274283)}})}}),
+q(95840,{coords=25870516008080,qg=262859,sourceQuest=95839,g={
+i(288255,{f=52}),
+i(288257,{f=51}),
+crit(113663,{achID=62515,id=1})}})}}),
 ah(62515.05,{type="crit",g={
 q(96234,{coords=25870841001850,qg=264116,sourceQuest=98130}),
 q(96235,{coords=25870866001370,qg=264085,qi=273306,sourceQuest=96234}),
@@ -145711,6 +145724,7 @@ i(289315,{cost={{"c",3258,150}},f=200,minReputation={2810,5},spellID=1328010}),
 i(289305,{cost={{"c",3266,150}},f=200,minReputation={2810,5},spellID=1328002}),
 i(289307,{cost={{"c",3263,150}},f=200,minReputation={2810,5},spellID=1328005}),
 i(289301,{cost={{"c",3257,150}},f=200,minReputation={2810,5},spellID=1328000}),
+i(289317,{cost={{"c",3316,500}},f=200,minReputation={2810,5},spellID=1328012}),
 i(289299,{cost={{"c",3256,150}},f=200,minReputation={2810,5},spellID=1327999}),
 i(288947,{cost={{"c",3256,150}},f=200,minReputation={2810,5},spellID=1327205}),
 i(288944,{cost={{"c",3261,150}},f=200,minReputation={2810,5},spellID=1327204}),
@@ -145899,6 +145913,7 @@ o(653593,{description="Spawns randomly throughout the zone."})}),
 h(-58,{
 n(279927,{coords=25870521008320,sourceQuest=95777,g={
 de(34766,{cost={{"c",3316,150}},itemID=291354,spellID=1332200}),
+de(36099,{cost={{"c",3316,150}},itemID=293595,spellID=1335816}),
 de(15771,{cost={{"c",3316,150}},itemID=264511,spellID=1272090})}})})}}),
 m(2405,{awp=120001,icon=5927657,lore="It is a world shaped by the Void where predation reigns supreme, and serves as Xal'atath's launching point for her attack on the Sunwell.",maps={2444,2526,2527},lvl=88,g={
 h(-12,{

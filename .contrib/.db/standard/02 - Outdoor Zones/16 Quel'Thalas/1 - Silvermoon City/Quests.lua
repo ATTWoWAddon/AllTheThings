@@ -56,6 +56,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 			coord = { 40.2, 64.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 		}),
+		q(99495, {	-- Set for Victory
+			qg = 243229,	-- Eldara Dawnrunner
+			timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+			coord = { 40.2, 64.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+		}),
 		-- Crests, Season 1
 		q(94430, {	-- Adventuring Gear
 			qg = 239676,	-- Vaskarn

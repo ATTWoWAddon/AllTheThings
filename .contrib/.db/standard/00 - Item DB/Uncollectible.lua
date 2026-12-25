@@ -2962,6 +2962,7 @@ i(284578);	-- Untainted Wicker
 ------------------
 i(287079);	-- Ashes of a Dead World
 i(289566);	-- Azerite-Hardened Chitin
+i(289570);	-- Crushed Earthen Keepsake
 i(289571);	-- Dust of Memory
 i(289577);	-- Fading Elemental Nucleus
 i(289564);	-- Flickering Ethereal Essence

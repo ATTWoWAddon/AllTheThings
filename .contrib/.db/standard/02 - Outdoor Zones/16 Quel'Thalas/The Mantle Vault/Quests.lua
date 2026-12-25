@@ -157,13 +157,38 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 					isBreadcrumb = true,
 				}),
 				q(95837, {	-- Pure Abundance
-					qg = 262859,	-- Daonan Hael
 					sourceQuests = {
 						98130,	-- Blood from the Soul
 						100407,	-- Lifeblood
 					},
+					qg = 262859,	-- Daonan Hael
 					coord = { 51.6, 80.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 					qi = 271104,	-- Pure Azerite Chunk (QI!)
+				}),
+				q(95838, {	-- Violently Volatile
+					sourceQuest = 95837,	-- Pure Abundance
+					qg = 262859,	-- Daonan Hael
+					coord = { 51.6, 80.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				}),
+				q(95839, {	-- A Raging Heart
+					sourceQuest = 95838,	-- Violently Volatile
+					qg = 262859,	-- Daonan Hael
+					coord = { 51.6, 80.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = {
+						o(652149, {	-- Chisel
+							coord = { 51.6, 80.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+							groups = { i(274283) },	-- Chisel (QI!)
+						}),
+					},
+				}),
+				q(95840, {	-- Controlled Volatility
+					sourceQuest = 95839,	-- A Raging Heart
+					qg = 262859,	-- Daonan Hael
+					coord = { 51.6, 80.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					groups = {
+						i(288255),	-- Hael's Azerite Loop
+						i(288257),	-- Hael's Finest Necklace
+					},
 				}),
 			}),
 			--header(HEADERS.AchCriteria, 62515.02, { }),	-- A Brother from Another Mother
