@@ -4626,7 +4626,6 @@ i(286152),	-- Plated Armorfish
 i(286153),	-- Recipe: Plated Armorfish
 i(286205),	-- Half-Eaten Fish
 i(286209),	-- Shiny Junk
-i(286210),	-- A Winter Veil Gift
 i(286214),	-- Duskweed Petal
 i(286215),	-- Vial of Animal Blood
 i(286263),	-- Muradin Bronzebeard's Silver Coin
