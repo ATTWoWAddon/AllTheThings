@@ -70,7 +70,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 	n(QUESTS, {
 		q(8744, {	-- A Carefully Wrapped Present
 			provider = { "o", 180743 },	-- Carefully Wrapped Present
-			qi = 21191,	-- Carefully Wrapped Present (PQI!)
 			coords = {
 				{ 33.5, 66.5, IRONFORGE },
 				{ 52.2, 68.9, ORGRIMMAR },
@@ -79,12 +78,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 			_drop = { "g" },
 			groups = {
-				i(21254),	-- Winter Veil Cookie
+				i(21191, {	-- Carefully Wrapped Present
+					i(21254),	-- Winter Veil Cookie
+				}),
 			},
 		}),
 		q(8803, {	-- A Festive Gift
 			provider = { "o", 180793 },	-- Festive Gift
-			qi = 21363,	-- Festive Gift (PQI!)
 			coords = {
 				{ 33.6, 66.1, IRONFORGE },
 				{ 52.4, 68.9, ORGRIMMAR },
@@ -93,11 +93,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			isYearly = true,
 			lvl = 10,
 			_drop = { "g" },
-			groups = { i(21328) },	-- Wand of Holiday Cheer
+			groups = {
+				i(21363, {	-- Festive Gift
+					i(21328),	-- Wand of Holiday Cheer
+				}),
+			},
 		}),
 		q(8768, {	-- A Gaily Wrapped Present
 			provider = { "o", 180747 },	-- Gaily Wrapped Present
-			qi = 21310,	-- Gaily Wrapped Present (PQI!)
 			coords = {
 				{ 33.6, 66.3, IRONFORGE },
 				{ 52.0, 69.7, ORGRIMMAR },
@@ -107,16 +110,17 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 20,
 			_drop = { "g" },
 			groups = {
-				i(21301, { timeline = { ADDED_1_8_4 } }),	-- Father Winter's Helper (PET!)
-				i(21308, { timeline = { ADDED_1_8_4 } }),	-- Winter Reindeer (PET!)
-				i(21305, { timeline = { ADDED_1_8_4 } }),	-- Winter's Little Helper (PET!)
-				i(21309, { timeline = { ADDED_1_8_4 } }),	-- Tiny Snowman (PET!)
+				i(21310, {	-- Gaily Wrapped Present
+					i(21301, { timeline = { ADDED_1_8_4 } }),	-- Father Winter's Helper (PET!)
+					i(21308, { timeline = { ADDED_1_8_4 } }),	-- Winter Reindeer (PET!)
+					i(21305, { timeline = { ADDED_1_8_4 } }),	-- Winter's Little Helper (PET!)
+					i(21309, { timeline = { ADDED_1_8_4 } }),	-- Tiny Snowman (PET!)
+				}),
 			},
 		}),
 		q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
 			description = "Given prior to 2015 exclusively to non-spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
-			qi = 21270,	-- Gently Shaken Gift (PQI!)
 			timeline = { ADDED_1_8_4 },
 			coords = {
 				{ 33.5, 65.9, IRONFORGE },
@@ -125,12 +129,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
 			isYearly = true,
 			_drop = { "g" },
-			groups = { i(21235) },	-- Winter Veil Roast
+			groups = {
+				i(21270, {	-- Gently Shaken Gift
+					i(21235),	-- Winter Veil Roast
+				}),
+			},
 		}),
 		q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
 			description = "Given prior to 2015 exclusively to spell casters.",
 			provider = { "o", 180746 },	-- Gently Shaken Gift
-			qi = 21271,	-- Gently Shaken Gift (PQI!)
 			timeline = { ADDED_1_8_4 },
 			coords = {
 				{ 33.5, 65.9, IRONFORGE },
@@ -139,11 +146,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
 			isYearly = true,
 			_drop = { "g" },
-			groups = { i(21241) },	-- Winter Veil Eggnog
+			groups = {
+				i(21271, {	-- Gently Shaken Gift
+					i(21241),	-- Winter Veil Eggnog
+				}),
+			},
 		}),
 		q(8769, {	-- A Ticking Present
 			provider = { "o", 180748 },	-- Ticking Present
-			qi = 21327,	-- Ticking Present (PQI!)
 			coords = {
 				{ 33.6, 66.5, IRONFORGE },
 				{ 52.0, 69.5, ORGRIMMAR },
@@ -153,14 +163,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			lvl = 40,
 			_drop = { "g" },
 			groups = {
-				i(17725),	-- Formula: Enchant Weapon - Winter's Might (RECIPE!)
-				i(17722),	-- Pattern: Gloves of the Greatfather (RECIPE!)
-				i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
-				i(17706),	-- Plans: Edge of Winter (RECIPE!)
-				i(17709),	-- Recipe: Elixir of Frost Power (RECIPE!)
-				i(17720),	-- Schematic: Snowmaster 9000 (RECIPE!)
-				i(21325),	-- Mechanical Greench
-				i(21213),	-- Preserved Holly
+				i(21327, {	-- Ticking Present
+					i(17725),	-- Formula: Enchant Weapon - Winter's Might (RECIPE!)
+					i(17722),	-- Pattern: Gloves of the Greatfather (RECIPE!)
+					i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
+					i(17706),	-- Plans: Edge of Winter (RECIPE!)
+					i(17709),	-- Recipe: Elixir of Frost Power (RECIPE!)
+					i(17720),	-- Schematic: Snowmaster 9000 (RECIPE!)
+					i(21325),	-- Mechanical Greench
+					i(21213),	-- Preserved Holly
+				}),
 			},
 		}),
 		{	-- A Smokywood Pastures' Thank You!
