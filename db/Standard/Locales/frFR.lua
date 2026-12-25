@@ -1873,6 +1873,7 @@ localize(ObjectNames, {
 	[4406] = "Œufs d'araignées Tissebois",
 	[4608] = "Pousse de sylvain",
 	[5620] = "Pierres de puissance imparfaites",
+	[5621] = "Pierres de puissance imparfaites",
 	[6751] = "Plante aux fruits étranges",
 	[6752] = "Plantes aux feuilles étranges",
 	[6906] = "Nid de raptor rouge",

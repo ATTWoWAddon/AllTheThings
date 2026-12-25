@@ -1281,7 +1281,7 @@ qo(3,{cost={{"i",2310,5}},requireSkill=165}),
 r(8322,{itemID=6710,requireSkill=165,skillID=2532})}}),
 q(3781,{coords=890348000880,qg=3516,qi=11103,r=2,rwp=40003,sourceQuest=3764,u=2,g={
 i(11022,{u=2})}}),
-q(3785,{coords=890352000800,qg=4217,r=2,rwp=40003,sourceQuest=3781,u=2,g={
+q(3785,{coords=890352000800,qg=4217,qi=11020,r=2,rwp=40003,sourceQuest=3781,u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
 i(11887,{b=1,u=2})}}),
 q(3803,{coords=890352000800,qg=4217,r=2,repeatable=1,rwp=40003,sourceQuest=3785,u=2,g={
@@ -5096,7 +5096,7 @@ qo(2,{providers={{"i",2320}},requireSkill=165}),
 r(5244,{description="This recipe is not soulbound and can be mailed to both Alliance and Horde alts.",itemID=5083,requireSkill=165,skillID=2532})}}),
 q(1130,{coords=100448005900,isBreadcrumb=1,nextQuests={1131},qg=3387,r=1,rwp=40003,u=2}),
 q(3782,{coords=880784002840,qg=5769,qi=11103,r=1,rwp=40003,sourceQuest=3761,u=2}),
-q(3786,{coords=880708003380,qg=9087,r=1,rwp=40003,sourceQuest=3782,u=2,g={
+q(3786,{coords=880708003380,qg=9087,qi=11020,r=1,rwp=40003,sourceQuest=3782,u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
 i(11887,{b=1,u=2})}}),
 q(3804,{coords=880708003380,qg=9087,r=1,repeatable=1,rwp=40003,sourceQuest=3786,u=2,g={
@@ -8971,7 +8971,7 @@ s(80586,139292,{b=1,f=21,r=1})}}),
 q(25232,{awp=40003,coords=10522004310,qg=3142,r=1,g={
 qo(1,{crs={3195,3196,3199},providers={{"i",52564}}})}}),
 q(924,{coords=100624002000,qg=3521,r=1,rwp=40100,sourceQuest=809,u=2,g={
-q(926,{coords=100624002000,providers={{"o",5620}},r=1,repeatable=1,rwp=40003,sourceQuest=924,u=2,g={
+q(926,{coords=100624002000,providers={{"o",5620},{"o",5621}},r=1,repeatable=1,rwp=40003,sourceQuest=924,u=2,g={
 qo(1,{coords=100470001900,providers={{"i",4986},{"o",3525}},questID=924,u=2})}}),
 s(2098,5420,{b=1,f=4,loc=42,u=2})}}),
 q(25196,{awp=40003,coords=10522004300,qg=3142,r=1,sourceQuest=25232}),
@@ -10777,7 +10777,7 @@ q(2942,{coords=690389001320,providers={{"o",144063}},qis={9306,9307},r=2,rwp=400
 qo(1,{providers={{"i",9307}},u=2}),
 s(3380,9654,{b=1,f=27,u=2}),
 i(9655,{b=1,f=52,u=2})}}),
-q(3791,{coords=690324004380,qg=7879,r=2,rwp=40003,sourceQuests={3787,3788},u=2,g={
+q(3791,{coords=690324004380,qg=7879,qi=11020,r=2,rwp=40003,sourceQuests={3787,3788},u=2,g={
 qo(1,{cost={{"i",11040,10}},u=2}),
 s(4300,11888,{b=1,f=4,loc=44,u=2}),
 s(4301,11889,{b=1,f=7,loc=41,u=2})}}),
@@ -25729,7 +25729,7 @@ n(2481,{coords=470180005440,rwp=40003,u=2,g={
 r(3449,{itemID=6068,requireSkill=171,skillID=2485,u=2})}}),
 n(2668,{coords=470758004540,r=2,g={
 r(3869,{isLimited=1,itemID=14627,requireSkill=197,skillID=2540})}}),
-n(225,{coords=470736004980,r=2,sym={{"select","itemID",929,2025,2029,922,927,2024,925,2030,2028,2209,928,923,924,2208,2026,2027}},g={
+n(225,{coords=470736004980,r=2,sym={{"select","itemID",926,2025,2029,922,927,2024,925,2030,2028,2209,928,923,924,2208,2026,2027}},g={
 s(4371,12247,{f=20,isLimited=1,lvl=12}),
 s(4373,12249,{f=22,isLimited=1,lvl=12})}}),
 n(3134,{coords=470818001980,g={
