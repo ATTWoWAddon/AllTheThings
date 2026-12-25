@@ -12514,6 +12514,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete the following group activities in Suramar.","Looking for Group: Suramar","Bronze Cache",42551,-1,-1,0,15604,0,0,134144,185,1409002,0,211814,0,0,0,0
 "Complete the Highmountain storylines listed below with a Timerunner.","Campaign: Highmountain","Reward: Perfected Epoch Memento",42552,-1,-1,0,15604,0,0,134144,127,1409000,0,212889,0,0,0,0
 "Defeat the following enemies in The Nighthold on Raid Finder difficulty.","Raid Finder: The Nighthold","Lesser Bronze Cache",42553,-1,-1,0,15604,0,0,134144,100,1413853,0,211906,0,0,0,0
+,"The Oracle (Normal The Worldcore)",,64506,3051,-1,0,15542,0,0,1,136,136243,0,237388,0,0,0,0
 "Defeat the following enemies in Antorus the Burning Throne on Raid Finder difficulty.","Raid Finder: Antorus the Burning Throne","Lesser Bronze Cache",42554,-1,-1,0,15604,0,0,134144,175,1711341,0,215539,0,0,0,0
 "Complete 100 world quests across the Broken Isles with a Timerunner.","Broken Isles World Quests IV","+1 Infinite Knowledge",42555,-1,-1,42570,15604,0,0,134144,205,4622478,0,215389,0,0,0,0
 "Defeat the following enemies in Trial of Valor on Raid Finder difficulty.","Raid Finder: Trial of Valor","Lesser Bronze Cache",42558,-1,-1,0,15604,0,0,134144,76,1530373,0,211894,0,0,0,0
@@ -13321,6 +13322,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Complete each story variant of Sunkiller Sanctum.","Sunkiller Sanctum Stories",,61732,-1,-1,0,15571,0,5,131072,33,7137506,0,220596,0,0,0,0
 "Complete each story variant of Shadowguard Point.","Shadowguard Point Stories",,61733,-1,-1,0,15571,0,5,131072,34,6999168,0,220592,0,0,0,0
 "Reach level 90 and complete the Midnight main story campaign on your Warband.","Midnight Delves: Endgame","Unlock: Tier 4 delves in Midnight",61734,-1,-1,61836,15571,0,10,131072,6,6025441,0,220604,0,0,0,0
+,"The Oracle (Heroic The Worldcore)",,64507,3051,-1,0,15542,0,0,1,137,136243,0,237390,0,0,0,0
 "Complete the optional Harandar storylines listed below.","Sojourner of Harandar",,61739,-1,-1,0,15547,0,10,131072,20,7505704,0,220633,0,0,0,0
 "Complete the Midnight delve achievements listed below.","Delve Loremaster: Midnight",,61741,-1,-1,0,15571,0,25,131072,38,645218,0,220622,0,0,0,0
 ,"Parhelion Plaza clears",,61767,-1,-1,0,15572,0,0,1,1,136243,0,220658,0,0,0,0
@@ -13480,6 +13482,7 @@ Description_lang,Title_lang,Reward_lang,ID,Instance_ID,Faction,Supercedes,Catego
 "Defeat The Talon of Jan'alai or The Wing of Akil'zon on Hard mode.","Prey: Sadistic Shamans (Hard)","Decor Reward: Preyseeker's Amani Bust",62157,-1,-1,0,15605,0,5,132096,28,3565724,0,222190,0,0,0,0
 "Defeat Ranger Swiftglade or Lieutenant Blazewing on Hard mode.","Prey: The Fallen Farstriders (Hard)","Decor Reward: Preyseeker's Farstrider Bust",62158,-1,-1,0,15605,0,5,132096,29,3565724,0,222193,0,0,0,0
 "Defeat Petyoll the Razorleaf or Lamyne of the Undercroft on Hard mode.","Prey: Bloody Green Thumbs (Hard)","Decor Reward: Preyseeker's Rutaani Bust",62159,-1,-1,0,15605,0,5,132096,30,3565724,0,222196,0,0,0,0
+,"The Oracle (Mythic The Worldcore)",,64508,3051,-1,0,15542,0,0,1,138,136243,0,237392,0,0,0,0
 "Defeat High Vindicator Vureem or Crusader Luxia Maxwell on Hard mode.","Prey: Blinded By The Light (Hard)","Decor Reward: Preyseeker's Vindicator Bust",62160,-1,-1,0,15605,0,5,132096,31,3565724,0,222199,0,0,0,0
 "Defeat Praetor Singularis or Consul Nebulor on Hard mode.","Prey: Outsmarting the Schemers (Hard)","Decor Reward: Preyseeker's Consul Bust",62161,-1,-1,0,15605,0,5,132096,32,3565724,0,222202,0,0,0,0
 "Defeat Executor Kaenius or Imperator Enigmalia on Hard mode.","Prey: Dominating the Void (Hard)","Decor Reward: Preyseeker's Executor Bust",62162,-1,-1,0,15605,0,5,132096,33,3565724,0,222205,0,0,0,0
@@ -13933,9 +13936,9 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Defeat the Entombed Sentinels after each Sentinel uses Vitriolic Stasis to restore more than half its total health in The Venomous Abyss on Normal difficulty or higher.","Is Venom Stasis A Joke To You?",,63250,3004,-1,0,15566,0,10,0,54,6866618,0,229086,0,0,0,0
 "Donate to Bar Tab Barrels at taverns and inns in Midnight zones.","A Round on the House in Midnight",,63253,-1,-1,0,162,0,10,131072,14,132622,0,229102,0,0,0,0
 "Complete the raid achievements listed below.","Glory of the Venomous Raider","Mount: Crimson Venomfang",63254,-1,-1,0,168,0,25,143360,69,8039569,275652,229101,0,0,0,0
-"Defeat [PH] Boss 3 in Thraegar's Stand.","Thraegar's Stand",,63255,3062,-1,0,15541,0,10,0,40,8500165,0,229120,0,0,0,0
-"Defeat [PH] Boss 3 in Thraegar's Stand on Heroic difficulty or higher.","Heroic: Thraegar's Stand",,63256,3062,-1,63255,15541,0,10,0,42,8500165,0,229122,0,0,0,0
-"Defeat [PH] Boss 3 in Thraegar's Stand on Mythic or Mythic Keystone difficulty.","Mythic: Thraegar's Stand",,63257,3062,-1,63256,15541,0,10,0,43,8500165,0,229124,0,0,0,0
+"Defeat Stenvarg in Thraegar's Stand.","Thraegar's Stand",,63255,3062,-1,0,15541,0,10,0,40,8500165,0,229120,0,0,0,0
+"Defeat Stenvarg in Thraegar's Stand on Heroic difficulty or higher.","Heroic: Thraegar's Stand",,63256,3062,-1,63255,15541,0,10,0,42,8500165,0,229122,0,0,0,0
+"Defeat Stenvarg in Thraegar's Stand on Mythic or Mythic Keystone difficulty.","Mythic: Thraegar's Stand",,63257,3062,-1,63256,15541,0,10,0,43,8500165,0,229124,0,0,0,0
 ,"Stenvarg Kills (Normal Thraegar's Stand)",,63258,3062,-1,0,15542,0,0,1,28,8500165,0,229127,0,0,0,0
 ,"Stenvarg Kills (Mythic Thraegar's Stand)",,63259,3062,-1,0,15542,0,0,1,30,8500165,0,229131,0,0,0,0
 ,"Stenvarg Kills (Heroic Thraegar's Stand)",,63260,3062,-1,0,15542,0,0,1,29,8500165,0,229129,0,0,0,0
@@ -14190,9 +14193,9 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Complete the tale of Darkhaven on Heroic difficulty.","Heroic: The Tale of Darkhaven","Large Pile of Bound Silver",63788,-1,-1,63787,15628,0,0,131072,11,3551339,0,233303,0,0,0,0
 "Complete the Court of Night on any difficulty.","The Tale of the Court of Night","Small Pile of Bound Silver",63790,-1,-1,0,15628,0,0,131072,4,3551336,0,233311,0,0,0,0
 "Complete the tale of the Court of Night on Veteran difficulty.","Veteran: The Tale of the Court of Night","Medium Pile of Bound Silver",63791,-1,-1,63790,15628,0,0,131072,9,3551336,0,233314,0,0,0,0
-"[DNT] Potatoad Egg Secret","[DNT] Potatoad Egg Secret",,64373,-1,-1,0,15541,0,0,1179652,41,6100921,251903,236760,0,0,0,0
 "Complete the tale of the Court of Night on Heroic difficulty.","Heroic: The Tale of the Court of Night","Large Pile of Bound Silver",63792,-1,-1,63791,15628,0,0,131072,14,3551336,0,233319,0,0,0,0
 "Complete Greywake's Expedition on any difficulty.","The Tale of Greywake's Expedition","Small Pile of Bound Silver",63794,-1,-1,0,15628,0,0,131072,3,2011138,0,233325,0,0,0,0
+"[DNT] Potatoad Egg Secret","[DNT] Potatoad Egg Secret",,64373,-1,-1,0,15541,0,0,1179652,41,6100921,251903,236760,0,0,0,0
 "Complete Greywake's Expedition on Veteran difficulty.","Veteran: The Tale of Greywake's Expedition","Medium Pile of Bound Silver",63795,-1,-1,63794,15628,0,0,131072,8,2011138,0,233328,0,0,0,0
 "Complete the tale of Greywake's Expedition on Heroic difficulty.","Heroic: The Tale of Greywake's Expedition","Large Pile of Bound Silver",63796,-1,-1,63795,15628,0,0,131072,13,2011138,0,233331,0,0,0,0
 "Complete all four tales then complete the Final Confrontation on any difficulty.","The Complete Tale","Huge Pile of Bound Silver",63798,-1,-1,0,15628,0,0,131072,5,7815705,0,233337,0,0,0,0
@@ -14221,6 +14224,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Unlock every formula at the Arcanist.","The Arcanist's Account","Huge Pile of Bound Silver",63825,-1,-1,0,15625,0,0,131072,18,4624376,0,233450,0,0,0,0
 "Enable every relic at the Antiquarian.","The Antiquarian's Chapter","Huge Pile of Bound Silver",63826,-1,-1,0,15625,0,0,131072,19,1379240,0,233451,0,0,0,0
 "Owner of the Sporebearer Fungal Strider mount, sold in Harandar during Midnight.","Fungal Not Frugal",,63830,-1,-1,0,15269,0,0,133120,74,8262534,0,233492,0,0,0,0
+,"Echo of Archaedas (Raid Finder The Worldcore)",,64509,3051,-1,0,15542,0,0,1,139,136243,0,237394,0,0,0,0
 "Outgrow the use of Adventurer Prismcrests during Midnight Season 3.","Adventurer of the Prism","Character Unlock: Trade Adventurer for Veteran Prismcrests",63832,-1,-1,0,81,0,0,2048,219,8527085,0,233498,0,0,0,0
 "Outgrow the use of Veteran Prismcrests during Midnight Season 3.","Veteran of the Prism","Character Unlock: Trade Veteran for Champion Prismcrests",63833,-1,-1,63832,81,0,0,2048,220,8527093,0,233502,0,0,0,0
 "Outgrow the use of Champion Prismcrests during Midnight Season 3.","Champion of the Prism","Character Unlock: Trade Champion for Hero Prismcrests",63834,-1,-1,63833,81,0,0,2048,221,8527087,0,233506,0,0,0,0
@@ -14249,6 +14253,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Defeat Kindo'jan in his Labyrinth on Tier 11 without any other players in your party, before the second reset following his introduction.","Fabled Let Me Solo Him: Kindo'jan","Title: Fabled Vanquisher of The First Hash'ey",64039,-1,-1,0,15531,0,0,145408,39,1398085,0,234379,0,0,0,0
 "End Midnight Season 3 in the top 0.1% of the Rated Battleground Blitz ladder (requires 50 games won in Midnight Season 3).","Twilight Marshal: Midnight Season 3","Character Title: Twilight Marshal",64064,-1,1,0,15270,0,0,14336,315,236540,0,0,0,0,0,0
 "End Midnight Season 3 in the top 0.1% of the Rated Battleground Blitz ladder (requires 50 games won in Midnight Season 3).","Twilight Warlord: Midnight Season 3","Character Title: Twilight Warlord",64065,-1,0,0,15270,0,0,14336,318,236540,0,0,0,0,0,0
+"Find and open all Sturdy Chests hidden in Coreway Descent.","Coreway Descent Discoveries",,64379,-1,-1,0,15571,0,5,131200,41,4203076,0,236764,0,0,0,0
 "End Midnight Season 3 in the top 0.1% of the Solo Shuffle ladder (requires 50 games won in Midnight Season 3).","Twilight Legend: Midnight Season 3","Character Title: Twilight Legend",64066,-1,-1,0,15270,0,0,14336,307,236540,0,0,0,0,0,0
 "End Midnight Season 3 in the top 0.1% of the 3v3 arena ladder (requires 150 games won in Midnight Season 3.","Twilight Gladiator: Midnight Season 3","Character Title: Twilight Gladiator",64067,-1,-1,0,15270,0,0,14336,300,236540,0,0,0,0,0,0
 "End Midnight Season 3 in the top 0.5% of the rated battleground ladder (requires 50 games won in Midnight Season 3).","Hero of the Alliance: Twilight",,64068,-1,1,0,15270,0,0,14336,492,236593,0,0,0,0,0,0
@@ -14290,9 +14295,9 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Defeat Kith'ix in The Unbinding of Kith'ix on Heroic difficulty or higher while in a guild group.","Heroic: Kith'ix Guild Run",,64168,3095,-1,0,15570,0,10,61440,20,8214194,0,235022,0,0,0,0
 "Defeat Kith'ix in The Unbinding of Kith'ix on Mythic difficulty while in a guild group.","Mythic: Kith'ix Guild Run",,64169,3095,-1,0,15570,0,10,61440,21,8214194,0,235024,0,0,0,0
 "Defeat every Prey target from the Midnight expansion on any difficulty.","Preying for the End",,64170,-1,-1,0,15605,0,10,131072,66,3565724,0,235494,0,0,0,0
-"Defeat the Echo of Hatred or Seething Shade on Nightmare mode.","Let the Hate Flow Through You","Decor Reward: Preystalker's Seething Effigy",64171,-1,-1,0,15605,0,5,132096,67,8615188,0,235808,0,0,0,0
-"Defeat the Wrathful Avatar or Cry of Vengeance on Nightmare mode.","Vengeance Incarnate","Decor Reward: Preystalker's Vengeance Effigy",64172,-1,-1,0,15605,0,5,132096,68,8615196,0,235811,0,0,0,0
-"Defeat the Spiteful Apparition or Vestige of Malice on Nightmare mode.","Malicious Compliance","Decor Reward: Preystalker's Malice Effigy",64173,-1,-1,0,15605,0,5,132096,69,8615206,0,235814,0,0,0,0
+"Defeat the Echo of Hatred or Seething Shade on Nightmare mode.","Let the Hate Flow Through You","Decor Reward: Preystalker's Seething Effigy",64171,-1,-1,0,15605,0,5,132096,67,3565724,0,235808,0,0,0,0
+"Defeat the Wrathful Avatar or Cry of Vengeance on Nightmare mode.","Vengeance Incarnate","Decor Reward: Preystalker's Vengeance Effigy",64172,-1,-1,0,15605,0,5,132096,68,3565724,0,235811,0,0,0,0
+"Defeat the Spiteful Apparition or Vestige of Malice on Nightmare mode.","Malicious Compliance","Decor Reward: Preystalker's Malice Effigy",64173,-1,-1,0,15605,0,5,132096,69,3565724,0,235814,0,0,0,0
 "Proud owner of the 2026 Vintage Winter Veil gift, the Throw Bow.","Bow Go",,64174,-1,-1,0,15274,0,0,133120,41,133202,0,235039,0,0,0,0
 "Use the Throw Bow 5 times.","Let's Put A Bow On It",,64175,-1,-1,0,156,0,10,131072,24,8473858,0,235043,0,0,0,0
 "[DNT] Complete 3+ Chambers within a single run of Kindo'jan's Labyrinth.","[DNT] Complete 3+ Chambers within a single run of Kindo'jan's Labyrinth.",,64186,-1,-1,0,15522,0,5,1179648,37,136243,0,235115,0,0,0,0
@@ -14331,7 +14336,6 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Complete all Mythic+ dungeons within the time limit at keystone level 24 during Midnight Season 3.","Midnight Season 3: Resilient Keystone 24","Keystones will no longer deplete below level 24 during Midnight Season 3.",64316,-1,-1,0,15272,0,0,2048,301,648754,0,236343,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 25 during Midnight Season 3.","Midnight Season 3: Resilient Keystone 25","Keystones will no longer deplete below level 25 during Midnight Season 3.",64317,-1,-1,0,15272,0,0,2048,302,648754,0,236352,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 26 during Midnight Season 3.","Midnight Season 3: Resilient Keystone 26","Keystones will no longer deplete below level 26 during Midnight Season 3.",64318,-1,-1,0,15272,0,0,2048,303,648754,0,236361,0,0,0,0
-"Deliver 12 Candy Cane gifts within the housing neighborhoods.","Candy Cane Brigade",,64371,-1,-1,0,156,0,10,131072,26,6127641,0,236749,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 27 during Midnight Season 3.","Midnight Season 3: Resilient Keystone 27","Keystones will no longer deplete below level 27 during Midnight Season 3.",64319,-1,-1,0,15272,0,0,2048,304,648754,0,236370,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 28 during Midnight Season 3.","Midnight Season 3: Resilient Keystone 28","Keystones will no longer deplete below level 28 during Midnight Season 3.",64320,-1,-1,0,15272,0,0,2048,305,648754,0,236379,0,0,0,0
 "Complete all Mythic+ dungeons within the time limit at keystone level 29 during Midnight Season 3.","Midnight Season 3: Resilient Keystone 29","Keystones will no longer deplete below level 29 during Midnight Season 3.",64321,-1,-1,0,15272,0,0,2048,306,648754,0,236388,0,0,0,0
@@ -14359,8 +14363,8 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Return Stolen Festive Presents to the neighborhood tree during the tree defense activity.","That's Not For You",,64368,-1,-1,0,156,0,10,131072,27,134140,0,236743,0,0,0,0
 "Punt 100 tree attackers during the neighborhood tree defense activity.","Sockin' Around the Winter Veil Tree",,64369,-1,-1,0,156,0,10,131072,28,6712972,0,236745,0,0,0,0
 "Get pummeled 10 times by a Rotten Pummeler during the neighborhood tree defense activity.","Season's Beatings",,64370,-1,-1,0,156,0,10,131072,29,574568,0,236747,0,0,0,0
+"Deliver 12 Candy Cane gifts within the housing neighborhoods.","Candy Cane Brigade",,64371,-1,-1,0,156,0,10,131072,26,6127641,0,236749,0,0,0,0
 "Complete the neighborhood tree defense activity.",Tree-fense,,64372,-1,-1,0,156,0,10,131072,30,7539550,0,236751,0,0,0,0
-"Find and open all Sturdy Chests hidden in Coreway Descent.","Coreway Descent Discoveries",,64379,-1,-1,0,15571,0,5,131200,41,4203076,0,236764,0,0,0,0
 "[DNT] Defeat Kindo'jan in the Labyrinth on Tier 11 without any other players in your party during Midnight Season 2.","[DNT] Let Me Solo Him: Kindo'jan (copy)","Reward: Loa-Blessed Wayfarer",64380,-1,-1,0,15531,0,0,1179652,32,8269989,283363,236817,0,0,0,0
 "[DNT] Defeat Kindo'jan in the Labyrinth on Tier 11 without any other players in your party during Midnight Season 2.","[DNT] Let Me Solo Him: Kindo'jan (copy) (copy)","Reward: Loa-Blessed Wayfarer",64384,-1,-1,0,15531,0,0,1179652,33,8269989,280820,236819,0,0,0,0
 ,"<DNT> Vendor - Champion Cache",,64385,-1,-1,0,15631,0,0,1179648,34,136243,0,236847,0,0,0,0
@@ -14427,6 +14431,7 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Defeat Astalor's Anguish in his lair during Midnight Season 3.","My Anguished Nemesis","Reward: Anguish-Touched Delving Keg",64455,-1,-1,0,15531,0,0,14336,17,7834845,0,236997,0,0,0,0
 "Defeat Astalor's Anguish in his lair on Tier ?? during Midnight Season 3.","Preying on the Strong","Title: the Anguished",64456,-1,-1,0,15531,0,0,14336,24,7493985,0,237000,0,0,0,0
 "Defeat Astalor's Anguish in his lair on Tier ?? without any other players in your party during Midnight Season 3.","Let Me Solo Him: Astalor's Anguish","Reward: Primeval Azerite Golem",64457,-1,-1,0,15531,0,0,14336,30,8655391,0,237002,0,0,0,0
+,"The Oracle (Raid Finder The Worldcore)",,64505,3051,-1,0,15542,0,0,1,135,136243,0,237386,0,0,0,0
 "Defeat Astalor's Anguish in his lair on Tier ?? without any other players in your party, within the first week of Midnight Season 3.","Fabled Let Me Solo Him: Astalor's Anguish","Title: Fabled Vanquisher of Astalor's Anguish",64458,-1,-1,0,15531,0,0,145408,38,1398085,0,237004,0,0,0,0
 "Complete the Delver's Journey before Midnight: Season 3 ends.","Midnight: Journey's End (Season 3)",,64459,-1,-1,0,15531,0,0,133120,45,6025441,0,237006,0,0,0,0
 ,"The Letting Chamber clears",,64460,-1,-1,0,15572,0,0,1,16,136243,0,237008,0,0,0,0
@@ -14462,11 +14467,6 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 ,"Gemellus Prime (Normal The Worldcore)",,64502,3051,-1,0,15542,0,0,1,132,136243,0,237380,0,0,0,0
 ,"Gemellus Prime (Heroic The Worldcore)",,64503,3051,-1,0,15542,0,0,1,133,136243,0,237382,0,0,0,0
 ,"Gemellus Prime (Mythic The Worldcore)",,64504,3051,-1,0,15542,0,0,1,134,136243,0,237384,0,0,0,0
-,"The Oracle (Raid Finder The Worldcore)",,64505,3051,-1,0,15542,0,0,1,135,136243,0,237386,0,0,0,0
-,"The Oracle (Normal The Worldcore)",,64506,3051,-1,0,15542,0,0,1,136,136243,0,237388,0,0,0,0
-,"The Oracle (Heroic The Worldcore)",,64507,3051,-1,0,15542,0,0,1,137,136243,0,237390,0,0,0,0
-,"The Oracle (Mythic The Worldcore)",,64508,3051,-1,0,15542,0,0,1,138,136243,0,237392,0,0,0,0
-,"Echo of Archaedas (Raid Finder The Worldcore)",,64509,3051,-1,0,15542,0,0,1,139,136243,0,237394,0,0,0,0
 ,"Echo of Archaedas (Normal The Worldcore)",,64510,3051,-1,0,15542,0,0,1,140,136243,0,237396,0,0,0,0
 ,"Echo of Archaedas (Heroic The Worldcore)",,64511,3051,-1,0,15542,0,0,1,141,136243,0,237398,0,0,0,0
 ,"Echo of Archaedas (Mythic The Worldcore)",,64512,3051,-1,0,15542,0,0,1,142,136243,0,237400,0,0,0,0
@@ -14504,16 +14504,16 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 ,"<DNT> Azerocky Pet Tracking",,64592,-1,-1,0,15547,0,0,1179648,33,136243,0,237736,0,0,0,0
 "[DNT] Unlocks Blood Elf Red Eyes Character Customization","[DNT] Blood Elf Anguish Eyes Unlock",,64593,-1,-1,0,15605,0,0,3276800,71,136243,0,237739,0,0,0,0
 "Complete each of the Radiant Screams achievements below.","Radiant Screams: Memories Awoken",,64594,-1,-1,0,15553,0,0,131072,167,895888,0,238544,0,0,0,0
-"Complete each of the Radiant Wound types.","Radiant Screams: Thorough Examinations","Reward: Unlock Ensemble: Shadowlord's Vestments for purchase from Surveyor Drazein",64595,-1,-1,0,15553,0,0,131072,170,7548928,0,238565,0,0,0,0
-"Slay every Echo of Torment that Greater Radiant Wounds can bring forth.","Radiant Screams: Wounds Excised","Reward: Unlock Ensemble: Annhilator's Armor for purchase from Surveyor Drazein",64596,-1,-1,0,15553,0,0,131072,171,5927645,0,238549,0,0,0,0
-"Seal 10 Radiant Wounds.","Radiant Screams: Fresh Incision","Reward: Unlock Azerite Crystal Rocks for purchase from Surveyor Drazein",64597,-1,-1,0,15553,0,0,131072,173,2967100,0,238450,0,0,0,0
-"Seal 50 Radiant Wounds.","Radiant Screams: Halt the Outbreak","Reward: Unlock Large Azerite Shards for purchase from Surveyor Drazein",64598,-1,-1,0,15553,0,0,131072,174,3015740,0,238452,0,0,0,0
-"Seal 5 Greater Radiant Wounds.","Radiant Screams: Contaminant Quarantine","Reward: Unlock Azerite Crystal Rubble for purchase from Surveyor Drazein",64599,-1,-1,0,15553,0,0,131072,175,2065601,0,238454,0,0,0,0
-"Seal 25 Greater Radiant Wounds.","Radiant Screams: Contaminant Eradication","Reward: Unlock Small Azerite Wound for purchase from Surveyor Drazein",64600,-1,-1,0,15553,0,0,131072,176,3015741,0,238456,0,0,0,0
-"Complete the Radiant Screams event 3 times.","Radiant Screams: Bloodletting Required","Reward: Unlock Azerite Crystal Cluster for purchase from Surveyor Drazein",64601,-1,-1,0,15553,0,0,131072,177,2967107,0,238458,0,0,0,0
-"Complete the Radiant Screams event 10 times.","Radiant Screams: Mithridatism","Reward: Unlock Large Azerite Wound for purchase from Surveyor Drazein",64602,-1,-1,0,15553,0,0,131072,178,2967105,0,238460,0,0,0,0
+"Complete each of the Radiant Wound types.","Radiant Screams: Thorough Examinations","Ensemble: Shadowlord's Vestments purchase unlock",64595,-1,-1,0,15553,0,0,131072,170,7548928,0,238565,0,0,0,0
+"Slay every Echo of Torment that Greater Radiant Wounds can bring forth.","Radiant Screams: Wounds Excised","Ensemble: Annhilator's Armor purchase unlock",64596,-1,-1,0,15553,0,0,131072,171,5927645,0,238549,0,0,0,0
+"Seal 10 Radiant Wounds.","Radiant Screams: Fresh Incision","Decor: Azerite Crystal Rocks purchase unlock",64597,-1,-1,0,15553,0,0,131072,173,2967100,0,238450,0,0,0,0
+"Seal 50 Radiant Wounds.","Radiant Screams: Halt the Outbreak","Decor: Large Azerite Shards purchase unlock",64598,-1,-1,0,15553,0,0,131072,174,3015740,0,238452,0,0,0,0
+"Seal 5 Greater Radiant Wounds.","Radiant Screams: Contaminant Quarantine","Decor: Azerite Crystal Rubble purchase unlock",64599,-1,-1,0,15553,0,0,131072,175,2065601,0,238454,0,0,0,0
+"Seal 25 Greater Radiant Wounds.","Radiant Screams: Contaminant Eradication","Decor: Small Azerite Wound purchase unlock",64600,-1,-1,0,15553,0,0,131072,176,3015741,0,238456,0,0,0,0
+"Complete the Radiant Screams event 3 times.","Radiant Screams: Bloodletting Required","Decor: Azerite Crystal Cluster purchase unlock",64601,-1,-1,0,15553,0,0,131072,177,2967107,0,238458,0,0,0,0
+"Complete the Radiant Screams event 10 times.","Radiant Screams: Mithridatism","Decor: Large Azerite Wound purchase unlock",64602,-1,-1,0,15553,0,0,131072,178,2967105,0,238460,0,0,0,0
 "Defeat Aranoc 3 times.","Radiant Screams: Underlying Condition",,64603,-1,-1,0,15553,0,0,131072,179,8469910,0,238462,0,0,0,0
-"Complete the quest Screams in the Darkness.","Radiant Screams: The First Cut",,64604,-1,-1,0,15553,0,0,131072,172,7569526,0,238466,0,0,0,0
+"Complete the quest ""Cries in the Darkness""","Radiant Screams: The First Cut",,64604,-1,-1,0,15553,0,0,131072,172,7569526,0,238466,0,0,0,0
 "Encounter and defeat every type of Elemental, Humanoid, and Titan memory from a Radiant Scream.","Radiant Screams: Pain of Wounds",,64605,-1,-1,0,15553,0,0,0,182,429382,0,238468,0,0,0,0
 "Pulverize 500 chunks of Radiant Shards, Spires, or Living Growths.","Radiant Screams: Pain of Plaque",,64606,-1,-1,0,15553,0,0,131072,183,2032607,0,238478,0,0,0,0
 "Return 50 Radiant Essence back to a Radiant Wound from the sky.","Radiant Screams: Pain of Heights",,64607,-1,-1,0,15553,0,0,131072,184,463835,0,238480,0,0,0,0
@@ -14525,10 +14525,10 @@ This achievement will become a Feat of Strength at the end of Midnight.","Pinnac
 "Dissect Gargantuan and Hefty Essence 50 times for a Radiant Wound.","Radiant Screams: Pain of Change",,64613,-1,-1,0,15553,0,0,131072,190,132107,0,238502,0,0,0,0
 "Accept defeat from the enemy who knows you best.","Radiant Screams: Pain of Self",,64614,-1,-1,0,15553,0,0,131072,191,1385910,0,238506,0,0,0,0
 "Relink a Wound with Radiance 100 times.","Radiant Screams: Pain of Weakness",,64615,-1,-1,0,15553,0,0,131072,192,8469897,0,238504,0,0,0,0
-"Complete all of the Radiant Screams achievements listed below.","Radiant Screams: Mitigate the Pain","Reward: Unlock Ruby Rockborer for purchase from Surveyor Drazein",64616,-1,-1,0,15553,0,0,131072,181,135976,0,238520,0,0,0,0
+"Complete all of the Radiant Screams achievements listed below.","Radiant Screams: Mitigate the Pain","Pet: Ruby Rockborer purchase unlock",64616,-1,-1,0,15553,0,0,131072,181,135976,0,238520,0,0,0,0
 "Complete each of the Radiant Screams achievements below.","Radiant Screams: The All-Purpose Medicine","Title: Scream Queen/King",64617,-1,-1,0,15553,0,0,131072,169,135919,0,238589,0,0,0,0
-"Complete each of the Radiant Screams achievements below.","Radiant Screams: Its Name is Known","Reward: Unlock Radiant Woundshard for purchase from Surveyor Drazein",64618,-1,-1,0,15553,0,0,131072,168,2967107,0,238532,0,0,0,0
-"Defeat Aranoc 10 times.","Radiant Screams: Debilitation Enduring","Reward: Unlock Crystalwing Screecher for purchase from Surveyor Drazein",64619,-1,-1,0,15553,0,0,131072,180,8469907,0,238464,0,0,0,0
+"Complete each of the Radiant Screams achievements below.","Radiant Screams: Its Name is Known","Mount: Radiant Woundshard purchase unlock",64618,-1,-1,0,15553,0,0,131072,168,2967107,0,238532,0,0,0,0
+"Defeat Aranoc 10 times.","Radiant Screams: Debilitation Enduring","Mount: Crystalwing Screecher purchase unlock",64619,-1,-1,0,15553,0,0,131072,180,8469907,0,238464,0,0,0,0
 "Successfully complete a delve with at least one of Astalor's Challenges active.","Agonizing Challenge I",,64620,-1,-1,0,15531,0,0,14336,8,7493985,0,237821,0,0,0,0
 "Successfully complete a delve with at least two of Astalor's Challenges active.","Agonizing Challenge II",,64621,-1,-1,64620,15531,0,0,14336,9,7493985,0,237827,0,0,0,0
 "Successfully complete a delve with at least three of Astalor's Challenges active.","Agonizing Challenge III",,64622,-1,-1,64621,15531,0,0,14336,10,7493985,0,237825,0,0,0,0

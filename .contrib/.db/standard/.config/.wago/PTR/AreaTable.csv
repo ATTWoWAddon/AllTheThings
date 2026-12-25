@@ -9574,7 +9574,7 @@ ID,ZoneName,AreaName_lang,ContinentID,ParentAreaID,AreaBit,SoundProviderPref,Sou
 16297,Sporefall,Sporefall,1592,16279,0,67,0,3392,3356,0,0,0,0,0,0,0,13,-1,0,0,0,0,1342193664,136,0,0,0,0
 16298,FunggorHollow,"Funggor Hollow",1592,16279,0,0,0,0,0,0,0,0,0,0,0,0,13,-1,0,0,0,0,1342193664,136,0,0,0,0
 16300,HomeInterior,"Home Interior",2783,0,0,69,0,2980,0,3231,0,0,0,0,0,0,0,-1,0,0,0,0,20576,128,0,0,0,0
-16309,zz1127GM3CastleNathria,"zzCastle Nathria",2865,0,0,0,0,0,675,0,0,0,0,0,0,0,0,-1,0,0,0,5262,268435456,136,0,0,0,0
+16309,zz1127GM3CastleNathria,"zzCastle Nathria - Delete Me",2865,0,0,0,0,0,675,0,0,0,0,0,0,0,0,-1,0,0,0,5262,268435456,136,0,0,0,0
 16310,NewQuelDanas12CampaignFinaleScenario,"Isle of Quel'Danas",2907,0,0,96,0,3009,675,0,0,0,0,0,0,0,15,-1,0,0,0,3320,4160,128,0,0,0,0
 16311,SilvermoonEasternKingdoms12CampaignFinaleScenario,"Silvermoon City",2907,0,0,96,0,3249,0,3404,0,0,0,0,0,0,15,-1,0,0,0,3320,4096,128,0,0,0,0
 16312,EversongWoodsEasternKingdoms12CampaignFinaleScenario,"Eversong Woods",2907,0,0,96,0,3250,0,0,0,0,0,0,0,0,15,-1,0,0,0,3320,4160,128,0,0,0,0
@@ -10024,7 +10024,7 @@ ID,ZoneName,AreaName_lang,ContinentID,ParentAreaID,AreaBit,SoundProviderPref,Sou
 17032,121UlaTekLabyrinth3dBearLoa,"Nalorakk's Rest",3043,16913,0,0,0,0,0,0,0,0,0,0,0,0,15,-1,0,0,0,4898,1073741888,128,0,0,0,0
 17033,121UlaTekLabyrinth3eCaveTowers,"The Cave Towers",3043,16913,0,0,0,0,0,0,0,0,0,0,0,0,15,-1,0,0,0,4898,1073741888,128,0,0,0,0
 17034,WorldcoreOuterChasm,"Auxiliary Chasm",2985,16839,0,0,0,0,0,0,0,0,0,0,0,0,15,-1,0,0,0,6351,1073758208,128,0,0,0,0
-17035,WorldcoreAzeriteTunnels,"Glass Tunnels",2985,16839,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,6351,1107312640,128,0,0,0,0
+17035,WorldcoreAzeriteTunnels,"Glass Tunnels",2985,16839,0,0,0,0,0,0,0,0,0,0,0,0,15,-1,0,0,0,6351,1107312640,128,0,0,0,0
 17047,ValCollapsedPassage,"The Collapsed Passage",3047,16900,0,0,0,0,0,0,0,0,0,0,0,0,13,-1,0,0,0,3321,1073741888,8320,0,0,0,0
 17059,KithixRaid,"The Unbinding of Kith'ix",3095,0,0,75,0,3558,0,3302,0,0,0,0,0,0.60000002384,0,-1,0,0,0,7306,268451840,136,0,0,0,0
 17060,ValVoidCastleExterior,"Void Acropolis",3047,16900,0,0,0,0,0,0,0,0,0,0,0,0,13,-1,0,0,0,3321,1073741888,8320,0,0,0,0
@@ -10100,7 +10100,7 @@ ID,ZoneName,AreaName_lang,ContinentID,ParentAreaID,AreaBit,SoundProviderPref,Sou
 17731,12DelvesCoreway01,"Coreway Descent",3097,0,0,200,0,3374,2689,3478,0,0,0,0,0,0,13,-1,0,0,0,4898,268439552,128,0,0,0,0
 17778,KithixPrison,"Kith'ix's Prison",3095,17059,0,0,0,0,0,3675,0,0,0,0,0,0.60000002384,15,-1,0,0,0,0,1342177280,136,0,0,0,0
 17798,UlatekTomb,"The Tomb of Ula'tek",3095,17059,0,0,0,0,0,0,0,0,0,0,0,0,15,-1,0,0,0,0,1342177280,136,0,0,0,0
-17839,CalibrationChamber,"Calibration Chamber",3183,0,0,75,0,3747,0,0,0,0,0,0,0,0.15000000596,5,-1,25,25,0,181,16704,128,0,0,0,0
+17839,CalibrationChamber,"Calibration Chamber",3183,0,0,75,0,3747,0,0,0,0,0,0,0,0.15000000596,15,-1,25,25,0,181,67125568,128,0,0,0,0
 17856,WorldcoreRaidThraegarsBreach,"Thraegar's Breach",3051,17174,0,0,0,0,0,0,0,0,0,0,0,0,13,-1,0,0,0,0,1342177280,136,0,0,0,0
 17857,WorldcoreRaidArchaedasGate,"The Archaedas Gate",3051,17174,0,0,0,0,0,0,0,0,0,0,0,0,13,-1,0,0,0,0,1342177280,136,0,0,0,0
 17858,WorldcoreRaidRadiantForge,"The Radiant Forge",3051,17174,0,0,0,0,0,0,0,0,0,0,0,0,13,-1,0,0,0,0,1342177280,136,0,0,0,0
@@ -10133,3 +10133,4 @@ ID,ZoneName,AreaName_lang,ContinentID,ParentAreaID,AreaBit,SoundProviderPref,Sou
 17930,TheGlimmeringBleed,"The Glimmering Bleed",3062,17204,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,-805306368,136,0,0,0,0
 17931,ShowcaseInterior,"Showcase Interior",3235,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,20576,128,0,0,0,0
 17946,WorldcoreCorewayInn,"Builder's Rest",2985,16839,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,6351,1086341120,128,0,0,0,0
+17951,WorldcoreChamberDoor,"The Archaedas Gate (Warband Screen)",2985,16839,0,96,0,3445,675,0,0,0,0,0,0,0.5,15,-1,0,0,0,6351,1073823808,8320,0,0,0,0
