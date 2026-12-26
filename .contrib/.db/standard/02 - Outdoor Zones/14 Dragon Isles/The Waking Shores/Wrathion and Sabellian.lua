@@ -373,6 +373,14 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 								{ "o", 377250 },	-- Cindershard Coal
 							},
 							coord = { 28.7, 51.4, THE_WAKING_SHORES },
+							crs = {
+								188014,	-- Pitchstone Rumbler
+								188041,	-- Pitchstone Fragment
+								188044,	-- Cindershard Hulk
+								188048,	-- Crystallized Steelshard
+								189875,	-- Animated Cindershards
+								190991,	-- Char
+							},
 						}),
 					},
 				}),
