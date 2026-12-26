@@ -1042,27 +1042,25 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			q(97810, { timeline = { ADDED_12_1_0 } }),	-- Related to killing Ral'kala
 		})),
 		-- Prey Completion Reward HQTs (Season 2)
-		-- Theory: each one tracks the gear slot looted from the Preyhunter chest; 12 HQTs for 12 gear groups.
-		-- Reported on various preys, zones, classes and difficulties. Weekly is assumed. Uncomment them one by one as their slot is confirmed.
-		--n(QUESTS, sharedData({
-		--	isWeekly = true,
-		--	timeline = { ADDED_12_1_0 },
-		--},{
-		--	-- 8 armor slots
-		--	q(98502),
-		--	q(98503),
-		--	q(98504),	-- also with 98548 on Prey: Kadani the Claw (Nightmare), and on Janoa the Fang
-		--	q(98505),	-- between two Preyhunter's Champion Chests
-		--	q(98506),
-		--	q(98507),
-		--	q(98508),
-		--	q(98509),
-		--	-- back, neck, ring and weapon
-		--	q(97761),	-- a ring (Preyhunter's Signet) was looted right after it
-		--	q(97763),
-		--	q(97764),
-		--	q(97765),
-		--})),
+		-- One of these seems to flag when the reward chest of a prey holds a Corrosive Soul (273000): it was in all 7 reports that show the loot.
+		-- What picks the ID is unknown: prey, zone, class, difficulty and hunt of the week all vary. Weekly is assumed.
+		n(QUESTS, sharedData({
+			isWeekly = true,
+			timeline = { ADDED_12_1_0 },
+		},{
+			q(97761),	-- Prey reward with a Corrosive Soul
+			q(97763),	-- Prey reward with a Corrosive Soul
+			q(97764),	-- Prey reward with a Corrosive Soul
+			q(97765),	-- Prey reward with a Corrosive Soul
+			q(98502),	-- Prey reward with a Corrosive Soul
+			q(98503),	-- Prey reward with a Corrosive Soul
+			q(98504),	-- Prey reward with a Corrosive Soul
+			q(98505),	-- Prey reward with a Corrosive Soul
+			q(98506),	-- Prey reward with a Corrosive Soul
+			q(98507),	-- Prey reward with a Corrosive Soul
+			q(98508),	-- Prey reward with a Corrosive Soul
+			q(98509),	-- Prey reward with a Corrosive Soul
+		})),
 		-- One-Time
 		n(QUESTS, {
 			--whatever that rng things are happen
