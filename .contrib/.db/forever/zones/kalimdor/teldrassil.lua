@@ -151,6 +151,17 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 									{ "o", 668482 },	-- Gnarlpine Totem
 									{ "o", 668493 },	-- Gnarlpine Totem
 								},
+								coords = {
+									{ 54.0, 38.3, MAP.TELDRASSIL },
+									{ 54.2, 39.4, MAP.TELDRASSIL },
+									{ 54.4, 44.2, MAP.TELDRASSIL },
+									{ 55.1, 39.5, MAP.TELDRASSIL },
+									{ 55.5, 37.6, MAP.TELDRASSIL },
+									{ 55.6, 45.3, MAP.TELDRASSIL },
+									{ 55.8, 44.3, MAP.TELDRASSIL },
+									{ 56.0, 46.0, MAP.TELDRASSIL },
+									{ 56.2, 39.5, MAP.TELDRASSIL },
+								},
 							}),
 						},
 					}),
