@@ -42,7 +42,7 @@ local NEIGHBORHOOD_WINTER = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "住宅区里的冬幕节",
-		-- TODO: tw = "",
+		tw = "社區冬幕節",	-- TODO: verify it.
 	},
 });
 

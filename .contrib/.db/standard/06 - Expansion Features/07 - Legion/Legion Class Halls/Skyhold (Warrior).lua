@@ -118,7 +118,7 @@ local HIS_NAME_IS_DRAGONBLOOD = createHeader({
 		pt = "Ele se chama Sangue de Dragão",
 		ru = "Октель Драконья Кровь",
 		cn = "他名叫龙血",
-		tw = "His Name Is Dragonblood",	-- TODO: verify it.
+		tw = "龍血為其名",	-- TODO: verify it.
 	},
 });
 local THE_LAST_WORDS_OF_ASGRIM_THE_DREADKILLER = createHeader({
@@ -135,7 +135,7 @@ local THE_LAST_WORDS_OF_ASGRIM_THE_DREADKILLER = createHeader({
 		pt = "As Últimas Palavras de Asgrim, o Algoz Medonho",
 		ru = "Последние слова Азгрима Смертоубийцы",
 		cn = "亡灵杀手艾斯格里姆的遗言",
-		tw = "The Last Words of Asgrim the Dreadkiller",	-- TODO: verify it.
+		tw = "驚懼殺手艾斯葛林姆的遺言",	-- TODO: verify it.
 	},
 });
 local A_SHIELDMAIDENS_CREED = createHeader({
@@ -152,7 +152,7 @@ local A_SHIELDMAIDENS_CREED = createHeader({
 		pt = "A Crença de uma Dama Escudeira",
 		ru = "Кредо девы щита",
 		cn = "女武神的信条",
-		tw = "A Shieldmaiden's Creed",	-- TODO: verify it.
+		tw = "女盾侍的信條",	-- TODO: verify it.
 	},
 });
 local THE_PROPHECY_OF_RYTHAS_THE_ORACLE = createHeader({
@@ -169,7 +169,7 @@ local THE_PROPHECY_OF_RYTHAS_THE_ORACLE = createHeader({
 		pt = "A Profecia de Rythas, o Oráculo",
 		ru = "Пророчество Райтаса Провидца",
 		cn = "神谕者莱萨斯的预言",
-		tw = "The Prophecy of Rythas the Oracle",	-- TODO: verify it.
+		tw = "『神諭者』萊薩斯的預言",	-- TODO: verify it.
 	},
 });
 local THE_LESSONS_OF_THE_BLACKFIST = createHeader({
@@ -186,7 +186,7 @@ local THE_LESSONS_OF_THE_BLACKFIST = createHeader({
 		pt = "As Lições do Punho Negro",
 		ru = "Уроки Черного Кулака",
 		cn = "黑拳的教诲",
-		tw = "The Lessons of the Blackfist",	-- TODO: verify it.
+		tw = "黑拳的教誨",	-- TODO: verify it.
 	},
 });
 local VOLUNDS_FOLLY = createHeader({
@@ -203,7 +203,7 @@ local VOLUNDS_FOLLY = createHeader({
 		pt = "A Tolice de Volund",
 		ru = "Безрассудный Волунд",
 		cn = "沃伦德的愚行",
-		tw = "Volund's Folly",	-- TODO: verify it.
+		tw = "沃隆德的愚行",	-- TODO: verify it.
 	},
 });
 
