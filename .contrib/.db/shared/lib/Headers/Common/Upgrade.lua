@@ -32,5 +32,6 @@ UPGRADE_MYTH = createHeader({
 	icon = [[~_.asset("Interface_Upgrade")]],
 	text = {
 		en = "Upgrade: Myth",
+		tw = "升級：神話",	-- TODO: verify it.
 	},
 });

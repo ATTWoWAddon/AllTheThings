@@ -450,7 +450,7 @@ for filterID,filterData in pairs({
 			-- TODO: pt = "",
 			ru = "Классовые Книги",
 			cn = "职业技能书",
-			-- TODO: tw = "",
+			tw = "職業技能書",	-- TODO: verify it.
 		},
 	},
 	[60] = {
