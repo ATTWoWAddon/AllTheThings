@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Por categorias",	-- TODO: verify it.
 		ru = "По категориям",	-- TODO: verify it.
 		cn = "分类",	-- TODO: verify it.
-		tw = "分組",	-- TODO: verify it.
+		tw = "分類",	-- TODO: verify it.
 	},
 })

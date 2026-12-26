@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção para listar os Saques da Zona de uma criatura diretamente na dica, em vez de sob um cabeçalho 'Saque da Zona'.",	-- TODO: verify it.
 		ru = "Включите эту опцию, чтобы показывать добычу в зоне прямо в подсказке существа, а не под заголовком 'Добыча в зоне'.",	-- TODO: verify it.
 		cn = "启用此选项后，生物的地区掉落会直接显示在鼠标提示中，而不是收纳在“地区掉落”标题下。",
-		tw = "啟用此選項後，會在生物的工具提示中直接列出地區掉落物品，省略「地區掉落」標題。",
+		tw = "啟用此選項後，生物的地區掉落會直接列在工具提示中，省略「地區掉落」標題。",	-- TODO: verify it.
 	},
 })
