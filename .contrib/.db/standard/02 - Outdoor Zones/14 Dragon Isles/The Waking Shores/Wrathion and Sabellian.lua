@@ -192,6 +192,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				q(66321, {	-- Bar Their Efforts
 					sourceQuest = 66419,	-- Allegiance to One
 					qg = 191193,	-- Exadria
+					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
 					groups = {
 						objective(1, {	-- 0/100% Burning Ascent djaradin disrupted
