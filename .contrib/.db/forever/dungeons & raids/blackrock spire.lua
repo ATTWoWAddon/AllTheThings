@@ -259,7 +259,7 @@ instanceroot(229, {	-- Blackrock Spire
 						},
 					}),
 					o(175382, {	-- Doomrigger's Coffer
-						description = "Can be found in a coffer in the Whelp Room behind a fallen column to the left of the ramp leading to the next room.\nNOTE: Most groups skip this room, so ask your group to clear to the column.",
+						description = "~L.DOOMRIGGERS_COFFER_DESCRIPTION",
 						groups = {
 							i(12352),	-- Doomrigger's Clasp
 						},
@@ -649,7 +649,7 @@ instanceroot(229, {	-- Blackrock Spire
 						}),
 					}),
 					i(12344, {	-- Seal of Ascension
-						description = "This item must be in your bags to open the door to UBRS.",
+						description = "~L.SEAL_OF_ASCENSION_DESCRIPTION",
 					}),
 				},
 			}),

@@ -248,10 +248,26 @@ o(cacheID, {	-- Cache name
 
 | Purpose | Fields to consider |
 | --- | --- |
-| Display text | Supply `name` only if the game never loads the name. See [formatting](../CLAUDE.md#formatting) for `description`. |
+| Display text | Supply `name` only if the game never loads the name. See [formatting](../CLAUDE.md#formatting) and [localized descriptions](#localized-descriptions) for `description`. |
 | Additional locations or creatures | `maps = { otherMapID }` or `crs = { otherNPCID }` |
 | Alternate quests | `altQuests = { alternateID }` |
 | Eligibility | `races`, `classes`, or `customCollect` |
 | Quest type | `isBreadcrumb` or `isWorldQuest` |
 | Repeatability | Choose the applicable reset flag (`isDaily`, `isWeekly`, `isMonthly`, `isYearly`) or `repeatable` for a repeatable entry without a fixed reset. |
 | Item cost | `cost = { { "i", itemID, quantity } }` on the record that requires the item |
+
+### Localized descriptions
+
+Keep translation tables outside item and object records. Register each description
+once with `createLocalizationString`, a unique `constant`, `export = true`, and
+the English hint in `text.en`. Add translations to `text` as they become available.
+
+- **One file.** Define the string near the top of the file and store the returned
+  reference in a local variable. [Molten Front](.db/standard/06%20-%20Expansion%20Features/04%20-%20Cataclysm/Molten%20Front.lua)
+  uses `description = SMOKE_STAINED_LOCKET_DESCRIPTION` on the quest item.
+- **Multiple files.** Register the string once in [shared/lib/Strings/Database](.db/shared/lib/Strings/Database).
+  Each Blackrock Spire file uses `description = "~L.DOOMRIGGERS_COFFER_DESCRIPTION"`
+  for the same directions. The Parser turns the `~L.` reference into a lookup.
+
+If the hint only applies to certain builds, keep the definition and its uses
+under matching version conditions.

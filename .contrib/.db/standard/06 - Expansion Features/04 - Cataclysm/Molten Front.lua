@@ -4,6 +4,18 @@
 
 local MARK_OF_THE_WORLD_TREE = 416;
 
+-- Only the quest starter uses this note. Skip registration before the Molten Front opens.
+-- #if AFTER 4.2.0
+local SMOKE_STAINED_LOCKET_DESCRIPTION = createLocalizationString({
+	readable = "Smoke-Stained Locket (item 69854)",
+	constant = "SMOKE_STAINED_LOCKET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will be mailed to you after completing the achievement Legacy of Leyara.",
+	},
+});
+-- #endif
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_MOLTEN_FRONT, m(THE_MOLTEN_FRONT, {
 		provider = { "o", 208900 },	-- Portal to the Firelands
@@ -353,7 +365,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					maps = { MOONGLADE },
 					groups = {
 						i(69854, {	-- Smoke-Stained Locket
-							description = "This item will be mailed to you after completing the achievement Legacy of Leyara.",
+							-- #if AFTER 4.2.0
+							description = SMOKE_STAINED_LOCKET_DESCRIPTION,
+							-- #endif
 						}),
 					},
 				}),
