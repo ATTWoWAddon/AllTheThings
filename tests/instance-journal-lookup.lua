@@ -65,10 +65,13 @@ assert(retired.lore == nil and retired.silentLink == nil)
 assert(wing(1234, 230).name == gardens.name and calls[230] == 1 and calls[1276] == 1)
 assert(calls[429] == nil and calls[1234] == nil)
 
--- An instance link may share its number with another instance or a boss.
-local boss = { key = "encounterID", encounterID = 230 }
+-- An instance link may share its number with another instance, a boss's
+-- journal entry and a different boss's ATT key. Keep all three separate.
+local boss = { key = "encounterID", encounterID = 231, journalEncounterID = 230 }
+local unlisted = { key = "encounterID", encounterID = 230 }
 app.AddGenericFieldConverter("encounterID")
-app.CacheFields({ g = { gardens, warpwood, retired, boss } })
+app.AddGenericFieldConverter("journalEncounterID")
+app.CacheFields({ g = { gardens, warpwood, retired, boss, unlisted } })
 local function match(link, field, target)
 	local rows, key, id = app.SearchForLink(link)
 	assert(key == field and id == target[field] and #rows == 1 and rows[1] == target, link)
@@ -77,7 +80,8 @@ match(gardens.silentLink, "journalInstanceID", gardens)
 match("journal:0:1276:1", "journalInstanceID", warpwood)
 match("journalInstanceID:230", "journalInstanceID", gardens)
 match("instanceID:230", "instanceID", retired)
-match("journal:1:230", "encounterID", boss)
+match("journal:1:230", "journalEncounterID", boss)
+match("encounterID:230", "encounterID", unlisted)
 assert(#app.SearchForLink("journal:0:429") == 0)
 
 -- The second copy of an entry belongs in the same journal result list. The
