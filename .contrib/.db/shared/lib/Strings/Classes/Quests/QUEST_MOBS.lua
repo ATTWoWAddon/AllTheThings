@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Criaturas da Missão",	-- TODO: verify it.
 		ru = "Существа для заданий",	-- TODO: verify it.
 		cn = "任务怪",
-		tw = "任務生物",
+		tw = "任務相關生物",	-- TODO: verify it.
 	},
 })

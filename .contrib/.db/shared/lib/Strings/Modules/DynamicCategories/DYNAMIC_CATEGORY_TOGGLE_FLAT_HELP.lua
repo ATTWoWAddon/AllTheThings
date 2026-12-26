@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + clique direito para alternar entre plano e categorizado",	-- TODO: verify it.
 		ru = "Ctrl + ПКМ, чтобы переключиться между плоским списком и списком по категориям",	-- TODO: verify it.
 		cn = "Ctrl + 右键点击以在平铺和分类之间切换",	-- TODO: verify it.
-		tw = "Ctrl + 右鍵點擊以在平鋪與分類之間切換",	-- TODO: verify it.
+		tw = "Ctrl + 右鍵點擊可在平鋪與分類檢視之間切換",	-- TODO: verify it.
 	},
 })

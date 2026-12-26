@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Clique para desativar de uma vez todas as Categorias Dinâmicas do nível superior da lista. Cada uma volta para cá e deixa de ser gerada e atualizada até ser ativada novamente.\n\nUma única pode ser desativada com Ctrl + Shift + clique direito.",	-- TODO: verify it.
 		ru = "Нажмите, чтобы сразу деактивировать все Динамические Категории на верхнем уровне списка. Каждая вернётся сюда и не будет создаваться и обновляться, пока её снова не активируют.\n\nОтдельную категорию можно деактивировать через Ctrl + Shift + ПКМ.",	-- TODO: verify it.
 		cn = "点击以一次性停用列表顶层的所有动态类别。每个类别都会移回此处，在再次激活之前不会再生成或更新。\n\n可通过 Ctrl + Shift + 右键点击停用单个类别。",	-- TODO: verify it.
-		tw = "點擊以一次停用清單頂層的所有動態類別。每個類別都會移回此處，在再次啟用之前不會再產生或更新。\n\n可透過 Ctrl + Shift + 右鍵點擊停用單一類別。",	-- TODO: verify it.
+		tw = "點擊即可一次停用清單頂層的所有動態類別。每個類別都會移回此處，在再次啟用前不會再建立或保持更新。\n\n可使用 Ctrl + Shift + 右鍵點擊停用單一類別。",	-- TODO: verify it.
 	},
 })
