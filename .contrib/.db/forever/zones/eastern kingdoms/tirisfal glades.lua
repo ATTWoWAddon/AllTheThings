@@ -1318,25 +1318,57 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				qi = 286176,	-- Executor's Motivator (QI!)
 				groups = {
-					objective(1, {	-- Deathguards motivated
+					objective(1, {	-- 0/5 Deathguards motivated
 						providers = {
 							{ "i", 286176 },	-- Executor's Motivator (QI!)
+							{ "n",   1495 },	-- Deathguard Linnea
+							{ "n",   1496 },	-- Deathguard Dillinger
+							{ "n",   1519 },	-- Deathguard Simmer
+							{ "n",   1652 },	-- Deathguard Burgess
+							{ "n",   1735 },	-- Deathguard Abraham
+							{ "n",   1736 },	-- Deathguard Randolph
+							{ "n",   1737 },	-- Deathguard Oliver
+							{ "n",   1738 },	-- Deathguard Terrence
+							{ "n",   1739 },	-- Deathguard Phillip
+							{ "n",   1740 },	-- Deathguard Saltain
+							{ "n",   1741 },	-- Deathguard Bartrand
+							{ "n",   1742 },	-- Deathguard Bartholomew
+							{ "n",   1743 },	-- Deathguard Lawrence
+							{ "n",   1744 },	-- Deathguard Mort
+							{ "n",   1745 },	-- Deathguard Morris
+							{ "n",   1746 },	-- Deathguard Cyrus
+							{ "n",   2209 },	-- Deathguard Gavin
+							{ "n",   2210 },	-- Deathguard Royann
+							{ "n",   5725 },	-- Deathguard Lundmark
+							{ "n", 251001 },	-- Deathguard Kristof
 							{ "n", 257655 },	-- Deathguard Billmuth
-							{ "n", 1737 },	-- Deathguard Oliver
+							{ "n", 272101 },	-- Deathguard Lizabetha
 							{ "n", 275103 },	-- Deathguard Veteran
-							{ "n", 1519 },	-- Deathguard Simmer
-							{ "n", 5725 },	-- Deathguard Lundmark
-							{ "n", 1742 },	-- Deathguard Bartholomew
-							{ "n", 1738 },	-- Deathguard Terrence
 						},
 						coords = {
-							{ 22.0, 44.4, MAP.TIRISFAL_GLADES },	-- Deathguard Billmuth
-							{ 30.9, 66.6, MAP.TIRISFAL_GLADES },	-- Deathguard Oliver
-							{ 38.6, 55.6, MAP.TIRISFAL_GLADES },	-- Deathguard Veteran
+							{ 65.4, 60.2, MAP.TIRISFAL_GLADES },	-- Deathguard Linnea
+							{ 58.2, 51.4, MAP.TIRISFAL_GLADES },	-- Deathguard Dillinger
 							{ 40.8, 54.2, MAP.TIRISFAL_GLADES },	-- Deathguard Simmer
-							{ 52.9, 55.7, MAP.TIRISFAL_GLADES },	-- Deathguard Lundmark
-							{ 57.4, 49.2, MAP.TIRISFAL_GLADES },	-- Deathguard Bartholomew
+							{ 60.8, 52.0, MAP.TIRISFAL_GLADES },	-- Deathguard Burgess
+							{ 53.8, 53.0, MAP.TIRISFAL_GLADES },	-- Deathguard Abraham
+							{ 31.9, 64.7, MAP.TIRISFAL_GLADES },	-- Deathguard Randolph
+							{ 30.9, 66.6, MAP.TIRISFAL_GLADES },	-- Deathguard Oliver
 							{ 61.4, 53.4, MAP.TIRISFAL_GLADES },	-- Deathguard Terrence
+							{ 32.0, 66.0, MAP.TIRISFAL_GLADES },	-- Deathguard Phillip
+							{ 31.6, 65.6, MAP.TIRISFAL_GLADES },	-- Deathguard Saltain
+							{ 32.0, 64.4, MAP.TIRISFAL_GLADES },	-- Deathguard Bartrand
+							{ 57.4, 49.2, MAP.TIRISFAL_GLADES },	-- Deathguard Bartholomew
+							{ 58.6, 51.4, MAP.TIRISFAL_GLADES },	-- Deathguard Lawrence
+							{ 61.4, 53.0, MAP.TIRISFAL_GLADES },	-- Deathguard Mort
+							{ 60.2, 52.2, MAP.TIRISFAL_GLADES },	-- Deathguard Morris
+							{ 60.6, 52.0, MAP.TIRISFAL_GLADES },	-- Deathguard Cyrus
+							{ 61.8, 51.2, MAP.TIRISFAL_GLADES },	-- Deathguard Gavin
+							{ 61.6, 51.2, MAP.TIRISFAL_GLADES },	-- Deathguard Royann
+							{ 52.9, 55.7, MAP.TIRISFAL_GLADES },	-- Deathguard Lundmark
+							{ 65.2, 60.2, MAP.TIRISFAL_GLADES },	-- Deathguard Kristof
+							{ 22.0, 44.4, MAP.TIRISFAL_GLADES },	-- Deathguard Billmuth
+							{ 52.4, 54.6, MAP.TIRISFAL_GLADES },	-- Deathguard Lizabetha
+							{ 38.6, 55.6, MAP.TIRISFAL_GLADES },	-- Deathguard Veteran
 						},
 					}),
 				},
