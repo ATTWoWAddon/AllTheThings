@@ -465,6 +465,33 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						}),
 						objective(2, {	-- 0/3 Earth-Warder's Flame Blade
 							provider = { "i", 194544 },	-- Earth-Warder's Flame Blade
+							crs = {
+								186239,	-- Qalashi Skullhauler
+								186783,	-- Cauldronbearer Blakor
+								187598,	-- Rohzor Forgesmash <Djaradin Smithmaster>
+								187599,	-- Qalashi Bonebreaker
+								187600,	-- Qalashi Stonemender
+								187602,	-- Qalashi Scaleripper
+								187813,	-- Qalashi Wallcrasher
+								187867,	-- Qalashi Magmacrafter
+								187868,	-- Molten Uprising
+								187886,	-- Turboris
+								187907,	-- Qalashi Bonebreaker
+								187908,	-- Qalashi Scaleripper
+								187919,	-- Caldera Stomper
+								188044,	-- Cindershard Hulk
+								189289,	-- Penumbrus
+								189822,	-- Shas'ith
+								190983,	-- Qalashi Pillager
+								190985,	-- Death's Shadow
+								190986,	-- Battlehorn Pyrhus
+								190991,	-- Char
+								192371,	-- Qalashi Dusttwister
+								193232,	-- Rasnar the War Ender
+								196336,	-- Qalashi Flameslinger
+								196772,	-- Battleseared Magmatusk
+								199298,	-- Qalashi Skullhauler
+							},
 						}),
 						objective(3, {	-- 0/1 Horn of Scorxia
 							provider = { "i", 191908 },	-- Horn of Scorxia
