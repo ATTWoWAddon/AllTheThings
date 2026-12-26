@@ -2133,8 +2133,8 @@ root(ROOTS.PVP, {
 									moh(2, i(125000)),	-- Wild Combatant's Satin Gloves (A)
 									moh(3, i(125001)),	-- Wild Combatant's Satin Hood (A)
 									moh(3, i(125002)),	-- Wild Combatant's Satin Leggings (A)
-									moh(2, i(125003)),	-- Wild Combatant's Satin Mantle (A)
-									moh(3, i(125004)),	-- Wild Combatant's Satin Robe (A)
+									moh(2, i(125004)),	-- Wild Combatant's Satin Mantle (A)
+									moh(3, i(125003)),	-- Wild Combatant's Satin Robe (A)
 								}),
 								cl(ROGUE, {
 									moh(12, iensemble(138609, {	-- Ensemble: Wild Combatant's Leather Armor (A)
