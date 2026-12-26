@@ -1411,7 +1411,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					pt = "Fale com o Irmão Romulus",
 					ru = "Поговорите с Брат Ромул",
 					cn = "与罗穆卢斯修士交谈",
-					tw = "與羅穆盧斯弟兄交談",	-- TODO: verify it.
+					tw = "與羅穆盧斯弟兄交談",
 				},
 			}), {
 				questID = 75939,	-- Brother Romulus HQT

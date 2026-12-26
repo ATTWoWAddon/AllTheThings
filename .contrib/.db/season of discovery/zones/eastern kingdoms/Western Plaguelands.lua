@@ -282,7 +282,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				icon = 131038,
 				text = {
 					en = "Burn the Fallen Knight",
-					tw = "火化死去的騎士",	-- TODO: verify it.
+					tw = "火化死去的騎士",
 				},
 			}), {
 				qg = 227519,	-- Fallen Knight

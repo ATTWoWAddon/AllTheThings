@@ -632,7 +632,6 @@ if localeString == "zhCN" or localeString == "zhTW" then
 			["魔獸世界週年慶"] = "週年慶",				-- ["WoW Anniversary"] = "Anniversary"
 
 			["特使任務"] = "特使",						-- ["Emissary Quests"] = "Emissary"
-			["誓盟:"] = "盟:",							-- ["Covenant:"] = "Cov:"	-- TODO: verify it.
 			["誓盟："] = "盟：",						-- ["Covenant:"] = "Cov:"
 			["安托洛斯，燃燒王座"] = "安托洛斯",		-- ["Antorus, the Burning Throne"] = "Antorus"
 			["奈奧羅薩，甦醒之城"] = "奈奧羅薩",		-- ["Ny'alotha, the Waking City"] = "Ny'alotha"
