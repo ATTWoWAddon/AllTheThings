@@ -1189,22 +1189,30 @@ local instanceFields = {
 };
 local EJ_GetInstanceInfo = EJ_GetInstanceInfo;
 if EJ_GetInstanceInfo and app.GameBuildVersion >= 50000 then
-	local cache = app.CreateCache("instanceID");
-	local function CacheInfo(t, field)
-		local _t, id = cache.GetCached(t);
-		local name, lore, _, _, _, icon, _, link = EJ_GetInstanceInfo(id);
-		if name then _t.name = name; end
-		if lore then _t.lore = lore; end
-		if icon then _t.icon = icon; end
-		if link then _t.link = link; end
-		if field then return _t[field]; end
+	local cache = app.CreateCache("journalInstanceID");
+	-- Keep partial responses usable and retry missing fields on the next read.
+	local function CacheInfo(t, field, info)
+		local name, lore, _, _, _, icon, _, link = EJ_GetInstanceInfo(t.journalInstanceID);
+		if name and name ~= "" then info.name = name; end
+		if lore and lore ~= "" then info.lore = lore; end
+		if icon and icon ~= 0 and icon ~= "" then info.icon = icon; end
+		if link and link ~= "" then info.link = link; end
+		return info[field];
+	end
+	local function GetJournalField(t, field)
+		-- A retired raid can share its ATT key with a newer dungeon. Never
+		-- borrow that dungeon's entry or cache the map fallback as journal data.
+		local id = t.journalInstanceID;
+		if type(id) == "number" and id > 0 then
+			return cache.GetCachedField(t, field, CacheInfo);
+		end
 	end
 	local oldIconField = instanceFields.icon;
 	local oldNameField = instanceFields.name;
-	instanceFields.icon = function(t) return cache.GetCachedField(t, "icon", CacheInfo) or oldIconField(t); end;
-	instanceFields.name = function(t) return cache.GetCachedField(t, "name", CacheInfo) or oldNameField(t); end;
-	instanceFields.lore = function(t) return cache.GetCachedField(t, "lore", CacheInfo); end;
-	instanceFields.silentLink = function(t) return cache.GetCachedField(t, "link", CacheInfo); end;
+	instanceFields.icon = function(t) return GetJournalField(t, "icon") or oldIconField(t); end;
+	instanceFields.name = function(t) return GetJournalField(t, "name") or oldNameField(t); end;
+	instanceFields.lore = function(t) return GetJournalField(t, "lore"); end;
+	instanceFields.silentLink = function(t) return GetJournalField(t, "link"); end;
 end
 app.CreateInstance = app.CreateClass("Instance", "instanceID", instanceFields,
 "WithHeader", {
