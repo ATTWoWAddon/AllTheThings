@@ -607,7 +607,7 @@ for filterID,filterData in pairs({
 		constant = "MOUNT_EQUIPMENT",
 		text = {
 			-- #if AFTER 8.2.0
-			en = WOWAPI_GetItemSubClassInfo(13,0),
+			en = WOWAPI_GetItemSubClassInfo(15,6),	-- Miscellaneous > Mount Equipment
 			-- #else
 			en = "Mount Equipment",
 			tw = "坐騎裝備",
