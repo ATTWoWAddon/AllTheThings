@@ -53,6 +53,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(537, {	-- Shadowmoon Burial Grounds
+		journalInstanceID = 537,	-- Shadowmoon Burial Grounds
 		coord = { 31.91, 42.55, DRAENOR_SHADOWMOON_VALLEY },
 		maps = { 574, 575, 576 },
 		lvl = 100,
@@ -143,6 +144,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(537, {
+		-- journalInstanceID = 537,	-- Shadowmoon Burial Grounds (inherited from the main declaration)
 		q(34545),	-- Shadowmoon Burial Grounds Challenge Mode - Bronze Addition (Nth)
 		q(34528),	-- Shadowmoon Burial Grounds Challenge Mode - Consolation (Nth)
 		q(34547),	-- Shadowmoon Burial Grounds Challenge Mode - Gold Addition (Nth)

@@ -12,6 +12,7 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1202, {	-- Ruby Life Pools
+		journalInstanceID = 1202,	-- Ruby Life Pools
 		InRetailSeason=InRetailSeason,
 		coord = { 60.1, 75.7, THE_WAKING_SHORES },
 		maps = {

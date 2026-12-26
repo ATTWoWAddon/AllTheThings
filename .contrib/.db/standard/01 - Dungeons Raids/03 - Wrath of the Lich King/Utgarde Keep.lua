@@ -24,6 +24,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(285, {	-- Utgarde Keep
+		-- #if AFTER MOP
+		journalInstanceID = 285,	-- Utgarde Keep
+		-- #endif
 		mapID = UTGARDE_KEEP,
 		coord = { 58.2, 48.9, HOWLING_FJORD },
 		timeline = { ADDED_3_0_2 },
@@ -453,6 +456,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(285, {
+		-- journalInstanceID = 285,	-- Utgarde Keep (inherited from the main declaration)
 		q(35502),	-- Utgarde Keep Reward Quest - Normal completion
 		q(35512),	-- Utgarde Keep Reward Quest - Heroic completion
 	}),

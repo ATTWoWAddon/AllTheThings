@@ -287,6 +287,7 @@ InstanceHelper.ExtraLoots = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1307, {	-- The Voidspire
+		journalInstanceID = 1307,	-- The Voidspire
 		coord = { 45.4, 64.0, MAP.MIDNIGHT.VOIDSTORM },
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		maps = {
@@ -598,6 +599,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1307, {	-- The Voidspire
+		-- journalInstanceID = 1307,	-- The Voidspire (inherited from the main declaration)
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		groups = {
 			q(95535),	-- First kill of Crown of the Cosmos Normal
@@ -605,6 +607,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			q(95537),	-- First kill of Crown of the Cosmos Mythic
 		},
 	}),
+	-- journalInstanceID = 1307,	-- The Voidspire (inherited by the instance)
 	inst(1307, bubbleDown({	-- The Voidspire
 		isWeekly = true,
 	},{

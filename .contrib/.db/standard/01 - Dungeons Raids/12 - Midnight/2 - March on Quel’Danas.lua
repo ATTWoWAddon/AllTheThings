@@ -66,6 +66,7 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1308, {	-- March on Quel'Danas
+		journalInstanceID = 1308,	-- March on Quel'Danas
 		coord = { 52.6, 86.0, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		maps = {
@@ -235,6 +236,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1308, {	-- March on Quel'Danas
+		-- journalInstanceID = 1308,	-- March on Quel'Danas (inherited from the main declaration)
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		groups = {
 			q(95538),	-- First kill of Midnight Falls Normal
@@ -242,6 +244,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			q(95540),	-- First kill of Midnight Falls Mythic
 		},
 	}),
+	-- journalInstanceID = 1308,	-- March on Quel'Danas (inherited by the instance)
 	inst(1308, bubbleDown({	-- March on Quel'Danas
 		isWeekly = true,
 	},{

@@ -91,6 +91,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_RISE_OF_THE_ZANDALARI, inst(76, {	-- Zul'Gurub
+		journalInstanceID = 76,	-- Zul'Gurub (Cataclysm dungeon)
 		mapID = ZULGURUB,
 		coord = { 72.0, 32.9, NORTHERN_STRANGLETHORN },	-- Zul'Gurub
 		_drop = { "isRaid" },	-- prevent merging isRaid from Classic version
@@ -958,6 +959,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(76, {
+		journalInstanceID = 76,	-- Zul'Gurub dungeon completion (same ATT key as the old raid)
 		_drop = { "isRaid" },	-- prevent merging isRaid from Classic version
 		groups = {
 			q(35411),	-- Zul'Gurub Reward Quest - Heroic completion

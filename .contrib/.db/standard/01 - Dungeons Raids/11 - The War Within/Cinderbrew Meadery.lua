@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1272, {	-- Cinderbrew Meadery
+		journalInstanceID = 1272,	-- Cinderbrew Meadery
 		coord = { 76.6, 43.8, ISLE_OF_DORN },
 		maps = { 2335 },	-- Cinderbrew Meadery
 		groups = {

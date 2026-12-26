@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(900, {	-- Cathedral of Eternal Night
+		journalInstanceID = 900,	-- Cathedral of Eternal Night
 		coord = { 64.7, 16.6, BROKEN_SHORE },
 		timeline = { ADDED_7_2_0 },
 		maps = { 845, 846, 847, 848, 849 },

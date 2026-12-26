@@ -23,6 +23,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(282, {	-- The Oculus
+		-- #if AFTER MOP
+		journalInstanceID = 282,	-- The Oculus
+		-- #endif
 		mapID = THE_OCULUS,
 		coord = { 28.1, 28.1, BOREAN_TUNDRA },
 		timeline = { ADDED_3_0_2 },
@@ -517,6 +520,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(282, {
+		-- journalInstanceID = 282,	-- The Oculus (inherited from the main declaration)
 		q(35446),	-- The Oculus Reward Quest - Normal completion
 		q(35447),	-- The Oculus Reward Quest - Heroic completion
 	}),

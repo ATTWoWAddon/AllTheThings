@@ -32,6 +32,7 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1322, {	-- Altar of Fangs
+		journalInstanceID = 1322,	-- Altar of Fangs
 		InRetailSeason=InRetailSeason,
 		coord = { 47.2, 68.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 		timeline = { ADDED_12_1_0 },

@@ -6,6 +6,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(234, {	-- Razorfen Kraul
 		-- #if BEFORE MOP
 		lore = "Ten thousand years ago - during the War of the Ancients, the mighty demigod, Agamaggan, came forth to battle the Burning Legion. Though the colossal boar fell in combat, his actions helped save Azeroth from ruin. Yet over time, in the areas where his blood fell, massive thorn-ridden vines sprouted from the earth.\n\nThe quillboar - believed to be the mortal offspring of the mighty god, came to occupy these regions and hold them sacred. The heart of these thorn-colonies was known as the Razorfen. The great mass of Razorfen Kraul was conquered by the old crone, Charlga Razorflank. Under her rule, the shamanistic quillboar stage attacks on rival tribes as well as Horde villages. Some speculate that Charlga has even been negotiating with agents of the Scourge - aligning her unsuspecting tribe with the ranks of the Undead for some insidious purpose.",
+		-- #else
+		journalInstanceID = 234,	-- Razorfen Kraul
 		-- #endif
 		zoneTextAreaID = 491,	-- Razorfen Kraul
 		mapID = RAZORFEN_KRAUL,
@@ -494,6 +496,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(234, {
+		-- journalInstanceID = 234,	-- Razorfen Kraul (inherited from the main declaration)
 		q(35615),	-- Razorfen Kraul Reward Quest - Normal completion
 	}),
 }));

@@ -44,6 +44,9 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(760, {	-- Onyxia's Lair
+		-- #if RETAIL
+		journalInstanceID = 760,	-- Onyxia's Lair
+		-- #endif
 		lore = "Onyxia is the daughter of the mighty dragon Deathwing, and sister of the scheming Nefarian, Lord of Blackrock Spire.\n\nIt is said that Onyxia delights in corrupting the mortal races by meddling in their political affairs. To this end it is believed that she takes on various humanoid forms and uses her charm and power to influence delicate matters between the different races. Some believe that Onyxia has even assumed an alias once used by her father - the title of the royal House Prestor. When not meddling in mortal concerns, Onyxia resides in a fiery cave below the Dragonmurk, a dismal swamp located within Dustwallow Marsh. There she is guarded by her kin, the remaining members of the insidious black dragonflight.",
 		zoneTextAreaID = 2159,	-- Onyxia's Lair
 		-- #if BEFORE 3.0.2

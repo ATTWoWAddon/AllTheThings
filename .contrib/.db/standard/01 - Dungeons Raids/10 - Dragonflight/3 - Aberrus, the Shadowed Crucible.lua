@@ -307,6 +307,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1208, {	-- Aberrus, the Shadowed Crucible
+		journalInstanceID = 1208,	-- Aberrus, the Shadowed Crucible
 		coord = { 48.6, 10.2, ZARALEK_CAVERN },
 		timeline = { ADDED_10_1_0 },
 		maps = {
@@ -1045,6 +1046,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.DF, {
 	inst(1208, {	-- Aberrus, the Shadowed Crucible
+		-- journalInstanceID = 1208,	-- Aberrus, the Shadowed Crucible (inherited from the main declaration)
 		timeline = { ADDED_10_1_0 },
 		groups = {
 			-- Normal

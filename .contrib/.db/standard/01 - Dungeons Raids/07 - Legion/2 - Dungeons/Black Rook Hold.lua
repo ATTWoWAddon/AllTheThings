@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(740, {	-- Black Rook Hold
+		journalInstanceID = 740,	-- Black Rook Hold
 		coord = { 38.4, 50.8, VALSHARAH },
 		maps = { 751, 752, 753, 754, 755, 756 },
 		groups = {

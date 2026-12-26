@@ -21,6 +21,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(311, {	-- Scarlet Halls
+		-- #if AFTER MOP
+		journalInstanceID = 311,	-- Scarlet Halls
+		-- #endif
 		coord = { 78.0, 56.8, SCARLET_MONASTERY_ENTRANCE },
 		timeline = { ADDED_5_0_4 },
 		maps = { SCARLET_HALLS_TRAINING_GROUNDS, SCARLET_HALLS_ATHENAEUM },
@@ -325,6 +328,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(311, {
+			-- journalInstanceID = 311,	-- Scarlet Halls (inherited from the main declaration)
 			q(31636),	-- Scarlet Halls Challenge Mode - Bronze Addition (Nth)
 			q(31630),	-- Scarlet Halls Challenge Mode - Consolation (Nth)
 			q(31650),	-- Scarlet Halls Challenge Mode - Gold Addition (Nth)
@@ -333,6 +337,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(311, {
+			-- journalInstanceID = 311,	-- Scarlet Halls (inherited from the main declaration)
 			q(35606),	-- Scarlet Halls Reward Quest - Normal completion
 			q(35607),	-- Scarlet Halls - Bonus Objective Reward Quest - kill Armsmaster Harlan
 			q(35608),	-- Scarlet Halls Reward Quest - Heroic completion

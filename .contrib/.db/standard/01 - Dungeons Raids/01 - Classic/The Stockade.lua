@@ -6,6 +6,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(238, {	-- The Stockade
 		-- #if BEFORE MOP
 		lore = "The Stockade is a high-security prison complex, hidden beneath the canal district of Stormwind city. Presided over by Warden Thelwater, the Stockade is home to petty crooks, political insurgents, murderers and a score of the most dangerous criminals in the land. Recently, a prisoner-led revolt has resulted in a state of pandemonium within the stockade - where the guards have been driven out and the convicts roam free. Warden Thelwater has managed to escape the holding area and is currently enlisting brave thrill-seekers to venture into the prison and kill the uprising's mastermind - the cunning felon, Bazil Thredd.",
+		-- #else
+		journalInstanceID = 238,	-- The Stockade
 		-- #endif
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 717,	-- The Stockade
@@ -325,6 +327,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(238, {
+		-- journalInstanceID = 238,	-- The Stockade (inherited from the main declaration)
 		q(35288),	-- Stockade Reward Quest - Normal completion
 	}),
 }));

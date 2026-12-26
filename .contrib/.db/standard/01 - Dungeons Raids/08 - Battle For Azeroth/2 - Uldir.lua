@@ -188,6 +188,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1031, {	-- Uldir
+		journalInstanceID = 1031,	-- Uldir
 		timeline = { ADDED_8_0_1 },
 		maps = {
 			1148,	-- Ruin's Descent
@@ -477,6 +478,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1031, {	-- Uldir
+		-- journalInstanceID = 1031,	-- Uldir (inherited from the main declaration)
 		timeline = { ADDED_8_0_1 },
 		groups = {
 			q(53269),	-- killed Taloc the Corrupted in LFR

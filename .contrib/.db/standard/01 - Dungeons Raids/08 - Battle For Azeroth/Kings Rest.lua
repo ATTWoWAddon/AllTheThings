@@ -12,6 +12,7 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1041, {	-- Kings' Rest
+		journalInstanceID = 1041,	-- Kings' Rest
 		InRetailSeason=InRetailSeason,
 		coord = { 37.6, 39.4, ZULDAZAR },
 		maps = {

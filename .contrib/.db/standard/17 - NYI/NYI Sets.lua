@@ -4062,6 +4062,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 		-- 8.1.0
 		expansion(EXPANSION.BFA, patch(1,0), {
 			inst(1031, {	-- Uldir
+				-- journalInstanceID = 1031,	-- Inherited from 2 - Uldir.lua
 				timeline = { CREATED_8_1_0 },
 				groups = {
 					filter(CLOTH, {
@@ -4937,6 +4938,7 @@ root(ROOTS.NeverImplemented, n(SETS, {
 				}),
 			}),
 			inst(786, {	-- The Nighthold
+				-- journalInstanceID = 786,	-- Inherited from 3 The Nighthold.lua
 				cl(DEATHKNIGHT, {
 					i(180553),	-- Dreadwake Bonecage
 					i(180554),	-- Dreadwake Legplates

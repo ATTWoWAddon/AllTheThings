@@ -25,6 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE, inst(321, {	-- Mogu'shan Palace
+		journalInstanceID = 321,	-- Mogu'shan Palace
 		coord = { 80.5, 33.0, VALE_OF_ETERNAL_BLOSSOMS },
 		timeline = { ADDED_5_0_4 },
 		maps = {
@@ -330,6 +331,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(321, {
+			-- journalInstanceID = 321,	-- Mogu'shan Palace (inherited from the main declaration)
 			q(31634),	-- Mogu'shan Palace Challenge Mode - Bronze Addition (Nth)
 			q(31627),	-- Mogu'shan Palace Challenge Mode - Consolation (Nth)
 			q(31648),	-- Mogu'shan Palace Challenge Mode - Gold Addition (Nth)
@@ -338,6 +340,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(321, {
+			-- journalInstanceID = 321,	-- Mogu'shan Palace (inherited from the main declaration)
 			q(35318),	-- Mogu'shan Palace Reward Quest - Normal completion
 			q(35321),	-- Mogu'shan Palace Reward Quest - Heroic completion
 		}),

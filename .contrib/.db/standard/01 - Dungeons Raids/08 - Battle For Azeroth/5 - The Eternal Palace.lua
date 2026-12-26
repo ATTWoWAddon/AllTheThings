@@ -198,6 +198,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1179, {	-- The Eternal Palace
+		journalInstanceID = 1179,	-- The Eternal Palace
 		coord = { 50.5, 11.9, NAZJATAR },
 		timeline = { ADDED_8_2_0 },
 		maps = {
@@ -470,6 +471,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1179, {	-- The Eternal Palace
+		-- journalInstanceID = 1179,	-- The Eternal Palace (inherited from the main declaration)
 		timeline = { ADDED_8_2_0 },
 		groups = {
 			-- Aqueous Reliquary LootIDs (This is a guess ... have to determine which ID is for which difficulty, - sadidorf)

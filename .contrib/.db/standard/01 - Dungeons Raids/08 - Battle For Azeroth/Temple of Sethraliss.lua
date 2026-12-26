@@ -346,6 +346,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1030, {	-- Temple of Sethraliss
+		journalInstanceID = 1030,	-- Temple of Sethraliss
 		InRetailSeason=InRetailSeason,
 		coord = { 51.9, 25.4, VOLDUN },
 		maps = {

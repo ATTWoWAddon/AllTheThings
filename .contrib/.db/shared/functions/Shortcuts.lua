@@ -49,7 +49,8 @@
 ---@alias FactionID integer # Reputation faction ID.
 ---@alias UiMapID integer # UI map ID used for zones and coordinates.
 ---@alias MapID integer # Internal world or instance map ID.
----@alias JournalInstanceID integer # Encounter Journal instance ID.
+---@alias ATTInstanceID integer # Shared ATT instance key, also used when the client has no journal entry.
+---@alias JournalInstanceID integer # JournalInstance.ID identifies one dungeon, raid, or wing in the Encounter Journal.
 ---@alias FlightPathID integer # Flight path taxi node ID.
 ---@alias ExplorationID integer # Exploration area ID.
 ---@alias DifficultyID integer # Instance difficulty ID, including parser multi-difficulty IDs.
@@ -214,7 +215,8 @@
 ---@field mountID? MountID # Mount spell ID used by ATT.
 ---@field titleID? TitleID # Character title ID.
 ---@field recipeID? RecipeID # Crafting recipe spell ID.
----@field instanceID? JournalInstanceID # Encounter Journal instance ID.
+---@field instanceID? ATTInstanceID # Instance key used by inst() across flavours.
+---@field journalInstanceID? JournalInstanceID # Set on a dungeon or raid only in flavours that list it in the journal.
 ---@field savedInstanceID? MapID # Internal instance map ID used to look up saved lockouts.
 ---@field sharedLockout? boolean|integer # Shared instance lockout across non-LFR difficulties; normalized to `isLockoutShared` by the parser (data commonly uses `1`).
 ---@field firstcraftID? RecipeID # Recipe spell ID whose first craft is tracked.
@@ -383,9 +385,10 @@
 ---@field requireSkill? SkillID|ATTIgnoredValue # Required profession skill ID, or the parser ignore sentinel.
 ---@field _requireSkill? SkillID # Parser-side recipe profession requirement cache.
 
---- Encounter Journal dungeon or raid instance parser object with optional lockout metadata.
+--- Dungeon or raid instance with optional journal and lockout metadata.
 ---@class ATTInstanceObject: ATTObject
----@field instanceID JournalInstanceID # Encounter Journal instance ID represented by this object.
+---@field instanceID ATTInstanceID # Instance key supplied to inst().
+---@field journalInstanceID? JournalInstanceID # Wings can have different journal IDs even when they share a lockout map.
 ---@field savedInstanceID? MapID # Instance map ID used to look up the character's saved lockouts.
 
 --- Parser object tracking the first craft of a recipe, optionally through a completion quest.
@@ -2508,10 +2511,10 @@ salvagerecipe = function(recipeID, displayItemID, t)	-- This function helps buil
 	return item
 end
 
---- Creates an instance object for the specified Encounter Journal instance.
----@param id JournalInstanceID # Encounter Journal instance ID.
+--- Creates an instance by ATT key. Set journalInstanceID separately because the journal varies by flavour and version.
+---@param id ATTInstanceID # Shared instance key.
 ---@param t? ATTObject|ATTObjectArray # Optional object fields or an array of child objects.
----@return ATTInstanceObject # Instance object identified by its Encounter Journal instance ID.
+---@return ATTInstanceObject # Instance object identified by its ATT key.
 inst = function(id, t)									-- Create an INSTANCE Object
 	t = struct("instanceID", id, t);
 
@@ -3590,7 +3593,7 @@ battleground = function(mapID, g)						-- Create a BATTLEGROUND in the PvP heade
 	root(ROOTS.PVP, n(BATTLEGROUNDS, { m(mapID, g) }));
 end
 --- Registers an instance under the Instances root.
----@param instID JournalInstanceID # Instance journal ID.
+---@param instID ATTInstanceID # Shared instance key passed to inst().
 ---@param g? ATTObject|ATTObjectArray # Optional fields or child groups.
 instanceroot = function(instID, g)
 	root(ROOTS.Instances, inst(instID, g));

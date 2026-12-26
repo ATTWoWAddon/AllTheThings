@@ -29,6 +29,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(278, {	-- Pit of Saron
+		-- #if AFTER MOP
+		journalInstanceID = 278,	-- Pit of Saron
+		-- #endif
 		mapID = PIT_OF_SARON,
 		coord = { 52.3, 89.3, ICECROWN },
 		timeline = { ADDED_3_3_0 },
@@ -319,6 +322,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(278, {
+		-- journalInstanceID = 278,	-- Pit of Saron (inherited from the main declaration)
 		q(35438),	-- Pit of Saron Reward Quest - Normal completion
 		q(35440),	-- Pit of Saron Reward Quest - Heroic completion
 	}),

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1198, {	-- The Nokhud Offensive
+		journalInstanceID = 1198,	-- The Nokhud Offensive
 		coord = { 60.9, 39.1, OHNAHRAN_PLAINS },
 		maps = { 2093 },	-- The Nokhud Offensive
 		groups = {

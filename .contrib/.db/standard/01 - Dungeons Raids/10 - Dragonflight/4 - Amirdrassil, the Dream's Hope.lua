@@ -398,6 +398,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1207, {	-- Amirdrassil, the Dream's Hope
+		journalInstanceID = 1207,	-- Amirdrassil, the Dream's Hope
 		coord = { 27.3, 30.9, EMERALD_DREAM },
 		timeline = { ADDED_10_2_0 },
 		maps = {
@@ -1420,6 +1421,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.DF, {
 	inst(1207, {	-- Amirdrassil, the Dream's Hope
+		-- journalInstanceID = 1207,	-- Amirdrassil, the Dream's Hope (inherited from the main declaration)
 		timeline = { ADDED_10_2_0 },
 		groups = {
 			-- Normal

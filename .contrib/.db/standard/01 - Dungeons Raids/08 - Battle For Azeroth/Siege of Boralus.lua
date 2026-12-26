@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1023, {	-- Siege of Boralus
+		journalInstanceID = 1023,	-- Siege of Boralus
 		coords = {
 			{ 72.2, 15.5, BORALUS },	-- Alliance
 			{ 88.2, 50.9, TIRAGARDE_SOUND },	-- Horde

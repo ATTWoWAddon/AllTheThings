@@ -86,6 +86,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(861, {	-- Trial of Valor
+		journalInstanceID = 861,	-- Trial of Valor
 		coord = { 70.4, 69.4, STORMHEIM },
 		timeline = { ADDED_7_1_0 },
 		maps = { 806, 807, 808 },
@@ -247,6 +248,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(861, {	-- Trial of Valor
+		-- journalInstanceID = 861,	-- Trial of Valor (inherited from the main declaration)
 		timeline = { ADDED_7_1_5 },
 		groups = {
 			q(46661),	-- Odyn LFR

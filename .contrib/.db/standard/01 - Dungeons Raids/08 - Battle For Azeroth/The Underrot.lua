@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1022, {	-- The Underrot
+		journalInstanceID = 1022,	-- The Underrot
 		coord = { 51.6, 65.3, NAZMIR },
 		maps = {
 			1041,	-- The Underot

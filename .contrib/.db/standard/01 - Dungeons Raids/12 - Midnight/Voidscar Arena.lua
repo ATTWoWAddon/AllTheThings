@@ -32,6 +32,7 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1313, {	-- Voidscar Arena
+		journalInstanceID = 1313,	-- Voidscar Arena
 		InRetailSeason=InRetailSeason,
 		coord = { 53.7, 34.8, MAP.MIDNIGHT.VOIDSTORM },
 		timeline = { ADDED_12_0_1_LAUNCH },

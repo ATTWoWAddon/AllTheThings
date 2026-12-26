@@ -30,6 +30,7 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1311, {	-- Den of Nalorakk
+		journalInstanceID = 1311,	-- Den of Nalorakk
 		InRetailSeason=InRetailSeason,
 		coord = { 30.0, 84.5, MAP.MIDNIGHT.ZULAMAN },
 		timeline = { ADDED_12_0_1_LAUNCH },

@@ -25,6 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(66, {	-- Blackrock Caverns
+		journalInstanceID = 66,	-- Blackrock Caverns
 		mapID = 283,
 		coord = { 71.77, 52.98, BLACKROCK_MOUNTAIN_LEVEL2 },
 		timeline = { ADDED_4_0_3 },
@@ -416,6 +417,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(66, {
+		-- journalInstanceID = 66,	-- Blackrock Caverns (inherited from the main declaration)
 		q(35348),	-- Blackrock Caverns Reward Quest
 		q(35351),	-- Blackrock Caverns Reward Quest
 		q(35349),	-- Blackrock Caverns Bonus Reward

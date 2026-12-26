@@ -3421,7 +3421,7 @@ i(23067,{b=1,c={3},f=52,lvl=60,q=4,u=2}),
 i(23059,{b=1,c={1},f=52,lvl=60,q=4,u=2}),
 i(23064,{b=1,c={11},f=52,lvl=60,q=4,u=2}),
 i(23065,{b=1,c={7},f=52,lvl=60,q=4,u=2})}})}})}})}}),
-inst(227,{coords={630142001400,630165001100},lvl=19,maps={221,222,223},savedInstanceID=48,g={
+inst(227,{coords={630142001400,630165001100},journalInstanceID=227,lvl=19,maps={221,222,223},savedInstanceID=48,g={
 h(-63,{
 s(117335,1454,{f=21,lvl=20,q=3}),
 s(118740,3414,{f=23,lvl=20,q=3}),
@@ -3548,7 +3548,7 @@ gach(5041,{awp=40003}),
 s(121636,6909,{b=1,f=26,lvl=20,q=3}),
 s(121638,6911,{b=1,f=5,loc=45,lvl=20,q=3}),
 s(121637,6910,{b=1,f=4,loc=46,lvl=20,q=3})}})}}),
-inst(228,{coords=350390601812,description="The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",lvl=42,mapID=242,maps={243},savedInstanceID=230,g={
+inst(228,{coords=350390601812,description="The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",journalInstanceID=228,lvl=42,mapID=242,maps={243},savedInstanceID=230,g={
 h(-31,{
 faction(59,{maps={32},OnTooltip=_.OnTooltipDB.ThoriumBrotherhood})}),
 h(-45,{
@@ -4125,7 +4125,7 @@ s(132606,22207,{b=1,f=6,loc=45,lvl=51,phase=15,q=3}),
 i(11934,{b=1,f=52,lvl=51,q=3}),
 i(11815,{b=1,f=53,lvl=51,q=3}),
 i(12033,{q=1})}})})}}),
-inst(229,{lvl=50,maps={250,251,252,253,254,255},savedInstanceID=229,zoneTextAreaID=1583,g={
+inst(229,{journalInstanceID=229,lvl=50,maps={250,251,252,253,254,255},savedInstanceID=229,zoneTextAreaID=1583,g={
 h(-45,{
 q(27470,{awp=40003,coords=320381002690,isBreadcrumb=1,lvl=57,nextQuests={27440,27444,27445},qg=14625}),
 q(6601,{coords=700568008740,lvl=55,maps={66},qg=10321,qi=16888,r=1,rwp=40003,sourceQuest=6585,u=2}),
@@ -4574,7 +4574,7 @@ s(132668,22269,{b=1,f=3,lvl=55,phase=15,q=3}),
 s(125469,13142,{b=1,f=7,loc=45,lvl=55,q=3}),
 i(13098,{b=1,f=52,lvl=55,q=3}),
 i(22268,{b=1,f=53,lvl=55,phase=15,q=3})}})})}}),
-inst(63,{coords={520426007180,550256005100},lvl=10,mapID=291,maps={292},savedInstanceID=36,zoneTextAreaID=1581,g={
+inst(63,{coords={520426007180,550256005100},journalInstanceID=63,lvl=10,mapID=291,maps={292},savedInstanceID=36,zoneTextAreaID=1581,g={
 h(-45,{
 q(168,{coords=840702004080,lvl=14,qg=656,r=2,rwp=40003,u=2,g={
 qo(1,{providers={{"i",1894}},u=2}),
@@ -4760,7 +4760,7 @@ h(-66,{awp=40003,phase=41,g={
 e(95,{npcID=49541,g={
 ach(41146,{
 crit(71209,{achID=41148,awp=40200,id=5})})}})}}))}}),
-inst(230,{awp=10200,lvl=44,maps={234,240},phase=1101,savedInstanceID=429,g={
+inst(230,{awp=10200,journalInstanceID=230,lvl=44,maps={234,240},phase=1101,savedInstanceID=429,g={
 h(-12,{
 ach(5788,{maps={236,237,238},minReputation={809,42000},rwp=40003,u=2}),
 ach(644,{maps={235,236,237,238,239},g={
@@ -5156,7 +5156,7 @@ s(129323,18375,{b=1,f=5,loc=43,lvl=40,q=3}),
 s(129328,18380,{b=1,f=7,loc=46,lvl=40,q=3}),
 s(129326,18378,{b=1,f=6,loc=46,lvl=40,q=3}),
 i(18395,{b=1,f=52,lvl=40,q=3})}})}})}}),
-inst(231,{coords=300301007460,description="Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern Stranglethorn.",lvl=19,mapID=226,maps={227,228,229},savedInstanceID=90,g={
+inst(231,{coords=300301007460,description="Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern Stranglethorn.",journalInstanceID=231,lvl=19,mapID=226,maps={227,228,229},savedInstanceID=90,g={
 h(-63,{
 s(122938,9510,{crs={6228,6235,7079,7800},f=6,loc=47,lvl=24,q=3}),
 s(193798,5108,{cr=6212,f=5,loc=42,lvl=27,q=1}),
@@ -5324,7 +5324,7 @@ r(15628,{b=1,itemID=11828,learnedAt=205,q=2,requireSkill=202}),
 r(3960,{itemID=4414,learnedAt=165,q=2,requireSkill=202}),
 r(3940,{itemID=4410,learnedAt=120,q=2,requireSkill=202}),
 r(3933,{itemID=4409,learnedAt=100,q=2,requireSkill=202})}})}}),
-inst(232,{coords=660357005550,lvl=30,mapID=280,maps={67,68,281},savedInstanceID=349,zoneTextAreaID=2100,g={
+inst(232,{coords=660357005550,journalInstanceID=232,lvl=30,mapID=280,maps={67,68,281},savedInstanceID=349,zoneTextAreaID=2100,g={
 h(-45,{
 q(27697,{awp=40003,lvl=32,qg=12238,g={
 qo(1,{providers={{"n",12236}}})}}),
@@ -5433,7 +5433,7 @@ i(17707,{b=1,f=51,lvl=34,q=3}),
 s(128974,17714,{b=1,f=6,loc=43,lvl=34,q=3}),
 s(128971,17711,{b=1,f=6,loc=46,lvl=34,q=3}),
 i(17713,{b=1,f=52,lvl=34,q=3})}})}})}}),
-inst(226,{coords=860525205783,lvl=13,mapID=213,savedInstanceID=389,g={
+inst(226,{coords=860525205783,journalInstanceID=226,lvl=13,mapID=213,savedInstanceID=389,g={
 h(-45,{
 q(30998,{awp=50004,lvl=15,qg=61823,r=2,g={
 qo(1,{crs={61412,61666,61672,61678,61705},providers={{"i",82605}}})}}),
@@ -5542,7 +5542,7 @@ gach(5038),
 s(269409,82888,{b=1,f=28,lvl=13,q=3}),
 s(269405,82883,{b=1,f=25,lvl=13,q=3}),
 s(269408,82886,{b=1,f=6,loc=47,lvl=13,q=3})}})}}),
-inst(233,{coords=640435002520,lvl=35,mapID=300,savedInstanceID=129,zoneTextAreaID=722,g={
+inst(233,{coords=640435002520,journalInstanceID=233,lvl=35,mapID=300,savedInstanceID=129,zoneTextAreaID=722,g={
 h(-45,{
 q(6626,{coords=100490009400,lvl=28,qg=12866,rwp=40003,u=2,g={
 qo(1,{providers={{"n",7873}},u=2}),
@@ -5630,7 +5630,7 @@ s(123962,10763,{b=1,f=7,loc=40,lvl=40,q=3}),
 s(123963,10764,{b=1,f=6,loc=42,lvl=40,q=3}),
 s(123961,10762,{b=1,f=4,loc=42,lvl=40,q=3}),
 s(123964,10765,{b=1,f=5,loc=44,lvl=40,q=3})}})}}),
-inst(234,{coords=1990410009460,lvl=25,mapID=301,savedInstanceID=47,zoneTextAreaID=491,g={
+inst(234,{coords=1990410009460,journalInstanceID=234,lvl=25,mapID=301,savedInstanceID=47,zoneTextAreaID=491,g={
 h(-45,{
 q(1102,{coords=880362005980,lvl=29,qg=4451,r=1,rwp=40003,u=2,g={
 qo(1,{providers={{"i",5793}},u=2}),
@@ -5729,7 +5729,7 @@ i(49205,{awp=30300,b=1,lvl=28,q=1,rwp=40003,u=2}),
 s(121489,6692,{b=1,f=21,lvl=30,q=3}),
 s(121491,6694,{b=1,f=8,lvl=30,q=3}),
 i(6693,{b=1,f=52,lvl=30,q=3})}})}}),
-inst(311,{awp=50004,coords=190780005680,lvl=21,maps={431,432},savedInstanceID=1001,g={
+inst(311,{awp=50004,coords=190780005680,journalInstanceID=311,lvl=21,maps={431,432},savedInstanceID=1001,g={
 d(102,{difficulties={1,2},g={
 e(654,{npcID=58632,g={
 s(133591,23192,{awp=50300,b=1,f=9,q=2})}}),
@@ -5871,7 +5871,7 @@ i(105082,{b=1,f=53,lvl=90,phase=5401,q=4}),
 i(104938,{b=1,f=52,lvl=90,phase=5401,q=4}),
 i(105109,{b=1,f=53,lvl=90,phase=5401,q=4}),
 s(283780,105064,{b=1,f=6,loc=43,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(316,{coords=190692002490,lvl=28,maps={302,303,304,305,435,436,805},savedInstanceID=1004,g={
+inst(316,{coords=190692002490,journalInstanceID=316,lvl=28,maps={302,303,304,305,435,436,805},savedInstanceID=1004,g={
 h(-361,{rwp=50004,u=2,g={
 h(-45,{u=2,g={
 q(26972,{awp=40003,lvl=26,qg=44728,r=2,sourceQuest=26982,u=2,g={
@@ -6206,7 +6206,7 @@ i(99669,{b=1,c={2,5,9},lvl=90,phase=5401,q=4}),
 i(99670,{b=1,c={1,3,7,10},lvl=90,phase=5401,q=4}),
 s(283670,104930,{b=1,f=7,loc=47,lvl=90,phase=5401,q=4}),
 s(283843,105146,{b=1,f=22,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(246,{coords=220690707296,lvl=33,mapID=476,maps={477,478,479},savedInstanceID=1007,g={
+inst(246,{coords=220690707296,journalInstanceID=246,lvl=33,mapID=476,maps={477,478,479},savedInstanceID=1007,g={
 h(-648,{mapID=306,maps={307,308,309},g={
 h(-12,{awp=40003,rwp=50004,u=2,g={
 gach(5054,{u=2})}}),
@@ -6661,7 +6661,7 @@ i(105111,{b=1,f=53,lvl=90,phase=5401,q=4}),
 s(283759,105039,{b=1,f=4,loc=47,lvl=90,phase=5401,q=4}),
 i(104967,{b=1,f=51,lvl=90,phase=5401,q=4}),
 s(283738,105012,{b=1,f=7,loc=43,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(64,{coords=210447906782,lvl=14,maps={310,311,312,313,314,315,316},savedInstanceID=33,zoneTextAreaID=209,g={
+inst(64,{coords=210447906782,journalInstanceID=64,lvl=14,maps={310,311,312,313,314,315,316},savedInstanceID=33,zoneTextAreaID=209,g={
 h(-45,{
 q(27355,{awp=40003,c={9},coords=840394008480,lvl=20,qg=461,r=2,sourceQuest=27272,g={
 qo(1,{providers={{"i",60882}}}),
@@ -6992,7 +6992,7 @@ h(-66,{awp=40003,lvl=85,phase=41,g={
 e(100,{npcID=46964,g={
 ach(41147,{
 crit(71212,{achID=41148,awp=40200,id=8})})}})}}))}}),
-inst(236,{lvl=37,savedInstanceID=329,zoneTextAreaID=2017,g={
+inst(236,{journalInstanceID=236,lvl=37,savedInstanceID=329,zoneTextAreaID=2017,g={
 h(-12,{
 ach(646,{providers={{"n",10813}},g={
 crit(3957,{achID=1283,awp=30002,id=20})}}),
@@ -7291,7 +7291,7 @@ s(128437,16728,{b=1,f=7,loc=46,lvl=56,q=3,u=2}),
 s(128396,16687,{b=1,f=4,loc=46,lvl=56,q=3,u=2}),
 s(128418,16709,{b=1,f=5,loc=46,lvl=56,q=3,u=2}),
 s(128428,16719,{b=1,f=5,loc=46,lvl=56,q=3,u=2})}})}})}}),
-inst(238,{coords=840505006650,lvl=15,mapID=225,savedInstanceID=34,g={
+inst(238,{coords=840505006650,journalInstanceID=238,lvl=15,mapID=225,savedInstanceID=34,g={
 h(-45,{
 q(389,{coords=840577004790,lvl=16,qg=1646,r=2,rwp=40001,sourceQuest=373,u=2}),
 q(27737,{awp=40003,lvl=20,qg=46410,r=2,g={
@@ -7356,7 +7356,7 @@ gach(5042,{awp=40003}),
 s(117613,1959,{b=1,f=22,lvl=20,q=3}),
 s(117596,1934,{b=1,f=5,loc=46,lvl=20,q=3}),
 s(117771,2168,{b=1,f=4,loc=47,lvl=20,q=3})}})}}),
-inst(237,{coords=510760004520,lvl=45,mapID=220,savedInstanceID=109,g={
+inst(237,{coords=510760004520,journalInstanceID=237,lvl=45,mapID=220,savedInstanceID=109,g={
 h(-45,{
 q(9053,{c={11},coords=780716007600,lvl=50,phase=14,qg=9619,rwp=40003,sourceQuest=9051,u=2,g={
 qo(1,{providers={{"i",22444}},u=2}),
@@ -7533,7 +7533,7 @@ s(124026,10836,{b=1,f=27,lvl=50,q=3}),
 s(124025,10835,{b=1,f=8,lvl=50,q=3}),
 s(124023,10833,{b=1,f=6,loc=40,lvl=50,q=3}),
 i(10829,{b=1,f=51,lvl=50,q=3})}})}}),
-inst(239,{coords={150607003740,160366002940},lvl=35,mapID=230,maps={16,231},savedInstanceID=70,g={
+inst(239,{coords={150607003740,160366002940},journalInstanceID=239,lvl=35,mapID=230,maps={16,231},savedInstanceID=70,g={
 h(-44,{
 prof(333,{
 n(11073,{description="To get the Annora to spawn, you'll have to kill all scorpions first."})})}),
@@ -7721,7 +7721,7 @@ i(7672,{q=1}),
 s(122861,9418,{b=1,f=26,lvl=35,q=3}),
 s(122857,9413,{b=1,f=24,lvl=35,q=3}),
 i(11118,{b=1,f=52,lvl=35,q=3})}})}}),
-inst(240,{coords=110552006610,lvl=12,mapID=279,savedInstanceID=43,g={
+inst(240,{coords=110552006610,journalInstanceID=240,lvl=12,mapID=279,savedInstanceID=43,g={
 h(-45,{
 q(26870,{awp=40003,lvl=15,qg=5768,g={
 qo(1,{providers={{"n",3669}}}),
@@ -7827,7 +7827,7 @@ i(10441,{b=1,lvl=15,q=1}),
 s(121269,6461,{b=1,f=4,loc=41,lvl=16,q=3}),
 s(121428,6627,{b=1,f=6,loc=42,lvl=16,q=3}),
 i(6463,{b=1,f=52,lvl=20,q=3})}})}}),
-inst(241,{coords=710392002130,lvl=39,mapID=219,savedInstanceID=209,zoneTextAreaID=978,g={
+inst(241,{coords=710392002130,journalInstanceID=241,lvl=39,mapID=219,savedInstanceID=209,zoneTextAreaID=978,g={
 h(-45,{
 q(27070,{awp=40003,lvl=44,qg=7407,g={
 qo(1,{providers={{"i",9234}}}),
@@ -9416,7 +9416,7 @@ s(144298,34341,{b=1,f=7,loc=44,lvl=70,q=4}),
 s(144301,34344,{b=1,f=4,loc=44,lvl=70,q=4}),
 s(144299,34342,{b=1,f=4,loc=44,lvl=70,q=4}),
 s(144300,34343,{b=1,f=6,loc=44,lvl=70,q=4})}})}}),
-inst(247,{coords=1080343406561,lore="Auchenai Crypts is the main seat of power for the Auchenai - a renegade religious sect of draenei led by the Exarch Maladaar. The crypts are populated by these draenei and the unliving creatures they have summoned. The most important remains interred within the crypt are those of D'ore, one of the naaru. D'ore perished in the collision that brought Oshu'gun (and the draenei) to Draenor. In death, D'ore entered its void stage. The dark energies exuded by this phenomenon resulted, directly or indirectly, in the evils that have since befallen the crypts.",lvl=62,maps={256,257},savedInstanceID=558,g={
+inst(247,{coords=1080343406561,journalInstanceID=247,lore="Auchenai Crypts is the main seat of power for the Auchenai - a renegade religious sect of draenei led by the Exarch Maladaar. The crypts are populated by these draenei and the unliving creatures they have summoned. The most important remains interred within the crypt are those of D'ore, one of the naaru. D'ore perished in the collision that brought Oshu'gun (and the draenei) to Draenor. In death, D'ore entered its void stage. The dark energies exuded by this phenomenon resulted, directly or indirectly, in the evils that have since befallen the crypts.",lvl=62,maps={256,257},savedInstanceID=558,g={
 h(-45,{
 q(10167,{coords=1110539004480,lvl=66,qg=18481,r=1,sourceQuest=10102,g={
 qo(1,{providers={{"n",18373}}})}}),
@@ -9498,7 +9498,7 @@ s(138614,28268,{b=1,f=5,loc=44,lvl=68,modID=2,q=3}),
 s(138284,27937,{b=1,f=23,lvl=68,modID=2,q=3}),
 s(138144,27797,{b=1,f=5,loc=41,lvl=70,modID=2,q=3}),
 s(138223,27876,{b=1,f=23,lvl=70,modID=2,q=3})}})}})}})}}),
-inst(248,{coords=1000476505357,lore="Hellfire Ramparts make up the first wing of Hellfire Citadel. The citadel itself sits in the center of the zone, in the middle of a broken-up wall that divided the zone before the conflict began. The Ramparts takes place atop this wall along the sides of the citadel.",lvl=57,mapID=347,savedInstanceID=543,g={
+inst(248,{coords=1000476505357,journalInstanceID=248,lore="Hellfire Ramparts make up the first wing of Hellfire Citadel. The citadel itself sits in the center of the zone, in the middle of a broken-up wall that divided the zone before the conflict began. The Ramparts takes place atop this wall along the sides of the citadel.",lvl=57,mapID=347,savedInstanceID=543,g={
 h(-45,{
 q(9587,{lvl=59,maps={100},qs=23890,r=2,rwp=40300,u=2}),
 q(9588,{lvl=59,maps={100},qs=23892,r=1,rwp=40300,u=2}),
@@ -9628,7 +9628,7 @@ s(139610,29264,{b=1,f=5,loc=45,lvl=70,modID=2,q=4}),
 s(137806,27459,{b=1,f=7,loc=43,lvl=70,modID=2,q=3}),
 s(137801,27454,{b=1,f=6,loc=41,lvl=70,modID=2,q=3}),
 s(142423,32077,{b=1,f=6,loc=44,lvl=70,modID=2,q=4})}})}})}}),
-inst(249,{awp=20400,coords=1220612303094,lore="Situated on a ridge in northeastern Quel'Danas, Magisters' Terrace serves as a convenient base for Kael'thas and his underlings as they assist the proceedings in the Sunwell Plateau. Kael'thas stands poised to desecrate the ancient lands of his people with an incomparable evil. Should he succeed, the Legion's darkness will rapidly spread to all corners of Azeroth, extinguishing everything in its path.",lvl=65,maps={348,349},phase=21,savedInstanceID=585,g={
+inst(249,{awp=20400,coords=1220612303094,journalInstanceID=249,lore="Situated on a ridge in northeastern Quel'Danas, Magisters' Terrace serves as a convenient base for Kael'thas and his underlings as they assist the proceedings in the Sunwell Plateau. Kael'thas stands poised to desecrate the ancient lands of his people with an incomparable evil. Should he succeed, the Legion's darkness will rapidly spread to all corners of Azeroth, extinguishing everything in its path.",lvl=65,maps={348,349},phase=21,savedInstanceID=585,g={
 h(-45,{
 q(29686,{awp=40300,lvl=68,qg=55007,g={
 qo(1,{providers={{"i",73084}}})}}),
@@ -9747,7 +9747,7 @@ s(144560,34610,{b=1,f=4,loc=42,lvl=70,modID=2,q=4}),
 s(144563,34613,{b=1,f=5,loc=41,lvl=70,modID=2,q=4}),
 mnt(46628,{b=1,itemID=35513,lvl=40,q=4}),
 s(144564,34614,{b=1,f=6,loc=42,lvl=70,modID=2,q=4})}})}})}}),
-inst(250,{coords=1080396305767,lore="Its inhabitants are mostly ethereals opposing the Consortium. The ethereals of the Consortium cannot enter due to the anti-ethereal wards set by Nexus-Prince Shaffar; they have attempted to breach the gates with little success, but have still tested whether or not their efforts worked - often resulting in the spontaneous combustion (for lack of a better term) of the ethereal tester sent through the gate. According to the Consortium, the ethereals in the Mana-Tombs are robbing it blind and if you wish to do business with them, you'll have to aid in taking out the competition.",lvl=61,mapID=272,savedInstanceID=557,g={
+inst(250,{coords=1080396305767,journalInstanceID=250,lore="Its inhabitants are mostly ethereals opposing the Consortium. The ethereals of the Consortium cannot enter due to the anti-ethereal wards set by Nexus-Prince Shaffar; they have attempted to breach the gates with little success, but have still tested whether or not their efforts worked - often resulting in the spontaneous combustion (for lack of a better term) of the ethereal tester sent through the gate. According to the Consortium, the ethereals in the Mana-Tombs are robbing it blind and if you wish to do business with them, you'll have to aid in taking out the competition.",lvl=61,mapID=272,savedInstanceID=557,g={
 h(-45,{
 q(29583,{awp=40300,coords=1080576005360,isBreadcrumb=1,lvl=64,qg=21400,r=2}),
 q(29582,{awp=40300,coords=1080498004530,isBreadcrumb=1,lvl=64,qg=19606,r=1}),
@@ -9874,7 +9874,7 @@ s(142428,32082,{b=1,f=8,lvl=70,modID=2,q=4}),
 i(27828,{b=1,f=53,lvl=70,modID=2,q=3}),
 s(138746,28400,{b=1,f=25,lvl=70,modID=2,q=3}),
 s(138184,27837,{b=1,f=5,loc=46,lvl=70,modID=2,q=3})}})}})}}),
-inst(251,{coords=750268003680,description="This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",lore="Old Hillsbrad Foothills is one of the timeways accessible in the Caverns of Time. The setting is seven years before WoW's present, to when the future Warchief Thrall was a slave of Aedelas Blackmoore, master of Durnholde Keep. The questing involves helping Thrall escape. The instance area in question spans from Southshore (where familiar personalities of WoW present can be found) to Tarren Mill.",lvl=63,mapID=274,savedInstanceID=560,g={
+inst(251,{coords=750268003680,description="This is an event-triggered dungeon with the following steps:\n\n1. Talk to Erozion at the beginning of the dungeon to obtain a Pack of Incendiary Bombs.\n\n2. Traverse to the internment camps in Durnholde Keep and interact with a barrel in each building to start a fire and summon the first boss Lieutenant Drake.\n\n3. Find Thrall in the basement of the keep and follow him for the remainder of the dungeon.",journalInstanceID=251,lore="Old Hillsbrad Foothills is one of the timeways accessible in the Caverns of Time. The setting is seven years before WoW's present, to when the future Warchief Thrall was a slave of Aedelas Blackmoore, master of Durnholde Keep. The questing involves helping Thrall escape. The instance area in question spans from Southshore (where familiar personalities of WoW present can be found) to Tarren Mill.",lvl=63,mapID=274,savedInstanceID=560,g={
 h(-45,{
 q(10284,{lvl=66,qg=17876,rwp=40300,sourceQuest=10283,u=2}),
 q(29599,{awp=40300,lvl=64,qg=17876,sourceQuest=29598,g={
@@ -9994,7 +9994,7 @@ s(138572,28226,{b=1,f=20,lvl=70,modID=2,q=3}),
 s(138570,28224,{b=1,f=5,loc=40,lvl=70,modID=2,q=3}),
 s(138690,28344,{b=1,f=6,loc=41,lvl=70,modID=2,q=3}),
 s(140880,30534,{b=1,f=6,loc=46,lvl=70,modID=2,q=4})}})}})}}),
-inst(252,{coords=1080449306561,lore="Sethekk Halls is populated by renegade arakkoa and led by the insane Talon King Ikiss. The Sethekk are renegades who broke away from Skettis at the insistence of Ikiss and Darkweaver Syth, and believe themselves to be the true servants of the mysterious master of all arakkoa. When Auchindoun exploded due to the summoning of Murmur in the Shadow Labyrinth, Ikiss and Syth led their followers to Auchindoun, believing this to be a sign of their master's return. There they remain, still searching for the master in the temple's ruins.",lvl=63,maps={258,259},savedInstanceID=556,g={
+inst(252,{coords=1080449306561,journalInstanceID=252,lore="Sethekk Halls is populated by renegade arakkoa and led by the insane Talon King Ikiss. The Sethekk are renegades who broke away from Skettis at the insistence of Ikiss and Darkweaver Syth, and believe themselves to be the true servants of the mysterious master of all arakkoa. When Auchindoun exploded due to the summoning of Murmur in the Shadow Labyrinth, Ikiss and Syth led their followers to Auchindoun, believing this to be a sign of their master's return. There they remain, still searching for the master in the temple's ruins.",lvl=63,maps={258,259},savedInstanceID=556,g={
 h(-45,{
 q(10097,{coords=1080441006500,lvl=65,qg=18933,rwp=40300,sourceQuest=10180,u=2,g={
 qo(1,{providers={{"n",18472}},u=2}),
@@ -10090,7 +10090,7 @@ i(23572,{modID=2,phase=17,q=3}),
 s(142419,32073,{b=1,f=7,loc=41,lvl=70,modID=2,q=4}),
 s(139701,29355,{b=1,f=28,lvl=70,modID=2,q=4}),
 i(33834,{q=1})}})}})}}),
-inst(253,{coords=1080396307355,lore="Auchindoun is a former draenei holy site and Horde fortress in the middle of the Bone Wastes in Outland's Terokkar Forest. It was a hallowed ground until the Shadow Council took over, summoned an extremely powerful demon as old as time itself, and destroyed half of Terokkar Forest in the process. Different factions now vie for power in this magical spot: Ethereals suck the arcane energy from the Mana-Tombs, the Burning Legion harvests souls inside the Auchenai Crypts, arakkoa zealots work dark magic in the Sethekk Halls, and the Shadow Council plots its domination of Outland from within the Shadow Labyrinth.",lvl=65,mapID=260,savedInstanceID=555,g={
+inst(253,{coords=1080396307355,journalInstanceID=253,lore="Auchindoun is a former draenei holy site and Horde fortress in the middle of the Bone Wastes in Outland's Terokkar Forest. It was a hallowed ground until the Shadow Council took over, summoned an extremely powerful demon as old as time itself, and destroyed half of Terokkar Forest in the process. Different factions now vie for power in this magical spot: Ethereals suck the arcane energy from the Mana-Tombs, the Burning Legion harvests souls inside the Auchenai Crypts, arakkoa zealots work dark magic in the Sethekk Halls, and the Shadow Council plots its domination of Outland from within the Shadow Labyrinth.",lvl=65,mapID=260,savedInstanceID=555,g={
 h(-45,{
 q(29645,{awp=40300,lvl=67,qg=54890,g={
 qo(1,{providers={{"n",18794}}}),
@@ -10199,7 +10199,7 @@ s(139703,29357,{b=1,f=5,loc=44,lvl=70,modID=2,q=4}),
 i(33840,{q=1}),
 i(23572,{modID=2,phase=17,q=3}),
 s(139699,29353,{b=1,f=23,lvl=70,modID=2,q=4})}})}})}}),
-inst(254,{coords=1090744205772,lore="The Arcatraz is a prison where the naaru jailed the most terrifying and dangerous creatures they encountered on their journeys. When Kael'thas and his followers took the Keep, he sent a warden and guards to the Arcatraz. Kael's blood elves, however, were corruptible and the prisoners have begun to break free...",lvl=65,maps={269,270,271},savedInstanceID=552,g={
+inst(254,{coords=1090744205772,journalInstanceID=254,lore="The Arcatraz is a prison where the naaru jailed the most terrifying and dangerous creatures they encountered on their journeys. When Kael'thas and his followers took the Keep, he sent a warden and guards to the Arcatraz. Kael's blood elves, however, were corruptible and the prisoners have begun to break free...",lvl=65,maps={269,270,271},savedInstanceID=552,g={
 h(-45,{
 q(10706,{lvl=68,qg=21962,sourceQuest=10705}),
 q(10882,{coords=1110540004480,lvl=67,qg=18481,rwp=40300,sourceQuest=10704,u=2,g={
@@ -10294,7 +10294,7 @@ i(23572,{modID=2,phase=17,q=3}),
 s(201346,29248,{b=1,f=5,loc=47,lvl=70,modID=2,q=4}),
 i(33861,{q=1}),
 s(139706,29360,{b=1,f=20,lvl=70,modID=2,q=4})}})}})}}),
-inst(255,{coords=750372008330,lore="The Black Morass (also known as Opening of the Dark Portal) is one of the timeways accessible in the Caverns of Time. In this wing, a group of players must defend the last Guardian Medivh, in a swamp known as The Black Morass. The Guardian Medivh, possessed by Sargeras, attempts to open the Dark Portal to Draenor, while wave upon wave of dragonkin of the Infinite Dragonflight attempt to defeat Medivh in order to alter time and halt the invasion of Azeroth from Draenor.",lvl=65,mapID=273,savedInstanceID=269,g={
+inst(255,{coords=750372008330,journalInstanceID=255,lore="The Black Morass (also known as Opening of the Dark Portal) is one of the timeways accessible in the Caverns of Time. In this wing, a group of players must defend the last Guardian Medivh, in a swamp known as The Black Morass. The Guardian Medivh, possessed by Sargeras, attempts to open the Dark Portal to Draenor, while wave upon wave of dragonkin of the Infinite Dragonflight attempt to defeat Medivh in order to alter time and halt the invasion of Azeroth from Draenor.",lvl=65,mapID=273,savedInstanceID=269,g={
 h(-45,{
 q(10298,{lvl=66,qg=20201,rwp=40300,sourceQuest=10297,u=2}),
 q(9837,{coords=2730488007180,lvl=69,maps={111},qg=15608,rwp=70100,sourceQuest=9836}),
@@ -10360,7 +10360,7 @@ s(201345,29247,{b=1,f=5,loc=45,lvl=70,modID=2,q=4}),
 s(139599,29253,{b=1,f=7,loc=45,lvl=70,modID=2,q=4}),
 i(23572,{modID=2,phase=17,q=3}),
 s(139702,29356,{b=1,f=26,lvl=70,modID=2,q=4})}})}})}}),
-inst(256,{coords=1000460605174,lore="The Blood Furnace is the second wing of the Hellfire Citadel. The instance takes place above Hellfire Ramparts, inside of the tower that overlooks the ramparts itself. The pit lord Magtheridon is entrapped by the fel orcs' sorcery at the base of the tower and they're using his blood to manufacture a new Fel Horde, infused with his demonic energy.",lvl=58,mapID=261,savedInstanceID=542,g={
+inst(256,{coords=1000460605174,journalInstanceID=256,lore="The Blood Furnace is the second wing of the Hellfire Citadel. The instance takes place above Hellfire Ramparts, inside of the tower that overlooks the ramparts itself. The pit lord Magtheridon is entrapped by the fel orcs' sorcery at the base of the tower and they're using his blood to manufacture a new Fel Horde, infused with his demonic energy.",lvl=58,mapID=261,savedInstanceID=542,g={
 h(-45,{
 q(9607,{coords=1000564006670,lvl=59,qg=17479,r=2,rwp=40300,sourceQuest=9575,u=2}),
 q(9608,{coords=1000549003600,lvl=59,qg=17558,r=1,rwp=40300,sourceQuest=9572,u=2}),
@@ -10460,7 +10460,7 @@ s(137859,27512,{b=1,f=25,lvl=70,modID=2,q=3}),
 s(138610,28264,{b=1,f=5,loc=42,lvl=68,modID=2,q=3}),
 s(139591,29245,{b=1,f=6,loc=47,lvl=70,modID=2,q=4}),
 s(137869,27522,{b=1,f=6,loc=43,lvl=70,modID=2,q=3})}})}})}}),
-inst(257,{coords=1090717405495,lore="Since Kael'thas and his blood elves seized Tempest Keep from the naaru they have had quite the time to investigate and find a usage for the technology in it. The Botanica appears to be the satellite chosen especially for this purpose. Here, blood elf scientists carry out experiments on the flora in Outland, how naaru technology can be used to create and manipulate living beings, and how all this can grant the blood elves new powers. It seems, however, that the results were not quite as expected, and thus some of the experiments have gotten out of control...",lvl=65,mapID=266,savedInstanceID=553,g={
+inst(257,{coords=1090717405495,journalInstanceID=257,lore="Since Kael'thas and his blood elves seized Tempest Keep from the naaru they have had quite the time to investigate and find a usage for the technology in it. The Botanica appears to be the satellite chosen especially for this purpose. Here, blood elf scientists carry out experiments on the flora in Outland, how naaru technology can be used to create and manipulate living beings, and how all this can grant the blood elves new powers. It seems, however, that the results were not quite as expected, and thus some of the experiments have gotten out of control...",lvl=65,mapID=266,savedInstanceID=553,g={
 h(-45,{
 q(29669,{awp=40300,lvl=67,sourceQuest=29667,g={
 qo(1,{providers={{"n",17977}}})}}),
@@ -10547,7 +10547,7 @@ s(139705,29359,{b=1,f=28,lvl=70,modID=2,q=4}),
 s(142418,32072,{b=1,f=7,loc=44,lvl=70,modID=2,q=4}),
 i(23572,{modID=2,phase=17,q=3}),
 i(33859,{q=1})}})}})}}),
-inst(258,{coords=1090706106975,lore="Among the satellites of Tempest Keep, the Mechanar has been chosen by Kael'thas to be a factory to create large amounts of power. Mechano-Lord Capacitus appears to be the one creating it using the naaru-technology found in Tempest Keep, and the power is stored in manacells which piles up into walls and heaps inside the satellite. The large amount of manacells are smuggled by ethereals to the Sunwell where Kael'thas plans to use them to power up the summoning of Kil'jaeden.",lvl=65,maps={267,268},savedInstanceID=554,g={
+inst(258,{coords=1090706106975,journalInstanceID=258,lore="Among the satellites of Tempest Keep, the Mechanar has been chosen by Kael'thas to be a factory to create large amounts of power. Mechano-Lord Capacitus appears to be the one creating it using the naaru-technology found in Tempest Keep, and the power is stored in manacells which piles up into walls and heaps inside the satellite. The large amount of manacells are smuggled by ethereals to the Sunwell where Kael'thas plans to use them to power up the summoning of Kil'jaeden.",lvl=65,maps={267,268},savedInstanceID=554,g={
 h(-45,{
 q(10665,{coords=1080774003860,lvl=67,qg=21465,sourceQuest=10664,g={
 qo(1,{providers={{"i",30824}}})}}),
@@ -10618,7 +10618,7 @@ i(33860,{q=1}),
 i(23572,{modID=2,phase=17,q=3}),
 s(139708,29362,{b=1,f=25,lvl=68,modID=2,q=4}),
 s(140879,30533,{b=1,f=7,loc=46,lvl=68,modID=2,q=4})}})}})}}),
-inst(259,{coords=1000476605198,lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",lvl=65,mapID=246,savedInstanceID=540,g={
+inst(259,{coords=1000476605198,journalInstanceID=259,lore="For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",lvl=65,mapID=246,savedInstanceID=540,g={
 h(-45,{
 q(29655,{awp=40300,lvl=66,qg=54931,r=1,g={
 qo(1,{cr=16809,providers={{"i",72597}}})}}),
@@ -10763,7 +10763,7 @@ i(23572,{modID=2,phase=17,q=3}),
 s(139694,29348,{b=1,f=34,lvl=70,modID=2,q=4})}}),
 n(17301,{
 i(31716,{q=1})})}})}}),
-inst(260,{coords=1020489503584,lore="The Slave Pens is the place where the Naga force their Broken workers to toil for resources in the darkness in order to achieve their goal of draining the marsh completely and claiming control of its water.",lvl=59,mapID=265,savedInstanceID=547,g={
+inst(260,{coords=1020489503584,journalInstanceID=260,lore="The Slave Pens is the place where the Naga force their Broken workers to toil for resources in the darkness in order to achieve their goal of draining the marsh completely and claiming control of its water.",lvl=59,mapID=265,savedInstanceID=547,g={
 h(-45,{
 q(29564,{awp=40300,lvl=57,qg=54668,g={
 qo(1,{providers={{"n",17941}}})}}),
@@ -10864,7 +10864,7 @@ i(27683,{b=1,f=53,lvl=70,modID=2,q=3}),
 s(138059,27712,{b=1,f=5,loc=43,lvl=70,modID=2,q=3}),
 s(138061,27714,{b=1,f=1,lvl=70,modID=2,q=3}),
 i(33821,{q=1})}})}})}}),
-inst(261,{coords=1020503503339,lore="The Steamvault serves as the mechanical heart of the Naga's draining operations in Zangarmarsh. The mechanisms on display within the massive cavern supply the power for the actual act of removing the marsh's water.",lvl=65,maps={263,264},savedInstanceID=545,g={
+inst(261,{coords=1020503503339,journalInstanceID=261,lore="The Steamvault serves as the mechanical heart of the Naga's draining operations in Zangarmarsh. The mechanisms on display within the massive cavern supply the power for the actual act of removing the marsh's water.",lvl=65,maps={263,264},savedInstanceID=545,g={
 h(-45,{
 q(29613,{awp=40300,lvl=67,qg=54848,g={
 qo(1,{providers={{"n",17798}}})}}),
@@ -10943,7 +10943,7 @@ i(23572,{modID=2,phase=17,q=3}),
 i(33827,{q=1}),
 s(139589,29243,{b=1,f=6,loc=43,lvl=70,modID=2,q=4}),
 s(139697,29351,{b=1,f=32,lvl=70,modID=2,q=4})}})}})}}),
-inst(262,{coords=1020542403445,lore="Underbog is the 2nd 5-man instance within the Coilfang Reservoir found on the east side of the naga invested complex. The Underbog is home to the last vestiges of natural life left within Coilfang Reservoir that has not been completely stamped out by the Naga incursion. The only Naga presence in this section defends the structure they built to house their hydra god, Ghaz'an. The rest of the Underbog is a natural habitat, home to the most powerful species of animal life in Zangarmarsh.",lvl=60,mapID=262,savedInstanceID=546,g={
+inst(262,{coords=1020542403445,journalInstanceID=262,lore="Underbog is the 2nd 5-man instance within the Coilfang Reservoir found on the east side of the naga invested complex. The Underbog is home to the last vestiges of natural life left within Coilfang Reservoir that has not been completely stamped out by the Naga incursion. The only Naga presence in this section defends the structure they built to house their hydra god, Ghaz'an. The rest of the Underbog is a natural habitat, home to the most powerful species of animal life in Zangarmarsh.",lvl=60,mapID=262,savedInstanceID=546,g={
 h(-45,{
 q(29568,{awp=40300,lvl=61,qg=54678,g={
 qo(1,{providers={{"n",17770}}})}}),
@@ -16483,7 +16483,7 @@ i(54588,{b=1,f=53,lvl=80,modID=1,q=4}),
 i(54589,{b=1,f=53,lvl=80,modID=1,q=4}),
 i(54591,{b=1,f=53,lvl=80,modID=1,q=4}),
 i(54590,{b=1,f=53,lvl=80,modID=1,q=4})}})})}}),
-inst(271,{awp=30002,coords=1150283005160,lvl=68,mapID=132,savedInstanceID=619,g={
+inst(271,{awp=30002,coords=1150283005160,journalInstanceID=271,lvl=68,mapID=132,savedInstanceID=619,g={
 h(-12,{
 ach(481,{
 crit(4044,{achID=1288,id=6})}),
@@ -16653,7 +16653,7 @@ e(582,{npcID=29310,g={
 crit(63331,{achID=19430,id=3,phase=33})}}),
 e(584,{npcID=29311,g={
 crit(63329,{achID=19430,id=1,phase=33})}})}}))}}),
-inst(272,{awp=30002,coords=1150260005060,lvl=67,mapID=157,maps={158,159},savedInstanceID=601,g={
+inst(272,{awp=30002,coords=1150260005060,journalInstanceID=272,lvl=67,mapID=157,maps={158,159},savedInstanceID=601,g={
 h(-12,{
 ach(480,{
 crit(4043,{achID=1288,id=5})}),
@@ -16793,7 +16793,7 @@ e(586,{npcID=28921,g={
 crit(63326,{achID=19429,id=1,phase=33})}}),
 e(587,{npcID=29120,g={
 crit(63327,{achID=19429,id=2,phase=33})}})}}))}}),
-inst(273,{awp=30002,coords=1210286008690,lvl=69,mapID=160,maps={161},savedInstanceID=600,g={
+inst(273,{awp=30002,coords=1210286008690,journalInstanceID=273,lvl=69,mapID=160,maps={161},savedInstanceID=600,g={
 h(-12,{
 ach(482,{
 crit(4045,{achID=1288,id=7})}),
@@ -16949,7 +16949,7 @@ e(590,{npcID=27483,g={
 crit(63336,{achID=19431,id=3,phase=33})}}),
 e(591,{npcID=26632,g={
 crit(63337,{achID=19431,id=4,phase=33})}})}}))}}),
-inst(274,{awp=30002,coords=1210763002110,lvl=71,mapID=153,maps={154},savedInstanceID=604,g={
+inst(274,{awp=30002,coords=1210763002110,journalInstanceID=274,lvl=71,mapID=153,maps={154},savedInstanceID=604,g={
 h(-12,{
 ach(484,{
 crit(4047,{achID=1288,id=9})}),
@@ -17157,7 +17157,7 @@ e(595,{npcID=29932,g={
 crit(63341,{achID=19433,id=3,phase=33})}}),
 e(596,{npcID=29306,g={
 crit(63343,{achID=19433,id=5,phase=33})}})}}))}}),
-inst(275,{awp=30002,coords=1200380001470,lore="Upon departing Azeroth, the titans entrusted loyal protectors with safeguarding Ulduar, an enigmatic city nestled in the mountains of the Storm Peaks. Designated supreme among his brethren was the guardian known as Loken, but with the power of the titan complex in his hands, he turned to darkness and plunged the region into chaos.",lvl=75,mapID=138,maps={139},savedInstanceID=602,g={
+inst(275,{awp=30002,coords=1200380001470,journalInstanceID=275,lore="Upon departing Azeroth, the titans entrusted loyal protectors with safeguarding Ulduar, an enigmatic city nestled in the mountains of the Storm Peaks. Designated supreme among his brethren was the guardian known as Loken, but with the power of the titan complex in his hands, he turned to darkness and plunged the region into chaos.",lvl=75,mapID=138,maps={139},savedInstanceID=602,g={
 h(-12,{
 ach(486,{
 crit(4049,{achID=1288,id=11})}),
@@ -17333,7 +17333,7 @@ e(599,{npcID=28546,g={
 crit(63350,{achID=19435,id=3,phase=33})}}),
 e(600,{npcID=28923,g={
 crit(63348,{achID=19435,id=1,phase=33})}})}}))}}),
-inst(276,{awp=30300,coords=1180523008930,lvl=78,mapID=185,phase=33,savedInstanceID=668,g={
+inst(276,{awp=30300,coords=1180523008930,journalInstanceID=276,lvl=78,mapID=185,phase=33,savedInstanceID=668,g={
 h(-12,{
 ach(4518),
 ach(4521)}),
@@ -17419,7 +17419,7 @@ s(178430,50309,{b=1,f=1,lvl=80,modID=2,q=4}),
 s(178433,50314,{b=1,f=4,loc=45,lvl=80,modID=2,q=4}),
 i(50306,{b=1,f=52,lvl=80,modID=2,q=4}),
 crit(13181,{achID=4521,id=4})}})}})}}),
-inst(277,{awp=30002,coords=1200448001450,lvl=75,mapID=140,savedInstanceID=599,g={
+inst(277,{awp=30002,coords=1200448001450,journalInstanceID=277,lvl=75,mapID=140,savedInstanceID=599,g={
 h(-12,{
 ach(485,{
 crit(4048,{achID=1288,id=10})}),
@@ -17565,7 +17565,7 @@ e(606,{npcID=28234,g={
 crit(63346,{achID=19434,id=3,phase=33})}}),
 e(607,{npcID=27978,g={
 crit(63344,{achID=19434,id=1,phase=33})}})}}))}}),
-inst(278,{awp=30300,coords=1180523008930,lvl=78,mapID=184,phase=33,savedInstanceID=658,g={
+inst(278,{awp=30300,coords=1180523008930,journalInstanceID=278,lvl=78,mapID=184,phase=33,savedInstanceID=658,g={
 h(-12,{
 ach(4517),
 ach(4520)}),
@@ -17662,7 +17662,7 @@ s(178396,50268,{b=1,f=25,lvl=80,modID=2,q=4}),
 s(178410,50284,{b=1,f=7,loc=44,lvl=80,modID=2,q=4}),
 s(178395,50267,{b=1,f=22,lvl=80,modID=2,q=4}),
 crit(13175,{achID=4520,id=4})}})}})}}),
-inst(279,{awp=30002,coords=750569008240,lvl=75,mapID=130,maps={131},savedInstanceID=595,g={
+inst(279,{awp=30002,coords=750569008240,journalInstanceID=279,lvl=75,mapID=130,maps={131},savedInstanceID=595,g={
 h(-12,{
 ach(479,{
 crit(4042,{achID=1288,id=4})}),
@@ -17824,7 +17824,7 @@ e(613,{npcID=26532,g={
 crit(63376,{achID=19438,id=3,phase=33})}}),
 e(614,{npcID=26533,g={
 crit(63374,{achID=19438,id=1,phase=33})}})}}))}}),
-inst(280,{awp=30300,coords=1180523008930,lvl=78,mapID=183,phase=33,savedInstanceID=632,g={
+inst(280,{awp=30300,coords=1180523008930,journalInstanceID=280,lvl=78,mapID=183,phase=33,savedInstanceID=632,g={
 h(-12,{
 ach(4516),
 ach(4519)}),
@@ -17901,7 +17901,7 @@ s(178359,50208,{b=1,f=7,loc=41,lvl=80,modID=2,q=4}),
 s(178365,50215,{b=1,f=7,loc=47,lvl=80,modID=2,q=4}),
 s(178361,50210,{b=1,f=25,lvl=80,modID=2,q=4}),
 crit(13168,{achID=4519,id=3})}})}})}}),
-inst(281,{awp=30002,coords=1140281002810,lvl=68,mapID=129,savedInstanceID=576,g={
+inst(281,{awp=30002,coords=1140281002810,journalInstanceID=281,lvl=68,mapID=129,savedInstanceID=576,g={
 h(-12,{
 ach(478,{
 crit(4041,{achID=1288,id=3})}),
@@ -18077,7 +18077,7 @@ e(620,{npcID=26794,g={
 crit(63322,{achID=19428,id=1,phase=33})}}),
 e(621,{npcID=26723,g={
 crit(63324,{achID=19428,id=3,phase=33})}})}}))}}),
-inst(282,{awp=30002,coords=1140281002810,lvl=77,mapID=142,maps={143,144,145,146},savedInstanceID=578,g={
+inst(282,{awp=30002,coords=1140281002810,journalInstanceID=282,lvl=77,mapID=142,maps={143,144,145,146},savedInstanceID=578,g={
 h(-12,{
 ach(487,{
 crit(4050,{achID=1288,id=12})}),
@@ -18252,7 +18252,7 @@ e(624,{npcID=27655,g={
 crit(63356,{achID=19436,id=1,phase=33})}}),
 e(625,{npcID=27656,g={
 crit(63360,{achID=19436,id=3,phase=33})}})}}))}}),
-inst(283,{awp=30002,coords=1250666006790,description="The bosses are random on all difficulties.",lvl=75,mapID=168,savedInstanceID=608,g={
+inst(283,{awp=30002,coords=1250666006790,description="The bosses are random on all difficulties.",journalInstanceID=283,lvl=75,mapID=168,savedInstanceID=608,g={
 h(-12,{
 ach(1865,{
 crit(7510,{achID=2136,id=16})})}),
@@ -18415,7 +18415,7 @@ e(632,{npcID=31134,g={
 ach(19432,{
 crit(63396,{achID=19439,awp=30403,id=12,r=2}),
 crit(63396,{achID=19440,awp=30403,id=12,r=1})})}})}}))}}),
-inst(284,{awp=30200,coords=1180740002090,lvl=75,mapID=171,phase=32,savedInstanceID=650,g={
+inst(284,{awp=30200,coords=1180740002090,journalInstanceID=284,lvl=75,mapID=171,phase=32,savedInstanceID=650,g={
 h(-12,{
 ach(4296,{providers={{"s",68663}},r=2}),
 ach(4298,{providers={{"s",68663}},r=2}),
@@ -18583,7 +18583,7 @@ h(-73,{lvl=80,phase=33,g={
 e(637,{npcID=35451,g={
 crit(63310,{achID=19425,r=1}),
 crit(63310,{achID=19426,r=2})}})}}))}}),
-inst(285,{awp=30002,coords=1170582004890,lvl=67,mapID=133,maps={134,135},savedInstanceID=574,g={
+inst(285,{awp=30002,coords=1170582004890,journalInstanceID=285,lvl=67,mapID=133,maps={134,135},savedInstanceID=574,g={
 h(-12,{
 ach(477,{
 crit(4040,{achID=1288,id=2})}),
@@ -18746,7 +18746,7 @@ crit(63318,{achID=19427,id=1,phase=33}),
 crit(63321,{achID=19427,id=3,phase=33})}}),
 e(640,{npcID=23954,g={
 crit(63320,{achID=19427,id=4,phase=33})}})}}))}}),
-inst(286,{awp=30002,coords=1170570004700,lvl=75,mapID=136,maps={137},savedInstanceID=575,g={
+inst(286,{awp=30002,coords=1170570004700,journalInstanceID=286,lvl=75,mapID=136,maps={137},savedInstanceID=575,g={
 h(-12,{
 ach(488,{
 crit(4051,{achID=1288,id=13})}),
@@ -18958,7 +18958,7 @@ mnt(98718,{itemID=67151,lvl=78,q=4})}}),
 n(50061,{coords={2070406005240,2070454003900,2070454006380,2070566004260,2070572005900},isRaid=1,g={
 s(212428,69876,{awp=40100,f=6,loc=44,lvl=85,phase=4001,q=4}),
 s(211112,67239,{f=6,loc=44,lvl=84,OnUpdate=_.OnUpdateDB.RemovedWithPhase4001_40100,q=3,rwp=40100,u=2})}})}}),
-inst(75,{coords=2440461004790,isLockoutShared=1,isRaid=1,lvl=85,mapID=282,savedInstanceID=757,g={
+inst(75,{coords=2440461004790,isLockoutShared=1,isRaid=1,journalInstanceID=75,lvl=85,mapID=282,savedInstanceID=757,g={
 h(-12,{
 gach(5425,{phase=42})}),
 e(139,{npcID=47120,g={
@@ -19410,7 +19410,7 @@ i(70394,{b=1,f=53,lvl=85,q=4,r=1}),
 i(70392,{b=1,f=53,lvl=85,q=4,r=2}),
 i(70395,{b=1,f=53,lvl=85,q=4,r=1}),
 gcat(18478,{achID=5425})}})}}),
-inst(73,{coords=130475406893,isLockoutShared=1,isRaid=1,lvl=85,maps={285,286},savedInstanceID=669,g={
+inst(73,{coords=130475406893,isLockoutShared=1,isRaid=1,journalInstanceID=73,lvl=85,maps={285,286},savedInstanceID=669,g={
 h(-12,{
 ach(4842,{
 crit(16059,{achID=5506,id=11})}),
@@ -19645,7 +19645,7 @@ s(209455,65019,{b=1,f=4,loc=42,lvl=85,q=4}),
 s(209458,65022,{b=1,f=7,loc=45,lvl=85,q=4}),
 s(209488,65057,{b=1,f=5,loc=45,lvl=85,q=4}),
 i(65026,{b=1,f=53,lvl=85,q=4})}})}})}}),
-inst(72,{coords=2410342007770,isLockoutShared=1,isRaid=1,lvl=85,mapID=294,maps={295,296},savedInstanceID=671,g={
+inst(72,{coords=2410342007770,isLockoutShared=1,isRaid=1,journalInstanceID=72,lvl=85,mapID=294,maps={295,296},savedInstanceID=671,g={
 h(-12,{
 ach(4850,{
 crit(16061,{achID=5506,id=13})}),
@@ -19823,7 +19823,7 @@ s(206829,60236,{b=1,f=5,loc=47,lvl=85,q=4}),
 s(206823,60229,{b=1,f=7,loc=47,lvl=85,q=4}),
 i(60226,{b=1,f=52,lvl=85,q=4}),
 i(60233,{b=1,f=53,lvl=85,q=4})}})}})}}),
-inst(74,{coords=2490383708063,isLockoutShared=1,isRaid=1,lvl=85,mapID=328,savedInstanceID=754,g={
+inst(74,{coords=2490383708063,isLockoutShared=1,isRaid=1,journalInstanceID=74,lvl=85,mapID=328,savedInstanceID=754,g={
 h(-12,{
 ach(4851,{
 crit(16060,{achID=5506,id=12})}),
@@ -19926,7 +19926,7 @@ s(209761,65385,{b=1,f=7,loc=46,lvl=85,q=4}),
 s(209757,65380,{b=1,f=7,loc=46,lvl=85,q=4}),
 s(209758,65381,{b=1,f=5,loc=46,lvl=85,q=4}),
 i(65382,{b=1,f=52,lvl=85,q=4})}})}})}}),
-inst(78,{awp=40200,coords=1980473007810,isRaid=1,lvl=85,maps={367,368,369},phase=41,savedInstanceID=720,g={
+inst(78,{awp=40200,coords=1980473007810,isRaid=1,journalInstanceID=78,lvl=85,maps={367,368,369},phase=41,savedInstanceID=720,g={
 ah(71086,{c={5,7,8,9,11},isRaid=1,lvl=85,type="i",g={
 q(29453,{description="This quest is auto accepted upon killing a Molten Lord.",isBreadcrumb=1,maps={84},nextQuests={29132},qg=53115,r=2}),
 q(29452,{description="This quest is auto accepted upon killing a Molten Lord.",isBreadcrumb=1,maps={85},nextQuests={29129},qg=53115,r=1}),
@@ -20362,7 +20362,7 @@ s(213660,71613,{b=1,f=4,loc=45,lvl=85,q=4}),
 i(69150,{b=1,f=53,lvl=85,q=4}),
 i(69110,{b=1,f=53,lvl=85,q=4}),
 i(69167,{b=1,f=53,lvl=85,q=4})}})}})}}),
-inst(187,{awp=40300,coords={710647004990,750619002720},isLockoutShared=1,isRaid=1,lvl=85,mapID=409,maps={410,411,412,413,414,415},phase=42,savedInstanceID=967,g={
+inst(187,{awp=40300,coords={710647004990,750619002720},isLockoutShared=1,isRaid=1,journalInstanceID=187,lvl=85,mapID=409,maps={410,411,412,413,414,415},phase=42,savedInstanceID=967,g={
 ah(6181,{c={4},isRaid=1,lvl=85,type="a",g={
 q(29802,{c={4},coords=4090502005960,description="Yes, you actually have to pay the 10 000 gold to progress on this questline.",qg=55476,qi=74256,sourceQuest=29801,g={
 qo(3,{c={4},cost={{"i",74752,1}}}),
@@ -20765,7 +20765,7 @@ s(216387,78471,{b=1,f=32,lvl=85,q=4})}})}}),
 n(53879,{sharedDescription="For the encounter Spine of Deathwing:\n\nKill the Corruption tentacles on Deathwing's back and stay in its place to be secured by Grasping Tendrils during Deathwing's rolls. The objective is to allow Hideous Amalgamations to consume Corrupted Blood, and kill them when facing the forward armour plating on Deathwing's back. Then kill the revealed Burning Tendon, move forward and repeat the process.",g={
 n(55891),
 n(55870)}})}}),
-inst(66,{coords=340717705298,mapID=283,maps={284},savedInstanceID=645,g={
+inst(66,{coords=340717705298,journalInstanceID=66,mapID=283,maps={284},savedInstanceID=645,g={
 h(-45,{
 q(28741,{qg=49476,sourceQuest=28738,g={
 qo(1,{providers={{"n",39705}}}),
@@ -20881,7 +20881,7 @@ h(-66,{phase=41,g={
 e(109,{npcID=39705,g={
 ach(41139,{
 crit(71205,{achID=41148,awp=40200,id=1})})}})}}))}}),
-inst(184,{awp=40300,coords={710647004990,750577003040},description="Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",mapID=401,maps={402,403,404,405,406},phase=42,savedInstanceID=938,g={
+inst(184,{awp=40300,coords={710647004990,750577003040},description="Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",journalInstanceID=184,mapID=401,maps={402,403,404,405,406},phase=42,savedInstanceID=938,g={
 h(-45,{
 q(30097,{qg=57864,g={
 qo(1,{providers={{"i",77955}}}),
@@ -20946,7 +20946,7 @@ s(214128,72821,{b=1,f=7,loc=41,lvl=85,modID=2,q=4}),
 s(214124,72817,{b=1,f=7,loc=46,lvl=85,modID=2,q=4}),
 s(214131,72824,{b=1,f=5,loc=42,lvl=85,modID=2,q=4}),
 s(214130,72823,{b=1,f=5,loc=40,lvl=85,modID=2,q=4})}})})}}),
-inst(71,{coords=2410192005420,lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",mapID=293,savedInstanceID=670,g={
+inst(71,{coords=2410192005420,journalInstanceID=71,lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",mapID=293,savedInstanceID=670,g={
 h(-45,{
 q(28854,{qg=50387,g={
 qo(1,{providers={{"n",40484}}}),
@@ -21038,7 +21038,7 @@ h(-66,{phase=41,g={
 e(131,{npcID=39625,g={
 ach(41143,{
 crit(71213,{achID=41148,awp=40200,id=9})})}})}}))}}),
-inst(70,{coords=2490718105216,mapID=297,maps={298,299},savedInstanceID=644,g={
+inst(70,{coords=2490718105216,journalInstanceID=70,mapID=297,maps={298,299},savedInstanceID=644,g={
 h(-45,{
 q(28746,{qg=39908,sourceQuest=28654,g={
 s(210924,66913,{b=1,f=7,loc=44,q=3}),
@@ -21175,7 +21175,7 @@ h(-66,{phase=41,g={
 e(130,{npcID=39378,g={
 ach(41144,{
 crit(71210,{achID=41148,awp=40200,id=6})})}})}}))}}),
-inst(186,{awp=40300,coords={710647004990,750662002920},mapID=399,maps={400},phase=42,savedInstanceID=940,g={
+inst(186,{awp=40300,coords={710647004990,750662002920},journalInstanceID=186,mapID=399,maps={400},phase=42,savedInstanceID=940,g={
 h(-45,{
 q(30103,{qgs={54548,54634,54972,55779},sourceQuest=30102,g={
 s(214162,72858,{b=1,f=4,loc=44,lvl=85,q=4}),
@@ -21221,7 +21221,7 @@ i(72901,{b=1,f=53,lvl=85,modID=2,q=4}),
 s(214167,72863,{b=1,f=28,lvl=85,modID=2,q=4}),
 s(214170,72866,{b=1,f=25,lvl=85,modID=2,q=4}),
 i(72900,{b=1,f=53,lvl=85,modID=2,q=4})}})})}}),
-inst(69,{coords=2490605306429,mapID=277,savedInstanceID=755,g={
+inst(69,{coords=2490605306429,journalInstanceID=69,mapID=277,savedInstanceID=755,g={
 h(-45,{
 q(28870,{coords=2490549003270,isBreadcrumb=1,nextQuests={28781,28783},qg=47684,sourceQuest=28520}),
 q(28781,{qg=50038,sourceQuest=28870,g={
@@ -21317,7 +21317,7 @@ h(-66,{phase=41,g={
 e(122,{npcID=44819,g={
 ach(41145,{
 crit(71207,{achID=41148,awp=40200,id=3})})}})}}))}}),
-inst(67,{coords=2070475005205,mapID=324,savedInstanceID=725,g={
+inst(67,{coords=2070475005205,journalInstanceID=67,mapID=324,savedInstanceID=725,g={
 h(-45,{
 q(28814,{qg=50048,sourceQuest=28815,g={
 qo(1,{providers={{"n",42333}}}),
@@ -21411,7 +21411,7 @@ h(-66,{phase=41,g={
 e(113,{npcID=42333,g={
 ach(41141,{
 crit(71208,{achID=41148,awp=40200,id=4})})}})}}))}}),
-inst(68,{coords=2490767608444,mapID=325,savedInstanceID=657,g={
+inst(68,{coords=2490767608444,journalInstanceID=68,mapID=325,savedInstanceID=657,g={
 h(-45,{
 q(28779,{qg=49943,sourceQuest=28845,g={
 qo(1,{cr=43878,providers={{"i",65660}}}),
@@ -21497,7 +21497,7 @@ h(-66,{phase=41,g={
 e(116,{npcID=43875,g={
 ach(41142,{
 crit(71211,{achID=41148,awp=40200,id=7})})}})}}))}}),
-inst(65,{coords=2040710002900,mapID=322,maps={323},savedInstanceID=643,g={
+inst(65,{coords=2040710002900,journalInstanceID=65,mapID=322,maps={323},savedInstanceID=643,g={
 h(-45,{
 q(28834,{qg=50270,r=2,g={
 s(209946,65654,{b=1,f=7,loc=45,q=3}),
@@ -21597,7 +21597,7 @@ h(-66,{phase=41,g={
 e(104,{npcID=44566,g={
 ach(41140,{
 crit(71206,{achID=41148,awp=40200,id=2})})}})}}))}}),
-inst(185,{awp=40300,coords={710647004990,750229006440},mapID=398,phase=42,savedInstanceID=939,g={
+inst(185,{awp=40300,coords={710647004990,750229006440},journalInstanceID=185,mapID=398,phase=42,savedInstanceID=939,g={
 h(-45,{
 q(30104,{qg=57864,sourceQuests={30096,30097},g={
 i(72880,{b=1,f=52,lvl=85,q=4}),
@@ -21654,7 +21654,7 @@ i(72899,{b=1,f=53,lvl=85,q=4})}})}),
 n(55500,{sharedDescription="|CFFFF0000Listen to Illidan, these mobs do have lethal abilities!|r",g={
 n(54927),
 n(54500)}})}}),
-inst(77,{awp=40100,coords=950818006430,mapID=333,phase=4001,savedInstanceID=568,g={
+inst(77,{awp=40100,coords=950818006430,journalInstanceID=77,mapID=333,phase=4001,savedInstanceID=568,g={
 d(2,{
 h(-45,{
 q(29188,{qg=23761,u=2}),
@@ -21781,7 +21781,7 @@ s(212328,69575,{b=1,f=23,lvl=85,modID=2,q=4}),
 s(212333,69580,{b=1,f=6,loc=40,lvl=85,modID=2,q=4}),
 s(212335,69582,{b=1,f=7,loc=41,lvl=85,modID=2,q=4}),
 s(212327,69574,{b=1,f=5,loc=41,lvl=85,modID=2,q=4})}})})}}),
-inst(76,{awp=40100,coords=500720003290,mapID=337,phase=4001,savedInstanceID=859,g={
+inst(76,{awp=40100,coords=500720003290,journalInstanceID=76,mapID=337,phase=4001,savedInstanceID=859,g={
 d(2,{
 h(-12,{
 ach(5744)}),
@@ -22970,7 +22970,7 @@ s(284340,105814,{b=1,f=4,loc=44,lvl=90,q=4}),
 s(284343,105817,{b=1,f=5,loc=44,lvl=90,q=4}),
 s(284351,105825,{b=1,f=3,lvl=90,q=4}),
 s(284348,105822,{b=1,f=7,loc=44,lvl=90,q=4})}})}})}}),
-inst(317,{coords=3790596003910,isLockoutShared=1,isRaid=1,maps={471,472,473},phase=5001,savedInstanceID=1008,g={
+inst(317,{coords=3790596003910,isLockoutShared=1,isRaid=1,journalInstanceID=317,maps={471,472,473},phase=5001,savedInstanceID=1008,g={
 h(-12,{
 ach(6458),
 ach(6844),
@@ -23237,7 +23237,7 @@ i(87075,{b=1,f=53,lvl=90,q=4}),
 s(272159,87078,{b=1,f=7,loc=41,lvl=90,q=4}),
 s(272157,87074,{b=1,f=23,lvl=90,q=4}),
 i(87076,{b=1,f=51,lvl=90,q=4})}})}})}}),
-inst(330,{coords=4220390003490,isLockoutShared=1,isRaid=1,maps={474,475},phase=5003,savedInstanceID=1009,g={
+inst(330,{coords=4220390003490,isLockoutShared=1,isRaid=1,journalInstanceID=330,maps={474,475},phase=5003,savedInstanceID=1009,g={
 h(-12,{
 ach(6718),
 ach(6845),
@@ -23646,7 +23646,7 @@ s(272083,86990,{b=1,f=23,lvl=90,q=4}),
 s(272082,86989,{b=1,f=4,loc=46,lvl=90,q=4}),
 s(273899,89928,{b=1,f=7,loc=46,lvl=90,q=4}),
 s(273897,89926,{b=1,f=5,loc=41,lvl=90,q=4})}})}})}}),
-inst(320,{coords=4330484006140,isLockoutShared=1,isRaid=1,maps={456},phase=5006,savedInstanceID=996,g={
+inst(320,{coords=4330484006140,isLockoutShared=1,isRaid=1,journalInstanceID=320,maps={456},phase=5006,savedInstanceID=996,g={
 h(-12,{
 ach(6689),
 gach(6670)}),
@@ -24001,7 +24001,7 @@ s(273917,89949,{b=1,f=4,loc=42,lvl=90,q=4}),
 s(273919,89951,{b=1,f=6,loc=45,lvl=90,q=4}),
 s(272242,87176,{b=1,f=22,lvl=90,q=4}),
 s(273918,89950,{b=1,f=5,loc=42,lvl=90,q=4})}})}})}}),
-inst(362,{awp=50200,coords=5040634003260,isLockoutShared=1,isRaid=1,maps={508,509,510,511,512,513,514,515},phase=52,savedInstanceID=1098,g={
+inst(362,{awp=50200,coords=5040634003260,isLockoutShared=1,isRaid=1,journalInstanceID=362,maps={508,509,510,511,512,513,514,515},phase=52,savedInstanceID=1098,g={
 h(-12,{
 ach(8069),
 ach(8070),
@@ -25494,7 +25494,7 @@ s(277074,95016,{b=1,f=3,lvl=90,q=4}),
 s(277055,94997,{b=1,f=5,loc=45,lvl=90,q=4}),
 s(277066,95008,{b=1,f=6,loc=47,lvl=90,q=4}),
 s(277075,95017,{b=1,f=3,lvl=90,q=4})}})}})}}),
-inst(369,{awp=50400,coords=3900723004430,isRaid=1,lvl=90,mapID=556,maps={557,558,559,560,561,562,563,564,565,566,567,568,569,570},phase=54,savedInstanceID=1136,g={
+inst(369,{awp=50400,coords=3900723004430,isRaid=1,journalInstanceID=369,lvl=90,mapID=556,maps={557,558,559,560,561,562,563,564,565,566,567,568,569,570},phase=54,savedInstanceID=1136,g={
 h(-12,{
 ach(8458),
 ach(8459),
@@ -27233,7 +27233,7 @@ d(6,{rwp=60002,g={
 e(869,{npcID=71865,g={
 ach(8401,{OnUpdate=_.OnUpdateDB.RemovedWithPhase60_60002}),
 gach(8513,{OnUpdate=_.OnUpdateDB.RemovedWithPhase60_60002})}})}})}}),
-inst(303,{coords=3900158007480,maps={437,438},savedInstanceID=962,g={
+inst(303,{coords=3900158007480,journalInstanceID=303,maps={437,438},savedInstanceID=962,g={
 h(-45,{
 q(31363,{coords=4370610008820,qg=64467,g={
 qo(1,{coords=4370472002460,providers={{"o",211129}}})}}),
@@ -27359,7 +27359,7 @@ i(105134,{b=1,f=53,lvl=90,phase=5401,q=4}),
 s(283840,105143,{b=1,f=7,loc=41,lvl=90,phase=5401,q=4}),
 s(283719,104990,{b=1,f=7,loc=40,lvl=90,phase=5401,q=4}),
 s(283800,105089,{b=1,f=7,loc=45,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(321,{coords=3900805003300,maps={453,454,455},savedInstanceID=994,g={
+inst(321,{coords=3900805003300,journalInstanceID=321,maps={453,454,455},savedInstanceID=994,g={
 h(-45,{
 q(31360,{coords=4550388008180,qg=64432,g={
 qo(1,{providers={{"n",61398}}}),
@@ -27509,7 +27509,7 @@ s(283668,104928,{b=1,f=6,loc=44,lvl=90,phase=5401,q=4}),
 s(283793,105081,{b=1,f=7,loc=42,lvl=90,phase=5401,q=4}),
 s(283652,104910,{b=1,f=28,lvl=90,phase=5401,q=4}),
 s(283707,104973,{b=1,f=7,loc=43,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(312,{coords=3790368004770,maps={443,444,445,446},savedInstanceID=959,g={
+inst(312,{coords=3790368004770,journalInstanceID=312,maps={443,444,445,446},savedInstanceID=959,g={
 h(-45,{
 q(31030,{coords=3790366004770,isBreadcrumb=1,nextQuests={30757},qg=62227,sourceQuest=30752}),
 q(31031,{coords=3790353004950,description="This version is available if you abandon the other version.",isBreadcrumb=1,nextQuests={30757},qg=62227,sourceQuest=30752}),
@@ -27649,7 +27649,7 @@ s(283730,105004,{b=1,f=7,loc=43,lvl=90,phase=5401,q=4}),
 s(283672,104932,{b=1,f=34,lvl=90,phase=5401,q=4}),
 s(283739,105013,{b=1,f=7,loc=44,lvl=90,phase=5401,q=4}),
 s(283715,104986,{b=1,f=5,loc=47,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(324,{coords=3880350008200,maps={457,458,459},savedInstanceID=1011,g={
+inst(324,{coords=3880350008200,journalInstanceID=324,maps={457,458,459},savedInstanceID=1011,g={
 h(-45,{
 q(31365,{coords=4570580002300,qg=64517,g={
 qo(1,{providers={{"n",64520}}})}}),
@@ -27792,7 +27792,7 @@ s(283776,105059,{b=1,f=4,loc=41,lvl=90,phase=5401,q=4}),
 s(283673,104933,{b=1,f=5,loc=47,lvl=90,phase=5401,q=4}),
 s(283789,105077,{b=1,f=8,lvl=90,phase=5401,q=4}),
 s(283731,105005,{b=1,f=7,loc=46,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(302,{coords=3760360006900,maps={439,440,441,442},savedInstanceID=961,g={
+inst(302,{coords=3760360006900,journalInstanceID=302,maps={439,440,441,442},savedInstanceID=961,g={
 h(-12,{
 ach(6400,{providers={{"n",60276}},g={
 crit(19920,{achID=6927,id=7})}}),
@@ -27939,7 +27939,7 @@ s(283824,105123,{b=1,f=23,lvl=90,phase=5401,q=4}),
 i(105114,{b=1,f=53,lvl=90,phase=5401,q=4}),
 s(283658,104916,{b=1,f=7,loc=47,lvl=90,phase=5401,q=4}),
 s(283755,105033,{b=1,f=7,loc=47,lvl=90,phase=5401,q=4})}})}}))}}),
-inst(313,{coords=3710560005780,maps={429,430},savedInstanceID=960,g={
+inst(313,{coords=3710560005780,journalInstanceID=313,maps={429,430},savedInstanceID=960,g={
 h(-45,{
 q(31356,{coords=4290354004440,qg=64399,g={
 qo(1,{providers={{"n",56439}}}),

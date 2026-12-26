@@ -13,6 +13,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(239, {	-- Uldaman
 		-- #if BEFORE MOP
 		lore = "Uldaman is an ancient Titan vault buried deep within the Khaz Mountains, accessible from the Badlands. Partially excavated, it has since fallen into the hands of the Dark Iron dwarves who seek to corrupt its riches for their master, Ragnaros.",
+		-- #else
+		journalInstanceID = 239,	-- Uldaman
 		-- #endif
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 1337,	-- Uldaman
@@ -960,6 +962,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(239, {
+		-- journalInstanceID = 239,	-- Uldaman (inherited from the main declaration)
 		q(35605),	-- Uldaman Reward Quest - Normal completion
 		q(35610),	-- Uldaman Bonus Reward
 	}),

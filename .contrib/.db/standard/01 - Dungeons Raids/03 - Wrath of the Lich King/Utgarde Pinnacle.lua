@@ -26,6 +26,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(286, {	-- Utgarde Pinnacle
+		-- #if AFTER MOP
+		journalInstanceID = 286,	-- Utgarde Pinnacle
+		-- #endif
 		mapID = UTGARDE_PINNACLE,
 		coord = { 57.0, 47.0, HOWLING_FJORD },
 		timeline = { ADDED_3_0_2 },
@@ -437,6 +440,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(286, {
+		-- journalInstanceID = 286,	-- Utgarde Pinnacle (inherited from the main declaration)
 		q(35452),	-- Utgarde Pinnacle - Bonus Objective Reward
 		q(35454),	-- Utgarde Pinnacle - Bonus Objective Reward
 		q(35449),	-- Utgarde Pinnacle Reward Quest - Normal completion

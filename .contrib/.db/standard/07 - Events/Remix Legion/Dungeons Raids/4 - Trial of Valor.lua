@@ -105,6 +105,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 	n(RAIDS, {
 		inst(861, {	-- Trial of Valor
+			-- journalInstanceID = 861,	-- Inherited from 2 Trial of Valor.lua
 			coord = { 70.4, 69.4, STORMHEIM },
 			maps = { 806, 807, 808 },
 			isRaid = true,

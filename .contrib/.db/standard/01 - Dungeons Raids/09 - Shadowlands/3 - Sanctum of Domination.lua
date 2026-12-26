@@ -232,6 +232,7 @@ InstanceHelper.LFRQueueNPC = {	-- Queue NPC
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1193, {	-- Sanctum of Domination
+		journalInstanceID = 1193,	-- Sanctum of Domination
 		coord = { 69.8, 31.8, THE_MAW },
 		timeline = { ADDED_9_1_0 },
 		maps = {
@@ -866,6 +867,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1193, {	-- Sanctum of Domination
+		-- journalInstanceID = 1193,	-- Sanctum of Domination (inherited from the main declaration)
 		timeline = { ADDED_9_1_0 },
 		groups = {
 			-- q(63074),	-- Stygian ember loot >-- seems a too low number for this.

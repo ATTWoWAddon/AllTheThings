@@ -277,6 +277,7 @@ InstanceHelper.BossObjects = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1320, {	-- The Venomous Abyss
+		journalInstanceID = 1320,	-- The Venomous Abyss
 		coord = { 47.2, 22.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 		maps = {
 			2606,	-- The Soulcoil Well
@@ -647,6 +648,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1320, {	-- The Venomous Abyss
+		-- journalInstanceID = 1320,	-- The Venomous Abyss (inherited from the main declaration)
 		timeline = { ADDED_12_1_0 },
 		groups = sharedData({
 			isWeekly=true

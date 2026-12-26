@@ -26,6 +26,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(69, {	-- Lost City of the Tol'vir
+		journalInstanceID = 69,	-- Lost City of the Tol'vir
 		mapID = 277,
 		coord = { 60.53, 64.29, ULDUM },	-- Lost City of Tol'vir
 		timeline = { ADDED_4_0_3 },
@@ -356,6 +357,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(69, {
+		-- journalInstanceID = 69,	-- Lost City of the Tol'vir (inherited from the main declaration)
 		q(35413),	-- Lost City of the Tol'vir Reward Quest
 		q(35414),	-- Lost City of the Tol'vir Reward Quest
 	}),

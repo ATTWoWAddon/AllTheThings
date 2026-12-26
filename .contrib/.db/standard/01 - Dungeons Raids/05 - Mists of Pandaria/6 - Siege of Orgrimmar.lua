@@ -227,6 +227,7 @@ local CUTTING_EDGE_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhas
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_SIEGE_OF_ORGRIMMAR, inst(369, {	-- Siege of Orgrimmar
+		journalInstanceID = 369,	-- Siege of Orgrimmar
 		mapID = 556,
 		coords = {
 			{ 72.3, 44.3, VALE_OF_ETERNAL_BLOSSOMS },	-- old Vale
@@ -4921,6 +4922,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(369, {
+			-- journalInstanceID = 369,	-- Siege of Orgrimmar (inherited from the main declaration)
 			timeline = { ADDED_5_4_0 },
 			groups = {
 				q(33345),	-- Dark Shaman Weekly Attempt
@@ -4930,6 +4932,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.LEGION, {
 		inst(369, {
+			-- journalInstanceID = 369,	-- Siege of Orgrimmar (inherited from the main declaration)
 			timeline = { ADDED_7_0_3 },
 			groups = {
 				q(42509),	-- Iron Juggernaut for Hunters attempting/receiving "Pile of Juggernaut Parts" (137654)

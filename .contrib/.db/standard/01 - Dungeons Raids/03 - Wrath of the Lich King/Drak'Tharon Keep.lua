@@ -23,6 +23,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(273, {	-- Drak'Tharon Keep
+		-- #if AFTER MOP
+		journalInstanceID = 273,	-- Drak'Tharon Keep
+		-- #endif
 		mapID = DRAKTHARON_KEEP,
 		coord = { 28.6, 86.9, ZULDRAK },
 		timeline = { ADDED_3_0_2 },
@@ -430,6 +433,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(273, {
+		-- journalInstanceID = 273,	-- Drak'Tharon Keep (inherited from the main declaration)
 		q(35483),	-- Drak'Tharon Keep Reward Quest - Normal completion
 		q(35484),	-- Drak'Tharon Keep Reward Quest - Heroic completion
 	}),

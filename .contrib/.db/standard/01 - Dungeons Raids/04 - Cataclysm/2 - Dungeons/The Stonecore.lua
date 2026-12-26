@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(67, {	-- The Stonecore
+		journalInstanceID = 67,	-- The Stonecore
 		mapID = 324,
 		coord = { 47.50, 52.05, DEEPHOLM },
 		timeline = { ADDED_4_0_3 },
@@ -310,6 +311,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(67, {
+		-- journalInstanceID = 67,	-- The Stonecore (inherited from the main declaration)
 		q(35911),	-- Stonecore Reward Quest - Normal completion
 		q(35913),	-- Stonecore (Heroic) Reward Quest - Heroic completion
 	}),

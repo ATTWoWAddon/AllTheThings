@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1186, {	-- Spires of Ascension
+		journalInstanceID = 1186,	-- Spires of Ascension
 		coord = { 58.5, 28.5, BASTION },
 		maps = {
 			1692,	-- Honor's Ascent

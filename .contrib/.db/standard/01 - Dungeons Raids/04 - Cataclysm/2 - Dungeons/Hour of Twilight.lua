@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(186, {	-- Hour of Twilight
+		journalInstanceID = 186,	-- Hour of Twilight
 		mapID = 399,
 		coords = {
 			{ 66.2, 29.2, CAVERNS_OF_TIME },	-- dungeon entrance
@@ -144,6 +145,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(186, {
+		-- journalInstanceID = 186,	-- Hour of Twilight (inherited from the main declaration)
 		q(35439),	-- Hour of Twilight Quest Reward - Heroic completion
 	}),
 }));

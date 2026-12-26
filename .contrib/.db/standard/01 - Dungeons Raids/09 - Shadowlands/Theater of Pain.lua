@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1187, {	-- Theater of Pain
+		journalInstanceID = 1187,	-- Theater of Pain
 		coord = { 53.1, 53.0, MALDRAXXUS },
 		maps = {
 			1683,	-- Theater of Pain

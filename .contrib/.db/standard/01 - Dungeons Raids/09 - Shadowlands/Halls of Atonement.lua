@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1185, {	-- Halls of Atonement
+		journalInstanceID = 1185,	-- Halls of Atonement
 		coord = { 78.4, 48.9, REVENDRETH },
 		maps = {
 			1663,	-- Halls of Atonement

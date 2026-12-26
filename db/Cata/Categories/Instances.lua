@@ -5981,7 +5981,7 @@ s(125677,13398,{b=1,f=5,loc=47,lvl=40,q=3}),
 i(22433,{b=1,f=52,lvl=40,phase=15,q=3}),
 i(19276,{phase=13,q=3}),
 crit(549,{achID=645,awp=30002,id=1})}})}}),
-inst(64,{coords=14210447906782,lore="During the Third War, the wizards of the Kirin Tor battled against the undead armies of the Scourge. When the wizards of Dalaran died in battle, they would rise soon after - adding their former might to the growing Scourge. Frustrated by their lack of progress (and against the advice of his peers) the Archmage, Arugal elected to summon extra-dimensional entities to bolster Dalaran's diminishing ranks. Arugal's summoning brought the ravenous worgen into the world of Azeroth. The feral wolf-men slaughtered not only the Scourge, but quickly turned on the wizards themselves. The worgen sieged the keep of the noble, Baron Silverlaine. Situated above the tiny hamlet of Pyrewood, the keep quickly fell into shadow and ruin. Driven mad with guilt, Arugal adopted the worgen as his children and retreated to the newly dubbed 'Shadowfang Keep'. It's said he still resides there, protected by his massive pet, Fenrus - and haunted by the vengeful ghost of Baron Silverlaine.",lvl=14,maps={310,311,312,313,314,315,316},savedInstanceID=33,zoneTextAreaID=209,g={
+inst(64,{coords=14210447906782,journalInstanceID=64,lore="During the Third War, the wizards of the Kirin Tor battled against the undead armies of the Scourge. When the wizards of Dalaran died in battle, they would rise soon after - adding their former might to the growing Scourge. Frustrated by their lack of progress (and against the advice of his peers) the Archmage, Arugal elected to summon extra-dimensional entities to bolster Dalaran's diminishing ranks. Arugal's summoning brought the ravenous worgen into the world of Azeroth. The feral wolf-men slaughtered not only the Scourge, but quickly turned on the wizards themselves. The worgen sieged the keep of the noble, Baron Silverlaine. Situated above the tiny hamlet of Pyrewood, the keep quickly fell into shadow and ruin. Driven mad with guilt, Arugal adopted the worgen as his children and retreated to the newly dubbed 'Shadowfang Keep'. It's said he still resides there, protected by his massive pet, Fenrus - and haunted by the vengeful ghost of Baron Silverlaine.",lvl=14,maps={310,311,312,313,314,315,316},savedInstanceID=33,zoneTextAreaID=209,g={
 h(-45,{
 q(27355,{awp=40003,c={9},coords=14530394008480,lvl=20,qg=461,r=2,sourceQuest=27272,g={
 qo(1,{providers={{"i",60882}}}),
@@ -6616,7 +6616,7 @@ s(128437,16728,{b=1,f=7,loc=46,lvl=56,q=3,u=2}),
 s(128396,16687,{b=1,f=4,loc=46,lvl=56,q=3,u=2}),
 s(128418,16709,{b=1,f=5,loc=46,lvl=56,q=3,u=2}),
 s(128428,16719,{b=1,f=5,loc=46,lvl=56,q=3,u=2})}})}})}}),
-inst(63,{coords={550256005100,14360426007180},lore="Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",lvl=10,mapID=291,maps={292},savedInstanceID=36,zoneTextAreaID=1581,g={
+inst(63,{coords={550256005100,14360426007180},journalInstanceID=63,lore="Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",lvl=10,mapID=291,maps={292},savedInstanceID=36,zoneTextAreaID=1581,g={
 h(-45,{
 q(168,{coords=14530702004080,lvl=14,qg=656,r=2,rwp=40003,u=2,g={
 qo(1,{providers={{"i",1894}},u=2}),
@@ -18460,7 +18460,7 @@ mnt(98718,{itemID=67151,lvl=78,q=4})}}),
 n(50061,{coords={2070406005240,2070454003900,2070454006380,2070566004260,2070572005900},isRaid=1,g={
 s(212428,69876,{awp=40100,f=6,loc=44,lvl=85,phase=4001,q=4}),
 s(211112,67239,{f=6,loc=44,lvl=84,OnUpdate=_.OnUpdateDB.RemovedWithPhase4001_40100,q=3,rwp=40100,u=2})}})}}),
-inst(75,{coords=23400461004790,isLockoutShared=1,isRaid=1,lvl=85,mapID=282,savedInstanceID=757,g={
+inst(75,{coords=23400461004790,isLockoutShared=1,isRaid=1,journalInstanceID=75,lvl=85,mapID=282,savedInstanceID=757,g={
 h(-12,{
 gach(5425,{phase=42})}),
 e(139,{npcID=47120,g={
@@ -18912,7 +18912,7 @@ i(70394,{b=1,f=53,lvl=85,q=4,r=1}),
 i(70392,{b=1,f=53,lvl=85,q=4,r=2}),
 i(70395,{b=1,f=53,lvl=85,q=4,r=1}),
 gcat(18478,{achID=5425})}})}}),
-inst(73,{coords=14150475406893,isLockoutShared=1,isRaid=1,lvl=85,maps={285,286},savedInstanceID=669,g={
+inst(73,{coords=14150475406893,isLockoutShared=1,isRaid=1,journalInstanceID=73,lvl=85,maps={285,286},savedInstanceID=669,g={
 h(-12,{
 ach(4842,{
 crit(16059,{achID=5506,id=1})}),
@@ -19147,7 +19147,7 @@ s(209455,65019,{b=1,f=4,loc=42,lvl=85,q=4}),
 s(209458,65022,{b=1,f=7,loc=45,lvl=85,q=4}),
 s(209488,65057,{b=1,f=5,loc=45,lvl=85,q=4}),
 i(65026,{b=1,f=53,lvl=85,q=4})}})}})}}),
-inst(72,{coords=2410342007770,isLockoutShared=1,isRaid=1,lvl=85,mapID=294,maps={295,296},savedInstanceID=671,g={
+inst(72,{coords=2410342007770,isLockoutShared=1,isRaid=1,journalInstanceID=72,lvl=85,mapID=294,maps={295,296},savedInstanceID=671,g={
 h(-12,{
 ach(4850,{
 crit(16061,{achID=5506,id=1})}),
@@ -19326,7 +19326,7 @@ s(206829,60236,{b=1,f=5,loc=47,lvl=85,q=4}),
 s(206823,60229,{b=1,f=7,loc=47,lvl=85,q=4}),
 i(60226,{b=1,f=52,lvl=85,q=4}),
 i(60233,{b=1,f=53,lvl=85,q=4})}})}})}}),
-inst(74,{coords=2490383708063,isLockoutShared=1,isRaid=1,lvl=85,mapID=328,savedInstanceID=754,g={
+inst(74,{coords=2490383708063,isLockoutShared=1,isRaid=1,journalInstanceID=74,lvl=85,mapID=328,savedInstanceID=754,g={
 h(-12,{
 ach(4851,{
 crit(16060,{achID=5506,id=1})}),
@@ -19429,7 +19429,7 @@ s(209761,65385,{b=1,f=7,loc=46,lvl=85,q=4}),
 s(209757,65380,{b=1,f=7,loc=46,lvl=85,q=4}),
 s(209758,65381,{b=1,f=5,loc=46,lvl=85,q=4}),
 i(65382,{b=1,f=52,lvl=85,q=4})}})}})}}),
-inst(78,{awp=40200,coords=1980473007810,isRaid=1,lvl=85,maps={367,368,369},phase=41,savedInstanceID=720,g={
+inst(78,{awp=40200,coords=1980473007810,isRaid=1,journalInstanceID=78,lvl=85,maps={367,368,369},phase=41,savedInstanceID=720,g={
 ah(71086,{c={5,7,8,9,11},isRaid=1,lvl=85,type="i",g={
 q(29453,{description="This quest is auto accepted upon killing a Molten Lord.",isBreadcrumb=1,maps={1453},nextQuests={29132},qg=53115,r=2}),
 q(29452,{description="This quest is auto accepted upon killing a Molten Lord.",isBreadcrumb=1,maps={1454},nextQuests={29129},qg=53115,r=1}),
@@ -19874,7 +19874,7 @@ s(213660,71613,{b=1,f=4,loc=45,lvl=85,q=4}),
 i(69150,{b=1,f=53,lvl=85,q=4}),
 i(69110,{b=1,f=53,lvl=85,q=4}),
 i(69167,{b=1,f=53,lvl=85,q=4})}})}})}}),
-inst(187,{awp=40300,coords={750619002720,14460647004990},isLockoutShared=1,isRaid=1,lvl=85,mapID=409,maps={410,411,412,413,414,415},phase=42,savedInstanceID=967,g={
+inst(187,{awp=40300,coords={750619002720,14460647004990},isLockoutShared=1,isRaid=1,journalInstanceID=187,lvl=85,mapID=409,maps={410,411,412,413,414,415},phase=42,savedInstanceID=967,g={
 ah(6181,{c={4},isRaid=1,lvl=85,type="a",g={
 q(29802,{c={4},coords=4090502005960,description="Yes, you actually have to pay the 10 000 gold to progress on this questline.",qg=55476,qi=74256,sourceQuest=29801,g={
 qo(3,{c={4},cost={{"i",74752,1}}}),
@@ -20279,7 +20279,7 @@ s(216387,78471,{b=1,f=32,lvl=85,q=4})}})}}),
 n(53879,{sharedDescription="For the encounter Spine of Deathwing:\n\nKill the Corruption tentacles on Deathwing's back and stay in its place to be secured by Grasping Tendrils during Deathwing's rolls. The objective is to allow Hideous Amalgamations to consume Corrupted Blood, and kill them when facing the forward armour plating on Deathwing's back. Then kill the revealed Burning Tendon, move forward and repeat the process.",g={
 n(55891),
 n(55870)}})}}),
-inst(66,{coords=340717705298,mapID=283,maps={284},savedInstanceID=645,g={
+inst(66,{coords=340717705298,journalInstanceID=66,mapID=283,maps={284},savedInstanceID=645,g={
 h(-45,{
 q(28741,{qg=49476,sourceQuest=28738,g={
 qo(1,{providers={{"n",39705}}}),
@@ -20395,7 +20395,7 @@ h(-66,{phase=41,g={
 e(109,{npcID=39705,g={
 ach(41139,{
 crit(71205,{achID=41148,awp=40200,id=1})})}})}}))}}),
-inst(184,{awp=40300,coords={750577003040,14460647004990},description="Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",mapID=401,maps={402,403,404,405,406},phase=42,savedInstanceID=938,g={
+inst(184,{awp=40300,coords={750577003040,14460647004990},description="Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",journalInstanceID=184,mapID=401,maps={402,403,404,405,406},phase=42,savedInstanceID=938,g={
 h(-45,{
 q(30097,{qg=57864,g={
 qo(1,{providers={{"i",77955}}}),
@@ -20460,7 +20460,7 @@ s(214128,72821,{b=1,f=7,loc=41,lvl=85,q=4}),
 s(214124,72817,{b=1,f=7,loc=46,lvl=85,q=4}),
 s(214131,72824,{b=1,f=5,loc=42,lvl=85,q=4}),
 s(214130,72823,{b=1,f=5,loc=40,lvl=85,q=4})}})})}}),
-inst(71,{coords=2410192005420,lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",mapID=293,savedInstanceID=670,g={
+inst(71,{coords=2410192005420,journalInstanceID=71,lore="Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",mapID=293,savedInstanceID=670,g={
 h(-45,{
 q(28854,{qg=50387,g={
 qo(1,{providers={{"n",40484}}}),
@@ -20552,7 +20552,7 @@ h(-66,{phase=41,g={
 e(131,{npcID=39625,g={
 ach(41143,{
 crit(71213,{achID=41148,awp=40200,id=9})})}})}}))}}),
-inst(70,{coords=2490718105216,mapID=297,maps={298,299},savedInstanceID=644,g={
+inst(70,{coords=2490718105216,journalInstanceID=70,mapID=297,maps={298,299},savedInstanceID=644,g={
 h(-45,{
 q(28746,{qg=39908,sourceQuest=28654,g={
 s(210924,66913,{b=1,f=7,loc=44,q=3}),
@@ -20689,7 +20689,7 @@ h(-66,{phase=41,g={
 e(130,{npcID=39378,g={
 ach(41144,{
 crit(71210,{achID=41148,awp=40200,id=6})})}})}}))}}),
-inst(186,{awp=40300,coords={750662002920,14460647004990},mapID=399,maps={400},phase=42,savedInstanceID=940,g={
+inst(186,{awp=40300,coords={750662002920,14460647004990},journalInstanceID=186,mapID=399,maps={400},phase=42,savedInstanceID=940,g={
 h(-45,{
 q(30103,{qgs={54548,54634,54972,55779},sourceQuest=30102,g={
 s(214162,72858,{b=1,f=4,loc=44,lvl=85,q=4}),
@@ -20735,7 +20735,7 @@ i(72901,{b=1,f=53,lvl=85,q=4}),
 s(214167,72863,{b=1,f=28,lvl=85,q=4}),
 s(214170,72866,{b=1,f=25,lvl=85,q=4}),
 i(72900,{b=1,f=53,lvl=85,q=4})}})})}}),
-inst(69,{coords=2490605306429,mapID=277,savedInstanceID=755,g={
+inst(69,{coords=2490605306429,journalInstanceID=69,mapID=277,savedInstanceID=755,g={
 h(-45,{
 q(28870,{coords=2490549003270,isBreadcrumb=1,nextQuests={28781,28783},qg=47684,sourceQuest=28520}),
 q(28781,{qg=50038,sourceQuest=28870,g={
@@ -20831,7 +20831,7 @@ h(-66,{phase=41,g={
 e(122,{npcID=44819,g={
 ach(41145,{
 crit(71207,{achID=41148,awp=40200,id=3})})}})}}))}}),
-inst(67,{coords=2070475005205,mapID=324,savedInstanceID=725,g={
+inst(67,{coords=2070475005205,journalInstanceID=67,mapID=324,savedInstanceID=725,g={
 h(-45,{
 q(28814,{qg=50048,sourceQuest=28815,g={
 qo(1,{providers={{"n",42333}}}),
@@ -20925,7 +20925,7 @@ h(-66,{phase=41,g={
 e(113,{npcID=42333,g={
 ach(41141,{
 crit(71208,{achID=41148,awp=40200,id=4})})}})}}))}}),
-inst(68,{coords=2490767608444,mapID=325,savedInstanceID=657,g={
+inst(68,{coords=2490767608444,journalInstanceID=68,mapID=325,savedInstanceID=657,g={
 h(-45,{
 q(28779,{qg=49943,sourceQuest=28845,g={
 qo(1,{cr=43878,providers={{"i",65660}}}),
@@ -21011,7 +21011,7 @@ h(-66,{phase=41,g={
 e(116,{npcID=43875,g={
 ach(41142,{
 crit(71211,{achID=41148,awp=40200,id=7})})}})}}))}}),
-inst(65,{coords=2040710002900,mapID=322,maps={323},savedInstanceID=643,g={
+inst(65,{coords=2040710002900,journalInstanceID=65,mapID=322,maps={323},savedInstanceID=643,g={
 h(-45,{
 q(28834,{qg=50270,r=2,g={
 s(209946,65654,{b=1,f=7,loc=45,q=3}),
@@ -21111,7 +21111,7 @@ h(-66,{phase=41,g={
 e(104,{npcID=44566,g={
 ach(41140,{
 crit(71206,{achID=41148,awp=40200,id=2})})}})}}))}}),
-inst(185,{awp=40300,coords={750229006440,14460647004990},mapID=398,phase=42,savedInstanceID=939,g={
+inst(185,{awp=40300,coords={750229006440,14460647004990},journalInstanceID=185,mapID=398,phase=42,savedInstanceID=939,g={
 h(-45,{
 q(30104,{qg=57864,sourceQuests={30096,30097},g={
 i(72880,{b=1,f=52,lvl=85,q=4}),
@@ -21168,7 +21168,7 @@ i(72899,{b=1,f=53,lvl=85,q=4})}})}),
 n(55500,{sharedDescription="|CFFFF0000Listen to Illidan, these mobs do have lethal abilities!|r",g={
 n(54927),
 n(54500)}})}}),
-inst(77,{awp=40100,coords=19420818006430,mapID=333,phase=4001,savedInstanceID=568,g={
+inst(77,{awp=40100,coords=19420818006430,journalInstanceID=77,mapID=333,phase=4001,savedInstanceID=568,g={
 d(2,{
 h(-45,{
 q(29188,{qg=23761,u=2}),
@@ -21295,7 +21295,7 @@ s(212328,69575,{b=1,f=23,lvl=85,q=4}),
 s(212333,69580,{b=1,f=6,loc=40,lvl=85,q=4}),
 s(212335,69582,{b=1,f=7,loc=41,lvl=85,q=4}),
 s(212327,69574,{b=1,f=5,loc=41,lvl=85,q=4})}})})}}),
-inst(76,{awp=40100,coords=14340720003290,mapID=337,phase=4001,savedInstanceID=859,g={
+inst(76,{awp=40100,coords=14340720003290,journalInstanceID=76,mapID=337,phase=4001,savedInstanceID=859,g={
 d(2,{
 h(-12,{
 ach(5744)}),

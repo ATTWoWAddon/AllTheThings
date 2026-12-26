@@ -62,6 +62,7 @@ local CUTTING_EDGE_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhas
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE_HEART_OF_FEAR, inst(330, {	-- Heart of Fear
+		journalInstanceID = 330,	-- Heart of Fear
 		coord = { 39.0, 34.9, DREAD_WASTES },	-- Heart of Fear
 		maps = {
 			474,	-- Oratorium of the Voice

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1274, {	-- City of Threads
+		journalInstanceID = 1274,	-- City of Threads
 		coord = { 46.7, 63.4, AZJ_KAHET },
 		maps = {
 			2343,	-- City of Threads

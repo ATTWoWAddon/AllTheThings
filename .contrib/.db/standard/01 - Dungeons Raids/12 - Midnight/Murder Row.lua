@@ -35,6 +35,7 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1304, {	-- Murder Row
+		journalInstanceID = 1304,	-- Murder Row
 		InRetailSeason=InRetailSeason,
 		coord = { 56.8, 61.1, MAP.MIDNIGHT.SILVERMOON_CITY },
 		timeline = { ADDED_12_0_1_LAUNCH },

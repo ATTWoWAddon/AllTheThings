@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1269, {	-- The Stonevault
+		journalInstanceID = 1269,	-- The Stonevault
 		coord = { 46.8, 8.5, THE_RINGING_DEEPS },
 		maps = { 2341 },	-- The Stonevault
 		groups = {

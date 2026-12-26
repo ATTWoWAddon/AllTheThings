@@ -29,6 +29,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(70, {	-- Halls of Origination
+		journalInstanceID = 70,	-- Halls of Origination
 		mapID = 297,
 		coord = { 71.81, 52.16, ULDUM },	-- Halls of Origination
 		timeline = { ADDED_4_0_3 },
@@ -314,6 +315,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(70, {
+		-- journalInstanceID = 70,	-- Halls of Origination (inherited from the main declaration)
 		q(35415),	-- Halls of Origination Reward Quest
 		q(35424),	-- Halls of Origination Reward Quest
 		q(35420),	-- Halls of Origination Bonus Rewards

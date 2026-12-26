@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(716, {	-- Eye of Azshara
+		journalInstanceID = 716,	-- Eye of Azshara
 		mapID = 713,
 		coord = { 61.2, 41.1, AZSUNA },
 		lvl = 98,

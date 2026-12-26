@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FOUR, {
 	inst(76, {	-- Zul'Gurub
+		_drop = { "journalInstanceID" },	-- The Zul'Gurub journal entry belongs to the Cataclysm dungeon.
 		lore = "Over a thousand years ago the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, called forth the avatar of an ancient and terrible blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire collapsed upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows, where they erected a great temple to Hakkar in order to prepare for his arrival into the physical world.",
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 19,	-- Zul'Gurub

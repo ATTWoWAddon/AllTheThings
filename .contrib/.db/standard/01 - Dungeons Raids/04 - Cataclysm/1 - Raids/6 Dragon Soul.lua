@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(187, {	-- Dragon Soul
+		journalInstanceID = 187,	-- Dragon Soul
 		mapID = 409,	-- Wyrmrest Temple [Starting Area]
 		coords = {
 			{ 64.7, 49.9, TANARIS },	-- entrance to CoT

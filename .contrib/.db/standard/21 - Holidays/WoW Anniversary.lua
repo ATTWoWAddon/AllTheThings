@@ -2393,6 +2393,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 				}),
 			}),
 			inst(1301, {	-- Blackrock Depths
+				journalInstanceID = 1301,	-- Blackrock Depths (20th Anniversary raid)
 				symselector=SymSelector.WOW_ANNIVERSARY_20_BRD,
 				maps = {
 					2362,	-- Shadowforge City

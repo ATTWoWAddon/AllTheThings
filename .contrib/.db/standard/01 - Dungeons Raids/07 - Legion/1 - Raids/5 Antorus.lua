@@ -329,6 +329,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(946, {	-- Antorus, the Burning Throne
+		journalInstanceID = 946,	-- Antorus, the Burning Throne
 		coord = { 54.9, 62.3, ANTORAN_WASTES },
 		timeline = { ADDED_7_3_0 },
 		maps = {
@@ -713,6 +714,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.LEGION, {
 		inst(946, {
+			-- journalInstanceID = 946,	-- Antorus, the Burning Throne (inherited from the main declaration)
 			timeline = { ADDED_7_3_0 },
 			groups = {
 				q(45460),	-- Garothi Worldbreaker
@@ -756,6 +758,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.DF, {
 		inst(946, {
+			-- journalInstanceID = 946,	-- Antorus, the Burning Throne (inherited from the main declaration)
 			timeline = { ADDED_10_1_5 },
 			groups = {
 				q(77246),	-- after <Channel the power of your weapon into the gateway.> for Grimoire of the Xorothian Felhunter (itemID 208050)

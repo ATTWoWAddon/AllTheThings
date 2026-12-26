@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE, inst(324, {	-- Siege of Niuzao Temple
+		journalInstanceID = 324,	-- Siege of Niuzao Temple
 		coord = { 35.0, 82.0, TOWNLONG_STEPPES },
 		timeline = { ADDED_5_0_4 },
 		maps = { SIEGE_OF_NIUZAO_TEMPLE, SIEGE_OF_NIUZAO_TEMPLE_THE_HOLLOWED_OUT_TREE, SIEGE_OF_NIUZAO_TEMPLE_UPPER_TREE_RING },
@@ -287,6 +288,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(324, {
+			-- journalInstanceID = 324,	-- Siege of Niuzao Temple (inherited from the main declaration)
 			q(31633),	-- Siege of Niuzao Temple Challenge Mode - Bronze Addition (Nth)
 			q(31626),	-- Siege of Niuzao Temple Challenge Mode - Consolation (Nth)
 			q(31647),	-- Siege of Niuzao Temple Challenge Mode - Gold Addition (Nth)
@@ -295,6 +297,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(324, {
+			-- journalInstanceID = 324,	-- Siege of Niuzao Temple (inherited from the main declaration)
 			q(35312),	-- Siege of Niuzao Reward Quest
 			q(35461),	-- Siege of Niuzao Reward Quest
 		}),

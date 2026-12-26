@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(860, {	-- Return to Karazhan
+		journalInstanceID = 860,	-- Return to Karazhan
 		coord = { 46.7, 70.1, DEADWIND_PASS },
 		timeline = { ADDED_7_1_0 },
 		maps = {
@@ -781,6 +782,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(860, {
+		-- journalInstanceID = 860,	-- Return to Karazhan (inherited from the main declaration)
 		timeline = { ADDED_7_1_0 },
 		groups = {
 			q(45393),	-- Moroes cutscene

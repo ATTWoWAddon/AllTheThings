@@ -204,6 +204,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(786, {	-- The Nighthold
+		journalInstanceID = 786,	-- The Nighthold
 		coords = {
 			{ 43.3, 62.3, SURAMAR },	-- entrance that leads underground
 			{ 44.1, 59.7, SURAMAR },	-- actual raid entrance
@@ -1024,6 +1025,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(786, {
+		-- journalInstanceID = 786,	-- The Nighthold (inherited from the main declaration)
 		timeline = { ADDED_7_1_0 },
 		groups = {
 			q(45318),	-- Skorpyron

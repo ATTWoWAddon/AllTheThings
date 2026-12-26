@@ -66,6 +66,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(558, {	-- Iron Docks
+		journalInstanceID = 558,	-- Iron Docks
 		mapID = 595,
 		coord = { 45.36, 13.52, GORGROND },
 		lvl = 92,
@@ -160,6 +161,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(558, {
+		-- journalInstanceID = 558,	-- Iron Docks (inherited from the main declaration)
 		q(34536),	-- Iron Docks Challenge Mode - Bronze Addition (Nth)
 		q(34526),	-- Iron Docks Challenge Mode - Consolation (Nth)
 		q(34538),	-- Iron Docks Challenge Mode - Gold Addition (Nth)

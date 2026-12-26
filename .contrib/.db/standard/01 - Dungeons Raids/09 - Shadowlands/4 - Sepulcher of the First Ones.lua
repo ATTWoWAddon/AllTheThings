@@ -365,6 +365,7 @@ InstanceHelper.LFRQueueNPC = {	-- Queue NPC
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1195, {	-- Sepulcher of the First Ones
+		journalInstanceID = 1195,	-- Sepulcher of the First Ones
 		coord = { 80.9, 53.4, ZERETH_MORTIS },
 		timeline = { ADDED_9_2_0 },
 		maps = {
@@ -1119,6 +1120,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1195, {	-- Sepulcher of the First Ones
+		-- journalInstanceID = 1195,	-- Sepulcher of the First Ones (inherited from the main declaration)
 		timeline = { ADDED_9_2_0 },
 		groups = {
 			-- Normal

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1182, {	-- The Necrotic Wake
+		journalInstanceID = 1182,	-- The Necrotic Wake
 		coord = { 40.0, 55.3, BASTION },
 		maps = {
 			1666,	-- The Necrotic Wake

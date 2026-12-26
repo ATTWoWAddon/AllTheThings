@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1189, {	-- Sanguine Depths
+		journalInstanceID = 1189,	-- Sanguine Depths
 		coord = { 51.0, 30.1, REVENDRETH },
 		maps = {
 			1675,	-- Depths of Despair

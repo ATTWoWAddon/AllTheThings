@@ -23,6 +23,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(277, {	-- Halls of Stone
+		-- #if AFTER MOP
+		journalInstanceID = 277,	-- Halls of Stone
+		-- #endif
 		mapID = HALLS_OF_STONE,
 		coord = { 44.8, 14.5, THE_STORM_PEAKS },
 		timeline = { ADDED_3_0_2 },
@@ -383,6 +386,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(277, {
+		-- journalInstanceID = 277,	-- Halls of Stone (inherited from the main declaration)
 		q(35465),	-- Halls of Stone Reward Quest - Normal completion
 		q(35468),	-- Halls of Stone Reward Quest - Heroic completion
 	}),

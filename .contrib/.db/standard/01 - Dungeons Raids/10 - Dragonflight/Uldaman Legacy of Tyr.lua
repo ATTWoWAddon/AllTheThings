@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1197, {	-- Uldaman: Legacy of Tyr
+		journalInstanceID = 1197,	-- Uldaman: Legacy of Tyr
 		coord = {41.2, 10.3, BADLANDS },
 		timeline = { ADDED_10_0_2 },
 		maps = {

@@ -288,6 +288,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1296, {	-- Liberation of Undermine
+		journalInstanceID = 1296,	-- Liberation of Undermine
 		coord = { 42.0, 50.2, UNDERMINE },
 		timeline = { ADDED_11_1_0_SEASONSTART },
 		maps = {
@@ -923,6 +924,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 	inst(1296, {	-- Liberation of Undermine
+		-- journalInstanceID = 1296,	-- Liberation of Undermine (inherited from the main declaration)
 		timeline = { ADDED_11_1_0_SEASONSTART },
 		groups = {
 			n(FACTIONS, {
@@ -935,6 +937,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 			}),
 		},
 	}),
+	-- journalInstanceID = 1296,	-- Liberation of Undermine (inherited by the instance)
 	inst(1296, bubbleDown({	-- Liberation of Undermine
 		isWeekly = true,
 	},{

@@ -29,6 +29,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(283, {	-- The Violet Hold (Wrath)
+		-- #if AFTER MOP
+		journalInstanceID = 283,	-- The Violet Hold (Wrath)
+		-- #endif
 		description = "The bosses are random on all difficulties.",
 		mapID = THE_VIOLET_HOLD_WRATH,
 		coord = { 66.6, 67.9, NORTHREND_DALARAN },
@@ -403,6 +406,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(283, {
+		-- journalInstanceID = 283,	-- The Violet Hold (inherited from the main declaration)
 		q(35478),	-- The Violet Hold Reward Quest - Normal completion
 		q(35480),	-- The Violet Hold Reward Quest - Heroic completion
 	}),

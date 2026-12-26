@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(959, {	-- Invasion Points
+		journalInstanceID = 959,	-- Invasion Points (no lockout map assigned)
 		-- sourceQuests = { },	-- TODO pretty sure a quest is required to unlock these
 		coords = {
 			{ 38.8, 12.4, EREDATH },
@@ -441,6 +442,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(959, {
+			-- journalInstanceID = 959,	-- Invasion Points (inherited from the main declaration)
 			timeline = { ADDED_7_3_0 },
 			groups = {
 				-- secondary quests trigger multiple times throughout the week (aka if you complete it on tuesday and wednesday, both official + secondary quest pop both days).

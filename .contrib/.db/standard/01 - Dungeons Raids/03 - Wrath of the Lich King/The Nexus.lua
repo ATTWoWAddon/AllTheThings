@@ -23,6 +23,9 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(281, {	-- The Nexus
+		-- #if AFTER MOP
+		journalInstanceID = 281,	-- The Nexus
+		-- #endif
 		mapID = THE_NEXUS,
 		coord = { 28.1, 28.1, BOREAN_TUNDRA },
 		timeline = { ADDED_3_0_2 },
@@ -481,6 +484,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(281, {
+		-- journalInstanceID = 281,	-- The Nexus (inherited from the main declaration)
 		q(35513),	-- The Nexus - Reward Quest - Normal completion
 		q(35514),	-- The Nexus - Reward Quest - Heroic completion
 		q(35515),	-- The Nexus - Bonus Objective Reward Quest - kill Commander Stoutbeard (A) / Commander Kolurg (H) (Heroic only)

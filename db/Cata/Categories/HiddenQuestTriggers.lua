@@ -94,7 +94,7 @@ h(-579,{awp=30300,e=9,g={
 h(-45,{e=9,g={
 hqt(24661,{e=9})}})}})}}),
 x(4,{awp=40003,g={
-inst(78,{awp=40200,isRaid=1,savedInstanceID=720,g={
+inst(78,{awp=40200,isRaid=1,journalInstanceID=78,savedInstanceID=720,g={
 ah(71086,{type="i",g={
 h(-45,{
 hqt(29592)})}})}}),

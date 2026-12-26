@@ -16,7 +16,9 @@ MERGE_OBJECT_FIELDS = {
 	-- #ENDIF
 	},
 	speciesID = { "pb","crs","itemID" },
-	instanceID = { "isRaid" },
+	-- Share the journal ID declared on the dungeon or raid with repeated
+	-- references in this build. Retired versions can opt out with _drop.
+	instanceID = { "isRaid","journalInstanceID" },
 	mapID = { "maps" },
 	mountID = { "itemID", "_drop" },
 	questID = { "type","sourceQuests","altQuests","isBreadcrumb","c","r","races","lvl","OnTooltip","_type","_area","_category","_text","name","description","nextQuests","isDaily","isMonthly","isYearly","repeatable","g","poiIDs","lc" },
@@ -30,7 +32,7 @@ MERGE_OBJECT_FIELDS = {
 MERGE_FROM_OBJECT_FIELDS = {
 	artifactID = { "races" },
 	speciesID = { "pb" },
-	instanceID = { "isRaid" },
+	instanceID = { "isRaid","journalInstanceID" },
 	mapID = { "maps" },
 	questID = { "sourceQuests", "isBreadcrumb", "nextQuests" },
 	itemID = { "collectible","c","customCollect","isWeekly","isYearly","isDaily","r","type","sourceQuests","sourceAchievements",},

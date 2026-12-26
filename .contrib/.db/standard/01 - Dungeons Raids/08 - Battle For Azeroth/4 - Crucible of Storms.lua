@@ -58,6 +58,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1177, {	-- Crucible of Storms
+		journalInstanceID = 1177,	-- Crucible of Storms
 		coord = { 83.8, 47.0, STORMSONG_VALLEY },
 		timeline = { ADDED_8_1_0 },
 		maps = {

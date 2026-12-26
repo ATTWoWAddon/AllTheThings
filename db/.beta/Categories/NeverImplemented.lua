@@ -32490,7 +32490,7 @@ s(99105,163370,{b=1,f=3,lvl=45}),
 s(99106,163371,{b=1,f=3,lvl=45}),
 s(99150,163415,{b=1,f=3,lvl=45})})})})}),
 x(8.01,{awp=80100,g={
-inst(1031,{isRaid=1,savedInstanceID=1861,g={
+inst(1031,{isRaid=1,journalInstanceID=1031,savedInstanceID=1861,g={
 flt(4,{
 s(102701,166406,{b=1,f=4,loc=42,lvl=50}),
 s(102705,166407,{b=1,f=4,loc=41,lvl=50})}),
@@ -33216,7 +33216,7 @@ flt(53,{
 i(184055,{b=1,f=53,lvl=50,spellID=336126}),
 i(184056,{b=1,f=53,lvl=50,spellID=336128}),
 i(184057,{b=1,f=53,lvl=50,spellID=336135})})}),
-inst(786,{isRaid=1,savedInstanceID=1530,g={
+inst(786,{isRaid=1,journalInstanceID=786,savedInstanceID=1530,g={
 cl(6,{
 s(113081,180553,{b=1,c={6},f=7,loc=42,lvl=45}),
 s(113085,180554,{b=1,c={6},f=7,loc=46,lvl=45}),
@@ -51231,7 +51231,7 @@ i(176003,{b=1,lvl=60}),
 i(178393,{b=1,lvl=60}),
 i(176004,{b=1,lvl=60}),
 i(176009,{b=1,lvl=60})}),
-inst(1193,{isRaid=1,savedInstanceID=2450,g={
+inst(1193,{isRaid=1,journalInstanceID=1193,savedInstanceID=2450,g={
 s(113579,181374,{b=1,f=32,lvl=50})}}),
 s(114087,182350,{b=1,f=23,lvl=50}),
 s(112915,180152,{b=1,f=22}),

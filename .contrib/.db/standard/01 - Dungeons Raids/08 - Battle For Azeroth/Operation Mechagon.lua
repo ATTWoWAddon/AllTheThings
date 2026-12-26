@@ -711,6 +711,7 @@ appendAllGroups(INSTANCE_GROUPS, SeasonDifficultyGroups)
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1178, {	-- Operation: Mechagon
+		journalInstanceID = 1178,	-- Operation: Mechagon
 		coord = { 73.1, 36.3, MECHAGON },
 		timeline = {ADDED_8_2_0},
 		maps = {

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(73, {	-- Blackwing Descent
+		journalInstanceID = 73,	-- Blackwing Descent
 		coord = { 47.54, 68.93, EASTERN_KINGDOMS },	-- Blackwing Descent (This is the metamap it uses, don't change!)
 		timeline = { ADDED_4_0_3 },
 		maps = {

@@ -337,6 +337,7 @@ InstanceHelper.LFRQueueNPC = {	-- Queue NPC
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1190, {	-- Castle Nathria
+		journalInstanceID = 1190,	-- Castle Nathria
 		coord = { 46.1, 41.5, REVENDRETH },
 		maps = {
 			1734,	-- Revendreth (?)
@@ -1138,6 +1139,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1190, {	-- Castle Nathria
+		-- journalInstanceID = 1190,	-- Castle Nathria (inherited from the main declaration)
 		q(60680),	-- LFR 'The Leeching Vaults' Completed
 		q(62949),	-- Sire Denathrius Slain (spellID 345481)
 		q(62871),	-- Shriekwing

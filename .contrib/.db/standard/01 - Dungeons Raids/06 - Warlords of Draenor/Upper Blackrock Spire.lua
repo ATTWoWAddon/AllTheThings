@@ -54,6 +54,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(559, {	-- Upper Blackrock Spire
+		journalInstanceID = 559,	-- Upper Blackrock Spire
 		coord = { 78.94, 33.62, BLACKROCK_MOUNTAIN },
 		maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },
 		lvl = 100,
@@ -234,6 +235,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(559, {
+		-- journalInstanceID = 559,	-- Upper Blackrock Spire (inherited from the main declaration)
 		q(36865),	-- UBRS Event Dungeon Reward Quest
 		q(34554),	-- Upper Blackrock Spire Challenge Mode - Bronze Addition (Nth)
 		q(34531),	-- Upper Blackrock Spire Challenge Mode - Consolation (Nth)

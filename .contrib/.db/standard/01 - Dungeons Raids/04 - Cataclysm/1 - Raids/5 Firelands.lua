@@ -80,6 +80,7 @@ local HEROIC_DIFFICULTY_ID = DIFFICULTY.LEGACY_RAID.MULTI.HEROIC;
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_RAGE_OF_THE_FIRELANDS, inst(78, {	-- Firelands
+		journalInstanceID = 78,	-- Firelands
 		coord = { 47.3, 78.1, MOUNT_HYJAL },
 		timeline = { ADDED_4_2_0 },
 		maps = { 367, 368, 369 },
@@ -1124,6 +1125,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.CATA, {
 	inst(78, {	-- Firelands
+		-- journalInstanceID = 78,	-- Firelands (inherited from the main declaration)
 		timeline = { ADDED_4_2_0 },
 		groups = {
 			header(HEADERS.Item, 71086, {	-- Dragonwrath, Tarecgosa's Rest

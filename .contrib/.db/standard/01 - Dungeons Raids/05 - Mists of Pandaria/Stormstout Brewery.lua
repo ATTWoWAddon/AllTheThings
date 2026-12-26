@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE, inst(302, {	-- Stormstout Brewery
+		journalInstanceID = 302,	-- Stormstout Brewery
 		coord = { 36.0, 69.0, VALLEY_OF_THE_FOUR_WINDS },
 		timeline = { ADDED_5_0_4 },
 		maps = { STORMSTOUT_BREWERY_GRAIN_CELLAR, STORMSTOUT_BREWERY_STORMSTOUT_BREWHALL, STORMSTOUT_BREWERY_THE_GREAT_WHEEL, STORMSTOUT_BREWERY_THE_TASTING_ROOM },
@@ -293,6 +294,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(302, {
+			-- journalInstanceID = 302,	-- Stormstout Brewery (inherited from the main declaration)
 			q(31621),	-- Stormstout Brewery Challenge Mode - Bronze Addition (Nth)
 			q(31620),	-- Stormstout Brewery Challenge Mode - Consolation (Nth)
 			q(31623),	-- Stormstout Brewery Challenge Mode - Gold Addition (Nth)
@@ -301,6 +303,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(302, {
+			-- journalInstanceID = 302,	-- Stormstout Brewery (inherited from the main declaration)
 			q(35323),	-- Stormstout Brewery Reward Quest
 			q(35324),	-- Stormstout Brewery Reward Quest
 		}),

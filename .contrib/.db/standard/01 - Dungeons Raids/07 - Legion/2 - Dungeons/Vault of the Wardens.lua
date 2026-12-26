@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(707, {	-- Vault of the Wardens
+		journalInstanceID = 707,	-- Vault of the Wardens
 		coord = { 48.0, 82.1, AZSUNA },
 		maps = { 710, 711, 712 },
 		groups = {

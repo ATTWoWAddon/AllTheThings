@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(968, {	-- Atal'Dazar
+		journalInstanceID = 968,	-- Atal'Dazar
 		coord = { 43.5, 39.4, ZULDAZAR },
 		maps = {
 			934,	-- Atal'Dazar
