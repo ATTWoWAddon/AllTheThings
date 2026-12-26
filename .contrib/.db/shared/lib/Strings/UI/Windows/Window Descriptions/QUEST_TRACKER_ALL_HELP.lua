@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + clique direito para listar todas as missões do seu registro de missões",	-- TODO: verify it.
 		ru = "Ctrl + ПКМ — все задания из журнала заданий",	-- TODO: verify it.
 		cn = "Ctrl + 右键点击：列出任务日志中的所有任务",	-- TODO: verify it.
-		tw = "Ctrl + 右鍵點擊即可列出任務日誌中的所有任務",	-- TODO: verify it.
+		tw = [[~"Ctrl + 右鍵點擊即可列出" .. QUEST_LOG .. "中的所有任務"]],	-- TODO: verify it.
 	},
 })

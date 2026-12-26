@@ -599,7 +599,10 @@ if localeString == "zhCN" or localeString == "zhTW" then
 			["舊時血色修道院"] = "舊血色",				-- ["Scarlet Monastery of Old"] = "SM: Old"
 			["管理者鹿盔"] = "鹿盔",					-- ["Majordomo Staghelm"] = "Majordomo"
 			["全能魔像防禦系統"] = "全能魔像",			-- ["Omnotron Defense System"] = "Omnitron"
-			["瓦莉歐娜和瑟拉里恩"] = "瓦莉歐娜、瑟拉里恩",	-- ["Theralion and Valiona"] = "Theralion&Valiona"
+			-- Achievement 5117 reverses the order used by the two encounter tables.
+			["瑟拉里恩和瓦莉歐娜"] = "瑟拉里恩、瓦莉歐娜",	-- Theralion and Valiona (JournalEncounter 157)
+			["瑟拉里恩與瓦莉歐娜"] = "瑟拉里恩、瓦莉歐娜",	-- Theralion and Valiona (DungeonEncounter 1032)
+			["瓦莉歐娜和瑟拉里恩"] = "瓦莉歐娜、瑟拉里恩",	-- Heroic: Valiona and Theralion (Achievement 5117)
 			["『火焰先知』丁卓爾‧睿迅"] = "丁卓爾‧睿迅",	-- ["Tindral Sageswift, Seer of the Flame"] = "Tindral Sageswift"
 			["薇克希和齒輪幫"] = "薇克希",			-- ["Vexie and the Geargrinders"] = "Vexie & the Geargrinders"
 			["巴勒羅克，守門人"] = "巴勒羅克",			-- ["Baleroc, the Gatekeeper"] = "Baleroc"
@@ -615,8 +618,10 @@ if localeString == "zhCN" or localeString == "zhTW" then
 			["『惡性之毒』伐許尼克"] = "伐許尼克",		-- ["Vashnik the Malignant"] = "Vashnik"
 			["『纏魂者』尼札利"] = "尼札利",			-- ["Nek'zali the Soulcoiler"] = "Nek'zali"
 			["創業英雄：地心之戰第%s*2%s*季"] = "創業英雄：地心 S2",	-- Enterprising Hero: The War Within Season Two
-			["地心之戰鑰石傳奇：第%s*2%s*季"] = "地心鑰石傳奇：S2",	-- The War Within Keystone Legend: Season Two	-- TODO: verify it.
+			["地心之戰鑰石傳奇：第二季"] = "地心鑰石傳奇：S2",	-- The War Within Keystone Legend: Season Two (40951)
 
+			-- NPC 11536 uses different middle dots on Retail and Classic clients.
+			["軍需官米蘭達·布利洛克"] = "軍需官米蘭達",		-- Quartermaster Miranda Breechlock
 			["軍需官米蘭達‧布利洛克"] = "軍需官米蘭達",		-- ["Quartermaster Miranda Breechlock"] = "Quartermaster Miranda"
 			["蒼藍高地"] = "蒼藍",					-- ["The Azure Span"] = "Azure Span"
 			["禁忌之境"] = "禁忌",					-- ["The Forbidden Reach"] = "Forbidden Reach"

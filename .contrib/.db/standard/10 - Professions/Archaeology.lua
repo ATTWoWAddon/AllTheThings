@@ -182,7 +182,7 @@ local ARCHAEOLOGY_ZANDALARI = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "考古学：赞达拉巨魔",
-		tw = "考古學：贊達拉",	-- TODO: verify it.
+		tw = "考古學：贊達拉食人妖",
 	},
 });
 local RESTORED_ARTIFACT = 87399;

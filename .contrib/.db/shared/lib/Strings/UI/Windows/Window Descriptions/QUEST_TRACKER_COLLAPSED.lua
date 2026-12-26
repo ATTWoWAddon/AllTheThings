@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Recolhido no seu registro de missões",	-- TODO: verify it.
 		ru = "Свёрнуто в журнале заданий",	-- TODO: verify it.
 		cn = "在任务日志中已折叠",	-- TODO: verify it.
-		tw = "任務日誌中已折疊",	-- TODO: verify it.
+		tw = [[~QUEST_LOG .. "中已折疊"]],
 	},
 })

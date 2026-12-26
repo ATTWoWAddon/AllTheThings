@@ -15,7 +15,7 @@ local FOULSPORE_CAVERN = createHeader({
 	text = {
 		en =
 			[[~DUNGEON_FLOOR_DESOLACE22.." (Orange Path)"]],
-		tw = [[~DUNGEON_FLOOR_DESOLACE22.."（橘色路徑）"]],	-- TODO: verify it.
+		tw = [[~DUNGEON_FLOOR_DESOLACE22.."（橘色路徑）"]],
 	},
 });
 local WICKED_GROTTO = createHeader({
@@ -24,7 +24,7 @@ local WICKED_GROTTO = createHeader({
 	text = {
 		en =
 			[[~DUNGEON_FLOOR_DESOLACE21.." (Purple Path)"]],
-		tw = [[~DUNGEON_FLOOR_DESOLACE21.."（紫色路徑）"]],	-- TODO: verify it.
+		tw = [[~DUNGEON_FLOOR_DESOLACE21.."（紫色路徑）"]],
 	},
 });
 

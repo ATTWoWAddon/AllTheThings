@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "\n\nPara que este item possa cair, você precisa primeiro desbloquear os Rolos de Música concluindo a missão Bringing the Bass na sua guarnição.",	-- TODO: verify it.
 		ru = "\n\nСначала нужно разблокировать Мелодии, выполнив задание \"Врубай басы\" в Вашем гарнизоне, чтобы данный предмет мог выпасть.\n\nДля фильтров нужно иметь Камеру СЕЛФИ 2.0.",
 		cn = "\n\n必须首先通过在要塞中完成动感低音任务来解锁塞点唱机以便掉落此物品。\n\n自拍需要自拍神器玩具。",
-		tw = "\n\n必須先在要塞完成「動感低音」以解鎖音樂卷軸，此物品才會掉落。",	-- TODO: verify it.
+		tw = "\n\n你必須先在要塞完成「音浪太強」以解鎖樂譜，此物品才會掉落。",
 	},
 })

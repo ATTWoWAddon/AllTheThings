@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta configuração se quiser ignorar requisitos de armadura, arma, raça, classe ou profissão para itens BoE/BoA.\n\nSe você está tentando coletar coisas para seus alts escaneando a Casa de Leilões, este modo pode ser útil.",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите игнорировать требования по типу брони, оружия, расе, классу или профессии для БоЕ/БоА предметов.\n\nЕсли Вы стремитесь собрать штучки для Ваших альтов через Аукцион, этот режим может быть полезен для Вас.",
 		cn = "启用此选项以忽略装备绑定/战团绑定物品的护甲、武器、种族、职业或专业技能要求。\n\n如果你正试图通过拍卖行扫描给小号收集物品，此模式可能对你有用。",
-		tw = "啟用此設定可忽略裝備後綁定／帳號綁定物品的護甲、武器、種族、職業與專業技能要求。\n\n如果你想透過掃描拍賣場為分身收集物品，此模式可能很有用。",	-- TODO: verify it.
+		tw = [[~"啟用此設定可忽略" .. ITEM_BIND_ON_EQUIP .. "／" .. ITEM_ACCOUNTBOUND .. "物品的護甲、武器、種族、職業與專業技能要求。\n\n如果你想透過掃描拍賣場為分身收集物品，此模式可能很有用。"]],	-- TODO: verify it.
 	},
 })
