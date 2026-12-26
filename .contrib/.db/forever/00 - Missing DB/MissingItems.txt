@@ -2313,9 +2313,6 @@ i(12617),	-- Savage Mail Shoulders
 i(12618),	-- Enchanted Thorium Breastplate
 i(12619),	-- Enchanted Thorium Leggings
 i(12629),	-- Monster - Axe, Horde Hatchet 01
-i(12725),	-- Plans: Enchanted Thorium Helm
-i(12726),	-- Plans: Enchanted Thorium Leggings
-i(12727),	-- Plans: Enchanted Thorium Breastplate
 i(12742),	-- Monster - Item, Book - Brown
 i(12743),	-- Monster - Item, Book - Brown Offhand
 i(12744),	-- Monster - Item, Bag - Brown
@@ -3212,9 +3209,6 @@ i(18763),	-- TEST GUN Alliance20
 i(18764),	-- TEST GUN Raid
 i(18765),	-- TEST GUN Horde50
 i(18768),	-- Reins of the Swift Dawnsaber
-i(18769),	-- Enchanted Thorium Platemail
-i(18770),	-- Enchanted Thorium Platemail
-i(18771),	-- Enchanted Thorium Platemail
 i(18800),	-- TEST 1H Amberseal Keeper
 i(18801),	-- TEST 1H Benediction
 i(18814),	-- Choker of the Fire Lord

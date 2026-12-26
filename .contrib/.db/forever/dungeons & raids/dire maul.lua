@@ -261,7 +261,6 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				},
 			},
-			--[[ Commented Out until Confirmed
 			q(7649, {	-- Enchanted Thorium Platemail: Volume I
 				qg = 14368,	-- Lorekeeper Lydros <House of Shen'dralar>
 				qs = 18769,	-- Enchanted Thorium Platemail (Volume I) (QS!)
@@ -311,7 +310,6 @@ instanceroot(230, {	-- Dire Maul
 					i(12725),	-- Plans: Enchanted Thorium Helm (RECIPE!)
 				},
 			}),
-			--]]
 			q(7494, {	-- Feathermoon Stronghold
 				qgs = {
 					2198,	-- Crier Goodman

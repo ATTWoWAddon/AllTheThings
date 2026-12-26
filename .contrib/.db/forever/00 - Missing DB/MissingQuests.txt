@@ -209,9 +209,6 @@ q(7561),	-- Rise, Thunderfury!	 CLASSIC:Rise, Thunderfury!	 TBC:	 WOTLK:	 CATA:	
 q(7604),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(7632),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(7633),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(7649),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(7650),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
-q(7651),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:
 q(7681),	-- Hunter test quest	 CLASSIC:Hunter test quest	 TBC:Hunter test quest	 WOTLK:Hunter test quest	 CATA:	 MOP:
 q(7682),	-- Hunter test quest2	 CLASSIC:Hunter test quest2	 TBC:Hunter test quest2	 WOTLK:Hunter test quest2	 CATA:	 MOP:
 q(7702),	-- 	 CLASSIC:	 TBC:	 WOTLK:	 CATA:	 MOP:

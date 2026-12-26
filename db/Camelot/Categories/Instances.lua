@@ -2375,6 +2375,12 @@ q(7482,{coords=14440312004390,lvl=54,maps={236,237,238},qg=14374,r=2,g={
 qo(1,{providers={{"o",179544}}})}}),
 q(7481,{coords=14440753004380,lvl=54,maps={236,237,238},qg=14373,r=1,g={
 qo(1,{providers={{"o",179544}}})}}),
+q(7649,{cost={{"i",18780,1},{"i",18779,1}},maps={236,237,238,250},qg=14368,qs=18769,requireSkill=9788,g={
+r(16745,{b=1,itemID=12727,learnedAt=300,requireSkill=9788,skillID=2938})}}),
+q(7650,{cost={{"i",18782,1},{"i",18781,1}},lvl=50,maps={236,237,238,317,476},qg=14368,qs=18770,requireSkill=9788,g={
+r(16744,{b=1,itemID=12726,learnedAt=300,requireSkill=9788,skillID=2938})}}),
+q(7651,{cost={{"i",18784,1},{"i",18783,1}},lvl=50,maps={236,237,238,250,317},qg=14368,qs=18771,requireSkill=9788,g={
+r(16742,{b=1,itemID=12725,learnedAt=300,requireSkill=9788,skillID=2938})}}),
 q(7494,{coords={14530548006260,14550305006700,14570390006360},isBreadcrumb=1,lvl=54,maps={1444},nextQuests={7488},qgs={2198,10877,10878},r=2}),
 q(5525,{description="Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",lvl=54,maps={235},qg=14338,g={
 qo(1,{cost={{"i",18250,1}}})}}),

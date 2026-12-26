@@ -450,6 +450,9 @@ i(12720, 16741, nil, ARMORSMITH);	-- Stronghold Gauntlets
 i(12711, 16724, nil, ARMORSMITH);	-- Whitesoul Helm
 i(19206, 23636, nil, ARMORSMITH);	-- Dark Iron Helm
 i(19207, 23637, nil, ARMORSMITH);	-- Dark Iron Gauntlets
+i(12727, 16745, nil, ARMORSMITH);	-- Enchanted Thorium Breastplate
+i(12725, 16742, nil, ARMORSMITH);	-- Enchanted Thorium Helm
+i(12726, 16744, nil, ARMORSMITH);	-- Enchanted Thorium Leggings
 --[[
 --- UNRELEASED CONTENT ---
 -- BRD
@@ -457,10 +460,6 @@ i(17051, 20874, nil, ARMORSMITH);	-- Dark Iron Bracers
 i(17049, 20872, nil, ARMORSMITH);	-- Fiery Chain Girdle
 i(17052, 20876, nil, ARMORSMITH);	-- Dark Iron Leggings
 i(17053, 20873, nil, ARMORSMITH);	-- Fiery Chain Shoulders
---- DM
-i(12727, 16745, nil, ARMORSMITH);	-- Enchanted Thorium Breastplate
-i(12725, 16742, nil, ARMORSMITH);	-- Enchanted Thorium Helm
-i(12726, 16744, nil, ARMORSMITH);	-- Enchanted Thorium Leggings
 -- BRD P4
 i(20040, 24399, nil, ARMORSMITH);	-- Dark Iron Boots
 -- WD P4
