@@ -1843,15 +1843,30 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				qi = 279937,	-- Collecting Basket (QI!)
 				groups = {
-					objective(1, {	-- Dry Branch
+					objective(1, {	-- 0/6 Dry Branch
 						providers = {
 							{ "i", 279991 },	-- Dry Branch (QI!)
 							{ "o", 671154 },	-- Dry Branch
 						},
-					}),
-					objective(2, {	-- Deliver Dry Branches to Eleanor Shackleton
-						provider = { "n", 265812 },	-- Eleanor Shackleton <Adventurer>
-						coord = { 57.3, 55.5, MAP.TIRISFAL_GLADES },
+						coords = {
+							{ 53.8, 51.6, MAP.TIRISFAL_GLADES },
+							{ 54.4, 53.3, MAP.TIRISFAL_GLADES },
+							{ 55.0, 55.5, MAP.TIRISFAL_GLADES },
+							{ 55.2, 53.6, MAP.TIRISFAL_GLADES },
+							{ 55.4, 51.0, MAP.TIRISFAL_GLADES },
+							{ 55.9, 52.0, MAP.TIRISFAL_GLADES },
+							{ 56.0, 53.5, MAP.TIRISFAL_GLADES },
+							{ 56.0, 57.9, MAP.TIRISFAL_GLADES },
+							{ 56.2, 50.4, MAP.TIRISFAL_GLADES },
+							{ 57.0, 52.5, MAP.TIRISFAL_GLADES },
+							{ 57.4, 58.3, MAP.TIRISFAL_GLADES },
+							{ 57.8, 51.2, MAP.TIRISFAL_GLADES },
+							{ 58.0, 59.2, MAP.TIRISFAL_GLADES },
+							{ 58.8, 52.2, MAP.TIRISFAL_GLADES },
+							{ 59.9, 51.4, MAP.TIRISFAL_GLADES },
+							{ 60.3, 55.0, MAP.TIRISFAL_GLADES },
+							{ 61.8, 53.7, MAP.TIRISFAL_GLADES },
+						},
 					}),
 					i(279939),	-- Collecting Basket
 				},
