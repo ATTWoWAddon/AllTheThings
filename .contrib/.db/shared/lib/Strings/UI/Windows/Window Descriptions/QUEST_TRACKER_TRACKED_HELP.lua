@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ctrl + clique direito para listar apenas as missões que você está rastreando",	-- TODO: verify it.
 		ru = "Ctrl + ПКМ — только отслеживаемые задания",	-- TODO: verify it.
 		cn = "Ctrl + 右键点击：只列出你正在追踪的任务",	-- TODO: verify it.
-		tw = "Ctrl + 右鍵點擊：只列出你正在追蹤的任務",	-- TODO: verify it.
+		tw = "Ctrl + 右鍵點擊即可僅列出你正在追蹤的任務",	-- TODO: verify it.
 	},
 })

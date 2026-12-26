@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Todas as masmorras e raides em uma só lista, sem divisão por expansão. A instância menos concluída aparece primeiro, e as concluídas, por último.",	-- TODO: verify it.
 		ru = "Все подземелья и рейды в одном списке, без разделения по дополнениям. Наименее завершённое подземелье идёт первым, а завершённые — последними.",	-- TODO: verify it.
 		cn = "所有地下城和团队副本合并在一个列表中，不按资料片划分。完成度最低的副本排在最前，已完成的排在最后。",	-- TODO: verify it.
-		tw = "所有地城與團隊副本合併在一個清單中，不依資料片區分。完成度最低的副本排在最前，已完成的排在最後。",	-- TODO: verify it.
+		tw = "在同一份清單中顯示所有地城和團隊副本，不依資料片拆分。完成度最低的副本列在最前，已完成的列在最後。",	-- TODO: verify it.
 	},
 })

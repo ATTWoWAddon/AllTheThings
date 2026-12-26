@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "[Clique para atualizar o progresso]",	-- TODO: verify it.
 		ru = "[Откройте Основной список, чтобы обновить прогресс]",
 		cn = "[打开主列表更新进度]",
-		tw = "[打開主列表更新進度]",
+		tw = "[點擊以更新進度]",	-- TODO: verify it.
 	},
 })
