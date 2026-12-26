@@ -685,7 +685,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 							-- TODO: pt = "",
 							-- TODO: ru = "",
 							cn = "心理创伤",
-							tw = "Emotional Damage",	-- TODO: verify it.
+							tw = "心靈創傷",	-- TODO: verify it.
 						},
 					}), {
 						qg = 221477,	-- Field Captain Hannalah
