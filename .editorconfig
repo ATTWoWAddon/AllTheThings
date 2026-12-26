@@ -270,6 +270,7 @@ insert_final_newline = true
 # RFC 7111 section 5.1 recommends UTF-8 when text/csv omits the charset.
 # https://www.rfc-editor.org/rfc/rfc7111.html#section-5.1
 # ATT also omits the BOM and ends the last record with CRLF.
+# In multiline Wago translations, spaces before a line break are part of the field.
 [*.csv]
 charset = utf-8
 end_of_line = crlf
