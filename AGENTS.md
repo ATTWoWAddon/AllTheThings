@@ -44,11 +44,15 @@ Every ATT data addition, correction, or removal needs evidence. If evidence is
 missing, mark the affected changes **unverified** in the draft and obtain the
 evidence before presenting them as ready for review.
 
+**Prefer Wago DB2 over Wowhead** for the target WoW flavour and build. If the
+sources disagree, use the matching Wago record. Use Wowhead for details Wago
+does not cover.
+
 | Standard source | What to provide in the PR or related issue |
 | --- | --- |
 | In-game screenshot or ATT Contribute export (`Contributor Report`) | Attach the screenshot or report, or link to an accessible copy. |
-| Wowhead | Link directly to the relevant page. |
 | Wago DB2 (`wago.tools`) | Link directly to the record. Give the DB2 table, record ID, and client build in the link or accompanying text. Include the locale for localized data. |
+| Wowhead | Link directly to the relevant page. |
 
 An **official website** may verify only a brand name, collaboration event name,
 or title of a creative work. Link directly to the page showing the name or title
