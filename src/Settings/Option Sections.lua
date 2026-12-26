@@ -38,7 +38,7 @@ local FULL_WIDTH = 640;	-- without anything beside the sections
 local HEADER_HEIGHT, CHECK_HEIGHT, SECTION_GAP, INDENT = 21, 20, 8, 16;
 local SLIDER_HEIGHT, SLIDER_LABEL_HEIGHT, DROPDOWN_HEIGHT = 34, 18, 28;
 local PREVIEW_PADDING, PREVIEW_INDENT = 10, 10;
-local MENU_SIZE, BUTTONS_PER_ROW = 24, 3;
+local MENU_SIZE, BUTTONS_PER_ROW, BUTTON_TEXT_PADDING = 24, 3, 12;
 local DISABLED_ALPHA = 0.55;	-- still readable on the dark background
 
 local function IsUsable(option)
@@ -296,10 +296,20 @@ local Builders = {
 		return math_ceil(label:GetStringHeight()) + 10;
 	end,
 	buttons = function(content, option, x, y)
-		local perRow = option.perRow or BUTTONS_PER_ROW;
-		local width = (content.SectionWidth - x) / perRow;
+		local buttons, widest = {}, 0;
 		for i,info in ipairs(option.buttons) do
-			local button = content:CreateButton({ text = info.text, tooltip = info.tooltip, width = width - 4 }, { OnClick = info.OnClick });
+			local button = content:CreateButton({ text = info.text, tooltip = info.tooltip }, { OnClick = info.OnClick });
+			buttons[i] = button;
+			widest = math_max(widest, button:GetFontString():GetUnboundedStringWidth() + BUTTON_TEXT_PADDING);
+		end
+		-- Fewer buttons fit in a row when a translation is longer than the English text
+		local available = content.SectionWidth - x;
+		local perRow = option.perRow or BUTTONS_PER_ROW;
+		while perRow > 1 and available / perRow - 4 < widest do perRow = perRow - 1; end
+		local width = available / perRow;
+		for i,info in ipairs(option.buttons) do
+			local button = buttons[i];
+			button:SetWidth(width - 4);
 			button:SetPoint("TOPLEFT", content, "TOPLEFT", x + ((i - 1) % perRow) * width, y - math_floor((i - 1) / perRow) * 26);
 			button:SetMotionScriptsWhileDisabled(true);
 			-- extra tooltip lines worked out when the tooltip shows (e.g. a current count)
@@ -576,14 +586,18 @@ end
 settings.CreatePageColumn = CreateColumn;
 settings.CreatePageSectionHeader = CreateSectionHeader;
 -- Lines which start with an icon (like the legends) keep their wrapped text beside the icon
--- Each line hangs below the previous one, so a line that wraps when it's drawn (but measured as one line) can't overlap the next
+-- Each line hangs below the previous one (the first one below the header), so a line that wraps when it's drawn (but measured as one line)
+-- can't overlap the next. A color around the whole text is given to each line, since every line is a label of its own.
 local NOTE_ICON_WIDTH, NOTE_LINE_GAP = 20, 4;
-local function CreateNoteLines(content, text, y)
+local function CreateNoteLines(content, text, y, header)
 	local previous, previousX;
+	local color, colored = text:match("^(|c%x%x%x%x%x%x%x%x)(.*)$");
+	if color then text = colored:gsub("|r$", ""); end
 	for line in (text .. "\n"):gmatch("(.-)\n") do
 		local icon, rest = line:match("^(|T.-|t)%s*(.*)$");
 		local x = 8 + (icon and NOTE_ICON_WIDTH or 0);
-		local label = content:CreateTextLabel(icon and rest or line);
+		local lineText = icon and rest or line;
+		local label = content:CreateTextLabel(color and (color .. lineText .. "|r") or lineText);
 		label:SetJustifyH("LEFT");
 		label:SetWordWrap(true);
 		label:SetSpacing(2);
@@ -591,7 +605,7 @@ local function CreateNoteLines(content, text, y)
 		if previous then
 			label:SetPoint("TOPLEFT", previous, "BOTTOMLEFT", x - previousX, -NOTE_LINE_GAP);
 		else
-			label:SetPoint("TOPLEFT", content, "TOPLEFT", x, y);
+			label:SetPoint("TOPLEFT", header, "TOPLEFT", x - 8, -HEADER_HEIGHT);
 		end
 		if icon then
 			local iconLabel = content:CreateTextLabel(icon);
@@ -606,18 +620,19 @@ local function CreateNotes(page, notes)
 	local content = CreateColumn(page, ASIDE_X - 8, FULL_WIDTH + 16);
 	local y, after = -4, nil;
 	for _,note in ipairs(notes) do
-		y = y - CreateSectionHeader(content, note.title, y, after);
+		local headerHeight, header = CreateSectionHeader(content, note.title, y, after);
+		y = y - headerHeight;
 		after = nil;
 		if note.text:find("^|T") or note.text:find("\n|T") then
 			local last, lastX;
-			y, last, lastX = CreateNoteLines(content, note.text, y);
+			y, last, lastX = CreateNoteLines(content, note.text, y, header);
 			y = y + NOTE_LINE_GAP - SECTION_GAP;
 			if last then after = { last, lastX, SECTION_GAP }; end
 		else
 			local text = content:CreateTextLabel(note.text);
 			text:SetWidth(content.SectionWidth - 8);
 			text:SetSpacing(4);
-			text:SetPoint("TOPLEFT", content, "TOPLEFT", 8, y);
+			text:SetPoint("TOPLEFT", header, "TOPLEFT", 0, -HEADER_HEIGHT);
 			y = y - text:GetStringHeight() - SECTION_GAP;
 		end
 	end
