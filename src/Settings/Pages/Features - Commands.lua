@@ -86,7 +86,7 @@ y = y - rows * ROW_HEIGHT - 12
 
 -- The commands which are registered, so new ones show up by themselves. Any time before the page
 -- is shown or searched is too early, since every module adds its own.
-local OpenChat = ChatFrameUtil and ChatFrameUtil.OpenChat or ChatFrame_OpenChat
+local OpenChat = app.WOWAPI.OpenChat
 local ROW_GAP, DESCRIPTION_X = 1, 300
 -- The technical categories are in a frame of their own, which is only shown in the Advanced view
 local advanced = CreateFrame("Frame", nil, content)

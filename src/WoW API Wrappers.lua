@@ -43,15 +43,19 @@ app.WOWAPI = lib;
 local function AssignAPIWrapper(name, ...)
 	for i = 1, select("#", ...) do
 		local api = select(i, ...)  -- Get API Function
-		if api then
-			if rawget(lib, name) then
+		if type(api) == "function" then
+			if app.print and rawget(lib, name) then
 				app.print("Warning: existing ATT.WOWAPI replaced!", name)
 			end
 			lib[name] = api
 			return  -- Return immediately after successful assignment.
 		end
 	end
-	app.print("No valid function for", name)  -- If no valid function is found, print an error message.
+	-- Wrappers load before lib/Print.lua. An explicit false marks an optional
+	-- binding. Missing required APIs still raise an error on access via __index.
+	if app.print and rawget(lib, name) ~= false then
+		app.print("No valid function for", name)
+	end
 end
 
 -- On regional clients UnitName's second return is a surname.
@@ -112,6 +116,13 @@ AssignAPIWrapper("SendGameData", C_BattleNet and C_BattleNet.SendGameData, BNSen
 local C_ChatInfo = C_ChatInfo
 AssignAPIWrapper("SendChatMessage", C_ChatInfo and C_ChatInfo.SendChatMessage, SendChatMessage);
 AssignAPIWrapper("SendAddonMessage", C_ChatInfo and C_ChatInfo.SendAddonMessage, SendAddonMessage);
+
+-- Combat log APIs
+-- Retail and Forever only expose the event payload to Blizzard's secure UI.
+lib.CombatLogGetCurrentEventInfo = false;
+if app.IsClassic then
+	AssignAPIWrapper("CombatLogGetCurrentEventInfo", C_CombatLog and C_CombatLog.GetCurrentEventInfo, CombatLogGetCurrentEventInfo);
+end
 
 -- Currency APIs
 local C_CurrencyInfo = C_CurrencyInfo;
@@ -216,6 +227,23 @@ AssignAPIWrapper("IsQuestFlaggedCompletedOnAccount",
 	function(questID) return app.IsAccountCached("Quests",questID) end)
 AssignAPIWrapper("GetQuestRewardCurrencies", C_QuestLog and C_QuestLog.GetQuestRewardCurrencies, app.EmptyFunction)
 
+-- Time APIs
+local timeFormatter;
+if CreateFromMixins and SecondsFormatterMixin and SecondsFormatterMixin.Init
+	and SecondsFormatterMixin.Format and SecondsFormatter and SecondsFormatter.Abbreviation then
+	timeFormatter = CreateFromMixins(SecondsFormatterMixin);
+	timeFormatter:Init(0, SecondsFormatter.Abbreviation.Truncate);
+end
+AssignAPIWrapper("SecondsToTime",
+	timeFormatter and function(seconds)
+		-- The mixin rounds up and formats zero. ATT's two abbreviated
+		-- time labels truncate fractions and leave sub-second values blank.
+		seconds = math.floor(seconds);
+		if seconds <= 0 then return ""; end
+		return timeFormatter:Format(seconds);
+	end,
+	SecondsToTime);
+
 -- C_TradeSkillUI
 local C_TradeSkillUI = C_TradeSkillUI;
 
@@ -237,9 +265,33 @@ AssignAPIWrapper("GetProfessionInfoByRecipeID", C_TradeSkillUI and C_TradeSkillU
 	end or app.EmptyFunction);
 AssignAPIWrapper("IsTradeSkillLinked", C_TradeSkillUI and C_TradeSkillUI.IsTradeSkillLinked, IsTradeSkillLinked);
 
+-- Settings APIs
+-- Blizzard_Menu provides this template on both Classic and Mainline.
+AssignAPIWrapper("CreateDropdown", function(name, parent, width)
+	local dropdown = CreateFrame("DropdownButton", name, parent, "WowStyle1DropdownTemplate");
+	dropdown:SetWidth(width);
+	return dropdown;
+end);
+
+local Settings = Settings;
+-- The old InterfaceOptions_AddCategory shim no longer registers a category.
+AssignAPIWrapper("RegisterOptionsCategory",
+	Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory and
+	function(frame, name)
+		local category = Settings.RegisterCanvasLayoutCategory(frame, name);
+		Settings.RegisterAddOnCategory(category);
+	end,
+	app.EmptyFunction);
+
 -- Specialization APIs
 local C_SpecializationInfo = C_SpecializationInfo
-AssignAPIWrapper("GetSpecialization", C_SpecializationInfo and C_SpecializationInfo.GetSpecialization, GetSpecialization or GetActiveTalentGroup);
+-- Talent groups are loadout slots, not specialization indices.
+lib.GetSpecialization = false;
+AssignAPIWrapper("GetSpecialization", C_SpecializationInfo and C_SpecializationInfo.GetSpecialization, GetSpecialization);
+lib.GetNumSpecializationsForClassID = false;
+AssignAPIWrapper("GetNumSpecializationsForClassID",
+	C_SpecializationInfo and C_SpecializationInfo.GetNumSpecializationsForClassID,
+	GetNumSpecializationsForClassID);
 lib.GetSpecializationInfo = false; -- Optional on clients without specialization data.
 AssignAPIWrapper("GetSpecializationInfo", C_SpecializationInfo and C_SpecializationInfo.GetSpecializationInfo, GetSpecializationInfo);
 
@@ -266,40 +318,126 @@ AssignAPIWrapper("GetSpellIcon",
 	GetSpellTexture);
 
 AssignAPIWrapper("GetSpellCooldown",
-C_Spell and C_Spell.GetSpellCooldown and
-	function(spellIdentifier) local t = C_Spell.GetSpellCooldown(spellIdentifier)
-	return t and t.startTime or 0 end,
+	C_Spell and C_Spell.GetSpellCooldown and function(spellIdentifier)
+		local info = C_Spell.GetSpellCooldown(spellIdentifier);
+		-- Forward restricted values untouched. Even "startTime or 0" would
+		-- test a secret before the tooltip can decide to skip the line.
+		if lib.issecretvalue(info) then return info; end
+		if not info then return 0; end
+		local start = info.startTime;
+		if not lib.issecretvalue(start) and not start then start = 0; end
+		return start, info.duration, info.isEnabled;
+	end,
 	GetSpellCooldown);
 
-AssignAPIWrapper("GetSpellName",
-	C_Spell and C_Spell.GetSpellName,
-	GetSpellInfo);
+local NativeGetSpellInfo = GetSpellInfo;
+AssignAPIWrapper("GetSpellName", C_Spell and C_Spell.GetSpellName, NativeGetSpellInfo);
 
--- Rank text such as "Apprentice" (empty when the spell has none, nil until the spell data loads)
+-- Header names retry nil while ranks load. An empty string means a cached
+-- spell has no rank and its bare name can be displayed.
 AssignAPIWrapper("GetSpellSubtext",
-	C_Spell and C_Spell.GetSpellSubtext,
+	C_Spell and C_Spell.GetSpellSubtext and function(spell)
+		local text = C_Spell.GetSpellSubtext(spell);
+		if text == "" and C_Spell.IsSpellDataCached and not C_Spell.IsSpellDataCached(spell) then return end
+		return text;
+	end,
 	GetSpellSubtext,
+	NativeGetSpellInfo and function(spell)
+		local name, rank = NativeGetSpellInfo(spell);
+		if name then return rank or ""; end
+	end,
+	function() return ""; end); -- Clients with no rank API can still display the spell name.
+
+-- A localized name can resolve to an override or a different rank. Only
+-- return an exact match so ATT can try its explicit ranked aliases otherwise.
+local ResolveSpellID = C_Spell and C_Spell.GetSpellIDForSpellIdentifier;
+AssignAPIWrapper("GetSpellIDForNameAndRank",
+	(ResolveSpellID or NativeGetSpellInfo) and function(name, rank)
+		if not name or name == "" or not rank or rank == "" then return end
+		if ResolveSpellID then
+			local id = ResolveSpellID(name .. "(" .. rank .. ")");
+			if id and lib.GetSpellName(id) == name and lib.GetSpellSubtext(id) == rank then return id; end
+		end
+		if NativeGetSpellInfo then
+			-- Classic also accepts a separate rank and returns the ID in position seven.
+			local found, subtext, _, _, _, _, id = NativeGetSpellInfo(name, rank);
+			if found == name and subtext == rank then return id; end
+		end
+	end,
 	app.EmptyFunction);
 
 -- GetSpellRank was removed in 11.0
 AssignAPIWrapper("GetSpellRank", GetSpellRank, app.EmptyFunction)
 
--- These two functions behave drastically-differently. They are not a direct swap without proper handling
--- AssignAPIWrapper("GetSpellInfo", C_Spell and C_Spell.GetSpellInfo, GetSpellInfo)
-
 -- SpellBook APIs
 local C_SpellBook = C_SpellBook
-AssignAPIWrapper("IsSpellKnown", C_SpellBook and C_SpellBook.IsSpellKnown , IsSpellKnown);
-AssignAPIWrapper("IsSpellKnownOrOverridesKnown", C_SpellBook and C_SpellBook.IsSpellInSpellBook , IsSpellKnownOrOverridesKnown);
-AssignAPIWrapper("GetNumSpellTabs", C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines, GetNumSpellTabs);
-AssignAPIWrapper("GetSpellTabInfo", C_SpellBook and C_SpellBook.GetSpellBookSkillLineInfo, GetSpellTabInfo)
+local SpellBank = Enum and Enum.SpellBookSpellBank;
+-- ATT uses a boolean pet flag. Older callers also pass Blizzard's bank
+-- numbers (Player = 0, Pet = 1), and Lua treats 0 as true.
+local PetBank = SpellBank and SpellBank.Pet or 1;
+local function IsPetBank(bank) return bank == true or bank == PetBank; end
+local function LegacySpellPredicate(predicate)
+	if not predicate then return end
+	return function(id, bank) return predicate(id, IsPetBank(bank)); end
+end
+local function UnknownSpell() return false; end
+local IsKnown = C_SpellBook and C_SpellBook.IsSpellKnown;
+AssignAPIWrapper("IsSpellKnown",
+	IsKnown and SpellBank and function(id, bank)
+		return IsKnown(id, IsPetBank(bank) and SpellBank.Pet or SpellBank.Player);
+	end,
+	LegacySpellPredicate(IsSpellKnown), UnknownSpell);
+AssignAPIWrapper("IsPlayerSpell",
+	IsKnown and SpellBank and lib.IsSpellKnown,
+	IsPlayerSpell, UnknownSpell);
+local InBook = C_SpellBook and C_SpellBook.IsSpellInSpellBook;
+AssignAPIWrapper("IsSpellKnownOrOverridesKnown",
+	InBook and SpellBank and function(id, bank)
+		return InBook(id, IsPetBank(bank) and SpellBank.Pet or SpellBank.Player, true);
+	end,
+	LegacySpellPredicate(IsSpellKnownOrOverridesKnown), UnknownSpell);
+-- A line's offsets are only valid for slots from the same spellbook.
+local ModernBook = C_SpellBook and C_SpellBook.GetNumSpellBookSkillLines
+	and C_SpellBook.GetSpellBookSkillLineInfo and C_SpellBook.GetSpellBookItemInfo and SpellBank and C_SpellBook;
+lib.GetNumSpellTabs = false;
+AssignAPIWrapper("GetNumSpellTabs", ModernBook and ModernBook.GetNumSpellBookSkillLines, GetNumSpellTabs);
+lib.GetSpellTabInfo = false;
+AssignAPIWrapper("GetSpellTabInfo",
+	ModernBook and function(index)
+		local line = ModernBook.GetSpellBookSkillLineInfo(index);
+		if not line then return end
+		-- Classic readers use the third and fourth returns as offset and count.
+		return line.name, line.iconID, line.itemIndexOffset, line.numSpellBookItems,
+			line.isGuild, line.offSpecID, line.shouldHide, line.specID;
+	end,
+	GetSpellTabInfo);
+
+lib.GetSpellBookItemName = false;
+AssignAPIWrapper("GetSpellBookItemName",
+	ModernBook and function(index, bookType)
+		local bank = bookType == "pet" and SpellBank.Pet or SpellBank.Player;
+		local item = ModernBook.GetSpellBookItemInfo(index, bank);
+		if not item or not item.spellID or item.isOffSpec then return end
+		local types = Enum.SpellBookItemType;
+		if types and (item.itemType == types.FutureSpell or item.itemType == types.Flyout) then return end
+		return item.name, item.subName, item.spellID;
+	end,
+	GetSpellBookItemName);
 
 -- Aura APIs
 local C_UnitAuras = C_UnitAuras;
-AssignAPIWrapper("GetPlayerAuraBySpellID",
-	C_UnitAuras and C_UnitAuras.GetPlayerAuraBySpellID,
-	GetPlayerAuraBySpellID,
-	app.EmptyFunction);
+-- A missing lookup must not be mistaken for a confirmed missing aura.
+lib.GetPlayerAuraBySpellID = false;
+AssignAPIWrapper("GetPlayerAuraBySpellID", C_UnitAuras and C_UnitAuras.GetPlayerAuraBySpellID, GetPlayerAuraBySpellID);
+local UnitBuff = UnitBuff;
+lib.GetBuffDataByIndex = false;
+AssignAPIWrapper("GetBuffDataByIndex",
+	C_UnitAuras and C_UnitAuras.GetBuffDataByIndex,
+	UnitBuff and function(unit, index, filter)
+		local name, _, _, _, _, _, _, _, _, spellID = UnitBuff(unit, index, filter);
+		if not lib.issecretvalue(name) and not name then return end
+		return { name = name, spellId = spellID };
+	end);
 
 ---@diagnostic enable: deprecated
 
@@ -312,6 +450,25 @@ AssignAPIWrapper("GetAddOnMetadata", C_AddOns and C_AddOns.GetAddOnMetadata, Get
 local ChatFrameUtil = ChatFrameUtil;
 lib.InsertChatLink = false; -- Optional when the client has no chat insertion API.
 AssignAPIWrapper("InsertChatLink", ChatFrameUtil and ChatFrameUtil.InsertLink, ChatEdit_InsertLink);
+lib.OpenChat = false; -- Command help is still useful when chat is unavailable.
+AssignAPIWrapper("OpenChat", ChatFrameUtil and ChatFrameUtil.OpenChat, ChatFrame_OpenChat);
+
+-- TIME_PLAYED_MSG calls Blizzard's display function directly. Wrap the
+-- current handler when Account Management loads so earlier hooks survive.
+local function TimePlayedHook(owner, key)
+	if not (owner and owner[key]) then return end
+	return function(handler)
+		local display = owner[key];
+		owner[key] = function(...)
+			return handler(display, ...);
+		end
+	end
+end
+AssignAPIWrapper("WrapDisplayTimePlayed",
+	TimePlayedHook(ChatFrameUtil, "DisplayTimePlayed"),
+	TimePlayedHook(_G, "ChatFrame_DisplayTimePlayed"),
+	app.EmptyFunction);
+
 -- Merchant information uses the modern table contract on every client.
 AssignAPIWrapper("GetMerchantItemInfo",
 	C_MerchantFrame and C_MerchantFrame.GetItemInfo,

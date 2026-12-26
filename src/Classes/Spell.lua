@@ -12,12 +12,9 @@ local IsQuestFlaggedCompleted, SearchForField
 
 -- WoW API Cache
 local GetSpellLink = app.WOWAPI.GetSpellLink;
-
----@diagnostic disable-next-line: deprecated
-local GetSpellTabInfo = app.WOWAPI.GetSpellTabInfo
-
--- WoW API
 local GetNumSpellTabs = app.WOWAPI.GetNumSpellTabs;
+local GetSpellTabInfo = app.WOWAPI.GetSpellTabInfo;
+local GetSpellBookItemName = app.WOWAPI.GetSpellBookItemName;
 local IsSpellKnown = app.WOWAPI.IsSpellKnown;
 local IsSpellKnownOrOverridesKnown = app.WOWAPI.IsSpellKnownOrOverridesKnown;
 
@@ -43,32 +40,20 @@ local SpellQuestOverrides = setmetatable({}, { __index = function(t,key)
 	t[key] = saved
 	return saved
 end})
--- Consolidates some spell checking
----@param spellID number # Spell ID to check for knowledge or linked quest completion.
----@return boolean isKnown
-local IsSpellKnownHelper
--- In 11.2 some spell checking was consolidated
-if app.GameBuildVersion >= 110200 then
-	IsSpellKnownHelper = function(spellID)
-		if IsSpellKnown(spellID)
-			or IsSpellKnown(spellID, 1)
-			or IsSpellKnownOrOverridesKnown(spellID, 0, true)
-			or IsSpellKnownOrOverridesKnown(spellID, 1, true)
-			or SpellQuestOverrides[spellID] then
-			return true
-		end
-	end
-else
-	local IsPlayerSpell = IsPlayerSpell;
-	IsSpellKnownHelper = function(spellID)
-		if IsPlayerSpell(spellID)
-			or IsSpellKnown(spellID)
-			or IsSpellKnown(spellID, 1)
-			or IsSpellKnownOrOverridesKnown(spellID, 0, true)
-			or IsSpellKnownOrOverridesKnown(spellID, 1, true)
-			or SpellQuestOverrides[spellID] then
-			return true
-		end
+-- Modern IsSpellKnown already includes temporary player abilities.
+-- Only a distinct legacy IsPlayerSpell needs a separate query.
+local IsPlayerSpell = app.WOWAPI.IsPlayerSpell;
+local checkPlayerSeparately = IsPlayerSpell ~= IsSpellKnown;
+---@param spellID number
+---@return true|nil # Collection refresh treats any non-nil result as known.
+local function IsSpellKnownHelper(spellID)
+	if (checkPlayerSeparately and IsPlayerSpell(spellID))
+		or IsSpellKnown(spellID)
+		or IsSpellKnown(spellID, true)
+		or IsSpellKnownOrOverridesKnown(spellID)
+		or IsSpellKnownOrOverridesKnown(spellID, true)
+		or SpellQuestOverrides[spellID] then
+		return true
 	end
 end
 app.IsSpellKnownHelper = IsSpellKnownHelper;
@@ -251,56 +236,33 @@ do
 		for specID,spellID in pairs(app.SkillDB.SpecializationSpells) do
 			GetSpellName(spellID);
 		end
-		if app.IsClassic and GetSpellTabInfo then
-			local lastSpellName, currentSpellRank, lastSpellRank = "", 1, 1;
-			local GetSpellRank = app.WOWAPI.GetSpellRank
-			local GetSpellInfo = GetSpellInfo
-			for spellTabIndex=1,GetNumSpellTabs() do
-				local offset, numSlots = select(3, GetSpellTabInfo(spellTabIndex));
-				for spellIndex=offset+1,offset+numSlots do
-					local spellName, _, _, _, _, _, spellID = GetSpellInfo(spellIndex, BOOKTYPE_SPELL);
-					if spellName then
-						saved[spellID] = true
-						-- The spellbook only lists the highest known rank of a profession spell, so prefer the database's rank over counting
-						currentSpellRank = GetSpellRank(spellID) or SpellRankByID[spellID];
-						if not currentSpellRank then
-							if lastSpellName == spellName then
-								currentSpellRank = lastSpellRank + 1;
-							else
-								currentSpellRank = 1;
+		if UsesSpellRanks and GetNumSpellTabs and GetSpellTabInfo and GetSpellBookItemName then
+			local lastName, lastRank;
+			local GetSpellRank = app.WOWAPI.GetSpellRank;
+			-- BOOKTYPE_SPELL is defined by the Classic spellbook UI. "spell" is
+			-- the same player book token when that UI is not loaded.
+			local bookType = BOOKTYPE_SPELL or "spell";
+			for tab=1,(GetNumSpellTabs() or 0) do
+				local offset, count = select(3, GetSpellTabInfo(tab));
+				if offset and count then
+					for slot=offset+1,offset+count do
+						local name, subtext, id = GetSpellBookItemName(slot, bookType);
+						if id and id > 0 and not IsRetrieving(name) then
+							local rank = SpellRankByID[id];
+							if app.IsClassic then
+								-- Only count adjacent ranks when neither the client nor ATT has a rank.
+								rank = GetSpellRank(id) or rank or (lastName == name and lastRank + 1 or 1);
+								lastName, lastRank = name, rank;
+								SpellNameToSpellID[name] = id;
+							elseif not rank and subtext then
+								-- Forever lists only the highest learned rank, e.g. Maul (Rank 7).
+								rank = tonumber(subtext:match("(%d+)"));
 							end
-						end
-						lastSpellName, lastSpellRank = spellName, currentSpellRank;
-						SpellNameToSpellID[spellName] = spellID;
-						local rankedSpell = RankedSpellNames[spellName];
-						rankedSpell[currentSpellRank] = spellID;
-						if (rankedSpell.max or 0) < currentSpellRank then
-							rankedSpell.max = currentSpellRank;
-						end
-					end
-				end
-			end
-		elseif app.IsForever and C_SpellBook and C_SpellBook.GetSpellBookItemInfo and C_SpellBook.GetSpellBookSkillLineInfo then
-			-- Forever's spellbook only lists the highest known rank of each spell (e.g. Maul "Rank 7"),
-			-- so record that rank so the lower ranks in the database count as known too
-			local GetSpellBookItemInfo, GetSpellBookSkillLineInfo = C_SpellBook.GetSpellBookItemInfo, C_SpellBook.GetSpellBookSkillLineInfo
-			local bank = Enum and Enum.SpellBookSpellBank and Enum.SpellBookSpellBank.Player or 0
-			for skillLineIndex=1,(C_SpellBook.GetNumSpellBookSkillLines() or 0) do
-				local skillLine = GetSpellBookSkillLineInfo(skillLineIndex)
-				if skillLine and skillLine.itemIndexOffset and skillLine.numSpellBookItems then
-					local offset = skillLine.itemIndexOffset
-					for spellIndex=offset+1,offset+skillLine.numSpellBookItems do
-						local info = GetSpellBookItemInfo(spellIndex, bank)
-						local spellID, spellName = info and info.spellID, info and info.name
-						if spellID and spellName and not info.isOffSpec then
-							local currentSpellRank = SpellRankByID[spellID] or tonumber(info.subName and info.subName:match("(%d+)"))
-							if currentSpellRank then
-								saved[spellID] = true
-								local rankedSpell = RankedSpellNames[spellName];
-								rankedSpell[currentSpellRank] = spellID;
-								if (rankedSpell.max or 0) < currentSpellRank then
-									rankedSpell.max = currentSpellRank;
-								end
+							if rank then
+								saved[id] = true;
+								local rankedSpell = RankedSpellNames[name];
+								rankedSpell[rank] = id;
+								if (rankedSpell.max or 0) < rank then rankedSpell.max = rank; end
 							end
 						end
 					end

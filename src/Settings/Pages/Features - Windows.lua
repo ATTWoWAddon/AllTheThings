@@ -165,59 +165,33 @@ local StyleChoices = {
 	{ value = 1, text = L.DYNAMIC_CATEGORY_SIMPLE, tooltip = L.DYNAMIC_CATEGORY_SIMPLE_TOOLTIP },
 	{ value = 2, text = L.DYNAMIC_CATEGORY_NESTED, tooltip = L.DYNAMIC_CATEGORY_NESTED_TOOLTIP },
 };
-local styleDropdown = CreateFrame("Frame", child:GetName() .. "-DynamicStyle", child, "UIDropDownMenuTemplate");
--- (the template has some empty space on either side of what it draws)
-styleDropdown:SetPoint("BOTTOMRIGHT", child.separator, "TOPRIGHT", 14, -2);
-UIDropDownMenu_SetWidth(styleDropdown, 90);
+local styleDropdown = app.WOWAPI.CreateDropdown(child:GetName() .. "-DynamicStyle", child, 90);
+styleDropdown:SetPoint("BOTTOMRIGHT", child.separator, "TOPRIGHT", -1, -2);
 local styleLabel = child:CreateFontString(nil, "ARTWORK", "GameFontNormalSmall");
-styleLabel:SetPoint("RIGHT", styleDropdown, "LEFT", 14, 2);
+styleLabel:SetPoint("RIGHT", styleDropdown, "LEFT", -6, 2);
 styleLabel:SetText(L.DYNAMIC_CATEGORY_LABEL);
-local function UpdateStyleDropdown()
-	local style = app.GetDynamicStyle and app.GetDynamicStyle() or 1;
+local function IsStyleSelected(value)
+	return app.GetDynamicStyle() == value;
+end
+local function SelectStyle(value)
+	settings:Set("Dynamic:Style", value);
+	-- The Layout buttons describe what Default means for the new style.
+	if child:IsVisible() then child:OnRefresh(); end
+end
+local function GenerateStyleMenu(_, root)
 	for _,choice in ipairs(StyleChoices) do
-		if choice.value == style then UIDropDownMenu_SetText(styleDropdown, choice.text); end
+		root:CreateRadio(choice.text, IsStyleSelected, SelectStyle, choice.value);
 	end
 end
-local styleInitialized;
-local function InitializeStyleDropdown()
-	-- (initializing runs the menu function right away, which needs the settings to be loaded)
-	if styleInitialized then return; end
-	styleInitialized = true;
-	UIDropDownMenu_Initialize(styleDropdown, function(_, level)
-		local style = app.GetDynamicStyle();
-		for _,choice in ipairs(StyleChoices) do
-			local info = UIDropDownMenu_CreateInfo();
-			info.text = choice.text;
-			info.checked = style == choice.value;
-			info.func = function()
-				settings:Set("Dynamic:Style", choice.value);
-				UpdateStyleDropdown();
-				CloseDropDownMenus();
-				-- (the Layout buttons say what Default means now)
-				if child:IsVisible() and child.OnRefresh then child:OnRefresh(); end
-			end
-			UIDropDownMenu_AddButton(info, level);
-		end
-	end);
-end
-local function OnEnterStyleDropdown(self)
-	GameTooltip:SetOwner(self, "ANCHOR_TOPLEFT");
-	GameTooltip:SetText(L.DYNAMIC_CATEGORY_LABEL, 1, 1, 1);
+styleDropdown:SetTooltip(function(tooltip)
+	tooltip:SetOwner(styleDropdown, "ANCHOR_TOPLEFT");
+	GameTooltip_SetTitle(tooltip, L.DYNAMIC_CATEGORY_LABEL);
 	for _,choice in ipairs(StyleChoices) do
-		GameTooltip:AddLine(" ");
-		GameTooltip:AddLine(choice.text .. ": " .. choice.tooltip, nil, nil, nil, true);
+		tooltip:AddLine(" ");
+		tooltip:AddLine(choice.text .. ": " .. choice.tooltip, nil, nil, nil, true);
 	end
-	GameTooltip:AddLine(L.DYNAMIC_CATEGORY_TOOLTIP_NOTE, nil, nil, nil, true);
-	GameTooltip:Show();
-end
-local function OnLeaveStyleDropdown() GameTooltip:Hide(); end
-styleDropdown:SetScript("OnEnter", OnEnterStyleDropdown);
-styleDropdown:SetScript("OnLeave", OnLeaveStyleDropdown);
-local styleButton = styleDropdown.Button or _G[styleDropdown:GetName() .. "Button"];
-if styleButton then
-	styleButton:HookScript("OnEnter", function() OnEnterStyleDropdown(styleDropdown); end);
-	styleButton:HookScript("OnLeave", OnLeaveStyleDropdown);
-end
+	tooltip:AddLine(L.DYNAMIC_CATEGORY_TOOLTIP_NOTE, nil, nil, nil, true);
+end);
 
 -- The Dynamic Category state each window loaded with this session.
 local LoadedDynamicState = {};
@@ -505,11 +479,14 @@ local function RefreshWindowManager()
 	UpdateReloadBar();
 end
 child.OnRefresh = function(self)
-	if self:IsVisible() then RefreshWindowManager(); end
+	if self:IsVisible() then
+		styleDropdown:Update();
+		RefreshWindowManager();
+	end
 end
 child:HookScript("OnShow", function()
-	InitializeStyleDropdown();
-	UpdateStyleDropdown();
+	-- SetupMenu reads the saved style immediately, so wait until the page opens.
+	styleDropdown:SetupMenu(GenerateStyleMenu);
 	RefreshWindowManager();
 end);
 -- A Dynamic Category which is activated or deactivated in the Main list itself (a click, Activate All, Deactivate All)
