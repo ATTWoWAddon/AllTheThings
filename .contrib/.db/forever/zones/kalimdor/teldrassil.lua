@@ -1295,7 +1295,7 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 			q(489, {	-- Seek Redemption!
 				sourceQuest = 488,	-- Zenn's Bidding
 				qg = 2083,	-- Syral Bladeleaf
-				coords = { 56.0, 59.4, MAP.TELDRASSIL },
+				coord = { 56.0, 57.8, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
 				lvl = 4,
 				groups = {

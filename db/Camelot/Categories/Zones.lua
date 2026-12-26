@@ -6210,7 +6210,7 @@ r(6412,{itemID=5482,learnedAt=10,requireSkill=185,skillID=2939})}}),
 q(922,{coords=14380608006840,lvl=4,qg=2080,qi=5168,r=2,sourceQuest=918}),
 q(2498,{coords=14570384002160,lvl=4,qg=3517,r=2,sourceQuest=923}),
 q(2943,{coords=14380554009220,lvl=42,maps={1444},qg=7907,qi=9331,r=2,sourceQuest=2944}),
-q(489,{coords=14380560005940,lvl=4,qg=2083,r=2,sourceQuest=488,g={
+q(489,{coords=14380560005780,lvl=4,qg=2083,r=2,sourceQuest=488,g={
 qo(1,{providers={{"i",3418},{"o",1673}}})}}),
 q(87288,{awp=16001,coords=14380554005720,lvl=4,qg=3608,r=2,g={
 qo(1,{cr=2042,providers={{"i",280087}}}),
