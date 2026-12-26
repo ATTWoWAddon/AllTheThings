@@ -41,6 +41,7 @@
 ---@alias AchievementID integer # Achievement ID.
 ---@alias AchievementCategoryID integer # Achievement category ID.
 ---@alias CriteriaID integer # Achievement criterion ID or legacy criterion index.
+---@alias ATTEncounterID integer # Shared ATT boss key. Some keys predate the journal or come from a different client.
 ---@alias JournalEncounterID integer # Encounter Journal encounter ID.
 ---@alias DungeonEncounterID integer # Dungeon encounter ID, distinct from Encounter Journal IDs.
 ---@alias BattlePetSpeciesID integer # Battle pet species ID.
@@ -190,7 +191,8 @@
 ---@field spellID? SpellID # Spell ID.
 ---@field npcID? NPCID # NPC ID.
 ---@field creatureID? CreatureID # Creature ID; also accepted as an NPC identifier.
----@field encounterID? JournalEncounterID # Encounter Journal encounter ID.
+---@field encounterID? ATTEncounterID # Key shared by ATT references to this boss.
+---@field journalEncounterID? JournalEncounterID # Set only for a matching encounter in this flavour's journal.
 ---@field achievementID? AchievementID # Achievement ID.
 ---@field allianceAchievementID? AchievementID # Alliance achievement ID paired with a Horde variant.
 ---@field hordeAchievementID? AchievementID # Horde achievement ID paired with an Alliance variant.
@@ -345,7 +347,8 @@
 
 --- Encounter Journal encounter parser object containing encounter metadata and rewards.
 ---@class ATTEncounterObject: ATTObject
----@field encounterID JournalEncounterID # Encounter Journal encounter ID represented by this object.
+---@field encounterID ATTEncounterID # Key used by e(), loot and symbolic references.
+---@field journalEncounterID? JournalEncounterID # Omit when this version of the encounter has no journal entry.
 
 --- Reputation faction parser object containing faction metadata and optional reward groups.
 ---@class ATTFactionObject: ATTObject
@@ -2120,10 +2123,10 @@ d = function(id, t)										-- Create a DIFFICULTY Object
 	end
 	return t;
 end
---- Create an ENCOUNTER Object (Post-Wrath).
----@param id JournalEncounterID # Encounter Journal encounter ID.
+--- Create an encounter by ATT key. Its optional journalEncounterID can vary by flavour.
+---@param id ATTEncounterID # Existing encounter key, including historical NPC numbers.
 ---@param t? ATTObject|ATTObjectArray # Optional object fields or an array of child objects.
----@return ATTEncounterObject # Encounter object identified by its Encounter Journal ID.
+---@return ATTEncounterObject # Encounter object identified by its ATT key.
 e = function(id, t)										-- Create an ENCOUNTER Object (Post-Wrath)
 	return struct("encounterID", id, t);
 end

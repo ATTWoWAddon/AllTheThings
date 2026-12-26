@@ -3,13 +3,14 @@
 
 -- Provides an InstanceHelper based on a BossID-keyed set of tables to define and fill Encounter objects per Difficulty
 --
+-- JournalEncounterIDs = { [bossID] = journalEncounterID, ... } uses the same keys as crs.
 -- crs 		  = { [bossID] = {crs}, ... }
 -- loots 	  = { [bossID] = {i(###),i(###)}, ... }
 -- extraLoots = { extraLootData, extraLootData, ... }
 -- | extraLootData = { Add = func(encounter, bossID, difficultyID, [data]), Data = { [bossID] = {i(###),i(###)}, ... } }
 ---@alias ATTInstanceHeaderBuilder fun(loot: ATTObjectArray|nil): ATTObject # Wraps regular boss loot in a header.
 
----@alias ATTInstanceBossID JournalEncounterID|NPCID|ATTHeaderID # Encounter or NPC key; NPC-only mode also supports custom header IDs.
+---@alias ATTInstanceBossID ATTEncounterID|NPCID|ATTHeaderID # Encounter or NPC key; NPC-only mode also supports custom header IDs.
 
 --- Extra loot callbacks mutate an encounter; their return values are ignored.
 ---@class ATTInstanceExtraLoot
@@ -30,6 +31,7 @@
 CreateInstanceHelper = function(crs, loots, zonedrops)
 	--- Instance builder methods use dot-call syntax and share the last requested difficulty.
 	---@class ATTInstanceHelper
+	---@field JournalEncounterIDs? table<ATTEncounterID, JournalEncounterID> # Verified journal entries for this instance and flavour.
 	---@field TreatBossesAsNpcOnly? boolean # Build bosses as NPCs instead of encounters.
 	---@field Coords? table<ATTInstanceBossID, ATTRawCoordinates> # Boss coordinate inputs accepted by Parser normalization.
 	---@field BossObjects? table<ATTInstanceBossID, ObjectID[]> # Object providers to attach to each boss.
@@ -64,6 +66,11 @@ CreateInstanceHelper = function(crs, loots, zonedrops)
 		local encounter = (helper.TreatBossesAsNpcOnly and n or e)(id, t)
 		--- Valid IDs use the constructors' object branch, never the legacy omitted-ID branch.
 		---@cast encounter ATTEncounterObject|ATTNPCObject|ATTHeaderObject
+		-- Reuse the local journal entry across difficulties. Keep any explicit value.
+		-- The boss key can identify an NPC or belong to another version of the journal.
+		if not helper.TreatBossesAsNpcOnly and helper.JournalEncounterIDs and not encounter.journalEncounterID then
+			encounter.journalEncounterID = helper.JournalEncounterIDs[id]
+		end
 		encounter.crs = crs[id]
 		if helper.Coords and not encounter.coord then
 			encounter.coord = helper.Coords[id]
