@@ -1,0 +1,79 @@
+AllTheThings.lua | app.FillGroups(group, { Pause = background.Pause })
+AllTheThings.lua | app.FillGroups(group)
+AllTheThings.lua | skipFull = true,
+AllTheThings.lua | app.AddEventHandler("OnNewPopoutGroup", BuildSourceParent)
+src/Classes/Achievement Data.lua | app.AddEventHandler("OnNewPopoutGroup", function(group)
+src/Classes/Achievement Data.lua | skipFull = true,
+src/Classes/Achievement.lua | skipFull = true,
+src/Classes/Achievement.lua | app.AddEventHandler("OnNewPopoutGroup", BuildSourceAchievements)
+src/Classes/Gear Sets.lua | skipFull = true,
+src/Classes/Gear Sets.lua | app.AddEventHandler("OnNewPopoutGroup", BuildGearSetInformationForGroup)
+src/Classes/Miscellaneous.lua | self.skipFull = true
+src/Classes/Miscellaneous.lua | self.skipFull = true
+src/Classes/Quests.lua | skipFull = true,
+src/Classes/Quests.lua | app.AddEventHandler("OnNewPopoutGroup", AddQuestItems)
+src/Classes/Quests.lua | skipFull = true,
+src/Classes/Quests.lua | app.AddEventHandler("OnNewPopoutGroup", AddQuestMobs)
+src/Classes/Quests.lua | skipFull = true,
+src/Classes/Quests.lua | app.AddEventHandler("OnNewPopoutGroup", GroupQuestObjectives)
+src/Classes/Quests.lua | skipFull = true,
+src/Classes/Quests.lua | skipFull = true,
+src/Classes/Quests.lua | skipFull = true,
+src/Classes/Quests.lua | app.AddEventHandler("OnNewPopoutGroup", BuildSourceQuestChain)
+src/Classes/Quests.lua | questObject.skipFull = true
+src/Classes/Quests.lua | questObject.skipFull = nil
+src/Classes/Quests.lua | app.FillGroups(questObject)
+src/Classes/Quests.lua | questObject.skipFull = true
+src/Classes/Quests.lua | item.skipFull = true
+src/Classes/Quests.lua | item.skipFull = true
+src/Classes/Transmog.lua | skipFull = true,
+src/Classes/Transmog.lua | skipFull = true,
+src/Classes/Transmog.lua | app.AddEventHandler("OnNewPopoutGroup", BuildSourceInformationForPopout)
+src/DataHandling.lua | app.FillGroups(group)
+src/Events.lua | OnNewPopoutGroup = true,
+src/Modules/Analyzers.lua | app.FillGroups(data)
+src/Modules/Catalyst.lua | Fill.AddFiller("CATALYST",
+src/Modules/Contributor.lua | app.FillGroups(o)
+src/Modules/Costs.lua | local IsSpellKnownHelper, CreateObject, FillGroups
+src/Modules/Costs.lua | FillGroups(clone, CostLinkedFillOptions)
+src/Modules/Costs.lua | FillGroups = app.FillGroups
+src/Modules/Costs.lua | skipFull = true,
+src/Modules/Costs.lua | skipFull = true,
+src/Modules/Costs.lua | app.AddEventHandler("OnNewPopoutGroup", BuildCost)
+src/Modules/Costs.lua | app.AddEventHandler("OnNewPopoutGroup", BuildTotalCost)
+src/Modules/Costs.lua | Fill.AddFiller("COST",
+src/Modules/DynamicCategories.lua | data.skipFull, data.SortType = nil, nil
+src/Modules/Fill.lua | api.AddFiller = function(name, func, options)
+src/Modules/Fill.lua | if not name then error("Fill.AddFiller - Requires a 'name'") end
+src/Modules/Fill.lua | if FillFunctions[name] then error("Fill.AddFiller - Duplicate Filler name: "..name) end
+src/Modules/Fill.lua | local skipFill = group.skipFull
+src/Modules/Fill.lua | local function FillGroups(group, options)
+src/Modules/Fill.lua | local skipFull = app.GetRelativeRawWithField(group, "skipFull");
+src/Modules/Fill.lua | if skipFull then return end
+src/Modules/Fill.lua | app.FillGroups = FillGroups
+src/Modules/Fill.lua | FillGroups(group)
+src/Modules/Fill.lua | app.AddEventHandler("OnNewPopoutGroup", TryFillPopoutGroup)
+src/Modules/Reagent.lua | skipFull = true,
+src/Modules/Reagent.lua | app.AddEventHandler("OnNewPopoutGroup", BuildReagents)
+src/Modules/Symlink.lua | local ResolveSymbolicLink, FinalizeModID, PruneFinalized, FillFinalized, SelectMod, CreateObject, NestObject, NestObjects, MergeProperties, MergeObjects, PriorityNestObjects, GetGroupItemIDWithModID, GetItemIDAndModID, FillGroups, NPCExpandHeaders
+src/Modules/Symlink.lua | FillGroups = app.FillGroups
+src/Modules/Symlink.lua | if not FillGroups then
+src/Modules/Symlink.lua | error("Symlink Module requires app.FillGroups definition!")
+src/Modules/Symlink.lua | FillGroups(result)
+src/Modules/Symlink.lua | local Fill = app.FillGroups
+src/Modules/Symlink.lua | Fill.AddFiller("SYMLINK",
+src/Modules/Symlink.lua | Fill.AddFiller("GATHERING_NODES",
+src/Modules/Symlink.lua | Fill.AddFiller("NPC",
+src/Modules/Symlink.lua | Fill.AddFiller("OBJECT",
+src/Modules/Symlink.lua | app.AddEventHandler("OnNewPopoutGroup", function(group)
+src/Modules/Symlink.lua | skipFull = true,
+src/Modules/Upgrade.lua | Fill.AddFiller("UPGRADE",
+src/UI/Window Definitions.lua | local skipFull = app.GetRelativeValue(group, "skipFull")
+src/UI/Window Definitions.lua | group.skipFull = skipFull
+src/UI/Window Definitions.lua | app.HandleEvent("OnNewPopoutGroup", self.data)
+src/UI/Windows/Added With Patch.lua | skipFull = true,
+src/UI/Windows/Future Unobtainables.lua | t.skipFull = true
+src/UI/Windows/Mini List.lua | app.FillGroups(header);
+src/UI/Windows/Mini List.lua | app.FillGroups(mapData);
+src/UI/Windows/New With Patch.lua | t.skipFull = true
+src/UI/Windows/World Quests.lua | app.FillGroups(self.data)

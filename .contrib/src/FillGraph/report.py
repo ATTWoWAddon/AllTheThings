@@ -1,0 +1,280 @@
+"""Deterministic Fill graph dumps, local Mermaid witnesses and reviewed baselines."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from collections import Counter
+from typing import Any
+
+from graph import Graph, Row, Step, analyze
+
+Report = dict[str, Any]
+
+
+def dump(model: Graph, result: Report) -> Report:
+    """Keep typed endpoints compatible with the quest dump. Index edges per view."""
+    rows = {}
+    for k, r in sorted(model.states.items()):
+        row: Report = {"node": r.node, "skipFull": r.skip}
+        if r.required_open:
+            row["requiredOpen"] = True
+        if r.required_stop:
+            row["requiredStop"] = True
+        if r.nomerge:
+            row["nomerge"] = True
+        if r.item:
+            row["itemID"] = r.item
+        if r.skip_fill != "-":
+            row["skipFill"] = r.skip_fill
+        rows[k] = row
+    edges = [
+        {
+            "from": model.states[e.source].node,
+            "to": model.states[e.target].node,
+            "fromState": e.source,
+            "toState": e.target,
+            "type": e.kind,
+            "field": e.field,
+            "origin": e.origin,
+        }
+        for e in model.steps
+    ]
+    return dict(
+        schemaVersion=1,
+        kind="fillGraph",
+        view=model.view,
+        mode="Full",
+        nodes=sorted({r.node for r in model.states.values()}),
+        edges=edges,
+        fill={"roots": model.roots, "states": rows},
+        unresolved=model.unresolved,
+        **result,
+    )
+
+
+def read_model(data: Report) -> Graph:
+    """Accept only explicit Fill states. A relation dump cannot define the cut."""
+    if (
+        type(data.get("schemaVersion")) is not int
+        or data["schemaVersion"] != 1
+        or data["kind"] != "fillGraph"
+        or not isinstance(data.get("complete"), bool)
+    ):
+        raise ValueError("Expected a version 1 fillGraph with explicit completeness")
+    fill = data["fill"]
+    if not all(
+        isinstance(data[name], list) for name in ("nodes", "edges", "unresolved")
+    ):
+        raise TypeError("Expected node, edge and unresolved lists")
+    if not isinstance(fill["roots"], list) or not isinstance(fill["states"], dict):
+        raise TypeError("Expected an entry list and state mapping")
+    if data.get("mode", "Full") != "Full":
+        raise ValueError("A partial dump cannot define the full view")
+    model = Graph(
+        data["view"],
+        roots=fill["roots"],
+        unresolved=data["unresolved"],
+        complete=data["complete"],
+    )
+    for key, row in fill["states"].items():
+        model.states[key] = Row(
+            row["node"],
+            row.get("skipFull"),
+            row.get("requiredOpen", False),
+            row.get("requiredStop", False),
+            row.get("nomerge", False),
+            row.get("skipFill", "-"),
+            row.get("itemID", 0),
+        )
+    if sorted(data["nodes"]) != sorted({r.node for r in model.states.values()}):
+        raise ValueError("Typed nodes disagree with Fill states")
+    for edge in data["edges"]:
+        u, v = edge["fromState"], edge["toState"]
+        if (model.states[u].node, model.states[v].node) != (edge["from"], edge["to"]):
+            raise ValueError("Step and typed edge disagree")
+        model.steps.append(Step(u, v, edge["type"], edge["field"], edge["origin"]))
+    return model
+
+
+def signatures(model: Graph, result: Report) -> Counter[str]:
+    """Include each internal edge instance and its endpoints, even off the witness."""
+
+    def label(key: str) -> tuple[str, str, bool, str, int]:
+        row = model.states[key]
+        return key, row.node, row.nomerge, row.skip_fill, row.item
+
+    counts: Counter[str] = Counter()
+    for finding in result["findings"]:
+        edges = [model.steps[i] for i in finding["internalEdges"]]
+        evidence = sorted(
+            (label(e.source), e.kind, e.field, e.origin, label(e.target)) for e in edges
+        )
+        text = json.dumps(evidence, separators=(",", ":"))
+        finding["signature"] = hashlib.sha256(text.encode()).hexdigest()
+        counts[finding["signature"]] += 1
+    return counts
+
+
+def compare(prior: Report, current: Report, model: Graph) -> Report:
+    """Use only a reviewed, complete snapshot from the same scope and version.
+
+    Recompute the old SCCs from evidence instead of trusting stored summaries.
+    A baseline never suppresses a boundary failure or an incomplete replay.
+    """
+    for field in ("view", "dbRootFolder", "phase", "faction"):
+        if prior[field] != current[field]:
+            raise ValueError("Baseline mismatch: " + field)
+    if prior["decision"] not in {"GAP", "COVERED", "NEW_GAP", "NO_NEW_GAP"}:
+        raise ValueError("Baseline has a violation or incomplete checks")
+    before = read_model(prior)
+    result = analyze(before)
+    if result["status"] not in {"GAP", "COVERED"}:
+        raise ValueError("Unverified baseline model")
+    old = signatures(before, result)
+    new = signatures(model, current)
+    return {
+        "newOrChanged": sorted((new - old).elements()),
+        "retained": sum((new & old).values()),
+        "resolvedOrChanged": sum((old - new).values()),
+    }
+
+
+def markdown(report: Report) -> str:
+    """Render only the entry and a closed subpath for each affected component."""
+    guards = report["guards"]
+    replay = report["replay"]
+    findings = report["findings"]
+    lines = [
+        f"# Fill coverage ({report['dbRootFolder']}, {report['faction']}, {report['view']})",
+        "",
+        (
+            f"**{report['decision']}** · {len(report['fill']['states']):,} states, "
+            f"{len(report['edges']):,} steps, {len(findings)} cyclic "
+            f"component{'s' if len(findings) != 1 else ''}."
+        ),
+        "",
+        (
+            "A cycle here survives manual stops alone. It does not prove a missing flag "
+            "or an infinite in-game expansion."
+        ),
+        "",
+        (
+            f"- Constructed rows **{guards['status']}** · {guards['boundaries']} boundary "
+            f"checks and {guards['phases']} phase checks."
+        ),
+        f"- Direct occurrences **{report['status']}** · {len(report['unresolved'])} unresolved lookups.",
+        (
+            f"- Lua replay **{replay['status']}** · {replay['walks']} walks per mode, "
+            f"{replay['modeDifferences']} mode differences."
+        ),
+    ]
+    for mode, missed in replay["missed"].items():
+        total = replay["internalEdges"]
+        counts = ", ".join(
+            f"{n} {k}" for k, n in sorted(replay["counts"][mode].items())
+        )
+        lines.append(
+            f"- {mode} reached {total - len(missed)}/{total} internal edges. {counts}".rstrip()
+        )
+    if report["view"] == "direct-cost-sym":
+        count = sum(e["type"] == "SourceReference" for e in report["edges"])
+        headers = sum(e["type"] == "Header" for e in report["edges"])
+        lines.append(
+            f"- Popouts contain {count:,} reverse references under {headers:,} headers."
+        )
+    delta = report.get("comparison")
+    if delta:
+        lines += [
+            "",
+            (
+                f"Compared with the reviewed baseline, {len(delta['newOrChanged'])} "
+                f"components are new or changed, {delta['retained']} match, and "
+                f"{delta['resolvedOrChanged']} were removed or changed."
+            ),
+        ]
+    for label in ("requiredStopMissing", "requiredOpenMissing", "unknownFlags"):
+        for key in report[label]:
+            lines.append(f"- {label} `{key}`")
+    for label in (
+        "requiredStopMissing",
+        "requiredOpenMissing",
+        "visitViolations",
+        "unknownFlags",
+    ):
+        for key in guards[label]:
+            lines.append(f"- {label} `{key}`")
+    for change, sites in guards["siteChanges"].items():
+        for site in sites:
+            lines.append(f"- Review {change} site `{site}`")
+    if report["unresolved"]:
+        reasons = Counter(row["reason"] for row in report["unresolved"])
+        lines.extend(
+            [
+                "",
+                "## Incomplete symbolic lookups",
+                "",
+                ", ".join(f"{reason} ({n:,})" for reason, n in sorted(reasons.items()))
+                + ".",
+                "The JSON lists all unresolved targets and commands.",
+                "",
+            ]
+        )
+        for row in report["unresolved"][:5]:
+            lines.append(
+                f"- `{row['state']}` {row['reason']} `{row.get('target', row.get('command'))}`"
+            )
+    for n, f in enumerate(findings, 1):
+        changed = delta and f["signature"] in delta["newOrChanged"]
+        lines.extend(
+            [
+                "",
+                f"## {n}. {len(f['members'])} states, {len(f['internalEdges'])} internal edges"
+                + (" (new or changed)" if changed else ""),
+                "",
+            ]
+        )
+        # Edge coverage is measured at execution, not inferred from routes.
+        missing = {
+            mode: len(set(indexes).intersection(f["internalEdges"]))
+            for mode, indexes in replay["missed"].items()
+        }
+        count = len(f["walks"])
+        lines.extend(
+            [f"Each mode attempted {count} closed walk{'s' if count != 1 else ''}.", ""]
+        )
+        for mode in ("direct", "fifo"):
+            outcomes = Counter(w[mode]["status"] for w in f["walks"])
+            summary = ", ".join(
+                f"{count} {label}" for label, count in sorted(outcomes.items())
+            )
+            lines.append(
+                f"- {mode} · {summary or 'no replay'} · {missing[mode]} unreached edges"
+            )
+        lines.append("")
+        failed = [
+            w
+            for w in f["walks"]
+            if any(w[m]["status"] == "reexpanded" for m in ("direct", "fifo"))
+        ]
+        # Prefer the actual failing path when a selected replay reattaches children.
+        route = f["prefix"] + f["cycle"]
+        if failed:
+            route = failed[0]["edges"]
+            lines.extend([f"**Repeated attachment** on {len(failed)} walk(s).", ""])
+        lines.extend(["```mermaid", "flowchart LR"])
+        labels: dict[str, str] = {}
+        for i in route:
+            edge = report["edges"][i]
+            for side in ("from", "to"):
+                key = edge[side + "State"]
+                if key not in labels:
+                    labels[key] = f"n{len(labels)}"
+                    lines.append(f'    {labels[key]}["{edge[side]}"]')
+            lines.append(
+                f"    {labels[edge['fromState']]} -->|{edge['type']}| {labels[edge['toState']]}"
+            )
+        lines.extend(["```", ""])
+        for key in labels:
+            lines.append(f"- `{report['fill']['states'][key]['node']}` at `{key}`")
+    return "\n".join(lines) + "\n"

@@ -2,10 +2,10 @@
 
 **English** · [繁體中文](graph-validation-and-runtime-safety.zh-TW.md)
 
-**Implemented in the Parser.** The read-only checker tests quest
-prerequisites. Sections 4 and 5 describe follow-up work for Fill and
-runtime tracing. [PR #2846][pr] holds the versioned investigations
-and replay results.
+**Two read-only checks are available.** The Parser checks quest
+prerequisites. The offline Fill checker verifies manual stops and
+replays candidate cycles. Runtime tracing remains a proposal.
+[PR #2846][pr] holds the versioned investigations and replay results.
 
 A quest can list itself by mistake. A chain of purchases can lead to a
 quest that legitimately rewards the original item. Both form cycles.
@@ -283,9 +283,9 @@ where validation fails.
 
 ## 4. Fill and branch safety
 
-Keep the existing guards in game. Verify manual stops offline after
-the quest checker. Use a reproducer to locate the first unsafe operation
-before adding runtime work. Opening a window should never scan the DB.
+Keep the existing guards in game. Use a reproducer to locate the first
+unsafe operation before adding runtime work. Opening a window should
+never scan the DB.
 
 For each view, follow only the relationships it expands, including
 costs, rewards, providers, source references and symbolic lookups where
@@ -293,6 +293,61 @@ applicable. In [#2808][artifact-issue], Restored Artifact can lead
 through a crate, fragments, a pristine item and a quest back to Restored
 Artifact. Show the returning reward as a leaf. The original item must
 still show what it buys.
+
+### Run the offline Fill checker
+
+From a trusted checkout, use Python 3.11+ and `lua5.1` on PATH.
+The [checker](../.contrib/src/FillGraph/check.py) runs independently of the Parser.
+It never exports, fixes or writes a database.
+
+```sh
+python3 .contrib/src/FillGraph/check.py --guards-only
+python3 .contrib/src/FillGraph/check.py --cost-only
+python3 .contrib/src/FillGraph/check.py --database Standard --faction Alliance
+python3 .contrib/src/FillGraph/check.py --all
+python3 -m unittest discover -s .contrib/src/FillGraph/tests
+```
+
+- `--guards-only` checks constructed headers, entry below a header, popout
+  copies and reward callbacks without loading a DB. Removing a flag in a
+  temporary test copy must fail even if other guards stop the branch.
+  Review changes to [known sites](../.contrib/src/FillGraph/reviewed.txt)
+  and update the probes before updating that inventory.
+- `--cost-only` adds direct item, appearance source, currency, quest and
+  object occurrences in visible generated categories. Each occurrence can
+  start a Fill. The model follows direct children and rewards, purchases,
+  providers and starter items (`qs` and `qss`). It uses ATT's cost lookup
+  including item variants and spell costs.
+- The default also follows lone `sym` selections and gathering lookups.
+  A separate popout entry builds the reverse references. Its stripped
+  children do not reopen the popout. Complex commands and missing targets
+  stay unresolved. Standard and Alliance are the defaults. `--all` checks
+  both faction resolutions for every database.
+
+The checker replays closed walks through ATT's Fill immediately and with
+a FIFO runner. Each walk isolates one path with reduced classes and
+simulated search results. The report counts internal edges actually
+reached in each mode. Other constructors, fillers, character filters,
+interacting branches and live API timing are outside this proof.
+
+Database runs write `fill-<view>-<faction>.json` and `.md` under
+`.contrib/Debugging/Graph/<database>/`. Read the local Mermaid witnesses
+first. The version 1 `fillGraph` JSON also records the full modeled view,
+including the state endpoints of every typed edge. `--model FILE` checks
+only the supplied finite graph and prints JSON without running Lua.
+Try [the #2808 example](../.contrib/src/FillGraph/tests/artifact.json).
+It reports a gap. In a copy of the example, setting `reward.skipFull` to
+true covers the cycle. Stopping `root` violates `requiredOpen`.
+
+Keep a reviewed complete report separately. To compare every internal
+edge, rerun the same scope with `--baseline FILE`. Moved occurrences
+can require review again.
+
+| Exit | Meaning |
+| --- | --- |
+| 0 | `COVERED` proves the modeled cut. `NO_NEW_GAP` allows previously reviewed components. |
+| 1 | `GAP` or `NEW_GAP` calls for review. `VIOLATION` identifies a broken contract or repeated attachment. |
+| 2 | `UNKNOWN` or invalid input. Inspect unresolved commands, missing edges and changed sites. A known cycle can still be listed. |
 
 ### What the three guards cover
 

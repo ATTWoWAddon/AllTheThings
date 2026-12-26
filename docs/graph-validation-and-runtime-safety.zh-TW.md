@@ -2,7 +2,7 @@
 
 [English](graph-validation-and-runtime-safety.md) · **繁體中文**
 
-**Parser 已實作唯讀的任務前置條件檢查。** 第 4、5 章說明後續的 Fill 驗證與遊戲內追蹤設計。各版本的調查與重播結果收錄在 [PR #2846][pr]。
+**目前有兩個唯讀檢查工具。** Parser 檢查任務前置條件，離線 Fill 工具驗證人工停止位置並重播循環候選。遊戲內追蹤仍是提案。各版本的調查與重播結果收錄在 [PR #2846][pr]。
 
 任務可能誤把自己列為前置。玩家也可能用物品換到任務道具，完成任務後又獲得原本的物品。兩條路徑都有循環。維護者需要分別判斷前置條件能否滿足，以及 UI 能否安全顯示這條路徑。
 
@@ -176,9 +176,37 @@ flowchart LR
 
 ## 4. Fill 與分支安全
 
-保留遊戲內既有的防護。完成任務檢查後，再離線驗證人工設定的停止位置。若能重現問題，先找出第一個不安全的操作，再決定遊戲內要加什麼檢查。開啟視窗時不應掃描整個資料庫。
+保留遊戲內既有的防護。若能重現問題，先找出第一個不安全的操作，再決定遊戲內要加什麼檢查。開啟視窗時不應掃描整個資料庫。
 
 每個檢視方式只追蹤它實際會展開的關係，例如花費、獎勵、提供者、來源引用與符號查詢。在 [#2808][artifact-issue] 中，從 Restored Artifact 經過箱子、碎片、完好的文物與任務，可能再回到 Restored Artifact。回頭的獎勵應顯示為葉節點。最初的物品仍須顯示能買到什麼。
+
+### 執行離線 Fill 檢查
+
+在可信任的工作目錄根目錄，使用 Python 3.11 以上版本，並確認能從 PATH 執行 `lua5.1`。[檢查工具](../.contrib/src/FillGraph/check.py) 獨立於 Parser 執行，不會匯出、修正或寫入資料庫。
+
+```sh
+python3 .contrib/src/FillGraph/check.py --guards-only
+python3 .contrib/src/FillGraph/check.py --cost-only
+python3 .contrib/src/FillGraph/check.py --database Standard --faction Alliance
+python3 .contrib/src/FillGraph/check.py --all
+python3 -m unittest discover -s .contrib/src/FillGraph/tests
+```
+
+- `--guards-only` 不載入 DB，直接檢查建構後的標題、從標題下方另開的 Fill、彈出視窗副本及獎勵回呼。測試在暫存副本移除必要旗標時，即使其他防護能擋住循環，也必須抓到遺漏。[已知位置](../.contrib/src/FillGraph/reviewed.txt) 變動時，先確認模型與測試，再更新清單。
+- `--cost-only` 另外讀取生成 DB 的可見分類，選取物品、外觀來源、貨幣、任務及物件。每一筆出現位置都可以是獨立入口。檢查直接子列、獎勵、購買、提供者及任務起始物品（`qs`、`qss`），沿用 ATT 對物品變體與法術花費的查找規則。
+- 預設也追蹤只有一條 `select` 或 `gather` 的 `sym` 查詢。反向引用由獨立的彈出視窗入口建立，移除內容的副本不會再開一次視窗。複合指令與找不到的目標會列為未解析。預設使用 Standard 聯盟，`--all` 會跑每個版本的兩種陣營解析。
+
+工具用 ATT 的 Fill 立即執行及依 FIFO 順序重播。每次只測一條路徑，使用簡化的類別與模擬的查詢結果，分別統計兩種模式實際走過的分量內部邊。其他建構方式、Filler、角色篩選、分支交互作用與遊戲現場的 API 時序不在證明範圍內。
+
+讀取 DB 時，報告寫到 `.contrib/Debugging/Graph/<database>/` 下的 `fill-<view>-<faction>.json` 與 `.md`。可先看 Markdown 的局部 Mermaid 圖。第 1 版 `fillGraph` JSON 保留完整模型與每條關係兩端的展開狀態。`--model FILE` 只驗證提供的有限模型，輸出 JSON，不執行 Lua。用 [#2808 範例](../.contrib/src/FillGraph/tests/artifact.json) 會看到缺口。在範例副本將 `reward.skipFull` 設為 true 可切斷循環，擋住 `root` 則違反 `requiredOpen`。
+
+將人工審核過的完整報告另存，再用相同範圍加上 `--baseline FILE` 比對每條分量內部邊。資料位置移動可能需要重新審核。
+
+| 結束碼 | 意義 |
+| --- | --- |
+| 0 | `COVERED` 表示模型內的停止位置足夠。`NO_NEW_GAP` 允許已審核過的舊分量。 |
+| 1 | `GAP` 或 `NEW_GAP` 表示需要審查。`VIOLATION` 表示必要行為失效或確實發生重複掛接。 |
+| 2 | `UNKNOWN` 或輸入有誤。需檢查未解析指令、未走到的邊和變動的位置。已找到的循環仍會列出。 |
 
 ### 現有三種防護的範圍
 

@@ -1,0 +1,111 @@
+"""Choose closed walks covering SCC edges, then measure actual Lua 5.1 traversal."""
+
+from __future__ import annotations
+
+from collections import Counter
+from collections.abc import Iterator
+from pathlib import Path
+from typing import Any
+
+from graph import Graph, internal_edges, loop
+from projection import lua
+
+MODES = ("direct", "fifo")
+STOPS = {"stopped-at-return", "stopped-at-earlier-identity"}
+OUTCOMES = STOPS | {"reexpanded", "ended-earlier", "entered-without-attachment"}
+
+
+def walks(model: Graph, indexes: list[int]) -> Iterator[list[int]]:
+    """Cover each internal edge without enumerating all simple cycles.
+
+    Start with a dynamic filler, never a static child whose subtree would
+    need to contain its parent at construction time. A hash guard may stop
+    earlier, so keep scheduling edges beyond the first repeated entity.
+    """
+    internal = internal_edges(model, indexes)
+    pending = set(indexes)
+    for index in indexes:
+        if index not in pending:
+            continue
+        route = loop(model, internal, index)
+        if model.steps[index].field == "g":
+            starts = [j for j, i in enumerate(route) if model.steps[i].field != "g"]
+            if not starts:
+                # Do not feed an already cyclic table into recursive Lua cloning.
+                # Any unreplayed edge makes the measured coverage incomplete.
+                continue
+            j = starts[-1]
+            route = route[j:] + route[:j]
+        seen = set()
+        for i in route:
+            node = model.states[model.steps[i].source].node
+            if node in seen:
+                break
+            seen.add(node)
+            pending.discard(i)
+        yield route
+
+
+def encode(model: Graph, route: list[int]) -> str:
+    """Serialize the selected steps as data, retaining variant and clone flags."""
+    fields = []
+    for i in route:
+        step = model.steps[i]
+        row = model.states[step.source]
+        if row.skip is not False:
+            raise ValueError("Witness crosses a stopped or unknown row")
+        node = row.node + (f":itemID:{row.item}" if row.item else "")
+        fields.append(f"{node},{step.field},{int(row.nomerge)},{row.skip_fill}")
+    return "\t".join(fields)
+
+
+def replay(
+    root: Path, database: str, model: Graph, findings: list[dict[str, Any]]
+) -> dict[str, Any]:
+    """Measure actual edge coverage in both modes. A stopped walk is not a proof."""
+    cases = []
+    all_edges = set()
+    for finding in findings:
+        edges = finding["internalEdges"]
+        all_edges.update(edges)
+        finding["walks"] = [{"edges": route} for route in walks(model, edges)]
+        cases.extend(finding["walks"])
+    reached: dict[str, set[int]] = {mode: set() for mode in MODES}
+    counts: dict[str, Counter[str]] = {mode: Counter() for mode in MODES}
+    if cases:
+        data = "".join(encode(model, case["edges"]) + "\n" for case in cases)
+        for line in lua(root, "replay.lua", database, stdin=data):
+            raw, mode, outcome, n = line.split("\t")
+            if (
+                not 1 <= int(raw) <= len(cases)
+                or mode not in MODES
+                or outcome not in OUTCOMES
+            ):
+                raise ValueError(f"Unknown replay result: {line}")
+            case = cases[int(raw) - 1]
+            if mode in case or not 0 <= int(n) <= len(case["edges"]):
+                raise ValueError(f"Invalid replay result: {line}")
+            case[mode] = {"status": outcome, "steps": int(n)}
+            counts[mode][outcome] += 1
+            reached[mode].update(case["edges"][: int(n)])
+    if any(sum(c.values()) != len(cases) for c in counts.values()):
+        raise ValueError("Incomplete replay output")
+    differences = sum(c["direct"] != c["fifo"] for c in cases)
+    missed = {mode: sorted(all_edges - seen) for mode, seen in reached.items()}
+    status = "STOPPED" if cases else "NONE"
+    if any(c["reexpanded"] for c in counts.values()):
+        status = "VIOLATION"
+    elif (
+        differences
+        or any(missed.values())
+        or any(set(c) - STOPS for c in counts.values())
+    ):
+        status = "UNKNOWN"
+    return {
+        "status": status,
+        "walks": len(cases),
+        "internalEdges": len(all_edges),
+        "counts": counts,
+        "missed": missed,
+        "modeDifferences": differences,
+    }
