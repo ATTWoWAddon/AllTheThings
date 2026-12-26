@@ -383,6 +383,7 @@ function app.AddTomTomWaypoint(group)
 	WaypointRunner.OnEnd(PlotCachedCoords);
 end
 -- Turns ";"-separated source hashes (as saved with ATT's TomTom waypoints) back into groups
+-- A Thing that can no longer be found by its path (e.g. it was plotted from a popout) is created from its key and ID instead
 local function ResolveSourcePaths(sourceString)
 	local groups = {};
 	---@diagnostic disable-next-line: undefined-field
@@ -396,9 +397,14 @@ local function ResolveSourcePaths(sourceString)
 		else
 			---@diagnostic disable-next-line: undefined-field
 			hashes = { ("ID"):split(sourcePath) };
-			if #hashes == 3 then
-				ref = app.CreateClassInstance(hashes[1] .. "ID", tonumber(hashes[3]));
-				if ref then groups[#groups+1] = ref end
+			local id = #hashes == 3 and tonumber(hashes[3]);
+			-- the path can start with parents without an ID (e.g. "Window>questID123"), so only use the name of the last key
+			local key = id and hashes[1]:match("%a+$");
+			if key then
+				-- a key without its own class falls back to a plain object, which needs the table and has nothing to show
+				key = key .. "ID";
+				ref = app.CreateClassInstance(key, id, { [key] = id });
+				if ref.key then groups[#groups+1] = ref end
 			end
 		end
 	end
