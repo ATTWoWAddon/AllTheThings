@@ -1011,7 +1011,7 @@ local SORYN_GROUPS = {
 		i(33694, {	-- Vengeful Gladiator's Kodohide Tunic
 			cost = { { "i", 31090, 1 } },	-- Chestguard of the Forgotten Vanquisher
 		}),
-		i(33767, {	-- Vengeful Gladiator's Kodohide Gloves
+		i(33690, {	-- Vengeful Gladiator's Kodohide Gloves
 			cost = { { "i", 31093, 1 } },	-- Gloves of the Forgotten Vanquisher
 		}),
 		i(33692, {	-- Vengeful Gladiator's Kodohide Legguards

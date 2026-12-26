@@ -280,9 +280,11 @@ root(ROOTS.PVP, pvp(n(ACHIEVEMENTS, {
 		races = HORDE_ONLY,
 	}),
 	-- #endif
-	ach(610, {		-- Death to the Warchief!
+	ach(610, {		-- Death to the Warchief! / Orgrimmar Offensive [7.0.3+]
 		providers = {
-			-- #if AFTER 6.0.3
+			-- #if AFTER 7.0.3
+			{ "n", 14720 },	-- High Overlord Saurfang
+			-- #elseif AFTER 6.0.3
 			{ "n", 86832 },	-- Vol'jin <Warchief>
 			-- #elseif AFTER 4.0.3
 			{ "n", 39605 },	-- Garrosh Hellscream <Warchief>
@@ -290,7 +292,7 @@ root(ROOTS.PVP, pvp(n(ACHIEVEMENTS, {
 			{ "n", 4949 },	-- Thrall <Warchief>
 			-- #endif
 		},
-		timeline = { ADDED_3_0_2, REMOVED_7_0_3 },
+		timeline = { ADDED_3_0_2, REMOVED_8_0_1 },
 		maps = { ORGRIMMAR },
 		races = ALLIANCE_ONLY,
 	}),
@@ -675,12 +677,6 @@ root(ROOTS.PVP, pvp(n(ACHIEVEMENTS, {
 	ach(14817, {	-- Opposing Orgrimmar
 		provider = { "n", 175135 },	-- Rokhan <Darkspear Chieftain>
 		timeline = { ADDED_9_0_1 },
-		maps = { ORGRIMMAR },
-		races = ALLIANCE_ONLY,
-	}),
-	ach(14720, {	-- Orgrimmar Offensive
-		provider = { "n", 14720 },	-- High Overlord Saurfang
-		timeline = { ADDED_7_0_3, REMOVED_8_0_1 },
 		maps = { ORGRIMMAR },
 		races = ALLIANCE_ONLY,
 	}),
