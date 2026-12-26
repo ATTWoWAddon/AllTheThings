@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, {
 	inst(748, {	-- Serpentshrine Cavern
+		gameMapID = 548,	-- Serpentshrine Cavern
 		-- #if RETAIL
 		journalInstanceID = 748,	-- Serpentshrine Cavern
 		-- #endif

@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(276, {	-- Halls of Reflection
+		gameMapID = 668,	-- Halls of Reflection
 		-- #if AFTER MOP
 		journalInstanceID = 276,	-- Halls of Reflection
 		-- #endif
@@ -258,7 +259,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(276, {
-		-- journalInstanceID = 276,	-- Halls of Reflection (inherited from the main declaration)
+		-- journalInstanceID = 276, gameMapID = 668,	-- Halls of Reflection (inherited from the main declaration)
 		q(35441),	-- Halls of Reflection Reward Quest - Normal completion
 		q(35442),	-- Halls of Reflection Reward Quest - Heroic completion
 	}),

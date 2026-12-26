@@ -25,6 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(271, {	-- Ahn'kahet: The Old Kingdom
+		gameMapID = 619,	-- Ahn'kahet: The Old Kingdom
 		-- #if AFTER MOP
 		journalInstanceID = 271,	-- Ahn'kahet: The Old Kingdom
 		-- #endif
@@ -459,7 +460,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(271, {
-		-- journalInstanceID = 271,	-- Ahn'kahet: The Old Kingdom (inherited from the main declaration)
+		-- journalInstanceID = 271, gameMapID = 619,	-- Ahn'kahet: The Old Kingdom (inherited from the main declaration)
 		q(35489),	-- Ahn'kahet: The Old Kingdom Reward Quest - Normal completion
 		q(35490),	-- Ahn'kahet: The Old Kingdom Reward Quest - Heroic completion
 		q(35493),	-- Ahn'kahet: The Old Kingdom Bonus Reward - kill Amanitar (Heroic only)

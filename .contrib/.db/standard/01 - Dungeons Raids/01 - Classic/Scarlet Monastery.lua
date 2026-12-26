@@ -74,8 +74,10 @@ local SCARLET_MONASTERY_CATHEDRAL_HEADER = createHeader({
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(316, {	-- Scarlet Monastery
 		-- #if BEFORE MOP
+		gameMapID = 189,	-- Scarlet Monastery (original dungeon)
 		lore = "The Monastery was once a proud bastion of Lordaeron's priesthood - a center for learning and enlightenment. With the rise of the undead Scourge during the Third War, the peaceful Monastery was converted into a stronghold of the fanatical Scarlet Crusade. The Crusaders are intolerant of all non-human races, regardless of alliance or affiliation. They believe that any and all outsiders are potential carriers of the undead plague - and must be destroyed. Reports indicate that adventurers who enter the monastery are forced to contend with Scarlet Commander Mograine - who commands a large garrison of fanatically devoted warriors. However, the monastery's true master is High Inquisitor Whitemane - a fearsome priestess who possesses the ability to resurrect fallen warriors to do battle in her name.",
 		-- #else
+		gameMapID = 1004,	-- Scarlet Monastery (Mists revamp)
 		journalInstanceID = 316,	-- Scarlet Monastery
 		-- #endif
 		-- #if BEFORE MOP
@@ -106,6 +108,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		groups = {
 			-- #if AFTER 10.1.7
 			header(HEADERS.Spell, 419654, {	-- Scarlet Monastery of Old
+				gameMapID = 189,	-- The Scarlet Key opens the original wings inside the listing for map 1004.
 				description = "Unlocked via 'The Scarlet Key' from the Loot-Filled Pumpkin during Hallow's End, or bought from the Auction House.\n\nInteract with the keychain at the top of the stairs to get The Scarlet Key buff, which opens up all four old wings. This unlock is account-wide.\n\nFrom left to right: Graveyard, Monastery, Armory, Library.",
 				groups = {
 				-- #endif
@@ -1128,7 +1131,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(316, {
-			-- journalInstanceID = 316,	-- Scarlet Monastery (inherited from the main declaration)
+			-- journalInstanceID = 316, gameMapID = 1004,	-- Scarlet Monastery (inherited from the main declaration)
 			q(31637),	-- Scarlet Monastery Challenge Mode - Bronze Addition (Nth)
 			q(31629),	-- Scarlet Monastery Challenge Mode - Consolation (Nth)
 			q(31651),	-- Scarlet Monastery Challenge Mode - Gold Addition (Nth)
@@ -1137,7 +1140,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(316, {
-			-- journalInstanceID = 316,	-- Scarlet Monastery (inherited from the main declaration)
+			-- journalInstanceID = 316, gameMapID = 1004,	-- Scarlet Monastery (inherited from the main declaration)
 			q(35612),	-- Scarlet Monastery Reward Quest - Normal completion
 			q(35613),	-- Scarlet Monastery Reward Quest - Heroic completion
 		}),

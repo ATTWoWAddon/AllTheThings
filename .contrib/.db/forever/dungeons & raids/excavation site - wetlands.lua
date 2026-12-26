@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2998, {	-- Excavation Site: Wetlands
+	gameMapID = 2998,	-- Excavation Site: Wetlands
 	lore = "Rogue Titan constructs, mist and flashing lights at a dig in the Wetlands. The Explorers' League is taking an interest.",
 	icon = [[~_.asset("excavationsite")]],
 	zoneTextAreaID = 17732,	-- Excavation Site: Wetlands

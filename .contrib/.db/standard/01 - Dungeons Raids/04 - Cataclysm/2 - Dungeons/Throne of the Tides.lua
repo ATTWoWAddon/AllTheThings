@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(65, {	-- Throne of the Tides
+		gameMapID = 643,	-- Throne of the Tides
 		journalInstanceID = 65,	-- Throne of the Tides
 		mapID = 322,
 		coord = { 71.00, 29.00, VASHJIR_ABYSSAL_DEPTHS },	-- Abyssal Depths, Vashj'ir
@@ -273,7 +274,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(65, {
-		-- journalInstanceID = 65,	-- Throne of the Tides (inherited from the main declaration)
+		-- journalInstanceID = 65, gameMapID = 643,	-- Throne of the Tides (inherited from the main declaration)
 		q(35363),	-- Throne of the Tides Reward Quest - Normal completion
 		q(35365),	-- Throne of the Tides Reward Quest - Heroic completion / Timewalking completion
 		q(35364),	-- Throne of the Tides Bonus Reward - kill Mindbender Ghur'sha (Normal)

@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
+	gameMapID = 2804,	-- The Crystal Vale
 	lore = "The Crystal Vale can be found near the northwest corner of Silithus.",
 	zoneTextAreaID = 15825,	-- The Crystal Vale
 	coord = { 22.0, 10.0, SILITHUS },

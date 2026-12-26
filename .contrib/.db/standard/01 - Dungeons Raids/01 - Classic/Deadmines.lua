@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 DEADMINES_INSTANCE = inst(63, {	-- Deadmines
+	gameMapID = 36,	-- Deadmines
 	-- #if AFTER CATA
 	journalInstanceID = 63,	-- Deadmines
 	-- #endif
@@ -899,7 +900,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(63, {	-- Deadmines
-		-- journalInstanceID = 63,	-- Deadmines (inherited from the main declaration)
+		-- journalInstanceID = 63, gameMapID = 36,	-- Deadmines (inherited from the main declaration)
 		q(35586),	-- Deadmines Reward Quest - Normal completion
 		q(35587),	-- Deadmines Reward Quest - Heroic completion
 	}),

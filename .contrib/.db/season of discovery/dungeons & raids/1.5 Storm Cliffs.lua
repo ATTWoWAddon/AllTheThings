@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2791, applyclassicphase(SOD_PHASE_FOUR, {	-- Storm Cliffs
+	gameMapID = 2791,	-- Storm Cliffs
 	lore = "The Storm Cliffs is a place in Azshara known for its weather and acts as the home away from home for the blue dragonflight.",
 	zoneTextAreaID = 15532,	-- Storm Cliffs
 	coord = { 43.5, 83.6, AZSHARA },

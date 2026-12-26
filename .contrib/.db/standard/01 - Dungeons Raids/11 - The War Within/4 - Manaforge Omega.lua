@@ -367,6 +367,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1302, {	-- Manaforge Omega
+		gameMapID = 2810,	-- Manaforge Omega
 		journalInstanceID = 1302,	-- Manaforge Omega
 		coord = { 41.9, 21.5, KARESH },
 		timeline = { ADDED_11_2_0_SEASONSTART },
@@ -905,7 +906,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 	inst(1302, {	-- Manaforge Omega
-		-- journalInstanceID = 1302,	-- Manaforge Omega (inherited from the main declaration)
+		-- journalInstanceID = 1302, gameMapID = 2810,	-- Manaforge Omega (inherited from the main declaration)
 		timeline = { ADDED_11_2_0_SEASONSTART },
 		groups = {
 			n(FACTIONS, {
@@ -922,7 +923,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 			}),
 		},
 	}),
-	-- journalInstanceID = 1302,	-- Manaforge Omega (inherited by the instance)
+	-- journalInstanceID = 1302, gameMapID = 2810,	-- Manaforge Omega (inherited by the instance)
 	inst(1302, bubbleDown({	-- Manaforge Omega
 		isWeekly = true,
 	},{

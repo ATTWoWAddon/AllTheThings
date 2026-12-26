@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(256, {	-- The Blood Furnace
+		gameMapID = 542,	-- The Blood Furnace
 		-- #if AFTER MOP
 		journalInstanceID = 256,	-- The Blood Furnace
 		-- #endif
@@ -369,7 +370,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(256, {
-		-- journalInstanceID = 256,	-- The Blood Furnace (inherited from the main declaration)
+		-- journalInstanceID = 256, gameMapID = 542,	-- The Blood Furnace (inherited from the main declaration)
 		q(35565),	-- The Blood Furnace Reward Quest - Normal completion
 		q(35566),	-- The Blood Furnace Reward Quest - Heroic completion
 	}),

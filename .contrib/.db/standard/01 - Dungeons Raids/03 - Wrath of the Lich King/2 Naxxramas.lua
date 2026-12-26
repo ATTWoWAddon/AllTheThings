@@ -1427,6 +1427,7 @@ local DEATHS_BARGAINING_CHIP = 206576;
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 inst(754, {	-- Naxxramas
+	gameMapID = 533,	-- Naxxramas (Wrath raid)
 	-- #if RETAIL
 	journalInstanceID = 754,	-- Naxxramas (Wrath raid)
 	-- #endif

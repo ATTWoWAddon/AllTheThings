@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1204, {	-- Halls of Infusion
+		gameMapID = 2527,	-- Halls of Infusion
 		journalInstanceID = 1204,	-- Halls of Infusion
 		description = "The Entrance is located at the last layer inside the cyndrical building.",
 		coord = { 59.2, 60.6, THALDRASZUS },

@@ -45,6 +45,7 @@ local WINDCALLER_LOCATION = { 59.4, 14.0, AHNQIRAJ_THE_FALLEN_KINGDOM };
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE, {
 	inst(743, {	-- Ruins of Ahn'Qiraj
+		gameMapID = 509,	-- Ruins of Ahn'Qiraj
 		-- #if RETAIL
 		journalInstanceID = 743,	-- Ruins of Ahn'Qiraj
 		-- #endif

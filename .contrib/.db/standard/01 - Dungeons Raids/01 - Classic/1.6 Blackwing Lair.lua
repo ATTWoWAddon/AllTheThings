@@ -7,6 +7,7 @@ local SOD_REMOVED_1_15_4 = {
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE, {
 	inst(742, {	-- Blackwing Lair
+		gameMapID = 469,	-- Blackwing Lair
 		-- #if RETAIL
 		journalInstanceID = 742,	-- Blackwing Lair
 		-- #endif

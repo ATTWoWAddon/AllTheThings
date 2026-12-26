@@ -413,6 +413,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(457, {	-- Blackrock Foundry
+		gameMapID = 1205,	-- Blackrock Foundry
 		journalInstanceID = 457,	-- Blackrock Foundry
 		mapID = 598,
 		timeline = { ADDED_6_0_3_LAUNCH },

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1184, {	-- Mists of Tirna Scithe
+		gameMapID = 2290,	-- Mists of Tirna Scithe
 		journalInstanceID = 1184,	-- Mists of Tirna Scithe
 		coord = { 35.6, 54.2, ARDENWEALD },
 		maps = { 1669 },	-- Mists of Tirna Scithe

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(726, {	-- The Arcway
+		gameMapID = 1516,	-- The Arcway
 		journalInstanceID = 726,	-- The Arcway
 		mapID = 749,
 		lvl = 110,

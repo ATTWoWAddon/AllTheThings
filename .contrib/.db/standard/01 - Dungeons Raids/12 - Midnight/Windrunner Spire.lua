@@ -26,6 +26,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1299, {	-- Windrunner Spire
+		gameMapID = 2805,	-- Windrunner Spire
 		journalInstanceID = 1299,	-- Windrunner Spire
 		coord = { 35.5, 78.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 		timeline = { ADDED_12_0_1_LAUNCH },

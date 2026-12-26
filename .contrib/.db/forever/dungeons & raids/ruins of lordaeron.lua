@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2999, {	-- Ruins of Lordaeron
+	gameMapID = 2999,	-- Ruins of Lordaeron
 	lore = "The Forsaken are working to reclaim the shattered remains of Lordaeron, where treasured keepsakes and memories still lie among ruins haunted by the Scourge. With reports of a necromancer gathering power, adventurers are called to help secure the city and face the danger taking root within its walls.",
 	icon = [[~_.asset("ruinsoflordaeron")]],
 	zoneTextAreaIDs = {

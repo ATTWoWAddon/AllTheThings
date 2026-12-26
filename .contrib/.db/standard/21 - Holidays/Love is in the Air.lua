@@ -3258,7 +3258,7 @@ for i,o in ipairs({
 	--]]
 	expansion(EXPANSION.WRATH, {
 		inst(277, {	-- Halls of Stone
-			-- journalInstanceID = 277,	-- Inherited from Halls of Stone.lua in MoP and Retail
+			-- journalInstanceID = 277, gameMapID = 599,	-- Inherited from Halls of Stone.lua in MoP and Retail
 			maps = { HALLS_OF_STONE },
 			groups = {
 				d(DIFFICULTY.DUNGEON.HEROIC, {
@@ -3267,7 +3267,7 @@ for i,o in ipairs({
 			},
 		}),
 		inst(285, {	-- Utgarde Keep
-			-- journalInstanceID = 285,	-- Inherited from Utgarde Keep.lua in MoP and Retail
+			-- journalInstanceID = 285, gameMapID = 574,	-- Inherited from Utgarde Keep.lua in MoP and Retail
 			maps = { UTGARDE_KEEP, UTGARDE_KEEP_FLOOR2, UTGARDE_KEEP_FLOOR3 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.NORMAL, {
@@ -3279,7 +3279,7 @@ for i,o in ipairs({
 	-- #if AFTER CATA
 	expansion(EXPANSION.CATA, {
 		inst(66, {	-- Blackrock Caverns
-			-- journalInstanceID = 66,	-- Inherited from Blackrock Caverns.lua
+			-- journalInstanceID = 66, gameMapID = 645,	-- Inherited from Blackrock Caverns.lua
 			maps = { 283, 284 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.NORMAL, {
@@ -3291,7 +3291,7 @@ for i,o in ipairs({
 			},
 		}),
 		applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(184, {	-- End Time
-			-- journalInstanceID = 184,	-- Inherited from End Time.lua
+			-- journalInstanceID = 184, gameMapID = 938,	-- Inherited from End Time.lua
 			maps = { 401, 402, 403, 404, 405, 406 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.HEROIC, {
@@ -3301,7 +3301,7 @@ for i,o in ipairs({
 			},
 		})),
 		inst(71, {	-- Grim Batol
-			-- journalInstanceID = 71,	-- Inherited from Grim Batol.lua
+			-- journalInstanceID = 71, gameMapID = 670,	-- Inherited from Grim Batol.lua
 			maps = { 293 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.NORMAL, {
@@ -3313,7 +3313,7 @@ for i,o in ipairs({
 			},
 		}),
 		applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(186, {	-- Hour of Twilight
-			-- journalInstanceID = 186,	-- Inherited from Hour of Twilight.lua
+			-- journalInstanceID = 186, gameMapID = 940,	-- Inherited from Hour of Twilight.lua
 			maps = { 399, 400 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.HEROIC, {
@@ -3322,7 +3322,7 @@ for i,o in ipairs({
 			},
 		})),
 		inst(64, {	-- Shadowfang Keep
-			-- journalInstanceID = 64,	-- Inherited from Shadowfang Keep.lua
+			-- journalInstanceID = 64, gameMapID = 33,	-- Inherited from Shadowfang Keep.lua
 			maps = {
 				SHADOWFANG_KEEP,
 				SHADOWFANG_KEEP_LEVEL2,
@@ -3339,7 +3339,7 @@ for i,o in ipairs({
 			},
 		}),
 		inst(63, {	-- The Deadmines
-			-- journalInstanceID = 63,	-- Inherited from Deadmines.lua
+			-- journalInstanceID = 63, gameMapID = 36,	-- Inherited from Deadmines.lua
 			maps = { 292 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.HEROIC, {
@@ -3348,7 +3348,7 @@ for i,o in ipairs({
 			},
 		}),
 		inst(67, {	-- The Stonecore
-			-- journalInstanceID = 67,	-- Inherited from The Stonecore.lua
+			-- journalInstanceID = 67, gameMapID = 725,	-- Inherited from The Stonecore.lua
 			maps = { 324 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.NORMAL, {
@@ -3364,7 +3364,7 @@ for i,o in ipairs({
 	-- #if AFTER WOD
 	expansion(EXPANSION.WOD, {
 		inst(537, {	-- Shadowmoon Burial Grounds
-			-- journalInstanceID = 537,	-- Inherited from Shadowmoon Burial Grounds.lua
+			-- journalInstanceID = 537, gameMapID = 1176,	-- Inherited from Shadowmoon Burial Grounds.lua
 			maps = { 574, 575, 576 },
 			groups = {
 				d(DIFFICULTY.DUNGEON.NORMAL, {
@@ -3380,7 +3380,7 @@ for i,o in ipairs({
 	-- #if AFTER 9.1.5
 	expansion(EXPANSION.SL, {
 		inst(1194, {	-- Tazavesh, the Veiled Market
-			-- journalInstanceID = 1194,	-- Inherited from Tazavesh the Veiled Market.lua
+			-- journalInstanceID = 1194, gameMapID = 2441,	-- Inherited from Tazavesh the Veiled Market.lua
 			d(DIFFICULTY.DUNGEON.HEROIC, {
 				e(2455, {	-- So'leah
 					cr = 177269,	-- So'leah
@@ -3395,7 +3395,7 @@ for i,o in ipairs({
 			}),
 		}),
 		inst(1183, {	-- Plaguefall
-			-- journalInstanceID = 1183,	-- Inherited from Plaguefall.lua
+			-- journalInstanceID = 1183, gameMapID = 2289,	-- Inherited from Plaguefall.lua
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2423, {	-- Domina Venomblade
 					cr = 164266,	-- Domina Venomblade

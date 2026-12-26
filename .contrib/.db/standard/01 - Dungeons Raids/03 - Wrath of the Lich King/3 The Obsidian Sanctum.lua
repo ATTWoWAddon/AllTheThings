@@ -265,6 +265,7 @@ local SARTH_25MAN_LOOT = d(SARTH_25MAN_DIFFICULTY_ID, {
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(755, {	-- The Obsidian Sanctum
+		gameMapID = 615,	-- The Obsidian Sanctum
 		-- #if RETAIL
 		journalInstanceID = 755,	-- The Obsidian Sanctum
 		-- #endif

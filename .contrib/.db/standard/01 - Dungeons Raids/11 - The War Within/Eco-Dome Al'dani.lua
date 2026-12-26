@@ -24,6 +24,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1303, {	-- Eco-Dome Al'dani
+		gameMapID = 2830,	-- Eco-Dome Al'dani
 		journalInstanceID = 1303,	-- Eco-Dome Al'dani
 		lore = "The eco-domes represent the best hope of restoring life to K'aresh. Eco-Dome Al'dani was built on the bones of one of the most sacred sites on K'aresh. A Wastelander invasion has ripped open the dome, exposing it to destruction. Ve'nari has called for help to keep all those resources from being wasted, and K'aresh's greatest hope from being destroyed.",
 		coord = { 43.8, 4.9, KARESH_TAZAVESH },

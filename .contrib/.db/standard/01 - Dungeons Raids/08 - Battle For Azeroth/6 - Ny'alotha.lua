@@ -206,6 +206,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1180, {	-- Ny'alotha
+		gameMapID = 2217,	-- Ny'alotha
 		journalInstanceID = 1180,	-- Ny'alotha, the Waking City
 		coords = {
 			{ 55.1, 43.8, NZOTH_ASSAULT_ULDUM },
@@ -563,7 +564,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1180, {	-- Ny'alotha
-		-- journalInstanceID = 1180,	-- Ny'alotha, the Waking City (inherited from the main declaration)
+		-- journalInstanceID = 1180, gameMapID = 2217,	-- Ny'alotha, the Waking City (inherited from the main declaration)
 		timeline = { ADDED_8_3_0 },
 		groups = {
 			q(58550),	-- Mythic: Prophet Skitra

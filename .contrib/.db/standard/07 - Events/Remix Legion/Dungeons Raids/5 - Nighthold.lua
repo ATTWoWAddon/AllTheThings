@@ -188,7 +188,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 	n(RAIDS, {
 		inst(786, {	-- The Nighthold
-			-- journalInstanceID = 786,	-- Inherited from 3 The Nighthold.lua
+			-- journalInstanceID = 786, gameMapID = 1530,	-- Inherited from 3 The Nighthold.lua
 			coords = {
 				{ 43.3, 62.3, SURAMAR },	-- entrance that leads underground
 				{ 44.1, 59.7, SURAMAR },	-- actual raid entrance

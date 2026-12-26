@@ -11,6 +11,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_TWO, {
 	inst(759, {	-- Ulduar
+		gameMapID = 603,	-- Ulduar
 		-- #if RETAIL
 		journalInstanceID = 759,	-- Ulduar
 		-- #endif

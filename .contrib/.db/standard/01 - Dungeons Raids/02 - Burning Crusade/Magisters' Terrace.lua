@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE, {
 	inst(249, {	-- Magisters' Terrace
+		gameMapID = 585,	-- Magisters' Terrace (Outland)
 		-- #if AFTER MOP
 		journalInstanceID = 249,	-- Magisters' Terrace (The Burning Crusade)
 		-- #endif
@@ -406,7 +407,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(249, {
-		-- journalInstanceID = 249,	-- Magisters' Terrace (inherited from the main declaration)
+		-- journalInstanceID = 249, gameMapID = 585,	-- Magisters' Terrace (inherited from the main declaration)
 		q(35531),	-- Magisters' Terrace Reward Quest - Normal completion
 		q(35532),	-- Magisters' Terrace Reward Quest - Heroic completion
 	}),

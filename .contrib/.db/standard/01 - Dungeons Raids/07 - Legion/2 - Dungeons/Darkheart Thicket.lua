@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(762, {	-- Darkheart Thicket
+		gameMapID = 1466,	-- Darkheart Thicket
 		journalInstanceID = 762,	-- Darkheart Thicket
 		mapID = 733,
 		coord = { 59.0, 31.3, VALSHARAH },

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE, {
 	inst(751, {	-- The Black Temple
+		gameMapID = 564,	-- The Black Temple
 		-- #if RETAIL
 		journalInstanceID = 751,	-- Black Temple
 		-- #endif

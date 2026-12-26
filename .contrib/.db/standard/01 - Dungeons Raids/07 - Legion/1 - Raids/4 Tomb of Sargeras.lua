@@ -286,6 +286,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(875, {	-- Tomb of Sargeras
+		gameMapID = 1676,	-- Tomb of Sargeras
 		journalInstanceID = 875,	-- Tomb of Sargeras
 		coord = { 64.3, 21.0, BROKEN_SHORE },
 		timeline = { ADDED_7_2_0 },
@@ -650,7 +651,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(875, {
-		-- journalInstanceID = 875,	-- Tomb of Sargeras (inherited from the main declaration)
+		-- journalInstanceID = 875, gameMapID = 1676,	-- Tomb of Sargeras (inherited from the main declaration)
 		timeline = { ADDED_7_2_0 },
 		groups = {
 			q(48064),	-- Goroth Intro - first time cinematic prior to Goroth

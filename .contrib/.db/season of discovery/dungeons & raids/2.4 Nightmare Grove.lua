@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
+	gameMapID = 2832,	-- Nightmare Grove
 	headerID = createHeader({
 		readable = "Nightmare Grove",
 		text = {

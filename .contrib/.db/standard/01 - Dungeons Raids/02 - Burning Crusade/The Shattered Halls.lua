@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(259, {	-- The Shattered Halls
+		gameMapID = 540,	-- The Shattered Halls
 		-- #if AFTER MOP
 		journalInstanceID = 259,	-- The Shattered Halls
 		-- #endif
@@ -627,7 +628,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(259, {
-		-- journalInstanceID = 259,	-- The Shattered Halls (inherited from the main declaration)
+		-- journalInstanceID = 259, gameMapID = 540,	-- The Shattered Halls (inherited from the main declaration)
 		q(35517),	-- Shattered Halls Reward Quest - Normal completion
 		q(35518),	-- Shattered Halls Reward Quest - Heroic completion
 	}),

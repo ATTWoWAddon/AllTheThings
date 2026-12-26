@@ -495,7 +495,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 				}),
 			}))),
 			inst(317, {	-- Mogu'shan Vaults
-				-- journalInstanceID = 317,	-- Inherited from 2 - Mogu'shan Vaults.lua
+				-- journalInstanceID = 317, gameMapID = 1008,	-- Inherited from 2 - Mogu'shan Vaults.lua
 				coord = { 59.6, 39.1, KUN_LAI_SUMMIT },
 				maps = {
 					471,	-- Dais of Conquerors
@@ -672,7 +672,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 				},
 			}),
 			inst(330, {	-- Heart of Fear
-				-- journalInstanceID = 330,	-- Inherited from 3 - Heart of Fear.lua
+				-- journalInstanceID = 330, gameMapID = 1009,	-- Inherited from 3 - Heart of Fear.lua
 				coord = { 39.0, 34.9, DREAD_WASTES },	-- Heart of Fear
 				maps = {
 					474,	-- Oratorium of the Voice
@@ -812,7 +812,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 				},
 			}),
 			inst(320, {	-- Terrace of Endless Spring
-				-- journalInstanceID = 320,	-- Inherited from 4 - Terrace of Endless Spring.lua
+				-- journalInstanceID = 320, gameMapID = 996,	-- Inherited from 4 - Terrace of Endless Spring.lua
 				coord = { 48.4, 61.4, THE_VEILED_STAIR },
 				maps = { 456 },	-- Terrace of Endless Spring
 				isRaid = true,

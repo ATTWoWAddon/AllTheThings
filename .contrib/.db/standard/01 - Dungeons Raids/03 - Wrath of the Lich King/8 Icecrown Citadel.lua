@@ -65,6 +65,7 @@ local PRIMORDIAL_SARONITE = 49908;
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(758, {	-- Icecrown Citadel
+		gameMapID = 631,	-- Icecrown Citadel
 		-- #if RETAIL
 		journalInstanceID = 758,	-- Icecrown Citadel
 		-- #endif
@@ -2667,7 +2668,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WRATH, {
 	inst(758, {
-		-- journalInstanceID = 758,	-- Icecrown Citadel (inherited in Retail only)
+		-- journalInstanceID = 758, gameMapID = 631,	-- Icecrown Citadel (inherited in Retail only)
 		timeline = { ADDED_3_3_0 },
 		groups = {
 			q(24808, {isRepeatable=true}),	-- Tank Ring Flag - doing "A Change of Heart" in ICC and choosing strength ring

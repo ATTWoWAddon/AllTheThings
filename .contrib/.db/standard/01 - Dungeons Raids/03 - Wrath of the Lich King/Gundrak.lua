@@ -25,6 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(274, {	-- Gundrak
+		gameMapID = 604,	-- Gundrak
 		-- #if AFTER MOP
 		journalInstanceID = 274,	-- Gundrak
 		-- #endif
@@ -527,7 +528,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(284, {
-		-- journalInstanceID = 284,	-- Inherits Trial of the Champion from inst(284). The main Gundrak entry uses 274.
+		-- journalInstanceID = 284, gameMapID = 650,	-- Inherits Trial of the Champion from inst(284). The main Gundrak entry uses 274.
 		q(35475),	-- Gundrak Reward Quest - Normal completion
 		q(35476),	-- Gundrak Reward Quest - Heroic completion
 		q(35477),	-- Gundrak Bonus Objective - kill Eck the Ferocious (Heroic only)

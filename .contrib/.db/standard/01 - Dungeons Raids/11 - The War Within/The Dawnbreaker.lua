@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1270, {	-- The Dawnbreaker
+		gameMapID = 2662,	-- The Dawnbreaker
 		journalInstanceID = 1270,	-- The Dawnbreaker
 		coord = { 54.8, 62.9, HALLOWFALL },
 		maps = { 2359 },	-- The Dawnbreaker

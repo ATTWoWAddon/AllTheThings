@@ -44,6 +44,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(760, {	-- Onyxia's Lair
+		gameMapID = 249,	-- Onyxia's Lair
 		-- #if RETAIL
 		journalInstanceID = 760,	-- Onyxia's Lair
 		-- #endif
@@ -545,6 +546,7 @@ end
 -- #if ANYCLASSIC
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.CLASSIC, {
 	inst(760, {
+		-- gameMapID = 249,	-- Inherited from Onyxia's Lair
 		q(76175),	-- Triggered when swapping to the legacy instance by talking to Zoridormi
 	}),
 }));

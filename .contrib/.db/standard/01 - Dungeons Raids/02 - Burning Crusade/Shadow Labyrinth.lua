@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(253, {	-- Shadow Labyrinth
+		gameMapID = 555,	-- Shadow Labyrinth
 		-- #if AFTER MOP
 		journalInstanceID = 253,	-- Shadow Labyrinth
 		-- #endif
@@ -409,7 +410,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(253, {
-		-- journalInstanceID = 253,	-- Shadow Labyrinth (inherited from the main declaration)
+		-- journalInstanceID = 253, gameMapID = 555,	-- Shadow Labyrinth (inherited from the main declaration)
 		q(35519),	-- The Shadow Labyrinth Reward Quest - Normal completion
 		q(35520),	-- The Shadow Labyrinth Reward Quest - Heroic completion
 	}),

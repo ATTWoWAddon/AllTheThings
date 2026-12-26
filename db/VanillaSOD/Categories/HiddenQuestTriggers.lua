@@ -4,7 +4,7 @@ local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
 local h,hqt,inst,m=_.CreateCustomHeader,_.CreateHQT,_.CreateInstance,_.CreateMap;
 categories.HiddenQuestTriggers={
-inst(760,{isRaid=1,savedInstanceID=249,g={
+inst(760,{gameMapID=249,isRaid=1,savedInstanceID=249,g={
 hqt(76175)}}),
 h(-61,{
 hqt(78650)}),

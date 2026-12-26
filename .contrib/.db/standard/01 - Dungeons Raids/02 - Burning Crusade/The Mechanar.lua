@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(258, {	-- The Mechanar
+		gameMapID = 554,	-- The Mechanar
 		-- #if AFTER MOP
 		journalInstanceID = 258,	-- The Mechanar
 		-- #endif
@@ -295,7 +296,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(258, {
-		-- journalInstanceID = 258,	-- The Mechanar (inherited from the main declaration)
+		-- journalInstanceID = 258, gameMapID = 554,	-- The Mechanar (inherited from the main declaration)
 		q(35528),	-- The Mechanar Reward Quest - Normal completion
 		q(35529),	-- The Mechanar Reward Quest - Heroic completion
 	}),

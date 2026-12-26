@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(275, {	-- Halls of Lightning
+		gameMapID = 602,	-- Halls of Lightning
 		-- #if AFTER MOP
 		journalInstanceID = 275,	-- Halls of Lightning
 		-- #endif
@@ -461,7 +462,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(275, {
-		-- journalInstanceID = 275,	-- Halls of Lightning (inherited from the main declaration)
+		-- journalInstanceID = 275, gameMapID = 602,	-- Halls of Lightning (inherited from the main declaration)
 		q(35456),	-- Halls of Lightning Reward Quest - Normal completion
 		q(35457),	-- Halls of Lightning Reward Quest - ?
 		q(35458),	-- Halls of Lightning Reward Quest - Heroic completion

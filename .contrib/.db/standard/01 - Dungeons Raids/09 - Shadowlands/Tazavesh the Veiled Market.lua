@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1194, {	-- Tazavesh, the Veiled Market
+		gameMapID = 2441,	-- Tazavesh, the Veiled Market
 		journalInstanceID = 1194,	-- Tazavesh, the Veiled Market
 		coords = {
 			{ 88.9, 44.3, TAZAVESH_THE_VEILED_MARKET_WORLD },
@@ -730,7 +731,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1194, {	-- Tazavesh, the Veiled Market
-		-- journalInstanceID = 1194,	-- Tazavesh, the Veiled Market (inherited from the main declaration)
+		-- journalInstanceID = 1194, gameMapID = 2441,	-- Tazavesh, the Veiled Market (inherited from the main declaration)
 		timeline = { ADDED_9_1_0 },
 		groups = {
 			q(92651, {	-- Deathless Attempt Finished

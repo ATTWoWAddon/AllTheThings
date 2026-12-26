@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1201, {	-- Algeth'ar Academy
+		gameMapID = 2526,	-- Algeth'ar Academy
 		journalInstanceID = 1201,	-- Algeth'ar Academy
 		coord = { 58.3, 42.4, THALDRASZUS },
 		maps = {

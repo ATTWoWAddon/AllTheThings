@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(959, {	-- Invasion Points
+		-- The journal lists the Emerald Nightmare (1520), but all twelve Invasion Point views use this scenario.
+		gameMapID = 1779,	-- Invasion Points
 		journalInstanceID = 959,	-- Invasion Points (no lockout map assigned)
 		-- sourceQuests = { },	-- TODO pretty sure a quest is required to unlock these
 		coords = {
@@ -442,7 +444,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(959, {
-			-- journalInstanceID = 959,	-- Invasion Points (inherited from the main declaration)
+			-- journalInstanceID = 959, gameMapID = 1779,	-- Invasion Points (inherited from the main declaration)
 			timeline = { ADDED_7_3_0 },
 			groups = {
 				-- secondary quests trigger multiple times throughout the week (aka if you complete it on tuesday and wednesday, both official + secondary quest pop both days).

@@ -51,6 +51,7 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1317, {	-- The Tidebound Grotto
+		gameMapID = 2987,	-- The Tidebound Grotto
 		journalInstanceID = 1317,	-- The Tidebound Grotto
 		coord = { 59.5, 66.2, MAP.MIDNIGHT.THE_COILED_ISLE },
 		maps = {
@@ -100,7 +101,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1317, {	-- The Tidebound Grotto
-		-- journalInstanceID = 1317,	-- The Tidebound Grotto (inherited from the main declaration)
+		-- journalInstanceID = 1317, gameMapID = 2987,	-- The Tidebound Grotto (inherited from the main declaration)
 		timeline = { ADDED_12_1_0 },
 		groups = {
 			q(97771),	-- Triggered after defeating Nymrissa Wavecaller (world tier)

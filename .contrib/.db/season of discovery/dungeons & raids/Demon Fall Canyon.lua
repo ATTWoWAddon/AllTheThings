@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2784, applyclassicphase(SOD_PHASE_FOUR, {	-- Demon Fall Canyon
+	gameMapID = 2784,	-- Demon Fall Canyon
 	lore = "Demon Fall Canyon is historically the location of the final battle between Grom Hellscream and Mannoroth as featured in Warcraft III.",
 	zoneTextAreaID = 435,	-- Demon Fall Canyon
 	sourceQuest = 84384,	-- Demonic Deceptions

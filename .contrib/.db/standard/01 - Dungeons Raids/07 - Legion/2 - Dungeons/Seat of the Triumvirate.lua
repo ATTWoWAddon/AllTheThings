@@ -8,6 +8,7 @@
 -- }
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(945, {	-- Seat of the Triumvirate
+		gameMapID = 1753,	-- Seat of the Triumvirate
 		journalInstanceID = 945,	-- Seat of the Triumvirate
 		mapID = 903,
 		coord = { 22.2, 55.9, EREDATH },

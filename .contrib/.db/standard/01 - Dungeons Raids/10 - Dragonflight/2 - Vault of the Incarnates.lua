@@ -341,6 +341,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1200, {	-- Vault of the Incarnates
+		gameMapID = 2522,	-- Vault of the Incarnates
 		journalInstanceID = 1200,	-- Vault of the Incarnates
 		coord = { 73.0, 55.7, THALDRASZUS },
 		timeline = { ADDED_10_0_2_LAUNCH },
@@ -832,7 +833,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.DF, {
 	inst(1200, {	-- Vault of the Incarnates
-		-- journalInstanceID = 1200,	-- Vault of the Incarnates (inherited from the main declaration)
+		-- journalInstanceID = 1200, gameMapID = 2522,	-- Vault of the Incarnates (inherited from the main declaration)
 		timeline = { ADDED_10_0_2_LAUNCH },
 		groups = {
 			q(72264),	-- 'Anicent Vault Artifact' first drop per week

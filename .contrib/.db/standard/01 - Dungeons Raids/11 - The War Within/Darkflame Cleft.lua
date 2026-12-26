@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1210, {	-- Darkflame Cleft
+		gameMapID = 2651,	-- Darkflame Cleft
 		journalInstanceID = 1210,	-- Darkflame Cleft
 		coord = { 59.6, 21.6, THE_RINGING_DEEPS },
 		maps = { 2303 },	-- Darkflame Cleft

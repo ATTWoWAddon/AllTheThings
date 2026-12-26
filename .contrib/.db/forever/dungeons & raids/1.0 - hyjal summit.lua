@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2981, {	-- Hyjal Summit
+	gameMapID = 2981,	-- Hyjal Summit
 	--lore = "",
 	icon = 409547,
 	zoneTextAreaID = 16597,	-- Hyjal Summit

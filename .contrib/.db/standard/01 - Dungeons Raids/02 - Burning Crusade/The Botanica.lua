@@ -25,6 +25,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(257, {	-- The Botanica
+		gameMapID = 553,	-- The Botanica
 		-- #if AFTER MOP
 		journalInstanceID = 257,	-- The Botanica
 		-- #endif
@@ -288,7 +289,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(257, {
-		-- journalInstanceID = 257,	-- The Botanica (inherited from the main declaration)
+		-- journalInstanceID = 257, gameMapID = 553,	-- The Botanica (inherited from the main declaration)
 		q(35525),	-- The Botanica Reward Quest - Normal completion
 		q(35526),	-- The Botanica Reward Quest - Heroic completion
 	}),

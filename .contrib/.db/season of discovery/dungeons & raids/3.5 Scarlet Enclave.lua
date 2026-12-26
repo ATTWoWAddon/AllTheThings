@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
+	gameMapID = 2856,	-- Scarlet Enclave
 	-- description = "[TBC] \nThis is a new raid added in SoD Phase 8.\nThe current loot table is not accurate. If you get items not in the boss drop, please report it in Discord #classic-errors.",
 	zoneTextAreaID = 16236,	-- Scarlet Enclave
 	-- sourceQuest = 86970,

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1021, {	-- Waycrest Manor
+		gameMapID = 1862,	-- Waycrest Manor
 		journalInstanceID = 1021,	-- Waycrest Manor
 		coord = { 33.6, 12.6, DRUSTVAR },
 		maps = {

@@ -4272,6 +4272,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 -- #if ANYCLASSIC
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WRATH, {
 	inst(760, {
+		-- gameMapID = 249,	-- Inherited from Onyxia's Lair
 		q(83713),	-- Triggered when turning in Proof of Demise: Titan Rune Protocol Gamma
 		q(87379),	-- Triggered when turning in Proof of Demise: Threats to Azeroth
 	}),

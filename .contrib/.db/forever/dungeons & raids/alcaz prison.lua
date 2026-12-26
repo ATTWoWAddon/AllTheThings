@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2994, {	-- Alcaz Prison
+	gameMapID = 2994,	-- Alcaz Prison
 	-- Blizzard lists it for levels 48-53.
 	--lore = "",
 	icon = 409547,

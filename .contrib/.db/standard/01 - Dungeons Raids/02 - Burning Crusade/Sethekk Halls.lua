@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(252, {	-- Sethekk Halls
+		gameMapID = 556,	-- Sethekk Halls
 		-- #if AFTER MOP
 		journalInstanceID = 252,	-- Sethekk Halls
 		-- #endif
@@ -379,7 +380,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(252, {
-		-- journalInstanceID = 252,	-- Sethekk Halls (inherited from the main declaration)
+		-- journalInstanceID = 252, gameMapID = 556,	-- Sethekk Halls (inherited from the main declaration)
 		q(35541),	-- Sethekk Halls Bonus Objective
 		q(35539),	-- Sethekk Halls Reward Quest - Normal completion
 		q(35540),	-- Sethekk Halls Reward Quest - Heroic completion

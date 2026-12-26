@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(261, {	-- The Steamvault
+		gameMapID = 545,	-- The Steamvault
 		-- #if AFTER MOP
 		journalInstanceID = 261,	-- The Steamvault
 		-- #endif
@@ -313,7 +314,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(261, {
-		-- journalInstanceID = 261,	-- The Steamvault (inherited from the main declaration)
+		-- journalInstanceID = 261, gameMapID = 545,	-- The Steamvault (inherited from the main declaration)
 		q(35533),	-- The Steamvault Reward Quest - Normal completion
 		q(35534),	-- The Steamvault Reward Quest - Heroic completion
 	}),

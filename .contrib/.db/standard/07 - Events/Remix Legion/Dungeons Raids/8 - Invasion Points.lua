@@ -4,7 +4,7 @@
 
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 	inst(959, {	-- Invasion Points
-		-- journalInstanceID = 959,	-- Inherited from 6 Invasion Points.lua
+		-- journalInstanceID = 959, gameMapID = 1779,	-- Inherited from 6 Invasion Points.lua
 		coords = {
 			{ 38.8, 12.4, EREDATH },
 			{ 70.5, 38.8, EREDATH },

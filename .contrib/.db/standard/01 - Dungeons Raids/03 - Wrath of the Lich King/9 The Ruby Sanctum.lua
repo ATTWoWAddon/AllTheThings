@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR_RUBYSANCTUM, {
 	inst(761, {	-- The Ruby Sanctum
+		gameMapID = 724,	-- The Ruby Sanctum
 		-- #if RETAIL
 		journalInstanceID = 761,	-- The Ruby Sanctum
 		-- #endif

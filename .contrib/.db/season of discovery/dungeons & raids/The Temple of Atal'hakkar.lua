@@ -87,6 +87,7 @@ local SUNKEN_TEMPLE_ZONE_DROPS = n(ZONE_DROPS, {
 });
 
 instanceroot(237, {	-- The Temple of Atal'hakkar
+	gameMapID = 109,	-- The Temple of Atal'hakkar
 	lore = "Over a thousand years ago, the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, attempted to bring back an ancient blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire buckled in upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows. There they erected a great temple to Hakkar - where they could prepare for his arrival into the physical world. The great dragon Aspect, Ysera, learned of the Atal'ai's plans and smashed the temple beneath the marshes. To this day, the temple's drowned ruins are guarded by the green dragons who prevent anyone from getting in or out. However, it is believed that some of the fanatical Atal'ai may have survived Ysera's wrath - and recommitted themselves to the dark service of Hakkar.",
 	zoneTextAreaIDs = {
 		1417,	-- Sunken Temple

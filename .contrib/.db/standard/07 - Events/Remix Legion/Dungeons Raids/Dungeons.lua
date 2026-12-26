@@ -235,7 +235,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			i(239247),	-- Bonus Experience
 		}),
 		inst(777, {	-- Assault on Violet Hold (Legion)
-			-- journalInstanceID = 777,	-- Inherited from Assault on the Violet Hold (Legion).lua
+			-- journalInstanceID = 777, gameMapID = 1544,	-- Inherited from Assault on the Violet Hold (Legion).lua
 			coord = { 66.2, 68.3, LEGION_DALARAN },
 			maps = { 732 },
 			groups = {
@@ -284,7 +284,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(740, {	-- Black Rook Hold
-			-- journalInstanceID = 740,	-- Inherited from Black Rook Hold.lua
+			-- journalInstanceID = 740, gameMapID = 1501,	-- Inherited from Black Rook Hold.lua
 			coord = { 38.4, 50.8, VALSHARAH },
 			maps = { 751, 752, 753, 754, 755, 756 },
 			groups = {
@@ -324,7 +324,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(900, {	-- Cathedral of Eternal Night
-			-- journalInstanceID = 900,	-- Inherited from Cathedral of Eternal Night.lua
+			-- journalInstanceID = 900, gameMapID = 1677,	-- Inherited from Cathedral of Eternal Night.lua
 			coord = { 64.7, 16.6, BROKEN_SHORE },
 			maps = { 845, 846, 847, 848, 849 },
 			groups = {
@@ -355,7 +355,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(800, {	-- Court of Stars
-			-- journalInstanceID = 800,	-- Inherited from Court of Stars.lua
+			-- journalInstanceID = 800, gameMapID = 1571,	-- Inherited from Court of Stars.lua
 			coord = { 51.0, 65.6, SURAMAR },
 			maps = { 761, 762, 763 },
 			groups = {
@@ -386,7 +386,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(762, {	-- Darkheart Thicket
-			-- journalInstanceID = 762,	-- Inherited from Darkheart Thicket.lua
+			-- journalInstanceID = 762, gameMapID = 1466,	-- Inherited from Darkheart Thicket.lua
 			coord = { 59.0, 31.3, VALSHARAH },
 			maps = { 733 },
 			groups = {
@@ -417,7 +417,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(716, {	-- Eye of Azshara
-			-- journalInstanceID = 716,	-- Inherited from Eye of Azshara.lua
+			-- journalInstanceID = 716, gameMapID = 1456,	-- Inherited from Eye of Azshara.lua
 			coord = { 61.2, 41.1, AZSUNA },
 			maps = { 713 },
 			groups = {
@@ -448,7 +448,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(721, {	-- Halls of Valor
-			-- journalInstanceID = 721,	-- Inherited from Halls of Valor.lua
+			-- journalInstanceID = 721, gameMapID = 1477,	-- Inherited from Halls of Valor.lua
 			coord = { 70.4, 69.4, STORMHEIM },
 			maps = { 703, 704, 705 },
 			groups = {
@@ -479,7 +479,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(727, {	-- Maw of Souls
-			-- journalInstanceID = 727,	-- Inherited from Maw of Souls.lua
+			-- journalInstanceID = 727, gameMapID = 1492,	-- Inherited from Maw of Souls.lua
 			coord = { 52.5, 45.3, STORMHEIM },
 			maps = { 706, 707, 708 },
 			groups = {
@@ -510,7 +510,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(767, {	-- Neltharion's Lair
-			-- journalInstanceID = 767,	-- Inherited from Neltharion's Lair.lua
+			-- journalInstanceID = 767, gameMapID = 1458,	-- Inherited from Neltharion's Lair.lua
 			coord = { 49.5, 68.5, HIGHMOUNTAIN },
 			maps = { 731 },
 			groups = {
@@ -541,7 +541,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(860, {	-- Return to Karazhan
-			-- journalInstanceID = 860,	-- Inherited from Return to Karazhan.lua
+			-- journalInstanceID = 860, gameMapID = 1651,	-- Inherited from Return to Karazhan.lua
 			coord = { 46.7, 70.1, DEADWIND_PASS },
 			maps = {
 				815, 816, 817, 818, 819, 820, 821, 822,	-- Upper
@@ -567,7 +567,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(945, {	-- Seat of the Triumvirate
-			-- journalInstanceID = 945,	-- Inherited from Seat of the Triumvirate.lua
+			-- journalInstanceID = 945, gameMapID = 1753,	-- Inherited from Seat of the Triumvirate.lua
 			coord = { 22.2, 55.9, EREDATH },
 			maps = { 903 },
 			groups = {
@@ -590,7 +590,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(726, {	-- The Arcway
-			-- journalInstanceID = 726,	-- Inherited from The Arcway.lua
+			-- journalInstanceID = 726, gameMapID = 1516,	-- Inherited from The Arcway.lua
 			coord = { 49.5, 68.5, HIGHMOUNTAIN },
 			maps = { 749 },
 			groups = {
@@ -621,7 +621,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			},
 		}),
 		inst(707, {	-- Vault of the Wardens
-			-- journalInstanceID = 707,	-- Inherited from Vault of the Wardens.lua
+			-- journalInstanceID = 707, gameMapID = 1493,	-- Inherited from Vault of the Wardens.lua
 			coord = { 48.0, 82.1, AZSUNA },
 			maps = { 710, 711, 712 },
 			groups = {

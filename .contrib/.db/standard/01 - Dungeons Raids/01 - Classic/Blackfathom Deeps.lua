@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(227, {	-- Blackfathom Deeps
+		gameMapID = 48,	-- Blackfathom Deeps
 		-- #if BEFORE MOP
 		lore = "Situated along the Zoram Strand of Ashenvale, Blackfathom Deeps was once a glorious temple dedicated to the night elves' moon-goddess, Elune. However, the great Sundering shattered the temple - sinking it beneath the waves of the Veiled Sea. There it remained untouched - until, drawn by its ancient power - the naga and satyr emerged to plumb its secrets. Legends hold that the ancient beast, Aku'mai, has taken up residence within the temple's ruins. Aku'mai, a favored pet of the primordial Old Gods, has preyed upon the area ever since. Drawn to Aku'mai's presence, the cult known as the Twilight's Hammer has also come to bask in the Old Gods' evil presence.",
 		-- #else
@@ -673,7 +674,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(227, {
-		-- journalInstanceID = 227,	-- Blackfathom Deeps (inherited from the main declaration)
+		-- journalInstanceID = 227, gameMapID = 48,	-- Blackfathom Deeps (inherited from the main declaration)
 		q(35929),	-- Blackfathom Deeps Reward Quest - Normal completion
 		q(35930),	-- Blackfathom Deeps (Bonus) Reward Quest
 	}),

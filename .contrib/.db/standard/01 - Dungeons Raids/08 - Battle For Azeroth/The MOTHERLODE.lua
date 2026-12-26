@@ -329,6 +329,7 @@ appendAllGroups(INSTANCE_GROUPS, SeasonDifficultyGroups)
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1012, {	-- The MOTHERLODE!!
+		gameMapID = 1594,	-- The MOTHERLODE!!
 		journalInstanceID = 1012,	-- The MOTHERLODE!!
 		coords = {
 			{ 39.2, 71.5, ZULDAZAR },	-- Alliance

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1199, {	-- Neltharus
+		gameMapID = 2519,	-- Neltharus
 		journalInstanceID = 1199,	-- Neltharus
 		coord = { 25.5, 56.9, THE_WAKING_SHORES },
 		maps = {

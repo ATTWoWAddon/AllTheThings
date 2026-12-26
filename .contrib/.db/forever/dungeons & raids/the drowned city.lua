@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2970, {	-- The Drowned City
+	gameMapID = 2970,	-- The Drowned City
 	-- Blizzard lists it for levels 35-40.
 	--lore = "",
 	icon = 409547,

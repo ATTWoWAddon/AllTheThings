@@ -47,6 +47,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(547, {	-- Auchindoun
+		gameMapID = 1182,	-- Auchindoun
 		journalInstanceID = 547,	-- Auchindoun
 		mapID = 593,
 		coord = { 46.27, 73.92, TALADOR },
@@ -136,7 +137,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(547, {
-		-- journalInstanceID = 547,	-- Auchindoun (inherited from the main declaration)
+		-- journalInstanceID = 547, gameMapID = 1182,	-- Auchindoun (inherited from the main declaration)
 		q(35960),	-- Auchindoun Reward Quest
 		q(34539),	-- Draenor Challenge Mode - Bronze Addition (Nth)
 		q(34527),	-- Draenor Challenge Mode - Consolation (Nth)

@@ -730,6 +730,7 @@ local QUANTUM_GROUP = sharedData({
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1209, {	-- Dawn of the Infinite
+		gameMapID = 2579,	-- Dawn of the Infinite
 		journalInstanceID = 1209,	-- Dawn of the Infinite
 		coord = { 61.0, 84.3, THALDRASZUS },
 		timeline = { ADDED_10_1_5 },

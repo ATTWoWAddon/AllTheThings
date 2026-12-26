@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1036, {	-- Shrine of the Storm
+		gameMapID = 1864,	-- Shrine of the Storm
 		journalInstanceID = 1036,	-- Shrine of the Storm
 		coord = { 78.8, 26.5, STORMSONG_VALLEY },
 		maps = {

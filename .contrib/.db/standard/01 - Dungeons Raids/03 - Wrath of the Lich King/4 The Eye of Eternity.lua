@@ -8,6 +8,7 @@ local WOTLK_CLASSIC_TENMAN_KEY_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRem
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(756, {	-- The Eye of Eternity
+		gameMapID = 616,	-- The Eye of Eternity
 		-- #if RETAIL
 		journalInstanceID = 756,	-- The Eye of Eternity
 		-- #endif

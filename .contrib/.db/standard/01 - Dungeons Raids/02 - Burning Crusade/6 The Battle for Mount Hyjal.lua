@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE, {
 	inst(750, {	-- The Battle for Mount Hyjal
+		gameMapID = 534,	-- The Battle for Mount Hyjal
 		-- #if RETAIL
 		journalInstanceID = 750,	-- The Battle for Mount Hyjal
 		-- #endif

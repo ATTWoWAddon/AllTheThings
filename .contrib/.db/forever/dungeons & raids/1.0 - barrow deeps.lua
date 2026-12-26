@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(78790, {	-- Barrow Deeps
+	gameMapID = 3052,	-- The Barrow Deeps (ATT key 78790, areas 16871 and 17180)
 	--lore = "",
 	icon = 409547,
 	zoneTextAreaIDs = {

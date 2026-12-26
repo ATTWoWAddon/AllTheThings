@@ -43,6 +43,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(727, {	-- Maw of Souls
+		gameMapID = 1492,	-- Maw of Souls
 		journalInstanceID = 727,	-- Maw of Souls
 		coord = { 52.5, 45.3, STORMHEIM },
 		maps = { 706, 707, 708 },

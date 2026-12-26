@@ -32,6 +32,7 @@ SILITHID_ROYALTY_SHARED_DROPS = createHeader({
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE, {
 	inst(744, {	-- Temple of Ahn'Qiraj
+		gameMapID = 531,	-- Temple of Ahn'Qiraj
 		-- #if RETAIL
 		journalInstanceID = 744,	-- Temple of Ahn'Qiraj
 		-- #endif

@@ -44,6 +44,7 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1305, {	-- Sporefall
+		gameMapID = 1592,	-- Sporefall
 		journalInstanceID = 1305,	-- Sporefall
 		coord = { 73.5, 66.4, MAP.MIDNIGHT.HARANDAR },
 		maps = {
@@ -140,7 +141,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1305, {	-- Sporefall
-		-- journalInstanceID = 1305,	-- Sporefall (inherited from the main declaration)
+		-- journalInstanceID = 1305, gameMapID = 1592,	-- Sporefall (inherited from the main declaration)
 		timeline = { ADDED_12_0_7 },
 		groups = {
 			q(95405),	-- Mythic Rotmire

@@ -27,6 +27,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_RISE_OF_THE_ZANDALARI, inst(77, {	-- Zul'Aman
+		gameMapID = 568,	-- Zul'Aman (Cataclysm dungeon)
 		journalInstanceID = 77,	-- Zul'Aman (Cataclysm dungeon)
 		mapID = ZULAMAN,
 		coord = { 81.8, 64.3, GHOSTLANDS },	-- Zul'Aman, Ghostlands
@@ -347,6 +348,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(77, {
+		gameMapID = 568,	-- Zul'Aman (Cataclysm dungeon)
 		journalInstanceID = 77,	-- Zul'Aman dungeon completion (same ATT key as the old raid)
 		_drop = { "isRaid" },	-- prevent merging isRaid from BC version
 		groups = {

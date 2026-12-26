@@ -26,6 +26,7 @@ local THOMAS_YANCE_GROUPS = {
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(251, {	-- Old Hillsbrad Foothills
+		gameMapID = 560,	-- Old Hillsbrad Foothills
 		-- #if AFTER MOP
 		journalInstanceID = 251,	-- Old Hillsbrad Foothills
 		-- #endif
@@ -405,7 +406,7 @@ for i,o in ipairs({
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(251, {
-		-- journalInstanceID = 251,	-- Old Hillsbrad Foothills (inherited from the main declaration)
+		-- journalInstanceID = 251, gameMapID = 560,	-- Old Hillsbrad Foothills (inherited from the main declaration)
 		q(35542),	-- Old Hillsbrad Foothills Reward Quest - Normal completion
 		q(35543),	-- Old Hillsbrad Foothills Reward Quest - Heroic completion
 	}),

@@ -1181,6 +1181,7 @@ for i,o in ipairs(SCHOLOMANCE_LEGACY_DATA) do
 end
 -- #if AFTER 10.1.5
 table.insert(SCHOLOMANCE_GROUPS, header(HEADERS.Achievement, 18368, {	-- Memory of Scholomance
+	gameMapID = 289,	-- The restored dungeon uses the original map inside the listing for map 1007.
 	sourceQuest = 76249,	-- Memory of Scholomance
 	description = "With 10.1.5, Blizzard readded the original version of Scholomance!\n\nThank you, Blizzard!\n  -Crieve\n\nHere is how to get started:\n\n1. Obtain 'Krastinov's Bag of Horrors' from the rare spawn Doctor Theolen Krastinov in Scholomance, Heroic difficulty. This step can be skipped if you are accompanied by someone who already has the toy.\n\n2. Defeat Darkmaster Gandling in Headmaster's Retreat and enter the upper level centre room.\n\n3. Find a pile of bones on the ground in the southeastern part of the room, and use the toy 'Krastinov's Bag of Horrors'.\n\n4. Eva Sarkhoff should now have spawned, but you cannot interact with her before you remove the toy visage/buff named 'Surgical Alterations'.\n\n5. Accept Eva Sarkhoof's quest and her Inert Spectral Essence. Loot Eva's Femur from the pile of bones.\n\n6. Walk back upstairs to The Viewing Room. There are two bookcases in the southwestern corner of the room. Eva's Journal can be found on a middle shelf on the backside of the left bookcase.\n\n7. Obtain the reagents 3x Dark Runes and 5x Essence of Undeath and use the Inert Spectral Essence. Equip the crafted trinket 'Spectral Essence'.\n\n8. Obtain candles from doing objectives around Caer Darrow (outside Scholomance):\n8.1 Loot 'The Deed to Andorhal' from inside Andorhal Townhall at 43.35, 69.3, and give it to Magistrate Marduke at 70.5, 74.0.\n8.2 Loot 'Bucket of Fountain Water' from the candlelit fountain at 68.9, 78.8, and give it to Joseph Dirte at 68.0, 74.8.\n8.3 Loot 'Trampled Doll' from the meatwagon in Darrowshire at 35.7, 83.5. (Eastern Plaguelands!), return to Caer Darrow and give it to Sammy at 69.15, 78.7.\n8.4 Loot 'The Road Ahead' from a wall inside old Corin's Crossing tavern  at 55.0, 64.0. (Eastern Plaguelands!), return to Caer Darrow and give it to Artist Renfray at 65.8, 75.4.\n8.5 Loot 'Undelivered Shipment of Smokes' from a wagon behind the fountain at King's Square in Stratholme, return to Caer Darrow and give it to Rory at 63.4, 75.5.\n\n9. Use Eva's Journal to begin the ritual at 69.7, 71.7, inside Caer Darrow keep/open world Scholomance.",
 	mapID = 306,
@@ -1818,8 +1819,10 @@ table.insert(SCHOLOMANCE_GROUPS, applyclassicphase(MOP_PHASE_ONE_CELESTIAL_DUNGE
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(246, {	-- Scholomance
 		-- #if BEFORE MOP
+		gameMapID = 289,	-- Scholomance (original dungeon)
 		lore = "The Scholomance is housed within a series of crypts that lie beneath the ruined keep of Caer Darrow. Once owned by the noble Barov family, Caer Darrow fell to ruin following the Second War. As the wizard Kel'thuzad enlisted followers for his Cult of the Damned he would often promise immortality in exchange for serving his Lich King. The Barov family fell to Kel'thuzad's charismatic influence and donated the keep and its crypts to the Scourge. The cultists then killed the Barovs and turned the ancient crypts into a school for necromancy known as the Scholomance. Though Kel'thuzad no longer resides in the crypts, devoted cultists and instructors still remain. The powerful lich, Ras Frostwhisper, rules over the site and guards it in the Scourge's name - while the mortal necromancer, Darkmaster Gandling, serves as the school's insidious headmaster.",
 		-- #else
+		gameMapID = 1007,	-- Scholomance (Mists revamp)
 		journalInstanceID = 246,	-- Scholomance
 		-- #endif
 		-- #if BEFORE MOP
@@ -1849,7 +1852,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(246, {
-			-- journalInstanceID = 246,	-- Scholomance (inherited from the main declaration)
+			-- journalInstanceID = 246, gameMapID = 1007,	-- Scholomance (inherited from the main declaration)
 			q(31635),	-- Scholomance Challenge Mode - Bronze Addition (Nth)
 			q(31628),	-- Scholomance Challenge Mode - Consolation (Nth)
 			q(31649),	-- Scholomance Challenge Mode - Gold Addition (Nth)
@@ -1858,7 +1861,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(246, {
-			-- journalInstanceID = 246,	-- Scholomance (inherited from the main declaration)
+			-- journalInstanceID = 246, gameMapID = 1007,	-- Scholomance (inherited from the main declaration)
 			q(35594),	-- Scholomance Reward Quest - Normal completion
 			q(35595),	-- Scholomance Reward Quest - Heroic completion
 		}),

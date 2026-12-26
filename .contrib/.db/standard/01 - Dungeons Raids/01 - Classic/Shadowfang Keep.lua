@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(64, {	-- Shadowfang Keep
+		gameMapID = 33,	-- Shadowfang Keep
 		-- #if AFTER CATA
 		journalInstanceID = 64,	-- Shadowfang Keep
 		-- #endif
@@ -2224,7 +2225,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(64, {
-		-- journalInstanceID = 64,	-- Shadowfang Keep (inherited from the main declaration)
+		-- journalInstanceID = 64, gameMapID = 33,	-- Shadowfang Keep (inherited from the main declaration)
 		q(35304),	-- Shadowfang Keep Reward Quest - Normal completion
 		q(35309),	-- Shadowfang Keep Reward Quest - Heroic completion
 		q(35311),	-- Commander Springvale Reward Quest

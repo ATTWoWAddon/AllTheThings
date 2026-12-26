@@ -185,7 +185,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 	n(RAIDS, {
 		inst(946, {	-- Antorus, the Burning Throne
-			-- journalInstanceID = 946,	-- Inherited from 5 Antorus.lua
+			-- journalInstanceID = 946, gameMapID = 1712,	-- Inherited from 5 Antorus.lua
 			coord = { 54.9, 62.3, ANTORAN_WASTES },
 			maps = { 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920 },
 			isRaid = true,

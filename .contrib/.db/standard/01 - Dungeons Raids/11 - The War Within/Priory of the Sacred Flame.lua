@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1267, {	-- Priory of the Sacred Flame
+		gameMapID = 2649,	-- Priory of the Sacred Flame
 		journalInstanceID = 1267,	-- Priory of the Sacred Flame
 		coord = { 41.3, 49.3, HALLOWFALL },
 		maps = {

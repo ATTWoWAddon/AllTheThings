@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1002, {	-- Tol Dagor
+		gameMapID = 1771,	-- Tol Dagor
 		journalInstanceID = 1002,	-- Tol Dagor
 		coord = { 38.8, 70.1, TOL_DAGOR },
 		maps = {

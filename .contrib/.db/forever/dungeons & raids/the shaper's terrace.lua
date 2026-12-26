@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(3001, {	-- The Shaper's Terrace
+	gameMapID = 3001,	-- The Shaper's Terrace
 	-- Blizzard lists it for levels 58-60.
 	--lore = "",
 	icon = 409547,

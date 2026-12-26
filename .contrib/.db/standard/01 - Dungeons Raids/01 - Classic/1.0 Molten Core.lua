@@ -5,6 +5,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(741, {	-- Molten Core
+		gameMapID = 409,	-- Molten Core
 		-- #if RETAIL
 		journalInstanceID = 741,	-- Molten Core
 		-- #endif

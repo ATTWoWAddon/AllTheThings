@@ -5,7 +5,7 @@
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 	n(RAIDS, {
 		inst(362, {	-- Throne of Thunder
-			-- journalInstanceID = 362,	-- Inherited from 5 - Throne of Thunder.lua
+			-- journalInstanceID = 362, gameMapID = 1098,	-- Inherited from 5 - Throne of Thunder.lua
 			coord = { 63.4, 32.6, ISLE_OF_THUNDER },	-- Throne of Thunder
 			maps = {
 				508,	-- Overgrown Statuary

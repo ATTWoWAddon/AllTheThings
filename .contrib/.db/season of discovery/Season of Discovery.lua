@@ -5140,20 +5140,20 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 
 -- Dungeon & Raid Phase Requirements
 root(ROOTS.Instances, {
-	applyclassicphase(SOD_PHASE_TWO, inst(239)),	-- Uldaman
-	applyclassicphase(SOD_PHASE_TWO, inst(233)),	-- Razorfen Downs
-	applyclassicphase(SOD_PHASE_THREE, inst(232)),	-- Maraudon
-	applyclassicphase(SOD_PHASE_THREE, inst(241)),	-- Zul'Farrak
-	applyclassicphase(SOD_PHASE_THREE, inst(237)),	-- The Temple of Atal'hakkar
-	applyclassicphase(SOD_PHASE_THREE, inst(228)),	-- Blackrock Depths
-	applyclassicphase(SOD_PHASE_FOUR, inst(229)),	-- Blackrock Spire
-	applyclassicphase(SOD_PHASE_FOUR, inst(230)),	-- Dire Maul
-	applyclassicphase(SOD_PHASE_FOUR, inst(246)),	-- Scholomance
-	applyclassicphase(SOD_PHASE_FOUR, inst(236)),	-- Stratholme
+	applyclassicphase(SOD_PHASE_TWO, inst(239)),	-- Uldaman (gameMapID = 70)
+	applyclassicphase(SOD_PHASE_TWO, inst(233)),	-- Razorfen Downs (gameMapID = 129)
+	applyclassicphase(SOD_PHASE_THREE, inst(232)),	-- Maraudon (gameMapID = 349)
+	applyclassicphase(SOD_PHASE_THREE, inst(241)),	-- Zul'Farrak (gameMapID = 209)
+	applyclassicphase(SOD_PHASE_THREE, inst(237)),	-- The Temple of Atal'hakkar (gameMapID = 109)
+	applyclassicphase(SOD_PHASE_THREE, inst(228)),	-- Blackrock Depths (gameMapID = 230)
+	applyclassicphase(SOD_PHASE_FOUR, inst(229)),	-- Blackrock Spire (gameMapID = 229)
+	applyclassicphase(SOD_PHASE_FOUR, inst(230)),	-- Dire Maul (gameMapID = 429)
+	applyclassicphase(SOD_PHASE_FOUR, inst(246)),	-- Scholomance (gameMapID = 289)
+	applyclassicphase(SOD_PHASE_FOUR, inst(236)),	-- Stratholme (gameMapID = 329)
 	applyclassicphase(SOD_PHASE_SIX, n(TIER_ZERO_POINT_FIVE_SETS)),	-- Tier 0.5
 	applyclassicphase(SOD_PHASE_FOUR, n(WORLD_BOSSES)),	-- World Bosses
-	applyclassicphase(SOD_PHASE_FOUR, inst(741)),	-- Molten Core
-	applyclassicphase(SOD_PHASE_FOUR, inst(760)),	-- Onyxia's Lair
+	applyclassicphase(SOD_PHASE_FOUR, inst(741)),	-- Molten Core (gameMapID = 409)
+	applyclassicphase(SOD_PHASE_FOUR, inst(760)),	-- Onyxia's Lair (gameMapID = 249)
 });
 
 -- World Drop Recipes

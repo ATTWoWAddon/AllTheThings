@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1188, {	-- De Other Side
+		gameMapID = 2291,	-- De Other Side
 		journalInstanceID = 1188,	-- De Other Side
 		coord = { 68.6, 66.5, ARDENWEALD },
 		maps = {

@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1298, {	-- Operation: Floodgate
+		gameMapID = 2773,	-- Operation: Floodgate
 		journalInstanceID = 1298,	-- Operation: Floodgate
 		coord = { 42.2, 39.6, THE_RINGING_DEEPS },
 		timeline = { ADDED_11_1_0 },

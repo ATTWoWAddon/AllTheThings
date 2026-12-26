@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(250, {	-- Mana Tombs
+		gameMapID = 557,	-- Mana Tombs
 		-- #if AFTER MOP
 		journalInstanceID = 250,	-- Mana-Tombs
 		-- #endif
@@ -458,7 +459,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(250, {
-		-- journalInstanceID = 250,	-- Mana-Tombs (inherited from the main declaration)
+		-- journalInstanceID = 250, gameMapID = 557,	-- Mana-Tombs (inherited from the main declaration)
 		q(35546),	-- Mana Tombs Reward Quest - Normal completion
 		q(35547),	-- Mana Tombs Reward Quest - Heroic completion
 		q(35548),	-- Mana-Tombs Bonus Objective - kill Yor

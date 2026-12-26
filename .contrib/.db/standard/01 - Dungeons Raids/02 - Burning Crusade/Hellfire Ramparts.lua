@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(248, {	-- Hellfire Ramparts
+		gameMapID = 543,	-- Hellfire Ramparts
 		-- #if AFTER MOP
 		journalInstanceID = 248,	-- Hellfire Ramparts
 		-- #endif
@@ -410,7 +411,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(248, {
-		-- journalInstanceID = 248,	-- Hellfire Ramparts (inherited from the main declaration)
+		-- journalInstanceID = 248, gameMapID = 543,	-- Hellfire Ramparts (inherited from the main declaration)
 		q(35572),	-- Hellfire Ramparts Reward Quest - Normal completion
 		q(35573),	-- Hellfire Ramparts Reward Quest - Heroic completion
 	}),

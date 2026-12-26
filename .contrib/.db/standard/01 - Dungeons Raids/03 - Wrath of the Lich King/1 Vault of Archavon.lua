@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(753, {	-- Vault of Archavon
+		gameMapID = 624,	-- Vault of Archavon
 		-- #if RETAIL
 		journalInstanceID = 753,	-- Vault of Archavon
 		-- #endif

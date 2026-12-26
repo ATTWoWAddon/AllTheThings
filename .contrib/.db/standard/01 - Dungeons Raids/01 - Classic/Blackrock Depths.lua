@@ -56,6 +56,7 @@ end]];
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(228, {	-- Blackrock Depths
+		gameMapID = 230,	-- Blackrock Depths (dungeon)
 		-- #if BEFORE MOP
 		lore = "Once the capital city of the Dark Iron dwarves, this volcanic labyrinth now serves as the seat of power for Ragnaros the Firelord. Ragnaros has uncovered the secret to creating life from stone and plans to build an army of unstoppable golems to aid him in conquering the whole of Blackrock Mountain. Obsessed with defeating Nefarian and his draconic minions, Ragnaros will go to any extreme to achieve final victory.",
 		zoneTextAreaID = 1584,	-- Blackrock Depths
@@ -3028,7 +3029,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.WOD, {
 		inst(228, {
-			-- journalInstanceID = 228,	-- Blackrock Depths (inherited from the main declaration)
+			-- journalInstanceID = 228, gameMapID = 230,	-- Blackrock Depths (inherited from the main declaration)
 			q(35899),	-- Blackrock Depths (Detention Block) Reward Quest - Normal completion
 			q(35901),	-- Blackrock Depths (Detention Bonus) Reward Quest
 			q(35902),	-- Blackrock Depths (Upper City) Reward Quest - Normal completion
@@ -3038,7 +3039,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.TWW, {
 		inst(228, {
-			-- journalInstanceID = 228,	-- Blackrock Depths (inherited from the main declaration)
+			-- journalInstanceID = 228, gameMapID = 230,	-- Blackrock Depths (inherited from the main declaration)
 			timeline = { ADDED_11_0_5 },
 			groups = {
 				q(82739),	-- ???

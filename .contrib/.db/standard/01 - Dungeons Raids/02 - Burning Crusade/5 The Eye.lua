@@ -14,6 +14,7 @@ end;
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, {
 	inst(749, {	-- The Eye
+		gameMapID = 550,	-- The Eye
 		-- #if RETAIL
 		journalInstanceID = 749,	-- The Eye
 		-- #endif

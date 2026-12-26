@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(255, {	-- The Black Morass
+		gameMapID = 269,	-- The Black Morass
 		-- #if AFTER MOP
 		journalInstanceID = 255,	-- The Black Morass
 		-- #endif
@@ -264,13 +265,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.TBC, {
 		inst(255, {
-			-- journalInstanceID = 255,	-- The Black Morass (inherited in MoP and Retail)
+			-- journalInstanceID = 255, gameMapID = 269,	-- The Black Morass (inherited in MoP and Retail)
 			q(10737),	-- The Master's Touch Quest Completion Credit?
 		}),
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(255, {
-			-- journalInstanceID = 255,	-- The Black Morass (inherited from the main declaration)
+			-- journalInstanceID = 255, gameMapID = 269,	-- The Black Morass (inherited from the main declaration)
 			q(35521),	-- The Black Morass Reward Quest - Normal completion
 			q(35522),	-- The Black Morass Reward Quest - Heroic completion
 		}),

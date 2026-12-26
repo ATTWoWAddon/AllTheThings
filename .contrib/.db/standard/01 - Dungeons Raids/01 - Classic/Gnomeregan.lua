@@ -52,6 +52,7 @@ local MATRIX_PUNCHOGRAPH_E = o(251048, {	-- Matrix Punchograph 3005-E
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(231, {	-- Gnomeregan
+		gameMapID = 90,	-- Gnomeregan
 		-- #if BEFORE MOP
 		lore = "Located in Dun Morogh, the technological wonder known as Gnomeregan has been the gnomes' capital city for generations. Recently, a hostile race of mutant troggs infested several regions of Dun Morogh - including the great gnome city. In a desperate attempt to destroy the invading troggs, High Tinker Mekkatorque ordered the emergency venting of the city's radioactive waste tanks. Several gnomes sought shelter from the airborne pollutants as they waited for the troggs to die or flee. Unfortunately, though the troggs became irradiated from the toxic assault - their siege continued, unabated. Those gnomes who were not killed by noxious seepage were forced to flee, seeking refuge in the nearby dwarven city of Ironforge. There, High Tinker Mekkatorque set out to enlist brave souls to help his people reclaim their beloved city.\n\nIt is rumored that Mekkatorque's once-trusted advisor, Mekgineer Thermaplug, betrayed his people by allowing the invasion to happen. Now, his sanity shattered, Thermaplug remains in Gnomeregan - furthering his dark schemes and acting as the city's new techno-overlord.",
 		-- #else
@@ -954,7 +955,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(231, {
-		-- journalInstanceID = 231,	-- Gnomeregan (inherited from the main declaration)
+		-- journalInstanceID = 231, gameMapID = 90,	-- Gnomeregan (inherited from the main declaration)
 		q(35601),	-- Gnomeregan Reward Quest - Normal completion
 		q(35602),	-- Gnomeregan Bonus Objective Reward Quest - kill Grubbis
 	}),

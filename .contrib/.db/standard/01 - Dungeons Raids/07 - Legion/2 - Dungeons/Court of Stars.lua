@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(800, {	-- Court of Stars
+		gameMapID = 1571,	-- Court of Stars
 		journalInstanceID = 800,	-- Court of Stars
 		coord = { 51.0, 65.6, SURAMAR },
 		maps = { 761, 762, 763 },

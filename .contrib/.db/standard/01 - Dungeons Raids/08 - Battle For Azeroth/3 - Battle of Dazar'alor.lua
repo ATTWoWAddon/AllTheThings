@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1176, {	-- Battle of Dazar'alor
+		gameMapID = 2070,	-- Battle of Dazar'alor
 		journalInstanceID = 1176,	-- Battle of Dazar'alor
 		coords = {
 			{ 70.5, 35.3, BORALUS },	-- Alliance
@@ -1179,7 +1180,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1176, {	-- Battle of Dazar'alor
-		-- journalInstanceID = 1176,	-- Battle of Dazar'alor (inherited from the main declaration)
+		-- journalInstanceID = 1176, gameMapID = 2070,	-- Battle of Dazar'alor (inherited from the main declaration)
 		timeline = { ADDED_8_1_0 },
 		groups = {
 			q(55026),	-- Killing Opulence (H)

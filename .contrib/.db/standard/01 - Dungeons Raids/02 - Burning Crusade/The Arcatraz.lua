@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(254, {	-- The Arcatraz
+		gameMapID = 552,	-- The Arcatraz
 		-- #if AFTER MOP
 		journalInstanceID = 254,	-- The Arcatraz
 		-- #endif
@@ -357,7 +358,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(254, {
-		-- journalInstanceID = 254,	-- The Arcatraz (inherited from the main declaration)
+		-- journalInstanceID = 254, gameMapID = 552,	-- The Arcatraz (inherited from the main declaration)
 		q(35535),	-- The Arcatraz Reward Quest - Normal completion
 		q(35538),	-- The Arcatraz Reward Quest - Heroic completion
 	}),

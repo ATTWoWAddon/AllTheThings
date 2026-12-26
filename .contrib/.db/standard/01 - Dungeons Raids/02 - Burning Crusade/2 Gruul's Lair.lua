@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(746, {	-- Gruul's Lair
+		gameMapID = 565,	-- Gruul's Lair
 		-- #if RETAIL
 		journalInstanceID = 746,	-- Gruul's Lair
 		-- #endif

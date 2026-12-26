@@ -6,6 +6,7 @@ local REMOVED_WITH_RETURN_TO_KARAZHAN = { REMOVED_7_1_0 };
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(745, {	-- Karazhan (Raid)
+		gameMapID = 532,	-- Karazhan (Raid)
 		-- #if RETAIL
 		journalInstanceID = 745,	-- Karazhan (raid)
 		-- #endif

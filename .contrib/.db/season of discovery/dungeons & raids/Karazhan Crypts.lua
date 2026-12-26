@@ -62,6 +62,7 @@ local OPERA_OF_MALEDICTION = createHeader({
 });
 
 instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
+	gameMapID = 2875,	-- Karazhan Crypts
 	description = "[TBC] \nThis is a new dungeon added in SoD Phase 7.\nThe current loot table is not accurate. If you get items not in the boss drop, please report it in Discord #classic-errors.\n\nNOTE: Kharon drop all rewards, please do not report any that are known to be dropped by other bosses but not by Kharon.",
 	zoneTextAreaID = 16074,	-- Karazhan Crypts
 	sourceQuest = 86970,

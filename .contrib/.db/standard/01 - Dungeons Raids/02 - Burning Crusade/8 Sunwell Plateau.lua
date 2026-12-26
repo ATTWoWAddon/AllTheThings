@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE, {
 	inst(752, {	-- Sunwell Plateau
+		gameMapID = 580,	-- Sunwell Plateau
 		-- #if RETAIL
 		journalInstanceID = 752,	-- Sunwell Plateau
 		-- #endif

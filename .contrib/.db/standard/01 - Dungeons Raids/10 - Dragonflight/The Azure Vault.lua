@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1203, {	-- The Azure Vault
+		gameMapID = 2515,	-- The Azure Vault
 		journalInstanceID = 1203,	-- The Azure Vault
 		coord = { 38.9, 64.7, THE_AZURE_SPAN },
 		maps = {

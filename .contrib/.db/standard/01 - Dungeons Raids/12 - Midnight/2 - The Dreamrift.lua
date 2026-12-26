@@ -68,6 +68,7 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1314, {	-- The Dreamrift
+		gameMapID = 2939,	-- The Dreamrift
 		journalInstanceID = 1314,	-- The Dreamrift
 		coord = { 61.0, 64.2, MAP.MIDNIGHT.HARANDAR },
 		timeline = { ADDED_12_0_1_SEASONSTART },
@@ -169,7 +170,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1314, {	-- The Dreamrift
-		-- journalInstanceID = 1314,	-- The Dreamrift (inherited from the main declaration)
+		-- journalInstanceID = 1314, gameMapID = 2939,	-- The Dreamrift (inherited from the main declaration)
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		groups = {
 			q(95541),	-- First kill of Chimaerus the Undreamt God Normal

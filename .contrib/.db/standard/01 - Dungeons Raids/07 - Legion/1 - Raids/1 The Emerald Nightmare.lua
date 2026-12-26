@@ -173,6 +173,7 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(768, {	-- The Emerald Nightmare
+		gameMapID = 1520,	-- The Emerald Nightmare
 		journalInstanceID = 768,	-- The Emerald Nightmare
 		coord = { 56.3, 36.9, VALSHARAH },
 		timeline = { ADDED_7_0_3_LAUNCH },
@@ -461,7 +462,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(768, {
-		-- journalInstanceID = 768,	-- The Emerald Nightmare (inherited from the main declaration)
+		-- journalInstanceID = 768, gameMapID = 1520,	-- The Emerald Nightmare (inherited from the main declaration)
 		q(44142),	-- Nythendra
 		q(44143),	-- Il'gynoth, Heart of Corruption
 		q(44144),	-- Elerethe Renferal

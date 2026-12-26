@@ -43,6 +43,7 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1324, {	-- The Unbinding of Kith'ix
+		gameMapID = 3095,	-- The Unbinding of Kith'ix
 		journalInstanceID = 1324,	-- The Unbinding of Kith'ix
 		coord = { 73.3, 8.6, MAP.MIDNIGHT.VAULTS_UNDERBELLY },
 		maps = {

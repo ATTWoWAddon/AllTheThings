@@ -19,6 +19,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(280, {	-- The Forge of Souls
+		gameMapID = 632,	-- The Forge of Souls
 		-- #if AFTER MOP
 		journalInstanceID = 280,	-- The Forge of Souls
 		-- #endif
@@ -256,7 +257,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(280, {
-		-- journalInstanceID = 280,	-- The Forge of Souls (inherited from the main declaration)
+		-- journalInstanceID = 280, gameMapID = 632,	-- The Forge of Souls (inherited from the main declaration)
 		q(35436),	-- The Forge of Souls Reward Quest - Normal completion
 		q(35437),	-- The Forge of Souls Reward Quest - Heroic completion
 	}),

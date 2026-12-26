@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1196, {	-- Brackenhide Hollow
+		gameMapID = 2520,	-- Brackenhide Hollow
 		journalInstanceID = 1196,	-- Brackenhide Hollow
 		coord = { 11.6, 48.8, THE_AZURE_SPAN },
 		maps = {

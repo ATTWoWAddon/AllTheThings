@@ -29,6 +29,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(283, {	-- The Violet Hold (Wrath)
+		gameMapID = 608,	-- The Violet Hold (Wrath)
 		-- #if AFTER MOP
 		journalInstanceID = 283,	-- The Violet Hold (Wrath)
 		-- #endif
@@ -406,7 +407,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(283, {
-		-- journalInstanceID = 283,	-- The Violet Hold (inherited from the main declaration)
+		-- journalInstanceID = 283, gameMapID = 608,	-- The Violet Hold (inherited from the main declaration)
 		q(35478),	-- The Violet Hold Reward Quest - Normal completion
 		q(35480),	-- The Violet Hold Reward Quest - Heroic completion
 	}),

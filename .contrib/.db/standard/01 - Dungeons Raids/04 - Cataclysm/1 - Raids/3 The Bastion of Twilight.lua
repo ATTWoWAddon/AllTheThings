@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(72, {	-- The Bastion of Twilight
+		gameMapID = 671,	-- The Bastion of Twilight
 		journalInstanceID = 72,	-- The Bastion of Twilight
 		mapID = 294,
 		coord = { 34.2, 77.7, TWILIGHT_HIGHLANDS },

@@ -19,6 +19,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(247, {	-- Auchenai Crypts
+		gameMapID = 558,	-- Auchenai Crypts
 		-- #if AFTER MOP
 		journalInstanceID = 247,	-- Auchenai Crypts
 		-- #endif
@@ -326,7 +327,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(247, {
-		-- journalInstanceID = 247,	-- Auchenai Crypts (inherited from the main declaration)
+		-- journalInstanceID = 247, gameMapID = 558,	-- Auchenai Crypts (inherited from the main declaration)
 		q(35544),	-- Auchinai Crypts Reward Quest - Normal completion
 		q(35545),	-- Auchinai Crypts Reward Quest - Heroic completion
 	}),

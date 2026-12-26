@@ -80,6 +80,7 @@ local CUTTING_EDGE_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhas
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, inst(362, {	-- Throne of Thunder
+		gameMapID = 1098,	-- Throne of Thunder
 		journalInstanceID = 362,	-- Throne of Thunder
 		coord = { 63.4, 32.6, ISLE_OF_THUNDER },	-- Throne of Thunder
 		timeline = { ADDED_5_2_0 },
@@ -2852,7 +2853,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MOP, {
 	inst(362, {
-		-- journalInstanceID = 362,	-- Throne of Thunder (inherited from the main declaration)
+		-- journalInstanceID = 362, gameMapID = 1098,	-- Throne of Thunder (inherited from the main declaration)
 		timeline = { ADDED_5_2_0 },
 		groups = {
 			q(32744),	-- Jin'rokh Dead - triggers on the first kill of the week

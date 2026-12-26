@@ -68,6 +68,7 @@ InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, Instanc
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(556, {	-- The Everbloom
+		gameMapID = 1279,	-- The Everbloom
 		journalInstanceID = 556,	-- The Everbloom
 		coord = { 59.55, 45.45, GORGROND },
 		maps = { 620, 621 },
@@ -171,7 +172,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(556, {
-		-- journalInstanceID = 556,	-- The Everbloom (inherited from the main declaration)
+		-- journalInstanceID = 556, gameMapID = 1279,	-- The Everbloom (inherited from the main declaration)
 		q(34551),	-- Shaper Dungeon [PH] Challenge Mode - Bronze Addition (Nth)
 		q(34530),	-- Shaper Dungeon [PH] Challenge Mode - Consolation (Nth)
 		q(34553),	-- Shaper Dungeon [PH] Challenge Mode - Gold Addition (Nth)

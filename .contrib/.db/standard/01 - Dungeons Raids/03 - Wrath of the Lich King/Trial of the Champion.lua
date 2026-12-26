@@ -43,6 +43,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_THREE, {
 	inst(284, {	-- Trial of the Champion
+		gameMapID = 650,	-- Trial of the Champion
 		-- #if AFTER MOP
 		journalInstanceID = 284,	-- Trial of the Champion
 		-- #endif
@@ -819,7 +820,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(284, {
-		-- journalInstanceID = 284,	-- Trial of the Champion (inherited from the main declaration)
+		-- journalInstanceID = 284, gameMapID = 650,	-- Trial of the Champion (inherited from the main declaration)
 		q(35950),	-- Trial of the Champion Reward Quest - Normal / Heroic completion
 	}),
 }));

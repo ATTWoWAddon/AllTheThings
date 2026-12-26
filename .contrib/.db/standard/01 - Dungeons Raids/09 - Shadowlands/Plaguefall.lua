@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1183, {	-- Plaguefall
+		gameMapID = 2289,	-- Plaguefall
 		journalInstanceID = 1183,	-- Plaguefall
 		coord = { 59.3, 64.8, MALDRAXXUS },
 		maps = {
@@ -155,7 +156,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 }));
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1183, {	-- Plaguefall
-		-- journalInstanceID = 1183,	-- Plaguefall (inherited from the main declaration)
+		-- journalInstanceID = 1183, gameMapID = 2289,	-- Plaguefall (inherited from the main declaration)
 		q(62685),	-- Triggers when solo killing last boss of heroic/mythic Plaguefall for collecting the Slime Serpent mount (spellID 303424)
 	}),
 }));

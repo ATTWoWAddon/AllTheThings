@@ -23,6 +23,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(262, {	-- The Underbog
+		gameMapID = 546,	-- The Underbog
 		-- #if AFTER MOP
 		journalInstanceID = 262,	-- The Underbog
 		-- #endif
@@ -370,7 +371,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(262, {
-		-- journalInstanceID = 262,	-- The Underbog (inherited from the main declaration)
+		-- journalInstanceID = 262, gameMapID = 546,	-- The Underbog (inherited from the main declaration)
 		q(35559),	-- The Underbog Reward Quest - Normal completion
 		q(35560),	-- The Underbog Reward Quest - Heroic completion
 	}),

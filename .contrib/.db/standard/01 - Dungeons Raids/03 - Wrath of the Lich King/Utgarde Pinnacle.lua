@@ -26,6 +26,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(286, {	-- Utgarde Pinnacle
+		gameMapID = 575,	-- Utgarde Pinnacle
 		-- #if AFTER MOP
 		journalInstanceID = 286,	-- Utgarde Pinnacle
 		-- #endif
@@ -440,7 +441,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(286, {
-		-- journalInstanceID = 286,	-- Utgarde Pinnacle (inherited from the main declaration)
+		-- journalInstanceID = 286, gameMapID = 575,	-- Utgarde Pinnacle (inherited from the main declaration)
 		q(35452),	-- Utgarde Pinnacle - Bonus Objective Reward
 		q(35454),	-- Utgarde Pinnacle - Bonus Objective Reward
 		q(35449),	-- Utgarde Pinnacle Reward Quest - Normal completion

@@ -287,6 +287,7 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1273, {	-- Nerub'ar Palace
+		gameMapID = 2657,	-- Nerub'ar Palace
 		journalInstanceID = 1273,	-- Nerub-ar Palace
 		coord = { 35.6, 71.6, AZJ_KAHET },
 		maps = {
@@ -728,7 +729,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 }));
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
-	-- journalInstanceID = 1273,	-- Nerub-ar Palace (inherited by the instance)
+	-- journalInstanceID = 1273, gameMapID = 2657,	-- Nerub-ar Palace (inherited by the instance)
 	inst(1273, bubbleDown({	-- Nerub'ar Palace
 		isWeekly = true,
 	},{
@@ -760,7 +761,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 	})),
 	-- One-Time flags
 	inst(1273, {
-		-- journalInstanceID = 1273,	-- Nerub-ar Palace (inherited from the main declaration)
+		-- journalInstanceID = 1273, gameMapID = 2657,	-- Nerub-ar Palace (inherited from the main declaration)
 		-- The Finer Things (Account-Wide Buff tracking) (maybe do something neat to show current level)
 		q(84562, {
 			name="Severed Threads Active",	-- 1st Turn in of 'The Finer Things' (84286)

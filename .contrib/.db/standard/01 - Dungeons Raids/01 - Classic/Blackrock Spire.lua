@@ -69,6 +69,7 @@ local UPPER_BLACKROCK_SPIRE = createHeader({
 });
 
 BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
+	gameMapID = 229,	-- Blackrock Spire
 	-- #if BEFORE MOP
 	lore = "The mighty fortress carved within the fiery bowels of Blackrock Mountain was designed by the master dwarf-mason, Franclorn Forgewright. Intended to be the symbol of Dark Iron power, the fortress was held by the sinister dwarves for centuries. However, Nefarian - the cunning son of the dragon, Deathwing - had other plans for the great keep. He and his draconic minions took control of the upper Spire and made war on the dwarves' holdings in the mountain's volcanic depths. Realizing that the dwarves were led by the mighty fire elemental, Ragnaros - Nefarian vowed to crush his enemies and claim the whole of Blackrock mountain for himself.",
 	-- #else
@@ -2036,7 +2037,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(229, {
-		-- journalInstanceID = 229,	-- Lower Blackrock Spire (inherited from the main declaration)
+		-- journalInstanceID = 229, gameMapID = 229,	-- Lower Blackrock Spire (inherited from the main declaration)
 		q(36866),	-- Lower Blackrock Spires Reward Quest - Normal completion
 		q(36867),	-- Lower Blackrock Spires Bonus Reward Quest — kill Urok Doomhowl
 	}),

@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2974, {	-- Blackmaw Hold
+	gameMapID = 2974,	-- Blackmaw Hold
 	-- Blizzard lists it for levels 55-60.
 	--lore = "",
 	icon = 409547,

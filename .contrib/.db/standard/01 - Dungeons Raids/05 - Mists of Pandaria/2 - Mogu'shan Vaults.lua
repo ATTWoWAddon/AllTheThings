@@ -8,6 +8,7 @@ local CUTTING_EDGE_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhas
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE_MOGUSHAN_VAULTS, inst(317, {	-- Mogu'shan Vaults
+		gameMapID = 1008,	-- Mogu'shan Vaults
 		journalInstanceID = 317,	-- Mogu'shan Vaults
 		coord = { 59.6, 39.1, KUN_LAI_SUMMIT },
 		timeline = { ADDED_5_0_4 },

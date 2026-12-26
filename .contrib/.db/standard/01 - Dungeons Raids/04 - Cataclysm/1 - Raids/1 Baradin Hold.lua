@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(75, {	-- Baradin Hold
+		gameMapID = 757,	-- Baradin Hold
 		journalInstanceID = 75,	-- Baradin Hold
 		mapID = 282,
 		coord = { 46.1, 47.9, TOL_BARAD },

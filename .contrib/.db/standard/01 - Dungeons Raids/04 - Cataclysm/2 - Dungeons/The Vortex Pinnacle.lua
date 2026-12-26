@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(68, {	-- The Vortex Pinnacle
+		gameMapID = 657,	-- The Vortex Pinnacle
 		journalInstanceID = 68,	-- The Vortex Pinnacle
 		mapID = 325,
 		coord = { 76.76, 84.44, ULDUM },	-- Vortex Pinnacle
@@ -288,7 +289,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(68, {
-		-- journalInstanceID = 68,	-- The Vortex Pinnacle (inherited from the main declaration)
+		-- journalInstanceID = 68, gameMapID = 657,	-- The Vortex Pinnacle (inherited from the main declaration)
 		q(35401),	-- The Vortex Pinnacle Reward Quest
 		q(35403),	-- The Vortex Pinnacle Reward Quest
 	}),

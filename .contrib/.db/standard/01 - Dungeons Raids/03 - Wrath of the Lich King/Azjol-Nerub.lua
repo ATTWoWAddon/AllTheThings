@@ -21,6 +21,7 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDro
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(272, {	-- Azjol-Nerub
+		gameMapID = 601,	-- Azjol-Nerub
 		-- #if AFTER MOP
 		journalInstanceID = 272,	-- Azjol-Nerub
 		-- #endif
@@ -420,7 +421,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(272, {
-		-- journalInstanceID = 272,	-- Azjol-Nerub (inherited from the main declaration)
+		-- journalInstanceID = 272, gameMapID = 601,	-- Azjol-Nerub (inherited from the main declaration)
 		timeline = { ADDED_6_0_2 },
 		groups = {
 			q(35497),	-- Azjol-Nerub Reward Quest - Normal completion

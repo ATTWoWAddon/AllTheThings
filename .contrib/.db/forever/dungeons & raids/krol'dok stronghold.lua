@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(3039, {	-- Krol'dok Stronghold
+	gameMapID = 3039,	-- Krol'dok Stronghold
 	-- Blizzard lists it for levels 40-45.
 	--lore = "",
 	icon = 409547,

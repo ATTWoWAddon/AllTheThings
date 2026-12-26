@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_THREE, {
 	inst(757, {	-- Trial of the Crusader
+		gameMapID = 649,	-- Trial of the Crusader
 		-- #if RETAIL
 		journalInstanceID = 757,	-- Trial of the Crusader
 		-- #endif

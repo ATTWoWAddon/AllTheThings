@@ -4,6 +4,7 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(669, {	-- Hellfire Citadel
+		gameMapID = 1448,	-- Hellfire Citadel
 		journalInstanceID = 669,	-- Hellfire Citadel
 		mapID = 661,
 		coord = { 45.56, 53.61, TANAAN_JUNGLE },
@@ -1990,7 +1991,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(669, {
-		-- journalInstanceID = 669,	-- Hellfire Citadel (inherited from the main declaration)
+		-- journalInstanceID = 669, gameMapID = 1448,	-- Hellfire Citadel (inherited from the main declaration)
 		-- q(8152),	-- Achimonde Normal. (Was also doing 39830)??
 		timeline = { ADDED_6_2_0 },
 	}),

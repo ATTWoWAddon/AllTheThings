@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2959, {	-- City of Dalaran
+	gameMapID = 2959,	-- City of Dalaran
 	lore = "The City of Dalaran features us clearing out the threats that have overrun the beloved city of mages after the Magic barrier surrounding the city was cleared. Dalaran was one of the original cities in Azeroth and was ruled by the Kirin Tor, a council of wizards who housed some of the most impressive libraries and research facilities in all of Azeroth within the Dalaran walls. ",
 	icon = [[~_.asset("cityofdalaran")]],
 	zoneTextAreaID = 16544,	-- City of Dalaran
