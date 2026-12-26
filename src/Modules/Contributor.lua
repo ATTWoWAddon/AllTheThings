@@ -545,6 +545,7 @@ MobileDB.Creature = {
 	   [718] = true,	-- Sir S. J. Erlgadin
 	   [951] = true,	-- Brother Paxton
 	  [2079] = true,	-- Ilthalaine
+	  [2155] = true,	-- Sentinel Shayla Nightbreeze
 	  [2545] = true,	-- "Pretty Boy" Duncan
 	  [2608] = true,	-- Commander Amaren
 	  [7777] = true,	-- Rok Orhan
