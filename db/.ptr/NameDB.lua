@@ -15650,6 +15650,7 @@ local ObjectNames = {
 	[696084] = "Small Trunk",
 	[696116] = "Impressive Treasure Chest",
 	[701639] = "Amani Tablet",
+	[702445] = "Tiny, Fragile Gift",
 	[705929] = "Mislaid Treasure",
 	[705955] = "Mislaid Treasure",
 	[705956] = "Mislaid Treasure",

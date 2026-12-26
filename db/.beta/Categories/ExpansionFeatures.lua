@@ -1,5 +1,6 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
+local L = _.L;
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,artifact,aze,cd,cl,cq,crit,cs,cu,d,de,e,en,exp,faction,flt,follower,fp,gb,gm,gt,h,heir,hqt,hqtbr,i,ill,m,mm,mnt,n,o,p,prof,q,qo,r,rfl,s,sp,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateArtifact,_.CreateAzeriteEssence,_.CreateConduit,_.CreateCharacterClass,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateCurrencyClass,_.CreateDifficulty,_.CreateDecor,_.CreateEncounter,_.CreateEnsemble,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFollower,_.CreateFlightPath,_.CreateGarrisonBuilding,_.CreateGarrisonMission,_.CreateGarrisonTalent,_.CreateCustomHeader,_.CreateHeirloom,_.CreateHQT,_.CreateHQTBonusRep,_.CreateItem,_.CreateIllusion,_.CreateMap,_.CreateMountMod,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateRuneforgeLegendary,_.CreateItemSource,_.CreateSpell,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.ExpansionFeatures=
@@ -1310,7 +1311,7 @@ q(29195,{awp=40200,coords=1980271005440,lvl=32,qg=52838,sourceQuest=29145,g={
 qo(1,{coords=1980274005560,providers={{"n",52863}}}),
 crit(17794,{achID=5859,id=2})}}),
 q(29298,{awp=40200,lvl=32,maps={80},qg=11801,qs=69854,sourceAchievements={5859},g={
-i(69854,{b=1,description="This item will be mailed to you after completing the achievement Legacy of Leyara.",lvl=32})}}),
+i(69854,{b=1,description=L.SMOKE_STAINED_LOCKET_DESCRIPTION,lvl=32})}}),
 q(29281,{awp=40200,coords=3380470009000,cost={{"c",416,125}},lvl=32,qg=53214,sourceQuests={29181,29214},g={
 crit(17818,{achID=5866,id=7})}}),
 q(29139,{awp=40200,coords=3380485008620,isDaily=1,lvl=32,qg=52467,sourceQuest=29201,g={
@@ -13140,8 +13141,7 @@ qo(2,{c={11},coords={1160508003740,1160512003700},providers={{"n",104936},{"n",1
 q(41792,{c={11},coords=1160505003760,lvl=10,qg=104385,sourceQuest=41791,g={
 qo(1,{c={11},providers={{"n",104981}}}),
 qo(2,{c={11},coords=1160512003680,providers={{"n",104535}}})}}),
-q(40647,{c={11},coords=1160513003680,lvl=10,maps={757},qg=104535,sourceQuest=41792,g={
-i(136414,{c={11},spellID=206807}),
+q(40647,{c={11},coords=1160513003680,lvl=10,maps={757},qg=104535,qi=136414,sourceQuest=41792,g={
 o(248853,{c={11},coords=7570505002660,g={
 s(76335,128821,{b=1,c={11},f=34,spellID=214844,g={
 artifact(265,{c={11},races={8,31}}),
@@ -13349,7 +13349,8 @@ cs(127757,{b=1,c={11},itemID=136795,lvl=10}),
 cs(164862,{b=1,c={11},itemID=136794,lvl=21}),
 cs(210053,{b=1,c={11},itemID=136789,lvl=10}),
 cs(210065,{b=1,c={11},itemID=136790,lvl=10}),
-cs(114282,{b=1,c={11},itemID=136787,lvl=10})}})}}),
+cs(114282,{b=1,c={11},itemID=136787,lvl=10})}}),
+n(98059,{c={11},coords=7470620003680})}}),
 m(715,{c={11},icon=135745,petBattleLvl=25,g={
 h(-437,{c={11},isDaily=1,questID=44326,g={
 h(-438,{c={11},coords={470420003800,470430003800,470437004190,470440003500,470450003600,470450004500,470460003650,470473003590,470480004400,470486003170,470489003870,470500004100,470507004490,470508004500,470510004100,470510004300},isDaily=1,questID=44329,sourceQuest=44326}),

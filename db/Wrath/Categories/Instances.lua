@@ -1,5 +1,6 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
+local L = _.L;
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,cl,crit,cs,cu,d,e,faction,flt,h,i,inst,mnt,n,o,p,prof,q,qo,r,s,settings,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateCurrencyClass,_.CreateDifficulty,_.CreateEncounter,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.Settings,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.Instances=
@@ -3940,7 +3941,7 @@ s(127751,15860,{b=1,f=7,loc=43,q=2}),
 s(127752,15861,{b=1,f=5,loc=47,q=2})}}),
 q(4764,{coords=14280848006900,lvl=57,qg=9565,r=2,rwp=40003,sourceQuest=4766,g={
 qo(1,{providers={{"i",12352}}}),
-o(175382,{description="Can be found in a coffer in the Whelp Room behind a fallen column to the left of the ramp leading to the next room.\nNOTE: Most groups skip this room, so ask your group to clear to the column.",g={
+o(175382,{description=L.DOOMRIGGERS_COFFER_DESCRIPTION,g={
 i(12352,{q=1})}})}}),
 q(6502,{coords=14520545505120,lvl=50,qg=10929,r=2,rwp=30002,sourceQuest=6501,u=2,g={
 qo(1,{providers={{"i",16663}},u=2}),

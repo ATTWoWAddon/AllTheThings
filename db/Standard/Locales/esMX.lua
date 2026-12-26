@@ -4384,6 +4384,7 @@ localize(ObjectNames, {
 	[689304] = "Recompensa ancestral",
 	[696116] = "Cofre del tesoro impresionante",
 	[701639] = "Tablilla amani",
+	[702445] = "Obsequio pequeño y frágil",
 })
 for key,value in pairs({
 	[2] = "Removido del juego",

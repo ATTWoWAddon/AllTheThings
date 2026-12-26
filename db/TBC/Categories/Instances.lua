@@ -1,5 +1,6 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
+local L = _.L;
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,cl,crit,cs,d,e,faction,flt,h,i,inst,mnt,n,o,p,prof,q,qo,r,s,settings,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateDifficulty,_.CreateEncounter,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.Settings,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.Instances=
@@ -3825,7 +3826,7 @@ s(127751,15860,{b=1,f=7,loc=43,q=2}),
 s(127752,15861,{b=1,f=5,loc=47,q=2})}}),
 q(4764,{coords=14280848006900,lvl=57,qg=9565,r=2,rwp=40003,sourceQuest=4766,g={
 qo(1,{providers={{"i",12352}}}),
-o(175382,{description="Can be found in a coffer in the Whelp Room behind a fallen column to the left of the ramp leading to the next room.\nNOTE: Most groups skip this room, so ask your group to clear to the column.",g={
+o(175382,{description=L.DOOMRIGGERS_COFFER_DESCRIPTION,g={
 i(12352,{q=1})}})}}),
 q(6502,{coords=14520545505120,lvl=50,qg=10929,r=2,rwp=30002,sourceQuest=6501,g={
 qo(1,{providers={{"i",16663}}}),
@@ -3912,7 +3913,7 @@ qo(1,{cr=10321,providers={{"i",12300},{"i",12323},{"i",12324}}}),
 i(12339,{b=1,q=1,g={
 i(12323,{b=1,description="Use this once the dragon reaches 10-20% health.",q=1}),
 i(12300,{b=1,description="Use this once the dragon reaches 10% health. Instruct your party NOT to kill Emberstrife.",q=1})}}),
-i(12344,{b=1,description="This item must be in your bags to open the door to UBRS.",f=52,q=3})}}),
+i(12344,{b=1,description=L.SEAL_OF_ASCENSION_DESCRIPTION,f=52,q=3})}}),
 q(6567,{coords=14540320003780,lvl=55,maps={1443},qg=4949,r=1,rwp=40003,sourceQuest=6566}),
 q(4768,{coords=14180030004760,lvl=57,qg=9078,r=1,rwp=40003,sourceQuest=4769,g={
 qo(1,{providers={{"i",12358}}}),

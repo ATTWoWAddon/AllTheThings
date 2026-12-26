@@ -1,5 +1,6 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
+local L = _.L;
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,cl,crit,cs,cu,exp,faction,flt,fp,h,heir,i,m,mnt,n,o,p,prof,q,qo,r,s,settings,sp,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateCurrencyClass,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.Settings,_.CreateSpell,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.ExpansionFeatures=
@@ -1523,7 +1524,7 @@ q(29195,{awp=40200,coords=1980271005440,qg=52838,sourceQuest=29145,g={
 qo(1,{coords=1980274005560,providers={{"n",52863}}}),
 crit(17794,{achID=5859,id=2})}}),
 q(29298,{awp=40200,maps={80},qg=11801,qs=69854,sourceAchievements={5859},g={
-i(69854,{b=1,description="This item will be mailed to you after completing the achievement Legacy of Leyara.",lvl=85,q=1})}}),
+i(69854,{b=1,description=L.SMOKE_STAINED_LOCKET_DESCRIPTION,lvl=85,q=1})}}),
 q(29281,{awp=40200,coords=3380470009000,cost={{"c",416,125}},qg=53214,sourceQuests={29181,29214},g={
 crit(17818,{achID=5866,id=7})}}),
 q(29139,{awp=40200,coords=3380485008620,isDaily=1,qg=52467,sourceQuest=29201,g={

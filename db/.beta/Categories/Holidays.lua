@@ -4151,7 +4151,7 @@ r(44953,{awp=20300,b=1,e=14,itemID=34262,requireSkill=165,skillID=2532}),
 r(45022,{awp=20300,b=1,e=14,itemID=34413,requireSkill=185,skillID=2548}),
 toy(17712,{b=1,description="Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",e=14,sourceQuests={6984,7045}})}}),
 h(-45,{awp=10200,e=14,g={
-q(8744,{coords={850495007850,870335006650},e=14,isYearly=1,providers={{"o",180743}},g={
+q(8744,{coords={850495007850,870335006600},e=14,isYearly=1,providers={{"o",180743}},g={
 i(21191,{b=1,e=14,g={
 i(128650,{awp=60202,e=14,spellID=191219}),
 s(65312,116451,{awp=60002,e=14,f=2,loc=47}),
@@ -4159,7 +4159,7 @@ s(65311,116450,{awp=60002,e=14,f=2,loc=47}),
 s(65309,116448,{awp=60002,e=14,f=2,loc=47}),
 i(21254,{b=1,e=14,f=55,spellID=24869})}}),
 crit(6251,{achID=1689,awp=30002,e=14,id=2})}}),
-q(8803,{coords={850496007770,870336006610},e=14,isYearly=1,lvl=10,providers={{"o",180793}},g={
+q(8803,{coords={850496007820,870336006610},e=14,isYearly=1,lvl=10,providers={{"o",180793}},g={
 i(21363,{b=1,e=14,g={
 i(21328,{b=1,e=14,spellID=26074})}}),
 crit(6254,{achID=1689,awp=30002,e=14,id=5})}}),
@@ -4170,11 +4170,11 @@ p(117,{awp=10804,e=14,itemID=21309,npcID=15710,spellID=26045}),
 p(118,{awp=10804,e=14,itemID=21308,npcID=15706,spellID=26529}),
 p(120,{awp=10804,e=14,itemID=21305,npcID=15705,spellID=26541})}}),
 crit(6255,{achID=1689,awp=30002,e=14,id=6})}}),
-q(8767,{awp=10804,c={1,2,3,4,6,10,12,13},description="Given prior to 2015 exclusively to non-spell casters.",e=14,isYearly=1,maps={85,87},providers={{"o",180746}},rwp=60203,u=2,g={
+q(8767,{awp=10804,c={1,2,3,4,6,10,12,13},coords={850492007820,870335006590},e=14,isYearly=1,providers={{"o",180746}},rwp=60203,u=2,g={
 i(21270,{b=1,e=14,u=2,g={
 i(21235,{b=1,e=14,f=55,spellID=24005,u=2})}}),
 crit(6252,{achID=1689,awp=30002,e=14,id=3})}}),
-q(8788,{awp=10804,c={5,7,8,9,10,11,12,13},description="Given prior to 2015 exclusively to spell casters.",e=14,isYearly=1,maps={85,87},providers={{"o",180746}},rwp=60203,u=2,g={
+q(8788,{awp=10804,c={5,7,8,9,10,11,12,13},coords={850492007820,870335006590},e=14,isYearly=1,providers={{"o",180746}},rwp=60203,u=2,g={
 i(21271,{b=1,e=14,u=2,g={
 i(21241,{b=1,e=14,f=55,spellID=24355,u=2})}}),
 crit(6253,{achID=1689,awp=30002,e=14,id=4})}}),
@@ -4259,35 +4259,35 @@ r(21913,{e=14,itemID=17706,requireSkill=164,skillID=2477}),
 r(21923,{e=14,itemID=17709,requireSkill=171,skillID=2485}),
 r(21940,{e=14,itemID=17720,requireSkill=202,skillID=2506})}}),
 crit(6224,{achID=279,awp=30002,e=14,id=3})}}),
-q(11528,{awp=20300,description="Gift from 2007.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=20403,u=2,g={
+q(11528,{awp=20300,coords={850495007760,870335006600},description="Gift from 2007.",e=14,lvl=10,providers={{"o",187236}},rwp=20403,u=2,g={
 i(34426,{b=1,e=14,u=2,g={
 p(191,{b=1,e=14,itemID=34425,npcID=24968,spellID=54187,u=2})}}),
 crit(6250,{achID=1689,awp=30002,e=14,id=1}),
 crit(6250,{achID=1705,e=14,id=1,u=2})}}),
-q(13203,{awp=20403,description="Gift from 2008.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=30300,u=2,g={
+q(13203,{awp=20403,coords={850495007760,870335006600},description="Gift from 2008.",e=14,lvl=10,providers={{"o",187236}},rwp=30300,u=2,g={
 i(43504,{b=1,e=14,u=2,g={
 toy(37710,{b=1,e=14,u=2})}}),
 crit(8739,{achID=1689,awp=30002,e=14,id=8,u=2}),
 crit(8739,{achID=1706,e=14,id=2,u=2})}}),
-q(13966,{awp=30300,description="Gift from 2009.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=40003,u=2,g={
+q(13966,{awp=30300,coords={850495007760,870335006600},description="Gift from 2009.",e=14,lvl=10,providers={{"o",187236}},rwp=40003,u=2,g={
 i(46740,{b=1,e=14,u=2,g={
 i(46725,{b=1,e=14,f=55,spellID=67533,u=2})}}),
 crit(13256,{achID=1689,e=14,id=9,u=2}),
 crit(13256,{achID=6059,awp=40300,e=14,id=1})}}),
-q(28878,{awp=40003,description="Gift from 2010.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=40200,u=2,g={
+q(28878,{awp=40003,coords={850495007760,870335006600},description="Gift from 2010.",e=14,lvl=10,providers={{"o",187236}},rwp=40200,u=2,g={
 i(67443,{b=1,e=14,u=2,g={
 toy(46709,{b=1,e=14,u=2})}}),
 crit(18349,{achID=6060,awp=60203,e=14,id=1})}}),
-q(29385,{awp=40200,description="Gift from 2011.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=50100,u=2,g={
+q(29385,{awp=40200,coords={850495007760,870335006600},description="Gift from 2011.",e=14,lvl=10,providers={{"o",187236}},rwp=50100,u=2,g={
 i(70938,{b=1,e=14,u=2,g={
 s(36332,70923,{e=14,f=2,loc=42,u=2})}}),
 i(70928,{b=1,e=14,r=2,rwp=40200,u=2}),
 i(70932,{b=1,e=14,r=1,rwp=40200,u=2})}}),
-q(32106,{awp=50100,description="Gift from 2012.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=50400,u=2,g={
+q(32106,{awp=50100,coords={850495007760,870335006600},description="Gift from 2012.",e=14,lvl=10,providers={{"o",187236}},rwp=50400,u=2,g={
 i(90892,{b=1,e=14,u=2,g={
 toy(90888,{b=1,e=14,u=2}),
 toy(90883,{b=1,e=14,u=2})}})}}),
-q(33252,{awp=50400,description="Gift from 2013.",e=14,lvl=10,maps={85,87},providers={{"o",187236}},rwp=60002,u=2,g={
+q(33252,{awp=50400,coords={850495007760,870335006600},description="Gift from 2013.",e=14,lvl=10,providers={{"o",187236}},rwp=60002,u=2,g={
 i(104319,{b=1,e=14,u=2,g={
 toy(104318,{b=1,e=14,u=2})}}),
 crit(23916,{achID=8698,e=14,id=1})}}),

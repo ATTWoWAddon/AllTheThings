@@ -15961,7 +15961,7 @@ q(1684,{altQuests={1638,1678,1679,9582},c={1},coords={570562005920,620390004340}
 q(1581,{coords=570558005040,description="This quest becomes available at Classic Alchemy skill level 20 when the character level requirement is met.",qg=2083,r=2,requireSkill=171,g={
 qo(1,{cost={{"i",2454,6}},requireSkill=171}),
 qo(2,{cost={{"i",5997,2}},requireSkill=171})}}),
-q(2259,{c={4},coords=570564006010,isBreadcrumb=1,nextQuests={2260},qg=3599,r=2,rwp=40003,sourceQuest=2241,u=2}),
+q(2259,{c={4},coords=570564006010,isBreadcrumb=1,nextQuests={2260},qg=3599,r=2,rwp=40003,u=2}),
 q(3661,{coords=570555009210,maps={26},qg=7916,r=2,rwp=40003,u=2,g={
 qo(1,{description="Scattered on the ground around the Hinterlands.",providers={{"i",10819},{"o",153239}},u=2})}}),
 q(2940,{coords=570552009140,providers={{"o",142958}},r=2,rwp=40003,sourceQuest=2939,u=2}),
@@ -31521,10 +31521,10 @@ s(31775,63238,{b=1,f=5,loc=41}),
 s(31774,63237,{b=1,f=27}),
 s(93170,156936,{awp=70305,b=1,f=29})}}),
 q(3463,{coords=320391003910,qg=8509,rwp=40003,sourceQuest=3462,u=2,g={
-qo(1,{coords=320330006000,providers={{"i",10515},{"o",149025}},u=2}),
-qo(2,{coords=320440006000,providers={{"i",10515},{"o",149030}},u=2}),
-qo(3,{coords=320500005500,providers={{"i",10515},{"o",149031}},u=2}),
-qo(4,{coords=320330005400,providers={{"i",10515},{"o",149032}},u=2}),
+qo(1,{coords=320357006070,providers={{"i",10515},{"o",149025}},u=2}),
+qo(2,{coords=320438006100,providers={{"i",10515},{"o",149030}},u=2}),
+qo(3,{coords=320498005480,providers={{"i",10515},{"o",149031}},u=2}),
+qo(4,{coords=320334005450,providers={{"i",10515},{"o",149032}},u=2}),
 s(4057,10742,{b=1,f=4,loc=46,u=2}),
 s(4058,10743,{b=1,f=6,loc=40,u=2}),
 s(4059,10744,{b=1,f=21,u=2})}}),
@@ -124577,10 +124577,10 @@ crit(64503,{achID=19466,awp=100206,id=8})}}),
 ach(16536,{minReputation={2517,5}})}})}),
 h(-45,{
 q(66133,{coords=20220279005880,isWeekly=1,isWorldQuest=1,sourceQuest=66419,g={
-i(200070,{b=1,f=55,lvl=60}),
+i(200070,{b=1,f=55,lvl=60,sym={{"select","itemID",194481,194476,194483}}}),
 crit(55862,{achID=16497,id=2})}}),
 q(66805,{coords=20220279005880,isWeekly=1,isWorldQuest=1,sourceQuest=66419,g={
-i(200070,{b=1,f=55,lvl=60}),
+i(200070,{b=1,f=55,lvl=60,sym={{"select","itemID",194481,194476,194483}}}),
 crit(55860,{achID=16497,id=1})}}),
 q(72337,{coords=20220268006250,isWeekly=1,lvl=10,qg=187284,sourceQuest=66133,g={
 qo(1,{cost={{"i",191255,1}}}),
@@ -124591,23 +124591,23 @@ crit(55860,{achID=16497,id=1})}}),
 q(66126,{coords=20220249006100,lvl=10,qg=187272,repeatable=1,g={
 qo(1,{cost={{"i",191264,1}}}),
 i(201755,{b=1,f=55,lvl=60}),
-i(201754,{b=1,f=55,lvl=60,sym={{"select","itemID",194483}}}),
+i(201754,{b=1,f=55,lvl=60,sym={{"select","itemID",194481,194476,194483}}}),
 crit(57972,{achID=16497,id=4})}}),
 q(66129,{coords=20220323005240,lvl=10,qg=187275,repeatable=1,g={
 qo(1,{cost={{"i",191264,1}}}),
 i(201818,{b=1,f=55,lvl=60,sym={{"select","itemID",201817},{"pop"}}}),
-i(201817,{b=1,f=55,lvl=60,g={
+i(201817,{b=1,f=55,lvl=60,sym={{"select","itemID",194481,194476,194483}},g={
 i(199215,{b=1,f=55,spellID=386848}),
 i(202173,{b=2}),
 toy(201815,{b=1})}}),
 crit(55864,{achID=16497,id=3})}}),
-q(66130,{coords=20220268006250,lvl=10,qg=187284,repeatable=1,sourceQuest=72337,g={
+q(66130,{coords=20220268006250,lvl=10,qg=187284,repeatable=1,g={
 qo(1,{cost={{"i",191264,1}}}),
-i(200069,{b=1,f=55,lvl=60}),
+i(200069,{b=1,f=55,lvl=60,sym={{"select","itemID",194481,194476,194483}}}),
 crit(55863,{achID=16497,id=2})}}),
 q(66131,{coords=20220276005650,lvl=10,qg=187447,repeatable=1,g={
 qo(1,{cost={{"i",191264,1}}}),
-i(200069,{b=1,f=55,lvl=60}),
+i(200069,{b=1,f=55,lvl=60,sym={{"select","itemID",194481,194476,194483}}}),
 crit(55861,{achID=16497,id=1})}}),
 q(67221,{coords=20220245006090,isWeekly=1,lvl=10,qg=191194,sourceQuest=66359,g={
 qo(1,{coords=20220306004700,cr=188048,providers={{"i",194971}}}),
@@ -124615,7 +124615,7 @@ r(367713,{itemID=194963,requireSkill=164,skillID=2822})}}),
 q(66419,{coords=20220250005620,isWeekly=1,isWorldQuest=1}),
 q(66883,{isWeekly=1,lvl=10,qs=193611,sourceQuest=66805}),
 q(70847,{isWeekly=1,lvl=10,qs=199915,sourceQuest=66419}),
-q(66321,{isDaily=1,isWeekly=1,lvl=10,qg=191193,sourceQuest=66419,g={
+q(66321,{coords=20220276005630,isDaily=1,isWeekly=1,lvl=10,qg=191193,sourceQuest=66419,g={
 qo(1,{providers={{"n",181747},{"n",181875},{"n",186109},{"n",186483},{"n",186509},{"n",186511},{"n",186512},{"n",186614},{"n",186783},{"n",191476},{"n",191876},{"n",191940}}})}}),
 q(66856,{coords=20220265006250,isDaily=1,lvl=10,qg=191014,sourceQuest=66419,g={
 qo(1,{coords=20220324006840,cr=191476,providers={{"i",193627}}}),
@@ -124639,7 +124639,7 @@ qo(3,{providers={{"i",194716}}})}}),
 q(66103,{coords=20220266006240,isDaily=1,isWeekly=1,lvl=10,qg=190899,sourceQuest=66419,g={
 qo(1,{coords=20220426006740,providers={{"n",187158},{"n",187187},{"n",187189}}})}}),
 q(66308,{coords=20220248006030,isDaily=1,isWeekly=1,lvl=10,qg=188179,sourceQuest=66419,g={
-qo(1,{coords=20220287005140,providers={{"i",191659},{"o",377250}}})}}),
+qo(1,{coords=20220287005140,crs={188014,188041,188044,188048,189875,190991},providers={{"i",191659},{"o",377250}}})}}),
 q(69983,{isWeekly=1,lvl=10,qs=198071,sourceQuest=66419}),
 q(70848,{isDaily=1,lvl=10,qs=199831,sourceQuest=66419}),
 q(69984,{isWeekly=1,lvl=10,qs=198072,sourceQuest=66419}),
@@ -124653,7 +124653,7 @@ qo(2,{coords=20220266006060,providers={{"n",196552}}}),
 qo(3,{coords=20220244006080,providers={{"n",192344}}})}}),
 q(66445,{coords=20220276005630,isDaily=1,isWeekly=1,lvl=10,qg=191193,sourceQuest=66419,g={
 qo(1,{coords={20220244006140,20220246005930,20220256006030,20220261005820,20220262005580,20220262006250,20220268006130,20220279006100,20220280005870,20220291006210},providers={{"i",191902},{"o",376677}}}),
-qo(2,{providers={{"i",194544}}}),
+qo(2,{crs={186239,186783,187598,187599,187600,187602,187813,187867,187868,187886,187907,187908,187919,188044,189289,189822,190983,190985,190986,190991,192371,193232,196336,196772,199298},providers={{"i",194544}}}),
 qo(3,{coords=20220278005900,cr=188693,providers={{"i",191908}}})}}),
 q(66882,{isDaily=1,lvl=10,qs=193600,sourceQuest=66419}),
 q(66633,{coords=20220266006240,isDaily=1,isWeekly=1,lvl=10,qg=190899,sourceQuest=66419,g={
