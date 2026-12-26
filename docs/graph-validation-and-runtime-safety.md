@@ -1,0 +1,509 @@
+# ATT graph validation and runtime safety
+
+**English** · [繁體中文](graph-validation-and-runtime-safety.zh-TW.md)
+
+**Design proposal.** Start with a read-only quest checker in the Parser.
+This guide adds no code, database fields or commands. [PR #2846][pr]
+holds the versioned investigations and replay results.
+
+A quest can list itself by mistake. A chain of purchases can lead to a
+quest that legitimately rewards the original item. Both form cycles.
+Can the prerequisites be met? Can the UI display the path safely?
+Those questions need different checks.
+
+## Contents
+
+1. [Parser checker](#1-parser-checker) · First implementation, Breadcrumbs and `sqreq`
+2. [Prerequisite satisfiability](#2-prerequisite-satisfiability) · Decision rules and acceptance tests
+3. [Parser diagnostics](#3-parser-diagnostics) · Human review, reproducible dumps and local reports
+4. [Fill and branch safety](#4-fill-and-branch-safety) · Existing guards and offline `skipFull` verification
+5. [Future runtime tracing](#5-future-runtime-tracing) · When to add `/att graph` and how to compare captures
+
+## 1. Parser checker
+
+Run after resolving the selected flavor and phase, near the end of
+[`DataIntegrityAnalysis`][integrity]. Keep mutually exclusive variants
+such as faction-specific requirements separate. Build the graph in
+Parser-owned memory and release it after reporting.
+
+**The checker must never rewrite the database.** Preserve the source
+files, the resolved records passed to the exporter and the generated
+files in `db/`. Only the normal exporter writes the database. Even when
+validation stops a build, leave every relationship intact.
+
+| First implementation | What to report |
+| --- | --- |
+| Direct self-reference | A quest lists its own ID. Flag the field even if another choice satisfies the requirement. |
+| Invalid threshold | The required count falls outside the available range. Show the count and original list. |
+| Structural cycle | Show a path back to the same quest, including optional steps. |
+| Unsatisfiable prerequisites | Explain which quests cannot meet their thresholds even with every possible way into the cycle. |
+
+Run the first two checks alongside [reference validation][references]
+on each build. Run the full graph checks in CI or a full build. Keep
+UI simulations and recording out of this first change.
+
+### Build the prerequisite graph
+
+- Follow `quest → prerequisite`. Read the [single ID or list][ids] in
+  `sourceQuest` or `sourceQuests` once. The Parser derives
+  [`nextQuests`][reverse] in the other direction. Adding it would make
+  an ordinary chain look cyclic.
+- Keep the source field, conditions and location of each edge. Retain
+  optional edges for inspection and UI tests. Record missing targets or
+  conflicting definitions as unresolved.
+- Use [Tarjan's algorithm][tarjan] to find strongly connected components
+  (SCCs) in `O(V + E)` time. Members of an SCC can reach one another.
+  A multi-quest SCC or a single quest with a self-loop contains a cycle.
+  Report one labeled path per cyclic component. Preserve every edge in
+  the graph, including shared prerequisites.
+
+### How Breadcrumbs and `sqreq` interact
+
+A **breadcrumb** points the player towards another quest. When a quest
+lists a breadcrumb as a prerequisite, [`missingReqs`][missing] does
+not count that prerequisite as missing. Check `isBreadcrumb` on the
+**referenced quest**. A breadcrumb can have requirements of its own.
+
+The Parser maps [`sourceQuestNumRequired` to `sqreq`][threshold].
+Let `N` be the original number of entries. The integer threshold `k` is `sqreq`
+when present and `N` otherwise. An explicit zero is valid.
+Check `0 ≤ k ≤ N` before solving any cycles. For a nonempty list,
+ATT reports missing requirements when `N - missing < k`. Each
+entry contributes at most once, even if it qualifies in several ways.
+
+[Quest 92106][mixed] lists 92435 and 92635 with `sqreq = 1`. Assume
+both are incomplete, both resolve and 92435 would count as missing.
+Quest 92635 is a breadcrumb.
+
+| Treatment | Count toward the threshold | Result |
+| --- | --- | --- |
+| Keep both entries and exempt 92635 | `2 - 1 = 1` | Meets 1 |
+| Delete 92635 and keep the same threshold | `1 - 1 = 0` | Incorrectly blocks 92106 |
+
+An exemption satisfies one slot for the consumer. It never marks the
+breadcrumb itself complete.
+
+### What the Parser can infer
+
+`missingReqs` is an [ATT diagnostic][diagnostic]. It also considers
+completion, current character filters, active quests, `locked` and
+[`altcollected`][alternate]. A listed `altQuests` ID needs evidence of
+completion to count as a completed alternative. A failed lookup does
+not increment `missing` in Lua. The Parser must still report the
+unresolved reference.
+
+Keep player state out of the static baseline. State any assumptions
+when testing a character scenario. The separate
+[`missingSourceQuests`][tracking] check can include breadcrumbs under
+a tracking setting. The [nested chain][chain] can also add prerequisites
+from starter items. Neither defines the first checker's edge set.
+
+## 2. Prerequisite satisfiability
+
+Suppose A needs one of B or C, and B needs A. If C has no prerequisites,
+the order `C → A → B` works. If A needs both, completing C leaves A and
+B waiting on each other. The SCC is identical in both cases.
+
+### Find an entry into each cycle
+
+Compute the **least fixed point** over the whole build for each resolved
+scenario. Here `ready` means derivable under the modeled prerequisites.
+The game may impose other conditions.
+
+1. For each quest, start a counter at `k` and subtract its exempt
+   entries. Queue every quest whose counter is zero or less, including
+   those with no prerequisites. Add prior completions only if the
+   scenario supplies them.
+2. When a quest first becomes ready, follow a reverse index to its
+   dependents. Subtract one for each **non-exempt** slot that references
+   this quest. Queue a dependent when its counter reaches zero. Never
+   assume a cycle member is ready just to start it.
+3. Stop when the queue empties. Keep the original edges and the reason
+   each entry counted. A reviewer can then follow the derivation.
+
+For unresolved conditions, compute two bounds. Withhold uncertain slots
+in the conservative pass and grant them in the optimistic pass. In that
+second pass, allow invalid or missing upstream records to supply an
+entry. Keep their own diagnostics so those errors can be addressed
+without blaming a cycle downstream.
+
+| Outcome | Evidence and action |
+| --- | --- |
+| Satisfiable | The conservative pass reaches the quest. Show the entry or alternative. Keep the cycle as a UI fixture. |
+| Unavoidable cycle in the model | Even the optimistic pass leaves a closed group. For every member, granting all outside sources and allowed exemptions still gives fewer than `k` slots. Report the path and each deficit as an error. |
+| Needs review | The result depends on a condition, conflicting variant, missing input or incomplete analysis. Identify the missing evidence. |
+
+Recompute SCCs on the remaining unmet dependencies to locate the
+blocking group. Distinguish downstream quests waiting on that group
+from the cause. An impossible threshold can occur in an acyclic graph.
+
+### Acceptance tests for the first change
+
+| Fixture | Expected result |
+| --- | --- |
+| [#2844][quests-pr] with `3522 → 3522` and `4112 → 4112` | Report both self-links. With the reviewed sources 3521 and 5891 respectively, both findings clear. |
+| A normal chain plus derived reverse links | No cycle. A shared prerequisite stays visible on both paths. |
+| A needs B or C, B needs A, C is free | Show the entry through C. Requiring both leaves a blocking pair. A self-link with an available alternative still gets a structural finding. |
+| Highmountain [39386 and 39417][high], Stormsong Valley [52068][storm1] and [52069][storm2], Bastion [58184 and 58185][bastion], Azure Span [66141, 66557 and 70627][azure] | Preserve all four cycles. Breadcrumbs allow progress without a mandatory-cycle error. |
+| [92106][mixed], [72656][zero] and [90735][five] | Count a breadcrumb only once even when complete. Respect zero. For 90735, four of seven fall short and five suffice. |
+| [SoD 79536][library] requires 20 of 16 listed entries | Report a threshold error even if all 16 are complete. The [source note][books] calls out missing books. Leave the intended count to maintainers. |
+| Unresolved source, incompatible faction data or an unverified alternate completion | Report uncertainty where it affects the result. Never combine options from different scenarios. |
+
+## 3. Parser diagnostics
+
+A finding should give maintainers the build, phase, view, source fields,
+path, threshold, counted entries and remaining deficit. Include the
+assumptions behind each exemption. In [#2844][quests-pr], a self-link
+identified the problem. Only the source evidence could tell a reviewer
+that quest 3522 needed 3521.
+
+A maintainer verifies the relationship. Correct confirmed mistakes in
+a separate source change and rerun the same checks. Preserve legitimate
+cycles for UI tests. If evidence is missing, record the open question
+and leave the data alone.
+
+### Parser Graph Dump
+
+In debug mode write `.contrib/Debugging/Graph/<dbRootFolder>/<view>.json`
+alongside [Parser diagnostics][debug]. Include the **entire selected
+view**, even without findings. Write it after analysis, before an
+[error can stop export][export]. Set `complete` to false for interrupted
+analysis. A completed analysis can still find errors.
+
+Use flat node and edge lists so shared targets and self-links survive.
+Keep unresolved inputs separate. Sort nodes, edges, component members,
+components and findings deterministically, breaking ties by conditions
+and source location. Select example paths in that order. Assign local,
+zero-based edge indexes after sorting. Omit timestamps and machine paths.
+
+### Example report
+
+**Quest 42 needs itself** · Example build · `prerequisites`
+
+Quest 42 requires one source and has none available outside its cycle.
+Quest 43 also needs 42. It is affected downstream. Check the source
+field for 42 before editing any data.
+
+```mermaid
+flowchart LR
+    q42["Quest 42"] -->|Prerequisite| q42
+```
+
+<details>
+<summary>Full example dump for tools (JSON)</summary>
+
+```json
+{
+  "schemaVersion": 1,
+  "kind": "parserGraph",
+  "dbRootFolder": "Example",
+  "phase": "test",
+  "dataRevision": "example-1",
+  "view": "prerequisites",
+  "mode": "Full",
+  "complete": true,
+  "nodes": ["questID:42", "questID:43"],
+  "edges": [
+    {"from": "questID:42", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"},
+    {"from": "questID:43", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"}
+  ],
+  "requirements": [
+    {"quest": "questID:42", "k": 1, "inputs": [0], "exempt": []},
+    {"quest": "questID:43", "k": 1, "inputs": [1], "exempt": []}
+  ],
+  "unresolved": [],
+  "components": [["questID:42"], ["questID:43"]],
+  "findings": [{"severity": "error", "cycleEdges": [0], "deficit": 1}]
+}
+```
+
+</details>
+
+**Acceptance.** The Markdown report shows the verified path in text.
+Draw only the affected segment in Mermaid. Quest 43 stays in the dump.
+Mark gaps in long or broken paths without inventing a closing edge.
+Omit the diagram when there is no finding.
+
+Run the same successful build with checks off, with checks only and
+twice with dumps. Compare generated Lua file lists and bytes across
+all runs. Only the debug runs write dumps and those dumps must match.
+On a blocking error, verify the offending graph is available in debug
+mode and existing database files are unchanged.
+
+[Back to contents](#contents)
+
+## 4. Fill and branch safety
+
+Keep the existing guards in game. Verify manual stops offline after
+the quest checker. Use a reproducer to locate the first unsafe operation
+before adding runtime work. Opening a window should never scan the DB.
+
+For each view, follow only the relationships it expands, including
+costs, rewards, providers, source references and symbolic lookups where
+applicable. In [#2808][artifact-issue], Restored Artifact can lead
+through a crate, fragments, a pristine item and a quest back to Restored
+Artifact. Show the returning reward as a leaf. The original item must
+still show what it buys.
+
+### What the three guards cover
+
+| Guard | Where it works | Limits |
+| --- | --- | --- |
+| `skipFull` | [Fill entry][entry] checks the row and its [parent chain][parents]. [Traversal][guards] checks the current row. | A maintainer must set and preserve the flag at the right stage. A detached copy can lose it. |
+| `FillData.Included` | A fresh table per Fill suppresses work for [selected rows that received content][included]. | Some rows bypass registration. A new Fill starts empty. |
+| Ancestor hash | [`SkipFillingGroup`][guards] compares the hash along raw `parent` links. | Needs an intact chain. Both hash guards depend on matching keys. |
+
+[`CreateHash`][hash] serves merging. `nomerge` adds a counter on
+recomputation, while a [clone][clone] can retain a cached value.
+Inherited difficulty can change. For the same encounter, creature lists
+`{12, 345}` and `{123, 45}` both append `12345`. Labels can collide or
+be absent. Keep merge behavior separate from the identity rules below.
+
+### Verify `skipFull` offline
+
+Use a finite model for each view and phase. Let `V` be the expansion
+states, `E` the allowed steps, `R` the entries and `S` the states where
+the flag actually stops Fill. Measure flags on constructed rows, including
+copies and callbacks. Specify `requiredStop` and `requiredOpen` separately
+from those observations. A dump alone cannot supply these rules.
+
+```text
+E_open = { (u, v) ∈ E | u ∉ S }
+H      = reachable(R, V, E_open)
+```
+
+Remove outgoing steps from stopped states only in the model. Recompute
+SCCs in H. Manual stops cover every reachable cycle exactly when H is
+acyclic. Also require every `requiredStop` to belong to S and every
+`requiredOpen` to be reachable in H and outside S. In a finite acyclic H, the longest
+remaining path gets shorter on every step. If each step finishes and
+schedules finite work, expansion terminates.
+
+```mermaid
+flowchart LR
+    R["Entry"] --> B["B must stay open"]
+    B --> A["A has skipFull"]
+    A -.->|blocked| B
+    B --> C["C"]
+    C --> B
+```
+
+Stopping A leaves `R → B → C → B`. Try stopping C in the model, keep B
+open and recheck every entry. Compare all internal edges with the
+reviewed baseline. One example path can hide a new route.
+
+- **Coverage gap.** A cycle remains under manual stops alone. Report the
+  entry path and cycle, then replay with both hash guards enabled.
+- **Failure.** A required stop is missing, a required path is blocked or
+  the replay attaches children again at a repeated entity.
+- **Unknown.** Transitions are missing, a flag is unknown or the check
+  was interrupted.
+
+### Rules for an expansion fix
+
+| Concept | Use |
+| --- | --- |
+| Node identity | Compare `(type, ID, required variant)` on the current branch. Qualify objectives by quest and index, or tracked NPC locations by NPC and quest. |
+| Edge type | Explain how the row was reached. `Cost` and `Reward` never change the identity of a returning item. |
+| Expansion state | Combine identity, operation and relevant context to reuse work. Each waiting row still checks its own ancestors. |
+
+Before copying, attaching or scheduling a child, check the active path
+including the root. Omit an invalid link or show a legitimate repeat as
+a separate leaf without children. Protect recursive copies and
+[`AssignChildren`][assign] against a repeated Lua table along `g`, even
+on anonymous headers. A [nested quest chain][nested] can create links
+outside Fill. A shared child on another branch remains valid.
+
+Keep the displayed path with detached and queued work. Inherited
+[`sourceParent`][parent] may describe a different location. A request
+owns its generation, depth limit and total work budget. Charge attempts,
+copies and retries across frames. Yield to the Runner on the frame
+limit. Mark exhausted requests partial and discard stale callbacks.
+Release references on completion or cancellation.
+
+### Acceptance tests for Fill
+
+Run Lua 5.1 fixtures both immediately and through the queue. Measure
+rows, queued work, peak memory and worst frame time before setting limits.
+
+| Fixture | Expected result |
+| --- | --- |
+| Remove a required header flag on a test copy | Detect the omission despite hash protection. Test descent from above and a fresh Fill below the header. |
+| [World Quest reward loading][reward] | Stop while waiting, allow the immediate Fill and stop again before adding rewards. Check each reward separately. |
+| `A → B → A` through Cost and Reward, including fresh `nomerge` copies | Stop on the first return. Preserve the purchase and returning leaf. |
+| Two paths share a child or API lookup | Preserve both valid paths. Stop only the cyclic branch. Ignore a result after a rebuild. |
+| Variants, repeated headers or a header containing itself | Keep distinct children. Copying and parent assignment terminate even with the Parser checker disabled. |
+| Deep chain, wide acyclic graph or an unmodeled entry | Stop exhausted work and drain the queue. Report incomplete coverage for a new entry. |
+
+[Back to contents](#contents)
+
+## 5. Future runtime tracing
+
+**Defer `/att graph`.** Consider a recorder when a real incident cannot
+be explained from the matching build and offline replays. The commands
+and formats below are proposals. The Parser checker works without them.
+
+A cycle **built at runtime** can still be predictable from Parser inputs
+and the view's rules. A **runtime-only cycle** requires a necessary edge
+that only live data could supply. To confirm one, record the return to
+an ancestor in game, the client build, ATT revision, settings and exact
+input that supplied the edge. Check matching sources and derived lookups.
+An API call, a late callback or an incomplete dump leaves that claim
+unverified on its own.
+
+A title lookup changes a label. [World Quests][world] can add or refine
+rewards on a working copy. If the reward already exists in the build,
+show one edge with both sources of evidence.
+
+### Proposed capture and export
+
+- Keep the first stopped path and count repeats independently of detailed
+  recording. Store bounded scalar values only. Exclude live objects, player
+  identifiers, chat, secret values and raw API payloads.
+- Allocate the ring buffer only for detailed recording. Trial limits are
+  2,048 events, 10 incidents and 64 nodes per saved path. Bound strings
+  and total bytes too. Count overflow and keep snapshots when the ring
+  overwrites events. Leave display filters unchanged.
+- Format outside Fill. Stage only the latest explicitly saved UTF-8 JSON
+  string in a separate `AllTheThingsGraphDebug` SavedVariables entry.
+  Read the saved file as data only.
+
+| Proposed command | Effect |
+| --- | --- |
+| `/att graph start` | Start a fresh event history and retain incident snapshots. |
+| `/att graph stop` | Freeze events while keeping guards active. |
+| `/att graph report` | Show a short copyable summary. |
+| `/att graph export` | Show detailed plain text. |
+| `/att graph export saved` | Stage JSON for the next reload or logout. |
+| `/att graph clear` | Release captures and staged output. Preserve Session History. |
+
+### Shared format and simulated example
+
+Use the same version, typed node keys and directed edges in the
+Parser Graph Dump and Runtime Graph Trace. Compare `(from, type, to)`
+only when `dbRootFolder`, `phase`, `dataRevision` and `view` match.
+Reject unsupported versions. Mark unknown or incompatible builds
+unverified. Keep origins, conditions and multiple matches as evidence.
+Validate endpoints and indexes. Indexes are local to each file.
+
+In this **synthetic** MiniList fixture, request 5 waits on frame 20.
+Callback 8 supplies the unresolved reward on frame 22.
+
+```text
+ATT MiniList | 1 cycle | request 5
+Item 7
+  Cost [ParserDB] -> Quest 42
+  Reward [GameAPI] -> Item 7 (already on this path)
+Kept the reward visible. Stopped expanding Item 7.
+```
+
+```mermaid
+flowchart LR
+    item["Item 7"] -->|Cost - ParserDB| quest["Quest 42"]
+    quest -.->|Reward - GameAPI| item
+```
+
+<details>
+<summary>Proposed dump for the MiniList view (JSON)</summary>
+
+```json
+{
+  "schemaVersion": 1, "kind": "parserGraph",
+  "dbRootFolder": "Example", "phase": "test", "dataRevision": "example-1",
+  "view": "minilist", "mode": "Full", "complete": true,
+  "nodes": ["itemID:7", "questID:42"],
+  "edges": [
+    {"from": "itemID:7", "type": "Cost", "to": "questID:42", "origin": "ParserDB", "field": "cost"}
+  ],
+  "unresolved": [{"from": "questID:42", "type": "Reward"}],
+  "components": [["itemID:7"], ["questID:42"]],
+  "findings": []
+}
+```
+
+</details>
+
+<details>
+<summary>Matching trace with the simulated callback (JSON)</summary>
+
+```json
+{
+  "schemaVersion": 1, "kind": "runtimeTrace",
+  "dbRootFolder": "Example", "phase": "test", "dataRevision": "example-1",
+  "view": "minilist", "complete": true, "droppedEvents": 0,
+  "attVersion": "example", "clientBuild": "test",
+  "nodes": ["itemID:7", "questID:42"],
+  "edges": [
+    {"from": "itemID:7", "type": "Cost", "to": "questID:42", "origin": "ParserDB"},
+    {"from": "questID:42", "type": "Reward", "to": "itemID:7", "origin": "GameAPI"}
+  ],
+  "requests": [
+    {"id": 5, "generation": 2, "root": "itemID:7", "window": "MiniList"}
+  ],
+  "events": [
+    {"seq": 1, "frame": 20, "request": 5, "node": "itemID:7",
+     "operation": "ExpandCosts", "decision": "expand"},
+    {"seq": 2, "frame": 20, "request": 5, "node": "questID:42",
+     "parentSeq": 1, "edge": 0, "operation": "LoadRewards", "decision": "wait", "callback": 8},
+    {"seq": 3, "frame": 22, "request": 5, "node": "itemID:7",
+     "parentSeq": 2, "edge": 1, "operation": "ExpandCosts", "decision": "leaf",
+     "callback": 8, "reason": "cycle", "ancestorSeq": 1}
+  ],
+  "incidents": [
+    {"request": 5, "reason": "cycle", "decision": "leaf", "count": 1,
+     "pathEdges": [0, 1], "ancestorDepth": 0, "truncated": false}
+  ]
+}
+```
+
+</details>
+
+**Acceptance.** Follow `parentSeq` within a request. A snapshot's
+`pathEdges` preserves the path if the root event expires. Count
+`droppedEvents`, flag shortened paths as `truncated` and set `complete`
+to false on any loss. Show gaps explicitly. A complete trace covers
+only the captured requests. Omit `events` when recording was off.
+
+Check that text and JSON agree, reordering edges with remapped indexes
+preserves the match, and a revision mismatch prevents it. A title alone
+adds no edge. Clearing the trace must release its storage.
+
+[Back to contents](#contents)
+
+[pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2846
+[integrity]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.Processing.cs#L490-L508
+[references]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.Processing.cs#L4610-L4630
+[ids]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/lib/Table.lua#L20-L45
+[reverse]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.Processing.cs#L2529-L2536
+[tarjan]: https://epubs.siam.org/doi/abs/10.1137/0201010
+[missing]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L2087-L2122
+[threshold]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.cs#L1526-L1528
+[mixed]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Holidays.lua#L8385-L8400
+[diagnostic]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L1028-L1046
+[alternate]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L2048-L2058
+[tracking]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L2066-L2086
+[chain]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L3143-L3177
+[quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
+[high]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L79203-L79204
+[storm1]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L91823
+[storm2]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L91867
+[bastion]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L106061-L106079
+[azure]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L120946-L120966
+[zero]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L121181
+[five]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L142590
+[library]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/VanillaSOD/Categories/SeasonOfDiscovery.lua#L120
+[books]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/.db/season%20of%20discovery/Season%20of%20Discovery.lua#L837-L862
+[debug]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.cs#L3828-L3839
+[export]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Program.cs#L805-L822
+[artifact-issue]: https://github.com/ATTWoWAddon/AllTheThings/issues/2808
+[entry]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Modules/Fill.lua#L705-L725
+[parents]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/base.lua#L280-L286
+[guards]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Modules/Fill.lua#L555-L577
+[included]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Modules/Fill.lua#L511-L524
+[hash]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/base.lua#L69-L123
+[clone]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/base.lua#L588-L614
+[assign]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/base.lua#L154-L167
+[nested]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L3452-L3505
+[parent]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/base.lua#L135-L138
+[reward]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L3767-L3791
+[world]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/UI/Windows/World%20Quests.lua#L34-L50

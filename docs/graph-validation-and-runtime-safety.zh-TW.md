@@ -1,0 +1,361 @@
+# ATT 關聯圖驗證與遊戲內循環防護
+
+[English](graph-validation-and-runtime-safety.md) · **繁體中文**
+
+**設計提案。** 優先在 Parser 實作唯讀的任務前置條件檢查。本提案只修改文件，沒有新增程式、資料庫欄位或指令。各版本的調查與重播結果收錄在 [PR #2846][pr]。
+
+任務可能誤把自己列為前置。玩家也可能用物品換到任務道具，完成任務後又獲得原本的物品。兩條路徑都有循環。維護者需要分別判斷前置條件能否滿足，以及 UI 能否安全顯示這條路徑。
+
+## 目錄
+
+1. [Parser 檢查](#1-parser-檢查) · 首階段範圍、麵包屑任務與 `sqreq`
+2. [前置條件能否滿足](#2-前置條件能否滿足) · 判定規則與驗收測試
+3. [Parser 診斷報告](#3-parser-診斷報告) · 人工審核、可重現的快照與局部圖
+4. [Fill 與分支安全](#4-fill-與分支安全) · 現有防護與 `skipFull` 離線驗證
+5. [未來的遊戲內追蹤](#5-未來的遊戲內追蹤) · 何時需要 `/att graph`，以及如何比對紀錄
+
+## 1. Parser 檢查
+
+等 Parser 處理完指定的遊戲版本與開放階段，在 [`DataIntegrityAnalysis`][integrity] 結束前執行檢查。陣營等互斥條件要分開分析。關聯圖只存放在 Parser 自己的記憶體中，產生報告後即可釋放。
+
+**檢查器禁止改寫資料庫。** 來源檔、交給匯出器的解析結果與 `db/` 下的生成檔都要保持原狀。只有正常匯出流程可以寫入資料庫。即使驗證錯誤讓建置中止，也要保留所有關係。
+
+| 首階段檢查 | 回報內容 |
+| --- | --- |
+| 直接自我參照 | 任務把自己的 ID 列為前置。即使有其他選項能滿足條件，仍要指出這個欄位。 |
+| 門檻不合法 | 要求數量超出可用範圍。列出要求數量與原始清單。 |
+| 結構上的循環 | 顯示一條能回到同一任務的路徑，包含可選的前置關係。 |
+| 無法滿足的前置條件 | 說明哪些任務即使有所有可能的外部入口，仍然達不到門檻。 |
+
+每次建置時，前兩項可與[既有的引用檢查][references]一起執行。CI 或完整建置再跑整張圖的分析。第一階段不需要模擬 UI 或錄製遊戲事件。
+
+### 建立任務前置關聯圖
+
+- 沿著「任務 → 前置任務」的方向，依[單一 ID 與清單的讀取規則][ids]讀取 `sourceQuest` 或 `sourceQuests`，只算一次。Parser 會反向產生 [`nextQuests`][reverse]，若一起走，普通的任務鏈也會看似有循環。
+- 每條邊都保留來源欄位、條件與位置。可選的前置關係也要留下，方便人工檢查與 UI 測試。找不到目標或定義互相衝突時，標記為尚未解析。
+- 用 [Tarjan 演算法][tarjan]找出強連通分量（SCC），時間複雜度為 `O(V + E)`。同一個分量內的任務可以互相抵達。分量包含多個任務，或單一任務指向自己，就有循環。每個有循環的分量列出一條標明關係的路徑，圖中仍保留所有邊與共用前置。
+
+### 麵包屑任務（Breadcrumbs）與 `sqreq` 如何互動
+
+**麵包屑任務**會引導玩家前往另一個任務。當某個任務把麵包屑列為前置時，[`missingReqs`][missing] 不會把這個前置算入缺少數量。要看的是**被引用的前置任務**有沒有 `isBreadcrumb`。麵包屑任務本身仍可有自己的前置條件。
+
+Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為原始清單長度。整數門檻 `k` 採用 `sqreq`，未設定時採用 `N`。明確設定為零是合法的。求解循環前先檢查 `0 ≤ k ≤ N`。清單非空時，ATT 用 `N - missing < k` 判斷前置是否不足。即使同一個前置符合多項條件，清單中的這一項也只能算一次。
+
+[任務 92106][mixed] 列出 92435 與 92635，`sqreq = 1`。假設兩個任務都尚未完成、都查得到，且 92435 會被算入缺少數量。92635 是麵包屑任務。
+
+| 處理方式 | 計入門檻的數量 | 結果 |
+| --- | --- | --- |
+| 保留兩項，豁免 92635 | `2 - 1 = 1` | 達到門檻 1 |
+| 刪除 92635，維持相同門檻 | `1 - 1 = 0` | 誤判 92106 被卡住 |
+
+豁免只代表引用它的任務有一項條件已滿足。麵包屑任務本身仍未完成。
+
+### Parser 能推論到哪裡
+
+`missingReqs` 用於 [ATT 的任務資訊檢查][diagnostic]。它也會考慮完成狀態、目前角色的篩選條件、是否已接取、`locked` 與 [`altcollected`][alternate]。看到 `altQuests` 清單時，還需要替代任務已完成的證據。Lua 查不到任務時不會增加 `missing`，Parser 仍須回報這筆未解析的引用。
+
+靜態檢查不預設玩家狀態。若模擬特定角色，要寫明假設。另一個判斷 [`missingSourceQuests`][tracking] 會依追蹤設定決定是否計入麵包屑。[巢狀任務鏈][chain]還可能加入起始物品的前置條件。首階段的檢查範圍不包含這兩套規則。
+
+## 2. 前置條件能否滿足
+
+前置條件可滿足性（Prerequisite Satisfiability）關心的是能否找到符合條件的完成順序。假設 A 要求 B 或 C 擇一，B 又要求 A。若 C 沒有前置，就能按 `C → A → B` 的順序完成。若 A 改成要求兩者，完成 C 後，A 和 B 仍互相等待。這兩種情況的 SCC 完全相同。
+
+### 找出進入循環的途徑
+
+針對每種已解析的情境，在整個建置範圍內求**最小不動點**（Least Fixed Point）。這裡的「可達」只代表依照模型中的前置條件可以推導出來。遊戲可能還有其他限制。
+
+1. 每個任務從門檻 `k` 扣掉豁免項目，算出尚缺數量。把結果小於或等於零的任務放進佇列，包含沒有前置的任務。只有情境明確提供已完成紀錄時，才把那些任務也加入。
+2. 每個任務第一次可達時，透過反向索引找出引用它的任務。每一項**尚未豁免**的前置只扣一次。尚缺數量降到零，就把該任務放進佇列。不能為了啟動循環，就先假設其中一個任務可達。
+3. 佇列清空時停止。保留原始關係與每項前置計入的原因，讓維護者能重現推導順序。
+
+遇到未知條件時跑兩遍。保守的一遍不計入未知項目，寬鬆的一遍全數計入。寬鬆的一遍也允許缺漏或不合法的上游資料提供入口，避免把上游錯誤誤判為循環。上游本身的診斷仍要保留。
+
+| 結果 | 證據與處理 |
+| --- | --- |
+| 可滿足 | 保守的一遍就能到達。列出入口或替代選項，保留循環作為 UI 測例。 |
+| 模型中無法避開的循環 | 寬鬆的一遍仍留下一組互相等待的任務。即使把組外來源和所有可豁免的項目都算進去，組內每個任務仍不足 `k` 項。回報錯誤，列出路徑及各自尚缺的數量。 |
+| 待確認 | 結果取決於特定條件、互相衝突的版本、缺漏資料或尚未完成的分析。指出還缺什麼證據。 |
+
+在剩餘未滿足的依賴關係上重新計算 SCC，找出真正卡住的那一組。受牽連的下游任務要另外列出。即使圖中沒有循環，也可能有無法滿足的門檻。
+
+### 第一階段驗收測試
+
+| 測例 | 預期結果 |
+| --- | --- |
+| [#2844][quests-pr] 的 `3522 → 3522` 與 `4112 → 4112` | 回報兩筆自我參照。分別改用經確認的前置 3521 與 5891 後，兩筆警示都消失。 |
+| 正常任務鏈及衍生的反向連結 | 不產生循環。兩條路徑都看得到共用前置。 |
+| A 要求 B 或 C，B 要求 A，C 沒有前置 | 列出經由 C 的入口。改為兩者都要時，找出互相等待的兩個任務。自我參照即使有其他可行選項，也要回報結構問題。 |
+| 高嶺 [39386、39417][high]、斯陀頌恩谷地 [52068][storm1]、[52069][storm2]、昇靈堡 [58184、58185][bastion]、蒼藍高地 [66141、66557、70627][azure] | 保留四組循環。麵包屑讓任務鏈能繼續，不應回報為無法避開的循環。 |
+| [92106][mixed]、[72656][zero] 與 [90735][five] | 麵包屑即使已完成也只計一次。門檻零仍然有效。90735 需要七選五，四項不足，五項就夠。 |
+| [SoD 79536][library] 列出 16 項卻要求 20 項 | 即使 16 項都完成也要回報門檻錯誤。[來源註記][books]指出還缺書籍任務，正確門檻留給維護者確認。 |
+| 前置查不到、陣營資料互斥或未確認替代任務已完成 | 結果受影響時標為待確認。不同情境的選項不可混用。 |
+
+## 3. Parser 診斷報告
+
+報告應列出建置版本、開放階段、檢視方式、來源欄位、路徑、門檻、已計入的項目與尚缺數量。每項豁免都要註明依據。在 [#2844][quests-pr] 中，自我參照指出問題所在，維護者還要靠來源證據才能知道 3522 的前置應為 3521。
+
+由維護者確認關係是否正確。確認有誤時，另開變更修正來源，再重跑同一組檢查。合法循環保留下來測試 UI。證據不足時，記錄待確認事項並保持資料原狀。
+
+### Parser 關聯圖快照（Parser Graph Dump）
+
+除錯模式將 `.contrib/Debugging/Graph/<dbRootFolder>/<view>.json` 寫在[既有診斷輸出][debug]旁。即使沒有問題，也要包含**所選檢視方式的整張圖**。分析完成後立刻寫出，避免[處理錯誤導致匯出提前結束][export]而遺失證據。分析中斷時設 `complete` 為 false。分析完整仍可能發現錯誤。
+
+用扁平的節點與邊清單保留共用目標及自我參照。未解析的輸入另外存放。節點、邊、分量成員、分量與檢查結果都採固定排序，遇到相同鍵再依條件和來源位置排序。按此順序選出代表路徑。排序後才編排檔案內從零開始的邊索引。排除時間戳記與本機路徑。
+
+### 報告範例
+
+**任務 42 要求先完成自己** · 範例建置 · `prerequisites`
+
+任務 42 需要一項前置，循環外沒有可用來源。任務 43 也需要 42，屬於受影響的下游。修改資料前，先查證 42 的來源欄位。
+
+```mermaid
+flowchart LR
+    q42["任務 42"] -->|Prerequisite| q42
+```
+
+<details>
+<summary>供工具讀取的完整範例快照（JSON）</summary>
+
+```json
+{
+  "schemaVersion": 1,
+  "kind": "parserGraph",
+  "dbRootFolder": "Example",
+  "phase": "test",
+  "dataRevision": "example-1",
+  "view": "prerequisites",
+  "mode": "Full",
+  "complete": true,
+  "nodes": ["questID:42", "questID:43"],
+  "edges": [
+    {"from": "questID:42", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"},
+    {"from": "questID:43", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"}
+  ],
+  "requirements": [
+    {"quest": "questID:42", "k": 1, "inputs": [0], "exempt": []},
+    {"quest": "questID:43", "k": 1, "inputs": [1], "exempt": []}
+  ],
+  "unresolved": [],
+  "components": [["questID:42"], ["questID:43"]],
+  "findings": [{"severity": "error", "cycleEdges": [0], "deficit": 1}]
+}
+```
+
+</details>
+
+**驗收。** Markdown 報告用文字列出已確認的路徑。Mermaid 只畫出有問題的局部關係。任務 43 留在快照中。路徑過長或中斷時標明缺口，不自行補上一條閉合的邊。沒有發現問題時不畫圖。
+
+同一份資料分別關閉檢查、只開檢查、再開啟快照跑兩次。建置成功時，比對每次生成的 Lua 檔案清單與位元組。只有兩次除錯執行會寫出快照，兩份內容必須相同。若錯誤阻止匯出，確認除錯模式仍有問題發生時的圖，且既有資料庫檔案未變。
+
+[回到目錄](#目錄)
+
+## 4. Fill 與分支安全
+
+保留遊戲內既有的防護。完成任務檢查後，再離線驗證人工設定的停止位置。若能重現問題，先找出第一個不安全的操作，再決定遊戲內要加什麼檢查。開啟視窗時不應掃描整個資料庫。
+
+每個檢視方式只追蹤它實際會展開的關係，例如花費、獎勵、提供者、來源引用與符號查詢。在 [#2808][artifact-issue] 中，從 Restored Artifact 經過箱子、碎片、完好的文物與任務，可能再回到 Restored Artifact。回頭的獎勵應顯示為葉節點。最初的物品仍須顯示能買到什麼。
+
+### 現有三種防護的範圍
+
+| 防護 | 作用位置 | 限制 |
+| --- | --- | --- |
+| `skipFull` | [進入 Fill][entry] 時檢查該列與[上層路徑][parents]。[走訪時][guards]檢查目前這一列。 | 維護者必須在正確階段設定並保留旗標。脫離原路徑的副本可能失去保護。 |
+| `FillData.Included` | 每次 Fill 建立新表，避免重複處理[部分已取得內容的列][included]。 | 部分列不會登記。新的 Fill 從空表開始。 |
+| 祖先雜湊 | [`SkipFillingGroup`][guards] 沿原始 `parent` 連結比對雜湊。 | 上層路徑必須完整。兩種雜湊防護都依賴識別鍵正確匹配。 |
+
+[`CreateHash`][hash] 用於合併資料。`nomerge` 會在重算時加入計數器，[複製物件][clone]卻可能沿用快取值。繼承的難度也可能改變。同一場首領戰的生物清單 `{12, 345}` 與 `{123, 45}` 都會附加 `12345`。顯示名稱可能重複或不存在。合併規則與下方的節點識別規則應分開處理。
+
+### 離線驗證 `skipFull`
+
+針對每個檢視方式與階段建立有限模型。`V` 是展開狀態，`E` 是允許的步驟，`R` 是入口，`S` 是旗標實際阻止 Fill 的狀態。從已建立的列觀察旗標，涵蓋副本與回呼。另行定義哪些狀態必須停止（`requiredStop`）、哪些必須保持開放（`requiredOpen`）。單靠 Parser 快照無法得知這些規則。
+
+```text
+E_open = { (u, v) ∈ E | u ∉ S }
+H      = reachable(R, V, E_open)
+```
+
+只在模型中移除停止狀態的向外步驟，再對 H 計算 SCC。H 無環，就是人工停止位置能擋住所有可達循環的充要條件。每個 `requiredStop` 都必須在 S 中，每個 `requiredOpen` 都必須在 H 中可達且不屬於 S。通過檢查的有限模型中，每走一步，最長剩餘路徑都會縮短。只要每一步會結束且只排入有限工作，展開就會終止。
+
+```mermaid
+flowchart LR
+    R["入口"] --> B["B 必須保持開放"]
+    B --> A["A 有 skipFull"]
+    A -.->|blocked| B
+    B --> C["C"]
+    C --> B
+```
+
+擋住 A 之後仍有 `R → B → C → B`。在模型中試著擋住 C，讓 B 保持開放，重新檢查所有入口。逐一比對分量內所有邊與審核過的基準，因為單一路徑可能看不出新增的走法。
+
+- **人工防護有缺口**。只靠人工設定的停止位置仍有循環。列出從入口到循環的路徑與循環本身，再開啟兩種雜湊防護重播。
+- **失敗**。漏掉必要的停止位置、擋住必要路徑，或重播時在重複的實體上再次掛接子節點。
+- **未知**。缺少步驟、旗標未知或檢查中斷。
+
+### 修正展開行為時的規則
+
+| 概念 | 用途 |
+| --- | --- |
+| 節點識別（Node Identity） | 在目前分支比對「類型、ID、必要的變體」。任務目標用任務與索引區分，個別追蹤的 NPC 地點用 NPC 與任務區分。 |
+| 邊的類型（Edge Type） | 說明這一列從哪裡來。經過 `Cost`、`Reward` 回到同一物品時，物品的識別不變。 |
+| 展開狀態（Expansion State） | 結合識別、操作及相關條件來共用工作。每個等待結果的列仍須檢查各自的祖先。 |
+
+複製、掛接或排程子節點前，先檢查包含根節點的當前路徑。略過不合法的連結，或把合法的重複項目顯示為獨立的葉節點，不複製子樹。遞迴複製與 [`AssignChildren`][assign] 都要防止同一個 Lua table 在 `g` 的當前路徑重複出現，沒有識別鍵的標題也一樣。[巢狀任務鏈][nested]可能在 Fill 之外建立連結。另一條分支仍可顯示相同子節點。
+
+脫離原位置的副本與佇列中的工作都要保留顯示路徑。繼承的 [`sourceParent`][parent] 可能指向別處。每個請求都有自己的世代編號、深度上限與工作總額。跨幀累計嘗試、複製與重試。當幀時間用完就交還 Runner。總額耗盡時標明結果不完整，捨棄過期回呼。請求結束或取消時釋放引用。
+
+### Fill 驗收測試
+
+用 Lua 5.1 分別跑立即執行與排入佇列的測例。決定上限前，先量測建立的列數、排隊工作量、記憶體峰值及最長單幀時間。
+
+| 測例 | 預期結果 |
+| --- | --- |
+| 在測試副本移除必要的標題旗標 | 即使雜湊防護生效也能抓到遺漏。分別測試從上層走入及從標題下方另開 Fill。 |
+| [世界任務載入獎勵][reward] | 等待時停止，允許一次立即 Fill，加入獎勵前再次停止。各獎勵另行檢查。 |
+| 經由 Cost 與 Reward 走過 `A → B → A`，包含全新的 `nomerge` 副本 | 第一次回到 A 就停止。保留購買項目和回頭的獎勵葉節點。 |
+| 兩條路徑共用子節點或 API 查詢 | 保留兩條合法路徑，只停下形成循環的分支。重建後忽略舊結果。 |
+| 不同變體、重複標題或標題包含自己 | 保留相異的子節點。即使關閉 Parser 檢查，複製與設定上層連結都能終止。 |
+| 很深的鏈、很寬的無環圖或尚未建模的入口 | 額度用完就停止工作並清空佇列。遇到新入口時回報覆蓋範圍不完整。 |
+
+[回到目錄](#目錄)
+
+## 5. 未來的遊戲內追蹤
+
+**暫緩實作 `/att graph`。** 等到有實際事件無法用相符版本的資料與離線重播解釋，再評估錄製工具。以下指令與格式都是提案。Parser 檢查可以獨立運作。
+
+**執行期建立的循環**仍可能從 Parser 輸入與檢視規則預測。要確認**只有執行期才可能出現的循環**（Runtime-only Cycle），必須有一條必要的邊只能由遊戲現場的資料提供。要在遊戲內記錄同一條分支回到祖先的過程、客戶端版本、ATT 修訂版、設定，以及提供該邊的確切輸入，再核對同版的來源與衍生查詢。只有 API 呼叫、延遲回呼或不完整的快照，都不足以證實。
+
+查詢任務標題只會更新文字。[世界任務][world]可以在工作副本中加入或補充獎勵。若建置資料已有相同獎勵，只畫一條邊，並列兩份證據。
+
+### 建議的錄製與匯出方式
+
+- 即使沒有詳細錄製，也保留第一次停止的路徑並累計重複次數。只存放有大小限制的純量值。排除仍在使用的物件、玩家識別資訊、聊天、機密值與原始 API 回傳內容。
+- 開啟詳細錄製時才配置環形緩衝區。初期可測試 2,048 筆事件、10 份異常快照，每條儲存路徑最多 64 個節點。字串與總位元組數也要設限。記錄溢出數量，事件被覆寫時保留快照。錄製不改變顯示篩選。
+- 在 Fill 之外處理格式。獨立的 `AllTheThingsGraphDebug` SavedVariables 項目只暫存玩家主動儲存的最新一份 UTF-8 JSON 字串。離線讀取時只解析資料，不執行檔案。
+
+| 提議中的指令 | 效果 |
+| --- | --- |
+| `/att graph start` | 開始新的事件紀錄，保留異常快照。 |
+| `/att graph stop` | 凍結事件紀錄並維持防護。 |
+| `/att graph report` | 顯示可複製的摘要。 |
+| `/att graph export` | 顯示詳細純文字。 |
+| `/att graph export saved` | 暫存 JSON，重載介面或登出時寫入。 |
+| `/att graph clear` | 釋放紀錄與暫存匯出，保留 Session History。 |
+
+### 共用格式與模擬範例
+
+Parser 關聯圖快照與遊戲內追蹤（Runtime Graph Trace）共用格式版本、帶類型的節點識別鍵與有方向的邊。只有 `dbRootFolder`、`phase`、`dataRevision` 與 `view` 相符時，才用 `(from, type, to)` 比對。拒絕不支援的格式版本。建置版本未知或不相容時標為未確認。保留來源、條件和所有可能的匹配作為證據。檢查端點與索引是否有效。索引僅在各自的檔案內有意義。
+
+以下是 MiniList 的**模擬測例**。請求 5 在第 20 幀等待，第 22 幀由回呼 8 補上尚未解析的獎勵。
+
+```text
+ATT MiniList | 1 次循環 | 請求 5
+物品 7
+  Cost [ParserDB] -> 任務 42
+  Reward [GameAPI] -> 物品 7（已在這條路徑上）
+保留獎勵顯示。停止展開物品 7。
+```
+
+```mermaid
+flowchart LR
+    item["物品 7"] -->|Cost - ParserDB| quest["任務 42"]
+    quest -.->|Reward - GameAPI| item
+```
+
+<details>
+<summary>MiniList 檢視方式的快照提案（JSON）</summary>
+
+```json
+{
+  "schemaVersion": 1, "kind": "parserGraph",
+  "dbRootFolder": "Example", "phase": "test", "dataRevision": "example-1",
+  "view": "minilist", "mode": "Full", "complete": true,
+  "nodes": ["itemID:7", "questID:42"],
+  "edges": [
+    {"from": "itemID:7", "type": "Cost", "to": "questID:42", "origin": "ParserDB", "field": "cost"}
+  ],
+  "unresolved": [{"from": "questID:42", "type": "Reward"}],
+  "components": [["itemID:7"], ["questID:42"]],
+  "findings": []
+}
+```
+
+</details>
+
+<details>
+<summary>對應的遊戲內追蹤，包含模擬回呼（JSON）</summary>
+
+```json
+{
+  "schemaVersion": 1, "kind": "runtimeTrace",
+  "dbRootFolder": "Example", "phase": "test", "dataRevision": "example-1",
+  "view": "minilist", "complete": true, "droppedEvents": 0,
+  "attVersion": "example", "clientBuild": "test",
+  "nodes": ["itemID:7", "questID:42"],
+  "edges": [
+    {"from": "itemID:7", "type": "Cost", "to": "questID:42", "origin": "ParserDB"},
+    {"from": "questID:42", "type": "Reward", "to": "itemID:7", "origin": "GameAPI"}
+  ],
+  "requests": [
+    {"id": 5, "generation": 2, "root": "itemID:7", "window": "MiniList"}
+  ],
+  "events": [
+    {"seq": 1, "frame": 20, "request": 5, "node": "itemID:7",
+     "operation": "ExpandCosts", "decision": "expand"},
+    {"seq": 2, "frame": 20, "request": 5, "node": "questID:42",
+     "parentSeq": 1, "edge": 0, "operation": "LoadRewards", "decision": "wait", "callback": 8},
+    {"seq": 3, "frame": 22, "request": 5, "node": "itemID:7",
+     "parentSeq": 2, "edge": 1, "operation": "ExpandCosts", "decision": "leaf",
+     "callback": 8, "reason": "cycle", "ancestorSeq": 1}
+  ],
+  "incidents": [
+    {"request": 5, "reason": "cycle", "decision": "leaf", "count": 1,
+     "pathEdges": [0, 1], "ancestorDepth": 0, "truncated": false}
+  ]
+}
+```
+
+</details>
+
+**驗收。** 在同一個請求內沿著 `parentSeq` 回溯。根事件被覆寫時，異常快照的 `pathEdges` 仍保留路徑。以 `droppedEvents` 記錄遺失數量，縮短路徑時標示 `truncated`，有任何遺失就把 `complete` 設為 false。明確標出缺口。即使追蹤完整，也只涵蓋錄到的請求。未開啟詳細錄製時省略 `events`。
+
+確認純文字與 JSON 一致，重新排序邊並更新索引後仍能比對，修訂版不符時則不自動匹配。只查詢標題不會新增邊。清除追蹤後必須釋放儲存空間。
+
+[回到目錄](#目錄)
+
+[pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2846
+[integrity]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.Processing.cs#L490-L508
+[references]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.Processing.cs#L4610-L4630
+[ids]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/lib/Table.lua#L20-L45
+[reverse]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.Processing.cs#L2529-L2536
+[tarjan]: https://epubs.siam.org/doi/abs/10.1137/0201010
+[missing]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L2087-L2122
+[threshold]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.cs#L1526-L1528
+[mixed]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Holidays.lua#L8385-L8400
+[diagnostic]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L1028-L1046
+[alternate]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L2048-L2058
+[tracking]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L2066-L2086
+[chain]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L3143-L3177
+[quests-pr]: https://github.com/ATTWoWAddon/AllTheThings/pull/2844
+[high]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L79203-L79204
+[storm1]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L91823
+[storm2]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L91867
+[bastion]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L106061-L106079
+[azure]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L120946-L120966
+[zero]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L121181
+[five]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/Standard/Categories/Zones.lua#L142590
+[library]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/db/VanillaSOD/Categories/SeasonOfDiscovery.lua#L120
+[books]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/.db/season%20of%20discovery/Season%20of%20Discovery.lua#L837-L862
+[debug]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Framework/Framework.cs#L3828-L3839
+[export]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/.contrib/src/Parser/Program.cs#L805-L822
+[artifact-issue]: https://github.com/ATTWoWAddon/AllTheThings/issues/2808
+[entry]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Modules/Fill.lua#L705-L725
+[parents]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/base.lua#L280-L286
+[guards]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Modules/Fill.lua#L555-L577
+[included]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Modules/Fill.lua#L511-L524
+[hash]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/base.lua#L69-L123
+[clone]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/base.lua#L588-L614
+[assign]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/base.lua#L154-L167
+[nested]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L3452-L3505
+[parent]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/base.lua#L135-L138
+[reward]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/Classes/Quests.lua#L3767-L3791
+[world]: https://github.com/ATTWoWAddon/AllTheThings/blob/bc02c7515242fd7a4aa7af406eff99b789809611/src/UI/Windows/World%20Quests.lua#L34-L50
