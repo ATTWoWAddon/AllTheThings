@@ -209,6 +209,7 @@ root(ROOTS.ExpansionFeatures,
 						modID = 3,	-- This will inherently apply to all items within.
 						groups = {
 							e(2213, {	-- Doom's Howl [Warfront]
+								journalEncounterID = 2213,	-- Doom's Howl
 								creatureID = 138122,	-- Doom's Howl
 								questID = 52847,	-- Doom's Howl (WQ)
 								coord = { 37.8, 40.2, ARATHI_HIGHLANDS },
@@ -232,6 +233,7 @@ root(ROOTS.ExpansionFeatures,
 								},
 							}),
 							e(2212, {	-- The Lion's Roar [Warfront]
+								journalEncounterID = 2212,	-- The Lion's Roar
 								creatureID = 137374,	-- The Lion's Roar
 								questID = 52848,	-- The Lion's Roar (WQ)
 								coord = { 35.5, 38.9, ARATHI_HIGHLANDS },

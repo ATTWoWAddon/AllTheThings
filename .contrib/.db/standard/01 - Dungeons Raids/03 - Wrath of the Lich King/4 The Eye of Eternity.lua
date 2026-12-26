@@ -43,6 +43,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					}),
 				}),
 				e(1617, {	-- Malygos
+					-- #if RETAIL
+					journalEncounterID = 1617,	-- Malygos
+					-- #endif
 					creatureID = 28859,	-- Malygos
 					groups = {
 						ach(1869),	-- A Poke in the Eye (10 player)

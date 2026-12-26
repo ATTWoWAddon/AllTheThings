@@ -18780,7 +18780,7 @@ follower(1184,{u=5}),
 follower(1185,{u=5})}),
 m(62,{awp=80100,cr=141489,icon=236739,zoneTextArtIDs={1176},petBattleLvl=3,petBattleLvl=3,lvl=5,g={
 h(-61,{isRaid=1,g={
-e(2345,{coords=620414703597,isRaid=1,isWeekly=1,isWorldQuest=1,npcID=148295,questID=54895,r=2,g={
+e(2345,{coords=620414703597,isRaid=1,isWeekly=1,isWorldQuest=1,journalEncounterID=2345,npcID=148295,questID=54895,r=2,g={
 s(103037,166695,{b=1,f=7,loc=40,lvl=50,modID=3,r=2}),
 s(103025,166687,{b=1,f=5,loc=40,lvl=50,modID=3,r=2}),
 s(103031,166691,{b=1,f=6,loc=41,lvl=50,modID=3,r=2}),
@@ -18792,7 +18792,7 @@ s(103041,166698,{b=1,f=7,loc=47,lvl=50,modID=3,r=2}),
 i(161417,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278267}),
 i(161415,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278248}),
 i(161413,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278231})}}),
-e(2329,{coords=620414003590,isRaid=1,isWeekly=1,isWorldQuest=1,npcID=144946,questID=54896,r=1,g={
+e(2329,{coords=620414003590,isRaid=1,isWeekly=1,isWorldQuest=1,journalEncounterID=2329,npcID=144946,questID=54896,r=1,g={
 s(103038,166696,{b=1,f=7,loc=40,lvl=50,modID=3,r=1}),
 s(103026,166688,{b=1,f=5,loc=40,lvl=50,modID=3,r=1}),
 s(103032,166692,{b=1,f=6,loc=41,lvl=50,modID=3,r=1}),
@@ -19642,7 +19642,7 @@ crit(21452,{achID=6612,id=5,pb=1}),
 crit(21536,{achID=6560,id=8,pb=1})}})}}),
 m(14,{cr=141649,icon=236712,zoneTextArtIDs={1137},petBattleLvl=7,lvl=10,g={
 h(-61,{isRaid=1,g={
-e(2213,{coords=140378004020,isRaid=1,isWeekly=1,npcID=138122,questID=52847,r=2,g={
+e(2213,{coords=140378004020,isRaid=1,isWeekly=1,journalEncounterID=2213,npcID=138122,questID=52847,r=2,g={
 r(278411,{b=1,itemID=163195,lvl=10,requireSkill=202,skillID=2499}),
 toy(163828,{b=1}),
 s(97398,161464,{b=1,f=6,loc=40,lvl=50,modID=3,r=2}),
@@ -19656,7 +19656,7 @@ s(97405,161467,{b=1,f=5,loc=42,lvl=50,modID=3,r=2}),
 i(161472,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278815}),
 i(161473,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278806}),
 i(161474,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278819})}}),
-e(2212,{coords=140355003890,isRaid=1,isWeekly=1,npcID=137374,questID=52848,r=1,g={
+e(2212,{coords=140355003890,isRaid=1,isWeekly=1,journalEncounterID=2212,npcID=137374,questID=52848,r=1,g={
 r(278411,{b=1,itemID=163195,lvl=10,requireSkill=202,skillID=2499}),
 toy(163829,{b=1}),
 s(97384,161455,{b=1,f=4,loc=40,lvl=50,modID=3,r=1}),
@@ -20931,7 +20931,7 @@ i(174768,{b=1,cost={{"i",174758,6}},spellID=316387}),
 i(174758,{b=1,spellID=316373})})}}),
 m(1527,{awp=80300,cr=162419,icon=3196264,lvl=50,petBattleLvl=25,g={
 h(-61,{isRaid=1,g={
-e(2381,{coords=15270457001610,isRaid=1,isWeekly=1,npcID=160970,questID=55466,g={
+e(2381,{coords=15270457001610,isRaid=1,isWeekly=1,journalEncounterID=2381,npcID=160970,questID=55466,g={
 s(108510,174258,{b=1,f=7,loc=40,lvl=50}),
 s(108478,174250,{b=1,f=6,loc=40,lvl=50}),
 s(108426,174237,{b=1,f=4,loc=46,lvl=50}),
@@ -21390,7 +21390,7 @@ i(173376,{f=55,spellID=311647}),
 i(173377,{b=1,f=55,spellID=311647})})}}),
 m(1530,{awp=80300,cr=163463,icon=3196265,lvl=50,maps={1579},petBattleLvl=24,g={
 h(-61,{isRaid=1,g={
-e(2378,{coords=15300059005640,isRaid=1,isWeekly=1,npcID=154638,questID=58705,g={
+e(2378,{coords=15300059005640,isRaid=1,isWeekly=1,journalEncounterID=2378,npcID=154638,questID=58705,g={
 s(108450,174243,{b=1,f=5,loc=40,lvl=50}),
 s(108414,174234,{b=1,f=4,loc=40,lvl=50}),
 s(108534,174264,{b=1,f=7,loc=46,lvl=50}),

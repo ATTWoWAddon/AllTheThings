@@ -18,6 +18,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[KRYSTALLUS] = 604,	-- Krystallus
+	[MAIDEN_OF_GRIEF] = 605,	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = 606,	-- Tribunal of Ages
+	[SJONNIR] = 607,	-- Sjonnir the Ironshaper
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

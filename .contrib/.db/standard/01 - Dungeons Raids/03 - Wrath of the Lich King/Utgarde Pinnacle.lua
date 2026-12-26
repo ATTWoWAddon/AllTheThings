@@ -21,6 +21,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[SVALA] = 641,	-- Svala Sorrowgrave
+	[GORTOK] = 642,	-- Gortok Palehoof
+	[SKADI] = 643,	-- Skadi the Ruthless
+	[YMIRON] = 644,	-- King Ymiron
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

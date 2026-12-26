@@ -18,6 +18,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[MEATHOOK] = 611,	-- Meathook
+	[SALRAMM] = 612,	-- Salramm the Fleshcrafter
+	[CHRONOLORD] = 613,	-- Chrono-Lord Epoch
+	[MALGANIS] = 614,	-- Mal'Ganis
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

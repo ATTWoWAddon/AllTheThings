@@ -21,6 +21,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[EMBERDAWN] = 2655,	-- Emberdawn
+	[DUO] = 2656,	-- Derelict Duo
+	[KROLUK] = 2657,	-- Commander Kroluk
+	[HEART] = 2658,	-- The Restless Heart
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

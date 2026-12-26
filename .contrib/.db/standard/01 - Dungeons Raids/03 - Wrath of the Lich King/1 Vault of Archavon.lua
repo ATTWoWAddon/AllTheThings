@@ -48,6 +48,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_THREE, e(1599, {	-- Koralon the Flame Watcher
+					-- #if RETAIL
+					journalEncounterID = 1599,	-- Koralon the Flame Watcher
+					-- #endif
 					creatureID = 35013,
 					timeline = { ADDED_3_2_0 },
 					groups = {
@@ -216,6 +219,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_TWO, e(1598, {	-- Emalon the Storm Watcher
+					-- #if RETAIL
+					journalEncounterID = 1598,	-- Emalon the Storm Watcher
+					-- #endif
 					creatureID = 33993,
 					timeline = { ADDED_3_1_0 },
 					groups = {
@@ -339,6 +345,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_FOUR, e(1600, {	-- Toravon the Ice Watcher
+					-- #if RETAIL
+					journalEncounterID = 1600,	-- Toravon the Ice Watcher
+					-- #endif
 					creatureID = 38433,
 					timeline = { ADDED_3_3_2 },
 					groups = {
@@ -463,6 +472,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				e(1597, {	-- Archavon the Stone Watcher
+					-- #if RETAIL
+					journalEncounterID = 1597,	-- Archavon the Stone Watcher
+					-- #endif
 					creatureID = 31125,
 					groups = {
 						ach(1722),	-- Archavon the Stone Watcher (10 player)

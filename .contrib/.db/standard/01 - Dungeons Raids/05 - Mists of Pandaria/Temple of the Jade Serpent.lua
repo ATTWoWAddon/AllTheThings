@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[SHA_OF_DOUBT] = 335,	-- Sha of Doubt
+	[LIU_FLAMEHEART] = 658,	-- Liu Flameheart
+	[STONESTEP] = 664,	-- Lorewalker Stonestep
+	[WISE_MARI] = 672,	-- Wise Mari
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

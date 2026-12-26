@@ -34,6 +34,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2471, {	-- Hackclaw's War-Band
+					journalEncounterID = 2471,	-- Hackclaw's War-Band
 					crs = {
 						186124,	-- Gashtooth
 						186122,	-- Rira Hackclaw
@@ -48,6 +49,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2473, {	-- Treemouth
+					journalEncounterID = 2473,	-- Treemouth
 					crs = { 186120 },	-- Treemouth
 					groups = {
 						i(193654),	-- Ancient Rotwalkers
@@ -60,6 +62,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2472, {	-- Gutshot
+					journalEncounterID = 2472,	-- Gutshot
 					crs = { 186116 },	-- Gutshot
 					groups = {
 						i(193667),	-- Boastful Stalker's Epaulets
@@ -70,6 +73,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2474, {	-- Decatriarch Wratheye
+					journalEncounterID = 2474,	-- Decatriarch Wratheye
 					crs = { 186121 },	-- Decatriarch Wratheye
 					groups = {
 						ach(16255),	-- Brackenhide Hollow

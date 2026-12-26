@@ -36,6 +36,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2509, {	-- Vexamus
+					journalEncounterID = 2509,	-- Vexamus
 					crs = {
 						189668,	-- Professor Maxdormu
 						195416,	-- Magic Book
@@ -49,6 +50,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2512, {	-- Overgrown Ancient
+					journalEncounterID = 2512,	-- Overgrown Ancient
 					crs = { 196482 },	-- Overgrown Ancient
 					groups = {
 						i(193716),	-- Algeth'ar Hedgecleaver
@@ -60,6 +62,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2495, {	-- Crawth
+					journalEncounterID = 2495,	-- Crawth
 					crs = { 191736 },	-- Crawth
 					groups = {
 						i(193722),	-- Azure Belt of Competition
@@ -71,6 +74,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2514, {	-- Echo of Doragosa
+					journalEncounterID = 2514,	-- Echo of Doragosa
 					crs = { 190609 },	-- Echo of Doragosa
 					groups = {
 						ach(16269),	-- Algeth'ar Academy

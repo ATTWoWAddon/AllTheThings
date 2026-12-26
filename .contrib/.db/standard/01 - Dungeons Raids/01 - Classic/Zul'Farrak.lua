@@ -329,6 +329,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(485, {	-- Theka the Martyr
+				-- #if AFTER MOP
+				journalEncounterID = 485,	-- Theka the Martyr
+				-- #endif
 				creatureID = 7272,
 				groups = {
 					i(10660),	-- First Mosh'aru Tablet
@@ -338,6 +341,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(484, {	-- Antu'sul
+				-- #if AFTER MOP
+				journalEncounterID = 484,	-- Antu'sul
+				-- #endif
 				creatureID = 8127,
 				groups = {
 					i(9379),	-- Sang'thraze the Deflector
@@ -347,6 +353,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(486, {	-- Witch Doctor Zum'rah
+				-- #if AFTER MOP
+				journalEncounterID = 486,	-- Witch Doctor Zum'rah
+				-- #endif
 				creatureID = 7271,
 				groups = {
 					i(18082),	-- Zum'rah's Vexing Cane
@@ -367,6 +376,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(487, {	-- Nekrum & Sezzi'ziz
+				-- #if AFTER MOP
+				journalEncounterID = 487,	-- Nekrum & Sezz'ziz
+				-- #endif
 				-- #if AFTER MOP
 				crs = {
 					7796,	-- Nekrum Gutchewer
@@ -416,6 +428,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				description = "He's linked to Chief Ukorz Sandscalp, and both are immune to CC. It's generally preferred to kill Ruuzlu first, however.",
 			}),
 			e(489, {	-- Chief Ukorz Sandscalp
+				-- #if AFTER MOP
+				journalEncounterID = 489,	-- Chief Ukorz Sandscalp
+				-- #endif
 				creatureID = 7267,
 				groups = {
 					ach(639),	-- Zul'Farrak
@@ -440,6 +455,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(10661),	-- Second Mosh'aru Tablet
 			}),
 			e(483, {	-- Gahz'rilla
+				-- #if AFTER MOP
+				journalEncounterID = 483,	-- Gahz'rilla
+				-- #endif
 				creatureID = 7273,
 				-- #if BEFORE 3.0.8
 				description = "Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",

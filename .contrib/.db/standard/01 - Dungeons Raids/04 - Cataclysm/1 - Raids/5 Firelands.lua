@@ -468,6 +468,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					}),
 				}),
 				e(192, {	-- Beth'tilac
+					journalEncounterID = 192,	-- Beth'tilac
 					creatureID = 52498,
 					groups = {
 						ach(5821),	-- Death from Above
@@ -505,6 +506,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(193, {	-- Lord Rhyolith
+					journalEncounterID = 193,	-- Lord Rhyolith
 					creatureID = 52558,
 					groups = {
 						ach(5810),	-- Not an Ambi-Turner
@@ -525,6 +527,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(194, {	-- Alysrazor
+					journalEncounterID = 194,	-- Alysrazor
 					creatureID = 52530,
 					groups = {
 						ach(5813, {	-- Do a Barrel Roll!
@@ -551,6 +554,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(195, {	-- Shannox
+					journalEncounterID = 195,	-- Shannox
 					creatureID = 53691,
 					groups = {
 						ach(5829, {	-- Bucket List
@@ -581,6 +585,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(196, {	-- Baleroc, the Gatekeeper
+					journalEncounterID = 196,	-- Baleroc, the Gatekeeper
 					creatureID = 53494,
 					groups = {
 						ach(5830),	-- Share the Pain
@@ -590,6 +595,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(197, {	-- Majordomo Staghelm
+					journalEncounterID = 197,	-- Majordomo Staghelm
 					creatureID = 52571,
 					groups = {
 						ach(5799, {	-- Only the Penitent...
@@ -604,6 +610,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(198, {	-- Ragnaros
+					journalEncounterID = 198,	-- Ragnaros
 					creatureID = 52409,
 					groups = {
 						ach(5855),	-- Ragnar-O's

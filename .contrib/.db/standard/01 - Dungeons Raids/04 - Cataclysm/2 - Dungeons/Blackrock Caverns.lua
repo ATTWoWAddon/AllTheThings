@@ -20,6 +20,13 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[ROMOGG] = 105,	-- Rom'ogg Bonecrusher
+	[CORLA] = 106,	-- Corla, Herald of Twilight
+	[KARSH] = 107,	-- Karsh Steelbender
+	[BEAUTY] = 108,	-- Beauty
+	[OBSIDIUS] = 109,	-- Ascendant Lord Obsidius
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

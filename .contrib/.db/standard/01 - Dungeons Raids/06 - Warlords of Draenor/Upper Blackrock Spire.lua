@@ -49,6 +49,13 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[OREBENDER] = 1226,	-- Orebender Gor'ashan
+	[KYRAK] = 1227,	-- Kyrak
+	[THARBECK] = 1228,	-- Commander Tharbek
+	[RAGEWING] = 1229,	-- Ragewing the Untamed
+	[ZAELA] = 1234,	-- Warlord Zaela
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 

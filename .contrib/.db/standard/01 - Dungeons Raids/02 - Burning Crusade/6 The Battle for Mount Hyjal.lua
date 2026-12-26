@@ -997,6 +997,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				i(32897),	-- Mark of the Illidari
 			}),
 			e(1577, {	-- Rage Winterchill
+				-- #if RETAIL
+				journalEncounterID = 1577,	-- Rage Winterchill
+				-- #endif
 				creatureID = 17767,
 				groups = {
 					i(30865),	-- Tracker's Blade
@@ -1015,6 +1018,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1578, {	-- Anetheron
+				-- #if RETAIL
+				journalEncounterID = 1578,	-- Anetheron
+				-- #endif
 				creatureID = 17808,
 				groups = {
 					i(122111, {	-- Stinkrot (PET!)
@@ -1035,6 +1041,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1579, {	-- Kaz'rogal
+				-- #if RETAIL
+				journalEncounterID = 1579,	-- Kaz'rogal
+				-- #endif
 				creatureID = 17888,
 				groups = {
 					i(30918),	-- Hammer of Atonement
@@ -1052,6 +1061,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1580, {	-- Azgalor
+				-- #if RETAIL
+				journalEncounterID = 1580,	-- Azgalor
+				-- #endif
 				creatureID = 17842,
 				groups = {
 					i(122105, {	-- Grotesque (PET!)
@@ -1075,6 +1087,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1581, {	-- Archimonde
+				-- #if RETAIL
+				journalEncounterID = 1581,	-- Archimonde
+				-- #endif
 				creatureID = 17968,
 				groups = {
 					ach(695, {	-- The Battle for Mount Hyjal

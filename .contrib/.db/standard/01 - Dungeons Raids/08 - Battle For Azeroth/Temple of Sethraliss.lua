@@ -104,6 +104,12 @@ local AzewrongLoot = {
 -- end
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[Encounters.ADDERIS_ASPIX] = 2142,	-- Adderis and Aspix
+	[Encounters.MEREKTHA] = 2143,	-- Merektha
+	[Encounters.GALVAZZT] = 2144,	-- Galvazzt
+	[Encounters.AVATAR] = 2145,	-- Avatar of Sethraliss
+}
 local Boss, BossOnly, Difficulty, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.ZoneDrops
 

@@ -19,6 +19,13 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[KELESETH] = 638,	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = 639,	-- Skarvald & Dalronn
+	[INGVAR] = 640,	-- Ingvar the Plunderer
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

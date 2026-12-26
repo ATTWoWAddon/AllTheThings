@@ -48,6 +48,12 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[SADANA] = 1139,	-- Sadana Bloodfury
+	[NHALLISH] = 1168,	-- Nhallish
+	[BONEMAW] = 1140,	-- Bonemaw
+	[NERZHUL] = 1160,	-- Ner'zhul
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 

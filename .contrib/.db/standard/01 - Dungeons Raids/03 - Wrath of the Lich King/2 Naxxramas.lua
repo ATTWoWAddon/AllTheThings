@@ -99,6 +99,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		-- #endif
 		n(NAXX_ARACHNID_QUARTER, {
 			e(1601, {	-- Anub'Rehkan
+				-- #if RETAIL
+				journalEncounterID = 1601,	-- Anub'Rekhan
+				-- #endif
 				creatureID = 15956,	-- Anub'Rekhan
 				lore = "Anub'Rekhan, one of the finest Spider Lords of Azjol'Nerub, was brought under control of the Scourge when he and his commander, Anub'Arak, were finally defeated by the Lich King many years ago. It is said he was the most loyal of Anub'Arak's commanders.",
 				groups = {
@@ -112,6 +115,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1602, {	-- Grand Widow Faerlina
+				-- #if RETAIL
+				journalEncounterID = 1602,	-- Grand Widow Faerlina
+				-- #endif
 				creatureID = 15953,	-- Grand Widow Faerlina
 				lore = "A botanist in life, breeder and caretaker of arachnids in death, she oversees the spider wing, developing the most potent of poisons for the Lich King.",
 				groups = {
@@ -133,6 +139,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1603, {	-- Maexxna
+				-- #if RETAIL
+				journalEncounterID = 1603,	-- Maexxna
+				-- #endif
 				creatureID = 15952,	-- Maexxna
 				lore = "Born deep within the mountains of Northrend many ages ago, she was captured within the dread citadel Naxxramas, where she gives birth to her brood, feeding them the corpses of all who dare venture too deeply into Naxxramas.",
 				groups = {
@@ -149,6 +158,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_PLAGUE_QUARTER, {
 			e(1604, {	-- Noth the Plaguebringer
+				-- #if RETAIL
+				journalEncounterID = 1604,	-- Noth the Plaguebringer
+				-- #endif
 				creatureID = 15954,	-- Noth the Plaguebringer
 				lore = "Responsible for the creation of the process that distills the souls of the living and places them within the cold cage of undeath, Noth was observed to be refining this process even now.",
 				groups = {
@@ -162,6 +174,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1605, {	-- Heigan the Unclean
+				-- #if RETAIL
+				journalEncounterID = 1605,	-- Heigan the Unclean
+				-- #endif
 				creatureID = 15936,	-- Heigan the Unclean
 				lore = "The mastermind behind the plague cauldrons that turned the wilderness of Azeroth into the Plaguelands. It is said that Heigan has rigged the very walls and floors of Naxxramas itself with a vast array of traps, which he can trigger at will.",
 				groups = {
@@ -183,6 +198,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1606, {	-- Loatheb
+				-- #if RETAIL
+				journalEncounterID = 1606,	-- Loatheb
+				-- #endif
 				creatureID = 16011,	-- Loatheb
 				lore = "The hideous result of fusing the living plague of the Plaguelands with the bog beasts of Azeroth, Loatheb is said to control the power of healing itself.",
 				groups = {
@@ -206,6 +224,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_MILITARY_QUARTER, {
 			e(1607, {	-- Instructor Razuvious
+				-- #if RETAIL
+				journalEncounterID = 1607,	-- Instructor Razuvious
+				-- #endif
 				creatureID = 16061,	-- Instructor Razuvious
 				lore = "Kel'Thuzad's appointed trainer of all death knights. It is said that his own technique is so potent, only a disciple of his could possibly withstand his might.",
 				groups = {
@@ -226,6 +247,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1608, {	-- Gothik the Harvester
+				-- #if RETAIL
+				journalEncounterID = 1608,	-- Gothik the Harvester
+				-- #endif
 				creatureID = 16060,	-- Gothik the Harvester
 				lore = "A master of necromancy and conjuration, Gothik is said to be able to beckon forth legions of the undead at a moment's notice. It is with his guidance that even the weakest of Death Knights can raise the dead.",
 				groups = {
@@ -246,6 +270,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1609, {	-- The Four Horsemen
+				-- #if RETAIL
+				journalEncounterID = 1609,	-- The Four Horsemen
+				-- #endif
 				crs = {
 					30549,	-- Baron Rivendare
 					16064,	-- Thane Korth'azz
@@ -264,6 +291,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_CONSTRUCT_QUARTER, {
 			e(1610, {	-- Patchwerk
+				-- #if RETAIL
+				journalEncounterID = 1610,	-- Patchwerk
+				-- #endif
 				creatureID = 16028,	-- Patchwerk
 				lore = "When word of his existence first reached the ears of the Brotherhood, none believed the tales of an abomination with such immense speed and strength. Fewer still believed it when he fell the first time... Patchwerk want to play!",
 				groups = {
@@ -278,6 +308,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1611, {	-- Grobbulus
+				-- #if RETAIL
+				journalEncounterID = 1611,	-- Grobbulus
+				-- #endif
 				creatureID = 15931,	-- Grobbulus
 				lore = "The first of what was to be an army of flesh giants. It carried the plague slime of Naxxramas within its body, injecting the living ooze into the bodies of its foe. The recipient of this foul injection would usually flee to his allies, bringing them down with him.",
 				groups = {
@@ -298,6 +331,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1612, {	-- Gluth
+				-- #if RETAIL
+				journalEncounterID = 1612,	-- Gluth
+				-- #endif
 				creatureID = 15932,	-- Gluth
 				lore = "The foul plague-dog of Naxxramas, was said to have an appetite so voracious that even the living were not enough to satisfy his hunger. Feugen was said to feed him an army of zombies daily, recycling the remains of undead too weak to use in combat.",
 				groups = {
@@ -318,6 +354,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1613, {	-- Thaddius
+				-- #if RETAIL
+				journalEncounterID = 1613,	-- Thaddius
+				-- #endif
 				creatureID = 15928,	-- Thaddius
 				lore = "Built from the flesh of women and children, it is said that their souls are fused together - eternally bound within that foul prison of flesh.",
 				groups = {
@@ -335,6 +374,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_UPPER_NECROPOLIS, {
 			e(1614, {	-- Sapphiron
+				-- #if RETAIL
+				journalEncounterID = 1614,	-- Sapphiron
+				-- #endif
 				creatureID = 15989,	-- Sapphiron
 				lore = "Once a noble blue dragon within the mountains of Northrend, Sapphiron was slain by Arthas during his campaign through the frozen north. Resurrected to serve him, Sapphiron guards Kel'Thuzad's lair eternally, awaiting those who would dare trespass upon his master.",
 				groups = {
@@ -352,6 +394,9 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1615, {	-- Kel'Thuzad
+				-- #if RETAIL
+				journalEncounterID = 1615,	-- Kel'Thuzad
+				-- #endif
 				creatureID = 15990,	-- Kel'Thuzad
 				lore = "He serves the Lich King without question, a necromancer of great prowess in life, turned to a master of necromancy after his death. It is said he is the most loyal of the Lich King's subjects.",
 				groups = {

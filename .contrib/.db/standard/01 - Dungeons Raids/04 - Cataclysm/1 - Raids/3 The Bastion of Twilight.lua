@@ -55,12 +55,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				e(156, {	-- Halfus Wyrmbreaker
+					journalEncounterID = 156,	-- Halfus Wyrmbreaker
 					creatureID = 44600,
 					groups = {
 						ach(5300),	-- The Only Escape
 					},
 				}),
 				e(157, {	-- Theralion and Valiona
+					journalEncounterID = 157,	-- Theralion and Valiona
 					crs = {
 						45992,	-- Valiona
 						45993,	-- Theralion
@@ -78,6 +80,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(158, {	-- Ascendant Council
+					journalEncounterID = 158,	-- Ascendant Council
 					crs = {
 						43735,	-- Elementium Monstrosity
 						43686,	-- Ignacious
@@ -93,6 +96,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(167, {	-- Cho'gall
+					journalEncounterID = 167,	-- Cho'gall
 					creatureID = 43324,
 					groups = {
 						ach(5312),	-- The Abyss Will Gaze Back Into You
@@ -285,6 +289,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(168, {	-- Sinestra
+					journalEncounterID = 168,	-- Sinestra
 					creatureID = 45213,
 					-- #if AFTER 6.0.3
 					description = "This encounter can be buggy to solo. Stand in Sinestra's melee range, only leave for attacking the Pulsing Twilight Eggs when Sinestra have removed their damage protection.",

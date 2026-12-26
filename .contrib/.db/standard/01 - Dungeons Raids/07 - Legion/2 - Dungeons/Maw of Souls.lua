@@ -38,6 +38,11 @@ local EncounterToLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[YMIRON] = 1502,	-- Ymiron, the Fallen King
+	[HARBARON] = 1512,	-- Harbaron
+	[HELYA] = 1663,	-- Helya
+}
 local Boss, BossOnly, Difficulty =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

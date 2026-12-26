@@ -99,6 +99,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				}),
 			}),
 			e(1591, {	-- Kalecgos
+				-- #if RETAIL
+				journalEncounterID = 1591,	-- Kalecgos
+				-- #endif
 				crs = {
 					24850,	-- Kalecgos
 					24892,	-- Sathrovarr the Corruptor
@@ -123,6 +126,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1592, {	-- Brutallus
+				-- #if RETAIL
+				journalEncounterID = 1592,	-- Brutallus
+				-- #endif
 				creatureID = 24882,
 				groups = {
 					i(122113, {	-- Sunblade Micro-Defender (PET!)
@@ -146,6 +152,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1593, {	-- Felmyst
+				-- #if RETAIL
+				journalEncounterID = 1593,	-- Felmyst
+				-- #endif
 				creatureID = 25038,
 				groups = {
 					i(34856, {	-- Boots of the Forgotten Conqueror
@@ -166,6 +175,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1594, {	-- The Eredar Twins
+				-- #if RETAIL
+				journalEncounterID = 1594,	-- The Eredar Twins
+				-- #endif
 				crs = {
 					25165,	-- Sacrolash
 					25166,	-- Alythess
@@ -225,6 +237,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1595, {	-- M'uru
+				-- #if RETAIL
+				journalEncounterID = 1595,	-- M'uru
+				-- #endif
 				crs = {
 					25840,	-- Entropius
 					25741,	-- M'uru
@@ -260,6 +275,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1596, {	-- Kil'jaeden
+				-- #if RETAIL
+				journalEncounterID = 1596,	-- Kil'jaeden
+				-- #endif
 				creatureID = 25315,
 				groups = {
 					ach(698, {	-- Sunwell Plateau

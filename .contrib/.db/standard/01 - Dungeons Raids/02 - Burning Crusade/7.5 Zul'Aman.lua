@@ -226,6 +226,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					}),
 				}),
 				e(186, {	-- Akil'zon
+					_drop = { "journalEncounterID" },	-- The journal lists the Cataclysm dungeon only.
 					creatureID = 23574,
 					groups = {
 						i(33214),	-- Akil'zon's Talonblade
@@ -238,6 +239,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(187, {	-- Nalorakk
+					_drop = { "journalEncounterID" },	-- The journal lists the Cataclysm dungeon only.
 					creatureID = 23576,
 					groups = {
 						i(33640),	-- Fury
@@ -253,6 +255,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(188, {	-- Jan'alai
+					_drop = { "journalEncounterID" },	-- The journal lists the Cataclysm dungeon only.
 					creatureID = 23578,
 					groups = {
 						i(33354),	-- Wub's Cursed Hexblade
@@ -265,6 +268,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(189, {	-- Halazzi
+					_drop = { "journalEncounterID" },	-- The journal lists the Cataclysm dungeon only.
 					creatureID = 23577,
 					groups = {
 						i(33297),	-- The Savage's Choker
@@ -277,6 +281,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(190, {	-- Hex Lord Malacrass
+					_drop = { "journalEncounterID" },	-- The journal lists the Cataclysm dungeon only.
 					creatureID = 24239,
 					groups = {
 						i(33389),	-- Dagger of Bad Mojo
@@ -296,6 +301,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(191, {	-- Zul'jin [Old ID: 23863, they reused it for Daakara in the Cata remake]
+					_drop = { "journalEncounterID" },	-- The journal lists the Cataclysm dungeon only.
 					crs = {
 						-- #if AFTER BFA
 						130255,	-- NEW ID from BFA

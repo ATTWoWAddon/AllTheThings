@@ -30,6 +30,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			-- #endif
 			e(1564, {	-- High King Maulgar
+				-- #if RETAIL
+				journalEncounterID = 1564,	-- High King Maulgar
+				-- #endif
 				creatureID = 18831,
 				groups = {
 					i(29763, {	-- Pauldrons of the Fallen Champion
@@ -50,6 +53,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1565, {	-- Gruul the Dragonkiller
+				-- #if RETAIL
+				journalEncounterID = 1565,	-- Gruul the Dragonkiller
+				-- #endif
 				creatureID = 19044,
 				groups = {
 					ach(692, {	-- Gruul's Lair

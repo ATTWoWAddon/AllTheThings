@@ -687,6 +687,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				-- #endif
 			}),
 			e(89, {	-- Glubtok
+				-- #if AFTER CATA
+				journalEncounterID = 89,	-- Glubtok
+				-- #endif
 				creatureID = 47162,	-- Glubtok
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -696,6 +699,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(90, {	-- Helix Gearbreaker
+				-- #if AFTER CATA
+				journalEncounterID = 90,	-- Helix Gearbreaker
+				-- #endif
 				creatureID = 47296,	-- Helix Gearbreaker
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -715,6 +721,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(91, {	-- Foe Reaper 5000
+				-- #if AFTER CATA
+				journalEncounterID = 91,	-- Foe Reaper 5000
+				-- #endif
 				creatureID = 43778,	-- Foe Reaper 5000
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -733,6 +742,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(92, {	-- Admiral Ripsnarl
+				-- #if AFTER CATA
+				journalEncounterID = 92,	-- Admiral Ripsnarl
+				-- #endif
 				creatureID = 47626,	-- Admiral Ripsnarl
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -742,6 +754,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(93, {	-- "Captain" Cookie
+				-- #if AFTER CATA
+				journalEncounterID = 93,	-- "Captain" Cookie
+				-- #endif
 				creatureID = 47739,	-- "Captain" Cookie
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -846,6 +861,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(95, {	-- Vanessa VanCleef
+					-- #if AFTER CATA
+					journalEncounterID = 95,	-- Vanessa VanCleef
+					-- #endif
 					creatureID = 49541,	-- Vanessa VanCleef
 					groups = {
 						ach(5083),	-- Heroic: Deadmines

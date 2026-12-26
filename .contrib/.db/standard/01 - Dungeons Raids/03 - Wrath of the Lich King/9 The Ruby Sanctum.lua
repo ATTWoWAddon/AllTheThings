@@ -56,6 +56,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 				e(1652, {	-- Halion
+					-- #if RETAIL
+					journalEncounterID = 1652,	-- Halion
+					-- #endif
 					creatureID = 39863,	-- Halion
 					groups = {
 						ach(4817),	-- The Twilight Destroyer (10 player)

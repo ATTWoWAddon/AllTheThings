@@ -42,6 +42,12 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[VIGILANT] = 1185,	-- Vigilant Kaathar
+	[SOULBINDER] = 1186,	-- Soulbinder Nyami
+	[AZZAKEL] = 1216,	-- Azzakel
+	[TERONGOR] = 1225,	-- Teron'gor
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 

@@ -524,6 +524,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				i(10402),	-- Blackened Defias Boots
 			}),
 			e(2613, {	-- Rhahk'Zor
+				journalEncounterID = 2613,	-- Rhahk'Zor
 				crs = { 644 },
 				groups = {
 					i(224735),	-- Blackened Bone Necklace
@@ -535,6 +536,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2626, {	-- Sneed
+				journalEncounterID = 2626,	-- Sneed
 				crs = { 643 },
 				groups = {
 					i(224736),	-- Shredder Teeth
@@ -548,6 +550,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2628, {	-- Gilned
+				journalEncounterID = 2628,	-- Gilnid
 				crs = { 1763 },
 				groups = {
 					i(224740),	-- Forgemasters's Faceshield
@@ -557,6 +560,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2629, {	-- Mr. Smite
+				journalEncounterID = 2629,	-- Mr. Smite
 				crs = { 646 },
 				groups = {
 					i(224742),	-- Smite's Pistol
@@ -570,6 +574,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2630, {	-- Captain Greenskin
+				journalEncounterID = 2630,	-- Captain Greenskin
 				crs = { 647 },
 				groups = {
 					i(224748),	-- Captain's Tricorne
@@ -581,6 +586,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2631, {	-- Edwin VanCleef
+				journalEncounterID = 2631,	-- Edwin VanCleef
 				crs = { 639 },
 				groups = {
 					i(224754),	-- Guildmaster's Leggings
@@ -592,6 +598,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2632, {	-- Cookie
+				journalEncounterID = 2632,	-- Cookie
 				crs = { 645 },
 				groups = {
 					i(5198),	-- Cookie's Stirring Rod
@@ -737,6 +744,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2633, {	-- Postmaster Malown
+				journalEncounterID = 2633,	-- Postmaster Malown
 				crs = { 11143 },	-- Postmaster Malown
 				groups = {
 					i(232905),	-- Malown's Slam
@@ -758,6 +766,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(749, {	-- Commander Malor
+				journalEncounterID = 749,	-- Commander Malor
 				crs = { 11032 },	-- Commander Malor
 				groups = {
 					i(22403),	-- Nacreous Shell Necklace
@@ -896,6 +905,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(482, {	-- Hydromancer Velratha
+				journalEncounterID = 482,	-- Hydromancer Velratha
 				crs = { 7795 },	-- Hydromancer Velratha
 				groups = {
 					i(9243),	-- Shriveled Troll Heart
@@ -3144,7 +3154,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 		}),
 		inst_tw(281, {	-- The Nexus
 			-- journalInstanceID = 281, gameMapID = 576,	-- Inherited from The Nexus.lua
-			a(cr(26798, e(833, {	-- Commander Stoutbeard
+			a(cr(26798, e(833, {	-- Commander Kolurg
 				i(127568),	-- Glacier Sharpened Vileblade [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127603),	-- Cloak of the Enemy [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127600),	-- Rippling Azure Cloak [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
@@ -3155,7 +3165,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 				i(127570),	-- Band of Glittering Permafrost [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127594),	-- Sphere of Red Dragon's Blood [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 			}))),
-			h(cr(26796, e(617, {	-- Commander Kolurg
+			h(cr(26796, e(617, {	-- Commander Stoutbeard
 				i(127568),	-- Glacier Sharpened Vileblade [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127603),	-- Cloak of the Enemy [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127600),	-- Rippling Azure Cloak [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
@@ -4279,15 +4289,15 @@ AddInstancesToRotation(EXPANSION.CATA, {
 
 	-- Dungeons
 	184,	-- End Time
-	 69,	-- Lost City of the Tol'vir
-	 67,	-- The Stonecore
-	 68,	-- The Vortex Pinnacle
-	 65,	-- Throne of the Tides
+	69,	-- Lost City of the Tol'vir
+	67,	-- The Stonecore
+	68,	-- The Vortex Pinnacle
+	65,	-- Throne of the Tides
 
 	-- #if AFTER 9.1.5
-	 66,	-- Blackrock Caverns
+	66,	-- Blackrock Caverns
 	-- #else
-	 71,	-- Grim Batol
+	71,	-- Grim Batol
 	-- #endif
 });
 

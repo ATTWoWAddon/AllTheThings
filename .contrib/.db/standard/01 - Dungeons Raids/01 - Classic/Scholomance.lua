@@ -1274,6 +1274,9 @@ table.insert(SCHOLOMANCE_GROUPS, d(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC, {
 			}),
 		}),
 		e(684, {	-- Darkmaster Gandling
+			-- #if AFTER MOP
+			journalEncounterID = 684,	-- Darkmaster Gandling
+			-- #endif
 			creatureID = 59080,	-- Darkmaster Gandling
 			timeline = { ADDED_5_0_4 },
 			groups = {
@@ -1339,6 +1342,9 @@ table.insert(SCHOLOMANCE_GROUPS, d(DIFFICULTY.DUNGEON.NORMAL, {
 		i(18698),	-- Tattered Leather Hood
 	}),
 	e(659, {	-- Instructor Chillheart
+		-- #if AFTER MOP
+		journalEncounterID = 659,	-- Instructor Chillheart
+		-- #endif
 		crs = {
 			58633,	-- Instructor Chillheart
 			58664,	-- Instructor Chillheart's Phylactery
@@ -1353,6 +1359,9 @@ table.insert(SCHOLOMANCE_GROUPS, d(DIFFICULTY.DUNGEON.NORMAL, {
 		},
 	}),
 	e(663, {	-- Jandice Barov
+		-- #if AFTER MOP
+		journalEncounterID = 663,	-- Jandice Barov
+		-- #endif
 		creatureID = 59184,	-- Jandice Barov
 		timeline = { ADDED_5_0_4 },
 		groups = {
@@ -1364,6 +1373,9 @@ table.insert(SCHOLOMANCE_GROUPS, d(DIFFICULTY.DUNGEON.NORMAL, {
 		},
 	}),
 	e(665, {	-- Rattlegore
+		-- #if AFTER MOP
+		journalEncounterID = 665,	-- Rattlegore
+		-- #endif
 		creatureID = 59153,
 		timeline = { ADDED_5_0_4 },
 		groups = {
@@ -1378,6 +1390,9 @@ table.insert(SCHOLOMANCE_GROUPS, d(DIFFICULTY.DUNGEON.NORMAL, {
 		},
 	}),
 	e(666, {	-- Lilian Voss
+		-- #if AFTER MOP
+		journalEncounterID = 666,	-- Lilian Voss
+		-- #endif
 		creatureID = 58722,
 		timeline = { ADDED_5_0_4 },
 		groups = {

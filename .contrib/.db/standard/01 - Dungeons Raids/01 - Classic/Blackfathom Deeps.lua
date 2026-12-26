@@ -556,6 +556,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			e(368, {	-- Ghamoo-Ra
+				-- #if AFTER MOP
+				journalEncounterID = 368,	-- Ghamoo-Ra
+				-- #endif
 				creatureID = 74446,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -570,6 +573,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(436, {	-- Domina <Mistress of Shadows>
+				-- #if AFTER MOP
+				journalEncounterID = 436,	-- Domina
+				-- #endif
 				creatureID = 74476,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -588,6 +594,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(426, {	-- Subjugator Kor'ul
+				-- #if AFTER MOP
+				journalEncounterID = 426,	-- Subjugator Kor'ul
+				-- #endif
 				creatureID = 74565,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -600,6 +609,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1145, {	-- Thruk
+				-- #if RETAIL
+				journalEncounterID = 1145,	-- Thruk
+				-- #endif
 				creatureID = 74505,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -612,6 +624,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(447, {	-- Guardian of the Deep
+				-- #if AFTER MOP
+				journalEncounterID = 447,	-- Guardian of the Deep
+				-- #endif
 				crs = {
 					75410,	-- Guardian of the Deep [Netted by Thruk]
 					74508,	-- Guardian of the Deep [Fight location]
@@ -627,6 +642,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1144, {	-- Executioner Gore
+				-- #if RETAIL
+				journalEncounterID = 1144,	-- Executioner Gore
+				-- #endif
 				creatureID = 74988,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -635,6 +653,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(437, {	-- Twilight Lord Bathiel
+				-- #if AFTER MOP
+				journalEncounterID = 437,	-- Twilight Lord Bathiel
+				-- #endif
 				creatureID = 74728,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -652,6 +673,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(444, {	-- Aku'mai
+				-- #if AFTER MOP
+				journalEncounterID = 444,	-- Aku'mai
+				-- #endif
 				creatureID = 75408,
 				timeline = { ADDED_6_0_2 },
 				groups = {

@@ -112,15 +112,21 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			}),
 			d(DIFFICULTY.RAID.MULTI.ALL, {
 				cr(90284, e(1425, {	-- Iron Reaver
+					journalEncounterID = 1425,	-- Iron Reaver
 				})),
 				cr(90378, e(1396, {	-- Kilrogg Deadeye
+					journalEncounterID = 1396,	-- Kilrogg Deadeye
 				})),
 				cr(90316, e(1433, {	-- Shadow-Lord Iskar
+					journalEncounterID = 1433,	-- Shadow-Lord Iskar
 				})),
 				cr(91331, e(1438, {	-- Archimonde
-					i(212780, {	-- Grimoire of the Felbrute Tyrant (CI!)
-						timeline = { ADDED_10_2_5 },
-					}),
+					journalEncounterID = 1438,	-- Archimonde
+					groups = {
+						i(212780, {	-- Grimoire of the Felbrute Tyrant (CI!)
+							timeline = { ADDED_10_2_5 },
+						}),
+					},
 				})),
 			}),
 			d(DIFFICULTY.RAID.LFR, {	-- Queue NPC
@@ -179,6 +185,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				}),
 				header(HEADERS.Achievement, 10024, {	-- Halls of Blood
 					e(1432, {	-- Hellfire High Council
+						journalEncounterID = 1432,	-- Hellfire High Council
 						crs = {
 							92142,	-- Blademaster Jubei'thos
 							92144,	-- Dia Darkwhisper
@@ -350,12 +357,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			}),
 			d(DIFFICULTY.RAID.MULTI.NORMAL_PLUS, {
 				cr(95068, e(1426, {	-- Hellfire Assault (Siegemaster Mar'tak)
-					ach(10026, {	-- Nearly Indestructible
-						crs = { 90018 },	-- Hellfire Cannon
-					}),
-					i(128256, {	-- Equipment Blueprint: Gyroscopic Internal Stabilizer
-						questID = 39364,	-- Equipment Blueprint: Gyroscopic Internal Stabilizer
-					}),
+					journalEncounterID = 1426,	-- Hellfire Assault
+					groups = {
+						ach(10026, {	-- Nearly Indestructible
+							crs = { 90018 },	-- Hellfire Cannon
+						}),
+						i(128256, {	-- Equipment Blueprint: Gyroscopic Internal Stabilizer
+							questID = 39364,	-- Equipment Blueprint: Gyroscopic Internal Stabilizer
+						}),
+					},
 				})),
 				cr(90284, e(1425, {	-- Iron Reaver
 					ach(10057, {	-- Turning the Tide
@@ -364,7 +374,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					}),
 				})),
 				cr(90435, e(1392, {	-- Kormrok
-					ach(10013),	-- Waves Came Crashing Down All Around
+					journalEncounterID = 1392,	-- Kormrok
+					groups = {
+						ach(10013),	-- Waves Came Crashing Down All Around
+					},
 				})),
 				e(1432, {	-- Hellfire High Council
 					crs = {
@@ -388,9 +401,12 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					}),
 				})),
 				cr(90199, e(1372, {	-- Gorefiend
-					ach(9979, {	-- Get In My Belly!
-						crs = { 93145 },	-- Soul of the Crone
-					}),
+					journalEncounterID = 1372,	-- Gorefiend
+					groups = {
+						ach(9979, {	-- Get In My Belly!
+							crs = { 93145 },	-- Soul of the Crone
+						}),
+					},
 				})),
 				cr(90316, e(1433, {	-- Shadow-Lord Iskar
 					ach(9988, {	-- Pro Toss
@@ -403,25 +419,40 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					})),
 				})),
 				cr(92330, e(1427, {	-- Socrethar the Eternal
-					ach(10086, {	-- I'm a Soul Man
-						crs = { 91938 },	-- Haunting Soul
-					}),
+					journalEncounterID = 1427,	-- Socrethar the Eternal
+					groups = {
+						ach(10086, {	-- I'm a Soul Man
+							crs = { 91938 },	-- Haunting Soul
+						}),
+					},
 				})),
 				cr(90269, e(1394, {	-- Tyrant Velhari
-					ach(9989, {	-- Non-Lethal Enforcer
-						crs = { 90270 },	-- Ancient Enforcer
-					}),
+					journalEncounterID = 1394,	-- Tyrant Velhari
+					groups = {
+						ach(9989, {	-- Non-Lethal Enforcer
+							crs = { 90270 },	-- Ancient Enforcer
+						}),
+					},
 				})),
 				cr(89890, e(1391, {	-- Fel Lord Zakuun
-					ach(10012),	-- This Land Was Green and Good Until...
+					journalEncounterID = 1391,	-- Fel Lord Zakuun
+					groups = {
+						ach(10012),	-- This Land Was Green and Good Until...
+					},
 				})),
 				cr(93068, e(1447, {	-- Xhul'horac
-					ach(10087),	-- You Gotta Keep 'em Separated
+					journalEncounterID = 1447,	-- Xhul'horac
+					groups = {
+						ach(10087),	-- You Gotta Keep 'em Separated
+					},
 				})),
 				cr(91349, e(1395, {	-- Mannoroth
-					ach(10030, {	-- Bad Manner(oth)
-						crs = { 91241 },	-- Doom Lord
-					}),
+					journalEncounterID = 1395,	-- Mannoroth
+					groups = {
+						ach(10030, {	-- Bad Manner(oth)
+							crs = { 91241 },	-- Doom Lord
+						}),
+					},
 				})),
 				cr(91331, e(1438, {	-- Archimonde
 					ach(10073),	-- Echoes of Doomfire

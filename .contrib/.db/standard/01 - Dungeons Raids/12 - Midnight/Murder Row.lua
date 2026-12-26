@@ -21,6 +21,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[KYSTIA] = 2679,	-- Kystia Manaheart
+	[ZAEN] = 2680,	-- Zaen Bladesorrow
+	[XATHUUX] = 2681,	-- Xathuux the Annihilator
+	[LITHIEL] = 2682,	-- Lithiel Cinderfury
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

@@ -163,6 +163,15 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[NYTHENDRA] = 1703,	-- Nythendra
+	[ELERETHE] = 1744,	-- Elerethe Renferal
+	[ILGYNOTH] = 1738,	-- Il'gynoth, Heart of Corruption
+	[URSOC] = 1667,	-- Ursoc
+	[DRAGONS_NIGHTMARE] = 1704,	-- Dragons of Nightmare
+	[CENARIUS] = 1750,	-- Cenarius
+	[XAVIUS] = 1726,	-- Xavius
+}
 local Boss, BossOnly, Difficulty, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.ZoneDrops
 

@@ -20,6 +20,15 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[SARANNIS] = 558,	-- Commander Sarannis
+	[FREYWINN] = 559,	-- High Botanist Freywinn
+	[THORNGRIN] = 560,	-- Thorngrin the Tender
+	[LAJ] = 561,	-- Laj
+	[WARP_SPLINTER] = 562,	-- Warp Splinter
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

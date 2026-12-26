@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[HALKIAS] = 2406,	-- Halkias, the Sin-Stained Goliath
+	[ECHELON] = 2387,	-- Echelon
+	[ALEEZ] = 2411,	-- High Adjudicator Aleez
+	[CHAMBERLAIN] = 2413,	-- Lord Chamberlain
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

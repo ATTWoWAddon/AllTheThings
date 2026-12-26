@@ -351,6 +351,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(896, {	-- Hunter Bonetusk
+				-- #if RETAIL
+				journalEncounterID = 896,	-- Hunter Bonetusk
+				-- #endif
 				creatureID = 75001,	-- Hunter Bonetusk
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -364,6 +367,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(895, {	-- Roogug
+				-- #if RETAIL
+				journalEncounterID = 895,	-- Roogug
+				-- #endif
 				creatureID = 74948,	-- Roogug
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -391,6 +397,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(899, {	-- Warlord Ramtusk
+				-- #if RETAIL
+				journalEncounterID = 899,	-- Warlord Ramtusk
+				-- #endif
 				creatureID = 74462,	-- Warlord Ramtusk
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -433,6 +442,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(900, {	-- Groyat, the Blind Hunter
+				-- #if RETAIL
+				journalEncounterID = 900,	-- Groyat, the Blind Hunter
+				-- #endif
 				creatureID = 4425,	-- Groyat, the Blind Hunter
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -472,6 +484,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(901, {	-- Charlga Razorflank
+				-- #if MOP
+				journalEncounterID = 442,	-- Charlga Razorflank before the Warlords revamp
+				-- #elseif RETAIL
+				journalEncounterID = 901,	-- Charlga Razorflank
+				-- #endif
 				creatureID = 4421,	-- Charlga Razorflank
 				groups = {
 					ach(635),	-- Razorfen Kraul

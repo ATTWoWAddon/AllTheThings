@@ -319,6 +319,19 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[WORLDBREAKER] = 1992,	-- Garothi Worldbreaker
+	[FELHOUNDS] = 1987,	-- Felhounds of Sargeras
+	[HIGH_COMMAND] = 1997,	-- Antoran High Command
+	[HASABEL] = 1985,	-- Portal Keeper Hasabel
+	[EONAR] = 2025,	-- Eonar the Life-Binder
+	[IMONAR] = 2009,	-- Imonar the Soulhunter
+	[KINGAROTH] = 2004,	-- Kin'garoth
+	[VARIMATHRAS] = 1983,	-- Varimathras
+	[COVEN] = 1986,	-- The Coven of Shivarra
+	[AGGRAMAR] = 1984,	-- Aggramar
+	[ARGUS] = 2031,	-- Argus the Unmaker
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

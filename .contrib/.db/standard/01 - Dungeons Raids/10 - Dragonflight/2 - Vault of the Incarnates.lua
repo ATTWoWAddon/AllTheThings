@@ -156,6 +156,16 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[ERANOG] = 2480,	-- Eranog
+	[TERROS] = 2500,	-- Terros
+	[THE_PRIMAL_COUNCIL] = 2486,	-- The Primal Council
+	[SENNARTH] = 2482,	-- Sennarth, the Cold Breath
+	[DATHEA] = 2502,	-- Dathea, Ascended
+	[KUROG] = 2491,	-- Kurog Grimtotem
+	[DIURNA] = 2493,	-- Broodkeeper Diurna
+	[RASZAGETH] = 2499,	-- Raszageth the Storm-Eater
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

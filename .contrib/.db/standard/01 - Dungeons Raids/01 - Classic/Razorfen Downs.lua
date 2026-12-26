@@ -333,6 +333,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(1142, {	-- Aarux
+				-- #if RETAIL
+				journalEncounterID = 1142,	-- Aarux
+				-- #endif
 				creatureID = 74412,	-- Aarux
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -392,6 +395,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(433, {	-- Mordresh Fire Eye
+				-- #if AFTER MOP
+				journalEncounterID = 433,	-- Mordresh Fire Eye
+				-- #endif
 				creatureID = 74347,	-- Mordresh Fire Eye
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -401,6 +407,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1143, {	-- Mushlump
+				-- #if RETAIL
+				journalEncounterID = 1143,	-- Mushlump
+				-- #endif
 				creatureID = 74435,	-- Mushlump
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -445,6 +454,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(1146, {	-- Death Speaker Blackthorn
+				-- #if RETAIL
+				journalEncounterID = 1146,	-- Death Speaker Blackthorn
+				-- #endif
 				creatureID = 74875,	-- Death Speaker Blackthorn
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -459,6 +471,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1141, {	-- Amnennar the Coldbringer
+				-- #if RETAIL
+				journalEncounterID = 1141,	-- Amnennar the Coldbringer
+				-- #endif
 				crs = {
 					74876,	-- Amnennar's Phylactery
 					74434,	-- Amnennar the Coldbringer

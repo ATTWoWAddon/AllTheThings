@@ -824,6 +824,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(419, {	-- Grubbis
+				-- #if AFTER MOP
+				journalEncounterID = 419,	-- Grubbis
+				-- #endif
 				creatureID = 7361,
 				groups = {
 					i(151080, {	-- Grubbis' Protective Pail
@@ -847,6 +850,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(420, {	-- Viscous Fallout
+				-- #if AFTER MOP
+				journalEncounterID = 420,	-- Viscous Fallout
+				-- #endif
 				creatureID = 7079,
 				groups = {
 					i(9452),	-- Hydrocane
@@ -864,6 +870,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(421, {	-- Electrocutioner 6000
+				-- #if AFTER MOP
+				journalEncounterID = 421,	-- Electrocutioner 6000
+				-- #endif
 				creatureID = 6235,
 				groups = {
 					i(6893, {	-- Workshop Key
@@ -883,6 +892,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			MATRIX_PUNCHOGRAPH_D,
 			e(418, {	-- Crowd Pummeler 9-60
+				-- #if AFTER MOP
+				journalEncounterID = 418,	-- Crowd Pummeler 9-60
+				-- #endif
 				creatureID = 6229,
 				groups = {
 					i(9449),	-- Manual Crowd Pummeler
@@ -907,6 +919,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(422, {	-- Mekgineer Thermaplugg
+				-- #if AFTER MOP
+				journalEncounterID = 422,	-- Mekgineer Thermaplugg
+				-- #endif
 				creatureID = 7800,
 				groups = {
 					ach(634),	-- Gnomeregan

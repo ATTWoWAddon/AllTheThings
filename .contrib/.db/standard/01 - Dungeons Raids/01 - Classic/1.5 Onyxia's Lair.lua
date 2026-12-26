@@ -355,6 +355,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				lvl = 80,
 				groups = {
 					e(1651, {	-- Onyxia
+						-- #if RETAIL
+						journalEncounterID = 1651,	-- Onyxia
+						-- #endif
 						creatureID = 10184,	-- Onyxia
 						groups = {
 							ach(4403),	-- Many Whelps! Handle It! (10 player)

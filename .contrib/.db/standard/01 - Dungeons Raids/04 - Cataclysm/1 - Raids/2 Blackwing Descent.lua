@@ -55,12 +55,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				e(170, {	-- Magmaw
+					journalEncounterID = 170,	-- Magmaw
 					creatureID = 41570,
 					groups = {
 						ach(5306),	-- Parasite Evening
 					},
 				}),
 				e(169, {	-- Omnotron Defense System
+					journalEncounterID = 169,	-- Omnotron Defense System
 					creatureID = 42179,
 					groups = {
 						ach(5307, {	-- Achieve-a-tron
@@ -75,6 +77,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(173, {	-- Maloriak
+					journalEncounterID = 173,	-- Maloriak
 					creatureID = 41378,
 					groups = {
 						ach(5310),	-- Aberrant Behavior
@@ -87,18 +90,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(171, {	-- Atramedes
+					journalEncounterID = 171,	-- Atramedes
 					creatureID = 41442,
 					groups = {
 						ach(5308),	-- Silence is Golden
 					},
 				}),
 				e(172, {	-- Chimaeron
+					journalEncounterID = 172,	-- Chimaeron
 					creatureID = 43296,
 					groups = {
 						ach(5309),	-- Full of Sound and Fury
 					},
 				}),
 				e(174, {	-- Nefarian's End
+					journalEncounterID = 174,	-- Nefarian's End
 					creatureID = 41376,
 					groups = {
 						ach(4849),	-- Keeping it in the Family

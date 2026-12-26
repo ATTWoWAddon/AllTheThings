@@ -89,6 +89,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 			}),
 			-- #endif
 			e(1567, {	-- Hydross the Unstable
+				-- #if RETAIL
+				journalEncounterID = 1567,	-- Hydross the Unstable
+				-- #endif
 				creatureID = 21216,
 				groups = {
 					i(138834, {	-- Illusion: Frostbrand (ILLUSION!)
@@ -120,6 +123,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1568, {	-- The Lurker Below
+				-- #if RETAIL
+				journalEncounterID = 1568,	-- The Lurker Below
+				-- #endif
 				creatureID = 21217,
 				groups = {
 					ach(144, {	-- The Lurker Above
@@ -151,6 +157,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1569, {	-- Leotheras the Blind
+				-- #if RETAIL
+				journalEncounterID = 1569,	-- Leotheras the Blind
+				-- #endif
 				creatureID = 21215,
 				groups = {
 					i(30239, {	-- Gloves of the Vanquished Champion
@@ -171,6 +180,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1570, {	-- Fathom-Lord Karathress
+				-- #if RETAIL
+				journalEncounterID = 1570,	-- Fathom-Lord Karathress
+				-- #endif
 				creatureID = 21214,
 				groups = {
 					i(30245, {	-- Leggings of the Vanquished Champion
@@ -193,6 +205,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1571, {	-- Morogrim Tidewalker
+				-- #if RETAIL
+				journalEncounterID = 1571,	-- Morogrim Tidewalker
+				-- #endif
 				creatureID = 21213,
 				groups = {
 					i(97552, {	-- Tideskipper (PET!)
@@ -216,6 +231,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1572, {	-- Lady Vashj
+				-- #if RETAIL
+				journalEncounterID = 1572,	-- Lady Vashj
+				-- #endif
 				creatureID = 21212,
 				groups = {
 					ach(694, {	-- Serpentshrine Cavern

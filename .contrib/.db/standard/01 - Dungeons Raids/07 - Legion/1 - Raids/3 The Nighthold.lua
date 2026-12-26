@@ -194,6 +194,18 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[SKORPYRON] = 1706,	-- Skorpyron
+	[CHRONOMATIC] = 1725,	-- Chronomatic Anomaly
+	[TRILLIAX] = 1731,	-- Trilliax
+	[ALURIEL] = 1751,	-- Spellblade Aluriel
+	[TICHONDRIUS] = 1762,	-- Tichondrius
+	[KROSUS] = 1713,	-- Krosus
+	[TELARN] = 1761,	-- High Botanist Tel'arn
+	[ETRAEUS] = 1732,	-- Star Augur Etraeus
+	[ELISANDE] = 1743,	-- Grand Magistrix Elisande
+	[GULDAN] = 1737,	-- Gul'dan
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

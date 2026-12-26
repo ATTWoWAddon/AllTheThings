@@ -252,6 +252,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				timeline = { ADDED_9_2_0 },
 				groups = {
 					e(2437, {	-- Zo'phex the Sentinel
+						journalEncounterID = 2437,	-- Zo'phex the Sentinel
 						crs = { 175616 },	-- Zo'phex
 						groups = {
 							-- Conduits
@@ -272,6 +273,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2454, {	-- The Menagerie
+						journalEncounterID = 2454,	-- The Grand Menagerie
 						crs = {
 							176555,	-- Achillite
 							176556,	-- Alcruux
@@ -307,6 +309,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2436, {	-- Mailroom Mayhem
+						journalEncounterID = 2436,	-- Mailroom Mayhem
 						crs = { 175646 },	-- P.O.S.T. Master
 						groups = {
 							i(186534),	-- Gizmo (PET!)
@@ -329,6 +332,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2452, {	-- Au'myza's Oasis
+						journalEncounterID = 2452,	-- Myza's Oasis
 						crs = { 176563 },	-- Zo'gron
 						groups = {
 							i(187256, {	-- Hips' Spare Fedora
@@ -360,6 +364,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2451, {	-- So'azmi
+						journalEncounterID = 2451,	-- So'azmi
 						crs = { 175806 },	-- So'azmi
 						groups = {
 							-- Conduits
@@ -385,6 +390,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2448, {	-- Hylbrande
+						journalEncounterID = 2448,	-- Hylbrande
 						crs = { 175663 },	-- Hylbrande
 						groups = {
 							-- Conduits
@@ -415,6 +421,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2449, {	-- Timecap'n Hooktail
+						journalEncounterID = 2449,	-- Timecap'n Hooktail
 						crs = { 175546 },	-- Timecap'n Hooktail
 						groups = {
 							-- Conduits
@@ -440,6 +447,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2455, {	-- So'leah
+						journalEncounterID = 2455,	-- So'leah
 						crs = { 177269 },	-- So'leah
 						groups = {
 							i(186638),	-- Cartel Master's Gearglider (MOUNT!)

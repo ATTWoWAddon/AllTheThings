@@ -253,6 +253,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[ULGRAX] = 2607,	-- Ulgrax the Devourer
+	[BLOODBOUND_HORROR] = 2611,	-- The Bloodbound Horror
+	[SIKRAN] = 2599,	-- Sikran, Captain of the Sureki
+	[RASHANAN] = 2609,	-- Rasha'nan
+	[OVINAX] = 2612,	-- Broodtwister Ovi'nax
+	[KYVEZA] = 2601,	-- Nexus-Princess Ky'veza
+	[SILKEN_COURT] = 2608,	-- The Silken Court
+	[ANSUREK] = 2602,	-- Queen Ansurek
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

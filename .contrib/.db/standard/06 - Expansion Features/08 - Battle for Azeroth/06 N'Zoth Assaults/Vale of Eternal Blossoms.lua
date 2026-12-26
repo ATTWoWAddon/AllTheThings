@@ -18,6 +18,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isRaid = true,
 				groups = {
 					e(2378, {	-- Grand Empress Shek'zara
+						journalEncounterID = 2378,	-- Grand Empress Shek'zara
 						creatureID = 154638,
 						questID = 58705,	-- Grand Empress Shek'zara
 						coord = { 5.9, 56.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },

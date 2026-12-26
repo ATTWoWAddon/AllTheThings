@@ -322,6 +322,18 @@ local ZoneDropLoot = {
 };
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[SHRIEKWING] = 2393,	-- Shriekwing
+	[HUNTSMAN] = 2429,	-- Huntsman Altimor
+	[SUN_KING] = 2422,	-- Sun King's Salvation
+	[ARTIFICER_XYMOX] = 2418,	-- Artificer Xy'mox
+	[HUNGERING] = 2428,	-- Hungering Destroyer
+	[LADY] = 2420,	-- Lady Inerva Darkvein
+	[COUNCIL] = 2426,	-- The Council of Blood
+	[SLUDGEFIST] = 2394,	-- Sludgefist
+	[GENERALS] = 2425,	-- Stone Legion Generals
+	[SIRE] = 2424,	-- Sire Denathrius
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

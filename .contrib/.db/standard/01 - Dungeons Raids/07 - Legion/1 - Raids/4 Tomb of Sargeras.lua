@@ -276,6 +276,17 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[GOROTH] = 1862,	-- Goroth
+	[INQUISITION] = 1867,	-- Demonic Inquisition
+	[HARJATAN] = 1856,	-- Harjatan
+	[SISTERS] = 1903,	-- Sisters of the Moon
+	[SASSZINE] = 1861,	-- Mistress Sassz'ine
+	[DESOLATE_HOST] = 1896,	-- The Desolate Host
+	[MAIDEN] = 1897,	-- Maiden of Vigilance
+	[AVATAR] = 1873,	-- Fallen Avatar
+	[KILJAEDEN] = 1898,	-- Kil'jaeden
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

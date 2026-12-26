@@ -61,6 +61,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2475, {	-- The Lost Dwarves
+					journalEncounterID = 2475,	-- The Lost Dwarves
 					crs = {
 						184581,	-- Baelog
 						184582,	-- Eric "The Swift"
@@ -76,6 +77,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2487, {	-- Bromach
+					journalEncounterID = 2487,	-- Bromach
 					crs = { 184018 },	-- Bromach
 					groups = {
 						i(193809),	-- Bromach's Disentombed Locket
@@ -87,6 +89,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2484, {	-- Sentinel Talondras
+					journalEncounterID = 2484,	-- Sentinel Talondras
 					crs = { 184124 },	-- Sentinel Talondras
 					groups = {
 						i(193806),	-- Ancient Crosswrapped Sandals
@@ -102,6 +105,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2476, {	-- Emberon
+					journalEncounterID = 2476,	-- Emberon
 					crs = { 184422 },
 					groups = {
 						i(193792),	-- Animated Shackles
@@ -113,6 +117,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2479, {	-- Chrono-Lord Deios
+					journalEncounterID = 2479,	-- Chrono-Lord Deios
 					crs = { 184125 },	-- Chrono-Lord Deios
 					groups = {
 						ach(16278),	-- Uldaman: Legacy of Tyr

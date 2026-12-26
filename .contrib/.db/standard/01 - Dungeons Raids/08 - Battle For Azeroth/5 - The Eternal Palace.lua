@@ -182,6 +182,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[SIVARA] = 2352,	-- Abyssal Commander Sivara
+	[BEHEMOTH] = 2347,	-- Blackwater Behemoth
+	[RADIANCE] = 2353,	-- Radiance of Azshara
+	[ASHVANE] = 2354,	-- Lady Ashvane
+	[ORGOZOA] = 2351,	-- Orgozoa
+	[COURT] = 2359,	-- The Queen's Court
+	[ZAQUL] = 2349,	-- Za'qul, Harbinger of Ny'alotha
+	[QUEEN] = 2361,	-- Queen Azshara
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

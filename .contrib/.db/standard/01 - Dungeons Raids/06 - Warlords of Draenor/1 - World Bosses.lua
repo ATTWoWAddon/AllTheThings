@@ -26,6 +26,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				}),
 			}),
 			e(1291, {	-- Drov the Ruiner
+				journalEncounterID = 1291,	-- Drov the Ruiner
 				creatureID = 81252,	-- Drov the Ruiner
 				coord = { 44.1, 39.9, GORGROND },
 				questID = 37460,
@@ -48,6 +49,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				},
 			}),
 			e(1262, {	-- Rukhmar
+				journalEncounterID = 1262,	-- Rukhmar
 				creatureID = 83746,	-- Rukhmar
 				coord = { 37.0, 39.3, SPIRES_OF_ARAK },
 				questID = 37464,
@@ -77,6 +79,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				},
 			}),
 			e(1452, {	-- Supreme Lord Kazzak
+				journalEncounterID = 1452,	-- Supreme Lord Kazzak
 				creatureID = 94015,	-- Supreme Lord Kazzak
 				coord = { 47.5, 22.1, TANAAN_JUNGLE },
 				questID = 39380,
@@ -104,6 +107,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				},
 			}),
 			e(1211, {	-- Tarlna the Ageless
+				journalEncounterID = 1211,	-- Tarlna the Ageless
 				creatureID = 81535,	-- Tarlna the Ageless
 				coord = { 47.0, 86.7, GORGROND },
 				questID = 37462,

@@ -1902,6 +1902,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(96, {	-- Baron Ashbury
+					-- #if AFTER CATA
+					journalEncounterID = 96,	-- Baron Ashbury
+					-- #endif
 					creatureID = 46962,
 					timeline = { ADDED_4_0_3 },
 					groups = {
@@ -1923,6 +1926,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(97, {	-- Baron Silverlaine
+					-- #if AFTER CATA
+					journalEncounterID = 97,	-- Baron Silverlaine
+					-- #endif
 					creatureID = 3887,
 					groups = {
 						i(60878, {	-- Silverlaine's Enchanted Crystal
@@ -1972,6 +1978,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(98, {	-- Commander Springvale
+					-- #if AFTER CATA
+					journalEncounterID = 98,	-- Commander Springvale
+					-- #endif
 					creatureID = 4278,
 					groups = {
 						i(60879, {	-- Commander's Holy Symbol
@@ -2016,6 +2025,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(99, {	-- Lord Walden
+					-- #if AFTER CATA
+					journalEncounterID = 99,	-- Lord Walden
+					-- #endif
 					creatureID = 46963,
 					timeline = { ADDED_4_0_3 },
 					groups = {
@@ -2074,6 +2086,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(100, {	-- Lord Godfrey
+					-- #if AFTER CATA
+					journalEncounterID = 100,	-- Lord Godfrey
+					-- #endif
 					creatureID = 46964,
 					timeline = { ADDED_4_0_3 },
 					groups = {

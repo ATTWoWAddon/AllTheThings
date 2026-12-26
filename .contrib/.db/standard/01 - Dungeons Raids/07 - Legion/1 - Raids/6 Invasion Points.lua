@@ -109,6 +109,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				}),
 			}),
 			e(2010, {	-- Matron Folnuna
+				journalEncounterID = 2010,	-- Matron Folnuna
 				creatureID = 124514,	-- Matron Folnuna
 				crs = { 127528 },	-- Greater Invasion Point: Matron Folnuna
 				questID = 49169,
@@ -147,6 +148,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2011, {	-- Mistress Alluradel
+				journalEncounterID = 2011,	-- Mistress Alluradel
 				creatureID = 124625,	-- Mistress Alluradel
 				crs = { 127536 },	-- Greater Invasion Point: Mistress Alluradel
 				questID = 49167,
@@ -182,6 +184,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2012, {	-- Inquisitor Meto
+				journalEncounterID = 2012,	-- Inquisitor Meto
 				creatureID = 124592,	-- Inquisitor Meto
 				crs = { 127535 },	-- Greater Invasion Point: Inquisitor Meto
 				questID = 49166,
@@ -217,6 +220,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2013, {	-- Occularus
+				journalEncounterID = 2013,	-- Occularus
 				creatureID = 124492,	-- Occularus
 				crs = { 127533 },	-- Greater Invasion Point: Occularus
 				questID = 49170,
@@ -250,6 +254,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2014, {	-- Sotanathor
+				journalEncounterID = 2014,	-- Sotanathor
 				creatureID = 124555,	-- Sotanathor
 				crs = { 127532 },	-- Greater Invasion Point: Sotanathor
 				questID = 49171,
@@ -285,6 +290,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2015, {	-- Pit Lord Vilemus
+				journalEncounterID = 2015,	-- Pit Lord Vilemus
 				creatureID = 124719,	-- Pit Lord Vilemus
 				crs = { 127531 },	-- Greater Invasion Point: Pit Lord Vilemus
 				questID = 49168,

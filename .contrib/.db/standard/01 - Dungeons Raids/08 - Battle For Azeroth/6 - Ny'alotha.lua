@@ -190,6 +190,20 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[WRATHION] = 2368,	-- Wrathion, the Black Emperor
+	[MAUT] = 2365,	-- Maut
+	[PROPHET] = 2369,	-- The Prophet Skitra
+	[INQUISITOR] = 2377,	-- Dark Inquisitor Xanesh
+	[HIVEMIND] = 2372,	-- The Hivemind
+	[SHADHAR] = 2367,	-- Shad'har the Insatiable
+	[DRESTAGATH] = 2373,	-- Drest'agath
+	[ILGYNOTH] = 2374,	-- Il'gynoth, Corruption Reborn
+	[VEXIONA] = 2370,	-- Vexiona
+	[RADEN] = 2364,	-- Ra-den the Despoiled
+	[CARAPACE] = 2366,	-- Carapace of N'Zoth
+	[NZOTH] = 2375,	-- N'Zoth the Corruptor
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

@@ -86,6 +86,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 			}),
 			e(1566, {
+				-- #if RETAIL
+				journalEncounterID = 1566,	-- Magtheridon
+				-- #endif
 				creatureID = 17257,
 				groups = {
 					ach(693, {	-- Magtheridon's Lair

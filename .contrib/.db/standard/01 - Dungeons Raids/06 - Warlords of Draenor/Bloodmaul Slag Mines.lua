@@ -43,6 +43,12 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[CRUSHTO] = 888,	-- Slave Watcher Crushto
+	[MAGMOLATUS] = 893,	-- Magmolatus
+	[ROLTALL] = 887,	-- Roltall
+	[GUGROKK] = 889,	-- Gug'rokk
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 

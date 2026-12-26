@@ -23,6 +23,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2572, {	-- E.D.N.A.
+					journalEncounterID = 2572,	-- E.D.N.A.
 					crs = { 210108 },	-- E.D.N.A
 					groups = {
 						i(221074),	-- Augmented Refractor Cannon
@@ -35,6 +36,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2579, {	-- Skarmorak
+					journalEncounterID = 2579,	-- Skarmorak
 					crs = { 210156 },	-- Skarmorak
 					groups = {
 						i(221080),	-- Corpseleecher Grips
@@ -47,6 +49,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2590, {	-- Master Machinists Brokk and Dorlita
+					journalEncounterID = 2590,	-- Master Machinists
 					crs = {
 						213217,	-- Speaker Brokk
 						213216,	-- Speaker Dorlita
@@ -61,6 +64,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2582, {	-- Void Speaker Eirich
+					journalEncounterID = 2582,	-- Void Speaker Eirich
 					crs = { 213119 },	-- Void Speaker Eirich
 					groups = {
 						ach(40643),	-- The Stonevault

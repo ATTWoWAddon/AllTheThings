@@ -254,6 +254,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[NEKZALI] = 2888,	-- Nek'zali the Soulcoiler
+	[ENTOMBED] = 2874,	-- Entombed Sentinels
+	[EXPLORERS] = 2894,	-- The Lost Explorers
+	[SSZORAK] = 2871,	-- Sszorak
+	[TWIN_FANGS] = 2887,	-- The Twin Fangs
+	[VASHNIK] = 2882,	-- Vashnik the Malignant
+	[COILED_ALTAR] = 2883,	-- The Coiled Altar
+	[ULATEK] = 2895,	-- Ula'tek
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

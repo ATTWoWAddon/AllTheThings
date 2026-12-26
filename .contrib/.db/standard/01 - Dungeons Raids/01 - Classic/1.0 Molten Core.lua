@@ -422,6 +422,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(16819),	-- Vambraces of Prophecy (Priest)
 			})),
 			e(1519, {	-- Lucifron
+				-- #if RETAIL
+				journalEncounterID = 1519,	-- Lucifron
+				-- #endif
 				creatureID = 12118,
 				groups = {
 					i(17329),	-- Hand of Lucifron
@@ -452,6 +455,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1520, {	-- Magmadar
+				-- #if RETAIL
+				journalEncounterID = 1520,	-- Magmadar
+				-- #endif
 				creatureID = 11982,
 				groups = {
 					i(93034, {	-- Corefire Imp (PET!)
@@ -491,6 +497,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1521, {	-- Gehennas
+				-- #if RETAIL
+				journalEncounterID = 1521,	-- Gehennas
+				-- #endif
 				creatureID = 12259,
 				groups = {
 					i(17331),	-- Hand of Gehennas
@@ -513,6 +522,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1522, {	-- Garr
+				-- #if RETAIL
+				journalEncounterID = 1522,	-- Garr
+				-- #endif
 				creatureID = 12057,
 				groups = {
 					i(18564, {	-- Bindings of the Windseeker (Right)
@@ -545,6 +557,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1524, {	-- Baron Geddon
+				-- #if RETAIL
+				journalEncounterID = 1524,	-- Baron Geddon
+				-- #endif
 				creatureID = 12056,
 				groups = {
 					i(18563, {	-- Bindings of the Windseeker (Left)
@@ -574,6 +589,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1523, {	-- Shazzrah
+				-- #if RETAIL
+				journalEncounterID = 1523,	-- Shazzrah
+				-- #endif
 				creatureID = 12264,
 				groups = {
 					i(17332),	-- Hand of Shazzrah
@@ -596,6 +614,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1525, {	-- Sulfuron Harbinger
+				-- #if RETAIL
+				journalEncounterID = 1525,	-- Sulfuron Harbinger
+				-- #endif
 				creatureID = 12098,
 				groups = {
 					i(17330),	-- Hand of Sulfuron
@@ -624,6 +645,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1526, {	-- Golemagg the Incinerator
+				-- #if RETAIL
+				journalEncounterID = 1526,	-- Golemagg the Incinerator
+				-- #endif
 				creatureID = 11988,
 				groups = {
 					i(93035, {	-- Ashstone Core (PET!)
@@ -656,6 +680,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1527, {	-- Majordomo Executus
+				-- #if RETAIL
+				journalEncounterID = 1527,	-- Majordomo Executus
+				-- #endif
 				creatureID = 12018,
 				provider = { "o", 179703 },	-- Cache of the Firelord
 				groups = {
@@ -682,6 +709,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1528, {	-- Ragnaros
+				-- #if RETAIL
+				journalEncounterID = 1528,	-- Ragnaros
+				-- #endif
 				creatureID = 11502,
 				groups = {
 					ach(686),	-- Molten Core

@@ -18,6 +18,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[TELESTRA] = 618,	-- Grand Magus Telestra
+	[ANOMALUS] = 619,	-- Anomalus
+	[ORMOROK] = 620,	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = 621,	-- Keristrasza
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
@@ -280,9 +288,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				}),
 				{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 					aqd = e(833, {
+						-- #if AFTER MOP
+						journalEncounterID = 833,	-- Commander Kolurg
+						-- #endif
 						creatureID = 26798,	-- Commander Kolurg (A)
 					}),
 					hqd = e(617, {
+						-- #if AFTER MOP
+						journalEncounterID = 617,	-- Commander Stoutbeard
+						-- #endif
 						creatureID = 26796,	-- Commander Stoutbeard (H)
 					}),
 					groups = {
@@ -336,9 +350,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				}),
 				{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 					aqd = e(833, {
+						-- #if AFTER MOP
+						journalEncounterID = 833,	-- Commander Kolurg
+						-- #endif
 						creatureID = 26798,	-- Commander Kolurg (A)
 					}),
 					hqd = e(617, {
+						-- #if AFTER MOP
+						journalEncounterID = 617,	-- Commander Stoutbeard
+						-- #endif
 						creatureID = 26796,	-- Commander Stoutbeard (H)
 					}),
 					groups = {
@@ -392,9 +412,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				groups = {
 					{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 						aqd = e(833, {
+							-- #if AFTER MOP
+							journalEncounterID = 833,	-- Commander Kolurg
+							-- #endif
 							creatureID = 26798,	-- Commander Kolurg (A)
 						}),
 						hqd = e(617, {
+							-- #if AFTER MOP
+							journalEncounterID = 617,	-- Commander Stoutbeard
+							-- #endif
 							creatureID = 26796,	-- Commander Stoutbeard (H)
 						}),
 						groups = {
@@ -431,9 +457,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				groups = {
 					{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 						aqd = e(833, {
+							-- #if AFTER MOP
+							journalEncounterID = 833,	-- Commander Kolurg
+							-- #endif
 							creatureID = 26798,	-- Commander Kolurg (A)
 						}),
 						hqd = e(617, {
+							-- #if AFTER MOP
+							journalEncounterID = 617,	-- Commander Stoutbeard
+							-- #endif
 							creatureID = 26796,	-- Commander Stoutbeard (H)
 						}),
 						groups = {
@@ -466,9 +498,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				groups = {
 					{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 						aqd = e(833, {
+							-- #if AFTER MOP
+							journalEncounterID = 833,	-- Commander Kolurg
+							-- #endif
 							creatureID = 26798,	-- Commander Kolurg (A)
 						}),
 						hqd = e(617, {
+							-- #if AFTER MOP
+							journalEncounterID = 617,	-- Commander Stoutbeard
+							-- #endif
 							creatureID = 26796,	-- Commander Stoutbeard (H)
 						}),
 					},

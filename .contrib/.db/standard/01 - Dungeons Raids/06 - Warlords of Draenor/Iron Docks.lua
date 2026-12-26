@@ -61,6 +61,12 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[NOKGAR] = 1235,	-- Fleshrender Nok'gar
+	[ENFORCERS] = 1236,	-- Grimrail Enforcers
+	[OSHIR] = 1237,	-- Oshir
+	[SKULLOC] = 1238,	-- Skulloc
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 

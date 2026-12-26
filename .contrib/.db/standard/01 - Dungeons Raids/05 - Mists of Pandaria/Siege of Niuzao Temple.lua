@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[PAVALAK] = 692,	-- General Pa'valak
+	[JINBAK] = 693,	-- Vizier Jin'bak
+	[NERONOK] = 727,	-- Wing Leader Ner'onok
+	[VOJAK] = 738,	-- Commander Vo'jak
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

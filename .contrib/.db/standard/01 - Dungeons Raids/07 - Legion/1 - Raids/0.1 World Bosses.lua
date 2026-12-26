@@ -60,6 +60,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				}),
 			}),
 			e(1790, {	-- Ana-Mouz
+				journalEncounterID = 1790,	-- Ana-Mouz
 				coord = { 31.0, 65.5, SURAMAR },
 				creatureID = 109943,	-- Ana-Mouz
 				questID = 43512,	-- Ana-Mouz (WQ)
@@ -79,6 +80,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1956, {	-- Apocron
+				journalEncounterID = 1956,	-- Apocron
 				coord = { 59.2, 62.6, BROKEN_SHORE },
 				creatureID = 121124,	-- Apocron
 				questID = 47061,	-- Apocron (WQ)
@@ -97,6 +99,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1883, {	-- Brutallus
+				journalEncounterID = 1883,	-- Brutallus
 				coord = { 59.2, 28.4, BROKEN_SHORE },
 				creatureID = 117239,	-- Brutallus
 				questID = 46947,	-- Brutallus (WQ)
@@ -116,6 +119,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1774, {	-- Calamir
+				journalEncounterID = 1774,	-- Calamir
 				coord = { 37.7, 83.6, AZSUNA },
 				creatureID = 109331,	-- Calamir
 				questID = 43193,	-- Calamitous Intent (WQ)
@@ -133,6 +137,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1789, {	-- Drugon the Frostblood
+				journalEncounterID = 1789,	-- Drugon the Frostblood
 				coord = { 58.4, 72.6, HIGHMOUNTAIN },
 				creatureID = 110378,	-- Drugon the Frostblood
 				questID = 43448,	-- The Frozen King (WQ)
@@ -152,6 +157,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1795, {	-- Flotsam
+				journalEncounterID = 1795,	-- Flotsam
 				coord = { 49.2, 7.60, HIGHMOUNTAIN },
 				creatureID = 99929,	-- Flotsam
 				questID = 43985,	-- A Dark Tide (WQ)
@@ -171,6 +177,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1770, {	-- Humongris <The Wizard>
+				journalEncounterID = 1770,	-- Humongris
 				coord = { 24.6, 69.6, VALSHARAH },
 				creatureID = 108879,	-- Humongris
 				questID = 42819,	-- Pocket Wizard (WQ)
@@ -188,6 +195,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1769, {	-- Levantus
+				journalEncounterID = 1769,	-- Levantus
 				coord = { 43.0, 67.6, AZSUNA },
 				creatureID = 108829,	-- Levantus
 				questID = 43192,	-- Terror of the Deep (WQ)
@@ -210,6 +218,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1884, {	-- Malificus
+				journalEncounterID = 1884,	-- Malificus
 				coord = { 59.8, 27.8, BROKEN_SHORE },
 				creatureID = 117303,	-- Malificus
 				questID = 46948,	-- Malificus (WQ)
@@ -230,6 +239,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1783, {	-- Na'zak the Fiend
+				journalEncounterID = 1783,	-- Na'zak the Fiend
 				coord = { 36.0, 66.4, 685 },	-- Shattered Locus (Floor #2)
 				creatureID = 110321,	-- Na'zak the Fiend
 				questID = 43513,	-- Na'zak the Fiend(WQ)
@@ -250,6 +260,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1749, {	-- Nithogg
+				journalEncounterID = 1749,	-- Nithogg
 				coord = { 46.6, 30.0, STORMHEIM },
 				creatureID = 107544,	-- Nithogg
 				questID = 42270,	-- Scourge of the Skies (WQ)
@@ -272,6 +283,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1763, {	-- Shar'thos
+				journalEncounterID = 1763,	-- Shar'thos
 				coord = { 55.6, 43.2, VALSHARAH },
 				creatureID = 108678,	-- Shar'thos
 				questID = 42779,	-- The Sleeping Corruption (WQ)
@@ -291,6 +303,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1885, {	-- Si'vash
+				journalEncounterID = 1885,	-- Si'vash
 				coord = { 89.6, 33.0, BROKEN_SHORE },
 				creatureID = 117470,	-- Si'vash
 				questID = 46945,	-- Si'vash (WQ)
@@ -310,6 +323,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1756, {	-- The Soultakers
+				journalEncounterID = 1756,	-- The Soultakers
 				crs = {
 					106981,	-- Captain Hring
 					106982,	-- Reaver Jdorn
@@ -333,6 +347,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1796, {	-- Withered J'im
+				journalEncounterID = 1796,	-- Withered J'im
 				coord = { 52.6, 80.8, AZSUNA },
 				creatureID = 112350,	-- Withered J'im
 				questID = 44287,	-- DEADLY: Withered J'im (WQ)

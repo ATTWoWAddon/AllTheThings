@@ -14,6 +14,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 		groups = {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2571, {	-- Captain Dailcry
+					journalEncounterID = 2571,	-- Captain Dailcry
 					crs = { 207946 },
 					groups = {
 						i(221118),	-- Flameforged Armguard
@@ -28,6 +29,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2570, {	-- Baron Braunpyke
+					journalEncounterID = 2570,	-- Baron Braunpyke
 					crs = { 207939 },	-- Baron Braunpyke
 					groups = {
 						i(221124),	-- Consecrated Baron's Bindings
@@ -39,6 +41,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2573, {	-- Prioress Murrpray
+					journalEncounterID = 2573,	-- Prioress Murrpray
 					crs = { 207940 },	-- Prioress Murrpray
 					groups = {
 						ach(40590),	-- Priory of the Sacred Flame

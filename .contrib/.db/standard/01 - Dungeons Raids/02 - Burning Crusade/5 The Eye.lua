@@ -93,6 +93,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 			}),
 			-- #endif
 			e(1573, {	-- Al'ar
+				-- #if RETAIL
+				journalEncounterID = 1573,	-- Al'ar
+				-- #endif
 				creatureID = 19514,
 				groups = {
 					i(97557, {	-- Phoenix Hawk Hatchling (PET!)
@@ -118,6 +121,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1574, {	-- Void Reaver
+				-- #if RETAIL
+				journalEncounterID = 1574,	-- Void Reaver
+				-- #endif
 				creatureID = 19516,
 				groups = {
 					i(97555, {	-- Pocket Reaver (PET!)
@@ -144,6 +150,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1575, {	-- High Astromancer Solarian
+				-- #if RETAIL
+				journalEncounterID = 1575,	-- High Astromancer Solarian
+				-- #endif
 				creatureID = 18805,
 				groups = {
 					i(97556, {	-- Lesser Voidcaller (PET!)
@@ -169,6 +178,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1576, {	-- Kael'thas Sunstrider
+				-- #if RETAIL
+				journalEncounterID = 1576,	-- Kael'thas Sunstrider
+				-- #endif
 				creatureID = 19622,
 				groups = {
 					ach(696, {	-- Tempest Keep

@@ -1379,6 +1379,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 				e(1618, {	-- Northrend Beasts
+					-- #if RETAIL
+					journalEncounterID = 1618,	-- The Northrend Beasts
+					-- #endif
 					crs = {
 						34797,	-- Icehowl
 						34796,	-- Gormok
@@ -1421,6 +1424,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1619, {	-- Lord Jaraxxus
+					-- #if RETAIL
+					journalEncounterID = 1619,	-- Lord Jaraxxus
+					-- #endif
 					crs = { 34780 },	-- Lord Jaraxxus
 					groups = {
 						ach(3996),	-- Three Sixty Pain Spike (10 player)
@@ -1453,6 +1459,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1620, {	-- Champions of the Alliance
+					-- #if RETAIL
+					journalEncounterID = 1620,	-- Champions of the Alliance
+					-- #endif
 					races = HORDE_ONLY,
 					crs = {
 						34467,	-- Alyssia Moonstalker
@@ -1485,6 +1494,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1621, {	-- Champions of the Horde
+					-- #if RETAIL
+					journalEncounterID = 1621,	-- Champions of the Horde
+					-- #endif
 					races = ALLIANCE_ONLY,
 					crs = {
 						34451,	-- Birana Stormhoof
@@ -1517,6 +1529,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1622, {	-- Twin Val'kyr
+					-- #if RETAIL
+					journalEncounterID = 1622,	-- Twin Val'kyr
+					-- #endif
 					crs = {
 						34496,	-- Eydis Darkbane
 						34497,	-- Fjola Lightbane
@@ -1552,6 +1567,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1623, {	-- Anub'arak
+					-- #if RETAIL
+					journalEncounterID = 1623,	-- Anub'arak
+					-- #endif
 					crs = { 34564 },	-- Anub'arak
 					groups = {
 						ach(3800),	-- The Traitor King (10 player)

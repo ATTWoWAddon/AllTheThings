@@ -63,6 +63,13 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[WITHERBARK] = 1214,	-- Witherbark
+	[PROTECTORS] = 1207,	-- Ancient Protectors
+	[XERITAC] = 1209,	-- Xeri'tac
+	[ARCHMAGE] = 1208,	-- Archmage Sol
+	[YALNU] = 1210,	-- Yalnu
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 

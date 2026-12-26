@@ -2525,6 +2525,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(DETENTION_BLOCK, {
 				e(369, {	-- High Interrogator Gerstahn
+					-- #if AFTER MOP
+					journalEncounterID = 369,	-- High Interrogator Gerstahn
+					-- #endif
 					creatureID = 9018,
 					groups = {
 						i(11140),	-- Prison Cell Key
@@ -2535,6 +2538,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(370, {	-- Lord Roccor
+					-- #if AFTER MOP
+					journalEncounterID = 370,	-- Lord Roccor
+					-- #endif
 					creatureID = 9025,
 					groups = {
 						i(45050, {	-- Formula: Smoking Heart of the Mountain [BOP] (RECIPE!)
@@ -2559,6 +2565,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(371, {	-- Houndmaster Grebmar
+					-- #if AFTER MOP
+					journalEncounterID = 371,	-- Houndmaster Grebmar
+					-- #endif
 					creatureID = 9319,
 					groups = {
 						i(11628),	-- Houndmaster's Bow
@@ -2568,6 +2577,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(372, {	-- Ring of Law
+					-- #if AFTER MOP
+					journalEncounterID = 372,	-- Ring of Law
+					-- #endif
 					description = "Approaching the center of the ring will start an event, and the High Justice will appear and approach one of the gates and release three waves of non-elite enemies, followed by one of six possible mini-bosses.",
 					creatureID = 10096,	-- High Justice Grimstone
 					groups = {
@@ -2633,6 +2645,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(377, {	-- Bael'gar
+					-- #if AFTER MOP
+					journalEncounterID = 377,	-- Bael'Gar
+					-- #endif
 					creatureID = 9016,
 					groups = {
 						i(11803),	-- Force of Magma
@@ -2645,6 +2660,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(374, {	-- Lord Incendius
+					-- #if AFTER MOP
+					journalEncounterID = 374,	-- Lord Incendius
+					-- #endif
 					creatureID = 9017,
 					groups = {
 						applyclassicphase(PHASE_FIVE, i(21987)),	-- Incendicite of Incendius
@@ -2665,6 +2683,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(376, {	-- Fineous Darkvire <Chief Architect>
+					-- #if AFTER MOP
+					journalEncounterID = 376,	-- Fineous Darkvire
+					-- #endif
 					creatureID = 9056,
 					groups = {
 						i(11840),	-- Master Builder's Shirt
@@ -2680,6 +2701,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(SHADOWFORGE_CITY, {
 				e(373, {	-- Pyromancer Loregrain
+					-- #if AFTER MOP
+					journalEncounterID = 373,	-- Pyromancer Loregrain
+					-- #endif
 					creatureID = 9024,
 					groups = {
 						i(11207),	-- Formula: Enchant Weapon - Fiery Weapon (RECIPE!)
@@ -2693,6 +2717,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(375, {	-- Warder Stilgiss
+					-- #if AFTER MOP
+					journalEncounterID = 375,	-- Warder Stilgiss
+					-- #endif
 					creatureID = 9041,
 					groups = {
 						i(11784),	-- Arbiter's Blade
@@ -2769,6 +2796,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(378, {	-- General Angerforge
+					-- #if AFTER MOP
+					journalEncounterID = 378,	-- General Angerforge
+					-- #endif
 					creatureID = 9033,
 					groups = {
 						i(11464),	-- Marshal Windsor's Lost Information
@@ -2791,6 +2821,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(379, {	-- Golem Lord Argelmach
+					-- #if AFTER MOP
+					journalEncounterID = 379,	-- Golem Lord Argelmach
+					-- #endif
 					creatureID = 8983,
 					groups = {
 						i(11268),	-- Head of Argelmach
@@ -2805,6 +2838,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(380, {	-- Hurley Blackbreath
+					-- #if AFTER MOP
+					journalEncounterID = 380,	-- Hurley Blackbreath
+					-- #endif
 					creatureID = 9537,
 					provider = { "o", 164911 },	-- Thunderbrew Lager Keg
 					description = "Break the 3 Thunderbrew Lager Kegs to start the encounter.",
@@ -2826,6 +2862,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(9543, {	-- Ribbly Screwspigot
+					-- #if MOP
+					journalEncounterID = 382,	-- Ribbly Screwspigot. ATT keeps his NPC ID as the encounter key.
+					-- #endif
 					creatureID = 9543,
 					description = "Speak to him to start the encounter.",
 					groups = {
@@ -2841,6 +2880,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(383, {	-- Plugger Spazzring
+					-- #if AFTER MOP
+					journalEncounterID = 383,	-- Plugger Spazzring
+					-- #endif
 					creatureID = 9499,
 					groups = {
 						i(18653),	-- Schematic: Goblin Jumper Cables XL (RECIPE!)
@@ -2864,6 +2906,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				})),
 				e(381, {	-- Phalanx
+					-- #if AFTER MOP
+					journalEncounterID = 381,	-- Phalanx
+					-- #endif
 					creatureID = 9502,
 					description = "Private Rocknot must be sent into a drunken rage to aggro Phalanx.\nTo do that, give him 6 dark iron ale mugs, which can be bought from Plugger Spazzring.\nRocknot will break one of the kegs, it'll blow the door open and Phalanx will be angry.",
 					groups = {
@@ -2888,6 +2933,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(384, {	-- Ambassador Flamelash
+					-- #if AFTER MOP
+					journalEncounterID = 384,	-- Ambassador Flamelash
+					-- #endif
 					creatureID = 9156,
 					groups = {
 						i(11809),	-- Flame Wrath
@@ -2906,6 +2954,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 				}),
 				e(385, {	-- The Seven
+					-- #if AFTER MOP
+					journalEncounterID = 385,	-- The Seven
+					-- #endif
 					creatureID = 9039,	-- Doom'rel
 					provider = { "o", 169243 },	-- Chest of The Seven
 					modelScale = 3,
@@ -2923,6 +2974,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(386, {	-- Magmus
+					-- #if AFTER MOP
+					journalEncounterID = 386,	-- Magmus
+					-- #endif
 					creatureID = 9938,
 					groups = {
 						applyclassicphase(PHASE_FIVE, i(22208)),	-- Lavastone Hammer
@@ -2976,6 +3030,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				-- #endif
 				e(387, {	-- Emperor Dagran Thaurissan
+					-- #if AFTER MOP
+					journalEncounterID = 387,	-- Emperor Dagran Thaurissan
+					-- #endif
 					creatureID = 9019,
 					groups = {
 						ach(642),	-- Blackrock Depths

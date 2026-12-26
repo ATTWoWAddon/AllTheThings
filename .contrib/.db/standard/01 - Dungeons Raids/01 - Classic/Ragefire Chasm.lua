@@ -468,6 +468,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(694, {	-- Adarogg
+				-- #if AFTER MOP
+				journalEncounterID = 694,	-- Adarogg
+				-- #endif
 				creatureID = 61408,
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -483,6 +486,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(695, {	-- Dark Shaman Koranthal
+				-- #if AFTER MOP
+				journalEncounterID = 695,	-- Dark Shaman Koranthal
+				-- #endif
 				creatureID = 61412,
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -495,6 +501,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(696, {	-- Slagmaw
+				-- #if AFTER MOP
+				journalEncounterID = 696,	-- Slagmaw
+				-- #endif
 				creatureID = 61463,
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -507,6 +516,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(697, {	-- Lava Guard Gordoth
+				-- #if AFTER MOP
+				journalEncounterID = 697,	-- Lava Guard Gordoth
+				-- #endif
 				creatureID = 61528,
 				timeline = { ADDED_5_0_4 },
 				groups = {

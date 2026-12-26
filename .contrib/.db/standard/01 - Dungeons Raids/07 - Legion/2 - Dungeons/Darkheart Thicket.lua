@@ -71,13 +71,19 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(96512, e(1654, {	-- Archdruid Glaidalis
-					i(140653),	-- Pure Drop of Shaladrassil's Sap (druid appearance)
+					journalEncounterID = 1654,	-- Archdruid Glaidalis
+					groups = {
+						i(140653),	-- Pure Drop of Shaladrassil's Sap (druid appearance)
+					},
 				})),
 				cr(103344, e(1655, {	-- Oakheart
-					i(137307),	-- Corrupted Knot
-					i(211473, {	-- Corrupted Knot
-						timeline = { ADDED_11_0_2 },
-					}),
+					journalEncounterID = 1655,	-- Oakheart
+					groups = {
+						i(137307),	-- Corrupted Knot
+						i(211473, {	-- Corrupted Knot
+							timeline = { ADDED_11_0_2 },
+						}),
+					},
 				})),
 				cr(99192, e(1657, {	-- Shade of Xavius
 					ach(10783),	-- Darkheart Thicket
@@ -90,8 +96,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				cr(99192, e(1657, {	-- Shade of Xavius
-					ach(10784),	-- Heroic: Darkheart Thicket
-					i(137853),	-- Design: Sylvan Maelstrom Amulet [Rank 3] (RECIPE!)
+					journalEncounterID = 1657,	-- Shade of Xavius
+					groups = {
+						ach(10784),	-- Heroic: Darkheart Thicket
+						i(137853),	-- Design: Sylvan Maelstrom Amulet [Rank 3] (RECIPE!)
+					},
 				})),
 			}),
 			n(MYTHIC_PLUS, sharedDataSelf({ timeline = { ADDED_10_2_0, REMOVED_10_2_6_SEASON_FOUR } }, {
@@ -126,17 +135,20 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(137308),	-- Clotted Sap of the Grove
 				})),
 				cr(99200, e(1656, {	-- Dresaron
-					i(139082),	-- Bramblemail Greaves
-					i(137311),	-- Chain of the Green Flight
-					i(137310),	-- Greatbelt of Disruption
-					i(139089),	-- Night Dreamer Robe
-					i(137312),	-- Nightmare Egg Shell
-					i(139056),	-- Nightsfall Gauntlets
-					i(137309),	-- Slipstream Shoulderpads
-					i(134461),	-- Thermal Bindings
-					i(139070),	-- Tranquil Bough Hood
-					i(134464),	-- Whelp Handler's Lined Boots
-					i(137313),	-- Roiling Fog
+					journalEncounterID = 1656,	-- Dresaron
+					groups = {
+						i(139082),	-- Bramblemail Greaves
+						i(137311),	-- Chain of the Green Flight
+						i(137310),	-- Greatbelt of Disruption
+						i(139089),	-- Night Dreamer Robe
+						i(137312),	-- Nightmare Egg Shell
+						i(139056),	-- Nightsfall Gauntlets
+						i(137309),	-- Slipstream Shoulderpads
+						i(134461),	-- Thermal Bindings
+						i(139070),	-- Tranquil Bough Hood
+						i(134464),	-- Whelp Handler's Lined Boots
+						i(137313),	-- Roiling Fog
+					},
 				})),
 				cr(99192, e(1657, {	-- Shade of Xavius
 					i(134448),	-- Ashen Satyr Leggings

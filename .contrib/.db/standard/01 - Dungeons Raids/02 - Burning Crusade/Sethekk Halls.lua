@@ -16,6 +16,13 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[SYTH] = 541,	-- Darkweaver Syth
+	[ANZU] = 542,	-- Anzu
+	[IKISS] = 543,	-- Talon King Ikiss
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
@@ -342,6 +349,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(25461, { timeline = { REMOVED_7_1_0 } }),	-- Book of Forgotten Names
 				}),
 				applyclassicphase(TBC_PHASE_TWO_SWIFTFLIGHTFORM, e(542, {	-- Anzu
+					-- #if AFTER MOP
+					journalEncounterID = InstanceHelper.JournalEncounterIDs[ANZU],	-- Anzu
+					-- #endif
 					-- #if BEFORE 4.0.1
 					description = "This special encounter can be started by a Druid that has completed the 'Vanquish the Raven God' quest chain. It's the same quest chain that grants them Swift Flight Form, so if you see a speedy flappy boi out in the world and they join your dungeon group, you're pretty much guaranteed to have a shot at this... unless they forget the quest item (in the keyring) used to summon him. :)\n\nDruids: You can right click this boss to see the quest chain you need to finish.",
 					sourceQuest = 11001,	-- Vanquish the Raven God

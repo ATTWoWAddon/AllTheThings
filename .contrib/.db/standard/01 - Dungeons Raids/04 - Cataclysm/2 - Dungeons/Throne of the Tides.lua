@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[NAZJAR] = 101,	-- Lady Naz'jar
+	[ULTHOK] = 102,	-- Commander Ulthok, the Festering Prince
+	[GHURSHA] = 103,	-- Mindbender Ghur'sha
+	[OZUMAT] = 104,	-- Ozumat
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

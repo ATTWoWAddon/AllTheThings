@@ -748,6 +748,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(443, {	-- Hearthsinger Forresten
+						-- #if AFTER MOP
+						journalEncounterID = 443,	-- Hearthsinger Forresten
+						-- #endif
 						creatureID = 10558,	-- Hearthsinger Forresten
 						groups = {
 							i(13379),	-- Piccolo of the Flaming Fire
@@ -764,6 +767,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(450, {	-- The Unforgiven
+						-- #if AFTER MOP
+						journalEncounterID = 450,	-- The Unforgiven
+						-- #endif
 						creatureID = 10516,	-- The Unforgiven
 						groups = {
 							-- #if AFTER 6.0.1
@@ -783,6 +789,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(445, {	-- Timmy the Cruel
+						-- #if AFTER MOP
+						journalEncounterID = 445,	-- Timmy the Cruel
+						-- #endif
 						creatureID = 10808,	-- Timmy the Cruel
 						groups = {
 							i(13401),	-- The Cruel Hand of Timmy
@@ -828,6 +837,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(446, {	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
+						-- #if AFTER MOP
+						journalEncounterID = 446,	-- Willey Hopebreaker
+						-- #endif
 						creatureID = 10997,	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
 						groups = {
 							i(12839),	-- Plans: Heartseeker (RECIPE!)
@@ -849,6 +861,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(448, {	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
+						-- #if AFTER MOP
+						journalEncounterID = 448,	-- Instructor Galford
+						-- #endif
 						creatureID = 10811,	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
 						groups = {
 							i(65615, {	-- Annals of the Silver Hand
@@ -876,6 +891,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(449, {	-- Balnazzar
+						-- #if AFTER MOP
+						journalEncounterID = 449,	-- Balnazzar
+						-- #endif
 						creatureID = 10813,	-- Balnazzar
 						crs = { 10812 },	-- Grand Crusader Dathrohan
 						groups = {
@@ -1014,6 +1032,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 					}),
 					e(452, {	-- Nerub'enkan
+						-- #if AFTER MOP
+						journalEncounterID = 452,	-- Nerub'enkan
+						-- #endif
 						creatureID = 10437,	-- Nerub'enkan
 						groups = {
 							i(13176, {	-- Scourge Data
@@ -1059,6 +1080,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(451, {	-- Baroness Anastari
+						-- #if AFTER MOP
+						journalEncounterID = 451,	-- Baroness Anastari
+						-- #endif
 						creatureID = 10436,	-- Baroness Anastari
 						groups = {
 							i(13534),	-- Banshee Finger
@@ -1080,6 +1104,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(453, {	-- Maleki the Pallid
+						-- #if AFTER MOP
+						journalEncounterID = 453,	-- Maleki the Pallid
+						-- #endif
 						creatureID = 10438,	-- Maleki the Pallid
 						groups = {
 							i(12833),	-- Plans: Hammer of the Titans (RECIPE!)
@@ -1098,6 +1125,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(454, {	-- Magistrate Barthilas
+						-- #if AFTER MOP
+						journalEncounterID = 454,	-- Magistrate Barthilas
+						-- #endif
 						creatureID = 10435,	-- Magistrate Barthilas
 						description = "If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",
 						groups = {
@@ -1113,6 +1143,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(455, {	-- Ramstein the Gorger
+						-- #if AFTER MOP
+						journalEncounterID = 455,	-- Ramstein the Gorger
+						-- #endif
 						creatureID = 10439,	-- Ramstein the Gorger
 						groups = {
 							i(15880),	-- Head of Ramstein the Gorger
@@ -1128,6 +1161,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(456, {	-- Baron Rivendare [Classic] / Lord Aurius Rivendare [CATA+]
+						-- #if AFTER MOP
+						journalEncounterID = 456,	-- Lord Aurius Rivendare
+						-- #endif
 						crs = {
 							-- #if AFTER CATA
 							45412,	-- Lord Aurius Rivendare

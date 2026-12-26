@@ -774,6 +774,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if AFTER 6.0.2
 			e(468, {	-- The Lost Dwarves (Baelog)
+				-- #if AFTER MOP
+				journalEncounterID = 468,	-- The Lost Dwarves
+				-- #endif
 				crs = {
 					6906,	-- Baelog
 					6908,	-- Olaf
@@ -837,6 +840,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(467, {	-- Revelosh
+				-- #if AFTER MOP
+				journalEncounterID = 467,	-- Revelosh
+				-- #endif
 				creatureID = 6910,
 				groups = {
 					i(7741, {	-- The Shaft of Tsol
@@ -869,6 +875,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 			-- #endif
 					e(469, {	-- Ironaya
+						-- #if AFTER MOP
+						journalEncounterID = 469,	-- Ironaya
+						-- #endif
 						-- #if AFTER 4.1.0
 						provider = { "o", 124371 },	-- Keystone
 						-- #endif
@@ -890,6 +899,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(748, {	-- Obsidian Sentinel
+				-- #if AFTER MOP
+				journalEncounterID = 748,	-- Obsidian Sentinel
+				-- #endif
 				creatureID = 7023,
 				groups = {
 					i(62053, {	-- Obsidian Power Core
@@ -902,6 +914,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(470, {	-- Ancient Stone Keeper
+				-- #if AFTER MOP
+				journalEncounterID = 470,	-- Ancient Stone Keeper
+				-- #endif
 				creatureID = 7206,
 				groups = {
 					i(62055, {	-- Titan Power Core
@@ -921,6 +936,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(471, {	-- Galgann Firehammer
+				-- #if AFTER MOP
+				journalEncounterID = 471,	-- Galgann Firehammer
+				-- #endif
 				creatureID = 7291,
 				groups = {
 					i(9419),	-- Galgann's Firehammer
@@ -930,6 +948,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(472, {	-- Grimlok
+				-- #if AFTER MOP
+				journalEncounterID = 472,	-- Grimlok
+				-- #endif
 				creatureID = 4854,
 				groups = {
 					i(7670),	-- Shattered Necklace Sapphire
@@ -945,6 +966,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(473, {	-- Archaedas
+				-- #if AFTER MOP
+				journalEncounterID = 473,	-- Archaedas
+				-- #endif
 				creatureID = 2748,
 				groups = {
 					ach(638),	-- Uldaman

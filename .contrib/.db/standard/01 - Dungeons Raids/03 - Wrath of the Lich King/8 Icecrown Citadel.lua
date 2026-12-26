@@ -1279,6 +1279,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				n(STORMING_THE_CITADEL, {
 					e(1624, {	-- Lord Marrowgar
+						-- #if RETAIL
+						journalEncounterID = 1624,	-- Lord Marrowgar
+						-- #endif
 						creatureID = 36612,	-- Lord Marrowgar
 						groups = {
 							i(142094, {	-- Boneshard (PET!)
@@ -1287,6 +1290,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1628, {	-- Deathbringer Saurfang
+						-- #if RETAIL
+						journalEncounterID = 1628,	-- Deathbringer Saurfang
+						-- #endif
 						creatureID = 37813,	-- Deathbringer Saurfang
 						groups = {
 							i(142095, {	-- Blood Boil (PET!)
@@ -1308,6 +1314,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 				n(THE_PLAGUEWORKS, {
 					e(1631, {	-- Professor Putricide
+						-- #if RETAIL
+						journalEncounterID = 1631,	-- Professor Putricide
+						-- #endif
 						creatureID = 36678,	-- Professor Putricide
 						groups = {
 							i(142096, {	-- Blightbreath (PET!)
@@ -1318,6 +1327,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 				n(THE_FROSTWING_HALLS, {
 					e(1635, {	-- Sindragosa
+						-- #if RETAIL
+						journalEncounterID = 1635,	-- Sindragosa
+						-- #endif
 						creatureID = 36853,	-- Sindragosa
 						groups = {
 							i(142097, {	-- Soulbroken Whelpling (PET!)
@@ -1326,6 +1338,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1636, {	-- The Lich King
+						-- #if RETAIL
+						journalEncounterID = 1636,	-- The Lich King
+						-- #endif
 						creatureID = 36597,	-- The Lich King
 						groups = {
 							i(138955, {	-- Illusion: Rune of Razorice (ILLUSION!)
@@ -1381,6 +1396,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1625, {	-- Lady Deathwhisper
+						-- #if RETAIL
+						journalEncounterID = 1625,	-- Lady Deathwhisper
+						-- #endif
 						creatureID = 36855,	-- Lady Deathwhisper
 						groups = {
 							ach(4535),	-- Full House (10 player)
@@ -1399,6 +1417,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1626, {	-- Icecrown Gunship Battle [High Overlord Saurfang (A) / Muradin Bronzebeard (H)]
+						-- #if RETAIL
+						journalEncounterID = 1626,	-- Icecrown Gunship Battle
+						-- #endif
 						-- This is a smart header that will change itself to the faction specific version on initial load.
 						providers = {
 							{ "o", 201873 },	-- Gunship Armory (A)
@@ -1464,6 +1485,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1629, {	-- Festergut
+						-- #if RETAIL
+						journalEncounterID = 1629,	-- Festergut
+						-- #endif
 						creatureID = 36626,	-- Festergut
 						groups = {
 							ach(4577),	-- Flu Shot Shortage (10 player)
@@ -1485,6 +1509,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1630, {	-- Rotface
+						-- #if RETAIL
+						journalEncounterID = 1630,	-- Rotface
+						-- #endif
 						creatureID = 36627,	-- Rotface
 						groups = {
 							ach(4538),	-- Dances with Oozes (10 player)
@@ -1530,6 +1557,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1632, {	-- Blood Prince Council
+						-- #if RETAIL
+						journalEncounterID = 1632,	-- Blood Prince Council
+						-- #endif
 						crs = {
 							37972,	-- Prince Keleseth
 							37973,	-- Prince Taldaram
@@ -1552,6 +1582,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1633, {	-- Blood-Queen Lana'thel
+						-- #if RETAIL
+						journalEncounterID = 1633,	-- Blood-Queen Lana'thel
+						-- #endif
 						creatureID = 37955,	-- Blood-Queen Lana'thel
 						groups = {
 							ach(4539, {	-- Once Bitten, Twice Shy (10 player)
@@ -1583,6 +1616,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1634, {	-- Valithria Dreamwalker
+						-- #if RETAIL
+						journalEncounterID = 1634,	-- Valithria Dreamwalker
+						-- #endif
 						creatureID = 36789,	-- Valithria Dreamwalker
 						groups = {
 							ach(4579),	-- Portal Jockey (10 player)

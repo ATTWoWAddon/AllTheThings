@@ -112,6 +112,9 @@ local SARTH_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_
 		}),
 	}),
 	e(1616, {	-- Sartharion
+		-- #if RETAIL
+		journalEncounterID = 1616,	-- Sartharion
+		-- #endif
 		creatureID = 28860,	-- Sartharion
 		groups = {
 			ach(1876),	-- Besting the Black Dragonflight [10 player]

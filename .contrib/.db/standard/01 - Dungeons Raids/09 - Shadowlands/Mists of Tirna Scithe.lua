@@ -27,6 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2400, {	-- Ingra Maloch
+					journalEncounterID = 2400,	-- Ingra Maloch
 					crs = {
 						164567,	-- Ingra Maloch
 						164804,	-- Droman Oulfarran
@@ -53,6 +54,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2402, {	-- Mistcaller
+					journalEncounterID = 2402,	-- Mistcaller
 					crs = { 164501 },	-- Mistcaller
 					groups = {
 						-- Legendaries
@@ -77,6 +79,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2405, {	-- Tred'ova
+					journalEncounterID = 2405,	-- Tred'ova
 					crs = { 164517 },	-- Tred'ova
 					groups = {
 						ach(14371),	-- Mists of Tirna Scithe

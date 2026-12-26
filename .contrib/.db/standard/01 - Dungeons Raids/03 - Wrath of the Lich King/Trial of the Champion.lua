@@ -38,6 +38,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[GRAND_CHAMPIONS] = 634,	-- Grand Champions
+	[EADRIC] = 635,	-- Eadric the Pure
+	[PALETRESS] = 636,	-- Argent Confessor Paletress
+	[BLACK_KNIGHT] = 637,	-- The Black Knight
+}
+-- #endif
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

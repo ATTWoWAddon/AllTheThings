@@ -601,6 +601,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			-- #if AFTER MOP
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC, {
 				e(674, {	-- High Inquisitor Whitemane
+					-- #if AFTER MOP
+					journalEncounterID = 674,	-- High Inquisitor Whitemane
+					-- #endif
 					crs = {
 						3977,	-- High Inquisitor Whitemane
 						60040,	-- Commander Durand
@@ -783,6 +786,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(7757),	-- Windweaver Staff
 				}),
 				e(688, {	-- Thalnos the Soulrender
+					-- #if AFTER MOP
+					journalEncounterID = 688,	-- Thalnos the Soulrender
+					-- #endif
 					creatureID = 59789,	-- Thalnos the Soulrender
 					timeline = { ADDED_5_0_4 },
 					groups = {
@@ -794,6 +800,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(671, {	-- Brother Korloff
+					-- #if AFTER MOP
+					journalEncounterID = 671,	-- Brother Korloff
+					-- #endif
 					creatureID = 59223,	-- Brother Korloff
 					timeline = { ADDED_5_0_4 },
 					groups = {

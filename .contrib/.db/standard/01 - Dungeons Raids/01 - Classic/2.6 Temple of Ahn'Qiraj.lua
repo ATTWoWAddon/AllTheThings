@@ -1609,6 +1609,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1543, {	-- The Prophet Skeram
+				-- #if RETAIL
+				journalEncounterID = 1543,	-- The Prophet Skeram
+				-- #endif
 				creatureID = 15263,
 				groups = {
 					i(22222),	-- Plans: Thick Obsidian Breastplate (RECIPE!)
@@ -1632,6 +1635,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #if AFTER LEGION
 			e(1547, {	-- Silithid Royalty
+				-- #if RETAIL
+				journalEncounterID = 1547,	-- Silithid Royalty
+				-- #endif
 				description = "This can be a fairly -buggy- encounter if you don't do it right. Kill 1 boss at a time and allow it to get consumed. Then kill the next one and allow it to also get consumed. The last boss you leave alive determines the loot that can drop.",
 				groups = {
 			-- #endif
@@ -1697,6 +1703,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #endif
 			e(1544, {	-- Battleguard Sartura
+				-- #if RETAIL
+				journalEncounterID = 1544,	-- Battleguard Sartura
+				-- #endif
 				creatureID = 15516,
 				groups = {
 					i(21673),	-- Silithid Claw
@@ -1715,6 +1724,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1545, {	-- Fankriss the Unyielding
+				-- #if RETAIL
+				journalEncounterID = 1545,	-- Fankriss the Unyielding
+				-- #endif
 				creatureID = 15510,
 				groups = {
 					i(21635),	-- Barb of the Sand Reaver
@@ -1737,6 +1749,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1548, {	-- Viscidus
+				-- #if RETAIL
+				journalEncounterID = 1548,	-- Viscidus
+				-- #endif
 				description =
 					-- #if BEFORE CATA
 					"This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",
@@ -1762,6 +1777,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1546, {	-- Princess Huhuran
+				-- #if RETAIL
+				journalEncounterID = 1546,	-- Princess Huhuran
+				-- #endif
 				creatureID = 15509,
 				groups = {
 					i(20928),	-- Qiraji Bindings of Command
@@ -1776,6 +1794,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #if AFTER LEGION
 			e(1549, {	-- The Twin Emperors
+				-- #if RETAIL
+				journalEncounterID = 1549,	-- The Twin Emperors
+				-- #endif
+				groups = {
 			-- #endif
 				n(15276, {	-- Emperor Vek'lor
 					i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
@@ -1802,9 +1824,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					i(21609),	-- Regenerating Belt of Vek'nilash
 				}),
 			-- #if AFTER LEGION
+				},
 			}),
 			-- #endif
 			e(1550, {	-- Ouro
+				-- #if RETAIL
+				journalEncounterID = 1550,	-- Ouro
+				-- #endif
 				creatureID = 15517,
 				groups = {
 					i(20927),	-- Ouro's Intact Hide
@@ -1821,6 +1847,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1551, {	-- C'Thun
+				-- #if RETAIL
+				journalEncounterID = 1551,	-- C'Thun
+				-- #endif
 				creatureID = 15727,
 				groups = {
 					ach(687),	-- Temple of Ahn'Qiraj

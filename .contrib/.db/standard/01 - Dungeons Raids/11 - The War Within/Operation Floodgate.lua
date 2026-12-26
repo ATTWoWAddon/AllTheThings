@@ -15,6 +15,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 		groups = {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2648, {	-- Big M.O.M.M.A.
+					journalEncounterID = 2648,	-- Big M.O.M.M.A.
 					crs = { 226398 },	-- Big M.O.M.M.A.
 					groups = {
 						i(232542),	-- Darkfuse Medichopper
@@ -25,6 +26,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2649, {	-- Demolition Duo
+					journalEncounterID = 2649,	-- Demolition Duo
 					crs = {
 						226402,	-- Bront
 						226403,	-- Keeza Quickfuse
@@ -38,6 +40,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2650, {	-- Swampface
+					journalEncounterID = 2650,	-- Swampface
 					crs = { 226396 },	-- Swampface
 					groups = {
 						i(236768),	-- Craboom (PET!)
@@ -49,6 +52,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2651, {	-- Geezle Gigazap
+					journalEncounterID = 2651,	-- Geezle Gigazap
 					crs = { 236950 },	-- Geezle Gigazap
 					groups = {
 						ach(41339),	-- Operation: Floodgate

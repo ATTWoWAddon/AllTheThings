@@ -404,6 +404,18 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[OREGORGER] = 1202,	-- Oregorger
+	[GRUUL] = 1161,	-- Gruul
+	[BLAST_FURNACE] = 1154,	-- The Blast Furnace
+	[HANSGAR_AND_FRANZOK] = 1155,	-- Hans'gar and Franzok
+	[FLAMEBENDER_KAGRAZ] = 1123,	-- Flamebender Ka'graz
+	[KROMOG] = 1162,	-- Kromog
+	[BEASTLORD_DARMAC] = 1122,	-- Beastlord Darmac
+	[OPERATOR_THOGAR] = 1147,	-- Operator Thogar
+	[IRON_MAIDENS] = 1203,	-- The Iron Maidens
+	[BLACKHAND] = 959,	-- Blackhand
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 

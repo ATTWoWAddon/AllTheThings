@@ -599,6 +599,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(457, {	-- Avatar of Hakkar
+				-- #if AFTER MOP
+				journalEncounterID = 457,	-- Avatar of Hakkar
+				-- #endif
 				crs = {
 					8443,	-- Avatar of Hakkar
 					8440,	-- Shade of Hakkar
@@ -646,6 +649,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #else
 			e(458, {	-- Jammal'an the Prophet & Ogom the Wretched
+				-- #if AFTER MOP
+				journalEncounterID = 458,	-- Jammal'an the Prophet
+				-- #endif
 				crs = { 5710, 5711 },
 				groups = {
 					i(6212),	-- Head of Jammal'an
@@ -662,6 +668,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(459, {	-- Wardens of the Dream
+				-- #if AFTER MOP
+				journalEncounterID = 459,	-- Wardens of the Dream
+				-- #endif
 				-- #if BEFORE WRATH
 				description = "These four dragons come in pairs. You can tank them away from each other if you pull the one that's behind the other one and get really lucky.",
 				-- #endif
@@ -683,6 +692,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(463, {	-- Shade of Erankikus
+				-- #if AFTER MOP
+				journalEncounterID = 463,	-- Shade of Eranikus
+				-- #endif
 				creatureID = 5709,
 				groups = {
 					ach(641),	-- Sunken Temple

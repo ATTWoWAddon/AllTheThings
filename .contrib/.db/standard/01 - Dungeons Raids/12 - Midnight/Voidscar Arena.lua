@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[TAZRAH] = 2791,	-- Taz'Rah
+	[ATROXUS] = 2792,	-- Atroxus
+	[CHARONUS] = 2793,	-- Charonus
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

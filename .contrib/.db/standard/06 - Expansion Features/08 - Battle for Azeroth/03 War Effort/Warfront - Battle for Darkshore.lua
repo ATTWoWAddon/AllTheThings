@@ -49,6 +49,7 @@ root(ROOTS.ExpansionFeatures,
 						modID = 3,
 						groups = {
 							e(2345, {	-- Ivus the Decayed [Alliance Only]
+								journalEncounterID = 2345,	-- Ivus the Decayed
 								creatureID = 148295,	-- Ivus the Decayed
 								questID = 54895,	-- Ivus the Decayed (WQ)
 								coord = { 41.47, 35.97, DARKSHORE },
@@ -71,6 +72,7 @@ root(ROOTS.ExpansionFeatures,
 								},
 							}),
 							e(2329, {	-- Ivus the Forest Lord [Horde Only]
+								journalEncounterID = 2329,	-- Ivus the Forest Lord
 								creatureID = 144946,	-- Ivus the Forest Lord
 								questID = 54896,	-- Ivus the Forest Lord (WQ)
 								coord = { 41.4, 35.9, DARKSHORE },

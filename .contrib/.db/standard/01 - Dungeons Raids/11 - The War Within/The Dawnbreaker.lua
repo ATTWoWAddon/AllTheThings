@@ -21,6 +21,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2580, {	-- Speaker Shadowcrown
+					journalEncounterID = 2580,	-- Speaker Shadowcrown
 					crs = { 211087 },	-- Speaker Shadowcrown
 					groups = {
 						i(221136),	-- Devout Zealot's Ring
@@ -32,6 +33,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2581, {	-- Anub'ikkaj
+					journalEncounterID = 2581,	-- Anub'ikkaj
 					crs = { 211089 },	-- Anub'ikkaj
 					groups = {
 						i(221137),	-- Black Shepherd's Guisarme
@@ -45,6 +47,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2593, {	-- Rasha'nan
+					journalEncounterID = 2593,	-- Rasha'nan
 					crs = { 213937 },	-- Rasha'nan
 					groups = {
 						ach(40599),	-- The Dawnbreaker

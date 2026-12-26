@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[OOK_OOK] = 668,	-- Ook-Ook
+	[HOPTALLUS] = 669,	-- Hoptallus
+	[YAN_ZHU] = 670,	-- Yan-Zhu the Uncasked
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

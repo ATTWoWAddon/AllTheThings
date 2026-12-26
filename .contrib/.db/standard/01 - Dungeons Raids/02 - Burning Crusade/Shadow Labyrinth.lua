@@ -18,6 +18,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[HELLMAW] = 544,	-- Ambassador Hellmaw
+	[BLACKHEART] = 545,	-- Blackheart the Inciter
+	[VORPIL] = 546,	-- Grandmaster Vorpil
+	[MURMUR] = 547,	-- Murmur
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

@@ -18,6 +18,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[PANDEMONIUS] = 534,	-- Pandemonius
+	[TAVAROK] = 535,	-- Tavarok
+	[YOR] = 536,	-- Yor
+	[SHAFFAR] = 537,	-- Nexus-Prince Shaffar
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
@@ -289,6 +297,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 				BossOnly(TAVAROK),
 				e(536, {	-- Yor
+					-- #if AFTER MOP
+					journalEncounterID = InstanceHelper.JournalEncounterIDs[YOR],	-- Yor
+					-- #endif
 					providers = {
 						{ "o", 185522 },	-- Shaffar's Stasis Chamber
 						{ "i", 32092 },	-- The Eye of Haramad
@@ -409,6 +420,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(27823),	-- Shard Encrusted Breastplate
 				}),
 				e(536, {	-- Yor
+					-- #if AFTER MOP
+					journalEncounterID = InstanceHelper.JournalEncounterIDs[YOR],	-- Yor
+					-- #endif
 					providers = {
 						{ "o", 185522 },	-- Shaffar's Stasis Chamber
 						{ "i", 32092 },	-- The Eye of Haramad

@@ -41,6 +41,11 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[ROCKET_BORKA] = 1138,	-- Rocketspark and Borka
+	[NITROGG] = 1163,	-- Nitrogg Thundertower
+	[TOVRA] = 1133,	-- Skylord Tovra
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 

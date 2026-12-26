@@ -65,6 +65,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			})),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2082, {	-- Priestess Alun'za
+					journalEncounterID = 2082,	-- Priestess Alun'za
 					crs = { 122967 },	-- Priestess Alun'za
 					groups = {
 						i(158321),	-- Wand of Zealous Purification
@@ -79,6 +80,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2036, {	-- Vol'kaal
+					journalEncounterID = 2036,	-- Vol'kaal
 					crs = { 122965 },	-- Vol'kaal
 					groups = {
 						i(159632),	-- Adulation Enforcer
@@ -91,6 +93,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2083, {	-- Rezan
+					journalEncounterID = 2083,	-- Rezan
 					crs = { 122963 },	-- Rezan
 					groups = {
 						i(168139),	-- Long Regal Sinew (LW reagent, has the highest drop chance from this boss)
@@ -106,6 +109,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2030, {	-- Yazma
+					journalEncounterID = 2030,	-- Yazma
 					crs = { 122968 },	-- Yazma
 					groups = {
 						ach(12824),	-- Atal'Dazar

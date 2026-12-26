@@ -306,6 +306,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				coord = { 78.0, 55.7, MARAUDON_OUTDOOR_LEVEL1 },	-- Maraudon [Orange], The Wicked Grotto [Desolace]
 				groups = {
 					e(423, {	-- Noxxion
+						-- #if AFTER MOP
+						journalEncounterID = 423,	-- Noxxion
+						-- #endif
 						creatureID = 13282,
 						groups = {
 							i(17702),	-- Celebrian Rod
@@ -321,6 +324,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(424, {	-- Razorlash
+						-- #if AFTER MOP
+						journalEncounterID = 424,	-- Razorlash
+						-- #endif
 						creatureID = 12258,
 						groups = {
 							i(132562, {	-- Leaf-Scale Pauldrons
@@ -345,6 +351,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				groups = {
 					-- #if AFTER 4.0.3
 					e(425, {	-- Tinkerer Gizlock
+						-- #if AFTER MOP
+						journalEncounterID = 425,	-- Tinkerer Gizlock
+						-- #endif
 						creatureID = 13601,
 						groups = {
 							i(17719),	-- Inventor's Focal Sword
@@ -357,6 +366,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					e(427, {	-- Lord Vyletongue
+						-- #if AFTER MOP
+						journalEncounterID = 427,	-- Lord Vyletongue
+						-- #endif
 						creatureID = 12236,
 						groups = {
 							i(17703),	-- Celebrian Diamond
@@ -391,6 +403,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				groups = {
 					e(428, {	-- Celebras the Cursed
+						-- #if AFTER MOP
+						journalEncounterID = 428,	-- Celebras the Cursed
+						-- #endif
 						creatureID = 12225,
 						groups = {
 							i(17738),	-- Claw of Celebras
@@ -402,6 +417,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(429, {	-- Landslide
+						-- #if AFTER MOP
+						journalEncounterID = 429,	-- Landslide
+						-- #endif
 						creatureID = 12203,
 						groups = {
 							i(17943),	-- Fist of Stone
@@ -428,6 +446,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					e(430, {	-- Rotgrip
+						-- #if AFTER MOP
+						journalEncounterID = 430,	-- Rotgrip
+						-- #endif
 						creatureID = 13596,
 						modelScale = 1.5,
 						groups = {
@@ -443,6 +464,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(431, {	-- Princess Theradras
+						-- #if AFTER MOP
+						journalEncounterID = 431,	-- Princess Theradras
+						-- #endif
 						creatureID = 12201,
 						modelScale = 2,
 						groups = {

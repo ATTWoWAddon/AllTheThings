@@ -101,6 +101,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					}),
 				})),
 				e(1486, {	-- Hyrja
+					journalEncounterID = 1486,	-- Hyrja
 					creatureID = 95833,	-- Hyrja
 					groups = {
 						i(140657),	-- Crest of the Lightborn [Priest Hidden Artifact Appearance]
@@ -117,6 +118,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					}),
 				})),
 				e(1489, {	-- Odyn
+					journalEncounterID = 1489,	-- Odyn
 					creatureID = 95676,	-- Odyn
 					groups = {
 						ach(10786),	-- Halls of Valor
@@ -130,6 +132,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			})),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(1488, {	-- God-King Skovald
+					journalEncounterID = 1488,	-- God-King Skovald
 					creatureID = 95675,	-- God-King Skovald
 					groups = {
 						i(140660),	-- Haft of the God-King
@@ -144,6 +147,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(1485, {	-- Hymdall
+					journalEncounterID = 1485,	-- Hymdall
 					creatureID = 94960,	-- Hymdall
 					groups = {
 						i(133621),	-- Adorned Guardian's Bracers
@@ -177,6 +181,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1487, {	-- Fenryr
+					journalEncounterID = 1487,	-- Fenryr
 					creatureID = 99868,	-- Fenryr
 					groups = {
 						i(133633),	-- Wolfstride Pendant

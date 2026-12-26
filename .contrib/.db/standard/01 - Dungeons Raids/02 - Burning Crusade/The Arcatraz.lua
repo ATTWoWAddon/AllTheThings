@@ -18,6 +18,14 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[ZEREKETH] = 548,	-- Zereketh the Unbound
+	[DALLIAH] = 549,	-- Dalliah the Doomsayer
+	[SOCCOTHRATES] = 550,	-- Wrath-Scryer Soccothrates
+	[SKYRISS] = 551,	-- Harbinger Skyriss
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

@@ -279,26 +279,33 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.ALL, {
 				cr(55265, e(311, {	-- Morchok
+					journalEncounterID = 311,	-- Morchok
 					-- Placeholder for criteria
 				})),
 				cr(55308, e(324, {	-- Warlord Zon'ozz
+					journalEncounterID = 324,	-- Warlord Zon'ozz
 					-- Placeholder for criteria
 				})),
 				cr(55312, e(325, {	-- Yor'sahj the Unsleeping
+					journalEncounterID = 325,	-- Yor'sahj the Unsleeping
 					-- i(152979, {	-- Faceless Mindlasher (PET!)
 					-- 	timeline = { ADDED_7_3_0 },
 					-- }),
 				})),
 				cr(55689, e(317, {	-- Hagara the Stormbinder
+					journalEncounterID = 317,	-- Hagara the Stormbinder
 					-- Placeholder for criteria
 				})),
 				cr(55294, e(331, {	-- Ultraxion
+					journalEncounterID = 331,	-- Ultraxion
 					-- Placeholder for criteria
 				})),
 				cr(56427, e(332, {	-- Warmaster Blackhorn
+					journalEncounterID = 332,	-- Warmaster Blackhorn
 					-- Placeholder for criteria
 				})),
 				cr(53879, e(318, {	-- Spine of Deathwing
+					journalEncounterID = 318,	-- Spine of Deathwing
 					-- i(152980, {	-- Corrupted Blood (PET!)
 					-- 	timeline = { ADDED_7_3_0 },
 					-- }),
@@ -784,15 +791,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						i(77197),	-- Wrath of Unchaining
 					})),
 					cr(56173, e(333, {	-- Madness of Deathwing
-						i(77191),	-- Gurthalak, Voice of the Deeps
-						i(77194),	-- Kiril, Fury of Beasts
-						i(77190),	-- Ti'tahk, the Steps of Time
-						i(77189),	-- Blade of the Unmaker
-						i(77196),	-- Maw of the Dragonlord
-						i(77188),	-- No'Kaled, the Elements of Death
-						i(77195),	-- Rathrak, the Poisonous Mind
-						i(77193),	-- Souldrinker
-						i(78359),	-- Vishanka, Jaws of the Earth
+						journalEncounterID = 333,	-- Madness of Deathwing
+						groups = {
+							i(77191),	-- Gurthalak, Voice of the Deeps
+							i(77194),	-- Kiril, Fury of Beasts
+							i(77190),	-- Ti'tahk, the Steps of Time
+							i(77189),	-- Blade of the Unmaker
+							i(77196),	-- Maw of the Dragonlord
+							i(77188),	-- No'Kaled, the Elements of Death
+							i(77195),	-- Rathrak, the Poisonous Mind
+							i(77193),	-- Souldrinker
+							i(78359),	-- Vishanka, Jaws of the Earth
+						},
 					})),
 				},
 			}),

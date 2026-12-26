@@ -969,6 +969,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1537, {	-- Kurinnaxx
+				-- #if RETAIL
+				journalEncounterID = 1537,	-- Kurinnaxx
+				-- #endif
 				creatureID = 15348,
 				groups = {
 					i(22217, {	-- Kurinnaxx's Venom Sac
@@ -999,6 +1002,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1538, {	-- General Rajaxx
+				-- #if RETAIL
+				journalEncounterID = 1538,	-- General Rajaxx
+				-- #endif
 				-- #if BEFORE TBC
 				description = "Speak with Lieutenant General Andorov in order to start the encounter. Andorov must survive the fight in order to defeat the encounter.",
 				-- #endif
@@ -1028,6 +1034,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1540, {	-- Buru the Gorger
+				-- #if RETAIL
+				journalEncounterID = 1540,	-- Buru the Gorger
+				-- #endif
 				creatureID = 15370,
 				groups = {
 					i(21485),	-- Buru's Skull Fragment
@@ -1040,6 +1049,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1541, {	-- Ayamiss the Hunter
+				-- #if RETAIL
+				journalEncounterID = 1541,	-- Ayamiss the Hunter
+				-- #endif
 				creatureID = 15369,
 				groups = {
 					i(21466),	-- Stinger of Ayamiss
@@ -1072,6 +1084,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1539, {	-- Moam
+				-- #if RETAIL
+				journalEncounterID = 1539,	-- Moam
+				-- #endif
 				creatureID = 15340,
 				groups = {
 					i(21471),	-- Talon of Furious Concentration
@@ -1091,6 +1106,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1542, {	-- Ossirian the Unscarred
+				-- #if RETAIL
+				journalEncounterID = 1542,	-- Ossirian the Unscarred
+				-- #endif
 				creatureID = 15339,
 				groups = {
 					ach(689),	-- Ruins of Ahn'Qiraj

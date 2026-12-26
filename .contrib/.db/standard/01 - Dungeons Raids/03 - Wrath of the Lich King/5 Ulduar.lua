@@ -2160,6 +2160,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1637, {	-- Flame Leviathan
+					-- #if RETAIL
+					journalEncounterID = 1637,	-- Flame Leviathan
+					-- #endif
 					creatureID = 33113,	-- Flame Leviathan
 					groups = {
 						ach(12320, {	-- Orbit-uary
@@ -2219,6 +2222,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1638, {	-- Ignis the Furnace Master
+					-- #if RETAIL
+					journalEncounterID = 1638,	-- Ignis the Furnace Master
+					-- #endif
 					creatureID = 33118,	-- Ignis the Furnace Master
 					groups = {
 						ach(12324),	-- Hot Pocket
@@ -2257,6 +2263,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1639, {	-- Razorscale
+					-- #if RETAIL
+					journalEncounterID = 1639,	-- Razorscale
+					-- #endif
 					creatureID = 33186,	-- Razorscale
 					groups = {
 						ach(12321),	-- A Quick Shave
@@ -2296,6 +2305,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1640, {	-- XT-002 Deconstructor
+					-- #if RETAIL
+					journalEncounterID = 1640,	-- XT-002 Deconstructor
+					-- #endif
 					creatureID = 33293,	-- XT-002 Deconstructor
 					groups = {
 						ach(12330, {	-- Heartbreaker
@@ -2346,6 +2358,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1650, {	-- Algalon the Observer
+					-- #if RETAIL
+					journalEncounterID = 1650,	-- Algalon the Observer
+					-- #endif
 					creatureID = 32871,	-- Algalon the Observer
 					groups = {
 						-- #if ANYCLASSIC
@@ -2415,6 +2430,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1641, {	-- Assembly of Iron
+					-- #if RETAIL
+					journalEncounterID = 1641,	-- The Assembly of Iron
+					-- #endif
 					crs = {
 						32867,	-- Steelbreaker
 						32927,	-- Runemaster Molgeim
@@ -2474,6 +2492,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1642, {	-- Kologarn
+					-- #if RETAIL
+					journalEncounterID = 1642,	-- Kologarn
+					-- #endif
 					creatureID = 32930,	-- Kologarn
 					groups = {
 						ach(12338),	-- Disarmed
@@ -2510,6 +2531,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1643, {	-- Auriaya
+					-- #if RETAIL
+					journalEncounterID = 1643,	-- Auriaya
+					-- #endif
 					creatureID = 33515,	-- Auriaya
 					groups = {
 						ach(12341),	-- Crazy Cat Lady
@@ -2547,6 +2571,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1644, {	-- Hodir
+					-- #if RETAIL
+					journalEncounterID = 1644,	-- Hodir
+					-- #endif
 					creatureID = 32845,	-- Hodir
 					groups = {
 						ach(12343),	-- Cheese the Freeze
@@ -2593,6 +2620,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1645, {	-- Thorim
+					-- #if RETAIL
+					journalEncounterID = 1645,	-- Thorim
+					-- #endif
 					creatureID = 32865,	-- Thorim
 					groups = {
 						ach(12348),	-- Don't Stand in the Lightning
@@ -2640,6 +2670,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1646, {	-- Freya
+					-- #if RETAIL
+					journalEncounterID = 1646,	-- Freya
+					-- #endif
 					creatureID = 32906,	-- Freya
 					groups = {
 						ach(12361),	-- Con-speed-atory
@@ -2690,6 +2723,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1647, {	-- Mimiron
+					-- #if RETAIL
+					journalEncounterID = 1647,	-- Mimiron
+					-- #endif
 					crs = {
 						33350,	-- Mimiron
 						33432,	-- Leviathan Mk II
@@ -2746,6 +2782,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1648, {	-- General Vezax
+					-- #if RETAIL
+					journalEncounterID = 1648,	-- General Vezax
+					-- #endif
 					creatureID = 33271,	-- General Vezax
 					groups = {
 						ach(12373, {	-- I Love the Smell of Saronite in the Morning
@@ -2793,6 +2832,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1649, {	-- Yogg-Saron
+					-- #if RETAIL
+					journalEncounterID = 1649,	-- Yogg-Saron
+					-- #endif
 					creatureID = 33288,	-- Yogg-Saron
 					groups = {
 						-- #if ANYCLASSIC

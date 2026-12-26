@@ -8,6 +8,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 		modID = 14,
 		groups = {
 			e(2199, {	-- Azurethos, The Winged Typhoon
+				journalEncounterID = 2199,	-- Azurethos, The Winged Typhoon
 				isWeekly = true,
 				questID = 52163,	-- The Matriarch (WQ)
 				isRaid = true,
@@ -37,6 +38,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2210, {	-- Dunegorger Kraulok
+				journalEncounterID = 2210,	-- Dunegorger Kraulok
 				isWeekly = true,
 				isWorldQuest = true,
 				questID = 52196,	-- Sandswept Bones (WQ)
@@ -64,6 +66,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2197, {	-- Hailstone Construct
+				journalEncounterID = 2197,	-- Hailstone Construct
 				isWeekly = true,
 				questID = 52157,	-- A Chilling Encounter (WQ)
 				isRaid = true,
@@ -88,6 +91,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2141, {	-- Ji'arak
+				journalEncounterID = 2141,	-- Ji'arak
 				isWeekly = true,
 				isWorldQuest = true,
 				questID = 52169,	-- The Matriarch (WQ)
@@ -117,6 +121,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2139, {	-- T'zane <The Soul Terror>
+				journalEncounterID = 2139,	-- T'zane
 				isWeekly = true,
 				isWorldQuest = true,
 				questID = 52181,	-- Smoke and Shadow (WQ)
@@ -142,6 +147,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2362, {	-- Ulmath, the Soulbinder
+				journalEncounterID = 2362,	-- Ulmath, the Soulbinder
 				isWeekly = true,
 				questID = 56057,
 				isRaid = true,
@@ -172,6 +178,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2198, {	-- Warbringer Yenajz
+				journalEncounterID = 2198,	-- Warbringer Yenajz
 				isWeekly = true,
 				isWorldQuest = true,
 				questID = 52166,	-- The Faceless Herald (WQ)
@@ -197,6 +204,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2363, {	-- Wekemara
+				journalEncounterID = 2363,	-- Wekemara
 				isWeekly = true,
 				questID = 56056,
 				isRaid = true,

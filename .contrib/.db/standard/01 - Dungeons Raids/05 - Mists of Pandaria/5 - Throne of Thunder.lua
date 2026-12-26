@@ -730,15 +730,18 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						}),
 					}),
 					e(827, {	-- Jin'rokh the Breaker
+						journalEncounterID = 827,	-- Jin'rokh the Breaker
 						crs = { 69465 },	-- Jin'rokh the Breaker
 					}),
 					e(819, {	-- Horridon
+						journalEncounterID = 819,	-- Horridon
 						crs = { 68476 },	-- Horridon
 						groups = {
 							i(94574),	-- Pygmy Direhorn (PET!)
 						},
 					}),
 					e(816, {	-- Council of Elders
+						journalEncounterID = 816,	-- Council of Elders
 						crs = {
 							69131,	-- Frost King Malakk
 							69132,	-- High Priestess Mar'li
@@ -747,6 +750,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(825, {	-- Tortos
+						journalEncounterID = 825,	-- Tortos
 						crs = { 67977 },	-- Tortos
 						groups = {
 							i(98132, {	-- Shado-Pan Geyser Gun (TOY!)
@@ -756,6 +760,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(821, {	-- Megaera
+						journalEncounterID = 821,	-- Megaera
 						crs = {
 							70248,	-- Arcane Head <Head of Megaera>
 							70212,	-- Flaming Head <Head of Megaera>
@@ -765,12 +770,14 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(828, {	-- Ji-Kun
+						journalEncounterID = 828,	-- Ji-Kun
 						crs = { 69712 },	-- Ji-Kun
 						groups = {
 							i(94835),	-- Ji-Kun Hatchling (PET!)
 						},
 					}),
 					e(818, {	-- Durumu the Forgotten
+						journalEncounterID = 818,	-- Durumu the Forgotten
 						crs = { 68036 },	-- Durumu the Forgotten
 						groups = {
 							header(HEADERS.Item, 212750, {	-- Grimoire of the Ancient Observer
@@ -790,6 +797,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(820, {	-- Primordius
+						journalEncounterID = 820,	-- Primordius
 						crs = { 69017 },	-- Primordius
 						groups = {
 							-- #if AFTER 8.0.1
@@ -801,6 +809,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(824, {	-- Animus
+						journalEncounterID = 824,	-- Dark Animus
 						crs = {
 							69756,	-- Anima Orb
 							69427,	-- Dark Animus
@@ -810,6 +819,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(817, {	-- Iron Qon
+						journalEncounterID = 817,	-- Iron Qon
 						crs = {
 							68081,	-- Dam'ren <The Frozen Sage>
 							68078,	-- Iron Qon <Master of Quilen>
@@ -818,12 +828,14 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(829, {	-- Twin Empyreans
+						journalEncounterID = 829,	-- Twin Empyreans
 						crs = {
 							68904,	-- Suen <Mistress of Anger>
 							68905,	-- Lu'lin <Mistress of Solitude>
 						},
 					}),
 					e(832, {	-- Lei Shen
+						journalEncounterID = 832,	-- Lei Shen
 						crs = { 68397 },	-- Lei Shen
 						groups = {
 							i(94867),	-- Heart of the Thunder King
@@ -2778,6 +2790,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(831, {	-- Ra-den
+						journalEncounterID = 831,	-- Ra-den
 						crs = { 69473 },	-- Ra-den
 						groups = {
 							ach(8260, {	-- Cutting Edge: Ra-den

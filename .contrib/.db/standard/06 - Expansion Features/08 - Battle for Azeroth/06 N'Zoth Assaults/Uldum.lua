@@ -15,6 +15,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isRaid = true,
 				groups = {
 					e(2381, {	-- Vuk'laz the Earthbreaker
+						journalEncounterID = 2381,	-- Vuk'laz the Earthbreaker
 						creatureID = 160970,
 						questID = 55466,	-- Vuk'laz the Earthbreaker
 						coord = { 45.7, 16.1, NZOTH_ASSAULT_ULDUM },

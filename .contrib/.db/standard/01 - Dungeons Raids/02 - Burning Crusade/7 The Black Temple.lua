@@ -233,6 +233,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				groups = {
 			-- #endif
 					e(1582, {	-- High Warlord Naj'entus
+						-- #if RETAIL
+						journalEncounterID = 1582,	-- High Warlord Naj'entus
+						-- #endif
 						creatureID = 22887,
 						groups = {
 							i(122104, {	-- Leviathan Hatchling (PET!)
@@ -255,6 +258,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1583, {	-- Supremus
+						-- #if RETAIL
+						journalEncounterID = 1583,	-- Supremus
+						-- #endif
 						creatureID = 22898,
 						groups = {
 							i(122106, {	-- Abyssius (PET!)
@@ -280,6 +286,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1584, {	-- Shade of Akama
+						-- #if RETAIL
+						journalEncounterID = 1584,	-- Shade of Akama
+						-- #endif
 						creatureID = 22841,
 						groups = {
 							i(32361),	-- Blind-Seers Icon
@@ -299,6 +308,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1585, {	-- Teron Gorefiend
+						-- #if RETAIL
+						journalEncounterID = 1585,	-- Teron Gorefiend
+						-- #endif
 						creatureID = 22871,
 						groups = {
 							i(32348),	-- Soul Cleaver
@@ -324,6 +336,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1586, {	-- Gurtogg Bloodboil
+						-- #if RETAIL
+						journalEncounterID = 1586,	-- Gurtogg Bloodboil
+						-- #endif
 						creatureID = 22948,
 						groups = {
 							i(32344),	-- Staff of Immaculate Recovery
@@ -342,6 +357,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1587, {	-- Reliquary of Souls
+						-- #if RETAIL
+						journalEncounterID = 1587,	-- Reliquary of Souls
+						-- #endif
 						creatureID = 23418,
 						groups = {
 							i(122107, {	-- Fragment of Anger (PET!)
@@ -369,6 +387,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1588, {	-- Mother Shahraz
+						-- #if RETAIL
+						journalEncounterID = 1588,	-- Mother Shahraz
+						-- #endif
 						creatureID = 22947,
 						groups = {
 							i(122110, {	-- Sister of Temptation (PET!)
@@ -396,6 +417,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1589, {	-- The Illidari Council
+						-- #if RETAIL
+						journalEncounterID = 1589,	-- The Illidari Council
+						-- #endif
 						creatureID = 23426,
 						crs = {
 							22949,	-- Gathios the Shatterer
@@ -422,6 +446,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1590, {	-- Illidan Stormrage
+						-- #if RETAIL
+						journalEncounterID = 1590,	-- Illidan Stormrage
+						-- #endif
 						creatureID = 22917,
 						groups = {
 							ach(697, {	-- The Black Temple

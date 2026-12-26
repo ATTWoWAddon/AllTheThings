@@ -16,6 +16,13 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[THESPIA] = 573,	-- Hydromancer Thespia
+	[STEAMRIGGER] = 574,	-- Mekgineer Steamrigger
+	[KALITHRESH] = 575,	-- Warlord Kalithresh
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 

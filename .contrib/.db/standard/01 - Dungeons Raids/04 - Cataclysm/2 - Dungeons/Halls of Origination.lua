@@ -24,6 +24,15 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.JournalEncounterIDs = {
+	[ANHUUR] = 124,	-- Temple Guardian Anhuur
+	[PTAH] = 125,	-- Earthrager Ptah
+	[ANRAPHET] = 126,	-- Anraphet
+	[ISISET] = 127,	-- Isiset, Construct of Magic
+	[AMMUNAE] = 128,	-- Ammunae, Construct of Life
+	[SETESH] = 129,	-- Setesh, Construct of Destruction
+	[RAJH] = 130,	-- Rajh, Construct of Sun
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 

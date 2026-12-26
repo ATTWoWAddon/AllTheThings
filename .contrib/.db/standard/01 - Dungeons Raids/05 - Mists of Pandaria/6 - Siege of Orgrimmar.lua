@@ -1169,9 +1169,11 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			}),
 			d(CURRENT_ALL_DIFFICULTIES, {				-- All Difficulties (Also placeholders for achievement criteria, do not delete!)
 				cr(71543, e(852, {	-- Immerseus
+					journalEncounterID = 852,	-- Immerseus
 
 				})),
 				e(849, {	-- The Fallen Protectors
+					journalEncounterID = 849,	-- The Fallen Protectors
 					crs = {
 						71479,	-- He Softfoot [The Fallen Protectors]
 						71475,	-- Rook Stonetoe [The Fallen Protectors]
@@ -1179,6 +1181,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 				}),
 				e(866, {	-- Norushen
+					journalEncounterID = 866,	-- Norushen
 					crs = {
 						72276,	-- Amalgam of Corruption
 						71965,	-- Norushen
@@ -1189,6 +1192,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(104163),	-- Gooey Sha-ling (PET!)
 				})),
 				cr(72249, e(881, {	-- Galakras
+					journalEncounterID = 881,	-- Galakras
 
 				})),
 				cr(71466, e(864, {	-- Iron Juggernaut
@@ -1200,21 +1204,29 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 
 				})),
 				cr(71515, e(850, {	-- General Nazgrim
+					journalEncounterID = 850,	-- General Nazgrim
 
 				})),
 				cr(71454, e(846, {	-- Malkorok
+					journalEncounterID = 846,	-- Malkorok
 
 				})),
 				cr(71889, e(870, {	-- Spoils of Pandaria (Secured Stockpile of Pandaren Spoils)
+					journalEncounterID = 870,	-- Spoils of Pandaria
 
 				})),
 				cr(71529, e(851, {	-- Thok the Bloodthirsty
+					journalEncounterID = 851,	-- Thok the Bloodthirsty
 
 				})),
 				cr(71504, e(865, {	-- Siegecrafter Blackfuse
-					i(104158),	-- Blackfuse Bombling (PET!)
+					journalEncounterID = 865,	-- Siegecrafter Blackfuse
+					groups = {
+						i(104158),	-- Blackfuse Bombling (PET!)
+					},
 				})),
 				e(853, {	-- Paragons of the Klaxxi
+					journalEncounterID = 853,	-- Paragons of the Klaxxi
 					crs = {
 						71153,	-- Hisek the Swarmkeeper
 						71160,	-- Iyyokuk the Lucid
@@ -1258,7 +1270,10 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 				}),
 				cr(71865, e(869, {	-- Garrosh Hellscream
-					i(253242, {timeline = { ADDED_11_2_7 }}),	-- Horde Warlord's Throne (DECOR!)
+					journalEncounterID = 869,	-- Garrosh Hellscream
+					groups = {
+						i(253242, {timeline = { ADDED_11_2_7 }}),	-- Horde Warlord's Throne (DECOR!)
+					},
 				})),
 			}),
 			-- #if NOT ANYCLASSIC
@@ -2003,15 +2018,22 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 				}),
 				cr(71734, e(867, {	-- Sha of Pride
-					ach(8521),	-- Swallow Your Pride
+					journalEncounterID = 867,	-- Sha of Pride
+					groups = {
+						ach(8521),	-- Swallow Your Pride
+					},
 				})),
 				cr(72249, e(881, {	-- Galakras
 					ach(8530),	-- The Immortal Vanguard
 				})),
 				cr(71466, e(864, {	-- Iron Juggernaut
-					ach(8520),	-- Fire in the Hole!
+					journalEncounterID = 864,	-- Iron Juggernaut
+					groups = {
+						ach(8520),	-- Fire in the Hole!
+					},
 				})),
 				cr(71859, e(856, {	-- Kor'kron Dark Shaman (Earthbreaker Haromm)
+					journalEncounterID = 856,	-- Kor'kron Dark Shaman
 					crs = {
 						71859,	-- Earthbreaker Haromm
 						71858,	-- Wavebinder Kardris

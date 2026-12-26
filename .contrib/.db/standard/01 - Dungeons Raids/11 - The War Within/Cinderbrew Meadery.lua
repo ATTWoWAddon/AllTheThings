@@ -28,6 +28,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2586, {	-- Brew Master Aldryr
+					journalEncounterID = 2586,	-- Brew Master Aldryr
 					crs = { 210271 },	-- Brew Master Aldryr
 					groups = {
 						i(221053),	-- Battle-Scarred Fisticuffs
@@ -38,6 +39,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2588, {	-- Benk Buzzbee
+					journalEncounterID = 2588,	-- Benk Buzzbee
 					crs = { 218002 },	-- Benk Buzzbee <Beekeeper>
 					groups = {
 						i(221201),	-- Fireproof Cinderbee Perch
@@ -50,6 +52,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2587, {	-- I'pa
+					journalEncounterID = 2587,	-- I'pa
 					crs = { 210267 },	-- I'pa
 					groups = {
 						i(221058),	-- Brewery Toiler's Waistband
@@ -62,6 +65,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2589, {	-- Goldie Baronbottom
+					journalEncounterID = 2589,	-- Goldie Baronbottom
 					crs = { 214661 },	-- Goldie Baronbottom <BEE.E.O.>
 					groups = {
 						ach(40361),	-- Cinderbrew Meadery

@@ -306,6 +306,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(474, {	-- Lady Anacondra
+				-- #if AFTER MOP
+				journalEncounterID = 474,	-- Lady Anacondra
+				-- #endif
 				creatureID = 3671,
 				groups = {
 					i(9739),	-- Gem of Anacondra
@@ -327,6 +330,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(477, {	-- Kresh
+				-- #if AFTER MOP
+				journalEncounterID = 477,	-- Kresh
+				-- #endif
 				creatureID = 3653,
 				groups = {
 					i(13245),	-- Kresh's Back
@@ -337,6 +343,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(476, {	-- Lord Pythas
+				-- #if AFTER MOP
+				journalEncounterID = 476,	-- Lord Pythas
+				-- #endif
 				creatureID = 3670,
 				groups = {
 					i(9740),	-- Gem of Pythas
@@ -354,6 +363,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(475, {	-- Lord Cobrahn
+				-- #if AFTER MOP
+				journalEncounterID = 475,	-- Lord Cobrahn
+				-- #endif
 				creatureID = 3669,
 				groups = {
 					i(9738),	-- Gem of Cobrahn
@@ -366,6 +378,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(478, {	-- Skum
+				-- #if AFTER MOP
+				journalEncounterID = 478,	-- Skum
+				-- #endif
 				creatureID = 3674,
 				groups = {
 					i(6448),	-- Tail Spike
@@ -379,6 +394,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(479, {	-- Lord Serpentis
+				-- #if AFTER MOP
+				journalEncounterID = 479,	-- Lord Serpentis
+				-- #endif
 				creatureID = 3673,
 				groups = {
 					i(9741),	-- Gem of Serpentis
@@ -392,6 +410,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(480, {	-- Verdan the Everliving
+				-- #if AFTER MOP
+				journalEncounterID = 480,	-- Verdan the Everliving
+				-- #endif
 				creatureID = 5775,
 				groups = {
 					i(6631),	-- Living Root
@@ -400,6 +421,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(481, {	-- Mutanus the Devourer
+				-- #if AFTER MOP
+				journalEncounterID = 481,	-- Mutanus the Devourer
+				-- #endif
 				creatureID = 3654,
 				groups = {
 					ach(630),	-- Wailing Caverns

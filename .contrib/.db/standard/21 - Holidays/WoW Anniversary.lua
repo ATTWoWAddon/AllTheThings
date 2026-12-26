@@ -394,6 +394,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[ROCCOR] = 2663,	-- Lord Roccor
+	[BAELGAR] = 2664,	-- Bael'Gar
+	[INCENDIUS] = 2665,	-- Lord Incendius
+	[ARGELMACH] = 2666,	-- Golem Lord Argelmach
+	[THE_SEVEN] = 2667,	-- The Seven
+	[ANGERFORGE] = 2668,	-- General Angerforge
+	[FLAMELASH] = 2669,	-- Ambassador Flamelash
+	[DAGRAN] = 2670,	-- Emperor Dagran Thaurissan
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
