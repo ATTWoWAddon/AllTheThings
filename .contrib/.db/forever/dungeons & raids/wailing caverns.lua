@@ -16,6 +16,17 @@ instanceroot(240, {	-- Wailing Caverns
 	},
 	lvl = 10,
 	groups = {
+		n(PROFESSIONS, {
+			prof(LEATHERWORKING, {
+				n(5784, {	-- Waldor <Journeyman Leatherworker>
+					coord = { 51.9, 55.5, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+					sym = {
+						SymSelector.select("LEATHERWORKING_APPRENTICE"),
+						{"pop"},
+					},
+				}),
+			}),
+		}),
 		n(QUESTS, {
 			description = "To get to the quest giver hub outside the instance:\n\nWhen facing the mouth of the cave, you should see that the entrance looks like a skull. The questgivers are in the left eye. To get there, climb up the mountain, drop onto the head, drop onto the brow, drop onto the nose, face the instance, and go into the eye on the left",
 			groups = {
@@ -185,7 +196,10 @@ instanceroot(240, {	-- Wailing Caverns
 		}),
 		n(VENDORS, {
 			n(5783, {	-- Kalldan Felmoon <Specialist Leatherworking Supplies>
-				coord = { 45.9, 35.7, MAP.THE_BARRENS },
+				coords = {
+					{ 45.9, 35.7, MAP.THE_BARRENS },
+					{ 51.8, 55.4, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+				},
 				sym = {
 					SymSelector.select("VENDOR_CURED_LEATHER"),	-- Cured Leather
 					{ "pop" },

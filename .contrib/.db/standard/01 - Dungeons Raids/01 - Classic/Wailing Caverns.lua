@@ -250,7 +250,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(VENDORS, {
 				n(5783, {	-- Kalldan Felmoon <Specialist Leatherworking Supplies>
-					coord = { 45.9, 35.7, THE_BARRENS },
+					coords = {
+						{ 45.9, 35.7, THE_BARRENS },
+						-- #if BEFORE CATA
+						{ 51.8, 55.4, KALIMDOR },	-- The cave reports the Kalimdor map
+						-- #endif
+					},
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(6474),	-- Pattern: Deviate Scale Cloak (RECIPE!)

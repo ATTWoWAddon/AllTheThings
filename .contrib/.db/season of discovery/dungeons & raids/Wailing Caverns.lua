@@ -167,7 +167,7 @@ instanceroot(240, {	-- Wailing Caverns
 		}),
 		n(TREASURES, {
 			applyclassicphase(SOD_PHASE_ONE, o(409692, {	-- Scrolls
-				coord = { 52.83, 54.70, THE_BARRENS },
+				coord = { 52.83, 54.70, KALIMDOR },
 				groups = {
 					i(209846),	-- Secrets of the Dreamers
 				},
@@ -175,7 +175,10 @@ instanceroot(240, {	-- Wailing Caverns
 		}),
 		n(VENDORS, {
 			n(5783, {	-- Kalldan Felmoon <Specialist Leatherworking Supplies>
-				coord = { 45.9, 35.7, THE_BARRENS },
+				coords = {
+					{ 45.9, 35.7, THE_BARRENS },
+					{ 51.8, 55.4, KALIMDOR },	-- The cave reports the Kalimdor map
+				},
 				groups = {
 					i(6474),	-- Pattern: Deviate Scale Cloak (RECIPE!)
 					i(6475),	-- Pattern: Deviate Scale Gloves (RECIPE!)

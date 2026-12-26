@@ -6213,7 +6213,7 @@ qo(1,{crs={3638,3640,5763},providers={{"i",6464}}})}}),
 q(6981,{coords=14130630003720,qg=3442,qs=10441,rwp=40003,g={
 qo(1,{providers={{"i",10441}}})}})}}),
 h(-58,{
-n(5783,{coords=14130459003570,rwp=40003,g={
+n(5783,{coords={14130459003570,14140518005540},rwp=40003,g={
 r(7953,{itemID=6474,learnedAt=90,q=1,requireSkill=165}),
 r(7954,{itemID=6475,learnedAt=105,q=1,requireSkill=165})}})}),
 h(-63,{
