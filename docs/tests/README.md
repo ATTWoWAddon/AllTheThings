@@ -159,6 +159,9 @@ index.
 | Suite | Behavior and source |
 | --- | --- |
 | [database-root-check.lua](../../tests/database-root-check.lua) | [Database membership][cache] excludes hidden lists, window copies, and parent cycles, and resets when the root changes. |
+| [encounter-journal-ids.lua](../../tests/encounter-journal-ids.lua) | [Encounter declarations](../wow-map-identifiers.md#which-att-keys-have-a-journal-row) keep their ATT keys and carry the correct journal entries across flavours, raid and dungeon versions, difficulties and events. |
+| [instance-journal-ids.lua](../../tests/instance-journal-ids.lua) | [Instance declarations](../wow-map-identifiers.md#instance-identity-names-and-lockouts) preserve physical maps and journal IDs across flavors, remakes, restored dungeons, shared wings and instances with no lockout mapping. |
+| [instance-journal-lookup.lua](../../tests/instance-journal-lookup.lua) | [Instance details](../../src/Classes/Maps.lua) and [journal links](../../src/Modules/Search.lua) use the journal ID across shared keys, missing entries and [Attunements](../../src/UI/Windows/Attunements.lua) rows. |
 | `cost-heirloom-tokens.lua` | Upgrade tokens of Heirlooms are only a cost when the upgrades are collected |
 | [item-no-costs.lua](../../tests/item-no-costs.lua) | [Item cost lookups](../../src/Classes/Item.lua) cache matches by variant and remember misses without allocating a [cache entry](../../src/Classes/base.lua) or losing other fields. |
 | [gather-source-refs.lua](../../tests/gather-source-refs.lua) | [Source lookups][cache] distinguish `gather`, a lone `select`, and `symselector` references. |
