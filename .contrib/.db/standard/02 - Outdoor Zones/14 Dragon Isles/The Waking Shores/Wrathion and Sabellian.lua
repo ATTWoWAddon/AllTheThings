@@ -15,6 +15,14 @@ local SEREVITE_ORE = 190396;
 local TALLSTRIDER_SINEW = 201404;
 local WILDERCLOTH = 193050;
 
+-- The three Obsidian Seared weapon plans can come from the caches and strongboxes of the Obsidian Citadel.
+-- They are sourced in the zone drops below, use this selector in the sym of a container to list them there too.
+local SELECT_OBSIDIAN_SEARED_PLANS = { "select", "itemID",
+	194481,	-- Plans: Obsidian Seared Crusher (RECIPE!)
+	194476,	-- Plans: Obsidian Seared Hexsword (RECIPE!)
+	194483,	-- Plans: Obsidian Seared Slicer (RECIPE!)
+};
+
 maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -72,14 +80,14 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 27.9, 58.8, THE_WAKING_SHORES },
 					isWorldQuest = true,
 					isWeekly = true,
-					groups = { i(200070) },	-- Obsidian Strongbox
+					groups = { i(200070, { sym = { SELECT_OBSIDIAN_SEARED_PLANS } }) },	-- Obsidian Strongbox
 				}),
 				q(66805, {	-- Keys of Loyalty
 					sourceQuest = 66419,	-- Allegiance to One
 					coord = { 27.9, 58.8, THE_WAKING_SHORES },
 					isWorldQuest = true,
 					isWeekly = true,
-					groups = { i(200070) },	-- Obsidian Strongbox
+					groups = { i(200070, { sym = { SELECT_OBSIDIAN_SEARED_PLANS } }) },	-- Obsidian Strongbox
 				}),
 				q(72337, {	-- Greater Obsidian Key
 					sourceQuest = 66133,	-- Keys of Loyalty
@@ -112,11 +120,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 							cost = {{ "i", 191264, 1 }},	-- Restored Obsidian Key
 						}),
 						i(201755),	-- Obsidian Forgemaster's Strongbox
-						i(201754, {	-- Obsidian Forgemaster's Cache
-							sym = { { "select", "itemID",
-								194483,	-- Plans: Obsidian Seared Slicer (RECIPE!)
-							} },
-						}),
+						i(201754, { sym = { SELECT_OBSIDIAN_SEARED_PLANS } }),	-- Obsidian Forgemaster's Cache
 					},
 				}),
 				q(66129, {	-- Unlocking Our Past
@@ -131,9 +135,12 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 							sym = { { "select", "itemID", 201817 }, { "pop" } },	-- Twilight Cache
 						}),
 						i(201817, {	-- Twilight Cache
-							i(199215),	-- Worldbreaker Membership
-							i(202173),	-- Magmote
-							i(201815),	-- Cloak of Many Faces (TOY!)
+							sym = { SELECT_OBSIDIAN_SEARED_PLANS },
+							groups = {
+								i(199215),	-- Worldbreaker Membership
+								i(202173),	-- Magmote
+								i(201815),	-- Cloak of Many Faces (TOY!)
+							},
 						}),
 					},
 				}),
@@ -146,7 +153,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						objective(1, {	-- 0/1 Restored Obsidian Key
 							cost = {{ "i", 191264, 1 }},	-- Restored Obsidian Key
 						}),
-						i(200069),	-- Obsidian Cache
+						i(200069, { sym = { SELECT_OBSIDIAN_SEARED_PLANS } }),	-- Obsidian Cache
 					},
 				}),
 				q(66131, {	-- Unlocking Our Past
@@ -157,7 +164,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 						objective(1, {	-- 0/1 Restored Obsidian Key
 							cost = {{ "i", 191264, 1 }},	-- Restored Obsidian Key
 						}),
-						i(200069),	-- Obsidian Cache
+						i(200069, { sym = { SELECT_OBSIDIAN_SEARED_PLANS } }),	-- Obsidian Cache
 					},
 				}),
 				q(67221, {	-- A Head For Metal
