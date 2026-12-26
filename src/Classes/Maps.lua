@@ -1187,6 +1187,9 @@ local instanceFields = {
 	isLockoutShared = app.ReturnFalse,
 	ignoreSourceLookup = app.ReturnTrue,
 };
+-- Journal links identify a specific version or wing. Index only the journal IDs
+-- supplied by this client's data, even when the client cannot query the guide.
+app.AddGenericFieldConverter("journalInstanceID");
 local EJ_GetInstanceInfo = EJ_GetInstanceInfo;
 if EJ_GetInstanceInfo and app.GameBuildVersion >= 50000 then
 	local cache = app.CreateCache("journalInstanceID");

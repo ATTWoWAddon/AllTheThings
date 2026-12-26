@@ -1,13 +1,18 @@
 -- Run from the repository root with lua5.1 tests/instance-journal-lookup.lua .
--- Check the instance cache, journal entries and map fallbacks across clients.
+-- Exercise the real instance class, its cache and both directions of journal links.
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = arg[1] or "."
 local function noop() end
 local function identity(value) return value end
 
--- Supply the map services used when loading the instance class.
+-- Supply the WoW services used at file load. The cases use plain link payloads.
 C_Map = { GetMapInfo = function(id) return { name = "Map " .. id } end }
 C_MapExplorationInfo = {}
+function string:split(value)
+	local parts = {}
+	for part in (value .. self):gmatch("(.-)" .. self) do parts[#parts + 1] = part end
+	return unpack(parts)
+end
 
 -- Each client gets fresh class definitions, field indexes and cached API results.
 local function client(build, lookup)
@@ -35,6 +40,10 @@ local function client(build, lookup)
 	loadModule("Cache")
 	loadModule("Classes/base")
 	loadModule("Classes/Maps")
+	app.AddEventHandler = function(event, handler)
+		if event == "OnLoad" then handler() end
+	end
+	loadModule("Modules/Search")
 	return app
 end
 
@@ -55,6 +64,29 @@ assert(retired.name == "Map 234" and retired.icon == "Category_Zones")
 assert(retired.lore == nil and retired.silentLink == nil)
 assert(wing(1234, 230).name == gardens.name and calls[230] == 1 and calls[1276] == 1)
 assert(calls[429] == nil and calls[1234] == nil)
+
+-- An instance link may share its number with another instance or a boss.
+local boss = { key = "encounterID", encounterID = 230 }
+app.AddGenericFieldConverter("encounterID")
+app.CacheFields({ g = { gardens, warpwood, retired, boss } })
+local function match(link, field, target)
+	local rows, key, id = app.SearchForLink(link)
+	assert(key == field and id == target[field] and #rows == 1 and rows[1] == target, link)
+end
+match(gardens.silentLink, "journalInstanceID", gardens)
+match("journal:0:1276:1", "journalInstanceID", warpwood)
+match("journalInstanceID:230", "journalInstanceID", gardens)
+match("instanceID:230", "instanceID", retired)
+match("journal:1:230", "encounterID", boss)
+assert(#app.SearchForLink("journal:0:429") == 0)
+
+-- The second copy of an entry belongs in the same journal result list. The
+-- two keys continue to address different rows when searching ATT directly.
+local holiday = wing(1234, 230)
+app.CacheFields(holiday)
+local entries = app.SearchForLink("journal:0:230")
+assert(#entries == 2 and entries[1] == gardens and entries[2] == holiday)
+match("instanceID:1234", "instanceID", holiday)
 
 -- Missing or blank results keep the UI map and default icon. A later reply
 -- can supply a missing field without losing previously returned lore.

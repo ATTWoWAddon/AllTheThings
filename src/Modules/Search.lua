@@ -70,7 +70,9 @@ local KeyMaps = setmetatable({
 	garrbuilding = "garrisonbuildingID",
 	garrfollower = "followerID",
 	housingdecor = "decorID",
-	["journal:0"] = "instanceID",
+	-- Instance links carry the Adventure Guide entry, which can differ from ATT's instance key.
+	journalinstance = "journalInstanceID",
+	["journal:0"] = "journalInstanceID",
 	["journal:1"] = "encounterID",
 	i = "modItemID",
 	item = "modItemID",
