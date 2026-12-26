@@ -394,6 +394,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288986, {	-- Cache of Heroic Treasures
 							sourceAchievement = 64431,	-- The Comprehensive Final Confrontation
+							questID = 100331,
 						}),
 						i(288987, {	-- Cache of Heroic Treasures
 							sourceAchievement = 64432,	-- Veteran: The Comprehensive Final Confrontation

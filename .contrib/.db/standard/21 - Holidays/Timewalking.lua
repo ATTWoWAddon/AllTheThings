@@ -385,7 +385,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 				timeline = { ADDED_11_2_7 },
 				isWeekly = true,
-				groups = { i(232471) },	-- Cache of Dark Iron Treasures
+				groups = {
+					i(232471),	-- Cache of Dark Iron Treasures
+					i(289484, { timeline = { ADDED_12_1_7 } }),	-- Cache of Dark Iron Treasures
+				},
 			}),
 			q(83285, {	-- The Ancient Scroll
 				qs = 225348,	-- Ancient Timewarped Scroll (QS!)
@@ -449,6 +452,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 						i(227703, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Farstrider's Huntsblade
 						i(227714, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Gilded Drakecrest Shield
 						i(227709, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Kirin Tor Adept's Stave
+						i(234624, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Longsword of the Knight's Pledge
 						i(227705, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Runed-Ice Dirk
 						i(227717, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Sermons of the Naaru
 						i(227711, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Tusked Branch of War
@@ -506,7 +510,6 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 						i(225191, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Gut Ripper
 						i(225188, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Lefty's Brass Knuckle
 						i(225189, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Lightforged Blade
-						i(234624, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Longsword of the Knight's Pledge
 						i(225190, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Pendulum of Doom
 						i(225201, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Precisely Calibrated Rifle
 						i(225194, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Redbeard Crest

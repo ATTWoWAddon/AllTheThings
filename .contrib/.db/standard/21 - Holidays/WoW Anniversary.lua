@@ -2429,7 +2429,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							timeline = { REMOVED_11_0_7 },
 							isWeekly = true,
 							qi = 224278,	-- Timewarped Ironforge Blueprints (QI!)
-							groups = { i(232471, { sym = SYM_ALL_BRD_DROPS }) },	-- Cache of Dark Iron Treasures
+							groups = {
+								i(232471, { sym = SYM_ALL_BRD_DROPS }),	-- Cache of Dark Iron Treasures
+								i(289484, {	-- Cache of Dark Iron Treasures
+									timeline = { ADDED_12_1_7 },
+									sym = SYM_ALL_BRD_DROPS,
+								}),
+							},
 						}),
 						q(84735, {	-- Truth of the Dark Irons
 							provider = { "n", 229494 },	-- Moira Thaurissan <Queen of the Dark Iron>
