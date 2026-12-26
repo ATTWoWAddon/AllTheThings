@@ -1,108 +1,160 @@
 # ATT Agent Guidelines (Draft)
 
-Status: Draft; these guidelines are already in effect and must be followed while the document is reviewed and refined.
+**These rules are in effect during review.** They cover all AllTheThings (ATT)
+contributions, including code, data, documentation, pull requests (PRs), and issues.
 
-These guidelines apply to contributions to AllTheThings (ATT), including code, data, documentation, pull requests, and issues. AI-specific requirements apply whenever AI assistance is used.
+## Where to Start
 
-## Comments for Maintainers
+| Task | Where to work | Checks and references |
+| --- | --- | --- |
+| Addon code | `AllTheThings.lua`, `src/`, `lib/` | [Find the Lua 5.1 suite](docs/tests/README.md#find-a-suite) for the behavior you change. |
+| ATT data | `.contrib/.db/` ([style guide](.contrib/Standard.md), [ObjectDB guide](docs/objectdb.md)) | [Collect evidence](#sources-for-data-changes) for each change. The Parser generates `db/`. Never edit it by hand. |
+| Parser | `.contrib/src/Parser/` and its `tests/` directory | Rebuild `.contrib/.tools/Parser.exe` for the database build scripts to use your C# changes. |
+| Documentation | `README.md`, `AGENTS.md`, `docs/`, `.contrib/` | From the repository root, check Markdown formatting with `pwsh -File .github/scripts/Check-EditorConfig.ps1 -Group documentation` (requires `editorconfig-checker`). |
 
-- When writing or changing code, scripts, tests, workflows, or configuration, add or update comments as part of the change. Even for straightforward implementations, a maintainer should be able to understand the purpose and expected behavior from the comments alone.
-- Give readers a short overview at the file or module level. Document functions, jobs, and major sections where readers encounter them. As applicable, explain when they run, what they take as input, what they produce or change, and when they skip work or fail.
-- Include usage or maintenance guidance where helpful. For tests, describe the scenario and expected result. Follow the project's documentation style and keep comments concise and current. Avoid narrating individual lines.
+After a database build, compare the generated diff in `db/` with the source
+changes before committing it.
 
-## Lua Testing
+## Editing and Testing
 
-- Use Lua 5.1 exclusively when adding or running Lua tests. Do not use other Lua versions, because WoW's embedded interpreter uses Lua 5.1.
+### Comments for Maintainers
 
-## AI Assistance Disclosure
+Add or update comments whenever you change code, scripts, tests, workflows, or
+configuration. Even for simple changes, maintainers should understand the purpose
+and expected behavior from the comments alone.
 
-- PRs and issues must disclose AI assistance whenever AI was used to implement the related work or to prepare their content.
-- The disclosure must identify the actual model name(s) and describe what AI helped with, such as implementation, data analysis, documentation, or drafting the report.
-- In Markdown PR and issue disclosures, wrap each model name in backticks.
-- Every PR must contain an `AI Assistance` section. If no AI was used, state: `No AI assistance was used for this contribution.`
-- For AI-assisted issues, add an `AI Assistance` section to the issue description. When using an existing issue form, place it in `Additional Context` or the equivalent free-text field.
-- When editing a user's existing GitHub comment, preserve their original wording. Put a Markdown horizontal rule (`---`) between the original text and any AI-written addition. Include an `AI Assistance` section naming each model actually used and what it contributed.
-- Describe assistance and verification accurately. Do not claim human review, testing, or source verification that did not occur.
+- Give each file or module a short overview. Document functions, jobs, and major
+  sections where they appear. Explain when they run, their inputs, outputs or
+  side effects, and when they skip work or fail, as applicable.
+- For tests, describe the scenario and expected result. Include usage or
+  maintenance guidance where helpful.
+- Follow the project's style. Keep comments concise and current. Avoid narrating
+  individual lines.
 
-## Git Branch Protection
+### Lua Testing
 
-- `master` is a protected branch. Never force-push it, including with `--force-with-lease`.
-- If `upstream/master` advances, fetch and rebase local commits onto it, then push normally.
-
-## Commit Messages and Attribution
-
-- Use the commit subject format `[<Category>] <summary>.`, ending with a period. Capitalize the first letter of the bracketed category. For example: `[Docs] Add draft ATT agent guidelines.`
-- Aim for a complete commit subject of 50 characters or fewer; never exceed 72 characters. Count the bracketed category, spaces, any PR reference, and the final period.
-- When merging a PR, include its number in the resulting merge or squash commit subject. For custom squash titles, use `[<Category>] <summary> (#<PR number>).`; count the PR reference toward the subject length and shorten the summary if needed. Do not rely on GitHub to append the PR number when supplying a custom title.
-- Check the exact final subject, including the PR number, before merging, and verify the published subject afterward.
-- Describe the actual content or code changes and their resulting behavior in the subject and body. Omit references to user instructions or the agent's workflow.
-- Describe detailed changes in the commit body, separated from the subject by a blank line.
-- When the commit body contains multiple points, format them as a bulleted list using `*` or `-`.
-- Keep each commit-body bullet item at 80 characters or fewer, including its marker and spaces.
-- For database maintenance commits, identify the affected quests, NPCs, objects, items, or other records. Detailed field values, such as exact coordinates or cost quantities, do not need to be listed in the commit message.
-
-Every commit containing AI-assisted work must attribute all contributing models at the end of the commit message. Choose exactly one trailer format for AI attribution per commit:
-
-- `Assisted-by: <model name(s)>.` Use one line, separate model names with a comma and a space, and end the line with an ASCII period. For example, `Assisted-by: claude-opus-5-5.`
-- `Co-Authored-By: <model name> <email>` Use one line per model with its corresponding co-author email address. For example, `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
-
-Use the actual model name for each contributor. If a model name is unknown, obtain it before committing. Preserve all applicable model attribution in the chosen format when amending or squashing commits.
-
-## PR Descriptions
-
-Keep the complete PR subject (title) at 45 characters or fewer, including spaces and punctuation.
-
-Every PR must include:
-
-- `Summary`: Explain the purpose of the contribution and summarize the changes.
-- `AI Assistance`: Include the disclosure described above, even when no AI was used.
-
-PRs introducing new features must also include a `Feature Introduction` section covering:
-
-- What the feature does and the problem or use case it addresses.
-- How users enable or use it, including relevant commands or settings.
-- The expected behavior and any relevant limitations or compatibility constraints.
-
-PRs changing ATT data must also include a `Data Sources` section as described below.
+Use **Lua 5.1 only** when writing or running Lua tests to match WoW's embedded
+interpreter. From the repository root, run one suite with a command such as
+`lua5.1 tests/player-names.lua .`. When running [multiple suites](docs/tests/README.md#run-all-suites),
+give each a fresh process because some tests change global state.
 
 ## Sources for Data Changes
 
-- Every data addition, correction, or removal requires evidence. The standard sources are an in-game screenshot, an ATT Contribute data export (`Contributor Report`), a Wowhead page, or a Wago DB2 record (`wago.tools`).
-- You may also cite an official website solely to verify a brand name, the name of a collaboration event, or the title of a creative work. Link directly to the page showing that name or title in the relevant language. All other details, including event dates, rewards, and game mechanics, still require a standard source.
-- When citing Wowhead or Wago, include a direct link to the relevant page or record in the PR or related issue.
-- For Wago, identify the DB2 table, record ID, and client build in the link or accompanying text. Include the locale for localized data.
-- Attach the evidence directly to the PR or related issue, or link to accessible evidence. If evidence is attached to an issue, link that issue from the PR and identify the relevant attachment or report.
-- Identify the affected records, such as item, quest, achievement, NPC, or object IDs, and explain which evidence supports each change or group of changes.
-- Include the relevant WoW flavour and client build, ATT version, and any region, event, location, or observation date needed to interpret the evidence.
-- AI-generated explanations or inferred values do not replace source evidence. Do not fabricate screenshots, exports, or observations.
-- If evidence is missing, identify the affected changes as unverified in the draft and obtain the evidence before presenting them as ready for review.
+Every ATT data addition, correction, or removal needs evidence. If evidence is
+missing, mark the affected changes **unverified** in the draft and obtain the
+evidence before presenting them as ready for review.
 
-## PR Description Template
+| Standard source | What to provide in the PR or related issue |
+| --- | --- |
+| In-game screenshot or ATT Contribute export (`Contributor Report`) | Attach the screenshot or report, or link to an accessible copy. |
+| Wowhead | Link directly to the relevant page. |
+| Wago DB2 (`wago.tools`) | Link directly to the record. Give the DB2 table, record ID, and client build in the link or accompanying text. Include the locale for localized data. |
+
+An **official website** may verify only a brand name, collaboration event name,
+or title of a creative work. Link directly to the page showing the name or title
+in the relevant language. All other details, including event dates, rewards, and
+game mechanics, require a standard source.
+
+### Documenting Evidence in PRs and Issues
+
+- List the affected item, quest, achievement, NPC, object, or other record IDs.
+  Explain which evidence supports each change or group of changes.
+- Give the WoW flavour, client build, ATT version, and any region, event,
+  location, or observation date needed to interpret the evidence.
+- If an issue holds the evidence, link to it from the PR and identify the
+  relevant attachment or report.
+- Never substitute AI explanations or inferred values for evidence. Never
+  fabricate screenshots, exports, or observations.
+
+## Git
+
+### Commit Messages and Attribution
+
+Describe the changes and their effects in the subject and body. Omit user
+instructions and agent workflow details.
+
+- Write the **subject** as `[<Category>] <summary>.` Capitalize the first letter
+  of the category and end with a period, as in `[Docs] Clarify data sources.`
+- Aim for **50 characters or fewer** and never exceed **72**. Count the brackets,
+  category, spaces, punctuation, and any PR reference.
+- Leave a blank line before the **body**. Describe the changes in detail. For
+  multiple points, use `*` or `-` bullets. Limit each bullet to **80 characters**,
+  including the marker and spaces.
+- For **database maintenance**, identify the affected quests, NPCs, objects, items,
+  or other records. Exact field values such as coordinates or costs are optional.
+
+For every AI-assisted commit, obtain the actual names of all contributing models
+before committing. Preserve all applicable attribution when amending or squashing.
+End the message with **exactly one** of these trailer formats. Replace `MODEL`
+and `EMAIL` with the actual values.
+
+- `Assisted-by: MODEL.` Use one line for all models, separated by a comma and a
+  space. End with an ASCII period.
+- `Co-Authored-By: MODEL <EMAIL>` Use one line per model with its corresponding
+  co-author email address in angle brackets.
+
+### Git Branch Protection
+
+`master` is protected. Never force-push it, even with `--force-with-lease`.
+If `upstream/master` advances, fetch and rebase local commits onto it, then
+push normally.
+
+### Merging a PR
+
+Include the PR number in the merge or squash commit subject. For a custom
+squash title, enter `[<Category>] <summary> (#<PR number>).` with the number
+included. Do not rely on GitHub to append it. Before merging, check the exact
+final subject against the [commit limits](#commit-messages-and-attribution)
+and shorten the summary if needed. Verify the published subject afterward.
+
+## Pull Requests, Issues, and Comments
+
+### AI Assistance Disclosure
+
+Disclose AI assistance with the work itself or with drafting the PR or issue.
+Wrap each actual model name in backticks and describe its contribution. Report
+only the human review, tests, and source checks that actually occurred.
+
+- **PRs** always need an `AI Assistance` section. If no AI was used, write
+  `No AI assistance was used for this contribution.`
+- For **issues**, include `AI Assistance` in the description whenever AI helped.
+  On issue forms, use `Additional Context` or the equivalent free-text field.
+  All data issues need [supporting evidence](#sources-for-data-changes).
+- **Existing GitHub comments** must retain the user's original wording. Separate
+  any AI-written addition with a Markdown horizontal rule (`---`) and include
+  an `AI Assistance` section naming each model and its contribution.
+
+### PR Descriptions
+
+Keep the PR title to **45 characters or fewer**, including spaces and punctuation.
+Every PR needs `Summary` and `AI Assistance`. Keep each of the following
+sections only when it applies.
+
+- New features require `Feature Introduction`.
+- [ATT data changes](#sources-for-data-changes) require `Data Sources`.
+
+#### PR Description Template
 
 ```markdown
 ## Summary
 - [Purpose and changes]
 
 ## Feature Introduction
-[Required for new features: purpose, usage, expected behavior, and relevant limitations.]
-[Omit this section when the PR adds no new feature.]
+- [What the feature does and the problem it solves]
+- [How to enable or use it, including commands or settings]
+- [Expected behavior, relevant limitations, and compatibility constraints]
 
 ## Data Sources
-- [Affected IDs, relevant version/context, and evidence (screenshot, Contributor Report, direct Wowhead link, or direct Wago DB2 link)]
-[Direct links to official websites are also accepted for brand names, collaboration event names, and titles of creative works only.]
-[Omit this section when the PR changes no ATT data.]
+- [Affected IDs and changes] — [supporting evidence and what it verifies]
+  [WoW flavour and build, ATT version, and relevant context]
 
 ## AI Assistance
-AI assistance was used with `[actual model name(s)]` for [specific tasks].
-[If no AI was used, replace the line above with: No AI assistance was used for this contribution.]
+`[model name]` helped with [specific tasks].
 ```
 
-## AI-Assisted Issue Disclosure Template
+### AI-Assisted Issue Disclosure Template
 
 ```markdown
 ## AI Assistance
-AI assistance was used with `[actual model name(s)]` for [implementation, analysis, or drafting this issue].
+`[model name]` helped with [specific tasks].
 ```
-
-For data-related issues, include the affected IDs, versions, and context described in [Sources for Data Changes](#sources-for-data-changes). Attach or link to an in-game screenshot or Contributor Report, or link directly to the relevant Wowhead page or Wago DB2 record.
-You may also link directly to an official website solely to verify a brand name, the name of a collaboration event, or the title of a creative work.
