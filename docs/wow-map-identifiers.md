@@ -282,8 +282,8 @@ In the other direction, [`journal:0:76`][journal-link] finds the Zul'Gurub
 dungeon through its `journalInstanceID`. The retired raid shares ATT key
 **76** but has no journal entry. An `instanceID:76` search still uses
 the ATT key. [Attunements][swap-search] keeps the journal ID for display
-and the ATT key for right-click searches. Boss links use `journal:1` and
-continue to resolve through `encounterID`.
+and the ATT key for right-click searches. [Boss links](#encounter-journal-entries)
+use `journal:1` and resolve through `journalEncounterID`.
 
 ATT also assigns keys to instances with no journal entry, including Season
 of Discovery content. The Parser's flavour-specific InstanceDB maps instance
@@ -340,11 +340,11 @@ A `JournalEncounter` row describes a boss encounter in the guide.
 a populated `DungeonEncounterID` links to the game encounter, and
 `UiMapID` can identify the map view. The `DungeonEncounter` row in turn
 carries `MapID` and `DifficultyID`. ATT's `e(...)` sets an encounter key even
-if the client's journal has no entry with that ID. ATT's journal lookup
-uses `EJ_GetEncounterInfo` for the name, description, and link, and
-`EJ_GetCreatureInfo` for creature display IDs. On its fallback
-path it can display the encounter through a supplied NPC or object and
-retain the encounter key. [JournalEncounter schema][journal-encounter] ·
+if the client's journal has no entry with that ID. ATT passes the explicit
+`journalEncounterID` to `EJ_GetEncounterInfo` for the name, description and
+link, and to `EJ_GetCreatureInfo` for creature display IDs. The NPC or
+object fallback retains the ATT encounter key.
+[JournalEncounter schema][journal-encounter] ·
 [DungeonEncounter schema][dungeon-encounter] · [ATT encounter class][encounter-class] ·
 [Encounter fallback][encounter-fallback]
 
@@ -374,11 +374,13 @@ the same across the two exports.
 
 Blizzard introduced the Dungeon Journal in patch 4.2. The table compares
 the player-facing guide shipped in specific client versions with the two
-lookups ATT enables. ATT checks the interface number (the fourth result of
+API lookups ATT enables. ATT checks the interface number (the fourth result of
 `GetBuildInfo()`) and the corresponding Lua function. Its instance lookup
 requires interface 50000 or higher and its boss lookup requires 60000
 or higher. Shared API declarations and DB2 schemas can also appear in
-clients that load a different interface.
+clients that load a different interface. Searching ATT's journal ID index
+does not call these APIs. For example, a Mists boss link can find its ATT
+entry even though the boss name comes from the NPC or object.
 [Blizzard's 4.2 preview][journal-origin] · [ATT interface versions][att-interfaces] ·
 [Interface check][att-interface-check] ·
 [Instance lookup][journal-lookup] · [Boss lookup][encounter-class]
@@ -470,33 +472,27 @@ Each matched encounter has a nonzero creature display ID in its build's
 | Razorfen Kraul | Charlga Razorflank's [`e(901)`][ej-charlga-att] matches [Retail 12.1.7.71586][ej-charlga-retail]. [Mists][ej-charlga] uses **442**. |
 | Heart of Fear | [Garalon's entry **713**][ej-garalon] exists in Mists with `DungeonEncounterID = 0`. Requiring a battle reference would exclude it. |
 
-ATT [chooses the encounter class at load time][ej-constructor]. With
-`EJ_GetEncounterInfo` present, dropping the version check would bypass
-the [NPC or object fallback][encounter-fallback] even for missing IDs.
+In a Lua 5.1 simulation of the [earlier lookup][ej-old-lookup], forcing
+interface **60000** left the unmatched bosses without journal names. When
+`EJ_GetCreatureInfo` was absent, even the name lookup raised an error.
 
-A Lua 5.1 simulation forced ATT's journal path with interface **60000**
-and returned `nil` for unknown IDs. The unmatched declarations above
-then had no journal name. Omitting `EJ_GetCreatureInfo` caused an
-[error during name lookup][encounter-class]. No game client was run.
+#### Per-entry journal lookups
 
-#### Proposed per-entry journal lookups
+The [instance lookup][journal-lookup] and [boss lookup][encounter-class]
+check for a journal ID on each entry. Each keeps its interface limit.
+Instances retain [custom headers][header-name] and fall back to the map
+name and default icon independently.
 
-The instance lookup now [checks each entry][journal-lookup] within the
-existing version limit. Before lowering either limit, verify journal IDs
-and API results for the flavour and build.
+ATT [selects the encounter class at load time][ej-constructor]. On clients
+using the journal, a missing entry can still use its NPC or object name.
+Missing creature data leaves the journal text available. A temporary
+[NPC portrait][boss-portrait] lets the row try the journal model again
+on a later read. On older clients the [NPC or object class][encounter-fallback]
+keeps the encounter key and any journal ID supplied by the data.
 
-1. Keep [custom headers][header-name] and fall back independently to the
-   [map name and default icon][journal-lookup]. If an instance uses a
-   physical map key, retain its journal ID separately where available.
-2. Preserve `encounterID`, NPC or object behaviour, and quest tracking.
-   Use available journal text even when the model is missing or
-   `DungeonEncounterID` is zero.
-3. Use a model only if the creature function returns a valid display ID.
-   Leave links unset until the client opens the intended entry reliably.
-
-Check valid and missing IDs before and after opening the journal in game.
-Test whether an invalid ID raises an error. A single empty result should
-not disable future queries.
+Before lowering either interface limit, check valid and missing IDs in
+game before and after opening the journal. Verify that the links open the
+intended entries. The [Lua tests][boss-lookup-test] simulate API replies.
 
 ### Difficulty, group finding, and challenge modes
 
@@ -552,10 +548,26 @@ equal numbers even when the same key appeared in the retired raid.
 | Beta 12.0.1.66220 | 4,071 / 4,078 | 1,119 |
 
 Vanilla, Season of Discovery, TBC, Wrath and Camelot omit the field.
-The [encounter class][encounter-class] still uses `encounterID` for
-`EJ_GetEncounterInfo` from interface **60000**. [Boss links][journal-link]
-also resolve through that key. The new field records the verified journal
-entry for each build without changing these lookups.
+
+### Looking up a boss in either direction
+
+The [encounter class][encounter-class] caches journal details by
+`journalEncounterID`. For example, Retail's `e(131)` requests entry
+**2617**. An encounter without a journal ID skips the journal lookup,
+even when its ATT key matches another boss's journal entry.
+
+The [link search][boss-link] returns all declarations in the
+[journal ID index][boss-index] for that entry across difficulties and
+events. Blizzard's [map pins][boss-pin] store the journal ID in a field
+called `encounterID`. ATT looks up that journal ID for the
+[pin tooltip][boss-tooltip] and applies the [difficulty filter][boss-difficulty].
+
+| Search | Matching ATT entries |
+| --- | --- |
+| `journal:1:2617` or `journalEncounterID:2617` | Retail's Grim Batol `e(131)`, including its Timewalking copy. |
+| `journal:1:382` | Mists' Ribbly Screwspigot, `e(9543)`. |
+| `journal:1:191` | Daakara in the Zul'Aman dungeon. Only this version has journal entry **191**. |
+| `encounterID:191` | Both Zul'jin in the retired raid and Daakara in the dungeon. This search uses the ATT key. |
 
 ## Proposed encounter keys and loot placement
 
@@ -1163,8 +1175,14 @@ used above.
 [lfg-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/LFGDungeons.dbd#L1-L10
 [activity-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/GroupFinderActivity.dbd#L1-L21
 [challenge-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/MapChallengeMode.dbd#L1-L9
-[encounter-class]: ../src/Classes/Encounter.lua#L4-L28
-[encounter-fallback]: ../src/Classes/Encounter.lua#L53-L70
+[encounter-class]: ../src/Classes/Encounter.lua#L11-L74
+[encounter-fallback]: ../src/Classes/Encounter.lua#L82-L97
+[boss-index]: ../src/Classes/Encounter.lua#L107-L109
+[boss-portrait]: ../src/Classes/NPC.lua#L482-L494
+[boss-lookup-test]: ../tests/encounter-journal-lookup.lua
+[boss-pin]: https://github.com/Gethe/wow-ui-source/blob/1b7e7107d1f403ecbffa334516e711861f8eb15e/Interface/AddOns/Blizzard_SharedMapDataProviders/EncounterJournalDataProvider.lua#L90-L137
+[boss-tooltip]: ../src/Modules/Tooltip.lua#L1518-L1524
+[boss-difficulty]: ../AllTheThings.lua#L746-L759
 [heart-map]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L113
 [garalon-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/3%20-%20Heart%20of%20Fear.lua#L528-L535
 [garalon-crit]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/3%20-%20Heart%20of%20Fear.lua#L83-L85
@@ -1251,14 +1269,16 @@ used above.
 [ej-charlga-retail]: https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=901
 [ej-charlga]: https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=442
 [ej-garalon]: https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=713
-[ej-constructor]: ../src/Classes/Encounter.lua#L4-L69
+[ej-old-lookup]: https://github.com/ATTWoWAddon/AllTheThings/blob/b66e610114beb8f5441b1f4943cf45c946bf10aa/src/Classes/Encounter.lua#L4-L16
+[ej-constructor]: ../src/Classes/Encounter.lua#L11-L12
 [forever-interview]: https://www.mmorpg.com/interviews/blizzcon-2026-interview-chatting-wow-forevers-campsites-horizontal-progression-and-more-with-blizzard-2000138932-30
 [encounter-shortcut]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2126-L2132
 [boss-journal-helper]: ../.contrib/.db/shared/functions/InstanceHelper.lua#L61-L74
 [grim-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Grim%20Batol.lua#L20-L34
 [ribbly-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Blackrock%20Depths.lua#L2864-L2869
 [old-za-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/02%20-%20Burning%20Crusade/7.5%20Zul'Aman.lua#L303-L309
-[journal-link]: ../src/Modules/Search.lua#L73-L76
+[journal-link]: ../src/Modules/Search.lua#L73-L78
+[boss-link]: ../src/Modules/Search.lua#L189-L202
 [wago-input]: ../.contrib/src/Parser/DB/WagoData.cs#L159-L166
 [wago-row]: ../.contrib/src/Parser/DB/WagoData.cs#L1208-L1217
 [journal-old-layout]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounter.dbd#L17-L35
