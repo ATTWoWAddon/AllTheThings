@@ -15,4 +15,7 @@
     <PackageReference Include="KeraLua" />
     <PackageReference Include="NLua" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\TextFile.cs" Link="TextFile.cs" />
+  </ItemGroup>
 </Project>
