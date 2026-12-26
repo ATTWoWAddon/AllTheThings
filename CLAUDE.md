@@ -24,8 +24,8 @@ For addon tests, follow [Lua Testing](AGENTS.md#lua-testing).
 ## Working with data
 
 - Follow [Sources for Data Changes](AGENTS.md#sources-for-data-changes).
-  Leave a `-- TODO:` comment for unknown values such as a giver, coordinate,
-  or creature ID. Never guess.
+  Leave a `-- TODO:` comment for unknown values such as a giver, a required
+  coordinate, or a creature ID. Never guess.
 - Wowhead can hide records until a player interacts with them. If a record
   disappears from Wowhead, keep it until its absence is confirmed in game.
 - Use `maproot(CONTINENT, ZONE, { ... })` for zones and
@@ -50,7 +50,11 @@ For addon tests, follow [Lua Testing](AGENTS.md#lua-testing).
 - Include NPC titles in `qg`, `cr`, `crs`, and `n()` comments when available,
   for example `-- Gorhak <Magram Clan Quartermaster>`.
 - Omit `lvl` for level 1. Use `lvl = { min, max }` for battleground brackets.
-- Omit coordinates inside instances. Do not repeat a parent's `maps` on a child.
+- Coordinates (`coord` or `coords`) are optional inside instances. Depending
+  on the WoW flavour, build, and map, the API may not return the player's
+  position. Ignore [fallback positions](src/Modules/Contributor.lua) that
+  ATT flags as `fake`.
+- Do not repeat a parent's `maps` on a child.
 - Put player hints in `description`. Skip information already in the tooltip.
   Prefer `learnedAt` and `requireSkill` for skill levels to avoid extra text.
 
@@ -61,13 +65,16 @@ in the instance file's `n(QUESTS)`. Sort each `n(QUESTS)` list by name using
 case-insensitive natural order (5 before 10). Keep same-name quests in chain
 order and move nested quests with their parent.
 
+Outside instances, include coordinates for objects that start quests or
+contain items players must loot for quest objectives.
+
 | Situation | How to record it |
 | --- | --- |
 | Prerequisite | Every ID in `sourceQuest` or `sourceQuests` must resolve to a defined quest or the Parser reports `Referenced Source Quest ... has not been Sourced`. |
 | Different faction givers | Use `aqd` and `hqd` on the shared quest. |
 | Class quest | Use class race constants such as `ALLIANCE_SHAMANS` or `HORDE_PALADINS`. Avoid `ALLIANCE_ONLY`, `HORDE_ONLY`, and hand-written race lists. |
 | Item starts the quest | Use `qs = itemID,` with `-- Name (QS!)`. Omit `qg` and list the item where it drops or is sold. |
-| Object starts the quest | Use `provider = { "o", id }` and the object's coordinates. |
+| Object starts the quest | Use `provider = { "o", id }`. |
 | Quest provides an item | Put `qi = itemID,` with `-- Name (PQI!)` immediately after the giver. Exclude it from objective numbering. |
 
 #### Objectives
@@ -78,7 +85,7 @@ order and move nested quests with their parent.
 - Omit hidden credit NPCs such as `Credit` or `[DNT] Kill Credit` but keep
   any provided item.
 - For an item looted from an object, use
-  `providers = { { "i", item }, { "o", object } }` and the object's coordinates.
+  `providers = { { "i", item }, { "o", object } }`.
 - Include the count in the objective comment, e.g. `-- 0/8 Tarnished Drudge slain`.
 
 #### Hidden quest triggers
