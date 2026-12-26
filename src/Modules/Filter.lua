@@ -212,7 +212,7 @@ function(item)
 	local sp = item.sourceParent
 	if not sp
 	or not sp.questID
-	or not sp.key == "questID" then
+	or sp.key ~= "questID" then
 		return true;
 	end
 
