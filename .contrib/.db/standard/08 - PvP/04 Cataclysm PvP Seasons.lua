@@ -507,7 +507,6 @@ root(ROOTS.PVP, {
 				ach(40971),	-- Challenger: Season 9
 				ach(40968),	-- Rival: Season 9
 				ach(40970),	-- Duelist: Season 9
-				ach(41336),	-- Gladiator: Season 9
 				ach(40969, {	-- Gladiator: Season 9
 					i(71339),	-- Vicious Gladiator's Twilight Drake
 				}),
@@ -2269,7 +2268,7 @@ root(ROOTS.PVP, {
 					i(70476),	-- Ruthless Gladiator's Chain Armor
 					i(70441),	-- Ruthless Gladiator's Chain Gauntlets
 					i(70440),	-- Ruthless Gladiator's Chain Helm
-					i(70435),	-- Ruthless Gladiator's Chain Legs
+					i(70435),	-- Ruthless Gladiator's Chain Leggings
 					i(70434),	-- Ruthless Gladiator's Chain Spaulders
 				}),
 				cl(MAGE, {
@@ -2285,7 +2284,7 @@ root(ROOTS.PVP, {
 					i(70417),	-- Ruthless Gladiator's Ornamented Headcover
 					i(70416),	-- Ruthless Gladiator's Ornamented Legplates
 					i(70415),	-- Ruthless Gladiator's Ornamented Spaulders
-					i(70489),	-- Ruthless Gladiator's Scaled Chest
+					i(70489),	-- Ruthless Gladiator's Scaled Chestpiece
 					i(70488),	-- Ruthless Gladiator's Scaled Gauntlets
 					i(70487),	-- Ruthless Gladiator's Scaled Helm
 					i(70483),	-- Ruthless Gladiator's Scaled Legguards
@@ -2429,7 +2428,7 @@ root(ROOTS.PVP, {
 						i(72368),	-- Ruthless Gladiator's Chain Armor
 						i(72369),	-- Ruthless Gladiator's Chain Gauntlets
 						i(72370),	-- Ruthless Gladiator's Chain Helm
-						i(72371),	-- Ruthless Gladiator's Chain Legs
+						i(72371),	-- Ruthless Gladiator's Chain Leggings
 						i(72372),	-- Ruthless Gladiator's Chain Spaulders
 					}),
 					cl(MAGE, {
@@ -2973,7 +2972,7 @@ root(ROOTS.PVP, {
 					i(73698),	-- Cataclysmic Gladiator's Ornamented Legplates
 					i(73697),	-- Cataclysmic Gladiator's Ornamented Spaulders
 					i(73708),	-- Cataclysmic Gladiator's Scaled Chestpiece
-					i(73707),	-- Cataclysmic Gladiator's Scaled Gloves
+					i(73707),	-- Cataclysmic Gladiator's Scaled Gauntlets
 					i(73706),	-- Cataclysmic Gladiator's Scaled Helm
 					i(73705),	-- Cataclysmic Gladiator's Scaled Legguards
 					i(73704),	-- Cataclysmic Gladiator's Scaled Shoulders
@@ -3001,7 +3000,7 @@ root(ROOTS.PVP, {
 					i(73670),	-- Cataclysmic Gladiator's Linked Armor
 					i(73669),	-- Cataclysmic Gladiator's Linked Gauntlets
 					i(73668),	-- Cataclysmic Gladiator's Linked Helm
-					i(73667),	-- Cataclysmic Gladiator's Linked Legs
+					i(73667),	-- Cataclysmic Gladiator's Linked Leggings
 					i(73666),	-- Cataclysmic Gladiator's Linked Spaulders
 					i(73665),	-- Cataclysmic Gladiator's Mail Armor
 					i(73664),	-- Cataclysmic Gladiator's Mail Gauntlets
@@ -3011,7 +3010,7 @@ root(ROOTS.PVP, {
 					i(73675),	-- Cataclysmic Gladiator's Ringmail Armor
 					i(73674),	-- Cataclysmic Gladiator's Ringmail Gauntlets
 					i(73673),	-- Cataclysmic Gladiator's Ringmail Helm
-					i(73672),	-- Cataclysmic Gladiator's Ringmail Legs
+					i(73672),	-- Cataclysmic Gladiator's Ringmail Leggings
 					i(73671),	-- Cataclysmic Gladiator's Ringmail Spaulders
 				}),
 				cl(WARLOCK, {
@@ -3023,7 +3022,7 @@ root(ROOTS.PVP, {
 				}),
 				cl(WARRIOR, {
 					i(73655),	-- Cataclysmic Gladiator's Plate Chestpiece
-					i(73654),	-- Cataclysmic Gladiator's Plate Gloves
+					i(73654),	-- Cataclysmic Gladiator's Plate Gauntlets
 					i(73653),	-- Cataclysmic Gladiator's Plate Helm
 					i(73652),	-- Cataclysmic Gladiator's Plate Legguards
 					i(73651),	-- Cataclysmic Gladiator's Plate Shoulders
