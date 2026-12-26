@@ -473,7 +473,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					coord = { 52.2, 45.4, STORMWIND_CITY },
 					timeline = { ADDED_4_3_0 },
 					races = ALLIANCE_ONLY,
-					groups = appendGroups(CLASSIC_CATA_FIRST_AID, RETAIL_BANDAGE_TRAINER, {}),
+					groups = CLASSIC_CATA_FIRST_AID,
 				}),
 				n(2327, {	-- Shaina Fuller <First Aid Trainer>
 					coords = {
@@ -641,6 +641,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				}),
 			}),
 			prof(TAILORING, {
+				-- #if AFTER BFA
+				n(56796, {	-- Angela Leifeld <Bandage Trainer>
+					coord = { 52.2, 45.4, STORMWIND_CITY },
+					timeline = { ADDED_4_3_0 },
+					races = ALLIANCE_ONLY,
+					groups = RETAIL_BANDAGE_TRAINER,
+				}),
+				-- #endif
 				n(1346, {	-- Georgio Bolero <Tailoring Trainer>
 					coords = {
 						-- #if AFTER CATA

@@ -494,7 +494,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					coord = { 38.2, 86.6, ORGRIMMAR },
 					timeline = { ADDED_7_3_5 },
 					races = HORDE_ONLY,
-					groups = appendGroups(CLASSIC_CATA_FIRST_AID, RETAIL_BANDAGE_TRAINER, {}),
+					groups = CLASSIC_CATA_FIRST_AID,
 				}),
 			}),
 			prof(FISHING, {
@@ -639,6 +639,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				}),
 			}),
 			prof(TAILORING, {
+				-- #if AFTER BFA
+				n(133109, {	-- Mender Jessara <Bandage Trainer>
+					coord = { 38.2, 86.6, ORGRIMMAR },
+					timeline = { ADDED_7_3_5 },
+					races = HORDE_ONLY,
+					groups = RETAIL_BANDAGE_TRAINER,
+				}),
+				-- #endif
 				n(3363, {	-- Magar <Tailoring Trainer>
 					coords = {
 						-- #if AFTER CATA

@@ -118,6 +118,7 @@ CATA_FIRST_AID
 -- #endif
 );
 -- Since 8.0.1 the bandages are Tailoring recipes, taught by the Bandage Trainers (not the Tailoring trainers).
+-- List these trainers under Tailoring too: next to the First Aid lists, the same recipes merge and become removed.
 RETAIL_BANDAGE_TRAINER = {
 	-- #if AFTER BFA
 	r(88893),	-- Dense Embersilk Bandage
