@@ -62,6 +62,7 @@ local sections = {
 		{ type = "check", key = "KnownBy", text = L.KNOWN_BY_CHECKBOX, tooltip = L.KNOWN_BY_CHECKBOX_TOOLTIP, requires = ENABLED },
 		{ type = "check", key = "UsefulFor", text = L.USEFUL_FOR_CHECKBOX, tooltip = L.USEFUL_FOR_CHECKBOX_TOOLTIP, requires = ENABLED },
 		app.IsForever and { type = "check", key = "Show:CharacterRegion", text = L.SHOW_CHARACTER_REGION_CHECKBOX, tooltip = L.SHOW_CHARACTER_REGION_CHECKBOX_TOOLTIP },
+		{ type = "check", key = "ShowRealmNames", text = L.SHOW_REALM_NAMES_CHECKBOX, tooltip = L.SHOW_REALM_NAMES_CHECKBOX_TOOLTIP, indent = 1, requires = ENABLED, requiresAny = CHARACTERS },
 		{ type = "check", key = "GroupByRealm", advanced = true, text = L.GROUP_BY_REALM_CHECKBOX, tooltip = L.GROUP_BY_REALM_CHECKBOX_TOOLTIP.."\n\n"..L.CHARACTER_LIST_GROUPING_DESC, indent = 1, requires = ENABLED, requiresAny = CHARACTERS },
 		{ type = "check", key = "GroupByFaction", advanced = true, text = L.GROUP_BY_FACTION_CHECKBOX, tooltip = L.GROUP_BY_FACTION_CHECKBOX_TOOLTIP.."\n\n"..L.CHARACTER_LIST_GROUPING_DESC, indent = 1, requires = ENABLED, requiresAny = CHARACTERS },
 	} },
@@ -82,8 +83,13 @@ local CONTAINED_SAMPLES, SHOWN_SAMPLES = 8, 4;
 local function AddCharacters(preview, kind)
 	local name = GetUnitName("player") or UNKNOWN;
 	local byRealm, byFaction = settings:GetTooltipSetting("GroupByRealm"), settings:GetTooltipSetting("GroupByFaction");
+	local realm = byRealm and GetRealmName() or nil;
+	-- Simulate a cross-realm character unless the heading already names the realm.
+	-- When Forever hides realms, the heading shows the ruleset instead.
+	if (not realm or realm == "") and settings:GetTooltipSetting("ShowRealmNames") then
+		name = name .. "-" .. L.PREVIEW_REALM;
+	end
 	if byRealm or byFaction then
-		local realm = byRealm and GetRealmName() or nil;
 		if realm == "" then
 			realm = app.IsForever and app.GetCharacterPartitionLabel(app.CurrentCharacter) or UNKNOWN;
 		end
