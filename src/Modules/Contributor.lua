@@ -1053,6 +1053,7 @@ MobileDB.GameObject = {
 	[142143] = true,	-- Blindweed
 	[142145] = true,	-- Gromsblood
 	[143981] = true,	-- Brightly Colored Egg
+	[152094] = true,	-- Hyacinth Mushroom (q:3521)
 	[152620] = true,	-- Azsharite Formation (q:14370)
 	[152621] = true,	-- Azsharite Formation (q:14370)
 	[152622] = true,	-- Azsharite Formation (q:14370)

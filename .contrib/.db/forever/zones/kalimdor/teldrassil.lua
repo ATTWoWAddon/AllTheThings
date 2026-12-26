@@ -119,6 +119,18 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 									{ "i", 10641 },	-- Moonpetal Lily
 									{ "o", 152095 },	-- Moonpetal Lily
 								},
+								coords = {
+									{ 56.4, 38.9, MAP.TELDRASSIL },
+									{ 56.8, 37.6, MAP.TELDRASSIL },
+									{ 57.4, 36.0, MAP.TELDRASSIL },
+									{ 57.4, 39.7, MAP.TELDRASSIL },
+									{ 57.8, 37.1, MAP.TELDRASSIL },
+									{ 58.0, 38.4, MAP.TELDRASSIL },
+									{ 58.2, 35.4, MAP.TELDRASSIL },
+									{ 58.5, 36.4, MAP.TELDRASSIL },
+									{ 58.7, 38.1, MAP.TELDRASSIL },
+									{ 58.9, 37.4, MAP.TELDRASSIL },
+								},
 							}),
 							objective(3, {	-- 0/1 Webwood Ichor
 								provider = { "i", 10640 },	-- Webwood Ichor
