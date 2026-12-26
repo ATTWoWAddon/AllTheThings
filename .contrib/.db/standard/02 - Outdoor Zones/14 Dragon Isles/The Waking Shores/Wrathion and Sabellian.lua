@@ -145,7 +145,6 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					},
 				}),
 				q(66130, {	-- Unlocking our Past
-					sourceQuest = 72337,	-- Greater Obsidian Key
 					qg = 187284,	-- Wrathion
 					coord = { 26.8, 62.5, THE_WAKING_SHORES },
 					repeatable = true,
