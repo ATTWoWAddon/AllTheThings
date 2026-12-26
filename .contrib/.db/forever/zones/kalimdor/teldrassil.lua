@@ -1094,7 +1094,6 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			q(2259, {	-- Erion Shadewhisper
-				sourceQuest = 2241,	-- The Apple Falls
 				qg = 3599,	-- Jannok Breezesong
 				coord = { 56.4, 60.1, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,

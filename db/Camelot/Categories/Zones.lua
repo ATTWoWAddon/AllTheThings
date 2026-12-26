@@ -6177,7 +6177,7 @@ q(1684,{altQuests={1638,1678,1679},c={1},coords={14380562005920,14390390004340},
 q(1581,{coords=14380560005780,learnedAt=20,lvl=4,qg=2083,r=2,requireSkill=171,g={
 qo(1,{cost={{"i",2454,6}},requireSkill=171}),
 qo(2,{cost={{"i",5997,2}},requireSkill=171})}}),
-q(2259,{c={4},coords=14380564006010,isBreadcrumb=1,lvl=16,nextQuests={2260},qg=3599,r=2,sourceQuest=2241}),
+q(2259,{c={4},coords=14380564006010,isBreadcrumb=1,lvl=16,nextQuests={2260},qg=3599,r=2}),
 q(99053,{awp=16001,coords=14380446005890,lvl=4,qg=275744,r=2,g={
 qo(1,{providers={{"n",275744}}}),
 i(286734,{b=1,f=113,spellID=29418}),

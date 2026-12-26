@@ -15116,7 +15116,7 @@ q(1684,{altQuests={1638,1678,1679,9582},c={1},coords={570562005920,620390004340}
 q(1581,{coords=570558005040,description="This quest becomes available at Alchemy skill level 20 when the character level requirement is met.",lvl=4,qg=2083,r=2,requireSkill=171,g={
 qo(1,{cost={{"i",2454,6}},requireSkill=171}),
 qo(2,{cost={{"i",5997,2}},requireSkill=171})}}),
-q(2259,{c={4},coords=570564006010,isBreadcrumb=1,lvl=16,nextQuests={2260},qg=3599,r=2,rwp=40003,sourceQuest=2241,u=2}),
+q(2259,{c={4},coords=570564006010,isBreadcrumb=1,lvl=16,nextQuests={2260},qg=3599,r=2,rwp=40003,u=2}),
 q(3661,{coords=570555009210,lvl=42,maps={26},qg=7916,r=2,rwp=40003,u=2,g={
 qo(1,{description="Scattered on the ground around the Hinterlands.",providers={{"i",10819},{"o",153239}},u=2})}}),
 q(2940,{coords=570552009140,lvl=42,providers={{"o",142958}},r=2,rwp=40003,sourceQuest=2939,u=2}),
