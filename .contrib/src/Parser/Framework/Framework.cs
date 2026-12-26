@@ -806,7 +806,10 @@ namespace ATT
 			else
 			{
 				Log($"Added config: {filepath}");
-				Console.Title += $" + {filepath.Replace("../.db/", "").Replace(".config/", "")}";
+				// Reading Console.Title is Windows-only. A noninteractive quest
+				// check must still be able to load its configuration on other hosts.
+				if (Environment.OSVersion.Platform == PlatformID.Win32NT)
+					Console.Title += $" + {filepath.Replace("../.db/", "").Replace(".config/", "")}";
 			}
 
 			if (Config == null) Config = new CustomConfiguration(filepath);

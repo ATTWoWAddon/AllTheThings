@@ -325,6 +325,10 @@ namespace ATT
 			Framework.DebugMode = true;
 #endif
 
+			// The standalone check follows the same loading and integrity passes, then
+			// exits before export. It must not create a DB folder or write a log there.
+			bool checkQuestsOnly = false;
+
 			// Parser Config Initialization
 			try
 			{
@@ -348,6 +352,11 @@ namespace ATT
 								break;
 							case "debug-nolog":
 								Framework.DebugMode = true;
+								break;
+							case "check-quests":
+							case "--check-quests":
+								checkQuestsOnly = true;
+								Framework.Automated = true;
 								break;
 							case "auto":
 								Framework.Automated = true;
@@ -406,11 +415,12 @@ namespace ATT
 			string addonRootFolder = Framework.Config["root-addon"] ?? "../..";
 			string dbRootFolder = Framework.Config["db-relative"] ?? Framework.GetBaseDBRootFolder();
 
-			// Setup the output folder (/db)
-			var outputFolder = Directory.CreateDirectory($"{addonRootFolder}/db/{dbRootFolder}");
-
-			// Initialize the Tracer to log to a file.
-			if (!Framework.Automated) Tracer.GenerateLogFile(outputFolder.FullName);
+			DirectoryInfo outputFolder = null;
+			if (!checkQuestsOnly)
+			{
+				outputFolder = Directory.CreateDirectory($"{addonRootFolder}/db/{dbRootFolder}");
+				if (!Framework.Automated) Tracer.GenerateLogFile(outputFolder.FullName);
+			}
 
 			// Load the Database
 			// Since we have Object types defined in the Export static constructor, they need to exist before any data is merged in or we potentially get failed ObjectData checks
@@ -805,6 +815,14 @@ namespace ATT
 
 				// Now that all of the data and items have been loaded into the Database, let's Process it!
 				Framework.Process();
+
+				// Inspect the final quest records before the error gate or any export.
+				// Existing builds report findings without changing their exit policy.
+				// check-quests also fails on invalid thresholds and proven deadlocks.
+				bool validQuests = QuestPrerequisites.Check(Framework.Objects.AllContainers,
+					dbRootFolder, Framework.CURRENT_RELEASE_PHASE_NAME, Framework.Automated,
+					Framework.DebugMode ? addonRootFolder : null, message => Trace.WriteLine(message));
+				if (checkQuestsOnly) return validQuests ? ErrorCode : -1;
 
 				// Let's do some debugging...
 				Trace.Write("There are ");

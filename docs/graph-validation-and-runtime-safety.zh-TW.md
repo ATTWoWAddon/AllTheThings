@@ -2,7 +2,7 @@
 
 [English](graph-validation-and-runtime-safety.md) · **繁體中文**
 
-**設計提案。** 優先在 Parser 實作唯讀的任務前置條件檢查。本提案只修改文件，沒有新增程式、資料庫欄位或指令。各版本的調查與重播結果收錄在 [PR #2846][pr]。
+**Parser 已實作唯讀的任務前置條件檢查。** 第 4、5 章說明後續的 Fill 驗證與遊戲內追蹤設計。各版本的調查與重播結果收錄在 [PR #2846][pr]。
 
 任務可能誤把自己列為前置。玩家也可能用物品換到任務道具，完成任務後又獲得原本的物品。兩條路徑都有循環。維護者需要分別判斷前置條件能否滿足，以及 UI 能否安全顯示這條路徑。
 
@@ -16,7 +16,19 @@
 
 ## 1. Parser 檢查
 
-等 Parser 處理完指定的遊戲版本與開放階段，在 [`DataIntegrityAnalysis`][integrity] 結束前執行檢查。陣營等互斥條件要分開分析。關聯圖只存放在 Parser 自己的記憶體中，產生報告後即可釋放。
+### 只檢查，不匯出
+
+在有來源資料的工作目錄中，切換到 `.contrib/.tools`，用 PowerShell 執行下列任一指令。預設檢查 Retail。
+
+```powershell
+.\Parser.exe check-quests
+.\Parser.exe check-quests debug-nolog
+.\Parser.exe check-quests debug-nolog 'baseconfig=../.db/standard/.config/retail/retail.config' 'config=../.db/season of discovery/.config/season of discovery.config'
+```
+
+`check-quests` 會載入指定的遊戲版本與開放階段，在 [`DataIntegrityAnalysis`][integrity] 結束後執行完整檢查，接著直接退出。過程中不會在 `db/` 建立目錄，也不會呼叫匯出器。檢查成功回傳零。Parser 失敗、門檻不合法或證實無法滿足的循環都會回傳非零值。自我參照若有可行的替代選項，只會警告。缺漏或衝突的資料留給維護者確認。
+
+加上 `debug-nolog` 時，會在 `.contrib/Debugging/Graph/<dbRootFolder>/` 寫出 `prerequisites.json` 和 `prerequisites.md`。Retail 的子目錄是 `Standard`。未啟用除錯時，檢查器只在主控台顯示結果，不寫出圖檔或報告。
 
 **檢查器禁止改寫資料庫。** 來源檔、交給匯出器的解析結果與 `db/` 下的生成檔都要保持原狀。只有正常匯出流程可以寫入資料庫。即使驗證錯誤讓建置中止，也要保留所有關係。
 
@@ -27,12 +39,13 @@
 | 結構上的循環 | 顯示一條能回到同一任務的路徑，包含可選的前置關係。 |
 | 無法滿足的前置條件 | 說明哪些任務即使有所有可能的外部入口，仍然達不到門檻。 |
 
-每次建置時，前兩項可與[既有的引用檢查][references]一起執行。CI 或完整建置再跑整張圖的分析。第一階段不需要模擬 UI 或錄製遊戲事件。
+一般互動式建置在[既有的引用檢查][references]之外，會執行前兩項檢查。自動建置（`auto`）和除錯建置會跑完四項。這些檢查結果不改變一般建置原有的匯出與回傳規則。要唯讀檢查並在發現錯誤時回傳失敗，請使用 `check-quests`。
 
 ### 建立任務前置關聯圖
 
 - 沿著「任務 → 前置任務」的方向，依[單一 ID 與清單的讀取規則][ids]讀取 `sourceQuest` 或 `sourceQuests`，只算一次。Parser 會反向產生 [`nextQuests`][reverse]，若一起走，普通的任務鏈也會看似有循環。
-- 每條邊都保留來源欄位、條件與位置。可選的前置關係也要留下，方便人工檢查與 UI 測試。找不到目標或定義互相衝突時，標記為尚未解析。
+- 依匯出器選定的主要物件類型，讀取解析後的任務和對應到 `questID` 的建構類型。NPC 或物品附帶的追蹤 ID 不會額外定義一個任務。每條邊都保留來源容器與欄位，可選的前置關係也會留下，方便人工檢查與 UI 測試。
+- 聯盟和部落分開計算。各陣營的 `aqd` 或 `hqd` 欄位優先於共用欄位。確認只屬於另一陣營的前置會因篩選條件獲得豁免。找不到定義或資料互相衝突時，標記為尚未解析。
 - 用 [Tarjan 演算法][tarjan]找出強連通分量（SCC），時間複雜度為 `O(V + E)`。同一個分量內的任務可以互相抵達。分量包含多個任務，或單一任務指向自己，就有循環。每個有循環的分量列出一條標明關係的路徑，圖中仍保留所有邊與共用前置。
 
 ### 麵包屑任務（Breadcrumbs）與 `sqreq` 如何互動
@@ -54,7 +67,7 @@ Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為
 
 `missingReqs` 用於 [ATT 的任務資訊檢查][diagnostic]。它也會考慮完成狀態、目前角色的篩選條件、是否已接取、`locked` 與 [`altcollected`][alternate]。看到 `altQuests` 清單時，還需要替代任務已完成的證據。Lua 查不到任務時不會增加 `missing`，Parser 仍須回報這筆未解析的引用。
 
-靜態檢查不預設玩家狀態。若模擬特定角色，要寫明假設。另一個判斷 [`missingSourceQuests`][tracking] 會依追蹤設定決定是否計入麵包屑。[巢狀任務鏈][chain]還可能加入起始物品的前置條件。首階段的檢查範圍不包含這兩套規則。
+檢查器會記錄 `altQuests`、`lockCriteria`、`c` 與 `races` 等可能導致豁免的條件。除非已有確定的陣營篩選或麵包屑豁免，否則只在寬鬆的一遍才計入。檢查器不預設玩家已完成或已接取任務。另一個判斷 [`missingSourceQuests`][tracking] 會依追蹤設定決定是否計入麵包屑。[巢狀任務鏈][chain]還可能加入起始物品的前置條件。首階段的檢查範圍不包含這兩套規則。
 
 ## 2. 前置條件能否滿足
 
@@ -78,7 +91,13 @@ Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為
 
 在剩餘未滿足的依賴關係上重新計算 SCC，找出真正卡住的那一組。受牽連的下游任務要另外列出。即使圖中沒有循環，也可能有無法滿足的門檻。
 
-### 第一階段驗收測試
+### 回歸測試
+
+在 Windows 上從專案根目錄執行[這組 Parser 測試](../.contrib/src/Parser/tests/QuestPrerequisites.Tests.ps1)。測試使用合成資料，涵蓋三個任務之間所有連線、合法門檻與麵包屑設定共 64,000 種組合，並逐一嘗試完成順序來驗算結果。
+
+```powershell
+.\.contrib\src\Parser\tests\QuestPrerequisites.Tests.ps1 -ParserPath .\.contrib\.tools\Parser.exe
+```
 
 | 測例 | 預期結果 |
 | --- | --- |
@@ -98,7 +117,9 @@ Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為
 
 ### Parser 關聯圖快照（Parser Graph Dump）
 
-除錯模式將 `.contrib/Debugging/Graph/<dbRootFolder>/<view>.json` 寫在[既有診斷輸出][debug]旁。即使沒有問題，也要包含**所選檢視方式的整張圖**。分析完成後立刻寫出，避免[處理錯誤導致匯出提前結束][export]而遺失證據。分析中斷時設 `complete` 為 false。分析完整仍可能發現錯誤。
+即使沒有問題，JSON 快照也會包含**所有前置關係**。檢查器會在[判斷能否匯出][export]之前，將快照寫在[既有診斷輸出][debug]旁。若分析因例外中斷，部分結果會標記為 `complete: false`。分析完整仍可能發現錯誤。Parser 未提供版本識別碼時，`dataRevision` 為 null。
+
+節點鍵包含陣營。`requirements` 記錄門檻 `k`、原始項目數與邊索引。`exempt` 中的 `filtered` 子集代表陣營豁免，其餘為麵包屑。`conditional` 標記可能依角色狀態豁免的項目。可滿足的循環用 `entry` 和 `counted` 說明入口與已計入的項目。阻塞循環的 `deficits` 按 `members` 的順序列出各自尚缺的數量，受牽連的其他任務另列於 `downstream`。
 
 用扁平的節點與邊清單保留共用目標及自我參照。未解析的輸入另外存放。節點、邊、分量成員、分量與檢查結果都採固定排序，遇到相同鍵再依條件和來源位置排序。按此順序選出代表路徑。排序後才編排檔案內從零開始的邊索引。排除時間戳記與本機路徑。
 
@@ -122,22 +143,26 @@ flowchart LR
   "kind": "parserGraph",
   "dbRootFolder": "Example",
   "phase": "test",
-  "dataRevision": "example-1",
+  "dataRevision": null,
   "view": "prerequisites",
   "mode": "Full",
   "complete": true,
-  "nodes": ["questID:42", "questID:43"],
+  "nodes": ["questID:42:faction:Alliance","questID:43:faction:Alliance"],
   "edges": [
-    {"from": "questID:42", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"},
-    {"from": "questID:43", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"}
+    {"from":"questID:42:faction:Alliance","type":"Prerequisite","to":"questID:42:faction:Alliance","origin":"ParserDB","field":"sourceQuests","container":"Zones"},
+    {"from":"questID:43:faction:Alliance","type":"Prerequisite","to":"questID:42:faction:Alliance","origin":"ParserDB","field":"sourceQuests","container":"Zones"}
   ],
   "requirements": [
-    {"quest": "questID:42", "k": 1, "inputs": [0], "exempt": []},
-    {"quest": "questID:43", "k": 1, "inputs": [1], "exempt": []}
+    {"quest":"questID:42:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[0],"exempt":[],"filtered":[],"conditional":[]},
+    {"quest":"questID:43:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[1],"exempt":[],"filtered":[],"conditional":[]}
   ],
   "unresolved": [],
-  "components": [["questID:42"], ["questID:43"]],
-  "findings": [{"severity": "error", "cycleEdges": [0], "deficit": 1}]
+  "downstream": ["questID:43:faction:Alliance"],
+  "components": [["questID:42:faction:Alliance"],["questID:43:faction:Alliance"]],
+  "findings": [
+    {"code":"blocked-cycle","quest":"questID:42:faction:Alliance","severity":"error","message":"blocked-cycle questID:42:faction:Alliance 42 -> 42 via sourceQuests (1 quest). Even with all outside sources, 42 needs 1 of 1.","cycleEdges":[0],"members":["questID:42:faction:Alliance"],"deficits":[1]},
+    {"code":"self-reference","quest":"questID:42:faction:Alliance","severity":"warning","message":"self-reference questID:42:faction:Alliance Zones.sourceQuests lists quest 42 itself."}
+  ]
 }
 ```
 
@@ -145,7 +170,7 @@ flowchart LR
 
 **驗收。** Markdown 報告用文字列出已確認的路徑。Mermaid 只畫出有問題的局部關係。任務 43 留在快照中。路徑過長或中斷時標明缺口，不自行補上一條閉合的邊。沒有發現問題時不畫圖。
 
-同一份資料分別關閉檢查、只開檢查、再開啟快照跑兩次。建置成功時，比對每次生成的 Lua 檔案清單與位元組。只有兩次除錯執行會寫出快照，兩份內容必須相同。若錯誤阻止匯出，確認除錯模式仍有問題發生時的圖，且既有資料庫檔案未變。
+分別在開啟與關閉除錯的情況下執行獨立檢查。比對執行前後的來源資料與既有資料庫檔案，兩種模式都不應建立資料庫。再對同一份輸入執行兩次除錯檢查，逐位元組比對兩份 JSON 與 Markdown 報告。測試時也要包含驗證失敗的案例。
 
 [回到目錄](#目錄)
 

@@ -156,8 +156,8 @@ namespace ATT.DB
 		{
 			Framework.LogDebug($"Wago.LoadFromCSV: {path}");
 
-			// Parse the filename for the database type and locale, if specified.
-			var filename = path.Substring(path.LastIndexOf('\\') + 1);
+			// Split only the file name. The directory may contain dots and use either host's separator.
+			var filename = Path.GetFileName(path);
 			var segments = filename.Split('.', '-', '_'); // Example: Item_enUS.1.15.7.60277
 
 			// The Type is always listed first, followed by the locale (Default: enUS)

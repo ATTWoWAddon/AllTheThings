@@ -2,9 +2,10 @@
 
 **English** · [繁體中文](graph-validation-and-runtime-safety.zh-TW.md)
 
-**Design proposal.** Start with a read-only quest checker in the Parser.
-This guide adds no code, database fields or commands. [PR #2846][pr]
-holds the versioned investigations and replay results.
+**Implemented in the Parser.** The read-only checker tests quest
+prerequisites. Sections 4 and 5 describe follow-up work for Fill and
+runtime tracing. [PR #2846][pr] holds the versioned investigations
+and replay results.
 
 A quest can list itself by mistake. A chain of purchases can lead to a
 quest that legitimately rewards the original item. Both form cycles.
@@ -21,10 +22,29 @@ Those questions need different checks.
 
 ## 1. Parser checker
 
-Run after resolving the selected flavor and phase, near the end of
-[`DataIntegrityAnalysis`][integrity]. Keep mutually exclusive variants
-such as faction-specific requirements separate. Build the graph in
-Parser-owned memory and release it after reporting.
+### Run without exporting
+
+From `.contrib/.tools` in a checkout containing the source data, run
+one of these commands in PowerShell. Retail is the default.
+
+```powershell
+.\Parser.exe check-quests
+.\Parser.exe check-quests debug-nolog
+.\Parser.exe check-quests debug-nolog 'baseconfig=../.db/standard/.config/retail/retail.config' 'config=../.db/season of discovery/.config/season of discovery.config'
+```
+
+`check-quests` loads the selected flavor and phase, runs the full
+check after [`DataIntegrityAnalysis`][integrity] and exits before
+creating an output directory in `db/` or calling the exporter.
+A successful run returns zero. Parser failures, invalid thresholds
+and proven blockages return a nonzero status. A self-link with
+a valid alternative is a warning. Missing or conflicting data
+requires review.
+
+Add `debug-nolog` to save `prerequisites.json` and `prerequisites.md`
+under `.contrib/Debugging/Graph/<dbRootFolder>/`. For Retail the
+folder is `Standard`. Without debug mode the checker reports to the
+console and writes no graph files.
 
 **The checker must never rewrite the database.** Preserve the source
 files, the resolved records passed to the exporter and the generated
@@ -38,9 +58,11 @@ validation stops a build, leave every relationship intact.
 | Structural cycle | Show a path back to the same quest, including optional steps. |
 | Unsatisfiable prerequisites | Explain which quests cannot meet their thresholds even with every possible way into the cycle. |
 
-Run the first two checks alongside [reference validation][references]
-on each build. Run the full graph checks in CI or a full build. Keep
-UI simulations and recording out of this first change.
+An ordinary interactive build runs the first two checks in addition
+to [reference validation][references]. Automated (`auto`) and debug
+builds run all four. Findings from the checker do not change the
+existing export or exit policy of a normal build. Use `check-quests`
+for a read-only pass that fails on errors.
 
 ### Build the prerequisite graph
 
@@ -48,9 +70,14 @@ UI simulations and recording out of this first change.
   `sourceQuest` or `sourceQuests` once. The Parser derives
   [`nextQuests`][reverse] in the other direction. Adding it would make
   an ordinary chain look cyclic.
-- Keep the source field, conditions and location of each edge. Retain
-  optional edges for inspection and UI tests. Record missing targets or
-  conflicting definitions as unresolved.
+- Read the primary quest records in the resolved containers, including
+  constructors mapped to `questID`. A tracking ID on an NPC or item
+  does not define a separate quest. Preserve the container and field
+  of each dependency. Keep optional edges for inspection and UI tests.
+- Analyze Alliance and Horde separately. A faction's `aqd` or `hqd`
+  fields take precedence over shared fields. A known opposite-faction
+  source counts as a filtered slot. A genuinely missing definition or
+  conflicting copies remain unresolved.
 - Use [Tarjan's algorithm][tarjan] to find strongly connected components
   (SCCs) in `O(V + E)` time. Members of an SCC can reach one another.
   A multi-quest SCC or a single quest with a self-loop contains a cycle.
@@ -92,8 +119,10 @@ completion to count as a completed alternative. A failed lookup does
 not increment `missing` in Lua. The Parser must still report the
 unresolved reference.
 
-Keep player state out of the static baseline. State any assumptions
-when testing a character scenario. The separate
+The checker records possible exceptions from `altQuests`, `lockCriteria`,
+`c` and `races`. It grants these slots only in the optimistic pass,
+unless a known faction filter or breadcrumb already pays the slot.
+There is no assumption of a prior completion or active quest. The separate
 [`missingSourceQuests`][tracking] check can include breadcrumbs under
 a tracking setting. The [nested chain][chain] can also add prerequisites
 from starter items. Neither defines the first checker's edge set.
@@ -137,7 +166,15 @@ Recompute SCCs on the remaining unmet dependencies to locate the
 blocking group. Distinguish downstream quests waiting on that group
 from the cause. An impossible threshold can occur in an acyclic graph.
 
-### Acceptance tests for the first change
+### Regression tests
+
+From the repository root on Windows, run the [Parser suite](../.contrib/src/Parser/tests/QuestPrerequisites.Tests.ps1).
+It uses synthetic records and compares all 64,000 three-quest graphs,
+thresholds and breadcrumb combinations with explicit completion orders.
+
+```powershell
+.\.contrib\src\Parser\tests\QuestPrerequisites.Tests.ps1 -ParserPath .\.contrib\.tools\Parser.exe
+```
 
 | Fixture | Expected result |
 | --- | --- |
@@ -164,11 +201,19 @@ and leave the data alone.
 
 ### Parser Graph Dump
 
-In debug mode write `.contrib/Debugging/Graph/<dbRootFolder>/<view>.json`
-alongside [Parser diagnostics][debug]. Include the **entire selected
-view**, even without findings. Write it after analysis, before an
-[error can stop export][export]. Set `complete` to false for interrupted
-analysis. A completed analysis can still find errors.
+The JSON dump includes the entire prerequisite view even when no
+finding is reported. The checker writes it alongside the existing
+[Parser diagnostics][debug] before the [export gate][export].
+If analysis throws, a partial dump has `complete: false`. A completed
+analysis can still find errors. `dataRevision` is null when the Parser
+does not supply a revision.
+
+Keys include the faction. `requirements` records `k`, the original
+slot count and edge indexes. `filtered` is the subset of `exempt` paid
+by faction filters. The rest are breadcrumbs. `conditional` marks
+possible character-dependent exceptions. `entry` and `counted` explain
+a way into a solvable cycle. `deficits` follows the order of `members`
+in a blocked cycle. `downstream` lists the other affected quests.
 
 Use flat node and edge lists so shared targets and self-links survive.
 Keep unresolved inputs separate. Sort nodes, edges, component members,
@@ -198,22 +243,26 @@ flowchart LR
   "kind": "parserGraph",
   "dbRootFolder": "Example",
   "phase": "test",
-  "dataRevision": "example-1",
+  "dataRevision": null,
   "view": "prerequisites",
   "mode": "Full",
   "complete": true,
-  "nodes": ["questID:42", "questID:43"],
+  "nodes": ["questID:42:faction:Alliance","questID:43:faction:Alliance"],
   "edges": [
-    {"from": "questID:42", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"},
-    {"from": "questID:43", "type": "Prerequisite", "to": "questID:42", "origin": "ParserDB", "field": "sourceQuests"}
+    {"from":"questID:42:faction:Alliance","type":"Prerequisite","to":"questID:42:faction:Alliance","origin":"ParserDB","field":"sourceQuests","container":"Zones"},
+    {"from":"questID:43:faction:Alliance","type":"Prerequisite","to":"questID:42:faction:Alliance","origin":"ParserDB","field":"sourceQuests","container":"Zones"}
   ],
   "requirements": [
-    {"quest": "questID:42", "k": 1, "inputs": [0], "exempt": []},
-    {"quest": "questID:43", "k": 1, "inputs": [1], "exempt": []}
+    {"quest":"questID:42:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[0],"exempt":[],"filtered":[],"conditional":[]},
+    {"quest":"questID:43:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[1],"exempt":[],"filtered":[],"conditional":[]}
   ],
   "unresolved": [],
-  "components": [["questID:42"], ["questID:43"]],
-  "findings": [{"severity": "error", "cycleEdges": [0], "deficit": 1}]
+  "downstream": ["questID:43:faction:Alliance"],
+  "components": [["questID:42:faction:Alliance"],["questID:43:faction:Alliance"]],
+  "findings": [
+    {"code":"blocked-cycle","quest":"questID:42:faction:Alliance","severity":"error","message":"blocked-cycle questID:42:faction:Alliance 42 -> 42 via sourceQuests (1 quest). Even with all outside sources, 42 needs 1 of 1.","cycleEdges":[0],"members":["questID:42:faction:Alliance"],"deficits":[1]},
+    {"code":"self-reference","quest":"questID:42:faction:Alliance","severity":"warning","message":"self-reference questID:42:faction:Alliance Zones.sourceQuests lists quest 42 itself."}
+  ]
 }
 ```
 
@@ -224,11 +273,11 @@ Draw only the affected segment in Mermaid. Quest 43 stays in the dump.
 Mark gaps in long or broken paths without inventing a closing edge.
 Omit the diagram when there is no finding.
 
-Run the same successful build with checks off, with checks only and
-twice with dumps. Compare generated Lua file lists and bytes across
-all runs. Only the debug runs write dumps and those dumps must match.
-On a blocking error, verify the offending graph is available in debug
-mode and existing database files are unchanged.
+To verify isolation, compare the source records and any existing
+database files before and after both standalone commands. Neither
+command should create a database. Run the debug command twice on the
+same inputs and compare both reports byte for byte, including a case
+where validation fails.
 
 [Back to contents](#contents)
 
