@@ -88,6 +88,23 @@ local entries = app.SearchForLink("journal:0:230")
 assert(#entries == 2 and entries[1] == gardens and entries[2] == holiday)
 match("instanceID:1234", "instanceID", holiday)
 
+-- Attunements rebuilds both the instance and a difficulty's source parent.
+-- Neither copy should lose its journal name or change its ATT search key.
+local window = { SetData = function(self, data) self.data = data end }
+app.CreateWindow = function(_, _, settings) settings.OnInit(window) end
+app.CreateDifficulty = function(_, data) return data end
+app.GetRelativeValue = noop
+app.IsInDatabase = app.ReturnTrue
+app.WOWAPI = {}
+gardens.attunement = { { "i", 1 } }
+local difficulty = { key = "difficultyID", difficultyID = 2, parent = gardens, attunement = gardens.attunement }
+app.CacheFields({ g = { gardens, difficulty } })
+assert(loadfile(root .. "/src/UI/Windows/Attunements.lua"))("AllTheThings", app)
+window.data:OnUpdate()
+local rows = window.data.g
+assert(rows[1].name == gardens.name and rows[2].sourceParent.name == gardens.name)
+assert(rows[1].attunementSearch == "instanceID:429" and rows[2].attunementSearch == "instanceID:429")
+
 -- Missing or blank results keep the UI map and default icon. A later reply
 -- can supply a missing field without losing previously returned lore.
 local ready

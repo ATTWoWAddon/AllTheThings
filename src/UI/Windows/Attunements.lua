@@ -192,11 +192,17 @@ local function CreateAttunementEntry(group)
 		data[field] = GetRelativeValue(group, field);
 	end
 	if key == "instanceID" then
+		-- Rebuilt rows need the original journal entry for display. Right-click
+		-- searches still use the ATT instance key, including on clients without a guide.
+		data.journalInstanceID = group.journalInstanceID;
 		return app.CreateInstance(group.instanceID, data);
 	elseif key == "difficultyID" and instance then
 		-- The Difficulty class names itself after its source parent: "Heroic [The Arcatraz]".
 		data.icon = nil;
-		data.sourceParent = app.CreateInstance(instance.instanceID, { mapID = instance.mapID });
+		data.sourceParent = app.CreateInstance(instance.instanceID, {
+			mapID = instance.mapID,
+			journalInstanceID = instance.journalInstanceID,
+		});
 		return app.CreateDifficulty(group.difficultyID, data);
 	end
 	local prefix = instance and instance ~= group and instance.text;
