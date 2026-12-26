@@ -56,7 +56,7 @@ ach(470,{pvp=1,r=2,rwp=20001,u=2,g={
 title(2,{pvp=1,r=2,u=2})}}),
 ach(227,{awp=30002,pvp=1}),
 ach(616,{awp=30002,maps={1455},providers={{"n",2784}},pvp=1,r=1}),
-ach(610,{awp=30002,maps={1454},providers={{"n",4949}},pvp=1,r=2,rwp=70003}),
+ach(610,{awp=30002,maps={1454},providers={{"n",4949}},pvp=1,r=2,rwp=80001}),
 ach(612,{awp=30002,maps={1458},providers={{"n",10181}},pvp=1,r=2,rwp=80300}),
 ach(1157,{awp=30002,pvp=1}),
 ach(434,{pvp=1,r=2,rwp=20001,u=2,g={

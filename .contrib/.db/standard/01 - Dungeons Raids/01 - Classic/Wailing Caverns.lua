@@ -62,7 +62,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					q(1487, {	-- Deviate Eradication
 						qg = 5768,	-- Ebru <Disciple of Naralex>
-						coord = { 46.0, 35.7, THE_BARRENS },
+						coords = {
+							{ 46.0, 35.7, THE_BARRENS },
+							-- #if BEFORE CATA
+							{ 51.9, 55.4, KALIMDOR },	-- The cave reports the Kalimdor map
+							-- #endif
+						},
 						timeline = { REMOVED_4_0_3 },
 						lvl = 15,
 						groups = {
@@ -85,7 +90,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					q(1486, {	-- Deviate Hides
 						qg = 5767,	-- Nalpak <Disciple of Naralex>
-						coord = { 46.0, 35.7, THE_BARRENS },
+						coords = {
+							{ 46.0, 35.7, THE_BARRENS },
+							-- #if BEFORE CATA
+							{ 51.9, 55.4, KALIMDOR },	-- The cave reports the Kalimdor map
+							-- #endif
+						},
 						timeline = { REMOVED_4_0_3 },
 						lvl = 13,
 						groups = {

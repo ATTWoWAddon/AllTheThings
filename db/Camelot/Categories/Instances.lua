@@ -4999,7 +4999,7 @@ s(308877,274432,{awp=16001,b=1,f=28,lvl=44}),
 crit(18531,{achID=62033,awp=16001,id=2})}})}}),
 inst(240,{coords={14130459003570,14140520005520},icon=136364,lore="Recently, a night elf druid named Naralex discovered a network of underground caverns within the heart of the Barrens. Dubbed the 'Wailing Caverns', these natural caves were filled with steam fissures which produced long, mournful wails as they vented. Naralex believed he could use the caverns' underground springs to restore lushness and fertility to the Barrens - but to do so would require siphoning the energies of the fabled Emerald Dream.\n\nOnce connected to the Dream, however, the druid's vision somehow became a nightmare. Soon the Wailing Caverns began to change - the waters turned foul and the once-docile creatures inside metamorphosed into vicious, deadly predators. It is said that Naralex himself still resides somewhere inside the heart of the labyrinth, trapped beyond the edges of the Emerald Dream. Even his former acolytes have been corrupted by their master's waking nightmare - transformed into the wicked Druids of the Fang.",lvl=10,mapID=279,zoneTextAreaID=718,zoneTextNames={"The Wailing Caverns","Las Cuevas de los Lamentos"},g={
 h(-45,{description="To get to the quest giver hub outside the instance:\n\nWhen facing the mouth of the cave, you should see that the entrance looks like a skull. The questgivers are in the left eye. To get there, climb up the mountain, drop onto the head, drop onto the brow, drop onto the nose, face the instance, and go into the eye on the left",g={
-q(1487,{coords=14130460003570,lvl=15,qg=5768,g={
+q(1487,{coords={14130460003570,14140519005540},lvl=15,qg=5768,g={
 qo(1,{providers={{"n",3636}}}),
 qo(2,{providers={{"n",5755}}}),
 qo(3,{providers={{"n",5761}}}),
@@ -5007,7 +5007,7 @@ qo(4,{providers={{"n",5056}}}),
 r(7955,{itemID=6476,learnedAt=90,requireSkill=165,skillID=2945}),
 s(159089,8071,{b=1,f=27}),
 s(158503,6481,{b=1,f=6,loc=44})}}),
-q(1486,{coords=14130460003570,lvl=13,qg=5767,g={
+q(1486,{coords={14130460003570,14140519005540},lvl=13,qg=5767,g={
 qo(1,{providers={{"i",6443}}}),
 s(158502,6480,{b=1,f=5,loc=46}),
 i(918,{b=1,f=113})}}),

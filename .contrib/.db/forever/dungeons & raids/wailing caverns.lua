@@ -21,7 +21,10 @@ instanceroot(240, {	-- Wailing Caverns
 			groups = {
 				q(1487, {	-- Deviate Eradication
 					qg = 5768,	-- Ebru <Disciple of Naralex>
-					coord = { 46.0, 35.7, MAP.THE_BARRENS },
+					coords = {
+						{ 46.0, 35.7, MAP.THE_BARRENS },
+						{ 51.9, 55.4, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+					},
 					lvl = 15,
 					groups = {
 						objective(1, {	-- 0/7 Deviate Ravager slain
@@ -43,7 +46,10 @@ instanceroot(240, {	-- Wailing Caverns
 				}),
 				q(1486, {	-- Deviate Hides
 					qg = 5767,	-- Nalpak <Disciple of Naralex>
-					coord = { 46.0, 35.7, MAP.THE_BARRENS },
+					coords = {
+						{ 46.0, 35.7, MAP.THE_BARRENS },
+						{ 51.9, 55.4, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+					},
 					lvl = 13,
 					groups = {
 						objective(1, {	-- 0/20 Deviate Hide
