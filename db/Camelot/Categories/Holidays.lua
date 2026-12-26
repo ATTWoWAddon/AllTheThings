@@ -296,7 +296,7 @@ q(7063,{coords=14550772001180,e=14,isYearly=1,lvl=10,qg=2916,qi=17735,r=2,source
 q(7061,{coords=14540386003620,e=14,isYearly=1,lvl=10,qg=13417,qi=17735,r=1,sourceQuest=6964}),
 q(8763,{coords=14550334006700,cost={{"i",8150,1},{"g",50000}},description="Requires Cooking Skill Level 300",e=14,isYearly=1,lvl=40,qg=13433,r=2,requireSkill=185,sourceQuest=8762,g={
 i(21213,{e=14,f=106,lvl=40,requireSkill=185,spellID=25860})}}),
-q(8799,{coords=14540532006660,cost={{"i",8150,1},{"g",50000}},description="Requires Cooking Skill Level 300",e=14,isYearly=1,lvl=40,qg=13418,r=1,requireSkill=185,sourceQuest=8746,g={
+q(8799,{coords=14540532006660,cost={{"i",8150,1},{"g",50000}},description="Requires Cooking Skill Level 300",e=14,isYearly=1,lvl=40,qg=13418,requireSkill=185,sourceQuest=8746,g={
 i(21213,{e=14,f=106,lvl=40,requireSkill=185,spellID=25860})}}),
 q(7062,{coords=14550302005980,e=14,isYearly=1,lvl=10,qg=1365,r=2,g={
 i(17735,{e=14})}}),

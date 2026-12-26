@@ -371,9 +371,9 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				lvl = 40,
 				groups = { i(21213) },	-- Preserved Holly
 			}),
-			q(8799, {	-- The Hero of the Day (Horde)
+			q(8799, {	-- The Hero of the Day (Orgrimmar; Alliance characters can do it too)
 				description = 'Requires Cooking Skill Level 300',
-				sourceQuest = 8746,	-- Metzen the Reindeer (Horde)
+				sourceQuest = 8746,	-- Metzen the Reindeer (Orgrimmar)
 				qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
 				coord = { 53.2, 66.6, MAP.ORGRIMMAR },
 				cost = {
@@ -381,7 +381,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					{ "g", 50000 },	-- 5g
 				},
 				requireSkill = COOKING,
-				races = HORDE_ONLY,
 				isYearly = true,
 				lvl = 40,
 				groups = { i(21213) },	-- Preserved Holly
