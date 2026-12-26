@@ -3046,7 +3046,7 @@ root(ROOTS.PVP, {
 					i(73696),	-- Cataclysmic Gladiator's Warboots of Cruelty
 				}),
 				filter(THROWN, {
-					i(74783),	-- Cataclysmic Gladiator's Hatchet (Throw Weapon)
+					i(73438),	-- Cataclysmic Gladiator's Hatchet (Throw Weapon)
 					i(73412),	-- Cataclysmic Gladiator's War Edge (Throw Wep)
 				}),
 				filter(RELICS_F, {
