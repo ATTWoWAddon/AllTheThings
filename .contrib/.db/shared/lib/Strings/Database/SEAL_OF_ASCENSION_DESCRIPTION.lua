@@ -6,6 +6,16 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "This item must be in your bags to open the door to UBRS.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
 	},
 });
 -- #endif

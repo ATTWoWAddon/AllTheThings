@@ -12,6 +12,16 @@ local SMOKE_STAINED_LOCKET_DESCRIPTION = createLocalizationString({
 	export = true,
 	text = {
 		en = "This item will be mailed to you after completing the achievement Legacy of Leyara.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
 	},
 });
 -- #endif
