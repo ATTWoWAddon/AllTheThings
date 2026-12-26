@@ -124,12 +124,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				_drop = { "g" },
 				groups = {
 					i(21270, {	-- Gently Shaken Gift
+						i(21241),	-- Winter Veil Eggnog
 						i(21235),	-- Winter Veil Roast
 					}),
 				},
 			}),
 			q(8788, {	-- A Gently Shaken Gift [Spell Casters Only]
-				-- Spell casters get 8767 like everyone else in Forever, and the item of this version is named "DEPRECATED ITEM".
+				-- Spell casters get 8767 like everyone else in Forever (its gift holds the Eggnog too), and the item of this version is named "DEPRECATED ITEM".
 				provider = { "o", 180746 },	-- Gently Shaken Gift
 				maps = { MAP.IRONFORGE, MAP.ORGRIMMAR },
 				classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
@@ -137,9 +138,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				isYearly = true,
 				_drop = { "g" },
 				groups = {
-					i(21271, {	-- Gently Shaken Gift
-						i(21241),	-- Winter Veil Eggnog
-					}),
+					i(21271),	-- Gently Shaken Gift
 				},
 			}),
 			{	-- A Smokywood Pastures' Thank You!

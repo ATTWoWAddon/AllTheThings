@@ -236,10 +236,10 @@ p(120,{e=14,itemID=21305,npcID=15705,spellID=26541}),
 p(117,{e=14,itemID=21309,npcID=15710,spellID=26045})}})}}),
 q(8767,{coords={14540519006950,14550335006590},e=14,isYearly=1,providers={{"o",180746}},g={
 i(21270,{b=1,e=14,g={
+i(21241,{b=1,e=14,f=55,spellID=24355}),
 i(21235,{b=1,e=14,f=55,spellID=24005})}})}}),
 q(8788,{c={5,7,8,9,11},e=14,isYearly=1,maps={1454,1455},providers={{"o",180746}},u=1,g={
-i(21271,{b=1,e=14,g={
-i(21241,{b=1,e=14,f=55,spellID=24355})}})}}),
+i(21271,{b=1,e=14})}}),
 q(7045,{coords=14550334006700,e=14,isYearly=1,lvl=30,qg=13433,r=2,sourceQuest=7043,g={
 i(17726,{b=1,e=14,g={
 r(21931,{e=14,itemID=17725,learnedAt=190,requireSkill=333,skillID=2940}),
