@@ -744,8 +744,10 @@ local function GetSearchResults(method, paramA, paramB, options, background)
 		if paramA == "modItemID" then paramA = "itemID" end
 		-- Move all post processing here?
 		if #group > 0 then
-			-- For Creatures, Objects and Encounters that are inside of an instance, we only want the data relevant for the instance + difficulty.
-			if paramA == "npcID" or paramA == "creatureID" or paramA == "encounterID" or paramA == "objectID" then
+			-- Apply the same instance and difficulty filters to encounters
+			-- reached through ATT keys, Adventure Guide links and map pins.
+			if paramA == "npcID" or paramA == "creatureID" or paramA == "objectID"
+				or paramA == "encounterID" or paramA == "journalEncounterID" then
 				local subgroup = {}
 				local o
 				for i=1,#group do
