@@ -306,7 +306,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					}),
 					o(175382, {	-- Doomrigger's Coffer
 						-- #if BEFORE 4.0.3
-						description = "~L.DOOMRIGGERS_COFFER_DESCRIPTION",
+						description = [[~L.DOOMRIGGERS_COFFER_DESCRIPTION]],
 						-- #endif
 						groups = {
 							i(12352),	-- Doomrigger's Clasp
@@ -756,7 +756,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					}),
 					i(12344, {	-- Seal of Ascension
 						-- #if BEFORE 3.0.8
-						description = "~L.SEAL_OF_ASCENSION_DESCRIPTION",
+						description = [[~L.SEAL_OF_ASCENSION_DESCRIPTION]],
 						-- #endif
 					}),
 				},

@@ -223,7 +223,7 @@ instanceroot(229, {	-- Blackrock Spire
 						},
 					}),
 					o(175382, {	-- Doomrigger's Coffer
-						description = "~L.DOOMRIGGERS_COFFER_DESCRIPTION",
+						description = [[~L.DOOMRIGGERS_COFFER_DESCRIPTION]],
 						groups = {
 							i(12352),	-- Doomrigger's Clasp
 						},
@@ -599,7 +599,7 @@ instanceroot(229, {	-- Blackrock Spire
 						}),
 					}),
 					i(12344, {	-- Seal of Ascension
-						description = "~L.SEAL_OF_ASCENSION_DESCRIPTION",
+						description = [[~L.SEAL_OF_ASCENSION_DESCRIPTION]],
 					}),
 				},
 			}),

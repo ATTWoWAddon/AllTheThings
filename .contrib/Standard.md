@@ -266,8 +266,9 @@ the English hint in `text.en`. Add translations to `text` as they become availab
   reference in a local variable. [Molten Front](.db/standard/06%20-%20Expansion%20Features/04%20-%20Cataclysm/Molten%20Front.lua)
   uses `description = SMOKE_STAINED_LOCKET_DESCRIPTION` on the quest item.
 - **Multiple files.** Register the string once in [shared/lib/Strings/Database](.db/shared/lib/Strings/Database).
-  Each Blackrock Spire file uses `description = "~L.DOOMRIGGERS_COFFER_DESCRIPTION"`
-  for the same directions. The Parser turns the `~L.` reference into a lookup.
+  Each Blackrock Spire file uses `description = [[~L.DOOMRIGGERS_COFFER_DESCRIPTION]]`
+  for the same directions. Lua reads the text inside `[[...]]` as a string.
+  The Parser turns the `~L.` reference into a lookup.
 
 If the hint only applies to certain builds, keep the definition and its uses
 under matching version conditions.
