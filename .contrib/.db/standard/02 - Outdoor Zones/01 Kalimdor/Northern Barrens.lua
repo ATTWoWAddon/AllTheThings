@@ -3341,6 +3341,11 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				},
 				races = HORDE_ONLY,
 				lvl = lvlsquish(10, 10, 5),
+				groups = {
+					objective(1, {	-- Explore the waters of the Forgotten Pools
+						coord = { 37.3, 45.0, NORTHERN_BARRENS },
+					}),
+				},
 			}),
 			q(13973, {	-- The Grol'dom Militia
 				qg = 34560,	-- Una Wolfclaw

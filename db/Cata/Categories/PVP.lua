@@ -54,7 +54,7 @@ title(11,{pvp=1,r=2,u=2})}}),
 ach(470,{pvp=1,r=2,rwp=20001,u=2,g={
 title(2,{pvp=1,r=2,u=2})}}),
 ach(227,{awp=30002,pvp=1}),
-ach(610,{awp=30002,maps={1454},providers={{"n",39605}},pvp=1,r=2,rwp=70003,g={
+ach(610,{awp=30002,maps={1454},providers={{"n",39605}},pvp=1,r=2,rwp=80001,g={
 crit(484,{achID=614,id=1,pvp=1,r=2})}}),
 ach(612,{awp=30002,maps={1458},providers={{"n",10181}},pvp=1,r=2,rwp=80300,g={
 crit(486,{achID=614,id=1,pvp=1,r=2})}}),
@@ -3319,7 +3319,6 @@ h(-12,{pvp=1,g={
 ach(40971,{pvp=1,rwp=40200,u=2}),
 ach(40968,{pvp=1,rwp=40200,u=2}),
 ach(40970,{pvp=1,rwp=40200,u=2}),
-ach(41336,{pvp=1,rwp=40200,u=2}),
 ach(40969,{pvp=1,rwp=40200,u=2,g={
 mnt(101282,{b=1,itemID=71339,lvl=70,pvp=1,q=4,u=2})}}),
 ach(5344,{pvp=1,r=2,rwp=40200,u=2}),
@@ -4990,7 +4989,7 @@ s(214703,73743,{b=1,c={5,8,9},f=4,loc=47,lvl=85,OnUpdate=_.OnUpdateDB.RemovedWit
 s(214655,73695,{b=1,c={1,2,6},f=7,loc=47,lvl=85,OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,q=4,u=4}),
 s(214656,73696,{b=1,c={1,2,6},f=7,loc=47,lvl=85,OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,q=4,u=4})}}),
 flt(36,{OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,u=4,g={
-i(74783,{b=1,c={2,6},lvl=85,OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,q=4,u=4}),
+i(73438,{b=1,f=36,lvl=85,OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,q=4,u=4}),
 i(73412,{b=1,f=36,lvl=85,OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,q=4,u=4})}}),
 flt(54,{OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,u=4,g={
 i(74783,{b=1,c={2,6},lvl=85,OnUpdate=_.OnUpdateDB.RemovedWithPhase50_50004,pvp=1,q=4,u=4}),

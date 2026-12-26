@@ -2968,6 +2968,11 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 				races = HORDE_ONLY,
 				lvl = lvlsquish(10, 10, 5),
+				groups = {
+					objective(1, {	-- Explore the waters of the Forgotten Pools
+						coord = { 45.0, 22.6, THE_BARRENS },
+					}),
+				},
 			}),
 			q(891, {	-- The Guns of Northwatch / A Captain's Vengeance [CATA+]
 				qg = 3339,	-- Captain Thalo'thas Brightsun
