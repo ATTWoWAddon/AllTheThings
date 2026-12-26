@@ -70,7 +70,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			q(8744, {	-- A Carefully Wrapped Present
 				provider = { "o", 180743 },	-- Carefully Wrapped Present
 				coords = {
-					{ 33.5, 66.5, MAP.IRONFORGE },
+					{ 33.5, 66.0, MAP.IRONFORGE },
 					{ 52.0, 69.2, MAP.ORGRIMMAR },
 				},
 				isYearly = true,

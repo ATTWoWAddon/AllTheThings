@@ -222,7 +222,7 @@ s(164647,21524,{b=1,crs={9019,9237,10997},e=14,f=2,loc=40,maps={242,250,317}})}}
 h(-39,{e=14,g={
 toy(17712,{description="Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",e=14,sourceQuests={6984,7045}})}}),
 h(-45,{e=14,g={
-q(8744,{coords={14540520006920,14550335006650},e=14,isYearly=1,providers={{"o",180743}},g={
+q(8744,{coords={14540520006920,14550335006600},e=14,isYearly=1,providers={{"o",180743}},g={
 i(21191,{b=1,e=14,g={
 i(21254,{b=1,e=14,f=55,spellID=24869})}})}}),
 q(8803,{coords={14540523006890,14550336006610},e=14,isYearly=1,lvl=10,providers={{"o",180793}},g={

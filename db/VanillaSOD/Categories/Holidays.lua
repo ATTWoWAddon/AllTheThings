@@ -220,7 +220,7 @@ h(-39,{description="These recipes are mailed to characters with the correspondin
 r(21945,{e=14,itemID=17724,learnedAt=190,q=1,requireSkill=197}),
 toy(17712,{b=1,description="Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",e=14,q=1,sourceQuests={6984,7045}})}}),
 h(-45,{awp=10200,e=14,g={
-q(8744,{coords={14540522006890,14550335006650},e=14,isYearly=1,providers={{"o",180743}},g={
+q(8744,{coords={14540522006890,14550335006600},e=14,isYearly=1,providers={{"o",180743}},g={
 i(21191,{b=1,e=14,q=1,g={
 i(21254,{b=1,e=14,f=55,q=1})}})}}),
 q(8803,{coords={14540524006890,14550336006610},e=14,isYearly=1,lvl=10,providers={{"o",180793}},g={

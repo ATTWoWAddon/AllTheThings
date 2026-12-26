@@ -1333,7 +1333,7 @@ r(44953,{awp=20300,b=1,e=14,itemID=34262,learnedAt=285,q=2,requireSkill=165}),
 r(45022,{awp=20300,b=1,e=14,itemID=34413,learnedAt=325,q=1,requireSkill=185}),
 toy(17712,{b=1,description="Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",e=14,q=1,sourceQuests={6984,7045}})}}),
 h(-45,{awp=10200,e=14,g={
-q(8744,{coords={14540495007850,14550335006650},e=14,isYearly=1,providers={{"o",180743}},g={
+q(8744,{coords={14540495007850,14550335006600},e=14,isYearly=1,providers={{"o",180743}},g={
 i(21191,{b=1,e=14,q=1,g={
 i(21254,{b=1,e=14,f=55,q=1})}}),
 crit(6251,{achID=1689,awp=30002,e=14,id=1})}}),

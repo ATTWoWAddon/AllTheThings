@@ -1066,7 +1066,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		q(8744, {	-- A Carefully Wrapped Present
 			provider = { "o", 180743 },	-- Carefully Wrapped Present
 			coords = {
-				{ 33.5, 66.5, IRONFORGE },
+				{ 33.5, 66.0, IRONFORGE },
 				-- #if AFTER CATA
 				{ 49.5, 78.5, ORGRIMMAR },
 				-- #else
