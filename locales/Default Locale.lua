@@ -25,7 +25,7 @@ local L = {
 		["Верховая езда"] = 33388,
 		["탈것 타기"] = 33388,
 		["骑术"] = 33388,
-		["騎術"] = 33388,
+		["騎術"] = 33388,	-- Riding
 
 		-- Herb Gathering
 		-- The skill name is "Herbalism", not "Herb Gathering"
@@ -37,7 +37,7 @@ local L = {
 		["Травничество"] = 2366,
 		["약초채집"] = 2366,
 		["草药学"] = 2366,
-		["草藥學"] = 2366,
+		["草藥學"] = 2366,	-- Herbalism
 
 		-- French (Classic Era)
 		["Ingénierie"] = 4036,	-- Engineering
@@ -581,7 +581,54 @@ if localeString == "zhCN" or localeString == "zhTW" then
 		L.EXPANSION_DATA[13].lore = "最後的泰坦是第十二個資料片。也是世界之魂戰記三部曲終章。";
 
 		for key,value in pairs({
-			["資料片前夕"] = "前夕",
+			["資料片前夕"] = "前夕",					-- ["Expansion Pre"] = "Pre"
+			["%> 燃燒的遠征"] = "> BC",					-- ["%> The Burning Crusade"] = "> BC"
+			["%> 巫妖王之怒"] = "> WotLK",				-- ["%> Wrath of the Lich King"] = "> WotLK"
+			["%> 浩劫與重生"] = "> Cata",				-- ["%> Cataclysm"] = "> Cata"
+			["浩劫與重生 "] = "Cata ",					-- ["Cataclysm "] = "Cata "
+			["%> 潘達利亞之謎"] = "> MoP",				-- ["%> Mists of Pandaria"] = "> MoP"
+			["%> 德拉諾之霸"] = "> WoD",				-- ["%> Warlords of Draenor"] = "> WoD"
+			["%> 決戰艾澤拉斯"] = "> BFA",				-- ["%> Battle for Azeroth"] = "> BFA"
+			["%> 暗影之境"] = "> SL",					-- ["%> Shadowlands"] = "> SL"
+			["%> 巨龍崛起"] = "> DF",					-- ["%> Dragonflight"] = "> DF"
+			["%> 地心之戰"] = "> TWW",					-- ["%> The War Within"] = "> TWW"
+			["%> 至暗之夜"] = "> MN",					-- ["%> Midnight"] = "> MN"
+			["第%s*(%d+)%s*賽季"] = "S%1",				-- ["Season "] = "S"
+			["第%s*(%d+)%s*季"] = "S%1",				-- ["Season "] = "S"
+
+			["舊時血色修道院"] = "舊血色",				-- ["Scarlet Monastery of Old"] = "SM: Old"
+			["管理者鹿盔"] = "鹿盔",					-- ["Majordomo Staghelm"] = "Majordomo"
+			["全能魔像防禦系統"] = "全能魔像",			-- ["Omnotron Defense System"] = "Omnitron"
+			["瓦莉歐娜和瑟拉里恩"] = "瓦莉歐娜、瑟拉里恩",	-- ["Theralion and Valiona"] = "Theralion&Valiona"
+			["『火焰先知』丁卓爾‧睿迅"] = "丁卓爾‧睿迅",	-- ["Tindral Sageswift, Seer of the Flame"] = "Tindral Sageswift"
+			["薇克希和齒輪幫"] = "薇克希",			-- ["Vexie and the Geargrinders"] = "Vexie & the Geargrinders"
+			["巴勒羅克，守門人"] = "巴勒羅克",			-- ["Baleroc, the Gatekeeper"] = "Baleroc"
+			["『暴風守縛者』哈甲拉"] = "哈甲拉",		-- ["Hagara the Stormbinder"] = "Hagara"
+			["未眠者尤沙吉"] = "尤沙吉",				-- ["Yor'sahj the Unsleeping"] = "Yor'sahj"
+			["全能魔像防衛系統"] = "全能魔像",			-- ["Omnotron Defense System"] = "Omnotron"
+			["『地獄鍛造者』卡扎拉"] = "卡扎拉",		-- ["Kazzara, the Hellforged"] = "Kazzara"
+			["『烈焰守衛者』拉羅達"] = "拉羅達",		-- ["Larodar, Keeper of the Flame"] = "Larodar"
+			["『循環編織者』奈木"] = "奈木",			-- ["Nymue, Weaver of the Cycle"] = "Nymue"
+			["蘇芮基隊長錫克朗"] = "錫克朗",			-- ["Sikran, Captain of the Sureki"] = "Sikran"
+			["『保全領頭』瑪格吉"] = "瑪格吉",			-- ["Mug'Zee, Heads of Security"] = "Mug'Zee"
+			["妮莉莎‧喚浪者"] = "妮莉莎",				-- ["Nymrissa Wavecaller"] = "Nymrissa"
+			["『惡性之毒』伐許尼克"] = "伐許尼克",		-- ["Vashnik the Malignant"] = "Vashnik"
+			["『纏魂者』尼札利"] = "尼札利",			-- ["Nek'zali the Soulcoiler"] = "Nek'zali"
+			["創業英雄：地心之戰第%s*2%s*季"] = "創業英雄：地心 S2",	-- Enterprising Hero: The War Within Season Two
+			["地心之戰鑰石傳奇：第%s*2%s*季"] = "地心鑰石傳奇：S2",	-- The War Within Keystone Legend: Season Two	-- TODO: verify it.
+
+			["軍需官米蘭達‧布利洛克"] = "軍需官米蘭達",		-- ["Quartermaster Miranda Breechlock"] = "Quartermaster Miranda"
+			["蒼藍高地"] = "蒼藍",					-- ["The Azure Span"] = "Azure Span"
+			["禁忌之境"] = "禁忌",					-- ["The Forbidden Reach"] = "Forbidden Reach"
+			["繁盛綻放"] = "綻放",					-- ["The Superbloom"] = "Superbloom"
+			["甦醒海岸"] = "甦醒",					-- ["The Waking Shores"] = "Waking Shores"
+			["洪荒使者未來"] = "洪荒未來",				-- ["The Primalist Future"] = "Primalist Future"
+			["風暴之怒"] = "風暴",					-- ["The Storm's Fury"] = "Storm's Fury"
+			["魔獸世界週年慶"] = "週年慶",				-- ["WoW Anniversary"] = "Anniversary"
+
+			["特使任務"] = "特使",						-- ["Emissary Quests"] = "Emissary"
+			["誓盟:"] = "盟:",							-- ["Covenant:"] = "Cov:"	-- TODO: verify it.
+			["誓盟："] = "盟：",						-- ["Covenant:"] = "Cov:"
 			["安托洛斯，燃燒王座"] = "安托洛斯",		-- ["Antorus, the Burning Throne"] = "Antorus"
 			["奈奧羅薩，甦醒之城"] = "奈奧羅薩",		-- ["Ny'alotha, the Waking City"] = "Ny'alotha"
 			["『帷幕市集』塔札維許"] = "塔札維許",		-- ["Tazavesh, the Veiled Market"] = "Tazavesh"
@@ -590,6 +637,47 @@ if localeString == "zhCN" or localeString == "zhTW" then
 			["『回音之城』厄拉卡拉"] = "厄拉卡拉",		-- ["Ara-Kara, City of Echoes"] = "Ara-Kara"
 		})
 		do ABBREVIATIONS[key] = value; end
+
+		-- Some client versions lack these globals, so add only available labels.
+		for _, entry in ipairs({
+			{ GROUP_FINDER, "地城團隊" },	-- Dungeons & Raids
+			{ BATTLEGROUNDS, "戰場" },	-- Battlegrounds
+			{ BLACK_MARKET_AUCTION_HOUSE, "黑市" },	-- Black Market Auction House
+			{ TRACKER_HEADER_WORLD_QUESTS, "世任" },	-- World Quests
+		}) do
+			local label = entry[1];
+			if label and label ~= "" then
+				ABBREVIATIONS[(label:gsub("(%p)", "%%%1"))] = entry[2];
+			end
+		end
+
+		if STAT_CATEGORY_PVP and STAT_CATEGORY_PVP ~= "" then
+			ABBREVIATIONS[(STAT_CATEGORY_PVP:gsub("(%p)", "%%%1"))] = "PvP";	-- PvP
+		end
+
+		local expansionFeatures = GetCategoryInfo and GetCategoryInfo(15301);
+		if expansionFeatures and expansionFeatures ~= "" then
+			ABBREVIATIONS[(expansionFeatures:gsub("(%p)", "%%%1"))] = "資料片";	-- Expansion Features
+		end
+
+		local difficultyAbbreviations = {
+			{ 1, "N" }, { 2, "H" }, { 23, "M" },	-- Normal, Heroic, Mythic
+			{ 3, "10M" }, { 4, "25M" }, { 5, "10M (H)" }, { 6, "25M (H)" },	-- 10 Player, 25 Player, 10 Player (Heroic), 25 Player (Heroic)
+			{ 7, "LFR" }, { 17, "LFR" },	-- Looking For Raid
+		};
+		-- Difficulty 8 was Challenge Mode before Legion.
+		if (app.GameBuildVersion or 0) >= 70000 then
+			difficultyAbbreviations[#difficultyAbbreviations + 1] = { 8, "M+" };	-- Mythic Keystone
+		end
+		for _, difficulty in ipairs(difficultyAbbreviations) do
+			local name = GetDifficultyInfo and GetDifficultyInfo(difficulty[1]);
+			if name and name ~= "" then
+				-- Match a standalone label so words in titles like 創業英雄 stay intact.
+				local escapedName = name:gsub("(%p)", "%%%1");
+				local pattern = "%f[^%s%z]"..escapedName.."%f[%s%z]";
+				ABBREVIATIONS[pattern] = ABBREVIATIONS[pattern] or difficulty[2];
+			end
+		end
 	end
 end
 
@@ -725,12 +813,13 @@ if app.IsRetail then
 		CUSTOM_COLLECTS_REASONS["!HOA"].desc = "只有角色 |cffff0000没有|r 获得 |cffe6cc80"..GetSpellName(275825).."|r 可以收集。";
 
 		if localeString == "zhTW" then
-			CUSTOM_COLLECTS_REASONS["NPE"].text = "新玩家體驗";
-			CUSTOM_COLLECTS_REASONS["NPE"].desc = "只有新角色可以收藏這個。";
-			CUSTOM_COLLECTS_REASONS["SL_SKIP"].text = "命運絲線";
-			CUSTOM_COLLECTS_REASONS["SL_SKIP"].desc = "只有選擇跳過暗影之境故事線的角色才能收集這個。";
-			CUSTOM_COLLECTS_REASONS["HOA"].desc = "只有角色獲得 |cffe6cc80"..GetSpellName(275825).."|r 可以收集。";
-			CUSTOM_COLLECTS_REASONS["!HOA"].desc = "只有角色 |cffff0000沒有|r 獲得 |cffe6cc80"..GetSpellName(275825).."|r 可以收集。";
+			CUSTOM_COLLECTS_REASONS["NPE"].text = "新玩家體驗";	-- New Player Experience
+			CUSTOM_COLLECTS_REASONS["NPE"].desc = "只有新角色可以收藏這個。";	-- Only a New Character can Collect this.	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["SL_SKIP"].text = "命運絲線";	-- Threads of Fate
+			CUSTOM_COLLECTS_REASONS["SL_SKIP"].desc = "只有選擇跳過暗影之境故事線的角色才能收集這個。";	-- Only a Character who chose to skip the Shadowlands Storyline can Collect this.	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["HOA"].desc = "只有角色獲得 |cffe6cc80"..GetSpellName(275825).."|r 可以收集。";	-- Only a Character who has obtained the Heart of Azeroth can collect this.	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["!HOA"].text = "|cffff0000未取得|r"..GetSpellName(275825);	-- No Heart of Azeroth	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["!HOA"].desc = "只有角色 |cffff0000沒有|r 獲得 |cffe6cc80"..GetSpellName(275825).."|r 可以收集。";	-- Only a Character who has not obtained the Heart of Azeroth can collect this.	-- TODO: verify it.
 		end
 	end
 end
