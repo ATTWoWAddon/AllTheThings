@@ -293,7 +293,7 @@ root(ROOTS.PVP, pvp(n(WORLD_PVP, {
 				ach(40097, {	-- Ruffious's Bid
 					-- Meta Achievement
 					sym = {{"meta_achievement",
-						40088,	-- A Champion's Tour: Dragon Isles
+						40088,	-- A Champion's Tour: The War Within
 						40096,	-- Sparking Battle
 						40086,	-- Tour of Duty: Azj-Kahet
 						40085,	-- Tour of Duty: Hallowfall
@@ -392,7 +392,7 @@ root(ROOTS.PVP, pvp(n(WORLD_PVP, {
 					-- maps = { AZJ_KAHET, HALLOWFALL, ISLE_OF_DORN, THE_RINGING_DEEPS, UNDERMINE },
 				ach(61225),	-- Investigating the Rise		-- 1x
 					-- maps = { AZJ_KAHET, HALLOWFALL, ISLE_OF_DORN, THE_RINGING_DEEPS, UNDERMINE },
-				ach(61238),	-- Midnight Hunter
+				ach(61238),	-- Midnight Bounty
 					-- maps = { AZJ_KAHET, HALLOWFALL, ISLE_OF_DORN, THE_RINGING_DEEPS, UNDERMINE },
 				ach(61231),	-- Midnight Loot
 					-- maps = { AZJ_KAHET, HALLOWFALL, ISLE_OF_DORN, THE_RINGING_DEEPS, UNDERMINE },

@@ -1173,12 +1173,12 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 			i(165743, {timeline = {ADDED_8_1_0}}),	-- Kaleidoscopic Lens
 		}),
 		n(WEAPONS, {
-			i(159939),	-- Honorable Combatant's Staff of Intuition
+			i(159939),	-- Honorable Combatant's Intuitive Staff
 			i(153639),	-- Laribole Staff of Alacrity
 			i(167943, {timeline = {ADDED_8_2_0}}),	-- Notorious Combatant's Intuitive Staff
 			i(153637),	-- Rubellite Staff of Intuition
 			i(153640),	-- Scarlet Diamond Staff of Intuition
-			i(164681, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Staff of Intuition
+			i(164681, {timeline = {ADDED_8_1_0}}),	-- Sinister Combatant's Intuitive Staff
 			i(170318, {timeline = {ADDED_8_3_0}}),	-- Uncanny Combatant's Intuitive Staff
 			i(153638),	-- Viridium Staff of Alacrity
 		}),

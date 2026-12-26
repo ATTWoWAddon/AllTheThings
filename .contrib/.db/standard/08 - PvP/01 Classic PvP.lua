@@ -256,7 +256,7 @@ root(ROOTS.PVP, run(MarkOfWHOOOWHATNow, pvp(expansion(EXPANSION.CLASSIC, {
 				moh(1, i(18455, {	-- Sergeant Major's Dragonhide Armsplints (45)
 					classes = { DRUID },
 				})),
-				moh(1, i(18452, {	-- Sergeant Major's Leather  (58)
+				moh(1, i(18452, {	-- Sergeant Major's Leather Armsplints (58)
 					classes = { ROGUE },
 				})),
 				moh(1, i(18453, {	-- Sergeant Major's Leather Armsplints (45)

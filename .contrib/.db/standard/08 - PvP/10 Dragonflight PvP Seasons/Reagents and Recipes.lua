@@ -26,7 +26,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 				i(193877),	-- Pattern: Infurious Boots of Reprieve (RECIPE!)
 				i(193884),	-- Pattern: Infurious Chainhelm Protector (RECIPE!)
 				i(193879),	-- Pattern: Infurious Footwraps of Indemnity (RECIPE!)
-				i(194257),	-- Pattern: Infurious Handwraps of Gesticulation (RECIPE!)
+				i(194257),	-- Pattern: Infurious Binding of Gesticulation (RECIPE!)
 				i(200103),	-- Pattern: Infurious Hide (RECIPE!)
 				i(194258),	-- Pattern: Infurious Legwraps of Possibility (RECIPE!)
 				i(200104),	-- Pattern: Infurious Scales (RECIPE!)

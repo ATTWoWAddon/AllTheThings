@@ -518,7 +518,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.TWW, {
 								conquest(1, i(218555)),	-- Forged Gladiator's Leather Vest
 								conquest(1, i(218570)),	-- Forged Gladiator's Leather Wristguards
 								conquest(1, i(218569)),	-- Forged Gladiator's Leather Wristwraps
-								conquest(1, i(218573)),	-- Forged Gladiator's Leather Shawl
+								conquest(1, i(218573)),	-- Forged Gladiator's Shawl
 							}),
 							cl(PALADIN, {
 								conquest(875, i(218669)),	-- Forged Gladiator's Chestguard
@@ -904,7 +904,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.TWW, {
 							i(218614),	-- Forged Gladiator's Chain Sabatons
 							i(218612),	-- Forged Gladiator's Chain Vest
 							i(218626),	-- Forged Gladiator's Chain Wristguards
-							i(218628),	-- Forged Gladiator's Chain Cloak
+							i(218628),	-- Forged Gladiator's Cloak
 						}),
 						cl(MAGE, {
 							i(218476),	-- Forged Gladiator's Cloak

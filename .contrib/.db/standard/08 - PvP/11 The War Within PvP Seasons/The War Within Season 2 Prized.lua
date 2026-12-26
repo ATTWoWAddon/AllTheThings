@@ -732,10 +732,10 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.TWW, {
 								i(229303),	-- Knots of Reclaiming Blight
 								i(229304),	-- Wickerbelt of Reclaiming Blight
 								i(229305),	-- Jaws of Reclaiming Blight
-								i(229306),	-- Moccasins of Reclaiming Blight
+								i(229306),	-- Breeches of Reclaiming Blight
 								i(229307),	-- Branches of Reclaiming Blight
 								i(229308),	-- Grips of Reclaiming Blight
-								i(229309),	-- Breeches of Reclaiming Blight
+								i(229309),	-- Moccasins of Reclaiming Blight
 								i(229310),	-- Robes of Reclaiming Blight
 							}),
 							cl(EVOKER, {

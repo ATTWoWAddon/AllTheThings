@@ -432,7 +432,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 						i(41200),	-- Relentless Gladiator's Linked Leggings
 						i(41034),	-- Relentless Gladiator's Mail Leggings
 						i(41865),	-- Relentless Gladiator's Mooncloth Leggings
-						i(40940),	-- Relentless Gladiator's Ornamented Leggings
+						i(40940),	-- Relentless Gladiator's Ornamented Legplates
 						i(40850),	-- Relentless Gladiator's Plate Legguards
 						i(41028),	-- Relentless Gladiator's Ringmail Leggings
 						i(41928),	-- Relentless Gladiator's Satin Leggings
@@ -708,7 +708,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 						i(41200),	-- Relentless Gladiator's Linked Leggings
 						i(41034),	-- Relentless Gladiator's Mail Leggings
 						i(41865),	-- Relentless Gladiator's Mooncloth Leggings
-						i(40940),	-- Relentless Gladiator's Ornamented Leggings
+						i(40940),	-- Relentless Gladiator's Ornamented Legplates
 						i(40850),	-- Relentless Gladiator's Plate Legguards
 						i(41028),	-- Relentless Gladiator's Ringmail Leggings
 						i(41928),	-- Relentless Gladiator's Satin Leggings

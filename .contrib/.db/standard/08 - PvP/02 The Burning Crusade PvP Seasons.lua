@@ -324,7 +324,7 @@ root(ROOTS.PVP, applyclassicphase(TBC_PHASE_ONE, run(MarkOfWHOOOWHATNow, pvp(exp
 
 					-- High Warlord's Ringmail [Shaman]
 					i(31648),	-- High Warlord's Ringmail Headpiece
-					i(31650),	-- High Warlord's Ringmail Shoulders
+					i(31650),	-- High Warlord's Ringmail Shoulderpads
 					i(31646),	-- High Warlord's Ringmail Chestguard
 					i(31647),	-- High Warlord's Ringmail Gloves
 					i(31649),	-- High Warlord's Ringmail Legguards
@@ -889,9 +889,9 @@ root(ROOTS.PVP, applyclassicphase(TBC_PHASE_ONE, run(MarkOfWHOOOWHATNow, pvp(exp
 				}),
 				n(BACK, {
 					moh(1, i(28379)),	-- Sergeant's Heavy Cape (A)
-					moh(1, i(28380)),	-- Sergeant's Heavy Cape (A)
+					moh(1, i(28380)),	-- Sergeant's Heavy Cloak (A)
 					moh(1, i(28378)),	-- Sergeant's Heavy Cape (H)
-					moh(1, i(28377)),	-- Sergeant's Heavy Cape (H)
+					moh(1, i(28377)),	-- Sergeant's Heavy Cloak (H)
 				}),
 				-- Originally sold Offhand/Neck/Finger by
 				-- Alliance SW: n(12781, {	-- Master Sergeant Biggins  &

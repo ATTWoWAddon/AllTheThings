@@ -49,10 +49,10 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.SL, {
 			filter(MOUNTS, {
 				timeline = { ADDED_9_2_0, REMOVED_9_2_5 },
 				groups = {
-					i(187681, {	-- Vicious War Gulper [A] (MOUNT!)
+					i(187681, {	-- Vicious War Croaker [A] (MOUNT!)
 						races = ALLIANCE_ONLY,
 					}),
-					i(187680, {	-- Vicious War Gulper [H] (MOUNT!)
+					i(187680, {	-- Vicious War Croaker [H] (MOUNT!)
 						races = HORDE_ONLY,
 					}),
 				},

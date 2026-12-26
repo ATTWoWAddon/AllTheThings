@@ -116,7 +116,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.BFA, {
 						i(165096),	-- Sinister Aspirant's Chain Armor [A]
 						i(165105),	-- Sinister Aspirant's Chain Gauntlets [A]
 						i(165107),	-- Sinister Aspirant's Chain Helm [A]
-						i(165111),	-- Sinister Aspirant's Chain Legs [A]
+						i(165111),	-- Sinister Aspirant's Chain Leggings [A]
 						i(165100),	-- Sinister Aspirant's Chain Sabatons [A]
 						i(165116),	-- Sinister Aspirant's Chain Spaulders [A]
 						i(165119),	-- Sinister Aspirant's Chain Waistguard [A]
@@ -177,8 +177,8 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.BFA, {
 						i(165209),	-- Sinister Aspirant's Shawl [H]
 					})),
 					filter(CLOTH, with({timeline = { ADDED_8_1_0, REMOVED_8_2_0 }},{
-						i(165068),	-- Sinister Aspirant's Cuffs [H]
-						i(165067),	-- Sinister Aspirant's Cord [H]
+						i(165068),	-- Sinister Aspirant's Silk Cord [H]
+						i(165067),	-- Sinister Aspirant's Silk Cuffs [H]
 						i(165063),	-- Sinister Aspirant's Gloves [H]
 						i(165064),	-- Sinister Aspirant's Hood [H]
 						i(165065),	-- Sinister Aspirant's Leggings [H]
@@ -201,7 +201,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.BFA, {
 						i(165077),	-- Sinister Aspirant's Chain Armor [H]
 						i(165079),	-- Sinister Aspirant's Chain Gauntlets [H]
 						i(165080),	-- Sinister Aspirant's Chain Helm [H]
-						i(165081),	-- Sinister Aspirant's Chain Legs [H]
+						i(165081),	-- Sinister Aspirant's Chain Leggings [H]
 						i(165078),	-- Sinister Aspirant's Chain Sabatons [H]
 						i(165082),	-- Sinister Aspirant's Chain Spaulders [H]
 						i(165083),	-- Sinister Aspirant's Chain Waistguard [H]

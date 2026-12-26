@@ -285,7 +285,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.CLASSIC, {
 				i(18455, {	-- Sergeant Major's Dragonhide Armsplints (45)
 					classes = { DRUID },
 				}),
-				i(18452, {	-- Sergeant Major's Leather  (58)
+				i(18452, {	-- Sergeant Major's Leather Armsplints (58)
 					classes = { ROGUE },
 				}),
 				i(216700, {	-- Sergeant Major's Leather Armsplints (45)

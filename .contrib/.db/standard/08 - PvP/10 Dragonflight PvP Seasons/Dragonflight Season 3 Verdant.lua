@@ -30,7 +30,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 					i(210345),	-- Verdant Gladiator's Slitherdrake (MOUNT!)
 					i(210064),	-- Winding Slitherdrake: Embodiment of the Verdant Gladiator (MM!)
 				}),
-				ach(19295),	-- Verdant Gladiator's Drake
+				ach(19295),	-- Verdant Gladiator's Slitherdrake
 				ach(19132, {	-- Verdant Gladiator: Dragonflight Season 3
 					title(526),	-- Verdant Gladiator <Name>
 				}),
@@ -420,14 +420,14 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 									conquest(700, i(209130)),	-- Verdant Gladiator's Leather Gloves
 									conquest(700, i(209131)),	-- Verdant Gladiator's Leather Grips
 									conquest(875, i(209132)),	-- Verdant Gladiator's Leather Helm
-									conquest(875, i(209127)),	-- Verdant Gladiator's Leather Jerkin
+									conquest(875, i(209127)),	-- Verdant Gladiator's Leather Vestments
 									conquest(875, i(209135)),	-- Verdant Gladiator's Leather Legwraps
 									conquest(875, i(209133)),	-- Verdant Gladiator's Leather Mask
 									conquest(700, i(209137)),	-- Verdant Gladiator's Leather Shoulderpads
 									conquest(700, i(209136)),	-- Verdant Gladiator's Leather Spaulders
 									conquest(700, i(209139)),	-- Verdant Gladiator's Leather Strap
 									conquest(700, i(209129)),	-- Verdant Gladiator's Leather Treads
-									conquest(875, i(209126)),	-- Verdant Gladiator's Leather Vest
+									conquest(875, i(209126)),	-- Verdant Gladiator's Leather Robe
 									conquest(525, i(209141)),	-- Verdant Gladiator's Leather Wristguards
 									conquest(525, i(209140)),	-- Verdant Gladiator's Leather Wristwraps
 								}),
@@ -738,14 +738,14 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.DF, {
 						i(209130),	-- Verdant Gladiator's Leather Gloves
 						i(209131),	-- Verdant Gladiator's Leather Grips
 						i(209132),	-- Verdant Gladiator's Leather Helm
-						i(209127),	-- Verdant Gladiator's Leather Jerkin
+						i(209127),	-- Verdant Gladiator's Leather Vestments
 						i(209135),	-- Verdant Gladiator's Leather Legwraps
 						i(209133),	-- Verdant Gladiator's Leather Mask
 						i(209137),	-- Verdant Gladiator's Leather Shoulderpads
 						i(209136),	-- Verdant Gladiator's Leather Spaulders
 						i(209139),	-- Verdant Gladiator's Leather Strap
 						i(209129),	-- Verdant Gladiator's Leather Treads
-						i(209126),	-- Verdant Gladiator's Leather Vest
+						i(209126),	-- Verdant Gladiator's Leather Robe
 						i(209141),	-- Verdant Gladiator's Leather Wristguards
 						i(209140),	-- Verdant Gladiator's Leather Wristwraps
 						i(209144),	-- Verdant Gladiator's Shawl
