@@ -95,9 +95,12 @@ with a `WorldMapOverlay`.
 
 ## Timelines
 
-- Always use an array such as `timeline = { ADDED_X }`. Children inherit their
-  parent's timeline. A child removed later can specify just `REMOVED_*` when
-  an ancestor supplies the matching `ADDED_*`.
+- Always use an array such as `timeline = { ADDED_X }`.
+- The [shared Parser configuration](.contrib/.db/shared/.config/root.config)
+  includes `timeline` in `InheritingFields`. By default, a child without a
+  timeline inherits its parent's. A child removed later can specify just
+  `REMOVED_*` when an ancestor supplies the matching `ADDED_*`. See the
+  [Forever exception](#timelines-for-new-content).
 - Set the timeline on the element introduced by the patch. When a container
   and its contents arrive together, put it on the container.
 - Do not use `bubbleDown` or `bubbleDownSelf` for timelines, even when adapting
@@ -141,14 +144,18 @@ Within `ROOTS.HiddenQuestTriggers`, apply these more specific rules.
 
 ### Timelines for new content
 
-Use the [Forever timeline constants](.contrib/.db/forever/.config/constants/timelines.lua).
+The [Forever](.contrib/.db/forever/.config/forever.config) and
+[Forever debug](.contrib/.db/forever/.config/forever-debug.config) configurations
+list only `requireSkill` in `InheritingFields`. The Parser skips automatic
+`timeline` inheritance in these builds. Use the
+[Forever timeline constants](.contrib/.db/forever/.config/constants/timelines.lua).
 
 | Situation | Timeline |
 | --- | --- |
 | New live content or an area newly explorable in a classic zone | `timeline = { TIMELINE.ADDED_1_60_1 }` |
 | Unconfirmed or unreleased content | `timeline = { TIMELINE.CREATED_1_60_1 }` hides the entry until a player reports it. |
 | New reward on a pre-Forever quest | Put `timeline = { TIMELINE.ADDED_1_60_1 }` on the item. |
-| Reward on a new Forever quest | Use plain `i()` to inherit the quest's timeline. |
+| Reward introduced with a new Forever quest | Use plain `i(itemID)` without a separate item timeline. |
 
 A quest with no known starter stays unconfirmed. A `qs` item, object `provider`,
 the header's `aqd` or `hqd`, or a preceding quest ending at the giver can
