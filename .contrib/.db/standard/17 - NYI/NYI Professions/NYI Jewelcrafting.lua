@@ -62,7 +62,7 @@ root(ROOTS.NeverImplemented, n(PROFESSIONS, {
 			expansion(EXPANSION.BFA, {
 				-- 8.0.1
 				expansion(EXPANSION.BFA, patch(0,1), {
-					i(159938),	-- Honorable Combatant's Staff of Alacrity
+					i(159938),	-- REUSE ME (DNT) \\ Honorable Combatant's Staff of Alacrity
 				}),
 			}),
 			expansion(EXPANSION.SL, {

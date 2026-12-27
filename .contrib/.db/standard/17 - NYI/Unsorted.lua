@@ -1332,8 +1332,8 @@ root(ROOTS.Unsorted, {
 				i(161904),	-- Dread Combatant's Drape \\ PH Combatant's Drape
 				i(161905),	-- Dread Combatant's Cape \\ PH Combatant's Cape
 				i(162003),	-- Dread Combatant's Pummeler \\ PH Combatant's Pummeler
-				i(162014),	-- PH Gladiator's Reprieve
-				i(162015),	-- PH Gladiator's Reprieve
+				i(162014),	-- 8.0 PH Unused \\ PH Gladiator's Reprieve
+				i(162015),	-- 8.0 PH Unused \\ PH Gladiator's Reprieve
 				i(162018),	-- Dread Combatant's Shanker \\ PH Combatant's Shanker
 				i(162019),	-- Dread Combatant's Shanker \\ PH Combatant's Shanker
 				i(162034),	-- Dread Gladiator's Silk Vestments \\ PH Gladiator's Silk Vestments

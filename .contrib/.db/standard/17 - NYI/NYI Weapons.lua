@@ -2161,7 +2161,7 @@ root(ROOTS.NeverImplemented, {
 				i(64744),	-- Bloodthirsty Gladiator's Energy Staff (Epic BG Item, never made it out of beta)
 				i(64775),	-- Bloodthirsty Gladiator's Fleshslicer (Epic BG item never made it out of beta)
 				i(64755),	-- Bloodthirsty Gladiator's Greatsword (Epic BG item never made it out of beta)
-				i(64752),	-- Bloodthirsty Gladiator's Gravel (Epic BG Item, never made it out of beta)
+				i(64752),	-- Bloodthirsty Gladiator's Gavel (Epic BG Item, never made it out of beta)
 				i(64758),	-- Bloodthirsty Gladiator's Hacker (Epic BG Item, never made it out of beta)
 				i(64760),	-- Bloodthirsty Gladiator's Heavy Crossbow (Epic BG item never made it out of beta)
 				i(64783),	-- Bloodthirsty Gladiator's Longbow (Epic BG item never made it out of beta)
@@ -2210,7 +2210,7 @@ root(ROOTS.NeverImplemented, {
 				i(100278),	-- Grievous Gladiator's Staff
 				i(100554),	-- Grievous Gladiator's Bonegrinder
 				i(103178),	-- Grievous Gladiator's Heavy Crossbow
-				i(103197),	-- Grievous Gladiator's
+				i(103197),	-- Grievous Gladiator's Staff
 				i(103140),	-- Grievous Gladiator's Bonegrinder
 				i(100556),	-- Grievous Gladiator's Heavy Crossbow
 				i(100537),	-- Grievous Gladiator's Staff
@@ -2303,8 +2303,6 @@ root(ROOTS.NeverImplemented, {
 				i(91747),	-- Malevolent Gladiator's Fleshslicer
 				i(91751),	-- Malevolent Gladiator's Slasher
 				i(84893),	-- Malevolent Gladiator's Fleshslicer
-				i(94899),	-- Malevolent Gladiator's Baton of Light
-				i(94898),	-- Malevolent Gladiator's Touch of Death
 				-- i(91498),	-- Malevolent Gladiator's Heavy Crossbow	-- in NYI Sourceless
 			}),
 			--

@@ -707,7 +707,6 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(69784),	-- Vicious Gladiator's Symbol of Cruelty
 				i(69786),	-- Vicious Gladiator's Symbol of Meditation
 				i(69785),	-- Vicious Gladiator's Symbol of Tenacity
-				i(69785),	-- Vicious Gladiator's Symbol of Tenacity
 			}),
 		}),
 
@@ -892,6 +891,11 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 		}),
 	}),
 	expansion(EXPANSION.MOP, {
+		-- The Malevolent wands use 84898 and 84899 in NYI Weapons.
+		filter(PLATE, {
+			i(94898),	-- Art Template Plate Hand - Plate_RaidDeathKnight_M_01 - Red
+			i(94899),	-- Art Template Plate Head - Plate_RaidDeathKnight_M_01 - Red
+		}),
 		-- 5.0.1
 		expansion(EXPANSION.MOP, patch(0,1), {
 			filter(BACK_F, {
@@ -2087,8 +2091,8 @@ root(ROOTS.NeverImplemented, n(ARMOR, {
 				i(97531),	-- Malevolent Gladiator's Badge of Dominance
 				i(97532),	-- Malevolent Gladiator's Badge of Dominance
 				i(97533),	-- Malevolent Gladiator's Medallion of Cruelty [H]
-				i(97845),	-- Malevolent Gladiator's Medallion of Cruelty [H]
-				i(97935),	-- Malevolent Gladiator's Medallion of Cruelty [H]
+				i(97845),	-- Malevolent Gladiator's Medallion of Tenacity [H]
+				i(97935),	-- Malevolent Gladiator's Medallion of Tenacity [H]
 				i(97936),	-- Malevolent Gladiator's Badge of Dominance
 			}),
 			n(WAIST, {
