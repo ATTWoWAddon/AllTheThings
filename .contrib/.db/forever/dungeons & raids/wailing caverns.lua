@@ -137,7 +137,7 @@ instanceroot(240, {	-- Wailing Caverns
 				q(1490, {	-- Nara Wildmane
 					sourceQuest = 1489,	-- Hamuul Runetotem
 					qg = 5769,	-- Arch Druid Hamuul Runetotem
-					coord = { 74.7, 30.2, MAP.THUNDER_BLUFF },
+					coord = { 78.4, 28.4, MAP.THUNDER_BLUFF },
 					races = HORDE_ONLY,
 					lvl = 10,
 				}),
