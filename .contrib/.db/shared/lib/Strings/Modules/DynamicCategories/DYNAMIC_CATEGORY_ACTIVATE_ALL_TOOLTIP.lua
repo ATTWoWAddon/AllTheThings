@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Clique para ativar de uma vez todas as Categorias Dinâmicas listadas abaixo. Cada uma vai para o nível superior da lista e é mantida atualizada a partir de então.\n\nUma única pode ser desligada novamente com Ctrl + Shift + clique direito, ou em Configurações > Recursos > Janelas.",	-- TODO: verify it.
 		ru = "Нажмите, чтобы сразу активировать все Динамические Категории из списка ниже. Каждая переместится на верхний уровень списка и с этого момента будет обновляться.\n\nОтдельную категорию можно снова отключить через Ctrl + Shift + ПКМ или в Настройки > Функции > Окна.",	-- TODO: verify it.
 		cn = "点击以一次性激活下方列出的所有动态类别。每个类别都会移到列表顶层，并从此保持更新。\n\n可通过 Ctrl + Shift + 右键点击，或在 设置 > 功能 > 窗口 中再次关闭单个类别。",	-- TODO: verify it.
-		tw = "點擊即可一次啟用下方列出的所有動態類別。每個類別都會移至清單頂層，之後持續保持更新。\n\n單一類別可使用 Ctrl + Shift + 右鍵點擊再次停用，或前往「設定 > 功能 > 視窗」停用。",	-- TODO: verify it.
+		tw = "按一下並確認後，會啟用下方所有動態類別。各類別會移至清單頂層，並持續更新。\n\n若要停用個別類別，請按住 Ctrl + Shift 並按右鍵，或前往「設定 > 清單 > 視窗」停用。",	-- TODO: verify it.
 	},
 })

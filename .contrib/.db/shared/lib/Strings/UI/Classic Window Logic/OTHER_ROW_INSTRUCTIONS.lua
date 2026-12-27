@@ -10,6 +10,6 @@ createLocalizationString({
 		fr = [[~"Clic gauche pour afficher / masquer\nClic droit pour afficher la mini-liste\n" .. SHIFT_KEY_TEXT .. " + clic pour rafraîchir les collections\n" .. CTRL_KEY_TEXT .. " + clic pour afficher / masquer toutes les listes\n" .. SHIFT_KEY_TEXT .. " + clic droit pour trier les listes de A à Z\n" .. ALT_KEY_TEXT .. " + clic droit pour tracer des points de repère"]],
 		ru = [[~"Клик - Свернуть/Развернуть\nПравый клик - Открыть Мини список\n" .. SHIFT_KEY_TEXT .. " клик - Обновить Коллекцию\n" .. CTRL_KEY_TEXT .. " клик - Свернуть/Развернуть Рекурсивно\n" .. SHIFT_KEY_TEXT .. " правый клик - Отсортировать список\n" .. ALT_KEY_TEXT .. " правый клик - Расставить Указатели"]],
 		cn = [[~"左键展开/折叠\n右键弹出小列表\n" .. SHIFT_KEY_TEXT .. "左键刷新收藏\n" .. CTRL_KEY_TEXT .. "左键展开/折叠列表\n" .. SHIFT_KEY_TEXT .. "右键单击排序组/弹出列表\n" .. ALT_KEY_TEXT .. "右键设置路径点"]],
-		tw = [[~"左鍵展開/折疊\n右鍵彈出小列表\n" .. SHIFT_KEY_TEXT .. "左鍵刷新收藏\n" .. CTRL_KEY_TEXT .. "左鍵遞迴展開/折疊\n" .. SHIFT_KEY_TEXT .. "點擊右鍵排序組/彈出列表\n" .. ALT_KEY_TEXT .. "右鍵設定路線點"]],	-- TODO: verify it.
+		tw = [[~"按左鍵展開或收合\n按右鍵在迷你清單中開啟\n" .. CTRL_KEY_TEXT .. " + 左鍵　展開或收合所有子項目\n" .. SHIFT_KEY_TEXT .. " + 左鍵　重新整理收藏\n" .. SHIFT_KEY_TEXT .. " + 右鍵　為群組或彈出清單排序\n" .. ALT_KEY_TEXT .. " + 右鍵　設定路線點"]],	-- TODO: verify it.
 	},
 })
