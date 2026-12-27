@@ -598,7 +598,7 @@ if localeString == "zhCN" or localeString == "zhTW" then
 
 			["舊時血色修道院"] = "舊血色",				-- ["Scarlet Monastery of Old"] = "SM: Old"
 			["管理者鹿盔"] = "鹿盔",					-- ["Majordomo Staghelm"] = "Majordomo"
-			["全能魔像防禦系統"] = "全能魔像",			-- ["Omnotron Defense System"] = "Omnitron"
+			["全能魔像防禦系統"] = "全能魔像",			-- ["Omnotron Defense System"] = "Omnotron"
 			-- Achievement 5117 reverses the order used by the two encounter tables.
 			["瑟拉里恩和瓦莉歐娜"] = "瑟拉里恩、瓦莉歐娜",	-- Theralion and Valiona (JournalEncounter 157)
 			["瑟拉里恩與瓦莉歐娜"] = "瑟拉里恩、瓦莉歐娜",	-- Theralion and Valiona (DungeonEncounter 1032)
@@ -623,7 +623,8 @@ if localeString == "zhCN" or localeString == "zhTW" then
 			-- NPC 11536 uses different middle dots on Retail and Classic clients.
 			["軍需官米蘭達·布利洛克"] = "軍需官米蘭達",		-- Quartermaster Miranda Breechlock
 			["軍需官米蘭達‧布利洛克"] = "軍需官米蘭達",		-- ["Quartermaster Miranda Breechlock"] = "Quartermaster Miranda"
-			["蒼藍高地"] = "蒼藍",					-- ["The Azure Span"] = "Azure Span"
+			-- Match the zone as a separate path segment so 蒼藍高地秘寶 keeps its full name.
+			["%f[^%s%z]蒼藍高地%f[%s%z]"] = "蒼藍",	-- ["The Azure Span"] = "Azure Span"
 			["禁忌之境"] = "禁忌",					-- ["The Forbidden Reach"] = "Forbidden Reach"
 			["繁盛綻放"] = "綻放",					-- ["The Superbloom"] = "Superbloom"
 			["甦醒海岸"] = "甦醒",					-- ["The Waking Shores"] = "Waking Shores"
@@ -642,7 +643,7 @@ if localeString == "zhCN" or localeString == "zhTW" then
 		})
 		do ABBREVIATIONS[key] = value; end
 
-		-- Some client versions lack these globals, so add only available labels.
+		-- Skip empty zhTW overrides here. The shared table above already uses these globals as keys.
 		for _, entry in ipairs({
 			{ GROUP_FINDER, "地城團隊" },	-- Dungeons & Raids
 			{ BATTLEGROUNDS, "戰場" },	-- Battlegrounds
@@ -818,12 +819,12 @@ if app.IsRetail then
 
 		if localeString == "zhTW" then
 			CUSTOM_COLLECTS_REASONS["NPE"].text = "新玩家體驗";	-- New Player Experience
-			CUSTOM_COLLECTS_REASONS["NPE"].desc = "只有新角色可以收藏這個。";	-- Only a New Character can Collect this.	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["NPE"].desc = "ATT 會檢查角色是否位於放逐之境，或已開始但尚未完成放逐之境的新手任務線。";	-- ATT checks whether your character is on Exile's Reach or has started its introduction without finishing it.	-- TODO: verify it.
 			CUSTOM_COLLECTS_REASONS["SL_SKIP"].text = "命運絲線";	-- Threads of Fate
-			CUSTOM_COLLECTS_REASONS["SL_SKIP"].desc = "只有選擇跳過暗影之境故事線的角色才能收集這個。";	-- Only a Character who chose to skip the Shadowlands Storyline can Collect this.	-- TODO: verify it.
-			CUSTOM_COLLECTS_REASONS["HOA"].desc = "只有角色獲得 |cffe6cc80"..GetSpellName(275825).."|r 可以收集。";	-- Only a Character who has obtained the Heart of Azeroth can collect this.	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["SL_SKIP"].desc = "ATT 會檢查角色是否低於 70 級，且已取得跳過《暗影之境》劇情的任務旗標（任務 62713）。";	-- ATT checks for a character below level 70 with the Shadowlands skip flag (quest 62713).	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["HOA"].desc = "只有已取得|cffe6cc80"..GetSpellName(275825).."|r的角色才能收集此項目。";	-- Only a Character who has obtained the Heart of Azeroth can collect this.	-- TODO: verify it.
 			CUSTOM_COLLECTS_REASONS["!HOA"].text = "|cffff0000未取得|r"..GetSpellName(275825);	-- No Heart of Azeroth	-- TODO: verify it.
-			CUSTOM_COLLECTS_REASONS["!HOA"].desc = "只有角色 |cffff0000沒有|r 獲得 |cffe6cc80"..GetSpellName(275825).."|r 可以收集。";	-- Only a Character who has not obtained the Heart of Azeroth can collect this.	-- TODO: verify it.
+			CUSTOM_COLLECTS_REASONS["!HOA"].desc = "只有|cffff0000尚未取得|r|cffe6cc80"..GetSpellName(275825).."|r的角色才能收集此項目。";	-- Only a Character who has not obtained the Heart of Azeroth can collect this.	-- TODO: verify it.
 		end
 	end
 end
