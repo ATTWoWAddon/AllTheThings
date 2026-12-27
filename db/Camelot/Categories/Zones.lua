@@ -6690,7 +6690,7 @@ q(4968,{c={9},coords=14530396008460,isBreadcrumb=1,lvl=35,nextQuests={1799},qg=4
 q(4969,{c={9},coords=14580860001560,isBreadcrumb=1,lvl=35,nextQuests={1799},qg=4563,r=1}),
 q(850,{coords=14130453402842,lvl=11,qg=3389,r=1,g={
 qo(1,{coords=14130428002360,cr=3394,providers={{"i",5022}}})}}),
-q(883,{coords=14130476005160,cr=3474,lvl=10,qs=5099,r=1}),
+q(883,{lvl=10,qs=5099,r=1}),
 q(96339,{awp=16001,coords=14130620003940,description="Requires you to earn a total of 15 Legacy Points.",qg=6791,g={
 toy(276236,{b=1}),
 s(311708,281060,{b=1,collectible=false,spellID=1312745})}}),
@@ -6729,7 +6729,7 @@ q(1510,{c={9},coords=14130518003020,lvl=20,qg=3464,races={2,5},sourceQuest=1509}
 q(3922,{coords=14130490501117,lvl=10,qg=9316,r=1,sourceQuest=3921,g={
 qo(1,{providers={{"i",11143},{"o",161752}}})}}),
 q(1840,{c={1},coords=14130572003020,lvl=20,maps={1456},qg=5878,r=1,sourceQuest=1838}),
-q(884,{coords=14130496005960,cr=3473,lvl=10,qs=5102,r=1}),
+q(884,{lvl=10,qs=5102,r=1}),
 q(97253,{awp=16001,coords=14130630003640,lvl=9,qg=7161,g={
 qo(1,{coords=14130622004740,providers={{"i",277331},{"o",660930}}}),
 i(277332,{b=1,f=113})}}),
@@ -6922,7 +6922,7 @@ q(895,{coords=14130625903747,lvl=11,providers={{"o",3972}},g={
 qo(1,{coords=14130626004980,cr=3467,providers={{"i",5084}}})}}),
 q(92706,{awp=16001,coords=14130625903747,lvl=15,providers={{"o",3972}},g={
 qo(1,{coords=14130647003900,cr=209797,providers={{"i",253710}}})}}),
-q(885,{coords=14130448007880,cr=3472,lvl=10,qs=5103,r=1}),
+q(885,{lvl=10,qs=5103,r=1}),
 q(972,{c={7},coords=14130658004380,lvl=20,qg=5901,races={2,6,8,96},repeatable=1,sourceQuest=220,g={
 i(6637,{b=1,f=55,spellID=8899})}}),
 q(893,{coords=14130451005769,lvl=17,qg=3433,r=1,g={
@@ -7110,14 +7110,17 @@ i(5075,{providers={{"n",3258},{"n",3260},{"n",3261},{"n",3263},{"o",3763},{"o",3
 s(158032,5092,{b=1,coords={14130426007900,14130430008320},cr=3458,f=27,lvl=18}),
 s(158035,5107,{crs={3381,3382,3383,3384},f=10}),
 i(5051,{coords=14130488008480,cr=3444,description="Only drops from Dig Rats in The Barrens."}),
+i(5099,{b=1,coords=14130476005160,cr=3474,lvl=10,r=1}),
 i(5020,{coords={14130444002360,14130474004180,14130536004000},crs={3272,3273,3394},spellID=5107}),
+i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,r=1}),
 s(158033,5093,{b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16}),
 s(158034,5094,{b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19}),
 r(8240,{description="Can drop from any mob in the Barrens.",itemID=6663,learnedAt=90,requireSkill=171,skillID=2937}),
 r(8238,{description="Can drop from any mob in the Barrens.",itemID=6661,learnedAt=85,requireSkill=185,skillID=2939}),
 r(1250156,{awp=16001,b=1,coords=14130562003760,cr=3255,itemID=250187,learnedAt=25,requireSkill=185,skillID=2939}),
 i(5165,{crs={3254,3255,3256},spellID=5316}),
-i(5052,{cr=3444,spellID=5161})})}}),
+i(5052,{cr=3444,spellID=5161}),
+i(5103,{b=1,coords=14130448007880,cr=3472,lvl=10,r=1})})}}),
 m(1441,{icon=236848,lore="This canyon desert gets its name from the innumerable sandstone spires that thrust up from the salt flats. Engineers have constructed bridges across the peaks of these towers, allowing travelers to cross the region without having to set foot on the ground below. The Thousand Needles is a dry and hot desert of salt. At its center is a stagnant lake ten times saltier than the ocean.\n\nResourceful goblins have discovered oil in the Scorched Basin, but they, a few scorpions, and the occasional centaur warband are the only signs of life in this parched land.",g={
 h(-12,{
 ach(846,{
@@ -7725,10 +7728,11 @@ q(4810,{coords=14520616003860,lvl=50,maps={1428},qg=10468,qi=12445,sourceQuest=4
 s(162625,15862,{b=1,f=21}),
 s(162626,15863,{b=1,f=23})}}),
 q(96265,{awp=16001,lvl=60,qs=277154}),
-q(96266,{awp=16001,coords=14520528004040,lvl=60,qg=268606,r=2,sourceQuest=96265,g={
+q(96266,{awp=16001,coords=14520528004040,lvl=60,qg=268606,sourceQuest=96265,g={
 qo(1,{cost={{"i",12360,2}}}),
 qo(2,{cost={{"i",16203,1}}}),
-qo(3,{cost={{"i",277153,1}}}),
+qo(3,{cost={{"i",277153,1}}})}}),
+q(97252,{awp=16001,coords=14520528004040,lvl=60,qg=268606,sourceQuest=96266,g={
 i(277136,{b=1,spellID=3366})}}),
 q(4803,{coords=14520618003820,lvl=55,qg=10307,repeatable=1,sourceQuest=975,g={
 qo(1,{cost={{"i",12432,3}}}),

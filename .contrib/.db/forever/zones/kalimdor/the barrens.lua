@@ -1539,9 +1539,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(883, {	-- Lakota'mani
 				qs = 5099,	-- Hoof of Lakota'mani (QS!)
-				coord = { 47.6, 51.6, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3474,	-- Lakota'mani
 				lvl = 10,
 			}),
 			q(96339, {	-- Legacy Reward: Replica Ironforge Air Rifle
@@ -1763,9 +1761,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(884, {	-- Owatanka
 				qs = 5102,	-- Owatanka's Tailspike (QS!)
-				coord = { 49.6, 59.6, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3473,	-- Owatanka
 				lvl = 10,
 			}),
 			q(97253, {	-- Parts and Pieces
@@ -2927,9 +2923,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(885, {	-- Washte Pawne
 				qs = 5103,	-- Washte Pawne's Feather (QS!)
-				coord = { 44.8, 78.8, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3472,	-- Washte Pawne
 				lvl = 10,
 			}),
 			q(972, {	-- Water Sapta [The Barrens]
@@ -3847,6 +3841,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				coord = { 48.8, 84.8, MAP.THE_BARRENS },	-- Bael Modan Excavation
 				cr = 3444,	-- Dig Rat
 			}),
+			i(5099, {	-- Hoof of Lakota'mani (QS!)
+				coord = { 47.6, 51.6, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3474,	-- Lakota'mani
+			}),
 			i(5020, {	-- Kolkar Booty Key
 				coords = {
 					{ 44.4, 23.6, MAP.THE_BARRENS },
@@ -3858,6 +3857,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					3273,	-- Kolkar Stormer
 					3394,	-- Barak Kodobane
 				},
+			}),
+			i(5102, {	-- Owatanka's Tailspike (QS!)
+				coord = { 49.6, 59.6, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3473,	-- Owatanka
 			}),
 			i(5093, {	-- Razormane Backstabber
 				crs = {
@@ -3896,6 +3900,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			i(5052, {	-- Unconscious Dig Rat
 				cr = 3444,	-- Dig Rat
+			}),
+			i(5103, {	-- Washte Pawne's Feather (QS!)
+				coord = { 44.8, 78.8, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3472,	-- Washte Pawne
 			}),
 		}),
 	},

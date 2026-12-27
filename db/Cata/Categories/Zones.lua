@@ -12237,7 +12237,7 @@ q(24525,{awp=40003,coords=1990441003360,qg=11857,r=1,g={
 qo(1,{providers={{"n",37086}}})}}),
 q(25182,{awp=40003,coords=1990435007830,qg=39118,r=2,sourceQuest=25174,g={
 qo(1,{providers={{"n",39280}}})}}),
-q(883,{awp=40003,coords=14130476005160,cr=3474,lvl=10,qs=5099,r=1,rwp=40003,u=2}),
+q(883,{awp=40003,lvl=10,qs=5099,r=1,rwp=40003,u=2}),
 q(24941,{awp=40003,coords=1990670004650,qg=38620,r=2,g={
 qo(1,{coords=1990676004660,providers={{"i",51957},{"o",202320},{"o",202321},{"o",202322},{"o",202323},{"o",202324},{"o",202325}}})}}),
 q(24571,{awp=40003,coords=1990503004040,qg=38314,g={
@@ -12285,7 +12285,7 @@ qo(2,{providers={{"n",37556}}}),
 s(202995,53298,{b=1,f=26,q=2}),
 s(202977,53278,{b=1,f=5,loc=46,q=2}),
 s(202976,53277,{b=1,f=4,loc=41,q=2})}}),
-q(884,{awp=40003,coords=14130496005960,cr=3473,lvl=10,qs=5102,r=1,rwp=40003,u=2}),
+q(884,{awp=40003,lvl=10,qs=5102,r=1,rwp=40003,u=2}),
 q(24619,{awp=40003,coords=1990426007020,qg=37908,r=1,g={
 qo(1,{providers={{"i",49945},{"o",201904}}}),
 i(49948,{q=1})}}),
@@ -12418,7 +12418,7 @@ qo(1,{providers={{"i",49769},{"n",37167},{"o",201701}}}),
 s(202945,53239,{b=1,f=6,loc=43,q=2}),
 s(202937,53231,{b=1,f=5,loc=45,q=2}),
 i(53250,{b=1,f=52,q=2})}}),
-q(885,{awp=40003,coords=14130448007880,cr=3472,lvl=10,qs=5103,r=1,rwp=40003,u=2}),
+q(885,{awp=40003,lvl=10,qs=5103,r=1,rwp=40003,u=2}),
 q(893,{awp=40003,coords=14130451005769,lvl=17,qg=3433,r=1,rwp=40003,u=2,g={
 qo(1,{crs={3456,3457,37560},providers={{"i",5093}},u=2}),
 qo(2,{crs={3458,37661},providers={{"i",5092}},u=2}),
@@ -12474,11 +12474,14 @@ i(5075,{providers={{"n",3258},{"n",3260},{"n",3261},{"n",3263},{"o",3763},{"o",3
 s(120182,5092,{awp=100107,b=1,coords={14130426007900,14130430008320},cr=3458,f=27,lvl=18,q=1,rwp=40003,u=2}),
 i(5051,{coords=1990494008820,cr=3444,description="Only drops from Dig Rats in Southern Barrens.",q=1}),
 r(6417,{awp=40300,b=1,coords=1990494008820,cr=3444,itemID=78342,learnedAt=90,q=2,requireSkill=185}),
+i(5099,{b=1,coords=14130476005160,cr=3474,lvl=10,q=1,r=1,rwp=40003,u=2}),
+i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,q=1,r=1,rwp=40003,u=2}),
 s(120183,5093,{awp=100107,b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16,q=1,rwp=40003,u=2}),
 s(120184,5094,{awp=100107,b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19,q=1,rwp=40003,u=2}),
 r(8240,{description="Can drop from any creature in the Barrens.",itemID=6663,learnedAt=90,q=2,requireSkill=171}),
 r(8238,{description="Can drop from any creature in the Barrens.",itemID=6661,learnedAt=85,q=2,requireSkill=185}),
-i(5052,{cr=3444,q=1})})}}),
+i(5052,{cr=3444,q=1}),
+i(5103,{b=1,coords=14130448007880,cr=3472,lvl=10,q=1,r=1,rwp=40003,u=2})})}}),
 m(1442,{icon=236831,lore="Stonetalon Mountains was heavily changed in the Shattering. Formerly a sleepy zone facing threats from the goblin loggers, it's now a fast-paced zone tracing a ticking time bomb headed towards a night elf camp by Stonetalon Peak.",g={
 h(-12,{
 ach(847,{

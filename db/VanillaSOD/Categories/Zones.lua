@@ -5840,7 +5840,7 @@ q(4968,{c={9},coords=14530254007820,isBreadcrumb=1,lvl=35,nextQuests={1799},qg=4
 q(4969,{c={9},coords=14580860001560,isBreadcrumb=1,lvl=35,nextQuests={1799},qg=4563,r=1}),
 q(850,{coords=14130453402842,lvl=11,qg=3389,r=1,g={
 qo(1,{coords=14130428002360,cr=3394,providers={{"i",5022}}})}}),
-q(883,{coords=14130476005160,cr=3474,lvl=10,qs=5099,r=1}),
+q(883,{lvl=10,qs=5099,r=1}),
 q(78287,{coords=14130618003940,lvl=20,maps={1453},phase=1605,qg=211653,qi=211447,r=2,sourceQuests={78265,78266,78267}}),
 q(78288,{coords=14130618003940,lvl=20,maps={1454},phase=1605,qg=211653,qi=211447,r=1,sourceQuests={78265,78266,78267}}),
 q(1060,{coords=14130516203090,lvl=15,qg=3449,qi=5594,r=1,sourceQuest=876}),
@@ -5877,7 +5877,7 @@ q(1510,{c={9},coords=14130518003020,lvl=20,qg=3464,races={2,5},sourceQuest=1509}
 q(3922,{coords=14130490501117,lvl=10,qg=9316,r=1,sourceQuest=3921,g={
 qo(1,{providers={{"i",11143},{"o",161752}}})}}),
 q(1840,{c={1},coords=14130572003020,lvl=20,maps={1456},qg=5878,r=1,sourceQuest=1838}),
-q(884,{coords=14130496005960,cr=3473,lvl=10,qs=5102,r=1}),
+q(884,{lvl=10,qs=5102,r=1}),
 q(1040,{coords=14130633503845,lvl=25,maps={1434},qg=3453,r=2,sourceQuest=1039}),
 q(1498,{c={1},coords=14130613802111,description="Completing this quest prevents you from accepting \"Speak with Dillinger\" and \"Ulag the Cleaver\" in Silverpine Forest.",lvl=10,maps={1411},qg=5810,r=1,sourceQuest=1505,g={
 qo(1,{crs={3130,3131},providers={{"i",6486}}})}}),
@@ -6066,7 +6066,7 @@ qo(1,{coords=14130530004160,cr=3395,providers={{"i",5023}}})}}),
 q(1505,{altQuests={1502,1819},c={1},coords={14110541804247,14120494006040,14540803003240},lvl=10,qgs={3063,3170,3354},r=1}),
 q(895,{coords=14130625903747,lvl=11,providers={{"o",3972}},g={
 qo(1,{coords=14130626004980,cr=3467,providers={{"i",5084}}})}}),
-q(885,{coords=14130448007880,cr=3472,lvl=10,qs=5103,r=1}),
+q(885,{lvl=10,qs=5103,r=1}),
 q(972,{c={7},coords=14130658004380,lvl=20,qg=5901,r=1,repeatable=1,sourceQuest=220,g={
 i(6637,{b=1,f=55,q=1})}}),
 q(893,{coords=14130451005769,lvl=17,qg=3433,r=1,g={
@@ -6272,16 +6272,19 @@ i(5075,{providers={{"n",3258},{"n",3260},{"n",3261},{"n",3263},{"o",3763},{"o",3
 s(158032,5092,{b=1,coords={14130426007900,14130430008320},cr=3458,f=27,lvl=18,q=1}),
 s(158035,5107,{crs={3381,3382,3383,3384},description="While technically this shirt does still drop in retail, the drop rate is reduced from fairly common to 1 in 12k with the Cataclysm. For the purposes of collecting, get it now and stock up on extras!",f=10,q=1}),
 i(5051,{coords=14130488008480,cr=3444,description="Only drops from Dig Rats in The Barrens.",q=1}),
+i(5099,{b=1,coords=14130476005160,cr=3474,lvl=10,q=1,r=1}),
 i(5020,{coords={14130444002360,14130474004180,14130536004000},crs={3272,3273,3394},q=1}),
 i(208765,{b=1,c={5},coords=14130556002720,crs={3265,3266,3267,3268},description="The hand will open when you resurrect another player.",phase=1605,providers={{"i",208766}},q=2,g={
 i(205905,{b=1,c={5},f=55,q=2,g={
 r(425215)}})}}),
+i(5102,{b=1,coords=14130496005960,cr=3473,lvl=10,q=1,r=1}),
 s(158033,5093,{b=1,coords={14130418007960,14130438008320},crs={3456,3457},f=20,lvl=16,q=1}),
 s(158034,5094,{b=1,coords={14130416007900,14130422008160},cr=3459,f=8,lvl=19,q=1}),
 r(8240,{description="Can drop from any mob in the Barrens.",itemID=6663,learnedAt=90,q=2,requireSkill=171}),
 r(8238,{description="Can drop from any mob in the Barrens.",itemID=6661,learnedAt=85,q=2,requireSkill=185}),
 i(208743,{b=1,c={9},coords=14130562000860,cr=3445,description="Use Drain Soul on him.",phase=1605,q=1}),
-i(5052,{cr=3444,q=1})})}}),
+i(5052,{cr=3444,q=1}),
+i(5103,{b=1,coords=14130448007880,cr=3472,lvl=10,q=1,r=1})})}}),
 m(1441,{icon=236848,lore="This canyon desert gets its name from the innumerable sandstone spires that thrust up from the salt flats. Engineers have constructed bridges across the peaks of these towers, allowing travelers to cross the region without having to set foot on the ground below. The Thousand Needles is a dry and hot desert of salt. At its center is a stagnant lake ten times saltier than the ocean.\n\nResourceful goblins have discovered oil in the Scorched Basin, but they, a few scorpions, and the occasional centaur warband are the only signs of life in this parched land.",g={
 h(-12,{
 ach(846,{

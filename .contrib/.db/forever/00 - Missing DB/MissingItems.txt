@@ -1098,9 +1098,6 @@ i(5066),	-- Fissure Plant
 i(5082),	-- Thin Kodo Leather
 i(5090),	-- Deprecated Torn Shirt
 i(5091),	-- test Eric Shirt
-i(5099),	-- Hoof of Lakota'mani
-i(5102),	-- Owatanka's Tailspike
-i(5103),	-- Washte Pawne's Feather
 i(5105),	-- Explosive Shell
 i(5106),	-- Deprecated Red Mask
 i(5113),	-- Mark of the Syndicate

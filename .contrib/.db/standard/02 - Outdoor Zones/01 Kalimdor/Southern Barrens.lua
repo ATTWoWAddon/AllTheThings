@@ -1063,10 +1063,8 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}),
 			q(883, {	-- Lakota'mani
 				qs = 5099,	-- Hoof of Lakota'mani (QS!)
-				coord = { 47.6, 51.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
-				cr = 3474,	-- Lakota'mani
 				lvl = 10,
 			}),
 			q(24941, {	-- Langridge Shot
@@ -1292,10 +1290,8 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}),
 			q(884, {	-- Owatanka
 				qs = 5102,	-- Owatanka's Tailspike (QS!)
-				coord = { 49.6, 59.6, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
-				cr = 3473,	-- Owatanka
 				lvl = 10,
 			}),
 			q(24619, {	-- Parts-is-Parts
@@ -1974,10 +1970,8 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}),
 			q(885, {	-- Washte Pawne
 				qs = 5103,	-- Washte Pawne's Feather (QS!)
-				coord = { 44.8, 78.8, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
-				cr = 3472,	-- Washte Pawne
 				lvl = 10,
 			}),
 			q(893, {	-- Weapons of Choice
@@ -2372,6 +2366,18 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 49.4, 88.2, SOUTHERN_BARRENS },
 				cr = 3444,	-- Dig Rat
 			}),
+			i(5099, {	-- Hoof of Lakota'mani (QS!)
+				coord = { 47.6, 51.6, THE_BARRENS },
+				timeline = { REMOVED_4_0_3 },
+				races = HORDE_ONLY,
+				cr = 3474,	-- Lakota'mani
+			}),
+			i(5102, {	-- Owatanka's Tailspike (QS!)
+				coord = { 49.6, 59.6, THE_BARRENS },
+				timeline = { REMOVED_4_0_3 },
+				races = HORDE_ONLY,
+				cr = 3473,	-- Owatanka
+			}),
 			i(5093, {	-- Razormane Backstabber
 				timeline = { EXPANSION_DEFAULT_TIMELINES[EXPANSION.CLASSIC], REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -2430,6 +2436,12 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}),
 			i(5052, {	-- Unconscious Dig Rat
 				cr = 3444,	-- Dig Rat
+			}),
+			i(5103, {	-- Washte Pawne's Feather (QS!)
+				coord = { 44.8, 78.8, THE_BARRENS },
+				timeline = { REMOVED_4_0_3 },
+				races = HORDE_ONLY,
+				cr = 3472,	-- Washte Pawne
 			}),
 		}),
 	},

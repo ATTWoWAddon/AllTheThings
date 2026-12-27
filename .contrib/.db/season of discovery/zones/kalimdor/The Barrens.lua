@@ -1458,9 +1458,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			q(883, {	-- Lakota'mani
 				qs = 5099,	-- Hoof of Lakota'mani (QS!)
-				coord = { 47.6, 51.6, THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3474,	-- Lakota'mani
 				lvl = 10,
 			}),
 			applyclassicphase(SOD_PHASE_ONE, q(78287, {	-- Let Me Make You An Offer [A]
@@ -1673,9 +1671,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			q(884, {	-- Owatanka
 				qs = 5102,	-- Owatanka's Tailspike (QS!)
-				coord = { 49.6, 59.6, THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3473,	-- Owatanka
 				lvl = 10,
 			}),
 			q(1040, {	-- Passage to Booty Bay
@@ -2957,9 +2953,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			q(885, {	-- Washte Pawne
 				qs = 5103,	-- Washte Pawne's Feather (QS!)
-				coord = { 44.8, 78.8, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3472,	-- Washte Pawne
 				lvl = 10,
 			}),
 			q(972, {	-- Water Sapta [The Barrens]
@@ -3901,6 +3895,11 @@ maproot(KALIMDOR, THE_BARRENS, {
 				cr = 3444,	-- Dig Rat
 				description = "Only drops from Dig Rats in The Barrens."
 			}),
+			i(5099, {	-- Hoof of Lakota'mani (QS!)
+				coord = { 47.6, 51.6, THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3474,	-- Lakota'mani
+			}),
 			i(5020, {	-- Kolkar Booty Key
 				coords = {
 					{ 44.4, 23.6, THE_BARRENS },
@@ -3933,6 +3932,11 @@ maproot(KALIMDOR, THE_BARRENS, {
 					}),
 				},
 			})),
+			i(5102, {	-- Owatanka's Tailspike (QS!)
+				coord = { 49.6, 59.6, THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3473,	-- Owatanka
+			}),
 			i(5093, {	-- Razormane Backstabber
 				crs = {
 					3457,	-- Razormane Stalker
@@ -3966,6 +3970,11 @@ maproot(KALIMDOR, THE_BARRENS, {
 			})),
 			i(5052, {	-- Unconscious Dig Rat
 				cr = 3444,	-- Dig Rat
+			}),
+			i(5103, {	-- Washte Pawne's Feather (QS!)
+				coord = { 44.8, 78.8, THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3472,	-- Washte Pawne
 			}),
 		}),
 	},
