@@ -3418,6 +3418,12 @@ L.QUEST_NAMES = {
 	[96397] = "Learned Flask of Natural Aggression",
 	[96398] = "Learned Flask of Natural Precision",
 	[96399] = "Learned Flask of Natural Swiftness",
+	[96412] = "Learned Swiftfeather Arrow",
+	[96413] = "Learned Swiftstrike Shot",
+	[96418] = "Learned Enchant Off-Hand - Superior Intellect",
+	[96419] = "Learned Enchant Off-Hand - Excellent Spirit",
+	[96420] = "Learned Enchant Shield - Excellent Stamina",
+	[96421] = "Learned Enchant Shield - Critical Strike",
 }
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {

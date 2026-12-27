@@ -3135,6 +3135,30 @@ root(ROOTS.HiddenQuestTriggers, {
 		name = "Learned Flask of Natural Swiftness",
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
+	q(96412, {	-- completed by learning Schematic: Swiftfeather Arrow (274389), whose use effect also flags this quest
+		name = "Learned Swiftfeather Arrow",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96413, {	-- completed by learning Schematic: Swiftstrike Shot (274390), whose use effect also flags this quest
+		name = "Learned Swiftstrike Shot",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96418, {	-- completed by learning Formula: Enchant Off-Hand - Superior Intellect (274391), whose use effect also flags this quest
+		name = "Learned Enchant Off-Hand - Superior Intellect",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96419, {	-- completed by learning Formula: Enchant Off-Hand - Excellent Spirit (274392), whose use effect also flags this quest
+		name = "Learned Enchant Off-Hand - Excellent Spirit",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96420, {	-- completed by learning Formula: Enchant Shield - Excellent Stamina (274395), whose use effect also flags this quest
+		name = "Learned Enchant Shield - Excellent Stamina",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96421, {	-- completed by learning Formula: Enchant Shield - Critical Strike (274400), whose use effect also flags this quest
+		name = "Learned Enchant Shield - Critical Strike",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(96452, {	-- TODO: unknown trigger; completed at 21.7, 56.9 in Mount Hyjal (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
