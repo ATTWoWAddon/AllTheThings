@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from check import status_code, write_reports
 from graph import Graph, Row, Step, analyze
+from replay import component_safety
 from report import Report, compare, dump, read_model
 
 
@@ -138,6 +139,7 @@ class CutTests(unittest.TestCase):
         )
         self.assertEqual(run.returncode, 1, run.stderr)
         data = json.loads(run.stdout)
+        self.assertEqual(data["cycleSafety"], "NOT_REPLAYED")
         first = data["findings"][0]
         self.assertEqual(data["edges"][first["prefix"][0]]["fromState"], "root")
         self.assertEqual(data["edges"][first["cycle"][-1]]["toState"], "crate")
@@ -161,6 +163,91 @@ class CutTests(unittest.TestCase):
         g.complete = False
         self.assertEqual(analyze(g)["status"], "UNKNOWN")
         self.assertEqual(len(analyze(g)["findings"]), 1)
+
+    def test_local_completeness(self) -> None:
+        """A missing lookup affects upstream cycles only, even after a round trip."""
+        model = bypass()
+        model.states.update(
+            {"X": Row("itemID:11", False), "Y": Row("itemID:12", False)}
+        )
+        model.steps.extend(
+            [Step("B", "X", "Cost", "cost"), Step("X", "Y", "Contains", "g")]
+        )
+        model.unresolved = [{"state": "Y", "reason": "missing"}]
+        result = analyze(model)
+        self.assertEqual(result["graphCompleteness"], "INCOMPLETE")
+        self.assertEqual(result["manualCut"], "GAP")
+        self.assertEqual(result["status"], "UNKNOWN")
+        f = result["findings"][0]
+        self.assertEqual(f["unresolvedState"], "Y")
+        self.assertEqual(
+            [model.steps[e].target for e in f["unresolvedPath"]], ["X", "Y"]
+        )
+        # Unknown information beyond a manual stop cannot affect this SCC.
+        model.states["X"] = replace(model.states["X"], skip=True)
+        for state in ("X", "Y", "R"):
+            model.unresolved[0]["state"] = state
+            report = snapshot(model)
+            restored = analyze(read_model(report))
+            self.assertEqual(restored["graphCompleteness"], "INCOMPLETE")
+            self.assertEqual(restored["findings"][0]["graphCompleteness"], "COMPLETE")
+            self.assertIsNone(restored["findings"][0]["unresolvedState"])
+        # When there is no location for a gap, no local scope is certified.
+        model.unresolved = [{"reason": "missing manifest"}]
+        self.assertEqual(
+            analyze(model)["findings"][0]["graphCompleteness"], "INCOMPLETE"
+        )
+        model.unresolved = []
+        model.states["X"] = replace(model.states["X"], skip=None)
+        result = analyze(model)
+        self.assertEqual(result["graphCompleteness"], "INCOMPLETE")
+        self.assertEqual(result["findings"][0]["unresolvedState"], "X")
+
+    def test_baseline_query_and_scope(self) -> None:
+        """A changed selector or incompatible source snapshot needs fresh review."""
+        model = bypass()
+        model.queries = {"C": "select itemID 3"}
+        prior = snapshot(model)
+        # Simulate a stored report, independent of subsequent changes to the graph.
+        model.queries = {"C": "select itemID 3 + where f 6"}
+        current = snapshot(model)
+        self.assertEqual(len(compare(prior, current, model)["newOrChanged"]), 1)
+        for field, value in [
+            ("complete", False),
+            ("graphCompleteness", "INCOMPLETE"),
+            ("constructors", {"CreateItem": 1}),
+            ("inputs", {"retailItems": {"sha256": "different"}}),
+        ]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                compare({**prior, field: value}, current, model)
+        with self.assertRaises(TypeError):
+            read_model({**prior, "scopeComplete": "yes"})
+        with self.assertRaises(ValueError):
+            read_model({**prior, "constructors": {"CreateItem": 0}})
+        with self.assertRaises(ValueError):
+            read_model(
+                {**prior, "fill": {**prior["fill"], "queries": {"absent": "unknown"}}}
+            )
+
+    def test_replay_obligations(self) -> None:
+        """All internal edges must be reached with matching stops in both modes."""
+        stop = {"status": "stopped-at-return", "steps": 2}
+        case = {"edges": [0, 1], "direct": stop, "fifo": stop}
+        finding: Report = {"internalEdges": [0, 1], "walks": [case]}
+        self.assertEqual(component_safety(finding), "STOPPED")
+        self.assertEqual(
+            component_safety({**finding, "internalEdges": [0, 1, 2]}), "UNKNOWN"
+        )
+        for outcome, expected in [
+            ("stopped-at-earlier-identity", "UNKNOWN"),
+            ("ended-earlier", "UNKNOWN"),
+            ("filtered-by-cost-hash", "UNKNOWN"),
+            ("reexpanded", "VIOLATION"),
+        ]:
+            finding["walks"] = [{**case, "fifo": {"status": outcome, "steps": 1}}]
+            self.assertEqual(component_safety(finding), expected)
+        finding["walks"] = []
+        self.assertEqual(component_safety(finding), "UNKNOWN")
 
     def test_deep_shared_and_wide(self) -> None:
         """A long path and a wide fan-in must not exhaust recursion or merge copies."""

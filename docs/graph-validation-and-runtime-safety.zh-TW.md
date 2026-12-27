@@ -189,18 +189,30 @@ python3 .contrib/src/FillGraph/check.py --guards-only
 python3 .contrib/src/FillGraph/check.py --cost-only
 python3 .contrib/src/FillGraph/check.py --database Standard --faction Alliance
 python3 .contrib/src/FillGraph/check.py --all
+python3 .contrib/src/FillGraph/check.py --retail-items ".contrib/.db/standard/.config/.wago/12 - Midnight/Item.12.1.7.71586.csv"
 python3 -m unittest discover -s .contrib/src/FillGraph/tests
 ```
 
 - `--guards-only` 不載入 DB，直接檢查建構後的標題、從標題下方另開的 Fill、彈出視窗副本及獎勵回呼。測試在暫存副本移除必要旗標時，即使其他防護能擋住循環，也必須抓到遺漏。[已知位置](../.contrib/src/FillGraph/reviewed.txt) 變動時，先確認模型與測試，再更新清單。
-- `--cost-only` 另外讀取生成 DB 的可見分類，選取物品、外觀來源、貨幣、任務及物件。每一筆出現位置都可以是獨立入口。檢查直接子列、獎勵、購買、提供者及任務起始物品（`qs`、`qss`），沿用 ATT 對物品變體與法術花費的查找規則。
-- 預設也追蹤只有一條 `select` 或 `gather` 的 `sym` 查詢。反向引用由獨立的彈出視窗入口建立，移除內容的副本不會再開一次視窗。複合指令與找不到的目標會列為未解析。預設使用 Standard 聯盟，`--all` 會跑每個版本的兩種陣營解析。
+- `--cost-only` 讀取生成 DB 的可見分類。每筆出現位置都是獨立入口。坐騎、寵物、玩具、配方或角色解鎖即使有 `itemID` 也保留原類型。只有模型涵蓋 `costCollectibles` 的類別能提供購買清單。沿用 ATT 的花費索引和物品變體規則，追蹤子列、獎勵、購買、提供者及任務起始物品（`qs`、`qss`）。遇到未知建構函式就中止該次建圖。
+- 預設會在出現位置索引上執行 [Symlink.lua](../src/Modules/Symlink.lua)，每筆查詢都從空快取開始。採用 `pop`、`where`、`sub`、`prune`、`groupfill` 等指令執行後的最終結果。新建的標題或修改過的副本只屬於該筆查詢。反向引用由獨立的彈出視窗入口建立，副本會移除子列。預設使用 Standard 聯盟，`--all` 會跑所有版本的兩個陣營。
+- 可選用 `--retail-items` 指定對應版本的 Wago Item CSV。只有 Retail 會用 `InventoryType` 欄位處理 `invtype`。獨立的 `direct-cost-sym-items` 報告記錄檔名、筆數與 SHA-256。缺少資料列、無法呼叫 API、查無目標、解析超限都會列為未解析。正常篩選後結果為空則算已解析。
 
-工具用 ATT 的 Fill 立即執行及依 FIFO 順序重播。每次只測一條路徑，使用簡化的類別與模擬的查詢結果，分別統計兩種模式實際走過的分量內部邊。其他建構方式、Filler、角色篩選、分支交互作用與遊戲現場的 API 時序不在證明範圍內。
+### 如何判讀 Fill 結果
 
-讀取 DB 時，報告寫到 `.contrib/Debugging/Graph/<database>/` 下的 `fill-<view>-<faction>.json` 與 `.md`。可先看 Markdown 的局部 Mermaid 圖。第 1 版 `fillGraph` JSON 保留完整模型與每條關係兩端的展開狀態。`--model FILE` 只驗證提供的有限模型，輸出 JSON，不執行 Lua。用 [#2808 範例](../.contrib/src/FillGraph/tests/artifact.json) 會看到缺口。在範例副本將 `reward.skipFull` 設為 true 可切斷循環，擋住 `root` 則違反 `requiredOpen`。
+分開看整份報告與個別已知循環分量的結果。
 
-將人工審核過的完整報告另存，再用相同範圍加上 `--baseline FILE` 比對每條分量內部邊。資料位置移動可能需要重新審核。
+| 結果 | 判讀方式 |
+| --- | --- |
+| 圖的完整性（Graph Completeness） | `INCOMPLETE` 表示模型缺少證據。若套用人工停止位置後，從某個分量仍能走到未解析查詢，就列出路徑。無關的缺口不影響該分量的局部判斷。 |
+| 循環安全性（Cycle Safety） | 立即執行和 FIFO 排程都走過每條已知內部邊，且停止結果一致，才列為 `STOPPED`。重複掛接是 `VIOLATION`。有邊沒走到（包括 COST 因 hash 相同而提早排除）或兩種模式結果不同，列為 `UNKNOWN`。未找到循環候選則為 `NO_KNOWN_CYCLES`。 |
+| 人工停止位置（Manual Cut） | `GAP` 表示單靠 `skipFull` 仍有循環。即使重播能停止，或圖仍不完整，也能指出這類缺口。修改旗標前需人工審查該路徑。 |
+
+重播使用精簡類別，每次只測一條路徑。複合查詢會把建圖時取得的結果交給 ATT 處理已解析結果的程式碼。隱藏分類、未建模的 Filler、即時角色篩選、跨查詢快取、分支互動與遊戲 API 時序都在範圍外。結束碼採保守判定，即使已知循環全部停止，圖不完整仍不能通過或作為基準。
+
+讀取 DB 時，報告寫到 `.contrib/Debugging/Graph/<database>/` 下的 `fill-<view>-<faction>.json` 與 `.md`。可先看 Markdown 的局部 Mermaid 圖。第 1 版 `fillGraph` JSON 保留建構函式統計、查詢、未解析目標及每條關係兩端的展開狀態。`--model FILE` 只驗證提供的有限模型，不執行 Lua，循環安全性標為 `NOT_REPLAYED`。用 [#2808 範例](../.contrib/src/FillGraph/tests/artifact.json) 會看到缺口。在範例副本將 `reward.skipFull` 設為 true 可切斷循環，擋住 `root` 則違反 `requiredOpen`。
+
+將人工審核過的完整報告另存，再以相同範圍及選用的 Item 快照加上 `--baseline FILE` 比對每條分量內部邊。查詢變更或資料位置移動可能需要重新審核。
 
 | 結束碼 | 意義 |
 | --- | --- |

@@ -171,7 +171,9 @@ end)
         self.assertEqual(len(steps), 15)
         self.assertEqual(sum(e.kind == "SourceReference" for e in g.steps), 2)
         self.assertEqual(len(analyze(g)["stopped"]), 1)
-        self.assertEqual(len(g.unresolved), 2)
+        # The pop after selecting a childless item now resolves to an empty
+        # list, so only the genuinely missing target is incomplete.
+        self.assertEqual([u["target"] for u in g.unresolved], ["itemID:9999"])
         self.assertEqual(analyze(g)["status"], "UNKNOWN")
         restricted = project(lines, False)
         result = analyze(restricted)

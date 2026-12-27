@@ -40,6 +40,8 @@ class Graph:
     steps: list[Step] = field(default_factory=list)
     unresolved: list[dict[str, str]] = field(default_factory=list)
     complete: bool = True
+    queries: dict[str, str] = field(default_factory=dict)
+    constructors: dict[str, int] = field(default_factory=dict)
 
     def validate(self) -> None:
         """Reject inconsistent models before interpreting a missing edge as a leaf."""
@@ -50,6 +52,10 @@ class Graph:
             or not self.states
         ):
             raise ValueError("A view, states and at least one entry are required")
+        if type(self.complete) is not bool or any(
+            not isinstance(u, dict) for u in self.unresolved
+        ):
+            raise ValueError("Invalid scope or unresolved evidence")
         if any(r not in self.states for r in self.roots):
             raise ValueError("Unknown entry state")
         for key, row in self.states.items():
@@ -180,6 +186,35 @@ def internal_edges(model: Graph, indexes: list[int]) -> Adjacency:
     return out
 
 
+def incomplete_paths(model: Graph, live: Adjacency, uncertain: set[str]) -> Parents:
+    """Find a shortest route to missing evidence in the open graph.
+
+    One reverse BFS covers every SCC. A stopped row cannot pass its missing
+    outgoing lookups back to its ancestors. Keep unknown flags as endpoints.
+    """
+    missing = {
+        row["state"]
+        for row in model.unresolved
+        if row.get("state") in live and model.states[row["state"]].skip is not True
+    }
+    seeds = (missing | uncertain) & live.keys()
+    if not seeds:
+        return {}
+    incoming: Adjacency = {}
+    for edges in live.values():
+        for i in edges:
+            incoming.setdefault(model.steps[i].target, []).append(i)
+    via: Parents = dict.fromkeys(sorted(seeds))
+    todo = deque(via)
+    while todo:
+        for i in incoming.get(todo.popleft(), ()):
+            source = model.steps[i].source
+            if source not in via:
+                via[source] = i
+                todo.append(source)
+    return via
+
+
 def analyze(model: Graph) -> dict[str, Any]:
     """Check both obligations and the skipFull-only cut, independently of hashes.
 
@@ -203,13 +238,27 @@ def analyze(model: Graph) -> dict[str, Any]:
     cycles, order = components(model, live)
     position = {k: i for i, k in enumerate(live)}
     findings = []
+    via = incomplete_paths(model, live, uncertain) if cycles else {}
+    unlocated = not model.complete or any(
+        row.get("state") not in model.states for row in model.unresolved
+    )
     for group in cycles:
         members = set(group)
         edges = [i for k in group for i in live[k] if model.steps[i].target in members]
         entry = min(group, key=position.__getitem__)
         inside = internal_edges(model, edges)
+        # Report the reach of missing information independently of whether
+        # the known cycle was stopped under the two Lua runners.
+        gap = next((v for v in group if v in via), None)
+        route = []
+        while gap is not None and (next_edge := via[gap]) is not None:
+            route.append(next_edge)
+            gap = model.steps[next_edge].target
         findings.append(
             {
+                "graphCompleteness": "INCOMPLETE" if unlocated or gap else "COMPLETE",
+                "unresolvedState": gap,
+                "unresolvedPath": route,
                 "members": group,
                 "internalEdges": edges,
                 "entry": entry,
@@ -227,6 +276,9 @@ def analyze(model: Graph) -> dict[str, Any]:
         status = "GAP"
     result: dict[str, Any] = {
         "status": status,
+        "graphCompleteness": "INCOMPLETE" if missing or uncertain else "COMPLETE",
+        # A definite cycle remains a gap even in a partial projection.
+        "manualCut": "GAP" if findings and status != "VIOLATION" else status,
         "reachable": len(live),
         "stopped": sorted(stopped & live.keys()),
         "requiredOpenMissing": sorted(blocked),

@@ -4,6 +4,9 @@ assert(_VERSION == "Lua 5.1", "requires Lua 5.1")
 -- All paths are relative to the trusted checkout. Stub game services, but use
 -- the checkout's classes, hashes, cloning, nesting, Fill, COST and SYMLINK.
 local root = "."
+-- Projection installs data-backed search and nested Fill before Symlink.lua
+-- captures its locals. Guard probes and isolated replays keep their stubs.
+local projection = ...
 local function noop() end
 local function yes() return true end
 local function no() return false end
@@ -89,7 +92,7 @@ local function module(file) chunk(file)("AllTheThings", app) end
 -- a refactor cannot accidentally turn an untested boundary into a pass.
 local function extract(file, name)
 	local s = source(file)
-	local pat = "\n(local function " .. name .. "%([^\n]*\n.-\nend)%s*\n"
+	local pat = "\n(local function " .. name .. "%([^\n]*\n.-\nend);?%s*\n"
 	local body = assert(s:match(pat), "missing " .. name)
 	return chunk(file, body .. "\nreturn " .. name)()
 end
@@ -136,6 +139,15 @@ app.GetGroupItemIDWithModID = extract("src/Classes/Item.lua", "GetGroupItemIDWit
 env.math_floor = math.floor
 app.GetItemIDAndModID = extract("src/Classes/Item.lua", "GetItemIDAndModID")
 app.Modules.Color = { Colorize = function(t) return t end }
+if projection then
+	-- ClassPriorityLookup captures this constructor during OnLoad. The
+	-- island salvage subroutine pushes a plain { f = ... } filter.
+	app.CreateFilter = app.CreateClass("Filter", "filterID", {})
+	local fill = app.FillGroups
+	app.FillGroups = function(group) return projection.fill(fill, group) end
+	app.SearchForObject = function(...) return projection.search(...) end
+	app.WOWAPI.GetItemInfoInstant = function(...) return projection.inventory(...) end
+end
 module("src/Modules/Symlink.lua")
 app.HandleEvent("OnLoad")
 local item = app.CreateClass("Item", "itemID", { modItemID = app.GetGroupItemIDWithModID })
@@ -149,6 +161,45 @@ app.CreateCustomHeader = app.CreateClass("CustomHeader", "headerID", {})
 app.CurrentCharacterFilters = yes
 app.CreateCostItem = function(base) return app.CloneObject(base, true) end
 app.CreateCostCurrency = app.CreateCostItem
+-- Each generated query or replay must start cold, including copies whose
+-- merge hash is also used by an unrelated occurrence in another category.
+local function upvalue(fn, field)
+	for i = 1, math.huge do
+		local name, value = debug.getupvalue(fn, i)
+		assert(name, "review symlink cache isolation: " .. field)
+		if name == field then
+			return value, i
+		end
+	end
+end
+local resolveCache = upvalue(app.ResolveSymbolicLink, "ResolveCache")
+local commands = upvalue(app.ResolveSymbolicLink, "ResolveFunctions")
+local _, selectMod = upvalue(commands.select, "SelectMod")
+local function resetResolution()
+	env.wipe(resolveCache)
+	-- Unlike the other per-query flags, an unfinished usemodID can carry
+	-- over if resolution failed before the select handler consumed it.
+	debug.setupvalue(commands.select, selectMod, nil)
+end
+
+-- Reuse real class semantics for hashes and clones without live class APIs.
+-- A key has one factory in a process, so its copies keep the same metatable.
+local make = setmetatable({
+	itemID = item,
+	currencyID = currency,
+	questID = quest,
+	sourceID = src,
+	filterID = app.CreateFilter,
+	npcID = app.CreateNPC,
+	achievementID = app.CreateAchievement,
+	headerID = app.CreateCustomHeader,
+}, {
+	__index = function(t, key)
+		local fn = app.CreateClass("Offline" .. key, key, {})
+		t[key] = fn
+		return fn
+	end,
+})
 local FILL = app.FillGroups
 -- The FIFO runner drives ATT's actual layered queue. Limits and subprocess
 -- timeouts make runaway regressions inconclusive, never a successful replay.
@@ -164,20 +215,17 @@ local function visit(start, scheduled, filler, limit)
 	if scheduled then
 		start.window = { Suffix = "MiniList", data = start, GetRunner = function() return runner end }
 	end
-	FILL(
-		start,
-		{
-			Fillers = {
-				function(t, fd)
-					seen[t] = (seen[t] or 0) + 1
-					n = n + 1
-					if filler then
-						return filler(t, fd)
-					end
-				end,
-			},
-		}
-	)
+	FILL(start, {
+		Fillers = {
+			function(t, fd)
+				seen[t] = (seen[t] or 0) + 1
+				n = n + 1
+				if filler then
+					return filler(t, fd)
+				end
+			end,
+		},
+	})
 	local index = 1
 	while jobs[index] do
 		assert(index <= (limit or 128), "job limit")
@@ -210,6 +258,8 @@ local function references()
 	error("missing reference builder")
 end
 return {
+	make = make,
+	resetResolution = resetResolution,
 	references = references,
 	app = app,
 	env = env,

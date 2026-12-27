@@ -2,10 +2,14 @@
 
 from __future__ import annotations
 
+import csv
+import hashlib
+import io
 import re
 import subprocess
-from collections import Counter, defaultdict
+from collections import Counter
 from pathlib import Path
+from typing import Any
 from xml.etree import ElementTree
 
 from graph import Graph, Row, Step
@@ -86,27 +90,46 @@ def project(lines: list[str], symbolic: bool) -> Graph:
     graph = Graph("direct-cost-sym" if symbolic else "direct-cost")
     occurrences: Counter[str] = Counter()
     keys: dict[str, str] = {}
-    matches: dict[str, list[str]] = defaultdict(list)
+    constructors: Counter[str] = Counter()
+    ensembles: set[str] = set()
+    derived: set[str] = set()
     links = []
     for line in lines:
         kind, index, *data = line.split("\t")
-        if kind != "N":
+        if kind not in ("N", "D"):
             links.append((kind, index, data))
             continue
-        node, at, skip, fresh, skip_fill, *variants, item = data
+        if kind == "D" and not symbolic:
+            # Tests and callers may request the cost-only subgraph of a
+            # combined stream. Do not retain derived results or their steps.
+            derived.add(index)
+            continue
+        node, at, skip, fresh, skip_fill, *variants, item, constructor = data
         if (
             index in keys
             or skip not in {"0", "1"}
             or fresh not in {"0", "1"}
             or skip_fill not in {"-", "true", "1", "2"}
-            or not re.fullmatch(r"(item|quest|currency|source|object)ID:\d+", node)
+            # Custom headers have negative IDs. Auto headers and class
+            # specializations can have fractional IDs in generated Lua.
+            or not re.fullmatch(r"[a-zA-Z]+ID:-?\d+(?:\.\d+)?", node)
+            or (kind == "N" and not re.fullmatch("Create[A-Za-z]+", constructor))
         ):
             raise ValueError(f"Unexpected occurrence: {line}")
+        if kind == "D":
+            # A synthetic parent or a modified clone is a separate state even
+            # if its Thing also occurs in a direct category.
+            base = keys[constructor] if constructor != "0" else node
+            at = f"{keys[at]}@result@{base}"
+            derived.add(index)
+            if constructor in ensembles:
+                ensembles.add(index)
+        else:
+            constructors[constructor] += 1
+            if constructor in ("CreateEnsemble", "CreateEnsembleSpell"):
+                ensembles.add(index)
         occurrences[at] += 1
         key = keys[index] = f"{at}#{occurrences[at]}"
-        matches[node].append(key)
-        if int(item):
-            matches[f"itemID:{item}"].append(key)
         for field, value in zip(VARIANTS, variants, strict=True):
             if not value.isdecimal():
                 raise ValueError(f"Invalid {field} in {line}")
@@ -117,17 +140,36 @@ def project(lines: list[str], symbolic: bool) -> Graph:
         )
         # Each row may be selected independently. A previous Fill does not
         # carry its Included table into the next one.
-        graph.roots.append(key)
+        if kind == "N":
+            graph.roots.append(key)
 
+    graph.constructors = dict(constructors)
     for kind, index, data in links:
+        if not symbolic and (kind in ("Q", "S", "U", "P") or index in derived):
+            continue
         key = keys[index]
+        origin = "RuntimeDerived" if index in derived else "ParserDB"
+        if kind in ("G", "S"):
+            target = data[0]
+            child = keys[target]
+            if target in derived:
+                origin = "RuntimeDerived"
+            # Fill.lua only descends from an ensemble into another ensemble.
+            # Keep the displayed item without giving this copy an entry.
+            if index in ensembles and target not in ensembles:
+                leaf = key + "@display@" + child
+                graph.states[leaf] = graph.states[child]
+                child = leaf
+                origin = "RuntimeDerived"
         if kind == "G":
-            child = keys[data[0]]
-            reward = graph.states[key].node.startswith("questID:") and graph.states[
-                child
-            ].node.startswith(("itemID:", "currencyID:", "sourceID:"))
+            reward = graph.states[key].node.startswith("questID:") and (
+                graph.states[child].node.startswith(
+                    ("itemID:", "currencyID:", "sourceID:")
+                )
+                or graph.states[child].item != 0
+            )
             graph.steps.append(
-                Step(key, child, "Reward" if reward else "Contains", "g")
+                Step(key, child, "Reward" if reward else "Contains", "g", origin)
             )
         elif kind == "R":
             target, field = data
@@ -138,10 +180,8 @@ def project(lines: list[str], symbolic: bool) -> Graph:
                 and graph.states[key].node == graph.states[keys[target]].node
             ):
                 continue
-            graph.steps.append(Step(key, keys[target], PURCHASE[field], field))
+            graph.steps.append(Step(key, keys[target], PURCHASE[field], field, origin))
         elif kind == "P":
-            if not symbolic:
-                continue
             ref, stop, leaf_stop = data
             if stop not in ("0", "1") or leaf_stop not in ("0", "1"):
                 raise ValueError("Missing popout observation")
@@ -162,48 +202,118 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             graph.steps.append(
                 Step(head, child, "SourceReference", "sym", "RuntimeDerived")
             )
-        elif kind in ("U", "S"):
-            if not symbolic:
-                continue
-            if kind == "U":
+        elif kind in ("U", "S", "Q"):
+            if kind == "Q":
+                (query,) = data
+                graph.queries[key] = query
+            elif kind == "U":
+                reason, target = data
                 graph.unresolved.append(
                     {
                         "state": key,
                         "field": "sym",
-                        "reason": "unsupported command sequence",
-                        "command": data[0],
-                    }
-                )
-                continue
-            target, cmd = data
-            if target not in matches:
-                graph.unresolved.append(
-                    {
-                        "state": key,
-                        "field": "sym",
-                        "reason": "no direct target",
+                        "reason": reason,
                         "target": target,
+                        "command": graph.queries[key],
                     }
                 )
-            selector = target.split(":")[0]
-            for child in matches.get(target, ()):
-                # The resolver always discards the identical source object.
-                # Leave hash-dependent exclusions to the separate replay.
-                if child != key:
-                    graph.steps.append(
-                        Step(key, child, "Symbolic", f"sym.{cmd}.{selector}")
-                    )
+            else:
+                # Symlink.lua chose the final occurrence. Rejoining on the
+                # selected ID would lose filters, modifiers and pop semantics.
+                _, field = data
+                graph.steps.append(Step(key, child, "Symbolic", field, origin))
         else:
             raise ValueError(f"Unknown projection record: {kind}")
     return graph
 
 
+# GetItemInfoInstant's fourth result uses ItemEquipLoc tokens. These are
+# zero-based DB2 InventoryType values, not character equipment slot numbers.
+# https://warcraft.wiki.gg/wiki/Enum.InventoryType
+INVENTORY_TYPES = (
+    "NON_EQUIP_IGNORE",  # 0
+    "HEAD",  # 1
+    "NECK",  # 2
+    "SHOULDER",  # 3
+    "BODY",  # 4
+    "CHEST",  # 5
+    "WAIST",  # 6
+    "LEGS",  # 7
+    "FEET",  # 8
+    "WRIST",  # 9
+    "HAND",  # 10
+    "FINGER",  # 11
+    "TRINKET",  # 12
+    "WEAPON",  # 13
+    "SHIELD",  # 14
+    "RANGED",  # 15
+    "CLOAK",  # 16
+    "2HWEAPON",  # 17
+    "BAG",  # 18
+    "TABARD",  # 19
+    "ROBE",  # 20
+    "WEAPONMAINHAND",  # 21
+    "WEAPONOFFHAND",  # 22
+    "HOLDABLE",  # 23
+    "AMMO",  # 24
+    "THROWN",  # 25
+    "RANGEDRIGHT",  # 26
+    "QUIVER",  # 27
+    "RELIC",  # 28
+    "PROFESSION_TOOL",  # 29
+    "PROFESSION_GEAR",  # 30
+    "EQUIPABLESPELL_OFFENSIVE",  # 31
+    "EQUIPABLESPELL_UTILITY",  # 32
+    "EQUIPABLESPELL_DEFENSIVE",  # 33
+    "EQUIPABLESPELL_WEAPON",  # 34
+)
+
+
+def inventory(path: Path) -> tuple[str, dict[str, str | int]]:
+    """Pass the optional Retail Item table as data only. Never infer from f."""
+    content = path.read_bytes()
+    table = csv.DictReader(io.StringIO(content.decode("utf-8-sig")), strict=True)
+    fields = table.fieldnames or []
+    if fields.count("ID") != 1 or fields.count("InventoryType") != 1:
+        raise ValueError("Expected a Wago Item CSV with ID and InventoryType")
+    rows: dict[int, int] = {}
+    for row in table:
+        if None in row or not row.get("ID") or not row.get("InventoryType"):
+            raise ValueError(f"Missing or extra Item column at row {table.line_num}")
+        item = int(row["ID"])
+        slot = int(row["InventoryType"])
+        if item <= 0 or item in rows or not 0 <= slot < len(INVENTORY_TYPES):
+            raise ValueError(f"Invalid or duplicate Item row {table.line_num}")
+        rows[item] = slot
+    if not rows:
+        raise ValueError("Empty Item table")
+    text = "".join(
+        f"{item}\tINVTYPE_{INVENTORY_TYPES[slot]}\n" for item, slot in rows.items()
+    )
+    return text, {
+        "file": path.name,
+        "sha256": hashlib.sha256(content).hexdigest(),
+        "rows": len(rows),
+    }
+
+
 def load(
-    root: Path, database: str, faction: str, symbolic: bool
-) -> tuple[Graph, dict[str, list[str]]]:
+    root: Path,
+    database: str,
+    faction: str,
+    symbolic: bool,
+    retail_items: Path | None = None,
+) -> tuple[Graph, dict[str, Any]]:
     """Run constructors for one faction. The view intentionally excludes hidden categories."""
     files, excluded = categories(root, database)
-    lines = lua(
-        root, "project.lua", database, faction, "sym" if symbolic else "cost", *files
-    )
-    return project(lines, symbolic), {"categories": files, "hidden": excluded}
+    inputs: dict[str, Any] = {"categories": files, "hidden": excluded}
+    data = ""
+    mode = "sym" if symbolic else "cost"
+    if retail_items and database == "Standard" and symbolic:
+        data, inputs["retailItems"] = inventory(retail_items)
+        mode = "sym-items"
+    lines = lua(root, "project.lua", database, faction, mode, *files, stdin=data)
+    graph = project(lines, symbolic)
+    if data:
+        graph.view = "direct-cost-sym-items"
+    return graph, inputs

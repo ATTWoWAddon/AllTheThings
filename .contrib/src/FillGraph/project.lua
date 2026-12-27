@@ -2,6 +2,9 @@
 -- SavedVariables, UI callbacks or database exports run in this process.
 assert(_VERSION == "Lua 5.1", "requires Lua 5.1")
 local database = assert(arg[1])
+local symbolic = arg[3] == "sym" or arg[3] == "sym-items"
+local runtime = {}
+local h = assert(loadfile(".contrib/src/FillGraph/harness.lua"))(runtime)
 local function read(path)
 	local f = assert(io.open(path, "rb"))
 	local text = f:read("*a")
@@ -10,7 +13,7 @@ local function read(path)
 end
 
 -- Generated handlers run with a small set of construction-time services.
--- Unknown factories retain their fields but create no state in this view.
+-- Keep the construction environment separate from the runtime class stubs.
 local function noop() end
 -- Constructors accept a bare array of children as shorthand for g.
 local function fields(_, a, b)
@@ -55,21 +58,74 @@ local resolve = assert(base:match("(app.ResolveQuestData = function.-\nend)\n"))
 assert(loadstring("local app,HORDE_FACTION_ID,tinsert=...\n" .. resolve, "@src/base.lua"))(app, 2, table.insert)
 -- Without transmog ATT returns an Item with a source field.
 local transmog = database == "Standard" or database == "Cata" or database == "Mists"
+-- Preserve the constructor's key. An explicit itemID is also searchable,
+-- but does not turn a mount, recipe, pet or character unlock into an Item.
+-- Containers have their own keys because pop/find need the real hierarchy.
 local kinds = {
-	CreateItem = "itemID",
+	CreateAchievement = "achievementID",
+	CreateAchievementCriteria = "criteriaID",
+	CreateArtifact = "artifactID",
+	CreateAzeriteEssence = "azeriteessenceID",
+	CreateCategory = "categoryID",
+	CreateCharacterClass = "classID",
+	CreateCharacterUnlockQuest = "questID",
+	CreateCharacterUnlockSpell = "spellID",
+	CreateConduit = "conduitID",
 	CreateCurrencyClass = "currencyID",
-	CreateQuest = "questID",
+	CreateCustomHeader = "headerID",
+	CreateDecor = "decorID",
+	CreateDifficulty = "difficultyID",
+	CreateEncounter = "encounterID",
+	CreateEnsemble = "itemID",
+	CreateEnsembleSpell = "spellID",
+	CreateExpansion = "expansionID",
+	CreateExploration = "explorationID",
+	CreateFaction = "factionID",
+	CreateFilter = "filterID",
+	CreateFirstCraft = "firstcraftID",
+	CreateFlightPath = "flightpathID",
+	CreateFollower = "followerID",
+	CreateGarrisonBuilding = "garrisonbuildingID",
+	CreateGarrisonMission = "missionID",
+	CreateGarrisonTalent = "garrisonTalentID",
+	CreateGearSet = "setID",
+	CreateGuildAchievement = "achievementID",
+	CreateGuildAchievementCriteria = "criteriaID",
+	CreateHQT = "questID",
+	CreateHQTBonusRep = "questID",
+	CreateHeader = "autoHeaderID",
+	CreateHeirloom = "itemID",
+	CreateIllusion = "illusionID",
+	CreateInstance = "instanceID",
+	CreateItem = "itemID",
 	CreateItemSource = transmog and "sourceID" or "itemID",
+	CreateMap = "mapID",
+	CreateMount = "mountID",
+	CreateMountMod = "mountmodID",
+	CreateNPC = "npcID",
 	CreateObject = "objectID",
+	CreatePVPRank = "pvprankID",
+	CreateProfession = "professionID",
+	CreateProfessionNode = "professionnodeID",
+	CreateQuest = "questID",
+	CreateQuestObjective = "objectiveID",
+	CreateRace = "raceID",
+	CreateRecipe = "recipeID",
+	CreateRuneforgeLegendary = "runeforgepowerID",
+	CreateSpecies = "speciesID",
+	CreateSpell = "spellID",
+	CreateTitle = "titleID",
+	CreateToy = "toyID",
+	CreateWarbandScene = "campsiteID",
 }
 local indexed = { itemIDAsCost = {}, currencyIDAsCost = {}, spellIDAsCost = {}, objectID = {} }
 local sources, rows = {}, {}
 local file, built
-local serial = 0
 local function factory(name)
 	local key = kinds[name]
+	-- Do not silently drop new constructors or treat them as empty leaves.
 	if not key then
-		return fields
+		return function() error("Unmodeled constructor " .. name .. " in " .. file) end
 	end
 	return function(id, first, second)
 		local data = fields(nil, first, second)
@@ -81,14 +137,28 @@ local function factory(name)
 				id = data.itemID
 			end
 		end
-		assert(not data.__serial, "constructor reused an occurrence")
-		data.__type = name
-		serial = serial + 1
-		data[key] = id
+		-- ResolveQuestData sometimes hands a typed NPC to a header. ATT
+		-- reuses that table, so update its slot instead of adding a second row.
+		local serial = data.__serial or (#rows + 1)
+		if name == "CreateToy" or name == "CreateMountMod" then
+			data.itemID = id
+		elseif name == "CreateRecipe" or name == "CreateMount" then
+			-- Cache.lua also indexes these keys as spells. Both classes
+			-- expose spellID to exact field searches and Item cost lookups.
+			data.spellID = data.spellID or id
+		elseif name == "CreateHeader" then
+			data.headerID = id
+		elseif name == "CreateEnsemble" then
+			data.__type = "EnsembleItem"
+		elseif name == "CreateEnsembleSpell" then
+			data.__type = "EnsembleSpell"
+		end
+		data = h.make[key](id, data)
+		data.__factory = name
 		data.__serial, data.__key = serial, key
 		data.__file = file
 		data.__line = debug.getinfo(2, "l").currentline
-		rows[#rows + 1] = data
+		rows[serial] = data
 		return data
 	end
 end
@@ -146,62 +216,60 @@ app.SearchForObject = function(key, id)
 	assert(key == "sourceID")
 	return sources[id]
 end
+-- Item selectors also match rows that have no costCollectibles, e.g.
+-- achievement criteria and Artifact appearances. Only Item subclasses and
+-- classes importing that field can use FindCostCollectibles. Ensemble.lua
+-- explicitly disables it, even though EnsembleItem extends Item.
+local itemClass = {
+	CreateItem = true,
+	CreateItemSource = true,
+	CreateCharacterUnlockQuest = true,
+	CreateCharacterUnlockSpell = true,
+	CreateConduit = true,
+	CreateDecor = true,
+	CreateHeirloom = true,
+	CreateMountMod = true,
+	CreateRuneforgeLegendary = true,
+	CreateToy = true,
+}
+-- Classic/Mounts & Battle Pets.lua supplies different classes before Wrath.
+-- Forever uses the modern definitions even on its earlier client.
+local modernCompanions = database ~= "Vanilla" and database ~= "VanillaSOD" and database ~= "TBC"
+local importsItemCosts = {
+	CreateGarrisonBuilding = true,
+	CreateIllusion = true,
+	CreateRecipe = true,
+	CreateSpell = true,
+	CreateMount = modernCompanions,
+	CreateSpecies = modernCompanions,
+}
 local function purchases(o)
 	local matches
-	if o.itemID and (o.__key == "itemID" or o.__key == "sourceID") then
+	if o.itemID and (itemClass[o.__factory] or importsItemCosts[o.__factory]) then
 		matches = findCost(o)
 	elseif o.__key == "currencyID" then
 		matches = indexed.currencyIDAsCost[o.currencyID]
 	elseif o.__key == "objectID" then
 		matches = indexed.objectID[o.objectID]
+	elseif o.__key == "spellID" or o.__key == "recipeID" then
+		matches = indexed.spellIDAsCost[o[o.__key]]
 	end
-	for _, link in ipairs(matches or {}) do
-		io.write("R\t", o.__serial, "\t", link[1], "\t", o.__key == "objectID" and "providers.object" or link[2], "\n")
-	end
+	return matches
 end
 
--- Only a single select/gather can be followed directly. Later commands
--- (pop, exclude, subroutines, etc.) can change the result completely.
-local function symbolic(o)
-	local sym = o.sym
-	if not sym then
-		return
-	end
-	local cmd = sym[1]
-	if
-		#sym == 1
-		and cmd
-		and (cmd[1] == "select" or cmd[1] == "gather")
-		and (cmd[2] == "itemID" or cmd[2] == "currencyID" or cmd[2] == "questID" or cmd[2] == "sourceID" or cmd[2] == "objectID")
-		and #cmd >= 3
-	then
-		for i = 3, #cmd do
-			io.write("S\t", o.__serial, "\t", cmd[2], ":", cmd[i], "\t", cmd[1], "\n")
-		end
-	else
-		local commands = {}
-		for i, step in ipairs(sym) do
-			commands[i] = tostring(step[1])
-		end
-		io.write("U\t", o.__serial, "\t", table.concat(commands, " + "), "\n")
-	end
-end
-
--- A direct child belongs to this occurrence only. Joining by ID here would
--- invent paths between unrelated copies, including alternate reward lists.
-local function emit(o)
-	local key = o.__key
+-- Generated occurrences (N) are entries. A resolver-created header, pruned
+-- clone or filled result (D) exists only below its particular query owner.
+local function emit(o, index, owner)
+	local key = o.key
 	io.write(
-		"N\t",
-		o.__serial,
+		owner and "D\t" or "N\t",
+		index,
 		"\t",
 		key,
 		":",
 		o[key],
 		"\t",
-		o.__file,
-		":",
-		o.__line,
+		owner or o.__file .. ":" .. o.__line,
 		"\t",
 		o.skipFull and "1" or "0",
 		"\t",
@@ -217,67 +285,23 @@ local function emit(o)
 		"\t",
 		o.rank or 0,
 		"\t",
-		key == "sourceID" and o.itemID or 0,
+		key ~= "itemID" and o.itemID or 0,
+		"\t",
+		owner and (o.__serial or 0) or o.__factory,
 		"\n"
 	)
-	purchases(o)
-	for _, child in ipairs(o.g or {}) do
-		if child.__serial then
-			io.write("G\t", o.__serial, "\t", child.__serial, "\n")
+	-- A finalized groupfill has already attached its children. A subsequent
+	-- Fill stops at skipFill=2 independently of all the skipFull contracts.
+	if owner and o.skipFill == 2 then
+		return
+	end
+	for _, link in ipairs(purchases(o) or {}) do
+		local target = rows[link[1]]
+		-- COST presents the owning quest when an objective requires the item.
+		if target.objectiveID and target.parent and target.parent.questID and key ~= "objectID" then
+			target = target.parent
 		end
-	end
-	symbolic(o)
-end
-
--- Build reverse references only on a fresh popout. Following these as
--- ordinary list steps would turn a one-way select into a fictitious loop.
-local function popouts()
-	local h = dofile(".contrib/src/FillGraph/harness.lua")
-	local indexReference, build = h.references()
-	local make = {
-		itemID = h.item,
-		questID = h.quest,
-		currencyID = h.currency,
-		sourceID = h.src,
-		objectID = h.app.CreateClass("Object", "objectID", {}),
-	}
-	h.app.ThingKeys.objectID, h.app.ThingKeys.sourceID = true, true
-	h.app.MODE_DEBUG_OR_ACCOUNT = true
-	local function copy(o)
-		return make[o.__key](
-			o[o.__key],
-			{
-				itemID = o.itemID,
-				sym = o.sym,
-				symselector = o.symselector,
-				skipFull = o.skipFull,
-				occurrence = o.__serial,
-			}
-		)
-	end
-	for _, o in ipairs(rows) do
-		if o.sym then
-			indexReference(copy(o), o.sym)
-		end
-	end
-	local function selected(key, id)
-		local refs, gather = h.cache[key .. "Ref"], h.cache[key .. "GatherRef"]
-		return (refs and refs[id]) or (gather and gather[id])
-	end
-	for _, o in ipairs(rows) do
-		if
-			selected(o.__key, o[o.__key])
-			or (o.itemID and selected("itemID", o.itemID))
-			or (o.symselector and selected("symselector", o.symselector))
-		then
-			local root = copy(o)
-			build(root)
-			local header = assert(root.g and root.g[1], "missing reference header")
-			for _, ref in ipairs(header.g) do
-				assert(not ref.g and not ref.sym and ref.parent == header, "reference retained children")
-				h.emit("P", o.__serial, assert(ref.occurrence), header.skipFull and 1 or 0, ref.skipFull and 1 or 0)
-			end
-		end
+		h.emit("R", index, target.__serial, key == "objectID" and "providers.object" or link[2])
 	end
 end
 
@@ -305,8 +329,34 @@ for i = 4, #arg do
 	assert(built, "missing OnBuildDataCache in " .. file)
 end
 for _, o in ipairs(rows) do
+	for _, child in ipairs(o.g or {}) do
+		-- A plain table would disappear from the graph and make the
+		-- checker undercount both children and nested queries.
+		assert(child.__serial, "Unmodeled child at " .. o.__file .. ":" .. o.__line)
+		-- Both faction copies may point to the same children.
+		if not child.parent or o.otherQuestData then
+			child.parent = o
+		end
+	end
+end
+-- Artifact appearances use a separate synthetic modifier with an off-hand
+-- discriminator. Read only the helper, without executing the expansion.
+local artifactModifier = database == "Standard" and h.extract("src/Expansions/Legion.lua", "GetArtifactModItemID")
+for _, o in ipairs(rows) do
+	-- Criteria use their explicit achievement or inherit it from the
+	-- parent. Both are relevant for hashing and partial_achievement.
+	if o.__key == "criteriaID" then
+		o.achievementID = o.achievementID or o.achID or (o.parent and o.parent.achievementID)
+	end
 	if o.itemID then
-		o.modItemID = app.GetGroupItemIDWithModID(o)
+		if o.__factory == "CreateArtifact" then
+			o.modItemID = artifactModifier(o.itemID, o.artifactID, o.isOffHand)
+		elseif itemClass[o.__factory] or o.__factory == "CreateEnsemble" then
+			o.modItemID = app.GetGroupItemIDWithModID(o)
+		else
+			-- The base class returns the plain item ID for non-Item types.
+			o.modItemID = o.itemID
+		end
 	end
 	for _, k in ipairs({ "cost", "qs", "qss", "providers" }) do
 		field = k
@@ -316,8 +366,15 @@ for _, o in ipairs(rows) do
 	end
 end
 for _, o in ipairs(rows) do
-	emit(o)
+	emit(o, o.__serial)
+	-- Direct children belong to an occurrence, never all copies of its ID.
+	for _, child in ipairs(o.g or {}) do
+		h.emit("G", o.__serial, child.__serial)
+	end
 end
-if arg[3] == "sym" then
-	popouts()
+if symbolic then
+	-- The OBJECT filler asks for raw provider references during groupfill.
+	runtime.objectProviders = indexed.objectID
+	local resolveQueries = dofile(".contrib/src/FillGraph/symbolic.lua")
+	resolveQueries(h, runtime, database, rows, purchases, emit)
 end

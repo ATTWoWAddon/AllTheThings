@@ -305,6 +305,7 @@ python3 .contrib/src/FillGraph/check.py --guards-only
 python3 .contrib/src/FillGraph/check.py --cost-only
 python3 .contrib/src/FillGraph/check.py --database Standard --faction Alliance
 python3 .contrib/src/FillGraph/check.py --all
+python3 .contrib/src/FillGraph/check.py --retail-items ".contrib/.db/standard/.config/.wago/12 - Midnight/Item.12.1.7.71586.csv"
 python3 -m unittest discover -s .contrib/src/FillGraph/tests
 ```
 
@@ -313,35 +314,55 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
   temporary test copy must fail even if other guards stop the branch.
   Review changes to [known sites](../.contrib/src/FillGraph/reviewed.txt)
   and update the probes before updating that inventory.
-- `--cost-only` adds direct item, appearance source, currency, quest and
-  object occurrences in visible generated categories. Each occurrence can
-  start a Fill. The model follows direct children and rewards, purchases,
-  providers and starter items (`qs` and `qss`). It uses ATT's cost lookup
-  including item variants and spell costs.
-- The default also follows lone `sym` selections and gathering lookups.
-  A separate popout entry builds the reverse references. Its stripped
-  children do not reopen the popout. Complex commands and missing targets
-  stay unresolved. Standard and Alliance are the defaults. `--all` checks
-  both faction resolutions for every database.
+- `--cost-only` reads visible generated categories. Each constructed occurrence
+  can start a Fill. Keep the original type when a mount, pet, toy, recipe or
+  character unlock also has an item ID. Only classes with a modeled
+  `costCollectibles` field can supply purchases. Follow children, rewards, purchases,
+  providers and quest starters (`qs`, `qss`). Use ATT's cost indexes and item
+  variant rules. An unknown constructor fails the projection.
+- The default also runs [Symlink.lua](../src/Modules/Symlink.lua) against the
+  occurrence index, starting each query with a cold cache. Follow the final
+  results after commands such as `pop`, `where`, `sub`, `prune` and `groupfill`.
+  A pushed header or modified copy belongs to its query. Reverse references
+  live under a separate popout entry with stripped children. Standard and
+  Alliance are the defaults. `--all` checks both factions of every database.
+- Optionally pass a matching Wago Item CSV with `--retail-items`. Only Retail
+  uses its `InventoryType` column for `invtype`. The separate `direct-cost-sym-items`
+  report records the filename, row count and SHA-256. Missing rows, unavailable
+  APIs, unmatched selectors and resolver limits remain unresolved. A filter
+  that legitimately returns no rows is complete.
 
-The checker replays closed walks through ATT's Fill immediately and with
-a FIFO runner. Each walk isolates one path with reduced classes and
-simulated search results. The report counts internal edges actually
-reached in each mode. Other constructors, fillers, character filters,
-interacting branches and live API timing are outside this proof.
+### Read the Fill results
+
+Read these results independently, both for the view and for each known
+cyclic component where applicable.
+
+| Result | What it measures |
+| --- | --- |
+| Graph completeness | `INCOMPLETE` means the modeled graph lacks evidence. A component shows a path to an unresolved lookup reachable past the manual stops. An unrelated lookup does not invalidate its local coverage. |
+| Cycle safety | `STOPPED` requires matching stops in immediate and FIFO Fill replays covering every known internal edge. A repeated attachment gives `VIOLATION`. An unreached edge, including an early same-hash COST rejection, or disagreement gives `UNKNOWN`. `NO_KNOWN_CYCLES` describes an empty set of candidates. |
+| Manual cut | `GAP` means a cycle survives `skipFull` alone. It can coexist with a stopped replay or an incomplete graph. Review the path before changing any flag. |
+
+Each replay isolates a walk with reduced classes. For complex queries it
+passes the projected result through ATT's resolved-result path. Hidden
+categories, unmodeled fillers, live character filtering, cache interactions
+between queries, concurrent branches and API timing remain outside the check.
+The exit gate stays conservative. A stopped replay cannot certify an
+incomplete graph or make it eligible for a baseline.
 
 Database runs write `fill-<view>-<faction>.json` and `.md` under
 `.contrib/Debugging/Graph/<database>/`. Read the local Mermaid witnesses
 first. The version 1 `fillGraph` JSON also records the full modeled view,
-including the state endpoints of every typed edge. `--model FILE` checks
-only the supplied finite graph and prints JSON without running Lua.
+including constructor counts, queries, missing targets and the state
+endpoints of every typed edge. `--model FILE` checks only the supplied
+finite graph and reports `NOT_REPLAYED` without running Lua.
 Try [the #2808 example](../.contrib/src/FillGraph/tests/artifact.json).
 It reports a gap. In a copy of the example, setting `reward.skipFull` to
 true covers the cycle. Stopping `root` violates `requiredOpen`.
 
 Keep a reviewed complete report separately. To compare every internal
-edge, rerun the same scope with `--baseline FILE`. Moved occurrences
-can require review again.
+edge, rerun the same scope and optional Item snapshot with `--baseline FILE`.
+Changed queries or moved occurrences can require review again.
 
 | Exit | Meaning |
 | --- | --- |

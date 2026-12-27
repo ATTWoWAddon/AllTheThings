@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import subprocess
 import sys
@@ -21,6 +22,7 @@ ERRORS = (
     OSError,
     subprocess.SubprocessError,
     ParseError,
+    csv.Error,
     ValueError,
     KeyError,
     TypeError,
@@ -43,9 +45,10 @@ def inspect(
     symbolic: bool,
     guards: Report,
     prior: Report | None = None,
+    retail_items: Path | None = None,
 ) -> Report:
     """Keep the proof, runtime observations and final disposition separate."""
-    model, inputs = load(root, database, faction, symbolic)
+    model, inputs = load(root, database, faction, symbolic, retail_items)
     result = analyze(model)
     signatures(model, result)
     runs = replay(root, database, model, result["findings"])
@@ -58,6 +61,11 @@ def inspect(
         inputs=inputs,
         guards=guards,
         replay=runs,
+    )
+    # This measures known cycles only. Keep the conservative exit gate
+    # separate so a clean replay cannot certify a partial graph or baseline.
+    report["cycleSafety"] = (
+        "NO_KNOWN_CYCLES" if runs["status"] == "NONE" else runs["status"]
     )
     statuses = {result["status"], guards["status"], runs["status"]}
     if "VIOLATION" in statuses:
@@ -86,7 +94,7 @@ def write_reports(root: Path, report: Report) -> Path:
     if (
         database not in PHASES
         or faction not in FACTIONS
-        or view not in ("direct-cost", "direct-cost-sym")
+        or view not in ("direct-cost", "direct-cost-sym", "direct-cost-sym-items")
     ):
         raise ValueError("Unexpected output scope")
     directory = root.resolve()
@@ -138,6 +146,12 @@ def main() -> int:
         help="Exclude symbolic queries from the direct database view",
     )
     parser.add_argument(
+        "--retail-items",
+        type=Path,
+        metavar="CSV",
+        help="Use an explicit Wago Item snapshot for Retail invtype queries only",
+    )
+    parser.add_argument(
         "--baseline",
         type=Path,
         help="Previously reviewed complete JSON report for this scope",
@@ -148,10 +162,15 @@ def main() -> int:
         help="Only analyze an explicit fillGraph JSON model, writing results to stdout",
     )
     args = parser.parse_args()
+    if args.retail_items and (
+        args.cost_only or args.database not in (None, "Standard")
+    ):
+        parser.error("--retail-items requires Retail symbolic queries")
     if (args.model or args.guards_only) and (
         args.database
         or args.faction
         or args.baseline
+        or args.retail_items
         or args.all
         or args.cost_only
         or (args.model and args.guards_only)
@@ -162,6 +181,7 @@ def main() -> int:
         # edge table too, so indexes always refer to this output file.
         model = read_model(json.loads(args.model.read_text(encoding="utf-8-sig")))
         result = analyze(model)
+        result["cycleSafety"] = "NOT_REPLAYED"
         print(json.dumps(dump(model, result), sort_keys=True))
         return status_code(result["status"])
     if args.all and (args.database or args.faction or args.baseline):
@@ -169,6 +189,8 @@ def main() -> int:
     prior = None
     if args.baseline:
         name = "direct-cost" if args.cost_only else "direct-cost-sym"
+        if args.retail_items:
+            name += "-items"
         destination = (
             ROOT
             / ".contrib/Debugging/Graph"
@@ -201,13 +223,18 @@ def main() -> int:
     violation = guards["status"] == "VIOLATION"
     for db, side in scopes:
         try:
-            report = inspect(ROOT, db, side, not args.cost_only, guards, prior)
+            report = inspect(
+                ROOT, db, side, not args.cost_only, guards, prior, args.retail_items
+            )
             path = write_reports(ROOT, report)
             runs = report["replay"]
             print(
-                f"{db}/{side} {report['decision']} · cyclic components {len(report['findings'])}, "
-                f"{len(report['unresolved'])} unresolved, {runs['walks']} walks per mode "
-                f"({runs['status']}) · {path.relative_to(ROOT)}",
+                f"{db}/{side} Graph completeness {report['graphCompleteness']} · "
+                f"Cycle safety {report['cycleSafety']} · skipFull {report['manualCut']} · "
+                f"gate {report['decision']} · {len(report['findings'])} cyclic components "
+                f"({runs['components']['STOPPED']} stopped, {runs['components']['UNKNOWN']} unknown, "
+                f"{runs['components']['VIOLATION']} violations) · {len(report['unresolved'])} unresolved, "
+                f"{runs['walks']} walks per mode · {path.relative_to(ROOT)}",
                 flush=True,
             )
             violation = violation or report["decision"] == "VIOLATION"

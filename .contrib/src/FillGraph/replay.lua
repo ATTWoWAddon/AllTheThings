@@ -2,13 +2,7 @@
 -- Read a tab-delimited list of rows on stdin, never executable test input.
 local h = dofile(".contrib/src/FillGraph/harness.lua")
 local app = h.app
-local make = {
-	itemID = h.item,
-	currencyID = h.currency,
-	questID = h.quest,
-	sourceID = h.src,
-	objectID = app.CreateClass("Object", "objectID", {}),
-}
+local make = h.make
 local object = assert(app.Modules.Fill.GetFiller("OBJECT"))
 local cost = assert(app.Modules.Fill.GetFiller("COST"))
 local sym = assert(app.Modules.Fill.GetFiller("SYMLINK"))
@@ -17,18 +11,6 @@ local gather = assert(app.Modules.Fill.GetFiller("GATHERING_NODES"))
 -- Keep an isolated search result per walk. Never share the first walk's
 -- ResolveCache with a different choice of the same Thing's children.
 app.ThingKeys.sourceID, app.ThingKeys.objectID = true, true
-local resolveCache
-for i = 1, math.huge do
-	local name, t = debug.getupvalue(app.ResolveSymbolicLink, i)
-	if not name then
-		break
-	end
-	if name == "ResolveCache" then
-		resolveCache = t
-		break
-	end
-end
-assert(resolveCache, "review symlink cache isolation")
 if arg[1] then
 	local ref = h.source("db/" .. arg[1] .. "/ReferenceDB.lua")
 	-- Do not execute unrelated ReferenceDB callbacks. ForceFillDB only
@@ -47,9 +29,9 @@ local function decode(line)
 	local rows = {}
 	for record in line:gmatch("[^\t]+") do
 		local node, field, fresh, skip = record:match("^([^,]+),([^,]+),([01]),([^,]+)$")
-		local key, id = node:match("^(%a+):(%d+)")
+		local key, id = node:match("^(%a+):([%d.%-]+)")
 		local values = { nomerge = fresh == "1" or nil, skipFill = skip == "true" or tonumber(skip) }
-		for name, num in node:gmatch(":(%a+):(%d+)") do
+		for name, num in node:gmatch(":(%a+):([%d.%-]+)") do
 			values[name] = tonumber(num)
 		end
 		rows[#rows + 1] = { node = node, key = key, id = tonumber(id), field = field, values = values }
@@ -61,7 +43,7 @@ end
 -- Static g children are already present when their parent is cloned.
 local function replay(index, rows, scheduled)
 	h.env.wipe(h.cache)
-	h.env.wipe(resolveCache)
+	h.resetResolution()
 	local objects = {}
 	for i, r in ipairs(rows) do
 		objects[i] = assert(make[r.key])(r.id, app.CloneDictionary(r.values))
@@ -73,6 +55,11 @@ local function replay(index, rows, scheduled)
 		local target = objects[nextIndex]
 		if r.field == "g" then
 			objects[i].g = { target }
+		elseif r.field == "sym.resolved" then
+			-- The full query ran over the database during projection. A
+			-- single path has no siblings for pop/where/sub to search.
+			-- Use Symlink.lua's resolved-result path for this exact edge.
+			objects[i].sym = {}
 		elseif r.field:match("^sym%.") then
 			-- A sourceID row can be selected via its itemID. Preserve the
 			-- selector instead of silently substituting the target's key.
@@ -84,7 +71,7 @@ local function replay(index, rows, scheduled)
 		end
 	end
 	local start = app.__CreateObject(objects[1])
-	local calls = 0
+	local calls, filtered = 0, {}
 	local seen = h.visit(start, scheduled, function(t, fd)
 		calls = calls + 1
 		-- Even with broken guards, never request another complete lap.
@@ -92,6 +79,10 @@ local function replay(index, rows, scheduled)
 			return
 		end
 		local target = objects[t.walkIndex % #rows + 1]
+		if rows[t.walkIndex].field == "sym.resolved" then
+			t.resolved = { target }
+			return sym(t, fd)
+		end
 		if t.sym then
 			local select = t.sym[1]
 			h.cache[select[2]] = { [select[3]] = target }
@@ -102,7 +93,14 @@ local function replay(index, rows, scheduled)
 			h.cache.objectID = { [t.objectID] = { target } }
 			return object(t, fd)
 		end
-		return cost(t, fd)
+		local groups = cost(t, fd)
+		-- COST returns nil for a skipped filler, but an empty list when
+		-- it evaluated our single candidate and rejected the same hash.
+		-- Record that distinction without crediting an untraversed edge.
+		if groups and #groups == 0 and t.costCollectibles[1].hash == t.hash then
+			filtered[t] = true
+		end
+		return groups
 	end, 8 * #rows + 24)
 	local t, steps, prior = start, 0, {}
 	local outcome
@@ -129,7 +127,7 @@ local function replay(index, rows, scheduled)
 			break
 		end
 		if not t.g or not t.g[1] then
-			outcome = "ended-earlier"
+			outcome = filtered[t] and "filtered-by-cost-hash" or "ended-earlier"
 			break
 		end
 		prior[r.node] = true

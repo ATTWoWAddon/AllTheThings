@@ -12,7 +12,12 @@ from projection import lua
 
 MODES = ("direct", "fifo")
 STOPS = {"stopped-at-return", "stopped-at-earlier-identity"}
-OUTCOMES = STOPS | {"reexpanded", "ended-earlier", "entered-without-attachment"}
+OUTCOMES = STOPS | {
+    "reexpanded",
+    "ended-earlier",
+    "filtered-by-cost-hash",
+    "entered-without-attachment",
+}
 
 
 def walks(model: Graph, indexes: list[int]) -> Iterator[list[int]]:
@@ -59,6 +64,19 @@ def encode(model: Graph, route: list[int]) -> str:
     return "\t".join(fields)
 
 
+def component_safety(finding: dict[str, Any]) -> str:
+    """Classify only the known internal edges, including off-witness branches."""
+    cases = finding["walks"]
+    if any(c[m]["status"] == "reexpanded" for c in cases for m in MODES):
+        return "VIOLATION"
+    if any(
+        c["direct"] != c["fifo"] or c["direct"]["status"] not in STOPS for c in cases
+    ):
+        return "UNKNOWN"
+    reached = {i for c in cases for i in c["edges"][: c["direct"]["steps"]]}
+    return "STOPPED" if reached == set(finding["internalEdges"]) else "UNKNOWN"
+
+
 def replay(
     root: Path, database: str, model: Graph, findings: list[dict[str, Any]]
 ) -> dict[str, Any]:
@@ -92,16 +110,16 @@ def replay(
         raise ValueError("Incomplete replay output")
     differences = sum(c["direct"] != c["fifo"] for c in cases)
     missed = {mode: sorted(all_edges - seen) for mode, seen in reached.items()}
-    status = "STOPPED" if cases else "NONE"
-    if any(c["reexpanded"] for c in counts.values()):
+    for finding in findings:
+        finding["cycleSafety"] = component_safety(finding)
+    safety = Counter(f["cycleSafety"] for f in findings)
+    status = "STOPPED" if findings else "NONE"
+    if safety["VIOLATION"]:
         status = "VIOLATION"
-    elif (
-        differences
-        or any(missed.values())
-        or any(set(c) - STOPS for c in counts.values())
-    ):
+    elif safety["UNKNOWN"]:
         status = "UNKNOWN"
     return {
+        "components": safety,
         "status": status,
         "walks": len(cases),
         "internalEdges": len(all_edges),

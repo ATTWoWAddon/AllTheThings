@@ -47,7 +47,11 @@ def dump(model: Graph, result: Report) -> Report:
         mode="Full",
         nodes=sorted({r.node for r in model.states.values()}),
         edges=edges,
-        fill={"roots": model.roots, "states": rows},
+        fill={"roots": model.roots, "states": rows, "queries": model.queries},
+        # The overall check may still be incomplete because of local evidence
+        # or a missed replay. Preserve the input scope when re-reading a model.
+        scopeComplete=model.complete,
+        constructors=model.constructors,
         unresolved=model.unresolved,
         **result,
     )
@@ -71,12 +75,27 @@ def read_model(data: Report) -> Graph:
         raise TypeError("Expected an entry list and state mapping")
     if data.get("mode", "Full") != "Full":
         raise ValueError("A partial dump cannot define the full view")
+    scope = data.get("scopeComplete", data["complete"])
+    if not isinstance(scope, bool):
+        raise TypeError("Invalid graph scope")
     model = Graph(
         data["view"],
         roots=fill["roots"],
         unresolved=data["unresolved"],
-        complete=data["complete"],
+        complete=scope,
+        queries=fill.get("queries", {}),
+        constructors=data.get("constructors", {}),
     )
+    if not isinstance(model.constructors, dict) or any(
+        not isinstance(k, str) or type(n) is not int or n < 1
+        for k, n in model.constructors.items()
+    ):
+        raise ValueError("Invalid constructor counts")
+    if not isinstance(model.queries, dict) or any(
+        k not in fill["states"] or not isinstance(v, str)
+        for k, v in model.queries.items()
+    ):
+        raise ValueError("Invalid symbolic query")
     for key, row in fill["states"].items():
         model.states[key] = Row(
             row["node"],
@@ -108,7 +127,15 @@ def signatures(model: Graph, result: Report) -> Counter[str]:
     for finding in result["findings"]:
         edges = [model.steps[i] for i in finding["internalEdges"]]
         evidence = sorted(
-            (label(e.source), e.kind, e.field, e.origin, label(e.target)) for e in edges
+            (
+                label(e.source),
+                e.kind,
+                e.field,
+                e.origin,
+                label(e.target),
+                model.queries.get(e.source, ""),
+            )
+            for e in edges
         )
         text = json.dumps(evidence, separators=(",", ":"))
         finding["signature"] = hashlib.sha256(text.encode()).hexdigest()
@@ -122,6 +149,17 @@ def compare(prior: Report, current: Report, model: Graph) -> Report:
     Recompute the old SCCs from evidence instead of trusting stored summaries.
     A baseline never suppresses a boundary failure or an incomplete replay.
     """
+    if (
+        prior.get("complete") is not True
+        or prior.get("graphCompleteness") != "COMPLETE"
+    ):
+        raise ValueError("Incomplete baseline")
+    if prior.get("inputs", {}).get("retailItems") != current.get("inputs", {}).get(
+        "retailItems"
+    ):
+        raise ValueError("Baseline uses a different Retail Item snapshot")
+    if bool(prior.get("constructors")) != bool(current.get("constructors")):
+        raise ValueError("Baseline uses a different constructor scope")
     for field in ("view", "dbRootFolder", "phase", "faction"):
         if prior[field] != current[field]:
             raise ValueError("Baseline mismatch: " + field)
@@ -140,30 +178,55 @@ def compare(prior: Report, current: Report, model: Graph) -> Report:
     }
 
 
+def state_label(report: Report, key: str) -> str:
+    """Show the backing item when two occurrences share the same Thing ID."""
+    row = report["fill"]["states"][key]
+    item = f" (itemID {row['itemID']})" if "itemID" in row else ""
+    return f"{row['node']}{item}"
+
+
 def markdown(report: Report) -> str:
     """Render only the entry and a closed subpath for each affected component."""
     guards = report["guards"]
     replay = report["replay"]
     findings = report["findings"]
+    components = replay["components"]
+    downstream = sum(f["graphCompleteness"] == "INCOMPLETE" for f in findings)
+    sources = len({row["state"] for row in report["unresolved"]})
     lines = [
         f"# Fill coverage ({report['dbRootFolder']}, {report['faction']}, {report['view']})",
         "",
         (
-            f"**{report['decision']}** · {len(report['fill']['states']):,} states, "
+            f"{len(report['fill']['states']):,} states, "
             f"{len(report['edges']):,} steps, {len(findings)} cyclic "
             f"component{'s' if len(findings) != 1 else ''}."
         ),
         "",
         (
-            "A cycle here survives manual stops alone. It does not prove a missing flag "
-            "or an infinite in-game expansion."
+            f"- Graph completeness **{report['graphCompleteness']}** · "
+            f"{len(report['constructors'])} constructors, {len(report['fill']['queries']):,} symbolic queries. "
+            f"{len(report['unresolved']):,} unresolved lookups across {sources:,} queries. "
+            f"Components with incomplete downstream coverage · {downstream}."
+        ),
+        (
+            f"- Cycle safety **{report['cycleSafety']}** on known cycles only · "
+            f"{components.get('STOPPED', 0)} stopped, {components.get('UNKNOWN', 0)} unknown, "
+            f"{components.get('VIOLATION', 0)} violations."
+        ),
+        (
+            f"- Manual skipFull coverage **{report['manualCut']}** · "
+            f"conservative exit gate **{report['decision']}**."
+        ),
+        "",
+        (
+            "A gap means a cycle survives manual stops. A stopped replay covers only "
+            "the observed steps. Missing lookups can still hide cycles."
         ),
         "",
         (
             f"- Constructed rows **{guards['status']}** · {guards['boundaries']} boundary "
             f"checks and {guards['phases']} phase checks."
         ),
-        f"- Direct occurrences **{report['status']}** · {len(report['unresolved'])} unresolved lookups.",
         (
             f"- Lua replay **{replay['status']}** · {replay['walks']} walks per mode, "
             f"{replay['modeDifferences']} mode differences."
@@ -177,7 +240,11 @@ def markdown(report: Report) -> str:
         lines.append(
             f"- {mode} reached {total - len(missed)}/{total} internal edges. {counts}".rstrip()
         )
-    if report["view"] == "direct-cost-sym":
+    if items := report["inputs"].get("retailItems"):
+        lines.append(
+            f"- Retail Item snapshot `{items['file']}` · {items['rows']:,} rows · SHA-256 `{items['sha256']}`."
+        )
+    if report["view"].startswith("direct-cost-sym"):
         count = sum(e["type"] == "SourceReference" for e in report["edges"])
         headers = sum(e["type"] == "Header" for e in report["edges"])
         lines.append(
@@ -208,21 +275,49 @@ def markdown(report: Report) -> str:
         for site in sites:
             lines.append(f"- Review {change} site `{site}`")
     if report["unresolved"]:
-        reasons = Counter(row["reason"] for row in report["unresolved"])
+        # Show one example per cause. Hundreds of API-dependent lookups
+        # must not crowd out a single unsupported command or missing field.
+        examples: dict[tuple[str, str], Report] = {}
+        counts_by_reason: Counter[tuple[str, str]] = Counter()
+        for row in report["unresolved"]:
+            reason = row["reason"]
+            key = (reason, row["target"].partition(":")[0])
+            counts_by_reason[key] += 1
+            examples.setdefault(key, row)
         lines.extend(
             [
                 "",
                 "## Incomplete symbolic lookups",
                 "",
-                ", ".join(f"{reason} ({n:,})" for reason, n in sorted(reasons.items()))
-                + ".",
-                "The JSON lists all unresolved targets and commands.",
+                "One query can have multiple missing targets. See the JSON for all commands and locations.",
                 "",
+                "| Reason | Field or dependency | Count | Example source |",
+                "| --- | --- | ---: | --- |",
             ]
         )
-        for row in report["unresolved"][:5]:
+        for key, n in sorted(counts_by_reason.items()):
             lines.append(
-                f"- `{row['state']}` {row['reason']} `{row.get('target', row.get('command'))}`"
+                f"| {key[0]} | `{key[1]}` | {n:,} | `{examples[key]['state']}` |"
+            )
+    if unknown := [
+        i for i, f in enumerate(findings, 1) if f["cycleSafety"] == "UNKNOWN"
+    ]:
+        lines.extend(["", "## Inconclusive replays", ""])
+        for i in unknown:
+            members = findings[i - 1]["members"]
+            labels_for_group = sorted({state_label(report, key) for key in members})
+            lines.append(
+                f"- Component {i} · "
+                + ", ".join(f"`{node}`" for node in labels_for_group[:5])
+            )
+        if replay["counts"]["direct"].get("filtered-by-cost-hash") or replay["counts"][
+            "fifo"
+        ].get("filtered-by-cost-hash"):
+            lines.extend(
+                [
+                    "",
+                    "COST rejected a same-hash candidate before attachment. The edge remains unreached.",
+                ]
             )
     for n, f in enumerate(findings, 1):
         changed = delta and f["signature"] in delta["newOrChanged"]
@@ -234,6 +329,21 @@ def markdown(report: Report) -> str:
                 "",
             ]
         )
+        lines.append(
+            f"Downstream graph **{f['graphCompleteness']}** · "
+            f"cycle safety **{f['cycleSafety']}**."
+        )
+        if f["unresolvedState"]:
+            route = [report["edges"][i]["fromState"] for i in f["unresolvedPath"]]
+            lines.append(
+                "Unresolved via "
+                + " → ".join(
+                    f"`{state_label(report, k)}`"
+                    for k in route + [f["unresolvedState"]]
+                )
+                + f" at `{f['unresolvedState']}`."
+            )
+        lines.append("")
         # Edge coverage is measured at execution, not inferred from routes.
         missing = {
             mode: len(set(indexes).intersection(f["internalEdges"]))
@@ -270,11 +380,11 @@ def markdown(report: Report) -> str:
                 key = edge[side + "State"]
                 if key not in labels:
                     labels[key] = f"n{len(labels)}"
-                    lines.append(f'    {labels[key]}["{edge[side]}"]')
+                    lines.append(f'    {labels[key]}["{state_label(report, key)}"]')
             lines.append(
                 f"    {labels[edge['fromState']]} -->|{edge['type']}| {labels[edge['toState']]}"
             )
         lines.extend(["```", ""])
         for key in labels:
-            lines.append(f"- `{report['fill']['states'][key]['node']}` at `{key}`")
+            lines.append(f"- `{state_label(report, key)}` at `{key}`")
     return "\n".join(lines) + "\n"
