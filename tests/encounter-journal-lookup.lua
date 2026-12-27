@@ -271,4 +271,72 @@ local chest = missing.CreateEncounter(131, { providers = { { "o", 10 } }, journa
 missing.CacheFields(chest)
 assert(chest.key == "objectID" and chest.name == "Chest" and chest.encounterID == 131)
 matches(missing, "journal:1:2617", "journalEncounterID", 2617, chest)
+
+-- Retail exports one side of these faction pairs. Count all placements,
+-- including Galakras in World Events. The Nexus exports both commanders.
+-- Key the expectations by journal ID, independently of the ATT boss key.
+local factionCounts = {
+	[634] = 2, [834] = 0,		-- Grand Champions
+	[881] = 14, [868] = 0,		-- Galakras
+	[1562] = 1, [1764] = 0,		-- Chess Event
+	[1626] = 4, [1627] = 0,		-- Icecrown Gunship Battle
+	[2323] = 5, [2341] = 0,		-- Jadefire Masters
+	[2340] = 5, [2325] = 0,		-- Grong
+	[2344] = 5, [2333] = 0,		-- Champion of the Light
+	[2533] = 2, [2534] = 0,		-- Time-Lost Battlefield
+	[833] = 2, [617] = 2,		-- Commander Kolurg and Commander Stoutbeard
+}
+
+-- Run the exported constructors with the US, non-seasonal inputs used by
+-- the ID suite. Only boss fields enter the real cache, so unrelated items
+-- and initialization hooks don't need their game APIs.
+Enum = { FlightPathFaction = { Horde = 2 } }
+GetCVar = function() return "US" end
+C_Seasons = { GetActiveSeason = function() return 1 end }
+local function identity(data) return data end
+-- Some holiday item wrappers inspect and mutate their constructor result.
+-- Give each unused object its own table even though we discard its loot.
+local function emptyObject() return {} end
+
+-- Capture expected matches directly from the export before ATT indexes
+-- them. An untagged boss with a matching ATT key must not become a match.
+local function checkFactionLinks(flavor, build)
+	local retail = client(build, error, error)
+	local bosses, expected = {}, {}
+	for id in pairs(factionCounts) do expected[id] = {} end
+	local source = setmetatable({
+		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
+		OnInitDB = setmetatable({}, { __index = function() return identity end }),
+		WOWAPI = { GetItemCount = function() return 0 end }, ResolveQuestData = identity,
+		AddEventHandler = function(_, buildData) buildData({}) end,
+		CreateEncounter = function(id, data)
+			if type(data) ~= "table" then data = {} end
+			local rows = expected[data.journalEncounterID]
+			if rows or expected[id] then
+				local boss = retail.CreateEncounter(id, {
+					journalEncounterID = data.journalEncounterID, dungeonEncounterID = data.dungeonEncounterID,
+				})
+				bosses[#bosses + 1] = boss
+				if rows then rows[#rows + 1] = boss end
+			end
+			return data
+		end,
+	}, { __index = function() return emptyObject end })
+	for _, category in ipairs({ "Instances", "Holidays", "WorldEvents", "ExpansionFeatures" }) do
+		assert(loadfile(root .. "/db/" .. flavor .. "/Categories/" .. category .. ".lua"))("ATT", source)
+	end
+	retail.CacheFields({ g = bosses })
+	-- A shared battle or name cannot substitute for the other faction's
+	-- entry. Give every chat link the same label to isolate its journal ID.
+	for id, count in pairs(factionCounts) do
+		local link = "journal:1:" .. id
+		local rows = expected[id]
+		assert(#rows == count, flavor .. " " .. link .. " expected " .. count .. " entries, got " .. #rows)
+		matches(retail, link, "journalEncounterID", id, unpack(rows))
+		matches(retail, "|cffffd100|H" .. link .. ":0|h[Boss]|h|r", "journalEncounterID", id, unpack(rows))
+	end
+end
+checkFactionLinks("Standard", 120107)
+checkFactionLinks(".ptr", 120200)
+checkFactionLinks(".beta", 120001)
 print("Encounter journal lookup passed.")

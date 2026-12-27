@@ -82,6 +82,20 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	local file = root .. "/db/" .. flavor .. "/Categories/" .. category .. ".lua"
 	local seen, checked, tagged, assigned, raid, dungeon = {}, {}, 0, 0
 	local retail = flavor == "Standard" or flavor == ".ptr" or flavor == ".beta"
+	-- Timewalking puts difficulty 24 on the instance itself. Check its
+	-- bosses just as we check the children of a regular difficulty group.
+	local function checkDifficulty(data)
+		local id = data.difficultyID
+		if not id or not byDifficulty then return end
+		for _, child in ipairs(data.g or data) do
+			local key = child.encounterID
+			local variants = byDifficulty[key]
+			if variants and variants[id] ~= nil then
+				checkBattle(child, variants[id], file .. " e(" .. key .. ") difficulty " .. id)
+				checked[key .. " difficulty " .. id] = true
+			end
+		end
+	end
 	C_Seasons = { GetActiveSeason = function() return flavor == "VanillaSOD" and 2 or 1 end }
 	local app = setmetatable({
 		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
@@ -106,20 +120,12 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 		CreateDifficulty = function(id, data)
 			data = fields(id, data)
 			data.difficultyID = id
-			if byDifficulty then
-				for _, child in ipairs(data.g or data) do
-					local key = child.encounterID
-					local variants = byDifficulty[key]
-					if variants and variants[id] ~= nil then
-						local label = key .. " difficulty " .. id
-						checkBattle(child, variants[id], file .. " e(" .. key .. ") difficulty " .. id)
-						checked[label] = true
-					end
-				end
-			end
+			checkDifficulty(data)
 			return data
 		end,
 		CreateInstance = function(id, data)
+			data = fields(id, data)
+			checkDifficulty(data)
 			if id == 63 and expected and category == "Instances" then
 				checkDeadmines(data, file, retail)
 				checked.deadmines = true
@@ -127,7 +133,7 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 				checkZulAman(data, file)
 				if data.rwp then raid = true else dungeon = true end
 			end
-			return fields(id, data)
+			return data
 		end,
 		CreateEncounter = function(id, data)
 			data = fields(id, data)
@@ -216,19 +222,29 @@ checkCategory("Mists", "Instances", {
 -- in Timewalking, world events and expansion features inherit the same fields.
 for _, flavor in ipairs({ "Standard", ".ptr", ".beta" }) do
 	checkCategory(flavor, "Instances", {
-		[131] = 2617, [132] = 2627, [133] = 2618, [134] = 2619, [713] = 713,
-		[901] = 901, [1549] = 1549, [1637] = 1637, [2140] = 2140, [2173] = 2173, [9543] = false,
+		[131] = 2617, [132] = 2627, [133] = 2618, [134] = 2619,
+		[536] = 536, [583] = 583, [595] = 595, [713] = 713, [901] = 901,
+		[1211] = 1211, [1262] = 1262, [1291] = 1291, [1452] = 1452,
+		[1549] = 1549, [1637] = 1637, [2116] = 2116, [2140] = 2140, [2173] = 2173, [9543] = false,
 	}, {
 		[131] = 1051, [283] = 1884, [691] = 1564, [713] = 1463, [901] = 1661, [9543] = 240,
-		[1637] = 1132, [2140] = 2100, [2173] = 2109, [2323] = false, [2340] = false,
+		-- All four Draenor guide rows point to zero. ATT has independent
+		-- battles for Tarlna, Rukhmar and Kazzak, but none for Drov.
+		[1211] = 1770, [1262] = 1755, [1291] = false, [1452] = 1801,
+		[1637] = 1132, [2116] = 2108, [2140] = 2100, [2173] = 2109, [2323] = false, [2340] = false,
 	}, {
+		-- Yor, Amanitar and Eck keep these battles only on Heroic.
+		[536] = { [2] = 250 }, [583] = { [2] = 1989 }, [595] = { [2] = 1988 },
 		[622] = { [2] = 529, [102] = false },
 	})
 	checkCategory(flavor, "Holidays", {
 		[131] = 2617, [132] = 2627, [133] = 2618, [134] = 2619,
-		[536] = 536, [617] = 617, [833] = 833, [1637] = 1637,
+		[536] = 536, [583] = 583, [595] = 595, [617] = 617, [833] = 833, [1637] = 1637,
 	}, {
 		[536] = false, [583] = false, [595] = false, [1637] = 1132,
+	}, {
+		-- Timewalking keeps all three guide entries and drops the Heroic IDs.
+		[536] = { [24] = false }, [583] = { [24] = false }, [595] = { [24] = false },
 	})
 	checkCategory(flavor, "WorldEvents", { [713] = 713, [861] = 861 }, { [713] = 1463, [831] = 1580 })
 	checkCategory(flavor, "ExpansionFeatures", { [2212] = 2212 })

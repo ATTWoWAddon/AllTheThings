@@ -656,8 +656,14 @@ events. Blizzard's [map pins][boss-pin] store the journal ID in a field
 called `encounterID`. ATT looks up that journal ID for the
 [pin tooltip][boss-tooltip] and applies the [difficulty filter][boss-difficulty].
 
+Search matches only journal IDs exported for the current client. In the
+Retail, PTR and Beta builds above, ATT indexes one side of eight pairs of
+faction-specific encounters. A link to the other faction's entry returns
+no matches, even when the bosses share a name or a battle ID.
+
 | Search | Matching ATT entries |
 | --- | --- |
+| `journal:1:2340` or `journal:1:2325` | Retail, PTR and Beta each have five placements of [Grong, the Revenant][je-grong-revenant] and none of [Grong, the Jungle Lord][je-grong-jungle]. |
 | `journal:1:89` or `journal:1:2624` | In Retail 11.0.5 and later the first link selects Normal Glubtok and the second selects Heroic. `encounterID:89` finds both. |
 | `journal:1:2617` or `journalEncounterID:2617` | Retail's Grim Batol `e(131)`, including its Timewalking copy. |
 | `journal:1:382` | Mists' Ribbly Screwspigot, `e(9543)`. |
@@ -1513,6 +1519,8 @@ used above.
 [ribbly-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Blackrock%20Depths.lua#L2876-L2882
 [old-za-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/02%20-%20Burning%20Crusade/7.5%20Zul'Aman.lua#L323-L333
 [journal-link]: ../src/Modules/Search.lua#L73-L78
+[je-grong-revenant]: https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2340
+[je-grong-jungle]: https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2325
 [boss-link]: ../src/Modules/Search.lua#L189-L202
 [wago-input]: ../.contrib/src/Parser/DB/WagoData.cs#L159-L166
 [wago-row]: ../.contrib/src/Parser/DB/WagoData.cs#L1208-L1217

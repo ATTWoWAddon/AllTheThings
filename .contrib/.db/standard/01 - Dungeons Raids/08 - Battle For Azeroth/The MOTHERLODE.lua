@@ -11,7 +11,7 @@ local EncounterToCRS = {
 	[PUMMELER] = { 129214 },	-- Coin-Operated Crowd Pummeler
 	[AZEROKK] = { 129227 },	-- Azerokk
 	[RIXXA] = { 129231 },	-- Rixxa Fluxflame
-	[MOGUL] = { 129232, 132713 },	-- Stix Bunkjunker
+	[MOGUL] = { 129232, 132713 },	-- Mogul Razdunk
 }
 ------ EncounterToLoot ------
 local EncounterToLoot = {
