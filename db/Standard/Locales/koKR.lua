@@ -214,6 +214,8 @@ L.AUCTIONS_DECOR_DESC = "아직 수집하지 않은 모든 장식품이 여기�
 L.AUCTIONS_EXPORT = "내보내기"
 L.AUCTIONS_EXPORT_DESC = "이 범주에 있는 아이템 ID와 이름을 복사할 수 있는 목록으로 엽니다."
 L.AUCTIONS_FACTION_MODE_DESC = "내 진영의 모든 것을 표시하는 진영 모드를 켜거나 끄려면 이 버튼을 클릭하세요!"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS = "상점보다 비싼 상점 아이템 숨기기"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC = "상인이 골드로 판매하는 아이템의 경매가가 상점 가격보다 비싸면 숨깁니다. 모두 구매도 해당 경매를 건너뜁니다.\n\n상점 가격은 아이템의 판매가로 추정합니다. 수량이 한정되어 있거나 평판 등 다른 조건이 있는 아이템은 목록에 남습니다."
 L.AUCTIONS_ILLUSIONS_DESC = "아직 수집하지 않은 모든 환영이 여기에 표시됩니다."
 L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "업적에 사용할 수 있는 모든 아이템입니다."
 L.AUCTIONS_LEGACY = "구버전"
@@ -8260,6 +8262,7 @@ localize(ObjectNames, {
 	[376805] = "고래뼈 파편",
 	[376811] = "사냥감 울음소리 모방기 바구니",
 	[376829] = "망가진 용언 서판",
+	[376884] = "우크툴루트 뼈 작살",
 	[376902] = "헤집어진 신성한 토양",
 	[376919] = "서약의 돌 파편",
 	[376928] = "용암 봉화",

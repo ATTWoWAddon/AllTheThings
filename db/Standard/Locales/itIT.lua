@@ -213,6 +213,8 @@ L.AUCTIONS_DECOR_DESC = "Qui sono mostrate tutte le decorazioni che non hai anco
 L.AUCTIONS_EXPORT = "Esporta"
 L.AUCTIONS_EXPORT_DESC = "Apre un elenco copiabile degli ID e dei nomi degli oggetti in questa categoria."
 L.AUCTIONS_FACTION_MODE_DESC = "Clicca su questo pulsante per attivare/disattivare la modalità fazione e mostrare tutto per la tua fazione!"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS = "Nascondi oggetti dei mercanti troppo cari"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC = "Nasconde le aste di oggetti che un mercante vende in oro quando costano più che dal mercante. Anche Compra tutto le salta.\n\nIl prezzo del mercante è stimato dal prezzo di vendita dell'oggetto. Gli oggetti con scorte limitate o altri requisiti, come la reputazione, restano nell'elenco."
 L.AUCTIONS_ILLUSIONS_DESC = "Qui sono mostrate tutte le illusioni che non hai ancora collezionato."
 L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Tutti gli oggetti che possono essere usati per un'impresa."
 L.AUCTIONS_LEGACY = "Obsoleto"
@@ -8162,6 +8164,7 @@ localize(ObjectNames, {
 	[376805] = "Frammento d'Osso di Balena",
 	[376811] = "Cestino di Richiami per Selvaggina",
 	[376829] = "Tavoletta Draconica Rovinata",
+	[376884] = "Lancia d'Ossa degli Uktulut",
 	[376902] = "Suolo Sacro Disturbato",
 	[376919] = "Frammento di Pietra del Giuramento",
 	[376928] = "Segnalatore di Lava",

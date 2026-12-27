@@ -2674,6 +2674,7 @@ localize(ObjectNames, {
 	[376805] = "Fragmento de ballena",
 	[376811] = "Cesta de llamadores de juego de cacería",
 	[376829] = "Tablilla dracónica arruinada",
+	[376884] = "Lanza ósea uktulut",
 	[376902] = "Suelo sagrado perturbado",
 	[376928] = "Faro de lava",
 	[376936] = "Basura de jardín",

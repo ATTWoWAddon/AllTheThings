@@ -211,6 +211,8 @@ L.AUCTIONS_DECOR_DESC = "Alle Dekorationen, die du noch nicht gesammelt hast, we
 L.AUCTIONS_EXPORT = "Exportieren"
 L.AUCTIONS_EXPORT_DESC = "Öffnet eine kopierbare Liste der Gegenstands-IDs und -namen in dieser Kategorie."
 L.AUCTIONS_FACTION_MODE_DESC = "Klicke auf diese Schaltfläche, um den Fraktionsmodus umzuschalten und alles für deine Fraktion anzuzeigen!"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS = "Überteuerte Händlerwaren ausblenden"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC = "Blendet Auktionen von Gegenständen aus, die ein Händler für Gold verkauft, wenn sie mehr kosten als beim Händler. Alle kaufen überspringt sie ebenfalls.\n\nDer Händlerpreis wird anhand des Verkaufspreises geschätzt. Gegenstände mit begrenztem Vorrat oder anderen Anforderungen, etwa Ruf, bleiben in der Liste."
 L.AUCTIONS_ILLUSIONS_DESC = "Alle Illusionen, die du noch nicht gesammelt hast, werden hier angezeigt."
 L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Alle Gegenstände, die für einen Erfolg verwendet werden können."
 L.AUCTIONS_LEGACY = "Veraltet"
@@ -8651,6 +8653,7 @@ localize(ObjectNames, {
 	[376805] = "Walknochenfragment",
 	[376811] = "Korb der Wildtierrufe",
 	[376829] = "Verschandelte drakonische Tafel",
+	[376884] = "Knochenspeer von Uktulut",
 	[376902] = "Gestörte heilige Erde",
 	[376919] = "Schwursteinfragment",
 	[376928] = "Lavaleuchtfeuer",

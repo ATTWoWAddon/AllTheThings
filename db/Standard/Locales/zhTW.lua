@@ -204,6 +204,8 @@ L.AUCTIONS_DECOR_DESC = "此處會顯示你尚未收集的所有裝飾。"
 L.AUCTIONS_EXPORT = "匯出"
 L.AUCTIONS_EXPORT_DESC = "開啟此類別物品ID與名稱的可複製清單。"
 L.AUCTIONS_FACTION_MODE_DESC = "點擊此按鈕切換陣營模式，顯示你所屬陣營的所有內容！"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS = "隱藏高價的商人販售物品"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC = "隱藏比商人售價更高的拍賣，僅限商人以金幣販售的物品。全部購買也會略過這些拍賣。\n\n商人售價依物品的收購價估算。限量供應或有聲望等其他要求的物品仍會列出。"
 L.AUCTIONS_ILLUSIONS_DESC = "此處會顯示你尚未收集的所有幻象。"
 L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "所有可用於成就的物品。"
 L.AUCTIONS_LEGACY = "舊版"
@@ -7786,6 +7788,7 @@ localize(ObjectNames, {
 	[376805] = "鯨骨碎片",
 	[376811] = "獵物之喚籃",
 	[376829] = "廢棄龍族石板",
+	[376884] = "屋克杜魯骨矛",
 	[376902] = "受到侵擾的神聖土壤",
 	[376928] = "熔岩信標",
 	[376929] = "翡翠淚滴",

@@ -213,6 +213,8 @@ L.AUCTIONS_DECOR_DESC = "Todas as decorações que você ainda não coletou são
 L.AUCTIONS_EXPORT = "Exportar"
 L.AUCTIONS_EXPORT_DESC = "Abre uma lista copiável dos IDs e nomes dos itens desta categoria."
 L.AUCTIONS_FACTION_MODE_DESC = "Clique neste botão para ativar/desativar o modo de facção e mostrar tudo da sua facção!"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS = "Ocultar itens de vendedor caros demais"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC = "Oculta leilões de itens que um vendedor vende por ouro quando custam mais do que no vendedor. Comprar Tudo também os ignora.\n\nO preço do vendedor é estimado pelo preço de venda do item. Itens com estoque limitado ou outros requisitos, como reputação, continuam na lista."
 L.AUCTIONS_ILLUSIONS_DESC = "Todas as ilusões que você ainda não coletou são exibidas aqui."
 L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Todos os itens que podem ser usados para uma conquista."
 L.AUCTIONS_LEGACY = "Legado"
@@ -8534,6 +8536,7 @@ localize(ObjectNames, {
 	[376805] = "Fragmento de Osso de Baleia",
 	[376811] = "Cesta de Apitos de Caça",
 	[376829] = "Tabuleta Dracônica Arruinada",
+	[376884] = "Lança de Osso Uktulut",
 	[376902] = "Solo Sagrado Remexido",
 	[376919] = "Fragmento de Pedra do Juramento",
 	[376928] = "Sinalizador de Lava",

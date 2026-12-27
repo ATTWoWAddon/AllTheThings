@@ -2,6 +2,7 @@
 local _, app = ...;
 local L = app.L;
 local GetItemInfo = app.WOWAPI.GetItemInfo;
+local GetItemInfoInstant = app.WOWAPI.GetItemInfoInstant;
 local GetCoinTextureString = app.WOWAPI.GetCoinTextureString;
 
 -- Global locals
@@ -304,8 +305,8 @@ local function ParseAboveVendorCommand(self, cmd)
 		self:Update(true);
 	end
 end
--- Items which aren't in the item cache yet have no vendor price, so the Maximum Above Vendor Price can't be
--- applied to them until they load: the window refreshes once they have.
+-- Items which aren't in the item cache yet have no vendor price, so the Maximum Above Vendor Price and Hide Overpriced
+-- Vendor Items can't be applied to them until they load: the window refreshes once they have.
 local AuctionsWindow;
 -- Each item is only waited for once: items the game can't load (it answers with success = false, or loads them
 -- without a vendor price) would otherwise queue a refresh on every Update and keep the window refreshing forever.
@@ -334,19 +335,96 @@ VendorPriceFrame:SetScript("OnEvent", function(_, _, itemID, success)
 		AuctionsWindow:Update(true);
 	end);
 end);
--- Returns the highest buyout allowed for an item, from both the Maximum Price and the
--- Maximum Above Vendor Price, and whether that limit is known. Items without a vendor price count their full price.
+
+-- Hide Overpriced Vendor Items: whether to leave out auctions which cost more than the vendor who sells the item
+local HideOverpricedVendorItems;
+-- The price of an item which that vendor sells for gold: ATT's own cost where it has one, true where the price has to be
+-- estimated, or false when no vendor sells it to this character. Remembered for each item until the option is toggled.
+local SoldByVendor = {};
+-- Whether any player can walk up to a vendor and buy the given source of an item for nothing but gold.
+-- Limited stock, reputation and PvP requirements, other currencies, removed or inactive content and the vendors of the
+-- other faction don't count: the Auction House can be the only way to get those.
+local function IsGoldVendorSource(source)
+	local cost = source.cost;
+	if cost and type(cost) ~= "number" then return false; end
+	if source.isLimited then return false; end
+	local HeaderConstants, Filters = app.HeaderConstants, app.Modules.Filter.Filters;
+	local VENDORS, COMMON_VENDOR_ITEMS = rawget(HeaderConstants, "VENDORS"), rawget(HeaderConstants, "COMMON_VENDOR_ITEMS");
+	local sold, headerID;
+	local group = source;
+	while group do
+		if group.u or group.minReputation or group.pvp or not Filters.Phase(group) or not Filters.Event(group) then return false; end
+		if group ~= source then
+			if not Filters.Race(group) then return false; end
+			if not sold then
+				-- (what is listed below another item, a currency or a quest isn't sold by the vendor itself)
+				if group.itemID or group.currencyID or group.questID then return false; end
+				headerID = group.headerID;
+				sold = headerID and (headerID == VENDORS or headerID == COMMON_VENDOR_ITEMS);
+			end
+		end
+		group = group.sourceParent or group.parent;
+	end
+	return sold and true or false;
+end
+local function GetSoldByVendor(itemID)
+	local sold = SoldByVendor[itemID];
+	if sold == nil then
+		sold = false;
+		local sources = app.SearchForField("itemID", itemID);
+		if sources then
+			for i=1,#sources do
+				local source = sources[i];
+				if IsGoldVendorSource(source) then
+					local cost = source.cost;
+					if cost then
+						-- the cheapest vendor counts
+						sold = type(sold) == "number" and math_min(sold, cost) or cost;
+					elseif not sold then
+						sold = true;
+					end
+				end
+			end
+		end
+		SoldByVendor[itemID] = sold;
+	end
+	return sold;
+end
+-- The game only tells addons what a vendor pays for an item. In its item data the price vendors charge is 5 times that for
+-- weapons and armor, and 4 times for nearly everything else. Recipes and jewelry, shirts and tabards (armor as well) come
+-- with either, so they use the higher one: that shows an auction which costs a little more, but never hides a cheaper one.
+-- The game rounds the sell price down, which the extra copper makes up for.
+local ITEM_CLASS_WEAPON, ITEM_CLASS_ARMOR, ITEM_CLASS_RECIPE = 2, 4, 9;
+local function EstimateVendorCost(itemID, sellPrice)
+	-- Without a sell price there is nothing to estimate from
+	if sellPrice <= 0 then return GoldCap; end
+	local classID = select(6, GetItemInfoInstant(itemID));
+	local multiplier = (classID == ITEM_CLASS_WEAPON or classID == ITEM_CLASS_ARMOR or classID == ITEM_CLASS_RECIPE) and 5 or 4;
+	return (sellPrice + 1) * multiplier - 1;
+end
+-- Returns the highest buyout allowed for an item, from the Maximum Price, the Maximum Above Vendor Price and Hide
+-- Overpriced Vendor Items, and whether that limit is known. Items without a vendor price count their full price.
 local function GetMaximumPriceForItem(itemID)
-	if MaximumAboveVendor >= GoldCap or not itemID then return MaximumPrice, true; end
+	if not itemID then return MaximumPrice, true; end
+	local sold = HideOverpricedVendorItems and GetSoldByVendor(itemID);
+	local maxPrice = MaximumPrice;
+	if type(sold) == "number" then
+		maxPrice = math_min(maxPrice, sold);
+		sold = nil;
+	end
+	if MaximumAboveVendor >= GoldCap and not sold then return maxPrice, true; end
 	local vendorPrice = GetVendorPrice(itemID);
 	if not vendorPrice then
 		if not RequestedVendorPrices[itemID] then
 			RequestedVendorPrices[itemID] = true;
 			PendingVendorPrices[itemID] = true;
 		end
-		return math_min(MaximumPrice, MaximumAboveVendor), false;
+		-- Nothing may be bought before the vendor's price is known, unless the game can't load the item
+		if sold and PendingVendorPrices[itemID] then return 0, false; end
+		return math_min(maxPrice, MaximumAboveVendor), false;
 	end
-	return math_min(MaximumPrice, vendorPrice + MaximumAboveVendor), true;
+	if sold then maxPrice = math_min(maxPrice, EstimateVendorCost(itemID, vendorPrice)); end
+	return math_min(maxPrice, vendorPrice + MaximumAboveVendor), true;
 end
 
 -- Buy All
@@ -820,7 +898,7 @@ if BuyAllBackend then
 	-- Fills the queue with the missing appearances the Appearances list shows: the same price limits and filters,
 	-- checked here instead of using the rows' visibility, which is only right once the window refreshed
 	-- (like in UpdateGroup, an item which is needed as a cost isn't filtered).
-	-- Returns how many candidates still wait for their vendor price, which the Maximum Above Vendor Price needs.
+	-- Returns how many candidates still wait for their vendor price, which the vendor price options need.
 	local function BuildQueue(group)
 		wipe(queue);
 		local seen, pending = {}, 0;
@@ -1354,6 +1432,23 @@ app:CreateWindow("Auctions", {
 						return app.AlwaysShowUpdate(data);
 					end,
 				}),
+				app.CreateRawText(rawget(L, "AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS") or "Hide Overpriced Vendor Items", {
+					icon = 133784,
+					description = rawget(L, "AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC")
+						or "Hide auctions of items a vendor sells for gold when they cost more than at the vendor. Buy All skips them too.\n\nThe vendor's price is estimated from the item's sell price. Items with limited stock or other requirements, such as reputation, stay listed.",
+					SortPriority = 1.7,
+					OnClick = function(row, button)
+						HideOverpricedVendorItems = not HideOverpricedVendorItems or nil;
+						wipe(SoldByVendor);
+						self:Update(true);
+						return true;
+					end,
+					OnUpdate = function(data)
+						data.trackable = HideOverpricedVendorItems;
+						data.saved = HideOverpricedVendorItems;
+						return app.AlwaysShowUpdate(data);
+					end,
+				}),
 				app.CreateRawText(L.ACHIEVEMENT, {	-- Achievements
 					Metas = { "Achievement", "AchievementCriteria" },
 					icon = app.asset("Category_Achievements"),
@@ -1680,11 +1775,13 @@ app:CreateWindow("Auctions", {
 			ParseCommand(self, settings.LastCmd, true);
 		end
 		MaximumAboveVendor = settings.MaximumAboveVendor or GoldCap;
+		HideOverpricedVendorItems = settings.HideOverpricedVendorItems or nil;
 	end,
 	OnSave = function(self, settings)
 		settings.LastCmd = LastCmd;
 		-- Saved in copper, 0 included; no limit is saved as nothing
 		settings.MaximumAboveVendor = MaximumAboveVendor < GoldCap and MaximumAboveVendor or nil;
+		settings.HideOverpricedVendorItems = HideOverpricedVendorItems;
 	end,
 	OnRebuild = function(self)
 		self:UpdatePosition();

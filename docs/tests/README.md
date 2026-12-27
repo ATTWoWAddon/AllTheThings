@@ -148,6 +148,7 @@ index.
 | [quest-chain-starters.lua](../../tests/quest-chain-starters.lua) | [Quest Chain][quests] includes starter items and the quests needed to obtain them across layouts. |
 | [quest-items.lua](../../tests/quest-items.lua) | The [quest item button](../../src/UI/Quest%20Items.lua) picks an available item for an objective and respects combat restrictions in the frame fixture. |
 | [warband-cache.lua](../../tests/warband-cache.lua) | [Warband scans](../../src/Modules/WarbandCache.lua) exclude repeatable, account-wide, and already attributed quests. |
+| [auction-vendor-prices.lua](../../tests/auction-vendor-prices.lua) | The [Auctions window](../../src/UI/Windows/Auctions.lua) applies its price limits, and Hide Overpriced Vendor Items only limits what a vendor sells to everyone for gold. |
 | [battle-pet-coords.lua](../../tests/battle-pet-coords.lua) | The [Battle Pets window][pet-window] combines coordinates from sources and NPCs without duplicates or changes to the source records. |
 | [battle-pet-progression.lua](../../tests/battle-pet-progression.lua) | [Pet collection rules][pets] apply Max Copies and Max Level & Rare settings. |
 | [retail-profession-ranks.lua](../../tests/retail-profession-ranks.lua) | The [Tradeskills window](../../src/UI/Windows/Retail/Tradeskills.lua) [schedules refreshes][callback] for personal ranks, ignores other players' views, and handles missing recipe APIs. |
