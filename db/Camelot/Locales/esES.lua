@@ -1728,6 +1728,7 @@ localize(ObjectNames, {
 	[3729] = "Brezospina",
 	[3730] = "Hierba cardenal",
 	[3737] = "Fisura burbujeante",
+	[3743] = "Planta de la fisura",
 	[3763] = "Filón de cobre",
 	[3764] = "Filón de estaño",
 	[3767] = "Emporio de Drizzlik",

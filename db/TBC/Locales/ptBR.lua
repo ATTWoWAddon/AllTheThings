@@ -1667,6 +1667,7 @@ localize(ObjectNames, {
 	[3729] = "Cravespinho",
 	[3730] = "Ervamossa",
 	[3737] = "Rachadura Borbulhante",
+	[3743] = "Planta da Fenda",
 	[3763] = "Veio de Cobre",
 	[3764] = "Veio de Estanho",
 	[3767] = "Empório de Drizzlik",

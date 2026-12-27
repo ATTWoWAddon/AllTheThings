@@ -1568,6 +1568,7 @@ localize(ObjectNames, {
 	[3640] = "Fungo Carico di Spore",
 	[3643] = "Vecchio Scrigno",
 	[3737] = "Fessura Ribollente",
+	[3743] = "Pianta della Fenditura",
 	[3972] = "RICERCATO",
 	[4072] = "Valvola di Controllo Principale",
 	[4141] = "Console di Comando",

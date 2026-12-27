@@ -447,6 +447,7 @@ localize(ObjectNames, {
 	[2743] = "Urna de piedra grabada",
 	[2867] = "Cajón de suministros de excavación",
 	[3642] = "Botín de Kolkar",
+	[3743] = "Planta de fisura",
 	[13359] = "Figurilla de gato",
 	[17282] = "Fardo de plantas",
 	[19015] = "Lágrima de Elune cubierta de hollín",

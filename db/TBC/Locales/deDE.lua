@@ -1667,6 +1667,7 @@ localize(ObjectNames, {
 	[3729] = "Wilddornrose",
 	[3730] = "Beulengras",
 	[3737] = "Blubbernder Felsspalt",
+	[3743] = "Felsspaltenpflanze",
 	[3763] = "Kupfervorkommen",
 	[3764] = "Zinnvorkommen",
 	[3767] = "Drizzliks Kaufhaus",

@@ -456,6 +456,7 @@ localize(ObjectNames, {
 	[2742] = "Cofre del Nidal",
 	[2743] = "Urna de piedra grabada",
 	[2867] = "Cajón de suministros de excavación",
+	[3743] = "Planta de fisura",
 	[13359] = "Figurilla de gato",
 	[17282] = "Fardo de plantas",
 	[19599] = "Tesoro de El Cubil del Espolón",

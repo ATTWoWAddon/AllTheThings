@@ -6166,6 +6166,8 @@ i(208772,{b=1,c={4},description="Head to Northwatch Hold. As you pass the main g
 r(424984)}}),
 i(208744,{b=1,c={9},coords=14130570800973,f=55,phase=1605,providers={{"i",208743},{"o",407312}},q=2,g={
 r(403936)}}),
+o(3743,{coords=14130556004270,description="Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",g={
+i(5066,{f=55,lvl=5,q=1})}}),
 o(3642,{coords={14130430002350,14130443003770,14130528004180},cost={{"i",5020,1}},description="Contains random low level greens.",providers={{"o",152608},{"o",152618}},g={
 i(208689,{b=1,c={11},f=54,lvl=20,phase=1605,q=2,g={
 r(410023)}}),

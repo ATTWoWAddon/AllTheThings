@@ -4171,6 +4171,13 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 			}),
 		}),
 		n(TREASURES, {
+			o(3743, {	-- Fissure Plant
+				description = "Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",
+				coord = { 55.9, 80.5, NORTHERN_BARRENS },
+				groups = {
+					i(5066),	-- Fissure Plant
+				},
+			}),
 			o(152608, {	-- Kolkar's Booty
 				coords = {
 					-- #if AFTER CATA

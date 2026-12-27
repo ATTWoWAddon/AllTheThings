@@ -11375,6 +11375,8 @@ n(3652,{coords=14130426006400,description="Inside the pool of water outside the 
 s(120458,5425,{f=6,loc=45,lvl=16,q=3}),
 s(120459,5426,{f=21,lvl=16,q=3})}})}),
 h(-56,{awp=30200,g={
+o(3743,{awp=40003,coords=14130559008050,description="Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",g={
+i(5066,{f=55,lvl=5,q=1})}}),
 o(152608,{awp=40003,coords=14130509007890,cost={{"i",5020,1}}}),
 o(152618,{awp=40003,coords=14130509007890,cost={{"i",5020,1}}}),
 o(202081,{coords={14130610001980,14130628002020,14130641002300,14130650002870},g={

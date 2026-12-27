@@ -1739,6 +1739,7 @@ localize(ObjectNames, {
 	[3729] = "Eglantine",
 	[3730] = "Doulourante",
 	[3737] = "Fissure bouillonnante",
+	[3743] = "Plante des crevasses",
 	[3763] = "Filon de cuivre",
 	[3764] = "Filon d'étain",
 	[3767] = "Marché de Drizzlik",
