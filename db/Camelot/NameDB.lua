@@ -3419,6 +3419,7 @@ L.QUEST_NAMES = {
 	[96341] = "Hyjal Armorcrafting: Gloves",
 	[96342] = "Hyjal Armorcrafting: Shoulders",
 	[96343] = "Hyjal Armorcrafting: Boots",
+	[96368] = "Hyjal Armorcrafting: All Slots",
 	[96396] = "Learned Flask of Natural Accuracy",
 	[96397] = "Learned Flask of Natural Aggression",
 	[96398] = "Learned Flask of Natural Precision",
