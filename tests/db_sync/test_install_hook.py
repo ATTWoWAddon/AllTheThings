@@ -120,11 +120,14 @@ class OfflineRepository(unittest.TestCase):
         return output
 
     def publish(self, sha, edition):
-        tag = self.assets / "db-2020-W53"
-        tag.mkdir(parents=True, exist_ok=True)
         # The two commits change edition.lua. The external version changes
         # common.lua, whose Git blob is shared, so Git permits switching.
-        files = {"common.lua": f"generated from {sha}\n".encode(), "edition.lua": edition}
+        self.publish_files(sha, {"common.lua": f"generated from {sha}\n".encode(), "edition.lua": edition})
+
+    def publish_files(self, sha, files):
+        # Build a complete offline Release for this fixture's commit date.
+        tag = self.assets / "db-2020-W53"
+        tag.mkdir(parents=True, exist_ok=True)
         prefix = f"db-{self.object_format}-{sha}"
         with zipfile.ZipFile(tag / (prefix + ".zip"), "w") as archive:
             for path, data in files.items():
@@ -133,8 +136,10 @@ class OfflineRepository(unittest.TestCase):
                             for path, data in files.items())
         (tag / (prefix + ".sha256")).write_bytes(manifest.encode())
 
-    def sync(self, *args):
-        client = native_client(self.repo / ".contrib/db-sync")
+    def sync(self, *args, installed=False):
+        # Use the stable launcher for tests of an existing installation.
+        directory = ".git/att-db-sync" if installed else ".contrib/db-sync"
+        client = native_client(self.repo / directory)
         return subprocess.run(
             [*client, *args], cwd=self.repo, env=self.env,
             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
@@ -203,7 +208,7 @@ class InstalledHookTests(OfflineRepository):
         # While still attached, reflog show HEAD can print the branch log.
         self.assertFalse(log.exists())
 
-    def check_rebase(self, backend, *, installed, reflogs=True, start="topic"):
+    def check_rebase(self, backend, *, installed, reflogs=True, start="topic", topic="topic"):
         # Replay a DB edit onto a different base. The internal checkout must
         # neither fetch that base's release nor restore the previous cache.
         stamp = self.sync_current_release()
@@ -218,8 +223,24 @@ class InstalledHookTests(OfflineRepository):
         common = self.repo / "db/common.lua"
         common.write_bytes(b"replayed edit\n")
         self.git("commit", "-qam", "edit a tracked DB file")
-        if start != "topic":
+        if start == "other":
+            self.git("switch", "-qc", "other", self.current)
+        elif start != "topic":
             self.git("switch", "-q", start)
+        if topic != "topic":
+            # A remote-tracking ref, a tag and a bare ID can all name the
+            # commit to replay. None needs a local branch at ORIG_HEAD.
+            tip = self.git("rev-parse", "topic")
+            self.git("branch", "-D", "topic")
+            if topic == "origin/topic":
+                self.git("update-ref", "refs/remotes/origin/topic", tip)
+            elif topic == "topic-tag":
+                self.git("tag", "-a", topic, "-m", "tagged topic", tip)
+            else:
+                self.assertEqual(topic, "commit")
+                self.assertFalse(self.git("for-each-ref", "--points-at=" + tip))
+                topic = tip
+            self.assertFalse(self.git("for-each-ref", "--points-at=" + tip, "refs/heads"))
         if not reflogs:
             self.disable_head_log()
         if installed:
@@ -250,16 +271,24 @@ class InstalledHookTests(OfflineRepository):
         # would dirty the tree and prevent Git from applying the topic.
         # With an explicit topic, the hook's old HEAD can be the target
         # or a third branch. ORIG_HEAD is the topic being replayed.
-        extra = ["topic"] if start != "topic" else []
+        extra = [topic] if start != "topic" else []
         self.git("rebase", backend, "integration", *extra)
-        self.assertEqual(self.git("branch", "--show-current"), "topic")
+        self.assertEqual(self.git("branch", "--show-current"), "topic" if topic == "topic" else "")
         self.assertEqual(self.git("rev-parse", "HEAD^"), target)
         self.assertEqual(common.read_bytes(), b"replayed edit\n")
         self.assertFalse(self.requests.exists())
         self.assertEqual((stamp.read_bytes(), self.cached_pair(stamp)), before)
         self.assertEqual(self.git("status", "--porcelain"), "")
         self.git("switch", "-q", "--detach", self.current)
-        self.assertTrue(self.requests.exists())
+        if not reflogs:
+            # With the old ORIG_HEAD still present this clean detached
+            # checkout also fits a raw-ID rebase. Warn, then resume on a
+            # branch checkout with the same commit and the same ORIG_HEAD.
+            self.assertIn("manually", self.checkout_log)
+            self.assertFalse(self.requests.exists())
+            self.assertEqual((stamp.read_bytes(), self.cached_pair(stamp)), before)
+            self.git("switch", "-qc", "after-rebase", self.current)
+        self.assertTrue(self.requests.exists(), self.checkout_log)
         self.assert_installed_release(self.repo, self.current)
 
     def test_installed_hook_skips_merge_rebase(self):
@@ -275,7 +304,7 @@ class InstalledHookTests(OfflineRepository):
         self.check_rebase("--apply", installed=False)
 
     def test_upgraded_hook_resumes_after_apply_without_reflogs(self):
-        # ORIG_HEAD survives the rebase. It must not suppress a later switch.
+        # A surviving ORIG_HEAD must not suppress the next branch checkout.
         self.check_rebase("--apply", installed=True, reflogs=False)
 
     def test_checked_in_hook_resumes_after_apply_without_reflogs(self):
@@ -289,8 +318,64 @@ class InstalledHookTests(OfflineRepository):
 
     def test_apply_from_a_third_branch_without_reflogs(self):
         # Neither checkout argument identifies the branch being replayed.
-        self.git("branch", "other", self.current)
         self.check_rebase("--apply", installed=False, reflogs=False, start="other")
+
+    def test_remote_topic_without_reflogs(self):
+        self.check_rebase("--apply", installed=False, reflogs=False, start="other", topic="origin/topic")
+
+    def test_tagged_topic_without_reflogs(self):
+        self.check_rebase("--apply", installed=True, reflogs=False, start="other", topic="topic-tag")
+
+    def test_unreferenced_topic_without_reflogs(self):
+        self.check_rebase("--apply", installed=True, reflogs=False, start="other", topic="commit")
+
+    def check_manual_sync_after_quit(self, backend):
+        # Stop before the first commit. Quitting removes Git's rebase
+        # directory but leaves the temporary checkout as the last HEAD log.
+        self.git("switch", "-qc", "target")
+        notes = self.repo / "notes.txt"
+        notes.write_bytes(b"base edit\n")
+        self.git("add", "notes.txt")
+        self.git("commit", "-qm", "edit on target")
+        target = self.git("rev-parse", "HEAD")
+        self.publish(target, b"current\n")
+        self.git("switch", "-qc", "topic", self.current)
+        notes.write_bytes(b"topic edit\n")
+        self.git("add", "notes.txt")
+        self.git("commit", "-qm", "conflicting edit")
+        self.assertEqual(self.install().returncode, 0)
+        if backend == "--interactive":
+            # Git appends the todo filename to the editor command. Replace
+            # its contents with one break so HEAD never advances.
+            self.env["GIT_SEQUENCE_EDITOR"] = "echo break >"
+            self.git("rebase", backend, "target")
+        else:
+            with self.assertRaises(subprocess.CalledProcessError):
+                self.git("rebase", backend, "target")
+            self.assertIn("notes.txt", self.git("ls-files", "--unmerged"))
+        self.assertEqual(self.git("rev-parse", "HEAD"), target)
+        # A manual auto sync must still leave an active rebase alone.
+        self.assertEqual(self.sync(installed=True).returncode, 0)
+        self.assertFalse(self.requests.exists())
+        self.assertFalse((self.repo / ".git/att-db-sync.json").exists())
+        self.git("rebase", "--quit")
+        self.git("restore", "--source=HEAD", "--staged", "--worktree", "--", "notes.txt")
+        self.assertEqual(self.git("status", "--porcelain"), "")
+        self.assertIn(" (start): checkout ", self.git("reflog", "show", "-1", "--format=%gs", "HEAD"))
+        # No explicit source or new checkout is needed for recovery.
+        result = self.sync(installed=True)
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertTrue(self.requests.exists(), result.stdout)
+        self.assert_installed_release(self.repo, target)
+
+    def test_manual_sync_after_quitting_apply(self):
+        self.check_manual_sync_after_quit("--apply")
+
+    def test_manual_sync_after_quitting_merge(self):
+        self.check_manual_sync_after_quit("--merge")
+
+    def test_manual_sync_after_quitting_at_first_break(self):
+        self.check_manual_sync_after_quit("--interactive")
 
     def test_new_worktree_syncs_without_reflogs(self):
         # Git can set ORIG_HEAD before the first checkout. Its all-zero
@@ -300,6 +385,14 @@ class InstalledHookTests(OfflineRepository):
         linked = self.base / "fresh worktree"
         self.git("worktree", "add", "-q", "--detach", str(linked), self.current)
         self.assert_installed_release(linked, self.current)
+
+    def test_clean_detached_switch_without_reflogs_or_orig_head(self):
+        # A normal first switch has no saved rebase tip. An empty HEAD log
+        # alone must not suppress the historical commit's Release.
+        self.disable_head_log()
+        self.git("update-ref", "-d", "ORIG_HEAD")
+        self.checkout_historical_release()
+        self.assertNotIn("No HEAD reflog", self.checkout_log)
 
     def test_detached_switch_after_up_to_date_pull_without_reflogs(self):
         # A no-op pull leaves ORIG_HEAD equal to the hook's old HEAD. Git
@@ -314,6 +407,33 @@ class InstalledHookTests(OfflineRepository):
         self.assertTrue(self.requests.exists(), self.checkout_log)
         self.assert_installed_release(self.repo, self.old)
         self.assertEqual((self.repo / "db/edition.lua").read_bytes(), b"legacy\n")
+
+    def test_untracked_release_file_after_pull_without_reflogs(self):
+        # A rebase can start with an untracked file. A Release that adds
+        # only an extra file must not bypass the guard on that evidence.
+        self.disable_head_log()
+        self.assertEqual(self.install().returncode, 0)
+        self.publish_files(self.current, {
+            "common.lua": b"tracked common\n", "edition.lua": b"current\n", "extra.lua": b"extra\n",
+        })
+        result = self.sync("--source", "release")
+        self.assertEqual(result.returncode, 0, result.stdout)
+        stamp = self.repo / ".git/att-db-sync.json"
+        before = stamp.read_bytes(), self.cached_pair(stamp)
+        self.git("pull", "--ff-only")
+        self.requests.unlink()
+        self.git("switch", "-q", "--detach", self.old)
+        extra = self.repo / "db/extra.lua"
+        self.assertIn("manually", self.checkout_log)
+        self.assertEqual(extra.read_bytes(), b"extra\n")
+        self.assertFalse(self.requests.exists())
+        self.assertEqual((stamp.read_bytes(), self.cached_pair(stamp)), before)
+
+        # The installed client is still available on a historical checkout.
+        result = self.sync(installed=True)
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assert_installed_release(self.repo, self.old)
+        self.assertFalse(extra.exists())
 
     def test_ambiguous_checkout_warns_and_allows_manual_sync_without_reflogs(self):
         # Exercise the native entry point directly, including PowerShell

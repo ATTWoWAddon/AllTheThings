@@ -61,9 +61,20 @@ hook 和用戶端安裝在共用的 Git 目錄，因此切換到同步工具推�
 
 **執行 rebase 前**，請先用 `--update-hook` 更新既有安裝。若已安裝的 DB 與 Git 不同，請先保存修改，再執行 `--source repo`。執行 `git rebase --merge` 或 `git rebase --apply` 時，自動同步會略過暫時的 checkout，不會下載 DB、還原快取或改寫同步紀錄。部分複製的儲存庫仍可能需要由 Git 取得缺少的物件。rebase 結束後，請等新建置可用再執行用戶端。
 
-沒有 HEAD reflog 時，即使從其他分支執行 `git rebase --apply target topic`，開始時的暫時 checkout 也可能和一般切換到乾淨的 detached HEAD 看起來一樣。若 hook 顯示 `No HEAD reflog`，它會保留 DB、快取和同步紀錄。請等 Git 完成後，不帶參數執行已安裝的用戶端。若 `git pull --ff-only` 顯示已是最新版，之後切換提交時仍留有上一份 Release 的檔案，用戶端會照常檢查目標建置並保護本機修改。新 worktree 在第一次 checkout 時就能同步。
+沒有 HEAD reflog 時，若 `ORIG_HEAD` 仍有紀錄，切換到乾淨的 detached HEAD 可能和 `git rebase --apply target topic` 的起始動作相同。待重播的來源可以是本機分支、遠端分支、標籤或提交 ID。無法判別時，hook 會顯示 `No HEAD reflog`，並保留 DB、快取和同步紀錄。rebase 結束後，或是 `git pull --ff-only` 顯示已是最新版且上一份 Release 只留下未追蹤檔案時，也可能遇到這個提示。切換到分支、新建 worktree 或切換時帶入已追蹤的 DB 變更，仍會照常同步並保護本機修改。
 
 如果稀疏 worktree 的索引排除了整個 `db/`，自動同步也會略過。手動刪除的檔案仍視為本機修改。要納入 DB，請執行 `git sparse-checkout add db`，再執行用戶端。
+
+### Rebase 後手動同步
+
+若收到 hook 提示，請等 Git 完成。執行 `git rebase --quit` 後，請先處理剩餘的衝突，再從 worktree 根目錄不帶參數執行已安裝的用戶端。即使切到還沒有這套工具的舊提交，也能使用以下指令。用戶端會略過進行中的 rebase，退出後則會忽略先前的 reflog 訊息。
+
+| Shell | 執行已安裝的用戶端 |
+| --- | --- |
+| Bash 或 zsh | `"$(git rev-parse --git-common-dir)/att-db-sync/sync-db.sh"` |
+| Windows PowerShell | `& (Join-Path (git rev-parse --git-common-dir) 'att-db-sync\sync-db.cmd')` |
+
+### 切換 DB 來源
 
 公開 Release 可免登入下載。從 Actions 下載時，需先登入 GitHub CLI（`gh`）。要切換來源，直接執行對應的指令即可。用戶端會在替換前檢查已安裝的檔案。若工具提示有本機修改，請先保存。工具不會安裝 `post-merge` 或 `post-rewrite`。在本機執行 `git commit` 會保留目前的 DB。切回尚未推送的提交時，可能會沿用上次的下載。若要使用該提交追蹤的檔案，請指定 `--source repo`。執行 push、pull、merge、rebase 或 amend 後，請等對應提交的建置版本可用時再手動同步。[更多同步選項](../.contrib/db-sync/README.md)
 
@@ -88,7 +99,7 @@ Actions 同步使用 **Parser Distribution** 的套件。舊版建置必須有�
 
 ## 在本機確認安裝結果
 
-離線測試會用兩種 rebase 後端重播修改 DB 的提交，在停用 reflog 且 pull 沒有更新後切換提交，並確認明確指定的預覽不會取代快取中的建置。
+離線測試會用兩種 rebase 後端重播修改 DB 的提交、檢查退出後的手動同步、在停用 reflog 且 pull 沒有更新後切換提交，並確認明確指定的預覽不會取代快取中的建置。
 
 在獨立的測試用 clone 中先執行 `--source repo`，確認 `git status --short -- db` 沒有輸出。接著在已有公開建置的提交執行 `--source release`，再重複一次這兩個步驟。`channel` 欄位位於 `att-db-sync.json`，應在 `repo` 和 `release` 之間交替。`commit` 欄位應始終與 `git rev-parse HEAD` 一致。[本機測試案例](../.contrib/db-sync/README.md#local-test-cases)提供 PowerShell 和 Bash 範例、本機修改保護檢查與選用的離線測試。
 

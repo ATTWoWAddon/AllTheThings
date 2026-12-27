@@ -94,17 +94,32 @@ the temporary checkout. It does not download a DB, restore the cache or
 rewrite the sync record. Git itself may still need missing objects in a
 partial clone. After the rebase, run the client when the new build is ready.
 
-Without a HEAD reflog, a clean detached checkout can look like the start of
-`git rebase --apply target topic`, even from another branch. If the hook
-prints `No HEAD reflog`, it leaves the DB, cache and sync record alone.
-Wait for Git to finish and run the installed client without arguments.
-After an up-to-date `git pull --ff-only`, a switch that retains files from
-the previous Release still checks for the destination build and protects
-local edits. A new worktree can sync on its first checkout.
+Without a HEAD reflog, a clean detached checkout with `ORIG_HEAD` can look
+like the start of `git rebase --apply target topic`. The topic may be a
+local branch, a remote branch, a tag or a commit ID. The hook prints
+`No HEAD reflog` and leaves the DB, cache and sync record alone when it
+cannot tell. This can also happen after a completed rebase or an up-to-date
+`git pull --ff-only` if only untracked files remain from a previous Release.
+Branch checkouts, new worktrees and switches carrying tracked DB changes
+still use normal sync and edit protection.
 
 Automatic sync also skips a sparse worktree when the index excludes all of
 `db/`. Manually deleted files still count as local changes. To include the DB,
 run `git sparse-checkout add db` and then run the client.
+
+### Manual sync after a rebase
+
+If the hook warned you, wait for Git to finish. After `git rebase --quit`,
+clear any remaining conflicts. Run the installed client without arguments
+from the worktree root, even on commits that predate the tools. It skips
+an active rebase and ignores stale reflog messages after you quit.
+
+| Shell | Run the installed client |
+| --- | --- |
+| Bash or zsh | `"$(git rev-parse --git-common-dir)/att-db-sync/sync-db.sh"` |
+| Windows PowerShell | `& (Join-Path (git rev-parse --git-common-dir) 'att-db-sync\sync-db.cmd')` |
+
+### Switching DB sources
 
 Public Releases are available without signing in. Actions downloads require
 an authenticated GitHub CLI (`gh`). To change sources, run the desired command
@@ -171,9 +186,9 @@ both commands. The `channel` field in `att-db-sync.json` should alternate betwee
 `repo` and `release`. The `commit` field should always match `git rev-parse HEAD`.
 The [local tests](../.contrib/db-sync/README.md#local-test-cases) include
 PowerShell and Bash examples, a local edit check and optional offline tests.
-The offline tests replay a DB edit with each rebase backend, switch commits
-after a no-op pull with reflogs disabled and verify that an explicitly
-selected preview cannot replace the cached build.
+The offline tests replay a DB edit with each rebase backend, check manual
+sync after quitting, switch commits after a no-op pull with reflogs disabled
+and verify that an explicitly selected preview cannot replace the cached build.
 
 To check offline recovery, restore `--source repo` after a successful download.
 Disconnect the test clone from the network and run the client without

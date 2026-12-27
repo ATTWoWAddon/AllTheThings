@@ -160,10 +160,15 @@ installed DB differs from Git, save local edits and run **Return to Git**
 before rebasing. Afterward, use **Sync now** when the new commit has a build.
 Automatic sync also skips a sparse worktree that excludes all of `db/`.
 
-Without a HEAD reflog, Git can make a clean detached checkout look like the
-start of a rebase. If the hook prints `No HEAD reflog`, wait for Git to
-finish and use **Sync now**. A switch that carries over files from a previous
-Release still checks for the destination DB, even after an up-to-date pull.
+Without a HEAD reflog, a clean detached checkout can look like the start of
+a rebase, even when replaying a remote branch, tag or commit ID. If you see
+`No HEAD reflog`, wait for Git to finish and use **Sync now**. This also
+applies if the previous Release left only untracked files. Switching to a
+branch still syncs automatically.
+
+After `git rebase --quit`, clear any remaining conflicts and use **Sync now**.
+The last reflog entry may still say the rebase started. It no longer blocks
+a manual sync. For older commits, use the [installed launcher](docs/db-checkout-sync.md#manual-sync-after-a-rebase).
 
 **Updating an existing hook?** A new DB alone needs no reinstall. Pulling
 changes leaves the installed copy in place. Run `--check-hook` from a
@@ -194,9 +199,9 @@ or omit `--run-id` to look for an eligible Actions build.
 - **Repeat a switch.** Run the step 3 block again without `--force`. The
   Git copy should be clean again and the final record should show `release`.
 - **Check rebase and preview handling.** The [offline regression tests](.contrib/db-sync/README.md#f-run-the-optional-offline-regression-tests)
-  replay a DB edit with both rebase backends, switch commits after a no-op
-  pull with reflogs disabled and check that an explicit preview never
-  replaces the last eligible download.
+  replay a DB edit, test manual sync after `git rebase --quit`, switch commits
+  after a no-op pull with reflogs disabled and check that an explicit preview
+  never replaces the last eligible download.
 - **Test a client update.** After installation, run `--check-hook`,
   `--update-hook` and `--check-hook` from the same copy. All three should
   succeed without downloading a DB or displacing a backup. To exercise two

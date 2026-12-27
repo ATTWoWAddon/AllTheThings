@@ -367,10 +367,11 @@ command covers upgrades, legacy clients, interrupted writes, damaged backups,
 custom hooks and independent worktree caches. The hook tests also rebase a
 DB edit with `--merge` and `--apply`, including after upgrading an old client.
 They expect no download, cache restore or record change during replay.
-With the HEAD reflog disabled, they also start `git rebase --apply target topic`
-from the target and a third branch. After an up-to-date `git pull --ff-only`,
-a detached switch must replace any files left from the previous Release and
-record the destination commit. A new worktree must sync on its first checkout.
+With the HEAD reflog disabled, the tests replay local and remote branches,
+tags and unreferenced commits. They also quit on the first conflict or an
+interactive break and verify manual sync on the same checkout. After an
+up-to-date pull they test both tracked changes and an untracked file from
+the previous Release. A new worktree must sync on its first checkout.
 The third command tests pinned previews, retrying a failed fork download
 and rejecting push drift before a Release exists. It substitutes a local
 GitHub CLI fixture. The fourth command runs the full suite.
@@ -488,16 +489,20 @@ with `--update-hook` first. If an external DB already differs from Git, save
 edits and restore it with `--source repo` before starting. This guard covers
 the DB client. A partial clone can still fetch Git objects needed for replay.
 
-Without a HEAD reflog, `git rebase --apply target topic` can run the hook
-before Git creates its rebase state directory. `ORIG_HEAD` records the topic,
-which can differ from the branch where you started. An up-to-date
-`git pull --ff-only` can also leave `ORIG_HEAD` set. If a switch carries
-over generated DB changes, the client checks the destination build and
-protects local edits as usual. A new worktree can sync immediately.
+`git rebase --apply target topic` can call the hook before Git creates its
+state directory. Only the hook checks the last HEAD reflog message. A
+manual auto sync still skips an active rebase. After `git rebase --quit`,
+resolve any remaining conflicts and run the installed client without
+arguments. A stale start message cannot block that command.
 
-For a clean detached checkout that could be a rebase, the hook prints
-`No HEAD reflog` and leaves the DB, cache and sync record alone. Wait for
-Git to finish, then run the installed client without arguments to sync.
+Without a HEAD reflog, `ORIG_HEAD` may name a remote tip, a tagged commit
+or a commit with no refs at all. It can also survive a completed rebase
+or an up-to-date `git pull --ff-only`. If the tracked DB is clean and Git
+detaches HEAD with `ORIG_HEAD` present, the hook prints `No HEAD reflog`
+and leaves the DB, cache and sync record untouched. Untracked files alone
+cannot rule out a rebase. Wait for Git to finish and [sync manually](../../docs/db-checkout-sync.md#manual-sync-after-a-rebase).
+Branch checkouts, new worktrees and switches that carry tracked DB changes
+still use the normal verification and edit protection.
 
 Automatic sync also leaves a sparse worktree alone if Git marks every DB
 entry as excluded. A manually deleted file still triggers edit protection.

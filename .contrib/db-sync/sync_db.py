@@ -1107,31 +1107,33 @@ def parse_args() -> argparse.Namespace:
     return arguments
 
 
-def possible_apply_checkout(root: Path) -> bool:
-    """Keep a clean detached checkout intact if --apply may be about to replay."""
-    # Only the hook passes the old HEAD. Manual sync must remain available.
-    # A new worktree can have ORIG_HEAD, but its old ID is all zeros.
+def skip_rebase_checkout(root: Path) -> bool:
+    """Guard the hook's temporary --apply checkout before rebase-apply exists."""
+    # Only the hook passes the old HEAD. Manual sync after --quit must
+    # ignore a stale start log. A new worktree has an all-zero old ID.
     old = os.environ.get("ATT_DB_CHECKOUT_FROM", "")
     if not old.strip("0") or git(root, "symbolic-ref", "-q", "HEAD", check=False):
         return False
-    original = git(root, "rev-parse", "--verify", "-q", "ORIG_HEAD", check=False)
-    if not original:
+    subject = git(
+        root, "reflog", "show", "-1", "--format=%gs", "--no-show-signature", "--no-notes", "HEAD", check=False
+    )
+    if subject:
+        return " (start): checkout " in subject
+    # ORIG_HEAD can name a remote tip, a tag's commit or an unreferenced
+    # ID, independent of the previous HEAD and all local branches.
+    if not git(root, "rev-parse", "--verify", "-q", "ORIG_HEAD", check=False):
         return False
-    # Rebase starts clean. After a no-op pull, a switch can retain files
-    # from a previous Release. Let normal sync verify them and protect edits.
+    # Replay starts clean. Only exit 1 proves tracked DB changes survived
+    # an ordinary switch. Untracked files can survive a rebase too.
     diff = run(["git", "--no-optional-locks", "diff", "--quiet", "--no-ext-diff",
                 "--ignore-submodules=all", "--", "db"], root, check=False)
-    if diff.returncode:
-        return diff.returncode != 1  # An error does not prove this is a normal switch.
-    # With an explicit topic, ORIG_HEAD need not match either checkout
-    # argument. Its local branch still points at the old tip during replay.
-    if old in (original, git(root, "rev-parse", "HEAD")):
-        return True
-    branch = run(
-        ["git", "for-each-ref", "--count=1", "--format=%(refname)", f"--points-at={original}", "refs/heads"],
-        root, check=False,
+    if diff.returncode == 1:
+        return False
+    print(
+        "db sync: No HEAD reflog. This may be a rebase. Skipping automatic DB sync.\n"
+        "Run sync_db.py manually after checkout or rebase.", file=sys.stderr,
     )
-    return branch.returncode != 0 or bool(branch.stdout.strip())
+    return True
 
 
 def skip_automatic_sync(root: Path) -> bool:
@@ -1139,17 +1141,7 @@ def skip_automatic_sync(root: Path) -> bool:
     directory = Path(git(root, "rev-parse", "--absolute-git-dir"))
     if any((directory / name).is_dir() for name in ("rebase-merge", "rebase-apply")):
         return True
-    # With --apply the hook may run before Git creates rebase-apply.
-    subject = git(
-        root, "reflog", "show", "-1", "--format=%gs", "--no-show-signature", "--no-notes", "HEAD", check=False
-    )
-    if " (start): checkout " in subject:
-        return True
-    if not subject and possible_apply_checkout(root):
-        print(
-            "db sync: No HEAD reflog. This may be a rebase. Skipping automatic DB sync.\n"
-            "Run sync_db.py manually after checkout or rebase.", file=sys.stderr,
-        )
+    if skip_rebase_checkout(root):
         return True
     if git(root, "config", "--bool", "core.sparseCheckout", check=False) != "true":
         return False

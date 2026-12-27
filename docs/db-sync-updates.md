@@ -109,11 +109,12 @@ time. A single rename switches both selections after verification. In-flight
 syncs can finish using their original directory. Installing the same copy
 again keeps the rollback target.
 
-The `post-checkout` handler passes the previous Git commit to the client.
-Without a HEAD reflog, the client also checks the topic and tracked DB
-changes. If a clean detached checkout could be a rebase, the hook prints
-`No HEAD reflog` and skips sync. Wait for Git to finish and run the installed
-client without arguments. The manager replaces only a known stock handler,
+Only `post-checkout` uses the last HEAD reflog message to detect an early
+rebase checkout. Without that log, a clean detached checkout with
+`ORIG_HEAD` can be ambiguous even if no local branch points there.
+If the hook prints `No HEAD reflog`, wait for Git to finish and
+[sync manually](db-checkout-sync.md#manual-sync-after-a-rebase).
+The manager replaces only a known stock handler,
 restores the matching handler on rollback and preserves custom hooks.
 Use the reviewed tools from step 1 for both directions.
 
@@ -141,12 +142,22 @@ or change the sync record. A worktree excluding all of `db/` should also
 skip automatic sync. The next ordinary checkout that includes the DB should
 sync normally.
 
-With reflogs disabled in the test clone, run `git rebase --apply target topic`
-from the target and then repeat from a third branch with a fresh topic.
-Both runs should leave the DB cache and sync record unchanged. Separately,
-install a Release that differs from Git, run an up-to-date `git pull --ff-only`
-and switch to another published commit. Check the files and the recorded
-`commit` against that destination.
+Check these cases in a disposable clone after updating the client.
+
+- With reflogs disabled, run `git rebase --apply target topic` from the
+  target and a third branch. Repeat with a remote branch, tag or bare
+  commit ID that no local branch points to. Each replay should leave
+  the DB cache and sync record unchanged.
+- With reflogs enabled, stop at the first conflict or interactive break.
+  The client should skip auto sync while Git is rebasing. Run
+  `git rebase --quit`, clear any remaining conflicts and run the installed
+  client without arguments. It should sync even if the last log message
+  still says the rebase started.
+- Install a Release that changes tracked files, run an up-to-date
+  `git pull --ff-only` and switch to another published commit. Verify
+  the files and the recorded `commit` against that destination. If the
+  previous Release only added untracked files and the hook warned you,
+  sync manually before checking.
 
 After upgrading, refresh old Actions bundles with `--source actions` on a
 commit with a successful push or master backfill. Older bundle records

@@ -92,30 +92,28 @@ if [[ -n $hook_action ]]; then
 	exit 0
 fi
 
-# Without a HEAD log, --apply can look like a normal detached checkout.
-# Only a hook supplies the old HEAD. Manual sync must remain a way out.
-possible_apply_checkout() {
-	local from=${ATT_DB_CHECKOUT_FROM:-} original branches status=0
-	# A new worktree has an all-zero old ID and may already have ORIG_HEAD.
+# An --apply checkout can precede rebase-apply. Only the hook supplies the
+# previous HEAD. A manual sync after --quit must ignore the stale start log.
+skip_rebase_checkout() {
+	local from=${ATT_DB_CHECKOUT_FROM:-} subject status=0
+	# Git detaches for replay. New worktrees have an all-zero previous ID.
 	[[ $from == *[!0]* ]] || return 1
 	git symbolic-ref -q HEAD >/dev/null && return 1
-	original=$(git rev-parse --verify -q ORIG_HEAD) || return 1
-	# A rebase needs a clean index and worktree, even with --autostash.
-	# A pull can leave ORIG_HEAD set while a switch carries over generated
-	# files. Let normal sync verify those files and protect any user edits.
-	git --no-optional-locks diff --quiet --no-ext-diff --ignore-submodules=all -- db || status=$?
-	case $status in
-		0) ;;
-		1) return 1 ;;
-		*) return 0 ;;  # An error cannot prove this is a normal switch.
+	subject=$(git reflog show -1 --format=%gs --no-show-signature --no-notes HEAD 2>/dev/null) || subject=
+	case $subject in
+		*' (start): checkout '*) return 0 ;;
+		?*) return 1 ;;
 	esac
-	# ORIG_HEAD names the topic, not necessarily the branch we started on.
-	# A named topic still points at its original tip until replay finishes.
-	# Do not let a superseded tip suppress the next unrelated checkout.
-	if [[ $from != "$original" && $from != "$(git rev-parse HEAD)" ]]; then
-		branches=$(git for-each-ref --count=1 --format='%(refname)' --points-at="$original" refs/heads) || return 0
-		[[ -n $branches ]] || return 1
-	fi
+	# ORIG_HEAD can be a remote tip, a tag's commit or an unreferenced ID.
+	# Neither a local branch nor a match with the previous HEAD is required.
+	git rev-parse --verify -q ORIG_HEAD >/dev/null || return 1
+	# Replay starts clean. Only exit 1 proves tracked DB changes survived
+	# an ordinary switch, e.g. after a no-op pull. Untracked files can
+	# survive a rebase too. On error leave the checkout alone.
+	git --no-optional-locks diff --quiet --no-ext-diff --ignore-submodules=all -- db || status=$?
+	[[ $status != 1 ]] || return 1
+	printf '%s\n' 'db sync: No HEAD reflog. This may be a rebase. Skipping automatic DB sync.' \
+		'Run sync-db.sh or sync-db.cmd manually after checkout or rebase.' >&2
 	return 0
 }
 
@@ -123,22 +121,12 @@ possible_apply_checkout() {
 # here without arguments. Check the destination worktree before any download,
 # cache restore, stamp change or handoff to PowerShell on Git for Windows.
 skip_automatic_sync() (
-	local dir subject entries
+	local dir entries
 	export GIT_NO_LAZY_FETCH=1
 	dir=$(git rev-parse --absolute-git-dir) || exit 0
+	# The state directories protect both manual and hook-driven auto sync.
 	[[ ! -d $dir/rebase-merge && ! -d $dir/rebase-apply ]] || exit 0
-	# --apply can run post-checkout BEFORE creating rebase-apply. Its HEAD
-	# reflog already records the temporary checkout. Replaying a DB edit
-	# requires a clean tree even when a complete offline cache is available.
-	subject=$(git reflog show -1 --format=%gs --no-show-signature --no-notes HEAD 2>/dev/null) || subject=
-	case $subject in
-		*' (start): checkout '*) exit 0 ;;
-	esac
-	if [[ -z $subject ]] && possible_apply_checkout; then
-		printf '%s\n' 'db sync: No HEAD reflog. This may be a rebase. Skipping automatic DB sync.' \
-			'Run sync-db.sh or sync-db.cmd manually after checkout or rebase.' >&2
-		exit 0
-	fi
+	if skip_rebase_checkout; then exit 0; fi
 	[[ $(git config --bool core.sparseCheckout) == true ]] || exit 1
 	# S marks a skip-worktree entry, including a collapsed sparse directory.
 	# A manually deleted tracked file still has a regular index entry.

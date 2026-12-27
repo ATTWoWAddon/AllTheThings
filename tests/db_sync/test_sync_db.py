@@ -100,7 +100,16 @@ class SourceSwitchTests(unittest.TestCase):
         self.assertFalse(sync.skip_automatic_sync(self.root))
         with patch.dict(os.environ, GIT_REFLOG_ACTION="rebase (start): checkout master"):
             self.git("checkout", "-q", "--detach", self.sha)
-        self.assertTrue(sync.skip_automatic_sync(self.root))
+        with patch.dict(os.environ, ATT_DB_CHECKOUT_FROM=self.sha):
+            self.assertTrue(sync.skip_automatic_sync(self.root))
+        # After --quit the same log entry can remain without a rebase.
+        # A manual sync must only honor an actual state directory.
+        self.assertFalse(sync.skip_automatic_sync(self.root))
+        for name in ("rebase-merge", "rebase-apply"):
+            state = self.root / ".git" / name
+            state.mkdir()
+            self.assertTrue(sync.skip_automatic_sync(self.root))
+            state.rmdir()
         self.git("switch", "-qc", "regular-checkout")
         self.assertFalse(sync.skip_automatic_sync(self.root))
         self.git("sparse-checkout", "set", "--cone", "docs")
@@ -135,6 +144,22 @@ class SourceSwitchTests(unittest.TestCase):
         self.git("switch", "-q", "--detach", self.sha)
         with patch.dict(os.environ, ATT_DB_CHECKOUT_FROM=target):
             self.assertFalse(sync.skip_automatic_sync(self.root))
+
+    def test_python_hook_skips_unreferenced_topic_without_reflogs(self):
+        # A detached raw-ID replay can start from an unrelated third commit.
+        self.git("commit", "-qm", "target", "--allow-empty")
+        target = self.git("rev-parse", "HEAD")
+        self.git("commit", "-qm", "other", "--allow-empty")
+        other = self.git("rev-parse", "HEAD")
+        self.git("config", "core.logAllRefUpdates", "false")
+        (self.root / self.git("rev-parse", "--git-path", "logs/HEAD")).unlink(missing_ok=True)
+        self.git("switch", "-q", "--detach", target)
+        self.git("update-ref", "ORIG_HEAD", self.sha)
+        self.assertFalse(self.git("for-each-ref", "--points-at=" + self.sha))
+        with patch.dict(os.environ, ATT_DB_CHECKOUT_FROM=other), patch("sys.stderr", new=io.StringIO()) as log:
+            self.assertTrue(sync.skip_automatic_sync(self.root))
+            self.assertIn("manually", log.getvalue())
+        self.assertFalse(sync.skip_automatic_sync(self.root))
 
     def test_file_checkout_does_not_reinstall_an_external_db(self):
         hooks = self.root / "hooks"
