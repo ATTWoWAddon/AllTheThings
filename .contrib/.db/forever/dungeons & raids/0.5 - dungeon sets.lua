@@ -72,11 +72,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
 			cost = {
-				{ "i", 16714, 1 },	-- Wildheart Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Wildheart Bracers
+					cost = {{ "i", 16714, 1 }},	-- Wildheart Bracers
+				}),
 				i(226796),	-- Feralheart Wristguards
 				i(226788),	-- Feralheart Bands
 				i(226782),	-- Feralheart Bindings
@@ -96,13 +98,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
-			cost = {
-				{ "i", 16715, 1 },	-- Wildheart Boots
-				{ "i", 16719, 1 },	-- Wildheart Kilt
-				{ "i", 16718, 1 },	-- Wildheart Spaulders
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Wildheart Boots
+					cost = {{ "i", 16715, 1 }},	-- Wildheart Boots
+				}),
+				objective(2, {	-- 0/1 Wildheart Kilt
+					cost = {{ "i", 16719, 1 }},	-- Wildheart Kilt
+				}),
+				objective(3, {	-- 0/1 Wildheart Spaulders
+					cost = {{ "i", 16718, 1 }},	-- Wildheart Spaulders
+				}),
 				i(227359, {	-- Feline Boots, Legs, and Shoulders Set
 					i(226794),	-- Feralheart Walkers
 					i(226791),	-- Feralheart Trousers
@@ -146,12 +152,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
-			cost = {
-				{ "i", 16716, 1 },	-- Wildheart Belt
-				{ "i", 16717, 1 },	-- Wildheart Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Wildheart Belt
+					cost = {{ "i", 16716, 1 }},	-- Wildheart Belt
+				}),
+				objective(2, {	-- 0/1 Wildheart Gloves
+					cost = {{ "i", 16717, 1 }},	-- Wildheart Gloves
+				}),
 				i(227337, {	-- Feline Gloves and Belt Set
 					-- Feral DPS
 					i(226793),	-- Feralheart Fists
@@ -191,12 +199,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
-			cost = {
-				{ "i", 16720, 1 },	-- Wildheart Cowl
-				{ "i", 16706, 1 },	-- Wildheart Vest
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Wildheart Cowl
+					cost = {{ "i", 16720, 1 }},	-- Wildheart Cowl
+				}),
+				objective(2, {	-- 0/1 Wildheart Vest
+					cost = {{ "i", 16706, 1 }},	-- Wildheart Vest
+				}),
 				i(227383, {	-- Feline Helm and Chestpiece Set
 					-- Feral DPS
 					i(226792),	-- Feralheart Cap
@@ -265,11 +275,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
 			cost = {
-				{ "i", 16681, 1 },	-- Beaststalker's Bindings
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Beaststalker's Bindings
+					cost = {{ "i", 16681, 1 }},	-- Beaststalker's Bindings
+				}),
 				i(226885),	-- Beastmaster's Bindings
 			},
 		},
@@ -286,13 +298,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
-			cost = {
-				{ "i", 16675, 1 },	-- Beaststalker's Boots
-				{ "i", 16678, 1 },	-- Beaststalker's Pants
-				{ "i", 16679, 1 },	-- Beaststalker's Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Beaststalker's Boots
+					cost = {{ "i", 16675, 1 }},	-- Beaststalker's Boots
+				}),
+				objective(2, {	-- 0/1 Beaststalker's Pants
+					cost = {{ "i", 16678, 1 }},	-- Beaststalker's Pants
+				}),
+				objective(3, {	-- 0/1 Beaststalker's Mantle
+					cost = {{ "i", 16679, 1 }},	-- Beaststalker's Mantle
+				}),
 				i(227366, {	-- Pursuer's Boots, Legs, and Shoulders Set
 					-- Ranged DPS
 					i(226881),	-- Beastmaster's Treads
@@ -317,12 +333,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
-			cost = {
-				{ "i", 16680, 1 },	-- Beaststalker's Belt
-				{ "i", 16676, 1 },	-- Beaststalker's Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Beaststalker's Belt
+					cost = {{ "i", 16680, 1 }},	-- Beaststalker's Belt
+				}),
+				objective(2, {	-- 0/1 Beaststalker's Gloves
+					cost = {{ "i", 16676, 1 }},	-- Beaststalker's Gloves
+				}),
 				i(227341, {	-- Pursuer's Gloves and Belt Set
 					-- Ranged DPS
 					i(226883),	-- Beastmaster's Gauntlets
@@ -347,12 +365,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
-			cost = {
-				{ "i", 16677, 1 },	-- Beaststalker's Cap
-				{ "i", 16674, 1 },	-- Beaststalker's Tunic
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Beaststalker's Cap
+					cost = {{ "i", 16677, 1 }},	-- Beaststalker's Cap
+				}),
+				objective(2, {	-- 0/1 Beaststalker's Tunic
+					cost = {{ "i", 16674, 1 }},	-- Beaststalker's Tunic
+				}),
 				i(227388, {	-- Pursuer's Helm and Chestpiece Set
 					-- Ranged DPS
 					i(226887),	-- Beastmaster's Cap
@@ -406,11 +426,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
 			cost = {
-				{ "i", 16683, 1 },	-- Magister's Bindings
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Magister's Bindings
+					cost = {{ "i", 16683, 1 }},	-- Magister's Bindings
+				}),
 				i(226929),	-- Sorcerer's Bindings
 			},
 		},
@@ -427,13 +449,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
-			cost = {
-				{ "i", 16682, 1 },	-- Magister's Boots
-				{ "i", 16687, 1 },	-- Magister's Leggings
-				{ "i", 16689, 1 },	-- Magister's Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Magister's Boots
+					cost = {{ "i", 16682, 1 }},	-- Magister's Boots
+				}),
+				objective(2, {	-- 0/1 Magister's Leggings
+					cost = {{ "i", 16687, 1 }},	-- Magister's Leggings
+				}),
+				objective(3, {	-- 0/1 Magister's Mantle
+					cost = {{ "i", 16689, 1 }},	-- Magister's Mantle
+				}),
 				i(226931),	-- Sorcerer's Sandals
 				i(226933),	-- Sorcerer's Leggings
 				i(226936),	-- Sorcerer's Mantle
@@ -457,12 +483,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
-			cost = {
-				{ "i", 16685, 1 },	-- Magister's Belt
-				{ "i", 16684, 1 },	-- Magister's Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Magister's Belt
+					cost = {{ "i", 16685, 1 }},	-- Magister's Belt
+				}),
+				objective(2, {	-- 0/1 Magister's Gloves
+					cost = {{ "i", 16684, 1 }},	-- Magister's Gloves
+				}),
 				i(226934),	-- Sorcerer's Belt
 				i(226930),	-- Sorcerer's Gauntlets
 			},
@@ -484,12 +512,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
-			cost = {
-				{ "i", 16686, 1 },	-- Magister's Crown
-				{ "i", 16688, 1 },	-- Magister's Robes
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Magister's Crown
+					cost = {{ "i", 16686, 1 }},	-- Magister's Crown
+				}),
+				objective(2, {	-- 0/1 Magister's Robes
+					cost = {{ "i", 16688, 1 }},	-- Magister's Robes
+				}),
 				i(226935),	-- Sorcerer's Crown
 				i(226932),	-- Sorcerer's Robes
 			},
@@ -826,11 +856,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
 			cost = {
-				{ "i", 16697, 1 },	-- Devout Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Devout Bracers
+					cost = {{ "i", 16697, 1 }},	-- Devout Bracers
+				}),
 				i(226953),	-- Virtuous Wraps
 				i(226949),	-- Virtuous Bracers
 			},
@@ -849,13 +881,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
-			cost = {
-				{ "i", 16691, 1 },	-- Devout Sandals
-				{ "i", 16694, 1 },	-- Devout Skirt
-				{ "i", 16695, 1 },	-- Devout Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Devout Sandals
+					cost = {{ "i", 16691, 1 }},	-- Devout Sandals
+				}),
+				objective(2, {	-- 0/1 Devout Skirt
+					cost = {{ "i", 16694, 1 }},	-- Devout Skirt
+				}),
+				objective(3, {	-- 0/1 Devout Mantle
+					cost = {{ "i", 16695, 1 }},	-- Devout Mantle
+				}),
 				i(227371, {	-- Dawn Boots, Legs, and Shoulders Set
 					-- Healer
 					i(226952),	-- Virtuous Sandals
@@ -887,12 +923,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
-			cost = {
-				{ "i", 16696, 1 },	-- Devout Belt
-				{ "i", 16692, 1 },	-- Devout Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Devout Belt
+					cost = {{ "i", 16696, 1 }},	-- Devout Belt
+				}),
+				objective(2, {	-- 0/1 Devout Gloves
+					cost = {{ "i", 16692, 1 }},	-- Devout Gloves
+				}),
 				i(227346, {	-- Dawn Gloves and Belt Set
 					-- Healer
 					i(226950),	-- Virtuous Mitts
@@ -922,12 +960,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
-			cost = {
-				{ "i", 16693, 1 },	-- Devout Crown
-				{ "i", 16690, 1 },	-- Devout Robe
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Devout Crown
+					cost = {{ "i", 16693, 1 }},	-- Devout Crown
+				}),
+				objective(2, {	-- 0/1 Devout Robe
+					cost = {{ "i", 16690, 1 }},	-- Devout Robe
+				}),
 				i(227393, {	-- Dawn Helm and Chestpiece Set
 					-- Healer
 					i(226947),	-- Virtuous Crown
@@ -986,11 +1026,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
 			cost = {
-				{ "i", 16710, 1 },	-- Shadowcraft Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Shadowcraft Bracers
+					cost = {{ "i", 16710, 1 }},	-- Shadowcraft Bracers
+				}),
 				i(226830),	-- Darkmantle Bracers
 			},
 		},
@@ -1004,13 +1046,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
-			cost = {
-				{ "i", 16711, 1 },	-- Shadowcraft Boots
-				{ "i", 16709, 1 },	-- Shadowcraft Pants
-				{ "i", 16708, 1 },	-- Shadowcraft Spaulders
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Shadowcraft Boots
+					cost = {{ "i", 16711, 1 }},	-- Shadowcraft Boots
+				}),
+				objective(2, {	-- 0/1 Shadowcraft Pants
+					cost = {{ "i", 16709, 1 }},	-- Shadowcraft Pants
+				}),
+				objective(3, {	-- 0/1 Shadowcraft Spaulders
+					cost = {{ "i", 16708, 1 }},	-- Shadowcraft Spaulders
+				}),
 				i(227373, {	-- Thrill's Boots, Legs, and Shoulders Set
 					-- Melee DPS
 					i(226831),	-- Darkmantle Footpads
@@ -1035,12 +1081,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
-			cost = {
-				{ "i", 16713, 1 },	-- Shadowcraft Belt
-				{ "i", 16712, 1 },	-- Shadowcraft Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Shadowcraft Belt
+					cost = {{ "i", 16713, 1 }},	-- Shadowcraft Belt
+				}),
+				objective(2, {	-- 0/1 Shadowcraft Gloves
+					cost = {{ "i", 16712, 1 }},	-- Shadowcraft Gloves
+				}),
 				i(227348, {	-- Thrill's Gloves and Belt Set
 					-- Melee DPS
 					i(226828),	-- Darkmantle Grips
@@ -1065,12 +1113,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
-			cost = {
-				{ "i", 16707, 1 },	-- Shadowcraft Cap
-				{ "i", 16721, 1 },	-- Shadowcraft Tunic
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Shadowcraft Cap
+					cost = {{ "i", 16707, 1 }},	-- Shadowcraft Cap
+				}),
+				objective(2, {	-- 0/1 Shadowcraft Tunic
+					cost = {{ "i", 16721, 1 }},	-- Shadowcraft Tunic
+				}),
 				i(227395, {	-- Thrill's Helm and Chestpiece Set
 					-- Melee DPS
 					i(226829),	-- Darkmantle Cap
@@ -1411,11 +1461,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
 			cost = {
-				{ "i", 16703, 1 },	-- Dreadmist Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Dreadmist Bracers
+					cost = {{ "i", 16703, 1 }},	-- Dreadmist Bracers
+				}),
 				i(226907),	-- Deathmist Bracers
 			},
 		},
@@ -1429,13 +1481,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
-			cost = {
-				{ "i", 16704, 1 },	-- Dreadmist Sandals
-				{ "i", 16699, 1 },	-- Dreadmist Leggings
-				{ "i", 16701, 1 },	-- Dreadmist Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Dreadmist Sandals
+					cost = {{ "i", 16704, 1 }},	-- Dreadmist Sandals
+				}),
+				objective(2, {	-- 0/1 Dreadmist Leggings
+					cost = {{ "i", 16699, 1 }},	-- Dreadmist Leggings
+				}),
+				objective(3, {	-- 0/1 Dreadmist Mantle
+					cost = {{ "i", 16701, 1 }},	-- Dreadmist Mantle
+				}),
 				i(227379, {	-- Corrupted Boots, Legs, and Shoulders Set
 					-- Ranged DPS
 					i(226908),	-- Deathmist Sandals
@@ -1458,12 +1514,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
-			cost = {
-				{ "i", 16702, 1 },	-- Dreadmist Belt
-				{ "i", 16705, 1 },	-- Dreadmist Wraps
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Dreadmist Belt
+					cost = {{ "i", 16702, 1 }},	-- Dreadmist Belt
+				}),
+				objective(2, {	-- 0/1 Dreadmist Wraps
+					cost = {{ "i", 16705, 1 }},	-- Dreadmist Wraps
+				}),
 				i(227354, {	-- Corrupted Gloves and Belt Set
 					-- Ranged DPS
 					i(226918),	-- Deathmist Wraps
@@ -1489,12 +1547,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
-			cost = {
-				{ "i", 16698, 1 },	-- Dreadmist Mask
-				{ "i", 16700, 1 },	-- Dreadmist Robe
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Dreadmist Mask
+					cost = {{ "i", 16698, 1 }},	-- Dreadmist Mask
+				}),
+				objective(2, {	-- 0/1 Dreadmist Robe
+					cost = {{ "i", 16700, 1 }},	-- Dreadmist Robe
+				}),
 				i(227401, {	-- Corrupted Helm and Chestpiece Set
 					-- Ranged DPS
 					i(226909),	-- Deathmist Mask
@@ -1548,11 +1608,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			cost = {
-				{ "i", 16735, 1 },	-- Bracers of Valor
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Bracers of Valor
+					cost = {{ "i", 16735, 1 }},	-- Bracers of Valor
+				}),
 				i(226865),	-- Wristguards of Heroism
 				i(226863),	-- Bracers of Heroism
 			},
@@ -1571,13 +1633,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
-			cost = {
-				{ "i", 16734, 1 },	-- Boots of Valor
-				{ "i", 16732, 1 },	-- Legplates of Valor
-				{ "i", 16733, 1 },	-- Spaulders of Valor
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Boots of Valor
+					cost = {{ "i", 16734, 1 }},	-- Boots of Valor
+				}),
+				objective(2, {	-- 0/1 Legplates of Valor
+					cost = {{ "i", 16732, 1 }},	-- Legplates of Valor
+				}),
+				objective(3, {	-- 0/1 Spaulders of Valor
+					cost = {{ "i", 16733, 1 }},	-- Spaulders of Valor
+				}),
 				i(227381, {	-- Immoveable Boots, Legs, and Shoulders Set
 					-- Tank
 					i(226871),	-- Sabatons of Heroism
@@ -1609,12 +1675,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
-			cost = {
-				{ "i", 16736, 1 },	-- Belt of Valor
-				{ "i", 16737, 1 },	-- Gauntlets of Valor
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Belt of Valor
+					cost = {{ "i", 16736, 1 }},	-- Belt of Valor
+				}),
+				objective(2, {	-- 0/1 Gauntlets of Valor
+					cost = {{ "i", 16737, 1 }},	-- Gauntlets of Valor
+				}),
 				i(227356, {	-- Immoveable Gloves and Belt Set
 					-- Protection
 					i(226870),	-- Handguards of Heroism
@@ -1642,14 +1710,16 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = {
-				{ "i", 16731, 1 },	-- Helm of Valor
-				{ "i", 16730, 1 },	-- Breastplate of Valor
-			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Helm of Valor
+					cost = {{ "i", 16731, 1 }},	-- Helm of Valor
+				}),
+				objective(2, {	-- 0/1 Breastplate of Valor
+					cost = {{ "i", 16730, 1 }},	-- Breastplate of Valor
+				}),
 				i(227403, {	-- Immoveable Helm and Chestpiece Set
 					-- Protection
 					i(226869),	-- Faceguard of Heroism

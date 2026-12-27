@@ -709,13 +709,15 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 					coord = { 62.30, 19.05, HILLSBRAD_FOOTHILLS },
 				}),
 				requireSkill = COOKING,
-				cost = {
-					{ "i", 3712, 10 },	-- Turtle Meat
-					{ "i", 3713, 1 },	-- Soothing Spices
-				},
 				lvl = 28,
 				sym = {{ "select", "itemID", 3729 }},	-- Soothing Turtle Bisque
 				groups = {
+					objective(1, {	-- 0/10 Turtle Meat
+						cost = {{ "i", 3712, 10 }},	-- Turtle Meat
+					}),
+					objective(2, {	-- 0/1 Soothing Spices
+						cost = {{ "i", 3713, 1 }},	-- Soothing Spices
+					}),
 					i(3737),	-- Recipe: Soothing Turtle Bisque (RECIPE!)
 				},
 			},

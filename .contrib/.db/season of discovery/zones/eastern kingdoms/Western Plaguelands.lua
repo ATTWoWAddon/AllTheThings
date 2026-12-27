@@ -322,9 +322,11 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					5524,	-- Chromatic Mantle of the Dawn
 				},
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = { { "i", 12844, 25 } },	-- Argent Dawn Valor Token
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/25 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 25 }},	-- Argent Dawn Valor Token
+					}),
 					i(18182),	-- Chromatic Mantle of the Dawn
 				},
 			},
@@ -378,10 +380,12 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12843, 1 } },	-- Corruptor's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Corruptor's Scourgestone
+						cost = {{ "i", 12843, 1 }},	-- Corruptor's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			},
@@ -618,10 +622,12 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12841, 10 } },	-- Invader's Scourgestones
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Invader's Scourgestones
+						cost = {{ "i", 12841, 10 }},	-- Invader's Scourgestones
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			},
@@ -665,8 +671,12 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					coord = { 83.2, 68.2, TIRISFAL_GLADES },
 				}),
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = { { "i", 12844, 10 } },	-- Argent Dawn Valor Token
 				lvl = 55,
+				groups = {
+					objective(1, {	-- 0/10 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 10 }},	-- Argent Dawn Valor Token
+					}),
+				},
 			},
 			{	-- Minion's Scourgestones
 				allianceQuestData = q(5402, {	-- Minion's Scourgestones [A]
@@ -677,10 +687,12 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- Minion's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			},

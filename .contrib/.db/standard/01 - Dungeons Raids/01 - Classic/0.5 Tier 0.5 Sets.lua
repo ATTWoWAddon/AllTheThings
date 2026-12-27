@@ -44,11 +44,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { DRUID },
 					cost = {
-						{ "i", 16714, 1 },	-- Wildheart Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22108) },	-- Feralheart Bracers
+					groups = {
+						objective(2, {	-- 0/1 Wildheart Bracers
+							cost = {{ "i", 16714, 1 }},	-- Wildheart Bracers
+						}),
+						i(22108),	-- Feralheart Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8951),	-- Anthion's Parting Words [A]
@@ -186,11 +190,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { HUNTER },
 					cost = {
-						{ "i", 16681, 1 },	-- Beaststalker's Bindings
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22011) },	-- Beastmaster's Bindings
+					groups = {
+						objective(2, {	-- 0/1 Beaststalker's Bindings
+							cost = {{ "i", 16681, 1 }},	-- Beaststalker's Bindings
+						}),
+						i(22011),	-- Beastmaster's Bindings
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8952),	-- Anthion's Parting Words [A]
@@ -326,11 +334,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { MAGE },
 					cost = {
-						{ "i", 16683, 1 },	-- Magister's Bindings
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22063) },	-- Sorcerer's Bindings
+					groups = {
+						objective(2, {	-- 0/1 Magister's Bindings
+							cost = {{ "i", 16683, 1 }},	-- Magister's Bindings
+						}),
+						i(22063),	-- Sorcerer's Bindings
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8953),	-- Anthion's Parting Words [A]
@@ -461,11 +473,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { PALADIN },
 					cost = {
-						{ "i", 16722, 1 },	-- Lightforge Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22088) },	-- Soulforge Bracers
+					groups = {
+						objective(2, {	-- 0/1 Lightforge Bracers
+							cost = {{ "i", 16722, 1 }},	-- Lightforge Bracers
+						}),
+						i(22088),	-- Soulforge Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8954),	-- Anthion's Parting Words [A]
@@ -692,11 +708,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { PRIEST },
 					cost = {
-						{ "i", 16697, 1 },	-- Devout Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22079) },	-- Virtuous Bracers
+					groups = {
+						objective(2, {	-- 0/1 Devout Bracers
+							cost = {{ "i", 16697, 1 }},	-- Devout Bracers
+						}),
+						i(22079),	-- Virtuous Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8955),	-- Anthion's Parting Words [A]
@@ -834,11 +854,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { ROGUE },
 					cost = {
-						{ "i", 16710, 1 },	-- Shadowcraft Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22004) },	-- Darkmantle Bracers
+					groups = {
+						objective(2, {	-- 0/1 Shadowcraft Bracers
+							cost = {{ "i", 16710, 1 }},	-- Shadowcraft Bracers
+						}),
+						i(22004),	-- Darkmantle Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8956),	-- Anthion's Parting Words [A]
@@ -967,11 +991,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { SHAMAN },
 					cost = {
-						{ "i", 16671, 1 },	-- Bindings of Elements
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22095) },	-- Bindings of The Five Thunders
+					groups = {
+						objective(2, {	-- 0/1 Bindings of Elements
+							cost = {{ "i", 16671, 1 }},	-- Bindings of Elements
+						}),
+						i(22095),	-- Bindings of The Five Thunders
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(10496),	-- Anthion's Parting Words [A]
@@ -1219,11 +1247,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { WARLOCK },
 					cost = {
-						{ "i", 16703, 1 },	-- Dreadmist Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22071) },	-- Deathmist Bracers
+					groups = {
+						objective(2, {	-- 0/1 Dreadmist Bracers
+							cost = {{ "i", 16703, 1 }},	-- Dreadmist Bracers
+						}),
+						i(22071),	-- Deathmist Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8958),	-- Anthion's Parting Words [A]
@@ -1344,11 +1376,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { WARRIOR },
 					cost = {
-						{ "i", 16735, 1 },	-- Bracers of Valor
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(21996) },	-- Bracers of Heroism
+					groups = {
+						objective(2, {	-- 0/1 Bracers of Valor
+							cost = {{ "i", 16735, 1 }},	-- Bracers of Valor
+						}),
+						i(21996),	-- Bracers of Heroism
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8959),	-- Anthion's Parting Words [A]

@@ -1252,10 +1252,14 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 					qg = 7854,	-- Jangdor Swiftstrider
 					coord = { 74.43, 42.91, MAP.FERALAS },
 				}),
-				cost = { { "i", 4304, 10 } },	-- Thick Leather
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
 				lvl = 30,
+				groups = {
+					objective(1, {	-- 0/10 Thick Leather
+						cost = {{ "i", 4304, 10 }},	-- Thick Leather
+					}),
+				},
 			},
 			{	-- Wild Leather Boots
 				allianceQuestData = q(2851, {	-- Wild Leather Boots [A]
@@ -1270,13 +1274,17 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8193, 2 },	-- Nightscape Pants
-					{ "i", 8197, 2 },	-- Nightscape Boots
-					{ "i", 8153, 2 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Nightscape Pants
+						cost = {{ "i", 8193, 2 }},	-- Nightscape Pants
+					}),
+					objective(2, {	-- 0/2 Nightscape Boots
+						cost = {{ "i", 8197, 2 }},	-- Nightscape Boots
+					}),
+					objective(3, {	-- 0/2 Wildvine
+						cost = {{ "i", 8153, 2 }},	-- Wildvine
+					}),
 					i(8406),	-- Pattern: Wild Leather Boots
 				},
 			},
@@ -1293,13 +1301,17 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8175, 2 },	-- Nightscape Tunic
-					{ "i", 8176, 2 },	-- Nightscape Headband
-					{ "i", 8153, 1 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Nightscape Tunic
+						cost = {{ "i", 8175, 2 }},	-- Nightscape Tunic
+					}),
+					objective(2, {	-- 0/2 Nightscape Headband
+						cost = {{ "i", 8176, 2 }},	-- Nightscape Headband
+					}),
+					objective(3, {	-- 0/1 Wildvine
+						cost = {{ "i", 8153, 1 }},	-- Wildvine
+					}),
 					i(8405),	-- Pattern: Wild Leather Helmet (RECIPE!)
 				},
 			},
@@ -1316,13 +1328,17 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8191, 2 },	-- Turtle Scale Helm
-					{ "i", 8198, 2 },	-- Turtle Scale Bracers
-					{ "i", 8153, 2 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Turtle Scale Helm
+						cost = {{ "i", 8191, 2 }},	-- Turtle Scale Helm
+					}),
+					objective(2, {	-- 0/2 Turtle Scale Bracers
+						cost = {{ "i", 8198, 2 }},	-- Turtle Scale Bracers
+					}),
+					objective(3, {	-- 0/2 Wildvine
+						cost = {{ "i", 8153, 2 }},	-- Wildvine
+					}),
 					i(8407),	-- Pattern: Wild Leather Leggings (RECIPE!)
 				},
 			},
@@ -1339,12 +1355,14 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8173, 6 },	-- Thick Armor Kit
-					{ "i", 8153, 1 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/6 Thick Armor Kit
+						cost = {{ "i", 8173, 6 }},	-- Thick Armor Kit
+					}),
+					objective(2, {	-- 0/1 Wildvine
+						cost = {{ "i", 8153, 1 }},	-- Wildvine
+					}),
 					i(8403),	-- Pattern: Wild Leather Shoulders (RECIPE!)
 				},
 			},
@@ -1361,13 +1379,17 @@ maproot(MAP.KALIMDOR, MAP.FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8189, 2 },	-- Turtle Scale Breastplate
-					{ "i", 8187, 2 },	-- Turtle Scale Gloves
-					{ "i", 8153, 1 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Turtle Scale Breastplate
+						cost = {{ "i", 8189, 2 }},	-- Turtle Scale Breastplate
+					}),
+					objective(2, {	-- 0/2 Turtle Scale Gloves
+						cost = {{ "i", 8187, 2 }},	-- Turtle Scale Gloves
+					}),
+					objective(3, {	-- 0/1 Wildvine
+						cost = {{ "i", 8153, 1 }},	-- Wildvine
+					}),
 					i(8404),	-- Pattern: Wild Leather Vest (RECIPE!)
 				},
 			},

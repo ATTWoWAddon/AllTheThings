@@ -142,10 +142,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
-				cost = { { "i", 22484, 30 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/30 Necrotic Rune
+						cost = {{ "i", 22484, 30 }},	-- Necrotic Rune
+					}),
 					i(23084, {	-- Gloves of Undead Cleansing
 						timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
 					}),
@@ -182,10 +184,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
-				cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/8 Necrotic Rune
+						cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+					}),
 					i(23123),	-- Blessed Wizard Oil
 				},
 			}),
@@ -220,10 +224,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
-				cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/8 Necrotic Rune
+						cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+					}),
 					i(23122),	-- Consecrated Sharpening Stone
 				},
 			}),
@@ -479,10 +485,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE },
-				cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/15 Necrotic Rune
+						cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+					}),
 					i(13446),	-- Major Healing Potion
 				},
 			}),
@@ -508,10 +516,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE },
-				cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/15 Necrotic Rune
+						cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+					}),
 					i(13444),	-- Major Mana Potion
 				},
 			}),
@@ -603,10 +613,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE },
-				cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Necrotic Rune
+						cost = {{ "i", 22484, 10 }},	-- Necrotic Rune
+					}),
 					i(22999),	-- Tabard of the Argent Dawn
 				},
 			}),

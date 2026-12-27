@@ -2190,13 +2190,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				races = HORDE_ONLY,
 				timeline = { ADDED_1_2_0 },
 			}),
-			cost = {
-				{ "i", 17197, 5 },	-- Gingerbread Cookie
-				{ "i", 1179, 1 },	-- Ice Cold Milk
-			},
 			isYearly = true,
 			lvl = 10,
 			groups = {
+				objective(1, {	-- 0/5 Gingerbread Cookie
+					cost = {{ "i", 17197, 5 }},	-- Gingerbread Cookie
+				}),
+				objective(2, {	-- 0/1 Ice Cold Milk
+					cost = {{ "i", 1179, 1 }},	-- Ice Cold Milk
+				}),
 				i(17727, {	-- Smokywood Pastures Gift Pack
 					-- #if BEFORE 6.2.2.20395
 					sym = {{ "select", "itemID",

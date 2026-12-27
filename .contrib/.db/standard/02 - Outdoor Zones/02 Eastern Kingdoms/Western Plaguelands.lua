@@ -830,10 +830,14 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					5524,	-- Chromatic Mantle of the Dawn
 				},
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = { { "i", 12844, 25 } },	-- Argent Dawn Valor Token
 				timeline = { REMOVED_4_0_3 },
 				lvl = 55,
 				sym = {{ "select", "itemID", 18182 }},	-- Chromatic Mantle of the Dawn
+				groups = {
+					objective(1, {	-- 0/25 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 25 }},	-- Argent Dawn Valor Token
+					}),
+				},
 			},
 			q(5092, {	-- Clear the Way
 				sourceQuests = {
@@ -915,11 +919,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12843, 1 } },	-- Corruptor's Scourgestone
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Corruptor's Scourgestone
+						cost = {{ "i", 12843, 1 }},	-- Corruptor's Scourgestone
+					}),
 					i(12844, {	-- Argent Dawn Valor Token
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1290,11 +1296,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12841, 10 } },	-- Invader's Scourgestones
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Invader's Scourgestones
+						cost = {{ "i", 12841, 10 }},	-- Invader's Scourgestones
+					}),
 					i(12844, {	-- Argent Dawn Valor Token
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1415,9 +1423,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					coord = { 83.2, 68.2, TIRISFAL_GLADES },
 				}),
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = { { "i", 12844, 10 } },	-- Argent Dawn Valor Token
 				timeline = { REMOVED_4_0_3 },
 				lvl = 55,
+				groups = {
+					objective(1, {	-- 0/10 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 10 }},	-- Argent Dawn Valor Token
+					}),
+				},
 			},
 			q(27017, {	-- Memories from a Lost Past
 				sourceQuest = 26957,	-- The Long Trip Home
@@ -1460,11 +1472,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- Minion's Scourgestone
+					}),
 					i(12844, {	-- Argent Dawn Valor Token
 						timeline = { REMOVED_4_0_3 },
 					}),

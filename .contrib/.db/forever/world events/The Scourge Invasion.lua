@@ -54,10 +54,12 @@ root(ROOTS.WorldEvents, {
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
-					cost = { { "i", 22484, 30 } },	-- Necrotic Rune
 					repeatable = true,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- 0/30 Necrotic Rune
+							cost = {{ "i", 22484, 30 }},	-- Necrotic Rune
+						}),
 						i(23084),	-- Gloves of Undead Cleansing
 						i(23081),	-- Handwraps of Undead Slaying
 						i(23082),	-- Handguards of Undead Slaying
@@ -84,10 +86,12 @@ root(ROOTS.WorldEvents, {
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
-					cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 					repeatable = true,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- 0/8 Necrotic Rune
+							cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+						}),
 						i(23123),	-- Blessed Wizard Oil
 					},
 				},
@@ -111,10 +115,12 @@ root(ROOTS.WorldEvents, {
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
-					cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 					repeatable = true,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- 0/8 Necrotic Rune
+							cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+						}),
 						i(23122),	-- Consecrated Sharpening Stone
 					},
 				},
@@ -308,10 +314,12 @@ root(ROOTS.WorldEvents, {
 						},
 					}),
 					sourceQuest = 153,	-- Under the Shadow
-					cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 					repeatable = true,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- 0/15 Necrotic Rune
+							cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+						}),
 						i(13446),	-- Major Healing Potion
 					},
 				},
@@ -335,10 +343,12 @@ root(ROOTS.WorldEvents, {
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
-					cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 					repeatable = true,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- 0/15 Necrotic Rune
+							cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+						}),
 						i(13444),	-- Major Mana Potion
 					},
 				},
@@ -390,10 +400,12 @@ root(ROOTS.WorldEvents, {
 						},
 					}),
 					sourceQuest = 9153,	-- Under the Shadow
-					cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 					repeatable = true,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- 0/10 Necrotic Rune
+							cost = {{ "i", 22484, 10 }},	-- Necrotic Rune
+						}),
 						i(22999),	-- Tabard of the Argent Dawn
 					},
 				},

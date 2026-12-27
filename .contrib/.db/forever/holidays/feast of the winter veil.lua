@@ -421,13 +421,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					coord = { 52.5, 68.7, MAP.ORGRIMMAR },
 					races = HORDE_ONLY,
 				}),
-				cost = {
-					{ "i", 17197, 5 },	-- Gingerbread Cookie
-					{ "i", 1179, 1 },	-- Ice Cold Milk
-				},
 				isYearly = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/5 Gingerbread Cookie
+						cost = {{ "i", 17197, 5 }},	-- Gingerbread Cookie
+					}),
+					objective(2, {	-- 0/1 Ice Cold Milk
+						cost = {{ "i", 1179, 1 }},	-- Ice Cold Milk
+					}),
 					i(17727, {	-- Smokywood Pastures Gift Pack
 						sym = {{ "select", "itemID",
 							2996,	-- Bolt of Linen Cloth

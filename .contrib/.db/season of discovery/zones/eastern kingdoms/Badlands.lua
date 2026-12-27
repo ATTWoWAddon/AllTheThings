@@ -477,15 +477,19 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				allianceQuestData = q(779),	-- Seal of the Earth [A]
 				hordeQuestData = q(795),	-- Seal of the Earth [H]
 				--[[
-				cost = {
-					{ "i", 4845, 1 },	-- Diamond Runestone
-					{ "i", 4844, 1 },	-- Opal Runestone
-					{ "i", 4843, 1 },	-- Amethyst Runestone
-				},
 				]]--
 				repeatable = true,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/1 Diamond Runestone
+						cost = {{ "i", 4845, 1 }},	-- Diamond Runestone
+					}),
+					objective(2, {	-- 0/1 Opal Runestone
+						cost = {{ "i", 4844, 1 }},	-- Opal Runestone
+					}),
+					objective(3, {	-- 0/1 Amethyst Runestone
+						cost = {{ "i", 4843, 1 }},	-- Amethyst Runestone
+					}),
 					i(4615, {	-- Blacklash's Bindings
 						coord = { 82.6, 48.8, BADLANDS },
 						cr = 2757,	-- Blacklash

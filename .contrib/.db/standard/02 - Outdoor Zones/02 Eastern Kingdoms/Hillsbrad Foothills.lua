@@ -2184,14 +2184,16 @@ Click Leave vehicle and repeat steps 3-8"]],
 				}),
 				timeline = { REMOVED_4_0_3 },
 				requireSkill = COOKING,
-				cost = {
-					{ "i", 3712, 10 },	-- Turtle Meat
-					-- #if BEFORE WRATH
-					{ "i", 3713, 1 },	-- Soothing Spices
-					-- #endif
-				},
 				lvl = 28,
 				groups = {
+					objective(1, {	-- 0/10 Turtle Meat
+						cost = {{ "i", 3712, 10 }},	-- Turtle Meat
+					}),
+					-- #if BEFORE WRATH
+					objective(2, {	-- 0/1 Soothing Spices
+						cost = {{ "i", 3713, 1 }},	-- Soothing Spices
+					}),
+					-- #endif
 					i(3737, {	-- Recipe: Soothing Turtle Bisque (RECIPE!)
 						timeline = { REMOVED_4_0_3 },
 					}),
