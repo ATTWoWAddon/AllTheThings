@@ -3132,6 +3132,18 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(95032, {	-- completed together with Head Scratcher (92446) at Zet'gan, 13.9, 54.8 (Contributor Report); likely its Alliance version, as Feathers in Flight also flags 95027
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
+	q(96341, {	-- completed by choosing Gloves in Honorable Mentions (96366); unlocks the Gloves recipes at Aisarra Nightmeadow
+		name = "Hyjal Armorcrafting: Gloves",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96342, {	-- completed by choosing Shoulders in Honorable Mentions (96366); unlocks the Shoulders recipes at Aisarra Nightmeadow
+		name = "Hyjal Armorcrafting: Shoulders",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(96343, {	-- completed by choosing Boots in Honorable Mentions (96366); unlocks the Boots recipes at Aisarra Nightmeadow
+		name = "Hyjal Armorcrafting: Boots",
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(96396, {	-- completed by learning Recipe: Flask of Natural Accuracy (274277), whose use effect also flags this quest
 		name = "Learned Flask of Natural Accuracy",
 		timeline = { TIMELINE.ADDED_1_60_1 },
