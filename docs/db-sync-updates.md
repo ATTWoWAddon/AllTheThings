@@ -109,9 +109,11 @@ time. A single rename switches both selections after verification. In-flight
 syncs can finish using their original directory. Installing the same copy
 again keeps the rollback target.
 
-This update also passes the previous Git commit from `post-checkout` to the
-client. That lets the client recognize a temporary rebase checkout when
-reflogs are disabled. The manager replaces only a known stock handler,
+The `post-checkout` handler passes the previous Git commit to the client.
+Without a HEAD reflog, the client also checks the topic and tracked DB
+changes. If a clean detached checkout could be a rebase, the hook prints
+`No HEAD reflog` and skips sync. Wait for Git to finish and run the installed
+client without arguments. The manager replaces only a known stock handler,
 restores the matching handler on rollback and preserves custom hooks.
 Use the reviewed tools from step 1 for both directions.
 
@@ -138,6 +140,13 @@ disposable clone, replay a DB edit with `git rebase --merge` and
 or change the sync record. A worktree excluding all of `db/` should also
 skip automatic sync. The next ordinary checkout that includes the DB should
 sync normally.
+
+With reflogs disabled in the test clone, run `git rebase --apply target topic`
+from the target and then repeat from a third branch with a fresh topic.
+Both runs should leave the DB cache and sync record unchanged. Separately,
+install a Release that differs from Git, run an up-to-date `git pull --ff-only`
+and switch to another published commit. Check the files and the recorded
+`commit` against that destination.
 
 After upgrading, refresh old Actions bundles with `--source actions` on a
 commit with a successful push or master backfill. Older bundle records

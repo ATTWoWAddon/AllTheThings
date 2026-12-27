@@ -74,7 +74,7 @@ $client = Join-Path $src 'sync-db.cmd'
 
 [管理程式](../.contrib/db-sync/install-hook.sh)會比對六個原生檔案的 SHA-256 指紋，將完整版本存放在共用 Git 目錄的 `att-db-sync/clients/`。`att-db-sync/active-client` 的兩行分別記錄目前版本與上一版。指紋取決於工具檔案內容，和 DB 提交 ID 無關。明確指定二進位模式後，Windows 與 Unix 上內容相同的工具檔案會有相同的 ID。回復時仍能驗證早期 Unix 版本的指紋。一次只允許一個更新程序。驗證成功後以一次重新命名切換兩個版本，正在執行的同步仍能讀取原本的目錄。重複安裝相同版本會保留回復目標。
 
-這次更新也會讓 `post-checkout` 將切換前的 Git 提交傳給用戶端，即使關閉 reflog 也能辨認 rebase 的暫時 checkout。管理程式只會替換已知的原廠處理程式，回復版本時會一併還原相符的處理程式，並保留自訂 hook。升級和回復都請使用步驟 1 確認過的工具。
+`post-checkout` 會將切換前的 Git 提交傳給用戶端。沒有 HEAD reflog 時，用戶端也會檢查待重播的分支與 Git 追蹤的 DB 檔案是否有變更。若切換到乾淨的 detached HEAD 時無法排除 rebase，hook 會顯示 `No HEAD reflog` 並略過同步。請等 Git 完成後，不帶參數執行已安裝的用戶端。管理程式只會替換已知的原廠處理程式，回復版本時會一併還原相符的處理程式，並保留自訂 hook。升級和回復都請使用步驟 1 確認過的工具。
 
 ### 3. 分別檢查 hook 與 DB
 
@@ -83,6 +83,8 @@ $client = Join-Path $src 'sync-db.cmd'
 請在已有公開建置的提交使用共用 Git 目錄下**已安裝**的 `att-db-sync/sync-db.sh` 或 `att-db-sync/sync-db.cmd`。依序加上 `--source repo` 和 `--source release` 執行，即使先前已安裝相同 Release，也會實際下載。請在[同步紀錄](db-checkout-sync.zh-TW.md)確認 `channel` 是 `release`，`commit` 與 `git rev-parse HEAD` 相符，並將 `artifact_commit` 與實際發佈的建置比對。請在測試用 clone 實際切換提交。checkout 成功無法單獨證明 hook 已同步 DB。
 
 執行 `--update-hook` 後，既有安裝才會套用 rebase 與稀疏 checkout 的保護。在測試用 clone 分別以 `git rebase --merge` 和 `git rebase --apply` 重播修改 DB 的提交。兩種操作都不應下載 DB、還原快取或變更同步紀錄。完全排除 `db/` 的 worktree 也應略過自動同步。下一次一般 checkout 若包含 DB，應恢復正常同步。
+
+在停用 reflog 的測試用 clone 中，先從目標分支執行 `git rebase --apply target topic`，再準備新的待重播分支，從第三個分支重測。兩次的 DB 快取與同步紀錄都應維持不變。另行安裝一份與 Git 有差異的 Release，執行 `git pull --ff-only` 確認已是最新版，再切換到另一個已有發佈版本的提交。確認檔案與紀錄中的 `commit` 都符合目標提交。
 
 升級後，請在已有成功 push 建置或 master 回補建置的提交執行 `--source actions`，重新取得舊版 Actions 套件。舊版套件紀錄缺少 `run_access`，可能來自 PR 預覽。用 `--run-id` 安裝的預覽應標記為 `explicit`，並保留原本的 `last-good`。移除執行 ID 後再選擇 Actions，若有符合條件的建置，應切回標記為 `automatic` 的版本。
 

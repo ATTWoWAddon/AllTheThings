@@ -94,6 +94,14 @@ the temporary checkout. It does not download a DB, restore the cache or
 rewrite the sync record. Git itself may still need missing objects in a
 partial clone. After the rebase, run the client when the new build is ready.
 
+Without a HEAD reflog, a clean detached checkout can look like the start of
+`git rebase --apply target topic`, even from another branch. If the hook
+prints `No HEAD reflog`, it leaves the DB, cache and sync record alone.
+Wait for Git to finish and run the installed client without arguments.
+After an up-to-date `git pull --ff-only`, a switch that retains files from
+the previous Release still checks for the destination build and protects
+local edits. A new worktree can sync on its first checkout.
+
 Automatic sync also skips a sparse worktree when the index excludes all of
 `db/`. Manually deleted files still count as local changes. To include the DB,
 run `git sparse-checkout add db` and then run the client.
@@ -163,8 +171,9 @@ both commands. The `channel` field in `att-db-sync.json` should alternate betwee
 `repo` and `release`. The `commit` field should always match `git rev-parse HEAD`.
 The [local tests](../.contrib/db-sync/README.md#local-test-cases) include
 PowerShell and Bash examples, a local edit check and optional offline tests.
-The offline tests replay a DB edit with each rebase backend and verify that
-an explicitly selected preview cannot replace the cached build.
+The offline tests replay a DB edit with each rebase backend, switch commits
+after a no-op pull with reflogs disabled and verify that an explicitly
+selected preview cannot replace the cached build.
 
 To check offline recovery, restore `--source repo` after a successful download.
 Disconnect the test clone from the network and run the client without

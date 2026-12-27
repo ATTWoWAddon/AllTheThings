@@ -92,6 +92,33 @@ if [[ -n $hook_action ]]; then
 	exit 0
 fi
 
+# Without a HEAD log, --apply can look like a normal detached checkout.
+# Only a hook supplies the old HEAD. Manual sync must remain a way out.
+possible_apply_checkout() {
+	local from=${ATT_DB_CHECKOUT_FROM:-} original branches status=0
+	# A new worktree has an all-zero old ID and may already have ORIG_HEAD.
+	[[ $from == *[!0]* ]] || return 1
+	git symbolic-ref -q HEAD >/dev/null && return 1
+	original=$(git rev-parse --verify -q ORIG_HEAD) || return 1
+	# A rebase needs a clean index and worktree, even with --autostash.
+	# A pull can leave ORIG_HEAD set while a switch carries over generated
+	# files. Let normal sync verify those files and protect any user edits.
+	git --no-optional-locks diff --quiet --no-ext-diff --ignore-submodules=all -- db || status=$?
+	case $status in
+		0) ;;
+		1) return 1 ;;
+		*) return 0 ;;  # An error cannot prove this is a normal switch.
+	esac
+	# ORIG_HEAD names the topic, not necessarily the branch we started on.
+	# A named topic still points at its original tip until replay finishes.
+	# Do not let a superseded tip suppress the next unrelated checkout.
+	if [[ $from != "$original" && $from != "$(git rev-parse HEAD)" ]]; then
+		branches=$(git for-each-ref --count=1 --format='%(refname)' --points-at="$original" refs/heads) || return 0
+		[[ -n $branches ]] || return 1
+	fi
+	return 0
+}
+
 # Both post-checkout launchers, including previously installed ones, enter
 # here without arguments. Check the destination worktree before any download,
 # cache restore, stamp change or handoff to PowerShell on Git for Windows.
@@ -107,12 +134,11 @@ skip_automatic_sync() (
 	case $subject in
 		*' (start): checkout '*) exit 0 ;;
 	esac
-	# With reflogs disabled, --apply has just saved the hook's old HEAD.
-	# ORIG_HEAD remains after a rebase, so its presence alone would also
-	# suppress unrelated detached checkouts and fresh linked worktrees.
-	if [[ -z $subject && -n ${ATT_DB_CHECKOUT_FROM:-} && $(git config --bool core.logAllRefUpdates) == false &&
-		$(git rev-parse --verify -q ORIG_HEAD) == "$ATT_DB_CHECKOUT_FROM" ]] &&
-		! git symbolic-ref -q HEAD >/dev/null; then exit 0; fi
+	if [[ -z $subject ]] && possible_apply_checkout; then
+		printf '%s\n' 'db sync: No HEAD reflog. This may be a rebase. Skipping automatic DB sync.' \
+			'Run sync-db.sh or sync-db.cmd manually after checkout or rebase.' >&2
+		exit 0
+	fi
 	[[ $(git config --bool core.sparseCheckout) == true ]] || exit 1
 	# S marks a skip-worktree entry, including a collapsed sparse directory.
 	# A manually deleted tracked file still has a regular index entry.

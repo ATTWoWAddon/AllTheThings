@@ -109,6 +109,33 @@ class SourceSwitchTests(unittest.TestCase):
         (self.db / "data.lua").unlink()
         self.assertFalse(sync.skip_automatic_sync(self.root))
 
+    def test_python_hook_without_reflogs_distinguishes_pull_and_explicit_topic(self):
+        # Reproduce the detached state of rebase --apply target topic. The
+        # hook's previous HEAD is target, but ORIG_HEAD names the topic.
+        self.git("branch", "topic")
+        self.git("commit", "-qm", "target", "--allow-empty")
+        target = self.git("rev-parse", "HEAD")
+        self.git("config", "core.logAllRefUpdates", "false")
+        (self.root / self.git("rev-parse", "--git-path", "logs/HEAD")).unlink(missing_ok=True)
+        self.git("switch", "-q", "--detach", target)
+        self.git("update-ref", "ORIG_HEAD", self.sha)
+        with patch.dict(os.environ, ATT_DB_CHECKOUT_FROM=target), patch("sys.stderr", new=io.StringIO()) as log:
+            self.assertTrue(sync.skip_automatic_sync(self.root))
+            self.assertIn("manually", log.getvalue())
+        self.assertFalse(sync.skip_automatic_sync(self.root))
+        # A new worktree's first checkout uses the null ID in either format.
+        for width in (40, 64):
+            with patch.dict(os.environ, ATT_DB_CHECKOUT_FROM="0" * width):
+                self.assertFalse(sync.skip_automatic_sync(self.root))
+
+        # A no-op pull can leave the same ORIG_HEAD as the old checkout.
+        # Retained Release files need normal verification on the next switch.
+        self.install("release")
+        self.git("update-ref", "ORIG_HEAD", target)
+        self.git("switch", "-q", "--detach", self.sha)
+        with patch.dict(os.environ, ATT_DB_CHECKOUT_FROM=target):
+            self.assertFalse(sync.skip_automatic_sync(self.root))
+
     def test_file_checkout_does_not_reinstall_an_external_db(self):
         hooks = self.root / "hooks"
         hooks.mkdir()

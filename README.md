@@ -160,6 +160,11 @@ installed DB differs from Git, save local edits and run **Return to Git**
 before rebasing. Afterward, use **Sync now** when the new commit has a build.
 Automatic sync also skips a sparse worktree that excludes all of `db/`.
 
+Without a HEAD reflog, Git can make a clean detached checkout look like the
+start of a rebase. If the hook prints `No HEAD reflog`, wait for Git to
+finish and use **Sync now**. A switch that carries over files from a previous
+Release still checks for the destination DB, even after an up-to-date pull.
+
 **Updating an existing hook?** A new DB alone needs no reinstall. Pulling
 changes leaves the installed copy in place. Run `--check-hook` from a
 reviewed copy. A match returns `0`. A different or missing client returns
@@ -189,8 +194,9 @@ or omit `--run-id` to look for an eligible Actions build.
 - **Repeat a switch.** Run the step 3 block again without `--force`. The
   Git copy should be clean again and the final record should show `release`.
 - **Check rebase and preview handling.** The [offline regression tests](.contrib/db-sync/README.md#f-run-the-optional-offline-regression-tests)
-  replay a DB edit with both rebase backends and check that an explicit
-  preview never replaces the last eligible download.
+  replay a DB edit with both rebase backends, switch commits after a no-op
+  pull with reflogs disabled and check that an explicit preview never
+  replaces the last eligible download.
 - **Test a client update.** After installation, run `--check-hook`,
   `--update-hook` and `--check-hook` from the same copy. All three should
   succeed without downloading a DB or displacing a backup. To exercise two

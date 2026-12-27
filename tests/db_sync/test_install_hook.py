@@ -194,24 +194,34 @@ class InstalledHookTests(OfflineRepository):
         self.git("switch", "-q", "--detach", self.old)
         return self.assert_installed_release(self.repo, self.old)
 
-    def check_rebase(self, backend, *, installed, reflogs=True):
+    def disable_head_log(self):
+        # Git still appends to existing logs after logging is disabled.
+        # Remove only the HEAD log in this disposable checkout.
+        self.git("config", "core.logAllRefUpdates", "false")
+        log = self.repo / self.git("rev-parse", "--git-path", "logs/HEAD")
+        log.unlink(missing_ok=True)
+        # While still attached, reflog show HEAD can print the branch log.
+        self.assertFalse(log.exists())
+
+    def check_rebase(self, backend, *, installed, reflogs=True, start="topic"):
         # Replay a DB edit onto a different base. The internal checkout must
         # neither fetch that base's release nor restore the previous cache.
         stamp = self.sync_current_release()
         self.assertEqual(self.sync("--source", "repo").returncode, 0)
         before = stamp.read_bytes(), self.cached_pair(stamp)
         self.git("switch", "-qc", "integration")
-        self.git("commit", "-qm", "different base", "--allow-empty")
+        (self.repo / "notes.txt").write_bytes(b"new base\n")
+        self.git("add", "notes.txt")
+        self.git("commit", "-qm", "different base")
         target = self.git("rev-parse", "HEAD")
         self.git("switch", "-qc", "topic", self.current)
         common = self.repo / "db/common.lua"
         common.write_bytes(b"replayed edit\n")
         self.git("commit", "-qam", "edit a tracked DB file")
+        if start != "topic":
+            self.git("switch", "-q", start)
         if not reflogs:
-            # Git keeps appending to existing logs even after logging is
-            # disabled. Remove just this disposable clone's HEAD log.
-            self.git("config", "core.logAllRefUpdates", "false")
-            (self.repo / self.git("rev-parse", "--git-path", "logs/HEAD")).unlink(missing_ok=True)
+            self.disable_head_log()
         if installed:
             # The previous installed client handled every branch checkout
             # and its handler did not pass the old HEAD. Upgrade both.
@@ -238,7 +248,11 @@ class InstalledHookTests(OfflineRepository):
         self.requests.unlink()
         # Even when there is no matching build, the old cached common.lua
         # would dirty the tree and prevent Git from applying the topic.
-        self.git("rebase", backend, "integration")
+        # With an explicit topic, the hook's old HEAD can be the target
+        # or a third branch. ORIG_HEAD is the topic being replayed.
+        extra = ["topic"] if start != "topic" else []
+        self.git("rebase", backend, "integration", *extra)
+        self.assertEqual(self.git("branch", "--show-current"), "topic")
         self.assertEqual(self.git("rev-parse", "HEAD^"), target)
         self.assertEqual(common.read_bytes(), b"replayed edit\n")
         self.assertFalse(self.requests.exists())
@@ -266,6 +280,61 @@ class InstalledHookTests(OfflineRepository):
 
     def test_checked_in_hook_resumes_after_apply_without_reflogs(self):
         self.check_rebase("--apply", installed=False, reflogs=False)
+
+    def test_upgraded_hook_skips_explicit_topic_without_reflogs(self):
+        self.check_rebase("--apply", installed=True, reflogs=False, start="integration")
+
+    def test_checked_in_hook_skips_explicit_topic_without_reflogs(self):
+        self.check_rebase("--apply", installed=False, reflogs=False, start="integration")
+
+    def test_apply_from_a_third_branch_without_reflogs(self):
+        # Neither checkout argument identifies the branch being replayed.
+        self.git("branch", "other", self.current)
+        self.check_rebase("--apply", installed=False, reflogs=False, start="other")
+
+    def test_new_worktree_syncs_without_reflogs(self):
+        # Git can set ORIG_HEAD before the first checkout. Its all-zero
+        # previous ID still identifies a new worktree, even without a log.
+        self.disable_head_log()
+        self.assertEqual(self.install().returncode, 0)
+        linked = self.base / "fresh worktree"
+        self.git("worktree", "add", "-q", "--detach", str(linked), self.current)
+        self.assert_installed_release(linked, self.current)
+
+    def test_detached_switch_after_up_to_date_pull_without_reflogs(self):
+        # A no-op pull leaves ORIG_HEAD equal to the hook's old HEAD. Git
+        # updates only edition.lua. The hook must replace common.lua too.
+        self.disable_head_log()
+        self.assertEqual(self.install().returncode, 0)
+        self.sync_current_release()
+        self.git("pull", "--ff-only")
+        self.assertEqual(self.git("rev-parse", "ORIG_HEAD"), self.current)
+        self.requests.unlink()
+        self.git("switch", "-q", "--detach", self.old)
+        self.assertTrue(self.requests.exists(), self.checkout_log)
+        self.assert_installed_release(self.repo, self.old)
+        self.assertEqual((self.repo / "db/edition.lua").read_bytes(), b"legacy\n")
+
+    def test_ambiguous_checkout_warns_and_allows_manual_sync_without_reflogs(self):
+        # Exercise the native entry point directly, including PowerShell
+        # on Windows. Simulate Git detaching at the same commit before it
+        # creates rebase-apply, with a different branch recorded as the topic.
+        self.disable_head_log()
+        self.git("switch", "-q", "--detach", self.current)
+        self.git("update-ref", "ORIG_HEAD", self.old)
+        self.env["ATT_DB_CHECKOUT_FROM"] = self.current
+        result = self.sync()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assertIn("manually", result.stdout)
+        self.assertFalse(self.requests.exists())
+        self.assertFalse((self.repo / ".git/att-db-sync.json").exists())
+        self.assertEqual(self.git("status", "--porcelain"), "")
+
+        # Outside the hook, stale ORIG_HEAD must not block manual recovery.
+        self.env.pop("ATT_DB_CHECKOUT_FROM")
+        result = self.sync()
+        self.assertEqual(result.returncode, 0, result.stdout)
+        self.assert_installed_release(self.repo, self.current)
 
     def test_docs_only_worktree_skips_download_until_db_is_included(self):
         # A linked worktree has its own index and sparse patterns. Do not

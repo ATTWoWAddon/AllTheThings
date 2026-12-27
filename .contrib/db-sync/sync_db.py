@@ -1107,6 +1107,33 @@ def parse_args() -> argparse.Namespace:
     return arguments
 
 
+def possible_apply_checkout(root: Path) -> bool:
+    """Keep a clean detached checkout intact if --apply may be about to replay."""
+    # Only the hook passes the old HEAD. Manual sync must remain available.
+    # A new worktree can have ORIG_HEAD, but its old ID is all zeros.
+    old = os.environ.get("ATT_DB_CHECKOUT_FROM", "")
+    if not old.strip("0") or git(root, "symbolic-ref", "-q", "HEAD", check=False):
+        return False
+    original = git(root, "rev-parse", "--verify", "-q", "ORIG_HEAD", check=False)
+    if not original:
+        return False
+    # Rebase starts clean. After a no-op pull, a switch can retain files
+    # from a previous Release. Let normal sync verify them and protect edits.
+    diff = run(["git", "--no-optional-locks", "diff", "--quiet", "--no-ext-diff",
+                "--ignore-submodules=all", "--", "db"], root, check=False)
+    if diff.returncode:
+        return diff.returncode != 1  # An error does not prove this is a normal switch.
+    # With an explicit topic, ORIG_HEAD need not match either checkout
+    # argument. Its local branch still points at the old tip during replay.
+    if old in (original, git(root, "rev-parse", "HEAD")):
+        return True
+    branch = run(
+        ["git", "for-each-ref", "--count=1", "--format=%(refname)", f"--points-at={original}", "refs/heads"],
+        root, check=False,
+    )
+    return branch.returncode != 0 or bool(branch.stdout.strip())
+
+
 def skip_automatic_sync(root: Path) -> bool:
     """Keep the optional Python checkout hook in sync with sync-db.sh."""
     directory = Path(git(root, "rev-parse", "--absolute-git-dir"))
@@ -1118,13 +1145,11 @@ def skip_automatic_sync(root: Path) -> bool:
     )
     if " (start): checkout " in subject:
         return True
-    # The rebase writes ORIG_HEAD before the temporary checkout. Do not
-    # suppress later detached checkouts that inherit the old ORIG_HEAD.
-    old = os.environ.get("ATT_DB_CHECKOUT_FROM")
-    if (not subject and old
-            and git(root, "config", "--bool", "core.logAllRefUpdates", check=False) == "false"
-            and git(root, "rev-parse", "--verify", "-q", "ORIG_HEAD", check=False) == old
-            and not git(root, "symbolic-ref", "-q", "HEAD", check=False)):
+    if not subject and possible_apply_checkout(root):
+        print(
+            "db sync: No HEAD reflog. This may be a rebase. Skipping automatic DB sync.\n"
+            "Run sync_db.py manually after checkout or rebase.", file=sys.stderr,
+        )
         return True
     if git(root, "config", "--bool", "core.sparseCheckout", check=False) != "true":
         return False

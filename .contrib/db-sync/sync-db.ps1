@@ -738,6 +738,26 @@ function Invoke-DbSync {
 	Write-Output "Synchronized $($result.files.Count) db files for $commit from $origin."
 }
 
+# Without a HEAD log, only a detached checkout from the hook can be the
+# temporary --apply checkout. Leave manual invocations available for recovery.
+function Test-PossibleApplyCheckout {
+	$from = $env:ATT_DB_CHECKOUT_FROM
+	# A new worktree can have ORIG_HEAD, but its old ID is all zeros.
+	if (-not $from -or $from -match '^0+$' -or (Get-OptionalGitValue symbolic-ref -q HEAD)) { return $false }
+	$original = Get-OptionalGitValue rev-parse --verify -q ORIG_HEAD
+	if (-not $original) { return $false }
+	# A rebase starts clean. A switch after a no-op pull can carry over
+	# generated files. Let normal sync verify them and protect user edits.
+	& git --no-optional-locks diff --quiet --no-ext-diff --ignore-submodules=all -- db
+	if ($LASTEXITCODE -eq 1) { return $false }
+	if ($LASTEXITCODE -ne 0) { return $true }
+	# ORIG_HEAD identifies the topic, even when rebase starts on another
+	# branch. A named topic still points at its original tip during replay.
+	if ($from -ceq $original -or $from -ceq (Invoke-Git rev-parse HEAD)) { return $true }
+	$branch = & git for-each-ref --count=1 '--format=%(refname)' "--points-at=$original" refs/heads
+	return $LASTEXITCODE -ne 0 -or [bool]$branch
+}
+
 # Git for Windows checks this before starting PowerShell from the hook.
 # Keep direct .cmd and .ps1 calls in auto mode equally safe during a rebase
 # and when a worktree deliberately excludes the entire DB.
@@ -749,11 +769,11 @@ function Test-SkipAutomaticSync {
 	# The --apply checkout can precede creation of its state directory.
 	$subject = Get-OptionalGitValue reflog show -1 '--format=%gs' --no-show-signature --no-notes HEAD
 	if ($subject -clike '* (start): checkout *') { return $true }
-	# ORIG_HEAD may survive many later switches. Compare Git's old HEAD too.
-	if (-not $subject -and $env:ATT_DB_CHECKOUT_FROM -and
-		(Get-OptionalGitValue config --bool core.logAllRefUpdates) -eq 'false' -and
-		(Get-OptionalGitValue rev-parse --verify -q ORIG_HEAD) -ceq $env:ATT_DB_CHECKOUT_FROM -and
-		-not (Get-OptionalGitValue symbolic-ref -q HEAD)) { return $true }
+	if (-not $subject -and (Test-PossibleApplyCheckout)) {
+		[Console]::Error.WriteLine('db sync: No HEAD reflog. This may be a rebase. Skipping automatic DB sync.')
+		[Console]::Error.WriteLine('Run sync-db.sh or sync-db.cmd manually after checkout or rebase.')
+		return $true
+	}
 	if ((Get-OptionalGitValue config --bool core.sparseCheckout) -ne 'true') { return $false }
 	# A manual deletion still has a non-skipped index entry.
 	$entries = @(Invoke-Git ls-files --sparse -t -- db)
