@@ -562,6 +562,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11143, {	-- Postmaster Malown
+					dungeonEncounterID = 2798,	-- Postmaster Malown
 					description =
 						"Use the keys dropped by the Courier to open 3 mailboxes in the instance to get Postmaster Malown to spawn.",
 					cost = {
@@ -695,10 +696,13 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11032, {	-- Malor the Zealous [Classic] / Commander Malor [CATA+]
-					i(12845, {	-- Medallion of Faith
-						provider = { "o", 176112 },	-- Malor's Strongbox
-						description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
-					}),
+					dungeonEncounterID = 476,	-- Malor the Zealous
+					groups = {
+						i(12845, {	-- Medallion of Faith
+							provider = { "o", 176112 },	-- Malor's Strongbox
+							description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
+						}),
+					},
 				}),
 				n(11120, {	-- Crimson Hammersmith [Classic] / Risen Hammersmith [CATA+]
 					provider = { "o", 176325 },	-- Blacksmithing Plans

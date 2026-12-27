@@ -1122,213 +1122,239 @@ instanceroot(741, {	-- Molten Core
 					},
 				})),
 				n(228429, {	-- Lucifron
-					i(17329),	-- Hand of Lucifron
-					i(227533),	-- Incandescent Gloves
-					i(227756),	-- Molten Scaled Gloves
-					i(227759),	-- Scorched Core Gloves
-					i(228263),	-- Sorcerous Dagger
-					i(228262),	-- Crimson Shocker
-					i(228285),	-- Helm of the Lifegiver
-					i(228247),	-- Choker of Enlightenment
-					i(228239),	-- Robe of Volatile Power
-					i(228127),	-- Wristguards of Instability
-					i(228246),	-- Wristguards of Stability
-					i(228240),	-- Flamewaker Legplates
-					i(228244),	-- Manastorm Leggings
-					i(228245),	-- Salamander Scale Pants
-					i(228242),	-- Heavy Dark Iron Ring
-					i(228243),	-- Ring of Spell Power
-					i(16665, {	-- Tome of Tranquilizing Shot
-						classes = { HUNTER },
-						recipeID = 19801,	-- Tranquilizing Shot
-					}),
+					-- The 20-player raid reuses the original battle IDs with different NPCs and loot.
+					dungeonEncounterID = 663,	-- Lucifron
+					groups = {
+						i(17329),	-- Hand of Lucifron
+						i(227533),	-- Incandescent Gloves
+						i(227756),	-- Molten Scaled Gloves
+						i(227759),	-- Scorched Core Gloves
+						i(228263),	-- Sorcerous Dagger
+						i(228262),	-- Crimson Shocker
+						i(228285),	-- Helm of the Lifegiver
+						i(228247),	-- Choker of Enlightenment
+						i(228239),	-- Robe of Volatile Power
+						i(228127),	-- Wristguards of Instability
+						i(228246),	-- Wristguards of Stability
+						i(228240),	-- Flamewaker Legplates
+						i(228244),	-- Manastorm Leggings
+						i(228245),	-- Salamander Scale Pants
+						i(228242),	-- Heavy Dark Iron Ring
+						i(228243),	-- Ring of Spell Power
+						i(16665, {	-- Tome of Tranquilizing Shot
+							classes = { HUNTER },
+							recipeID = 19801,	-- Tranquilizing Shot
+						}),
+					},
 				}),
 				n(228430, {	-- Magmadar
-					i(227534),	-- Incandescent Leggings
-					i(227754),	-- Molten Scaled Leggings
-					i(227763),	-- Scorched Core Leggings
-					i(228248),	-- Earthshaker
-					i(228146),	-- Magmadar's Left Claw
-					i(228229),	-- Obsidian Edged Blade
-					i(228252),	-- Striker's Mark
-					i(228259),	-- Fire Runed Grimoire
-					i(228249),	-- Medallion of Steadfast Might
-					i(228258),	-- Deep Earth Spaulders
-					i(228101),	-- Hide of the Behemoth
-					i(228257),	-- Aged Core Leather Gloves
-					i(228260),	-- Flameguard Gauntlets
-					i(228256),	-- Mana Igniting Cord
-					i(228254),	-- Magma Tempered Boots
-					i(228253),	-- Sabatons of the Flamewalker
-					i(228261),	-- Quick Strike Ring
-					i(228255),	-- Talisman of Ephemeral Power
+					dungeonEncounterID = 664,	-- Magmadar
+					groups = {
+						i(227534),	-- Incandescent Leggings
+						i(227754),	-- Molten Scaled Leggings
+						i(227763),	-- Scorched Core Leggings
+						i(228248),	-- Earthshaker
+						i(228146),	-- Magmadar's Left Claw
+						i(228229),	-- Obsidian Edged Blade
+						i(228252),	-- Striker's Mark
+						i(228259),	-- Fire Runed Grimoire
+						i(228249),	-- Medallion of Steadfast Might
+						i(228258),	-- Deep Earth Spaulders
+						i(228101),	-- Hide of the Behemoth
+						i(228257),	-- Aged Core Leather Gloves
+						i(228260),	-- Flameguard Gauntlets
+						i(228256),	-- Mana Igniting Cord
+						i(228254),	-- Magma Tempered Boots
+						i(228253),	-- Sabatons of the Flamewalker
+						i(228261),	-- Quick Strike Ring
+						i(228255),	-- Talisman of Ephemeral Power
+					},
 				}),
 				n(228431, {	-- Gehennas
-					i(17331),	-- Hand of Gehennas
-					i(227536),	-- Incandescent Boots
-					i(227757),	-- Molten Scaled Boots
-					i(227765),	-- Scorched Core Boots
-					i(228350),	-- Eskhandar's Right Claw
-					i(228263),	-- Sorcerous Dagger
-					i(228262),	-- Crimson Shocker
-					i(228285),	-- Helm of the Lifegiver
-					i(228239),	-- Robe of Volatile Power
-					i(228127),	-- Wristguards of Instability
-					i(228246),	-- Wristguards of Stability
-					i(228240),	-- Flamewaker Legplates
-					i(228244),	-- Manastorm Leggings
-					i(228245),	-- Salamander Scale Pants
-					i(228242),	-- Heavy Dark Iron Ring
-					i(228243),	-- Ring of Spell Power
+					dungeonEncounterID = 665,	-- Gehennas
+					groups = {
+						i(17331),	-- Hand of Gehennas
+						i(227536),	-- Incandescent Boots
+						i(227757),	-- Molten Scaled Boots
+						i(227765),	-- Scorched Core Boots
+						i(228350),	-- Eskhandar's Right Claw
+						i(228263),	-- Sorcerous Dagger
+						i(228262),	-- Crimson Shocker
+						i(228285),	-- Helm of the Lifegiver
+						i(228239),	-- Robe of Volatile Power
+						i(228127),	-- Wristguards of Instability
+						i(228246),	-- Wristguards of Stability
+						i(228240),	-- Flamewaker Legplates
+						i(228244),	-- Manastorm Leggings
+						i(228245),	-- Salamander Scale Pants
+						i(228242),	-- Heavy Dark Iron Ring
+						i(228243),	-- Ring of Spell Power
+					},
 				}),
 				n(228432, {	-- Garr
-					i(227532),	-- Incandescent Hood
-					i(227755),	-- Molten Scaled Helm
-					i(227764),	-- Scorched Core Helm
-					i(228264),	-- Aurastone Hammer
-					i(228265),	-- Brutality Blade
-					i(228160),	-- Faithbringer
-					i(228139),	-- Fist of the Firesworn
-					i(228267),	-- Gutgore Ripper
-					i(228229),	-- Obsidian Edged Blade
-					i(228266),	-- Drillborer Disk
-					i(228142),	-- Earth and Fire
-					i(228259),	-- Fire Runed Grimoire
-					i(228258),	-- Deep Earth Spaulders
-					i(228257),	-- Aged Core Leather Gloves
-					i(228260),	-- Flameguard Gauntlets
-					i(228256),	-- Mana Igniting Cord
-					i(228240),	-- Flamewaker Legplates
-					i(228254),	-- Magma Tempered Boots
-					i(228261),	-- Quick Strike Ring
-					i(228255),	-- Talisman of Ephemeral Power
+					dungeonEncounterID = 666,	-- Garr
+					groups = {
+						i(227532),	-- Incandescent Hood
+						i(227755),	-- Molten Scaled Helm
+						i(227764),	-- Scorched Core Helm
+						i(228264),	-- Aurastone Hammer
+						i(228265),	-- Brutality Blade
+						i(228160),	-- Faithbringer
+						i(228139),	-- Fist of the Firesworn
+						i(228267),	-- Gutgore Ripper
+						i(228229),	-- Obsidian Edged Blade
+						i(228266),	-- Drillborer Disk
+						i(228142),	-- Earth and Fire
+						i(228259),	-- Fire Runed Grimoire
+						i(228258),	-- Deep Earth Spaulders
+						i(228257),	-- Aged Core Leather Gloves
+						i(228260),	-- Flameguard Gauntlets
+						i(228256),	-- Mana Igniting Cord
+						i(228240),	-- Flamewaker Legplates
+						i(228254),	-- Magma Tempered Boots
+						i(228261),	-- Quick Strike Ring
+						i(228255),	-- Talisman of Ephemeral Power
+					},
 				}),
 				n(228433, {	-- Baron Geddon
-					i(227530),	-- Incandescent Belt
-					i(227751),	-- Molten Scaled Belt
-					i(227761),	-- Scorched Core Belt
-					i(228160),	-- Faithbringer
-					i(228139),	-- Fist of the Firesworn
-					i(228229),	-- Obsidian Edged Blade
-					i(228142),	-- Earth and Fire
-					i(228259),	-- Fire Runed Grimoire
-					i(228258),	-- Deep Earth Spaulders
-					i(228257),	-- Aged Core Leather Gloves
-					i(228260),	-- Flameguard Gauntlets
-					i(228256),	-- Mana Igniting Cord
-					i(228240),	-- Flamewaker Legplates
-					i(228254),	-- Magma Tempered Boots
-					i(228261),	-- Quick Strike Ring
-					i(228268),	-- Seal of the Archmagus
-					i(228255),	-- Talisman of Ephemeral Power
+					dungeonEncounterID = 668,	-- Baron Geddon
+					groups = {
+						i(227530),	-- Incandescent Belt
+						i(227751),	-- Molten Scaled Belt
+						i(227761),	-- Scorched Core Belt
+						i(228160),	-- Faithbringer
+						i(228139),	-- Fist of the Firesworn
+						i(228229),	-- Obsidian Edged Blade
+						i(228142),	-- Earth and Fire
+						i(228259),	-- Fire Runed Grimoire
+						i(228258),	-- Deep Earth Spaulders
+						i(228257),	-- Aged Core Leather Gloves
+						i(228260),	-- Flameguard Gauntlets
+						i(228256),	-- Mana Igniting Cord
+						i(228240),	-- Flamewaker Legplates
+						i(228254),	-- Magma Tempered Boots
+						i(228261),	-- Quick Strike Ring
+						i(228268),	-- Seal of the Archmagus
+						i(228255),	-- Talisman of Ephemeral Power
+					},
 				}),
 				n(228434, {	-- Shazzrah
-					i(17332),	-- Hand of Shazzrah
-					i(227531),	-- Incandescent Bindings
-					i(227750),	-- Molten Scaled Bindings
-					i(227760),	-- Scorched Core Bindings
-					i(228263),	-- Sorcerous Dagger
-					i(228262),	-- Crimson Shocker
-					i(228285),	-- Helm of the Lifegiver
-					i(228239),	-- Robe of Volatile Power
-					i(228127),	-- Wristguards of Instability
-					i(228246),	-- Wristguards of Stability
-					i(228240),	-- Flamewaker Legplates
-					i(228244),	-- Manastorm Leggings
-					i(228245),	-- Salamander Scale Pants
-					i(228253),	-- Sabatons of the Flamewalker
-					i(228242),	-- Heavy Dark Iron Ring
-					i(228243),	-- Ring of Spell Power
+					dungeonEncounterID = 667,	-- Shazzrah
+					groups = {
+						i(17332),	-- Hand of Shazzrah
+						i(227531),	-- Incandescent Bindings
+						i(227750),	-- Molten Scaled Bindings
+						i(227760),	-- Scorched Core Bindings
+						i(228263),	-- Sorcerous Dagger
+						i(228262),	-- Crimson Shocker
+						i(228285),	-- Helm of the Lifegiver
+						i(228239),	-- Robe of Volatile Power
+						i(228127),	-- Wristguards of Instability
+						i(228246),	-- Wristguards of Stability
+						i(228240),	-- Flamewaker Legplates
+						i(228244),	-- Manastorm Leggings
+						i(228245),	-- Salamander Scale Pants
+						i(228253),	-- Sabatons of the Flamewalker
+						i(228242),	-- Heavy Dark Iron Ring
+						i(228243),	-- Ring of Spell Power
+					},
 				}),
 				n(228436, {	-- Sulfuron Harbinger
-					i(17330),	-- Hand of Sulfuron
-					i(17203),	-- Sulfuron Ingot
-					i(227532),	-- Incandescent Hood
-					i(227755),	-- Molten Scaled Helm
-					i(227764),	-- Scorched Core Helm
-					i(227537),	-- Incandescent Shoulderpads
-					i(227752),	-- Molten Scaled Shoulderpads
-					i(227762),	-- Scorched Core Shoulderpads
-					i(227535),	-- Incandescent Robe
-					i(227758),	-- Molten Scaled Chest
-					i(227766),	-- Scorched Core Chest
-					i(227531),	-- Incandescent Bindings
-					i(227750),	-- Molten Scaled Bindings
-					i(227760),	-- Scorched Core Bindings
-					i(227533),	-- Incandescent Gloves
-					i(227756),	-- Molten Scaled Gloves
-					i(227759),	-- Scorched Core Gloves
-					i(227530),	-- Incandescent Belt
-					i(227751),	-- Molten Scaled Belt
-					i(227761),	-- Scorched Core Belt
-					i(227534),	-- Incandescent Leggings
-					i(227754),	-- Molten Scaled Leggings
-					i(227763),	-- Scorched Core Leggings
-					i(227536),	-- Incandescent Boots
-					i(227757),	-- Molten Scaled Boots
-					i(227765),	-- Scorched Core Boots
-					i(228128),	-- Hammer of The Black Anvil
-					i(228272),	-- Shadowstrike
-					i(228273, {	-- Thunderstrike
-						description = "Use Shadowstrike to create this item.",
-						provider = { "i", 228272 },	-- Shadowstrike
-					}),
-					i(228263),	-- Sorcerous Dagger
-					i(228262),	-- Crimson Shocker
-					i(228285),	-- Helm of the Lifegiver
-					i(228239),	-- Robe of Volatile Power
-					i(228127),	-- Wristguards of Instability
-					i(228246),	-- Wristguards of Stability
-					i(228260),	-- Flameguard Gauntlets
-					i(228244),	-- Manastorm Leggings
-					i(228245),	-- Salamander Scale Pants
-					i(228242),	-- Heavy Dark Iron Ring
-					i(228243),	-- Ring of Spell Power
+					dungeonEncounterID = 669,	-- Sulfuron Harbinger
+					groups = {
+						i(17330),	-- Hand of Sulfuron
+						i(17203),	-- Sulfuron Ingot
+						i(227532),	-- Incandescent Hood
+						i(227755),	-- Molten Scaled Helm
+						i(227764),	-- Scorched Core Helm
+						i(227537),	-- Incandescent Shoulderpads
+						i(227752),	-- Molten Scaled Shoulderpads
+						i(227762),	-- Scorched Core Shoulderpads
+						i(227535),	-- Incandescent Robe
+						i(227758),	-- Molten Scaled Chest
+						i(227766),	-- Scorched Core Chest
+						i(227531),	-- Incandescent Bindings
+						i(227750),	-- Molten Scaled Bindings
+						i(227760),	-- Scorched Core Bindings
+						i(227533),	-- Incandescent Gloves
+						i(227756),	-- Molten Scaled Gloves
+						i(227759),	-- Scorched Core Gloves
+						i(227530),	-- Incandescent Belt
+						i(227751),	-- Molten Scaled Belt
+						i(227761),	-- Scorched Core Belt
+						i(227534),	-- Incandescent Leggings
+						i(227754),	-- Molten Scaled Leggings
+						i(227763),	-- Scorched Core Leggings
+						i(227536),	-- Incandescent Boots
+						i(227757),	-- Molten Scaled Boots
+						i(227765),	-- Scorched Core Boots
+						i(228128),	-- Hammer of The Black Anvil
+						i(228272),	-- Shadowstrike
+						i(228273, {	-- Thunderstrike
+							description = "Use Shadowstrike to create this item.",
+							provider = { "i", 228272 },	-- Shadowstrike
+						}),
+						i(228263),	-- Sorcerous Dagger
+						i(228262),	-- Crimson Shocker
+						i(228285),	-- Helm of the Lifegiver
+						i(228239),	-- Robe of Volatile Power
+						i(228127),	-- Wristguards of Instability
+						i(228246),	-- Wristguards of Stability
+						i(228260),	-- Flameguard Gauntlets
+						i(228244),	-- Manastorm Leggings
+						i(228245),	-- Salamander Scale Pants
+						i(228242),	-- Heavy Dark Iron Ring
+						i(228243),	-- Ring of Spell Power
+					},
 				}),
 				n(228435, {	-- Golemagg the Incinerator
-					i(17203),	-- Sulfuron Ingot
-					i(227532),	-- Incandescent Hood
-					i(227755),	-- Molten Scaled Helm
-					i(227764),	-- Scorched Core Helm
-					i(227537),	-- Incandescent Shoulderpads
-					i(227752),	-- Molten Scaled Shoulderpads
-					i(227762),	-- Scorched Core Shoulderpads
-					i(227535),	-- Incandescent Robe
-					i(227758),	-- Molten Scaled Chest
-					i(227766),	-- Scorched Core Chest
-					i(227531),	-- Incandescent Bindings
-					i(227750),	-- Molten Scaled Bindings
-					i(227760),	-- Scorched Core Bindings
-					i(227533),	-- Incandescent Gloves
-					i(227756),	-- Molten Scaled Gloves
-					i(227759),	-- Scorched Core Gloves
-					i(227530),	-- Incandescent Belt
-					i(227751),	-- Molten Scaled Belt
-					i(227761),	-- Scorched Core Belt
-					i(227534),	-- Incandescent Leggings
-					i(227754),	-- Molten Scaled Leggings
-					i(227763),	-- Scorched Core Leggings
-					i(227536),	-- Incandescent Boots
-					i(227757),	-- Molten Scaled Boots
-					i(227765),	-- Scorched Core Boots
-					i(228269),	-- Azuresong Mageblade
-					i(228270),	-- Blastershot Launcher
-					i(228229),	-- Obsidian Edged Blade
-					i(228271),	-- Staff of Dominance
-					i(228294),	-- Malistar's Defender
-					i(228259),	-- Fire Runed Grimoire
-					i(228137),	-- Heart of Golemagg
-					i(228147),	-- Magmadar's Horn
-					i(228258),	-- Deep Earth Spaulders
-					i(228257),	-- Aged Core Leather Gloves
-					i(228260),	-- Flameguard Gauntlets
-					i(228256),	-- Mana Igniting Cord
-					i(228240),	-- Flamewaker Legplates
-					i(228254),	-- Magma Tempered Boots
-					i(228261),	-- Quick Strike Ring
-					i(228255),	-- Talisman of Ephemeral Power
+					dungeonEncounterID = 670,	-- Golemagg the Incinerator
+					groups = {
+						i(17203),	-- Sulfuron Ingot
+						i(227532),	-- Incandescent Hood
+						i(227755),	-- Molten Scaled Helm
+						i(227764),	-- Scorched Core Helm
+						i(227537),	-- Incandescent Shoulderpads
+						i(227752),	-- Molten Scaled Shoulderpads
+						i(227762),	-- Scorched Core Shoulderpads
+						i(227535),	-- Incandescent Robe
+						i(227758),	-- Molten Scaled Chest
+						i(227766),	-- Scorched Core Chest
+						i(227531),	-- Incandescent Bindings
+						i(227750),	-- Molten Scaled Bindings
+						i(227760),	-- Scorched Core Bindings
+						i(227533),	-- Incandescent Gloves
+						i(227756),	-- Molten Scaled Gloves
+						i(227759),	-- Scorched Core Gloves
+						i(227530),	-- Incandescent Belt
+						i(227751),	-- Molten Scaled Belt
+						i(227761),	-- Scorched Core Belt
+						i(227534),	-- Incandescent Leggings
+						i(227754),	-- Molten Scaled Leggings
+						i(227763),	-- Scorched Core Leggings
+						i(227536),	-- Incandescent Boots
+						i(227757),	-- Molten Scaled Boots
+						i(227765),	-- Scorched Core Boots
+						i(228269),	-- Azuresong Mageblade
+						i(228270),	-- Blastershot Launcher
+						i(228229),	-- Obsidian Edged Blade
+						i(228271),	-- Staff of Dominance
+						i(228294),	-- Malistar's Defender
+						i(228259),	-- Fire Runed Grimoire
+						i(228137),	-- Heart of Golemagg
+						i(228147),	-- Magmadar's Horn
+						i(228258),	-- Deep Earth Spaulders
+						i(228257),	-- Aged Core Leather Gloves
+						i(228260),	-- Flameguard Gauntlets
+						i(228256),	-- Mana Igniting Cord
+						i(228240),	-- Flamewaker Legplates
+						i(228254),	-- Magma Tempered Boots
+						i(228261),	-- Quick Strike Ring
+						i(228255),	-- Talisman of Ephemeral Power
+					},
 				}),
 				n(228437, {	-- Majordomo Executus
+					dungeonEncounterID = 671,	-- Majordomo Executus
 					provider = { "o", 179703 },	-- Cache of the Firelord
 					groups = {
 						i(18703, {	-- Ancient Petrified Leaf
@@ -1378,52 +1404,54 @@ instanceroot(741, {	-- Molten Core
 					},
 				}),
 				n(228438, {	-- Ragnaros
-					ach(686),	-- Molten Core
-					i(227728),	-- Eye of Sulfuras
-					i(17203),	-- Sulfuron Ingot
-					i(227532),	-- Incandescent Hood
-					i(227755),	-- Molten Scaled Helm
-					i(227764),	-- Scorched Core Helm
-					i(227537),	-- Incandescent Shoulderpads
-					i(227752),	-- Molten Scaled Shoulderpads
-					i(227762),	-- Scorched Core Shoulderpads
-					i(227535),	-- Incandescent Robe
-					i(227758),	-- Molten Scaled Chest
-					i(227766),	-- Scorched Core Chest
-					i(227531),	-- Incandescent Bindings
-					i(227750),	-- Molten Scaled Bindings
-					i(227760),	-- Scorched Core Bindings
-					i(227533),	-- Incandescent Gloves
-					i(227756),	-- Molten Scaled Gloves
-					i(227759),	-- Scorched Core Gloves
-					i(227530),	-- Incandescent Belt
-					i(227751),	-- Molten Scaled Belt
-					i(227761),	-- Scorched Core Belt
-					i(227534),	-- Incandescent Leggings
-					i(227754),	-- Molten Scaled Leggings
-					i(227763),	-- Scorched Core Leggings
-					i(227536),	-- Incandescent Boots
-					i(227757),	-- Molten Scaled Boots
-					i(227765),	-- Scorched Core Boots
-					i(228288),	-- Bonereaver's Edge
-					i(228145),	-- Magmadar's Right Claw
-					i(228296),	-- Perdition's Blade
-					i(228299),	-- Spinal Reaper
-					-- i(228294),	-- Malistar's Defender
-					i(228291),	-- Crown of Destruction
-					i(228289),	-- Choker of the Firelord
-					i(228290),	-- Cloak of the Shrouded Mists
-					i(228292),	-- Dragon's Blood Cape
-					i(228100),	-- Drape of the Fire Lord
-					i(228295),	-- Onslaught Girdle
-					i(228286),	-- Band of Accuria
-					i(228287),	-- Band of Sulfuras
-					i(228293),	-- Essence of the Pure Flame
-					i(228297),	-- Shard of the Flame
+					dungeonEncounterID = 672,	-- Ragnaros
+					groups = {
+						ach(686),	-- Molten Core
+						i(227728),	-- Eye of Sulfuras
+						i(17203),	-- Sulfuron Ingot
+						i(227532),	-- Incandescent Hood
+						i(227755),	-- Molten Scaled Helm
+						i(227764),	-- Scorched Core Helm
+						i(227537),	-- Incandescent Shoulderpads
+						i(227752),	-- Molten Scaled Shoulderpads
+						i(227762),	-- Scorched Core Shoulderpads
+						i(227535),	-- Incandescent Robe
+						i(227758),	-- Molten Scaled Chest
+						i(227766),	-- Scorched Core Chest
+						i(227531),	-- Incandescent Bindings
+						i(227750),	-- Molten Scaled Bindings
+						i(227760),	-- Scorched Core Bindings
+						i(227533),	-- Incandescent Gloves
+						i(227756),	-- Molten Scaled Gloves
+						i(227759),	-- Scorched Core Gloves
+						i(227530),	-- Incandescent Belt
+						i(227751),	-- Molten Scaled Belt
+						i(227761),	-- Scorched Core Belt
+						i(227534),	-- Incandescent Leggings
+						i(227754),	-- Molten Scaled Leggings
+						i(227763),	-- Scorched Core Leggings
+						i(227536),	-- Incandescent Boots
+						i(227757),	-- Molten Scaled Boots
+						i(227765),	-- Scorched Core Boots
+						i(228288),	-- Bonereaver's Edge
+						i(228145),	-- Magmadar's Right Claw
+						i(228296),	-- Perdition's Blade
+						i(228299),	-- Spinal Reaper
+						-- i(228294),	-- Malistar's Defender
+						i(228291),	-- Crown of Destruction
+						i(228289),	-- Choker of the Firelord
+						i(228290),	-- Cloak of the Shrouded Mists
+						i(228292),	-- Dragon's Blood Cape
+						i(228100),	-- Drape of the Fire Lord
+						i(228295),	-- Onslaught Girdle
+						i(228286),	-- Band of Accuria
+						i(228287),	-- Band of Sulfuras
+						i(228293),	-- Essence of the Pure Flame
+						i(228297),	-- Shard of the Flame
+					},
 				}),
-				e(3018, {	-- The Molten Core
+				n(227939, {	-- The Molten Core
 					dungeonEncounterID = 3018,	-- The Molten Core
-					creatureID = 227939,
 					description = "Only available on Molten Heat difficulty.\n\nCan drop loot from any other Molten Core boss. It has no unique drops of its own.",
 				}),
 				spell(458843, {	-- Molten Heat [Heat Level 3]

@@ -11,10 +11,8 @@ instanceroot(2791, applyclassicphase(SOD_PHASE_FOUR, {	-- Storm Cliffs
 	timeline = { ADDED_1_15_3 },
 	lvl = 60,
 	groups = {
-		e(3027, {	-- Azuregos
+		n(6109, {	-- Azuregos
 			dungeonEncounterID = 3027,	-- Azuregos
-			creatureID = 6109,
-			modelScale = 6.0,
 			groups = {
 				i(18704, {	-- Mature Blue Dragon Sinew
 					classes = { HUNTER },
@@ -31,6 +29,11 @@ instanceroot(2791, applyclassicphase(SOD_PHASE_FOUR, {	-- Storm Cliffs
 				i(228384),	-- Snowblind Shoes
 				i(228316),	-- Pattern: Incandescent Mooncloth Vest (RECIPE!)
 				i(228250),	-- Plans: Stronger-hold Gauntlets
+			},
+		}),
+		n(6109, {	-- Azuregos
+			modelScale = 6.0,
+			groups = {
 				i(19130, {	-- Cold Snap
 					timeline = { REMOVED_1_15_3 },
 				}),

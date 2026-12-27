@@ -7145,8 +7145,8 @@ s(125679,13400,{b=1,f=7,loc=43,lvl=42,q=3}),
 s(128433,16724,{f=7,loc=44,lvl=54,q=3,rwp=40003,u=2}),
 s(125682,13403,{b=1,f=4,loc=45,lvl=42,q=3}),
 s(125681,13402,{b=1,f=6,loc=47,lvl=42,q=3})}}),
-n(11032,{
-i(12845,{providers={{"o",176112}},q=1,rwp=40003,u=2})}),
+n(11032,{dungeonEncounterID=476,journalEncounterID=749,g={
+i(12845,{providers={{"o",176112}},q=1,rwp=40003,u=2})}}),
 n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",providers={{"o",176325}},g={
 i(18781,{q=3,rwp=40003,u=2}),
 i(13351,{q=1,rwp=40003,u=2}),
@@ -7507,11 +7507,11 @@ n(5711,{
 s(124002,10803,{b=1,f=25,lvl=50,q=3}),
 s(124004,10805,{b=1,f=21,lvl=50,q=3}),
 s(124003,10804,{b=1,f=23,lvl=50,q=3})}),
-n(5710,{
+n(5710,{dungeonEncounterID=488,journalEncounterID=458,g={
 i(6212,{q=1}),
 s(124005,10806,{b=1,f=4,loc=42,lvl=50,q=3}),
 s(124007,10808,{b=1,f=4,loc=44,lvl=50,q=3}),
-s(124006,10807,{b=1,f=4,loc=46,lvl=50,q=3})}),
+s(124006,10807,{b=1,f=4,loc=46,lvl=50,q=3})}}),
 e(459,{crs={5719,5720,5721,5722},journalEncounterID=459,g={
 s(124922,12463,{b=1,f=26,lvl=50,q=3}),
 s(124764,12243,{b=1,f=29,lvl=50,q=3}),
@@ -7672,15 +7672,15 @@ i(7740,{description="Use this item along with the Shaft of Tsol to create the St
 i(7733,{cost={{"i",7741,1},{"i",7740,1}},description="Use this on the Keystone in the digsite that has the miniature city to open the door to Ironaya.\n\nThis is a reference to the Raiders of the Lost Ark.",q=1,rwp=40100,u=2}),
 o(131474,{description="Talk to the Lore Keeper until he has finished talking and then pick up the quest from The Discs of Norgannon again.",modelScale=3,g={
 i(6064,{q=1})}})}),
-n(6906,{description="This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",r=1,g={
+n(6906,{description="This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",dungeonEncounterID=548,journalEncounterID=468,r=1,g={
 i(9399,{f=37,lvl=35,q=0}),
 s(122845,9401,{b=1,f=25,lvl=35,q=3}),
 s(122844,9400,{b=1,f=32,lvl=35,q=3})}}),
-n(6907,{r=1,g={
+n(6907,{dungeonEncounterID=548,journalEncounterID=468,r=1,g={
 s(122838,9394,{b=1,f=6,loc=40,lvl=35,q=3}),
 s(122842,9398,{b=1,f=5,loc=47,lvl=35,q=3}),
 i(2459,{f=55,lvl=5,q=1})}}),
-n(6908,{r=1,g={
+n(6908,{dungeonEncounterID=548,journalEncounterID=468,r=1,g={
 s(122848,9404,{b=1,f=8,lvl=35,q=3}),
 s(122847,9403,{b=1,f=8,lvl=35,q=3}),
 i(1177,{f=55,q=1})}}),
@@ -7930,9 +7930,9 @@ s(122920,9478,{b=1,f=21,lvl=44,q=3}),
 s(122919,9477,{b=1,f=28,lvl=44,q=3}),
 s(122921,9479,{b=1,f=5,loc=40,lvl=44,q=3}),
 s(122918,9476,{b=1,f=7,loc=41,lvl=44,q=3})}}),
-n(7795,{
+n(7795,{dungeonEncounterID=593,journalEncounterID=482,g={
 i(9234,{q=1}),
-i(10661,{q=1})}),
+i(10661,{q=1})}}),
 e(483,{dungeonEncounterID=594,journalEncounterID=483,npcID=7273,g={
 i(8707,{q=1}),
 s(122909,9467,{b=1,f=20,lvl=44,q=3}),
@@ -8201,7 +8201,7 @@ s(138933,28587,{b=1,f=22,lvl=70,q=4}),
 s(138934,28588,{b=1,f=27,lvl=70,q=4}),
 s(138932,28586,{b=1,f=4,loc=40,lvl=70,q=4}),
 s(138931,28585,{b=1,f=4,loc=47,lvl=70,q=4})}})}}),
-n(17225,{attunement={{"q",9644}},description="Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",lore="Nightbane is a summonable boss found in Karazhan. He is an undead dragon, transformed from the dragon known as Arcanagos, formerly of the Blue Dragonflight.",providers={{"o",194092}},g={
+n(17225,{attunement={{"q",9644}},description="Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",dungeonEncounterID=662,lore="Nightbane is a summonable boss found in Karazhan. He is an undead dragon, transformed from the dragon known as Arcanagos, formerly of the Blue Dragonflight.",providers={{"o",194092}},g={
 s(138950,28604,{b=1,f=28,lvl=70,q=4}),
 s(138957,28611,{b=1,f=8,lvl=70,q=4}),
 s(138952,28606,{b=1,f=8,lvl=70,q=4}),
@@ -16410,9 +16410,9 @@ q(26013,{coords=1150597005460,qg=27990,sourceQuest=26012}),
 q(26034,{qg=40429,sourceQuest=26013,g={
 qo(1,{providers={{"n",39863}}})}}),
 q(26012,{coords=1250306004860,description="You need to have cleared the first four bosses in Icecrown Citadel before this quest will be available to you.",isBreadcrumb=1,maps={115},nextQuests={26013},qg=16128,sourceAchievements={4531,4604}})}),
-n(39751,{description="Must be killed before you can fight General Zarithrian or talk to the quest giver."}),
-n(39747,{description="Must be killed before you can fight General Zarithrian."}),
-n(39746,{description="Must be killed before you can fight Halion."}),
+n(39751,{description="Must be killed before you can fight General Zarithrian or talk to the quest giver.",dungeonEncounterID=1147}),
+n(39747,{description="Must be killed before you can fight General Zarithrian.",dungeonEncounterID=1149}),
+n(39746,{description="Must be killed before you can fight Halion.",dungeonEncounterID=1148}),
 d(3,{
 e(1652,{dungeonEncounterID=1150,npcID=39863,g={
 ach(4817),
@@ -21862,18 +21862,18 @@ s(212380,69630,{b=1,f=6,loc=44,lvl=85,modID=2,q=4}),
 s(212382,69632,{b=1,f=1,lvl=85,modID=2,q=4}),
 s(212383,69633,{b=1,f=7,loc=44,lvl=85,modID=2,q=4}),
 s(212381,69631,{b=1,f=27,lvl=85,modID=2,q=4})}}),
-n(52258,{
+n(52258,{journalEncounterID=177,g={
 i(69635,{b=1,f=51,lvl=85,modID=2,q=4}),
-s(212384,69634,{b=1,f=5,loc=47,lvl=85,modID=2,q=4})}),
-n(52271,{
+s(212384,69634,{b=1,f=5,loc=47,lvl=85,modID=2,q=4})}}),
+n(52271,{journalEncounterID=178,g={
 s(212386,69637,{b=1,f=31,lvl=85,modID=2,q=4}),
-s(212385,69636,{b=1,f=34,lvl=85,modID=2,q=4})}),
-n(52269,{
+s(212385,69636,{b=1,f=34,lvl=85,modID=2,q=4})}}),
+n(52269,{journalEncounterID=179,g={
 s(212387,69638,{b=1,f=34,lvl=85,modID=2,q=4}),
-s(212388,69639,{b=1,f=25,lvl=85,modID=2,q=4})}),
-n(52286,{
+s(212388,69639,{b=1,f=25,lvl=85,modID=2,q=4})}}),
+n(52286,{journalEncounterID=180,g={
 s(212389,69640,{b=1,f=6,loc=46,lvl=85,modID=2,q=4}),
-s(212390,69641,{b=1,f=7,loc=42,lvl=85,modID=2,q=4})})}}),
+s(212390,69641,{b=1,f=7,loc=42,lvl=85,modID=2,q=4})}})}}),
 n(52438,{
 crit(16809,{achID=5744})}),
 n(52392,{

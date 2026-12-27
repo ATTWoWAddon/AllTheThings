@@ -898,6 +898,7 @@ instanceroot(230, {	-- Dire Maul
 					description = "Talk to him for him to break down the door.",
 				}),
 				n(16097, {	-- Isalien
+					dungeonEncounterID = 3759,	-- Isalien
 					description = "This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",
 					cost = {{ "i", 22050, 1 }},	-- Brazier of Beckoning [Isalien]
 					attunement = { { "i", 22057 } },	-- Brazier of Invocation

@@ -6070,10 +6070,10 @@ n(6489,{
 s(2913,7687,{b=1,f=23,lvl=12}),
 s(2914,7688,{b=1,f=7,loc=42,lvl=12}),
 i(7686,{b=1,f=52,lvl=13})})}}),
-n(3983,{awp=100107,g={
+n(3983,{awp=100107,dungeonEncounterID=444,g={
 s(2910,7683,{b=1,f=34,lvl=12}),
 s(2909,7682,{b=1,f=20,lvl=13})}}),
-n(4543,{awp=100107,g={
+n(4543,{awp=100107,dungeonEncounterID=2818,g={
 s(2912,7685,{b=1,f=1,lvl=12}),
 s(2911,7684,{b=1,f=4,loc=41,lvl=12})}})}),
 h(-362,{
@@ -6106,11 +6106,11 @@ i(65966,{b=1,f=52,u=2}),
 s(33288,65916,{b=1,f=5,loc=45,u=2}),
 s(33312,65942,{b=1,f=8,u=2})}}),
 q(26987,{awp=40003,coords=260790007960,isBreadcrumb=1,nextQuests={26959},qg=14741,r=1,rwp=50004,u=2})}),
-n(3974,{awp=100107,g={
+n(3974,{awp=100107,dungeonEncounterID=446,g={
 s(2922,7710,{b=1,f=28,lvl=13}),
 s(2950,7756,{b=1,f=5,loc=44,lvl=13}),
 i(3456,{awp=10100,b=1,f=53,lvl=13,rwp=50004,spellID=9515,u=2})}}),
-n(6487,{awp=100107,g={
+n(6487,{awp=100107,dungeonEncounterID=447,g={
 s(2926,7714,{b=1,f=20,lvl=13}),
 s(2925,7713,{b=1,f=28,lvl=13}),
 s(2924,7712,{b=1,f=4,loc=41,lvl=13}),
@@ -6142,7 +6142,7 @@ qo(1,{providers={{"n",4295}},u=2}),
 qo(2,{providers={{"n",4289}},u=2}),
 qo(3,{providers={{"n",4290}},u=2}),
 qo(4,{providers={{"n",4292}},u=2})}})}),
-n(3975,{awp=100107,g={
+n(3975,{awp=100107,dungeonEncounterID=448,g={
 s(2927,7717,{b=1,f=22,lvl=14}),
 s(2929,7719,{b=1,f=7,loc=40,lvl=14}),
 s(2928,7718,{b=1,f=7,loc=41,lvl=14}),
@@ -6167,16 +6167,16 @@ q(26991,{coords=700352003060,isBreadcrumb=1,nextQuests={26967},qg=4791,r=1,rwp=5
 q(26985,{coords=690460004900,isBreadcrumb=1,nextQuests={26976},qg=3936,r=2,rwp=50004,u=2}),
 q(26996,{qg=44805,rwp=50004,u=2,g={
 qo(1,{providers={{"n",4542}},u=2})}})}),
-n(4542,{awp=100107,g={
+n(4542,{awp=100107,dungeonEncounterID=449,g={
 s(7720,19507,{b=1,f=4,loc=41,lvl=15}),
 s(7721,19508,{b=1,f=5,loc=43,lvl=15}),
 s(7722,19509,{b=1,f=6,loc=47,lvl=15})}}),
-n(3976,{awp=100107,g={
+n(3976,{awp=100107,dungeonEncounterID=450,g={
 s(2934,7726,{b=1,f=8,lvl=15}),
 s(2933,7724,{b=1,f=6,loc=44,lvl=15}),
 s(2932,7723,{b=1,f=24,lvl=15}),
 s(3915,10330,{b=1,f=6,loc=46,lvl=14})}}),
-n(3977,{awp=100107,g={
+n(3977,{awp=100107,dungeonEncounterID=450,g={
 s(2931,7721,{awp=110002,b=1,f=23,lvl=15}),
 i(7722,{awp=110002,b=1,f=51,lvl=15}),
 s(2930,7720,{awp=110002,b=1,f=4,loc=40,lvl=15})}})}})}}),
@@ -6506,7 +6506,7 @@ s(6847,16716,{crs={10499,10500,11257},f=5,loc=45,lvl=22,modID=1,rwp=40003,u=2}),
 s(6845,16714,{cr=10495,f=5,loc=43,lvl=22,modID=1,rwp=40003,u=2})}}),
 n(14861,{awp=100105,g={
 i(13523,{awp=10300,modID=1,rwp=50004,u=2})}}),
-n(10506,{awp=100105,description="Can only be summoned if someone in your group has the Blood of Innocents.",providers={{"i",206370},{"o",175564}},g={
+n(10506,{awp=100105,description="Can only be summoned if someone in your group has the Blood of Innocents.",dungeonEncounterID=451,providers={{"i",206370},{"o",175564}},g={
 s(5092,14024,{b=1,f=20,lvl=17,modID=1}),
 s(5088,13983,{b=1,f=22,lvl=17,modID=1}),
 i(13960,{b=1,f=51,lvl=17,modID=1}),
@@ -6517,7 +6517,7 @@ s(5077,13956,{b=1,f=4,loc=45,lvl=17,modID=1}),
 s(6865,16734,{awp=10300,b=1,f=7,loc=47,lvl=23,modID=1,rwp=40003,u=2}),
 s(5085,13967,{b=1,f=6,loc=47,lvl=17,modID=1}),
 crit(60409,{achID=18558,id=2})}}),
-n(10503,{awp=100105,g={
+n(10503,{awp=100105,dungeonEncounterID=452,g={
 i(13523,{awp=10300,modID=1,rwp=50004,u=2}),
 i(13725),
 o(180794,{description="Jandice Barov drops this item when killed, which teaches Felcloth Bag. You must be a tailor of skill 285 or higher to learn this recipe.",g={
@@ -6530,7 +6530,7 @@ s(5456,14548,{b=1,f=6,loc=41,lvl=17,modID=1}),
 s(5454,14543,{awp=10300,b=1,f=4,isBounty=1,loc=44,lvl=17,modID=1,rwp=20001,u=2}),
 s(5455,14545,{b=1,f=5,loc=46,lvl=17,modID=1}),
 s(7433,18690,{b=1,f=7,loc=46,lvl=17,modID=1})}}),
-n(11622,{awp=100105,g={
+n(11622,{awp=100105,dungeonEncounterID=453,g={
 i(13873,{awp=11101,description="You must use this item on the door prior to Vectus and Marduk.",modID=1,rwp=40003,u=2}),
 i(206371,{b=1,description="You must use this item on the door prior to Vectus and Marduk.",modID=1}),
 i(18782,{awp=11101,modID=1,rwp=40003,u=2}),
@@ -6548,13 +6548,13 @@ s(7479,18759,{b=1,f=22,lvl=24,modID=1,u=2}),
 s(7480,18761,{b=1,f=27,lvl=24,modID=1,u=2}),
 s(7478,18758,{b=1,f=20,lvl=24,modID=1,spellID=18098,u=2}),
 i(18760,{b=1,f=52,lvl=24,modID=1,spellID=20885,u=2})}}),
-n(10433,{awp=100105,g={
+n(10433,{awp=100105,dungeonEncounterID=454,g={
 s(5481,14576,{b=1,f=25,lvl=17,modID=1}),
 s(7434,18692,{b=1,f=7,loc=47,lvl=17,modID=1})}}),
-n(10432,{awp=100105,g={
+n(10432,{awp=100105,dungeonEncounterID=455,g={
 i(18691,{b=1,f=51,lvl=17,modID=1}),
 s(5482,14577,{b=1,f=4,loc=46,lvl=17,modID=1})}}),
-n(10508,{awp=100105,g={
+n(10508,{awp=100105,dungeonEncounterID=456,g={
 i(13626,{cost={{"i",13752,1}},description="Use the Keepsake on him before he dies to turn him back into a human."}),
 r(17637,{itemID=13521,requireSkill=171,skillID=2485}),
 s(5436,14487,{b=1,f=23,lvl=17,modID=1,spellID=265176}),
@@ -6605,20 +6605,20 @@ s(5528,14632,{b=1,f=4,loc=46,lvl=17,modID=1}),
 s(5527,14631,{b=1,f=4,loc=47,lvl=17,modID=1}),
 s(188665,207060,{b=1,f=8,lvl=24,modID=1}),
 s(188664,207059,{b=1,f=25,lvl=24,modID=1})}}),
-n(10505,{awp=100105,g={
+n(10505,{awp=100105,dungeonEncounterID=457,g={
 s(6841,16710,{awp=10300,f=5,loc=43,lvl=22,modID=1,rwp=40003,u=2})}}),
-n(11261,{awp=100105,g={
+n(11261,{awp=100105,dungeonEncounterID=458,g={
 i(206370,{b=1,f=55,modID=1}),
 i(13523,{awp=10300,modID=1,rwp=50004,u=2}),
 s(6815,16684,{awp=10300,f=4,loc=44,lvl=23,modID=1,rwp=40003,u=2}),
 s(5518,14617,{b=1,f=10,modID=1})}}),
-n(10901,{awp=100105,g={
+n(10901,{awp=100105,dungeonEncounterID=459,g={
 s(6836,16705,{awp=10300,f=4,loc=44,lvl=23,modID=1,rwp=40003,u=2})}}),
-n(10507,{awp=100105,g={
+n(10507,{awp=100105,dungeonEncounterID=460,g={
 s(6847,16716,{awp=10300,f=5,loc=45,lvl=22,modID=1,rwp=40003,u=2})}}),
-n(10504,{awp=100105,g={
+n(10504,{awp=100105,dungeonEncounterID=461,g={
 s(6853,16722,{awp=10300,f=7,loc=43,lvl=22,modID=1,rwp=40003,u=2})}}),
-n(1853,{awp=100105,description="You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",g={
+n(1853,{awp=100105,description="You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",dungeonEncounterID=463,g={
 i(206373,{b=1,description="Drops only with equipped Argent Dawn Commission",providers={{"i",12846}}}),
 r(18458,{itemID=14514,requireSkill=197,skillID=2540}),
 r(17580,{b=1,itemID=13501,requireSkill=171,skillID=2485}),
@@ -7294,7 +7294,7 @@ s(4872,13394,{b=1,f=7,loc=42,lvl=21}),
 s(4873,13395,{b=1,f=5,loc=44,lvl=21})})}),
 n(11058,{
 i(13172)}),
-n(11143,{description="Click any 3 mailboxes in the instance to get Postmaster Malown to spawn.",g={
+n(11143,{description="Click any 3 mailboxes in the instance to get Postmaster Malown to spawn.",dungeonEncounterID=1885,journalEncounterID=2633,g={
 s(4871,13393,{b=1,f=24,lvl=20,spellID=364917}),
 s(4869,13390,{b=1,f=4,loc=40,lvl=20}),
 s(4867,13388,{b=1,f=4,loc=42,lvl=20}),
@@ -7323,9 +7323,9 @@ s(89409,151403,{awp=70300,b=1,f=5,loc=44,lvl=18}),
 s(6855,16724,{f=7,loc=44,lvl=23,rwp=40003,u=2}),
 s(4881,13403,{b=1,f=4,loc=45,lvl=18}),
 s(4880,13402,{b=1,f=6,loc=47,lvl=18})}}),
-n(11032,{
+n(11032,{dungeonEncounterID=476,journalEncounterID=749,g={
 i(12845,{providers={{"o",176112}},rwp=40003,u=2}),
-i(22403,{b=1,f=51,lvl=18})}),
+i(22403,{b=1,f=51,lvl=18})}}),
 n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",providers={{"o",176325}},g={
 i(18781,{rwp=40003,u=2}),
 i(13351,{rwp=40003,u=2}),
@@ -8170,9 +8170,9 @@ s(89454,151460,{awp=70300,b=1,f=4,loc=42,lvl=19}),
 s(89455,151461,{awp=70300,b=1,f=6,loc=46,lvl=19}),
 crit(70567,{achID=40998,awp=110005,e=242,id=4}),
 crit(70567,{achID=41000,awp=110005,e=242,id=4})}}),
-n(7795,{
+n(7795,{dungeonEncounterID=593,journalEncounterID=482,g={
 i(9234),
-i(10661)}),
+i(10661)}}),
 e(483,{dungeonEncounterID=594,journalEncounterID=483,npcID=7273,g={
 r(405205,{awp=100007,itemID=204406,requireSkill=755,skillID=2524}),
 i(8707),
@@ -8456,7 +8456,7 @@ s(12567,28587,{b=1,f=22,lvl=27}),
 s(12568,28588,{b=1,f=27,lvl=27}),
 s(12566,28586,{b=1,f=4,loc=40,lvl=27}),
 s(12565,28585,{b=1,f=4,loc=47,lvl=27,spellID=39937})}})}}),
-n(17225,{description="Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",lore="Nightbane is a summonable boss found in Karazhan. He is an undead dragon, transformed from the dragon known as Arcanagos, formerly of the Blue Dragonflight.",providers={{"o",194092}},g={
+n(17225,{description="Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",dungeonEncounterID=662,lore="Nightbane is a summonable boss found in Karazhan. He is an undead dragon, transformed from the dragon known as Arcanagos, formerly of the Blue Dragonflight.",providers={{"o",194092}},g={
 s(12579,28604,{b=1,f=28,lvl=27}),
 s(12584,28611,{b=1,f=8,lvl=27}),
 s(12581,28606,{b=1,f=8,lvl=27}),
@@ -17361,9 +17361,9 @@ q(26013,{coords=1150597005460,lvl=30,qg=27990,sourceQuest=26012}),
 q(26034,{lvl=30,qg=40429,sourceQuest=26013,g={
 qo(1,{providers={{"n",39863}}})}}),
 q(26012,{coords=1250306004860,description="You need to have cleared the first four bosses in Icecrown Citadel before this quest will be available to you.",isBreadcrumb=1,lvl=30,maps={115},nextQuests={26013},qg=16128,sourceAchievements={4531,4604}})}),
-n(39751,{description="Must be killed before you can fight General Zarithrian or talk to the quest giver."}),
-n(39747,{description="Must be killed before you can fight General Zarithrian."}),
-n(39746,{description="Must be killed before you can fight Halion."}),
+n(39751,{description="Must be killed before you can fight General Zarithrian or talk to the quest giver.",dungeonEncounterID=1147}),
+n(39747,{description="Must be killed before you can fight General Zarithrian.",dungeonEncounterID=1149}),
+n(39746,{description="Must be killed before you can fight Halion.",dungeonEncounterID=1148}),
 d(3,{
 e(1652,{dungeonEncounterID=1150,journalEncounterID=1652,npcID=39863,g={
 ach(4817),
@@ -22590,18 +22590,18 @@ s(35539,69630,{b=1,f=6,loc=44,lvl=32,modID=2}),
 s(35541,69632,{b=1,f=1,lvl=32,modID=2}),
 s(35542,69633,{b=1,f=7,loc=44,lvl=32,modID=2}),
 s(35540,69631,{b=1,f=27,lvl=32,modID=2})}}),
-n(52258,{
+n(52258,{journalEncounterID=177,g={
 i(69635,{b=1,f=51,lvl=32,modID=2}),
-s(35543,69634,{b=1,f=5,loc=47,lvl=32,modID=2})}),
-n(52271,{
+s(35543,69634,{b=1,f=5,loc=47,lvl=32,modID=2})}}),
+n(52271,{journalEncounterID=178,g={
 s(35545,69637,{b=1,f=31,lvl=32,modID=2}),
-s(35544,69636,{b=1,f=34,lvl=32,modID=2})}),
-n(52269,{
+s(35544,69636,{b=1,f=34,lvl=32,modID=2})}}),
+n(52269,{journalEncounterID=179,g={
 s(35546,69638,{b=1,f=34,lvl=32,modID=2}),
-s(35547,69639,{b=1,f=25,lvl=32,modID=2})}),
-n(52286,{
+s(35547,69639,{b=1,f=25,lvl=32,modID=2})}}),
+n(52286,{journalEncounterID=180,g={
 s(35548,69640,{b=1,f=6,loc=46,lvl=32,modID=2}),
-s(35549,69641,{b=1,f=7,loc=42,lvl=32,modID=2})})}}),
+s(35549,69641,{b=1,f=7,loc=42,lvl=32,modID=2})}})}}),
 n(52438,{
 crit(16809,{achID=5744})}),
 n(52392,{
@@ -42754,7 +42754,7 @@ i(142171,{b=1,f=52,lvl=40,modID=23,spellID=234113}),
 s(83037,142143,{b=1,f=5,loc=46,lvl=40,modID=23}),
 i(142177,{b=1,f=54,lvl=40,modID=23}),
 i(142189,{b=1,f=54,lvl=40,modID=23})}}),
-n(114895,{cr=115038,description="In order to summon Nightbane, you must find Soul Fragments scattered throughout Karazhan.\n\n1. Go to Opera and complete the encounter. Click the fragment in the audience.\n\n2. Head towards Maiden. Click the fragment in the room just before the boss.\n\n3. Go to Moroes and complete the encounter. Click the fragment behind the table. Pick up the key that appears on the ground after Moroes dies.\n\n4. Go to the spider room (the far top-right corner of Servant's Quarters) and click the fragment.\n\n5. Go to Curator, complete the encounter, and click the fragment.\n\nRun down to where Nightbane was summoned in the Burning Crusade days. Medivh will be there.\n\nTalk to Medivh.\n",g={
+n(114895,{cr=115038,description="In order to summon Nightbane, you must find Soul Fragments scattered throughout Karazhan.\n\n1. Go to Opera and complete the encounter. Click the fragment in the audience.\n\n2. Head towards Maiden. Click the fragment in the room just before the boss.\n\n3. Go to Moroes and complete the encounter. Click the fragment behind the table. Pick up the key that appears on the ground after Moroes dies.\n\n4. Go to the spider room (the far top-right corner of Servant's Quarters) and click the fragment.\n\n5. Go to Curator, complete the encounter, and click the fragment.\n\nRun down to where Nightbane was summoned in the Burning Crusade days. Medivh will be there.\n\nTalk to Medivh.\n",dungeonEncounterID=2031,g={
 mnt(231428,{b=1,itemID=142552,lvl=10}),
 i(143556,{b=1,description="You must complete the full quest chain before this will drop from the boss."}),
 s(83084,142303,{b=1,f=7,loc=42,lvl=45,modID=23,spellID=231626}),
@@ -46992,7 +46992,7 @@ q(52775,{isWorldQuest=1,r=1,g={
 qo(1,{providers={{"o",293727}}}),
 qo(2,{providers={{"n",128652}}})}})}),
 d(104,{difficulties={2,23,8},g={
-e(2132,{dungeonEncounterID=2098,journalEncounterID=2132,npcID=128650,g={
+e(2132,{dungeonEncounterID=2098,journalEncounterID=2654,npcID=128650,g={
 s(96014,159972,{b=1,f=29}),
 s(96017,159973,{b=1,f=23}),
 s(98570,159968,{b=1,f=5,loc=44}),
@@ -47001,7 +47001,7 @@ s(95675,159427,{b=1,f=7,loc=46}),
 s(96008,159969,{b=1,f=6,loc=46}),
 s(95771,159251,{b=1,f=4,loc=47}),
 i(162541,{b=1,f=52})}}),
-e(2133,{awp=120001,dungeonEncounterID=2097,journalEncounterID=2133,npcID=128649,r=1,g={
+e(2133,{awp=120001,dungeonEncounterID=2097,npcID=128649,r=1,g={
 s(95500,159647,{b=1,f=29}),
 s(95485,159648,{b=1,f=23}),
 s(98471,159328,{b=1,f=5,loc=44}),

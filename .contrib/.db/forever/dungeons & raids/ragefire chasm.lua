@@ -128,37 +128,49 @@ instanceroot(226, {	-- Ragefire Chasm
 			}),
 		}),
 		n(11517, {	-- Oggleflint <Ragefire Chieftain>
-			i(272999, {	-- Barbaric Crossbow
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(272998, {	-- Bone Knuckles
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(272996, {	-- Trogg Scepter
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2732,	-- Oggleflint
+			groups = {
+				i(272999, {	-- Barbaric Crossbow
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(272998, {	-- Bone Knuckles
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(272996, {	-- Trogg Scepter
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(11520, {	-- Taragaman the Hungerer
-			i(14540),	-- Taragaman the Hungerer's Heart (QI!)
-			i(14145),	-- Cursed Felblade
-			i(14149),	-- Subterranean Cape
-			i(14148),	-- Crystalline Cuffs
+			dungeonEncounterID = 2733,	-- Taragaman the Hungerer
+			groups = {
+				i(14540),	-- Taragaman the Hungerer's Heart (QI!)
+				i(14145),	-- Cursed Felblade
+				i(14149),	-- Subterranean Cape
+				i(14148),	-- Crystalline Cuffs
+			},
 		}),
 		n(11518, {	-- Jergosh the Invoker
-			i(14151),	-- Chanting Blade
-			i(14150),	-- Robe of Evocation
-			i(14147),	-- Cavedweller Bracers
+			dungeonEncounterID = 2734,	-- Jergosh the Invoker
+			groups = {
+				i(14151),	-- Chanting Blade
+				i(14150),	-- Robe of Evocation
+				i(14147),	-- Cavedweller Bracers
+			},
 		}),
 		n(11519, {	-- Bazzalan
-			i(273007, {	-- Chasm Walkers
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273005, {	-- Satyrskin Cloak
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273003, {	-- Searing Dagger
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2735,	-- Bazzalan
+			groups = {
+				i(273007, {	-- Chasm Walkers
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273005, {	-- Satyrskin Cloak
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273003, {	-- Searing Dagger
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 	},
 });

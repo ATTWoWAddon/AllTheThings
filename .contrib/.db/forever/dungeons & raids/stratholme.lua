@@ -497,6 +497,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11143, {	-- Postmaster Malown
+					dungeonEncounterID = 2798,	-- Postmaster Malown
 					description = "Use the keys dropped by the Courier to open 3 mailboxes in the instance to get Postmaster Malown to spawn.",
 					cost = {
 						{ "i", 13303, 1 },	-- Crusaders' Square Postbox Key
@@ -549,19 +550,22 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11032, {	-- Malor the Zealous
-					i(12845, {	-- Medallion of Faith
-						description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
-						provider = { "o", 176112 },	-- Malor's Strongbox
-					}),
-					i(276397, {	-- Hand of the Zealous
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(276399, {	-- Plate of the Scarlet Bastion
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(276398, {	-- Scarlet Malice
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 476,	-- Malor the Zealous
+					groups = {
+						i(12845, {	-- Medallion of Faith
+							description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
+							provider = { "o", 176112 },	-- Malor's Strongbox
+						}),
+						i(276397, {	-- Hand of the Zealous
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(276399, {	-- Plate of the Scarlet Bastion
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(276398, {	-- Scarlet Malice
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 				n(11120, {	-- Crimson Hammersmith
 					description = "Found in the Hoard on the way to Cannon Master Willey.",
@@ -645,6 +649,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(16102, {	-- Sothos
+					dungeonEncounterID = 3760,	-- Sothos and Jarien
 					crs = { 16101 },	-- Jarien
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",
 					cost = {{ "i", 22051, 1 }},	-- Brazier of Beckoning [Jarien & Sothos]

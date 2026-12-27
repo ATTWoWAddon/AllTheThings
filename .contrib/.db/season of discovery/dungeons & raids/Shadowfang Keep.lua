@@ -171,6 +171,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				i(1484),	-- Witching Stave
 			}),
 			n(3914, {	-- Rethilgore <The Cell Keeper>
+				dungeonEncounterID = 2748,	-- Rethilgore
 				groups = {
 					i(5254),	-- Rugged Spaulders
 				},
@@ -180,6 +181,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				i(932),	-- Fel Steed Saddlebags
 			}),
 			n(3886, {	-- Razorclaw the Butcher
+				dungeonEncounterID = 2749,	-- Razorclaw the Butcher
 				groups = {
 					i(1292),	-- Butcher's Cleaver
 					i(6633),	-- Butcher's Slicer
@@ -217,12 +219,14 @@ instanceroot(64, {	-- Shadowfang Keep
 				}),
 			}),
 			n(4279, {	-- Odo the Blindwatcher
+				dungeonEncounterID = 2752,	-- Odo the Blindwatcher
 				groups = {
 					i(6318),	-- Odo's Ley Staff
 					i(6319),	-- Girdle of the Blindwatcher
 				},
 			}),
 			n(4274, {	-- Fenrus the Devourer
+				dungeonEncounterID = 2753,	-- Fenrus the Devourer
 				groups = {
 					i(3230),	-- Black Wolf Bracers
 					i(6340),	-- Fenrus' Hide
@@ -234,12 +238,14 @@ instanceroot(64, {	-- Shadowfang Keep
 				},
 			}),
 			n(3927, {	-- Wolf Master Nandos
+				dungeonEncounterID = 2754,	-- Wolf Master Nandos
 				groups = {
 					i(3748),	-- Feline Mantle
 					i(6314),	-- Wolfmaster Cape
 				},
 			}),
 			n(4275, {	-- Archmage Arugal
+				dungeonEncounterID = 2755,	-- Archmage Arugal
 				groups = {
 					ach(631, {	-- Shadowfang Keep
 						races = HORDE_ONLY,

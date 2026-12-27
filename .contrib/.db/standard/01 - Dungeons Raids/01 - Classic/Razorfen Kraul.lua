@@ -326,6 +326,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(6168, {	-- Roogug
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2773,	-- Roogug
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 4.0.3
 				description = "Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",
@@ -337,12 +340,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			n(4424, {	-- Aggem Thorncurse <Death's Head Prophet>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2774,	-- Aggem Thorncurse
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6681),	-- Thornspike
 				},
 			}),
 			n(4428, {	-- Death Speaker Jargba <Death's Head Captain>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2775,	-- Death Speaker Jargba
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(2816),	-- Death Speaker Scepter
@@ -392,6 +401,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(4420, {	-- Overlord Ramtusk
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2776,	-- Overlord Ramtusk
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6687),	-- Corpsemaker
@@ -438,6 +450,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			n(4422, {	-- Agathelos the Raging
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2777,	-- Agathelos the Raging
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6691),	-- Swinetusk Shank

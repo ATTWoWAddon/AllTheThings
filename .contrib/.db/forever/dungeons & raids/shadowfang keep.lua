@@ -118,25 +118,31 @@ instanceroot(64, {	-- Shadowfang Keep
 			i(1484),	-- Witching Stave
 		}),
 		n(3914, {	-- Rethilgore <The Cell Keeper>
-			i(273456, {	-- Cell Keeper's Claws
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(5254),	-- Rugged Spaulders
-			i(273457, {	-- Sorcerer Collar
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2748,	-- Rethilgore
+			groups = {
+				i(273456, {	-- Cell Keeper's Claws
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(5254),	-- Rugged Spaulders
+				i(273457, {	-- Sorcerer Collar
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(3864, {	-- Fel Steed/Shadow Charger
 			i(6341),	-- Eerie Stable Lantern
 			i(932),	-- Fel Steed Saddlebags
 		}),
 		n(3886, {	-- Razorclaw the Butcher
-			i(273096, {	-- Blueprint: Tanning Rack (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(1292),	-- Butcher's Cleaver
-			i(6633),	-- Butcher's Slicer
-			i(6226),	-- Bloody Apron
+			dungeonEncounterID = 2749,	-- Razorclaw the Butcher
+			groups = {
+				i(273096, {	-- Blueprint: Tanning Rack (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(1292),	-- Butcher's Cleaver
+				i(6633),	-- Butcher's Slicer
+				i(6226),	-- Bloody Apron
+			},
 		}),
 		e(97, {	-- Baron Silverlaine
 			dungeonEncounterID = 2750,	-- Baron Silverlaine
@@ -174,34 +180,46 @@ instanceroot(64, {	-- Shadowfang Keep
 			}),
 		}),
 		n(4279, {	-- Odo the Blindwatcher
-			i(6318),	-- Odo's Ley Staff
-			i(6319),	-- Girdle of the Blindwatcher
-			i(273645, {	-- Blindwatcher's Sight
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2752,	-- Odo the Blindwatcher
+			groups = {
+				i(6318),	-- Odo's Ley Staff
+				i(6319),	-- Girdle of the Blindwatcher
+				i(273645, {	-- Blindwatcher's Sight
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(4274, {	-- Fenrus the Devourer
-			i(3230),	-- Black Wolf Bracers
-			i(6340),	-- Fenrus' Hide
-			i(273646, {	-- Half-Eaten Boots
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2753,	-- Fenrus the Devourer
+			groups = {
+				i(3230),	-- Black Wolf Bracers
+				i(6340),	-- Fenrus' Hide
+				i(273646, {	-- Half-Eaten Boots
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(4627, {	-- Arugal's Voidwalker
 			i(5943),	-- Rift Bracers
 		}),
 		n(3927, {	-- Wolf Master Nandos
-			i(3748),	-- Feline Mantle
-			i(6314),	-- Wolfmaster Cape
-			i(273647, {	-- Worgpelt Leggings
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2754,	-- Wolf Master Nandos
+			groups = {
+				i(3748),	-- Feline Mantle
+				i(6314),	-- Wolfmaster Cape
+				i(273647, {	-- Worgpelt Leggings
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(4275, {	-- Archmage Arugal
-			i(5442),	-- Head of Arugal
-			i(6220),	-- Meteor Shard
-			i(6324),	-- Robes of Arugal
-			i(6392),	-- Belt of Arugal
+			dungeonEncounterID = 2755,	-- Archmage Arugal
+			groups = {
+				i(5442),	-- Head of Arugal
+				i(6220),	-- Meteor Shard
+				i(6324),	-- Robes of Arugal
+				i(6392),	-- Belt of Arugal
+			},
 		}),
 	},
 });

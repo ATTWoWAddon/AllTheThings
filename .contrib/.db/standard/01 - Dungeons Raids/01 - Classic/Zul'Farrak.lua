@@ -370,6 +370,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE MOP
 			n(7796, {	-- Nekrum Gutchewer
+				dungeonEncounterID = 598,	-- Nekrum Gutchewer
 				description = "He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",
 				groups = {
 					i(9471, {	-- Nekrum's Medallion
@@ -381,13 +382,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			e(487, {	-- Nekrum & Sezzi'ziz
 				-- #if AFTER MOP
 				journalEncounterID = 487,	-- Nekrum & Sezz'ziz
-				-- #endif
-				-- #if AFTER MOP
+				-- One guide entry covers both bosses. Neither 598 nor 599 covers the pair.
 				crs = {
 					7796,	-- Nekrum Gutchewer
 					7275,	-- Shadowpriest Sezz'ziz
 				},
 				-- #else
+				dungeonEncounterID = 599,	-- Shadowpriest Sezz'ziz
 				creatureID = 7275,	-- Shadowpriest Sezz'ziz
 				-- #endif
 				groups = {
@@ -455,8 +456,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7795, {	-- Hydromancer Velratha
-				i(9234),	-- Tiara of the Deep
-				i(10661),	-- Second Mosh'aru Tablet
+				dungeonEncounterID = 593,	-- Hydromancer Velratha
+				-- #if AFTER MOP
+				journalEncounterID = 482,	-- Hydromancer Velratha
+				-- #endif
+				groups = {
+					i(9234),	-- Tiara of the Deep
+					i(10661),	-- Second Mosh'aru Tablet
+				},
 			}),
 			e(483, {	-- Gahz'rilla
 				dungeonEncounterID = 594,	-- Gahz'rilla

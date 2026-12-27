@@ -311,6 +311,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE 6.0.2
 			n(7355, {	-- Tuten'kash
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2780,	-- Tuten'kash
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10776),	-- Silky Spider Cape
@@ -319,6 +322,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7356, {	-- Plaguemaw the Rotting
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2781,	-- Plaguemaw the Rotting
+				-- #endif
 				sourceQuests = {
 					3525,	-- Extinguishing the Idol (Before Cataclysm)
 					-- #if AFTER CATA
@@ -387,6 +393,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE 6.0.2
 			n(7357, {	-- Mordresh Fire Eye
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2782,	-- Mordresh Fire Eye
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10770),	-- Mordresh's Lifeless Skull
@@ -425,6 +434,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE 6.0.2
 			n(8567, {	-- Glutton
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2784,	-- Glutton
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10772),	-- Glutton's Cleaver
@@ -432,6 +444,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7354, {	-- Ragglesnout
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2783,	-- Ragglesnout
+				-- #endif
 				description = "This is a rare spawn that is not always present.",
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -441,6 +456,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7358, {	-- Amnennar the Coldbringer
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2785,	-- Amnennar the Coldbringer
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					ach(636),	-- Razorfen Downs

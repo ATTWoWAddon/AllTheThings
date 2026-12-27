@@ -215,9 +215,8 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 				applyclassicphase(SOD_PHASE_SEVEN, i(235530, { timeline = { ADDED_1_15_6 }, })),	-- Schematic: Obsidian Scope
 			},
 		}),
-		e(3111, {	-- Emeriss
+		n(234880, {	-- Emeriss
 			dungeonEncounterID = 3111,	-- Emeriss
-			creatureID = 234880,
 			groups = {
 				i(234157),	-- Circlet of Restless Dreams
 				i(234158),	-- Dragonheart Necklace
@@ -226,9 +225,8 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 				i(234160),	-- Ring of the Unliving
 			},
 		}),
-		e(3112, {	-- Lethon
+		n(235180, {	-- Lethon
 			dungeonEncounterID = 3112,	-- Lethon
-			creatureID = 235180,
 			groups = {
 				i(234164),	-- Deviate Growth Cap
 				i(234162),	-- Black Bark Wristbands
@@ -238,9 +236,8 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 				i(234166),	-- Malignant Footguards
 			},
 		}),
-		e(3113, {	-- Taerar
+		n(235197, {	-- Taerar
 			dungeonEncounterID = 3113,	-- Taerar
-			creatureID = 235197,
 			groups = {
 				i(234170),	-- Nightmare Blade
 				i(234171),	-- Unnatural Leather Spaulders
@@ -249,9 +246,8 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 				i(234169),	-- Mindtear Band
 			},
 		}),
-		e(3114, {	-- Ysondre
+		n(235232, {	-- Ysondre
 			dungeonEncounterID = 3114,	-- Ysondre
-			creatureID = 235232,
 			groups = {
 				i(234172),	-- Emerald Dragonfang
 				i(234174),	-- Acid Inscribed Pauldrons

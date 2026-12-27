@@ -123,23 +123,29 @@ instanceroot(238, {	-- The Stockade
 			},
 		}),
 		n(1666, {	-- Kam Deepfury
+			dungeonEncounterID = 2757,	-- Kam Deepfury
 			groups = {
 				i(3640),	-- Head of Deepfury
 				i(2280),	-- Kam's Walking Stick
 			},
 		}),
 		n(1663, {	-- Dextren Ward
+			dungeonEncounterID = 2759,	-- Dextren Ward
 			groups = {
 				i(3628),	-- Hand of Dextren Ward
 			},
 		}),
-		n(1717),	-- Hamhock
+		n(1717, {	-- Hamhock
+			dungeonEncounterID = 2758,	-- Hamhock
+		}),
 		n(1696, {	-- Targorr the Dread
+			dungeonEncounterID = 2756,	-- Targorr the Dread
 			groups = {
 				i(3630),	-- Head of Targorr
 			},
 		}),
 		n(1716, {	-- Bazil Thredd
+			dungeonEncounterID = 2760,	-- Bazil Thredd
 			groups = {
 				ach(633, {	-- Stormwind Stockade
 					races = ALLIANCE_ONLY,

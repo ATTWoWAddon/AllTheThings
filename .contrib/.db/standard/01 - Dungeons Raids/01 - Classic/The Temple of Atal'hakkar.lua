@@ -640,13 +640,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(10804),	-- Fist of the Damned
 			}),
 			n(5710, {	-- Jammal'an the Prophet
-				i(6212),	-- Head of Jammal'an
-				-- #if AFTER 6.0.2
-				i(12465),	-- Nightfall Drape
+				-- #if AFTER TBC
+				dungeonEncounterID = 488,	-- Jammal'an the Prophet
 				-- #endif
-				i(10806),	-- Vestments of the Atal'ai Prophet
-				i(10808),	-- Gloves of the Atal'ai Prophet
-				i(10807),	-- Kilt of the Atal'ai Prophet
+				-- #if AFTER MOP
+				journalEncounterID = 458,	-- Jammal'an the Prophet
+				-- #endif
+				groups = {
+					i(6212),	-- Head of Jammal'an
+					-- #if AFTER 6.0.2
+					i(12465),	-- Nightfall Drape
+					-- #endif
+					i(10806),	-- Vestments of the Atal'ai Prophet
+					i(10808),	-- Gloves of the Atal'ai Prophet
+					i(10807),	-- Kilt of the Atal'ai Prophet
+				},
 			}),
 			-- #else
 			e(458, {	-- Jammal'an the Prophet & Ogom the Wretched

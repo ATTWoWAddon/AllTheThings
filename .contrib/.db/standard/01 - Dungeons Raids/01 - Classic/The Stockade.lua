@@ -237,6 +237,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(1666, {	-- Kam Deepfury
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2757,	-- Kam Deepfury
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					i(3640),	-- Head of Deepfury
@@ -244,21 +247,33 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(1663, {	-- Dextren Ward
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2759,	-- Dextren Ward
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					i(3628),	-- Hand of Dextren Ward
 				},
 			}),
 			n(1717, {	-- Hamhock
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2758,	-- Hamhock
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 			}),
 			n(1696, {	-- Targorr the Dread
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2756,	-- Targorr the Dread
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					i(3630),	-- Head of Targorr
 				},
 			}),
 			n(1716, {	-- Bazil Thredd
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2760,	-- Bazil Thredd
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					-- #if BEFORE 4.0.1

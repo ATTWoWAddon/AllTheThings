@@ -5,7 +5,7 @@ local root = arg[1] or "."
 
 -- Supply the same region and season inputs as the instance tests. Keep groups
 -- intact so each boss can be checked under its original instance and difficulty.
-Enum = { FlightPathFaction = { Horde = 2 } }
+Enum = { FlightPathFaction = { Horde = 1, Alliance = 2 } }
 GetCVar = function() return "US" end
 local function identity(t) return t end
 local function fields(_, data)
@@ -29,7 +29,7 @@ local deadmines = {
 	[92] = { shared = 1062, normal = 2974, heroic = 2979, heroicJournal = 2621 },
 	[93] = { shared = 1060, normal = 2973, heroic = 2978, heroicJournal = 2620 },
 }
-local function checkDeadmines(data, file, split)
+local function checkDeadmines(data, file, split, pending)
 	assert(data.gameMapID == 36 and data.journalInstanceID == 63, file .. " wrong Deadmines instance")
 	local versions = { [1] = {}, [2] = {} }
 	for _, group in ipairs(data.g) do
@@ -52,8 +52,36 @@ local function checkDeadmines(data, file, split)
 			local battle = difficulty == 2 and ids.heroic or ids.normal
 			assert(boss.journalEncounterID == journal, label .. " expected journal entry " .. journal)
 			checkBattle(boss, split and battle or ids.shared, label)
+			pending[boss] = nil
 		end
 	end
+end
+
+-- The existing Siege section contains just the Heroic+ first bosses.
+-- Keep the Horde loot on Bainbridge without inventing a Heroic guide entry.
+local function checkBoralus(data, file, pending)
+	assert(data.gameMapID == 1822 and data.journalInstanceID == 1023, file .. " wrong Siege instance")
+	local found = {}
+	for _, group in ipairs(data.g) do
+		for _, boss in ipairs(group.g or group) do
+			local key = boss.encounterID
+			if key == 2132 or key == 2133 then
+				local label = file .. " Siege e(" .. key .. ")"
+				assert(not found[key] and group.difficultyID == 104, label .. " moved or duplicated")
+				local ids = {}
+				for _, id in ipairs(group.difficulties) do ids[id] = true end
+				assert(#group.difficulties == 3 and ids[2] and ids[8] and ids[23], label .. " wrong difficulties")
+				local redhook = key == 2132
+				assert(boss.npcID == (redhook and 128650 or 128649), label .. " wrong NPC")
+				assert(boss.journalEncounterID == (redhook and 2654 or nil), label .. " wrong journal")
+				assert((redhook and not boss.r) or (not redhook and boss.r == 1), label .. " wrong faction")
+				checkBattle(boss, redhook and 2098 or 2097, label)
+				found[key] = true
+				pending[boss] = nil
+			end
+		end
+	end
+	assert(found[2132] and found[2133], file .. " lost Siege first boss")
 end
 
 -- Every old raid key is reused in the dungeon. In particular, 191 is Zul'jin
@@ -82,6 +110,35 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	local file = root .. "/db/" .. flavor .. "/Categories/" .. category .. ".lua"
 	local seen, checked, tagged, assigned, raid, dungeon = {}, {}, 0, 0
 	local retail = flavor == "Standard" or flavor == ".ptr" or flavor == ".beta"
+	-- Constructors run from the inside out. Only the enclosing instance
+	-- can approve a remap for a particular boss and difficulty.
+	local pending = {}
+	-- Only boss source constructors may carry these fields. NPCs and
+	-- chests keep their original key even when they share a battle.
+	local sources = {}
+	local combined = retail or flavor == "Mists"
+	local function source(kind, id, data)
+		data = fields(id, data)
+		local battle, journal = data.dungeonEncounterID, data.journalEncounterID
+		if not battle and not journal then return data end
+		local key = kind .. id
+		local label = file .. " " .. key
+		assert(not data.encounterID, label .. " gained an ATT encounter key")
+		if battle then
+			assert(type(battle) == "number" and battle > 0 and battle % 1 == 0, label .. " invalid battle")
+			assigned = assigned + 1
+		end
+		if journal then
+			assert(expected and type(journal) == "number" and journal > 0 and journal % 1 == 0, label .. " invalid journal")
+			tagged = tagged + 1
+		end
+		-- The same NPC may appear in more than one difficulty. Keep all
+		-- placements so the cases below can check each of their fields.
+		local placements = sources[key] or {}
+		placements[#placements + 1] = data
+		sources[key] = placements
+		return data
+	end
 	-- Timewalking puts difficulty 24 on the instance itself. Check its
 	-- bosses just as we check the children of a regular difficulty group.
 	-- Headers such as the Atal'ai Defenders can sit between a difficulty
@@ -107,10 +164,11 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 		WOWAPI = { GetItemCount = function() return 0 end },
 		ResolveQuestData = identity,
 		AddEventHandler = function(_, build) build({}) end,
-		-- Defense Protocol headers follow Heroic in the source. Their children
-		-- must not use the last difficulty the helper happened to construct.
+		CreateNPC = function(id, data) return source("n", id, data) end,
+		CreateObject = function(id, data) return source("o", id, data) end,
+		-- Defense Protocol headers cannot use the previous Heroic difficulty.
 		CreateCustomHeader = function(id, data)
-			data = fields(id, data)
+			data = source("h", id, data)
 			if id == -71 or id == -72 or id == -73 then
 				for _, child in ipairs(data.g or data) do
 					if child.encounterID == 583 or child.encounterID == 595 then
@@ -131,8 +189,12 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			data = fields(id, data)
 			checkDifficulty(data)
 			if id == 63 and expected and category == "Instances" then
-				checkDeadmines(data, file, retail)
+				checkDeadmines(data, file, retail, pending)
 				checked.deadmines = true
+			elseif id == 1023 and retail and category == "Instances" then
+				assert(not checked.boralus, file .. " duplicate Siege instance")
+				checkBoralus(data, file, pending)
+				checked.boralus = true
 			elseif id == 77 and expected and category == "Instances" then
 				checkZulAman(data, file)
 				if data.rwp then raid = true else dungeon = true end
@@ -144,6 +206,16 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			data.encounterID = id
 			local actual = data.journalEncounterID
 			local label = file .. " e(" .. id .. ")"
+			-- Only the later journal sources combine both Zul'Farrak bosses.
+			if id == 487 and category == "Instances" then
+				if combined then
+					assert(actual == 487 and table.concat(data.crs, ",") == "7275,7796", label .. " lost pair")
+					checkBattle(data, false, label)
+				else
+					assert(not actual and data.npcID == 7275, label .. " expected Sezz'ziz alone")
+					checkBattle(data, 599, label)
+				end
+			end
 			local battle = data.dungeonEncounterID
 			if battle ~= nil then
 				assert(type(battle) == "number" and battle > 0 and battle % 1 == 0, label .. " invalid battle")
@@ -155,9 +227,7 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			elseif expected[id] then
 				assert(actual == expected[id], label .. " expected journal entry " .. expected[id])
 			elseif actual and actual ~= id then
-				-- The instance check above verifies which difficulty owns each ID.
-				local boss = retail and category == "Instances" and deadmines[id]
-				assert(boss and actual == boss.heroicJournal, label .. " unexpected journal remap")
+				pending[data] = label .. " unexpected journal remap to " .. actual
 			end
 			if actual then tagged = tagged + 1 end
 			seen[id] = true
@@ -165,6 +235,93 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 		end,
 	}, { __index = function() return fields end })
 	assert(loadfile(file))("ATT", app)
+	if category == "Instances" then
+		-- Check both presence and ownership. Moving the field onto an item,
+		-- a new e() or the wrong NPC must fail even when totals are unchanged.
+		local function check(key, battle, journal)
+			local label = file .. " " .. key
+			local placements = assert(sources[key], label .. " missing")
+			for _, row in ipairs(placements) do
+				checkBattle(row, battle, label)
+				assert(row.journalEncounterID == journal, label .. " wrong journal")
+			end
+			return placements[1]
+		end
+		assert(seen[487], file .. " lost pyramid boss")
+		if combined then assert(not sources.n7796, file .. " duplicated Nekrum") else check("n7796", 598) end
+		if flavor ~= "Camelot" then check("n7795", 593, combined and 482 or nil) end
+		-- Thalnos and Malown keep their NPC numbers across the original
+		-- and restored dungeons, but their battle IDs change.
+		local classic = flavor == "Vanilla" or flavor == "VanillaSOD" or flavor == "Camelot"
+		if flavor ~= "Mists" then
+			check("n4543", classic and 2779 or retail and 2818 or 445)
+			check("n3976", 450)
+			check("n3977", 450)
+		else
+			-- Mists lacks the old Scarlet bosses. Its Royalty and Emperors
+			-- records use a difficulty that does not match map 531.
+			for _, npc in ipairs({ 4543, 3976, 3977, 15511, 15543, 15544, 15275, 15276 }) do
+				assert(not sources["n" .. npc], file .. " unexpected battle on NPC " .. npc)
+			end
+		end
+		check("n11032", 476, combined and 749 or nil)
+		if classic then check("n11143", 2798) elseif retail then check("n11143", 1885, 2633) end
+		if not classic and not retail then check("n5710", 488, combined and 458 or nil) end
+		if not retail then
+			for npc = 6906, 6908 do check("n" .. npc, 548, combined and 468 or nil) end
+		end
+		if flavor == "Vanilla" or flavor == "VanillaSOD" or flavor == "TBC" then
+			-- The Four Horsemen share a header and a chest.
+			local horsemen = check("h-350", 1121)
+			assert(table.concat(horsemen.qgs, ",") == "16062,16063,16064,16065", file .. " lost Horseman")
+			assert(horsemen.providers[1][2] == 181366, file .. " lost Horsemen chest")
+		end
+		-- The Blackened Urn is the first provider in TBC. It must not
+		-- replace Nightbane's NPC key or the urn object on the terrace.
+		if not classic then
+			local providers = check("n17225", 662).providers
+			assert(providers[#providers][1] == "o" and providers[#providers][2] == 194092, file .. " lost urn")
+			if flavor == "TBC" then
+				assert(providers[1][1] == "i" and providers[1][2] == 24140, file .. " lost Blackened Urn")
+			end
+		end
+		if retail then check("n114895", 2031) end
+		if expected then
+			for npc, journal in pairs({ [52258] = 177, [52271] = 178, [52269] = 179, [52286] = 180 }) do
+				check("n" .. npc, false, journal)
+			end
+		end
+		if classic or retail then
+			local kirtonos = check("n10506", retail and 451 or 2805)
+			-- Restored Scholomance uses a new Blood of Innocents with the same brazier.
+			local blood = retail and 206370 or 13523
+			assert(kirtonos.providers[1][1] == "i" and kirtonos.providers[1][2] == blood, file .. " lost blood")
+			assert(kirtonos.providers[2][1] == "o" and kirtonos.providers[2][2] == 175564, file .. " lost brazier")
+			check("n1853", retail and 463 or 2801)
+		end
+		if flavor == "VanillaSOD" then
+			-- The old 40-player encounters and the new NPCs share battles, never loot.
+			for npc, battle in pairs({
+				[228429] = 663, [228430] = 664, [228431] = 665, [228432] = 666, [228433] = 668,
+				[228434] = 667, [228435] = 670, [228436] = 669, [228437] = 671, [228438] = 672, [227939] = 3018,
+			}) do
+				local boss = check("n" .. npc, battle)
+				assert(boss.u ~= 2, file .. " removed active boss " .. npc)
+			end
+			assert(sources.n228437[1].providers[1][2] == 179703, file .. " lost Cache of the Firelord")
+			check("n221637", 2954)
+			check("n238365", 3145)
+		elseif flavor == "Camelot" then
+			check("n259905", 3485)
+			check("n259906", 3485)
+			check("n259911", 3487)
+			check("o665113", 3487)
+			check("o651023", 3490)
+			check("n16102", 3760)
+		end
+	end
+	local unexpected, reason = next(pending)
+	assert(not unexpected, reason)
 	assert(next(seen), file .. " did not load encounters")
 	for id in pairs(expected or {}) do assert(seen[id], file .. " lost e(" .. id .. ")") end
 	for id in pairs(battles or {}) do assert(seen[id], file .. " lost e(" .. id .. ")") end
@@ -176,6 +333,7 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	if flavor == "Mists" then assert(checked.protocol, file .. " lost Defense Protocol cases") end
 	if expected and category == "Instances" then
 		assert(checked.deadmines, file .. " lost Deadmines")
+		if retail then assert(checked.boralus, file .. " lost Siege of Boralus") end
 		assert(raid and dungeon, file .. " must cover both versions of Zul'Aman")
 	end
 	-- Ordos uses bubbleDownSelf. Count all fields so copied IDs on loot or
@@ -185,33 +343,21 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	handle:close()
 	local _, written = source:gsub("journalEncounterID%s*=", "")
 	local _, battleFields = source:gsub("dungeonEncounterID%s*=", "")
-	assert(written == tagged, file .. " journal IDs must belong to encounters")
-	assert(battleFields == assigned, file .. " battle IDs must belong to encounters")
+	assert(written == tagged, file .. " unexpected journal ID outside a boss source")
+	assert(battleFields == assigned, file .. " unexpected battle ID outside a boss source")
 end
 
 -- The battle table exists independently of the journal. A key can even be
 -- the battle ID in Scarlet Enclave or Forever while other keys differ.
 checkCategory("Vanilla", "Instances", nil, { [901] = 2778, [1519] = 663, [9543] = 240 })
--- The three plays share a loot list, but each play and each apprentice
--- has its own battle. Only the SoD raid versions use the new raid IDs.
-checkCategory("VanillaSOD", "Instances", nil, {
-	[1519] = 663, [3185] = 3185, [3018] = 3018,
-	[3144] = 3144, [3168] = 3168, [3169] = 3169,
-	[3170] = 3170, [3171] = 3171, [3172] = 3172,
-}, {
-	[2694] = { [198] = 2694 }, [2925] = { [198] = 2925 },
-	-- The 20-player group uses ATT difficulty 201. Its battle uses DB2 difficulty 215.
-	[2952] = { [201] = 2952 }, [2954] = { [201] = 2954 }, [2959] = { [201] = 2959 },
-})
+checkCategory("VanillaSOD", "Instances", nil, { [1519] = 663, [3185] = 3185 })
 checkCategory("TBC", "Instances", nil, { [191] = 1194, [542] = 1904, [901] = 443 })
 checkCategory("Wrath", "Instances", nil, { [191] = 1194, [622] = 528, [1641] = 748 })
--- Forever groups several battles under 459 and 487. The three renamed
--- dungeon bosses have confirmed single battles. Barrow Deeps also has
--- separate NPC and chest keys for loot from the same battle.
+-- The four Wardens still share e(459). The pyramid bosses have separate
+-- sources on Forever, where e(487) contains only Shadowpriest Sezz'ziz.
 checkCategory("Camelot", "Instances", nil, {
-	[1084] = 1084, [3403] = 3403, [459] = false, [487] = false,
+	[1084] = 1084, [3403] = 3403, [459] = false, [482] = 593, [487] = 599,
 	[3301] = 3301, [3355] = 3355, [3495] = 3495,
-	[3485] = 3485, [259906] = 3485, [3487] = 3487, [665113] = 3487,
 })
 -- Cataclysm has Grim Batol. Mists adds the faction-specific Nexus bosses,
 -- Ribbly and Charlga. Garalon and Sha of Anger have battle rows even though

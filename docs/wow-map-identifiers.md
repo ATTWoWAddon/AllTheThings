@@ -459,7 +459,8 @@ defining the [Mists helper `CanShowEncounterJournal`][ej-mists-toggle].
 At [ATT `edc2a680`][ej-tagged-revision], a **key** counts once if any
 declaration in `Categories/Instances.lua` has an explicit journal ID.
 The **row** counts include repeated difficulties and retired versions.
-Only rows with their own journal ID qualify for a lookup.
+Only rows with their own journal ID qualify for a lookup. The table
+counts `inst()` and `e()` separately from [tagged NPCs](#encounter-journal-entries).
 
 | Export and build | `inst` keys with `journalInstanceID` | `e` keys with `journalEncounterID` | Tagged `inst` rows | Tagged `e` rows |
 | --- | ---: | ---: | ---: | ---: |
@@ -611,9 +612,12 @@ the boss. A zero `JournalEncounter.DungeonEncounterID` is valid for a
 journal entry. Verify the [battle ID](#dungeonencounterid-for-att-bosses)
 independently.
 
-For a direct declaration, put the field on the encounter itself, as in
-[Garalon][garalon-boss] or [Ribbly][ribbly-source]. Avoid applying it to
-children through `bubbleDownSelf`. For bosses built by `CreateInstanceHelper`,
+Keep the source type and key. Add the field to the existing encounter,
+NPC or creature declaration, as in [Garalon][garalon-boss] and
+[Ribbly][ribbly-source]. Use `groups` for an anonymous list of children
+when adding a sibling field. Preserve the children and their order.
+Do not spread a boss ID to individual items through `bubbleDownSelf`.
+For bosses built by `CreateInstanceHelper`,
 set [`InstanceHelper.JournalEncounterIDs`][grim-source] using the same local
 boss keys as `EncounterToCRS`. The [helper][boss-journal-helper] skips
 NPC-only declarations. The [Parser][journal-merge] shares the field across
@@ -627,19 +631,21 @@ that reuses a key without sharing the journal entry.
 | **131–134** | Grim Batol uses the original four IDs in Cataclysm and Mists. From Retail 11.0.0 the old rows have parent **0**. Instance **71** lists **2617**, **2627**, **2618** and **2619**, respectively. |
 | **186–191** | The Cataclysm dungeon uses these six entries. The [retired Zul'Aman raid][old-za-boss] omits them. Key **191** identifies Zul'jin in the raid and Daakara in the dungeon. |
 | **901** | Charlga Razorflank has entry [**442** in Mists][ej-charlga] and [**901** in Retail][ej-charlga-retail]. |
+| **2132, 2133** | The [Siege of Boralus group][siege-source] covers Heroic, Mythic and Keystone (2, 23, 8). Both factions use Redhook [2654][siege-high] with battle 2098. [2132][siege-alliance] and [2133][siege-horde] list only 1 and 205. Bainbridge retains battle 2097 and has no guide entry for this group. |
 | **9543** | Ribbly Screwspigot uses his NPC ID as the ATT key. Only Mists among the supported clients has [entry **382**][ej-ribbly]. |
 
-The counts below include all exported categories and repeated difficulties.
-The [comparison of keys and declarations](#which-att-keys-have-a-journal-row)
-explains the difference between a matching number and a tagged boss.
+The first two counts cover exported `e()` rows, including repeated
+difficulties and events. [NPC rows](wow-encounter-sources.md#npc-sources)
+have their own count. The [key comparison](#which-att-keys-have-a-journal-row)
+explains why a matching number alone cannot identify a journal entry.
 
-| Client build | Declarations with a journal entry / total | Distinct journal IDs |
-| --- | ---: | ---: |
-| Cataclysm 4.4.2.60895 | 207 / 970 | 95 |
-| Mists 5.5.4.71317 | 1,008 / 1,257 | 401 |
-| Retail 12.1.7.71586 | 4,174 / 4,181 | 1,138 |
-| PTR 12.2.0.71601 | 4,174 / 4,181 | 1,138 |
-| Beta 12.0.1.66220 | 4,071 / 4,078 | 1,124 |
+| Client build | Tagged `e()` rows / total | Distinct entries on `e()` | Tagged NPC rows |
+| --- | ---: | ---: | ---: |
+| Cataclysm 4.4.2.60895 | 207 / 970 | 95 | 4 |
+| Mists 5.5.4.71317 | 1,008 / 1,257 | 401 | 10 |
+| Retail 12.1.7.71586 | 4,173 / 4,181 | 1,137 | 7 |
+| PTR 12.2.0.71601 | 4,173 / 4,181 | 1,137 | 7 |
+| Beta 12.0.1.66220 | 4,070 / 4,078 | 1,123 | 7 |
 
 Vanilla, Season of Discovery, TBC, Wrath and Camelot omit the field.
 
@@ -652,7 +658,9 @@ even when its ATT key matches another boss's journal entry.
 
 The [link search][boss-link] returns all declarations in the
 [journal ID index][boss-index] for that entry across difficulties and
-events. Blizzard's [map pins][boss-pin] store the journal ID in a field
+events. For example, Mists returns the three Uldaman NPCs for the Lost
+Dwarves (`journal:1:468`). Each keeps its own drops and NPC key.
+Blizzard's [map pins][boss-pin] store the journal ID in a field
 called `encounterID`. ATT looks up that journal ID for the
 [pin tooltip][boss-tooltip] and applies the [difficulty filter][boss-difficulty].
 
@@ -701,15 +709,20 @@ or variant remains ambiguous. Never write zero as a placeholder.
 
 #### Bosses without a journal
 
-Forever 1.60.1.71619 and Season of Discovery 1.15.9.71313 both have
-`DungeonEncounter` records. ATT exports battle IDs on 178 of 180 Forever
-declarations and 201 of 203 SoD declarations. In both clients the two
-remaining groups cover multiple battles.
+Separate the ATT key from the battle and from the source of the loot.
+[The battle index](wow-dungeon-encounter-sources.md#other-battle-sources)
+lists NPC, object and header rows separately. In Forever 1.60.1.71619,
+**168 of 169** `e()` rows have a battle ID. In SoD 1.15.9.71313, **155
+of 156** do. The remaining `e(459)` in each version covers four
+[Wardens of the Dream][att-wardens] on map 109, with individual rows for
+[Hazzas][de-hazzas], [Morphaz][de-morphaz], [Weaver][de-weaver] and
+[Dreamscythe][de-dreamscythe].
 
-| ATT declaration | Map | Battles in the Forever table |
-| --- | ---: | --- |
-| [459 · Wardens of the Dream][att-wardens] | 109 | The group includes [Hazzas][de-hazzas], [Morphaz][de-morphaz], [Weaver][de-weaver] and [Dreamscythe][de-dreamscythe], each with its own row. |
-| [487 · Nekrum and Sezz'ziz][att-nekrum] | 209 | [Nekrum][de-nekrum] and [Sezz'ziz][de-sezziz] have separate rows. |
+On map 209, Era, SoD, TBC, Wrath, Cataclysm and Forever have two
+[pyramid loot sources][att-nekrum]. NPC 7796 has [battle 598][de-nekrum].
+`e(487)` contains only NPC 7275, so it has [battle 599][de-sezziz].
+Mists and the Retail clients combine both NPCs in one `e(487)`. That
+version keeps journal entry 487 without a single battle ID.
 
 The [Overseer Wrex declaration][att-wrex] matches [battle 3403][de-wrex]
 by name and map **2994**. Three other Forever bosses use different names.
@@ -727,24 +740,25 @@ Azeroth Pilot Reloaded (APR) also lists all three pairs, but its
 
 [Barrow Deeps][barrow-source] has [nine battles on map 3052][barrow-battles]
 and eleven loot sources. All nine IDs also appear on the [Forever PTR][barrow-ptr].
-The Parser combines sibling groups with the same `e()` key. Keep the
-secondary source's own number as its ATT key when the loot lists differ.
+Keep the nine NPCs and two chests on their original keys. Replacing two
+siblings with the same `e()` key can merge different loot lists.
 
 - [Ravus and Darlissa][barrow-pair] share [battle 3485][dbm-sayaad].
   [BigWigs][bw-sayaad] registers both NPCs. [CriteriaTree 234188][sayaad-tree]
   names the pair and [Criteria 119839][sayaad-criteria] points to the battle.
-  `e(3485)` holds Ravus's loot and `e(259906)` holds Darlissa's.
+  `n(259905)` holds Ravus's loot and `n(259906)` holds Darlissa's.
 - [Del'lynar and the chest][barrow-effects] have separate lists under
-  `e(3487)` and `e(665113)`. Both carry battle 3487. The [chest][effects-chest]
+  `n(259911)` and `o(665113)`. Both carry battle 3487. The [chest][effects-chest]
   stays an object. [Sonya Darkhallow][dbm-sonya] has one list for battle
-  3490, with the [Cache of the Warden][warden-chest] as its provider.
+  3490 on the [Cache of the Warden][warden-chest], `o(651023)`.
 - For [Umbrinoth][bw-umbrinoth], BigWigs pairs NPC 259913 with 3488.
   [DBM][dbm-umbrinoth] supplies the battle and map but leaves the NPC unset.
 
 SoD also has the reverse case. The [Opera of Malediction][sod-opera]
 has [three possible battles][dbm-opera]. [Three Little Wolves][lw-wolves],
 [Hans and Greta][lw-hans] and [The Ugly Goblin][lw-goblins] use 3144, 3168
-and 3169 respectively. The five shared items stay on the Opera header.
+and 3169 respectively. The five shared items stay on the Opera header
+without a battle ID.
 [Dark Rider][lw-rider] uses battle 3145 and NPC [238055][rider-npc].
 ATT keeps [238365][rider-provider] as the existing loot provider.
 
@@ -752,6 +766,30 @@ For the Sunken Temple raid, [ATT's 20-player group][sod-20] uses 201.
 On map 109 the [20-player row][sod-temple-20] uses **215**. Check the
 [raid NPCs][bw-temple] before assigning 2952–2959, since the older
 [difficulty 201][sod-temple-old] reuses several boss names.
+
+The [Molten Core replay][sod-mc-replay] reports difficulty
+[226][sod-mc-difficulty] and fight 663 for the 20-player Lucifron.
+Keep battles 663–672 on both the removed 40-player encounters and
+the [active NPCs][mc-active]. NPC 227939 has battle 3018. The
+[Sunken Temple replay][sod-st-replay] reports difficulty 215. The
+existing ATT grouping and difficulty filters still apply, so these
+IDs alone cannot make a 201 filter match 226 or 215.
+
+#### Shared loot and creature references
+
+A `cr` or `crs` list points to creatures. It does not create a boss
+row for each one. For example, Lady Illucia Barov (10502) has
+[battle 2806][illucia-era] in Era, SoD and Forever and [462][illucia-restored]
+in the restored Scholomance. [The shared list][illucia-source] includes
+five other bosses. Keep it intact without assigning one fight to all six.
+The Mechanar's [two crystals][gate-crystals] reference the Gatewatchers
+([19218 / 1933][gyro-battle] and [19710 / 1934][iron-battle]) in TBC and
+Wrath. Their battle IDs do not belong on the items.
+
+On map 531, the three Silithid Royalty NPCs share battle 710 and the two
+Twin Emperors share 715. In Mists, [710][bug-mists] and [715][twin-mists]
+specify difficulty 3 while [map 531][aq-mists] lists 9. Leave those entries
+untagged in Mists. Each member keeps its own drops.
 
 #### Repeated encounter declarations
 
@@ -839,8 +877,9 @@ ATT already separates the original raid on map **309** from the revamped
 dungeon on map **859**. In the dungeon, the common drops group contains
 item **69630** once for all four bosses. Item **69635** belongs under
 Gri'lek (NPC **52258**, journal entry **177**). In the original raid,
-Gri'lek is NPC **15082** and drops
-item **19939**. The proposed battle key would leave those items at their
+Gri'lek is NPC **15082** and drops item **19939** under battle **788**.
+On map **859**, the four NPCs keep journal entries **177–180** without
+a battle ID pending a combat log for that map. The proposed battle key would leave those items at their
 existing instance, difficulty, and variant nodes. [Instance mappings][zg-maps] ·
 [Shared and variant dungeon drops][madness-dungeon-loot] · [Raid drops][madness-raid-loot]
 
@@ -1413,7 +1452,7 @@ used above.
 [de-gekkan-c]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=3376
 [de-first-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1269
 [de-second-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1268
-[deadmines-heroic-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Deadmines.lua#L793-L890
+[deadmines-heroic-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Deadmines.lua#L814-L911
 [je-glubtok-old]: https://wago.tools/db2/JournalEncounter?build=11.0.2.56819&filter%5BID%5D=89
 [je-glubtok-normal]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=89
 [je-glubtok-heroic]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=2624
@@ -1424,10 +1463,27 @@ used above.
 [de-daakara]: https://wago.tools/db2/DungeonEncounter?build=4.4.2.60895&filter%5BID%5D=1194
 [att-wrex]: ../.contrib/.db/forever/dungeons%20%26%20raids/alcaz%20prison.lua#L367-L369
 [att-wardens]: ../.contrib/.db/forever/dungeons%20%26%20raids/the%20temple%20of%20atal%27hakkar.lua#L506-L513
-[att-nekrum]: ../.contrib/.db/forever/dungeons%20%26%20raids/zul%27farrak.lua#L340-L341
-[att-enigma]: ../.contrib/.db/forever/dungeons%20%26%20raids/city%20of%20dalaran.lua#L379-L381
-[att-baron]: ../.contrib/.db/forever/dungeons%20%26%20raids/ruins%20of%20lordaeron.lua#L276-L278
-[att-magmatus]: ../.contrib/.db/forever/dungeons%20%26%20raids/hall%20of%20thanes.lua#L109-L111
+[siege-high]: https://wago.tools/db2/JournalEncounterXDifficulty?build=12.1.7.71586&filter%5BJournalEncounterID%5D=2654
+[siege-alliance]: https://wago.tools/db2/JournalEncounterXDifficulty?build=12.1.7.71586&filter%5BJournalEncounterID%5D=2132
+[siege-horde]: https://wago.tools/db2/JournalEncounterXDifficulty?build=12.1.7.71586&filter%5BJournalEncounterID%5D=2133
+[siege-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/08%20-%20Battle%20For%20Azeroth/Siege%20of%20Boralus.lua#L271-L300
+[mc-active]: ../.contrib/.db/season%20of%20discovery/dungeons%20%26%20raids/1.0%20Molten%20Core.lua#L1124-L1136
+[sod-mc-replay]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/4207e5d7254143c21f80dfa2af9ee49485c09d7d/DBM-Test-Vanilla/Season%20of%20Discovery/Molten%20Core/Lucifron-Heat3-Kill.lua#L6-L30
+[sod-st-replay]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/4207e5d7254143c21f80dfa2af9ee49485c09d7d/DBM-Test-Vanilla/Season%20of%20Discovery/Sunken%20Temple/Atalalarion.lua#L6-L8
+[sod-mc-difficulty]: https://wago.tools/db2/MapDifficulty?build=1.15.9.71313&filter%5BID%5D=5537
+[illucia-era]: https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2806
+[illucia-restored]: https://wago.tools/db2/DungeonEncounter?build=12.1.7.71586&filter%5BID%5D=462
+[illucia-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1037-L1047
+[gate-crystals]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/02%20-%20Burning%20Crusade/The%20Mechanar.lua#L217-L223
+[gyro-battle]: https://wago.tools/db2/DungeonEncounter?build=2.5.6.71321&filter%5BID%5D=1933
+[iron-battle]: https://wago.tools/db2/DungeonEncounter?build=2.5.6.71321&filter%5BID%5D=1934
+[bug-mists]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=710
+[twin-mists]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=715
+[aq-mists]: https://wago.tools/db2/MapDifficulty?build=5.5.4.71317&filter%5BID%5D=3066
+[att-nekrum]: ../.contrib/.db/forever/dungeons%20%26%20raids/zul%27farrak.lua#L323-L346
+[att-enigma]: ../.contrib/.db/forever/dungeons%20%26%20raids/city%20of%20dalaran.lua#L379-L382
+[att-baron]: ../.contrib/.db/forever/dungeons%20%26%20raids/ruins%20of%20lordaeron.lua#L276-L279
+[att-magmatus]: ../.contrib/.db/forever/dungeons%20%26%20raids/hall%20of%20thanes.lua#L109-L112
 [dbm-names]: https://github.com/DeadlyBossMods/DBM-Dungeons/pull/680
 [apr-input]: https://github.com/Azeroth-Pilot-Reloaded/azeroth-pilot-reloaded/blob/b982947443efe67a9cc0b4f363d6886bdf277246/APR-Core/data/Dungeons/DungeonsForever.lua#L1-L2
 [wow-enigma]: https://www.wowhead.com/forever/npc=246016/arcanic-enigma
@@ -1445,18 +1501,18 @@ used above.
 [wow-magmatus]: https://www.wowhead.com/forever/npc=261316/magmatus
 [barrow-battles]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BMapID%5D=3052
 [barrow-ptr]: https://wago.tools/db2/DungeonEncounter?build=1.60.2.71567&filter%5BMapID%5D=3052
-[barrow-pair]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L136-L150
+[barrow-pair]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L128-L150
 [dbm-sayaad]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/80a1451fcc3aadcf579faf5f7ea7d4cd1fe27cc6/DBM-Raids-Forever/BarrowDeeps/TormentoftheSayaad.lua#L5-L7
 [bw-sayaad]: https://github.com/BigWigsMods/BigWigs_Forever/blob/8c0cc41a9711300181d8739a4cb22581cea3f003/TheBarrowDeeps/RavusAndDarlissa.lua#L5-L8
 [sayaad-tree]: https://wago.tools/db2/CriteriaTree?build=1.60.1.71619&filter%5BID%5D=234188
 [sayaad-criteria]: https://wago.tools/db2/Criteria?build=1.60.1.71619&filter%5BID%5D=119839
-[barrow-effects]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L113-L126
+[barrow-effects]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L108-L127
 [effects-chest]: https://www.wowhead.com/forever/object=665113/dellynars-effects
 [dbm-sonya]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/80a1451fcc3aadcf579faf5f7ea7d4cd1fe27cc6/DBM-Raids-Forever/BarrowDeeps/SonyaDarkhallow.lua#L5-L7
 [warden-chest]: https://www.wowhead.com/forever/object=651023/cache-of-the-warden
 [bw-umbrinoth]: https://github.com/BigWigsMods/BigWigs_Forever/blob/8c0cc41a9711300181d8739a4cb22581cea3f003/TheBarrowDeeps/Umbrinoth.lua#L5-L8
 [dbm-umbrinoth]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/80a1451fcc3aadcf579faf5f7ea7d4cd1fe27cc6/DBM-Raids-Forever/BarrowDeeps/Umbrinoth.lua#L6-L8
-[sod-opera]: ../.contrib/.db/season%20of%20discovery/dungeons%20%26%20raids/Karazhan%20Crypts.lua#L291-L319
+[sod-opera]: ../.contrib/.db/season%20of%20discovery/dungeons%20%26%20raids/Karazhan%20Crypts.lua#L288-L295
 [dbm-opera]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Vanilla/Classic/SOD_KarazhanCrypts/OperaOfMalediction.lua#L5-L9
 [lw-wolves]: https://github.com/BigWigsMods/LittleWigs/blob/f8a003fbdda1e8ce5ff197d90f8038f8701795ce/Classic/KarazhanCrypts/Trizivast.lua#L5-L8
 [lw-hans]: https://github.com/BigWigsMods/LittleWigs/blob/f8a003fbdda1e8ce5ff197d90f8038f8701795ce/Classic/KarazhanCrypts/HansAndGreta.lua#L5-L11
@@ -1617,8 +1673,8 @@ used above.
 [madness-battle-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/dungeonencounter.csv#L221
 [madness-instance-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/journalinstance.csv#L17
 [zg-maps]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L35-L39
-[madness-dungeon-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L879-L911
-[madness-raid-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/1.7%20Zul%27Gurub.lua#L1558-L1564
+[madness-dungeon-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L879-L910
+[madness-raid-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/1.7%20Zul%27Gurub.lua#L1578-L1593
 [client-inventory]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/docs/deprecated-wow-api-audit.md#L21
 [era-config]: ../.contrib/.db/standard/.config/classic/01%20-%20Classic%20Era.config#L10
 [sod-config]: ../.contrib/.db/season%20of%20discovery/.config/season%20of%20discovery.config#L8
@@ -1687,8 +1743,8 @@ used above.
 [att-map-fields]: ../.contrib/.db/shared/functions/Shortcuts.lua#L194-L224
 [barrow-source]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L4-L11
 [barrow-map]: https://wago.tools/db2/Map?build=1.60.1.71619&filter%5BID%5D=3052
-[scholo-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1840-L1847
-[scholo-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1182-L1185
+[scholo-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1900-L1907
+[scholo-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1242-L1245
 [sm-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scarlet%20Monastery.lua#L75-L82
 [sm-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scarlet%20Monastery.lua#L109-L112
 [scholo-before]: https://wago.tools/db2/Map?build=10.1.0.50000&filter%5BID%5D=289

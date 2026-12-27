@@ -1673,6 +1673,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15511, {	-- Lord Kri
+						-- Mists tags 710 and 715 with difficulty 3 but map 531 has only 9.
+						-- #if BEFORE MOP
+						dungeonEncounterID = 710,	-- Silithid Royalty
+						-- #endif
 						description = "Killing this boss last can drop the following items.",
 						groups = {
 							i(21603),	-- Wand of Qiraji Nobility
@@ -1682,6 +1686,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15543, {	-- Princess Yauj
+						-- #if BEFORE MOP
+						dungeonEncounterID = 710,	-- Silithid Royalty
+						-- #endif
 						description = "Killing this boss last can drop the following items.",
 						groups = {
 							i(21683),	-- Mantle of the Desert Crusade
@@ -1692,6 +1699,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15544, {	-- Vem
+						-- #if BEFORE MOP
+						dungeonEncounterID = 710,	-- Silithid Royalty
+						-- #endif
 						description = "Killing this boss last can drop the following items.",
 						groups = {
 							i(21690),	-- Angelista's Charm
@@ -1807,28 +1817,38 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				groups = {
 			-- #endif
 				n(15276, {	-- Emperor Vek'lor
-					i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
-					i(20930),	-- Vek'lor's Diadem
-					i(21597),	-- Royal Scepter of Vek'lor
-					i(21602),	-- Qiraji Execution Bracers
-					i(21599),	-- Vek'lor's Gloves of Devastation
-					i(21598),	-- Royal Qiraji Belt
-					i(21600),	-- Boots of Epiphany
-					i(21601),	-- Ring of Emperor Vek'lor
-					i(93040, {	-- Anubisath Idol (PET!)
-						timeline = { ADDED_5_1_0 },
-					}),
+					-- #if BEFORE MOP
+					dungeonEncounterID = 715,	-- Twin Emperors
+					-- #endif
+					groups = {
+						i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
+						i(20930),	-- Vek'lor's Diadem
+						i(21597),	-- Royal Scepter of Vek'lor
+						i(21602),	-- Qiraji Execution Bracers
+						i(21599),	-- Vek'lor's Gloves of Devastation
+						i(21598),	-- Royal Qiraji Belt
+						i(21600),	-- Boots of Epiphany
+						i(21601),	-- Ring of Emperor Vek'lor
+						i(93040, {	-- Anubisath Idol (PET!)
+							timeline = { ADDED_5_1_0 },
+						}),
+					},
 				}),
 				n(15275, {	-- Emperor Vek'nilash
-					i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
-					i(20926),	-- Vek'nilash's Circlet
-					i(21679),	-- Kalimdor's Revenge
-					i(21608),	-- Amulet of Vek'nilash
-					i(21604),	-- Bracelets of Royal Redemption
-					i(21605),	-- Gloves of the Hidden Temple
-					i(21606),	-- Belt of the Fallen Emperor
-					i(21607),	-- Grasp of the Fallen Emperor
-					i(21609),	-- Regenerating Belt of Vek'nilash
+					-- #if BEFORE MOP
+					dungeonEncounterID = 715,	-- Twin Emperors
+					-- #endif
+					groups = {
+						i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
+						i(20926),	-- Vek'nilash's Circlet
+						i(21679),	-- Kalimdor's Revenge
+						i(21608),	-- Amulet of Vek'nilash
+						i(21604),	-- Bracelets of Royal Redemption
+						i(21605),	-- Gloves of the Hidden Temple
+						i(21606),	-- Belt of the Fallen Emperor
+						i(21607),	-- Grasp of the Fallen Emperor
+						i(21609),	-- Regenerating Belt of Vek'nilash
+					},
 				}),
 			-- #if AFTER LEGION
 				},

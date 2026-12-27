@@ -121,9 +121,8 @@ instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
 				},
 			}),
 		}),
-		e(3079, {	-- Prince Thunderaan <The Wind Seeker>
+		n(231494, {	-- Prince Thunderaan <The Wind Seeker>
 			dungeonEncounterID = 3079,	-- Prince Thunderaan
-			creatureID = 231494,
 			groups = {
 				i(232018),	-- Dormant Wind Kissed Blade [TODO: Check if this drops without needing to the binding quests...]
 				i(231725),	-- Ancient Belt

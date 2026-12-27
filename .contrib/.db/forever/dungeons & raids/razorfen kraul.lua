@@ -171,6 +171,7 @@ instanceroot(234, {	-- Razorfen Kraul
 			i(1978),	-- Wolfclaw Gloves
 		}),
 		n(6168, {	-- Roogug
+			dungeonEncounterID = 2773,	-- Roogug
 			description = "Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",
 			groups = {
 				i(274155, {	-- Geomancer Headdress
@@ -186,28 +187,37 @@ instanceroot(234, {	-- Razorfen Kraul
 			},
 		}),
 		n(4424, {	-- Aggem Thorncurse <Death's Head Prophet>
-			i(274158, {	-- Death Prophet Spine
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(6681),	-- Thornspike
-			i(274159, {	-- Thorncursed Grips
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2774,	-- Aggem Thorncurse
+			groups = {
+				i(274158, {	-- Death Prophet Spine
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(6681),	-- Thornspike
+				i(274159, {	-- Thorncursed Grips
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(4428, {	-- Death Speaker Jargba <Death's Head Captain>
-			i(2816),	-- Death Speaker Scepter
-			i(6685),	-- Death Speaker Mantle
-			i(6682),	-- Death Speaker Robes
+			dungeonEncounterID = 2775,	-- Death Speaker Jargba
+			groups = {
+				i(2816),	-- Death Speaker Scepter
+				i(6685),	-- Death Speaker Mantle
+				i(6682),	-- Death Speaker Robes
+			},
 		}),
 		n(4438, {	-- Razorfen Spearhide
 			i(6679),	-- Armor Piercer
 		}),
 		n(4420, {	-- Overlord Ramtusk
-			i(6687),	-- Corpsemaker
-			i(274161, {	-- Quillord Mail Leggings
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(6686),	-- Tusken Helm
+			dungeonEncounterID = 2776,	-- Overlord Ramtusk
+			groups = {
+				i(6687),	-- Corpsemaker
+				i(274161, {	-- Quillord Mail Leggings
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(6686),	-- Tusken Helm
+			},
 		}),
 		n(RARES, {
 			n(4842, {	-- Earthcaller Halmgar
@@ -224,11 +234,14 @@ instanceroot(234, {	-- Razorfen Kraul
 			}),
 		}),
 		n(4422, {	-- Agathelos the Raging
-			i(6691),	-- Swinetusk Shank
-			i(274160, {	-- Quilrager Throwing Axe
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(6690),	-- Ferine Leggings
+			dungeonEncounterID = 2777,	-- Agathelos the Raging
+			groups = {
+				i(6691),	-- Swinetusk Shank
+				i(274160, {	-- Quilrager Throwing Axe
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(6690),	-- Ferine Leggings
+			},
 		}),
 		e(901, {	-- Charlga Razorflank
 			dungeonEncounterID = 2778,	-- Charlga Razorflank

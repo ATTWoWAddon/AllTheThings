@@ -884,7 +884,7 @@ q(7495,{lvl=60,maps={1453},qs=18423,r=2,rwp=100000}),
 q(7490,{lvl=60,maps={1454},qs=18422,r=1,rwp=100000})}}),
 prof(393,{
 i(15410,{q=3})}),
-n(10184,{
+n(10184,{dungeonEncounterID=1084,g={
 ach(684,{awp=10001,rwp=100000}),
 i(18423,{awp=10001,b=1,lvl=60,q=4,r=2,rwp=100000}),
 i(18422,{awp=10001,b=1,lvl=60,q=4,r=1,rwp=100000}),
@@ -906,7 +906,7 @@ i(18205,{awp=10001,b=1,f=51,lvl=60,q=4,rwp=100000}),
 s(163271,17078,{awp=10001,b=1,f=3,lvl=60,q=4,rwp=100000}),
 i(18813,{awp=10001,b=1,f=52,lvl=60,q=4,rwp=100000}),
 i(17064,{awp=10001,b=1,f=53,lvl=60,q=4,rwp=100000}),
-i(21108,{awp=10900,b=1,phase=15,q=4,rwp=40003})})}}),
+i(21108,{awp=10900,b=1,phase=15,q=4,rwp=40003})}})}}),
 inst(742,{attunement={{"q",7761}},awp=10600,coords=330642007100,gameMapID=469,isLockoutShared=1,isRaid=1,lore="In the dark recesses of the mountain's peak, Nefarian, the eldest son of Deathwing, conducts some of his most awful experimentation, controlling mighty beings like puppets and combining the eggs of different dragonflights with horrific results. Should he prove successful, even darker pursuits rest on the horizon.\n\nAnd, yet, the Lord of Blackrock is not a mere scientist - he is a great dragon cornered in his lair. Can he truly be defeated by mortal hands?",lvl=50,mapID=287,maps={288,289,290},phase=13,providers={{"o",179879}},savedInstanceID=469,zoneTextAreaID=2677,g={
 h(-45,{
 q(7781,{maps={1453},qs=19003,r=2}),
@@ -1483,30 +1483,30 @@ i(19814,{c={4},q=2}),
 i(19817,{c={7},q=2}),
 i(19819,{c={9},q=2}),
 i(19813,{c={1},q=2})}}),
-n(14517,{
+n(14517,{dungeonEncounterID=785,g={
 s(164070,19918,{b=1,f=24,lvl=60,q=4}),
 s(164067,19915,{b=1,f=8,lvl=60,q=3}),
 i(19923,{b=1,f=51,lvl=60,q=3}),
 s(164076,19928,{b=1,f=5,loc=41,lvl=60,q=3}),
 s(164266,20265,{b=1,f=7,loc=47,lvl=60,q=3}),
 s(164263,20262,{b=1,f=6,loc=47,lvl=60,q=3}),
-i(19920,{b=1,f=52,lvl=60,q=3})}),
-n(14507,{
+i(19920,{b=1,f=52,lvl=60,q=3})}}),
+n(14507,{dungeonEncounterID=784,g={
 i(22216,{phase=15,q=1}),
 s(164059,19903,{b=1,f=20,lvl=60,q=4}),
 s(164057,19900,{b=1,f=22,lvl=60,q=3}),
 s(164062,19907,{b=1,f=3,lvl=60,q=3}),
 s(164060,19904,{b=1,f=6,loc=42,lvl=60,q=4}),
 s(164061,19906,{b=1,f=5,loc=47,lvl=60,q=3}),
-i(19905,{b=1,f=52,lvl=60,q=3})}),
-n(14510,{
+i(19905,{b=1,f=52,lvl=60,q=3})}}),
+n(14510,{dungeonEncounterID=786,g={
 s(164075,19927,{b=1,f=27,lvl=60,q=4}),
 s(164106,20032,{b=1,f=4,loc=42,lvl=60,q=4}),
 s(164071,19919,{b=1,f=6,loc=47,lvl=60,q=3}),
 i(19925,{b=1,f=52,lvl=60,q=3}),
 i(19930,{b=1,f=53,lvl=60,q=3}),
-i(19871,{b=1,f=51,lvl=60,q=3})}),
-n(11382,{
+i(19871,{b=1,f=51,lvl=60,q=3})}}),
+n(11382,{dungeonEncounterID=787,g={
 ach(881,{providers={{"i",19872}}}),
 mnt(24242,{b=1,itemID=19872,lvl=60,q=4}),
 s(164036,19867,{b=1,f=25,lvl=60,q=4}),
@@ -1521,7 +1521,7 @@ s(164053,19895,{b=1,f=4,loc=46,lvl=60,q=3}),
 i(19873,{b=1,f=52,lvl=60,q=3}),
 i(19863,{b=1,f=52,lvl=60,q=3}),
 i(19893,{b=1,f=52,lvl=60,q=3}),
-i(22637,{b=1,lvl=58,q=3})}),
+i(22637,{b=1,lvl=58,q=3})}}),
 o(180368,{description="Alchemists with 300 skill can interact with the Tablet of Madness to learn the recipe.",requireSkill=171,g={
 r(24266,{learnedAt=315,requireSkill=171})}}),
 o(180327,{cost={{"i",19931,1}},description="There are tablets on the walls describing each boss; one of these tablets will indicate which boss will spawn by commenting that he is \"close to the edge of madness.\" The boss that spawns is chosen according to a spawn calendar, going by the day the instance ID was created.",g={
@@ -1535,23 +1535,23 @@ i(19958,{b=1,c={5},cost={{"i",19941,1},{"i",19940,1},{"i",19942,1},{"i",19939,1}
 i(19959,{b=1,c={8},cost={{"i",19941,1},{"i",19940,1},{"i",19942,1},{"i",19939,1},{"i",19818,1}},f=53,lvl=60,q=4}),
 i(19955,{b=1,c={11},cost={{"i",19941,1},{"i",19940,1},{"i",19942,1},{"i",19939,1},{"i",19821,1}},f=53,lvl=60,q=4}),
 i(19956,{b=1,c={7},cost={{"i",19941,1},{"i",19940,1},{"i",19942,1},{"i",19939,1},{"i",19817,1}},f=53,lvl=60,q=4})}}),
-n(15082,{
+n(15082,{dungeonEncounterID=788,g={
 i(19939,{b=1,q=2}),
 s(164081,19961,{b=1,f=23,lvl=60,q=3}),
-s(164082,19962,{b=1,f=22,lvl=60,q=3})}),
-n(15083,{
+s(164082,19962,{b=1,f=22,lvl=60,q=3})}}),
+n(15083,{dungeonEncounterID=788,g={
 i(19942,{b=1,q=2}),
 s(164086,19967,{b=1,f=27,lvl=60,q=3}),
-s(164087,19968,{b=1,f=25,lvl=60,q=3})}),
-n(15084,{
+s(164087,19968,{b=1,f=25,lvl=60,q=3})}}),
+n(15084,{dungeonEncounterID=788,g={
 i(19940,{b=1,q=2}),
 s(164083,19963,{b=1,f=29,lvl=60,q=3}),
-s(164084,19964,{b=1,f=25,lvl=60,q=3})}),
-n(15085,{
+s(164084,19964,{b=1,f=25,lvl=60,q=3})}}),
+n(15085,{dungeonEncounterID=788,g={
 i(19941,{b=1,q=2}),
 s(164085,19965,{b=1,f=20,lvl=60,q=3}),
-s(164101,19993,{b=1,f=32,lvl=60,q=3})})}}),
-n(14509,{
+s(164101,19993,{b=1,f=32,lvl=60,q=3})}})}}),
+n(14509,{dungeonEncounterID=789,g={
 ach(880,{providers={{"i",19902}}}),
 mnt(24252,{b=1,itemID=19902,lvl=60,q=4}),
 s(164054,19896,{b=1,f=34,lvl=60,q=4}),
@@ -1560,21 +1560,21 @@ s(164267,20266,{b=1,f=7,loc=46,lvl=60,q=3}),
 s(164056,19899,{b=1,f=4,loc=46,lvl=60,q=3}),
 s(164261,20260,{b=1,f=6,loc=46,lvl=60,q=3}),
 s(164055,19897,{b=1,f=4,loc=47,lvl=60,q=4}),
-i(19898,{b=1,f=52,lvl=60,q=3})}),
-n(15114,{cost={{"i",19975,5},{"i",19974,1}},description="You can fish up Zulian Mudskunk from the Muddy Churning Waters in the instance and the lures can be purchased from Nat Pagle once you have turned in Nat's Measuring Tape.",sourceQuest=8227,g={
+i(19898,{b=1,f=52,lvl=60,q=3})}}),
+n(15114,{cost={{"i",19975,5},{"i",19974,1}},description="You can fish up Zulian Mudskunk from the Muddy Churning Waters in the instance and the lures can be purchased from Nat Pagle once you have turned in Nat's Measuring Tape.",dungeonEncounterID=790,sourceQuest=8227,g={
 s(164078,19944,{b=1,f=28,lvl=60,q=4}),
 s(164080,19946,{b=1,f=29,lvl=60,q=3}),
 s(164079,19945,{b=1,f=5,loc=40,lvl=60,q=4}),
 i(19947,{b=1,f=53,lvl=60,q=3}),
 cs(28271,{c={8},itemID=22739,lvl=60,q=3})}}),
-n(14515,{providers={{"o",180526}},g={
+n(14515,{dungeonEncounterID=791,providers={{"o",180526}},g={
 i(19914,{b=1,f=113,q=3}),
 s(164065,19910,{b=1,f=34,lvl=60,q=4}),
 s(164064,19909,{b=1,f=28,lvl=60,q=4}),
 s(164073,19922,{b=1,f=1,lvl=60,q=3}),
 s(164066,19913,{b=1,f=7,loc=47,lvl=60,q=3}),
 i(19912,{b=1,f=52,lvl=60,q=3})}}),
-n(11380,{
+n(11380,{dungeonEncounterID=792,g={
 s(164050,19891,{b=1,f=1,lvl=60,q=4}),
 s(164049,19890,{b=1,f=23,lvl=60,q=4}),
 s(164044,19884,{b=1,f=28,lvl=60,q=4}),
@@ -1587,8 +1587,8 @@ s(164052,19894,{b=1,f=7,loc=44,lvl=60,q=3}),
 s(164077,19929,{b=1,f=4,loc=44,lvl=60,q=3}),
 s(164046,19887,{b=1,f=6,loc=46,lvl=60,q=3}),
 s(164051,19892,{b=1,f=5,loc=47,lvl=60,q=3}),
-i(22637,{b=1,lvl=58,q=3})}),
-n(14834,{
+i(22637,{b=1,lvl=58,q=3})}}),
+n(14834,{dungeonEncounterID=793,g={
 ach(688),
 i(19802,{b=1,lvl=58,q=4}),
 s(164032,19862,{b=1,f=8,lvl=60,q=4}),
@@ -1604,7 +1604,7 @@ i(19856,{b=1,f=51,lvl=60,q=4}),
 s(164029,19857,{b=1,f=3,lvl=60,q=4}),
 s(164265,20264,{b=1,f=7,loc=44,lvl=60,q=4}),
 s(164258,20257,{b=1,f=6,loc=44,lvl=60,q=4}),
-s(164028,19855,{b=1,f=7,loc=46,lvl=60,q=4})})}}),
+s(164028,19855,{b=1,f=7,loc=46,lvl=60,q=4})}})}}),
 inst(743,{awp=10900,coords=3270589301426,gameMapID=509,isLockoutShared=1,isRaid=1,lore="Deep within the deserts of Silithus lies an ancient and powerful race of beings known as the Qiraji. One thousand years ago, the Night Elves and Bronze Dragonflight combined their considerable powers to seal the Qiraji behind the scarab wall with the help of the children of some of the aspects. This is remembered as the \"War of the Shifting Sands\".\n\nRecently it was discovered that some of the Qiraji were finding ways past the wall. Anachronos, the bronze dragon, helped the adventurers of Azeroth open the Scarab Wall to prevent more incursions. The mortal races have now banded together to confront the evil Qiraji in their own land. A champion has opened the gate and the Horde and Alliance have driven the armies of the Qiraji back into the ruins in retreat. It now falls to heroes to delve into the lair of the Qiraji and put an end to their masters once and for all",lvl=50,mapID=247,phase=15,savedInstanceID=509,zoneTextAreaID=3429,g={
 h(-31,{
 faction(609,{icon=132136,maps={1451}})}),
@@ -2388,18 +2388,18 @@ s(164736,21697,{b=1,f=3,lvl=60,q=4}),
 s(164735,21696,{b=1,f=4,loc=42,lvl=60,q=4}),
 s(164732,21692,{b=1,f=7,loc=45,lvl=60,q=4}),
 i(21695,{b=1,f=52,lvl=60,q=4})}}),
-n(15511,{description="Killing this boss last can drop the following items.",g={
+n(15511,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 s(164682,21603,{b=1,f=27,lvl=60,q=4}),
 s(164724,21680,{b=1,f=5,loc=42,lvl=60,q=4}),
 i(21681,{b=1,f=52,lvl=60,q=4}),
 i(21685,{b=1,f=53,lvl=60,q=4})}}),
-n(15543,{description="Killing this boss last can drop the following items.",g={
+n(15543,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 s(164726,21683,{b=1,f=7,loc=41,lvl=60,q=4}),
 s(164727,21684,{b=1,f=6,loc=41,lvl=60,q=4}),
 s(164728,21686,{b=1,f=4,loc=41,lvl=60,q=4}),
 s(164725,21682,{b=1,f=5,loc=44,lvl=60,q=4}),
 i(21687,{b=1,f=52,lvl=60,q=4})}}),
-n(15544,{description="Killing this boss last can drop the following items.",g={
+n(15544,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 i(21690,{b=1,f=51,lvl=60,q=4}),
 s(164730,21689,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(164731,21691,{b=1,f=7,loc=44,lvl=60,q=4}),
@@ -2451,7 +2451,7 @@ s(164696,21618,{b=1,f=7,loc=43,lvl=60,q=4}),
 s(164697,21619,{b=1,f=4,loc=44,lvl=60,q=4}),
 s(164695,21617,{b=1,f=5,loc=44,lvl=60,q=4}),
 i(21620,{b=1,f=52,lvl=60,q=4})}}),
-n(15276,{
+n(15276,{dungeonEncounterID=715,g={
 r(25084,{b=1,itemID=20735,learnedAt=300,q=3,requireSkill=333}),
 i(20930,{b=1,c={2,3,4,7,11},q=4}),
 s(164677,21597,{b=1,f=1,lvl=60,q=4}),
@@ -2459,8 +2459,8 @@ s(164681,21602,{b=1,f=5,loc=43,lvl=60,q=4}),
 s(164679,21599,{b=1,f=6,loc=44,lvl=60,q=4}),
 s(164678,21598,{b=1,f=7,loc=45,lvl=60,q=4}),
 s(164680,21600,{b=1,f=4,loc=47,lvl=60,q=4}),
-i(21601,{b=1,f=52,lvl=60,q=4})}),
-n(15275,{
+i(21601,{b=1,f=52,lvl=60,q=4})}}),
+n(15275,{dungeonEncounterID=715,g={
 r(25072,{b=1,itemID=20726,learnedAt=300,q=3,requireSkill=333}),
 i(20926,{b=1,c={1,5,8,9},q=4}),
 s(164723,21679,{b=1,f=26,lvl=60,q=4}),
@@ -2469,7 +2469,7 @@ s(164683,21604,{b=1,f=4,loc=43,lvl=60,q=4}),
 s(164684,21605,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(164685,21606,{b=1,f=7,loc=45,lvl=60,q=4}),
 s(164686,21607,{b=1,f=6,loc=45,lvl=60,q=4}),
-s(164687,21609,{b=1,f=5,loc=45,lvl=60,q=4})}),
+s(164687,21609,{b=1,f=5,loc=45,lvl=60,q=4})}}),
 e(1550,{dungeonEncounterID=716,npcID=15517,g={
 i(20927,{b=1,c={1,4,5,8},q=4}),
 i(20931,{b=1,c={2,3,7,9,11},q=4}),
@@ -3111,19 +3111,19 @@ i(22358,{b=1,c={1,4},crs={15932,16060,16061},lvl=60,q=4}),
 i(22372,{b=1,c={5,8,9},crs={15932,16060,16061},lvl=60,q=4}),
 i(22726,{b=1,c={5,8,9,11},crs={15928,15931,15932,15936,15952,15953,15954,15956,16011,16028,16060,16061,16062},lvl=60,q=5})}),
 h(-78,{icon=135442,g={
-n(15956,{
+n(15956,{dungeonEncounterID=1107,g={
 s(165137,22937,{b=1,f=1,lvl=60,q=4}),
 i(22935,{b=1,f=51,lvl=60,q=4}),
 s(165138,22938,{b=1,f=3,lvl=60,q=4}),
 s(165136,22936,{b=1,f=7,loc=43,lvl=60,q=4}),
-i(22939,{b=1,f=52,lvl=60,q=4})}),
-n(15953,{
+i(22939,{b=1,f=52,lvl=60,q=4})}}),
+n(15953,{dungeonEncounterID=1110,g={
 s(165141,22942,{b=1,f=23,lvl=60,q=4}),
 s(165088,22806,{b=1,f=25,lvl=60,q=4}),
 i(22943,{b=1,f=51,lvl=60,q=4}),
 s(165139,22940,{b=1,f=7,loc=41,lvl=60,q=4}),
-s(165140,22941,{b=1,f=5,loc=41,lvl=60,q=4})}),
-n(15952,{
+s(165140,22941,{b=1,f=5,loc=41,lvl=60,q=4})}}),
+n(15952,{dungeonEncounterID=1116,g={
 i(22357,{b=1,c={1,4},lvl=60,q=4}),
 i(22371,{b=1,c={5,8,9},lvl=60,q=4}),
 i(22364,{b=1,c={2,3,7,11},lvl=60,q=4}),
@@ -3131,23 +3131,23 @@ s(165086,22804,{b=1,f=20,lvl=60,q=4}),
 s(165089,22807,{b=1,f=25,lvl=60,q=4}),
 i(22947,{b=1,f=51,lvl=60,q=4}),
 s(165206,23220,{b=1,f=4,loc=42,lvl=60,q=4}),
-i(22954,{b=1,f=53,lvl=60,q=4})})}}),
+i(22954,{b=1,f=53,lvl=60,q=4})}})}}),
 h(-81,{icon=136182,g={
-n(15954,{
+n(15954,{dungeonEncounterID=1117,g={
 s(165098,22816,{b=1,f=21,lvl=60,q=4}),
 s(165156,23029,{b=1,f=1,lvl=60,q=4}),
 s(165157,23030,{b=1,f=3,lvl=60,q=4}),
 i(23031,{b=1,f=52,lvl=60,q=4}),
 i(23028,{b=1,f=52,lvl=60,q=4}),
 i(23006,{b=1,f=54,lvl=60,q=4}),
-i(23005,{b=1,f=54,lvl=60,q=4})}),
-n(15936,{
+i(23005,{b=1,f=54,lvl=60,q=4})}}),
+n(15936,{dungeonEncounterID=1112,g={
 s(165153,23019,{b=1,f=7,loc=40,lvl=60,q=4}),
 s(165159,23033,{b=1,f=6,loc=40,lvl=60,q=4}),
 s(165161,23035,{b=1,f=4,loc=40,lvl=60,q=4}),
 i(23036,{b=1,f=51,lvl=60,q=4}),
-s(165171,23068,{b=1,f=7,loc=46,lvl=60,q=4})}),
-n(16011,{
+s(165171,23068,{b=1,f=7,loc=46,lvl=60,q=4})}}),
+n(16011,{dungeonEncounterID=1115,g={
 i(22366,{b=1,c={5,8,9},lvl=60,q=4}),
 i(22359,{b=1,c={2,3,7,11},lvl=60,q=4}),
 i(22352,{b=1,c={1,4},lvl=60,q=4}),
@@ -3155,7 +3155,7 @@ s(165082,22800,{b=1,f=28,lvl=60,q=4}),
 s(165162,23039,{b=1,f=29,lvl=60,q=4}),
 i(23038,{b=1,f=52,lvl=60,q=4}),
 i(23037,{b=1,f=52,lvl=60,q=4}),
-i(23042,{b=1,f=53,lvl=60,q=4})})}}),
+i(23042,{b=1,f=53,lvl=60,q=4})}})}}),
 h(-80,{icon=136225,g={
 n(16365,{awp=11101,lore="Omarion is an artisan blacksmithing, leatherworking, and tailoring craftsman. Unfortunately he was gravely injured inside Naxxramas and doesn't have much time left. He is willing to teach other master crafters his knowledge so it doesn't die with him.\n\nOmarion can teach the following plans and patterns to master craftsmen who have the required reputation with the Argent Dawn.",g={
 i(22719,{b=1,description="Non-crafters can take his handbook to Craftsman Wilhelm at Light's Hope Chapel who can make all the items as well, as long as the players provide the materials and pay a hefty fee.",lvl=60,minReputation={529,21000},q=1}),
@@ -3172,20 +3172,20 @@ r(28223,{learnedAt=300,minReputation={529,21000},requireSkill=165}),
 r(28221,{learnedAt=300,minReputation={529,21000},requireSkill=165}),
 r(28220,{learnedAt=300,minReputation={529,21000},requireSkill=165}),
 r(28219,{learnedAt=300,minReputation={529,42000},requireSkill=165})}}),
-n(16061,{awp=11100,g={
+n(16061,{awp=11100,dungeonEncounterID=1113,g={
 s(165151,23014,{b=1,f=25,lvl=60,q=4}),
 s(165150,23009,{b=1,f=27,lvl=60,q=4}),
 s(165152,23017,{b=1,f=3,lvl=60,q=4}),
 s(165205,23219,{b=1,f=7,loc=45,lvl=60,q=4}),
 i(23018,{b=1,f=52,lvl=60,q=4}),
 i(23004,{b=1,f=54,lvl=60,q=4})}}),
-n(16060,{awp=11100,g={
+n(16060,{awp=11100,dungeonEncounterID=1109,g={
 s(165158,23032,{b=1,f=4,loc=40,lvl=60,q=4}),
 s(165154,23020,{b=1,f=5,loc=40,lvl=60,q=4}),
 i(23023,{b=1,f=51,lvl=60,q=4}),
 s(165155,23021,{b=1,f=4,loc=43,lvl=60,q=4}),
 s(165176,23073,{b=1,f=5,loc=47,lvl=60,q=4})}}),
-h(-350,{modelScale=2,providers={{"o",181366}},qgs={16062,16063,16064,16065},g={
+h(-350,{dungeonEncounterID=1121,modelScale=2,providers={{"o",181366}},qgs={16062,16063,16064,16065},g={
 i(22349,{awp=11100,b=1,c={1,4},lvl=60,q=4}),
 i(22351,{awp=11100,b=1,c={5,8,9},lvl=60,q=4}),
 i(22350,{awp=11100,b=1,c={2,3,7,11},lvl=60,q=4}),
@@ -3197,25 +3197,25 @@ s(165174,23071,{awp=11100,b=1,f=5,loc=46,lvl=60,q=4}),
 i(23025,{awp=11100,b=1,f=52,lvl=60,q=4}),
 i(23027,{awp=11100,b=1,f=53,lvl=60,q=4})}})}}),
 h(-79,{icon=136118,g={
-n(16028,{modelScale=2,g={
+n(16028,{dungeonEncounterID=1118,modelScale=2,g={
 s(165097,22815,{b=1,f=22,lvl=60,q=4}),
 s(165100,22818,{b=1,f=8,lvl=60,q=4}),
 s(165102,22820,{b=1,f=27,lvl=60,q=4}),
 s(165142,22960,{b=1,f=3,lvl=60,q=4}),
 i(22961,{b=1,f=52,lvl=60,q=4})}}),
-n(15931,{modelScale=3,g={
+n(15931,{dungeonEncounterID=1111,modelScale=3,g={
 s(165085,22803,{b=1,f=20,lvl=60,q=4}),
 s(165146,22988,{b=1,f=23,lvl=60,q=4}),
 s(165092,22810,{b=1,f=31,lvl=60,q=4}),
 s(165144,22968,{b=1,f=4,loc=41,q=4}),
 s(165143,22967,{b=1,f=6,loc=41,q=4})}}),
-n(15932,{
+n(15932,{dungeonEncounterID=1108,g={
 s(165095,22813,{b=1,f=26,lvl=60,q=4}),
 s(165177,23075,{b=1,f=8,lvl=60,q=4}),
 s(165147,22994,{b=1,f=1,lvl=60,q=4}),
 i(22981,{b=1,f=51,lvl=60,q=4}),
-s(165145,22983,{b=1,f=4,loc=41,lvl=60,q=4})}),
-n(15928,{
+s(165145,22983,{b=1,f=4,loc=41,lvl=60,q=4})}}),
+n(15928,{dungeonEncounterID=1120,g={
 i(22367,{b=1,c={5,8,9},lvl=60,q=4}),
 i(22360,{b=1,c={2,3,7,11},lvl=60,q=4}),
 i(22353,{b=1,c={1,4},lvl=60,q=4}),
@@ -3223,9 +3223,9 @@ s(165083,22801,{b=1,f=28,lvl=60,q=4}),
 s(165090,22808,{b=1,f=23,lvl=60,q=4}),
 s(165149,23000,{b=1,f=7,loc=42,lvl=60,q=4}),
 s(165173,23070,{b=1,f=4,loc=46,lvl=60,q=4}),
-i(23001,{b=1,f=53,lvl=60,q=4})})}}),
+i(23001,{b=1,f=53,lvl=60,q=4})}})}}),
 h(-82,{icon=134155,g={
-n(15989,{modelScale=2,g={
+n(15989,{dungeonEncounterID=1119,modelScale=2,g={
 s(165210,23242,{b=1,f=34,lvl=60,q=4}),
 s(165163,23043,{b=1,f=8,lvl=60,q=4}),
 s(165167,23049,{b=1,f=1,lvl=60,q=4}),
@@ -3241,7 +3241,7 @@ i(23549,{b=1,lvl=60,q=4}),
 i(23548,{b=1,lvl=60,q=4}),
 i(23545,{b=1,lvl=60,q=4}),
 i(23547,{b=1,lvl=60,q=4})}}),
-n(15990,{
+n(15990,{dungeonEncounterID=1114,g={
 ach(15335,{awp=11403,rwp=11500,u=2}),
 i(22520,{b=1,lvl=60,q=4}),
 i(22733,{c={5,8,9,11},q=5}),
@@ -3264,7 +3264,7 @@ i(23066,{b=1,c={2},f=52,lvl=60,q=4}),
 i(23067,{b=1,c={3},f=52,lvl=60,q=4}),
 i(23059,{b=1,c={1},f=52,lvl=60,q=4}),
 i(23064,{b=1,c={11},f=52,lvl=60,q=4}),
-i(23065,{b=1,c={7},f=52,lvl=60,q=4})})}})}}),
+i(23065,{b=1,c={7},f=52,lvl=60,q=4})}})}})}}),
 inst(227,{coords=14400140001110,gameMapID=48,lore="Situated along the Zoram Strand of Ashenvale, Blackfathom Deeps was once a glorious temple dedicated to the night elves' moon-goddess, Elune. However, the great Sundering shattered the temple - sinking it beneath the waves of the Veiled Sea. There it remained untouched - until, drawn by its ancient power - the naga and satyr emerged to plumb its secrets. Legends hold that the ancient beast, Aku'mai, has taken up residence within the temple's ruins. Aku'mai, a favored pet of the primordial Old Gods, has preyed upon the area ever since. Drawn to Aku'mai's presence, the cult known as the Twilight's Hammer has also come to bask in the Old Gods' evil presence.",lvl=19,mapID=221,maps={222,223},savedInstanceID=48,zoneTextAreaID=719,g={
 h(-63,{
 s(156318,1454,{f=21,lvl=22,q=3}),
@@ -4094,7 +4094,7 @@ i(12607,{crs={10442,10447,10814},q=3,rwp=60002}),
 r(20030,{cr=10317,itemID=16247,learnedAt=295,q=2,requireSkill=333,rwp=60002}),
 r(31016,{c={4},cr=10318,itemID=24102,lvl=60,phase=16,q=3,rank=9,rwp=40001}),
 s(160918,13260,{f=6,loc=47,lvl=56,q=3})}),
-n(9816,{rwp=60002,g={
+n(9816,{dungeonEncounterID=3062,rwp=60002,g={
 i(21988,{phase=15,q=1,rwp=40003}),
 i(17322,{q=1,rwp=30008}),
 i(12929,{b=1,f=51,lvl=56,q=3}),
@@ -4134,7 +4134,7 @@ s(164860,22225,{b=1,f=4,loc=40,lvl=55,phase=15,q=3}),
 s(160701,12952,{b=1,f=7,loc=40,lvl=55,q=3}),
 s(160704,12960,{b=1,f=5,loc=40,lvl=55,q=3}),
 s(162984,16669,{b=1,f=6,loc=41,lvl=55,q=3,rwp=40003})}}),
-n(10429,{rwp=60002,g={
+n(10429,{dungeonEncounterID=3063,rwp=60002,g={
 i(12630,{q=1,rwp=40003}),
 s(160560,12583,{b=1,f=29,lvl=58,q=3}),
 s(160692,12940,{b=1,f=25,lvl=58,q=3}),
@@ -4149,7 +4149,7 @@ s(160688,12935,{b=1,f=7,loc=46,lvl=58,q=3}),
 s(163427,18102,{b=1,f=4,loc=47,lvl=58,q=3}),
 s(164869,22247,{b=1,f=4,loc=47,lvl=58,phase=15,q=3}),
 i(18103,{b=1,f=52,lvl=58,q=3})}}),
-n(10430,{rwp=60002,g={
+n(10430,{dungeonEncounterID=3068,rwp=60002,g={
 r(31018,{c={11},itemID=24101,lvl=60,phase=16,q=3,rank=5,rwp=40001}),
 s(160606,12709,{b=1,f=20,lvl=58,q=3}),
 s(160713,12969,{b=1,f=24,lvl=58,q=3}),
@@ -4164,7 +4164,7 @@ s(164895,22311,{b=1,c={5,8,9},f=4,loc=47,lvl=56,phase=15,q=3,rwp=40003}),
 i(19227,{phase=13,q=3}),
 prof(393,{cost={{"i",19901,1},{"i",12709,1}},description="You must have 315 Skinning skill. This can only be accomplished with the Zulian Slicer or Pip's Skinner.",g={
 i(12731,{q=4})}})}}),
-n(16042,{attunement={{"i",22057}},cost={{"i",22056,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",phase=15,rwp=40003,g={
+n(16042,{attunement={{"i",22057}},cost={{"i",22056,1}},description="This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",dungeonEncounterID=3070,phase=15,rwp=40003,g={
 s(164910,22336,{b=1,f=8,lvl=58,q=3}),
 s(164909,22335,{b=1,f=28,lvl=58,q=3}),
 s(164890,22302,{b=1,c={5,8,9},f=4,loc=40,lvl=58,q=3}),
@@ -4173,7 +4173,7 @@ s(164911,22337,{b=1,f=3,lvl=58,q=3}),
 s(164914,22343,{b=1,f=6,loc=44,lvl=58,q=3}),
 s(164913,22342,{b=1,f=4,loc=46,lvl=58,q=3}),
 i(22339,{b=1,f=52,lvl=58,q=3})}}),
-n(10363,{rwp=60002,g={
+n(10363,{dungeonEncounterID=3069,rwp=60002,g={
 ach(1307),
 i(16663,{q=1,rwp=40003}),
 r(19054,{b=1,itemID=15730,learnedAt=300,q=3,requireSkill=10656}),
@@ -4833,18 +4833,18 @@ s(162338,15449,{b=1,f=4,loc=46,q=2})}})}),
 h(-63,{
 i(14396,{crs={11322,11324},q=1,r=1}),
 i(14395,{crs={11322,11324},q=1,r=1})}),
-n(11517,{rwp=50004}),
-n(11520,{rwp=50004,g={
+n(11517,{dungeonEncounterID=2732,rwp=50004}),
+n(11520,{dungeonEncounterID=2733,rwp=50004,g={
 ach(629,{r=1}),
 i(14540,{q=1}),
 s(161278,14145,{b=1,f=25,lvl=13,q=2}),
 s(161282,14149,{b=1,f=3,lvl=13,q=2}),
 s(161281,14148,{b=1,f=4,loc=43,lvl=13,q=2})}}),
-n(11518,{rwp=50004,g={
+n(11518,{dungeonEncounterID=2734,rwp=50004,g={
 s(161284,14151,{b=1,f=20,lvl=13,q=2}),
 s(161283,14150,{b=1,f=4,loc=42,lvl=13,q=2}),
 s(161280,14147,{b=1,f=6,loc=43,lvl=13,q=2})}}),
-n(11519,{rwp=50004})}}),
+n(11519,{dungeonEncounterID=2735,rwp=50004})}}),
 inst(233,{coords=14130500009200,gameMapID=129,lore="Crafted from the same mighty vines as Razorfen Kraul, Razorfen Downs is the traditional capital city of the quillboar race. The sprawling, thorn-ridden labyrinth houses a veritable army of loyal quillboar as well as their high priests - the Death's Head tribe. Recently, however, a looming shadow has fallen over the crude den. Agents of the undead Scourge - led by the lich, Amnennar the Coldbringer - have taken control over the quillboar race and turned the maze of thorns into a bastion of undead might. Now the quillboar fight a desperate battle to reclaim their beloved city before Amnennar spreads his control across the Barrens.",lvl=35,mapID=300,savedInstanceID=129,zoneTextAreaID=722,g={
 h(-45,{
 q(6626,{coords=14130490009400,lvl=28,qg=12866,rwp=40003,g={
@@ -4881,27 +4881,27 @@ s(160085,10583,{f=5,loc=42,lvl=34,q=3}),
 s(160086,10584,{f=6,loc=44,lvl=31,q=3}),
 s(160081,10578,{f=4,loc=47,lvl=33,q=3})}),
 n(7895,{coords={14130462008740,14130480009040,14130486009560},description="This is a rare that is not always present.",rwp=40003}),
-n(7355,{rwp=60002,g={
+n(7355,{dungeonEncounterID=2780,rwp=60002,g={
 s(160166,10776,{b=1,f=3,lvl=35,q=3}),
 s(160165,10775,{b=1,f=7,loc=42,lvl=40,q=3}),
 s(160167,10777,{b=1,f=5,loc=44,lvl=37,q=3})}}),
-n(7356,{rwp=60002,sourceQuest=3525,g={
+n(7356,{dungeonEncounterID=2781,rwp=60002,sourceQuest=3525,g={
 s(160158,10766,{b=1,c={8},f=27,lvl=35,q=3}),
 s(160152,10760,{b=1,f=5,loc=44,lvl=34,q=2})}}),
 n(8696,{description="The only source of acquiring Goldthorn Tea.",rwp=60002,g={
 r(13028,{learnedAt=175,requireSkill=185})}}),
-n(7357,{rwp=60002,g={
+n(7357,{dungeonEncounterID=2782,rwp=60002,g={
 s(160161,10770,{b=1,f=1,lvl=36,q=3}),
 i(10769,{b=1,f=51,lvl=36,q=3}),
 s(160162,10771,{b=1,f=4,loc=45,lvl=36,q=3})}}),
-n(8567,{rwp=60002,g={
+n(8567,{dungeonEncounterID=2784,rwp=60002,g={
 s(160163,10772,{b=1,f=21,lvl=36,q=2}),
 s(160164,10774,{b=1,f=5,loc=41,lvl=37,q=3})}}),
-n(7354,{description="This is a rare spawn that is not always present.",rwp=60002,g={
+n(7354,{description="This is a rare spawn that is not always present.",dungeonEncounterID=2783,rwp=60002,g={
 s(160151,10758,{b=1,f=26,lvl=35,q=3}),
 s(160159,10767,{b=1,f=8,lvl=37,q=3}),
 s(160160,10768,{b=1,f=6,loc=45,lvl=37,q=3})}}),
-n(7358,{rwp=60002,g={
+n(7358,{dungeonEncounterID=2785,rwp=60002,g={
 ach(636),
 i(10420,{q=1}),
 s(160153,10761,{b=1,f=20,lvl=39,q=3}),
@@ -4956,17 +4956,17 @@ s(156390,1727,{f=25,lvl=23,q=3}),
 s(156108,776,{f=20,lvl=26,q=3}),
 s(157377,3569,{cr=4517,f=4,loc=42,lvl=21,q=2,rwp=60002}),
 s(156543,1978,{f=5,loc=44,lvl=22,q=3})}),
-n(6168,{description="Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",rwp=60002,g={
+n(6168,{description="Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",dungeonEncounterID=2773,rwp=60002,g={
 i(6841,{f=55,q=1,rwp=40003})}}),
-n(4424,{rwp=60002,g={
+n(4424,{dungeonEncounterID=2774,rwp=60002,g={
 s(158639,6681,{f=20,lvl=27,q=1})}}),
-n(4428,{rwp=60002,g={
+n(4428,{dungeonEncounterID=2775,rwp=60002,g={
 s(156989,2816,{b=1,f=23,lvl=28,q=3}),
 s(158641,6685,{b=1,f=4,loc=41,lvl=25,q=2}),
 s(158640,6682,{b=1,f=4,loc=42,lvl=26,q=2})}}),
 n(4438,{rwp=60002,g={
 s(158637,6679,{b=1,f=29,lvl=24,q=2})}}),
-n(4420,{rwp=60002,g={
+n(4420,{dungeonEncounterID=2776,rwp=60002,g={
 s(158643,6687,{b=1,f=22,lvl=29,q=3}),
 s(158642,6686,{b=1,f=6,loc=40,lvl=28,q=2})}}),
 h(-46,{
@@ -4977,7 +4977,7 @@ n(4425,{rwp=60002,g={
 s(158650,6696,{b=1,f=32,lvl=27,q=3}),
 i(6695,{b=1,f=51,lvl=27,q=3}),
 s(158651,6697,{b=1,f=4,loc=41,lvl=27,q=3})}})}),
-n(4422,{rwp=60002,g={
+n(4422,{dungeonEncounterID=2777,rwp=60002,g={
 s(158647,6691,{b=1,f=20,lvl=30,q=3}),
 s(158646,6690,{b=1,f=5,loc=46,lvl=29,q=2})}}),
 e(901,{dungeonEncounterID=2778,npcID=4421,g={
@@ -5009,12 +5009,12 @@ n(6489,{
 s(158988,7687,{b=1,f=23,lvl=30,q=3}),
 s(158989,7688,{b=1,f=6,loc=42,lvl=30,q=3}),
 i(7686,{b=1,f=52,lvl=30,q=3})})}),
-n(3983,{
+n(3983,{dungeonEncounterID=444,g={
 s(158985,7683,{f=34,lvl=29,q=1}),
-s(158984,7682,{b=1,f=20,lvl=29,q=3})}),
-n(4543,{
+s(158984,7682,{b=1,f=20,lvl=29,q=3})}}),
+n(4543,{dungeonEncounterID=2779,g={
 s(158987,7685,{b=1,f=1,lvl=33,q=3}),
-s(158986,7684,{b=1,f=4,loc=41,lvl=30,q=2})})}}),
+s(158986,7684,{b=1,f=4,loc=41,lvl=30,q=2})}})}}),
 h(-362,{lvl=28,rwp=50004,g={
 h(-45,{
 q(1049,{coords=14560346004720,lvl=28,qg=3978,races={2,6,8},rwp=40003,g={
@@ -5029,39 +5029,39 @@ q(1951,{c={8},coords=14410478207580,lvl=30,maps={1445},qg=6548,rwp=40003,sourceQ
 qo(1,{providers={{"i",7274}}})}}),
 q(1160,{coords=14580578006540,lvl=28,qg=4488,r=1,rwp=40003,sourceQuest=1159,g={
 qo(1,{description="In the first cooridor with books, there are 2 pocket rooms, the first pocket room has a table with 2 clickable books on it.\n\nOne of them is a container.",providers={{"i",5861},{"o",20726}}})}})}),
-n(3974,{
+n(3974,{dungeonEncounterID=446,g={
 s(158997,7710,{b=1,f=28,lvl=31,q=3}),
 s(159025,7756,{b=1,f=5,loc=44,lvl=29,q=2}),
-i(3456,{b=1,f=55,lvl=25,q=2})}),
-n(6487,{
+i(3456,{b=1,f=55,lvl=25,q=2})}}),
+n(6487,{dungeonEncounterID=447,g={
 s(159001,7714,{b=1,f=20,lvl=34,q=3}),
 s(159000,7713,{b=1,f=28,lvl=34,q=3}),
 s(158999,7712,{b=1,f=4,loc=41,lvl=33,q=2}),
 s(158998,7711,{b=1,f=4,loc=42,lvl=33,q=2}),
 o(103821,{rwp=40003,g={
-i(7146,{b=1,description="Found in the chest after killing Arcanist Doan.",q=2})}})})}}),
+i(7146,{b=1,description="Found in the chest after killing Arcanist Doan.",q=2})}})}})}}),
 h(-363,{attunement={{"i",7146}},lvl=35,rwp=50004,g={
-n(3975,{
+n(3975,{dungeonEncounterID=448,g={
 s(159002,7717,{b=1,f=22,lvl=37,q=3}),
 s(159004,7719,{b=1,f=6,loc=40,lvl=37,q=3}),
 s(159003,7718,{b=1,f=6,loc=41,lvl=37,q=3}),
-s(159996,10330,{b=1,f=6,loc=46,lvl=38,q=3})}),
+s(159996,10330,{b=1,f=6,loc=46,lvl=38,q=3})}}),
 n(6575,{
 s(165204,23192,{b=1,f=9,q=1})})}}),
 h(-364,{attunement={{"i",7146}},lvl=37,rwp=50004,g={
-n(4542,{
+n(4542,{dungeonEncounterID=449,g={
 s(163925,19507,{b=1,f=4,loc=41,lvl=36,q=2}),
 s(163926,19508,{b=1,f=5,loc=43,lvl=36,q=2}),
-s(163927,19509,{b=1,f=6,loc=47,lvl=36,q=2})}),
-n(3976,{
+s(163927,19509,{b=1,f=6,loc=47,lvl=36,q=2})}}),
+n(3976,{dungeonEncounterID=450,g={
 s(159009,7726,{b=1,f=8,lvl=39,q=3}),
 s(159008,7724,{b=1,f=6,loc=44,lvl=39,q=3}),
 s(159007,7723,{b=1,f=24,lvl=39,q=3}),
-s(159996,10330,{b=1,f=6,loc=46,lvl=38,q=3})}),
-n(3977,{
+s(159996,10330,{b=1,f=6,loc=46,lvl=38,q=3})}}),
+n(3977,{dungeonEncounterID=450,g={
 s(159006,7721,{b=1,f=23,lvl=39,q=3}),
 i(7722,{b=1,f=51,lvl=39,q=3}),
-s(159005,7720,{b=1,f=4,loc=40,lvl=39,q=3})})}}),
+s(159005,7720,{b=1,f=4,loc=40,lvl=39,q=3})}})}}),
 h(-45,{
 q(1113,{coords=14580488206928,lvl=30,qg=2055,r=1,rwp=40003,sourceQuest=1109,g={
 qo(1,{providers={{"i",5805}}})}}),
@@ -5234,7 +5234,7 @@ s(163031,16716,{crs={10499,10500,11257},f=5,loc=45,lvl=53,q=3,rwp=40003}),
 s(163029,16714,{cr=10495,f=5,loc=43,lvl=52,q=3,rwp=40003})}}),
 n(14861,{awp=10300,rwp=50004,g={
 i(13523,{b=1,q=1})}}),
-n(10506,{awp=10300,description="Can only be summoned if someone in your group has the Blood of Innocents.",providers={{"i",13523},{"o",175564}},rwp=50004,g={
+n(10506,{awp=10300,description="Can only be summoned if someone in your group has the Blood of Innocents.",dungeonEncounterID=2805,providers={{"i",13523},{"o",175564}},rwp=50004,g={
 s(161211,14024,{b=1,f=20,lvl=56,q=3}),
 s(161207,13983,{b=1,f=22,lvl=57,q=3}),
 i(13960,{b=1,f=51,lvl=56,q=3}),
@@ -5244,7 +5244,7 @@ s(161197,13957,{b=1,f=5,loc=44,lvl=56,q=3}),
 s(161196,13956,{b=1,f=4,loc=45,lvl=56,q=3}),
 s(163049,16734,{b=1,f=7,loc=47,lvl=54,q=3,rwp=40003}),
 s(161204,13967,{b=1,f=6,loc=47,lvl=56,q=3})}}),
-n(10503,{awp=10300,rwp=50004,g={
+n(10503,{awp=10300,dungeonEncounterID=2804,rwp=50004,g={
 i(13523,{b=1,q=1}),
 i(13725,{q=1}),
 o(180794,{description="Jandice Barov drops this item when killed, which teaches Felcloth Bag. You must be a tailor of skill 285 or higher to learn this recipe.",g={
@@ -5257,7 +5257,7 @@ s(161575,14548,{b=1,f=6,loc=41,lvl=57,q=3}),
 s(161573,14543,{b=1,f=4,loc=44,lvl=57,q=3,rwp=20001}),
 s(161574,14545,{b=1,f=5,loc=46,lvl=57,q=3}),
 s(163633,18690,{b=1,f=7,loc=46,lvl=57,q=3})}}),
-n(11622,{awp=10300,rwp=50004,g={
+n(11622,{awp=10300,dungeonEncounterID=2811,rwp=50004,g={
 i(13873,{awp=11101,b=1,description="You must use this item on the door prior to Vectus and Marduk.",q=1,rwp=40003}),
 i(18782,{awp=11101,lvl=50,q=3,rwp=40003}),
 s(161563,14531,{b=1,f=24,lvl=54,q=3}),
@@ -5274,13 +5274,13 @@ s(163681,18759,{b=1,f=22,lvl=57,q=3}),
 s(163682,18761,{b=1,f=27,lvl=57,q=3}),
 s(163680,18758,{b=1,f=20,lvl=57,q=3}),
 i(18760,{b=1,f=52,lvl=57,q=3})}}),
-n(10433,{awp=10300,rwp=50004,g={
+n(10433,{awp=10300,dungeonEncounterID=2809,rwp=50004,g={
 s(161600,14576,{b=1,f=25,lvl=54,q=3}),
 s(163634,18692,{b=1,f=7,loc=47,lvl=54,q=3})}}),
-n(10432,{awp=10300,rwp=50004,g={
+n(10432,{awp=10300,dungeonEncounterID=2813,rwp=50004,g={
 i(18691,{b=1,f=51,lvl=56,q=3}),
 s(161601,14577,{b=1,f=4,loc=46,lvl=56,q=3})}}),
-n(10508,{awp=10300,rwp=50004,g={
+n(10508,{awp=10300,dungeonEncounterID=2810,rwp=50004,g={
 i(13626,{cost={{"i",13752,1}},description="Use the Keepsake on him before he dies to turn him back into a human.",q=1}),
 r(17637,{itemID=13521,learnedAt=300,q=2,requireSkill=171}),
 s(161555,14487,{b=1,f=23,lvl=57,q=3}),
@@ -5330,19 +5330,19 @@ s(161647,14632,{b=1,f=4,loc=46,lvl=56,q=3}),
 s(161646,14631,{b=1,f=4,loc=47,lvl=56,q=3}),
 i(23201,{b=1,f=54,lvl=60,phase=15,q=3}),
 i(23200,{b=1,f=54,lvl=60,phase=15,q=3})}}),
-n(10505,{awp=10300,rwp=50004,g={
+n(10505,{awp=10300,dungeonEncounterID=2803,rwp=50004,g={
 s(163025,16710,{f=5,loc=43,lvl=52,q=3,rwp=40003})}}),
-n(11261,{awp=10300,rwp=50004,g={
+n(11261,{awp=10300,dungeonEncounterID=2802,rwp=50004,g={
 i(13523,{b=1,q=1}),
 s(162999,16684,{f=4,loc=44,lvl=54,q=3,rwp=40003}),
 s(161637,14617,{b=1,f=10,q=1})}}),
-n(10901,{awp=10300,rwp=50004,g={
+n(10901,{awp=10300,dungeonEncounterID=2808,rwp=50004,g={
 s(163020,16705,{f=4,loc=44,lvl=54,q=3,rwp=40003})}}),
-n(10507,{awp=10300,rwp=50004,g={
+n(10507,{awp=10300,dungeonEncounterID=2812,rwp=50004,g={
 s(163031,16716,{f=5,loc=45,lvl=53,q=3,rwp=40003})}}),
-n(10504,{awp=10300,rwp=50004,g={
+n(10504,{awp=10300,dungeonEncounterID=2807,rwp=50004,g={
 s(163037,16722,{f=7,loc=43,lvl=52,q=3,rwp=40003})}}),
-n(1853,{awp=10300,description="You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",rwp=50004,g={
+n(1853,{awp=10300,description="You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",dungeonEncounterID=2801,rwp=50004,g={
 r(18458,{itemID=14514,learnedAt=300,q=4,requireSkill=197}),
 r(17580,{b=1,itemID=13501,learnedAt=295,q=2,requireSkill=171}),
 s(161187,13937,{b=1,f=28,lvl=57,q=4}),
@@ -5392,12 +5392,12 @@ s(156755,2292,{crs={2529,3859,3863,3873,3877},f=4,loc=42,lvl=20,q=3}),
 s(156263,1318,{f=22,lvl=18,q=3}),
 s(156331,1482,{f=25,lvl=19,q=3}),
 s(156333,1484,{f=28,lvl=17,q=3})}),
-n(3914,{rwp=40003,g={
+n(3914,{dungeonEncounterID=2748,rwp=40003,g={
 s(158082,5254,{f=5,loc=41,lvl=15,q=1})}}),
 n(3864,{
 s(158426,6341,{b=1,f=1,lvl=14,q=2}),
 i(932,{f=113,q=1})}),
-n(3886,{rwp=40003,g={
+n(3886,{dungeonEncounterID=2749,rwp=40003,g={
 s(156251,1292,{b=1,f=21,lvl=20,q=3}),
 s(158619,6633,{b=1,f=25,lvl=18,q=2}),
 s(158376,6226,{b=1,f=4,loc=42,lvl=18,q=2})}}),
@@ -5412,18 +5412,18 @@ h(-46,{
 n(3872,{description="Can be found in place of a Tormented Officer patrolling the outdoor wall section just after the boss Commander Springvale.",g={
 s(158620,6641,{b=1,f=26,lvl=21,q=2}),
 s(158621,6642,{b=1,f=6,loc=42,lvl=20,q=3})}})}),
-n(4279,{rwp=40003,g={
+n(4279,{dungeonEncounterID=2752,rwp=40003,g={
 s(158412,6318,{b=1,f=28,lvl=21,q=3}),
 s(158413,6319,{b=1,f=5,loc=45,lvl=21,q=2})}}),
-n(4274,{rwp=40003,g={
+n(4274,{dungeonEncounterID=2753,rwp=40003,g={
 s(157191,3230,{b=1,f=5,loc=43,lvl=21,q=2}),
 s(158425,6340,{b=1,f=3,lvl=21,q=2})}}),
 n(4627,{rwp=40003,g={
 s(158274,5943,{b=1,f=6,loc=43,lvl=20,q=2})}}),
-n(3927,{rwp=40003,g={
+n(3927,{dungeonEncounterID=2754,rwp=40003,g={
 s(157436,3748,{b=1,f=4,loc=41,lvl=23,q=3}),
 s(158410,6314,{b=1,f=3,lvl=22,q=2})}}),
-n(4275,{rwp=40003,g={
+n(4275,{dungeonEncounterID=2755,rwp=40003,g={
 ach(631,{r=1}),
 i(5442,{q=1}),
 s(158372,6220,{b=1,f=20,lvl=24,q=3}),
@@ -5537,7 +5537,7 @@ i(13304,{q=1}),
 i(13307,{q=1}),
 i(13306,{q=1}),
 i(13302,{q=1})}}),
-n(11143,{cost={{"i",13302,1},{"i",13306,1},{"i",13307,1},{"i",13304,1},{"i",13305,1},{"i",13303,1}},description="Use the keys dropped by the Courier to open 3 mailboxes in the instance to get Postmaster Malown to spawn.",g={
+n(11143,{cost={{"i",13302,1},{"i",13306,1},{"i",13307,1},{"i",13304,1},{"i",13305,1},{"i",13303,1}},description="Use the keys dropped by the Courier to open 3 mailboxes in the instance to get Postmaster Malown to spawn.",dungeonEncounterID=2798,g={
 s(160972,13393,{b=1,f=24,lvl=56,q=3}),
 s(160970,13390,{b=1,f=4,loc=40,lvl=56,q=3}),
 s(160968,13388,{b=1,f=4,loc=42,lvl=56,q=3}),
@@ -5562,8 +5562,8 @@ s(160979,13400,{b=1,f=7,loc=43,lvl=54,q=3}),
 s(163039,16724,{f=7,loc=44,lvl=54,q=3,rwp=40003}),
 s(160982,13403,{b=1,f=4,loc=45,lvl=54,q=3}),
 s(160981,13402,{b=1,f=6,loc=47,lvl=54,q=3})}}),
-n(11032,{
-i(12845,{description="Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",providers={{"o",176112}},q=1,rwp=40003})}),
+n(11032,{dungeonEncounterID=476,g={
+i(12845,{description="Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",providers={{"o",176112}},q=1,rwp=40003})}}),
 n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",providers={{"o",176325}},g={
 i(18781,{lvl=50,q=3,rwp=40003}),
 i(13351,{q=1,rwp=40003}),
@@ -5771,28 +5771,28 @@ s(156525,1934,{cr=636,f=5,loc=46,lvl=15,q=2,rwp=40003}),
 s(156519,1926,{cr=824,f=23,lvl=10,q=2}),
 s(156532,1945,{cr=641,f=5,loc=44,lvl=13,q=2,rwp=40003}),
 r(6703,{cr=657,itemID=5787,learnedAt=95,q=1,requireSkill=165})}),
-n(644,{rwp=40003,g={
+n(644,{dungeonEncounterID=2741,rwp=40003,g={
 s(158043,5187,{description="This item was redesigned to a rare quality item called 'Foe Reaper' in Patch 2.3, so if you are making a twink, you may want to keep this item despite it being lower quality now.",f=24,lvl=15,q=1}),
 s(156160,872,{b=1,f=22,lvl=16,q=2})}}),
 n(642,{rwp=40003,g={
 i(7365,{q=1}),
 s(156668,2169,{f=20,lvl=16,q=1}),
 s(156528,1937,{b=1,f=25,lvl=16,q=2})}}),
-n(643,{rwp=40003,g={
+n(643,{dungeonEncounterID=2742,rwp=40003,g={
 s(158047,5194,{b=1,f=22,lvl=18,q=3}),
 s(158048,5195,{b=1,f=4,loc=44,lvl=17,q=2})}}),
-n(1763,{rwp=40003,g={
+n(1763,{dungeonEncounterID=2743,rwp=40003,g={
 s(158052,5199,{b=1,f=5,loc=46,lvl=16,q=2}),
 i(1156,{b=1,f=52,lvl=17,q=3})}}),
-n(646,{rwp=40003,g={
+n(646,{dungeonEncounterID=2745,rwp=40003,g={
 s(158803,7230,{b=1,f=24,lvl=18,q=3}),
 s(158049,5196,{b=1,f=21,lvl=17,q=2}),
 s(158045,5192,{b=1,f=25,lvl=17,q=2})}}),
-n(647,{rwp=40003,g={
+n(647,{dungeonEncounterID=2744,rwp=40003,g={
 s(158054,5201,{b=1,f=28,lvl=18,q=3}),
 s(158053,5200,{b=1,f=29,lvl=20,q=2}),
 s(160036,10403,{f=5,loc=45,lvl=17,q=2})}}),
-n(639,{rwp=40003,g={
+n(639,{dungeonEncounterID=2747,rwp=40003,g={
 ach(628,{r=2}),
 i(2874,{b=1,lvl=16,q=1}),
 i(3637,{q=1}),
@@ -5800,7 +5800,7 @@ s(158044,5191,{b=1,f=25,lvl=19,q=3}),
 s(158046,5193,{b=1,f=3,lvl=20,q=3}),
 s(158055,5202,{b=1,f=4,loc=42,lvl=19,q=3}),
 s(160032,10399,{b=1,f=5,loc=42,lvl=19,q=3})}}),
-n(645,{rwp=40003,g={
+n(645,{dungeonEncounterID=2746,rwp=40003,g={
 p(44,{itemID=8490,petTypeID=8,q=1,spellID=10677}),
 s(158051,5198,{b=1,f=27,lvl=17,q=3}),
 s(158050,5197,{b=1,f=23,lvl=16,q=2})}})}}),
@@ -5833,15 +5833,15 @@ n(1720,{description="This is a rare that was not always present.",rwp=40001,g={
 s(157039,2942,{b=1,f=34,lvl=21,q=3}),
 s(157189,3228,{b=1,f=6,loc=43,lvl=21,q=3}),
 s(157038,2941,{b=1,f=20,lvl=21,q=3})}}),
-n(1666,{rwp=40001,g={
+n(1666,{dungeonEncounterID=2757,rwp=40001,g={
 i(3640,{q=1}),
 s(156749,2280,{f=28,lvl=22,q=2})}}),
-n(1663,{rwp=40001,g={
+n(1663,{dungeonEncounterID=2759,rwp=40001,g={
 i(3628,{q=1})}}),
-n(1717,{rwp=40001}),
-n(1696,{rwp=40001,g={
+n(1717,{dungeonEncounterID=2758,rwp=40001}),
+n(1696,{dungeonEncounterID=2756,rwp=40001,g={
 i(3630,{q=1})}}),
-n(1716,{rwp=40001,g={
+n(1716,{dungeonEncounterID=2760,rwp=40001,g={
 ach(633,{r=2}),
 i(2926,{q=1})}})}}),
 inst(237,{coords=14350692005480,gameMapID=109,lore="Over a thousand years ago, the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, attempted to bring back an ancient blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire buckled in upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows. There they erected a great temple to Hakkar - where they could prepare for his arrival into the physical world. The great dragon Aspect, Ysera, learned of the Atal'ai's plans and smashed the temple beneath the marshes. To this day, the temple's drowned ruins are guarded by the green dragons who prevent anyone from getting in or out. However, it is believed that some of the fanatical Atal'ai may have survived Ysera's wrath - and recommitted themselves to the dark service of Hakkar.",lvl=45,mapID=220,savedInstanceID=109,zoneTextAreaIDs={1417,1477},g={
@@ -6160,15 +6160,15 @@ i(7740,{description="Use this item along with the Shaft of Tsol to create the St
 i(7733,{cost={{"i",7741,1},{"i",7740,1}},description="Use this on the Keystone in the digsite that has the miniature city to open the door to Ironaya.\n\nThis is a reference to the Raiders of the Lost Ark.",q=1,rwp=40100}),
 o(131474,{description="Talk to the Lore Keeper until he has finished talking and then pick up the quest from The Discs of Norgannon again.",modelScale=3,g={
 i(6064,{q=1})}})}),
-n(6906,{description="This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",r=1,g={
+n(6906,{description="This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",dungeonEncounterID=548,r=1,g={
 i(9399,{f=37,lvl=35,q=2}),
 s(159331,9401,{b=1,f=25,lvl=38,q=3}),
 s(159330,9400,{f=32,lvl=36,q=1})}}),
-n(6907,{r=1,g={
+n(6907,{dungeonEncounterID=548,r=1,g={
 s(159324,9394,{b=1,f=7,loc=40,lvl=40,q=3}),
 s(159328,9398,{b=1,f=5,loc=47,lvl=35,q=2}),
 i(2459,{f=55,lvl=5,q=1})}}),
-n(6908,{r=1,g={
+n(6908,{dungeonEncounterID=548,r=1,g={
 s(159334,9404,{b=1,f=8,lvl=37,q=3}),
 s(159333,9403,{f=8,lvl=35,q=1}),
 i(1177,{f=55,q=1})}}),
@@ -6361,9 +6361,9 @@ s(159447,9640,{b=1,f=7,loc=44,lvl=43,q=3})}}),
 e(486,{dungeonEncounterID=597,npcID=7271,g={
 s(163425,18082,{b=1,f=28,lvl=42,q=3}),
 s(163426,18083,{b=1,f=4,loc=44,lvl=42,q=3})}}),
-n(7796,{description="He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",g={
+n(7796,{description="He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",dungeonEncounterID=598,g={
 i(9471,{q=1,r=2})}}),
-e(487,{npcID=7275,g={
+e(487,{dungeonEncounterID=599,npcID=7275,g={
 s(159384,9475,{b=1,f=29,lvl=44,q=3}),
 s(159381,9470,{b=1,f=4,loc=40,lvl=44,q=3}),
 s(159382,9473,{b=1,f=5,loc=42,lvl=44,q=3}),
@@ -6379,9 +6379,9 @@ s(159387,9478,{b=1,f=21,lvl=45,q=3}),
 s(159386,9477,{b=1,f=28,lvl=45,q=3}),
 s(159388,9479,{b=1,f=5,loc=40,lvl=45,q=3}),
 s(159385,9476,{b=1,f=7,loc=41,lvl=45,q=3})}}),
-n(7795,{
+n(7795,{dungeonEncounterID=593,g={
 i(9234,{q=1}),
-i(10661,{q=1})}),
+i(10661,{q=1})}}),
 e(483,{attunement={{"i",9240}},description="Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",dungeonEncounterID=594,npcID=7273,providers={{"o",141832}},g={
 i(8707,{q=1}),
 s(159379,9467,{b=1,f=20,lvl=42,q=2}),

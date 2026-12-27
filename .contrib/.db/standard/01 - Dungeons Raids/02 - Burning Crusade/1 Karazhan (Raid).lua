@@ -941,6 +941,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			n(17225, {	-- Nightbane
+				dungeonEncounterID = 662,	-- Nightbane
 				description =
 					-- #if AFTER WRATH
 					"Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",

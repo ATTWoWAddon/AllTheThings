@@ -18,7 +18,7 @@ local function section(file, first, after)
 	return source:sub(start, stop - 1)
 end
 
--- Start in Heroic Grim Batol, then change difficulties in the Deadmines.
+-- Start in Heroic Grim Batol, then change instances and difficulties.
 -- Seed NPC names and displays so the client need not draw a model or tooltip.
 C_Item, C_Map = {}, {}
 TOOLTIP_UNIT_LEVEL, TOOLTIP_UNIT_LEVEL_TYPE, ELITE = "%s", "%s %s", "Elite"
@@ -129,15 +129,19 @@ assert(calls[2617] == 1 and models[2617] == 3)
 
 -- Raw searches include all rows. Guide pins and links must filter them
 -- before merging loot. An item button on the same pin stays an item tooltip.
-local env = setmetatable({
-	app = app, GetRelativeValue = app.GetRelativeValue, CreateObject = app.CloneObject,
-	GroupMatchesParams = app.GroupMatchesParams, UpdatedAtGeneration = {}, SearchUpdateGeneration = 0,
-	SearchForObject = app.SearchForObject, CanAttachTooltips = yes, SafeGetOwner = function(t) return t.owner end,
-	TooltipUtil = { GetDisplayedItem = noop, GetDisplayedUnit = noop }, SafeGetName = noop, SafelyCheckTooltipForUnitInfo = noop,
-	issecretvalue = no, IgnoredTypes = {}, TooltipTypes = { Item = "itemID" },
-}, { __index = _G })
-local search = setfenv(assert(loadstring(section("AllTheThings.lua",
-	"local function GetSearchResults(", "-- Track the NPC whose merchant window") .. "return GetSearchResults")), env)()
+local function tooltipSearch(app)
+	local env = setmetatable({
+		app = app, GetRelativeValue = app.GetRelativeValue, CreateObject = app.CloneObject,
+		GroupMatchesParams = app.GroupMatchesParams, UpdatedAtGeneration = {}, SearchUpdateGeneration = 0,
+		SearchForObject = app.SearchForObject, CanAttachTooltips = yes, SafeGetOwner = function(t) return t.owner end,
+		TooltipUtil = { GetDisplayedItem = noop, GetDisplayedUnit = noop }, SafeGetName = noop, SafelyCheckTooltipForUnitInfo = noop,
+		issecretvalue = no, IgnoredTypes = {}, TooltipTypes = { Item = "itemID" },
+	}, { __index = _G })
+	local search = setfenv(assert(loadstring(section("AllTheThings.lua",
+		"local function GetSearchResults(", "-- Track the NPC whose merchant window") .. "return GetSearchResults")), env)()
+	return search, env
+end
+local search, env = tooltipSearch(app)
 local result = search(app.SearchForLink, normal.silentLink)
 assert(result.key == "encounterID" and result.encounterID == 131 and result.difficultyID == 2)
 assert(#result.g == 1 and result.g[1].itemID == 56440)
@@ -290,7 +294,7 @@ local factionCounts = {
 -- Run the exported constructors with the US, non-seasonal inputs used by
 -- the ID suite. Only boss fields enter the real cache, so unrelated items
 -- and initialization hooks don't need their game APIs.
-Enum = { FlightPathFaction = { Horde = 2 } }
+Enum = { FlightPathFaction = { Horde = 1, Alliance = 2 } }
 GetCVar = function() return "US" end
 C_Seasons = { GetActiveSeason = function() return 1 end }
 local function identity(data) return data end
@@ -298,85 +302,140 @@ local function identity(data) return data end
 -- Give each unused object its own table even though we discard its loot.
 local function emptyObject() return {} end
 
--- Load the actual no-journal exports through ATT's Classic encounter class.
--- Check the displayed NPC or chest for each battle, including fights that
--- the Parser would merge if both loot lists used the same ATT key.
-local function checkClassicSources(flavor, build, season, npcs, objects)
-	local classic, seen = client(build, nil, error), {}
-	local sharedBattles = { [259906] = 3485, [665113] = 3487 }
+-- Load the first Siege encounter from the export. Keep the real difficulty
+-- and faction checks, but only the item IDs from the loot constructors.
+local function checkBoralusLinks(flavor, build, faction)
+	local retail = client(build, function(id) return "Boss", "", id, nil, "journal:1:" .. id end)
+	retail.FactionID = faction
+	local groups, bosses = {}, {}
 	local function item(id) return { itemID = id } end
-	local function hasDrop(group, id)
-		for _, child in ipairs(group.g or group) do
-			if child.itemID == id then return true end
-		end
-	end
-	C_Seasons.GetActiveSeason = function() return season end
 	local source = setmetatable({
-		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
+		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {}, FactionID = faction,
 		OnInitDB = setmetatable({}, { __index = function() return identity end }),
-		ResolveQuestData = identity, AddEventHandler = function(_, load) load({}) end,
+		WOWAPI = { GetItemCount = function() return 0 end }, ResolveQuestData = identity,
+		AddEventHandler = function(_, load) load({}) end,
 		CreateItem = item, CreateItemSource = function(_, id) return item(id) end,
 		CreateEncounter = function(id, data)
-			if not (npcs[id] or objects[id]) then return {} end
-			local label = flavor .. " e(" .. id .. ")"
-			local field = objects[id] and "objectID" or "npcID"
-			local row = classic.CreateEncounter(id, data)
-			assert(not seen[id] and row.encounterID == id, label .. " duplicate or lost key")
-			assert(row.key == field and row[field] == (npcs[id] or objects[id]), label .. " wrong source")
-			local battle = sharedBattles[id] or id
-			assert(row.dungeonEncounterID == battle and not row.journalEncounterID, label .. " wrong IDs")
-			seen[id] = row
-			return row
+			-- Other faction wrappers still need their original providers.
+			if id ~= 2132 and id ~= 2133 then return data or {} end
+			local boss = retail.CreateEncounter(id, data)
+			bosses[id] = boss
+			return boss
 		end,
-		CreateCustomHeader = function(_, data)
-			-- Find the Opera by its shared loot, independent of the Parser's header number.
-			if flavor == "VanillaSOD" and type(data) == "table" and hasDrop(data, 235889) then
-				local plays = {}
-				for _, child in ipairs(data.g or data) do
-					if child.encounterID then plays[child.encounterID] = true end
-				end
-				assert(plays[3144] and plays[3168] and plays[3169], "Opera split its shared drops")
-				seen.opera = true
+		CreateDifficulty = function(id, data)
+			if not data then return {} end
+			local rows = {}
+			for _, row in ipairs(data.g or data) do
+				if row.encounterID then rows[#rows + 1] = row end
+			end
+			if #rows > 0 then
+				groups[#groups + 1] = retail.CreateDifficulty(id, { difficulties = data.difficulties, g = rows })
 			end
 			return {}
 		end,
 	}, { __index = function() return emptyObject end })
 	assert(loadfile(root .. "/db/" .. flavor .. "/Categories/Instances.lua"))("ATT", source)
-	for id in pairs(npcs) do assert(seen[id], flavor .. " lost boss " .. id) end
-	for id in pairs(objects) do assert(seen[id], flavor .. " lost chest " .. id) end
-	if flavor == "Camelot" then
-		assert(hasDrop(seen[3485], 279036) and hasDrop(seen[259906], 278964), "Sayaad drops merged")
-		assert(hasDrop(seen[3487], 278940) and hasDrop(seen[665113], 278943), "Del'lynar drops merged")
-		assert(seen[3490].npcID == 259912 and hasDrop(seen[3490], 269027), "Sonya lost her cache")
-	else
-		assert(seen.opera and not seen[3144].g and not seen[3168].g and not seen[3169].g, "Opera loot duplicated")
-		local riders = seen[3145].crs
-		assert((riders[1] == 238055 or riders[2] == 238055) and #seen[3145].cost == 3, "Dark Rider lost a reference")
+	local siege = { g = groups }
+	retail.AssignChildren(siege)
+	retail.CacheFields(siege)
+	local lookup = tooltipSearch(retail)
+	dungeonName = "Siege of Boralus"
+	local redhook = { 159972, 159973, 159968, 159965, 159427, 159969, 159251, 162541 }
+	local boss = assert(bosses[2132])
+	assert(boss.silentLink == "journal:1:2654" and boss.npcID == 128650 and not boss.nmr)
+	assert(bosses[2133].npcID == 128649 and not bosses[2133].silentLink and #bosses[2133].g == 8)
+	-- The source only has Heroic+. Preserve both lists and never resolve
+	-- a Normal guide link against the high-difficulty version of either boss.
+	matches(retail, "journal:1:2132", "journalEncounterID", 2132)
+	matches(retail, "journal:1:2133", "journalEncounterID", 2133)
+	matches(retail, boss.silentLink, "journalEncounterID", 2654, boss)
+	matches(retail, "encounterID:2133", "encounterID", 2133, bosses[2133])
+	for _, difficulty in ipairs({ 1, 2, 8, 23 }) do
+		currentDifficulty = difficulty
+		local found = lookup(retail.SearchForLink, boss.silentLink)
+		local label = flavor .. " Redhook difficulty " .. difficulty
+		if difficulty == 1 then
+			assert(not (found and found.g), label .. " leaked Heroic+ loot")
+		else
+			assert(found and found.journalEncounterID == 2654 and #found.g == 8, label)
+			local drops = {}
+			for _, row in ipairs(found.g) do drops[row.itemID] = true end
+			for _, drop in ipairs(redhook) do assert(drops[drop], label) end
+		end
 	end
 end
 
--- Barrow Deeps has nine battles but eleven separate loot sources. The
--- other three bosses have different names in the battle and NPC tables.
-checkClassicSources("Camelot", 16001, 1, {
-	[3483] = 259866, [3484] = 259907, [3485] = 259905, [259906] = 259906, [3486] = 259904,
-	[3487] = 259911, [3488] = 259913, [3489] = 259902, [3491] = 259867,
-	[3301] = 246016, [3355] = 250660, [3495] = 261316,
-}, { [665113] = 665113, [3490] = 651023 })
-
--- Keep SoD bosses distinct from the removed dungeons on the same maps.
-checkClassicSources("VanillaSOD", 11509, 2, {
-	[2694] = 202699, [2697] = 201722, [2699] = 204068, [2704] = 204921,
-	[2710] = 207356, [2825] = 209678, [2891] = 213334,
-	[2899] = 215728, [2925] = 217280, [2927] = 220072, [2928] = 220007, [2935] = 218242, [2940] = 218537,
-	[2952] = 218624, [2953] = 218819, [2954] = 221637, [2955] = 220833,
-	[2956] = 221394, [2957] = 218721, [2958] = 221943, [2959] = 218571,
-	[3018] = 227939, [3023] = 226923, [3024] = 227019, [3026] = 230302, [3027] = 6109,
-	[3028] = 228022, [3029] = 226922, [3030] = 227140, [3031] = 227028, [3079] = 231494, [3080] = 232632,
-	[3111] = 234880, [3112] = 235180, [3113] = 235197, [3114] = 235232,
-	[3141] = 237964, [3143] = 237439, [3144] = 238428, [3145] = 238365, [3146] = 238024,
-	[3152] = 238678, [3168] = 238422, [3169] = 238416, [3170] = 238233, [3171] = 238213, [3172] = 238234,
-}, {})
-C_Seasons.GetActiveSeason = function() return 1 end
+-- Cache real NPC and object sources without routing them through the
+-- encounter constructor. Their original keys, quest costs and loot survive.
+local function checkDirectSources(flavor, build, season)
+	local app = client(build, error, error)
+	local rows, byID = {}, {}
+	C_Seasons.GetActiveSeason = function() return season end
+	local function item(id) return { itemID = id } end
+	local function keep(kind, id, data, create)
+		if type(data) ~= "table" then return {} end
+		if data.dungeonEncounterID or data.journalEncounterID then
+			local row = create(id, data)
+			assert(row.key == kind and row[kind] == id and not row.encounterID, flavor .. " rekeyed " .. id)
+			rows[#rows + 1] = row
+			byID[id] = row
+		end
+		return data
+	end
+	local function hasDrop(row, itemID)
+		for _, drop in ipairs(row.g or row) do if drop.itemID == itemID then return true end end
+	end
+	local source = setmetatable({
+		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
+		OnInitDB = setmetatable({}, { __index = function() return identity end }),
+		WOWAPI = { GetItemCount = function() return 0 end }, ResolveQuestData = identity,
+		AddEventHandler = function(_, load) load({}) end,
+		CreateItem = item, CreateItemSource = function(_, id) return item(id) end,
+		-- Gunship selects its faction-specific chest after construction.
+		CreateEncounter = function(_, data) return data or {} end,
+		CreateNPC = function(id, data) return keep("npcID", id, data, app.CreateNPC) end,
+		CreateObject = function(id, data) return keep("objectID", id, data, app.CreateObject) end,
+		CreateCustomHeader = function(_, data)
+			-- Opera rotates three plays over one existing set of drops.
+			if flavor == "VanillaSOD" and type(data) == "table" and hasDrop(data, 235889) then
+				assert(not data.dungeonEncounterID and #(data.g or data) == 5, "Opera lost its shared loot")
+				byID.opera = true
+			end
+			return {}
+		end,
+	}, { __index = function() return emptyObject end })
+	assert(loadfile(root .. "/db/" .. flavor .. "/Categories/Instances.lua"))("ATT", source)
+	app.CacheFields({ g = rows })
+	if flavor == "Camelot" then
+		assert(hasDrop(byID[259905], 279036) and hasDrop(byID[259906], 278964), "Sayaad drops merged")
+		assert(hasDrop(byID[259911], 278940) and hasDrop(byID[665113], 278943), "Del'lynar drops merged")
+		assert(hasDrop(byID[651023], 269027), "Sonya lost her cache")
+	elseif flavor == "VanillaSOD" then
+		assert(byID.opera and #byID[238365].cost == 3, "Karazhan Crypts lost a source")
+		assert(hasDrop(byID[228429], 227533) and hasDrop(byID[228438], 227728), "lost 20-player drops")
+		assert(hasDrop(byID[228437], 18703) and byID[220833].providers[1][2] == 220864, "lost provider")
+	else
+		-- One guide link finds all three Lost Dwarves in Mists. Their
+		-- individual drops and faction restrictions must stay on the NPCs.
+		if flavor == "Mists" then
+			matches(app, "journal:1:468", "journalEncounterID", 468, byID[6906], byID[6907], byID[6908])
+			for npc, itemID in pairs({ [6906] = 9399, [6907] = 9394, [6908] = 9404 }) do
+				local dwarf = assert(byID[npc], "lost dwarf " .. npc)
+				assert(dwarf.r == 1 and #dwarf.g == 3 and hasDrop(dwarf, itemID), "mixed dwarf loot")
+			end
+		end
+		-- Each dungeon guide link returns its original NPC, never the raid battle.
+		for journal, npc in pairs({ [177] = 52258, [178] = 52271, [179] = 52269, [180] = 52286 }) do
+			local row = assert(byID[npc], flavor .. " lost Cache of Madness NPC " .. npc)
+			matches(app, "journal:1:" .. journal, "journalEncounterID", journal, row)
+			assert(#row.g == 2 and not row.dungeonEncounterID, "wrong Cache of Madness drops")
+		end
+	end
+end
+checkDirectSources("Camelot", 16001, 1)
+checkDirectSources("VanillaSOD", 11509, 2)
+checkDirectSources("Cata", 40402, 1)
+checkDirectSources("Mists", 50504, 1)
 
 -- Capture expected matches directly from the export before ATT indexes
 -- them. An untagged boss with a matching ATT key must not become a match.
@@ -415,6 +474,9 @@ local function checkFactionLinks(flavor, build)
 		matches(retail, link, "journalEncounterID", id, unpack(rows))
 		matches(retail, "|cffffd100|H" .. link .. ":0|h[Boss]|h|r", "journalEncounterID", id, unpack(rows))
 	end
+	checkDirectSources(flavor, build, 1)
+	checkBoralusLinks(flavor, build, Enum.FlightPathFaction.Horde)
+	checkBoralusLinks(flavor, build, Enum.FlightPathFaction.Alliance)
 end
 checkFactionLinks("Standard", 120107)
 checkFactionLinks(".ptr", 120200)

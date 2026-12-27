@@ -722,6 +722,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					n(11143, {	-- Postmaster Malown
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2798,	-- Postmaster Malown
+						-- #elseif AFTER 11.0.5
+						dungeonEncounterID = 1885,	-- Postmaster Malown
+						journalEncounterID = 2633,	-- Postmaster Malown
+						-- #endif
 						description =
 							-- #if AFTER 4.0.3
 							"Click any 3 mailboxes in the instance to get Postmaster Malown to spawn.",
@@ -810,16 +816,22 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					n(11032, {	-- Malor the Zealous [Classic] / Commander Malor [CATA+]
-						i(12845, {	-- Medallion of Faith
-							provider = { "o", 176112 },	-- Malor's Strongbox
-							-- #if BEFORE 4.0.3
-							description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
-							-- #endif
-							timeline = { REMOVED_4_0_3 },
-						}),
-						-- #if AFTER 8.0.1
-						i(22403),	-- Nacreous Shell Necklace
+						dungeonEncounterID = 476,	-- Malor the Zealous / Commander Malor
+						-- #if AFTER MOP
+						journalEncounterID = 749,	-- Commander Malor
 						-- #endif
+						groups = {
+							i(12845, {	-- Medallion of Faith
+								provider = { "o", 176112 },	-- Malor's Strongbox
+								-- #if BEFORE 4.0.3
+								description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
+								-- #endif
+								timeline = { REMOVED_4_0_3 },
+							}),
+							-- #if AFTER 8.0.1
+							i(22403),	-- Nacreous Shell Necklace
+							-- #endif
+						},
 					}),
 					n(11120, {	-- Crimson Hammersmith [Classic] / Risen Hammersmith [CATA+]
 						provider = { "o", 176325 },	-- Blacksmithing Plans

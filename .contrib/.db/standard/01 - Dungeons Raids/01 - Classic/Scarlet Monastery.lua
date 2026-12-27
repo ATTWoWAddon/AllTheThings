@@ -214,12 +214,26 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								}),
 							}),
 							n(3983, {	-- Interrogator Vishas
-								i(7683),	-- Bloody Brass Knuckles
-								i(7682),	-- Torturing Poker
+								-- #if NOT MOP
+								dungeonEncounterID = 444,	-- Interrogator Vishas
+								-- #endif
+								groups = {
+									i(7683),	-- Bloody Brass Knuckles
+									i(7682),	-- Torturing Poker
+								},
 							}),
 							n(4543, {	-- Bloodmage Thalnos
-								i(7685),	-- Orb of the Forgotten Seer
-								i(7684),	-- Bloodmage Mantle
+								-- #if BEFORE TBC
+								dungeonEncounterID = 2779,	-- Bloodmage Thalnos
+								-- #elseif BEFORE MOP
+								dungeonEncounterID = 445,	-- Bloodmage Thalnos
+								-- #elseif AFTER 10.1.7
+								dungeonEncounterID = 2818,	-- Bloodmage Thalnos
+								-- #endif
+								groups = {
+									i(7685),	-- Orb of the Forgotten Seer
+									i(7684),	-- Bloodmage Mantle
+								},
 							}),
 						},
 					}),
@@ -363,43 +377,53 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								}),
 							}),
 							n(3974, {	-- Houndmaster Loksey
-								i(7710),	-- Loksey's Training Stick
-								i(7756),	-- Dog Training Gloves
-								i(3456, {	-- Dog Whistle
-									timeline = { REMOVED_5_0_4 },
-								}),
+								-- #if NOT MOP
+								dungeonEncounterID = 446,	-- Houndmaster Loksey
+								-- #endif
+								groups = {
+									i(7710),	-- Loksey's Training Stick
+									i(7756),	-- Dog Training Gloves
+									i(3456, {	-- Dog Whistle
+										timeline = { REMOVED_5_0_4 },
+									}),
+								},
 							}),
 							n(6487, {	-- Arcanist Doan
-								i(7714),	-- Hypnotic Blade
-								i(7713, {	-- Illusionary Rod
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(7712, {	-- Mantle of Doan
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(7711, {	-- Robe of Doan
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(34227, {	-- Deadman's Hand
-									timeline = { ADDED_2_3_0, REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								o(103821, {	-- Doan's Strongbox
-									groups = {
-										i(7146, {	-- The Scarlet Key
-											description = "Found in the chest after killing Arcanist Doan.",
-											timeline = { REMOVED_4_0_3 },
-										}),
-										i(208485, {	-- The Scarlet Key
-											description = "Found in the chest after killing Arcanist Doan. Can be looted once per week per account.",
-											timeline = { ADDED_10_1_7 },
-										}),
-									},
-									timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
-									-- #if AFTER 10.1.7
-									questID = 77213,
-									isWeekly = true,
-									-- #endif
-								}),
+								-- #if NOT MOP
+								dungeonEncounterID = 447,	-- Arcanist Doan
+								-- #endif
+								groups = {
+									i(7714),	-- Hypnotic Blade
+									i(7713, {	-- Illusionary Rod
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(7712, {	-- Mantle of Doan
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(7711, {	-- Robe of Doan
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(34227, {	-- Deadman's Hand
+										timeline = { ADDED_2_3_0, REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									o(103821, {	-- Doan's Strongbox
+										groups = {
+											i(7146, {	-- The Scarlet Key
+												description = "Found in the chest after killing Arcanist Doan.",
+												timeline = { REMOVED_4_0_3 },
+											}),
+											i(208485, {	-- The Scarlet Key
+												description = "Found in the chest after killing Arcanist Doan. Can be looted once per week per account.",
+												timeline = { ADDED_10_1_7 },
+											}),
+										},
+										timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
+										-- #if AFTER 10.1.7
+										questID = 77213,
+										isWeekly = true,
+										-- #endif
+									}),
+								},
 							}),
 						},
 					}),
@@ -484,10 +508,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							}),
 							-- #endif
 							n(3975, {	-- Herod
-								i(7717),	-- Ravager
-								i(7719),	-- Raging Berserker's Helm
-								i(7718),	-- Herod's Shoulder
-								i(10330),	-- Scarlet Leggings
+								-- #if NOT MOP
+								dungeonEncounterID = 448,	-- Herod
+								-- #endif
+								groups = {
+									i(7717),	-- Ravager
+									i(7719),	-- Raging Berserker's Helm
+									i(7718),	-- Herod's Shoulder
+									i(10330),	-- Scarlet Leggings
+								},
 							}),
 							n(6575, {	-- Scarlet Trainee
 								i(23192),	-- Tabard of the Scarlet Crusade
@@ -568,29 +597,45 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							}),
 							-- #endif
 							n(4542, {	-- High Inquisitor Fairbanks
-								i(19507),	-- Inquisitor's Shawl
-								i(19508),	-- Branded Leather Bracers
-								i(19509),	-- Dusty Mail Boots
+								-- #if NOT MOP
+								dungeonEncounterID = 449,	-- High Inquisitor Fairbanks
+								-- #endif
+								groups = {
+									i(19507),	-- Inquisitor's Shawl
+									i(19508),	-- Branded Leather Bracers
+									i(19509),	-- Dusty Mail Boots
+								},
 							}),
 							n(3976, {	-- Scarlet Commander Mograine
-								i(7726),	-- Aegis of the Scarlet Commander
-								i(7724),	-- Gauntlets of Divinity
-								i(7723, {	-- Mograine's Might
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(10330),	-- Scarlet Leggings
+								-- Mograine and Whitemane fight together. Keep their separate drops.
+								-- #if NOT MOP
+								dungeonEncounterID = 450,	-- High Inquisitor Whitemane
+								-- #endif
+								groups = {
+									i(7726),	-- Aegis of the Scarlet Commander
+									i(7724),	-- Gauntlets of Divinity
+									i(7723, {	-- Mograine's Might
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(10330),	-- Scarlet Leggings
+								},
 							}),
 							n(3977, {	-- High Inquisitor Whitemane
-								-- NOTE: The boss herself was not removed, only redesigned with a new loot table.
-								i(7721, {	-- Hand of Righteousness
-									timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
-								}),
-								i(7722, {	-- Triune Amulet
-									timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
-								}),
-								i(7720, {	-- Whitemane's Chapeau
-									timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
-								}),
+								-- #if NOT MOP
+								dungeonEncounterID = 450,	-- High Inquisitor Whitemane
+								-- #endif
+								groups = {
+									-- NOTE: The boss herself was not removed, only redesigned with a new loot table.
+									i(7721, {	-- Hand of Righteousness
+										timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
+									}),
+									i(7722, {	-- Triune Amulet
+										timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
+									}),
+									i(7720, {	-- Whitemane's Chapeau
+										timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
+									}),
+								},
 							}),
 						},
 					}),

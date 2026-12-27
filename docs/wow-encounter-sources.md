@@ -4,6 +4,7 @@ Look up the number passed to `e()` in the first column. Each link opens the
 corresponding `JournalEncounter.ID` in Wago DB2 for that client build (enUS).
 A dash means ATT exports no matching journal entry for this key in that build.
 See [how ATT associates journal entries with bosses](wow-map-identifiers.md#encounter-journal-entries).
+The [NPC source table](#npc-sources) lists journal tags on existing `n()` rows.
 
 | Column | Client build |
 | --- | --- |
@@ -16,6 +17,12 @@ See [how ATT associates journal entries with bosses](wow-map-identifiers.md#enco
 For Deadmines keys **89–93**, **D1** marks Normal and **D2** marks Heroic.
 Retail split these entries in 11.0.5. Cataclysm and Mists use one journal
 entry per boss for both difficulties.
+
+The existing Siege of Boralus group covers **2**, **8** and **23**.
+Chopper Redhook keeps ATT key **2132** and uses [journal entry 2654](https://wago.tools/db2/JournalEncounterXDifficulty?build=12.1.7.71586&filter%5BJournalEncounterID%5D=2654).
+The guide lists **1** and **205** for [2132](https://wago.tools/db2/JournalEncounterXDifficulty?build=12.1.7.71586&filter%5BJournalEncounterID%5D=2132)
+and [2133](https://wago.tools/db2/JournalEncounterXDifficulty?build=12.1.7.71586&filter%5BJournalEncounterID%5D=2133).
+Sergeant Bainbridge has no matching entry for the exported difficulties.
 
 Keys **186–191** link to the Cataclysm dungeon only. The retired Zul’Aman
 raid shares those keys and has no journal entries. For **131–134**, use
@@ -836,8 +843,7 @@ no parent instance. **901** and **9543** also have different Mists IDs.
 | 2129 | Gorak Tul | — | — | [2129](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2129) | [2129](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2129) | [2129](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2129) |
 | 2130 | Sporecaller Zancha | — | — | [2130](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2130) | [2130](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2130) | [2130](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2130) |
 | 2131 | Cragmaw the Infested | — | — | [2131](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2131) | [2131](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2131) | [2131](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2131) |
-| 2132 | Chopper Redhook | — | — | [2132](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2132) | [2132](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2132) | [2132](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2132) |
-| 2133 | Sergeant Bainbridge | — | — | [2133](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2133) | [2133](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2133) | [2133](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2133) |
+| 2132 | Chopper Redhook | — | — | [2654](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2654) | [2654](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2654) | [2654](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2654) |
 | 2134 | Hadal Darkfathom | — | — | [2134](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2134) | [2134](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2134) | [2134](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2134) |
 | 2139 | T'zane | — | — | [2139](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2139) | [2139](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2139) | [2139](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2139) |
 | 2140 | Viq'Goth | — | — | [2140](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2140) | [2140](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2140) | [2140](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2140) |
@@ -1222,3 +1228,24 @@ no parent instance. **901** and **9543** also have different Mists IDs.
 | ATT key | Encounter | Cataclysm | Mists | Retail | PTR | Beta |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: |
 | 9543 | Ribbly Screwspigot | — | [382](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=382) | — | — | — |
+
+## NPC sources
+
+These NPCs keep their original keys and loot. The journal link search
+returns all NPCs tagged with that entry in the current build. The map
+column uses `Map.ID`. A dash means there is no journal tag on this NPC
+in that output.
+
+| Source | Map | Journal entry | Cata | Mists | Retail | PTR | Beta |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `n(6906)` | 70 | The Lost Dwarves | — | [468](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=468) | — | — | — |
+| `n(6907)` | 70 | The Lost Dwarves | — | [468](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=468) | — | — | — |
+| `n(6908)` | 70 | The Lost Dwarves | — | [468](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=468) | — | — | — |
+| `n(5710)` | 109 | Jammal'an the Prophet | — | [458](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=458) | — | — | — |
+| `n(7795)` | 209 | Hydromancer Velratha | — | [482](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=482) | [482](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=482) | [482](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=482) | [482](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=482) |
+| `n(11032)` | 329 | Commander Malor | — | [749](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=749) | [749](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=749) | [749](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=749) | [749](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=749) |
+| `n(11143)` | 329 | Postmaster Malown | — | — | [2633](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2633) | [2633](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2633) | [2633](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2633) |
+| `n(52258)` | 859 | Cache of Madness - Gri'lek | [177](https://wago.tools/db2/JournalEncounter?build=4.4.2.60895&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=177) |
+| `n(52269)` | 859 | Cache of Madness - Renataki | [179](https://wago.tools/db2/JournalEncounter?build=4.4.2.60895&filter%5BID%5D=179) | [179](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=179) | [179](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=179) | [179](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=179) | [179](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=179) |
+| `n(52271)` | 859 | Cache of Madness - Hazza'rah | [178](https://wago.tools/db2/JournalEncounter?build=4.4.2.60895&filter%5BID%5D=178) | [178](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=178) | [178](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=178) | [178](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=178) | [178](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=178) |
+| `n(52286)` | 859 | Cache of Madness - Wushoolay | [180](https://wago.tools/db2/JournalEncounter?build=4.4.2.60895&filter%5BID%5D=180) | [180](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=180) | [180](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=180) | [180](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=180) | [180](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=180) |

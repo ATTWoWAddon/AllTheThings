@@ -1700,6 +1700,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					-- #endif
 				}),
 				n(9816, {	-- Pyroguard Emberseer
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3062,	-- Pyroguard Emberseer
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, i(21988, {	-- Ember of Emberseer
@@ -1845,6 +1848,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10429, {	-- Warchief Rend Blackhand
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3063,	-- Warchief Rend Blackhand
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						i(12630, {	-- Head of Rend Blackhand
@@ -1895,6 +1901,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10430, {	-- The Beast
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3068,	-- The Beast
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						applyclassicphase(PHASE_SIX_CLASS_BOOKS, i(24101, {	-- Book of Ferocious Bite V
@@ -1955,6 +1964,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16042, {	-- Lord Valthalak
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3070,	-- Lord Valthalak
+					-- #endif
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",
 					-- #if BEFORE 6.0.2
 					cost = {
@@ -1989,6 +2001,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				})),
 				n(10363, {	-- General Drakkisath
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3069,	-- General Drakkisath
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						ach(1307, {	-- Upper Blackrock Spire

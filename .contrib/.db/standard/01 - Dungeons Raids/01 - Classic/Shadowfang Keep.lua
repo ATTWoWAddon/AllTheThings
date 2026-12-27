@@ -1896,6 +1896,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(1484),	-- Witching Stave
 				}),
 				n(3914, {	-- Rethilgore <The Cell Keeper>
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2748,	-- Rethilgore
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(5254),	-- Rugged Spaulders
@@ -1919,6 +1922,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(932),	-- Fel Steed Saddlebags
 				}),
 				n(3886, {	-- Razorclaw the Butcher
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2749,	-- Razorclaw the Butcher
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(1292),	-- Butcher's Cleaver
@@ -2033,6 +2039,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 				}),
 				n(4279, {	-- Odo the Blindwatcher
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2752,	-- Odo the Blindwatcher
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(6318),	-- Odo's Ley Staff
@@ -2064,6 +2073,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 				}),
 				n(4274, {	-- Fenrus the Devourer
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2753,	-- Fenrus the Devourer
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(3230),	-- Black Wolf Bracers
@@ -2077,6 +2089,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				n(3927, {	-- Wolf Master Nandos
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2754,	-- Wolf Master Nandos
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					-- #if BEFORE 4.0.3
 					groups = {
@@ -2086,6 +2101,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 				}),
 				n(4275, {	-- Archmage Arugal
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2755,	-- Archmage Arugal
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						-- #if BEFORE 4.0.3

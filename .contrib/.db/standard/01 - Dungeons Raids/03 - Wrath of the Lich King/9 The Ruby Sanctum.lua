@@ -46,12 +46,27 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 			}),
 			n(39751, {	-- Baltharus the Warborn
+				-- #if WRATH
+				dungeonEncounterID = 890,	-- Baltharus the Warborn
+				-- #else
+				dungeonEncounterID = 1147,	-- Baltharus the Warborn
+				-- #endif
 				description = "Must be killed before you can fight General Zarithrian or talk to the quest giver.",
 			}),
 			n(39747, {	-- Saviana Ragefire
+				-- #if WRATH
+				dungeonEncounterID = 891,	-- Saviana Ragefire
+				-- #else
+				dungeonEncounterID = 1149,	-- Saviana Ragefire
+				-- #endif
 				description = "Must be killed before you can fight General Zarithrian."
 			}),
 			n(39746, {	-- General Zarithrian
+				-- #if WRATH
+				dungeonEncounterID = 893,	-- General Zarithrian
+				-- #else
+				dungeonEncounterID = 1148,	-- General Zarithrian
+				-- #endif
 				description = "Must be killed before you can fight Halion."
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {

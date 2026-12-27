@@ -215,10 +215,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						},
 					}),
 					i(30436, {	-- Jagged Blue Crystal
-						cr = 19218,	-- Gatewatcher Gyro-Kill
+						cr = 19218,	-- Gatewatcher Gyro-Kill (battle 1933, creature reference only)
 					}),
 					i(30437, {	-- Jagged Red Crystal
-						cr = 19710,	-- Gatewatcher Iron-Hand
+						cr = 19710,	-- Gatewatcher Iron-Hand (battle 1934, creature reference only)
 					}),
 					-- #endif
 					i(21906, {	-- Pattern: Arcanoweave Boots (RECIPE!)

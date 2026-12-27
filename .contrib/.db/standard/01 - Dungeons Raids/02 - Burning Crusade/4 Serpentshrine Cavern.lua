@@ -78,7 +78,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 					21216,	-- Hydross the Unstable
 					21217,	-- The Lurker Below
 					21215,	-- Leotheras the Blind
-					17603,	-- Grandmother
+					17603,	-- Grandmother (Karazhan Opera, map 532). Do not assign that battle here.
 					21214,	-- Fathom-Lord Karathress
 					21213,	-- Morogrim Tidewalker
 					21212,	-- Lady Vashj

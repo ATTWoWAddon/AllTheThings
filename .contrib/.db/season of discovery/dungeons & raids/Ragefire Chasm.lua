@@ -126,8 +126,11 @@ instanceroot(226, {	-- Ragefire Chasm
 				},
 			}),
 		}),
-		n(11517),	-- Oggleflint <Ragefire Chieftain>
+		n(11517, {	-- Oggleflint <Ragefire Chieftain>
+			dungeonEncounterID = 2732,	-- Oggleflint
+		}),
 		n(11520, {	-- Taragaman the Hungerer
+			dungeonEncounterID = 2733,	-- Taragaman the Hungerer
 			groups = {
 				ach(629, {	-- Ragefire Chasm
 					races = HORDE_ONLY,
@@ -139,13 +142,16 @@ instanceroot(226, {	-- Ragefire Chasm
 			},
 		}),
 		n(11518, {	-- Jergosh the Invoker
+			dungeonEncounterID = 2734,	-- Jergosh the Invoker
 			groups = {
 				i(14151),	-- Chanting Blade
 				i(14150),	-- Robe of Evocation
 				i(14147),	-- Cavedweller Bracers
 			},
 		}),
-		n(11519),	-- Bazzalan
+		n(11519, {	-- Bazzalan
+			dungeonEncounterID = 2735,	-- Bazzalan
+		}),
 	},
 });
 

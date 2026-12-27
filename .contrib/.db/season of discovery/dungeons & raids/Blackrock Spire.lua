@@ -1572,6 +1572,7 @@ instanceroot(229, {	-- Blackrock Spire
 					}),
 				}),
 				n(9816, {	-- Pyroguard Emberseer
+					dungeonEncounterID = 3062,	-- Pyroguard Emberseer
 					groups = {
 						applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, i(21988)),	-- Ember of Emberseer
 						i(17322),	-- Eye of the Emberseer
@@ -1691,6 +1692,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10429, {	-- Warchief Rend Blackhand
+					dungeonEncounterID = 3063,	-- Warchief Rend Blackhand
 					groups = {
 						applyclassicphase(SOD_PHASE_FOUR, i(227911, {	-- Head of Rend Blackhand
 							timeline = { ADDED_1_15_3 },
@@ -1769,6 +1771,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10430, {	-- The Beast
+					dungeonEncounterID = 3068,	-- The Beast
 					groups = {
 						applyclassicphase(PHASE_SIX_CLASS_BOOKS, i(24101, {	-- Book of Ferocious Bite V
 							spellID = 31018,	-- Ferocious Bite V
@@ -1839,6 +1842,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				}),
 				applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16042, {	-- Lord Valthalak
+					dungeonEncounterID = 3070,	-- Lord Valthalak
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",
 					cost = {
 						{ "i", 22056, 1 },	-- Brazier of Beckoning [Lord Valthalak]
@@ -1879,6 +1883,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				})),
 				n(10363, {	-- General Drakkisath
+					dungeonEncounterID = 3069,	-- General Drakkisath
 					groups = {
 						ach(1307),	-- Upper Blackrock Spire
 						i(16663),	-- Blood of the Black Dragon Champion

@@ -556,6 +556,7 @@ instanceroot(239, {	-- Uldaman
 			}),
 		}),
 		n(6906, {	-- Baelog
+			dungeonEncounterID = 548,	-- The Lost Dwarves
 			description = "This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",
 			races = HORDE_ONLY,
 			groups = {
@@ -565,6 +566,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		n(6907, {	-- Eric "The Swift"
+			dungeonEncounterID = 548,	-- The Lost Dwarves
 			races = HORDE_ONLY,
 			groups = {
 				i(9394),	-- Horned Viking Helmet
@@ -573,6 +575,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		n(6908, {	-- Olaf
+			dungeonEncounterID = 548,	-- The Lost Dwarves
 			races = HORDE_ONLY,
 			groups = {
 				i(9404),	-- Olaf's All Purpose Shield

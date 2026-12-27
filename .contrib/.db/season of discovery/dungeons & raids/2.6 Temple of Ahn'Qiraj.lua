@@ -1621,6 +1621,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15511, {	-- Lord Kri
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(21603),	-- Wand of Qiraji Nobility
@@ -1630,6 +1631,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15543, {	-- Princess Yauj
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(21683),	-- Mantle of the Desert Crusade
@@ -1640,6 +1642,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15544, {	-- Vem
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(21690),	-- Angelista's Charm
@@ -1718,25 +1721,31 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 			n(15276, {	-- Emperor Vek'lor
-				i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
-				i(20930),	-- Vek'lor's Diadem
-				i(21597),	-- Royal Scepter of Vek'lor
-				i(21602),	-- Qiraji Execution Bracers
-				i(21599),	-- Vek'lor's Gloves of Devastation
-				i(21598),	-- Royal Qiraji Belt
-				i(21600),	-- Boots of Epiphany
-				i(21601),	-- Ring of Emperor Vek'lor
+				dungeonEncounterID = 715,	-- Twin Emperors
+				groups = {
+					i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
+					i(20930),	-- Vek'lor's Diadem
+					i(21597),	-- Royal Scepter of Vek'lor
+					i(21602),	-- Qiraji Execution Bracers
+					i(21599),	-- Vek'lor's Gloves of Devastation
+					i(21598),	-- Royal Qiraji Belt
+					i(21600),	-- Boots of Epiphany
+					i(21601),	-- Ring of Emperor Vek'lor
+				},
 			}),
 			n(15275, {	-- Emperor Vek'nilash
-				i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
-				i(20926),	-- Vek'nilash's Circlet
-				i(21679),	-- Kalimdor's Revenge
-				i(21608),	-- Amulet of Vek'nilash
-				i(21604),	-- Bracelets of Royal Redemption
-				i(21605),	-- Gloves of the Hidden Temple
-				i(21606),	-- Belt of the Fallen Emperor
-				i(21607),	-- Grasp of the Fallen Emperor
-				i(21609),	-- Regenerating Belt of Vek'nilash
+				dungeonEncounterID = 715,	-- Twin Emperors
+				groups = {
+					i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
+					i(20926),	-- Vek'nilash's Circlet
+					i(21679),	-- Kalimdor's Revenge
+					i(21608),	-- Amulet of Vek'nilash
+					i(21604),	-- Bracelets of Royal Redemption
+					i(21605),	-- Gloves of the Hidden Temple
+					i(21606),	-- Belt of the Fallen Emperor
+					i(21607),	-- Grasp of the Fallen Emperor
+					i(21609),	-- Regenerating Belt of Vek'nilash
+				},
 			}),
 		e(1550, {	-- Ouro
 			dungeonEncounterID = 716,	-- Ouro
@@ -2388,6 +2397,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15511, {	-- Lord Kri
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(233568),	-- Vest of Swift Execution
@@ -2397,6 +2407,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15543, {	-- Princess Yauj
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(233563),	-- Mantle of Phrenic Power
@@ -2407,6 +2418,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15544, {	-- Vem
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(233559),	-- Gloves of Ebru
@@ -2493,33 +2505,39 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15276, {	-- Emperor Vek'lor
-					i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
-					i(233365),	-- Intact Viscera
-					i(233367),	-- Intact Peritoneum
-					i(233368),	-- Intact Entrails
-					i(233611),	-- Boots of Epiphany
-					i(233612),	-- Qiraji Execution Bracers
-					i(233613),	-- Vek'lor's Gloves of Devastation
-					i(233614),	-- Royal Qiraji Belt
-					i(233615),	-- Ring of Emperor Vek'lor
-					i(233616),	-- Royal Scepter of Vek'lor
-					i(235045),	-- Imperial Qiraji Regalia
-					i(235046),	-- Imperial Qiraji Armaments
+					dungeonEncounterID = 715,	-- Twin Emperors
+					groups = {
+						i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
+						i(233365),	-- Intact Viscera
+						i(233367),	-- Intact Peritoneum
+						i(233368),	-- Intact Entrails
+						i(233611),	-- Boots of Epiphany
+						i(233612),	-- Qiraji Execution Bracers
+						i(233613),	-- Vek'lor's Gloves of Devastation
+						i(233614),	-- Royal Qiraji Belt
+						i(233615),	-- Ring of Emperor Vek'lor
+						i(233616),	-- Royal Scepter of Vek'lor
+						i(235045),	-- Imperial Qiraji Regalia
+						i(235046),	-- Imperial Qiraji Armaments
+					},
 				}),
 				n(15275, {	-- Emperor Vek'nilash
-					i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
-					i(233365),	-- Intact Viscera
-					i(233367),	-- Intact Peritoneum
-					i(233368),	-- Intact Entrails
-					i(233617),	-- Bracelets of Royal Redemption
-					i(233618),	-- Gloves of the Hidden Temple
-					i(233619),	-- Regenerating Belt of Vek'nilash
-					i(233620),	-- Amulet of Vek'nilash
-					i(233621),	-- Kalimdor's Revenge
-					i(233622),	-- Grasp of the Fallen Emperor
-					i(233623),	-- Belt of the Fallen Emperor
-					i(235045),	-- Imperial Qiraji Regalia
-					i(235046),	-- Imperial Qiraji Armaments
+					dungeonEncounterID = 715,	-- Twin Emperors
+					groups = {
+						i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
+						i(233365),	-- Intact Viscera
+						i(233367),	-- Intact Peritoneum
+						i(233368),	-- Intact Entrails
+						i(233617),	-- Bracelets of Royal Redemption
+						i(233618),	-- Gloves of the Hidden Temple
+						i(233619),	-- Regenerating Belt of Vek'nilash
+						i(233620),	-- Amulet of Vek'nilash
+						i(233621),	-- Kalimdor's Revenge
+						i(233622),	-- Grasp of the Fallen Emperor
+						i(233623),	-- Belt of the Fallen Emperor
+						i(235045),	-- Imperial Qiraji Regalia
+						i(235046),	-- Imperial Qiraji Armaments
+					},
 				}),
 				e(1550, {	-- Ouro
 					creatureID = 15517,

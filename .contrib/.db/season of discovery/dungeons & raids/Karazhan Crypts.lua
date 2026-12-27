@@ -262,25 +262,22 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 								i(235873),	-- Crypt's Keepers
 							},
 						}),
-						e(3170, {	-- Kaigy Maryla <The Failed Apprentice>
+						n(238233, {	-- Kaigy Maryla <The Failed Apprentice>
 							dungeonEncounterID = 3170,	-- Kaigy Maryla
-							creatureID = 238233,
 							cost = { { "i", 237011, 1 } },	-- Portcullis Key
 							groups = {
 								i(235886),	-- Kaigy's Clasp
 							},
 						}),
-						e(3171, {	-- Sairuh Maryla <The Failed Apprentice>
+						n(238213, {	-- Sairuh Maryla <The Failed Apprentice>
 							dungeonEncounterID = 3171,	-- Sairuh Maryla
-							creatureID = 238213,
 							cost = { { "i", 237011, 1 } },	-- Portcullis Key
 							groups = {
 								i(236782),	-- Sairuh's Collar
 							},
 						}),
-						e(3172, {	-- Barian Maryla <The Failed Apprentice>
+						n(238234, {	-- Barian Maryla <The Failed Apprentice>
 							dungeonEncounterID = 3172,	-- Barian Maryla
-							creatureID = 238234,
 							cost = { { "i", 237011, 1 } },	-- Portcullis Key
 							groups = {
 								i(235887),	-- Barian's Choker
@@ -288,38 +285,16 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 						}),
 					},
 				}),
+				-- The same loot covers battles 3144, 3168 and 3169. No single ID fits this header.
 				n(OPERA_OF_MALEDICTION, {	-- Opera of Malediction
-					-- Only one play runs per visit. All three share the drops listed here.
-					e(3144, {	-- Three Little Wolves
-						dungeonEncounterID = 3144,	-- Three Little Wolves
-						creatureID = 238428,	-- Trizivast
-					}),
-					e(3168, {	-- Hans and Greta
-						dungeonEncounterID = 3168,	-- Hans and Greta
-						crs = {
-							238422,	-- Hans
-							238423,	-- Greta
-						},
-					}),
-					e(3169, {	-- The Ugly Goblin
-						dungeonEncounterID = 3169,	-- The Ugly Goblin
-						crs = {
-							238416,	-- Geenkle
-							238417,	-- Beengis
-							238418,	-- Jank
-							238419,	-- Gold Rustboot
-							238420,	-- Weeshald Rustboot
-						},
-					}),
 					i(235889),	-- Servant's Quarterstaff
 					i(235883),	-- Well Diver's Stumble
 					i(235878),	-- Malefic Belt
 					i(235893),	-- Shadowbound Grimoire
 					i(235870),	-- Rattlechain Helm
 				}),
-				e(3146, {	-- Creeping Malison	(5)
+				n(238024, {	-- Creeping Malison	(5)
 					dungeonEncounterID = 3146,	-- Creeping Malison
-					creatureID = 238024,
 					groups = {
 						i(235888),	-- Clobberclub
 						i(235881),	-- Dreaded Treaders
@@ -327,9 +302,8 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 						i(235884),	-- Spectral Signet
 					},
 				}),
-				e(3141, {	-- Harbinger of Sin	(0)
+				n(237964, {	-- Harbinger of Sin	(0)
 					dungeonEncounterID = 3141,	-- Harbinger of Sin
-					creatureID = 237964,
 					groups = {
 						i(235891),	-- Ol' Reliable
 						i(235890),	-- Shadow Weaver's Needle
@@ -337,15 +311,13 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 						i(235882),	-- Clattering Steps
 					},
 				}),
-				e(3152, {	-- Unk'omon <The Winged Sorrow>
+				n(238678, {	--Unk'omon <The Winged Sorrow>
 					dungeonEncounterID = 3152,	-- Unk'omon
-					creatureID = 238678,
 					description = "In the Library, use the torch to open the secret room behind the bookshelf. Mage, or Warlock should speak to Alfwhit Grigdert. He will spawn a portal and teleport back up to the Dark Rider room. Speak with Alfwhit Grigdert again and the boss will spawn. He will give Mark of the Master, a 25% attackspeed & 25% castspeed for 15minutes, when killed",
 					-- Nothing worth listining. Drops Felcloth, Demonic Rune, a sack of gems, random BoE greens/blues, and has a chance of dropping Sanctified armor
 				}),
-				e(3143, {	-- Kharon			(2)
+				n(237439, {	-- Kharon			(2)
 					dungeonEncounterID = 3143,	-- Kharon
-					creatureID = 237439,
 					description = "Players can summon Kharon by interacting with Dialogues of the Dead at his Altar.\n\nKharon's loots are special, as it will loot an item from the loot table of all dungeon bosses, including the Opera, plus Kharon's own loots.\nKharon's exclusive loot is ilv86, which has an additional random 1 of 6 Enchantments",
 					groups = {
 						i(235874),	-- Cultist's Handwraps
@@ -358,11 +330,9 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 						i(236644),	-- Mourner's Handguards
 					},
 				}),
-				e(3145, {	-- Dark Rider		(4)
+				n(238365, {	-- Dark Rider		(4)
+					-- The fight targets NPC 238055. This loot source keeps its original ID.
 					dungeonEncounterID = 3145,	-- Dark Rider
-					creatureID = 238055,
-					cr = 238365,	-- Dark Rider (original NPC reference)
-					provider = { "n", 238365 },	-- Keep the existing loot path. The fight targets 238055.
 					description = "To summon the Dark Rider Boss, you will need to collect 3 Mysterious Relics - a Staff, Sword, and Scythe. Once you have these you can use them to summon Dark Rider in the Prison",
 					cost = {
 						{ "i", 236878, 1 },	-- Mysterious Relic (Sword)
@@ -376,6 +346,7 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 						i(235871),	-- Clutching Death Helm
 					},
 				}),
+				n(238678),	-- Unk'omon <The Winged Sorrow>	(6)
 			},
 		}),
 	},

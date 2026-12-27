@@ -586,6 +586,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 		d(DIFFICULTY.DUNGEON.NORMAL, {
 		-- #endif
 			n(644, {	-- Rhahk'Zor <The Foreman>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2741,	-- Rhahk'Zor
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
 				groups = {
@@ -609,6 +612,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(643, {	-- Sneed
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2742,	-- Sneed
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					i(5194, {	-- Taskmaster Axe
@@ -620,6 +626,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(1763, {	-- Gilnid <The Smelter>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2743,	-- Gilnid
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
 				groups = {
@@ -629,6 +638,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				-- #endif
 			}),
 			n(646, {	-- Mr. Smite <The Ship's First Mate>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2745,	-- Mr. Smite
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					i(7230, {	-- Smite's Mighty Hammer
@@ -641,6 +653,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(647, {	-- Captain Greenskin
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2744,	-- Captain Greenskin
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					-- #if BEFORE 4.0.3
@@ -653,6 +668,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(639, {	-- Edwin VanCleef <Defias Kingpin>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2747,	-- Edwin VanCleef
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					-- #if BEFORE 4.0.3
@@ -677,6 +695,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(645, {	-- Cookie <The Ship's Cook>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2746,	-- Cookie
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
 				groups = {

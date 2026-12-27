@@ -276,18 +276,24 @@ instanceroot(316, {	-- Scarlet Monastery
 					}),
 				}),
 				n(3983, {	-- Interrogator Vishas
-					i(7683),	-- Bloody Brass Knuckles
-					i(7682),	-- Torturing Poker
-					i(274290, {	-- Painwalker Buckler
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 444,	-- Interrogator Vishas
+					groups = {
+						i(7683),	-- Bloody Brass Knuckles
+						i(7682),	-- Torturing Poker
+						i(274290, {	-- Painwalker Buckler
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 				n(4543, {	-- Bloodmage Thalnos
-					i(7685),	-- Orb of the Forgotten Seer
-					i(7684),	-- Bloodmage Mantle
-					i(274291, {	-- Polished Skullcap
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 2779,	-- Bloodmage Thalnos
+					groups = {
+						i(7685),	-- Orb of the Forgotten Seer
+						i(7684),	-- Bloodmage Mantle
+						i(274291, {	-- Polished Skullcap
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 			},
 		}),
@@ -381,27 +387,33 @@ instanceroot(316, {	-- Scarlet Monastery
 					}),
 				}),
 				n(3974, {	-- Houndmaster Loksey
-					i(7710),	-- Loksey's Training Stick
-					i(7756),	-- Dog Training Gloves
-					i(3456),	-- Dog Whistle
-					i(273109, {	-- Blueprint: Trapper's Workbench (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(274292, {	-- Houndmaster Boomerang
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 446,	-- Houndmaster Loksey
+					groups = {
+						i(7710),	-- Loksey's Training Stick
+						i(7756),	-- Dog Training Gloves
+						i(3456),	-- Dog Whistle
+						i(273109, {	-- Blueprint: Trapper's Workbench (RECIPE!)
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(274292, {	-- Houndmaster Boomerang
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 				n(6487, {	-- Arcanist Doan
-					i(7714),	-- Hypnotic Blade
-					i(7713),	-- Illusionary Rod
-					i(7712),	-- Mantle of Doan
-					i(7711),	-- Robe of Doan
-					i(274293, {	-- Spellsever Crossbow
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(274294, {	-- Library Walkers
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 447,	-- Arcanist Doan
+					groups = {
+						i(7714),	-- Hypnotic Blade
+						i(7713),	-- Illusionary Rod
+						i(7712),	-- Mantle of Doan
+						i(7711),	-- Robe of Doan
+						i(274293, {	-- Spellsever Crossbow
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(274294, {	-- Library Walkers
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 			},
 		}),
@@ -410,13 +422,16 @@ instanceroot(316, {	-- Scarlet Monastery
 			lvl = 35,
 			groups = {
 				n(3975, {	-- Herod
-					i(274295, {	-- Band of Crimson Light
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(7717),	-- Ravager
-					i(7719),	-- Raging Berserker's Helm
-					i(7718),	-- Herod's Shoulder
-					i(10330),	-- Scarlet Leggings
+					dungeonEncounterID = 448,	-- Herod
+					groups = {
+						i(274295, {	-- Band of Crimson Light
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(7717),	-- Ravager
+						i(7719),	-- Raging Berserker's Helm
+						i(7718),	-- Herod's Shoulder
+						i(10330),	-- Scarlet Leggings
+					},
 				}),
 				n(6575, {	-- Scarlet Trainee
 					i(255730, {	-- Manual: Surgical Tourniquet (RECIPE!)
@@ -431,20 +446,30 @@ instanceroot(316, {	-- Scarlet Monastery
 			lvl = 37,
 			groups = {
 				n(4542, {	-- High Inquisitor Fairbanks
-					i(19507),	-- Inquisitor's Shawl
-					i(19508),	-- Branded Leather Bracers
-					i(19509),	-- Dusty Mail Boots
+					dungeonEncounterID = 449,	-- High Inquisitor Fairbanks
+					groups = {
+						i(19507),	-- Inquisitor's Shawl
+						i(19508),	-- Branded Leather Bracers
+						i(19509),	-- Dusty Mail Boots
+					},
 				}),
 				n(3976, {	-- Scarlet Commander Mograine
-					i(7726),	-- Aegis of the Scarlet Commander
-					i(7724),	-- Gauntlets of Divinity
-					i(7723),	-- Mograine's Might
-					i(10330),	-- Scarlet Leggings
+					-- Mograine and Whitemane fight together. Keep their separate drops.
+					dungeonEncounterID = 450,	-- High Inquisitor Whitemane
+					groups = {
+						i(7726),	-- Aegis of the Scarlet Commander
+						i(7724),	-- Gauntlets of Divinity
+						i(7723),	-- Mograine's Might
+						i(10330),	-- Scarlet Leggings
+					},
 				}),
 				n(3977, {	-- High Inquisitor Whitemane
-					i(7721),	-- Hand of Righteousness
-					i(7722),	-- Triune Amulet
-					i(7720),	-- Whitemane's Chapeau
+					dungeonEncounterID = 450,	-- High Inquisitor Whitemane
+					groups = {
+						i(7721),	-- Hand of Righteousness
+						i(7722),	-- Triune Amulet
+						i(7720),	-- Whitemane's Chapeau
+					},
 				}),
 			},
 		}),

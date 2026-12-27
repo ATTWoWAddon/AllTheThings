@@ -361,146 +361,149 @@ instanceroot(760, {	-- Onyxia's Lair
 		prof(SKINNING, {
 			i(15410),	-- Scale of Onyxia
 		}),
-				n(10184, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Onyxia
-					ach(684),	-- Onyxia's Lair (Level 60)
-					i(18423, {	-- Head of Onyxia (A)
-						races = ALLIANCE_ONLY,
+				n(10184, {	-- Onyxia
+					dungeonEncounterID = 1084,	-- Onyxia
+					groups = bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {
+						ach(684),	-- Onyxia's Lair (Level 60)
+						i(18423, {	-- Head of Onyxia (A)
+							races = ALLIANCE_ONLY,
+						}),
+						i(18422, {	-- Head of Onyxia (H)
+							races = HORDE_ONLY,
+						}),
+						i(18705, {	-- Mature Black Dragon Sinew
+							classes = { HUNTER },
+							lvl = 60,
+						}),
+						applyclassicphase(SOD_PHASE_FOUR, i(227532, {	-- Incandescent Hood
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227755, {	-- Molten Scaled Helm
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227764, {	-- Scorched Core Helm
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227537, {	-- Incandescent Shoulderpads
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227752, {	-- Molten Scaled Shoulderpads
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227762, {	-- Scorched Core Shoulderpads
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227535, {	-- Incandescent Robe
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227758, {	-- Molten Scaled Chest
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227766, {	-- Scorched Core Chest
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227531, {	-- Incandescent Bindings
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227750, {	-- Molten Scaled Bindings
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227760, {	-- Scorched Core Bindings
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227533, {	-- Incandescent Gloves
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227756, {	-- Molten Scaled Gloves
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227759, {	-- Scorched Core Gloves
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227530, {	-- Incandescent Belt
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227751, {	-- Molten Scaled Belt
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227761, {	-- Scorched Core Belt
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227534, {	-- Incandescent Leggings
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227754, {	-- Molten Scaled Leggings
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227763, {	-- Scorched Core Leggings
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227536, {	-- Incandescent Boots
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227757, {	-- Molten Scaled Boots
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(227765, {	-- Scorched Core Boots
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(228992, {	-- Onyxia Hide Backpack (Bag)
+							timeline = { ADDED_1_15_3 },
+						})),
+						i(17966, {	-- Onyxia Hide Backpack (Bag)
+							timeline = { REMOVED_1_15_3 },
+						}),
+						i(17068),	-- Deathbringer
+						applyclassicphase(SOD_PHASE_FOUR, i(228162, {	-- Deceit
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(228166, {	-- Key to the City
+							timeline = { ADDED_1_15_3 },
+						})),
+						i(17075),	-- Vis'kag the Bloodletter
+						applyclassicphase(SOD_PHASE_FOUR, i(228955, {	-- Ancient Cornerstone Grimoire
+							timeline = { ADDED_1_15_3 },
+						})),
+						i(17067, {	-- Ancient Cornerstone Grimoire
+							timeline = { REMOVED_1_15_3 },
+						}),
+						applyclassicphase(SOD_PHASE_FOUR, i(228165, {	-- Dragonslayer's Javelin
+							timeline = { ADDED_1_15_3 },
+						})),
+						BLOODFANG_HOOD,
+						DRAGONSTALKERS_HELM,
+						HALO_OF_TRANSCENDENCE,
+						HELM_OF_WRATH,
+						HELMET_OF_TEN_STORMS,
+						JUDGMENT_CROWN,
+						NEMESIS_SKULLCAP,
+						NETHERWIND_CROWN,
+						STORMRAGE_COVER,
+						applyclassicphase(SOD_PHASE_FOUR, i(228759, {	-- Eskhandar's Collar
+							timeline = { ADDED_1_15_3 },
+						})),
+						i(18205, {	-- Eskhandar's Collar
+							timeline = { REMOVED_1_15_3 },
+						}),
+						i(17078),	-- Sapphiron Drape
+						i(18813),	-- Ring of Binding
+						applyclassicphase(SOD_PHASE_FOUR, i(228163, {	-- Broodmother's Brooch
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(228188, {	-- Prestor's Hairpin
+							timeline = { ADDED_1_15_3 },
+						})),
+						applyclassicphase(SOD_PHASE_FOUR, i(228298, {	-- Shard of the Scale
+							timeline = { ADDED_1_15_3 },
+						})),
+						i(17064, {	-- Shard of the Scale
+							timeline = { REMOVED_1_15_3 },
+						}),
+						applyclassicphase(PHASE_FIVE, i(21108, {	-- Draconic for Dummies [Chapter VI]
+							timeline = { ADDED_1_9_0 },
+						})),
 					}),
-					i(18422, {	-- Head of Onyxia (H)
-						races = HORDE_ONLY,
-					}),
-					i(18705, {	-- Mature Black Dragon Sinew
-						classes = { HUNTER },
-						lvl = 60,
-					}),
-					applyclassicphase(SOD_PHASE_FOUR, i(227532, {	-- Incandescent Hood
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227755, {	-- Molten Scaled Helm
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227764, {	-- Scorched Core Helm
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227537, {	-- Incandescent Shoulderpads
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227752, {	-- Molten Scaled Shoulderpads
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227762, {	-- Scorched Core Shoulderpads
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227535, {	-- Incandescent Robe
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227758, {	-- Molten Scaled Chest
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227766, {	-- Scorched Core Chest
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227531, {	-- Incandescent Bindings
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227750, {	-- Molten Scaled Bindings
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227760, {	-- Scorched Core Bindings
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227533, {	-- Incandescent Gloves
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227756, {	-- Molten Scaled Gloves
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227759, {	-- Scorched Core Gloves
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227530, {	-- Incandescent Belt
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227751, {	-- Molten Scaled Belt
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227761, {	-- Scorched Core Belt
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227534, {	-- Incandescent Leggings
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227754, {	-- Molten Scaled Leggings
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227763, {	-- Scorched Core Leggings
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227536, {	-- Incandescent Boots
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227757, {	-- Molten Scaled Boots
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(227765, {	-- Scorched Core Boots
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(228992, {	-- Onyxia Hide Backpack (Bag)
-						timeline = { ADDED_1_15_3 },
-					})),
-					i(17966, {	-- Onyxia Hide Backpack (Bag)
-						timeline = { REMOVED_1_15_3 },
-					}),
-					i(17068),	-- Deathbringer
-					applyclassicphase(SOD_PHASE_FOUR, i(228162, {	-- Deceit
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(228166, {	-- Key to the City
-						timeline = { ADDED_1_15_3 },
-					})),
-					i(17075),	-- Vis'kag the Bloodletter
-					applyclassicphase(SOD_PHASE_FOUR, i(228955, {	-- Ancient Cornerstone Grimoire
-						timeline = { ADDED_1_15_3 },
-					})),
-					i(17067, {	-- Ancient Cornerstone Grimoire
-						timeline = { REMOVED_1_15_3 },
-					}),
-					applyclassicphase(SOD_PHASE_FOUR, i(228165, {	-- Dragonslayer's Javelin
-						timeline = { ADDED_1_15_3 },
-					})),
-					BLOODFANG_HOOD,
-					DRAGONSTALKERS_HELM,
-					HALO_OF_TRANSCENDENCE,
-					HELM_OF_WRATH,
-					HELMET_OF_TEN_STORMS,
-					JUDGMENT_CROWN,
-					NEMESIS_SKULLCAP,
-					NETHERWIND_CROWN,
-					STORMRAGE_COVER,
-					applyclassicphase(SOD_PHASE_FOUR, i(228759, {	-- Eskhandar's Collar
-						timeline = { ADDED_1_15_3 },
-					})),
-					i(18205, {	-- Eskhandar's Collar
-						timeline = { REMOVED_1_15_3 },
-					}),
-					i(17078),	-- Sapphiron Drape
-					i(18813),	-- Ring of Binding
-					applyclassicphase(SOD_PHASE_FOUR, i(228163, {	-- Broodmother's Brooch
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(228188, {	-- Prestor's Hairpin
-						timeline = { ADDED_1_15_3 },
-					})),
-					applyclassicphase(SOD_PHASE_FOUR, i(228298, {	-- Shard of the Scale
-						timeline = { ADDED_1_15_3 },
-					})),
-					i(17064, {	-- Shard of the Scale
-						timeline = { REMOVED_1_15_3 },
-					}),
-					applyclassicphase(PHASE_FIVE, i(21108, {	-- Draconic for Dummies [Chapter VI]
-						timeline = { ADDED_1_9_0 },
-					})),
-				})),
+				}),
 	},
 });
 

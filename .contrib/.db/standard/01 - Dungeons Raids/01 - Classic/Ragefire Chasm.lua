@@ -425,6 +425,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			n(11517, {	-- Oggleflint <Ragefire Chieftain>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2732,	-- Oggleflint
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					i(68194, {	-- Oggleflint's Inspirer
@@ -433,6 +436,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(11520, {	-- Taragaman the Hungerer
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2733,	-- Taragaman the Hungerer
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					-- #if BEFORE 5.0.4
@@ -452,6 +458,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(11518, {	-- Jergosh the Invoker
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2734,	-- Jergosh the Invoker
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					i(14151),	-- Chanting Blade
@@ -460,6 +469,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(11519, {	-- Bazzalan
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2735,	-- Bazzalan
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					i(68195, {	-- Bazzalan's Blade

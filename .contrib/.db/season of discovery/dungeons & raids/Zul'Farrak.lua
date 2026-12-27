@@ -266,6 +266,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		n(7796, {	-- Nekrum Gutchewer
+			dungeonEncounterID = 598,	-- Nekrum Gutchewer
 			description = "He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",
 			groups = {
 				i(9471, {	-- Nekrum's Medallion
@@ -273,7 +274,8 @@ instanceroot(241, {	-- Zul'Farrak
 				}),
 			},
 		}),
-		e(487, {	-- Nekrum & Sezzi'ziz
+		e(487, {	-- Shadowpriest Sezz'ziz
+			dungeonEncounterID = 599,	-- Shadowpriest Sezz'ziz
 			creatureID = 7275,	-- Shadowpriest Sezz'ziz
 			groups = {
 				i(9475),	-- Diabolic Skiver
@@ -326,8 +328,11 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		n(7795, {	-- Hydromancer Velratha
-			i(9234),	-- Tiara of the Deep
-			i(10661),	-- Second Mosh'aru Tablet
+			dungeonEncounterID = 593,	-- Hydromancer Velratha
+			groups = {
+				i(9234),	-- Tiara of the Deep
+				i(10661),	-- Second Mosh'aru Tablet
+			},
 		}),
 		e(483, {	-- Gahz'rilla
 			dungeonEncounterID = 594,	-- Gahz'rilla

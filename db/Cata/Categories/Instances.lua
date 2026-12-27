@@ -2524,18 +2524,18 @@ s(132108,21697,{b=1,f=3,lvl=60,q=4}),
 s(132107,21696,{b=1,f=4,loc=42,lvl=60,q=4}),
 s(132103,21692,{b=1,f=7,loc=45,lvl=60,q=4}),
 i(21695,{b=1,f=52,lvl=60,q=4})}}),
-n(15511,{description="Killing this boss last can drop the following items.",g={
+n(15511,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 s(132040,21603,{b=1,f=27,lvl=60,q=4}),
 s(132091,21680,{b=1,f=5,loc=42,lvl=60,q=4}),
 i(21681,{b=1,f=52,lvl=60,q=4}),
 i(21685,{b=1,f=53,lvl=60,q=4})}}),
-n(15543,{description="Killing this boss last can drop the following items.",g={
+n(15543,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 s(132094,21683,{b=1,f=7,loc=41,lvl=60,q=4}),
 s(132095,21684,{b=1,f=6,loc=41,lvl=60,q=4}),
 s(132097,21686,{b=1,f=4,loc=41,lvl=60,q=4}),
 s(132093,21682,{b=1,f=5,loc=44,lvl=60,q=4}),
 i(21687,{b=1,f=52,lvl=60,q=4})}}),
-n(15544,{description="Killing this boss last can drop the following items.",g={
+n(15544,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 i(21690,{b=1,f=51,lvl=60,q=4}),
 s(132100,21689,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(132102,21691,{b=1,f=7,loc=44,lvl=60,q=4}),
@@ -2587,7 +2587,7 @@ s(132055,21618,{b=1,f=7,loc=43,lvl=60,q=4}),
 s(201202,21619,{b=1,f=4,loc=44,lvl=60,q=4}),
 s(132054,21617,{b=1,f=5,loc=44,lvl=60,q=4}),
 i(21620,{b=1,f=52,lvl=60,q=4})}}),
-n(15276,{
+n(15276,{dungeonEncounterID=715,g={
 r(25084,{b=1,itemID=20735,learnedAt=300,q=3,requireSkill=333}),
 i(20930,{b=1,c={2,3,4,7,11},q=4}),
 s(132034,21597,{b=1,f=1,lvl=60,q=4}),
@@ -2595,8 +2595,8 @@ s(132039,21602,{b=1,f=5,loc=43,lvl=60,q=4}),
 s(132036,21599,{b=1,f=6,loc=44,lvl=60,q=4}),
 s(132035,21598,{b=1,f=7,loc=45,lvl=60,q=4}),
 s(132037,21600,{b=1,f=4,loc=47,lvl=60,q=4}),
-i(21601,{b=1,f=52,lvl=60,q=4})}),
-n(15275,{
+i(21601,{b=1,f=52,lvl=60,q=4})}}),
+n(15275,{dungeonEncounterID=715,g={
 r(25072,{b=1,itemID=20726,learnedAt=300,q=3,requireSkill=333}),
 i(20926,{b=1,c={1,5,8,9},q=4}),
 s(132090,21679,{b=1,f=26,lvl=60,q=4}),
@@ -2605,7 +2605,7 @@ s(132041,21604,{b=1,f=4,loc=43,lvl=60,q=4}),
 s(132042,21605,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(132043,21606,{b=1,f=7,loc=45,lvl=60,q=4}),
 s(132044,21607,{b=1,f=6,loc=45,lvl=60,q=4}),
-s(132046,21609,{b=1,f=5,loc=45,lvl=60,q=4})}),
+s(132046,21609,{b=1,f=5,loc=45,lvl=60,q=4})}}),
 e(1550,{dungeonEncounterID=716,npcID=15517,g={
 i(20927,{b=1,c={1,4,5,8},q=4}),
 i(20931,{b=1,c={2,3,7,9,11},q=4}),
@@ -5521,13 +5521,13 @@ n(6489,{
 s(122091,7687,{b=1,f=23,lvl=26,q=3}),
 s(122092,7688,{b=1,f=6,loc=42,lvl=26,q=3}),
 i(7686,{b=1,f=52,lvl=30,q=3})})}),
-n(3983,{
+n(3983,{dungeonEncounterID=444,g={
 s(122087,7683,{b=1,f=34,lvl=26,q=3}),
-s(122086,7682,{b=1,f=20,lvl=29,q=3})}),
-n(4543,{
+s(122086,7682,{b=1,f=20,lvl=29,q=3})}}),
+n(4543,{dungeonEncounterID=445,g={
 s(122089,7685,{b=1,f=1,lvl=26,q=3}),
 s(122088,7684,{b=1,f=4,loc=41,lvl=26,q=3}),
-crit(537,{achID=637,id=1})})}}),
+crit(537,{achID=637,id=1})}})}}),
 h(-362,{lvl=28,rwp=50004,g={
 h(-45,{
 q(26993,{awp=40003,lvl=29,qg=44800,g={
@@ -5558,11 +5558,11 @@ i(65966,{b=1,f=52,q=3}),
 s(210128,65916,{b=1,f=5,loc=45,q=3}),
 s(210152,65942,{b=1,f=8,q=3})}}),
 q(26987,{awp=40003,coords=14250790007960,isBreadcrumb=1,lvl=31,nextQuests={26959},qg=14741,r=1})}),
-n(3974,{
+n(3974,{dungeonEncounterID=446,g={
 s(122100,7710,{b=1,f=28,lvl=29,q=3}),
 s(122141,7756,{b=1,f=5,loc=44,lvl=29,q=3}),
-i(3456,{b=1,f=53,lvl=29,q=3})}),
-n(6487,{
+i(3456,{b=1,f=53,lvl=29,q=3})}}),
+n(6487,{dungeonEncounterID=447,g={
 s(122104,7714,{b=1,f=20,lvl=29,q=3}),
 s(122103,7713,{b=1,f=28,lvl=29,q=3}),
 s(122102,7712,{b=1,f=4,loc=41,lvl=29,q=3}),
@@ -5570,7 +5570,7 @@ s(200948,7711,{b=1,f=4,loc=42,lvl=29,q=3}),
 i(34227,{awp=20300,b=1,f=52,lvl=29,q=4}),
 o(103821,{awp=100107,rwp=40003,u=2,g={
 i(7146,{awp=10100,b=1,description="Found in the chest after killing Arcanist Doan.",q=2,u=2})}}),
-crit(535,{achID=637,id=1})})}}),
+crit(535,{achID=637,id=1})}})}}),
 h(-363,{lvl=35,rwp=50004,g={
 h(-45,{awp=40003,g={
 q(26984,{coords=14340532006680,isBreadcrumb=1,lvl=34,nextQuests={26974},qg=44019,r=2}),
@@ -5594,12 +5594,12 @@ qo(1,{providers={{"n",4295}}}),
 qo(2,{providers={{"n",4289}}}),
 qo(3,{providers={{"n",4290}}}),
 qo(4,{providers={{"n",4292}}})}})}}),
-n(3975,{
+n(3975,{dungeonEncounterID=448,g={
 s(122107,7717,{b=1,f=22,lvl=32,q=3}),
 s(122109,7719,{b=1,f=6,loc=40,lvl=32,q=3}),
 s(122108,7718,{b=1,f=6,loc=41,lvl=32,q=3}),
 s(123649,10330,{b=1,f=6,loc=46,lvl=32,q=3}),
-crit(536,{achID=637,id=1})}),
+crit(536,{achID=637,id=1})}}),
 n(6575,{
 s(133591,23192,{b=1,f=9,q=2})})}}),
 h(-364,{lvl=37,rwp=50004,g={
@@ -5620,21 +5620,21 @@ q(26991,{coords=14450352003060,isBreadcrumb=1,lvl=37,nextQuests={26967},qg=4791,
 q(26985,{coords=14440460004900,isBreadcrumb=1,lvl=37,nextQuests={26976},qg=3936,r=2}),
 q(26996,{lvl=35,qg=44805,g={
 qo(1,{providers={{"n",4542}}})}})}}),
-n(4542,{
+n(4542,{dungeonEncounterID=449,g={
 s(130231,19507,{b=1,f=4,loc=41,lvl=36,q=3}),
 s(201147,19508,{b=1,f=5,loc=43,lvl=36,q=3}),
-s(130233,19509,{b=1,f=6,loc=47,lvl=36,q=3})}),
-n(3976,{
+s(130233,19509,{b=1,f=6,loc=47,lvl=36,q=3})}}),
+n(3976,{dungeonEncounterID=450,g={
 s(122115,7726,{b=1,f=8,lvl=35,q=3}),
 s(122114,7724,{b=1,f=6,loc=44,lvl=35,q=3}),
 s(122113,7723,{b=1,f=24,lvl=35,q=3}),
 s(123649,10330,{b=1,f=6,loc=46,lvl=32,q=3}),
-crit(3264,{achID=637,id=1})}),
-n(3977,{
+crit(3264,{achID=637,id=1})}}),
+n(3977,{dungeonEncounterID=450,g={
 s(122111,7721,{b=1,f=23,lvl=35,q=3}),
 i(7722,{b=1,f=51,lvl=35,q=3}),
 s(122110,7720,{b=1,f=4,loc=40,lvl=35,q=3}),
-crit(533,{achID=637,id=1})})}}),
+crit(533,{achID=637,id=1})}})}}),
 h(-12,{
 ach(637,{
 crit(3948,{achID=1283,awp=30002,id=1})}),
@@ -6466,8 +6466,8 @@ s(125679,13400,{b=1,f=7,loc=43,lvl=42,q=3}),
 s(128433,16724,{f=7,loc=44,lvl=54,q=3,rwp=40003,u=2}),
 s(125682,13403,{b=1,f=4,loc=45,lvl=42,q=3}),
 s(125681,13402,{b=1,f=6,loc=47,lvl=42,q=3})}}),
-n(11032,{
-i(12845,{providers={{"o",176112}},q=1,rwp=40003,u=2})}),
+n(11032,{dungeonEncounterID=476,g={
+i(12845,{providers={{"o",176112}},q=1,rwp=40003,u=2})}}),
 n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",providers={{"o",176325}},g={
 i(18781,{q=3,rwp=40003,u=2}),
 i(13351,{q=1,rwp=40003,u=2}),
@@ -7020,11 +7020,11 @@ n(5711,{
 s(124002,10803,{b=1,f=25,lvl=50,q=3}),
 s(124004,10805,{b=1,f=21,lvl=50,q=3}),
 s(124003,10804,{b=1,f=23,lvl=50,q=3})}),
-n(5710,{
+n(5710,{dungeonEncounterID=488,g={
 i(6212,{q=1}),
 s(124005,10806,{b=1,f=4,loc=42,lvl=50,q=3}),
 s(124007,10808,{b=1,f=4,loc=44,lvl=50,q=3}),
-s(124006,10807,{b=1,f=4,loc=46,lvl=50,q=3})}),
+s(124006,10807,{b=1,f=4,loc=46,lvl=50,q=3})}}),
 e(459,{crs={5719,5720,5721,5722},g={
 s(124922,12463,{b=1,f=26,lvl=50,q=3}),
 s(124764,12243,{b=1,f=29,lvl=50,q=3}),
@@ -7186,15 +7186,15 @@ i(7740,{description="Use this item along with the Shaft of Tsol to create the St
 i(7733,{cost={{"i",7741,1},{"i",7740,1}},description="Use this on the Keystone in the digsite that has the miniature city to open the door to Ironaya.\n\nThis is a reference to the Raiders of the Lost Ark.",q=1,rwp=40100,u=2}),
 o(131474,{description="Talk to the Lore Keeper until he has finished talking and then pick up the quest from The Discs of Norgannon again.",modelScale=3,g={
 i(6064,{q=1})}})}),
-n(6906,{description="This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",r=1,g={
+n(6906,{description="This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",dungeonEncounterID=548,r=1,g={
 i(9399,{f=37,lvl=35,q=0}),
 s(122845,9401,{b=1,f=25,lvl=35,q=3}),
 s(122844,9400,{b=1,f=32,lvl=35,q=3})}}),
-n(6907,{r=1,g={
+n(6907,{dungeonEncounterID=548,r=1,g={
 s(122838,9394,{b=1,f=6,loc=40,lvl=35,q=3}),
 s(122842,9398,{b=1,f=5,loc=47,lvl=35,q=3}),
 i(2459,{f=55,lvl=5,q=1})}}),
-n(6908,{r=1,g={
+n(6908,{dungeonEncounterID=548,r=1,g={
 s(122848,9404,{b=1,f=8,lvl=35,q=3}),
 s(122847,9403,{b=1,f=8,lvl=35,q=3}),
 i(1177,{f=55,q=1})}}),
@@ -7426,9 +7426,9 @@ s(123051,9640,{b=1,f=7,loc=44,lvl=43,q=3})}}),
 e(486,{dungeonEncounterID=597,npcID=7271,g={
 s(129132,18082,{b=1,f=28,lvl=44,q=3}),
 s(129133,18083,{b=1,f=4,loc=44,lvl=44,q=3})}}),
-n(7796,{description="He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",g={
+n(7796,{description="He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",dungeonEncounterID=598,g={
 i(9471,{q=1,r=2})}}),
-e(487,{npcID=7275,g={
+e(487,{dungeonEncounterID=599,npcID=7275,g={
 s(122917,9475,{b=1,f=29,lvl=44,q=3}),
 s(122912,9470,{b=1,f=4,loc=40,lvl=44,q=3}),
 s(122915,9473,{b=1,f=5,loc=42,lvl=44,q=3}),
@@ -7446,9 +7446,9 @@ s(122920,9478,{b=1,f=21,lvl=44,q=3}),
 s(122919,9477,{b=1,f=28,lvl=44,q=3}),
 s(122921,9479,{b=1,f=5,loc=40,lvl=44,q=3}),
 s(122918,9476,{b=1,f=7,loc=41,lvl=44,q=3})}}),
-n(7795,{
+n(7795,{dungeonEncounterID=593,g={
 i(9234,{q=1}),
-i(10661,{q=1})}),
+i(10661,{q=1})}}),
 e(483,{dungeonEncounterID=594,npcID=7273,g={
 i(8707,{q=1}),
 s(122909,9467,{b=1,f=20,lvl=44,q=3}),
@@ -7716,7 +7716,7 @@ s(138933,28587,{b=1,f=22,lvl=70,q=4}),
 s(138934,28588,{b=1,f=27,lvl=70,q=4}),
 s(138932,28586,{b=1,f=4,loc=40,lvl=70,q=4}),
 s(138931,28585,{b=1,f=4,loc=47,lvl=70,q=4})}})}}),
-n(17225,{attunement={{"q",9644}},description="Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",lore="Nightbane is a summonable boss found in Karazhan. He is an undead dragon, transformed from the dragon known as Arcanagos, formerly of the Blue Dragonflight.",providers={{"o",194092}},g={
+n(17225,{attunement={{"q",9644}},description="Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",dungeonEncounterID=662,lore="Nightbane is a summonable boss found in Karazhan. He is an undead dragon, transformed from the dragon known as Arcanagos, formerly of the Blue Dragonflight.",providers={{"o",194092}},g={
 s(138950,28604,{b=1,f=28,lvl=70,q=4}),
 s(138957,28611,{b=1,f=8,lvl=70,q=4}),
 s(138952,28606,{b=1,f=8,lvl=70,q=4}),
@@ -15912,9 +15912,9 @@ q(26013,{coords=1150597005460,qg=27990,sourceQuest=26012}),
 q(26034,{qg=40429,sourceQuest=26013,g={
 qo(1,{providers={{"n",39863}}})}}),
 q(26012,{coords=1250306004860,description="You need to have cleared the first four bosses in Icecrown Citadel before this quest will be available to you.",isBreadcrumb=1,maps={115},nextQuests={26013},qg=16128,sourceAchievements={4531,4604}})}),
-n(39751,{description="Must be killed before you can fight General Zarithrian or talk to the quest giver."}),
-n(39747,{description="Must be killed before you can fight General Zarithrian."}),
-n(39746,{description="Must be killed before you can fight Halion."}),
+n(39751,{description="Must be killed before you can fight General Zarithrian or talk to the quest giver.",dungeonEncounterID=1147}),
+n(39747,{description="Must be killed before you can fight General Zarithrian.",dungeonEncounterID=1149}),
+n(39746,{description="Must be killed before you can fight Halion.",dungeonEncounterID=1148}),
 d(3,{
 e(1652,{dungeonEncounterID=1150,npcID=39863,g={
 ach(4817),
@@ -21376,18 +21376,18 @@ s(212380,69630,{b=1,f=6,loc=44,lvl=85,q=4}),
 s(212382,69632,{b=1,f=1,lvl=85,q=4}),
 s(212383,69633,{b=1,f=7,loc=44,lvl=85,q=4}),
 s(212381,69631,{b=1,f=27,lvl=85,q=4})}}),
-n(52258,{
+n(52258,{journalEncounterID=177,g={
 i(69635,{b=1,f=51,lvl=85,q=4}),
-s(212384,69634,{b=1,f=5,loc=47,lvl=85,q=4})}),
-n(52271,{
+s(212384,69634,{b=1,f=5,loc=47,lvl=85,q=4})}}),
+n(52271,{journalEncounterID=178,g={
 s(212386,69637,{b=1,f=31,lvl=85,q=4}),
-s(212385,69636,{b=1,f=34,lvl=85,q=4})}),
-n(52269,{
+s(212385,69636,{b=1,f=34,lvl=85,q=4})}}),
+n(52269,{journalEncounterID=179,g={
 s(212387,69638,{b=1,f=34,lvl=85,q=4}),
-s(212388,69639,{b=1,f=25,lvl=85,q=4})}),
-n(52286,{
+s(212388,69639,{b=1,f=25,lvl=85,q=4})}}),
+n(52286,{journalEncounterID=180,g={
 s(212389,69640,{b=1,f=6,loc=46,lvl=85,q=4}),
-s(212390,69641,{b=1,f=7,loc=42,lvl=85,q=4})})}}),
+s(212390,69641,{b=1,f=7,loc=42,lvl=85,q=4})}})}}),
 n(52438,{
 crit(16809,{achID=5744})}),
 n(52392,{

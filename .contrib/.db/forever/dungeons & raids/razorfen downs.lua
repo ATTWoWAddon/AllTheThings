@@ -154,11 +154,15 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(7355, {	-- Tuten'kash
-			i(10776),	-- Silky Spider Cape
-			i(10775),	-- Carapace of Tuten'kash
-			i(10777),	-- Arachnid Gloves
+			dungeonEncounterID = 2780,	-- Tuten'kash
+			groups = {
+				i(10776),	-- Silky Spider Cape
+				i(10775),	-- Carapace of Tuten'kash
+				i(10777),	-- Arachnid Gloves
+			},
 		}),
 		n(7356, {	-- Plaguemaw the Rotting
+			dungeonEncounterID = 2781,	-- Plaguemaw the Rotting
 			sourceQuest = 3525,	-- Extinguishing the Idol
 			groups = {
 				i(10766),	-- Plaguerot Sprig
@@ -175,21 +179,28 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(7357, {	-- Mordresh Fire Eye
-			i(10770),	-- Mordresh's Lifeless Skull
-			i(10769),	-- Glowing Eye of Mordresh
-			i(10771),	-- Deathmage Sash
-			i(252843, {	-- Pattern: Prowler's Leather Shoes (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2782,	-- Mordresh Fire Eye
+			groups = {
+				i(10770),	-- Mordresh's Lifeless Skull
+				i(10769),	-- Glowing Eye of Mordresh
+				i(10771),	-- Deathmage Sash
+				i(252843, {	-- Pattern: Prowler's Leather Shoes (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(8567, {	-- Glutton
-			i(10772),	-- Glutton's Cleaver
-			i(10774),	-- Fleshhide Shoulders
-			i(274385, {	-- Abomination Chain
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2784,	-- Glutton
+			groups = {
+				i(10772),	-- Glutton's Cleaver
+				i(10774),	-- Fleshhide Shoulders
+				i(274385, {	-- Abomination Chain
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(7354, {	-- Ragglesnout
+			dungeonEncounterID = 2783,	-- Ragglesnout
 			description = "This is a rare spawn that is not always present.",
 			groups = {
 				i(10758),	-- X'caliboar
@@ -198,15 +209,18 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(7358, {	-- Amnennar the Coldbringer
-			i(10420),	-- Skull of the Coldbringer
-			i(10761),	-- Coldrage Dagger
-			i(10763),	-- Icemetal Barbute
-			i(10764),	-- Deathchill Armor
-			i(10762),	-- Robes of the Lich
-			i(10765),	-- Bonefingers
-			i(274381, {	-- Coldbringer Spine
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2785,	-- Amnennar the Coldbringer
+			groups = {
+				i(10420),	-- Skull of the Coldbringer
+				i(10761),	-- Coldrage Dagger
+				i(10763),	-- Icemetal Barbute
+				i(10764),	-- Deathchill Armor
+				i(10762),	-- Robes of the Lich
+				i(10765),	-- Bonefingers
+				i(274381, {	-- Coldbringer Spine
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 	},
 });

@@ -837,6 +837,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10506, {	-- Kirtonos the Herald
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2805,	-- Kirtonos the Herald
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 451,	-- Kirtonos the Herald
+		-- #endif
 		providers = {
 			{ "o", 175564 },	-- Brazier of the Herald
 			-- #if BEFORE 10.1.5
@@ -862,6 +867,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10503, {	-- Jandice Barov
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2804,	-- Jandice Barov
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 452,	-- Jandice Barov
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(13523, {	-- Blood of Innocents
@@ -894,6 +904,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(11622, {	-- Rattlegore
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2811,	-- Rattlegore
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 453,	-- Rattlegore
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(13873, {	-- Viewing Room Key
@@ -933,6 +948,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10433, {	-- Marduk Blackpool
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2809,	-- Marduk Blackpool
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 454,	-- Marduk Blackpool
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(14576),	-- Ebon Hilt of Marduk
@@ -940,6 +960,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10432, {	-- Vectus
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2813,	-- Vectus
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 455,	-- Vectus
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(18691),	-- Dark Advisor's Pendant
@@ -947,6 +972,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10508, {	-- Ras Frostwhisper
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2810,	-- Ras Frostwhisper
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 456,	-- Ras Frostwhisper
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(13626, {	-- Human Head of Ras Frostwhisper
@@ -1010,7 +1040,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			10505,	-- Instructor Malicia
 			11261,	-- Doctor Theolen Krastinov <The Butcher>
 			10901,	-- Lorekeeper Polkelt
-			10502,	-- Lady Illucia Barov
+			10502,	-- Lady Illucia Barov (battle 2806 on Era, 462 in the restored dungeon)
 			10504,	-- Lord Alexei Barov
 			10507,	-- The Ravenian
 		},
@@ -1059,6 +1089,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10505, {	-- Instructor Malicia
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2803,	-- Instructor Malicia
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 457,	-- Instructor Malicia
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(16710, {	-- Shadowcraft Bracers
@@ -1067,6 +1102,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(11261, {	-- Doctor Theolen Krastinov <The Butcher>
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2802,	-- Doctor Theolen Krastinov
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 458,	-- Doctor Theolen Krastinov
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(206370, {	-- Blood of Innocents
@@ -1082,6 +1122,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10901, {	-- Lorekeeper Polkelt
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2808,	-- Lorekeeper Polkelt
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 459,	-- Lorekeeper Polkelt
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(16705, {	-- Dreadmist Wraps
@@ -1090,6 +1135,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10507, {	-- The Ravenian
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2812,	-- The Ravenian
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 460,	-- The Ravenian
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(16716, {	-- Wildheart Belt
@@ -1098,6 +1148,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10504, {	-- Lord Alexei Barov
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2807,	-- Lord Alexei Barov
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 461,	-- Lord Alexei Barov
+		-- #endif
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {
 			i(16722, {	-- Lightforge Bracers
@@ -1106,6 +1161,11 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(1853, {	-- Darkmaster Gandling
+		-- #if BEFORE TBC
+		dungeonEncounterID = 2801,	-- Darkmaster Gandling
+		-- #elseif AFTER 10.1.5
+		dungeonEncounterID = 463,	-- Darkmaster Gandling
+		-- #endif
 		description = "You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",
 		timeline = { ADDED_1_3_0, REMOVED_5_0_4, ADDED_10_1_5 },
 		groups = {

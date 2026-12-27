@@ -159,17 +159,20 @@ instanceroot(234, {	-- Razorfen Kraul
 			i(1978),	-- Wolfclaw Gloves
 		}),
 		n(6168, {	-- Roogug
+			dungeonEncounterID = 2773,	-- Roogug
 			description = "Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",
 			groups = {
 				i(6841),	-- Vial of Phlogiston
 			},
 		}),
 		n(4424, {	-- Aggem Thorncurse <Death's Head Prophet>
+			dungeonEncounterID = 2774,	-- Aggem Thorncurse
 			groups = {
 				i(6681),	-- Thornspike
 			},
 		}),
 		n(4428, {	-- Death Speaker Jargba <Death's Head Captain>
+			dungeonEncounterID = 2775,	-- Death Speaker Jargba
 			groups = {
 				i(2816),	-- Death Speaker Scepter
 				i(6685),	-- Death Speaker Mantle
@@ -182,6 +185,7 @@ instanceroot(234, {	-- Razorfen Kraul
 			},
 		}),
 		n(4420, {	-- Overlord Ramtusk
+			dungeonEncounterID = 2776,	-- Overlord Ramtusk
 			groups = {
 				i(6687),	-- Corpsemaker
 				i(6686),	-- Tusken Helm
@@ -202,6 +206,7 @@ instanceroot(234, {	-- Razorfen Kraul
 			}),
 		}),
 		n(4422, {	-- Agathelos the Raging
+			dungeonEncounterID = 2777,	-- Agathelos the Raging
 			groups = {
 				i(6691),	-- Swinetusk Shank
 				i(6690),	-- Ferine Leggings

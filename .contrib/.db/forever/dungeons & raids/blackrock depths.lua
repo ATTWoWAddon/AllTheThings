@@ -1035,6 +1035,7 @@ instanceroot(228, {	-- Blackrock Depths
 						i(11728),	-- Savage Gladiator Leggings
 					}),
 					n(16059, {	-- Theldren
+						dungeonEncounterID = 3758,	-- Theldren
 						description = "Requires Banner of Provocation (Dungeon Set 2 Questline) to summon this boss. Loot the grey chest on the grey grate after killing the mobs. You must use the banner before the non-elites are killed.\nSummon Location: Ring of Law.",
 						provider = { "o", 181074 },	-- Arena Spoils
 						attunement = { { "i", 21986 } },	-- Banner of Provocation

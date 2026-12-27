@@ -125,64 +125,79 @@ instanceroot(238, {	-- The Stockade
 			},
 		}),
 		n(1666, {	-- Kam Deepfury
-			i(3640),	-- Head of Deepfury
-			i(273808, {	-- Bridgebreaker Bindings
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273807, {	-- Demolition Girdle
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(2280),	-- Kam's Walking Stick
+			dungeonEncounterID = 2757,	-- Kam Deepfury
+			groups = {
+				i(3640),	-- Head of Deepfury
+				i(273808, {	-- Bridgebreaker Bindings
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273807, {	-- Demolition Girdle
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(2280),	-- Kam's Walking Stick
+			},
 		}),
 		n(1663, {	-- Dextren Ward
-			i(3628),	-- Hand of Dextren Ward
-			i(273819, {	-- Boneslicer
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273817, {	-- Graverobber's Shovel
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273820, {	-- Nightskulker Ring
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2759,	-- Dextren Ward
+			groups = {
+				i(3628),	-- Hand of Dextren Ward
+				i(273819, {	-- Boneslicer
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273817, {	-- Graverobber's Shovel
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273820, {	-- Nightskulker Ring
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(1717, {	-- Hamhock
-			i(273809, {	-- Hamhock's Cleaver
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273810, {	-- Ogre Grips
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273811, {	-- Repurposed Rack
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2758,	-- Hamhock
+			groups = {
+				i(273809, {	-- Hamhock's Cleaver
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273810, {	-- Ogre Grips
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273811, {	-- Repurposed Rack
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(1696, {	-- Targorr the Dread
-			i(3630),	-- Head of Targorr
-			i(273805, {	-- Blackrock Harness
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273806, {	-- Dark Horde Band
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273804, {	-- Executioner Mantle
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2756,	-- Targorr the Dread
+			groups = {
+				i(3630),	-- Head of Targorr
+				i(273805, {	-- Blackrock Harness
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273806, {	-- Dark Horde Band
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273804, {	-- Executioner Mantle
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(1716, {	-- Bazil Thredd
-			i(2926),	-- Head of Bazil Thredd
-			i(273827, {	-- Debt Collector
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273829, {	-- Concealed Hand Crossbow
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273824, {	-- Defias Jailbreakers
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273825, {	-- Red Wool Cloak
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2760,	-- Bazil Thredd
+			groups = {
+				i(2926),	-- Head of Bazil Thredd
+				i(273827, {	-- Debt Collector
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273829, {	-- Concealed Hand Crossbow
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273824, {	-- Defias Jailbreakers
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273825, {	-- Red Wool Cloak
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 	},
 });

@@ -25,9 +25,8 @@ instanceroot(78790, {	-- Barrow Deeps
 		n(QUESTS, {
 
 		}),
-		e(3486, {	-- Elder Tangleclaw
+		n(259904, {	-- Elder Tangleclaw
 			dungeonEncounterID = 3486,	-- Elder Tangleclaw
-			creatureID = 259904,
 			groups = {
 				i(278669),	-- Blackmaw Chopper
 				i(277175),	-- Corrupted Tangleclaw Shard
@@ -42,9 +41,8 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(279497),	-- Warbelt of the Wildlord
 			},
 		}),
-		e(3489, {	-- Khalith the Dreadspinner
+		n(259902, {	-- Khalith the Dreadspinner
 			dungeonEncounterID = 3489,	-- Khalith the Dreadspinner
-			creatureID = 259902,
 			groups = {
 				i(279496),	-- Broodweaver's Sabatons
 				i(277174),	-- Corrupted Dreadspinner Shard
@@ -59,9 +57,8 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(278659),	-- Webwoven Sash
 			},
 		}),
-		e(3484, {	-- Amethrax
+		n(259907, {	-- Amethrax
 			dungeonEncounterID = 3484,	-- Amethrax
-			creatureID = 259907,
 			groups = {
 				i(278663),	-- Cabochon-Stitched Leggings
 				i(277179),	-- Corrupted Amethrax Shard
@@ -76,9 +73,8 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(279494),	-- Vambraces of Echoing Stone
 			},
 		}),
-		e(3483, {	-- Well of Sorrow
+		n(259866, {	-- Well of Sorrow
 			dungeonEncounterID = 3483,	-- Well of Sorrow
-			creatureID = 259866,
 			groups = {
 				i(278931),	-- Breastplate of the Drowned Moon
 				i(277178),	-- Corrupted Sorrowful Shard
@@ -93,9 +89,8 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(278932),	-- Undertow Legplates
 			},
 		}),
-		e(3491, {	-- Chillhowl
+		n(259867, {	-- Chillhowl
 			dungeonEncounterID = 3491,	-- Chillhowl
-			creatureID = 259867,
 			groups = {
 				i(278607),	-- Auroral Epaulets
 				i(279493),	-- Chillhowl's Dominion
@@ -110,17 +105,14 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(278616),	-- Winterhide Cinch
 			},
 		}),
-		e(3487, {	-- Del'lynar Songwood
+		n(259911, {	-- Del'lynar Songwood
 			dungeonEncounterID = 3487,	-- Del'lynar Songwood
-			creatureID = 259911,
 			groups = {
 				i(278940),	-- Circlet of Preserved Moments
 			},
 		}),
-		-- Use the chest ID as its ATT key so the Parser keeps this loot separate.
-		e(665113, {	-- Del'lynar's Effects
+		o(665113, {	-- Del'lynar's Effects
 			dungeonEncounterID = 3487,	-- Del'lynar Songwood
-			provider = { "o", 665113 },	-- Del'lynar's Effects
 			groups = {
 				i(278943),	-- Bracers of Elsewhere
 				i(278937),	-- Flickerstep Treads
@@ -133,19 +125,16 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(278945),	-- The Uncertain Circle
 			},
 		}),
-		-- Ravus and Darlissa share one battle. Reusing e(3485) for both would merge their loot.
-		e(3485, {	-- Ravus
+		n(259905, {	-- Ravus
 			dungeonEncounterID = 3485,	-- Torment of the Sayaad
-			creatureID = 259905,
 			groups = {
 				i(279036),	-- Corrupted Gloves of the Harbinger
 				i(279035),	-- Corrupted Gloves of the Sentinel
 				i(279034),	-- Corrupted Gloves of the Warden
 			},
 		}),
-		e(259906, {	-- Darlissa
+		n(259906, {	-- Darlissa
 			dungeonEncounterID = 3485,	-- Torment of the Sayaad
-			creatureID = 259906,
 			groups = {
 				i(278964),	-- Darlissa's Embrace
 				i(278670),	-- Edge of Obsession
@@ -159,9 +148,8 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(278916),	-- Waistguard of Hidden Splendor
 			},
 		}),
-		e(3488, {	-- Umbrinoth
+		n(259913, {	-- Umbrinoth
 			dungeonEncounterID = 3488,	-- Umbrinoth
-			creatureID = 259913,
 			groups = {
 				i(278951),	-- Darklash Girdle
 				i(278986),	-- Defiance Waistcord
@@ -171,11 +159,8 @@ instanceroot(78790, {	-- Barrow Deeps
 				i(278973),	-- Warhide Vest
 			},
 		}),
-		-- Keep the Cache of the Warden as the source of Sonya's loot.
-		e(3490, {	-- Sonya Darkhallow
+		o(651023, {	-- Cache of the Warden
 			dungeonEncounterID = 3490,	-- Sonya Darkhallow
-			creatureID = 259912,
-			provider = { "o", 651023 },	-- Cache of the Warden
 			groups = {
 				i(278957),	-- Buriza-Do Kyanon
 				i(279039),	-- Corrupted Leggings of the Harbinger

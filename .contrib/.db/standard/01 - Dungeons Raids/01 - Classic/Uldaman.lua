@@ -801,6 +801,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #else
 			n(6906, {	-- Baelog
+				dungeonEncounterID = 548,	-- The Lost Dwarves
+				-- #if AFTER MOP
+				journalEncounterID = 468,	-- The Lost Dwarves
+				-- #endif
 				description = "This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",
 				races = HORDE_ONLY,
 				groups = {
@@ -810,6 +814,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(6907, {	-- Eric "The Swift"
+				dungeonEncounterID = 548,	-- The Lost Dwarves
+				-- #if AFTER MOP
+				journalEncounterID = 468,	-- The Lost Dwarves
+				-- #endif
 				races = HORDE_ONLY,
 				groups = {
 					i(9394),	-- Horned Viking Helmet
@@ -824,6 +832,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(6908, {	-- Olaf
+				dungeonEncounterID = 548,	-- The Lost Dwarves
+				-- #if AFTER MOP
+				journalEncounterID = 468,	-- The Lost Dwarves
+				-- #endif
 				races = HORDE_ONLY,
 				groups = {
 					i(9404),	-- Olaf's All Purpose Shield
