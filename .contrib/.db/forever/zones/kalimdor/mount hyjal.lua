@@ -2784,11 +2784,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 				},
 			}),
 			q(96415, {	-- Your Aim is Always True
+				description = "Offers only the schematic you didn't choose from Choice Ammunition.",
 				sourceQuest = 96414,	-- Choice Ammunition
 				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
 				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
-				-- TODO: Confirm which Guardians of Hyjal standing unlocks this. Friendly comes from Choice Ammunition.
-				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
+				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, HONORED },	-- Guardians of Hyjal, Honored.
 				requireSkill = ENGINEERING,
 				lvl = 60,
 				groups = {

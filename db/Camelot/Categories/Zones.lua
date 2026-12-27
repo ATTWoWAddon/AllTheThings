@@ -4173,7 +4173,7 @@ q(96983,{coords=24820493003260,lvl=56,qg=267121,sourceQuest=96959,g={
 qo(1,{providers={{"n",267439}}}),
 s(309658,276335,{b=1,f=26}),
 s(309659,276336,{b=1,f=1})}}),
-q(96415,{coords=24820710005120,lvl=60,minReputation={2765,3000},qg=264797,requireSkill=202,sourceQuest=96414,g={
+q(96415,{coords=24820710005120,description="Offers only the schematic you didn't choose from Choice Ammunition.",lvl=60,minReputation={2765,9000},qg=264797,requireSkill=202,sourceQuest=96414,g={
 r(1293849,{b=1,itemID=274389,learnedAt=300,questID=96412,requireSkill=202,skillID=2941}),
 r(1293850,{b=1,itemID=274390,learnedAt=300,questID=96413,requireSkill=202,skillID=2941})}})}),
 h(-46,{
