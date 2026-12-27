@@ -93,14 +93,14 @@ class FileHygieneTests(unittest.TestCase):
 
         shared_header = ".contrib/.db/shared/constants/headerIDs.lua"
         shared_objects = ".contrib/.db/shared/objects/ObjectDB.lua"
-        self.add(shared_header, UTF8_BOM + b"return {}\r\n")
+        self.add(shared_header, b"return {}\n")
         self.add(shared_objects, b"return {}\n")
         paths.extend([shared_header, shared_objects])
 
         forever_skill = (
             ".contrib/.db/forever/.config/exports/Skill Level Requirements.lua"
         )
-        self.add(forever_skill, b"return { ['Skill'] = 1 }\r\n-- generated")
+        self.add(forever_skill, b"return { ['Skill'] = 1 }\n-- generated\n")
         paths.append(forever_skill)
 
         markdown = "README.md"
@@ -150,15 +150,30 @@ class FileHygieneTests(unittest.TestCase):
             "UTF-8 BOM is not allowed",
         )
         self.assert_issue("solution.sln", b"Project\n", "missing UTF-8 BOM")
-        self.assert_issue(
+
+    def test_generated_lua_requires_utf8_without_bom_and_final_lf(self) -> None:
+        """Reject the old export formats even when Git normalizes staged CRLF."""
+        for name in (
             ".contrib/.db/shared/constants/headerIDs.lua",
-            b"return {}\r\n",
-            "missing UTF-8 BOM",
-        )
+            ".contrib/.db/forever/.config/exports/Skill Level Requirements.lua",
+        ):
+            with self.subTest(name=name):
+                self.assert_issue(
+                    name, UTF8_BOM + b"return {}\n", "UTF-8 BOM is not allowed"
+                )
+                self.assert_issue(name, b"return {}\r\n", "expected LF line endings")
+                self.assert_issue(name, b"return {}", "missing final newline")
 
     def test_insert_final_newline_false_rejects_a_terminator(self) -> None:
-        name = ".contrib/.db/forever/.config/exports/Skill Level Requirements.lua"
-        self.assert_issue(name, b"return {}\r\n", "unexpected final newline")
+        """Exercise the opt-out in isolation now that Lua requires a final LF."""
+        name = "no-newline.txt"
+        self.add(
+            ".editorconfig",
+            b"root = true\n[no-newline.txt]\ninsert_final_newline = false\n",
+        )
+        self.add(name, b"single line")
+        self.assert_clean([name], check_index=True)
+        self.assert_issue(name, b"single line\n", "unexpected final newline")
 
     def test_gitattributes_select_worktree_eol_and_index_uses_lf(self) -> None:
         self.add("solution.sln", UTF8_BOM + b"Project\r\n")
