@@ -48,7 +48,7 @@ evidence before presenting them as ready for review.
 sources disagree, use the matching Wago record. Use Wowhead for details Wago
 does not cover.
 
-| Standard source | What to provide in the PR or related issue |
+| Standard source | What to provide |
 | --- | --- |
 | In-game screenshot or ATT Contribute export (`Contributor Report`) | Attach the screenshot or report, or link to an accessible copy. |
 | Wago DB2 (`wago.tools`) | Link directly to the record. Give the DB2 table, record ID, and client build in the link or accompanying text. Include the locale for localized data. |
@@ -59,16 +59,32 @@ or title of a creative work. Link directly to the page showing the name or title
 in the relevant language. All other details, including event dates, rewards, and
 game mechanics, require a standard source.
 
-### Documenting Evidence in PRs and Issues
+### Where to Post Evidence
+
+- **Direct push** — After pushing, post the evidence in a GitHub comment on
+  the specific commit that changed the data.
+- **Pull request** — Open a dedicated PR for the database change. Put the
+  evidence in the PR description or a comment on that PR. One copy is enough.
+
+If an issue already contains the evidence, link to it from the chosen location
+and identify the relevant attachment or report.
+
+### Evidence Details
 
 - List the affected item, quest, achievement, NPC, object, or other record IDs.
   Explain which evidence supports each change or group of changes.
 - Give the WoW flavour, client build, ATT version, and any region, event,
   location, or observation date needed to interpret the evidence.
-- If an issue holds the evidence, link to it from the PR and identify the
-  relevant attachment or report.
 - Never substitute AI explanations or inferred values for evidence. Never
   fabricate screenshots, exports, or observations.
+
+### Data Sources Template
+
+```markdown
+## Data Sources
+- [Affected IDs and changes] — [supporting evidence and what it verifies]
+  [WoW flavour and build, ATT version, and relevant context]
+```
 
 ## Git
 
@@ -86,6 +102,8 @@ instructions and agent workflow details.
   including the marker and spaces.
 - For **database maintenance**, identify the affected quests, NPCs, objects, items,
   or other records. Exact field values such as coordinates or costs are optional.
+  Keep source citations, evidence links, and supporting material out of the
+  commit body. [Post the evidence on GitHub](#where-to-post-evidence).
 
 For every AI-assisted commit, obtain the actual names of all contributing models
 before committing. Preserve all applicable attribution when amending or squashing.
@@ -109,7 +127,9 @@ Include the PR number in the merge or squash commit subject. For a custom
 squash title, enter `[<Category>] <summary> (#<PR number>).` with the number
 included. Do not rely on GitHub to append it. Before merging, check the exact
 final subject against the [commit limits](#commit-messages-and-attribution)
-and shorten the summary if needed. Verify the published subject afterward.
+and shorten the summary if needed. Remove any `Data Sources` section or other
+evidence copied from the PR into the merge or squash commit body. Verify the
+published subject afterward.
 
 ## Pull Requests, Issues, and Comments
 
@@ -131,11 +151,11 @@ only the human review, tests, and source checks that actually occurred.
 ### PR Descriptions
 
 Keep the PR title to **45 characters or fewer**, including spaces and punctuation.
-Every PR needs `Summary` and `AI Assistance`. Keep each of the following
-sections only when it applies.
+Every PR description needs `Summary` and `AI Assistance`.
 
 - New features require `Feature Introduction`.
-- [ATT data changes](#sources-for-data-changes) require `Data Sources`.
+- For ATT data changes, include [`Data Sources`](#data-sources-template) in
+  the description unless you post it in a PR comment.
 
 #### PR Description Template
 
@@ -147,10 +167,6 @@ sections only when it applies.
 - [What the feature does and the problem it solves]
 - [How to enable or use it, including commands or settings]
 - [Expected behavior, relevant limitations, and compatibility constraints]
-
-## Data Sources
-- [Affected IDs and changes] — [supporting evidence and what it verifies]
-  [WoW flavour and build, ATT version, and relevant context]
 
 ## AI Assistance
 `[model name]` helped with [specific tasks].
