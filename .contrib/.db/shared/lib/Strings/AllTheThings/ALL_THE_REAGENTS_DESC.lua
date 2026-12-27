@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Todos os itens que podem ser usados para criar um item com uma profissão da sua conta.",	-- TODO: verify it.
 		ru = "Все предметы, что могут быть использованы в создании предмета на Вашем аккаунте.",
 		cn = "所有你的战网上的专业制作的可以使用的物品。",
-		tw = "顯示你的帳號可使用專業技能製作物品時所需的所有材料。",	-- TODO: verify it.
+		tw = "列出這次拍賣場搜尋結果中，帳號內各角色可用於製作物品的材料。",	-- TODO: verify it.
 	},
 })
