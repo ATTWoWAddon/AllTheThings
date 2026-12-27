@@ -617,11 +617,13 @@ children through `bubbleDownSelf`. For bosses built by `CreateInstanceHelper`,
 set [`InstanceHelper.JournalEncounterIDs`][grim-source] using the same local
 boss keys as `EncounterToCRS`. The [helper][boss-journal-helper] skips
 NPC-only declarations. The [Parser][journal-merge] shares the field across
-difficulties and events in the same build. Use `_drop` on an older version
+difficulties and events in the same build. Set the ID explicitly on a
+difficulty with its own journal entry. Use `_drop` on an older version
 that reuses a key without sharing the journal entry.
 
 | ATT key | How to choose the journal entry |
 | --- | --- |
+| **89–93** | Deadmines uses the same entries for both difficulties through Retail 11.0.2. From 11.0.5, Normal keeps **89–93** and [Heroic][deadmines-heroic-source] uses **2624**, **2623**, **2622**, **2621** and **2620**, respectively. |
 | **131–134** | Grim Batol uses the original four IDs in Cataclysm and Mists. From Retail 11.0.0 the old rows have parent **0**. Instance **71** lists **2617**, **2627**, **2618** and **2619**, respectively. |
 | **186–191** | The Cataclysm dungeon uses these six entries. The [retired Zul'Aman raid][old-za-boss] omits them. Key **191** identifies Zul'jin in the raid and Daakara in the dungeon. |
 | **901** | Charlga Razorflank has entry [**442** in Mists][ej-charlga] and [**901** in Retail][ej-charlga-retail]. |
@@ -635,9 +637,9 @@ explains the difference between a matching number and a tagged boss.
 | --- | ---: | ---: |
 | Cataclysm 4.4.2.60895 | 207 / 970 | 95 |
 | Mists 5.5.4.71317 | 1,008 / 1,257 | 401 |
-| Retail 12.1.7.71586 | 4,174 / 4,181 | 1,133 |
-| PTR 12.2.0.71601 | 4,174 / 4,181 | 1,133 |
-| Beta 12.0.1.66220 | 4,071 / 4,078 | 1,119 |
+| Retail 12.1.7.71586 | 4,174 / 4,181 | 1,138 |
+| PTR 12.2.0.71601 | 4,174 / 4,181 | 1,138 |
+| Beta 12.0.1.66220 | 4,071 / 4,078 | 1,124 |
 
 Vanilla, Season of Discovery, TBC, Wrath and Camelot omit the field.
 
@@ -656,6 +658,7 @@ called `encounterID`. ATT looks up that journal ID for the
 
 | Search | Matching ATT entries |
 | --- | --- |
+| `journal:1:89` or `journal:1:2624` | In Retail 11.0.5 and later the first link selects Normal Glubtok and the second selects Heroic. `encounterID:89` finds both. |
 | `journal:1:2617` or `journalEncounterID:2617` | Retail's Grim Batol `e(131)`, including its Timewalking copy. |
 | `journal:1:382` | Mists' Ribbly Screwspigot, `e(9543)`. |
 | `journal:1:191` | Daakara in the Zul'Aman dungeon. Only this version has journal entry **191**. |
@@ -685,7 +688,7 @@ or variant remains ambiguous. Never write zero as a placeholder.
 | --- | --- |
 | A number identifies different bosses | In Mists, [battle 713][de-viscidus] is Viscidus on map 531. Use [1463][de-garalon] for Garalon and [1564][de-sha] for Sha of Anger on map 870. The two guide rows still have no direct battle reference. |
 | Conflicting names in other tables | On map 755, [Lockmaw][de-lockmaw] is **1054** and [High Prophet Barim][de-barim] is **1053**. On map 720, [Alysrazor][de-alysrazor] is **1206** and [Shannox][de-shannox] is **1205**. Cataclysm and Mists use those battle rows. |
-| Two difficulties reuse a key | Glubtok has [one row][de-glubtok-old] in Retail 11.0.2. In 11.0.5, [Normal][de-glubtok-normal] uses **2976** and [Heroic][de-glubtok-heroic] uses **2981**. Both declarations still use `e(89)`. |
+| Two difficulties reuse a key | In Retail 11.0.2, Glubtok has [one journal entry][je-glubtok-old] and [one battle][de-glubtok-old]. In 11.0.5, Normal pairs [JE 89][je-glubtok-normal] with [DE 2976][de-glubtok-normal] and Heroic pairs [JE 2624][je-glubtok-heroic] with [DE 2981][de-glubtok-heroic]. Both declarations still use `e(89)`. |
 | One group covers several battles | Mists' Gekkan has [Normal **1509**][de-gekkan-n], [Heroic **1510**][de-gekkan-h] and [Celestial **3376**][de-gekkan-c]. The shared Normal/Heroic drops have no single ID. Only the first two have individual difficulty declarations here. |
 | An old raid shares a key with a dungeon | In TBC [battle **1194**][de-zuljin] is Zul'jin. In Cataclysm [**1194**][de-daakara] is Daakara. The [retired raid entry][old-za-boss] excludes the dungeon's ID in builds that contain both versions. |
 | The battle only names a position | Mists' End Time lists [First Echo][de-first-echo] and [Second Echo][de-second-echo]. Leave the four named Echo bosses untagged there. Retail has individual rows for each. |
@@ -1360,6 +1363,10 @@ used above.
 [de-gekkan-c]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=3376
 [de-first-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1269
 [de-second-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1268
+[deadmines-heroic-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Deadmines.lua#L793-L890
+[je-glubtok-old]: https://wago.tools/db2/JournalEncounter?build=11.0.2.56819&filter%5BID%5D=89
+[je-glubtok-normal]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=89
+[je-glubtok-heroic]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=2624
 [de-glubtok-old]: https://wago.tools/db2/DungeonEncounter?build=11.0.2.56819&filter%5BID%5D=1064
 [de-glubtok-normal]: https://wago.tools/db2/DungeonEncounter?build=11.0.5.57171&filter%5BID%5D=2976
 [de-glubtok-heroic]: https://wago.tools/db2/DungeonEncounter?build=11.0.5.57171&filter%5BID%5D=2981

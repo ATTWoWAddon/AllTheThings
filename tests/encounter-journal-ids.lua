@@ -4,7 +4,7 @@ assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = arg[1] or "."
 
 -- Supply the same region and season inputs as the instance tests. Keep groups
--- intact so each Zul'Aman boss can be checked under its original parent.
+-- intact so each boss can be checked under its original instance and difficulty.
 Enum = { FlightPathFaction = { Horde = 2 } }
 GetCVar = function() return "US" end
 local function identity(t) return t end
@@ -18,6 +18,42 @@ local function checkBattle(node, expected, label)
 	if expected == false then expected = nil end
 	assert(node.dungeonEncounterID == expected,
 		label .. " expected battle " .. tostring(expected) .. ", got " .. tostring(node.dungeonEncounterID))
+end
+
+-- Deadmines uses the ATT key as the Normal journal ID. Cataclysm and
+-- Mists share both IDs across difficulties. Retail splits them in 11.0.5.
+local deadmines = {
+	[89] = { shared = 1064, normal = 2976, heroic = 2981, heroicJournal = 2624 },
+	[90] = { shared = 1065, normal = 2977, heroic = 2982, heroicJournal = 2623 },
+	[91] = { shared = 1063, normal = 2975, heroic = 2980, heroicJournal = 2622 },
+	[92] = { shared = 1062, normal = 2974, heroic = 2979, heroicJournal = 2621 },
+	[93] = { shared = 1060, normal = 2973, heroic = 2978, heroicJournal = 2620 },
+}
+local function checkDeadmines(data, file, split)
+	assert(data.gameMapID == 36 and data.journalInstanceID == 63, file .. " wrong Deadmines instance")
+	local versions = { [1] = {}, [2] = {} }
+	for _, group in ipairs(data.g) do
+		local bosses = versions[group.difficultyID]
+		if bosses then
+			for _, child in ipairs(group.g or group) do
+				local key = child.encounterID
+				if deadmines[key] then
+					assert(not bosses[key], file .. " duplicate Deadmines boss " .. key)
+					bosses[key] = child
+				end
+			end
+		end
+	end
+	for difficulty, bosses in pairs(versions) do
+		for key, ids in pairs(deadmines) do
+			local label = file .. " e(" .. key .. ") difficulty " .. difficulty
+			local boss = assert(bosses[key], label .. " missing")
+			local journal = split and difficulty == 2 and ids.heroicJournal or key
+			local battle = difficulty == 2 and ids.heroic or ids.normal
+			assert(boss.journalEncounterID == journal, label .. " expected journal entry " .. journal)
+			checkBattle(boss, split and battle or ids.shared, label)
+		end
+	end
 end
 
 -- Every old raid key is reused in the dungeon. In particular, 191 is Zul'jin
@@ -45,6 +81,7 @@ end
 local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	local file = root .. "/db/" .. flavor .. "/Categories/" .. category .. ".lua"
 	local seen, checked, tagged, assigned, raid, dungeon = {}, {}, 0, 0
+	local retail = flavor == "Standard" or flavor == ".ptr" or flavor == ".beta"
 	C_Seasons = { GetActiveSeason = function() return flavor == "VanillaSOD" and 2 or 1 end }
 	local app = setmetatable({
 		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
@@ -68,6 +105,7 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 		end,
 		CreateDifficulty = function(id, data)
 			data = fields(id, data)
+			data.difficultyID = id
 			if byDifficulty then
 				for _, child in ipairs(data.g or data) do
 					local key = child.encounterID
@@ -82,7 +120,10 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			return data
 		end,
 		CreateInstance = function(id, data)
-			if id == 77 and expected and category == "Instances" then
+			if id == 63 and expected and category == "Instances" then
+				checkDeadmines(data, file, retail)
+				checked.deadmines = true
+			elseif id == 77 and expected and category == "Instances" then
 				checkZulAman(data, file)
 				if data.rwp then raid = true else dungeon = true end
 			end
@@ -103,8 +144,10 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 				assert(actual == nil, label .. " has no journal entry")
 			elseif expected[id] then
 				assert(actual == expected[id], label .. " expected journal entry " .. expected[id])
-			elseif actual then
-				assert(actual == id, label .. " unexpected journal remap")
+			elseif actual and actual ~= id then
+				-- The instance check above verifies which difficulty owns each ID.
+				local boss = retail and category == "Instances" and deadmines[id]
+				assert(boss and actual == boss.heroicJournal, label .. " unexpected journal remap")
 			end
 			if actual then tagged = tagged + 1 end
 			seen[id] = true
@@ -122,6 +165,7 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	end
 	if flavor == "Mists" then assert(checked.protocol, file .. " lost Defense Protocol cases") end
 	if expected and category == "Instances" then
+		assert(checked.deadmines, file .. " lost Deadmines")
 		assert(raid and dungeon, file .. " must cover both versions of Zul'Aman")
 	end
 	-- Ordos uses bubbleDownSelf. Count all fields so copied IDs on loot or
@@ -151,17 +195,17 @@ checkCategory("Camelot", "Instances", nil, {
 -- Ribbly and Charlga. Garalon and Sha of Anger have battle rows even though
 -- their Mists journal entries have no direct reference to those rows.
 checkCategory("Cata", "Instances", {
-	[89] = 89, [131] = 131, [132] = 132, [133] = 133, [134] = 134,
+	[131] = 131, [132] = 132, [133] = 133, [134] = 134,
 	[617] = false, [833] = false, [901] = false, [1519] = false, [9543] = false,
 }, {
-	[89] = 1064, [118] = 1054, [119] = 1053, [194] = 1206, [195] = 1205, [283] = false,
+	[118] = 1054, [119] = 1053, [194] = 1206, [195] = 1205, [283] = false,
 })
 checkCategory("Mists", "Instances", {
 	[131] = 131, [132] = 132, [133] = 133, [134] = 134, [536] = 536, [542] = 542,
 	[617] = 617, [691] = 691, [713] = 713, [833] = 833, [861] = 861,
 	[901] = 442, [1519] = false, [9543] = 382,
 }, {
-	[89] = 1064, [118] = 1054, [119] = 1053, [194] = 1206, [195] = 1205, [283] = false,
+	[118] = 1054, [119] = 1053, [194] = 1206, [195] = 1205, [283] = false,
 	[691] = 1564, [713] = 1463, [901] = 443, [9543] = 240,
 }, {
 	[583] = { [2] = 1989 }, [595] = { [2] = 1988 },
@@ -178,7 +222,6 @@ for _, flavor in ipairs({ "Standard", ".ptr", ".beta" }) do
 		[131] = 1051, [283] = 1884, [691] = 1564, [713] = 1463, [901] = 1661, [9543] = 240,
 		[1637] = 1132, [2140] = 2100, [2173] = 2109, [2323] = false, [2340] = false,
 	}, {
-		[89] = { [1] = 2976, [2] = 2981 }, [93] = { [1] = 2973, [2] = 2978 },
 		[622] = { [2] = 529, [102] = false },
 	})
 	checkCategory(flavor, "Holidays", {

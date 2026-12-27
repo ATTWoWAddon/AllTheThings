@@ -804,9 +804,12 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			timeline = { ADDED_4_0_3 },
 			lvl = 85,
 			groups = {
+				-- From 11.0.5 these five bosses have separate Heroic journal entries
+				-- and battles. Earlier clients inherit both IDs from Normal.
 				e(89, {	-- Glubtok
 					-- #if AFTER 11.0.5
 					dungeonEncounterID = 2981,	-- Glubtok
+					journalEncounterID = 2624,	-- Glubtok
 					-- #endif
 					creatureID = 47162,	-- Glubtok
 					groups = {
@@ -839,6 +842,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				e(90, {	-- Helix Gearbreaker
 					-- #if AFTER 11.0.5
 					dungeonEncounterID = 2982,	-- Helix Gearbreaker
+					journalEncounterID = 2623,	-- Helix Gearbreaker
 					-- #endif
 					creatureID = 47296,	-- Helix Gearbreaker
 					groups = {
@@ -856,6 +860,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				e(91, {	-- Foe Reaper 5000
 					-- #if AFTER 11.0.5
 					dungeonEncounterID = 2980,	-- Foe Reaper 5000
+					journalEncounterID = 2622,	-- Foe Reaper 5000
 					-- #endif
 					creatureID = 43778,	-- Foe Reaper 5000
 					groups = {
@@ -877,6 +882,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				e(92, {	-- Admiral Ripsnarl
 					-- #if AFTER 11.0.5
 					dungeonEncounterID = 2979,	-- Admiral Ripsnarl
+					journalEncounterID = 2621,	-- Admiral Ripsnarl
 					-- #endif
 					creatureID = 47626,	-- Admiral Ripsnarl
 					groups = {
@@ -889,6 +895,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				e(93, {	-- "Captain" Cookie
 					-- #if AFTER 11.0.5
 					dungeonEncounterID = 2978,	-- "Captain" Cookie
+					journalEncounterID = 2620,	-- "Captain" Cookie
 					-- #endif
 					creatureID = 47739,	-- "Captain" Cookie
 					groups = {

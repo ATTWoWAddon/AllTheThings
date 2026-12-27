@@ -18,13 +18,14 @@ local function section(file, first, after)
 	return source:sub(start, stop - 1)
 end
 
--- The tests run inside a heroic dungeon. NPC names and displays are seeded
--- directly, so no model or tooltip needs to be drawn by the client.
+-- Start in Heroic Grim Batol, then change difficulties in the Deadmines.
+-- Seed NPC names and displays so the client need not draw a model or tooltip.
 C_Item, C_Map = {}, {}
 TOOLTIP_UNIT_LEVEL, TOOLTIP_UNIT_LEVEL_TYPE, ELITE = "%s", "%s %s", "Elite"
 CreateFrame = function() return { SetPoint = noop, SetSize = noop, Hide = noop } end
 GetDifficultyInfo, IsInInstance = tostring, yes
-GetInstanceInfo = function() return "Grim Batol", "party", 2 end
+local dungeonName, currentDifficulty = "Grim Batol", 2
+GetInstanceInfo = function() return dungeonName, "party", currentDifficulty end
 function string:split(value)
 	local parts = {}
 	for part in (value .. self):gmatch("(.-)" .. self) do parts[#parts + 1] = part end
@@ -79,16 +80,17 @@ local function matches(app, link, field, id, ...)
 	for i, row in ipairs(expected) do assert(rows[i] == row, link) end
 end
 
--- Grim Batol has multiple difficulties under one ATT key. The fake journal
--- returns two models to exercise both the row portrait and the whole tooltip.
+-- Grim Batol shares a journal entry across difficulties. Glubtok has two.
+-- Distinct lore and model IDs make cache collisions visible even for one NPC.
+local names = { [2617] = "General Umbriss", [191] = "Daakara", [89] = "Glubtok", [2624] = "Glubtok" }
 local calls, models = {}, {}
 local app = client(120107, function(id)
-	assert(id == 2617 or id == 191)
+	local name = assert(names[id])
 	calls[id] = (calls[id] or 0) + 1
-	local name = id == 2617 and "General Umbriss" or "Daakara"
-	return name, "Lore " .. id, id, nil, "|cffffd100|Hjournal:1:" .. id .. ":2|h[" .. name .. "]|h|r"
+	local difficulty = id == 89 and 1 or 2
+	return name, "Lore " .. id, id, nil, "|cffffd100|Hjournal:1:" .. id .. ":" .. difficulty .. "|h[" .. name .. "]|h|r"
 end, function(i, id)
-	assert(id == 2617 or id == 191)
+	assert(names[id])
 	models[id] = (models[id] or 0) + 1
 	if i <= 2 then return i, nil, nil, id * 10 + i end
 end)
@@ -152,6 +154,40 @@ assert(attach(pin) and pin.result.encounterID == 131 and pin.result.g[1].itemID 
 pin.owner.itemID = 56440
 env.AttachTooltipSearchResults = function(_, _, field, id) assert(field == "itemID" and id == 56440) end
 assert(attach(pin, { type = "Item", id = 56440 }) and pin.ATT_SearchField == "itemID")
+
+-- Index both versions of Glubtok with the client's battle and journal IDs.
+-- Keep one drop per difficulty to detect any merging of the two loot tables.
+local function cacheGlubtok(app, normalBattle, heroicBattle, heroicJournal)
+	local first = app.CreateEncounter(89, {
+		npcID = 47162, dungeonEncounterID = normalBattle, journalEncounterID = 89, g = { { itemID = 2169 } },
+	})
+	local second = app.CreateEncounter(89, {
+		npcID = 47162, dungeonEncounterID = heroicBattle, journalEncounterID = heroicJournal, g = { { itemID = 65163 } },
+	})
+	local groups = { g = { app.CreateDifficulty(1, { first }), app.CreateDifficulty(2, { second }) } }
+	app.AssignChildren(groups)
+	app.CacheFields(groups)
+	return first, second
+end
+
+-- Each Retail link resolves to its own version before tooltip filtering,
+-- even though both bosses have the same ATT key and NPC.
+local glubtok, glubtokHeroic = cacheGlubtok(app, 2976, 2981, 2624)
+assert(glubtok.lore == "Lore 89" and glubtokHeroic.lore == "Lore 2624")
+assert(glubtok.displayInfo[1] == 891 and glubtokHeroic.displayInfo[1] == 26241)
+matches(app, glubtok.silentLink, "journalEncounterID", 89, glubtok)
+matches(app, glubtokHeroic.silentLink, "journalEncounterID", 2624, glubtokHeroic)
+matches(app, "journalEncounterID:2624", "journalEncounterID", 2624, glubtokHeroic)
+matches(app, "encounterID:89", "encounterID", 89, glubtok, glubtokHeroic)
+-- Both the shared key and the matching guide link show the current loot table.
+for difficulty, boss in ipairs({ glubtok, glubtokHeroic }) do
+	dungeonName, currentDifficulty = "The Deadmines", difficulty
+	for _, link in ipairs({ "encounterID:89", boss.silentLink }) do
+		local found = search(app.SearchForLink, link)
+		assert(found.journalEncounterID == boss.journalEncounterID and found.dungeonEncounterID == boss.dungeonEncounterID)
+		assert(#found.g == 1 and found.g[1].itemID == boss.g[1].itemID)
+	end
+end
 
 -- Only the newer Zul'Aman has a journal. Warming Daakara's cache must not
 -- change Zul'jin's name, models or links, even though both are e(191).
@@ -223,6 +259,13 @@ local dungeon = cata.CreateEncounter(191, { npcID = 23863, journalEncounterID = 
 cata.CacheFields({ g = { raid, dungeon } })
 matches(cata, "journal:1:191", "journalEncounterID", 191, dungeon)
 matches(cata, "encounterID:191", "encounterID", 191, raid, dungeon)
+-- Both Classic journals list a single Glubtok entry for the two difficulties.
+-- The Retail Heroic entry must not find either NPC on these clients.
+for _, classic in ipairs({ cata, mists }) do
+	local first, second = cacheGlubtok(classic, 1064, 1064, 89)
+	matches(classic, "journal:1:89", "journalEncounterID", 89, first, second)
+	matches(classic, "journal:1:2624", "journalEncounterID", 2624)
+end
 local missing = client(120107, nil, error)
 local chest = missing.CreateEncounter(131, { providers = { { "o", 10 } }, journalEncounterID = 2617 })
 missing.CacheFields(chest)

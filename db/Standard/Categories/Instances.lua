@@ -4292,7 +4292,7 @@ s(1985,5193,{b=1,f=3,lvl=7,modID=1}),
 s(1994,5202,{b=1,f=4,loc=42,lvl=7,modID=1}),
 de(4401,{awp=110207,itemID=248332,spellID=1246969})}})}),
 d(2,{awp=40003,g={
-e(89,{dungeonEncounterID=2981,journalEncounterID=89,npcID=47162,g={
+e(89,{dungeonEncounterID=2981,journalEncounterID=2624,npcID=47162,g={
 ach(5366,{
 crit(16041,{achID=4845,id=16})}),
 s(32727,65163,{b=1,f=20,lvl=32,modID=2}),
@@ -4304,7 +4304,7 @@ s(287848,238940,{awp=110105,b=1,f=5,loc=42,lvl=32,modID=2}),
 s(31830,63471,{b=1,f=5,loc=42,lvl=32,modID=2,rwp=110105,u=2}),
 s(287846,238938,{awp=110105,b=1,f=5,loc=42,lvl=32,modID=2}),
 s(93814,157628,{awp=70305,b=1,f=4,loc=44,lvl=7,modID=2})}}),
-e(90,{dungeonEncounterID=2982,journalEncounterID=90,npcID=47296,g={
+e(90,{dungeonEncounterID=2982,journalEncounterID=2623,npcID=47296,g={
 ach(5367,{
 crit(16042,{achID=4845,id=17})}),
 s(32728,65164,{b=1,f=25,lvl=32,modID=2}),
@@ -4313,7 +4313,7 @@ s(93933,157752,{awp=70305,b=1,f=4,loc=43,lvl=7,modID=2}),
 s(31835,63476,{b=1,f=7,loc=43,lvl=32,modID=2}),
 s(31833,63474,{b=1,f=7,loc=44,lvl=32,modID=2}),
 s(31834,63475,{b=1,f=6,loc=44,lvl=32,modID=2})}}),
-e(91,{dungeonEncounterID=2980,journalEncounterID=91,npcID=43778,g={
+e(91,{dungeonEncounterID=2980,journalEncounterID=2622,npcID=43778,g={
 ach(5368,{
 crit(16043,{achID=4845,id=18})}),
 s(32731,65167,{b=1,f=28,lvl=32,modID=2}),
@@ -4322,13 +4322,13 @@ s(32730,65166,{b=1,f=25,lvl=32,modID=2}),
 s(93936,157755,{awp=70305,b=1,f=7,loc=41,lvl=7,modID=2}),
 s(93934,157753,{awp=70305,b=1,f=5,loc=42,lvl=7,modID=2}),
 s(93935,157754,{awp=70305,b=1,f=6,loc=44,lvl=7,modID=2})}}),
-e(92,{dungeonEncounterID=2979,journalEncounterID=92,npcID=47626,g={
+e(92,{dungeonEncounterID=2979,journalEncounterID=2621,npcID=47626,g={
 ach(5369,{
 crit(16044,{achID=4845,id=19})}),
 s(32732,65168,{b=1,f=22,lvl=32,modID=2}),
 s(32733,65170,{b=1,f=21,lvl=32,modID=2}),
 i(65169,{b=1,f=52,lvl=32,modID=2})}}),
-e(93,{dungeonEncounterID=2978,journalEncounterID=93,npcID=47739,g={
+e(93,{dungeonEncounterID=2978,journalEncounterID=2620,npcID=47739,g={
 ach(5370,{
 crit(16045,{achID=4845,id=20})}),
 s(32734,65171,{b=1,f=23,lvl=32,modID=2}),
