@@ -950,6 +950,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "启用此选项后，弹出列表会列出�
 L.PRECISION_SLIDER = "百分比精确度"
 L.PRECISION_SLIDER_TOOLTIP = "使用此选项可自定义百分比计算中所需的精度级别。\n\n默认：2"
 L.PREREQUISITE_QUESTS = "必须先完成一些前置任务才有可能获得："
+L.PREREQUISITE_QUESTS_ANY = "仍需完成：其中任意 %d 个"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "账号模式|r 启用所有账号范围的追踪，并显示所有角色的进度。|r"
 L.PRESET_COMP = "完美主义者模式启用来源，仅在你从特定物品中学习了外观时将装备标记为已收藏。"
 L.PRESET_CORE = "核心模式启用游戏战团收藏日志中可见的收藏品。"
@@ -2227,6 +2228,7 @@ localize(ObjectNames, {
 	[3646] = "塔文布莱德将军的箱子",
 	[3685] = "异种蝎土丘",
 	[3737] = "冒泡的裂隙",
+	[3743] = "裂开的植物",
 	[3767] = "崔斯里克的货物",
 	[3768] = "易碎品",
 	[3972] = "通缉",

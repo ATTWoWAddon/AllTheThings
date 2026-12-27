@@ -898,6 +898,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "啟用後，彈出視窗會列出其中所�
 L.PRECISION_SLIDER = "百分比精確度"
 L.PRECISION_SLIDER_TOOLTIP = "使用此選項可自訂百分比計算中所需的精度級別。\n\n預設：2"
 L.PREREQUISITE_QUESTS = "必須先完成一些前置任務才有可能獲得："
+L.PREREQUISITE_QUESTS_ANY = "仍需完成：其中任意 %d 個"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "帳號模式|r 啟用所有帳號範圍的追蹤，並顯示來自所有角色的進度。|r"
 L.PRESET_COMP = "完美主義者模式中啟用來源，僅當您從該物品學習外觀時，才將標記為已收藏。"
 L.PRESET_CORE = "核心模式啟用遊戲內戰隊搜集日誌中可見的收藏品"
@@ -2094,6 +2095,7 @@ localize(ObjectNames, {
 	[3644] = "巴爾莫丹飛行器",
 	[3646] = "塔文布萊德將軍的箱子",
 	[3685] = "異種蠍土丘",
+	[3743] = "裂開的植物",
 	[3767] = "崔斯里克的商場",
 	[3972] = "通緝",
 	[4072] = "主調節閥",

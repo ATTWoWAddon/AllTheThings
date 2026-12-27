@@ -928,6 +928,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "팝업 창에 포함된 모든 항목의 총
 L.PRECISION_SLIDER = "정밀도"
 L.PRECISION_SLIDER_TOOLTIP = "백분율 계산에 사용할 정밀도를 설정합니다.\n\n기본값: 2"
 L.PREREQUISITE_QUESTS = "이것을 얻으려면 먼저 수락하거나 완료해야 하는 선행 퀘스트가 있습니다:"
+L.PREREQUISITE_QUESTS_ANY = "아직 필요함: 이 중 아무거나 %d개"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "계정 모드|r는 모든 계정 공유 추적을 활성화하며, 모든 캐릭터의 진행도를 표시합니다.|r"
 L.PRESET_COMP = "완벽주의자 모드는 출처를 활성화하여, 해당 아이템에서 형상을 배웠을 때만 장비를 수집함으로 표시합니다."
 L.PRESET_CORE = "핵심 모드는 게임의 수집품 창에 보이는 수집품을 활성화합니다."

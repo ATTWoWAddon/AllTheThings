@@ -927,6 +927,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "Attiva questa opzione se vuoi che le finestr
 L.PRECISION_SLIDER = "Livello di precisione"
 L.PRECISION_SLIDER_TOOLTIP = "Usa questa opzione per personalizzare il livello di precisione nei calcoli percentuali.\n\nPredefinito: 2"
 L.PREREQUISITE_QUESTS = "Ci sono missioni propedeutiche da accettare o completare prima di poter ottenere questo:"
+L.PREREQUISITE_QUESTS_ANY = "Ancora necessarie: %d qualsiasi tra queste"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "La modalità Account|r attiva tutto il tracciamento a livello di account e mostra i progressi di tutti i tuoi personaggi.|r"
 L.PRESET_COMP = "La modalità Completista attiva le Fonti e segna l'equipaggiamento come collezionato solo quando hai appreso l'aspetto da quell'oggetto specifico."
 L.PRESET_CORE = "La modalità Essenziale attiva i collezionabili visibili nel diario delle Collezioni del gioco."

@@ -2544,12 +2544,22 @@ app.AddEventHandler("OnLoad", function()
 		text = "QuestPreReqs",
 		priority = 11002, HideCheckBox = true, ForceActive = true,
 		Process = function(t, reference, tooltipInfo)
-			-- Show Quest Prereqs
+			-- Show Quest Prereqs. When only some of them are needed (sqreq), the list
+			-- disappears once enough are completed. Debug Mode always lists everything.
 			local isDebugMode = app.MODE_DEBUG;
 			local one, many = reference.sourceQuest, reference.sourceQuests;
 			if (one or many) and (isDebugMode or not reference.saved) then
 				local prereqs, bc, bestMatch, sqs = {}, {}, nil, nil;
 				local sq
+				-- How many more quests are needed; nil when all of them are
+				local needed = reference.sqreq
+				if needed then
+					for _,sourceQuestID in app.EachID(one, many) do
+						if IsQuestFlaggedCompleted(sourceQuestID) then
+							needed = needed - 1
+						end
+					end
+				end
 				for _,sourceQuestID in app.EachID(one, many) do
 					if sourceQuestID > 0 and (isDebugMode or not IsQuestFlaggedCompleted(sourceQuestID)) then
 						sqs = SearchForField("questID", sourceQuestID);
@@ -2581,11 +2591,17 @@ app.AddEventHandler("OnLoad", function()
 						end
 					end
 				end
-				if prereqs and #prereqs > 0 then
+				if #prereqs > 0 and (isDebugMode or not needed or needed > 0) then
 					tooltipInfo[#tooltipInfo + 1] = {
 						left = L.PREREQUISITE_QUESTS,
 						wrap = true,
 					};
+					if needed and needed > 0 and needed < #prereqs then
+						tooltipInfo[#tooltipInfo + 1] = {
+							left = L.PREREQUISITE_QUESTS_ANY:format(needed),
+							wrap = true,
+						};
+					end
 					AddQuestInfoToTooltip(tooltipInfo, prereqs, reference);
 				end
 				if bc and #bc > 0 then

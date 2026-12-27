@@ -1006,6 +1006,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "Enable this option if you want popouts to li
 L.PRECISION_SLIDER = "Precision Level"
 L.PRECISION_SLIDER_TOOLTIP = "Use this to customize your desired level of precision in percentage calculations.\n\nDefault: 2"
 L.PREREQUISITE_QUESTS = "There are prerequisite quests that must be accepted or completed before this may be obtained:"
+L.PREREQUISITE_QUESTS_ANY = "Still needed: any %d of these"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "Account Mode|r enables all account-wide tracking, and will show progress from all of your characters.|r"
 L.PRESET_COMP = "Completionist Mode enables Sources, only marking gear as collected when you have learned the appearance from that specific item."
 L.PRESET_CORE = "Core Mode enables the collectibles visible in the game's Collections journal."

@@ -922,6 +922,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "Activez cette option pour que les fenêtres 
 L.PRECISION_SLIDER = "Niveau de précision"
 L.PRECISION_SLIDER_TOOLTIP = "Utilisez cette option pour personnaliser le niveau de précision souhaité dans les calculs de pourcentage.\n\nDéfaut : 2"
 L.PREREQUISITE_QUESTS = "Des quêtes prérequises doivent être acceptées ou terminées avant de pouvoir obtenir ceci :"
+L.PREREQUISITE_QUESTS_ANY = "Encore nécessaires : %d au choix parmi celles-ci"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "Le mode Compte|r active tout le suivi à l'échelle du compte et affiche la progression de tous vos personnages.|r"
 L.PRESET_COMP = "Le mode Complétionniste active les Sources et ne marque l'équipement comme collecté que lorsque vous avez appris l'apparence de cet objet précis."
 L.PRESET_CORE = "Le mode Essentiel active les objets de collection visibles dans le journal des collections du bataillon du jeu."
@@ -1865,6 +1866,7 @@ localize(ObjectNames, {
 	[3646] = "Coffre du général Doublenattes",
 	[3685] = "Antre des silithides",
 	[3737] = "Fissure bouillonnante",
+	[3743] = "Plante des crevasses",
 	[3767] = "Marché de Drizzlik",
 	[3768] = "Fragile – Ne pas jeter",
 	[3972] = "AVIS DE RECHERCHE",

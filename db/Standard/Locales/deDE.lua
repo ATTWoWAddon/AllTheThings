@@ -920,6 +920,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "Aktiviere diese Option, damit Popouts die Ge
 L.PRECISION_SLIDER = "Genauigkeit"
 L.PRECISION_SLIDER_TOOLTIP = "Hiermit lässt sich die gewünschte Genauigkeit der Prozentberechnungen einstellen.\n\nStandard: 2"
 L.PREREQUISITE_QUESTS = "Es gibt Quests, deren Abschluss Voraussetzung ist um dies zu erhalten:"
+L.PREREQUISITE_QUESTS_ANY = "Noch benötigt: %d beliebige davon"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "Account Modus|r aktiviert alle accountweiten Verfolgungen und zeigt den Fortschritt aller deiner Charaktere.|r"
 L.PRESET_COMP = "Vervollständiger Modus aktiviert Quellen und markiert Ausrüstung erst als gesammelt, wenn du die Vorlage von genau diesem Gegenstand erlernt hast."
 L.PRESET_CORE = "Kern Modus aktiviert die Sammelobjekte, die in den Kriegsmeute-Sammlungen des Spiels sichtbar sind."
@@ -1806,6 +1807,7 @@ localize(ObjectNames, {
 	[3646] = "Geldkassette von General Doppelzopf",
 	[3685] = "Silithid-Buckel",
 	[3737] = "Blubbernder Felsspalt",
+	[3743] = "Felsspaltenpflanze",
 	[3767] = "Drizzliks Kaufhaus",
 	[3768] = "Zerbrechlich - nicht fallen lassen",
 	[3972] = "GESUCHT",

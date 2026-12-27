@@ -940,6 +940,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "Activa esta opción si quieres que las venta
 L.PRECISION_SLIDER = "Nivel de precisión"
 L.PRECISION_SLIDER_TOOLTIP = "Usa esto para personalizar el nivel de precisión deseado en los cálculos de porcentajes.\n\nPor defecto: 2"
 L.PREREQUISITE_QUESTS = "Hay misiones previas que deben aceptarse o completarse antes de poder obtener esto:"
+L.PREREQUISITE_QUESTS_ANY = "Aún necesarias: %d cualesquiera de estas"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "El modo Cuenta|r permite el seguimiento de toda la cuenta y mostrará el progreso de todos tus personajes.|r"
 L.PRESET_COMP = "El modo Completista habilita las Fuentes y solo marca el equipo como recolectado cuando hayas aprendido la apariencia de ese elemento específico."
 L.PRESET_CORE = "El modo básico habilita los coleccionables visibles en el diario de colecciones del juego."
