@@ -1702,6 +1702,8 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				n(9816, {	-- Pyroguard Emberseer
 					-- #if BEFORE TBC
 					dungeonEncounterID = 3062,	-- Pyroguard Emberseer
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 276,	-- Pyroguard Emberseer
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
@@ -1745,6 +1747,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				}),
 				n(10264, {	-- Solakar Flamewreath
 					-- #if BEFORE 6.0.2
+					-- #if AFTER TBC
+					dungeonEncounterID = 277,	-- Solakar Flamewreath
+					-- #endif
 					description = "This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
@@ -1850,6 +1855,8 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				n(10429, {	-- Warchief Rend Blackhand
 					-- #if BEFORE TBC
 					dungeonEncounterID = 3063,	-- Warchief Rend Blackhand
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 278,	-- Warchief Rend Blackhand
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
@@ -1903,6 +1910,8 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				n(10430, {	-- The Beast
 					-- #if BEFORE TBC
 					dungeonEncounterID = 3068,	-- The Beast
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 279,	-- The Beast
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
@@ -2003,6 +2012,8 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				n(10363, {	-- General Drakkisath
 					-- #if BEFORE TBC
 					dungeonEncounterID = 3069,	-- General Drakkisath
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 280,	-- General Drakkisath
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {

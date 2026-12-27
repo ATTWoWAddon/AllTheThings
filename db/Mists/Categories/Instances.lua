@@ -3519,10 +3519,10 @@ o(19018,{
 s(117748,2143,{f=5,loc=47,lvl=22,q=1}),
 i(5500,{q=2}),
 i(5504,{q=1})})}),
-n(4887,{rwp=60002,g={
+n(4887,{dungeonEncounterID=219,rwp=60002,g={
 s(121634,6907,{b=1,f=6,loc=42,lvl=20,q=3}),
 s(121635,6908,{b=1,f=4,loc=45,lvl=20,q=3})}}),
-n(4831,{rwp=60002,g={
+n(4831,{dungeonEncounterID=220,rwp=60002,g={
 s(124102,11121,{b=1,f=25,lvl=20,q=3}),
 s(118473,3078,{b=1,f=32,lvl=20,q=3}),
 s(117073,888,{b=1,f=5,loc=44,lvl=20,q=3})}}),
@@ -3530,18 +3530,18 @@ o(177964,{description="In the water below the Twilight bridge.\n\nWARNING: Spawn
 i(16762,{q=1}),
 n(12876,{description="This boss can only be summoned by Horde players on the Amongst the Ruins quest.",g={
 i(16782,{b=1,lvl=21,q=2})}})}}),
-n(6243,{rwp=60002,g={
+n(6243,{dungeonEncounterID=221,rwp=60002,g={
 s(121633,6906,{b=1,f=6,loc=44,lvl=20,q=3}),
 i(1470,{f=113,q=1}),
 s(121632,6905,{b=1,f=22,lvl=20,q=3})}}),
-n(4830,{rwp=60002,g={
+n(4830,{dungeonEncounterID=224,rwp=60002,g={
 s(121631,6904,{b=1,f=20,lvl=20,q=3}),
 s(121629,6902,{b=1,f=5,loc=43,lvl=20,q=3}),
 s(121628,6901,{b=1,f=3,lvl=24,q=3})}}),
-n(4832,{rwp=60002,g={
+n(4832,{dungeonEncounterID=225,rwp=60002,g={
 s(117158,1155,{b=1,f=28,lvl=20,q=3}),
 s(121630,6903,{b=1,f=4,loc=46,lvl=20,q=3})}}),
-n(4829,{rwp=60002,g={
+n(4829,{dungeonEncounterID=226,rwp=60002,g={
 ach(632,{
 crit(3943,{achID=1283,awp=30002,id=6})}),
 gach(5041,{awp=40003}),
@@ -4472,7 +4472,7 @@ r(20030,{cr=10317,itemID=16247,learnedAt=295,q=2,requireSkill=333,rwp=60002}),
 i(24102,{c={4},cr=10318,f=200,lvl=60,phase=16,rwp=40001,u=2}),
 r(19100,{awp=50004,cr=10318,itemID=15774,learnedAt=300,q=2,requireSkill=165,rwp=60002}),
 s(125565,13260,{f=6,loc=47,lvl=55,q=3})}),
-n(9816,{rwp=60002,g={
+n(9816,{dungeonEncounterID=276,rwp=60002,g={
 i(21988,{phase=15,q=1,rwp=40003,u=2}),
 i(17322,{q=1,rwp=30008,u=2}),
 i(12929,{b=1,f=51,lvl=55,q=3}),
@@ -4482,7 +4482,7 @@ s(128381,16672,{f=6,loc=44,lvl=54,q=3,rwp=40003,u=2}),
 i(12926,{b=1,f=52,lvl=56,q=3}),
 i(23320,{c={7},f=200,lvl=60,phase=16,rwp=40001,u=2})}}),
 s(146105,13371,{b=1,description="Opening this will spawn 8 waves of drake adds in the Leeroy Jenkins room along with Solakar Flamewreath.",f=1,providers={{"o",175245}},q=3,rwp=60002}),
-n(10264,{description="This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",rwp=60002,g={
+n(10264,{description="This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",dungeonEncounterID=277,rwp=60002,g={
 r(23081,{itemID=18657,learnedAt=290,q=2,requireSkill=202}),
 s(128404,16695,{b=1,f=4,loc=41,lvl=55,q=3,rwp=40003,u=2}),
 s(124984,12603,{b=1,f=5,loc=42,lvl=55,q=3}),
@@ -4512,7 +4512,7 @@ s(132624,22225,{b=1,f=4,loc=40,lvl=55,phase=15,q=3}),
 s(125281,12952,{b=1,f=7,loc=40,lvl=55,q=3}),
 s(125289,12960,{b=1,f=5,loc=40,lvl=55,q=3}),
 s(128378,16669,{b=1,f=6,loc=41,lvl=55,q=3,rwp=40003,u=2})}}),
-n(10429,{rwp=60002,g={
+n(10429,{dungeonEncounterID=278,rwp=60002,g={
 i(12630,{q=1,rwp=40003,u=2}),
 s(124972,12583,{b=1,f=29,lvl=55,q=3}),
 s(125269,12940,{b=1,f=25,lvl=55,q=3}),
@@ -4527,7 +4527,7 @@ s(125264,12935,{b=1,f=7,loc=46,lvl=55,q=3}),
 s(129134,18102,{b=1,f=4,loc=47,lvl=55,q=3}),
 s(132646,22247,{b=1,f=4,loc=47,lvl=55,phase=15,q=3}),
 i(18103,{b=1,f=52,lvl=55,q=3})}}),
-n(10430,{rwp=60002,g={
+n(10430,{dungeonEncounterID=279,rwp=60002,g={
 i(24101,{c={11},f=200,lvl=60,phase=16,rwp=40001,u=2}),
 s(125066,12709,{b=1,f=20,lvl=55,q=3}),
 s(125298,12969,{b=1,f=24,lvl=55,q=3}),
@@ -4551,7 +4551,7 @@ s(132736,22337,{b=1,f=3,lvl=55,q=3,u=2}),
 s(132742,22343,{b=1,f=6,loc=44,lvl=55,q=3,u=2}),
 s(132741,22342,{b=1,f=4,loc=46,lvl=55,q=3,u=2}),
 i(22339,{b=1,f=52,lvl=55,q=3,u=2})}}),
-n(10363,{rwp=60002,g={
+n(10363,{dungeonEncounterID=280,rwp=60002,g={
 ach(1307),
 i(16663,{q=1,rwp=40003,u=2}),
 r(19054,{b=1,itemID=15730,learnedAt=300,q=3,requireSkill=165}),
@@ -5600,7 +5600,7 @@ s(123809,10583,{f=5,loc=42,lvl=40,q=3}),
 s(123810,10584,{f=7,loc=44,lvl=40,q=3}),
 s(123804,10578,{f=4,loc=47,lvl=40,q=3})}),
 n(7895,{description="This is a rare that is not always present.",maps={199},rwp=40003,u=2}),
-n(7355,{rwp=60002,g={
+n(7355,{dungeonEncounterID=434,rwp=60002,g={
 s(123975,10776,{b=1,f=3,lvl=40,q=3}),
 s(123974,10775,{b=1,f=7,loc=42,lvl=40,q=3}),
 s(123976,10777,{b=1,f=5,loc=44,lvl=40,q=3})}}),
@@ -5609,18 +5609,18 @@ s(123965,10766,{b=1,c={8},f=27,lvl=40,q=3}),
 s(123959,10760,{b=1,f=5,loc=44,lvl=40,q=3})}}),
 n(8696,{description="The only source of acquiring Goldthorn Tea.",rwp=60002,g={
 r(13028,{learnedAt=175,requireSkill=185})}}),
-n(7357,{rwp=60002,g={
+n(7357,{dungeonEncounterID=435,rwp=60002,g={
 s(123969,10770,{b=1,f=1,lvl=40,q=3}),
 i(10769,{b=1,f=51,lvl=40,q=3}),
 s(123970,10771,{b=1,f=4,loc=45,lvl=40,q=3})}}),
-n(8567,{rwp=60002,g={
+n(8567,{dungeonEncounterID=436,rwp=60002,g={
 s(123971,10772,{b=1,f=21,lvl=40,q=3}),
 s(123973,10774,{b=1,f=5,loc=41,lvl=40,q=3})}}),
 n(7354,{description="This is a rare spawn that is not always present.",rwp=60002,g={
 s(123957,10758,{b=1,f=26,lvl=40,q=3}),
 s(123966,10767,{b=1,f=8,lvl=40,q=3}),
 s(123967,10768,{b=1,f=6,loc=45,lvl=40,q=3})}}),
-n(7358,{rwp=60002,g={
+n(7358,{dungeonEncounterID=437,rwp=60002,g={
 ach(636,{
 crit(3947,{achID=1283,awp=30002,id=10})}),
 gach(5045,{awp=40003}),
@@ -5695,16 +5695,16 @@ s(117454,1727,{f=25,lvl=30,q=3}),
 s(116990,776,{f=20,lvl=30,q=3}),
 s(200844,3569,{cr=4517,f=4,loc=42,lvl=30,q=3,rwp=60002}),
 s(117625,1978,{f=5,loc=44,lvl=30,q=3})}),
-n(6168,{rwp=60002}),
-n(4424,{rwp=60002,g={
+n(6168,{dungeonEncounterID=438,rwp=60002}),
+n(4424,{dungeonEncounterID=439,rwp=60002,g={
 s(121479,6681,{b=1,f=20,lvl=30,q=3})}}),
-n(4428,{rwp=60002,g={
+n(4428,{dungeonEncounterID=440,rwp=60002,g={
 s(118260,2816,{b=1,f=23,lvl=30,q=3}),
 s(121482,6685,{b=1,f=4,loc=41,lvl=30,q=3}),
 s(200938,6682,{b=1,f=4,loc=42,lvl=30,q=3})}}),
 n(4438,{rwp=60002,g={
 s(121477,6679,{b=1,f=29,lvl=30,q=3})}}),
-n(4420,{rwp=60002,g={
+n(4420,{dungeonEncounterID=441,rwp=60002,g={
 s(121484,6687,{b=1,f=22,lvl=30,q=3}),
 s(121483,6686,{b=1,f=6,loc=40,lvl=30,q=3})}}),
 h(-46,{
@@ -5715,7 +5715,7 @@ n(4425,{rwp=60002,g={
 s(121493,6696,{b=1,f=32,lvl=30,q=3}),
 i(6695,{b=1,f=51,lvl=30,q=3}),
 s(121494,6697,{b=1,f=4,loc=41,lvl=30,q=3})}})}),
-n(4422,{rwp=60002,g={
+n(4422,{dungeonEncounterID=883,rwp=60002,g={
 s(121488,6691,{b=1,f=20,lvl=30,q=3}),
 s(121487,6690,{b=1,f=5,loc=46,lvl=30,q=3})}}),
 e(901,{dungeonEncounterID=443,journalEncounterID=442,npcID=4421,g={

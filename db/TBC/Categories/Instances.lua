@@ -3363,10 +3363,10 @@ o(19018,{
 s(117748,2143,{f=5,loc=47,lvl=22,q=1}),
 i(5500,{q=2}),
 i(5504,{q=1})})}),
-n(4887,{rwp=60002,g={
+n(4887,{dungeonEncounterID=219,rwp=60002,g={
 s(121634,6907,{b=1,f=6,loc=42,lvl=20,q=3}),
 s(121635,6908,{b=1,f=4,loc=45,lvl=20,q=3})}}),
-n(4831,{rwp=60002,g={
+n(4831,{dungeonEncounterID=220,rwp=60002,g={
 s(124102,11121,{b=1,f=25,lvl=21,q=3}),
 s(118473,3078,{b=1,f=32,lvl=21,q=3}),
 s(117073,888,{b=1,f=5,loc=44,lvl=22,q=3})}}),
@@ -3374,18 +3374,18 @@ o(177964,{description="In the water below the Twilight bridge.\n\nWARNING: Spawn
 i(16762,{q=1}),
 n(12876,{description="This boss can only be summoned by Horde players on the Amongst the Ruins quest.",g={
 i(16782,{b=1,lvl=21,q=2})}})}}),
-n(6243,{rwp=60002,g={
+n(6243,{dungeonEncounterID=221,rwp=60002,g={
 s(121633,6906,{b=1,f=6,loc=44,lvl=23,q=3}),
 i(1470,{f=113,q=1}),
 s(121632,6905,{b=1,f=22,lvl=22,q=3})}}),
-n(4830,{rwp=60002,g={
+n(4830,{dungeonEncounterID=224,rwp=60002,g={
 s(121631,6904,{b=1,f=20,lvl=23,q=3}),
 s(121629,6902,{b=1,f=5,loc=43,lvl=22,q=3}),
 s(121628,6901,{b=1,f=3,lvl=24,q=3})}}),
-n(4832,{rwp=60002,g={
+n(4832,{dungeonEncounterID=225,rwp=60002,g={
 s(117158,1155,{b=1,f=28,lvl=24,q=3}),
 s(121630,6903,{b=1,f=4,loc=46,lvl=23,q=3})}}),
-n(4829,{rwp=60002,g={
+n(4829,{dungeonEncounterID=226,rwp=60002,g={
 ach(632),
 s(121636,6909,{b=1,f=26,lvl=24,q=3}),
 s(121638,6911,{b=1,f=5,loc=45,lvl=24,q=3}),
@@ -4142,7 +4142,7 @@ i(12607,{crs={10442,10447,10814},q=3,rwp=60002}),
 r(20030,{cr=10317,itemID=16247,learnedAt=295,q=2,requireSkill=333,rwp=60002}),
 r(31016,{c={4},cr=10318,itemID=24102,lvl=60,phase=16,q=3,rank=9,rwp=40001}),
 s(125565,13260,{f=6,loc=47,lvl=56,q=3})}),
-n(9816,{rwp=60002,g={
+n(9816,{dungeonEncounterID=276,rwp=60002,g={
 i(21988,{phase=15,q=1,rwp=40003}),
 i(17322,{q=1,rwp=30008}),
 i(12929,{b=1,f=51,lvl=56,q=3}),
@@ -4152,7 +4152,7 @@ s(128381,16672,{f=6,loc=44,lvl=54,q=3,rwp=40003}),
 i(12926,{b=1,f=52,lvl=56,q=3}),
 r(29228,{c={7},itemID=23320,lvl=60,phase=16,q=3,rank=6,rwp=40001})}}),
 s(146105,13371,{b=1,description="Opening this will spawn 8 waves of drake adds in the Leeroy Jenkins room along with Solakar Flamewreath.",f=1,providers={{"o",175245}},q=2,rwp=60002}),
-n(10264,{description="This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",rwp=60002,g={
+n(10264,{description="This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",dungeonEncounterID=277,rwp=60002,g={
 r(23081,{itemID=18657,learnedAt=290,q=2,requireSkill=202}),
 s(128404,16695,{b=1,f=4,loc=41,lvl=55,q=3,rwp=40003}),
 s(124984,12603,{b=1,f=5,loc=42,lvl=56,q=3}),
@@ -4182,7 +4182,7 @@ s(132624,22225,{b=1,f=4,loc=40,lvl=55,phase=15,q=3}),
 s(125281,12952,{b=1,f=7,loc=40,lvl=55,q=3}),
 s(125289,12960,{b=1,f=5,loc=40,lvl=55,q=3}),
 s(128378,16669,{b=1,f=6,loc=41,lvl=55,q=3,rwp=40003})}}),
-n(10429,{rwp=60002,g={
+n(10429,{dungeonEncounterID=278,rwp=60002,g={
 i(12630,{q=1,rwp=40003}),
 s(124972,12583,{b=1,f=29,lvl=58,q=3}),
 s(125269,12940,{b=1,f=25,lvl=58,q=3}),
@@ -4197,7 +4197,7 @@ s(125264,12935,{b=1,f=7,loc=46,lvl=58,q=3}),
 s(129134,18102,{b=1,f=4,loc=47,lvl=58,q=3}),
 s(132646,22247,{b=1,f=4,loc=47,lvl=58,phase=15,q=3}),
 i(18103,{b=1,f=52,lvl=58,q=3})}}),
-n(10430,{rwp=60002,g={
+n(10430,{dungeonEncounterID=279,rwp=60002,g={
 r(31018,{c={11},itemID=24101,lvl=60,phase=16,q=3,rank=5,rwp=40001}),
 s(125066,12709,{b=1,f=20,lvl=58,q=3}),
 s(125298,12969,{b=1,f=24,lvl=58,q=3}),
@@ -4221,7 +4221,7 @@ s(132736,22337,{b=1,f=3,lvl=58,q=3}),
 s(132742,22343,{b=1,f=6,loc=44,lvl=58,q=3}),
 s(132741,22342,{b=1,f=4,loc=46,lvl=58,q=3}),
 i(22339,{b=1,f=52,lvl=58,q=3})}}),
-n(10363,{rwp=60002,g={
+n(10363,{dungeonEncounterID=280,rwp=60002,g={
 ach(1307),
 i(16663,{q=1,rwp=40003}),
 r(19054,{b=1,itemID=15730,learnedAt=300,q=3,requireSkill=165}),
@@ -4882,18 +4882,18 @@ s(127373,15449,{b=1,f=4,loc=46,q=2})}})}),
 h(-63,{
 i(14396,{crs={11322,11324},q=1,r=1}),
 i(14395,{crs={11322,11324},q=1,r=1})}),
-n(11517,{rwp=50004}),
-n(11520,{rwp=50004,g={
+n(11517,{dungeonEncounterID=430,rwp=50004}),
+n(11520,{dungeonEncounterID=431,rwp=50004,g={
 ach(629,{r=1}),
 i(14540,{q=1}),
 s(126204,14145,{b=1,f=25,lvl=13,q=3}),
 s(126208,14149,{b=1,f=3,lvl=13,q=3}),
 s(126207,14148,{b=1,f=4,loc=43,lvl=13,q=3})}}),
-n(11518,{rwp=50004,g={
+n(11518,{dungeonEncounterID=432,rwp=50004,g={
 s(126210,14151,{b=1,f=20,lvl=13,q=3}),
 s(126209,14150,{b=1,f=4,loc=42,lvl=13,q=3}),
 s(126206,14147,{b=1,f=6,loc=43,lvl=13,q=3})}}),
-n(11519,{rwp=50004})}}),
+n(11519,{dungeonEncounterID=433,rwp=50004})}}),
 inst(233,{coords=14130500009200,gameMapID=129,lore="Crafted from the same mighty vines as Razorfen Kraul, Razorfen Downs is the traditional capital city of the quillboar race. The sprawling, thorn-ridden labyrinth houses a veritable army of loyal quillboar as well as their high priests - the Death's Head tribe. Recently, however, a looming shadow has fallen over the crude den. Agents of the undead Scourge - led by the lich, Amnennar the Coldbringer - have taken control over the quillboar race and turned the maze of thorns into a bastion of undead might. Now the quillboar fight a desperate battle to reclaim their beloved city before Amnennar spreads his control across the Barrens.",lvl=35,mapID=300,savedInstanceID=129,zoneTextAreaID=722,g={
 h(-45,{
 q(6626,{coords=14130490009400,lvl=28,qg=12866,rwp=40003,g={
@@ -4930,7 +4930,7 @@ s(123809,10583,{f=5,loc=42,lvl=34,q=3}),
 s(123810,10584,{f=6,loc=44,lvl=31,q=3}),
 s(123804,10578,{f=4,loc=47,lvl=33,q=3})}),
 n(7895,{coords={14130462008740,14130480009040,14130486009560},description="This is a rare that is not always present.",rwp=40003}),
-n(7355,{rwp=60002,g={
+n(7355,{dungeonEncounterID=434,rwp=60002,g={
 s(123975,10776,{b=1,f=3,lvl=35,q=3}),
 s(123974,10775,{b=1,f=7,loc=42,lvl=40,q=3}),
 s(123976,10777,{b=1,f=5,loc=44,lvl=37,q=3})}}),
@@ -4939,18 +4939,18 @@ s(123965,10766,{b=1,c={8},f=27,lvl=35,q=3}),
 s(123959,10760,{b=1,f=5,loc=44,lvl=34,q=3})}}),
 n(8696,{description="The only source of acquiring Goldthorn Tea.",rwp=60002,g={
 r(13028,{learnedAt=175,requireSkill=185})}}),
-n(7357,{rwp=60002,g={
+n(7357,{dungeonEncounterID=435,rwp=60002,g={
 s(123969,10770,{b=1,f=1,lvl=36,q=3}),
 i(10769,{b=1,f=51,lvl=36,q=3}),
 s(123970,10771,{b=1,f=4,loc=45,lvl=36,q=3})}}),
-n(8567,{rwp=60002,g={
+n(8567,{dungeonEncounterID=436,rwp=60002,g={
 s(123971,10772,{b=1,f=21,lvl=36,q=3}),
 s(123973,10774,{b=1,f=5,loc=41,lvl=37,q=3})}}),
 n(7354,{description="This is a rare spawn that is not always present.",rwp=60002,g={
 s(123957,10758,{b=1,f=26,lvl=35,q=3}),
 s(123966,10767,{b=1,f=8,lvl=37,q=3}),
 s(123967,10768,{b=1,f=6,loc=45,lvl=37,q=3})}}),
-n(7358,{rwp=60002,g={
+n(7358,{dungeonEncounterID=437,rwp=60002,g={
 ach(636),
 i(10420,{q=1}),
 s(123960,10761,{b=1,f=20,lvl=37,q=3}),
@@ -5005,17 +5005,17 @@ s(117454,1727,{f=25,lvl=23,q=3}),
 s(116990,776,{f=20,lvl=26,q=3}),
 s(118870,3569,{cr=4517,f=4,loc=42,lvl=21,q=2,rwp=60002}),
 s(117625,1978,{f=5,loc=44,lvl=22,q=3})}),
-n(6168,{description="Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",rwp=60002,g={
+n(6168,{description="Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",dungeonEncounterID=438,rwp=60002,g={
 i(6841,{f=55,q=1,rwp=40003})}}),
-n(4424,{rwp=60002,g={
+n(4424,{dungeonEncounterID=439,rwp=60002,g={
 s(121479,6681,{b=1,f=20,lvl=27,q=3})}}),
-n(4428,{rwp=60002,g={
+n(4428,{dungeonEncounterID=440,rwp=60002,g={
 s(118260,2816,{b=1,f=23,lvl=27,q=3}),
 s(121482,6685,{b=1,f=4,loc=41,lvl=25,q=3}),
 s(121480,6682,{b=1,f=4,loc=42,lvl=26,q=3})}}),
 n(4438,{rwp=60002,g={
 s(121477,6679,{b=1,f=29,lvl=24,q=3})}}),
-n(4420,{rwp=60002,g={
+n(4420,{dungeonEncounterID=441,rwp=60002,g={
 s(121484,6687,{b=1,f=22,lvl=27,q=3}),
 s(121483,6686,{b=1,f=6,loc=40,lvl=27,q=3})}}),
 h(-46,{
@@ -5026,7 +5026,7 @@ n(4425,{rwp=60002,g={
 s(121493,6696,{b=1,f=32,lvl=27,q=3}),
 i(6695,{b=1,f=51,lvl=27,q=3}),
 s(121494,6697,{b=1,f=4,loc=41,lvl=27,q=3})}})}),
-n(4422,{rwp=60002,g={
+n(4422,{dungeonEncounterID=883,rwp=60002,g={
 s(121488,6691,{b=1,f=20,lvl=30,q=3}),
 s(121487,6690,{b=1,f=5,loc=46,lvl=29,q=3})}}),
 e(901,{dungeonEncounterID=443,npcID=4421,g={
@@ -5442,12 +5442,12 @@ s(117872,2292,{crs={2529,3859,3863,3873,3877},f=4,loc=42,lvl=20,q=3}),
 s(117252,1318,{f=22,lvl=18,q=3}),
 s(117357,1482,{f=25,lvl=19,q=3}),
 s(117359,1484,{f=28,lvl=17,q=3})}),
-n(3914,{rwp=40003,g={
+n(3914,{dungeonEncounterID=464,rwp=40003,g={
 s(120310,5254,{b=1,f=5,loc=41,lvl=15,q=3})}}),
 n(3864,{
 s(121153,6341,{b=1,f=1,lvl=14,q=3}),
 i(932,{f=113,q=1})}),
-n(3886,{rwp=40003,g={
+n(3886,{dungeonEncounterID=465,rwp=40003,g={
 s(117235,1292,{b=1,f=21,lvl=20,q=3}),
 s(121434,6633,{b=1,f=25,lvl=18,q=3}),
 s(121039,6226,{b=1,f=4,loc=42,lvl=18,q=3})}}),
@@ -5462,18 +5462,18 @@ h(-46,{
 n(3872,{description="Can be found in place of a Tormented Officer patrolling the outdoor wall section just after the boss Commander Springvale.",g={
 s(121441,6641,{b=1,f=26,lvl=20,q=3}),
 s(121442,6642,{b=1,f=6,loc=42,lvl=20,q=3})}})}),
-n(4279,{rwp=40003,g={
+n(4279,{dungeonEncounterID=468,rwp=40003,g={
 s(121130,6318,{b=1,f=28,lvl=21,q=3}),
 s(121131,6319,{b=1,f=5,loc=45,lvl=19,q=3})}}),
-n(4274,{rwp=40003,g={
+n(4274,{dungeonEncounterID=469,rwp=40003,g={
 s(118569,3230,{b=1,f=5,loc=43,lvl=20,q=3}),
 s(121152,6340,{b=1,f=3,lvl=20,q=3})}}),
 n(4627,{rwp=40003,g={
 s(120850,5943,{b=1,f=6,loc=43,lvl=20,q=3})}}),
-n(3927,{rwp=40003,g={
+n(3927,{dungeonEncounterID=470,rwp=40003,g={
 s(119038,3748,{b=1,f=4,loc=41,lvl=23,q=3}),
 s(121126,6314,{b=1,f=3,lvl=20,q=3})}}),
-n(4275,{rwp=40003,g={
+n(4275,{dungeonEncounterID=471,rwp=40003,g={
 ach(631,{r=1}),
 i(5442,{q=1}),
 s(121034,6220,{b=1,f=20,lvl=20,q=3}),
@@ -5821,28 +5821,28 @@ s(117596,1934,{cr=636,f=5,loc=46,lvl=15,q=2,rwp=40003}),
 s(117589,1926,{cr=824,f=23,lvl=10,q=2}),
 s(117606,1945,{cr=641,f=5,loc=44,lvl=13,q=2,rwp=40003}),
 r(6703,{cr=657,itemID=5787,learnedAt=95,q=1,requireSkill=165})}),
-n(644,{rwp=40003,g={
+n(644,{dungeonEncounterID=161,rwp=40003,g={
 s(120250,5187,{b=1,f=24,lvl=15,q=3}),
 s(117063,872,{b=1,f=22,lvl=16,q=3})}}),
 n(642,{rwp=40003,g={
 i(7365,{q=1}),
 s(117772,2169,{b=1,f=20,lvl=16,q=3}),
 s(117599,1937,{b=1,f=25,lvl=16,q=3})}}),
-n(643,{rwp=40003,g={
+n(643,{dungeonEncounterID=162,rwp=40003,g={
 s(120257,5194,{b=1,f=22,lvl=18,q=3}),
 s(120258,5195,{b=1,f=4,loc=44,lvl=17,q=3})}}),
-n(1763,{rwp=40003,g={
+n(1763,{dungeonEncounterID=163,rwp=40003,g={
 s(120262,5199,{b=1,f=5,loc=46,lvl=16,q=3}),
 i(1156,{b=1,f=52,lvl=17,q=3})}}),
-n(646,{rwp=40003,g={
+n(646,{dungeonEncounterID=164,rwp=40003,g={
 s(121804,7230,{b=1,f=24,lvl=18,q=3}),
 s(120259,5196,{b=1,f=21,lvl=17,q=3}),
 s(120255,5192,{b=1,f=25,lvl=17,q=3})}}),
-n(647,{rwp=40003,g={
+n(647,{dungeonEncounterID=166,rwp=40003,g={
 s(120264,5201,{b=1,f=28,lvl=18,q=3}),
 s(120263,5200,{b=1,f=29,lvl=20,q=3}),
 s(123696,10403,{f=5,loc=45,lvl=17,q=3})}}),
-n(639,{rwp=40003,g={
+n(639,{dungeonEncounterID=167,rwp=40003,g={
 ach(628,{r=2}),
 i(2874,{b=1,lvl=16,q=1}),
 i(3637,{q=1}),
@@ -5850,7 +5850,7 @@ s(120254,5191,{b=1,f=25,lvl=19,q=3}),
 s(120256,5193,{b=1,f=3,lvl=20,q=3}),
 s(120265,5202,{b=1,f=4,loc=42,lvl=19,q=3}),
 s(123692,10399,{b=1,f=5,loc=42,lvl=19,q=3})}}),
-n(645,{rwp=40003,g={
+n(645,{dungeonEncounterID=165,rwp=40003,g={
 p(44,{itemID=8490,petTypeID=8,q=1,spellID=10677}),
 s(120261,5198,{b=1,f=27,lvl=17,q=3}),
 s(120260,5197,{b=1,f=23,lvl=16,q=3})}})}}),

@@ -427,6 +427,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(11517, {	-- Oggleflint <Ragefire Chieftain>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2732,	-- Oggleflint
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 430,	-- Oggleflint
 				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
@@ -438,6 +440,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(11520, {	-- Taragaman the Hungerer
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2733,	-- Taragaman the Hungerer
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 431,	-- Taragaman the Hungerer
 				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
@@ -460,6 +464,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(11518, {	-- Jergosh the Invoker
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2734,	-- Jergosh the Invoker
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 432,	-- Jergosh the Invoker
 				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
@@ -471,6 +477,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(11519, {	-- Bazzalan
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2735,	-- Bazzalan
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 433,	-- Bazzalan
 				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {

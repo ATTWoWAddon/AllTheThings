@@ -1898,7 +1898,7 @@ s(164853,22208,{b=1,f=24,lvl=53}),
 i(22400,{b=1,f=54,lvl=52,spellID=27850}),
 s(160416,11935,{f=1}),
 i(22395,{b=1,f=54,lvl=52,spellID=27859})}}),
-n(8929,{description="In order to be eligible for this loot, you need to have completed The Fate of the Kingdom or The Royal Rescue.",sourceQuests={4003,4362},g={
+n(8929,{description="In order to be eligible for this loot, you need to have completed The Fate of the Kingdom or The Royal Rescue.",dungeonEncounterID=2789,sourceQuests={4003,4362},g={
 s(160558,12557,{f=7,loc=41}),
 s(160555,12554,{f=4,loc=44}),
 s(160557,12556,{f=4,loc=47,spellID=1300925}),
@@ -2619,7 +2619,7 @@ r(22902,{cr=11457,itemID=18487,learnedAt=275,requireSkill=197,skillID=2948}),
 s(163448,18295,{cr=13196,f=4,loc=47}),
 i(18603,{c={9},crs={11451,11452,11453,11454,11455,11456,11457}}),
 s(163450,18298,{crs={11451,11452,11454,11455,11456,11457},f=5,loc=46})}),
-n(14354,{description="Talk to him and then chase him. Eventually he will go up a ramp and become killable.",g={
+n(14354,{description="Talk to him and then chase him. Eventually he will go up a ramp and become killable.",dungeonEncounterID=2792,g={
 i(18249,{b=1,description="This key is required to enter the Gordok Commons and Capital Gardens.",spellID=3366}),
 r(22761,{b=1,itemID=18267,learnedAt=275,requireSkill=185,skillID=2939}),
 i(18261),
@@ -2788,10 +2788,10 @@ s(163495,18374,{f=5,loc=41}),
 s(163486,18351,{f=7,loc=43,spellID=1292692}),
 i(18371,{f=53,spellID=1302205})}}),
 h(-46,{
-n(11467,{
+n(11467,{dungeonEncounterID=2794,g={
 s(163507,18387,{f=4,loc=44}),
 i(18345,{f=52,spellID=19786}),
-s(163481,18346,{f=4,loc=46})})}),
+s(163481,18346,{f=4,loc=46})}})}),
 e(407,{dungeonEncounterID=347,npcID=11488,g={
 s(163503,18383,{f=7,loc=44,spellID=1302248}),
 s(163484,18349,{f=6,loc=44}),
@@ -2817,7 +2817,7 @@ s(163505,18385,{f=4,loc=42}),
 i(18370,{f=53,spellID=1302264}),
 i(285949,{awp=16001}),
 crit(546,{achID=62033,awp=16001,id=16})}}),
-n(14506,{cost={{"i",18663,1},{"i",18629,1},{"i",18670,1}},description="|cff3399ffSTEP 1:|r Find a Warlock that is on or has completed Dreadsteed of Xoroth.\n|cff3399ffSTEP 2:|r Warlock buys Xorothian Glyphs, Black Lodestone & J'eevee's Jar from Gorzeeki Wildeyes. (Burning Steppes - 12.4, 31.6)\n|cff3399ffSTEP 3:|r Kill Immol'thar.\n|cff3399ffSTEP 4:|r Warlock uses J'eevee's Jar while standing on platform summoning Wheel of the Black March, Doomsday Candle, & Bell of Dethmoora.\n|cff3399ffSTEP 5:|r Kill stuff & use Black Lodestone to keep 3 artifacts active, this requires soul shards to do.\n|cff3399ffSTEP 6:|r Once creatures stop spawning, use Xorothian Glyphs to summon the dreadsteed.\n|cff3399ffSTEP 7:|r Kill Lord Hel'nurath & collect loot.",sourceQuest=7631,g={
+n(14506,{cost={{"i",18663,1},{"i",18629,1},{"i",18670,1}},description="|cff3399ffSTEP 1:|r Find a Warlock that is on or has completed Dreadsteed of Xoroth.\n|cff3399ffSTEP 2:|r Warlock buys Xorothian Glyphs, Black Lodestone & J'eevee's Jar from Gorzeeki Wildeyes. (Burning Steppes - 12.4, 31.6)\n|cff3399ffSTEP 3:|r Kill Immol'thar.\n|cff3399ffSTEP 4:|r Warlock uses J'eevee's Jar while standing on platform summoning Wheel of the Black March, Doomsday Candle, & Bell of Dethmoora.\n|cff3399ffSTEP 5:|r Kill stuff & use Black Lodestone to keep 3 artifacts active, this requires soul shards to do.\n|cff3399ffSTEP 6:|r Once creatures stop spawning, use Xorothian Glyphs to summon the dreadsteed.\n|cff3399ffSTEP 7:|r Kill Lord Hel'nurath & collect loot.",dungeonEncounterID=2793,sourceQuest=7631,g={
 s(163679,18757,{f=4,loc=41}),
 s(163678,18756,{f=8}),
 s(163676,18754,{f=7,loc=43}),
@@ -3962,7 +3962,7 @@ s(163636,18694,{f=6,loc=47}),
 r(1263078,{awp=16001,itemID=273112,learnedAt=300,requireSkill=171,skillID=2937}),
 i(273125,{awp=16001}),
 i(285960,{awp=16001})}}),
-n(16118,{attunement={{"i",22057}},cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",g={
+n(16118,{attunement={{"i",22057}},cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",dungeonEncounterID=3055,g={
 s(164907,22332,{b=1,f=25,lvl=57,spellID=1302108}),
 s(164908,22333,{b=1,f=24,lvl=57}),
 s(164891,22303,{b=1,c={5,8,9},f=4,loc=46,lvl=57}),
@@ -4205,10 +4205,10 @@ r(19103,{cr=10425,itemID=15777,learnedAt=285,requireSkill=165,skillID=2945}),
 r(23082,{cr=10426,itemID=18658,learnedAt=300,requireSkill=202,skillID=2941}),
 r(19819,{cr=10426,itemID=16052,learnedAt=290,requireSkill=202,skillID=2941})}),
 h(-46,{
-n(10393,{
+n(10393,{dungeonEncounterID=2799,g={
 s(160975,13396,{f=27}),
 s(160973,13394,{f=7,loc=42}),
-s(160974,13395,{f=5,loc=44})})}),
+s(160974,13395,{f=5,loc=44})}})}),
 n(11058,{description="In order to summon this boss, one of your party members must be on the quest.",g={
 i(13172),
 i(276396,{awp=16001,b=1,f=52,lvl=54}),
@@ -4253,7 +4253,7 @@ i(12845,{description="Located in Malor's Strongbox. Can be turned in to Aurius o
 s(309666,276397,{awp=16001,b=1,f=24,lvl=55}),
 s(309668,276399,{awp=16001,b=1,f=7,loc=42,lvl=55}),
 s(309667,276398,{awp=16001,b=1,f=23,lvl=55})}}),
-n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",providers={{"o",176325}},g={
+n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",dungeonEncounterID=2796,providers={{"o",176325}},g={
 i(18781,{lvl=50,spellID=23232}),
 i(13351),
 s(309685,276419,{awp=16001,b=1,f=23,lvl=55}),
@@ -4313,10 +4313,10 @@ r(20033,{cr=10398,itemID=16248,learnedAt=295,requireSkill=333,skillID=2940}),
 r(19092,{cr=10406,itemID=15768,learnedAt=275,requireSkill=165,skillID=2945}),
 s(163025,16710,{cr=10405,f=5,loc=43,lvl=52})}),
 h(-46,{
-n(10809,{
+n(10809,{dungeonEncounterID=2800,g={
 s(160978,13399,{f=34}),
 s(160976,13397,{f=3}),
-s(161194,13954,{f=5,loc=47})})}),
+s(161194,13954,{f=5,loc=47})}})}),
 e(452,{dungeonEncounterID=480,npcID=10437,g={
 i(13176,{description="Located in the Ziggurat behind the boss.",providers={{"o",176249}}}),
 s(163667,18738,{f=33}),
@@ -4329,7 +4329,7 @@ s(161003,13531,{f=5,loc=46}),
 s(162990,16675,{b=1,f=6,loc=47,lvl=54}),
 s(161002,13530,{f=4,loc=47}),
 i(13508,{f=55,spellID=126})}}),
-n(11121,{description="Found outside of Baroness Anastari's ziggurat.",providers={{"o",176325}},g={
+n(11121,{description="Found outside of Baroness Anastari's ziggurat.",dungeonEncounterID=2795,providers={{"o",176325}},g={
 i(18783,{lvl=50,spellID=23233}),
 i(13350),
 s(309688,276434,{awp=16001,b=1,f=6,loc=40,lvl=55}),

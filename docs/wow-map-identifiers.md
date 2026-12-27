@@ -1452,7 +1452,7 @@ used above.
 [de-gekkan-c]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=3376
 [de-first-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1269
 [de-second-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1268
-[deadmines-heroic-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Deadmines.lua#L814-L911
+[deadmines-heroic-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Deadmines.lua#L828-L925
 [je-glubtok-old]: https://wago.tools/db2/JournalEncounter?build=11.0.2.56819&filter%5BID%5D=89
 [je-glubtok-normal]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=89
 [je-glubtok-heroic]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=2624

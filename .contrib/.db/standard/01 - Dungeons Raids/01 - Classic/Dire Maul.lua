@@ -1232,6 +1232,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						}),
 					}),
 					n(14354, {	-- Pusillin
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2792,	-- Pusillin
+						-- #endif
 						description = "Talk to him and then chase him. Eventually he will go up a ramp and become killable.",
 						groups = {
 							i(18249, {	-- Crescent Key
@@ -1763,9 +1766,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					}),
 					n(RARES, {
 						n(11467, {	-- Tsu'zee
-							i(18387),	-- Brightspark Gloves
-							i(18346),	-- Threadbare Trousers
-							i(18345),	-- Murmuring Ring
+							-- #if BEFORE TBC
+							dungeonEncounterID = 2794,	-- Tsu'zee
+							-- #endif
+							groups = {
+								i(18387),	-- Brightspark Gloves
+								i(18346),	-- Threadbare Trousers
+								i(18345),	-- Murmuring Ring
+							},
 						}),
 					}),
 					e(407, {	-- Illyanna Ravenoak

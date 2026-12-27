@@ -1313,6 +1313,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			n(8929, {	-- Princess Moira Bronzebeard <Princess of Ironforge> / Thaurissan High Priest
+				dungeonEncounterID = 2789,	-- Princess Moira Bronzebeard
 				description = "In order to be eligible for this loot, you need to have completed The Fate of the Kingdom or The Royal Rescue.",
 				sourceQuests = {
 					4362,	-- The Fate of the Kingdom

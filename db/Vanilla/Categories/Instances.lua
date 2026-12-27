@@ -3754,7 +3754,7 @@ s(160321,11746,{b=1,f=7,loc=40,lvl=51,q=3}),
 s(164881,22275,{b=1,f=5,loc=47,lvl=52,q=3}),
 i(22400,{b=1,f=54,lvl=52,phase=15,q=3,rwp=50004}),
 i(22395,{b=1,f=54,lvl=52,phase=15,q=3,rwp=50004})}}),
-n(8929,{description="In order to be eligible for this loot, you need to have completed The Princess's Surprise or The Princess Saved?. Those quests were removed in 4.0.3, but characters who completed them before then still receive this loot.",sourceQuests={4004,4363},g={
+n(8929,{description="In order to be eligible for this loot, you need to have completed The Princess's Surprise or The Princess Saved?. Those quests were removed in 4.0.3, but characters who completed them before then still receive this loot.",dungeonEncounterID=2789,sourceQuests={4004,4363},g={
 s(160558,12557,{b=1,f=7,loc=41,lvl=54,OnUpdate=function(t)if _.IsQuestFlaggedCompleted(4363)or _.IsQuestFlaggedCompleted(4004)then	t.u=nil t.rwp=nil end	end,q=3,rwp=40003}),
 s(160555,12554,{b=1,f=4,loc=44,lvl=54,OnUpdate=function(t)if _.IsQuestFlaggedCompleted(4363)or _.IsQuestFlaggedCompleted(4004)then	t.u=nil t.rwp=nil end	end,q=3,rwp=40003}),
 s(160557,12556,{b=1,f=4,loc=47,lvl=54,OnUpdate=function(t)if _.IsQuestFlaggedCompleted(4363)or _.IsQuestFlaggedCompleted(4004)then	t.u=nil t.rwp=nil end	end,q=3,rwp=40003}),
@@ -4341,7 +4341,7 @@ s(163449,18296,{crs={11451,11452,11454,11455,11456,11457},f=6,loc=43,lvl=51,q=3}
 s(163448,18295,{cr=13196,f=4,loc=47,lvl=50,q=3}),
 i(18603,{c={9},crs={11451,11452,11453,11454,11455,11456,11457},q=1,rwp=40003}),
 s(163450,18298,{crs={11451,11452,11454,11455,11456,11457},f=5,loc=46,lvl=51,q=3})}),
-n(14354,{description="Talk to him and then chase him. Eventually he will go up a ramp and become killable.",g={
+n(14354,{description="Talk to him and then chase him. Eventually he will go up a ramp and become killable.",dungeonEncounterID=2792,g={
 i(18249,{b=1,description="This key is required to enter the Gordok Commons and Capital Gardens.",q=1}),
 r(22761,{b=1,itemID=18267,learnedAt=275,q=2,requireSkill=185}),
 i(18255,{f=55,lvl=45,q=1})}}),
@@ -4503,10 +4503,10 @@ s(163485,18350,{b=1,f=3,lvl=56,q=2}),
 s(163486,18351,{b=1,f=7,loc=43,lvl=56,q=2}),
 i(18371,{b=1,f=53,lvl=56,q=3})}}),
 h(-46,{
-n(11467,{
+n(11467,{dungeonEncounterID=2794,g={
 s(163507,18387,{b=1,f=4,loc=44,lvl=55,q=3}),
 s(163481,18346,{b=1,f=4,loc=46,lvl=55,q=2}),
-i(18345,{b=1,f=52,lvl=55,q=2})})}),
+i(18345,{b=1,f=52,lvl=55,q=2})}})}),
 e(407,{dungeonEncounterID=347,npcID=11488,g={
 s(163482,18347,{b=1,f=21,lvl=56,q=2}),
 s(163503,18383,{b=1,f=7,loc=44,lvl=56,q=3}),
@@ -5524,10 +5524,10 @@ r(19103,{cr=10425,itemID=15777,learnedAt=300,q=2,requireSkill=165,rwp=40003}),
 r(23082,{cr=10426,itemID=18658,learnedAt=300,q=2,requireSkill=202}),
 r(19819,{cr=10426,itemID=16052,learnedAt=290,q=2,requireSkill=202})}),
 h(-46,{
-n(10393,{
+n(10393,{dungeonEncounterID=2799,g={
 s(160975,13396,{b=1,f=27,lvl=52,q=3}),
 s(160973,13394,{b=1,f=7,loc=42,lvl=54,q=3}),
-s(160974,13395,{b=1,f=5,loc=44,lvl=54,q=3})})}),
+s(160974,13395,{b=1,f=5,loc=44,lvl=54,q=3})}})}),
 n(11058,{description="In order to summon this boss, one of your party members must be on the quest.",g={
 i(13172,{q=1})}}),
 n(11082,{description="Drops 3 random keys used to open postboxes found throughout Stratholme. All 3 of the postboxes must be opened to spawn the Postmaster.",rwp=40003,g={
@@ -5564,7 +5564,7 @@ s(160982,13403,{b=1,f=4,loc=45,lvl=54,q=3}),
 s(160981,13402,{b=1,f=6,loc=47,lvl=54,q=3})}}),
 n(11032,{dungeonEncounterID=476,g={
 i(12845,{description="Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",providers={{"o",176112}},q=1,rwp=40003})}}),
-n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",providers={{"o",176325}},g={
+n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",dungeonEncounterID=2796,providers={{"o",176325}},g={
 i(18781,{lvl=50,q=3,rwp=40003}),
 i(13351,{q=1,rwp=40003}),
 r(16983,{description="You must be a Blacksmith in order to loot this from the Plans on the floor.",itemID=12827,learnedAt=285,q=2,requireSkill=17040,rwp=20001})}}),
@@ -5620,10 +5620,10 @@ r(20033,{cr=10398,itemID=16248,learnedAt=295,q=2,requireSkill=333}),
 r(19092,{cr=10406,itemID=15768,learnedAt=300,q=2,requireSkill=165,rwp=20005}),
 s(163025,16710,{cr=10405,f=5,loc=43,lvl=52,q=3,rwp=40003})}),
 h(-46,{
-n(10809,{
+n(10809,{dungeonEncounterID=2800,g={
 s(160978,13399,{b=1,f=34,lvl=54,q=3}),
 s(160976,13397,{b=1,f=3,lvl=56,q=3}),
-s(161194,13954,{b=1,f=5,loc=47,lvl=56,q=3})})}),
+s(161194,13954,{b=1,f=5,loc=47,lvl=56,q=3})}})}),
 e(452,{dungeonEncounterID=480,npcID=10437,g={
 i(13176,{description="Located in the Ziggurat behind the boss.",providers={{"o",176249}},q=1}),
 s(163667,18738,{b=1,f=33,lvl=56,q=3}),
@@ -5636,7 +5636,7 @@ s(161003,13531,{b=1,f=5,loc=46,lvl=56,q=2}),
 s(162990,16675,{b=1,f=6,loc=47,lvl=54,q=3,rwp=40003}),
 s(161002,13530,{b=1,f=4,loc=47,lvl=56,q=2}),
 i(13508,{b=1,f=55,lvl=55,q=2})}}),
-n(11121,{description="Found outside of Baroness Anastari's ziggurat.",providers={{"o",176325}},g={
+n(11121,{description="Found outside of Baroness Anastari's ziggurat.",dungeonEncounterID=2795,providers={{"o",176325}},g={
 i(18783,{lvl=50,q=3,rwp=40001}),
 i(13350,{q=1,rwp=40003}),
 r(16985,{description="You must be a Blacksmith in order to loot this from the Plans on the floor. This will despawn once a player interacts with it.",itemID=12830,learnedAt=290,q=1,requireSkill=17039,rwp=20001})}}),

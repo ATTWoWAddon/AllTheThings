@@ -475,6 +475,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4887, {	-- Ghamoo-ra
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 219,	-- Ghamoo-ra
+				-- #endif
 				groups = {
 					i(6907),	-- Tortoise Armor
 					i(6908),	-- Ghamoo-ra's Bind
@@ -484,6 +487,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4831, {	-- Lady Sarevess
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 220,	-- Lady Sarevess
+				-- #endif
 				groups = {
 					i(11121),	-- Darkwater Talwar
 					i(3078),	-- Naga Heartpiercer
@@ -515,6 +521,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(6243, {	-- Gelihast
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 221,	-- Gelihast
+				-- #endif
 				groups = {
 					i(6906),	-- Algae Fists
 					i(1470),	-- Murloc Skin Bag
@@ -525,6 +534,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4830, {	-- Old Serra'kis
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 224,	-- Old Serra'kis
+				-- #endif
 				groups = {
 					i(6904),	-- Bite of Serra'kis
 					i(6902),	-- Bands of Serra'kis
@@ -535,6 +547,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4832, {	-- Twilight Lord Kelris
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 225,	-- Twilight Lord Kelris
+				-- #endif
 				groups = {
 					i(1155),	-- Rod of the Sleepwalker
 					i(6903),	-- Gaze Dreamer Pants
@@ -544,6 +559,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4829, {	-- Aku'mai
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 226,	-- Aku'mai
+				-- #endif
 				groups = {
 					ach(632),	-- Blackfathom Deeps
 					ach(5041, {	-- Blackfathom Deeps Guild Run

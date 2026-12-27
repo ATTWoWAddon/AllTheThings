@@ -1898,6 +1898,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(3914, {	-- Rethilgore <The Cell Keeper>
 					-- #if BEFORE TBC
 					dungeonEncounterID = 2748,	-- Rethilgore
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 464,	-- Rethilgore
 					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
@@ -1924,6 +1926,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(3886, {	-- Razorclaw the Butcher
 					-- #if BEFORE TBC
 					dungeonEncounterID = 2749,	-- Razorclaw the Butcher
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 465,	-- Razorclaw the Butcher
 					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
@@ -2041,6 +2045,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(4279, {	-- Odo the Blindwatcher
 					-- #if BEFORE TBC
 					dungeonEncounterID = 2752,	-- Odo the Blindwatcher
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 468,	-- Odo the Blindwatcher
 					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
@@ -2075,6 +2081,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(4274, {	-- Fenrus the Devourer
 					-- #if BEFORE TBC
 					dungeonEncounterID = 2753,	-- Fenrus the Devourer
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 469,	-- Fenrus the Devourer
 					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
@@ -2091,6 +2099,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(3927, {	-- Wolf Master Nandos
 					-- #if BEFORE TBC
 					dungeonEncounterID = 2754,	-- Wolf Master Nandos
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 470,	-- Wolf Master Nandos
 					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					-- #if BEFORE 4.0.3
@@ -2103,6 +2113,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(4275, {	-- Archmage Arugal
 					-- #if BEFORE TBC
 					dungeonEncounterID = 2755,	-- Archmage Arugal
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 471,	-- Archmage Arugal
 					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {

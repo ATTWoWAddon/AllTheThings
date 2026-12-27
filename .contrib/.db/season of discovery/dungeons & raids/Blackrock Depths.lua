@@ -1736,6 +1736,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			n(8929, {	-- Princess Moira Bronzebeard <Princess of Ironforge> / Thaurissan High Priest
+				dungeonEncounterID = 2789,	-- Princess Moira Bronzebeard
 				description = "In order to be eligible for this loot, you need to have completed The Princess's Surprise or The Princess Saved?. Those quests were removed in 4.0.3, but characters who completed them before then still receive this loot.",
 				sourceQuests = {
 					4363,	-- The Princess's Surprise

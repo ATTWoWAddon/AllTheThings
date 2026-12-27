@@ -328,6 +328,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(6168, {	-- Roogug
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2773,	-- Roogug
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 438,	-- Roogug
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 4.0.3
@@ -342,6 +344,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4424, {	-- Aggem Thorncurse <Death's Head Prophet>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2774,	-- Aggem Thorncurse
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 439,	-- Aggem Thorncurse
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -351,6 +355,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4428, {	-- Death Speaker Jargba <Death's Head Captain>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2775,	-- Death Speaker Jargba
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 440,	-- Death Speaker Jargba
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -403,6 +409,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4420, {	-- Overlord Ramtusk
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2776,	-- Overlord Ramtusk
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 441,	-- Overlord Ramtusk
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -452,6 +460,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4422, {	-- Agathelos the Raging
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2777,	-- Agathelos the Raging
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 883,	-- Agathelos the Raging
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {

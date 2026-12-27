@@ -459,9 +459,12 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10393, {	-- Skul
-						i(13396),	-- Skul's Ghastly Touch
-						i(13394),	-- Skul's Cold Embrace
-						i(13395),	-- Skul's Fingerbone Claws
+						dungeonEncounterID = 2799,	-- Skul
+						groups = {
+							i(13396),	-- Skul's Ghastly Touch
+							i(13394),	-- Skul's Cold Embrace
+							i(13395),	-- Skul's Fingerbone Claws
+						},
 					}),
 				}),
 				n(11058, {	-- Fras Siabi / Ezra Grimm
@@ -568,6 +571,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11120, {	-- Crimson Hammersmith
+					dungeonEncounterID = 2796,	-- Crimson Hammersmith
 					description = "Found in the Hoard on the way to Cannon Master Willey.",
 					provider = { "o", 176325 },	-- Blacksmithing Plans
 					groups = {
@@ -702,9 +706,12 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10809, {	-- Stonespine
-						i(13399),	-- Gargoyle Shredder Talons
-						i(13397),	-- Stoneskin Gargoyle Cape
-						i(13954),	-- Verdant Footpads
+						dungeonEncounterID = 2800,	-- Stonespine
+						groups = {
+							i(13399),	-- Gargoyle Shredder Talons
+							i(13397),	-- Stoneskin Gargoyle Cape
+							i(13954),	-- Verdant Footpads
+						},
 					}),
 				}),
 				e(452, {	-- Nerub'enkan
@@ -728,6 +735,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11121, {	-- Black Guard Swordsmith
+					dungeonEncounterID = 2795,	-- Black Guard Swordsmith
 					description = "Found outside of Baroness Anastari's ziggurat.",
 					provider = { "o", 176325 },	-- Blacksmithing Plans
 					groups = {

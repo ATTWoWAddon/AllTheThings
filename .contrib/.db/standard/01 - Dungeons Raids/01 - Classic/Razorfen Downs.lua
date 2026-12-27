@@ -313,6 +313,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(7355, {	-- Tuten'kash
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2780,	-- Tuten'kash
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 434,	-- Tuten'kash
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -395,6 +397,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(7357, {	-- Mordresh Fire Eye
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2782,	-- Mordresh Fire Eye
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 435,	-- Mordresh Fire Eye
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -436,6 +440,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(8567, {	-- Glutton
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2784,	-- Glutton
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 436,	-- Glutton
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -458,6 +464,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(7358, {	-- Amnennar the Coldbringer
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2785,	-- Amnennar the Coldbringer
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 437,	-- Amnennar the Coldbringer
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {

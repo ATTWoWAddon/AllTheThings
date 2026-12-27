@@ -887,6 +887,7 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 					}),
 				}),
 				n(14354, {	-- Pusillin
+					dungeonEncounterID = 2792,	-- Pusillin
 					description = "Talk to him and then chase him. Eventually he will go up a ramp and become killable.",
 					groups = {
 						i(18249, {	-- Crescent Key
@@ -1440,14 +1441,17 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				}),
 				n(RARES, {
 					n(11467, {	-- Tsu'zee
-						applyclassicphase(SOD_PHASE_FOUR, i(228061, {	-- Brightspark Gloves
-							timeline = { ADDED_1_15_3 },
-						})),
-						i(18387, {	-- Brightspark Gloves
-							timeline = { REMOVED_1_15_3 },
-						}),
-						i(18346),	-- Threadbare Trousers
-						i(18345),	-- Murmuring Ring
+						dungeonEncounterID = 2794,	-- Tsu'zee
+						groups = {
+							applyclassicphase(SOD_PHASE_FOUR, i(228061, {	-- Brightspark Gloves
+								timeline = { ADDED_1_15_3 },
+							})),
+							i(18387, {	-- Brightspark Gloves
+								timeline = { REMOVED_1_15_3 },
+							}),
+							i(18346),	-- Threadbare Trousers
+							i(18345),	-- Murmuring Ring
+						},
 					}),
 				}),
 				e(407, {	-- Illyanna Ravenoak

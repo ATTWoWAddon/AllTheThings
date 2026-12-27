@@ -588,6 +588,8 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			n(644, {	-- Rhahk'Zor <The Foreman>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2741,	-- Rhahk'Zor
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 161,	-- Rhahk'zor
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
@@ -614,6 +616,8 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			n(643, {	-- Sneed
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2742,	-- Sneed
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 162,	-- Sneed
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
@@ -628,6 +632,8 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			n(1763, {	-- Gilnid <The Smelter>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2743,	-- Gilnid
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 163,	-- Gilnid
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
@@ -640,6 +646,8 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			n(646, {	-- Mr. Smite <The Ship's First Mate>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2745,	-- Mr. Smite
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 164,	-- Mr. Smite
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
@@ -655,6 +663,8 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			n(647, {	-- Captain Greenskin
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2744,	-- Captain Greenskin
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 166,	-- Captain Greenskin
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
@@ -670,6 +680,8 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			n(639, {	-- Edwin VanCleef <Defias Kingpin>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2747,	-- Edwin VanCleef
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 167,	-- Edwin VanCleef
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
@@ -697,6 +709,8 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			n(645, {	-- Cookie <The Ship's Cook>
 				-- #if BEFORE TBC
 				dungeonEncounterID = 2746,	-- Cookie
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 165,	-- Cookie
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
