@@ -173,6 +173,11 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 						-- TODO: Crown Jewels of Eldre'Thalas's source in the Dire Maul Tribute run
 						provider = { "i", 285953 },	-- Crown Jewels of Eldre'Thalas
 					}),
+					i(280995),	-- Grovekeeper Kilt
+					i(280989),	-- Grovekeeper Leggings
+					i(280971),	-- Grovekeeper Legguards
+					i(281001),	-- Grovekeeper Trousers
+					i(280895),	-- Wildstalker's Legguards
 				},
 			}),
 			q(95380, {	-- A Prolific Source
@@ -665,6 +670,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(281003),	-- Grovekeeper Grips
 					i(280965),	-- Grovekeeper Handguards
 					i(280997),	-- Grovekeeper Mitts
+					i(280451),	-- Manaflare Gloves
 				},
 			}),
 			q(96957, {	-- Bone Sweet Bone
@@ -1237,6 +1243,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					}),
 					i(280902),	-- Breastplate of Glory
 					i(280908),	-- Chestguard of Glory
+					i(280955),	-- Spiritcaller Armor
+					i(280950),	-- Spiritcaller Breastplate
+					i(280961),	-- Spiritcaller Embrace
 				},
 			}),
 			q(99025, {	-- Heart of Flesh, Heart of Stone (Sentinel)
@@ -1254,6 +1263,9 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					objective(3, {	-- 0/1 Stone Heart of the Watcher
 						provider = { "i", 285952 },	-- Stone Heart of the Watcher
 					}),
+					i(280928),	-- Justice Breastplate
+					i(280941),	-- Justice Chestguard
+					i(280934),	-- Justice Tunic
 				},
 			}),
 			q(99020, {	-- Heart of Flesh, Heart of Stone (Warden)
@@ -1275,6 +1287,7 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(280974),	-- Grovekeeper Chestguard
 					i(280994),	-- Grovekeeper Leathers
 					i(281000),	-- Grovekeeper Vest
+					i(280450),	-- Manaflare Robes
 				},
 			}),
 			q(96616, {	-- Herbs for the Bruised and Weary
