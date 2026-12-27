@@ -21,7 +21,7 @@ local PHASE_CONDUITS = createHeader({
 		tw = "相位導體",
 	},
 	description = {
-		en = "Phase Conduits are teleporters used to enter, exit, and instantly move around the Untethered Space (Phase Diving). All but two locations (on Vanquisher's Wake) are connected with each other.",
+		en = "Phase Conduits are teleporters used to enter, exit, and instantly move around the Untethered Space (Phase Diving). You can teleport to any conduit except the two on Vanquisher's Wake.",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",

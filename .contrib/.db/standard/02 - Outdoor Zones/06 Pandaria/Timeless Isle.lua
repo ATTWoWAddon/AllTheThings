@@ -1759,7 +1759,7 @@ maproot(PANDARIA, {
 						tw = "庫庫魯的貯物箱",
 					},
 					description = {
-						en = "Buy a Kukuru's Cache Key to open this. Has a very small chance of containing a Burden of Eternity and more frequently, the Bonkers pet.",
+						en = "Buy a Kukuru's Cache Key to open this chest. It has a very small chance of containing a Burden of Eternity. The Bonkers pet drops more often.",
 						-- TODO: de = "",
 						-- TODO: es = "",
 						-- TODO: mx = "",
