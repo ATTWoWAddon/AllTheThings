@@ -45,6 +45,20 @@ local WipeFilterCache
 -- Whether Bounties are listed (the Show Bounties setting)
 local ShowBounties
 local FilterSet, FilterGet, Filters_ItemUnbound, ItemUnboundSetting
+-- Entering a BoE Item turns the Character filters off for what is inside of it (and ItemUnboundSetting, so that nothing
+-- in there does it again). Leaving it goes back to the setting as it is by then, never simply to 'on': the setting can
+-- be turned off while ItemUnboundSetting still has the old value (until OnSettingsRefreshed), and turning the filter
+-- 'on' again here would keep it on until the next change of settings
+local function EnterUnboundItem()
+	InsideUnboundItem = true
+	ItemUnboundSetting = nil
+	FilterSet.InsideUnboundItem(true)
+end
+local function LeaveUnboundItem()
+	InsideUnboundItem = nil
+	FilterSet.InsideUnboundItem()
+	ItemUnboundSetting = FilterGet.ItemUnbound()
+end
 --- @type function,function,function,function
 local SetGroupVisibility, SetThingVisibility, BaseSetGroupVisibility, BaseSetThingVisibility
 local function SetDefaultVisibility(parent, group)
@@ -321,25 +335,22 @@ local function UpdateGroup(group, parent)
 
 			-- skip Character filtering for sub-groups if this Item meets the Ignore BoE filter logic, since it can be moved to the designated character
 			-- local ItemBindFilter, NoFilter = app.ItemBindFilter, app.NoFilter
-			if ItemUnboundSetting and Filters_ItemUnbound(group) then
+			-- (ItemUnboundSetting is out of date between a change of the setting and OnSettingsRefreshed)
+			if ItemUnboundSetting and Filters_ItemUnbound(group) and FilterGet.ItemUnbound() then
 				-- app.ItemBindFilter = NoFilter
 				-- Toggle only Account-level filtering within this Item and turn off the ItemUnboundSetting to ignore sub-checks for the same logic
-				ItemUnboundSetting = nil
-				FilterSet.ItemUnbound(nil, true)
+				EnterUnboundItem()
 				-- app.PrintDebug("Within BoE",group.hash,group.link)
 				-- Update the subgroups recursively...
 				-- (only pause in here if the pause puts the filter back meanwhile: otherwise the changed filter would be
 				-- seen by everything else which runs until it continues)
 				local pause = PauseCheck
 				if not PauseRestoresFilters then PauseCheck = nil end
-				InsideUnboundItem = true
 				UpdateGroups(group, g)
-				InsideUnboundItem = nil
 				PauseCheck = pause
 				-- reapply the previous BoE filter
 				-- app.PrintDebug("Leaving BoE",group.hash,group.link)
-				FilterSet.ItemUnbound(true)
-				ItemUnboundSetting = true
+				LeaveUnboundItem()
 				-- app.ItemBindFilter = ItemBindFilter
 			else
 				UpdateGroups(group, g)
@@ -810,17 +821,9 @@ app.TopLevelUpdateGroupPausable = function(group, forceShow, isDue)
 		-- Nothing else which Updates while this is paused may use this pause, or see the BoE filter as it is inside of a BoE Item
 		PauseCheck, PauseRestoresFilters = nil, nil
 		local unbound = InsideUnboundItem
-		if unbound then
-			InsideUnboundItem = nil
-			FilterSet.ItemUnbound(true)
-			ItemUnboundSetting = true
-		end
+		if unbound then LeaveUnboundItem() end
 		c_yield()
-		if unbound then
-			ItemUnboundSetting = nil
-			FilterSet.ItemUnbound(nil, true)
-			InsideUnboundItem = true
-		end
+		if unbound then EnterUnboundItem() end
 		PauseCheck, PauseRestoresFilters = check, true
 	end
 	PauseCheck, PauseRestoresFilters = check, true
@@ -831,11 +834,7 @@ end
 app.ClearCoroutinePauses = function()
 	PauseCheck, PauseRestoresFilters = nil, nil
 	NestPause = nil
-	if InsideUnboundItem then
-		InsideUnboundItem = nil
-		FilterSet.ItemUnbound(true)
-		ItemUnboundSetting = true
-	end
+	if InsideUnboundItem then LeaveUnboundItem() end
 end
 -- Prepares a pausable Update of the top-level data group of a window. Nothing runs until ContinuePausableUpdate
 app.StartPausableUpdate = function(group)

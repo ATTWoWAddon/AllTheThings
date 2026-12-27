@@ -177,6 +177,7 @@ index.
 | [soundpack-migration.lua](../../tests/soundpack-migration.lua) | [One-time fixes][refresh] move enabled sound packs from account settings to individual profiles. |
 | [window-suffix-migration.lua](../../tests/window-suffix-migration.lua) | [Saved layouts and anchors][refresh] follow the renamed [transmog](../../src/UI/Windows/White%20and%20Gray%20Transmog.lua) and [Battle Pets][pet-window] windows. |
 | [mini-list-shared-maps.lua](../../tests/mini-list-shared-maps.lua) | The [Mini List](../../src/UI/Windows/Mini%20List.lua) reuses data across floors without hiding another instance on a shared map. |
+| [unbound-item-filter.lua](../../tests/unbound-item-filter.lua) | Turning off the [Ignore BoE/Warbound Item Filters](../../src/Modules/Filter.lua) setting hides other-faction Things in tooltips, also while a [recalculation](../../src/DataHandling.lua) runs. |
 | [waypoint-source-paths.lua](../../tests/waypoint-source-paths.lua) | Saved [TomTom waypoints](../../src/UI/Waypoints.lua) turn back into their Things, also when the path is no longer in the database. |
 | [shortcuts.lua](../../tests/shortcuts.lua) | The [main window](../../src/UI/Windows/Prime.lua) adds, removes, and rebuilds shortcuts, preserving the collapsed state of the list. |
 
