@@ -767,17 +767,17 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				qg = 14182,	-- Bounty Hunter Kolark
 				coord = { 74.4, 26.4, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE 4.0.1
-				cost = { { "i", 15997, 200 } },	-- 200x Thorium Shells
-				-- #endif
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 52,
-				-- #if BEFORE 4.0.1
 				groups = {
+					-- #if BEFORE 4.0.1
+					objective(1, {	-- 0/200 Thorium Shells
+						cost = {{ "i", 15997, 200 }},	-- 200x Thorium Shells
+					}),
 					i(18042),	-- Thorium Headed Arrow
+					-- #endif
 				},
-				-- #endif
 			}),
 			q(26588, {	-- A Furious Catch
 				qg = 43239,	-- Razgar

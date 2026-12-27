@@ -954,7 +954,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 46069 },	-- Worthy of the Title
 						provider = { "n", 90250 },	-- Lord Grayson Shadowbreaker <Mission Specialist>
 						coord = { 52.3, 78.1, LIGHTS_HOPE_CHAPEL },
-						cost = { { "i", 131746, 1 } },	-- Stonehide Leather Barding
+						groups = {
+							objective(1, {	-- 0/1 Stonehide Leather Barding
+								cost = {{ "i", 131746, 1 }},	-- Stonehide Leather Barding
+							}),
+						},
 					}),
 					q(94847, {	-- Preparations Underway (Remix)
 						sourceQuests = { 46069 },	-- Worthy of the Title
@@ -975,9 +979,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 46071 },	-- The Hammer of Dalaran
 						provider = { "n", 92183 },	-- Alard Schmied
 						coord = { 45.0, 29.6, LEGION_DALARAN },
-						cost = {
-							{ "i", 123918, 25 },	-- 25x Leystone Ore
-							{ "i", 147768, 1 },	-- 1x Suramarian Sapphire
+						groups = {
+							objective(1, {	-- 0/25 Leystone Ore
+								cost = {{ "i", 123918, 25 }},	-- 25x Leystone Ore
+							}),
+							objective(2, {	-- 0/1 Suramarian Sapphire
+								cost = {{ "i", 147768, 1 }},	-- Suramarian Sapphire
+							}),
 						},
 					}),
 					q(91618, {	-- A Few Things First (Remix)
@@ -985,7 +993,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 92183 },	-- Alard Schmied
 						coord = { 44.4, 28.8, LEGION_DALARAN },
 						timeline = { ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END },
-						cost = { { "i", 147768, 1 } },	-- 1x Suramarian Sapphire
+						groups = {
+							objective(1, {	-- 0/1 Suramarian Sapphire
+								cost = {{ "i", 147768, 1 }},	-- Suramarian Sapphire
+							}),
+						},
 					}),
 					q(45645, {	-- A Fool's Errand
 						sourceQuests = { 45644 },	-- Oh Doloria, My Sweet Doloria

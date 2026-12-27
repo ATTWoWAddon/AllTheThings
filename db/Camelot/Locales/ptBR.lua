@@ -2208,7 +2208,6 @@ localize(ObjectNames, {
 	[181597] = "Monte de Terra Silitista",
 	[181598] = "Gêiser Silitista",
 	[181672] = "Efígie do Homem de Palha",
-	[201579] = "Fragmento do Monolito",
 	[375544] = "Estatueta de Madeira",
 	[386691] = "Livro da Biblioteca",
 	[386759] = "Livro da Biblioteca",

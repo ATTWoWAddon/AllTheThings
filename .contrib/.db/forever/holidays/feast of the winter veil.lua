@@ -362,14 +362,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 				coord = { 33.4, 67.0, MAP.IRONFORGE },
 				cost = {
-					{ "i", 8150, 1 },	-- Deeprock Salt
 					{ "g", 50000 },	-- 5g
 				},
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 				lvl = 40,
-				groups = { i(21213) },	-- Preserved Holly
+				groups = {
+					objective(1, {	-- 0/1 Deeprock Salt
+						cost = {{ "i", 8150, 1 }},	-- Deeprock Salt
+					}),
+					i(21213),	-- Preserved Holly
+				},
 			}),
 			q(8799, {	-- The Hero of the Day (Orgrimmar; Alliance characters can do it too)
 				description = 'Requires Cooking Skill Level 300',
@@ -377,13 +381,17 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
 				coord = { 53.2, 66.6, MAP.ORGRIMMAR },
 				cost = {
-					{ "i", 8150, 1 },	-- Deeprock Salt
 					{ "g", 50000 },	-- 5g
 				},
 				requireSkill = COOKING,
 				isYearly = true,
 				lvl = 40,
-				groups = { i(21213) },	-- Preserved Holly
+				groups = {
+					objective(1, {	-- 0/1 Deeprock Salt
+						cost = {{ "i", 8150, 1 }},	-- Deeprock Salt
+					}),
+					i(21213),	-- Preserved Holly
+				},
 			}),
 			q(7062, {	-- The Reason for the Season (Alliance)
 				qg = 1365,	-- Goli Krumn

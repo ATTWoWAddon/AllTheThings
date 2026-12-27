@@ -25,240 +25,342 @@ s(163625,18676,{f=6,loc=45,lvl=56,q=3}),
 s(163626,18677,{f=3,lvl=56,q=2})}})}}),
 h(-481,{maps={1454,1455},phase=1610,g={
 h(-210,{r=2,g={
-q(8811,{coords={14530552006470,14550593006410},cost={{"i",21436,1}},description="Grants 5 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1}),
-q(8830,{coords={14530552006470,14550593006410},cost={{"i",21436,1}},description="Grants 5 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1,sourceQuest=8811}),
-q(8812,{coords={14550432004650,14550610007710},cost={{"i",21436,1}},description="Grants 5 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1}),
-q(8834,{coords={14550432004650,14550610007710},cost={{"i",21436,1}},description="Grants 5 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1,sourceQuest=8812}),
-q(8813,{coords={14550591006550,14570382003870},cost={{"i",21436,1}},description="Grants 5 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1}),
-q(8836,{coords={14550591006550,14570382003870},cost={{"i",21436,1}},description="Grants 5 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1,sourceQuest=8813}),
-q(8814,{coords={14550633007370,14550697004600},cost={{"i",21436,1}},description="Grants 5 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1}),
-q(8838,{coords={14550633007370,14550697004600},cost={{"i",21436,1}},description="Grants 5 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1,sourceQuest=8814}),
-q(8819,{coords={14530552006470,14550593006410},cost={{"i",21436,10}},description="Grants 150 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1}),
-q(8831,{coords={14530552006470,14550593006410},cost={{"i",21436,10}},description="Grants 150 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1,sourceQuest=8819}),
-q(8820,{coords={14550432004650,14550610007710},cost={{"i",21436,10}},description="Grants 150 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1}),
-q(8835,{coords={14550432004650,14550610007710},cost={{"i",21436,10}},description="Grants 150 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1,sourceQuest=8820}),
-q(8821,{coords={14550591006550,14570382003870},cost={{"i",21436,10}},description="Grants 150 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1}),
-q(8837,{coords={14550591006550,14570382003870},cost={{"i",21436,10}},description="Grants 150 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1,sourceQuest=8821}),
-q(8822,{coords={14550633007370,14550697004600},cost={{"i",21436,10}},description="Grants 150 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1}),
-q(8839,{coords={14550633007370,14550697004600},cost={{"i",21436,10}},description="Grants 150 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1,sourceQuest=8822}),
-q(8846,{coords=14550613007420,cost={{"i",21436,5}},lvl=10,qg=15701,r=2,repeatable=1,g={
+q(8811,{coords={14530552006470,14550593006410},description="Grants 5 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8830,{coords={14530552006470,14550593006410},description="Grants 5 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1,sourceQuest=8811,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8812,{coords={14550432004650,14550610007710},description="Grants 5 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8834,{coords={14550432004650,14550610007710},description="Grants 5 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1,sourceQuest=8812,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8813,{coords={14550591006550,14570382003870},description="Grants 5 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8836,{coords={14550591006550,14570382003870},description="Grants 5 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1,sourceQuest=8813,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8814,{coords={14550633007370,14550697004600},description="Grants 5 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8838,{coords={14550633007370,14550697004600},description="Grants 5 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1,sourceQuest=8814,g={
+qo(1,{cost={{"i",21436,1}}})}}),
+q(8819,{coords={14530552006470,14550593006410},description="Grants 150 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8831,{coords={14530552006470,14550593006410},description="Grants 150 reputation with Stormwind",qgs={15735,15766},r=2,repeatable=1,sourceQuest=8819,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8820,{coords={14550432004650,14550610007710},description="Grants 150 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8835,{coords={14550432004650,14550610007710},description="Grants 150 reputation with Ironforge",qgs={15734,15764},r=2,repeatable=1,sourceQuest=8820,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8821,{coords={14550591006550,14570382003870},description="Grants 150 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8837,{coords={14550591006550,14570382003870},description="Grants 150 reputation with Darnassus",qgs={15731,15762},r=2,repeatable=1,sourceQuest=8821,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8822,{coords={14550633007370,14550697004600},description="Grants 150 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8839,{coords={14550633007370,14550697004600},description="Grants 150 reputation with Gnomeregan",qgs={15733,15763},r=2,repeatable=1,sourceQuest=8822,g={
+qo(1,{cost={{"i",21436,10}}})}}),
+q(8846,{coords=14550613007420,lvl=10,qg=15701,r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,5}}}),
 i(21509,{b=1,q=1})}}),
-q(8847,{coords=14550613007420,cost={{"i",21436,10}},lvl=20,qg=15701,r=2,repeatable=1,g={
+q(8847,{coords=14550613007420,lvl=20,qg=15701,r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,10}}}),
 i(21510,{b=1,q=1})}}),
-q(8848,{coords=14550613007420,cost={{"i",21436,15}},lvl=30,qg=15701,r=2,repeatable=1,g={
+q(8848,{coords=14550613007420,lvl=30,qg=15701,r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,15}}}),
 i(21511,{b=1,q=1})}}),
-q(8849,{coords=14550613007420,cost={{"i",21436,20}},lvl=40,qg=15701,r=2,repeatable=1,g={
+q(8849,{coords=14550613007420,lvl=40,qg=15701,r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,20}}}),
 i(21512,{b=1,q=1})}}),
-q(8850,{coords=14550613007420,cost={{"i",21436,30}},lvl=50,qg=15701,r=2,repeatable=1,g={
+q(8850,{coords=14550613007420,lvl=50,qg=15701,r=2,repeatable=1,g={
+qo(1,{cost={{"i",21436,30}}}),
 i(21513,{b=1,q=1})}}),
-q(8509,{coords=14550713007140,cost={{"i",8836,20}},qg=15445,r=2,g={
-i(21436,{b=1,q=1}),
-i(21513,{b=1,q=1})}}),
-q(8510,{coords=14550713007140,cost={{"i",8836,20}},qg=15445,r=2,repeatable=1,sourceQuest=8509,g={
-i(21436,{b=1,q=1}),
-i(21513,{b=1,q=1})}}),
-q(8492,{coords=14550641006550,cost={{"i",2840,20}},qg=15383,r=2,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8493,{coords=14550641006550,cost={{"i",2840,20}},qg=15383,r=2,repeatable=1,sourceQuest=8492,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8494,{coords=14550655006390,cost={{"i",3575,20}},qg=15431,r=2,g={
-i(21436,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8495,{coords=14550655006390,cost={{"i",3575,20}},qg=15431,r=2,repeatable=1,sourceQuest=8494,g={
-i(21436,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8511,{coords=14550580007590,cost={{"i",2318,10}},qg=15446,r=2,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8512,{coords=14550580007590,cost={{"i",2318,10}},qg=15446,r=2,repeatable=1,sourceQuest=8511,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8517,{coords=14550554007620,cost={{"i",1251,20}},qg=15451,r=2,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8518,{coords=14550554007620,cost={{"i",1251,20}},qg=15451,r=2,repeatable=1,sourceQuest=8517,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8513,{coords=14550587007500,cost={{"i",2319,10}},qg=15448,r=2,g={
-i(21436,{b=1,q=1}),
-i(21510,{b=1,q=1})}}),
-q(8514,{coords=14550587007500,cost={{"i",2319,10}},qg=15448,r=2,repeatable=1,sourceQuest=8513,g={
-i(21436,{b=1,q=1}),
-i(21510,{b=1,q=1})}}),
-q(8505,{coords=14550719007040,cost={{"i",8831,20}},qg=15437,r=2,g={
-i(21436,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8506,{coords=14550719007040,cost={{"i",8831,20}},qg=15437,r=2,repeatable=1,sourceQuest=8505,g={
-i(21436,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8524,{coords=14550716006920,cost={{"i",5095,20}},qg=15455,r=2,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8525,{coords=14550716006920,cost={{"i",5095,20}},qg=15455,r=2,repeatable=1,sourceQuest=8524,g={
-i(21436,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8526,{coords=14550721006960,cost={{"i",12210,20}},qg=15456,r=2,g={
-i(21436,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8527,{coords=14550721006960,cost={{"i",12210,20}},qg=15456,r=2,repeatable=1,sourceQuest=8526,g={
-i(21436,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8522,{coords=14550557007590,cost={{"i",14529,20}},qg=15453,r=2,g={
+q(8509,{coords=14550713007140,qg=15445,r=2,g={
+qo(1,{cost={{"i",8836,20}}}),
 i(21436,{b=1,q=1}),
 i(21513,{b=1,q=1})}}),
-q(8523,{coords=14550557007590,cost={{"i",14529,20}},qg=15453,r=2,repeatable=1,sourceQuest=8522,g={
+q(8510,{coords=14550713007140,qg=15445,r=2,repeatable=1,sourceQuest=8509,g={
+qo(1,{cost={{"i",8836,20}}}),
 i(21436,{b=1,q=1}),
 i(21513,{b=1,q=1})}}),
-q(8520,{coords=14550576007580,cost={{"i",6450,20}},qg=15452,r=2,g={
+q(8492,{coords=14550641006550,qg=15383,r=2,g={
+qo(1,{cost={{"i",2840,20}}}),
+i(21436,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8493,{coords=14550641006550,qg=15383,r=2,repeatable=1,sourceQuest=8492,g={
+qo(1,{cost={{"i",2840,20}}}),
+i(21436,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8494,{coords=14550655006390,qg=15431,r=2,g={
+qo(1,{cost={{"i",3575,20}}}),
 i(21436,{b=1,q=1}),
 i(21511,{b=1,q=1})}}),
-q(8521,{coords=14550576007580,cost={{"i",6450,20}},qg=15452,r=2,repeatable=1,sourceQuest=8520,g={
+q(8495,{coords=14550655006390,qg=15431,r=2,repeatable=1,sourceQuest=8494,g={
+qo(1,{cost={{"i",3575,20}}}),
 i(21436,{b=1,q=1}),
 i(21511,{b=1,q=1})}}),
-q(8528,{coords=14550730006850,cost={{"i",6887,20}},qg=15457,r=2,g={
+q(8511,{coords=14550580007590,qg=15446,r=2,g={
+qo(1,{cost={{"i",2318,10}}}),
 i(21436,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8529,{coords=14550730006850,cost={{"i",6887,20}},qg=15457,r=2,repeatable=1,sourceQuest=8528,g={
+i(21509,{b=1,q=1})}}),
+q(8512,{coords=14550580007590,qg=15446,r=2,repeatable=1,sourceQuest=8511,g={
+qo(1,{cost={{"i",2318,10}}}),
 i(21436,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8503,{coords=14550703007430,cost={{"i",3820,20}},qg=15434,r=2,g={
+i(21509,{b=1,q=1})}}),
+q(8517,{coords=14550554007620,qg=15451,r=2,g={
+qo(1,{cost={{"i",1251,20}}}),
+i(21436,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8518,{coords=14550554007620,qg=15451,r=2,repeatable=1,sourceQuest=8517,g={
+qo(1,{cost={{"i",1251,20}}}),
+i(21436,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8513,{coords=14550587007500,qg=15448,r=2,g={
+qo(1,{cost={{"i",2319,10}}}),
 i(21436,{b=1,q=1}),
 i(21510,{b=1,q=1})}}),
-q(8504,{coords=14550703007430,cost={{"i",3820,20}},qg=15434,r=2,repeatable=1,sourceQuest=8503,g={
+q(8514,{coords=14550587007500,qg=15448,r=2,repeatable=1,sourceQuest=8513,g={
+qo(1,{cost={{"i",2319,10}}}),
 i(21436,{b=1,q=1}),
 i(21510,{b=1,q=1})}}),
-q(8515,{coords=14550571007500,cost={{"i",4304,10}},qg=15450,r=2,g={
+q(8505,{coords=14550719007040,qg=15437,r=2,g={
+qo(1,{cost={{"i",8831,20}}}),
 i(21436,{b=1,q=1}),
 i(21512,{b=1,q=1})}}),
-q(8516,{coords=14550571007500,cost={{"i",4304,10}},qg=15450,r=2,repeatable=1,sourceQuest=8515,g={
+q(8506,{coords=14550719007040,qg=15437,r=2,repeatable=1,sourceQuest=8505,g={
+qo(1,{cost={{"i",8831,20}}}),
 i(21436,{b=1,q=1}),
 i(21512,{b=1,q=1})}}),
-q(8499,{coords=14550639006820,cost={{"i",12359,20}},qg=15432,r=2,g={
+q(8524,{coords=14550716006920,qg=15455,r=2,g={
+qo(1,{cost={{"i",5095,20}}}),
+i(21436,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8525,{coords=14550716006920,qg=15455,r=2,repeatable=1,sourceQuest=8524,g={
+qo(1,{cost={{"i",5095,20}}}),
+i(21436,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8526,{coords=14550721006960,qg=15456,r=2,g={
+qo(1,{cost={{"i",12210,20}}}),
+i(21436,{b=1,q=1}),
+i(21511,{b=1,q=1})}}),
+q(8527,{coords=14550721006960,qg=15456,r=2,repeatable=1,sourceQuest=8526,g={
+qo(1,{cost={{"i",12210,20}}}),
+i(21436,{b=1,q=1}),
+i(21511,{b=1,q=1})}}),
+q(8522,{coords=14550557007590,qg=15453,r=2,g={
+qo(1,{cost={{"i",14529,20}}}),
 i(21436,{b=1,q=1}),
 i(21513,{b=1,q=1})}}),
-q(8500,{coords=14550639006820,cost={{"i",12359,20}},qg=15432,r=2,repeatable=1,sourceQuest=8499,g={
+q(8523,{coords=14550557007590,qg=15453,r=2,repeatable=1,sourceQuest=8522,g={
+qo(1,{cost={{"i",14529,20}}}),
+i(21436,{b=1,q=1}),
+i(21513,{b=1,q=1})}}),
+q(8520,{coords=14550576007580,qg=15452,r=2,g={
+qo(1,{cost={{"i",6450,20}}}),
+i(21436,{b=1,q=1}),
+i(21511,{b=1,q=1})}}),
+q(8521,{coords=14550576007580,qg=15452,r=2,repeatable=1,sourceQuest=8520,g={
+qo(1,{cost={{"i",6450,20}}}),
+i(21436,{b=1,q=1}),
+i(21511,{b=1,q=1})}}),
+q(8528,{coords=14550730006850,qg=15457,r=2,g={
+qo(1,{cost={{"i",6887,20}}}),
+i(21436,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8529,{coords=14550730006850,qg=15457,r=2,repeatable=1,sourceQuest=8528,g={
+qo(1,{cost={{"i",6887,20}}}),
+i(21436,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8503,{coords=14550703007430,qg=15434,r=2,g={
+qo(1,{cost={{"i",3820,20}}}),
+i(21436,{b=1,q=1}),
+i(21510,{b=1,q=1})}}),
+q(8504,{coords=14550703007430,qg=15434,r=2,repeatable=1,sourceQuest=8503,g={
+qo(1,{cost={{"i",3820,20}}}),
+i(21436,{b=1,q=1}),
+i(21510,{b=1,q=1})}}),
+q(8515,{coords=14550571007500,qg=15450,r=2,g={
+qo(1,{cost={{"i",4304,10}}}),
+i(21436,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8516,{coords=14550571007500,qg=15450,r=2,repeatable=1,sourceQuest=8515,g={
+qo(1,{cost={{"i",4304,10}}}),
+i(21436,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8499,{coords=14550639006820,qg=15432,r=2,g={
+qo(1,{cost={{"i",12359,20}}}),
+i(21436,{b=1,q=1}),
+i(21513,{b=1,q=1})}}),
+q(8500,{coords=14550639006820,qg=15432,r=2,repeatable=1,sourceQuest=8499,g={
+qo(1,{cost={{"i",12359,20}}}),
 i(21436,{b=1,q=1}),
 i(21513,{b=1,q=1})}}),
 q(8797,{coords=14570391003830,lvl=10,qg=15709,r=2}),
 q(8795,{coords=14550275007330,lvl=10,qg=15707,r=2}),
 q(8796,{coords=14530541005960,lvl=10,qg=15708,r=2})}}),
 h(-211,{r=1,g={
-q(8815,{coords={14540300007220,14540425003870},cost={{"i",21438,1}},description="Grants 5 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1}),
-q(8840,{coords={14540300007220,14540425003870},cost={{"i",21438,1}},description="Grants 5 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1,sourceQuest=8815}),
-q(8816,{coords={14540288006570,14580619004530},cost={{"i",21438,1}},description="Grants 5 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1}),
-q(8832,{coords={14540288006570,14580619004530},cost={{"i",21438,1}},description="Grants 5 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1,sourceQuest=8816}),
-q(8817,{coords={14540331007150,14560424005700},cost={{"i",21438,1}},description="Grants 5 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1}),
-q(8842,{coords={14540331007150,14560424005700},cost={{"i",21438,1}},description="Grants 5 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1,sourceQuest=8817}),
-q(8818,{coords={14540334007540,14540463003510},cost={{"i",21438,1}},description="Grants 5 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1}),
-q(8844,{coords={14540334007540,14540463003510},cost={{"i",21438,1}},description="Grants 5 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1,sourceQuest=8818}),
-q(8823,{coords={14540300007220,14540425003870},cost={{"i",21438,10}},description="Grants 150 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1}),
-q(8841,{coords={14540300007220,14540425003870},cost={{"i",21438,10}},description="Grants 150 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1,sourceQuest=8823}),
-q(8824,{coords={14540288006570,14580619004530},cost={{"i",21438,10}},description="Grants 150 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1}),
-q(8833,{coords={14540288006570,14580619004530},cost={{"i",21438,10}},description="Grants 150 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1,sourceQuest=8824}),
-q(8825,{coords={14540331007150,14560424005700},cost={{"i",21438,10}},description="Grants 150 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1}),
-q(8843,{coords={14540331007150,14560424005700},cost={{"i",21438,10}},description="Grants 150 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1,sourceQuest=8825}),
-q(8826,{coords={14540334007540,14540463003510},cost={{"i",21438,10}},description="Grants 150 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1}),
-q(8845,{coords={14540334007540,14540463003510},cost={{"i",21438,10}},description="Grants 150 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1,sourceQuest=8826}),
-q(8851,{coords=14540303006760,cost={{"i",21438,5}},lvl=10,qg=15700,r=1,repeatable=1,g={
+q(8815,{coords={14540300007220,14540425003870},description="Grants 5 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8840,{coords={14540300007220,14540425003870},description="Grants 5 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1,sourceQuest=8815,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8816,{coords={14540288006570,14580619004530},description="Grants 5 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8832,{coords={14540288006570,14580619004530},description="Grants 5 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1,sourceQuest=8816,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8817,{coords={14540331007150,14560424005700},description="Grants 5 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8842,{coords={14540331007150,14560424005700},description="Grants 5 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1,sourceQuest=8817,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8818,{coords={14540334007540,14540463003510},description="Grants 5 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8844,{coords={14540334007540,14540463003510},description="Grants 5 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1,sourceQuest=8818,g={
+qo(1,{cost={{"i",21438,1}}})}}),
+q(8823,{coords={14540300007220,14540425003870},description="Grants 150 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8841,{coords={14540300007220,14540425003870},description="Grants 150 reputation with Orgrimmar",qgs={15736,15765},r=1,repeatable=1,sourceQuest=8823,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8824,{coords={14540288006570,14580619004530},description="Grants 150 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8833,{coords={14540288006570,14580619004530},description="Grants 150 reputation with Undercity",qgs={15734,15764},r=1,repeatable=1,sourceQuest=8824,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8825,{coords={14540331007150,14560424005700},description="Grants 150 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8843,{coords={14540331007150,14560424005700},description="Grants 150 reputation with Thunder Bluff",qgs={15739,15767},r=1,repeatable=1,sourceQuest=8825,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8826,{coords={14540334007540,14540463003510},description="Grants 150 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8845,{coords={14540334007540,14540463003510},description="Grants 150 reputation with Darkspear",qgs={15733,15761},r=1,repeatable=1,sourceQuest=8826,g={
+qo(1,{cost={{"i",21438,10}}})}}),
+q(8851,{coords=14540303006760,lvl=10,qg=15700,r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,5}}}),
 i(21509,{b=1,q=1})}}),
-q(8852,{coords=14540303006760,cost={{"i",21438,10}},lvl=20,qg=15700,r=1,repeatable=1,g={
+q(8852,{coords=14540303006760,lvl=20,qg=15700,r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,10}}}),
 i(21510,{b=1,q=1})}}),
-q(8853,{coords=14540303006760,cost={{"i",21438,15}},lvl=30,qg=15700,r=1,repeatable=1,g={
+q(8853,{coords=14540303006760,lvl=30,qg=15700,r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,15}}}),
 i(21511,{b=1,q=1})}}),
-q(8854,{coords=14540303006760,cost={{"i",21438,20}},lvl=40,qg=15700,r=1,repeatable=1,g={
+q(8854,{coords=14540303006760,lvl=40,qg=15700,r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,20}}}),
 i(21512,{b=1,q=1})}}),
-q(8855,{coords=14540303006760,cost={{"i",21438,30}},lvl=50,qg=15700,r=1,repeatable=1,g={
+q(8855,{coords=14540303006760,lvl=50,qg=15700,r=1,repeatable=1,g={
+qo(1,{cost={{"i",21438,30}}}),
 i(21513,{b=1,q=1})}}),
-q(8615,{coords=14540288006780,cost={{"i",13935,20}},qg=15535,r=1,g={
+q(8615,{coords=14540288006780,qg=15535,r=1,g={
+qo(1,{cost={{"i",13935,20}}}),
 i(21438,{b=1,q=1}),
 i(21513,{b=1,q=1})}}),
-q(8616,{coords=14540288006780,cost={{"i",13935,20}},qg=15535,r=1,repeatable=1,sourceQuest=8615,g={
+q(8616,{coords=14540288006780,qg=15535,r=1,repeatable=1,sourceQuest=8615,g={
+qo(1,{cost={{"i",13935,20}}}),
 i(21438,{b=1,q=1}),
 i(21513,{b=1,q=1})}}),
-q(8532,{coords=14540311006610,cost={{"i",2840,20}},qg=15459,r=1,g={
-i(21438,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8533,{coords=14540311006610,cost={{"i",2840,20}},qg=15459,r=1,repeatable=1,sourceQuest=8532,g={
-i(21438,{b=1,q=1}),
-i(21509,{b=1,q=1})}}),
-q(8580,{coords=14540328007040,cost={{"i",4625,20}},qg=15508,r=1,g={
-i(21438,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8581,{coords=14540328007040,cost={{"i",4625,20}},qg=15508,r=1,repeatable=1,sourceQuest=8580,g={
-i(21438,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8588,{coords=14540360007340,cost={{"i",4234,10}},qg=15515,r=1,g={
-i(21438,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8589,{coords=14540360007340,cost={{"i",4234,10}},qg=15515,r=1,repeatable=1,sourceQuest=8588,g={
-i(21438,{b=1,q=1}),
-i(21511,{b=1,q=1})}}),
-q(8611,{coords=14540295006880,cost={{"i",12209,20}},qg=15533,r=1,g={
-i(21438,{b=1,q=1}),
-i(21510,{b=1,q=1})}}),
-q(8612,{coords=14540295006880,cost={{"i",12209,20}},qg=15533,r=1,repeatable=1,sourceQuest=8611,g={
-i(21438,{b=1,q=1}),
-i(21510,{b=1,q=1})}}),
-q(8607,{coords=14540313007510,cost={{"i",8544,20}},qg=15529,r=1,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8608,{coords=14540313007510,cost={{"i",8544,20}},qg=15529,r=1,repeatable=1,sourceQuest=8607,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8545,{coords=14540315006680,cost={{"i",3860,20}},qg=15469,r=1,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8546,{coords=14540315006680,cost={{"i",3860,20}},qg=15469,r=1,repeatable=1,sourceQuest=8545,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8549,{coords=14540333006960,cost={{"i",2447,20}},qg=15477,r=1,g={
+q(8532,{coords=14540311006610,qg=15459,r=1,g={
+qo(1,{cost={{"i",2840,20}}}),
 i(21438,{b=1,q=1}),
 i(21509,{b=1,q=1})}}),
-q(8550,{coords=14540333006960,cost={{"i",2447,20}},qg=15477,r=1,repeatable=1,sourceQuest=8549,g={
+q(8533,{coords=14540311006610,qg=15459,r=1,repeatable=1,sourceQuest=8532,g={
+qo(1,{cost={{"i",2840,20}}}),
 i(21438,{b=1,q=1}),
 i(21509,{b=1,q=1})}}),
-q(8582,{coords=14540328006870,cost={{"i",8831,20}},qg=15512,r=1,g={
+q(8580,{coords=14540328007040,qg=15508,r=1,g={
+qo(1,{cost={{"i",4625,20}}}),
 i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8583,{coords=14540328006870,cost={{"i",8831,20}},qg=15512,r=1,repeatable=1,sourceQuest=8582,g={
+i(21511,{b=1,q=1})}}),
+q(8581,{coords=14540328007040,qg=15508,r=1,repeatable=1,sourceQuest=8580,g={
+qo(1,{cost={{"i",4625,20}}}),
 i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8600,{coords=14540351007260,cost={{"i",8170,10}},qg=15525,r=1,g={
+i(21511,{b=1,q=1})}}),
+q(8588,{coords=14540360007340,qg=15515,r=1,g={
+qo(1,{cost={{"i",4234,10}}}),
 i(21438,{b=1,q=1}),
-i(21513,{b=1,q=1})}}),
-q(8601,{coords=14540351007260,cost={{"i",8170,10}},qg=15525,r=1,repeatable=1,sourceQuest=8600,g={
+i(21511,{b=1,q=1})}}),
+q(8589,{coords=14540360007340,qg=15515,r=1,repeatable=1,sourceQuest=8588,g={
+qo(1,{cost={{"i",4234,10}}}),
 i(21438,{b=1,q=1}),
-i(21513,{b=1,q=1})}}),
-q(8609,{coords=14540322007530,cost={{"i",14529,20}},qg=15532,r=1,g={
-i(21438,{b=1,q=1}),
-i(21513,{b=1,q=1})}}),
-q(8610,{coords=14540322007530,cost={{"i",14529,20}},qg=15532,r=1,repeatable=1,sourceQuest=8609,g={
-i(21438,{b=1,q=1}),
-i(21513,{b=1,q=1})}}),
-q(8613,{coords=14540290006850,cost={{"i",6887,20}},qg=15534,r=1,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8614,{coords=14540290006850,cost={{"i",6887,20}},qg=15534,r=1,repeatable=1,sourceQuest=8613,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8590,{coords=14540340007270,cost={{"i",4304,10}},qg=15522,r=1,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8591,{coords=14540340007270,cost={{"i",4304,10}},qg=15522,r=1,repeatable=1,sourceQuest=8590,g={
-i(21438,{b=1,q=1}),
-i(21512,{b=1,q=1})}}),
-q(8542,{coords=14540309006540,cost={{"i",3576,20}},qg=15460,r=1,g={
+i(21511,{b=1,q=1})}}),
+q(8611,{coords=14540295006880,qg=15533,r=1,g={
+qo(1,{cost={{"i",12209,20}}}),
 i(21438,{b=1,q=1}),
 i(21510,{b=1,q=1})}}),
-q(8543,{coords=14540309006540,cost={{"i",3576,20}},qg=15460,r=1,repeatable=1,sourceQuest=8542,g={
+q(8612,{coords=14540295006880,qg=15533,r=1,repeatable=1,sourceQuest=8611,g={
+qo(1,{cost={{"i",12209,20}}}),
 i(21438,{b=1,q=1}),
 i(21510,{b=1,q=1})}}),
-q(8604,{coords=14540312007410,cost={{"i",3530,20}},qg=15528,r=1,g={
+q(8607,{coords=14540313007510,qg=15529,r=1,g={
+qo(1,{cost={{"i",8544,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8608,{coords=14540313007510,qg=15529,r=1,repeatable=1,sourceQuest=8607,g={
+qo(1,{cost={{"i",8544,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8545,{coords=14540315006680,qg=15469,r=1,g={
+qo(1,{cost={{"i",3860,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8546,{coords=14540315006680,qg=15469,r=1,repeatable=1,sourceQuest=8545,g={
+qo(1,{cost={{"i",3860,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8549,{coords=14540333006960,qg=15477,r=1,g={
+qo(1,{cost={{"i",2447,20}}}),
+i(21438,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8550,{coords=14540333006960,qg=15477,r=1,repeatable=1,sourceQuest=8549,g={
+qo(1,{cost={{"i",2447,20}}}),
+i(21438,{b=1,q=1}),
+i(21509,{b=1,q=1})}}),
+q(8582,{coords=14540328006870,qg=15512,r=1,g={
+qo(1,{cost={{"i",8831,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8583,{coords=14540328006870,qg=15512,r=1,repeatable=1,sourceQuest=8582,g={
+qo(1,{cost={{"i",8831,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8600,{coords=14540351007260,qg=15525,r=1,g={
+qo(1,{cost={{"i",8170,10}}}),
+i(21438,{b=1,q=1}),
+i(21513,{b=1,q=1})}}),
+q(8601,{coords=14540351007260,qg=15525,r=1,repeatable=1,sourceQuest=8600,g={
+qo(1,{cost={{"i",8170,10}}}),
+i(21438,{b=1,q=1}),
+i(21513,{b=1,q=1})}}),
+q(8609,{coords=14540322007530,qg=15532,r=1,g={
+qo(1,{cost={{"i",14529,20}}}),
+i(21438,{b=1,q=1}),
+i(21513,{b=1,q=1})}}),
+q(8610,{coords=14540322007530,qg=15532,r=1,repeatable=1,sourceQuest=8609,g={
+qo(1,{cost={{"i",14529,20}}}),
+i(21438,{b=1,q=1}),
+i(21513,{b=1,q=1})}}),
+q(8613,{coords=14540290006850,qg=15534,r=1,g={
+qo(1,{cost={{"i",6887,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8614,{coords=14540290006850,qg=15534,r=1,repeatable=1,sourceQuest=8613,g={
+qo(1,{cost={{"i",6887,20}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8590,{coords=14540340007270,qg=15522,r=1,g={
+qo(1,{cost={{"i",4304,10}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8591,{coords=14540340007270,qg=15522,r=1,repeatable=1,sourceQuest=8590,g={
+qo(1,{cost={{"i",4304,10}}}),
+i(21438,{b=1,q=1}),
+i(21512,{b=1,q=1})}}),
+q(8542,{coords=14540309006540,qg=15460,r=1,g={
+qo(1,{cost={{"i",3576,20}}}),
 i(21438,{b=1,q=1}),
 i(21510,{b=1,q=1})}}),
-q(8605,{coords=14540312007410,cost={{"i",3530,20}},qg=15528,r=1,repeatable=1,sourceQuest=8604,g={
+q(8543,{coords=14540309006540,qg=15460,r=1,repeatable=1,sourceQuest=8542,g={
+qo(1,{cost={{"i",3576,20}}}),
+i(21438,{b=1,q=1}),
+i(21510,{b=1,q=1})}}),
+q(8604,{coords=14540312007410,qg=15528,r=1,g={
+qo(1,{cost={{"i",3530,20}}}),
+i(21438,{b=1,q=1}),
+i(21510,{b=1,q=1})}}),
+q(8605,{coords=14540312007410,qg=15528,r=1,repeatable=1,sourceQuest=8604,g={
+qo(1,{cost={{"i",3530,20}}}),
 i(21438,{b=1,q=1}),
 i(21510,{b=1,q=1})}}),
 q(8792,{coords=14560388005290,lvl=10,qg=15702,r=1}),
@@ -295,7 +397,9 @@ i(21041,{b=1,q=1}),
 i(21039,{b=1,q=1}),
 s(164454,21040,{b=1,f=2,loc=42,q=1})}})}}),
 q(8597,{coords=14460652001860,lvl=60,qg=11811,sourceQuest=8576}),
-q(8586,{coords=14460526002810,cost={{"i",8150,20},{"i",9061,20}},lvl=60,qg=8125,sourceQuest=8585,g={
+q(8586,{coords=14460526002810,lvl=60,qg=8125,sourceQuest=8585,g={
+qo(1,{cost={{"i",9061,20}}}),
+qo(2,{cost={{"i",8150,20}}}),
 r(25659,{itemID=21025,learnedAt=300,q=4,requireSkill=185})}}),
 q(8733,{lvl=60,maps={220},qg=15362,sourceQuest=8555}),
 q(8305,{coords=14460650005000,lvl=60,minReputation={910,0},qg=15192,sourceQuest=8303}),
@@ -315,11 +419,17 @@ qo(1,{providers={{"i",20951}}})}}),
 q(8577,{coords=14460652001860,lvl=60,maps={1421},qg=11811,sourceQuest=8576}),
 q(8741,{coords=14500361804179,lvl=60,minReputation={910,0},qg=11832,qi=21139,sourceQuest=8736}),
 q(8555,{coords=14460650005000,lvl=60,minReputation={910,0},qg=15192,sourceQuest=8519}),
-q(8728,{coords=14460652001860,cost={{"i",12361,10},{"i",12800,10},{"i",18562,10},{"i",12360,20}},lvl=60,qg=11811,sourceQuests={8578,8587,8620}}),
-q(8302,{coords=14510495003640,cost={{"i",20384,200}},lvl=60,maxReputation={910,0},qg=15180,repeatable=1,sourceQuest=8301,g={
+q(8728,{coords=14460652001860,lvl=60,qg=11811,sourceQuests={8578,8587,8620},g={
+qo(1,{cost={{"i",12360,20}}}),
+qo(2,{cost={{"i",18562,10}}}),
+qo(3,{cost={{"i",12800,10}}}),
+qo(4,{cost={{"i",12361,10}}})}}),
+q(8302,{coords=14510495003640,lvl=60,maxReputation={910,0},qg=15180,repeatable=1,sourceQuest=8301,g={
+qo(1,{cost={{"i",20384,200}}}),
 i(20403,{b=1,q=2})}}),
-q(8585,{coords=14460526002810,cost={{"i",21024,20}},lvl=60,maps={1444},qg=8125,sourceQuest=8584,g={
-qo(1,{coords=14440298007260,cr=12803,providers={{"i",21027}}})}}),
+q(8585,{coords=14460526002810,lvl=60,maps={1444},qg=8125,sourceQuest=8584,g={
+qo(1,{coords=14440298007260,cr=12803,providers={{"i",21027}}}),
+qo(2,{cost={{"i",21024,20}}})}}),
 q(8742,{coords=14460650005000,lvl=60,qg=15192,sourceQuests={8729,8730,8741},g={
 i(21175,{b=1,q=1})}}),
 q(8736,{coords=14500361804179,description="You do NOT want to kill Eranikus or allow Remulos to die.",lvl=60,minReputation={910,0},qg=11832,sourceQuest=8735,g={
@@ -335,7 +445,8 @@ qo(1,{providers={{"i",21111}}}),
 i(21112,{b=1,cost={{"i",21110,1},{"i",21109,1},{"i",21108,1},{"i",21107,1},{"i",21106,1},{"i",21105,1},{"i",21104,1},{"i",21103,1}},q=1,g={
 i(21111,{b=1,q=1})}}),
 s(164642,21517,{b=1,f=4,loc=40,lvl=60,q=4})}}),
-q(8301,{coords=14510495003640,cost={{"i",20384,200}},lvl=60,qg=15180,sourceQuest=8288,g={
+q(8301,{coords=14510495003640,lvl=60,qg=15180,sourceQuest=8288,g={
+qo(1,{cost={{"i",20384,200}}}),
 i(20402,{b=1,q=2}),
 i(20403,{b=1,q=2})}}),
 q(8729,{coords=14460652001860,lvl=60,maps={1447},qg=11811,sourceQuest=8728,g={

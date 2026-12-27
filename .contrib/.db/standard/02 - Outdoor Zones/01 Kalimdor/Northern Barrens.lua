@@ -384,7 +384,6 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				coord = { 57.23, 30.34, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { HILLSBRAD_FOOTHILLS, RAZORFEN_KRAUL, STONETALON_MOUNTAINS },
-				cost = { { "i", 3575, 10 } },	-- Iron Bar
 				classes = { WARRIOR },
 				races = HORDE_ONLY,
 				lvl = 20,
@@ -403,6 +402,9 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 					objective(2, {	-- 0/10 Powdered Azurite
 						provider = { "i", 7127 },	-- Powdered Azurite
 						cr = 2269,	-- Hillsbrad Miner
+					}),
+					objective(3, {	-- 0/10 Iron Bar
+						cost = {{ "i", 3575, 10 }},	-- 10x Iron Bar
 					}),
 					objective(4, {	-- 0/1 Vial of Phlogiston
 						provider = { "i", 6841 },	-- Vial of Phlogiston
@@ -981,7 +983,6 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				coord = { 62.4, 35.4, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { ARATHI_HIGHLANDS },
-				cost = { { "i", 6265, 1 } },	-- Soul Shard
 				classes = { WARLOCK },
 				lvl = 31,
 				groups = {
@@ -991,6 +992,9 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 					objective(2, {	-- 0/2 Smoldering Coal
 						provider = { "i", 6991 },	-- Smoldering Coal
 						cr = 2760,	-- Burning Exile
+					}),
+					objective(3, {	-- 0/1 Soul Shard
+						cost = {{ "i", 6265, 1 }},	-- Soul Shard
 					}),
 				},
 			}),
@@ -1369,11 +1373,13 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				qg = 3448,	-- Tonga Runetotem
 				coord = { 52.2, 31.8, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2449, 5 } },	-- Earthroot
 				races = HORDE_ONLY,
 				classes = { DRUID },
 				lvl = 14,
 				groups = {
+					objective(1, {	-- 0/5 Earthroot
+						cost = {{ "i", 2449, 5 }},	-- 5x Earthroot
+					}),
 					objective(2, {	-- 0/5 Kodo Horn
 						provider = { "i", 15852 },	-- Kodo Horn
 						crs = {

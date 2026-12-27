@@ -49,11 +49,13 @@ instanceroot(760, {	-- Onyxia's Lair
 				sourceQuest = 7633,	-- An Introduction
 				qg = 14525,	-- Stoma the Ancient
 				coord = { 47.0, 24.48, FELWOOD },
-				cost = { { "i", 18705, 1 } },	-- Mature Black Dragon Sinew
 				timeline = REMOVED_WITH_CATA,
 				classes = { HUNTER },
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Mature Black Dragon Sinew
+						cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
+					}),
 					i(18724),	-- Enchanted Black Dragon Sinew
 				},
 			}),
@@ -63,10 +65,14 @@ instanceroot(760, {	-- Onyxia's Lair
 				coord = { 47.0, 24.48, FELWOOD },
 				timeline = REMOVED_WITH_CATA,
 				maps = { WINTERSPRING },
-				cost = { { "i", 18704, 1 } },	-- Mature Blue Dragon Sinew
 				classes = { HUNTER },
 				lvl = 60,
-				groups = { i(18714) },	-- Ancient Sinew Wrapped Lamina
+				groups = {
+					objective(1, {	-- 0/1 Mature Blue Dragon Sinew
+						cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
+					}),
+					i(18714),	-- Ancient Sinew Wrapped Lamina
+				},
 			}),
 			applyclassicphase(SOD_PHASE_FOUR, q(84560, {	-- Celebrating Good Times
 				sourceQuest = 7495,	-- Victory for the Alliance

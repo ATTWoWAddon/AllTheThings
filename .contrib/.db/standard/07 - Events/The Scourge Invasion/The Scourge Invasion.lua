@@ -664,13 +664,17 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			q(9153, {	-- Under the Shadow
 				qg = 16361,	-- Commander Thomas Helleran <The Argent Dawn>
 				coord = { 81.1, 60.6, EASTERN_PLAGUELANDS },
-				cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 				isYearly = true,
 				lvl = 50,
 				sym = {{ "select", "itemID",
 					23123,	-- Blessed Wizard Oil
 					23122,	-- Consecrated Sharpening Stone
 				}},
+				groups = {
+					objective(1, {	-- 0/10 Necrotic Rune
+						cost = {{ "i", 22484, 10 }},	-- 10x Necrotic Rune
+					}),
+				},
 			}),
 		}),
 		n(14684, {	-- Balzaphon

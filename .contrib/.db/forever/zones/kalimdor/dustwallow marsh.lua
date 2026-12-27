@@ -712,9 +712,13 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			q(1218, {	-- Soothing Spices (Classic) / Marsh Frog Legs (TBC+)
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, MAP.DUSTWALLOW_MARSH },
-				cost = { { "i", 3713, 3 } },	-- Soothing Spices
 				lvl = 30,
-				groups = { i(6807) },	-- Frog Leg Stew
+				groups = {
+					objective(1, {	-- 0/3 Soothing Spices
+						cost = {{ "i", 3713, 3 }},	-- 3x Soothing Spices
+					}),
+					i(6807),	-- Frog Leg Stew
+				},
 			}),
 			{	-- Stinky's Escape
 				allianceQuestData = q(1222),	-- Stinky's Escape [A]

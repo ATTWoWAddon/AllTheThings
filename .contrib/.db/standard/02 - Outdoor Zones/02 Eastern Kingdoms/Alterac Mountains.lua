@@ -184,10 +184,12 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				coord = { 80.4, 66.8, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { ARATHI_HIGHLANDS, STRANGLETHORN_VALE },
-				cost = { { "i", 3357, 8 } },	-- Liferoot
 				classes = { WARRIOR },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/8 Liferoot
+						cost = {{ "i", 3357, 8 }},	-- 8x Liferoot
+					}),
 					objective(2, {	-- 0/30 Bloodscalp Tusk
 						provider = { "i", 3901 },	-- Bloodscalp Tusk
 						crs = {

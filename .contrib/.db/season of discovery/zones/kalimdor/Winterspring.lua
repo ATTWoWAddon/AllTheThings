@@ -185,10 +185,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, WINTERSPRING },
-				cost = { { "i", 4804, 3 } },	-- Chillwind E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Chillwind E'ko
+						cost = {{ "i", 4804, 3 }},	-- 3x Chillwind E'ko
+					}),
 					i(12457),	-- Juju Chill
 				},
 			}),

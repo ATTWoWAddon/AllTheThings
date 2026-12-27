@@ -658,13 +658,15 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 					{ 53.4, 22.0, EASTERN_PLAGUELANDS },
 				},
 				maps = { DIRE_MAUL, FERALAS, UNGORO_CRATER },
-				cost = {
-					{ "i", 12655, 1 },	-- Enchanted Thorium Bar
-					{ "i", 11562, 5 },	-- Crystal Restore
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 53,
 				groups = {
+					objective(1, {	-- 0/1 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 1 }},	-- Enchanted Thorium Bar
+					}),
+					objective(2, {	-- 0/5 Crystal Restore
+						cost = {{ "i", 11562, 5 }},	-- 5x Crystal Restore
+					}),
 					objective(3, {	-- 0/1 Vial of Dire Water
 						providers = {
 							{ "i",  16973 },	-- Vial of Dire Water

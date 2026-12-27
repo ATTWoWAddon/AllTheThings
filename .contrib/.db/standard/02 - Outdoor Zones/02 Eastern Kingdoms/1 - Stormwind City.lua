@@ -1076,11 +1076,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 						qg = 2357,	-- Merideth Carlson <Horse Breeder>
 						coord = { 52.0, 55.6, HILLSBRAD_FOOTHILLS },
 						cost = {
-							{ "i", 13724, 20 },	-- Enriched Manna Biscuit
 							{ "g", 500000 },	-- 50g
 						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Enriched Manna Biscuit
+								cost = {{ "i", 13724, 20 }},	-- 20x Enriched Manna Biscuit
+							}),
 							objective(1, {	-- 0/1 Manna-Enriched Horse Feed
 								questID = 7643,	-- Ancient Equine Spirit
 								provider = { "i", 18775 },	-- Manna-Enriched Horse Feed
@@ -1853,11 +1855,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				timeline = { REMOVED_4_0_3 },
 				maps = { LOCH_MODAN },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = { HUMAN, GNOME },
 				classes = { MAGE },
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
 					objective(2, {	-- 0/6 Charged Rift Gem
 						providers = {
 							{ "i", 7249 },	-- Charged Rift Gem
@@ -2226,10 +2230,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				timeline = { REMOVED_4_0_3 },
 				maps = { ELWYNN_FOREST },
-				cost = { { "i", 4306, 3 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 16,
 				groups = {
+					objective(1, {	-- 0/3 Silk Cloth
+						cost = {{ "i", 4306, 3 }},	-- 3x Silk Cloth
+					}),
 					objective(2, {	-- 0/2 Clara's Fresh Apple
 						providers = {
 							{ "i",   8683 },	-- Clara's Fresh Apple
@@ -3958,10 +3964,6 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3372, 1 },	-- Leaded Vial
-					{ "i", 4371, 1 },	-- Bronze Tube
-				},
 				races = ALLIANCE_ONLY,
 				classes = { ROGUE },
 				lvl = 20,
@@ -3979,6 +3981,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 							1302,	-- Bernard Gump <Florist>
 							1303,	-- Felicia Gump <Herbalism Supplies>
 						},
+					}),
+					objective(2, {	-- 0/1 Leaded Vial
+						cost = {{ "i", 3372, 1 }},	-- Leaded Vial
+					}),
+					objective(3, {	-- 0/1 Bronze Tube
+						cost = {{ "i", 4371, 1 }},	-- Bronze Tube
 					}),
 					objective(4, {	-- 0/1 Spool of Light Chartreuse Silk Thread
 						providers = {

@@ -231,34 +231,50 @@ maproot(KALIMDOR, FELWOOD, {
 			q(4119, {	-- Corrupted Night Dragon
 				provider = { "o", 164885 },	-- Corrupted Night Dragon
 				coord = { 40.7, 78.3, FELWOOD },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4447, {	-- Corrupted Night Dragon
 				provider = { "o", 173324 },	-- Corrupted Night Dragon
 				coord = { 50.6, 30.4, FELWOOD },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4448, {	-- Corrupted Night Dragon
 				provider = { "o", 174608 },	-- Corrupted Night Dragon
 				coord = { 42.5, 13.9, FELWOOD },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4462, {	-- Corrupted Night Dragon
 				provider = { "o", 174684 },	-- Corrupted Night Dragon
 				coord = { 35.1, 59.0, FELWOOD },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4506, {	-- Corrupted Sabers
 				sourceQuest = 4504,	-- Well of Corruption
@@ -390,130 +406,194 @@ maproot(KALIMDOR, FELWOOD, {
 			q(4117, {	-- Corrupted Whipper Root
 				provider = { "o", 164888 },	-- Corrupted Whipper Root
 				coord = { 40.2, 85.2, FELWOOD },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4443, {	-- Corrupted Whipper Root
 				provider = { "o", 173284 },	-- Corrupted Whipper Root
 				coord = { 50.6, 18.2, FELWOOD },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4444, {	-- Corrupted Whipper Root
 				provider = { "o", 174605 },	-- Corrupted Whipper Root
 				coord = { 49.4, 12.2, FELWOOD },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4445, {	-- Corrupted Whipper Root
 				provider = { "o", 174606 },	-- Corrupted Whipper Root
 				coord = { 40.7, 19.2, FELWOOD },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4446, {	-- Corrupted Whipper Root
 				provider = { "o", 174607 },	-- Corrupted Whipper Root
 				coord = { 43.0, 46.9, FELWOOD },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4461, {	-- Corrupted Whipper Root
 				provider = { "o", 174686 },	-- Corrupted Whipper Root
 				coord = { 34.1, 60.3, FELWOOD },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(996, {	-- Corrupted Windblossom
 				provider = { "o", 174600 },	-- Corrupted Windblossom
 				coord = { 57.5, 20.0, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(998, {	-- Corrupted Windblossom
 				provider = { "o", 174599 },	-- Corrupted Windblossom
 				coord = { 55.8, 7.0, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(1514, {	-- Corrupted Windblossom
 				provider = { "o", 173327 },	-- Corrupted Windblossom
 				coord = { 55.2, 23.5, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4115, {	-- Corrupted Windblossom
 				provider = { "o", 164887 },	-- Corrupted Windblossom
 				coord = { 50.0, 80.0, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4221, {	-- Corrupted Windblossom
 				provider = { "o", 174604 },	-- Corrupted Windblossom
 				coord = { 39.0, 59.1, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4222, {	-- Corrupted Windblossom
 				provider = { "o", 174603 },	-- Corrupted Windblossom
 				coord = { 34.4, 48.8, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4343, {	-- Corrupted Windblossom
 				provider = { "o", 174602 },	-- Corrupted Windblossom
 				coord = { 38.8, 21.9, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4403, {	-- Corrupted Windblossom
 				provider = { "o", 174601 },	-- Corrupted Windblossom
 				coord = { 45.4, 18.3, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4466, {	-- Corrupted Windblossom
 				provider = { "o", 174708 },	-- Corrupted Windblossom
 				coord = { 36.5, 61.9, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4467, {	-- Corrupted Windblossom
 				provider = { "o", 174709 },	-- Corrupted Windblossom
 				coord = { 44.8, 41.7, FELWOOD },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			applyclassicphase(SOD_PHASE_FOUR, q(84384, {	-- Demonic Deceptions
 				qg =  222408,	-- Shadowtooth Emissary

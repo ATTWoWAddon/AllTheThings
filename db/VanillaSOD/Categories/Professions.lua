@@ -2,7 +2,7 @@ if not (C_Seasons and C_Seasons.GetActiveSeason() == 2) then return end
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,cat,h,i,o,prof,q,r=_.CreateAchievement,_.CreateCategory,_.CreateCustomHeader,_.CreateItem,_.CreateObject,_.CreateProfession,_.CreateQuest,_.CreateRecipe;
+local ach,cat,h,i,o,prof,q,qo,r=_.CreateAchievement,_.CreateCategory,_.CreateCustomHeader,_.CreateItem,_.CreateObject,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe;
 categories.Professions=
 h(-44,{SortPriority=25,g={
 h(-12,{
@@ -201,10 +201,24 @@ r(10007,{learnedAt=245,requireSkill=9787}),
 r(10003,{learnedAt=235,requireSkill=9787}),
 r(10015,{learnedAt=260,requireSkill=9787})}})}}),
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5301,82662,82665},coords=14550502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164}),
-q(5301,{altQuests={5283,82662,82665},coords=14540798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164}),
-q(5284,{altQuests={5283,5301,5302},coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=11502,u=2}),
-q(5302,{altQuests={5283,5284,5301},coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=11502,u=2}),
+q(5283,{altQuests={5301,82662,82665},coords=14550502004260,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,g={
+qo(1,{cost={{"i",7937,4}},requireSkill=164}),
+qo(2,{cost={{"i",7936,2}},requireSkill=164}),
+qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
+q(5301,{altQuests={5283,82662,82665},coords=14540798002380,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,g={
+qo(1,{cost={{"i",7937,4}},requireSkill=164}),
+qo(2,{cost={{"i",7936,2}},requireSkill=164}),
+qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
+q(5284,{altQuests={5283,5301,5302},coords=14550498004500,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=11502,u=2,g={
+qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
+qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
+q(5302,{altQuests={5283,5284,5301},coords=14540796002360,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=11502,u=2,g={
+qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
+qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
 q(82662,{altQuests={5283,5301,82665},awp=11502,coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11146,r=2,requireSkill=164}),
 q(82665,{altQuests={5283,5301,82662},awp=11502,coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11178,r=1,requireSkill=164})}})}),
 prof(185,{
@@ -377,12 +391,30 @@ r(19066,{learnedAt=275,requireSkill=10660})}}),
 cat(259,{requireSkill=165,g={
 r(22927,{learnedAt=300,phase=1608,requireSkill=10660})}})}}),
 h(-45,{lvl=40,requireSkill=165,g={
-q(5141,{altQuests={5143,5144},coords=14470374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7866,r=2,requireSkill=165}),
-q(5145,{altQuests={5146,5148},coords=14180626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7867,r=1,requireSkill=165}),
-q(5144,{altQuests={5141,5143},coords=14270636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7868,r=2,requireSkill=165}),
-q(5146,{altQuests={5145,5148},coords=14170282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7869,r=1,requireSkill=165}),
-q(5143,{altQuests={5141,5144},coords=14440894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7870,r=2,requireSkill=165,sourceQuest=2853}),
-q(5148,{altQuests={5145,5146},coords=14340366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7871,r=1,requireSkill=165,sourceQuest=2860})}})}),
+q(5141,{altQuests={5143,5144},coords=14470374006540,learnedAt=225,lvl=40,qg=7866,r=2,requireSkill=165,g={
+qo(1,{cost={{"i",8203,2}},requireSkill=165}),
+qo(2,{cost={{"i",8204,2}},requireSkill=165}),
+qo(3,{cost={{"i",8165,10}},requireSkill=165})}}),
+q(5145,{altQuests={5146,5148},coords=14180626005740,learnedAt=225,lvl=40,qg=7867,r=1,requireSkill=165,g={
+qo(1,{cost={{"i",8203,2}},requireSkill=165}),
+qo(2,{cost={{"i",8204,2}},requireSkill=165}),
+qo(3,{cost={{"i",8165,10}},requireSkill=165})}}),
+q(5144,{altQuests={5141,5143},coords=14270636007600,learnedAt=225,lvl=40,qg=7868,r=2,requireSkill=165,g={
+qo(1,{cost={{"i",7077,2}},requireSkill=165}),
+qo(2,{cost={{"i",7079,2}},requireSkill=165}),
+qo(3,{cost={{"i",7075,2}},requireSkill=165}),
+qo(4,{cost={{"i",7081,2}},requireSkill=165})}}),
+q(5146,{altQuests={5145,5148},coords=14170282004500,learnedAt=225,lvl=40,qg=7869,r=1,requireSkill=165,g={
+qo(1,{cost={{"i",7077,2}},requireSkill=165}),
+qo(2,{cost={{"i",7079,2}},requireSkill=165}),
+qo(3,{cost={{"i",7075,2}},requireSkill=165}),
+qo(4,{cost={{"i",7081,2}},requireSkill=165})}}),
+q(5143,{altQuests={5141,5144},coords=14440894004650,learnedAt=225,lvl=40,qg=7870,r=2,requireSkill=165,sourceQuest=2853,g={
+qo(1,{cost={{"i",8211,1}},requireSkill=165}),
+qo(2,{cost={{"i",8214,1}},requireSkill=165})}}),
+q(5148,{altQuests={5145,5146},coords=14340366003420,learnedAt=225,lvl=40,qg=7871,r=1,requireSkill=165,sourceQuest=2860,g={
+qo(1,{cost={{"i",8211,1}},requireSkill=165}),
+qo(2,{cost={{"i",8214,1}},requireSkill=165})}})}})}),
 prof(633,{awp=10100,c={4},description="Lockpicking needs to be leveled up by practicing on lockboxes found in the world and junkboxes looted by using your pickpocket ability on appropriately leveled mobs.",DontEnforceSkillRequirements=1,OnTooltip=_.OnTooltipDB.ForLockpicking,OnUpdate=_.OnUpdateDB.ForLockpicking,g={
 r(1804,{c={4},providers={{"i",5060}}}),
 r(921,{c={4}})}}),

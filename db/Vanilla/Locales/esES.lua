@@ -2352,7 +2352,6 @@ localize(ObjectNames, {
 	[181672] = "Efigie del Hombre de Mimbre",
 	[190483] = "Cofre de documentos",
 	[190484] = "Cofre de documentos",
-	[201579] = "Fragmento de piedra angular",
 	[207724] = "Restos de naufragio",
 	[375544] = "Figurilla de madera",
 	[100000001] = "Antorcha apagada",

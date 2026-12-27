@@ -368,10 +368,24 @@ r(36128,{learnedAt=260,phase=17,requireSkill=9787,u=2}),
 r(36126,{learnedAt=260,phase=17,requireSkill=9787,u=2})}})}}),
 x(1,{awp=10100,requireSkill=164,g={
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords=870502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,rwp=40003,u=2}),
-q(5301,{altQuests={5283,5284,5302},coords=850798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,rwp=40003,u=2}),
-q(5284,{altQuests={5283,5301,5302},coords=870498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=40003,u=2}),
-q(5302,{altQuests={5283,5284,5301},coords=850796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=40003,u=2})}})}}),
+q(5283,{altQuests={5284,5301,5302},coords=870502004260,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",7937,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",7936,2}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7935,1}},requireSkill=164,u=2})}}),
+q(5301,{altQuests={5283,5284,5302},coords=850798002380,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",7937,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",7936,2}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7935,1}},requireSkill=164,u=2})}}),
+q(5284,{altQuests={5283,5301,5302},coords=870498004500,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
+qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
+q(5302,{altQuests={5283,5284,5301},coords=850796002360,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
+qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}})}})}}),
 x(5,{awp=50004,requireSkill=164})}),
 prof(185,{awp=10100,g={
 h(-12,{awp=30002,requireSkill=185,g={
@@ -2870,12 +2884,30 @@ r(35588,{learnedAt=375,phase=17,requireSkill=10660,u=2})}}),
 cat(935,{requireSkill=165,u=2,g={
 r(35587,{learnedAt=375,phase=17,requireSkill=165,u=2})}})}}),
 h(-45,{lvl=40,requireSkill=165,rwp=40003,u=2,g={
-q(5141,{altQuests={5143,5144},coords=760374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7866,r=2,requireSkill=165,u=2}),
-q(5145,{altQuests={5146,5148},coords=150626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,lvl=40,qg=7867,r=1,requireSkill=165,u=2}),
-q(5144,{altQuests={5141,5143},coords=320636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7868,r=2,requireSkill=165,u=2}),
-q(5146,{altQuests={5145,5148},coords=140282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,lvl=40,qg=7869,r=1,requireSkill=165,u=2}),
-q(5143,{altQuests={5141,5144},coords=690894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7870,r=2,requireSkill=165,sourceQuest=2853,u=2}),
-q(5148,{altQuests={5145,5146},coords=2240366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,lvl=40,qg=7871,r=1,requireSkill=165,sourceQuest=2860,u=2})}})}}),
+q(5141,{altQuests={5143,5144},coords=760374006540,learnedAt=225,lvl=40,qg=7866,r=2,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",8203,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8204,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8165,10}},requireSkill=165,u=2})}}),
+q(5145,{altQuests={5146,5148},coords=150626005740,learnedAt=225,lvl=40,qg=7867,r=1,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",8203,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8204,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8165,10}},requireSkill=165,u=2})}}),
+q(5144,{altQuests={5141,5143},coords=320636007600,learnedAt=225,lvl=40,qg=7868,r=2,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",7077,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",7079,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",7075,2}},requireSkill=165,u=2}),
+qo(4,{cost={{"i",7081,2}},requireSkill=165,u=2})}}),
+q(5146,{altQuests={5145,5148},coords=140282004500,learnedAt=225,lvl=40,qg=7869,r=1,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",7077,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",7079,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",7075,2}},requireSkill=165,u=2}),
+qo(4,{cost={{"i",7081,2}},requireSkill=165,u=2})}}),
+q(5143,{altQuests={5141,5144},coords=690894004650,learnedAt=225,lvl=40,qg=7870,r=2,requireSkill=165,sourceQuest=2853,u=2,g={
+qo(1,{cost={{"i",8211,1}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8214,1}},requireSkill=165,u=2})}}),
+q(5148,{altQuests={5145,5146},coords=2240366003420,learnedAt=225,lvl=40,qg=7871,r=1,requireSkill=165,sourceQuest=2860,u=2,g={
+qo(1,{cost={{"i",8211,1}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8214,1}},requireSkill=165,u=2})}})}})}}),
 x(2,{awp=20003,requireSkill=165})}}),
 prof(633,{awp=10100,c={4},description="Lockpicking now skills up as you level, you no longer need to practice. Hovering over your Pick Lock ability will show the current level of box you can open.",DontEnforceSkillRequirements=1,g={
 r(1804,{c={4}}),

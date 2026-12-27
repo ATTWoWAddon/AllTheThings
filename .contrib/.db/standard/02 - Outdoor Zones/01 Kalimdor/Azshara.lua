@@ -2008,15 +2008,11 @@ maproot(KALIMDOR, AZSHARA, {
 				qg = 8405,	-- Ogtinc
 				coord = { 42.2, 42.6, AZSHARA },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 7972, 1 } },	-- Ichor of Undeath
 				classes = { PRIEST },
 				lvl = 50,
 				groups = {
-					objective(1, {	-- 0/1 Keystone Shard
-						providers = {
-							{ "i", 49094 },	-- Keystone Shard
-							{ "o", 201579 },	-- Keystone Shard
-						},
+					objective(1, {	-- 0/1 Ichor of Undeath
+						cost = {{ "i", 7972, 1 }},	-- Ichor of Undeath
 					}),
 				},
 			})),

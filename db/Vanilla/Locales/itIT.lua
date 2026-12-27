@@ -1877,7 +1877,6 @@ localize(ObjectNames, {
 	[181597] = "Mucchio di Silitisti",
 	[181598] = "Geyser Silitista",
 	[181672] = "Effige dell'Uomo di Paglia",
-	[201579] = "Frammento a Incastro",
 	[207724] = "Pezzi del Relitto",
 })
 for key,value in pairs({

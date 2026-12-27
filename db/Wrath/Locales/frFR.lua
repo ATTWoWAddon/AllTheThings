@@ -3111,7 +3111,6 @@ localize(ObjectNames, {
 	[195344] = "Cristal d'âme abandonné",
 	[195665] = "Coffre d'offrande de la Croisade d'argent",
 	[201367] = "Cœur des brumes",
-	[201579] = "Éclat de la pierre de voûte",
 	[201592] = "Barres de saronite infusée",
 	[201873] = "Armurerie de la canonnière",
 	[201937] = "Vengeance de la Lumière",

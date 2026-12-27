@@ -1770,11 +1770,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = { { "i", 13512, 1 } },	-- Flask of Supreme Power
 					lvl = 58,
 					groups = {
 						objective(1, {	-- 0/40 Blackrock Bracer
 							provider = { "i", 22138 },	-- Blackrock Bracer
+						}),
+						objective(2, {	-- 0/1 Flask of Supreme Power
+							cost = {{ "i", 13512, 1 }},	-- Flask of Supreme Power
 						}),
 					},
 				}),
@@ -2072,13 +2074,19 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 52.4, 27.2, TANARIS },
 					maps = { BURNING_STEPPES },
 					cost = {
-						{ "i", 16006, 1 },	-- Delicate Arcanite Converter
-						{ "i", 16203, 4 },	-- Greater Eternal Essence
-						{ "i", 13423, 10 },	-- Stonescale Oil
 						{ "g", 400000 },	-- 40g
 					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Delicate Arcanite Converter
+							cost = {{ "i", 16006, 1 }},	-- Delicate Arcanite Converter
+						}),
+						objective(2, {	-- 0/4 Greater Eternal Essence
+							cost = {{ "i", 16203, 4 }},	-- 4x Greater Eternal Essence
+						}),
+						objective(3, {	-- 0/10 Stonescale Oil
+							cost = {{ "i", 13423, 10 }},	-- 10x Stonescale Oil
+						}),
 						objective(4, {	-- 0/25 Volcanic Ash
 							providers = {
 								{ "i",  22338 },	-- Volcanic Ash
@@ -2100,14 +2108,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						237,	-- Court of the Highborne
 						238,	-- Prison of Immol'Thar
 					},
-					cost = {
-						{ "i", 20520, 4 },	-- Dark Rune
-						{ "i", 14344, 8 },	-- Large Brilliant Shard
-					},
 					lvl = 58,
 					groups = {
 						objective(1, {	-- 0/1 Jeering Spectre's Essence
 							provider = { "i", 22224 },	-- Jeering Spectre's Essence
+						}),
+						objective(2, {	-- 0/4 Dark Rune
+							cost = {{ "i", 20520, 4 }},	-- 4x Dark Rune
+						}),
+						objective(3, {	-- 0/8 Large Brilliant Shard
+							cost = {{ "i", 14344, 8 }},	-- 8x Large Brilliant Shard
 						}),
 					},
 				}),

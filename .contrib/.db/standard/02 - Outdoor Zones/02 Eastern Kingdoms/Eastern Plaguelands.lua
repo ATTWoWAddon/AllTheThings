@@ -332,8 +332,12 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							sourceQuest = 12717,	-- Noth's Special Brew
 							provider = { "o", 190936 },	-- Plague Cauldron
 							coord = { 56.2, 51.9, THE_SCARLET_ENCLAVE },
-							cost = { { "i", 39328, 20 } },	-- Crusader Skull
 							repeatable = true,
+							groups = {
+								objective(1, {	-- 0/20 Crusader Skull
+									cost = {{ "i", 39328, 20 }},	-- 20x Crusader Skull
+								}),
+							},
 						}),
 						q(12719, {	-- Nowhere to Run And Nowhere to Hide
 							sourceQuest = 12715,	-- The Crypt of Remembrance
@@ -1144,9 +1148,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 						qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
 						coord = { 75.8, 53.8, EASTERN_PLAGUELANDS },
 						timeline = { ADDED_10_1_5 },
-						cost = { { "i", 206375, 1 } },	-- 1x Corruptor's Scourgestone
 						repeatable = true,
-						groups = { i(12844) },	-- Argent Dawn Valor Token
+						groups = {
+							objective(1, {	-- 0/1 Corruptor's Scourgestone
+								cost = {{ "i", 206375, 1 }},	-- Corruptor's Scourgestone
+							}),
+							i(12844),	-- Argent Dawn Valor Token
+						},
 					}),
 					q(76270, {	-- Invader's Scourgestones
 						qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
@@ -1158,9 +1166,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							-- #endif
 						},
 						timeline = { ADDED_10_1_5 },
-						cost = { { "i", 206374, 10 } },	-- 10x Corruptor's Scourgestone
 						repeatable = true,
-						groups = { i(12844) },	-- Argent Dawn Valor Token
+						groups = {
+							objective(1, {	-- 0/10 Corruptor's Scourgestone
+								cost = {{ "i", 206374, 10 }},	-- 10x Corruptor's Scourgestone
+							}),
+							i(12844),	-- Argent Dawn Valor Token
+						},
 					}),
 					q(77243, {	-- Many Corruptor's Scourgestones
 						qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
@@ -1172,9 +1184,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							-- #endif
 						},
 						timeline = { ADDED_10_1_5 },
-						cost = { { "i", 206375, 5 } },	-- 5x Corruptor's Scourgestone
 						repeatable = true,
-						groups = { i(12844) },	-- Argent Dawn Valor Token
+						groups = {
+							objective(1, {	-- 0/5 Corruptor's Scourgestone
+								cost = {{ "i", 206375, 5 }},	-- 5x Corruptor's Scourgestone
+							}),
+							i(12844),	-- Argent Dawn Valor Token
+						},
 					}),
 					q(77242, {	-- Many Invader's Scourgestones
 						qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
@@ -1186,9 +1202,13 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 							-- #endif
 						},
 						timeline = { ADDED_10_1_5 },
-						cost = { { "i", 206374, 50 } },	-- 50x Invader's Scourgestone
 						repeatable = true,
-						groups = { i(12844) },	-- Argent Dawn Valor Token
+						groups = {
+							objective(1, {	-- 0/50 Invader's Scourgestone
+								cost = {{ "i", 206374, 50 }},	-- 50x Invader's Scourgestone
+							}),
+							i(12844),	-- Argent Dawn Valor Token
+						},
 					}),
 				}),
 				n(VENDORS, {
@@ -2482,13 +2502,15 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 				},
 				timeline = { REMOVED_4_0_3 },
 				maps = { DIRE_MAUL, FERALAS, UNGORO_CRATER },
-				cost = {
-					{ "i", 12655, 1 },	-- Enchanted Thorium Bar
-					{ "i", 11562, 5 },	-- Crystal Restore
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 53,
 				groups = {
+					objective(1, {	-- 0/1 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 1 }},	-- Enchanted Thorium Bar
+					}),
+					objective(2, {	-- 0/5 Crystal Restore
+						cost = {{ "i", 11562, 5 }},	-- 5x Crystal Restore
+					}),
 					objective(3, {	-- 0/1 Vial of Dire Water
 						providers = {
 							{ "i",  16973 },	-- Vial of Dire Water

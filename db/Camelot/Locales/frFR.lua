@@ -2275,7 +2275,6 @@ localize(ObjectNames, {
 	[181597] = "Monticule de silithyste",
 	[181598] = "Geyser de silithyste",
 	[181672] = "Effigie de l'homme d'osier",
-	[201579] = "Éclat de la pierre de voûte",
 	[375544] = "Figurine en bois",
 	[386691] = "Livre de la bibliothèque",
 	[386759] = "Livre de la bibliothèque",

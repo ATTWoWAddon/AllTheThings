@@ -2992,7 +2992,6 @@ localize(ObjectNames, {
 	[195274] = "Perna Roubada de Moa",
 	[195344] = "Cristal de Alma Descartado",
 	[201367] = "Coração das Brumas",
-	[201579] = "Fragmento do Monolito",
 	[201592] = "Barras de Saronita Infusas",
 	[201873] = "Arsenal da Belonave",
 	[201937] = "Vingador da Luz",

@@ -795,12 +795,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 						description = "This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",
 						provider = { "o", 2289 },	-- Ruined Lifeboat
 						coord = { 32.5, 81.9, MAP.STRANGLETHORN_VALE },
-						cost = {
-							{ "i", 4457, 10 },	-- Barbecued Buzzard Wing
-							{ "i", 4595, 5 },	-- Junglevine Wine
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Barbecued Buzzard Wing
+								cost = {{ "i", 4457, 10 }},	-- 10x Barbecued Buzzard Wing
+							}),
+							objective(2, {	-- 0/5 Junglevine Wine
+								cost = {{ "i", 4595, 5 }},	-- 5x Junglevine Wine
+							}),
 							objective(1, {	-- 0/1 Smotts' Cutlass
 								questID = 8554,	-- Facing Negolash
 								provider = { "i", 3935 },	-- Smotts' Cutlass
@@ -1395,9 +1397,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 					q(593, {	-- Filling the Soul Gem
 						qg = 2530,	-- Yenniku <Darkspear Hostage>
 						coord = { 39.0, 58.2, MAP.STRANGLETHORN_VALE },
-						cost = { { "i", 3912, 1 } },	-- Soul Gem
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Soul Gem
+								cost = {{ "i", 3912, 1 }},	-- Soul Gem
+							}),
 							objective(1, {	-- 0/1 Filled Soul Gem
 								questID = 592,	-- Saving Yenniku
 								provider = { "i", 3913 },	-- Filled Soul Gem
@@ -1619,10 +1623,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 					q(349, {	-- Stranglethorn Fever
 						qg = 1449,	-- Witch Doctor Unbagwa
 						coord = { 35.2, 60.4, MAP.STRANGLETHORN_VALE },
-						cost = { { "i", 2799, 10 } },	-- Gorilla Fang
 						repeatable = true,
 						lvl = 32,
 						groups = {
+							objective(1, {	-- 0/10 Gorilla Fang
+								cost = {{ "i", 2799, 10 }},	-- 10x Gorilla Fang
+							}),
 							objective(1, {	-- 0/1 Heart of Mokk
 								questID = 348,	-- Stranglethorn Fever
 								provider = { "i", 2797 },	-- Heart of Mokk

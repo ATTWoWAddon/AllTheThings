@@ -186,11 +186,13 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				provider = { "o", 173265 },	-- Wooden Outhouse
 				coord = { 65.5, 62.2, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 15 } },	-- Silk Cloth
 				lvl = 43,
 				groups = {
 					objective(1, {	-- 0/8 Dark Iron Geologist
 						provider = { "n", 5839 },	-- Dark Iron Geologist
+					}),
+					objective(2, {	-- 0/15 Silk Cloth
+						cost = {{ "i", 4306, 15 }},	-- 15x Silk Cloth
 					}),
 				},
 			}),
@@ -408,15 +410,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 					FACTION_THORIUM_BROTHERHOOD, HONORED,
 					-- #endif
 				},
-				cost = {
-					-- #if AFTER WRATH
-					{ "i", 18945, 100 },	-- Dark Iron Residue
-					-- #else
-					{ "i", 18945, 4 },	-- Dark Iron Residue
-					-- #endif
-				},
 				repeatable = true,
 				lvl = lvlsquish(40, 40, 15),
+				groups = {
+					objective(1, {	-- 0/4 or 0/100 Dark Iron Residue
+						cost = {
+							-- #if AFTER WRATH
+							{ "i", 18945, 100 },	-- Dark Iron Residue
+							-- #else
+							{ "i", 18945, 4 },	-- Dark Iron Residue
+							-- #endif
+						},
+					}),
+				},
 			}),
 			q(27981, {	-- Heat That Just Don't Quit
 				sourceQuest = 27965,	-- Thorium Point: The Seat of the Brotherhood

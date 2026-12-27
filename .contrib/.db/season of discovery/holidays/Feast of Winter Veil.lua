@@ -365,14 +365,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			coord = { 33.4, 67.0, IRONFORGE },
 			timeline = { ADDED_1_8_4 },
 			cost = {
-				{ "i", 8150, 1 },	-- Deeprock Salt
 				{ "g", 50000 },	-- 5g
 			},
 			requireSkill = COOKING,
 			races = ALLIANCE_ONLY,
 			isYearly = true,
 			lvl = 40,
-			groups = { i(21213) },	-- Preserved Holly
+			groups = {
+				objective(1, {	-- 0/1 Deeprock Salt
+					cost = {{ "i", 8150, 1 }},	-- Deeprock Salt
+				}),
+				i(21213),	-- Preserved Holly
+			},
 		}),
 		q(8799, {	-- The Hero of the Day (Horde)
 			description = 'Requires Cooking Skill Level 300',
@@ -381,14 +385,18 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 			coord = { 53.2, 66.6, ORGRIMMAR },
 			timeline = { ADDED_1_8_4 },
 			cost = {
-				{ "i", 8150, 1 },	-- Deeprock Salt
 				{ "g", 50000 },	-- 5g
 			},
 			requireSkill = COOKING,
 			races = HORDE_ONLY,
 			isYearly = true,
 			lvl = 40,
-			groups = { i(21213) },	-- Preserved Holly
+			groups = {
+				objective(1, {	-- 0/1 Deeprock Salt
+					cost = {{ "i", 8150, 1 }},	-- Deeprock Salt
+				}),
+				i(21213),	-- Preserved Holly
+			},
 		}),
 		q(7062, {	-- The Reason for the Season (Alliance)
 			qg = 1365,	-- Goli Krumn

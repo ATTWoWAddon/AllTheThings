@@ -171,14 +171,18 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 		n(QUESTS, {
 			q(1193, {	-- A Broken Trap
 				description = "Use the items on the Broken Trap to trap Guard Slip'kik. It takes a few seconds to finish fixing the trap.\n\nYou must activate this trap in order to do the Tribute Run.",
-				cost = {
-					{ "i", 15994, 1 },	-- Thorium Widget
-					{ "i", 3829, 1 },	-- Frost Oil
-				},
 				provider = { "o", 179485 },	-- Broken Trap
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
 				lvl = 56,
+				groups = {
+					objective(1, {	-- 0/1 Thorium Widget
+						cost = {{ "i", 15994, 1 }},	-- Thorium Widget
+					}),
+					objective(2, {	-- 0/1 Frost Oil
+						cost = {{ "i", 3829, 1 }},	-- Frost Oil
+					}),
+				},
 			}),
 			q(7463, {	-- Arcane Refreshment
 				qg = 14368,	-- Lorekeeper Lydros
@@ -389,20 +393,28 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 			}),
 			q(5525, {	-- Free Knot!
 				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
-				cost = { { "i", 18250, 1 } },	-- Gordok Shackle Key
 				qg = 14338,	-- Knot Thimblejack
 				maps = GORDOK_COMMONS_MAPS,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Gordok Shackle Key
+						cost = {{ "i", 18250, 1 }},	-- Gordok Shackle Key
+					}),
+				},
 			}),
 			q(7429, {	-- Free Knot! (repeatable)
 				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
-				cost = { { "i", 18250, 1 } },	-- Gordok Shackle Key
 				sourceQuest = 5525,	-- Free Knot!
 				qg = 14338,	-- Knot Thimblejack
 				maxReputation = { FACTION_STEAMWHEEDLE_CARTEL, EXALTED },
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Gordok Shackle Key
+						cost = {{ "i", 18250, 1 }},	-- Gordok Shackle Key
+					}),
+				},
 			}),
 			q(7505, {	-- Frost Shock and You
 				qg = 14381,	-- Lorekeeper Javon
@@ -493,15 +505,21 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18333, 1 },	-- Libram of Focus
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 4 },	-- Large Brilliant Shard
-					{ "i", 12753, 2 },	-- Skin of Shadow
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Focus
+						cost = {{ "i", 18333, 1 }},	-- Libram of Focus
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/4 Large Brilliant Shard
+						cost = {{ "i", 14344, 4 }},	-- 4x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/2 Skin of Shadow
+						cost = {{ "i", 12753, 2 }},	-- 2x Skin of Shadow
+					}),
 					i(18330),	-- Arcanum of Focus
 				},
 			}),
@@ -513,15 +531,21 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18334, 1 },	-- Libram of Protection
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 2 },	-- Large Brilliant Shard
-					{ "i", 12735, 1 },	-- Frayed Abomination Stitching
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Protection
+						cost = {{ "i", 18334, 1 }},	-- Libram of Protection
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/2 Large Brilliant Shard
+						cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/1 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 1 }},	-- Frayed Abomination Stitching
+					}),
 					i(18331),	-- Arcanum of Protection
 				},
 			}),
@@ -533,15 +557,21 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18332, 1 },	-- Libram of Rapidity
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 2 },	-- Large Brilliant Shard
-					{ "i", 12938, 2 },	-- Blood of Heroes
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Rapidity
+						cost = {{ "i", 18332, 1 }},	-- Libram of Rapidity
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/2 Large Brilliant Shard
+						cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/2 Blood of Heroes
+						cost = {{ "i", 12938, 2 }},	-- 2x Blood of Heroes
+					}),
 					i(18329),	-- Arcanum of Rapidity
 				},
 			}),
@@ -593,14 +623,20 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 			q(5518, {	-- The Gordok Ogre Suit
 				qg = 14338,	-- Knot Thimblejack
 				maps = GORDOK_COMMONS_MAPS,
-				cost = {
-					{ "i", 14048, 4 },	-- Bolt of Runecloth
-					{ "i", 8170, 8 },	-- Rugged Leather
-					{ "i", 14341, 2 },	-- Rune Thread
-					{ "i", 18240, 1 },	-- Ogre Tannin
-				},
 				lvl = 56,
 				groups = {
+					objective(1, {	-- 0/4 Bolt of Runecloth
+						cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+					}),
+					objective(2, {	-- 0/8 Rugged Leather
+						cost = {{ "i", 8170, 8 }},	-- 8x Rugged Leather
+					}),
+					objective(3, {	-- 0/2 Rune Thread
+						cost = {{ "i", 14341, 2 }},	-- 2x Rune Thread
+					}),
+					objective(4, {	-- 0/1 Ogre Tannin
+						cost = {{ "i", 18240, 1 }},	-- Ogre Tannin
+					}),
 					r(22813, {	-- Gordok Ogre Suit
 						requireSkill = TAILORING,
 					}),
@@ -617,15 +653,23 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14338,	-- Knot Thimblejack
 				maxReputation = { FACTION_STEAMWHEEDLE_CARTEL, EXALTED },
 				maps = GORDOK_COMMONS_MAPS,
-				cost = {
-					{ "i", 14048, 4 },	-- Bolt of Runecloth
-					{ "i", 8170, 8 },	-- Rugged Leather
-					{ "i", 14341, 2 },	-- Rune Thread
-					{ "i", 18240, 1 },	-- Ogre Tannin
-				},
 				repeatable = true,
 				lvl = 56,
 				sym = {{ "select", "itemID", 18258 }},	-- Gordok Ogre Suit
+				groups = {
+					objective(1, {	-- 0/4 Bolt of Runecloth
+						cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+					}),
+					objective(2, {	-- 0/8 Rugged Leather
+						cost = {{ "i", 8170, 8 }},	-- 8x Rugged Leather
+					}),
+					objective(3, {	-- 0/2 Rune Thread
+						cost = {{ "i", 14341, 2 }},	-- 2x Rune Thread
+					}),
+					objective(4, {	-- 0/1 Ogre Tannin
+						cost = {{ "i", 18240, 1 }},	-- Ogre Tannin
+					}),
+				},
 			}),
 			q(5528, {	-- The Gordok Taste Test
 				description = "With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",

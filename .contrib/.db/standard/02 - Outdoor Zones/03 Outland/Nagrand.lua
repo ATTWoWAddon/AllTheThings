@@ -1228,15 +1228,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					description = "This quest is only accessible when the Alliance controls Halaa.",
 					qg = 18817,	-- Chief Researcher Kartos
 					coord = { 41.2, 44.2, NAGRAND },
-					cost = {
-						-- #if AFTER 3.1.0
-						{ "i", 26043, 10 },	-- Oshu'gun Crystal Powder Sample
-						-- #else
-						{ "i", 26043, 20 },	-- Oshu'gun Crystal Powder Sample
-						-- #endif
-					},
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 or 0/20 Oshu'gun Crystal Powder Sample
+							cost = {
+								-- #if AFTER 3.1.0
+								{ "i", 26043, 10 },	-- Oshu'gun Crystal Powder Sample
+								-- #else
+								{ "i", 26043, 20 },	-- Oshu'gun Crystal Powder Sample
+								-- #endif
+							},
+						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),
@@ -1245,16 +1247,18 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10076,	-- Oshu'gun Crystal Powder (Alliance Version)
 					qg = 18817,	-- Chief Researcher Kartos
 					coord = { 41.2, 44.2, NAGRAND },
-					cost = {
-						-- #if AFTER 3.1.0
-						{ "i", 26043, 10 },	-- Oshu'gun Crystal Powder Sample
-						-- #else
-						{ "i", 26043, 20 },	-- Oshu'gun Crystal Powder Sample
-						-- #endif
-					},
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/10 or 0/20 Oshu'gun Crystal Powder Sample
+							cost = {
+								-- #if AFTER 3.1.0
+								{ "i", 26043, 10 },	-- Oshu'gun Crystal Powder Sample
+								-- #else
+								{ "i", 26043, 20 },	-- Oshu'gun Crystal Powder Sample
+								-- #endif
+							},
+						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),
@@ -1262,15 +1266,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					description = "This quest is only accessible when the Horde controls Halaa.",
 					qg = 18816,	-- Chief Researcher Amereldine
 					coord = { 41.2, 44.2, NAGRAND },
-					cost = {
-						-- #if AFTER 3.1.0
-						{ "i", 26042, 10 },	-- Oshu'gun Crystal Powder Sample
-						-- #else
-						{ "i", 26042, 20 },	-- Oshu'gun Crystal Powder Sample
-						-- #endif
-					},
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/10 or 0/20 Oshu'gun Crystal Powder Sample
+							cost = {
+								-- #if AFTER 3.1.0
+								{ "i", 26042, 10 },	-- Oshu'gun Crystal Powder Sample
+								-- #else
+								{ "i", 26042, 20 },	-- Oshu'gun Crystal Powder Sample
+								-- #endif
+							},
+						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),
@@ -1279,16 +1285,18 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 10074,	-- Oshu'gun Crystal Powder (Horde Version)
 					qg = 18816,	-- Chief Researcher Amereldine
 					coord = { 41.2, 44.2, NAGRAND },
-					cost = {
-						-- #if AFTER 3.1.0
-						{ "i", 26042, 10 },	-- Oshu'gun Crystal Powder Sample
-						-- #else
-						{ "i", 26042, 20 },	-- Oshu'gun Crystal Powder Sample
-						-- #endif
-					},
 					races = HORDE_ONLY,
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/10 or 0/20 Oshu'gun Crystal Powder Sample
+							cost = {
+								-- #if AFTER 3.1.0
+								{ "i", 26042, 10 },	-- Oshu'gun Crystal Powder Sample
+								-- #else
+								{ "i", 26042, 20 },	-- Oshu'gun Crystal Powder Sample
+								-- #endif
+							},
+						}),
 						i(26044),	-- Halaa Research Token
 					},
 				}),

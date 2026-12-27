@@ -1161,10 +1161,12 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				coord = { 46.0, 57.0, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
 				maps = { ARATHI_HIGHLANDS },
-				cost = { { "i", 1529, 1 } },	-- Jade
 				classes = { MAGE },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Jade
+						cost = {{ "i", 1529, 1 }},	-- Jade
+					}),
 					objective(2, {	-- 0/1 Bolt Charged Bramble
 						providers = {
 							{ "i", 7272 },	-- Bolt Charged Bramble
@@ -1240,15 +1242,16 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE TBC
-				cost = { { "i", 3853, 1 } },	-- Moonsteel Broadsword
-				-- #endif
 				lvl = 30,
 				groups = {
 					-- #if AFTER TBC
 					objective(1, {	-- Razorspine's Sword
 						provider = { "i", 33110 },	-- Razorspine's Sword
 						cr = 23841,	-- Razorspine
+					}),
+					-- #else
+					objective(1, {	-- 0/1 Moonsteel Broadsword
+						cost = {{ "i", 3853, 1 }},	-- Moonsteel Broadsword
 					}),
 					-- #endif
 					i(5016),	-- Artisan's Trousers
@@ -2301,9 +2304,13 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3713, 3 } },	-- Soothing Spices
 				lvl = 30,
-				groups = { i(6807) },	-- Frog Leg Stew
+				groups = {
+					objective(1, {	-- 0/3 Soothing Spices
+						cost = {{ "i", 3713, 3 }},	-- 3x Soothing Spices
+					}),
+					i(6807),	-- Frog Leg Stew
+				},
 			}),
 			-- #endif
 			{	-- Stinky's Escape

@@ -758,7 +758,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41911 },	-- Amaranthine Hops (technically part of this quest)
 							provider = { "n", 109738 },	-- Fleuris Asterleaf
 							maps = { VALSHARAH },
-							cost = { { "i", 124113, 20 } },	-- 20x Stonehide Leather
+							groups = {
+								objective(1, {	-- 0/20 Stonehide Leather
+									cost = {{ "i", 124113, 20 }},	-- 20x Stonehide Leather
+								}),
+							},
 						}),
 						q(41059, {	-- Halls of Valor: Odyn's Cauldron
 							sourceQuests = { 41040 },	-- Halls of Valor: The Brewmaster

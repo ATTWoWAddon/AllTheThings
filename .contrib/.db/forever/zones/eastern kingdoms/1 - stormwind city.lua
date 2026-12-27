@@ -513,11 +513,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 						qg = 2357,	-- Merideth Carlson <Horse Breeder>
 						coord = { 52.0, 55.6, MAP.HILLSBRAD_FOOTHILLS },
 						cost = {
-							{ "i", 13724, 20 },	-- Enriched Manna Biscuit
 							{ "g", 500000 },	-- 50g
 						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Enriched Manna Biscuit
+								cost = {{ "i", 13724, 20 }},	-- 20x Enriched Manna Biscuit
+							}),
 							objective(1, {	-- 0/1 Manna-Enriched Horse Feed
 								questID = 7643,	-- Ancient Equine Spirit
 								provider = { "i", 18775 },	-- Manna-Enriched Horse Feed

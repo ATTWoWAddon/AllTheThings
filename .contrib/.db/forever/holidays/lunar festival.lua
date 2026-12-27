@@ -135,10 +135,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8882, {	-- Cluster Launcher
 				qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 				coord = { 53.8, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21737),	-- Schematic: Cluster Launcher (RECIPE!)
 				},
@@ -146,10 +148,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8880, {	-- Cluster Rockets
 				qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 				coord = { 53.8, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21741, {	-- Cluster Rocket Recipes
 						i(21730),	-- Schematic: Blue Rocket Cluster (RECIPE!)
@@ -398,10 +402,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8862, {	-- Elune's Candle
 				qg = 15864,	-- Valadar Starsong
 				coord = { 53.6, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				isYearly = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21713),	-- Elune's Candle
 				},
@@ -409,18 +415,22 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8863, {	-- Festival Dumplings
 				qg = 15864,	-- Valadar Starsong
 				coord = { 53.6, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 1 } },
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 1 }},	-- Coin of Ancestry
+					}),
 					i(21537),	-- Festival Dumplings
 				},
 			}),
 			q(8864, {	-- Festive Lunar Dresses
 				qg = 15864,	-- Valadar Starsong
 				coord = { 53.6, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21157),	-- Festive Green Dress
 					i(21538),	-- Festive Pink Dress
 					i(21539),	-- Festive Purple Dress
@@ -430,9 +440,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8865, {	-- Festive Lunar Pant Suits
 				qg = 15864,	-- Valadar Starsong
 				coord = { 53.6, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				isYearly = true,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21541),	-- Festive Black Pant Suit
 					i(21544),	-- Festive Blue Pant Suit
 					i(21543),	-- Festive Teal Pant Suit
@@ -442,10 +454,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8878, {	-- Festive Recipes
 				qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 				coord = { 53.8, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21722),	-- Pattern: Festival Dress (RECIPE!)
 					i(21723),	-- Pattern: Festival Suit (RECIPE!)
@@ -454,10 +468,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8877, {	-- Firework Launcher
 				qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 				coord = { 53.8, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21738),	-- Schematic: Firework Launcher (RECIPE!)
 				},
@@ -470,10 +486,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8881, {	-- Large Cluster Rockets
 				qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 				coord = { 53.8, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21743, {	-- Large Cluster Rocket Recipes
 						i(21733),	-- Schematic: Large Blue Rocket Cluster (RECIPE!)
@@ -485,10 +503,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8879, {	-- Large Rockets
 				qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 				coord = { 53.8, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21742, {	-- Large Rocket Recipes
 						i(21727),	-- Schematic: Large Blue Rocket (RECIPE!)
@@ -528,10 +548,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(createHeader({
 			q(8876, {	-- Small Rockets
 				qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 				coord = { 53.8, 35.3, MAP.MOONGLADE },
-				cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 				repeatable = true,
 				lvl = 25,
 				groups = {
+					objective(1, {	-- 0/5 Coin of Ancestry
+						cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+					}),
 					i(21640),	-- Lunar Festival Fireworks Pack
 					i(21740, {	-- Small Rocket Recipes
 						i(21724),	-- Schematic: Small Blue Rocket (RECIPE!)

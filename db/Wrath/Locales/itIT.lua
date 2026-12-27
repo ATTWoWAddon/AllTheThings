@@ -2633,7 +2633,6 @@ localize(ObjectNames, {
 	[195274] = "Zampa di Zampalunga Rubata",
 	[195344] = "Cristallo d'Anima Scartato",
 	[201367] = "Cuore delle Nebbie",
-	[201579] = "Frammento a Incastro",
 	[201592] = "Lingotti di Saronite Infusa",
 	[201873] = "Armeria della Cannoniera",
 	[201937] = "Vendetta della Luce",

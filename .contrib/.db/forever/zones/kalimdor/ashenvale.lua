@@ -1197,11 +1197,13 @@ maproot(MAP.KALIMDOR, MAP.ASHENVALE, {
 					q(6581, {	-- Warsong Saw Blades
 						qg = 12724,	-- Pixel
 						coord = { 73.0, 61.4, MAP.ASHENVALE },
-						cost = { { "i", 4369, 1 } },	-- Deadly Blunderbuss
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 22,
 						groups = {
+							objective(1, {	-- 0/1 Deadly Blunderbuss
+								cost = {{ "i", 4369, 1 }},	-- Deadly Blunderbuss
+							}),
 							objective(1, {	-- 0/1 Warsong Saw Blades
 								questID = 6571,	-- Warsong Supplies
 								provider = { "i", 16742 },	-- Warsong Saw Blades

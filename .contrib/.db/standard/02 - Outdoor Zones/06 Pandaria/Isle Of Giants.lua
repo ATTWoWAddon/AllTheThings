@@ -73,9 +73,13 @@ maproot(PANDARIA, {
 				}),
 				q(32616, {	-- A Large Pile of Dinosaur Bones
 					qg = 70022,	-- Ku'ma <The Bone Collector>
-					cost = { { "i", 94288, 999 } },	-- Giant Dinosaur Bone
 					repeatable = true,
-					groups = { i(94190) },	-- Spectral Porcupette (PET!)
+					groups = {
+						objective(1, {	-- 0/999 Giant Dinosaur Bone
+							cost = {{ "i", 94288, 999 }},	-- 999x Giant Dinosaur Bone
+						}),
+						i(94190),	-- Spectral Porcupette (PET!)
+					},
 				}),
 				q(32617, {	-- A Mountain of Dinosaur Bones
 					qg = 70022,	-- Ku'ma <The Bone Collector>

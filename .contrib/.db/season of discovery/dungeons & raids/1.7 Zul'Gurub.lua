@@ -30,33 +30,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(DRUID, bubbleDown({ classes = { DRUID }, lvl = 58 }, {
 				q(8192, {	-- Animist's Caress [Druid]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19821, 1 },	-- Punctured Voodoo Doll [Druid]
-					},
 					repeatable = true,
-					groups = { i(19790) },	-- Animist's Caress [Druid]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Druid]
+							cost = {{ "i", 19821, 1 }},	-- Punctured Voodoo Doll [Druid]
+						}),
+						i(19790),	-- Animist's Caress [Druid]
+					},
 				}),
 				q(8065, {	-- Paragons of Power: The Haruspex's Tunic [Revered]
 					qg = 14904,	-- Maywiki of Zuldazar
 					coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19722, 1 } },	-- Primal Hakkari Tabard
-					groups = { i(19838) },	-- Zandalar Haruspex's Tunic
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Tabard
+							cost = {{ "i", 19722, 1 }},	-- Primal Hakkari Tabard
+						}),
+						i(19838),	-- Zandalar Haruspex's Tunic
+					},
 				}),
 				q(8057, {	-- Paragons of Power: The Haruspex's Bracers [Friendly]
 					qg = 14904,	-- Maywiki of Zuldazar
 					coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19718, 1 } },	-- Primal Hakkari Stanchion
-					groups = { i(19840) },	-- Zandalar Haruspex's Bracers
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Stanchion
+							cost = {{ "i", 19718, 1 }},	-- Primal Hakkari Stanchion
+						}),
+						i(19840),	-- Zandalar Haruspex's Bracers
+					},
 				}),
 				q(8064, {	-- Paragons of Power: The Haruspex's Belt [Honored]
 					qg = 14904,	-- Maywiki of Zuldazar
 					coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19720, 1 } },	-- Primal Hakkari Sash
-					groups = { i(19839) },	-- Zandalar Haruspex's Belt
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Sash
+							cost = {{ "i", 19720, 1 }},	-- Primal Hakkari Sash
+						}),
+						i(19839),	-- Zandalar Haruspex's Belt
+					},
 				}),
 				q(8110, {	-- Enchanted South Seas Kelp [Friendly]
 					qg = 14904,	-- Maywiki of Zuldazar
@@ -89,33 +105,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(HUNTER, bubbleDown({ classes = { HUNTER }, lvl = 58 }, {
 				q(8187, {	-- Falcon's Call [Hunter]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19816, 1 },	-- Punctured Voodoo Doll [Hunter]
-					},
 					repeatable = true,
-					groups = { i(19785) },	-- Falcon's Call [Hunter]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Hunter]
+							cost = {{ "i", 19816, 1 }},	-- Punctured Voodoo Doll [Hunter]
+						}),
+						i(19785),	-- Falcon's Call [Hunter]
+					},
 				}),
 				q(8067, {	-- Paragons of Power: The Predator's Mantle [Revered]
 					qg = 14905,	-- Falthir the Sightless
 					coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19724, 1 } },	-- Primal Hakkari Aegis
-					groups = { i(19831) },	-- Zandalar Predator's Mantle
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Aegis
+							cost = {{ "i", 19724, 1 }},	-- Primal Hakkari Aegis
+						}),
+						i(19831),	-- Zandalar Predator's Mantle
+					},
 				}),
 				q(8062, {	-- Paragons of Power: The Predator's Bracers [Friendly]
 					qg = 14905,	-- Falthir the Sightless
 					coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19716, 1 } },	-- Primal Hakkari Bindings
-					groups = { i(19833) },	-- Zandalar Predator's Bracers
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Bindings
+							cost = {{ "i", 19716, 1 }},	-- Primal Hakkari Bindings
+						}),
+						i(19833),	-- Zandalar Predator's Bracers
+					},
 				}),
 				q(8066, {	-- Paragons of Power: The Predator's Belt [Honored]
 					qg = 14905,	-- Falthir the Sightless
 					coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19721, 1 } },	-- Primal Hakkari Shawl
-					groups = { i(19832) },	-- Zandalar Predator's Belt
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Shawl
+							cost = {{ "i", 19721, 1 }},	-- Primal Hakkari Shawl
+						}),
+						i(19832),	-- Zandalar Predator's Belt
+					},
 				}),
 				q(8145, {	-- The Maelstrom's Tendril [Friendly]
 					qg = 14905,	-- Falthir the Sightless
@@ -148,33 +180,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(MAGE, bubbleDown({ classes = { MAGE }, lvl = 58 }, {
 				q(8189, {	-- Presence of Sight [Mage]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19818, 1 },	-- Punctured Voodoo Doll [Mage]
-					},
 					repeatable = true,
-					groups = { i(19787) },	-- Presence of Sight [Mage]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Mage]
+							cost = {{ "i", 19818, 1 }},	-- Punctured Voodoo Doll [Mage]
+						}),
+						i(19787),	-- Presence of Sight [Mage]
+					},
 				}),
 				q(8068, {	-- Paragons of Power: The Illusionist's Mantle [Honored]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19721, 1 } },	-- Primal Hakkari Shawl
-					groups = { i(19845) },	-- Zandalar Illusionist's Mantle
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Shawl
+							cost = {{ "i", 19721, 1 }},	-- Primal Hakkari Shawl
+						}),
+						i(19845),	-- Zandalar Illusionist's Mantle
+					},
 				}),
 				q(8069, {	-- Paragons of Power: The Illusionist's Robes [Revered]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19723, 1 } },	-- Primal Hakkari Kossack
-					groups = { i(20034) },	-- Zandalar Illusionist's Robe
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Kossack
+							cost = {{ "i", 19723, 1 }},	-- Primal Hakkari Kossack
+						}),
+						i(20034),	-- Zandalar Illusionist's Robe
+					},
 				}),
 				q(8060, {	-- Paragons of Power: The Illusionist's Wraps [Friendly]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19716, 1 } },	-- Primal Hakkari Bindings
-					groups = { i(19846) },	-- Zandalar Illusionist's Wraps
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Bindings
+							cost = {{ "i", 19716, 1 }},	-- Primal Hakkari Bindings
+						}),
+						i(19846),	-- Zandalar Illusionist's Wraps
+					},
 				}),
 				q(8101, {	-- The Pebble of Kajaro [Friendly]
 					qg = 14903,	-- Al'tabim the All-Seeing
@@ -207,33 +255,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(PALADIN, bubbleDown({ classes = { PALADIN }, lvl = 58 }, {
 				q(8185, {	-- Syncretist's Sigil [Paladin]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19815, 1 },	-- Punctured Voodoo Doll [Paladin]
-					},
 					repeatable = true,
-					groups = { i(19783) },	-- Syncretist's Sigil [Paladin]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Paladin]
+							cost = {{ "i", 19815, 1 }},	-- Punctured Voodoo Doll [Paladin]
+						}),
+						i(19783),	-- Syncretist's Sigil [Paladin]
+					},
 				}),
 				q(8055, {	-- Paragons of Power: The Freethinker's Breastplate [Revered]
 					qg = 14902,	-- Jin'rokh the Breaker
 					coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19722, 1 } },	-- Primal Hakkari Tabard
-					groups = { i(19825) },	-- Zandalar Freethinker's Breastplate
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Tabard
+							cost = {{ "i", 19722, 1 }},	-- Primal Hakkari Tabard
+						}),
+						i(19825),	-- Zandalar Freethinker's Breastplate
+					},
 				}),
 				q(8053, {	-- Paragons of Power: The Freethinker's Armguards [Friendly]
 					qg = 14902,	-- Jin'rokh the Breaker
 					coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19716, 1 } },	-- Primal Hakkari Bindings
-					groups = { i(19827) },	-- Zandalar Freethinker's Armguards
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Bindings
+							cost = {{ "i", 19716, 1 }},	-- Primal Hakkari Bindings
+						}),
+						i(19827),	-- Zandalar Freethinker's Armguards
+					},
 				}),
 				q(8054, {	-- Paragons of Power: The Freethinker's Belt [Honored]
 					qg = 14902,	-- Jin'rokh the Breaker
 					coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19721, 1 } },	-- Primal Hakkari Shawl
-					groups = { i(19826) },	-- Zandalar Freethinker's Belt
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Shawl
+							cost = {{ "i", 19721, 1 }},	-- Primal Hakkari Shawl
+						}),
+						i(19826),	-- Zandalar Freethinker's Belt
+					},
 				}),
 				q(8045, {	-- The Heathen's Brand [Friendly]
 					qg = 14902,	-- Jin'rokh the Breaker
@@ -266,33 +330,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(PRIEST, bubbleDown({ classes = { PRIEST }, lvl = 58 }, {
 				q(8191, {	-- Prophetic Aura [Priest]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19820, 1 },	-- Punctured Voodoo Doll [Priest]
-					},
 					repeatable = true,
-					groups = { i(19789) },	-- Prophetic Aura [Priest]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Priest]
+							cost = {{ "i", 19820, 1 }},	-- Punctured Voodoo Doll [Priest]
+						}),
+						i(19789),	-- Prophetic Aura [Priest]
+					},
 				}),
 				q(8071, {	-- Paragons of Power: The Confessor's Mantle [Revered]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19724, 1 } },	-- Primal Hakkari Aegis
-					groups = { i(19841) },	-- Zandalar Confessor's Mantle
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Aegis
+							cost = {{ "i", 19724, 1 }},	-- Primal Hakkari Aegis
+						}),
+						i(19841),	-- Zandalar Confessor's Mantle
+					},
 				}),
 				q(8061, {	-- Paragons of Power: The Confessor's Wraps [Friendly]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19718, 1 } },	-- Primal Hakkari Stanchion
-					groups = { i(19843) },	-- Zandalar Confessor's Wraps
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Stanchion
+							cost = {{ "i", 19718, 1 }},	-- Primal Hakkari Stanchion
+						}),
+						i(19843),	-- Zandalar Confessor's Wraps
+					},
 				}),
 				q(8070, {	-- Paragons of Power: The Confessor's Bindings [Honored]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19720, 1 } },	-- Primal Hakkari Sash
-					groups = { i(19842) },	-- Zandalar Confessor's Bindings
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Sash
+							cost = {{ "i", 19720, 1 }},	-- Primal Hakkari Sash
+						}),
+						i(19842),	-- Zandalar Confessor's Bindings
+					},
 				}),
 				q(8049, {	-- The Eye of Zuldazar [Friendly]
 					qg = 14903,	-- Al'tabim the All-Seeing
@@ -325,33 +405,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(ROGUE, bubbleDown({ classes = { ROGUE }, lvl = 58 }, {
 				q(8186, {	-- Death's Embrace [Rogue]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19814, 1 },	-- Punctured Voodoo Doll [Rogue]
-					},
 					repeatable = true,
-					groups = { i(19784) },	-- Death's Embrace [Rogue]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Rogue]
+							cost = {{ "i", 19814, 1 }},	-- Punctured Voodoo Doll [Rogue]
+						}),
+						i(19784),	-- Death's Embrace [Rogue]
+					},
 				}),
 				q(8072, {	-- Paragons of Power: The Madcap's Mantle [Honored]
 					qg = 14905,	-- Falthir the Sightless
 					coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19719, 1 } },	-- Primal Hakkari Girdle
-					groups = { i(19835) },	-- Zandalar Madcap's Mantle
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Girdle
+							cost = {{ "i", 19719, 1 }},	-- Primal Hakkari Girdle
+						}),
+						i(19835),	-- Zandalar Madcap's Mantle
+					},
 				}),
 				q(8073, {	-- Paragons of Power: The Madcap's Tunic [Revered]
 					qg = 14905,	-- Falthir the Sightless
 					coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19724, 1 } },	-- Primal Hakkari Aegis
-					groups = { i(19834) },	-- Zandalar Madcap's Tunic
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Aegis
+							cost = {{ "i", 19724, 1 }},	-- Primal Hakkari Aegis
+						}),
+						i(19834),	-- Zandalar Madcap's Tunic
+					},
 				}),
 				q(8063, {	-- Paragons of Power: The Madcap's Bracers [Friendly]
 					qg = 14905,	-- Falthir the Sightless
 					coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19717, 1 } },	-- Primal Hakkari Armsplint
-					groups = { i(19836) },	-- Zandalar Madcap's Bracers
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Armsplint
+							cost = {{ "i", 19717, 1 }},	-- Primal Hakkari Armsplint
+						}),
+						i(19836),	-- Zandalar Madcap's Bracers
+					},
 				}),
 				q(8141, {	-- Zandalarian Shadow Talisman [Friendly]
 					qg = 14905,	-- Falthir the Sightless
@@ -384,33 +480,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(SHAMAN, bubbleDown({ classes = { SHAMAN }, lvl = 58 }, {
 				q(8188, {	-- Vodouisant's Vigilant Embrace [Shaman]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19817, 1 },	-- Punctured Voodoo Doll [Shaman]
-					},
 					repeatable = true,
-					groups = { i(19786) },	-- Vodouisant's Vigilant Embrace [Shaman]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Shaman]
+							cost = {{ "i", 19817, 1 }},	-- Punctured Voodoo Doll [Shaman]
+						}),
+						i(19786),	-- Vodouisant's Vigilant Embrace [Shaman]
+					},
 				}),
 				q(8075, {	-- Paragons of Power: The Augur's Hauberk [Revered]
 					qg = 14904,	-- Maywiki of Zuldazar
 					coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19722, 1 } },	-- Primal Hakkari Tabard
-					groups = { i(19828) },	-- Zandalar Augur's Hauberk
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Tabard
+							cost = {{ "i", 19722, 1 }},	-- Primal Hakkari Tabard
+						}),
+						i(19828),	-- Zandalar Augur's Hauberk
+					},
 				}),
 				q(8056, {	-- Paragons of Power: The Augur's Bracers [Friendly]
 					qg = 14904,	-- Maywiki of Zuldazar
 					coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19717, 1 } },	-- Primal Hakkari Armsplint
-					groups = { i(19830) },	-- Zandalar Augur's Bracers
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Armsplint
+							cost = {{ "i", 19717, 1 }},	-- Primal Hakkari Armsplint
+						}),
+						i(19830),	-- Zandalar Augur's Bracers
+					},
 				}),
 				q(8074, {	-- Paragons of Power: The Augur's Belt [Honored]
 					qg = 14904,	-- Maywiki of Zuldazar
 					coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19719, 1 } },	-- Primal Hakkari Girdle
-					groups = { i(19829) },	-- Zandalar Augur's Belt
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Girdle
+							cost = {{ "i", 19719, 1 }},	-- Primal Hakkari Girdle
+						}),
+						i(19829),	-- Zandalar Augur's Belt
+					},
 				}),
 				q(8116, {	-- Vision of Voodress [Friendly]
 					qg = 14904,	-- Maywiki of Zuldazar
@@ -443,33 +555,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(WARLOCK, bubbleDown({ classes = { WARLOCK }, lvl = 58 }, {
 				q(8190, {	-- Hoodoo Hex [Warlock]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19819, 1 },	-- Punctured Voodoo Doll [Warlock]
-					},
 					repeatable = true,
-					groups = { i(19788) },	-- Hoodoo Hex [Warlock]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Warlock]
+							cost = {{ "i", 19819, 1 }},	-- Punctured Voodoo Doll [Warlock]
+						}),
+						i(19788),	-- Hoodoo Hex [Warlock]
+					},
 				}),
 				q(8076, {	-- Paragons of Power: The Demoniac's Mantle [Honored]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19720, 1 } },	-- Primal Hakkari Sash
-					groups = { i(19849) },	-- Zandalar Demoniac's Mantle
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Sash
+							cost = {{ "i", 19720, 1 }},	-- Primal Hakkari Sash
+						}),
+						i(19849),	-- Zandalar Demoniac's Mantle
+					},
 				}),
 				q(8077, {	-- Paragons of Power: The Demoniac's Robes [Revered]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19723, 1 } },	-- Primal Hakkari Kossack
-					groups = { i(20033) },	-- Zandalar Demoniac's Robe
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Kossack
+							cost = {{ "i", 19723, 1 }},	-- Primal Hakkari Kossack
+						}),
+						i(20033),	-- Zandalar Demoniac's Robe
+					},
 				}),
 				q(8059, {	-- Paragons of Power: The Demoniac's Wraps [Friendly]
 					qg = 14903,	-- Al'tabim the All-Seeing
 					coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19718, 1 } },	-- Primal Hakkari Stanchion
-					groups = { i(19848) },	-- Zandalar Demoniac's Wraps
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Stanchion
+							cost = {{ "i", 19718, 1 }},	-- Primal Hakkari Stanchion
+						}),
+						i(19848),	-- Zandalar Demoniac's Wraps
+					},
 				}),
 				q(8106, {	-- Kezan's Taint [Friendly]
 					qg = 14903,	-- Al'tabim the All-Seeing
@@ -502,33 +630,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			cl(WARRIOR, bubbleDown({ classes = { WARRIOR }, lvl = 58 }, {
 				q(8184, {	-- Presence of Might [Warrior]
 					qg = 15042,	-- Zanza the Restless
-					cost = {
-						{ "i", 22637, 1 },	-- Primal Hakkari Idol
-						{ "i", 19813, 1 },	-- Punctured Voodoo Doll [Warrior]
-					},
 					repeatable = true,
-					groups = { i(19782) },	-- Presence of Might [Warrior]
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Idol
+							cost = {{ "i", 22637, 1 }},	-- Primal Hakkari Idol
+						}),
+						objective(2, {	-- 0/1 Punctured Voodoo Doll [Warrior]
+							cost = {{ "i", 19813, 1 }},	-- Punctured Voodoo Doll [Warrior]
+						}),
+						i(19782),	-- Presence of Might [Warrior]
+					},
 				}),
 				q(8079, {	-- Paragons of Power: The Vindicator's Breastplate [Revered]
 					qg = 14902,	-- Jin'rokh the Breaker
 					coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-					cost = { { "i", 19723, 1 } },	-- Primal Hakkari Kossack
-					groups = { i(19822) },	-- Zandalar Vindicator's Breastplate
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Kossack
+							cost = {{ "i", 19723, 1 }},	-- Primal Hakkari Kossack
+						}),
+						i(19822),	-- Zandalar Vindicator's Breastplate
+					},
 				}),
 				q(8058, {	-- Paragons of Power: The Vindicator's Armguards [Friendly]
 					qg = 14902,	-- Jin'rokh the Breaker
 					coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-					cost = { { "i", 19717, 1 } },	-- Primal Hakkari Armsplint
-					groups = { i(19824) },	-- Zandalar Vindicator's Armguards
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Armsplint
+							cost = {{ "i", 19717, 1 }},	-- Primal Hakkari Armsplint
+						}),
+						i(19824),	-- Zandalar Vindicator's Armguards
+					},
 				}),
 				q(8078, {	-- Paragons of Power: The Vindicator's Belt [Honored]
 					qg = 14902,	-- Jin'rokh the Breaker
 					coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 					minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-					cost = { { "i", 19719, 1 } },	-- Primal Hakkari Girdle
-					groups = { i(19823) },	-- Zandalar Vindicator's Belt
+					groups = {
+						objective(1, {	-- 0/1 Primal Hakkari Girdle
+							cost = {{ "i", 19719, 1 }},	-- Primal Hakkari Girdle
+						}),
+						i(19823),	-- Zandalar Vindicator's Belt
+					},
 				}),
 				q(8041, {	-- Strength of Mount Mugamba [Friendly]
 					qg = 14902,	-- Jin'rokh the Breaker
@@ -601,22 +745,32 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 				coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 				minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-				cost = { { "i", 19858, 1 } },	-- Zandalar Honor Token
 				repeatable = true,
 				lvl = 58,
-				groups = { i(20031) },	-- Essence Mango
+				groups = {
+					objective(1, {	-- 0/1 Zandalar Honor Token
+						cost = {{ "i", 19858, 1 }},	-- Zandalar Honor Token
+					}),
+					i(20031),	-- Essence Mango
+				},
 			}),
 			q(8238, {	-- Gurubashi, Vilebranch, and Witherbark Coins
 				qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 				coord = { 14.5, 15.8, STRANGLETHORN_VALE },
-				cost = {
-					{ "i", 19701, 1 },	-- Gurubashi Coin
-					{ "i", 19702, 1 },	-- Vilebranch Coin
-					{ "i", 19703, 1 },	-- Witherbark Coin
-				},
 				repeatable = true,
 				lvl = 58,
-				groups = { i(19858) },	-- Zandalar Honor Token
+				groups = {
+					objective(1, {	-- 0/1 Gurubashi Coin
+						cost = {{ "i", 19701, 1 }},	-- Gurubashi Coin
+					}),
+					objective(2, {	-- 0/1 Vilebranch Coin
+						cost = {{ "i", 19702, 1 }},	-- Vilebranch Coin
+					}),
+					objective(3, {	-- 0/1 Witherbark Coin
+						cost = {{ "i", 19703, 1 }},	-- Witherbark Coin
+					}),
+					i(19858),	-- Zandalar Honor Token
+				},
 			}),
 			q(8227, {	-- Nat's Measuring Tape
 				provider = { "o", 180366 },	-- Battered Tackle Box
@@ -628,23 +782,31 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			q(8239, {	-- Sandfury, Skullsplitter, and Bloodscalp Coins
 				qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 				coord = { 14.5, 15.8, STRANGLETHORN_VALE },
-				cost = {
-					{ "i", 19704, 1 },	-- Sandfury Coin
-					{ "i", 19705, 1 },	-- Skullsplitter Coin
-					{ "i", 19706, 1 },	-- Bloodscalp Coin
-				},
 				repeatable = true,
 				lvl = 58,
-				groups = { i(19858) },	-- Zandalar Honor Token
+				groups = {
+					objective(1, {	-- 0/1 Sandfury Coin
+						cost = {{ "i", 19704, 1 }},	-- Sandfury Coin
+					}),
+					objective(2, {	-- 0/1 Skullsplitter Coin
+						cost = {{ "i", 19705, 1 }},	-- Skullsplitter Coin
+					}),
+					objective(3, {	-- 0/1 Bloodscalp Coin
+						cost = {{ "i", 19706, 1 }},	-- Bloodscalp Coin
+					}),
+					i(19858),	-- Zandalar Honor Token
+				},
 			}),
 			q(8246, {	-- Signets of the Zandalar
 				qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 				coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 				minReputation = { FACTION_ZANDALAR_TRIBE, EXALTED },	-- Zandalari Tribe
-				cost = { { "i", 19858, 15 } },	-- Zandalar Honor Token
 				repeatable = true,
 				lvl = 58,
 				groups = {
+					objective(1, {	-- 0/15 Zandalar Honor Token
+						cost = {{ "i", 19858, 15 }},	-- 15x Zandalar Honor Token
+					}),
 					i(20077),	-- Zandalar Signet of Might
 					i(20076),	-- Zandalar Signet of Mojo
 					i(20078),	-- Zandalar Signet of Serenity
@@ -686,10 +848,12 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 				coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 				minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-				cost = { { "i", 19858, 1 } },	-- Zandalar Honor Token
 				repeatable = true,
 				lvl = 58,
 				groups = {
+					objective(1, {	-- 0/1 Zandalar Honor Token
+						cost = {{ "i", 19858, 1 }},	-- Zandalar Honor Token
+					}),
 					i(20080),	-- Sheen of Zanza
 					i(20079),	-- Spirit of Zanza
 					i(20081),	-- Swiftness of Zanza
@@ -698,14 +862,20 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			q(8195, {	-- Zulian, Razzashi, and Hakkari Coins
 				qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 				coord = { 14.5, 15.8, STRANGLETHORN_VALE },
-				cost = {
-					{ "i", 19698, 1 },	-- Zulian Coin
-					{ "i", 19699, 1 },	-- Razzashi Coin
-					{ "i", 19700, 1 },	-- Hakkari Coin
-				},
 				repeatable = true,
 				lvl = 58,
-				groups = { i(19858) },	-- Zandalar Honor Token
+				groups = {
+					objective(1, {	-- 0/1 Zulian Coin
+						cost = {{ "i", 19698, 1 }},	-- Zulian Coin
+					}),
+					objective(2, {	-- 0/1 Razzashi Coin
+						cost = {{ "i", 19699, 1 }},	-- Razzashi Coin
+					}),
+					objective(3, {	-- 0/1 Hakkari Coin
+						cost = {{ "i", 19700, 1 }},	-- Hakkari Coin
+					}),
+					i(19858),	-- Zandalar Honor Token
+				},
 			}),
 		}
 		)
@@ -1322,12 +1492,14 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(DRUID, bubbleDown({ classes = { DRUID }, lvl = 58 }, {
 						q(8192, {	-- Animist's Caress [Druid]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19821, 1 },	-- Punctured Voodoo Doll [Druid]
-							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Druid]
+									cost = {{ "i", 19821, 1 }},	-- Punctured Voodoo Doll [Druid]
+								}),
 								i(231354),	-- Animist's Caress [Druid]
 								i(231355),	-- Animist's Balance
 								i(231357),	-- Animist's Fury
@@ -1338,22 +1510,34 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							qg = 14904,	-- Maywiki of Zuldazar
 							coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19722, 1 } },	-- Primal Hakkari Tabard
-							groups = { i(231317) },	-- Zandalar Haruspex's Tunic
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Tabard
+									cost = {{ "i", 19722, 1 }},	-- Primal Hakkari Tabard
+								}),
+								i(231317),	-- Zandalar Haruspex's Tunic
+							},
 						}),
 						q(8057, {	-- Paragons of Power: The Haruspex's Bracers [Friendly]
 							qg = 14904,	-- Maywiki of Zuldazar
 							coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19718, 1 } },	-- Primal Hakkari Stanchion
-							groups = { i(231319) },	-- Zandalar Haruspex's Bracers
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Stanchion
+									cost = {{ "i", 19718, 1 }},	-- Primal Hakkari Stanchion
+								}),
+								i(231319),	-- Zandalar Haruspex's Bracers
+							},
 						}),
 						q(8064, {	-- Paragons of Power: The Haruspex's Belt [Honored]
 							qg = 14904,	-- Maywiki of Zuldazar
 							coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19720, 1 } },	-- Primal Hakkari Sash
-							groups = { i(231318) },	-- Zandalar Haruspex's Belt
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Sash
+									cost = {{ "i", 19720, 1 }},	-- Primal Hakkari Sash
+								}),
+								i(231318),	-- Zandalar Haruspex's Belt
+							},
 						}),
 						q(8110, {	-- Enchanted South Seas Kelp [Friendly]
 							qg = 14904,	-- Maywiki of Zuldazar
@@ -1386,33 +1570,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(HUNTER, bubbleDown({ classes = { HUNTER }, lvl = 58 }, {
 						q(8187, {	-- Falcon's Call [Hunter]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19816, 1 },	-- Punctured Voodoo Doll [Hunter]
-							},
 							repeatable = true,
-							groups = { i(231359) },	-- Falcon's Call [Hunter]
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Hunter]
+									cost = {{ "i", 19816, 1 }},	-- Punctured Voodoo Doll [Hunter]
+								}),
+								i(231359),	-- Falcon's Call [Hunter]
+							},
 						}),
 						q(8067, {	-- Paragons of Power: The Predator's Mantle [Revered]
 							qg = 14905,	-- Falthir the Sightless
 							coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19724, 1 } },	-- Primal Hakkari Aegis
-							groups = { i(231321) },	-- Zandalar Predator's Mantle
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Aegis
+									cost = {{ "i", 19724, 1 }},	-- Primal Hakkari Aegis
+								}),
+								i(231321),	-- Zandalar Predator's Mantle
+							},
 						}),
 						q(8062, {	-- Paragons of Power: The Predator's Bracers [Friendly]
 							qg = 14905,	-- Falthir the Sightless
 							coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19716, 1 } },	-- Primal Hakkari Bindings
-							groups = { i(231323) },	-- Zandalar Predator's Bracers
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Bindings
+									cost = {{ "i", 19716, 1 }},	-- Primal Hakkari Bindings
+								}),
+								i(231323),	-- Zandalar Predator's Bracers
+							},
 						}),
 						q(8066, {	-- Paragons of Power: The Predator's Belt [Honored]
 							qg = 14905,	-- Falthir the Sightless
 							coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19721, 1 } },	-- Primal Hakkari Shawl
-							groups = { i(231322) },	-- Zandalar Predator's Belt
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Shawl
+									cost = {{ "i", 19721, 1 }},	-- Primal Hakkari Shawl
+								}),
+								i(231322),	-- Zandalar Predator's Belt
+							},
 						}),
 						q(8145, {	-- The Maelstrom's Tendril [Friendly]
 							qg = 14905,	-- Falthir the Sightless
@@ -1445,33 +1645,49 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(MAGE, bubbleDown({ classes = { MAGE }, lvl = 58 }, {
 						q(8189, {	-- Presence of Sight [Mage]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19818, 1 },	-- Punctured Voodoo Doll [Mage]
-							},
 							repeatable = true,
-							groups = { i(19787) },	-- Presence of Sight [Mage]
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Mage]
+									cost = {{ "i", 19818, 1 }},	-- Punctured Voodoo Doll [Mage]
+								}),
+								i(19787),	-- Presence of Sight [Mage]
+							},
 						}),
 						q(8068, {	-- Paragons of Power: The Illusionist's Mantle [Honored]
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19721, 1 } },	-- Primal Hakkari Shawl
-							groups = { i(231325) },	-- Zandalar Illusionist's Mantle
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Shawl
+									cost = {{ "i", 19721, 1 }},	-- Primal Hakkari Shawl
+								}),
+								i(231325),	-- Zandalar Illusionist's Mantle
+							},
 						}),
 						q(8069, {	-- Paragons of Power: The Illusionist's Robes [Revered]
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19723, 1 } },	-- Primal Hakkari Kossack
-							groups = { i(231327) },	-- Zandalar Illusionist's Robe
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Kossack
+									cost = {{ "i", 19723, 1 }},	-- Primal Hakkari Kossack
+								}),
+								i(231327),	-- Zandalar Illusionist's Robe
+							},
 						}),
 						q(8060, {	-- Paragons of Power: The Illusionist's Wraps [Friendly]
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19716, 1 } },	-- Primal Hakkari Bindings
-							groups = { i(231326) },	-- Zandalar Illusionist's Wraps
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Bindings
+									cost = {{ "i", 19716, 1 }},	-- Primal Hakkari Bindings
+								}),
+								i(231326),	-- Zandalar Illusionist's Wraps
+							},
 						}),
 						q(8101, {	-- The Pebble of Kajaro [Friendly]
 							qg = 14903,	-- Al'tabim the All-Seeing
@@ -1520,22 +1736,34 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							qg = 14902,	-- Jin'rokh the Breaker
 							coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19722, 1 } },	-- Primal Hakkari Tabard
-							groups = { i(231329) },	-- Zandalar Freethinker's Breastplate
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Tabard
+									cost = {{ "i", 19722, 1 }},	-- Primal Hakkari Tabard
+								}),
+								i(231329),	-- Zandalar Freethinker's Breastplate
+							},
 						}),
 						q(8053, {	-- Paragons of Power: The Freethinker's Armguards [Friendly]
 							qg = 14902,	-- Jin'rokh the Breaker
 							coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19716, 1 } },	-- Primal Hakkari Bindings
-							groups = { i(231331) },	-- Zandalar Freethinker's Armguards
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Bindings
+									cost = {{ "i", 19716, 1 }},	-- Primal Hakkari Bindings
+								}),
+								i(231331),	-- Zandalar Freethinker's Armguards
+							},
 						}),
 						q(8054, {	-- Paragons of Power: The Freethinker's Belt [Honored]
 							qg = 14902,	-- Jin'rokh the Breaker
 							coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19721, 1 } },	-- Primal Hakkari Shawl
-							groups = { i(231330) },	-- Zandalar Freethinker's Belt
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Shawl
+									cost = {{ "i", 19721, 1 }},	-- Primal Hakkari Shawl
+								}),
+								i(231330),	-- Zandalar Freethinker's Belt
+							},
 						}),
 						q(8045, {	-- The Heathen's Brand [Friendly]
 							qg = 14902,	-- Jin'rokh the Breaker
@@ -1582,22 +1810,34 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19724, 1 } },	-- Primal Hakkari Aegis
-							groups = { i(231333) },	-- Zandalar Confessor's Mantle
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Aegis
+									cost = {{ "i", 19724, 1 }},	-- Primal Hakkari Aegis
+								}),
+								i(231333),	-- Zandalar Confessor's Mantle
+							},
 						}),
 						q(8061, {	-- Paragons of Power: The Confessor's Wraps [Friendly]
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19718, 1 } },	-- Primal Hakkari Stanchion
-							groups = { i(231335) },	-- Zandalar Confessor's Wraps
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Stanchion
+									cost = {{ "i", 19718, 1 }},	-- Primal Hakkari Stanchion
+								}),
+								i(231335),	-- Zandalar Confessor's Wraps
+							},
 						}),
 						q(8070, {	-- Paragons of Power: The Confessor's Bindings [Honored]
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19720, 1 } },	-- Primal Hakkari Sash
-							groups = { i(231334) },	-- Zandalar Confessor's Bindings
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Sash
+									cost = {{ "i", 19720, 1 }},	-- Primal Hakkari Sash
+								}),
+								i(231334),	-- Zandalar Confessor's Bindings
+							},
 						}),
 						q(8049, {	-- The Eye of Zuldazar [Friendly]
 							qg = 14903,	-- Al'tabim the All-Seeing
@@ -1644,22 +1884,34 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							qg = 14905,	-- Falthir the Sightless
 							coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19719, 1 } },	-- Primal Hakkari Girdle
-							groups = { i(231338) },	-- Zandalar Madcap's Mantle
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Girdle
+									cost = {{ "i", 19719, 1 }},	-- Primal Hakkari Girdle
+								}),
+								i(231338),	-- Zandalar Madcap's Mantle
+							},
 						}),
 						q(8073, {	-- Paragons of Power: The Madcap's Tunic [Revered]
 							qg = 14905,	-- Falthir the Sightless
 							coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19724, 1 } },	-- Primal Hakkari Aegis
-							groups = { i(231337) },	-- Zandalar Madcap's Tunic
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Aegis
+									cost = {{ "i", 19724, 1 }},	-- Primal Hakkari Aegis
+								}),
+								i(231337),	-- Zandalar Madcap's Tunic
+							},
 						}),
 						q(8063, {	-- Paragons of Power: The Madcap's Bracers [Friendly]
 							qg = 14905,	-- Falthir the Sightless
 							coord = { 14.1, 13.7, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19717, 1 } },	-- Primal Hakkari Armsplint
-							groups = { i(231339) },	-- Zandalar Madcap's Bracers
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Armsplint
+									cost = {{ "i", 19717, 1 }},	-- Primal Hakkari Armsplint
+								}),
+								i(231339),	-- Zandalar Madcap's Bracers
+							},
 						}),
 						q(8141, {	-- Zandalarian Shadow Talisman [Friendly]
 							qg = 14905,	-- Falthir the Sightless
@@ -1708,22 +1960,34 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							qg = 14904,	-- Maywiki of Zuldazar
 							coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19722, 1 } },	-- Primal Hakkari Tabard
-							groups = { i(231341) },	-- Zandalar Augur's Hauberk
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Tabard
+									cost = {{ "i", 19722, 1 }},	-- Primal Hakkari Tabard
+								}),
+								i(231341),	-- Zandalar Augur's Hauberk
+							},
 						}),
 						q(8056, {	-- Paragons of Power: The Augur's Bracers [Friendly]
 							qg = 14904,	-- Maywiki of Zuldazar
 							coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19717, 1 } },	-- Primal Hakkari Armsplint
-							groups = { i(231343) },	-- Zandalar Augur's Bracers
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Armsplint
+									cost = {{ "i", 19717, 1 }},	-- Primal Hakkari Armsplint
+								}),
+								i(231343),	-- Zandalar Augur's Bracers
+							},
 						}),
 						q(8074, {	-- Paragons of Power: The Augur's Belt [Honored]
 							qg = 14904,	-- Maywiki of Zuldazar
 							coord = { 15.3, 16.0, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19719, 1 } },	-- Primal Hakkari Girdle
-							groups = { i(231342) },	-- Zandalar Augur's Belt
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Girdle
+									cost = {{ "i", 19719, 1 }},	-- Primal Hakkari Girdle
+								}),
+								i(231342),	-- Zandalar Augur's Belt
+							},
 						}),
 						q(8116, {	-- Vision of Voodress [Friendly]
 							qg = 14904,	-- Maywiki of Zuldazar
@@ -1770,22 +2034,34 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19720, 1 } },	-- Primal Hakkari Sash
-							groups = { i(231349) },	-- Zandalar Demoniac's Mantle
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Sash
+									cost = {{ "i", 19720, 1 }},	-- Primal Hakkari Sash
+								}),
+								i(231349),	-- Zandalar Demoniac's Mantle
+							},
 						}),
 						q(8077, {	-- Paragons of Power: The Demoniac's Robes [Revered]
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19723, 1 } },	-- Primal Hakkari Kossack
-							groups = { i(231348) },	-- Zandalar Demoniac's Robe
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Kossack
+									cost = {{ "i", 19723, 1 }},	-- Primal Hakkari Kossack
+								}),
+								i(231348),	-- Zandalar Demoniac's Robe
+							},
 						}),
 						q(8059, {	-- Paragons of Power: The Demoniac's Wraps [Friendly]
 							qg = 14903,	-- Al'tabim the All-Seeing
 							coord = { 15.3, 16.1, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19718, 1 } },	-- Primal Hakkari Stanchion
-							groups = { i(231347) },	-- Zandalar Demoniac's Wraps
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Stanchion
+									cost = {{ "i", 19718, 1 }},	-- Primal Hakkari Stanchion
+								}),
+								i(231347),	-- Zandalar Demoniac's Wraps
+							},
 						}),
 						q(8106, {	-- Kezan's Taint [Friendly]
 							qg = 14903,	-- Al'tabim the All-Seeing
@@ -1832,22 +2108,34 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							qg = 14902,	-- Jin'rokh the Breaker
 							coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-							cost = { { "i", 19723, 1 } },	-- Primal Hakkari Kossack
-							groups = { i(231353) },	-- Zandalar Vindicator's Breastplate
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Kossack
+									cost = {{ "i", 19723, 1 }},	-- Primal Hakkari Kossack
+								}),
+								i(231353),	-- Zandalar Vindicator's Breastplate
+							},
 						}),
 						q(8058, {	-- Paragons of Power: The Vindicator's Armguards [Friendly]
 							qg = 14902,	-- Jin'rokh the Breaker
 							coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, FRIENDLY },
-							cost = { { "i", 19717, 1 } },	-- Primal Hakkari Armsplint
-							groups = { i(231351) },	-- Zandalar Vindicator's Armguards
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Armsplint
+									cost = {{ "i", 19717, 1 }},	-- Primal Hakkari Armsplint
+								}),
+								i(231351),	-- Zandalar Vindicator's Armguards
+							},
 						}),
 						q(8078, {	-- Paragons of Power: The Vindicator's Belt [Honored]
 							qg = 14902,	-- Jin'rokh the Breaker
 							coord = { 15.3, 14.4, STRANGLETHORN_VALE },
 							minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-							cost = { { "i", 19719, 1 } },	-- Primal Hakkari Girdle
-							groups = { i(231352) },	-- Zandalar Vindicator's Belt
+							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Girdle
+									cost = {{ "i", 19719, 1 }},	-- Primal Hakkari Girdle
+								}),
+								i(231352),	-- Zandalar Vindicator's Belt
+							},
 						}),
 						q(8041, {	-- Strength of Mount Mugamba [Friendly]
 							qg = 14902,	-- Jin'rokh the Breaker
@@ -1920,22 +2208,32 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 						qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 						coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 						minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
-						cost = { { "i", 19858, 1 } },	-- Zandalar Honor Token
 						repeatable = true,
 						lvl = 58,
-						groups = { i(20031) },	-- Essence Mango
+						groups = {
+							objective(1, {	-- 0/1 Zandalar Honor Token
+								cost = {{ "i", 19858, 1 }},	-- Zandalar Honor Token
+							}),
+							i(20031),	-- Essence Mango
+						},
 					}),
 					q(8238, {	-- Gurubashi, Vilebranch, and Witherbark Coins
 						qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 						coord = { 14.5, 15.8, STRANGLETHORN_VALE },
-						cost = {
-							{ "i", 19701, 1 },	-- Gurubashi Coin
-							{ "i", 19702, 1 },	-- Vilebranch Coin
-							{ "i", 19703, 1 },	-- Witherbark Coin
-						},
 						repeatable = true,
 						lvl = 58,
-						groups = { i(19858) },	-- Zandalar Honor Token
+						groups = {
+							objective(1, {	-- 0/1 Gurubashi Coin
+								cost = {{ "i", 19701, 1 }},	-- Gurubashi Coin
+							}),
+							objective(2, {	-- 0/1 Vilebranch Coin
+								cost = {{ "i", 19702, 1 }},	-- Vilebranch Coin
+							}),
+							objective(3, {	-- 0/1 Witherbark Coin
+								cost = {{ "i", 19703, 1 }},	-- Witherbark Coin
+							}),
+							i(19858),	-- Zandalar Honor Token
+						},
 					}),
 					q(8227, {	-- Nat's Measuring Tape
 						provider = { "o", 180366 },	-- Battered Tackle Box
@@ -1947,23 +2245,31 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					q(8239, {	-- Sandfury, Skullsplitter, and Bloodscalp Coins
 						qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 						coord = { 14.5, 15.8, STRANGLETHORN_VALE },
-						cost = {
-							{ "i", 19704, 1 },	-- Sandfury Coin
-							{ "i", 19705, 1 },	-- Skullsplitter Coin
-							{ "i", 19706, 1 },	-- Bloodscalp Coin
-						},
 						repeatable = true,
 						lvl = 58,
-						groups = { i(19858) },	-- Zandalar Honor Token
+						groups = {
+							objective(1, {	-- 0/1 Sandfury Coin
+								cost = {{ "i", 19704, 1 }},	-- Sandfury Coin
+							}),
+							objective(2, {	-- 0/1 Skullsplitter Coin
+								cost = {{ "i", 19705, 1 }},	-- Skullsplitter Coin
+							}),
+							objective(3, {	-- 0/1 Bloodscalp Coin
+								cost = {{ "i", 19706, 1 }},	-- Bloodscalp Coin
+							}),
+							i(19858),	-- Zandalar Honor Token
+						},
 					}),
 					q(8246, {	-- Signets of the Zandalar
 						qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 						coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 						minReputation = { FACTION_ZANDALAR_TRIBE, EXALTED },	-- Zandalari Tribe
-						cost = { { "i", 19858, 15 } },	-- Zandalar Honor Token
 						repeatable = true,
 						lvl = 58,
 						groups = {
+							objective(1, {	-- 0/15 Zandalar Honor Token
+								cost = {{ "i", 19858, 15 }},	-- 15x Zandalar Honor Token
+							}),
 							i(20077),	-- Zandalar Signet of Might
 							i(20076),	-- Zandalar Signet of Mojo
 							i(20078),	-- Zandalar Signet of Serenity
@@ -2018,10 +2324,12 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 						qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 						coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 						minReputation = { FACTION_ZANDALAR_TRIBE, REVERED },
-						cost = { { "i", 19858, 1 } },	-- Zandalar Honor Token
 						repeatable = true,
 						lvl = 58,
 						groups = {
+							objective(1, {	-- 0/1 Zandalar Honor Token
+								cost = {{ "i", 19858, 1 }},	-- Zandalar Honor Token
+							}),
 							i(20080),	-- Sheen of Zanza
 							i(20079),	-- Spirit of Zanza
 							i(20081),	-- Swiftness of Zanza
@@ -2030,14 +2338,20 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					q(8195, {	-- Zulian, Razzashi, and Hakkari Coins
 						qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 						coord = { 14.5, 15.8, STRANGLETHORN_VALE },
-						cost = {
-							{ "i", 19698, 1 },	-- Zulian Coin
-							{ "i", 19699, 1 },	-- Razzashi Coin
-							{ "i", 19700, 1 },	-- Hakkari Coin
-						},
 						repeatable = true,
 						lvl = 58,
-						groups = { i(19858) },	-- Zandalar Honor Token
+						groups = {
+							objective(1, {	-- 0/1 Zulian Coin
+								cost = {{ "i", 19698, 1 }},	-- Zulian Coin
+							}),
+							objective(2, {	-- 0/1 Razzashi Coin
+								cost = {{ "i", 19699, 1 }},	-- Razzashi Coin
+							}),
+							objective(3, {	-- 0/1 Hakkari Coin
+								cost = {{ "i", 19700, 1 }},	-- Hakkari Coin
+							}),
+							i(19858),	-- Zandalar Honor Token
+						},
 					}),
 				}),
 				n(COMMON_BOSS_DROPS, {

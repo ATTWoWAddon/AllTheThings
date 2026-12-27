@@ -2093,13 +2093,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12802,	-- My Heart is in Your Hands
 					qg = 26701,	-- Image of Drakuru
 					coord = { 44.9, 28.3, GRIZZLY_HILLS },
-					cost = {{ "i", 36758, 5 }},	-- 5x Sacred Mojo
 					groups = {
 						objective(1, {	-- 0/1 Drakkari Tablets
 							providers = {
 								{ "i", 36757 },	-- Drakkari Tablets
 								{ "o", 188461 },	-- Drakkari Tablets
 							},
+						}),
+						objective(2, {	-- 0/5 Sacred Mojo
+							cost = {{ "i", 36758, 5 }},	-- 5x Sacred Mojo
 						}),
 						i(39022),	-- Helm of Rising Smoke
 						i(39051),	-- Plane-Shifted Boots

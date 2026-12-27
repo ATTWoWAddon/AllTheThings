@@ -270,10 +270,12 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 733,	-- Sergeant Yohwa
 				coord = { 38.0, 3.3, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2633, 7 } },	-- Jungle Remedy
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/7 Jungle Remedy
+						cost = {{ "i", 2633, 7 }},	-- 7x Jungle Remedy
+					}),
 					objective(2, {	-- 0/1 Venom Fern Extract
 						providers = {
 							{ "i", 2634 },	-- Venom Fern Extract
@@ -1598,9 +1600,11 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 					q(593, {	-- Filling the Soul Gem
 						qg = 2530,	-- Yenniku <Darkspear Hostage>
 						coord = { 39.0, 58.2, STRANGLETHORN_VALE },
-						cost = { { "i", 3912, 1 } },	-- Soul Gem
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Soul Gem
+								cost = {{ "i", 3912, 1 }},	-- Soul Gem
+							}),
 							objective(1, {	-- 0/1 Filled Soul Gem
 								questID = 592,	-- Saving Yenniku
 								provider = { "i", 3913 },	-- Filled Soul Gem

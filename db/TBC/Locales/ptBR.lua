@@ -2558,7 +2558,6 @@ localize(ObjectNames, {
 	[190483] = "Baú de Documentos",
 	[190484] = "Baú de Documentos",
 	[194092] = "Urna Enegrecida",
-	[201579] = "Fragmento do Monolito",
 	[207724] = "Destroços do Naufrágio",
 	[375544] = "Estatueta de Madeira",
 	[100000001] = "Tocha Apagada",

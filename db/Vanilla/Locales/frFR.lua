@@ -2291,7 +2291,6 @@ localize(ObjectNames, {
 	[181672] = "Effigie de l'homme d'osier",
 	[190483] = "Coffre de documents",
 	[190484] = "Coffre de documents",
-	[201579] = "Éclat de la pierre de voûte",
 	[207724] = "Débris d’épave",
 	[375544] = "Figurine en bois",
 	[100000001] = "Torche éteinte",

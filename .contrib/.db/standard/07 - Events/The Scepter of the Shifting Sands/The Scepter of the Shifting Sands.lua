@@ -120,12 +120,14 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					sourceQuest = 8585,	-- The Isle of Dread!
 					qg = 8125,	-- Dirge Quikcleave <Butcher>
 					coord = { 52.6, 28.1, TANARIS },
-					cost = {
-						{ "i", 9061, 20 },	-- Goblin Rocket Fuel
-						{ "i", 8150, 20 },	-- Deeprock Salt
-					},
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/20 Goblin Rocket Fuel
+							cost = {{ "i", 9061, 20 }},	-- 20x Goblin Rocket Fuel
+						}),
+						objective(2, {	-- 0/20 Deeprock Salt
+							cost = {{ "i", 8150, 20 }},	-- 20x Deeprock Salt
+						}),
 						i(21025),	-- Recipe: Dirge's Kickin' Chimaerok Chops (RECIPE!)
 					},
 				}),
@@ -248,23 +250,33 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					},
 					qg = 11811,	-- Narain Soothfancy
 					coord = { 65.2, 18.6, TANARIS },
-					cost = {
-						{ "i", 12360, 20 },	-- Arcanite Bar
-						{ "i", 18562, 10 },	-- Elementium Ore
-						{ "i", 12800, 10 },	-- Azerothian Diamond
-						{ "i", 12361, 10 },	-- Blue Sapphire
-					},
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/20 Arcanite Bar
+							cost = {{ "i", 12360, 20 }},	-- 20x Arcanite Bar
+						}),
+						objective(2, {	-- 0/10 Elementium Ore
+							cost = {{ "i", 18562, 10 }},	-- 10x Elementium Ore
+						}),
+						objective(3, {	-- 0/10 Azerothian Diamond
+							cost = {{ "i", 12800, 10 }},	-- 10x Azerothian Diamond
+						}),
+						objective(4, {	-- 0/10 Blue Sapphire
+							cost = {{ "i", 12361, 10 }},	-- 10x Blue Sapphire
+						}),
+					},
 				}),
 				q(8302, {	-- The Hand of the Righteous
 					sourceQuest = 8301,	-- The Path of the Righteous
 					qg = 15180,	-- Baristolth of the Shifting Sands
 					coord = { 49.5, 36.4, SILITHUS },
 					maxReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-					cost = { { "i", 20384, 200 } },	-- Silithid Carapace Fragment
 					repeatable = true,
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/200 Silithid Carapace Fragment
+							cost = {{ "i", 20384, 200 }},	-- 200x Silithid Carapace Fragment
+						}),
 						i(20403),	-- Proxy of Nozdormu
 					},
 				}),
@@ -273,13 +285,15 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					qg = 8125,	-- Dirge Quikcleave <Butcher>
 					coord = { 52.6, 28.1, TANARIS },
 					maps = { FERALAS },
-					cost = { { "i", 21024, 20 } },	-- Chimaerok Tenderloin
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Lakmaeran's Carcass
 							provider = { "i", 21027 },	-- Lakmaeran's Carcass
 							coord = { 29.8, 72.6, FERALAS },
 							cr = 12803,	-- Lord Lakmaeran
+						}),
+						objective(2, {	-- 0/20 Chimaerok Tenderloin
+							cost = {{ "i", 21024, 20 }},	-- 20x Chimaerok Tenderloin
 						}),
 					},
 				}),
@@ -391,9 +405,11 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					sourceQuest = 8288,	-- Only One May Rise
 					qg = 15180,	-- Baristolth of the Shifting Sands
 					coord = { 49.5, 36.4, SILITHUS },
-					cost = { { "i", 20384, 200 } },	-- Silithid Carapace Fragment
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/200 Silithid Carapace Fragment
+							cost = {{ "i", 20384, 200 }},	-- 200x Silithid Carapace Fragment
+						}),
 						i(20402),	-- Agent of Nozdormu
 						i(20403),	-- Proxy of Nozdormu
 					},

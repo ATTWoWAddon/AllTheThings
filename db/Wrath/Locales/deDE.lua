@@ -3057,7 +3057,6 @@ localize(ObjectNames, {
 	[195274] = "Gestohlenes Weitschreiterbein",
 	[195344] = "Weggeworfener Seelenkristall",
 	[201367] = "Herz der Nebel",
-	[201579] = "Schlüsselsteinscherbe",
 	[201592] = "Energieerfüllte Saronitbarren",
 	[201873] = "Truhe des Kanonenboots",
 	[201937] = "Lichträcher",

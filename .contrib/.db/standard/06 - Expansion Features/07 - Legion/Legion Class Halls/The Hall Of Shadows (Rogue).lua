@@ -41,10 +41,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									sourceQuests = { 39652 },	-- Where Dragons Rule
 									provider = { "n", 92218 },	-- Thrymjaris <Mother of the Thorignir>
 									coord = { 40.8, 80.8, STORMHEIM },
-									cost = {
-										{ "i", 139466, 1 },	-- Bindings of the Windlord (Left)
-										{ "i", 139468, 1 },	-- Bindings of the Windlord (Right)
-										{ "i", 124444, 10 },	-- 10x Infernal Brimstone
+									groups = {
+										objective(1, {	-- 0/1 Bindings of the Windlord (Left)
+											cost = {{ "i", 139466, 1 }},	-- Bindings of the Windlord (Left)
+										}),
+										objective(2, {	-- 0/1 Bindings of the Windlord (Right)
+											cost = {{ "i", 139468, 1 }},	-- Bindings of the Windlord (Right)
+										}),
+										objective(3, {	-- 0/10 Infernal Brimstone
+											cost = {{ "i", 124444, 10 }},	-- 10x Infernal Brimstone
+										}),
 									},
 								}),
 								q(94932, {	-- Bindings of the Windlord (REMIX)
@@ -53,9 +59,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									provider = { "n", 92218 },	-- Thrymjaris <Mother of the Thorignir>
 									coord = { 40.8, 80.8, STORMHEIM },
 									timeline = { ADDED_LEGION_REMIX, REMOVED_LEGION_REMIX_END },
-									cost = {
-										{ "i", 139466, 1 },	-- Bindings of the Windlord (Left)
-										{ "i", 139468, 1 },	-- Bindings of the Windlord (Right)
+									groups = {
+										objective(1, {	-- 0/1 Bindings of the Windlord (Left)
+											cost = {{ "i", 139466, 1 }},	-- Bindings of the Windlord (Left)
+										}),
+										objective(2, {	-- 0/1 Bindings of the Windlord (Right)
+											cost = {{ "i", 139468, 1 }},	-- Bindings of the Windlord (Right)
+										}),
 									},
 								}),
 								q(43560, {	-- Audience with the Windlord

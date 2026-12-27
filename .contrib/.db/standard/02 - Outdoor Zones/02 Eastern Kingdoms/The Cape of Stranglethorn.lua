@@ -283,9 +283,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				sourceQuest = 7810,	-- Arena Master
 				qg = 14508,	-- Short John Mithril
 				coord = { 45.0, 25.4, THE_CAPE_OF_STRANGLETHORN },
-				cost = { { "i", 18706, 12 } },	-- Arena Master (trinket)
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/12 Arena Master (trinket)
+						cost = {{ "i", 18706, 12 }},	-- 12x Arena Master (trinket)
+					}),
 					ach(396, {	-- Arena Grandmaster
 						provider = { "i", 19024 },	-- Arena Grand Master
 					}),
@@ -698,12 +700,14 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 						-- #if AFTER CATA
 						coord = { 49.7, 81.2, STRANGLETHORN_VALE },
 						-- #endif
-						cost = {
-							{ "i", 4457, 10 },	-- Barbecued Buzzard Wing
-							{ "i", 4595, 5 },	-- Junglevine Wine
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Barbecued Buzzard Wing
+								cost = {{ "i", 4457, 10 }},	-- 10x Barbecued Buzzard Wing
+							}),
+							objective(2, {	-- 0/5 Junglevine Wine
+								cost = {{ "i", 4595, 5 }},	-- 5x Junglevine Wine
+							}),
 							objective(1, {	-- 0/1 Smotts' Cutlass
 								questID = 8554,	-- Facing Negolash
 								provider = { "i", 3935 },	-- Smotts' Cutlass
@@ -1662,10 +1666,12 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					q(349, {	-- Stranglethorn Fever
 						qg = 1449,	-- Witch Doctor Unbagwa
 						coord = { 35.2, 60.4, STRANGLETHORN_VALE },
-						cost = { { "i", 2799, 10 } },	-- Gorilla Fang
 						repeatable = true,
 						lvl = 32,
 						groups = {
+							objective(1, {	-- 0/10 Gorilla Fang
+								cost = {{ "i", 2799, 10 }},	-- 10x Gorilla Fang
+							}),
 							objective(1, {	-- 0/1 Heart of Mokk
 								questID = 348,	-- Stranglethorn Fever
 								provider = { "i", 2797 },	-- Heart of Mokk

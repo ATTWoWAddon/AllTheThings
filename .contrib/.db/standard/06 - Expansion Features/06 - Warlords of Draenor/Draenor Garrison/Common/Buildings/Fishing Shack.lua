@@ -95,10 +95,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 38.8, 73.0, FROSTWALL },
 								{ 53.8, 15.2, LUNARFALL },
 							},
-							cost = { { "i", 116818, 1 } },	-- Abyssal Gulper Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Abyssal Gulper Lunker
+									cost = {{ "i", 116818, 1 }},	-- Abyssal Gulper Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 						q(36616, {	-- An Angler on Our Team
 							sourceQuest = 36611,	-- A True Draenor Angler
@@ -140,10 +144,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 38.8, 73.0, FROSTWALL },
 								{ 53.8, 15.2, LUNARFALL },
 							},
-							cost = { { "i", 116817, 1 } },	-- Blackwater Whiptail Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Blackwater Whiptail Lunker
+									cost = {{ "i", 116817, 1 }},	-- Blackwater Whiptail Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 						q(36804, {	-- Blind Lake Lunker
 							qg = 85984,	-- Nat Pagle
@@ -151,10 +159,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 38.8, 73.0, FROSTWALL },
 								{ 53.8, 15.2, LUNARFALL },
 							},
-							cost = { { "i", 116820, 1 } },	-- Blind Lake Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Blind Lake Lunker
+									cost = {{ "i", 116820, 1 }},	-- Blind Lake Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 						q(36514, {	-- Blind Lake Sturgeon
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -218,10 +230,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 38.8, 73.0, FROSTWALL },
 								{ 53.8, 15.2, LUNARFALL },
 							},
-							cost = { { "i", 116821, 1 } },	-- Fat Sleeper Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Fat Sleeper Lunker
+									cost = {{ "i", 116821, 1 }},	-- Fat Sleeper Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 						q(39283, {	-- Felmouth Frenzy Lunker
 							qg = 85984,	-- Nat Pagle
@@ -230,10 +246,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 53.8, 15.2, LUNARFALL },
 							},
 							timeline = { ADDED_6_2_0 },
-							cost = { { "i", 127994, 1 } },	-- Felmouth Frenzy Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Felmouth Frenzy Lunker
+									cost = {{ "i", 127994, 1 }},	-- Felmouth Frenzy Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 						q(36608, {	-- Finding Nat Pagle
 							sourceQuests = { 36612, 36870 },	-- Luring Nat (both faction versions)
@@ -281,10 +301,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 38.8, 73.0, FROSTWALL },
 								{ 53.8, 15.2, LUNARFALL },
 							},
-							cost = { { "i", 116819, 1 } },	-- Fire Ammonite Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Fire Ammonite Lunker
+									cost = {{ "i", 116819, 1 }},	-- Fire Ammonite Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 						q(36511, {	-- Jawless Skulker
 							sourceQuest = 36132,	-- Anglin' In Our Garrison
@@ -320,10 +344,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 38.8, 73.0, FROSTWALL },
 								{ 53.8, 15.2, LUNARFALL },
 							},
-							cost = { { "i", 116822, 1 } },	-- Jawless Skulker Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Jawless Skulker Lunker
+									cost = {{ "i", 116822, 1 }},	-- Jawless Skulker Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 						q(34194, {	-- Looking For Help
 							sourceQuest = 36592,	-- Bigger is Better
@@ -365,10 +393,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 								{ 53.8, 15.2, LUNARFALL },
 							},
 							timeline = { ADDED_6_1_0 },
-							cost = { { "i", 122696, 1 } },	-- Sea Scorpion Lunker
 							requireSkill = FISHING,
 							repeatable = true,
-							groups = { i(NATS_LUCKY_COIN) },
+							groups = {
+								objective(1, {	-- 0/1 Sea Scorpion Lunker
+									cost = {{ "i", 122696, 1 }},	-- Sea Scorpion Lunker
+								}),
+								i(NATS_LUCKY_COIN),
+							},
 						}),
 					}),
 					n(RARES, {

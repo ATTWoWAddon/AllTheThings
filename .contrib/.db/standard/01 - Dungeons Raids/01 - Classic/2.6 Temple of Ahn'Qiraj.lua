@@ -1046,16 +1046,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					qg = 15192,	-- Anachronos
 					coord = ANACHRONOS_COORD,
 					minReputation = { FACTION_BROOD_OF_NOZDORMU, EXALTED },
-					cost = {
-						{ "i", 20864, 15 },	-- Bone Scarab
-						{ "i", 20865, 15 },	-- Ivory Scarab
-						{ "i", 20858, 15 },	-- Stone Scarab
-					},
 					repeatable = true,
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Signet Ring of the Bronze Dragonflight
 							provider = { "i", 21205 },	-- Signet Ring of the Bronze Dragonflight
+						}),
+						objective(2, {	-- 0/15 Bone Scarab
+							cost = {{ "i", 20864, 15 }},	-- 15x Bone Scarab
+						}),
+						objective(3, {	-- 0/15 Ivory Scarab
+							cost = {{ "i", 20865, 15 }},	-- 15x Ivory Scarab
+						}),
+						objective(4, {	-- 0/15 Stone Scarab
+							cost = {{ "i", 20858, 15 }},	-- 15x Stone Scarab
 						}),
 						i(21200),	-- Signet Ring of the Bronze Dragonflight
 						i(21210),	-- Signet Ring of the Bronze Dragonflight
@@ -1066,16 +1070,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					qg = 15192,	-- Anachronos
 					coord = ANACHRONOS_COORD,
 					minReputation = { FACTION_BROOD_OF_NOZDORMU, EXALTED },
-					cost = {
-						{ "i", 20861, 15 },	-- Bronze Scarab
-						{ "i", 20862, 15 },	-- Crystal Scarab
-						{ "i", 20863, 15 },	-- Clay Scarab
-					},
 					repeatable = true,
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Signet Ring of the Bronze Dragonflight
 							provider = { "i", 21210 },	-- Signet Ring of the Bronze Dragonflight
+						}),
+						objective(2, {	-- 0/15 Bronze Scarab
+							cost = {{ "i", 20861, 15 }},	-- 15x Bronze Scarab
+						}),
+						objective(3, {	-- 0/15 Crystal Scarab
+							cost = {{ "i", 20862, 15 }},	-- 15x Crystal Scarab
+						}),
+						objective(4, {	-- 0/15 Clay Scarab
+							cost = {{ "i", 20863, 15 }},	-- 15x Clay Scarab
 						}),
 						i(21200),	-- Signet Ring of the Bronze Dragonflight
 						i(21205),	-- Signet Ring of the Bronze Dragonflight
@@ -1086,16 +1094,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					qg = 15192,	-- Anachronos
 					coord = ANACHRONOS_COORD,
 					minReputation = { FACTION_BROOD_OF_NOZDORMU, EXALTED },
-					cost = {
-						{ "i", 20858, 15 },	-- Stone Scarab
-						{ "i", 20859, 15 },	-- Gold Scarab
-						{ "i", 20860, 15 },	-- Silver Scarab
-					},
 					repeatable = true,
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Signet Ring of the Bronze Dragonflight
 							provider = { "i", 21200 },	-- Signet Ring of the Bronze Dragonflight
+						}),
+						objective(2, {	-- 0/15 Stone Scarab
+							cost = {{ "i", 20858, 15 }},	-- 15x Stone Scarab
+						}),
+						objective(3, {	-- 0/15 Gold Scarab
+							cost = {{ "i", 20859, 15 }},	-- 15x Gold Scarab
+						}),
+						objective(4, {	-- 0/15 Silver Scarab
+							cost = {{ "i", 20860, 15 }},	-- 15x Silver Scarab
 						}),
 						i(21210),	-- Signet Ring of the Bronze Dragonflight
 						i(21205),	-- Signet Ring of the Bronze Dragonflight

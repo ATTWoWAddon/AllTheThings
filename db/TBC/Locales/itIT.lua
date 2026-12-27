@@ -2205,7 +2205,6 @@ localize(ObjectNames, {
 	[189990] = "Relitto della Trivella dei Ferroscuro",
 	[190394] = "Boccale di Birra Nera",
 	[194092] = "Urna Annerita",
-	[201579] = "Frammento a Incastro",
 	[207724] = "Pezzi del Relitto",
 })
 for i,objectID in ipairs(ALLIANCE_BONFIRES) do ObjectNames[objectID] = "Falò dell'Alleanza" end

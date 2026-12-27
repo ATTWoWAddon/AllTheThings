@@ -525,16 +525,18 @@ maproot(KALIMDOR, DESOLACE, {
 				qg = 11259,	-- Nataka Longhorn
 				coord = { 55.4, 55.8, DESOLACE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 13546, 2 } },	-- Bloodbelly Fish
 				races = HORDE_ONLY,
 				lvl = 32,
-				-- #if BEFORE 4.0.3
 				groups = {
+					objective(1, {	-- 0/2 Bloodbelly Fish
+						cost = {{ "i", 13546, 2 }},	-- 2x Bloodbelly Fish
+					}),
+					-- #if BEFORE 4.0.3
 					i(3858),	-- Mithril Ore
 					i(4304),	-- Thick Leather
 					i(4338),	-- Mageweave Cloth
+					-- #endif
 				},
-				-- #endif
 			}),
 			q(14316, {	-- Cenarion Property
 				sourceQuest = 14312,	-- An Introduction is in Order

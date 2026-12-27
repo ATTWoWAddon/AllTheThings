@@ -1798,11 +1798,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					description = "Only available during |cFFFFD700Arelion's Mistress|r.",
 					qg = 17226,	-- Viera Sunwhisper
 					coord = { 27.2, 62.0, HELLFIRE_PENINSULA },
-					cost = { { "i", 29112, 1 } },	-- Cenarion Spirits
 					races = HORDE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(60, 60, 10),
 					groups = {
+						objective(1, {	-- 0/1 Cenarion Spirits
+							cost = {{ "i", 29112, 1 }},	-- Cenarion Spirits
+						}),
 						objective(1, {	-- Carinda's Scroll of Retribution used
 							questID = 9472,	-- Arelion's Mistress
 							provider = { "i", 23693 },	-- Carinda's Scroll of Retribution

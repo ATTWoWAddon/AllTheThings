@@ -666,7 +666,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuest = 43573,	-- Advancing the War Effort
 						provider = { "n", 93491 },	-- Lord Thorval
 						coord = { 63.1, 69.4, ACHERUS_THE_EBON_HOLD_HALL_OF_COMMAND },
-						cost = { { "i", 124124, 3 } },	-- 3x Blood of Sargeras
+						groups = {
+							objective(1, {	-- 0/3 Blood of Sargeras
+								cost = {{ "i", 124124, 3 }},	-- 3x Blood of Sargeras
+							}),
+						},
 					}),
 					q(91615, {	-- A Thirst For Blood (Remix)
 						sourceQuest = 43573,	-- Advancing the War Effort

@@ -1868,7 +1868,6 @@ localize(ObjectNames, {
 	[181597] = "Mucchio di Silitisti",
 	[181598] = "Geyser Silitista",
 	[181672] = "Effige dell'Uomo di Paglia",
-	[201579] = "Frammento a Incastro",
 	[657380] = "Fogliargenta",
 	[657382] = "Sbocciapace",
 	[657383] = "Bulboterro",

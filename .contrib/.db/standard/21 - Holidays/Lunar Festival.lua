@@ -297,10 +297,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 			coord = { 53.8, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
 			lvl = 55,
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
 				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				-- #endif
@@ -311,19 +313,21 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 			coord = { 53.8, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
 			lvl = 45,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				i(21741, {	-- Cluster Rocket Recipes
 					i(21730),	-- Schematic: Blue Rocket Cluster (RECIPE!)
 					i(21731),	-- Schematic: Green Rocket Cluster (RECIPE!)
 					i(21732),	-- Schematic: Red Rocket Cluster (RECIPE!)
 				}),
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(56903, {	-- Crown of Courage
 			description = "To pick up this quest, you must have collected the |cFF1eff00Crown of Courage|r transmog.",
@@ -469,66 +473,76 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			qg = 15864,	-- Valadar Starsong
 			coord = { 53.6, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			isYearly = true,
 			lvl = 10,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				i(21713),	-- Elune's Candle
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(8863, {	-- Festival Dumplings
 			qg = 15864,	-- Valadar Starsong
 			coord = { 53.6, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 1 } },
 			repeatable = true,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/1 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 1 }},	-- Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21537),	-- Festival Dumplings
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(8864, {	-- Festive Lunar Dresses
 			qg = 15864,	-- Valadar Starsong
 			coord = { 53.6, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21157),	-- Festive Green Dress
 				i(21538),	-- Festive Pink Dress
 				i(21539),	-- Festive Purple Dress
 				i(21640),	-- Lunar Festival Fireworks Pack
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(8865, {	-- Festive Lunar Pant Suits
 			qg = 15864,	-- Valadar Starsong
 			coord = { 53.6, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			isYearly = true,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21541),	-- Festive Black Pant Suit
 				i(21544),	-- Festive Blue Pant Suit
 				i(21543),	-- Festive Teal Pant Suit
 				i(21640),	-- Lunar Festival Fireworks Pack
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(8878, {	-- Festive Recipes
 			qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 			coord = { 53.8, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
 			lvl = 50,
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
 				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				-- #endif
@@ -540,10 +554,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 			coord = { 53.8, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
 			lvl = 45,
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
 				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				-- #endif
@@ -554,37 +570,41 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 			coord = { 53.8, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
 			lvl = 55,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				i(21743, {	-- Large Cluster Rocket Recipes
 					i(21733),	-- Schematic: Large Blue Rocket Cluster (RECIPE!)
 					i(21734),	-- Schematic: Large Green Rocket Cluster (RECIPE!)
 					i(21735),	-- Schematic: Large Red Rocket Cluster (RECIPE!)
 				}),
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(8879, {	-- Large Rockets
 			qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 			coord = { 53.8, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
 			lvl = 35,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				i(21742, {	-- Large Rocket Recipes
 					i(21727),	-- Schematic: Large Blue Rocket (RECIPE!)
 					i(21728),	-- Schematic: Large Green Rocket (RECIPE!)
 					i(21729),	-- Schematic: Large Red Rocket (RECIPE!)
 				}),
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(8867, {	-- Lunar Fireworks
 			sourceQuests = {
@@ -640,19 +660,21 @@ root(ROOTS.Holidays, applyevent(EVENTS.LUNAR_FESTIVAL, n(LUNAR_FESTIVAL_HEADER, 
 			qg = 15909,	-- Fariel Starsong <Coin of Ancestry Collector>
 			coord = { 53.8, 35.3, MOONGLADE },
 			timeline = { REMOVED_3_0_8 },
-			cost = { { "i", COIN_OF_ANCESTRY, 5 } },
 			repeatable = true,
 			lvl = 25,
-			-- #if BEFORE 3.0.8.9464
 			groups = {
+				objective(1, {	-- 0/5 Coin of Ancestry
+					cost = {{ "i", COIN_OF_ANCESTRY, 5 }},	-- 5x Coin of Ancestry
+				}),
+				-- #if BEFORE 3.0.8.9464
 				i(21640),	-- Lunar Festival Fireworks Pack
 				i(21740, {	-- Small Rocket Recipes
 					i(21724),	-- Schematic: Small Blue Rocket (RECIPE!)
 					i(21725),	-- Schematic: Small Green Rocket (RECIPE!)
 					i(21726),	-- Schematic: Small Red Rocket (RECIPE!)
 				}),
+				-- #endif
 			},
-			-- #endif
 		}),
 		q(8870, {	-- The Lunar Festival (A)
 			qg = 15892,	-- Lunar Festival Emissary

@@ -276,10 +276,12 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qi = 7516,	-- Tabetha's Instructions
 				coord = { 46.0, 57.0, DUSTWALLOW_MARSH },
 				maps = { ARATHI_HIGHLANDS },
-				cost = { { "i", 1529, 1 } },	-- Jade
 				classes = { MAGE },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Jade
+						cost = {{ "i", 1529, 1 }},	-- Jade
+					}),
 					objective(2, {	-- 0/1 Bolt Charged Bramble
 						providers = {
 							{ "i", 7272 },	-- Bolt Charged Bramble
@@ -320,9 +322,11 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, DUSTWALLOW_MARSH },
 				timeline = { REMOVED_1_15_0 },
-				cost = { { "i", 3853, 1 } },	-- Moonsteel Broadsword
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Moonsteel Broadsword
+						cost = {{ "i", 3853, 1 }},	-- Moonsteel Broadsword
+					}),
 					i(5016),	-- Artisan's Trousers
 					i(9622),	-- Reedknot Ring
 				},
@@ -594,9 +598,13 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 			q(1218, {	-- Soothing Spices (Classic) / Marsh Frog Legs (TBC+)
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, DUSTWALLOW_MARSH },
-				cost = { { "i", 3713, 3 } },	-- Soothing Spices
 				lvl = 30,
-				groups = { i(6807) },	-- Frog Leg Stew
+				groups = {
+					objective(1, {	-- 0/3 Soothing Spices
+						cost = {{ "i", 3713, 3 }},	-- 3x Soothing Spices
+					}),
+					i(6807),	-- Frog Leg Stew
+				},
 			}),
 			{	-- Stinky's Escape
 				allianceQuestData = q(1222),	-- Stinky's Escape [A]

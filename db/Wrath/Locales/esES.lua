@@ -3180,7 +3180,6 @@ localize(ObjectNames, {
 	[195274] = "Pata de zancaalta robada",
 	[195344] = "Cristal de alma desechado",
 	[201367] = "Corazón de la neblina",
-	[201579] = "Fragmento de piedra angular",
 	[201592] = "Barras de saronita imbuida",
 	[201873] = "Arsenal de la nave de guerra",
 	[201937] = "Venganza de la Luz",

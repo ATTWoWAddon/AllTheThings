@@ -974,10 +974,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 119166 },	-- Mor'zul Bloodbringer
 							coord = { 35.3, 38.5, DREADSCAR_RIFT },
 							timeline = { ADDED_7_2_0 },
-							cost = {
-								{ "i", 123919, 5 },	-- 5x Felslate
-								{ "i", 130175, 3 },	-- 3x Chaotic Spinel
-								{ "i", 127845, 1 },	-- 1x Unbending Potion
+							groups = {
+								objective(1, {	-- 0/5 Felslate
+									cost = {{ "i", 123919, 5 }},	-- 5x Felslate
+								}),
+								objective(2, {	-- 0/3 Chaotic Spinel
+									cost = {{ "i", 130175, 3 }},	-- 3x Chaotic Spinel
+								}),
+								objective(3, {	-- 0/1 Unbending Potion
+									cost = {{ "i", 127845, 1 }},	-- Unbending Potion
+								}),
 							},
 						}),
 						q(94850, {	-- If You Build It (Remix)

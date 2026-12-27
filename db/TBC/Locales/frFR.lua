@@ -2664,7 +2664,6 @@ localize(ObjectNames, {
 	[190483] = "Coffre de documents",
 	[190484] = "Coffre de documents",
 	[194092] = "Urne noircie",
-	[201579] = "Éclat de la pierre de voûte",
 	[207724] = "Débris d’épave",
 	[375544] = "Figurine en bois",
 	[100000001] = "Torche éteinte",

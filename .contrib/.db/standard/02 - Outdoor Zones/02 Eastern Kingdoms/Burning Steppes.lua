@@ -542,15 +542,19 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				qg = 14437,	-- Gorzeeki Wildeyes
 				coord = { 12.4, 31.6, BURNING_STEPPES },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					-- #if AFTER TBC
-					{ "i", 12360, 1 },	-- Arcanite Bar
-					-- #else
-					{ "i", 12360, 3 },	-- Arcanite Bar
-					-- #endif
-				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 or 0/3 Arcanite Bar
+						cost = {
+							-- #if AFTER TBC
+							{ "i", 12360, 1 },	-- Arcanite Bar
+							-- #else
+							{ "i", 12360, 3 },	-- Arcanite Bar
+							-- #endif
+						},
+					}),
+				},
 			}),
 			{	-- Assault on Dreadmaul Rock
 				allianceQuestData = q(28320, {	-- Assault on Dreadmaul Rock (A)
@@ -578,15 +582,19 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				qg = 14436,	-- Mor'zul Bloodbringer
 				coord = { 12.6, 31.6, BURNING_STEPPES },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					-- #if AFTER TBC
-					{ "i", 9264, 2 },	-- Elixir of Shadow Power
-					-- #else
-					{ "i", 9264, 10 },	-- Elixir of Shadow Power
-					-- #endif
-				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/2 or 0/10 Elixir of Shadow Power
+						cost = {
+							-- #if AFTER TBC
+							{ "i", 9264, 2 },	-- Elixir of Shadow Power
+							-- #else
+							{ "i", 9264, 10 },	-- Elixir of Shadow Power
+							-- #endif
+						},
+					}),
+				},
 			}),
 			{	-- Blackened Ashes
 				allianceQuestData = q(28311, {	-- Blackened Ashes (A)
@@ -775,15 +783,19 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				qg = 14436,	-- Mor'zul Bloodbringer
 				coord = { 12.6, 31.6, BURNING_STEPPES },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					-- #if AFTER TBC
-					{ "i", 15416, 3},	-- 3x Black Dragonscal
-					-- #else
-					{ "i", 15416, 35},	-- 35x Black Dragonscale
-					-- #endif
-				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/3 or 0/35 Black Dragonscale
+						cost = {
+							-- #if AFTER TBC
+							{ "i", 15416, 3},	-- 3x Black Dragonscale
+							-- #else
+							{ "i", 15416, 35},	-- 35x Black Dragonscale
+							-- #endif
+						},
+					}),
+				},
 			}),
 			q(28172, {	-- Done Nothing Wrong (A)
 				sourceQuest = 28514,	-- Mouton Flamestar (A)

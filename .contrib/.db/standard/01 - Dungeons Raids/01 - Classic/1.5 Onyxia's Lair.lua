@@ -95,9 +95,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #if AFTER WRATH
 					maps = { BURNING_STEPPES },
 					-- #endif
-					-- #if BEFORE WRATH
-					cost = { { "i", 18705, 1 } },	-- Mature Black Dragon Sinew
-					-- #endif
 					timeline = REMOVED_WITH_CATA,
 					classes = { HUNTER },
 					lvl = lvlsquish(60, 60, 30),
@@ -120,6 +117,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								7045,	-- Scalding Drake
 								7046,	-- Searscale Drake
 							},
+						}),
+						-- #else
+						objective(1, {	-- 0/1 Mature Black Dragon Sinew
+							cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
 						}),
 						-- #endif
 						i(18724),	-- Enchanted Black Dragon Sinew

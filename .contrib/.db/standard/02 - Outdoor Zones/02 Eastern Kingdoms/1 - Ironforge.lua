@@ -549,17 +549,17 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 				qg = 14183,	-- Artilleryman Sheldonore
 				coord = { 19.6, 52.2, IRONFORGE },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE 4.0.1
-				cost = { { "i", 15997, 200 } },	-- Thorium Shells
-				-- #endif
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 52,
-				-- #if BEFORE 4.0.1
 				groups = {
+					-- #if BEFORE 4.0.1
+					objective(1, {	-- 0/200 Thorium Shells
+						cost = {{ "i", 15997, 200 }},	-- 200x Thorium Shells
+					}),
 					i(18042),	-- Thorium Headed Arrow
+					-- #endif
 				},
-				-- #endif
 			}),
 			applyclassicphase(CATA_PHASE_ONE, q(29355, {	-- Can't Get Enough Spice Bread
 				qg = 5159,	-- Daryl Riknussun

@@ -2621,7 +2621,6 @@ localize(ObjectNames, {
 	[190483] = "Dokumententruhe",
 	[190484] = "Dokumententruhe",
 	[194092] = "Geschwärzte Urne",
-	[201579] = "Schlüsselsteinscherbe",
 	[207724] = "Schiffswracktrümmer",
 	[375544] = "Holzstatuette",
 	[100000001] = "Nicht angezündete Fackel",

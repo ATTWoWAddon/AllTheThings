@@ -1001,12 +1001,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 15564, 8 } },	-- Rugged Armor Kit
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/8 Rugged Armor Kit
+						cost = {{ "i", 15564, 8 }},	-- 8x Rugged Armor Kit
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1080,12 +1084,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 7945, 1 } },	-- Big Black Mace
 				lvl = 30,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/1 Big Black Mace
+						cost = {{ "i", 7945, 1 }},	-- Big Black Mace
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1102,11 +1110,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 2309, 3 } },	-- Embossed Leather Boots
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/3 Embossed Leather Boots
+						cost = {{ "i", 2309, 3 }},	-- 3x Embossed Leather Boots
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1123,12 +1135,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 2314, 3 } },	-- Toughened Leather Armor
 				lvl = 10,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/3 Toughened Leather Armor
+						cost = {{ "i", 2314, 3 }},	-- 3x Toughened Leather Armor
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1145,11 +1161,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 3240, 10 } },	-- Coarse Weightstone
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/10 Coarse Weightstone
+						cost = {{ "i", 3240, 10 }},	-- 10x Coarse Weightstone
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1166,11 +1186,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 4363, 5 } },	-- Copper Modulator
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/5 Copper Modulator
+						cost = {{ "i", 4363, 5 }},	-- 5x Copper Modulator
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1187,12 +1211,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 8185, 1 } },	-- Turtle Scale Leggings
 				lvl = 30,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/1 Turtle Scale Leggings
+						cost = {{ "i", 8185, 1 }},	-- Turtle Scale Leggings
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1637,12 +1665,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 11404, 10 } },	-- Evil Bat Eye
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/10 Evil Bat Eye
+						cost = {{ "i", 11404, 10 }},	-- 10x Evil Bat Eye
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1703,12 +1735,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 19933, 10 } },	-- Glowing Scorpid Blood
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/10 Glowing Scorpid Blood
+						cost = {{ "i", 19933, 10 }},	-- 10x Glowing Scorpid Blood
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1725,12 +1761,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 9313, 36 } },	-- Green Firework
 				lvl = 20,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/36 Green Firework
+						cost = {{ "i", 9313, 36 }},	-- 36x Green Firework
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1747,12 +1787,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 3835, 3 } },	-- Green Iron Bracers
 				lvl = 20,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/3 Green Iron Bracers
+						cost = {{ "i", 3835, 3 }},	-- 3x Green Iron Bracers
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1769,12 +1813,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 3486, 7 } },	-- Heavy Grinding Stone
 				lvl = 10,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/7 Heavy Grinding Stone
+						cost = {{ "i", 3486, 7 }},	-- 7x Heavy Grinding Stone
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1863,12 +1911,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 11590, 6 } },	-- Mechanical Repair Kit
 				lvl = 30,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/6 Mechanical Repair Kit
+						cost = {{ "i", 11590, 6 }},	-- 6x Mechanical Repair Kit
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1885,12 +1937,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 33.8, 36.0, TEROKKAR_FOREST },
 					-- #endif
 				},
-				cost = { { "i", 15564, 8 } },	-- Rugged Armor Kit
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/8 Rugged Armor Kit
+						cost = {{ "i", 15564, 8 }},	-- 8x Rugged Armor Kit
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1907,12 +1963,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 34.3, 35.7, TEROKKAR_FOREST },
 					-- #endif
 				},
-				cost = { { "i", 11404, 10 } },	-- Evil Bat Eye
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/10 Evil Bat Eye
+						cost = {{ "i", 11404, 10 }},	-- 10x Evil Bat Eye
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1929,12 +1989,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 34.8, 35.1, TEROKKAR_FOREST },
 					-- #endif
 				},
-				cost = { { "i", 12644, 8 } },	-- Dense Grinding Stone
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/8 Dense Grinding Stone
+						cost = {{ "i", 12644, 8 }},	-- 8x Dense Grinding Stone
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1951,12 +2015,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 34.3, 35.7, TEROKKAR_FOREST },
 					-- #endif
 				},
-				cost = { { "i", 19933, 10 } },	-- Glowing Scorpid Blood
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/10 Glowing Scorpid Blood
+						cost = {{ "i", 19933, 10 }},	-- 10x Glowing Scorpid Blood
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -1973,12 +2041,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 34.0, 34.8, TEROKKAR_FOREST },
 					-- #endif
 				},
-				cost = { { "i", 15994, 6 } },	-- Thorium Widget
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/6 Thorium Widget
+						cost = {{ "i", 15994, 6 }},	-- 6x Thorium Widget
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2101,12 +2173,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 12644, 8 } },	-- Dense Grinding Stone
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/8 Dense Grinding Stone
+						cost = {{ "i", 12644, 8 }},	-- 8x Dense Grinding Stone
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2156,11 +2232,15 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 5134, 5 } },	-- Small Furry Paw
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/5 Small Furry Paw
+						cost = {{ "i", 5134, 5 }},	-- 5x Small Furry Paw
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2177,12 +2257,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 4582, 5 } },	-- Soft Bushy Tail
 				lvl = 20,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/5 Soft Bushy Tail
+						cost = {{ "i", 4582, 5 }},	-- 5x Soft Bushy Tail
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2414,12 +2498,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_THREE_MAX_REPUTATION,
-				cost = { { "i", 5739, 3 } },	-- Barbaric Harness
 				lvl = 20,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/3 Barbaric Harness
+						cost = {{ "i", 5739, 3 }},	-- 3x Barbaric Harness
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2436,12 +2524,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FIVE_MAX_REPUTATION,
-				cost = { { "i", 15994, 6 } },	-- Thorium Widget
 				lvl = 40,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/6 Thorium Widget
+						cost = {{ "i", 15994, 6 }},	-- 6x Thorium Widget
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2469,12 +2561,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 11407, 5 } },	-- Torn Bear Pelt
 				lvl = 10,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/5 Torn Bear Pelt
+						cost = {{ "i", 11407, 5 }},	-- 5x Torn Bear Pelt
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2491,12 +2587,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_FOUR_MAX_REPUTATION,
-				cost = { { "i", 5117, 5 } },	-- Vibrant Plume
 				lvl = 30,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/5 Vibrant Plume
+						cost = {{ "i", 5117, 5 }},	-- 5x Vibrant Plume
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -2513,12 +2613,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					-- #endif
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 4375, 7 } },	-- Whirring Bronze Gizmo
 				lvl = 10,
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
 				repeatable = true,
 				groups = {
+					-- #if BEFORE 4.3.0
+					objective(1, {	-- 0/7 Whirring Bronze Gizmo
+						cost = {{ "i", 4375, 7 }},	-- 7x Whirring Bronze Gizmo
+					}),
+					-- #endif
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
