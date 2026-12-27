@@ -8967,7 +8967,7 @@ s(163511,18391,{b=1,f=5,loc=45,lvl=57,q=3}),
 s(163500,18379,{b=1,f=6,loc=47,lvl=57,q=3}),
 i(18370,{b=1,f=53,lvl=57,q=3}),
 crit(546,{achID=644,id=1})}}),
-n(14506,{cost={{"i",18663,1},{"i",18629,1},{"i",18670,1}},description="|cff3399ffSTEP 1:|r Find a Warlock that is on or has completed Dreadsteed of Xoroth.\n|cff3399ffSTEP 2:|r Warlock buys Xorothian Glyphs, Black Lodestone & J'eevee's Jar from Gorzeeki Wildeyes. (Burning Steppes - 12.4, 31.6)\n|cff3399ffSTEP 3:|r Kill Immol'thar.\n|cff3399ffSTEP 4:|r Warlock uses J'eevee's Jar while standing on platform summoning Wheel of the Black March, Doomsday Candle, & Bell of Dethmoora.\n|cff3399ffSTEP 5:|r Kill stuff & use Black Lodestone to keep 3 artifacts active, this requires soul shards to do.\n|cff3399ffSTEP 6:|r Once creatures stop spawning, use Xorothian Glyphs to summon the dreadsteed.\n|cff3399ffSTEP 7:|r Kill Lord Hel'nurath & collect loot.",sourceQuest=7631,g={
+n(14506,{cost={{"i",18663,1},{"i",18629,1},{"i",18670,1}},description="|cff3399ffSTEP 1:|r Find a Warlock that is on or has completed Dreadsteed of Xoroth.\n|cff3399ffSTEP 2:|r Warlock buys Xorothian Glyphs, Black Lodestone & J'eevee's Jar from Gorzeeki Wildeyes. (Burning Steppes - 12.4, 31.6)\n|cff3399ffSTEP 3:|r Kill Immol'thar.\n|cff3399ffSTEP 4:|r Warlock uses J'eevee's Jar while standing on platform summoning Wheel of the Black March, Doomsday Candle, & Bell of Dethmoora.\n|cff3399ffSTEP 5:|r Kill stuff & use Black Lodestone to keep 3 artifacts active, this requires soul shards to do.\n|cff3399ffSTEP 6:|r Once creatures stop spawning, use Xorothian Glyphs to summon the dreadsteed.\n|cff3399ffSTEP 7:|r Kill Lord Hel'nurath & collect loot.",dungeonEncounterID=2793,sourceQuest=7631,g={
 s(224606,228475,{awp=11503,b=1,f=4,loc=41,lvl=57,phase=1608,q=3}),
 s(163679,18757,{b=1,f=4,loc=41,lvl=57,q=3,rwp=11503,u=2}),
 s(163677,18755,{b=1,f=31,lvl=57,q=3}),
@@ -10228,7 +10228,7 @@ s(161556,14502,{b=1,f=5,loc=45,lvl=57,q=3}),
 s(224263,228044,{awp=11503,b=1,f=6,loc=46,lvl=57,phase=1608,q=3}),
 s(161558,14522,{b=1,f=6,loc=46,lvl=57,q=3,rwp=11503,u=2}),
 s(163636,18694,{b=1,f=6,loc=47,lvl=57,q=3})}}),
-n(16118,{attunement={{"i",22057}},cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",phase=1610,g={
+n(16118,{attunement={{"i",22057}},cost={{"i",22052,1}},description="This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",dungeonEncounterID=3055,phase=1610,g={
 s(224245,228026,{awp=11503,b=1,f=25,lvl=57,phase=1608,q=3}),
 s(224247,228028,{awp=11503,b=1,f=25,lvl=57,phase=1608,q=3}),
 s(164907,22332,{b=1,f=25,lvl=57,q=3,rwp=11503,u=2}),
@@ -10519,7 +10519,7 @@ n(10393,{dungeonEncounterID=2799,g={
 s(160975,13396,{b=1,f=27,lvl=52,q=3}),
 s(160973,13394,{b=1,f=7,loc=42,lvl=54,q=3}),
 s(160974,13395,{b=1,f=5,loc=44,lvl=54,q=3})}})}),
-n(11058,{description="In order to summon this boss, one of your party members must be on the quest.",g={
+n(11058,{description="In order to summon this boss, one of your party members must be on the quest.",dungeonEncounterID=2797,g={
 i(13172,{q=1})}}),
 n(11082,{description="Drops 3 random keys used to open postboxes found throughout Stratholme. All 3 of the postboxes must be opened to spawn the Postmaster.",g={
 i(13303,{q=1}),

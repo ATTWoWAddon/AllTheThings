@@ -777,6 +777,13 @@ IDs alone cannot make a 201 filter match 226 or 215.
 
 #### Shared loot and creature references
 
+Era and SoD keep the summoning requirements on the NPC. Atlas pairs
+[Kormok][npc-kormok] (16118) with [battle 3055][atlas-kormok] and
+[Lord Hel'nurath][npc-helnurath] (14506) with [battle 2793][atlas-helnurath].
+In Stratholme, Fras Siabi and [Ezra Grimm][npc-grimm] refer to the same
+NPC (11058). Era, SoD and [Forever][forever-grimm] assign battle 2797
+to this NPC. The quest still references its tobacco drop.
+
 A `cr` or `crs` list points to creatures. It does not create a boss
 row for each one. For example, Lady Illucia Barov (10502) has
 [battle 2806][illucia-era] in Era, SoD and Forever and [462][illucia-restored]
@@ -786,10 +793,14 @@ The Mechanar's [two crystals][gate-crystals] reference the Gatewatchers
 ([19218 / 1933][gyro-battle] and [19710 / 1934][iron-battle]) in TBC and
 Wrath. Their battle IDs do not belong on the items.
 
-On map 531, the three Silithid Royalty NPCs share battle 710 and the two
-Twin Emperors share 715. In Mists, [710][bug-mists] and [715][twin-mists]
-specify difficulty 3 while [map 531][aq-mists] lists 9. Leave those entries
-untagged in Mists. Each member keeps its own drops.
+In Mists, [all nine battles on map 531][aq-battles] list difficulty 3
+while [MapDifficulty][aq-mists] lists only 9. Neither group below has a
+separate battle for difficulty 9.
+[DBM][dbm-royalty] and [BigWigs][bw-royalty] assign the three Silithid
+Royalty NPCs to [710][bug-mists]. Both [DBM][dbm-emperors] and
+[BigWigs][bw-emperors] assign the Twin Emperors to [715][twin-mists].
+Each NPC keeps its own drops. ATT's difficulty filters are unchanged.
+The ID reported by each live encounter on difficulty 9 remains unverified.
 
 #### Repeated encounter declarations
 
@@ -1452,7 +1463,7 @@ used above.
 [de-gekkan-c]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=3376
 [de-first-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1269
 [de-second-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1268
-[deadmines-heroic-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Deadmines.lua#L828-L925
+[deadmines-heroic-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Deadmines.lua#L838-L935
 [je-glubtok-old]: https://wago.tools/db2/JournalEncounter?build=11.0.2.56819&filter%5BID%5D=89
 [je-glubtok-normal]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=89
 [je-glubtok-heroic]: https://wago.tools/db2/JournalEncounter?build=11.0.5.57171&filter%5BID%5D=2624
@@ -1473,13 +1484,24 @@ used above.
 [sod-mc-difficulty]: https://wago.tools/db2/MapDifficulty?build=1.15.9.71313&filter%5BID%5D=5537
 [illucia-era]: https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2806
 [illucia-restored]: https://wago.tools/db2/DungeonEncounter?build=12.1.7.71586&filter%5BID%5D=462
-[illucia-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1037-L1047
+[npc-kormok]: https://www.wowhead.com/classic/npc=16118/kormok
+[npc-helnurath]: https://www.wowhead.com/classic/npc=14506/lord-helnurath
+[npc-grimm]: https://www.wowhead.com/classic/npc=11058/ezra-grimm
+[atlas-kormok]: https://github.com/AtlasMods/Atlas-Kalimdor-and-Eastern-Kingdoms/blob/a198a1e618a73f6a2d2b8934e091de4eb1ae660e/Data/Data-ClassicEra.lua#L486
+[atlas-helnurath]: https://github.com/AtlasMods/Atlas-Kalimdor-and-Eastern-Kingdoms/blob/a198a1e618a73f6a2d2b8934e091de4eb1ae660e/Data/Data-ClassicEra.lua#L964
+[forever-grimm]: https://github.com/naowh-gaming/NaowhForever/blob/dd929bf82bd388b7d05e6ca772a1e65076fa19ef/NaowhForever_DungeonJournal/Data/Dungeons/Stratholme.lua#L24
+[illucia-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1040-L1050
 [gate-crystals]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/02%20-%20Burning%20Crusade/The%20Mechanar.lua#L217-L223
 [gyro-battle]: https://wago.tools/db2/DungeonEncounter?build=2.5.6.71321&filter%5BID%5D=1933
 [iron-battle]: https://wago.tools/db2/DungeonEncounter?build=2.5.6.71321&filter%5BID%5D=1934
 [bug-mists]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=710
 [twin-mists]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=715
 [aq-mists]: https://wago.tools/db2/MapDifficulty?build=5.5.4.71317&filter%5BID%5D=3066
+[aq-battles]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BMapID%5D=531
+[dbm-royalty]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/1277ce7f16fecb9aa7aaac7950c50fe176ec4605/DBM-Raids-Vanilla/AQ40/ThreeBugs.lua#L16-L19
+[bw-royalty]: https://github.com/BigWigsMods/BigWigs_Classic/blob/822cb00ae37ac9ca4c0decf22d20c1fb50b37670/AQ40/BugFamily.lua#L5-L8
+[dbm-emperors]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/1277ce7f16fecb9aa7aaac7950c50fe176ec4605/DBM-Raids-Vanilla/AQ40/TwinEmps.lua#L16-L18
+[bw-emperors]: https://github.com/BigWigsMods/BigWigs_Classic/blob/822cb00ae37ac9ca4c0decf22d20c1fb50b37670/AQ40/Twins.lua#L5-L8
 [att-nekrum]: ../.contrib/.db/forever/dungeons%20%26%20raids/zul%27farrak.lua#L323-L346
 [att-enigma]: ../.contrib/.db/forever/dungeons%20%26%20raids/city%20of%20dalaran.lua#L379-L382
 [att-baron]: ../.contrib/.db/forever/dungeons%20%26%20raids/ruins%20of%20lordaeron.lua#L276-L279
@@ -1743,8 +1765,8 @@ used above.
 [att-map-fields]: ../.contrib/.db/shared/functions/Shortcuts.lua#L194-L224
 [barrow-source]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L4-L11
 [barrow-map]: https://wago.tools/db2/Map?build=1.60.1.71619&filter%5BID%5D=3052
-[scholo-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1900-L1907
-[scholo-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1242-L1245
+[scholo-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1903-L1910
+[scholo-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1245-L1248
 [sm-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scarlet%20Monastery.lua#L75-L82
 [sm-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scarlet%20Monastery.lua#L109-L112
 [scholo-before]: https://wago.tools/db2/Map?build=10.1.0.50000&filter%5BID%5D=289
@@ -1783,7 +1805,7 @@ used above.
 [ej-hillsbrad-guide]: https://wago.tools/db2/JournalInstance?build=5.5.4.71317&filter%5BID%5D=251&locale=zhTW
 [ej-ahn-view]: https://wago.tools/db2/UiMap?build=5.5.4.71317&filter%5BID%5D=132&locale=zhTW
 [ej-ahn-guide]: https://wago.tools/db2/JournalInstance?build=5.5.4.71317&filter%5BID%5D=271&locale=zhTW
-[ej-strath]: ../db/Mists/Categories/Instances.lua#L6994
+[ej-strath]: ../db/Mists/Categories/Instances.lua#L6995
 [ej-area-name]: ../src/Cache.lua#L695-L712
 [ej-strath-area]: https://wago.tools/db2/AreaTable?build=5.5.4.71317&filter%5BID%5D=2017&locale=zhTW
 [map-display]: ../src/Settings/Pages/Interface%20-%20Information.lua#L1102-L1118

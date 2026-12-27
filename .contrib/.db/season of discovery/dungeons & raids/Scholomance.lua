@@ -914,6 +914,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16118, {	-- Kormok
+		dungeonEncounterID = 3055,	-- Kormok
 		description =
 			KORMOK_LEGACY_DESCRIPTION,
 		cost = {

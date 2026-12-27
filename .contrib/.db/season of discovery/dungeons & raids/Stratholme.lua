@@ -548,6 +548,7 @@ instanceroot(236, {	-- Stratholme
 					}),
 				}),
 				n(11058, {	-- Fras Siabi / Ezra Grimm
+					dungeonEncounterID = 2797,	-- Ezra Grimm
 					description = "In order to summon this boss, one of your party members must be on the quest.",
 					groups = {
 						i(13172),	-- Siabi's Premium Tobacco / Grimm's Premium Tobacco

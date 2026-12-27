@@ -4209,7 +4209,7 @@ n(10393,{dungeonEncounterID=2799,g={
 s(160975,13396,{f=27}),
 s(160973,13394,{f=7,loc=42}),
 s(160974,13395,{f=5,loc=44})}})}),
-n(11058,{description="In order to summon this boss, one of your party members must be on the quest.",g={
+n(11058,{description="In order to summon this boss, one of your party members must be on the quest.",dungeonEncounterID=2797,g={
 i(13172),
 i(276396,{awp=16001,b=1,f=52,lvl=54}),
 s(309665,276395,{awp=16001,b=1,f=4,loc=44,lvl=54}),

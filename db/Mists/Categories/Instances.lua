@@ -2541,18 +2541,18 @@ s(132108,21697,{b=1,f=3,lvl=60,q=4}),
 s(132107,21696,{b=1,f=4,loc=42,lvl=60,q=4}),
 s(132103,21692,{b=1,f=7,loc=45,lvl=60,q=4}),
 i(21695,{b=1,f=52,lvl=60,q=4})}}),
-n(15511,{description="Killing this boss last can drop the following items.",g={
+n(15511,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 s(132040,21603,{b=1,f=27,lvl=60,q=4}),
 s(132091,21680,{b=1,f=5,loc=42,lvl=60,q=4}),
 i(21681,{b=1,f=52,lvl=60,q=4}),
 i(21685,{b=1,f=53,lvl=60,q=4})}}),
-n(15543,{description="Killing this boss last can drop the following items.",g={
+n(15543,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 s(132094,21683,{b=1,f=7,loc=41,lvl=60,q=4}),
 s(132095,21684,{b=1,f=6,loc=41,lvl=60,q=4}),
 s(132097,21686,{b=1,f=4,loc=41,lvl=60,q=4}),
 s(132093,21682,{b=1,f=5,loc=44,lvl=60,q=4}),
 i(21687,{b=1,f=52,lvl=60,q=4})}}),
-n(15544,{description="Killing this boss last can drop the following items.",g={
+n(15544,{description="Killing this boss last can drop the following items.",dungeonEncounterID=710,g={
 i(21690,{b=1,f=51,lvl=60,q=4}),
 s(132100,21689,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(132102,21691,{b=1,f=7,loc=44,lvl=60,q=4}),
@@ -2606,7 +2606,7 @@ s(132055,21618,{b=1,f=7,loc=43,lvl=60,q=4}),
 s(201202,21619,{b=1,f=4,loc=44,lvl=60,q=4}),
 s(132054,21617,{b=1,f=5,loc=44,lvl=60,q=4}),
 i(21620,{b=1,f=52,lvl=60,q=4})}}),
-n(15276,{
+n(15276,{dungeonEncounterID=715,g={
 r(25084,{b=1,itemID=20735,learnedAt=300,q=3,requireSkill=333}),
 i(20930,{b=1,c={2,3,4,7,11},q=4}),
 s(132034,21597,{b=1,f=1,lvl=60,q=4}),
@@ -2616,8 +2616,8 @@ s(132035,21598,{b=1,f=7,loc=45,lvl=60,q=4}),
 s(132037,21600,{b=1,f=4,loc=47,lvl=60,q=4}),
 i(21601,{b=1,f=52,lvl=60,q=4}),
 p(1155,{awp=50100,b=1,itemID=93040,npcID=68659,q=3,spellID=135267,g={
-crit(22469,{achID=7934,id=2})}})}),
-n(15275,{
+crit(22469,{achID=7934,id=2})}})}}),
+n(15275,{dungeonEncounterID=715,g={
 r(25072,{b=1,itemID=20726,learnedAt=300,q=3,requireSkill=333}),
 i(20926,{b=1,c={1,5,8,9},q=4}),
 s(132090,21679,{b=1,f=26,lvl=60,q=4}),
@@ -2626,7 +2626,7 @@ s(132041,21604,{b=1,f=4,loc=43,lvl=60,q=4}),
 s(132042,21605,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(132043,21606,{b=1,f=7,loc=45,lvl=60,q=4}),
 s(132044,21607,{b=1,f=6,loc=45,lvl=60,q=4}),
-s(132046,21609,{b=1,f=5,loc=45,lvl=60,q=4})}),
+s(132046,21609,{b=1,f=5,loc=45,lvl=60,q=4})}}),
 e(1550,{dungeonEncounterID=716,npcID=15517,g={
 i(20927,{b=1,c={1,4,5,8},q=4}),
 i(20931,{b=1,c={2,3,7,9,11},q=4}),

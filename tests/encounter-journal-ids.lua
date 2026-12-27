@@ -288,9 +288,24 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			check("n3976", 450)
 			check("n3977", 450)
 		else
-			-- Mists lacks the old Scarlet bosses. Its Royalty and Emperors
-			-- records use a difficulty that does not match map 531.
-			for _, npc in ipairs({ 4543, 3976, 3977, 15511, 15543, 15544, 15275, 15276 }) do
+			-- Mists lacks the old Scarlet bosses.
+			for _, npc in ipairs({ 4543, 3976, 3977 }) do
+				assert(not sources["n" .. npc], file .. " unexpected battle on NPC " .. npc)
+			end
+			-- Map 531 has one battle per group even though every Mists
+			-- battle on this map lists difficulty 3. Keep all five loot sources.
+			for _, npc in ipairs({ 15511, 15543, 15544 }) do check("n" .. npc, 710) end
+			check("n15275", 715)
+			check("n15276", 715)
+		end
+		-- Only Era, SoD and Forever list these IDs for the summoned bosses.
+		-- Keep their reagents and the NPC key shared by Fras Siabi and Ezra Grimm.
+		if classic then
+			assert(check("n16118", 3055).cost[1][2] == 22052, file .. " lost Kormok's brazier")
+			assert(#check("n14506", 2793).cost == 3, file .. " lost Hel'nurath's ritual items")
+			check("n11058", 2797)
+		else
+			for _, npc in ipairs({ 16118, 14506, 11058 }) do
 				assert(not sources["n" .. npc], file .. " unexpected battle on NPC " .. npc)
 			end
 		end

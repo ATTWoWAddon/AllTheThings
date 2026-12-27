@@ -1002,6 +1002,9 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16118, {	-- Kormok
+		-- #if BEFORE TBC
+		dungeonEncounterID = 3055,	-- Kormok
+		-- #endif
 		description =
 			-- #if AFTER 10.1.5
 			KORMOK_LEGACY_DESCRIPTION,

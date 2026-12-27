@@ -1673,8 +1673,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15511, {	-- Lord Kri
-						-- Mists tags 710 and 715 with difficulty 3 but map 531 has only 9.
-						-- #if BEFORE MOP
+						-- All nine Mists battles on map 531 list difficulty 3 while the raid uses 9.
+						-- DBM and BigWigs match the members of 710 and 715. Keep each NPC's own loot.
+						-- #if BEFORE WOD
 						dungeonEncounterID = 710,	-- Silithid Royalty
 						-- #endif
 						description = "Killing this boss last can drop the following items.",
@@ -1686,7 +1687,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15543, {	-- Princess Yauj
-						-- #if BEFORE MOP
+						-- #if BEFORE WOD
 						dungeonEncounterID = 710,	-- Silithid Royalty
 						-- #endif
 						description = "Killing this boss last can drop the following items.",
@@ -1699,7 +1700,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15544, {	-- Vem
-						-- #if BEFORE MOP
+						-- #if BEFORE WOD
 						dungeonEncounterID = 710,	-- Silithid Royalty
 						-- #endif
 						description = "Killing this boss last can drop the following items.",
@@ -1817,7 +1818,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				groups = {
 			-- #endif
 				n(15276, {	-- Emperor Vek'lor
-					-- #if BEFORE MOP
+					-- #if BEFORE WOD
 					dungeonEncounterID = 715,	-- Twin Emperors
 					-- #endif
 					groups = {
@@ -1835,7 +1836,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 					},
 				}),
 				n(15275, {	-- Emperor Vek'nilash
-					-- #if BEFORE MOP
+					-- #if BEFORE WOD
 					dungeonEncounterID = 715,	-- Twin Emperors
 					-- #endif
 					groups = {

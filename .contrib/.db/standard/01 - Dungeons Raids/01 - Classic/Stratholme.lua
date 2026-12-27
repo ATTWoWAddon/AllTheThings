@@ -693,6 +693,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 					}),
 					n(11058, {	-- Fras Siabi / Ezra Grimm
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2797,	-- Ezra Grimm
+						-- #endif
 						-- #if BEFORE 4.0.3
 						description = "In order to summon this boss, one of your party members must be on the quest.",
 						-- #endif
