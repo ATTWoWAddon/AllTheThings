@@ -142,9 +142,11 @@ root(ROOTS.Promotions, n(WARCRAFT_RUMBLE, {
 				coords = {
 					{ 48.0, 46.4, VALDRAKKEN },
 				},
-				cost = { { "i", 202162, 1 } },	-- Rumble Coin
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Rumble Coin
+						cost = {{ "i", 202162, 1 }},	-- Rumble Coin
+					}),
 					i(202163, {	-- Rumble Prize Box
 						i(201931),	-- Warcraft Rumble Toy: Maiev (TOY!)
 						i(202261),	-- Warcraft Rumble Toy: Sneed (TOY!)
@@ -161,10 +163,12 @@ root(ROOTS.Promotions, n(WARCRAFT_RUMBLE, {
 				coords = {
 					{ 28.6, 41.6, STORMWIND_CITY },
 				},
-				cost = { { "i", 202162, 1 } },	-- Rumble Coin
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Rumble Coin
+						cost = {{ "i", 202162, 1 }},	-- Rumble Coin
+					}),
 					i(202163, {	-- Rumble Prize Box
 						i(201931),	-- Warcraft Rumble Toy: Maiev (TOY!)
 						i(202261),	-- Warcraft Rumble Toy: Sneed (TOY!)
@@ -181,10 +185,12 @@ root(ROOTS.Promotions, n(WARCRAFT_RUMBLE, {
 				coords = {
 					{ 50.8, 82.2, ORGRIMMAR },
 				},
-				cost = { { "i", 202162, 1 } },	-- Rumble Coin
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Rumble Coin
+						cost = {{ "i", 202162, 1 }},	-- Rumble Coin
+					}),
 					i(202163, {	-- Rumble Prize Box
 						i(201931),	-- Warcraft Rumble Toy: Maiev (TOY!)
 						i(202261),	-- Warcraft Rumble Toy: Sneed (TOY!)
@@ -197,9 +203,13 @@ root(ROOTS.Promotions, n(WARCRAFT_RUMBLE, {
 				},
 			}),
 			q(72809, {	-- Insert Coin
-				cost = { { "i", 202162, 1 } },	-- Rumble Coin
 				repeatable = true,
-				groups = { i(202163) },	-- Rumble Prize Box
+				groups = {
+					objective(1, {	-- 0/1 Rumble Coin
+						cost = {{ "i", 202162, 1 }},	-- Rumble Coin
+					}),
+					i(202163),	-- Rumble Prize Box
+				},
 			}),
 			q(75223, {	-- Warcraft Rumble Minis: New Look!
 				repeatable = true,
@@ -208,38 +218,81 @@ root(ROOTS.Promotions, n(WARCRAFT_RUMBLE, {
 		}),
 		n(QUESTS, sharedData({	-- Common Objects
 			provider = { "o", 384744 },	-- Warcraft Rumble Machine
-			cost = { { "i", 202395, 1 } },	-- Rumble Foil
 		},{
 			-- Silver Looks
 			q(73171, {	-- Gain New Look: Maiev
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73389, {	-- Gain New Look: Murloc
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73371, {	-- Gain New Look: Night Elf Huntress
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73174, {	-- Gain New Look: Sneed
 				lockCriteria = { 1, "achID", 17347 },	-- Warcraft Rumble Minis, Sneed's New Look
+				groups = {
+					objective(1, {	-- 0/1 Rumble Foil
+						cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+					}),
+				},
 			}),
 			q(73386, {	-- Gain New Look: Stonehoof Tauren
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73388, {	-- Gain New Look: Undead Ghoul
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73390, {	-- Gain New Look: Whelp Egg
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			-- Gold Looks
 			q(73173, {	-- Gain Even Newer Look: Maiev
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73392, {	-- Gain Even Newer Look: Murloc
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73372, {	-- Gain Even Newer Look: Night Elf Huntress
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73175, {	-- Gain Even Newer Look: Sneed
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73387, {	-- Gain Even Newer Look: Stonehoof Tauren
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73391, {	-- Gain Even Newer Look: Undead Ghoul
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 			q(73393, {	-- Gain Even Newer Look: Whelp Egg
+				objective(1, {	-- 0/1 Rumble Foil
+					cost = {{ "i", 202395, 1 }},	-- Rumble Foil
+				}),
 			}),
 		})),
 		n(TREASURES, {
