@@ -267,7 +267,7 @@ local OVERWATCH_ORIGINS = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "这些奖励是提供给购买了守望先锋：起源典藏版的玩家的。",
-		tw = "這些獎勵是提供給購買了《鬥陣特攻：啟元版》典藏版的玩家的。",	-- TODO: verify it.
+		tw = "當時購買《鬥陣特攻》啟元版或典藏版的玩家，可獲得寵物「溫斯頓寶寶」。",	-- TODO: verify it.
 	},
 });
 local STARCRAFT_II_WINGS_OF_LIBERTY = createHeader({
