@@ -1502,6 +1502,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 			n(4555, {	-- Eleanor Rusk <General Goods>
 				coord = { 69.2, 48.9, UNDERCITY },	-- Trade Quarter
 				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			-- #if AFTER 6.1.0
 			n(6566, {	-- Estelle Gendry <Heirloom "Curator">

@@ -1169,6 +1169,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					4498,	-- Brown Leather Satchel
 					4497,	-- Heavy Brown Bag
 					4499,	-- Huge Brown Sack
+					1179,	-- Ice Cold Milk
 					4496,	-- Small Brown Pouch
 				}},
 			}),

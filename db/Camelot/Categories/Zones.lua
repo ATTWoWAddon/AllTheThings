@@ -8564,7 +8564,7 @@ i(1941)}}),
 n(1320,{coords=14530720006220,r=2,sym={{"select","symselector",28,30},{"pop"},{"select","itemID",2463}}}),
 n(1350,{coords=14530534005800,r=2,sym={{"select","symselector",10},{"pop"}}}),
 n(5510,{coords=14530618003620,r=2,sym={{"select","itemID",2509,2510}}}),
-n(1285,{coords=14530644007200,r=2,sym={{"select","itemID",2946,3111,3137,15326,3108,3107,3135,2947,3131,15327}}}),
+n(1285,{coords=14530644007200,r=2,sym={{"select","itemID",2946,3111,3137,15326,3108,1179,3107,3135,2947,3131,15327}}}),
 n(1341,{coords=14530772006160,r=2,sym={{"select","symselector",38,40},{"pop"}}}),
 n(1309,{coords=14530520008360,r=2,sym={{"select","symselector",10},{"pop"}}})})}}),
 m(1458,{icon=255133,isRaid=1,lore="The Undercity is the capital city of the Forsaken undead of the Horde.\n\nFar beneath the ruined Capital City of the kingdom of Lordaeron, its royal crypts were turned into a bastion of evil and undeath. Originally intended by Prince Arthas to be the Scourge's seat of power, the budding \"Undercity\" was abandoned when Arthas was recalled to aid the Lich King in the distant Northrend. In Arthas' absence, the Dark Lady, Sylvanas Windrunner, led the rebel Forsaken to the Undercity, and claimed it for her own. Since taking up residence, the Forsaken worked to complete the Undercity's construction by dredging the twisted maze of catacombs, tombs, and dungeons that Arthas began.",g={

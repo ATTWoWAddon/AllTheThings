@@ -968,7 +968,7 @@ r(25704,{itemID=21099,learnedAt=80,q=1,requireSkill=185})}}),
 n(4232,{coords=890602006260,r=2,sym={{"select","itemID",926,2025,2523,2029,2522,927,2530,2531,853,12249,1196}},g={
 s(124770,12249,{f=22,isLimited=1,lvl=26,q=2})}}),
 n(52637,{awp=40003,coords=890500003280,r=2}),
-n(6735,{coords=890625003280,r=2}),
+n(6735,{coords=890625003280,r=2,sym={{"select","itemID",1179}}}),
 n(4231,{coords=890610006360,r=2,sym={{"select","itemID",1194,2025,2479,1198,2029,2130,2492,851,2139,2024,1197,2488,2030,2134,2028,853,2207,2491,2480,852,2208,854,2026,2027,2131,2132,2494,1196,2490,2495,2493}}}),
 n(3561,{coords=890388003540,r=2,sym={{"select","itemID",4565}}}),
 n(4173,{coords=890596006760,r=2,sym={{"select","itemID",3027,3026}},g={
@@ -4985,7 +4985,7 @@ s(124210,11303,{f=32,isLimited=1,lvl=11,q=2}),
 s(124214,11307,{f=32,isLimited=1,lvl=42,q=2}),
 s(124213,11306,{f=32,isLimited=1,lvl=27,q=2})}}),
 n(3002,{coords=880343505658,r=1,sym={{"sub","common_vendor",4599}}}),
-n(8362,{coords=880390006440,r=1,sym={{"select","itemID",4498,4497,4499,4496}}}),
+n(8362,{coords=880390006440,r=1,sym={{"select","itemID",4498,4497,4499,1179,4496}}}),
 n(3005,{coords=880438004510,r=1,g={
 r(12064,{isLimited=1,itemID=10311,learnedAt=220,q=1,requireSkill=197}),
 r(6686,{isLimited=1,itemID=5771,learnedAt=70,q=1,requireSkill=197}),
@@ -19963,7 +19963,7 @@ n(1286,{coords=840646007160,r=2,g={
 r(25320,{awp=20005,isLimited=1,itemID=20856,learnedAt=150,phase=17,q=1,requireSkill=755})}}),
 n(483,{coords=840666007340,r=2,sym={{"select","symselector",16},{"pop"}}}),
 n(5503,{coords=840556008560,r=2,sym={{"sub","common_vendor",4216}}}),
-n(1328,{coords=840760005340,description="Elly is walking around in the Tavern.",r=2}),
+n(1328,{coords=840760005340,description="Elly is walking around in the Tavern.",r=2,sym={{"select","itemID",1179}}}),
 n(5483,{coords=840776005320,r=2,g={
 r(25954,{itemID=21219,learnedAt=175,q=1,requireSkill=185}),
 r(25704,{itemID=21099,learnedAt=80,q=1,requireSkill=185})}}),
@@ -21590,7 +21590,7 @@ n(4569,{coords=9980770005000,r=1,sym={{"select","itemID",1198,851,922,2024,2207,
 n(4561,{coords=9980640003740,r=1,g={
 r(25339,{awp=20005,isLimited=1,itemID=20854,learnedAt=110,phase=17,q=1,requireSkill=755}),
 r(20017,{b=1,isLimited=1,itemID=16217,learnedAt=265,q=1,requireSkill=333})}}),
-n(4555,{coords=9980692004890,r=1}),
+n(4555,{coords=9980692004890,r=1,sym={{"select","itemID",1179}}}),
 n(4585,{coords=9980756005160,r=1,sym={{"select","itemID",4565}}}),
 n(4775,{coords=9980641005060,r=1,g={
 r(25619,{awp=20005,isLimited=1,itemID=20975,learnedAt=170,phase=17,q=1,requireSkill=755})}}),

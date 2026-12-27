@@ -2924,6 +2924,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STORMWIND_CITY, {
 					3137,	-- Deadly Throwing Axe
 					15326,	-- Gleaming Throwing Axe
 					3108,	-- Heavy Throwing Dagger
+					1179,	-- Ice Cold Milk
 					3107,	-- Keen Throwing Knife
 					3135,	-- Sharp Throwing Axe
 					2947,	-- Small Throwing Knife

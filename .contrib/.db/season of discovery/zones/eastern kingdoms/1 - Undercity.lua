@@ -1055,6 +1055,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 			n(4555, {	-- Eleanor Rusk <General Goods>
 				coord = { 69.2, 48.9, UNDERCITY },	-- Trade Quarter
 				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			n(4585, {	-- Ezekiel
 				coord = { 75.6, 51.6, UNDERCITY },

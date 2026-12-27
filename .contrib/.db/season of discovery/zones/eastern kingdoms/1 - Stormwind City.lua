@@ -2563,6 +2563,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				description = "Elly is walking around in the Tavern.",
 				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			n(5483, {	-- Erika Tate <Cooking Supplies> [TBC+] / Erika Tate <Cooking Supplier>
 				coords = {

@@ -1279,6 +1279,9 @@ maproot(KALIMDOR, DARNASSUS, {
 					-- #endif
 				},
 				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			n(4231, {	-- Kieran <Weapon Merchant>
 				coord = { 61.0, 63.6, DARNASSUS },
