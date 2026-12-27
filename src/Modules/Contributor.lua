@@ -110,12 +110,13 @@ local LorewalkingIgnoredReportTypes = {
 	Quest = true,
 	["Inaccurate Unflagged Quests"] = true,
 }
+local function GetMapNameSuffix()
+	local mapName = app.GetMapName((app.GetPlayerPosition()))
+	return "--("..(mapName or "Unknown Map")..")"
+end
 local ReportTitleSuffixFuncs = {
-	Quest = function()
-		local mapID, px, py, fake = app.GetPlayerPosition()
-		local mapName = app.GetMapName(mapID)
-		return "--("..(mapName or "Unknown Map")..")"
-	end,
+	Quest = GetMapNameSuffix,
+	NPC = GetMapNameSuffix,
 }
 local function DoReport(reporttype, id)
 	-- ignore certain contrib reports if the player is in Lorewalking
@@ -516,6 +517,32 @@ local function GetObjectForCurrentMap(id)
 	return objects[1]
 end
 
+-- Returns the sourced NPC to check, or nil when it isn't sourced itself. An NPC can be sourced several times (in several
+-- zones, or for an event in another place): the one with coords on the current map closest to the player is preferred,
+-- then any with coords of its own.
+local function GetNPCForCurrentMap(id)
+	local npcs = SearchForObject("npcID", id, "key", true)
+	if #npcs < 2 then return npcs[1] end
+
+	local mapID, px, py = app.GetPlayerPosition()
+	local best, closest, withCoords, coords, dist
+	for i=1,#npcs do
+		coords = npcs[i].coords
+		if coords then
+			withCoords = withCoords or npcs[i]
+			for _,x,y,coordMapID in app.EachCoord(coords) do
+				if coordMapID == mapID then
+					dist = app.distance(px, py, x, y)
+					if not closest or dist < closest then
+						best, closest = npcs[i], dist
+					end
+				end
+			end
+		end
+	end
+	return best or withCoords or npcs[1]
+end
+
 local function Check_ingame(objRef, reportData)
 	-- check if the object is considered in-game for the current ATT version
 	if not objRef then return end
@@ -602,6 +629,7 @@ MobileDB.Creature = {
 	 [29795] = true,	-- Kolitra Deathweaver (Orgrim's Hammer)
 	 [30137] = true,	-- Shift Vickers
 	 [30216] = true,	-- Vile
+	 [32638] = true,	-- Hakmud of Argus <Traveling Trader>	NOTE: Rides on the Traveler's Tundra Mammoth.
 	 [32971] = true,	-- Ranger Glynda Nal'Shea
 	 [33276] = true,	-- Moon Priestess Maestra
 	 [33533] = true,	-- Oracle Orphan
@@ -3956,6 +3984,38 @@ api:AddEventFunc("QUEST_DETAIL", OnQUEST_DETAIL)
 api:AddEventFunc("QUEST_PROGRESS", OnQUEST_DETAIL)
 api:AddEventFunc("QUEST_COMPLETE", OnQUEST_DETAIL)
 
+-- MERCHANT_SHOW
+-- Verifies the coordinates of a vendor when the player opens its shop. Only vendors which are sourced themselves are
+-- checked (most vendors sell nothing ATT lists), and only with coords of their own: those of the zone or header around
+-- them say nothing about where they stand.
+local function OnMERCHANT_SHOW()
+	local guid = UnitGUID("npc")
+	if not guid or app.WOWAPI.issecretvalue(guid) then return end
+
+	local guidtype, _, _, _, _, id = ("-"):split(guid)
+	id = tonumber(id)
+	if DebugPrinting then app.print("Contrib.Merchant:",guidtype,id) end
+	-- (Vehicles, Objects and the player's own Items can sell things as well)
+	if not id or guidtype ~= "Creature" or IgnoredChecksByType.Creature.coord(id) then return end
+
+	local objRef = GetNPCForCurrentMap(id)
+	if not objRef then return end
+
+	if objRef.coords then
+		-- (this does the report)
+		Check_coords(objRef)
+		return
+	end
+
+	-- coords are optional inside of instances, and a vendor which only has 'maps' moves around or has many spots
+	if objRef.maps or select(4, app.GetPlayerPosition()) or IsInInstance() then return end
+
+	local reportData = BuildGenericReportData(objRef, id)
+	reportData.MissingCoords = "No Coordinates for this NPC!"
+	AddReportData(objRef.__type, id, reportData)
+end
+api:AddEventFunc("MERCHANT_SHOW", OnMERCHANT_SHOW)
+
 -- PLAYER_SOFT_INTERACT_CHANGED
 -- Whenever we can't find a ObjectID in ATT data, create a cached version of it so we can keep resolved data
 -- instead of always generating new
@@ -4367,7 +4427,7 @@ end, {
 	-- Usability, so every player sees it: these reports help the most
 	Category = "Usability",
 	"Usage : /att contribute",
-	"Turns on extra, lightweight reports which help improve ATT's data: quests, quest givers and lootable objects with missing or wrong coordinates, maps or sources. Copy a report and paste it in ATT's Discord. Use it again to turn them off.",
+	"Turns on extra, lightweight reports which help improve ATT's data: quests, quest givers, vendors and lootable objects with missing or wrong coordinates, maps or sources. Copy a report and paste it in ATT's Discord. Use it again to turn them off.",
 })
 -- Allows a user to use /att debug-contrib to see more prints for contribute situations
 app.ChatCommands.Add("contribute-debug", function(args)
