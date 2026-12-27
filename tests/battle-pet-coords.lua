@@ -1,6 +1,7 @@
 -- Run from the repository root: lua5.1 tests/battle-pet-coords.lua
 -- Builds the Battle Pets list from fake sources and checks the coords (see app.EachCoord) of the pets:
 -- those of every source (or its NPC) are merged, shared points are listed once, and the sources don't change.
+-- Also checks that a pet with several sources isn't tied to one of them, so hiding that source doesn't hide the pet.
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = arg[1] or "."
 local total = 0
@@ -69,4 +70,15 @@ check(text(pets[300].coords) == "30:7,8 10:1,2", "a source with its own coords d
 check(#pets[100].sourceQuests == 1 and pets[100].sourceQuests[1] == 7, "a pet takes the source quest of its NPC")
 check(pets[400].coords == nil, "a pet without coords gets none")
 check(npc.coords == shared and #others == 3 and pets[200].coords ~= others, "the coords of the sources don't change")
+
+-- The real MergeObject merges sources of the same pet into one, with the parent of the last one as its 'sourceParent'
+app.MergeObject = function(g, o)
+	if g[1] then g[1].sourceParent = other else g[1] = o end
+end
+local merged = { g = {} }
+Build(merged, true)
+for _,pet in ipairs(merged.g) do
+	check(rawget(pet, "sourceParent") == nil, "a pet isn't below one of its sources")
+	check(pet.parent == merged, "a pet is below the list")
+end
 print("battle-pet-coords.lua: " .. total .. " assertions passed")

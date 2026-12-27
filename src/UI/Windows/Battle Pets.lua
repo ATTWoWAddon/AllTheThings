@@ -154,8 +154,9 @@ local function BuildBattlePets(data, flat)
 				-- (its own source quest replaces those of the other sources, like a list of them does)
 				if sources[1].sourceQuest then battlepet.sourceQuests = nil; end
 				for key,value in pairs(sources[1]) do
-					-- the coords of every source are already merged
-					if key ~= "coords" then
+					-- the coords of every source are already merged. Merging also leaves the parent of the last source as the
+					-- 'sourceParent', which the filters go up from: hiding that source would hide the pet with every other source
+					if key ~= "coords" and key ~= "sourceParent" then
 						battlepet[key] = value;
 					end
 				end
