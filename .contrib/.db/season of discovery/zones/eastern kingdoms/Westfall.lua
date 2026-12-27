@@ -1315,13 +1315,6 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				classes = { MAGE },
 				cr = 450,	-- Defias Renegade Mage
 			})),
-			i(1933, {	-- Staff of Conjuring
-				coords = {
-					{ 44.6, 69.4, WESTFALL },
-					{ 42.6, 71.6, WESTFALL },
-				},
-				cr = 619,	-- Defias Conjurer
-			}),
 			i(729, {	-- Stringy Vulture Meat
 				crs = {
 					154,	-- Greater Fleshripper

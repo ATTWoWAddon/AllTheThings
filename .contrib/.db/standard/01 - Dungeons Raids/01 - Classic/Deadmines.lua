@@ -514,6 +514,16 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			i(4676, {	-- Skeletal Gauntlets
 				cr = 624,	-- Undead Excavator
 			}),
+			-- #if BEFORE 10.1.7
+			i(1933, {	-- Staff of Conjuring
+				coords = {
+					{ 44.6, 69.4, WESTFALL },
+					{ 42.6, 71.6, WESTFALL },
+				},
+				timeline = { REMOVED_4_0_3 },	-- Moved to Brainwashed Noble in 10.1.7
+				cr = 619,	-- Defias Conjurer
+			}),
+			-- #endif
 			i(1930, {	-- Stonemason Cloak
 				crs = {
 				-- #if AFTER 4.0.3

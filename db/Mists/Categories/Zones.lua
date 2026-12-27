@@ -34436,7 +34436,6 @@ s(117290,1391,{cr=453,f=28,lvl=13,q=2}),
 s(117028,832,{awp=100107,coords={520376007500,520516007520},cr=121,f=6,loc=45,lvl=10,q=2,rwp=40003,u=2}),
 s(117022,820,{cr=115,f=20,lvl=12,q=2}),
 s(117020,816,{awp=100107,coords={520328003500,520358004600,520476006760,520496003320,520576003640},cr=36,f=20,lvl=6,q=2,rwp=40003,u=2}),
-s(117595,1933,{coords={520426007160,520446006940},cr=619,f=28,lvl=15,q=3,rwp=40003,u=2}),
 s(200797,2327,{awp=100107,coords={520546002600,520596001860},cr=480,f=5,loc=43,lvl=5,q=1,rwp=40003,u=2}),
 s(117025,827,{crs={122,449},f=23,lvl=12,q=2})})}}),
 m(56,{icon=236853,lore="Wetlands is a large swamp and primarily-Alliance area that is partially flooded after the Shattering. Quests involve trying to rebuild the flooded Menethil Harbor, assist the night elves in Greenwarden's Grove, and discover dwarven dig sites.",petBattleLvl=6,g={

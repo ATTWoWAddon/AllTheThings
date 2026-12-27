@@ -2022,16 +2022,6 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					-- #endif
 				},
 			}),
-			-- #if BEFORE 10.1.7
-			i(1933, {	-- Staff of Conjuring
-				coords = {
-					{ 44.6, 69.4, WESTFALL },
-					{ 42.6, 71.6, WESTFALL },
-				},
-				timeline = { REMOVED_4_0_3 },	-- Moved to Brainwashed Noble in 10.1.7
-				cr = 619,	-- Defias Conjurer
-			}),
-			-- #endif
 			-- #if BEFORE CATA
 			i(729, {	-- Stringy Vulture Meat
 				timeline = { REMOVED_4_0_3 },

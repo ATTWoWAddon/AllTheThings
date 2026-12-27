@@ -229,6 +229,13 @@ instanceroot(63, {	-- Deadmines
 			i(4676, {	-- Skeletal Gauntlets
 				cr = 624,	-- Undead Excavator
 			}),
+			i(1933, {	-- Staff of Conjuring
+				coords = {
+					{ 44.6, 69.4, WESTFALL },
+					{ 42.6, 71.6, WESTFALL },
+				},
+				cr = 619,	-- Defias Conjurer
+			}),
 			i(1930, {	-- Stonemason Cloak
 				crs = {
 				598,	-- Defias Miner
