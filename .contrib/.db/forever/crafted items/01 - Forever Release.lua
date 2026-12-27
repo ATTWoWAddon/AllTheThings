@@ -392,8 +392,12 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 	prof(ENGINEERING, {
 		filter(AMMO, {
 			-- Unknown
-			i(274387),	-- Swiftfeather Arrow
-			i(274388),	-- Swiftstrike Shot
+			i(274387, {	-- Swiftfeather Arrow
+				collectible = false,	-- Its appearance can't be learned in Forever
+			}),
+			i(274388, {	-- Swiftstrike Shot
+				collectible = false,	-- Its appearance can't be learned in Forever
+			}),
 		}),
 		n(ARMOR, {
 			i(280311),	-- Bent Goggles
