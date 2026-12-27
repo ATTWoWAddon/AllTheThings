@@ -6673,7 +6673,7 @@ qo(2,{providers={{"i",11018}}})}}),
 q(4508,{coords=14460508002700,lvl=50,maps={1457},qg=5594,qi=11844,r=2,rwp=40003,sourceQuest=4507}),
 q(4509,{coords=14460508002700,lvl=50,maps={1454},qg=5594,qi=11844,r=1,rwp=40003,sourceQuest=4507}),
 q(6610,{altQuests={13825},coords=14460526002810,learnedAt=225,lvl=35,qg=8125,requireSkill=185,sourceQuests={6611,6612},g={
-qo(1,{cost={{"i",12207,12}},requireSkill=185}),
+qo(1,{cost={{"i",12207,10}},requireSkill=185}),
 qo(2,{cost={{"i",7974,10}},requireSkill=185}),
 qo(3,{cost={{"i",8932,20}},requireSkill=185}),
 i(16971,{f=55,lvl=40,q=1,requireSkill=185}),

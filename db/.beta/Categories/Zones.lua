@@ -15337,7 +15337,10 @@ s(27973,56874,{b=1,f=7,loc=47}),
 crit(38798,{achID=4935,id=1})}}),
 q(24933,{awp=40003,coords=710556006080,lvl=15,qg=38706,sourceQuest=24932,g={
 qo(1,{cr=5427,providers={{"i",51778}}})}}),
-q(6610,{altQuests={13825},coords=710524002900,cost={{"i",3927,20},{"i",7974,10},{"i",12207,12}},learnedAt=225,lvl=15,qg=40589,requireSkill=185,sourceQuests={6611,6612},g={
+q(6610,{altQuests={13825},coords=710524002900,learnedAt=225,lvl=15,qg=40589,requireSkill=185,sourceQuests={6611,6612},g={
+qo(1,{cost={{"i",12207,10}},requireSkill=185}),
+qo(2,{cost={{"i",7974,10}},requireSkill=185}),
+qo(3,{cost={{"i",3927,20}},requireSkill=185}),
 i(16971,{f=55,lvl=17,requireSkill=185,spellID=10256}),
 r(18260,{rank=4,requireSkill=185,rwp=30100,u=2}),
 r(64054,{awp=30100,learnedAt=250,requireSkill=185,skillID=2548})}}),

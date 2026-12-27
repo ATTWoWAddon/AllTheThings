@@ -13113,7 +13113,7 @@ s(204812,56874,{b=1,f=7,loc=47,q=2})}}),
 q(24933,{awp=40003,coords=14460556006080,qg=38706,sourceQuest=24932,g={
 qo(1,{cr=5427,providers={{"i",51778}}})}}),
 q(6610,{altQuests={13825},coords=14460524002900,learnedAt=225,lvl=35,qg=40589,requireSkill=185,sourceQuests={6611,6612},g={
-qo(1,{cost={{"i",12207,12}},requireSkill=185}),
+qo(1,{cost={{"i",12207,10}},requireSkill=185}),
 qo(2,{cost={{"i",7974,10}},requireSkill=185}),
 qo(3,{cost={{"i",3927,20}},requireSkill=185}),
 i(16971,{f=55,lvl=40,q=1,requireSkill=185}),

@@ -1438,8 +1438,14 @@ maproot(KALIMDOR, TANARIS, {
 				learnedAt = 225,
 				lvl = 35,
 				groups = {
-					objective(1, {	-- 0/12 Giant Egg
-						cost = {{ "i", 12207, 12 }},	-- 12x Giant Egg
+					objective(1, {	-- 0/10 or 0/12 Giant Egg
+						cost = {
+							-- #if AFTER WRATH
+							{ "i", 12207, 10 },	-- 10x Giant Egg
+							-- #else
+							{ "i", 12207, 12 },	-- 12x Giant Egg
+							-- #endif
+						},
 					}),
 					objective(2, {	-- 0/10 Zesty Clam Meat
 						cost = {{ "i", 7974, 10 }},	-- 10x Zesty Clam Meat
