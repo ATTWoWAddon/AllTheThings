@@ -60,6 +60,7 @@ def load_generator(name, path):
 
 localization = load_generator("fixture_localization", LOCALIZATION)
 output = load_generator("TextOutput", HARVESTERS / "TextOutput.py")
+reagents = load_generator("fixture_reagents", HARVESTERS / "ReagentsDB.py")
 harvester = load_generator("fixture_harvester", HARVESTERS / "Harvester.py")
 quests = sys.modules["QuestNames"]
 exploration = load_generator("fixture_exploration", EXPLORATION)
@@ -448,6 +449,31 @@ class LoaderTests(GeneratorTestCase):
     def test_exploration_import_skips_enabled_command(self):
         """Importing the mapping script must not fetch CSVs or overwrite a report."""
         self.check_manual_commands(EXPLORATION, "exploration_mapping")
+
+
+class ReagentTests(GeneratorTestCase):
+    """A name with trailing spaces must not reintroduce them in generated Lua."""
+
+    def test_only_generated_comment_ends_are_trimmed(self):
+        names = {1: "Étoile  brillante\t ", 246604: "Deactivated Atomic Recalibrator "}
+        original = names.copy()
+        lines = []
+        reagents.write_db(
+            lines, "ReagentsDB", {1: {1260349: (246604, 16), 2: (3, 1)}}, names
+        )
+        self.assertEqual(
+            lines,
+            [
+                "ExportDB._Compressed.ReagentsDB = true",
+                "ExportDB.ReagentsDB = {",
+                "\t[1] = {\t-- Étoile  brillante",
+                "\t\t[2] = { 3, 1 },\t-- ?",
+                "\t\t[1260349] = { 246604, 16 },\t-- Deactivated Atomic Recalibrator",
+                "\t},",
+                "}",
+            ],
+        )
+        self.assertEqual(names, original)
 
 
 class HarvesterTests(GeneratorTestCase):
