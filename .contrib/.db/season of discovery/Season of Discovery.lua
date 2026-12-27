@@ -3418,7 +3418,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 			tw = "侍從訓練",
 		},
 		description = {
-			en = "Starting at level 50, Paladins can complete a quest chain in Western Plaguelands that will give them a Relic that calls forth their own personal Squire. This Squire can level up by fighting in combat as well as by being healed by the Paladin's spells. (Get into combat and just spam rank 1 Flash of Light while he attacks the mobs.)",
+			en = "Starting at level 50, Paladins can complete a quest chain in the Western Plaguelands to obtain Dalton's Horn, a relic that summons their own squire. The squire can level up by fighting and by receiving heals from the Paladin. (Get into combat and just spam rank 1 Flash of Light while he attacks the mobs.)",
 			-- TODO: de = "",
 			es = "A partir del nivel 50, los paladines pueden completar una cadena de misiones en las Tierras de la Peste del Oeste que les otorgará una reliquia que invoca a su propio escudero. Este escudero puede subir de nivel luchando en combate y curándose con los hechizos del paladín. (Entra en combate y simplemente usa Destello de Luz de rango 1 mientras ataca a los enemigos).",
 			mx = "A partir del nivel 50, los paladines pueden completar una cadena de misiones en las Tierras de la Peste del Oeste que les otorgará una reliquia que invoca a su propio escudero. Este escudero puede subir de nivel luchando en combate y curándose con los hechizos del paladín. (Entra en combate y simplemente usa Destello de Luz de rango 1 mientras ataca a los enemigos).",
@@ -3453,7 +3453,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					tw = "Inspiration Rank One",	-- TODO: verify it.
 				},
 				description = {
-					en = "After receiving your squire, summon him forth using the Relic and then level him up by getting into combat and keeping him alive.",
+					en = "After receiving your squire, summon him with Dalton's Horn and level him up by keeping him alive in combat.",
 					-- TODO: de = "",
 					es = "Después de recibir a tu escudero, invócalo usando la Reliquia y luego súbelo de nivel entrando en combate y manteniéndolo con vida.",
 					mx = "Después de recibir a tu escudero, invócalo usando la Reliquia y luego súbelo de nivel entrando en combate y manteniéndolo con vida.",
@@ -4261,7 +4261,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 			tw = "遭攔截的物資",
 		},
 		description = {
-			en = "Waylaid Supplies quest items drop from mobs of level 6 and above all over Azeroth. These quests request delivery of the Waylaid Supplies to an organization representative in return for a few silver, experience, and Reputation. Of course, there are items missing from the supply shipment, and you can supplement it for greater reputation rewards.",
+			en = "Waylaid Supplies quest items drop from mobs of level 6 and above all over Azeroth. Fill the crate with the requested items and deliver it to a supply officer for money, experience, and reputation. In Phase 1, you could also turn in incomplete shipments for less reputation. Starting in Phase 2, only full shipments are accepted.",
 			de = "Questgegenstände für „Weggelegte Vorräte“ fallen von Mobs der Stufe 6 und höher in ganz Azeroth. Diese Quests erfordern die Lieferung der Abgefangene Vorräte an einen Vertreter der Organisation als Gegenleistung für ein paar Silbermünzen, Erfahrung und Ansehen. Natürlich fehlen in der Versorgungslieferung Gegenstände, und Sie können sie ergänzen, um höhere Reputationsbelohnungen zu erhalten.",
 			es = "Los objetos de misión de Suministros saqueados caen de criaturas de nivel 6 o superior en todo Azeroth. Estas misiones requieren la entrega de Suministros saqueados a un representante de organización a cambio de algo de plata, experiencia y reputación. Por supuesto, faltan elementos en el envío de suministros y puedes complementarlos para obtener mayores recompensas de reputación.",
 			mx = "Los objetos de misión de Suministros faltantes caen de criaturas de nivel 6 o superior en todo Azeroth. Estas misiones requieren la entrega de Suministros faltantes a un representante de organización a cambio de algo de plata, experiencia y reputación. Por supuesto, faltan elementos en el envío de suministros y puedes complementarlos para obtener mayores recompensas de reputación.",

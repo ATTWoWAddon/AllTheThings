@@ -19,7 +19,7 @@ local ATALAI_DEFENDERS = createHeader({
 		tw = "阿塔萊防衛者",
 	},
 	description = {
-		en = "You must kill all 6 mini bosses around the room in order to unlock the way to Jammal'an the Prophet.",
+		en = "You must kill all 6 mini-bosses around the room in order to unlock the way to Jammal'an the Prophet.",
 		-- TODO: de = "",
 		-- TODO: es = "",
 		-- TODO: mx = "",
