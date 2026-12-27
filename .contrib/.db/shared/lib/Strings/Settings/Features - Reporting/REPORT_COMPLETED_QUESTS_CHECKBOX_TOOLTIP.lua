@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção se quiser ver o QuestID de qualquer missão que você Aceitar ou Concluir logo após isso acontecer. (Para relatar bugs, fins de rastreamento, etc.)",	-- TODO: verify it.
 		ru = "Включите данную опцию, если Вы хотите видеть QuestID для каждого задания, которое Вы приняли или выполнили. (Для сообщения об ошибках, для отслеживания и т.п)",
 		cn = "如果希望在任务发生后立即看到你完成的任何任务的任务 ID，请启用此选项。（用于报告错误、追踪等）",
-		tw = "啟用此選項後，接受或完成任務時會立即顯示該任務 ID。（可用於回報錯誤、追蹤等。）",	-- TODO: verify it.
+		tw = "接受或完成任務時，在聊天欄中顯示符合回報篩選條件的任務 ID。",	-- TODO: verify it.
 	},
 })

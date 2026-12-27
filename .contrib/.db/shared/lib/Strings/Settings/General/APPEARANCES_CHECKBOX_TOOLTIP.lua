@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Ative esta opção para acompanhar a obtenção de aparências.\n\nOBSERVAÇÃO: Desativar esta opção também desativa todas as comemorações e a lógica de obtenção. Você pode usar esta opção para evitar picos de lag durante conteúdo de grupo importante, mas lembre-se de que o cálculo precisará ser feito quando for reativada.",	-- TODO: verify it.
 		ru = "Включите для отслеживания получения обликов.\n\nПримечание: Отключение данной опции также отключит все фанфары и рассчёты о получении. Вы можете отключить для избежания лагов во время занятия важным групповым контентом, но держите в уме, что рассчёты будут произведены при обратном включении.",
 		cn = "启用此选项可追踪外观获取。\n\n注意：禁用此选项也会禁用所有采集逻辑，你可以使用此切换来防止在执行重要组内容时出现延迟，请牢记，重新启用后将需要进行计算。",
-		tw = "啟用此選項以追蹤外觀取得情況。\n\n注意：停用後也會停用所有取得提示與取得邏輯。你可以用此選項避免重要團隊內容中出現瞬間卡頓，但重新啟用後仍需執行計算。",	-- TODO: verify it.
+		tw = "追蹤新取得的外觀。停用後，ATT 會暫停追蹤外觀，收集其他項目時仍可能播放慶祝音效。\n\n重新啟用後，ATT 會再次檢查你的外觀。",	-- TODO: verify it.
 	},
 })
